@@ -9,8 +9,8 @@ Act-consequentialism is one of today’s leading moral theories. Broadly constru
 Although there are many ways to rank outcomes and, consequently, many versions of act-consequentialism, Benthamite utilitarianism (hereafter, simply “utilitarianism”) is its archetypal and prototypical form. The problem is that few are willing to accept it given its counterintuitive implications, including the following:
 
 1. we ought to lobotomize people if this would maximize hedonic utility by enabling them to enjoy simple bodily pleasures free of intellectual discontent,
-2. we are required to sacrifice our own lives to save the lives of others, even if this would produce only slightly more hedonic utility overall, and
-3. we are permitted to maim, torture, and even kill innocent people so long as doing so would produce more (perhaps, only slightly more) hedonic utility.
+1. we are required to sacrifice our own lives to save the lives of others, even if this would produce only slightly more hedonic utility overall, and
+1. we are permitted to maim, torture, and even kill innocent people so long as doing so would produce more (perhaps, only slightly more) hedonic utility.
 
 Yet, despite such counterintuitive implications, utilitarianism tends to haunt even those of us who refuse to accept it, because something about its act-consequentialism seems quite compelling (Berker 2013: 364; Foot 1985: 196; Korsgaard 1993 [1996: 225])[^berker-2013][^foot-1985][^korsgaard-1993]. Of course, what exactly, if anything, is so compelling about it is controversial and, thus, something that we’ll need to consider below.
 
@@ -43,8 +43,8 @@ Interestingly, consequentializing seems to go nearly as far back as act-conseque
 G. E. Moore (1903)[^moore-1903] went even further, arguing
 
 1. that pleasure isn’t the only intrinsic good,
-2. that not all goods are good *for* someone, and
-3. that the goodness of a whole needn’t equal the sum of the goodness of its parts taken individually.
+1. that not all goods are good *for* someone, and
+1. that the goodness of a whole needn’t equal the sum of the goodness of its parts taken individually.
 
 And this wholesale rejection of hedonism was, as W. D. Ross pointed out, a significant development, allowing the act-consequentialist to account for the fact
 
@@ -75,10 +75,10 @@ We can consequentialize, but why should we? As we’ll see, there are three diff
 We’ve already seen what is perhaps the original, and most common, motivation for consequentializing: to avoid utilitarianism’s counterintuitive deontic verdicts while retaining what’s most intuitively compelling about it—its act-consequentialism (S. A. Schroeder 2017: 1477)[^schroeder-2017]. Following Sergio Tenenbaum (2014)[^tenenbaum-2014], I’ll call those with this motive for consequentializing *earnest consequentializers*. Earnest consequentializers (e.g., Sen 1983 and Portmore 2011)[^portmore-2011][^sen-1983] give what’s known as *the intuitive argument for consequentializing* (S. A. Schroeder 2017: 1477)[^schroeder-2017]:
 
 1. On the one hand, utilitarianism’s act-consequentialism is intuitively compelling.
-2. On the other hand, standard versions of non-consequentialism avoid most, if not all, of the counterintuitive deontic verdicts associated with utilitarianism. Still, they do so at the cost of abandoning act-consequentialism.
-3. Thus, by consequentializing standard versions of non-consequentialism, we can produce an act-consequentialist counterpart theory that retains what’s most compelling about utilitarianism while avoiding most, if not all, of the counterintuitive deontic verdicts associated with it.
-4. And, in doing so, we lose nothing nearly as compelling.
-5. Therefore, by consequentializing standard versions of non-consequentialism, we can produce a theory that’s more intuitively attractive than both utilitarianism and standard versions of non-consequentialism.
+1. On the other hand, standard versions of non-consequentialism avoid most, if not all, of the counterintuitive deontic verdicts associated with utilitarianism. Still, they do so at the cost of abandoning act-consequentialism.
+1. Thus, by consequentializing standard versions of non-consequentialism, we can produce an act-consequentialist counterpart theory that retains what’s most compelling about utilitarianism while avoiding most, if not all, of the counterintuitive deontic verdicts associated with it.
+1. And, in doing so, we lose nothing nearly as compelling.
+1. Therefore, by consequentializing standard versions of non-consequentialism, we can produce a theory that’s more intuitively attractive than both utilitarianism and standard versions of non-consequentialism.
 
 Earnest consequentializing is made possible because theory selection is underdetermined by the data that our theories seek to explain (see Duhem 1914 [1954]; Quine 1951 [1953]; and Baumann 2019)[^baumann-2019][^duhem-1914][^quine-1951]. To illustrate, consider two moral theories: *utilitarian theological voluntarism* and *utilitarian act-consequentialism*. These two explain the same putative data set: that all and only acts that maximize hedonic utility are permissible. However, their explanations differ. Utilitarian theological voluntarism holds that the explanation lies with the fact that the ultimate right-making feature of an act is that it accords with God’s will, along with the fact (as they see it) that God is perfectly good and, so, wills each of us to maximize hedonic utility (see Paley 1802)[^paley-1802]. Utilitarian act-consequentialism, by contrast, holds that the explanation lies with the fact that the ultimate right-making feature of an act is that its outcome is not outranked by that of any available alternative, along with the fact (as they see it) that an act’s outcome is not outranked by that of any available alternative if and only if it maximizes hedonic utility. Thus, the moral data (i.e., the given set of deontic verdicts) can be explained either in non-consequentialist terms or in act-consequentialist terms. And, to consequentialize, we just need to opt for the latter.
 
@@ -93,9 +93,9 @@ But if we can account for the same moral data on various types of moral theories
 Some are motivated to consequentialize out of a desire to establish both that the consequentialist/non-consequentialist distinction is unimportant and that there is nothing uniquely compelling about act-consequentialism (see Dreier 2011 and Louise 2004)[^dreier-2011][^louise-2004]. Because these philosophers hold that the act-consequentialist counterpart of a target non-consequentialist theory is a mere notational variant on that theory, I’ll call them *notational consequentializers*. They give what’s known as the *assimilation argument for consequentializing* (S. A. Schroeder 2017: 1480)[^schroeder-2017]:
 
 1. Every plausible non-consequentialist theory has an act-consequentialist counterpart theory such that the two are necessarily co-extensive in their deontic verdicts (Dreier 2011: 104–111)[^dreier-2011].
-2. If an act-consequentialist theory and a non-consequentialist theory are necessarily co-extensive in their deontic verdicts, then they are equivalent in the strong sense of being mere notational variants of each other, just as the view that the average kinetic energy of the molecules in a pot of boiling water at one atmosphere of pressure is 100 degrees Celsius is a mere notational variant of the view that the average kinetic energy of the molecules in a pot of boiling water at one atmosphere of pressure is 212 degrees Fahrenheit (Dreier 2011: 111–115)[^dreier-2011].
-3. If every plausible non-consequentialist theory is a mere notational variant of some extensionally equivalent act-consequentialist counterpart theory, then the consequentialism/non-consequentialism distinction is unimportant (and, indeed, empty), for every plausible moral theory has, then, both an act-consequentialist notational variant and a non-consequentialist notational variant (Dreier 2011: 114–115)[^dreier-2011].
-4. Thus, the consequentialism/non-consequentialism distinction is unimportant (and, indeed, empty).
+1. If an act-consequentialist theory and a non-consequentialist theory are necessarily co-extensive in their deontic verdicts, then they are equivalent in the strong sense of being mere notational variants of each other, just as the view that the average kinetic energy of the molecules in a pot of boiling water at one atmosphere of pressure is 100 degrees Celsius is a mere notational variant of the view that the average kinetic energy of the molecules in a pot of boiling water at one atmosphere of pressure is 212 degrees Fahrenheit (Dreier 2011: 111–115)[^dreier-2011].
+1. If every plausible non-consequentialist theory is a mere notational variant of some extensionally equivalent act-consequentialist counterpart theory, then the consequentialism/non-consequentialism distinction is unimportant (and, indeed, empty), for every plausible moral theory has, then, both an act-consequentialist notational variant and a non-consequentialist notational variant (Dreier 2011: 114–115)[^dreier-2011].
+1. Thus, the consequentialism/non-consequentialism distinction is unimportant (and, indeed, empty).
 
 The first two premises are the most controversial. And, so, we’ll examine objections to each of them in section 4.2 and section 4.5, respectively.
 
@@ -104,8 +104,8 @@ But, for now, let us examine why the notational consequentializer thinks that th
 But this procedure doesn’t guarantee that the first premise in the assimilation argument is true. For it may not always be possible to employ the Footian Procedure. It won’t be possible if the structural features of the target non-consequentialist theory’s morally-better relation are incompatible with those of act-consequentialism’s ranking of outcomes (see Brown 2011)[^brown-2011]. To illustrate, suppose that act-consequentialism’s ranking of outcomes must be transitive, whereas the target non-consequentialist theory’s morally-better relation is intransitive. For suppose that the target non-consequentialist theory holds:
 
 1. that act *A* is morally better than act *B*,
-2. that act *B* is morally better than act *C*, but
-3. that act *C* is morally better than act *A*.
+1. that act *B* is morally better than act *C*, but
+1. that act *C* is morally better than act *A*.
 
 In that case, there will be no way to employ the Footian Procedure to consequentialize this non-consequentialist theory if act-consequentialism’s ranking of outcomes must be transitive.
 
@@ -120,8 +120,8 @@ Most recently, some have consequentialized for purely pragmatic reasons (see Col
 I’ll call those with this or some other pragmatic motive for consequentializing *pragmatic consequentializers*. They give what’s known as *the pragmatic argument for consequentializing* (S. A. Schroeder 2017: 1488)[^schroeder-2017]. And if we take the relevant pragmatic motive to be the one that Lazar cites, the corresponding version of this argument would be as follows:
 
 1. Whereas consequentialist theories are amenable to decision theory, non-consequentialist theories are not, which gives consequentialist theories a distinct advantage over non-consequentialist theories when dealing with imperfect information.
-2. But, by consequentializing a non-consequentialist theory, we can faithfully represent its extension even if we do thereby misrepresent (or, at least, make opaque) its explanation for that extension (Colyvan et al. 2010: 523)[^colyvan-2010].
-3. Thus, if we consequentialize a non-consequentialist theory, we can then apply decision theory to the resultant act-consequentialist counterpart theory and thereby determine the target non-consequentialist theory’s deontic verdicts in situations involving imperfect information.
+1. But, by consequentializing a non-consequentialist theory, we can faithfully represent its extension even if we do thereby misrepresent (or, at least, make opaque) its explanation for that extension (Colyvan et al. 2010: 523)[^colyvan-2010].
+1. Thus, if we consequentialize a non-consequentialist theory, we can then apply decision theory to the resultant act-consequentialist counterpart theory and thereby determine the target non-consequentialist theory’s deontic verdicts in situations involving imperfect information.
 
 Thus, pragmatic consequentializing aims to consequentialize a plausible non-consequentialist theory using the Footian Procedure to produce an act-consequentialist counterpart that can then be used for some practical purpose. For instance, Lazar (2017)[^lazar-2017] consequentializes the deontic verdicts that his non-consequentialist theory yields in situations involving perfect information so that he can then use the tools of decision theory on the resulting act-consequentialist counterpart to determine what deontic verdicts his non-consequentialist theory yields in situations involving imperfect information.
 
@@ -291,7 +291,7 @@ This entry suggests that evaluating the merits of consequentializing is similarl
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentializing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentializing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentializing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentializing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentializing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentializing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentializing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentializing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

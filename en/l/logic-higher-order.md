@@ -75,8 +75,8 @@ The concept $\mathfrak{M}\models\phi$ of the *truth* of the sentence *φ* in $\m
 **Definition 2 (Tarski’s Truth Definition)** The truth definition for second-order logic extends the respective truth definition for first order logic by the clauses:
 
 1. $\mathfrak{M} \models_s X(t_1,\ldots,t_n)$ iff $(t^\mathfrak{M}_1 \langle s\rangle,\ldots,t^\mathfrak{M}_n \langle s\rangle) \in s(X)$, if $X$ is $n$-ary.
-2. $\mathfrak{M}\models_s \exists X\,\phi$ iff $\mathfrak{M}\models_{s(P/X)} \phi$ for some $P \subseteq M^n$, if $X$ is $n$-ary.
-3. $\mathfrak{M}\models_s \exists F\,\phi$ iff $\mathfrak{M}\models_{s(f/F)} \phi$ for some $f:M^n \to M$, if $F$ is $n$-ary.
+1. $\mathfrak{M}\models_s \exists X\,\phi$ iff $\mathfrak{M}\models_{s(P/X)} \phi$ for some $P \subseteq M^n$, if $X$ is $n$-ary.
+1. $\mathfrak{M}\models_s \exists F\,\phi$ iff $\mathfrak{M}\models_{s(f/F)} \phi$ for some $f:M^n \to M$, if $F$ is $n$-ary.
 
 and similarly for the universal quantifiers. For a sentence *φ* we define $\mathfrak{M}\models\phi$ to mean $\mathfrak{M}\models_s\phi$ for all (equivalently some) *s*, and then say *φ* is *true* in $\mathfrak{M}$.
 
@@ -279,9 +279,9 @@ Let us finally compare the two hierarchies, the model theoretic hierarchy $\Sigm
 **Theorem 4**
 
 1. The set of Gödel numbers of valid second-order sentences is the complete $\Pi_2$-set of natural numbers. (Tharp 1973)[^tharp-1973]
-2. The Löwenheim-Skolem number of second-order logic is the supremum of all $\Pi_2$-definable ordinals. (Krawczyk & Marek 1977)[^krawczyk-1977]
-3. The Hanf number of second-order logic is the supremum of all $\Sigma_2$-definable ordinals. (Krawczyk & Marek 1977)[^krawczyk-1977]
-4. Every model class which is definable in second-order logic is $\Delta_2$-definable in set theory. (Väänänen 1979)[^väänänen-1979]
+1. The Löwenheim-Skolem number of second-order logic is the supremum of all $\Pi_2$-definable ordinals. (Krawczyk & Marek 1977)[^krawczyk-1977]
+1. The Hanf number of second-order logic is the supremum of all $\Sigma_2$-definable ordinals. (Krawczyk & Marek 1977)[^krawczyk-1977]
+1. Every model class which is definable in second-order logic is $\Delta_2$-definable in set theory. (Väänänen 1979)[^väänänen-1979]
 
 In the light of the above theorem second-order logic sits firmly on the $\Sigma_2\cup\Pi_2$-level of set theoretic definability. This is a reason to consider second-order logic *weaker* than first order set theory. This sounds paradoxical. How can second-order logic, with all the power and non-first order properties it has, be weaker than first order logic based set theory, when first order logic cannot even express finiteness, countability, uncountability, and so on? Nevertheless the message of Theorem 4 is undeniable. Perhaps this would not be so puzzling if we thought of set theory as a very high order logic over the singleton of the empty set. After all, set theory permits endless iterations of the power set operation, while second-order logic permits only one iteration.
 
@@ -294,11 +294,11 @@ A structure $\mathfrak{A}$ is *second-order characterizable* if there is a secon
 **Example 5:** The following structures are second-order characterizable:
 
 1. Natural numbers: $(\mathbb{N},+,\cdot)$.
-2. Real numbers: $(\mathbb{R},+,\cdot,0,1)$.
-3. Complex numbers: $(\mathbb{C},+,\cdot,0,1)$.
-4. The first uncountable ordinal $(\omega_1,<)$.
-5. The level $(V_\kappa,\in)$ of the cumulative hierarchy, where *κ* is the first strongly inaccessible cardinal $>\omega$.
-6. The well-order $(\kappa,<)$ of the first weakly compact cardinal $>\omega$.
+1. Real numbers: $(\mathbb{R},+,\cdot,0,1)$.
+1. Complex numbers: $(\mathbb{C},+,\cdot,0,1)$.
+1. The first uncountable ordinal $(\omega_1,<)$.
+1. The level $(V_\kappa,\in)$ of the cumulative hierarchy, where *κ* is the first strongly inaccessible cardinal $>\omega$.
+1. The well-order $(\kappa,<)$ of the first weakly compact cardinal $>\omega$.
 
 Are *all* structures second-order characterizable? There are only countably many second-order sentences, hence only countably many (up to isomorphism) second-order characterizable structures. Therefore there are lots of structures of every infinite cardinality which are not second-order characterizable. However, it is not easy to give examples. One example is $(\kappa,<)$, where *κ* is the first measurable cardinal ($>\omega$). See §7.2 for an explanation. Another example is $(\mathbb{N},<,A)$, where *A* is the set of Gödel numbers of valid second-order sentences in the vocabulary of one binary relation. For an explanation, see §7.2. One may ask whether there is an example which arises from mathematical practice outside of mathematical logic. What about $(\mathbb{R},+,\times,<,A)$, where *A* is a Hamel basis (a basis for the vector space where the reals are the vectors, rationals are the scalars and vector addition is the usual addition of reals)? It is consistent, relative to the consistency of ZF that no such structure $(\mathbb{R},+,\times,<,A)$ is second-order characterizable (Hyttinen, Kangas, & Väänänen 2013)[^hyttinen-2013].
 
@@ -658,7 +658,7 @@ This highly non-trivial theorem is one of the corner stones of the study of seco
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-higher-order" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-higher-order/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-higher-order&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-higher-order/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-higher-order" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-higher-order/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-higher-order&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-higher-order/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

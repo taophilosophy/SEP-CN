@@ -17,8 +17,8 @@ In general structure, Kant’s model of the mind was the dominant model in the e
 Three ideas define the basic shape (‘cognitive architecture’) of Kant’s model and one its dominant method. They have all become part of the foundation of cognitive science.
 
 1. The mind is a complex set of abilities (functions). (As Meerbote 1989 and many others have observed, Kant held a functionalist view of the mind almost 200 years before functionalism was officially articulated in the 1960s by Hilary Putnam and others.)[^meerbote-1989]
-2. The functions crucial for mental, knowledge-generating activity are spatio-temporal processing of, and application of concepts to, sensory inputs. Cognition requires concepts as well as percepts.
-3. These functions are forms of what Kant called synthesis. Synthesis (and the unity in consciousness required for synthesis) are central to cognition.
+1. The functions crucial for mental, knowledge-generating activity are spatio-temporal processing of, and application of concepts to, sensory inputs. Cognition requires concepts as well as percepts.
+1. These functions are forms of what Kant called synthesis. Synthesis (and the unity in consciousness required for synthesis) are central to cognition.
 
 These three ideas are fundamental to most thinking about cognition now. Kant’s most important method, the transcendental method, is also at the heart of contemporary cognitive science.
 
@@ -184,7 +184,7 @@ With this, his deduction of the relational categories is complete and his defenc
 For Kant, consciousness being unified is a central feature of the mind, our kind of mind at any rate. In fact, being a single integrated group of experiences (roughly, one person’s experiences) requires two kinds of unity.
 
 1. The experiences must have a single common subject (A350); and,
-2. The consciousness that this subject has of represented objects and/or representations must be unified.
+1. The consciousness that this subject has of represented objects and/or representations must be unified.
 
 The first requirement may look trivial but it is not. For Hume, for example, what makes a group of experiences one person’s experiences is that they are associated with one another in an appropriate way (the so-called bundle theory), not that they have a common subject. The need for a subject arises from two straightforward considerations: representations not only represent something, they represent it to someone; and, representations are not given to us – to become a representation, sensory inputs must be processed by an integrated cognitive system. Kant may have been conscious of both these points, but beyond identifying the need, he had little to say about what the subject of experience might be like, so we will say no more about it. (We will, however, say something about what its consciousness of itself is like later.)
 
@@ -291,7 +291,7 @@ Kant generated the special treatment he needed by focussing first on reference t
 This is a remarkably penetrating claim; remember, the study of reference and semantics generally is usually thought to have begun only with Frege. Kant is anticipating two important theses about reference to self that next saw the light of day only 200 years later.
 
 1. In certain kinds of consciousness of self, one can be conscious of something as oneself without identifying it (or anything) as oneself via properties that one has ascribed to the thing (self-reference without identification) (Shoemaker 1968)[^shoemaker-1968],[^note-8] and,
-2. In such cases, first-person [indexicals](../i/indexicals.md) (I, me, my, mine) cannot be analysed out in favour of anything else, in particular anything descriptionlike (the essential indexical) (Perry 1979).
+1. In such cases, first-person [indexicals](../i/indexicals.md) (I, me, my, mine) cannot be analysed out in favour of anything else, in particular anything descriptionlike (the essential indexical) (Perry 1979).
 
 Was Kant actually aware of (1) and/or (2) or had he just stumbled across something that later philosophers recognized as significant?
 
@@ -391,7 +391,7 @@ In the past two decades alone, of the order of 45,000 new books and new editions
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

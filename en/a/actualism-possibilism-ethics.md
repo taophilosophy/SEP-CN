@@ -49,8 +49,8 @@ While possibilism itself remains a viable view in the literature, Harold Zellner
 Again, it would be best if Tom ⟨commutes to campus & teaches⟩, second best if he ⟨plays Cupid⟩, and worst if he ⟨commutes to campus & skips class⟩. Thus, the value of the act-sets may be ranked from best to worst as follows.
 
 1. $\langle A \mathbin{\&} B\rangle$
-2. $\langle C\rangle$
-3. $\langle A \mathbin{\&} {\sim}B\rangle$
+1. $\langle C\rangle$
+1. $\langle A \mathbin{\&} {\sim}B\rangle$
 
 Zellner points out that, since Tom would $\langle{\sim}B\rangle$ if he were to $\langle A\rangle$, the value of performing $\langle A\rangle$ is not uniquely optimific even though the value of performing $\langle A \mathbin{\&} B\rangle$ is uniquely optimific. Thus, in such cases, (U) combined with (ODC) still generates contradictions, even if each act is indexed to their respective times. Zellner argued that, to solve the problem, (U) should be rejected because it is inconsistent with a supposedly basic principle of inference, referred to as (NI), which holds that if an agent is obligated to perform $\langle A\rangle$ and her performing $\langle A\rangle$ entails her performing $\langle B\rangle$, then she is obligated to perform $\langle B\rangle$ (1972: 125). This rule is sometimes referred to as *Normative Inheritance* or as *Permissibility is Closed Under Implication*. It may be represented more formally in the Standard Deontic Logic system as (Feldman 1986: 41)[^feldman-1986]:
 
@@ -163,13 +163,13 @@ Both Holly Goldman (1976: 469–470)[^goldman-1976] and Christopher Woodard (200
 Suppose each option is equally *morally* good. However, the *prudential* value of the act-sets may be ranked from best to worst as follows.
 
 1. $\langle A \mathbin{\&} B\rangle$
-2. $\langle{\sim}A \mathbin{\&} {\sim}B\rangle$
-3. $\langle A \mathbin{\&} {\sim}B\rangle$
+1. $\langle{\sim}A \mathbin{\&} {\sim}B\rangle$
+1. $\langle A \mathbin{\&} {\sim}B\rangle$
 
 Again, the following counterfactuals are true.
 
 1. If Smith were to $\langle A\rangle$, she would $\langle{\sim}B\rangle$.
-2. If Smith were to $\langle{\sim}A\rangle$, she would $\langle{\sim}B\rangle$.
+1. If Smith were to $\langle{\sim}A\rangle$, she would $\langle{\sim}B\rangle$.
 
 Prudentially, what ought Smith to do? Woodard suggests that intuitively Smith prudentially ought to $\langle{\sim}A\rangle$, writing that it’s hard
 
@@ -280,9 +280,9 @@ Jackson and Pargetter (1986: 246–249) believe that incompatible prescriptions 
 By relativizing obligations to different sets of options, contextualist actualism is subject to the so-called lumping problem. This is the problem of lumping alternatives to an option *O* into a single alternative (not-*O*) (Wedgwood 2009 [Other Internet Resources, OIR]; Ross 2012; Cariani 2016)[^cariani-2016][^ross-2012]. Here is an example. Suppose that the following increasingly worse options are available to an agent *A*: ⟨go to work⟩, ⟨gamble at home⟩, ⟨kill someone at home⟩. Suppose furthermore that the following four counterfactuals are true.
 
 1. If *A* were to ⟨not go to work⟩, then *A* would ⟨kill someone at home⟩.
-2. If *A* were to ⟨not gamble at home⟩, then *A* would ⟨kill someone at home⟩.
-3. If *A* were to ⟨gamble at home⟩, then *A* would ⟨not kill someone at home⟩.
-4. If *A* were to ⟨go to work⟩, then *A* would ⟨not kill someone at home and would get valuable work done⟩.
+1. If *A* were to ⟨not gamble at home⟩, then *A* would ⟨kill someone at home⟩.
+1. If *A* were to ⟨gamble at home⟩, then *A* would ⟨not kill someone at home⟩.
+1. If *A* were to ⟨go to work⟩, then *A* would ⟨not kill someone at home and would get valuable work done⟩.
 
 In that case, what would happen if *A* were to ⟨gamble at home⟩ is better than what would happen if *A* were to ⟨not gamble at home⟩. For, if *A* were to ⟨not gamble at home⟩, then *A* would ⟨kill someone at home⟩. Now, when we consider *A*’s options to be ⟨gambling at home⟩ or ⟨not gambling at home⟩, contextualist actualism implies that *A* ought to ⟨gamble at home⟩. This should seem very implausible, even by actualists’ own lights, because what would actually happen if *A* were to ⟨go to work⟩ is better than what would happen if *A* were to make any other choice at the time in question. Those who find this result counterintuitive have suggested that an obligatory act *O* must have a higher value than all of the non-supererogatory options available to the agent, rather than only having a higher value than not-*O*. In response to this worry, Jackson and Pargetter can remind us that it is also true that *A* ought to ⟨go to work⟩ out of a different set options, viz. ⟨going to work⟩, ⟨gambling at home⟩, and ⟨killing someone at home⟩.
 
@@ -325,9 +325,9 @@ In *Traffic 2* Jones ⟨changes lanes and doesn’t accelerate⟩ at *t*. It see
 According to Goldman, the lesson to be gleamed from synchronic actualist-possibilist cases is this: In determining what we are obligated at *t* to do at *t*, we should not hold fixed facts about what we are freely doing at t. Moreover, such synchronic counterfactuals do not determine in any way what an agent is obligated to do at any time. Consequently, the kind of immediate act-set that is a candidate for being obligatory is the fully specific simultaneous act-set that is immediately available to Jones. A performable fully specific simultaneous act-set is one such that one cannot also perform any other act-set at the relevant time. Goldman (1978: 190)[^goldman-1978] calls such act-sets maximal conjunctive acts, but this entry will stick with the terminology of a *fully specific simultaneous act-set* in order to avoid ambiguation with other notions of act-sets at issue in this paper. Let’s suppose that the (immediate) fully specific simultaneous act-sets available to Jones are ranked from best to worst as follows.
 
 1. ⟨Don’t change lanes & don’t accelerate⟩
-2. ⟨Change lanes & accelerate⟩
-3. ⟨Change lanes & don’t accelerate⟩
-4. ⟨Don’t change lanes & accelerate⟩
+1. ⟨Change lanes & accelerate⟩
+1. ⟨Change lanes & don’t accelerate⟩
+1. ⟨Don’t change lanes & accelerate⟩
 
 According to Goldman, given options (1)–(4), Jones should obviously perform (1). Moreover, notice that *if* Jones were to perform (1), then the following synchronic counterfactual that is in fact true in *Traffic 2* would be false instead: “if Jones were to ⟨not accelerate⟩ at *t*, then at *t* Jones would ⟨change lanes⟩”. So, given the intuition that Jones is obligated to perform (1) and that doing so would alter the truth-value of certain synchronic counterfactuals, we should not hold fixed the truth-value of such synchronic counterfactuals when theorizing about an agent’s obligation to perform some immediate fully specific simultaneous act-set. To accommodate this judgment, Goldman’s (1978)[^goldman-1978] revised view incorporates a control condition over the truth-value of such synchronic counterfactuals.
 
@@ -350,7 +350,7 @@ According to (G+) Procrastinate is obligated at $t_1$ to perform an intentionall
 One might suspect that a modified version of (G\*1) that focuses exclusively upon decisions rather than overt bodily acts can handle synchronic actualist-possibilist cases, such as *Professor Procrastinate\**. But this isn’t so because it is possible for the following two counterfactuals to be true:
 
 1. If Procrastinate were to ⟨decide to accept the request⟩ at $t_1$, then she would ⟨decide to both accept the request & not comment⟩.
-2. If Procrastinate were to ⟨decide to both accept the request & comment⟩ at $t_1$, then she would ⟨accept the request & comment⟩.
+1. If Procrastinate were to ⟨decide to both accept the request & comment⟩ at $t_1$, then she would ⟨accept the request & comment⟩.
 
 Even though (i) is true, the best thing that Procrastinate can do involves ⟨deciding to accept the request⟩, viz. ⟨deciding to accept the request & commenting⟩ at $t_1$. This shows that whether we assess an agent’s obligations in terms of decisions or overt bodily acts, the acts that are to be directly assessed are fully specific simultaneous act-sets, which is precisely what (G+) accomplishes.
 
@@ -427,7 +427,7 @@ In this debate, a maximal option is simply understood as one that is not entaile
 To illustrate, suppose that hedonistic act-utilitarianism is true. To keep things simple, suppose that the maximal options available to an agent *S* are ⟨drink a Coke⟩, ⟨drink nothing while smiling⟩, ⟨drink nothing while frowning⟩, and ⟨drink a Pepsi⟩. Suppose furthermore that ⟨drinking a Coke⟩ would generate 5 hedons, ⟨drinking nothing while smiling⟩ would generate 1 hedon, ⟨drinking nothing while frowning⟩ would generate 0 hedons, and ⟨drinking a Pepsi⟩ would generate 10 dolors (or −10 hedons). The non-maximal options available to *S* include ⟨drinking a soda⟩ and ⟨drinking nothing⟩. Finally, suppose that the following counterfactuals are true.
 
 1. If *S* were to ⟨drink a soda⟩, *S* would ⟨drink a Pepsi⟩.
-2. If *S* were to ⟨drink nothing⟩, *S* would ⟨drink nothing while smiling⟩.
+1. If *S* were to ⟨drink nothing⟩, *S* would ⟨drink nothing while smiling⟩.
 
 According to omnism, whether it is permissible for *S* to ⟨drink a soda⟩ depends on whether ⟨drinking a soda⟩ would result in maximizing hedonic utility. Given the truth of (1), it wouldn’t, so omnism entails that ⟨drinking a soda⟩ is wrong. Likewise, according to omnism, whether it is permissible for *S* to ⟨drink a Coke⟩ depends on whether *S*’s ⟨drinking a Coke⟩ would result in maximizing hedonic utility. It does, so omnism entails that ⟨drinking a Coke⟩ is permissible (and obligatory).
 
@@ -469,7 +469,7 @@ The actualism/possibilism (and the maximalism/omnism) debate in ethics grew out 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=actualism-possibilism-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/actualism-possibilism-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=actualism-possibilism-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/actualism-possibilism-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=actualism-possibilism-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/actualism-possibilism-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=actualism-possibilism-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/actualism-possibilism-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -81,10 +81,10 @@ The original AAUP 1915 principles proclaimed that “It is, in short, not the ab
 Academic freedom in practice encompasses a variety of actors’ liberties against a variety of other actors. It would be entirely standard to describe all of the following as violations:
 
 1. A state prohibiting universities as institutions from having a particular department or center from offering classes on a particular subject, or conversely mandating instruction in a particular political position.
-2. A university regulation prohibiting professors from using a particular textbook in their class.
-3. A university department denying a professor reappointment on the grounds that their research findings contradict those of more senior or powerful members of the department.
-4. University administrators disallowing a department’s preferred faculty hire on grounds of the prospective hire’s political views.
-5. A state research funding agency prescribing the political conclusions that supported research must reach.
+1. A university regulation prohibiting professors from using a particular textbook in their class.
+1. A university department denying a professor reappointment on the grounds that their research findings contradict those of more senior or powerful members of the department.
+1. University administrators disallowing a department’s preferred faculty hire on grounds of the prospective hire’s political views.
+1. A state research funding agency prescribing the political conclusions that supported research must reach.
 
 That is, even before we reach any complicated cases at all, we find that academic freedom may reasonably be claimed by individual scholars, by universities as institutions, or by scholarly units within universities, *against* universities, scholarly units, or the state. In some of these cases, we might want to be able to name particular individual scholars as the actors violating other scholars’ freedom: the voting members of the department in (3), the dean, head, or provost in (4) who is also a member of the professoriate. Some of these core cases involve threats to a scholar’s employment, others do not. Some are freedoms claimed against the state, others are not.
 
@@ -242,7 +242,7 @@ The idea that words could threaten safety has come in for sustained criticism, o
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=academic-freedom" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/academic-freedom/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=academic-freedom&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/academic-freedom/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=academic-freedom" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/academic-freedom/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=academic-freedom&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/academic-freedom/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

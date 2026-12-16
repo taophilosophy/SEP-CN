@@ -67,13 +67,13 @@ So, in the context of the Turing test, “being subject to the Lucas-Penrose con
 To make the argument more precise, we can write it as follows:
 
 1. Let C be a digital computer.
-2. Since C is subject to the Lucas-Penrose constraint, there is an “unanswerable” question q for C.
-3. If an entity, E, is not subject to the Lucas-Penrose constraint, then there are no “unanswerable” questions for E.
-4. The human intellect is not subject to the Lucas-Penrose constraint.
-5. Thus, there are no “unanswerable” questions for the human intellect.
-6. The question q is therefore “answerable” to the human intellect.
-7. By asking question q, a human could determine if the responder is a computer or a human.
-8. Thus C may fail the Turing test.
+1. Since C is subject to the Lucas-Penrose constraint, there is an “unanswerable” question q for C.
+1. If an entity, E, is not subject to the Lucas-Penrose constraint, then there are no “unanswerable” questions for E.
+1. The human intellect is not subject to the Lucas-Penrose constraint.
+1. Thus, there are no “unanswerable” questions for the human intellect.
+1. The question q is therefore “answerable” to the human intellect.
+1. By asking question q, a human could determine if the responder is a computer or a human.
+1. Thus C may fail the Turing test.
 
 Once the argument is laid out as above, it becomes clear that premise (3) should be challenged. Putting that aside, we note that one interpretation of Turing’s “short” reply is that claim (4) is merely asserted—without any kind of proof. The “short” reply then leads us to examine whether humans are free from the Lucas-Penrose constraint.
 
@@ -81,7 +81,7 @@ If humans are subject to the Lucas-Penrose constraint then the constraint does n
 
 However, there remains a question as to whether being free from the constraint is necessary for the capacity to think. It may be that the Turing test is too strict. Since, by hypothesis, we are free from the Lucas-Penrose constraint, we are, in some sense, too good at asking and answering questions. Suppose there is a thinking entity that is subject to the Lucas-Penrose constraint. By an argument analogous to the one above, it can fail the Turing test. Thus, an entity which can think would fail the Turing test.
 
-We can respond to this concern by noting that the construction of questions suggested by the results from mathematical logic—Gödel, Turing, etc.—are extremely complicated, and require extremely detailed information about the language and internal programming of the digital computer (which, of course, is not available to the interrogators in the Imitation Game). At the very least, much more argument is required to overthrow the view that the Turing Test could remain a very high quality statistical test for the presence of mind and intelligence even if digital computers differ from human beings in being subject to the Lucas-Penrose constraint. (See Bowie 1982, Dietrich 1994, Feferman 1996, Abramson 2008, and Section 6.3 of the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md), for further discussion.)
+We can respond to this concern by noting that the construction of questions suggested by the results from mathematical logic—Gödel, Turing, etc.—are extremely complicated, and require extremely detailed information about the language and internal programming of the digital computer (which, of course, is not available to the interrogators in the Imitation Game). At the very least, much more argument is required to overthrow the view that the Turing Test could remain a very high quality statistical test for the presence of mind and intelligence even if digital computers differ from human beings in being subject to the Lucas-Penrose constraint. (See Bowie 1982, Dietrich 1994, Feferman 1996, Abramson 2008, and Section 6.3 of the entry on [Gödel’s incompleteness theorems](../g/goedel-incompleteness.md#GdeArgAgaMec), for further discussion.)[^abramson-2008][^bowie-1982][^dietrich-1994][^feferman-1996]
 
 ### 2.4 The Argument from Consciousness
 
@@ -274,15 +274,15 @@ Kulikov (2020)[^kulikov-2020] suggests that there is value in considering Prefer
 Perhaps the best known attack on the suggestion that The Turing Test provides an appropriate research goal for AI is due to Hayes and Ford (1995). Among the controversial claims that Hayes and Ford make, there are at least the following:
 
 1. Turing suggested the imitation game as a definite goal for program of research.
-2. Turing intended The Turing Test to be a gender test rather than a species test.
-3. The task of trying to make a machine that is successful in The Turing Test is so extremely difficult that no one could seriously adopt the creation of such a machine as a research goal.
-4. The Turing Test suffers from the basic design flaw that it sets out to confirm a “null hypothesis”, viz. that there is no difference in behavior between certain machines and humans.
-5. No null effect experiment can provide an adequate criterion for intelligence, since the question can always arise that the judges did not look hard enough (and did not raise the right kinds of questions). But, if this question is left open, then there is no stable endpoint of enquiry.
-6. Null effect experiments cannot measure anything: The Turing Test can only test for complete success. (“A man who failed to seem feminine in 10% of what he said would almost always fail the Imitation game.”)
-7. The Turing Test is really a test of the ability of the human species to discriminate its members from human imposters. (“The gender test … is a test of making a mechanical transvestite.”)
-8. The Turing Test is circular: what it fails to detect cannot be “intelligence” or“humanity”, since many humans would fail The Turing Test. Indeed, “since one of the players must be judged to be a machine, half the human population would fail the species test”.
-9. The perspective of The Turing Test is arrogant and parochial: it mistakenly assumes that we can understand human cognition without first obtaining a firm grasp of the basic principles of cognition.
-10. The Turing Test does not admit of weaker, different, or even stronger forms of intelligence than those deemed human.
+1. Turing intended The Turing Test to be a gender test rather than a species test.
+1. The task of trying to make a machine that is successful in The Turing Test is so extremely difficult that no one could seriously adopt the creation of such a machine as a research goal.
+1. The Turing Test suffers from the basic design flaw that it sets out to confirm a “null hypothesis”, viz. that there is no difference in behavior between certain machines and humans.
+1. No null effect experiment can provide an adequate criterion for intelligence, since the question can always arise that the judges did not look hard enough (and did not raise the right kinds of questions). But, if this question is left open, then there is no stable endpoint of enquiry.
+1. Null effect experiments cannot measure anything: The Turing Test can only test for complete success. (“A man who failed to seem feminine in 10% of what he said would almost always fail the Imitation game.”)
+1. The Turing Test is really a test of the ability of the human species to discriminate its members from human imposters. (“The gender test … is a test of making a mechanical transvestite.”)
+1. The Turing Test is circular: what it fails to detect cannot be “intelligence” or“humanity”, since many humans would fail The Turing Test. Indeed, “since one of the players must be judged to be a machine, half the human population would fail the species test”.
+1. The perspective of The Turing Test is arrogant and parochial: it mistakenly assumes that we can understand human cognition without first obtaining a firm grasp of the basic principles of cognition.
+1. The Turing Test does not admit of weaker, different, or even stronger forms of intelligence than those deemed human.
 
 Some of these claims seem straightforwardly incorrect. Consider (h), for example. In what sense can it be claimed that 50% of the human population would fail “the species test”? If “the species test” requires the interrogator to decide which of two people is a machine, why should it be thought that the verdict of the interrogator has any consequences for the assessment of the intelligence of the person who is judged to be a machine? (Remember, too, that one of the conditions for “the species test”—as it is originally described by Hayes and Ford—is that one of the contestants *is* a machine. While the machine can “demonstrate” its intelligence by winning the imitation game, a person cannot “demonstrate” their lack of intelligence by failing to win.)
 
@@ -320,7 +320,7 @@ And there are radically different views about the most likely paths to building 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=turing-test" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/turing-test/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=turing-test&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/turing-test/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=turing-test" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/turing-test/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=turing-test&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/turing-test/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -482,7 +482,7 @@ We would like to acknowledge the help of the editors of the *Encyclopedia*, Jose
 
 [^moor-2001]: –––, 2001, “The Status and Future of the Turing Test,” *Minds and Machines*, 11: 77–93.
 
-[^turing-test-2003]: ___, ed., 2003 *The Turing Test: The Elusive Standard of Artificial Intelligence* Dordrecht: Springer.
+[^turing-test-2003]: \_\_\_, ed., 2003 *The Turing Test: The Elusive Standard of Artificial Intelligence* Dordrecht: Springer.
 
 [^neufeld-2020a]: Neufeld, E. and Finnestad, S., 2020a, “In Defense of the Turing Test,” *AI and Society* 35: 819–27.
 

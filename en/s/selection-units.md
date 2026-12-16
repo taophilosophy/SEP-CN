@@ -276,8 +276,10 @@ Lande, Arnold, and Wade, all at University of Chicago, found that evolution by s
 
 > across an entire metapopulation, $\textrm{CovTotal}(z, w[z])$, can be partitioned into two components (Price 1972)[^price-1972]:
 >
+>
 > 1. average individual selection within populations, $\textrm{CovIndividual}(z,w[z]) = \Sigma j\textrm{Cov}j(z, w[z])/T$; and
-> 2. group selection among populations, $\textrm{CovGroup}(Z, W[Z])$.
+> 1. group selection among populations, $\textrm{CovGroup}(Z, W[Z])$.
+>
 >
 > This simple partitioning gave us a method for empirically comparing the relative strengths of individual and group selection. (Wade 2016: 88)[^wade-2016][^wade-2016-2]
 
@@ -587,7 +589,7 @@ Thus, there is a variety of philosophical and biological approaches to analyzing
 The clearest issues of interest emerging from these studies seem to be:
 
 1. that the introduction of the “reproducer” as an expansive concept of replicator was a major innovation (see Griesemer 1998, 2000c, 2003, 2005, with Godfrey Smith introducing a variation on this in 2009, 2016)[^griesemer-1998][^griesemer-2000c][^griesemer-2003][^griesemer-2005];
-2. the multilevel dynamics claimed to be appropriate in the “Evolutionary Transitions in Individuality” (ETI) tradition, (although the validity of these claims is under challenge), which focus on reproduction of the higher-level entity in coordination with suppression of its lower-level entity parts, seem not to be broadly applicable to multilevel evolution in general; to treat them as such introduces confusion into the debates about the units of selection, as we see in the following section on holobiont evolution.
+1. the multilevel dynamics claimed to be appropriate in the “Evolutionary Transitions in Individuality” (ETI) tradition, (although the validity of these claims is under challenge), which focus on reproduction of the higher-level entity in coordination with suppression of its lower-level entity parts, seem not to be broadly applicable to multilevel evolution in general; to treat them as such introduces confusion into the debates about the units of selection, as we see in the following section on holobiont evolution.
 
 ### 4.6 Holobionts, and Demibionts
 
@@ -689,7 +691,7 @@ We should not treat different answers as competitors if they are answering diffe
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=selection-units" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/selection-units/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=selection-units&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/selection-units/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=selection-units" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/selection-units/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=selection-units&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/selection-units/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

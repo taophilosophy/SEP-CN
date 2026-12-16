@@ -109,10 +109,11 @@ Finally, some epistemological theories are in conflict with CP.[^note-10] Robert
 
 > *S* knows that *p* *iff*:
 >
+>
 > 1. *S* believes *p*;
-> 2. *p* is true;
-> 3. if *p* were true, *S* would believe *p*;
-> 4. if *p* were not true, *S* would not believe *p*.
+> 1. *p* is true;
+> 1. if *p* were true, *S* would believe *p*;
+> 1. if *p* were not true, *S* would not believe *p*.
 
 Nozick called his account a “tracking” account of knowledge because whenever *S* knows that $p, S$’s beliefs track *p*. Think of a guided missile *tracking* its target. If the target were to move left, the missile would move left. If the target were not to move left, the missile would not move left. According to the tracking account of knowledge our beliefs must track the truth if we are to have knowledge.
 
@@ -187,15 +188,15 @@ The Pyrrhonian use of the three modes of Agrippa in order to induce suspension o
 Before presenting a reconstruction of Agrippa’s trilemma we need to introduce some definitions. Let’s say that a belief is *inferentially justified* if and only if it is justified (at least in part) in virtue of its relations to other beliefs. A *justified basic belief*, by contrast, is a belief that is justified but not in virtue of its relations to other beliefs. An *inferential chain* is a set of beliefs such that every member of the set is allegedly related to at least one other member by the relation “is justified by”. Agrippa’s trilemma, then, can be presented thus:
 
 1. If a belief is justified, then it is either a basic justified belief or an inferentially justified belief.
-2. There are no basic justified beliefs.
+1. There are no basic justified beliefs.
 
 Therefore,
 
 1. If a belief is justified, then it is justified in virtue of belonging to an inferential chain.
-2. All inferential chains are such that either (a) they contain an infinite number of beliefs; or (b) they contain circles; or (c) they contain beliefs that are not justified.
-3. No belief is justified in virtue of belonging to an infinite inferential chain.
-4. No belief is justified in virtue of belonging to a circular inferential chain.
-5. No belief is justified in virtue of belonging to an inferential chain that contains unjustified beliefs.
+1. All inferential chains are such that either (a) they contain an infinite number of beliefs; or (b) they contain circles; or (c) they contain beliefs that are not justified.
+1. No belief is justified in virtue of belonging to an infinite inferential chain.
+1. No belief is justified in virtue of belonging to a circular inferential chain.
+1. No belief is justified in virtue of belonging to an inferential chain that contains unjustified beliefs.
 
 Therefore,
 
@@ -271,7 +272,7 @@ Perhaps the most interesting recent development in relation to Pyrrhonian Skepti
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/skepticism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=skepticism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/skepticism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=skepticism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/skepticism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=skepticism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/skepticism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

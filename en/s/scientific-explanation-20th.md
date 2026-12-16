@@ -151,8 +151,8 @@ $$P(B\mid A.C_i) \ne P(B\mid A.C_i.D_k).$$
 On the *SR* model, an explanation of why some member *x* of the class characterized by attribute $A$ has attribute $B$ consists of the following information:
 
 1. The prior probability of $B$ within $A$: $P(B\mid A) = p$.
-2. A homogeneous partition of *A* with respect to *B*, ($A.C_1,\ldots ,A.C_n)$, together with the probability of *B* within each cell of the partition: $P(B\mid A.C_i) = p_i$ and
-3. The cell of the partition to which *x* belongs.
+1. A homogeneous partition of *A* with respect to *B*, ($A.C_1,\ldots ,A.C_n)$, together with the probability of *B* within each cell of the partition: $P(B\mid A.C_i) = p_i$ and
+1. The cell of the partition to which *x* belongs.
 
 To employ one of Salmon’s examples, suppose we want to construct an *SR* explanation of why *x* who has a strep infection = *S*, recovers quickly = *Q*. Let $T(-T)$ according to whether *x* is (is not) treated with penicillin, and $R(-R)$ = according to whether *x* has a penicillin-resistant strain. Assume for the sake of argument that no other factors are relevant to quick recovery. There are four possible combinations of these properties: $T.R,$ $-T.R,$ $T.{-R},$ ${-T}.{-R},$ but let us assume that
 
@@ -346,7 +346,7 @@ A closely related point is that at least some of the models described above impo
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-explanation-20th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-explanation-20th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-explanation-20th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-explanation-20th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=scientific-explanation-20th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/scientific-explanation-20th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=scientific-explanation-20th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/scientific-explanation-20th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

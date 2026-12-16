@@ -217,13 +217,13 @@ Fodor and Pylyshyn’s argument hinges on the distinction between *eliminative c
 Building on Aydede’s (2015)[^aydede-2015] discussion, we may reconstruct Fodor and Pylyshyn’s argument like so:
 
 1. Representational mental states and processes exist. An explanatorily adequate account of cognition should acknowledge these states and processes.
-2. The representational states and processes that figure in high-level cognition have certain fundamental properties: thought is *productive* and *systematic*; inferential thinking is *systematic*. The states and processes have these properties as a matter of *nomic necessity*: it is a psychological law that they have the properties.
-3. A theory of mental computation is explanatorily adequate only if it explains the nomic necessity of systematicity and productivity.
-4. The only way to explain the nomic necessity of systematicity and productivity is to postulate that high-level cognition instantiates computation over mental symbols with a compositional semantics. Specifically, we must accept RTT+COMP.
-5. Either a connectionist theory endorses RTT+COMP or it does not.
-6. If it does, then it is a version of implementationist connectionism.
-7. If it does not, then it is a version of eliminative connectionism. As per (iv), it does not explain productivity and systematicity. As per (iii), it is not explanatorily adequate.
-8. **Conclusion**: Eliminative connectionist theories are not explanatorily adequate.
+1. The representational states and processes that figure in high-level cognition have certain fundamental properties: thought is *productive* and *systematic*; inferential thinking is *systematic*. The states and processes have these properties as a matter of *nomic necessity*: it is a psychological law that they have the properties.
+1. A theory of mental computation is explanatorily adequate only if it explains the nomic necessity of systematicity and productivity.
+1. The only way to explain the nomic necessity of systematicity and productivity is to postulate that high-level cognition instantiates computation over mental symbols with a compositional semantics. Specifically, we must accept RTT+COMP.
+1. Either a connectionist theory endorses RTT+COMP or it does not.
+1. If it does, then it is a version of implementationist connectionism.
+1. If it does not, then it is a version of eliminative connectionism. As per (iv), it does not explain productivity and systematicity. As per (iii), it is not explanatorily adequate.
+1. **Conclusion**: Eliminative connectionist theories are not explanatorily adequate.
 
 The argument does *not* say that neural networks are unable to model systematicity. One can certainly build a neural network that is systematic. For example, one might build a neural network that can represent that John loves Mary only if it can represent that Mary loves John. The problem is that one might just as well build a neural network that can represent that John loves Mary but cannot represent that Mary loves John. Hence, nothing about the connectionist framework *per se* guarantees systematicity. For that reason, the framework does not explain the nomic necessity of systematicity. It does not explain why all the minds we find are systematic. In contrast, the classical framework mandates systematicity, and so it explains the nomic necessity of systematicity. The only apparent recourse for connectionists is to adopt the classical explanation, thereby becoming implementationist rather than eliminative connectionists.
 
@@ -308,7 +308,7 @@ LOTH is neutral as to the naturalization of intentionality. An LOT theorist migh
 The task of elucidating “*X* *A*’s that *p*” in naturalistically acceptable terms factors into two sub-tasks (Field 2001: 33)[^field-2001]:
 
 1. Explain in naturalistically acceptable terms what it is to bear psychological relation *A*\* to mental representation *S*.
-2. Explain in naturalistically acceptable terms what it is for mental representation *S* to mean that *p*.
+1. Explain in naturalistically acceptable terms what it is for mental representation *S* to mean that *p*.
 
 As we have seen, functionalism helps with (a). Moreover, COMP provides a blueprint for tackling (b). We can first delineate a compositional semantics describing how *S*’s meaning depends upon semantic properties of its component words and upon the compositional import of the constituency structure into which those words are arranged. We can then explain in naturalistically acceptable terms why the component words have the semantic properties that they have and why the constituency structure has the compositional import that it has.
 
@@ -368,7 +368,7 @@ No one has yet provided an individuative scheme for Mentalese that commands wide
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=language-thought" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/language-thought/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=language-thought&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/language-thought/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=language-thought" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/language-thought/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=language-thought&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/language-thought/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

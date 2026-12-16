@@ -27,38 +27,38 @@ Despite his peregrinatory life spent in historically turbulent times and areas, 
 Avicenna wrote in different genres, but his major innovation was the development of the *summa philosophiae*, a comprehensive work that included all parts of philosophy as classified in the late antique Alexandrian and early Islamic tradition (cited above). This was due as much to his own philosophical training, which followed this curriculum, as to the earliest commissions he received while still in Bukhara for works that would encompass all philosophy; but then these commissions inevitably reflect the broad philosophical culture of the period that viewed science and philosophy as an integral whole. Already in his very first philosophical treatise, *Compendium on the Soul*, which Avicenna dedicated to the Samanid ruler, as noted above, he presented the theoretical knowledge (the intelligible forms) to be acquired by the rational soul precisely as classified in the philosophical curriculum (Gutas 2014a, 6–8)[^gutas-2014a], and with his second work, the *Philosophy* commissioned by ʿArūḍī, he fleshed out this outline into the first scholastic philosophical compendium or summa. He went on to write seven more such summae in his career, ranging in length from a sixty-page booklet (*Elements of Philosophy*, *ʿUyūn al-ḥikma*, GS 3), written earlier in his career, to the monumental *The Cure* (*al-Shifāʾ*), in his middle period. It runs to twenty-two large volumes in the Cairo edition (1952–83), and its contents exhibit all the parts of philosophy in the Aristotelian tradition which they reproduce, revise, adjust, expand, and re-present, as follows (the most recent critical editions and translations for each title are added in parentheses):
 
 1. Logic
-2. Eisagoge (Porphyry’s *Eisagoge* (Di Vincenzo 2021))
-3. Categories (Aristotle’s *Categories*)
-4. On interpretation (Aristotle’s *De interpretatione*)
-5. Syllogism (Aristotle’s *Prior Analytics*)
-6. Demonstration (Aristotle’s *Posterior Analytics*)
-7. Dialectic (Aristotle’s *Topics*)
-8. Sophistics (Aristotle’s *Sophistical Refutations*)
-9. Rhetoric (Aristotle’s *Rhetoric*)
-10. Poetics (Aristotle’s *Poetics*).
-11. Theoretical Philosophy
-12. Physics
-13. On nature (Aristotle’s *Physics* (McGinnis 2009)[^mcginnis-2009])
-14. On the heavens (Aristotle’s *De caelo*)
-15. On coming to be and passing away (Aristotle’s *De generatione et corruptione*)
-16. Mineralogy (Aristotle’s *Meteorology* IV)
-17. Meteorology (Aristotle’s *Meteorology* I–III)
-18. On the soul (Aristotle’s *De anima* (Alpina 2021, pp. 190–238)[^alpina-2021])
-19. Botany (*De plantis* by Nicolaus of Damascus)
-20. Zoology (Aristotle’s *History, Parts*, and *Generation of Animals*)
-21. Mathematics
-22. Geometry (Euclid’s *Elements*)
-23. Arithmetic (Nicomachus of Gerasa, Diophantus, Euclid, Thābit b. Qurra, and others)
-24. Music (mostly Ptolemy’s *Harmonics* with other material)
-25. Astronomy (Ptolemy’s *Almagest*, with an original addendum (Nikfahm-Khubravan 2025)[^nikfahm-khubravan-2025])
-26. *Ilāhiyyāt* / Metaphysics
-27. Universal Science: the study of being as being, first philosophy, natural theology (Aristotle’s *Metaphysics* (Bertolacci 2006, 2007)[^bertolacci-2006][^bertolacci-2007])
-28. Metaphysics of the Rational Soul (phenomena of religious and paranormal life studied as functions of the rational soul)
-29. Practical Philosophy
-30. Prophetic legislation as the basis for the three parts of practical philosophy
-31. Politics (prescriptions by the prophet legislator for public administration and political ruler to succeed him; [Plato’s and Aristotle’s books on politics])
-32. Household management (prescriptions of the prophet legislator for family law; [Bryson’s *Oikonomikos* and related books by others])
-33. Ethics (as legislated by a caliph; [Aristotle’s *Nicomachean Ethics*])[^note-5]
+1. Eisagoge (Porphyry’s *Eisagoge* (Di Vincenzo 2021))
+1. Categories (Aristotle’s *Categories*)
+1. On interpretation (Aristotle’s *De interpretatione*)
+1. Syllogism (Aristotle’s *Prior Analytics*)
+1. Demonstration (Aristotle’s *Posterior Analytics*)
+1. Dialectic (Aristotle’s *Topics*)
+1. Sophistics (Aristotle’s *Sophistical Refutations*)
+1. Rhetoric (Aristotle’s *Rhetoric*)
+1. Poetics (Aristotle’s *Poetics*).
+1. Theoretical Philosophy
+1. Physics
+1. On nature (Aristotle’s *Physics* (McGinnis 2009)[^mcginnis-2009])
+1. On the heavens (Aristotle’s *De caelo*)
+1. On coming to be and passing away (Aristotle’s *De generatione et corruptione*)
+1. Mineralogy (Aristotle’s *Meteorology* IV)
+1. Meteorology (Aristotle’s *Meteorology* I–III)
+1. On the soul (Aristotle’s *De anima* (Alpina 2021, pp. 190–238)[^alpina-2021])
+1. Botany (*De plantis* by Nicolaus of Damascus)
+1. Zoology (Aristotle’s *History, Parts*, and *Generation of Animals*)
+1. Mathematics
+1. Geometry (Euclid’s *Elements*)
+1. Arithmetic (Nicomachus of Gerasa, Diophantus, Euclid, Thābit b. Qurra, and others)
+1. Music (mostly Ptolemy’s *Harmonics* with other material)
+1. Astronomy (Ptolemy’s *Almagest*, with an original addendum (Nikfahm-Khubravan 2025)[^nikfahm-khubravan-2025])
+1. *Ilāhiyyāt* / Metaphysics
+1. Universal Science: the study of being as being, first philosophy, natural theology (Aristotle’s *Metaphysics* (Bertolacci 2006, 2007)[^bertolacci-2006][^bertolacci-2007])
+1. Metaphysics of the Rational Soul (phenomena of religious and paranormal life studied as functions of the rational soul)
+1. Practical Philosophy
+1. Prophetic legislation as the basis for the three parts of practical philosophy
+1. Politics (prescriptions by the prophet legislator for public administration and political ruler to succeed him; [Plato’s and Aristotle’s books on politics])
+1. Household management (prescriptions of the prophet legislator for family law; [Bryson’s *Oikonomikos* and related books by others])
+1. Ethics (as legislated by a caliph; [Aristotle’s *Nicomachean Ethics*])[^note-5]
 
 Avicenna did not treat all of these subjects in each one of his summae, but he varied their contents and emphasis depending on the specific purpose for which he composed them. He developed a style of supple Arabic expository prose, complete with technical philosophical terminology, that remained standard thenceforth (his philosophical vocabulary is collected in Goichon 1938, 1939)[^goichon-1938][^goichon-1939]. After *The Cure*, he was asked to write a brief exposition of the philosophical subjects, which he did by collecting and putting together—at times even splicing together—material from his earlier writings and produced *The Salvation* (*al-Najāt*, GS 6). He did the same, in Persian this time, for his patron the Kakuyid ʿAlāʾ-ad-Dawla, the *Philosophy for ʿAlāʾ* (*Dāneshnāme-ye ʿAlāʾī*, GS 7). In both of these books he left out the mathematical sciences and the subjects of practical philosophy, only the former of which was later supplemented by Jūzjānī, first in Arabic and then in Persian, on the basis of earlier writings by Avicenna.
 
@@ -173,7 +173,7 @@ Apart from the references in the text, the bibliography also lists several recen
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-sina/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-sina&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-sina/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ibn-sina" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ibn-sina/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ibn-sina&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ibn-sina/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

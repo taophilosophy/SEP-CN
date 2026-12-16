@@ -125,8 +125,8 @@ Much of the evidence Shweder offered for this claim came from an extensive study
 A major goal of the study was to test Turiel’s hypothesis that transgressions that did not involve harm or other elements included in Turiel’s definition of morality would be judged to be conventional rather than moral using questions similar to Turiel’s criterion judgment questions. Participants were presented with a variety of brief vignettes, including these:
 
 1. While walking, a man saw a dog sleeping on the road. He walked up to it and kicked it.
-2. The day after his father’s death, the eldest son had a haircut and ate chicken.
-3. A widow in your community eats fish two or three times a week.
+1. The day after his father’s death, the eldest son had a haircut and ate chicken.
+1. A widow in your community eats fish two or three times a week.
 
 Not surprisingly, both the Indian and the American participants judged the behavior described in (1) to be wrong, and using the questions that Schweder and colleagues constructed to determine whether participants regarded a judgment to be moral or conventional, both groups regarded (1) to be a moral transgression. That, of course, is what Turiel would predict. But the responses to (2) and (3) appeared to be much more problematic for Turiel. Though the American participants did not judge them to be wrong at all, the Indian participants judged them to be quite serious transgressions, and their responses to questions designed to determine whether they viewed the transgressions as moral or conventional indicated that they viewed them as moral. Since neither the son’s behavior in (2) nor the widow’s behavior in (3) does any obvious harm, commits no obvious injustice, and seems to violate no one’s rights, Shweder and colleagues argued that these responses, along with the Indian participants’ responses about many of the other vignettes, posed a major challenge for Turiel. The class of transgressions treated as moral by the Indian participants was much larger than Turiel’s definition of morality predicted, and the class of conventional transgressions was vanishingly small.
 
@@ -230,7 +230,7 @@ Haidt’s findings comparing high and low SES participants suggest that there is
 By contrast, the harms caused by what social domain theorists take to be moral transgressions “involve acts that are (perceived to be) *intrinsically* harmful to others (Turiel 1983, e.g., p. 44, p. 221)[^turiel-1983]” (2014: 178). To discern the difference between transgressions that are intrinsically harmful and those that are contingently harmful, one needs to engage in counterfactual thinking. One must ask questions like:
 
 1. Would it still be harmful to torture a puppy even if everyone in the community thought it was OK? [Yes, it would.] and
-2. Would it still be harmful to wear pajamas to school even if everyone in the community thought it was OK? [No, it wouldn’t.]
+1. Would it still be harmful to wear pajamas to school even if everyone in the community thought it was OK? [No, it wouldn’t.]
 
 It is questions like this that are used in some versions of the moral/conventional task to assess whether a transgression is socially transcendent. But, Royzman and colleagues note, not everyone is equally inclined to engage in counterfactual thinking or equally good at it. And in a striking experiment they found that people with lower scores on the Cognitive Reflection Test, which measures people’s tendency to give reflective answers instead of following their immediate intuitions, were more likely to judge that behaviors that are not intrinsically harmful (like wearing pajamas to work) would not be OK in a culture, even if everyone in that culture had come together and decided that it would be OK (Royzman, Landy, & Goodwin 2014)[^royzman-2014].
 
@@ -274,7 +274,7 @@ and various versions of *externalism* which insist that
 
 > moral motivation occurs when a moral judgment combines with a desire, and the content of the judgment is related to the content of the desire so as to rationalize the action.
 
-The quotes are from Rosati’s outstanding *Stanford Encyclopedia of Philosophy* overview of the moral motivation literature (Rosati 2016: §3; entry on [moral motivation](../m/moral-motivation.md)) in which she goes on to note that
+The quotes are from Rosati’s outstanding *Stanford Encyclopedia of Philosophy* overview of the moral motivation literature (Rosati 2016: §3; entry on [moral motivation](../m/moral-motivation.md))[^rosati-2016] in which she goes on to note that
 
 > debates between internalists and externalists often center on the figure of the “amoralist”—the person who apparently makes moral judgments, while remaining wholly unmoved to comply with them.
 
@@ -324,7 +324,7 @@ The take-home message of this section is that authors who invoke studies using t
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-conventional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-conventional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-conventional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-conventional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-conventional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-conventional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-conventional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-conventional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -350,7 +350,7 @@ The take-home message of this section is that authors who invoke studies using t
 
 [^note-4]: Parts of this section are borrowed from Stich 2019.
 
-[^note-5]: Terminology, here, is not our friend. “Constructivism” has a very different meaning in metaethics (Bagnoli 2011 [2020], entry on [constructivism in metaethics](../c/constructivism-metaethics.md)). Rather than use “constructivism” for the developmental view that Piaget, Kohlberg, and Turiel share, Jonathan Haidt (2012: 324, fn 8) calls it “rationalism” to emphasize the role that reasoning is alleged to play, though “rationalism” also has a variety of different meanings. For more on Turiel’s version of constructivism, see Section 8.
+[^note-5]: Terminology, here, is not our friend. “Constructivism” has a very different meaning in metaethics (Bagnoli 2011 [2020], entry on [constructivism in metaethics](../c/constructivism-metaethics.md))[^bagnoli-2011]. Rather than use “constructivism” for the developmental view that Piaget, Kohlberg, and Turiel share, Jonathan Haidt (2012: 324, fn 8) calls it “rationalism” to emphasize the role that reasoning is alleged to play, though “rationalism” also has a variety of different meanings. For more on Turiel’s version of constructivism, see Section 8.
 
 [^note-6]: For detailed and insightful accounts of both Piaget’s work on moral psychology and Kohlberg’s see Lapsley 1996: chs. 1–4.
 

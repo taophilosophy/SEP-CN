@@ -51,8 +51,8 @@ Most of the philosophical applications of intrinsicality are independent of its 
 In addition to the “global” concept of a property being intrinsic, there is a “local” concept of something having a property in an intrinsic fashion (see Humberstone 1996, p. 206)[^humberstone-1996]. For each of Lewis’s characterisations concerning the concept of an intrinsic property quoted in section 1.1, there is a corresponding characterisation for the concept of a thing having a property in an intrinsic fashion. These are:
 
 1. $x$ has $F$ in an intrinsic fashion iff a sentence ascribing $F$ to $x$ is entirely about that thing.
-2. $x$ has $F$ in an intrinsic fashion iff $x$ has $F$ in virtue of how $x$ itself, and nothing else, is.
-3. $x$ has $F$ in an intrinsic fashion iff every duplicate of $x$ has $F$.
+1. $x$ has $F$ in an intrinsic fashion iff $x$ has $F$ in virtue of how $x$ itself, and nothing else, is.
+1. $x$ has $F$ in an intrinsic fashion iff every duplicate of $x$ has $F$.
 
 It follows from at least the third of these characterisations that something can have an extrinsic property in an intrinsic fashion. For example, since every duplicate of a piece of tin has the property of being made of tin, every duplicate of a piece of tin also has the extrinsic property of being either made of tin or married. As a result, it follows from the third characterisation that each piece of tin has the property of being either made of tin or married in an intrinsic fashion, despite this property being extrinsic.
 
@@ -249,9 +249,9 @@ The major problem with this analysis is that the ‘if’ direction of the bicon
 One might try to deal with this problem by adding extra modal conditions to the above account. Say that a property $F$ is *independent of accompaniment* iff the following four conditions (taken from Langton and Lewis 1998)[^langton-1998] are met:
 
 1. Possibly, there exists a lonely $F$
-2. Possibly, there exists a lonely non-$F$
-3. Possibly, there exists an accompanied (i.e. not lonely) $F$
-4. Possibly, there exists an accompanied non-$F$
+1. Possibly, there exists a lonely non-$F$
+1. Possibly, there exists an accompanied (i.e. not lonely) $F$
+1. Possibly, there exists an accompanied non-$F$
 
 At first glance, if $F$ is intrinsic, then whether or not an object has $F$ should not depend on whether it is lonely. If this is right, then all four of these conditions should be satisfied. We might therefore try to give the following broadly logical analysis: $F$ is intrinsic iff $F$ is independent of accompaniment.
 
@@ -376,7 +376,7 @@ Secondly, they say a property is *basic intrinsic* iff it is non-disjunctive, is
 The last step of their account is in a form that requires Lewis’s concretist theory of possible worlds. The last step in a form suitable for a typical abstractionist theory of possible worlds is instead:
 
 1. $x$ at $u$ is a duplicate of $y$ at $v$ iff, for any basic intrinsic property $P, x$ has $P$ at $u$ iff $y$ has $P$ at $v$; and
-2. $F$ is intrinsic iff, for any $x$ and $y$, and for any possible worlds $u$ and $v$ such that $x$ at $u$ is a duplicate of $y$ at $v, x$ has $F$ at $u$ iff $y$ has $F$ at $v$.
+1. $F$ is intrinsic iff, for any $x$ and $y$, and for any possible worlds $u$ and $v$ such that $x$ at $u$ is a duplicate of $y$ at $v, x$ has $F$ at $u$ iff $y$ has $F$ at $v$.
 
 Note that (ii) is just the abstractionist version of the duplication characterisation for intrinsicality given by (13) in section 2.4.
 
@@ -442,7 +442,7 @@ This modified version of Rosen’s account appears to correctly classify existen
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intrinsic-extrinsic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intrinsic-extrinsic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intrinsic-extrinsic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intrinsic-extrinsic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intrinsic-extrinsic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intrinsic-extrinsic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intrinsic-extrinsic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intrinsic-extrinsic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

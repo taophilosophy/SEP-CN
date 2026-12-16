@@ -13,8 +13,8 @@ John Stuart Mill was a notable exception, arguing in *The Subjection of Women*, 
 Feminists argue that the so-called private realms of family, sex and reproduction must be part of the political realm and thus subject to principles of justice for three distinct reasons:
 
 1. Families are not “natural” orderings, but social institutions backed up by laws. For example, marriage is a social institution. Therefore, the state cannot choose not to intervene in families: the only question is how it should intervene and on what basis.
-2. The state has a critical interest in the development of future citizens.
-3. The division of labor in traditional families constrains women's opportunities and freedoms in the wider society.
+1. The state has a critical interest in the development of future citizens.
+1. The division of labor in traditional families constrains women's opportunities and freedoms in the wider society.
 
 Let us consider each of these three arguments in turn.
 

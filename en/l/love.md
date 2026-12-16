@@ -11,9 +11,9 @@ This essay focuses on personal love, or the love of particular persons as such. 
 In ordinary conversations, we often say things like the following:
 
 1. I love chocolate (or skiing).
-2. I love doing philosophy (or being a father).
-3. I love my dog (or cat).
-4. I love my wife (or mother or child or friend).
+1. I love doing philosophy (or being a father).
+1. I love my dog (or cat).
+1. I love my wife (or mother or child or friend).
 
 However, what is meant by ‘love’ differs from case to case. (1) may be understood as meaning merely that I like this thing or activity very much. In (2) the implication is typically that I find engaging in a certain activity or being a certain kind of person to be a part of my identity and so what makes my life worth living; I might just as well say that I *value* these. By contrast, (3) and (4) seem to indicate a mode of concern that cannot be neatly assimilated to anything else. Thus, we might understand the sort of love at issue in (4) to be, roughly, a matter of caring about another person as the person she is, for her own sake. (Accordingly, (3) may be understood as a kind of deficient mode of the sort of love we typically reserve for persons.) Philosophical accounts of love have focused primarily on the sort of *personal* love at issue in (4); such personal love will be the focus here (though see Frankfurt (1999)[^frankfurt-1999] and Jaworska & Wonderly (2017)[^wonderly-2017] for attempts to provide a more general account that applies to non-persons as well).
 
@@ -218,8 +218,8 @@ This is because, Solomon suggests, in loving someone, I want myself to be better
 Each of these answers to the question of why we love understands it to be asking about love quite generally, abstracted away from details of particular relationships. It is also possible to understand the question as asking about particular loves. Here, there are several questions that are relevant:
 
 1. What, if anything, justifies my loving rather than not loving this particular person?
-2. What, if anything, justifies my coming to love this particular person rather than someone else?
-3. What, if anything, justifies my continuing to love this particular person given the changes—both in him and me and in the overall circumstances—that have occurred since I began loving him?
+1. What, if anything, justifies my coming to love this particular person rather than someone else?
+1. What, if anything, justifies my continuing to love this particular person given the changes—both in him and me and in the overall circumstances—that have occurred since I began loving him?
 
 These are importantly different questions. Velleman (1999)[^velleman-1999], for example, thinks we can answer (1) by appealing to the fact that my beloved is a person and so has a rational nature, yet he thinks (2) and (3) have no answers: the best we can do is offer causal explanations for our loving particular people, a position echoed by Han (2021)[^han-2021]. Setiya (2014)[^setiya-2014] similarly thinks (1) has an answer, but points not to the rational nature of persons but rather to the other’s *humanity*, where such humanity differs from personhood in that not all humans need have the requisite rational nature for personhood, and not all persons need be humans. And, as will become clear below, the distinction between (2) and (3) will become important in resolving puzzles concerning whether our beloveds are fungible, though it should be clear that (3) potentially raises questions concerning [personal identity](../i/identity-personal.md) (which will not be addressed here).
 
@@ -267,7 +267,7 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=love" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/love/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=love&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/love/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=love" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/love/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=love&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/love/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -290,7 +290,7 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^note-5]: Taylor’s view is here categorized as a robust concern view, though it should be acknowledged that she thinks love is an emotion, albeit a special emotion that, unlike others, is not “occasional” (p. 161); for this reason she could be classified as understanding love as an emotion proper (cf. Section 5.1).
 
-[^note-6]: Like Stump, Thomas (1989, 1991, 1993)[^thomas-1989][^thomas-1991][^thomas-1993] offers a robust-concern account of love that appeals to the importance of loving relationships, though he understands those relationships very differently: what is desired in loving someone is “mutual caring, sharing, and physical expression with the individual in question” (1991, p. 470). An important implication of this, Thomas claims, is that a loving relationship involves a “bond of trust” that is in part cemented by mutual self-disclosure. For criticisms of Thomas’ understanding of the role of self-disclosure in friendship, see entry on [friendship](../f/friendship.md), [Section 1.2](../f/friendship.md).
+[^note-6]: Like Stump, Thomas (1989, 1991, 1993)[^thomas-1989][^thomas-1991][^thomas-1993] offers a robust-concern account of love that appeals to the importance of loving relationships, though he understands those relationships very differently: what is desired in loving someone is “mutual caring, sharing, and physical expression with the individual in question” (1991, p. 470). An important implication of this, Thomas claims, is that a loving relationship involves a “bond of trust” that is in part cemented by mutual self-disclosure. For criticisms of Thomas’ understanding of the role of self-disclosure in friendship, see entry on [friendship](../f/friendship.md), [Section 1.2](../f/friendship.md#Inti).
 
 [^note-7]: Of course, this is granting Badhwar’s implicit premise that the dead cannot be harmed or benefited; Aristotle, for example, denied this, and it is still a matter of some dispute.
 
@@ -310,7 +310,7 @@ If we think that love can be justified, then it may seem that the appeal to part
 
 [^note-15]: An exception is one form of the union view, according to which love is the actual (and not just desired) formation of a significant union, for presumably the formation of such a union is a historical process. However, little emphasis is placed on the shared history in such views.
 
-[^note-16]: Such an account of our beloveds’ responses to us as having merely epistemic significance may seriously underestimate the kind of impact our beloveds can have on us. For, as Cocking & Kennett (1998) argue (see entry on [friendship](../f/friendship.md), [Section 1.2](../f/friendship.md)), through a kind of identification with our friends, we can be changed by and through their responses to us.
+[^note-16]: Such an account of our beloveds’ responses to us as having merely epistemic significance may seriously underestimate the kind of impact our beloveds can have on us. For, as Cocking & Kennett (1998) argue (see entry on [friendship](../f/friendship.md), [Section 1.2](../f/friendship.md#Inti)), through a kind of identification with our friends, we can be changed by and through their responses to us.
 
 [^note-17]: Willigenburg (2005)[^willigenburg-2005], following Frankfurt (1999)[^frankfurt-1999], argues that love provides a kind of concern that is necessary as the background of reasoning by making certain considerations salient and important to us. Nonetheless, he argues, love itself does not stand in need of justification, though we may indirectly challenge our loves via a kind of critical scrutiny. For similar reflections on Frankfurt’s account of love that understands it as providing self-grounded reasons, see Bransen 2006 and Ortiz-Millán 2007.
 

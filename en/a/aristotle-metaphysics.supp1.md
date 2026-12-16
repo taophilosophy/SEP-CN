@@ -24,6 +24,7 @@ A second reading of Aristotle’s definition is Owen’s:
 
 > *x* is in *y* =<sub>df</sub>
 >
+>
 > > | (a) | *x* belongs to *y*, and |
 > > | --- | ----------------------- |
 > > | (b) | *x* is not a part of *y*, and |

@@ -311,14 +311,14 @@ Russell’s analysis of traditional arguments in favour of the existence of God 
 Russell’s criticism of arguments traditionally offered in favour of the existence of God includes his discussions of the
 
 1. First Cause Argument,
-2. Problem of Evil,
-3. Ontological Argument,
-4. Teleological Argument,
-5. Argument from Pre-established Harmony,
-6. Natural Law Argument,
-7. Argument from Morality,
-8. Remediation of Injustice Argument, and
-9. Argument from Religious Experience.
+1. Problem of Evil,
+1. Ontological Argument,
+1. Teleological Argument,
+1. Argument from Pre-established Harmony,
+1. Natural Law Argument,
+1. Argument from Morality,
+1. Remediation of Injustice Argument, and
+1. Argument from Religious Experience.
 
 Underlying these discussions is David Hume’s suggestion that belief needs to be proportioned to the available evidence, an idea neatly summed up in Russell’s teapot analogy:
 
@@ -402,7 +402,7 @@ Unlike Russell’s views about the importance of education, the precise connecti
 
 Thus, in addition to Russell’s numerous contributions to the politics of his day, he also contributed significantly to our understanding of the social world around us. Among Russell’s more theoretical contributions were his anticipation of John Mackie’s error theory in ethics, the view that moral judgments are cognitive (that is, they are either true or false), but because of their content they in fact are invariably false. (Mackie’s paper “The Refutation of Morals” appeared in 1946; Russell’s paper “Is There an Absolute Good?”, although not published until 1988 was first delivered publicly in 1922.)
 
-Russell also anticipated the modern theory of emotivism (as introduced by [A.J. Ayer](../a/ayer.md) in his 1936 *Language, Truth and Logic*), arguing that “Primarily, we call something ‘good’ when we desire it, and ‘bad’ when we have an aversion from it” (1927b, 242), a view that “he had been flirting with since 1913” (see the entry on [Russell’s Moral Philosophy](../r/russell-moral.md) in this encyclopedia; see too Schilpp 1944, 719f). Even so, Russell remained less than satisfied with his views on meta-ethics for most of his life (CP, Vol. 11, 310).
+Russell also anticipated the modern theory of emotivism (as introduced by [A.J. Ayer](../a/ayer.md) in his 1936 *Language, Truth and Logic*), arguing that “Primarily, we call something ‘good’ when we desire it, and ‘bad’ when we have an aversion from it” (1927b, 242), a view that “he had been flirting with since 1913” (see the entry on [Russell’s Moral Philosophy](../r/russell-moral.md) in this encyclopedia; see too Schilpp 1944, 719f)[^schilpp-1944]. Even so, Russell remained less than satisfied with his views on meta-ethics for most of his life (CP, Vol. 11, 310).
 
 This dissatisfaction appears not to have extended to his work in political theory. There Russell focused primarily on the notion of power, or what he called “the production of intended effects” (1938, 35). As V.J. McGill writes, “The concept of power overshadows all of Russell’s political and economic writings” (Schilpp 1944, 581)[^schilpp-1944]. Russell himself summarizes his point of view with the observation that “The laws of social dynamics are – so I shall contend – only capable of being stated in terms of power in its various forms” (1938, 15). As a result, it is only by understanding power in all its human instantiations that we understand the social world around us.
 
@@ -456,7 +456,7 @@ This change in outlook resulted in Russell’s frank and repeated admission that
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=russell" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/russell/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=russell&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/russell/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=russell" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/russell/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=russell&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/russell/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

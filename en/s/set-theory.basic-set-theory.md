@@ -30,7 +30,9 @@ It is routine to check that those operations satisfy the following properties:
 * Idempotency:
 * $A \cup A=A$
 * $A \cap A=A$
+
 *
+
 * $A \cup {\varnothing}=A$
 * $A\cap {\varnothing}={\varnothing}$
 * $A - A={\varnothing}$

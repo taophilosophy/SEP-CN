@@ -73,12 +73,12 @@ All of our very limited information about Deng Xi is second-hand, comprising a o
 Xunzi alludes to Deng Xi’s thought in three places, each time pairing him with Hui Shi, though the men were from different states and lived about 200 years apart. This incongruity suggests that the pair are being used iconically to represent a certain general intellectual style or orientation. Thus the sophistries Xunzi ascribes to them may not be their invention, or at least not Deng Xi’s. Xunzi describes them as “fond of dealing with strange doctrines and playing with bizarre expressions” (6.6), of which he gives these examples (3.1):
 
 1. Mountains and abysses are level.
-2. Heaven and earth are alongside each other.
-3. Qi [on the east coast] and Qin [in the far west] are adjacent.
-4. Enter through the ear.
-5. Exit through the mouth.
-6. Hooks have whiskers.
-7. Eggs have feathers.
+1. Heaven and earth are alongside each other.
+1. Qi [on the east coast] and Qin [in the far west] are adjacent.
+1. Enter through the ear.
+1. Exit through the mouth.
+1. Hooks have whiskers.
+1. Eggs have feathers.
 
 The first two of these are similar to paradoxes attributed to Hui Shi in “Under Heaven” (*Zhuangzi*, Book 33); we will discuss them in the section on Hui Shi. The seventh is also listed in “Under Heaven,” but not attributed to Hui Shi there. This suggests that the list of paradoxes associated with him was still fluid at the time of Xunzi’s writing. The third is similar to the spatial paradoxes of Hui Shi, also to be discussed below. The sixth is obscure; some commentators emend “hooks” to a similar graph for “old women.” The fourth and fifth are puzzling, since they are not obviously paradoxes or sophisms. Commentators often combine them into a single sentence, but in the text all seven seem to be independent, three-word sentences.
 
@@ -138,16 +138,18 @@ The theses are presented in “Under Heaven” as follows:
 
 > Hui Shi had many directions (*fang*, also “methods”). His books filled five carts; his *dao* (way) was contrary; his sayings did not hit the mark. Intending to tabulate things, he said:
 >
+>
 > 1. The ultimately great has no outside, call it the Great One. The ultimately small has no inside, call it the Small One.
-> 2. The dimensionless cannot be accumulated, its size is a thousand miles.
-> 3. Heaven is as low as earth, mountains are level with marshes.
-> 4. Just as the sun is at noon, it is declining. Just as things are alive, they are dying.
-> 5. The same on a large scale but different from what is the same on a small scale, this is called “same and different on a small scale.” The myriad things all being the same or all being different, this is called “same and different on a large scale.”
-> 6. The south has no limit yet has a limit.
-> 7. Today go to Yue but arrive yesterday.
-> 8. Linked rings can be disconnected.
-> 9. I know the center of the world. It is north of Yan [the northernmost state] and south of Yue [the southernmost].
-> 10. Universally care for the myriad things. Heaven and earth are one unit.
+> 1. The dimensionless cannot be accumulated, its size is a thousand miles.
+> 1. Heaven is as low as earth, mountains are level with marshes.
+> 1. Just as the sun is at noon, it is declining. Just as things are alive, they are dying.
+> 1. The same on a large scale but different from what is the same on a small scale, this is called “same and different on a small scale.” The myriad things all being the same or all being different, this is called “same and different on a large scale.”
+> 1. The south has no limit yet has a limit.
+> 1. Today go to Yue but arrive yesterday.
+> 1. Linked rings can be disconnected.
+> 1. I know the center of the world. It is north of Yan [the northernmost state] and south of Yue [the southernmost].
+> 1. Universally care for the myriad things. Heaven and earth are one unit.
+>
 >
 > Hui Shi took these to be of great significance. He displayed them to the world to let the disputers know of them, and the disputers of the world enjoyed them with him.
 
@@ -188,9 +190,9 @@ Are the ten theses merely a loose collection, or are they intended to support a 
 Tentatively adopting the monistic interpretation, then, we can reconstruct the basic “Hui Shi view” roughly as follows:
 
 1. The relations of sameness and difference that underlie all use of language can be redrawn in indefinitely many ways, all of which may be justified relative to one standard or another.
-2. So no single way of drawing distinctions is fixed by nature itself.
-3. Hence the world in itself draws no distinctions at all. Distinctions are established by human convention, in which we establish norms for distinguishing the same and different one way or another. Apart from these norms, there are no absolute, privileged natural kinds or distinctions.
-4. Therefore, in itself, all of nature forms a single whole. (And as parts of this whole, we should care for all things.)
+1. So no single way of drawing distinctions is fixed by nature itself.
+1. Hence the world in itself draws no distinctions at all. Distinctions are established by human convention, in which we establish norms for distinguishing the same and different one way or another. Apart from these norms, there are no absolute, privileged natural kinds or distinctions.
+1. Therefore, in itself, all of nature forms a single whole. (And as parts of this whole, we should care for all things.)
 
 Several comments about this view are in order. First, the thrust of the view is not that distinctions are “unreal,” in the sense of being illusory, false, or merely an aspect of appearance, not underlying reality. It is just the opposite: countless different schemes of distinctions are *all* real, with the result that none are privileged. Since no scheme is privileged, the “neutral” or “default” view—that of the world in itself—is monistic, drawing no distinctions at all. On the other hand, another way of understanding “real” is as meaning “fixed by nature itself.” If we take “real” this way, we can agree with Hansen (262) that the Hui Shi position adopts a “non-realist” attitude toward distinctions: it holds that no single scheme of distinctions is fixed by the world. However, if the monistic interpretation is correct, then the Hui Shi position *is* realist in this sense with respect to the “one unit” or “Great One,” the “null scheme” consisting of the absence of any distinctions. That scheme *is* fixed by nature itself.
 
@@ -321,7 +323,7 @@ As for Hui Shi, “Equalizing Things” concludes, “His know-how almost reache
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=school-names" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/school-names/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=school-names&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/school-names/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=school-names" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/school-names/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=school-names&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/school-names/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

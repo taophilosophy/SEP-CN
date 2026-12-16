@@ -14,7 +14,7 @@ Strangely enough, we can roughly date when the term ‘biodiversity’ was intro
 
 As David Takacs noted, a search in *Biological Abstracts* for the year 1988 would not contain it as a keyword. By 1993, it appeared seventy-two times. As of March 2015, Google Scholar reports that ‘biodiversity’ appears in the title of over one hundred thousand papers. Finally, as of 2025, Google Scholar reports that the word appears in the title of over two hundred thousand papers. The term clearly has caught on.
 
-Conservation biology clearly concerns conserving something biological or ecological, but what should be conserved? Work has focused on a variety of units. As examples, some have focused on species such as the spotted owl *Strix occidentalis* (Yaffee 1994)[^yaffee-1994] and loggerhead turtle *Caretta caretta* (Bolten & Witherington 2003)[^bolten-2003]; some have focused on populations and sub-species such as wild salmon *Oncorhynchus spp.* (Quinn 2005)[^quinn-2005]; some have focused on biomes or eco-regions such as tropical coral in the Great Barrier Reef (Hutchings, Kingsford, & Hoegh-Guldberg 2008)[^hutchings-2008]; and finally some have focused on genotypes or genetic features such as heterozygosity (Avise & Hamrick 1996)[^avise-1996]. However, in the 1980s, conservation biologists united and argued that *biodiversity* should be the focus of the discipline (E. O. Wilson 1988; see entry on [biodiversity](../b/biodiversity.md)). What then is biodiversity? Here is a standard definition from an influential textbook.
+Conservation biology clearly concerns conserving something biological or ecological, but what should be conserved? Work has focused on a variety of units. As examples, some have focused on species such as the spotted owl *Strix occidentalis* (Yaffee 1994)[^yaffee-1994] and loggerhead turtle *Caretta caretta* (Bolten & Witherington 2003)[^bolten-2003]; some have focused on populations and sub-species such as wild salmon *Oncorhynchus spp.* (Quinn 2005)[^quinn-2005]; some have focused on biomes or eco-regions such as tropical coral in the Great Barrier Reef (Hutchings, Kingsford, & Hoegh-Guldberg 2008)[^hutchings-2008]; and finally some have focused on genotypes or genetic features such as heterozygosity (Avise & Hamrick 1996)[^avise-1996]. However, in the 1980s, conservation biologists united and argued that *biodiversity* should be the focus of the discipline (E. O. Wilson 1988; see entry on [biodiversity](../b/biodiversity.md))[^wilson-1988]. What then is biodiversity? Here is a standard definition from an influential textbook.
 
 > Biological diversity, or biodiversity, is the sum total of all living things—the immense richness and variation of the living world. Biodiversity can be considered at many levels of biological variation, ranging from genetic variability within a species, to the biota of some selected region of the globe, to the number of evolutionary lineages and the degree of distinctness among them, to the diversity of ecosystems and biomes on Earth. (Groom et al. 2006: 27)[^groom-2006]
 
@@ -54,7 +54,7 @@ The second way in which we might augment species richness is through disparity, 
 
 Maclaurin and Sternly suggest that one way to operationalize such variation is through the notion of a *morphospace* (Maclaurin & Sterelny 2008: Section 4.4)[^maclaurin-2008]. Suppose we have a $n$-dimensional hyperspace where each dimension $i$ is a variable concerning the $i$th phenotype. Thus, a point in the space represents a specific organism and their phenotype trait. Associated with any given species would be a hypervolume representing the phenotypic variation of that species. Though there are not many “worked out” hyperspaces of this sort, a famous one is paleontologist David Raup’s analysis of the coiling patterns in mollusks that includes variables for whorl expansion rate, uncoiling rate, translation of the generating curve, and shape of the growing edge (Raup 1966)[^raup-1966].
 
-![A line drawing of a cube with 14 different pictures of mollusk shells around it, lines connect each picture to a particular part of the cube. Axes are labeled 'Expansion rate (w)' , 'Translation (t)', and 'Distance (d) of Generation Curve from Axis' ](../assets/conservation-biology/Raup.png)
+![A line drawing of a cube with 14 different pictures of mollusk shells around it, lines connect each picture to a particular part of the cube. Axes are labeled 'Expansion rate (w)' , 'Translation (t)', and 'Distance (d) of Generation Curve from Axis'](../assets/conservation-biology/Raup.png)
 
 *Figure 1:* Raup’s coiling patterns in mollusks morphospace (Raup 1966)[^raup-1966]
 
@@ -68,7 +68,7 @@ Finally, we can consider how to include phylogenetic information in our measure 
 
 Consider the following cladogram.
 
-![a diagram with a diagonal line going from bottom left to upper right, labeled at the end with '2'. Along the line are 12 evenly placed tic marks. From this line and going to the left are 6 perpendicular lines, each also with evenly placed tic marks. The first, before the first tic mark on the main line, has 4 tic marks and is labeled '10'; between its second and third tic mars is another perpendicular line going to the right with one tic mark. The second, between the third and fourth tic marks on the main line, has only one tic mark. The third, between the fourth and fifth tic marks, has 7 tic marks and is labeled '8'. The fourth, between the fifth and sixth tic marks of the main line, has 5 tic marks and is labeled '6'. On it are two perpendicular lines with one tic mark each going to the right between the second and third and third and fourth tic marks. The fifth line, between the seventh and eighth tic marks on the main line, has 3 tic marks. The last line, between the eighth and ninth tic marks on the main line, has 1 tic mark. ](../assets/conservation-biology/Faith.jpeg)
+![a diagram with a diagonal line going from bottom left to upper right, labeled at the end with '2'. Along the line are 12 evenly placed tic marks. From this line and going to the left are 6 perpendicular lines, each also with evenly placed tic marks. The first, before the first tic mark on the main line, has 4 tic marks and is labeled '10'; between its second and third tic mars is another perpendicular line going to the right with one tic mark. The second, between the third and fourth tic marks on the main line, has only one tic mark. The third, between the fourth and fifth tic marks, has 7 tic marks and is labeled '8'. The fourth, between the fifth and sixth tic marks of the main line, has 5 tic marks and is labeled '6'. On it are two perpendicular lines with one tic mark each going to the right between the second and third and third and fourth tic marks. The fifth line, between the seventh and eighth tic marks on the main line, has 3 tic marks. The last line, between the eighth and ninth tic marks on the main line, has 1 tic mark.](../assets/conservation-biology/Faith.jpeg)
 
 *Figure 2:* The phylogenetic diversity represented in a cladogram (Faith 1992: 3)[^faith-1992]
 
@@ -106,7 +106,7 @@ Recently philosopher Carlos Santana has argued that we should eliminate the conc
 As we have seen, we begin with a notion of biodiversity which can be estimated by a true surrogate but which actually is empirically tracked through an estimator surrogate. However, Santana points out that we are concerned with biodiversity because of the “biological values” associated with it. This leads to two sequences (Santana 2014: 765)[^santana-2014]:
 
 1. estimator surrogate $\rightarrow$ true surrogate $\rightarrow$ biodiversity $\rightarrow$ biological value
-2. estimator surrogate $\rightarrow$ true surrogate $\rightarrow$ biological value
+1. estimator surrogate $\rightarrow$ true surrogate $\rightarrow$ biological value
 
 Santana contends that (2) is preferable to (1). The reason is that both Maclaurin and Sterelny’s and Sarkar’s respective attempts at defining ‘biodiversity’ fail. Moreover, since according to Santana, using the concept in conservation biology does more harm than good, we should eliminate its use.
 
@@ -219,18 +219,18 @@ The SLOSS debate was vociferous and the arguments continued for quite some time.
 Though the types of models we have just discussed have an important place in conservation biology, it has become an explicitly socio-ecological discipline in which sophisticated computational tools are used for the purpose of designing conservation area networks (see entry on [social choice theory](../s/social-choice.md)). From work involving population genetics and ecology for population viability analysis and the equilibrium model of MacArthur and Wilson, with the associated SLOSS debate, we see a discipline transformed. Work on the genetics of inbreeding, habitat fragmentation, metapopulation dynamics, and so on continues but in the guise of something more social; namely, systematic conservation planning (SCP) (Margules & Pressey 2000; Margules & Sarkar 2007; Watson et al. 2011)[^margules-2000][^margules-2007][^watson-2011]. SCP involves a variety of steps including the following:
 
 1. Choose and delimit the planning region.
-2. Identify all stakeholders.
-3. Compile and assess all data.
-4. Treat data and construct models as necessary.
-5. Identify and evaluate biodiversity constituents and surrogates.
-6. Set explicit biodiversity goals and targets.
-7. Review existing conservation areas for performance with respect to targets.
-8. Prioritize additional areas for conservation management.
-9. Assess biodiversity constituents and selected area vulnerabilities.
-10. Refine the network of selected areas.
-11. Carry out multi-criteria analysis.
-12. Implement conservation plan.
-13. Monitor network performance (Sarkar 2012: 100–3)[^sarkar-2012]
+1. Identify all stakeholders.
+1. Compile and assess all data.
+1. Treat data and construct models as necessary.
+1. Identify and evaluate biodiversity constituents and surrogates.
+1. Set explicit biodiversity goals and targets.
+1. Review existing conservation areas for performance with respect to targets.
+1. Prioritize additional areas for conservation management.
+1. Assess biodiversity constituents and selected area vulnerabilities.
+1. Refine the network of selected areas.
+1. Carry out multi-criteria analysis.
+1. Implement conservation plan.
+1. Monitor network performance (Sarkar 2012: 100–3)[^sarkar-2012]
 
 There are a variety of philosophical questions that are raised by SCP. First, who are the stakeholders in determining the boundaries of the analysis, what are the relevant criteria to be used, and what is the focal biotic unit? Second, what is biodiversity and what are the biotic constituents we are trying to conserve and ensure persist? Given problems with current definitions of ‘biodiversity’ as we saw above, we must articulate what biodiversity constituents and surrogates are, along with other diversity and persistence concepts. Third, given resource scarcity, efficiency is one of the goals of SCP, and thus how do we solve the minimum area and maximum representation problems mentioned above? What is striking is how much the discipline includes but goes beyond the models like the Lande metapopulation and MacArthur and Wilson equilibrium models. As Sahotra Sarkar writes,
 
@@ -289,7 +289,7 @@ Scientific decision-making involves values. Some however have argued that the va
 
 Let’s consider an argument from inductive risk (Douglas 2000; Hempel 1965; Rudner 1953, and in the context of conservation biology see Shrader-Frechette & McCoy 1993: Ch. 6)[^douglas-2000][^hempel-1965][^rudner-1953][^shrader-frechette-1993]. In standard Neyman-Pearson hypothesis testing we formulate a null hypothesis $H_0$ and an alternate $H_1$ (Gotelli & Ellison 2013)[^gotelli-2013]. The null states that, “$C$ does not have an effect $E$”. The alternate is the negation, which states that “$C$ has an effect $E$”. Thus there are two relevant probabilities of error.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$H_0$ is true</td> <td>$H_0$ is false</td> </tr> <tr> <td>Accept $H_0$</td> <td>Correct</td> <td>Type II error</td> </tr> <tr> <td>Reject $H_0$</td> <td>Type I error</td> <td>Correct</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-med-dense hrules"> <tbody> <tr> <td>&nbsp;</td> <td>$H_0$ is true</td> <td>$H_0$ is false</td> </tr> <tr> <td>Accept $H_0$</td> <td>Correct</td> <td>Type II error</td> </tr> <tr> <td>Reject $H_0$</td> <td>Type I error</td> <td>Correct</td> </tr> </tbody> </table>
 
 *Table 1:* Type I and Type II errors
 
@@ -379,7 +379,7 @@ In this entry, we have considered three philosophical issues in conservation bio
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conservation-biology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conservation-biology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conservation-biology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conservation-biology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conservation-biology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conservation-biology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conservation-biology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conservation-biology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

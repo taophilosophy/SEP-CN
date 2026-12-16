@@ -530,12 +530,12 @@ It is important to grasp the differences between a relation $R$ and its ancestra
 **Facts About** $R^*$:
 
 1. $Rxy \to R^*(x,y)$
-2. $\neg\forall R\forall x\forall y(R^*(x,y)\to Rxy)$
-3. $[R^*(x,y) \mathbin{\&} \forall z(Rxz \to Fz) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$[^note-12]
-4. $R^*(x,y) \to \exists z \, Rzy$
-5. $[Fx \mathbin{\&} R^*(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
-6. $Rxy \mathbin{\&} R^*(y,z) \to R^*(x,z)$
-7. $R^*(x,y) \mathbin{\&} R^*(y,z) \to R^*(x,z)$
+1. $\neg\forall R\forall x\forall y(R^*(x,y)\to Rxy)$
+1. $[R^*(x,y) \mathbin{\&} \forall z(Rxz \to Fz) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$[^note-12]
+1. $R^*(x,y) \to \exists z \, Rzy$
+1. $[Fx \mathbin{\&} R^*(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
+1. $Rxy \mathbin{\&} R^*(y,z) \to R^*(x,z)$
+1. $R^*(x,y) \mathbin{\&} R^*(y,z) \to R^*(x,z)$
 
 The reader should consider what happens when $R$ is taken to be the relation (*immediately*) *precedes*. Appealing to our intuitive grasp of the numbers, we can say that it is an instance of Fact (1) that if 10 precedes 11, then 10 precedes\* 11. Moreover, precedes is a witness to Fact 2: that 10 precedes\* 12 does not imply that 10 precedes 12. The transitivity of precedes\* is an instance of Fact (7). Below, when we restrict ourselves to the natural numbers, it becomes intuitive to think of the difference between precedes and precedes\* as the difference between *immediately precedes* and *less-than*.
 
@@ -556,14 +556,14 @@ The general definition of the weak ancestral of $R$ yields the following facts, 
 **Facts About $R^{+}$**:
 
 1. $R^*(x,y) \to R^{+}(x,y)$
-2. $Rxy \to R^{+}(x,y)$
-3. $Rxy \mathbin{\&} R^{+}(y,z) \to R^*(x,z)$
-4. $R^{+}(x,y) \mathbin{\&} Ryz \to R^*(x,z)$
-5. $R^*(x,y) \mathbin{\&} Ryz \to R^{+}(x,z)$
-6. $R^{+}(x,x)$       (Reflexivity)
-7. $R^*(x,y) \to \exists z[R^{+}(x,z) \mathbin{\&} Rzy]$ ([Proof of Fact 6 Concerning the Weak Ancestral](frege-theorem.WAfact6.md))
-8. $[Fx \mathbin{\&} R^{+}(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
-9. $R^*(x,y) \mathbin{\&} Rzy \mathbin{\&} R \text{ is 1-1} \to R^{+}(x,z)$[^note-14]
+1. $Rxy \to R^{+}(x,y)$
+1. $Rxy \mathbin{\&} R^{+}(y,z) \to R^*(x,z)$
+1. $R^{+}(x,y) \mathbin{\&} Ryz \to R^*(x,z)$
+1. $R^*(x,y) \mathbin{\&} Ryz \to R^{+}(x,z)$
+1. $R^{+}(x,x)$       (Reflexivity)
+1. $R^*(x,y) \to \exists z[R^{+}(x,z) \mathbin{\&} Rzy]$ ([Proof of Fact 6 Concerning the Weak Ancestral](frege-theorem.WAfact6.md))
+1. $[Fx \mathbin{\&} R^{+}(x,y) \mathbin{\&} \mathit{Her}(F,R)] \to Fy$
+1. $R^*(x,y) \mathbin{\&} Rzy \mathbin{\&} R \text{ is 1-1} \to R^{+}(x,z)$[^note-14]
 
 The proofs of these facts are left as exercises.
 
@@ -951,7 +951,7 @@ By replacing Fregean biconditionals such as Hume’s Principle with separate exi
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-theorem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege-theorem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=frege-theorem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/frege-theorem/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-theorem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege-theorem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=frege-theorem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/frege-theorem/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

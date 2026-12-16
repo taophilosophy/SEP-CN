@@ -158,8 +158,8 @@ We can clarify Chisholm’s Paradox as a particular schema of modal inference. T
 In the version presented in Chisholm (1967)[^chisholm-1967], $M$ is the relation *instantiates each member of*; $a$ is the individual Adam; $p_{1}$ is the set of Adam’s actual qualitative properties; $p_{n}$ is the set of Noah’s actual qualitative properties. Chisholm’s Paradox therefore involves
 
 1. a claim about the actual world, P1,
-2. a lengthy yet finite series of apparently innocuous claims about how individuals could have been slightly different than they are, and
-3. the conclusion that Adam could have all the actual qualitative properties instantiated by Noah.
+1. a lengthy yet finite series of apparently innocuous claims about how individuals could have been slightly different than they are, and
+1. the conclusion that Adam could have all the actual qualitative properties instantiated by Noah.
 
 If Chisholm’s Paradox is sound, the conclusion that Adam could occupy Noah’s qualitative role entails haecceitism. This is because Noah’s qualitative properties include, not only Noah’s intrinsic properties, but also Noah’s extrinsic properties (e.g., *being such that there are seven continents*), which suffice to fix the qualitative character of the world. As result, if Adam could instantiate Noah’s actual qualitative properties, then the world in which he does so must be qualitatively just like the actual world. Such a possibility therefore entails that some maximal possibilities differ haecceitistically.
 
@@ -257,7 +257,7 @@ Some appeals to haecceities in the philosophy of language are more limited and n
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=haecceitism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/haecceitism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=haecceitism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/haecceitism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=haecceitism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/haecceitism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=haecceitism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/haecceitism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

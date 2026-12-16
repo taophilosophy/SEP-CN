@@ -29,7 +29,7 @@ In presenting propositional logic, we will not assume any particular theory of p
 The formal language of propositional logic consists of “atomic” propositional variables, $p_1$, $p_2$, $p_3$, …, and propositional connectives, $c_1^1$, $c_2^1$, $c_3^1$, …, $c_1^2$, $c_2^2$, $c_3^2$, …, $c_1^3$, …. The expressions’ subscripts are used to distinguish them from one another; the fact that we use natural numbers indicates the typical convention that the vocabulary be countable. The propositional connectives’ superscripts indicate their “arity”, i.e., the number of propositions that they operate on in order to create a new proposition. The formulas of propositional logic are defined recursively by
 
 1. Atomic propositional variables are formulas.
-2. If $c_n^m$ is a propositional connective, and $\langle$A, B, C, …$\rangle$ is a sequence of *m*, possibly but not necessarily atomic, possibly but not necessarily distinct, formulas, then the result of applying $c_n^m$ to $\langle$A, B, C, …$\rangle$ is a formula.
+1. If $c_n^m$ is a propositional connective, and $\langle$A, B, C, …$\rangle$ is a sequence of *m*, possibly but not necessarily atomic, possibly but not necessarily distinct, formulas, then the result of applying $c_n^m$ to $\langle$A, B, C, …$\rangle$ is a formula.
 
 The result of applying $c_n^m$ to $\langle$A, B, C, …$\rangle$ is customarily written in functional notation: $c_n^m$(A, B, C, …). Examples of formulas are
 
@@ -78,9 +78,9 @@ One immediately recognizes the impostors $f_1^2 = \top$, $f_4^2 = f_2^1$ acting 
 The truth-functional analysis of propositional logic proceeds by associating *n*-ary truth functions with the *n*-ary propositional connectives. The classical case considered thus far, where the truth value space is bivalent, admits a strikingly simple analysis. Observe first that the functions $f_1^3$, $f_2^2$, and $f_2^8$ approximate the truth conditions of some uses of the natural language particles “not”, “or”, and “and” (another use of the particle “or” is arguably approximated by $f_2^7$). Thus if we associate these functions with the three connectives labeled earlier $\neg$, $\vee$, and $\wedge$, we could compute the truth value of complex formulas such as $\neg\text{A}\vee\neg(\text{B}\wedge\text{C})$ given different possible assignments of truth values to the sentence letters A, B, and C, according to the composition of functions indicated in the formula’s propositional structure. One can check that this formula takes the value **F** precisely when each of A, B, and C is assigned **T** and takes the value **T** otherwise. Under this interpretation, one can define
 
 1. A is a **classical propositional validity** if it evaluates as **T** on every possible assignment of values to its atomic propositional variables;
-2. A is **classically satisfiable** if it evaluates as **T** on at least one possible assignment of values to its atomic propositional variables (and is **classically unsatisfiable** otherwise);
-3. A is a **classical propositional consequence** of B if on no assignment of values to the atoms that occur in A and B on which B, evaluates as **T** does A evaluate as **F**;
-4. A is a **classical propositional equivalent** of B if A and B evaluate as **T** on precisely the same assignments of values to atoms.
+1. A is **classically satisfiable** if it evaluates as **T** on at least one possible assignment of values to its atomic propositional variables (and is **classically unsatisfiable** otherwise);
+1. A is a **classical propositional consequence** of B if on no assignment of values to the atoms that occur in A and B on which B, evaluates as **T** does A evaluate as **F**;
+1. A is a **classical propositional equivalent** of B if A and B evaluate as **T** on precisely the same assignments of values to atoms.
 
 In this way, the language of propositional logic restricted to the connectives $\neg$, $\vee$, and $\wedge$ corresponds with the formulas of the familiar two element Boolean algebra of complementation, union, and intersection. The familiar Boolean laws of
 
@@ -199,8 +199,8 @@ The other direction is known as the Deduction Theorem. It’s proof uses inducti
 *Proof.* (base step) If there is a one-line derivation of $\text{B}$ from $\mathcal{S}\cup\{ \text{A}\}$, then it is possible to construct a $\mathcal{S}$-derivation of $\text{A}\supset\text{B}$. To see this, notice that there are only three types of one-line derivations:
 
 1. $\text{B}$ is in the set $\mathcal{S}$
-2. $\text{B}$ is $\text{A}$
-3. $\text{B}$ is an axiom
+1. $\text{B}$ is $\text{A}$
+1. $\text{B}$ is an axiom
 
 The following three $\mathcal{S}$-derivations exhibit the fact that $\mathcal{S} \mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{CPC}\ }\end{array}\kern-.3em}\text{A}\supset\text{B}$ in case 1, 2, and 3, respectively:
 
@@ -325,7 +325,7 @@ Completeness results can play a role for many alternative systems of proposition
 The style of reasoning exhibited in the consistency argument can be generalized to show independence results. The idea of the consistency argument was first to describe a property P such that
 
 1. all the axioms have P, and
-2. if an inference rule is applied to a formula with P, then the formula that results from its application also has P
+1. if an inference rule is applied to a formula with P, then the formula that results from its application also has P
 
 and then to show that certain formulas do not have P. Because all theorems either are axioms or are generated from axioms by iterated applications of inference rules, those latter formulas cannot be theorems.
 
@@ -354,8 +354,8 @@ For a more interesting example, consider the interpretation of $\supset$ and $\n
 If P is the property of being a constant 0 function on this interpretation, then one can verify that
 
 1. axioms 1, 2, 3, and 4 each have P
-2. P is preserved by *modus ponens* and substitution
-3. axiom 5 evaluates as 1 on the input 1 and so does not have property P
+1. P is preserved by *modus ponens* and substitution
+1. axiom 5 evaluates as 1 on the input 1 and so does not have property P
 
 and that axiom 5 is therefore independent of the first four axioms.
 
@@ -422,9 +422,9 @@ $$ \begin{prooftree} \def\fCenter{\mathbin{\Large\rightarrow}} \AxiomC{\(\Gamma\
 A proof in pk is a finite branching tree built from iterations of these logical and structural rules, each leaf node of which is an basic sequent of the form $p_i\mathbin{\Large\rightarrow} p_i$. The sequent with which the root node is labeled is called the endsequent. When the endsequent of a pk proof has the form $\mathbin{\Large\rightarrow} \text{A}$, we write $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PK}\ }\end{array}\kern-.3em} \text{A}$. Gentzen made several observations about pk:
 
 1. $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PK}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{CPC}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{ND}+(\neg\neg\text{A}/\text{A})\ }\end{array}\kern-.3em} \text{A}$
-2. If one modifies pk by requiring the righthand side of the sequent arrow to have at most one formula and accordingly rewrites the $\vee(\text{R})$ rule as $$ \begin{prooftree} \def\fCenter{\mathbin{\Large\rightarrow}} \AxiomC{\(\Gamma\fCenter \text{A}\)} \RightLabel{\(\vee\text{(R)}\)} \UnaryInfC{\(\Gamma\fCenter \text{B} \vee \text{A}\)} \end{prooftree} \qquad \begin{prooftree} \def\fCenter{\mathbin{\Large\rightarrow}} \AxiomC{\(\Gamma\fCenter \text{A}\)} \RightLabel{\(\vee\text{(R)}\)} \UnaryInfC{\(\Gamma\fCenter \text{A} \vee \text{B}\)} \end{prooftree} $$ the resulting calculus pi is such that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PI}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{ND}+(\bot/\text{A})\ }\end{array}\kern-.3em} \text{A}$, where ipc stands for Heyting’s formal deduction system for propositional intuitionistic logic and its equivalents. (Obviously the rules exchange(R) and contraction(R) play no role in pi and can be omitted.)
-3. Cut Elimination Theorem: If one modifies pk and pi simply by removing the rule “cut”, the resulting calculi pk- and pi- are such that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PK}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PK-}\ }\end{array}\kern-.3em} \text{A}$, and $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PI}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PI-}\ }\end{array}\kern-.3em} \text{A}$.
-4. All the formulas that appear anywhere in a pk- or pi- proof are subformulas of the formulas that appear in the endsequent. (This “subformula property” clearly does not hold of pk and pi proofs.)
+1. If one modifies pk by requiring the righthand side of the sequent arrow to have at most one formula and accordingly rewrites the $\vee(\text{R})$ rule as $$ \begin{prooftree} \def\fCenter{\mathbin{\Large\rightarrow}} \AxiomC{\(\Gamma\fCenter \text{A}\)} \RightLabel{\(\vee\text{(R)}\)} \UnaryInfC{\(\Gamma\fCenter \text{B} \vee \text{A}\)} \end{prooftree} \qquad \begin{prooftree} \def\fCenter{\mathbin{\Large\rightarrow}} \AxiomC{\(\Gamma\fCenter \text{A}\)} \RightLabel{\(\vee\text{(R)}\)} \UnaryInfC{\(\Gamma\fCenter \text{A} \vee \text{B}\)} \end{prooftree} $$ the resulting calculus pi is such that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PI}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{IPC}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{ND}+(\bot/\text{A})\ }\end{array}\kern-.3em} \text{A}$, where ipc stands for Heyting’s formal deduction system for propositional intuitionistic logic and its equivalents. (Obviously the rules exchange(R) and contraction(R) play no role in pi and can be omitted.)
+1. Cut Elimination Theorem: If one modifies pk and pi simply by removing the rule “cut”, the resulting calculi pk- and pi- are such that $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PK}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PK-}\ }\end{array}\kern-.3em} \text{A}$, and $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PI}\ }\end{array}\kern-.3em} \text{A}$ if, and only if, $\mathbin{\scriptsize\begin{array}{|c}\kern-.7em\frac{\strut}{\strut \text{PI-}\ }\end{array}\kern-.3em} \text{A}$.
+1. All the formulas that appear anywhere in a pk- or pi- proof are subformulas of the formulas that appear in the endsequent. (This “subformula property” clearly does not hold of pk and pi proofs.)
 
 Observation 2 provides yet another perspective on the way logicians could disagree about the validity of principles like the law of excluded middle without disagreeing about the meanings of the propositional connectives. The treatment of $\vee$ and $\neg$ is identical in pk and pi; the only difference between them is in the background structure of reasoning.
 
@@ -563,8 +563,8 @@ In 1933b, Gödel provided similar translation from ipc to the modal logic S4. S4
 and three new axioms
 
 1. $\Box\text{A}\supset\text{A}$
-2. $\Box\text{A}\supset (\Box (\text{A}\supset\text{B})\supset\Box\text{B})$
-3. $\Box\text{A}\supset\Box\Box\text{A}$
+1. $\Box\text{A}\supset (\Box (\text{A}\supset\text{B})\supset\Box\text{B})$
+1. $\Box\text{A}\supset\Box\Box\text{A}$
 
 Gödel defined a translation $t_\Box$ of formulas from ipc into the language of S4 by:
 
@@ -639,7 +639,7 @@ An excellent presentation of the rapid historical development of the subject in 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-propositional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-propositional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-propositional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-propositional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-propositional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-propositional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-propositional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-propositional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -49,7 +49,7 @@ According to all extant manuscripts of the *Cratylus*, Socrates reacts to Hermog
 As it is not possible to summarize the immensely complicated debate about the textual status of the contested passage in the confines of this entry, the best course is to switch to the conditional mood and provide a brief discussion of the questions that would be most pressing if Socrates’ argument did belong where the manuscripts have it:
 
 1. What is the purport of the conclusion that “it is possible to say a true and a false name”?
-2. Why does Socrates establish this conclusion here?
+1. Why does Socrates establish this conclusion here?
 
 Regarding (i), it is tempting to assume that Socrates’ conclusion rests on the false idea that names have the same properties—truth and falsehood, in particular—as the sentences of which they are parts (Robinson 1956: 328)[^robinson-1956]. But a more charitable reading is available: Socrates might not be saying that names can be true and false in the same absolute sense as sentences, but that they can be true or false *of objects* (Fine 1977: 295f.; cf. Lorenz & Mittelstraß 1967 and Luce 1969)[^fine-1977][^lorenz-1967][^luce-1969]. If that were the case, he would be making a respectable and important point about the logical properties of names, comparable to a point made by Quine (Quine 1959: 65)[^quine-1959].
 
@@ -120,8 +120,8 @@ Having arrived at the conjecture that there is a connection between the correctn
 Insofar as the etymological section provides an incentive to complete the naturalist theory of correctness, it has a clear dialectical function. But given its extraordinary length, this can hardly be its only function. How else does the etymological section contribute to Socrates’ inquiry, then? Three (non-exclusive) answers to this question suggest themselves:
 
 1. The etymological section might shine a light on the prospects and problems of etymological research.
-2. The etymological section might make a point about the correctness of names.
-3. The etymological section might draw attention to the ontological challenge of Heracliteanism.
+1. The etymological section might make a point about the correctness of names.
+1. The etymological section might draw attention to the ontological challenge of Heracliteanism.
 
 The present section zooms in on these possible answers.
 
@@ -168,9 +168,9 @@ Socrates’ theory of the correctness of etymologically simple names has its pro
 Having formulated (NAT\*\*), Socrates seems to take up his original task of accounting for the correctness of concrete etymologically simple names like *ion*, *rheôn*, and *doun* (424a–b). But very soon, he digresses: Instead of examining existing names, he expands on how a lawgiver should ideally go about creating names that imitate the being of their intended referents (424b–425a). His explanation is dense and difficult, and a crucial sentence—424d1–5—is fraught with philological problems. The basic idea seems to be that an ideal lawgiver would have to do four things:
 
 1. He would have to provide a taxonomy of all the letters;
-2. he would have to identify and distinguish those basic kinds of beings to which all things can be traced back;
-3. he would have to determine which letters or syllables resemble which basic kinds; and
-4. he would have to form concatenations of letters and syllables that imitate the being of the *nominanda*.
+1. he would have to identify and distinguish those basic kinds of beings to which all things can be traced back;
+1. he would have to determine which letters or syllables resemble which basic kinds; and
+1. he would have to form concatenations of letters and syllables that imitate the being of the *nominanda*.
 
 What Socrates sketches here is clearly a very ambitious research project. Some parts of this research project—the taxonomy of letters and, especially, the taxonomy of beings—are certainly close to Plato’s heart; they are, after all, strongly reminiscent of the dialectical investigations that are conducted (or at least envisaged) in dialogues such as the *Sophist*, the *Statesman*, and the *Philebus*. It is less clear, however, whether Plato really believes that a linguistic lawgiver should detect correlations between the two taxonomies and introduce names that imitate the being of their referents on the basis of these correlations. Some commentators do indeed contend that the passage at hand contains Plato’s recipe for the creation of an ideal language. Most of these commentators are—unsurprisingly—adherents of **Reading B** (see, e.g., Anagnostopoulos 1973: 331f.; Baxter 1992: 80–85; and Barney 2011: 97)[^anagnostopoulos-1973][^baxter-1992]. Other commentators—usually proponents of **Reading A** and **Reading C**—object that the language Socrates describes here would have no real advantage over other possible languages, since its users would not be able to access and appropriate the system of knowledge it encodes unless they embark on their own philosophical investigation (see, e.g., Williams 1982: 92)[^williams-1982]. These commentators conclude that the passage 424b–425a is meant to show that even a mimetically perfect language would not be particularly useful—and thus to discredit (NAT\*\*).
 
@@ -251,7 +251,7 @@ But of course, one could also take Socrates’ endorsement of the vague (CONV\*)
 Is it also possible to maintain that Socrates rejects (NAT\*\*) at 435b–d, but not the more general claim that there is a natural correctness of names? This is obviously how champions of **Reading C** would have to read Socrates’ concluding remarks. Unfortunately, there is no in-depth discussion of these remarks by any proponent of this reading (see, however, Kretzmann 1971: 138, for some reflections on the issue)[^kretzmann-1971]. Two conjectures about the shape that the suggested interpretation would have to take seem reasonable, however:
 
 1. Proponents of **Reading C** would have to read Socrates’ official conclusion (CONV\*) as the claim that while there is a natural correctness of names, the ways in which correct names are composed of letters and syllables is conventional (see section 4.3).
-2. To defend such an assessment of (CONV\*), it would be necessary to explain how the *sklêrotês* argument can justify a wholesale rejection of (NAT\*\*) and yet fail to show that the correctness of all names is completely conventional.
+1. To defend such an assessment of (CONV\*), it would be necessary to explain how the *sklêrotês* argument can justify a wholesale rejection of (NAT\*\*) and yet fail to show that the correctness of all names is completely conventional.
 
 Choosing between these exegetical options is exceedingly difficult. The fact that Socrates avowedly “likes the idea that names are, as far as possible, similar to the objects” might be thought to prove that he does not completely reject (NAT\*\*). But a different reading is available: Socrates could be expressing the conviction that most (etymologically simple) names are indeed similar to their referents while steering clear of the claim that this similarity constitutes their correctness (Ademollo 2011: 415)[^ademollo-2011]. It is true, however, that it is not easy to make sense of 435b–d, and especially of the vague (CONV\*), if one takes Socrates to believe that the correctness of all names is completely conventional. But on the other hand, it is harder to do justice to the *sklêrotês* argument if one does not ascribe this belief to Socrates. Given the mixed signals Socrates sends, the debate about his conclusion is not likely to end anytime soon.
 
@@ -264,9 +264,9 @@ All in all, Socrates presents a very compelling case against Cratylus’ convict
 Whatever Socrates’ exact theoretical point is when he suggests an “inquiry without names”—he very soon starts his own investigation into the nature of reality, arguing that Heraclitus cannot be right when he claims that everything is in flux. His case against this claim is based on the presupposition that there are not only beautiful or good things, but also the beautiful itself or the good itself (439c–d)—Platonic forms, it would seem. As Socrates points out, four absurd consequences follow if one assumes that even these entities are in constant flux:
 
 1. One could not make true statements about them, because they would change while one speaks (439d);
-2. they would not be anything, because being something presupposes staying in the same state for some time (439d–e);
-3. they would not be knowable, because they would change before one could get to know them (439e–440a); and
-4. there would be no knowledge, because knowledge itself would be in constant flux (440a–b).
+1. they would not be anything, because being something presupposes staying in the same state for some time (439d–e);
+1. they would not be knowable, because they would change before one could get to know them (439e–440a); and
+1. there would be no knowledge, because knowledge itself would be in constant flux (440a–b).
 
 These arguments against Heraclitus’ theory of flux are very compressed and leave open many questions. Fittingly, Socrates admits that he is not sure whether he has really established that Heraclitus is wrong in claiming that everything is in flux and declares that the issue should be investigated more thoroughly without relying on philosophical etymology (440c–d). Cratylus, on the other hand, is still convinced that Heraclitus is right (440d–e). Accompanied by Hermogenes, he leaves for the countryside—and ends the dialogue that bears his name.
 
@@ -286,7 +286,7 @@ These arguments against Heraclitus’ theory of flux are very compressed and lea
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-cratylus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-cratylus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-cratylus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-cratylus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-cratylus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-cratylus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-cratylus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-cratylus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

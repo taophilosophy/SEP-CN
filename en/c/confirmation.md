@@ -33,8 +33,8 @@ In Hempel’s theory, evidence statement $e$ is said to confirm hypothesis $h$ j
 **Hempelian confirmation** For any $h,e \in {\mathbf{L}}$ such that $e$ is consistent and contains individual constants only (no quantifier):
 
 1. evidence $e$ *directly Hempel-confirms* hypothesis $h$ if and only if $e \vDash dev_{e}(h)$; $e$ *Hempel-confirms* $h$ if and only if, for some $s \in {\mathbf{L}}$, $e \vDash dev_{e}(s)$ and $s \vDash h$;
-2. evidence $e$ *directly Hempel-disconfirms* hypothesis $h$ if and only if $e \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ if and only if, for some $s \in {\mathbf{L}}, e \vDash dev_{e}(s)$ and $s \vDash \neg h$;
-3. evidence $e$ *is Hempel-neutral* for hypothesis $h$ otherwise.
+1. evidence $e$ *directly Hempel-disconfirms* hypothesis $h$ if and only if $e \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ if and only if, for some $s \in {\mathbf{L}}, e \vDash dev_{e}(s)$ and $s \vDash \neg h$;
+1. evidence $e$ *is Hempel-neutral* for hypothesis $h$ otherwise.
 
 In each of clauses (i) and (ii), Hempelian confirmation (disconfirmation, respectively) is a generalization of *direct* Hempelian confirmation (disconfirmation). To retrieve the latter as a special case of the former, one only has to posit $s = h$ $(\neg h$, respectively, for disconfirmation).
 
@@ -94,8 +94,8 @@ To overcome the latter difficulty, Clark Glymour (1980a)[^glymour-1980a] embedde
 **Hempelian confirmation (extended)** For any $h, e, k \in {\mathbf{L}}$ such that $e$ contains individual constants only (no quantifier), $k$ contains quantifiers only (no individual constant), $\alpha\ = dev_{e}(k)$, $k \not\vDash h$, and $e\wedge \alpha$ is consistent:
 
 1. $e$ *directly Hempel-confirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(h)$; $e$ *Hempel-confirms* $h$ *relative to* $k$ if and only if, for some $s \in {\mathbf{L}}, e\wedge \alpha \vDash dev_{e}(s)$ and $s\wedge k \vDash h$;
-2. $e$ *directly Hempel-disconfirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ *relative to* $k$ if and only if, for some $s\in {\mathbf{L}}, e\wedge k \vDash dev_{e}(s)$ and $s\wedge k \vDash \neg h$;
-3. $e$ *is Hempel-neutral* for $h$ *relative to* $k$ otherwise.
+1. $e$ *directly Hempel-disconfirms* $h$ *relative to* $k$ if and only if $e\wedge \alpha \vDash dev_{e}(\neg h)$; $e$ *Hempel-disconfirms* $h$ *relative to* $k$ if and only if, for some $s\in {\mathbf{L}}, e\wedge k \vDash dev_{e}(s)$ and $s\wedge k \vDash \neg h$;
+1. $e$ *is Hempel-neutral* for $h$ *relative to* $k$ otherwise.
 
 One can see that in the above definition *α* includes the $e$-development of further general auxiliary hypotheses (in fact, equations as applied to specific established values, in typical examples from Glymour 1980a)[^glymour-1980a], where such hypotheses are meant to be conjoined in a single statement $k$ for convenience. This implies that the only terms occurring (non-vacuously) in *α* are individual constants already occurring (non-vacuously) in $e$. For an empty $k$ (that is, tautologous: $k = \top$), *α* must be empty too, and the original (restricted) definition of Hempelian confirmation applies. As for the proviso that $k \not\vDash h$, it rules out undesired cases of circularity—akin to so-called “macho” bootstrap confirmation, as discussed in Earman and Glymour 1988 (for more on Glymour’s theory and its implications, see Douven and Meijs 2006, and references therein)[^douven-2006].
 
@@ -106,8 +106,8 @@ The central idea of hypothetico-deductive (HD) confirmation can be roughly descr
 **HD-confirmation** For any $h, e, k \in {\mathbf{L}}$ such that $h\wedge k$ is consistent:
 
 1. $e$ *HD-confirms* $h$ *relative to* $k$ if and only if $h\wedge k \vDash e$ and $k \not\vDash e$;
-2. $e$ *HD-disconfirms* $h$ *relative to* $k$ if and only if $h\wedge k \vDash \neg e$, and $k \not\vDash \neg e$;
-3. $e$ is *HD-neutral for* hypothesis $h$ *relative to* $k$ otherwise.
+1. $e$ *HD-disconfirms* $h$ *relative to* $k$ if and only if $h\wedge k \vDash \neg e$, and $k \not\vDash \neg e$;
+1. $e$ is *HD-neutral for* hypothesis $h$ *relative to* $k$ otherwise.
 
 Note that clause (ii) above represents HD-disconfirmation as plain logical inconsistency of the target hypothesis with the data (given the auxiliaries) (see Hempel 1945, 98)[^hempel-1945].
 
@@ -214,10 +214,10 @@ Of course, many intermediate positions exist between extreme forms of permissivi
 Let us consider a set ${\mathbf{P}}$ of probability functions representing possible states of belief about a domain that is described in a finite language $L$ with ${\mathbf{L}}$ the set of its closed sentences. From now on, unless otherwise specified, whenever considering some $h, e, k \in {\mathbf{L}}$ and $P \in {\mathbf{P}}$, we will invariably rely on the following provisos:
 
 1. both $e\wedge k$ and $h\wedge k$ are consistent;
-2. $P(e\wedge k), P(h\wedge k) \gt 0;$
-3. $P(k) \gt P(h\wedge k)$ (unless $k \vDash h$);
-4. $P(e\wedge k) \gt P(e\wedge h\wedge k)$ (unless $e\wedge k \vDash h$); and
-5. $P(e\wedge h\wedge k) \gt 0$, as long as $e\wedge h\wedge k$ is consistent.
+1. $P(e\wedge k), P(h\wedge k) \gt 0;$
+1. $P(k) \gt P(h\wedge k)$ (unless $k \vDash h$);
+1. $P(e\wedge k) \gt P(e\wedge h\wedge k)$ (unless $e\wedge k \vDash h$); and
+1. $P(e\wedge h\wedge k) \gt 0$, as long as $e\wedge h\wedge k$ is consistent.
 
 (These assumptions are convenient and critical for technical reasons, but not entirely innocent. Festa 1999 and Kuipers 2000, 44 ff., discuss some limiting cases that are left aside here owing to these constraints.)[^festa-1999][^kuipers-2000]
 
@@ -280,7 +280,7 @@ Confirmation as firmness shares a number of structural properties with Hempelian
 **Entailment condition (ordinal extension)** (EC-Ord) For any $h, e_{1},e_{2},k\in {\mathbf{L}}$ such that $k \not\vDash h$ and any $P \in {\mathbf{P}}$ :
 
 1. if, $e_{1}\wedge k \vDash h$ and $e_{2}\wedge k \not\vDash h$, then $h$ is more confirmed by $e_{1}$ than by $e_{2}$ relative to $k$, that is, $C_{P}(h, e_{1}\mid k) \gt C_{P}(h, e_{2}\mid k);$
-2. if, $e_{1}\wedge k\vDash h$ and $e_{2}\wedge k\vDash h,$ then $h$ is equally confirmed by $e_{1}$ and by $e_{2}$ relative to $k$, that is, $C_{P}(h, e_{1}\mid k) = C_{P}(h, e_{2}\mid k).$
+1. if, $e_{1}\wedge k\vDash h$ and $e_{2}\wedge k\vDash h,$ then $h$ is equally confirmed by $e_{1}$ and by $e_{2}$ relative to $k$, that is, $C_{P}(h, e_{1}\mid k) = C_{P}(h, e_{2}\mid k).$
 
 According to (EC-Ord) not only is classical entailment retained as a case of confirmation, it also represents a limiting case: it is the strongest possible form of confirmation that a fixed hypothesis $h$ can receive.
 
@@ -301,7 +301,7 @@ Partly because of appealing formal features such as those mentioned so far, ther
 Consider again $h = \forall x(raven(x) \rightarrow black(x))$, and the main analyses of “the observation that $a$ is a black raven” encountered so far, that is:
 
 1. $k = \top$ and $e = raven(a) \wedge black(a)$, and
-2. $k = raven(a)$ and $e = black(a).$
+1. $k = raven(a)$ and $e = black(a).$
 
 In both cases, whether $e$ $F$-confirms $h$ or not (relative to $k$) critically depends on $P$: if the prior $P(h\mid k)$ is low enough, $e$ won’t do no matter what under either (i) or (ii); and if it is high enough, $h$ will be $F$-confirmed either way. As a consequence, the $F$-confirmation view, by itself, does not offer any definite hint as to when, how, and why Nicod’s remarks apply or not.
 
@@ -354,14 +354,14 @@ All the above conditions occur more or less widely in the literature (see Crupi,
 **Theorem 2** Given (P0) and (P1):
 
 1. (P4) holds if and only if $C_{P}(h, e\mid k)$ is a *probability difference measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) = f[P(h\mid e \wedge k) - P(h\mid k)];$
-2. (P5) holds if and only if $C_{P}(h, e\mid k)$ is a *probability ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) =f[\frac{P(h\mid e \wedge k)}{P(h\mid k)}];$
-3. (P6) holds if and only if $C_{P}(h, e\mid k)$ is a *likelihood ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) =f[\frac{P(e\mid h \wedge k)}{P(e\mid \neg h \wedge k)}].$
+1. (P5) holds if and only if $C_{P}(h, e\mid k)$ is a *probability ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) =f[\frac{P(h\mid e \wedge k)}{P(h\mid k)}];$
+1. (P6) holds if and only if $C_{P}(h, e\mid k)$ is a *likelihood ratio measure*, that is, if there exists a strictly increasing function $f$ such that, for any $h, e, k\in {\mathbf{L}}$ and any $P\in {\mathbf{P}},$ $C_{P}(h, e\mid k) =f[\frac{P(e\mid h \wedge k)}{P(e\mid \neg h \wedge k)}].$
 
 If a strictly additive behavior (SA above) is imposed, one functional form is singled out for the quantitative representation of confirmation corresponding to each of the clauses above:
 
 1. $D_{P}(h, e\mid k) = P(h\mid e \wedge k) - P(h\mid k);$
-2. $R_{P}(h, e\mid k) = \log[\frac{P(h\mid e \wedge k)}{P(h\mid k)}];$
-3. $L_{P}(h, e\mid k) = \log[\frac{P(e\mid h \wedge k)}{P(e\mid \neg h \wedge k)}].$
+1. $R_{P}(h, e\mid k) = \log[\frac{P(h\mid e \wedge k)}{P(h\mid k)}];$
+1. $L_{P}(h, e\mid k) = \log[\frac{P(e\mid h \wedge k)}{P(e\mid \neg h \wedge k)}].$
 
 (The bases of the logarithms are assumed to be strictly greater than 1.)
 
@@ -396,7 +396,7 @@ Let us go back to a classical HD case, where the (consistent) conjunction $h \we
 **Surprising prediction theorem** (SP) For any $e, h, k \in {\mathbf{L}}$ and any $P\in {\mathbf{P}}$ such that $h \wedge k\vDash e$ and $k\not\vDash e:$
 
 1. if $P(e\mid k)\lt 1,$ then $e$ relevance-confirms $h$ relative to $k$ and $C_{P}(h, e\mid k)$ is a decreasing function of $P(e\mid k);$
-2. if $P(e\mid k) = 1,$ then $e$ is relevance-neutral for $h$ relative to $k.$
+1. if $P(e\mid k) = 1,$ then $e$ is relevance-neutral for $h$ relative to $k.$
 
 Formally, it is fairly simple to show that (SP) characterizes relevance confirmation (see, e.g., Crupi, Festa, and Buttasi 2010, 80; Hájek and Joyce 2008, 123)[^crupi-2010][^crupi-2010-2][^hájek-2008][^hájek-2008-2], but the philosophical import of this result is nonetheless remarkable. For illustrative purposes, it is useful to assume the endorsement of the principle of total evidence (TE) as a default position for the Bayesian. This means that $P$ is assumed to represent *actual* degrees of belief of a rational agent, that is, given all the background information available. Then, by clause (i) of (SP), we have that the occurrence of $e$, a consequence of $h \wedge k$ (but not of $k$ alone), confirms $h$ relative to $k$ *provided that* $e$ was initially uncertain to some degree (even given $k$). In other words: $e$ *must have been predicted* on the basis of $h \wedge k$. Moreover, again by (i), the confirmatory impact will be stronger the more surprising (unlikely) the evidence was unless $h$ was conjoined to $k$. So, under TE, relevance confirmation turns out to embed a squarely predictivist version of hypothetico-deductivism! As we know, this neutralizes the charge of underdetermination, yet it comes at the usual cost, namely, the old evidence problem. In fact, if TE is in force, then clause (ii) of (SP) implies that no statement that is known to be true (thus assigned probability 1) can ever have confirmatory import.
 
@@ -433,7 +433,7 @@ Principle (SP) is also of much use in the ravens problem. Posit $h = \forall x(r
 What then if the sampling in not constrained $(k = \top)$ and the evidence now amounts to the finding of a black raven, $e = raven(a) \wedge black(a)$, versus a non-black non-raven, $e^* =\neg black(a) \wedge \neg raven(a)$? We’ve already seen that, for either Hempelian or HD-confirmation, $e$ and $e^*$ are on a par: both Hempel-confirm $h$, none HD-confirms it. In the former case, the original Hempelian version of the ravens paradox immediately arises; in the latter, it is avoided, but at a cost: $e$ is declared flatly irrelevant for $h$—a bit of a radical move. Can the Bayesian do any better? Quite so. Consider the following conditions:
 
 1. $P[raven(a)\mid h] = P[raven(a)] \gt 0$
-2. $P[\neg raven(a) \wedge black(a)\mid h] = P[\neg raven(a) \wedge black(a)]$
+1. $P[\neg raven(a) \wedge black(a)\mid h] = P[\neg raven(a) \wedge black(a)]$
 
 Roughly, (i) says that the size of the ravens population does not depend on their color (in fact, on $h$), and (ii) that the size of the population of black *non*-raven objects also does not depend on the color of ravens. Note that both (i) and (ii) seem fairly sound as far as our best understanding of our actual world is concerned. It is easy to show that, in relevance-confirmation terms, (i) and (ii) are sufficient to imply that $e = raven(a) \wedge black(a)$, but *not* $e^* = \neg raven(a) \wedge \neg black(a)$, confirms $h$, that is $C_{P}(h,e) \gt C_{P}(h,e^*) = 0$ (this observation is due to Mat Coakley). So the Bayesian relevance approach to confirmation can make a principled difference between $e$ and $e^*$ in both ordinal *and qualitative* terms. (A broader analysis is provided by Fitelson and Hawthorne 2010, Hawthorne and Fitelson 2010 [Other Internet Resources]. Notably, their results include the full specification of the sufficient *and necessary* conditions for the main inequality $C_{P}(h, e) \gt C_{P}(h, e^*)$.)
 
@@ -450,9 +450,9 @@ $$blite(x) \equiv (ex_{t\le T}(x)\rightarrow black(x)) \wedge (\neg ex_{t\le T}(
 As always heretofore, we assume $h = \forall x(raven(x)\rightarrow black(x)),$ $h^* = \forall x(raven(x)\rightarrow blite(x)).$ We then consider the set up where $k = raven(a) \wedge ex_{t\le T}(a),$ $e= black(a),$ and $P(e\mid k)\lt 1.$ Various authors have noted that, with Bayesian relevance confirmation, one has that $P(h\mid k)\gt P(h^*\mid k)$ is sufficient to imply that $C_{P}(h, e\mid k)\gt C_{P}(h^*,e\mid k)$ (see Gaifman 1979, 127–128; Sober 1994, 229–230; and Fitelson 2008, 131)[^fitelson-2008][^gaifman-1979][^sober-1994]. So, as long as the black hypothesis is perceived as initially more credible than its blite counterpart, the former will be more strongly confirmed than the latter. Of course, $P(h\mid k)\gt P(h^*\mid k)$ is an entirely commonsensical assumption, yet these same authors have generally, and quite understandably, failed to see this result as philosophically illuminating. Lacking some interesting, non-question-begging story as to why that inequality should obtain, no solution of the paradox seems to emerge. More modestly, one could point out that a measure of relevance confirmation $C_{P}(h, e\mid k)$ implies (i) and (ii) below.
 
 1. Necessarily (that is, for any $P\in {\mathbf{P}}$), $e$ confirms $h$ relative to $k$.
-2. Possibly (that is, for some $P\in {\mathbf{P}}$), each one of the following obtains:
-3. $e$ confirms that a raven will be black if examined after $T$, that is, $(raven(b)\wedge \neg ex_{t\le T}(b)) \rightarrow black(b),$ relative to $k$; *and*
-4. $e$ does *not* confirm that a raven will be white if examined after $T$, that is, $(raven(b)\wedge \neg ex_{t\le T}(b)) \rightarrow white(b),$ relative to $k$.
+1. Possibly (that is, for some $P\in {\mathbf{P}}$), each one of the following obtains:
+1. $e$ confirms that a raven will be black if examined after $T$, that is, $(raven(b)\wedge \neg ex_{t\le T}(b)) \rightarrow black(b),$ relative to $k$; *and*
+1. $e$ does *not* confirm that a raven will be white if examined after $T$, that is, $(raven(b)\wedge \neg ex_{t\le T}(b)) \rightarrow white(b),$ relative to $k$.
 
 Without a doubt, (i) and (ii) fall far short of a full and satisfactory solution of the blite paradox. Yet it seems at least a legitimate minimal requirement for a compelling solution (if any exists) that it implies both. It is then of interest to note that confirmation as firmness is inconsistent with (i), while Hempelian and HD-confirmation are inconsistent with (ii).
 
@@ -462,7 +462,7 @@ Without a doubt, (i) and (ii) fall far short of a full and satisfactory solution
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confirmation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confirmation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confirmation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confirmation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confirmation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confirmation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confirmation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confirmation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

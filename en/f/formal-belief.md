@@ -106,11 +106,11 @@ The remaining principles are the heart of System P. Cut says that adding conclus
 
 The final principle is best approached by way of one of its instances. Substituting $\neg \alpha$ for *β* yields the following principle:
 
-<table> <tr> <td> &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>If $\alpha \dproves \gamma$ and $\neg \alpha \dproves \gamma$, then $\top\dproves \gamma$.</td> <td>Case Reasoning</td> </tr> </table>
+<table class="vert-top wide"> <tr> <td> &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>If $\alpha \mathbin{\rvert\!{\sim}} \gamma$ and $\neg \alpha \mathbin{\rvert\!{\sim}} \gamma$, then $\top\mathbin{\rvert\!{\sim}} \gamma$.</td> <td>Case Reasoning</td> </tr> </table>
 
 Any genuine consequence relation ought to enable reasoning by cases. If I would infer *γ* irrespective of what I learned about *α*, I should be able to infer *γ* before the matter of *α* has been decided. In full generality, Or says that if *γ* follows defeasibly from both *α* and *β*, it ought to follow from their disjunction. Any consequence relation that satisfies Reflexivity, Right Weakening and Or must also satisfy the following principle:
 
-<table> <tr> <td> &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>If $\alpha \wedge \beta \dproves \gamma$, then $\alpha \dproves \beta \rightarrow \gamma$.</td> <td>Conditionalization</td> </tr> </table>
+<table class="vert-top wide"> <tr> <td> &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td> <td>If $\alpha \wedge \beta \mathbin{\rvert\!{\sim}} \gamma$, then $\alpha \mathbin{\rvert\!{\sim}} \beta \rightarrow \gamma$.</td> <td>Conditionalization</td> </tr> </table>
 
 Conditionalization says that upon learning new evidence, you never “jump to conclusions” that are not entailed by the deductive closure of your old beliefs with the new evidence. That is not an obviously appealing principle. An agent that starts out with only the trivial evidence $\top$ will either fail to validate Conditionalization or never make any ampliative inferences at all. Suppose that after observing 100 black ravens an agent validating Conditionalization comes to believe that all ravens are black. Then, at the outset of inquiry, she must have believed that either all ravens are black, or she will see the first non-black raven among the first hundred. Such an agent seems strangely opinionated about when the first counterexample to the inductive generalization must appear.
 
@@ -191,7 +191,7 @@ Closure, Success, Consistency and Extensionality all impose *synchronic* constra
 
 Preservation and Inclusion are the only norms that are really about *revision*–they capture the diachronic spirit of AGM revision. Inclusion says that revision by *α* should yield *no more* new beliefs than expansion by *α*. In other words, any sentence *β* that you come to believe after revising by *α* is a deductive consequence of *α* and your prior beliefs. Consider the following principle:
 
-<table> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>If $\beta \in \bB &#42; \alpha,$ then $(\alpha \rightarrow \beta)\in\bB$.</td> <td>Conditionalization</td> </tr> </table>
+<table class="vert-top cellpad-med-dense"> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>If $\beta \in \mathbf{B} &#42; \alpha,$ then $(\alpha \rightarrow \beta)\in\mathbf{B}$.</td> <td>Conditionalization</td> </tr> </table>
 
 In Section 2.1.1, we considered an analogue of conditionalization for nonmonotonic logic. All the same objections apply equally well in the context of belief revision. Recall from Section 1.2 that a deductive consequence relation admits a deduction theorem iff $\Delta \cup \{ \alpha\} \vdash \beta$ implies that $\Delta \vdash \alpha\rightarrow \beta.$ So long as a deduction theorem is provable for $\mathrm{Cn}(\cdot),$ Inclusion and Conditionalization are equivalent. If you found any of the arguments against Conditionalization convincing, you ought to be skeptical of Inclusion.
 
@@ -259,13 +259,13 @@ Subjective probability theory, often going under the sobriquet ‘Bayesianism,�
 The heart of subjective probability theory is roughly the following:
 
 1. There is a fundamental psychological attitude called *degree of belief*, sometimes *confidence* or *credence*, that can be represented by numbers in the $[0,1]$ interval.
-2. The degrees of belief of rational agents satisfy the axioms of probability theory.
-3. The degrees of belief of rational agents are *updated* by some flavor of probabilistic conditioning.
+1. The degrees of belief of rational agents satisfy the axioms of probability theory.
+1. The degrees of belief of rational agents are *updated* by some flavor of probabilistic conditioning.
 
 The first two principles are the synchronic requirements of Bayesian theory; the third principle concerns diachronic updating behavior. Most Bayesians would also agree to some version of the following principles, which link subjective probabilities with deliberation and action:
 
 1. Possible states of the world (*outcomes*) are assigned a *utility*: a positive or negative real number that reflects the desirability or undesirability of that outcome.
-2. Rational agents perform only those actions that maximize *expected* utility
+1. Rational agents perform only those actions that maximize *expected* utility
 
 What makes Bayesianism so formidable is that, in addition to providing an account of rational belief and its updating, it also provides an account of rational action and deliberation. No other theory can claim a developed, fine-grained account of all three of these aspects of belief. In the following we will briefly spell out some of the technical details of the Bayesian picture.
 
@@ -585,8 +585,8 @@ In other words: if an agent’s partial beliefs validate the probability axioms,
 Roorda (1995) makes three criticisms of the received view. Consider the following three propositions.
 
 1. Millard Fillmore was the 13th President of the United States;
-2. Millard Fillmore was a U.S. President;
-3. Millard Fillmore either was or was not a U.S. President.
+1. Millard Fillmore was a U.S. President;
+1. Millard Fillmore either was or was not a U.S. President.
 
 Of course, I am not as confident that Fillmore was the 13th president as I am in the truth of the tautology expressed in (3). Yet there does not seem to be anything wrong with saying that I fully believe each of (1), (2) and (3). However, if extremal probability is right, it is irrational to fully believe each of (1), (2) and (3) and not assign them all the same degree of belief.
 
@@ -704,8 +704,8 @@ As usual, let $W$ be a set of possible worlds. The agent is taken to be interest
 The agent’s partial beliefs are represented by a probability function $\mathrm{Pr}$ that is defined, at a minimum, over the algebra ${\bf A}$ generated by the question. Levi recommends the following procedure to determine which propositions are fully believed: disjoin all those elements of ${\bf Q}$ that have *maximal* expected epistemic utility and then close under deductive consequence. The *expected epistemic utility* of a hypothesis $H\in{\bf A}$ is defined as: $$E(H) := \mathrm{Pr}(H)\cdot U(H) + \mathrm{Pr}(\neg H)\cdot u(H),$$ where $U(H)$ is the epistemic utility of accepting $H$ when it is true, and $u(H)$ is the utility of accepting $H$ when it is false. How are $u(H), U(H)$ to be determined? Levi is guided by the following principles.
 
 1. True answers have greater epistemic utility than false answers.
-2. True answers that afford a high degree of relief from agnosticism have greater epistemic utility than true answers that afford a low degree of relief from agnosticism.
-3. False answers that afford a high degree of relief from agnosticism have greater epistemic utility than false answers that afford a low degree of relief from agnosticism.
+1. True answers that afford a high degree of relief from agnosticism have greater epistemic utility than true answers that afford a low degree of relief from agnosticism.
+1. False answers that afford a high degree of relief from agnosticism have greater epistemic utility than false answers that afford a low degree of relief from agnosticism.
 
 It is easy to object to these principles. The first principle establishes a lexicographic preference for true beliefs. It is conceivable that, contra this principle, an informative false belief that is approximately true should have greater epistemic utility than an uninformative true belief. The first principle precludes trading content against truthlikeness. It is also conceivable that, contra the third principle, one would prefer to be wrong, but not too opinionated, than wrong and opinionated. The only unexceptionable principle seems to be the second.
 
@@ -724,7 +724,7 @@ Contemporary contributions to the decision-theoretic tradition proceed different
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=formal-belief" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/formal-belief/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=formal-belief&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/formal-belief/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=formal-belief" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/formal-belief/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=formal-belief&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/formal-belief/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

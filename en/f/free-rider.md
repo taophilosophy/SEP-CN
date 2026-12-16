@@ -7,8 +7,8 @@
 In many contexts, the efficient production of a good by a group is jeopardized by the incentive each member of the group has not to contribute towards its production. If
 
 1. the benefit received by each member of the group depends mainly on the level of others’ contribution towards producing it,
-2. the cost of any one member’s contribution is likely to be greater than the resulting benefit to that member, and
-3. one member’s decision whether or not to contribute will have little effect on the level of contribution by others,
+1. the cost of any one member’s contribution is likely to be greater than the resulting benefit to that member, and
+1. one member’s decision whether or not to contribute will have little effect on the level of contribution by others,
 
 then each member may have an incentive not to contribute, leaving the work of producing the good to the others. In situations with this structure, I can reason: if others are producing the good, I will receive it without contributing; if not, I will not receive it if I do contribute; so either way, I am better off not contributing. But if many of us reason in the same way, this can threaten to make each worse off than they would have been if all had contributed. This is the free rider problem, which has two main manifestations. In its non-production manifestation, these incentives prevent us from producing the good at all. In its free riding manifestation, the good is being produced because some group members are contributing, but it is being produced inefficiently because of the non-contribution of others (the free riders). Notice that in the non-production manifestation, there is a free rider problem but no free riding—because there is no good-production on which to free ride.
 
@@ -150,13 +150,13 @@ In experimental social science, situations whose strategic structures present co
 The most commonly discussed free rider problems arise in relation to the production of public goods. Definitions of public goods vary; but most emphasize one or more of the following eight features:
 
 1. Free Availability: if a public good is available to one member of the group for which it is public, then it is freely available to each other member.
-2. Nonexcludability: if anyone is enjoying the good, no one else can be prevented from freely enjoying it without excessive cost to the would-be excluders.
-3. Compulsoriness: if anyone receives the good, no-one else can avoid doing so without excessive cost.
-4. Joint Consumption: one person's consumption of the good does not diminish the amount available for consumption by anyone else.
-5. Nonrivalness: one person's enjoyment of the good does not diminish the benefits available to anyone else from its enjoyment.
-6. Equality: if anyone receives the good, everyone receives the same amount.
-7. Indivisibility: there can be more than one consumer of the good, and each consumes the total output.
-8. Joint Supply: if the good is being consumed, no extra cost is required to supply the good to an additional consumer.
+1. Nonexcludability: if anyone is enjoying the good, no one else can be prevented from freely enjoying it without excessive cost to the would-be excluders.
+1. Compulsoriness: if anyone receives the good, no-one else can avoid doing so without excessive cost.
+1. Joint Consumption: one person's consumption of the good does not diminish the amount available for consumption by anyone else.
+1. Nonrivalness: one person's enjoyment of the good does not diminish the benefits available to anyone else from its enjoyment.
+1. Equality: if anyone receives the good, everyone receives the same amount.
+1. Indivisibility: there can be more than one consumer of the good, and each consumes the total output.
+1. Joint Supply: if the good is being consumed, no extra cost is required to supply the good to an additional consumer.
 
 There are entailments between members of this list; but, on the most straightforward reading of them, no two are equivalent.[^note-2] Broadly speaking, these features belong to three main families. The first three features are refinements of the idea that the good cannot be supplied to one person without making it available to others; the next four are refinements of the idea that one person’s consumption of the good does not impinge on others’ consumption of it; the last feature (joint supply) concerns the cost of extra consumption to the supplier of the good, rather than to other consumers. Paradigm examples of public goods—street lighting, national defence, firework displays, lighthouses, clean air—possess all three kinds of feature. But it is notable that features in the first family can be present without features in the second and third, as in the nonexcludable but rival “common pool goods” discussed by Ostrom and Ostrom (1977)[^ostrom-1977]: for example, fish stocks in the sea. And features in the second and third families can be present without features in the first, as in the excludable but nonrival “club goods” discussed by Buchanan (1965)[^buchanan-1965]: for example, a theatre performance.
 
@@ -276,7 +276,7 @@ Finally, there is this question: what measures is it justifiable for us to take 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-rider" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/free-rider/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=free-rider&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/free-rider/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=free-rider" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/free-rider/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=free-rider&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/free-rider/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

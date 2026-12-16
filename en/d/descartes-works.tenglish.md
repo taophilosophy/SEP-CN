@@ -29,45 +29,45 @@ Nor did the laborious desire for knowledge weary me, until at last I perceived t
 Theses according to both sides of the law concerning the settling of last wills
 
 1. A last will can generally be defined as the final clause of a will, according to which an inheritance is granted.
-2. Its most important division, not fully observed everywhere, is in that which is of the civil law and that which is of the law of the nations.
-3. For the latter [the law of the nations] receives powers from someone’s private ordering;
-4. The former [civil law] from public authority.
-5. The latter is executed by an adequate declaration alone;
-6. The former by observation, of all kinds, of the law.
-7. Finally the latter everyone, who has anything to dispose of, can make;
-8. The former indeed those only to whom the law or the prince will have allowed.
-9. We distinguish these therefore because the last will of the law of the nations is valid by pontifical law.
-10. Nor is any custom considered in that, but only natural justice.
-11. However, that of civil law is righty defined by Modestinus by a just determination of our will concerning that which someone wishes to happen after his death.
-12. Those under age do not have the power to do this.
-13. Nor the servants of a son, not even concerning merely unusual goods, with the exception of the castrated, or those who are like the castrated.
-14. Nor those wavering concerning their own estate, or those in error.
-15. Nor the insane, or those in a passionate rage.
-16. Nor the prodigal, the management of whose goods is prohibited.
-17. Nor those condemned by capital judgment, unless an appeal is pending.
-18. Nor anyone who is a servant.
-19. Nor finally anyone whom the law has judged to be dishonest and incapable, by reason of misconduct, of making a will.
-20. Such are heretics, and those who promote them, if they disdain to make amends within a year from the time when they are excommunicated.
-21. Moreover, this last will, which is of civil law, is made either by common law or singular law.
-22. That made by common law is either pronounced publicly or in writing.
-23. Which division arises from a different custom in each case.
-24. To be sure, that all the witnesses hear it publicly pertains to the custom of the former one.
-25. And therefore in those words understanding is altogether required.
-26. For the custom of the latter, that they sign at the same time and seal it with a seal-ring.
-27. Likewise as to written documents, that they were not written in marks.
-28. And indeed for both, that seven suitable witnesses are summoned.
-29. Who are questioned for the sake of this matter.
-30. And the unwilling would not continue all the way to the end.
-31. And in one continuous time the entire last will is completed.
-32. Moreover, a legatee also, for a will declared orally [not in writing], is a suitable witness.
-33. An heir in neither of the two.
-34. Whence it appears here that seven witnesses are required, not for simple proof, but most of all because of custom.
-35. These to be sure although after the completed testament, or immediately [missing text] cease to offer testimony.
-36. Or also [missing text] the suitable witnesses were not there at the making of the testament, yet the law does not fail in that [situation].
-37. But if it can be proven sufficiently anyplace, just as [missing text].
-38. By singular law a last will is made in which custom [missing text] of a soldier, or countryman, or added over and above [missing text].
-39. Also at the time of a contagion, the witnesses [missing text] is relaxed: of the rest moreover [missing text].
-40. That finally which avails only [missing text] last will.
+1. Its most important division, not fully observed everywhere, is in that which is of the civil law and that which is of the law of the nations.
+1. For the latter [the law of the nations] receives powers from someone’s private ordering;
+1. The former [civil law] from public authority.
+1. The latter is executed by an adequate declaration alone;
+1. The former by observation, of all kinds, of the law.
+1. Finally the latter everyone, who has anything to dispose of, can make;
+1. The former indeed those only to whom the law or the prince will have allowed.
+1. We distinguish these therefore because the last will of the law of the nations is valid by pontifical law.
+1. Nor is any custom considered in that, but only natural justice.
+1. However, that of civil law is righty defined by Modestinus by a just determination of our will concerning that which someone wishes to happen after his death.
+1. Those under age do not have the power to do this.
+1. Nor the servants of a son, not even concerning merely unusual goods, with the exception of the castrated, or those who are like the castrated.
+1. Nor those wavering concerning their own estate, or those in error.
+1. Nor the insane, or those in a passionate rage.
+1. Nor the prodigal, the management of whose goods is prohibited.
+1. Nor those condemned by capital judgment, unless an appeal is pending.
+1. Nor anyone who is a servant.
+1. Nor finally anyone whom the law has judged to be dishonest and incapable, by reason of misconduct, of making a will.
+1. Such are heretics, and those who promote them, if they disdain to make amends within a year from the time when they are excommunicated.
+1. Moreover, this last will, which is of civil law, is made either by common law or singular law.
+1. That made by common law is either pronounced publicly or in writing.
+1. Which division arises from a different custom in each case.
+1. To be sure, that all the witnesses hear it publicly pertains to the custom of the former one.
+1. And therefore in those words understanding is altogether required.
+1. For the custom of the latter, that they sign at the same time and seal it with a seal-ring.
+1. Likewise as to written documents, that they were not written in marks.
+1. And indeed for both, that seven suitable witnesses are summoned.
+1. Who are questioned for the sake of this matter.
+1. And the unwilling would not continue all the way to the end.
+1. And in one continuous time the entire last will is completed.
+1. Moreover, a legatee also, for a will declared orally [not in writing], is a suitable witness.
+1. An heir in neither of the two.
+1. Whence it appears here that seven witnesses are required, not for simple proof, but most of all because of custom.
+1. These to be sure although after the completed testament, or immediately [missing text] cease to offer testimony.
+1. Or also [missing text] the suitable witnesses were not there at the making of the testament, yet the law does not fail in that [situation].
+1. But if it can be proven sufficiently anyplace, just as [missing text].
+1. By singular law a last will is made in which custom [missing text] of a soldier, or countryman, or added over and above [missing text].
+1. Also at the time of a contagion, the witnesses [missing text] is relaxed: of the rest moreover [missing text].
+1. That finally which avails only [missing text] last will.
 
 René Descartes will try to defend the truth of these things (with God leading) [MISSING TEXT]
 

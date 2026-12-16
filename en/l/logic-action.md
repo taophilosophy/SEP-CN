@@ -31,7 +31,7 @@ The tree $(T,\lt)$ seems to correspond to a naïve picture familiar to us all: a
 To formalize the notion of action, begin with two general observations:
 
 1. usually an agent is not able to select one possible future to become the unique actual future, but
-2. by his action he can make sure that certain futures, which before his action are possible, are no longer possible after his action.
+1. by his action he can make sure that certain futures, which before his action are possible, are no longer possible after his action.
 
 This is where the choice function $C$ comes in: for each moment $m$ and agent $i, C$ yields a partitioning $C_i^m$ of the set $H_m$ of all histories through $m$. An equivalence class in $C_i^m$ is called a choice cell. (Note that two histories belonging to the same choice cell agree up to the moment in question but not necessarily later on.) If $h$ is a history running through $m$ we write $C_i^m(h)$ for the choice cell of which $h$ is a member. It is natural to associate $C_i^m$ with the set of actions open to the agent $i$ at $m$, and to think of the choice cell $C_i^m(h)$ as representing the action associated with $h$.
 
@@ -46,7 +46,7 @@ $$\begin{align*} (h,m) &\models \neg\phi \text{ iff } (h,m) \not\models \phi, \\
 Let us write $\mathopen{[\![}\phi\mathclose{]\!]}_m$ for the set $\left\{h \in H_m : (h,m) \models \phi\right\}$, that is, the set of histories agreeing with $h$ at least up to $m$ and such that *φ* is true with respect to the index consisting of that history and $m$. Defining formal truth-conditions for the stit operator there are at least two possibilities to be considered:
 
 1. $(h,m) \models {\mathsf{stit}}_i \phi$ iff $C^{m}_i(h) \subseteq\mathopen{[\![}\phi\mathclose{]\!]}_m$.
-2. $(h,m) \models {\mathsf{stit}}_i \phi$ iff $C^{m}_i(h) \subseteq\mathopen{[\![}\phi\mathclose{]\!]}_m$ and $\mathopen{[\![}\phi\mathclose{]\!]}_m \ne H_m$.
+1. $(h,m) \models {\mathsf{stit}}_i \phi$ iff $C^{m}_i(h) \subseteq\mathopen{[\![}\phi\mathclose{]\!]}_m$ and $\mathopen{[\![}\phi\mathclose{]\!]}_m \ne H_m$.
 
 To distinguish the two different operators that those conditions define, the former operator is called the *Chellas stit*, written ${\mathsf{cstit}}$, while the latter operator is called the *deliberative stit*, written ${\mathsf{dstit}}$.
 
@@ -85,12 +85,12 @@ The study of speech acts goes back to Austin (1957)[^austin-1957] and Searle (19
 Searle and Vanderveken (1985) develop a logic of speech acts which they call *illocutionary logic*. This was refined in Vanderveken 1990 and Vanderveken 1991. Already, Frege used in his *Begriffsschrift* the notation “$\vdash \phi$”, where *φ* denotes a proposition and “$\vdash$” the judgment sign. So, “$\vdash \phi$” says that *φ* is provable, but other interpretations of $\vdash$ are possible (accompanied by different notation; for example, “$\models \phi$” says that *φ* is true (in the model), “$\dashv \phi$” says that *φ* is refutable, and so on). An elementary speech act is of the form $F(\phi)$, where $F$ denotes an illocutionary point and *φ* a proposition. In turn, an illocutionary force is identified by exactly seven elements:
 
 1. a *point*,
-2. the mode of achievement of the illocutionary point,
-3. the degree of strength of the illocutionary point,
-4. the propositional content conditions,
-5. the preparatory conditions,
-6. the sincerity conditions,
-7. the degree of strength of the sincerity conditions.
+1. the mode of achievement of the illocutionary point,
+1. the degree of strength of the illocutionary point,
+1. the propositional content conditions,
+1. the preparatory conditions,
+1. the sincerity conditions,
+1. the degree of strength of the sincerity conditions.
 
 There are exactly five points according to Searle and Vanderveken (1985):
 
@@ -111,9 +111,9 @@ Davidson (1967)[^davidson-1967] gave an account of action sentences in terms of 
 Vendler (1957)[^vendler-1957] classified verbs into four groups:
 
 1. *states* (“know”, “sit”),
-2. *activities* (“run”, “eat”),
-3. *accomplishments* (“write a letter”, “build a house”), and
-4. *achievements* (“reach”, “arrive”).
+1. *activities* (“run”, “eat”),
+1. *accomplishments* (“write a letter”, “build a house”), and
+1. *achievements* (“reach”, “arrive”).
 
 Moens and Steedman (1988) add a fifth category:
 
@@ -262,7 +262,7 @@ In this entry we have briefly reviewed the history of the logic of action, in ph
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-action" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-action/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-action&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-action/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-action" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-action/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-action&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-action/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

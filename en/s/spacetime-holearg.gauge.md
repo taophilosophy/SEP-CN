@@ -54,8 +54,9 @@ Unfortunately that complicates matters. A nice mathematical condition for when s
 
 > *A transformation may be a gauge transformation and correspond to no real change in the physical reality represented if*
 >
+>
 > 1. *(observational verification fails) the changes in mathematical structures do not manifest in anything observable; and*
-> 2. *(determinism fails) the laws of the theory are unable to pick between the two structures related by the transformation, even when given expansive initial conditions on which the two agree*.
+> 1. *(determinism fails) the laws of the theory are unable to pick between the two structures related by the transformation, even when given expansive initial conditions on which the two agree*.
 
 The argument that justifies this criterion is the same as was used in the hole argument; it is just slightly generalized. The presumption is that it is possible to keep adding further mathematical embellishments to the mathematics of a physical theory until we are assuredly adding structures with no physical counterparts. The warning that we have reached this point of physical superfluity is that we can make changes to these mathematical structures that make no difference to what we observe and also outstrip the determining power of the laws of the theory. When those structures become invisible both to our powers of observation and to the theory’s laws, we are being warned that we have gone too far.
 

@@ -69,7 +69,7 @@ The problem of the relational nature of the contents of true singular thoughts c
 Ever since Frege, it has been standard practice in analytic philosophy to investigate the intentional structure of much human thought by inquiring into the logical structure of the language used by speakers to express it or to ascribe it to others. (See, e.g., Dummett (1973)[^dummett-1973] for a forceful justification.) Suppose that Ava correctly believes that Hesperus is shining as a result of seeing that Hesperus shines. Suppose also that she fails to believe that Phosphorus is shining because, although she correctly believes that Hesperus is called ‘Hesperus,’ she incorrectly believes that ‘Phosphorus’ is the name of a different planet (that she is not currently seeing) and she fails to know that ‘Phosphorus’ is in fact another name for Hesperus. So whereas the first belief report is true, the second belief report is false:
 
 1. Ava believes that Hesperus is shining.
-2. Ava believes that Phosphorus is shining.
+1. Ava believes that Phosphorus is shining.
 
 Given that ‘Hesperus’ and ‘Phosphorus’ are just names of the same object, how can Ava believe one thing and disbelieve the other? Given that ‘Hesperus’ and ‘Phosphorus’ apply to the same object, it would seem that ‘Hesperus is shining’ is true if and only if ‘Phosphorus is shining’ is true and that these two sentences express one and the same proposition. If what is essential to the proposition that Ava believes is that it is about Hesperus and the property of shining, how can she believe one thing and fail to believe the other since both are about Hesperus?
 
@@ -80,7 +80,7 @@ Frege (1892)[^frege-1892] offered a very influential solution to both puzzles. T
 The reason (3) and (4) can, on Frege’s view, have different truth-values is that the embedded sentences or ‘that’-clauses in (3) and (4)—namely (5) and (6)—do *not* express one and the same proposition. They express different propositions (or thoughts). Frege uses the German *Gedanke* for ‘thought.’
 
 1. Hesperus is shining.
-2. Phosphorus is shining.
+1. Phosphorus is shining.
 
 How can (5) and (6) express different propositions? Unlike non-ordinary contexts such as (3) and (4), in which they are part of an embedded ‘that’-clause, in ordinary contexts such as (5) and (6), ‘Hesperus’ and ‘Phosphorus’ have the same *Bedeutung* (or reference). But they have different senses (*Sinn*) or different modes of presentation of their common reference. On the Fregean view, what is essential to the thought or proposition expressed by an utterance of a sentence containing a singular term is its *sense*, not its reference. Propositions have senses, not individuals, as constituents. Ava lacks a piece of knowledge. But given that ignorance is not irrationality, Ava can rationally believe that Hesperus is shining and fail to believe that Phosphorus is shining. Similarly, a statement expressing a belief about identity can both be true and informative because the two singular terms that flank the identity sign in an identity statement have both a sense and a reference. The identity statement is true because they have the same reference. It is informative because they have different senses or they present their common reference via different modes of presentation.
 
@@ -111,7 +111,7 @@ Within the orthodox paradigm in the philosophy of mind and language of the 1960�
 Saul Kripke (1972)[^kripke-1972] noticed an important difference between the behavior of a proper name and the behavior of a coreferential definite description expressing a contingent or non-essential property of its referent, in modal contexts. Consider two sentences (9) and (10), each containing some modal operator like ‘might’ (that expresses a possibility) and such that the former contains a proper name while the latter contains a coreferential definite description:
 
 1. Jacques Chirac might have been a Socialist.
-2. The president of France elected in 2002 might have a been a Socialist.
+1. The president of France elected in 2002 might have a been a Socialist.
 
 The definite description ‘the president of France elected in 2002’ happens to be true of Jacques Chirac of whom it expresses a contingent property. There certainly exists a metaphysically possible world in which either Chirac was not a candidate in the 2002 French presidential elections or he was a candidate but he lost the election.
 
@@ -179,12 +179,12 @@ Within the orthodox paradigm, an entirely different reaction to the puzzles of i
 Intensionality (with an *s*) is non-extensionality. Two features are characteristic of extensionality. First, if a linguistic context is extensional, two coreferential terms can be substituted one for the other *salva veritate* as illustrated by (16) and (17):
 
 1. Hesperus shines.
-2. Phosphorus shines.
+1. Phosphorus shines.
 
 If (16) is true, so is (17). Secondly, the law of existential generalization applies to either (16) or (17) to yield ‘∃*x*(*x* shines).’ Not so with intensionality. As illustrated by examples (3) and (4) repeated here, the truth of (3) does not always entail the truth of (4):
 
 1. Ava believes that Hesperus is shining.
-2. Ava believes that Phosphorus is shining.
+1. Ava believes that Phosphorus is shining.
 
 Nor can existential generalization always be validly applied to sentences reporting beliefs, since from the fact that John believes that angels have wings, it does not follow that there are things such that John believes of them that they have wings.
 
@@ -195,8 +195,8 @@ Chisholm (1957) argued that reports or descriptions of intentional or psychologi
 The question can be decomposed into two questions. On the one hand, acceptance of intensionality as the criterion of intentionality seems to reflect the endorsement of a general linguistic view of intentionality in the following sense: what matters to the mental (i.e. non-linguistic) state reported are the properties of the linguistic report. There are at least two reasons for scepticism about the linguistic view of intentionality. On the other hand, there are some specific reasons for questioning two of Chisholm’s criteria. I start with the latter. It seems hard to deny that states of *knowledge* are states with intentionality. At least, reports of knowledge states satisfy Chisholm’s second non-substitutivity criterion. From the fact that knowledge ascription (18) is true, it does not follow that (19) is, even though ‘Cicero’ and ‘Tully’ are coreferential:
 
 1. Tom knows that Cicero denounced Catiline.
-2. Tom knows that Tully denounced Catiline.
-3. Cicero denounced Catiline.
+1. Tom knows that Tully denounced Catiline.
+1. Cicero denounced Catiline.
 
 However, unlike belief reports, reports of knowledge are *factive*: (18) could not be true unless (20) was true and Cicero did in fact denounce Catiline. Thus, unlike belief reports, reports of knowledge fail Chisholm’s third criterion. Given that (20) is extensional, it obeys the law of existential generalization. If the truth of (20) follows from the truth of (18) and if (20) satisfies the law of existential generalization, then so does (18). If so, then knowledge reports also fail to satisfy Chisholm’s first criterion.
 
@@ -207,7 +207,7 @@ The problem with this strategy is that there are sentences that seem to describe
 If seeing is intentional, then not all reports of intentionality are intensional. That not all reports of intentionality are intensional is a problem for the linguistic view according to which intensionality is the criterion of intentionality. A second problem is that intensionality is also a feature of sentences that are about phenomena other than intentionality. Sentences that involve or are about modalities such as necessity, about natural laws, about causation all exhibit intensionality. So, for example, the truth of (21) does not entail the truth of (22) even though everything that happens to exemplify property *Q* happens to exemplify property *R*:
 
 1. It is a natural law that all *P*s are *Q*.
-2. It is a natural law that all *P*s are *R*.
+1. It is a natural law that all *P*s are *R*.
 
 But necessity, natural laws or causation do not, on the face of it, exhibit what Brentano took to be the defining characteristics of intentionality. So it seems as if the intensionality of the report of a phenomenon is neither necessary nor sufficient for the intentionality of the reported phenomenon. Arguably, ‘P’, ‘Q’ and ‘R’ in (21)-(22) are not singular terms at all. If they are treated as such, then, even though they may be true of the same set of individuals, they do not refer or express one and the same property. Still, the point illustrated by nomicity is that the intensionality of a linguistic report is not sufficient for the intentionality of the reported phenomenon.
 
@@ -277,7 +277,7 @@ Finally, according to David Rosenthal’s “higher-order thought” theory of c
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intentionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intentionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intentionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intentionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intentionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intentionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intentionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intentionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

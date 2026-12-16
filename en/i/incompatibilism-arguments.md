@@ -87,7 +87,7 @@ It is widely agreed, by incompatibilists as well as compatibilists, that this is
 Putting aside this worry, we may classify arguments for incompatibilism as falling into one of two main varieties:
 
 1. Arguments for the claim that determinism would make it impossible for us to *cause and control our actions in the right kind of way.*
-2. Arguments for the claim that determinism would deprive us of the *power or ability to do or choose otherwise*.
+1. Arguments for the claim that determinism would deprive us of the *power or ability to do or choose otherwise*.
 
 Arguments of the first kind focus on the notions of self, causation, and responsibility; the worry is that determinism rules out the kind of causation that we invoke when we attribute actions to persons (“It was Suzy who broke the vase”) and make judgments of moral responsibility (“It wasn’t her fault; Billy pushed her”). Someone who argues for incompatibilism in this way may concede that the truth of determinism is consistent with the causal efficacy of our deliberation, choices, and attempts to act. But, she insists, determinism implies that the *only* sense in which we are responsible for what we do is the sense in which a dog or young child is responsible. Moral responsibility requires something more than this, she believes. Moral responsibility requires autonomy or self-determination: that our actions are caused and controlled by, and *only by*, our selves. To use a slogan popular in the literature: We act freely and are morally responsible only if *we* are the ultimate source of our actions.
 
@@ -164,8 +164,8 @@ We are supposed to agree that Victim is not morally responsible because he acts 
 The argument then goes as follows:
 
 1. Victim doesn’t act freely and, for that reason, is not morally responsible for what he does.
-2. If determinism is true, there is no relevant difference between Victim and *any* normal case of apparently free and morally responsible action.
-3. Therefore, if determinism is true no one ever acts freely or is morally responsible for what he does.
+1. If determinism is true, there is no relevant difference between Victim and *any* normal case of apparently free and morally responsible action.
+1. Therefore, if determinism is true no one ever acts freely or is morally responsible for what he does.
 
 We are supposed to accept premise 1 on the grounds of our intuitive response to the story about Victim. The argument for premise 2 is that if determinism is true, then we are like Victim with respect to the fact that we are merely the *proximate* causes of our actions. We do what we do because of the way we are (our psyche or “design” together with the total mix of our thoughts, desires, and other psychological states at the time of action) and the causes of these psychological characteristics *ultimately come from outside us, from forces and factors beyond our control*. The only difference between us (in this imagined scenario in which determinism is true) and Victim is that our psychological features are not the causal upshot of the work of a single Producer who had a specific plan for us. But this fact about the remote causes of our actions—that they are caused by a variety of natural causes rather than the intentional acts of a single agent—is not relevant to questions about our freedom and responsibility. Or so it is argued, by the advocates of Manipulation arguments.
 
@@ -220,8 +220,8 @@ Let’s turn now to arguments for incompatibilism based on the idea that a free 
 The most popular instance of this kind of argument is an argument that we will call “the desperate defense attorney’s argument” (Darrow 1924)[^darrow-1924]. The defense attorney’s argument is simple:
 
 1. My client is responsible for his crime only if he “made himself”—that is, only if *he* caused himself to be the kind of person he is.
-2. My client did not make himself.
-3. Therefore my client is not responsible for his crime.
+1. My client did not make himself.
+1. Therefore my client is not responsible for his crime.
 
 The defense attorney is trying to persuade the jurors that his client is not responsible for his action, but not for any of the standard excusing conditions—insanity, accident, mistaken belief, duress, mental handicap, and so on. Nor does he claim that there is anything that distinguishes his client from any of the rest of us. His argument is that his client is not responsible because he did not make himself. But none of us has made ourselves (at least not from scratch)—we are all the products of heredity and environment. So if we accept the defense attorney’s argument, it appears that we are committed to the conclusion that *no one is ever responsible for anything*.
 
@@ -238,10 +238,10 @@ The defense attorney (or philosopher) is defending premise (2) by arguing for a 
 This brings us to the philosopher’s version of the defense attorney’s argument. (For variations on this kind of argument, see Kane 1996, 1999, 2008, 2011a and Pereboom 2001, 2005, 2014.)[^kane-1996][^kane-1999][^kane-2011a][^pereboom-2001][^pereboom-2005][^pereboom-2014]
 
 1. We act freely (in the way necessary for moral responsibility) only if *we* are the ultimate sources (originators, first causes) of at least some of our choices.
-2. If determinism is true, then everything we do is ultimately caused by events and circumstances outside our control.
-3. If everything we do is ultimately caused by events and circumstances outside our control, then *we* are not the ultimate sources (originators, first causes) of any of our choices.
-4. Therefore, if determinism is true, we are not the ultimate sources of any of our choices.
-5. Therefore, if determinism is true, we never act freely and we are never morally responsible.
+1. If determinism is true, then everything we do is ultimately caused by events and circumstances outside our control.
+1. If everything we do is ultimately caused by events and circumstances outside our control, then *we* are not the ultimate sources (originators, first causes) of any of our choices.
+1. Therefore, if determinism is true, we are not the ultimate sources of any of our choices.
+1. Therefore, if determinism is true, we never act freely and we are never morally responsible.
 
 Premise (2) follows from the definition of determinism (at least given two widely accepted assumptions: that there is causation in a deterministic universe and that causation is a transitive relation). (For some doubts about the latter assumption, see Hall 2000.)[^hall-2000] Premise (3) is clearly true. So if we want to reject the conclusion, we must reject Premise (1).
 
@@ -435,7 +435,7 @@ Insofar as the Consequence argument has pointed us in the direction of these dee
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=incompatibilism-arguments" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/incompatibilism-arguments/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=incompatibilism-arguments&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/incompatibilism-arguments/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=incompatibilism-arguments" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/incompatibilism-arguments/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=incompatibilism-arguments&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/incompatibilism-arguments/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

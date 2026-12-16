@@ -21,8 +21,8 @@ Instead of inconsistency, the problem can also be put in terms of Oscar’s inab
 There is a well-known example to illustrate the point (Boghossian 1992a; 1994). Suppose Peter is a fan of opera and especially of Pavarotti, and assume he is slow switched unawares to Twin Earth. He continues to pursue his interest in opera—but on Twin Earth, he is unwittingly reading interviews of, and buying new albums by, Twin Pavarotti rather than Pavarotti. The problem then arises when memories of Pavarotti are drawn upon in Peter’s reasoning. Suppose he correctly remembers seeing Pavarotti (on Earth) swim in Lake Taupo. After the slow-switch, then, suppose he uses the memory as the first premise in the following argument:
 
 1. Pavarotti once swam in Lake Taupo.
-2. The singer I heard yesterday is Pavarotti.
-3. Hence, the singer I heard yesterday once swam in Lake Taupo.
+1. The singer I heard yesterday is Pavarotti.
+1. Hence, the singer I heard yesterday once swam in Lake Taupo.
 
 From Peter’s armchair, the reasoning looks perfectly valid. Yet in fact, ‘Pavarotti’ in (i) refers to Pavarotti on Earth, but ‘Pavarotti’ in (ii) refers to Twin Pavarotti. After all, (i) expresses a memory of Pavarotti, whereas (ii) expresses a judgment that is causally connected to Twin Pavarotti. If so, then the reasoning at (i)-(iii) blatantly equivocates on ‘Pavarotti’, even though Peter is unable to see this from the armchair.
 

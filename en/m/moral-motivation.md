@@ -114,8 +114,8 @@ The development of metaethical theories over roughly the past eighty some years 
 Shafer-Landau (2003)[^shafer-landau-2003] offers a formulation of what he calls the *Non-cognitivist Argument*, which helpfully makes explicit how theses that have figured in efforts to understand moral motivation have been employed to support noncognitivist anti-realism:
 
 1. Necessarily, if one sincerely judges an action right, then one is motivated to some extent to act in accordance with that judgment. (*Motivational Judgment Internalism*)
-2. When taken by themselves, beliefs neither motivate nor generate any motivationally efficacious states. (*Motivational Humeanism*)
-3. Therefore, moral judgments are not beliefs. (*Moral Non-cognitivism*)[^note-12]
+1. When taken by themselves, beliefs neither motivate nor generate any motivationally efficacious states. (*Motivational Humeanism*)
+1. Therefore, moral judgments are not beliefs. (*Moral Non-cognitivism*)[^note-12]
 
 Since moral realism incorporates the cognitivist claim that moral judgments are beliefs, the conclusion of the Non-cognitivist Argument entails that moral realism is false.
 
@@ -146,8 +146,8 @@ Whether or not Roskies’ (2006 and 2007) replies to many of these objections ar
 Prinz (2015)[^prinz-2015] has argued, in contrast to Roskies, that empirical evidence supports internalism. He argues first that “internalism can be understood as a psychological thesis” (61), rather than a conceptual or a priori truth, and then offers several empirical arguments in support of it. The first appeals to a view called “sentimentalism”.
 
 1. Moral judgments consist of emotional attitudes.
-2. Emotional attitudes are motivating.
-3. Therefore, moral judgments are motivating. (70)
+1. Emotional attitudes are motivating.
+1. Therefore, moral judgments are motivating. (70)
 
 The controversial step in the argument is the first premise. Prinz says that premise 1 is a statement of sentimentalism, the view that “moral judgments consist of feelings directed at whatever it is that we moralize” (70). He argues that the thesis supports various empirical predictions, which studies bear out. First, neuroimaging studies on moral cognition provide evidence that “people enter emotional states when they make moral judgments” (71). Second, studies show that induced emotions have an impact on moral judgment, and “different emotions have different effects” (72). For example, inducing disgust leads people to judge a scenario involving moral wrongness more harshly. Induced happiness increases positive moral judgments but not negative, whereas anger increases negative moral judgments but not positive moral judgments (72). Finally, people with differing emotional dispositions differ in moral judgments. For example, “psychopaths, who have deficits in several negative emotions, but not disgust, show insensitivity to crimes against persons, but are not known for sexual deviancy” (73), whereas those with Huntington’s disease have deficits in disgust, and exhibit patterns of sexual deviancy (72). These findings, Prinz contends, “add support to the claim that emotions are components of moral judgments. Emotions occur when people make moral judgments, they are used as information when reporting strength of moral attitudes, and emotional deficits lead to corresponding deficits in moral sensitivity” (73). According to Prinz, given this evidence, and given decades of research that links emotion to behavior, thereby supporting premise 2, this argument provides strong support for internalism.
 

@@ -43,8 +43,8 @@ By contrast, for the “never-been competent” patients, the Substituted Judgme
 When combined, these orthodox views generate one unified simple ordering of priority among the several standards and mechanisms for surrogate decision-making, an ordering found in answers to Q2 and Q2a prevailing in the literature (e.g., Brock 1995)[^brock-1995]:
 
 1. Honor a substantive advance directive, as an aid to Substituted Judgment, whenever such directive is available.
-2. Absent an advance directive, apply the Substituted Judgment standard based on available information about the patient's past decisions and values.
-3. If you cannot apply the Substituted Judgment standard — either because the patient has never been competent or because information about the patient's former wishes and values is unavailable — use the Best Interests standard.
+1. Absent an advance directive, apply the Substituted Judgment standard based on available information about the patient's past decisions and values.
+1. If you cannot apply the Substituted Judgment standard — either because the patient has never been competent or because information about the patient's former wishes and values is unavailable — use the Best Interests standard.
 
 Is this orthodox view correct?
 

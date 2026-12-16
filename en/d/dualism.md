@@ -235,9 +235,9 @@ Proponents of the argument respond that it is problematic to maintain both that 
 The conceivability argument comes in two forms: the disembodiment argument, originating in Descartes (*Meditation* V) and the zombie argument, made popular by Chalmers (1996; 2010)[^chalmers-1996][^chalmers-2010]. The disembodiment argument can be put as follows:
 
 1. It is conceivable that one’s mind might exist without one’s body.
-2. If it is conceivable that one’s mind might exist without one’s body then it is possible that one’s mind might exist without one’s body.
-3. Therefore, it is possible that one’s mind might exist without one’s body.
-4. Therefore, one’s mind is a different entity from one’s body.
+1. If it is conceivable that one’s mind might exist without one’s body then it is possible that one’s mind might exist without one’s body.
+1. Therefore, it is possible that one’s mind might exist without one’s body.
+1. Therefore, one’s mind is a different entity from one’s body.
 
 Descartes’ rationale for accepting premiss (1) can be found in Meditations I and II where he argues that one can coherently doubt that anything exists apart from one’s present conscious existence. Philip Goff summarises Descartes’ line of reasoning as follows:
 
@@ -250,9 +250,9 @@ Another important disembodiment argument appears in Kripke (1972, 336–7)[^krip
 Recent discussion has given greater weight to the second version of the conceivability argument, defended by Chalmers (1996, 94–9)[^chalmers-1996]. Rather than focussing on the idea of a disembodied mind, Chalmers focuses on the idea of a mindless body. More precisely, he focuses on the idea of a ‘philosophical zombie’ understood as an exact duplicate of a conscious human being, without the consciousness. The zombie argument can be put as follows:
 
 1. It is conceivable that a physical duplicate of some human should exist without consciousness (i.e. zombies are conceivable).
-2. If it is conceivable that a physical duplicate of some human should exist without consciousness, then it is possible that a physical duplicate of some human should exist without consciousness (i.e. if zombies are conceivable then zombies are possible).
-3. Therefore, it is possible that a physical duplicate of some human should exist without consciousness (i.e. zombies are possible).
-4. Therefore, consciousness is something over and above the physical.
+1. If it is conceivable that a physical duplicate of some human should exist without consciousness, then it is possible that a physical duplicate of some human should exist without consciousness (i.e. if zombies are conceivable then zombies are possible).
+1. Therefore, it is possible that a physical duplicate of some human should exist without consciousness (i.e. zombies are possible).
+1. Therefore, consciousness is something over and above the physical.
 
 Chalmers (2002)[^chalmers-2002] distinguishes two senses in which premiss (1) seems to be true. First, zombies are conceivable in the sense that we cannot rule out the possibility of such a scenario a priori: there is no apparent contradiction in the idea of a physical duplicate of a human that lacks consciousness. Secondly, zombies are conceivable in the sense that we seem to be able to positively imagine such a scenario in sufficient detail to see that it is not contradictory: one can picture what it would be like for a zombie to exist. For Chalmers, the case for premiss (2) consists in a theory of the relationship between semantics and modality to which we return below.
 
@@ -297,8 +297,8 @@ A related argument which may have its first statement in Madell (1981)[^madell-1
 Concerning ordinary physical objects, it is easy to imagine counterfactual cases where questions of identity become problematic. Take the example of a particular table. We can scale counterfactual suggestions as follows:
 
 1. This table might have been made of ice.
-2. This table might have been made of a different sort of wood.
-3. This table might have been made of 95% of the wood it was made of and 5% of some other wood.
+1. This table might have been made of a different sort of wood.
+1. This table might have been made of 95% of the wood it was made of and 5% of some other wood.
 
 The first suggestion would normally be rejected as clearly false, but there will come a point along the spectrum illustrated from (i) to (iii) where the question of whether the hypothesised table would be the same as the one that actually exists have no obvious answer. It seems that the question of whether it ‘really’ is the same one has no clear meaning: it is of, say, 75% the same matter and of 25% different matter; these are the only genuine facts in the case; the question of numerical identity can be decided in any convenient fashion, or left unresolved. There will thus be a penumbra of counterfactual cases where the question of whether two things would be the same is not a matter of fact.
 
@@ -332,7 +332,7 @@ Putting his anti-materialist argument outlined above, in section 1, in very gene
 
 We will not discuss (a) further, as it is discussed in section 5 of the entry on [phenomenal intentionality](../p/phenomenal-intentionality.md), An immaterialist response to (d) can be found in Robinson (2011)[^robinson-2011].
 
-Both (b) and (c) seem to draw out the claim that a material system lacks understanding. John Searle’s famous ‘Chinese Room’ argument (Searle 1980; see also the entry on the [Chinese Room Argument](../c/chinese-room.md)) seems to support this conclusion, at least if the material system takes the form of a classical computer, manipulating symbols according to rules. Searle imagines himself in a room with a letter box through which strings of symbols are posted in, and, following a book of rules, he puts out symbols which the rules dictate, given the strings he is receiving. In fact, Searle says, he has been conducting a conversation in Chinese, because the symbols are Chinese script, and the rules those on which a Chinese computer might work, but he has not understood a word. Therefore, neither does a computer understand, so we, understanding creatures, are not computers. If Searle is right, this is the end for the classical ‘syntactic engine’ as a model for thought.
+Both (b) and (c) seem to draw out the claim that a material system lacks understanding. John Searle’s famous ‘Chinese Room’ argument (Searle 1980; see also the entry on the [Chinese Room Argument](../c/chinese-room.md))[^searle-1980] seems to support this conclusion, at least if the material system takes the form of a classical computer, manipulating symbols according to rules. Searle imagines himself in a room with a letter box through which strings of symbols are posted in, and, following a book of rules, he puts out symbols which the rules dictate, given the strings he is receiving. In fact, Searle says, he has been conducting a conversation in Chinese, because the symbols are Chinese script, and the rules those on which a Chinese computer might work, but he has not understood a word. Therefore, neither does a computer understand, so we, understanding creatures, are not computers. If Searle is right, this is the end for the classical ‘syntactic engine’ as a model for thought.
 
 Another argument for the same conclusion is advanced by James Ross (2008, Ch. 6) and Edward Feser (2013)[^feser-2013]. This argument contends that for the kind of reasons given by Kripke (1982)[^kripke-1982], nothing material can have an exact or unambiguous conceptual content. For example, nothing about a machine can ever make it determinately true that it is engaging in addition, rather than a distinct function, ‘quaddition’ which yields the same results when x and y are smaller than some arbitrarily high number n, but that yield 5 otherwise. Since the machine’s internal operations can be interpreted in various ways, nothing about its physical configuration or computational history uniquely fixes which rule it is following. If it malfunctions and starts yielding quaddition outputs rather than addition outputs, the only thing that makes this count as a malfunction is extrinsic factors such as its designers’ intentions or our interpretations. By contrast, human thought processes can have an exact or unambiguous conceptual content: it is really true that humans can add rather than quuad. If so, it follows that human thought processes are not material.
 
@@ -379,8 +379,8 @@ Berkeley had entertained a similar theory to the one found in Hume’s main text
 There is a clash of intuitions here between which it is difficult to arbitrate. There is an argument that is meant to favour the need for a subject, as claimed by Berkeley and Foster.
 
 1. If the bundle theory were true, then it should be possible to identify mental events independently of, or prior to, identifying the person or mind to which they belong.
-2. It is not possible to identify mental events in this way.
-3. Therefore the bundle theory is false.
+1. It is not possible to identify mental events in this way.
+1. Therefore the bundle theory is false.
 
 E. J. Lowe (1996)[^lowe-1996] defends this argument and argues for (2) as follows.
 
@@ -444,7 +444,7 @@ Foster (1991)[^foster-1991] expresses it as follows:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dualism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dualism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

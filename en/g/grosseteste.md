@@ -216,8 +216,8 @@ The kind of vision and illumination that Grosseteste discusses in relation to sc
 Grosseteste’s keen interest in natural philosophy and science stands as a defining aspect of his intellectual pursuits. He authored numerous short scientific treatises, delving into specific issues and problems directly related to the natural world. This interest in the natural realm also permeates, in various ways, his philosophical and theological works. Over the past century, scholars have argued that Grosseteste played a pivotal role in shaping the scientific method. In particular, Crombie (1955, summarizing his work from 1953), claimed
 
 1. that Grosseteste was the first in the Latin West to articulate an experimental method in science (1955: 98);
-2. that he “seems to have been the first writer to make systematic use of a method of experimental verification and falsification” (1955: 107);
-3. that he attributed “special importance to mathematics in attempting to provide scientific explanations of the physical world” (1955: 111).
+1. that he “seems to have been the first writer to make systematic use of a method of experimental verification and falsification” (1955: 107);
+1. that he attributed “special importance to mathematics in attempting to provide scientific explanations of the physical world” (1955: 111).
 
 These claims, however, have sparked considerable debate.
 
@@ -275,7 +275,7 @@ In the Continent, Grosseteste’s philosophical impact primarily centered around
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grosseteste" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grosseteste/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grosseteste&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grosseteste/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grosseteste" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grosseteste/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grosseteste&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grosseteste/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

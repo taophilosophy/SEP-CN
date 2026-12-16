@@ -23,12 +23,12 @@ A sensory quality can be thought of as the distinctive property of an apparent p
 Sensory qualities pose a serious problem for materialist theories of the mind. For where, ontologically speaking, are they located? Suppose Bertie is experiencing a green after-image as a result of seeing a red flash bulb go off; the greenness of the after-image is the quality. Actual Russellian sense-data are immaterial individuals; so the materialist cannot admit that the greenness of the after-image is a property of an actual sense-datum. Nor is it plausible to suggest that the greenness is exemplified by anything physical in the brain (if there is some green physical thing in your brain, you are probably in big trouble). To sharpen the problem:
 
 1. Bertie is experiencing a green thing.
-2. Suppose that there is no physical green thing outside Bertie’s head. But
-3. There is no physical green thing inside Bertie’s head either.
-4. If it is physical, the green thing is either outside Bertie’s head or inside it. Thus,
-5. The green thing is not physical. [1,2,3,4] Thus,
-6. Bertie’s experience contains a nonphysical thing. [1,5] Thus,
-7. Bertie’s experience is not, or not entirely, physical. [6]
+1. Suppose that there is no physical green thing outside Bertie’s head. But
+1. There is no physical green thing inside Bertie’s head either.
+1. If it is physical, the green thing is either outside Bertie’s head or inside it. Thus,
+1. The green thing is not physical. [1,2,3,4] Thus,
+1. Bertie’s experience contains a nonphysical thing. [1,5] Thus,
+1. Bertie’s experience is not, or not entirely, physical. [6]
 
 This is a valid deductive argument against materialism, and its premises are hard to deny.
 
@@ -236,7 +236,7 @@ Representationalists of course respond by trying to specify distinct properties 
 
 One of the most interesting recent examples (not discussed by Macpherson) is offered by Nickel (2007)[^nickel-2007]:
 
-<table> <tbody> <tr> <td> <table class="all-rules cellpad-med shortcap"> <caption>Figure 1</caption> <tbody> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> </tr> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> </tr> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> </tr> </tbody> </table> </td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td> <table class="all-rules cellpad-med shortcap"> <caption>Figure 2</caption> <tbody> <tr> <td>&nbsp;1&nbsp;</td> <td>&nbsp;2&nbsp;</td> <td>&nbsp;3&nbsp;</td> </tr> <tr> <td>&nbsp;4&nbsp;</td> <td>&nbsp;5&nbsp;</td> <td>&nbsp;6&nbsp;</td> </tr> <tr> <td>&nbsp;7&nbsp;</td> <td>&nbsp;8&nbsp;</td> <td>&nbsp;9&nbsp;</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
+<table class="cellpad-med-dense"> <tbody> <tr> <td> <table class="all-rules cellpad-med shortcap"> <caption>Figure 1</caption> <tbody> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> </tr> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> </tr> <tr> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> <td>&nbsp;&nbsp;&nbsp;</td> </tr> </tbody> </table> </td> <td>&nbsp; &nbsp; &nbsp; &nbsp;</td> <td> <table class="all-rules cellpad-med shortcap"> <caption>Figure 2</caption> <tbody> <tr> <td>&nbsp;1&nbsp;</td> <td>&nbsp;2&nbsp;</td> <td>&nbsp;3&nbsp;</td> </tr> <tr> <td>&nbsp;4&nbsp;</td> <td>&nbsp;5&nbsp;</td> <td>&nbsp;6&nbsp;</td> </tr> <tr> <td>&nbsp;7&nbsp;</td> <td>&nbsp;8&nbsp;</td> <td>&nbsp;9&nbsp;</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
 Nickel says we can see an arbitrarily chosen set of constituent squares “as prominent.” For example, in Figure 1 we can see the squares corresponding to 1, 3, 5, 7, and 9 as prominent, or alternately see 2, 4, 6, and 8 as prominent, without changing where we look and, it seems, while representing just the same figure and its elements all the while. In particular, we need not change the focus of our vision, but leave it on the center of Figure 1, yet have different experiences.
 
@@ -358,7 +358,7 @@ Illusionism is criticized by Strawson (2006)[^strawson-2006], Prinz (2016)[^prin
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-representational" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-representational/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-representational&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-representational/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-representational" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-representational/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-representational&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-representational/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

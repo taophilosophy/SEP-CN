@@ -6,9 +6,9 @@
 
 ## The Intensionality of Abstractionist Possible World Semantics
 
-The intensionality of possible world semantics under an abstractionist ontology is vividly illustrated by extending the formal analysis provided in the supplementary document [The Extensionality of Possible World Semantics](possible-worlds.semantics-extensionality.md). Recall that the formalized first-order metalanguage in that document included the set membership predicate ∈ as well as some additional metalinguistic primitives. However, we will not need the world predicate ‘*World*’ or the constant ‘@’ for the actual world, as these are definable for the abstractionist. Abstractionist semantics requires the following:
+The intensionality of possible world semantics under an abstractionist ontology is vividly illustrated by extending the formal analysis provided in the supplementary document [The Extensionality of Possible World Semantics](possible-worlds.semantics-extensionality.md). Recall that the formalized first-order metalanguage in that document included the set membership predicate ∈ as well as some additional metalinguistic primitives. However, we will not need the world predicate ‘*World*’ or the constant ‘\@’ for the actual world, as these are definable for the abstractionist. Abstractionist semantics requires the following:
 
-<table> <tr> <td align="right"><i>SOA</i>(<i>x</i>):</td> <td>&nbsp;&nbsp;</td> <td><i>x</i> is a state of affairs</td> </tr> <tr> <td align="right"><i>Ob(</i><i>s</i>):</td> <td>&nbsp;&nbsp;</td> <td>(state of affairs) <i>s</i> obtains</td> </tr> <tr> <td align="right"><i>T</i>(&phi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>(formula) &phi; is true at (world) <i>w</i></td> </tr> <tr> <td align="right"><i>dom</i>(<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the domain of world <i>w</i></td> </tr> <tr> <td align="right"><i>ext</i>(&pi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the extension of (<i>n</i>-place predicate) &pi; at world <i>w</i></td> </tr> <tr> <td align="right"><i>den</i>(&tau;):</td> <td>&nbsp;&nbsp;</td> <td>the denotation of (constant or variable) &tau;</td> </tr> </table>
+<table cellpadding="0" cellspacing="0" border="0" width="0"> <tr> <td align="right"><i>SOA</i>(<i>x</i>):</td> <td>&nbsp;&nbsp;</td> <td><i>x</i> is a state of affairs</td> </tr> <tr> <td align="right"><i>Ob(</i><i>s</i>):</td> <td>&nbsp;&nbsp;</td> <td>(state of affairs) <i>s</i> obtains</td> </tr> <tr> <td align="right"><i>T</i>(&phi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>(formula) &phi; is true at (world) <i>w</i></td> </tr> <tr> <td align="right"><i>dom</i>(<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the domain of world <i>w</i></td> </tr> <tr> <td align="right"><i>ext</i>(&pi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the extension of (<i>n</i>-place predicate) &pi; at world <i>w</i></td> </tr> <tr> <td align="right"><i>den</i>(&tau;):</td> <td>&nbsp;&nbsp;</td> <td>the denotation of (constant or variable) &tau;</td> </tr> </table>
 
 We assume there are appropriate abstractionist axioms for these primitives, e.g., that only SOAs can obtain — ◻∀*x*(*Ob*(*x*) → *SOA*(*x*)) — that anything that could be an SOA is an SOA, ◻∀*x* (◇*SOA*(*x*) → *SOA*(*x*)) — and so on. To formalize the abstractionist notion of a possible world and to pick out the actual world, four auxiliary definitions are needed:
 
@@ -28,7 +28,7 @@ Given these we have:
 
 As before, truth can be defined as truth in the actual world:
 
-* *True*(φ) =<sub>*def*</sub> *T*(φ,@).
+* *True*(φ) =<sub>*def*</sub> *T*(φ,\@).
 
 Now, recall that the formalized definition of truth in basic possible world semantics yielded the following clause for (6):
 

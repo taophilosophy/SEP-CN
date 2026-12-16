@@ -19,10 +19,10 @@ Let $L$ be a language of interest — i.e. any bit of language in which the indu
 For all statements $A$, $B$, and $C$ in $L$:
 
 1. $0 \le P[A \mid B] \le 1$ premises support conclusions to some degree measured by real numbers between 0 and 1;
-2. If $B \vDash A$, then $P[A \mid B] = 1$ the premises of a logical entailment support its conclusion to degree 1;
-3. If $C \vDash B$ and $B \vDash C$, then $P[A \mid B] = P[A \mid C]$ logically equivalent premises support a conclusion to the same degree;
-4. If $C \vDash \neg(A \cdot B)$, then $P[(A \vee B) \mid C] = P[A \mid C] + P[B \mid C]$, unless $P[D \mid C] = 1$ for every statement $D$;
-5. $P[(A \cdot B) \mid C] = P[A \mid (B \cdot C)] \times P[B \mid C]$.
+1. If $B \vDash A$, then $P[A \mid B] = 1$ the premises of a logical entailment support its conclusion to degree 1;
+1. If $C \vDash B$ and $B \vDash C$, then $P[A \mid B] = P[A \mid C]$ logically equivalent premises support a conclusion to the same degree;
+1. If $C \vDash \neg(A \cdot B)$, then $P[(A \vee B) \mid C] = P[A \mid C] + P[B \mid C]$, unless $P[D \mid C] = 1$ for every statement $D$;
+1. $P[(A \cdot B) \mid C] = P[A \mid (B \cdot C)] \times P[B \mid C]$.
 
 Here are the theorems stated in the main text, together with their derivations.
 
@@ -40,8 +40,8 @@ Let $L$ be a language of interest — i.e. any bit of language in which some ind
 For all statements $A$, $B$, and $C$ in $L$:
 
 1. If $B \vDash A$, then $P[A \mid B] \ge P[C \mid C]$;
-2. $P[A \mid (B \cdot C)] \ge P[A \mid (C \cdot B)]$;
-3. $P[A \mid C] \ge P[(A \cdot B) \mid C]$;
-4. $P[(A \cdot C) \mid C] \ge P[A \mid C ]$;
-5. $P[C \mid C] = P[(A \cdot C) \mid C] + P[(\neg A \cdot C) \mid C]$, unless $P[\neg C \mid C] \ge P[C \mid C]$;
-6. $P[((A \cdot B) \cdot C) \mid C] = $ $P[(A \cdot (B \cdot C)) \mid (B \cdot C)] \times P[(B \cdot C) \mid C]$.
+1. $P[A \mid (B \cdot C)] \ge P[A \mid (C \cdot B)]$;
+1. $P[A \mid C] \ge P[(A \cdot B) \mid C]$;
+1. $P[(A \cdot C) \mid C] \ge P[A \mid C ]$;
+1. $P[C \mid C] = P[(A \cdot C) \mid C] + P[(\neg A \cdot C) \mid C]$, unless $P[\neg C \mid C] \ge P[C \mid C]$;
+1. $P[((A \cdot B) \cdot C) \mid C] = $ $P[(A \cdot (B \cdot C)) \mid (B \cdot C)] \times P[(B \cdot C) \mid C]$.

@@ -312,7 +312,7 @@ Modern Korean women Buddhist philosophers like Kim Iryŏp and Daehaeng have resh
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/korean-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=korean-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/korean-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=korean-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/korean-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=korean-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/korean-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -388,7 +388,7 @@ Modern Korean women Buddhist philosophers like Kim Iryŏp and Daehaeng have resh
 
 [^ko-1989]: Ko Ikjin, 1989, *Han’guk kodae Pulgyo sasangsa (한국고대* *불교사상사)* [*The History of Ancient Korean Buddhist Thought*], Seoul: Dongguk University Press.
 
-[^cho-2004]: Cho Eun-su, 2004, “T’ong Pulkyo tamnon ŭl chungsim ŭro pon Han’guk Pulgyosa insik (통불교 담론을 중심으로 본 한국 불교사 인식)” [Rethinking Korean Buddhist history through the Unified Buddhism discourse] *Pulgyo Pyŏngnon*, Vol. 21 [<https://www.budreview.com/news/articleView.html?idxno=335]>
+[^cho-2004]: Cho Eun-su, 2004, “T’ong Pulkyo tamnon ŭl chungsim ŭro pon Han’guk Pulgyosa insik (통불교 담론을 중심으로 본 한국 불교사 인식)” [Rethinking Korean Buddhist history through the Unified Buddhism discourse] *Pulgyo Pyŏngnon*, Vol. 21 [https://www.budreview.com/news/articleView.html?idxno=335]
 
 [^ch’oe-1918]: Ch’oe Namsŏn, 1918, “Chosŏn Pulgyo ŭi taegwan ŭro putŏ Chosŏn Pulgyo t’ongsa e kŭp’am (朝鮮佛敎의 大觀으로부터 「朝鮮佛敎通史」에 及함)” [Overview of Korean Buddhism: A Diachronic Approach to Korean Buddhism], *Chosŏn Pulgyo ch’ongbo*, vol. 11–12.
 

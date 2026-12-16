@@ -91,14 +91,14 @@ The two greatest names for classical Indian logic belong to logicians of the Bud
 Dignāga, it should be stressed, as a nominalist sees inference as proceeding from knowledge of particulars to other knowledge of particulars (avoiding the universals of the realists, as nicely explained by Hayes 1988 with reference to the Buddhist *apoha*, “exclusion,” theory of concepts)[^hayes-1988]. Dignāga formulates a threefold test for a good prover, *trairūpya-hetu*:
 
 1. the prover’s occurrence on the inferential subject of a proposed inference must be known to the subject S
-2. the prover’s occurrence at least once together with the probandum must be known to S
-3. no counter-case of a prover occurring without the probandum must be known to S.
+1. the prover’s occurrence at least once together with the probandum must be known to S
+1. no counter-case of a prover occurring without the probandum must be known to S.
 
 Uddyotakara in his *Nyāya-sūtra* commentary incorporates Dignāga’s ideas to formalize many of Vātsyāyana’s informal inferences. The Nyāya philosopher owes almost everything to his Buddhist adversaries, as opposed to his Nyāya predecessors, but he does criticize and alter what he sees as the certification conditions of inference as a knowledge source, combining Dignāga’s second and third tests into a single requirement, knowledge of pervasion. He also adds a third condition, the subject’s having to “reflect” and put the information together, so to say:
 
 1. *pakṣa-dharmatā*: the prover has to be known to S as qualifying the inferential subject
-2. *vyāpti-smaraṇa*: the prover’s being pervaded by the probandum has to be remembered by S
-3. *liṅga-parāmarśa*: S must connect by reflection the pervasion with the inferential subject.
+1. *vyāpti-smaraṇa*: the prover’s being pervaded by the probandum has to be remembered by S
+1. *liṅga-parāmarśa*: S must connect by reflection the pervasion with the inferential subject.
 
 The upshot of the addition may be interpreted as the recognition that knowledge is not closed under deduction considered in abstraction from the psychological process of “reflection.” But through that process, epistemic warrant—or “certainty,” *niścaya*—passes from premises to conclusion, and we act unhesitatingly, for example, to put a fire on yonder mountain out.
 
@@ -147,8 +147,8 @@ The Prābhākara takes the view that everyday testimonial knowledge wears, like 
 Testimonial knowledge is a matter of comprehending a statement, a transmitting sentence, and to be a transmitting sentence certain conditions must be met. The following three necessary conditions for a meaningful statement are proposed and discussed throughout the philosophical and grammatical literatures (Kunjunni Raja 1969: 149–169)[^raja-1969].
 
 1. words’ mutual “expectancy,” *ākāṅkṣā*
-2. semantic “fittingness,” *yogyatā*
-3. contiguity (or proper presentation, pronunciation and the like), *āsatti*
+1. semantic “fittingness,” *yogyatā*
+1. contiguity (or proper presentation, pronunciation and the like), *āsatti*
 
 The words in a sentence have their “expectancy” mutually satisfied in the completion of the sentence as a string of words. This and the third condition are pretty obviously required for sentential meaning, but not the second, at least not to philosophers of language in the West, although the notion seems related to the *a priori* as understood in early modern philosophy. In any case, semantic “fittingness” is connected to a theory of figurative meaning throughout the schools including the aesthetics literature. A stock negative example is “The gardener is watering the plants with fire” (*agninā siñcati*). Watering cannot be done with fire, and so the meanings of the words do not fit together except possibly figuratively. Some define *yogyatā* in a positive fashion, but it seems easy to find counterexamples (Kunjunni Raja 1969: 164–166)[^raja-1969]. Language has to be flexible so that we can report novelties. Furthermore, we understand something when we understand a false statement. Otherwise, again, we would not know where to look to determine its falsity, or truth, for that matter. Gaṅgeśa says explicitly that false statements as well as statements of doubt meet the requirement of semantic fittingness (*Tattva-cintā-maṇi*, testimony chapter, 372–373). Even statements that are not just false but that we know are false can pass the semantic-fittingness test, as, for example, (in the quip by A. Chakrabarti 1994)[^chakrabarti-1994][^chakrabarti-1994-2] the views of one’s opponents! For these and other reasons, Gaṅgeśa, for one, defines *yogyatā* negatively as “absence of knowledge of a blocker (of testimonial knowledge)” (*Tattva-cintā-maṇi*, testimony chapter, Sanskrit, IV.iii.6, p. 136). This shows a coherence tie. We cannot even understand testimony way out of whack with what we know already.
 
@@ -241,9 +241,9 @@ Phillips (2012)[^phillips-2012] maintains that Nyāya perceptual theory involves
 Although Ganeri (2010)[^ganeri-2010] offers an argument against the factivity (infallibility) of knowledge sources in Gaṅgeśa, it can be reconfigured around the concept of disjunctivism as follows.
 
 1. Gaṅgeśa is a naturalist.
-2. Naturalism is inconsistent with infallibilism, the idea that a cognition is *pramāṇa*-produced but is false.
-3. Disjunctivism is a form of infallibilism.
-4. So, Gaṅgeśa is not a disjunctivist.
+1. Naturalism is inconsistent with infallibilism, the idea that a cognition is *pramāṇa*-produced but is false.
+1. Disjunctivism is a form of infallibilism.
+1. So, Gaṅgeśa is not a disjunctivist.
 
 The core of Ganeri’s argument is focused on the view that naturalism requires fallibilism about knowledge sources in the sense that knowledge sources are ways of gaining knowledge that can go wrong, and the claim that perception as a knowledge source is disjunctive is inconsistent with the view that it is fallible. Disjunctivism goes along with infallibility.
 
@@ -261,7 +261,7 @@ Vaidya (2013)[^vaidya-2013] argues that the evidence in favor of disjunctivism p
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-india" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-india/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-india&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-india/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -228,13 +228,13 @@ $$\tag{16}\label{eq16} \forall x\exists fD(f, x) $$
 
 If we require \\eqref{eq16}, quantification over objects is reducible to intensional quantification:
 
-$$ \tag{17}\label{eq17} \forall x\Phi \equiv \forall f[\lambda x\,\Phi ](f). $$
+$$ \tag{17}\label{eq17} \forall x\Phi \equiv \forall f[\lambda x\,\Phi](f). $$
 
 More precisely, the implication $\eqref{eq16} \supset \eqref{eq17}$ is valid in *FOIL* semantics.
 
 We also might want to require the existence of *choice functions*. Suppose that we have somehow associated an object $d_{\Gamma }$ with each state *Γ* of a model. If our way of choosing $d_{\Gamma }$ can be specified by a formula of the language, we might want to say we have specified an intension. Requiring the validity of the following formula seems as close as we can come to imposing such an existence condition on *FOIL* models. For each formula *Φ*:
 
-$$ \Box \exists x\Phi \supset \exists f\Box [\lambda x\,\Phi ](f). $$
+$$ \Box \exists x\Phi \supset \exists f\Box [\lambda x\,\Phi](f). $$
 
 ### 3.5 Partial Intensional Objects
 
@@ -247,7 +247,7 @@ The language stays the same, but intension variables are now interpreted by *par
 Following the idea that nothing can be said about the present King of France, we break condition \\eqref{cond1} from Section 3.4 into two parts. Given a partial *FOIL* model ${\mathcal{M}}$ and a valuation $v$ in it:
 
 1. If $f$ does not designate at *Γ* with respect to $v$, it is not the case that ${\mathcal{M}}, \Gamma \vDash_{v} [\lambda x\,X](f)$
-2. If $f$ designates at *Γ* with respect to $v$, ${\mathcal{M}}, \Gamma \vDash_{v} [\lambda x\,X](f) \Leftrightarrow {\mathcal{M}}, \Gamma \vDash_{w} X$ where $w$ is like $v$ except that $w(x) = v(f, \Gamma )$
+1. If $f$ designates at *Γ* with respect to $v$, ${\mathcal{M}}, \Gamma \vDash_{v} [\lambda x\,X](f) \Leftrightarrow {\mathcal{M}}, \Gamma \vDash_{w} X$ where $w$ is like $v$ except that $w(x) = v(f, \Gamma )$
 
 Thus designating terms behave as they did before, but nothing can be truly asserted about non-designating terms.
 
@@ -274,7 +274,7 @@ As an attractive alternative, one could make definite descriptions into first-cl
 Semantically we can model definite descriptions by partial intensions. We say the term ${\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y)$ designates at state *Γ* of a partial *FOIL* model ${\mathcal{M}}$ with respect to valuation $v$ if ${\mathcal{M}}, \Gamma \vDash_{w} \phi (y)$ for *exactly one* $y$-variant $w$ of $v$. Then the conditions from section 3.5.1 are extended as follows.
 
 1. If ${\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y)$ does not designate at *Γ* with respect to $v$, it is not the case that ${\mathcal{M}}, \Gamma \vDash_{v} [\lambda x\,X]({\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y))$
-2. If ${\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y)$ designates at *Γ* with respect to $v$, ${\mathcal{M}}, \Gamma \vDash_{v} [\lambda x\,X]({\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y)) \Leftrightarrow {\mathcal{M}}, \Gamma \vDash_{w} X$ where $w$ is the $y$-variant of $v$ such that ${\mathcal{M}}, \Gamma \vDash_{w} \phi (y)$
+1. If ${\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y)$ designates at *Γ* with respect to $v$, ${\mathcal{M}}, \Gamma \vDash_{v} [\lambda x\,X]({\class{atoir}{\unicode[Times]{x3b9}}} y\phi (y)) \Leftrightarrow {\mathcal{M}}, \Gamma \vDash_{w} X$ where $w$ is the $y$-variant of $v$ such that ${\mathcal{M}}, \Gamma \vDash_{w} \phi (y)$
 
 One can show that the Russell approach and the approach just sketched amount to more-or-less the same thing. But with definite descriptions available as formal parts of the language, instead of just as removable abbreviations in context, one can see they determine intensions (possibly partial) that are specified by formulas.
 

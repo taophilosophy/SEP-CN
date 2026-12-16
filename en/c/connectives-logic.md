@@ -304,7 +304,7 @@ This suffers from the same defects in respect of the analogy with $\mathbin{\sty
 
 Let us sum up the lessons for the relations between existence and Cut-inductivity and between uniqueness and Id-inductivity that can be extracted from the foregoing discussion. Sequent calculus rules which are Id-inductive uniquely characterize the connective they govern, but not necessarily conversely: the $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$ rules are not Id-inductive, but they do uniquely characterize $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$, since they are already so strong that any sequent with at least one formula on the left and at least one on the right can be proved with their aid, and hence, in the reduplicated system with $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}'$, we can certainly prove $\phi\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}\psi \succ \phi\;\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}'\; \psi$ and the converse sequent—without even using the $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}'$ rules! (This is the kind of thing we have in mind in calling this a non-canonical form of uniqueness.) On the ‘existence’ side: it is not clear to the author whether any Cut-inductive rules governing a connective guarantee that they are conservative over the (system consisting of the) rules governing other connective—since Cut Elimination may fail for other reasons; nor do the examples just considered settle the converse, as we see from the following tabular summary of our findings, in which (a “Yes” by) “unique” means the rules uniquely characterize the connective, and “conservative” means that we have a conservative extension of any system of sequent-calculus rules not involving the given connective; $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}^*$ is not listed separately since it patterns the same way as $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <th scope="col">Id-inductive</th> <th scope="col">Unique</th> <th scope="col">Cut-inductive</th> <th scope="col">Conservative</th> </tr> <tr> <th scope="row">$\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$</th> <td>No</td> <td>Yes</td> <td>No</td> <td>No</td> </tr> <tr> <th scope="row">$\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$$^+$</th> <td>Yes</td> <td>Yes</td> <td>No</td> <td>No</td> </tr> <tr> <th scope="row">$\mathbin{\style{font-variant-caps: small-caps}{\text{Knot}}}$</th> <td>No</td> <td>No</td> <td>Yes</td> <td>Yes</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-small-dense centered hrules cell-center" aria-label="tabular summary of findings"> <tbody> <tr> <td>&nbsp;</td> <th scope="col">Id-inductive</th> <th scope="col">Unique</th> <th scope="col">Cut-inductive</th> <th scope="col">Conservative</th> </tr> <tr> <th scope="row">$\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$</th> <td>No</td> <td>Yes</td> <td>No</td> <td>No</td> </tr> <tr> <th scope="row">$\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$$^+$</th> <td>Yes</td> <td>Yes</td> <td>No</td> <td>No</td> </tr> <tr> <th scope="row">$\mathbin{\style{font-variant-caps: small-caps}{\text{Knot}}}$</th> <td>No</td> <td>No</td> <td>Yes</td> <td>Yes</td> </tr> </tbody> </table>
 
 That is enough on the subject of $\mathbin{\style{font-variant-caps: small-caps}{\text{Tonk}}}$ and variations. We will make one point about unique characterization and then give some examples of non-conservative extension which will involve introducing the important concepts of *special* and *universally representative connectives*. Some further ‘existence’ examples are deferred to the following section.
 
@@ -480,7 +480,7 @@ Material of interest on the subjects of special and universally representative c
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=connectives-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/connectives-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=connectives-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/connectives-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=connectives-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/connectives-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=connectives-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/connectives-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -628,7 +628,7 @@ The use of the $\mathbin{{\scriptsize\text{OR}}}$-notation in the three cases ab
 
 [^note-58]: This perspective has been urged by many theorists with otherwise differing inclinations, including Michael Dummett, Dana Scott, and Roman Suszko. When dealing with a two-element matrix exactly one of which is designated, as in Rautenberg’s maximality result in Section 2, the distinction between $h$ and $v_h$ collapses.
 
-[^aloni-2016]: Aloni, Maria, 2016, “Disjunction”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/win2016/entries/disjunction/](../d/disjunction.md)$\gt$.>
+[^aloni-2016]: Aloni, Maria, 2016, “Disjunction”, *The Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/win2016/entries/disjunction/](../d/disjunction.md)$\gt$.
 
 [^avron-1988]: Avron, Arnon, 1988, “The Semantics and Proof Theory of Linear Logic”, *Theoretical Computer Science*, 57: 161–187.
 
@@ -672,7 +672,7 @@ The use of the $\mathbin{{\scriptsize\text{OR}}}$-notation in the three cases ab
 
 [^cook-2005]: Cook, R.T., 2005, “What’s Wrong with Tonk?”, *Journal of Philosophical Logic*, 34: 217–226.
 
-[^cross-2018]: Cross, C., and F. Roelofsen, 2018, “Questions”, *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/spr2018/entries/questions/](../q/questions.md)$\gt$.>
+[^cross-2018]: Cross, C., and F. Roelofsen, 2018, “Questions”, *Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/questions/](../q/questions.md)$\gt$.
 
 [^dalla-2004]: Dalla Chiara, Maria Luisa, R. Giuntini, and R. Greechie, 2004, *Reasoning in Quantum Theory: Sharp and Unsharp Quantum Logics*, Dordrecht: Kluwer.
 
@@ -796,11 +796,11 @@ The use of the $\mathbin{{\scriptsize\text{OR}}}$-notation in the three cases ab
 
 [^jan-1953]: Łukasiewicz, Jan, 1953, “A System of Modal Logic”, *Journal of Computing Systems*, 1: 111–149. Reprinted in *Jan Łukasiewicz: Selected Works*, L. Borkowski (ed.), Amsterdam: North-Holland, 1970.
 
-[^macfarlane-2015]: MacFarlane, John, 2015, “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/sum2015/entries/logical-constants/](../l/logical-constants.md)$\gt$.>
+[^macfarlane-2015]: MacFarlane, John, 2015, “Logical Constants”, *The Stanford Encyclopedia of Philosophy* (Summer 2015 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/sum2015/entries/logical-constants/](../l/logical-constants.md)$\gt$.
 
 [^makinson-2014]: Makinson, David, 2014, “Intelim Rules for Classical Connectives”, in *David Makinson on Classical Methods for Non-Classical Problems*, S. O. Hansson (ed.), Dordrecht: Springer, pp. 359–385.
 
-[^mcnamara-2019]: McNamara, Paul, 2019, “Deontic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/sum2019/entries/logic-deontic/](../l/logic-deontic.md)$\gt$.>
+[^mcnamara-2019]: McNamara, Paul, 2019, “Deontic Logic”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/sum2019/entries/logic-deontic/](../l/logic-deontic.md)$\gt$.
 
 [^meyer-1974]: Meyer, Robert K., 1974, “Entailment is not Strict Implication”, *Australasian Journal of Philosophy*, 52: 211–231.
 
@@ -876,7 +876,7 @@ The use of the $\mathbin{{\scriptsize\text{OR}}}$-notation in the three cases ab
 
 [^schroeder-heister-1984]: Schroeder-Heister, Peter, 1984, “Popper’s Theory of Deductive Inference and the Concept of a Logical Constant”, *History and Philosophy of Logic*, 5: 79–110.
 
-[^schroeder-heister-2014]: –––, 2014, “Proof-Theoretic Semantics ”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL $= \lt$[<https://plato.stanford.edu/archives/sum2014/entries/proof-theoretic-semantics/](../p/proof-theoretic-semantics.md)$\gt$.>
+[^schroeder-heister-2014]: –––, 2014, “Proof-Theoretic Semantics ”, *The Stanford Encyclopedia of Philosophy* (Summer 2014 Edition), Edward N. Zalta (ed.), URL $= \lt$[https://plato.stanford.edu/archives/sum2014/entries/proof-theoretic-semantics/](../p/proof-theoretic-semantics.md)$\gt$.
 
 [^schroeder-heister-2015]: –––, 2015, “Harmony in Proof-Theoretic Semantics: A Reductive Analysis”, in Wansing (2015), pp. 329–358.
 

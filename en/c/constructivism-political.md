@@ -47,7 +47,7 @@ For reasons related to the “political” character of constructivism, discusse
 Regardless of whether it takes a more or a less ambitious form, we can analyze the constructivist conjecture as affirming at least the following two core claims.
 
 1. Some facts provide sound reasons for action because justified moral principles confer that positive normative status on those facts.
-2. Some sound moral principles can confer positive normative status on facts because those principles are validated by an appropriate procedural test.
+1. Some sound moral principles can confer positive normative status on facts because those principles are validated by an appropriate procedural test.
 
 Of course, many non-constructivists recognize *some* relationship between principles and agents’ reasons for action. They claim, for instance, that principles summarize our reasons or perform useful heuristic or strategic functions by enabling us to better identify or conform to our reasons. As a result, it is possible to assume that the first core claim is commonplace. The same risk applies to the second core claim unless the distinction between procedural and non-procedural tests is stated more clearly. To address these problems, and more fully understand the notions of status-conferral and procedural validation, it is worth noting some contrasts between constructivism and two further doctrines about what makes certain facts provide sound moral reasons and what justifies procedural tests, namely *rational intuitionism* and *consequentialism*.
 
@@ -114,13 +114,13 @@ The use of the “method of avoidance” is most apparent in Rawls’s conceptio
 In addressing the issue of the objectivity of judgments about political morality, Rawls first outlines several “widely recognized essentials” (Rawls 1993: 110 n. 16, and 110–112)[^rawls-1993] which he implies any adequate conception of an objectively successful moral judgment must affirm. Roughly stated, these essentials include recognizing that genuinely objective judgments do not merely voice psychological states but are
 
 1. supported by reasons and warrant inferences, and
-2. aspire to satisfy some standard of correctness.
+1. aspire to satisfy some standard of correctness.
 
 In addition, Rawls claims that any adequate conception of objectively successful judgments must
 
 1. assign reasons to agents and provide some ordering when reasons conflict,
-2. acknowledge a distinction between judgments being correct and merely appearing correct, and
-3. provide an account of how agents might arrive at the same or similar judgments.
+1. acknowledge a distinction between judgments being correct and merely appearing correct, and
+1. provide an account of how agents might arrive at the same or similar judgments.
 
 Discussing (ii) and (iv) respectively, for example, Rawls writes that it
 
@@ -271,8 +271,8 @@ Cohen’s defense of the strict principle provoked several widely discussed crit
 Cohen’s rescue mission focuses on three main features of constructivist principles of justice (G. A. Cohen 2008: 337)[^cohen-2008]:
 
 1. their grounding in empirical facts,
-2. their sensitivity to a plurality of evaluative grounds, like publicity and stability as well as equality, and
-3. their insensitivity to the possibility of injustice being genuine without being to anyone’s detriment.
+1. their sensitivity to a plurality of evaluative grounds, like publicity and stability as well as equality, and
+1. their insensitivity to the possibility of injustice being genuine without being to anyone’s detriment.
 
 We now outline each objection, and some possible replies that a constructivist might employ.
 
@@ -291,8 +291,8 @@ To refute the claim that first principles of justice are all fact-sensitive (G. 
 The argument for Cohen’s thesis starts from the intuitively plausible idea that affirming a normative principle, *P*, on some factual ground, *F*, commits one to a deeper conditional principle that involves *F* as an antecedent but does not entail that *F* obtains. Cohen then extends the idea by arguing that its repeated application to deeper principles will eventually deliver fact-insensitive conditional principles that are sound regardless of any empirical facts obtaining. To elaborate his argument, he appeals to three plausible premises:
 
 1. whenever some facts ground a principle there is an explanation that states how those facts provide some reason to affirm the principle;
-2. such an explanation involves or implies a deeper principle that is valid even in the absence of those facts; and
-3. either the deeper principle is itself fact-insensitive or it is grounded in facts in a way that is ultimately explained by a principle that is not grounded in any facts (G. A. Cohen 2008: 236–244)[^cohen-2008].
+1. such an explanation involves or implies a deeper principle that is valid even in the absence of those facts; and
+1. either the deeper principle is itself fact-insensitive or it is grounded in facts in a way that is ultimately explained by a principle that is not grounded in any facts (G. A. Cohen 2008: 236–244)[^cohen-2008].
 
 Cohen’s conclusion is that if, as constructivism claims, we should affirm sound fact-sensitive principles then we must also affirm some fact-insensitive principles.
 
@@ -406,7 +406,7 @@ We need to ask similar questions about political constructivism. Given the centr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructivism-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructivism-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructivism-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructivism-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructivism-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructivism-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructivism-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructivism-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

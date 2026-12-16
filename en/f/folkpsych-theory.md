@@ -27,8 +27,8 @@ A mainstream view in analytic philosophy is that folk psychology, or FP, is a th
 Many of today’s philosophers and psychologists maintain that FP abilities simply constitute, or are otherwise sponsored by, a Theory of Mind, or ToM (see Baron-Cohen, Lombardo, & Tager-Flusberg 2013)[^baron-cohen-2013]. This thesis is usually coupled with a familiar explanatory hypothesis about how FP understanding is achieved, namely, FP understanding is underwritten by capacities to mentalize or “mindread”. On the standard interpretation, mindreading minimally requires:
 
 1. Representing and attributing mental state attitudes (minimally belief and desire, but possibly other mental states too);
-2. Representing and attributing the contents of such attitudes;
-3. Appreciating how such attitudes structurally interrelate.
+1. Representing and attributing the contents of such attitudes;
+1. Appreciating how such attitudes structurally interrelate.
 
 Conditions 1–3 can be weakened in various ways, allowing for the possibility of mindreaders with less than fully-fledged folk psychological capacities. For example, it is possible to represent and attribute mental state concepts and contents other than only those of, say, beliefs and desires, and still qualify as a mindreader.
 
@@ -356,7 +356,7 @@ As to the question of how these results are achieved, LLMs clearly do not have a
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=folkpsych-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/folkpsych-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=folkpsych-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/folkpsych-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=folkpsych-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/folkpsych-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=folkpsych-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/folkpsych-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

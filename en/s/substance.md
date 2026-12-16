@@ -322,13 +322,13 @@ Wiggins assumes that individuating a temporally enduring object involves being a
 If *a* = *b* then there is a sortal *F* such that:
 
 1. *a* is an *F*
-2. *b* is an *F*
-3. *a* is the same *F* as *b*.
+1. *b* is an *F*
+1. *a* is the same *F* as *b*.
 
 The second claim is that if the object picked out by “*a”* also falls under another sortal, *G*, then so will the object picked out by “*b”*, and it will be the same *G* as *a*. This is represented as an application of Leibniz’s Law, for if *a* is the-same-*G*-as-*a* (as it must be) then, as *a* = *b*, *b* must be the-same-*G*-as-*a*. Hence for any sortal *G*:
 
 1. *a* is *G* iff *b* is *G*,
-2. if *a* is *G* then *b* is the same *G* as *a*.
+1. if *a* is *G* then *b* is the same *G* as *a*.
 
 The conclusion is striking because it is a denial that *a* and *b* might be identical under one form of identification, but not under another. In fact it implies that every individuable object falls under just one ultimate sortal. (Wiggins admits this in 2001: 67 n.7. What is meant by *ultimate* sortal will emerge below.)[^wiggins-2001] For every ultimate sortal has its own principle of individuation, and if an object fell under more than one, there could be a time at which it satisfied the criteria for one and not for the other. Wiggins’s thesis is a very strong claim, apparently backed up by a powerful argument. It is a strong claim for it purports to prove that any world with individuable objects must be constituted by Aristotelian substances. The argument is powerful because it follows by simple logic, granted seemingly plausible claims about identity, and Leibniz’s Law.
 
@@ -377,7 +377,9 @@ Jaworski is particularly clear in emphasising that he is a **causal pluralist** 
 It seems that modern hylomorphism faces the following dilemma. The following argument has appeal.
 
 > 1\. The concept of structure is essential to all or most natural sciences.
-> 2. If something is essential to a valid mode of explanation or understanding, then it should be conceived realistically.
+>
+> 1. If something is essential to a valid mode of explanation or understanding, then it should be conceived realistically.
+>
 >
 > therefore
 >
@@ -419,7 +421,7 @@ All non-relativist philosophical systems acknowledge substances in the most gene
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=substance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/substance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=substance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/substance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=substance" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/substance/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=substance&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/substance/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

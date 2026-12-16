@@ -209,9 +209,9 @@ The idea of a democratic unfreedom refers to the free acceptance of oppression a
 Marcuse’s point is that domination no longer requires force or the presence of an authority figure. The function of one-dimensional thinking is to produce a one-dimensional society by whittling down critical, two-dimensional consciousness. This is accomplished in several ways which will simply be listed here.
 
 1. The system must make the citizens think that they are freer than they really are.
-2. The system must provide the citizens with enough goods to keep them pacified.
-3. The citizens must identify with their oppressors.
-4. Political discourse must be eliminated.
+1. The system must provide the citizens with enough goods to keep them pacified.
+1. The citizens must identify with their oppressors.
+1. Political discourse must be eliminated.
 
 There is not enough space here to examine each of these. One example should suffice. It was shown earlier that the purpose of dialectical or negative thinking was to reveal social contradictions and demand the overcoming of those contradictions through social change. One-dimensional thinking smoothes over these contradictions and makes them invisible. A form of ideology is put in place where the oppressed identifies with the oppressor. People feel a sense of unity simply because they watch the same TV programs, or support the same sport teams. In politics, vague terms are used such as “the American people” or “the American way of life” to hide the very different ways that people in America actually experience America. The American way of life differs greatly between rich and poor Americans.
 
@@ -281,7 +281,7 @@ Feminists such as Jessica Benjamin and Nancy Chodorow have pointed out a particu
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcuse" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marcuse/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marcuse&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marcuse/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marcuse" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marcuse/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marcuse&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marcuse/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

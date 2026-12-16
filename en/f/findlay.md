@@ -181,8 +181,8 @@ The truth conditions of A and B differ. C is the correct translation of A.
 Prior claimed what is modalized by Findlay is a statement, but in Findlay’s text it is more like an event description, symbolized by “*x*”. What is modalized is a mode of occurring. Three modal laws are suggested in the 1941 article:
 
 1. Present (*x*) implies Present (Present (*x*)): What is present is presently present.
-2. Future (Present *x*) implies Present (Future *x*): What will be present is presently future.
-3. (Past *x*) or (Present *x*) or (Future *x*) implies Future (Past *x*): What is either past or present or future will be past.
+1. Future (Present *x*) implies Present (Future *x*): What will be present is presently future.
+1. (Past *x*) or (Present *x*) or (Future *x*) implies Future (Past *x*): What is either past or present or future will be past.
 
 Law III shows that Findlay has not excluded vacuous names for events. The laws apply to non-occurring events. For example, what is never future, for example, is never past, in models with no earliest moment.
 
@@ -323,7 +323,7 @@ Note: archival materials including lecture notes, letters, and manuscripts are s
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=findlay" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/findlay/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=findlay&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/findlay/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=findlay" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/findlay/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=findlay&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/findlay/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

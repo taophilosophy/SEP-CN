@@ -130,9 +130,9 @@ Most of these philosophical advances are reactions to the use of probability by 
 In 1961 Henry Kyburg pointed out that this policy conflicted with a principle of agglomeration: If you rationally believe $p$ and rationally believe $q$ then you rationally believe both $p$ and $q$. Little pictures of the same scene should sum to a bigger picture of the same scene. If rational belief can be based on an acceptance rule that only requires a high probability, there will be rational belief in a contradiction! To see why, suppose the acceptance rule permits belief in any proposition that has a probability of at least .99. Given a lottery with 100 tickets and exactly one winner, the probability of ‘Ticket $n$ is a loser’ licenses belief. Symbolize propositions about ticket $n$ being a loser as $p_n$. Symbolize ‘I rationally believe’ as $B$. Belief in a contradiction follows:
 
 1. $B{\sim}(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})$, by the probabilistic acceptance rule.
-2. $Bp_1 \mathbin{\&} Bp_2 \mathbin{\&} \ldots \mathbin{\&} Bp_{100}$, by the probabilistic acceptance rule.
-3. $B(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})$, from (2) and the principle that rational belief agglomerates.
-4. $B[(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100}) \mathbin{\&}{\sim}(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})]$, from (1) and (3) by the principle that rational belief agglomerates.
+1. $Bp_1 \mathbin{\&} Bp_2 \mathbin{\&} \ldots \mathbin{\&} Bp_{100}$, by the probabilistic acceptance rule.
+1. $B(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})$, from (2) and the principle that rational belief agglomerates.
+1. $B[(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100}) \mathbin{\&}{\sim}(p_1 \mathbin{\&} p_2 \mathbin{\&} \ldots \mathbin{\&} p_{100})]$, from (1) and (3) by the principle that rational belief agglomerates.
 
 More informally, the acceptance rule implies this: each belief that a particular ticket will lose is probable enough to justify believing it. By repeated applications of the agglomeration principle, conjoining all of these justified beliefs together gives a justified belief. Finally, conjoining that belief with the justified belief that one of tickets is a winner gives the contradictory belief to the to the effect that each will lose and one will win. Yet by agglomeration that too is justified.
 
@@ -147,9 +147,9 @@ The preface paradox does not rely on a probabilistic acceptance rule. The prefac
 At this juncture many philosophers join Kyburg in rejecting agglomeration and conclude that it can be rational to have jointly inconsistent beliefs. Kyburg’s solution to the preface paradox raises a methodological question about the nature of paradox. How can paradoxes change our minds if joint inconsistency is permitted? A paradox is commonly defined as a set of propositions that are individually plausible but jointly inconsistent. The inconsistency is the itch that directs us to scratch out a member of the set (or the pain that leads us to withdraw from the stimulus). For instance, much epistemology orbits an ancient riddle posed by the regress of justification, namely, which of the following is false?
 
 1. A belief can only be justified by another justified belief.
-2. There are no circular chains of justification.
-3. All justificatory chains have a finite length.
-4. Some beliefs are justified.
+1. There are no circular chains of justification.
+1. All justificatory chains have a finite length.
+1. Some beliefs are justified.
 
 Foundationalists reject (1). They take some propositions to be self-evident or they permit beliefs to be justified by non-beliefs (such as perceptions or intuitions). Coherentists reject (2). They tolerate some forms of circular reasoning. For instance, Nelson Goodman (1965) has characterized the method of reflective equilibrium as *virtuously* circular. Charles Saunders Peirce (1933–35, 5.250) may have rejected (3). The first clear rejector is Peter Klein (2007)[^klein-2007]. For a book-length defense, read Scott F. Aikin (2011)[^aikin-2011]. Infinitists believe that infinitely long chains of justification are no more impossible than infinitely long chains of causation. Finally, the epistemological anarchist rejects (4). As Paul Feyerabend refrains in *Against Method*, “Anything goes” (1988, vii, 5, 14, 19, 159).
 
@@ -434,7 +434,7 @@ I cannot specifically anticipate the first acquisition of the true belief that $
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-paradoxes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemic-paradoxes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemic-paradoxes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemic-paradoxes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-paradoxes" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemic-paradoxes/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemic-paradoxes&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemic-paradoxes/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

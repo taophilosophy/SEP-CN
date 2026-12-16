@@ -84,7 +84,7 @@ Interestingly, in addition to giving more weight to present satisfaction than to
 
 An agent’s preference structure need not be changing over time for it to prompt dynamic choice problems. Such problems can also be prompted by preferences that are stable but intransitive. One’s preferences count as transitive if they satisfy the following condition: for all *x*, *y*, and *z*, if one prefers *x* to *y*, and *y* to *z*, then one also prefers *x* to *z*. If one’s preferences over a set of options do not satisfy this condition, then these preferences count as intransitive. When one’s preferences over a set of options are intransitive, then one cannot rank the options from most preferred to least preferred. This holds even if one’s preferences over the options are complete, in the sense that all the options are ranked with respect to one another. Suppose, for example, that one prefers job *A* to job *B*, job *B* to job *C*, but job *C* to job *A*. In this case, one’s complete preferences over the set {job *A*, job *B*, job *C*} form a preference loop, which can be represented as follows:
 
-![job A > job B > job C > ](../assets/dynamic-choice/preference-loop1.jpg)
+![job A > job B > job C >](../assets/dynamic-choice/preference-loop1.jpg)
 
 *Figure 3.*
 
@@ -111,10 +111,10 @@ Given the money pump argument and the puzzle of the self-torturer, we can, it se
 Like intransitive preferences, vague goals or projects can prompt dynamic choice problems even if the agent’s preference structure is not changing over time. Indeed, some have suggested that the deep source of the self-torturer’s problem, and what prompts his intransitive preferences, is that his goal of avoiding extreme pain is vague in the sense that, in the situation described, avoiding extreme pain requires engaging in a multitude of goal-directed actions that are not individually necessary or sufficient for the achievement of the goal and that are thus dispensable and perhaps even dominated if considered individually (Tenenbaum and Raffman, 2012)[^tenenbaum-2012]. It may be helpful to consider a more familiar example of a vague goal or project, such as that of writing a good book. As Sergio Tenenbaum and Diana Raffman explain, this project may be characterizable as follows (2012, 99–100):
 
 1. Its completion requires the successful execution of many momentary actions.
-2. For each momentary action in which you execute the project, failure to execute that action would not have prevented you from writing the book.
-3. On many occasions when you execute the project, there is something else that you would prefer to be doing, given how unlikely it is that executing the project at this time would make a difference to the success of your writing the book.
-4. Had you failed to execute the project every time you would have preferred to be doing something else, you would not have written the book.
-5. You prefer executing the project at every momentary choice situation in which you could work on the project, over not writing the book at all.
+1. For each momentary action in which you execute the project, failure to execute that action would not have prevented you from writing the book.
+1. On many occasions when you execute the project, there is something else that you would prefer to be doing, given how unlikely it is that executing the project at this time would make a difference to the success of your writing the book.
+1. Had you failed to execute the project every time you would have preferred to be doing something else, you would not have written the book.
+1. You prefer executing the project at every momentary choice situation in which you could work on the project, over not writing the book at all.
 
 It is not difficult to see how, in a case like this, seemingly rational “local” decisions can lead one off course.
 
@@ -196,7 +196,7 @@ Although an agent with a dynamic choice problem can often be described as insuff
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dynamic-choice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dynamic-choice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dynamic-choice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dynamic-choice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dynamic-choice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dynamic-choice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dynamic-choice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dynamic-choice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

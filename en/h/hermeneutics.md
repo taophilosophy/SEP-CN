@@ -232,7 +232,7 @@ Finally, hermeneutical realism has also led to novel research on classical figur
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hermeneutics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hermeneutics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hermeneutics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hermeneutics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hermeneutics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hermeneutics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hermeneutics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hermeneutics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -488,7 +488,7 @@ The author wishes to thank David Liakos, co-author of Liakos and George 2019, fo
 
 [^hermeneutics-2020]: “tradition, n,” 2020, *OED Online*, Oxford University Press, <https://www-oed-com.srv-proxy1.library.tamu.edu/view/Entry/204302?rskey=6BvQhT&result=1&isAdvanced=false> (accessed August 02, 2020).
 
-[^tatjana-2024]: Tatjana Tömmel and Maurizio Passerin d’Entreves, 2024, “Hannah Arent,” in *The Stanford Encylcopedia of Philosophy* (Summer 2024), edited by Edward N. Zalta and Uri Nodelman. URL = [<https://plato.stanford.edu/archives/sum2024/entries/arendt/](../a/arendt.md).>
+[^tatjana-2024]: Tatjana Tömmel and Maurizio Passerin d’Entreves, 2024, “Hannah Arent,” in *The Stanford Encylcopedia of Philosophy* (Summer 2024), edited by Edward N. Zalta and Uri Nodelman. URL = [https://plato.stanford.edu/archives/sum2024/entries/arendt/](../a/arendt.md).
 
 [^heiden-2019]: van der Heiden, Gert-Jan, 2019, *The Voice of Misery: A Continental Philosophy of Testimony*, Albany: State University of New York Press.
 

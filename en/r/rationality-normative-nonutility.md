@@ -8,7 +8,7 @@
 
 Expected utility theory consists of three components. The first is a utility function that assigns real numbers to consequences. The second is a probability function that assigns real numbers between 0 and 1 to every possible event. The final component is an “aggregation norm” that holds that the value of an act is its expected utility value relative to these two functions, and that rational preferences track expected utility value (see the entry on [expected utility theory](../r/rationality-normative-utility.md)). Each challenge to EU theory can be thought of as a rejection of one or more of the three components as normative, and alternatives generally replace or extend the relevant component.
 
-It has long been observed that typical individuals do not in fact conform to expected utility theory, and in response, a number of descriptive alternatives have arisen, particularly in the field of economics (see Starmer 2000, Sugden 2004, Schmidt 2004 for surveys; see also the entry on [descriptive decision theory](../d/decision-theory-descriptive.md)). This article will primarily discuss views that have been put forth as normative.
+It has long been observed that typical individuals do not in fact conform to expected utility theory, and in response, a number of descriptive alternatives have arisen, particularly in the field of economics (see Starmer 2000, Sugden 2004, Schmidt 2004 for surveys; see also the entry on [descriptive decision theory](../d/decision-theory-descriptive.md))[^schmidt-2004][^starmer-2000][^sugden-2004]. This article will primarily discuss views that have been put forth as normative.
 
 ## 1. Expected Utility Theory
 
@@ -100,7 +100,7 @@ The first challenge to EU maximization stems from two ways that infinite utility
 
 First, some particular outcome might have *infinite utility* or infinite disutility. For example, *Pascal’s Wager* is motivated by the idea that eternal life with God has infinite value, so one should “wager for God” as long as one assigns some non-zero probability to God’s existence (Pascal 1670)[^pascal-1670]. If a particular outcome has infinite (dis)value, then the Continuity Axiom or the Archimedean Axiom will not hold. (See discussions in Hacking 1972 and Hájek 2003, and a related issue for utilitarianism in Vallentyne 1993, Vallentyne & Kagan 1997, and Bostrom 2011.)[^bostrom-2011][^hacking-1972][^hájek-2003][^vallentyne-1993][^vallentyne-1997]
 
-Second, all outcomes might have finite utility value, but this value might be *unbounded*, which, in combination with allowing that there can be infinitely many *states*, gives rise to various paradoxes. The most famous of these is the *St. Petersburg Paradox*, first introduced by Nicolas Bernoulli in a 1713 letter (published in J. Bernoulli *DW*). Imagine a gamble whose outcome is determined by flipping a fair coin until it comes up heads. If it lands heads for the first time on the *n*ᵗʰ flip, the recipient gets $\$2^n$; thus the gamble has infinite expected monetary value for the person who takes it (it has a $1/2$ probability of yielding \$2, a $1/4$ probability of yielding \$4, a $1/8$ probability of yielding \$8, and so forth, and
+Second, all outcomes might have finite utility value, but this value might be *unbounded*, which, in combination with allowing that there can be infinitely many *states*, gives rise to various paradoxes. The most famous of these is the *St. Petersburg Paradox*, first introduced by Nicolas Bernoulli in a 1713 letter (published in J. Bernoulli *DW*). Imagine a gamble whose outcome is determined by flipping a fair coin until it comes up heads. If it lands heads for the first time on the *n*ᵗʰ flip, the recipient gets \$$2^n$; thus the gamble has infinite expected monetary value for the person who takes it (it has a $1/2$ probability of yielding \$2, a $1/4$ probability of yielding \$4, a $1/8$ probability of yielding \$8, and so forth, and
 
 $$\left(\frac{1}{2}\right)(2) + \left(\frac{1}{4}\right)(4) + \left(\frac{1}{8}\right)(8) + \ldots \rightarrow \infty.$$
 
@@ -127,11 +127,11 @@ and has a representation theorem consisting of the standard EU axioms minus Cont
 
 When considering only the paradoxes of unbounded utility (not those of infinite utility), there are other ways to subsume EU maximization under a more general norm. Colyvan (2008)[^colyvan-2008] defines *relative expected utility* (unrelated to Bartha’s relative utility) of act $f = \{E_1, x_1;\ldots; E_n, x_n\}$ over $g = \{E_1, y_1;\ldots; E_n, y_n\}$ as:
 
-$$\REU(f,g) = \sum_{i = 1}^{n} p(E_{i}) \left(u(x_{i}) - u(y_{i})\right)$$
+$$\textrm{REU}(f,g) = \sum_{i = 1}^{n} p(E_{i}) \left(u(x_{i}) - u(y_{i})\right)$$
 
 In other words, one takes the difference in utility between $f$ and $g$ in each state, and weights this value by the probability of each state. Colyvan similarly defines the infinite state-space case as
 
-$$\REU(f,g) = \sum_{i = 1}^{\infty} p(E_{i}) \left(u(x_{i}) - u(y_{i})\right).$$
+$$\textrm{REU}(f,g) = \sum_{i = 1}^{\infty} p(E_{i}) \left(u(x_{i}) - u(y_{i})\right).$$
 
 The new norm is that $f \succcurlyeq g$ iff $\textrm{REU}(f, g) \ge 0.$ This rule agrees with EU maximization in cases of finite state spaces, but also agrees with state-wise dominance; so it can require that the Altadena game is preferred to the Pasadena game and the Petrograd game is preferred to the St. Petersburg game. (See also Colyvan & Hájek 2016.)[^colyvan-2016]
 
@@ -159,7 +159,7 @@ There are four options for understanding incommensurability. *Epistemicists* hol
 
 Aumann (1962)[^aumann-1962] shows that if we have a partial but not total preference ordering, then we can represent it by a utility function (not unique-up-to-positive-affine-transformation) such that $A \succ B$ implies $\textrm{EU}(A) \gt \textrm{EU}(B),$ but not *vice versa*. Aumann shows that there will be at least one utility function that represents the preference ordering according to (objective) EU maximization. Thus, we can represent a preference ordering as the *set of all utility functions* that “one-way” represent the decision-maker’s preferences. Letting $\textrm{EU}_u(A)$ be the expected utility of $A$ given utility function $u$:
 
-$$\begin{align} \cU = \big\{u \mid {}&(A \succ B \Rightarrow \EU_u (A) \succ \EU_u (B)) \\ &{}\amp (A \sim B \Rightarrow \EU_u (A) = \EU_u (B))\big\}. \end{align}$$
+$$\begin{align} \mathcal{U} = \big\{u \mid {}&(A \succ B \Rightarrow \textrm{EU}_u (A) \succ \textrm{EU}_u (B)) \\ &{}\mathbin{\&} (A \sim B \Rightarrow \textrm{EU}_u (A) = \textrm{EU}_u (B))\big\}. \end{align}$$
 
 If there is no incommensurability, then there will be a single (expectational) utility function in $\mathcal{U},$ as in standard EU theory. But when neither $A \succ B$ nor $B \succ A$ nor $A \sim B,$ there will be some $u \in\mathcal{U}$ such that $\textrm{EU}_u (A) \gt \textrm{EU}_u (B),$ and some $u'\in\mathcal{U}$ such that $\textrm{EU}_{u'}(B) \gt \textrm{EU}_{u'}(A)$; and *vice versa*.
 
@@ -174,7 +174,7 @@ $(A - B)$ might be generated by a set of utility functions, each of which repres
 
 Rabinowicz (2008)[^rabinowicz-2008] provides a model that allows for both parity and grades of incomparability. On his proposal, the betterness relation is represented by a class $K$ of “permissible preference orderings”, each of which may be complete or incomplete. He defines:
 
-$$ \begin{align} x \succ y & \text{ iff } (\forall R\in K)(x \succ_R y)\\ x \sim y & \text{ iff } (\forall R\in K)(x \sim _R y)\\ x \parallel y & \text{ iff } (\exists R\in K)(x \succ_R y) \amp (\exists R \in K)(x \succ_R x)\\ \end{align} $$
+$$ \begin{align} x \succ y & \text{ iff } (\forall R\in K)(x \succ_R y)\\ x \sim y & \text{ iff } (\forall R\in K)(x \sim _R y)\\ x \parallel y & \text{ iff } (\exists R\in K)(x \succ_R y) \mathbin{\&} (\exists R \in K)(x \succ_R x)\\ \end{align} $$
 
 (He defines $\succcurlyeq$ as the union of several “atomic” possibilities for $K.$) Letting $x\mathrel{\mathrm{T}} y$ hold iff $x \succ y$ or $y \succ x$ or $x \sim y,$ he then defines:
 
@@ -191,19 +191,19 @@ If the decision-maker’s preferences are represented by a set of utility functi
 
 First, we might choose any option which *some* committee member endorses; that is, we might choose any option which maximizes expected utility relative to *some* utility function:
 
-$$ \text{Permissible choice set } = \{ A \mid (\exists u \in \cU) (\forall B \in \cS)(\EU_u (A) \ge \EU_u (B))\}$$
+$$ \text{Permissible choice set } = \{ A \mid (\exists u \in \mathcal{U}) (\forall B \in \mathcal{S})(\textrm{EU}_u (A) \ge \textrm{EU}_u (B))\}$$
 
 Levi (1974)[^levi-1974] terms this rule *E-admissibility*, and Hare (2010)[^hare-2010] calls it *prospectism*. (See section 4.3.3 for Levi’s full proposal, and for extensions of this rule to the case in which the decision-maker does not have a single probability function.)
 
 Aumann suggests that we can choose any *maximal* option: any option that isn’t worse, according to all committee members, than some other particular option; that is, an option to which no other option is (strictly) preferred (assigned a higher utility by all utility functions):
 
-$$ \text{Permissible choice set } = \{A \mid (\forall B \in \cS ) (\exists u \in \cU)(\EU_u (A) \ge \EU_u (B)) \}$$
+$$ \text{Permissible choice set } = \{A \mid (\forall B \in \mathcal{S} ) (\exists u \in \mathcal{U})(\textrm{EU}_u (A) \ge \textrm{EU}_u (B)) \}$$
 
 This is a more permissive rule than E-admissibility: every E-admissible option will be maximal, but not *vice versa*. To see the difference between the two rules, notice that if the decision-maker has two possible rankings, $A \gt B \gt C$ and $C \gt B \gt A,$ then all three options will be maximal but only $A$ and $C$ will be E-admissible (no particular option is definitively preferred to $B,$ so $B$ is maximal; but it is definitive that something is preferred to $B,$ so $B$ is not E-admissible).
 
 A final possibility is that we can choose any option that is not *interval dominated* by another act (Schick 1979, Gert 2004)[^gert-2004][^schick-1979], where an interval dominated option has a lower “best” value than some other option’s “worst” value:
 
-$$ \text{Permissible choice set } = \{ A \mid (\forall B \in \cS )(\text{max}_u \EU_u (A) \ge \text{min}_u \EU_u (B))\} $$
+$$ \text{Permissible choice set } = \{ A \mid (\forall B \in \mathcal{S} )(\text{max}_u \textrm{EU}_u (A) \ge \text{min}_u \textrm{EU}_u (B))\} $$
 
 This is a more permissive rule than both E-admissibility and maximality.
 
@@ -234,11 +234,11 @@ To accommodate imprecise probabilities in decision-making, we need both an alter
 
 The first is to assign an *interval*, instead of a single number, to each proposition. For example, in the Ellsberg case:
 
-$$ \begin{align} p(\RED) & = [\lfrac{1}{3}], \\ p(\YELLOW) & = [0, \lfrac{2}{3}]; \\ p(\BLACK) & = [0, \lfrac{2}{3}].\\ \end{align} $$
+$$ \begin{align} p(\textrm{RED}) & = [1/3], \\ p(\textrm{YELLOW}) & = [0, 2/3]; \\ p(\textrm{BLACK}) & = [0, 2/3].\\ \end{align} $$
 
 The second is to represent the individual’s beliefs as a *set* of probability functions. For example, in the Ellsberg case:
 
-$$ \cQ = \{p\in\cP \mid p(\RED) = \lfrac{1}{3}\} $$
+$$ \mathcal{Q} = \{p\in\mathcal{P} \mid p(\textrm{RED}) = 1/3\} $$
 
 This means, for example, that the probability distribution $p(\mathrm{R}, \mathrm{B}, \mathrm{Y}) = \langle 1/3, 0, 2/3\rangle$ and the probability distribution $\langle 1/3, 1/3, 1/3\rangle$ are both compatible with the available evidence or possible “completion” of the individual’s beliefs.
 
@@ -260,25 +260,25 @@ Using the set-probability representation, we can associate to each probability d
 
 One proposal is that the value of an act is its minimum expected utility value; thus, a decision-maker should *maximize her minimum expected utility* (Wald 1950; Hurwicz 1951b; Good 1952; Gilboa & Schmeidler 1989)[^gilboa-1989][^good-1952][^hurwicz-1951b][^schmeidler-1989][^wald-1950]:
 
-$$\text{Γ-maximin}(f) = \text{min}_p (\EU_p(f))$$
+$$\text{Γ-maximin}(f) = \text{min}_p (\textrm{EU}_p(f))$$
 
 This rule is also sometimes known as MMEU. For the Ellsberg choices, the minimum expected utilities are, for $f_1$, $f_2$, $f_3$, and $f_4$, respectively: $1/3,$ $0,$ $1/3,$ and $2/3,$. These values rationalize the common preference for $f_1 \gt f_2$ and $f_4 \gt f_3.$ Conversely, an individual who *maximizes her maximum expected utility*—who uses Γ-maximax—would have the reverse preferences.
 
 Γ-maximin appears too pessimistic. We might instead use an EU-analogue of Hurwicz criterion: take a *weighted average of the minimum expected utility and the maximum expected utility*, with weight $\alpha \in[0, 1]$ corresponding to a decision-maker’s level of pessimism (Hurwicz 1951b; Shackle 1952; Luce & Raiffa 1957; Ellsberg 2001; Ghirardato et al. 2003)[^ellsberg-2001][^ghirardato-2003][^hurwicz-1951b][^luce-1957][^shackle-1952]:
 
-$$\alpha\text{-maximin}(f) = (1 - \alpha)(\text{min}_p (\EU_p (f))) + \alpha(\text{max}_p (\EU_p(f)))$$
+$$\alpha\text{-maximin}(f) = (1 - \alpha)(\text{min}_p (\textrm{EU}_p (f))) + \alpha(\text{max}_p (\textrm{EU}_p(f)))$$
 
 In the Ellsberg choice, this model will assign $\alpha(2/3)$ to $f_2$ and $(1 - \alpha)(1/3) + \alpha(1)$ to $f_3,$ making these acts disprefered to $f_1$ and $f_4,$ respectively, if $\alpha \lt 1/2$; preferred to $f_1$ and $f_4$ if $\alpha \gt 1/2$; and indifferent to $f_1$ and $f_4$ if $\alpha = 1/2.$
 
 Instead, we can assume the decision-maker considers two quantities when evaluating an act: the EU of the act, according to her “best estimate” at the probabilities ($\text{est}_p),$ and the minimum EU of the act as the probability ranges over $\mathcal{Q}$; she also assigns a degree of confidence $\varrho \in[0, 1]$ to her estimated probability distribution. The value of an act will then be a weighted average of her best estimate EU and the minimum EU, with her best estimate weighed by her degree of confidence (Hodges & Lehmann 1952; Ellsberg 1961)[^ellsberg-1961][^hodges-1952]:
 
-$$E(f) = \varrho(\text{est}_p (\EU_p(f))) + (1 - \varrho)(\text{min}_p (\EU_p(f)))$$
+$$E(f) = \varrho(\text{est}_p (\textrm{EU}_p(f))) + (1 - \varrho)(\text{min}_p (\textrm{EU}_p(f)))$$
 
 In the Ellsberg pairs, assuming the “best estimate” is that yellow and black each have probability $1/3$, this will assign $\varrho(1/3)$ to $f_2$ and $\varrho(2/3) + (1 - \varrho)(1/3)$ to $f_3,$ making these acts disprefered to $f_1$ and $f_4,$ respectively, as long as $\varrho \lt 1.$
 
 We can also combine these two proposals (Ellsberg 2001)[^ellsberg-2001]:
 
-$$ E(f) = \varrho(\text{est}_p \EU_p(f)) + (1 - \varrho) [(1 - \alpha)(\text{min}_p \EU_p(f)) + \alpha(\text{max}_p \EU_p(f))]$$
+$$ E(f) = \varrho(\text{est}_p \textrm{EU}_p(f)) + (1 - \varrho) [(1 - \alpha)(\text{min}_p \textrm{EU}_p(f)) + \alpha(\text{max}_p \textrm{EU}_p(f))]$$
 
 This model will rationalize the common preferences for many choices of *ϱ* and *α* (setting $\varrho = 0$ or $\alpha = 0$ yields previously-mentioned models).
 
@@ -288,7 +288,7 @@ We might add additional structure to the representation: to each probability fun
 
 A different kind of rule is *Choquet expected utility*, also known as *cumulative* utility (Schmeidler 1989; Gilboa 1987)[^gilboa-1987][^schmeidler-1989]. This rule starts with a function $v$ which, like a probability function, obeys $v(E)\in[0, 1],$ $v(0) = 0,$ $v(1) = 1,$ and $A \subseteq B$ implies $v(A) \le v(A).$ Unlike a probability function, however, $v$ is non-additive; and $v$ is not straightforwardly used to calculate an expectation. (Many economists refer to this function as a “non-additive subjective probability function”.). Choquet expected utility is a member of the *rank-dependent* family (Quiggin 1982, Yaari 1987, Kahneman & Tversky 1979, Tversky & Kahneman 1992, Wakker 2010)[^kahneman-1979][^quiggin-1982][^tversky-1992][^wakker-2010][^yaari-1987]. Functions in this family let the weight of an event in an act’s overall value depend on both the probability-like element and the event’s position in the ordering of an act, e.g., whether it is the worst or best event for that act. Formally, let $g' = \{E_1, x_1;\ldots; E_n, x_n\}$ be a re-ordering of act $g$ from worst event to best event, so that $u(x_1) \le \ldots \le u(x_n).$ The *Choquet expected utility* of $g'$ (and therefore of $g$) is:
 
-$$ \CEU(g') = u(x_{1}) + \sum_{i = 2}^{n} v\left(\bigcup_{j = i}^{n} E_{j}\right) \left(u(x_{i}) - u(x_{i - 1})\right)$$
+$$ \textrm{CEU}(g') = u(x_{1}) + \sum_{i = 2}^{n} v\left(\bigcup_{j = i}^{n} E_{j}\right) \left(u(x_{i}) - u(x_{i - 1})\right)$$
 
 If $v$ is additive, then $v$ is an (additive) probability function and CEU reduces to EU. If $v$ is convex $(v(E) + v(F) \le v(EF) + v(E v F)),$ then the individual is *uncertainty-averse*.
 
@@ -296,7 +296,7 @@ In the Ellsberg example, we are given $p(\textrm{RED}) = 1/3$ and $p(\textrm{BLA
 
 Then the values of the acts will be:
 
-$$ \begin{align} \CEU(f_1) & = 0 + v(\RED)(1 - 0) & = \lfrac{1}{3}\\ \CEU(f_2) & = 0 + v(\BLACK)(1 - 0) & = \lfrac{1}{9}\\ \CEU(f_3) & = 0 + v(\RED \lor \YELLOW)(1 - 0) &= \lfrac{4}{9}\\ \CEU(f_4) & = 0 + v(\BLACK \lor \YELLOW)(1 - 0) &= \lfrac{2}{3}\\ \end{align} $$
+$$ \begin{align} \textrm{CEU}(f_1) & = 0 + v(\textrm{RED})(1 - 0) & = 1/3\\ \textrm{CEU}(f_2) & = 0 + v(\textrm{BLACK})(1 - 0) & = 1/9\\ \textrm{CEU}(f_3) & = 0 + v(\textrm{RED} \lor \textrm{YELLOW})(1 - 0) &= 4/9\\ \textrm{CEU}(f_4) & = 0 + v(\textrm{BLACK} \lor \textrm{YELLOW})(1 - 0) &= 2/3\\ \end{align} $$
 
 This assignment recovers the Ellsberg preferences.
 
@@ -308,19 +308,19 @@ Another different type of proposal focuses on selection of *permissible* options
 
 The first possibility is that a decision-maker is permitted to pick an act just in case *some* committee member is permitted to pick it over all the alternatives: just in case it maximizes expected utility relative to *some* probability function in the set. This is known as *E-admissibility* (Levi 1974, 1983, 1986; Seidenfeld, Schervish, & Kadane 2010)[^levi-1974][^levi-1983][^levi-1986][^seidenfeld-2010]:
 
-$$ \text{Permissible choice set } = \{A \mid (\exists p\in\cQ )(\forall B \in \cS)(\EU_p(A) \ge \EU_p(B))\}$$
+$$ \text{Permissible choice set } = \{A \mid (\exists p\in\mathcal{Q} )(\forall B \in \mathcal{S})(\textrm{EU}_p(A) \ge \textrm{EU}_p(B))\}$$
 
 Levi in fact tells a more complicated story about what a decision-maker is permitted to choose, in terms of a procedure that rules out successively more and more options. First, the procedure selects from all the options just the ones that are E-admissible. Next, the procedure selects from the E-admissible options just the ones that are *P-admissible*: options that “do best” at preserving the E-admissible options (the idea being that a rational agent should keep her options open). Finally, the procedure selects from the P-admissible options just the ones that are *S-admissible*: options that maximize the minimum utility. (Note that this last step involves maximin, not Γ-maximin.)
 
 A more permissive rule than E-admissibility permits a choice as long there is *no* particular alternative that the committee members *unanimously* (strictly) prefer. As in the case of utility-sets, this rule is known as *maximality* (Walley 1991)[^walley-1991]:
 
-$$ \text{Permissible choice set } = \{A \mid (\forall B\in\cS)(\exists p \in\cQ )(\EU_p(A) \ge \EU_p (B))\}$$
+$$ \text{Permissible choice set } = \{A \mid (\forall B\in\mathcal{S})(\exists p \in\mathcal{Q} )(\textrm{EU}_p(A) \ge \textrm{EU}_p (B))\}$$
 
 (See section 3.3 for an example of the difference between E-admissibility and maximality.)
 
 More permissive still is the rule that a choice is permissible as long as it is not *interval dominated* (Schick 1979, Kyburg 1983)[^kyburg-1983][^schick-1979]: its maximum value isn’t lower than the minimum value of some other act.
 
-$$\text{Permissible choice set } = \{A \mid (\forall B\in \cS)(\text{max}_p \EU_p(A) \ge \text{min}_p \EU_p(B))\}$$
+$$\text{Permissible choice set } = \{A \mid (\forall B\in \mathcal{S})(\text{max}_p \textrm{EU}_p(A) \ge \text{min}_p \textrm{EU}_p(B))\}$$
 
 For a proof showing that Γ-maximax implies E-admissibility; Γ-maximin implies maximality; E-admissibility implies maximality; and maximality implies interval dominance, see Troffaes (2007)[^troffaes-2007].
 
@@ -376,7 +376,7 @@ In a different series of articles (Stefánsson & Bradley 2015, 2019)[^bradley-20
 
 Other proposals hold that we should reject the aggregation norm of expected utility. The earliest of these came from Allais himself, who held that decision-makers care not just about the mean utility of a gamble, but also about the dispersion of values. He proposes that individuals maximize expected utility plus a measure of the riskiness of a gamble, which consists in a multiple of the standard deviation of the gamble and a multiple of its skewness. Formally, if $s$ stands for the standard deviation of $L$ and $m$ stands for the skewness of $L,$ then the utility value of $L$ will be (Allais 1953, Hagen 1979)[^allais-1953][^hagen-1979]:
 
-$$\text{AH}(L) = \EU(L) + F(s, m/s^2) + \varepsilon$$
+$$\text{AH}(L) = \textrm{EU}(L) + F(s, m/s^2) + \varepsilon$$
 
 where *ε* is an error term. He thus proposes that riskiness is an independently valuable property of a gamble, to be combined with (and traded off against) its expected utility. This proposal essentially treats the riskiness of a gamble as a property that is (dis)valuable in itself (see also Nozick 1993 on symbolic utility)[^nozick-1993].
 
@@ -384,7 +384,7 @@ A final approach treats global sensitivity as a feature of the decision-maker’
 
 Formally, let $g' = \{E_1, x_1;\ldots; E_n, x_n\}$ be a re-ordering of act $g$ from worst event to best event, so that $u(x_1) \le \ldots \le u(x_n).$ Then the *risk-weighted expected utility* of $g$ is:
 
-$$ \REU (g') = u(x_{1}) + \sum_{i = 2}^{n} r \left(\sum_{j = i}^{n} p(E_{j})\right) \left(u(x_{i}) - u( x_{i - 1})\right)$$
+$$ \textrm{REU} (g') = u(x_{1}) + \sum_{i = 2}^{n} r \left(\sum_{j = i}^{n} p(E_{j})\right) \left(u(x_{i}) - u( x_{i - 1})\right)$$
 
 with $0 \le r(p) \le 1,$ $r(0) = 0$ and $r(1) = 1,$ and $r(p)$ non-decreasing.
 
@@ -406,7 +406,7 @@ For theories that reject the Sure-thing Principle or the Independence Axiom, sev
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-normative-nonutility" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-normative-nonutility/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-normative-nonutility&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-normative-nonutility/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-normative-nonutility" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-normative-nonutility/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-normative-nonutility&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-normative-nonutility/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

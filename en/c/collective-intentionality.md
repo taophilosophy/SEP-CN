@@ -9,7 +9,7 @@ Collective intentionality is the power of minds to be jointly directed at object
 Collective intentional attitudes involve a plurality of participants in such a way that the attitudes in question can be ascribed to individuals *as a group,* or unit. The main philosophical challenge connected with the analysis of collective intentionality is in the tension within the expression “individuals as a group”. It can be spelled out as a contradiction between the following two widely accepted claims (the Central Problem):
 
 1. Collective intentionality is no simple summation, aggregate, or distributive pattern of individual intentionality (the Irreducibility Claim);
-2. Collective intentionality is had by the participating individuals, and all the intentionality an individual has is their own (the Individual Ownership Claim).
+1. Collective intentionality is had by the participating individuals, and all the intentionality an individual has is their own (the Individual Ownership Claim).
 
 Over the last couple of decades, a number of theories of collective intentionality have been proposed, pointing towards different ways to solve this tension.
 
@@ -99,9 +99,10 @@ What do the agents *A* and *B* have to intend for their intention to go for a wa
 
 > We intend to *J* if and only if
 >
+>
 > 1. (a) I intend that we *J* and (b) you intend that we *J*.
-> 2. I intend that we *J* in accordance with and because of 1a, 1b, and meshing subplans of 1a and 1b; you intend that we *J* in accordance with and because of 1a, 1b, and meshing subplans of 1a and 1b.
-> 3. 1 and 2 are common knowledge between us. (Bratman 1999: 121)[^bratman-1999]
+> 1. I intend that we *J* in accordance with and because of 1a, 1b, and meshing subplans of 1a and 1b; you intend that we *J* in accordance with and because of 1a, 1b, and meshing subplans of 1a and 1b.
+> 1. 1 and 2 are common knowledge between us. (Bratman 1999: 121)[^bratman-1999]
 
 This gives the structure of what Bratman calls a “shared intention,” which he takes to be an intention to *J* shared by the participants. It is depicted as consisting in a complex nexus of interdependent individual attitudes and not as the intention of a collective agent or as a state of some collective mind (cf. Bratman 1999: 122–3)[^bratman-1999]. For there to be a joint activity, Bratman holds, the participating agents have to intend this activity in such a way that their so intending is aligned both socially and with other plans (or subplans) on each side and that it is common knowledge between them.
 
@@ -137,8 +138,10 @@ The description of this strand of the debate sidesteps the fact that it is not e
 
 > (*JI*) Agents *A*₁, …, *A*<sub>*i*</sub>, …, *A*<sub>*m*</sub> have the *joint intention to perform a joint action* *X* if and only if
 >
+>
 > 1. these agents have the we-intention (or are disposed to form the we-intention) to perform *X*; and
-> 2. there is a mutual belief among them to the effect that (a).
+> 1. there is a mutual belief among them to the effect that (a).
+>
 >
 > In the case of joint intention the conatively used ‘We will do *X*’ is true of each participant *A*<sub>*i*</sub>. (Tuomela 2005: 342)[^tuomela-2005]
 
@@ -254,7 +257,7 @@ Collective or shared intentionality has been assigned a prominent role in recent
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collective-intentionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/collective-intentionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=collective-intentionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/collective-intentionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=collective-intentionality" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/collective-intentionality/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=collective-intentionality&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/collective-intentionality/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

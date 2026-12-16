@@ -121,8 +121,8 @@ Morality requires the will to determine itself, free from the influence, control
 This describes autonomy, but is not an argument for it; for that, we have to look elsewhere. One way Mou argues for the reality of autonomy can be sketched out like this:
 
 1. Autonomy is necessary for morality to be possible.
-2. Morality is a reality
-3. Therefore, autonomy is a reality
+1. Morality is a reality
+1. Therefore, autonomy is a reality
 
 Mou turns around Kant’s argument that because we cannot know that we are free, we cannot know that morality is real. We know that morality is real, and therefore we know that autonomy is real (see Fung 2021: 617–18; Schmidt 2011: 265)[^fung-2021][^schmidt-2011]. After discussing why the fundamental heart-mind has to be unlimited in order for morality to be possible, Mou gives a theoretical account of intellectual intuition (non-sensible intuition of the autonomous self) and says,
 
@@ -268,7 +268,7 @@ The fundamentals of modern Confucianism can be found in these other philosophers
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confucianism-modern" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confucianism-modern/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confucianism-modern&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confucianism-modern/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=confucianism-modern" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/confucianism-modern/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=confucianism-modern&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/confucianism-modern/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

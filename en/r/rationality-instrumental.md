@@ -17,7 +17,7 @@ In this article, we begin (§1) by noting a distinction that frames the discussi
 Someone displays instrumentally rationality insofar as she adopts suitable means to her ends. But how should “rationality” be understood? Here it is important to distinguish between two things that the casually phrased question, “What would it be rational for an agent to do or intend?” could mean:
 
 1. By doing or intending what would the agent make her responses (i.e., her attitudes and actions) *cohere* with one another? Call the answer, stipulatively, what it would be *rationally coherent* for the agent to do or intend.
-2. What does the agent have reason, or ought she, to do or intend? This is the question that an agent characteristically asks when she is deliberating about what to do or intend, or when someone else is advising her what to do or intend. (Note that claims about reasons are weaker than claims about “oughts”. One could have a reason to do something without it being the case that one ought to do it, as when the reason is outweighed by competing reasons. However, it is generally thought that if one ought to do something, then one has a reason to do it.)
+1. What does the agent have reason, or ought she, to do or intend? This is the question that an agent characteristically asks when she is deliberating about what to do or intend, or when someone else is advising her what to do or intend. (Note that claims about reasons are weaker than claims about “oughts”. One could have a reason to do something without it being the case that one ought to do it, as when the reason is outweighed by competing reasons. However, it is generally thought that if one ought to do something, then one has a reason to do it.)
 
 As with any philosophical distinction, this contrast between “rational coherence” and “reason” might be questioned. But it is accepted by many of the authors who have written on the subject, and it will help to organize the discussion of the subject matter.
 
@@ -250,7 +250,7 @@ If one is instrumentally incoherent, then one ought to arrive at some belief abo
 Suppose one arrives at some such belief. And suppose one revises one’s attitudes in accordance with that belief. If one becomes instrumentally coherent in *this* way, then, even if one revises one’s attitudes in the wrong way (i.e., against reason), one still satisfies:
 
 1. Self-Monitoring, and
-2. Krasia: If one believes that reason requires one to *X* (or not to *X*), then one is rationally required to *X* (or not to *X*).
+1. Krasia: If one believes that reason requires one to *X* (or not to *X*), then one is rationally required to *X* (or not to *X*).
 
 This would explain the Satisfaction Claim.
 
@@ -363,12 +363,12 @@ One is required [if one intends not to *E*, then one does not intend to *E*].
 But Medium, on its own, does not seem sufficient to account for Intention Consistency. Such a conflict of intentions would involve the following beliefs:
 
 1. It is possible for me not to *E*,
-2. It is possible for me to *E*,
+1. It is possible for me to *E*,
 
 But unlike those beliefs involved according to Strong, namely,
 
 1. I will not *E*,
-2. I will *E*,
+1. I will *E*,
 
 (5) and (6) are perfectly consistent with one another. I could consistently believe it’s possible that I not go to the game tonight, and possible that I go to the game tonight. So, we are still in need of an explanation of why I’m rationally required to not both intend not to go and intend to go (Bratman 2009b, §3)[^bratman-2009b].
 
@@ -524,7 +524,7 @@ But this argument doesn’t provide a reason to conform to the instrumental prin
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-instrumental" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-instrumental/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-instrumental&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-instrumental/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rationality-instrumental" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rationality-instrumental/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rationality-instrumental&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rationality-instrumental/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

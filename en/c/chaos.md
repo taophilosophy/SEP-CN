@@ -31,9 +31,9 @@ Although some popularized discussions of chaos claim it invalidates determinism,
 Dynamical systems exhibit various kinds of attractors, a value (or set of values in the case of a flow) that trajectories converge onto in state space. There are four kinds of attractors:
 
 1. Fixed points: The dynamical system repeats the same value.
-2. Periodic loops: The dynamical system produces periodically repeating values such as the small hand of a clock pointing to 12 every 60 seconds.
-3. Quasi-periodic loops: The dynamical system produces values exhibiting a regular pattern but which don’t have a fixed period such as the tides rolling in and out. Such attractors can also exhibit behavior with two or more periods of incommensurable frequencies (i.e., frequencies which are not rational multiple of each other).
-4. Aperiodic: The dynamical system produces values that appear to never repeat but intricate order exists.
+1. Periodic loops: The dynamical system produces periodically repeating values such as the small hand of a clock pointing to 12 every 60 seconds.
+1. Quasi-periodic loops: The dynamical system produces values exhibiting a regular pattern but which don’t have a fixed period such as the tides rolling in and out. Such attractors can also exhibit behavior with two or more periods of incommensurable frequencies (i.e., frequencies which are not rational multiple of each other).
+1. Aperiodic: The dynamical system produces values that appear to never repeat but intricate order exists.
 
 The intricate order of aperiodic attractors is where the phenomenon of chaos lies.
 
@@ -100,7 +100,7 @@ where *α* is a parameter whose value ranges from one to four and the variable $
 This definition is both qualitative and restrictive. It’s qualitative in that Kellert doesn’t rely on mathematically precise criteria for instability and aperiodicity. Although one can add such definitions, this precision may only add limited improvements (see below). The definition is restrictive in that it limits chaos to be a property of mathematical models (although Kellert (1993)[^kellert-1993] is sometimes ambiguous as to whether chaos is only a behavior of mathematical models or of actual-world systems), so the import for actual-world systems is left open. At this point, we must invoke the faithful model assumption—namely, that our mathematical models and their state spaces have close correspondence to actual-world target systems and their possible behaviors—to forge a link between this definition and chaos in actual systems. Immediately we face two related questions:
 
 1. How faithful are our models? How strong is the correspondence with target systems? This relates to issues in realism and explanation (§5) as well as confirmation (§3).
-2. Do features of our mathematical analyses (e.g., characterizations of instability) turn out to be problematic such that their application to target systems may not be useful (see below)?
+1. Do features of our mathematical analyses (e.g., characterizations of instability) turn out to be problematic such that their application to target systems may not be useful (see below)?
 
 Furthermore, Kellert’s definition is too broad to pick out only chaotic behaviors. For instance, take the map $x_{n + 1} = cx_{n}$, a map exhibiting only unstable and aperiodic orbits. For the values $c = 1.1$ and $x_{0} = .5$, successive iterations continue to increase and never return near $x_{0}$. Kellert’s definition would classify this map as chaotic, but the map doesn’t exhibit chaotic behavior.
 
@@ -139,8 +139,8 @@ Now Devaney’s (1989)[^devaney-1989] definition of chaos can be stated as follo
 **(Chaos$_{d})$** A smooth map $f$ is chaotic if $f$ has an invariant set $K\subseteq S$ such that
 
 1. $f$ satisfies WSD on $K$,
-2. The set of periodic orbits of $f$ are dense in $K$, and
-3. $f$ is topologically transitive on $K$.
+1. The set of periodic orbits of $f$ are dense in $K$, and
+1. $f$ is topologically transitive on $K$.
 
 Topological transitivity is the following notion: consider open sets $U$ and $V$ around the points $u$ and $v$ respectively. Regardless how small $U$ and $V$ are, some trajectory initiating from $U$ eventually visits $V$. This condition guarantees trajectories starting from points in $U$ will eventually explore all of $S$.
 
@@ -160,7 +160,7 @@ Other possible definitions have been suggested in the literature. For instance (
 
 Roughly, given points in a neighborhood $N$ around $x(0)$ less than *ε* away from each other, after $n$ iterates of $f$ the trajectories initiating from the points in $N$ will differ by *ε* or greater, where more and more trajectories will differ by at least *ε* as $n$ increases. For maps, however, it can be shown that Chaos$_{h}$ implies Chaos$_{te}$, so this doesn’t look to be a basic definition, though it’s often more useful for proving theorems relative to the other definitions.
 
-Some authors advocate characterizing chaos in terms of notions from ergodic theory (e.g., Berkovitz, Frigg, and Kronz 2006; Sklar 1995, pp. 235–4; see the [Supplement: The Chaotic Hierarchy](chaos.chaotic-hierarchy.md)).
+Some authors advocate characterizing chaos in terms of notions from ergodic theory (e.g., Berkovitz, Frigg, and Kronz 2006; Sklar 1995, pp. 235–4; see the [Supplement: The Chaotic Hierarchy](chaos.chaotic-hierarchy.md))[^berkovitz-2006][^sklar-1995].
 
 #### 1.3.3 Lyapunov Exponents and Chaos
 
@@ -181,22 +181,22 @@ One advantage of Global Lyapunov exponents is that they provide a convenient mea
 All the definitions discussed suffer counterexamples (see [Supplement: Chaos Definition Counterexamples](chaos.definition-trouble.md)):
 
 1. Systems exhibiting WSD can fail to have positive global Lyapunov exponents.
-2. Attempts to align definitions such as Chaos$_{d}$ , SD, Chaos$_{te}$, or Chaos$_{\lambda}$ with the ergodic hierarchy yield examples with exponential divergence of trajectories where all past states are perfectly correlated with any future states yielding no randomness associated with chaos.
-3. Some cases with positive global Lyapunov exponents have trajectories accelerating off to infinity raising questions about the importance of requiring confinement.
-4. Even for bounded systems, the presence of a positive global Lyapunov exponent may not lead to exponential growth in uncertainties.
-5. Some systems exhibit SDIC and generate dense periodic orbits, but lack topological transitivity raising questions about Chaos$_{d}$, SD, Chaos$_{te}$, and Chaos$_{\lambda}$.
-6. Aperiodic horocyclic flows on a compact surface of negative curvature are ergodic and satisfy conditions (2) and (3) for Chaos$_{d}$ but never exhibit even WSD.
-7. Periodic horocyclic flows on a compact surface of negative curvature can have a positive global Lyapunov exponent, but aren’t dense in the subspace challenging SD, Chaos$_{te}$, and Chaos$_{\lambda}$.
-8. KAM-type systems raise question about strong mixing as either a necessary or sufficient condition for chaos.
-9. Chaos$_{d}$ or strong mixing classify much linear behavior as chaotic.
+1. Attempts to align definitions such as Chaos$_{d}$ , SD, Chaos$_{te}$, or Chaos$_{\lambda}$ with the ergodic hierarchy yield examples with exponential divergence of trajectories where all past states are perfectly correlated with any future states yielding no randomness associated with chaos.
+1. Some cases with positive global Lyapunov exponents have trajectories accelerating off to infinity raising questions about the importance of requiring confinement.
+1. Even for bounded systems, the presence of a positive global Lyapunov exponent may not lead to exponential growth in uncertainties.
+1. Some systems exhibit SDIC and generate dense periodic orbits, but lack topological transitivity raising questions about Chaos$_{d}$, SD, Chaos$_{te}$, and Chaos$_{\lambda}$.
+1. Aperiodic horocyclic flows on a compact surface of negative curvature are ergodic and satisfy conditions (2) and (3) for Chaos$_{d}$ but never exhibit even WSD.
+1. Periodic horocyclic flows on a compact surface of negative curvature can have a positive global Lyapunov exponent, but aren’t dense in the subspace challenging SD, Chaos$_{te}$, and Chaos$_{\lambda}$.
+1. KAM-type systems raise question about strong mixing as either a necessary or sufficient condition for chaos.
+1. Chaos$_{d}$ or strong mixing classify much linear behavior as chaotic.
 
 In light of this, one might suggest a modification to Devaney’s definition:
 
 **(Chaos$_{d\text{exp}}$)** A smooth map $f$ is chaotic if $f$ has an invariant set $K\subseteq S$ such that
 
 1. $f$ satisfies SD on $K$,
-2. The set of periodic orbits of $f$ are dense in $K$, and
-3. $f$ is topologically transitive on $K$.
+1. The set of periodic orbits of $f$ are dense in $K$, and
+1. $f$ is topologically transitive on $K$.
 
 This definition has the virtue of all three conditions being independent of each other while clearly distinguishing linear from nonlinear behavior reserving chaotic dynamics for the latter. This fits most closely with intuitions of exponential growth in uncertainties as well as a dense set of aperiodic orbits matching researchers’ expectations for chaotic behavior.
 
@@ -248,7 +248,7 @@ Moreover, an important feature of semantic views is that models are only intende
 
 Another possibility is to drop hypotheses connecting models with target systems and simply focus on models themselves in the spirit of the mathematical theory of dynamical systems. The focus is on models and their relations, but little emphasis on hypotheses connecting with actual systems, idealized or otherwise. Unfortunately, this would mean that chaos theory is only a theory about models.
 
-Both syntactic and semantic views of theories focus on the formal structure of theoretical bodies of knowledge, and their “fit” with theorizing about chaotic dynamics seems quite problematic. In contrast, perhaps one should conceive of chaos theory in a more informal or paradigmatic way, say along the lines of Kuhn’s (1996) analysis of scientific paradigms (see the section on [the concept of a paradigm](../t/thomas-kuhn.md) in the entry on Thomas Kuhn) No emphasis on the precise structure of scientific theories; rather, theories are cohesive, systematic bodies of knowledge defined by the roles they play in normal science practice within a dominant paradigm. A very strong sense in chaos literature is that a “new paradigm” has emerged emphasizing unstable rather than stable behavior, dynamical patterns rather than mechanisms, universal features (e.g., Feigenbaum’s constant) rather than laws, and qualitative understanding rather than precise prediction.
+Both syntactic and semantic views of theories focus on the formal structure of theoretical bodies of knowledge, and their “fit” with theorizing about chaotic dynamics seems quite problematic. In contrast, perhaps one should conceive of chaos theory in a more informal or paradigmatic way, say along the lines of Kuhn’s (1996) analysis of scientific paradigms (see the section on [the concept of a paradigm](../t/thomas-kuhn.md#ConPar) in the entry on Thomas Kuhn) No emphasis on the precise structure of scientific theories; rather, theories are cohesive, systematic bodies of knowledge defined by the roles they play in normal science practice within a dominant paradigm. A very strong sense in chaos literature is that a “new paradigm” has emerged emphasizing unstable rather than stable behavior, dynamical patterns rather than mechanisms, universal features (e.g., Feigenbaum’s constant) rather than laws, and qualitative understanding rather than precise prediction.
 
 ## 3. Nonlinear Models, Faithfulness, and Confirmation
 
@@ -285,13 +285,13 @@ The upshot is that the perfect model framework underestimates difficulties deali
 Some authors have argued SDIC opens a door for quantum influences in “infect” chaotic macroscopic systems (e.g., Barone et al. 1993; Hobbs 1991; Kellert 1993)[^barone-1993][^hobbs-1991][^kellert-1993].[^note-16] The central argument runs as follows and is known as the sensitive dependence argument (SD argument):
 
 1. For systems exhibiting SDIC, trajectories starting in a highly localized region of state space will diverge on-average exponentially fast from one another.
-2. Quantum effects limit the precision with which physical systems can be specified to a neighborhood in state space of no less than a magnitude of $1/(2\pi/h)^{N}$, where $h$ is Plank’s constant and $N $ is the dimension of the system in question.[^note-17]
-3. Given enough time, two trajectories of the same chaotic system will have future states localizable to a much larger region *δ* in phase space (from (1) and 2)).
-4. Therefore, quantum effects will influence systems exhibiting SDIC leading to violations of unique evolution (§1.1.3).
+1. Quantum effects limit the precision with which physical systems can be specified to a neighborhood in state space of no less than a magnitude of $1/(2\pi/h)^{N}$, where $h$ is Plank’s constant and $N $ is the dimension of the system in question.[^note-17]
+1. Given enough time, two trajectories of the same chaotic system will have future states localizable to a much larger region *δ* in phase space (from (1) and 2)).
+1. Therefore, quantum effects will influence systems exhibiting SDIC leading to violations of unique evolution (§1.1.3).
 
 As a concrete example, consider a damped driven pendulum exhibiting chaotic behavior so it’s sensitive to small effects. If a photon strikes the pendulum, in principle a minute amount of momentum from the photon can be transferred to the pendulum affecting the behavior of a macroscopic system.
 
-The SD argument doesn’t go through as smoothly as its advocates claim, however. The appropriate version of QM (e.g., von Neumann, Bohmian, or decoherence theories; see the entry on [quantum mechanics](../q/qm.md)), the nature of quantum measurement theory (collapse vs. non-collapse theories; see the discussion of [the measurement problem](../q/qt-issues.md) in the entry on philosophical issues in quantum theory), the selection of the initial state characterizing the system, and the system-apparatus cut must be resolved before one can say clearly whether unique evolution is violated (e.g., Bishop 2008)[^bishop-2008]. For example, if indeterminism in QM isn’t ontologically genuine, then whatever contribution quantum effects make to macroscopic systems exhibiting SDIC wouldn’t violate unique evolution. In contrast, if QM is genuinely indeterministic, then the possibility may exist for quantum effects to influence macroscopic system. However, damping due to friction can place constraints on how quickly amplification of quantum effects takes place before being completely washed out. Moreover, if the photon deposits its momentum contribution to a chaotic pendulum when the local Lyapunov exponents are negative, then the quantum effect will dissipate rather than amplify.
+The SD argument doesn’t go through as smoothly as its advocates claim, however. The appropriate version of QM (e.g., von Neumann, Bohmian, or decoherence theories; see the entry on [quantum mechanics](../q/qm.md)), the nature of quantum measurement theory (collapse vs. non-collapse theories; see the discussion of [the measurement problem](../q/qt-issues.md#MeasProb) in the entry on philosophical issues in quantum theory), the selection of the initial state characterizing the system, and the system-apparatus cut must be resolved before one can say clearly whether unique evolution is violated (e.g., Bishop 2008)[^bishop-2008]. For example, if indeterminism in QM isn’t ontologically genuine, then whatever contribution quantum effects make to macroscopic systems exhibiting SDIC wouldn’t violate unique evolution. In contrast, if QM is genuinely indeterministic, then the possibility may exist for quantum effects to influence macroscopic system. However, damping due to friction can place constraints on how quickly amplification of quantum effects takes place before being completely washed out. Moreover, if the photon deposits its momentum contribution to a chaotic pendulum when the local Lyapunov exponents are negative, then the quantum effect will dissipate rather than amplify.
 
 ## 5. Questions about Realism and Explanation
 
@@ -433,7 +433,7 @@ Perhaps Kellert’s form of understanding (§5.2.2) can be related to how afford
 
 ### 6.4 Consciousness and Free Will
 
-Several authors have looked to QM to help explain consciousness and free will (e.g., Beck and Eccles 1992; Compton 1935; Eccles 1970; Kane 1996; Penrose 1991, 1994 and 1997; Stapp 1993; [quantum consciousness](../q/qt-consciousness.md)). Interplay between SDIC in macroscopic systems and quantum effects provide opportunities for quantum effects to influence such systems (see §4). SD arguments purport to demonstrate that chaos in classical systems can amplify quantum fluctuations. Suppose chaotic dynamics could amplify quantum events causing a single neuron to fire that wouldn’t otherwise. If the brain is also in a chaotic dynamical state, making it sensitive to small disturbances, this additional neural firing could be amplified causing brain states to evolve differently than if the neuron hadn’t fired affecting human choices.
+Several authors have looked to QM to help explain consciousness and free will (e.g., Beck and Eccles 1992; Compton 1935; Eccles 1970; Kane 1996; Penrose 1991, 1994 and 1997; Stapp 1993; [quantum consciousness](../q/qt-consciousness.md))[^beck-1992][^compton-1935][^eccles-1970][^penrose-1991][^penrose-1994][^penrose-1997][^stapp-1993]. Interplay between SDIC in macroscopic systems and quantum effects provide opportunities for quantum effects to influence such systems (see §4). SD arguments purport to demonstrate that chaos in classical systems can amplify quantum fluctuations. Suppose chaotic dynamics could amplify quantum events causing a single neuron to fire that wouldn’t otherwise. If the brain is also in a chaotic dynamical state, making it sensitive to small disturbances, this additional neural firing could be amplified causing brain states to evolve differently than if the neuron hadn’t fired affecting human choices.
 
 While the presence of chaos in the brain and its operations is an empirical matter that’s hotly debated, these discussions typically assume SD or Chaos$_{\lambda}$ as the definition of chaos. All that’s really needed for sensitivity to and amplification of quantum effects in the brain is the loss of superposition found in nonlinear systems. Yet, these kinds of sensitivity arguments depend on how QM and measurements are interpreted as well as the status of indeterminism (§4). Furthermore, applying SD arguments to concrete physical systems indicates amplification processes may be severely constrained. In the case of the brain, we currently don’t know all the constraints on amplification, but large amounts of parallel redundancy in brain regions and neural networks make changes in one neuron’s firing unlikely to be amplified to any appreciable degree affecting neural dynamics.
 
@@ -447,7 +447,7 @@ There has also been relevant work applying the perspective of dynamical systems 
 
 ## Academic Tools
 
-> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chaos" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/chaos/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=chaos&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/chaos/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chaos" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/chaos/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=chaos&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/chaos/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

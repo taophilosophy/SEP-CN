@@ -313,7 +313,7 @@ A comprehensive commentary on Kripke’s Wittgenstein that was published as this
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rule-following" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rule-following/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rule-following&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rule-following/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rule-following" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rule-following/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rule-following&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rule-following/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -669,7 +669,7 @@ However, it seems to us that the criticism misses the dialectical force of the a
 
 [^warren-2020]: Warren, Jared, 2020, “Killing Kripkenstein’s Monster”, *Noûs*, 54(2): 257–289. doi:10.1111/nous.12242
 
-[^weatherson-2009]: Weatherson, Brian, 2009 [2021], “David Lewis”, in *The Stanford Encyclopedia of Philosophy* (Winter2021), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/win2021/entries/david-lewis/](../d/david-lewis.md)>
+[^weatherson-2009]: Weatherson, Brian, 2009 [2021], “David Lewis”, in *The Stanford Encyclopedia of Philosophy* (Winter2021), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2021/entries/david-lewis/](../d/david-lewis.md)
 
 [^whiting-2006]: Whiting, Daniel, 2006, “Between Primitivism and Naturalism: Brandom’s Theory of Meaning”, *Acta Analytica*, 21(3): 3–22. doi:10.1007/s12136-006-1007-9
 

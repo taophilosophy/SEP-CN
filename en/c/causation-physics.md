@@ -49,10 +49,10 @@ Several of the most widely-discussed arguments aimed at establishing that there 
 Neo-Machian and neo-Russellian arguments have a common structure. They point to some putative conceptual feature of causal relations and then argue that suitably fundamental theories of physics are incapable of grounding or incorporating these features (Ney 2016)[^ney-2016]. The following five arguments have been particularly influential:
 
 1. The notions of cause and effect are inherently vague in contradistinction to the mathematical precision characteristic of theories in physics. This is the *vagueness* challenge.
-2. Causal notions can, if at all, only be legitimately employed in contexts in which we can isolate a small set of factors of interest as those responsible for the occurrence of an event—the dominant cause or causes—by drawing a distinction between causes and background conditions. Yet such a distinction, it is argued, cannot be drawn in physics. Call this the *dominant cause* challenge.
-3. Causes necessitate their effects, but the fundamental laws of physics are non-deterministic. This is the *determinism* challenge.
-4. Causal relations are relations among spatio-temporally localized events, yet fundamental physical laws relate entire global time-slices. Call this the *locality* challenge.
-5. The notion of cause is generally taken to be temporally asymmetric: effects never precede their causes. Yet, it is often argued that the dynamical laws of the fundamental or established theories of physics are time-symmetric and have the same character in both temporal directions. This is the *time-asymmetry* challenge.
+1. Causal notions can, if at all, only be legitimately employed in contexts in which we can isolate a small set of factors of interest as those responsible for the occurrence of an event—the dominant cause or causes—by drawing a distinction between causes and background conditions. Yet such a distinction, it is argued, cannot be drawn in physics. Call this the *dominant cause* challenge.
+1. Causes necessitate their effects, but the fundamental laws of physics are non-deterministic. This is the *determinism* challenge.
+1. Causal relations are relations among spatio-temporally localized events, yet fundamental physical laws relate entire global time-slices. Call this the *locality* challenge.
+1. The notion of cause is generally taken to be temporally asymmetric: effects never precede their causes. Yet, it is often argued that the dynamical laws of the fundamental or established theories of physics are time-symmetric and have the same character in both temporal directions. This is the *time-asymmetry* challenge.
 
 ### 2.1 The Vagueness Challenge
 
@@ -129,10 +129,10 @@ Causal relations are also often assumed to satisfy diachronic locality constrain
 Locality constraints come under pressure in quantum mechanics (see section 7 below). One can use this fact as a premise in an anti-causal argument paralleling the argument appealing to failures of determinism.
 
 1. If causal notions play a legitimate role in physics, they must do so as part of an acceptable “principle of causality”.
-2. A locality condition is part of any plausible candidate for such a principle.
-3. To be acceptable any such principle must provide a universal constraint on all physical theories.
-4. There exist successful physical theories that violate the locality condition.
-5. Therefore, causal notions do not play a legitimate role in physics.
+1. A locality condition is part of any plausible candidate for such a principle.
+1. To be acceptable any such principle must provide a universal constraint on all physical theories.
+1. There exist successful physical theories that violate the locality condition.
+1. Therefore, causal notions do not play a legitimate role in physics.
 
 In analogy to the case of the determinism challenge, one can resist the conclusion of the argument by denying premise 1 and maintain that causal constraints can play a legitimate and useful role in physical theorizing even if they are not part of a universal principle of causality. Thus, one could maintain that the relativistic constraint that influences do not propagate faster than the speed of light is a genuinely causal constraint, which functions as a desideratum on physical theories but does not lose its legitimacy and importance should it not be satisfied by all successful theories of physics.
 
@@ -147,11 +147,11 @@ Within the functional project one could argue in defense of premises 2 and 3 tha
 Perhaps the most influential argument for the claim that causal notions cannot play a legitimate role in physics appeals to the fact that the causal relation is generally understood to be asymmetric. This asymmetry is often assumed to coincide with a temporal asymmetry according to which effects do not precede their causes.[^note-4] This gives rise to the time asymmetry challenge that contrasts the time-asymmetry of causal relations with the purported fact that physical laws make no distinction between the past and future direction. This contrast is offered as a reason for why causal relations cannot be a part of physical theorizing. The time-asymmetry challenge can be represented in premise-conclusion form as follows:
 
 1. Causal relations are temporally asymmetric.
-2. The physical laws of our well-established theories have the same character in both the future and the past direction.
-3. Physical laws that have the same character in both temporal directions cannot ground time-asymmetric properties or relations.
-4. Therefore, causal relations cannot be grounded in features of physical laws.
-5. Properties or relations that cannot be grounded in features of physical laws cannot play a legitimate role in physics.
-6. Therefore, causal relations cannot play a legitimate role in physics.
+1. The physical laws of our well-established theories have the same character in both the future and the past direction.
+1. Physical laws that have the same character in both temporal directions cannot ground time-asymmetric properties or relations.
+1. Therefore, causal relations cannot be grounded in features of physical laws.
+1. Properties or relations that cannot be grounded in features of physical laws cannot play a legitimate role in physics.
+1. Therefore, causal relations cannot play a legitimate role in physics.
 
 Some authors respond to this argument by rejecting premise 1, positing a symmetric notion of causal dependence, which for non-simultaneous cause-effect pairs is also time-symmetric (Ney 2009)[^ney-2009]. A potential problem for this response is that it appears to collapse the distinction between the notions of dependence and causation and may have difficulties explaining how a symmetric notion of causal dependence (as opposed to an asymmetric notion of causation) can play a role in elucidating the apparently asymmetric notions of intervention, responsibility, or explanation. These problems appear especially pressing from the perspective of the functional project. Thus, Ney’s proposal is most promisingly considered as part of a metaphysical project of uncovering the metaphysical grounds of causal claims.
 
@@ -313,7 +313,7 @@ Now, the explanation of the heat capacity embeds its *explanandum* into patterns
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-physics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-physics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-physics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-physics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-physics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-physics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-physics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-physics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

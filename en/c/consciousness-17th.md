@@ -47,8 +47,8 @@ To see the trajectory from earlier theories of mind, it will be helpful simply t
 The *role* of consciousness, for Descartes, is primarily epistemic—it makes certain things available to the mind. Three particular aspects of this come to the fore in the *Meditations*:
 
 1. **Transparency of the Mental:** All of my thoughts are *evident* to me (I am aware of all of my thoughts), and my thoughts are *incorrigible* (I can’t be mistaken about whether I have a particular thought).[^note-2]
-2. **Reflection:** Any thought necessarily involves knowledge of myself.[^note-3]
-3. **Intentionality:** My thoughts come to me *as if* representing something.[^note-4]
+1. **Reflection:** Any thought necessarily involves knowledge of myself.[^note-3]
+1. **Intentionality:** My thoughts come to me *as if* representing something.[^note-4]
 
 Each of these emerge as necessary planks of Descartes’s argument in the *Meditations*. By simply having a thought (e.g., “I am doubting”) I know that I am having a thought and that this necessarily entails that I exist. This inference depends on the transparency of the mental and a reflective act (which Descartes further emphasizes in the Third Meditation, CSM II 34 / AT VII 49). Further, the intentionality of thought is part of what allows the meditator to infer that he is not alone in the world—he has a thought of an infinitely perfect being, and he has other thoughts of material objects. From this material—the thoughts and what they appear to represent—he is able to infer that God and the material world do in fact exist.
 
@@ -97,8 +97,8 @@ This sketch of an analysis was bequeathed to Descartes’s disciples, who argued
 Three main threads of a psychological sense of *conscience* emerge from this sketch of Descartes’s views, and they immediately generate philosophical controversy.
 
 1. **Consciousness makes thoughts *transparent* to the mind:** Are we aware of all our thoughts? When we are aware of having a thought, can we doubt that we are having that thought?
-2. **Consciousness involves *reflection*.** Is consciousness essentially constituted by a perception distinct from the original perception? Does consciousness necessarily involve memory or reflection? Is all consciousness a form of *self*-consciousness?
-3. **Conscious thought is *intentional*.** Are all thoughts representational? What is the nature of intentionality and what is its relation to consciousness?
+1. **Consciousness involves *reflection*.** Is consciousness essentially constituted by a perception distinct from the original perception? Does consciousness necessarily involve memory or reflection? Is all consciousness a form of *self*-consciousness?
+1. **Conscious thought is *intentional*.** Are all thoughts representational? What is the nature of intentionality and what is its relation to consciousness?
 
 Each of these three sets of questions were taken up and developed in different directions by the philosophers that followed Descartes most closely. The Cartesians, as they are called, were divided on each of these issues, and these sets of questions continue with us in one form or another to this day.
 
@@ -238,8 +238,9 @@ Many of the crucial phrases are ambiguous here, but as a first attempt, we might
 
 > A mind has a conscious thought of *P* iff
 >
+>
 > 1. the mind has an idea that represents its body being affected by *P*; and
-> 2. the mind has a second idea representing the first to itself.
+> 1. the mind has a second idea representing the first to itself.
 
 This is one way to make sense of “perceiv[ing] the ideas of the affections of the Body.” Edwin Curley presents such an interpretation of this passage (Curley 1969, 128)[^curley-1969]. The benefit of this theory of consciousness is that it is thoroughly representational, and so it is consistent with Spinoza’s general project of developing a representational theory of mind. Further, this theory would seem to entail that not all minds are conscious (or that not all thoughts are conscious)—Spinoza suggests that infants are not conscious in 5p6s and 5p35s
 
@@ -294,11 +295,11 @@ Cudworth developed his theory by reflecting on Plotinus’s *Enneads*, where Plo
 Cudworth, along with other Cambridge Platonists, argued for “plastic natures,” which are immaterial sources of action in the world. These plastic natures are similar to minds or souls, but, *pace* Descartes, Cudworth allowed that there are non-conscious thoughts and non-conscious plastic natures. Against Descartes’s argument that all mental states are conscious, Cudworth argues as follows (*True Intellectual System* 160):
 
 1. Suppose, for *reductio*, that “cogitation” (or thought) is the essence of the soul.
-2. The essence of thought is consciousness (granted by both Cudworth and Descartes).
-3. The souls of men are sometimes in a deep, dreamless sleep (i.e., without consciousness).
-4. So, by (1) through (3), the souls of men sometimes cease to exist.
-5. But (4) is absurd.
-6. And so, (1) should be rejected: the essence of the soul is not thought.
+1. The essence of thought is consciousness (granted by both Cudworth and Descartes).
+1. The souls of men are sometimes in a deep, dreamless sleep (i.e., without consciousness).
+1. So, by (1) through (3), the souls of men sometimes cease to exist.
+1. But (4) is absurd.
+1. And so, (1) should be rejected: the essence of the soul is not thought.
 
 And so there is much in the soul (and especially in other principles of life) that we know nothing about and cannot account for mechanically (*ibid*). Unlike Spinoza and Leibniz (below), Cudworth does not have the same interest in articulating a “natural” account of consciousness or mental activity, since the plastic natures themselves are sources of *divine* activity and providence.
 
@@ -335,9 +336,9 @@ Further, Leibniz is one of the first to provide a theoretical grounding for non-
 Thus, Leibniz thinks he has diagnosed a significant error in the Cartesian philosophical system, and he has the solution in his account of consciousness. A couple of things stand out immediately from this passage, which connect to our discussion above:
 
 1. Leibniz’s theory of mind is a *representational* theory of mind. Perception is not understood in terms of awareness, but rather in terms of the substance’s “representing external things.”
-2. Some, but not all, “souls” are conscious.
-3. And those souls that are conscious can transition between conscious and non-conscious states. Indeed, as he argues elsewhere, there must be infinitely many *petites perceptions* in each mind of which they are unaware, even while they are conscious of some things. (See the preface to the *New Essays*.)
-4. Minds or mind-like substances are found throughout nature (in humans, animals, and other “principles of life”). But their fundamental properties are the same: they are by nature *representational*.
+1. Some, but not all, “souls” are conscious.
+1. And those souls that are conscious can transition between conscious and non-conscious states. Indeed, as he argues elsewhere, there must be infinitely many *petites perceptions* in each mind of which they are unaware, even while they are conscious of some things. (See the preface to the *New Essays*.)
+1. Minds or mind-like substances are found throughout nature (in humans, animals, and other “principles of life”). But their fundamental properties are the same: they are by nature *representational*.
 
 So, like Spinoza, Leibniz will have to provide a theory of consciousness *in terms of* representations, and, perhaps unlike Spinoza, he will have to demonstrate how this theory allows for transitions from conscious to non-conscious states. If he can do this, then, he thinks, his theory of mind will avoid many of the problems plaguing the Cartesian theory of mind. Further, he thinks it will be a fully natural theory, one that will open up a new science of the mind, which he calls *pneumatology* (cf. RB 56; the name *pneumatology* obviously didn’t catch on, but the science Leibniz envisioned would probably overlap significantly with today’s cognitive sciences).[^note-16]
 
@@ -387,7 +388,7 @@ But the overall transition has been made. The initial transition from a morally-
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-17th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-17th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-17th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-17th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consciousness-17th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consciousness-17th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consciousness-17th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consciousness-17th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -436,8 +437,8 @@ Of course, given this strong account of intentionality, Desgabets must have an a
 [^note-14]: It is noteworthy that the objections, whether discussing the Cartesians, Spinoza, Leibniz, or Locke, often come down to one of the following:
 
 1. If reflection of a sort may be attributed to consciousness, it should not be understood as a distinct second-order perception.
-2. If a higher order interpretation is adopted by philosopher x, then it runs counter to other more basic metaphysical principles of philosopher x.
-3. A higher-order account (given other commitments) results in a vicious regress or is “absurdly excessive.”
+1. If a higher order interpretation is adopted by philosopher x, then it runs counter to other more basic metaphysical principles of philosopher x.
+1. A higher-order account (given other commitments) results in a vicious regress or is “absurdly excessive.”
 
 [^note-15]: Kulstad goes on to narrow the question further: is consciousness *of our own mental operations* the same thing as consciousness? To this he says that “no consistent and definitive stand is taken one way or the other” (115), but that is because Locke has competing philosophical commitments that force him one way and then the other. See Kulstad 91–115.
 

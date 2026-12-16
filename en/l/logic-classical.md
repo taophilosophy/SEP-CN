@@ -81,7 +81,7 @@ $$ \neg, \mathbin{\&}, \vee, \rightarrow, \forall, \exists, (, ) $$
 We give a recursive definition of a *formula* of $\mathcal{L}1K{=}$:
 
 1. All atomic formulas of $\mathcal{L}1K{=}$ are formulas of $\mathcal{L}1K{=}$.
-2. If *θ* is a formula of $\mathcal{L}1K{=}$, then so is $\neg \theta$.
+1. If *θ* is a formula of $\mathcal{L}1K{=}$, then so is $\neg \theta$.
 
 A formula corresponding to $\neg \theta$ thus says that it is not the case that *θ*. The symbol “$\neg$” is called “negation”, and is a unary connective.
 
@@ -230,15 +230,15 @@ The name DNE stands for “double-negation elimination”. There is some controv
 To illustrate the parts of the deductive system $D$ presented thus far, we show that $\vdash(A \vee \neg A)$:
 
 1. $\{\neg(A \vee \neg A), A\}\vdash \neg(A \vee \neg A)$, by (As)
-2. $\{\neg(A \vee \neg A), A\}\vdash A$, by (As).
-3. $\{\neg(A \vee \neg A), A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (ii).
-4. $\{\neg(A \vee \neg A)\}\vdash \neg A$, by $(\neg$I), from (i) and (iii).
-5. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg(A \vee \neg A)$, by (As)
-6. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg A$, by (As)
-7. $\{\neg(A \vee \neg A), \neg A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (vi).
-8. $\{\neg(A \vee \neg A)\}\vdash \neg \neg A$, by $(\neg$I), from (v) and (vii).
-9. $\vdash \neg \neg(A \vee \neg A)$, by $(\neg$I), from (iv) and (viii).
-10. $\vdash(A \vee \neg A)$, by (DNE), from (ix).
+1. $\{\neg(A \vee \neg A), A\}\vdash A$, by (As).
+1. $\{\neg(A \vee \neg A), A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (ii).
+1. $\{\neg(A \vee \neg A)\}\vdash \neg A$, by $(\neg$I), from (i) and (iii).
+1. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg(A \vee \neg A)$, by (As)
+1. $\{\neg(A \vee \neg A), \neg A\}\vdash \neg A$, by (As)
+1. $\{\neg(A \vee \neg A), \neg A\}\vdash(A \vee \neg A)$, by $(\vee$I), from (vi).
+1. $\{\neg(A \vee \neg A)\}\vdash \neg \neg A$, by $(\neg$I), from (v) and (vii).
+1. $\vdash \neg \neg(A \vee \neg A)$, by $(\neg$I), from (iv) and (viii).
+1. $\vdash(A \vee \neg A)$, by (DNE), from (ix).
 
 The principle $(\theta \vee \neg \theta)$ is sometimes called the *law of excluded middle*. It is not valid in intuitionistic logic.
 
@@ -644,7 +644,7 @@ There are many fine textbooks on mathematical logic. A sample follows.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-classical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-classical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-classical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-classical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-classical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-classical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-classical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-classical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

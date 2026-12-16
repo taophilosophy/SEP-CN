@@ -28,9 +28,10 @@ Although Descartes maintains that God’s existence is ultimately known through 
 
 > **Version A**:
 >
+>
 > 1. Whatever I clearly and distinctly perceive to be contained in the idea of something is true of that thing.
-> 2. I clearly and distinctly perceive that necessary existence is contained in the idea of God.
-> 3. Therefore, God exists.
+> 1. I clearly and distinctly perceive that necessary existence is contained in the idea of God.
+> 1. Therefore, God exists.
 
 The rule for truth appears here in the guise of the first premise, but it is more naturally read as a statement of Descartes’ own alternative method of “demonstration” via clear and distinct perception or intuition. In effect, the first “premise” is designed to instruct the meditator on how to apply this method, the same role that the analogy with a geometric demonstration serves in passage [1].
 
@@ -40,9 +41,10 @@ Descartes sometimes uses traditional arguments as heuristic devices, not merely 
 
 > **Version B**:
 >
+>
 > 1. I have an idea of supremely perfect being, i.e. a being having all perfections.
-> 2. Necessary existence is a perfection.
-> 3. Therefore, a supremely perfect being exists.
+> 1. Necessary existence is a perfection.
+> 1. Therefore, a supremely perfect being exists.
 
 While this set of sentences has the surface structure of a formal argument, Descartes believes its persuasive force lies at a different level. A meditator who is having trouble perceiving that necessary existence is contained in the idea of a supreme perfect being can attain this perception indirectly by first recognizing that this idea includes every perfection. Indeed, the idea of a supremely perfect being just is the idea of a being having all perfections. To attempt to exclude any or all perfections from the idea of a supremely being, Descartes observes, involves one in a contradiction and is akin to conceiving a mountain without a valley (or, more precisely, an up-slope without a down-slope). Having formed this perception, one need only intuit that necessary existence is itself a perfection. It will then be clear that necessary existence is one of the attributes included in the idea of a supremely perfect being.
 
@@ -73,8 +75,8 @@ The distinction between essence and existence can be traced back as far as Boeth
 Some of the details of Aquinas’ account will emerge from our discussion below. The primary interest of his theory for our purposes, however, is that it led to a lively debate among his successors both as to how to interpret the master and about the true nature of the relation between essence and existence in created things. This debate produced three main positions:
 
 1. The Theory of Real Distinction
-2. The Intermediate Position
-3. The Theory of Rational Distinction
+1. The Intermediate Position
+1. The Theory of Rational Distinction
 
 Proponents of the first view conceived the distinction between essence and existence as obtaining between two separate things. In the eyes of many Thomists, this view was considered to be quite radical, especially as an interpretation of Aquinas’ original position. The latter is sometimes expressed by saying that essence and existence are “principles of being” rather than beings themselves. One problem then with the theory of real distinction, at least as espoused by many of Aquinas’ followers, was that it reified essence and existence, treating them as real beings in addition to the created entity that they compose.
 
@@ -160,7 +162,7 @@ The purpose of this defense of Descartes is not to render a verdict as whether h
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ontological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-ontological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-ontological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-ontological/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-ontological" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-ontological/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-ontological&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-ontological/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

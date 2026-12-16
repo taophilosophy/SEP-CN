@@ -218,7 +218,7 @@ Moving into the Three Kingdoms and the Wei and Jin periods, we see the rise of B
 
 ### Primary Texts Cited
 
-All citations of Chinese texts follow the Chinese Text Project (CTP) ([<https://ctext.org/](https://ctext.org/))> numbering. Note that translations of Chinese material are included in the Works Cited list where available. Translations are cited by name, CTP numbering, translator and year. While the texts here are broken into Pre-Han, Han, and Post-Han categories, for some of these texts dating is difficult and controversial. The categorization here is based on traditionally accepted dating.
+All citations of Chinese texts follow the Chinese Text Project (CTP) ([https://ctext.org/](https://ctext.org/)) numbering. Note that translations of Chinese material are included in the Works Cited list where available. Translations are cited by name, CTP numbering, translator and year. While the texts here are broken into Pre-Han, Han, and Post-Han categories, for some of these texts dating is difficult and controversial. The categorization here is based on traditionally accepted dating.
 
 #### Pre-Han Texts
 
@@ -232,7 +232,7 @@ All citations of Chinese texts follow the Chinese Text Project (CTP) ([<https://
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=han-dynasty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/han-dynasty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=han-dynasty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/han-dynasty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=han-dynasty" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/han-dynasty/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=han-dynasty&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/han-dynasty/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

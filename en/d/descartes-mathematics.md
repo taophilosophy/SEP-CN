@@ -54,16 +54,22 @@ On the other hand, the algebraic, symbolic analysis of geometrical problems that
 >
 > In the *zetetic* (analytic) stage of Viète’s analysis, we follow Pappus’s directive to treat “what is sought as if it has been achieved” precisely by naming the unknowns by variables. Then, by assuming the equivalence between proportions (as Viète does), we can solve for the variables $x$ and $y$ and establish that $x$ and $y$ have the following relationship to $a$ and $b$:
 >
+>
 > 1. $x^2 = ay$ and
-> 2. $y^2 = xb$.
+> 1. $y^2 = xb$.
+>
 >
 > Solving (1) for $y$, we have $y = x^2 /a$, and by substitution into (2), we get $y^2 = (x^2 /a)^2 = x^4 /a^2 = xb$, which yields:
 >
+>
 > 1. $x^3 = a^2 b$.
+>
 >
 > Solving (2) for $x$, we have $x = y^2 /b$, and by substitution into (1), we get $x^2 = (y^2 /b)^2 = y^4 /b^2 = ay$, which yields:
 >
+>
 > 1. $y^3 = ab^2.$
+>
 >
 > Algebraically, then, the problem of finding two mean proportional can be elaborated as follows:
 >
@@ -84,11 +90,11 @@ Although our evidence of the mathematics that Descartes studied at La Fleche is 
 Beyond having a common interest in applied mathematics, Beeckman and Descartes also discussed problems of pure mathematics, both in geometry and in algebra, and Descartes’ interest in such problems extended to 1628–1629, when he returned to Holland to meet Beeckman after his travels through Germany, France, and Italy. Our understanding of what Descartes accomplished in pure mathematics during this eleven year period relies on the following sources:
 
 1. Five letters written to Beeckman in 1619, which Beeckman transcribed in his *Journal*. Beeckman’s *Journal* was recovered in 1905 and published in 4 volumes by DeWaard some 35 years later, hereafter Beeckman (1604–1634). The excerpts of these letters that are relevant to Descartes’ mathematics are included in AT X. (For more details on how these letters became available to us, see Sasaki 2003, 95–96.)[^sasaki-2003]
-2. The *Cogitationes privatae* (*Private Reflections*), which dates from ca. 1619–1620 and which Leibniz copied in 1676. This text is included in AT X. (For more details on how this text became available to us, see Bos 2001, 237, Note 17 and Sasaki 2003, 109.)[^bos-2001][^sasaki-2003]
-3. The *Progymnasmata de solidorum elementis*, a geometry text which dates from around 1623 and which Leibniz partially copied in 1676. It has been translated into English by Pasquale Joseph Federico (1982)[^federico-1982] and into French by Pierre Costabel (1987).
-4. A specimen of general algebra, which Descartes gave to Beeckman after he returned to Holland in 1628. It was transcribed by Beeckman in his *Journal* under the title *Algebra Des Cartes specimen quoddam* and can be found in Volume III of Beeckman (1604–1634).
-5. Some texts on algebra that were given to Beeckman in early 1629. These were transcribed by Beeckman in his *Journal* in February 1629 and can be found in Volume IV of Beeckman (1604–1634).
-6. Several letters written to Mersenne in the 1630s in which Descartes refers to some of the mathematical researches he completed during the 1618–1629 period.
+1. The *Cogitationes privatae* (*Private Reflections*), which dates from ca. 1619–1620 and which Leibniz copied in 1676. This text is included in AT X. (For more details on how this text became available to us, see Bos 2001, 237, Note 17 and Sasaki 2003, 109.)[^bos-2001][^sasaki-2003]
+1. The *Progymnasmata de solidorum elementis*, a geometry text which dates from around 1623 and which Leibniz partially copied in 1676. It has been translated into English by Pasquale Joseph Federico (1982)[^federico-1982] and into French by Pierre Costabel (1987).
+1. A specimen of general algebra, which Descartes gave to Beeckman after he returned to Holland in 1628. It was transcribed by Beeckman in his *Journal* under the title *Algebra Des Cartes specimen quoddam* and can be found in Volume III of Beeckman (1604–1634).
+1. Some texts on algebra that were given to Beeckman in early 1629. These were transcribed by Beeckman in his *Journal* in February 1629 and can be found in Volume IV of Beeckman (1604–1634).
+1. Several letters written to Mersenne in the 1630s in which Descartes refers to some of the mathematical researches he completed during the 1618–1629 period.
 
 A look at some of the problems and proposals found in these mathematical works will help situate Descartes in his early modern mathematical context and will also help to highlight the results from this period that have an important connection to what is found in the opening books of the 1637 *La Géométrie*. To make these connections clear, the brief narrative below emphasizes the proposals Descartes made during the 1618–1629 period concerning (1) the criteria for geometrical curves and legitimately geometrical constructions, and (2) the relationship between algebra and geometry.
 
@@ -146,13 +152,16 @@ In the *Collection*, Pappus presents a solution to the three and four line versi
 >
 > Problem: Find the locus of points $P$ such that the following ratios are equal to the given ratio $\beta{:}$
 >
+>
 > | For 3 lines: | $(d_1)^2$ | : $d_2 d_3$ |
 > | ------------ | --------- | ----------- |
 > | For 4 lines: | $d_1 d_2$ | : $d_3 d_4$ |
 > | For 5 lines: | $d_1 d_2 d_2$ | : $ad_4 d_5$ |
 > | For 6 lines: | $d_1 d_2 d_3$ | : $d_4 d_5 d_6$ |
 >
+>
 > In general,
+>
 >
 > | For an even $2k$ number of lines: | $d_1 \ldots d_k$ | : $d_{k+1}\ldots d_{2k}$ |
 > | --------------------------------- | ---------------- | ------------------------ |
@@ -292,7 +301,7 @@ Whether Descartes had the hidden agenda that Mancosu suggests, the explicit clai
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-mathematics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-mathematics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-mathematics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-mathematics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

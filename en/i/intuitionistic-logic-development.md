@@ -188,10 +188,10 @@ For a more detailed discussion of this matter, see Sundholm and van Atten 2008.
 Around 1925, Brouwer introduced the notion of “virtual ordering”. A (partial) ordering $\lt$ is virtual if it satisfies the following axioms (Brouwer 1926A: 453):
 
 1. The relations $r = s, r \lt s$ and $r \gt s$ are mutually exclusive.
-2. From $r = u, s = v$ and $r \lt s$ follows $u \lt v$.
-3. From the simultaneous failure of the relations $r \gt s$ and $r = s$ follows $r \lt s$.
-4. From the simultaneous failure of the relations $r \gt s$ and $r \lt s$ follows $r = s$.
-5. From $r \lt s$ and $s \lt t$ follows $r \lt t$.
+1. From $r = u, s = v$ and $r \lt s$ follows $u \lt v$.
+1. From the simultaneous failure of the relations $r \gt s$ and $r = s$ follows $r \lt s$.
+1. From the simultaneous failure of the relations $r \gt s$ and $r \lt s$ follows $r = s$.
+1. From $r \lt s$ and $s \lt t$ follows $r \lt t$.
 
 In a lecture course on Order Types in 1925, of which David van Dantzig’s notes are preserved in the Brouwer Archive, Brouwer commented:
 
@@ -204,11 +204,11 @@ This is a clear instance of the clause for implication in the Proof Interpretati
 As we saw above, in the paper from 1908 Brouwer had given weak counterexamples to PEM. In the 1920s Brouwer developed a general technique for constructing weak counterexamples which also made it possible to widen their scope and include principles of analysis. The development began in 1921, when Brouwer gave a weak counterexample to the proposition that every real number has a decimal expansion (Brouwer 1921A). The argument proceeded by defining real numbers whose decimal developments are dependent on specific open problems concerning the decimal development of *π*. Brouwer closed by observing that, should these open problems be solved, then other real numbers without decimal expansion can be defined (Brouwer 1921A: 210 [Mancosu 1998: 34])[^mancosu-1998]. The general technique was made explicit in a lecture from 1923 (Brouwer 1924N: 3 and footnote 4 [van Heijenoort 1967: 337 and footnote 5])[^heijenoort-1967] and reached its perfection with the “oscillatory number” method in the first Vienna lecture in 1928 (Brouwer 1929A: 161 [Mancosu 1998: 51])[^mancosu-1998]. The method involves the reduction of the validity of a mathematical principle to the solvability of an open problem of the following type: we have a decidable property $P$ (defined on the natural numbers) for which we have as yet shown neither $\exists xP(x)$ nor $\forall x\neg P(x)$. This reduction is carried out in such a way that it only uses the fact that $P$ induces an open problem of this type, and does not depend on the exact definition of $P$; that is, if the open problem is solved, one can simply replace it by another one of the same type, and exactly the same reduction still works. This uniformity means that, as long as there are open problems of this type at all (and this is practically certain at any time), there is no intuitionistic proof of the general mathematical principle in question. In the 1920s, Brouwer constructed weak counterexamples to the following general mathematical propositions, among others (where $\mathbf{R}$ stands for the set of intuitionistic real numbers, and $\mathbf{Q}$ for the set of rationals):
 
 1. The continuum is totally ordered (Brouwer 1924N)
-2. Every set is either finite or infinite (Brouwer 1924N)
-3. The Heine-Borel theorem (Brouwer 1924N)
-4. $\forall x \in \mathbf{R}(x \in \mathbf{Q} \vee x \not\in \mathbf{Q})$ (Brouwer 1925E)
-5. Any two straight lines in the Euclidean plane are either parallel, or coincide, or intersect (Brouwer 1929A)
-6. Every infinite sequence of positive numbers either converges or diverges (Brouwer 1929A)
+1. Every set is either finite or infinite (Brouwer 1924N)
+1. The Heine-Borel theorem (Brouwer 1924N)
+1. $\forall x \in \mathbf{R}(x \in \mathbf{Q} \vee x \not\in \mathbf{Q})$ (Brouwer 1925E)
+1. Any two straight lines in the Euclidean plane are either parallel, or coincide, or intersect (Brouwer 1929A)
+1. Every infinite sequence of positive numbers either converges or diverges (Brouwer 1929A)
 
 ### 3.3 Strong Counterexamples and the Creating Subject
 
@@ -235,9 +235,9 @@ The actual arguments using these methods introduce no new logical phenomena as s
 In Brouwer 1955, the four possible cases a proposition *α* may be in at any particular moment are made explicit:
 
 1. *α* has been proved to be true;
-2. *α* has been proved to be false, i.e., absurd;
-3. *α* has neither been proved to be true nor to be absurd, but an algorithm is known leading to a decision either that *α* is true or that *α* is absurd;
-4. *α* has neither been proved to be true nor to be absurd, nor do we know an algorithm leading to the statement either that *α* is true or that *α* is absurd.
+1. *α* has been proved to be false, i.e., absurd;
+1. *α* has neither been proved to be true nor to be absurd, but an algorithm is known leading to a decision either that *α* is true or that *α* is absurd;
+1. *α* has neither been proved to be true nor to be absurd, nor do we know an algorithm leading to the statement either that *α* is true or that *α* is absurd.
 
 In a lecture from 1951, Brouwer lists only cases 1, 2, and 4 from the above list, adding that case 3 “obviously is reducible to the first and second cases” (Brouwer 1981A: 92). That remark emphasizes an important idealization permitted in intuitionistic mathematics: we may make the idealization that, once we have obtained a decision method for a specific proposition, we also know its outcome.
 
@@ -343,8 +343,9 @@ While Kolmogorov’s work remained unknown in the West, an independent initiativ
 
 > By its very nature, Brouwer’s set theory cannot be identified with the conclusions formally derivable in a certain pasigraphic system [i.e., universal notation system]. Nevertheless certain regularities may be observed in the language which Brouwer uses to give expression to his mathematical intuition; these regularities may be codified in a formal mathematical system. It is asked to
 >
+>
 > 1. construct such a system and to indicate its deviations from Brouwer’s theories;
-> 2. to investigate whether from the system to be constructed a dual system may be obtained by (formally) interchanging the *principium tertii exclusi* and the *principium contradictionis*. (Troelstra 1990: 4)[^troelstra-1990]
+> 1. to investigate whether from the system to be constructed a dual system may be obtained by (formally) interchanging the *principium tertii exclusi* and the *principium contradictionis*. (Troelstra 1990: 4)[^troelstra-1990]
 
 The question had been formulated by Brouwer’s friend, colleague, and former teacher Gerrit Mannoury, who asked Brouwer’s opinion on it beforehand in a letter (Brouwer was in Berlin);[^note-18] unfortunately, no reply from Brouwer has been found, but the final formulation was the same as in Mannoury’s letter.
 
@@ -383,7 +384,7 @@ Like Kolmogorov in 1925 and, as we will see, Heyting in 1930, Glivenko provided 
 Glivenko immediately continued this line of work with a second short paper, Glivenko 1929, in which he showed, for a richer system of intuitionistic propositional logic:
 
 1. If $p$ is provable in classical propositional logic, then $\neg \neg p$ is provable in intuitionistic propositional logic;
-2. If $\neg p$ is provable in classical propositional logic, then it is also provable in intuitionistic propositional logic.
+1. If $\neg p$ is provable in classical propositional logic, then it is also provable in intuitionistic propositional logic.
 
 The first theorem is not a translation in the usual sense (as Kolmogorov’s is), as it does not translate subformulas of $p$; but it is strong enough to show that the classical and intuitionistic systems in question are equiconsistent.
 
@@ -438,8 +439,8 @@ The argument is, however, incomplete. It is uncontroversial that, once $a \right
 After the publication of Heyting’s series of papers, three roads could be taken, and indeed were (cf. Posy 1992)[^posy-1992]:
 
 1. to explicate and develop the meaning explanation that had given rise to Heyting’s system;
-2. to engage in metamathematical study of the formal systems distilled from Heyting’s system;
-3. to find alternative motivations for (parts of) Heyting’s system that are independent from the intuitionists’, yet also in some sense constructive (e.g., Lorenzen’s dialogue semantics)
+1. to engage in metamathematical study of the formal systems distilled from Heyting’s system;
+1. to find alternative motivations for (parts of) Heyting’s system that are independent from the intuitionists’, yet also in some sense constructive (e.g., Lorenzen’s dialogue semantics)
 
 By and large, these three roads lead to very different areas, with correspondingly divergent histories, of which no unified account can be expected. (However, in the Dialectica Interpretation, as proposed and understood by Gödel [1958, 1970, 1972], they came close to one another.) Following the main theme of the present account, our topic will remain the intuitionistic meaning explanation of logic. But a number of early highlights of the formal turn are presented in this supplementary document:
 
@@ -530,7 +531,7 @@ That he considers his interpretation an alternative to Heyting’s, and a prefer
 But it is not at all clear that Heyting would want to make that distinction. If the notion of proposition is understood in such a way that a proposition is true or false independently of our knowledge of this fact, then Heyting would readily agree with Kolmogorov that a proposition is different from a problem; but as soon as one adopts the view that propositions express intentions that are fulfilled (and the proposition made true) or disappointed (and the proposition made false) by our mathematical constructions, which is the view that Heyting actually held, then there would seem to be no essential difference between propositions and problems. Kolmogorov himself had already indicated that a problem may consist in finding the proof of a proposition; exploiting this, one can argue that the following two notions of proposition coincide:
 
 1. propositions express intentions towards constructions
-2. propositions pose problems which are solved by carrying out constructions
+1. propositions pose problems which are solved by carrying out constructions
 
 The basic idea is that a proposition in sense 1 gives rise to the problem of finding a construction that fulfills the expressed intention, and that a solution to a problem posed in a proposition in sense 2 also serves to fulfill the intention towards constructions that solve that problem; this is made fully explicit in a little argument due to Martin-Löf, given in detail in Sundholm 1983: 158–159.
 
@@ -557,12 +558,12 @@ More generally, the explanation of logic in Heyting 1934 is for the most part gi
 In his influential book *Intuitionism. An introduction* from 1956, Heyting explains the logical connectives as follows (97–98, 102):
 
 1. “A mathematical proposition $p$ always demands a mathematical construction with certain given properties; it can be asserted as soon as such a construction has been carried out”.
-2. “$p \wedge q$ can be asserted if and only if both $p$ and $q$ can be asserted”.
-3. “$p \vee q$ can be asserted if and only if at least one of the propositions $p$ and $q$ can be asserted”.
-4. “$\neg p$ can be asserted if and only if we possess a construction which from the supposition that a construction $p$ were carried out, leads to a contradiction”.
-5. “The implication $p \rightarrow q$ can be asserted, if and only if we possess a construction $r$, which, joined to any construction proving $p$ (supposing that the latter be effected), would automatically effect a construction proving $q$”.
-6. “$\vdash(\forall x)p(x)$ means that $p(x)$ is true for every $x$ in $Q$ [over which $x$ ranges]; in other words, we possess a general method of construction which, if any element $a$ of $Q$ is chosen, yields by specialization the construction $p(a)$”.
-7. “$(\exists x)p(x)$ will be true if and only if an element $a$ of $Q$ for which $p(a)$ is true has actually been constructed”.
+1. “$p \wedge q$ can be asserted if and only if both $p$ and $q$ can be asserted”.
+1. “$p \vee q$ can be asserted if and only if at least one of the propositions $p$ and $q$ can be asserted”.
+1. “$\neg p$ can be asserted if and only if we possess a construction which from the supposition that a construction $p$ were carried out, leads to a contradiction”.
+1. “The implication $p \rightarrow q$ can be asserted, if and only if we possess a construction $r$, which, joined to any construction proving $p$ (supposing that the latter be effected), would automatically effect a construction proving $q$”.
+1. “$\vdash(\forall x)p(x)$ means that $p(x)$ is true for every $x$ in $Q$ [over which $x$ ranges]; in other words, we possess a general method of construction which, if any element $a$ of $Q$ is chosen, yields by specialization the construction $p(a)$”.
+1. “$(\exists x)p(x)$ will be true if and only if an element $a$ of $Q$ for which $p(a)$ is true has actually been constructed”.
 
 Note that these explanations are not in terms of *proof* conditions, but of *assertion* conditions. This may make a difference in particular for the explanation of implication, where, instead of only the information under what condition something counts as a proof of $p$, we now can also take into consideration that, by hypothesis, a concrete construction for $p$ has been effected. As we saw in section 3.1.2, the possibility to do so is crucial for Brouwer’s proof of the Bar Theorem.
 
@@ -584,7 +585,7 @@ Finally, this entry has not, as yet, discussed precursors to Brouwer, more intri
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionistic-logic-development" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionistic-logic-development/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionistic-logic-development&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionistic-logic-development/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionistic-logic-development" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionistic-logic-development/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionistic-logic-development&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionistic-logic-development/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

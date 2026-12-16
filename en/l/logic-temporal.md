@@ -345,8 +345,8 @@ Early studies of temporal logics for linear time are presented in Rescher and Ur
 Much of Prior’s work on Tense Logic was motivated by the Master Argument of Diodorus Chronus and its fatalistic conclusion. Confronted with the following trilemma
 
 1. Every true proposition concerning the past is necessary.
-2. The impossible does not follow from the possible.
-3. Something that neither is nor will be is possible.
+1. The impossible does not follow from the possible.
+1. Something that neither is nor will be is possible.
 
 Diodorus went on to define the possible as “what is or will be the case” (see Prior 1967, Chapter 3.1)[^prior-1967]. Prior set out to show that Diodorus’ argument was wrong.
 
@@ -545,9 +545,9 @@ All of the above readings presuppose that the domain of quantification is relati
 Moreover, the example suggests that the local domain at a given time instant contains exactly those individuals that do in fact exist at that instant. However, there are alternative ways of understanding the local domains associated with time instants, which mirror different conceptions of existence in time. Here are four natural options:
 
 1. The first view corresponds to the view sketched above: objects come into being at one point in time and go out of being at a later time, i.e., they exist only over a certain period of time. This idea can be captured formally by assuming that the local domains are constituted solely by the present objects. The local domains accordingly vary over time.
-2. Objects actually exist only over a period of time, but they remain in the temporal history of the world once they have ceased to exist. On this account, the local domains include not only the present objects but all past objects as well; they increase as time progresses and new objects come into being.
-3. Alternatively, one may hold that all objects that will ever exist are initially part of the temporal history of the world but drop out once they have ceased to exist. That is, the local domains comprise all present and future objects; they decrease as time progresses and objects go out of being.
-4. Past, present, and future objects likewise exist. This is the notion of existence in an eternalist sense. One way to formally capture this idea is by stipulating that the local domains contain all objects that are part of the temporal history of the world. Hence, they are constant over time.
+1. Objects actually exist only over a period of time, but they remain in the temporal history of the world once they have ceased to exist. On this account, the local domains include not only the present objects but all past objects as well; they increase as time progresses and new objects come into being.
+1. Alternatively, one may hold that all objects that will ever exist are initially part of the temporal history of the world but drop out once they have ceased to exist. That is, the local domains comprise all present and future objects; they decrease as time progresses and objects go out of being.
+1. Past, present, and future objects likewise exist. This is the notion of existence in an eternalist sense. One way to formally capture this idea is by stipulating that the local domains contain all objects that are part of the temporal history of the world. Hence, they are constant over time.
 
 A conceptually different but technically closely related issue concerns the range of quantification. What do we quantify over in a temporal setting?
 
@@ -578,9 +578,9 @@ The models of FOTL are based on temporal frames, where each time instant is asso
 The quadruple $\mathcal{F} = \langle T,\prec,\mathcal{U},D\rangle$ is called the *augmented temporal frame* (or the *skeleton*) of the model $\mathcal{M}$. Since the model is supposed to represent the temporal history of the world, the local domains associated with the different time instants in the underlying augmented temporal frame must be suitably connected. There are four natural cases to be distinguished, which relate back to the four notions of existence discussed in Section 8.1 above:
 
 1. *varying domains*: no restrictions apply;
-2. *expanding (increasing) domains*: for all $t,t' \in T$, if $t \prec t',$ then $D_{t} \subseteq D_{t'}$;
-3. *shrinking (decreasing) domains*: for all $t,t' \in T$, if $t \prec t',$ then $D_{t'} \subseteq D_{t}$;
-4. *locally constant domains*: for all $t,t' \in T$, if $t \prec t',$ then $D_{t} = D_{t'}$.
+1. *expanding (increasing) domains*: for all $t,t' \in T$, if $t \prec t',$ then $D_{t} \subseteq D_{t'}$;
+1. *shrinking (decreasing) domains*: for all $t,t' \in T$, if $t \prec t',$ then $D_{t'} \subseteq D_{t}$;
+1. *locally constant domains*: for all $t,t' \in T$, if $t \prec t',$ then $D_{t} = D_{t'}$.
 
 Thus, an augmented temporal frame $\mathcal{F}$ has locally constant domains if and only if it has both expanding and shrinking domains. We say that $\mathcal{F}$ has *a constant domain* if all local domains equal the global domain. Note that, since the global domain is required to be the union of all local domains, having locally constant domains implies having a constant domain just in case the set of time instants forms a temporally connected structure.
 
@@ -781,7 +781,7 @@ For further references on temporal logics, see the overviews in Venema (2001)[^v
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-temporal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-temporal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-temporal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-temporal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-temporal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-temporal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-temporal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-temporal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

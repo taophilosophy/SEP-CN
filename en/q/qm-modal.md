@@ -153,7 +153,7 @@ PMI agrees with Bohr’s statement that the definition of physical reality in th
 
 Berkovitz and Hemmo (2006) suggest that a relational approach is needed to generalize modal interpretations to the relativistic case. Dieks (2021) provides a detailed scheme with the help of which PMI can be made relativistically covariant (borrowing ideas from the many-worlds interpretation).
 
-Rovelli and coworkers have also proposed a relational interpretation of quantum mechanics in which there is the possibility of different perspective-dependent descriptions of a physical system (Rovelli 1996, Rovelli and Smerlak 2007, Laudisa and Rovelli 2021, see also van Fraassen 2010 and the entry [relational quantum mechanics](../q/qm-relational.md).) There are many similarities between PMI and Rovelli’s relational interpretation, but also some differences. In Rovelli’s proposal, discrete interaction events (some of which correspond to measurements) are fundamental and are assumed to produce definite values of relational quantities. By contrast, in PMI relative states define perspectival quantities at all times.
+Rovelli and coworkers have also proposed a relational interpretation of quantum mechanics in which there is the possibility of different perspective-dependent descriptions of a physical system (Rovelli 1996, Rovelli and Smerlak 2007, Laudisa and Rovelli 2021, see also van Fraassen 2010 and the entry [relational quantum mechanics](../q/qm-relational.md).)[^laudisa-2021][^rovelli-1996][^rovelli-2007][^fraassen-2010] There are many similarities between PMI and Rovelli’s relational interpretation, but also some differences. In Rovelli’s proposal, discrete interaction events (some of which correspond to measurements) are fundamental and are assumed to produce definite values of relational quantities. By contrast, in PMI relative states define perspectival quantities at all times.
 
 ## 8. Modal-Hamiltonian interpretation
 
@@ -213,8 +213,8 @@ Modal interpretations with an a priori fixed preferred observable (MHI, and Bohm
 The measurement problem is usually given the form of the incompatibility of three assertions of the following form (cf. Maudlin 1995, Myrvold 2018)[^maudlin-1995][^myrvold-2018]:
 
 1. The quantum state is “complete”.
-2. The quantum state always evolves in accordance with a linear dynamical equation (e.g., the Schrödinger equation).
-3. Successful measurements have unique and determinate outcomes.
+1. The quantum state always evolves in accordance with a linear dynamical equation (e.g., the Schrödinger equation).
+1. Successful measurements have unique and determinate outcomes.
 
 To avoid inconsistency three interpretive strategies are standardly considered: denying completeness (a), which is often taken to lead to hidden-variable theories; denying (b), which results in theories according to which collapses take place; or denying (c), which leads to many worlds.
 
@@ -264,7 +264,7 @@ These various proposals and developments have arisen in the context of detailed 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

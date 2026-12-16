@@ -19,8 +19,8 @@ This entry starts with a historical background of Bradley’s regress arguments.
 The most notable ancient regress argument that is associated with Bradley’s is found in Plato’s *Parmenides* 132a-b. Therein Plato presents an argument that has come to be known as the *Third Man Argument (TMA)*, which challenges an explanation of similarity between distinct particulars that appeals to forms. Following Vlastos (1954)[^vlastos-1954], the regress can be reconstructed as exhibiting the following structure:
 
 1. *a*, *b* and *c* are all large because there is a Form of largeness *L* that they all participate in.
-2. *a*, *b*, *c* and *L* are all large because there is a Form of largeness *L*₁ that they all participate in.
-3. *a*, *b*, *c*, *L* and *L*₁ are all large because all of them participate in a Form of largeness *L*₂, and so on *ad* *infinitum*.
+1. *a*, *b*, *c* and *L* are all large because there is a Form of largeness *L*₁ that they all participate in.
+1. *a*, *b*, *c*, *L* and *L*₁ are all large because all of them participate in a Form of largeness *L*₂, and so on *ad* *infinitum*.
 
 It is commonly assumed that at least three theses underlie this argument. The first one is “the one over many” which states that many things having *L* in common must be explained by the existence of the form *L* that all of them participate in. The second premise is implicit and it has been called the premise of “non-self explanation”; it simply assumes, that in explaining what *a*, *b*, *c* and *L* have in common one cannot appeal to the *L* itself, but needs to appeal to a *different* form of largeness, *L*₁. The third premise which is implied in this argument is “the self-partaking” premise; it assumes that the form *L* is itself *L*, i.e., that the form of largeness is itself large.
 
@@ -56,13 +56,14 @@ In this famous passage, Bradley does not make it sufficiently clear what exactly
 
 > *Regress 1* – *against “independent” relations as unifiers of qualities*
 >
+>
 > 1. Suppose that there is an independent relation *C*, in which qualities *A* and *B* stand.
-> 2. Independent relations are different from their relata and as such cannot relate.
-> 3. Therefore, an independent relation *C* cannot relate *A* and *B*.
-> 4. New relation *D* is needed to relate *C*, *A*, and *B*.
-> 5. *D* is an independent relation.
-> 6. From 2, 4 and 5, it follows that *D* cannot relate *C*, *A*, and *B*.
-> 7. A new relation *E* is needed to relate *A*, *B*, *C*, and *D*. And so on *ad infinitum.*
+> 1. Independent relations are different from their relata and as such cannot relate.
+> 1. Therefore, an independent relation *C* cannot relate *A* and *B*.
+> 1. New relation *D* is needed to relate *C*, *A*, and *B*.
+> 1. *D* is an independent relation.
+> 1. From 2, 4 and 5, it follows that *D* cannot relate *C*, *A*, and *B*.
+> 1. A new relation *E* is needed to relate *A*, *B*, *C*, and *D*. And so on *ad infinitum.*
 
 For this argument to have some force, Bradley needs to argue in support of his conception of “independent” relations as relations that cannot relate. Although he offers no such argument, he does give us a clue as to what “real” relations ought to be like:
 
@@ -70,7 +71,7 @@ For this argument to have some force, Bradley needs to argue in support of his c
 
 This suggests that for Bradley, “real” relations have to be in some way ontologically grounded in their relata. Since his “independent” relations are not conceived as grounded in their relata in such a way, they cannot relate.
 
-Bradley’s “real” relations might sound like *internal relations* to a contemporary ear. Internal relations, following Armstrong (1989: 43)[^armstrong-1989] and Lewis (1986: 62), are often characterized as relations that supervene on the intrinsic properties of their relata and that present no ontological addition. Common examples of such relations are *taller than*, *being the same shade of blue*, *having the same mass*. In contrast, external relations are frequently understood as relations the holding of which does not depend on the intrinsic features of particulars that they relate; they present a genuine ontological addition (for different ways of understanding the internal/external discussion see Section 1 of the entry on [relations](../r/relations.md)). Frequently cited examples of external relations are spatio-temporal relations such as *being 2 feet apart*, etc. Thus, in the contemporary debate, the question concerning whether or not relations exist turns on the question of whether or not *external* relations exist (internal ones are considered an “ontological free lunch”). But for Bradley, it is the other way around: according to him, the only relations that stand a chance at being “real” are the ones that are ontologically founded in the terms, the internal ones. The peculiar way that such relations are founded in their terms for Bradley, becomes central for the second regress, which we find in chapter III of *Appearance and Reality*.
+Bradley’s “real” relations might sound like *internal relations* to a contemporary ear. Internal relations, following Armstrong (1989: 43)[^armstrong-1989] and Lewis (1986: 62), are often characterized as relations that supervene on the intrinsic properties of their relata and that present no ontological addition. Common examples of such relations are *taller than*, *being the same shade of blue*, *having the same mass*. In contrast, external relations are frequently understood as relations the holding of which does not depend on the intrinsic features of particulars that they relate; they present a genuine ontological addition (for different ways of understanding the internal/external discussion see Section 1 of the entry on [relations](../r/relations.md#SomePrelDist)). Frequently cited examples of external relations are spatio-temporal relations such as *being 2 feet apart*, etc. Thus, in the contemporary debate, the question concerning whether or not relations exist turns on the question of whether or not *external* relations exist (internal ones are considered an “ontological free lunch”). But for Bradley, it is the other way around: according to him, the only relations that stand a chance at being “real” are the ones that are ontologically founded in the terms, the internal ones. The peculiar way that such relations are founded in their terms for Bradley, becomes central for the second regress, which we find in chapter III of *Appearance and Reality*.
 
 Chapter III focuses on the relationship between qualities and relations. The conclusion of the overarching argument in that chapter is that the entire relational way of thought is unintelligible and flawed. Bradley arrives at this conclusion by arguing first that qualities need relations; he then tries to prove that qualities are unintelligible with relations; and finally, he argues the same for relations—i.e., that relations need qualities but are unintelligible with them.
 
@@ -80,15 +81,16 @@ For Bradley, as we saw above, only internal relations stand a chance of being �
 
 > *Regress 2* – *against internal<sub>B</sub> relations as unifiers of qualities*
 >
+>
 > 1. Relating relations are *internal<sub>B</sub>* in the sense that they are grounded in *parts* of qualities that they relate.
-> 2. Qualities need relations to differentiate them from other qualities.
-> 3. Qualities need relations to unite them with other qualities.
-> 4. From (1) and (2), it follows that a given quality *A* must have a part *a*, which is part of the ontological ground for the difference-making relation *R<sub>d</sub>*, i.e., it is a part on which the distinctness of *A* from other qualities is based.
-> 5. From (1) and (3), it follows that quality *A* must have a part α, which is part of the ontological ground for the unifying relation *Rᵤ*, i.e., it is a part on which the unity with other qualities is based.
-> 6. Parts *a* and α of quality *A* are different.
-> 7. Difference within parts of a quality requires *internal<sub>B</sub>* relations.
-> 8. Each of the original parts of *A*, namely *a* and α, must have a part that grounds the distinction of *a* from α, say *a*′ and α′, respectively, as well as a part that grounds the unity of *a* with α, say *a*″ and α″, respectively.
-> 9. But the parts *a*′ and *a*″ are distinct and yet unified; and so are α′ and α″. Thus, each of these parts must have further parts that ground such distinctness and unity. And so on *ad infinitum*.
+> 1. Qualities need relations to differentiate them from other qualities.
+> 1. Qualities need relations to unite them with other qualities.
+> 1. From (1) and (2), it follows that a given quality *A* must have a part *a*, which is part of the ontological ground for the difference-making relation *R<sub>d</sub>*, i.e., it is a part on which the distinctness of *A* from other qualities is based.
+> 1. From (1) and (3), it follows that quality *A* must have a part α, which is part of the ontological ground for the unifying relation *Rᵤ*, i.e., it is a part on which the unity with other qualities is based.
+> 1. Parts *a* and α of quality *A* are different.
+> 1. Difference within parts of a quality requires *internal<sub>B</sub>* relations.
+> 1. Each of the original parts of *A*, namely *a* and α, must have a part that grounds the distinction of *a* from α, say *a*′ and α′, respectively, as well as a part that grounds the unity of *a* with α, say *a*″ and α″, respectively.
+> 1. But the parts *a*′ and *a*″ are distinct and yet unified; and so are α′ and α″. Thus, each of these parts must have further parts that ground such distinctness and unity. And so on *ad infinitum*.
 
 The main work in this regress is being done by premises (1), (2), and (3). It is thus quite unfortunate that Bradley does not spend time substantiating them. This is especially needed when it comes to his peculiar interpretation of internality of a relation as being grounded in proper parts of qualities. For why not claim that the quality in its entirety can act as part of the ground (the other part being the other quality or qualities) for different internal relations? This would certainly be more in keeping with the contemporary understanding of internality of a relation and it could stop the regress. To this suggestion, Bradley would probably respond by reiterating the unintelligibility of the idea that the very same quality can serve as part of an ontological ground for distinctness from other qualities *as well as* part of an ontological ground for the unity with other qualities. In response to this, one could challenge Bradley’s reliance on the assumption that relations need to account for difference between qualities, as well as for their unity. In fact, it would be much simpler to claim that, say, *whiteness* and *sweetness* are different not because there is a difference-making *part* in them, but simply because they are, in their entirety, *intrinsically different*. Intrinsic difference of qualities could be Bradley’s bottom line, a primitive of the theory and it would eliminate the need for relations as difference-makers, thus rejecting premise (2) above.
 
@@ -102,11 +104,12 @@ The regress presented here is somewhat similar to the one expressed in *Regress 
 
 > *Regress 3* – *against relations as such as unifiers of qualities*
 >
+>
 > 1. Suppose that there is a relation *R* uniting qualities *A* and *B*.
-> 2. If *R* is nothing to *A* and *B*, they are not related.
-> 3. If *R* is something to *A* and *B*, then *R* itself is something.
-> 4. If *R* is something itself then it cannot relate and needs further relations, such as *R*′ to relate it to *A* and *B*.
-> 5. The same process is then repeated with *R*′ and further relations, *ad infinitum*.
+> 1. If *R* is nothing to *A* and *B*, they are not related.
+> 1. If *R* is something to *A* and *B*, then *R* itself is something.
+> 1. If *R* is something itself then it cannot relate and needs further relations, such as *R*′ to relate it to *A* and *B*.
+> 1. The same process is then repeated with *R*′ and further relations, *ad infinitum*.
 
 In this regress, Bradley is employing the phrases “being nothing to the qualities” and “being something to the qualities,” but he doesn’t explain what he means by these phrases. If, however, Bradley is to be consistent with his previous claims, relations that are “nothing to the qualities” have to be his *internal<sub>B</sub>* relations which he dismissed with *Regress 2*, and relations that are “something to the qualities” have to be his “independent” relations which he dismissed with *Regress 1*. We should thus read premise (2) in *Regress 3* as follows: if *R* is an *internal<sub>B</sub>* relation, *A* and *B* will end up not just not related, but will instead end up in the infinite process of division, as seen in *Regress 2*. If, on the other hand, *R* is *something* to *A* and *B*, as in premise (3) in *Regress 3*, it itself has to be something—that is, it is, in Bradley’s terminology a non-internal, “independent” relation. And “independent” relations, as we have seen in *Regress 1*, cannot relate and no amount of further independent relations can relate either.
 
@@ -290,7 +293,7 @@ Similarly, Wiese (2017)[^wiese-2017] has explored the problem of phenomenal unit
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bradley-regress" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bradley-regress/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bradley-regress&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bradley-regress/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bradley-regress" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bradley-regress/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bradley-regress&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bradley-regress/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

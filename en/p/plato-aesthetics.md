@@ -57,8 +57,8 @@ After giving up on seeking a definition from Hippias, Socrates tries out three o
 Despite its inconclusiveness the *Hippias Major* reflects the view of beauty found elsewhere in Plato:
 
 1. Beauty behaves as canonical Forms do. It possesses the reality that they have and is discovered through the same dialectical inquiry that brings other Forms to light. Socrates wants Hippias to explain a) the property that is known when any examples of beauty are known (*essence* of beauty), b) the *cause* of all occurrences of beauty, and more precisely c) the cause not of the appearance of beauty but of its *real being* (286d, 287c, 289d, 292c, 294e, 297b).
-2. Nevertheless beauty is not just one Form among others. It stands out among those beings, for it bears some close relationship to the good (296d), even though Socrates argues that the two are distinct (296e ff., 303e ff.).
-3. Socrates and Hippias appeal to artworks as examples of beautiful things but do not treat those as central cases (290a–b, 297e–298a). Artworks are neither the aristocrat’s prize possessions and status symbols, nor the countercultural philosopher’s inherently valuable items. So too generally Plato conducts his inquiry into beauty at a distance from his discussion of art. (But the *Republic* and the *Laws* both contain exceptions to this generalization: Lear 2010, 361.)[^lear-2010]
+1. Nevertheless beauty is not just one Form among others. It stands out among those beings, for it bears some close relationship to the good (296d), even though Socrates argues that the two are distinct (296e ff., 303e ff.).
+1. Socrates and Hippias appeal to artworks as examples of beautiful things but do not treat those as central cases (290a–b, 297e–298a). Artworks are neither the aristocrat’s prize possessions and status symbols, nor the countercultural philosopher’s inherently valuable items. So too generally Plato conducts his inquiry into beauty at a distance from his discussion of art. (But the *Republic* and the *Laws* both contain exceptions to this generalization: Lear 2010, 361.)[^lear-2010]
 
 These three aspects of Platonic beauty work together and reflect beauty’s unique place in Plato’s metaphysics, something almost both visible and intelligible.
 
@@ -173,16 +173,16 @@ As Book 10 begins, Socrates links the coming treatment with what Book 3 had said
 In all Socrates presents three theses during this first half of Book 10:
 
 1. Poetic *mimêsis*, like the kind found in painting, is the imitation of appearance alone, and its products rank far below truth. (596e–602c)
-2. Therefore poetic *mimêsis* corrupts the soul, weakening the rational impulse’s control over the person’s other drives and desires. (602c–608b)
-3. It should therefore be banned from the good city.
+1. Therefore poetic *mimêsis* corrupts the soul, weakening the rational impulse’s control over the person’s other drives and desires. (602c–608b)
+1. It should therefore be banned from the good city.
 
 The argument supporting (1) seeks to spell out how badly poetry and painting fare at grasping and communicating knowledge. Partly because they do so badly, but also for other reasons, mimetic arts bring moral and psychological ill effects (2).
 
 The words “imitation of appearance” in (1) follow from a three-way differentiation:
 
 1. *Form* (of couch, of table) made by a god.
-2. *Individual things* (couches, tables) made by humans.
-3. *Paintings* (of couch or table) made by imitators.
+1. *Individual things* (couches, tables) made by humans.
+1. *Paintings* (of couch or table) made by imitators.
 
 The carpenter works with eyes aiming “toward [*pros*]” the Form (596b)—not with eyes *on* the Form, but looking in that direction—so the individual couch the carpenter makes is something less than the Form: an honest failing after a decent try. If the Form is an object of knowledge, human creators at least possess true opinion (601e).
 
@@ -195,8 +195,8 @@ The same difference applies if the painter depicts a shoemaker (598b–c), errin
 Skipping ahead for a moment, the *Republic*’s reader finds a second three-way distinction (601c–602a) that criticizes imitation from another perspective:
 
 1. *User* (of a flute or bridle) who knows.
-2. *Maker* (of flute or bridle) who has correct belief.
-3. *Imitator* (of flute or bridle) who is ignorant.
+1. *Maker* (of flute or bridle) who has correct belief.
+1. *Imitator* (of flute or bridle) who is ignorant.
 
 This intriguing new list is hard to make sense of. The three items belong alongside the previous three-part ranking. The carpenter who makes a table resembles the leatherworker making the bridle; both tripartitions put the visual imitator lowest. But why do flautists and jockeys suddenly appear in the top spot, in place of a god so supreme as to create even Forms?
 
@@ -378,7 +378,7 @@ If unification is possible for the elements of Plato’s aesthetics, that may ar
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

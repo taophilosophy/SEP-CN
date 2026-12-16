@@ -163,8 +163,8 @@ The language coincides with the language of von Wright, i.e., it is an extension
 In order to assign truth values to formulas of the form $\varphi>\psi$, Van Dalen prescribes an order relation between propositions. He simultaneously considers a truth valuation *v* and a measure of goodness *m*. In this framework, *m* is a mapping of the set of propositions into a partially ordered set *A*, and *v* is a mapping of propositional symbols (atoms) into $\{0,1\}$, which is extended to all formulas by the following inductive definition:
 
 1. $v(\neg \varphi) = 1-v(\varphi)$
-2. $v(\varphi\lor\psi) = \textrm{max}\{v(\varphi),v(\psi)\}$
-3. $v(\varphi P\psi) = 1$ if $m(\varphi) \lt m(\psi)$ on *A*, or 0 otherwise
+1. $v(\varphi\lor\psi) = \textrm{max}\{v(\varphi),v(\psi)\}$
+1. $v(\varphi P\psi) = 1$ if $m(\varphi) \lt m(\psi)$ on *A*, or 0 otherwise
 
 For a set *Γ* of formulas, the satisfaction relation is defined by:
 
@@ -173,8 +173,8 @@ $$\begin{align*} A, m, v \models p &\quad \textrm{ iff}\quad v(p) = 1 \textrm{ f
 Van Dalen calls the semantics described above irrational semantics, mainly because logically equivalent propositions can lead to different preferences. He therefore considers three extra conditions to the measure *m* or the partially set *A* in order to get semantics of a more restricted kind:
 
 1. If $\varphi\equiv \psi$ is a tautology, then $m (\varphi) = m(\psi)$.
-2. *A* is linearly ordered.
-3. *A* is the set of reals and $m(\neg \varphi)=-m(\varphi)$.
+1. *A* is linearly ordered.
+1. *A* is the set of reals and $m(\neg \varphi)=-m(\varphi)$.
 
 Van Dalen presents several theories—**PREFIR**, **PREF**, **PREFL**, and **PREFR**—outlined in Figure 5. He demonstrates that **PREFIR** is complete for irrational semantics, **PREF** is complete for semantics with condition (i), **PREFL** is complete for linear semantics, and **PREFR** is complete for Rescher semantics.
 
@@ -259,7 +259,7 @@ $$\varphi\geq^{\forall\exists}\psi \mathbin{\,:=\,} U(\varphi\rightarrow\lozenge
 We can read $\varphi\geq^{\forall\exists}\psi$ as “for each *φ*-world, there exists a *ψ*-world which is as good as that *φ*-world”. We can define other notions of generic preference in a similar manner. For instance, $\forall\exists$-preference and $\exists\exists$-preference can be defined in the language as follows:
 
 1. $\varphi\geq^{\forall\exists}\psi \mathbin{\,:=\,} U(\varphi\rightarrow\langle\geq\rangle\psi)$
-2. $\varphi\geq^{\exists\exists}\psi \mathbin{\,:=\,} E(\varphi\land\langle\geq\rangle\psi)$
+1. $\varphi\geq^{\exists\exists}\psi \mathbin{\,:=\,} E(\varphi\land\langle\geq\rangle\psi)$
 
 Van Benthem, Girard, and Roy (2009) argue that $\geq^{\forall\forall}$ under *ceteris paribus* represents the notion of “preference” intended by von Wright (1963)[^wright-1963] in his seminal work on preference logic and offers an axiomatization for it. The logic of *ceteris paribus* preference will be discussed in Section 6.
 
@@ -278,11 +278,11 @@ The complete axiomatization of Halpern (1997)[^halpern-1997] when $\succeq$ is a
 **System AX**
 
 1. All substitution instances of tautologies of propositional calculus.
-2. $\neg (\varphi> \varphi)$
-3. $((\varphi_1 \lor \varphi_2)> \varphi_3) \land ((\varphi_1\lor \varphi_3)> \varphi_2)\rightarrow(\varphi_1>(\varphi_2\lor \varphi_3))$
-4. $U (\varphi_1\rightarrow\varphi_2) \land U(\varphi_3\rightarrow\varphi_4)\land(\varphi_1>\varphi_4) \rightarrow(\varphi_2>\varphi_3)$
-5. Gen. $U\varphi,$ for all propositional tautologies.
-6. MP. From *φ* and $\varphi\rightarrow\psi$ infer *ψ*.
+1. $\neg (\varphi> \varphi)$
+1. $((\varphi_1 \lor \varphi_2)> \varphi_3) \land ((\varphi_1\lor \varphi_3)> \varphi_2)\rightarrow(\varphi_1>(\varphi_2\lor \varphi_3))$
+1. $U (\varphi_1\rightarrow\varphi_2) \land U(\varphi_3\rightarrow\varphi_4)\land(\varphi_1>\varphi_4) \rightarrow(\varphi_2>\varphi_3)$
+1. Gen. $U\varphi,$ for all propositional tautologies.
+1. MP. From *φ* and $\varphi\rightarrow\psi$ infer *ψ*.
 
 *Figure 7.*
 
@@ -391,7 +391,7 @@ Two-layer structures have become a standard approach to modeling preferences wit
 
 ## 5. Dynamics of preference change
 
-Preferences can change due to various triggers, making preference change a natural phenomenon to consider. Logical modeling has thus been proposed as a way to study reasoning about these dynamics. This section partially follows the categorization of preference change outlined by Lang and Van der Torre (2008), which is based on the type of input driving the change. Additionally, this section highlights the dynamical changes that can occur in two-layer structures. Grüne-Yanoff and Hansson (2009) discussed why preference change has been overlooked in the social sciences, particularly in economics, and the volume of essays presents various approaches to studying preference change (see also the section on preference change in the entry on [preferences](../p/preferences.md)). This section examines the primary ideas and formal frameworks within the logic tradition.
+Preferences can change due to various triggers, making preference change a natural phenomenon to consider. Logical modeling has thus been proposed as a way to study reasoning about these dynamics. This section partially follows the categorization of preference change outlined by Lang and Van der Torre (2008), which is based on the type of input driving the change. Additionally, this section highlights the dynamical changes that can occur in two-layer structures. Grüne-Yanoff and Hansson (2009) discussed why preference change has been overlooked in the social sciences, particularly in economics, and the volume of essays presents various approaches to studying preference change (see also the section on preference change in the entry on [preferences](../p/preferences.md#PreCha)). This section examines the primary ideas and formal frameworks within the logic tradition.
 
 ### 5.1 Intrinsic preference revision
 
@@ -551,19 +551,19 @@ For those cases where *Γ* is finite, Van Benthem, Girard, and Roy (2009) provid
 Reflexivity axioms for *ceteris paribus* sets where $\varphi\in\Gamma$:
 
 1. $\langle \Gamma \rangle\varphi\rightarrow\varphi$
-2. $\langle \Gamma \rangle\neg \varphi\rightarrow\neg\varphi$
+1. $\langle \Gamma \rangle\neg \varphi\rightarrow\neg\varphi$
 
 Monotonicity axioms for *ceteris paribus* sets where $\Gamma \subseteq\Gamma^{\prime}$
 
 1. $\langle \Gamma^{\prime} \rangle\varphi\rightarrow\langle \Gamma \rangle\varphi$
-2. $\langle \Gamma^{\prime} \rangle^{\geq}\varphi\rightarrow\langle \Gamma \rangle\varphi$
-3. $\langle \Gamma^{\prime} \rangle^{>}\varphi\rightarrow\langle \Gamma \rangle\varphi$
+1. $\langle \Gamma^{\prime} \rangle^{\geq}\varphi\rightarrow\langle \Gamma \rangle\varphi$
+1. $\langle \Gamma^{\prime} \rangle^{>}\varphi\rightarrow\langle \Gamma \rangle\varphi$
 
 Axioms characterizing the changes to the *ceteris paribus* sets:
 
 1. $\pm\varphi\land \langle \Gamma \rangle(\alpha\land \pm \varphi)\rightarrow\langle \Gamma \cup\{\varphi\} \rangle\alpha$
-2. $\pm\varphi\land \langle \Gamma \rangle^{\geq}(\alpha\land \pm \varphi)\rightarrow\langle \Gamma \cup\{\varphi\} \rangle^{\geq}\alpha$
-3. $\pm\varphi\land \langle \Gamma \rangle^{>}(\alpha\land \pm \varphi)\rightarrow\langle \Gamma \cup\{\varphi\} \rangle^{>}\alpha$
+1. $\pm\varphi\land \langle \Gamma \rangle^{\geq}(\alpha\land \pm \varphi)\rightarrow\langle \Gamma \cup\{\varphi\} \rangle^{\geq}\alpha$
+1. $\pm\varphi\land \langle \Gamma \rangle^{>}(\alpha\land \pm \varphi)\rightarrow\langle \Gamma \cup\{\varphi\} \rangle^{>}\alpha$
 
 *Figure 8:* Axiomatization of *ceteris paribus* preferences by Van Benthem, Girard, and Roy (2009)
 
@@ -650,7 +650,7 @@ The study of preference change and the concept of *ceteris paribus* preference h
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-preference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-preference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-preference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-preference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-preference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-preference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-preference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-preference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

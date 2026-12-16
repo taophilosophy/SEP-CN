@@ -15,7 +15,7 @@ However, the gene-centered viewpoint was not the primary research focus or chall
 In this entry, I review briefly the history of ecological genetic research and its recent integration with molecular genetic methods in the sub-field of molecular ecology. Most studies in ecological genetics begin with one or the other of the two most prominent patterns in nature:
 
 1. adaptation, the “fit” between an organism and its environment (see the entry on [fitness](../f/fitness.md)); or,
-2. polymorphism, the maintenance of two or more phenotypic or genetic forms within a single population by natural selection.
+1. polymorphism, the maintenance of two or more phenotypic or genetic forms within a single population by natural selection.
 
 With the development of molecular ecology, the latter can be significantly extended to explore phenotypic differences between species in a phylogenetic context. This permits a more incisive investigation of the environments that favor adaptive divergence of phenotypes between species. Moreover, the same molecular methods useful in phylogenetics can often be modified to identify the genes or chromosomal regions responsible for those inter-specific phenotypes (Gibson et al. 2021)[^gibson-2021].
 
@@ -46,8 +46,8 @@ In this entry, I review classical ecological genetics and then discuss the novel
 Historically, the starting point of ecological genetic research has been the discovery of variation within a natural population, i.e., a phenotypic polymorphism. The subsequent goal is three-fold:
 
 1. determination of whether or not the polymorphism has a genetic component;
-2. determination of the frequency of each of the polymorphic types and their spatial and temporal variability; and,
-3. determination of how natural selection maintains the polymorphism, either alone or in combination with other evolutionary forces.
+1. determination of the frequency of each of the polymorphic types and their spatial and temporal variability; and,
+1. determination of how natural selection maintains the polymorphism, either alone or in combination with other evolutionary forces.
 
 Ford defines *genetic polymorphism* as
 
@@ -138,7 +138,7 @@ The central problem with using conspicuous polymorphisms for investigating the r
 Two measures of genetic diversity were possible using electrophoresis:
 
 1. the number of loci polymorphic; and,
-2. the average heterozygosity per locus per individual.
+1. the average heterozygosity per locus per individual.
 
 From studies across a number of species, it was estimated that 15–40% of all loci were polymorphic and the average individual was heterozygous at 5–15% of its genome. Since this technique measured primarily amino acid substitutions resulting in charge changes, i.e., only one third of all possible amino acid substitutions, one could infer that these were minimal levels of genetic diversity which significantly underestimated the actual levels. The conclusion that genetic variation was ubiquitous, with most genes being polymorphic, was inescapable. The search for the adaptive function of allozyme variants and balancing selection at the physiological level ensued, just as it had in the earliest studies in ecological genetics.
 
@@ -174,7 +174,7 @@ The interaction of selection and random drift across linked regions of DNA seque
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ecological-genetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ecological-genetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ecological-genetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ecological-genetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ecological-genetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ecological-genetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ecological-genetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ecological-genetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

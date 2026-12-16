@@ -189,8 +189,8 @@ The entry on [intuitionistic logic](../l/logic-intuitionistic.md) provides a mor
 For a taste of what Kripke models can do, consider:
 
 1. $\neg \forall x \neg A \rightarrow \exists x A$
-2. $\lnot \lnot \forall x A \rightarrow \forall x A$
-3. $\forall x \lnot \lnot A \rightarrow \lnot \lnot \forall x A$
+1. $\lnot \lnot \forall x A \rightarrow \forall x A$
+1. $\forall x \lnot \lnot A \rightarrow \lnot \lnot \forall x A$
 
 Let $\mathcal{K}$ be a Kripke model based on a frame in which we have two stages $s_0 \preceq s_1$. Assume $\{d \}$ is the domain associated to each stage by the model, and let a monadic predicate $P$ be true of $d$ at $s_1$ but not at $s_0$. We may verify that $\neg \forall x \neg Px$ is true at $s_0$, even though $\exists x Px$ is not true at $s_0$. So, (i) is not intuitionistically valid. One may likewise verify that $\lnot \lnot \forall x Px$ is true at $s_0$, even though $\forall x Px$ is not true at $s_0$. It follows that (ii) is not intuitionistically valid either.
 
@@ -356,7 +356,7 @@ Both approaches take place in a singular metalanguage. Since the models are base
 The status of plural quantification remains controversial. All parties agree that plural locutions are systematically used in natural languages, but there is no consensus as to whether or not the truth conditions for plurally quantified sentences should ultimately involve covert reference to complex objects of some kind or another. The entry on [plural quantification](../p/plural-quant.md) discusses some reasons generally offered in favor of the irreducibility of plural quantification to singular quantification over sets. But an influential argument against the identification of plural quantification and singular quantification over sets traces back to Boolos 1984, which claims that the following two sentences differ in truth value when we let the domain of quantification include all sets there are:
 
 1. There is a set of all, and only, non-self-membered sets.
-2. Some sets are all, and only, non-self-membered sets.
+1. Some sets are all, and only, non-self-membered sets.
 
 We know from Russell’s paradox that there is no set of all, and only, non-self-membered sets, which makes the first sentence false.[^note-13] But this is not to deny of course that some sets are all and only non-self-membered sets, even if they fail to compose a set. Unfortunately, the argument depends on a certain interpretation of Russell’s paradox that is itself controversial and will fail to convince philosophers who think that the moral of Russell’s paradox is that no singular quantifier can range unrestrictedly over all the sets there are.
 
@@ -593,7 +593,7 @@ The fourth and final option to consider is to take the derivability of CBF in te
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quantification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/quantification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=quantification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/quantification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=quantification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/quantification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=quantification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/quantification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -634,9 +634,9 @@ The fourth and final option to consider is to take the derivability of CBF in te
 [^note-14]: Here is the argument:
 
 1. $\vdash A$ $A$ is a theorem
-2. $\vdash \forall p A$ by $(\forall^p 3)$
-3. $\vdash \forall p A \rightarrow A(B/p)$ $(\forall^p 1)$ since $B$ is free for $p$ in $A$.
-4. $\vdash A(B/p)$ Modus Ponens 2, 3
+1. $\vdash \forall p A$ by $(\forall^p 3)$
+1. $\vdash \forall p A \rightarrow A(B/p)$ $(\forall^p 1)$ since $B$ is free for $p$ in $A$.
+1. $\vdash A(B/p)$ Modus Ponens 2, 3
 
 [^note-15]: In fact, Kaplan's observation can be strengthened further. Consider the sentence:
 

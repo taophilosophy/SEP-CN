@@ -25,8 +25,8 @@ From these examples some of the distinguishing characteristics of Sage Philosoph
 Oruka’s survey of sages aimed to counter three negative claims regarding the philosophical status of indigenous African thought:
 
 1. Unlike Greek sages who used reason, African sages do not engage in philosophic thought.
-2. African sages are part of an oral tradition, whereas philosophic thought requires literacy.
-3. African traditions encourage unanimity regarding beliefs and values and discourage individual critical thought.
+1. African sages are part of an oral tradition, whereas philosophic thought requires literacy.
+1. African traditions encourage unanimity regarding beliefs and values and discourage individual critical thought.
 
 His reply to these claims has significantly shaped the discourse on Sage Philosophy. In what follows the criteria he proposed to determine what counts as Sage Philosophy will be considered in the light of his critique of the Eurocentric bias against African philosophic thought and the question of whether literacy is required.
 

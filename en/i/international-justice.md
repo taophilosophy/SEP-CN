@@ -55,13 +55,13 @@ Third, his account of the law of peoples is constrained by the need that it desc
 With the above normative and descriptive picture in view, Rawls presents a provisional list of principles that peoples could reasonably endorse:
 
 1. Peoples are free and independent, and their freedom and independence are to be respected by other peoples.
-2. Peoples are to observe treaties and undertakings.
-3. Peoples are equal and are parties to the agreements that bind them.
-4. Peoples are to observe a duty of non-intervention.
-5. Peoples have the right of self-defense but no right to instigate war for reasons other than self-defense.
-6. Peoples are to honor human rights.
-7. Peoples are to observe certain specified restrictions in the conduct of war.
-8. Peoples have a duty to assist other peoples living under unfavorable conditions that prevent their having a just or decent political and social regime. (Rawls 1999a: 37)[^rawls-1999a]
+1. Peoples are to observe treaties and undertakings.
+1. Peoples are equal and are parties to the agreements that bind them.
+1. Peoples are to observe a duty of non-intervention.
+1. Peoples have the right of self-defense but no right to instigate war for reasons other than self-defense.
+1. Peoples are to honor human rights.
+1. Peoples are to observe certain specified restrictions in the conduct of war.
+1. Peoples have a duty to assist other peoples living under unfavorable conditions that prevent their having a just or decent political and social regime. (Rawls 1999a: 37)[^rawls-1999a]
 
 Notably absent from this list is the difference principle or anything like it. When deciding on these principles, peoples do not know how big, rich, prosperous, or powerful they will be. Yet, unlike individuals in the first original position, the peoples represented in this international original position will not demand that material inequalities among them be justified with reference to the expectations of the least well-off. The peoples in the second original position know that they have sufficient resources to be well-ordered, and they need no more. So, in the ideal case, where international society is fully composed of well-ordered states that follow the law of peoples, there are no distributive requirements at all. Some peoples may be very rich and others quite poor and, correspondingly, there could be large differences in wealth among individuals of different countries, but there is no principled reason—on Rawls’ view—to find that objectionable.
 
@@ -263,7 +263,7 @@ The literature on global distributive justice, like many philosophical literatur
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=international-justice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/international-justice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=international-justice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/international-justice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=international-justice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/international-justice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=international-justice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/international-justice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

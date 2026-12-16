@@ -70,7 +70,7 @@ Strategic form games, too, can model significant social scenarios. Here is an il
 
 **Example** The following game in matrix form is the *Stag Hunt* of Skyrms (2003)[^skyrms-2003], going back to ideas of David Hume. It serves as a metaphor for the social contract.
 
-<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none">H</td> <td style="border: 1px solid black">S</td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black"><i>A</i></th> <td style="border: 1px solid black">H</td> <td>1,1 </td> <td style="border: 1px solid black">1,0</td></tr> <tr> <td style="border: 1px solid black">S</td> <td style="border: 1px solid black">0,1 </td> <td style="border: 1px solid black">2,2</td></tr> </table>
+<table class="cell-center centered avoid-break cellpad-small-dense inner-rules"> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none">H</td> <td style="border: 1px solid black">S</td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black"><i>A</i></th> <td style="border: 1px solid black">H</td> <td>1,1 </td> <td style="border: 1px solid black">1,0</td></tr> <tr> <td style="border: 1px solid black">S</td> <td style="border: 1px solid black">0,1 </td> <td style="border: 1px solid black">2,2</td></tr> </table>
 
 Each agent must decide between pursuing their own little project, hunting a hare, or joining in a larger collective endeavor, hunting stag. The former gives a moderate but guaranteed income, no matter what others do. The collective endeavor, on the other hand, can only succeed if all contribute, in which case everybody receives a high profit. If, however, some do not join, all contributions are lost and no contributor receives anything. In the corresponding strategic form game, all players have to decide on what to do in parallel, without knowing the actions of others.
 
@@ -130,7 +130,7 @@ The second major perspective on games emphasizes the players’ available strate
 
 **Example** A two-player strategic form game.
 
-<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>a</i></td> <td style="border: 1px solid black"><i>b</i></td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black"><i>A</i></th> <td style="border-left:none"><i>c</i></td> <td>$O_1$ </td> <td style="border: 1px solid black">$O_2$</td></tr> <tr> <td style="border: 1px solid black"><i>d</i></td> <td style="border: 1px solid black">$O_3$</td> <td style="border: 1px solid black">$O_4$</td></tr> </table>
+<table class="cell-center centered avoid-break cellpad-small-dense inner-rules"> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>a</i></td> <td style="border: 1px solid black"><i>b</i></td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black"><i>A</i></th> <td style="border-left:none"><i>c</i></td> <td>$O_1$ </td> <td style="border: 1px solid black">$O_2$</td></tr> <tr> <td style="border: 1px solid black"><i>d</i></td> <td style="border: 1px solid black">$O_3$</td> <td style="border: 1px solid black">$O_4$</td></tr> </table>
 
 Extensive and strategic forms differ in their focus. The former emphasize the sequential temporal structure of a game, while the latter highlights strategy choice prior to play. One can freely switch between both when appropriate to the purpose at hand. Besides these two, there are other natural dimensions, highlighting players’ powers for influencing outcomes (cf. Section 2.5) or players’ information about the game (cf. Section 3.6).
 
@@ -269,7 +269,7 @@ This multi-modal language can express a variety of statements about strategic fo
 
 | ${\langle\approx_i\rangle\langle\equiv_i\rangle} \varphi$ | *φ* is a possible outcome of the game |
 | --------------------------------------------------------- | ------------------------------------- |
-| ${[\approx_i]\[\equiv_i]}\varphi$ | all outcomes of the game satisfy *φ* |
+| ${[\approx_i][\equiv_i]}\varphi$ | all outcomes of the game satisfy *φ* |
 | $[\preceq_i]\langle\preceq_i\rangle\varphi$ | some optimal states for player *i* satisfy *φ* |
 
 In the case of two players, one agent’s choices corresponds to the other’s uncertainty and vice versa. This shows in the validity of principles such as
@@ -278,7 +278,7 @@ $$[\equiv_i]\varphi\leftrightarrow[\approx_j]\varphi$$
 
 More generally, the logic of matrix games includes the $\mathsf{S}5$ axioms for both $[\approx_i]$ and $[\equiv_i]$, but also the commutation law
 
-$$[\approx_i] [\equiv_i]\varphi\leftrightarrow[\equiv_i]\[\approx_i]\varphi$$
+$$[\approx_i] [\equiv_i]\varphi\leftrightarrow[\equiv_i][\approx_i]\varphi$$
 
 expressing the grid-like structure of matrix games. This logic bears some resemblance to STIT-type logics of actions (Herzig & Lorini 2010)[^herzig-2010]. Technically, a grid structure in models allows for encoding of undecidable computational problems (Blackburn, de Rijke, & Venema 2001)[^blackburn-2001], rendering it an open problem whether expressive modal logics of game matrices are decidable.
 
@@ -416,11 +416,11 @@ Iterative reasoning strategies akin to Backward Induction also exist for games i
 
 Just as Backward Induction, dominance reasoning has an iterative flavor. Assuming common belief of rationality, players can expect their opponents to also drop dominated actions from consideration. Doing so reduces the game and might render further moves dominated, as is illustrated in the following example. Within the left-to-right temporal progression, moves are greyed out as they get discarded. Players’ preferences are represented with numerical values with 1 the best and 4 the worst.
 
-<table> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
+<table class="cellpad-small-dense inner-rules" style="display:inline-block"> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
+<table class="cellpad-small-dense inner-rules" style="display:inline-block; padding-left: 3em"> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
+<table class="cellpad-small-dense inner-rules" style="display:inline-block; padding-left: 3em"> <tbody> <tr class="header"> <td></td> <td><i>c</i></td> <td><i>d</i></td> </tr> <tr> <td><i>a</i></td> <td>1,1</td> <td>4,3</td> </tr> <tr> <td><i>b</i></td> <td>2,2</td> <td>3,4</td> </tr> </tbody> </table>
 
 The fact that further strategies may become dominated suggests to repeat the procedure, turning removal of dominated strategies into an iterated process. When games are finite, this process is guaranteed to converge in finite time. Iterated removal of dominated strategies on binary preference relations is a qualitative variant of the version employed in classical game theory, where cardinal utility values are assumed (Leyton-Brown & Shoham 2008)[^leyton-brown-2008][^shoham-2008].
 
@@ -668,7 +668,7 @@ Further game solution concepts can be analyzed with logics of iterated update. I
 
 Consider the following matrix. As usual, pairs list *A*’s utility first, *E*’s second.
 
-<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="3" style="border-left:none;border-bottom: 1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>a</i></td> <td style="border-top:none"><i>b</i></td> <td style="border: 1px solid black"><i>c</i></td></tr> <tr> <th rowspan="3" style="border-top: none; border-right: 1px solid black"><i>A</i></th> <td style="border-left:none"><i>d</i></td> <td>2, 3 </td> <td>2, 2</td> <td style="border: 1px solid black">1, 1</td></tr> <tr> <td><i>e</i></td> <td>0, 2 </td> <td>4, 1 </td> <td style="border: 1px solid black">1, 0</td></tr> <tr> <td style="border: 1px solid black"><i>f</i></td> <td style="border: 1px solid black">0, 1 </td> <td style="border: 1px solid black">1, 4</td> <td style="border: 1px solid black">2, 0</td></tr> </table>
+<table class="cell-center centered avoid-break cellpad-small-dense inner-rules"> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="3" style="border-left:none;border-bottom: 1px solid black"><i>E</i></th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>a</i></td> <td style="border-top:none"><i>b</i></td> <td style="border: 1px solid black"><i>c</i></td></tr> <tr> <th rowspan="3" style="border-top: none; border-right: 1px solid black"><i>A</i></th> <td style="border-left:none"><i>d</i></td> <td>2, 3 </td> <td>2, 2</td> <td style="border: 1px solid black">1, 1</td></tr> <tr> <td><i>e</i></td> <td>0, 2 </td> <td>4, 1 </td> <td style="border: 1px solid black">1, 0</td></tr> <tr> <td style="border: 1px solid black"><i>f</i></td> <td style="border: 1px solid black">0, 1 </td> <td style="border: 1px solid black">1, 4</td> <td style="border: 1px solid black">2, 0</td></tr> </table>
 
 First remove the right-hand column, i.e., *E*’s action *c* which is dominated by either of *a* and *b*. With *c* being removed, *A*’s action *f* has become strictly dominated. After its removal, *E*’s action *b* becomes strictly dominated, and after that, *A*’s action *e*. At the end of the process, iterated removal leaves nothing but the state $(d,a)$, the game’s unique Nash equilibrium. In general, the resulting game matrix after all removals is guaranteed to contain all Nash equilibria of the original game, but it may also contain further strategy combinations.
 
@@ -897,7 +897,7 @@ Virtually all aspects of game theory provide contacts between logical and probab
 
 Consider the well-known game of matching pennies in matrix form:
 
-<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black">Bob</th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>x</i></td> <td style="border: 1px solid black"><i>y</i></td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black">Ann</th> <td style="border-left:none"><i>a</i></td> <td>1,&minus;1 </td> <td style="border: 1px solid black">&minus;1, 1</td></tr> <tr> <td style="border: 1px solid black"><i>b</i></td> <td style="border: 1px solid black">&minus;1,1</td> <td style="border: 1px solid black">1,&minus;1</td></tr> </table>
+<table class="cell-center centered avoid-break cellpad-small-dense inner-rules"> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black">Bob</th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>x</i></td> <td style="border: 1px solid black"><i>y</i></td></tr> <tr> <th rowspan="2" style="border-top:none;border-right:1px solid black">Ann</th> <td style="border-left:none"><i>a</i></td> <td>1,&minus;1 </td> <td style="border: 1px solid black">&minus;1, 1</td></tr> <tr> <td style="border: 1px solid black"><i>b</i></td> <td style="border: 1px solid black">&minus;1,1</td> <td style="border: 1px solid black">1,&minus;1</td></tr> </table>
 
 For Ann, a mixed strategy of playing *a* exactly half of the time guarantees an expected outcome of 0, no matter what Bob does. No pure strategy could have achieved this.
 
@@ -915,9 +915,9 @@ $$0.5(b,x)+0.5(b,y)\succeq_A (a,x)$$
 
 holding in the game to the left, but not in that to the right.
 
-<table> <tbody> <tr class="header"> <td></td> <td><i>x</i></td> <td><i>y</i></td> </tr> <tr> <td><i>a</i></td> <td>1,0</td> <td>2,1</td> </tr> <tr> <td><i>b</i></td> <td>0,1</td> <td>4,0</td> </tr> </tbody> </table>
+<table class="inner-rules cellpad-small-dense" style="display:inline-block"> <tbody> <tr class="header"> <td></td> <td><i>x</i></td> <td><i>y</i></td> </tr> <tr> <td><i>a</i></td> <td>1,0</td> <td>2,1</td> </tr> <tr> <td><i>b</i></td> <td>0,1</td> <td>4,0</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr class="header"> <td></td> <td><i>x</i></td> <td><i>y</i></td> </tr> <tr> <td><i>a</i></td> <td>1,0</td> <td>2,1</td> </tr> <tr> <td><i>b</i></td> <td>&minus;10,1</td> <td>4,0</td> </tr> </tbody> </table>
+<table class="inner-rules cellpad-small-dense" style="display:inline-block; padding-left: 2em"> <tbody> <tr class="header"> <td></td> <td><i>x</i></td> <td><i>y</i></td> </tr> <tr> <td><i>a</i></td> <td>1,0</td> <td>2,1</td> </tr> <tr> <td><i>b</i></td> <td>&minus;10,1</td> <td>4,0</td> </tr> </tbody> </table>
 
 Going this way poses some logical challenges. For example, consider a preference relation over probabilistic mixtures of outcomes, where $m^t(a,b)$ stands for obtaining *a* with a probability of *t*, and *b* otherwise. This setting is in the scope of von Neumann and Morgenstern’s 1944 well-known ‘continuity axiom’ that is characterized by an implicit infinite disjunction:
 
@@ -927,7 +927,7 @@ This seems well beyond the expressive power of standard probabilistic logics.
 
 **Solution concepts and game play** Probabilization also impact the process of game play and its reasoning dynamics, for instance by changing the earlier-mentioned calculus of weak and strong dominance (Section 3.4). Consider the following game, cf. de Bruin (2005)[^bruin-2005]:
 
-<table> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black">B</th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>x</i></td> <td style="border: 1px solid black"><i>y</i></td></tr> <tr> <th rowspan="3" style="border-top:none; border-right:1px solid black">A</th> <td style="border-left:none"><i>a</i></td> <td>0, 5 </td> <td style="border: 1px solid black">5, 0</td></tr> <tr> <td><i>b</i></td> <td>5, 0 </td> <td style="border: 1px solid black">0, 5 </td></tr> <tr> <td style="border: 1px solid black"><i>c</i></td> <td style="border: 1px solid black">1, 1 </td> <td style="border: 1px solid black">1, 1</td></tr> </table>
+<table class="cell-center centered avoid-break cellpad-small-dense inner-rules"> <tr> <th style="border:none"></th> <th style="border:none"></th> <th colspan="2" style="border-left:none;border-bottom:1px solid black">B</th></tr> <tr> <td style="border:none"></td> <td style="border:none"></td> <td style="border-top:none"><i>x</i></td> <td style="border: 1px solid black"><i>y</i></td></tr> <tr> <th rowspan="3" style="border-top:none; border-right:1px solid black">A</th> <td style="border-left:none"><i>a</i></td> <td>0, 5 </td> <td style="border: 1px solid black">5, 0</td></tr> <tr> <td><i>b</i></td> <td>5, 0 </td> <td style="border: 1px solid black">0, 5 </td></tr> <tr> <td style="border: 1px solid black"><i>c</i></td> <td style="border: 1px solid black">1, 1 </td> <td style="border: 1px solid black">1, 1</td></tr> </table>
 
 None of *A*’s strategies are dominated in terms of pure strategies. However, in terms of expected outcomes, *c* is dominated by an equal mixture of *a* and *b*. Thus, solution procedures analyzed earlier such as iterated removal of weakly or strongly dominated strategies may provide different and incompatible outcomes, depending on whether mixed strategies are considered or not. No satisfactory logical analysis of the earlier kind seems to exist for this setting.
 
@@ -1041,7 +1041,7 @@ All in all, the claim of this entry is a modest one. Logic and games form a natu
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logics-for-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logics-for-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logics-for-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logics-for-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logics-for-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logics-for-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logics-for-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logics-for-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

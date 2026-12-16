@@ -329,7 +329,7 @@ A number of solution concepts have been introduced for coalitional games (see fo
 Formally, given a relational structure $F=(\mathcal{N}, W, \succeq, E)$, an outcome $w\in W$ is said to be **stable** (in $v$) if there is no coalition $C$ and set of outcomes $X\subseteq W$ such that both of the following conditions are satisfied:
 
 1. $X \in E_v(C)$
-2. $y \in X$ and $i\in C$ implies that $y \succ_i w$
+1. $y \in X$ and $i\in C$ implies that $y \succ_i w$
 
 In words, an outcome is stable if there is no group of individuals that can achieve an alternative that they all strictly prefer.
 
@@ -634,7 +634,7 @@ Going back to our example, some Countries might have preferences over how other 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-power-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-power-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-power-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-power-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-power-games" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-power-games/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-power-games&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-power-games/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -658,8 +658,8 @@ The author wishes to thank the anonymous reviewers and Valentin Goranko for the 
 [^note-3]: Let $A$ be a set. A **filter** on $A$ is a set $X\subseteq 2^A$, such that:
 
 1. $\emptyset \not\in X$
-2. $A_1 \in X$ and $A_2 \in X$ imply that $A_1 \cap A_2 \in X$
-3. $A_1 \in X$ implies that $A_2\in X$ whenever $A_1\subseteq A_2$.
+1. $A_1 \in X$ and $A_2 \in X$ imply that $A_1 \cap A_2 \in X$
+1. $A_1 \in X$ implies that $A_2\in X$ whenever $A_1\subseteq A_2$.
 
 A **principal filter** is a filter with a least element.
 

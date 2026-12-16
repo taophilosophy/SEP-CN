@@ -97,14 +97,14 @@ In chapter 5, Aristotle distinguishes two types of opponent, those who claim to 
 Other philosophers are led by the argument from conflicting appearances to accept conclusions that violate PNC or lead to general scepticism. Aristotle presents the argument as follows:
 
 1. There are three sorts of cases of conflicting appearances:
-2. Things appear different to different members of the same species, e.g., the same thing is thought bitter by some and sweet by others (*Metaph* IV 5 1009b2–3).
-3. Things appear different to members of different species (e.g., to other animals and to us) (*Metaph* IV 5 1009b7–8).
-4. Things do not always appear the same even to the senses of the same individual (*Metaph* IV 5 1009b8–9).
-5. It is not clear which appearances are true and which false (*Metaph* IV 5 1009b10).
-6. Conclusions:
-7. Nothing is true (Democritus in dogmatic mood, *Metaph* IV 5 1009b11–12).
-8. (If something is true) it is not clear to us (Democritus in skeptical mood, *Metaph* IV 5 1009b12).
-9. Everything is just as true as everything else. (This is mentioned as an explanation of premiss 2 at *Metaph* IV 5 1009b10–11. It is Protagoras’s view, as described at the beginning of the chapter.)
+1. Things appear different to different members of the same species, e.g., the same thing is thought bitter by some and sweet by others (*Metaph* IV 5 1009b2–3).
+1. Things appear different to members of different species (e.g., to other animals and to us) (*Metaph* IV 5 1009b7–8).
+1. Things do not always appear the same even to the senses of the same individual (*Metaph* IV 5 1009b8–9).
+1. It is not clear which appearances are true and which false (*Metaph* IV 5 1009b10).
+1. Conclusions:
+1. Nothing is true (Democritus in dogmatic mood, *Metaph* IV 5 1009b11–12).
+1. (If something is true) it is not clear to us (Democritus in skeptical mood, *Metaph* IV 5 1009b12).
+1. Everything is just as true as everything else. (This is mentioned as an explanation of premiss 2 at *Metaph* IV 5 1009b10–11. It is Protagoras’s view, as described at the beginning of the chapter.)
 
 In response to this argument, Aristotle concedes most of the first premise. He agrees that things do appear different to different members of different species, to different members of the same species, and even to the same individual, although he denies that the same thing can appear differently to the same sense of the same individual at the same time (*Metaph* IV 5 1010b18).
 
@@ -168,7 +168,7 @@ See also the bibliographies of the related entries on [Aristotle’s Metaphysics
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-noncontradiction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-noncontradiction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-noncontradiction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-noncontradiction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=aristotle-noncontradiction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/aristotle-noncontradiction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=aristotle-noncontradiction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/aristotle-noncontradiction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

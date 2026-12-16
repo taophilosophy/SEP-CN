@@ -86,7 +86,7 @@ As with the clairvoyance objection, one response is to move from simple reliabil
 
 #### Indexical Reliabilism
 
-A number of philosophers have explored related ideas for solving the New Evil Demon Problem. One similar strategy starts by distinguishing two different ways a process can be reliable. Suppose we inhabit the actual world (@), and we’re evaluating a subject *S* who inhabits some other world $w_s$. Then there are two different things we could mean when we say that *S*’s belief-forming process is reliable: we could mean that it’s reliable relative to @, or we could mean that it’s reliable relative to $w_s$ (Sosa 1993, 2001)[^sosa-1993][^sosa-2001]. Comesaña (2002)[^comesaña-2002] uses this distinction to provide a solution to the new evil demon problem cast in the framework of two-dimensional semantics (Stalnaker 1999)[^stalnaker-1999]. On Comesaña’s proposal, the sentence, “*S* is justified in believing *p*” has two readings: (i) that *S*’s belief-forming process is reliable relative to @, (ii) that *S*’s belief-forming process is reliable relative to $w_s$. If $w_s$ is a demon world, then reading (i) will be true, but reading (ii) is false. While Comesaña’s use of two-dimensional semantics has drawn criticism (Ball & Blome-Tillman 2013)[^ball-2013], the basic strategy of solving the New Evil Demon problem by appealing to two types of reliability remains popular. For discussion of a related approach, see the discussion of normality reliabilism in §3.1 below.
+A number of philosophers have explored related ideas for solving the New Evil Demon Problem. One similar strategy starts by distinguishing two different ways a process can be reliable. Suppose we inhabit the actual world (\@), and we’re evaluating a subject *S* who inhabits some other world $w_s$. Then there are two different things we could mean when we say that *S*’s belief-forming process is reliable: we could mean that it’s reliable relative to \@, or we could mean that it’s reliable relative to $w_s$ (Sosa 1993, 2001)[^sosa-1993][^sosa-2001]. Comesaña (2002)[^comesaña-2002] uses this distinction to provide a solution to the new evil demon problem cast in the framework of two-dimensional semantics (Stalnaker 1999)[^stalnaker-1999]. On Comesaña’s proposal, the sentence, “*S* is justified in believing *p*” has two readings: (i) that *S*’s belief-forming process is reliable relative to \@, (ii) that *S*’s belief-forming process is reliable relative to $w_s$. If $w_s$ is a demon world, then reading (i) will be true, but reading (ii) is false. While Comesaña’s use of two-dimensional semantics has drawn criticism (Ball & Blome-Tillman 2013)[^ball-2013], the basic strategy of solving the New Evil Demon problem by appealing to two types of reliability remains popular. For discussion of a related approach, see the discussion of normality reliabilism in §3.1 below.
 
 #### Denying justification in Demon Worlds
 
@@ -247,9 +247,9 @@ Let us start with Comesaña’s version of a hybrid view. Comesaña defends:
 **Evidentialist Reliabilism:** *S*’s belief that *p* is justified if and only if:
 
 1. *S* has some evidence *e*,
-2. The belief that *p* is based on *e*, and either:
-3. *e* doesn’t include any beliefs and the type, *producing a belief that p based on e* is actually reliable, or
-4. *e* includes beliefs of *S*, all of these beliefs are justified, and the type *producing a belief that p based on e* is conditionally actually reliable.
+1. The belief that *p* is based on *e*, and either:
+1. *e* doesn’t include any beliefs and the type, *producing a belief that p based on e* is actually reliable, or
+1. *e* includes beliefs of *S*, all of these beliefs are justified, and the type *producing a belief that p based on e* is conditionally actually reliable.
 
 There are a few respects in which this departs from standard versions of reliabilism. The most obvious is that it involves an *evidential requirement*. This is intended to serve two functions. First, it is designed to help with the clairvoyance problem. One crucial feature of Norman’s situation is that he has no evidence regarding his clairvoyance, or regarding the whereabouts of the President. This is at least one of the reasons (says Comesaña) why we have the intuition that Norman is not justified. Second, Comesaña suggests that by incorporating bodies of evidence into the belief-forming process, we can make headway on the generality problem. On this view, the relevant type for a given belief-forming process is always: *producing a belief that such-and-such on the basis of body of evidence e*.
 
@@ -264,7 +264,7 @@ Notably, Comesaña’s Evidentalist Reliabilism lacks any such historical condit
 **Two-Component Hybrid View:** *S*’s belief that *p* is justified at *t* iff both:
 
 1. *S*’s total evidence at *t* supports believing *p*,
-2. *S*’s belief that *p* is the result of a reliable belief-forming process.
+1. *S*’s belief that *p* is the result of a reliable belief-forming process.
 
 Condition 1 incorporates the traditional evidentialist take on justification. (Though, as noted above, this condition could itself be given a reliabilist spin, if we characterize evidence as the inputs to reliable processes). By contrast, condition 2 captures the causal generation dimension of justification. Goldman suggests that a two-component view is nicely positioned to preserve the best of both approaches.
 
@@ -280,7 +280,7 @@ Thus there are a number of different ways of developing a hybrid of reliabilism 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reliabilism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reliabilism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reliabilism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reliabilism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reliabilism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reliabilism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reliabilism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reliabilism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

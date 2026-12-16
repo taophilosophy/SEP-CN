@@ -39,7 +39,7 @@ Church first gives the details of his proof (1936a [BE: 122–123]), then gives
 This fourth step breaks down as follows: Define a function $E$ of positive integers thus:
 
 1. $E(n) = 1$, if $A_{n}(n)$ is not reducible to a number; and
-2. $E(n) = m + 1$, if $A_{n}(n)$ is convertible to the numerical formula $\mathbf{m}$ (and hence reducible to a number).
+1. $E(n) = m + 1$, if $A_{n}(n)$ is convertible to the numerical formula $\mathbf{m}$ (and hence reducible to a number).
 
 The function $E$ is effectively calculable, since it’s been assumed (for reductio) that there is an effective procedure for determining whether or not a formula is reducible to a number. Hence, $E$ must be λ-definable by a formula $\mathbf{e}$—a direct appeal to Church’s thesis exactly as it is enunciates it in section 7. But $\mathbf{e}$ has a normal form since $\mathbf{e}(1)$ does. The latter is true since $\mathbf{e}(1)$ reduces to a number, whichever clause (a) or (b) of the definition of $E$ applies. Moreover, suppose that $\mathbf{e}$ is in the effective enumeration of formulas having a normal form—say $\mathbf{e}$ is the *n*th such formula, $A_{n}$. Then $\mathbf{e}(n)$ must be the same as $A_{n}(n)$. But if clause (a) applies, then $\mathbf{e}(n)$ converts to 1 but $A_{n}(n)$ is not reducible to a number. If clause b applies, then $\mathbf{e}(n)$ converts to a number one greater than the number $m$ that $A_{n}(n)$ converts to. Hence, $E(n)$ cannot be the same as $A_{n}(n)$.
 

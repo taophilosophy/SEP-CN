@@ -205,12 +205,12 @@ then
 Premise 3 is proved in this way:
 
 1. Necessarily, if the will of an omnipotent person conflicts with another person’s will, the latter’s will is thwarted by the former’s (since, if it were not, the omnipotent person would not *be* omnipotent.)
-2. Necessarily, if a person’s will is thwarted by another’s will, then that person is not omnipotent.
+1. Necessarily, if a person’s will is thwarted by another’s will, then that person is not omnipotent.
 
 Therefore,
 
 1. Necessarily, if there were two omnipotent persons and their wills conflicted, then (since each of their wills would be thwarted) neither would be omnipotent. (From 8 and 9.)
-2. It is impossible for there to be two omnipotent persons neither of whom are omnipotent.
+1. It is impossible for there to be two omnipotent persons neither of whom are omnipotent.
 
 Therefore,
 
@@ -328,7 +328,7 @@ On the surface, the argument from sovereignty appears to preclude the “Platoni
 
 Appearances may be deceiving, however. For even though the Father’s (or the Son’s or the Holy Spirit’s) willing that *s* entails that *s*, the Father’s volition isn’t, *by itself*, sufficient for *s*’s occurrence. For *s* won’t occur unless the Son and Holy Spirit also will it. It is therefore *not* causally sufficient for the occurrence of *s* in the strong sense of sufficient condition employed in the argument from sovereignty, namely, that *x* is a causally sufficient condition of *y* in the strong sense if and only if, *given x alone*, *y* exists or occurs. In *that* sense, there is only *one* causally sufficient condition of the existence of contingent beings, and that is the *joint* operation of the *necessarily concurrent* wills of the Father, Son, and Holy Spirit. So there is, as Cudworth says, only “one creator.” It thus isn’t clear that either the premises or conclusion of the argument from divine sovereignty precludes the existence of the Platonic Trinity.
 
-Nor does the omnipotence proof rule out the existence of the Trinity, since the hypostases are not distinct persons in the nontechnical sense of “person” employed in that` argument. They are not distinct persons in the ordinary sense of “person” because their wills can’t conflict. Either there is only one will (which is part of the one divine essence) or the (distinct) wills of the three hypostases necessarily concur.
+Nor does the omnipotence proof rule out the existence of the Trinity, since the hypostases are not distinct persons in the nontechnical sense of “person” employed in that\` argument. They are not distinct persons in the ordinary sense of “person” because their wills can’t conflict. Either there is only one will (which is part of the one divine essence) or the (distinct) wills of the three hypostases necessarily concur.
 
 Finally, the third argument precludes the existence of the Trinity only if each member is, in abstraction from the others, an appropriate object of total devotion and unconditional commitment. In spite of the aberrations of some Christians, it is reasonably clear that the object of the Christian’s ultimate concern is the Trinity *as a whole*, and not one or more of its members considered in isolation. Christian attitudes towards the Father, for example, are inseparable from Christian attitudes towards the Son. Christ is worshiped *as* the Son of the Father, for instance, and the Father is worshiped *as* the one who fully reveals himself in Christ. It follows that Christians are only committed to regarding the *triad* as the appropriate object of theistic attitudes, and that the argument from the appropriateness of these attitudes therefore cannot be used to show that a trinity of divine “persons” is impossible.
 
@@ -350,7 +350,7 @@ Venkatanatha (1268–1369) offers a different resolution. He does distinguish �
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monotheism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/monotheism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=monotheism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/monotheism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monotheism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/monotheism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=monotheism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/monotheism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

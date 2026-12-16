@@ -41,9 +41,9 @@ The first task of logic, accordingly, is to identify and remedy cognitive imperf
 This view of logic yields four distinct aims, which in turn ground a quadripartite division of *Logica*. Of these, the first two divisions constitute what Clauberg calls the “genetic” part, and the latter two the “analytic” part of logic. The basis of this twofold distinction is that in the former the intellect examines its own thoughts, whereas in the latter it examines the thoughts of others. The further divisions within the genetic and analytic halves rest on a separate distinction, with clear Stoic and Augustinian precedent, between internal and external discourse (*sermo internus/externus*). The four parts of *Logica* have the following titles:
 
 1. “Teaching the correct manner of forming one’s thoughts in perception, judgment, and memory” (genetic, internal)
-2. “How to explain one’s thoughts to others in accordance with reason” (genetic, external)
-3. “Concerning the search for the true meaning of the obscure phrase” (analytic, external)
-4. “Where concepts, definitions, divisions, the order of thoughts, judgments, propositions, questions, proofs, and arguments of people are weighed on the scales of right reason” (analytic, internal)
+1. “How to explain one’s thoughts to others in accordance with reason” (genetic, external)
+1. “Concerning the search for the true meaning of the obscure phrase” (analytic, external)
+1. “Where concepts, definitions, divisions, the order of thoughts, judgments, propositions, questions, proofs, and arguments of people are weighed on the scales of right reason” (analytic, internal)
 
 ### 2.2 Logic
 
@@ -241,7 +241,7 @@ Below is a non-exhaustive list of Clauberg’s works published in his lifetime:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=clauberg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/clauberg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=clauberg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/clauberg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=clauberg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/clauberg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=clauberg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/clauberg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

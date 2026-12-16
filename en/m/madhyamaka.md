@@ -43,16 +43,16 @@ Bhāvaviveka, who was also known as Bhavya and Bhāviveka, was probably active i
 In addition to his commentary to MMK, Bhāvaviveka wrote an important independent verse treatise on Madhyamaka entitled *Madhyamakahṛdayakārikā* (Verses on the Heart of Centrism) to which he provided a prose commentary called *Tarkajvālā* (Flame of Reasoning). This combination of works comprises eleven chapters.
 
 1. On cultivating and maintaining *bodhicitta,* that is, the aspiration to become enlightened in order to work for the benefit and ultimate liberation of all sentient beings
-2. Following the Buddhist vows
-3. Striving for a knowledge of reality
-4. Reality as understood by the conservative canonical Buddhists (Śrāvakas)
-5. Reality as understood by the Yogācāra school of Buddhism
-6. Reality as understood by the Sāṃkhya school
-7. Reality as understood by the Vaiśeṣika school
-8. Reality as understood by the Vedānta schools
-9. Reality as understood by the Mīmāṃsā school
-10. The realization of omniscience
-11. On the characteristics of praise
+1. Following the Buddhist vows
+1. Striving for a knowledge of reality
+1. Reality as understood by the conservative canonical Buddhists (Śrāvakas)
+1. Reality as understood by the Yogācāra school of Buddhism
+1. Reality as understood by the Sāṃkhya school
+1. Reality as understood by the Vaiśeṣika school
+1. Reality as understood by the Vedānta schools
+1. Reality as understood by the Mīmāṃsā school
+1. The realization of omniscience
+1. On the characteristics of praise
 
 As the titles of the chapters of this work show, Bhāvaviveka was a student of most of the important movements in Indian philosophy of his era and sought to stake out the place of the Madhyamaka school within Buddhism as a whole. His understanding of Madhyamaka was importantly different from Buddhapālita’s. Their different approaches turned out to define two of the three important subschools of Madhyamaka.
 
@@ -101,15 +101,15 @@ According to traditional biographies, Śāntideva was born the son of a king but
 *Bodhicaryāvatāra* is a verse composition divided into ten chapters, each dealing with a different aspect of the traditional depiction of the bodhisattva’s career. The topics of the ten chapters are as follows:
 
 1. In praise of *bodhicitta*, the aspiration to become enlightened for the liberation of all sentient beings
-2. A reflection on cultivating good character through the confession of one’s personal shortcomings
-3. On acquiring *bodhicitta*
-4. On cultivating watchfulness with respect to *bodhicitta*
-5. On the guarding of awareness
-6. On the perfection of patience
-7. On the perfection of courage
-8. On the perfection of meditation
-9. On the perfection of wisdom
-10. On giving the merits accrued by cultivating virtues to all those suffering beings in need of merit
+1. A reflection on cultivating good character through the confession of one’s personal shortcomings
+1. On acquiring *bodhicitta*
+1. On cultivating watchfulness with respect to *bodhicitta*
+1. On the guarding of awareness
+1. On the perfection of patience
+1. On the perfection of courage
+1. On the perfection of meditation
+1. On the perfection of wisdom
+1. On giving the merits accrued by cultivating virtues to all those suffering beings in need of merit
 
 As is the case with most philosophical works written in verse, *Bodhicaryāvatāra* is usually studied with a prose commentary. Śāntideva himself provided no prose commentary to his work, but a Sanskrit commentary by Prajñākaramati is still extant and is usually consulted by those who translate the work into English from the original Sanskrit. Śāntideva’s work is also preserved in Tibetan translation and is furnished with several Tibetan commentaries, which are routinely consulted by those who translate *Bodhicaryāvatāra* into English from its Tibetan translation.
 
@@ -142,30 +142,30 @@ While it is difficult to find much reliable information about the lives of most 
 Śāntarakṣita’s magnum opus is a composition entitled *Tattva-saṃgraha* (Summary of reality), which contains 3645 verses. The work was provided with a prose commentary by Kamalaśīla called *Tattva-saṃgraha-pañjikā.* A modern edition of the verse work and its commentary together runs to more than 1100 pages. Aside from its contribution to the development of Madhyamaka thought, the work is also a valuable source of information about the state of Indian philosophy in the eighth century. The work is divided into twenty-six chapters, the topics of which are as follows:
 
 1. The Sāṃkhya doctrine of primordial matter (*prakṛti*) as the source of the physical world
-2. Various doctrines of God as the source of the world
-3. The doctrine of inherent natures (*svabhāva*) as the source of the world
-4. Bhartṛhari’s doctrine of Brahman-as-language as the source of the world
-5. The Sāṃkhya-Yoga doctrine of human spirit (*puruṣa*)
-6. Examination of the doctrines of the self (*ātman*) in the Nyāya, Mīmāṃsā, Sāṃkhya, Digambara Jaina, Advaita and Buddhist personalist (*pudgalavādin*) schools
-7. The doctrine of the permanence of things
-8. Various doctrines of karma and its ripening
-9. A critical examination of substance
-10. A critical examination of quality
-11. A critical examination of action
-12. A critical examination of universals
-13. A critical examination of particularity
-14. A critical examination of inherence (the relation between universals and particulars and between substances and qualities)
-15. An examination of words and their meanings
-16. An examination of sense perception
-17. An examination of inference
-18. An examination of other means of acquiring knowledge
-19. A critical examination of Jaina epistemology
-20. An examination of time
-21. A critical examination of materialism
-22. On the external world (that is, the world external to consciousness)
-23. A critical examination of revelation as a source of knowledge
-24. Examination of the idea that some propositions are self-validating
-25. Examination of the notion of supernormal powers
+1. Various doctrines of God as the source of the world
+1. The doctrine of inherent natures (*svabhāva*) as the source of the world
+1. Bhartṛhari’s doctrine of Brahman-as-language as the source of the world
+1. The Sāṃkhya-Yoga doctrine of human spirit (*puruṣa*)
+1. Examination of the doctrines of the self (*ātman*) in the Nyāya, Mīmāṃsā, Sāṃkhya, Digambara Jaina, Advaita and Buddhist personalist (*pudgalavādin*) schools
+1. The doctrine of the permanence of things
+1. Various doctrines of karma and its ripening
+1. A critical examination of substance
+1. A critical examination of quality
+1. A critical examination of action
+1. A critical examination of universals
+1. A critical examination of particularity
+1. A critical examination of inherence (the relation between universals and particulars and between substances and qualities)
+1. An examination of words and their meanings
+1. An examination of sense perception
+1. An examination of inference
+1. An examination of other means of acquiring knowledge
+1. A critical examination of Jaina epistemology
+1. An examination of time
+1. A critical examination of materialism
+1. On the external world (that is, the world external to consciousness)
+1. A critical examination of revelation as a source of knowledge
+1. Examination of the idea that some propositions are self-validating
+1. Examination of the notion of supernormal powers
 
 In addition to *Tattvasaṃgraha*, Śāntarakṣita wrote commentaries on Dharmakīrti’s *Vādanyāya* (Methods of debate) and Jñānagarbha’s *Satyadvayavibhaṅga*. His most original contribution to the development of Madhyamaka philosophy is a verse treatise called *Madhyamakālaṃkāra* (Ornament of Centrism), which contains ninety-seven stanzas, to which he also provided a prose commentary.
 
@@ -181,7 +181,7 @@ By the time Śāntarakṣita was active, the philosophy of the Yogācāra school
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=madhyamaka" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/madhyamaka/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=madhyamaka&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/madhyamaka/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=madhyamaka" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/madhyamaka/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=madhyamaka&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/madhyamaka/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

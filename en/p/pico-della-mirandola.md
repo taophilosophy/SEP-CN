@@ -37,47 +37,47 @@ Pico’s modern fame rests on a speech about the dignity of man that he never ga
 He divided the pamphlet into two parts: the first had 402 theses; the second had 498 theses. He took credit and assumed responsibility only for the second part, having listed propositions in the first part under names of other persons and groups of persons who were eminent in philosophy, theology and theosophy. This was the layout of the first part:
 
 1. Albert the Great
-2. Aquinas
-3. François de Meyronnes
-4. Scotus
-5. Henry of Ghent
-6. Egidio Romano
-7. Ibn Rushd
-8. Ibn Sina
-9. Al-Farabi
-10. Isaac Albalag
-11. Ibn Marwan
-12. Maimonides
-13. Tolletinus
-14. Ibn Bajja
-15. Theophrastus
-16. Ammonius
-17. Simplicius
-18. Alexander
-19. Themistius
-20. Plotinus
-21. Adeland
-22. Porphyry
-23. Iamblichus
-24. Proclus
-25. Pythagoreans
-26. Chaldeans
-27. Egyptians
-28. Kabbalist Jews
+1. Aquinas
+1. François de Meyronnes
+1. Scotus
+1. Henry of Ghent
+1. Egidio Romano
+1. Ibn Rushd
+1. Ibn Sina
+1. Al-Farabi
+1. Isaac Albalag
+1. Ibn Marwan
+1. Maimonides
+1. Tolletinus
+1. Ibn Bajja
+1. Theophrastus
+1. Ammonius
+1. Simplicius
+1. Alexander
+1. Themistius
+1. Plotinus
+1. Adeland
+1. Porphyry
+1. Iamblichus
+1. Proclus
+1. Pythagoreans
+1. Chaldeans
+1. Egyptians
+1. Kabbalist Jews
 
 And this was the second part, where Pico highlighted his own ambitions more than older authorities:
 
 1. Concord
-2. Dissent
-3. Novelty
-4. Deviance
-5. Platonism
-6. Causes
-7. Numbers
-8. Chaldeans
-9. Magic
-10. Orphica
-11. Christian Kabbalah
+1. Dissent
+1. Novelty
+1. Deviance
+1. Platonism
+1. Causes
+1. Numbers
+1. Chaldeans
+1. Magic
+1. Orphica
+1. Christian Kabbalah
 
 All this was in print before the pope stopped the rash project. To make matters worse, the prince defended his blunder in a recalcitrant *Apology* whose preface was part of the still unpublished *Oration*—though not the part that later became famous. Pico’s words in the *Conclusions* were deeds, and they were reckless. His propositions were performative speech-acts, eristic and illocutionary, not just declarative and endoxic or apodictic. Theatrical combat continued throughout the booklet, despite eye-catching claims about *concordia* that introduced the second part:
 
@@ -174,29 +174,29 @@ At the lowest level of this self-annihilating *paideia*, the initiate began as a
 The outline of the *Oration* below was also not Pico’s. Its 7 parts may or may not have been his plan. But the deep structure of the *Conclusions* was numerological, and the *Heptaplus*, by its title and organization, showed that 7 was a special number for the prince—as for so many stewards of secrets. The book’s subtitle was a *Sevenfold Account of the Six Days of Genesis*, plainly an invitation to calculate arithmetic mysteries. In 1489 the *Heptaplus* invoked a theme—ascending to supreme happiness—that had occupied Pico for years, at least since he started the *Commento*. So it wouldn’t be surprising if hebdomads in the *Heptaplus* reflected earlier statements, including the *Oration*, which can be analyzed as follows:
 
 1. Humans are amazing because they can choose to change what they are.
-2. To choose well, however, they must change into angels.
-3. And to emulate angels, they must live like Cherubs.
-4. Humans can learn this lesson from ancient saints:
-5. Paul and Dionysius,
-6. Jacob,
-7. Job,
-8. Moses,
-9. Orpheus, Plato, Plotinus, Socrates and other gentiles,
-10. Pythagoras,
-11. Abraham, Chaldeans, Jeremiah and Zoroaster.
-12. Because philosophy leads to the Cherubic life, Pico proclaims himself a philosopher.
-13. Philosophy has informed him about new practices, including magic and Kabbalah.
-14. Assured of philosophy’s benefits, Pico will ignore his critics and debate a philosophy of his own.
+1. To choose well, however, they must change into angels.
+1. And to emulate angels, they must live like Cherubs.
+1. Humans can learn this lesson from ancient saints:
+1. Paul and Dionysius,
+1. Jacob,
+1. Job,
+1. Moses,
+1. Orpheus, Plato, Plotinus, Socrates and other gentiles,
+1. Pythagoras,
+1. Abraham, Chaldeans, Jeremiah and Zoroaster.
+1. Because philosophy leads to the Cherubic life, Pico proclaims himself a philosopher.
+1. Philosophy has informed him about new practices, including magic and Kabbalah.
+1. Assured of philosophy’s benefits, Pico will ignore his critics and debate a philosophy of his own.
 
 A curriculum reviewed 7 times in the middle of the *Oration*, at step 4 of 7, taught lessons leading to mystical union with God. Ancient Platonists discussed this regimen, and Church Fathers absorbed it into Christian piety. Books of Kabbalah gave similar instructions. Students started with moral philosophy and then moved up through dialectic and natural philosophy toward theology until discursive thought dissolved in ecstasy, pure contemplation and finally unification. Stages of Pico’s *paideia* were
 
 1. moral philosophy
-2. dialectic
-3. natural philosophy
-4. theology
-5. magic
-6. Kabbalah
-7. mystical union
+1. dialectic
+1. natural philosophy
+1. theology
+1. magic
+1. Kabbalah
+1. mystical union
 
 Magic and Kabbalah were preliminary but necessary. Magic, propelling the soul through the heavens toward supercelestial divinity, fueled a transition from natural philosophy to natural theology and beyond. And then Kabbalah, rising above discursive theology, climbing higher than magic, changed embodied humans into pure spirits: entirely purged of matter, these souls were then fit for *henôsis*—absolute unification with God. The philosophy behind this self-abnegating spirituality went back to pagan commentators on Aristotle. Ibn Sina, Ibn Rushd and other Muslim and Jewish sages made it more explicit. Pico’s advice—in philosophical terms that were controversial yet more familiar to Christians than Kabbalah—was for human persons to conjoin with the Agent Intellect.
 
@@ -244,7 +244,7 @@ For more recent items (and a few less recent) not mentioned in Quaquarelli and Z
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pico-della-mirandola" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pico-della-mirandola/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pico-della-mirandola&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pico-della-mirandola/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pico-della-mirandola" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pico-della-mirandola/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pico-della-mirandola&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pico-della-mirandola/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

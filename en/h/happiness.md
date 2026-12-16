@@ -15,7 +15,7 @@ What is happiness? This question has no straightforward answer, because the mean
 Philosophers who write about “happiness” typically take their subject matter to be either of two things, each corresponding to a different sense of the term:
 
 1. A state of mind
-2. A life that goes well for the person leading it
+1. A life that goes well for the person leading it
 
 In the first case our concern is simply a psychological matter. Just as inquiry about pleasure or depression fundamentally concerns questions of psychology, inquiry about happiness in this sense—call it the (long-term) “psychological sense”—is fundamentally the study of certain mental states. What is this state of mind we call happiness? Typical answers to this question include life satisfaction, pleasure, or a positive emotional condition.
 
@@ -118,9 +118,9 @@ This entry focuses on subjective well-being studies, since that work is standard
 The scientific literature on happiness has grown to proportions far too large for this article to do more than briefly touch on a few highlights.[^note-16] Here is a sampling of oft-cited claims:
 
 1. Most people are happy
-2. People adapt to most changes, tending to return over time to their happiness “set point”
-3. People are prone to make serious mistakes in assessing and pursuing happiness
-4. Material prosperity has a surprisingly modest impact on happiness
+1. People adapt to most changes, tending to return over time to their happiness “set point”
+1. People are prone to make serious mistakes in assessing and pursuing happiness
+1. Material prosperity has a surprisingly modest impact on happiness
 
 The first claim, that most people are happy, appears to be a consensus position among subjective well-being researchers (for a seminal argument, see Diener and Diener 1996)[^diener-1996]. The contention reflects three lines of evidence: most people, in most places, report being happy; most people report being satisfied with their lives; and most people experience more positive affect than negative. On any of the major theories of happiness, then, the evidence seems to show that most people are, indeed, happy. Yet this conclusion might be resisted, on a couple of grounds. First, life satisfaction theorists might question whether self-reports of life satisfaction suffice to establish that people are in fact satisfied with their lives. Perhaps self-reports can be mistaken, say if the individual believes herself satisfied yet shows many signs of dissatisfaction in her behavior, for instance complaining about or striving to change important things in her life. Second, defenders of affect-based theories—hedonistic and emotional state views—might reject the notion that a bare majority of positive affect suffices for happiness. While the traditional view among hedonists has indeed been that happiness requires no more than a >1:1 ratio of positive to negative affect, this contention has received little defense and has been disputed in the recent literature. Some investigators have claimed that “flourishing” requires greater than a 3:1 ratio of positive to negative affect, as this ratio might represent a threshold for broadly favorable psychological functioning (e.g., Larsen and Prizmic 2008)[^larsen-2008]. While the evidence for any specific ratio is highly controversial, if anything like this proportion were adopted as the threshold for happiness, on a hedonistic or emotional state theory, then some of the evidence taken to show that people are happy could in fact show the opposite. In any event, the empirical claim relies heavily on nontrivial philosophical views about the nature of happiness, illustrating one way in which philosophical work on happiness can inform scientific research.
 
@@ -199,8 +199,8 @@ A different question is what means of pursuing happiness are most *effective*. T
 That happiness is sometimes worth seeking does not mean we will always do a good job of it (Haybron 2008b)[^haybron-2008b]. In recent decades a massive body of empirical evidence has gathered on various ways in which people seem systematically prone to make mistakes in the pursuit of their interests, including happiness. Such tendencies have been suggested in several domains relating to the pursuit of happiness, including (with recent surveys cited):
 
 1. Assessing how happy we are, or were in the past (Haybron 2007)[^haybron-2007]
-2. Predicting (“forecasting”) what will make us happy (Gilbert 2006)[^gilbert-2006]
-3. Choosing rationally (Kahneman and Tversky 2000, Gilovitch, Griffin *et al*. 2002, Hsee and Hastie 2006)[^gilovitch-2002][^hsee-2006][^kahneman-2000]
+1. Predicting (“forecasting”) what will make us happy (Gilbert 2006)[^gilbert-2006]
+1. Choosing rationally (Kahneman and Tversky 2000, Gilovitch, Griffin *et al*. 2002, Hsee and Hastie 2006)[^gilovitch-2002][^hsee-2006][^kahneman-2000]
 
 A related body of literature explores the costs and benefits of (ostensibly) making it easier to pursue happiness by increasing people’s options; it turns out that having more choices might often make people *less* happy, for instance by increasing the burdens of deliberation or the likelihood of regret (Schwartz 2004)[^schwartz-2004]. Less discussed in this context, but highly relevant, is the large body of research indicating that human psychology and behavior are remarkably prone to unconscious social and other situational influences, most infamously reported in the Milgram obedience experiments (Doris 2002, 2015, Haybron 2014)[^doris-2002][^doris-2015][^haybron-2014]. Human functioning, and the pursuit of happiness, may be more profoundly social than many commentators have assumed.[^note-31]
 
@@ -232,7 +232,7 @@ However, the push for happiness-based policy is a recent development. In coming 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=happiness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/happiness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=happiness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/happiness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=happiness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/happiness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=happiness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/happiness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -31,8 +31,8 @@ Stein developed her philosophy of psychology in the *Beiträge* around the time 
 Three issues sit at the center of Stein’s philosophy of mind and psychology:
 
 1. the connections between conscious experiences, (the stream of) consciousness and the mental and psychic domain;
-2. the motivational laws of the mental, conative and volitional domain, and
-3. the “intertwinement” (*Ineinandergreifen*) of different forms of causality and motivation.
+1. the motivational laws of the mental, conative and volitional domain, and
+1. the “intertwinement” (*Ineinandergreifen*) of different forms of causality and motivation.
 
 All three issues cluster around Stein’s multilayered account of causality and her original conception of so-called “psychic causality”. The notion of psychic causality is introduced against the background of the traditional determinism/indeterminism debate, and aims to present an alternative to *both* a reduction of the psyche to physical nature *and* a complete separation of the former from the latter (1922: 5[2]).
 
@@ -43,8 +43,8 @@ So far, then, natural causality seems to have no place in the experiential life 
 In order to account for these effects, Stein introduces the notion of “*causality* of the experiential domain”. “Experiential causality” (*Erlebniskausalität*) is different from “mechanical causality” but may still be viewed as an “analogon of causality in the realm of physical nature” (1922: 16–17[15]. According to Stein’s somewhat idiosyncratic description compared to the classical Humean conceptions, there is a tripartite chain of events in mechanistic causation:
 
 1. a “causing” (*verursachendes*; e.g., the movement of a ball) and
-2. a “caused event” (*verursachtes Geschehen*), or the effect (e.g., another ball moving), and
-3. a sort of mediating “event” that is the proper “cause” (*Ursache*).
+1. a “caused event” (*verursachtes Geschehen*), or the effect (e.g., another ball moving), and
+1. a sort of mediating “event” that is the proper “cause” (*Ursache*).
 
 Thus, in mechanistic causation, two events are interconnected by a third, whereas in experiential causation, there are only two occurrences, jointly causing experiential change. Here, the two experiences causally interconnected are both subject to “change”, and jointly effectuate a “change in the whole course of the simultaneous experience” (1922: 16[15]). “The life-feeling corresponds to the causing event”, while “the course of the rest of the experience corresponds to the caused event” (1922: 17[15]). But the event, referred to as “the cause” of the experiential change, “is not inserted between causing and caused event”. It is not independent from the experiential change, but rather an intrinsic moment of it. Accordingly, it is impossible for a subject to have certain life-feelings that have no effect on the course of her experiences. But what mechanistic and experiential causation share is that there cannot be causally contradicting events or outright incoherent requisite outcomes of the causal process. For example,
 
@@ -105,9 +105,9 @@ Moods can also interact with proper emotions, for example, I can have a “serio
 According to Stein, we must distinguish four affective dimensions with regard to proper emotions:
 
 1. their “depth” (*Tiefe*), i.e., roughly their impact on the self (for contemporary reassessments, see Pugmire 2005; Vendrell Ferran 2008, 2015a,b)[^pugmire-2005][^vendrell-2008][^vendrell-2015a];
-2. their “reach” (*Reichweite*), which is “correlated to the level of the value” and “prescribes the layer, to which it is ‘sensible’ for me to let the emotions penetrate me” (*vernünftigerweise eindringen lassen darf*). For example, I ought not let my annoyance over an overdue piece of news that I’m waiting for consume the attention needed for another task that is actually more important to me (1917: 122[104]);
-3. their “duration”, i.e., the diachronic extension of an emotion in a subject’s experiential stream, which is dependent upon the emotion’s depth (ibid.);
-4. the “intensity” of an emotion.
+1. their “reach” (*Reichweite*), which is “correlated to the level of the value” and “prescribes the layer, to which it is ‘sensible’ for me to let the emotions penetrate me” (*vernünftigerweise eindringen lassen darf*). For example, I ought not let my annoyance over an overdue piece of news that I’m waiting for consume the attention needed for another task that is actually more important to me (1917: 122[104]);
+1. their “duration”, i.e., the diachronic extension of an emotion in a subject’s experiential stream, which is dependent upon the emotion’s depth (ibid.);
+1. the “intensity” of an emotion.
 
 Whereas the *factual* intensity of an emotion is not subject to the laws of reason, we can and *ought* to modulate an emotion’s impact on our volitions and behavior: I may very well be completely “filled out” by an actually mild irritation, which can also endure overly long, or “feel a high value less intensively as a lower one and hence be enticed to realize the lower one”. But Stein hastens to add that “being ‘enticed’ (*‘verleitet’*) precisely implies that the laws of reason have been violated here” (1917: 123[105]).
 
@@ -164,8 +164,8 @@ Importantly, the fact that empathy is a *sui generis* form of intentional experi
 Specifically, Stein argues for the following three claims:
 
 1. there is a basic form of empathy that shares key features with ordinary (outer-)perception without being reducible to it;
-2. our empathetic experience is not limited to its basic form but includes more complex forms of empathetic understanding;
-3. empathy must be markedly distinguished from further types of other-directed acts, such “fellow feeling” or “feeling-with” (*Mitfühlen*) (as in “I feel your grief”) or sympathy (“I feel with your loss”) and compassion, as well as from imitation or mimicry, emotional contagion, affective unification or “feeling-one-with” (*Einsfühlen*), and finally from forms of “feeling together” or emotional sharing (*Miteinanderfühlen*) (“We grieve for our loss”).
+1. our empathetic experience is not limited to its basic form but includes more complex forms of empathetic understanding;
+1. empathy must be markedly distinguished from further types of other-directed acts, such “fellow feeling” or “feeling-with” (*Mitfühlen*) (as in “I feel your grief”) or sympathy (“I feel with your loss”) and compassion, as well as from imitation or mimicry, emotional contagion, affective unification or “feeling-one-with” (*Einsfühlen*), and finally from forms of “feeling together” or emotional sharing (*Miteinanderfühlen*) (“We grieve for our loss”).
 
 Let us briefly unpack these claims and point to some connections between them.
 
@@ -186,8 +186,8 @@ Stein’s argument against simulationist accounts and Lipps’ proto-simulationi
 Stein conceives of the empathic encounter as a three-step-process. The empathizer need not run through all of them, and may repeat any of the steps, depending on the situation or her interest in dwelling deeper on the experiential life of the other. The process involves:
 
 1. the emergence or appearing of the other’s experience (*Auftauchen des Erlebnisses*) in and through her bodily comportment and expression; here, the experience is immediately given to the empathizer in direct perception but is still largely unspecified as to the other’s further dispositions, motivations, etc.;
-2. the empathizer may then bring this unspecified experience to an explicative fulfillment (*erfüllende Explikation*); and,
-3. to a “synthesizing objectification (*zusammenfassende Vergegenständlichung*) of the explicated experience” (1917: 19[10]), which can then be reflected and dwelled upon.
+1. the empathizer may then bring this unspecified experience to an explicative fulfillment (*erfüllende Explikation*); and,
+1. to a “synthesizing objectification (*zusammenfassende Vergegenständlichung*) of the explicated experience” (1917: 19[10]), which can then be reflected and dwelled upon.
 
 First, I encounter the other’s sadness, apprehended directly in her posture, her facial expression or her tears, which are given to me perceptually; building on this apprehension, I eventually explicate the experience, the mood, etc., that has led the other to experiencing the sadness, and I myself *experientially* fill out the necessary details; finally, the explicated experience is given to me as the experience of another subject, and thus “faces me” as a proper intentional *object* (1917: 19[10], 51[34]).
 
@@ -206,8 +206,8 @@ Stein’s multi-dimensional account attributes to empathy the power to grasp not
 (3) *Distinguishing empathy:* Stein not only rejects Lippsian simulation theories but would also reject a neo-Lippsian understanding of empathy that has lately gained much currency, namely the view that empathy entails a form of affective sharing. According to a prominent version of this account, empathy
 
 1. is itself an affective state and specifically one that involves, amongst other features,
-2. a certain “interpersonal similarity”, i.e., some relevant similarity or isomorphism between the affective state of the subject and that of the target of empathy, and
-3. a form of “care” for the affective state of the other, which brings it closer to what is usually called sympathy (though it cannot be reduced to sympathy)
+1. a certain “interpersonal similarity”, i.e., some relevant similarity or isomorphism between the affective state of the subject and that of the target of empathy, and
+1. a form of “care” for the affective state of the other, which brings it closer to what is usually called sympathy (though it cannot be reduced to sympathy)
 
 (see Jacob 2011; De Vignemont & Jacob 2012; De Vignemont & Singer 2006)[^jacob-2011].
 
@@ -216,8 +216,8 @@ Indeed, we can find resources in Stein’s work for developing, as Svenaeus (201
 Moreover, Stein and her fellow phenomenologists are careful not to conflate empathy with other forms of interpersonal and collective engagements—be they empathy-based (such as sympathy, collective intentionality, fellow-feeling or shared emotions) or not empathy-based, pre-intentional or subpersonal forms of intersubjectivity (such as mimicry or emotional contagion). Having said this, there are a number of points of agreement between Stein and the emotional empathy account. In particular, three points should be borne in mind:
 
 1. Stein would certainly not contradict the point raised by Svenaeus that empathy of the emotional type facilitates sympathy. Yet, there is nothing to indicate in Stein that only affectively poised empathic stance towards the other (what Svenaeus (2018)[^svenaeus-2018] calls “sensual empathy”) or empathy with an emotion of the other (what he calls “emotional empathy”) will result in sympathetic feeling-with.
-2. Stein probably would also agree that “sharing” the others’ emotional state, in the sense of affectively re-experiencing it, might enhance our understanding of the other. However, again, empathic understanding doesn’t necessarily require such sharing. Moreover, to refer to (affectively) re-experiencing another’s emotions as “sharing” unduly deflates properly joint- or “we”-forms of emotional sharing. This brings us to the final point,
-3. It is certainly true that Stein acknowledges various forms of “we”-intentionality, including experiential and emotional ones (see sect. 2.4), and she also holds that the latter necessarily presuppose some form of empathy (see Zahavi 2014, 2015)[^zahavi-2014][^zahavi-2015]. But that just reiterates the point that the two forms of relating to others are not identical.
+1. Stein probably would also agree that “sharing” the others’ emotional state, in the sense of affectively re-experiencing it, might enhance our understanding of the other. However, again, empathic understanding doesn’t necessarily require such sharing. Moreover, to refer to (affectively) re-experiencing another’s emotions as “sharing” unduly deflates properly joint- or “we”-forms of emotional sharing. This brings us to the final point,
+1. It is certainly true that Stein acknowledges various forms of “we”-intentionality, including experiential and emotional ones (see sect. 2.4), and she also holds that the latter necessarily presuppose some form of empathy (see Zahavi 2014, 2015)[^zahavi-2014][^zahavi-2015]. But that just reiterates the point that the two forms of relating to others are not identical.
 
 ### 2.4 Collective Intentionality and Social Ontology
 
@@ -234,18 +234,18 @@ Communities, according to Stein, can share *intentions* and *volitions* and join
 For Stein, then, communities can exhibit the same types of *intentional experiences* that individuals can, and be attributed all the same spiritual, axiological, psychic, and indeed personal features. In order to see the full implication of this bold claim, and in particular, the genuinely *collective* dimension of communal experiences, consider the following example:
 
 1. I empathize or sympathize with *your* grief for *your* dead child.
-2. I (individually/personally) grieve for *our* child.
-3. I, *as* a parent, grieve for *our* child.
-4. *We*, parents, grieve for *our* child.
+1. I (individually/personally) grieve for *our* child.
+1. I, *as* a parent, grieve for *our* child.
+1. *We*, parents, grieve for *our* child.
 
 In (a), we have an *interpersonal* relation founded on empathy, with no form of sharing whatsoever (see sect. 2.3). In (b), there is a shared intentional *object*, but no shared *experience of relating* to it. With (c), we are getting closer to the phenomenon, but we still only have a shared object and what might be called “social identification”, whereby an individual’s experience is in some sense affected by the fact that she conceives of herself as a member of a group.
 
 In Stein’s account, communal experiences are experiences in the sense of (d). Stein offers a multi-dimensional account of communal experiences. Following three core aspects of intentional acts, it has become customary to distinguish *content* or *object*, *subject* and *mode* accounts of collective intentionality (see Schweikard & Schmid 2013)[^schweikard-2013]. A distinctive feature of Stein’s account is that she refuses to locate the seat of sharedness in any of these three dimensions in isolation. Instead, she investigates their interconnections. What’s more, she offers an elaboration of the *mechanisms* responsible for conjoining both individual experiences *into* a communal stream and their various interconnections *within* that stream. Specifically, Stein discusses the distinctively collective nature of
 
 1. supra-individual *objects*;
-2. the collective intentional *acts* directed upon these objects and their sharedness;
-3. the irreducibly communal *content* of collective experiences; and
-4. the nature and mechanisms underlying their integration into a *communal stream of experiences*.
+1. the collective intentional *acts* directed upon these objects and their sharedness;
+1. the irreducibly communal *content* of collective experiences; and
+1. the nature and mechanisms underlying their integration into a *communal stream of experiences*.
 
 Let us elaborate these in turn:
 
@@ -391,7 +391,7 @@ Throughout this article the consulted English translations, which are often misl
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stein" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stein/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stein&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/stein/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=stein" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/stein/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=stein&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/stein/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

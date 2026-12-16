@@ -245,8 +245,8 @@ Though the arguments we discuss below provide partial answers to these questions
 We can distinguish three distinct justifications for the doctrine, each of which finds support within Rawls’s texts:
 
 1. The Political Autonomy Argument
-2. The Civic Friendship Argument
-3. The Stability Argument
+1. The Civic Friendship Argument
+1. The Stability Argument
 
 The Political Autonomy Argument begins with the claim that each citizen has a weighty interest in being *politically autonomous*—that is, in freely identifying with the constraints that she faces, such that she fully comprehends and endorses the justification of those constraints (Rawls 1996: 402)[^rawls-1996].[^note-63] Only by justifying the exercise of political power by appeal exclusively to public reasons can we protect citizens’ interest in political autonomy.[^note-64] After all, what distinguishes public reasons from non-public reasons is that the former are ones that we can reasonably expect everyone to endorse and to act upon.
 
@@ -334,7 +334,7 @@ Finally, we briefly presented Rawls’s uses of the idea of publicity. The varie
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=publicity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/publicity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=publicity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/publicity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=publicity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/publicity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=publicity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/publicity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -527,7 +527,7 @@ Connect this as well with Sunstein’s views on group polarization, and especial
 
 [^note-61]: Chambers (2004: 405f.) defends a two-tiered model involving a back and forth movement between, on the one hand, closed discussion that can be bargain-oriented (rather than a deliberation-oriented) but that due to an internal diversity of opinions will at least avoid the risk of relying on particularistic reasons, and on the other hand open public debate.
 
-[^note-62]: This inhibition on appealing to certain valid reasons is sometimes called *anti-perfectionism*. Anti-perfectionism is simply the denial of perfectionism, according to which “there is no fundamental principled inhibition on governments acting for any valid moral reason” (Raz 1989: 1230)[^raz-1989]. See entry on [perfectionism in moral and political philosophy](../p/perfectionism-moral.md).
+[^note-62]: This inhibition on appealing to certain valid reasons is sometimes called *anti-perfectionism*. Anti-perfectionism is simply the denial of perfectionism, according to which “there is no fundamental principled inhibition on governments acting for any valid moral reason” (Raz 1989: 1230)[^raz-1989]. See entry on [perfectionism in moral and political philosophy](../p/perfectionism-moral.md#PerPol).
 
 [^note-63]: This idea has a long historical pedigree, including within the work of Rousseau, whose “fundamental question” concerns whether it is possible to reconcile the importance of protecting a citizen’s freedom with the fact that his relationship to the state is both nonvoluntary and coercive, see Cohen 1986: 274–88.
 

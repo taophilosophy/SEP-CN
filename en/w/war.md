@@ -75,17 +75,17 @@ Traditionally, just war theorists divide their enquiry into reflection on the re
 Traditional just war theory construes *jus ad bellum* and *jus in bello* as sets of principles, satisfying which is necessary and sufficient for a war’s being permissible. *Jus ad bellum* typically comprises the following six principles:
 
 1. Just Cause: the war is an attempt to avert the right kind of injury.
-2. Legitimate Authority: the war is fought by an entity that has the authority to fight such wars.
-3. Right Intention: that entity intends to achieve the just cause, rather than using it as an excuse to achieve some wrongful end.
-4. Reasonable Prospects of Success: the war is sufficiently likely to achieve its aims.
-5. Proportionality: the morally weighted goods achieved by the war outweigh the morally weighted bads that it will cause.
-6. Last Resort (Necessity): there is no other less harmful way to achieve the just cause.
+1. Legitimate Authority: the war is fought by an entity that has the authority to fight such wars.
+1. Right Intention: that entity intends to achieve the just cause, rather than using it as an excuse to achieve some wrongful end.
+1. Reasonable Prospects of Success: the war is sufficiently likely to achieve its aims.
+1. Proportionality: the morally weighted goods achieved by the war outweigh the morally weighted bads that it will cause.
+1. Last Resort (Necessity): there is no other less harmful way to achieve the just cause.
 
 Typically the *jus in bello* list comprises:
 
 1. Discrimination: belligerents must always distinguish between military objectives and civilians, and intentionally attack only military objectives.
-2. Proportionality: foreseen but unintended harms must be proportionate to the military advantage achieved.
-3. Necessity: the least harmful means feasible must be used.
+1. Proportionality: foreseen but unintended harms must be proportionate to the military advantage achieved.
+1. Necessity: the least harmful means feasible must be used.
 
 These all matter to the ethics of war, and will be addressed below. However, it is unhelpful to view them as a checklist of necessary and sufficient conditions. When they are properly understood, only proportionality and necessity (in the guise of last resort in the *jus ad bellum*) are necessary conditions for a war, or an act in a war, to be permissible, since no matter how badly going to war fails the other *ad bellum* criteria (for example) it might still be permissible because it is the least awful of one’s alternatives, and so satisfies the necessity and proportionality constraints.
 
@@ -192,8 +192,8 @@ Another frequently discussed question: what does the “last” in last resort r
 The traditionalist *jus in bello*, as reflected in international law, holds that conduct in war must satisfy three principles:
 
 1. Discrimination: Targeting noncombatants is impermissible.[^note-14]
-2. Proportionality: Collaterally harming noncombatants (that is, harming them foreseeably, but unintendedly) is permissible only if the harms are proportionate to the goals the attack is intended to achieve.[^note-15]
-3. Necessity: Collaterally harming noncombatants is permissible only if, in the pursuit of one’s military objectives, the least harmful means feasible are chosen.[^note-16]
+1. Proportionality: Collaterally harming noncombatants (that is, harming them foreseeably, but unintendedly) is permissible only if the harms are proportionate to the goals the attack is intended to achieve.[^note-15]
+1. Necessity: Collaterally harming noncombatants is permissible only if, in the pursuit of one’s military objectives, the least harmful means feasible are chosen.[^note-16]
 
 These principles divide the possible victims of war into two classes: combatants and noncombatants. They place no constraints on killing combatants.[^note-17] But—outside of “supreme emergencies”, rare circumstances in which intentionally killing noncombatants is necessary to avert an unconscionable threat—noncombatants may be killed only unintendedly and, even then, only if the harm they suffer is necessary and proportionate to the intended goals of the attack.[^note-18] Obviously, then, much hangs on what makes one a combatant. This entry adopts a conservative definition. Combatants are (most) members of the organized armed forces of a group that is at war, as well as others who directly participate in hostilities or have a continuous combat function (for discussion, see Haque 2017)[^haque-2017]. Noncombatants are not combatants. There are, of course, many hard cases, especially in asymmetric wars, but they are not considered here. “Soldier” is used interchangeably with “combatant” and “civilian” interchangeably with “noncombatant”.
 
@@ -325,7 +325,7 @@ The collective dimensions of warfare could be more fully explored. Several philo
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=war" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/war/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=war&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/war/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=war" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/war/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=war&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/war/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

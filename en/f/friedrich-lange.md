@@ -89,13 +89,13 @@ On the other hand, Lange nonetheless seems to agree with the *logic* of the cate
 Lange’s political program can be summarized as follows:
 
 1. *Law of population*. The social question must be taken seriously because there is a fundamental mismatch between population growth and the growth of means of subsistence, which will periodically cause food shortages and widespread poverty.
-2. *Ground rent*. Under a capitalist system of private property, fertile land is always cultivated before less fertile land. Those who acquired fertile land early, therefore, gain increasing wealth not through their own effort, but simply because their land proves more productive as the economy expands and all available land is needed for subsistence, generating what Mill calls unearned rent.
-3. *Minimum wage*. Under conditions of overpopulation, a struggle for survival drives wages down to a bare minimum, systematically impoverishing the working class.[^note-8]
-4. *Legal reformism*. The solution is not the sudden overthrow of the state and the abolition of private property, but a reformed representative legislature guided by rational deliberation — one capable of identifying the root causes of social distress and enacting targeted legal reforms to counteract them.[^note-9]
-5. *Inheritance*. Inheritance should not immediately be fully eliminated but limited in size; that is, inheritances that are too large should be taxed.[^note-10]
-6. *Civic education*. Stable and lasting change is possible only if public opinion regards those changes as just and necessary, since legislation without moral consensus is ineffective and therefore objectionable.[^note-11]
-7. *Social progress and ideology*. A persistent hindrance to social change is the persistence of norms and customs inherited from previous generations, which means that even under democratic conditions, there is a significant likelihood of regressive legislative tendencies as old hierarchies become entrenched in law.[^note-12]
-8. *State-provided means*. To counteract both regressive legislation and overpopulation, workers must be provided with adequate means of subsistence and trained in inductive reasoning,[^note-13] so that they can understand the causes of poverty and class difference — and arrive at a deliberate, rational decision to limit the number of children they have and the taxation reforms they seek.[^note-14]
+1. *Ground rent*. Under a capitalist system of private property, fertile land is always cultivated before less fertile land. Those who acquired fertile land early, therefore, gain increasing wealth not through their own effort, but simply because their land proves more productive as the economy expands and all available land is needed for subsistence, generating what Mill calls unearned rent.
+1. *Minimum wage*. Under conditions of overpopulation, a struggle for survival drives wages down to a bare minimum, systematically impoverishing the working class.[^note-8]
+1. *Legal reformism*. The solution is not the sudden overthrow of the state and the abolition of private property, but a reformed representative legislature guided by rational deliberation — one capable of identifying the root causes of social distress and enacting targeted legal reforms to counteract them.[^note-9]
+1. *Inheritance*. Inheritance should not immediately be fully eliminated but limited in size; that is, inheritances that are too large should be taxed.[^note-10]
+1. *Civic education*. Stable and lasting change is possible only if public opinion regards those changes as just and necessary, since legislation without moral consensus is ineffective and therefore objectionable.[^note-11]
+1. *Social progress and ideology*. A persistent hindrance to social change is the persistence of norms and customs inherited from previous generations, which means that even under democratic conditions, there is a significant likelihood of regressive legislative tendencies as old hierarchies become entrenched in law.[^note-12]
+1. *State-provided means*. To counteract both regressive legislation and overpopulation, workers must be provided with adequate means of subsistence and trained in inductive reasoning,[^note-13] so that they can understand the causes of poverty and class difference — and arrive at a deliberate, rational decision to limit the number of children they have and the taxation reforms they seek.[^note-14]
 
 ### 3.5 Reception and Influence of Lange’s Political Thought
 
@@ -166,8 +166,8 @@ Lange concedes that Czolbe’s materialism, were it to actually be supported by 
 Lange thus thinks he has good grounds for drawing the following conclusions from his discussion of physiology and materialism:
 
 1. The sense-world is a product of our organisation.
-2. Our visible (bodily) organs are, like all other parts of the phenomenal world, only pictures of an unknown object.
-3. The transcendent basis of our organisation remains therefore just as unknown to us as the things which act upon it. We have always before us only the product of both. (Lange 1873–75, 3: 219)
+1. Our visible (bodily) organs are, like all other parts of the phenomenal world, only pictures of an unknown object.
+1. The transcendent basis of our organisation remains therefore just as unknown to us as the things which act upon it. We have always before us only the product of both. (Lange 1873–75, 3: 219)
 
 He sees himself as agreeing with Helmholtz when Helmholtz “resolves the activity of the senses into a kind of inference” (Lange 1873–75, 3:228). It does not follow, he emphasizes, that “the search for a physical mechanism of sensation, as of thought, [is] superfluous or inadmissible. At length, however, we see that such a mechanism, like every other represented mechanism, must be itself only a necessarily occurring picture of an unknown state of things” (Lange 1873–75, 3:229). He concludes:
 
@@ -279,7 +279,7 @@ Friedrich Albert Lange is a figure whose influence and thought remains to be jud
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-lange" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/friedrich-lange/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=friedrich-lange&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/friedrich-lange/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=friedrich-lange" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/friedrich-lange/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=friedrich-lange&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/friedrich-lange/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -287,7 +287,7 @@ Friedrich Albert Lange is a figure whose influence and thought remains to be jud
 
 ## Related Entries
 
-[Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Natorp, Paul](../n/natorp.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [socialism](../s/socialism.md)
+| [Cassirer, Ernst](../c/cassirer.md) | [Cohen, Hermann](../c/cohen.md) | [Helmholtz, Hermann von](../h/hermann-helmholtz.md) | [Kant, Immanuel](../k/kant.md) | [Marx, Karl](../m/marx.md) | [Natorp, Paul](../n/natorp.md) | [neo-Kantianism](../n/neo-kantianism.md) | [Nietzsche, Friedrich](../n/nietzsche.md) | [socialism](../s/socialism.md)
 
 ### Acknowledgments
 

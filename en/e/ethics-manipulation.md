@@ -7,15 +7,15 @@
 Suppose that Tonya plans to do *Y*, but Irving wants her to do *X* instead. Irving has tried unsuccessfully to provide Tonya with reasons for doing *X* rather than *Y*. If Irving is unwilling to resort to coercion or force, he might deploy any of the following tactics to try to influence Tonya’s choice. For example, Irving might …
 
 1. Charm Tonya into wanting to please Irving by doing *X*.
-2. Exaggerate the advantages of doing *X* and the disadvantages of doing *Y*, and/or understate the disadvantages of doing *X* and the advantages of doing *Y*.
-3. Make Tonya feel guilty for preferring to do *Y*.
-4. Induce an emotional state in Tonya that makes doing *X* seem more appropriate than it really is.
-5. Convince Tonya that doing *Y* will lead to disapproval, scorn, and perhaps even rejection, from Tonya’s friends.
-6. Make Tonya feel badly about herself and portray *Y* as a choice that will confirm or exacerbate this feeling, and/or portray *X* as a choice that will alleviate it.
-7. Engage in a program of continually nagging Tonya to do *X*.
-8. Make Tonya doubt her own judgment so that she will rely on Irving’s advice to do *X*.
-9. Make it clear to Tonya that if she does *Y* rather than *X*, Irving will withdraw his friendship, sulk, or become irritable and unpleasant to be around.
-10. Focus Tonya’s attention on some aspect of doing *Y* that Tonya fears and heighten that fear to get her to change her mind about doing *Y*.
+1. Exaggerate the advantages of doing *X* and the disadvantages of doing *Y*, and/or understate the disadvantages of doing *X* and the advantages of doing *Y*.
+1. Make Tonya feel guilty for preferring to do *Y*.
+1. Induce an emotional state in Tonya that makes doing *X* seem more appropriate than it really is.
+1. Convince Tonya that doing *Y* will lead to disapproval, scorn, and perhaps even rejection, from Tonya’s friends.
+1. Make Tonya feel badly about herself and portray *Y* as a choice that will confirm or exacerbate this feeling, and/or portray *X* as a choice that will alleviate it.
+1. Engage in a program of continually nagging Tonya to do *X*.
+1. Make Tonya doubt her own judgment so that she will rely on Irving’s advice to do *X*.
+1. Make it clear to Tonya that if she does *Y* rather than *X*, Irving will withdraw his friendship, sulk, or become irritable and unpleasant to be around.
+1. Focus Tonya’s attention on some aspect of doing *Y* that Tonya fears and heighten that fear to get her to change her mind about doing *Y*.
 
 Each of these tactics could reasonably be called manipulation. Many also have more specific, commonplace names, such as “guilt trip” (tactic 3), “gaslighting” (tactic 8), “peer pressure” (tactic 5), “negging” (tactic 6), and “emotional blackmail” (tactic 9). Perhaps not everyone will agree that *every* tactic on this list is a case of manipulation. And for some, whether it is manipulation might depend on details that have not been specified. For example, if *Y* is seriously immoral, then perhaps it is not manipulative for Irving to induce Tonya to feel guilty about preferring to do *Y*. It is also possible that we might revise our judgments about some of these tactics in light of a fully worked out and well supported theory of manipulation—if we had one. Nevertheless, this list illustrates the sorts of things that are called “manipulation” in ordinary discourse, and the variety of tactics commonly given that label.
 
@@ -27,7 +27,7 @@ The term “manipulation” is commonly used to indicate moral disapproval: To s
 
 ### 1.1 Ordinary versus Global Manipulation
 
-Manipulative tactics like those listed above are commonplace in ordinary life. This distinguishes them from forms of influence described as “manipulation” in the free will literature. There, the term “manipulation” typically refers to radical programming or reprogramming of all or most of an agent’s mental states. Such global manipulation (as we might call it) is also typically imagined as happening via extra-ordinary methods, such as supernatural intervention, direct neurological engineering, or radical programs of indoctrination or brainwashing. Global manipulation is typically thought to deprive its victim of free will. This common intuition drives the “manipulation argument”, which seeks to defend incompatibilism by claiming that living in a deterministic universe is analogous to being the victim of global manipulation. (For a detailed discussion of this argument, see the discussion of manipulation arguments in the entry on [arguments for incompatibilism](../i/incompatibilism-arguments.md).)
+Manipulative tactics like those listed above are commonplace in ordinary life. This distinguishes them from forms of influence described as “manipulation” in the free will literature. There, the term “manipulation” typically refers to radical programming or reprogramming of all or most of an agent’s mental states. Such global manipulation (as we might call it) is also typically imagined as happening via extra-ordinary methods, such as supernatural intervention, direct neurological engineering, or radical programs of indoctrination or brainwashing. Global manipulation is typically thought to deprive its victim of free will. This common intuition drives the “manipulation argument”, which seeks to defend incompatibilism by claiming that living in a deterministic universe is analogous to being the victim of global manipulation. (For a detailed discussion of this argument, see the discussion of manipulation arguments in the entry on [arguments for incompatibilism](../i/incompatibilism-arguments.md#ManiArgu).)
 
 Despite the differences between what we might call “ordinary manipulation” and the forms of manipulation in the free will literature, we might still wonder about the relationship between them. If global manipulation completely deprives its victim of free will, might ordinary forms of manipulation do something similar, on a limited scale? If Tonya succumbs to one of Irving’s tactics, should we regard her as being less free—and perhaps less responsible—for doing *X*? So far, few people have explored the connections between ordinary manipulation and the forms of global manipulation discussed in the free will literature. (Two exceptions are Long 2014 and Todd 2013)[^long-2014][^todd-2013].
 
@@ -271,7 +271,7 @@ Several accounts of manipulation tie its moral status to the fact that it influe
 
 The point here is that a manipulator treats his target not as a fellow rational agent, for that would require giving good reasons for doing as the manipulator proposes. Instead, the manipulator treats his target as a being whose behavior is to be elicited by pressing the most effective “causal levers.”
 
-Of course, the idea that treating a person as a mere object is immoral is a prominent feature of Kant’s account of respect for persons (see the entry on [respect](../r/respect.md)). Thus, it would be natural to appeal to Kantian ideas to help elaborate the idea that manipulation is wrong because of the way that it treats its target. As Thomas E. Hill writes,
+Of course, the idea that treating a person as a mere object is immoral is a prominent feature of Kant’s account of respect for persons (see the entry on [respect](../r/respect.md#KanAccResForPer)). Thus, it would be natural to appeal to Kantian ideas to help elaborate the idea that manipulation is wrong because of the way that it treats its target. As Thomas E. Hill writes,
 
 > The idea that one should try to reason with others rather than to manipulate them by nonrational techniques is manifest in Kant’s discussion of the duty to respect others. (Hill 1980: 96)[^hill-1980]
 
@@ -359,7 +359,7 @@ It is also worth noting that the idea that manipulation undermines autonomous ch
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-manipulation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-manipulation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-manipulation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-manipulation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-manipulation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-manipulation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-manipulation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-manipulation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

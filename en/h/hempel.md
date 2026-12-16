@@ -26,7 +26,7 @@ According to the first principle, sentences are *analytic* relative to a languag
 
 Logical positivism affirmed that, given a language $\mathbf{L}$, all *a priori* knowledge is analytic and all synthetic knowledge is *a posteriori*, thus denying the existence of knowledge that is both synthetic and *a priori*. Indeed, the denial of the existence of synthetic *a priori* knowledge is commonly assumed to define the position known as “Empiricism”, while the affirmation of its existence defines “Rationalism”. Figure 1 thus reflects the intersection of kinds of sentences and kinds of knowledge on the Empiricist approach:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><em>A Priori</em> Knowledge</td> <td><em>A Posteriori</em> Knowledge</td> </tr> <tr> <td>Synthetic Sentences</td> <td>No</td> <td>Yes</td> </tr> <tr> <td>Analytic Sentences</td> <td>Yes</td> <td>?</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-med-dense"> <tbody> <tr> <td>&nbsp;</td> <td><em>A Priori</em> Knowledge</td> <td><em>A Posteriori</em> Knowledge</td> </tr> <tr> <td>Synthetic Sentences</td> <td>No</td> <td>Yes</td> </tr> <tr> <td>Analytic Sentences</td> <td>Yes</td> <td>?</td> </tr> </tbody> </table>
 
 *Figure 1.* The Empiricist Position
 
@@ -154,7 +154,7 @@ Hempel’s most important contributions to the theory of science have been a ser
 
 Hempel implemented the conception of subsumption by presuming that explanations explain the occurrence of singular events by deriving their descriptions from premises that include at least one lawlike sentence, which thereby displays (what he called) their *nomic expectability*. In the simplest cases, explanations assume the following form:
 
-<table> <tbody> <tr> <td rowspan="2">Premises:</td> <td style="text-align:center">$L_1, L_2,\ldots L_k$</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">$C_1, C_2,\ldots C_r$</td> </tr> <tr> <td style="padding-right:2em">Conclusion:</td> <td style="text-align:center">$E$</td> </tr> </tbody> </table>
+<table class="cellpad-med-dense"> <tbody> <tr> <td rowspan="2">Premises:</td> <td style="text-align:center">$L_1, L_2,\ldots L_k$</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">$C_1, C_2,\ldots C_r$</td> </tr> <tr> <td style="padding-right:2em">Conclusion:</td> <td style="text-align:center">$E$</td> </tr> </tbody> </table>
 
 *Figure 2.* An Explanation Schema
 
@@ -166,7 +166,7 @@ Richard Jeffrey (1969)[^jeffrey-1969] noted that Hempel’s conception harmonize
 
 A potentially even more illuminating comparison emerges from the perspective of Aristotle’s theory of the four causes, where the laws are the material cause, the antecedent conditions the efficient cause, the logical relation between the explanans and the explanandum the formal cause and the explanandum the final cause (Fetzer 2000a: 113–114)[^fetzer-2000a]. There were important differences in their conceptions of law. Aristotle’s general premises were definitional, necessarily, whereas Hempel’s were not. The following figure shows the parallel.
 
-<table> <tbody> <tr> <td><em>The Material Cause:</em></td> <td>The Covering Law(s)</td> <td>&nbsp;</td> </tr> <tr> <td><em>The Efficient Cause:</em></td> <td style="border-bottom:1px dotted black;">The Initial Conditions</td> <td rowspan="2"><em>The Formal Cause</em></td></tr> <tr> <td><em>The Final Cause:</em></td> <td>The Explanandum</td> </tr> </tbody> </table>
+<table class="cellpad-small-dense smaller"> <tbody> <tr> <td><em>The Material Cause:</em></td> <td>The Covering Law(s)</td> <td>&nbsp;</td> </tr> <tr> <td><em>The Efficient Cause:</em></td> <td style="border-bottom:1px dotted black;">The Initial Conditions</td> <td rowspan="2"><em>The Formal Cause</em></td></tr> <tr> <td><em>The Final Cause:</em></td> <td>The Explanandum</td> </tr> </tbody> </table>
 
 *Figure 3.* Hempelian Explanation in Aristotelian Perspective
 
@@ -240,7 +240,7 @@ Students of Hempel have found it very difficult to avoid the impression that Hem
 
 > Scientific explanations, predictions, and postdictions all have the same logical character: they show that the fact under consideration can be inferred from certain other facts by means of specified general laws. In the simplest case, the type of argument may be schematized as a deductive inference of the following form [here substituting the “simplest case” for the abstract schemata presented in the original]:
 >
-> <table> <tbody> <tr> <td style="text-align:center">$(x)(Rx \supset Bx)$</td> <td rowspan="2" style="padding-left:2em">Explanans</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">$Rc$</td> </tr> <tr> <td style="text-align:center">$Bc$</td> <td style="padding-left:2em">Explanandum</td> </tr> </tbody> </table>
+> <table class="cellpad-med-dense"> <tbody> <tr> <td style="text-align:center">$(x)(Rx \supset Bx)$</td> <td rowspan="2" style="padding-left:2em">Explanans</td> </tr> <tr> <td style="border-bottom:1px solid black; text-align:center">$Rc$</td> </tr> <tr> <td style="text-align:center">$Bc$</td> <td style="padding-left:2em">Explanandum</td> </tr> </tbody> </table>
 >
 > *Figure 4.* A Covering-Law Explanation
 >
@@ -310,7 +310,7 @@ Thus, Hempel observed, (e1) and (e2) are logically compatible and could all be p
 
 Hempel referred to statistical explanations as “inductive-statistical” in contrast with his prior discussion of “deductive-nomological” explanations (Hempel 1958). Because generalizations of both kinds are supposed to be lawlike, however, more appropriate names for them might have been “universal-deductive” and “statistical-inductive” (or, perhaps, “statistical-probabilistic”, respectively (Fetzer 1974)[^fetzer-1974]. In formalizing these arguments, Hempel symbolized statistical premises attributing a certain probability to outcome $G$, under conditions $F$, by “$P(G, F) = r$”, where these explanations then assume this form:
 
-<table> <tbody> <tr> <td>$P(G,F) = r$</td> </tr> <tr> <td style="border-bottom:3px double black; padding:0px">$Fc$</td> <td rowspan="2">$[r]$</td> </tr> <tr> <td>$Gc$</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-med-dense"> <tbody> <tr> <td>$P(G,F) = r$</td> </tr> <tr> <td style="border-bottom:3px double black; padding:0px">$Fc$</td> <td rowspan="2">$[r]$</td> </tr> <tr> <td>$Gc$</td> </tr> </tbody> </table>
 
 *Figure 7.* An I-S Explanation Schema
 
@@ -430,7 +430,7 @@ A recent trend presumes that the philosophy of science has been misconceived and
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hempel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hempel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hempel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hempel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hempel" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hempel/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hempel&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hempel/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

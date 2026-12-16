@@ -49,8 +49,8 @@ What if you owe something to yourself? Then the “binding” seems to vanish. S
 The modern version of the paradox is due to Marcus Singer (1959, 203), who frames it as an argument with three premises:
 
 1. If *A* has a duty to *B*, then *B* has a right against *A*.
-2. If *B* has a right against *A*, he [or she] can give it up and release *A* from the obligation.
-3. No one can release himself [or herself] from an obligation.
+1. If *B* has a right against *A*, he [or she] can give it up and release *A* from the obligation.
+1. No one can release himself [or herself] from an obligation.
 
 Together, these ensure that one cannot have duties to oneself. (“Duties” are just “obligations” with fewer syllables.) It’s a punchy argument. Duties entail rights; rights entail powers of release; but one cannot release oneself from a duty. The conclusion, for Singer, is that one cannot have a duty to oneself; the very idea of such a duty is “self-contradictory” (1958, 203).
 
@@ -107,8 +107,8 @@ We now turn to the most popular response to the paradox, which is to rescue obli
 The most popular response to the paradox is to insist that duties to oneself exist while denying that they imply waivable rights against oneself. This means rejecting either the first or second premise of Singer’s argument:
 
 1. If *A* has a duty to *B*, then *B* has a right against *A*.
-2. If *B* has a right against *A*, he [or she] can give it up and release *A* from the obligation.
-3. No one can release himself [or herself] from an obligation.
+1. If *B* has a right against *A*, he [or she] can give it up and release *A* from the obligation.
+1. No one can release himself [or herself] from an obligation.
 
 Either duties don’t entail rights, or rights don’t always grant the power of release.
 
@@ -334,7 +334,7 @@ The deeper reason for wanting to understand self-obligation is to make sense of 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-obligations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-obligations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-obligations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-obligations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-obligations" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-obligations/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-obligations&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-obligations/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

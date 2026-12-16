@@ -17,10 +17,10 @@ Before Sapaṇ, Sakya was a renowned center for the study of the *Lamdre* system
 Sapaṇ composed many short works, but he is best known for five major works:
 
 1. *Treasury of Aphoristic Jewels* (*Legs par bshad pa rin po che’i gter*; Bosson 1969)[^bosson-1969];
-2. *Treasury of Epistemological Reasoning* (*Tshad ma rigs pa’i gter*; Fukuda et al. 1989–1994 and Hugon 2008)[^fukuda-1989][^hugon-2008];
-3. *Clear Differentiation of the Three Codes* (*Sdom gsum rab dbye*; Rhoton 2002)[^rhoton-2002];
-4. *Clarifying the Sage’s Intent* (*Thub pa’i dgongs pa rab tu gsal*; D. Jackson 2015)[^jackson-2015]; and
-5. *Gateway to Learning* (*Mkhas pa rnams ’jug pa’i sgo*; D. Jackson 1987 and Gold 2007)[^gold-2007][^jackson-1987].
+1. *Treasury of Epistemological Reasoning* (*Tshad ma rigs pa’i gter*; Fukuda et al. 1989–1994 and Hugon 2008)[^fukuda-1989][^hugon-2008];
+1. *Clear Differentiation of the Three Codes* (*Sdom gsum rab dbye*; Rhoton 2002)[^rhoton-2002];
+1. *Clarifying the Sage’s Intent* (*Thub pa’i dgongs pa rab tu gsal*; D. Jackson 2015)[^jackson-2015]; and
+1. *Gateway to Learning* (*Mkhas pa rnams ’jug pa’i sgo*; D. Jackson 1987 and Gold 2007)[^gold-2007][^jackson-1987].
 
 The first is a popular collection of pithy sayings and moral instructions (Kolmaš 1978)[^kolmaš-1978]; the others are treated further below. Although it is difficult to summarize his worldview, it is hoped that this survey reveals a philosopher of remarkable consistency, vision and depth.
 
@@ -59,15 +59,15 @@ In the *Three Vows*, then, Sapaṇ’s central concern was to correct errors in 
 Under this umbrella, Sapaṇ lists ten fallacious doctrines, which he considers a particular threat to the essential teachings in his day:
 
 1. Disciples’ vows are taken to last until enlightenment;
-2. Mind-only rites for bodhisattvas are given to all;
-3. It is taught that *bodhicitta* (the bodhisattva’s altruistic mindset) should not be cultivated in meditation through the exchange of self and other;
-4. Initiations are deemed unnecessary for Mantra practice and are substituted with the Vajra Sow blessing;
-5. People have faith in teachers who have not cultivated the two (tantric) processes;
-6. People are instructed *not* to visualize the guru on top of one’s head;
-7. The Realm of Reality (*dharmadhātu*) is made into an object of dedication, called “existent virtue”;
-8. Instead of means and emptiness, a state of bare non-elaboration is taught, called “the White Self-sufficient Remedy”;
-9. “Dreamed” *bodhicitta*;
-10. Abrupt visualization of tutelary deities.[^note-10]
+1. Mind-only rites for bodhisattvas are given to all;
+1. It is taught that *bodhicitta* (the bodhisattva’s altruistic mindset) should not be cultivated in meditation through the exchange of self and other;
+1. Initiations are deemed unnecessary for Mantra practice and are substituted with the Vajra Sow blessing;
+1. People have faith in teachers who have not cultivated the two (tantric) processes;
+1. People are instructed *not* to visualize the guru on top of one’s head;
+1. The Realm of Reality (*dharmadhātu*) is made into an object of dedication, called “existent virtue”;
+1. Instead of means and emptiness, a state of bare non-elaboration is taught, called “the White Self-sufficient Remedy”;
+1. “Dreamed” *bodhicitta*;
+1. Abrupt visualization of tutelary deities.[^note-10]
 
 These ten errors are by no means the limit of the topics covered in the *Three Vows*, but they represent the kinds of issues that motivate the work, and they stand at the center of Sapaṇ’s doctrinal disputes with his adversaries. Many of these are reiterated throughout his works—also appearing, for instance, as topics of discussion in the *Sage’s Intent* or the *Gateway to Learning*. Here is not the place to examine each of these, which would take us into some rather arcane particulars. Still, although many of these points enact scholastic in-fighting and might seem on the surface to be doctrinal angel-counting, Sapaṇ’s arguments generally present them as examples of larger concerns. The interesting interpretive question for each, then, is how getting a given idea wrong disrupts the essentials of the teachings, and what this tells us about Sapaṇ’s approach to the doctrine and the controversies of his time. Here I will focus on two critiques (1 & 7) and mention a third (4). I will discuss Sapaṇ’s view of (8) in the section on the *Sage’s Intent*. These are interesting in themselves, and should be sufficient to introduce Sapaṇ’s argumentative style and his philosophical approach in this work. I have taken extra space for this section of the entry to present (7), which is one of Sapaṇ’s most important arguments, and to discuss the work’s important, repeating defense of moral contextualism.
 
@@ -143,7 +143,7 @@ In the section on debate, Sapaṇ again explained a number of points of particul
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sakya-pandita" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sakya-pandita/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sakya-pandita&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/sakya-pandita/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sakya-pandita" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sakya-pandita/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sakya-pandita&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/sakya-pandita/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

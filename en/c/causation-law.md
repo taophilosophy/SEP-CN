@@ -25,8 +25,8 @@ The other additional item needed is the purpose or value served by legal doctrin
 The law’s concept of causation is thus a product of three factors in combination:
 
 1. Causation’s explicit definition in authoritative legal texts.
-2. Its implicit definition extracted from the totality of usages of the concept in the legal doctrines making up a body of law.
-3. The value(s) served by the use of a concept of causation in the legal doctrines employing the concept.
+1. Its implicit definition extracted from the totality of usages of the concept in the legal doctrines making up a body of law.
+1. The value(s) served by the use of a concept of causation in the legal doctrines employing the concept.
 
 In addition to these three factors (and remembering the cautionary, third point made earlier distinguishing propositions of law from propositions about law), there are *theories* about what causation does or should mean in law. Such theories have been proposed by legal theorists as they utter propositions *about* law. Such theories, despite their non-authoritative source, have played a major role in the history of thought about the nature of causation in the law. Some of such theories, to the extent their content accurately mirrors propositions of law, have even become part of the law of which they are theories (Raz 2012)[^raz-2012].
 
@@ -77,19 +77,19 @@ To the definitions just mentioned, we should add the usage facts about how “ca
 14\. Under the intervening human actor branch of the common law’s superseding cause doctrine, there is no liability if a subsequent human actor (rather than a natural event) intervenes to “break the causal chain” otherwise existing (because of counterfactual dependence) between the harm and the defendant’s earlier act, where that intervening actor:
 
 1. Acts subsequently to defendant’s act, and is thus not a co-causer of the harm.
-2. Does an act that is causally significant with respect to the harm.
-3. Acts independently of any motive to so act supplied by the defendant.
-4. Acts with great culpability in bringing about the harm (usually intentionally or sometimes recklessly, but not merely negligently, with respect to the harm).
-5. Acts voluntarily in the narrow, technical sense of the law, namely, the relevant bodily movements are not reflexive, done while asleep, unconscious, in shock, under hypnosis, or otherwise not the product of the defendant’s will.
-6. Acts voluntarily in the sense that he is not coerced by threats, by natural necessity, or by the compunctions of legal duty.
-7. Is a responsible agent (not very young, insane, or very drunk).
+1. Does an act that is causally significant with respect to the harm.
+1. Acts independently of any motive to so act supplied by the defendant.
+1. Acts with great culpability in bringing about the harm (usually intentionally or sometimes recklessly, but not merely negligently, with respect to the harm).
+1. Acts voluntarily in the narrow, technical sense of the law, namely, the relevant bodily movements are not reflexive, done while asleep, unconscious, in shock, under hypnosis, or otherwise not the product of the defendant’s will.
+1. Acts voluntarily in the sense that he is not coerced by threats, by natural necessity, or by the compunctions of legal duty.
+1. Is a responsible agent (not very young, insane, or very drunk).
 
 15\. The set of doctrines presupposing scalarity of the causal relation as that relation is used in law (Moore 2009a: 65–76, 118–123)[^moore-2009a]:
 
 1. The use of “strength of causal connection” as one factor (along with degrees of fault) in apportioning liability in multiple cause cases in torts, of particular importance in strict liability cases where liability does not depend on fault (American Law Institute 2010: sec. 6)[^american-2010].
-2. The seeming dependence on degree of causal contribution to license use of the balance of evils defense in cases of aiding nature or other persons to cause harm, and in the redirection of force cases.
-3. The puzzling use of something like degree of causal contribution to license the balance of evils defense in the acceleration cases (cases where the defendant merely accelerates a harm that was about to happen anyway.
-4. The “petering out” of degrees of causal contribution in cases of simple spatio-temporal remoteness.
+1. The seeming dependence on degree of causal contribution to license use of the balance of evils defense in cases of aiding nature or other persons to cause harm, and in the redirection of force cases.
+1. The puzzling use of something like degree of causal contribution to license the balance of evils defense in the acceleration cases (cases where the defendant merely accelerates a harm that was about to happen anyway.
+1. The “petering out” of degrees of causal contribution in cases of simple spatio-temporal remoteness.
 
 16\. The absence of liability in the freakish route cases even when a harm counterfactually depends on the defendants act, including both cases where the route is freakish *vis-à-vis* the defendant’s plans or expectation, and cases where the route is freakish to an outside observer.
 
@@ -274,37 +274,37 @@ Such a mechanistic conception of causation is mostly a suggestion in the legal l
 As we have seen, the Anglo-American law of torts and of crimes has a bafflingly large number of conceptions of legal causation. Displayed below is a review of what has been described above, organized by the variables discussed earlier.
 
 1. Conventional bifurcated test: legal causation is constituted by two distinct components, cause- in-fact and proximate causation, with each component of this bifurcated test having contested meanings:
-2. Cause-in-fact tests
-3. Explicitly defined counterfactual test: the defendant’s action must be necessary to the occurrence of the harm.
-4. Modified counterfactual tests, where the defendant’s act must be:
-5. A necessary element of a set of factors that are together sufficient for the harm, where the total set of factors is itself unnecessary for that harm to have occurred (the “INUS” and “NESS” tests)
-6. Necessary to every detail in the time, place, and manner of an effect’s occurrence
-7. Necessary to accelerations (but not retardings) of the effect
-8. Not necessary in the sense that the existence of the act is necessary, so long as that *aspect* of the defendant’s action as made that act culpable, is necessary
-9. A “substantial factor” in the production of the harm, where the necessity of that act is an always sufficient criterion of a causal factor being “substantial” while not being a necessary criterion
-10. Necessary to *an increase in the chance* of an effect occurring (rather than being necessary to the effect actually occurring)
-11. Tests for causal skeptics: cause in fact as a conclusion of policy rather than a natural relation existing antecedent to law
-12. *Ad hoc* balancing of all policies (Critical Legal Studies and Legal Realists)
-13. Incentive-based policies and probabilistic tests of cause-in-fact (legal economists)
-14. Proximate cause tests
-15. Tests regarding proximate “causation” to be a balance of policies
-16. Tests based on a wide range of policies
-17. *Ad hoc* policy balancing in each case where the resulting policy balance is honored as a conclusion of “proximate causation” in that case
-18. *Rules* justified by policy balancing, such as:
-19. Year and a day rule
-20. First house rule
-21. Last wrongdoer rule
-22. Tests based on the single policy of gauging culpability (mental state) of the actor
-23. Foreseeability test: was the harm foreseeable to the defendant as he acted?
-24. Harm-within-the-risk test: was the harm that occurred an instance of the type of harm the risk of which (or the intent or foresight of which by the defendant) made the defendant’s action negligent (or otherwise culpable)?
-25. Tests regarding proximate causation to be a matter of fact (about real causal relations) rather than a matter of policy
-26. Space-time proximity tests and the petering out of causation as it runs through a large number of events in the chain between cause and effect
-27. Direct cause test: sudden breaks in the causal chain formed by the existence of “intervening” or “superseding” causes that literally break causal chains that would otherwise exist
-28. Tests regarding proximate causation to be partly causal and partly policy: direct cause combined with the requirement that the intervening cause be unforeseeable to the defendant at the time she acted
-29. Unified tests: legal causation requires a natural, unitary, causal relation
-30. Aspect cause (above, I.A.2.d.) aggressively applied
-31. Cause as a scalar primitive: the original substantial factor test
-32. Physically reductionist tests: cause as physical process
+1. Cause-in-fact tests
+1. Explicitly defined counterfactual test: the defendant’s action must be necessary to the occurrence of the harm.
+1. Modified counterfactual tests, where the defendant’s act must be:
+1. A necessary element of a set of factors that are together sufficient for the harm, where the total set of factors is itself unnecessary for that harm to have occurred (the “INUS” and “NESS” tests)
+1. Necessary to every detail in the time, place, and manner of an effect’s occurrence
+1. Necessary to accelerations (but not retardings) of the effect
+1. Not necessary in the sense that the existence of the act is necessary, so long as that *aspect* of the defendant’s action as made that act culpable, is necessary
+1. A “substantial factor” in the production of the harm, where the necessity of that act is an always sufficient criterion of a causal factor being “substantial” while not being a necessary criterion
+1. Necessary to *an increase in the chance* of an effect occurring (rather than being necessary to the effect actually occurring)
+1. Tests for causal skeptics: cause in fact as a conclusion of policy rather than a natural relation existing antecedent to law
+1. *Ad hoc* balancing of all policies (Critical Legal Studies and Legal Realists)
+1. Incentive-based policies and probabilistic tests of cause-in-fact (legal economists)
+1. Proximate cause tests
+1. Tests regarding proximate “causation” to be a balance of policies
+1. Tests based on a wide range of policies
+1. *Ad hoc* policy balancing in each case where the resulting policy balance is honored as a conclusion of “proximate causation” in that case
+1. *Rules* justified by policy balancing, such as:
+1. Year and a day rule
+1. First house rule
+1. Last wrongdoer rule
+1. Tests based on the single policy of gauging culpability (mental state) of the actor
+1. Foreseeability test: was the harm foreseeable to the defendant as he acted?
+1. Harm-within-the-risk test: was the harm that occurred an instance of the type of harm the risk of which (or the intent or foresight of which by the defendant) made the defendant’s action negligent (or otherwise culpable)?
+1. Tests regarding proximate causation to be a matter of fact (about real causal relations) rather than a matter of policy
+1. Space-time proximity tests and the petering out of causation as it runs through a large number of events in the chain between cause and effect
+1. Direct cause test: sudden breaks in the causal chain formed by the existence of “intervening” or “superseding” causes that literally break causal chains that would otherwise exist
+1. Tests regarding proximate causation to be partly causal and partly policy: direct cause combined with the requirement that the intervening cause be unforeseeable to the defendant at the time she acted
+1. Unified tests: legal causation requires a natural, unitary, causal relation
+1. Aspect cause (above, I.A.2.d.) aggressively applied
+1. Cause as a scalar primitive: the original substantial factor test
+1. Physically reductionist tests: cause as physical process
 
 ## 6. Conclusion
 
@@ -318,7 +318,7 @@ To decide which version of this relation is the correct one, one has to adjudica
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

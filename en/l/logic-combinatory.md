@@ -91,15 +91,15 @@ In this section we briefly outline two ideas that are related to Schönfinkel’
 In 1942, Fitch introduced a logic that he labeled $K$. The expressions in $K$ are formed like combinatory terms by a binary application operation, which is not assumed to be associative. (See the definition of combinatory terms in the next section.) However, the constants of $K$ do not coincide with the constants of pure CL. Fitch uses *10 constants:* *ε*, $o$, $\acute{\varepsilon}$, $\acute{o}$, $W$, $=$, $\land$, $\lor$, $E$ and $*$. The first five constants are combinators, though the notation may suggest a different (informal) meaning. ‘$=$’ is the syntactical identity of expressions. ‘$\land$’ and ‘$\lor$’ are intended to stand for “and” and “or.” ‘$E$’ is the analogue of Schönfinkel’s $U$, but it corresponds to a non-vacuous existential quantifier. Finally, ‘$*$’ is similar to the transitive closure operator for binary relations or the Kleene star. Notably, there is no negation or universal quantifier in the system. The uses of the constants are characterized as follows—somewhat like axioms characterize combinators.
 
 1. $=ab$   if and only if   $a$ and $b$ are (syntactically) the same expression
-2. $\varepsilon ab$   if and only if   $ba$
-3. $oabc$  if and only if   $a(bc)$
-4. $\acute{\varepsilon} abc$   if and only if   $bac$
-5. $\acute{o} abcd$   if and only if   $a(bc)d$
-6. $Wab$   if and only if   $abb$
-7. $\land ab$   if and only if   $a$ and $b$
-8. $\lor ab$   if and only if   $a$ or $b$
-9. $Eb$   if and only if   $\exists a.\,ba$
-10. $*abc$   if and only if   $abc$ and $\exists d.\,abd\&adc$
+1. $\varepsilon ab$   if and only if   $ba$
+1. $oabc$  if and only if   $a(bc)$
+1. $\acute{\varepsilon} abc$   if and only if   $bac$
+1. $\acute{o} abcd$   if and only if   $a(bc)d$
+1. $Wab$   if and only if   $abb$
+1. $\land ab$   if and only if   $a$ and $b$
+1. $\lor ab$   if and only if   $a$ or $b$
+1. $Eb$   if and only if   $\exists a.\,ba$
+1. $*abc$   if and only if   $abc$ and $\exists d.\,abd\&adc$
 
 In CL, the axioms are followed up with notions such as one-step and weak reduction, the latter of which can be viewed as a computation or inference step. (See the next section for some of these notions.) Similarly, an axiomatic calculus for FOL, for instance, would contain rules of inference in addition to the axioms. One of the obstacles to penetrate the various presentations of basic logic is the lack of a similar formulation.
 
@@ -122,11 +122,11 @@ The prohibition of self-application together with the use of “flat” sequence
 A first-order language with $\mid^-$ as the only operator is assumed. ($F$ and $G$ are metavariables for predicates in the predicate functor language.) $\wr^n$ $\textit{Inv}^n$, $\textit{inv}^n$, $\textit{Pad}^{n+1}$ and $\textit{Ref}^n$ are predicate functors, for every $n\in\omega$. A formula of FOL is rewritten into a formula in a predicate functor language by applications of the following clauses.
 
 1. A variable $x$ and a predicate $P$ of FOL is $x$ and $P$, respectively, in the predicate functor language.
-2. $Fx_1x_2\ldots x_n\mid^{x_1}Gx_1x_2\ldots x_n \mathbin{{:}{=}{:}} (F\wr G)x_2\ldots x_n$, where $x_2,\ldots, x_n$ are distinct from $x_1$, and $F$ and $G$ are followed by the same sequence of variables.
-3. $Fx_1x_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{Inv }F)x_2\ldots x_nx_1$
-4. $Fx_1x_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{inv }F)x_2x_1\ldots x_n$
-5. $Fx_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{Pad } F)x_1x_2\ldots x_n$
-6. $Fx_1x_1x_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{Ref }F )x_1x_2\ldots x_n$
+1. $Fx_1x_2\ldots x_n\mid^{x_1}Gx_1x_2\ldots x_n \mathbin{{:}{=}{:}} (F\wr G)x_2\ldots x_n$, where $x_2,\ldots, x_n$ are distinct from $x_1$, and $F$ and $G$ are followed by the same sequence of variables.
+1. $Fx_1x_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{Inv }F)x_2\ldots x_nx_1$
+1. $Fx_1x_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{inv }F)x_2x_1\ldots x_n$
+1. $Fx_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{Pad } F)x_1x_2\ldots x_n$
+1. $Fx_1x_1x_2\ldots x_n \mathbin{{:}{=}{:}} (\textit{Ref }F )x_1x_2\ldots x_n$
 
 There is an obvious similarity between $\textit{Ref}$ and $\textsf{W}$, $\textit{Pad}$ and $\textsf{K}$, as well as $\textit{Inv}$ and $\textit{inv}$ and various combinators with permutative effects (e.g., $\textsf{C}$ and $\textsf{T}$). If $\mid^-$ is the only operator in the first-order language, then all formulas, which are not atomic, are almost of the form of the left-hand side expression in 2. What has to be assured is that the side condition is satisfied, and that is where clauses 3–6 enter. Although the various $n$-ary versions of $\wr$, $\textit{inv}$, $\textit{Pad}$ and $\textit{Ref}$ could be conflated (by ignoring unaffected arguments), $\textit{Inv}$ clearly stands for infinitely many predicate functors, because $x_1,\ldots,x_n$ cannot be ignored or omitted.
 
@@ -230,7 +230,7 @@ Reduction is arguably an important relation between terms that denote functions.
 
 **Equational Calculus for CL** ($\text{CL}_=$).
 
-<table> <tr> <td>$M=M$</td> <td>$\textsf{K}MN=M$</td> <td>$\quad\textsf{S}MNP=MP(NP)\quad$</td> <td></td> </tr> <tr> <td>$\quad\dfrac{M=N \quad N=P}{M=P}\quad$</td> <td>$\dfrac{M=N}{N=M}$</td> <td>$\dfrac{M=N}{MP=NP}$</td> <td>$\dfrac{M=N}{PM=PN}$</td> </tr> </table>
+<table class="cellpad-med cell-center"> <tr> <td>$M=M$</td> <td>$\textsf{K}MN=M$</td> <td>$\quad\textsf{S}MNP=MP(NP)\quad$</td> <td></td> </tr> <tr> <td>$\quad\dfrac{M=N \quad N=P}{M=P}\quad$</td> <td>$\dfrac{M=N}{N=M}$</td> <td>$\dfrac{M=N}{MP=NP}$</td> <td>$\dfrac{M=N}{PM=PN}$</td> </tr> </table>
 
 The first axiom and the first two rules constitute equational logic. The constants are again the combinators $\textsf{S}$ and $\textsf{K}$. Note that $\text{CL}_=$ could have been defined as an extension of $\text{CL}_\triangleright$ by adding the rule of symmetry, that would have paralleled the description of the definition of equality from reduction as its transitive, symmetric closure. We chose instead to repeat the inequational axioms and rules with the new notation (and add the rule of symmetry) to make the two definitions self-contained and easy to grasp. The two characterizations of $=$ coincide—as those of $\triangleright$ did.
 
@@ -273,10 +273,10 @@ The second form of the Church–Rosser theorem differs from the first in its *as
 The following counterexample illustrates that one-step reductions of a term may yield terms that further do not reduce to a common term in *one* step. $\textsf{SKK}(\textsf{KKS})\triangleright_1\textsf{SKKK}$ and $\textsf{SKK}(\textsf{KKS})\triangleright_1\textsf{K}(\textsf{KKS}) (\textsf{K}(\textsf{KKS}))$, and then some of the potential reduction sequences are as follows.
 
 1. $\textsf{SKKK}\triangleright_1\textsf{KK}(\textsf{KK})\triangleright_1 \textsf{K}$
-2. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{KKS}\triangleright_1\textsf{K}$
-3. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{KK}(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{KK}(\textsf{KK})\triangleright_1\textsf{K}$
-4. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{K}(\textsf{KKS})(\textsf{KK})\triangleright_1\textsf{KKS} \triangleright_1\textsf{K}$
-5. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{K}(\textsf{KKS})(\textsf{KK})\triangleright_1\textsf{KK} (\textsf{KK})\triangleright_1\textsf{K}$
+1. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{KKS}\triangleright_1\textsf{K}$
+1. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{KK}(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{KK}(\textsf{KK})\triangleright_1\textsf{K}$
+1. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{K}(\textsf{KKS})(\textsf{KK})\triangleright_1\textsf{KKS} \triangleright_1\textsf{K}$
+1. $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))\triangleright_1 \textsf{K}(\textsf{KKS})(\textsf{KK})\triangleright_1\textsf{KK} (\textsf{KK})\triangleright_1\textsf{K}$
 
 The failure of the diamond property is obvious once we note that $\textsf{SKKK}\triangleright_1\textsf{KK}(\textsf{KK})$ (only), but $\textsf{K}(\textsf{KKS})(\textsf{K}(\textsf{KKS}))$ does not reduce in one step to $\textsf{KK}(\textsf{KK})$.
 
@@ -384,7 +384,7 @@ Functions that have the same domain and codomain may be quite different, however
 Given a set of basic types (that we denote by $P$), *types* are defined as follows.
 
 1. If $p\in P$ then $p$ is a type;
-2. if $A,B$ are types then $(A\rightarrow B)$ is a type.
+1. if $A,B$ are types then $(A\rightarrow B)$ is a type.
 
 To distinguish these types from other types—some of which are introduced in the next section—they are called *simple types*.
 
@@ -493,8 +493,8 @@ A different way to look at the problem of typing $\textsf{WI}$ is to say that $\
 An extended type system, that is often called the *intersection type discipline*, is due to Mario Coppo and Mariangiola Dezani-Ciancaglini. The set of *intersection types* (denoted by wff) is defined as follows.
 
 1. $p\in\textrm{wff}$ if $p$ is a propositional variable;
-2. $\top\in\textrm{wff}$, where $\top$ is a constant proposition;
-3. $A, B\in\textrm{wff}$ implies $(A\rightarrow B),(A\land B)\in \textrm{wff}$.
+1. $\top\in\textrm{wff}$, where $\top$ is a constant proposition;
+1. $A, B\in\textrm{wff}$ implies $(A\rightarrow B),(A\land B)\in \textrm{wff}$.
 
 Of course, if TA$_\textrm{CL}$ is augmented with an expanded set of types, then new instances of the previously assigned types become available. However, the gist of having types with the new type constructors $\land$ and $\top$ is that the set of types has a richer structure than the relationships between types determined by the rules of substitution and modus ponens.
 
@@ -644,7 +644,7 @@ Alonzo Church proved the *undecidability of classical first-order logic* relying
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-combinatory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-combinatory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-combinatory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-combinatory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-combinatory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-combinatory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-combinatory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-combinatory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

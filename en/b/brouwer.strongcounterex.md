@@ -25,6 +25,6 @@ Brouwer established that $\mathbb{R}$ can’t be split in 1927, in footnote 10 o
 Other strong counterexamples that Brouwer devised are
 
 1. $\neg \forall x\in \mathbb{R}(\neg \neg x \lt 0 \rightarrow x \lt 0)$ (Brouwer, 1949A)
-2. $\neg \forall x\in \mathbb{R}(x \ne 0 \rightarrow x \lt 0 \vee x \gt 0)$ (Brouwer, 1949B)
+1. $\neg \forall x\in \mathbb{R}(x \ne 0 \rightarrow x \lt 0 \vee x \gt 0)$ (Brouwer, 1949B)
 
 Here Brouwer used “creating subject” arguments (Heyting, 1956, ch. VIII; van Atten, 2003, ch.5; van Atten, 2018).

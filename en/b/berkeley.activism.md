@@ -35,12 +35,12 @@ Berkeley starts his discussion of the foundations of morality with a brief discu
 The starting point from which Berkeley derives his moral system are two fundamental principles:
 
 1. Happiness is what we most want and what constitutes our good (PO 5)
-2. There is “a sovereign omniscient Spirit, who alone can make us for ever happy, or, for ever miserable” and who is “the maker and preserver of all things.” (PO 6)
+1. There is “a sovereign omniscient Spirit, who alone can make us for ever happy, or, for ever miserable” and who is “the maker and preserver of all things.” (PO 6)
 
 From these two principles Berkeley draws two further conclusions:
 
 1. Since our time on earth is insignificant with respect to the eternity in which we are in God’s hands, our pursuit of happiness should aim us at doing whatever it is that will result in God rewarding us with eternal happiness
-2. Since we are both created by and depend on God for our existence we owe God a duty of obedience to his will. (PO 6)
+1. Since we are both created by and depend on God for our existence we owe God a duty of obedience to his will. (PO 6)
 
 What 3) and 4) show is, that from the point of view of both prudence and duty, the ultimate aim of our action should be to do whatever it is that God commands us to do.[^note-49] Acting in accordance with God’s will is what will best promote our happiness and acting in accordance with God’s will is also our duty.[^note-50]
 

@@ -12,7 +12,7 @@ The following article provides a mathematical analysis of the paradox, explains 
 
 We begin with an illustration of the paradox with concrete data. The numbers in Table 1 summarize the effect of a medical treatment for the overall population (N = 52), and separately for men and women:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="3">Full Population, $\bf N=52$</td> <td class="bold" colspan="3">Men $\bf(\mathrm{M})$, $\bf N=20$</td> <td class="bold" colspan="3">Women $\bf(\neg \mathrm{M})$, $\bf N=32$</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td class="bold">Success $\bf(\mathrm{S})$</td> <td class="bold">Failure $\bf(\neg \mathrm{S})$</td> <td class="bold">Success Rate</td> <td class="bold">Success</td> <td class="bold">Failure</td> <td class="bold">Success Rate</td> <td class="bold">Success</td> <td class="bold">Failure</td> <td class="bold">Success Rate</td> </tr> <tr> <td class="bold">Treatment (T)</td> <td>20</td> <td>20</td> <td>50%</td> <td>8</td> <td>5</td> <td>&asymp; 61%</td> <td>12</td> <td>15</td> <td>&asymp; 44%</td> </tr> <tr> <td class="bold">Control <br /> (&not;T)</td> <td>6</td> <td>6</td> <td>50%</td> <td>4</td> <td>3</td> <td>&asymp; 57%</td> <td>2</td> <td>3</td> <td>&asymp; 40%</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense smaller two-hrules vert-top wide" id="tabSimpson1"> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="3">Full Population, $\bf N=52$</td> <td class="bold" colspan="3">Men $\bf(\mathrm{M})$, $\bf N=20$</td> <td class="bold" colspan="3">Women $\bf(\neg \mathrm{M})$, $\bf N=32$</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td class="bold">Success $\bf(\mathrm{S})$</td> <td class="bold">Failure $\bf(\neg \mathrm{S})$</td> <td class="bold">Success Rate</td> <td class="bold">Success</td> <td class="bold">Failure</td> <td class="bold">Success Rate</td> <td class="bold">Success</td> <td class="bold">Failure</td> <td class="bold">Success Rate</td> </tr> <tr> <td class="bold">Treatment (T)</td> <td>20</td> <td>20</td> <td>50%</td> <td>8</td> <td>5</td> <td>&asymp; 61%</td> <td>12</td> <td>15</td> <td>&asymp; 44%</td> </tr> <tr> <td class="bold">Control <br /> (&not;T)</td> <td>6</td> <td>6</td> <td>50%</td> <td>4</td> <td>3</td> <td>&asymp; 57%</td> <td>2</td> <td>3</td> <td>&asymp; 40%</td> </tr> </tbody> </table>
 
 *Table 1:* Simpson’s Paradox: the type of association at the population level (positive, negative, independent) changes at the level of subpopulations. Numbers taken from Simpson’s original example (1951).
 
@@ -58,7 +58,7 @@ $$D = \sum_{i=1}^N D_i = \left(\sum a_i, \sum b_i, \sum c_i, \sum d_i\right)$$
 
 be the aggregate data set over $N$ subpopulations. These data should be read as shown in Table 2.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="2">Population $\bf \mathit{D} = \mathit{D}_1+\mathit{D}_2$</td> <td class="bold" colspan="2">Subpopulation $\bf \mathit{D}_1$</td> <td class="bold" colspan="2">Subpopulation $\bf \mathit{D}_2$</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td class="bold">Success ($\bf \mathit{S}$)</td> <td class="bold">Failure ($\bf \neg \mathit{S}$)</td> <td class="bold">Success ($\bf \mathit{S}$)</td> <td class="bold">Failure ($\bf \neg \mathit{S}$)</td> <td class="bold">Success ($\bf \mathit{S}$)</td> <td class="bold">Failure ($\bf \neg \mathit{S}$)</td> </tr> <tr> <td class="bold">Treatment ($\bf \mathit{T}$)</td> <td>$a_1 + a_2$</td> <td>$b_1 + b_2$</td> <td>$a_1$</td> <td>$b_1$</td> <td>$a_2$</td> <td>$b_2$</td> </tr> <tr> <td class="bold">No Treatment ($\bf\neg \mathit{T}$)</td> <td>$c_1 + c_2$</td> <td>$d_1 + d_2$</td> <td>$c_1$</td> <td>$d_1$</td> <td>$c_2$</td> <td>$d_2$</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense smallest two-hrules wide" id="tabSimpson2"> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="2">Population $\bf \mathit{D} = \mathit{D}_1+\mathit{D}_2$</td> <td class="bold" colspan="2">Subpopulation $\bf \mathit{D}_1$</td> <td class="bold" colspan="2">Subpopulation $\bf \mathit{D}_2$</td> </tr> <tr class="rule-below"> <td>&nbsp;</td> <td class="bold">Success ($\bf \mathit{S}$)</td> <td class="bold">Failure ($\bf \neg \mathit{S}$)</td> <td class="bold">Success ($\bf \mathit{S}$)</td> <td class="bold">Failure ($\bf \neg \mathit{S}$)</td> <td class="bold">Success ($\bf \mathit{S}$)</td> <td class="bold">Failure ($\bf \neg \mathit{S}$)</td> </tr> <tr> <td class="bold">Treatment ($\bf \mathit{T}$)</td> <td>$a_1 + a_2$</td> <td>$b_1 + b_2$</td> <td>$a_1$</td> <td>$b_1$</td> <td>$a_2$</td> <td>$b_2$</td> </tr> <tr> <td class="bold">No Treatment ($\bf\neg \mathit{T}$)</td> <td>$c_1 + c_2$</td> <td>$d_1 + d_2$</td> <td>$c_1$</td> <td>$d_1$</td> <td>$c_2$</td> <td>$d_2$</td> </tr> </tbody> </table>
 
 *Table 2:* Abstract representation of a $2 \times 2$ contingency table with subpopulations $D_1$ and $D_2$.
 
@@ -95,7 +95,7 @@ We proceed to characterizing the mathematical conditions under which Simpson’s
 **Theorem 1 (Lindley & Novick 1981; Mittal 1991)[^lindley-1981][^mittal-1991]:** If $\alpha(D) > 0$ and association reversal occurs for the subpopulations characterized by attribute $\mathrm{M}$ and $\neg\mathrm{M}$, (i.e., $\alpha(D_1), \alpha(D_2) \le 0$), then either
 
 1. $\mathrm{M}$ is positively related to $\mathrm{S}$ and $\mathrm{T}$; or
-2. $\mathrm{M}$ is positively related to $\neg\mathrm{S}$ and $\neg\mathrm{T}$.
+1. $\mathrm{M}$ is positively related to $\neg\mathrm{S}$ and $\neg\mathrm{T}$.
 
 As Theorem 1 makes clear, the lack of correlation between $\mathrm{M}$ and $\mathrm{T}$ is sufficient to rule out association reversals (and thus YAP as well). Does it also rule out the more general amalgamation paradox? The answer to this depends on which **measure of association** one chooses for *α*. Discussions of Simpson’s Paradox commonly treat association as the *difference* in the success rate between the treated and the untreated, but this is only one of many possibilities (Fitelson 1999)[^fitelson-1999]. While the lack of association between $M$ and $T$ is sufficient to rule out AMP for most measures (including the difference measure) it does not rule it out for all measures, as we will now explain. Readers not interested the specific details may skip to the following section.
 
@@ -121,7 +121,7 @@ $$ a_i + c_i = \lambda (b_i+d_i) \tag{Column Uniformity} $$
 
 Also then $\mathrm{M}$ is independent of $\mathrm{S}$. Column uniformity can occur in case-control studies with various subpopulations (e.g., different hospitals) where one does not match the number of persons with the explanatory attribute, like in an RCT. Instead, for each person with a certain attribute (e.g., a specific form of cancer), one selects a number of persons that does not have this attribute. Column-uniform design avoids AR as well, but among the presented association measures, it suffices to rule out AMP only for $\pi_Y$.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="6">Association Measure</td> </tr> <tr> <td class="bold">Avoids AMP?</td> <td>$\pi_{D}$</td> <td>$\pi_{R}$</td> <td>$\pi_{O}$</td> <td>$\pi_{Y}$</td> <td>$\pi_{W}$</td> <td>$\pi_{C}$</td> </tr> <tr> <td class="bold">Row-uniform design</td> <td>yes</td> <td>yes</td> <td>no</td> <td>yes</td> <td>yes</td> <td>yes</td> </tr> <tr> <td class="bold">Column-uniform design</td> <td>no</td> <td>no</td> <td>no</td> <td>yes</td> <td>no</td> <td>no</td> </tr> <tr> <td class="bold">Both</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> </tr> </tbody> </table>
+<table class="cellpad-small hrules" id="tabmeas"> <tbody> <tr> <td>&nbsp;</td> <td class="bold" colspan="6">Association Measure</td> </tr> <tr> <td class="bold">Avoids AMP?</td> <td>$\pi_{D}$</td> <td>$\pi_{R}$</td> <td>$\pi_{O}$</td> <td>$\pi_{Y}$</td> <td>$\pi_{W}$</td> <td>$\pi_{C}$</td> </tr> <tr> <td class="bold">Row-uniform design</td> <td>yes</td> <td>yes</td> <td>no</td> <td>yes</td> <td>yes</td> <td>yes</td> </tr> <tr> <td class="bold">Column-uniform design</td> <td>no</td> <td>no</td> <td>no</td> <td>yes</td> <td>no</td> <td>no</td> </tr> <tr> <td class="bold">Both</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> <td>yes</td> </tr> </tbody> </table>
 
 *Table 3:* An overview of how row- and column-uniform design avoid the amalgamation paradox for various association measures.
 
@@ -152,8 +152,8 @@ Finally, one might be interested in how frequently the paradox arises. Simulatio
 Within the philosophical literature, Simpson’s Paradox received sustained attention due to its implications for accounts of causality that posit systematic connections between causal relationships and probability-raising. Specifically, the paradox reveals that facts about probability-raising will not necessarily be preserved when one partitions a population into subpopulations. This poses a number of important challenges to philosophical accounts of causal inference based on the concept of probability:
 
 1. What is the appropriate set of background factors for determining when a probabilistic relationship is causal?
-2. What do association reversals imply for causal inference?
-3. Does Simpson’s Paradox threaten the objectivity of causal relationships?
+1. What do association reversals imply for causal inference?
+1. Does Simpson’s Paradox threaten the objectivity of causal relationships?
 
 Strategies for treating the paradox and answering these questions have contributed substantially to the development of theories of probabilistic causality (Cartwright 1979; Eells 1991)[^cartwright-1979][^eells-1991]. A different set of answers is provided by more recent work on the paradox in the framework of graphical causal models (e.g., Pearl 1988, 2000 [2009]; Spirtes et al. 2000)[^pearl-1988][^pearl-2000][^spirtes-2000], and we will discuss both accounts in turn. In particular, we will explain how Simpson’s Paradox can be analyzed through the notions of confounding and the identifiability of a causal effect.
 
@@ -234,7 +234,7 @@ A useful sufficient condition for identifiability is the **back-door criterion**
 **Back-door Criterion (Pearl 1993)[^pearl-1993]** Given a variable pair $\{X,Y\}$ in a DAG G, the effect of $X$ on $Y$ is *identifiable* if there exists a variable set $\mathbf{Z}$ in G satisfying the following conditions:
 
 1. No node in $\mathbf{Z}$ is a descendant of $X$, and
-2. $\mathbf{Z}$ blocks every path between $X$ and $Y$ containing an arrow into $X$.
+1. $\mathbf{Z}$ blocks every path between $X$ and $Y$ containing an arrow into $X$.
 
 In this case, the effect of $X$ on $Y$ is identified by the formula
 
@@ -271,8 +271,8 @@ This brings us to the issue of whether Simpson’s Paradox threatens the objecti
 Simpson’s Paradox is not a paradox in the sense of presenting an inconsistent set of plausible propositions of which at least one must be rejected. As shown in Section 2.2, mathematics does not rule out associations being reversed at the level of subpopulations. Bandyopadhyay et al. (2011) helpfully distinguish between three questions one could ask about Simpson’s Paradox:
 
 1. Why or in what sense is Simpson’s Paradox a paradox?
-2. What is the proper analysis of the paradox?
-3. How one should proceed when confronted with a typical case of the paradox?
+1. What is the proper analysis of the paradox?
+1. How one should proceed when confronted with a typical case of the paradox?
 
 Question (i) is essentially a question about the psychology of reasoning: one must offer an account of why the (mathematically innocent) association reversals seem paradoxical to many. Such accounts help to identify valid forms of inference that leads individuals to mistakenly rule out association reversals, and thereby provide answers to question (ii). Such analyses can differentiate among subtly different forms of reasoning, and open the door to empirical work testing whether humans systematically fail to attend to particular differences.
 
@@ -320,7 +320,7 @@ Spanos’ argument critically depends on how one determines whether a variable i
 
 ### 5.1 Non-Categorical Data and Linear Regression
 
-<table> <tbody> <tr> <td class="bold" rowspan="2">Grade Point <br /> Average (GPA)</td> <td class="bold" colspan="2">Distribution of Grades</td> <td class="bold" colspan="2">Verbal SAT scores</td> </tr> <tr class="rule-below"> <td class="bold">1992</td> <td class="bold">2002</td> <td class="bold">1992</td> <td class="bold">2002</td> </tr> <tr> <td>A+</td> <td>5%</td> <td>7%</td> <td>619</td> <td>607</td> </tr> <tr> <td>A</td> <td>12%</td> <td>17%</td> <td>575</td> <td>565</td> </tr> <tr> <td>A&minus;</td> <td>14%</td> <td>17%</td> <td>546</td> <td>538</td> </tr> <tr> <td>B</td> <td>52%</td> <td>47%</td> <td>486</td> <td>479</td> </tr> <tr> <td>C</td> <td>17%</td> <td>11%</td> <td>434</td> <td>424</td> </tr> <tr> <td>All grades</td> <td>100%</td> <td>100%</td> <td>501</td> <td>516</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small two-hrules vert-top" id="tabSAT"> <tbody> <tr> <td class="bold" rowspan="2">Grade Point <br /> Average (GPA)</td> <td class="bold" colspan="2">Distribution of Grades</td> <td class="bold" colspan="2">Verbal SAT scores</td> </tr> <tr class="rule-below"> <td class="bold">1992</td> <td class="bold">2002</td> <td class="bold">1992</td> <td class="bold">2002</td> </tr> <tr> <td>A+</td> <td>5%</td> <td>7%</td> <td>619</td> <td>607</td> </tr> <tr> <td>A</td> <td>12%</td> <td>17%</td> <td>575</td> <td>565</td> </tr> <tr> <td>A&minus;</td> <td>14%</td> <td>17%</td> <td>546</td> <td>538</td> </tr> <tr> <td>B</td> <td>52%</td> <td>47%</td> <td>486</td> <td>479</td> </tr> <tr> <td>C</td> <td>17%</td> <td>11%</td> <td>434</td> <td>424</td> </tr> <tr> <td>All grades</td> <td>100%</td> <td>100%</td> <td>501</td> <td>516</td> </tr> </tbody> </table>
 
 *Table 4:* Verbal SAT score data for American high schools, taken from Rinott & Tam (2003).
 
@@ -422,7 +422,7 @@ Finally, we would like to highlight connections between Simpson’s Paradox and 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-simpson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-simpson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-simpson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-simpson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-simpson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-simpson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-simpson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-simpson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

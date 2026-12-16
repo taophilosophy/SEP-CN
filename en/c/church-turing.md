@@ -11,9 +11,9 @@ The Church-Turing thesis (or Turing-Church thesis) is a fundamental claim in the
 The Church-Turing thesis concerns the concept of an *effective* or *systematic* or *mechanical* method, as used in logic, mathematics and computer science. “Effective” and its synonyms “systematic” and “mechanical” are terms of art in these disciplines: they do not carry their everyday meaning. A method, or procedure, $M$, for achieving some desired result is called “effective” (or “systematic” or “mechanical”) just in case:
 
 1. $M$ is set out in terms of a finite number of exact instructions (each instruction being expressed by means of a finite number of symbols);
-2. $M$ will, if carried out without error, produce the desired result in a finite number of steps;
-3. $M$ can (in practice or in principle) be carried out by a human being unaided by any machinery except paper and pencil;
-4. $M$ demands no insight, intuition, or ingenuity, on the part of the human being carrying out the method.
+1. $M$ will, if carried out without error, produce the desired result in a finite number of steps;
+1. $M$ can (in practice or in principle) be carried out by a human being unaided by any machinery except paper and pencil;
+1. $M$ demands no insight, intuition, or ingenuity, on the part of the human being carrying out the method.
 
 A well-known example of an effective method is the truth-table test for tautologousness. In principle, a human being who works by rote could apply this test successfully to any formula of the propositional calculus—given sufficient time, tenacity, paper, and pencils (although in practice the test is unworkable for any formula containing more than a few propositional variables).
 
@@ -118,7 +118,7 @@ One way in which Turing’s and Church’s approaches differed was that Turing�
 A greater difference lay in the profound significance of Turing’s approach for the emerging science of automatic computation. Church’s approach did not mention computing machinery, whereas Turing’s introduced the “Turing machine” (as Church dubbed it in his 1937a review of Turing’s 1936 paper)[^church-1937a][^church-1936][^turing-1936]. Turing’s paper also introduced what he called the “universal computing machine”. Now known as the universal Turing machine, this is Turing’s all-purpose computing machine. The universal machine is able to emulate the behavior of any single-purpose Turing machine, i.e., any Turing machine set up to solve one particular problem. The universal machine does this by means of storing a description of the other machine on its tape, in the form of a finite list of instructions (a computer program, in modern terms). By following suitable instructions, the universal machine can carry out any and every effective procedure, assuming Turing’s thesis is true. The functional parts of the abstract universal machine are:
 
 1. the memory in which instructions and data are stored, and
-2. the instruction-reading-and-obeying control mechanism.
+1. the instruction-reading-and-obeying control mechanism.
 
 In that respect, the universal Turing machine is a bare-bones logical model of almost every modern electronic digital computer.
 
@@ -323,10 +323,10 @@ By 1936, Post had arrived independently at an analysis of effectiveness that was
 The problem solver worked in accordance with “a fixed unalterable set of directions” and could perform a small number of “primitive acts” (Post 1936: 103)[^post-1936], namely:
 
 1. determine whether the box that is presently occupied is marked or not;
-2. erase any mark in the box that is presently occupied;
-3. mark the box that is presently occupied if it is unmarked;
-4. move to the box to the right of the present position; and
-5. move to the box to the left of the present position.
+1. erase any mark in the box that is presently occupied;
+1. mark the box that is presently occupied if it is unmarked;
+1. move to the box to the right of the present position; and
+1. move to the box to the left of the present position.
 
 Post’s paper was submitted for publication in October 1936, some five months after Turing’s. It contained no analog of Turing’s universal computing machine, and nor did it anticipate Church’s and Turing’s result that the *Entscheidungsproblem* is unsolvable. Curiously, though, Post had achieved far more than he let on in his 1936 paper. In an article subtitled “Account of an Anticipation”, published in 1965 but written in about 1941, he explained that during the early 1920s he had devised a system—he called it the “complete normal system”, because “in a way, it contains all normal systems”—and this, he said, “correspond[ed]” to Turing’s universal machine (Post 1965: 412)[^post-1965]. Furthermore, he argued during the same period that the decision problem is unsolvable in the case of his “normal systems” (1965: 405ff). But it seems he did not extend this argument to anticipate the Church-Turing result that the decision problem for the predicate calculus is unsolvable (1965: 407).
 
@@ -441,34 +441,34 @@ In outline, argument I runs as follows: Given that human computation has *these*
 Turing’s list of the essential features of human computation is as follows (Turing 1936 [2004: 75–76])[^turing-1936]:
 
 1. Computers write symbols on two-dimensional sheets of paper, which may be considered to be (or may actually be) divided up into squares, each square containing no more than a single individual symbol.
-2. The computer is not able to recognize, or print, more than a finite number of different types of individual symbol.
-3. The computer is not able to observe an unlimited number of squares all at once—if he or she wishes to observe more squares than can be taken in at one time, then successive observations must be made. (Say the maximum number of squares the computer can observe at any one moment is $B$, where $B$ is some positive integer.)
-4. When the computer makes a fresh observation in order to view more squares, none of the newly observed squares will be more than a certain fixed distance away from the nearest previously observed square. (Say this fixed distance consists of $L$ squares, where $L$ is some positive integer.)
-5. In order to alter a symbol (e.g., to replace it by a different symbol), the computer needs to be actually observing the square containing the symbol.
-6. The computer’s behavior at any moment is determined by the symbols that he or she is observing and his or her “state of mind” at that moment. Moreover, the computer’s state of mind at any given moment, together with the symbols he or she is observing at that moment, determine the computer’s state of mind at the next moment.
-7. The number of states of mind that need to be taken into account when describing the computer’s behavior is finite.
-8. The operations the computer performs can be split up into elementary operations. These are so simple that no more than one symbol is altered in a single elementary operation.
-9. All elementary operations are of one or other of the following forms:
-10. A change of state of mind.
-11. A change of observed squares, together with a possible change of state of mind.
-12. A change of symbol, together with a possible change of state of mind.
+1. The computer is not able to recognize, or print, more than a finite number of different types of individual symbol.
+1. The computer is not able to observe an unlimited number of squares all at once—if he or she wishes to observe more squares than can be taken in at one time, then successive observations must be made. (Say the maximum number of squares the computer can observe at any one moment is $B$, where $B$ is some positive integer.)
+1. When the computer makes a fresh observation in order to view more squares, none of the newly observed squares will be more than a certain fixed distance away from the nearest previously observed square. (Say this fixed distance consists of $L$ squares, where $L$ is some positive integer.)
+1. In order to alter a symbol (e.g., to replace it by a different symbol), the computer needs to be actually observing the square containing the symbol.
+1. The computer’s behavior at any moment is determined by the symbols that he or she is observing and his or her “state of mind” at that moment. Moreover, the computer’s state of mind at any given moment, together with the symbols he or she is observing at that moment, determine the computer’s state of mind at the next moment.
+1. The number of states of mind that need to be taken into account when describing the computer’s behavior is finite.
+1. The operations the computer performs can be split up into elementary operations. These are so simple that no more than one symbol is altered in a single elementary operation.
+1. All elementary operations are of one or other of the following forms:
+1. A change of state of mind.
+1. A change of observed squares, together with a possible change of state of mind.
+1. A change of symbol, together with a possible change of state of mind.
 
 #### 4.3.2 Next step: $B$-$L$-type Turing machines
 
 The next step of argument I is to establish that if human computation has those and only those essential features, then, whatever human computation is specified, a Turing machine can be designed to perform the computation. In order to show this, Turing introduced a modified form of Turing machine, which can be called a “$B$-$L$-type” Turing machine. A $B$-$L$-type Turing machine has much in common with an ordinary Turing machine:
 
 1. A $B$-$L$-type Turing machine consists of a scanner and a one-dimensional paper tape; the tape is divided into squares.
-2. The scanner contains mechanisms that enable it to move the tape to the left or right.
-3. The scanner’s mechanisms also enable it recognize, delete, and print symbols.
-4. The scanner is able to recognize and print only a finite number of different types of individual symbol.
-5. At any moment, the control mechanism of the scanner will be in any one of a finite number of internal states. Turing terms these “$m$-configurations”. He included an explanatory remark about $m$-configurations in a summary in French of the central ideas of “On Computable Numbers”: Inside the machine, “levers, wheels, et cetera can be arranged in several ways, called ‘$m$-configurations’”. (The complete summary is translated in Copeland & Fan 2022.)[^copeland-2022]
-6. The machine’s behavior at any moment is determined by its $m$-configuration and the symbols it is observing (i.e., scanning).
-7. The machine’s possible behaviors are limited to moving the tape, deleting the symbol on an observed square, and printing a symbol on an observed square. Each of these behaviors may be accompanied by a change in $m$-configuration.
+1. The scanner contains mechanisms that enable it to move the tape to the left or right.
+1. The scanner’s mechanisms also enable it recognize, delete, and print symbols.
+1. The scanner is able to recognize and print only a finite number of different types of individual symbol.
+1. At any moment, the control mechanism of the scanner will be in any one of a finite number of internal states. Turing terms these “$m$-configurations”. He included an explanatory remark about $m$-configurations in a summary in French of the central ideas of “On Computable Numbers”: Inside the machine, “levers, wheels, et cetera can be arranged in several ways, called ‘$m$-configurations’”. (The complete summary is translated in Copeland & Fan 2022.)[^copeland-2022]
+1. The machine’s behavior at any moment is determined by its $m$-configuration and the symbols it is observing (i.e., scanning).
+1. The machine’s possible behaviors are limited to moving the tape, deleting the symbol on an observed square, and printing a symbol on an observed square. Each of these behaviors may be accompanied by a change in $m$-configuration.
 
 Moving on now to the differences between ordinary Turing machines and $B$-$L$-type machines:
 
 1. The scanner of a $B$-$L$-type machine can observe up to $B$ squares at once; whereas the scanner of an ordinary Turing machine can observe only a single square of the tape at any one moment. A Turing machine that is able to survey a sequence of squares all at once like this is sometimes known by the (perhaps inelegant) term “string machine”.
-2. The scanner of a $B$-$L$-type machine can, in a single operation, move the tape up to $L$ squares at once (to the left or right of any one of the immediately previously observed squares); whereas the scanner of an ordinary machine can move the tape by only one square in a single elementary operation.
+1. The scanner of a $B$-$L$-type machine can, in a single operation, move the tape up to $L$ squares at once (to the left or right of any one of the immediately previously observed squares); whereas the scanner of an ordinary machine can move the tape by only one square in a single elementary operation.
 
 Returning to the argument, Turing asserted that, given his account 1–9 of the essential features of human computation, a $B$-$L$-type machine can “do the work” of any human computer (1936: 77). This is because the $B$-$L$-type machine either duplicates or can simulate each of features 1–9. Let us take these features in turn.
 
@@ -848,7 +848,7 @@ The Németi relativistic computer makes use of gravitational time-dilation effec
 According to Gandy,
 
 1. “A discrete deterministic mechanical device satisfies principles I-IV” (he called this “Thesis P”; Gandy 1980: 126)[^gandy-1980], and
-2. “What can be calculated by a device satisfying principles I-IV is computable” (he labelled this “Theorem”).
+1. “What can be calculated by a device satisfying principles I-IV is computable” (he labelled this “Theorem”).
 
 1 and 2 together yield: *What can be calculated by a discrete deterministic mechanical device is (Turing-machine) computable*.
 
@@ -980,7 +980,7 @@ Notwithstanding Church’s efforts to inject additional physical realism into th
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=church-turing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/church-turing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=church-turing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/church-turing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=church-turing" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/church-turing/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=church-turing&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/church-turing/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -33,12 +33,12 @@ Zermelo's system was based on the presupposition that
 Given this, the one fundamental relation is that of set membership, ‘ε’ , which allows one to state that an object *a* belongs to, or is in, a set *b*, written ‘*a* ε *b*’.[^note-4] Zermelo then laid down seven axioms which give a partial description of what is to be found in *B*. These can be described as follows:
 
 1. *Extensionality* This says roughly that sets are determined by the elements they contain.
-2. *Axiom of Elementary Sets* This asserts (a) the existence of a set which contains no members (denoted ‘0’ by Zermelo, now commonly denoted by ‘∅’); (b) the existence, for any object *a*, of the singleton set {*a*} which has *a* as its sole member; and (c) the existence, for any two objects *a*, *b*, of the unordered pair {*a*, *b*}, which has just *a*, *b* as its members.
-3. *Separation* (*Aussonderungsaxiom*) This asserts that, for any given set *a*, and any given ‘definite’ property of elements in 𝔅 (more on this below), one can ‘separate’ out from *a* as a set just those elements which satisfy the given property.
-4. *Power Set* This says that for any set, the collection of all subsets of that set is also a set.
-5. *Union* This says that for any set, the collection of the members of the members of that set also forms a set.
-6. *Choice* This says that for any set of pairwise disjoint, non-empty sets, there exists a set (which is a subset of the union set to which the given set gives rise) which contains exactly one member from each member of the given set.
-7. *Infinity* This final axiom asserts the existence of an infinitely large set which contains the empty set, and for each set *a* that it contains, also contains the set {*a*}. (Thus, this infinite set must contain ∅, {∅}, {{∅}}, ….)
+1. *Axiom of Elementary Sets* This asserts (a) the existence of a set which contains no members (denoted ‘0’ by Zermelo, now commonly denoted by ‘∅’); (b) the existence, for any object *a*, of the singleton set {*a*} which has *a* as its sole member; and (c) the existence, for any two objects *a*, *b*, of the unordered pair {*a*, *b*}, which has just *a*, *b* as its members.
+1. *Separation* (*Aussonderungsaxiom*) This asserts that, for any given set *a*, and any given ‘definite’ property of elements in 𝔅 (more on this below), one can ‘separate’ out from *a* as a set just those elements which satisfy the given property.
+1. *Power Set* This says that for any set, the collection of all subsets of that set is also a set.
+1. *Union* This says that for any set, the collection of the members of the members of that set also forms a set.
+1. *Choice* This says that for any set of pairwise disjoint, non-empty sets, there exists a set (which is a subset of the union set to which the given set gives rise) which contains exactly one member from each member of the given set.
+1. *Infinity* This final axiom asserts the existence of an infinitely large set which contains the empty set, and for each set *a* that it contains, also contains the set {*a*}. (Thus, this infinite set must contain ∅, {∅}, {{∅}}, ….)
 
 With the inclusion of this last, Zermelo explicitly rejects any attempt to *prove* the existence of an infinite collection from other principles, as we find in Dedekind (1888: §66), or in Frege via the establishment of what is known as ‘Hume's Principle’.
 
@@ -75,10 +75,10 @@ Hilbert's early work on the axiomatic method is an important part of the context
 First, Hilbert adopted the view that a mature presentation of a mathematical theory must be given axiomatically. This, he claims, requires several things:
 
 1. The postulation of the existence of a domain, of a ‘system (or systems) of things’.
-2. The insistence, however, that nothing is known about those things except what is expressed in, or can be derived from, a finite list of axioms.
-3. The requirement, along with this, of finite proofs, which begin with axioms and proceed from these to a conclusion by a ‘finite number of inferences’ (i.e., acceptable inferential steps).
-4. The rather imprecise notion of the ‘completeness’ of the axiomatisation, which involves, loosely, showing that the axioms can prove all that they ‘ought’ to prove.
-5. The provision of a consistency proof for these axioms, showing that no contradiction is derivable by a proof constructed in the system given.
+1. The insistence, however, that nothing is known about those things except what is expressed in, or can be derived from, a finite list of axioms.
+1. The requirement, along with this, of finite proofs, which begin with axioms and proceed from these to a conclusion by a ‘finite number of inferences’ (i.e., acceptable inferential steps).
+1. The rather imprecise notion of the ‘completeness’ of the axiomatisation, which involves, loosely, showing that the axioms can prove all that they ‘ought’ to prove.
+1. The provision of a consistency proof for these axioms, showing that no contradiction is derivable by a proof constructed in the system given.
 
 For one thing, Hilbert was very clear (especially in his unpublished lectures on geometry: see Hallett and Majer 2004)[^hallett-2004] that, although a domain is asserted to ‘exist’, all that is known about the objects in the domain is what is given to us by the axioms and what can be derived from these through ‘finite proof’. In other words, while a domain is postulated, nothing is taken to be known about the things in it independently of the axioms laid down and what they entail. The basic example was given by geometrical systems of points, lines and planes; although the geometrical domain is made up of these things, nothing can be assumed known about them (in particular no ‘intuitive’ geometrical knowledge from whatever source) other than what is given in the axioms or which can be derived from them by legitimate inference. (The axioms themselves might sum up, or be derived from, ‘intuitive’ knowledge, but that is a different matter. And even here it is important that we can detach the axioms from their intuitive meanings.)
 
@@ -193,8 +193,8 @@ It is not clear from this whether he thinks of the choice principle as a ‘law 
 There were three central objections.
 
 1. Objections to the Choice Principle.
-2. Objections to Zermelo's general operation with sets, especially well-orderings.
-3. Objections to impredicative definitions.
+1. Objections to Zermelo's general operation with sets, especially well-orderings.
+1. Objections to impredicative definitions.
 
 Let us briefly deal with these.
 
@@ -243,8 +243,8 @@ What axioms governing set-existence does Zermelo rely on in Zermelo (1908a)[^zer
 Zermelo's system, although it forms the root of all modern axiomatisations of set theory, initially faced various difficulties. These were:
 
 1. Problems with the Axiom of Choice.
-2. Problem with the formulation of the Separation Axiom.
-3. Problems of ‘completeness’, one of Hilbert's important desiderata on the adequacy of an axiom system. Specifically, there were problems representing ordinary mathematics purely set-theoretically, and also problems representing fully the transfinite extension of mathematics which Cantor had pioneered.
+1. Problem with the formulation of the Separation Axiom.
+1. Problems of ‘completeness’, one of Hilbert's important desiderata on the adequacy of an axiom system. Specifically, there were problems representing ordinary mathematics purely set-theoretically, and also problems representing fully the transfinite extension of mathematics which Cantor had pioneered.
 
 The problems concerning the Axiom of Choice were discussed above; we now discuss the difficulties with the formulation of Separation and those of ‘completeness’.
 

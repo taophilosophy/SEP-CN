@@ -35,8 +35,8 @@ The conceptual question of what we *mean* by supererogation and the substantive 
 J.O. Urmson opened the contemporary discussion of supererogation (although hardly mentioning the term itself!) by challenging the traditional threefold classification of moral action: the obligatory, the permitted (or indifferent) and the prohibited (Urmson 1958)[^urmson-1958]. A more general schema of this classification runs thus (Chisholm 1963)[^chisholm-1963]:
 
 1. actions that are good to do and bad not to do
-2. actions that are neither good to do nor bad not to do
-3. actions that are bad to do and good not to do
+1. actions that are neither good to do nor bad not to do
+1. actions that are bad to do and good not to do
 
 Urmson argued that a morally significant class of actions, to which he referred as saintly and heroic (such as throwing oneself on an exploding hand grenade in order to save the lives of others), does not fall under any of these categories. He referred to this class as praiseworthy though non-obligatory acts, or in terms of the above general schema as
 
@@ -75,8 +75,8 @@ The modern debate whether there actually are supererogatory acts has lost its tr
 The views about the possibility and value of supererogatory acts can be grouped under three categories:
 
 1. Anti-supererogationism: since all morally good action is obligatory, there cannot be a separate class of morally good action the omission of which is not wrong.
-2. Qualified supererogationism: there are actions which lie beyond the call of duty, but their value is derived from their being hypothetical duties, subjective duties, duties from which one may be excused, that is, duties in a weaker sense.
-3. Unqualified supererogationism: supererogatory actions lie entirely and without qualification beyond the requirements of morality and that is the source of their unique value.
+1. Qualified supererogationism: there are actions which lie beyond the call of duty, but their value is derived from their being hypothetical duties, subjective duties, duties from which one may be excused, that is, duties in a weaker sense.
+1. Unqualified supererogationism: supererogatory actions lie entirely and without qualification beyond the requirements of morality and that is the source of their unique value.
 
 Like any classification, this one is somewhat artificial and arbitrary. Some particular views of supererogation cannot be easily and neatly subsumed under one of its categories. The distinction between (1) and (2) hinges on the nature of the relevant “qualification”: even the rigorous deniers of supererogation are willing to accept some form of excuse for not engaging in particularly difficult or demanding moral action, and qualified supererogationists may often admit that a heroic action is obligatory even if it is unrealistic for society to expect individuals to perform it. The borderline between (2) and (3) is also often vague, since when one tries to explain what makes a class of actions supererogatory, in the unqualified sense of being fully optional, one is often drawn back to the difficulty or risk in performing it, to the particular personal virtue required to do so, or in general terms to certain qualifying conditions which justify leaving them beyond the demands of morality.
 
@@ -182,7 +182,7 @@ These complications and possible extensions of the category of the supererogator
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=supererogation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/supererogation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=supererogation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/supererogation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=supererogation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/supererogation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=supererogation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/supererogation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

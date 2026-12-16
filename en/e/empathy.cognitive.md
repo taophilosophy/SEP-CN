@@ -13,9 +13,9 @@ Besides a growing interest in person perception among psychologists in the 1950s
 If empathy is central for the success of therapy, as Rogers claims, then it would be good if one could rank the applicants for the counseling profession according to their empathic abilities. Early attempts to test empathic accuracy in the above sense have, however, encountered a number of methodological problems that—once recognized—seriously discredited this research tradition for a while (Davis 1994). Dymond’s (1949) influential “scale for rating empathic ability” can be used to illustrate this fact. (For other methods of measuring empathic accuracy see Taft 1955, Davis and Kraus 1997). Dymond defined empathy in the tradition of Rogers as the “imaginative transposing of oneself into the thinking, feeling, and acting of another person and so structuring the world as he does” (1949, 127). He then proposed to test empathic ability by measuring the degree of correspondence between a person *A* and a person *B*’s ratings of each other on six personality traits—such as self-confidence, superior-inferior, selfish-unselfish, friendly-unfriendly, leader-follower, and sense of humor—after a short time of interacting with each other. More specifically, empathic ability is measured through a questionnaire that asked both persons
 
 1. to rate themselves on those personality traits,
-2. to rate the other as they see them,
-3. to estimate from their perspective of how the other would rate himself,
-4. and to rate themselves according to how they think the other would rate them.
+1. to rate the other as they see them,
+1. to estimate from their perspective of how the other would rate himself,
+1. and to rate themselves according to how they think the other would rate them.
 
 Person’s *A* empathic ability is then determined by the degree to which *A*’s answers to (iii) and (iv) corresponds to *B*’s answer to (i) and (ii). The less *A*’s answers diverge from *B*’s, the higher one judges *A*’s empathic ability and accuracy.
 

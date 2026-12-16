@@ -26,7 +26,7 @@ A game in strategic form represents a situation in which all the players make a 
 
 Figure 1 is an example of a game in strategic form. There are two players, Ann and Bob, and each has two available actions: $N = \{{\textrm{Ann}}, {\textrm{Bob}}\}$, $S_{{\textrm{Ann}}} = \{u, d\}$ and $S_{{\textrm{Bob}}} = \{l, r\}$. The players’ utilities $u_{{\textrm{Ann}}}$ and $u_{{\textrm{Bob}}}$ are displayed in the cells of the matrix (the first number in the tuple is Ann’s utility and the second number is Bob’s utility). If Bob chooses $l$, for instance, Ann prefers the outcome she would get by choosing $u$ to the one she would get by choosing $d$ since $u_{{\textrm{Ann}}}(u,l) > u_{{\textrm{Ann}}}(d,l)$, but this preference is reversed if Bob chooses $r$. In the game in Figure 1, there are 4 outcomes of the game corresponding to the 4 different strategy profiles $\{(u,l), (u, r), (d, l), (d,r)\}$ (represented by each of the 4 cells in the matrix displayed in Figure 1).
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 1:* A coordination game
 
@@ -159,7 +159,7 @@ Partitions (or equivalence relations) are intended to represent the players’ *
 
 To illustrate an epistemic model of a game, consider the following coordination game between Ann (*a*) and Bob (*b*).
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>b</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>a</em></th> <th><em>u</em></th> <td>3,3</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>b</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>a</em></th> <th><em>u</em></th> <td>3,3</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 4:* A strategic coordination game between two players *a* and *b*.
 
@@ -211,7 +211,7 @@ The plausibility ordering not only describes the players’ beliefs, but also ho
 
 $${\textit{Max}}_{\succeq_i}(E)=\{v\in W\ |\ v\succeq_i w \text{ for all \(w\in E\) }\}$$
 
-denote the set of maximal elements of $E$ according to $\succeq_i$. Second, the plausibility relation $\succeq_i$ can be lifted to subsets of $W$ as follows: $X\succeq_i Y\text{ if, and only if, \(x\succeq_i y$ for all $x\in X$ and $y\in Y$.}\\)
+denote the set of maximal elements of $E$ according to $\succeq_i$. Second, the plausibility relation $\succeq_i$ can be lifted to subsets of $W$ as follows: $X\succeq_i Y\text{ if, and only if, \(x\succeq_i y\) for all \(x\in X\) and \(y\in Y\).}$
 
 * *Belief:* For any event $E\subseteq W$, let $B_i(E)=\{w \mid {\textit{Max}}_{\succeq_i}(\Pi_i(w))\subseteq E\}$ This is the usual notion of belief which satisfies the standard properties discussed above (e.g., consistency and positive and negative introspection).
 * *Robust Belief:* For any event $E\subseteq W$, let $\textit{RB}_i(E)=\{w \mid v\in E, \mbox{ for all } v \mbox{ with } v \succeq_i w\}$ So, $E$ is robustly believed if it is true in all worlds at least as plausible then the current world. This stronger notion of belief has also been called *certainty* by some authors (cf. Leyton-Brown & Shoham 2008: sec. 13.7)[^leyton-brown-2008].
@@ -283,7 +283,7 @@ where $u(\sigma(w)_i, s_{-i})$ is the utility assigned to the strategy profile $
 
 $$\sum_{s_{-i} \in S_{-i}} p_i^w([s_{-i}])u_i(\sigma(w)_i, s_{-i})\ge\sum_{s_{-i} \in S_{-i}} p_i^w([s_{-i}])u_i(s', s_{-i}) $$
 
-Then, for each $i\in N$, the event ${\mathsf{Rat}}_i = \{w \mid \mbox{ \(i$ is rational in state } w\\}\\) is the event that player $i$ is rational, and ${\mathsf{Rat}}=\bigcap_{i\in N } {\mathsf{Rat}}_i$ is the event that all players are rational.
+Then, for each $i\in N$, the event ${\mathsf{Rat}}_i = \{w \mid \mbox{ \(i\) is rational in state } w\}$ is the event that player $i$ is rational, and ${\mathsf{Rat}}=\bigcap_{i\in N } {\mathsf{Rat}}_i$ is the event that all players are rational.
 
 To illustrate the above definitions, consider the epistemic-probability model depicted in Figure 7 for the game depicted in Figure 4. The profile $(u, r)$ corresponds to the following events:
 
@@ -366,13 +366,13 @@ Consider the initial example of the coordination game between Ann (*a*) and Bob 
 
 A convenient way to represent these functions is as follows:
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_{1})$</th> <th>$t'_1$</th> <td>1</td> <td>0</td> </tr> <tr> <th>$t'_2$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_{1})$</th> <th>$t'_1$</th> <td>1</td> <td>0</td> </tr> <tr> <th>$t'_2$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_{2})$</th> <th>$t'_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$t'_2$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_{2})$</th> <th>$t'_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$t'_2$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(t'_{1})$</th> <th>$t_1$</th> <td>1</td> <td>0</td> </tr> <tr> <th>$t_2$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(t'_{1})$</th> <th>$t_1$</th> <td>1</td> <td>0</td> </tr> <tr> <th>$t_2$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(t'_{2})$</th> <th>$t_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$t_2$</th> <td>0</td> <td>1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(t'_{2})$</th> <th>$t_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$t_2$</th> <td>0</td> <td>1</td> </tr> </tbody> </table>
 
 *Figure 8*
 
@@ -410,13 +410,13 @@ Types and their associated image under $\lambda_i$ encode the players’ hierarc
 
 Returning again to our running example games where Ann (*a*) has two available actions $\{u,d\}$ and Bob (*b*) has two available actions $\{l,r\}$. Suppose that there is one type for Ann $T_a=\{t_1\}$ and two types for Bob $T_b=\{t_1', t'_2\}$ with the definition of $\lambda_a$ and $\lambda_b$ given in the following matrices:
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_1)$</th> <th>$t^\prime_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$t^\prime_2$</th> <td>0.4</td> <td>0.1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_a(t_1)$</th> <th>$t^\prime_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$t^\prime_2$</th> <td>0.4</td> <td>0.1</td> </tr> </tbody> </table>
 
 *Figure 9:* Ann’s beliefs about Bob
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$\lambda_b(t^\prime_1)$</th> <th>$t_1$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$\lambda_b(t^\prime_1)$</th> <th>$t_1$</th> <td>1</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$\lambda_b(t^\prime_2)$</th> <th>$t_1$</th> <td>0.2</td> <td>0.8</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$\lambda_b(t^\prime_2)$</th> <th>$t_1$</th> <td>0.2</td> <td>0.8</td> </tr> </tbody> </table>
 
 *Figure 10:* Bob’s belief about Ann
 
@@ -617,21 +617,21 @@ Common belief of rationality has long been used as an informal explanation of th
 
 For example, consider the following strategic game:
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="3">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <td><em>l</em></td> <td><em>c</em></td> <td><em>r</em></td> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="3">Ann</th> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> <td>1,0</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> <td>4,0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="3">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <td><em>l</em></td> <td><em>c</em></td> <td><em>r</em></td> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="3">Ann</th> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> <td>1,0</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> <td>4,0</td> </tr> </tbody> </table>
 
 *Figure 12*
 
 Strategy $r$ is strictly dominated by $l$ for Bob. Once $r$ is removed from the game, $z$ becomes strictly dominated for Ann. Thus, $\{(x,l), (x,c), (y,l), (y,c)\}$ are iteratively undominated. That is, iteratively removing strictly dominated strategies generates the following sequence of games:
 
-<table> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> <td>1,0</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> <td>4,0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> <td>0,0</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> <td>1,0</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> <td>4,0</td> </tr> </tbody> </table>
 
 $\ \rightarrowtail\ $
 
-<table> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> </tr> <tr> <th><em>z</em></th> <td>0,4</td> <td>0,0</td> </tr> </tbody> </table>
 
 $\ \rightarrowtail\ $
 
-<table> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th><em>x</em></th> <td>3,3</td> <td>1,1</td> </tr> <tr> <th><em>y</em></th> <td>1,1</td> <td>3,3</td> </tr> </tbody> </table>
 
 *Figure 13*
 
@@ -641,15 +641,15 @@ $${\mathcal T}=\langle (T_a, T_b), (\lambda_a,\lambda_b), S\rangle,$$
 
 where $N=\{a, b\}$ is the set of players (*a* for Ann and *b* for Bob) and $S$ is the set of strategy profiles in the game depicted in Figure 12. Suppose that there are two types for Ann $(T_a=\{a_1, a_2\})$ and three types for Bob $(T_b=\{b_1, b_2, b_3\})$. The type functions $\lambda_a$ and $\lambda_b$ are defined as follows:
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">$\lambda_a(a_1)$</th> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">$\lambda_a(a_1)$</th> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">$\lambda_a(a_2)$</th> <th>$b_1$</th> <td>0</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> <td>0.5</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>c</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">$\lambda_a(a_2)$</th> <th>$b_1$</th> <td>0</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> <td>0.5</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_1)$</th> <th>$a_1$</th> <td>0.5</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_1)$</th> <th>$a_1$</th> <td>0.5</td> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_2)$</th> <th>$a_1$</th> <td>0.25</td> <td>0.25</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0.25</td> <td>0.25</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_2)$</th> <th>$a_1$</th> <td>0.25</td> <td>0.25</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0.25</td> <td>0.25</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_3)$</th> <th>$a_1$</th> <td>0.5</td> <td>0</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>x</em></th> <th><em>y</em></th> <th><em>z</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">$\lambda_b(b_3)$</th> <th>$a_1$</th> <td>0.5</td> <td>0</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
 *Figure 14*
 
@@ -692,7 +692,7 @@ See Friedenberg & Keisler (2021) for the strongest version of the above result. 
 
 There are two crucial assumptions needed for the proof of Lemma 3.2. The first assumption is that the players believe that their choices are *independent*. It is well-known that it may be rational to choose a strictly-dominated act when there is *act-state dependence* (cf. Schervish, Seidenfeld, & Kadane 1990)[^schervish-1990]. To illustrate, consider the so-called Prisoner’s Dilemma depicted in Figure 15 (see S. Kuhn 1997 [2019] for a complete discussion of the Prisoner’s Dilemma)[^kuhn-1997].
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>c</em></th> <th><em>d</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>c</em></th> <td>3,3</td> <td>0,4</td> </tr> <tr> <th><em>d</em></th> <td>4,0</td> <td>1,1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>c</em></th> <th><em>d</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>c</em></th> <td>3,3</td> <td>0,4</td> </tr> <tr> <th><em>d</em></th> <td>4,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 15:* A Prisoner’s Dilemma
 
@@ -700,11 +700,11 @@ In the Prisoner’s Dilemma, $c$ is strictly dominated by $d$ for both players. 
 
 The second assumption needed for the proof of Lemma 3.2 involves games with more than two players. With three or more players, Lemma 3.2 only holds if it is possible for the players to believe that the choices of the *other* players *are* correlated (Brandenburger & Dekel 1987; Brandenburger & Friedenberg 2008)[^brandenburger-1987][^brandenburger-2008][^brandenburger-2008-2]. The following example from Brandenburger & Friedenberg (2008) illustrates this point. Consider the following three person game where Ann’s strategies are $S_a=\{u,d\}$, Bob’s strategies are $S_b=\{l,r\}$ and Charles’ strategies are $S_c=\{x,y,z\}$ and their respective preferences for each outcome are given in the corresponding cell (where Ann’s utility is the number in the first component, Bob’s utility is the number in the second component, and Charles’ utility is the number in the third component):
 
-<table> <caption>$x$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,3</td> <td>1,0,3</td> </tr> <tr> <th><em>d</em></th> <td>0,1,0</td> <td>0,0,0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$x$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,3</td> <td>1,0,3</td> </tr> <tr> <th><em>d</em></th> <td>0,1,0</td> <td>0,0,0</td> </tr> </tbody> </table>
 
-<table> <caption>$y$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,2</td> <td>1,0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,1,0</td> <td>1,1,2</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$y$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,2</td> <td>1,0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,1,0</td> <td>1,1,2</td> </tr> </tbody> </table>
 
-<table> <caption>$z$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,0</td> <td>1,0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,1,3</td> <td>0,0,3</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$z$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th><em>u</em></th> <td>1,1,0</td> <td>1,0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,1,3</td> <td>0,0,3</td> </tr> </tbody> </table>
 
 *Figure 16*
 
@@ -888,23 +888,23 @@ A **Nash equilibrium** is a strategy profile in which no player has an incentive
 
 Many authors have observed that equilibrium play involve the players having *correct* beliefs about, or even knowledge of the *choices* of the others, and not necessarily about their rationality. Early statements of this observation can be found in Armbruster & Böge (1979), Spohn (1982)[^spohn-1982], and Tan & Werlang (1988). A well-known statement of this result is from Aumann & Brandenburger (1995). Before stating their result, we discuss an example that illustrates the key ideas. Consider the following coordination game, often called “HiLo” game.
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>B</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>A</em></th> <th><em>u</em></th> <td>2,2</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>B</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>A</em></th> <th><em>u</em></th> <td>2,2</td> <td>0,0</td> </tr> <tr> <th><em>d</em></th> <td>0,0</td> <td>1,1</td> </tr> </tbody> </table>
 
 *Figure 19*
 
 The game has two pure-strategy Nash equilibria: $(u,l)$ and $(d,r)$, where $(u, l)$ Parteo-dominates $(d, r)$ (both players strictly prefer the outcome $(u,l)$ to the outcome $(d, r)$). There is also a mixed-strategy equilibrium where *a* and *b* play, respectively, $u$ and $l$ with probability 1/3 (we denote this mixed-strategy for *a* by $(1/3u, 2/3d)$ and for *b* by $(1/3l, 2/3r)$). Suppose that ${\mathcal T}$ is a type space for the game with three types for each player $T_A=\{a_1,a_2, a_3\}$ and $T_B=\{b_1,b_2,b_3\}$ with the following type functions:
 
-<table> <caption>$\lambda_A(a_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$\lambda_A(a_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0.5</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <caption>$\lambda_A(a_2)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$\lambda_A(a_2)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
-<table> <caption>$\lambda_A(a_3)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$\lambda_A(a_3)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody> <tr> <th>$b_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$b_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$b_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
-<table> <caption>$\lambda_B(b_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$\lambda_B(b_1)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
-<table> <caption>$\lambda_B(b_2)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$\lambda_B(b_2)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0.5</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
-<table> <caption>$\lambda_B(b_3)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense inner-boxTH vert-mid shortcap-plain"> <caption>$\lambda_B(b_3)$</caption> <thead> <tr> <th>&nbsp;</th> <th><em>u</em></th> <th><em>d</em></th> </tr> </thead> <tbody> <tr> <th>$a_1$</th> <td>0</td> <td>0</td> </tr> <tr> <th>$a_2$</th> <td>0</td> <td>0.5</td> </tr> <tr> <th>$a_3$</th> <td>0</td> <td>0.5</td> </tr> </tbody> </table>
 
 *Figure 20*
 
@@ -928,7 +928,7 @@ There is another important lesson to draw from the epistemic characterization of
 
 A seminal result in game theory is that every finite game in strategic form has a Nash equilibrium (Nash 1951)[^nash-1951]. It is crucial for this result to allow players to adopt *mixed* strategies. Indeed, it is not hard to find games in which there are no pure-strategy Nash equilibria. Figure 21 is a well-known example of a *zero-sum* game in which there are no pure-strategy Nash equilibria (this game is called *matching pennies*).
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>B</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>A</em></th> <th><em>u</em></th> <td>1,&minus;1</td> <td>&minus;1,1</td> </tr> <tr> <th><em>d</em></th> <td>&minus;1,1</td> <td>1,&minus;1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><em>B</em></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><em>A</em></th> <th><em>u</em></th> <td>1,&minus;1</td> <td>&minus;1,1</td> </tr> <tr> <th><em>d</em></th> <td>&minus;1,1</td> <td>1,&minus;1</td> </tr> </tbody> </table>
 
 *Figure 21:* The matching pennies game
 
@@ -1000,7 +1000,7 @@ The third difference is that there is no analogue of Observation 3.3 for weak do
 
 Many authors have pointed out that these differences between weak and strict dominance creates a puzzle for the epistemic characterization of iterated removal of weakly dominated strategies (Samuelson 1992; Asheim & Dufwenberg 2003; Brandenburger, Friedenberg & Keisler 2008; Cubitt & Sugden 1994)[^asheim-2003][^brandenburger-2008][^brandenburger-2008-2][^cubitt-1994][^samuelson-1992]. To illustrate the puzzle, consider the following game (Samuelson, 1992)[^samuelson-1992]:
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>1,0</td> </tr> <tr> <th><em>d</em></th> <td>1,0</td> <td>0,1</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered inner-boxTH nocaption vert-mid"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Bob</th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><em>l</em></th> <th><em>r</em></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2">Ann</th> <th><em>u</em></th> <td>1,1</td> <td>1,0</td> </tr> <tr> <th><em>d</em></th> <td>1,0</td> <td>0,1</td> </tr> </tbody> </table>
 
 *Figure 22*: Game from Samuelson (1992)[^samuelson-1992].
 
@@ -1084,7 +1084,7 @@ The reader interested in more extensive coverage of all or some of the topics di
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-game" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemic-game/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemic-game&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemic-game/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemic-game" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemic-game/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemic-game&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemic-game/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

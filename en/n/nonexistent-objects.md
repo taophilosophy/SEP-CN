@@ -57,9 +57,9 @@ From the common sense point of view, negative singular existence statements are 
 One traditional reason that has been given is based on the following assumptions:
 
 1. Only meaningful sentences can be true.
-2. In a meaningful sentence, every constituent of the sentence must be meaningful.
-3. If a singular term is meaningful, then it denotes something.
-4. If a singular term “$b$” denotes something, then “$b$ does not exist” is false.
+1. In a meaningful sentence, every constituent of the sentence must be meaningful.
+1. If a singular term is meaningful, then it denotes something.
+1. If a singular term “$b$” denotes something, then “$b$ does not exist” is false.
 
 Let’s see how these assumptions lead to a problem in light of the negative singular existence sentence “Pegasus does not exist”. If “Pegasus does not exist” is true, then it must be meaningful (by (1) above). If it is meaningful, all of its constituents must be meaningful, including the singular term “Pegasus” (by (2) above). If “Pegasus” is meaningful, then “Pegasus” denotes something (by (3) above). If “Pegasus” denotes something, then “Pegasus does not exist” is false (by (4) above). Thus, the assumption that “Pegasus does not exist” is true leads to the conclusion that this same sentence is false. So if the above premises are correct, it is impossible that “Pegasus does not exist” is true: either “Pegasus” denotes something, in which case “Pegasus does not exist” is false; or “Pegasus” does not denote anything, in which case “Pegasus does not exist” is not even meaningful, let alone true.
 
@@ -105,8 +105,8 @@ Pegasus is a flying horse.
 Like many other sentences of fictional discourse, it appears to fulfill the following three conditions:
 
 1. It has the grammatical structure of a predication, i.e., the structure that is rendered in logical notation by “$Fb$” (where “$F$” stands for a predicate expression—here: “is a flying horse”—and “$b$” stands for a singular term—here: “Pegasus”).
-2. The singular term in subject position is a name for a fictitious object.
-3. It is commonly, and with good reason, taken to be true.
+1. The singular term in subject position is a name for a fictitious object.
+1. It is commonly, and with good reason, taken to be true.
 
 The problem of fictional discourse is closely connected to two logical principles. The first one is well known as “the principle of existential generalization”:
 
@@ -433,11 +433,11 @@ Russell accepted this reply but forged a second objection that could not be dism
 A further paradox seems to arise from the incompleteness of many Meinongian objects:
 
 1. The object *blue* (i.e., $\iota x\forall F(Fx \equiv F = B)$, according to MOT$^o)$ has the property of being blue as its sole property. (Theorem of MOT$^o)$
-2. The object *blue* has exactly one property. (1)
-3. The object *blue* has the property of having exactly one property. (2)
-4. The property of being blue is not identical with the property of having exactly one property.
-5. Thus, *blue* has (at least) two properties, namely the property of being blue and the property of having exactly one property. (1, 3, 4)
-6. Thus, *blue* has exactly one property and *blue* has (at least) two properties. (2, 5)
+1. The object *blue* has exactly one property. (1)
+1. The object *blue* has the property of having exactly one property. (2)
+1. The property of being blue is not identical with the property of having exactly one property.
+1. Thus, *blue* has (at least) two properties, namely the property of being blue and the property of having exactly one property. (1, 3, 4)
+1. Thus, *blue* has exactly one property and *blue* has (at least) two properties. (2, 5)
 
 Furthermore, it seems that many Meinongian objects do not only infringe laws of logic and geometry, but also intuitively plausible principles like “If something is round, it occupies some region in space” and “If something is a mountain, it is accessible to the senses”. It seems that having a particular shape entails occupying a region in space and that being a mountain entails accessibility to the senses (in principle). According to MOT$^o$, the round square is round and the golden mountain is a mountain, but obviously neither the round square nor the golden mountain occupies any region in space and neither of them is accessible to the senses.
 
@@ -452,10 +452,10 @@ There is a diversity of contemporary theories of nonexistent objects, where “t
 Tim Crane (see Crane 2012 and 2013)[^crane-2012][^crane-2013] holds that all of the following claims are true:
 
 1. We can think and talk about nonexistent objects.
-2. Nonexistent objects do not have any kind of being whatsoever.
-3. The sentence “There are nonexistent objects” is true.
-4. Some predications with non-referring singular terms in subject positions are true, e.g.: “Vulcan was a planet postulated by Le Verrier”; “Sherlock Holmes is more famous than any living detective”; “Pegasus is a mythical horse”.
-5. Contrary to what Meinongians think, nonexistent objects do not have all of the properties they are characterized as having. For instance, Pegasus is a not a horse; thus, “Pegasus is a horse” is not true (although “Pegasus is a mythical horse” is). Neither is the round square round.
+1. Nonexistent objects do not have any kind of being whatsoever.
+1. The sentence “There are nonexistent objects” is true.
+1. Some predications with non-referring singular terms in subject positions are true, e.g.: “Vulcan was a planet postulated by Le Verrier”; “Sherlock Holmes is more famous than any living detective”; “Pegasus is a mythical horse”.
+1. Contrary to what Meinongians think, nonexistent objects do not have all of the properties they are characterized as having. For instance, Pegasus is a not a horse; thus, “Pegasus is a horse” is not true (although “Pegasus is a mythical horse” is). Neither is the round square round.
 
 Crane can hold the conjunction of 1 and 2 because he interprets *aboutness* in a non-relational way. He can hold the conjunction of 2 and 3 because he denies that “there are” and its cognates (both in natural and formal languages) are ontologically committing in any way. (For this reason, I call this the de-ontologization strategy.) He can hold the conjunction of 4 and 5 because he endorses a positive free logic, i.e., the view that there may be true as well as false sentences of the form $Fb$, where “$b$” stands for a non-referring singular term.
 
@@ -495,7 +495,7 @@ It is worth noting that the postulation of existence-entailing properties is an 
 
 Proponents of the other worlds strategy reject the nuclear-extranuclear distinction because they find it “difficult to avoid the feeling that the class [of nuclear predicates] has been gerrymandered simply to avoid problems” (Priest 2005, 83)[^priest-2005].
 
-But Priest’s proposal has difficulties of its own.[^note-25] To mention some of them: First, Priest does not give a principled characterization of which properties are existence-entailing and which are not (which looks quite similar to the problem with the nuclear-extranuclear distinction which Priest points out in the above quotation). Second, it remains unclear which properties nonexistent objects have in the actual world (apart from logical properties like being self-identical and intentional properties like being thought of by Priest).[^note-26] Furthermore, Priest’s noneism raises difficult questions about cross-world identity and the ontological status of non-actual worlds. The ontological status of non-actual worlds is far from obvious: they may be taken to be concrete objects (structured sets of physical objects) or abstract objects (sets of sentences, propositions, or states of affairs). (For an elaborate survey of various conceptions of non-actual worlds see the entry on [possible worlds](../p/possible-worlds.md), i.e., Menzel 2014.)[^note-27] Apart from this, it is doubtful whether Priest’s theory provides an adequate account of fictitious objects. Among other things, it does not do justice to the widespread intuition that fictitious objects are *created* by the authors of the stories to which they belong.[^note-28]
+But Priest’s proposal has difficulties of its own.[^note-25] To mention some of them: First, Priest does not give a principled characterization of which properties are existence-entailing and which are not (which looks quite similar to the problem with the nuclear-extranuclear distinction which Priest points out in the above quotation). Second, it remains unclear which properties nonexistent objects have in the actual world (apart from logical properties like being self-identical and intentional properties like being thought of by Priest).[^note-26] Furthermore, Priest’s noneism raises difficult questions about cross-world identity and the ontological status of non-actual worlds. The ontological status of non-actual worlds is far from obvious: they may be taken to be concrete objects (structured sets of physical objects) or abstract objects (sets of sentences, propositions, or states of affairs). (For an elaborate survey of various conceptions of non-actual worlds see the entry on [possible worlds](../p/possible-worlds.md), i.e., Menzel 2014.)[^menzel-2014][^note-27] Apart from this, it is doubtful whether Priest’s theory provides an adequate account of fictitious objects. Among other things, it does not do justice to the widespread intuition that fictitious objects are *created* by the authors of the stories to which they belong.[^note-28]
 
 ### 5.4 Nuclear and Extranuclear Properties
 
@@ -576,7 +576,7 @@ There are several ways in which Meinongian object theory can be developed furthe
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nonexistent-objects" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nonexistent-objects/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nonexistent-objects&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nonexistent-objects/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=nonexistent-objects" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/nonexistent-objects/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=nonexistent-objects&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/nonexistent-objects/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

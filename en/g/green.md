@@ -159,8 +159,8 @@ Because Green thinks that self-realization aims at the common good, a noncompeti
 Freedom is not a concept that looms large in Green’s perfectionism in the *Prolegomena*. However, Green focuses on freedom in the posthumously published essay “On the Different Senses of ‘Freedom’ as Applied to Will and the Moral Progress of Man” (*Works* II), where he defends a tripartite conception of freedom (see Brink 2024)[^brink-2024].
 
 1. Juridical Freedom
-2. Moral Freedom
-3. Real or Perfect Freedom
+1. Moral Freedom
+1. Real or Perfect Freedom
 
 *Juridical freedom* is the absence of compulsion or restraint by others. This is freedom as non-interference prized by Locke and other liberals. *Moral freedom* is the sort of freedom required for responsibility, which is manifested in both praiseworthy and blameworthy conduct. Moral freedom, Green believes, requires the capacity for reasons-responsiveness. This is the kind of freedom he proposes as a response to the problem Sidgwick identifies for Kant. *Real or perfect freedom* exists insofar as an agent exercises her moral freedom properly, pursuing her own personal good and its constitutive commitment to the common good. This sort of freedom just is self-realization or the perfection of one’s agency.
 
@@ -217,10 +217,10 @@ Like Mill, Green is committed to liberal essentials—a largely secular state, d
 Green’s perfectionist liberalism was influential in the formation of a New Liberalism in late 19ᵗʰ century Britain (e.g., Richter 1964; Nicholson 1990; Brink 2003: §XXIV)[^brink-2003][^nicholson-1990][^richter-1964]. The Old Liberalism was concerned with negative liberty and sought to undo state restrictions on liberties and opportunities and was expressed in the repeal of the Corn Laws, opposition to religious persecution, and several electoral reforms that extended the scope of the franchise to include the rural and urban poor. By contrast, the New Liberalism thought that the defense of liberty and opportunity had to be supplemented by social and economic reforms in labor, health, and education to address the effects of social and economic inequality (e.g., Freeden 1978; Nicholson 1990: ch. 5; Simhony and Weinstein 2001)[^freeden-1978][^nicholson-1990][^simhony-2001][^simhony-2001-2]. Green was viewed by many as an important intellectual source for the New Liberals. He supported
 
 1. regulation of labor contracts to limit workplace hours and factory conditions (*Works* II 515; III 365–69, 373),
-2. measures to provide greater opportunities for agricultural workers to own land (*Works* II 515, 532–34; III 377–82),
-3. public health and safety regulations (*Works* II 515; III 373–74),
-4. education reforms, improving access to elementary, secondary, and higher education, regardless of socioeconomic status (*Works* II 515; III 369, 387–476; V 285–86, 326–28), and
-5. the improvement of educational and economic opportunities for women (*PE* §267; *Works* V 326–28).
+1. measures to provide greater opportunities for agricultural workers to own land (*Works* II 515, 532–34; III 377–82),
+1. public health and safety regulations (*Works* II 515; III 373–74),
+1. education reforms, improving access to elementary, secondary, and higher education, regardless of socioeconomic status (*Works* II 515; III 369, 387–476; V 285–86, 326–28), and
+1. the improvement of educational and economic opportunities for women (*PE* §267; *Works* V 326–28).
 
 Green’s liberalism is a perfectionist liberalism in which the state aims to promote the self-realization of its citizens, and this gives the state a number of positive duties in relation to its citizens. But the importance of autonomy to self-realization means that the state’s positive role is restricted to *enabling* its citizens to perfect themselves.
 
@@ -286,7 +286,7 @@ This is a list of Green’s principal published and unpublished philosophical wr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=green" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/green/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=green&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/green/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=green" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/green/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=green&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/green/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

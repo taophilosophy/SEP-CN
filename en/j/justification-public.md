@@ -47,12 +47,12 @@ The principle permits individuals 1 and 2 to have different reasons to endorse $
 One can analyze the PJP through answers to the following seven questions:
 
 1. What makes a reason “sufficient”?
-2. How fine-grained is the specification by $L$ of the conduct which is permitted or prohibited for members of the public?
-3. What types of justificatory reasons $R$ do we recognize?
-4. How are the parties to public justificatory arguments idealized?
-5. What is the scope of the public?
-6. What are the modalities of public justification? Or: by which process is public justification achieved?
-7. Must we publicly justify anything other than coercion?
+1. How fine-grained is the specification by $L$ of the conduct which is permitted or prohibited for members of the public?
+1. What types of justificatory reasons $R$ do we recognize?
+1. How are the parties to public justificatory arguments idealized?
+1. What is the scope of the public?
+1. What are the modalities of public justification? Or: by which process is public justification achieved?
+1. Must we publicly justify anything other than coercion?
 
 Again, public justification does not require the *presentation* of reasons. A declaration may produce or uncover a public justification, but societies may generate public justifications in other ways (see 2.7). Thus, John can have a justifying reason even if no one presents it to him through explicit reasoning. We must nonetheless explain the ideas of a reason and of a sufficient reason to endorse some law $L$.
 
@@ -136,7 +136,7 @@ Shareability rules out convergence approaches to public justification, and citiz
 
 Intelligibility, Accessibility, and Shareability are the three core standards of justificatory reasons in the public justification literature. They can be grouped together in a diagram:
 
-<table> <thead> <tr> <td>&nbsp;</td> <th class="nw"><em>Unshared Standards</em></th> <th class="nw"><em>Shared Standards</em></th> </tr> </thead> <tbody> <tr> <th class="nw"><em>Unshared Reasons</em></th> <td>Intelligibility</td> <td>Accessibility</td> </tr> <tr> <th><em>Shared Reasons</em></th> <td>X</td> <td>Shareability</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small centered hrulesTH smaller"> <thead> <tr> <td>&nbsp;</td> <th class="nw"><em>Unshared Standards</em></th> <th class="nw"><em>Shared Standards</em></th> </tr> </thead> <tbody> <tr> <th class="nw"><em>Unshared Reasons</em></th> <td>Intelligibility</td> <td>Accessibility</td> </tr> <tr> <th><em>Shared Reasons</em></th> <td>X</td> <td>Shareability</td> </tr> </tbody> </table>
 
 The bottom left quadrant is open—public reason liberals never advocate shared reasons and unshared evaluative standards. There are two reasons for this. First, sharing evaluative standards is more common than sharing reasons. So if reasons are shared, evaluative standards should be too. Second, evaluative standards help to individuate and distinguish between reasons. So it’s not clear we could determine which reasons are shared if evaluative standards are not shared.
 
@@ -390,7 +390,7 @@ We have also seen the introduction of new formal methods into public reason, suc
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justification-public" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justification-public/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justification-public&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justification-public/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justification-public" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justification-public/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justification-public&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justification-public/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

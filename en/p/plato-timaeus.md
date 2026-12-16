@@ -47,23 +47,23 @@ Timaeus’ opening question (“What is that which always *is* and never *become
 The metaphysical being-becoming distinction and its epistemological correlate are put to work in an argument that establishes the framework for the cosmology to follow. The conclusion of that argument is that the universe is a work of craft, produced by a supremely good Craftsman in imitation of an eternal model. The reasoning may be represented as follows:
 
 1. Some things always are, without ever becoming (27d6).
-2. Some things become, without ever being (27d6–28a1).
-3. If and only if a thing always is, then it is grasped by understanding, involving a rational account (28a1–2).
-4. If and only if a thing becomes, then it is grasped by opinion, involving unreasoning sense perception (28a2–3).[^note-12]
-5. The universe is a thing that has become (28b7; from 5a–c, and 4).
-6. The universe is visible, tangible and possesses a body (28b7–8).
-7. If a thing is visible, tangible and possesses a body, then it is perceptible (28b8).
-8. If a thing is perceptible, then it has become (28c1–2; also entailed by 4).
-9. Anything that becomes is caused to become by something (28a4–6, c2–3).
-10. The universe has been caused to become by something (from 5 and 6).
-11. The cause of the universe is a Craftsman, who fashioned the universe after a model (28a6 ff., c3 ff.; apparently from 7, but see below).
-12. The model of the universe is something that always is (29a4–5; from 9a–9e).
-13. Either the model of the universe is something that always is or something that has become (28a5–29a2, also implied at 28a6–b2).
-14. If the universe is beautiful and the Craftsman is good, then the model of the universe is something that always is (29a2–3).
-15. If the universe is not beautiful or the Craftsman is not good, then the model of the universe is something that has become (29a3–5).
-16. The universe is supremely beautiful (29a5).
-17. The Craftsman is supremely good (29a6).
-18. The universe is a work of craft, fashioned after an eternal model (29a6–b1; from 8 and 9).
+1. Some things become, without ever being (27d6–28a1).
+1. If and only if a thing always is, then it is grasped by understanding, involving a rational account (28a1–2).
+1. If and only if a thing becomes, then it is grasped by opinion, involving unreasoning sense perception (28a2–3).[^note-12]
+1. The universe is a thing that has become (28b7; from 5a–c, and 4).
+1. The universe is visible, tangible and possesses a body (28b7–8).
+1. If a thing is visible, tangible and possesses a body, then it is perceptible (28b8).
+1. If a thing is perceptible, then it has become (28c1–2; also entailed by 4).
+1. Anything that becomes is caused to become by something (28a4–6, c2–3).
+1. The universe has been caused to become by something (from 5 and 6).
+1. The cause of the universe is a Craftsman, who fashioned the universe after a model (28a6 ff., c3 ff.; apparently from 7, but see below).
+1. The model of the universe is something that always is (29a4–5; from 9a–9e).
+1. Either the model of the universe is something that always is or something that has become (28a5–29a2, also implied at 28a6–b2).
+1. If the universe is beautiful and the Craftsman is good, then the model of the universe is something that always is (29a2–3).
+1. If the universe is not beautiful or the Craftsman is not good, then the model of the universe is something that has become (29a3–5).
+1. The universe is supremely beautiful (29a5).
+1. The Craftsman is supremely good (29a6).
+1. The universe is a work of craft, fashioned after an eternal model (29a6–b1; from 8 and 9).
 
 Given familiar Platonic doctrines and assumptions, the argument up to the intermediate conclusion that the universe has a cause of its becoming (7) presents no particular difficulties. But 7 by itself gives only partial support to 8.[^note-13] Here it helps to anticipate 9d as a fundamental premise in Timaeus’ reasoning; it is not just the generation of any world, but that of a supremely beautiful one that Timaeus’ reasoning here—and in fact throughout the discourse—attempts to explain. That a world as beautiful as ours might be the effect of an unintelligent cause is a possibility that Plato does not discuss.
 
@@ -125,7 +125,7 @@ In the passage that may fairly be taken as the climax of Timaeus’ discourse (9
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-timaeus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-timaeus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-timaeus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-timaeus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plato-timaeus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plato-timaeus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plato-timaeus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plato-timaeus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

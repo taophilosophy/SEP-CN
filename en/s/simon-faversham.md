@@ -66,18 +66,18 @@ Following a division first attested in Porphyry, Simon divides words into words 
 For Simon, words of first imposition do not signify a concept but an essence. His argument goes as follows:
 
 1. ‘X’ signifies *x* if and only if ‘x’ occasions the concept of *x* in the listener *and* expresses the concept of *x* in the speaker (cf. *De int.* 1 and 3).
-2. ‘Human’ does not occasion the concept of the concept of human in the listener, nor does it express the concept of the concept of human in the speaker. If it did, real predicates such as ‘run’ could not be verified of any human because obviously the act of running cannot be attributed to the concept of human.
-3. Therefore, ‘human’ does not signify the concept of human; and generally, ‘x’ does not signify the concept of *x*.
-4. On the contrary, ‘human’ occasions the concept of human in the listener and expresses the concept of human in the speaker.
-5. Therefore, ‘human’ signifies the human essence; and generally, ‘x’ signifies *x*—an essence.
+1. ‘Human’ does not occasion the concept of the concept of human in the listener, nor does it express the concept of the concept of human in the speaker. If it did, real predicates such as ‘run’ could not be verified of any human because obviously the act of running cannot be attributed to the concept of human.
+1. Therefore, ‘human’ does not signify the concept of human; and generally, ‘x’ does not signify the concept of *x*.
+1. On the contrary, ‘human’ occasions the concept of human in the listener and expresses the concept of human in the speaker.
+1. Therefore, ‘human’ signifies the human essence; and generally, ‘x’ signifies *x*—an essence.
 
 It is remarkable that, in Simon’s view, ‘x’ signifies *x* only if both the expression-condition for the speaker and the understanding-condition for the listener are met. This double condition for signification, typical of the last quarter of the thirteenth century, represents a break with the more expression-oriented notion of signification common in the second and third quarters of the century (Marmo 1999)[^marmo-1999].
 
 Now, following the Avicennian idea that existence—mental or actual—is an accident of essences, Simon also makes clear that ‘x’ does not signify essences according to their existence in the external world. In other words, ‘human’ does not signify any particular human, but the human essence. This part of the argument goes as follows:
 
 1. ‘X’ signifies the same thing the definition of ‘x’ signifies.
-2. The definition of ‘x’ does not signify a particular thing, but a thing only with regard to its essential features and regardless of accidents such as external or mental existence.
-3. Therefore, ‘x’ does not signify a particular *x*, but *x* with regard to its essential features and regardless of accidents such as external or mental existence.
+1. The definition of ‘x’ does not signify a particular thing, but a thing only with regard to its essential features and regardless of accidents such as external or mental existence.
+1. Therefore, ‘x’ does not signify a particular *x*, but *x* with regard to its essential features and regardless of accidents such as external or mental existence.
 
 Consequently, Simon also holds that when the referents of a word of first imposition are all destroyed, the word does not lose its signification because for a word to signify, its significate—the essence—simply needs to be conceptualized, but an essence can continue to be conceptualized even after the destruction of all its particular instances.
 
@@ -142,9 +142,9 @@ In other words, universality is a mode of understanding things that exhibit the 
 It is also noteworthy that the essence need not actually inform several individuals. Indeed, Simon also holds that the intellect can apply the notion of species to an essence instantiated in only one individual, as in the case of the sun and the moon (which were considered to be species in his time). Simon grounds his position not only in the examples of these celestial bodies but also via the following argument:
 
 1. If a species required several actual instances, this would be either as regards essence or as regards existence.
-2. Not as regards essence, because being instantiated in one or in many is not included in the definition of an essence.
-3. Nor as regards existence, because from the example of celestial bodies, it is evident that an essence can sufficiently exist in only one individual.
-4. Therefore, a species does not require several actual instances of the essence. (*In Isag*.: q.26)
+1. Not as regards essence, because being instantiated in one or in many is not included in the definition of an essence.
+1. Nor as regards existence, because from the example of celestial bodies, it is evident that an essence can sufficiently exist in only one individual.
+1. Therefore, a species does not require several actual instances of the essence. (*In Isag*.: q.26)
 
 In sublunary beings, however, the species is in fact always instantiated in several individuals. Simon’s explanation of this fact also reveals his position on the principle of individuation. According to him, in sublunary beings a single individual never exhaustively actualizes all of matter that can be actualized by its essence:
 
@@ -163,11 +163,11 @@ In question 20 of his commentary on Aristotle’s *Categories*, Simon argues tha
 However, as John Longeway pointed out in an earlier version of this entry, Simon changes his mind about this. This change is evident in question 49 of his second commentary on *Posterior Analytics*, where he addressed the question of whether existence is something added to the essence. Here, Simon objects to Aquinas’s claim that existence is something added to the essence with the following argument:
 
 1. If added existence is something real, then it is actual.
-2. So, it is either a first or a second actuality.
-3. Not a first, because a first actuality is not different from the essence.
-4. Not a second, because a second actuality is an operation that presupposes actual existence.
-5. Moreover, it cannot be a third actuality, because this is contrary to Aristotelian doctrine (furthermore, it would lead to an infinite regress, as Radulphus Brito would point out).
-6. Therefore, added existence is not something real. (Longeway 2000: 7–8)[^longeway-2000]
+1. So, it is either a first or a second actuality.
+1. Not a first, because a first actuality is not different from the essence.
+1. Not a second, because a second actuality is an operation that presupposes actual existence.
+1. Moreover, it cannot be a third actuality, because this is contrary to Aristotelian doctrine (furthermore, it would lead to an infinite regress, as Radulphus Brito would point out).
+1. Therefore, added existence is not something real. (Longeway 2000: 7–8)[^longeway-2000]
 
 Even so, Simon still holds that existence is something added to created beings. But how, if not as something real? Since we can understand what a thing is without considering its possible modes of existence (i.e., actual, mental etc.), it seems that there is indeed a distinction between essence and existence (cf. Longeway 2000: 9)[^longeway-2000]. So, the distinction is either notional or real. It is not real, as was shown with the argument above. Therefore, the distinction must be notional: since the definition of an essence does not include existence at all, existence must be a notion added to the essential definition, a notion that refers to the relation of a substance to its cause (cf. Longeway 2000: 10–11)[^longeway-2000]. Hence, we can think of a substance as some kind of thing (e.g., a man) according to its essence (*esse essentiae*), but we can also think of it as something that exists in a causally ordered reality, according to its being in an effect (*esse in effectu*) (cf. Longeway 2000: 13)[^longeway-2000].
 
@@ -185,7 +185,7 @@ Finally, in question 27 of his commentary on the *Categories*, Simon straightfor
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simon-faversham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/simon-faversham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=simon-faversham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/simon-faversham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=simon-faversham" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/simon-faversham/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=simon-faversham&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/simon-faversham/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

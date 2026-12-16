@@ -33,7 +33,7 @@ The two most interesting of Boethius’s logical text-books are the treatises on
 From Aristotle’s *Topics*, logicians of late antiquity had elaborated a system of topical argument, which had been considerably influenced by the needs of Roman lawyers. The focus of topical theory is on *discovering* arguments, and these arguments are not usually formally valid, but merely plausible. The topical *differentiae* are the classifications of types of such arguments; knowing the *differentiae* gives the arguer a ready means to hit upon a persuasive line of reasoning. Suppose, for example, I want to argue that we should praise Cicero. I start trying to think what information I have which might help me to argue this point, and I remember that everyone is full of praises for another orator, Demosthenes. Then I turn over in my mind the list of topical *differentiae* and I see that the *differentia* ‘from equals’ will provide me with the argument I need:
 
 1. Everyone praises Demosthenes as an orator.
-2. Cicero is Demosthenes’s equal as an orator.
+1. Cicero is Demosthenes’s equal as an orator.
 
 Therefore
 
@@ -46,7 +46,7 @@ Boethius’s two main authorities, Cicero and Themistius, give rather different 
 It is Stoic logic and Boethius’s relations to it which give his treatise *On hypothetical syllogisms* its special interest. A syllogism is ‘hypothetical’ when one of its premisses is a molecular sentence which uses ‘if’ or ‘or’ (understood as exclusive disjunction) as a connective. So, for example, the following syllogism is hypothetical:
 
 1. If it is day, it is light.
-2. It is not light.
+1. It is not light.
 
 Therefore
 
@@ -97,10 +97,10 @@ Philosophy’s answer to the problem of God’s foreknowledge is the most philos
 The first point that needs to be settled is what, precisely, is the problem which Boethius the character proposes? One way of reading this discussion is that the argument here is in fact fallacious. According to this interpretation, the reasoning behind (7) seems to be of the following form:
 
 1. God knows every event, including all future ones.
-2. When someone *knows* that an event will happen, then the event will happen.
-3. (10) is true as a matter of necessity, because it is impossible to know that which is not the case.
-4. If someone knows an event will happen, it will happen necessarily. (10, 11)
-5. Every event, including future ones, happens necessarily. (9, 12)
+1. When someone *knows* that an event will happen, then the event will happen.
+1. (10) is true as a matter of necessity, because it is impossible to know that which is not the case.
+1. If someone knows an event will happen, it will happen necessarily. (10, 11)
+1. Every event, including future ones, happens necessarily. (9, 12)
 
 The pattern behind (8) will be similar, but in reverse: from a negation of (13), the negation of (9) will be seen to follow. But, as it is easy to observe, (9–13) is a fallacious argument: (10) and (11) imply, not (12), but
 
@@ -164,7 +164,7 @@ The preceding paragraphs in this section might seem to indicate that there is no
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boethius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/boethius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=boethius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/boethius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=boethius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/boethius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=boethius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/boethius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

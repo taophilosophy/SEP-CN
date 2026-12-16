@@ -11,14 +11,14 @@ The concept of modularity has loomed large in philosophy of psychology since the
 In his classic introduction to modularity, Fodor (1983)[^fodor-1983] lists nine features that collectively characterize the type of system that interests him. In original order of presentation, they are:
 
 1. Domain specificity
-2. Mandatory operation
-3. Limited central accessibility
-4. Fast processing
-5. Informational encapsulation
-6. ‘Shallow’ outputs
-7. Fixed neural architecture
-8. Characteristic and specific breakdown patterns
-9. Characteristic ontogenetic pace and sequencing
+1. Mandatory operation
+1. Limited central accessibility
+1. Fast processing
+1. Informational encapsulation
+1. ‘Shallow’ outputs
+1. Fixed neural architecture
+1. Characteristic and specific breakdown patterns
+1. Characteristic ontogenetic pace and sequencing
 
 A cognitive system counts as modular in Fodor’s sense if it is modular “to some interesting extent,” meaning that it has most of these features to an appreciable degree (Fodor, 1983, p. 37)[^fodor-1983]. This is a weighted most, since some marks of modularity are more important than others. Information encapsulation, for example, is more or less essential for modularity, as well as explanatorily prior to several of the other features on the list (Fodor, 1983, 2000)[^fodor-1983][^fodor-2000].
 
@@ -99,11 +99,11 @@ I turn now to the dark side of Fodor’s hypothesis: the claim that central syst
 Among the principal jobs of central systems is the fixation of belief, perceptual belief included, via non-demonstrative inference. Fodor (1983)[^fodor-1983] argues that this sort of process cannot be realized in an informationally encapsulated system, and hence that central systems cannot be modular. Spelled out a bit further, his reasoning goes like this:
 
 1. Central systems are responsible for belief fixation.
-2. Belief fixation is isotropic and Quinean.
-3. Isotropic and Quinean processes cannot be carried out by informationally encapsulated systems.
-4. Belief fixation cannot be carried out by an informationally encapsulated system. [from 2 and 3]
-5. Modular systems are informationally encapsulated.
-6. Belief fixation is not modular. [from 4 and 5]
+1. Belief fixation is isotropic and Quinean.
+1. Isotropic and Quinean processes cannot be carried out by informationally encapsulated systems.
+1. Belief fixation cannot be carried out by an informationally encapsulated system. [from 2 and 3]
+1. Modular systems are informationally encapsulated.
+1. Belief fixation is not modular. [from 4 and 5]
 
 Hence:
 
@@ -132,8 +132,8 @@ By Fodor’s lights, then, considerations that militate against high-level modul
 Gloomy implications aside, Fodor’s argument against high-level modularity is difficult to resist. The main sticking points are these: first, the negative correlation between globality and encapsulation; second, the positive correlation between encapsulation and modularity. Putting these points together, we get a negative correlation between globality and modularity: the more global the process, the less modular the system that executes it. As such, there seem to be only three ways to block the conclusion of the argument:
 
 1. Deny that central processes are global.
-2. Deny that globality and encapsulation are negatively correlated.
-3. Deny that encapsulation and modularity are positively correlated.
+1. Deny that globality and encapsulation are negatively correlated.
+1. Deny that encapsulation and modularity are positively correlated.
 
 Of these three options, the second seems least attractive, as it seems something like a conceptual truth that globality and encapsulation pull in opposite directions. The first option is slightly more appealing, but only slightly. The idea that central processes are relatively global, even if not as global as the process of confirmation in science suggests, is hard to deny. And that is all the argument really requires.
 
@@ -160,9 +160,9 @@ The centerpiece of Carruthers (2006)[^carruthers-2006] consists of three argumen
 The *Argument from Design* is as follows:
 
 1. Biological systems are designed systems, constructed incrementally.
-2. Such systems, when complex, need to be organized in a pervasively modular way, that is, as a hierarchical assembly of separately modifiable, functionally autonomous components.
-3. The human mind is a biological system, and is complex.
-4. Therefore, the human mind is (probably) massively modular in its organization. (Carruthers, 2006, p. 25)[^carruthers-2006]
+1. Such systems, when complex, need to be organized in a pervasively modular way, that is, as a hierarchical assembly of separately modifiable, functionally autonomous components.
+1. The human mind is a biological system, and is complex.
+1. Therefore, the human mind is (probably) massively modular in its organization. (Carruthers, 2006, p. 25)[^carruthers-2006]
 
 The crux of this argument is the idea that complex biological systems cannot evolve unless they are organized in a modular way, where modular organization entails that each component of the system (that is, each module) can be selected for change independently of the others. In other words, the evolvability of the system as a whole requires the independent evolvability of its parts. The problem with this assumption is twofold (Woodward & Cowie, 2004)[^woodward-2004]. First, not all biological traits are independently modifiable. Having two lungs, for example, is a trait that cannot be changed without changing other traits of an organism, because the genetic and developmental mechanisms underlying lung numerosity causally depend on the genetic and developmental mechanisms underlying bilateral symmetry. Second, there appear to be developmental constraints on neurogenesis which rule out changing the size of one brain area independently of the others. This in turn suggests that natural selection cannot modify cognitive traits in isolation from one another, given that evolving the neural circuitry for one cognitive trait is likely to result in changes to the neural circuitry for other traits.
 
@@ -171,27 +171,27 @@ A further worry about the Argument from Design concerns the gap between its conc
 In short, the Argument from Design is susceptible to a number of objections. Fortunately, there’s a slightly stronger argument in the vicinity of this one, due to Cosmides and Tooby (1992). It goes like this:
 
 1. The human mind is a product of natural selection.
-2. In order to survive and reproduce, our human ancestors had to solve a number of recurrent adaptive problems (finding food, shelter, mates, etc.).
-3. Since adaptive problems are solved more quickly, efficiently, and reliably by modular systems than by non-modular ones, natural selection would have favored the evolution of a massively modular architecture.
-4. Therefore, the human mind is (probably) massively modular.
+1. In order to survive and reproduce, our human ancestors had to solve a number of recurrent adaptive problems (finding food, shelter, mates, etc.).
+1. Since adaptive problems are solved more quickly, efficiently, and reliably by modular systems than by non-modular ones, natural selection would have favored the evolution of a massively modular architecture.
+1. Therefore, the human mind is (probably) massively modular.
 
 The force of this argument depends chiefly on the strength of the third premise. Not everyone is convinced, to put it mildly (Fodor, 2000; Samuels, 2000; Woodward & Cowie, 2004)[^fodor-2000][^samuels-2000][^woodward-2004]. First, the premise exemplifies adaptationist reasoning, and adaptationism in the philosophy of biology has more than its share of critics. Second, it is doubtful whether adaptive problem-solving in general is easier to accomplish with a large collection of specialized problem-solving devices than with a smaller collection of general problem-solving devices with access to a library of specialized programs (Samuels, 2000)[^samuels-2000]. Hence, insofar as the massive modularity hypothesis postulates an architecture of the first sort—as evolutionary psychologists’ “Swiss Army knife” metaphor of the mind implies (Cosmides & Tooby, 1992)[^cosmides-1992]—the premise seems shaky.
 
 A related argument is the *Argument from Animals*. Unlike the Argument from Design, this argument is never explicitly stated in Carruthers (2006)[^carruthers-2006]. But here is a plausible reconstruction of it, due to Wilson (2008)[^wilson-2008]:
 
 1. Animal minds are massively modular.
-2. Human minds are incremental extensions of animal minds.
-3. Therefore, the human mind is (probably) massively modular.
+1. Human minds are incremental extensions of animal minds.
+1. Therefore, the human mind is (probably) massively modular.
 
 Unfortunately for friends of massive modularity, this argument, like the argument from design, is vulnerable to a number of objections (Wilson, 2008)[^wilson-2008]. We’ll mention two of them here. First, it’s not easy to motivate the claim that animal minds are massively modular in the operative sense. Though Carruthers (2006)[^carruthers-2006] goes to heroic lengths to do so, the evidence he cites—e.g., for the domain specificity of animal learning mechanisms, à la Gallistel, 1990—adds up to less than what’s needed. The problem is that domain specificity is not sufficient for Carruthers-style modularity; indeed, it is not even one of the central characteristics of modularity in Carruthers’ account. So the argument falters at the first step. Second, even if animal minds are massively modular, and even if single incremental extensions of the animal mind preserve that feature, it’s quite possible that a series of such extensions of animal minds might have led to its loss. In other words, as Wilson (2008)[^wilson-2008] puts it, it can’t be assumed that the conservation of massive modularity is transitive. And without this assumption, the Argument from Animals can’t go through.
 
 Finally, we have the *Argument from Computational Tractability* (Carruthers, 2006, pp. 44–59)[^carruthers-2006]. For the purposes of this argument, we assume that a mental process is computationally tractable if it can be specified at the algorithmic level in such a way that the execution of the process is feasible given time, energy, and other resource constraints on human cognition (Samuels, 2005)[^samuels-2005]. We also assume that a system is wide-scope encapsulated if in the course of its operations the system lacks access to at least some information exogenous to it. (Recall from §2.2 that wide-scope encapsulation is entailed by narrow-scope encapsulation. Hence, the requirement that a system be wide-scope encapsulated does not preclude its being narrow-scope encapsulated as well.)
 
 1. The mind is computationally realized.
-2. All computational mental processes must be tractable.
-3. Tractable processing is possible only in wide-scope encapsulated systems.
-4. Hence, the mind must consist entirely of wide-scope encapsulated systems.
-5. Hence, the mind is (probably) massively modular.
+1. All computational mental processes must be tractable.
+1. Tractable processing is possible only in wide-scope encapsulated systems.
+1. Hence, the mind must consist entirely of wide-scope encapsulated systems.
+1. Hence, the mind is (probably) massively modular.
 
 There are two problems with this argument, however. The first problem has to do with the third premise, which states that tractability requires wide-scope encapsulation, that is, the inaccessibility of at least some exogenous information to processing. What tractability actually requires is something weaker, namely, that not all information is accessed by the mechanism in the course of its operations (Samuels, 2005)[^samuels-2005]. In other words, it is possible for a system to have unlimited access to a database without actually accessing all of its contents. Though tractable computation rules out exhaustive search, for example, unencapsulated mechanisms need not engage in exhaustive search, so tractability does not require wide-scope encapsulation. The second problem with the argument concerns the last step. Though one might reasonably suppose that modular systems must be wide-scope encapsulated, the converse doesn’t follow, so it’s unclear how one gets from a claim about pervasive wide-scope encapsulation to a claim about pervasive modularity.
 
@@ -267,7 +267,7 @@ Interest in modularity is not confined to cognitive science and the philosophy o
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modularity-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modularity-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modularity-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modularity-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modularity-mind" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modularity-mind/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modularity-mind&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modularity-mind/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

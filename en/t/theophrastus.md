@@ -15,22 +15,22 @@ Diogenes attributes to Theophrastus well over two hundred separate treatises in 
 Unfortunately, only a few Theophrastean works are extant, mainly because they seem to have been particularly influential in later periods, and were recopied then for that reason:
 
 1. Two large treatises on botany, which constitute the first systematization of the botanical world and one of the most important contributions to botanical science during antiquity and the Middle Ages:
-2. *Plant Explanations*, six books on the vital functions of plants and their causes.
-3. *Enquiry into Plants*, nine books with material relevant for the writing of *Plant Explanations*.
-4. The *Characters*, a collection of thirty concise, often humorous sketches of negative types of individuals from everyday Athenian life.
-5. Two short independent treatises:
-6. *Metaphysics* or *On First Principles*, a treatise investigating the principles of nature.
-7. *On the Senses* or *On Sensations*, a treatise dealing with theories concerning the senses and their objects from Parmenides to Democritus and Plato.
-8. A number of minor treatises on more specialized topics:
-9. *On Odours*, on the production of different perfumes and on their medicinal characteristics and effects.
-10. *On Fire*, on the origins and properties of fire.
-11. *On Winds*, on the phenomenon of winds and their various types and aetiology.
-12. *On Stones*, on the origins and various types of stones with a particular focus on precious stones.
-13. *On Weather Signs*, a practical guide of meteorological prognoses for the general reader, especially farmers and sailors.
-14. *On Sweat*, on the sources and certain distinctive qualities of sweat.
-15. *On Fatigue*, on the seats, symptoms and causes of fatigue.
-16. *On Dizziness*, on the phenomenon and causes of dizziness.
-17. *On Fish*, on the unusual phenomena of fish which venture onto dry land and live in air, or burrow into the ground.
+1. *Plant Explanations*, six books on the vital functions of plants and their causes.
+1. *Enquiry into Plants*, nine books with material relevant for the writing of *Plant Explanations*.
+1. The *Characters*, a collection of thirty concise, often humorous sketches of negative types of individuals from everyday Athenian life.
+1. Two short independent treatises:
+1. *Metaphysics* or *On First Principles*, a treatise investigating the principles of nature.
+1. *On the Senses* or *On Sensations*, a treatise dealing with theories concerning the senses and their objects from Parmenides to Democritus and Plato.
+1. A number of minor treatises on more specialized topics:
+1. *On Odours*, on the production of different perfumes and on their medicinal characteristics and effects.
+1. *On Fire*, on the origins and properties of fire.
+1. *On Winds*, on the phenomenon of winds and their various types and aetiology.
+1. *On Stones*, on the origins and various types of stones with a particular focus on precious stones.
+1. *On Weather Signs*, a practical guide of meteorological prognoses for the general reader, especially farmers and sailors.
+1. *On Sweat*, on the sources and certain distinctive qualities of sweat.
+1. *On Fatigue*, on the seats, symptoms and causes of fatigue.
+1. *On Dizziness*, on the phenomenon and causes of dizziness.
+1. *On Fish*, on the unusual phenomena of fish which venture onto dry land and live in air, or burrow into the ground.
 
 Apart from these extant works, we know that Theophrastus wrote treatises on many more subjects in all areas of philosophy, but of those we have only their titles, some fragments, and few reports and paraphrases. The ancient authors who refer to Theophrastus’ writings are diverse and vary greatly in their reliability. For instance, traces of Theophrastus’ doctrines can be found in the works of Plutarch, Alexander of Aphrodisias, Galen, Sextus Empiricus, Diogenes Laertius, Pliny the Elder, Priscian, Simplicius, Themistius, Photius as well as in Arabic authors (Averroes, al-Fārābī, Ibn-an-Nadīm) and Latin sources (Albert the Great, Thomas Aquinas). The following list of titles of Theophrastus’ writings gives an idea of his prolific philosophical production:
 
@@ -226,7 +226,7 @@ We use [FHS&G] to refer to:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theophrastus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theophrastus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theophrastus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/theophrastus/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theophrastus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theophrastus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theophrastus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/theophrastus/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

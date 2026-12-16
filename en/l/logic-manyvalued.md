@@ -56,7 +56,7 @@ These two truth values can be equipped with the structure of an algebra $\mathbf
 | 0 | 0 | 1 |
 | 1 | 1 | 1 |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{B_2}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{B_2}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
 
 That is, $\wedge^{\mathbf{B_2}}$ is the minimum of the two values, $\vee^{\mathbf{B_2}}$ is the maximum, and $\neg^{\mathbf{B_2}} x = 1 - x$. (Sometimes the truth constants $\top$ and $\bot$ are not included in the signature of Boolean algebras. This does not make much of a difference for our present purposes.) These *truth tables* tell us how to extend an atomic truth assignment $\mathsf{a}\colon \textit{At}\to \{ 0, 1 \}$ to a *classical valuation* $v\colon \textit{Fm}\to \{ 0, 1 \}$, i.e., to a valuation on the algebra $\mathbf{B_2}$. More explicitly, $v$ is the unique extension of $\mathsf{a}$ such that for all sentences *φ* and *ψ*
 
@@ -100,7 +100,7 @@ One of the simplest three-valued extensions of the classical two-valued truth ta
 | $\tfrac{1}{2}$ | $\tfrac{1}{2}$ | $\tfrac{1}{2}$ | 1 |
 | 1 | 1 | 1 | 1 |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{\KA_3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$\sfrac{1}{2}$</th> <td>$\sfrac{1}{2}$</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{\text{KA}_3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$\tfrac{1}{2}$</th> <td>$\tfrac{1}{2}$</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
 
 For example, if $v(p) = \tfrac{1}{2}$ and $v(q) = 0$ in a valuation $v$ in $\mathbf{\text{KA}_3}$, then
 
@@ -162,7 +162,7 @@ Other interpretations of the third truth value will naturally lead to other trut
 | $*$ | $*$ | $*$ | $*$ |
 | 1 | 1 | $*$ | 1 |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{\WK_3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$&#42;$</th> <td>$&#42;$</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 20px; padding: 10px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{\text{WK}_3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$&#42;$</th> <td>$&#42;$</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
 
 For example, if $v(p) = 1$ and $v(q) = *$ in a weak Kleene valuation $v$ in $\mathbf{\text{WK}_3}$, then
 
@@ -198,7 +198,7 @@ The logics $\mathrm{K}_{3}$ and LP are based on interpreting the third value as 
 | $\mathsf{n}$ | $\mathsf{t}$ | $\mathsf{n}$ | $\mathsf{n}$ | $\mathsf{t}$ |
 | $\mathsf{b}$ | $\mathsf{t}$ | $\mathsf{b}$ | $\mathsf{t}$ | $\mathsf{b}$ |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{\DM_4}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">$\mathsf{t}$</th> <td>$\mathsf{f}$</td> </tr> <tr> <th scope="row">$\mathsf{f}$</th> <td>$\mathsf{t}$</td> </tr> <tr> <th scope="row">$\mathsf{n}$</th> <td>$\mathsf{n}$</td> </tr> <tr> <th scope="row">$\mathsf{b}$</th> <td>$\mathsf{b}$</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{\text{DM}_4}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">$\mathsf{t}$</th> <td>$\mathsf{f}$</td> </tr> <tr> <th scope="row">$\mathsf{f}$</th> <td>$\mathsf{t}$</td> </tr> <tr> <th scope="row">$\mathsf{n}$</th> <td>$\mathsf{n}$</td> </tr> <tr> <th scope="row">$\mathsf{b}$</th> <td>$\mathsf{b}$</td> </tr> </tbody> </table>
 
 A more concise way of stating these truth tables is to say that $x \wedge^{\mathbf{\text{DM}_4}} y$ is the greatest lower bound (the *meet*) and $x \vee^{\mathbf{\text{DM}_4}} y$ is the least upper bound (the *join*) of the values $x$ and $y$ in the partial order represented by the following Hasse diagram:
 
@@ -320,7 +320,7 @@ The infinite-valued Gödel and Łukasiewicz logics both have finite-valued relat
 | $\tfrac{1}{2}$ | 0 | 1 | 1 |
 | 1 | 0 | $\tfrac{1}{2}$ | 1 |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{G_3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$\sfrac{1}{2}$</th> <td>0</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{G_3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$\tfrac{1}{2}$</th> <td>0</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
 
 Replacing $[0,1]_{\mathrm{G}}$ by $\mathbf{G}_{n+1}$ in the definition of infinite-valued Gödel logic $G_{\infty}$ then yields the family of finite-valued Gödel logics $\mathrm{G}_{n+1}$. Similarly, the algebra $[0,1]_{\mathrm{L}}$ equipped with the Łukasiewicz connectives has a subalgebra $\mathrm{L}_{n+1}$ with the universe $\{ 0, \frac{1}{n}, \frac{2}{n}, \dots, 1 - \frac{1}{n}, 1 \}$. For example, the truth tables for $\mathrm{L}_{3}$ (excluding the lattice connectives) are the following:
 
@@ -336,7 +336,7 @@ Replacing $[0,1]_{\mathrm{G}}$ by $\mathbf{G}_{n+1}$ in the definition of infini
 | $\tfrac{1}{2}$ | $\tfrac{1}{2}$ | 1 | 1 |
 | 1 | 0 | $\tfrac{1}{2}$ | 1 |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\L_{3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$\sfrac{1}{2}$</th> <td>$\sfrac{1}{2}$</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathrm{L}_{3}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>1</td> </tr> <tr> <th scope="row">$\tfrac{1}{2}$</th> <td>$\tfrac{1}{2}$</td> </tr> <tr> <th scope="row">1</th> <td>0</td> </tr> </tbody> </table>
 
 This yields the family of finite-valued Łukasiewicz logics $\mathrm{L}_{n+1}$. In addition to these finite subalgebras, the uncountable algebras $[0,1]_{\mathrm{G}}$ and $[0,1]_{\mathrm{L}}$ also both have a countable subalgebra whose universe is the rational unit interval $[0, 1] \cap \mathbb{Q}$. These rational subalgebras determine the same logic as the full algebra.
 
@@ -526,7 +526,7 @@ Given two propositional signatures $\Sigma_a$ and $\Sigma_b$ such that $\Sigma_a
 | $b$ | $b$ | $b$ | $c$ |
 | $c$ | $a$ | $b$ | $a$ |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{N}_2}$</th> </tr> </thead> <tbody> <tr> <th scope="row">$a$</th> <td>$c$</td> </tr> <tr> <th scope="row">$b$</th> <td>$c$</td> </tr> <tr> <th scope="row">$c$</th> <td>$a$</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{N}_2}$</th> </tr> </thead> <tbody> <tr> <th scope="row">$a$</th> <td>$c$</td> </tr> <tr> <th scope="row">$b$</th> <td>$c$</td> </tr> <tr> <th scope="row">$c$</th> <td>$a$</td> </tr> </tbody> </table>
 
 It is easy to check that the mapping that sets $h(a)=h(b)=1$ and $h(c)=0$ provides a strong matrix homomorphism from $\mathcal{N}_2$ to $\mathcal{M}_{\textrm{CL}}$, and it follows that the logic induced by $\mathcal{N}_2$ has the same set of valid consecutions as classical logic.
 
@@ -659,7 +659,7 @@ While many-valuedness has provided a practical illustration of how truth-functio
 One strategy for relaxing the notion of truth-functionality goes like this. Recall that a language $L$ given by a collection of connectives $\Sigma$ (a propositional signature) and a non-empty collection $At$ of atomic sentences induces a set $Fm$ of sentences (namely, the universe of the algebra $\mathbf{Fm}^\Sigma(At)$ freely generated by $At$ over $\Sigma$). Remember also that a logical matrix $\langle\mathbf{M},D\rangle$ for $L$ provides a domain $V$ of truth values over which each $m$-ary connective $\mathord{©}$ is interpreted by an $m$-ary operation $\mathord{©}^\mathbf{M}$ on $V$, that is, $\mathord{©}^\mathbf{M}$ deterministically picks for each $m$-tuple $x_1,\ldots,x_m$ of elements of $V$ a unique $x\in V$ as a value. Consider now a non-empty $S\subseteq \textit{Fm}$ and collect in $At_S$ all atomic sentences that occur in the sentences of $S$ (so, $At_S$ is a subset of the universe $Fm[S]$ of $\mathbf{Fm}^\Sigma(At_S)$). In this case, in view of substitution-invariance (section 3.4) and the cancellation condition (section 4.1), ‘compositionality of meaning’ implies that:
 
 1. Once one knows the values assigned by a (partial) valuation $v$ over $S$, one may always extend such $v$ so as to cover all the sentences in $Fm[S]$; this can be done by recovering the atomic truth assignment on $At_S$ that induces $v$ and then (uniquely) extending it into a full homomorphism, respecting the (deterministic) operations that interpret the connectives.
-2. Given that values assigned to atomic sentences that do not occur in $S$ do not interfere with the values assigned to sentences in $At_S$, a valuation over $Fm[S]$ may be extended into a valuation over all sentences in $Fm$.
+1. Given that values assigned to atomic sentences that do not occur in $S$ do not interfere with the values assigned to sentences in $At_S$, a valuation over $Fm[S]$ may be extended into a valuation over all sentences in $Fm$.
 
 For instance, by knowing that $w(p_0\to p_1)=0$ and $w(p_0\to \neg p_2)=0$, for a certain classical valuation $w$, one may conclude that this valuation extends an atomic truth assignment $\mathsf{a}$ such that $\mathsf{a}(p_0)=1=\mathsf{a}(p_2)$ and $\mathsf{a}(p_1)=0$; in its turn, this assignment is extendable into a full classical valuation $v_\mathsf{a}$ on $Fm$ that agrees with $w$ on the values assigned to the sentences $p_0\to p_1$ and $p_0\to \neg p_2$, determining thus the value of a sentence such as $\neg p_1\to p_2$, and also allowing for a value to be assigned to a sentence such as $p_3\to p_0$ as soon as a value to be assigned by $\mathsf{a}$ to $p_3$ is chosen.
 
@@ -670,7 +670,7 @@ An intuitive way of generalizing the compositional behavior illustrated just abo
 | 0 | $\{1\}$ | $\{1\}$ |
 | 1 | $\{0\}$ | $\{1\}$ |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{N}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>$\{0,1\}$</td> </tr> <tr> <th scope="row">1</th> <td>$\{0\}$</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 30px; padding: 20px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{N}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>$\{0,1\}$</td> </tr> <tr> <th scope="row">1</th> <td>$\{0\}$</td> </tr> </tbody> </table>
 
 Note that there is here a single point of divergence from the deterministic truth tables for classical logic, namely, while $\neg^{\mathbf{B}_{\textrm{CL}}}0=1$, here we have $\neg^{\mathbf{N}}0\in\{0,1\}$. Going back to the previous example, by knowing that $w(p_0\to p_1)=0$ and $w(p_0\to \neg p_2)=0$, for a certain valuation $w$ respecting the conditions encoded in the above truth tables, one may conclude that $w(p_0)=1$, $w(p_1)=0$, $w(\neg p_0)=0$ and $w(\neg p_2)=0$, but nothing is known, in principle, about $w(p_2)$, or about $w(\neg p_1)$. However, once values for $w(p_2)$ and $w(\neg p_1)$ are agreed upon, according to the constraints set by $\neg^\mathbf{N}$, a value for a sentence such as $\neg p_1\to p_2$ happens to be (in this specific case, uniquely) determined by $\to^\mathbf{N}$, and something analogous occurs to the sentence $p_3\to p_2$ after the value of $w(p_3)$ is also agreed upon. For an example that stresses how valuations are treated under non-deterministic choices, consider the sentence $\neg p_4\to(\neg p_4\to\neg p_5)$. Notice that a partial valuation that assigns the value 0 to both $p_4$ and $p_5$ must of course assign the same value to both occurrences of $\neg p_4$ in the above compound sentence, yet it does not need to assign the same value to $\neg p_4$ and to $\neg p_5$; in this particular case it follows that the value that will be assigned to $\neg p_4\to(\neg p_4\to\neg p_5)$ simply cannot be ascertained under certain atomic truth assignments. In any case, it should be clear that while the truth value assigned to a compound sentence *φ* still depends on the values assigned to the atomic sentences that occur in *φ*, according to the structure of *φ*, the truth value of *φ* is no longer (functionally) determined by such atomic truth assignments.
 
@@ -692,7 +692,7 @@ A further natural generalization, known as *partial non-deterministic semantics*
 | $b$ | $\{b\}$ | $\emptyset$ | $\{b\}$ | $\{1\}$ |
 | 1 | $\{1\}$ | $\{1\}$ | $\{1\}$ | $\{1\}$ |
 
-<table> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{KO}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>$\{1\}$</td> </tr> <tr> <th scope="row">$a$</th> <td>$\{a\}$</td> </tr> <tr> <th scope="row">$b$</th> <td>$\{b\}$</td> </tr> <tr> <th scope="row">1</th> <td>$\{0\}$</td> </tr> </tbody> </table>
+<table class="two-rulesTH cell-center cellpad-small" style="margin: 10px 15px; padding: 10px"> <colgroup class="colhead" span="1"> </colgroup> <colgroup span="1"> </colgroup> <thead> <tr> <td></td> <th scope="col">$\neg^{\mathbf{KO}}$</th> </tr> </thead> <tbody> <tr> <th scope="row">0</th> <td>$\{1\}$</td> </tr> <tr> <th scope="row">$a$</th> <td>$\{a\}$</td> </tr> <tr> <th scope="row">$b$</th> <td>$\{b\}$</td> </tr> <tr> <th scope="row">1</th> <td>$\{0\}$</td> </tr> </tbody> </table>
 
 Note that if $p_1$ is assigned the value $a$ and $p_2$ is assigned the value $b$ then there is simply no valuation that gives a value to $p_1\land p_2$, for such an assignment does not belong to any total component of $\mathcal{M}_{KO}$. Indeed, the total components of the above matrices are precisely those that are based on the sets that do not contain, at once, both the values $a$ and $b$. The designation-based entailment relation induced by $\mathcal{M}_{KO}$ characterizes the logic corresponding to the intersection of two logics with three-valued deterministic semantics, namely $\mathrm{K}_{3}$ and LP. The two latter logics may actually be recovered, in fact, as the submatrices that take as truth values, respectively, the sets $\{0,a,1\}$ and $\{0,b,1\}$. Clearly, Kleene’s Logic of Order fails the cancellation property.
 
@@ -705,18 +705,18 @@ A second strategy for generalizing logical matrices leaves the algebras of truth
 For an illustration of how this goes, fix a language $L$ and an algebra of truth values $\mathbf{A}$ in the same signature as the algebra $\mathbf{Fm}_L$ of sentences induced by $L$. Let $V$ be the universe of $\mathbf{A}$. By selecting an arbitrary subset $D$ of $V$ one defines a (one-dimensional) logical matrix $\mathcal{M}^1=\langle\mathbf{A},D\rangle$, to which a Tarskian-inspired natural notion of entailment (section 3.2) is associated setting $\Pi\vdash_{\mathcal{M}^1}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq D$ and $v[\Sigma]\subseteq U$. In this case one may identify the judgment of ‘assertion’ as characteristic of the set $D$ and identify the judgment of ‘denial’ as characteristic of the set $U=V\setminus D$, giving origin to Suszko’s reduction of the original ‘algebraic values’ into two ‘logical values’ that represent such judgments. Now, let a *two-dimensional logical matrix* $\mathcal{M}^2=\langle\mathbf{A},D_\mathsf{Y},D_\mathsf{N}\rangle$ for the language $L$ have both $D_\mathsf{Y}$ and $D_\mathsf{N}$ independently selected as designated subsets of $V$. One may associate $D_\mathsf{Y}$ with the cognitive attitude of ‘acceptance’, and one may associate $D_\mathsf{N}$ with the cognitive attitude of ‘rejection’. Within such a picture, it makes sense, in general, to consider for their own interest the ‘non-accepted’ values $\overline{D_\mathsf{Y}}=V\setminus D_\mathsf{Y}$ and the ‘non-rejected’ values $\overline{D_\mathsf{N}}=V\setminus D_\mathsf{N}$. Several different natural ‘mixed’ accounts of validity may then be associated to $\mathcal{M}^2$, according to which attitude one chooses as being relevant in evaluating the premise set, and which attitude one chooses as being relevant in evaluating the conclusion set. Some entailment patterns that may arise from such choices are:
 
 1. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gt}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq D_\mathsf{Y}$ and $v[\Sigma]\subseteq \overline{D_\mathsf{Y}}$ (‘accepting all sentences in *Π* implies accepting some sentence in $\Sigma$’)
-2. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gf}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq \overline{D_\mathsf{N}}$ and $v[\Sigma]\subseteq D_\mathsf{N}$ (‘non-rejecting all sentences in *Π* implies non-rejecting some sentence in $\Sigma$’)
-3. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gq}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq \overline{D_\mathsf{N}}$ and $v[\Sigma]\subseteq \overline{D_\mathsf{Y}}$ (‘non-rejecting all sentences in *Π* implies accepting some sentence in $\Sigma$’)
-4. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gp}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq D_\mathsf{Y}$ and $v[\Sigma]\subseteq D_\mathsf{N}$ (‘accepting all sentences in *Π* implies non-rejecting some sentence in $\Sigma$’)
+1. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gf}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq \overline{D_\mathsf{N}}$ and $v[\Sigma]\subseteq D_\mathsf{N}$ (‘non-rejecting all sentences in *Π* implies non-rejecting some sentence in $\Sigma$’)
+1. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gq}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq \overline{D_\mathsf{N}}$ and $v[\Sigma]\subseteq \overline{D_\mathsf{Y}}$ (‘non-rejecting all sentences in *Π* implies accepting some sentence in $\Sigma$’)
+1. $\Pi\vdash_{\mathcal{M}^2}^\mathsf{gp}\Sigma$ if there is no $\mathbf{A}$-valuation $v$ for which $v[\Pi]\subseteq D_\mathsf{Y}$ and $v[\Sigma]\subseteq D_\mathsf{N}$ (‘accepting all sentences in *Π* implies non-rejecting some sentence in $\Sigma$’)
 
 Note, on the one hand, that choices (a) and (b) reduce, respectively, to the natural entailment relations associated to the one-dimensional logical matrices $\mathcal{M}^1_\mathsf{Y}=\langle\mathbf{A},D_\mathsf{Y}\rangle$ and $\mathcal{M}^1_\mathsf{N}=\langle\mathbf{A},\overline{D_\mathsf{N}}\rangle$. On the other hand, whenever the pair of sets $D_\mathsf{Y}$ and $D_\mathsf{N}$ does not constitute a partition of the universe of truth values $V$, choices (c) and (d) provide accounts of validity that, as we shall point out, go beyond generalized consequence relations.
 
 An upgraded version of Suszko’s Thesis (section 4.3) may then be entertained, according to which one would say that a sentence *φ* is assigned, by a valuation $v$:
 
 1. the logical value $\mathsf{t}$ if it is both accepted and non-rejected (i.e., $v(\varphi)\in D_\mathsf{Y}\cap\overline{D_\mathsf{N}}$)
-2. the logical value $\mathsf{b}$ if it is both accepted and rejected (i.e., $v(\varphi)\in D_\mathsf{Y}\cap D_\mathsf{N}$)
-3. the logical value $\mathsf{n}$ if it is neither accepted nor rejected (i.e., $v(\varphi)\in \overline{D_\mathsf{Y}}\cap\overline{D_\mathsf{N}}$)
-4. the logical value $\mathsf{f}$ if it is both rejected and non-accepted (i.e., $v(\varphi)\in \overline{D_\mathsf{Y}}\cap D_\mathsf{N}$)
+1. the logical value $\mathsf{b}$ if it is both accepted and rejected (i.e., $v(\varphi)\in D_\mathsf{Y}\cap D_\mathsf{N}$)
+1. the logical value $\mathsf{n}$ if it is neither accepted nor rejected (i.e., $v(\varphi)\in \overline{D_\mathsf{Y}}\cap\overline{D_\mathsf{N}}$)
+1. the logical value $\mathsf{f}$ if it is both rejected and non-accepted (i.e., $v(\varphi)\in \overline{D_\mathsf{Y}}\cap D_\mathsf{N}$)
 
 Observe that each one of these new *logical values* corresponds to a combination of cognitive attitudes, rather than to a single designated set of truth values from $\mathcal{M}^2$, for the attitudes live at the edges, rather than at the nodes, of the well-known lattice $\mathbf{4}$ (section 2.3):
 
@@ -727,7 +727,7 @@ On what concerns the Tarskian conditions on consequence (section 3.2), it is wor
 Inferentially three-valued logics have been the object of intense study in recent years, with the help of two-dimensional logical matrices based on three-element algebras. For the sake of concreteness, fix $V=\{0,\tfrac{1}{2},1\}$ as the universe of the latter algebras. In such context, two particular definitional schemas have received more attention, namely:
 
 1. the $\vdash^\mathsf{gq}$ entailment pattern, choosing $D_\mathsf{Y}=\{\tfrac{1}{2},1\}$ and $D_\mathsf{N}=\{0,\tfrac{1}{2}\}$ as designated sets
-2. the $\vdash^\mathsf{gp}$ entailment pattern, choosing $D_\mathsf{Y}=\{1\}$ and $D_\mathsf{N}=\{0\}$ as designated sets
+1. the $\vdash^\mathsf{gp}$ entailment pattern, choosing $D_\mathsf{Y}=\{1\}$ and $D_\mathsf{N}=\{0\}$ as designated sets
 
 Schema 1 was explicitly proposed by G. Malinowski (1990)[^malinowski-1990] to illustrate a way of resisting Suszko’s bivalent reduction, and schema 2 was proposed by Frankowski (2004)[^frankowski-2004] to show how schema 1 could be dualized; both schemas were originally proposed in terms of consequence operators and Set-Fmla consequence relations.
 
@@ -918,7 +918,7 @@ Many-valued modal logics over an infinite algebra of truth values are frequently
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-manyvalued" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-manyvalued/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-manyvalued&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-manyvalued/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-manyvalued" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-manyvalued/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-manyvalued&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-manyvalued/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

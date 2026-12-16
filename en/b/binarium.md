@@ -11,10 +11,10 @@
 Some historians of medieval philosophy describe what they see as an Augustinian “doctrinal complex” that emerged in the late twelfth and early thirteenth centuries and that was the “common teaching” among scholastics after the 1220s.[^note-complex] Weisheipl [1980], pp. 242–43, lists five ingredients of this “Augustinian” synthesis:[^note-DeWulfList]
 
 1. voluntarism (an emphasis on the role of the will as distinct from the intellect)
-2. universal hylomorphism
-3. plurality of forms
-4. divine illumination, interpreted through the influence of Avicenna
-5. the real identity of the soul with its powers or faculties.
+1. universal hylomorphism
+1. plurality of forms
+1. divine illumination, interpreted through the influence of Avicenna
+1. the real identity of the soul with its powers or faculties.
 
 The second and third items on this list together make up what is sometimes called the *“binarium famosissimum,”* the “most famous pair.”
 

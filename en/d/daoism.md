@@ -32,7 +32,7 @@ Confucius historicized and rehabilitated the Shang relationship-morality, but di
 
 Philosophical accounts treat *Zhuangzi* as the mature version of Daoism. It accepted *and* emphasized how humans, natural social creatures, coordinated behavior using “sounds.” This makes *language* (言 *yán* speech, words) part of the “music of nature”—along with wind, birds, frogs and insects. Instead of eschewing language, the mature version emphasized the plethora of *naturally* possible *norms* (*dào*s) of language use.
 
-The terms for the Daoist school (道家 *dàojiā*) and its teachings (道教 *dàojiào*) were both coined during the eclectic Han dynasty following the Qin (221–206 BC) repression. A cult worshipping The Yellow Emperor and Laozi (Huang Lao) dominated Chinese officialdom. Pairing Laozi and Zhuangzi was not automatic. Laozi’s status in the religious ideology of the time left the *Zhuangzi* to be studied mainly as a separate thinker in the [Han Syncretic universe](../h/han-dynasty.md), sometimes as a sourcebook for dissidents until the fall of the Confucian dominated Han dynasty (206–220 BC). That relative obscurity also enveloped the other philosophical trends from the more vibrant *Hundred Schools* of the Classical, *Warring States* period, the Mohists and dialecticians (Later Mohists and School of Names).
+The terms for the Daoist school (道家 *dàojiā*) and its teachings (道教 *dàojiào*) were both coined during the eclectic Han dynasty following the Qin (221–206 BC) repression. A cult worshipping The Yellow Emperor and Laozi (Huang Lao) dominated Chinese officialdom. Pairing Laozi and Zhuangzi was not automatic. Laozi’s status in the religious ideology of the time left the *Zhuangzi* to be studied mainly as a separate thinker in the [Han Syncretic universe](../h/han-dynasty.md#KnowMethSyncHuai), sometimes as a sourcebook for dissidents until the fall of the Confucian dominated Han dynasty (206–220 BC). That relative obscurity also enveloped the other philosophical trends from the more vibrant *Hundred Schools* of the Classical, *Warring States* period, the Mohists and dialecticians (Later Mohists and School of Names).
 
 The Han blurred and blended Daoism with both the Yin-Yang school of Zouyan and the superstitious divination of the *Book of Changes*. All had an interest in understanding and finding guidance in nature, but none yielded reliable know-how. Joseph Needham (Needham 1986)[^needham-1986] famously (and controversially—see [Chinese Science](../c/chinese-phil-science.md)) argued that Daoist interest in nature was indirectly responsible for the famous advances in Chinese “Science.” Daoist inclined thinkers clearly did lead to the 20ᵗʰ C. surge of interest in Western science (evolution) and logic (Needham 1986; Jin 2020)[^jin-2020][^needham-1986]. Evolution was a particularly apt example of a natural *dào* linked to Zhuangzi’s insistence that we are a continuous part of nature’s emergent creatures, exploring and expanding into our environment. Big Bang theory would be the modern version of Shen Dao’s *Great Dào*.
 
@@ -131,8 +131,8 @@ Daoist perspectives on evolution emphasize finding and exploiting niches (*dào*
 The conceptual pivots of the Classical *dào*-following metaphorical gestalt shaped the mechanism for its understanding of natural guidance as norm causation. It frames Daoist metaphysics, epistemology and ethics. The central elements were:
 
 1. an external structure accessible for guidance, *dàos*;
-2. a “walker”; the external structure (a) guides the walker’s *conduct/behavior* (行 *xíng* walk:behave) and
-3. the internal *capacity/virtuosity* (德 *dé*) within (b) to use (a)’s structure to realize in real-time a behavior that follows that path through the environment.
+1. a “walker”; the external structure (a) guides the walker’s *conduct/behavior* (行 *xíng* walk:behave) and
+1. the internal *capacity/virtuosity* (德 *dé*) within (b) to use (a)’s structure to realize in real-time a behavior that follows that path through the environment.
 
 The metaphorical elements can be seen easily in the ancient form of the character for *dé* (德) here:
 
@@ -175,8 +175,8 @@ We find ethical guidance in the natural world. We can be better or worse at read
 Norms are *dào*s woven into the fabric of nature by the past. Daoist conception of norms differs from the Ru-Mo in:
 
 1. They focus on natural *and* social *dào*s (norms),
-2. They are skeptical of authority and speciesism (humanism), and
-3. They reflect from a detached perspective on the Ru-Mo moral dispute.
+1. They are skeptical of authority and speciesism (humanism), and
+1. They reflect from a detached perspective on the Ru-Mo moral dispute.
 
 Daoism has a more broadly naturalist conception of the emergence of *norms*. Cosmic history wears *dào*-like structures in the distribution of *stuff* into *things.* The parts of *dào* guiding natural living creatures are those knowable by them. Their *walking* these paths of possibility wears them into the natural and/or social environment. As *dào*s and their practitioners evolve, the *paths* become and deeper, wider and more attractive ways and the practitioners become more adept at following them. *Dào*, thus, constantly changes, evolves as do the things following *dào*s.
 
@@ -396,7 +396,7 @@ Respect takes the form of acknowledging that while we may know better what cours
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=daoism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/daoism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=daoism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/daoism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=daoism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/daoism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=daoism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/daoism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

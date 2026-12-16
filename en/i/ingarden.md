@@ -69,9 +69,9 @@ While the question of the ontological status of the literary work forms the work
 According to Ingarden, every literary work is composed of four heterogeneous strata:
 
 1. Word sounds and phonetic formations of higher order (including the typical rhythms and melodies associated with phrases, sentences and paragraphs of various kinds)
-2. Meaning units (formed by conjoining the sounds employed in a language with ideal concepts; these also range from the individual meanings of words to the higher-order meanings of phrases, sentences, paragraphs, etc.)
-3. Schematized aspects (these are the visual, auditory, or other ‘aspects’ via which the characters and places represented in the work may be ‘quasi-sensorially’ apprehended)
-4. Represented entities (the objects, events, states of affairs, etc. represented in the literary work and forming its characters, plot, etc.).
+1. Meaning units (formed by conjoining the sounds employed in a language with ideal concepts; these also range from the individual meanings of words to the higher-order meanings of phrases, sentences, paragraphs, etc.)
+1. Schematized aspects (these are the visual, auditory, or other ‘aspects’ via which the characters and places represented in the work may be ‘quasi-sensorially’ apprehended)
+1. Represented entities (the objects, events, states of affairs, etc. represented in the literary work and forming its characters, plot, etc.).
 
 Each of these strata has room for its own typical sorts of aesthetic value (or disvalue); thus we may distinguish the values of rhythm, alliteration, or mellifluousness at the level of word sounds, from the values in interesting (or jarring) juxtapositions of ideas and concepts at the level of meaning units, from the quasi-visual splendor of the scene presented, from the values of sympathetic or complex characters and intricate plots.
 
@@ -127,7 +127,7 @@ Ingarden was also a significant influence on the life and work of Pope John Paul
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ingarden" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ingarden/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ingarden&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ingarden/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ingarden" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ingarden/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ingarden&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ingarden/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

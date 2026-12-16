@@ -23,11 +23,11 @@ Lucretius’ insanity and miserable end in Jerome seem rather motivated by early
 The six books of the *DRN* display a clear architectural design:
 
 1. Atoms and void as the sole permanent entities
-2. Atomic motion and atomic shapes; the properties of compounds
-3. The nature and mortality of soul; curing the fear of death
-4. Activities of the soul: sensation and thought, volition, dreams and emotions
-5. Our world: cosmology, origins of life, and history of civilisation
-6. Meteorological and terrestrial phenomena
+1. Atomic motion and atomic shapes; the properties of compounds
+1. The nature and mortality of soul; curing the fear of death
+1. Activities of the soul: sensation and thought, volition, dreams and emotions
+1. Our world: cosmology, origins of life, and history of civilisation
+1. Meteorological and terrestrial phenomena
 
 The most obvious feature is the progression in scale of the subject-matter, in two-book increments. We start with the atomic level in books 1–2, move to the human scale in books 3 and 4, and then onto the cosmic in 5–6. Between each of the three pairs the first book concentrates on the nature or permanent properties of the subject, while the second depicts its powers and activity, the subject in action. Only the atoms, however, are indestructible and thus everlasting. All generated entities, from our souls to the cosmos, are compounds and so transient and destructible (on gods see section 7 below).
 
@@ -247,7 +247,7 @@ See Bailey and Smith, above. Also:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucretius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lucretius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lucretius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lucretius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lucretius" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lucretius/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lucretius&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lucretius/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

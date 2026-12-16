@@ -12,7 +12,7 @@ Now we look at a selection of examples from Boole’s two books to see just how 
 
 Boole used the following translations for the categorical propositions:
 
-<table> <thead> <tr> <th colspan="2">Propositions</th> <th><em>MAL</em> (1847, p. 26)</th> <th><em>LT</em> (1854, p. 64)</th> </tr> </thead> <tbody> <tr> <td>$A$</td> <td>All $X$ is $Y$</td> <td>$x(1-y) = 0$</td> <td>$x = vy$</td> </tr> <tr> <td>$E$</td> <td>No $X$ is $Y$</td> <td>$xy = 0$</td> <td>$xy = 0$</td> </tr> <tr> <td>$I$</td> <td>Some $X$ is $Y$</td> <td>$v = xy$</td> <td>$vx = vy$</td> </tr> <tr> <td>$O$</td> <td>Some $X$ is not $Y$</td> <td>$v = x(1-y)$</td> <td>$vx = v(1-y)$</td> </tr> </tbody> </table>
+<table class="cellpad-med-dense hrulesTH cell-left centered avoid-break"> <thead> <tr> <th colspan="2">Propositions</th> <th><em>MAL</em> (1847, p. 26)</th> <th><em>LT</em> (1854, p. 64)</th> </tr> </thead> <tbody> <tr> <td>$A$</td> <td>All $X$ is $Y$</td> <td>$x(1-y) = 0$</td> <td>$x = vy$</td> </tr> <tr> <td>$E$</td> <td>No $X$ is $Y$</td> <td>$xy = 0$</td> <td>$xy = 0$</td> </tr> <tr> <td>$I$</td> <td>Some $X$ is $Y$</td> <td>$v = xy$</td> <td>$vx = vy$</td> </tr> <tr> <td>$O$</td> <td>Some $X$ is not $Y$</td> <td>$v = x(1-y)$</td> <td>$vx = v(1-y)$</td> </tr> </tbody> </table>
 
 **Example 1.** A conversion by limitation argument:
 
@@ -65,7 +65,7 @@ The ad hoc justification is: just substitute $x = 1$ into the first equation.
 
 Using the General Method of *LT* from Section 6.2 one has:
 
-<table> <tbody> <tr> <td>$x(1-y) + (1-x) = 0$</td> <td>Reduction to a Single Equation</td> </tr> <tr> <td>$1-xy = 0$</td> <td>Simplify (ordinary algebra)</td> </tr> <tr> <td>$1(1-y) = 0$</td> <td>Eliminate $x$</td> </tr> <tr> <td>$y = 1$</td> <td>Simplify (ordinary algebra)</td> <td></td> </tr> </tbody> </table>
+<table class="cellpad-med-dense vert-top"> <tbody> <tr> <td>$x(1-y) + (1-x) = 0$</td> <td>Reduction to a Single Equation</td> </tr> <tr> <td>$1-xy = 0$</td> <td>Simplify (ordinary algebra)</td> </tr> <tr> <td>$1(1-y) = 0$</td> <td>Eliminate $x$</td> </tr> <tr> <td>$y = 1$</td> <td>Simplify (ordinary algebra)</td> <td></td> </tr> </tbody> </table>
 
 **Example 4.** Another hypothetical syllogism (the non–exclusive disjunctive syllogism):
 

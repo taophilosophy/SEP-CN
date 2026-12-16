@@ -186,15 +186,18 @@ Young and Kant are concerned with genius, specifically, but if we extend their r
 
 > *The imitation argument*
 >
+>
 > 1. All learning is a form of imitation.
-> 2. Imitating someone or something is incompatible with being creative.
-> 3. So, one cannot learn to be creative.
+> 1. Imitating someone or something is incompatible with being creative.
+> 1. So, one cannot learn to be creative.
+>
 >
 > *The rules argument*
 >
+>
 > 1. All learning consists in the following of rules.
-> 2. Following rules is incompatible with being creative.
-> 3. So, one cannot learn to be creative. (2014a: 266)
+> 1. Following rules is incompatible with being creative.
+> 1. So, one cannot learn to be creative. (2014a: 266)
 
 Gaut points out, first of all, that both arguments are invalid. In both cases, what the premises would entail is that learning cannot be creative, that, in other words, you cannot *learn creatively* (a claim about *how* you can learn). But even if that were true, it wouldn’t follow that you cannot *learn* *to be creative* (a claim about *what* you can learn). If you absorb the advice of a creative writing manual then this act of learning may not itself be creative. But if the manual is effective—and we’ll see in a moment how it can be—then what you will learn is how to become more creative.
 
@@ -211,9 +214,9 @@ There is a sense in which the question at hand can be answered empirically: We c
 *The constitutive argument*
 
 1. Creativity is a disposition—involving both the **ability** and the **motivation**—to produce things that are new and valuable, and to do so in ways that express one’s agency through “the exercise of choice, evaluation, understanding, and judgment” (Gaut 2014a: 273)[^gaut-2014a].
-2. At least some people can learn to enhance their creative **motivation**.
-3. At least some people can learn to enhance their creative **abilities**.
-4. So, at least some people can learn to become more creative.
+1. At least some people can learn to enhance their creative **motivation**.
+1. At least some people can learn to enhance their creative **abilities**.
+1. So, at least some people can learn to become more creative.
 
 Premise 1 recapitulates the point we’ve already seen Gaut and others defend (in §2.3 above), that creativity is not merely an ability but a disposition or trait, whereby the creative person is disposed or motivated to exercise that ability when given the opportunity.
 
@@ -294,17 +297,17 @@ Further, the range of phenomena that contemporary researchers countenance within
 Of course, many feats of human creativity, and the ones that are most interesting, go far beyond the basic formation of concepts. A major step toward explaining those feats is to recognize that what we call “the creative process”, as if it were a single, homogenous phenomenon, is in fact an assembly of multiple stages or operations. The simplest recognition of this fact is the *Geneplore* model which distinguishes just two stages: *generating* ideas and *exploring* ideas (Finke 1996; Smith, Ward, & Finke 1995)[^finke-1996][^smith-1995][^ward-1995]. This distinction may be seen as echoing one made by philosophers of science in the early twentieth century, between the *context of discovery* and the *context of justification* (Popper 1934)[^popper-1934]. Other theorists posit up to eight stages of creativity (for a summary of proposals, see Sawyer 2012: 89)[^sawyer-2012]. But the most influential stage-theory traces back to Henri Poincaré’s lecture, “Mathematical Creation” (1908 [1913: 383–394]), in which he identifies four phases in his own innovative work as a mathematician:
 
 1. conscious hard work or *preparation*,
-2. unconscious *incubation*,
-3. *illumination*, and
-4. *verification*.
+1. unconscious *incubation*,
+1. *illumination*, and
+1. *verification*.
 
 In his book, *The Art of Thought* (1926), the psychologist Graham Wallas endorses Poincaré’s four stages with corroborating evidence from the personal reports of other eminent scientists like Hermann von Helmholtz. Wallas’s scheme, as a development of Poincaré’s, is still the one that is most widely cited, and we employ a version of it here with some slightly different terminology and with two more substantive alterations: instead of “incubation”, we identify the second operation more generally as the “generation” of ideas, which may include unconscious incubation but may also occur in conscious, deliberate thought; and we add “externalization” for a total of five operations:
 
 1. *Preparation*—You invest a great deal of effort learning and practicing in order to acquire the knowledge, skills, and expertise required for work in a given domain.
-2. *Generation*—You produce new ideas, whether through conscious reflection or unconscious incubation.
-3. *Insight*—You consciously experience the emergence of a new idea, which would strike you with a feeling of surprise: “Aha!”, “Eureka!”
-4. *Evaluation –* You assess the idea to determine whether it should be discarded, retained, revised, or amended.
-5. *Externalization*—You express your idea in a concrete, observable form.
+1. *Generation*—You produce new ideas, whether through conscious reflection or unconscious incubation.
+1. *Insight*—You consciously experience the emergence of a new idea, which would strike you with a feeling of surprise: “Aha!”, “Eureka!”
+1. *Evaluation –* You assess the idea to determine whether it should be discarded, retained, revised, or amended.
+1. *Externalization*—You express your idea in a concrete, observable form.
 
 Artists provide compelling examples (though not the only ones) of each of these five operations. Such examples can be especially illustrative since they come straight from the artists’ mouths, as they reflect upon, and share, their creative process. The twentieth century painter Jacob Lawrence was known for painting in the style of visual narratives. Lawrence developed a system, much like a filmmaker’s storyboard, for the preparation of these paintings. He would lay as many as 60 wood panels on the studio floor, each with individual scenes and sometimes with captions. From these storyboards, Lawrence would generate and evaluate ideas and insights for a visual narrative, culminating in the paintings such as those in his *Migration Series* (see Whitney Museum, 2002, in Other Internet Resources). Toni Morrison, the Nobel prize winning novelist, remarks on the labors and sustained effort required at the preparation, generation, evaluation, and externalization stages of a creative writing process. Commenting on her novel *Jazz*, she says,
 
@@ -408,8 +411,10 @@ First, researchers have developed methods for using subjective report, where sub
 
 > Each of the three words in (a) and (b) below can form a compound word or two-word phrase with the solution word. The solution word can come before or after any of the problem words.
 >
+>
 > 1. french, car, shoe
-> 2. boot, summer, ground[^note-1]
+> 1. boot, summer, ground[^note-1]
+>
 >
 > (Bowden et al. 2005: 324)[^bowden-2005]
 
@@ -544,7 +549,7 @@ In a recent paper, Geraint Wiggins and Joydeep Bhattacharya (2014) highlight thi
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=creativity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/creativity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=creativity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/creativity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=creativity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/creativity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=creativity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/creativity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

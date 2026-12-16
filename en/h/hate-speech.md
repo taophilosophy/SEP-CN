@@ -123,8 +123,8 @@ Another important issue about slurs is their power to offend. Part of what makes
 Renée Bolinger (2017)[^bolinger-2017] discusses three ways to understand the claim that slurs are offensive:
 
 1. An audience actually took offense at a slurring utterance;
-2. The utterance warranted offense;
-3. Whether or not offense was warranted, it was rational for the audience to take offense.
+1. The utterance warranted offense;
+1. Whether or not offense was warranted, it was rational for the audience to take offense.
 
 The sense of ‘offense’ in (1) tracks how audiences actually respond at the moment of utterance. This could not be the sense in which offense is understood for at least two reasons. First, doing so would make the claim ‘slurs are offensive’ too strong. Since we would be tracking cases of actual offense, we would be focusing on particular *uses* of slurs, explaining what makes those utterances offensive rather than explicating the offensiveness of a linguistic class. As a result, the most natural interpretation of the claim would be that slurring utterances are invariably offensive, i.e., the use of slurs always provokes disliked mental states.
 
@@ -216,9 +216,9 @@ The second message is that Bush identifies with them, that he speaks their langu
 A *covert* dogwhistle, according to Saul, is “a dogwhistle that people fail to consciously recognize” (2018, 365). She is particularly interested in how covert intentional dogwhistles work in tandem with what psychologists have referred to as *racial resentment*, a belief system that is measured by the degree to which participants agree to the following four claims:
 
 1. Blacks no longer face much discrimination;
-2. Their disadvantage mainly reflects their poor work ethic;
-3. They are demanding too much too fast;
-4. They have gotten more than they deserve. (2018, 364 quoting Tesler & Sears 2010, 18)[^tesler-2010]
+1. Their disadvantage mainly reflects their poor work ethic;
+1. They are demanding too much too fast;
+1. They have gotten more than they deserve. (2018, 364 quoting Tesler & Sears 2010, 18)[^tesler-2010]
 
 According to Mendelberg, racial resentment remains widespread among white Americans even though explicitly racist appeals have come to be viewed as outside the bounds of acceptable political speech. (At least, that seemed to be the case up until the 2016 presidential election cycle.) White voters, on this model, tend to shy away from accepting explicitly racist proposals because they do not want to think of themselves as racist. The existence of racial resentment allows for the skilled intentional use of utterances that are unrelated to race on the surface yet access negative racial attitudes in a targeted audience, nudging them towards a particular course of action--e.g., voting for a preferred candidate.
 
@@ -257,7 +257,7 @@ John stopped smoking.
 The at-issue content of (3.8) is represented by (a) and the not-at-issue by (b):
 
 1. John does not smoke.
-2. John used to smoke.
+1. John used to smoke.
 
 Note the difficulty in directly denying the not-at-issue content. If one were to follow an utterance of (3.8) with,
 
@@ -270,7 +270,7 @@ you would presumably find this odd and incoherent. A much more elaborate stateme
 Applying this to view to ‘inner-city’ in (3.5), we end up with:
 
 1. **At-issue**: A poor, densely populated, high-crime, urban area.
-2. **Not-at-issue**: Those living in such areas are mostly African American.
+1. **Not-at-issue**: Those living in such areas are mostly African American.
 
 Because the racial component of (3.5) is not-at-issue, we have a reasonable explanation for why the following pair of sentences clash,
 
@@ -309,7 +309,7 @@ A contrasting view that draws on the same simple semantics is what Khoo calls th
 Khoo’s account is simple and compelling, but we may still wonder whether it is too liberal. For instance, expressions like ‘thug,’ ‘illegal alien,’ ‘welfare queen,’ and ‘terrorist’ seem to behave like the terms Khoo identifies as code words, yet they are generally understood to be explicitly racial in nature. Patrick O’Donnell (2017)[^o’donnell-2017] argues that the aforementioned expressions are not code words but *racialized terms*. O’Donnell characterizes the difference between racialized terms and code words in the following way:
 
 1. Racialized terms involve *direct* or *predicative* relations between a term and a racialized group whereas code words involve indirect inferential or associational relations, and
-2. Racialized terms elicit racial resentment by making salient race-specific interpretive options, whereas code words function by making salient race-neutral interpretive options (2017, 28).
+1. Racialized terms elicit racial resentment by making salient race-specific interpretive options, whereas code words function by making salient race-neutral interpretive options (2017, 28).
 
 O’Donnell agrees with Khoo that code words are picked out according to their contextual cognitive-pragmatic role, while claiming that this role differs between code words and racialized terms.
 
@@ -412,7 +412,7 @@ In each case, the aim of supported counterspeech is to empower the targets of ha
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hate-speech" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hate-speech/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hate-speech&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hate-speech/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hate-speech" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hate-speech/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hate-speech&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hate-speech/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -168,7 +168,7 @@ How will matters progress? How can philosophy advance beyond the current dispute
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=laws-of-nature" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/laws-of-nature/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=laws-of-nature&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/laws-of-nature/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=laws-of-nature" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/laws-of-nature/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=laws-of-nature&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/laws-of-nature/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -210,7 +210,7 @@ Portions of the 2006 update to this entry were drawn directly from the introduct
 
 [^carroll-2008]: –––, 2008, “Nailed to Hume’s Cross?,” in *Contemporary Debates in Metaphysics*, J. Hawthorne, T. Sider and D. Zimmerman, (eds.), Oxford: Basil Blackwell.
 
-[^laws-of-nature-2018]: ___, 2018, “Becoming Humean,” in *Laws of Nature*, W. Ott and L. Patton (eds.), Oxford: Oxford University Press.
+[^laws-of-nature-2018]: \_\_\_, 2018, “Becoming Humean,” in *Laws of Nature*, W. Ott and L. Patton (eds.), Oxford: Oxford University Press.
 
 [^cartwright-1980]: Cartwright, N., 1980, “Do the Laws of Physics state the Facts,” *Pacific Philosophical Quarterly*, 61: 75–84.
 

@@ -109,8 +109,8 @@ On pure non-cognitivist views, moral thoughts are constituted by sentiments. To 
 *The Argument from Internalism*
 
 1. Moral judgments are intrinsically at least defeasibly motivating. (Weak Internalism)
-2. Only non-cognitive psychological states with a world-to-mind direction of fit are intrinsically motivating; beliefs, which have a mind-to-world direction of fit, do not alone motivate (The Humean Theory of Motivation).
-3. So, moral judgments are (at least in part) constituted by non-cognitive psychological states.
+1. Only non-cognitive psychological states with a world-to-mind direction of fit are intrinsically motivating; beliefs, which have a mind-to-world direction of fit, do not alone motivate (The Humean Theory of Motivation).
+1. So, moral judgments are (at least in part) constituted by non-cognitive psychological states.
 
 The argument is clearly related to arguments from practicality against rationalism (see the [Anti-Rationalism Supplement](moral-sentimentalism.supplement1.md)). The first premise postulates an internal connection between moral judgment and motivation. Weak Internalists believe, roughly, that judging that I morally ought to stop downloading movies entails that I have at least some motivation to stop downloading movies. Otherwise I don’t genuinely regard the action as morally wrong. My moral convictions are manifest in my motivational tendencies, if not always in action. Why? Basically, because the point of thinking in moral terms isn’t to discover some facts about the universe, but to get ourselves to act in ways that allow us to live together and reap the benefits of cooperation. Simon Blackburn (1988)[^blackburn-1988] and Allan Gibbard (1990)[^gibbard-1990] point out that any evolutionary benefits moral thought might have depend on its practicality. (See also Lenman (1999)[^lenman-1999] and the entry on [Moral Motivation](../m/moral-motivation.md).)
 
@@ -125,9 +125,9 @@ Gibbard (1990)[^gibbard-1990], in turn, identifies narrowly moral judgments with
 The above argument concerns moral judgment as a psychological state, a kind of thought. But the term ‘judgment’ is sometimes also used for linguistic utterances. Likewise, the term ‘non-cognitivism’ is also used for a thesis about moral language. To minimize confusion, this entry will talk about moral terms, utterances, and sentences when it comes to linguistic entities, and reserve the term ‘expressivism’ for the linguistic thesis. Bearing these terminological stipulations in mind, any argument for non-cognitivism can be extended to an argument for expressivism with the addition of some deceptively simple premises:
 
 1. The meaning of a sentence is determined by the mental state it expresses. (Metasemantic Psychologism)
-2. Moral sentences express moral judgments.
-3. So, moral sentences express (at least in part) non-cognitive psychological states.
-4. So, the meaning of moral sentences is determined (at least in part) by non-cognitive psychological states.
+1. Moral sentences express moral judgments.
+1. So, moral sentences express (at least in part) non-cognitive psychological states.
+1. So, the meaning of moral sentences is determined (at least in part) by non-cognitive psychological states.
 
 Premise 4 is the key addition. It is not the only way to arrive at a broadly expressivist theory in ethics – earlier forms, such as emotivism (Ayer 1936; Stevenson 1944)[^ayer-1936][^stevenson-1944] and universal prescriptivism (Hare 1952)[^hare-1952] relied on the problematic assumption that the meaning of a sentence is to be understood on the basis of the effects it is used to achieve or the speech act it is used to perform. Metasemantic Psychologism doesn’t make this assumption, but simply derives the meaning of linguistic expressions from the thoughts that they express, rather than their truth-conditions or the possible worlds they rule out, as standard semantics does (Gibbard 1990: 92)[^gibbard-1990]
 
@@ -248,9 +248,9 @@ Ideal Dispositionalism comes in several varieties, which often correspond to vie
 First, the Euthyphro Dilemma derives its name from the Platonic dialogue in which Socrates argues against a version of Divine Command theory. Applied to ideal dispositionalism, it can be presented as follows:
 
 1. A subjectivist theory defines the subject whose responses determine the extension of evaluative properties either in evaluative terms, whose application presupposes mind-independent evaluative truths, or in non-evaluative terms.
-2. If the subject is defined in evaluative terms, the theory collapses into mind-independent realism: it presupposes the existence of at least some mind-independent evaluative truths.
-3. If the subject is defined in non-evaluative terms, her responses will be morally arbitrary and lacking in authority to determine the extension of evaluative properties.
-4. So, a subjectivist theory is either self-defeating (because of collapse into realism) or false (because of yielding arbitrary extensions for moral properties).
+1. If the subject is defined in evaluative terms, the theory collapses into mind-independent realism: it presupposes the existence of at least some mind-independent evaluative truths.
+1. If the subject is defined in non-evaluative terms, her responses will be morally arbitrary and lacking in authority to determine the extension of evaluative properties.
+1. So, a subjectivist theory is either self-defeating (because of collapse into realism) or false (because of yielding arbitrary extensions for moral properties).
 
 It is clear that subjectivist accounts with any kind of reductive ambition cannot embrace the first horn of the dilemma (see below for non-reductivist accounts). So it is the second horn that they must face. What exactly is the problem with it? According to Russ Shafer-Landau, it is that
 
@@ -404,7 +404,7 @@ Finally, *epistemic sentimentalism* is again in principle independent of other v
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-sentimentalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-sentimentalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-sentimentalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-sentimentalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-sentimentalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-sentimentalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-sentimentalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-sentimentalism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

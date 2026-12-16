@@ -53,9 +53,9 @@ After concluding that phenomena do not ultimately exist, Śāntarakṣita offers
 In these stanzas and in his accompanying auto-commentary, MAV, Śāntarakṣita presents the parameters for his definition of a conventional truth that is authentic (Skt. *tathya*, Tib. *yang dag pa*). They are:
 
 1. that which is known by a mind,
-2. that which has the ability to function (*i.e.*, that it is causally efficacious),
-3. that which is impermanent, and
-4. that which is unable to withstand analysis which searches for an ultimate nature or essence in entities.
+1. that which has the ability to function (*i.e.*, that it is causally efficacious),
+1. that which is impermanent, and
+1. that which is unable to withstand analysis which searches for an ultimate nature or essence in entities.
 
 In addition, later in the text, Śāntarakṣita describes such objects in a manner previously only used by proponents of the Yogācāra/Cittamātra school, namely, that such objects are “mere consciousness only”. (This aspect will be discussed below in the section entitled “Yogācāra-Madhyamaka Synthesis”.)
 
@@ -131,7 +131,7 @@ The crux of Śāntarakṣita’s response, again, relies on his presentation of 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saantarak-sita" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/saantarak-sita/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=saantarak-sita&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/saantarak-sita/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=saantarak-sita" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/saantarak-sita/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=saantarak-sita&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/saantarak-sita/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

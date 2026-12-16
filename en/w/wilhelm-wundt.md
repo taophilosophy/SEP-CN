@@ -458,7 +458,7 @@ Let us return to James’s mean remark[^note-53] about Wundt: he has no *noeud v
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilhelm-wundt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wilhelm-wundt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wilhelm-wundt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wilhelm-wundt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=wilhelm-wundt" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/wilhelm-wundt/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=wilhelm-wundt&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/wilhelm-wundt/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -666,7 +666,7 @@ that lets psychology found the historical sciences (*L* III: 227–8).
 
 [^araujo-2014a]: –––, 2014a, “Bringing New Archival Sources to Wundt Scholarship: The case of Wundt’s assistantship with Helmholtz”, *History of Psychology*, 17(1): 50–9.
 
-[^araujo-2014b]: –––, 2014b, “The emergence and development of Bekhterev’s psychoreflexology in relation to Wundt`s experimental psychology”, *Journal of the History of the Behavioral Sciences*, 50(2): 189–210.
+[^araujo-2014b]: –––, 2014b, “The emergence and development of Bekhterev’s psychoreflexology in relation to Wundt\`s experimental psychology”, *Journal of the History of the Behavioral Sciences*, 50(2): 189–210.
 
 [^araujo-2016]: –––, 2016, *Wundt and the Philosophical Foundations of Psychology: A Reappraisal*, Cham: Springer.
 

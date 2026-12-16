@@ -97,9 +97,9 @@ There is a difficulty for the idea that matter can act as the principle of indiv
 Put schematically, the argument looks like this:
 
 1. It is possible that Socrates and Callias be composed of numerically the same matter (albeit at different times).
-2. Socrates and Callias have the same form.
-3. Socrates and Callias are compounds of matter and form.
-4. Therefore, it is possible that Socrates and Callias are numerically the same.
+1. Socrates and Callias have the same form.
+1. Socrates and Callias are compounds of matter and form.
+1. Therefore, it is possible that Socrates and Callias are numerically the same.
 
 Of course two different people cannot be numerically the same. So, if the argument is valid, at least one of its premises must be false.
 
@@ -158,9 +158,9 @@ In this connection it is important to notice that Aristotle recognizes the exist
 The question of whether or not Aristotelian forms are “essentially matter-involving” is further complicated by some unclarity about what this description precisely amounts to. In particular, it is unclear whether it is supposed to be a thing’s form, which is also its essence, which is matter-involving, or the essence of the form (or both). Aristotle identifies a thing’s form with its essence at *Metaphysics* vii 7, 1032b1–2: “by form I mean the essence of each thing and ‹its› primary substance”. (He makes the same identity claim at vii 10, 1035b32, cf. also viii 4, 1044a36.) With this in mind, we can divide the possible views about matter-involving forms into the following four positions, with ascending degrees of matter-involvement:
 
 1. Pure forms: natural compounds (and their forms) have forms or essences that are not matter-involving.
-2. Compounds have forms or essences that involve matter, i.e., matter is part of the compound’s essence or form. The form that is part of the compound’s form, however, itself has a *further* form or essence that is not matter-involving.
-3. As in (2), compounds have forms or essences that involve matter; but forms themselves have no essences or forms.
-4. As in (2) and (3), compounds have forms or essences that involve matter; and so do forms, i.e., not only are the forms or essences of compounds themselves in some sense compounds of matter and form, as in (2) and (3), but they themselves have *further* essences or forms that are compounds of matter and form.
+1. Compounds have forms or essences that involve matter, i.e., matter is part of the compound’s essence or form. The form that is part of the compound’s form, however, itself has a *further* form or essence that is not matter-involving.
+1. As in (2), compounds have forms or essences that involve matter; but forms themselves have no essences or forms.
+1. As in (2) and (3), compounds have forms or essences that involve matter; and so do forms, i.e., not only are the forms or essences of compounds themselves in some sense compounds of matter and form, as in (2) and (3), but they themselves have *further* essences or forms that are compounds of matter and form.
 
 A serious objection to position (4) is that it apparently leads to a vicious infinite regress: if a compound’s essence or form is itself a compound of matter and form, and this second form has an essence or form which is also a hylomorphic compound, etc., every compound will have an infinite series of essences or forms associated with it. Socrates is (essentially) a compound of matter and form, so is his form, so is its form, etc. Note that this regress only applies if all forms are held to be matter-involving. It does not afflict the more moderate matter-involving position, (2), since it holds that the form of the compound is matter-involving, and hence has both material and formal parts, but that this second form, the form of the form, is pure, and has itself as a form, e.g., the form of a computer may be computing functions in certain suitable matter, but the formal part of that form (computing functions) would be pure. The regress is not merely unattractively bloated and otiose. If a full explanation of what something is requires one to list an infinite series of forms, such explanations will not be viable for finite beings like us.
 
@@ -182,7 +182,7 @@ In any event, one can see that Aristotle’s initial contrast between matter and
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=form-matter" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/form-matter/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=form-matter&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/form-matter/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=form-matter" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/form-matter/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=form-matter&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/form-matter/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

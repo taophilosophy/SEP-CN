@@ -97,9 +97,9 @@ Recall Boethius (*Consolation*, V.VI., here in a different translation, by Stewa
 Stump and Kretzmann distill four ingredients from this claim.
 
 1. A timeless being has life (of a non-biological kind), i.e. is alive. That is, abstracta (if there are any), like numbers or sets, don’t count. Neither would the world, even if it was sempiternal.
-2. The life of a timeless being is without limit and cannot be limited. It cannot begin or end. It is impossible for it not to have infinite duration.
-3. The life of a timeless being therefore involves a special sort of, atemporal, duration.
-4. A timeless being possesses its life all at once, completely. That is, it doesn’t experience succession. This, according to Stump and Kretzmann, is what makes it the case that a timeless being is outside of time. By contrast, a living being in time experiences succession, only ever possessing one moment of its life at a time.
+1. The life of a timeless being is without limit and cannot be limited. It cannot begin or end. It is impossible for it not to have infinite duration.
+1. The life of a timeless being therefore involves a special sort of, atemporal, duration.
+1. A timeless being possesses its life all at once, completely. That is, it doesn’t experience succession. This, according to Stump and Kretzmann, is what makes it the case that a timeless being is outside of time. By contrast, a living being in time experiences succession, only ever possessing one moment of its life at a time.
 
 Not only does a timeless being not experience succession, but its life’s events don’t involve succession. Since change requires succession, a timeless being doesn’t change. But a timeless being is still presently alive in some sense of “presently”. Moreover, the events in that being’s life are simultaneous in some sense, both with each other and with temporal items.
 
@@ -426,7 +426,7 @@ More recently, some physicists and philosophers of physics working on approaches
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=eternity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/eternity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=eternity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/eternity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=eternity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/eternity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=eternity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/eternity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

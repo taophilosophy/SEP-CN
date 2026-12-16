@@ -16,7 +16,7 @@ The theory of the syllogisms developed independently in the Arabic tradition. Al
 
 ## 1. Aristotle’s Theory
 
-In the *Prior Analytics*, Aristotle presents the first system of logic, the theory of the syllogism (see the entry on [Aristotle’s logic](../a/aristotle-logic.md) and ch. 1 of Lagerlund 2000 for further details). A syllogism is a deduction consisting of three sentences: two premises and a conclusion. Syllogistic sentences are categorical sentences involving a subject and a predicate connected by a copula (verb). These are in turn divided into four different classes: universal affirmative (a), particular affirmative (i), universal negative (e) and particular negative (o), written by Aristotle as follows:
+In the *Prior Analytics*, Aristotle presents the first system of logic, the theory of the syllogism (see the entry on [Aristotle’s logic](../a/aristotle-logic.md) and ch. 1 of Lagerlund 2000 for further details)[^lagerlund-2000]. A syllogism is a deduction consisting of three sentences: two premises and a conclusion. Syllogistic sentences are categorical sentences involving a subject and a predicate connected by a copula (verb). These are in turn divided into four different classes: universal affirmative (a), particular affirmative (i), universal negative (e) and particular negative (o), written by Aristotle as follows:
 
 | a | – | A belongs to all B (AaB) |
 | - | - | ------------------------ |
@@ -26,7 +26,7 @@ In the *Prior Analytics*, Aristotle presents the first system of logic, the theo
 
 The subject and predicate in the categorical sentences used in a syllogism are called terms (*horoi*) by Aristotle. There are three terms in a syllogism: a major, a minor, and a middle term. The major and the minor are called the extremes (*akra*), i.e., the major extreme (*meizon akron*) and the minor extreme (*elatton akron*), and they form the predicate and the subject of the conclusion. The middle (*meson*) term is what joins the two premises. These three terms can be combined in different ways to form three figures (*skhemata*), which Aristotle presents in the *Prior Analytics* (A is the major, B the middle, and C the minor term):
 
-<table> <tr> <td> <table class="syl cell-center avoid-break"> <tr> <td>I.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>A &ndash; C</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>II.</td></tr> <tr> <td>B &ndash; A</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>A &ndash; C</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>III.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">C &ndash; B</td></tr> <tr> <td>A &ndash; C</td></tr> </table> </td></tr> </table>
+<table class="centered cellpad-med-dense"> <tr> <td> <table class="syl cell-center avoid-break"> <tr> <td>I.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>A &ndash; C</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>II.</td></tr> <tr> <td>B &ndash; A</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>A &ndash; C</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>III.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">C &ndash; B</td></tr> <tr> <td>A &ndash; C</td></tr> </table> </td></tr> </table>
 
 When the four categorical sentences are placed into these three figures, Aristotle ends up with the following 14 valid moods (in parentheses are the medieval mnemonic names for the valid moods; see Spade 2002, pp. 29–33, and Lagerlund 2008, for the significance of these names)[^lagerlund-2008]:
 
@@ -71,11 +71,11 @@ During the Middle Ages, (1:1) was called an accidental (*per accidens*) conversi
 Not all incomplete syllogisms were reduced to complete syllogisms; Aristotle also gave other arguments for them. He used two methods to prove the incomplete syllogisms: *reductio ad impossibile* and *ekthesis*. Thus, he proves Baroco by impossibility, from the assumption that the premises are true and the conclusion false (*An. Pr.* I.5, 27a36-b1):
 
 1. BaA Premise
-2. BoC Premise
-3. AaC Assumed as the negation of the conclusion
-4. BaC From (i) and (iii) by Barbara
-5. $\bot$ From (ii) and (iv)
-6. AoC From (iii) and (v)
+1. BoC Premise
+1. AaC Assumed as the negation of the conclusion
+1. BaC From (i) and (iii) by Barbara
+1. $\bot$ From (ii) and (iv)
+1. AoC From (iii) and (v)
 
 Medieval logicians used this method as well, following Aristotle.
 
@@ -100,11 +100,11 @@ AeC, BaC, therefore, AoB.
 Based on these rules, the *ekthesis* method permits straightforward proofs of the third figure syllogisms. Aristotle proves Darapti (*An. Pr.* I.6, 28a22–26) and mentions that Bocardo is provable by *ekthesis* (*An. Pr.* I.6, 28b20–21). The proof of Bocardo is as follows:
 
 1. AoB Premise
-2. CaB Premise
-3. AeD From (i) and (1:5)
-4. BaD From (i) and (1:5)
-5. CaD From (ii), (iv) and Barbara
-6. AoC From (iii), (v) and (1:7)
+1. CaB Premise
+1. AeD From (i) and (1:5)
+1. BaD From (i) and (1:5)
+1. CaD From (ii), (iv) and Barbara
+1. AoC From (iii), (v) and (1:7)
 
 Yet this account of the *ekthesis* proof is not without its problems. Even in antiquity, Aristotle was accused of arguing in a circle, since (1:6) and (1:7) seem to correspond to the third figure incomplete syllogisms Darapti and Felapton. (1:4)–(1:7) also seem superfluous, and in fact Alexander of Aphrodisias (fl. c. 200 AD) was able to show that *ekthesis* is really all Aristotle needed, since all the valid moods can be proved with it. Aristotle also used counterexamples to show that a mood is invalid.
 
@@ -220,7 +220,7 @@ Boethius made no substantial contribution to the theory of the syllogism, though
 
 Put in this way, it is more obvious that they are subject predicate sentences, and moreover, that the syllogisms are deductions rather than conditional sentences. As a result, the four figures look different:
 
-<table> <tr> <td> <table class="syl cell-center avoid-break"> <tr> <td>I.</td></tr> <tr> <td>B &ndash; A</td></tr> <tr> <td class="rule-below">C &ndash; B</td></tr> <tr> <td>C &ndash; A</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>II.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">C &ndash; B</td></tr> <tr> <td>C &ndash; A</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>III.</td></tr> <tr> <td>B &ndash; A</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>C &ndash; A</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>IV.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>C &ndash; A</td></tr> </table></td></tr> </table>
+<table class="centered cellpad-med-dense"> <tr> <td> <table class="syl cell-center avoid-break"> <tr> <td>I.</td></tr> <tr> <td>B &ndash; A</td></tr> <tr> <td class="rule-below">C &ndash; B</td></tr> <tr> <td>C &ndash; A</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>II.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">C &ndash; B</td></tr> <tr> <td>C &ndash; A</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>III.</td></tr> <tr> <td>B &ndash; A</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>C &ndash; A</td></tr> </table> </td> <td> <table class="syl cell-center avoid-break"> <tr> <td>IV.</td></tr> <tr> <td>A &ndash; B</td></tr> <tr> <td class="rule-below">B &ndash; C</td></tr> <tr> <td>C &ndash; A</td></tr> </table></td></tr> </table>
 
 In systematic terms, Boethius’ change makes no difference and all medieval logicians writing after him adopted it, even though it makes the first figure syllogisms less evident. According to Aristotle, the first syllogism of the first figure (Barbara) should read: ‘A belongs to all B, B belongs to all C; therefore A belongs to all C’. This is obviously valid by the transitivity of inclusion. But if we line up the same syllogism using Boethian formulation we get: ‘Every B is A, Every C is B; therefore Every C is A’. This is not at all as obvious and we have to switch the places of the premises to get the same transitivity characteristic: ‘Every C is B, Every B is A; therefore Every C is A’. Beyond this small but significant change, Boethius does not contribute much to the theory, though he is a little more interested than Aristotle in the different kinds of conversion. His hypothetical syllogistic is, on the other hand, rather novel.
 
@@ -434,7 +434,7 @@ A composite modal sentence corresponds to a *de dicto* modal sentence. The word 
 
 > quantity/subject/copula, mode, [quality]/predicate
 
-Here, the mode is thought to qualify the copula and thus to divide the sentence into two parts (hence the name, ‘divided modal sentence’). This type of modal sentence was characterized as *de re* because what is modified is how things (*res*) are related to each other, rather than the truth of what is said by the sentence (*dictum*) (see Lagerlund 2000: 35–39, and the entry on [medieval theories of modality](../m/modality-medieval.md) for further details).
+Here, the mode is thought to qualify the copula and thus to divide the sentence into two parts (hence the name, ‘divided modal sentence’). This type of modal sentence was characterized as *de re* because what is modified is how things (*res*) are related to each other, rather than the truth of what is said by the sentence (*dictum*) (see Lagerlund 2000: 35–39, and the entry on [medieval theories of modality](../m/modality-medieval.md) for further details)[^lagerlund-2000].
 
 Like virtually all medievals, Abelard thought that Aristotle’s modal syllogistic was a theory for *de re* modal sentences. He says very little about it in his logical works, however. In less than five pages in the *Dialectica* (245–249) he treats modal, oblique, and temporal syllogistic logic. Earlier in the same work, he says a little about conversion rules. He argues in both the *Dialectica* (195–196) and the *Logica* (15–16) that the conversion rules can be defended even on a *de re* reading, but the conversions he discusses are not modal conversions since the mode must be attached to the predicate and follow the term in the conversion, making the conversion into the conversion of an assertoric sentence. The conversions of *de re* modal sentences, as Abelard has defined them, do not hold, as Paul Thom has convincingly shown. (Thom 2003: 57–58.)[^thom-2003]
 
@@ -527,7 +527,7 @@ $\forall x (Bx \mathbin{\&} \Diamond(c = x) \supset Bc)$.
 
 If (6:3) is an accurate interpretation of (6:2), then it seems true since $(\Diamond(t = t') \supset(t = t'))$ is true for identity statements in Kripke’s S5 if $t$ and $t'$ are rigid designators.
 
-Given his interpretation of divided modal sentences and consequences like (6:2), Campsall manages to prove the conversion rules. Like Kilwardby, he approximates Aristotle’s original system but in the end does not preserve all of its features. The most interesting features of Campsall’s work, however, are not the result of his efforts to prove Aristotle right, but of his apparently successful solutions. His concept of contingency allows for simultaneous alternatives, such that if something exists, it is possible for it not to exist at that very same moment. Campsall thus abandons the fundamental Aristotelian principle of the necessity of the present (see Knuuttila 1993 and the entry on [medieval theories of modality](../m/modality-medieval.md) for discussion of criticisms of this principle in the late thirteenth century). But Campsall’s analysis is complicated by the fact that, as we have seen, he also accepts the principle that what can exist now does exist now, and that what does not exist now is necessarily non-existent now. In other words, he denies the necessity of the present for affirmative sentences and accepts it for negative ones. There is thus an asymmetry between affirmative and negative modal sentences in Campsall’s system.
+Given his interpretation of divided modal sentences and consequences like (6:2), Campsall manages to prove the conversion rules. Like Kilwardby, he approximates Aristotle’s original system but in the end does not preserve all of its features. The most interesting features of Campsall’s work, however, are not the result of his efforts to prove Aristotle right, but of his apparently successful solutions. His concept of contingency allows for simultaneous alternatives, such that if something exists, it is possible for it not to exist at that very same moment. Campsall thus abandons the fundamental Aristotelian principle of the necessity of the present (see Knuuttila 1993 and the entry on [medieval theories of modality](../m/modality-medieval.md) for discussion of criticisms of this principle in the late thirteenth century)[^knuuttila-1993]. But Campsall’s analysis is complicated by the fact that, as we have seen, he also accepts the principle that what can exist now does exist now, and that what does not exist now is necessarily non-existent now. In other words, he denies the necessity of the present for affirmative sentences and accepts it for negative ones. There is thus an asymmetry between affirmative and negative modal sentences in Campsall’s system.
 
 Accepting simultaneous alternatives and denying the necessity of the present are typical of modal semantics and modal logic after Campsall, especially in the work of figures such as William of Ockham and John Buridan. It is historically interesting that Campsall employs these principles in his work, even though they are embedded in a theory whose elements point in another direction, towards Kilwardby. Campsall’s problematization of the necessity of the present also indicates that he wants to separate logic from ontology. In many respects, he paves the way for the next generation of logicians. His complicated interpretation also shows that no matter how hard one might try, there is no way to give a consistent interpretation of what Aristotle says in the *Prior Analytics* (for discussion, see Lagerlund 2000, Thom 2003 and Knuuttila 2008)[^knuuttila-2008][^lagerlund-2000][^lagerlund-2008][^thom-2003].
 
@@ -753,7 +753,7 @@ The history of syllogistic does not end with the Middle Ages, of course, but it 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-syllogism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-syllogism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-syllogism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/medieval-syllogism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=medieval-syllogism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/medieval-syllogism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=medieval-syllogism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/medieval-syllogism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

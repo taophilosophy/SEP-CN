@@ -18,7 +18,7 @@ The formal work on judgment aggregation stemmed from the “doctrinal paradox”
 
 In Kornhauser and Sager’s court example (1993), a three-member court has to reach a verdict in a breach of contract case between a plaintiff and a defendant. According to the contract law, the defendant is liable for breach of contract (proposition *r*) if and only if the contract forbid the defendant to do a certain action *X* (proposition *p*) and the defendant did action *X* (proposition *q*). Suppose that the three judges express the judgments as in Table 1.
 
-<table> <tr> <td></td> <td>Obligation (<i>p</i>) </td> <td>Action (<i>q</i>) </td> <td>Defendant liable (<i>r</i>) </td> </tr> <tr> <td>Judge 1 </td> <td>True </td> <td>True </td> <td>True </td> </tr> <tr> <td>Judge 2 </td> <td>True </td> <td>False </td> <td>False </td> </tr> <tr> <td>Judge 3 </td> <td>False </td> <td>True </td> <td>False </td> </tr> <tr> <td>Majority </td> <td>True </td> <td> True </td> <td>False </td> </tr> </table>
+<table class="hrules cellpad-med centered vert-top"> <tr> <td></td> <td>Obligation (<i>p</i>) </td> <td>Action (<i>q</i>) </td> <td>Defendant liable (<i>r</i>) </td> </tr> <tr> <td>Judge 1 </td> <td>True </td> <td>True </td> <td>True </td> </tr> <tr> <td>Judge 2 </td> <td>True </td> <td>False </td> <td>False </td> </tr> <tr> <td>Judge 3 </td> <td>False </td> <td>True </td> <td>False </td> </tr> <tr> <td>Majority </td> <td>True </td> <td> True </td> <td>False </td> </tr> </table>
 
 *Table 1:* The doctrinal paradox
 
@@ -139,7 +139,7 @@ $$ \textit{mod}(\Delta_{\textit{IC}}(E)) = \textit{min} (\textit{mod} (\textit{I
 A distance *d* between interpretations is a total function $d: W \times W \rightarrow R^{+}$ such that for all $\omega, \omega'\in W$:
 
 1. $d(\omega ,\omega') = d(\omega',\omega )$
-2. $d(\omega ,\omega') = 0 \textrm{ iff } \omega =\omega'$.
+1. $d(\omega ,\omega') = 0 \textrm{ iff } \omega =\omega'$.
 
 The first point states that the distance is symmetric. Suppose there are three belief bases: $K_1 = K_3 = \{a, b, \neg c, d\}$ and $K_2 = \{\neg a, b, c, d\}$. If we denote by $\omega_i$ the interpretation of $K_i$, we have $\omega_1 = \omega_3 = (1,1,0,1)$ and $\omega_2 = (0,1,1,1)$. The first point requires that $d(\omega_1 ,\omega_2) = d(\omega_2 ,\omega_1)$. The second point states that if two interpretations are identical, the distance is 0, so $d(\omega_1 ,\omega_3) = 0$.[^note-2]
 
@@ -152,8 +152,8 @@ We can now define the distance between an interpretation *ω* and a belief profi
 Technically, an aggregation function $D: R^{+n} \rightarrow R^{+}$ assigns a nonnegative real number to every n-ary tuple of nonnegative real numbers. For any $x_1,\ldots, x_{n}, x, y \in R^{+}, D$ satisfies the following properties:
 
 1. if $x\ge y$, then $D(x_1,\ldots , x,\ldots , x_{n})\ge D(x_1,\ldots , y,\ldots , x_{n})$
-2. $D(x_1,\ldots , x,\ldots , x_{n})=0$ if and only if $x_1=\ldots =x_{n}=0$
-3. $D(x)=x$
+1. $D(x_1,\ldots , x,\ldots , x_{n})=0$ if and only if $x_1=\ldots =x_{n}=0$
+1. $D(x)=x$
 
 The outcome of the merging operator clearly depends on the chosen distance functions *d* and *D*. Among the first proposals (Lin and Mendelzon 1999; Revesz 1993)[^lin-1999][^revesz-1993] it was to adopt the *Hamming distance* (defined below) for *d* and the *sum* or the *max* for *D* (denoted respectively $D_{\Sigma}$ and $D_{\textit{Max}}$).[^note-3] When *D* is the sum, the global distance is obtained by summing the individual ones. The corresponding merging operator is a majority operator and is called *minisum* as it will select those interpretations that minimize the sum. The merging operator that uses $D_{\textit{Max}}$ is known as *minimax* and outputs the judgment set that minimizes the maximal distance to the individual bases (Brams et al. 2007b)[^brams-2007b]. Intuitively, *minimax* aims at minimizing the disagreement with the most dissatisfied individual. Two opposite outcomes may be selected when $D_{\Sigma}$ or $D_{\textit{Max}}$ is used (Brams et al. 2007b; Eckert and Klamler 2007)[^brams-2007b][^eckert-2007].
 
@@ -181,7 +181,7 @@ $$\begin{align} K_1 &= \{p, q, r\} \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textit{mod
 
 Table 2 shows the result for the majority operator that minimizes the sum of the Hamming distances. In the first column are all the interpretations for the propositional variables *p*, *q*, and *r*. The interpretations that are not models of the *IC* have a shaded background. So, for example, $(1,0,1)$ cannot be selected as the collective outcome because it violates the legal doctrine. The numbers in the $d_H (\cdot,K_1)$, $d_H(\cdot,K_{2})$, and $d_H(\cdot,K_{3})$ columns are the Hamming distances of each $K_i$ from the corresponding interpretation. In the last column are the sums of the Hamming distances.
 
-<table> <tr> <td></td> <td> $d_{H}(\cdot,K_{1})$ </td> <td> $d_{H}(\cdot,K_{2})$ </td> <td> $d_{H}(\cdot,K_{3})$ </td> <td> $\Sigma(d_{H} (\cdot,E))$ </td> </tr> <tr> <td> $(1,1,1)$ </td> <td> 0 </td> <td> 2 </td> <td> 2 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(1,1,0)$ </td> <td> 1 </td> <td> 1 </td> <td> 1 </td> <td> 3 </td> </tr> <tr style="background:lightgray"> <td> $(1,0,1)$ </td> <td> 1 </td> <td> 3 </td> <td> 1 </td> <td> 5 </td> </tr> <tr> <td> $(1,0,0)$ </td> <td> 2 </td> <td> 2 </td> <td> 0 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(0,1,1)$ </td> <td> 1 </td> <td> 1 </td> <td> 3 </td> <td> 5 </td> </tr> <tr> <td> $(0,1,0)$ </td> <td> 2 </td> <td> 0 </td> <td> 2 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(0,0,1)$ </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> 6 </td> </tr> <tr> <td> $(0,0,0)$ </td> <td> 3 </td> <td> 1 </td> <td> 1 </td> <td> 5 </td> </tr> </table>
+<table class="hrules cellpad-med-dense centered cell-center avoid-break vert-top"> <tr> <td></td> <td> $d_{H}(\cdot,K_{1})$ </td> <td> $d_{H}(\cdot,K_{2})$ </td> <td> $d_{H}(\cdot,K_{3})$ </td> <td> $\Sigma(d_{H} (\cdot,E))$ </td> </tr> <tr> <td> $(1,1,1)$ </td> <td> 0 </td> <td> 2 </td> <td> 2 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(1,1,0)$ </td> <td> 1 </td> <td> 1 </td> <td> 1 </td> <td> 3 </td> </tr> <tr style="background:lightgray"> <td> $(1,0,1)$ </td> <td> 1 </td> <td> 3 </td> <td> 1 </td> <td> 5 </td> </tr> <tr> <td> $(1,0,0)$ </td> <td> 2 </td> <td> 2 </td> <td> 0 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(0,1,1)$ </td> <td> 1 </td> <td> 1 </td> <td> 3 </td> <td> 5 </td> </tr> <tr> <td> $(0,1,0)$ </td> <td> 2 </td> <td> 0 </td> <td> 2 </td> <td> 4 </td> </tr> <tr style="background:lightgray"> <td> $(0,0,1)$ </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> 6 </td> </tr> <tr> <td> $(0,0,0)$ </td> <td> 3 </td> <td> 1 </td> <td> 1 </td> <td> 5 </td> </tr> </table>
 
 *Table 2*
 
@@ -221,7 +221,7 @@ In those situations in which we can assume that there is a fact of the matter (f
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=belief-merging" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/belief-merging/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=belief-merging&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/belief-merging/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=belief-merging" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/belief-merging/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=belief-merging&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/belief-merging/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

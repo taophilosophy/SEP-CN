@@ -83,11 +83,11 @@ The third and most prominent argument for the DRR is the argument from respect. 
 The argument from respect runs as such:
 
 1. Each citizen deserves to be respected as a person.
-2. If each citizen deserves to be respected as a person, then there is a powerful prima facie presumption against the permissibility of state coercion. (On this basic claim, See Gaus, 2010, Gaus and Vallier, 2009.)[^gaus-2010][^gaus-2009]
-3. So, there is a powerful prima facie presumption against the permissibility of state coercion.
-4. If the presumption against state coercion is to be overcome (as it sometimes must be), then state coercion must be justified to those who are coerced.
-5. If state coercion must be justified to those who are coerced, then any coercive law that lacks a plausible secular rationale is morally illegitimate (as there will be many to whom such coercion cannot be justified).
-6. If any coercive law that lacks a plausible secular rationale is morally illegitimate, then a citizen ought not to support any law that he believes to have only a religious rationale.
+1. If each citizen deserves to be respected as a person, then there is a powerful prima facie presumption against the permissibility of state coercion. (On this basic claim, See Gaus, 2010, Gaus and Vallier, 2009.)[^gaus-2010][^gaus-2009]
+1. So, there is a powerful prima facie presumption against the permissibility of state coercion.
+1. If the presumption against state coercion is to be overcome (as it sometimes must be), then state coercion must be justified to those who are coerced.
+1. If state coercion must be justified to those who are coerced, then any coercive law that lacks a plausible secular rationale is morally illegitimate (as there will be many to whom such coercion cannot be justified).
+1. If any coercive law that lacks a plausible secular rationale is morally illegitimate, then a citizen ought not to support any law that he believes to have only a religious rationale.
 
 However, on the assumption that the antecedent to premise (4) is true—that there are cases in which the state must coerce—it follows (given a few other assumptions) that:
 

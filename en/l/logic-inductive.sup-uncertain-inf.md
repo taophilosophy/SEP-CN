@@ -33,20 +33,20 @@ Here are the axioms for the *Plausibility Relations* and the *Qualitative Probab
 **Axioms for the *Plausibility Relations*** Each *plausibility relation* $\succcurlyeq$ satisfies the following axioms:
 
 1. if $\vDash A$, then *not* ${\neg}A \succcurlyeq A$;
-2. if $B \vDash A$, then $A \succcurlyeq B$;
-3. if $A \vDash B$ and $B \vDash A$ (i.e., if $A$ is logically equivalent to $B$), then: (1) if $A \succcurlyeq C$, then $B \succcurlyeq C$; and (2) if $D \succcurlyeq A$, then $D \succcurlyeq B$;
-4. if $A \succcurlyeq B$ and $B \succcurlyeq C$, then $A \succcurlyeq C$.
+1. if $B \vDash A$, then $A \succcurlyeq B$;
+1. if $A \vDash B$ and $B \vDash A$ (i.e., if $A$ is logically equivalent to $B$), then: (1) if $A \succcurlyeq C$, then $B \succcurlyeq C$; and (2) if $D \succcurlyeq A$, then $D \succcurlyeq B$;
+1. if $A \succcurlyeq B$ and $B \succcurlyeq C$, then $A \succcurlyeq C$.
 
 **Axioms for the *Qualitative Probability Relations*** To get the *qualitative probability relations* we add the axioms
 
 1. if $\vDash{\neg}(A\cdot C)$ and $\vDash{\neg}(B\cdot C)$, then $A \succcurlyeq B$ if and only if $(A \vee C) \succcurlyeq(B \vee C)$.
-2. $A \succcurlyeq B$ or $B \succcurlyeq$ A;
+1. $A \succcurlyeq B$ or $B \succcurlyeq$ A;
 
 The typical axioms for *quantitative probability* are as follows:
 
 1. for all sentences $A, 0 \le P[A] \le 1$;
-2. if $\vDash C$, then $P[C] = 1$;
-3. if $\vDash{\neg}(A\cdot B)$, then $P[(A \vee B)] = P[A] + P[B]$.
+1. if $\vDash C$, then $P[C] = 1$;
+1. if $\vDash{\neg}(A\cdot B)$, then $P[(A \vee B)] = P[A] + P[B]$.
 
 Axioms 1–6 for the *qualitative probability relations* are probabilistically sound with respect to the quantitative probability functions. That is, for each given probability function $P$, define a relation $\succcurlyeq$ such that $A \succcurlyeq B$ *just in case* $P[A] \ge P[B]$. Then it can be shown that $\succcurlyeq$ must satisfy axioms 1–6. However, not every qualitative probability relation that satisfies axioms 1–6 may be represented by a probability function. To get that we must add one further *structural axiom*.
 

@@ -19,8 +19,8 @@ As with so much in philosophy, the first recorded employment of a pragmatic argu
 Paraphrased, Socrates’ point is if being better, braver, and more active are among our desires, and if believing that inquiry is worthwhile facilitates our becoming better, braver, and more active, then we have reason, pragmatic reason, to believe that inquiry is worthwhile. Socrates’ argument is an argument for the permissibility of a certain belief, based on the benefits of believing that certain belief. Pragmatic arguments are practical in orientation, justifying actions that are thought to facilitate the achievement of our goals, or the satisfaction of our desires. If among your goals is *A*, and if doing such and such results in your achieving *A*, then, all else being equal, you have reason to do such and such:
 
 1. Doing α brings about, or contributes in bringing about, β, and
-2. It is in your interest that β obtain. So,
-3. You have reason to do α.
+1. It is in your interest that β obtain. So,
+1. You have reason to do α.
 
 As presented this is a particular kind of pragmatic argument, a prudential argument. Prudential pragmatic arguments are predicated upon one’s preferences or goals or self-interest. As we will see, there are pragmatic arguments that are not narrowly prudential but are moral in nature.
 
@@ -41,8 +41,8 @@ Theism is the proposition that *God exists*. A theist is anyone who accepts or b
 Pragmatic arguments in support of theistic belief can either be predicated on prudence or on morality. By pragmatic arguments predicated on morality I mean arguments that contend that morality, or some proper part of morality, presupposes, or is facilitated by theistic belief. And if morality, or the proper part of morality, is rational, then so too is theistic belief. Put generally:[^note-3]
 
 1. Doing α helps to bring about β, and
-2. It is morally desirable that β. So,
-3. It is *prima facie* morally desirable to do α.
+1. It is morally desirable that β. So,
+1. It is *prima facie* morally desirable to do α.
 
 Since (4) specifies actions, we should understand accepting theistic propositions as actions, even if believing is not an action (for more on the distinction between acceptance and belief, see the section, “Pragmatic Arguments and Belief,” below).
 
@@ -86,12 +86,12 @@ James has two main concerns in the “Will To Believe” essay. The first is to
 The first main argument might be sketched as follows:
 
 1. Two alternative intellectual strategies are available:
-2. Strategy A: Risk a loss of truth and a loss of a vital good for the certainty of avoiding error.
-3. Strategy B: Risk error for a chance at truth and a vital good.
-4. Clifford’s Rule embodies Strategy A. But,
-5. Strategy B is preferable to Strategy A because Strategy A would deny us access to certain possible kinds of truth. And,
-6. Any intellectual strategy that denies access to possible truths is an inadequate strategy. Therefore,
-7. Clifford’s Rule is unacceptable.
+1. Strategy A: Risk a loss of truth and a loss of a vital good for the certainty of avoiding error.
+1. Strategy B: Risk error for a chance at truth and a vital good.
+1. Clifford’s Rule embodies Strategy A. But,
+1. Strategy B is preferable to Strategy A because Strategy A would deny us access to certain possible kinds of truth. And,
+1. Any intellectual strategy that denies access to possible truths is an inadequate strategy. Therefore,
+1. Clifford’s Rule is unacceptable.
 
 James asserts that “there are…cases where a fact cannot come at all unless a preliminary faith exists in its coming” (James 1896, 25)[^james-1896]. Among other examples James provides of this particular kind of truth is that of social cooperation:
 
@@ -124,10 +124,10 @@ In any case, given that theism is intellectually open and that it’s part of a 
 James’s second main argument proceeds:
 
 1. The decision whether to accept theism is a genuine option. And,
-2. Theism is intellectually open. And,
-3. There are vital goods at stake in accepting theism. And,
-4. No one is irrational or immoral in risking error for a chance at truth and a vital good. So,
-5. One may accept theism.
+1. Theism is intellectually open. And,
+1. There are vital goods at stake in accepting theism. And,
+1. No one is irrational or immoral in risking error for a chance at truth and a vital good. So,
+1. One may accept theism.
 
 With this argument, James seeks to support the second of his two primary concerns of his essay, that a religious commitment is permissible.
 
@@ -194,12 +194,12 @@ Beattie argues that Hume’s clear cutting of the theistic forest in his attack 
 Let’s understand desolation as a profound sense of hopelessness and purposelessness. Beattie believed that Christian belief provided consolation, especially to those suffering or oppressed. His argument might be reconstructed as there exists a person *S*, such that:
 
 1. Theistic belief provides the great good of consolation for *S*. And,
-2. *S* cannot receive a comparable good from any other source. And,
-3. The deprivation of this good is a significant loss for *S*. So,
-4. Depriving *S* of the great good of theistic belief renders *S* significantly worse-off. And,
-5. It is wrong to render someone worse-off without compensation. And,
-6. Public atheistic attacks provide *S* with no sufficient compensation. Therefore,
-7. Public atheistic attacks are wrong.
+1. *S* cannot receive a comparable good from any other source. And,
+1. The deprivation of this good is a significant loss for *S*. So,
+1. Depriving *S* of the great good of theistic belief renders *S* significantly worse-off. And,
+1. It is wrong to render someone worse-off without compensation. And,
+1. Public atheistic attacks provide *S* with no sufficient compensation. Therefore,
+1. Public atheistic attacks are wrong.
 
 While Hume never directly responded to Beattie’s Consolation Argument, Mill had it (or something very much like it in mind) when he wrote:
 
@@ -218,8 +218,8 @@ An argument similar to Beattie’s consolation argument is found in a suggestive
 This argument lends itself easily to a pragmatic cast since it places great weight on the idea that certain human needs support the rational and moral legitimacy of religious belief:
 
 1. We have existential needs – a need for a deep meaning in life, a need for hope, a need for cosmic security, a need for consolation from despair – which are necessary for our well-being. And,
-2. Belief in God satisfies these existential needs. So,
-3. Belief in God is overall justified.
+1. Belief in God satisfies these existential needs. So,
+1. Belief in God is overall justified.
 
 This sort of argument faces many questions and issues that we cannot explore here. Among these issues and questions are: suppose that one, morally and rationally, may satisfy a need, it does not follow that one can satisfy that need in any old way. Some ways of satisfying a need are permissible while others are not. Is belief in God a permissible way? Do humans in fact have the alleged needs? Is belief in God the only feasible way to satisfy those needs? See Williams 2011 for further discussion.
 
@@ -234,8 +234,8 @@ A popular pragmatic argument in support of theistic belief is built upon a sayin
 The argument suggested in fragment #148 is that faith in God alone provides happiness, as theistic commitment alone results in happiness; while all other causes and commitments are chimera too small to fill the hole in our lives. While Pascal wrote of happiness, his argument might be re-focused toward meaning in life, perhaps by arguing that a genuinely or truly happy life will be a meaningful life. Would the existence of God make our lives meaningful? In this context “meaning in life” is a life that makes a positive objective difference in the world. As we have seen, a pragmatic argument in support of doing a particular action conforms to the general scheme that:
 
 1. Doing α brings about, or contributes in bringing about, β, and
-2. It is in your interest that β obtain. So,
-3. You have reason to do α.
+1. It is in your interest that β obtain. So,
+1. You have reason to do α.
 
 Some have contended that inculcating a theistic commitment plays a vital role in bringing about meaning in one’s life, whether as a sufficient condition or as an enhancement (for discussion see Metz, 2019, and see Mawson, 2019)[^mawson-2019][^metz-2019]. The view that a theistic commitment is required for meaning in life is voiced by W.L. Craig with his claim that:
 
@@ -244,12 +244,12 @@ Some have contended that inculcating a theistic commitment plays a vital role in
 An argument hinted at in the passage above might be reconstructed as:
 
 1. A human life has objective meaning only if that life is unending. And,
-2. An unending human life – immortality – is meaningful only if God provides a purpose or point to that life. And,
-3. Immortality would not be surprising if God exists. So,
-4. Human life has objective meaning only if God exists. And,
-5. There are no dispositive reasons to deny Theism. And,
-6. The value associated with one’s life being meaningful is very great. So,
-7. One has pragmatic reason to cultivate a theistic commitment.
+1. An unending human life – immortality – is meaningful only if God provides a purpose or point to that life. And,
+1. Immortality would not be surprising if God exists. So,
+1. Human life has objective meaning only if God exists. And,
+1. There are no dispositive reasons to deny Theism. And,
+1. The value associated with one’s life being meaningful is very great. So,
+1. One has pragmatic reason to cultivate a theistic commitment.
 
 This argument rests on several controversial assumptions. For one, the argument assumes that a divine conferral of purpose is necessary for one’s life to have meaning and purpose. Presumably, the idea is that a self-conferral of purpose would be arbitrary and limited by human ignorance or uncertainty as to what is genuinely worthwhile. A conferral by God, however, would not be arbitrary as God would confer only a purpose that is objectively worthwhile. Another assumption is that objective meaning in life requires immorality. One might respond that this assumption neglects that increasing the balance of objective value (good) to disvalue (evil) can make a real difference in the world, even if one lacks immortality. The actions of Lincoln made the world better than it would have been absent those actions. Arguably, then, Lincoln’s life had meaning. More generally, the achievement of good works, or the mitigation of suffering and pain, might be ways that an objective positive difference results from one’s actions. Here is where the stipulation of immortality is supposed to play a role – if one knows that one’s achievements are like footprints on a beach, which the tides of time will eventually sweep away, a sense of futility is, one might argue, unavoidable, whether we admit this or not. Immortality is supposed to ensure, along with the divine conferral of purpose, a permanence which evades futility. Finally, note that premise (31) is particularly contentious, as some would argue that the problem of evil, the problem of divine hiddenness, or the lack of evidence supporting Theism, for examples, puts Theism beyond the rational pale.
 
@@ -265,13 +265,13 @@ For all persons *S* and propositions *p* and times *t*, *S* ought to believe tha
 
 Clearly enough, pragmatic arguments run afoul of (E), since pragmatic arguments are employed either when the evidence is inconclusive, or it is conclusively adverse. Consider the latter case first. Earlier it was mentioned that Pascal’s Wager is the most famous example of a theistic pragmatic argument. Pascal in fact has not one version of the Wager in his *Pensées* (1660) but four. The third version of the Wager is what Ian Hacking (1972)[^hacking-1972] entitles the “Argument from Dominating Expectation,” and it employs the Expectation rule. We can represent it by letting *p* stand for a positive probability greater than zero and less than one-half, and letting EU stand for “expected utility,” and employing F2–F4 as finite values:
 
-<table> <tbody> <tr> <td></td> <td><strong>God exists</strong> <br /> &nbsp;&nbsp;&nbsp;(<em>p</em>)</td> <td><strong>~(God exists)</strong> <br /> &nbsp;&nbsp;(1&minus;<em>p</em>)</td> <td></td> </tr> <tr> <td><strong>Believe</strong></td> <td><em>p</em>, &infin;</td> <td>1 &minus; <em>p</em>, F2</td> <td>EU = &infin;</td> </tr> <tr> <td><strong>~(Believe)</strong></td> <td><em>p</em>, F3</td> <td>1 &minus; <em>p</em>, F4</td> <td class="nw">EU = finite value</td> </tr> </tbody> </table>
+<table class="avoid-break cell-rl cellpad-med centered"> <tbody> <tr> <td></td> <td><strong>God exists</strong> <br /> &nbsp;&nbsp;&nbsp;(<em>p</em>)</td> <td><strong>~(God exists)</strong> <br /> &nbsp;&nbsp;(1&minus;<em>p</em>)</td> <td></td> </tr> <tr> <td><strong>Believe</strong></td> <td><em>p</em>, &infin;</td> <td>1 &minus; <em>p</em>, F2</td> <td>EU = &infin;</td> </tr> <tr> <td><strong>~(Believe)</strong></td> <td><em>p</em>, F3</td> <td>1 &minus; <em>p</em>, F4</td> <td class="nw">EU = finite value</td> </tr> </tbody> </table>
 
 No matter how unlikely it is that God exists, as long as there is some positive non-zero probability that he does, believing is one’s best bet:
 
 1. For any person *S*, and alternatives α and β available to *S*, if the expected utility of α exceeds that of β, *S* should choose α. And,
-2. Believing in God carries more expected utility than does not believing. Therefore,
-3. One should believe in God.
+1. Believing in God carries more expected utility than does not believing. Therefore,
+1. One should believe in God.
 
 Because of its ingenious employment of infinite utility, the third version has become what most philosophers think of as Pascal’s Wager. The appeal of the third version for theistic apologists is its ready employment as a worst-case device. Suppose there were a strong improbability argument for atheism. With the third version the theist has an escape: it can still be rational to believe, even if the belief is itself unreasonable, since inculcating theistic belief is an action with an infinite expected utility. This use as a worst-case device is something like a trump card that can be thrown down defeating what had appeared as a stronger hand. Pascal’s third version clearly violates (E).
 
@@ -286,8 +286,8 @@ According to (E′) if the evidence is adequate, then the question is settled. I
 Is there a good reason to prefer Weak Evidentialism to Strong (in addition to James’s argument)? A promising argument in support of the moral and rational permissibility of employing pragmatic reasons in belief-formation is erected upon the base of what we might call the *Duty Argument* (or perhaps more precisely, the Duty Argument scheme):
 
 1. It is necessary that (no one is (overall) irrational in doing what he’s morally obligated to do). And,
-2. It is possible that (doing α is a moral obligation). So,
-3. It is possible that (doing α is (overall) rational).
+1. It is possible that (doing α is a moral obligation). So,
+1. It is possible that (doing α is (overall) rational).
 
 The Duty Argument employs the box and diamond in the standard fashion as operators for, respectively, conceptual necessity and possibility. The alpha is just a placeholder for actions, or kinds of actions. The locution “(overall) rational” or “(overall) irrational” presupposes that there are various kinds of rationality, including moral rationality, epistemic rationality, and prudential rationality.[^note-10] The idea that there are various kinds of rationality, or put any way, that one can be under conflicting obligations at a particular time, recognizes that dilemmas are possible. One can be obligated to do various things even when it’s not possible to do all of them. Overall rationality is the all-things-considered perspective. It is what one ultimately should do, having taken into account the various obligations one is under at a particular time. Overall rationality, or all-things-considered rationality (ATC rationality), is, in W.D. Ross’s terms, one’s actual duty in the particular circumstances, even if one has other conflicting *prima facie* duties. The Duty Argument can be formulated without presupposing that there are various kinds of rationality, by replacing the principle that *no one is ever irrational in doing her moral duty*, with the principle that *moral obligations take precedence whenever a dilemma of obligations occurs*. In any case the Duty Argument assumes that if in doing something one is not ATC irrational, then it follows that one is ATC rational in doing it.
 
@@ -373,7 +373,7 @@ Much of Kahane’s argument consists of comparisons between possible worlds in w
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatic-belief-god" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatic-belief-god/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatic-belief-god&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatic-belief-god/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatic-belief-god" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatic-belief-god/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatic-belief-god&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatic-belief-god/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -359,7 +359,7 @@ Here is a list of Ryle’s works cited in this entry.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ryle" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ryle/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ryle&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ryle/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ryle" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ryle/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ryle&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ryle/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -423,9 +423,9 @@ This article uses material from my *Re-thinking Ryle*, in progress; “Une Carto
 
 > As suggested by [the] quotation from Ryle [“there are many activities which directly display qualities of mind which are neither intellectual operations nor yet effects of intellectual operations”], intellectualism can be understood as the conjunction of two theses, the first of which concerns the aforementioned states of Intelligence and the second of which concerns the relation between these states and action (the exercise of Intelligence):
 >
-> [I_{MIND}] A state σ is a state of Intelligence if and only if σ is or involves[…] a certain type of internal state of engaging propositional content.
+> [I<sub>MIND</sub>] A state σ is a state of Intelligence if and only if σ is or involves[…] a certain type of internal state of engaging propositional content.
 >
-> [I_{ACTION}] An individual x exercises a state of Intelligence in performing an action φ (i.e., x φ-s Intelligently) if and only if x φ-s and x has some state σ such that (i) σ is or involves a certain type of internal state of engaging propositional content and (ii) σ is appropriately causally (or otherwise explanatorily[…]) related to the production of φ.
+> [I<sub>ACTION</sub>] An individual x exercises a state of Intelligence in performing an action φ (i.e., x φ-s Intelligently) if and only if x φ-s and x has some state σ such that (i) σ is or involves a certain type of internal state of engaging propositional content and (ii) σ is appropriately causally (or otherwise explanatorily[…]) related to the production of φ.
 
 Note also Stanley’s (2011a, 207-208)[^stanley-2011a] description of Ryle’s position, introducing the notion of cogntive states:
 

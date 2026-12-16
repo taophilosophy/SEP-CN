@@ -18,10 +18,10 @@ Our focus here will be on the case of finitely many probabilistic outcomes and o
 Five key design principles for a DEL-style probabilistic theory of Belief Revision guide how we proceed:
 
 1. Belief should be equated with subjective probability that is at or above a fixed nonzero threshold.
-2. Belief should be closed under finite conjunctions.
-3. Beliefs can be false.
-4. Static belief change should proceed by probabilistic conditionalization.
-5. Dynamic belief change should proceed by a DEL-style probabilistic product update.
+1. Belief should be closed under finite conjunctions.
+1. Beliefs can be false.
+1. Static belief change should proceed by probabilistic conditionalization.
+1. Dynamic belief change should proceed by a DEL-style probabilistic product update.
 
 The meaning of the first principle is that we are to fix a nonzero belief threshold *c* in the real-number unit interval $(0,1]$ and identify the statement that “agent *a* believes *F*” with the statement that “agent *a* assigns probability $P_a(F)\geq c$ to the event that *F* is true”. (A variant would be to take the strict inequality $P_a(F)>c$ instead, but we do not consider this variant here.) The second principle means that if an agent believes each of a finite number of statements $F_1,\dots,F_n$, then she should also believe the conjunction $F_1\land\cdots\land F_n$. Taken together, these two principles require us to choose the threshold $c=1$. The argument for this goes by way of the “Lottery Paradox” (van Fraassen 1995): for a fixed nonzero belief threshold $c\in(0,1)$ and an integer $n\geq\frac 1{1-c}$, the agent will believe that any one of the tickets in a fair *n*-ticket lottery is not a winner (because she assigns a probability $1-\frac 1n\geq c$ to the statement that ticket *i* is not a winner). So she believes that ticket $1$ is not a winner, that ticket $2$ is not a winner, and so on through ticket *n*. It follows by closure under finite conjunctions that she must believe that *no ticket is a winner*. However, she assigns probability $1\geq c$ to the event that *some ticket is a winner*, and therefore she also believes that *some ticket is a winner*—a contradiction. To avoid this contradiction and retain the first two design principles, we must choose the threshold $c=1$ for belief: to say that “agent *a* believes *F*” means that agent *a* assigns probability $1$ to the event the *F* is true. Written in a short motto, “belief is probability $1$”.
 
@@ -192,6 +192,6 @@ The binary truth relation $\models$ between pointed epistemic probability models
 
 In van Benthem, Gerbrandy, and Kooi (2009b), it is assumed that preconditions are always mutually inconsistent; that is, no two distinct precondition formulas occurring in *Φ* are true at the same world. This assumption simplifies the definition above: if there is a unique precondition $G\in\Phi$ that is true at a world *v*, then ${\mathsf{pre}}(v,g)$ reduces to the value ${\mathsf{pre}}(G,g)$; otherwise, if there is no such unique precondition, then ${\mathsf{pre}}(v,g)$ is 0.
 
-Van Benthem, Gerbrandy, and Kooi (2009b) show by way of a Reduction Theorem that the validities of a generalization of \\eqref{EPL+U} obtained by considering linear inequalities $$ a_1\cdot P_a(F_1)+\cdots+a_n\cdot P_a(F_n)\geq k $$ are axiomatizable. We refer the reader to van Benthem, Gerbrandy, and Kooi (2009b) for details. Also, for more general information about the consequences of expressing equalities with and without linear combinations, we point the reader to [Section 3.2](../l/logic-probability.md) of the *Stanford Encyclopedia of Philosophy* entry on [Logic and Probability](../l/logic-probability.md).
+Van Benthem, Gerbrandy, and Kooi (2009b) show by way of a Reduction Theorem that the validities of a generalization of \\eqref{EPL+U} obtained by considering linear inequalities $$ a_1\cdot P_a(F_1)+\cdots+a_n\cdot P_a(F_n)\geq k $$ are axiomatizable. We refer the reader to van Benthem, Gerbrandy, and Kooi (2009b) for details. Also, for more general information about the consequences of expressing equalities with and without linear combinations, we point the reader to [Section 3.2](../l/logic-probability.md#ExpProProWitLinCom) of the *Stanford Encyclopedia of Philosophy* entry on [Logic and Probability](../l/logic-probability.md).
 
 ← beginning of main article

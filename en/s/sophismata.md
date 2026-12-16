@@ -17,8 +17,8 @@ Although some medieval theologians — and humanists even more, of course, like 
 A *sophisma* has several important characteristics. First of all, a *sophisma* proper is a *sentence* rather than an argument. In particular, a *sophisma* is a sentence that
 
 1. is *odd* or has odd consequences,
-2. is *ambiguous*, and can be true or false depending on how it is interpreted (or is taken to be ambiguous when in fact it is not), or
-3. is *puzzling* not in itself but only when it occurs in a specific context (or “case,” *casus*).
+1. is *ambiguous*, and can be true or false depending on how it is interpreted (or is taken to be ambiguous when in fact it is not), or
+1. is *puzzling* not in itself but only when it occurs in a specific context (or “case,” *casus*).
 
 Here are some some examples of kind (1), sentences that are odd or have odd consequences:
 
@@ -44,8 +44,8 @@ This sentence is paradoxical, and is one of the forms the Liar paradox. As anoth
 Once the odd, ambiguous or puzzling *sophisma*-sentence is put forward, one should try to understand what it means, what it implies, and how it fits into or contradicts the particular theory under consideration. This is called “solving the *sophisma*,” and it is the aim of the entire discussion. The way solutions are sought and established is similar to the highly formalized scholastic method for determining a “question”:
 
 1. First, one has to examine the arguments *pro* and *contra*.
-2. Second, one has to present one’s own solution to the problem. (Sometimes this part of the discussion is preceded by certain theoretical remarks or clarifications that make the terminology more precise.)
-3. Third, one has to refute the arguments supporting the opposite answer.
+1. Second, one has to present one’s own solution to the problem. (Sometimes this part of the discussion is preceded by certain theoretical remarks or clarifications that make the terminology more precise.)
+1. Third, one has to refute the arguments supporting the opposite answer.
 
 #### 2.2.1 Some examples
 
@@ -162,7 +162,7 @@ The bibliography for this entry is far from exhaustive. Most of the logical and 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sophismata" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sophismata/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sophismata&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sophismata/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sophismata" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sophismata/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sophismata&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sophismata/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

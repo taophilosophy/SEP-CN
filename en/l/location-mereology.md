@@ -50,7 +50,7 @@ Figure 1 illustrates cases of these four relations.
 
 The table (Figure 2) indicates, incompletely, which objects bear which relations to which regions.
 
-<table> <thead> <tr> <td>&nbsp;</td> <th>$r_1$</th> <th>$r_2$</th> <th>$r_3$</th> <th>$r_4$</th> <th>$r_5$</th> <th>$r_6$</th> </tr> </thead> <tbody> <tr> <th>$o_1$</th> <td>exactly <br /> weakly <br /> entirely <br /> pervasively</td> <td>&nbsp;</td> <td>&nbsp; <br /> weakly <br /> entirely <br /> &nbsp;</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> &nbsp;</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> entirely <br /> &nbsp;</td> </tr> <tr> <th>$o_2$</th> <td>&nbsp;</td> <td>exactly <br /> weakly <br /> entirely <br /> pervasively</td> <td>weakly <br /> entirely</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>weakly <br /> entirely</td> </tr> <tr> <th>$o_3$</th> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>exactly <br /> weakly <br /> entirely <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> &nbsp;</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> entirely <br /> &nbsp;</td> </tr> </tbody> </table>
+<table class="cellpad-small inner-boxTH smaller"> <thead> <tr> <td>&nbsp;</td> <th>$r_1$</th> <th>$r_2$</th> <th>$r_3$</th> <th>$r_4$</th> <th>$r_5$</th> <th>$r_6$</th> </tr> </thead> <tbody> <tr> <th>$o_1$</th> <td>exactly <br /> weakly <br /> entirely <br /> pervasively</td> <td>&nbsp;</td> <td>&nbsp; <br /> weakly <br /> entirely <br /> &nbsp;</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> &nbsp;</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> entirely <br /> &nbsp;</td> </tr> <tr> <th>$o_2$</th> <td>&nbsp;</td> <td>exactly <br /> weakly <br /> entirely <br /> pervasively</td> <td>weakly <br /> entirely</td> <td>&nbsp;</td> <td>&nbsp;</td> <td>weakly <br /> entirely</td> </tr> <tr> <th>$o_3$</th> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>exactly <br /> weakly <br /> entirely <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> &nbsp;</td> <td>&nbsp; <br /> weakly <br /> &nbsp; <br /> pervasively</td> <td>&nbsp; <br /> weakly <br /> entirely <br /> &nbsp;</td> </tr> </tbody> </table>
 
 *Figure 2*
 
@@ -87,7 +87,7 @@ Most of the formal work on location has focused on how location interacts with p
 We take exact location as our unique locative primitive. We assume that
 
 1. it is a two-place relation, and
-2. both argument places in that relation are singular.
+1. both argument places in that relation are singular.
 
 But both (i) and (ii) have been questioned.
 
@@ -207,9 +207,9 @@ Delegation rules out cases like the following (Figure 4), in which $o^*$ is a co
 Neither interpenetration nor extended simples threaten Expansivity or Delegation. One threat to Delegation comes from Pickup (2016: 260)[^pickup-2016], who considers the possibility of a complex entity that is exactly located somewhere despite the fact that none of its proper parts is exactly (or weakly) located anywhere. One route to such entities (not Pickup’s) runs as follows:
 
 1. some material objects (electrons, maybe) do not have any other material objects as proper parts,
-2. any such material object is a complex entity whose only proper parts are universals,
-3. all material objects have locations, but
-4. no universals have locations.
+1. any such material object is a complex entity whose only proper parts are universals,
+1. all material objects have locations, but
+1. no universals have locations.
 
 Bundle theorists who are platonic realists about universals, and who take the constituents of a given bundle to be parts of that bundle, will face pressure to accept (i)–(iv) and hence to reject Delegation. A related idea is discussed in connection with the Burying Strategy in Section 4.1 below.
 
@@ -233,7 +233,7 @@ This principle may seem to say basically the same thing as No Interpenetration b
 
 The reason for this is that some of the opposition to (1) will stem from opposition to a purely mereological principle: Strong Supplementation. It says that if every part of $x$ overlaps $y$, then $x$ is a part of $y$. Those who deny this will be very likely to deny (1), but they might still be attracted to No Interpenetration. Consider for example the case of the statue Goliath and Lumpl, the clay it is ‘made out of’. Goliath and Lumpl have the same exact location yet one might want to deny that Goliath is part of Lumpl (Lowe 2003). In this case they will constitute a counterexample to (1), but insofar as they share parts, they do not constitute a counterexample to No Interpenetration.
 
-As we noted in the introduction, in general, our task here is to set aside the purely mereological controversies (see the entry on [mereology](../m/mereology.md) and Cotnoir & Varzi 2021) and to focus instead on the issues that are exclusively concerned with location and its interaction with parthood. Too much of the controversy over (1) arises from controversy over ‘pure mereology’. By contrast, if No Interpenetration is controversial, this is only because of what it says about the *connections* between parthood and location.
+As we noted in the introduction, in general, our task here is to set aside the purely mereological controversies (see the entry on [mereology](../m/mereology.md) and Cotnoir & Varzi 2021)[^cotnoir-2021] and to focus instead on the issues that are exclusively concerned with location and its interaction with parthood. Too much of the controversy over (1) arises from controversy over ‘pure mereology’. By contrast, if No Interpenetration is controversial, this is only because of what it says about the *connections* between parthood and location.
 
 ### 4.1 For Interpenetration #1: from Universals or Tropes
 
@@ -242,7 +242,7 @@ Immanent realists say that a universal is in some sense ‘wholly present’ in 
 Let $e$ be an electron and suppose that it instantiates two different universals: a mass universal, $u_m$, and a charge universal, $u_c$. Suppose that $e$ is exactly located at region $r$. Then it will be natural for the immanent realist to say that
 
 1. $u_m$ is exactly located at $r$, or at some region $r_m$ that has $r$ as a part, and
-2. $u_c$ is exactly located at $r$ or at some region $r_c$ that has $r$ as a part.
+1. $u_c$ is exactly located at $r$ or at some region $r_c$ that has $r$ as a part.
 
 If these universals are also instantiated elsewhere, then it will be debatable whether they are *exactly* located at $r$. Perhaps $u_m$ has only one exact location, which fuses the exact locations of its instances (Effingham 2015b)[^effingham-2015b]. Likewise, for $u_c$. Either way, the immanent realist will say that $u_m$ and $u_c$ have exact locations that overlap by having $r$ as a common part. But presumably $u_m$ and $u_c$ do not overlap. If these universals are non-structural, non-conjunctive, and perfectly natural, then they are plausibly *simple*, in which case they overlap only if they are identical, which they are not. A similar point can be made in terms of [tropes](../t/tropes.md)—particular, spatiotemporally located ‘cases’ of properties or relations. For trope theorists who take tropes to be located at spacetime regions, it will be natural to say that mass tropes and charges tropes, for example, frequently interpenetrate.
 
@@ -253,7 +253,7 @@ The first response says: so much the worse for immanent universals and tropes. T
 The second response says that while immanent universals or tropes are spatiotemporal entities that are ‘in their instances’, they are not exactly located anywhere. Simplified somewhat, the response holds that
 
 1. universals are suitably related to entities that have exact locations, and in that sense they are ‘in their instances’, but
-2. universals do no themselves have exact locations and hence do not have overlapping exact locations.
+1. universals do no themselves have exact locations and hence do not have overlapping exact locations.
 
 Given (ii), the universals or tropes in question no longer count as examples of interpenetration. Call this the *Burying Strategy*, since it ‘buries’ universals and/or tropes in located entities, rather than treating them as being located—examples are found in Armstrong (1989: 99)[^armstrong-1989] and Lowe (2006: 25).
 
@@ -338,9 +338,9 @@ If it’s possible for both $s_1$ and $s_2$ to obtain, then it’s possible for 
 Is the argument successful? As Sider and McDaniel are well aware, the notion of distinctness in the formulation of Humean recombination principles needs to be handled with care if P4 is to get off the ground. As a way of illustration, it cannot be simple *numerical distinctness*. If it were, the state of affairs that *p* and the state of affairs that *not p* would be recombinable to yield a genuine metaphysical possibility. For another example, the state of affairs that *x* is green and the state of affairs that *x* is scarlet could be recombinable to yield yet another genuine metaphysical possibility.[^note-8] But it is no easy matter to give ‘distinct from’ a meaning that makes P3 and P4 simultaneously plausible. If it means ‘shares no parts or constituents with’, then P4 avoids the counterexample given above, but P3 ceases to be plausible, since $s_1$ and $s_2$ do plausibly share a constituent, namely *r*. If ‘$s$ is distinct from $s^*$’ is defined as
 
 1. possibly, $s$ obtains and $s^*$ does not,
-2. possibly, $s$ does not obtain and $s$ does,
-3. possibly, neither $s$ nor $s^*$ obtains, and
-4. possibly, both $s$ and $s^*$ obtain’,
+1. possibly, $s$ does not obtain and $s$ does,
+1. possibly, neither $s$ nor $s^*$ obtains, and
+1. possibly, both $s$ and $s^*$ obtain’,
 
 then P4 is trivially true, but P3 begs the question—see also Lo and Lin (2023).
 
@@ -401,8 +401,8 @@ What about unextended complexes? McDaniel (2007b)[^mcdaniel-2007b], Pickup (2016
 A first argument, due to McDaniel, goes as follows:
 
 1. point-like entities are possible;
-2. co-located point-like entities are possible;
-3. fusions of point-like co-located entities are possible.
+1. co-located point-like entities are possible;
+1. fusions of point-like co-located entities are possible.
 
 Fusions of co-located point-like entities qualify as unextended complexes. Pickup suggests that there is another way a complex entity might be exactly located at a single point: the parts of the pointy complex do not have exact locations, but the pointy complex has one, namely the relevant point. (We touched upon this when discussing possible violations of Delegation.) For the purpose of this entry, it is interesting to note that the two cases discussed above violate very different principles about the interaction between parthood and location. In the first case both Injectivity and Conditional Injectivity of Location in Section 3 are violated. Therefore, any argument against interpenetration will count against this particular kind of unextended complex.
 
@@ -624,7 +624,7 @@ So far, we have discussed some strategies to resist the arguments *individually*
 If he is right, then one can reject these principles and undermine the arguments against multilocation. Second, one could relativize mereological claims of parthood. This raises two related questions:
 
 1. If we relativize mereological claims what adicity should the parthood relation have? Arguably, the leading contenders are that parthood is a three-place relation, and that parthood is a four-place relation.
-2. What goes in the third and fourth argument slots if we take parthood to be three or four-place respectively?
+1. What goes in the third and fourth argument slots if we take parthood to be three or four-place respectively?
 
 Suppose one answers (i) by claiming that parthood should be three-place. How should we answer (ii)? ‘Natural’ candidates include external time, personal time, the exact location of the part, and the exact location of the whole. Kleinschmidt (2011)[^kleinschmidt-2011] argues that none would work. For the sake of brevity, we will focus on the case in which one takes parthood to be a four-place relation (thus answering (i) above) where the two additional slots are filled by the exact location of the part and the exact location of whole respectively, thus answering (ii). (This is the “Location Principle” below.) This is suggested independently by both Gilmore (2009)[^gilmore-2009] and Kleinschmidt (2011)[^kleinschmidt-2011]. Gilmore (2009)[^gilmore-2009] provides a more detailed proposal so we will stick to that. Indeed Gilmore (2009)[^gilmore-2009] argues that friends of multilocation have independent reasons—reasons having nothing to do with time travel—to treat the fundamental parthood relation as a four-place relation. Let $P^4(x, y, z, w)$ stand for “$x$ at $y$ is part of $z$ at $w$”. Then, according to Gilmore, four-place parthood obeys the following principles:
 
@@ -653,19 +653,19 @@ What about the Ground Mereology argument? Gilmore (2009)[^gilmore-2009] does not
 Now, go back to Kleinschmidt (2011)[^kleinschmidt-2011] case, and to **Claim 1** in Section 6.6.1. Clearly $x_1 = z_1 =$ *Clifford* = *Odie*, $x_2 = r_3, y_1 =$ *Kibble*, $y_2 = r_2$, and, finally, $z_2 = r_1$. Consider Asymmetry first. There we have that
 
 1. *Kibble* at $r_2$ is a proper part of *Clifford* at $r_3$, and
-2. *Odie* at $r_1$ is a proper part of *Kibble* at $r_2$.
+1. *Odie* at $r_1$ is a proper part of *Kibble* at $r_2$.
 
 But, plausibly, we have that neither
 
 1. *Clifford* at $r_3$ is a proper part of *Kibble* at $r_2$, nor that
-2. *Kibble* at $r_2$ is a proper part of *Odie* at $r_1$.
+1. *Kibble* at $r_2$ is a proper part of *Odie* at $r_1$.
 
 At first sight the notion of four-place parthood can handle the violation of Asymmetry in the Kleinschmidt’s case.
 
 What about transitivity? In that case we have that
 
 1. *Odie* at $r_1$ is a proper part of *Kibble* at $r_2$, and
-2. *Kibble* at $r_2$ is a proper part of *Clifford* at $r_3$.
+1. *Kibble* at $r_2$ is a proper part of *Clifford* at $r_3$.
 
 Transitivity<sub>4P</sub> yields that
 
@@ -720,7 +720,7 @@ We conclude by listing some important issues about which we have so far said lit
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=location-mereology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/location-mereology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=location-mereology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/location-mereology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=location-mereology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/location-mereology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=location-mereology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/location-mereology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

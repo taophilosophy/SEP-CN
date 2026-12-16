@@ -33,7 +33,7 @@ One of the most widespread uses of game theory in ethics has been to postulate v
 
 The scenario Ullmann-Margalit presents is an example of a [*prisoner’s dilemma*](../p/prisoner-dilemma.md) and is illustrated in Figure 1 below. In this *strategic form game*, each soldier acts without observing the other’s action. Each soldier has the choice between the strategies of *fleeing* (*F*) or *staying* (*S*). The cells in the matrix correspond to the outcome of each possible pair of choices, with the numbers in the cells representing the utilities of the outcomes for the soldiers. Specifically, higher numbers correspond to a more preferred outcome, and the first number represents the payoff of Soldier 1 who chooses between the actions corresponding to the rows, while the second number represents the payoff of Soldier 2 who chooses between the actions corresponding to the columns.
 
-<table> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Soldier 2</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em class="m">S</em></th> <th><em class="m">F</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Soldier 1</th> <th><em class="m">S</em></th> <td>(2,2)</td> <td>(0,3)</td> </tr> <tr> <th><em class="m">F</em></th> <td>(3,0)</td> <td>(1,1)</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small centered inner-boxTH"> <thead> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2">Soldier 2</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em class="m">S</em></th> <th><em class="m">F</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Soldier 1</th> <th><em class="m">S</em></th> <td>(2,2)</td> <td>(0,3)</td> </tr> <tr> <th><em class="m">F</em></th> <td>(3,0)</td> <td>(1,1)</td> </tr> </tbody> </table>
 
 *S* = stay, *F* = flee
 
@@ -91,7 +91,7 @@ When agents engage in a sequence of interactions, each of which can be character
 
 To illustrate how the folk theorem might support the social sanctions strategy, suppose that Laura and Claudia are interested in exchanging with one another and that their situation has the structure of the prisoner’s dilemma depicted in Figure 5 below.
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Party 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em class="m">P</em></th> <th><em class="m">A</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Party 1 (Claudia)</th> <th><em class="m">P</em></th> <td>(2,2)</td> <td>(0,3)</td> </tr> <tr> <th><em class="m">A</em></th> <td>(3,0)</td> <td>(1,1)</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small centered inner-boxTH"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Party 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em class="m">P</em></th> <th><em class="m">A</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Party 1 (Claudia)</th> <th><em class="m">P</em></th> <td>(2,2)</td> <td>(0,3)</td> </tr> <tr> <th><em class="m">A</em></th> <td>(3,0)</td> <td>(1,1)</td> </tr> </tbody> </table>
 
 *P* = perform, *A* = anticipate
 
@@ -113,7 +113,7 @@ In *Morals by Agreement* Gauthier distinguishes between *straightforward maximiz
 
 For example, if Claudia is a constrained maximizer, then in the prisoner’s dilemma depicted in Figure 5 Claudia will perform if she believes Laura is also a constrained maximizer, but will anticipate if she believes Laura is a straightforward maximizer. One way to understand how constrained maximization modifies an agent’s behavior is to regard adopting one’s principle of rationality as a meta-strategy for engaging in prisoner’s dilemma-like games. If Claudia and Laura each adopt either the straightforward maximizer (*SM*) or the constrained maximizer (*CM*) meta-strategy, then the prisoner’s dilemma depicted in Figure 5 is transformed into the game depicted in Figure 6 below.
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Party 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>CM</em></th> <th><em>SM</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Party 1 (Claudia)</th> <th><em>CM</em></th> <td>(2,2)</td> <td>(1,1)</td> </tr> <tr> <th><em>SM</em></th> <td>(1,1)</td> <td>(1,1)</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small centered inner-boxTH"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Party 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>CM</em></th> <th><em>SM</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Party 1 (Claudia)</th> <th><em>CM</em></th> <td>(2,2)</td> <td>(1,1)</td> </tr> <tr> <th><em>SM</em></th> <td>(1,1)</td> <td>(1,1)</td> </tr> </tbody> </table>
 
 *CM*= constrained maximization, *SM* = straightforward maximization
 
@@ -141,7 +141,7 @@ As Gauthier (1986)[^gauthier-1986] argues, the bargaining problem provides a fra
 
 Nash characterized the bargaining problem as a combination of (i) a *feasible set* of payoffs that a group of agents might achieve each of which is associated with a respective set of actions the agents must jointly agree to follow, and (ii) a *nonagreement point* that specifies what each agent receives in case they fail to follow any of these joint action sets. An example of Nash’s bargaining problem is the 2-agent *Wine Problem* depicted in Figure 7 below.
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Agent 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Agent 1 (Claudia)</th> <th><em>D</em></th> <td>(0,0)</td> <td>(0,1)</td> </tr> <tr> <th><em>H</em></th> <td>(1,0)</td> <td>(&minus;1,&minus;1)</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small centered inner-boxTH"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Agent 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Agent 1 (Claudia)</th> <th><em>D</em></th> <td>(0,0)</td> <td>(0,1)</td> </tr> <tr> <th><em>H</em></th> <td>(1,0)</td> <td>(&minus;1,&minus;1)</td> </tr> </tbody> </table>
 
 *D*= dove (claim none), *H* = hawk (claim all)
 
@@ -151,7 +151,7 @@ In this game Claudia and Laura each have two pure strategies: *hawk* (*H*), whic
 
 One might think that a natural solution to the Wine Problem is for Claudia and Laura to each claim half of the bottle. Figure 8 below thus illustrates an extended version of the Wine Problem in which each agent now has a third pure strategy, *M*, in which she claims half the bottle.
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="3">Agent 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>M</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">Agent 1 (Claudia)</th> <th><em>D</em></th> <td>$(0,0)$</td> <td>$(0,\frac{1}{2})$</td> <td>$(0,1)$</td> </tr> <tr> <th><em>M</em></th> <td>$(\frac{1}{2},0)$</td> <td>$(\frac{1}{2},\frac{1}{2})$</td> <td>$({-1},{-1})$</td> </tr> <tr> <th><em>H</em></th> <td>$(1,0)$</td> <td>$({-1},{-1})$</td> <td>$({-1},{-1})$</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small centered inner-boxTH"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="3">Agent 2 (Laura)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>M</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">Agent 1 (Claudia)</th> <th><em>D</em></th> <td>$(0,0)$</td> <td>$(0,\frac{1}{2})$</td> <td>$(0,1)$</td> </tr> <tr> <th><em>M</em></th> <td>$(\frac{1}{2},0)$</td> <td>$(\frac{1}{2},\frac{1}{2})$</td> <td>$({-1},{-1})$</td> </tr> <tr> <th><em>H</em></th> <td>$(1,0)$</td> <td>$({-1},{-1})$</td> <td>$({-1},{-1})$</td> </tr> </tbody> </table>
 
 *D* = dove (claim none), *M* = moderate (claim half), *H* = hawk (claim all)
 
@@ -171,7 +171,7 @@ In the social contract context we can think of the nonagreement point $\mathbf{u
 
 The Basis Game that Braithwaite analyzed in his Cambridge lecture is ideal for illustrating the axiomatic approach to the bargaining problem. In this game two agents, Luke and Matthew, vie for shares of a limited resource. Like the Wine Problem, the Braithwaite Basis Game is a conflictual coordination game in which each agent has two pure strategies available, *H* in which the agent claims all of the good at stake, and *D* in which he claims none. Here (*H*,*D*) is the Nash equilibrium most favorable to Luke and (*D*,*H*) is the equilibrium most favorable to Matthew. As Figure 10 illustrates, though, this game has asymmetries not present in the Wine Problem.[^note-4]
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Agent 2 (Matthew)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Agent 1 (Luke)</th> <th><em>D</em></th> <td>$(\frac{1}{6},0)$</td> <td>$(\frac{1}{2},1)$</td> </tr> <tr> <th><em>H</em></th> <td>$(1,\frac{2}{9})$</td> <td>$(0,\frac{1}{9})$</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-small centered inner-boxTH"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="2">Agent 2 (Matthew)</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="2">Agent 1 (Luke)</th> <th><em>D</em></th> <td>$(\frac{1}{6},0)$</td> <td>$(\frac{1}{2},1)$</td> </tr> <tr> <th><em>H</em></th> <td>$(1,\frac{2}{9})$</td> <td>$(0,\frac{1}{9})$</td> </tr> </tbody> </table>
 
 *D*= dove (claim none), *H* = hawk (claim all)
 
@@ -307,7 +307,7 @@ However, even if the use of game theory in ethics has become more widespread, ma
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=game-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/game-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=game-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/game-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=game-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/game-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=game-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/game-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -361,7 +361,7 @@ for each agent *j* and all $\mathbf{u} \ne \mathbf{u}'',$ that is, it selects th
 
 [^note-14]: The 3-Piece Nash Demand Game game is illustrated in Figure N1 below. It is equivalent to the game illustrated in Figure 8 because one obtains that game by applying the transformation $T(u_{ij}) = 3 \cdot u_{ij} - 1$ to each payoff $u_{ij}$ in the 3-piece Nash demand game depicted here.
 
-<table> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="3">Agent 2</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>M</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">Agent 1</th> <th><em>D</em></th> <td>$(\frac{1}{3}, \frac{1}{3})$</td> <td>$(\frac{1}{3},\frac{1}{2})$</td> <td>$(\frac{1}{3}, \frac{1}{3})$</td> </tr> <tr> <th><em>M</em></th> <td>$(\frac{1}{2}, \frac{1}{2})$</td> <td>$(\frac{1}{2},\frac{1}{2})$</td> <td>$({0},{0})$</td> </tr> <tr> <th><em>H</em></th> <td>$(\frac{2}{3}, \frac{1}{3})$</td> <td>$({0},{0})$</td> <td>$({0},{0})$</td> </tr> </tbody> </table>
+<table class="cellpad-small centered inner-boxTH"> <thead> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th colspan="3">Agent 2</th> </tr> <tr> <td>&nbsp;</td> <td>&nbsp;</td> <th><em>D</em></th> <th><em>M</em></th> <th><em>H</em></th> </tr> </thead> <tbody> <tr> <th rowspan="3">Agent 1</th> <th><em>D</em></th> <td>$(\frac{1}{3}, \frac{1}{3})$</td> <td>$(\frac{1}{3},\frac{1}{2})$</td> <td>$(\frac{1}{3}, \frac{1}{3})$</td> </tr> <tr> <th><em>M</em></th> <td>$(\frac{1}{2}, \frac{1}{2})$</td> <td>$(\frac{1}{2},\frac{1}{2})$</td> <td>$({0},{0})$</td> </tr> <tr> <th><em>H</em></th> <td>$(\frac{2}{3}, \frac{1}{3})$</td> <td>$({0},{0})$</td> <td>$({0},{0})$</td> </tr> </tbody> </table>
 
 *D*= claim none, *M* = claim half, *H* = claim all
 
@@ -390,7 +390,7 @@ And $\sigma^{*}$ is *evolutionarily stable* if $\sigma^{*}$ is immune against ev
 
 [^note-20]: Specifically, what we see in the correlated replicator dynamic depicted in Figure 14 is that initial population distributions that consisted of mostly *H*-followers and *D*-followers, and very few *M*-followers, now converge to $\mathbf{e}_2$ as opposed to converging to the polymorphic equilibrium we saw with the original replicator dynamics that lied along the $e_1 - e_2$ edge.
 
-[^note-21]: These figures were created using a simulation created by Frank McCown hosted at: [<http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/](http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/)> Readers interested in these issues are encouraged to explore the interactive tool available there.
+[^note-21]: These figures were created using a simulation created by Frank McCown hosted at: [http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/](http://nifty.stanford.edu/2014/mccown-schelling-model-segregation/) Readers interested in these issues are encouraged to explore the interactive tool available there.
 
 [^alexander-2007]: Alexander, J. McKenzie, 2007, *The Structural Evolution of Morality*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511550997
 

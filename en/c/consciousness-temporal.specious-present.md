@@ -20,9 +20,9 @@ The relevant distinctions are most easily brought into play by considering exper
 Up for consideration are the relationships between four temporal magnitudes:
 
 1. the duration of the event perceived (call this *R*);
-2. the duration of the proximal sensory stimulus produced by this event (call this *T*)—this will usually be the amount of time a subject’s sensory organs are stimulated in response to the perceived event;
-3. the objective duration of the experience (*E*) produced by this stimulus (call this *O*);
-4. the subjective or phenomenal duration of *E* (call this *S*).
+1. the duration of the proximal sensory stimulus produced by this event (call this *T*)—this will usually be the amount of time a subject’s sensory organs are stimulated in response to the perceived event;
+1. the objective duration of the experience (*E*) produced by this stimulus (call this *O*);
+1. the subjective or phenomenal duration of *E* (call this *S*).
 
 ![link to extended description below](../assets/consciousness-temporal/duration.svg)
 
@@ -81,8 +81,8 @@ This is an improvement on James’ estimate of 12 seconds or so, but even 5 seco
 However, none of the plentiful evidence cited Pöppel cites in support of this claim directly concerns the immediate experience of change. A few examples will illustrate the point:
 
 1. If subjects are asked to reproduce the duration of either an auditory or a visual stimulus, they can do so very accurately for stimuli which are up to 2 to 3 seconds long, but much less accurately for longer stimuli.
-2. Subjects who are exposed to uniform successive stimuli—such as the clicks of a metronome—will impose a “subjective structure” onto them: rather than hearing a monotonous “click … click …. click …” one finds oneself hearing “CLICK … click, click CLICK … click, click” or variants thereof. This spontaneous grouping has a temporal limit of about 2.5 seconds.
-3. Ambiguous figures (such as duck-rabbit drawings, or vase/faces) can be interpreted (or better: *seen*) in either of two ways; such changes in perceptual content occur spontaneously, at roughly 3 second intervals.
+1. Subjects who are exposed to uniform successive stimuli—such as the clicks of a metronome—will impose a “subjective structure” onto them: rather than hearing a monotonous “click … click …. click …” one finds oneself hearing “CLICK … click, click CLICK … click, click” or variants thereof. This spontaneous grouping has a temporal limit of about 2.5 seconds.
+1. Ambiguous figures (such as duck-rabbit drawings, or vase/faces) can be interpreted (or better: *seen*) in either of two ways; such changes in perceptual content occur spontaneously, at roughly 3 second intervals.
 
 Now, these results—and others along the same lines—are by no means uninteresting. It may well be that the 2–3 second cycle is relevant to how our brains process information—and relevant in ways which impact on the sort of experience we enjoy—but as an estimate of the duration of the specious present it is not very plausible at all. (If this is not evident, a simple experiment will assist. Clap your hands three times, leaving about a second between each clap; when the third clap takes place, are you still directly aware of the first?)
 

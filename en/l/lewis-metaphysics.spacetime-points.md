@@ -15,9 +15,9 @@ To see why, we need to focus closely on just what, by Lewis’s lights, the “d
 It’s tempting to think that the “dualist conception”, properly glossed, comprises these theses:
 
 1. There are two fundamentally different kinds of (fundamental) particulars.
-2. Particulars of the first kind have a nature that renders them capable of entering into spatiotemporal relations with one another; particulars of the second kind do not, and in fact cannot enter into spatiotemporal relations with anything.
-3. Particulars of the second kind have a nature that renders them capable of instantiating perfectly natural monadic properties; particulars of the first kind do not.
-4. There is a special, perfectly natural, asymmetric relation that particulars of the second kind can bear to particulars of the first kind (but not vice versa; nor can particulars of the same kind bear it to each other). This is the occupancy relation.
+1. Particulars of the first kind have a nature that renders them capable of entering into spatiotemporal relations with one another; particulars of the second kind do not, and in fact cannot enter into spatiotemporal relations with anything.
+1. Particulars of the second kind have a nature that renders them capable of instantiating perfectly natural monadic properties; particulars of the first kind do not.
+1. There is a special, perfectly natural, asymmetric relation that particulars of the second kind can bear to particulars of the first kind (but not vice versa; nor can particulars of the same kind bear it to each other). This is the occupancy relation.
 
 But this picture can’t make any sense, for Lewis. The reason is worth emphasizing, as it highlights yet another distinctive feature of Lewis’s metaphysics, which is its thoroughgoing anti-essentialist character. What I have in mind is this: Many philosophers will wish to distinguish between fundamentally different *kinds* of particulars by way of some sort of doctrine of *essences* or *essential natures*. As noted, such a doctrine is highly tempting in the present case: that is, what distinguishes spacetime from stuff *in it* is that spacetime is a kind of substance with a different essential nature than its occupiers. For example, one might hold that it is part of the essence of a spacetime point that it be part of a manifold of such points, whereas it is no part of the essence of an electron (or electron-time-slice, if you prefer) that it coexist with any other electrons.
 
@@ -28,10 +28,10 @@ That is not to say that Lewis cannot make room for *de re* modal ascriptions; of
 So Lewis needs to understand dualism about spacetime and the stuff it contains in a more prosaic manner, e.g. as follows:
 
 1. There are simple particulars.
-2. Some of them bear spatiotemporal relations to others of them; call any such simple particulars—i.e., any that enter into spatiotemporal relations—“spacetime points”.
-3. Some of them bear a different perfectly natural relation, the “occupancy” relation, to others of them; call any of these—i.e., particulars that bear the occupancy relation to something else—“occupants”.
-4. No simple particular is both a spacetime point and an occupant.
-5. Only occupants instantiate perfectly natural monadic properties.
+1. Some of them bear spatiotemporal relations to others of them; call any such simple particulars—i.e., any that enter into spatiotemporal relations—“spacetime points”.
+1. Some of them bear a different perfectly natural relation, the “occupancy” relation, to others of them; call any of these—i.e., particulars that bear the occupancy relation to something else—“occupants”.
+1. No simple particular is both a spacetime point and an occupant.
+1. Only occupants instantiate perfectly natural monadic properties.
 
 But even in this toned down form, the view is up to its ears in metaphysically mysterious necessary connections of the kind that Lewis seems at pains to reject, given his broadly combinatorial conception of possibility. (Though the exact sense in which Lewis is a combinatorialist about metaphysical possibility is more subtle than this comment suggests.) The occupancy relation is just a completely different perfectly natural relation from any spatiotemporal relation. So why can’t we simply mix and match the two? Why *can’t* something be both an occupant and a spacetime point?
 

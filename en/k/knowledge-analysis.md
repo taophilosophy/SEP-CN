@@ -27,8 +27,8 @@ There are three components to the traditional analysis of knowledge. (For this r
 **The Tripartite Analysis of Knowledge:** *S* knows that *P* if and only if:
 
 1. It is true that *P*;
-2. *S* believes that *P*; and
-3. *S* is justified in believing that *P*.
+1. *S* believes that *P*; and
+1. *S* is justified in believing that *P*.
 
 The tripartite analysis of knowledge is often abbreviated as the “JTB” analysis, for “justified true belief”.
 
@@ -55,7 +55,7 @@ Colin Radford (1966)[^radford-1966] gave a more substantive critique of the beli
 Radford makes the following two claims about this example:
 
 1. Albert does not believe (E).
-2. Albert knows (E).
+1. Albert knows (E).
 
 Radford’s intuitions about cases like these do not seem to be idiosyncratic; Blake Myers-Schutz & Eric Schwitzgebel (2013) find evidence suggesting that many ordinary speakers tend to react in the way Radford suggests. In support of (a), Radford emphasizes that Albert thinks he doesn’t know the answer to the question. He doesn’t trust his answer because he takes it to be a mere guess. In support of (b), Radford argues that Albert’s answer is not at all just a lucky guess. The fact that he answers most of the questions correctly indicates that he has actually learned, and never forgotten, such historical facts.
 
@@ -214,8 +214,8 @@ Simple K-Reliabilism:
 *S* knows that *P* iff
 
 1. It is true that *P*;
-2. *S* believes that *P*; and
-3. *S*’s belief that *P* was produced by a reliable cognitive process.
+1. *S* believes that *P*; and
+1. *S*’s belief that *P* was produced by a reliable cognitive process.
 
 Simple K-Reliabilism replaces the justification clause in the traditional tripartite theory with a reliability clause. As we have seen, reliabilists about justification think that justification for a belief consists in a genesis in a reliable cognitive process. Given this view, Simple K-Reliabilism and the JTB theory are equivalent. However, the present proposal is silent on justification. Goldman 1979 is the seminal defense of reliabilism about justification; reliabilism is extended to knowledge in Goldman 1986. See Goldman & Beddor 2021 for a survey of reliabilism in general. Dretske (1985: 177)[^dretske-1985] suggests that invoking reliability instead of justification in an approach to knowledge better allows for knowledge in non-human animals. (See also Dretske 1989: 95)[^dretske-1989]
 
@@ -228,8 +228,8 @@ Simple Causal Theory of Knowledge:
 *S* knows that *P* iff
 
 1. It is true that *P*;
-2. *S* believes that *P*; and
-3. *S*’s belief that *P* is caused by the fact that *P*.
+1. *S* believes that *P*; and
+1. *S*’s belief that *P* is caused by the fact that *P*.
 
 Do approaches like Simple K-Reliabilism or the Simple Causal Theory fare better than the tripartite theory with respect to Gettier cases? Although some proponents have suggested they do—see e.g., Dretske 1985: 179; Plantinga 1993: 48—many of the standard counterexamples to the JTB theory appear to refute these views as well. Consider again the case of the barn facades. Henry sees a real barn, and that’s why he believes there is a barn nearby. This belief is formed by perceptual processes, which are by-and-large reliable: only rarely do they lead him into false beliefs. So it looks like the case meets the conditions of Simple K-Reliabilism just as much as it does those of the JTB theory. It is also a counterexample to the causal theory, since the real barn Henry perceives is causally responsible for his belief. There is reason to doubt, therefore, that shifting from justification to a condition like reliability will escape the Gettier problem.[^note-24] Gettier cases seem to pose as much of a problem for K-reliabilism and causal theories as for the JTB account. Neither theory alone seems to succeed in stating sufficient conditions for knowledge.[^note-25]
 
@@ -263,9 +263,9 @@ If the problem illustrated by Gettier cases is that JTB and JTB+ analyses are co
 *S* knows that *P* iff
 
 1. It is true that *P*;
-2. *S* believes that *P*;
-3. *S* is justified in believing that *P*.
-4. *S*’s belief is not true merely by luck.
+1. *S* believes that *P*;
+1. *S* is justified in believing that *P*.
+1. *S*’s belief is not true merely by luck.
 
 The first thing to note about this analysis is that it is “redundant” in the sense described in the previous section; the fourth condition entails the first two.[^note-27] So its surface form notwithstanding, it actually represents a significant departure from the JTB+ analyses. Rather than composing knowledge from various independent components, this analysis demands instead that the epistemic states are related to one another in substantive ways.
 
@@ -296,7 +296,7 @@ The virtue-theoretic approach to knowledge is in some respects similar to the sa
 Sosa has often (e.g., Sosa 2007: ch. 2)[^sosa-2007] made use of an analogy of a skilled archer shooting at a target; we may find it instructive as well. Here are two ways in which an archer’s shot might be evaluated:
 
 1. Was the shot successful? Did it hit its target?
-2. Did the shot’s execution *manifest* the archer’s skill? Was it produced in a way that makes it likely to succeed?
+1. Did the shot’s execution *manifest* the archer’s skill? Was it produced in a way that makes it likely to succeed?
 
 The kind of success at issue in (1) Sosa calls *accuracy*. The kind of skill discussed in (2) Sosa calls *adroitness*. A shot is adroit if it is produced skillfully. Adroit shots needn’t be accurate, as not all skilled shots succeed. And accurate shots needn’t be adroit, as some unskilled shots are lucky.
 
@@ -309,8 +309,8 @@ A shot is apt if it is accurate *because* adroit. Aptness entails, but requires 
 Sosa suggests that this “AAA” model of evaluation is applicable quite generally for the evaluation of any action or object with a characteristic aim. In particular, it is applicable to belief with respect to its aim at truth:
 
 1. A belief is *accurate* if and only if it is true.
-2. A belief is *adroit* if and only if it is produced skillfully.[^note-30]
-3. A belief is *apt* if and only if it is true in a way manifesting, or attributable to, the believer’s skill.
+1. A belief is *adroit* if and only if it is produced skillfully.[^note-30]
+1. A belief is *apt* if and only if it is true in a way manifesting, or attributable to, the believer’s skill.
 
 Sosa identifies knowledge with apt belief, so understood.[^note-31] Knowledge entails both truth (accuracy) and justification (adroitness), on this view, but they are not merely independent components out of which knowledge is truth-functionally composed. It requires that the skill explain the success. This is in some respects similar to the anti-luck condition we have examined above, in that it legislates that the relation between justification and truth be no mere coincidence. However, insofar as Sosa’s “AAA” model is generally applicable in a way going beyond epistemology, there are perhaps better prospects for understanding the relevant notion of aptness in a way independent of understanding knowledge itself than we found for the notion of epistemic luck.
 
@@ -385,7 +385,7 @@ Like pragmatic encroachment, contextualism is deeply controversial. Critics have
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-analysis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/knowledge-analysis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=knowledge-analysis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/knowledge-analysis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=knowledge-analysis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/knowledge-analysis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=knowledge-analysis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/knowledge-analysis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

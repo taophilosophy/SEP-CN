@@ -47,9 +47,9 @@ Instrumental arguments for economic democracy do not focus so much on the intrin
 A core line of argument, in this context, is the need to preserve social conditions under which *political* democracy remains stable. Such an argument can take the following form:
 
 1. Political democracy can be normatively justified (on various possible grounds, e.g., again, liberal, republican, or participatory) as the best available political system.
-2. Given (a), we have good reason to endorse measures that ensure that political democracy remains stable over time.
-3. Economic democracy is needed for political democracy to remain stable over time.
-4. Therefore, we have good reason to endorse economic democracy.
+1. Given (a), we have good reason to endorse measures that ensure that political democracy remains stable over time.
+1. Economic democracy is needed for political democracy to remain stable over time.
+1. Therefore, we have good reason to endorse economic democracy.
 
 Note that the crucial premise (c) is an empirical premise. As such, it needs to consider all available evidence of how different democratic systems – with different economic systems – have fared. As mentioned earlier, it is the current weakening of political democracy in many countries that has contributed to the renewed interest in economic democracy, speaking directly to premise (c).
 
@@ -132,8 +132,8 @@ It is important to note, though, that one need not, and arguably should not, exp
 It should also be noted, however, that in addition to questions about the *structure* of companies, questions about their *culture* matter as well. As organizational theory has long emphasized, culture cannot be reduced to structure but is a factor of its own (e.g. Schein 2004)[^schein-2004]. Corporations can exercise considerable cultural power over their employees, for example by determining how the tone is “set from the top” and by deciding which forms of behavior they reward, tolerate, or sanction (Herzog 2020)[^herzog-2020]. Companies that have strong mechanisms for worker representation may nonetheless suffer from an authoritarian culture in which workers are expected to obey orders and to bring products to markets at all costs.[^note-7] On the other hand, formally non-democratic companies can, at least up to a point, allow for a democratic culture in the social relations of individuals. Roberto Frega (2020, 36–47)[^frega-2020] distinguishes three dimensions of workplace democracy, which have to do with formal structures, but also with the lived culture and informal norms:
 
 1. “relational parity,” i.e. symmetric interpersonal relations that do not, for example, discriminate against certain groups;
-2. “inclusive authority,” in which those affected by decisions are, as much as possible, involved in them; and
-3. “social involvement,” to “promote employee integration and reduce group segregation” (ibid., 45).
+1. “inclusive authority,” in which those affected by decisions are, as much as possible, involved in them; and
+1. “social involvement,” to “promote employee integration and reduce group segregation” (ibid., 45).
 
 To use a concrete example of the latter, shared canteens for employees across all levels of hierarchy can provide public spaces of encounter in which norms and habits of mutual respect can be developed (ibid., 45–6). Companies that aim at realizing democratic values therefore need not only to pay attention to their structures, but also to ensure that their culture also lives up to democratic ideals.
 
@@ -197,7 +197,7 @@ Last but not least, an important question is to what extent more democratic form
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=economic-democracy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/economic-democracy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=economic-democracy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/economic-democracy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=economic-democracy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/economic-democracy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=economic-democracy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/economic-democracy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -212,7 +212,7 @@ Last but not least, an important question is to what extent more democratic form
 
 [^note-1]: Most of this discussion, like many discussions in political philosophy, takes the situation in industrialized countries of the Global North as given. This entry presents this discussion, but without claiming universality for it. More dialogue with researchers from the Global South, about their understanding of economic institutions and practices and the potentials for democratization, is a desideratum for future research (see also §5.3).
 
-[^note-2]: Here one also comes to the underlying question of whether *monetary* policy could be democratized, instead of being delegated to experts in central banks, as is currently mostly the case. See §5.1 of the entry on the [philosophy of money and finance](../m/money-finance.md)
+[^note-2]: Here one also comes to the underlying question of whether *monetary* policy could be democratized, instead of being delegated to experts in central banks, as is currently mostly the case. See §5.1 of the entry on the [philosophy of money and finance](../m/money-finance.md#FinaDemo)
 
 [^note-3]: Wurm et al. (2024) provide a case study of a holocratic organization, showing that despite claims to equal participation, power remains distributed unequally. Of course, this is just one case, but it does raise questions about how far democratic structures can go in reducing power imbalances. More research is needed in this area.
 

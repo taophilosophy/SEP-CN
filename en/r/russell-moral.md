@@ -223,11 +223,11 @@ But Russell did not reject Moore’s brand of consequentialism because it was in
 Russell’s criticisms can be summed up as follows:
 
 1. It is false that “I am morally bound/I ought/it is right for me to perform this action” is *synonymous* with the assertion “This action will produce the greatest amount of possible good in the Universe”, since the Open Question Argument can be deployed *mutatis mutandis* to prove otherwise.
-2. Moore subscribes to three theses that are flat-out contradictory:
-3. We ought to perform those acts that will in fact produce the best consequences.
-4. Following established rules does not always result in acts that produce the best consequences.
-5. We ought to follow the established rules. These three theses jointly imply that we sometimes ought to do things that it is not the case that we ought to do. Russell gently points out this contradiction and suggests, in effect, that Moore could resolve it by modifying (1) to (1′). 1′. We ought to perform those acts which it is reasonable to *believe* will produce the best consequences.
-6. The “good women” who brought up the likes of Hitler and Stalin cannot be blamed for not strangling them in infancy. This suggests that it was right of them to refrain even though the actual consequences of their acts of forbearance turned out to be horrendous. Thus the right thing to do is not that act which will *actually* produce the best consequences but that act which it is *reasonable to believe* will produce the best consequences.
+1. Moore subscribes to three theses that are flat-out contradictory:
+1. We ought to perform those acts that will in fact produce the best consequences.
+1. Following established rules does not always result in acts that produce the best consequences.
+1. We ought to follow the established rules. These three theses jointly imply that we sometimes ought to do things that it is not the case that we ought to do. Russell gently points out this contradiction and suggests, in effect, that Moore could resolve it by modifying (1) to (1′). 1′. We ought to perform those acts which it is reasonable to *believe* will produce the best consequences.
+1. The “good women” who brought up the likes of Hitler and Stalin cannot be blamed for not strangling them in infancy. This suggests that it was right of them to refrain even though the actual consequences of their acts of forbearance turned out to be horrendous. Thus the right thing to do is not that act which will *actually* produce the best consequences but that act which it is *reasonable to believe* will produce the best consequences.
 
 Moore accepted argument A (see his “Reply to My Critics”: 558), and in his later book *Ethics* (1912) he treats consequentialism as a synthetic thesis.
 
@@ -302,8 +302,8 @@ Once the ends have been agreed, we can have a rational debate about the code mos
 We are now in a position to understand Russell’s general strategy as a polemicist for moral reform and its relation to his emotivist meta-ethic.
 
 1. He dismisses supposed duties that cannot be given a consequentialist justification as the products of bygone superstitions or, in some cases, the ideological props to predatory elites.
-2. He uses non-rational methods to preach the goodness of some ends—a life inspired by love and guided by knowledge, mirroring the cosmos like one of Leibniz’s monads etc.—and the evil of others. This is essentially a process of getting his readers to share his desires.
-3. He then argues for his revised code of conduct as likely to promote those ends. Here there can be truth and falsehood and consequently rational argument, but only because “ought” and “right” have been given a consequentialist reading and indexed to the ends that Russell desires to promote.
+1. He uses non-rational methods to preach the goodness of some ends—a life inspired by love and guided by knowledge, mirroring the cosmos like one of Leibniz’s monads etc.—and the evil of others. This is essentially a process of getting his readers to share his desires.
+1. He then argues for his revised code of conduct as likely to promote those ends. Here there can be truth and falsehood and consequently rational argument, but only because “ought” and “right” have been given a consequentialist reading and indexed to the ends that Russell desires to promote.
 
 ## 7. Russell’s Ideal: the Influence of Spinoza
 
@@ -358,7 +358,7 @@ Russell is immune to this argument as regards “ought”, “right” and “wr
 But what about this argument?
 
 1. It is good to contemplate whatever is beautiful;
-2. Michelangelo’s David is beautiful;
+1. Michelangelo’s David is beautiful;
 
 Therefore
 
@@ -419,7 +419,7 @@ It is not always good to contemplate beautiful works of art.
 The person who accepts this argument clearly does *not* wish that everyone should always desire to contemplate beautiful works of art. But she subscribes to premise (2) nonetheless. Thus the sentence “it is always good to contemplate beautiful works of art”, cannot generally be construed as an optative when it occurs in an embedded context (that is when it occurs as a sub-sentence within a larger, more complex sentence). This is already a very damaging objection to Russell’s theory of how “good” functions, since it shows that the theory is radically incomplete. Russell can only account for a very restricted class of cases, namely those in which sentences of the form “*X* is good” are used by themselves to make an assertion, not the numerous cases in which such sentences occur, unasserted, as components of larger sentences. (It is, so to speak, a theory of the semantic atoms that cannot account for their role within semantic molecules.) But there is worse to come. Suppose Russell added one or more epicycles to his theory to explain how “*X* is good” manages to be meaningful in unasserted contexts. The revised theory would have to distinguish between different uses of “good”, giving one account for asserted contexts and a different account (or set of accounts) for the unasserted contexts. Thus “*X* is good” would sometimes be a disguised optative and sometimes something else. (Never mind what—it does not really matter.) Now, consider the following argument schema:
 
 1. *X* is good.
-2. If ***X* is good** then *Q*.
+1. If ***X* is good** then *Q*.
 
 Therefore
 
@@ -536,8 +536,8 @@ This, however, is a “fallacy”. Even though “good” can appear in meaningf
 Let us start with Moore. As stated above (§2.1), Moore’s Open Question Argument goes like this:
 
 1. “Are *X* things good?” is a significant or open question for any naturalistic or metaphysical predicate “*X*”; (whether simple or complex).
-2. If two expressions (whether simple or complex) are synonymous this is evident on reflection to every competent speaker.
-3. The meaning of a predicate or property word is the property for which it stands. Thus if two predicates or property words have distinct meanings they name distinct properties.
+1. If two expressions (whether simple or complex) are synonymous this is evident on reflection to every competent speaker.
+1. The meaning of a predicate or property word is the property for which it stands. Thus if two predicates or property words have distinct meanings they name distinct properties.
 
 From (1) and (2) it follows that
 
@@ -608,8 +608,8 @@ The matter of fact is less plain than Hume suggests, since the “spectator” i
 What about Russell? His theory, like Hume’s rests on a set of “fundamental propositions and definitions”:
 
 1. Surveying the acts which arouse emotions of approval or disapproval, we find that, as a general rule, the acts which are approved of are those believed likely to have, on the balance, effects of certain kinds, while opposite effects are expected from acts that are disapproved of.
-2. Effects that lead to approval are defined as “good”, and those leading to disapproval as “bad”.
-3. An act of which, on the available evidence, the effects are likely to be better than those of any other act that is possible in the circumstances, is defined as “right”; any other act is “wrong”. What we “ought” to do is, by definition, the act which is right.
+1. Effects that lead to approval are defined as “good”, and those leading to disapproval as “bad”.
+1. An act of which, on the available evidence, the effects are likely to be better than those of any other act that is possible in the circumstances, is defined as “right”; any other act is “wrong”. What we “ought” to do is, by definition, the act which is right.
 
 > These definitions and propositions, if accepted provide a coherent body of propositions which are true (or false) in the same sense as if they were propositions of science. (*RoE*: 161–162/*Human Society in Ethics and Politics*: 116)
 
@@ -659,7 +659,7 @@ Referred to as *Papers* in the text.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=russell-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/russell-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=russell-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/russell-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=russell-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/russell-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=russell-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/russell-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

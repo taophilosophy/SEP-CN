@@ -25,7 +25,7 @@ The issues we discuss have been debated with vigor and sometimes venom. Some of 
 
 We see three tendencies or foci, divided by what they take to be the subject matter, the approach they advocate for studying it, and what they count as an explanation. We characterize them roughly in Table 1.
 
-<table> <tbody> <tr> <td> </td> <td><span class="sc">externalists</span></td> <td><span class="sc">emergentists</span></td> <td><span class="sc">essentialists</span></td> </tr> <tr> <td><em>Primary phenomena</em></td> <td>Actual utterances as produced by language users</td> <td>Facts of social cognition, interaction, and communication</td> <td>Intuitions of grammaticality and literal meaning</td> </tr> <tr> <td><em>Primary subject matter</em></td> <td>Language use; structural properties of expressions and languages</td> <td>Linguistic communication, cognition, variation, and change</td> <td>Abstract universal principles that explain the properties of specific languages</td> </tr> <tr> <td><em>Aim</em></td> <td>To describe attested expression structure and interrelations, and predicting properties of unattested expressions</td> <td>To explain structural properties of languages in terms of general cognitive mechanisms and communicative functions</td> <td>To articulate universal principles and provide explanations for deep and cross-linguistically constant linguistic properties</td> </tr> <tr> <td><em>Linguistic structure</em></td> <td>A system of patterns, inferrable from generally accessible, objective features of language use</td> <td>A system of constructions that range from fixed idiomatic phrases to highly abstract productive types</td> <td>A system of abstract conditions that may not be evident from the experience of typical language users</td> </tr> <tr> <td><em>Values</em></td> <td>Accurate modeling of linguistic form that accords with empirical data and permits prediction concerning unconsidered cases</td> <td>Cognitive, cultural, historical, and evolutionary explanations of phenomena found in linguistic communication systems</td> <td>Highly abstract, covering-law explanations for properties of language as inferred from linguistic intuitions</td> </tr> <tr> <td><em>Children&rsquo;s language</em></td> <td>A nascent form of language, very different from adult linguistic competence</td> <td>A series of stages in an ontogenetic process of developing adult communicative competence</td> <td>Very similar to adult linguistic competence though obscured by cognitive, articulatory, and lexical limits</td> </tr> <tr> <td><em>What is acquired</em></td> <td>A grasp of the distributional properties of the constituents of expressions of a language</td> <td>A mainly conventional and culturally transmitted system for linguistic communication</td> <td>An internalized generative device that characterizes an infinite set of expressions</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-small hrules vert-top"> <tbody> <tr> <td> </td> <td><span class="sc">externalists</span></td> <td><span class="sc">emergentists</span></td> <td><span class="sc">essentialists</span></td> </tr> <tr> <td><em>Primary phenomena</em></td> <td>Actual utterances as produced by language users</td> <td>Facts of social cognition, interaction, and communication</td> <td>Intuitions of grammaticality and literal meaning</td> </tr> <tr> <td><em>Primary subject matter</em></td> <td>Language use; structural properties of expressions and languages</td> <td>Linguistic communication, cognition, variation, and change</td> <td>Abstract universal principles that explain the properties of specific languages</td> </tr> <tr> <td><em>Aim</em></td> <td>To describe attested expression structure and interrelations, and predicting properties of unattested expressions</td> <td>To explain structural properties of languages in terms of general cognitive mechanisms and communicative functions</td> <td>To articulate universal principles and provide explanations for deep and cross-linguistically constant linguistic properties</td> </tr> <tr> <td><em>Linguistic structure</em></td> <td>A system of patterns, inferrable from generally accessible, objective features of language use</td> <td>A system of constructions that range from fixed idiomatic phrases to highly abstract productive types</td> <td>A system of abstract conditions that may not be evident from the experience of typical language users</td> </tr> <tr> <td><em>Values</em></td> <td>Accurate modeling of linguistic form that accords with empirical data and permits prediction concerning unconsidered cases</td> <td>Cognitive, cultural, historical, and evolutionary explanations of phenomena found in linguistic communication systems</td> <td>Highly abstract, covering-law explanations for properties of language as inferred from linguistic intuitions</td> </tr> <tr> <td><em>Children&rsquo;s language</em></td> <td>A nascent form of language, very different from adult linguistic competence</td> <td>A series of stages in an ontogenetic process of developing adult communicative competence</td> <td>Very similar to adult linguistic competence though obscured by cognitive, articulatory, and lexical limits</td> </tr> <tr> <td><em>What is acquired</em></td> <td>A grasp of the distributional properties of the constituents of expressions of a language</td> <td>A mainly conventional and culturally transmitted system for linguistic communication</td> <td>An internalized generative device that characterizes an infinite set of expressions</td> </tr> </tbody> </table>
 
 *Table 1.* Three Approaches to the Study of Language
 
@@ -264,12 +264,12 @@ Nothing precludes defenders of any of the three approaches from paying attention
 The complex and multi-faceted character of linguistic phenomena means that the discipline of linguistics has a whole complex of distinguishable subject matters associated with different research questions. Among the possible topics for investigation are these:
 
 1. the capacity of humans to acquire, use, and invent languages;
-2. the abstract structural patterns (phonetic, morphological, syntactic, or semantic) found in a particular language under some idealization;
-3. systematic structural manifestations of the use of some particular language;
-4. the changes in a language or among languages across time;
-5. the psychological functioning of individuals who have successfully acquired particular languages;
-6. the psychological processes underlying speech or linguistically mediated thinking in humans;
-7. the evolutionary origin of (i), and/or (ii).
+1. the abstract structural patterns (phonetic, morphological, syntactic, or semantic) found in a particular language under some idealization;
+1. systematic structural manifestations of the use of some particular language;
+1. the changes in a language or among languages across time;
+1. the psychological functioning of individuals who have successfully acquired particular languages;
+1. the psychological processes underlying speech or linguistically mediated thinking in humans;
+1. the evolutionary origin of (i), and/or (ii).
 
 There is no reason for all of the discipline of linguistics to converge on a single subject matter, or to think that the entire field of linguistics cannot have a diverse range of subject matters. To give a few examples:
 
@@ -514,10 +514,10 @@ The preferred method of Essentialists today is informal elicitation, including e
 A wide range of methodological issues about data collection have been raised in linguistics. Since gathering data by direct objective experimental testing of informants is a familiar practice throughout the social, psychological, medical, and biological sciences, we will say little about it here, focusing instead on these five issues about data:
 
 1. Disputes over the use of linguistic intuitions as linguistic data;
-2. Differences between grammaticality and acceptability judgments;
-3. Differences between scales for measuring acceptability judgments;
-4. Debates about the reliability of informal judgment elicitation methods; and
-5. Issues concerning the relevance and reliability of corpus evidence.
+1. Differences between grammaticality and acceptability judgments;
+1. Differences between scales for measuring acceptability judgments;
+1. Debates about the reliability of informal judgment elicitation methods; and
+1. Issues concerning the relevance and reliability of corpus evidence.
 
 ### 3.1 Acrimony over linguistic intuitions
 
@@ -856,14 +856,14 @@ Johnson (2004)[^johnson-2004] provides a useful review of several other misconce
 Some generative Essentialists see a kind of paradox in Gold’s results—a reductio on one or more of the assumptions he makes about in-principle learnability. To put it very crudely, learning generative grammars from presented grammatical examples seems to have been proved impossible, yet children do learn their first languages, which for generative Essentialists means they internalize generative psychogrammars, and it is claimed to be an empirical fact that they get almost no explicit evidence about what is *not* in the language (Brown and Hanlon 1970 is invariably cited to support this)[^brown-1970]. Contradiction. Gold himself suggested three escape routes from the apparent paradox:
 
 1. Assume tighter limits on the pre-set grammar class. Perhaps, for example, learners have an ‘innate’ grasp of some definition of the pre-set grammar class that guarantees its learnability. (For example, identifiability in the limit from text could be guaranteed by ensuring that the class of candidate languages does not contain both (a) some infinite set of finite languages and (b) some infinite language that is the union of all of them.)
-2. Assume learners get systematic information about what is *not* in the language (perhaps indirectly, in ways not yet recognized), so that the environment is of the informant type rather than the text type.
-3. Assume some helpful feature is present in learning environments. The ‘no order restrictions’ assumption might be false: there could be regularities in the order of expressions in texts that can support inferences about what is ungrammatical.
+1. Assume learners get systematic information about what is *not* in the language (perhaps indirectly, in ways not yet recognized), so that the environment is of the informant type rather than the text type.
+1. Assume some helpful feature is present in learning environments. The ‘no order restrictions’ assumption might be false: there could be regularities in the order of expressions in texts that can support inferences about what is ungrammatical.
 
 All three of these paths have been subsequently explored. Path (1) appealed to generative Essentialists. Chomsky (1981)[^chomsky-1981] suggested an extreme restriction: that universal grammar permitted only finitely many grammars. This claim (for which Chomsky had little basis: see Pullum 1983)[^pullum-1983] would immediately guarantee that not all finite languages are humanly learnable (there are infinitely many finite languages, so for most of them there would be no permissible grammar). Osherson and Weinstein (1984) even proved that under three fairly plausible assumptions about the conditions on learning, finiteness of the class of languages is necessary—that is, a class *must* be finite if it is to be identifiable from text. However, they also proved that this is not sufficient: there are very small finite classes of languages that are *not* identifiable from text, so it is logically possible for text-identification to be impossible even given only a finite number of languages (grammars). These two results show that Chomsky’s approach cannot be the whole answer.
 
 Path (2) proposes investigation of children’s input with an eye to finding covert sources of negative evidence. Various psycholinguists have pursued this idea; see the entry on [language and innateness](../i/innateness-language.md) in this encyclopedia, and (to cite one example) the results of Chouinard and Clark (2003) on hitherto unnoticed sources of negative evidence in the infant’s linguistic environment, such as parental corrections.
 
-Path (3) suggests investigating the nature of children’s linguistic environments more generally. Making evidence available to the learner in some fixed order can certainly alter the picture quite radically (Gold proved that if some primitive-recursive generator controls the text it can in effect encode the identity of the target language so that all computably enumerable languages become identifiable from text). It is possible in principle that limitations on texts (or on learners’ uptake) might have positive rather than negative effects on learnability (see Newport 1988; Elman 1993; Rohde and Plaut 1999; and the entry on [language and innateness](../i/innateness-language.md)).
+Path (3) suggests investigating the nature of children’s linguistic environments more generally. Making evidence available to the learner in some fixed order can certainly alter the picture quite radically (Gold proved that if some primitive-recursive generator controls the text it can in effect encode the identity of the target language so that all computably enumerable languages become identifiable from text). It is possible in principle that limitations on texts (or on learners’ uptake) might have positive rather than negative effects on learnability (see Newport 1988; Elman 1993; Rohde and Plaut 1999; and the entry on [language and innateness](../i/innateness-language.md))[^elman-1993][^newport-1988][^rohde-1999].
 
 #### 4.2.3 The claimed link to ‘rationalism’ versus ‘empiricism’
 
@@ -896,9 +896,9 @@ Most Emergentists simply reject the assumption that what is learned is a generat
 Over the past three decades a large amount of work has been done on topics to which the term ‘language evolution’ is attached, but there are in fact four distinct such topics:
 
 1. the phylogenetic emergence of **non-human communication** capacities, systems, and behaviors in various animals;
-2. the phylogenetic emergence of uniquely **human communication** capacities, systems, and behaviors;
-3. the phylogenetic emergence, unique in humans, of the capacity (or capacities) to **develop**, **acquire**, and **use** language;
-4. the course of **historical evolution** through intergenerational changes in particular languages as they are acquired and used by humans.
+1. the phylogenetic emergence of uniquely **human communication** capacities, systems, and behaviors;
+1. the phylogenetic emergence, unique in humans, of the capacity (or capacities) to **develop**, **acquire**, and **use** language;
+1. the course of **historical evolution** through intergenerational changes in particular languages as they are acquired and used by humans.
 
 ### 5.1 Phylogenetic emergence
 
@@ -939,10 +939,10 @@ By ‘lexical syntax’ Cheney and Seyfarth mean a kind of semantic compositiona
 Despite the rudimentary character of animal communication systems when compared with human languages, Cheney and Seyfarth argue that monkeys and apes exhibit at least five characteristics that are pre-adaptations for human communication:
 
 1. their vocalizations are representational;
-2. they have competitive/cooperative relations in which alliances, friendships, and rivalries that “create selective pressures for the kind of complex, abstract conceptual abilities that are likely to have proceeded the earlier linguistic communication”;
-3. because of (ii), their representations of social relations between individuals and themselves are hierarchally structured;
-4. certain monkeys, e.g. baboons, have open-ended, rule-governed systems of social knowledge;
-5. their knowledge is propositional.
+1. they have competitive/cooperative relations in which alliances, friendships, and rivalries that “create selective pressures for the kind of complex, abstract conceptual abilities that are likely to have proceeded the earlier linguistic communication”;
+1. because of (ii), their representations of social relations between individuals and themselves are hierarchally structured;
+1. certain monkeys, e.g. baboons, have open-ended, rule-governed systems of social knowledge;
+1. their knowledge is propositional.
 
 It is, of course, controversial to claim that monkeys have rule-governed propositional social knowledge systems as claimed in (iv) and (v). For instance, Tomasello’s (2008)[^tomasello-2008] ‘Cooperative Communication’ approach makes a case for primate intentional systems not based on their vocalizations but on their gestural systems. Therein he claims that “great ape gestural communication shares with human linguistic communication foundational aspects of its manner of functioning, namely, the intentional and flexible use of learned communicative signals” (2008: 21).
 
@@ -988,7 +988,7 @@ Recent work in Evolutionary Game Theory has also lent credence to the emergence 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=linguistics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/linguistics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=linguistics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/linguistics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=linguistics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/linguistics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=linguistics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/linguistics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -95,8 +95,8 @@ Other philosophers object to this consequence. If the genocidal Nazi is a possib
 McFall (1987)[^mcfall-1987] contains an interesting discussion of the nature of the constraints on proper attributions of integrity. She asks, ‘Are there no constraints on the *content* of the principles or commitments a person of integrity may hold?’ and then invites us to consider the following statements (McFall 1987, 9)[^mcfall-1987].
 
 1. Sally is a person of principle: pleasure.
-2. Harold demonstrates great integrity in his single-minded pursuit of approval.
-3. John was a man of uncommon integrity. He let nothing, not friendship, not justice, not truth stand in the way of his amassment of wealth.
+1. Harold demonstrates great integrity in his single-minded pursuit of approval.
+1. John was a man of uncommon integrity. He let nothing, not friendship, not justice, not truth stand in the way of his amassment of wealth.
 
 McFall holds that the fact that ‘none of these claims can be made with a straight face suggests that integrity is inconsistent with such principles.’ (McFall 1987, p. 9)[^mcfall-1987] The question, however, is whether this is due to the formal constraints or substantive constraints; that is, whether attributions of integrity are constrained by the content of principles a person maintains, or by way certain kinds of principle fail to meet formal constraints on the way persons of integrity hold to their principles. McFall appears to suggest the latter interpretation.
 
@@ -200,7 +200,7 @@ Other authors investigate the relationship between integrity and the claims of j
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=integrity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/integrity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=integrity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/integrity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=integrity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/integrity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=integrity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/integrity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

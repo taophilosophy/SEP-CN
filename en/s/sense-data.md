@@ -25,13 +25,13 @@ These descriptions of sense data focus on what is said to be given to the percei
 The term “sense data” was made prominent in philosophy during the early decades of the twentieth century by G. E. Moore and Bertrand Russell, followed by intense elaboration and modification of the concept by C. D. Broad,[^note-1] H. H. Price, and A. J. Ayer, among others. Although the promoters of sense data disagreed in various ways, they mainly agreed on the following points:
 
 1. In sense perception, we are directly and immediately aware of a sense datum.
-2. This awareness occurs by a relation of direct mental acquaintance with a datum.
-3. Sense data have the properties that they appear to have.
-4. These properties are determinate; in vision, we experience determinate shapes, sizes, and colors.
-5. Our awareness of such properties of sense data does not involve the affirmation or conception of any object beyond the datum.
-6. These properties are known to us with certainty (and perhaps infallibly).
-7. Sense data are private; a datum is apprehended by only one person.
-8. Sense data are distinct from the act of sensing, or the act by which we are aware of them.
+1. This awareness occurs by a relation of direct mental acquaintance with a datum.
+1. Sense data have the properties that they appear to have.
+1. These properties are determinate; in vision, we experience determinate shapes, sizes, and colors.
+1. Our awareness of such properties of sense data does not involve the affirmation or conception of any object beyond the datum.
+1. These properties are known to us with certainty (and perhaps infallibly).
+1. Sense data are private; a datum is apprehended by only one person.
+1. Sense data are distinct from the act of sensing, or the act by which we are aware of them.
 
 This list constitutes a basic analysis of the Classical Notion of sense data. Item (1) says that sense data are not perceived by the mediation of anything else. This was often put by saying that sense data are the immediate objects of acts of sensing. Item (2) states that our mental relation to sense data is one of direct acquaintance. Item (3) says that if we immediately sense a brown patch of a certain shape, we are acquainted with an item that has the phenomenal brownness and the shape as present in our experience. That is, however color may be considered in physical science (as a microphysical property of object surfaces, for instance), the sense datum possesses the phenomenally present color property. Item (4) indicates that such properties are experienced as determinate; for example, we experience a specific shade of brown. Item (5) distinguishes the awareness of sensory qualities such as color and shape from the judgment or affirmation that a material object (or other entity) might (or might not) underlie the sense datum. It allows the properties found in sense data may differ from the properties found in their causes, as a trapezoid differs from a rectangle. Item (6) claims that each perceiver is certain about, and, in a stronger version, cannot err about, there being an instance of brown color of a certain shape that is experienced. This indicates that sense data can be epistemically basic. Item (7) holds that sense data are private, or perhaps that they inhabit a private space, so that sense data can be related to one another for one perceiver, but the sense data of one perceiver are not in an immediate relation to the sense data of another. Item (8) says that sense data are distinct from the mental acts by which we perceive them; in the Classical Notion, this typically included that they are not mind-dependent but are independent items.
 
@@ -110,8 +110,8 @@ He then argues:
 As Reid (*Intellectual Powers*, 1785: Essay 2, ch. 14) was to point out, if we take “seems” here to refer to an appearance of the table itself, then there is no contradiction: appearances of a thing can vary even if the thing does not. But we should treat “seems” as an instance of what Chisholm (1957: 43–44)[^chisholm-1957] calls its “epistemic” use. To say that a thing seems to diminish in size is to affirm that it does diminish in size. Accordingly, phenomenal size reveals something that actually varies in size. We may then formulate the argument as:
 
 1. The table that I see diminishes in size as we move away from it.
-2. The real table does not change size as we move away from it.
-3. Therefore, the table that I see is not the real table.
+1. The real table does not change size as we move away from it.
+1. Therefore, the table that I see is not the real table.
 
 What Hume perceives are just sensory images or sense impressions (a version of item (1)). Because the object seen diminishes but the real table does not, our sensory experience acquaints us not with the real table but with a mental or phenomenal impression.[^note-9] As a result, Hume held that we cannot know an external world of mind-independent objects, such as the purported “real table”, because our sensory knowledge is limited to sequences of sense impressions.
 
@@ -180,8 +180,8 @@ Moore intended the term “sense data” to provide a neutral description for wh
 Bringing in potential causes of sense data, these might be:
 
 1. a spiritual entity, as in Berkeleyan idealism;
-2. an unknown thing in itself; or
-3. physical objects, as in Locke’s view of representative realism.
+1. an unknown thing in itself; or
+1. physical objects, as in Locke’s view of representative realism.
 
 Finally, a sense datum might be
 
@@ -212,8 +212,8 @@ The first positive instance he offers is knowledge of sense data.
 Russell finds that when he looks at an object such as a table, his perception of the table does not reveal the actual properties of the table but rather a series of sensations that vary in what they present. The character of color sensations change as one moves around a table, sometimes being brown, but in cases of reflected light (say, from a window), giving a sensation of white. The shape of the table appears as a sequence of quadrilaterals; viewed from one end, it appears as a regular trapezoid, and the physically parallel sides yield a sense experience of convergence. Russell uses the Argument from Perceptual Variation to establish sense data (1912 [1997: 10–11]):
 
 1. In looking at a table, what we see varies in shape as we move.
-2. The real table does not vary in shape.
-3. Hence, what we see is not the real table.
+1. The real table does not vary in shape.
+1. Hence, what we see is not the real table.
 
 He offers similar arguments for color and felt properties such as hardness.
 
@@ -260,16 +260,16 @@ Against the “causal” theory of perception (effectively, representative reali
 Price (1932: ch. 2, esp. pp. 27–33) produced a version of the renowned Argument from Illusion as supporting sense data in opposition to naïve realism. In this argument, if the penny looks elliptical or the table trapezoidal, these are illusions, since the penny is round and the table rectangular. Price’s version of the Argument may be formulated as follows:[^note-17]
 
 1. In viewing a soccer ball in the distance, we are acquainted with a flat circle.
-2. The surface of the soccer ball itself is spherical.
-3. Hence, what we are acquainted with is not the surface of the soccer ball. Call the object of acquaintance a sense datum.
-4. The sense datum is illusory: the ball is spherical, not flat.
-5. In walking toward and drawing near to the soccer ball, we are now acquainted with a bulgy, hemispherical surface; our perception is now veridical.
-6. There is a continuous series of perceptions of the ball’s shape as we walk, transitioning from flat to hemispherical.
-7. Our perceptual consciousness of this series exhibits no qualitative, phenomenal breaks when transitioning.
-8. If there is no phenomenal break then there is no qualitative difference in the veridical and illusory experiences considered as experiences.
-9. It is not plausible that qualitatively similar perceptions are of radically different objects, the actual surface of the ball in the near case and an illusory sense datum in the distant and in-between cases.
-10. Since I am surely acquainted with a sense datum in the distant case, I am acquainted with a sense datum throughout.
-11. Hence, the direct object of perception is a sense datum.
+1. The surface of the soccer ball itself is spherical.
+1. Hence, what we are acquainted with is not the surface of the soccer ball. Call the object of acquaintance a sense datum.
+1. The sense datum is illusory: the ball is spherical, not flat.
+1. In walking toward and drawing near to the soccer ball, we are now acquainted with a bulgy, hemispherical surface; our perception is now veridical.
+1. There is a continuous series of perceptions of the ball’s shape as we walk, transitioning from flat to hemispherical.
+1. Our perceptual consciousness of this series exhibits no qualitative, phenomenal breaks when transitioning.
+1. If there is no phenomenal break then there is no qualitative difference in the veridical and illusory experiences considered as experiences.
+1. It is not plausible that qualitatively similar perceptions are of radically different objects, the actual surface of the ball in the near case and an illusory sense datum in the distant and in-between cases.
+1. Since I am surely acquainted with a sense datum in the distant case, I am acquainted with a sense datum throughout.
+1. Hence, the direct object of perception is a sense datum.
 
 The argument relies on the indistinguishability of far and near perceptual experiences, in the sense that there is no experiential mark or distinguishing characteristic within the experiences that indicates that the near experience is veridical and the far experience is not. Price argues that since the far experience does not directly present the object’s surface and shape, the relevantly indistinguishable near experience also does not directly present that surface and shape. Price observes that experiences of the ball’s shape vary continuously with distance, which tells against the claim that nearby experiences of the ball are direct while other experiences are mediated by sense data.[^note-18] He extended the argument to include hallucinations (1932: 28–29), which are explained as the having of sense data that are indistinguishable from veridical perception in that there is no experiential character that indicates that the one is veridical and the other not. The finding that the various perceptual experiences are relevantly indistinguishable supports sense data in all three cases: veridical perception, illusion, and hallucination.
 
@@ -306,8 +306,8 @@ Finally, Wilfrid Sellars famously sought to unmask the “myth” of a pure sens
 They accept an “inconsistent triad”:
 
 1. *X senses red sense-content s* entails *x non-inferentially knows that s is red*.
-2. The ability to sense sense-contents is unacquired.
-3. The ability to know facts of the form *x is φ* is acquired.
+1. The ability to sense sense-contents is unacquired.
+1. The ability to know facts of the form *x is φ* is acquired.
 
 A and B together entail not-C; B and C entail not-A; A and C entail not-B. (1956: §6, emended)
 
@@ -357,7 +357,7 @@ Theories that distinguish impoverished sense perception from object perception a
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sense-data" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sense-data/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sense-data&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sense-data/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sense-data" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sense-data/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sense-data&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sense-data/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

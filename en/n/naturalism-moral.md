@@ -230,28 +230,28 @@ We can characterize Aristotelian naturalism by four major ideas. The first is th
 Let’s start by looking what Aristotelians say about the semantics of ‘good.’ Contemporary Aristotelians follow Peter Geach (1956)[^geach-1956] in distinguishing between two different kinds of adjective: attributive and predicative. The difference between the two comes from whether they validate the following inference pattern:
 
 1. *X* is an *F* *G*.
-2. *X* is an *H*.
-3. Therefore, *X* is an *F* *H*.
+1. *X* is an *H*.
+1. Therefore, *X* is an *F* *H*.
 
 If *F* is a predicative adjective, that inference will be valid. If *F* is an attributive adjective, then it won’t. To make this concrete, consider the following instances of this schema:
 
 1. Jerry is a brown mouse.
-2. Jerry is an animal.
-3. Therefore, Jerry is a brown animal.
+1. Jerry is an animal.
+1. Therefore, Jerry is a brown animal.
 
 4–6 is valid. If Jerry is a brown mouse, then he’s a brown animal. Therefore, ‘brown’ is a predicative adjective. Predicative adjectives refer to the same property in all contexts. Compare this to:
 
 1. Jerry is a large mouse.
-2. Jerry is an animal.
-3. Therefore, Jerry is a large animal.
+1. Jerry is an animal.
+1. Therefore, Jerry is a large animal.
 
 7–9 is not valid. A large mouse is still a very small animal. Therefore, ‘large’ is an attributive adjective. The meaning of an attributive adjective in any given context is determined by the noun that it is modifying. “Large mouse” means (something like) “Large for a mouse.”
 
 With this in mind, consider the following argument:
 
 1. Frank is a good tennis player.
-2. Frank is a husband and father.
-3. Frank is a good husband and father.
+1. Frank is a husband and father.
+1. Frank is a good husband and father.
 
 This is clearly invalid. Frank might have a powerful serve and a wicked backhand, yet neglect his family. This indicates that ‘good’ is attributive (although see Szabó 2001)[^szabó-2001]. ‘Good’ does not refer to the same property of goodness in all contexts. Instead, ‘good K’ means something like ‘good-for-a-K.’
 
@@ -353,7 +353,7 @@ We might also worry that no mature folk morality will ever emerge. If moral disa
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/naturalism-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=naturalism-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/naturalism-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=naturalism-moral" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/naturalism-moral/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=naturalism-moral&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/naturalism-moral/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

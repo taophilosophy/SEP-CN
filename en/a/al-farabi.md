@@ -9,7 +9,7 @@ We know little that is really reliable about al-Fārābī’s life. Abū Naṣr 
 Al-Fārābī had two main interests:
 
 1. Philosophy and logic in particular. Such interest explains why he is known as “the second master” (the first one, of course, being Aristotle) and
-2. Music. His huge *Kitāb al-musiqā al-kabīr* or *Great Book of Music* is the most important medieval musical treatise in Islamic lands and also includes sophisticated philosophical sections.
+1. Music. His huge *Kitāb al-musiqā al-kabīr* or *Great Book of Music* is the most important medieval musical treatise in Islamic lands and also includes sophisticated philosophical sections.
 
 Beginning in the 1980s, much has happened in Farabian scholarship. New and better editions of his works as well as new and better translations have led to deeper studies of his thought and to some interesting and lively controversies. We still lack critical editions, full English translations—and even, at times, translation in any language of several texts—as well as a solid introduction to al-Fārābī’s philosophy. More research is also needed to better understand the relation between his philosophical and musical interests.
 
@@ -101,7 +101,7 @@ The following are listed by editors/translators:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

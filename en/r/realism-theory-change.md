@@ -103,8 +103,8 @@ Be that as it may, what this brief account of the history of the historical chal
 Capitalizing on the work of Richard Boyd, the early Hilary Putnam took scientific realism to involve three theses:
 
 1. Theoretical terms refer to unobservable entities;
-2. Theories are (approximately) true; and
-3. There is referential continuity in theory change.
+1. Theories are (approximately) true; and
+1. There is referential continuity in theory change.
 
 Putnam argued that the failure of the third thesis would lead to a disastrous “meta-induction”:
 
@@ -135,7 +135,7 @@ Referential stability, as noted already, makes possible the claim that past and 
 Can a history-fed argument be used in *defence* of realism? William Newton-Smith (1981)[^newton-smith-1981] was perhaps the first in the recent debate to answer positively this question. Scientific realism is committed to the two following theses:
 
 1. theories are true or false in virtue of how the world is, and
-2. the point of the scientific enterprise is to discover explanatory truths about the world.
+1. the point of the scientific enterprise is to discover explanatory truths about the world.
 
 According to Newton-Smith, (2) is under threat “if we reflect on the fact that all physical theories in the past have had their heyday and have eventually been rejected as false”. And he added:
 
@@ -476,7 +476,7 @@ When it comes to the realist commitment to theories, the proper philosophical ta
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-theory-change" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-theory-change/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-theory-change&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-theory-change/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-theory-change" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-theory-change/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-theory-change&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-theory-change/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

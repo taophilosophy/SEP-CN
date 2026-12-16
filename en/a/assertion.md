@@ -807,8 +807,8 @@ Searle seems to adopt a notion of “commitment” that involves both a responsi
 A third “mixed” account is defended by Green (1999, 2000, 2007, 2013, 2017, 2020a)[^green-1999][^green-2000][^green-2007][^green-2013][^green-2017][^green-2020a]. Green distinguishes three different normative notions in terms of which assertions (and other assertive speech acts) can be characterized:
 
 1. Fidelity
-2. Liability
-3. Frankness
+1. Liability
+1. Frankness
 
 The first component, *fidelity*, tracks commitment: one’s responsibility to respond to legitimate challenges. More specifically, for Green, being *assertorically committed* to *p* means being responsible to provide “strong justification if challenged” (2017). Here “strong” is used in contrast to weaker assertives, like conjectures, for performing which is sufficient to be able to provide *some* (non-conclusive) justification if challenged.
 
@@ -836,7 +836,7 @@ Some authors have questioned whether this test really undermines commitment acco
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=assertion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/assertion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=assertion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/assertion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=assertion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/assertion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=assertion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/assertion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -910,8 +910,8 @@ Although Searle’s definition of indirect speech acts is different, Searle too 
 [^note-10]: Fricker is most directly concerned with what she calls “tellings” (2012: 62), assertions used to provide testimony, aimed at letting the hearer know what the speaker already knows. According to Fricker, such speech acts are
 
 1. subject to the *knowledge norm* (the content must be known by the speaker to be true, cf. section 5.1)
-2. acts in which the speaker undertakes *responsibility* to the hearer for the truth of the content (cf. section 6.1)
-3. acts in which the speaker *represents* herself as knowing that the content is true (cf. section 4.1).
+1. acts in which the speaker undertakes *responsibility* to the hearer for the truth of the content (cf. section 6.1)
+1. acts in which the speaker *represents* herself as knowing that the content is true (cf. section 4.1).
 
 On Fricker’s view, (1-3) is what gives tellings their “epistemic force”. This is what motivates the hearer to *believe* that what the speaker says is true. And, according to Fricker, only utterances that are linguistically explicit can have these properties: only such utterances are subject to the knowledge norm, and only by means of such utterance can the speaker assume the required responsibility. Successful hinting or indirect conveying do not qualify. What Fricker calls *One-off Gricean communication* does not qualify. These are cases when the speaker manages to get a message across by means of “an utterance that lacks any conventional symbolic features to constrain the intended message” (2012: 71).
 

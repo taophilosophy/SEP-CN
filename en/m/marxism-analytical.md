@@ -282,13 +282,13 @@ Marxist claims about exploitation are often said—by both Marxists and their cr
 In the place of arguments that make exploitation claims depend on the labour theory of value, Cohen endorses the “Plain Argument” (1988: 228):
 
 1. The labourer is the person who creates the product, that which has value.
-2. The capitalist appropriates some of the value of the product.
-3. The labourer receives less value than the value of what she creates,
+1. The capitalist appropriates some of the value of the product.
+1. The labourer receives less value than the value of what she creates,
 
 and
 
 1. The capitalist appropriates some of the value of what the labourer creates.
-2. The labourer is exploited by the capitalist.
+1. The labourer is exploited by the capitalist.
 
 It is this Plain Argument which is said typically to motivate Marxists, whatever their official view of the labour theory of value.
 
@@ -336,7 +336,7 @@ To be clear, the present account is intended to give some introductory sense of 
 
 Analytical Marxists have typically broken with Marx’s “utopophobia”, rejecting his view that providing detailed descriptions of the socialist future is undemocratic, impossible, and unnecessary (Leopold 2016)[^leopold-2016]. Instead, analytical Marxists have embraced the need for socialist design, and explicitly sought to develop coherent and credible accounts: first, of the values of socialism; second, of the institutional, and other, arrangements which might best embody and promote those values; and third, of the forms that a transition to those alternatives to capitalism might take (Elster & Moene 1989)[^elster-1989][^elster-1989-2].
 
-The values endorsed by analytical Marxism are familiar from the wider socialist tradition (see entry on [socialism, §3.1](../s/socialism.md)). They include: equality; community; democracy; individual freedom; and self-realization. Within analytical Marxism, there is no general agreement about the character, weight, or potential to conflict, of these. However some examples of their elaboration by analytical Marxists can be given.
+The values endorsed by analytical Marxism are familiar from the wider socialist tradition (see entry on [socialism, §3.1](../s/socialism.md#SociPrin)). They include: equality; community; democracy; individual freedom; and self-realization. Within analytical Marxism, there is no general agreement about the character, weight, or potential to conflict, of these. However some examples of their elaboration by analytical Marxists can be given.
 
 *Equality* is understood by Cohen as “socialist equality of opportunity” (distinct from bourgeois and left-liberal variants of equality of opportunity). He construes this in a luck egalitarian way, as seeking to correct for all unchosen disadvantage, disadvantage for which the agent herself cannot be held responsible, whether it reflects social or natural misfortune (2009a: 10–11). *Community*, on Cohen’s account, requires “that people care about, and, where necessary and possible, care for, one another, and, too, care that they care about one another” (2009a: 34–35). Meaningful community is put under strain when large inequalities obtain, and so this principle limits certain inequalities that the egalitarian principle alone would permit. *Democracy* can be understood as extending beyond the political, narrowly construed, to require that people have “broadly equal access to the necessary means to participate meaningfully in decisions” affecting their lives as members of society (Wright 2010: 12)[^wright-2010]. *Individual freedom* is defended in a variety of increasingly demanding ways, from negative liberty, though non-domination, to the “real freedom” of having security, self-ownership, and the greatest possible opportunity to do whatever you might want to do (Van Parijs 1995: ch. 1)[^van-1995]. And *self-realisation* is seen as valuable (for reasons involving welfare and autonomy), even if considerations of feasibility and desirability require some scaling down of the classic Marxist requirement of “the full and free actualization and externalization of the powers and the abilities of the individual” (Elster 1989: 131)[^elster-1989][^elster-1989-2].
 
@@ -434,7 +434,7 @@ Third, and finally, some of these comprehensive criticisms look ungenerous and o
 
 ## Academic Tools
 
-> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marxism-analytical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/marxism-analytical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=marxism-analytical&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/marxism-analytical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marxism-analytical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/marxism-analytical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=marxism-analytical&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/marxism-analytical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -36,9 +36,9 @@ But these, like most natural language expressions, are not names: they do not pi
 
 > As suggested by [the] quotation from Ryle [“there are many activities which directly display qualities of mind which are neither intellectual operations nor yet effects of intellectual operations”], intellectualism can be understood as the conjunction of two theses, the first of which concerns the aforementioned states of Intelligence and the second of which concerns the relation between these states and action (the exercise of Intelligence):
 >
-> [I_{MIND}] A state σ is a state of Intelligence if and only if σ is or involves[…] a certain type of internal state of engaging propositional content.
+> [I<sub>MIND</sub>] A state σ is a state of Intelligence if and only if σ is or involves[…] a certain type of internal state of engaging propositional content.
 >
-> [I_{ACTION}] An individual x exercises a state of Intelligence in performing an action φ (i.e., x φ-s Intelligently) if and only if x φ-s and x has some state σ such that (i) σ is or involves a certain type of internal state of engaging propositional content and (ii) σ is appropriately causally (or otherwise explanatorily[…]) related to the production of φ.
+> [I<sub>ACTION</sub>] An individual x exercises a state of Intelligence in performing an action φ (i.e., x φ-s Intelligently) if and only if x φ-s and x has some state σ such that (i) σ is or involves a certain type of internal state of engaging propositional content and (ii) σ is appropriately causally (or otherwise explanatorily[…]) related to the production of φ.
 
 Note also Stanley’s (2011a, 207-208) description of Ryle’s position, introducing the notion of cogntive states:
 

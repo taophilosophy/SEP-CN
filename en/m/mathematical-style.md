@@ -128,11 +128,11 @@ The general set up reminds one much of Chevalley’s approach and one would look
 In his paper “*De la catégorie de style en histoire des sciences*” (Gayon 1996)[^gayon-1996], and in the later Gayon 1999, Jean Gayon presents the different usages of ‘style’ in the historiography of science as falling between two camps (in a way he follows Hacking 1992 here)[^hacking-1992]. First, there is the usage of ‘scientific style’ on the part of those who pursue a ‘local history of science’. Usually this type of analysis focuses on ‘local groups or schools’ or on ‘nations’. For instance, this type of history deemphasizes the universal component of knowledge and stresses the difficulties involved in translating experiments from one setting to another. Such difficulties are shown to depend on the ‘local’ traditions, which include specific technical and theoretical know-how which is “fundamental to setting-up, realizing, and analyzing the outcome of those experiments” (Corry 2004b)[^corry-2004b] Secondly, there is the use of ‘scientific style’ exemplified in works such as Crombie’s 1994 ‘Styles of Scientific Thinking in the European Tradition’. Crombie enumerates the following scientific styles:
 
 1. postulation in the axiomatic mathematical sciences
-2. experimental exploration and measurement of complex detectable relations
-3. hypothetical modelling
-4. ordering a variety by comparison and taxonomy
-5. statistical analysis of populations, and
-6. historical derivation of genetic development (quoted from Hacking 1996, 65)[^hacking-1996]
+1. experimental exploration and measurement of complex detectable relations
+1. hypothetical modelling
+1. ordering a variety by comparison and taxonomy
+1. statistical analysis of populations, and
+1. historical derivation of genetic development (quoted from Hacking 1996, 65)[^hacking-1996]
 
 Gayon remarks that this latter notion of ‘style’ could be replaced by ‘method’ and that ‘the styles discussed here have nothing to do with local styles’. He also remarks that when it comes to local styles the groups that act as sociological support for such analyses are either ‘research groups’ or ‘nations’. There has been much emphasis in recent history of the experimental sciences on such local factors (see, for instance, Gavroglu 1990 for the ‘styles of reasoning’ of two low temperature laboratories, that of Dewar (London) and that of Kamerlingh Onnes (Leiden)). For applications of the notion of style in economics see Lovejoy Knight 2018 and Fragio 2022.
 
@@ -149,10 +149,10 @@ It is not the goal of this essay to address squarely the vast set of issues that
 Finally, how to put together the ‘local’ and ‘methodological’ styles with what is found in Chevalley and de Lorenzo? In the case of mathematics there is good evidence that the most natural locus for ‘styles’ falls, so to speak, in between these two categories. Indeed, by and large, mathematical styles go beyond any local community defined in simpler sociological terms (nationality, direct membership in a school etc.) and are such that the support group can only be characterized by the specific method of enquiry pursued. On the other hand, the method is not so universal as to be identifiable as one of the six methods described by Crombie or in the extended list given by Hacking. Here are some possible examples, where the names attached to each position should not mislead the reader into thinking that one is merely dealing with ‘individual’ styles.
 
 1. Direct vs. indirect techniques in geometry (Cavalieri and Torricelli vs. Archimedes)
-2. Algebraic vs. geometrical approaches in analysis in the seventeenth and the eighteenth century (Euler vs. McLaurin)
-3. Geometrical vs. analytical approaches in complex analysis in the nineteenth century (Riemann vs. Weierstrass)
-4. Conceptual vs. computational approaches in algebraic number theory (Dedekind vs. Kronecker)
-5. structural vs intuitive styles in algebraic geometry (German school vs. Italian school)
+1. Algebraic vs. geometrical approaches in analysis in the seventeenth and the eighteenth century (Euler vs. McLaurin)
+1. Geometrical vs. analytical approaches in complex analysis in the nineteenth century (Riemann vs. Weierstrass)
+1. Conceptual vs. computational approaches in algebraic number theory (Dedekind vs. Kronecker)
+1. structural vs intuitive styles in algebraic geometry (German school vs. Italian school)
 
 Of course, it might just be the case that also in history and philosophy of science there are ‘intermediate’ levels of style such as the ones being described here (one example that comes to mind is ‘Newtonian style’ in mathematical physics) but the fact that Jean Gayon did not detect them as central seems to point to the fact that the situation in history and philosophy of mathematics is quite different, as these ‘intermediate’ styles are those that have been more thoroughly discussed and that correspond to the styles analyzed by Chevalley and de Lorenzo. Moreover, discussions of local mathematical cultures tend to do without the concept of style.
 
@@ -169,8 +169,8 @@ Granger’s *Essay of a philosophy of style* (*Essai d’une philosophie du styl
 Granger’s aim is to provide an analysis of ‘scientific practice’. He defines practice as “an activity considered with its complex context, and in particular the social conditions which give it meaning in a world effectively experienced (*vécu*)” (1968, 6). Science he defines as “construction of abstract models, consistent and effective, of the phenomena” (13). Thus, a scientific practice has both ‘universal’ or ‘general’ components and ‘individual’ components. The analysis of scientific practice requires at least three types of investigations:
 
 1. There are many ways of structuring, by means of models, a certain phenomenon; and the same models can be applied to different phenomena. Moreover, scientific constructions, including mathematical ones, reveal a certain “structural unity”. Both of these aspects will be the theme of a stylistic analysis.
-2. The second investigation concerns a ‘scientific characteriology’, aimed a studying the psychological components which are relevant in the individuation of scientific practice;
-3. The third investigation concerns the study of the ‘contingency’ of scientific creation, always located in space and time.
+1. The second investigation concerns a ‘scientific characteriology’, aimed a studying the psychological components which are relevant in the individuation of scientific practice;
+1. The third investigation concerns the study of the ‘contingency’ of scientific creation, always located in space and time.
 
 All three aspects would be necessary for an analysis of ‘scientific practice’ but in his book Granger only focuses on 1. Where do style and mathematics come in? Mathematics comes in as one of the areas of investigation that can be subjected to a stylistic analysis of science (Granger’s book provides applications not only to mathematics but also to linguistics and the social sciences). What about style? Every social practice, according to Granger, can be studied from the point of view of style. This includes political action, artistic creation and scientific activity. There is thus a general stylistics that will try to capture the most general stylistic features of such activities and then more ‘local’ stylistic analyses such as the one provided by Granger for scientific activities. Obviously, the concept of style here invoked must be one that is much more encompassing than the one usually associated with this term and indeed one that would make application to such areas as political activity or scientific activity not just metaphorical but rather ‘connaturate’ to such activities.
 
@@ -206,7 +206,7 @@ As pointed out at the outset, the topic of mathematical style is not one of the 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematical-style" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematical-style/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematical-style&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematical-style/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematical-style" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematical-style/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematical-style&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematical-style/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

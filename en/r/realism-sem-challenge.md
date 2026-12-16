@@ -11,10 +11,10 @@ Many philosophers believe metaphysical realism is just plain common sense. Other
 Anti-realists deny the world is mind-independent. Believing the epistemological and semantic problems to be insoluble, they conclude realism must be false. The first anti-realist arguments based on explicitly semantic considerations were advanced by Michael Dummett and Hilary Putnam. These are:
 
 1. Dummett’s Manifestation Argument: the cognitive and linguistic behaviour of an agent provides no evidence that realist mind/world links exist;
-2. Dummett’s Language Acquisition Argument: if such links were to exist language learning would be impossible;
-3. Putnam’s Brain-in-a-Vat Argument: realism entails both that we could be massively deluded (‘brains in a vat’) and that if we were we could not even form the belief that we were;
-4. Putnam’s Conceptual Relativity Argument: it is senseless to ask what the world contains independently of how we conceive of it, since the objects that exist depend on the conceptual scheme used to classify them;
-5. Putnam’s Model-Theoretic Argument: realists must either hold that an ideal theory passing every conceivable test could be false or that perfectly determinate terms like ‘cat’ are massively indeterminate, and both alternatives are absurd.
+1. Dummett’s Language Acquisition Argument: if such links were to exist language learning would be impossible;
+1. Putnam’s Brain-in-a-Vat Argument: realism entails both that we could be massively deluded (‘brains in a vat’) and that if we were we could not even form the belief that we were;
+1. Putnam’s Conceptual Relativity Argument: it is senseless to ask what the world contains independently of how we conceive of it, since the objects that exist depend on the conceptual scheme used to classify them;
+1. Putnam’s Model-Theoretic Argument: realists must either hold that an ideal theory passing every conceivable test could be false or that perfectly determinate terms like ‘cat’ are massively indeterminate, and both alternatives are absurd.
 
 We’ll proceed by first defining metaphysical realism, illustrating its distinctive mind-independence claim with some examples and distinguishing it from other doctrines with which it is often confused, in particular factualism. We’ll then outline the Representation Problem in the course of presenting the anti-realist challenges to metaphysical realism that are based on it. We discuss metaphysical realist responses to these challenges, indicating how the debates have proceeded, suggesting various alternatives and countenancing anti-realist replies. We finish with a brief review of recent realist/anti-realist debates in meta-ontology.
 
@@ -28,7 +28,7 @@ Henceforth, we shall often just use the term ‘realism’ to mean metaphysical 
 
 Within the ranks of Analytic Philosophy, Verificationists and Pragmatists also reject realism, though for different reasons. We shall mainly focus in this entry on the types of criticism voiced by these two groups of Analytic philosophers with Michael Dummett advocating a certain kind of Verificationism and Hilary Putnam a certain kind of Pragmatism. While accepting Representationalism, both Dummett and Putnam rejected realism by deploying semantic considerations in arguments designed to show that realism is untenable. The main goal of this entry is to outline these ‘semantic’ challenges to realism and to critically appraise them.
 
-The characterization of realism in terms of mind-independence above is not universally accepted. Some object that mind-independence is obscure [e.g. Chalmers 2009; for relevant discussion, see the entry [ontological dependence](../d/dependence-ontological.md)]. Others maintain that realism is committed, in addition, to a distinctive (and tendentious) conception of truth [Putnam 1981, 1985, 1992; Wright 1993; Button 2013; Taylor 2006][^button-2013][^putnam-1981][^putnam-1985][^putnam-1992][^taylor-2006][^wright-1993] or, more radically, that realism just is a thesis about the nature of truth—that truth can transcend the possibility of verification, ruling statements for which we can gather no evidence one way or the other to be determinately either true or false. An example would be “Julius Caesar’s heart skipped a beat as he crossed the Rubicon.” Thus the realist on this view is one who believes the law of bivalence (every statement is either true or false) holds for all meaningful (non-vague) statements [Dummett 1978, 1991, 1993][^dummett-1978][^dummett-1993][^dummett-1991].
+The characterization of realism in terms of mind-independence above is not universally accepted. Some object that mind-independence is obscure [e.g. Chalmers 2009; for relevant discussion, see the entry [ontological dependence](../d/dependence-ontological.md)][^chalmers-2009][^chalmers-2009-2]. Others maintain that realism is committed, in addition, to a distinctive (and tendentious) conception of truth [Putnam 1981, 1985, 1992; Wright 1993; Button 2013; Taylor 2006][^button-2013][^putnam-1981][^putnam-1985][^putnam-1992][^taylor-2006][^wright-1993] or, more radically, that realism just is a thesis about the nature of truth—that truth can transcend the possibility of verification, ruling statements for which we can gather no evidence one way or the other to be determinately either true or false. An example would be “Julius Caesar’s heart skipped a beat as he crossed the Rubicon.” Thus the realist on this view is one who believes the law of bivalence (every statement is either true or false) holds for all meaningful (non-vague) statements [Dummett 1978, 1991, 1993][^dummett-1978][^dummett-1993][^dummett-1991].
 
 In the same vein, Crispin Wright [1992a, 2003] presents a nuanced alethic analysis according to which discourses may be more or less realist depending on which distinctive ‘marks of truth’ they satisfy.
 
@@ -43,10 +43,10 @@ To elaborate the notion of mind-independent existence, consider Peter van Inwage
 Given these two background assumptions, the argument he gives is this:
 
 1. There are objects that have both mass and volume.
-2. The average density of an object that has both mass and volume is the ratio of its mass to its volume.
-3. So, there is at least one thing that is a ratio.
-4. Anything that is a ratio is a number.
-5. Hence, there are numbers.
+1. The average density of an object that has both mass and volume is the ratio of its mass to its volume.
+1. So, there is at least one thing that is a ratio.
+1. Anything that is a ratio is a number.
+1. Hence, there are numbers.
 
 (3) follows from (1) and (2), with the conclusion (5) deducible from (1), (2) and (4). Moreover, both (2) and (4) are, if not analytically true, simple mathematical truths. (1), on the other hand, is an empirical fact, van Inwagen notes. The argument is clearly valid and the three premises that support the conclusion are all highly plausible. Should we not just accept that numbers exist? Many philosophers think so but some philosophers demur. Amongst the latter are those who think that the meaning of ‘there exists’ varies from context to context [Hilary Putnam and Eli Hirsch are two prominent advocates whose ideas we review]. There are others who think that the existential quantifier carries no ontological import [Azzouni, J. 1997][^azzouni-1997]. If one accepts Quine’s two assumptions about the existential quantifier, however, and regards the argument as sound, hasn’t one thereby accepted realism about numbers?
 
@@ -57,8 +57,8 @@ No. For, while the argument establishes the existence of numbers, if it is indee
 Why do some find the notion of mind-independent existence inadequate for the task of formulating metaphysical realism? The most common complaint is that the notion is either obscure, or, more strongly, incoherent or cognitively meaningless. An eloquent spokesman for this strong view was Rudolf Carnap: “My friends and I have maintained the following theses,” Carnap announces [Carnap 1963, p.868][^carnap-1963]:
 
 1. The statement asserting the reality of the external world (realism) as well as its negation in various forms, e.g., solipsism and several forms of idealism, in the traditional controversy are *pseudo-statements*, i.e., devoid of cognitive content.
-2. The same holds for the statements about the reality or irreality of *other minds*.
-3. For the statements of the reality or irreality of *abstract entities* (realism of universals or Platonism, vs. nominalism).
+1. The same holds for the statements about the reality or irreality of *other minds*.
+1. For the statements of the reality or irreality of *abstract entities* (realism of universals or Platonism, vs. nominalism).
 
 In spite of his finding these disputes meaningless, Carnap indicates how he thinks we could reconstruct them (sic.) so as to make some sense of them: if we were to “replace the ontological theses about the reality or irreality of certain entities, theses which we regard as pseudo-theses, by proposals or decisions concerning the use of certain languages. Thus realism is replaced by the practical decision to use the reistic language”.
 
@@ -178,15 +178,15 @@ Putnam’s argument for realism being inconsistent does not seem compelling. How
 
 Is there then no valid argument in the spirit of Putnam’s **BIVA** which could be used to show that we could not be brains-in-a-vat?
 
-Michael McKinsey has cleverly reworked Putnam’s argument to show against the sceptic that we are not (and we can know that we are not) brains-in-a-vat. [His anti-skeptical argument, AS, in section 9 of his Winter 2024 archived entry [skepticism and content externalism](../s/skepticism-content-externalism.md)]. Here, I adapt McKinsey’s AS argument to formulate a revised brain-in-a-vat argument, **BIVA\***. Consider the set of worlds U wherein I am a denizen with much the same cognitive abilities as I have now in the actual world @ such that in every world w of U, I possess at least a modicum of logical acumen. The BIV hypothesis is that I could be a brain-in-a-vat (a lab-grown computer-controlled brain dreaming it is a human denizen of an external world experiencing and thinking about that world in just the way that I experience and think about it). Alternatively, I could be a computer simulation of a human imagining that it is a human. Then:
+Michael McKinsey has cleverly reworked Putnam’s argument to show against the sceptic that we are not (and we can know that we are not) brains-in-a-vat. [His anti-skeptical argument, AS, in section 9 of his Winter 2024 archived entry [skepticism and content externalism](../s/skepticism-content-externalism.md#SuccAntiSkepArgu)]. Here, I adapt McKinsey’s AS argument to formulate a revised brain-in-a-vat argument, **BIVA\***. Consider the set of worlds U wherein I am a denizen with much the same cognitive abilities as I have now in the actual world \@ such that in every world w of U, I possess at least a modicum of logical acumen. The BIV hypothesis is that I could be a brain-in-a-vat (a lab-grown computer-controlled brain dreaming it is a human denizen of an external world experiencing and thinking about that world in just the way that I experience and think about it). Alternatively, I could be a computer simulation of a human imagining that it is a human. Then:
 
 1. In any world w ∈ U, I understand that the proposition that I have a body entails I am not a BIV.
-2. Thus, in any world w ∈ U, I have the concept of a BIV.
-3. Suppose that there is a world w′ ∈ U in which I am a BIV.
-4. Then, by (2), in w′ I have the concept of a BIV.
-5. But, by Externalism, if I’m a BIV in w′, then in w′ I do not have the concept of a BIV.
-6. Hence, in w′ I both have and do not have the concept of a BIV.
-7. Therefore, there is no world w′ ∈ U in which I am a BIV.
+1. Thus, in any world w ∈ U, I have the concept of a BIV.
+1. Suppose that there is a world w′ ∈ U in which I am a BIV.
+1. Then, by (2), in w′ I have the concept of a BIV.
+1. But, by Externalism, if I’m a BIV in w′, then in w′ I do not have the concept of a BIV.
+1. Hence, in w′ I both have and do not have the concept of a BIV.
+1. Therefore, there is no world w′ ∈ U in which I am a BIV.
 
 **BIVA\*** rests on the two assumptions of Minimal Logical Acumen, and (Semantic) Externalism. Premise (2) seems correct: one cannot grasp the proposition that one is not a BIV unless one has the concept of a BIV. The MLA assumption guarantees I can recognize basic entailments such as from the proposition that I have a body to the proposition that I am not a BIV. Premise (5) rests on Externalism: since BIVs are lab-grown computer-controlled brains or computer simulations of humans who inhabit a virtual world in thought, BIVs cannot refer in thought or word to real world brains or computer simulations.Of course, the argument is only as good as its Externalist assumptions and prominent realists such as Frank Jackson and David Lewis follow Robert Stalnaker in rejecting Externalism for an ‘Internalist’ view of semantic content according to which the content of a sentence is the set of possible worlds in which it is true. Those realists who do accept Externalism and are swayed by the McKinsey-styled argument **BIVA\***, on the other hand, still owe us an explanation of how we can so much as grasp the proposition that we are brains in a vat or virtual humans (if only to reject it). Their answer will be that while all our evidence cannot rule out this possibility, if Externalism is true there is no way the world could have been wherein this possibility obtained. That is to say, these realists believe that while it is *epistemically* possible that we are brains-in-vats or virtual humans, it is not *metaphysically* possible (if Externalism is true).
 
@@ -212,8 +212,9 @@ Suppose that the realist is able to somehow specify the intended model. Call thi
 
 > We define properties of being a cat\* and being a mat\* such that:
 >
+>
 > 1. In the actual world cherries are cats\* and trees are mats\*.
-> 2. In every possible world the two sentences “A cat is on a mat” and “A cat\* is on a mat\*” have precisely the same truth value.
+> 1. In every possible world the two sentences “A cat is on a mat” and “A cat\* is on a mat\*” have precisely the same truth value.
 
 Instead of considering two sentences “A cat is on a mat” and “A cat\* is on a mat\*” now consider only the one “A cat is on a mat”, allowing its interpretation to change by first adopting the standard interpretation for it and then adopting the non-standard interpretation in which the set of cats\* are assigned to ‘cat’ in every possible world and the set of mats\* are assigned to ‘mat’ in every possible world. The result will be the truth-value of “A cat is on a mat” will not change and will be exactly the same as before in every possible world. Similar non-standard reference assignments could be constructed for all the predicates of a language. [See Putnam 1985, 1994b.][^putnam-1985][^putnam-1994b]
 
@@ -315,7 +316,7 @@ Both the historical debate between realists and their anti-realist opponents and
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-sem-challenge" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-sem-challenge/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-sem-challenge&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-sem-challenge/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=realism-sem-challenge" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/realism-sem-challenge/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=realism-sem-challenge&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/realism-sem-challenge/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

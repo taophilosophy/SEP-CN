@@ -76,9 +76,9 @@ Note the similarity between this sequence of equivalences and the corresponding 
 Priest (1994)[^priest-1994] gives even firmer evidence to the similarity between the paradoxes of self-reference by showing that they all fit into what he originally called the *Qualified Russell’s Schema*, now termed the *Inclosure Schema*. The idea behind it goes back to Russell himself (1905) who also considered the paradoxes of self-reference to have a common underlying structure. Given two predicates predicates $P$ and $Q$, and a possibly partial function *δ*, the Inclosure Schema consists of the following two conditions:
 
 1. $w = \{ x \mid P(x) \}$ exists and $Q(w)$ holds;
-2. if $y$ is a subset of $w$ such that $Q(y)$ holds then:
-3. $\delta(y) \not\in y$,
-4. $\delta(y) \in w$.
+1. if $y$ is a subset of $w$ such that $Q(y)$ holds then:
+1. $\delta(y) \not\in y$,
+1. $\delta(y) \in w$.
 
 If these conditions are satisfied we have the following contradiction: Since $w$ is trivially a subset of $w$ and since $Q(w)$ holds by condition 1, we have both $\delta(w) \not\in w$ and $\delta(w) \in w$, by 2a and 2b, respectively. Thus any triple $(P,Q,\delta)$ satisfying the Inclosure Schema will produce a paradox. Priest shows how most of the well-known paradoxes of self-reference fit into the schema. Below we will consider only a few of these paradoxes, starting with Russell’s paradox. In this case we define the triple $(P,Q,\delta)$ as follows:
 
@@ -364,7 +364,7 @@ In Kleene’s strong three-valued logic, the value $\bot$ (*undefined*) can be i
 | false | true | false | $\bot$ |
 | $\bot$ | true | $\bot$ | $\bot$ |
 
-<table> <tr> <th>$\neg$</th> <td></td> </tr> <tr> <th>true</th> <td>false</td> </tr> <tr> <th>false</th> <td>true</td> </tr> <tr> <th>$\bot$</th> <td>$\bot$</td> </tr> </table>
+<table class="centered cell-center cellpad-med-dense two-rules"> <tr> <th>$\neg$</th> <td></td> </tr> <tr> <th>true</th> <td>false</td> </tr> <tr> <th>false</th> <td>true</td> </tr> <tr> <th>$\bot$</th> <td>$\bot$</td> </tr> </table>
 
 These truth tables define the three-valued logic completely, as $\vee$ and $\neg$ are taken to form an adequate set of connectives and existential and universal quantification are treated as infinite disjunction and conjunction, respectively.
 
@@ -473,7 +473,7 @@ There is also still work on trying to characterise what exactly it means for som
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-reference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-reference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-reference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-reference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-reference" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-reference/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-reference&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-reference/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Related Entries
 

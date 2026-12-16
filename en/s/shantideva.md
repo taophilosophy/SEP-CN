@@ -116,11 +116,11 @@ As a Mahāyāna Buddhist, Śāntideva advises practitioners to adopt the Awakeni
 For Śāntideva, as for other Mahāyāna Buddhists, the spiritual path that is shaped and motivated by the Awakening Mind involves the cultivation of six crucial qualities or virtues known as the Perfections (or perhaps “Transcendences”, Sanskrit *pāramitā*). This well-known list has great importance for Śāntideva, as it provides the main structural framework for the organization of the *BCA*; members of the list also occur in the titles of four of the chapters of the *ŚS*. The six perfections are:
 
 1. The Perfection of Generosity (*dāna-pāramitā*)
-2. The Perfection of Moral Discipline (*śīla-pāramitā*)
-3. The Perfection of Patient Endurance (*kṣānti-pāramitā*)
-4. The Perfection of Perseverance (*vīrya-pāramitā*)
-5. The Perfection of Meditative Stability (*dhyāna-pāramitā*)
-6. The Perfection of wisdom (*prajñā-pāramitā*)
+1. The Perfection of Moral Discipline (*śīla-pāramitā*)
+1. The Perfection of Patient Endurance (*kṣānti-pāramitā*)
+1. The Perfection of Perseverance (*vīrya-pāramitā*)
+1. The Perfection of Meditative Stability (*dhyāna-pāramitā*)
+1. The Perfection of wisdom (*prajñā-pāramitā*)
 
 Śāntideva regards generosity as having a crucial role in the bodhisattva path, and his interpretation of generosity is quite demanding and rigorous, as indeed is the case for many of our premodern Buddhist sources. He extols the transcendent generosity of those bodhisattvas of the past who were willing to sacrifice parts of their own body, even at grave risk to their own lives, in order to relieve the suffering of others and advance their own spiritual development. According to Śāntideva, though, the true perfection of generosity is a mental attitude that consists in the renunciation of the very idea of owning anything. At *ŚS* 18–19, he quotes the *Vows of Individual Liberation for Bodhisattvas* as teaching that “a bodhisattva thinks of everything as belonging to someone else, and doesn’t own anything. Why? Because ownership is fear” (SS-G: 22; and see *BCA* V.10).
 
@@ -275,7 +275,7 @@ The *BCA* and the *ŚS* contain some of the best poetry and some of the most acc
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shantideva" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shantideva/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shantideva&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/shantideva/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=shantideva" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/shantideva/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=shantideva&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/shantideva/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

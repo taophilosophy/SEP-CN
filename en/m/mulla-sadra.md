@@ -130,12 +130,12 @@ Journey III of the *Four Journeys* begins with a discussion of the ways of provi
 The Sadrian argument may be summarised as follows (in effect combining two syllogisms):
 
 1. There is existence
-2. Existence is a perfection above which no perfection may be conceived
-3. God is perfection and perfection in existence
-4. Existence is a singular and simple reality; there is no metaphysical pluralism
-5. That singular reality is graded in intensity in a scale of perfection (that is, a denial of a pure monism).
-6. That scale must have a limit point, a point of greatest intensity and of greatest existence.
-7. Hence God exists (= existence).
+1. Existence is a perfection above which no perfection may be conceived
+1. God is perfection and perfection in existence
+1. Existence is a singular and simple reality; there is no metaphysical pluralism
+1. That singular reality is graded in intensity in a scale of perfection (that is, a denial of a pure monism).
+1. That scale must have a limit point, a point of greatest intensity and of greatest existence.
+1. Hence God exists (= existence).
 
 Thus the proof begins with the concept and reality of existence and of God and ends with it. It displays an apparent similarity with the argument for the existence of God by intensity or the limit case argument found in Aquinas and discussed in Miller 1996, and even more recently in some forms of the modal ontological argument (Nagasawa 2017, Speaks 2018).
 
@@ -323,7 +323,7 @@ There are a few other critical editions:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mulla-sadra" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mulla-sadra/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mulla-sadra&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/mulla-sadra/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mulla-sadra" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mulla-sadra/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mulla-sadra&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/mulla-sadra/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -26,7 +26,7 @@ David Lewis’s first book was *Convention* (1969a; note that all citations are 
 
 ### 2.1 Analysis of Convention
 
-Lewis viewed conventions as solutions to co-ordination problems (see Section 3.2 of the entry on [convention](../c/convention.md)). His thinking about these problems was heavily influenced by Thomas Schelling’s work on co-operative games in *The Strategy of Conflict* (Schelling 1960)[^schelling-1960]. Many of the key ideas in Lewis’s book come from game theory.
+Lewis viewed conventions as solutions to co-ordination problems (see Section 3.2 of the entry on [convention](../c/convention.md#Lewi)). His thinking about these problems was heavily influenced by Thomas Schelling’s work on co-operative games in *The Strategy of Conflict* (Schelling 1960)[^schelling-1960]. Many of the key ideas in Lewis’s book come from game theory.
 
 The simplest cases in which conventions arise are ones where we are repeatedly playing a game that is purely co-operative, i.e. the payoffs to each agent are the same, and there are multiple equilibria. In such a case, we may well hope for the equilibrium to persist. At the very least, we will prefer the persistence of the equilibrium to any one person deviating from it. And we will have this preference even if we would prefer, all things considered, to be in some other equilibrium state. In such a case, there may well be a practice of continuing to play one’s part in the equilibrium that has been reached. This is a regularity in action—it involves making moves in the repeated game. Given that everyone else is following the regularity, each agent has a reason to follow the regularity; otherwise it wouldn’t be an equilibrium. But if other agents acted differently, agents would not be interested in following the regularity, since there are alternative equilibria. Because these three conditions are met, Lewis argued that the practice is really a convention, even if there was never any explicit agreement to continue it.
 
@@ -36,11 +36,13 @@ Instead of focusing on repeated co-ordination problems, Lewis just focussed on r
 
 > A regularity $R$ in the behaviour of members of a population $P$ when they are agents in a recurrent situation $S$ is a *convention* if and only if it is true that, and it is common knowledge in $P$ that, in almost any instance of $S$ among members of $P$,
 >
+>
 > 1. almost everyone conforms to $R$;
-> 2. almost everyone expects everyone else to conform to $R$;
-> 3. almost everyone has approximately the same preferences regarding all possible combinations of actions;
-> 4. almost everyone prefers that any member conform to $R$, on condition that almost everyone conform to $R$;
-> 5. almost everyone would prefer that any member conform to $R'$, on condition that almost everyone conform to $R'$,
+> 1. almost everyone expects everyone else to conform to $R$;
+> 1. almost everyone has approximately the same preferences regarding all possible combinations of actions;
+> 1. almost everyone prefers that any member conform to $R$, on condition that almost everyone conform to $R$;
+> 1. almost everyone would prefer that any member conform to $R'$, on condition that almost everyone conform to $R'$,
+>
 >
 > where $R'$ is some possible regularity in the behaviour of members of $P$ in $S$, such that almost no one in almost any instance of $S$ among members of $P$ could conform to both $R'$ and to $R$. (Lewis 1969: 78)
 
@@ -52,7 +54,7 @@ Lewis argues that this definition captures many of our ordinary conventions, suc
 
 ### 2.2 Conventions of Language
 
-In the final chapter of *Convention*, Lewis gives his theory of what it is for a community to speak a language (see the section on conventional theories of meaning in the entry on [convention](../c/convention.md)), i.e., for a community to have adopted one language as their language by convention. Lewis individuates languages largely by the truth conditions they assign to sentences. And his account of truth conditions is given in terms of possible worlds. So the truth condition of an indicative sentence is the set of possible worlds in which it is true. Somewhat more unusually, Lewis takes the truth condition for an imperative to be the set of possible worlds in which the imperative is obeyed. (The account of language in *Convention* covers many different moods, but we will focus here on the account of indicatives.)
+In the final chapter of *Convention*, Lewis gives his theory of what it is for a community to speak a language (see the section on conventional theories of meaning in the entry on [convention](../c/convention.md#ConvTheoMean)), i.e., for a community to have adopted one language as their language by convention. Lewis individuates languages largely by the truth conditions they assign to sentences. And his account of truth conditions is given in terms of possible worlds. So the truth condition of an indicative sentence is the set of possible worlds in which it is true. Somewhat more unusually, Lewis takes the truth condition for an imperative to be the set of possible worlds in which the imperative is obeyed. (The account of language in *Convention* covers many different moods, but we will focus here on the account of indicatives.)
 
 The focus on truth conditions is not because Lewis thinks truth conditions are all that there are to languages. He acknowledges that languages also have ‘grammars’. A grammar, in Lewis’s sense, is a lexicon (i.e. a set of elementary constituents, along with their interpretation), a generative component (i.e. rules for combining constituents into larger constituents), and a representing component (i.e. rules for verbally expressing constituents). Lewis’s preferred interpretations are functions from possible worlds to extensions. So we can sensibly talk about the meaning of a non-sentential constituent of the language, but these meanings are derived from the truth conditions of sentences, rather than determining the meanings of sentences. That’s because, as we’ll see, what the conventions of language establish in the first instance are truth conditions for entire messages, i.e., sentences.
 
@@ -123,9 +125,9 @@ Some reactions to the book showed that Lewis needed to say more here. Kit Fine (
 In “Counterfactual Dependence and Time’s Arrow” (1979c), Lewis responded by saying more about the notion of similarity. In particular, he offered an algorithm for determining similarity in standard contexts. He still held that the particular measure of similarity in use on an occasion is context-sensitive, so there is no one true measure of similarity. Nevertheless there is, he thought, a default measure that we use unless there is a reason to avoid it. Here is how Lewis expressed this default measure.
 
 1. It is of the first importance to avoid big, widespread, diverse violations of law.
-2. It is of the second importance to maximize the spatio-temporal region throughout which perfect match of particular fact prevails.
-3. It is of the third importance to avoid even small, localized, simple violations of law.
-4. It is of little or no importance to secure approximate similarity of particular fact, even in matters that concern us greatly. (Lewis 1979c: 47–8)
+1. It is of the second importance to maximize the spatio-temporal region throughout which perfect match of particular fact prevails.
+1. It is of the third importance to avoid even small, localized, simple violations of law.
+1. It is of little or no importance to secure approximate similarity of particular fact, even in matters that concern us greatly. (Lewis 1979c: 47–8)
 
 Lewis argues that by this measure, worlds in which the mechanisms of nuclear warfare spontaneously fail will be less similar to the actual world than the post-nuclear apocalypse. That’s because the failure of those mechanisms will either lead to divergence from the actual world (if they fail partially) or widespread, diverse violations of law (if they fail completely). In the former case, there’s a violation of law that isn’t made up for in an increase in how much spatio-temporal match we get. In the latter case the gain we get in similarity is only an expansion of the spatio-temporal region throughout which perfect match of particular fact prevails, but that doesn’t help in getting us closer to actuality if we’ve added a big miracle. So in fact the nearest worlds are ones where a nuclear war occurs, and (3.5) is true.
 
@@ -173,14 +175,14 @@ As it stands, the formal theory does not have the resources to make this distinc
 Lewis’s first, and most important, use of Ramsification was to argue for the mind-brain identity theory, in “An Argument for the Identity Theory”. Lewis claims in this paper that his argument does not rely on parsimony considerations. The orthodox argument for the identity theory at the time, as in e.g. J. J. C. Smart (1959)[^smart-1959], turned on parsimony. The identity theory and dualism explain the same data, but the dualist explanation involves more ontology than the identity theory explanation. So the identity theory is preferable. Lewis says that this abductive step is unnecessary. (He even evinces concern that it is unsound.) Lewis offers instead an argument from the causal efficacy of experience. The argument is something like the following. (I’ve given the argument that pains are physical; a similar argument can be given for any other kind of experience.)
 
 1. Pains are the kind of thing that typically have such-and-such physical causes and such-and-such physical effects, where the details are filled in by our folk theory of pain.
-2. Since the physical is causally closed, the things that have such-and-such physical causes and such-and-such physical effects are themselves physical.
-3. So, pains are physical.
+1. Since the physical is causally closed, the things that have such-and-such physical causes and such-and-such physical effects are themselves physical.
+1. So, pains are physical.
 
 The first premise is analytically true; it follows from the way we define theoretical terms. The second premise is something we learn from modern physics. (It isn’t clear, by the way, that we can avoid Smart’s parsimony argument if we really want to argue for premise 2.) So the conclusion is contingent, since modern physics is contingent, but it is well-grounded. Indeed, if we change the second premise a little, drawing on neurology rather than physics, we can draw a stronger conclusion, one that Lewis draws in “Psychophysical and Theoretical Identifications”.
 
 1. Pains are the kind of thing that typically have such-and-such physical causes and such-and-such physical effects, where the details are filled in by our folk theory of pain.
-2. Neural state $\mathrm{N}$ is the state that has such-and-such physical causes and such-and-such physical effects.
-3. So, pains are instances of neural state $\mathrm{N}$.
+1. Neural state $\mathrm{N}$ is the state that has such-and-such physical causes and such-and-such physical effects.
+1. So, pains are instances of neural state $\mathrm{N}$.
 
 So, at least in the second argument, Lewis is defending a kind of identity theory. Pains just are instances of neural states. I’ll finish up this survey of Lewis’s metaphysics of mind with a look at two complications to this theory.
 
@@ -222,7 +224,7 @@ Lewis’s suggestion about how to think of self-locating mental states has been 
 
 One classic problem for interpretationism is that our dispositions massively underdetermine contents. I believe that (healthy) grass is green. But for some interpretations of ‘grue’, ascribing to me the belief that grass is grue will fit my dispositions just as well. As Lewis points out towards the end of “New Work For a Theory of Universals” (1983e), if we are allowed to change the interpretations of my beliefs and desires at the same time, the fit can be made even better. This looks like a problem for interpretationism.
 
-The problem is of course quite familiar. In different guises it is Goodman’s grue/green problem, Kripkenstein’s plus/quus problem, Quine’s [gavagai](../a/ambiguity.md) problem, and [Putnam’s puzzle](../s/skepticism-content-externalism.md) of the brain in a vat with true beliefs (Goodman 1955, Wittgenstein 1953, Kripke 1982, Quine 1960, Putnam 1981)[^goodman-1955][^kripke-1982][^putnam-1981][^quine-1960][^wittgenstein-1953]. One way or another it has to be solved.
+The problem is of course quite familiar. In different guises it is Goodman’s grue/green problem, Kripkenstein’s plus/quus problem, Quine’s [gavagai](../a/ambiguity.md#AnalSyntDist) problem, and [Putnam’s puzzle](../s/skepticism-content-externalism.md#HypWeAlwBraVatSelRef) of the brain in a vat with true beliefs (Goodman 1955, Wittgenstein 1953, Kripke 1982, Quine 1960, Putnam 1981)[^goodman-1955][^kripke-1982][^putnam-1981][^quine-1960][^wittgenstein-1953]. One way or another it has to be solved.
 
 Lewis’s solution turns on a metaphysical posit. Some properties, he says, are more *natural* than others. The natural properties are those that, to use an ancient phrase, carve nature at the joints. They make for objective resemblance amongst the objects that have them, and objective dissimilarity between things that have them and those that lack them. The natural properties, but not in general the unnatural properties, are relevant to the causal powers of things. Although science is in the business of discovering which natural properties are instantiated, when Lewis talks about natural properties he doesn’t mean properties given a special role by nature. It is not a contingent matter which properties are natural, because it isn’t a contingent matter which properties make for objective similarity.
 
@@ -505,7 +507,7 @@ Each paper can be, and indeed often has been, used for introducing complicated m
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=david-lewis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/david-lewis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=david-lewis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/david-lewis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=david-lewis" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/david-lewis/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=david-lewis&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/david-lewis/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

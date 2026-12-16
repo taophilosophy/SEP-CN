@@ -39,7 +39,7 @@ In fact, formula (2) is behind many of the problems of *logical omniscience*. It
 In the first formalization of the Red Barn Example, logical derivation will be performed in a basic modal logic in which $\Box$ is interpreted as the ‘belief’ modality. Then some of the occurrences of $\Box$ will be externally interpreted as ‘knowledge’ according to the problem’s description. Let $B$ be the sentence ‘the object in front of me is a barn’, and let $R$ be the sentence ‘the object in front of me is red’.
 
 1. $\Box B$, ‘I believe that the object in front of me is a barn’;
-2. $\Box ( B \wedge R)$, ‘I believe that the object in front of me is a red barn’.
+1. $\Box ( B \wedge R)$, ‘I believe that the object in front of me is a red barn’.
 
 At the metalevel, 2 is actually knowledge, whereas by the problem description, 1 is not knowledge.
 
@@ -50,14 +50,14 @@ Within this formalization, it appears that epistemic closure in its modal form (
 Next consider the Red Barn Example in Justification Logic where $t : F$ is interpreted as ‘I **believe** $F$ for reason $t$’. Let $u$ be a specific individual justification for belief that $B$, and $v$, for belief that $B \wedge R$. In addition, let $a$ be a justification for the logical truth $B \wedge R \rightarrow B$. Then the list of assumptions is:
 
 1. $u : B$, ‘$u$ is a reason to believe that the object in front of me is a barn’;
-2. $v :( B \wedge R)$, ‘$v$ is a reason to believe that the object in front of me is a red barn’;
-3. $a :( B \wedge R \rightarrow B)$.
+1. $v :( B \wedge R)$, ‘$v$ is a reason to believe that the object in front of me is a red barn’;
+1. $a :( B \wedge R \rightarrow B)$.
 
 On the metalevel, the problem description states that 2 and 3 are cases of knowledge, and not merely belief, whereas 1 is belief which is not knowledge. Here is how the formal reasoning goes:
 
 1. $a :( B \wedge R \rightarrow B ) \rightarrow ( v :( B \wedge R ) \rightarrow [ a\cdot v ]: B)$, by principle (1);
-2. $v :( B \wedge R ) \rightarrow [ a \cdot v ]: B$, from 3 and 4, by propositional logic;
-3. [$a\cdot v ]: B$, from 2 and 5, by propositional logic.
+1. $v :( B \wedge R ) \rightarrow [ a \cdot v ]: B$, from 3 and 4, by propositional logic;
+1. [$a\cdot v ]: B$, from 2 and 5, by propositional logic.
 
 Notice that conclusion 6 is [$a\cdot v ]: B$, and not $u : B$ ; epistemic closure holds. By reasoning in justification logic it was concluded that [$a\cdot v ]: B$ is a case of knowledge, i.e., ‘I know $B$ for reason $a\cdot v$’. The fact that $u : B$ is not a case of knowledge does not spoil the closure principle, since the latter claims knowledge specifically for [$a\cdot v ]: B$. Hence after observing a red façade, I indeed know $B$, but this knowledge has nothing to do with 1, which remains a case of belief rather than of knowledge. The justification logic formalization represents the situation fairly.
 
@@ -311,8 +311,8 @@ Given a $\mathsf{J}_{CS}$ possible world justification model $\mathcal{M} = \lan
 For each $\Gamma \in \mathcal{G}$:
 
 1. $\mathcal{M} , \Gamma \Vdash P$ iff $\Gamma \in \mathcal{V} ( P)$ for $P$ a propositional letter;
-2. it is not the case that $\mathcal{M} , \Gamma \Vdash \bot$ ;
-3. $\mathcal{M} , \Gamma \Vdash X \rightarrow Y$ iff it is not the case that $\mathcal{M} , \Gamma \Vdash X$ or $\mathcal{M} , \Gamma \Vdash Y$.
+1. it is not the case that $\mathcal{M} , \Gamma \Vdash \bot$ ;
+1. $\mathcal{M} , \Gamma \Vdash X \rightarrow Y$ iff it is not the case that $\mathcal{M} , \Gamma \Vdash X$ or $\mathcal{M} , \Gamma \Vdash Y$.
 
 These just say that atomic truth is specified arbitrarily, and propositional connectives behave truth-functionally at each world. The key item is the next one.
 
@@ -401,7 +401,7 @@ Single world justification models were developed considerably before the more ge
 The formal semantics for Justification Logic described above in 3.1–3.4 defines truth value at a given world *Γ* the same way it is done in Awareness Models: $t{:}F$ holds at *Γ* iff
 
 1. $F$ holds at all worlds accessible from *Γ* and
-2. $t$ is admissible evidence for $F$ according to the given evidence function.
+1. $t$ is admissible evidence for $F$ according to the given evidence function.
 
 In addition, there is a different kind of semantics, so-called modular semantics, which focuses on making more transparent the ontological status of justifications. Within modular semantics propositions receive the usual classical truth values and justifications are interpreted syntactically as sets of formulas. We retain a classical interpretation $\ast$ of the propositional formulas $Fm$, which, in the case of a single world, reduces to $$\ast: Fm \mapsto\ \ \{0,1\}$$ i.e., each formula gets a truth value 0 (false) or 1 (true), with the usual Boolean conditions: ${\Vdash}A\rightarrow B$ iff $\not\Vdash A$ or ${\Vdash}B$, etc. The principal issue is how to interpret justification terms. For *sets of formulas* $X$ and $Y$, we define $$X\cdot Y = \{ F \mid G{\rightarrow}F \in X\ \mbox{and} \ G \in Y\ \mbox{for some}\ G\}.$$ Informally, $X\cdot Y$ is the result of applying *Modus Ponens* once between all members of $X$ and of $Y$ (in that order). Justification terms *Tm* are interpreted as subsets of the set of formulas: $$\ast: Tm \mapsto\ \ 2^{Fm}$$ such that $$(s\cdot t)^\ast\supseteq s^\ast\cdot t^\ast \ \ \mbox{and}\ \ \ (s+t)^\ast\supseteq s^\ast\cup t^\ast .$$ These conditions correspond to the basic justification logic $\textsf{J}$; other systems require additional closure properties of $\ast$. Note that whereas propositions in modular models are interpreted semantically, as truth values, justifications are interpreted syntactically, as sets of formulas. This is a principal hyperintensional feature: a modular model may treat distinct formulas $F$ and $G$ as equal in the sense that $F^\ast = G^\ast$, but still be able to distinguish justification assertions $t{:}F$ and $t{:}G$, for example when $F \in t^\ast$ but $G\not\in t^\ast$ yielding ${\Vdash}t{:}F$ but $\not\Vdash t{:}G$. In the general possible world setting, formulas are interpreted classically as subsets of the set $W$ of possible worlds, $$\ast: Fm \mapsto\ \ 2^W ,$$ and justification terms are interpreted syntactically as sets of formulas at each world $$\ast: W\times Tm \mapsto\ \ 2^{Fm}.$$ Soundness and completeness of Justification Logic systems with respect to modular models have been demonstrated in (Artemov 2012; Kuznets and Studer 2012)[^artemov-2012][^kuznets-2012].
 
@@ -507,10 +507,10 @@ $$ \mathcal{R} = \{w : B , r : B , r : B \rightarrow B\} $$
 Somewhat counter to intuition, one can logically deduce factivity of $w$ from $\mathcal{R}$:
 
 1. $r : B$ (assumption)
-2. $r : B \rightarrow B$ (assumption)
-3. $B$ (from 1 and 2 by Modus Ponens)
-4. $B \rightarrow ( w : B \rightarrow B)$ (propositional axiom)
-5. $w : B \rightarrow B$ (from 3 and 4 by Modus Ponens)
+1. $r : B \rightarrow B$ (assumption)
+1. $B$ (from 1 and 2 by Modus Ponens)
+1. $B \rightarrow ( w : B \rightarrow B)$ (propositional axiom)
+1. $w : B \rightarrow B$ (from 3 and 4 by Modus Ponens)
 
 However, this derivation utilizes the fact that $r$ is a factive justification for $B$ to conclude $w : B \rightarrow B$, which constitutes a case of ‘induced factivity’ for $w : B$. The question is, how can one distinguish the ‘real’ factivity of $r : B$ from the ‘induced factivity’ of $w : B$ ? Some sort of evidence-tracking is needed here, and Justification Logic is an appropriate tool. The natural approach is to consider the set of assumptions **without** $r : B$, i.e.,
 
@@ -588,7 +588,7 @@ The first two monographs on Justification Logic were published in 2019 (Artemov 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-justification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-justification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-justification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-justification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-justification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-justification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-justification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-justification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -463,7 +463,7 @@ Beishui Liao and his collaborators (Liao et al. 2011)[^liao-2011] addressed the 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-defeasible" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-defeasible/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-defeasible&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-defeasible/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-defeasible" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-defeasible/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-defeasible&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-defeasible/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -479,10 +479,10 @@ Beishui Liao and his collaborators (Liao et al. 2011)[^liao-2011] addressed the 
 [^note-1]: Gärdernfors proved that no non-trivial belief revision system satisfies the following five conditions:
 
 1. The set of belief states is closed under expansions.
-2. Success: $A$ belongs to $K*A$.
-3. Consistency: if $K$ and $A$ are both consistent, then so is $K*A$.
-4. Ramsey test: $(A \Rightarrow B) \in K$ iff $B \in K*A$.
-5. Preservation: if $\neg A \not\in K$, then $K \subseteq K*A$.
+1. Success: $A$ belongs to $K*A$.
+1. Consistency: if $K$ and $A$ are both consistent, then so is $K*A$.
+1. Ramsey test: $(A \Rightarrow B) \in K$ iff $B \in K*A$.
+1. Preservation: if $\neg A \not\in K$, then $K \subseteq K*A$.
 
 [^note-2]: There is another desirable property that is independent of the ones discussed here: *infinite conditionalization*: $C(\Gamma \cup \Delta) \subseteq Cn(\Gamma \cup C(\Delta))$. The study of nonmonotonic Tarski relations (in which the set of premises can be infinite) is still relatively undeveloped (although see Makinson 1994 and Freund, Lehmann, and Makinson 1990)[^freund-1990][^makinson-1994].
 

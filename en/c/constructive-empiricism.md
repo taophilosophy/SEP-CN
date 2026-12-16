@@ -25,7 +25,7 @@ In contrast, the constructive empiricist holds that science aims at truth about 
 Even given her stance about what theory acceptance involves, a constructive empiricist can still understand scientific theories literally. What makes for a literal understanding of a theory? While van Fraassen does not offer a full-fledged account of literalness in *The Scientific Image*, he does offer the following two necessary conditions for a theory’s being understood literally:
 
 1. The theory’s claims are genuine statements capable of truth or falsity.
-2. Any literal construal of a theory cannot change the logical relationships among the entities claimed by the theory—“most specifically, if a theory says that something exists, then a literal construal may elaborate on what that something is, but will not remove the implication of existence” (1980, 11).
+1. Any literal construal of a theory cannot change the logical relationships among the entities claimed by the theory—“most specifically, if a theory says that something exists, then a literal construal may elaborate on what that something is, but will not remove the implication of existence” (1980, 11).
 
 In insisting on an understanding of scientific theories as literally true, the constructive empiricist sides with the scientific realist against conventionalists, logical positivists, and instrumentalists. While advocates of these latter positions may take scientific theories to be true, they do so only by interpreting those theories in non-standard ways—in ways that, for instance, violate (1) or (2) above.
 
@@ -120,7 +120,7 @@ The relatively permissive epistemological view of a constructive empiricist who 
 Gideon Rosen (1994, 160–161)[^rosen-1994] gives another reason that the constructive empiricist ought not accept underdetermination arguments as grounds for constructive empiricism. Consider the following two hypotheses:
 
 1. *T* is empirically adequate—i.e., *T* is adequate to all observable phenomena, past, present, and future.
-2. *T* is adequate to all phenomena observed so far.
+1. *T* is adequate to all phenomena observed so far.
 
 As Rosen notes, one’s current evidence does not tell in favor of either hypothesis over the other. So by an underdetermination-style argument, one is not justified in believing either hypothesis. But belief in (A) is the belief the constructive empiricist contends is involved in theory acceptance. (For more on how one might take Rosen’s argument as an argument against constructive empiricism, see Section 3.4 below.)
 
@@ -149,7 +149,7 @@ One worry for the constructive empiricist is that theory acceptance can be had u
 One initial response the constructive empiricist might offer to this challenge is the following: if the scientists truly believe the theories to be empirically inadequate, they are not actually accepting the theories, after all. A more sophisticated reply the constructive empiricist might give invokes the recognition that, as § 1.7 above notes, acceptance comes in degrees and has a pragmatic element. The constructive empiricist can allow that a scientist (mostly) accepts a theory, insofar as:
 
 1. the scientist believes that many/most of the observable phenomena it describes can be embedded in the theory’s substructures, and
-2. the scientist is fairly strongly committed to using the theory as the basis for the scientist’s research program.
+1. the scientist is fairly strongly committed to using the theory as the basis for the scientist’s research program.
 
 The satisfaction of (1) and (2) suffice for the scientist to accept the theory to a high degree, even if the scientist does not accept the theory in a categorical, unqualified way. As van Fraassen himself acknowledges, it is only unqualified acceptance of a theory that involves the belief that the theory is empirically adequate (1998, 213).
 
@@ -317,9 +317,9 @@ In reply to Dellsén’s objection, the constructive empiricist might embrace th
 Another response van Fraassen 2024 makes in reply to Dellsén calls into question the claim that pursuing the aim of empirical adequacy for their investigated theories might disincentivize scientists from expanding their community in observability-related ways. Van Fraassen 2024 (218–221) has us consider a community that does expand itself in this way, to include new members N that claim certain elements E of the world to be observable that are not observable to the community’s original members O. Four cases are possible concerning some theory T of interest to the scientists:[^note-2]
 
 1. N’s reports can be duplicated by O using measuring instruments, and the N’s reports can be accommodated by T.
-2. N’s reports can be duplicated by O using measuring instruments, and N’s reports cannot be accommodated by T.
-3. N’s reports cannot be duplicated by O using measuring instruments, and N’s reports can be accommodated by T.
-4. N’s reports cannot be duplicated by O using measuring instruments, and N’s reports cannot be accommodated by T.
+1. N’s reports can be duplicated by O using measuring instruments, and N’s reports cannot be accommodated by T.
+1. N’s reports cannot be duplicated by O using measuring instruments, and N’s reports can be accommodated by T.
+1. N’s reports cannot be duplicated by O using measuring instruments, and N’s reports cannot be accommodated by T.
 
 Cases (1)–(3) do not provide a reason for scientists to avoid the expansion of their epistemic community (on pain of that expansion undermining the empirical adequacy of T). First, (1) and (3) themselves would not result in T being rendered empirically inadequate. Secondly, even though (2) does result in T being rendered empirically inadequate, that rendering is not the result of the expansion of the community; in that case, instrument-aided observations by O alone would show T to be empirically inadequate.
 
@@ -427,7 +427,7 @@ How might a constructive empiricist reply? As noted in §1.4 above, constructive
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructive-empiricism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructive-empiricism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructive-empiricism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructive-empiricism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=constructive-empiricism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/constructive-empiricism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=constructive-empiricism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/constructive-empiricism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

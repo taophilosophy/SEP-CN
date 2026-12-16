@@ -45,19 +45,19 @@ I will now describe a simple formal language which is widely used in philosophy 
 *The formal language $L_{\textrm{PFO}}$*. Let the formal language $L_{\textrm{PFO}}$ (for *Plural First-Order*) be as follows.
 
 1. $L_{\textrm{PFO}}$ has the following terms (for every natural number $i$):
-2. singular variables $x_i$
-3. plural variables $xx_i$
-4. singular constants $a_i$
-5. plural constants $aa_i$
-6. $L_{\textrm{PFO}}$ has the following predicates:
-7. two dyadic logical predicates = and $\prec$ (to be thought of as *identity* and the relation *is one of*)
-8. non-logical predicates $R^{n}_i$ all of whose argument places are singular (for every adicity $n$ and every natural number $i)$
-9. $L_{\textrm{PFO}}$ has the following formulas:
-10. $R^{n}_i (t_1,\ldots, t_n)$ is a formula when $R^{n}_i$ is an $n$-adic predicate and $t_j$ are singular terms
-11. $t \prec T$ is a formula when $t$ is a singular term and $T$ a plural term
-12. $\neg \phi$ and $\phi \mathbin{\&} \psi$ are formulas when *φ* and *ψ* are formulas
-13. $\mathop{\exists\hspace{.05em} v}\mathbin{.} \phi$ and $\mathop{\exists\hspace{.05em} vv}\mathbin{.} \phi$ are formulas when *φ* is a formula and $v$ is a singular variable and $vv$ a plural one
-14. the other connectives are regarded as abbreviations in the usual way.
+1. singular variables $x_i$
+1. plural variables $xx_i$
+1. singular constants $a_i$
+1. plural constants $aa_i$
+1. $L_{\textrm{PFO}}$ has the following predicates:
+1. two dyadic logical predicates = and $\prec$ (to be thought of as *identity* and the relation *is one of*)
+1. non-logical predicates $R^{n}_i$ all of whose argument places are singular (for every adicity $n$ and every natural number $i)$
+1. $L_{\textrm{PFO}}$ has the following formulas:
+1. $R^{n}_i (t_1,\ldots, t_n)$ is a formula when $R^{n}_i$ is an $n$-adic predicate and $t_j$ are singular terms
+1. $t \prec T$ is a formula when $t$ is a singular term and $T$ a plural term
+1. $\neg \phi$ and $\phi \mathbin{\&} \psi$ are formulas when *φ* and *ψ* are formulas
+1. $\mathop{\exists\hspace{.05em} v}\mathbin{.} \phi$ and $\mathop{\exists\hspace{.05em} vv}\mathbin{.} \phi$ are formulas when *φ* is a formula and $v$ is a singular variable and $vv$ a plural one
+1. the other connectives are regarded as abbreviations in the usual way.
 
 In $L_{\textrm{PFO}}$ we can formalize a number of English claims involving plurals. For instance, (2) can be formalized as
 
@@ -438,7 +438,7 @@ Another possibility is that the whole controversy is ultimately just a pseudo-di
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plural-quant" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plural-quant/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plural-quant&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plural-quant/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=plural-quant" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/plural-quant/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=plural-quant&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/plural-quant/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

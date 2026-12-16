@@ -93,12 +93,12 @@ In addition to appealing to the idea of self-evidence, Ross also seems to think 
 So much for quick historical notes. We can see that Ethical Intuitionism is a family of views where the following features are salient.
 
 1. A pluralist deontology—there are several basic moral duties that are not analyzed in terms of promoting the good.
-2. Realism about moral facts—some moral facts are independent of the attitudes or stances of any actual or hypothetical beings (and are likely non-natural or *sui generis*, too).
-3. Cognitivism about moral judgments—moral judgments are beliefs, not desire-like attitudes.
-4. The self-evidence of some moral propositions.
-5. The apparent (/seeming) truth of some moral propositions.
-6. Non-inferential justification for some moral beliefs—for some justified moral belief, *B*(*q*), the justification is not based in the justification enjoyed by some other belief, *B*(*p*), where one infers *q* from *p*.
-7. Rationalism for some moral knowledge—some moral facts can be known *a priori* and through rational faculties, as opposed to empirical or sentimental faculties.
+1. Realism about moral facts—some moral facts are independent of the attitudes or stances of any actual or hypothetical beings (and are likely non-natural or *sui generis*, too).
+1. Cognitivism about moral judgments—moral judgments are beliefs, not desire-like attitudes.
+1. The self-evidence of some moral propositions.
+1. The apparent (/seeming) truth of some moral propositions.
+1. Non-inferential justification for some moral beliefs—for some justified moral belief, *B*(*q*), the justification is not based in the justification enjoyed by some other belief, *B*(*p*), where one infers *q* from *p*.
+1. Rationalism for some moral knowledge—some moral facts can be known *a priori* and through rational faculties, as opposed to empirical or sentimental faculties.
 
 The remainder of this entry focuses on (4)–(7), which are most closely associated with intuitionism in ethics in contemporary discussions. They most directly concern epistemology, which is separable from the other ethical and metaethical views.
 
@@ -131,7 +131,7 @@ Be that as it may, most recent intuitionists have shied away from relying on the
 Robert Audi says the following are self-evident (but not intuitive in the sense of seeming true, at least not without reflection):
 
 1. the proposition that a grandmother can give birth to her grandchild, and
-2. the complex logical formula that if *p* entails *q*, and *q* entails *r*, and *r* entails *s*, and *s* is false, then *p* is false.
+1. the complex logical formula that if *p* entails *q*, and *q* entails *r*, and *r* entails *s*, and *s* is false, then *p* is false.
 
 These seem like candidates for *analytic* propositions and formulas, and it is plausible that the analyticity of a proposition can help to explain how adequately understanding it justifies believing it (Audi 2008: 478)[^audi-2008]. However, most substantive moral propositions offered as self-evident do not strike most as analytic. Ross’s *prima facie* duties, for example, appear to be synthetic rather than analytic. And many synthetic moral propositions are not self-evident. McGrath offers a nice example:
 
@@ -170,14 +170,14 @@ But there are those who maintain that some ethical intuitions are *sentimental* 
 A neo-sentimentalist view that more clearly fits with seeming state theory is that of Antti Kauppinen. For him, substantive moral emotions are quasi-perceptual: they present evaluative content (e.g., indignation presents injustice). These emotional appearances are *prima facie* justifiers, just like any other appearance. But Kauppinen argues that grounding the seemings in emotion instead of the intellect does a better job explaining two key features that distinguish substantive moral intuitions from intuitions of other sorts:
 
 1. their phenomenology is distinctive and diverse, often involving an affective tone and
-2. they provide (intrinsic) motivation (2013; see also Dancy 2014)[^dancy-2014].
+1. they provide (intrinsic) motivation (2013; see also Dancy 2014)[^dancy-2014].
 
 On the differences between moral intuitions and intuitions of other sorts see also DePaul (2009: 211)[^depaul-2009], Wielenberg (2014: 111)[^wielenberg-2014], Bedke (2008, 2016)[^bedke-2008][^bedke-2016].
 
 Similarly, James Hutton (2022)[^hutton-2022] defends a view he calls “emotional intuitionism”. As with Roeser and Tappolet, it is not clear that intuition *per se* plays a role. His main claim is that moral *experiences* consist of emotions. He argues that this best explains two observations:
 
 1. in the most compelling cases of moral experience, emotions are present, and
-2. the moral experience covaries with the presence of the emotions.
+1. the moral experience covaries with the presence of the emotions.
 
 Insofar as moral experiences consist of moral seemings, this would classify moral intuitions and sentimental seemings.
 
@@ -224,9 +224,9 @@ Many philosophers think that pervasive moral disagreement casts doubt on the cla
 One way intuitionists could defend the view is to grant disagreement over allegedly self-evident propositions and suggest ways to deal with the problem. This was Sidgwick’s strategy. He thought that if there was significant disagreement about the truth of some apparently self-evident moral proposition, then that proposition might not be self-evident. To deal with it, he gives guidance on how to do the best we can in discerning what is self-evident. To guide us, he sets forth four conditions sufficient to establish “a significant proposition, apparently self-evident, in the highest degree of certainty attainable” (1907: 338):
 
 1. the target proposition must be clear and precise,
-2. its self-evidence must be ascertained by careful reflection,
-3. taken as a whole, propositions taken as self-evident must be mutually consistent, and
-4. the target proposition must lack universal or general denial by others, or at least lack denial among experts (Sidgwick 1907 [1981]: 211–212, 338–342)[^sidgwick-1907].
+1. its self-evidence must be ascertained by careful reflection,
+1. taken as a whole, propositions taken as self-evident must be mutually consistent, and
+1. the target proposition must lack universal or general denial by others, or at least lack denial among experts (Sidgwick 1907 [1981]: 211–212, 338–342)[^sidgwick-1907].
 
 He also warned that it is easy to confuse intuitions with blind impulses, vague sentiments, preferences for action, conclusions from rapid half-conscious processing, and current opinions to which familiarity has given an illusory air of self-evidence, such as conventional law (Sidgwick 1907 [1981]: 211–12)[^sidgwick-1907]. His own attempts to be mindful of these considerations led him to propose the following as self-evident: that the good of any one person is as important as the good of any other, and that one is rationally bound to aim at the good generally, not any part of it (Sidgwick 1907 [1981]: 382)[^sidgwick-1907]. From these and supplementary claims about the good, he argues for a form of consequentialism called *Hedonic Utilitarianism*.
 
@@ -305,10 +305,10 @@ Intuitive justification is meant to be non-inferential. It is not entirely clear
 Sinnott-Armstrong (2006a)[^sinnott-armstrong-2006a], however, challenges the existence of any non-inferential justification for moral beliefs. First, he argues that the following considerations should lead one to mistrust intuitively justified judgments:
 
 1. which moral view one adopts affects one’s self-interests, so one is likely going to be biased when adopting a moral view;
-2. there is often moral disagreement without reason to think one party is more likely to be right than the other;
-3. emotions influence one’s moral view, and emotions cloud judgment;
-4. moral views are likely to be formed in circumstances conducive to illusion, and shown by heuristics and framing effects; and
-5. moral beliefs might be the product of morally suspicious sources, e.g., if they are the result of the influences of the rich and powerful.
+1. there is often moral disagreement without reason to think one party is more likely to be right than the other;
+1. emotions influence one’s moral view, and emotions cloud judgment;
+1. moral views are likely to be formed in circumstances conducive to illusion, and shown by heuristics and framing effects; and
+1. moral beliefs might be the product of morally suspicious sources, e.g., if they are the result of the influences of the rich and powerful.
 
 He does not deny that some moral intuitions can justify moral beliefs. But given that the defeasible justification they provide is undermined by distorting factors, we need to check that any given moral intuition is not one of the undermined ones, and we must seek corroboration of their contents, before we can take it to provide justification. For him, the beliefs that are justified by this process are inferentially justified. If he is right, then those who have appreciated the influences mentioned in (i)–(v) have at best inferentially justified moral beliefs. They do not have non-inferential justification.
 
@@ -320,7 +320,7 @@ Nathan Ballantyne and Joshua C. Thurow (2013) disagree on this last point. Couch
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionism-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionism-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionism-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=intuitionism-ethics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/intuitionism-ethics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=intuitionism-ethics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/intuitionism-ethics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

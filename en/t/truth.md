@@ -30,7 +30,7 @@ Let us pick up the thread of this story in the years between 1898 and about 1910
 
 In this period, Moore and Russell hold a version of the *identity theory of truth*. They say comparatively little about it, but it is stated briefly in Moore (1899; 1902)[^moore-1899][^moore-1902] and Russell (1904)[^russell-1904]. According to the identity theory, a true proposition is *identical* to a fact. Specifically, in Moore and Russell’s hands, the theory begins with propositions, understood as the objects of beliefs and other propositional attitudes. Propositions are what are believed, and give the contents of beliefs. They are also, according to this theory, the primary bearers of truth. When a proposition is true, it is identical to a fact, and a belief in that proposition is correct. (Related ideas about the identity theory and idealism are discussed by McDowell [1994] and further developed by Hornsby [2001].)
 
-The identity theory Moore and Russell espoused takes truth to be a property of propositions. Furthermore, taking up an idea familiar to readers of Moore, the property of truth is a simple unanalyzable property. Facts are understood as simply those propositions which are true. There are true propositions and false ones, and facts just are true propositions. There is thus no “difference between truth and the reality to which it is supposed to correspond” (Moore, 1902, p. 21)[^moore-1902]. (For further discussion of the identity theory of truth, see Baldwin 1991, Candlish 1999, Candlish and Damnjanovic 2018, Cartwright 1987, Dodd 2000, Johnston 2018, and the entry on the [identity theory of truth](../t/truth-identity.md).)
+The identity theory Moore and Russell espoused takes truth to be a property of propositions. Furthermore, taking up an idea familiar to readers of Moore, the property of truth is a simple unanalyzable property. Facts are understood as simply those propositions which are true. There are true propositions and false ones, and facts just are true propositions. There is thus no “difference between truth and the reality to which it is supposed to correspond” (Moore, 1902, p. 21)[^moore-1902]. (For further discussion of the identity theory of truth, see Baldwin 1991, Candlish 1999, Candlish and Damnjanovic 2018, Cartwright 1987, Dodd 2000, Johnston 2018, and the entry on the [identity theory of truth](../t/truth-identity.md).)[^baldwin-1991][^baldwin-2018][^candlish-1999][^candlish-2018][^cartwright-1987][^dodd-2000][^johnston-2018]
 
 Moore and Russell came to reject the identity theory of truth in favor of a correspondence theory, sometime around 1910 (as we see in Moore 1953, which reports lectures he gave in 1910–1911, and Russell 1910b)[^moore-1953][^russell-1910b]. They do so because they came to reject the existence of propositions. Why? Among reasons, they came to doubt that there could be any such things as false propositions, and then concluded that there are no such things as propositions at all.
 
@@ -165,11 +165,11 @@ Tarski does not merely propose a condition of adequacy for theories of truth, he
 In spite of its simplicity, $\mathbf{L}$ contains infinitely many distinct sentences. But truth can be defined for all of them by recursion.
 
 1. Base clauses:
-2. ‘Snow is white’ is true if and only if snow is white.
-3. ‘Grass is green’ is true if and only if grass is green.
-4. Recursion clauses. For any sentences *φ* and *ψ* of $\mathbf{L}$:
-5. $\ulcorner \phi \vee \psi \urcorner$ is true if and only if $\ulcorner \phi \urcorner$ is true or $\ulcorner \psi \urcorner$ is true.
-6. $\ulcorner \neg \phi \urcorner$ is true if and only if it is not the case that $\ulcorner \phi \urcorner$ is true.
+1. ‘Snow is white’ is true if and only if snow is white.
+1. ‘Grass is green’ is true if and only if grass is green.
+1. Recursion clauses. For any sentences *φ* and *ψ* of $\mathbf{L}$:
+1. $\ulcorner \phi \vee \psi \urcorner$ is true if and only if $\ulcorner \phi \urcorner$ is true or $\ulcorner \psi \urcorner$ is true.
+1. $\ulcorner \neg \phi \urcorner$ is true if and only if it is not the case that $\ulcorner \phi \urcorner$ is true.
 
 This theory satisfies Convention T.
 
@@ -182,11 +182,11 @@ Tarski’s techniques go further, however. They do not stop with atomic sentence
 We can define truth for atomic sentences of $\mathbf{L}'$ in the following way.
 
 1. Base clauses:
-2. ‘Snow’ refers to snow.
-3. ‘Grass’ refers to grass.
-4. *a* satisfies ‘is white’ if and only if *a* is white.
-5. *a* satisfies ‘is green’ if and only if *a* is green.
-6. For any atomic sentence $\ulcorner t$ is $P \urcorner$: $\ulcorner t$ is $P \urcorner$ is true if and only if the referent of $\ulcorner t \urcorner$ satisfies $\ulcorner P\urcorner$.
+1. ‘Snow’ refers to snow.
+1. ‘Grass’ refers to grass.
+1. *a* satisfies ‘is white’ if and only if *a* is white.
+1. *a* satisfies ‘is green’ if and only if *a* is green.
+1. For any atomic sentence $\ulcorner t$ is $P \urcorner$: $\ulcorner t$ is $P \urcorner$ is true if and only if the referent of $\ulcorner t \urcorner$ satisfies $\ulcorner P\urcorner$.
 
 One of Tarski’s key insights is that the apparatus of satisfaction allows for a recursive definition of truth for sentences with *quantifiers*, though we will not examine that here. We could repeat the recursion clauses for $\mathbf{L}$ to produce a full theory of truth for $\mathbf{L}'$.
 
@@ -211,7 +211,7 @@ This is certainly not the neo-classical idea of correspondence. In not positing 
 Field (1972)[^field-1972], in an influential discussion and diagnosis of what is lacking in Tarski’s account, in effect points out that whether we really have something worthy of the name ‘correspondence’ depends on our having notions of reference and satisfaction which genuinely establish word-to-world relations. (Field does not use the term ‘correspondence’, but does talk about, e.g., the “connection between words and things” (p. 373).) By itself, Field notes, Tarski’s theory does not offer an account of reference and satisfaction at all. Rather, it offers a number of *disquotation clauses*, such as:
 
 1. ‘Snow’ refers to snow.
-2. *a* satisfies ‘is white’ if and only if *a* is white.
+1. *a* satisfies ‘is white’ if and only if *a* is white.
 
 These clauses have an air of triviality (though whether they are to be understood as trivial principles or statements of non-trivial semantic facts has been a matter of some debate). With Field, we might propose to supplement clauses like these with an account of reference and satisfaction. Such a theory should tell us what makes it the case that the word ‘snow’ refer to snow. (In his paper of 1972, Field was envisaging a physicalist account, along the lines of the causal theory of reference.) This should *inter alia* guarantee that truth is really determined by word-to-world relations, so in conjunction with the Tarskian recursive definition, it could provide a correspondence theory of truth.
 
@@ -274,7 +274,7 @@ In discussing the approach to correspondence of section 3.1, we noted that it ha
 The key features of realism, as we will take it, are that:
 
 1. The world exists objectively, independently of the ways we think about it or describe it.
-2. Our thoughts and claims are about that world.
+1. Our thoughts and claims are about that world.
 
 (Wright [1992] offers a nice statement of this way of thinking about realism.) These theses imply that our claims are objectively true or false, depending on how the world they are about is. The world that we represent in our thoughts or language is an objective world. (Realism may be restricted to some subject-matter, or range of discourse, but for simplicity, we will talk about only its global form.)
 
@@ -359,7 +359,7 @@ The equivalence principle looks familiar: it has something like the form of the 
 A number of deflationary theories look to the Tarski biconditionals rather than the full equivalence principle. Their key idea is that even if we do not insist on redundancy, we may still hold the following theses:
 
 1. For a given language $\mathbf{L}$ and every *φ* in $\mathbf{L}$, the biconditionals $\ulcorner \ulcorner \phi \urcorner$ is true if and only if $\phi \urcorner$ hold by definition (or analytically, or trivially, or by stipulation …).
-2. This is all there is to say about the concept of truth.
+1. This is all there is to say about the concept of truth.
 
 We will refer to views which adopt these as *minimalist*. Officially, this is the name of the view of Horwich (1990)[^horwich-1990], but we will apply it somewhat more widely. (Horwich’s view differs in some specific respects from what is presented here, such as predicating truth of propositions, but we believe it is close enough to what is sketched here to justify the name.)
 
@@ -377,11 +377,11 @@ Thus, according to disquotationalists, truth is really a purely logical device, 
 
 ### 5.4 The logical status of the Tarski biconditionals
 
-Looking at the disquotationalist claim that truth is somehow a logical device, and other deflationist views that hold that the Tarski biconditionals are somehow vacuous or constitute a definition, we might ask if the Tarski biconditionals are simply logical truths. The truth predicate would then be a kind of vacuous logical operator, rendering the biconditionals themselves logical truths. For instance, Priest (2007)[^priest-2007] suggests that the Tarski biconditionals are logical truths. To pursue this idea, we might take inspiration from the many combinatory logics that include an identity combinator, or the horizontal stroke in Frege’s logic. (See the entries on on [combinatory logic](../l/logic-combinatory.md) and [Frege’s logic](../f/frege-logic.md).)
+Looking at the disquotationalist claim that truth is somehow a logical device, and other deflationist views that hold that the Tarski biconditionals are somehow vacuous or constitute a definition, we might ask if the Tarski biconditionals are simply logical truths. The truth predicate would then be a kind of vacuous logical operator, rendering the biconditionals themselves logical truths. For instance, Priest (2007)[^priest-2007] suggests that the Tarski biconditionals are logical truths. To pursue this idea, we might take inspiration from the many combinatory logics that include an identity combinator, or the horizontal stroke in Frege’s logic. (See the entries on on [combinatory logic](../l/logic-combinatory.md) and [Frege’s logic](../f/frege-logic.md#JudgStro).)
 
 An especially well-developed version of this idea comes from Zalta (2014)[^zalta-2014], who argues that the Tarski biconditionals are not only logical truths, but they are even tautologies. It takes some set-up to make this claim. In brief, one role of truth is to allow sentences to also function as terms, which can be arguments of predicates. In ordinary language, we see this with the operator ‘that’, which turns the sentence $\ulcorner \phi \urcorner$ into the term $\ulcorner \textrm{that-}\phi \urcorner $, which then combines with the truth predicate to make a sentence that is equivalent to $\ulcorner \phi \urcorner$. If we assume our logic includes lambda-binders (*λ*), we can see these functions as being carried out by a zero-place *λ*-binder, which in effect allows sentences to simultaneously function as terms. But conversely, these terms are themselves zero-place, and so can function as sentences. The result, according to Zalta, is that we can reformulate the Tarski biconditionals as having the form $\ulcorner [\lambda \: \phi] \iff \phi \urcorner$. Here, the truth predicate is replaces by a logical operator *λ*. Zalta then argues in detail that the resulting biconditionals are not only logical truths in familiar higher-order logics including *λ*-abstraction, but that they are tautologies according to the standards of higher order logic.
 
-Amongst those broadly sympathetic to deflationism, there is substantial debate over the logical status of the Tarski biconditionals. (Those sympathetic to varieties of the correspondence theory will generally not see the biconditionals as logical truths.) As we have noted, Priest (2007)[^priest-2007] and Zalta (2014)[^zalta-2014] argue in different ways that they are logical truths. In contrast, Cook (2012)[^cook-2012] argues that instances of the Tarski biconditionals cannot all be logical truths, based on some widely accepted ideas about what counts as a logical truth. Though Cook’s argument does not depend on the Liar paradox, some theories surrounding the paradox have to accept that there are false instances of the Tarski biconditionals. (See McGee 1992, and for more background, the entry on the [Liar paradox](../l/liar-paradox.md).) Beall (2021)[^beall-2021] takes a very nuanced view, describing truth as an ‘emergent logical property’. There are a great many issues about logic at play here, including how the Tarski biconditionals are to be formulated, and what the standards for logicality are. For a careful discussion of these matters, see Wyatt 2016.
+Amongst those broadly sympathetic to deflationism, there is substantial debate over the logical status of the Tarski biconditionals. (Those sympathetic to varieties of the correspondence theory will generally not see the biconditionals as logical truths.) As we have noted, Priest (2007)[^priest-2007] and Zalta (2014)[^zalta-2014] argue in different ways that they are logical truths. In contrast, Cook (2012)[^cook-2012] argues that instances of the Tarski biconditionals cannot all be logical truths, based on some widely accepted ideas about what counts as a logical truth. Though Cook’s argument does not depend on the Liar paradox, some theories surrounding the paradox have to accept that there are false instances of the Tarski biconditionals. (See McGee 1992, and for more background, the entry on the [Liar paradox](../l/liar-paradox.md).)[^mcgee-1992] Beall (2021)[^beall-2021] takes a very nuanced view, describing truth as an ‘emergent logical property’. There are a great many issues about logic at play here, including how the Tarski biconditionals are to be formulated, and what the standards for logicality are. For a careful discussion of these matters, see Wyatt 2016.
 
 For more on deflationism, see Azzouni 2018 and the entry on the [deflationary theory of truth](../t/truth-deflationary.md).
 
@@ -475,7 +475,7 @@ For more on truth and assertion, see the papers in Brown & Cappelen 2011 and the
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=truth" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/truth/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=truth&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/truth/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

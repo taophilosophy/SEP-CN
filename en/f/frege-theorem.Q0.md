@@ -17,8 +17,8 @@ $\mathit{Precedes}(0, \#[\lambda z \, \mathit{Precedes}^{+}(z,0)])$
 So, by the definition of Predecessor, we have to show that there is a concept $F$ and object $x$ such that:
 
 1. $Fx$
-2. $\#[\lambda z \, \mathit{Precedes}^{+}(z,0)] = \#F$
-3. $0 = \#[\lambda u \, Fu\mathbin{\&} u\neq x]$
+1. $\#[\lambda z \, \mathit{Precedes}^{+}(z,0)] = \#F$
+1. $0 = \#[\lambda u \, Fu\mathbin{\&} u\neq x]$
 
 We can demonstrate that there is an $F$ and $x$ for which (1), (2) and (3) hold if we pick $F$ to be $[\lambda z \, \mathit{Precedes}^{+}(z,0)]$ and pick $x$ to be 0. We now establish (1), (2), and (3) for these choices.
 

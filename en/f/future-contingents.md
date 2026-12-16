@@ -49,21 +49,21 @@ The medieval discussion regarding the logic of divine foreknowledge is, from a f
 In his treatise *De eventu futurorum*, Lavenham (c. 1380) gave a succinct overview over the basic approaches to the problem within scholasticism (see Øhrstrøm 1983, Tuggy 1999)[^øhrstrøm-1983][^tuggy-1999]. Lavenham considered a central argument leading from God’s foreknowledge to the necessity of the future and the lack of proper human freedom. In fact, the various positions on future contingency may be presented as possible reactions to this argument. The main structure of this argument is very close to what is believed to have been the Master Argument of Diodorus Cronus (see Gaskin 1995)[^gaskin-1995]. It is clear from Lavenham’s text that he had some knowledge of this old Stoic or Megaric argument, probably through his reading of Cicero’s *De Fato*. The main idea is to transfer the assumed necessity of the past to the future. In order to make things clearer one might state the argument in terms of yesterday and tomorrow, instead of past and future in general (as Lavenham tends to do). A non-theological version of the argument can be presented in the following way. In this sequence E is some event, which may or may not take place tomorrow (e.g. a sea-battle). Non-E is just a state of affairs without E occurring. E and non-E are supposed to be mutually exclusive.
 
 1. Either E is going to take place tomorrow or non-E is going to take place tomorrow. (Assumption).
-2. If a proposition about the past is true, then it is now necessary, i.e., inescapable or unpreventable. (Assumption).
-3. If E is going to take place tomorrow, then it is true that yesterday it was the case that E would take place in two days. (Assumption).
-4. If E is going to take place tomorrow, then it is now necessary that yesterday E would take place in two days. (Follows from 2. and 3.).
-5. If it is now necessary that yesterday E would take place in two days, then it is now necessary that E is going to take place tomorrow. (Assumption).
-6. If E is going to take place tomorrow, then E is necessarily going to take place tomorrow. (Follows from 4. and 5.).
-7. If non-E is going to take place tomorrow, then non-E is necessarily going to take place tomorrow. (Follows by the same kind of reasoning as 6.).
-8. Either E is necessarily going to take place tomorrow or non-E is necessarily going to take place tomorrow. (Follows from 1., 6. and 7.).
-9. Therefore, what is going to happen tomorrow is going to happen with necessity. (Follows from 8.).
+1. If a proposition about the past is true, then it is now necessary, i.e., inescapable or unpreventable. (Assumption).
+1. If E is going to take place tomorrow, then it is true that yesterday it was the case that E would take place in two days. (Assumption).
+1. If E is going to take place tomorrow, then it is now necessary that yesterday E would take place in two days. (Follows from 2. and 3.).
+1. If it is now necessary that yesterday E would take place in two days, then it is now necessary that E is going to take place tomorrow. (Assumption).
+1. If E is going to take place tomorrow, then E is necessarily going to take place tomorrow. (Follows from 4. and 5.).
+1. If non-E is going to take place tomorrow, then non-E is necessarily going to take place tomorrow. (Follows by the same kind of reasoning as 6.).
+1. Either E is necessarily going to take place tomorrow or non-E is necessarily going to take place tomorrow. (Follows from 1., 6. and 7.).
+1. Therefore, what is going to happen tomorrow is going to happen with necessity. (Follows from 8.).
 
 Lavenham accepted the validity of this argument, and he pointed out that one should consider four possible reactions to it. He presented this classification in a theological context, but it can be translated into non-theological language. Assuming that necessarily, something is true if and only if it is known to God, the four possible reactions in Lavenham’s analysis can be listed in the following way:
 
 1. Accept the above argument (including its premises). Grant that there are no future contingents, i.e., statements about the future are either impossible or necessary.
-2. Deny that if a certain event is going to occur, then it is true that it has always been the case that it would occur.
-3. Deny the following: For any possible event, which might occur at a certain time in the future, either it will be that the event takes place at that future time, or it will be that the event does not take place at that time.
-4. Deny that the past in general is necessary.
+1. Deny that if a certain event is going to occur, then it is true that it has always been the case that it would occur.
+1. Deny the following: For any possible event, which might occur at a certain time in the future, either it will be that the event takes place at that future time, or it will be that the event does not take place at that time.
+1. Deny that the past in general is necessary.
 
 Clearly, if we don’t want to accept the deterministic conclusion of the above argument, and if the argument is accepted as valid, then we have to question at least one of the premises. Not taking premise 5 into consideration, this leaves us with the premises 1, 2, and 3. According to the reaction (b), premise 3 is rejected. Reaction (c) implies the rejection of premise 1 in the argument. Reaction (d) implies the rejection of premise 2.
 
@@ -86,7 +86,7 @@ In order to handle the problem of future contingency in a formal manner, tempora
 Among other things, the logic of the expressions “tomorrow” and “yesterday” used in section 1 has been formalized by Prior who suggested that the two terms should be treated as propositional operators, $T$ and $Y$ (1967, p. 67 ff.). This means that $T(p)$ and $Y(p)$ should stand for the propositions “tomorrow it will be the case that $p$” and “yesterday it was the case that $p$”, respectively. Prior even suggested some basic axioms for the two operators
 
 1. $p \supset Y(T(p))$
-2. $p \supset T(Y(p))$
+1. $p \supset T(Y(p))$
 
 By iterative uses of the $Y$- and $T$-operators we may define operators corresponding to the past and the future as $Y^n$ and $T^n$, respectively, where $n$ is an arbitrary natural number. Obviously, this may be done with an arbitrary choice of time unit, i.e., $T(p)$ and $Y(p)$ could simply stand for “at the next moment it will be the case that $p$” and “at the moment just before now it was the case that $p$”, respectively. A logic of this kind appears to be based on time conceived as a linear series of discrete moments, but Prior pointed out that we may find this sort of discrete tense-logic attractive without committing ourselves to a strong metaphysical stance regarding time as such:
 
@@ -137,7 +137,7 @@ Let $q$ stand for some atomic statement such that $F(y)q$ is a statement about t
 
 Similarly, it is possible to prove
 
-<table> <tbody> <tr> <td class="wid10">(6)</td> <td class="wid85">$F(y){\sim}q \supset \Box F(y){\sim}q$</td> <td>&nbsp;</td> </tr> </tbody> </table>
+<table class="cellpad-med-dense vert-top wide"> <tbody> <tr> <td class="wid10">(6)</td> <td class="wid85">$F(y){\sim}q \supset \Box F(y){\sim}q$</td> <td>&nbsp;</td> </tr> </tbody> </table>
 
 The second part of the main proof is carried out in the following way:
 
@@ -188,7 +188,7 @@ It may, however, be objected that it is problematic to operate with two differen
 A truth-theory may involve the rejection of the principle of future excluded middle, (P5), for at least two different reasons:
 
 1. The theory may imply that future contingents are neither true nor false, but undetermined (often conceived as a third truth-value).
-2. The theory may be based on the idea that all future contingents are false.
+1. The theory may be based on the idea that all future contingents are false.
 
 A possible third position would be to maintain that all future contingents are true. Strictly speaking, such a claim does not contradict (P5) as mentioned in section 2, although it does in fact contradict a version of (P5) formulated in terms of an exclusive disjunction. However, from a philosophical point of view, such a claim has had no serious role to play in the debate, even though the assumption of all future contingents being true is in fact what holds in the early tense-logical systems, $\mathrm{K}_t$ and $\mathrm{K}_b$, introduced in (Prior 1967, p. 187)[^prior-1967] and in (Rescher and Urquhart, p. 68 ff.). The problem is that it is highly counter-intuitive to accept both “Tomorrow there will be a sea-battle” and “Tomorrow there will not be a sea-battle” as true now. It seems that if one of these propositions is true now, then the other has to be false. On these grounds, we shall not consider this possibility any further in this context.
 
@@ -341,7 +341,7 @@ A semantics introduced in this manner also fits with models defined in terms of 
 
 On the Leibnizian view $p \supset P(x)F(x)p$ holds, whereas $p \supset P(x)\Box F(x)p$ does not hold. This may be illustrated in the following way:
 
-<table> <tbody> <tr> <td> <img alt="Figure 4" border="0" src="../assets/future-contingents/fc_figure_4.png" style="height:160px; width:219px" /> </td> <td> <table> <tbody> <tr> <td>t$_1 ' =$ temp(m$_1$,c$')$</td> </tr> <tr> <td>t$_1 =$ temp(m$_1$,c)</td> </tr> <tr> <td>t$_2 ' =$ temp(m$_2 '$,c$')$</td> </tr> <tr> <td>t$_2 =$ temp(m$_2$,c)</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
+<table class="cellpad-med-dense centered vert-mid"> <tbody> <tr> <td> <img alt="Figure 4" border="0" src="../assets/future-contingents/fc_figure_4.png" style="height:160px; width:219px" /> </td> <td> <table> <tbody> <tr> <td>t$_1 ' =$ temp(m$_1$,c$')$</td> </tr> <tr> <td>t$_1 =$ temp(m$_1$,c)</td> </tr> <tr> <td>t$_2 ' =$ temp(m$_2 '$,c$')$</td> </tr> <tr> <td>t$_2 =$ temp(m$_2$,c)</td> </tr> </tbody> </table> </td> </tr> </tbody> </table>
 
 This diagram illustrates that chronicles may be represented as parallel lines up to a certain temporal instant (containing both $t_1 = \textit{temp}(m_1,c)$ and $t_1 ' =\textit{temp}(m_1,c'))$, from where they diverge. Until the “branching point” the chronicles are indistinguishable.
 
@@ -568,7 +568,7 @@ It turns out that MacFarlane’s theory implies an acceptance of the principle o
 
 As we have seen, Lavenham’s medieval attempt at systematising the various possible responses to the problem of future contingents gives rise to a classification. This classification is based on the observation that in order to reject the logical argument for determinism we have to reject at least one of the principles, (P3) (necessity of the past) and (P5) (the principle of future excluded middle). It is also clear from Lavenham’s analysis that he wanted to focus on the question whether future contingents have determinate truth-values. When formulated in terms of the modern debate, the question is whether future contingents have branch-independent truth-values. Or using Belnap’s vocabulary: Is there settled truth about future contingents? Using the reactions on the classical argument mentioned in section 2 and the views on truth-values of future contingents as two classification principles, we may group the solutions considered in the following diagram:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><em>Some future contingents are neither true nor false</em></td> <td><em>All future contingents are either true or false</em></td> </tr> <tr> <td><em>Rejection of the principle of the necessity of the past (P3)</em></td> <td>Priorean Ockhamism <br /> (Nuel Belnap) <br /> <br /> Supervaluationism <br /> (Richmond Thomason) <br /> <br /> Relativism <br /> (John MacFarlane)</td> <td>Leibnizianism <br /> (Davis Lewis, Alberto Zanardo) <br /> <br /> True Futurism <br /> (classical Ockhamism, Molinism)</td> </tr> <tr> <td><em>Rejection of the principle of future excluded middle (P5)</em></td> <td>Three valued logic <br /> (Jan &#321;ukasiewicz)</td> <td>Priorean Peirceanism <br /> (A.N. Prior)</td> </tr> </tbody> </table>
+<table class="cellpad-med hrules vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><em>Some future contingents are neither true nor false</em></td> <td><em>All future contingents are either true or false</em></td> </tr> <tr> <td><em>Rejection of the principle of the necessity of the past (P3)</em></td> <td>Priorean Ockhamism <br /> (Nuel Belnap) <br /> <br /> Supervaluationism <br /> (Richmond Thomason) <br /> <br /> Relativism <br /> (John MacFarlane)</td> <td>Leibnizianism <br /> (Davis Lewis, Alberto Zanardo) <br /> <br /> True Futurism <br /> (classical Ockhamism, Molinism)</td> </tr> <tr> <td><em>Rejection of the principle of future excluded middle (P5)</em></td> <td>Three valued logic <br /> (Jan &#321;ukasiewicz)</td> <td>Priorean Peirceanism <br /> (A.N. Prior)</td> </tr> </tbody> </table>
 
 The classification of Belnap’s view in the above diagram is based on the assumption that his “settled true” refers to “true” as it is used in the present context.
 
@@ -584,7 +584,7 @@ As we have seen, there are ongoing philosophical debates regarding future contin
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=future-contingents" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/future-contingents/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=future-contingents&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/future-contingents/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=future-contingents" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/future-contingents/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=future-contingents&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/future-contingents/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -652,7 +652,7 @@ At this point it is worth noting, that Prior when working with the draft for his
 
 [^de-2016]: De Florio, C. and Frigerio, A., 2016, “The Costs of Ockhamism”, *Axiomathes*, 26[4]:489–507.
 
-[^de-2019]: –––, 2019, “The Thin Red Line, Molinism, and the Flow of Time”, *Journal of Logic, Language and Information*, [<http://doi.org/10.1007/s10849-019-09304-4](http://doi.org/10.1007/s10849-019-09304-4)> (article in press).
+[^de-2019]: –––, 2019, “The Thin Red Line, Molinism, and the Flow of Time”, *Journal of Logic, Language and Information*, [http://doi.org/10.1007/s10849-019-09304-4](http://doi.org/10.1007/s10849-019-09304-4) (article in press).
 
 [^de-2020]: –––, 2020, “Perspectival Semantics and the Open Future”, *The Metaphysics of Time, Logic and Philosophy of Time*, David Jakobsen, Per Hasle, and Peter Øhrstrøm (eds.), Aalborg: Aalborg University Press, vol. 4.
 

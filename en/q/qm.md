@@ -61,8 +61,8 @@ $$ {\langle A \mid B \rangle} = (a_1^*)(b_1) + (a_2^*)(b_2) $$
 The most general and abstract notion of an inner product, of which we’ve now defined two special cases, is as follows. ${\langle A \mid B \rangle}$ is an inner product on a vector space $V$ just in case
 
 1. ${\langle A \mid A \rangle} = |A|^2$, and ${\langle A \mid A \rangle}=0$ if and only if $A=0$
-2. ${\langle B \mid A \rangle} = {\langle A \mid B \rangle}^*$
-3. ${\langle B \mid A+C \rangle}={\langle B \mid A \rangle} + {\langle B \mid C \rangle}$.
+1. ${\langle B \mid A \rangle} = {\langle A \mid B \rangle}^*$
+1. ${\langle B \mid A+C \rangle}={\langle B \mid A \rangle} + {\langle B \mid C \rangle}$.
 
 It follows from this that
 
@@ -83,7 +83,7 @@ where $b_i = {\langle B \mid A_i \rangle}$. The $b_i$’s here are known as $B$�
 Notice that:
 
 1. for all vectors $A$, $B$, and $C$ in a given space, $$ {\langle A \mid B+C \rangle} = {\langle A \mid B \rangle} + {\langle A \mid C \rangle} $$
-2. for any vectors $M$ and $Q$, expressed in terms of the $A$-basis, $$ {\lvert M \rangle} + {\lvert Q \rangle} = \sum_{i=1}^N (m_i + q_i) {\lvert A_i \rangle}, $$ and $$ {\langle M \mid Q \rangle} = \sum_{i=1}^N m_i^* q_i $$
+1. for any vectors $M$ and $Q$, expressed in terms of the $A$-basis, $$ {\lvert M \rangle} + {\lvert Q \rangle} = \sum_{i=1}^N (m_i + q_i) {\lvert A_i \rangle}, $$ and $$ {\langle M \mid Q \rangle} = \sum_{i=1}^N m_i^* q_i $$
 
 There is another way of writing vectors, namely by writing their expansion coefficients (relative to a given basis) in a column, like so:
 
@@ -106,16 +106,16 @@ $$ {\langle v_i^A \otimes u_m^B \mid v_j^A \otimes u_n^B \rangle} = {\langle v_i
 It is a result of this construction that although every vector in $H_A \otimes H_B$ is a linear sum of vectors expressible in the form $v^A \otimes u^B$, not every vector in the space is itself expressible in that form, and it turns out that
 
 1. any composite state defines uniquely the states of its components.
-2. if the states of $A$ and $B$ are pure (i.e., representable by vectors $v^A$ and $u^B$, respectively), then the state of $(A+B)$ is pure and represented by $v^A \otimes u^B$, and
-3. if the state of $(A+B)$ is pure and expressible in the form $v^A \otimes u^B$, then the states of $A$ and $B$ are pure, but
-4. if the states of $A$ and $B$ are not pure, i.e., if they are mixed states (these are defined below), they do not uniquely define the state of $(A+B)$; in particular, it may be a pure state not expressible in the form $v^A \otimes u^B$.
+1. if the states of $A$ and $B$ are pure (i.e., representable by vectors $v^A$ and $u^B$, respectively), then the state of $(A+B)$ is pure and represented by $v^A \otimes u^B$, and
+1. if the state of $(A+B)$ is pure and expressible in the form $v^A \otimes u^B$, then the states of $A$ and $B$ are pure, but
+1. if the states of $A$ and $B$ are not pure, i.e., if they are mixed states (these are defined below), they do not uniquely define the state of $(A+B)$; in particular, it may be a pure state not expressible in the form $v^A \otimes u^B$.
 
 ### 2.2 Operators
 
 An **operator** $O$ is a mapping of a vector space onto itself; it takes any vector ${\lvert B \rangle}$ in a space onto another vector ${\lvert B' \rangle}$ also in the space; $O {\lvert B \rangle} = {\lvert B' \rangle}$. **Linear operators** are operators that have the following properties:
 
 1. $O({\lvert A \rangle} + {\lvert B \rangle}) = O {\lvert A \rangle} + O {\lvert B \rangle}$, and
-2. $O(c {\lvert A \rangle}) = c(O {\lvert A \rangle})$.
+1. $O(c {\lvert A \rangle}) = c(O {\lvert A \rangle})$.
 
 Just as any vector in an $N$-dimensional space can be represented by a column of $N$ numbers, relative to a choice of basis for the space, any linear operator on the space can be represented in a column notation by $N^2$ numbers:
 
@@ -266,7 +266,7 @@ The last three decades have been a golden age for studying foundations of quantu
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=qm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/qm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=qm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/qm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -9,8 +9,8 @@ Charles Sanders Peirce was a philosopher, but it is not easy to classify him in 
 Acknowledging the nature of this next-to-impossible task, we single out the common theme of Peirce’s various contributions to modern logic—to extend logic, as characterized by the three different dimensions:
 
 1. the scope of formalism (from monadic to relations),
-2. the kinds of systems (from symbolic to diagrammatic systems), and
-3. semantic values (from bivalence to three values).
+1. the kinds of systems (from symbolic to diagrammatic systems), and
+1. semantic values (from bivalence to three values).
 
 The main goal of this entry is not only to present Peirce’s accomplishments in each of these three extensions, but also to explore the relations, if any, among these novel developments. The three sections of the entry will be devoted, respectively, to each of these three ways how the horizon of deductive logic is expanded by Peirce.
 
@@ -125,8 +125,8 @@ When the multiplication sign enters the picture, the logic of relations becomes 
 When polyadic predicates are in the picture, how to form a new relation becomes more interesting and complicated. This is why the multiplication operation of relative product is extremely important for further work on relational logic. A product between two predicates is much more interesting than an addition between two, depending on what kinds of predicates are involved:
 
 1. The product between two properties is another property, being the intersection between two properties,
-2. the product of a relation and a property is another new property, and
-3. the product between relations produces a new relation.
+1. the product of a relation and a property is another new property, and
+1. the product between relations produces a new relation.
 
 Let’s try to understand Peirce’s concept of relative product in terms of modern terminology:
 
@@ -190,10 +190,10 @@ $$\tag{*} \begin{align} 0^x = 0 &\quad \textrm{if } x \not =0\\ 0^x = 1 &\quad \
 Using this result, let’s unpack Peirce’s above quotation:
 
 1. 1 represents the universe class and 0 the null class. (Boolean symbols)
-2. “$\mathrm{h}\mathord{,}(1-\mathrm{b})$” denotes the class of non-black horses. (Multiplication operation for intersection)
-3. “$\mathrm{h}\mathord{,}(1-\mathrm{b})=0$” says that there is nothing that is non-black horse. I.e., every horse is black. (by 1 and 2)
-4. “$\mathrm{h}\mathord{,}(1-\mathrm{b}) \not = 0$” means it is not the case that every horse is black. I.e., some horse is not black. (by 3)
-5. Since $\mathrm{h}\mathord{,} (1-\mathrm{b}) \not = 0, 0^{\mathrm{h},(1-\mathrm{b})} = 0$ (by (\*) above)
+1. “$\mathrm{h}\mathord{,}(1-\mathrm{b})$” denotes the class of non-black horses. (Multiplication operation for intersection)
+1. “$\mathrm{h}\mathord{,}(1-\mathrm{b})=0$” says that there is nothing that is non-black horse. I.e., every horse is black. (by 1 and 2)
+1. “$\mathrm{h}\mathord{,}(1-\mathrm{b}) \not = 0$” means it is not the case that every horse is black. I.e., some horse is not black. (by 3)
+1. Since $\mathrm{h}\mathord{,} (1-\mathrm{b}) \not = 0, 0^{\mathrm{h},(1-\mathrm{b})} = 0$ (by (\*) above)
 
 Similarly, “$\mathrm{h}\mathord{,}\mathrm{b}=0$” means no horse is black. Hence, “$\mathrm{h}\mathord{,} \mathrm{b} \not = 0$” says some horse is black. Therefore, “$0^{\mathrm{h}\mathord{,}\mathrm{b}} = 0$” (being the exponent being not-zero) means that some horse is black.
 
@@ -428,45 +428,45 @@ Below we introduce Alpha Graphs as a formal system equipped with its syntax and 
 ##### Vocabulary
 
 1. Sentence symbols: $A_{1},$ $A_{2},$…
-2. Cut ![an oval](../assets/peirce-logic/Cut_2.svg)
+1. Cut ![an oval](../assets/peirce-logic/Cut_2.svg)
 
 ##### Well-formed diagrams
 
 1. An empty space is a well-formed diagram.
-2. A sentence symbol is a well-formed diagram.
-3. If $D$ is a well-formed diagram, then so is a single cut of $D$ (we write “$[D]$]”).
-4. If $D_{1}$ and $D_{2}$ are well-formed diagrams, then so is the juxtaposition of $D_{1}$ and $D_{2}$ (write “$D_{1}\ D_{2}$”).
-5. Nothing else is a well-formed diagram.
+1. A sentence symbol is a well-formed diagram.
+1. If $D$ is a well-formed diagram, then so is a single cut of $D$ (we write “$[D]$]”).
+1. If $D_{1}$ and $D_{2}$ are well-formed diagrams, then so is the juxtaposition of $D_{1}$ and $D_{2}$ (write “$D_{1}\ D_{2}$”).
+1. Nothing else is a well-formed diagram.
 
 Here we present two equivalent reading methods for the system. The Endoporeutic reading algorithm, formalized based on Peirce’s own suggestion (as quoted above), is a traditional way to understand EG. An alternative reading method, the Multiple reading algorithm, was more recently presented to approach EG in a more efficient way.[^note-28]
 
 #### Endoporeutic Reading Algorithm
 
 1. If $D$ is an empty space, then it is translated into $\top$.
-2. If $D$ is a sentence letter, say $A_{i}$, then it is translated into $A_{i}$.
-3. Suppose the translation of $D$ is *α*. Then, $[D]$ is translated into $(\neg \alpha)$.
-4. Suppose the translation of $D_{1}$ is $\alpha_{1}$ and the translation of $D_{2}$ is $\alpha_{2}$. Then, the translation of $D_{1}\ D_{2}$ is $(\alpha_{1} \land \alpha_{2})$.
+1. If $D$ is a sentence letter, say $A_{i}$, then it is translated into $A_{i}$.
+1. Suppose the translation of $D$ is *α*. Then, $[D]$ is translated into $(\neg \alpha)$.
+1. Suppose the translation of $D_{1}$ is $\alpha_{1}$ and the translation of $D_{2}$ is $\alpha_{2}$. Then, the translation of $D_{1}\ D_{2}$ is $(\alpha_{1} \land \alpha_{2})$.
 
 #### Multiple Readings Algorithm
 
 1. If $D$ is an empty space, then it is translated into $\top$.
-2. If $D$ is a sentence letter, say $A_{i}$, then it is translated into $A_{i}$.
-3. Suppose the translation of $D$ is *α*. Then, $[D]$ is translated into $(\neg \alpha)$.
-4. Suppose the translation of $D_{1}$ is $\alpha_{1}$ and the translation of $D_{2}$ is $\alpha_{2}$.
-5. the translation of $D_{1} D_{2}$ is $(\alpha_{1} \land \alpha_{2})$,
-6. the translation of $[D_{1} D_{2}]$ is $(\neg\alpha_{1} \lor \neg \alpha_{2})$,
-7. the translation of $[D_{1}\ [D_{2}]]$ is $(\alpha_{1} \rightarrow \alpha_{2})$, and
-8. the translation of $[[D_{1}]\ [D_{2}]]$ is $(\alpha_{1} \lor \alpha_{2})$.
+1. If $D$ is a sentence letter, say $A_{i}$, then it is translated into $A_{i}$.
+1. Suppose the translation of $D$ is *α*. Then, $[D]$ is translated into $(\neg \alpha)$.
+1. Suppose the translation of $D_{1}$ is $\alpha_{1}$ and the translation of $D_{2}$ is $\alpha_{2}$.
+1. the translation of $D_{1} D_{2}$ is $(\alpha_{1} \land \alpha_{2})$,
+1. the translation of $[D_{1} D_{2}]$ is $(\neg\alpha_{1} \lor \neg \alpha_{2})$,
+1. the translation of $[D_{1}\ [D_{2}]]$ is $(\alpha_{1} \rightarrow \alpha_{2})$, and
+1. the translation of $[[D_{1}]\ [D_{2}]]$ is $(\alpha_{1} \lor \alpha_{2})$.
 
 Each of these two readings has its own strength.[^note-29] The Endopreutic reading assures us that the Alpha system is truth-functionally complete, since it has power to express conjunction and negation. However, this traditional method has been partly responsible for the following two incorrect judgments about Alpha graphs:
 
 1. There is not much difference between the Alpha system and a propositional language with only two connectives, $\land$ and $\neg$, except that Alpha graphs have cuts instead of symbolic connectives.
-2. When it comes down to practical use, just as we do not want to use only two connectives in a language, we have no reason to adopt the Alpha system over propositional languages with more connectives.
+1. When it comes down to practical use, just as we do not want to use only two connectives in a language, we have no reason to adopt the Alpha system over propositional languages with more connectives.
 
 Challenging these misconceptions, the Multiple readings algorithm shows that Alpha diagrams do not have to be read off as a sentence with “$\land$” and “$\neg$” only, but can be directly read off in terms of other connectives as well. Two questions may be raised:
 
 1. Is there a redundancy in the Multiple readings method? For example, is clause 4(b) above dispensable in terms of clause 3 and clause 4(a)?
-2. Does this new reading show that the Alpha system is just like a propositional language with various connectives?
+1. Does this new reading show that the Alpha system is just like a propositional language with various connectives?
 
 Let us answer these questions through the following example.
 
@@ -491,8 +491,8 @@ Since we have the semantics for propositional logic and our reading methods tran
 Let $v$ be a truth function such that it assigns t or f to each sentence letter and t to an empty space. Now, we extend this function to $\overline{v}$ as follows:
 
 1. $\overline{v}(D) = v(D)$ if $D$ is a sentence symbol or an empty space.
-2. $\overline{v} ( {\bf [}D{\bf ]})$ = t iff $\overline{v}(D)$ = f.
-3. $\overline{v}(D_{1} D_{2})$ = t iff $\overline{v}(D_{1}) =$t and $\overline{v}(D_{2})$ = t.
+1. $\overline{v} ( {\bf [}D{\bf ]})$ = t iff $\overline{v}(D)$ = f.
+1. $\overline{v}(D_{1} D_{2})$ = t iff $\overline{v}(D_{1}) =$t and $\overline{v}(D_{2})$ = t.
 
 We also would like to emphasize that this is not the only way to approach Peirce’s EG. For example, some claim that game-theoretic semantics were foreshadowed by Peirce, and thus argue for a more dynamic understanding of EG from the game-theoretic point of view (Burch 1994; Hilpinen 1982; Hintikka 1997; Pietarinen 2006)[^burch-1994][^hilpinen-1982][^hintikka-1997][^pietarinen-2006].
 
@@ -517,16 +517,16 @@ Emphasizing the symmetry both in erasure versus insertion and in even versus odd
 #### Reformulated Transformation Rules
 
 1. RR1: In an E-area,[^note-32] say, area $a$,
-2. we may *erase* any graph, and
-3. we may *draw* graph $X$, if there is a token of $X$
-4. in the same area, i.e., area $a$, or
-5. in the next-outer area from area $a$.
-6. RR2: In an O-area,[^note-33] say, area $a$,
-7. we may *erase* graph $X$, if there is another token of $X$
-8. in the same area, i.e., area $a$, or
-9. in the next-outer area from area $a$, and
-10. we may *draw* any graph.
-11. RR3: A double cut may be erased or drawn around any part of a graph.
+1. we may *erase* any graph, and
+1. we may *draw* graph $X$, if there is a token of $X$
+1. in the same area, i.e., area $a$, or
+1. in the next-outer area from area $a$.
+1. RR2: In an O-area,[^note-33] say, area $a$,
+1. we may *erase* graph $X$, if there is another token of $X$
+1. in the same area, i.e., area $a$, or
+1. in the next-outer area from area $a$, and
+1. we may *draw* any graph.
+1. RR3: A double cut may be erased or drawn around any part of a graph.
 
 For examples of deduction sequences, refer to Roberts (1973: 45–46)[^roberts-1973] and Shin (2002: 91)[^shin-2002].
 
@@ -577,8 +577,8 @@ In the first graph, the line whose outermost part is oddly enclosed is less encl
 Let us summarize three interesting features of the Beta system:
 
 1. Relations are represented graphically, not symbolically, in the Beta system, in terms of a line. We argued that ultimately Peirce’s pragmatic maxim was behind this alternative way of representation.
-2. A distinction between universal versus existential statements is represented by the visual fact about whether the outermost part of a line lies in an area enclosed either by an odd number or by even number of cuts.
-3. The order of quantification is represented by the following visuality: The less enclosed a line is, the more extensive scope it has.
+1. A distinction between universal versus existential statements is represented by the visual fact about whether the outermost part of a line lies in an area enclosed either by an odd number or by even number of cuts.
+1. The order of quantification is represented by the following visuality: The less enclosed a line is, the more extensive scope it has.
 
 ## 3. From Bivalent to Triadic Logic
 
@@ -623,8 +623,8 @@ Why six? What is the rationale behind the semantics of these connectives? One wa
 In the case of *Φ*,
 
 1. if at least one is **V**, then $\Phi(x, y)$ is **V**,
-2. else if at least one is **F**, then $\Phi(x, y)$ is **F**, and
-3. else $\Phi(x, y)$ is **L**.
+1. else if at least one is **F**, then $\Phi(x, y)$ is **F**, and
+1. else $\Phi(x, y)$ is **L**.
 
 That is, **V** is the most dominant, **F** next, and **L** is the least.
 
@@ -708,7 +708,7 @@ If we accept Peirce’s suggestion literally, his triadic logic is not a typical
 
 ## Academic Tools
 
-> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/peirce-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=peirce-logic&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/peirce-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=peirce-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/peirce-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=peirce-logic&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/peirce-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -789,14 +789,14 @@ This is interesting indeed, as Brady points out: “We see here an interesting f
 [^note-29]: If we desire to match the syntax and the reading method in an obvious way, we may have the following alternative definition for well-formed diagrams:
 
 1. An empty space is a well-formed diagram.
-2. Any letter is a well-formed diagram.
-3. If $D$ is a well-formed diagram, then a single cut of $D$ (“$[D]$”) is a well-formed diagram as well.
-4. If $D_{1}$ and $D_{2}$ are well-formed diagrams, then all of the followings are also well-formed:
-5. $D_{1}$ $D_{2}$
-6. $[D_{1}\ D_{2}]$
-7. $[D_{1}\ [D_{2}]]$
-8. $[[D_{1}]\ [D_{2}]]$
-9. Nothing else is a well-formed diagram.
+1. Any letter is a well-formed diagram.
+1. If $D$ is a well-formed diagram, then a single cut of $D$ (“$[D]$”) is a well-formed diagram as well.
+1. If $D_{1}$ and $D_{2}$ are well-formed diagrams, then all of the followings are also well-formed:
+1. $D_{1}$ $D_{2}$
+1. $[D_{1}\ D_{2}]$
+1. $[D_{1}\ [D_{2}]]$
+1. $[[D_{1}]\ [D_{2}]]$
+1. Nothing else is a well-formed diagram.
 
 [^note-30]: For the proof of the legitimacy of the Multiple readings algorithm, refer to Shin 2002, §4.2.2, where the equivalence of the Endoporeutic and the Multiple readings is proven.
 

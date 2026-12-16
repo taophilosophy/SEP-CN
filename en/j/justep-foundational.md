@@ -146,7 +146,7 @@ The second form of the “cognitive penetration” objection is sometimes called
 
 ## 6. Externalist Versions of Foundationalism
 
-The epistemic landscape has changed dramatically in the last forty or fifty years with the rise of externalist epistemologies. It is notoriously difficult to define clearly the controversy between internalists and externalists in epistemology. (For a detailed discussion of alternative ways of defining the controversy, see Fumerton 1995: chs. 3 and 4. See also the entry on [internalist and externalist conceptions of epistemic justification](../j/justep-intext.md).)
+The epistemic landscape has changed dramatically in the last forty or fifty years with the rise of externalist epistemologies. It is notoriously difficult to define clearly the controversy between internalists and externalists in epistemology. (For a detailed discussion of alternative ways of defining the controversy, see Fumerton 1995: chs. 3 and 4. See also the entry on [internalist and externalist conceptions of epistemic justification](../j/justep-intext.md).)[^fumerton-1995]
 
 There are at least two common ways of understanding the controversy. It is sometimes taken to be a controversy over whether or not one can identify epistemic properties with “internal” states of believers. According to the view we might call “internal state internalism” (sometimes called “mentalism”), justification is analyzed in terms of or depends essentially and only on what is inside the mind. It follows on this view that no two individuals can be internally or mentally alike in all respects and yet differ in the justification they have for the same beliefs. In one sense, then, to be an externalist (a non-mentalist) is to claim that one’s justification involves or depends essentially on some facts or states of affairs outside the mind. Others take the controversy to center over the question of whether one requires certain sorts of access for justification. The “access internalist” holds (roughly) that being justified in believing that *P* requires that there be something within or at least available to one’s perspective or awareness which is relevant to the truth or justification of *P*. (While some access internalists seem to have held that everything that determines justification must be accessible, as we are about to see, hardly any internalists hold such a strong position.) The “access externalist” denies that justification requires any such access. The access externalist need not deny that something relevant to the truth of *P* is, at least sometimes, accessible to the subject who has justification for *P*; but paradigm externalists deny that access is always *required* for justification.
 
@@ -199,14 +199,14 @@ Rather than simply deny the intuition, or explain it away by positing an ambigui
 We end by presenting the “problem of easy knowledge” that has been raised against both internalist and externalist alternatives to classical foundationalism (see Cohen 2002 for an initial formulation of the problem)[^cohen-2002]. The problem as presented there has two main forms. The first involves cases of deductive closure. Suppose, to use an example from Cohen (2002)[^cohen-2002], that I am looking to acquire a red table for my room and do not want to end up with a table that only looks red—e.g., a white table illuminated by red lights. Suppose that upon looking at a particular table I find that it seems red to me. If phenomenal conservatism is true, then I can arrive at knowledge, or at least justified belief, by the following simple inference:
 
 1. This table is red. (Formed on the basis of perception.)
-2. If this table is red then it is not a white table illuminated by red lights.
-3. So, this table is not a white table illuminated by red lights.
+1. If this table is red then it is not a white table illuminated by red lights.
+1. So, this table is not a white table illuminated by red lights.
 
 The same goes for the following inference:
 
 1. I have a hand. (Formed on the basis of a perception.)
-2. If I have a hand, then I am not a handless brain in a vat being fed illusory experiences of hands.
-3. So, I am not a handless brain in a vat being fed illusory experiences of hands.
+1. If I have a hand, then I am not a handless brain in a vat being fed illusory experiences of hands.
+1. So, I am not a handless brain in a vat being fed illusory experiences of hands.
 
 The problem is that it seems implausible that I could come to be justified in believing—let alone know—that the table is not a white table illuminated by red lights *merely* on the basis of its looking or seeming to be red. Of course, I may and often do have independent reasons to trust that the colors of tables are normally the way they look (colored lights are rare, I don’t notice any such lights, etc.), and the above argument makes no mention of that. But given phenomenal conservatism or dogmatism, a perceptual seeming alone would confer justification for beliefs of the form (1) in the absence of defeaters, whether or not one had good independent reasons to take the seeming to be trustworthy. Similarly, given reliabilism, a reliable perceptual process alone would confer justification for beliefs of form (1) in the absence of defeaters. The same applies to the second inference: it is implausible that I could come to be justified in believing that I am not a handless brain-in-a-vat that merely seems to have hands on the basis of a perception or perceptual seeming that I have hands.
 
@@ -215,10 +215,10 @@ It is difficult to see how these views can deny that (3) could be justified in t
 The problem of easy knowledge (or easy justification) comes in a second form as well: phenomenal conservatism and reliabilism allow one to acquire justification in the reliability of one’s perceptual appearances in a way that appears to be illegitimate: by relying on those very appearances themselves. If phenomenal conservatism is true, then I can arrive at knowledge or at least justified belief in the reliability of my apparent perceptions in the following way:
 
 1. *P*. (Formed on the basis of a perceptual seeming that *P*)
-2. It seems to me that *P*. (Formed by introspection)
-3. *Q*. (Formed on the basis of a perceptual seeming that *Q*)
-4. It seems to me that *Q*. (Formed by introspection)
-5. etc…
+1. It seems to me that *P*. (Formed by introspection)
+1. *Q*. (Formed on the basis of a perceptual seeming that *Q*)
+1. It seems to me that *Q*. (Formed by introspection)
+1. etc…
 
 Therefore (probably), my perceptual seemings are true.
 
@@ -231,16 +231,16 @@ One possible reply is to grant that such arguments are question-begging and epis
 One might begin to wonder whether the problem of easy knowledge is a problem for *all* foundationalist views if it is a problem for any. Indeed, some have argued that classical foundationalists are in no better a position than phenomenal conservatives and externalists with respect to the problem, for they too will have to allow that one could rely on acquaintance with facts to justify the existence and trustworthiness of acquaintance. First, consider a parallel case of deductive closure:
 
 1. This is a pain. (Formed on the basis of acquaintance)
-2. If this is a pain, then it is not a mere itch that I am mistaking for a pain.
-3. So, this is not a mere itch that I am mistaking for a pain.
+1. If this is a pain, then it is not a mere itch that I am mistaking for a pain.
+1. So, this is not a mere itch that I am mistaking for a pain.
 
 And a parallel case of circularity:
 
 1. *P*. (Formed on the basis of my acquaintance with the fact that *P*)
-2. I am acquainted with the fact that *P*. (Formed on the basis of my acquaintance with the fact that I am acquainted with the fact that *P*)
-3. *Q*. (Formed on the basis of my acquaintance with the fact that *Q*)
-4. I am acquainted with the fact that *Q*. (Formed on the basis of my acquaintance with the fact that I am acquainted with the fact that *Q*.)
-5. etc.
+1. I am acquainted with the fact that *P*. (Formed on the basis of my acquaintance with the fact that I am acquainted with the fact that *P*)
+1. *Q*. (Formed on the basis of my acquaintance with the fact that *Q*)
+1. I am acquainted with the fact that *Q*. (Formed on the basis of my acquaintance with the fact that I am acquainted with the fact that *Q*.)
+1. etc.
 
 Therefore (probably), acquaintance is a source of true beliefs.
 
@@ -252,7 +252,7 @@ Classical foundationalists might respond that the problem is not one of permitti
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-foundational" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justep-foundational/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justep-foundational&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justep-foundational/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justep-foundational" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justep-foundational/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justep-foundational&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justep-foundational/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

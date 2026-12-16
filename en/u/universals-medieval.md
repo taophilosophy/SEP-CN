@@ -52,9 +52,10 @@ In the course of his argument, Boethius makes it quite clear what sort of entity
 
 > A universal must be common to several particulars
 >
+>
 > 1. in its entirety, and not only in part
-> 2. simultaneously, and not in a temporal succession, and
-> 3. it should constitute the substance of its particulars.[^note-7]
+> 1. simultaneously, and not in a temporal succession, and
+> 1. it should constitute the substance of its particulars.[^note-7]
 
 However, as Boethius argues, nothing in real existence can satisfy these conditions. The main points of his argument can be reconstructed as follows.
 
@@ -116,12 +117,14 @@ Another major issue connected to the doctrine of divine ideas, as should also be
 
 > **The Augustinian Argument for Illumination**.
 >
+>
 > 1. I can come to know from experience only something that can be found in experience [self-evident]
-> 2. Absolute unity cannot be found in experience [assumed]
-> 3. Therefore, I cannot come to know absolute unity from experience. [1,2]
-> 4. Whatever I know, but I cannot come to know from experience, I came to know from a source that is not in this world of experiences. [self-evident]
-> 5. I know absolute unity. [assumed]
-> 6. Therefore, I came to know absolute unity from a source that is not in this world of experiences. [3,4,5]
+> 1. Absolute unity cannot be found in experience [assumed]
+> 1. Therefore, I cannot come to know absolute unity from experience. [1,2]
+> 1. Whatever I know, but I cannot come to know from experience, I came to know from a source that is not in this world of experiences. [self-evident]
+> 1. I know absolute unity. [assumed]
+> 1. Therefore, I came to know absolute unity from a source that is not in this world of experiences. [3,4,5]
+>
 >
 > *Proof of 2*. Whatever can be found in experience is some material being, extended in space, and so it has to have a multitude of spatially distinct parts. Therefore, it is many in respect of those parts. But what is many in some respect is not one in that respect, and what is not one in some respect is not absolutely one. Therefore, nothing can be found in experience that is absolutely one, that is, nothing in experience is an absolute unity.
 >
@@ -135,14 +138,15 @@ On the basis of these and similar considerations, therefore, one may construct a
 
 > **An Aristotelian-Thomistic counterargument from abstraction**.
 >
+>
 > 1. I know from experience everything whose concept my active intellect is able to abstract from experience. [self-evident]
-> 2. But my active intellect is able to abstract from experience the concept of unity, since we all experience each singular thing as being one, distinct from another. [self-evident, common experience][^note-19]
-> 3. Therefore, I know unity from experience by abstraction. [1,2]
-> 4. Whenever I know something from experience by abstraction, I know both the thing whose concept is abstracted and its limiting conditions from which its concept is abstracted. [self-evident]
-> 5. Therefore, I know both unity and its limiting conditions from which its concept is abstracted. [3,4]
-> 6. But whenever I know something and its limiting conditions, and I can conceive of it without its limiting conditions (and this is precisely what happens in abstraction), I can conceive of its absolute, unlimited realization. [self-evident]
-> 7. Therefore, I can conceive of the absolute, unlimited realization of unity, based on the concept of unity I acquired from experience by abstraction. [5,6]
-> 8. Therefore, it is not necessary for me to have a preliminary knowledge of absolute unity before all experience, from a source other than this world of experiences. [7]
+> 1. But my active intellect is able to abstract from experience the concept of unity, since we all experience each singular thing as being one, distinct from another. [self-evident, common experience][^note-19]
+> 1. Therefore, I know unity from experience by abstraction. [1,2]
+> 1. Whenever I know something from experience by abstraction, I know both the thing whose concept is abstracted and its limiting conditions from which its concept is abstracted. [self-evident]
+> 1. Therefore, I know both unity and its limiting conditions from which its concept is abstracted. [3,4]
+> 1. But whenever I know something and its limiting conditions, and I can conceive of it without its limiting conditions (and this is precisely what happens in abstraction), I can conceive of its absolute, unlimited realization. [self-evident]
+> 1. Therefore, I can conceive of the absolute, unlimited realization of unity, based on the concept of unity I acquired from experience by abstraction. [5,6]
+> 1. Therefore, it is not necessary for me to have a preliminary knowledge of absolute unity before all experience, from a source other than this world of experiences. [7]
 
 To be sure, we should notice here that this argument *does* *not* *falsify* *the doctrine* of illumination. Provided it works, it only *invalidates* the Augustinian-Platonic *argument* for illumination. Furthermore, this is obviously not a sweeping, knock-down refutation of the idea that at least some of our concepts perhaps could not so simply be derived from experience by abstraction; in fact, in the particular case of unity, and in general, in connection with our transcendental notions (i.e., notions that apply in each Aristotelian category, so they *transcend* the limits of each one of them, such as the notions of *being*, *unity*, *goodness*, *truth*, etc.), even the otherwise consistently Aristotelian Aquinas would have a more complicated story to tell (see Klima 2000b)[^klima-2000b]. Nevertheless, although Aquinas would still leave some room for illumination in his epistemology, he would provide for illumination an entirely naturalistic interpretation, as far as the acquisition of our intellectual concepts of material things is concerned, by simply identifying it with the “intellectual light in us”, that is, the active intellect, which enables us to acquire these concepts from experience by abstraction.[^note-20] Duns Scotus, who opposed Aquinas on so many other points, takes basically the same stance on this issue. Other medieval theologians, especially such prominent “Augustinians” as Bonaventure, Matthew of Aquasparta, or Henry of Ghent, would provide greater room for illumination in the form of a direct, specific, supernatural influence needed for human intellectual cognition in this life besides the general divine cooperation needed for the workings of our natural powers, in particular, the abstractive function of the active intellect.[^note-21] But they would not regard illumination as supplanting, but rather as supplementing intellectual abstraction.
 
@@ -229,8 +233,8 @@ Although Platonism definitely survived throughout the Middle Ages (and beyond), 
 It was Abelard who first dealt with the problem of universals explicitly in this form. Having relatively easily disposed of putative universal forms as real entities corresponding to Boethius’ definition, in his *Logica Ingredientibus* he concludes that given Aristotle’s definition of universals in his *On Interpretation* as those things that can be predicated of several things, it is only universal *words* that can be regarded as really existing universals. However, since according to Aristotle’s account in the same work, words are meaningful in virtue of signifying concepts in the mind, Abelard soon arrives at the following questions:
 
 1. What is the *common cause* in accordance with which a common name is imposed?
-2. What is the understanding’s *common conception* of the likeness of things?
-3. Is a word called “common” on account of the common cause things agree in, or on account of the common conception, or on account of both together? [*Five Texts*, Spade 1994, p. 41 (88)]
+1. What is the understanding’s *common conception* of the likeness of things?
+1. Is a word called “common” on account of the common cause things agree in, or on account of the common conception, or on account of both together? [*Five Texts*, Spade 1994, p. 41 (88)]
 
 These questions open up a new chapter in the history of the problem of universals. For these questions add a new aspect to the bundle of the originally primarily ontological, epistemological, and theological questions constituting the problem, namely, they add a *semantic* aspect. On the Aristotelian conception of universals as universal *predicables*, there obviously *are* universals, namely, our universal words. But the universality of our words is clearly not dependent on the physical qualities of our articulate sounds, or of the various written marks indicating them, but on their representative function. So, to give an account of the universality of our universal words, we have to be able to tell in virtue of what they have this universal representative function, that is to say, we have to be able to assign a *common cause* by the recognition of which in terms of a *common concept* we can give a *common name* to a *potential infinity of individuals* belonging to the same kind.
 
@@ -350,7 +354,7 @@ These developments, therefore, also put an end to the specifically *medieval* pr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=universals-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/universals-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=universals-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/universals-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=universals-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/universals-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=universals-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/universals-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

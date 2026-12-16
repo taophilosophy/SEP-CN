@@ -148,7 +148,7 @@ Ockham thought that the causal power of a most specific natural kind (*infima sp
 
 [^giles-nd]: Giles of Rome. *Egidius super libros Posteriorum Aristotelis*. Venice: Bonetus Locatellus, 1488.
 
-[^de-1976]: _______. “*De medio demonstrationis*.” Ed. Jan Pinborg. *Miscellanea Mediaevalia* 10 (1976) 240-268.
+[^de-1976]: \_\_\_\_\_\_\_. “*De medio demonstrationis*.” Ed. Jan Pinborg. *Miscellanea Mediaevalia* 10 (1976) 240-268.
 
 [^grosseteste-1982]: Grosseteste, Robert. *Commentarius in Posteriorum Analyticorum libros*. Ed. Pietro Rossi. Florence: 1982. [A good critical edition.]
 

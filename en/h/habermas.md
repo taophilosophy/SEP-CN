@@ -67,9 +67,9 @@ At the time, Marxists criticized Habermas’s work both for abandoning central t
 Habermas’s mature work begins with *The Theory of Communicative Action* (1981 [1984a/1987]), the fruits of a long and difficult decade he spent at the Max Planck Institute in Starnberg (Müller-Doohm 2016: 214)[^müller-doohm-2016]. It is an ambitious and wide-ranging work, which provides a general framework within which several related research programs are arranged. It comprises:
 
 1. A sketch of a unified theory of meaning and action.
-2. A typological theory of social action.
-3. A social ontology.
-4. An outline of a critical social theory tied to (1)–(3).
+1. A typological theory of social action.
+1. A social ontology.
+1. An outline of a critical social theory tied to (1)–(3).
 
 This section will discuss these topics in turn.
 
@@ -78,8 +78,8 @@ This section will discuss these topics in turn.
 While the theory of communicative action is designed to answer questions in social theory, Habermas also considers it as a contribution to the theory of meaning (1984b: 604). There are three pillars to this theory:
 
 1. The first comes from Karl Bühler’s Organon Model of language according to which language is triadic, with three functions corresponding respectively to the objective world, the hearer, and the speaker (or the third, second and first person): a cognitive function, an appeal function, and an expressive function.
-2. The second pillar is speech-act theory, and in particular the idea of illocutionary force or meaning, which was developed by J. L. Austin and John Searle.
-3. The third pillar is “formal semantics”, the truth-conditional theory of meaning, and in particular Michael Dummett’s “verificationist” critique of it.
+1. The second pillar is speech-act theory, and in particular the idea of illocutionary force or meaning, which was developed by J. L. Austin and John Searle.
+1. The third pillar is “formal semantics”, the truth-conditional theory of meaning, and in particular Michael Dummett’s “verificationist” critique of it.
 
 These three pillars form the basis of what Habermas calls “formal pragmatics” or the pragmatic theory of meaning, the basic idea of which is that “We understand a speech-act when we know what makes it acceptable” (1984a: 297 hereafter TCAI): to understand what a speaker means the hearer has to have access to the reasons for the speaker’s utterance.
 
@@ -107,7 +107,7 @@ Habermas later makes a move that appears to address this problem without solving
 
 The pragmatic theory of meaning is intended to provide the theoretical framework for Habermas’s social theory, which consists of a typological theory of human action. Habermas offers a number of typologies. He distinguishes four different “models” of action: teleological action, subdivided into instrumental and strategic action; normatively regulated action; dramaturgical action; and communicative action (1981 [1984a: 85ff]). He later offers the following more rudimentary typology which divides action on the horizontal axis into success-oriented and consensus-oriented action, and on the vertical axis between “non-social (individual) and social action (1981 [1984a: 285]).
 
-<table> <tbody> <tr> <th colspan="2" rowspan="2">&nbsp;</th> <th colspan="2">Action Orientation</th> </tr> <tr> <th><em>Success</em></th> <th><em>Consensus</em></th> </tr> <tr> <th rowspan="2">Action Situation</th> <th><em>Non-Social</em></th> <td>Instrumental Action</td> <td>&#42; &#42; &#42;</td> </tr> <tr> <th><em>Social</em></th> <td>Strategic</td> <td>Communicative Action</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-med-dense centered inner-boxTH smaller"> <tbody> <tr> <th colspan="2" rowspan="2">&nbsp;</th> <th colspan="2">Action Orientation</th> </tr> <tr> <th><em>Success</em></th> <th><em>Consensus</em></th> </tr> <tr> <th rowspan="2">Action Situation</th> <th><em>Non-Social</em></th> <td>Instrumental Action</td> <td>&#42; &#42; &#42;</td> </tr> <tr> <th><em>Social</em></th> <td>Strategic</td> <td>Communicative Action</td> </tr> </tbody> </table>
 
 At the heart of this typology is the distinction between communicative action (rationality) on the one hand and instrumental and strategic action (rationality) on the other.
 
@@ -397,10 +397,10 @@ One difficulty facing Habermas is to square his claims that (a) democratic disco
 Habermas argues that, alongside the principle of democracy, what he calls a “logical genesis of rights” arises from the “interpenetration” of the legal form and the discourse principle (D) (1992b [1996b: 121]). The argument is hard to follow. It begins from the premises of (D) and the form of modern law, and assumes that the idea of legitimate law presupposes that of a legal subject qua bearer of rights, no matter what the content of those specific rights is. The conclusion to the argument is a system of rights, of five different kinds.
 
 1. Basic rights to the greatest possible measure of equal individual liberties.
-2. Basic rights to membership in a voluntary association of consociates under law.
-3. Basic rights to the actionability of rights arising from the legal protection of rights-holders.
-4. Basic rights to the equal opportunity to participate in the processes of political will formation and the production of legitimate law.
-5. Basic rights to living conditions that are socially, technologically, and ecologically safeguarded, insofar as this is necessary for citizens to exercise their civil rights 1–4 (1996b: 123–4).
+1. Basic rights to membership in a voluntary association of consociates under law.
+1. Basic rights to the actionability of rights arising from the legal protection of rights-holders.
+1. Basic rights to the equal opportunity to participate in the processes of political will formation and the production of legitimate law.
+1. Basic rights to living conditions that are socially, technologically, and ecologically safeguarded, insofar as this is necessary for citizens to exercise their civil rights 1–4 (1996b: 123–4).
 
 The first three rights are supposed to arise theoretically from the application of the discourse principle to the form of law. These are rights that citizens must grant to one another if they are “legitimately to regulate their living together by means of positive law” (1992b [1996b: 126; 82; 118]). The next two—political and social rights—are practical and material enabling conditions that ensure the effectiveness of the first three rights. The first three rights, Habermas claims, are not specific rights, but what he calls “unsaturated placeholders” for specific rights that have to “be interpreted and given concrete shape” by actual citizens in response to determinate historical conditions (1992b [1996b: 125–6]). This is crucial to Habermas’s theory, because it purports to reconstruct the ability of citizens, from their perspective, to reciprocally grant one another the rights necessary for their common existence as consociates under law. That’s why he claims that he, unlike Rawls, doesn’t design “the basic norms of a well-ordered society on the drafting table”, and then apply them to society (1990d [1994: 101]). In that sense, just as discourse ethics leaves the validation of moral norms to participants in discourse, the discourse theory of law and democracy has to leave the political process of establishing a system of rights up to citizens themselves as much as possible. This is the sense in which Habermas claims the discourse theory of democratic legitimacy is “strictly procedural” and more modest than “normative political theory” à la Rawls (Habermas 1995: 117 & 132; Rawls 1995: 175–177)[^rawls-1995]. For all that, unlike in discourse ethics where neither (U) nor (D) have the status of valid moral norms, Habermas nonetheless derives a system of rights that for all the world resembles T. H. Marshall’s Whiggish account of civic, political, and social rights, in his classic work of political sociology (Marshall 1950)[^marshall-1950].
 
@@ -565,7 +565,7 @@ Habermas’s theory has come in for criticism from all sides. On the one hand cr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=habermas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/habermas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=habermas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/habermas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=habermas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/habermas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=habermas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/habermas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -841,7 +841,7 @@ Habermas’s theory has come in for criticism from all sides. On the one hand cr
 
 [^audi-1997]: Audi, Robert and Nicholas Wolterstorff, 1997, *Religion in the Public Square: The Place of Religious Convictions in Political Debate*, (Point/Counterpoint), Lanham, MD: Rowman & Littlefield.
 
-[^baumeister-2007]: Baumeister, Andrea, 2007, “Diversity and Unity: The Problem with `Constitutional Patriotism’”, *European Journal of Political Theory*, 6(4): 483–503. doi:10.1177/1474885107080652
+[^baumeister-2007]: Baumeister, Andrea, 2007, “Diversity and Unity: The Problem with \`Constitutional Patriotism’”, *European Journal of Political Theory*, 6(4): 483–503. doi:10.1177/1474885107080652
 
 [^baurmann-1985]: Baurmann, Michael, 1985, “Understanding as an Aim and Aims of Understanding”, in *Social Action*, Gottfried Seebass and Raimo Tuomela (eds.), Dordrecht: Springer Netherlands, 187–196. doi:10.1007/978-94-009-5263-8_13
 

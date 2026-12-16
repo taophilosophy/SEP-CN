@@ -11,8 +11,8 @@ Kenneth Arrow’s “impossibility” theorem—the “general possibility” th
 Some of the trouble with social orderings is visible in a simple example. Say there are three alternatives $A$, $B$ and $C$ to choose among. There are three people 1, 2 and 3 whose preferences are to be taken into account, and each one ranks the alternatives from better to worse. The individual rankings happen to be:
 
 1. *ABC*
-2. *BCA*
-3. *CAB*
+1. *BCA*
+1. *CAB*
 
 That is, person 1 prefers $A$ to $B$, prefers $B$ to $C$, and prefers $A$ to $C$; person 2 prefers $B$ to $C$, and so on. Now, we might hope somehow to arrive at a single “social” ordering of the alternatives that combines the preferences of all three people. Then we could choose whichever alternative is, for them, together, best—or, if there is a tie for first place, we could choose some alternative that is as good as any other. Suppose, taking the alternatives pair by pair, we put the matter to a vote: we count one alternative as *socially preferred* to another if most voters prefer it. We determine in this way that $A$ is socially preferred to $B$, since two voters (1 and 3) prefer $A$ to $B$, but only one (voter 2) prefers $B$ to $A$. Similarly, $B$ is socially preferred to $C$. We might then expect that $A$ is socially preferred to $C$. By this reckoning, though, the social preference is just the other way around, since there are two voters who prefer $C$ to $A$. We do not have a social *ordering* of the alternatives at all. We have a *cycle*. Starting from any alternative, moving to a socially preferred one, and from there to the next, you will soon find yourself back where you started.[^note-1]
 
@@ -109,14 +109,14 @@ To illustrate, pick some person $d$, any one at all, and from each profile $\lan
 To state the last condition of Arrow’s theorem, another piece of shorthand is handy. For any given relation $R$, and any set $S$, let $R|S$ be the *restriction of* $R$ *to* $S$. It is that part of $R$ concerning just the elements of $S$.[^note-3] The *restriction of* $\langle R_{1}, \ldots, R_{n}\rangle$ *to* $S$, written $\langle R_{1}, \ldots, R_{n}\rangle|S$, is just $\langle R_{1}|S, \ldots, R_{n}|S\rangle$. Take for instance the profile from the paradox of voting in Section 1:
 
 1. *ABC*
-2. *BCA*
-3. *CAB*
+1. *BCA*
+1. *CAB*
 
 Its restriction to the set $\{A,C\}$ of alternatives is:
 
 1. *AC*
-2. *CA*
-3. *CA*
+1. *CA*
+1. *CA*
 
 Now the remaining condition can be stated:
 
@@ -125,8 +125,8 @@ Now the remaining condition can be stated:
 *I* says that whenever two profiles $\langle R_{i}\rangle$ and $\langle R^*_{i}\rangle$ are identical, as far as some alternatives $x$ and $y$ are concerned, so too must the social preference relations $f\langle R_{i}\rangle$ and $f\langle R^*_{i}\rangle$ be identical, as far as $x$ and $y$ are concerned. For example, consider the profile:
 
 1. *BAC*
-2. *CAB*
-3. *BCA*
+1. *CAB*
+1. *BCA*
 
 Its restriction to the pair {$A$,$C$} is identical to that of the profile of the paradox of voting. Suppose the domain of a social welfare function includes both of these profiles. Then, to satisfy *I*, it must derive from each one the same social preference among $A$ and $C$. The social preference among $A$ and $C$ is, in this sense, to be “independent” of anybody’s preferences among either of them and the remaining “irrelevant” alternative $B$. The same is to hold for any two profiles in the domain, and for any other pair taken from the set $X$ = {$A$, $B$, $C$} of all alternatives. Some voting methods do not satisfy *I* (see Section 5.2), but pairwise majority decision does. To see whether $x$ is socially preferred to $y$, by this method, you need look no further than the individual preferences among $x$ and $y$.
 
@@ -265,8 +265,8 @@ Sometimes, in the nature of the alternatives under consideration and how individ
 For a simple illustration, consider the following profile:
 
 1. *ABC*
-2. *ABC*
-3. *CBA*
+1. *ABC*
+1. *CBA*
 
 Here, two of the three people have the same strict preference ordering. Reckoning the collective preference by pairwise majority decision, it is easy to see that the result is the ordering of this majority: *ABC*. Consider now a domain made up entirely of such profiles, in which most of the three voters share the same strict preferences. On such a domain, pairwise majority decision always derives an ordering and so it satisfies *SO*. This social welfare function is nondictatorial as well provided the domain, though restricted, still retains a certain variety. In the above profile, voter $3$ strictly prefers $B$ to $A$. Both of the others strictly prefer $A$ to $B$, though, and that is the social preference: with this profile in the domain, $3$ is no dictator. Pairwise majority decision satisfies *D* if each of the voters disagrees in this way with both of the others, in some or other profile.[^note-10] It always satisfies *WP* and *I*. On such a domain, we have now seen, this aggregation procedure satisfies all of Arrow’s non-domain conditions. Such a domain is Arrow consistent.
 
@@ -293,7 +293,7 @@ Say the number of voters is odd. Now consider a single-peaked *domain*—one tha
 With an even number of voters, single peakedness does not ensure satisfaction of *SO*. For example, suppose there are just two voters and that their individual orderings are:
 
 1. *CAB*
-2. *BCA*
+1. *BCA*
 
 Pairwise majority decision derives from this profile a weak social preference for $A$ to $B$, since there is one who weakly prefers $A$ to $B$, and one who weakly prefers $B$ to $A$. Similarly, it derives a weak social preference for $B$ to $C$. Transitivity requires a weak social preference for $A$ to $C$, but there is none. On the contrary, there is a strict social preference for $C$ above $A$, since that is the unanimous preference of the voters. Still, this profile is single peaked with respect to the common ordering $BCA$:
 
@@ -328,16 +328,16 @@ Certain impossibility theorems that are closely related to Arrow’s have been t
 *Positional* voting methods take into account where the candidates come in the different individual orderings—whether it is first, or second, … or last. *Borda counting* is an important example. Named after Jean-Charles de Borda, a contemporary of Condorcet, it had already been proposed in the 13ᵗʰ Century by the pioneering writer and social theorist Ramon Lull. Nicholas of Cusa in the 15ᵗʰ Century recommended it for electing Holy Roman Emperors. Borda counting is used in some political elections and on many other occasions for voting, in clubs and other organizations. Consider the profile:
 
 1. *ABCD*
-2. *BACD*
-3. *BACD*
+1. *BACD*
+1. *BACD*
 
 Let each candidate receive four points for coming first in some voter’s ordering, three for coming second, two for a third place and a single point for coming last; the alternatives then are ordered by the total number of points they receive, from all the voters. The Borda count of $A$ is then 10 (or $4+3+3$) and that of $B$ is 11 $(3+4+4)$, so $B$ outranks $A$ in the social ordering. This method applies with the obvious adaptation to any election with a finite number of candidates.
 
 Now suppose voter $1$ moves $B$ from second place to last on his own list, and we have the profile:
 
 1. *ACDB*
-2. *BACD*
-3. *BACD*
+1. *BACD*
+1. *BACD*
 
 Then $B$ will receive just 9 points $(1+4+4)$. $A$ receives the same 10 as before, though, and now outranks $B$. This example illustrates two important points. First, Borda counting does not satisfy Arrow’s condition *I*, since while each voter’s ranking of $A$ with respect to $B$ is the same in the two profiles, the social ordering of this pair is different. Second, Borda counting provides opportunities for voters to manipulate the outcome of an election by strategic voting. If everybody’s preferences are as in the first profile, voter $1$ might do well to misrepresent his preferences by putting $B$ at the bottom of his list. In this way, he can promote his own favorite, $A$, to the top of the social ordering (he will get away with this, of course, only if the other voters do not see what he is up to and adjust their own rankings accordingly, by putting his favorite $A$ at the bottom). The susceptibility of Borda counting to strategic voting has long been known. When this was raised as an objection, Borda’s indignant response is said to have been that his scheme was intended for honest people. Lull and Nicholas of Cusa recommended, before voting by this method, earnest oaths to tell the truth and stripping oneself of all sins.
 
@@ -423,7 +423,7 @@ According to Popper (1963)[^popper-1963], some scientific theories, though false
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arrows-theorem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arrows-theorem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arrows-theorem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arrows-theorem/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arrows-theorem" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arrows-theorem/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arrows-theorem&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arrows-theorem/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

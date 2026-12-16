@@ -25,8 +25,8 @@ As we will see, the cases we wish to understand are highly variable: they, and t
 For some instance or form of art *A*:
 
 1. Properly appreciating *A* involves forming a mental state with a negative valence (*Appreciation Condition*)
-2. We do not take pleasure in forming a mental state with a negative valence (*Coordination Condition*)
-3. We take pleasure in properly appreciating *A* (*Response Condition*)
+1. We do not take pleasure in forming a mental state with a negative valence (*Coordination Condition*)
+1. We take pleasure in properly appreciating *A* (*Response Condition*)
 
 Although conditions 1–3 capture the structure of the puzzle, we should note that in the gloss on the paradox earlier, it was natural to refer to different kinds of attitudes being implicated beyond that of taking pleasure, viz, *desiring* and *valuing*. This reflects that there may be different formulations of the paradox employing reference to different attitudes—affective, conative, evaluative—which are taken to be central and in need of explanation.
 
@@ -260,7 +260,7 @@ For it is plausibly the case that in order to experientially *imagine* feeling s
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-of-tragedy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-of-tragedy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-of-tragedy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-of-tragedy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paradox-of-tragedy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paradox-of-tragedy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paradox-of-tragedy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/paradox-of-tragedy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -19,8 +19,8 @@ The last of the books, *The Aesthetic Point of View* (1982), is a collection of 
 In *Aesthetics*, Beardsley develops a philosophy of art that is sensitive to three things:
 
 1. art itself and people’s pre-philosophical interest in and opinions about art,
-2. critics’ pronouncements about art, and
-3. developments in philosophy, especially, though not exclusively, those in the analytic tradition.
+1. critics’ pronouncements about art, and
+1. developments in philosophy, especially, though not exclusively, those in the analytic tradition.
 
 More than anyone else, Beardsley took a love of the arts, independent of overarching philosophical commitments, seriously, and tried to make sense of it. Although he didn’t automatically defer to pre-reflective opinion about or interest in art, he, like Aristotle, thought they deserved respect and balked at any philosophy of art that didn’t make contact with them, or cavalierly dismissed or overrode them. His was a philosophy of art based on a love of the arts—that, and not a love of philosophy or any agenda, psychological, political, religious, philosophical, or otherwise. The copious examples and discussions of individual works of art in his writings illustrate as much, as do his philosophical arguments and conclusions. Much the same can be said of his concern with, and respect for, but far from automatic deference to, the remarks of art critics.
 
@@ -63,9 +63,9 @@ In effect, this is a form of linguistic phenomenalism, and commits Beardsley to 
 But it doesn’t. Not satisfied, Beardsley presses on to distinguish
 
 1. the artifact—the play itself, say, as written down—from
-2. a particular production of it—the Old Vic’s production, as opposed to the Marquette University theater department’s production—from
-3. a particular performance of it—last night’s performance in the Helfaer Theater—from
-4. a particular presentation of it—the play as it shows up in Peter Alelyunas’s experience of it, upon attending last night’s performance.
+1. a particular production of it—the Old Vic’s production, as opposed to the Marquette University theater department’s production—from
+1. a particular performance of it—last night’s performance in the Helfaer Theater—from
+1. a particular presentation of it—the play as it shows up in Peter Alelyunas’s experience of it, upon attending last night’s performance.
 
 The same distinctions hold across the arts, though differently in different arts, and somewhat more naturally in some than others. There is Beethoven’s *D Minor Symphony* (the artifact), a production of it (The Philadelphia Symphony Orchestra’s recording of it), a particular performance of it (my playing the recording last night, in my house), and particular presentations of it (mine and other people’s experiences of it last night, in my house). At least in many arts, a single artifact can have many productions; a single production can have many performances; and a single performance can give rise to many presentations. As Beardsley notes, these distinctions collapse to some extent in some of the arts, and would have to be stretched a bit to fit them all. In reading a poem silently, he says, the production is the presentation (and I would also think the performance); “in architecture, the architect’s plans are the artifact; the completed building is the production” (*Aesth:* 57–58) (and also presumably the performance); and in painting and sculpture, “the distinction between artifact and production almost disappears” (*Aesth:* 58) (with the performance presumably being identical with both).
 
@@ -92,12 +92,12 @@ If taken ontologically, on the other hand, the force of the claim is that a work
 Although Beardsley’s early views on ontology tended to either linguistic phenomenalism or unsystematic pluralism, there were hints, even at that time, of a simpler and more commonsensical view. That ontology can be seen lurking beneath the surface of his postulates of art criticism:
 
 1. The aesthetic object is a perceptual object; that is, it can have presentations.
-2. Presentations of the same aesthetic object may occur at different times and to different people.
-3. Two presentations of the same aesthetic object may differ from each other.
-4. The characteristics of an aesthetic object may not be exhaustively revealed in any particular presentation of it.
-5. A presentation may be veridical; that is, the characteristics of the presentation may correspond to the characteristics of the aesthetic object.
-6. A presentation may be illusory; that is, some of the characteristics of the presentation may fail to correspond to the characteristics of the aesthetic object.
-7. If two presentations of the same aesthetic object have incompatible characteristics, at least one of them is illusory. (*Aesth:* 46, 48)
+1. Presentations of the same aesthetic object may occur at different times and to different people.
+1. Two presentations of the same aesthetic object may differ from each other.
+1. The characteristics of an aesthetic object may not be exhaustively revealed in any particular presentation of it.
+1. A presentation may be veridical; that is, the characteristics of the presentation may correspond to the characteristics of the aesthetic object.
+1. A presentation may be illusory; that is, some of the characteristics of the presentation may fail to correspond to the characteristics of the aesthetic object.
+1. If two presentations of the same aesthetic object have incompatible characteristics, at least one of them is illusory. (*Aesth:* 46, 48)
 
 Taking “aesthetic object” to mean “work of art”, the underlying ontology isn’t a sense-datum ontology or a mixed-category ontology at all. Several of the postulates—2, 4, and 6; possibly 3 and 7—are in fact *prima facie* incompatible with a sense-datum ontology. Rather, what 1–7 strongly suggest is that a work of art is a physical object: it’s perceptible, publicly or inter-subjectively available in both time and space, can appear differently from different points of view and at different times, may not be exhaustively understood on any given occasion, has properties that may be correctly or incorrectly perceived, and is such that attributions to it obey the law of non-contradiction.
 
@@ -110,7 +110,7 @@ The materialism is non-reductive in that works of art have properties that phys
 Most philosophers would be dissatisfied with such a disjoint ontology, and Beardsley was no exception. There are basically two ways to avoid it:
 
 1. subsume physical objects under kinds;
-2. subsume kinds under physical objects.
+1. subsume kinds under physical objects.
 
 (A third possibility is to subsume both under a broader, inclusive category. Absent a relatively revisionist ontology, however, it’s hard to see what such a third category would be.) Both strategies involve assigning primacy to one of the categories, but each requires that that be done in a way that does justice to what we say and think about art.
 
@@ -137,8 +137,8 @@ As mentioned above, Beardsley “sedulously avoided” (*Aesth:* 59) the term �
 The genus of “aesthetic object” is *perceptual object.* What is its differentia? It’s not, Beardsley argues,
 
 1. a motive or intention, even an aesthetic motive or intention, that stands behind the creation of the object,
-2. an effect, even if an aesthetic effect, that the object produces in those who experience it, or
-3. an attitude, even if, again, an aesthetic attitude, that people bring to the object.
+1. an effect, even if an aesthetic effect, that the object produces in those who experience it, or
+1. an attitude, even if, again, an aesthetic attitude, that people bring to the object.
 
 What’s needed is objective differentia, not subjective ones like (a), (b), and (c). Such differentia could be of either of two sorts. First, it could express the characteristics of perceptual objects that all and only aesthetic objects have. This, Beardsley thinks, can’t be done until a great deal of knowledge of aesthetic objects and the philosophy of art is at hand; and it isn’t. Second, an objective definition could proceed by first dividing up aesthetic objects into classes according to their sensory fields—as seen, heard, felt, and so on—and then, within each field, determining what objective characteristics distinguish aesthetic objects from other perceptual objects.
 
@@ -321,8 +321,8 @@ As an example, Beardsley cites a line from a poem written in 1744, “He raised 
 This argument is highly doubtful. Just as the doings of the homosexual community in the 1970s, and the terminology that such doings introduced, don’t mean that the line “Now we don our gay apparel” has acquired a new meaning in the Christmas carol, a call to dressing in drag, so the doings of the oil industry in the twentieth century, and the terminology surrounding petrochemical products that such doings introduced, don’t mean that the line “He raised his plastic arm” has acquired a new meaning in the poem, a meaning having to do with the movement of a prosthetic limb. Newer meanings of a term, distant from original meanings and far removed in time, are utterly irrelevant to the meaning of a line written long ago. In effect, the principle of interpretation underlying Beardsley’s argument, that new meanings of a term are relevant to the interpretation of older texts in which it occurs,
 
 1. underwrites unbridled anachronism,
-2. entails ever changing but correct interpretation—that is, no stable textual meaning—and
-3. seriously threatens the autonomy of the text and, by extension, the autonomy of all works of art.
+1. entails ever changing but correct interpretation—that is, no stable textual meaning—and
+1. seriously threatens the autonomy of the text and, by extension, the autonomy of all works of art.
 
 Although Beardsley might regard (a) as an acceptable consequence of his argument, at least if “unbridled anachronism” were replaced with a less loaded term, he’d undoubtedly be unhappy with (b) and (c). (b) challenges the objectivity of criticism, something that he’s at pains to establish, and (c) endangers his comprehensive outlook on art and art criticism. Perhaps that’s why he later seems to have renounced the argument, even if only implicitly (cf. *Aesth:* li).
 
@@ -643,7 +643,7 @@ This article has concentrated on only a few of the many topics that Beardsley wr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beardsley-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/beardsley-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=beardsley-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/beardsley-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=beardsley-aesthetics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/beardsley-aesthetics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=beardsley-aesthetics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/beardsley-aesthetics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

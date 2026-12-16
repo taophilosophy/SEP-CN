@@ -306,8 +306,8 @@ What arguments might be given for whether the one whole or some of its many prop
 It is perhaps best to begin from the idea that common sense might favor priority pluralism, as these considerations are historically important (perhaps due in part to the historical conflation of priority monism with existence monism), and linger as something like a reflex response to priority monism in the contemporary literature. So *the argument from commonsense*, which is an argument for priority pluralism, may be posed as follows:
 
 1. Commonsense holds that part is prior to whole.
-2. If commonsense holds that part is prior to whole, then there is reason for thinking that part is prior to whole.
-3. There is reason for thinking that part is prior to whole.
+1. If commonsense holds that part is prior to whole, then there is reason for thinking that part is prior to whole.
+1. There is reason for thinking that part is prior to whole.
 
 The argument is obviously valid, so the only remaining questions concern the truth of the premises 8 and 9.
 
@@ -336,8 +336,8 @@ In any case, as to 9, it is not obvious that commonsense is entitled to much of 
 A second argument to consider is *the argument from quantum emergence* (Schaffer 2010a: §2.2; see also Ismael and Schaffer forthcoming)[^schaffer-2010a]. This argument, which is an argument for priority monism by way of quantum mechanics, may be posed as follows:
 
 1. The whole possesses emergent properties (due to quantum entanglement).
-2. If the whole possesses emergent properties, then whole is prior to part.
-3. Whole is prior to part.
+1. If the whole possesses emergent properties, then whole is prior to part.
+1. Whole is prior to part.
 
 The argument is obviously valid, so the only remaining questions concern the truth of the premises 11 and 12.
 
@@ -390,8 +390,8 @@ and then go on (1999: 5) to speak of “a seamlessly interconnected whole called
 A third argument to consider is *the argument from gunk* (Schaffer 2010a: §2.4)[^schaffer-2010a], where “gunk” is something every part of which has proper parts, and so is lacking any ultimate parts. This argument, which is an argument for priority monism by way of principles of modality, may be posed as follows:
 
 1. Either the ultimate parts must be basic at all worlds, or the ultimate whole must be basic at all worlds.
-2. There are gunky worlds without ultimate parts (and hence no ultimate parts to be basic at those worlds).
-3. The ultimate whole must be basic at all worlds.
+1. There are gunky worlds without ultimate parts (and hence no ultimate parts to be basic at those worlds).
+1. The ultimate whole must be basic at all worlds.
 
 The argument is obviously valid, so the only remaining questions concern the truth of the premises 14 and 15.
 
@@ -414,9 +414,9 @@ But the priority monist can point to some crucial differences between gunk and j
 A fourth argument to consider is *the argument from heterogeneity*. This argument, which is an argument for priority pluralism, may be posed as follows:
 
 1. Fundamental entities must be homogeneous.
-2. If the whole world were fundamental, then the whole world would be homogeneous.
-3. The whole world is not homogeneous.
-4. The whole world is not fundamental.
+1. If the whole world were fundamental, then the whole world would be homogeneous.
+1. The whole world is not homogeneous.
+1. The whole world is not fundamental.
 
 The argument is obviously valid, so the only remaining questions concern the truth of the premises 17–19.[^note-49]
 
@@ -451,9 +451,9 @@ Perhaps there is a better way to defend 17, and perhaps there are problems with 
 A fifth argument to consider—drawn from Sider (2007b: §4)—is *the argument from intrinsicness*.[^note-56] This argument, which is an argument against priority monism, turns on the idea that the best analyses of intrinsicness presuppose the fundamentality of parts, and may be posed as follows:
 
 1. There are real differences between the intrinsic and the extrinsic properties of subcosmic objects.
-2. If there are real differences between the intrinsic and the extrinsic properties of subcosmic objects, then subcosmic objects must bear fundamental properties.
-3. If subcosmic objects bear fundamental properties, then priority monism is false.
-4. Priority monism is false.
+1. If there are real differences between the intrinsic and the extrinsic properties of subcosmic objects, then subcosmic objects must bear fundamental properties.
+1. If subcosmic objects bear fundamental properties, then priority monism is false.
+1. Priority monism is false.
 
 The argument is evidently valid, so the only remaining questions concern the truth of the premises 21–23.
 
@@ -492,7 +492,7 @@ A sixth argument to consider—drawn in part from Schaffer 2010b—is *the argum
 Given 25, the priority pluralist may try to argue from the right bijunct to priority pluralism, and the priority monist may try to argue from the denial of the right bijunct to the denial of priority pluralism (which still leaves open priority nihilism, but at least eliminates the more popular competitor). So the argument continues:
 
 1. There are (/are not) multiple concreta that are open to free recombination.
-2. Priority pluralism holds (/does not hold).
+1. Priority pluralism holds (/does not hold).
 
 Obviously the priority pluralist who runs this argument will run 26 and 27 as stated, while the monist (or nihilist) will run their parenthetical variants.
 
@@ -511,8 +511,8 @@ The argument from combinatorial constraints may be connected to the classic moni
 A seventh argument to consider—drawn from Schaffer 2013—is *the argument from nomic integrity*. This argument notes that the world is a single integrated causal system, and uses that observation to argue for priority monism as follows:
 
 1. Basic objects evolve by the fundamental laws.
-2. The cosmos is the one and only thing which evolves by the fundamental laws.
-3. The cosmos is the one and only basic object.
+1. The cosmos is the one and only thing which evolves by the fundamental laws.
+1. The cosmos is the one and only basic object.
 
 The core idea is that our fundamental laws of nature govern the temporal evolution of the cosmos as a whole, applying at most approximately and derivatively to any merely partial subsystem, such that “the cosmos ticks like a single clockwork” and “reality acts as one” (Schaffer 2013: 67)[^schaffer-2013]. As Ellis (2001: 249) says:
 
@@ -537,10 +537,10 @@ The main options for the priority monist seem to be denying the modalized versio
 There are further arguments to consider against priority monism, which use modal cut and paste principles to either paste our cosmos into a bigger world, or cut parts of our cosmos to make a smaller world. Here is a way to run *the pasting argument*:
 
 1. If priority monism is true, then priority monism is necessarily true.
-2. Fundamentality is an intrinsic property that does not differ among duplicates.
-3. It is possible that a duplicate of our cosmos could be embedded as a proper part of a larger cosmos.
-4. If priority monism is necessarily true then fundamentality is not an intrinsic property and does differ among duplicates.
-5. Priority monism is not true.
+1. Fundamentality is an intrinsic property that does not differ among duplicates.
+1. It is possible that a duplicate of our cosmos could be embedded as a proper part of a larger cosmos.
+1. If priority monism is necessarily true then fundamentality is not an intrinsic property and does differ among duplicates.
+1. Priority monism is not true.
 
 The core idea is that it is possible that a duplicate of our cosmos Cos could be embedded in a still larger world $w^+$. If priority monism is necessary then it holds at $w^+$ so Cos (being a mere proper part of $w^+$ is not fundamental at $w^+$. But if Cos is not fundamental at $w^+$, and fundamentality never differs between duplicates then the cosmos is not actually fundamental at our world, since it has a non-fundamental duplicate at $w^+$.
 
@@ -549,9 +549,9 @@ The priority monist could deny 31, but that presumably means abandoning the argu
 A related argument is *the cutting argument*, from Steinberg (2015: 2026; see also Benocci 2017 and Calosi forthcoming)[^benocci-2017], which uses the idea of cutting out parts of our cosmos to make a smaller world. The argument may be phrased as:
 
 1. Priority is an internal relation.
-2. If priority monism is true, then priority monism is necessarily true.
-3. Any object and its parts could be an entire world.
-4. Some parts are prior to wholes.
+1. If priority monism is true, then priority monism is necessarily true.
+1. Any object and its parts could be an entire world.
+1. Some parts are prior to wholes.
 
 The guiding idea here is to use 36, 38, and 39 to show that monism is possibly false, by finding a whole whose parts are prior to it, and then cutting away the rest to leave a world whose parts remain prior to it.
 
@@ -575,7 +575,7 @@ Obviously there is a great deal more that could be said, but overall it is perha
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/monism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/monism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

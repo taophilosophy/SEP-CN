@@ -39,8 +39,8 @@ Identifying meaning with the beliefs associated with a word or its inferential/f
 Such fine-grained conceptions of meaning are often motivated by the thought that only holistically structured meanings that were so tied to our beliefs or to the inferences that we were disposed to make could adequately serve the purposes of psychological explanation (either to deal with Frege-cases (Bilgrami 1992, 1998)[^bilgrami-1992][^bilgrami-1998], to match the fact that understanding itself is holistic (Brandom 2011: 24; Heal 1994)[^brandom-2011][^heal-1994], or to just specify an internalistically determined “narrow” content (Block 1995)[^block-1995]).[^note-5] Most such arguments crucially rely on a sub-argument with something like the following general form:
 
 1. Some of an expression’s inferential properties must be part of its meaning.
-2. If some of an expression’s inferential properties are part of its meaning, then they all are.
-3. So, all of the inferential properties of an expression are part of its meaning.[^note-6]
+1. If some of an expression’s inferential properties are part of its meaning, then they all are.
+1. So, all of the inferential properties of an expression are part of its meaning.[^note-6]
 
 Semantic atomists usually deny the first premise of this argument, and semantic molecularists deny the second, and so “indirect” arguments for meaning holism usually take the form of arguing against atomism and molecularism.
 
@@ -77,8 +77,8 @@ The most common objections to meaning holism relate to three topics: composition
 An initial problem with meaning holism is that it seems to conflict with the presumed compositionality of language (Fodor & Lepore 2002)[^fodor-2002]. Semantics is supposed to explain, among other things, how the meanings of sentences and complex terms are a function of the meanings of their parts, and meaning holism appears to stand in the way of such an approach. If meaning were, say, inferential role, then the inferential role of, for instance, “pet fish” would follow from the inferential roles of “pet” and “fish”, but while one can typically infer “weighs less than three ounces” from “is a pet fish”, this inference follows neither from “is a pet” or “is a fish” nor from a combination of those two sets of inferences. In short, critics of holism can argue:
 
 1. Meanings are compositional
-2. but inferential roles (or any other holistic meaning) are not compositional.
-3. so meanings can’t be inferential roles. (Fodor and Lepore 1991)[^fodor-1991]
+1. but inferential roles (or any other holistic meaning) are not compositional.
+1. so meanings can’t be inferential roles. (Fodor and Lepore 1991)[^fodor-1991]
 
 Holists have a number of responses to this argument.
 
@@ -180,7 +180,7 @@ Meaning holism thus comes with a number of costs (particularly relating to insta
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meaning-holism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/meaning-holism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=meaning-holism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/meaning-holism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=meaning-holism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/meaning-holism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=meaning-holism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/meaning-holism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

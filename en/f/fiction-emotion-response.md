@@ -107,8 +107,8 @@ The nature of the mental architecture for imaginary and fictional contexts groun
 The wording of the paradox reveals an adherence to a belief-based theory of emotions. One version of the paradox states:
 
 1. We have genuine emotions about fiction all the time.
-2. We do not believe that fictional characters exist.
-3. We can only have genuine emotions about things we believe to exist.
+1. We do not believe that fictional characters exist.
+1. We can only have genuine emotions about things we believe to exist.
 
 Different authors word the three propositions slightly differently—and, indeed, this formulation is not found in Radford’s original 1975 piece—but the tension between belief and fiction is the same across versions. The paradox is intended to capture a very natural thought concerning our emotions: if we know that we are engaged with a work of fiction, we should not have the emotionally relevant belief. No emotion *should* arise. Nevertheless, we have emotional experiences about fiction all the time, whether these are genuine emotions or not.
 
@@ -155,7 +155,7 @@ Few contemporary philosophers opt to eliminate the second proposition of the par
 While it’s certainly true that we sometimes become very *absorbed* in fiction, it is a genuine question whether we forget or are tricked into believing that fictional characters and events exist. Some contemporary philosophers have followed this line of thought and argued for some kind of illusion theory about fiction (see Quilty Dunn 2015; Kivy 2011)[^kivy-2011]. We know that the objects in fictional films are nonexistent, just like we know that a magician’s “magic” isn’t real. The question is whether we can be tricked, perhaps momentarily, into believing otherwise. Noël Carroll (Carroll 2008)[^carroll-2008] characterizes this challenge as *the illusion thesis*: we fall prey to some kind of illusion during our engagements with fiction. So far, we have been discussing one type of illusion, concerning belief. Carroll characterizes *two* types of illusions:
 
 1. The Cognitive Illusion Thesis: one might come to believe that fictional events or characters actually occur or exist.
-2. The Perceptual Illusion Thesis: we are committed to the existence of the represented fictional objects on a perceptual level.
+1. The Perceptual Illusion Thesis: we are committed to the existence of the represented fictional objects on a perceptual level.
 
 Different artistic media may commit us to one or both of these illusions. For example, reading a novel might subject one to a cognitive illusion, but not a perceptual illusion. Perceptual illusions generally apply to visual fiction, although we can imagine someone listening to an audiobook in her car falling prey to the perceptual illusion that the fictional person being narrated is an actual person. Moreover, while neither of these theses addresses emotional responses *per se*, we can think of a similar type of argument in which emotions about fiction are illusory, like the phantom limb pain phenomenon or the rubber hand illusion (Richardson 2009; de Vignemont 2007)[^richardson-2009].
 
@@ -251,7 +251,7 @@ Further reading: Bantinaki 2012; Contesi 2016; Gaut 1993; Friend 2007; Schwarz 2
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fiction-emotion-response" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fiction-emotion-response/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fiction-emotion-response&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fiction-emotion-response/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fiction-emotion-response" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fiction-emotion-response/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fiction-emotion-response&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fiction-emotion-response/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

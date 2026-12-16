@@ -4,7 +4,7 @@
 
 *Cook, Roy*
 
-Friedrich Ludwig Gottlob Frege (b. 1848, d. 1925) is often credited with inventing modern quantificational logic in his *Begriffsschrift*. While there has been some controversy over exactly what was novel with Frege, and what can be found in the work of contemporaries such as George Boole, Augustus DeMorgan, Ernst Schröder, Charles Sanders Peirce, and John Venn (see, e.g., Putnam 1982 or Boolos 1994 for accounts that resist the tendency to attribute *all* of modern logic to Frege, and also the entry on [the algebra of logic tradition](../a/algebra-logic-tradition.md)), there is no doubt that Frege’s work—especially as championed by Bertrand Russell and Ludwig Wittgenstein—had a huge influence on how philosophical and mathematical logic progressed.
+Friedrich Ludwig Gottlob Frege (b. 1848, d. 1925) is often credited with inventing modern quantificational logic in his *Begriffsschrift*. While there has been some controversy over exactly what was novel with Frege, and what can be found in the work of contemporaries such as George Boole, Augustus DeMorgan, Ernst Schröder, Charles Sanders Peirce, and John Venn (see, e.g., Putnam 1982 or Boolos 1994 for accounts that resist the tendency to attribute *all* of modern logic to Frege, and also the entry on [the algebra of logic tradition](../a/algebra-logic-tradition.md))[^boolos-1994][^putnam-1982], there is no doubt that Frege’s work—especially as championed by Bertrand Russell and Ludwig Wittgenstein—had a huge influence on how philosophical and mathematical logic progressed.
 
 While this entry is intended to provide the reader with an overview of Frege’s logical systems as presented in *Begriffsschrift* and *Grundgesetze*, it is not intended to be a guide to translating Frege’s logical systems into modern notation, hence there is very little modern notation in what follows. Despite the common approach of “investigating” various aspects of Frege’s logic and his logicist program via a translation of his axioms and theorems into modern notation, such an approach can often lead to misunderstandings of Frege’s actual views, since his own notation (in both logical systems) differs in significant ways from modern first- and higher-order quantificational logic. As a result, anyone who is interested in understanding Frege’s logical and philosophical views on their own terms needs to examine those views in their native habitat—the logics and formal languages of *Begriffsschrift* and *Grundgesetze*—and as a result, needs to become fluent in working with Frege’s notation, deductive systems, etc., directly. This entry is, amongst other things, intended as a means to begin that journey.
 
@@ -108,10 +108,12 @@ Next up is the conditional stroke. In *Begriffsschrift* Frege explains the condi
 
 > If $A$ and $B$ denote judgeable contents (§2), then there are the following four possibilities:
 >
+>
 > 1. $A$ is affirmed and $B$ is affirmed;
-> 2. $A$ is affirmed and $B$ is denied;
-> 3. $A$ is denied and $B$ is affirmed;
-> 4. $A$ is denied and $B$ is denied.
+> 1. $A$ is affirmed and $B$ is denied;
+> 1. $A$ is denied and $B$ is affirmed;
+> 1. $A$ is denied and $B$ is denied.
+>
 >
 > ![judgement conditional term B term A.](../assets/frege-logic/sec2-1-A.svg)
 >
@@ -618,9 +620,9 @@ Frege introduces a rule of inference that allows one to move from the first form
 Now that we have considered what we might naturally (although, as we have already noted, rather anachronistically) consider to be the propositional fragment of the logic of *Grundgesetze*, we need to return to the horizontal stroke. Frege suggests that the negation stroke, the conditional stroke, and the judgement stroke can be understood as consisting merely of the actual vertical “strokes” or lines involved in their formalization, with the attached horizontal portions of their notation understood as separate occurrences of the horizontal (see (1893/1903: §5, §6, and §12). As a result, for any name “$\Delta$”, all of:
 
 1. ![not](../assets/frege-logic/inline-not.svg) $\Delta$,
-2. ![not](../assets/frege-logic/inline-not.svg) ( ![circumstance](../assets/frege-logic/inline-circumstance.svg) $\Delta$),
-3. ![circumstance](../assets/frege-logic/inline-circumstance.svg) ( ![not](../assets/frege-logic/inline-not.svg) $\Delta$), and
-4. ![circumstance](../assets/frege-logic/inline-circumstance.svg) ( ![not](../assets/frege-logic/inline-not.svg) ( ![circumstance](../assets/frege-logic/inline-circumstance.svg) $\Delta$))
+1. ![not](../assets/frege-logic/inline-not.svg) ( ![circumstance](../assets/frege-logic/inline-circumstance.svg) $\Delta$),
+1. ![circumstance](../assets/frege-logic/inline-circumstance.svg) ( ![not](../assets/frege-logic/inline-not.svg) $\Delta$), and
+1. ![circumstance](../assets/frege-logic/inline-circumstance.svg) ( ![not](../assets/frege-logic/inline-not.svg) ( ![circumstance](../assets/frege-logic/inline-circumstance.svg) $\Delta$))
 
 name the same truth-value (1893/1903: §6), and, for any names “$\Delta$” and “*Γ*”, all of:
 
@@ -714,16 +716,16 @@ Frege includes no restriction that “$\Phi(\xi)$” must be the name of a conce
 
 In the logic of *Grundgesetze*, the concavity, like the negation stroke and the conditional stroke, “fuses” with horizontals. In other words, all of the following name the same truth-value (i.e., are equivalent):
 
-1. ![ all gothic a term \Phi(gothic a)](../assets/frege-logic/sec-3-1-Oc1.svg) ,
-2. ![circumstance (all gothic a term \Phi(gothic a))](../assets/frege-logic/sec-3-1-Oc2.svg) ,
-3. ![ all gothic a term (circumstance \Phi(gothic a))](../assets/frege-logic/sec-3-1-Oc3.svg) , and
-4. ![circumstance (all gothic a term (circumstance \Phi(gothic a)))](../assets/frege-logic/sec-3-1-Oc4.svg)
+1. ![all gothic a term \Phi(gothic a)](../assets/frege-logic/sec-3-1-Oc1.svg) ,
+1. ![circumstance (all gothic a term \Phi(gothic a))](../assets/frege-logic/sec-3-1-Oc2.svg) ,
+1. ![all gothic a term (circumstance \Phi(gothic a))](../assets/frege-logic/sec-3-1-Oc3.svg) , and
+1. ![circumstance (all gothic a term (circumstance \Phi(gothic a)))](../assets/frege-logic/sec-3-1-Oc4.svg)
 
 and Frege also allows the fusing or un-fusing of horizontals connected to the concavity to be carried out without comment within derivations (1893/1903: §8).
 
 Frege explicitly introduces notation for second-order quantification via the concavity, using the now-familiar method: identifying which (in this case third-level) function such a quantifier names. If “$\mathcal{F}_\beta$” is a second-level function name (and where the subscripted occurrence of “*β*” binds object-level occurrences of “*β*” that occur in the argument to which “$\mathcal{F}_\beta$” is applied), then:
 
-![all gothic f term \mathcal{F}_\beta(gothic f (\beta))](../assets/frege-logic/sec-3-1-P.svg)
+![all gothic f term \mathcal{F}\_\beta(gothic f (\beta))](../assets/frege-logic/sec-3-1-P.svg)
 
 names the truth-value of the claim that, for every first-level function $\Phi(\xi)$, the result of applying the function named by “$\mathcal{F}_\beta$” to $\Phi(\xi)$ is the True (1893/1903: §24). Thus, unlike the logic of *Begriffsschrift*, the logic of *Grundgesetze* involves distinct quantifiers for first- and second-order quantification, rather then merely introducing a single quantifier that sometimes ranges over functions and at other times ranges over the arguments of those functions depending on context.
 
@@ -833,7 +835,7 @@ Frege also allows both second- and third-order quantification to be expressed vi
 
 is a correct *Grundgesetze* proposition if and only if, for any first-level function $f$, the result of applying $f$ to the object named by “$\Delta$” is the True. Likewise, if “$\Phi(\zeta)$” is a first-level function name, then:
 
-![judgement M_\beta(\Phi(\beta))](../assets/frege-logic/sec-3-2-E2.svg)
+![judgement M\_\beta(\Phi(\beta))](../assets/frege-logic/sec-3-2-E2.svg)
 
 is a correct *Grundgesetze* proposition if and only if, for every second-level function $\mathcal{F}$, the result of applying $\mathcal{F}$ to the function named by “$\Phi(\xi)$” is the True (1893/1903: §25). Although Frege does explicitly provide treatment of third-order quantification via the Roman generality device (unlike his treatment of the concavity, which is limited to first- and second-order), he does not provide any notation for fourth- or higher-order quantification of either sort.
 
@@ -871,11 +873,11 @@ The need for double value-ranges provides one very practical explanation for the
 
 Frege only defines value-ranges for first-level functions. Of course, he could have extended the notion in order to obtain object-level analogues of second- and third-level functions directly. But there is no need, since we can “reduce” second- and higher-level functions to first-level functions via repeated applications of the value-range operator on first-level functions. For example, given a second-level concept name “$\mathcal{F}_\beta$” mapping first-level functions to truth-values, we can construct an object-level analogue by first constructing the name of the concept that holds of an object if and only if that object is the value-range of a first-level function that the concept named by “$\mathcal{F}_\beta$” maps to the True:
 
-![not all gothic f conditional {term \xi = ἐ(f(\varepsilon))} {not term \mathcal{F}_\beta(f(\beta))}](../assets/frege-logic/sec-3-2-G.svg)
+![not all gothic f conditional {term \xi = ἐ(f(\varepsilon))} {not term \mathcal{F}\_\beta(f(\beta))}](../assets/frege-logic/sec-3-2-G.svg)
 
 The object-level analogue of the second-level concept named by “$\mathcal{F}_\beta$” is then the value-range of this first-level concept:
 
-![ἀ (not all gothic f conditional {term \alpha= ἐ(f(\varepsilon))} {not term \mathcal{F}_\beta(f(\beta))})](../assets/frege-logic/sec-3-2-H.svg)
+![ἀ (not all gothic f conditional {term \alpha= ἐ(f(\varepsilon))} {not term \mathcal{F}\_\beta(f(\beta))})](../assets/frege-logic/sec-3-2-H.svg)
 
 This maneuver is quite general. Any time one might, within *Grundgesetze*, desire an object-level analogue of a second- or third-level function, one can use this trick to construct such an object.
 
@@ -889,15 +891,17 @@ The final primitive notation of the logic of *Grundgesetze* is the *backslash*. 
 >
 > with the specification to distinguish two cases:
 >
+>
 > 1. if, for the argument, there is an object $\Delta$ such that $ἐ(\Delta = \varepsilon)$ is the argument, then the value of the function $\backslash\xi$ is to be $\Delta$ itself.
-> 2. if, for the argument, there is no object $\Delta$ such that $ἐ(\Delta = \varepsilon)$ is the argument, then the argument itself is to be the value of the function $\backslash\xi$.
+> 1. if, for the argument, there is no object $\Delta$ such that $ἐ(\Delta = \varepsilon)$ is the argument, then the argument itself is to be the value of the function $\backslash\xi$.
+>
 >
 > (1893/1903: §11)
 
 A bit of terminology is helpful: Given any proper name “$\Delta$”, let us call the object named by “$ἐ(\Delta = \varepsilon)$” the *singleton-extension* of the object named by “$\Delta$”. Then:
 
 1. “$\backslash\Gamma$” is co-referential with “$\Delta$” if “*Γ*” names the singleton-extension of the object named by “$\Delta$”
-2. “$\backslash\Gamma$” is co-referential with “*Γ*” otherwise.
+1. “$\backslash\Gamma$” is co-referential with “*Γ*” otherwise.
 
 Put even more simply, the backslash is a “singleton-stripping” device.
 
@@ -953,7 +957,7 @@ and combine these, using *modus ponens*, to conclude “ ![judgement](../assets/
 
 The second-order version of Basic Law II is called Basic Law IIb:
 
-![judgement conditional {all gothic f term M_\beta(gothic f(\beta))} {term M_\beta(f(\beta))}](../assets/frege-logic/sec-3-3-C1.svg)
+![judgement conditional {all gothic f term M\_\beta(gothic f(\beta))} {term M\_\beta(f(\beta))}](../assets/frege-logic/sec-3-3-C1.svg)
 
 Basic Law IIb (1893/1903: §25)
 
@@ -1237,7 +1241,7 @@ This concludes our survey of the logical systems found in Frege’s *Begriffssch
 
 ## Academic Tools
 
-> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=frege-logic&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/frege-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=frege-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/frege-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=frege-logic&amp;redirect=True" target="other">Look up this entry topic</a> at the <a href="https://www.inphoproject.org/" target="other">Internet Philosophy Ontology Project</a> (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/frege-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

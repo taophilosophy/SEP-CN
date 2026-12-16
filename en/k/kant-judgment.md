@@ -94,10 +94,11 @@ Kant’s table of judgments lays out a (putatively) exhaustive list of the diffe
 
 > *Table of Judgments*
 >
+>
 > 1. Quantity of Judgments: Universal, Particular, Singular.
-> 2. Quality: Affirmative, Negative, Infinite
-> 3. Relation: Categorical, Hypothetical, Disjunctive
-> 4. Modality: Problematic, Assertoric, Apodictic (A70/B95)
+> 1. Quality: Affirmative, Negative, Infinite
+> 1. Relation: Categorical, Hypothetical, Disjunctive
+> 1. Modality: Problematic, Assertoric, Apodictic (A70/B95)
 
 Consistently with Kant’s “privileging of predication,” it is arguable that his logical forms are all either modifications or else truth-functional compounds of simple monadic (i.e.,1-place) categorical (i.e., subject-predicate) propositions of the general form “*Fs* are *Gs*.”
 
@@ -213,7 +214,7 @@ As we have seen in Sections 4.1 to 4.3, Kant’s theory of judgment leads to at 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-judgment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-judgment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-judgment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/kant-judgment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-judgment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-judgment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-judgment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/kant-judgment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

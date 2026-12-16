@@ -39,21 +39,21 @@ Du Châtelet's starting point—her first chapter of the *Foundations*—is also
 There are a number of different ways of articulating the PC, including the following.[^note-3]
 
 1. *A* is *A*, and cannot be ~*A*.
-2. For any proposition *P*, it is not the case that *P* is both true and false.
-3. For any proposition *P*, *P* is either true or false.
-4. For any proposition *P*, if *P* is false, then ~*P* is true.
-5. For any proposition *P*, if *P* implies a contradiction, then *P* is false.
-6. For any proposition *P*, if *P* is or is reducible to an identical proposition, then *P* is true.
+1. For any proposition *P*, it is not the case that *P* is both true and false.
+1. For any proposition *P*, *P* is either true or false.
+1. For any proposition *P*, if *P* is false, then ~*P* is true.
+1. For any proposition *P*, if *P* implies a contradiction, then *P* is false.
+1. For any proposition *P*, if *P* is or is reducible to an identical proposition, then *P* is true.
 
 (1) equates the PC with the Principle of Identity. (3) through (5) bring together the Law of Non-Contradiction (hereafter LNC) and the Law of the Excluded Middle (hereafter LEM) within the PC. These versions of the PC rely upon opposition based in *contradictories*. That is, P and ~P are mutually inconsistent and cannot be both true (LNC), and they are mutually exhaustive (LEM). (6) relies upon the LNC only, and not the LEM. This formulation of the PC, that is, relies upon opposition based in *contraries*. For example, “P is happy”, and “P is sad” are contraries and thus mutually inconsistent and cannot both be true (LNC). But they are not mutually exhaustive, because they both can be *false* (and thus, the LEM does not hold in these cases). The PC can be intended as a logical, ontological or psychological principle. As a logical principle, the PC is about opposite *assertions*. As an ontological principle, the PC is about *properties* in a *subject*. As a psychological principle, the PC is about what is possible and, especially, impossible to believe. Finally, the PC can operate in different realms. For example, it can operate in the realm of *modality*, perhaps serving to pick out necessary truths. Alternatively, it can operate in the realm of *standard areas of human inquiry*, perhaps serving as the foundation of mathematics (but perhaps not in metaphysics, natural theology, physics, and many other disciplines).
 
 As with the PC, there are different ways of articulating the PSR, including the following.[^note-4]
 
 1. There is nothing that is without a reason why it is, and is not otherwise. (Also: For any fact or event that obtains or exists, there is some reason why it obtains or exists, and is not otherwise.)
-2. There is no effect without a cause. (Also: any existing thing must have something, either within its nature or outside of itself, as its cause.)
-3. For any proposition P that is true, there is an explanation for its truth.
-4. It is impossible to fail to account for something if you have enough information (even though humans often do *not* have enough information).
-5. There are no brute facts.
+1. There is no effect without a cause. (Also: any existing thing must have something, either within its nature or outside of itself, as its cause.)
+1. For any proposition P that is true, there is an explanation for its truth.
+1. It is impossible to fail to account for something if you have enough information (even though humans often do *not* have enough information).
+1. There are no brute facts.
 
 The PSR embodies the position that everything is explainable and thus intelligible. The PSR can also be used to explain a number of different things, including the coherence of a thing's *essence*, that essences have a *cause*, and the *existence* of things. These points can also be captured by the depiction of the PSR as the principle which accounts both for the possibility of things (i.e. due to the coherence of their *essences*), and for the actualization of essences (i.e. there is a *cause* of their actualization which thus brings them into *existence*). Sometimes the PSR is taken to have a very wide domain (e.g. all truths and all events), while sometimes the PSR is taken to have a narrower domain. For example, the domain of the PSR is sometimes only events, but not truths, even while some truths (but not mathematical truths) can be translated into events. Or, as another example, sometimes the domain of the PSR is taken to be only the domain of *contingent truths* but not *necessary truths*. Sometimes the domain of the PSR is taken to be *all truths*, with the sufficient reason for the truth of necessary truths being that their negation violates the PC. There are different ways of thinking of the relation between the PC and the PSR, the two most prominent being, first, that the PC and the PSR are equally fundamental, and, second, that only the PC is fundamental, with the PSR either playing a role of secondary importance or being derived from or proven by the PC. Finally, as with the PC, the PSR can operate in different realms. For example, it can operate in the realm of *modality*, perhaps serving to explain contingent truths. Alternatively, it can operate in the realm of *standard areas of human inquiry*, perhaps serving as the foundation of metaphysics, natural theology, physics, and many other disciplines (but not mathematics).
 

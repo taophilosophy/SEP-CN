@@ -35,8 +35,8 @@ While it is clear that for some to characterize a policy as paternalistic is to 
 I suggest the following conditions as an analysis of *X acts paternalistically towards Y by doing (omitting) Z*:
 
 1. *Z* (or its omission) interferes with the liberty or autonomy of *Y*.
-2. *X* does so without the consent of *Y*.
-3. *X* does so only because *X* believes *Z* will improve the welfare of *Y* (where this includes preventing his welfare from diminishing), or in some way promote the interests, values, or good of *Y*.
+1. *X* does so without the consent of *Y*.
+1. *X* does so only because *X* believes *Z* will improve the welfare of *Y* (where this includes preventing his welfare from diminishing), or in some way promote the interests, values, or good of *Y*.
 
 Condition one is the trickiest to capture. Clear cases include threatening bodily compulsion, lying, withholding information that the person has a right to have, or imposing requirements or conditions. But what about the following case? A father, skeptical about the financial acumen of a child, instead of bequeathing the money directly, gives it to another child with instructions to use it in the best interests of the first child. The first child has no legal claim on the inheritance. There does not seem to be an interference with the child’s liberty nor on most conceptions the child’s autonomy.
 
@@ -197,7 +197,7 @@ Consider the opt-out nudge. It relies upon, and works in virtue of, the fact tha
 Framing effects: It is one of the most confirmed findings of empirical decision theory that subjects decisions are affected by different ways of presenting information. For example, in deciding on whether to have an operation which can cure one’s disease but has the possibility of causing death how one chooses is affected by whether one is told (A) or (B):
 
 1. 90% of patients who have the operation survive. (survival rate)
-2. 10% of the patients who have the operation die. (mortality rate)
+1. 10% of the patients who have the operation die. (mortality rate)
 
 This is exactly the same information but those told (A) are more likely to choose the operation than those given (B). It is irrational to make the decision differently depending on how it is worded.
 
@@ -269,7 +269,7 @@ In conclusion it seems clear that lying interferes with something significant co
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paternalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paternalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paternalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/paternalism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=paternalism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/paternalism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=paternalism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/paternalism/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

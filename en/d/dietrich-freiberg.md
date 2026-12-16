@@ -105,9 +105,9 @@ One of the key concepts in his thought—of Neoplatonic origin—is that of esse
 In light of this emanationist model, Dietrich follows Proclus in classifying the various kinds of beings that constitute the total hierarchy of being and distinguishes four main classes of beings, in a decreasing order of dignity and ontological priority (*DII*, I.4 (2), 138; *DCES*, 9 (2), 175):
 
 1. God, i.e., Proclus’ One
-2. The Intelligences
-3. Souls
-4. Bodies
+1. The Intelligences
+1. Souls
+1. Bodies
 
 Using material found in Proclus, the *Liber de causis*, and Avicenna’s *Metaphysics*, Dietrich explains the order of the procession of these four kinds of beings as follows: From God there proceeds that which is called the first Intelligence. From the first intelligence the second intelligence flows forth along with the soul of the first celestial sphere and the first celestial sphere itself. This is the second stage. Then the process is repeated with the procession of the third intelligence, the soul of the second heaven, the second heaven itself, on down through all the celestial worlds until the intelligence and soul of the lowest heaven and the lowest heaven itself is reached. Thus all four kinds of beings are accounted for and are ordered according to their place in the celestial procession.
 
@@ -169,7 +169,7 @@ The exact influence of Dietrich of Freiberg in the history of philosophy and sci
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dietrich-freiberg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dietrich-freiberg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dietrich-freiberg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dietrich-freiberg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dietrich-freiberg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dietrich-freiberg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dietrich-freiberg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dietrich-freiberg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

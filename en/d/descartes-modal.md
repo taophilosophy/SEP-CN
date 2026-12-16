@@ -189,10 +189,10 @@ Here Descartes might seem to be offering a theory of possibility according to wh
 Any interpretation of Descartes’ views on modality needs to be sensitive to his view that mind and body are really distinct. The conclusion of his Sixth Meditation argument for substance dualism is that “I am really distinct from my body, and can exist without it” (AT 7:78, CSM 2:54). A natural reading of Descartes’ conclusion has him saying that, for any minds and bodies that are united, it is counterfactually possible that they be separated.[^note-31] His argument would be as follows:
 
 1. I clearly and distinctly understand mind apart from body and body apart from mind.
-2. God can bring about whatever I clearly and distinctly perceive.
-3. God can bring about that mind is apart from body and body is apart from mind.
-4. If God can bring about that mind is apart from body and body is apart from mind, then mind and body can exist apart.
-5. Mind and body can exist apart.
+1. God can bring about whatever I clearly and distinctly perceive.
+1. God can bring about that mind is apart from body and body is apart from mind.
+1. If God can bring about that mind is apart from body and body is apart from mind, then mind and body can exist apart.
+1. Mind and body can exist apart.
 
 Such a reading is sensitive not only to Descartes’ Sixth Meditation comments but also to his further remarks on real distinction in *Fourth Replies*. There Descartes says that for “establishing a real distinction it is sufficient that two things can be understood as ‘complete’ and that each one can be understood apart from the other” (AT 7:221, CSM 2:156). A thing is complete, for Descartes, when it is a substance:
 
@@ -270,7 +270,7 @@ It is presumably an adequacy condition on the interpretation of the work of any 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-modal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-modal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-modal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/descartes-modal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

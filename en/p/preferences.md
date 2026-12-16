@@ -148,7 +148,7 @@ $$ A\succcurlyeq B \wedge B\succcurlyeq A \rightarrow A=B \text{ (antisymmetry o
 
 The categories summarized in the table below (based on Sen 1970a)[^sen-1970a] are standardly used to denominate preference relations that satisfy certain logical properties.
 
-<table> <tr> <td></td> <td><em>Properties</em></td> <td><em>Name(s)</em></td> </tr> <tr> <td>1.</td> <td>reflexive, transitive</td> <td>Preorder, Quasi-order</td> </tr> <tr> <td>2.</td> <td>reflexive, transitive, anti-symmetric</td> <td>Partial order</td> </tr> <tr> <td>3.</td> <td>irreflexive, transitive</td> <td>Strict partial order</td> </tr> <tr> <td>4.</td> <td>reflexive, transitive, complete</td> <td>Total preorder, Complete quasi-ordering, Weak ordering</td> </tr> <tr> <td>5.</td> <td>reflexive, transitive, complete, anti-symmetric</td> <td>Chain, Linear ordering, Complete ordering</td> </tr> <tr> <td>6.</td> <td>asymmetric, transitive, weakly connected</td> <td>Strict total order, Strong ordering</td> </tr> </table>
+<table class="cellpad-small vert-top hrules"> <tr> <td></td> <td><em>Properties</em></td> <td><em>Name(s)</em></td> </tr> <tr> <td>1.</td> <td>reflexive, transitive</td> <td>Preorder, Quasi-order</td> </tr> <tr> <td>2.</td> <td>reflexive, transitive, anti-symmetric</td> <td>Partial order</td> </tr> <tr> <td>3.</td> <td>irreflexive, transitive</td> <td>Strict partial order</td> </tr> <tr> <td>4.</td> <td>reflexive, transitive, complete</td> <td>Total preorder, Complete quasi-ordering, Weak ordering</td> </tr> <tr> <td>5.</td> <td>reflexive, transitive, complete, anti-symmetric</td> <td>Chain, Linear ordering, Complete ordering</td> </tr> <tr> <td>6.</td> <td>asymmetric, transitive, weakly connected</td> <td>Strict total order, Strong ordering</td> </tr> </table>
 
 ### 2.5 Combinative preferences
 
@@ -295,7 +295,7 @@ Given an alternative set $\mathcal{A}$, we can represent (hypothetical) choice a
 $\mathbf{C}$ is a choice function for $\mathcal{A}$ if and only if it is a function such that for all $\mathcal{B} \subseteq \mathcal{A}$:
 
 1. $\mathbf{C}(\mathcal{B}) \subseteq \mathcal{B}$, and
-2. if $\mathcal{B} \ne \varnothing$, then $\mathbf{C}(\mathcal{B}) \ne \varnothing$.
+1. if $\mathcal{B} \ne \varnothing$, then $\mathbf{C}(\mathcal{B}) \ne \varnothing$.
 
 A large number of rationality properties have been proposed for choice functions. The two most important of these are described here.
 
@@ -473,7 +473,7 @@ Critics have argued against the possibility of rationally choosing such indirect
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=preferences" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/preferences/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=preferences&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/preferences/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=preferences" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/preferences/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=preferences&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/preferences/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

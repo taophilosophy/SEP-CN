@@ -69,7 +69,7 @@ The latter three categories are not mutually exclusive. An argument may be put f
 Deductive arguments for miracle claims are relatively rare in serious modern discussions, since they are subject to peculiar liabilities. Here, for example, is a deductive reconstruction of an argument given by William Paley (1859), broadly modeled on the version given by Richard Whately (1870: 254–258) and other Victorian logicians:
 
 1. All miracles attested by persons, claiming to have witnessed them, who pass their lives in labors, dangers, and sufferings in support of their statements, and who, in consequence of their belief, submit to new rules of conduct, are worthy of credit.
-2. The central Christian miracles are attested by such evidence.
+1. The central Christian miracles are attested by such evidence.
 
 Therefore,
 
@@ -92,9 +92,9 @@ The strategy is intended as a *reductio ad absurdum* of the first premise, since
 A classic formulation of a criteriological argument for miracles is employed by Charles Leslie (1697/1815: 13), who argues that we may safely believe an historical claim that meets four criteria:
 
 1. That the matters of fact be such, as that men’s outward senses, their eyes and ears, may be judges of it.
-2. That it be done publicly in the face of the world.
-3. That not only public monuments be kept up in memory of it, but some outward actions to be performed.
-4. That such monuments, and such actions or observances, be instituted, and do commence from the time that the matter of fact was done.
+1. That it be done publicly in the face of the world.
+1. That not only public monuments be kept up in memory of it, but some outward actions to be performed.
+1. That such monuments, and such actions or observances, be instituted, and do commence from the time that the matter of fact was done.
 
 The first two criteria, Leslie explains, “make it impossible for any such matter of fact to be imposed upon men, at the time when such fact was said to be done, because every man’s eyes and senses would contradict it.” The latter two criteria assure those who come afterwards that the account of the event was not invented subsequent to the time of the purported event. Leslie points out that these criteria are not necessary conditions of factual truth, but he insists that they are—taken jointly—sufficient. Hence we may speak of Leslie’s principle: If any reported event meets all four of these criteria, then its historicity is certain.
 
@@ -109,9 +109,9 @@ The chief difficulty with criteriological arguments, whether bold or modest, is 
 A third approach to arguing for a miracle claim is to argue that it is the best explanation for a small set of widely conceded facts. A typical “minimal facts” argument for the resurrection of Jesus starts with a list of facts such as these (Habermas 1996: 162; 2024:149)[^habermas-1996]:
 
 1. Jesus died by crucifixion.
-2. His disciples afterward reported experiences which they believed were actually appearances of the risen Jesus.
-3. The disciples were transformed from fearful cowards into bold proclaimers who were willing to face persecution and death for their message.
-4. Paul, who had previously been a persecutor of the Christians, had an experience that he also believed was an appearance of the risen Jesus.
+1. His disciples afterward reported experiences which they believed were actually appearances of the risen Jesus.
+1. The disciples were transformed from fearful cowards into bold proclaimers who were willing to face persecution and death for their message.
+1. Paul, who had previously been a persecutor of the Christians, had an experience that he also believed was an appearance of the risen Jesus.
 
 None of these four facts is, in itself, a supernatural claim, and (so runs the argument) virtually all critical scholars with relevant expertise concur in these facts on ordinary historical grounds. The explanatory argument starts with this scholarly consensus and contends that all alternative explanations for these facts are inferior to the explanation that Jesus actually did rise from the dead. The conclusion is therefore typically categorical.
 
@@ -176,8 +176,8 @@ The boldest claim that could be made against reported miracles is that such even
 In chapter 6 of his *Tractatus Theologico-Politicus*, Baruch Spinoza sets out to argue for the claim that nature cannot be contravened, but that she “preserves a fixed and immutable course,” in consequence of which a miracle is “a sheer absurdity” (Spinoza 1670/1862: 123, 128)[^spinoza-1670]. His argument for this claim is somewhat difficult to follow, but it appears to run approximately like this:
 
 1. The will of God is identical with the laws of nature.
-2. A miracle is a violation of the laws of nature.
-3. Necessarily, God’s will is inviolable.
+1. A miracle is a violation of the laws of nature.
+1. Necessarily, God’s will is inviolable.
 
 Therefore,
 
@@ -226,7 +226,7 @@ Is this an argument, or even an elliptical statement of one premise in an argume
 A very simple version of the argument, leaving out the comparison to the laws of nature and focusing on the alleged infirmities of testimony, can be laid out deductively (following Whately, in Paley 1859: 33):
 
 1. Testimony is a kind of evidence very likely to be false.
-2. The evidence for the Christian miracles is testimony.
+1. The evidence for the Christian miracles is testimony.
 
 Therefore,
 
@@ -237,7 +237,7 @@ This is, however, much too crude an argument to carry any weight, since it turns
 Another crude argument that focuses solely on the improbability of miracle claims (Ehrman 2003: 228–229)[^ehrman-2003] may be laid out thus:
 
 1. A miracle is by definition the most improbable of events; the probability of a miracle is infinitesimally remote.
-2. An historian can establish only what probably happened in the past.
+1. An historian can establish only what probably happened in the past.
 
 Therefore,
 
@@ -264,9 +264,9 @@ As an independent objection to belief in reported miracles, Coleman’s (and Van
 A more faithful representation of Hume’s reasoning brings back in the comparison between “two opposite experiences,” reconstructing his argument along these lines:
 
 1. The argument against a miracle, from the nature of the case, is as strong as any argument from experience could possibly be.
-2. The argument for a miracle, from testimony, is at best a strong but somewhat weaker argument from experience.
-3. In any case where two arguments from experience point to contradictory conclusions, the stronger argument must prevail.
-4. A conclusion is credible only if the argument supporting it is not overcome by a stronger argument for a contradictory conclusion.
+1. The argument for a miracle, from testimony, is at best a strong but somewhat weaker argument from experience.
+1. In any case where two arguments from experience point to contradictory conclusions, the stronger argument must prevail.
+1. A conclusion is credible only if the argument supporting it is not overcome by a stronger argument for a contradictory conclusion.
 
 Therefore,
 
@@ -287,13 +287,13 @@ This argument, of course, proves at best only the sincerity of the witnesses. Bu
 Alan Hájek (2008: 88)[^hájek-2008] offers a more detailed reconstruction of this argument. The first stage corresponds to the argument in “Of Miracles,” Part I:
 
 1. A miracle is a violation of the laws of nature.
-2. A law of nature is, *inter alia*, a regularity to which no exception has previously been experienced.
+1. A law of nature is, *inter alia*, a regularity to which no exception has previously been experienced.
 
 Thus,
 
 1. There is as compelling a ‘proof’ from experience as can possibly be imagined against a miracle.
-2. In particular, the proof from experience in favour of testimony of any kind cannot be more compelling.
-3. There is no other form of proof in favour of testimony.
+1. In particular, the proof from experience in favour of testimony of any kind cannot be more compelling.
+1. There is no other form of proof in favour of testimony.
 
 Therefore,
 
@@ -411,7 +411,7 @@ For the evidence for a miracle claim, being public and empirical, is never stric
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=miracles" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/miracles/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=miracles&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/miracles/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=miracles" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/miracles/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=miracles&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/miracles/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

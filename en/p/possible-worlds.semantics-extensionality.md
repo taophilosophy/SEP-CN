@@ -8,11 +8,11 @@
 
 As noted, possible world semantics does not make modal logic itself extensional; the substitutivity principles all remain invalid for modal languages under (basic) possible worlds semantics. Rather, it is the semantic theory itself — more exactly, the logic in which the theory is expressed — that is extensional. Specifically, basic possible world semantics for a given modal language ℒ, when formalized, is expressed in a (non-modal) first-order language ℒ<sub>PWS</sub> that contains the set membership predicate ‘∈’ supplemented with dedicated predicates, function symbols, and constants, as well as mechanisms for talking about the expressions of ℒ and their possible world interpretations, notably:
 
-<table> <tr> <td align="right"><i>World</i>(<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td><i>w</i> is a world</td> </tr> <tr> <td align="right"><i>T</i>(&phi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>(formula) &phi; is true at (world) <i>w</i></td> </tr> <tr> <td align="right"><i>dom</i>(<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the domain of world <i>w</i></td> </tr> <tr> <td align="right"><i>ext</i>(&pi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the extension of (<i>n</i>-place predicate) &pi; at world <i>w</i></td> </tr> <tr> <td align="right"><i>den</i>(&tau;):</td> <td>&nbsp;&nbsp;</td> <td>the denotation of (constant or variable) &tau;</td> </tr> <tr> <td align="right">@:</td> <td>&nbsp;&nbsp;</td> <td>the actual world</td> </tr> </table>
+<table cellpadding="0" cellspacing="0" border="0" width="0"> <tr> <td align="right"><i>World</i>(<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td><i>w</i> is a world</td> </tr> <tr> <td align="right"><i>T</i>(&phi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>(formula) &phi; is true at (world) <i>w</i></td> </tr> <tr> <td align="right"><i>dom</i>(<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the domain of world <i>w</i></td> </tr> <tr> <td align="right"><i>ext</i>(&pi;,<i>w</i>):</td> <td>&nbsp;&nbsp;</td> <td>the extension of (<i>n</i>-place predicate) &pi; at world <i>w</i></td> </tr> <tr> <td align="right"><i>den</i>(&tau;):</td> <td>&nbsp;&nbsp;</td> <td>the denotation of (constant or variable) &tau;</td> </tr> <tr> <td align="right">@:</td> <td>&nbsp;&nbsp;</td> <td>the actual world</td> </tr> </table>
 
 Thus, for example, by formalizing the definition of truth simpliciter as truth in the actual world:
 
-* *True*(φ) =<sub>*def*</sub> *T*(φ,@)
+* *True*(φ) =<sub>*def*</sub> *T*(φ,\@)
 
 the complete statement of the truth conditions for (6), expressed more formally in ℒ<sub>PWS</sub>, take on the following form:
 

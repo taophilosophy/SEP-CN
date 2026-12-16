@@ -143,7 +143,7 @@ $$\begin{align} S(0) & = S(\lambda f \mathbin{\mathbf{.}} \lambda x \mathbin{\ma
 
 As Church remarks, this identification of the natural numbers with certain functions is allowable because the functions form a progression. Moreover, the arithmetical operations can also be represented in the λ-calculus (Church 1941 [BE: 220]).
 
-For further discussion of Church’s untyped λ-calculus see section 5. (See also Kleene [1981] as well as the entry on the [lambda calculus](../l/lambda-calculus.md) and the [section on λ-definability in the entry on Turing Machines](../t/turing-machine.md).)
+For further discussion of Church’s untyped λ-calculus see section 5. (See also Kleene [1981] as well as the entry on the [lambda calculus](../l/lambda-calculus.md) and the [section on λ-definability in the entry on Turing Machines](../t/turing-machine.md#LDefi).)
 
 ### D.2 Church’s Simple Theory of Types
 
@@ -154,8 +154,8 @@ However, Church formulates his simple theory of types (STT) in a way that uses t
 According to STT, well-formed expressions are limited to:
 
 1. Variables and constants of type α, for example “$x_{\iota}$”, “$P_o$”, and “$\neg_{(oo)}$”.
-2. Complex expressions of type β formed from expressions of type α and those of type $(\alpha \beta)$, for example “$\neg_{(oo)} P_o$”
-3. λ-abstracts of type $(\alpha \beta)$ formed from variables of type α and expressions of type β
+1. Complex expressions of type β formed from expressions of type α and those of type $(\alpha \beta)$, for example “$\neg_{(oo)} P_o$”
+1. λ-abstracts of type $(\alpha \beta)$ formed from variables of type α and expressions of type β
 
 As a result of these restrictions, in STT there is no type of expressions δ formed only from expressions of type δ. It follows that $R$—“$\lambda F \mathbin{\boldsymbol{:}} \neg F \mathbin{\mathbf{.}} F$”, i.e., “$\lambda F(\neg F[F])$”—is not well formed, and so that Russell’s paradox cannot arise.
 
@@ -223,4 +223,4 @@ $$ \textrm{Hereditary}(F, R) \equiv_{\textit{df}} Fx \supset_x Rxy \supset_y Fy 
 
 Finally, there is the restriction that for a function expression to be well formed, the highest order of any expression in the *definiens* must be of an order directly lower than the level of the *definiendum*. While this does not prohibit our definition of “$\textrm{Hereditary}^{2/2}(F^{1/1}, R^{2/1})$”, it does prohibit using it in the aforementioned “impredicative” definition of “$x$ is a descendant$^{1/1}$”, since this function expression is of level 1. As will become clear in section 4.3 and section 4.4, the solutions to GA and RM emerge from the apparatus of ramified types.
 
-Crucially, if we drop the level indicators entirely, then the orders of a given function expression become simply the highest of the orders of its arguments. In that case, the orders become simple types, i.e., the “orders” of contemporary “first order” and “higher order” logic. The reason is that in first order logic, the highest of the orders of the variables (i.e., of “$x$” “$F$”, “$R$” etc.) is 1. Further, in second order logic, the highest of the orders of the variables (ranging over attributes of attributes such as *being hereditary*) is 2. Note that the resulting simple type theory in Church’s (1974b) is not formulated in a λ-calculus. (For more on Church’s formulation of RTT, see the entries on [the notation for *Principia Mathematica* 5.2](../p/pm-notation.md) and on [*Principia Mathematica* 4.1.2](../p/principia-mathematica.md).)
+Crucially, if we drop the level indicators entirely, then the orders of a given function expression become simply the highest of the orders of its arguments. In that case, the orders become simple types, i.e., the “orders” of contemporary “first order” and “higher order” logic. The reason is that in first order logic, the highest of the orders of the variables (i.e., of “$x$” “$F$”, “$R$” etc.) is 1. Further, in second order logic, the highest of the orders of the variables (ranging over attributes of attributes such as *being hereditary*) is 2. Note that the resulting simple type theory in Church’s (1974b) is not formulated in a λ-calculus. (For more on Church’s formulation of RTT, see the entries on [the notation for *Principia Mathematica* 5.2](../p/pm-notation.md#RamiType) and on [*Principia Mathematica* 4.1.2](../p/principia-mathematica.md#RamiTheoType).)

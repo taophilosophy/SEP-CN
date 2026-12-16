@@ -167,9 +167,9 @@ Secondly, HP involves two predicates, $F$ and $G$. It does so in order to state 
 
 Let us call (neo-)Fregean abstraction principles (like HP) that seek to specify the truth conditions of identities involving *two* distinct abstractive terms (involving the same abstraction operator \@) *double-barreled abstraction principles*. (Contrasting single-barreled abstraction principles for identities will be discussed shortly.)[^note-14] Double-barreled abstraction principles have the general form
 
-$$ \@xFx = \@xGx \leftrightarrow \Psi(F,G), $$
+$$ @xFx = @xGx \leftrightarrow \Psi(F,G), $$
 
-where the right-hand side expresses a second-order equivalence relation *Ψ* between $F$ and $G$, and is stated without use of $ \@$. But that does not preclude instances of such a principle where either $F$ or $G$, or both, contain occurrences of $\@$.
+where the right-hand side expresses a second-order equivalence relation *Ψ* between $F$ and $G$, and is stated without use of $ @$. But that does not preclude instances of such a principle where either $F$ or $G$, or both, contain occurrences of $@$.
 
 Typically these double-barreled abstraction principles are laid down as postulates, or axioms (or axiom schemes). But that is not absolutely necessary. All that is important is whether the theory in question contains such a principle as a theorem (or theorem-scheme). Like the earlier abstraction principle for directions, HP is a double-barreled abstraction principle. So too is Frege’s ill-fated Basic Law V, which we shall discuss in due course.
 
@@ -199,9 +199,9 @@ The Julius Caesar problem would, in principle, bedevil any double-barreled abstr
 
 The general form of a single-barreled abstraction principle, when expressed by a sentence rather than by rules of inference, is
 
-$$ t = \@xFx \leftrightarrow \ldots t \ldots F\ldots, $$
+$$ t = @xFx \leftrightarrow \ldots t \ldots F\ldots, $$
 
-where $t$ is a placeholder for *singular terms in general* (including parameters), and not just for $\@$-terms. The right-hand side may contain occurrences of $\@$; moreover, when taking instances, expressions substituted for either $F$ or $t$ may contain occurrences of $\@$. And all that is important with a single-barreled abstraction principle is whether the theory in question contains it as a theorem (or theorem-scheme).
+where $t$ is a placeholder for *singular terms in general* (including parameters), and not just for $@$-terms. The right-hand side may contain occurrences of $@$; moreover, when taking instances, expressions substituted for either $F$ or $t$ may contain occurrences of $@$. And all that is important with a single-barreled abstraction principle is whether the theory in question contains it as a theorem (or theorem-scheme).
 
 Some examples of single-barreled abstraction principles are the following. Here, $\exists !t$ is short for $\exists x x = t$. It may be read as “$t$ exists”.
 
@@ -269,12 +269,12 @@ $\Box$
 
 This schema is known nowadays as ‘Naïve Comprehension’. (Comprehension is the abstraction of sets or classes.) Basic Law V committed Frege to claiming that, corresponding to *any* defining predicate *Φ*, there exists the class of all and only those things that satisfy *Φ*.
 
-Note that *any* double-barreled abstraction principle for an abstraction operator $\@$, whose right-hand side
+Note that *any* double-barreled abstraction principle for an abstraction operator $@$, whose right-hand side
 
 1. adverts to concepts or predicates *Φ* and *Ψ* and
 1. is logically true upon taking *Φ* for *Ψ*,
 
-will generate existential commitment to a denotation for any well-formed abstract term $\@x\Phi x$. This is because, in light of (ii), the self-identity $\@x\Phi x = \@x\Phi x$ will also be logically true. And $\@x\Phi x = \@x\Phi x$ is true only if $\exists!\@x\Phi x$. This consideration holds for *any* defining predicate *Φ*. This invites the objection, raised both by Tennant (1987: 236)[^tennant-1987] and by Boolos (1987: 184)[^boolos-1987] that in certain conspicuous cases there is no *a priori* justification for commitment to the existence of denotations for these terms, in the case of particularly problematic concepts *Φ* (such as self-identity). This was the earliest form of the ‘Bad Company objection’.[^note-19]
+will generate existential commitment to a denotation for any well-formed abstract term $@x\Phi x$. This is because, in light of (ii), the self-identity $@x\Phi x = @x\Phi x$ will also be logically true. And $@x\Phi x = @x\Phi x$ is true only if $\exists!@x\Phi x$. This consideration holds for *any* defining predicate *Φ*. This invites the objection, raised both by Tennant (1987: 236)[^tennant-1987] and by Boolos (1987: 184)[^boolos-1987] that in certain conspicuous cases there is no *a priori* justification for commitment to the existence of denotations for these terms, in the case of particularly problematic concepts *Φ* (such as self-identity). This was the earliest form of the ‘Bad Company objection’.[^note-19]
 
 #### 1.2.4 Frege’s treatment of the natural numbers
 
@@ -588,7 +588,7 @@ A theory of this kind, called *constructive logicism*, was presented in Tennant 
 1. **Rigor:** It provides a ‘fully rigorous deduction of the Peano postulates’ (Burgess 2005: 147)[^burgess-2005].[^note-45]
 1. **Single-barreled abstraction:** Its basic principles are rules of inference effecting ‘single-barreled’ abstraction.
 
-Constructive logicism departs altogether from both the formal method of the *Grundgesetze*, with its double-barreled abstraction principle Basic Law V, and from the use of use Hume’s Principle, which is many neo-logicists’ choice of starting point—but double-barreled once again. It is essential (and prophylactically sufficient) to make this departure in a *free* logic, that is, a logic free of the dogmatic (and straitjacketing) Fregean assumption that every well-formed singular term of one’s language must denote some object. Single-barreled abstraction principles can be formulated in free logic as introduction and elimination rules for any variable-binding abstraction operator *α*, governing its occurrences in *canonical identity statements* of the form $t = \@ xA(x)$. The constructive logicist, of course, seeks to take $\#$ for $\@$.
+Constructive logicism departs altogether from both the formal method of the *Grundgesetze*, with its double-barreled abstraction principle Basic Law V, and from the use of use Hume’s Principle, which is many neo-logicists’ choice of starting point—but double-barreled once again. It is essential (and prophylactically sufficient) to make this departure in a *free* logic, that is, a logic free of the dogmatic (and straitjacketing) Fregean assumption that every well-formed singular term of one’s language must denote some object. Single-barreled abstraction principles can be formulated in free logic as introduction and elimination rules for any variable-binding abstraction operator *α*, governing its occurrences in *canonical identity statements* of the form $t = @ xA(x)$. The constructive logicist, of course, seeks to take $\#$ for $@$.
 
 Details of this alternative approach, in pursuit of neologicist derivation of the theories not only of natural numbers, but also of rational and real numbers, are to be found in Tennant 2022. The approach can also be applied to set theory itself; see Tennant forthcoming. There, the revealed ‘logic of sets’ is what Quine called virtual set theory: the body of doctrine that *we* would call analytic, concerning the interconnections among set-abstraction, predication, and membership, without making any ontological commitments. Zermelo’s Axiom of Extensionality is derivable as a logical theorem on this approach.
 
@@ -682,15 +682,15 @@ In points (2) and (3), Zalta departs explicitly from Frege and all other (neo-)l
 
 We have seen that there has been a revival of interest in neologicism since the early 1980s. One of the ways in which work in this period has sought to rescue logicism from Fregean disaster (without sacrificing Basic Law V altogether, and without invoking HP as a starting point) has been the study of various ‘fragments of *Grundgesetze*’. The collectively shared idea of this company of scholars, deriving from Parsons 1987, is as follows: *Frege’s Grundgesetze succumbed to Russell’s Paradox. But Frege’s system is a big one. Let us see if we can extract a fragment of it that is (a) consistent, and (b) strong enough to afford a decent amount of Arithmetik*.[^note-48] This is typical of standard consistency-restoring revisions of theories troubled by inconsistency, but whose main goal(s) one is trying to salvage from the wreckage. The progress that has been made in this direction thus far is worth reporting. We shall call these theoretical efforts ‘fragmenting’.
 
-The fragmenting scholars just mentioned all take as primitive a term-forming variable-binding abstraction operator that applies to predicates to form singular terms. Their notational choices for this operator vary. Here we shall speak generically of terms of the form $\@xA(x)$. For $\@$, Parsons follows Frege in using a breath mark (like a comma) placed *above* the variable $x$. Heck uses a caret (circumflex) placed immediately *before* $x$, and places a period immediately after $x$ in the variable-binding prefix. Wehmeier uses the caret placed immediately *above* $x$. Boccuni (not exactly a fragmenter—see below) uses the formulation $\{x:A(x)\}$ with a colon where contemporary set theorists would have a solidus: $\{x \mid A(x)\}$. Each of these authors is therefore using some form of set- or class-abstraction terms, formed by means of a variable-binding abstraction operator.
+The fragmenting scholars just mentioned all take as primitive a term-forming variable-binding abstraction operator that applies to predicates to form singular terms. Their notational choices for this operator vary. Here we shall speak generically of terms of the form $@xA(x)$. For $@$, Parsons follows Frege in using a breath mark (like a comma) placed *above* the variable $x$. Heck uses a caret (circumflex) placed immediately *before* $x$, and places a period immediately after $x$ in the variable-binding prefix. Wehmeier uses the caret placed immediately *above* $x$. Boccuni (not exactly a fragmenter—see below) uses the formulation $\{x:A(x)\}$ with a colon where contemporary set theorists would have a solidus: $\{x \mid A(x)\}$. Each of these authors is therefore using some form of set- or class-abstraction terms, formed by means of a variable-binding abstraction operator.
 
-Returning to our use of $\@$ as a generic symbol covering each of these idiosyncratic variants, we remind the reader that Basic Law V, in *schematic* form (where $A(x)$ and $B(x)$ are placeholders for formulae), would be expressed as
+Returning to our use of $@$ as a generic symbol covering each of these idiosyncratic variants, we remind the reader that Basic Law V, in *schematic* form (where $A(x)$ and $B(x)$ are placeholders for formulae), would be expressed as
 
-$$\@xA(x)=\@xB(x)\leftrightarrow\forall x(A(x)\leftrightarrow B(x)).$$
+$$@xA(x)=@xB(x)\leftrightarrow\forall x(A(x)\leftrightarrow B(x)).$$
 
 Basic Law V in *axiomatic* form would be second-order:
 
-$$ \forall F \forall G [\@xF(x) = \@xG(x) \leftrightarrow \forall x(F(x) \leftrightarrow G(x))]. $$
+$$ \forall F \forall G [@xF(x) = @xG(x) \leftrightarrow \forall x(F(x) \leftrightarrow G(x))]. $$
 
 Parsons 1987 gives a model-theoretic proof that *schema* V is consistent with first-order logic. (This had been conjectured by Schroeder-Heister 1987.)[^schroeder-heister-1987] J. Burgess 1998 gives a proof-theoretic and constructive proof of the same result. Heck 1996 extends Parsons’ argument to prove that both the simple and the ramified *predicative* fragments of Frege’s system are consistent. Wehmeier 1999 provides a consistency proof for a theory in monadic second-order logic, consisting of *axiom* V and a higher-order comprehension principle. Ferreira and Wehmeier 2002 proves the consistency of *schema* V and the same comprehension principle. The higher-order principle in question is known as $\Delta^{1}_1$-comprehension.[^note-49]
 
@@ -732,7 +732,7 @@ Some of these problems confront any version of logicism, and their solutions mig
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logicism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logicism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logicism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logicism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logicism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logicism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logicism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logicism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

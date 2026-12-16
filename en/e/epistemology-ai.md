@@ -65,8 +65,8 @@ Conversely, a model can be called explainable or interpretable if humans can, or
 If opacity, explainability, and interpretability are understood that broadly, it is natural to distinguish between different aspects of these properties and classify them systematically (cf. Q1 above). A resulting framework may detail
 
 1. the degrees to which epistemic access may be difficult,
-2. the types of epistemic access that are difficult, and
-3. the aspects of AI to which epistemic access is prohibited,
+1. the types of epistemic access that are difficult, and
+1. the aspects of AI to which epistemic access is prohibited,
 
 with points (a)–(c) being closely connected.
 
@@ -75,15 +75,15 @@ So far, a comprehensive classification of opacity’s facets remains missing; in
 Regarding the degrees to which epistemic access is difficult (a), we can distinguish between
 
 1. the in-principle impossibility of access to AI,
-2. impossibility in practice (see Humphreys 2009 for the distinction between in principle and in practice)[^humphreys-2009],
-3. mere difficulty of access, and
-4. factual lack of access.
+1. impossibility in practice (see Humphreys 2009 for the distinction between in principle and in practice)[^humphreys-2009],
+1. mere difficulty of access, and
+1. factual lack of access.
 
 It has been observed that, in many respects, AI opacity is contingent on human practices and abilities. For instance, Burrell (2016)[^burrell-2016] distinguishes between three forms of opacity, where the first two are contingent in this sense:
 
 1. Agents such as companies do not disclose their algorithms and the parameter values of their models to protect their commercial interests.
-2. Many humans cannot write and read computer code.
-3. A mismatch exists between the mathematics underlying ML algorithms and how humans tend to describe reasoning.
+1. Many humans cannot write and read computer code.
+1. A mismatch exists between the mathematics underlying ML algorithms and how humans tend to describe reasoning.
 
 The philosophical literature clearly focuses on the third form of opacity.
 
@@ -118,7 +118,7 @@ One candidate for such a good is (epistemic) trust, with the main idea being tha
 Knowledge and understanding of AI systems come with additional benefits (Lipton 2018)[^lipton-2018]: knowledge about an AI application helps us to
 
 1. judge the extent to which it is generalizable and transferable to new applications, and
-2. assess whether it is fair or exhibits any unacceptable bias (see Johnson 2020; Fazelpour & Danks 2021 for algorithmic bias)[^fazelpour-2021][^johnson-2020].
+1. assess whether it is fair or exhibits any unacceptable bias (see Johnson 2020; Fazelpour & Danks 2021 for algorithmic bias)[^fazelpour-2021][^johnson-2020].
 
 Explanations of AI also provide crucial information for
 
@@ -312,7 +312,7 @@ The recent epistemic achievements due to AI are likely to impact other debates i
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-ai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-ai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-ai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-ai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-ai" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-ai/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-ai&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-ai/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -132,7 +132,7 @@ Largely ignored by academic philosophers, Buber was already widely recognized an
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buber" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buber/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buber&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buber/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buber" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buber/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buber&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buber/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -185,7 +185,7 @@ Zachary Braiterman is credited as a coauthor on this entry for his work with Mic
 
 [^hadad-2026]: Hadad, Yemima, Cohen-Skalli, Cedric, and Pinkas, Ronen, 2026, *Women Write Buber*, Leiden: Brill.
 
-[^habermas-2015]: Habermas, Jürgen, 2015, “ A Philosophy of Dialogue” in Paul Mendes-Flohr (ed.), *Dialogue as a Trans-disciplinary Concept*, 7–20, [online at <http://www.jstor.org/stable/j.ctvbj7kb3.4> accessed 1 Jan. 2026].
+[^habermas-2015]: Habermas, Jürgen, 2015, “ A Philosophy of Dialogue” in Paul Mendes-Flohr (ed.), *Dialogue as a Trans-disciplinary Concept*, 7–20, [online at http://www.jstor.org/stable/j.ctvbj7kb3.4, accessed 1 Jan. 2026].
 
 [^jamal-2025]: Jamal, Amal, 2025, “The Ethical View of the Palestinian Other” in Mendes-Flohr, *Companion*, 323–334.
 

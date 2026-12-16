@@ -21,8 +21,8 @@ Algebraic logic can be already found in the work of Leibniz, Jacob Bernoulli and
 Boole’s methodology for dealing with logical problems can be described as follows:
 
 1. Translate the logical data into suitable equations;
-2. Apply algebraic techniques to solve these equations;
-3. Translate this solution, if possible, back into the original language.
+1. Apply algebraic techniques to solve these equations;
+1. Translate this solution, if possible, back into the original language.
 
 In other words, symbolic formulation of logical problems and solution of logical equations constitutes Boole’s method (see Sánchez Valencia 2004: 389)[^sánchez-2004].
 
@@ -67,9 +67,9 @@ Aside from the Rule of 0 and 1 and the Elimination Theorem, the 1854 presentatio
 There were a number of concerns regarding Boole’s approach to the algebra of logic:
 
 1. Was there a meaningful tie between his algebra of logic and the algebra of numbers, or was it just an accident that they were so similar?
-2. Could one handle particular propositions in an algebraic logic that focused on equations?
-3. Was it really acceptable to work with uninterpretable terms in equational derivations?
-4. Was Boole using “Aristotelian” semantics (the semantics presupposed in traditional logic, where the extension of a term is nonempty)?
+1. Could one handle particular propositions in an algebraic logic that focused on equations?
+1. Was it really acceptable to work with uninterpretable terms in equational derivations?
+1. Was Boole using “Aristotelian” semantics (the semantics presupposed in traditional logic, where the extension of a term is nonempty)?
 
 ## 4. Jevons: An Algebra of Logic Based on Total Operations
 
@@ -185,7 +185,7 @@ Furthermore, cylindric algebras, essentially Boolean algebras equipped with unar
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=algebra-logic-tradition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/algebra-logic-tradition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=algebra-logic-tradition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/algebra-logic-tradition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=algebra-logic-tradition" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/algebra-logic-tradition/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=algebra-logic-tradition&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/algebra-logic-tradition/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

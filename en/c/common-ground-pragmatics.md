@@ -31,8 +31,8 @@ On the other hand, our linguistic interactions change the common ground. Again t
 Hence, there are three main questions concerning the general topic of this entry:
 
 1. What is common ground and what distinguishes it from merely shared information?
-2. How do our linguistic interactions change the common ground?
-3. How do our linguistic interactions rely on and exploit the common ground?
+1. How do our linguistic interactions change the common ground?
+1. How do our linguistic interactions rely on and exploit the common ground?
 
 Our chief question is the first, and since the answers to it differ widely between theoretical frameworks, sundry approaches to pragmatics will be considered, too. The relevant differences between these approaches manifest themselves most clearly in how they treat the effects of speech acts on the common ground, so the second question will be addressed at least partially. The third question has comparatively little bearing on our main topic, and is therefore left aside.
 
@@ -59,16 +59,16 @@ Mentalist pragmatics is naturally twinned with a mentalist conception of common 
 Speaker and hearer mutually believe that $p$ iff:
 
 1. both believe $p$,
-2. both believe (1), and
-3. both believe (2).
+1. both believe (1), and
+1. both believe (2).
 
 Which is equivalent to:
 
 Speaker and hearer mutually believe that $p$ iff:
 
 1. both believe $p$,
-2. both believe that both believe $p$, and
-3. both believe that both believe that both believe $p$.
+1. both believe that both believe $p$, and
+1. both believe that both believe that both believe $p$.
 
 On this type of account, the mutuality of common ground is captured in terms of higher-order belief sharing. If I tell you that the cat is on the mat, and thereby make you believe that the cat is on the mat, then you and I share the belief that the cat is on the mat, but not only that: we also share the belief that we share that belief, and we share the belief that we share the belief that we share that belief.
 
@@ -77,7 +77,7 @@ That’s a lot of belief sharing already, and since there will be more, it will 
 *Belief*$_{\langle n\rangle}$
 
 1. All believe$_{\langle 1\rangle}$ $p$ iff all believe $p$.
-2. All believe$_{\langle n+1\rangle}$ $p$ iff all believe that all believe$_{\langle n\rangle}$ $p$.
+1. All believe$_{\langle n+1\rangle}$ $p$ iff all believe that all believe$_{\langle n\rangle}$ $p$.
 
 Using this notation, Bach and Harnish’s definition of mutual belief may be rendered thus:
 
@@ -289,8 +289,8 @@ In his seminal monograph on convention, David Lewis (1969)[^lewis-1969] outlined
 According to Lewis, $p$ is common ground between the members of a group in situation $S$ iff $S$ meets the following conditions:
 
 1. Everyone has reason to believe that they are in $S$.
-2. $S$ indicates to everyone that everyone has reason to believe that they are in $S$.
-3. $S$ indicates to everyone that $p$.
+1. $S$ indicates to everyone that everyone has reason to believe that they are in $S$.
+1. $S$ indicates to everyone that $p$.
 
 The key primitives in this analysis are “reason to believe” and “indication”, and although Lewis hadn’t much to say about either, he made it clear that “$S$ indicates to $x$ that …” may be read as “$S$ gives $x$ reason to believe that …”; which leaves us with “reason to believe” as the key primitive in Lewis’s account.
 
@@ -402,9 +402,9 @@ There are markedly different views on the nature of common ground. According to 
 Consider four statements that some people might be willing to endorse:
 
 1. Mont Blanc is the tallest mountain of Western Europe.
-2. Sally’s doll is in the basket.
-3. Rembrandt was a great painter.
-4. Dancing is a sin.
+1. Sally’s doll is in the basket.
+1. Rembrandt was a great painter.
+1. Dancing is a sin.
 
 According to many philosophers, especially those with epistemological agendas, these statements fall into two disjoint categories: whereas (1) and (2) are made true or false by “the facts”, (3) and (4) merely express opinions. Those of us who cherish that distinction will be inclined to hold that real beliefs are about facts, and qualitatively different from opinions; reasons to believe will then be treated accordingly. However, everyday usage is less discriminative: *all* of (1-4) are commonly said to be true or false and are equally accepted as expressing the kind of things that people believe.
 
@@ -514,7 +514,7 @@ Even if it is unclear who Pedro might be, this fragment is intelligible, and it 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=common-ground-pragmatics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/common-ground-pragmatics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=common-ground-pragmatics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/common-ground-pragmatics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=common-ground-pragmatics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/common-ground-pragmatics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=common-ground-pragmatics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/common-ground-pragmatics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

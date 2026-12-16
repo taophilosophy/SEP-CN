@@ -100,9 +100,9 @@ Common usage seems to vacillate between the definitions (1)+(2′) and (1)+(2″
 The following examples serve to illustrate the difference between the two definitions and also to clarify why clause (1) is needed:
 
 1. A creationist book gives a correct account of the structure of DNA.
-2. An otherwise reliable chemistry book gives an incorrect account of the structure of DNA.
-3. A creationist book denies that the human species shares common ancestors with other primates.
-4. A preacher who denies that science can be trusted also denies that the human species shares common ancestors with other primates.
+1. An otherwise reliable chemistry book gives an incorrect account of the structure of DNA.
+1. A creationist book denies that the human species shares common ancestors with other primates.
+1. A preacher who denies that science can be trusted also denies that the human species shares common ancestors with other primates.
 
 (a) does not satisfy (1), and is therefore not pseudoscientific on either account. (b) satisfies (1) but neither (2′) nor (2″) and is therefore not pseudoscientific on either account. (c) satisfies all three criteria, (1), (2′), and (2″), and is therefore pseudoscientific on both accounts. Finally, (d) satisfies (1) and (2″) and is therefore pseudoscientific according to (1)+(2″) but not according to (1)+(2′). As the last two examples illustrate, pseudoscience and anti-science are sometimes difficult to distinguish. Promoters of some pseudosciences (notably homeopathy) tend to be ambiguous between opposition to science and claims that they themselves represent the best science.
 
@@ -197,12 +197,12 @@ Popper’s method of demarcation applied only the single criterion of falsifiabi
 Many authors have proposed that a list of criteria, rather than a single criterion, should be used to identify pseudoscience. A large number of such lists (usually with 5–10 criteria) have been published, for instance by Langmuir ([1953] 1989), Gruenberger (1964)[^gruenberger-1964], Dutch (1982)[^dutch-1982], Bunge (1982)[^bunge-1982], Radner and Radner (1982)[^radner-1982], Kitcher (1982, 30–54)[^kitcher-1982][^kitcher-1982-2], Grove (1985)[^grove-1985], Thagard (1988, 157–173)[^thagard-1988], Glymour and Stalker (1990), Derksen (1993, 2001)[^derksen-1993][^derksen-2001], Vollmer (1993)[^vollmer-1993], Ruse (1996, 300–306)[^ruse-1996], Mahner (2007; 2013)[^mahner-2007][^mahner-2013], Dawes (2013) and Fernandez-Beanato (2020b)[^fernandez-beanato-2020b]. One such list reads as follows:
 
 1. *Belief in authority*: It is contended that some person or persons have a special ability to determine what is true or false. Others have to accept their judgments.
-2. *Unrepeatable experiments*: Reliance is put on experiments that cannot be repeated by others with the same outcome.
-3. *Handpicked examples*: Handpicked examples are used although they are not representative of the general category that the investigation refers to.
-4. *Unwillingness to test*: A theory is not tested although it is possible to test it.
-5. *Disregard of refuting information*: Observations or experiments that conflict with a theory are neglected.
-6. *Built-in subterfuge*: The testing of a theory is so arranged that the theory can only be confirmed, never disconfirmed, by the outcome.
-7. *Explanations are abandoned without replacement*. Tenable explanations are given up without being replaced, so that the new theory leaves much more unexplained than the previous one. (Hansson 1983)[^hansson-1983]
+1. *Unrepeatable experiments*: Reliance is put on experiments that cannot be repeated by others with the same outcome.
+1. *Handpicked examples*: Handpicked examples are used although they are not representative of the general category that the investigation refers to.
+1. *Unwillingness to test*: A theory is not tested although it is possible to test it.
+1. *Disregard of refuting information*: Observations or experiments that conflict with a theory are neglected.
+1. *Built-in subterfuge*: The testing of a theory is so arranged that the theory can only be confirmed, never disconfirmed, by the outcome.
+1. *Explanations are abandoned without replacement*. Tenable explanations are given up without being replaced, so that the new theory leaves much more unexplained than the previous one. (Hansson 1983)[^hansson-1983]
 
 There are several ways in which a claim or a doctrine can deviate from what we require of science. Multicriterial approaches have the advantage over monocriterial ones that they can take this diversity into account. Bunge (1982, 372)[^bunge-1982] asserted that many philosophers have failed to provide an adequate definition of science since they have presupposed that a single attribute will do; in his view the combination of several criteria is needed. However, in order to cover all ways in which one can deviate from science an inordinate number of criteria may be needed. Mahner (2013, 38–40)[^mahner-2013] listed twenty criteria for distinguishing between science and pseudoscience and indicated that there could be as many as thirty or fifty of them. Fasce (2017)[^fasce-2017] compiled a list of 70 criteria, gleaned from 21 published lists. It does not seem possible to work with so many criteria, and it is no easy task to choose between them.
 
@@ -286,7 +286,7 @@ Philosophical reflection on pseudoscience has brought forth other interesting pr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pseudo-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pseudo-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pseudo-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pseudo-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pseudo-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pseudo-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pseudo-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pseudo-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

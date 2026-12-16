@@ -7,12 +7,12 @@
 This article offers an overview of issues in the philosophy of architecture. Central issues include foundational matters regarding the nature of:
 
 1. Architecture as an artform, design medium, or other product or practice.
-2. Architectural objects—what sorts of things they are; how they differ from other sorts of objects; and how we define the range of such objects.
-3. Special architectural properties, like the standard trio of structural integrity (*firmitas*), beauty, and utility—or space, light, and form; and ways they might be special to architecture.
-4. Architectural types—how to consider abstract groups of architectural objects and their instances.
-5. Meaning and other language-like phenomena in architecture and its objects.
-6. Formation of and warrant for our basic grasp, and considered judgment, of architectural objects.
-7. Social and moral features of architectural objects and architectural practice.
+1. Architectural objects—what sorts of things they are; how they differ from other sorts of objects; and how we define the range of such objects.
+1. Special architectural properties, like the standard trio of structural integrity (*firmitas*), beauty, and utility—or space, light, and form; and ways they might be special to architecture.
+1. Architectural types—how to consider abstract groups of architectural objects and their instances.
+1. Meaning and other language-like phenomena in architecture and its objects.
+1. Formation of and warrant for our basic grasp, and considered judgment, of architectural objects.
+1. Social and moral features of architectural objects and architectural practice.
 
 Yet other questions engage applied philosophical concerns regarding architecture, such as the character of architectural notation; intellectual property rights; and client-architect obligations.
 
@@ -311,7 +311,7 @@ Preservation and conservation possibilities prompt additional considerations, su
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=architecture" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/architecture/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=architecture&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/architecture/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=architecture" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/architecture/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=architecture&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/architecture/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

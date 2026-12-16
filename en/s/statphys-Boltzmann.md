@@ -193,8 +193,8 @@ Boltzmann says that both he and Maxwell had attempted the determination of these
 The next section specializes to the simplest case of monatomic gases and also provides a more complete specification of the problem he aims to solve. The gas molecules are modelled as hard spheres, contained in a fixed vessel with perfectly elastic walls (WA I, 320). Boltzmann represents the state of the gas by a time-dependent distribution function $f_t(\vec{v})$ which gives us, at each time $t$, the relative number of molecules with velocity $\vec{v}$.[^note-11] He also states three more special assumptions:
 
 1. Already in the initial state of the gas, each direction of velocity is equally probable, i.e., $$ f_0(\vec{v}) = f_0(v). $$
-2. The gas is spatially uniform. That is, the relative number of molecules with their velocities in any given interval does not depend on the location within the vessel.
-3. The *Stoßzahlansatz* (2).
+1. The gas is spatially uniform. That is, the relative number of molecules with their velocities in any given interval does not depend on the location within the vessel.
+1. The *Stoßzahlansatz* (2).
 
 After a few well-known manipulations, the result from these assumptions is a differentio-integral equation (the Boltzmann equation) that determines the evolution of the distribution function $f_t(v)$ from any given initial form.
 
@@ -369,8 +369,8 @@ In more detail, his argument is as follows. Consider a gas in a vessel with perf
 Barring all cases in which the motion is ‘regular’, e.g., when all the molecules move in one plane, Boltzmann claims the following properties of the curve:
 
 1. For most of the time, $H(t)$ will be very close to its minimum value, say $H_{\text{min}}$.
-2. Because greater values of $H$ are improbable but not impossible, the curve will occasionally, but very rarely, rise to a peak or summit, that may be well above $H_{\text{min}}$.
-3. Higher summits are extremely less probable then lower summits.
+1. Because greater values of $H$ are improbable but not impossible, the curve will occasionally, but very rarely, rise to a peak or summit, that may be well above $H_{\text{min}}$.
+1. Higher summits are extremely less probable then lower summits.
 
 Suppose that, at some time $t=0$, the function attain a certain value $H_0$, well above the minimum value. Now, Boltzmann says, two[^note-13] cases are possible for the evolution of $H$ in time. (a) $H_0$ lies at or near the top of a peak. Then $H(t)$ will decrease, whether we move away in either the positive are negative time direction. (b) $H_0$ lies on an ascending or descending part of the curve, so that $H(t)$ decreases or increases. But, because of (iii), case (a) is much more probable than case (b). Hence, Boltzmann says,
 
@@ -416,7 +416,7 @@ In the foregoing and below, “**WA**” refers to:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=statphys-Boltzmann" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/statphys-Boltzmann/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=statphys-Boltzmann&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/statphys-Boltzmann/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=statphys-Boltzmann" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/statphys-Boltzmann/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=statphys-Boltzmann&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/statphys-Boltzmann/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

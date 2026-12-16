@@ -57,8 +57,8 @@ Although al-Fārābī doesn’t recommend any particular reforms of language, he
 He does introduce some new names for notions that he himself pioneered. Three noteworthy examples are:
 
 1. He introduces *yufīdu* “provides” as a term of art for saying that the answer to a question posed in a philosophical debate “provides” information (cf. Section 4 below). The root is rare in his writings except for this usage, and its use in a related sense in linguistic writers probably antedates his use of it (see Giolfo & Hodges 2018)[^giolfo-2018][^hodges-2018].
-2. He borrows from the linguists the term *istithnā’* (“exception”) as a name for the inference rules of his hypothetical logic (cf. Section 6 below). The choice rests on a formal similarity between these rules and a property of the syntactic construction known as “exception”.[^note-8]
-3. His choice of the name “secondary concept” is based on an analogy with Porphyry’s theory of “second impositions”, i.e., words for talking about words.[^note-9]
+1. He borrows from the linguists the term *istithnā’* (“exception”) as a name for the inference rules of his hypothetical logic (cf. Section 6 below). The choice rests on a formal similarity between these rules and a property of the syntactic construction known as “exception”.[^note-8]
+1. His choice of the name “secondary concept” is based on an analogy with Porphyry’s theory of “second impositions”, i.e., words for talking about words.[^note-9]
 
 ## 3. The Origins of Syllogistic Arts
 
@@ -311,7 +311,7 @@ In what sense is it true that poetry contains words that compel assent to someth
 This takes “syllogism” in a very weak sense. But in all three works al-Fārābī also indicates that poetry contains text that is “potentially” a syllogism. His only examples, in [*Proportion*] 505.22f, yield invalid categorical syllogisms in second figure, as follows (see Aouad & Schoeler 2002)[^aouad-2002]:
 
 1. The person is beautiful. The sun is beautiful. Therefore the person is a sun.[^note-28]
-2. Fire acts quickly. The sword acts quickly, viz. to kill. Therefore the sword is a fire.
+1. Fire acts quickly. The sword acts quickly, viz. to kill. Therefore the sword is a fire.
 
 His point can be teased out in several different ways; the reader may have better suggestions than ours. But here at least is a reading that matches al-Fārābī’s text. Consider the following line of Abū Tammām, in a poem written in 838 to celebrate a military victory:
 
@@ -351,7 +351,7 @@ And even if some blatant lies do occur, we would surely admit (though al-Fārāb
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-farabi-logic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-farabi-logic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-farabi-logic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-farabi-logic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -22,9 +22,9 @@ Walley (1991: sec. 2.2 and 2.3) develops a betting account of credences that per
 Suppose, for example, that a person is considering a bet that wins \$1 if *A* is true, for some specific proposition *A*, and that she takes it acceptable to buy the bet at the price \$.8, and acceptable to sell it at the price \$.9. In that case, the agent’s credence in proposition *A* is postulated to have a bound $[.8, .9]$. And that credence has that bound even when the agent has different sorts of attitudes toward the prices in between, such as:
 
 1. taking it to be acceptable to buy or sell at some intermediate prices,
-2. having made up her mind to *refuse to buy or sell* at some intermediate prices,
-3. having *never thought of* some intermediate prices as yet,
-4. having thought of some intermediate prices but remaining *undecided*.
+1. having made up her mind to *refuse to buy or sell* at some intermediate prices,
+1. having *never thought of* some intermediate prices as yet,
+1. having thought of some intermediate prices but remaining *undecided*.
 
 Those cases seem to be realistic possibilities that need to be accommodated, and Walley’s account is designed to accommodate them. Now, the agent’s credence in *A* is bounded by interval $[.8, .9]$. This interval-bound is only taken to give an incomplete description of the agent’s credence in *A* because it leaves the four cases (i)–(iv) unspecified. Even when $[.8, .9]$ is the tightest bound of the credence, only case (i) is eliminated and cases (ii)–(iv) remain unspecified, so this interval is still only an *incomplete* description of the credence. That is, even when a credence has $[.8, .9]$ as the tightest bound, it is *not* equal to that bound.
 
@@ -36,7 +36,7 @@ More generally, Walley assumes a certain credence-betting bridge principle, whic
 
 This setting is also liberal enough to model the case in which one has no credence at all in a proposition: it can be identified with the limiting case in which one’s credence in a proposition is bounded by no closed interval. To see how this bridge principle works, imagine an agent whose credence in proposition $A$ is bounded by $[0.73, 0.80]$ and whose credence in $\neg A$ is bounded by $[0.28, 0.30]$. This agent is susceptible to this Dutch Book:
 
-<table> <thead> <tr class="header"> <th style="text-align: center;"></th> <th style="text-align: left;"><i>A</i> is true</th> <th style="text-align: left;"><i>A</i> is false</th> </tr> </thead> <tbody> <tr class="odd"> <th style="text-align: right;">buy &ldquo;win $$100$ if <i>A</i> is true&rdquo; at $\$73$</th> <td style="text-align: left;">$-$73 + $100$</td> <td style="text-align: left;">$-$73$</td> </tr> <tr class="even"> <th style="text-align: right;">buy &ldquo;win $$100$ if $\neg A$ is true&rdquo; at $\$28$</th> <td style="text-align: left;">$-$28$</td> <td style="text-align: left;">$-$28 + $100$</td> </tr> <tr class="odd"> <th style="text-align: right;">net payoff</th> <td style="text-align: left;">$-$1$</td> <td style="text-align: left;">$-$1$</td> </tr> </tbody> </table>
+<table class="centered cellpad-med-dense hrulesTH"> <thead> <tr class="header"> <th style="text-align: center;"></th> <th style="text-align: left;"><i>A</i> is true</th> <th style="text-align: left;"><i>A</i> is false</th> </tr> </thead> <tbody> <tr class="odd"> <th style="text-align: right;">buy &ldquo;win $$100$ if <i>A</i> is true&rdquo; at $\$73$</th> <td style="text-align: left;">$-$73 + $100$</td> <td style="text-align: left;">$-$73$</td> </tr> <tr class="even"> <th style="text-align: right;">buy &ldquo;win $$100$ if $\neg A$ is true&rdquo; at $\$28$</th> <td style="text-align: left;">$-$28$</td> <td style="text-align: left;">$-$28 + $100$</td> </tr> <tr class="odd"> <th style="text-align: right;">net payoff</th> <td style="text-align: left;">$-$1$</td> <td style="text-align: left;">$-$1$</td> </tr> </tbody> </table>
 
 The above example motivates a new version of Probabilism. A function $f$ that maps some propositions to real numbers is said to *satisfy* a bound $[a, b]$ of one’s credence in proposition $A$ if $f(A)$ exists and $a \le f(A) \le b$. Note that there is no probability measure that simultaneously satisfies the two credence bounds in the above example, because even the lower ends of those two bounds, 0.73 and 0.28, are still too large to sum to 1. This observation motivates the following norm:
 
@@ -51,7 +51,7 @@ The above is only one of the many approaches to unsharp credences. For details a
 Comparative probabilities can express nuanced opinions that elude *real-valued* unconditional credences (as mentioned in section 3.3). But Easwaran (2014: sec. 2.4) suggests that comparative probabilities can still be represented *numerically* if there can be conditional credences given a proposition that has a zero credence (such conditional credences are the topic of section 3.4):
 
 1. $A$ is taken to be more probable than $B$ iff, conditional on $A \cup B$, $A$ has a higher credence than $B$ does, i.e., $\textrm{Cr}(A \mid A \cup B) > \textrm{Cr}(B \mid A \cup B)$.[^note-10]
-2. $A$ is taken to be as probable as $B$ is iff $\textrm{Cr}(A \mid A \cup B) = \textrm{Cr}(B \mid A \cup B)$.
+1. $A$ is taken to be as probable as $B$ is iff $\textrm{Cr}(A \mid A \cup B) = \textrm{Cr}(B \mid A \cup B)$.
 
 Sentences (i) and (ii) can be taken to express a definition of comparative probabilities or, alternatively, a normative constraint. Let’s see how this account works for the Coin Case: Given the disjunction of “the coin is fair” and “the coin is both fair and unfair”, the credence in fairness should be 1 and the credence in the logical contradiction should be 0. So by (i), the fairness of the coin is taken as more probable than the logical contradiction, even though both are assigned unconditional credence 0.
 

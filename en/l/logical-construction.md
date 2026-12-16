@@ -71,10 +71,10 @@ Russell’s definition of natural numbers as classes of *similar*, or equinumero
 Giuseppe Peano (Peano 1889, 94)[^peano-1889] had stated axioms for elementary arithmetic, which were later formulated by Russell (1919, 8) as:
 
 1. 0 is a number.
-2. The successor of any number is a number.
-3. No two numbers have the same successor.
-4. 0 is not the successor of any number.
-5. If a property belongs to 0 and belongs to the successor of $x$ whenever it belongs to $x$, then it belongs to every number.
+1. The successor of any number is a number.
+1. No two numbers have the same successor.
+1. 0 is not the successor of any number.
+1. If a property belongs to 0 and belongs to the successor of $x$ whenever it belongs to $x$, then it belongs to every number.
 
 For Peano these were the axioms of number, which, along with axioms of classes and propositions, describe the properties of these entities and lead to the derivation of theorems that express the other important properties of those entities.
 
@@ -238,7 +238,7 @@ Again Quine echoes Russell’s language with his mention of a “neat” propert
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-construction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logical-construction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logical-construction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logical-construction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logical-construction" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logical-construction/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logical-construction&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logical-construction/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

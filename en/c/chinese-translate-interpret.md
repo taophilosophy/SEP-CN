@@ -109,11 +109,11 @@ The opening line of Chapter I reads:
 
 可 *kě* can-be/may-be
 
-A modal operator that makes the following verb passive—here “can/may be *dào-*ed*.”* The underlying active phrase structure is “_____ can *dào dào*, and the parallel in the second line is ”_____ can name names.“ We can coin, use, and mention terms. We can construct, point to, and follow ways.
+A modal operator that makes the following verb passive—here “can/may be *dào-*ed*.”* The underlying active phrase structure is “\_\_\_\_\_ can *dào dào*, and the parallel in the second line is ”\_\_\_\_\_ can name names.“ We can coin, use, and mention terms. We can construct, point to, and follow ways.
 
 非 *fēi* (it) is-not
 
-One of two negators. It negates a nominal predicate. The other *not* (不 *bù*) negates verb phrases. ”___ is not constant *dào*“
+One of two negators. It negates a nominal predicate. The other *not* (不 *bù*) negates verb phrases. ”\_\_\_ is not constant *dào*“
 
 常 *cháng* constant
 
@@ -131,11 +131,11 @@ Everything is the same except the metaphorical *dào* is replaced by the overtly
 Here are six translations of this passage.
 
 1. The way that can be spoken of is not the constant way. (Lau 1963: 57)[^lau-1963]
-2. The Way that can be told of is not an Unvarying Way. (Waley 1934: 141)[^waley-1934]
-3. The Tao that can be trodden is not the enduring and unchanging Tao. (Legge 1891 [1959]: 95)[^legge-1891]
-4. A Way that can be followed is not a constant Way. (Ivanhoe 2002: 1)[^ivanhoe-2002]
-5. Way-making (*dao)* that can be put into words is not really way-making. (Ames and Hall 2003: 77)[^ames-2003]
-6. As to a Dao—If it can be specified as a Dao, it is not a permanent Dao. (Moeller 2007: 3)[^moeller-2007]
+1. The Way that can be told of is not an Unvarying Way. (Waley 1934: 141)[^waley-1934]
+1. The Tao that can be trodden is not the enduring and unchanging Tao. (Legge 1891 [1959]: 95)[^legge-1891]
+1. A Way that can be followed is not a constant Way. (Ivanhoe 2002: 1)[^ivanhoe-2002]
+1. Way-making (*dao)* that can be put into words is not really way-making. (Ames and Hall 2003: 77)[^ames-2003]
+1. As to a Dao—If it can be specified as a Dao, it is not a permanent Dao. (Moeller 2007: 3)[^moeller-2007]
 
 The best philosophical translation will be the best philosophy permissible by the best lexical and syntactic theory. Lexically, the greatest variation in these translations is how they understand the verbal use of *dào.* The majority (1, 2, 5 & 6) make *dào* (v) a speech act or linguistic behavior. The others (3 & 4) reflect the metaphor’s logic, and make *dào*ing walking or following a way. The second line’s verbal use of ‘name’ is less puzzling because English treats naming as a speech act. Zhuangzi’s quip ”*Dào*s are made by walking them“ supports this lexical choice.
 
@@ -363,7 +363,7 @@ The classical Chinese texts are composites more or less, are neither clear nor p
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-translate-interpret" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-translate-interpret/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-translate-interpret&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chinese-translate-interpret/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chinese-translate-interpret" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chinese-translate-interpret/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chinese-translate-interpret&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chinese-translate-interpret/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -375,7 +375,7 @@ The classical Chinese texts are composites more or less, are neither clear nor p
 
 [Chinese Philosophy: ethics](../e/ethics-chinese.md) | [comparative philosophy: Chinese and Western](../c/comparphil-chiwes.md) | [Daoism](../d/daoism.md) | [Davidson, Donald](../d/davidson.md) | [incommensurability: of scientific theories](../i/incommensurability.md) | [linguistics: philosophy of](../l/linguistics.md) | [relativism](../r/relativism.md) | [truth](../t/truth.md) | [Turing test](../t/turing-test.md)
 
-`
+\`
 
 ### Acknowledgments
 

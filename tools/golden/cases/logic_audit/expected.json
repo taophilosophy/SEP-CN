@@ -1,2220 +1,2220 @@
 {
- "exit_code": 0,
- "stderr_text": "",
- "stdout_json": {
-  "schema": "logic-audit/v1",
-  "files": [
-   {
-    "path": "zh/a/action.md",
-    "slug": "action",
-    "sentences": 828,
-    "candidates": 42,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. About the Question: What is an Action?",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "The central question in philosophy of action is standardly taken to be…",
-      "zh": "行动哲学的核心问题通常被理解为：“是什么使某物成为行动？”然而，取决于我们把什么当作据以区分行动的对比类别，我们会得到该问题的不同版本。这些…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Causalism and Causal Theories of Action",
-      "en_block": 9,
-      "zh_block": 9,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Davidson’s ARC exposes a crucial fallacy with Melden’s argument (simil…",
-      "zh": "戴维森的 ARC 揭示了 Melden 论证中的一个关键谬误（Annette Baier（当时姓 Stoop）已在 Stoop 1962 中…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Causalism and Causal Theories of Action",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 6,
-      "zh_count": 2,
-      "en": "Although initially presented as an account of the nature of action exp…",
-      "zh": "戴维森的说明最初虽旨在阐明行动解释的性质，却也包含一种关于人类行动基本结构的理解。按戴维森的看法，一个为真的行动陈述（形式为“x φ 了”）…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Causalism and Causal Theories of Action",
-      "en_block": 21,
-      "zh_block": 21,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "One alternative to the causal view understands agency as a form of irr…",
-      "zh": "因果观点的一种替代方案把能动性理解为一种不可还原的行动者因果性。Chisholm（1964）[^chisholm-1964] 给出了该观点的…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Causalism and Causal Theories of Action",
-      "en_block": 41,
-      "zh_block": 41,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In the case of secondary deviance, a seemingly promising approach is t…",
-      "zh": "就继发偏离而言，一个看似有希望的办法是要求：“非基本”行动只有（大致）遵循行动者的计划时，才算意向行动（Mele and Moser 199…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first",
-      "zh_pattern": "neg_first,quant_first",
-      "sec": "## 3. Extended Action",
-      "en_block": 3,
-      "zh_block": 3,
-      "en": "Davidson’s work focuses mostly on “punctual actions”, actions that take place very quickly…",
-      "zh": "戴维森的工作大多聚焦于“时点行动”，即发生得极快、并且已经发生的行动。对戴维森而言，行动的典型例子可由“*α* 扳动了开关”这样的句子来描述（见 Davidson 1971）[^d…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 27,
-      "zh_block": 27,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "One argument has already been mentioned: If a person is asked, “Why ar…",
-      "zh": "其中一个论证已经提到过：如果有人被问“你为什么在 φ？”，而她（真诚地）回答“我没意识到自己在 φ”，那么她就不是在有意向地 φ。由此似乎可…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 33,
-      "zh_block": 33,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Premise 2: One can correctly assert *p* only if one knows *p*.",
-      "zh": "前提 2：只有当一个人知道 *p* 时，他才能正确地断言 *p*。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 39,
-      "zh_block": 39,
-      "en_count": 4,
-      "zh_count": 2,
-      "en": "There are two more influential arguments inspired by Anscombe that hav…",
-      "zh": "还有两个受安斯康姆启发、被用来捍卫知识与行动之联系的更有影响力的论证。第一个从这一观察开始：进行中的过程与其完成之间具有非偶然的联系（Tho…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 63,
-      "zh_block": 63,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "For a long time, this and similar examples (e.g. Bratman 1987, 37, Mel…",
-      "zh": "在很长一段时间里，这个例子以及类似的例子（例如 Bratman 1987, 37, Mele 1992, ch.8）[^bratman-19…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 63,
-      "zh_block": 63,
-      "en_count": 5,
-      "zh_count": 2,
-      "en": "For a long time, this and similar examples (e.g. Bratman 1987, 37, Mel…",
-      "zh": "在很长一段时间里，这个例子以及类似的例子（例如 Bratman 1987, 37, Mele 1992, ch.8）[^bratman-19…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 67,
-      "zh_block": 67,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The key difference between this case and the carbon copier is that the…",
-      "zh": "这一例子与复写副本例子的关键区别在于，行动者始终完全掌控自己的行动：他通过如此这般地移动双臂来给蓄水池注水，这一事实并非偶然。因此，没有理由…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 69,
-      "zh_block": 69,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Building on similar considerations, Piñeros Glasscock (2020b) presents…",
-      "zh": "在类似考虑的基础上，皮涅罗斯·格拉斯科克（2020b）提出了威廉姆森（2000）[^williamson-2000] 反明见性（anti-l…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 69,
-      "zh_block": 69,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Building on similar considerations, Piñeros Glasscock (2020b) presents…",
-      "zh": "在类似考虑的基础上，皮涅罗斯·格拉斯科克（2020b）提出了威廉姆森（2000）[^williamson-2000] 反明见性（anti-l…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 81,
-      "zh_block": 81,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Finally, views that fall under (iii) aim to show that even if there is…",
-      "zh": "最后，属于（iii）的观点旨在表明，即使行动与实践知识之间不存在 **蕴涵** 关系，二者之间仍可能有一种有趣的联系。例如，一些作者论证，行…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 87,
-      "zh_block": 87,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Here is a simple answer: A person can know that *p* (e.g. that she (he…",
-      "zh": "这里有一个简单的回答：一个人可以基于运用自己的意志而知道 *p*（例如知道自己［本人］正在走路），因为当她做到这一点时，*p* 为真。对这个…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "quant_first",
-      "zh_pattern": "neg_first",
-      "sec": "## 4. Practical Knowledge",
-      "en_block": 97,
-      "zh_block": 97,
-      "en": "There are, finally, several non-inferentialist stories about how practical knowledge is po…",
-      "zh": "最后，还有若干关于实践知识如何可能的非推论主义说明。一些说明诉诸知道如何或技能，把它视为意图借以确保其内容不仅为真而且得到证成、从而构成知识的状态（Setiya 2012; Sma…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "What are actions? The traditional answer is: they are *events* of a ce…",
-      "zh": "行动是什么？传统的回答是：行动是某种 **事件**（例如具有独特因果历史的事件）。无论如何，这正是安斯康姆（1957）[^anscombe-…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 61,
-      "zh_block": 61,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Regardless of how these questions are answered, a remaining challenge …",
-      "zh": "无论这些问题如何回答，仍有一项挑战：说明过程与事件之间的 **统一性**。也就是说，要说明：抹黄油的过程与行动成功时由此产生的“某人已抹好吐…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 65,
-      "zh_block": 65,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The example of the pumper displays another important Anscombean thesis…",
-      "zh": "抽水者的例子显示了安斯康姆的另一条重要论题（戴维森亦接受，见上文第 2.2 节）：单一事件可以例示不同的属性，而人们正是依据这些属性来描述它…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 67,
-      "zh_block": 67,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The most influential alternative to this “coarse-grained” account is a…",
-      "zh": "这一“粗粒度”说明最有影响的替代方案，是一种“细粒度”说明，它依据属性来个体化行动（以及更一般而言，事件）（Kim 1966; 1969; …"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "not",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 97,
-      "zh_block": 97,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "These are serious problems, and it is not clear that defenders of the …",
-      "zh": "这些是严重的问题，而且很难说细粒度观点的辩护者除了硬着头皮接受之外还能做什么。然而，也有人论证，粗粒度说明有同样违反直觉的蕴涵（Goldma…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 145,
-      "zh_block": 145,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "For example, if to do *A* one must do *B*, and to do *B* one must do *…",
-      "zh": "例如，如果要做 *A* 就必须做 *B*，要做 *B* 就必须做 *C*，如此以至无穷（*ad infinitum*），那么做任何事似乎都要…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 147,
-      "zh_block": 147,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Arguments of this sort convinced most scholars that there must be basi…",
-      "zh": "这类论证使大多数学者相信必定存在基本行动（不过早期异议见 Baier 1971 与 Sneddon 2001）[^baier-1971][^…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 147,
-      "zh_block": 147,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Arguments of this sort convinced most scholars that there must be basi…",
-      "zh": "这类论证使大多数学者相信必定存在基本行动（不过早期异议见 Baier 1971 与 Sneddon 2001）[^baier-1971][^…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 149,
-      "zh_block": 149,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "As several scholars have noted, part of what is at issue in this debat…",
-      "zh": "正如若干学者所指出的，这场争论部分取决于基本性概念的分歧，这些概念对应着对“通过做别的事”这一短语的不同理解（Baier 1971; Ann…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. The Ontology of Actions",
-      "en_block": 151,
-      "zh_block": 151,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "However, this widespread consensus about teleological basicness has re…",
-      "zh": "然而，这一关于目的论基本性的广泛共识近来受到迈克尔·汤普森及其他“素朴行动理论”辩护者的质疑（Thompson 2008, 107–119）…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. Constitutive Aim",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The question of what, if anything, is the constitutive (or formal) aim…",
-      "zh": "所谓意向行动的构成性（或形式）目的（或目标）究竟是什么、是否真有这样一种目的，这个问题问的是：是否存在某种一切行动都必然追求的东西，而不论其…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 6. Constitutive Aim",
-      "en_block": 9,
-      "zh_block": 9,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "Of course, one can explain my disappointment in many ways that do not …",
-      "zh": "当然，人们可以用许多并不似乎预设行动之构成性目的的方式来解释我的失望：我还有其他与搬到西雅图相冲突的目的，而我事先并未充分意识到这一点。也许…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 6. Constitutive Aim",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "There are various proposals of what the constitutive aim of an action …",
-      "zh": "关于行动的构成性目的究竟是什么，有各种提议。这一观点最传统的版本也许是：善是能动性的构成性目的，这可追溯至苏格拉底（*Protagoras*…"
-     }
-    ]
-   },
-   {
-    "path": "zh/a/axiom-choice.md",
-    "slug": "axiom-choice",
-    "sentences": 279,
-    "candidates": 9,
-    "samples": [
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "quant_first",
-      "zh_pattern": "neg_first",
-      "sec": "## 3. Maximal Principles and Zorn’s Lemma",
-      "en_block": 5,
-      "zh_block": 5,
-      "en": "To see the connection between the idea of a maximal element and *AC*, let us return to the…",
-      "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定一个由非空集构成的索引集族 我们称这样一个函数 为 上的一个 **潜在选择…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Maximal Principles and Zorn’s Lemma",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "To see the connection between the idea of a maximal element and *AC*, …",
-      "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定一个由非空集构成的索引集族 我们称…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 3. Maximal Principles and Zorn’s Lemma",
-      "en_block": 11,
-      "zh_block": 11,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Why is Zorn’s Lemma plausible? Here is an informal argument. Given a n…",
-      "zh": "佐恩引理为何可信？这里给出一个非正式的论证。给定非空归纳偏序集 ，任取 的一个元素 。若 是极大元，就此打住。否则取一个元素 ；若 是极大元…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first",
-      "zh_pattern": "neg_first,quant_first",
-      "sec": "## 4. Mathematical Applications of the Axiom of Choice",
-      "en_block": 33,
-      "zh_block": 33,
-      "en": "**Tychonov’s Theorem** (1930): the product of compact topological spaces is compact. This …",
-      "zh": "**吉洪诺夫定理**（1930）：紧致拓扑空间的积是紧致的。这一点在 Kelley 1950 中被证明等价于 *AC*。但对紧致豪斯多夫空间，它等价于 **BPI**（见下文），因…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. The Axiom of Choice and Logic",
-      "en_block": 19,
-      "zh_block": 19,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "**Predicative Comprehension**: , where *φ* contains no bound function …",
-      "zh": "**直谓概括**： ，其中 *φ* 不含受约束的函数变元或谓词变元。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. The Axiom of Choice and Logic",
-      "en_block": 53,
-      "zh_block": 53,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "To resolve the difficulty, we note that in deriving Excluded Middle fr…",
-      "zh": "为化解这一困难，我们注意到，从 **AC1L** 推导排中律时，本质地使用了直谓概括原理与函数的外延性原理[^note-18]。由此可知，在…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. The Axiom of Choice and Logic",
-      "en_block": 57,
-      "zh_block": 57,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The derivation of Excluded Middle from *AC* was first given by Diacone…",
-      "zh": "Diaconescu（1975）[^diaconescu-1975] 最早在范畴论框架中给出了从 *AC* 推导排中律的论证。他的证明的基本…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. The Axiom of Choice and Logic",
-      "en_block": 63,
-      "zh_block": 63,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "It is then easy to show that a subset is detachable if and only if it …",
-      "zh": "于是不难证明：一个子集可分离，当且仅当它有指示映射。"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/d/digital-art.md",
-    "slug": "digital-art",
-    "sentences": 442,
-    "candidates": 11,
-    "samples": [
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "neg_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 1. What is Digital Art?",
-      "en_block": 44,
-      "zh_block": 44,
-      "en": "What is it about the ways in which the works by Arcangel & Davis, and by Kalpakjian, are p…",
-      "zh": "阿坎杰尔与戴维斯以及卡尔帕克吉安的作品，其制作方式究竟有什么地方使它们在欣赏相关的意义上成为数字的？计算机成像依赖于数字计算机固有的可编程性与自动化。数字图像捕获依赖于采样，并随后…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 1. What is Digital Art?",
-      "en_block": 48,
-      "zh_block": 48,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "A program is a list of instructions, and instructions are strings of d…",
-      "zh": "程序是一份指令清单，而指令是数字串。现代数字计算机有一些组件，用于在机器内部复制和存储程序，并按适当顺序向计算机的处理单元提供指令。系统的输…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. What is Digital Art?",
-      "en_block": 52,
-      "zh_block": 52,
-      "en_count": 3,
-      "zh_count": 1,
-      "en": "A digitally recorded image need not appear any less richly detailed or…",
-      "zh": "数字记录的图像，其细节未必显得不如模拟图像丰富，色彩也未必不如模拟图像多变。尽管如此，用 D. N. 罗多维克（D. N. Rodowick…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. What is Digital Art?",
-      "en_block": 66,
-      "zh_block": 66,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The first proposal, on which cinematic motion is a secondary quality, …",
-      "zh": "第一个提议认为电影运动是一种第二性质，这有可能摧毁显象与错觉之间的区分。它提示了一种方式，把任何知觉错觉的情形都重新解释为涉及第二性质归赋的…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first",
-      "zh_pattern": "neg_first,quant_first",
-      "sec": "## 3. Appreciating Artworks in Digital Media",
-      "en_block": 9,
-      "zh_block": 9,
-      "en": "Apart from these important continuities, the media theorist’s inference from translatabili…",
-      "zh": "除了这些重要的连续性之外，媒介理论家从可转译性推出无媒介艺术的推论根本站不住脚。我们能够着手把《七武士》的影像“转译”为一部交响曲，并不意味着原作品缺乏媒介；它毕竟是一部影片，因此…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 3. Appreciating Artworks in Digital Media",
-      "en_block": 9,
-      "zh_block": 9,
-      "en_count": 3,
-      "zh_count": 1,
-      "en": "Apart from these important continuities, the media theorist’s inferenc…",
-      "zh": "除了这些重要的连续性之外，媒介理论家从可转译性推出无媒介艺术的推论根本站不住脚。我们能够着手把《七武士》的影像“转译”为一部交响曲，并不意味…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Interactivity",
-      "en_block": 15,
-      "zh_block": 15,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "“Rock where People Gather” illustrates that interactive works permit u…",
-      "zh": "《人聚之石》表明，交互作品使我们既能欣赏作品，也能欣赏交互所带来的属性。为界定交互艺术的这些特征，多米尼克·洛佩斯（Dominic Lope…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "quant_first",
-      "zh_pattern": "neg_first,quant_first",
-      "sec": "## 4. Interactivity",
-      "en_block": 19,
-      "zh_block": 19,
-      "en": "That users are responsible for generating certain features of an interactive work means th…",
-      "zh": "使用者负责生成交互作品的某些特征，这意味着他们的显示不同于非交互作品的显示，可以以几种不同方式发生（Lopes 2010: 37–38）[^lopes-2010]。两种方式中较不标…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Interactivity",
-      "en_block": 21,
-      "zh_block": 21,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The more standard of the two variable structures for interactive works…",
-      "zh": "交互作品两种可变结构中较标准的一种，是可重复的显示，例如大多数网络艺术与电子游戏，可以从多个位置多次访问，生成不同显示。尽管可重复作品更常见…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 4. Interactivity",
-      "en_block": 29,
-      "zh_block": 29,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "From the above, we can briefly infer the following scenarios: works li…",
-      "zh": "由上可以简要推出以下几种情形：数字照片之类的作品在本体论上类似于戏剧与音乐，因为它们由单一规定的显示类型构成。尽管显示类型可能允许多个显示（…"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/e/environmental-aesthetics.md",
-    "slug": "environmental-aesthetics",
-    "sentences": 380,
-    "candidates": 11,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. Historical Background",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Kant’s writings ignored the picturesque, but of the three aesthetic co…",
-      "zh": "康德的著作忽略了如画，但在上述三个审美概念中，如画可以说是最终留下最大遗产的一个。在其最初用法中，“如画”一词似乎只表示“像画一样”，即“艺…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Historical Background",
-      "en_block": 37,
-      "zh_block": 37,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "A second source of theoretical work was the nascent field of environme…",
-      "zh": "理论工作的第二个来源是新兴的环境哲学领域，其作品把美与美学作为更广泛环境哲学的要素（例如见 Shepard 1967 [1991]）[^sh…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. Historical Background",
-      "en_block": 39,
-      "zh_block": 39,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In an aside, Hepburn attributed the decline in philosophical interest …",
-      "zh": "Hepburn 在附论中把哲学界对自然美学的兴趣衰落部分归因于我们自身自然经验退化，提到“时尚而庸俗化的自然崇拜所强加的狂喜与虚伪”（196…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. Historical Background",
-      "en_block": 43,
-      "zh_block": 43,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "On the whole, subsequent work in environmental aesthetics has accepted…",
-      "zh": "总体而言，此后环境美学的工作接受了自然与环境一般可被审美欣赏的可能性，并试图理解这种欣赏。其结果描绘出一系列可能性：自然欣赏涉及什么、应如何…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Contemporary Views",
-      "en_block": 7,
-      "zh_block": 7,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Alongside his critique of the “scenic aesthetic”, Carlson developed th…",
-      "zh": "除了对“风景美学”的批判，Carlson 还把 Leopold 与 Muir 等环境思想家的观念发展为另一种观点，他最初称之为审美欣赏的“自…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. Contemporary Views",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Despite its prevalence, this cognitive/non-cognitive taxonomy is ill-f…",
-      "zh": "尽管这一认知/非认知分类法流行，它在逻辑上根基不稳，并遮蔽该领域一些核心问题。一个问题与更牢固的哲学用法冲突：在那用法中，“非认知”意味着缺…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Contemporary Views",
-      "en_block": 19,
-      "zh_block": 19,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Zangwill, for instance, holds that aesthetic appreciation (about inorg…",
-      "zh": "例如，Zangwill 认为审美欣赏（至少对无机自然）必须只涉及关于知觉形式的信念（2001）。另一些人主张，自然欣赏只受如下意识约束：所欣…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Aesthetics and Environmentalism",
-      "en_block": 9,
-      "zh_block": 9,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "One issue arises when this notion is used to ground the preservation o…",
-      "zh": "当这一观念被用来专门为 **自然** 环境的保存奠基时，会出现一个问题：在某些语境中，保护环境之美的措施可能也会使它不再自然（Godlovi…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "quant_first",
-      "zh_pattern": "neg_first",
-      "sec": "## 3. Aesthetics and Environmentalism",
-      "en_block": 15,
-      "zh_block": 15,
-      "en": "For some sympathetic to Aesthetic Protectionism, the idea of “positive aesthetics” has see…",
-      "zh": "对一些同情审美保护主义的人来说，“肯定美学”观念似乎为其部分困难提供了有吸引力的解决方案。这一观念是：自然的每一部分，若被恰当地看待，都是美的；或者也可以说，自然中没有丑。“恰当看…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "not",
-      "sec": "## 4. Themes and Directions in Recent Work",
-      "en_block": 15,
-      "zh_block": 15,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Still another interpretation of “ecological aesthetics” can be found i…",
-      "zh": "“生态美学”的另一种解释可见于近期中国哲学，若干作家发展了有力的“生态美学”版本（两个有英译的重要版本是 Cheng 2013a, 2016…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Themes and Directions in Recent Work",
-      "en_block": 47,
-      "zh_block": 47,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In response to this view, Hettinger argues that even if amoral, animal…",
-      "zh": "针对这一观点，Hettinger 主张，即便捕食造成的动物痛苦非道德，它仍是某种坏，是一种给我们对动物世界的审美经验染色的负价值。但他建议，…"
-     }
-    ]
-   },
-   {
-    "path": "zh/h/habermas.md",
-    "slug": "habermas",
-    "sentences": 907,
-    "candidates": 24,
-    "samples": [
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "neg_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 1. Biography",
-      "en_block": 25,
-      "zh_block": 29,
-      "en": "Needless to say, participants in the bourgeois public sphere were *de facto* almost all ed…",
-      "zh": "无须说，资产阶级公共领域的参与者 **事实上** 几乎全是受过教育的、拥有财产的资产阶级男性，此外还有一些来自贵族的同情者。哈贝马斯承认，资产阶级公共领域在其鼎盛时期具有选择性的成…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Biography",
-      "en_block": 31,
-      "zh_block": 35,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Habermas sees the modern public sphere as, in many ways, the victim of…",
-      "zh": "在哈贝马斯看来，现代公共领域在许多方面是自身成功的受害者。当它远远超出最初的基础——受过教育的男性有产者——之后，物质不平等便不再能被搁置一…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 1. Biography",
-      "en_block": 33,
-      "zh_block": 37,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Habermas continues to make use of the concept of the public sphere in …",
-      "zh": "哈贝马斯在后来的著作中仍沿用公共领域概念（1973a [1975: 37–8, 48]；1992b [1996b]），并详细说明它在现代社会…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 1. Biography",
-      "en_block": 49,
-      "zh_block": 53,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "Around the time of his move to Starnberg in 1971 Habermas initiated a …",
-      "zh": "1971 年迁往施塔恩贝格前后，哈贝马斯着手彻底改造自己的社会理论框架，最终发展出成熟的交往范式（McCarthy 1978）[^mccar…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first,quant_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 3. Discourse Ethics",
-      "en_block": 16,
-      "zh_block": 16,
-      "en": "On this picture, argumentation is a rule-governed practice, not a verbal free-for-all. Hab…",
-      "zh": "在这一图景中，论证是一种受规则支配的实践，而不是毫无约束的口舌之争。哈贝马斯区分出三个层次的规则。第一是逻辑的基本规则，如矛盾律，以及可普遍化与一致性这两条基本语义规则（1983 …",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Discourse Ethics",
-      "en_block": 16,
-      "zh_block": 16,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "On this picture, argumentation is a rule-governed practice, not a verb…",
-      "zh": "在这一图景中，论证是一种受规则支配的实践，而不是毫无约束的口舌之争。哈贝马斯区分出三个层次的规则。第一是逻辑的基本规则，如矛盾律，以及可普遍…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 3. Discourse Ethics",
-      "en_block": 38,
-      "zh_block": 38,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "No speaker may be prevented, by internal or external coercion, from ex…",
-      "zh": "任何言说者都不得因内在或外在的强制而被阻止行使（1）和（2）所规定的权利（1983 [1990: 89]; Rehg 1994: 62）[^…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Discourse Ethics",
-      "en_block": 44,
-      "zh_block": 44,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Habermas assumes that the rules (1), (2) a–c, and (3) above can be ide…",
-      "zh": "哈贝马斯假定，上述规则（1）、（2）a–c 与（3）可以通过施为性自相矛盾的检验来识别。当言说者通过以言行事行为——比如断言——在语用上援引…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 3. Discourse Ethics",
-      "en_block": 70,
-      "zh_block": 70,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "(D) now merely “expresses the meaning of post-conventional requirement…",
-      "zh": "（D）现在仅仅“表达了后习俗的证成要求的意义”（1992b [1996b: 107]），并与前提（2）一起给出。据说它仅仅阐明了“行动规范得…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "neg_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 3. Discourse Ethics",
-      "en_block": 90,
-      "zh_block": 94,
-      "en": "It is primarily Habermas’s introduction of a tripartite typology of practical reason—the e…",
-      "zh": "推动哈贝马斯在《在事实与规范之间》中回归康德的，主要是他引入的一种实践理性三分类型学：实践理性的伦理运用、道德运用与实用运用。尤其是，哈贝马斯引入了一种伦理商谈概念，它不同于道德商…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "should",
-      "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
-      "en_block": 15,
-      "zh_block": 17,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "It is surrounded by and embedded in an “informal” public sphere, an “o…",
-      "zh": "议会复合体四周环绕着一个“非正式的”公共领域，同时也嵌身其中。这个公共领域由各类话语——道德的、伦理的、实用的——构成，是“开放而包容的网络…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
-      "en_block": 17,
-      "zh_block": 19,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "This model can also be thought of in terms of the circulation of commu…",
-      "zh": "这一模型也可以从交往权力由边缘向中心循环的角度来理解：公民社会中不受管制的交往与话语之流围攻政治系统，“但并不意图征服它”（1992b [1…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
-      "en_block": 21,
-      "zh_block": 25,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "William E. Scheuerman’s objection is pertinent here. On Habermas’s vie…",
-      "zh": "威廉·朔伊尔曼（William E. Scheuerman）的反对意见在这里切中要害。在哈贝马斯看来，法律在公民社会中循环的交往权力与法律系…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
-      "en_block": 45,
-      "zh_block": 53,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "One difficulty facing Habermas is to square his claims that (a) democr…",
-      "zh": "哈贝马斯面临的一个困难是：如何使以下主张彼此相容——(a) 民主话语是三类话语的混合体；(b) 政治合法性是 **自成一类** 的，在伦理上…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
-      "en_block": 57,
-      "zh_block": 65,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "The first three rights are supposed to arise theoretically from the ap…",
-      "zh": "前三种权利据说在理论上产生于商谈原则对法律形式的运用。这些是公民若要“以实在法合法地规管共同生活”就必须相互授予的权利（1992b [199…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. Methodology and Philosophical Framework",
-      "en_block": 29,
-      "zh_block": 31,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "A conception of *philosophy as the queen of the sciences,* with its ow…",
-      "zh": "一种 **哲学作为科学的女王** 的观念：哲学有自己独特的方法与知识形式，与自然科学和社会科学不同，能够对实在的本性与生命的意义提供特殊洞见…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. Methodology and Philosophical Framework",
-      "en_block": 46,
-      "zh_block": 48,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "The metaphysical philosopher is an isolated figure, aiming through the…",
-      "zh": "形而上学哲学家是一个孤立的形象，力图运用个人理性，获得对作为整体的实在的中立观察者视角，并产生关于普遍必然真理的知识。相比之下，后形而上学哲…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. Constitutional Patriotism, Cosmopolitanism, and International Law",
-      "en_block": 21,
-      "zh_block": 25,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "The second criticism is that supposedly constitutional-patriotic ident…",
-      "zh": "第二种批评是：所谓的宪法爱国主义认同，实际上是占主导地位的多数文化的厚认同，只是被伪装起来（Laborde 2002: 593–9）[^la…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 6. Constitutional Patriotism, Cosmopolitanism, and International Law",
-      "en_block": 33,
-      "zh_block": 37,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "**National:** nation states (2009 chapter 7: 115–6). Although they are…",
-      "zh": "**国家层面**：民族国家（2009 第 7 章：115–6）。在全球化世界中，国家虽不再拥有完整主权，但仍在其领土内垄断暴力手段的使用。国…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 7. Religion and Postsecularism",
-      "en_block": 33,
-      "zh_block": 39,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "His postsecular political theory, then, applies mostly to European and…",
-      "zh": "因此，他的后世俗政治理论主要适用于欧洲及其他西方具有稳固世俗民主传统的国家；这些国家必须顾及宗教少数群体的存在（2009 第 5 章：59）…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 7. Religion and Postsecularism",
-      "en_block": 47,
-      "zh_block": 55,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Second, religious and non-religious citizens in civil society must und…",
-      "zh": "第二，公民社会中的宗教公民与非宗教公民须经历互补的学习过程，学会反思自己的信念（2005b 第 5 章 [2008a: 111–2]）。对宗…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 7. Religion and Postsecularism",
-      "en_block": 49,
-      "zh_block": 57,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Taken together, Habermas claims, these learning processes help to equa…",
-      "zh": "哈贝马斯认为，这些学习过程合在一起，有助于拉平宗教公民与非宗教公民所负的认知负担。他论证说，这一后世俗审议民主模型解决了世俗主义强加给宗教信…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 7. Religion and Postsecularism",
-      "en_block": 49,
-      "zh_block": 57,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Taken together, Habermas claims, these learning processes help to equa…",
-      "zh": "哈贝马斯认为，这些学习过程合在一起，有助于拉平宗教公民与非宗教公民所负的认知负担。他论证说，这一后世俗审议民主模型解决了世俗主义强加给宗教信…"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/i/imprecise-probabilities.md",
-    "slug": "imprecise-probabilities",
-    "sentences": 677,
-    "candidates": 24,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Introduction",
-      "en_block": 38,
-      "zh_block": 38,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Further, learning in the Bayesian model of belief is effected by *cond…",
-      "zh": "此外，在贝叶斯信念模型中，学习通过 **条件化** 实现。如果你得知命题 （且未得知其他任何东西），那么你学习之后对 的信念由 给出。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Introduction",
-      "en_block": 56,
-      "zh_block": 56,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Then we define as . That is, the set of expected values for members of…",
-      "zh": "接着定义 为 。即 中各成员的期望值之集。对 也有与 相同的保留： 在多大程度上充分表征你对赌局价值的态度，仍有疑问。在不引起歧义时，本文常…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 1. Introduction",
-      "en_block": 56,
-      "zh_block": 56,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Then we define as . That is, the set of expected values for members of…",
-      "zh": "接着定义 为 。即 中各成员的期望值之集。对 也有与 相同的保留： 在多大程度上充分表征你对赌局价值的态度，仍有疑问。在不引起歧义时，本文常…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Introduction",
-      "en_block": 62,
-      "zh_block": 62,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "An important parameter in an IP theory is the normative force the theo…",
-      "zh": "IP 理论的一个重要参数，是该理论被设定具有的规范力量。非精确是义务性的，还是仅仅可允许的？它是 **始终** 可允许／义务性的，还是只在某…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 1. Introduction",
-      "en_block": 66,
-      "zh_block": 66,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "There are a variety of aspects of a body of evidence that could make a…",
-      "zh": "一组证据有诸多方面可能影响你应当如何回应它。我们可以问证据 **有多少**（证据权重）。可以问证据是否均衡，或是否强烈偏向某个假说而非另一个…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 7,
-      "zh_block": 7,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Consider two logically unrelated propositions and . Now consider the f…",
-      "zh": "考虑两个逻辑上无关的命题 与 。现在看图 1 所示这个简单模型的四种“状态描述”。于是 ，依此类推。现在定义 。或者，考虑三个以下述方式相联…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Imagine if you had a precise prior that made you certain of (this is c…",
-      "zh": "设想你有一个使你确信 的精确先验（这与上述约束相容，因为 本来不受约束）。此时看到 朝上，应当成为硬币正面朝上的证据。游戏设定使得这些看似无…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 23,
-      "zh_block": 23,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "White considers dilation to be a problem since learning doesn’t *seem*…",
-      "zh": "White 认为膨胀是个问题，因为学习 **似乎** 与 无关。也就是说，由于你对 无知，得知硬币是否以 朝上落下，似乎不能告诉你任何关于硬…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 29,
-      "zh_block": 29,
-      "en_count": 4,
-      "zh_count": 2,
-      "en": "Consider a group of agents who each had precise credences in the above…",
-      "zh": "考虑一组行动者，他们在上述硬币情形中各自持有精确信度，但对 的先验各不相同。他们起初对 的先验都是一半。学习 之后，这些行动者关于 的后验意…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 31,
-      "zh_block": 31,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "There are two apparent problems with dilation. First, the belief-movin…",
-      "zh": "膨胀有两个明显问题。第一，看似无关的证据会产生移动信念的效果；第二，学习某些证据会使你的信念区间变宽。上述评论针对的是第一个问题。Peder…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 33,
-      "zh_block": 33,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Even if we accept dilation as a fact of life for the imprecise probabi…",
-      "zh": "即使我们接受膨胀是非精确概率论者必须面对的现实，它仍然 **怪异**。即使接受上述全部论证，说你对 的信念发生了膨胀——**无论你学到什么*…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 51,
-      "zh_block": 51,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Imagine there are two live hypotheses and . You have no idea how likel…",
-      "zh": "设想有两个仍在考虑的假说 与 。你不知道它们有多可能，但它们互斥且穷尽。然后你获得某些证据 。一些简单的概率论表明，对每个 都有如下关系（令…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 61,
-      "zh_block": 61,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Joyce (2011)[^joyce-2011] and Rinard (2013)[^rinard-2013] have both di…",
-      "zh": "Joyce（2011）[^joyce-2011] 与 Rinard（2013）[^rinard-2013] 都讨论过这个问题。Rinard …"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 67,
-      "zh_block": 67,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "One important use that models of belief can be put to is as part of a …",
-      "zh": "信念模型的一项重要用途，是作为理性决策理论的一部分。IP 也不例外。然而，用非精确概率作决策存在一些问题。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 67,
-      "zh_block": 67,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "One important use that models of belief can be put to is as part of a …",
-      "zh": "信念模型的一项重要用途，是作为理性决策理论的一部分。IP 也不例外。然而，用非精确概率作决策存在一些问题。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "should",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 71,
-      "zh_block": 71,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "A more serious worry confronts IP when you have to make sequences of d…",
-      "zh": "当必须作一连串决策时，IP 面临更严重的忧虑。经济学中有丰富文献讨论不按正统期望效用最大化者行事的行动者的决策序列（Seidenfeld 1…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 82,
-      "zh_block": 82,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Even if Elga’s argument worked and there were no good imprecise decisi…",
-      "zh": "即使 Elga 的论证成立，且不存在好的非精确决策规则，那也不能表明 IP 是错误的信息念模型。我们希望能够在各种事情上表征悬置判断，包括在…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 86,
-      "zh_block": 86,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Imprecise probabilities aren’t a radically new theory. They are merely…",
-      "zh": "非精确概率并非一种彻底全新的理论。它只是针对歧义情境对既有信念模型作轻微修改。你的信度常常足够精确，而你可用的行动会如此这般，以致你的行事多…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 86,
-      "zh_block": 86,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Imprecise probabilities aren’t a radically new theory. They are merely…",
-      "zh": "非精确概率并非一种彻底全新的理论。它只是针对歧义情境对既有信念模型作轻微修改。你的信度常常足够精确，而你可用的行动会如此这般，以致你的行事多…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 92,
-      "zh_block": 92,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "One of the most straightforward understandings of degree of belief is …",
-      "zh": "对置信度最直接的理解之一，是用行动者的极限下注意愿来解释信度。这一观念可追溯到 Ramsey（1926）[^ramsey-1926] 与 d…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 101,
-      "zh_block": 101,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "A related interpretation of credence is to understand credence as bein…",
-      "zh": "一种相关的信度解释，是把信度理解为对行动者行动倾向的表征。这种解释把信度视为这样一个函数：你经引出而表达的偏好与观察到的行动，可以相对于该概…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 115,
-      "zh_block": 115,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Imprecise probabilities is a theory born of our limitations as reasoni…",
-      "zh": "非精确概率是一门源于我们作为推理行动者的局限、以及我们证据基础之局限的理论。只要我们拥有更好的证据，单一概率函数就够了。但既然我们的证据薄弱…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philosophical questions for IP",
-      "en_block": 119,
-      "zh_block": 119,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Let’s imagine that we had a second order probability defined over the …",
-      "zh": "设想我们有一个定义在（一阶）概率集 上的二阶概率 *μ*。我们就可以通过 把不确定性归约为单一函数（若 有限；为简单起见，本文只讨论这一情形…"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/j/japanese-aesthetics.md",
-    "slug": "japanese-aesthetics",
-    "sentences": 376,
-    "candidates": 13,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. *Mono no aware*: the Pathos of Things",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "The meaning of the phrase *mono no aware* is complex and has changed o…",
-      "zh": "物哀一语的含义复杂，且随时间而变化，但它基本指“事物”（mono）的“情致”（aware），这种情致源于事物的短暂。在 8 世纪日本诗歌经典…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "should",
-      "sec": "## 2. *Mono no aware*: the Pathos of Things",
-      "en_block": 11,
-      "zh_block": 11,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Insofar as we don’t rejoice in life we fail to appreciate the pathos o…",
-      "zh": "我们若不欢欣于生，便无法体会那些与我们共处的事物的情致。对我们大多数人而言，其中一些事物虽无常，却会比我们存续更久。尤其当它们曾被爱过，便会…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. *Mono no aware*: the Pathos of Things",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "The well-known literary theorist Motoori Norinaga brought the idea of …",
-      "zh": "著名文学理论家本居宣长通过研究《源氏物语》，把物哀观念推到文学理论的前沿；他的研究表明，这一现象是《源氏物语》的中心主题。他主张更宽泛地理解…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. *Mono no aware*: the Pathos of Things",
-      "en_block": 15,
-      "zh_block": 15,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The films of Ozu Yasujirō, who is often thought to be the most “Japane…",
-      "zh": "小津安二郎常被视为最具“日本性”的日本电影导演，他的电影是一系列传达物哀的练习。Stanley Cavell 的观察——“电影让我们回到并延…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. *Mono no aware*: the Pathos of Things",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 3,
-      "zh_count": 1,
-      "en": "The most frequently cited example of *mono no aware* in contemporary J…",
-      "zh": "在当代日本，物哀最常被引用的例子是对樱花的传统喜爱，其表现是每年大批人群外出赏樱（并在樱花树下野餐）。日本樱花的花本身并不比梨树或苹果树的花…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "neg_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 3. *Wabi*: Simple, Austere Beauty",
-      "en_block": 5,
-      "zh_block": 5,
-      "en": "In the *Nampōroku* (1690), a record of sayings by the tea master Sen no Rikyū, we read: “I…",
-      "zh": "在《南方录》（Nampōroku，1690）——一部记录茶道大师千利休言说的书——中，我们读到：“在小[茶]室中，每一件器具都宜略有不足。有人稍见器物有损便不喜欢；这种态度表明完全…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. *Sabi:* Rustic Patina",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Contrasting with the colorful beauty of the blossoms, the more subdued…",
-      "zh": "与花丛的绚丽之美形成对比，柏树更为含蓄的优雅——无疑比看见它的人更古老，却同样孤寂——典型地体现了寂的诗意情调。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "should",
-      "sec": "## 5. *Sabi:* Rustic Patina",
-      "en_block": 29,
-      "zh_block": 29,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "It is surely fitting that one should perform those most natural functi…",
-      "zh": "人在自然而非高科技的环境中，履行排尿与排便这些最自然的功能，把大地恩赐的残余归还大地，这无疑是相称的。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. *Yūgen*: Mysterious Grace",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Kamo no Chōmei, the author of the well-known *Hōjōki* (An Account of m…",
-      "zh": "《方丈记》（Hōjōki，1212）的作者鸭长明也写过诗论，并认为幽玄是他那个时代诗歌的首要关切。他这样描述幽玄的特征：“它像是一个秋日傍晚…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 6. *Yūgen*: Mysterious Grace",
-      "en_block": 7,
-      "zh_block": 7,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "This passage instantiates a general feature of East-Asian culture, whi…",
-      "zh": "这段话体现了东亚文化的一个普遍特征：它偏爱暗示，而非明说与完整。幽玄并不像有时人们所设想的那样，与超越此世的另一个世界相关，而是与我们所在世…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first",
-      "zh_pattern": "neg_first,quant_first",
-      "sec": "## 7. *Yūgen* and Landscape Painting",
-      "en_block": 15,
-      "zh_block": 15,
-      "en": "Sesshū does not seek to render every detail of the landscape to achieve representational v…",
-      "zh": "雪舟并不追求渲染山水的每个细节以取得再现的逼真，也不追求描绘一个对主体而言可辨认的客体。其目标只是给出树木、山峦或水流的暗示或痕迹，而这些似乎否定自身作为客体。因此，雪舟不勾勒形态…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 7. *Yūgen* and Landscape Painting",
-      "en_block": 15,
-      "zh_block": 15,
-      "en_count": 4,
-      "zh_count": 0,
-      "en": "Sesshū does not seek to render every detail of the landscape to achiev…",
-      "zh": "雪舟并不追求渲染山水的每个细节以取得再现的逼真，也不追求描绘一个对主体而言可辨认的客体。其目标只是给出树木、山峦或水流的暗示或痕迹，而这些似…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 9. *Kire*: Cutting",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "A distinctive notion in Japanese aesthetic discourse is that of the “c…",
-      "zh": "日本美学话语中一个独特的观念是“切”（kire）或“切续”（kire-tsuzuki）。“切”是临济宗禅佛教的基本修辞，尤其在禅宗大师白隐（…"
-     }
-    ]
-   },
-   {
-    "path": "zh/k/kokugaku-school.md",
-    "slug": "kokugaku-school",
-    "sentences": 303,
-    "candidates": 16,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Matters of Definition",
-      "en_block": 9,
-      "zh_block": 9,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "After the Meiji Restoration of 1868 Kokugaku became an ideologically c…",
-      "zh": "1868 年明治维新之后，国学成为一个带有意识形态色彩的学术领域，被用来在国内外塑造帝国与帝国臣民。它还催生了有关民俗学与民族志的相关研究。…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. The Emergence of Kokugaku",
-      "en_block": 25,
-      "zh_block": 25,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Many scholars credit Azumamaro with petitioning the Bakufu in 1728 to …",
-      "zh": "许多学者把 1728 年向幕府请愿创办国学学堂归功于春满。尽管请愿未果，它仍简明陈述了国学的目标以及荷田学派为其提出的有力理由："
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. The Emergence of Kokugaku",
-      "en_block": 29,
-      "zh_block": 29,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "After Azumamaro’s death in 1736, the center of native studies shifted …",
-      "zh": "1736 年春满去世后，本土研究的中心从京都转移到江户；在江户，春满的学问已由其养子荷田在满（1706—1751）承接。随后，春满的另一位学…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Mabuchi was raised in Hamamatsu along the roadway linking Kyoto and Ed…",
-      "zh": "真渊在滨松长大，此地坐落在连接京都与江户的驿道上。荷田春满的侄女教他读书，他由此早年即对神道与和歌产生兴趣，这种兴趣后来成为他逃避现实的热情…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Mabuchi began lecturing to hundreds of students, many of whom would ga…",
-      "zh": "真渊开始向数百名学生讲学，其中许多人聚集在江户边缘他家宅邸的檐廊旁。他的学堂是第一所成功的国学私立学堂——后来者继起——他本人也是声名在外的…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 21,
-      "zh_block": 21,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Motoori Norinaga made pioneering and lasting contributions in all aspe…",
-      "zh": "本居宣长在国学各个方面都有开创性而持久的建树：他把《源氏物语》的文学批评提升到新高度，其影响延续至今；他的代表作是对公元 712 年《古事记…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 23,
-      "zh_block": 23,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Norinaga applied the concept of *mono no aware* (the sadness/pity of t…",
-      "zh": "宣长把“物哀”（mono no aware，事物的哀愁／哀怜）概念应用于《源氏物语》，也应用于《新古今和歌集》中的和歌；这些作品曾为其师真渊…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 27,
-      "zh_block": 27,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In an analogous manner, Norinaga extolled the elegance and refinement …",
-      "zh": "与此类似，宣长盛赞《新古今和歌集》诗篇的优雅与洗练（miyabiyaka）。他解释说，这缘于其中众多诗人能够充分超脱个人境遇，从而通过其技艺…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 29,
-      "zh_block": 29,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "Norinaga’s work on *Kojiki* formed the basis for his understanding of …",
-      "zh": "宣长对《古事记》的研究，构成了他理解日本神之道（kami no michi，汉字读作“神道”，即 Shintō）的基础。他怀着对该文本作为“…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 45,
-      "zh_block": 45,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "All one can know with certainty, according to Norinaga, is what is rec…",
-      "zh": "在宣长看来，人能够确知的一切，就是《古事记》神代卷所记载的内容；这一文本使神代变得切近，不再像真渊那里那样遥远。人的责任是“随神而行”（ka…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 49,
-      "zh_block": 49,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "<table> <tbody> <tr> <td>Though he may think himself</td> <td>Karagoko…",
-      "zh": "表 1"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 49,
-      "zh_block": 49,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "<table> <tbody> <tr> <td>Though he may think himself</td> <td>Karagoko…",
-      "zh": "表 1"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Philological Kokugaku",
-      "en_block": 55,
-      "zh_block": 63,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "<table> <tbody> <tr> <td>Polluted Yomi</td> <td>Kitanakuni</td> </tr> …",
-      "zh": "表 2"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. Meiji Period (1868–1912) Kokugaku",
-      "en_block": 19,
-      "zh_block": 17,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The Hirata school had placed primacy on the *kami* Ōkuninushi, lord of…",
-      "zh": "平田学派曾把地下之主大国主神与三创造神之一天之御中主神（Ame-no-Minakanushi）置于首要地位。与之相对，这一观点被隆正与美静所…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 6. Kokugaku after Meiji",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Looking beyond the scope of the current entry, during the early decade…",
-      "zh": "超出本词条的范围来看，在 20 世纪最初几十年，可以观察到国学分化为众多领域。这些领域类似于两个世纪前塑造荷田春满国学的广义日本研究：在柳田…"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/l/logic-dynamic.md",
-    "slug": "logic-dynamic",
-    "sentences": 365,
-    "candidates": 11,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Introduction",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Pratt’s original dynamic logic of programs was a *first-order* modal l…",
-      "zh": "Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命题动态逻辑**（PDL）是它的命题对应物。它在 Fischer 与 …"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 138,
-      "zh_block": 138,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "If is a set of formulas and is a formula then we say that is -deducibl…",
-      "zh": "若 是公式集而 是公式，则当存在公式序列 ，使得 ，且对一切 ， 或是某个公理图式的实例，或是 中的公式，或是按某条推理规则由序列中在先的公…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 200,
-      "zh_block": 200,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "The complete axiomatization of PDL is a recursive definition of the se…",
-      "zh": "PDL 的完全公理化，是对有效 PDL 公式集——换言之，是对其否定不可满足的公式集——的递归定义。因此，就问题 (PDL-SAT) 而言，…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 200,
-      "zh_block": 200,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The complete axiomatization of PDL is a recursive definition of the se…",
-      "zh": "PDL 的完全公理化，是对有效 PDL 公式集——换言之，是对其否定不可满足的公式集——的递归定义。因此，就问题 (PDL-SAT) 而言，…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 206,
-      "zh_block": 206,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "The finite model property offers a basis for a sub-procedure (SP2) tha…",
-      "zh": "有穷模型性质为子过程 (SP2) 提供了基础：该子过程逐一枚举 PDL 的有穷模型，并检验其中是否有满足该公式者。（对一切公式 与一切有穷模…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 206,
-      "zh_block": 206,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The finite model property offers a basis for a sub-procedure (SP2) tha…",
-      "zh": "有穷模型性质为子过程 (SP2) 提供了基础：该子过程逐一枚举 PDL 的有穷模型，并检验其中是否有满足该公式者。（对一切公式 与一切有穷模…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 208,
-      "zh_block": 208,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Now, combining (SP1) and (SP2) together we have a way of deciding whet…",
-      "zh": "现在，把 (SP1) 与 (SP2) 结合起来，我们便有了判定 PDL 公式 是否可满足的方法。只需让二者并行运行：若 可满足，(SP2) …"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 2. Definitions and fundamental results",
-      "en_block": 210,
-      "zh_block": 210,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "If the procedure that is obtained is sufficient to conclude that the p…",
-      "zh": "这样得到的过程虽足以断定问题 (PDL-SAT) 是可判定的，但在实践中效率很低。有一个结果——归功于 Fischer 与 Ladner […"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Structured programming and correctness of programs",
-      "en_block": 41,
-      "zh_block": 41,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The proofs start by assuming the premises of the rules. Then by using …",
-      "zh": "证明从假定规则的各前提开始。然后，只使用这些假定以及 PDL 的公理与规则——不用其他任何东西——目标在于确立规则的结论在逻辑上随之成立。因…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "quant_first",
-      "zh_pattern": "neg_first",
-      "sec": "## 3. Structured programming and correctness of programs",
-      "en_block": 74,
-      "zh_block": 74,
-      "en": "By Hoare’s own admission in Hoare [1979], his original calculus was merely a starting poin…",
-      "zh": "按霍尔本人在霍尔 [1979] 中的说法，他最初的演算只是一个起点，带有不少局限。尤其是，它只允许人们推理 **部分** 正确性。也就是说，语句 的真只保证：*α* 的一切执行，只…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/l/logic-preference.md",
-    "slug": "logic-preference",
-    "sentences": 463,
-    "candidates": 13,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. Semantic approaches to preference logic",
-      "en_block": 122,
-      "zh_block": 122,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "and *u* dominates *V* if there is no such that .",
-      "zh": "而 *u* 支配 *V*，当且仅当不存在 使得 。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. Semantic approaches to preference logic",
-      "en_block": 122,
-      "zh_block": 122,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "and *u* dominates *V* if there is no such that .",
-      "zh": "而 *u* 支配 *V*，当且仅当不存在 使得 。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 3. Semantic approaches to preference logic",
-      "en_block": 124,
-      "zh_block": 124,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The complete axiomatization of Halpern (1997)[^halpern-1997] when is a…",
-      "zh": "当 是偏序时，Halpern（1997）[^halpern-1997] 的完全公理化由图 7 所列公理与规则组成。公理 2 对应 的自反性，…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 4. Reason-based preference",
-      "en_block": 11,
-      "zh_block": 11,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In contrast, an *intrinsic preference* is a preference based purely on…",
-      "zh": "相反，**内在偏好** 是纯粹基于个人喜好的偏好，不需要任何明确的理由或证成。例如，某人可能偏好红葡萄酒胜过白葡萄酒，仅仅因为她喜欢那种味道…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Reason-based preference",
-      "en_block": 67,
-      "zh_block": 67,
-      "en_count": 3,
-      "zh_count": 1,
-      "en": "The works of Dietrich and List (2013a,b) explore rationality by contra…",
-      "zh": "Dietrich 与 List（2013a, b）的工作通过对照 **结构合理性** 与 **实质合理性** 来探讨合理性：结构合理性关注偏…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 4. Reason-based preference",
-      "en_block": 67,
-      "zh_block": 67,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The works of Dietrich and List (2013a,b) explore rationality by contra…",
-      "zh": "Dietrich 与 List（2013a, b）的工作通过对照 **结构合理性** 与 **实质合理性** 来探讨合理性：结构合理性关注偏…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "not",
-      "sec": "## 4. Reason-based preference",
-      "en_block": 81,
-      "zh_block": 81,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "To evaluate a choice such as whether or not to install a fire alarm, t…",
-      "zh": "为评价是否安装火灾报警器之类的选择，模型使用 **选取函数** *s* 找出与真实世界最接近的备选世界，以供比较。例如，它比较："
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 4. Reason-based preference",
-      "en_block": 83,
-      "zh_block": 83,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "world , where a fire alarm is installed (a safer world), and world , w…",
-      "zh": "世界 ：安装了火灾报警器（更安全的世界）； 世界 ：未安装火灾报警器（当前、较不安全的世界）。"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 4. Reason-based preference",
-      "en_block": 90,
-      "zh_block": 90,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Finally, the preference relation can be formally defined using modal e…",
-      "zh": "最后，偏好关系可用模态表达式形式定义。例如， 成立，只要出于安全理由，安装报警器（由 *p* 表示）胜过不安装，记作安全效用尺度 。若同时考…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. Dynamics of preference change",
-      "en_block": 88,
-      "zh_block": 88,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "To track changes across different levels—at the world layer and the pr…",
-      "zh": "为追踪不同层次——世界层与优先层——之间的变化，我们定义一个特定的技术概念。给定优先更新 与世界层映射 ，称 *α* **诱导** *σ*，…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. Dynamics of preference change",
-      "en_block": 122,
-      "zh_block": 122,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "However, if her beliefs change (e.g., if she learns that has a low pri…",
-      "zh": "然而，如果她的信念改变（例如得知 价格低），她的偏好可能转向偏好 而非 。这突显了由信念更新引起的偏好改变与由优先性移动引起的偏好改变之间的…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 7. Preference across research fields",
-      "en_block": 11,
-      "zh_block": 11,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "If we write for the conditional “if *φ* then *ψ*”, then under suitable…",
-      "zh": "若我们用 表示条件句“如果 *φ* 那么 *ψ*”，则在适当条件下，可定义 *φ* 优于 *ψ*，当且仅当 蕴含 *φ* 而非 *ψ*。"
-     },
-     {
-      "rule": "align",
-      "detail": "1 节块数不一致，已跳过"
-     }
-    ]
-   },
-   {
-    "path": "zh/n/newton-principia.md",
-    "slug": "newton-principia",
-    "sentences": 709,
-    "candidates": 35,
-    "samples": [
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 1. Overview: The Importance of the Work",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "The retrospective view of the *Principia* has been different in the af…",
-      "zh": "在爱因斯坦狭义与广义相对论之后，对《原理》的回顾性看法已不同于整个 19 世纪。如今人们认为，牛顿理论只在有限情形中作为高度近似成立；这与牛…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 2. The Historical Context of the *Principia*",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The view is commonplace that what Newton did was to put forward his th…",
-      "zh": "一种常见的看法是：牛顿所做的，是提出他的引力理论来解释开普勒已经确立的轨道运动“定律”；而引力定律的普遍性最终把行星对开普勒运动的偏离解释为…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "neg_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 2. The Historical Context of the *Principia*",
-      "en_block": 33,
-      "zh_block": 33,
-      "en": "Finally, the second and third segments together not only point out that Keplerian motion i…",
-      "zh": "最后，第二段与第三段合在一起，不仅指出开普勒运动只是对真实运动的近似，而且提醒人们注意：把开普勒等人发表的轨道用作关于行星系统之主张的证据，存在潜在陷阱。例如，如果真实运动如此复杂…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Newton originally planned a two-book work, with the first book consist…",
-      "zh": "牛顿最初计划写一部两卷本著作：第一卷由从运动定律数学地推出的命题组成，其中包括少数关于阻力作用下运动的命题；第二卷则按笛卡尔《哲学原理》的方…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Newton was disappointed in the critical response to the first edition.…",
-      "zh": "牛顿对第一版所受到的批评反应感到失望。英格兰的反应是奉承式的，但无人指出那些未了结的疑难，这必定使牛顿怀疑究竟有多少人掌握了技术细节。欧洲大…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>",
-      "en_block": 15,
-      "zh_block": 15,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Complicating the matter further was the publication in 1689 of Leibniz…",
-      "zh": "使情况更加复杂的是，莱布尼茨于 1689 年发表了《论天体运动的原因》，其中提出一种涡旋理论：在该理论中，“**行星以双重运动运行，由其所处…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 4. “Definitions” and absolute space, time, and motion",
-      "en_block": 5,
-      "zh_block": 5,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The definitions inform the reader of how key technical terms, all of t…",
-      "zh": "这些定义告诉读者，那些关键技术术语（它们全都指称量）在整部《原理》中将如何被使用。在此过程中，牛顿引入了此后一直属于物理学的术语，如 **质…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first",
-      "zh_pattern": "neg_first,quant_first",
-      "sec": "## 5. Newton's Laws of Motion",
-      "en_block": 3,
-      "zh_block": 3,
-      "en": "The designation “laws of motion” had been used in the *Philosophical Transactions of the R…",
-      "zh": "“运动定律”这一名称，在 1660 年代后期曾由克里斯托弗·雷恩、约翰·沃利斯和克里斯蒂安·惠更斯在《皇家学会哲学汇刊》上用于指称关于碰撞下运动的原理。牛顿在《原理》中给出的三条定…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 5. Newton's Laws of Motion",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "The designation “laws of motion” had been used in the *Philosophical T…",
-      "zh": "“运动定律”这一名称，在 1660 年代后期曾由克里斯托弗·雷恩、约翰·沃利斯和克里斯蒂安·惠更斯在《皇家学会哲学汇刊》上用于指称关于碰撞下…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. Newton's Laws of Motion",
-      "en_block": 3,
-      "zh_block": 3,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The designation “laws of motion” had been used in the *Philosophical T…",
-      "zh": "“运动定律”这一名称，在 1660 年代后期曾由克里斯托弗·雷恩、约翰·沃利斯和克里斯蒂安·惠更斯在《皇家学会哲学汇刊》上用于指称关于碰撞下…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 5. Newton's Laws of Motion",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In other words, the measure of the change in motion is the distance be…",
-      "zh": "换言之，运动变化的量度，是物体若未受力作用在给定时间后本应所在的位置，与它在该时间后实际所在位置之间的距离。这与当时普遍用来量度表面重力加速…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 5. Newton's Laws of Motion",
-      "en_block": 23,
-      "zh_block": 23,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "In the early stages of his work on the *Principia* Newton had identifi…",
-      "zh": "在《原理》工作的早期阶段，牛顿曾为第三定律识别出三个逻辑等价的备选表述：他最终选择的 **作用—反作用原理**、我们所称的 **线动量守恒*…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. Book 1 of the *Principia*",
-      "en_block": 9,
-      "zh_block": 9,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "He had other reasons as well. The theory of gravity entails that gravi…",
-      "zh": "他还有其他理由。引力理论蕴含：在均匀密度的球体表面以下，重力随到中心的距离线性变化；因此，至少在一级近似上，地球表面以下的重力就是这样变化的…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 6. Book 1 of the *Principia*",
-      "en_block": 11,
-      "zh_block": 11,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "In one curious respect that Newton mentions only once in passing, the …",
-      "zh": "在一个他仅顺带提及一次的奇特方面，这一理论并未覆盖“任何可被设想的条件”。牛顿的理论只处理随到力心距离变化的向心力，也就是说，对于到力心等距…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 6. Book 1 of the *Principia*",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Up to the end of Section 10, Book 1 considers forces that are directed…",
-      "zh": "直到第十节末尾，第一卷考察的都是指向几何中心而非物体的力。其结果是，在第一卷后段之前，任何证明都只用到前两条运动定律。更进一步，在牛顿把理论…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. Book 1 of the *Principia*",
-      "en_block": 13,
-      "zh_block": 13,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Up to the end of Section 10, Book 1 considers forces that are directed…",
-      "zh": "直到第十节末尾，第一卷考察的都是指向几何中心而非物体的力。其结果是，在第一卷后段之前，任何证明都只用到前两条运动定律。更进一步，在牛顿把理论…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. Book 1 of the *Principia*",
-      "en_block": 21,
-      "zh_block": 21,
-      "en_count": 2,
-      "zh_count": 0,
-      "en": "This is one of the few places in the *Principia* where Newton singles …",
-      "zh": "这是《原理》中牛顿以旁白方式挑出一个结果的少数地方之一。在吸引力随距离线性变化的情形中，可以把吸引球体当作质量集中在球心——这一点并不那么值…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 6. Book 1 of the *Principia*",
-      "en_block": 41,
-      "zh_block": 41,
-      "en_count": 13,
-      "zh_count": 5,
-      "en": "This is not the only place in Book 1 where Newton takes the trouble to…",
-      "zh": "这并不是第一卷中牛顿不厌其烦地为一个精确的“如果……那么……”命题推导出“如果……*quam proxime*，那么……*quam prox…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 7. Book 2 of the *Principia*",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Some preliminary pendulum-decay experiments showed promise for doing t…",
-      "zh": "一些初步的摆衰减实验显示出做到这一点的希望，使他在第一版中完全依赖这一现象。其想法是：让摆从若干不同高度开始摆动，以覆盖一段速度范围，然后用…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first,quant_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 7. Book 2 of the *Principia*",
-      "en_block": 19,
-      "zh_block": 19,
-      "en": "Unfortunately, pendulum-decay turned out not to be as well behaved a phenomenon as Newton …",
-      "zh": "不幸的是，摆衰减并不像牛顿在第一版工作中所预期的那样行为良好。他后来意识到，问题在于他必须让摆摆动许多次才能测量衰减率，而在此过程中会在周围流体中引起“往复”运动，使得摆锤与流体之…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "no",
-      "sec": "## 7. Book 2 of the *Principia*",
-      "en_block": 21,
-      "zh_block": 21,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The approach to resistance in the first edition relied entirely on pen…",
-      "zh": "第一版处理阻力的方式完全依赖摆衰减实验。这些实验所得证据令人失望，导致第一版关于天界区域不存在流体的结论，远弱于上文所引后续各版的结论。第一…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "may",
-      "sec": "## 7. Book 2 of the *Principia*",
-      "en_block": 25,
-      "zh_block": 25,
-      "en_count": 3,
-      "zh_count": 2,
-      "en": "In fact, there is a deep mistake in Newton's approach to resistance fo…",
-      "zh": "事实上，牛顿处理阻力的方式中有一个深层错误，直到 20 世纪初才被人们理解。阻力并非来自黏滞性和流体惯性等因素所作的独立贡献。因此，任何由少…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first,quant_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 11,
-      "zh_block": 11,
-      "en": "Six astronomical phenomena are listed and discussed in the section called “*Phenomena*” — …",
-      "zh": "在题为“**现象**”的一节中，列出并讨论了六个天文现象——最重要的是：水星、金星、火星、木星和土星，以及后两者的卫星，相对于各自轨道的中心天体在相等时间内扫过相等面积，其周期随它…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "quant_first",
-      "zh_pattern": "neg_first",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 15,
-      "zh_block": 15,
-      "en": "Recognizing that Newton's reasoning is approximative answers another complaint about the “…",
-      "zh": "认识到牛顿的推理是近似性的，也回答了关于万有引力“推导”的另一项抱怨：牛顿援引这样一个命题——**如果物体沿同心圆轨道匀速运动，其周期随半径的 3/2 次幂变化，则作用于这些物体的…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "if",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 17,
-      "zh_block": 17,
-      "en_count": 2,
-      "zh_count": 1,
-      "en": "Interpreting Newton's deduction of universal gravity as an exercise in…",
-      "zh": "把牛顿对万有引力的推导解释为近似推理的练习，也回答了迪昂的另一项抱怨：既然面积规则只在高度近似意义上成立，那么任何数量的替代方案（如布利奥的…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "partial",
-      "en_pattern": "neg_first,quant_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 21,
-      "zh_block": 21,
-      "en": "The group of propositions following the deduction of universal gravity gives indications o…",
-      "zh": "万有引力推导之后的一组命题，显示了把该定律当作精确的这一跳跃背后的证据策略。牛顿先得出结论：行星在精确椭圆中本会在相等时间内扫过相等面积；随后又得出结论：若不是行星之间的引力相互作…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 21,
-      "zh_block": 21,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "The group of propositions following the deduction of universal gravity…",
-      "zh": "万有引力推导之后的一组命题，显示了把该定律当作精确的这一跳跃背后的证据策略。牛顿先得出结论：行星在精确椭圆中本会在相等时间内扫过相等面积；随…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 25,
-      "zh_block": 25,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Propositions 25 through 35 derive quantitative results for three lunar…",
-      "zh": "命题 25 至 35 从太阳的摄动作用定量推导了三个月球不等项——对面积规则的系统偏离（称为“二均差”）、交点线 18 年的运动，以及轨道倾…"
-     },
-     {
-      "rule": "L-3/4/5/6",
-      "op": "must",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 41,
-      "zh_block": 41,
-      "en_count": 1,
-      "zh_count": 0,
-      "en": "Because Newton's theory of comet trajectories depended only on that pa…",
-      "zh": "由于牛顿的彗星轨迹理论只依赖引力理论中最不具争议的部分——太阳周围处处存在的平方反向心加速度——它并未引起多少哲学上的抵抗。该方法的成功提供…"
-     },
-     {
-      "rule": "L-3/4 scope",
-      "signal": "strong",
-      "en_pattern": "neg_first",
-      "zh_pattern": "quant_first",
-      "sec": "## 8. Book 3 of the *Principia*",
-      "en_block": 47,
-      "zh_block": 47,
-      "en": "The added evidence supplied by the theory of comets highlights a sometimes overlooked aspe…",
-      "zh": "彗星理论所提供的附加证据，凸显了第三卷一个有时被忽视的方面。第三卷中引力理论证据的发展，并不以开头万有引力定律的“推导”告终，而是一直贯穿全卷。在 18 世纪，人们的注意力压倒性地…",
-      "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
-     }
-    ]
-   }
-  ],
-  "problems": [],
-  "false_positive_list": {
-   "version": 2,
-   "updated": "2026-12-05",
-   "path": "tools/data/inspection-false-positives.json",
-   "entries": 4,
-   "rules": [
-    {
-     "detector": "logic",
-     "rule": "L-3/4/5/6",
-     "scope": "detail",
-     "date": "2026-12-05",
-     "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）；按 op 字段精确匹配，不扫 en／zh 文本"
-    },
-    {
-     "detector": "register",
-     "rule": "R-d",
-     "scope": "detail",
-     "date": "2026-12-05",
-     "reason": "“是＋以……”为现代汉语常见结构，非文言判据命中（064 G31；t188-review I2）"
-    },
-    {
-     "detector": "measure",
-     "rule": "M-6",
-     "scope": "line",
-     "date": "2026-12-05",
-     "reason": "跨纪元／跨域数值范围连接号混用属正常语境（064 G31；t189-review M-6）"
-    },
-    {
-     "detector": "punct",
-     "rule": "P-13",
-     "scope": "line",
-     "date": "2026-12-05",
-     "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）"
+  "exit_code": 0,
+  "stderr_text": "",
+  "stdout_json": {
+    "schema": "logic-audit/v1",
+    "files": [
+      {
+        "path": "zh/a/action.md",
+        "slug": "action",
+        "sentences": 828,
+        "candidates": 42,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. About the Question: What is an Action?",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "The central question in philosophy of action is standardly taken to be…",
+            "zh": "行动哲学的核心问题通常被理解为：“是什么使某物成为行动？”然而，取决于我们把什么当作据以区分行动的对比类别，我们会得到该问题的不同版本。这些…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Causalism and Causal Theories of Action",
+            "en_block": 9,
+            "zh_block": 9,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Davidson’s ARC exposes a crucial fallacy with Melden’s argument (simil…",
+            "zh": "戴维森的 ARC 揭示了 Melden 论证中的一个关键谬误（Annette Baier（当时姓 Stoop）已在 Stoop 1962 中…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Causalism and Causal Theories of Action",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 6,
+            "zh_count": 2,
+            "en": "Although initially presented as an account of the nature of action exp…",
+            "zh": "戴维森的说明最初虽旨在阐明行动解释的性质，却也包含一种关于人类行动基本结构的理解。按戴维森的看法，一个为真的行动陈述（形式为“x φ 了”）…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Causalism and Causal Theories of Action",
+            "en_block": 21,
+            "zh_block": 21,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "One alternative to the causal view understands agency as a form of irr…",
+            "zh": "因果观点的一种替代方案把能动性理解为一种不可还原的行动者因果性。Chisholm（1964）[^chisholm-1964] 给出了该观点的…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Causalism and Causal Theories of Action",
+            "en_block": 41,
+            "zh_block": 41,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In the case of secondary deviance, a seemingly promising approach is t…",
+            "zh": "就继发偏离而言，一个看似有希望的办法是要求：“非基本”行动只有（大致）遵循行动者的计划时，才算意向行动（Mele and Moser 199…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first",
+            "zh_pattern": "neg_first,quant_first",
+            "sec": "## 3. Extended Action",
+            "en_block": 3,
+            "zh_block": 3,
+            "en": "Davidson’s work focuses mostly on “punctual actions”, actions that take place very quickly…",
+            "zh": "戴维森的工作大多聚焦于“时点行动”，即发生得极快、并且已经发生的行动。对戴维森而言，行动的典型例子可由“*α* 扳动了开关”这样的句子来描述（见 Davidson 1971）[^d…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 27,
+            "zh_block": 27,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "One argument has already been mentioned: If a person is asked, “Why ar…",
+            "zh": "其中一个论证已经提到过：如果有人被问“你为什么在 φ？”，而她（真诚地）回答“我没意识到自己在 φ”，那么她就不是在有意向地 φ。由此似乎可…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 33,
+            "zh_block": 33,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Premise 2: One can correctly assert *p* only if one knows *p*.",
+            "zh": "前提 2：只有当一个人知道 *p* 时，他才能正确地断言 *p*。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 39,
+            "zh_block": 39,
+            "en_count": 4,
+            "zh_count": 2,
+            "en": "There are two more influential arguments inspired by Anscombe that hav…",
+            "zh": "还有两个受安斯康姆启发、被用来捍卫知识与行动之联系的更有影响力的论证。第一个从这一观察开始：进行中的过程与其完成之间具有非偶然的联系（Tho…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 63,
+            "zh_block": 63,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "For a long time, this and similar examples (e.g. Bratman 1987, 37, Mel…",
+            "zh": "在很长一段时间里，这个例子以及类似的例子（例如 Bratman 1987, 37, Mele 1992, ch.8）[^bratman-19…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 63,
+            "zh_block": 63,
+            "en_count": 5,
+            "zh_count": 2,
+            "en": "For a long time, this and similar examples (e.g. Bratman 1987, 37, Mel…",
+            "zh": "在很长一段时间里，这个例子以及类似的例子（例如 Bratman 1987, 37, Mele 1992, ch.8）[^bratman-19…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 67,
+            "zh_block": 67,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The key difference between this case and the carbon copier is that the…",
+            "zh": "这一例子与复写副本例子的关键区别在于，行动者始终完全掌控自己的行动：他通过如此这般地移动双臂来给蓄水池注水，这一事实并非偶然。因此，没有理由…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 69,
+            "zh_block": 69,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Building on similar considerations, Piñeros Glasscock (2020b) presents…",
+            "zh": "在类似考虑的基础上，皮涅罗斯·格拉斯科克（2020b）提出了威廉姆森（2000）[^williamson-2000] 反明见性（anti-l…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 69,
+            "zh_block": 69,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Building on similar considerations, Piñeros Glasscock (2020b) presents…",
+            "zh": "在类似考虑的基础上，皮涅罗斯·格拉斯科克（2020b）提出了威廉姆森（2000）[^williamson-2000] 反明见性（anti-l…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 81,
+            "zh_block": 81,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Finally, views that fall under (iii) aim to show that even if there is…",
+            "zh": "最后，属于（iii）的观点旨在表明，即使行动与实践知识之间不存在 **蕴涵** 关系，二者之间仍可能有一种有趣的联系。例如，一些作者论证，行…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 87,
+            "zh_block": 87,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Here is a simple answer: A person can know that *p* (e.g. that she (he…",
+            "zh": "这里有一个简单的回答：一个人可以基于运用自己的意志而知道 *p*（例如知道自己［本人］正在走路），因为当她做到这一点时，*p* 为真。对这个…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "quant_first",
+            "zh_pattern": "neg_first",
+            "sec": "## 4. Practical Knowledge",
+            "en_block": 97,
+            "zh_block": 97,
+            "en": "There are, finally, several non-inferentialist stories about how practical knowledge is po…",
+            "zh": "最后，还有若干关于实践知识如何可能的非推论主义说明。一些说明诉诸知道如何或技能，把它视为意图借以确保其内容不仅为真而且得到证成、从而构成知识的状态（Setiya 2012; Sma…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "What are actions? The traditional answer is: they are *events* of a ce…",
+            "zh": "行动是什么？传统的回答是：行动是某种 **事件**（例如具有独特因果历史的事件）。无论如何，这正是安斯康姆（1957）[^anscombe-…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 61,
+            "zh_block": 61,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Regardless of how these questions are answered, a remaining challenge …",
+            "zh": "无论这些问题如何回答，仍有一项挑战：说明过程与事件之间的 **统一性**。也就是说，要说明：抹黄油的过程与行动成功时由此产生的“某人已抹好吐…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 65,
+            "zh_block": 65,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The example of the pumper displays another important Anscombean thesis…",
+            "zh": "抽水者的例子显示了安斯康姆的另一条重要论题（戴维森亦接受，见上文第 2.2 节）：单一事件可以例示不同的属性，而人们正是依据这些属性来描述它…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 67,
+            "zh_block": 67,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The most influential alternative to this “coarse-grained” account is a…",
+            "zh": "这一“粗粒度”说明最有影响的替代方案，是一种“细粒度”说明，它依据属性来个体化行动（以及更一般而言，事件）（Kim 1966; 1969; …"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "not",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 97,
+            "zh_block": 97,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "These are serious problems, and it is not clear that defenders of the …",
+            "zh": "这些是严重的问题，而且很难说细粒度观点的辩护者除了硬着头皮接受之外还能做什么。然而，也有人论证，粗粒度说明有同样违反直觉的蕴涵（Goldma…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 145,
+            "zh_block": 145,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "For example, if to do *A* one must do *B*, and to do *B* one must do *…",
+            "zh": "例如，如果要做 *A* 就必须做 *B*，要做 *B* 就必须做 *C*，如此以至无穷（*ad infinitum*），那么做任何事似乎都要…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 147,
+            "zh_block": 147,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Arguments of this sort convinced most scholars that there must be basi…",
+            "zh": "这类论证使大多数学者相信必定存在基本行动（不过早期异议见 Baier 1971 与 Sneddon 2001）[^baier-1971][^…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 147,
+            "zh_block": 147,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Arguments of this sort convinced most scholars that there must be basi…",
+            "zh": "这类论证使大多数学者相信必定存在基本行动（不过早期异议见 Baier 1971 与 Sneddon 2001）[^baier-1971][^…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 149,
+            "zh_block": 149,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "As several scholars have noted, part of what is at issue in this debat…",
+            "zh": "正如若干学者所指出的，这场争论部分取决于基本性概念的分歧，这些概念对应着对“通过做别的事”这一短语的不同理解（Baier 1971; Ann…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. The Ontology of Actions",
+            "en_block": 151,
+            "zh_block": 151,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "However, this widespread consensus about teleological basicness has re…",
+            "zh": "然而，这一关于目的论基本性的广泛共识近来受到迈克尔·汤普森及其他“素朴行动理论”辩护者的质疑（Thompson 2008, 107–119）…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. Constitutive Aim",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The question of what, if anything, is the constitutive (or formal) aim…",
+            "zh": "所谓意向行动的构成性（或形式）目的（或目标）究竟是什么、是否真有这样一种目的，这个问题问的是：是否存在某种一切行动都必然追求的东西，而不论其…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 6. Constitutive Aim",
+            "en_block": 9,
+            "zh_block": 9,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "Of course, one can explain my disappointment in many ways that do not …",
+            "zh": "当然，人们可以用许多并不似乎预设行动之构成性目的的方式来解释我的失望：我还有其他与搬到西雅图相冲突的目的，而我事先并未充分意识到这一点。也许…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 6. Constitutive Aim",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "There are various proposals of what the constitutive aim of an action …",
+            "zh": "关于行动的构成性目的究竟是什么，有各种提议。这一观点最传统的版本也许是：善是能动性的构成性目的，这可追溯至苏格拉底（*Protagoras*…"
+          }
+        ]
+      },
+      {
+        "path": "zh/a/axiom-choice.md",
+        "slug": "axiom-choice",
+        "sentences": 279,
+        "candidates": 9,
+        "samples": [
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "quant_first",
+            "zh_pattern": "neg_first",
+            "sec": "## 3. Maximal Principles and Zorn’s Lemma",
+            "en_block": 5,
+            "zh_block": 5,
+            "en": "To see the connection between the idea of a maximal element and *AC*, let us return to the…",
+            "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定一个由非空集构成的索引集族 我们称这样一个函数 为 上的一个 **潜在选择…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Maximal Principles and Zorn’s Lemma",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "To see the connection between the idea of a maximal element and *AC*, …",
+            "zh": "要看出极大元概念与 *AC* 之间的联系，让我们回到后者用索引集表述的形式 **AC2**。据此，假定给定一个由非空集构成的索引集族 我们称…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 3. Maximal Principles and Zorn’s Lemma",
+            "en_block": 11,
+            "zh_block": 11,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Why is Zorn’s Lemma plausible? Here is an informal argument. Given a n…",
+            "zh": "佐恩引理为何可信？这里给出一个非正式的论证。给定非空归纳偏序集 ，任取 的一个元素 。若 是极大元，就此打住。否则取一个元素 ；若 是极大元…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first",
+            "zh_pattern": "neg_first,quant_first",
+            "sec": "## 4. Mathematical Applications of the Axiom of Choice",
+            "en_block": 33,
+            "zh_block": 33,
+            "en": "**Tychonov’s Theorem** (1930): the product of compact topological spaces is compact. This …",
+            "zh": "**吉洪诺夫定理**（1930）：紧致拓扑空间的积是紧致的。这一点在 Kelley 1950 中被证明等价于 *AC*。但对紧致豪斯多夫空间，它等价于 **BPI**（见下文），因…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. The Axiom of Choice and Logic",
+            "en_block": 19,
+            "zh_block": 19,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "**Predicative Comprehension**: , where *φ* contains no bound function …",
+            "zh": "**直谓概括**： ，其中 *φ* 不含受约束的函数变元或谓词变元。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. The Axiom of Choice and Logic",
+            "en_block": 53,
+            "zh_block": 53,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "To resolve the difficulty, we note that in deriving Excluded Middle fr…",
+            "zh": "为化解这一困难，我们注意到，从 **AC1L** 推导排中律时，本质地使用了直谓概括原理与函数的外延性原理[^note-18]。由此可知，在…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. The Axiom of Choice and Logic",
+            "en_block": 57,
+            "zh_block": 57,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The derivation of Excluded Middle from *AC* was first given by Diacone…",
+            "zh": "Diaconescu（1975）[^diaconescu-1975] 最早在范畴论框架中给出了从 *AC* 推导排中律的论证。他的证明的基本…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. The Axiom of Choice and Logic",
+            "en_block": 63,
+            "zh_block": 63,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "It is then easy to show that a subset is detachable if and only if it …",
+            "zh": "于是不难证明：一个子集可分离，当且仅当它有指示映射。"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/d/digital-art.md",
+        "slug": "digital-art",
+        "sentences": 442,
+        "candidates": 11,
+        "samples": [
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "neg_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 1. What is Digital Art?",
+            "en_block": 44,
+            "zh_block": 44,
+            "en": "What is it about the ways in which the works by Arcangel & Davis, and by Kalpakjian, are p…",
+            "zh": "阿坎杰尔与戴维斯以及卡尔帕克吉安的作品，其制作方式究竟有什么地方使它们在欣赏相关的意义上成为数字的？计算机成像依赖于数字计算机固有的可编程性与自动化。数字图像捕获依赖于采样，并随后…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 1. What is Digital Art?",
+            "en_block": 48,
+            "zh_block": 48,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "A program is a list of instructions, and instructions are strings of d…",
+            "zh": "程序是一份指令清单，而指令是数字串。现代数字计算机有一些组件，用于在机器内部复制和存储程序，并按适当顺序向计算机的处理单元提供指令。系统的输…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. What is Digital Art?",
+            "en_block": 52,
+            "zh_block": 52,
+            "en_count": 3,
+            "zh_count": 1,
+            "en": "A digitally recorded image need not appear any less richly detailed or…",
+            "zh": "数字记录的图像，其细节未必显得不如模拟图像丰富，色彩也未必不如模拟图像多变。尽管如此，用 D. N. 罗多维克（D. N. Rodowick…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. What is Digital Art?",
+            "en_block": 66,
+            "zh_block": 66,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The first proposal, on which cinematic motion is a secondary quality, …",
+            "zh": "第一个提议认为电影运动是一种第二性质，这有可能摧毁显象与错觉之间的区分。它提示了一种方式，把任何知觉错觉的情形都重新解释为涉及第二性质归赋的…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first",
+            "zh_pattern": "neg_first,quant_first",
+            "sec": "## 3. Appreciating Artworks in Digital Media",
+            "en_block": 9,
+            "zh_block": 9,
+            "en": "Apart from these important continuities, the media theorist’s inference from translatabili…",
+            "zh": "除了这些重要的连续性之外，媒介理论家从可转译性推出无媒介艺术的推论根本站不住脚。我们能够着手把《七武士》的影像“转译”为一部交响曲，并不意味着原作品缺乏媒介；它毕竟是一部影片，因此…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 3. Appreciating Artworks in Digital Media",
+            "en_block": 9,
+            "zh_block": 9,
+            "en_count": 3,
+            "zh_count": 1,
+            "en": "Apart from these important continuities, the media theorist’s inferenc…",
+            "zh": "除了这些重要的连续性之外，媒介理论家从可转译性推出无媒介艺术的推论根本站不住脚。我们能够着手把《七武士》的影像“转译”为一部交响曲，并不意味…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Interactivity",
+            "en_block": 15,
+            "zh_block": 15,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "“Rock where People Gather” illustrates that interactive works permit u…",
+            "zh": "《人聚之石》表明，交互作品使我们既能欣赏作品，也能欣赏交互所带来的属性。为界定交互艺术的这些特征，多米尼克·洛佩斯（Dominic Lope…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "quant_first",
+            "zh_pattern": "neg_first,quant_first",
+            "sec": "## 4. Interactivity",
+            "en_block": 19,
+            "zh_block": 19,
+            "en": "That users are responsible for generating certain features of an interactive work means th…",
+            "zh": "使用者负责生成交互作品的某些特征，这意味着他们的显示不同于非交互作品的显示，可以以几种不同方式发生（Lopes 2010: 37–38）[^lopes-2010]。两种方式中较不标…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Interactivity",
+            "en_block": 21,
+            "zh_block": 21,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The more standard of the two variable structures for interactive works…",
+            "zh": "交互作品两种可变结构中较标准的一种，是可重复的显示，例如大多数网络艺术与电子游戏，可以从多个位置多次访问，生成不同显示。尽管可重复作品更常见…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 4. Interactivity",
+            "en_block": 29,
+            "zh_block": 29,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "From the above, we can briefly infer the following scenarios: works li…",
+            "zh": "由上可以简要推出以下几种情形：数字照片之类的作品在本体论上类似于戏剧与音乐，因为它们由单一规定的显示类型构成。尽管显示类型可能允许多个显示（…"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/e/environmental-aesthetics.md",
+        "slug": "environmental-aesthetics",
+        "sentences": 380,
+        "candidates": 11,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. Historical Background",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Kant’s writings ignored the picturesque, but of the three aesthetic co…",
+            "zh": "康德的著作忽略了如画，但在上述三个审美概念中，如画可以说是最终留下最大遗产的一个。在其最初用法中，“如画”一词似乎只表示“像画一样”，即“艺…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Historical Background",
+            "en_block": 37,
+            "zh_block": 37,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "A second source of theoretical work was the nascent field of environme…",
+            "zh": "理论工作的第二个来源是新兴的环境哲学领域，其作品把美与美学作为更广泛环境哲学的要素（例如见 Shepard 1967 [1991]）[^sh…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. Historical Background",
+            "en_block": 39,
+            "zh_block": 39,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In an aside, Hepburn attributed the decline in philosophical interest …",
+            "zh": "Hepburn 在附论中把哲学界对自然美学的兴趣衰落部分归因于我们自身自然经验退化，提到“时尚而庸俗化的自然崇拜所强加的狂喜与虚伪”（196…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. Historical Background",
+            "en_block": 43,
+            "zh_block": 43,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "On the whole, subsequent work in environmental aesthetics has accepted…",
+            "zh": "总体而言，此后环境美学的工作接受了自然与环境一般可被审美欣赏的可能性，并试图理解这种欣赏。其结果描绘出一系列可能性：自然欣赏涉及什么、应如何…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Contemporary Views",
+            "en_block": 7,
+            "zh_block": 7,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Alongside his critique of the “scenic aesthetic”, Carlson developed th…",
+            "zh": "除了对“风景美学”的批判，Carlson 还把 Leopold 与 Muir 等环境思想家的观念发展为另一种观点，他最初称之为审美欣赏的“自…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. Contemporary Views",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Despite its prevalence, this cognitive/non-cognitive taxonomy is ill-f…",
+            "zh": "尽管这一认知/非认知分类法流行，它在逻辑上根基不稳，并遮蔽该领域一些核心问题。一个问题与更牢固的哲学用法冲突：在那用法中，“非认知”意味着缺…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Contemporary Views",
+            "en_block": 19,
+            "zh_block": 19,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Zangwill, for instance, holds that aesthetic appreciation (about inorg…",
+            "zh": "例如，Zangwill 认为审美欣赏（至少对无机自然）必须只涉及关于知觉形式的信念（2001）。另一些人主张，自然欣赏只受如下意识约束：所欣…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Aesthetics and Environmentalism",
+            "en_block": 9,
+            "zh_block": 9,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "One issue arises when this notion is used to ground the preservation o…",
+            "zh": "当这一观念被用来专门为 **自然** 环境的保存奠基时，会出现一个问题：在某些语境中，保护环境之美的措施可能也会使它不再自然（Godlovi…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "quant_first",
+            "zh_pattern": "neg_first",
+            "sec": "## 3. Aesthetics and Environmentalism",
+            "en_block": 15,
+            "zh_block": 15,
+            "en": "For some sympathetic to Aesthetic Protectionism, the idea of “positive aesthetics” has see…",
+            "zh": "对一些同情审美保护主义的人来说，“肯定美学”观念似乎为其部分困难提供了有吸引力的解决方案。这一观念是：自然的每一部分，若被恰当地看待，都是美的；或者也可以说，自然中没有丑。“恰当看…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "not",
+            "sec": "## 4. Themes and Directions in Recent Work",
+            "en_block": 15,
+            "zh_block": 15,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Still another interpretation of “ecological aesthetics” can be found i…",
+            "zh": "“生态美学”的另一种解释可见于近期中国哲学，若干作家发展了有力的“生态美学”版本（两个有英译的重要版本是 Cheng 2013a, 2016…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Themes and Directions in Recent Work",
+            "en_block": 47,
+            "zh_block": 47,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In response to this view, Hettinger argues that even if amoral, animal…",
+            "zh": "针对这一观点，Hettinger 主张，即便捕食造成的动物痛苦非道德，它仍是某种坏，是一种给我们对动物世界的审美经验染色的负价值。但他建议，…"
+          }
+        ]
+      },
+      {
+        "path": "zh/h/habermas.md",
+        "slug": "habermas",
+        "sentences": 907,
+        "candidates": 24,
+        "samples": [
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "neg_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 1. Biography",
+            "en_block": 25,
+            "zh_block": 29,
+            "en": "Needless to say, participants in the bourgeois public sphere were *de facto* almost all ed…",
+            "zh": "无须说，资产阶级公共领域的参与者 **事实上** 几乎全是受过教育的、拥有财产的资产阶级男性，此外还有一些来自贵族的同情者。哈贝马斯承认，资产阶级公共领域在其鼎盛时期具有选择性的成…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Biography",
+            "en_block": 31,
+            "zh_block": 35,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Habermas sees the modern public sphere as, in many ways, the victim of…",
+            "zh": "在哈贝马斯看来，现代公共领域在许多方面是自身成功的受害者。当它远远超出最初的基础——受过教育的男性有产者——之后，物质不平等便不再能被搁置一…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 1. Biography",
+            "en_block": 33,
+            "zh_block": 37,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Habermas continues to make use of the concept of the public sphere in …",
+            "zh": "哈贝马斯在后来的著作中仍沿用公共领域概念（1973a [1975: 37–8, 48]；1992b [1996b]），并详细说明它在现代社会…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 1. Biography",
+            "en_block": 49,
+            "zh_block": 53,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "Around the time of his move to Starnberg in 1971 Habermas initiated a …",
+            "zh": "1971 年迁往施塔恩贝格前后，哈贝马斯着手彻底改造自己的社会理论框架，最终发展出成熟的交往范式（McCarthy 1978）[^mccar…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first,quant_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 3. Discourse Ethics",
+            "en_block": 16,
+            "zh_block": 16,
+            "en": "On this picture, argumentation is a rule-governed practice, not a verbal free-for-all. Hab…",
+            "zh": "在这一图景中，论证是一种受规则支配的实践，而不是毫无约束的口舌之争。哈贝马斯区分出三个层次的规则。第一是逻辑的基本规则，如矛盾律，以及可普遍化与一致性这两条基本语义规则（1983 …",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Discourse Ethics",
+            "en_block": 16,
+            "zh_block": 16,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "On this picture, argumentation is a rule-governed practice, not a verb…",
+            "zh": "在这一图景中，论证是一种受规则支配的实践，而不是毫无约束的口舌之争。哈贝马斯区分出三个层次的规则。第一是逻辑的基本规则，如矛盾律，以及可普遍…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 3. Discourse Ethics",
+            "en_block": 38,
+            "zh_block": 38,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "No speaker may be prevented, by internal or external coercion, from ex…",
+            "zh": "任何言说者都不得因内在或外在的强制而被阻止行使（1）和（2）所规定的权利（1983 [1990: 89]; Rehg 1994: 62）[^…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Discourse Ethics",
+            "en_block": 44,
+            "zh_block": 44,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Habermas assumes that the rules (1), (2) a–c, and (3) above can be ide…",
+            "zh": "哈贝马斯假定，上述规则（1）、（2）a–c 与（3）可以通过施为性自相矛盾的检验来识别。当言说者通过以言行事行为——比如断言——在语用上援引…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 3. Discourse Ethics",
+            "en_block": 70,
+            "zh_block": 70,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "(D) now merely “expresses the meaning of post-conventional requirement…",
+            "zh": "（D）现在仅仅“表达了后习俗的证成要求的意义”（1992b [1996b: 107]），并与前提（2）一起给出。据说它仅仅阐明了“行动规范得…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "neg_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 3. Discourse Ethics",
+            "en_block": 90,
+            "zh_block": 94,
+            "en": "It is primarily Habermas’s introduction of a tripartite typology of practical reason—the e…",
+            "zh": "推动哈贝马斯在《在事实与规范之间》中回归康德的，主要是他引入的一种实践理性三分类型学：实践理性的伦理运用、道德运用与实用运用。尤其是，哈贝马斯引入了一种伦理商谈概念，它不同于道德商…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "should",
+            "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
+            "en_block": 15,
+            "zh_block": 17,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "It is surrounded by and embedded in an “informal” public sphere, an “o…",
+            "zh": "议会复合体四周环绕着一个“非正式的”公共领域，同时也嵌身其中。这个公共领域由各类话语——道德的、伦理的、实用的——构成，是“开放而包容的网络…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
+            "en_block": 17,
+            "zh_block": 19,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "This model can also be thought of in terms of the circulation of commu…",
+            "zh": "这一模型也可以从交往权力由边缘向中心循环的角度来理解：公民社会中不受管制的交往与话语之流围攻政治系统，“但并不意图征服它”（1992b [1…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
+            "en_block": 21,
+            "zh_block": 25,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "William E. Scheuerman’s objection is pertinent here. On Habermas’s vie…",
+            "zh": "威廉·朔伊尔曼（William E. Scheuerman）的反对意见在这里切中要害。在哈贝马斯看来，法律在公民社会中循环的交往权力与法律系…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
+            "en_block": 45,
+            "zh_block": 53,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "One difficulty facing Habermas is to square his claims that (a) democr…",
+            "zh": "哈贝马斯面临的一个困难是：如何使以下主张彼此相容——(a) 民主话语是三类话语的混合体；(b) 政治合法性是 **自成一类** 的，在伦理上…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 4. The Discourse Theory of Law and Democracy: *Between Facts and Norms*",
+            "en_block": 57,
+            "zh_block": 65,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "The first three rights are supposed to arise theoretically from the ap…",
+            "zh": "前三种权利据说在理论上产生于商谈原则对法律形式的运用。这些是公民若要“以实在法合法地规管共同生活”就必须相互授予的权利（1992b [199…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. Methodology and Philosophical Framework",
+            "en_block": 29,
+            "zh_block": 31,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "A conception of *philosophy as the queen of the sciences,* with its ow…",
+            "zh": "一种 **哲学作为科学的女王** 的观念：哲学有自己独特的方法与知识形式，与自然科学和社会科学不同，能够对实在的本性与生命的意义提供特殊洞见…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. Methodology and Philosophical Framework",
+            "en_block": 46,
+            "zh_block": 48,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "The metaphysical philosopher is an isolated figure, aiming through the…",
+            "zh": "形而上学哲学家是一个孤立的形象，力图运用个人理性，获得对作为整体的实在的中立观察者视角，并产生关于普遍必然真理的知识。相比之下，后形而上学哲…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. Constitutional Patriotism, Cosmopolitanism, and International Law",
+            "en_block": 21,
+            "zh_block": 25,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "The second criticism is that supposedly constitutional-patriotic ident…",
+            "zh": "第二种批评是：所谓的宪法爱国主义认同，实际上是占主导地位的多数文化的厚认同，只是被伪装起来（Laborde 2002: 593–9）[^la…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 6. Constitutional Patriotism, Cosmopolitanism, and International Law",
+            "en_block": 33,
+            "zh_block": 37,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "**National:** nation states (2009 chapter 7: 115–6). Although they are…",
+            "zh": "**国家层面**：民族国家（2009 第 7 章：115–6）。在全球化世界中，国家虽不再拥有完整主权，但仍在其领土内垄断暴力手段的使用。国…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 7. Religion and Postsecularism",
+            "en_block": 33,
+            "zh_block": 39,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "His postsecular political theory, then, applies mostly to European and…",
+            "zh": "因此，他的后世俗政治理论主要适用于欧洲及其他西方具有稳固世俗民主传统的国家；这些国家必须顾及宗教少数群体的存在（2009 第 5 章：59）…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 7. Religion and Postsecularism",
+            "en_block": 47,
+            "zh_block": 55,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Second, religious and non-religious citizens in civil society must und…",
+            "zh": "第二，公民社会中的宗教公民与非宗教公民须经历互补的学习过程，学会反思自己的信念（2005b 第 5 章 [2008a: 111–2]）。对宗…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 7. Religion and Postsecularism",
+            "en_block": 49,
+            "zh_block": 57,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Taken together, Habermas claims, these learning processes help to equa…",
+            "zh": "哈贝马斯认为，这些学习过程合在一起，有助于拉平宗教公民与非宗教公民所负的认知负担。他论证说，这一后世俗审议民主模型解决了世俗主义强加给宗教信…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 7. Religion and Postsecularism",
+            "en_block": 49,
+            "zh_block": 57,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Taken together, Habermas claims, these learning processes help to equa…",
+            "zh": "哈贝马斯认为，这些学习过程合在一起，有助于拉平宗教公民与非宗教公民所负的认知负担。他论证说，这一后世俗审议民主模型解决了世俗主义强加给宗教信…"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/i/imprecise-probabilities.md",
+        "slug": "imprecise-probabilities",
+        "sentences": 677,
+        "candidates": 24,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Introduction",
+            "en_block": 38,
+            "zh_block": 38,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Further, learning in the Bayesian model of belief is effected by *cond…",
+            "zh": "此外，在贝叶斯信念模型中，学习通过 **条件化** 实现。如果你得知命题 （且未得知其他任何东西），那么你学习之后对 的信念由 给出。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Introduction",
+            "en_block": 56,
+            "zh_block": 56,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Then we define as . That is, the set of expected values for members of…",
+            "zh": "接着定义 为 。即 中各成员的期望值之集。对 也有与 相同的保留： 在多大程度上充分表征你对赌局价值的态度，仍有疑问。在不引起歧义时，本文常…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 1. Introduction",
+            "en_block": 56,
+            "zh_block": 56,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Then we define as . That is, the set of expected values for members of…",
+            "zh": "接着定义 为 。即 中各成员的期望值之集。对 也有与 相同的保留： 在多大程度上充分表征你对赌局价值的态度，仍有疑问。在不引起歧义时，本文常…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Introduction",
+            "en_block": 62,
+            "zh_block": 62,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "An important parameter in an IP theory is the normative force the theo…",
+            "zh": "IP 理论的一个重要参数，是该理论被设定具有的规范力量。非精确是义务性的，还是仅仅可允许的？它是 **始终** 可允许／义务性的，还是只在某…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 1. Introduction",
+            "en_block": 66,
+            "zh_block": 66,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "There are a variety of aspects of a body of evidence that could make a…",
+            "zh": "一组证据有诸多方面可能影响你应当如何回应它。我们可以问证据 **有多少**（证据权重）。可以问证据是否均衡，或是否强烈偏向某个假说而非另一个…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 7,
+            "zh_block": 7,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Consider two logically unrelated propositions and . Now consider the f…",
+            "zh": "考虑两个逻辑上无关的命题 与 。现在看图 1 所示这个简单模型的四种“状态描述”。于是 ，依此类推。现在定义 。或者，考虑三个以下述方式相联…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Imagine if you had a precise prior that made you certain of (this is c…",
+            "zh": "设想你有一个使你确信 的精确先验（这与上述约束相容，因为 本来不受约束）。此时看到 朝上，应当成为硬币正面朝上的证据。游戏设定使得这些看似无…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 23,
+            "zh_block": 23,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "White considers dilation to be a problem since learning doesn’t *seem*…",
+            "zh": "White 认为膨胀是个问题，因为学习 **似乎** 与 无关。也就是说，由于你对 无知，得知硬币是否以 朝上落下，似乎不能告诉你任何关于硬…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 29,
+            "zh_block": 29,
+            "en_count": 4,
+            "zh_count": 2,
+            "en": "Consider a group of agents who each had precise credences in the above…",
+            "zh": "考虑一组行动者，他们在上述硬币情形中各自持有精确信度，但对 的先验各不相同。他们起初对 的先验都是一半。学习 之后，这些行动者关于 的后验意…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 31,
+            "zh_block": 31,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "There are two apparent problems with dilation. First, the belief-movin…",
+            "zh": "膨胀有两个明显问题。第一，看似无关的证据会产生移动信念的效果；第二，学习某些证据会使你的信念区间变宽。上述评论针对的是第一个问题。Peder…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 33,
+            "zh_block": 33,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Even if we accept dilation as a fact of life for the imprecise probabi…",
+            "zh": "即使我们接受膨胀是非精确概率论者必须面对的现实，它仍然 **怪异**。即使接受上述全部论证，说你对 的信念发生了膨胀——**无论你学到什么*…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 51,
+            "zh_block": 51,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Imagine there are two live hypotheses and . You have no idea how likel…",
+            "zh": "设想有两个仍在考虑的假说 与 。你不知道它们有多可能，但它们互斥且穷尽。然后你获得某些证据 。一些简单的概率论表明，对每个 都有如下关系（令…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 61,
+            "zh_block": 61,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Joyce (2011)[^joyce-2011] and Rinard (2013)[^rinard-2013] have both di…",
+            "zh": "Joyce（2011）[^joyce-2011] 与 Rinard（2013）[^rinard-2013] 都讨论过这个问题。Rinard …"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 67,
+            "zh_block": 67,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "One important use that models of belief can be put to is as part of a …",
+            "zh": "信念模型的一项重要用途，是作为理性决策理论的一部分。IP 也不例外。然而，用非精确概率作决策存在一些问题。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 67,
+            "zh_block": 67,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "One important use that models of belief can be put to is as part of a …",
+            "zh": "信念模型的一项重要用途，是作为理性决策理论的一部分。IP 也不例外。然而，用非精确概率作决策存在一些问题。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "should",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 71,
+            "zh_block": 71,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "A more serious worry confronts IP when you have to make sequences of d…",
+            "zh": "当必须作一连串决策时，IP 面临更严重的忧虑。经济学中有丰富文献讨论不按正统期望效用最大化者行事的行动者的决策序列（Seidenfeld 1…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 82,
+            "zh_block": 82,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Even if Elga’s argument worked and there were no good imprecise decisi…",
+            "zh": "即使 Elga 的论证成立，且不存在好的非精确决策规则，那也不能表明 IP 是错误的信息念模型。我们希望能够在各种事情上表征悬置判断，包括在…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 86,
+            "zh_block": 86,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Imprecise probabilities aren’t a radically new theory. They are merely…",
+            "zh": "非精确概率并非一种彻底全新的理论。它只是针对歧义情境对既有信念模型作轻微修改。你的信度常常足够精确，而你可用的行动会如此这般，以致你的行事多…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 86,
+            "zh_block": 86,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Imprecise probabilities aren’t a radically new theory. They are merely…",
+            "zh": "非精确概率并非一种彻底全新的理论。它只是针对歧义情境对既有信念模型作轻微修改。你的信度常常足够精确，而你可用的行动会如此这般，以致你的行事多…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 92,
+            "zh_block": 92,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "One of the most straightforward understandings of degree of belief is …",
+            "zh": "对置信度最直接的理解之一，是用行动者的极限下注意愿来解释信度。这一观念可追溯到 Ramsey（1926）[^ramsey-1926] 与 d…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 101,
+            "zh_block": 101,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "A related interpretation of credence is to understand credence as bein…",
+            "zh": "一种相关的信度解释，是把信度理解为对行动者行动倾向的表征。这种解释把信度视为这样一个函数：你经引出而表达的偏好与观察到的行动，可以相对于该概…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 115,
+            "zh_block": 115,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Imprecise probabilities is a theory born of our limitations as reasoni…",
+            "zh": "非精确概率是一门源于我们作为推理行动者的局限、以及我们证据基础之局限的理论。只要我们拥有更好的证据，单一概率函数就够了。但既然我们的证据薄弱…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philosophical questions for IP",
+            "en_block": 119,
+            "zh_block": 119,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Let’s imagine that we had a second order probability defined over the …",
+            "zh": "设想我们有一个定义在（一阶）概率集 上的二阶概率 *μ*。我们就可以通过 把不确定性归约为单一函数（若 有限；为简单起见，本文只讨论这一情形…"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/j/japanese-aesthetics.md",
+        "slug": "japanese-aesthetics",
+        "sentences": 376,
+        "candidates": 13,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. *Mono no aware*: the Pathos of Things",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "The meaning of the phrase *mono no aware* is complex and has changed o…",
+            "zh": "物哀一语的含义复杂，且随时间而变化，但它基本指“事物”（mono）的“情致”（aware），这种情致源于事物的短暂。在 8 世纪日本诗歌经典…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "should",
+            "sec": "## 2. *Mono no aware*: the Pathos of Things",
+            "en_block": 11,
+            "zh_block": 11,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Insofar as we don’t rejoice in life we fail to appreciate the pathos o…",
+            "zh": "我们若不欢欣于生，便无法体会那些与我们共处的事物的情致。对我们大多数人而言，其中一些事物虽无常，却会比我们存续更久。尤其当它们曾被爱过，便会…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. *Mono no aware*: the Pathos of Things",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "The well-known literary theorist Motoori Norinaga brought the idea of …",
+            "zh": "著名文学理论家本居宣长通过研究《源氏物语》，把物哀观念推到文学理论的前沿；他的研究表明，这一现象是《源氏物语》的中心主题。他主张更宽泛地理解…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. *Mono no aware*: the Pathos of Things",
+            "en_block": 15,
+            "zh_block": 15,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The films of Ozu Yasujirō, who is often thought to be the most “Japane…",
+            "zh": "小津安二郎常被视为最具“日本性”的日本电影导演，他的电影是一系列传达物哀的练习。Stanley Cavell 的观察——“电影让我们回到并延…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. *Mono no aware*: the Pathos of Things",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 3,
+            "zh_count": 1,
+            "en": "The most frequently cited example of *mono no aware* in contemporary J…",
+            "zh": "在当代日本，物哀最常被引用的例子是对樱花的传统喜爱，其表现是每年大批人群外出赏樱（并在樱花树下野餐）。日本樱花的花本身并不比梨树或苹果树的花…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "neg_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 3. *Wabi*: Simple, Austere Beauty",
+            "en_block": 5,
+            "zh_block": 5,
+            "en": "In the *Nampōroku* (1690), a record of sayings by the tea master Sen no Rikyū, we read: “I…",
+            "zh": "在《南方录》（Nampōroku，1690）——一部记录茶道大师千利休言说的书——中，我们读到：“在小[茶]室中，每一件器具都宜略有不足。有人稍见器物有损便不喜欢；这种态度表明完全…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. *Sabi:* Rustic Patina",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Contrasting with the colorful beauty of the blossoms, the more subdued…",
+            "zh": "与花丛的绚丽之美形成对比，柏树更为含蓄的优雅——无疑比看见它的人更古老，却同样孤寂——典型地体现了寂的诗意情调。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "should",
+            "sec": "## 5. *Sabi:* Rustic Patina",
+            "en_block": 29,
+            "zh_block": 29,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "It is surely fitting that one should perform those most natural functi…",
+            "zh": "人在自然而非高科技的环境中，履行排尿与排便这些最自然的功能，把大地恩赐的残余归还大地，这无疑是相称的。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. *Yūgen*: Mysterious Grace",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Kamo no Chōmei, the author of the well-known *Hōjōki* (An Account of m…",
+            "zh": "《方丈记》（Hōjōki，1212）的作者鸭长明也写过诗论，并认为幽玄是他那个时代诗歌的首要关切。他这样描述幽玄的特征：“它像是一个秋日傍晚…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 6. *Yūgen*: Mysterious Grace",
+            "en_block": 7,
+            "zh_block": 7,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "This passage instantiates a general feature of East-Asian culture, whi…",
+            "zh": "这段话体现了东亚文化的一个普遍特征：它偏爱暗示，而非明说与完整。幽玄并不像有时人们所设想的那样，与超越此世的另一个世界相关，而是与我们所在世…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first",
+            "zh_pattern": "neg_first,quant_first",
+            "sec": "## 7. *Yūgen* and Landscape Painting",
+            "en_block": 15,
+            "zh_block": 15,
+            "en": "Sesshū does not seek to render every detail of the landscape to achieve representational v…",
+            "zh": "雪舟并不追求渲染山水的每个细节以取得再现的逼真，也不追求描绘一个对主体而言可辨认的客体。其目标只是给出树木、山峦或水流的暗示或痕迹，而这些似乎否定自身作为客体。因此，雪舟不勾勒形态…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 7. *Yūgen* and Landscape Painting",
+            "en_block": 15,
+            "zh_block": 15,
+            "en_count": 4,
+            "zh_count": 0,
+            "en": "Sesshū does not seek to render every detail of the landscape to achiev…",
+            "zh": "雪舟并不追求渲染山水的每个细节以取得再现的逼真，也不追求描绘一个对主体而言可辨认的客体。其目标只是给出树木、山峦或水流的暗示或痕迹，而这些似…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 9. *Kire*: Cutting",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "A distinctive notion in Japanese aesthetic discourse is that of the “c…",
+            "zh": "日本美学话语中一个独特的观念是“切”（kire）或“切续”（kire-tsuzuki）。“切”是临济宗禅佛教的基本修辞，尤其在禅宗大师白隐（…"
+          }
+        ]
+      },
+      {
+        "path": "zh/k/kokugaku-school.md",
+        "slug": "kokugaku-school",
+        "sentences": 303,
+        "candidates": 16,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Matters of Definition",
+            "en_block": 9,
+            "zh_block": 9,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "After the Meiji Restoration of 1868 Kokugaku became an ideologically c…",
+            "zh": "1868 年明治维新之后，国学成为一个带有意识形态色彩的学术领域，被用来在国内外塑造帝国与帝国臣民。它还催生了有关民俗学与民族志的相关研究。…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. The Emergence of Kokugaku",
+            "en_block": 25,
+            "zh_block": 25,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Many scholars credit Azumamaro with petitioning the Bakufu in 1728 to …",
+            "zh": "许多学者把 1728 年向幕府请愿创办国学学堂归功于春满。尽管请愿未果，它仍简明陈述了国学的目标以及荷田学派为其提出的有力理由："
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. The Emergence of Kokugaku",
+            "en_block": 29,
+            "zh_block": 29,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "After Azumamaro’s death in 1736, the center of native studies shifted …",
+            "zh": "1736 年春满去世后，本土研究的中心从京都转移到江户；在江户，春满的学问已由其养子荷田在满（1706—1751）承接。随后，春满的另一位学…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Mabuchi was raised in Hamamatsu along the roadway linking Kyoto and Ed…",
+            "zh": "真渊在滨松长大，此地坐落在连接京都与江户的驿道上。荷田春满的侄女教他读书，他由此早年即对神道与和歌产生兴趣，这种兴趣后来成为他逃避现实的热情…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Mabuchi began lecturing to hundreds of students, many of whom would ga…",
+            "zh": "真渊开始向数百名学生讲学，其中许多人聚集在江户边缘他家宅邸的檐廊旁。他的学堂是第一所成功的国学私立学堂——后来者继起——他本人也是声名在外的…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 21,
+            "zh_block": 21,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Motoori Norinaga made pioneering and lasting contributions in all aspe…",
+            "zh": "本居宣长在国学各个方面都有开创性而持久的建树：他把《源氏物语》的文学批评提升到新高度，其影响延续至今；他的代表作是对公元 712 年《古事记…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 23,
+            "zh_block": 23,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Norinaga applied the concept of *mono no aware* (the sadness/pity of t…",
+            "zh": "宣长把“物哀”（mono no aware，事物的哀愁／哀怜）概念应用于《源氏物语》，也应用于《新古今和歌集》中的和歌；这些作品曾为其师真渊…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 27,
+            "zh_block": 27,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In an analogous manner, Norinaga extolled the elegance and refinement …",
+            "zh": "与此类似，宣长盛赞《新古今和歌集》诗篇的优雅与洗练（miyabiyaka）。他解释说，这缘于其中众多诗人能够充分超脱个人境遇，从而通过其技艺…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 29,
+            "zh_block": 29,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "Norinaga’s work on *Kojiki* formed the basis for his understanding of …",
+            "zh": "宣长对《古事记》的研究，构成了他理解日本神之道（kami no michi，汉字读作“神道”，即 Shintō）的基础。他怀着对该文本作为“…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 45,
+            "zh_block": 45,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "All one can know with certainty, according to Norinaga, is what is rec…",
+            "zh": "在宣长看来，人能够确知的一切，就是《古事记》神代卷所记载的内容；这一文本使神代变得切近，不再像真渊那里那样遥远。人的责任是“随神而行”（ka…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 49,
+            "zh_block": 49,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "<table class=\"cellpad-med-dense centered\"> <tbody> <tr> <td>Though he …",
+            "zh": "表 1"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 49,
+            "zh_block": 49,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "<table class=\"cellpad-med-dense centered\"> <tbody> <tr> <td>Though he …",
+            "zh": "表 1"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Philological Kokugaku",
+            "en_block": 55,
+            "zh_block": 63,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "<table class=\"cellpad-med-dense centered\"> <tbody> <tr> <td>Polluted Y…",
+            "zh": "表 2"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. Meiji Period (1868–1912) Kokugaku",
+            "en_block": 19,
+            "zh_block": 17,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The Hirata school had placed primacy on the *kami* Ōkuninushi, lord of…",
+            "zh": "平田学派曾把地下之主大国主神与三创造神之一天之御中主神（Ame-no-Minakanushi）置于首要地位。与之相对，这一观点被隆正与美静所…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 6. Kokugaku after Meiji",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Looking beyond the scope of the current entry, during the early decade…",
+            "zh": "超出本词条的范围来看，在 20 世纪最初几十年，可以观察到国学分化为众多领域。这些领域类似于两个世纪前塑造荷田春满国学的广义日本研究：在柳田…"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/l/logic-dynamic.md",
+        "slug": "logic-dynamic",
+        "sentences": 365,
+        "candidates": 11,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Introduction",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Pratt’s original dynamic logic of programs was a *first-order* modal l…",
+            "zh": "Pratt 最初关于程序的动态逻辑是一种 **一阶** 模态逻辑。**命题动态逻辑**（PDL）是它的命题对应物。它在 Fischer 与 …"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 138,
+            "zh_block": 138,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "If is a set of formulas and is a formula then we say that is -deducibl…",
+            "zh": "若 是公式集而 是公式，则当存在公式序列 ，使得 ，且对一切 ， 或是某个公理图式的实例，或是 中的公式，或是按某条推理规则由序列中在先的公…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 200,
+            "zh_block": 200,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "The complete axiomatization of PDL is a recursive definition of the se…",
+            "zh": "PDL 的完全公理化，是对有效 PDL 公式集——换言之，是对其否定不可满足的公式集——的递归定义。因此，就问题 (PDL-SAT) 而言，…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 200,
+            "zh_block": 200,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The complete axiomatization of PDL is a recursive definition of the se…",
+            "zh": "PDL 的完全公理化，是对有效 PDL 公式集——换言之，是对其否定不可满足的公式集——的递归定义。因此，就问题 (PDL-SAT) 而言，…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 206,
+            "zh_block": 206,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "The finite model property offers a basis for a sub-procedure (SP2) tha…",
+            "zh": "有穷模型性质为子过程 (SP2) 提供了基础：该子过程逐一枚举 PDL 的有穷模型，并检验其中是否有满足该公式者。（对一切公式 与一切有穷模…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 206,
+            "zh_block": 206,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The finite model property offers a basis for a sub-procedure (SP2) tha…",
+            "zh": "有穷模型性质为子过程 (SP2) 提供了基础：该子过程逐一枚举 PDL 的有穷模型，并检验其中是否有满足该公式者。（对一切公式 与一切有穷模…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 208,
+            "zh_block": 208,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Now, combining (SP1) and (SP2) together we have a way of deciding whet…",
+            "zh": "现在，把 (SP1) 与 (SP2) 结合起来，我们便有了判定 PDL 公式 是否可满足的方法。只需让二者并行运行：若 可满足，(SP2) …"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 2. Definitions and fundamental results",
+            "en_block": 210,
+            "zh_block": 210,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "If the procedure that is obtained is sufficient to conclude that the p…",
+            "zh": "这样得到的过程虽足以断定问题 (PDL-SAT) 是可判定的，但在实践中效率很低。有一个结果——归功于 Fischer 与 Ladner […"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Structured programming and correctness of programs",
+            "en_block": 41,
+            "zh_block": 41,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The proofs start by assuming the premises of the rules. Then by using …",
+            "zh": "证明从假定规则的各前提开始。然后，只使用这些假定以及 PDL 的公理与规则——不用其他任何东西——目标在于确立规则的结论在逻辑上随之成立。因…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "quant_first",
+            "zh_pattern": "neg_first",
+            "sec": "## 3. Structured programming and correctness of programs",
+            "en_block": 74,
+            "zh_block": 74,
+            "en": "By Hoare’s own admission in Hoare [1979], his original calculus was merely a starting poin…",
+            "zh": "按霍尔本人在霍尔 [1979] 中的说法，他最初的演算只是一个起点，带有不少局限。尤其是，它只允许人们推理 **部分** 正确性。也就是说，语句 的真只保证：*α* 的一切执行，只…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/l/logic-preference.md",
+        "slug": "logic-preference",
+        "sentences": 463,
+        "candidates": 13,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. Semantic approaches to preference logic",
+            "en_block": 122,
+            "zh_block": 122,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "and *u* dominates *V* if there is no such that .",
+            "zh": "而 *u* 支配 *V*，当且仅当不存在 使得 。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. Semantic approaches to preference logic",
+            "en_block": 122,
+            "zh_block": 122,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "and *u* dominates *V* if there is no such that .",
+            "zh": "而 *u* 支配 *V*，当且仅当不存在 使得 。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 3. Semantic approaches to preference logic",
+            "en_block": 124,
+            "zh_block": 124,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The complete axiomatization of Halpern (1997)[^halpern-1997] when is a…",
+            "zh": "当 是偏序时，Halpern（1997）[^halpern-1997] 的完全公理化由图 7 所列公理与规则组成。公理 2 对应 的自反性，…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 4. Reason-based preference",
+            "en_block": 11,
+            "zh_block": 11,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In contrast, an *intrinsic preference* is a preference based purely on…",
+            "zh": "相反，**内在偏好** 是纯粹基于个人喜好的偏好，不需要任何明确的理由或证成。例如，某人可能偏好红葡萄酒胜过白葡萄酒，仅仅因为她喜欢那种味道…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Reason-based preference",
+            "en_block": 67,
+            "zh_block": 67,
+            "en_count": 3,
+            "zh_count": 1,
+            "en": "The works of Dietrich and List (2013a,b) explore rationality by contra…",
+            "zh": "Dietrich 与 List（2013a, b）的工作通过对照 **结构合理性** 与 **实质合理性** 来探讨合理性：结构合理性关注偏…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 4. Reason-based preference",
+            "en_block": 67,
+            "zh_block": 67,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The works of Dietrich and List (2013a,b) explore rationality by contra…",
+            "zh": "Dietrich 与 List（2013a, b）的工作通过对照 **结构合理性** 与 **实质合理性** 来探讨合理性：结构合理性关注偏…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "not",
+            "sec": "## 4. Reason-based preference",
+            "en_block": 81,
+            "zh_block": 81,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "To evaluate a choice such as whether or not to install a fire alarm, t…",
+            "zh": "为评价是否安装火灾报警器之类的选择，模型使用 **选取函数** *s* 找出与真实世界最接近的备选世界，以供比较。例如，它比较："
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 4. Reason-based preference",
+            "en_block": 83,
+            "zh_block": 83,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "world , where a fire alarm is installed (a safer world), and world , w…",
+            "zh": "世界 ：安装了火灾报警器（更安全的世界）； 世界 ：未安装火灾报警器（当前、较不安全的世界）。"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 4. Reason-based preference",
+            "en_block": 90,
+            "zh_block": 90,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Finally, the preference relation can be formally defined using modal e…",
+            "zh": "最后，偏好关系可用模态表达式形式定义。例如， 成立，只要出于安全理由，安装报警器（由 *p* 表示）胜过不安装，记作安全效用尺度 。若同时考…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. Dynamics of preference change",
+            "en_block": 88,
+            "zh_block": 88,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "To track changes across different levels—at the world layer and the pr…",
+            "zh": "为追踪不同层次——世界层与优先层——之间的变化，我们定义一个特定的技术概念。给定优先更新 与世界层映射 ，称 *α* **诱导** *σ*，…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. Dynamics of preference change",
+            "en_block": 122,
+            "zh_block": 122,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "However, if her beliefs change (e.g., if she learns that has a low pri…",
+            "zh": "然而，如果她的信念改变（例如得知 价格低），她的偏好可能转向偏好 而非 。这突显了由信念更新引起的偏好改变与由优先性移动引起的偏好改变之间的…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 7. Preference across research fields",
+            "en_block": 11,
+            "zh_block": 11,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "If we write for the conditional “if *φ* then *ψ*”, then under suitable…",
+            "zh": "若我们用 表示条件句“如果 *φ* 那么 *ψ*”，则在适当条件下，可定义 *φ* 优于 *ψ*，当且仅当 蕴含 *φ* 而非 *ψ*。"
+          },
+          {
+            "rule": "align",
+            "detail": "1 节块数不一致，已跳过"
+          }
+        ]
+      },
+      {
+        "path": "zh/n/newton-principia.md",
+        "slug": "newton-principia",
+        "sentences": 709,
+        "candidates": 35,
+        "samples": [
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 1. Overview: The Importance of the Work",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "The retrospective view of the *Principia* has been different in the af…",
+            "zh": "在爱因斯坦狭义与广义相对论之后，对《原理》的回顾性看法已不同于整个 19 世纪。如今人们认为，牛顿理论只在有限情形中作为高度近似成立；这与牛…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 2. The Historical Context of the *Principia*",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The view is commonplace that what Newton did was to put forward his th…",
+            "zh": "一种常见的看法是：牛顿所做的，是提出他的引力理论来解释开普勒已经确立的轨道运动“定律”；而引力定律的普遍性最终把行星对开普勒运动的偏离解释为…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "neg_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 2. The Historical Context of the *Principia*",
+            "en_block": 33,
+            "zh_block": 33,
+            "en": "Finally, the second and third segments together not only point out that Keplerian motion i…",
+            "zh": "最后，第二段与第三段合在一起，不仅指出开普勒运动只是对真实运动的近似，而且提醒人们注意：把开普勒等人发表的轨道用作关于行星系统之主张的证据，存在潜在陷阱。例如，如果真实运动如此复杂…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Newton originally planned a two-book work, with the first book consist…",
+            "zh": "牛顿最初计划写一部两卷本著作：第一卷由从运动定律数学地推出的命题组成，其中包括少数关于阻力作用下运动的命题；第二卷则按笛卡尔《哲学原理》的方…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Newton was disappointed in the critical response to the first edition.…",
+            "zh": "牛顿对第一版所受到的批评反应感到失望。英格兰的反应是奉承式的，但无人指出那些未了结的疑难，这必定使牛顿怀疑究竟有多少人掌握了技术细节。欧洲大…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 3. The Three Editions of the *Principia*<sup>[[^note-13]]</sup>",
+            "en_block": 15,
+            "zh_block": 15,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Complicating the matter further was the publication in 1689 of Leibniz…",
+            "zh": "使情况更加复杂的是，莱布尼茨于 1689 年发表了《论天体运动的原因》，其中提出一种涡旋理论：在该理论中，“**行星以双重运动运行，由其所处…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 4. “Definitions” and absolute space, time, and motion",
+            "en_block": 5,
+            "zh_block": 5,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The definitions inform the reader of how key technical terms, all of t…",
+            "zh": "这些定义告诉读者，那些关键技术术语（它们全都指称量）在整部《原理》中将如何被使用。在此过程中，牛顿引入了此后一直属于物理学的术语，如 **质…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first",
+            "zh_pattern": "neg_first,quant_first",
+            "sec": "## 5. Newton's Laws of Motion",
+            "en_block": 3,
+            "zh_block": 3,
+            "en": "The designation “laws of motion” had been used in the *Philosophical Transactions of the R…",
+            "zh": "“运动定律”这一名称，在 1660 年代后期曾由克里斯托弗·雷恩、约翰·沃利斯和克里斯蒂安·惠更斯在《皇家学会哲学汇刊》上用于指称关于碰撞下运动的原理。牛顿在《原理》中给出的三条定…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 5. Newton's Laws of Motion",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "The designation “laws of motion” had been used in the *Philosophical T…",
+            "zh": "“运动定律”这一名称，在 1660 年代后期曾由克里斯托弗·雷恩、约翰·沃利斯和克里斯蒂安·惠更斯在《皇家学会哲学汇刊》上用于指称关于碰撞下…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. Newton's Laws of Motion",
+            "en_block": 3,
+            "zh_block": 3,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The designation “laws of motion” had been used in the *Philosophical T…",
+            "zh": "“运动定律”这一名称，在 1660 年代后期曾由克里斯托弗·雷恩、约翰·沃利斯和克里斯蒂安·惠更斯在《皇家学会哲学汇刊》上用于指称关于碰撞下…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 5. Newton's Laws of Motion",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In other words, the measure of the change in motion is the distance be…",
+            "zh": "换言之，运动变化的量度，是物体若未受力作用在给定时间后本应所在的位置，与它在该时间后实际所在位置之间的距离。这与当时普遍用来量度表面重力加速…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 5. Newton's Laws of Motion",
+            "en_block": 23,
+            "zh_block": 23,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "In the early stages of his work on the *Principia* Newton had identifi…",
+            "zh": "在《原理》工作的早期阶段，牛顿曾为第三定律识别出三个逻辑等价的备选表述：他最终选择的 **作用—反作用原理**、我们所称的 **线动量守恒*…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. Book 1 of the *Principia*",
+            "en_block": 9,
+            "zh_block": 9,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "He had other reasons as well. The theory of gravity entails that gravi…",
+            "zh": "他还有其他理由。引力理论蕴含：在均匀密度的球体表面以下，重力随到中心的距离线性变化；因此，至少在一级近似上，地球表面以下的重力就是这样变化的…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 6. Book 1 of the *Principia*",
+            "en_block": 11,
+            "zh_block": 11,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "In one curious respect that Newton mentions only once in passing, the …",
+            "zh": "在一个他仅顺带提及一次的奇特方面，这一理论并未覆盖“任何可被设想的条件”。牛顿的理论只处理随到力心距离变化的向心力，也就是说，对于到力心等距…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 6. Book 1 of the *Principia*",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Up to the end of Section 10, Book 1 considers forces that are directed…",
+            "zh": "直到第十节末尾，第一卷考察的都是指向几何中心而非物体的力。其结果是，在第一卷后段之前，任何证明都只用到前两条运动定律。更进一步，在牛顿把理论…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. Book 1 of the *Principia*",
+            "en_block": 13,
+            "zh_block": 13,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Up to the end of Section 10, Book 1 considers forces that are directed…",
+            "zh": "直到第十节末尾，第一卷考察的都是指向几何中心而非物体的力。其结果是，在第一卷后段之前，任何证明都只用到前两条运动定律。更进一步，在牛顿把理论…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. Book 1 of the *Principia*",
+            "en_block": 21,
+            "zh_block": 21,
+            "en_count": 2,
+            "zh_count": 0,
+            "en": "This is one of the few places in the *Principia* where Newton singles …",
+            "zh": "这是《原理》中牛顿以旁白方式挑出一个结果的少数地方之一。在吸引力随距离线性变化的情形中，可以把吸引球体当作质量集中在球心——这一点并不那么值…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 6. Book 1 of the *Principia*",
+            "en_block": 41,
+            "zh_block": 41,
+            "en_count": 13,
+            "zh_count": 5,
+            "en": "This is not the only place in Book 1 where Newton takes the trouble to…",
+            "zh": "这并不是第一卷中牛顿不厌其烦地为一个精确的“如果……那么……”命题推导出“如果……*quam proxime*，那么……*quam prox…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 7. Book 2 of the *Principia*",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Some preliminary pendulum-decay experiments showed promise for doing t…",
+            "zh": "一些初步的摆衰减实验显示出做到这一点的希望，使他在第一版中完全依赖这一现象。其想法是：让摆从若干不同高度开始摆动，以覆盖一段速度范围，然后用…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first,quant_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 7. Book 2 of the *Principia*",
+            "en_block": 19,
+            "zh_block": 19,
+            "en": "Unfortunately, pendulum-decay turned out not to be as well behaved a phenomenon as Newton …",
+            "zh": "不幸的是，摆衰减并不像牛顿在第一版工作中所预期的那样行为良好。他后来意识到，问题在于他必须让摆摆动许多次才能测量衰减率，而在此过程中会在周围流体中引起“往复”运动，使得摆锤与流体之…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "no",
+            "sec": "## 7. Book 2 of the *Principia*",
+            "en_block": 21,
+            "zh_block": 21,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The approach to resistance in the first edition relied entirely on pen…",
+            "zh": "第一版处理阻力的方式完全依赖摆衰减实验。这些实验所得证据令人失望，导致第一版关于天界区域不存在流体的结论，远弱于上文所引后续各版的结论。第一…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "may",
+            "sec": "## 7. Book 2 of the *Principia*",
+            "en_block": 25,
+            "zh_block": 25,
+            "en_count": 3,
+            "zh_count": 2,
+            "en": "In fact, there is a deep mistake in Newton's approach to resistance fo…",
+            "zh": "事实上，牛顿处理阻力的方式中有一个深层错误，直到 20 世纪初才被人们理解。阻力并非来自黏滞性和流体惯性等因素所作的独立贡献。因此，任何由少…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first,quant_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 11,
+            "zh_block": 11,
+            "en": "Six astronomical phenomena are listed and discussed in the section called “*Phenomena*” — …",
+            "zh": "在题为“**现象**”的一节中，列出并讨论了六个天文现象——最重要的是：水星、金星、火星、木星和土星，以及后两者的卫星，相对于各自轨道的中心天体在相等时间内扫过相等面积，其周期随它…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "quant_first",
+            "zh_pattern": "neg_first",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 15,
+            "zh_block": 15,
+            "en": "Recognizing that Newton's reasoning is approximative answers another complaint about the “…",
+            "zh": "认识到牛顿的推理是近似性的，也回答了关于万有引力“推导”的另一项抱怨：牛顿援引这样一个命题——**如果物体沿同心圆轨道匀速运动，其周期随半径的 3/2 次幂变化，则作用于这些物体的…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "if",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 17,
+            "zh_block": 17,
+            "en_count": 2,
+            "zh_count": 1,
+            "en": "Interpreting Newton's deduction of universal gravity as an exercise in…",
+            "zh": "把牛顿对万有引力的推导解释为近似推理的练习，也回答了迪昂的另一项抱怨：既然面积规则只在高度近似意义上成立，那么任何数量的替代方案（如布利奥的…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "partial",
+            "en_pattern": "neg_first,quant_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 21,
+            "zh_block": 21,
+            "en": "The group of propositions following the deduction of universal gravity gives indications o…",
+            "zh": "万有引力推导之后的一组命题，显示了把该定律当作精确的这一跳跃背后的证据策略。牛顿先得出结论：行星在精确椭圆中本会在相等时间内扫过相等面积；随后又得出结论：若不是行星之间的引力相互作…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 21,
+            "zh_block": 21,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "The group of propositions following the deduction of universal gravity…",
+            "zh": "万有引力推导之后的一组命题，显示了把该定律当作精确的这一跳跃背后的证据策略。牛顿先得出结论：行星在精确椭圆中本会在相等时间内扫过相等面积；随…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 25,
+            "zh_block": 25,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Propositions 25 through 35 derive quantitative results for three lunar…",
+            "zh": "命题 25 至 35 从太阳的摄动作用定量推导了三个月球不等项——对面积规则的系统偏离（称为“二均差”）、交点线 18 年的运动，以及轨道倾…"
+          },
+          {
+            "rule": "L-3/4/5/6",
+            "op": "must",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 41,
+            "zh_block": 41,
+            "en_count": 1,
+            "zh_count": 0,
+            "en": "Because Newton's theory of comet trajectories depended only on that pa…",
+            "zh": "由于牛顿的彗星轨迹理论只依赖引力理论中最不具争议的部分——太阳周围处处存在的平方反向心加速度——它并未引起多少哲学上的抵抗。该方法的成功提供…"
+          },
+          {
+            "rule": "L-3/4 scope",
+            "signal": "strong",
+            "en_pattern": "neg_first",
+            "zh_pattern": "quant_first",
+            "sec": "## 8. Book 3 of the *Principia*",
+            "en_block": 47,
+            "zh_block": 47,
+            "en": "The added evidence supplied by the theory of comets highlights a sometimes overlooked aspe…",
+            "zh": "彗星理论所提供的附加证据，凸显了第三卷一个有时被忽视的方面。第三卷中引力理论证据的发展，并不以开头万有引力定律的“推导”告终，而是一直贯穿全卷。在 18 世纪，人们的注意力压倒性地…",
+            "note": "否定与量词同句模式不一致：核对辖域（L-3/L-4）"
+          }
+        ]
+      }
+    ],
+    "problems": [],
+    "false_positive_list": {
+      "version": 2,
+      "updated": "2026-12-05",
+      "path": "tools/data/inspection-false-positives.json",
+      "entries": 4,
+      "rules": [
+        {
+          "detector": "logic",
+          "rule": "L-3/4/5/6",
+          "scope": "detail",
+          "date": "2026-12-05",
+          "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）；按 op 字段精确匹配，不扫 en／zh 文本"
+        },
+        {
+          "detector": "register",
+          "rule": "R-d",
+          "scope": "detail",
+          "date": "2026-12-05",
+          "reason": "“是＋以……”为现代汉语常见结构，非文言判据命中（064 G31；t188-review I2）"
+        },
+        {
+          "detector": "measure",
+          "rule": "M-6",
+          "scope": "line",
+          "date": "2026-12-05",
+          "reason": "跨纪元／跨域数值范围连接号混用属正常语境（064 G31；t189-review M-6）"
+        },
+        {
+          "detector": "punct",
+          "rule": "P-13",
+          "scope": "line",
+          "date": "2026-12-05",
+          "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）"
+        }
+      ],
+      "suppressed": 78,
+      "errors": []
     }
-   ],
-   "suppressed": 78,
-   "errors": []
   }
- }
 }

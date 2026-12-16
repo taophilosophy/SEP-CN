@@ -39,8 +39,8 @@ In recent philosophy there has been a revival of divine command metaethical theo
 However, it is important to see that there are versions of the moral argument for God’s existence that are completely independent of such a divine command theory, and this possibility can be seen in arguments developed by Angus Ritchie (2012)[^ritchie-2012] and Mark Linville (2009)[^linville-2009]. Perhaps the most extensive and developed account of a moral argument for God’s existence in recent philosophy is found in David Baggett and Jerry L. Walls (2016). This book examines a comprehensive cumulative form of moral argument and extensively explores underlying issues. It goes without saying that these renewed arguments have engendered new criticisms as well. Theoretical moral arguments for God’s existence can be understood as variations on the following template:
 
 1. There are objective moral facts.
-2. God provides the best explanation of the existence of objective moral facts.
-3. Therefore, (probably) God exists.
+1. God provides the best explanation of the existence of objective moral facts.
+1. Therefore, (probably) God exists.
 
 As we shall see, there are a variety of features of morality that can be appealed to in the first steps of the arguments, as well as a variety of ways in which God might be thought to provide an explanation of those features in the second steps. The use of the somewhat vague phrase “objective moral facts” is intended to allow for this variety in Premise 1. The similarly vague notion of God providing the best explanation of such facts allows for the variety of ways moral features may depend on God—divine commands one salient option among them. Both types of premises are obviously open to challenge. For example, the first premise of such an argument can be challenged by popular metaethical views that see morality as “subjective,” or “expressive,” rather than something that consists of objective facts. Moral skeptics and “error theorists” also challenge the first premise. The second premise can be challenged on the basis of rival explanations of the features of morality, explanations that do not require God. Arguments about the second premise then may require comparison between theistic explanations of morality and these rival views, with an attentive eye on the relevant evidence in need of explanation.
 
@@ -69,14 +69,14 @@ All obligations are then constituted by social requirements, according to Adams.
 Notice that the DCT Adams defends in his later work is ontological rather than semantic: it is a claim that moral obligations are in fact identical with divine commands, not a claim that “moral obligations” has the same meaning as “divine commands.” On his account, applying the work of direct reference theorists like Hilary Putnam and Saul Kripke to the arena of ethics, the meaning of “moral obligation” is fixed by the role this concept plays in our language. That role includes such facts as these: Moral obligations must be motivating and objective. They also must provide a basis for critical evaluation of other types of obligations, and they must be such that someone who violates a moral obligation is appropriately subject to blame. Adams argues that it is divine commands that best satisfy these desiderata. God’s existence thus provides the best explanation of moral obligations. If moral obligations are identical with divine commands (or perhaps if they are grounded in or caused to exist by divine commands) an argument for God’s existence from such obligations can easily be constructed:
 
 1. There are objective moral obligations.
-2. If there are objective moral obligations, there is a God who explains these obligations.
-3. There is a God.
+1. If there are objective moral obligations, there is a God who explains these obligations.
+1. There is a God.
 
 This argument is stated in a deductive form, but it can easily be reworded as a probabilistic “argument to the best explanation,” as follows:
 
 1. There are objective moral obligations.
-2. God provides the best explanation of the existence of moral obligations.
-3. Probably, God exists.
+1. God provides the best explanation of the existence of moral obligations.
+1. Probably, God exists.
 
 Obviously, those who do not find a DCT convincing will not think this argument from moral obligation has force. However, Adams anticipates and gives a forceful answer to one common criticism of a DCT. It is often argued that a DCT must fail because of a dilemma parallel to one derived from Plato’s *Euthyphro*. The dilemma for a DCT can be derived from the following question: Assuming that God commands what is right, does he command what is right because it is right (assuming that “right” here means “morally required” and not just “morally permissible.”)? If the proponent of a DCT answers affirmatively, then it appears the quality of rightness must hold antecedently to and thus independently of God’s commands. If, however, the proponent denies that God commands what is right because it is right, then God’s commands appear arbitrary. Adams’ version of a DCT evades this dilemma by invoking the good/right distinction and holding that God is essentially good and that his commands are necessarily aimed at the good. This allows Adams to claim that God’s commands make actions obligatory (or forbidden), while denying that the commands are arbitrary in any problematic sense.
 
@@ -101,8 +101,8 @@ But what about the randomness that is a crucial part of the Darwinian story? The
 Like the other moral arguments for God’s existence, the argument from moral knowledge can easily be stated in a propositional form, and I believe Swinburne is right to hold that the argument is best construed as a probabilistic argument that appeals to God as providing a better explanation of moral knowledge than is possible in a naturalistic universe.
 
 1. Humans possess objective moral knowledge.
-2. Probably, if God does not exist, humans would not possess objective moral knowledge.
-3. Probably, God exists.
+1. Probably, if God does not exist, humans would not possess objective moral knowledge.
+1. Probably, God exists.
 
 There is a kind of argument from moral knowledge also implicit in Angus Ritchie’s book *From Morality to Metaphysics: The Theistic Implications of our Ethical Commitments* (2012). Ritchie presses a kind of dilemma on non-theistic accounts of morality. Subjectivist theories such as expressivism can certainly make sense of the fact that we make the ethical judgments we do, but they empty morality of its objective authority. Objectivist theories that take morality seriously, however, have difficulty explaining our capacity to make true moral judgments, unless the process by which humans came to hold these capacities is one that is controlled by a being such as God.
 
@@ -119,8 +119,8 @@ If the claim that human persons have a kind of intrinsic dignity or worth is a t
 The argument from human dignity could be put into propositional form as follows:
 
 1. Human persons have a special kind of intrinsic value that we call dignity.
-2. The only (or best) explanation of the fact that humans possess dignity is that they are created by a supremely good God in God’s own image.
-3. Probably there is a supremely good God.
+1. The only (or best) explanation of the fact that humans possess dignity is that they are created by a supremely good God in God’s own image.
+1. Probably there is a supremely good God.
 
 A naturalist may want to challenge premise (2) by finding some other strategy to explain human dignity. Michael Martin (2002)[^martin-2002], for example, has tried to suggest that moral judgments can be analyzed as the feelings of approval or disapproval of a perfectly impartial and informed observer. Linville (2009)[^linville-2009] objects that it is not clear how the feelings of such an observer could constitute the intrinsic worth of a person, since one would think that intrinsic properties would be non-relational and mind-independent. In any case, Linville notes that a “Euthyphro” problem lurks for such an ideal observer theory, since one would think that such an observer would judge a person to be intrinsically valuable because the person has intrinsic value.
 
@@ -179,7 +179,7 @@ It seems clear that no version of the moral argument constitutes a “proof” o
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-arguments-god" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-arguments-god/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-arguments-god&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-arguments-god/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-arguments-god" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-arguments-god/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-arguments-god&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-arguments-god/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

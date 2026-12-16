@@ -113,10 +113,10 @@ The idea that simpler explanations ought to be preferred is viewed by many as se
 In fact, there is no such thing as simplicity per se. Instead, what we have are different types of simplicity depending on how and what we focus on “simplifying”. Irina Mikhalevich (2017)[^mikhalevich-2017][^mikhalevich-2017-2] has argued that simplification can be done through homogenization, by aiming at fewer entity types; through reduction, by decreasing the number of entities; or through idealization, by removing entities that are not seen as crucial. Simon Fitzpatrick (2009)[^fitzpatrick-2009] distinguishes five different notions of the ideal of simplicity that are used in the literature on comparative cognition:
 
 1. simplicity as psychological unity (preferring explanations that unify different behaviors by positing a single cognitive mechanism);
-2. simplicity as parsimony of mental representations (preferring *X* over *Y* as an explanation whenever *Y* entails *X* but not vice versa);
-3. simplicity as less cognitive sophistication (preferring explanations that attribute the least cognitively sophisticated mechanisms);
-4. simplicity as analogy (preferring explanations that posit similar cognitive mechanisms to explain similar behavior in different species);
-5. simplicity as evolutionary parsimony (preferring explanations that posit mechanisms inherited from a common ancestor to explain similar behavior in different species).
+1. simplicity as parsimony of mental representations (preferring *X* over *Y* as an explanation whenever *Y* entails *X* but not vice versa);
+1. simplicity as less cognitive sophistication (preferring explanations that attribute the least cognitively sophisticated mechanisms);
+1. simplicity as analogy (preferring explanations that posit similar cognitive mechanisms to explain similar behavior in different species);
+1. simplicity as evolutionary parsimony (preferring explanations that posit mechanisms inherited from a common ancestor to explain similar behavior in different species).
 
 Mike Dacey (2016)[^dacey-2016] distinguishes further notions of simplicity, such as a preference for those mechanisms that demand less computational memory, time, or energy, those that require less input data, or those that posit fewer changes in the phylogenetic tree. We previewed an argument along these lines in our discussion of anthropomorphism and anthropodenial—which is simpler, positing a simpler cognitive capacity and more changes over evolutionary time, or positing a more sophisticated cognitive capacity and fewer changes over evolutionary time?
 
@@ -145,25 +145,25 @@ The traditional argument from analogy for other minds rests on similarities betw
 The *argument from analogy* for animal minds can be formulated as:
 
 1. Humans who have minds have some property *M*.
-2. Individuals of species *A* have property *M*.
-3. Therefore, individuals of species *A* probably have minds.
+1. Individuals of species *A* have property *M*.
+1. Therefore, individuals of species *A* probably have minds.
 
 But what is *M*? Commonly used properties in such arguments include observable behaviors (such as emotional or communicative behavior), passing certain experimental tests (such as success on a memory task or a reasoning task), or physical structures (such as the existence of a neocortex).
 
 The *inference to the best explanation argument* for animal minds rests on the claim that the existence of animal minds is a better explanation of animal behavior and physiology than those offered by other hypotheses. This argument can be formulated as:
 
 1. Individuals of species *x* engage in behaviors *y*.
-2. The best scientific explanation for an individual engaging in behaviors *y* is that they have a mind.
-3. Therefore, it is likely that individuals of species *x* have minds.
+1. The best scientific explanation for an individual engaging in behaviors *y* is that they have a mind.
+1. Therefore, it is likely that individuals of species *x* have minds.
 
 When we look for the best explanation for a phenomenon, we first have to generate a number of hypotheses, and then decide between them. The best explanation will be the one that can be used to generate accurate predictions and that coheres with our other scientific commitments.
 
 The *argument from evolutionary parsimony* is based on the idea that closely related species share some physical traits, and this relationship can offer evidence in favor of a mentalistic causal explanation in certain cases. For example, we can consider this argument that chimpanzees have minds:
 
 1. The more parsimonious explanation requires the fewest changes between species with recent common ancestors.
-2. Humans and chimpanzees have a recent common ancestor.
-3. Humans achieve behavior *B* by psychological capacity *P*.
-4. Therefore, it is most parsimonious to infer that chimpanzees achieve behavior *B* by psychological capacity *P*.
+1. Humans and chimpanzees have a recent common ancestor.
+1. Humans achieve behavior *B* by psychological capacity *P*.
+1. Therefore, it is most parsimonious to infer that chimpanzees achieve behavior *B* by psychological capacity *P*.
 
 In his discussion of this style of argument, Elliott Sober (2015)[^sober-2015] points out that phylogenetic parsimony only offers some evidence of the trait in other animals; while the probability of chimpanzees having *P* is raised by the presence of *P* in humans, given other considerations we might still conclude that the probability of chimpanzees having *P* is low.
 
@@ -212,8 +212,8 @@ More recent philosophical engagement on these topics tends to take a more varied
 Communication is another area in which data from animal studies is used to help shape philosophical theories. Many take their starting position from H.P. Grice, who proposed that a speaker means something by an utterance *x* if and only if the speaker utters *x* with the intention that:
 
 1. it produces a response in the intended audience,
-2. the audience recognizes the speaker’s first intention, and
-3. the audience’s recognition of the speaker’s first intention serves as a reason for the audience responding as it does (Grice 1957)[^grice-1957].
+1. the audience recognizes the speaker’s first intention, and
+1. the audience’s recognition of the speaker’s first intention serves as a reason for the audience responding as it does (Grice 1957)[^grice-1957].
 
 Dennett interprets Grice as concluding that only those being who can entertain a third-order belief (e.g., “I think that she thinks that I think”) can be communicators (Dennett 1987)[^dennett-1987]. That would entail that only creatures who have a theory of mind, and can think about others’ mental states, are able to communicate. More recently, philosophers have objected to the high cognitive requirements for communication, in part by noting that children and animals often appear to be communicating, expressing their thoughts and feelings, or exchanging information in a purposeful way. Current research also takes seriously that communication need not be limited to the verbal domain; communication can occur through gestures and other bodily movements, touches, and at least in some species, through the flexible release of chemicals.
 
@@ -261,7 +261,7 @@ The philosophy of animal minds is a rich and growing area of philosophy. Philoso
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cognition-animal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cognition-animal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cognition-animal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cognition-animal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=cognition-animal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/cognition-animal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=cognition-animal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/cognition-animal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

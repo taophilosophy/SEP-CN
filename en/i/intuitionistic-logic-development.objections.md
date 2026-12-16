@@ -9,16 +9,16 @@
 As the Proof Interpretation became known, through personal exchanges and in print, a number of objections were made to it:
 
 1. Its explanation of implication is not strict enough (Johansson)
-2. Its explanation of implication depends on hypothetical constructions, which are not in intuition (Freudenthal, Griss)
-3. Its explanation of implication is circular (Gentzen)
-4. Its explanation of implication is impredicative (Gödel, Kuroda, Kreisel)
+1. Its explanation of implication depends on hypothetical constructions, which are not in intuition (Freudenthal, Griss)
+1. Its explanation of implication is circular (Gentzen)
+1. Its explanation of implication is impredicative (Gödel, Kuroda, Kreisel)
 
 These criticisms also targeted the universal quantifier and negation, which are both closely related to implication. Whether the criticisms are justified or not, they inspired important innovations:
 
 1. Normalization for first-order intuitionistic predicate logic (Gentzen)
-2. Minimal logic (Johansson)
-3. Functional interpretations (Gödel)
-4. Negationless mathematics (Griss)
+1. Minimal logic (Johansson)
+1. Functional interpretations (Gödel)
+1. Negationless mathematics (Griss)
 
 Thematically, the objections of Johansson, Freudenthal, and Griss are closely related, as are those of Gentzen and Gödel, Kuroda, and Kreisel. In a discussion of the Proof Interpretation as a codification of Brouwer’s explanation of logic, the former three are potentially the strongest ones as they were formulated from a point of view that was either avowedly intuitionistic (Freudenthal, Griss), or close enough to be interpreted that way (Johansson). That was less the case for Gentzen, and certainly less for Gödel; on the other hand, their objections have had a much wider influence, corresponding to the fact that intuitionism has remained a minority view. For the moment, we will discuss the first group.
 

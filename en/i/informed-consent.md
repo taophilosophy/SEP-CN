@@ -25,12 +25,12 @@ Section 2 discusses the potential justifications for the requirement of informed
 Plato attacks political democracy by drawing an analogy to the medical arena: “When a man is ill… to the physician he must go, and he who wants to be governed, to him who is able to govern” (Plato *Republic*, VI 489B–C, 180). Nowadays it is common to reject both Plato’s anti-democratic politics and his medical ethics. A central defense of political democracy against Plato’s attack rests on the [Condorcet jury theorem](../d/democracy.md), which underwrites the “wisdom of the masses.” But why reject Plato’s medical ethics? In the medical arena there are no masses, and yet the informed consent requirement gives a single non-expert—the patient or the research participant—veto power over some interventions, even against the will of many expert physicians. Why *not* take Plato’s, or Hippocrates’s, approach in the medical arena? Why require informed consent, disallowing even a mass of medical experts to make the final decision on matters that fall within their fields of expertise—medical treatment and medical investigation? The main arguments for informed consent revolve around:
 
 > 1. protection,
-> 2. autonomy,
-> 3. prevention of abusive conduct,
-> 4. trust,
-> 5. self-ownership,
-> 6. non-domination, and
-> 7. personal integrity.
+> 1. autonomy,
+> 1. prevention of abusive conduct,
+> 1. trust,
+> 1. self-ownership,
+> 1. non-domination, and
+> 1. personal integrity.
 
 ### 2.1 Protection
 
@@ -244,7 +244,7 @@ In seeking justification for the requirement of informed consent, we may therefo
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=informed-consent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/informed-consent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=informed-consent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/informed-consent/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=informed-consent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/informed-consent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=informed-consent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/informed-consent/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

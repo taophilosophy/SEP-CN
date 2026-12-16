@@ -342,7 +342,7 @@ References to the Husserliana, the text critical edition of Husserl’s work, ar
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=husserl" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/husserl/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=husserl&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/husserl/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=husserl" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/husserl/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=husserl&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/husserl/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -635,7 +635,7 @@ References to the Husserliana, the text critical edition of Husserl’s work, ar
 
 [^tugendhat-1970]: Tugendhat, Ernst, 1970, *Der Wahrheitsbegriff bei Husserl und Heidegger*, Berlin: de Gruyter.
 
-[^willard-2011]: Willard, D. 2011. “Realism sustained? Interpreting Husserl’s progression into idealism”, paper presented at the Early Phenomenology Conference held at Franciscan University of Steubenville, April 29–30, 2011. [<http://www.dwillard.org/articles/artview.asp?artID=151](http://www.dwillard.org/articles/artview.asp?artID=151)>
+[^willard-2011]: Willard, D. 2011. “Realism sustained? Interpreting Husserl’s progression into idealism”, paper presented at the Early Phenomenology Conference held at Franciscan University of Steubenville, April 29–30, 2011. [http://www.dwillard.org/articles/artview.asp?artID=151](http://www.dwillard.org/articles/artview.asp?artID=151)
 
 [^wiltsche-2012]: Wiltsche, Harald A., 2012, “What Is Wrong with Husserl’s Scientific Anti-Realism?”, *Inquiry*, 55(2): 105–130. doi:10.1080/0020174X.2012.661572
 

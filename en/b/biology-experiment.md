@@ -23,15 +23,15 @@ Mill construed this “method” in terms of a principle of *inductive* inferenc
 To this end, of course, the Method of Difference must be strengthened with additional premises. Here is one way how this can be done (adapted from Hofmann and Baumgartner 2011)[^hofmann-2011]:
 
 1. S₁ and S₂ are two homogeneous test situations (assumption)
-2. Two factors A and W both occur in S₁ both not in S₂ (exp. result)
-3. W is an effect in a deterministic causal structure (assumption)
-4. In S₁ there exists a cause of the occurrence of W (from 2, 3)
-5. In S₂ there exists no cause of the occurrence of W (from 2,3)
-6. S₂ contains no confounder of W (from 5)
-7. S₁ contains no confounder of W (from 1,6)
-8. The cause of W belongs to the set {A, W} (from 4, 7)
-9. W does not cause itself (assumption)
-10. A is the cause or a part of the cause existing in S₁
+1. Two factors A and W both occur in S₁ both not in S₂ (exp. result)
+1. W is an effect in a deterministic causal structure (assumption)
+1. In S₁ there exists a cause of the occurrence of W (from 2, 3)
+1. In S₂ there exists no cause of the occurrence of W (from 2,3)
+1. S₂ contains no confounder of W (from 5)
+1. S₁ contains no confounder of W (from 1,6)
+1. The cause of W belongs to the set {A, W} (from 4, 7)
+1. W does not cause itself (assumption)
+1. A is the cause or a part of the cause existing in S₁
 
 Some of the terms used in this deduction require explication. Two test situations are *homogeneous* on the condition that, if a factor is causally relevant and is present in test situation S₁, then it is also present in test situation S₂, and vice versa. A *confounder* would be a causally relevant factor that does not belong to the set {A, W}. The presence of such a confounder is excluded by the assumption of causal homogeneity (1). In practical situations, a confounder might be an unknown or uncontrolled (i.e., not measurable or not measured) factor that is present in only one of the test situations. In our antibiotics example, this could be some chemical that was put into just one aliquot inadvertently or without knowledge of the experimenter. In fact, the risk of a confounder is precisely why our biological experimenter will divide up the mother culture into aliquots just before putting in the substance to be tested. This makes it unlikely that one aliquot contains an uncontrolled chemical that the other does not contain. Furthermore, a skilled experimenter will make sure that the cultures are well stirred, thus preventing a physical-chemical inhomogeneity of the culture (e.g., some chemical or temperature gradient). Thus, there are typical laboratory manipulations and procedures that reduce the risk of confounders.
 
@@ -263,7 +263,7 @@ In a similar way, it can be argued that Meselson’s and Stahl’s evidence for 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=biology-experiment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/biology-experiment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=biology-experiment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/biology-experiment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=biology-experiment" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/biology-experiment/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=biology-experiment&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/biology-experiment/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -29,12 +29,12 @@ In this present context one alleged defect of the will theory is its exclusion o
 The following seven statements set out the arguments for the conclusions of the two competing theories of rights. 1 – 4 sets out the argument for the negative conclusion of the will theory, and 5 – 7 set out the argument for the positive conclusion of the interest theory:
 
 1. Rights are protected choices.
-2. Only those capable of exercising choices can be right-holders.
-3. Children are incapable of exercising choice.
-4. Children are not right-holders.
-5. Adults have duties to protect the important interests of children.
-6. Rights and duties are correlative.
-7. Children are right-holders.
+1. Only those capable of exercising choices can be right-holders.
+1. Children are incapable of exercising choice.
+1. Children are not right-holders.
+1. Adults have duties to protect the important interests of children.
+1. Rights and duties are correlative.
+1. Children are right-holders.
 
 (6) states an important view held by many that for each and every right there is a correlative duty. To say that I have a right to something is to say that someone else has a duty to me in respect of that thing. There may of course be some kinds of duties which do not correlate with any rights. Indeed, some critics of children’s rights will concede that adults have duties to protect important interests of children but deny that these interests correlate with rights held by children. (7) is thus true only insofar as the duties adults have in respect of children are such that they do correlate with rights held by children.
 
@@ -260,7 +260,7 @@ The best-interest principle with all its problems of interpretation sits oddly a
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights-children" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rights-children/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rights-children&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rights-children/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rights-children" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rights-children/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rights-children&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rights-children/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

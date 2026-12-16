@@ -71,9 +71,9 @@ For the formal presentation of free logics we utilize the language $\mathcal{L}$
 **Definition 1** (Alphabet $\mathcal{L}$). *The alphabet* of the language $\mathcal{L}$ consists of:
 
 1. Denumerable list of free individual variables (names): $a,b,c,\ldots$,
-2. Denumerable list of bound individual variables: $x,y,z,\ldots$,
-3. Denumerable list of $n$-ary predicate variables, including a unary predicate ${E!}$ and a binary predicate $=$,
-4. $\neg$, $\wedge$, $\vee$, $\to$, $\forall$, $\exists$, $($, $)$.
+1. Denumerable list of bound individual variables: $x,y,z,\ldots$,
+1. Denumerable list of $n$-ary predicate variables, including a unary predicate ${E!}$ and a binary predicate $=$,
+1. $\neg$, $\wedge$, $\vee$, $\to$, $\forall$, $\exists$, $($, $)$.
 
 A *formula* of $\mathcal{L}$ is then defined as
 
@@ -94,30 +94,30 @@ The *inner-outer domain*, or *Meinongian* semantics, has been devised to study m
 **Definition 3** (Meinongian structure $\mathcal{S}_{m}$). A *Meinongian structure* $\mathcal{S}_{m}$ is a triple $\langle\mathcal{D}_i, \mathcal{D}_o, \varphi\rangle$, where the following conditions are met:
 
 1. $\mathcal{D}_i, \mathcal{D}_o$ are sets, with $\mathcal{D}_i$ the inner domain, thought of as the set of existents, and ${\mathcal D}_o$ the outer domain, thought of the set of non-existents. Both $\mathcal{D}_i$, and $\mathcal{D}_o$ can possibly be empty, however: $\mathcal{D}_i \cup \mathcal{D}_o \not = \varnothing$, and $\mathcal{D}_i \cap \mathcal{D}_o = \varnothing$.
-2. $\varphi(E!) = \mathcal{D}_i$.
-3. Let $\mathcal{D}$ be the union of $\mathcal{D}_i$ and $\mathcal{D}_o$, then:
-4. •  For every free individual variable $t$: $\varphi(t) \in \mathcal{D}$.
-5. •  For every $n$-ary predicate $P^n$: $\varphi(P^n) \subseteq \mathcal{D}^n$.
-6. •  Every object in $\mathcal{D}$ has a name in the formal language, i.e. if $d \in \mathcal{D}$, then $d^\bullet$ (the standard-name of $d$) is in the language.
+1. $\varphi(E!) = \mathcal{D}_i$.
+1. Let $\mathcal{D}$ be the union of $\mathcal{D}_i$ and $\mathcal{D}_o$, then:
+1. •  For every free individual variable $t$: $\varphi(t) \in \mathcal{D}$.
+1. •  For every $n$-ary predicate $P^n$: $\varphi(P^n) \subseteq \mathcal{D}^n$.
+1. •  Every object in $\mathcal{D}$ has a name in the formal language, i.e. if $d \in \mathcal{D}$, then $d^\bullet$ (the standard-name of $d$) is in the language.
 
 **Definition 4** (Meinongian Valuation ${\mathcal V}^{m}$). *The truth-value assignment* ${\mathcal V}^{m}$ on the structure $\mathcal{S}_m$ is defined as
 
 1. $\notag {\mathcal V}^{m}({E!} t)= \begin{cases} \top, & \text{if}\ \varphi(t) \in \mathcal{D}_i\\ \bot, & \text{otherwise} \end{cases}$
-2. $\notag {\mathcal V}^{m}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if}\ \langle \varphi(t_{1}),\ldots,\varphi(t_{n})\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
-3. $\notag {\mathcal V}^{m}(s = t)= \begin{cases} \top, & \text{if}\ \varphi(s) = \varphi(t)\\ \bot, & \text{otherwise} \end{cases}$
-4. $\notag {\mathcal V}^{m}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{m}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{m}(A)=\top \end{cases}$
-5. $\notag {\mathcal V}^{m}( A\to B)= \begin{cases} \bot, & \text{if}\ {\mathcal V}^{m}(A)=\top\ and\ {\mathcal V}^{m}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
-6. $\notag {\mathcal V}^{m}( \forall x A)= \begin{cases} \top, & \text{if } \forall d\in \mathcal{D}_i, {\mathcal V}^{m}(A[d^\bullet/x])=\top\\ \bot, & \text{if } \exists d\in \mathcal{D}_i, {\mathcal V}^{m}(A[d^\bullet/x])=\bot \end{cases}$
-7. ${\mathcal V}^{m}(A)= \top$ iff ${\mathcal V}^{m}(A) \not= \bot$
+1. $\notag {\mathcal V}^{m}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if}\ \langle \varphi(t_{1}),\ldots,\varphi(t_{n})\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{m}(s = t)= \begin{cases} \top, & \text{if}\ \varphi(s) = \varphi(t)\\ \bot, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{m}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{m}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{m}(A)=\top \end{cases}$
+1. $\notag {\mathcal V}^{m}( A\to B)= \begin{cases} \bot, & \text{if}\ {\mathcal V}^{m}(A)=\top\ and\ {\mathcal V}^{m}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{m}( \forall x A)= \begin{cases} \top, & \text{if } \forall d\in \mathcal{D}_i, {\mathcal V}^{m}(A[d^\bullet/x])=\top\\ \bot, & \text{if } \exists d\in \mathcal{D}_i, {\mathcal V}^{m}(A[d^\bullet/x])=\bot \end{cases}$
+1. ${\mathcal V}^{m}(A)= \top$ iff ${\mathcal V}^{m}(A) \not= \bot$
 
 We lay out several examples of (logically) true statements, as well as one of non-entailment.
 
 **Example 1**.
 
 1. $\exists x(x = a)$ is not logically true (where $\exists x$ is understood in the usual way as $\neg \forall x \neg$). Let $\mathcal{S}_{m}$ be a Meinongian-structure with $\langle\mathcal{D}_i, \mathcal{D}_o, \varphi\rangle$, with $\mathcal{D}_i = \varnothing$, and $\mathcal{D}_o = \{1\}$, $\varphi(a) = 1$. While clearly ${\mathcal V}^{m}(a=a) = \top$, nonetheless ${\mathcal V}^{m}(\exists x(x=a)) = \bot$ since for no $d\in \mathcal{D}_i$, ${\mathcal V}^m(d^\bullet = a)=\top$.
-2. $P(a) \not \models \exists xP(x)$ is true (i.e., the entailment does not hold). Let $\mathcal{S}_{m}$ be a Meinongian-structure with $\langle\mathcal{D}_i, \mathcal{D}_o, \varphi\rangle$, with $\mathcal{D}_i = \varnothing$, and $\mathcal{D}_o = \{1\}$, $\varphi(a) = 1$, $\varphi(P) = \{1\}$, then: ${\mathcal V}^{m}(P(a)) = \top$, but nonetheless ${\mathcal V}^{m}(\exists xP(x)) = \bot$.
-3. $P(a) \to \exists xP(x)$ is not logically true; using the same argument as in (1) above.
-4. $\forall xE!x$ is logically true. Follows immediately from the valuation for $E!$.
+1. $P(a) \not \models \exists xP(x)$ is true (i.e., the entailment does not hold). Let $\mathcal{S}_{m}$ be a Meinongian-structure with $\langle\mathcal{D}_i, \mathcal{D}_o, \varphi\rangle$, with $\mathcal{D}_i = \varnothing$, and $\mathcal{D}_o = \{1\}$, $\varphi(a) = 1$, $\varphi(P) = \{1\}$, then: ${\mathcal V}^{m}(P(a)) = \top$, but nonetheless ${\mathcal V}^{m}(\exists xP(x)) = \bot$.
+1. $P(a) \to \exists xP(x)$ is not logically true; using the same argument as in (1) above.
+1. $\forall xE!x$ is logically true. Follows immediately from the valuation for $E!$.
 
 ### 2.2 Supervaluational Semantics
 
@@ -128,64 +128,64 @@ One of the goals of supervaluational semantics is to save the laws of classical 
 **Definition 5** (Stage-1 structure $\mathcal{S}_{s1}$). *A stage-1 structure* $\mathcal{S}_{s1}$ is a pair $\langle\mathcal{D}, \varphi\rangle$, where the following conditions are met:
 
 1. $\mathcal{D}$ is a possibly empty set.
-2. *φ* is a partial function such that:
-3. •  If a free individual variable $t$ is in $D_\varphi$, the domain of *φ*, then for some $d \in \mathcal{D}$, $\varphi(t) = d$.
-4. •  $\varphi(E!) = \mathcal{D}$.
-5. •  For every $n$-ary predicate $P^n$: $\varphi(P^n) \subseteq \mathcal{D}^n$.
-6. Every object in $\mathcal{D}$ has a name in the formal language, i.e. if $d \in \mathcal{D}$, then $d^\bullet$ (the standard-name of $d$) is in the language.
+1. *φ* is a partial function such that:
+1. •  If a free individual variable $t$ is in $D_\varphi$, the domain of *φ*, then for some $d \in \mathcal{D}$, $\varphi(t) = d$.
+1. •  $\varphi(E!) = \mathcal{D}$.
+1. •  For every $n$-ary predicate $P^n$: $\varphi(P^n) \subseteq \mathcal{D}^n$.
+1. Every object in $\mathcal{D}$ has a name in the formal language, i.e. if $d \in \mathcal{D}$, then $d^\bullet$ (the standard-name of $d$) is in the language.
 
 **Definition 6** (Stage-1 Valuation ${\mathcal V}^{s1}$). *The truth-value assignment* ${\mathcal V}^{s1}$ on the structure $\mathcal{S}_{s1}$ is defined as
 
 1. $\notag {\mathcal V}^{s1}({E!} t)= \begin{cases} \top, & \text{if}\ t \in D_\varphi \\ \bot, & \text{otherwise}\end{cases}$
-2. $\notag {\mathcal V}^{s1}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if } t_i {\scriptsize\ (1\leq i \leq n)} \in D_\varphi, \text{ and} \\ & \langle \varphi(t_1), \ldots,\varphi(t_{n})\rangle\in \varphi(P^{n})\\ \bot, & \text{if } t_i {\scriptsize\ (1\leq i \leq n)} \in D_\varphi, \text{ and}\\ & \langle \varphi(t_{1}) \ldots,\varphi(t_{n})\rangle\not\in \varphi(P^{n}) \\ \text{undefined,} & \exists t_i {\scriptsize\ (1\leq i \leq n)} \not\in D_\varphi, \end{cases}$
-3. $\notag {\mathcal V}^{s1}(s = t)= \begin{cases} \top, & \text{if } s, t \in D_\varphi \text{ and } \varphi(s) = \varphi(t)\\ \bot, & \text{if } s, t \in D_\varphi \text{ and } \varphi(s) \not = \varphi(t)\\ \bot, & \text{if one of } s \text{ or } t \not\in D_\varphi\\ \text{undefined,} & \text{if both}\ s,t \not\in D_\varphi \end{cases}$
+1. $\notag {\mathcal V}^{s1}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if } t_i {\scriptsize\ (1\leq i \leq n)} \in D_\varphi, \text{ and} \\ & \langle \varphi(t_1), \ldots,\varphi(t_{n})\rangle\in \varphi(P^{n})\\ \bot, & \text{if } t_i {\scriptsize\ (1\leq i \leq n)} \in D_\varphi, \text{ and}\\ & \langle \varphi(t_{1}) \ldots,\varphi(t_{n})\rangle\not\in \varphi(P^{n}) \\ \text{undefined,} & \exists t_i {\scriptsize\ (1\leq i \leq n)} \not\in D_\varphi, \end{cases}$
+1. $\notag {\mathcal V}^{s1}(s = t)= \begin{cases} \top, & \text{if } s, t \in D_\varphi \text{ and } \varphi(s) = \varphi(t)\\ \bot, & \text{if } s, t \in D_\varphi \text{ and } \varphi(s) \not = \varphi(t)\\ \bot, & \text{if one of } s \text{ or } t \not\in D_\varphi\\ \text{undefined,} & \text{if both}\ s,t \not\in D_\varphi \end{cases}$
 
 A stage-2 structure over a stage-1 structure is defined as follows:
 
 **Definition 7** (Stage-2 structure over a stage-1 structure). *An $\mathcal{S}_{s2}$-structure with $\langle D', \varphi'\rangle$ is over an $\mathcal{S}_{s1}$-structure with $\langle D, \varphi\rangle$* (or *an $\mathcal{S}_{s2}$-structure is a completion of an $\mathcal{S}_{s1}$-structure*) iff
 
 1. $D' \not = \varnothing$, $D \subseteq D'$,
-2. for every $n$-ary predicate $P^n$, $\varphi(P^n) \subseteq \varphi'(P^n)$,
-3. for every free individual variable $t$, if $t$ is in the domain of *φ*, then: $\varphi'(t) = \varphi(t)$,
-4. for every free individual variable $t$, $\varphi(t) \in D'$.
+1. for every $n$-ary predicate $P^n$, $\varphi(P^n) \subseteq \varphi'(P^n)$,
+1. for every free individual variable $t$, if $t$ is in the domain of *φ*, then: $\varphi'(t) = \varphi(t)$,
+1. for every free individual variable $t$, $\varphi(t) \in D'$.
 
 Based on an $\mathcal{S}_{s2}$-structure which is in turn a *completion* (Morscher and Simons 2001a) of an $\mathcal{S}_{s2}$-structure, we define a valuation ${\mathcal V}^{s2}$ as follows:
 
 **Definition 8** (Stage-2 Valuation ${\mathcal V}^{s2}$). *The truth-value assignment* ${\mathcal V}^{s2}$ is defined as
 
 1. If $A$ is a formula such that $A$ is in the domain of ${\mathcal V}^{s1}$, then ${\mathcal V}^{s2}(A) = {\mathcal V}^{s1} = A$.
-2. If $A$ is a formula such that $A$ is not in the domain of ${\mathcal V}^{s1}$, then ${\mathcal V}^{s2}$ is defined as follows:
-3. $\notag {\mathcal V}^{s2}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if } \langle \varphi'(t_1) , \ldots,\varphi'(t_{n})\rangle\in \varphi'(P^{n})\\ \bot, & \text{if } \langle \varphi'(t_{1}) \ldots,\varphi'(t_{n})\rangle\not\in \varphi'(P^{n}) \end{cases}$
-4. $\notag {\mathcal V}^{s2}(s = t)= \begin{cases} \top, & \text{if}\ \varphi'(s) = \varphi'(t)\\ \bot, & \text{if} \ \varphi'(s) \not = \varphi'(t) \end{cases}$
-5. $\notag {\mathcal V}^{s2}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{s2}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{s2}(A)=\top \end{cases}$
-6. $\notag {\mathcal V}^{s2}( A\to B)= \begin{cases} \bot, & \text{if}\ {\mathcal V}^{s2}(A)=\top\ and\ {\mathcal V}^{s2}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
-7. $\notag {\mathcal V}^{s2}( \forall x A)= \begin{cases} \top, & \text{if } \forall d^\bullet: \text{if }{\mathcal V}^{s2}(E!d^\bullet) = \top, \\ & \qquad\text{then } {\mathcal V}^{s2}(A[d^\bullet/x])=\top\\ \bot, & \text{if } \exists d^\bullet, {\mathcal V}^{s2}(E!d^\bullet) = \top \text{ and } {\mathcal V}^{s2}(A[d^\bullet/x])=\bot \end{cases}$
+1. If $A$ is a formula such that $A$ is not in the domain of ${\mathcal V}^{s1}$, then ${\mathcal V}^{s2}$ is defined as follows:
+1. $\notag {\mathcal V}^{s2}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if } \langle \varphi'(t_1) , \ldots,\varphi'(t_{n})\rangle\in \varphi'(P^{n})\\ \bot, & \text{if } \langle \varphi'(t_{1}) \ldots,\varphi'(t_{n})\rangle\not\in \varphi'(P^{n}) \end{cases}$
+1. $\notag {\mathcal V}^{s2}(s = t)= \begin{cases} \top, & \text{if}\ \varphi'(s) = \varphi'(t)\\ \bot, & \text{if} \ \varphi'(s) \not = \varphi'(t) \end{cases}$
+1. $\notag {\mathcal V}^{s2}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{s2}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{s2}(A)=\top \end{cases}$
+1. $\notag {\mathcal V}^{s2}( A\to B)= \begin{cases} \bot, & \text{if}\ {\mathcal V}^{s2}(A)=\top\ and\ {\mathcal V}^{s2}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{s2}( \forall x A)= \begin{cases} \top, & \text{if } \forall d^\bullet: \text{if }{\mathcal V}^{s2}(E!d^\bullet) = \top, \\ & \qquad\text{then } {\mathcal V}^{s2}(A[d^\bullet/x])=\top\\ \bot, & \text{if } \exists d^\bullet, {\mathcal V}^{s2}(E!d^\bullet) = \top \text{ and } {\mathcal V}^{s2}(A[d^\bullet/x])=\bot \end{cases}$
 
 The remaining definitional clauses for the Boolean cases and existentially quantified formulas follow as usual. Now with this at hand, we can define a *supervaluation* *σ* which is based on a stage-1 structure and its stage-2 superstructures; in order to indicate the dependence of *σ* with respect to ${\mathcal V}^{s1}$, we write $\sigma_{{\mathcal V}^{s1}}$, and define:
 
 **Definition 9** (Supervaluation $\sigma_{{\mathcal V}^{s1}}$).
 
 1. $\sigma_{{\mathcal V}^{s1}}(A) = \top$ iff ${\mathcal V}^{s2}(A) = \top$ for all stage-2 structures $\mathcal{S}_{s2}$ over stage-1 structure $\mathcal{S}_{s1}$.
-2. $\sigma_{{\mathcal V}^{s1}}(A) = \bot$ iff ${\mathcal V}^{s2}(A) = \bot$ for all stage-2 structures $\mathcal{S}_{s2}$ over stage-1 structure $\mathcal{S}_{s1}$.
-3. $A$ is not in the domain of $\sigma_{{\mathcal V}^{s1}}(A)$ otherwise, i.e. there is a stage-2 structure over a stage-1 structure with ${\mathcal V}^{s2}(A) = \top$, and there is a stage-2 structure over a stage-1 structure with ${\mathcal V}^{s2}(A) = \bot$.
+1. $\sigma_{{\mathcal V}^{s1}}(A) = \bot$ iff ${\mathcal V}^{s2}(A) = \bot$ for all stage-2 structures $\mathcal{S}_{s2}$ over stage-1 structure $\mathcal{S}_{s1}$.
+1. $A$ is not in the domain of $\sigma_{{\mathcal V}^{s1}}(A)$ otherwise, i.e. there is a stage-2 structure over a stage-1 structure with ${\mathcal V}^{s2}(A) = \top$, and there is a stage-2 structure over a stage-1 structure with ${\mathcal V}^{s2}(A) = \bot$.
 
 Since this semantics is more complicated we define core semantical notions in detail and provide some examples.
 
 **Definition 10**.
 
 1. A formula $A$ is *logically true*, or *logically supertrue* iff for all $\mathcal{S}_{s1}$ structures with $\sigma_{\mathcal{S}^{s1}}(A) = \top$. A formula $A$ is *logically false*, or *logically superfalse* iff for all $\mathcal{S}_{s1}$ structures with $\sigma_{\mathcal{S}^{s1}}(A) = \bot$.
-2. A formula $A$ is a *logical consequence* of a set of formulas *Γ*, or $A$ is a *logical superconsequence* of *Γ* $(\Gamma \models A)$ iff for all $\mathcal{S}_{s1}$ structures: if $\sigma_{\mathcal{S}^{s1}}(B) = \top$, for all $B \in \Gamma$, then $\sigma_{\mathcal{S}^{s1}}(A) = \top$.
-3. A set of formulas *Γ* is *satisfiable*, or *supersatisfiable* iff there is a $\mathcal{S}_{s1}$ structure with $\sigma_{\mathcal{S}^{s1}}(A) = \top$, for all $A \in \Gamma$.
-4. A formula $A$ is *contingent*, or *supercontigent* iff (1) there is a $\mathcal{S}_{s1}$ structure with $\sigma_{\mathcal{S}^{s1}}(A) = \top$ and a (2) there is a $\mathcal{S}_{s1}$ structure with $\sigma_{\mathcal{S}^{s1}}(A) = \bot$.
+1. A formula $A$ is a *logical consequence* of a set of formulas *Γ*, or $A$ is a *logical superconsequence* of *Γ* $(\Gamma \models A)$ iff for all $\mathcal{S}_{s1}$ structures: if $\sigma_{\mathcal{S}^{s1}}(B) = \top$, for all $B \in \Gamma$, then $\sigma_{\mathcal{S}^{s1}}(A) = \top$.
+1. A set of formulas *Γ* is *satisfiable*, or *supersatisfiable* iff there is a $\mathcal{S}_{s1}$ structure with $\sigma_{\mathcal{S}^{s1}}(A) = \top$, for all $A \in \Gamma$.
+1. A formula $A$ is *contingent*, or *supercontigent* iff (1) there is a $\mathcal{S}_{s1}$ structure with $\sigma_{\mathcal{S}^{s1}}(A) = \top$ and a (2) there is a $\mathcal{S}_{s1}$ structure with $\sigma_{\mathcal{S}^{s1}}(A) = \bot$.
 
 Next we offer several examples as a way of elaborating on these definitions.
 
 **Example 2**.
 
 1. $\exists x(x = a)$ is not logically true. Let there be a $\mathcal{S}_{s1}$ structure such that $a$ is not in the domain of *φ*; the result follows.
-2. $P(a) \models \exists xP(x)$. According to our definition of logical superconsequence, $\exists xP(x)$ follows from $P(a)$ just in case for all $\mathcal{S}_{s1}$ structures: if $\sigma_{\mathcal{S}_{s1}}(P(a)) = \top$, then $\sigma_{\mathcal{S}_{s1}}(\exists xP(x)) = \top,$ now plugging in the clause 1 of Definition 9 we obtain: just in case for all $\mathcal{S}_{s1}$ structures: if ${\mathcal V}^{s2}(P(a)) = \top$ for every completion $\mathcal{S}_{s2}$ of $\mathcal{S}_{s1}$, then ${\mathcal V}^{s2}(\exists xP(x) ) = \top$ for every completion $\mathcal{S}_{s2}$ of $\mathcal{S}_{s1}$.
-3. $P(a) \to \exists xP(x)$ is not logically (super-)true. Suppose that $P(a) \to \exists xP(x)$ is logically (super-)true, i.e. for all $\mathcal{S}_{s1}$ structures, $\sigma_{\mathcal{S}_{s1}}(P(a) \to \exists xP(x)) = \top$, just in case ${\mathcal V}^{s2}(P(a) \to \exists xP(x))=\top$ for all $\sigma_{\mathcal{S}_{s2}}$ over $\sigma_{\mathcal{S}_{s1}}$. There is a valuation ${\mathcal V}^{s1}$ such that ${\mathcal V}^{s1}$ is not defined for $P(a)$, so ${\mathcal V}^{s1}(E!a) = {\mathcal V}^{s1}(P(a)) = \bot$, and the desired result follows.
-4. $\forall xE!x$ is logically (super-)true. ${\mathcal V}^{s2}(\forall xE!x) = \top$ for all $\mathcal{S}_{s2}$ structures over $\mathcal{S}_{s1}$, since: either ${\mathcal V}^{s2}(E!d^\bullet) = \top$ or ${\mathcal V}^{s2}(E!d^\bullet) = \bot$ for all $d^\bullet$. However, for both cases in by definition 8 clause 7: ${\mathcal V}^{s2} (\forall xE!x) = \top$.
+1. $P(a) \models \exists xP(x)$. According to our definition of logical superconsequence, $\exists xP(x)$ follows from $P(a)$ just in case for all $\mathcal{S}_{s1}$ structures: if $\sigma_{\mathcal{S}_{s1}}(P(a)) = \top$, then $\sigma_{\mathcal{S}_{s1}}(\exists xP(x)) = \top,$ now plugging in the clause 1 of Definition 9 we obtain: just in case for all $\mathcal{S}_{s1}$ structures: if ${\mathcal V}^{s2}(P(a)) = \top$ for every completion $\mathcal{S}_{s2}$ of $\mathcal{S}_{s1}$, then ${\mathcal V}^{s2}(\exists xP(x) ) = \top$ for every completion $\mathcal{S}_{s2}$ of $\mathcal{S}_{s1}$.
+1. $P(a) \to \exists xP(x)$ is not logically (super-)true. Suppose that $P(a) \to \exists xP(x)$ is logically (super-)true, i.e. for all $\mathcal{S}_{s1}$ structures, $\sigma_{\mathcal{S}_{s1}}(P(a) \to \exists xP(x)) = \top$, just in case ${\mathcal V}^{s2}(P(a) \to \exists xP(x))=\top$ for all $\sigma_{\mathcal{S}_{s2}}$ over $\sigma_{\mathcal{S}_{s1}}$. There is a valuation ${\mathcal V}^{s1}$ such that ${\mathcal V}^{s1}$ is not defined for $P(a)$, so ${\mathcal V}^{s1}(E!a) = {\mathcal V}^{s1}(P(a)) = \bot$, and the desired result follows.
+1. $\forall xE!x$ is logically (super-)true. ${\mathcal V}^{s2}(\forall xE!x) = \top$ for all $\mathcal{S}_{s2}$ structures over $\mathcal{S}_{s1}$, since: either ${\mathcal V}^{s2}(E!d^\bullet) = \top$ or ${\mathcal V}^{s2}(E!d^\bullet) = \bot$ for all $d^\bullet$. However, for both cases in by definition 8 clause 7: ${\mathcal V}^{s2} (\forall xE!x) = \top$.
 
 Some remarks about the above examples are in order.
 
@@ -200,28 +200,28 @@ Let us now turn to a negative structure, which is defined as follows:
 **Definition 11** (Negative structure $\mathcal{S}_{n}$). A *Negative structure* $\mathcal{S}_{n}$ is a pair $\langle\mathcal{D}, \varphi\rangle$, where the following conditions are met:
 
 1. $\mathcal{D}$ is a possibly empty set.
-2. *φ* is a partial function such that:
-3. •  If a free individual variable $t$ is in the domain of *φ*, then for some $d \in \mathcal{D}$, $\varphi(t) = d$.
-4. •  $\varphi(E!) = \mathcal{D}_i$.
-5. •  For every $n$-ary predicate $P^n$: $\varphi(P^n) \subseteq \mathcal{D}^n$.
-6. Every object in $\mathcal{D}$ has a name in the formal language, i.e. if $d \in \mathcal{D}$, then $d^\bullet$ (the standard-name of $d$) is in the language.
+1. *φ* is a partial function such that:
+1. •  If a free individual variable $t$ is in the domain of *φ*, then for some $d \in \mathcal{D}$, $\varphi(t) = d$.
+1. •  $\varphi(E!) = \mathcal{D}_i$.
+1. •  For every $n$-ary predicate $P^n$: $\varphi(P^n) \subseteq \mathcal{D}^n$.
+1. Every object in $\mathcal{D}$ has a name in the formal language, i.e. if $d \in \mathcal{D}$, then $d^\bullet$ (the standard-name of $d$) is in the language.
 
 **Definition 12** (Negative Valuation ${\mathcal V}^{n}$). *The truth-value assignment* ${\mathcal V}^{n}$ on the structure $\mathcal{S}_n$ is defined as
 
 1. $\notag {\mathcal V}^{n}({E!} t)= \begin{cases} \top, & \text{if}\ t \text{ is in the domain of} \ \varphi\\ \bot, & \text{otherwise} \end{cases}$
-2. $\notag {\mathcal V}^{n}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if } t_i {\scriptsize\ (1\leq i \leq n)} \in D_\varphi \text{ and} \\ & \text{and}\ \langle \varphi(t_{1}), \ldots,\varphi(t_{n})\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
-3. $\notag {\mathcal V}^{n}(s = t)= \begin{cases} \top, & \text{if } s, t \in D_\varphi, \text{ and } \varphi(s) = \varphi(t)\\ \bot, & \text{otherwise} \end{cases}$
-4. $\notag {\mathcal V}^{n}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{n}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{n}(A)=\top \end{cases}$
-5. $\notag {\mathcal V}^{n}( A\to B)= \begin{cases} \bot, & \text{if}\ {\mathcal V}^{n}(A)=\top\ and\ {\mathcal V}^{n}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
-6. $\notag {\mathcal V}^{n}( \forall x A)= \begin{cases} \top, & \text{if for every } d\in \mathcal{D}_i, {\mathcal V}^{n}(A[d^\bullet/x])=\top\\ \bot, & \text{if for some } d\in \mathcal{D}_i, {\mathcal V}^{n}(A[d^\bullet/x])=\bot \end{cases}$
-7. *${\mathcal V}^{n}(A)= \top$ iff ${\mathcal V}^{n}(A) \not= \bot$*
+1. $\notag {\mathcal V}^{n}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} \top, & \text{if } t_i {\scriptsize\ (1\leq i \leq n)} \in D_\varphi \text{ and} \\ & \text{and}\ \langle \varphi(t_{1}), \ldots,\varphi(t_{n})\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{n}(s = t)= \begin{cases} \top, & \text{if } s, t \in D_\varphi, \text{ and } \varphi(s) = \varphi(t)\\ \bot, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{n}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{n}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{n}(A)=\top \end{cases}$
+1. $\notag {\mathcal V}^{n}( A\to B)= \begin{cases} \bot, & \text{if}\ {\mathcal V}^{n}(A)=\top\ and\ {\mathcal V}^{n}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{n}( \forall x A)= \begin{cases} \top, & \text{if for every } d\in \mathcal{D}_i, {\mathcal V}^{n}(A[d^\bullet/x])=\top\\ \bot, & \text{if for some } d\in \mathcal{D}_i, {\mathcal V}^{n}(A[d^\bullet/x])=\bot \end{cases}$
+1. *${\mathcal V}^{n}(A)= \top$ iff ${\mathcal V}^{n}(A) \not= \bot$*
 
 **Example 3**.
 
 1. $\exists x(x = a)$ is not logically true. Let $\mathcal{S}_n$ be a negative structure with $D = \varnothing$, so no individual variable is in the domain of *φ*, so ${\mathcal V}_n(a = a) = \bot$ for all free individual variable, and so ${\mathcal V}_n(\exists x(x = a)) = \bot$.
-2. $P(a) \models \exists xP(x)$ is correct. Suppose it is not, then there is a $\mathcal{S}_n$ structure with ${\mathcal V}_n(P(a)) = \top$, and ${\mathcal V}_n(\exists xP(x)) = \bot$, which is impossible.
-3. $P(a) \to \exists xP(x)$ is logically true, using basically the same argument as before.
-4. $\forall xE!x$ is logically true. For any $\mathcal{S}_n$ with a non-empty domain the claim is obviously true; for any $\mathcal{S}_n$ structure with empty domain it is vacuously true due to clause 6 of definition 6.
+1. $P(a) \models \exists xP(x)$ is correct. Suppose it is not, then there is a $\mathcal{S}_n$ structure with ${\mathcal V}_n(P(a)) = \top$, and ${\mathcal V}_n(\exists xP(x)) = \bot$, which is impossible.
+1. $P(a) \to \exists xP(x)$ is logically true, using basically the same argument as before.
+1. $\forall xE!x$ is logically true. For any $\mathcal{S}_n$ with a non-empty domain the claim is obviously true; for any $\mathcal{S}_n$ structure with empty domain it is vacuously true due to clause 6 of definition 6.
 
 ### 2.4 Generalized Semantics
 
@@ -276,18 +276,18 @@ Notice that the neutral structure here is presented as a negative structure in o
 **Definition 18** (Weak Valuation ${\mathcal V}^{-}$). *The truth-value assignment* ${\mathcal V}^{-}$ on the structure $\langle\mathcal{D},\varphi\rangle$ is defined as
 
 1. $\notag {\mathcal V}^{-}({E!} t)= \begin{cases} \top, & \text{if}\ t\in \varphi({E!})\\ \bot, & \text{otherwise} \end{cases}$
-2. $\notag {\mathcal V}^{-}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} +, & \text{if for some } 1\leq i\leq n, t_i \notin \varphi({E!})\\ \top, & \text{if}\ \langle t_{1},\ldots,t_{n}\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
-3. $\notag {\mathcal V}^{-}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{-}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{-}(A)=\top\\ +, & \text{otherwise} \end{cases}$
-4. $\notag {\mathcal V}^{-}( A\to B)= \begin{cases} +, & \text{if}\ {\mathcal V}^{-}(A)=+\ or\ {\mathcal V}^{-}(B)=+ \\ \bot, & \text{if}\ {\mathcal V}^{-}(A)=\top\ and\ {\mathcal V}^{-}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
-5. $\notag {\mathcal V}^{-}( \forall x A)= \begin{cases} \top, & \text{if for every } t\in \varphi({E!}), {\mathcal V}^{-}(A[t/x])=\top\\ \bot, & \text{if for some } t\in \varphi({E!}), {\mathcal V}^{-}(A[t/x])=\bot\\ +, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{-}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} +, & \text{if for some } 1\leq i\leq n, t_i \notin \varphi({E!})\\ \top, & \text{if}\ \langle t_{1},\ldots,t_{n}\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{-}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{-}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{-}(A)=\top\\ +, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{-}( A\to B)= \begin{cases} +, & \text{if}\ {\mathcal V}^{-}(A)=+\ or\ {\mathcal V}^{-}(B)=+ \\ \bot, & \text{if}\ {\mathcal V}^{-}(A)=\top\ and\ {\mathcal V}^{-}(B)=\bot\\ \top, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{-}( \forall x A)= \begin{cases} \top, & \text{if for every } t\in \varphi({E!}), {\mathcal V}^{-}(A[t/x])=\top\\ \bot, & \text{if for some } t\in \varphi({E!}), {\mathcal V}^{-}(A[t/x])=\bot\\ +, & \text{otherwise} \end{cases}$
 
 **Definition 19** (Strong Valuation ${\mathcal V}^{3}$). *The truth-value assignment* ${\mathcal V}^{3}$ on the structure $\langle\mathcal{D},\varphi\rangle$ is defined as
 
 1. $\notag {\mathcal V}^{3}(E! t)= \begin{cases} \top, & \text{if}\ t\in \varphi(E!)\\ \bot, & \text{otherwise} \\ \end{cases}$
-2. $\notag {\mathcal V}^{3}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} +, & \text{if for some } 1\leq i\leq n, t_i \notin \varphi({E!})\\ \top, & \text{if } \langle t_{1},\ldots,t_{n}\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
-3. $\notag {\mathcal V}^{3}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{3}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{3}(A)=\top\\ +, & \text{otherwise} \end{cases}$
-4. $\notag {\mathcal V}^{3}( A\to B)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{3}(A)=\bot \ or\ {\mathcal V}^{3}(B)=\top \\ \bot, & \text{if}\ {\mathcal V}^{3}(A)=\top\ and\ {\mathcal V}^{3}(B)=\bot\\ +, & \text{otherwise} \end{cases}$
-5. $\notag {\mathcal V}^{3}( \forall x A)= \begin{cases} \top, & \text{if for every } t\in \varphi({E!}), {\mathcal V}^{3}(A[t/x])=\top\\ \bot, & \text{if for some } t\in \varphi({E!}), {\mathcal V}^{3}(A[t/x])=\bot\\ +, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{3}(P^{n}(t_{1},\ldots,t_{n}))= \begin{cases} +, & \text{if for some } 1\leq i\leq n, t_i \notin \varphi({E!})\\ \top, & \text{if } \langle t_{1},\ldots,t_{n}\rangle\in \varphi(P^{n})\\ \bot, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{3}(\neg A)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{3}(A)=\bot\\ \bot, & \text{if}\ {\mathcal V}^{3}(A)=\top\\ +, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{3}( A\to B)= \begin{cases} \top, & \text{if}\ {\mathcal V}^{3}(A)=\bot \ or\ {\mathcal V}^{3}(B)=\top \\ \bot, & \text{if}\ {\mathcal V}^{3}(A)=\top\ and\ {\mathcal V}^{3}(B)=\bot\\ +, & \text{otherwise} \end{cases}$
+1. $\notag {\mathcal V}^{3}( \forall x A)= \begin{cases} \top, & \text{if for every } t\in \varphi({E!}), {\mathcal V}^{3}(A[t/x])=\top\\ \bot, & \text{if for some } t\in \varphi({E!}), {\mathcal V}^{3}(A[t/x])=\bot\\ +, & \text{otherwise} \end{cases}$
 
 When it comes to supervaluations of this generalized semantics, a completion of a neutral structure, $\varphi '$, is identical to *φ* it completes, except that $\varphi'(P^n) \subseteq \varphi'(D)$ (therefore making it a positive structure) such that $\varphi(P^n) \subseteq \varphi'(P^n)$, and the valuations for atoms do not contain the case for $+$ (thus making it moot for logical symbols).
 
@@ -296,9 +296,9 @@ We again offer several examples, to illustrate both the functioning of the two s
 **Example 4**.
 
 1. $\forall x {E!} x$ is valid in both weak and strong models; proof, same as in Example 2, follows immediately from the valuation for ${E!}$.
-2. $\forall x Px \to P(a)$ is always non-false (so *tolerantly valid*) under either valuation, although not always true (so not *strictly valid*) (for more on strict and tolerant validity, see (Cobreros et al. 2012)[^cobreros-2012]). If $P(a)$ is false, then ${E!} a$ is true, and therefore $\forall x P(x)$ is false. However, if ${E!} a$ is false, this formula is third-valued under weak valuation, and either third-valued (if $\forall x P(x)$ is true) or true (if $\forall x P(x)$ is false) under the strong evaluation.
-3. $\forall x P(x) \to ({E!} a \to P(a))$ is true under the strong evaluation. ${E!} a$ is crisp, meaning it is always true or false. If false, ${E!} a \to P(a)$ is true and the whole formula is true. If true, then $P(a)$ is either true or false. In the former case ${E!} a \to P(a)$ is true and the whole formula is true. In the latter case, $\forall x P(x)$ is false and the whole formula is again true.
-4. $\forall x P(x) \to ({E!} a \to P(a))$ is merely non-false under the weak evaluation. If ${E!} a$ is true, the reasoning is the same as in the previous point. But if it is false, the whole formula is third-valued.
+1. $\forall x Px \to P(a)$ is always non-false (so *tolerantly valid*) under either valuation, although not always true (so not *strictly valid*) (for more on strict and tolerant validity, see (Cobreros et al. 2012)[^cobreros-2012]). If $P(a)$ is false, then ${E!} a$ is true, and therefore $\forall x P(x)$ is false. However, if ${E!} a$ is false, this formula is third-valued under weak valuation, and either third-valued (if $\forall x P(x)$ is true) or true (if $\forall x P(x)$ is false) under the strong evaluation.
+1. $\forall x P(x) \to ({E!} a \to P(a))$ is true under the strong evaluation. ${E!} a$ is crisp, meaning it is always true or false. If false, ${E!} a \to P(a)$ is true and the whole formula is true. If true, then $P(a)$ is either true or false. In the former case ${E!} a \to P(a)$ is true and the whole formula is true. In the latter case, $\forall x P(x)$ is false and the whole formula is again true.
+1. $\forall x P(x) \to ({E!} a \to P(a))$ is merely non-false under the weak evaluation. If ${E!} a$ is true, the reasoning is the same as in the previous point. But if it is false, the whole formula is third-valued.
 
 ## 3. Formal Proof Systems for Free Logics
 
@@ -364,7 +364,7 @@ $E!t \to (\forall x A \to A)$ follows from axiom 3 and logic, in the light of NF
 
 Most of the recent representations of a proof system for free logics has been in the form of sequent calculi. These approaches are favored for their transparency arising from locality — all the relevant information for evaluating an inference step is contained locally at within the point of application, as well as modularity — extensions do not alter the properties of the base system. For an overview of proof theory in general see the entry on [proof theory](../p/proof-theory.md), and for its history and the modern developments we utilize here see the entry on [the development of proof theory](../p/proof-theory-development.md).
 
-The basic unit of a sequent calculus is a *sequent* $\Gamma \Rightarrow \Delta$, where *Γ* and $\Delta$ are finite multisets of (closed) formulas, intuitively understood as ``if everything left of the arrow holds, then something on the right of the arrow holds''. All the formulas except *Γ* and $\Delta$ in the schematic presentation below are called *active* formulas of the rule if they occur only in the upper sequent(s) and *principal* if they occur in the lower sequent of the rule.
+The basic unit of a sequent calculus is a *sequent* $\Gamma \Rightarrow \Delta$, where *Γ* and $\Delta$ are finite multisets of (closed) formulas, intuitively understood as `\`if everything left of the arrow holds, then something on the right of the arrow holds''. All the formulas except *Γ* and $\Delta$ in the schematic presentation below are called *active* formulas of the rule if they occur only in the upper sequent(s) and *principal* if they occur in the lower sequent of the rule.
 
 In this section we will present the sequent calculi for the bivalent positive and negative free logics with and without identity. The base is the classical propositional calculus G3cp:
 
@@ -548,7 +548,7 @@ Those who wish to retain (2) may be consoled by the following observation: thoug
 
 ‘Whatever thinks exists,’ ‘Any necessary being exists’, ‘That which is immediately known exists’: such statements of sufficient conditions for existence are prominent in metaphysical debates. But, somewhat surprisingly, they are not expressible in free logic. Their apparent form is $\forall x(A \rightarrow \mathrm{E}!x)$. But because the universal quantifier ranges just over $\boldsymbol{D}$, which is also the extension of E!, this form is valid in free logic—as it is in classical logic with $\mathrm{E}!x$ expressed as $\exists y\,y=x$. No statement of this form—not even ‘all impossible things exist’—can be false. Hence on free logic all such statements are equally devoid of content. Argument evaluation suffers as a result. Consider, for example, the obviously valid inference:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>I think.</td> </tr> <tr> <td>&nbsp;</td> <td>Whatever thinks exists.</td> </tr> <tr> <td>$\therefore$</td> <td>I exist.</td> </tr> </tbody> </table>
+<table class="avoid-break cell-rl cellpad-small-dense centered"> <tbody> <tr> <td>&nbsp;</td> <td>I think.</td> </tr> <tr> <td>&nbsp;</td> <td>Whatever thinks exists.</td> </tr> <tr> <td>$\therefore$</td> <td>I exist.</td> </tr> </tbody> </table>
 
 Its natural formalization in free logic is $Ti, \forall x(Tx \rightarrow \mathrm{E}!x) \vdash \mathrm{E}!i$. But this form is invalid. To obtain the conclusion, we must first deduce $Ti \rightarrow \mathrm{E}!i$ by specification from the second premise and then use modus ponens with the first. But since the logic is free, specification requires the question-begging premise $\mathrm{E}!i$.
 
@@ -764,7 +764,7 @@ Richard Grandy’s (1972)[^grandy-1972] theory of definite descriptions holds th
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-free" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-free/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-free&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-free/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-free" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-free/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-free&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-free/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

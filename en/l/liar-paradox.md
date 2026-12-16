@@ -146,17 +146,17 @@ Given the foregoing ingredients, we can now give a slightly more abstract form o
 An argument that our Liar sentence *L* implies a contradiction runs as follows.
 
 1. $\mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \vee \neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [LEM]
-2. Case One:
-3. $\mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$
-4. *L* [2a: release]
-5. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [2b: definition of *L*]
-6. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \wedge \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [2a, 2c: adjunction]
-7. Case Two:
-8. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$
-9. *L* [3a: definition of *L*]
-10. $\mathop{\textit{Tr}}(\left\ulcorner L)\right\urcorner)$ [3b: capture]
-11. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \wedge \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [3a, 3c: adjunction]
-12. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \wedge \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [1–3: DP]
+1. Case One:
+1. $\mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$
+1. *L* [2a: release]
+1. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [2b: definition of *L*]
+1. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \wedge \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [2a, 2c: adjunction]
+1. Case Two:
+1. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$
+1. *L* [3a: definition of *L*]
+1. $\mathop{\textit{Tr}}(\left\ulcorner L)\right\urcorner)$ [3b: capture]
+1. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \wedge \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [3a, 3c: adjunction]
+1. $\neg \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner) \wedge \mathop{\textit{Tr}}(\left\ulcorner L\right\urcorner)$ [1–3: DP]
 
 This version of the Liar is one of many. With a little more complexity, for instance, either capture or release can be avoided in favor of some other background assumptions. Intuitionistic variants of the Liar are also available, though we shall not explore intuitionistic logic here.[^note-8]
 
@@ -174,7 +174,7 @@ We have now seen that with some elementary assumptions about truth and logic, a 
 
 From time to time, the Liar has been argued to show us something far-reaching about philosophy. For instance, Grim (1991)[^grim-1991] has argued that it shows the world to be essentially ‘incomplete’ in some sense, and that there can be no omniscient being. McGee (1991)[^mcgee-1991] and others suggest that the Liar shows the notion of truth to be a vague notion. Glanzberg (2001)[^glanzberg-2001] holds that the Liar shows us something important about the nature of context dependence in language, while Eklund (2002)[^eklund-2002] holds that it shows us something important about the nature of semantic competence and the languages we speak. Gupta and Belnap (1993) claim that it reveals important properties of the general notion of definition. And there are other lessons, and variations on such lessons, that have been drawn.
 
-Of more immediate concern, at least for our purposes here, is what the Liar shows us about the basic principles governing truth, and about logic. In a skeptical vein, Tarski himself (1935, 1944) seems to have thought the Liar shows the ordinary notion of truth to be incoherent, and in need of replacement with a more scientifically respectable one. (For more on Tarski, see the entries on [Tarski](../t/tarski.md) and [Tarski’s truth definitions](../t/tarski-truth.md). For more on Tarski’s aims and purposes, see Heck 1997.) More common, and perhaps the dominant thread in the solutions to the Liar, is the idea that the basic principles governing truth are more subtle than the T-schema reflects.
+Of more immediate concern, at least for our purposes here, is what the Liar shows us about the basic principles governing truth, and about logic. In a skeptical vein, Tarski himself (1935, 1944) seems to have thought the Liar shows the ordinary notion of truth to be incoherent, and in need of replacement with a more scientifically respectable one. (For more on Tarski, see the entries on [Tarski](../t/tarski.md) and [Tarski’s truth definitions](../t/tarski-truth.md). For more on Tarski’s aims and purposes, see Heck 1997.)[^heck-1997] More common, and perhaps the dominant thread in the solutions to the Liar, is the idea that the basic principles governing truth are more subtle than the T-schema reflects.
 
 The Liar has also formed the core of arguments against classical logic, as it is some key features of classical logic that allow capture and release to result in absurdity. Notable among these are the arguments for logics that are paracomplete (e.g., Kripke 1975; Field 2008)[^field-2008][^kripke-1975] or paraconsistent (e.g., Asenjo 1966; Priest 1984, 2006)[^asenjo-1966][^priest-1984][^priest-2006]. However, Ripley (2013b)[^ripley-2013b] argues that classical logic can be maintained while shedding the features in question.
 
@@ -202,7 +202,7 @@ There have been many proposals for using such non-classical logics to address th
 
 ##### Kripke’s theory
 
-Logics where LEM fails are not themselves hard to come by. Among many such logics are a number of three-valued logics that allow sentences to take a third value over and above true and false. Sentences like Liar sentences take the third value. One of the most commonly applied logics is the Strong Kleene logic $K_3$. We do not go into the details of $K_3$ here, but only note the properties of $K_3$ we need. (For more details, see the entry on [many-valued logic](../l/logic-manyvalued.md), or Priest 2008.) First and foremost, we have: $$\not\vdash_{K3} A \vee \neg A.$$ LEM fails. In fact, there are no logical truths (or valid sentences) according to $K_3$, even though there are valid inferences in it. (We return to this on the topic of a ‘suitable conditional’ below.)
+Logics where LEM fails are not themselves hard to come by. Among many such logics are a number of three-valued logics that allow sentences to take a third value over and above true and false. Sentences like Liar sentences take the third value. One of the most commonly applied logics is the Strong Kleene logic $K_3$. We do not go into the details of $K_3$ here, but only note the properties of $K_3$ we need. (For more details, see the entry on [many-valued logic](../l/logic-manyvalued.md), or Priest 2008.)[^priest-2008] First and foremost, we have: $$\not\vdash_{K3} A \vee \neg A.$$ LEM fails. In fact, there are no logical truths (or valid sentences) according to $K_3$, even though there are valid inferences in it. (We return to this on the topic of a ‘suitable conditional’ below.)
 
 The challenge to using $K_3$ to flesh out a paracomplete theory is to explain how anything like (even rule-form) capture and release hold, and if you follow the deflationist line, how full unrestricted capture and release hold. One way of understanding the important work of Kripke (1975)[^kripke-1975] (and related work of Martin and Woodruff 1975)[^martin-1975] is as a way of achieving just that.
 
@@ -530,7 +530,7 @@ There is much more to say about the Liar paradox than we have covered here: ther
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liar-paradox" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/liar-paradox/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=liar-paradox&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/liar-paradox/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=liar-paradox" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/liar-paradox/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=liar-paradox&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/liar-paradox/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

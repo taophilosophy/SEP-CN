@@ -149,7 +149,7 @@ A few different paraconsistent approaches to vagueness have been suggested. *Sub
 More broadly, (dialetheic) paraconsistency has been used in straightforward three-valued truth-functional approaches to vagueness. The aim is to preserve both of the following intuitive claims:
 
 1. *Tolerance*: For vague $F$, it is not the case that $x$ is $F$ but some very $F$-similar $x$ is not $F$
-2. *Cutoffs*: For all $F$, if some $x$ is $F$ and some $y$ is not, and there is an ordered $F$-progression from $x$ to $y$, then there is some last $F$ and some first non-$F$
+1. *Cutoffs*: For all $F$, if some $x$ is $F$ and some $y$ is not, and there is an ordered $F$-progression from $x$ to $y$, then there is some last $F$ and some first non-$F$
 
 Again, the key to the analysis is to take cutoffs as sites for inconsistency, for objects both F and not F. Then all tolerance claims (about vague F) are taken as true; but since, paraconsistently, the inference of disjunctive syllogism is not generally valid, these claims do not imply absurdities like ‘everyone is bald’. Paraconsistent models place a great deal of emphasis on cutoff points of vague predicates, attributing much of the trouble with the Sorites paradox to underlying inconsistency of vague predicates (Weber 2010a)[^weber-2010a].
 
@@ -208,8 +208,8 @@ In order to illustrate the idea behind adaptive logics, consider the premise set
 A system of adaptive logic can generally be characterised as consisting of three elements:
 
 1. A lower limit logic (LLL)
-2. A set of abnormalities
-3. An adaptive strategy
+1. A set of abnormalities
+1. An adaptive strategy
 
 LLL is the part of an adaptive logic that is not subject to adaptation. It consists essentially of a number of inferential rules (and/or axioms) that one is happy to accept regardless of the situation in a reasoning process. A set of abnormalities is a set of formulas that are presupposed as not holding (or as absurd) at the beginning of reasoning until they are shown to be otherwise. For many adaptive logics, a formula in this set is of the form $A \wedge \neg A$. An adaptive strategy specifies a strategy of handling the applications of inference rules based on the set of abnormalities. If LLL is extended with the requirement that no abnormality is logically possible, one obtains the upper limit logic (ULL). ULL essentially contains not only the inferential rules (and/or axioms) of LLL but also supplementary rules (and/or axioms) that can be applied in the absence of abnormality, such as DS. By specifying these three elements, one obtains a system of adaptive logic.
 
@@ -222,7 +222,7 @@ An effect of encoding consistency (and inconsistency) in the object language is 
 The thought behind *LFIs* is that we should respect classical logic as much as possible. It is only when there is a contradiction that logic should deviate from it. This means that we can admit the validity of ECQ in the absence of contradictions. In order to do so, we encode ‘consistency’ into our object language by $\circ$. Then $\vdash$ is a consequence relation of an *LFI* iff
 
 1. $\exists \Gamma \exists A\exists B(\Gamma , A, \neg A \not\vdash B)$ and
-2. $\forall \Gamma \forall A\forall B(\Gamma, \circ A, A, \neg A \vdash B)$.
+1. $\forall \Gamma \forall A\forall B(\Gamma, \circ A, A, \neg A \vdash B)$.
 
 Let $\vdash_C$ be the classical consequence (or derivability) relation and $\circ (\Gamma)$ express the consistency of the set of formulas *Γ* such that if $\circ A$ and $\circ B$ then $\circ (A * B)$ where $*$ is any two place logical connective. Then we can capture derivability in the consistent context in terms of the equivalence: $\forall \Gamma \forall B\exists \Delta(\Gamma \vdash_C B$ iff $\circ (\Delta), \Gamma \vdash B)$.
 
@@ -240,7 +240,7 @@ The LFIs are a powerful expansion of these ideas. A comprehensive overview and f
 
 Perhaps the simplest way of generating a paraconsistent logic, first proposed by Asenjo in his PhD dissertation, is to use a many-valued logic. Classically, there are exactly two truth values. The many-valued approach is to drop this classical assumption and allow more than two truth values. The simplest strategy is to use three truth values: *true (only)*, *false (only)* and *both (true and false)* for the evaluations of formulas. The truth tables for logical connectives, except conditional, can be given as follows:
 
-<table> <colgroup class="colhead" span="1"></colgroup> <colgroup span="1"></colgroup> <thead> <tr> <th scope="col">$\neg$</th> <td></td> </tr> </thead> <tbody> <tr> <th scope="row">$t$</th> <td>$f$</td> </tr> <tr> <th scope="row">$b$</th> <td>$b$</td> </tr> <tr> <th scope="row">$f$</th> <td>$t$</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-med-dense fixed two-rulesTH"> <colgroup class="colhead" span="1"></colgroup> <colgroup span="1"></colgroup> <thead> <tr> <th scope="col">$\neg$</th> <td></td> </tr> </thead> <tbody> <tr> <th scope="row">$t$</th> <td>$f$</td> </tr> <tr> <th scope="row">$b$</th> <td>$b$</td> </tr> <tr> <th scope="row">$f$</th> <td>$t$</td> </tr> </tbody> </table>
 
 | $\wedge$ | $t$ | $b$ | $f$ |
 | -------- | --- | --- | --- |
@@ -314,7 +314,7 @@ Further work is actively underway.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-paraconsistent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-paraconsistent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-paraconsistent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-paraconsistent/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-paraconsistent" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-paraconsistent/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-paraconsistent&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-paraconsistent/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

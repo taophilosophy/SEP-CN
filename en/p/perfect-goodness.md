@@ -53,11 +53,11 @@ This possibility has been most intensively discussed with respect to ‘no best 
 The argument is as follows:
 
 1. Necessarily, God actualizes some world
-2. Necessarily, for each actualizable world *w*₁, there is an actualizable world *w*₂ such that from the moral point of view one would prefer *w*₂ to *w*₁
-3. Necessarily, for whatever world that God actualizes, there is a morally better world that God does not actualize yet could have (from (2))
-4. Necessarily, for whatever world that God actualizes, God’s act of actualizing that world is not as morally good as some other act that God does not perform but could have (from (3))
-5. Necessarily, for whatever world that God actualizes, God’s agency is not as morally good as it could have been (from (4))
-6. Necessarily, God’s agency is not perfectly good (from (1), (5))
+1. Necessarily, for each actualizable world *w*₁, there is an actualizable world *w*₂ such that from the moral point of view one would prefer *w*₂ to *w*₁
+1. Necessarily, for whatever world that God actualizes, there is a morally better world that God does not actualize yet could have (from (2))
+1. Necessarily, for whatever world that God actualizes, God’s act of actualizing that world is not as morally good as some other act that God does not perform but could have (from (3))
+1. Necessarily, for whatever world that God actualizes, God’s agency is not as morally good as it could have been (from (4))
+1. Necessarily, God’s agency is not perfectly good (from (1), (5))
 
 Some have found the reasoning from no-best-world to no-perfect-goodness persuasive, while drawing different morals from that entailment. Leibniz concludes that, because there is a God, there is a best world (“Essays on the Justice of God,” §8); Rowe and Wielenberg, by contrast, conclude that this entailment can serve as part of an argument against God’s existence (Rowe 2004, pp. 88–150; Wielenberg 2004)[^rowe-2004][^wielenberg-2004]. Others have been unmoved.
 
@@ -141,7 +141,7 @@ If moral goodness is rejected as a pure perfection, it does not follow that ther
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perfect-goodness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/perfect-goodness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=perfect-goodness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/perfect-goodness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=perfect-goodness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/perfect-goodness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=perfect-goodness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/perfect-goodness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

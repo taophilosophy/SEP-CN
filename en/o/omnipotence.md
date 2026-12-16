@@ -89,11 +89,11 @@ If, on the other hand, Jane is an *accidentally* omnipotent agent, both (S1) and
 It might now be conjectured that omnipotence can be analyzed simply as the power to bring it about that any *contingent* state of affairs obtains. However, the following list of contingent states of affairs shows that there can be contingent states of affairs that an omnipotent agent is powerless to bring about, and hence that this simple analysis is inadequate:
 
 1. that a raindrop fell;
-2. that a raindrop falls at *t* (where *t* is a past time);
-3. that Parmenides lectures for the first time;
-4. that the Amazon River floods an odd number of times less than four;
-5. that a snowflake falls and no omnipotent agent ever exists; and
-6. that Plato freely decides to write a dialogue.
+1. that a raindrop falls at *t* (where *t* is a past time);
+1. that Parmenides lectures for the first time;
+1. that the Amazon River floods an odd number of times less than four;
+1. that a snowflake falls and no omnipotent agent ever exists; and
+1. that Plato freely decides to write a dialogue.
 
 Note that (a) is a past state of affairs. Presumably, it is not possible for an efficient cause to occur *later* than its effect. However, an agent’s bringing about a state of affairs is a kind of efficient causation. Therefore, it is not possible for an agent to bring about anything that is in the *past*. In other words, it is impossible for *any* agent to have power over what is past. Hence, no agent, not even an omnipotent one, can bring it about that (a) obtains. Likewise, despite the fact that (b) can be brought about *prior* to *t*, the impossibility of an agent’s having power over what is past implies that *after t* even an omnipotent agent cannot bring it about that (b) obtains. In the case of (c), prior to Parmenides’s first lecture, an omnipotent agent can bring about (c). But once Parmenides has lectured, even an omnipotent agent cannot bring it about that (c) obtains. As for (d), prior to the Amazon’s third flooding, an omnipotent agent can bring it about that (d) obtains, while after the Amazon’s third flooding, even an omnipotent agent cannot bring it about that (d) obtains. (e) introduces a special difficulty. Although it is obvious that (e) could *not* be brought about by an omnipotent agent, it can be argued plausibly that it *is* possible for a non-omnipotent agent to bring about (e) by causing a snowflake to fall, *provided that* no omnipotent agent ever exists.[^note-1] But, as we argued earlier, a maximally powerful being need not have the power to bring about every state of affairs that any other being could. Lastly, while if the libertarian theory of free will is correct, an omnipotent agent (who is, of course, *other than Plato*) cannot bring about (f), apparently a non-omnipotent agent, namely, Plato, can bring it about that (f) obtains.
 
@@ -154,8 +154,8 @@ Flint and Freddoso’s account of what it is for an agent *S* at a time *t* to b
 *S* is omnipotent at *t* in *W* if and only if for any state of affairs *p* and world-type-for-*S* $Ls$ such that *p* is not a member of $Ls$, if there is a world $W^*$ such that
 
 1. $Ls$ is true in both *W* and $W^*$, and
-2. $W^*$ shares the same history with *W* at *t*, and
-3. at *t* in $W^*$ someone actualizes *p*, then *S* has the power at *t* in *W* to actualize *p* (Flint & Freddoso 1983, p. 99)[^flint-1983].
+1. $W^*$ shares the same history with *W* at *t*, and
+1. at *t* in $W^*$ someone actualizes *p*, then *S* has the power at *t* in *W* to actualize *p* (Flint & Freddoso 1983, p. 99)[^flint-1983].
 
 The notion of a world-type-for-*S* $Ls$ is to be understood in the following way. A *world-type* is “a set which is such that for any *counterfactual of freedom*, i.e., any proposition which can be expressed by a sentence of the form ‘If individual essence *P* were instantiated in circumstances *C* at time *t* and its instantiation were left free with respect to action *A*, the instantiation of *P* would freely do *A*’—either that counterfactual or its negation is a member of the set” (Flint & Freddoso 1983, p. 96)[^flint-1983]. It may also be stipulated “that for any two members of the set, the conjunction of those two members is a member of the set as well” (Flint & Freddoso 1983, pp. 96–97)[^flint-1983]. Moreover, “a world-type is *true* just in case every proposition which is a member of it is true” (Flint & Freddoso 1983, p. 97)[^flint-1983]. In addition, it is presupposed that “for any free agent *x*, there will be a set of all and only those true counterfactuals of freedom (or true negations of such counterfactuals) over whose truth-value *x* has no control” (Flint & Freddoso 1983, p. 97)[^flint-1983]. A set of this kind is referred to as *the world-type-for-x*. Finally, ‘$Lx$’ designates the true-world-type-for-*x*.
 
@@ -219,7 +219,7 @@ Pike argues that the notion of an omnipotent God whose impeccable actions are mo
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=omnipotence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/omnipotence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=omnipotence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/omnipotence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=omnipotence" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/omnipotence/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=omnipotence&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/omnipotence/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

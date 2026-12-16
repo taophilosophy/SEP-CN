@@ -93,14 +93,14 @@ Being an eternalist one may distinguish between a *determined* future and a *det
 The discussion of free will has a long history and the overwhelming parts of this discussion has been dedicated to the problem that if the world is completely governed by deterministic laws, does it then make sense to talk about free will? Indeed, the outcome of this discussion very much depends on how we understand the notion of free will. Usually the concept of free will connects to whether or not a human agent could have done otherwise. Some philosophers, the compatibilists, believe that as long a human agent is not subject to any external or internal forces, that individual is free to do whatever he or she wants. But then the compatibilists have to dismiss some part of the following *argument of consequence*.
 
 1. We cannot change the past.
-2. We cannot change the laws of nature.
-3. Hence, we cannot change either the past or the laws of nature (by 1 and 2).
-4. If determinism is true, then our present actions are necessary consequences of the past and the laws of nature.
-5. Hence, if determinism is true, then we can do nothing now to change the fact that our present actions are necessary consequences of the past and the laws of nature (by 4).
-6. Hence, if determinism is true, then we cannot change that our current actions occur (by 3 and 5).
-7. Hence, if determinism is true, then we have no power to do things differently than what we do (by 6).
-8. Free will requires a power to do things differently.
-9. Hence, if determinism is true, then we do not have free will (by 7 and 8).
+1. We cannot change the laws of nature.
+1. Hence, we cannot change either the past or the laws of nature (by 1 and 2).
+1. If determinism is true, then our present actions are necessary consequences of the past and the laws of nature.
+1. Hence, if determinism is true, then we can do nothing now to change the fact that our present actions are necessary consequences of the past and the laws of nature (by 4).
+1. Hence, if determinism is true, then we cannot change that our current actions occur (by 3 and 5).
+1. Hence, if determinism is true, then we have no power to do things differently than what we do (by 6).
+1. Free will requires a power to do things differently.
+1. Hence, if determinism is true, then we do not have free will (by 7 and 8).
 
 The non-compatibilist will argue that we have free will in the sense that we could have done otherwise. Hence determinism cannot be true.
 
@@ -109,15 +109,15 @@ Indeed, the compatibilist will accept (1), because even an advocate of backward 
 As we can see, the above argument of consequence combines determinateness of the past and determinism of laws. Whatever the compatibilist would object in order to reject the argument of consequence, the argument cannot be used *mutatis mutandis* to argue against eternalism or the block universe, because in contrast to the discussion of free will and the past that focuses on determinism, the discussion of free will and the future focuses on determinateness. For even if indeterminism is true, i.e. if some processes of nature are indeterministic, one could still argue in favor of the block universe as some of its advocates pointed out long time ago (See Grünbaum, 1967, 28–35)[^grünbaum-1967]. Therefore, the argument against backward causation based on free will has to be different from the one posed against traditional fatalism. It has to look something like this:
 
 1. If backward causation is possible, then the future has to be determinate.
-2. If the future is determinate, it is now the case that a wanted action occurs at a later time *t* or it is now the case that it does not occur at this later time *t*(by 1).
-3. If it is now the case that a wanted action occurs at a later time *t* or it is now the case that it does not occur at this later time *t*, I cannot perform a wanted action that does not occur at this later time *t*.
-4. Hence if I cannot form a wanted action at a later time *t*, then I cannot be free to do otherwise (2 and 3).
-5. Now, assuming that the future is determinate.
-6. Hence, I am not free to do otherwise (by 4 and 5).
-7. Hence, I have no free will.
-8. However, I know from experience that I could have done otherwise.
-9. Hence, the future is not determinate.
-10. Hence, backward causation is not possible.
+1. If the future is determinate, it is now the case that a wanted action occurs at a later time *t* or it is now the case that it does not occur at this later time *t*(by 1).
+1. If it is now the case that a wanted action occurs at a later time *t* or it is now the case that it does not occur at this later time *t*, I cannot perform a wanted action that does not occur at this later time *t*.
+1. Hence if I cannot form a wanted action at a later time *t*, then I cannot be free to do otherwise (2 and 3).
+1. Now, assuming that the future is determinate.
+1. Hence, I am not free to do otherwise (by 4 and 5).
+1. Hence, I have no free will.
+1. However, I know from experience that I could have done otherwise.
+1. Hence, the future is not determinate.
+1. Hence, backward causation is not possible.
 
 A common criticism has been that if the agent’s actions tomorrow are determinate, and it is therefore true today that the agent, say, will visit her parents, then the agent cannot do anything other than visit her parents. However, this conclusion seems to be a *non sequitur*. In order to reach such a conclusion, one must tacitly assume that the agent’s action causally determines the outcome of her choice, whereas the argument were believed to show that backward causation violates the notion of free will.
 
@@ -136,9 +136,9 @@ The bootstrap paradoxes arise in cases where you have a causal chain consisting 
 His proof goes like this. Take four chains of events. Each of them consists of three particular events $a, b$, and $c$, all different tokens of the same kind of events $A, B$ and $C$. We then construct the chain such that
 
 1. $b \Rightarrow c \Rightarrow a$
-2. ${\sim}b \Rightarrow{\sim}c \Rightarrow{\sim}a$
-3. $b \Rightarrow c \Rightarrow{\sim}a$
-4. ${\sim}b \Rightarrow{\sim}c \Rightarrow a$
+1. ${\sim}b \Rightarrow{\sim}c \Rightarrow{\sim}a$
+1. $b \Rightarrow c \Rightarrow{\sim}a$
+1. ${\sim}b \Rightarrow{\sim}c \Rightarrow a$
 
 The first two sequences may be called G-chains and the other two H-chains. Moreover, Mellor assumes that all tokens of $A, B$ and $C$ are distributed among the four chains so that the number of chains is exactly the same, namely one fourth of the sequences. Mellor then defines a causal relation between two singular events $a$ and $b$ in terms of a situation $k$ which makes $b$ more likely to occur given $a$ than without $a$, i.e., $\mathrm{P}(b\mid a) \gt \mathrm{P}(b\mid {\sim}a)$. But we can see that the number of chains in which $b$ is combined with $a$ is equal to the number of chains in which $b$ is not combined with $a$. In fact we have that $\mathrm{P}(b\mid a) =$ $\mathrm{P}({\sim}b\mid {\sim}a) =$ $\mathrm{P}(b\mid {\sim}a) =$ $\mathrm{P}({\sim}b\mid a)$. From this it follows that a particular $b$’s chance in $k$ cannot increase with respect to $a$ compared to its chance without $a$. Hence $a$ cannot affect $b$, and therefore causal loops are impossible.
 
@@ -147,7 +147,7 @@ Some philosophers have not found this argument very convincing. Faye (1994)[^fay
 It is clear that any world which contains G-chains rather than H-chains does not show the same inconsistency as Mellor’s G&H-world does. If it can be proved that causal loops in such worlds are consistent with the adopted definition, then causal loops are possible. In other words, if we set up a consistent model in which $A$ increases the probability of $B$, and $B$ increases the probability of $A$, we have then proven that causal loops are possible and that Mellor’s argument is invalid. The claim is therefore that both
 
 1. $\mathrm{P}(A\mid B) \gt \mathrm{P}(A\mid {\sim}B)$
-2. $\mathrm{P}(B\mid A) \gt \mathrm{P}(B\mid {\sim}A),$
+1. $\mathrm{P}(B\mid A) \gt \mathrm{P}(B\mid {\sim}A),$
 
 can be shown to be true with respect to a world containing $A$s and $B$s. Assume the following probabilities, which hold for the distributions among $A, {\sim}A, B$, and ${\sim}B$, are
 
@@ -295,7 +295,7 @@ How and whether the notion of backward causation has a role to play in physics h
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-backwards" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-backwards/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-backwards&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-backwards/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-backwards" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-backwards/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-backwards&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/causation-backwards/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

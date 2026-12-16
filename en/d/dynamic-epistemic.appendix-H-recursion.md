@@ -17,9 +17,9 @@ and we let ${\mathsf{AM}}_*^{n+1}$ be the set of pointed action models whose pre
 We often need a complete, well-founded binary relation on (EAL)-formulas that orders these formulas in such a way that the right side of each of the following equivalences—the EAL reduction axioms—has a “smaller” position in the ordering than does the left side (so that going left to right in a reduction axiom “reduces” the position in the ordering).
 
 1. $[A,e]p\leftrightarrow({\mathsf{pre}}(e)\to p)$ for letters $p\in{\mathcal P}$
-2. $[A,e](G\land H)\leftrightarrow([A,e]G\land[A,e]H)$
-3. $[A,e]\lnot G\leftrightarrow({\mathsf{pre}}(e)\to\lnot[A,e]G)$
-4. $[A,e][a]G\leftrightarrow ({\mathsf{pre}}(e)\to\bigwedge_{e R_a f} [a][A,f]G)$
+1. $[A,e](G\land H)\leftrightarrow([A,e]G\land[A,e]H)$
+1. $[A,e]\lnot G\leftrightarrow({\mathsf{pre}}(e)\to\lnot[A,e]G)$
+1. $[A,e][a]G\leftrightarrow ({\mathsf{pre}}(e)\to\bigwedge_{e R_a f} [a][A,f]G)$
 
 A natural strict dictionary ordering is given as follows. First, for each [EAL]-formula *F*, let $d(F)$ denote the *(non–precondition-recursing) formation depth* of *F* and $D(F)$ denote the *post-action (non–precondition-recursing) formation depth* of *F*.
 

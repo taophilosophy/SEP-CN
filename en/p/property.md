@@ -56,9 +56,9 @@ Theorists who persevere with the ‘bundle of rights’ analysis nevertheless pr
 Title to tangible property typically comprises consists of one (Hohfeldian) liberty which is protected with one (Hohfeldian) claim right, and two (Hohfeldian) powers (Penner 2020, ch 1)[^penner-2020]:
 
 1. The liberty to use (limited by background rules of conduct which we have already noticed);
-2. The right to exclusive possession, which correlates with a duty upon all others not to act inconsistently with this right, by committing an act of trespass or dispossession;
-3. The power to license others to do what would otherwise amount to a trespass, as for example when you invite someone into your house for dinner;
-4. The power to transfer the title to someone else.
+1. The right to exclusive possession, which correlates with a duty upon all others not to act inconsistently with this right, by committing an act of trespass or dispossession;
+1. The power to license others to do what would otherwise amount to a trespass, as for example when you invite someone into your house for dinner;
+1. The power to transfer the title to someone else.
 
 The nature of this title is a default since in certain cases we find not all of the incidents present or that they are modified in some way. For example, jurisdictions which recognize a ‘right to roam’ limit the right to exclusive possession of land. Besides this ‘default’ title, which may be regarded as the right of ‘ownership’, there are other interests that may be created; we shall consider just three examples, security interests, easements, and profits.
 
@@ -204,7 +204,7 @@ Finally, in this review of direct normative arguments about property, we should 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=property" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/property/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=property&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/property/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=property" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/property/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=property&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/property/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

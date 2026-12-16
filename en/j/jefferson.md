@@ -165,20 +165,20 @@ Thus, moral progress is movement, prompted by embrace of liberty and respect for
 In his First Inaugural Address (1801)[^inaugural-1801], Jefferson lists the “essential principles of our Government” in 15 doctrines—perhaps his first attempt at a definition of republicanism ([I₁]: 494–95).
 
 1. Equal and exact justice to all men, irrespective of political or religious persuasion;
-2. peace, commerce, and honest friendship with all nations, without entangling alliances to any;
-3. Federal support in the rights of states’ government;
-4. preservation of constitutional vigor of the Federal government;
-5. election by the people;
-6. absolute acquiescence in the decisions of the majority;
-7. a well-disciplined militia;
-8. supremacy of the civil over the military authority;
-9. light taxation;
-10. ready payment of debts;
-11. encouragement of agriculture and commerce;
-12. the diffusion of information and arraignment of all abuses at the bar of the public reason;
-13. freedom of the press;
-14. protection by *habeas corpus* and trial by juries impartially selected; and
-15. freedom of religion.
+1. peace, commerce, and honest friendship with all nations, without entangling alliances to any;
+1. Federal support in the rights of states’ government;
+1. preservation of constitutional vigor of the Federal government;
+1. election by the people;
+1. absolute acquiescence in the decisions of the majority;
+1. a well-disciplined militia;
+1. supremacy of the civil over the military authority;
+1. light taxation;
+1. ready payment of debts;
+1. encouragement of agriculture and commerce;
+1. the diffusion of information and arraignment of all abuses at the bar of the public reason;
+1. freedom of the press;
+1. protection by *habeas corpus* and trial by juries impartially selected; and
+1. freedom of religion.
 
 Fifteen years later in a series of letters, Jefferson again grapples with a definition of “republicanism.” To P.S. Dupont de Nemours (24 Apr. 1816), Jefferson lists nine “moral principles” upon which republican government is grounded.
 
@@ -317,11 +317,11 @@ Needs are not all personal. People are, for Jefferson, social creatures, republi
 To promote both fullest political participation and moral progress, Jefferson realized that educational reform had to be systemic. In a letter to Senator Joseph C. Cabell (9 Sept. 1817), Jefferson outlines six features of that system.
 
 1. Basic education should be available to all.
-2. Education should be tax-supported.
-3. Education should be free from religious dictation.
-4. The educational system should be controlled at the local level.
-5. The upper levels of education should feature free inquiry.
-6. The mentally proficient should be enabled to pursue education to the highest levels at public expense.
+1. Education should be tax-supported.
+1. Education should be free from religious dictation.
+1. The educational system should be controlled at the local level.
+1. The upper levels of education should feature free inquiry.
+1. The mentally proficient should be enabled to pursue education to the highest levels at public expense.
 
 Only a system could offer all citizens an education proportioned to their needs: the laborers, a broad, general education; the learned, an education suited to their idiosyncratic needs (Bowers 1943: 243 and Walton 1984: 119)[^bowers-1943][^walton-1984]. Jefferson gets across that point to academician George Ticknor (25 Nov. 1817) in the manner of Bacon by limning the important truths—“that knowledge is power, that knowledge is safety, and that knowledge is happiness.”
 
@@ -423,7 +423,7 @@ Jefferson’s mistaken views on Blacks and his refusal upon retirement to do mor
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jefferson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jefferson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jefferson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jefferson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jefferson" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jefferson/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jefferson&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jefferson/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

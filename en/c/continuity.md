@@ -147,12 +147,12 @@ Although Leibniz himself did not credit the infinitesimal or the (mathematical) 
 Leibniz’s calculus gained a wide audience through the publication in 1696, by Guillaume de L’Hôpital (1661–1704), of the first expository book on the subject, the *Analyse des Infiniments Petits Pour L’Intelligence des Lignes Courbes*. This is based on two definitions:
 
 1. Variable quantities are those that continually increase or decrease; and constant or standing quantities are those that continue the same while others vary.
-2. The infinitely small part whereby a variable quantity is continually increased or decreased is called the differential of that quantity.
+1. The infinitely small part whereby a variable quantity is continually increased or decreased is called the differential of that quantity.
 
 And two postulates:
 
 1. Grant that two quantities, whose difference is an infinitely small quantity, may be taken (or used) indifferently for each other: or (what is the same thing) that a quantity, which is increased or decreased only by an infinitely small quantity, may be considered as remaining the same.
-2. Grant that a curve line may be considered as the assemblage of an infinite number of infinitely small right lines: or (what is the same thing) as a polygon with an infinite number of sides, each of an infinitely small length, which determine the curvature of the line by the angles they make with each other.
+1. Grant that a curve line may be considered as the assemblage of an infinite number of infinitely small right lines: or (what is the same thing) as a polygon with an infinite number of sides, each of an infinitely small length, which determine the curvature of the line by the angles they make with each other.
 
 Following Leibniz, L’Hôpital writes $\mathop{\mathit{d} x}$ for the differential of a variable quantity $x$. A typical application of these definitions and postulates is the determination of the differential of a product $xy$:
 
@@ -180,9 +180,9 @@ The insistence that infinitesimals obey precisely the same algebraic rules as fi
 Thus differentials (or infinitesimals) $\mathop{\mathit{d} x}$ were ascribed variously the four following properties:
 
 1. $\mathop{\mathit{d} x} \approx 0$
-2. *neither $\mathop{\mathit{d} x} = 0$ nor $\mathop{\mathit{d} x} \ne 0$*
-3. $\mathop{\mathit{d} x} ^2 = 0$
-4. $\mathop{\mathit{d} x} \rightarrow 0$
+1. *neither $\mathop{\mathit{d} x} = 0$ nor $\mathop{\mathit{d} x} \ne 0$*
+1. $\mathop{\mathit{d} x} ^2 = 0$
+1. $\mathop{\mathit{d} x} \rightarrow 0$
 
 where “$\approx$” stands for “indistinguishable from”, and “$\rightarrow 0$” stands for “becomes vanishingly small”. Of these properties only the last, in which a differential is considered to be a variable quantity tending to 0, survived the nineteenth century refounding of the calculus in terms of the limit concept.[^note-21]
 
@@ -527,9 +527,9 @@ $$(f(x) = 0 \text{ or } f(x) = 1) \mathbin{\&}(f(x + \varepsilon) = 0 \text{ or 
 This gives four possibilities:
 
 1. $f(x) = 0 \mathbin{\;\&\;} f(x + \varepsilon) = 0$
-2. $f(x) = 0 \mathbin{\;\&\;} f(x + \varepsilon) = 1$
-3. $f(x) = 1 \mathbin{\;\&\;} f(x + \varepsilon) = 0$
-4. $f(x) = 1 \mathbin{\;\&\;} f(x + \varepsilon) = 1$
+1. $f(x) = 0 \mathbin{\;\&\;} f(x + \varepsilon) = 1$
+1. $f(x) = 1 \mathbin{\;\&\;} f(x + \varepsilon) = 0$
+1. $f(x) = 1 \mathbin{\;\&\;} f(x + \varepsilon) = 1$
 
 Possibilities (ii) and (iii) may be ruled out because $f$ is continuous. This leaves (i) and (iv), in either of which $f(x) = f(x + \varepsilon)$. So $f$ is locally, and hence globally, constant, that is, constantly 1 or 0. In the first case $V = \varnothing$ , and in the second $U = \varnothing$.
 
@@ -593,7 +593,7 @@ Finally, a brief word on the *models* of SIA. These are the so-called smooth top
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=continuity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/continuity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=continuity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/continuity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=continuity" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/continuity/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=continuity&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/continuity/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

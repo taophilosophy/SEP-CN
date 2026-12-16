@@ -41,7 +41,7 @@ It is fairly obvious that the bound-variable construal of pronouns is subject to
 
 > *A* c-commands *B* iff *B* is, or is contained in, a sister constituent of *A*’s.
 
-The constituent structure of sentence [2] is [<sub>S</sub> [<sub>NP</sub> No farmer][<sub>VP</sub> beat [<sub>NP</sub> his donkey]]]. Here the pronoun is contained in the sister of its antecedent, so the c-command constraint is met. In [3] “no farmer” does not c-command “his”, and so we predict, correctly, that the pronoun cannot be bound.
+The constituent structure of sentence [2] is [<sub>S</sub> [<sub>NP</sub> No farmer]\[<sub>VP</sub> beat [<sub>NP</sub> his donkey]]]. Here the pronoun is contained in the sister of its antecedent, so the c-command constraint is met. In [3] “no farmer” does not c-command “his”, and so we predict, correctly, that the pronoun cannot be bound.
 
 **[3]**
 
@@ -310,7 +310,7 @@ Accessibility is a relation between DRSs that is transitive and reflexive, i.e.,
 
 To illustrate, in the following schematic representations, every DRS is accessible to all and only those DRSs whose number doesn’t precede its own (so every DRS is accessible to itself):
 
-* ${\color{DarkMagenta}{[_{1} \ldots [_{2} \ldots ](\forall x)[_{3} \ldots \neg [_{4} \ldots ] ] ]}}$
+* ${\color{DarkMagenta}{[_{1} \ldots [_{2} \ldots](\forall x)[_{3} \ldots \neg [_{4} \ldots ] ] ]}}$
 * ${\color{DarkMagenta}{[_{1} \ldots [_{2} \ldots ] \rightarrow [_{3} \ldots \neg [_{4} \ldots ] ] ]}}$
 
 The **accessible domain** of a DRS $K,$ $A_{K},$ is the set of discourse referents that occur in some $K'$ that is accessible to $K$, i.e., $A_{K} = \{x : K'$ is accessible to $K$ and $x \in U_{K'}\}.$ The main constraint which DRT imposes on the interpretation of anaphora is this:
@@ -518,7 +518,7 @@ A special type of intentionality is that of singular or *de re* attitudes: belie
 A complete mental state representation then consists of
 
 1. a set of internal anchors and attitude descriptions, each consisting of a DRS paired with a mode indicator (e.g., ${\color{DarkMagenta}{\textrm{ANCH}}},$ ${\color{DarkMagenta}{\textrm{BEL}}},$ ${\color{DarkMagenta}{\textrm{DES}}})$ and possibly sharing discourse referents, and
-2. an external anchor mapping the internally anchored discourse referents to objects of acquaintance.
+1. an external anchor mapping the internally anchored discourse referents to objects of acquaintance.
 
 By way of illustration, the mental state representation below describes my *de re* belief that this cup $c$ I’m holding now contains coffee, along with the desire that it is still warm:
 
@@ -637,7 +637,7 @@ Representationalism and compositionality are issues that have produced great dis
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discourse-representation-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/discourse-representation-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=discourse-representation-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/discourse-representation-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=discourse-representation-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/discourse-representation-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=discourse-representation-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/discourse-representation-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -45,10 +45,10 @@ But, if this is Bentham’s view, he faces a problem, for he combines the ethica
 Bentham is not unaware of this tension. He addresses part of the problem in the political context in other writings, notably his *Plan for Parliamentary Reform* (1817). In the political context, the problem is how we can get self-interested rulers to rule in the interest of the governed, as utilitarianism implies that they should. Bentham’s answer invokes his commitment to representative democracy. We can reconcile self-interested motivation and promotion of the common good if we make rulers democratically accountable to (all) those whom they govern, for this tends to make the interest of the governed and the interest of the governors coincide. Bentham’s argument, elaborated by James Mill in his *Essay on Government*, is something like this.
 
 1. Each person acts only (or predominantly) to promote his own interests.
-2. The proper object of government is the interest of the governed.
-3. Hence, rulers will pursue the proper object of government if and only if their interests coincide with those of the governed.
-4. A ruler’s interest will coincide with those of the governed if and only if he is politically accountable to the governed.
-5. Hence, rulers must be democratically accountable.
+1. The proper object of government is the interest of the governed.
+1. Hence, rulers will pursue the proper object of government if and only if their interests coincide with those of the governed.
+1. A ruler’s interest will coincide with those of the governed if and only if he is politically accountable to the governed.
+1. Hence, rulers must be democratically accountable.
 
 It was this reasoning that led Bentham and James Mill to advocate democratic reforms that included extending the franchise to workers and peasant farmers.
 
@@ -143,8 +143,8 @@ In his discussion of responsibility in *A System of Logic* (*SL* VI.ii.1–4) Mi
 Where exactly does this recognition of perfectionist elements in Mill’s conception of happiness leave us? Any interpretation faces significant worries about his consistency. Part of the problem is that Mill appears to endorse three distinct conceptions of the good and happiness.
 
 1. *Hedonism*: Pleasure is the one and only intrinsic good, things are good insofar as they are pleasant, and happiness consists in pleasure.
-2. *Desire-satisfaction*: The one and only intrinsic good is the satisfaction of desire (actual or idealized), things are good insofar as they satisfy desire, and happiness consists in the satisfaction of desire.
-3. *Perfectionism*: The exercise of one’s higher capacities is the one and only intrinsic good, things are good insofar as they exercise higher capacities, and happiness consists in the exercise of higher capacities.
+1. *Desire-satisfaction*: The one and only intrinsic good is the satisfaction of desire (actual or idealized), things are good insofar as they satisfy desire, and happiness consists in the satisfaction of desire.
+1. *Perfectionism*: The exercise of one’s higher capacities is the one and only intrinsic good, things are good insofar as they exercise higher capacities, and happiness consists in the exercise of higher capacities.
 
 Hedonism is apparently introduced in the Proportionality Doctrine, when Mill identifies happiness and pleasure (*U* II 2). In introducing the doctrine of higher pleasures, Mill appears to want to make some refinement within hedonism (II 3–5). But the higher pleasures doctrine appeals to the informed or idealized preferences of a competent judge and identifies higher pleasures with the object of their preferences (II 5). Moreover, he treats this appeal to the preferences of competent judges as final (II 8). But competent judges prefer higher activities, and not just subjective pleasures caused by those activities, and their preference for higher pursuits is based on their sense of the dignity inherent in a life lived that way (II 6). Moreover, in *On Liberty* and elsewhere he embraces a “progressive” conception of happiness in terms of reflective self-examination and directive self-control. Since these are three distinct and rival claims about Mill’s conception of the final good, any reading must explain away inconsistency as best it can and say something about how these three elements are to be reconciled with one another.
 
@@ -205,7 +205,7 @@ If we interpret Mill’s Proportionality Doctrine against the background of simi
 Urmson also defends a rule utilitarian interpretation as a reading of Mill’s claims about the importance of secondary principles in our moral reasoning. Mill defends the utilitarian’s appeal to familiar moral precepts about such things as fidelity, veracity, and fair play as secondary principles that should regulate much moral reasoning (*U* II 24–25). He seems to believe that secondary principles often satisfy two conditions.
 
 1. Following the principle generally but imperfectly leads to optimal results.
-2. The suboptimal results that adherence to the principle produces cannot be identified reliably and efficiently in advance.
+1. The suboptimal results that adherence to the principle produces cannot be identified reliably and efficiently in advance.
 
 When these two conditions are met, Mill believes, agents should for the most part follow these principles automatically and without recourse to the utilitarian first principle. However, they should periodically step back and review, as best they can, whether the principle continues to satisfy conditions (1) and (2). Also, they should set aside these secondary principles and make direct appeal to the principle of utility in unusual cases in which it is especially clear that the effects of adhering to the principle would be substantially suboptimal and in cases in which secondary principles, each of which has a utilitarian justification, conflict (II 19, 24–25).
 
@@ -242,16 +242,16 @@ Given Mill’s ambivalence between direct and indirect utilitarianism, it is nat
 Commonsense moral thinking recognizes a familiar fourfold deontic distinction.
 
 1. wrong or forbidden
-2. permissible
-3. obligatory
-4. supererogatory
+1. permissible
+1. obligatory
+1. supererogatory
 
 The act utilitarian seems unable to account for this fourfold distinction. It implies that I do wrong every time I fail to perform the optimal act, even when these suboptimal acts are very good. Because it makes the optimal obligatory and the suboptimal wrong, it appears to expand the domain of the forbidden, collapse the distinction between the permissible and the obligatory, and make no room for the supererogatory. If the optimal is already one’s duty, there appears to be no room for the supererogatory. By contrast, sanction utilitarianism does not appear to have these problems. It offers a distinct account of each category.
 
 1. Wrong or forbidden acts are those whose performance it is optimal to blame.
-2. Permissible acts are those whose performance it is not optimal to blame.
-3. Obligatory acts are those whose omission it is optimal to blame.
-4. Supererogatory acts are permissible acts that are especially expedient.
+1. Permissible acts are those whose performance it is not optimal to blame.
+1. Obligatory acts are those whose omission it is optimal to blame.
+1. Supererogatory acts are permissible acts that are especially expedient.
 
 In this way, sanction utilitarianism appears to respect this common deontic categorization and, in particular, to make room for the supererogatory.
 
@@ -260,7 +260,7 @@ However, the direct utilitarian can and should distinguish between the moral ass
 Moreover, sanction utilitarianism appears to have disadvantages that act utilitarianism does not. One such problem derives from its *hybrid* structure. Sanction utilitarianism is impurely indirect. For while it provides an indirect utilitarian theory of duty, the account it provides of when sanctions should be applied to conduct is direct—it depends upon the consequences of applying sanctions. Sanction utilitarianism provides an indirect utilitarian account of the conditions under which an action—any action—is right or wrong. This general criterion is that any action is wrong to which one ought to attach sanctions. But imposing sanctions is a kind of action, and we can ask whether the imposition of a particular sanction would be right or wrong. The general criterion implies that we should answer this question about the rightness of applying sanctions in sanction-utilitarians terms, namely, by asking whether it would be right to sanction the failure to apply sanctions. This introduces a second-order sanction, whose rightness we can now ask about. We seem to be off on an infinite regress of sanctions. Sanction-utilitarianism avoids the regress because it provides a direct utilitarian answer to the question when to apply the first-order sanction. It says that a sanction should be applied iff doing so is optimal. Though this avoids a regress, it appears to render sanction utilitarianism internally inconsistent.
 
 1. Any act is right iff and because it is optimal to apply sanctions to its omission (the indirect claim).
-2. Applying sanctions is right iff and because doing so is optimal (the direct claim).
+1. Applying sanctions is right iff and because doing so is optimal (the direct claim).
 
 (2) is inconsistent with (1).
 
@@ -273,24 +273,24 @@ We have focused so far on understanding Mill’s version of utilitarianism, espe
 One traditional reconstruction of Mill’s proof might look something like this.
 
 1. Utilitarianism is true iff happiness is the one and only thing desirable for its own sake (and not for the sake of something else).
-2. The only proof of desirability is desire.
-3. Each person desires his own happiness for its own sake (and not for the sake of something else).
-4. Hence, happiness, as such, is desired for its own sake (and not for the sake of something else) from the point of view of humanity (= the aggregate of persons).
-5. Hence, happiness, as such, is desirable for its own sake (and not for the sake of something else).
-6. Happiness is the only thing desired for its own sake (and not for the sake of something else). Other things—such as virtue, health, music, money, and power—can come to be desired for their own sakes, but then they are desired as parts of happiness.
-7. Hence, happiness is the only thing desirable for its own sake (and not for the sake of something else).
-8. Hence, utilitarianism is true.
+1. The only proof of desirability is desire.
+1. Each person desires his own happiness for its own sake (and not for the sake of something else).
+1. Hence, happiness, as such, is desired for its own sake (and not for the sake of something else) from the point of view of humanity (= the aggregate of persons).
+1. Hence, happiness, as such, is desirable for its own sake (and not for the sake of something else).
+1. Happiness is the only thing desired for its own sake (and not for the sake of something else). Other things—such as virtue, health, music, money, and power—can come to be desired for their own sakes, but then they are desired as parts of happiness.
+1. Hence, happiness is the only thing desirable for its own sake (and not for the sake of something else).
+1. Hence, utilitarianism is true.
 
 The proof has, at least in some quarters, threatened Mill’s reputation as a careful philosopher. Here is a partial list of concerns about Mill’s argument, as traditionally conceived.
 
 1. (1) is plausible only if “desirable” means worthy of being desired, not if it means capable of being desired. But (2) is most plausible if “desirable” means capable of being desired (see (iii) below). But then there is a real worry that the argument trades on a tacit equivocation between these two different senses of “desirable” and that the argument is, as a result, invalid.
-2. Even so, (1) is false. Even if happiness were the one and only thing desirable for its own sake, this would establish only a claim about the good or “ends.” It is not a claim about duty or right action. Utilitarianism not only claims that the good is human happiness but goes on to define the right in terms of promoting the good. The second claim does not follow from the first.
-3. For the argument to be valid, “desirability” in premise (2) must mean worthy of being desired (as it does in premise (1)). But then (2) is false. Desire is not proof of desirability. People can and do have mistaken desires about what is good. Indeed, if Mill is either a hedonist or a perfectionist he must think that people can and do have desires that fail to track the good.
-4. It is not clear that (3) is true. It seems as if masochists or selfless altruists might fail to desire their own happiness for its own sake.
-5. (4) may be incoherent and certainly does not follow from (3). It is not clear that aggregates of persons have desires. Perhaps under special circumstances groups of people might form a corporate agent or person. But aggregates of persons, as such, are not persons and do not have desires. Even if they did, it is doubtful that one could infer what the aggregate desires from facts about what its members desire. That would involve a compositional fallacy.
-6. (5) is presumably equivalent to the claim that happiness is good. But is it good simpliciter or good for the aggregate? The analogy between individuals and groups would suggest that happiness should be a good for the aggregate. But presumably the intended conclusion requires that happiness be good simpliciter.
-7. It is not clear how to understand (6). One would think that the aim is to make claims that parallel (4) and (5). But then (6) needs to be understood as making another claim about aggregate psychology. And this raises some of the earlier questions about aggregate psychology. However, much of the discussion in IV 5–8 seems to be about individual psychology. Mill seems to be saying that insofar as individuals do have intrinsic desires for things other than their own happiness the objects of intrinsic desire are desired as parts of their own happiness. Perhaps this is Mill’s initial claim from which he then hopes to infer, as he did from (3)–(4), that the general happiness is the only thing desired by the aggregate for its own sake (and not for the sake of something else). This inference would, of course, give rise to the same sort of worries we raised about the inference from (3)–(4). In particular, we might doubt that aggregates of persons have any aims, much less ultimate aims. And even if we conceded that they did, it is not clear that we could infer facts about the desires of aggregates from facts about the desires of its members. That, we said, would seem to involve a compositional fallacy.
-8. Even if we accepted this defense of (5) and (7), this would only establish that happiness as such was the only thing desirable or good for the aggregate. It looks like we could have parallel claims about the agent’s own happiness being the only thing desirable or good for the individual. But this might seem to imply that while the aggregate should pursue or promote the general happiness individuals should pursue or promote their own happiness. That would not be a defense of utilitarianism.
+1. Even so, (1) is false. Even if happiness were the one and only thing desirable for its own sake, this would establish only a claim about the good or “ends.” It is not a claim about duty or right action. Utilitarianism not only claims that the good is human happiness but goes on to define the right in terms of promoting the good. The second claim does not follow from the first.
+1. For the argument to be valid, “desirability” in premise (2) must mean worthy of being desired (as it does in premise (1)). But then (2) is false. Desire is not proof of desirability. People can and do have mistaken desires about what is good. Indeed, if Mill is either a hedonist or a perfectionist he must think that people can and do have desires that fail to track the good.
+1. It is not clear that (3) is true. It seems as if masochists or selfless altruists might fail to desire their own happiness for its own sake.
+1. (4) may be incoherent and certainly does not follow from (3). It is not clear that aggregates of persons have desires. Perhaps under special circumstances groups of people might form a corporate agent or person. But aggregates of persons, as such, are not persons and do not have desires. Even if they did, it is doubtful that one could infer what the aggregate desires from facts about what its members desire. That would involve a compositional fallacy.
+1. (5) is presumably equivalent to the claim that happiness is good. But is it good simpliciter or good for the aggregate? The analogy between individuals and groups would suggest that happiness should be a good for the aggregate. But presumably the intended conclusion requires that happiness be good simpliciter.
+1. It is not clear how to understand (6). One would think that the aim is to make claims that parallel (4) and (5). But then (6) needs to be understood as making another claim about aggregate psychology. And this raises some of the earlier questions about aggregate psychology. However, much of the discussion in IV 5–8 seems to be about individual psychology. Mill seems to be saying that insofar as individuals do have intrinsic desires for things other than their own happiness the objects of intrinsic desire are desired as parts of their own happiness. Perhaps this is Mill’s initial claim from which he then hopes to infer, as he did from (3)–(4), that the general happiness is the only thing desired by the aggregate for its own sake (and not for the sake of something else). This inference would, of course, give rise to the same sort of worries we raised about the inference from (3)–(4). In particular, we might doubt that aggregates of persons have any aims, much less ultimate aims. And even if we conceded that they did, it is not clear that we could infer facts about the desires of aggregates from facts about the desires of its members. That, we said, would seem to involve a compositional fallacy.
+1. Even if we accepted this defense of (5) and (7), this would only establish that happiness as such was the only thing desirable or good for the aggregate. It looks like we could have parallel claims about the agent’s own happiness being the only thing desirable or good for the individual. But this might seem to imply that while the aggregate should pursue or promote the general happiness individuals should pursue or promote their own happiness. That would not be a defense of utilitarianism.
 
 These are all serious worries about Mill’s proof, as traditionally conceived. These objections seem so serious and so obvious that they should make us wonder if there is a more plausible interpretation of his proof.
 
@@ -303,11 +303,11 @@ Mill goes on to say that just as each person’s own happiness is a good to that
 On this reading, Mill is not trying to derive utilitarianism from egoism (see Hall 1949)[^hall-1949]. Rather, he is assuming that the moral point of view is impartial in a way that prudence is not. Just as prudence aims at the agent’s own happiness, so too, Mill thinks, morality, which is impartial, aims at happiness as such. On this reading, the structure of Mill’s proof looks something like this.
 
 1. Prudence is partial.
-2. Because prudence is partial, it aims at the agent’s own happiness.
-3. Morality, by contrast, is impartial.
-4. Because morality is impartial, it aims at happiness as such.
-5. If the moral point of view aims at happiness as such, then it is the moral duty of each to promote happiness.
-6. Hence, utilitarianism is true.
+1. Because prudence is partial, it aims at the agent’s own happiness.
+1. Morality, by contrast, is impartial.
+1. Because morality is impartial, it aims at happiness as such.
+1. If the moral point of view aims at happiness as such, then it is the moral duty of each to promote happiness.
+1. Hence, utilitarianism is true.
 
 If this is the right way to understand Mill’s proof, then his justification of utilitarianism consists in assuming that the moral point of view is impartial and claiming that utilitarianism is the right way to understand impartiality. Morality is impartial, and impartiality requires taking everyone’s interests into account—and not just those of some select few—and weighing them equally—and not with a thumb in the scales for some select few. Indeed, later, in Chapter V, Mill identifies impartiality and its progressive demands with both justice and morality.
 
@@ -376,9 +376,9 @@ Mill begins his defense of basic liberties with a discussion of freedom of expre
 Mill’s discussion of censorship in Chapter II focuses on censorship whose aim is to suppress false or immoral opinion (II 1–2). He mentions four reasons for maintaining free speech and opposing censorship.
 
 1. A censored opinion might be true (II 1–20, 41).
-2. Even if literally false, a censored opinion might contain part of the truth (II 34–39, 42).
-3. Even if wholly false, a censored opinion would prevent true opinions from becoming dogma (II 1–2, 6, 7, 22–23, 43).
-4. As a dogma, an unchallenged opinion will lose its meaning (II 26, 43).
+1. Even if literally false, a censored opinion might contain part of the truth (II 34–39, 42).
+1. Even if wholly false, a censored opinion would prevent true opinions from becoming dogma (II 1–2, 6, 7, 22–23, 43).
+1. As a dogma, an unchallenged opinion will lose its meaning (II 26, 43).
 
 It is natural to group these four considerations into two main kinds: the first two invoke a truth-tracking defense of expressive liberties, while the second two appeal to a distinctive kind of value that free discussion is supposed to have.
 
@@ -417,8 +417,8 @@ Despite this robust rationale for liberties of thought and action, it is also im
 First, we should note that Mill does not defend liberty *per se*, but only certain *basic liberties*. His defense focuses on three basic categories of liberty (I 12).
 
 1. Liberties of conscience and expression
-2. Liberties of tastes, pursuits, and life-plans
-3. Liberties of association
+1. Liberties of tastes, pursuits, and life-plans
+1. Liberties of association
 
 Though these liberties evidently include quite a bit, there is no suggestion here that any and all liberty deserves protection. Why not? Insofar as Mill defends individual liberties by appeal to deliberative values, he can distinguish the importance of different liberties in terms of their role in practical deliberation. A central part of practical deliberation is forming ideals and regulating one’s actions and plans in accordance with these ideals. But some liberties seem more central than others to the selection of personal ideals. For instance, it seems plausible that liberties of speech, association, worship, and choice of profession are more important than liberties to drive in either direction on streets designated as one-way, liberties not to wear seat belts, or liberties to dispose of one’s gross income as one pleases, because restrictions on the former seem to interfere more than restrictions on the latter with deliberations and choices about what sort of person to be.
 
@@ -534,8 +534,8 @@ Mill, we saw, appears to reject legal moralism categorically (I 9). Other Millia
 Even if there is considerable overlap between harmful conduct and wrongdoing, the two are distinguishable. The traditional debate over legal moralism between Devlin (1965)[^devlin-1965] and Hart (1963)[^hart-1963] concerned the legislative enforcement of sexual morality, in particular, the regulation of homosexuality, prostitution, and pornography. For the most part, both sides conceded that these activities were immoral but harmless and debated whether it could be permissible to regulate them as a matter of enforcing sexual morality. But we might reject Devlin’s moralistic proposals, not because we reject legal moralism *per se*, but rather because we do not regard homosexuality, prostitution, or pornography as *per se* immoral. If these were the only candidates for harmless wrongdoing, we might wonder if there was such a thing. For this reason, we might consider a less controversial case of harmless immorality, say, a case of promise-breaking or deception that actually fails to result in harm. Suppose Junior takes his parents’ car out without their permission but nothing untoward happens. Here is a case of harmless wrongdoing. Consider this argument for moral legislation.
 
 1. Society has reason to prohibit behavior that is immoral, whether or not it causes harm.
-2. Junior’s taking the car without parental permission is a case of harmless wrongdoing.
-3. Hence, society has a right to prohibit Junior’s behavior.
+1. Junior’s taking the car without parental permission is a case of harmless wrongdoing.
+1. Hence, society has a right to prohibit Junior’s behavior.
 
 Presumably, liberals would reject (3), claiming that this is a case in which the law should not intervene. Here, it might seem that we need to reject the moralistic premise in (1) in order to avoid the illiberal conclusion in (3). Indeed, many people tend to think that to avoid illiberal conclusions about moral legislation one must reject legal moralism as such.
 
@@ -544,7 +544,7 @@ But the argument is not valid, from which it follows that we cannot appeal to th
 This shows us that we should distinguish stronger and weaker legal moralist claims.
 
 1. *Weak Moralism*: an action’s wrongness is *pro tanto* reason to regulate it.
-2. *Strong Moralism*: an action’s wrongness is conclusive reason to regulate it.
+1. *Strong Moralism*: an action’s wrongness is conclusive reason to regulate it.
 
 As we’ve just seen, liberal claims that harmless immorality should not be regulated are inconsistent with strong moralism, but not with weak moralism. It’s clear that Mill rejects strong moralism. What is less clear is whether he also rejects weak moralism. We must endorse weak moralism if we think that there are cases of harmless wrongdoing where legal regulation is not only *pro tanto* justified but also on-balance justified. Any list is potentially controversial, but many people would think that it is not only permissible but also desirable to regulate unsuccessful criminal attempts, fraud and blackmail that do not harm, desecration of the dead, and bestiality. If any of these should be regulated, that may require weak legal moralism.
 
@@ -583,8 +583,8 @@ This sanction theory of rights is an indirect utilitarian one insofar as it impl
 Does the sanction theory of rights provide a good reconciliation of rights and utility? Not surprisingly, the sanction theory of rights inherits the problems of the sanction theory of duty. Recall that we found sanction utilitarianism to be internally inconsistent insofar as it combines indirect and direct utilitarian claims (§2.10). Because the sanction theory of rights is committed to sanction utilitarianism, it inherits this inconsistency.
 
 1. *X* has a right to *Y* iff society ought to protect *X*’s claim to *Y* from interference (the first part of the sanction theory of rights).
-2. Society ought to protect *X*’s claim to *Y* from interference iff doing so is optimal (the second, direct part of the sanction theory of rights).
-3. Society ought to protect *X*’s claim to *Y* from interference iff it would be optimal to blame society for failing to do so (the indirect sanction theory of duty).
+1. Society ought to protect *X*’s claim to *Y* from interference iff doing so is optimal (the second, direct part of the sanction theory of rights).
+1. Society ought to protect *X*’s claim to *Y* from interference iff it would be optimal to blame society for failing to do so (the indirect sanction theory of duty).
 
 (2) and (3) are inconsistent. One could respond by decoupling the sanction theory of rights from the sanction theory of duty. But if we reject the sanction theory of duty, why accept a sanction theory of rights?
 
@@ -827,7 +827,7 @@ This is a very select bibliography of other primary and secondary work relevant 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mill-moral-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mill-moral-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mill-moral-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mill-moral-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mill-moral-political" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mill-moral-political/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mill-moral-political&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mill-moral-political/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

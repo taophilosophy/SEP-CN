@@ -21,17 +21,17 @@ James is not the author of two works that have been regularly attributed to him 
 The following table provides the list of James’ authentic works with approximate dates of composition. Single asterisks mark those which have been fully edited; double asterisks indicate those for which there exist only partial editions:
 
 1. *Lectura super IV libros Sententiarum* (1286–1288)
-2. *Quaestiones Parisius disputatae De praedicamentis in divinis*\*\* (1293–1295)
-3. *Quaestio de animatione caelorum* (1293–1296)
-4. *Expositio primae philosophiae* (1293–1295)
-5. *Quodlibeta quattuor*\* (1293–1298)
-6. *Abbreviatio In Sententiarum Aegidii Romani*\*\* (1286–1288 or 1300–1302)
-7. *De regimine christiano*\* (1302)
-8. *Summa de peccatorum distinctione*\*\* (1300–1308)
-9. *Sermones diversarum rerum*\*\* (1303–1308)
-10. *Concordantia psalmorum David* (1302–1308)
-11. *De confessione* (1302–1308)
-12. *De episcopali officio*\* (1302–1308)
+1. *Quaestiones Parisius disputatae De praedicamentis in divinis*\*\* (1293–1295)
+1. *Quaestio de animatione caelorum* (1293–1296)
+1. *Expositio primae philosophiae* (1293–1295)
+1. *Quodlibeta quattuor*\* (1293–1298)
+1. *Abbreviatio In Sententiarum Aegidii Romani*\*\* (1286–1288 or 1300–1302)
+1. *De regimine christiano*\* (1302)
+1. *Summa de peccatorum distinctione*\*\* (1300–1308)
+1. *Sermones diversarum rerum*\*\* (1303–1308)
+1. *Concordantia psalmorum David* (1302–1308)
+1. *De confessione* (1302–1308)
+1. *De episcopali officio*\* (1302–1308)
 
 ## 2. Philosophical Theology
 
@@ -179,7 +179,7 @@ James is dissatisfied with both positions and, as he so often does, endeavors to
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-viterbo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/james-viterbo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=james-viterbo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/james-viterbo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=james-viterbo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/james-viterbo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=james-viterbo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/james-viterbo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

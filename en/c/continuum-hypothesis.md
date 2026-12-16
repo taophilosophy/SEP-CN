@@ -143,7 +143,7 @@ The goal of the Foreman-Magidor program was to show that large cardinal axioms a
 The motivation came from the celebrated results of Foreman, Magidor and Shelah on Martin's Maximum (MM), which showed that assuming large cardinal axioms one can always force to obtain a precipitous ideal on ℵ₂ without collapsing ℵ₂ (see Foreman, Magidor & Shelah (1988)). The program involved a two-part strategy:
 
 1. Strengthen this result to show that assuming large cardinal axioms one can always force to obtain a *saturated* ideal on ℵ₂ without collapsing ℵ₂.
-2. Show that the existence of such a saturated ideal implies that Θ<sup>*L*(ℝ)</sup> ≤ ℵ₂ and, more generally that Θ<sup>*L*(A,ℝ)</sup> ≤ ℵ₂ for every universally Baire set *A*.
+1. Show that the existence of such a saturated ideal implies that Θ<sup>*L*(ℝ)</sup> ≤ ℵ₂ and, more generally that Θ<sup>*L*(A,ℝ)</sup> ≤ ℵ₂ for every universally Baire set *A*.
 
 This would show that show that Θ<sup>*L*(ℝ)</sup> ≤ ℵ₂ and, more generally that Θ<sup>*L*(A,ℝ)</sup> ≤ ℵ₂ for every universally Baire set *A*.[^note-4]
 
@@ -576,13 +576,16 @@ Thus, *if* the above conjecture holds, then the case of CH parallels that of ¬C
 Assuming that the conjecture holds the case of CH parallels that of ¬CH, only now Σ22 takes the place of the theory of *H*(ω₂): Under the background assumptions we have:
 
 1.
-2. there are *A* such that ZFC + *A* is Ω-complete for *H*(ω₂)
-3. for every such *A* the associated *T*<sub>*A*</sub> contains ¬CH, and
-4. there is a *T*<sub>*A*</sub> which is maximal, namely, *T*<sub>(∗)</sub> and this theory contains 2<sup>ℵ₀</sup> = ℵ₂.
+
+1. there are *A* such that ZFC + *A* is Ω-complete for *H*(ω₂)
+1. for every such *A* the associated *T*<sub>*A*</sub> contains ¬CH, and
+1. there is a *T*<sub>*A*</sub> which is maximal, namely, *T*<sub>(∗)</sub> and this theory contains 2<sup>ℵ₀</sup> = ℵ₂.
+
 5.
-6. there are Σ22-axioms *A* such that ZFC + *A* is Ω-complete for Σ22
-7. for every such *A* the associated *T*<sub>*A*</sub> contains CH, and
-8. there is a *T*<sub>*A*</sub> which is maximal.
+
+1. there are Σ22-axioms *A* such that ZFC + *A* is Ω-complete for Σ22
+1. for every such *A* the associated *T*<sub>*A*</sub> contains CH, and
+1. there is a *T*<sub>*A*</sub> which is maximal.
 
 The two situations are parallel with regard to maximality but in terms of the level of Ω-completeness the first is stronger. For in the first case we are not just getting Ω-completeness with regard to the Π₂ theory of *H*(ω₂) (with the additional predicates), rather we are getting Ω-completeness with regard to *all* of *H*(ω₂). This is arguably an argument in favour of the case for ¬CH, even granting the conjecture.
 
@@ -644,19 +647,19 @@ One should not place too much weight on this particular scenario. It is just one
 
 [^note-2]: We have of necessity presupposed much in the way of set theory. The reader seeking additional detail—for example, the definitions of regular and singular cardinals and other fundamental notions—is directed to one of the many excellent texts in set theory, for example Jech (2003)[^jech-2003].
 
-[^note-3]: To say that GCH holds below δ is just to say that 2^{ℵ_{α}} = ℵ_{α+1} for all ω ≤ α < δ and to say that GCH holds at δ is just to say that 2^{ℵ_{δ}} = ℵ_{δ+1}).
+[^note-3]: To say that GCH holds below δ is just to say that 2<sup>ℵ<sub>α</sub></sup> = ℵ<sub>α+1</sub> for all ω ≤ α < δ and to say that GCH holds at δ is just to say that 2<sup>ℵ<sub>δ</sub></sup> = ℵ<sub>δ+1</sub>).
 
-[^note-4]: To see this argue as follows: Assume large cardinal axioms at the level involved in (A) and (B) and assume that there is a proper class of Woodin cardinals. Suppose for contradiction that there is a prewellordering in *L*(ℝ) of length ℵ₂. Now, using (A) force to obtain a saturated ideal on ℵ₂ without collapsing ℵ₂. In this forcing extension, the original prewellordering is still a prewellordering in *L*(ℝ) of length ℵ₂, which contradicts (B). Thus, the original large cardinal axioms imply that Θ^{*L*(ℝ)} ≤ ℵ₂. The same argument applies in the more general case where the prewellordering is universally Baire.
+[^note-4]: To see this argue as follows: Assume large cardinal axioms at the level involved in (A) and (B) and assume that there is a proper class of Woodin cardinals. Suppose for contradiction that there is a prewellordering in *L*(ℝ) of length ℵ₂. Now, using (A) force to obtain a saturated ideal on ℵ₂ without collapsing ℵ₂. In this forcing extension, the original prewellordering is still a prewellordering in *L*(ℝ) of length ℵ₂, which contradicts (B). Thus, the original large cardinal axioms imply that Θ<sup>*L*(ℝ)</sup> ≤ ℵ₂. The same argument applies in the more general case where the prewellordering is universally Baire.
 
 [^note-5]: For more on the topic of invariance under set forcing and the extent to which this has been established in the presence of large cardinal axioms, see §4.4 and §4.6 of the entry “[Large Cardinals and Determinacy](../l/large-cardinals-determinacy.md)”.
 
-[^note-6]: The non-stationary ideal *I*_{NS} is a proper class from the point of view of *H*(ω₂) and it manifests (through Solovay’s theorem on splitting stationary sets) a non-trivial application of AC. For further details concerning *A*^{*G*} see §4.6 of the entry “[Large Cardinals and Determinacy](../l/large-cardinals-determinacy.md)”.
+[^note-6]: The non-stationary ideal *I*<sub>NS</sub> is a proper class from the point of view of *H*(ω₂) and it manifests (through Solovay’s theorem on splitting stationary sets) a non-trivial application of AC. For further details concerning *A*<sup>*G*</sup> see §4.6 of the entry “[Large Cardinals and Determinacy](../l/large-cardinals-determinacy.md)”.
 
-[^note-7]: Here are the details: Let *A* ∈ Γ^{∞} and *M* be a countable transitive model of ZFC. We say that *M* is *A*-*closed* if for all set generic extensions *M*[*G*] of *M*, *A* ∩ *M*[*G*] ∈ *M*[*G*]. Let *T* be a set of sentences and φ be a sentence. We say that *T* ⊢_{Ω} φ if there is a set *A* ⊆ ℝ such that
+[^note-7]: Here are the details: Let *A* ∈ Γ<sup>∞</sup> and *M* be a countable transitive model of ZFC. We say that *M* is *A*-*closed* if for all set generic extensions *M*[*G*] of *M*, *A* ∩ *M*[*G*] ∈ *M*[*G*]. Let *T* be a set of sentences and φ be a sentence. We say that *T* ⊢<sub>Ω</sub> φ if there is a set *A* ⊆ ℝ such that
 
 1. *L*(*A*, ℝ) ⊧ AD⁺,
-2. 𝒫 (ℝ) ∩ *L*(*A*, ℝ) ⊆ Γ^{∞}, and
-3. for all countable transitive *A*-closed *M*, *M* ⊧ “*T* ⊧_{Ω} φ”, where here AD⁺ is a strengthening of AD.
+1. 𝒫 (ℝ) ∩ *L*(*A*, ℝ) ⊆ Γ<sup>∞</sup>, and
+1. for all countable transitive *A*-closed *M*, *M* ⊧ “*T* ⊧<sub>Ω</sub> φ”, where here AD⁺ is a strengthening of AD.
 
 [^note-8]: Here are the details: First we need another conjecture: (The AD⁺ Conjecture) Suppose that *A* and *B* are sets of reals such that *L*(*A*, ℝ) and *L*(*B*, ℝ) satisfy AD⁺. Suppose every set
 
@@ -664,15 +667,15 @@ One should not place too much weight on this particular scenario. It is just one
 
 is ω₁-universally Baire. Then either
 
-> (Δ̰21)^{*L*(*A*,ℝ)} ⊆ (Δ̰21)^{*L*(*B*,ℝ)}
+> (Δ̰21)<sup>*L*(*A*,ℝ)</sup> ⊆ (Δ̰21)<sup>*L*(*B*,ℝ)</sup>
 
 or
 
-> (Δ̰21)^{*L*(*B*,ℝ)} ⊆ (Δ̰21)}^{*L*(*A*,ℝ)}.
+> (Δ̰21)<sup>*L*(*B*,ℝ)</sup> ⊆ (Δ̰21)}<sup>*L*(*A*,ℝ)</sup>.
 
 (Strong Ω conjecture) Assume there is a proper class of Woodin cardinals. Then the Ω Conjecture holds and the AD⁺ Conjecture is Ω-valid.
 
-[^note-9]: As mentioned at the end of Section 2.2 it could be the case (given our present knowledge) that large cardinal axioms imply that Θ^{*L*(ℝ)} < ℵ₃ and, more generally, rule out the definable failure of 2^{ℵ₀} = ℵ₂. This would arguably further buttress the case for 2^{ℵ₀} = ℵ₂.
+[^note-9]: As mentioned at the end of Section 2.2 it could be the case (given our present knowledge) that large cardinal axioms imply that Θ<sup>*L*(ℝ)</sup> < ℵ₃ and, more generally, rule out the definable failure of 2<sup>ℵ₀</sup> = ℵ₂. This would arguably further buttress the case for 2<sup>ℵ₀</sup> = ℵ₂.
 
 [^abraham-2010]: Abraham, U. and M. Magidor, 2010, “Cardinal arithmetic,” in Foreman and Kanamori 2010.
 

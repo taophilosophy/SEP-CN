@@ -171,7 +171,7 @@ In many sorted logic, the conclusion is easily obtained from these hypotheses by
 
 ### 1.4 Many-sorted Structures
 
-The semantics of many-sorted logic is rather similar to that of classical first-order logic, because it follows Tarski’s truth definition to introduce the concept of *truth in a structure* (see Tarski 1933 and Tarski & Vaught 1956; for historical clarifications, see Hodges 1986 and the entry on [Tarski’s truth definitions](../t/tarski-truth.md)). In our case, the *object language* is many-sorted logic and the *metalanguage* is set theory. Set theory is the commonly used metalanguage, where relation symbols are interpreted as *relations* defined over *universes* (sets) of mathematical structures.
+The semantics of many-sorted logic is rather similar to that of classical first-order logic, because it follows Tarski’s truth definition to introduce the concept of *truth in a structure* (see Tarski 1933 and Tarski & Vaught 1956; for historical clarifications, see Hodges 1986 and the entry on [Tarski’s truth definitions](../t/tarski-truth.md))[^hodges-1986][^tarski-1933][^tarski-1956]. In our case, the *object language* is many-sorted logic and the *metalanguage* is set theory. Set theory is the commonly used metalanguage, where relation symbols are interpreted as *relations* defined over *universes* (sets) of mathematical structures.
 
 In many-sorted first-order logic, a structure is understood as a tuple having a family of non-empty sets as domains and a family of operations (functions and relations) defined over these domains. These relations and functions are defined according to a given signature.
 
@@ -302,7 +302,7 @@ Section 3 presents many-sorted logic as a unifier logic and we describe the thre
 The completeness proof for a many-sorted calculus could be done by following the well known Henkin (1949)[^henkin-1949] strategy for first-order logic. The important issue is to be able to show that each consistent set of formulas has a model, and hence syntactic consistency and semantic satisfiability are equivalent (assuming *Soundness*). The proof is performed in basically two steps:
 
 1. Every consistent set of formulas can be extended to a maximal consistent set with witnesses.
-2. Once we have the maximal consistent set with witnesses, we use it as a guide to build the precise model described by formulas of this set. The reason being that a maximally consistent set is a very detailed description of a structure.
+1. Once we have the maximal consistent set with witnesses, we use it as a guide to build the precise model described by formulas of this set. The reason being that a maximally consistent set is a very detailed description of a structure.
 
 By doing that we prove:
 
@@ -342,7 +342,7 @@ Church’s simple type theory usually starts with base types “i” (individual
 
 Our example from the **Book of Perfect Emptiness** can be formalized and checked using the LEO-II and LEO-III provers.
 
-thf(sortForObjects, type, (object: \$tType)). thf(sortForTimes, type, (time: \$tType)). thf(constantDawn, type, (dawn: time)). thf(constantToday, type, (today: time)). thf(constantIsExistsAt, type,   (existsAt: object$>$time$>$\$o)). thf(constantPrecedesTo, type,   (precedesTo: time$>$time$>$\$o)). thf(axiom1, axiom, (![X:time]:   ((?[Y:object]: (existsAt @Y@X))   =$>$ (![Z:time]: ((precedesTo @Z@X)   =$>$ (?[V:object]: (existsAt @V@Z))))))). thf(axiom2, axiom,   (?[Y:object]: (existsAt @Y@today))). thf(axiom3, axiom,   (![Y:time]: (precedesTo @dawn@Y))). thf(conjecture1, conjecture,   (?[X:object]: (existsAt @X@dawn))).
+thf(sortForObjects, type, (object: \$tType)). thf(sortForTimes, type, (time: \$tType)). thf(constantDawn, type, (dawn: time)). thf(constantToday, type, (today: time)). thf(constantIsExistsAt, type,   (existsAt: object$>$time$>$\$o)). thf(constantPrecedesTo, type,   (precedesTo: time$>$time$>$\$o)). thf(axiom1, axiom, (![X:time]:   ((?[Y:object]: (existsAt \@Y\@X))   =$>$ (![Z:time]: ((precedesTo \@Z\@X)   =$>$ (?[V:object]: (existsAt \@V\@Z))))))). thf(axiom2, axiom,   (?[Y:object]: (existsAt \@Y\@today))). thf(axiom3, axiom,   (![Y:time]: (precedesTo \@dawn\@Y))). thf(conjecture1, conjecture,   (?[X:object]: (existsAt \@X\@dawn))).
 
 ## 3. Many-sorted Logic as a Unifying Framework
 
@@ -357,8 +357,8 @@ Translations offer a better understanding of the logics being translated and cou
 Translations between logics have been formulated as an ambitious paradigm whose tools would serve for handling the existing multiplicity of logics. Some methodologies are proof-oriented, others are model-oriented, and finally some others are conceived in purely abstract suprastructural terms.
 
 1. From a *proof-theoretical* point of view, the style of comparing logics will rest upon deductive calculi. The “labelled deductive systems” of Dov Gabbay (1994 and 1996) emerge.
-2. From a *model-theoretical perspective*, one will presumably compare logics by defining relations between the structures those logics are attempting to describe, as in the correspondence theory of Johan van Benthem (1983, 1984a, and 2010).
-3. From a *suprastructural* point of view, we define morphisms between categories. Among the abstract approaches to logic we highlight the “general logics” of José Meseguer (1989)[^meseguer-1989] as well as the “rewriting logic” of Narciso Martı́-Oliet and José Meseguer (1994). Da Silva, D’Ottaviano, and Sette (1999) gave a general definition of translation between logics according to which logics are characterized as sets with consequence relations; translations are hence consequence-relation preserving maps.
+1. From a *model-theoretical perspective*, one will presumably compare logics by defining relations between the structures those logics are attempting to describe, as in the correspondence theory of Johan van Benthem (1983, 1984a, and 2010).
+1. From a *suprastructural* point of view, we define morphisms between categories. Among the abstract approaches to logic we highlight the “general logics” of José Meseguer (1989)[^meseguer-1989] as well as the “rewriting logic” of Narciso Martı́-Oliet and José Meseguer (1994). Da Silva, D’Ottaviano, and Sette (1999) gave a general definition of translation between logics according to which logics are characterized as sets with consequence relations; translations are hence consequence-relation preserving maps.
 
 The paradigm of logical translation[^note-11] assumed in this entry belongs to the model-theoretical tradition mentioned in item 2 and the target logic is many-sorted logic.
 
@@ -557,9 +557,9 @@ $$\begin{align} \textrm{Ext}^{(n)} & :=\forall X^{n}Y^{n}(\forall x_{1}\ldots x_
 *Reverse conversion of structures (from $\textrm{MSL}^{\textrm{SOL}}$ to $\textrm{SOL}$):* The reverse conversion of structures is done in four steps.[^note-18]
 
 1. The structures we want to work with are $\textrm{MSL}^{\textrm{SOL}}$ models of extensionality and comprehension with disjoint universes. So, they have to be models of $\Delta$. In such a model the universes of sort $\langle 1,\ldots ,1,0\rangle$ are not necessarily subsets of $\wp (\mathbf{A}_{1}^{n}).$ However, $\mathbf{A}_{1}$ and $\mathbf{A}_{\langle 1,\ldots ,1,0\rangle }$ are related by $\epsilon _{n}^{\mathcal{A}}$, but this relation doesn’t need to be “genuine” membership.
-2. From a many-sorted structure $\mathcal{A}$ of signature $\Sigma ^{\textrm{SOL}}$ which is a model of $\Delta$, we pass to another many-sorted structure $\mathcal{B}$ of the same signature but where universes of sort $\langle 1,\ldots ,1,0\rangle$ are now subsets of $\wp (\mathbf{B}_{1}^{n})$ and $\epsilon _{n}^{\mathcal{B}}$ is *genuine* membership. The new many-sorted structure $\mathcal{B}$ is obtained by defining a function $$H:\textrm{Mod}(\Delta )\rightarrow \textrm{Conv}_{1}(\textrm{Str}(\textrm{SOL}))$$ that follows the information given in $\epsilon _{n}^{\mathcal{A}}$ to build $\mathbf{B}_{\langle 1,\ldots ,1,0\rangle }$, thus $\mathcal{B}=H(\mathcal{A})$. The new structure is basically a general second order structure with the genuine membership relation.[^note-19]
-3. It is easy to see that the new structure $\mathcal{B}$ is isomorphic to the original $\mathcal{A}$, so $\mathcal{A}\approxeq \mathcal{B}$.
-4. From a many-sorted structure $\mathcal{B}\in \textrm{Conv}_{1}(\textrm{Str}(\textrm{SOL}))$ of the kind mentioned above, we define a SOL structure by an easy make-up transformation; namely, erasing the membership relations and adapting the signature to a second order one. This is just to reverse the transformation done in $\textrm{Conv}_{1}$.
+1. From a many-sorted structure $\mathcal{A}$ of signature $\Sigma ^{\textrm{SOL}}$ which is a model of $\Delta$, we pass to another many-sorted structure $\mathcal{B}$ of the same signature but where universes of sort $\langle 1,\ldots ,1,0\rangle$ are now subsets of $\wp (\mathbf{B}_{1}^{n})$ and $\epsilon _{n}^{\mathcal{B}}$ is *genuine* membership. The new many-sorted structure $\mathcal{B}$ is obtained by defining a function $$H:\textrm{Mod}(\Delta )\rightarrow \textrm{Conv}_{1}(\textrm{Str}(\textrm{SOL}))$$ that follows the information given in $\epsilon _{n}^{\mathcal{A}}$ to build $\mathbf{B}_{\langle 1,\ldots ,1,0\rangle }$, thus $\mathcal{B}=H(\mathcal{A})$. The new structure is basically a general second order structure with the genuine membership relation.[^note-19]
+1. It is easy to see that the new structure $\mathcal{B}$ is isomorphic to the original $\mathcal{A}$, so $\mathcal{A}\approxeq \mathcal{B}$.
+1. From a many-sorted structure $\mathcal{B}\in \textrm{Conv}_{1}(\textrm{Str}(\textrm{SOL}))$ of the kind mentioned above, we define a SOL structure by an easy make-up transformation; namely, erasing the membership relations and adapting the signature to a second order one. This is just to reverse the transformation done in $\textrm{Conv}_{1}$.
 
 The final result of the reverse conversion is just $\textrm{Conv}_{1}^{-1}(H(\mathcal{A}))$ and so we define $\textrm{Conv}_{2}$ accordingly.
 
@@ -784,7 +784,7 @@ The idea for Craig’s 1957 proof of the Interpolation Theorem rests on the comp
 The syntactical formulation of Craig’s interpolation theorem reads as follows: If *φ* and *ψ* are sentences and $\vdash \varphi \rightarrow \psi$, then:
 
 1. $\textrm{Rel}(\varphi )\cap \textrm{Rel}(\psi )\not=\varnothing$ implies that there is an “intermediate” formula *θ* such that $\vdash \varphi \rightarrow \theta$ and $\vdash \theta \rightarrow \psi$ (*θ* is a sentence such that $\textrm{Rel}(\theta )\subseteq \textrm{Rel}(\varphi )\cap \textrm{Rel}(\psi )$) and
-2. $\textrm{Rel}(\varphi )\cap \textrm{Rel}(\psi )=\varnothing$ implies $\vdash \lnot \varphi$ or $\vdash \psi$,
+1. $\textrm{Rel}(\varphi )\cap \textrm{Rel}(\psi )=\varnothing$ implies $\vdash \lnot \varphi$ or $\vdash \psi$,
 
 where $\textrm{Rel}(\alpha)$ is the set of relational symbols in *α*. The intuition behind is as follows: during the process of proving the conditional formula $\varphi \rightarrow \psi$, we make use of what is today known as an “interpolant”, *θ*, a kind of *syllogism middle term* that finally disappears.
 
@@ -832,7 +832,7 @@ Väänänen (2014: 181)[^väänänen-2014] applied sort logic to Foundations of 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-many-sorted" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-many-sorted/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-many-sorted&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-many-sorted/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-many-sorted" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-many-sorted/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-many-sorted&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-many-sorted/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -896,7 +896,7 @@ and a modal generalization rule, if $\vdash \varphi$ then $\vdash \square \varph
 **Modal Characterization Theorem:** The following are equivalent for all first-order formulas $\varphi (x)$ in one free variable $x$:
 
 1. $\varphi (x)$ is invariant under bisimulation.
-2. $\varphi (x)$ is equivalent to the standard translation of a basic modal formula.
+1. $\varphi (x)$ is equivalent to the standard translation of a basic modal formula.
 
 [^note-15]: For a more detailed explanation see Manzano (1996: 263–276)[^manzano-1996].
 
@@ -907,7 +907,7 @@ $$\textrm{Val}_{\mathfrak{F}}\subset \textrm{Val}_{\mathfrak{GS}}\subset \textrm
 as the following examples show:
 
 1. The comprehension axiom belongs to $\textrm{Val}_{\mathfrak{GS}}$ but it is not a valid formula with the semantics of frames.
-2. To put an example of a valid sentence in standard structures that fails in some general structures let us take the sentence $$\pi _{1}\land \pi _{2}\land \pi _{3}\rightarrow \gamma$$ where $\pi _{1}$, $\pi _{2}$ and $\pi _{3}$ are the second-order categorical Peano axioms for arithmetic, and *γ* is the well-known Gödel formula asserting of itself that it is not a theorem of Peano arithmetic.
+1. To put an example of a valid sentence in standard structures that fails in some general structures let us take the sentence $$\pi _{1}\land \pi _{2}\land \pi _{3}\rightarrow \gamma$$ where $\pi _{1}$, $\pi _{2}$ and $\pi _{3}$ are the second-order categorical Peano axioms for arithmetic, and *γ* is the well-known Gödel formula asserting of itself that it is not a theorem of Peano arithmetic.
 
 [^note-17]: For simplicity we keep the notation $\langle\underbrace{ 1,\ldots ,1}_n ,0\rangle$ for sorts in $\textrm{MSL}^{\textrm{SOL}}$, but now we do not require the domain of this sort to be of *n*-ary relations of elements of sort 1.
 

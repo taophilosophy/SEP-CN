@@ -55,8 +55,8 @@ There is a range of ways we might interpret these definitions:
 Color attributes are:
 
 1. attributes of sensations;
-2. attributes presented in sensations;
-3. attributes sensations represent objects as having.
+1. attributes presented in sensations;
+1. attributes sensations represent objects as having.
 
 Several of these ways understanding the definitions leave it open whether physical objects actually have the attributes or not, and whether the attributes (that form part of the representational content of the experiences) might have subjective components.
 
@@ -67,7 +67,7 @@ Finally, we should note that part of the explanation for the resistance to Color
 From our discussion of the scientific tradition on colors, it is clear (enough) that two questions face us:
 
 1. What is the right account of colors-as-we-experience-them? of colors-as-we-see-them? colors-as-we-ordinarily-talk-and-think of them?
-2. Are there such colors?
+1. Are there such colors?
 
 For obvious reasons, these questions present us with what we might call “the Problem of Color Realism”. The discussion also indicates that finding answers may be a little tricky. (We should also note that there are complexities associated with our understanding of *Realism*, that we will need to slide over—see the entry on [realism](../r/realism.md).)
 
@@ -104,10 +104,10 @@ Johnston says that the ordinary concept of color is a “cluster concept”, whi
 Taking canary yellow as an illustrative example, he writes that beliefs with a legitimate title to be included in a core of beliefs about canary yellow include:
 
 1. *Paradigms*. Some of what we take to be paradigms of canary yellow things (e.g., some canaries) are canary yellow.
-2. *Explanation*. The fact of a surface or volume or radiant source being canary yellow sometimes causally explains our visual experience as of canary yellow things.
-3. *Unity*. Thanks to its nature and the nature of the other determinate shades, canary yellow has its own unique place in the network of similarity, difference and exclusion relations exhibited by the whole family of shades.
-4. *Perceptual Availability*. Justified belief about the canary yellowness of external things is available simply on the basis of visual perception. That is, if external things are canary yellow we are justified in believing this just on the basis of visual perception and the beliefs, which typically inform it.
-5. *Revelation*. The intrinsic nature of canary yellow is fully revealed by a standard visual experience as of a canary yellow thing.
+1. *Explanation*. The fact of a surface or volume or radiant source being canary yellow sometimes causally explains our visual experience as of canary yellow things.
+1. *Unity*. Thanks to its nature and the nature of the other determinate shades, canary yellow has its own unique place in the network of similarity, difference and exclusion relations exhibited by the whole family of shades.
+1. *Perceptual Availability*. Justified belief about the canary yellowness of external things is available simply on the basis of visual perception. That is, if external things are canary yellow we are justified in believing this just on the basis of visual perception and the beliefs, which typically inform it.
+1. *Revelation*. The intrinsic nature of canary yellow is fully revealed by a standard visual experience as of a canary yellow thing.
 
 Canary yellow is an example. More generally, for each color property *F*, beliefs that are legitimately included in the core of beliefs concerning *F*, will include the relevant instances of the beliefs (1) to (5). Johnston goes on to argue that in fact there are no properties for which all of these beliefs hold true. Accordingly, “speaking ever so inclusively”, the world is not colored. However, he maintains, “speaking more or less inclusively”, the world is colored, for there are properties which make true enough of these beliefs, so as to deserve to be called colors. Johnston then goes on to defend the view that the closest candidates for the various colors are the dispositional properties, dispositions to look yellow, to look blue, etc. The item in the list that provides most trouble is item (5) the doctrine of Revelation. To drop this from the list, he thinks, is a price worth paying, to preserve that claim that there really are colors.
 
@@ -143,18 +143,18 @@ As we saw above, there are two issues concerning color realism:
 With respect to the first issue, there is deep division between different color realists (as well as between them and eliminativists). Setting out the views of major realists and eliminativists, we have the following major rival categories:
 
 1. Colors are “primitive” properties—simple, *sui generis*, qualitative properties that physical bodies possess or appear to possess: *Primitivism*. It is important to note that *Primitivism* comes in very different forms: *Realist Primitivism* and *Eliminativist Primitivism*
-2. Colors are “hidden” properties of bodies—complex, physical properties that dispose bodies to look blue, pink, yellow, etc.: *Reductive Physicalism*
-3. Colors are perceiver-dependent, dispositional properties—powers to look in distinctive ways to appropriate perceivers, in appropriate circumstances: *Dispositionalism*
-4. Colors are subjective qualities “projected” onto physical objects and light-sources—qualities which visual experiences represent objects as having: *Projectivism*.
-5. Colors are subjective qualities—either qualities presented in experience or qualities of experiences: *Subjectivism*.
-6. Colors are “hybrid” properties: physical and phenomenological.
+1. Colors are “hidden” properties of bodies—complex, physical properties that dispose bodies to look blue, pink, yellow, etc.: *Reductive Physicalism*
+1. Colors are perceiver-dependent, dispositional properties—powers to look in distinctive ways to appropriate perceivers, in appropriate circumstances: *Dispositionalism*
+1. Colors are subjective qualities “projected” onto physical objects and light-sources—qualities which visual experiences represent objects as having: *Projectivism*.
+1. Colors are subjective qualities—either qualities presented in experience or qualities of experiences: *Subjectivism*.
+1. Colors are “hybrid” properties: physical and phenomenological.
 
 Note:
 
 1. Questions can be asked about the framework set out above, which compares different theories. Like many taxonomies, there may well be strong arguments that one or other item comes in different forms which should be acknowledged. For an astute discussion of some of these issues, see Robinson 2020: “Mentalist Approaches to Color”.
-2. Theories in category 3 are relational theories of color. Historically, they have been interpreted in terms of normal/standard observers, and standard viewing conditions. Recently there have developed versions of the theory which relax these requirements.
-3. This taxonomy is a first approximation. Some theorists would hold that there is more than one kind of color: dual referent theorists, e.g., Descartes 1644; D.H. Brown 2006.
-4. Subjectivist theories come in different forms: (i) dualist subjectivism, according to which subjective qualities are irreducible to physical properties; (ii) subjectivist theories which allow the possibility that the subjective qualities are identical to physical properties, e.g., those of the brain. For more detailed discussion of these issues, see Robinson 2020.
+1. Theories in category 3 are relational theories of color. Historically, they have been interpreted in terms of normal/standard observers, and standard viewing conditions. Recently there have developed versions of the theory which relax these requirements.
+1. This taxonomy is a first approximation. Some theorists would hold that there is more than one kind of color: dual referent theorists, e.g., Descartes 1644; D.H. Brown 2006.
+1. Subjectivist theories come in different forms: (i) dualist subjectivism, according to which subjective qualities are irreducible to physical properties; (ii) subjectivist theories which allow the possibility that the subjective qualities are identical to physical properties, e.g., those of the brain. For more detailed discussion of these issues, see Robinson 2020.
 
 For further details, see the supplementary documents:
 
@@ -236,7 +236,7 @@ The claim, here, is that what it is like for something to look red is more simil
 Tye (2000)[^tye-2000] and Byrne and Hilbert (2003), have proposed a solution to this last problem, one that depends on exploiting the opponent-processing model of color vision (see [Supplement: Color Science—Some Complexities](color.color-science-complexities.md)). It is to specify the relevant groups of spectral reflectances, associated with each color, in terms of their capacity to produce suitable responses of the visual system. The proposal, by Byrne and Hilbert, has two parts:
 
 1. color experience are characterized as having a certain representational content: they represent objects as having what Byrne and Hilbert call “hue magnitudes”;
-2. the hue-magnitudes are explained in terms of being certain physical properties, i.e., reflectance-types.
+1. the hue-magnitudes are explained in terms of being certain physical properties, i.e., reflectance-types.
 
 Over-simplifying, the physical properties contribute to the representational content of experiences by virtue of stimulating respective types of cones in such a way as to ground the judgements concerning the hues—both unique and binary. As they argue, if we can give the right account of how the magnitudes contribute to the representational content, then we can explain the similarity relations among the hues and the binary/unique distinction, in terms of the content of color experience. On their proposal, the representational content of color experience has an underlying complexity. This proposal, in turn, has been subject to criticism from several authors, e.g., Hardin (2003)[^hardin-2003], Pautz (2006, 2020)[^pautz-2006][^pautz-2020], Maund (2011)[^maund-2011], and Allen (2015, 2016)[^allen-2015][^allen-2016]. Allen presents a clear and sympathetic reading of the hue-magnitude proposal, although he thinks it does not work.
 
@@ -301,7 +301,7 @@ The reference that has just been made to the evolutionary development of color v
 Simplifying, Color Subjectivism can take either of two forms:
 
 1. As part of a Dual Referent theory: there are two different types of context in which color terms apply, one in which the color terms apply to a subjective quality; one in which the terms are intended to apply to some property possessed by material objects, lights, illumination, etc. (see D.H. Brown 2006)[^brown-2006]. Adopting this theory is compatible with either realist or eliminativist accounts of objective colors (colors attributed to material objects, volumes, illumination, etc.). Hardin would seem to hold the eliminativist version of this theory (though he does not explicitly address the question).
-2. As playing an explanatory role in explaining how our color concepts take the form that they do. One version of this alternative is the theory defended by C. Peacocke (1984)[^peacocke-1984]. Another version is one in which subjective qualities form part of a Projectivist theory of visual experiences. On one version of this account, there are subjective qualities which our visual system attributes to material objects and lights, etc. These subjective qualities are qualities which belong to (are intrinsic to) the visual experience. They are sometimes marked as being the properties blue\*, red\*, yellow\*, orange\*, etc. Again, this theory is compatible with either realist or eliminativist views of objective colors. (Arguably, the famous color physicists—Descartes, Newton, Young, Maxwell, etc.—held eliminativist versions of this theory. So do Boghossian & Velleman 1989)[^boghossian-1989]. A comprehensive discussion of these issues is presented in Robinson (2020)[^robinson-2020] and D.H. Brown 2010. Projectivism is set out and defended in Boghossian and Velleman 1989 [1997], W. Wright 2003, Averill 2005.
+1. As playing an explanatory role in explaining how our color concepts take the form that they do. One version of this alternative is the theory defended by C. Peacocke (1984)[^peacocke-1984]. Another version is one in which subjective qualities form part of a Projectivist theory of visual experiences. On one version of this account, there are subjective qualities which our visual system attributes to material objects and lights, etc. These subjective qualities are qualities which belong to (are intrinsic to) the visual experience. They are sometimes marked as being the properties blue\*, red\*, yellow\*, orange\*, etc. Again, this theory is compatible with either realist or eliminativist views of objective colors. (Arguably, the famous color physicists—Descartes, Newton, Young, Maxwell, etc.—held eliminativist versions of this theory. So do Boghossian & Velleman 1989)[^boghossian-1989]. A comprehensive discussion of these issues is presented in Robinson (2020)[^robinson-2020] and D.H. Brown 2010. Projectivism is set out and defended in Boghossian and Velleman 1989 [1997], W. Wright 2003, Averill 2005.
 
 One of the interesting topics that involve Color Subjectivism concerns the relation, if any, between colors and shapes. Reflection on our experiences of color would seem to suggest that we should accept the following principle about the modal relations between shape and color:
 
@@ -348,7 +348,7 @@ The more pressing problem, however, for Color Dispositionalism is whether it can
 Levin 2000 has provided a powerful reply, on behalf of the dispositionalist, to McGinn’s argument. Her challenge is complex, highlighting the assumptions that underpin McGinn’s criticism (and has a detailed discussion of the relevance of the doctrine of Revelation). An important question seems to remain, however. In McGinn’s formulation of the phenomenological problem, there are two distinct claims, each of which is crucial:
 
 1. Colors do not look like the sorts of dispositional properties they would have to be if the dispositional thesis were correct: “Colors turn out not to look the way they are said dispositionally to be”.
-2. Colors look like non-dispositional properties: when we see an object as red we see it as having a simple, monadic, local property of the object’s surface.
+1. Colors look like non-dispositional properties: when we see an object as red we see it as having a simple, monadic, local property of the object’s surface.
 
 The second claim is expanded as follows:
 
@@ -414,7 +414,7 @@ Another important recent contributions to the philosophy of color is the book by
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=color" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/color/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=color&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/color/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=color" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/color/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=color&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/color/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -147,7 +147,7 @@ Entrenchment-based contraction has been shown to coincide exactly with transitiv
 Recovery is the most debated postulate of belief change. It is easy to find examples that seem to validate Recovery. A person who first loses and then regains her belief that she has a dollar in her pocket seems to return to her previous state of belief. However, other examples can also be presented, in which Recovery yields implausible results. The following are two of the examples that have been offered to show that Recovery does not hold in general:
 
 1. I have read in a book about Cleopatra that she had both a son and a daughter. My set of beliefs therefore contains both $p$ and $q$, where $p$ denotes that Cleopatra had a son and $q$ that she had a daughter. I then learn from a knowledgeable friend that the book is in fact a historical novel. After that I contract $p\vee q$ from my set of beliefs, i.e., I do not any longer believe that Cleopatra had a child. Soon after that, however, I learn from a reliable source that Cleopatra had a child. It seems perfectly reasonable for me to then add $p\vee q$ to my set of beliefs without also reintroducing either $p$ or $q$. This contradicts Recovery.
-2. I previously entertained the two beliefs “George is a criminal” $(p)$ and “George is a mass murderer” $(q)$. When I received information that induced me to give up the first of these beliefs $(p)$, the second $(q)$ had to go as well (since $p$ would otherwise follow from $q)$. I then received new information that made me accept the belief “George is a shoplifter” $(r)$. The resulting new belief set is the expansion of $K\div p$ by $r$, $(K\div p)+r$. Since $p$ follows from $r$, $(K\div p)+p$ is a subset of $(K\div p)+r$. By recovery, $(K\div p)+p$ includes $q$, from which follows that $(K\div p)+r$ includes $q$. Thus, since I previously believed George to be a mass murderer, it follows from Recovery that I cannot after that believe him to be a shoplifter without believing him to be a mass murderer.
+1. I previously entertained the two beliefs “George is a criminal” $(p)$ and “George is a mass murderer” $(q)$. When I received information that induced me to give up the first of these beliefs $(p)$, the second $(q)$ had to go as well (since $p$ would otherwise follow from $q)$. I then received new information that made me accept the belief “George is a shoplifter” $(r)$. The resulting new belief set is the expansion of $K\div p$ by $r$, $(K\div p)+r$. Since $p$ follows from $r$, $(K\div p)+p$ is a subset of $(K\div p)+r$. By recovery, $(K\div p)+p$ includes $q$, from which follows that $(K\div p)+r$ includes $q$. Thus, since I previously believed George to be a mass murderer, it follows from Recovery that I cannot after that believe him to be a shoplifter without believing him to be a mass murderer.
 
 Due to the problematic nature of this postulate, it should be interesting to find intuitively less controversial postulates that prevent unnecessary losses in contraction. The following is an attempt to do that:
 
@@ -222,7 +222,7 @@ If $[K]$ and $[p]$ do not intersect, then the outcome of the revision must be so
 The outcome of revising $[K]$ by $[p]$ is a subset of $[p]$ that is
 
 1. non-empty if $[p]$ is non-empty
-2. equal to $[K]\cap[p]$ if $[K]\cap[p]$ is non-empty
+1. equal to $[K]\cap[p]$ if $[K]\cap[p]$ is non-empty
 
 This simple rule for revision can be shown to *correspond exactly to partial meet revision*.
 
@@ -239,7 +239,7 @@ Possible world models can also be used for contraction. In contraction, a restri
 The outcome of contracting $[K]$ by $[p]$ is the union of $[K]$ and a subset of $[\neg p]$ that is
 
 1. non-empty if $[\neg p]$ is non-empty
-2. equal to $[K]\cap[\neg p]$ if $[K]\cap[\neg p]$ is non-empty
+1. equal to $[K]\cap[\neg p]$ if $[K]\cap[\neg p]$ is non-empty
 
 Belief-contravening contraction is illustrated in *Diagram 3*. Contraction performed according to this rule can be shown to *correspond exactly to partial meet contraction*. Furthermore, the special case when the whole of $[\neg p]$ is added to $[K]$ *corresponds exactly to full meet contraction*. The other extreme case, when only one element of $[\neg p]$ (a “point” on the surface) is added to $[K]$ *corresponds exactly to maxichoice contraction*. Thus, in maxichoice contraction by $p$ only one possible way in which $p$ can be false $(\neg p$ can be true) is added.
 
@@ -356,7 +356,7 @@ In *semi-revision*, an input sentence $p$ that contradicts previous beliefs is a
 One way to construct semi-revision on a belief base $A$ is to let it consist of two suboperations:
 
 1. Expand $A$ by $p$.
-2. Restore consistency by giving up either $p$ or some original belief(s).
+1. Restore consistency by giving up either $p$ or some original belief(s).
 
 This amounts to defining semi-revision in terms of expansion and consolidation. The outcome $A?p$ of semi-revision of $A$ by $p$ is defined as follows:
 
@@ -365,7 +365,7 @@ $$ A?p = (A +' p)! $$
 This construction cannot be used for belief sets. Since all inconsistent belief sets are identical, an operation ? such that $K?p = (K+p)!$ will have the extremely implausible property that if $\neg p_1 \in K_1$ and $\neg p_2 \in K_2$, then $K_1 ?p_1 = K_2 ?p_2$. However, other ways to perform semirevision on belief sets have been proposed, in particular the following two-step process:
 
 1. Decide whether the input $p$ should be accepted or rejected.
-2. If $p$ was accepted, revise by $p$.
+1. If $p$ was accepted, revise by $p$.
 
 A simple way to apply this recipe is David Makinson’s (1997)[^makinson-1997] *screened revision*, in which there is a set $X$ of potential core beliefs that are immune to revision. The belief set $K$ should be revised by the input sentence $p$ if $p$ is consistent with the set $X\cap K$ of actual core beliefs, otherwise not. The second step of screened revision is a revision of $K$ by $p$, but with the restriction that no element of $X\cap K$ is allowed to be removed.
 
@@ -541,7 +541,7 @@ $$ \begin{align} [\div p]q \quad & q \text{ holds after contraction by } p \\ [*
 
 The combination of these two elements, belief operators and dynamic operators, results in a framework that differs from AGM in important ways (Leitgeb and Segerberg 2007, 169)[^leitgeb-2007].
 
-Largely similar systems have been developed under the name of Dynamic Epistemic Logic, DEL (Plaza 1989; Baltag et al. 1998; van Ditmarsch et al. 2007; see the entry on [dynamic-epistemic logic](../d/dynamic-epistemic.md)). A major difference between DDL and DEL is that the latter has mostly been studied in multiagent contexts. The most studied dynamics is that of the public announcement of some sentence (van Ditmarsch et al. 2007)[^ditmarsch-2007].
+Largely similar systems have been developed under the name of Dynamic Epistemic Logic, DEL (Plaza 1989; Baltag et al. 1998; van Ditmarsch et al. 2007; see the entry on [dynamic-epistemic logic](../d/dynamic-epistemic.md))[^baltag-1998][^plaza-1989][^ditmarsch-2007]. A major difference between DDL and DEL is that the latter has mostly been studied in multiagent contexts. The most studied dynamics is that of the public announcement of some sentence (van Ditmarsch et al. 2007)[^ditmarsch-2007].
 
 ### 9.3 Descriptor revision
 
@@ -615,7 +615,7 @@ Citations annotated in smaller text refer to books or articles that are recommen
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-belief-revision" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-belief-revision/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-belief-revision&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-belief-revision/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-belief-revision" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-belief-revision/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-belief-revision&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-belief-revision/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

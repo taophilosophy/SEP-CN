@@ -266,7 +266,7 @@ Harman and Street have advanced explanatory challenges to moral properties that 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-explanation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematics-explanation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematics-explanation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematics-explanation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mathematics-explanation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/mathematics-explanation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=mathematics-explanation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/mathematics-explanation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -413,7 +413,7 @@ Harman and Street have advanced explanatory challenges to moral properties that 
 
 [^detlefsen-1988]: Detlefsen, M., 1988, “Fregean Hierarchies and Mathematical Explanation”, *International Studies in the Philosophy of Science*, 3: 97–116.
 
-[^detlefsen-2011]: Detlefsen, M., and Arana, A., 2011, “Purity of Methods”, *Philosophers’ Imprint*, 11(2): 1–20, published online: [<http://hdl.handle.net/2027/spo.3521354.0011.002](http://hdl.handle.net/2027/spo.3521354.0011.002)>
+[^detlefsen-2011]: Detlefsen, M., and Arana, A., 2011, “Purity of Methods”, *Philosophers’ Imprint*, 11(2): 1–20, published online: [http://hdl.handle.net/2027/spo.3521354.0011.002](http://hdl.handle.net/2027/spo.3521354.0011.002)
 
 [^dorato-2017]: Dorato, M., 2017, “Dynamical versus Structural Explanations in Scientific Revolutions”, *Synthese*, 194(7): 2307–2327.
 

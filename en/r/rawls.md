@@ -113,8 +113,8 @@ The three most fundamental ideas that Rawls finds in the public political cultur
 Because there are many reasonable interpretations of “free,” “equal” and “fair,” there will be many liberal political conceptions of justice. Since all the members of this family interpret the same three fundamental ideas, however, all liberal political conceptions of justice will share certain basic features:
 
 1. A liberal political conception of justice will ascribe to all citizens familiar individual rights and liberties, such as rights of free expression, liberty of conscience, and free choice of occupation;
-2. A political conception will give special priority to these rights and liberties, especially over demands to further the general good (e.g., to increase national wealth) or perfectionist values (e.g., to promote a particular view of human flourishing);
-3. A political conception will assure for all citizens sufficient all-purpose means to make effective use of their freedoms.
+1. A political conception will give special priority to these rights and liberties, especially over demands to further the general good (e.g., to increase national wealth) or perfectionist values (e.g., to promote a particular view of human flourishing);
+1. A political conception will assure for all citizens sufficient all-purpose means to make effective use of their freedoms.
 
 These abstract features must, Rawls says, be realized in certain kinds of institutions. He mentions several demands that all liberal conceptions of justice will make on institutions: a decent distribution of income and wealth; fair opportunities for all citizens, especially in education and training; government as the employer of last resort; basic health care for all citizens; and public financing of elections.
 
@@ -198,8 +198,9 @@ These guiding ideas of justice as fairness are given institutional form by its t
 >
 > **Second Principle**: Social and economic inequalities are to satisfy two conditions:
 >
+>
 > 1. They are to be attached to offices and positions open to all under conditions of *fair equality of opportunity*;
-> 2. They are to be to the greatest benefit of the least-advantaged members of society (the *difference principle*) (*JF*, 42–43).
+> 1. They are to be to the greatest benefit of the least-advantaged members of society (the *difference principle*) (*JF*, 42–43).
 
 The first principle of equal basic liberties is to be embodied in the political constitution, while the second principle applies primarily to laws governing economic institutions. Fulfillment of the first principle takes priority over fulfillment of the second principle, and within the second principle fair equality of opportunity takes priority over the difference principle.
 
@@ -367,13 +368,13 @@ Much of Rawls’s presentation of the law of peoples parallels the presentations
 Rawls puts forward eight principles for ordering the international basic structure:
 
 1. Peoples are free and independent, and their freedom and independence are to be respected by other peoples.
-2. Peoples are to observe treaties and undertakings.
-3. Peoples are equal and are parties to the agreements that bind them.
-4. Peoples are to observe the duty of nonintervention (except to address grave violations of human rights).
-5. Peoples have a right of self-defense, but no right to instigate war for reasons other than self-defense.
-6. Peoples are to honor human rights.
-7. Peoples are to observe certain specified restrictions in the conduct of war.
-8. Peoples have a duty to assist other peoples living under unfavorable conditions that prevent their having a just or decent political and social regime (*LP*, 37).
+1. Peoples are to observe treaties and undertakings.
+1. Peoples are equal and are parties to the agreements that bind them.
+1. Peoples are to observe the duty of nonintervention (except to address grave violations of human rights).
+1. Peoples have a right of self-defense, but no right to instigate war for reasons other than self-defense.
+1. Peoples are to honor human rights.
+1. Peoples are to observe certain specified restrictions in the conduct of war.
+1. Peoples have a duty to assist other peoples living under unfavorable conditions that prevent their having a just or decent political and social regime (*LP*, 37).
 
 All of these principles, with the exception of the last one, are familiar from contemporary international law (though Rawls’s list of human rights for principles 4 and 6 is shorter than the list in international law). Rawls also leaves room for his law of peoples to accommodate various organizations that may help societies to increase their political and economic coordination, such as idealized versions of a United Nations, a World Trade Organization, and a World Bank.
 
@@ -487,7 +488,7 @@ Rawls’s work continues to inspire reflections on issues of contemporary intere
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rawls" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rawls/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rawls&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rawls/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=rawls" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/rawls/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=rawls&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/rawls/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -18,7 +18,7 @@ In *decisions under uncertainty*, nothing more is given—in particular, the age
 
 **Example**. A magician will toss a coin. You know nothing about the coin—it might be a normal coin, it might be two-headed, it might be two-tailed, and it might be biased to any degree. Suppose that in this state of complete ignorance about the coin, you do not assign any probability whatsoever to its landing heads. Suppose that you can either bet on heads or on tails; it costs nothing to bet, and you will win \$1 if you bet correctly. But I will pay you an extra \$1 if you bet on heads (I especially like bets on heads). Your possible total pay-offs are given by this decision table:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>Coin lands heads</em></strong></td> <td><strong><em>Coin lands tails</em></strong></td> </tr> <tr> <td><strong><em>Bet on heads</em></strong></td> <td>2</td> <td>1</td> </tr> <tr> <td><strong><em>Bet on tails</em></strong></td> <td>0</td> <td>1</td> </tr> </tbody> </table>
+<table class="all-rules cell-center cellpad-med-dense centered vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>Coin lands heads</em></strong></td> <td><strong><em>Coin lands tails</em></strong></td> </tr> <tr> <td><strong><em>Bet on heads</em></strong></td> <td>2</td> <td>1</td> </tr> <tr> <td><strong><em>Bet on tails</em></strong></td> <td>0</td> <td>1</td> </tr> </tbody> </table>
 
 Betting on heads superdominates betting on tails. The worst outcome associated with betting on heads (which pays \$1)  is at least as good as the best outcome associated with betting on tails (which pays \$1); and if the coin lands heads, the outcome associated with betting on heads pays *more* than that associated with tails (\$2 > \$0). Moreover, it seems clear that you should bet on heads.
 
@@ -26,13 +26,13 @@ In *decisions under risk*, the agent assigns subjective probabilities to the var
 
 **Example**. Suppose that the utility of money is linear in number of dollars: you value money at exactly its face value. Suppose now that you know that a *fair* coin will be tossed, and so you assign probability 1/2 to heads and 1/2 to tails. It costs a dollar to play the following game. If the coin lands heads, you will win \$3; if it lands tails, you will get nothing.  (Including the initial cost of playing, the total possible payoffs are \$1 less than these respective amounts.) Should you play? Here is the decision table:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>Coin lands heads</em></strong></td> <td><strong><em>Coin lands tails</em></strong></td> </tr> <tr> <td><strong><em>Play</em></strong></td> <td>2</td> <td>&ndash;1</td> </tr> <tr> <td><strong><em>Do not play</em></strong></td> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="all-rules cell-center cellpad-med-dense centered vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>Coin lands heads</em></strong></td> <td><strong><em>Coin lands tails</em></strong></td> </tr> <tr> <td><strong><em>Play</em></strong></td> <td>2</td> <td>&ndash;1</td> </tr> <tr> <td><strong><em>Do not play</em></strong></td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
 The expectation of playing is (2 x 1/2)  + (–1 x 1/2) = 1/2. This exceeds the expectation of not playing—namely 0—so you should play.
 
 And now suppose that the payoff if the coin lands heads is reduced by \$1, so that the decision table becomes:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>Coin lands heads</em></strong></td> <td><strong><em>Coin lands tails</em></strong></td> </tr> <tr> <td><strong><em>Play</em></strong></td> <td>1</td> <td>&ndash;1</td> </tr> <tr> <td><strong><em>Do not play</em></strong></td> <td>0</td> <td>0</td> </tr> </tbody> </table>
+<table class="all-rules cell-center cellpad-med-dense centered vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>Coin lands heads</em></strong></td> <td><strong><em>Coin lands tails</em></strong></td> </tr> <tr> <td><strong><em>Play</em></strong></td> <td>1</td> <td>&ndash;1</td> </tr> <tr> <td><strong><em>Do not play</em></strong></td> <td>0</td> <td>0</td> </tr> </tbody> </table>
 
 Then consistent with decision theory, you could either play or not, for either way your expectation would be 0.
 
@@ -50,7 +50,7 @@ There are exegetical problems already here, partly because Pascal appears to con
 
 Following McClennen 1994, Pascal’s argument seems to be best captured as presenting the following decision table:
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>God exists</em></strong></td> <td><strong><em>God does not exist</em></strong></td> </tr> <tr> <td><strong><em>Wager for God</em></strong></td> <td>Gain all</td> <td>Status quo</td> </tr> <tr> <td><strong><em>Wager against God</em></strong></td> <td>Misery</td> <td>Status quo</td> </tr> </tbody> </table>
+<table class="all-rules cell-center cellpad-med-dense centered vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>God exists</em></strong></td> <td><strong><em>God does not exist</em></strong></td> </tr> <tr> <td><strong><em>Wager for God</em></strong></td> <td>Gain all</td> <td>Status quo</td> </tr> <tr> <td><strong><em>Wager against God</em></strong></td> <td>Misery</td> <td>Status quo</td> </tr> </tbody> </table>
 
 Wagering for God superdominates wagering against God: the worst outcome associated with wagering for God (status quo) is at least as good as the best outcome associated with wagering against God (status quo); and if God exists, the result of wagering for God is strictly better than the result of wagering against God. (The fact that the result is *much* better does not matter yet.) Pascal draws the conclusion at this point that you should wager for God.
 
@@ -101,10 +101,11 @@ Let us now gather together all of these points into a single argument. We can th
 1. Either God exists or God does not exist, and you can either wager for God or wager against God. The utilities of the relevant possible outcomes are as follows, where $f_1, f_2$, and $f_3$ are numbers whose values are not specified beyond the requirement that they be finite:
 
    <table class="all-rules cell-center cellpad-med-dense centered vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>God exists</em></strong></td> <td><strong><em>God does not exist</em></strong></td> </tr> <tr> <td><strong><em>Wager for God</em></strong></td> <td>$\infty$</td> <td>$f_1$</td> </tr> <tr> <td><strong><em>Wager against God</em></strong></td> <td>$f_2$</td> <td>$f_3$</td> </tr> </tbody> </table>
-2. Rationality requires the probability that you assign to God existing to be positive (and finite).
-3. Rationality requires you to perform the act of maximum expected utility (when there is one).
-4. Conclusion 1. Rationality requires you to wager for God.
-5. Conclusion 2. You should wager for God.
+
+1. Rationality requires the probability that you assign to God existing to be positive (and finite).
+1. Rationality requires you to perform the act of maximum expected utility (when there is one).
+1. Conclusion 1. Rationality requires you to wager for God.
+1. Conclusion 2. You should wager for God.
 
 We have a decision under risk, with probabilities assigned to the ways the world could be, and utilities assigned to the outcomes. In particular, we represent the infinite utility associated with salvation as ‘$\infty$’. We assume that the real line is extended to include the element ‘$\infty$’, and that the basic arithmetical operations are extended as follows:
 
@@ -188,7 +189,7 @@ Monton 2011 defends Pascal’s Wager against this line of objection. He argues t
 
 There is a further twist on the mixed strategies objection. To repeat, the objection’s upshot is that even granting Pascal all his premises, still wagering for God is not rationally required. But we have seen numerous reasons *not* to grant all his premises. Very well then; let’s not. Indeed, let’s suppose that you give *tiny probability p* to them all being true, where $p$ is positive and finite. So you assign probability $p$ to your decision problem being exactly as Pascal claims it to be. But if it is, according to the mixed strategies objection, all hell breaks loose. Yet again, $p$ multiplied by infinity gives infinity. Hence, it seems that each action that gets infinite expected utility according to Pascal similarly gets infinite expected utility according to *you*; but by the previous reasoning, that is anything you might do. The full force of the objection that hit Pascal now hits you too. There are some subtleties that we have elided over; for example, if you also assign positive and finite probability to a source of *negative* infinite utility, then the expected utilities instead become $\infty$ – $\infty$, which is undefined. But that is just another way for all hell to break loose for you: in that case, you cannot evaluate the choiceworthiness of your possible actions at all. Either way, you face decision-theoretic paralysis. We might call this *Pascal’s Revenge*. See Hájek (2015)[^hájek-2015] for more discussion.
 
-Jackson and Rogers (2019), developing points in Jackson (2016)[^jackson-2016], argue that the mixed-strategies objection is a “structural, but not substantive” (61) objection to Pascal's Wager. They provide cases in which it is clearly rational to prefer one infinite good to another. They suggest a reformulation of how prospects of infinite rewards should be compared. (This also provides a response to the many Gods objection.) Hájek (2003 and especially 2018) offers many valid reformulations of the Wager with more nuanced representations of the utility of salvation, such that the lower the probability of wagering for God, the lower the expected utility. See [footnote 11](notes.html#note-11) for further discussion.
+Jackson and Rogers (2019), developing points in Jackson (2016)[^jackson-2016], argue that the mixed-strategies objection is a “structural, but not substantive” (61) objection to Pascal's Wager. They provide cases in which it is clearly rational to prefer one infinite good to another. They suggest a reformulation of how prospects of infinite rewards should be compared. (This also provides a response to the many Gods objection.) Hájek (2003 and especially 2018) offers many valid reformulations of the Wager with more nuanced representations of the utility of salvation, such that the lower the probability of wagering for God, the lower the expected utility. See [^note-11] for further discussion.
 
 ### 5.5 Moral Objections to Wagering for God
 
@@ -206,7 +207,7 @@ We have concluded our discussion of what is traditionally known as “Pascal’s
 
 This passage makes two further striking claims regarding wagering for God: you will “gain in this life”, and “you have wagered for something certain”. The decision table can be presented as follows (with the outcomes ranked):
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>God exists</em></strong></td> <td><strong><em>God does not exist</em></strong></td> </tr> <tr> <td><strong><em>Wager for God</em></strong></td> <td> <p> Gain all</p> <p> (Best)</p> </td> <td> <p> Gain in earthly life</p> <p> (Second best)</p> </td> </tr> <tr> <td><strong><em>Wager against God</em></strong></td> <td> <p> Misery</p> <p> (Worst)</p> </td> <td> <p> Earthly life</p> <p> (Third best)</p> </td> </tr> </tbody> </table>
+<table class="all-rules cell-center cellpad-med-dense centered vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><strong><em>God exists</em></strong></td> <td><strong><em>God does not exist</em></strong></td> </tr> <tr> <td><strong><em>Wager for God</em></strong></td> <td> <p> Gain all</p> <p> (Best)</p> </td> <td> <p> Gain in earthly life</p> <p> (Second best)</p> </td> </tr> <tr> <td><strong><em>Wager against God</em></strong></td> <td> <p> Misery</p> <p> (Worst)</p> </td> <td> <p> Earthly life</p> <p> (Third best)</p> </td> </tr> </tbody> </table>
 
 This is again a decision under uncertainty (in our technical sense)—it involves no considerations of probability. Indeed, “the wager” dissolves, twice over: utilities alone definitively settle that you should wager for God, and in any case it is not really a gamble at all, since your gain is certain! (That is my understanding of “you have wagered for something certain”; it is not God's existence itself that is “certain”.) The worst outcome associated with wagering for God (gain in earthly life) is *strictly better* than the best outcome associated with wagering against God (earthly life). It follows immediately that you should wager for God. Hájek (2018)[^hájek-2018] calls this an argument from *superduperdominance*. This is a valid argument for wagering for God, even if we allow that God's existence might be impossible.
 
@@ -242,7 +243,7 @@ Pascal’s Wager is a watershed in the philosophy of religion. As we have seen, 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pascal-wager" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pascal-wager/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pascal-wager&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pascal-wager/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pascal-wager" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pascal-wager/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pascal-wager&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pascal-wager/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

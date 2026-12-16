@@ -145,13 +145,13 @@ This definition states that *a* knows *φ* in world *w* if, and only if, *φ* is
 So, where does that leave Zoe? First off, the definition allows us to evaluate her knowledge in each of the worlds, but seeing as $w_{2}$ is the actual world, it is the world of interest. Let *a* denote Zoe, here are some examples of what we can say about Zoe’s knowledge in $w_{2}$:
 
 1. $w_{2}\vDash K_{a}p$. Zoe knows that the hen is in the yard as all the worlds indistinguishable from $w_{2}$ that would be $w_{1}$ and $w_{2}$ make *p* true.
-2. $w_{2}\vDash\neg K_{a}q$. Zoe does not know the dog is in the yard, as one of the indistinguishable worlds in fact $w_{2}$ itself makes *q* false.
-3. $w_{2}\vDash K_{a}K_{a}p$. Zoe knows that she knows *p* because
-4. $w_{2}\vDash K_{a}p$ (cf. 1.) and
-5. $w_{1}\vDash K_{a}p$.
-6. $w_{2}\vDash K_{a}\neg K_{a}q$. Zoe knows that she does not know *q* because
-7. $w_{2}\vDash\neg K_{a}q$ (cf. 2.) and
-8. $w_{1}\vDash\neg K_{a}q$.
+1. $w_{2}\vDash\neg K_{a}q$. Zoe does not know the dog is in the yard, as one of the indistinguishable worlds in fact $w_{2}$ itself makes *q* false.
+1. $w_{2}\vDash K_{a}K_{a}p$. Zoe knows that she knows *p* because
+1. $w_{2}\vDash K_{a}p$ (cf. 1.) and
+1. $w_{1}\vDash K_{a}p$.
+1. $w_{2}\vDash K_{a}\neg K_{a}q$. Zoe knows that she does not know *q* because
+1. $w_{2}\vDash\neg K_{a}q$ (cf. 2.) and
+1. $w_{1}\vDash\neg K_{a}q$.
 
 We could say a lot more about Zoe’s knowledge: every formula of the epistemic language without belief operators may be evaluated in the model. It thus represents all Zoe’s higher-order information about her own knowledge of which points 3. and 4. are the first examples.
 
@@ -160,7 +160,7 @@ One last ingredient is required before we can state the indistinguishability int
 **Definition:** A binary relation $R\subseteq W\times W$ is
 
 1. ***reflexive*** iff for all $w\in W,wRw$,
-2. ***symmetric*** iff for all $w,w'\in W,$ if $wRw'$, then $w'Rw$.
+1. ***symmetric*** iff for all $w,w'\in W,$ if $wRw'$, then $w'Rw$.
 
 The missing ingredient is then the relational property of *transitivity*. ‘Shorter than’ is an example of a transitive relation: Let *x* be shorter than *y*, and let *y* be shorter than *z*. Then *x* must be shorter than *z*. So, given $w_{1},w_{2}$ and $w_{3}$, if the relation *R* holds between $w_{1}$ and $w_{2}$ and between $w_{2}$ and $w_{3}$, then the arrow between $w_{1}$ and $w_{3}$ is the consequence of requiring the relation to be transitive:
 
@@ -246,9 +246,9 @@ In lieu of epistemological intuitions, we could discuss a concept of knowledge b
 **Definition:** Let $\Lambda\subseteq\mathcal{L}_{K}$ be a set of modal formulas. Then $\Lambda$ is a ***normal modal logic*** iff $\Lambda$ satisfies all of the following:
 
 1. $\Lambda$ contains all modal instances of the classical propositional tautologies.
-2. $\Lambda$ contains all modal instances of K.
-3. $\Lambda$ is closed under *modus ponens*: If $\varphi\in\Lambda$ and $\varphi\rightarrow\psi\in\Lambda$, then $\psi\in\Lambda$.
-4. $\Lambda$ is closed under *generalization* (a.k.a. *necessitation*): If $\varphi\in\Lambda$, then $K_{a}\varphi\in\Lambda$.
+1. $\Lambda$ contains all modal instances of K.
+1. $\Lambda$ is closed under *modus ponens*: If $\varphi\in\Lambda$ and $\varphi\rightarrow\psi\in\Lambda$, then $\psi\in\Lambda$.
+1. $\Lambda$ is closed under *generalization* (a.k.a. *necessitation*): If $\varphi\in\Lambda$, then $K_{a}\varphi\in\Lambda$.
 
 There is a unique *smallest* normal modal logic (given the set *Atom*)that which contains exactly what is required by the definition and *nothing more*. It is often called the ***minimal normal modal logic*** and is denoted by the boldface **K** (not to be confused with the non-boldface K denoting the schema).
 
@@ -577,7 +577,7 @@ Hintikka’s first reaction to what came to be called the problem of logical omn
 
 Hintikka’s early epistemic logic can be understood as a way of reasoning about what is implicit in an agent’s knowledge even in cases where the agent itself is unable to determine what is implicit. Such an approach risks being excessively idealized and its relevance for understanding human epistemic circumstances can be challenged on these grounds.
 
-Few philosophers were satisfied with Hintikka’s attempt to revise our ordinary use of the term “consistent” as he presented it in *Knowledge and Belief*. However, he and others soon provided more popular ways of dealing with logical omniscience. In the 1970s responses to the problem of logical omniscience introduced semantical entities that explain why the agent appears to be, but in fact is not really guilty of logical omniscience. Hintikka (1978)[^hintikka-1978] called these entities “impossible possible worlds” (see also the entry on [impossible worlds](../i/impossible-worlds.md) and Jago 2014). The basic idea is that an agent may mistakenly count among the worlds consistent with its knowledge, some worlds containing logical contradictions. The mistake is simply a product of the agent’s limited resources; the agent may not be in a position to detect the contradiction and may erroneously count them as genuine possibilities. In some respects, this approach can be understood as an extension of the aforementioned response to logical omniscience that Hintikka had already outlined in *Knowledge and Belief.*
+Few philosophers were satisfied with Hintikka’s attempt to revise our ordinary use of the term “consistent” as he presented it in *Knowledge and Belief*. However, he and others soon provided more popular ways of dealing with logical omniscience. In the 1970s responses to the problem of logical omniscience introduced semantical entities that explain why the agent appears to be, but in fact is not really guilty of logical omniscience. Hintikka (1978)[^hintikka-1978] called these entities “impossible possible worlds” (see also the entry on [impossible worlds](../i/impossible-worlds.md) and Jago 2014)[^jago-2014]. The basic idea is that an agent may mistakenly count among the worlds consistent with its knowledge, some worlds containing logical contradictions. The mistake is simply a product of the agent’s limited resources; the agent may not be in a position to detect the contradiction and may erroneously count them as genuine possibilities. In some respects, this approach can be understood as an extension of the aforementioned response to logical omniscience that Hintikka had already outlined in *Knowledge and Belief.*
 
 In the same spirit, entities called “seemingly possible” worlds are introduced by Rantala (1975)[^rantala-1975] in his urn-model analysis of logical omniscience. Allowing impossible possible worlds or seemingly possible worlds in which the semantic valuation of the formulas is arbitrary to a certain extent provides a way of making the appearance of logical omniscience less threatening. After all, on any realistic account of epistemic agency, the agent is likely to consider (albeit inadvertently) worlds in which the laws of logic do not hold. Since no real epistemic principles hold broadly enough to encompass impossible and seemingly possible worlds, some conditions must be applied to epistemic models such that they cohere with epistemic principles (for criticism of this approach see Jago 2007: 336–337)[^jago-2007].
 
@@ -591,7 +591,7 @@ Debates about the various kinds of idealization involved in epistemic logic are 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -177,10 +177,10 @@ But that is not what al-Abharī and al-Kātibī do. Instead, they try to leverag
 They then use this to identify a fallacy in the second argument—the argument that the falsehood of the Liar implies that it is both true and false. This argument, they say, requires a fallacious inference from the negation of a conjunction to the negation of one of its conjuncts. So, something like this:
 
 1. The Liar is false. (Assumption)
-2. If so, it is not both true and false. (From (1), by the principle defended above)
-3. If so, it is not false (A fallacious inference from (2))
-4. If so, it is true.
-5. If so, it is both true and false.
+1. If so, it is not both true and false. (From (1), by the principle defended above)
+1. If so, it is not false (A fallacious inference from (2))
+1. If so, it is true.
+1. If so, it is both true and false.
 
 There are at least two problems with this suggestion.
 
@@ -189,8 +189,8 @@ First, while inferring the negation of a conjunct from the negation of a conjunc
 Second, the analysis does nothing to prove that every argument from false to true must proceed in this formally fallacious way. Here, for example, is another argument from false to true:
 
 1. The Liar is false. (Assumption)
-2. If so, things are as it says. (From (1), because the Liar says it is false)
-3. If so, it is true. (From (2) and the general principle that a declarative is true when things are as it says)
+1. If so, things are as it says. (From (1), because the Liar says it is false)
+1. If so, it is true. (From (2) and the general principle that a declarative is true when things are as it says)
 
 Unfortunately, neither al-Abharī nor al-Kātibī directly address these objections.
 
@@ -436,7 +436,7 @@ The conceptual similarity between Ibn ʿAdī and al-Samarqandī and the Latin *d
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-liar" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-liar/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-liar&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-liar/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=arabic-islamic-liar" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/arabic-islamic-liar/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=arabic-islamic-liar&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/arabic-islamic-liar/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

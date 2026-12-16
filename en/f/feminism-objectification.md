@@ -7,18 +7,18 @@
 Objectification is a notion central to feminist theory. It can be roughly defined as the seeing and/or treating a person, usually a woman, *as an object*. In this entry, the focus is primarily on sexual objectification, objectification occurring in the sexual realm. Martha Nussbaum (1995, 257)[^nussbaum-1995] has identified seven features that are involved in the idea of treating a person as an object:
 
 1. *instrumentality*: the treatment of a person as a tool for the objectifier’s purposes;
-2. *denial of autonomy*: the treatment of a person as lacking in autonomy and self-determination;
-3. *inertness*: the treatment of a person as lacking in agency, and perhaps also in activity;
-4. *fungibility*: the treatment of a person as interchangeable with other objects;
-5. *violability*: the treatment of a person as lacking in boundary-integrity;
-6. *ownership*: the treatment of a person as something that is owned by another (can be bought or sold);
-7. *denial of subjectivity*: the treatment of a person as something whose experiences and feelings (if any) need not be taken into account.
+1. *denial of autonomy*: the treatment of a person as lacking in autonomy and self-determination;
+1. *inertness*: the treatment of a person as lacking in agency, and perhaps also in activity;
+1. *fungibility*: the treatment of a person as interchangeable with other objects;
+1. *violability*: the treatment of a person as lacking in boundary-integrity;
+1. *ownership*: the treatment of a person as something that is owned by another (can be bought or sold);
+1. *denial of subjectivity*: the treatment of a person as something whose experiences and feelings (if any) need not be taken into account.
 
 Rae Langton (2009, 228–229)[^langton-2009] has added three more features to Nussbaum’s list:
 
 1. *reduction to body*: the treatment of a person as identified with their body, or body parts;
-2. *reduction to appearance*: the treatment of a person primarily in terms of how they look, or how they appear to the senses;
-3. *silencing*: the treatment of a person as if they are silent, lacking the capacity to speak.
+1. *reduction to appearance*: the treatment of a person primarily in terms of how they look, or how they appear to the senses;
+1. *silencing*: the treatment of a person as if they are silent, lacking the capacity to speak.
 
 The majority of the thinkers discussing objectification have taken it to be a morally problematic phenomenon. This is particularly the case in feminist discussions of pornography. Anti-pornography feminists Catharine MacKinnon and Andrea Dworkin, influenced by Immanuel Kant’s conception of objectification, have famously argued that, due to men’s consumption of pornography, women as a group are reduced to the status of mere tools for men’s purposes. Moreover, feminists like Sandra Bartky and Susan Bordo have argued that women are objectified through being excessively preoccupied with their appearance. Important recent work by feminists has also been devoted to exploring the connection between objectivity and objectification. More recently, some thinkers, such as Martha Nussbaum, have challenged the idea that objectification is a necessarily negative phenomenon, arguing for the possibility of positive objectification. While treating a person as an object (in one or more of the ways mentioned above) is often problematic, Nussbaum argues that objectification can in some contexts take benign or even positive forms, and can constitute a valuable and enjoyable part of our lives. In her forthcoming work, Nancy Bauer questions the very idea that it makes sense to specify the marks and features of the term ‘objectification’. Such an attempt, she argues, will only distort the phenomenon in question (2015).
 
@@ -119,23 +119,23 @@ Women’s object-like status is not a natural fact, but rather a consequence of 
 Drawing on MacKinnon, Haslanger suggests that there are four conditions that are necessary in order for person *A* to objectify person *B*:
 
 1. Person *A* *views and treats* person *B* as an object for the satisfaction of *A*’s desire;
-2. Where person *A* *desires* person *B* to have some property, *A* *forces* *B* to have that property;
-3. Person *A* *believes* that person *B* has that property;
-4. Person *A* believes that person *B* has that property *by nature* (Haslanger 1993, 102–3)[^haslanger-1993].
+1. Where person *A* *desires* person *B* to have some property, *A* *forces* *B* to have that property;
+1. Person *A* *believes* that person *B* has that property;
+1. Person *A* believes that person *B* has that property *by nature* (Haslanger 1993, 102–3)[^haslanger-1993].
 
 When it comes to women’s sexual objectification by men, the above conditions go as following:
 
 1. Men *view* and *treat* women as objects of male sexual desire;
-2. Men *desire* women to be submissive and object-like and *force* them to submit;
-3. Men *believe* that women are in fact submissive and object-like;
-4. Men *believe* that women are in fact submissive and object-like *by nature*.
+1. Men *desire* women to be submissive and object-like and *force* them to submit;
+1. Men *believe* that women are in fact submissive and object-like;
+1. Men *believe* that women are in fact submissive and object-like *by nature*.
 
 According to Haslanger, in order for an objectifier to ‘mask’ his power and believe that the observed differences between men and women are consequences of their natures, he must resort to a *norm of aperspectivity*; he must believe that his observations are not conditioned by his own social position, and that he has no impact on the circumstances under observation. Haslanger discusses a norm, which is often used by objectifiers, the norm of *Assumed Objectivity*, which consists of the following four sub-norms:
 
 1. *Epistemic neutrality*: one must take a genuine regularity in the behaviour of something to be a consequence of its nature.
-2. *Practical neutrality*: one must constrain one’s decision making to accommodate things’ natures.
-3. *Absolute aperspectivity*: one must count observed regularities as “genuine” when: (i) observations occur under normal circumstances, (ii) observations are not conditioned by the observer’s social position, (iii) the observer has not influenced the behaviour of items under observation.
-4. *Assumed aperspectivity*: one must believe that any regularity one observes is a “genuine” regularity, and so reveals the nature of the things under observation (Haslanger 1993, 106–7)[^haslanger-1993].
+1. *Practical neutrality*: one must constrain one’s decision making to accommodate things’ natures.
+1. *Absolute aperspectivity*: one must count observed regularities as “genuine” when: (i) observations occur under normal circumstances, (ii) observations are not conditioned by the observer’s social position, (iii) the observer has not influenced the behaviour of items under observation.
+1. *Assumed aperspectivity*: one must believe that any regularity one observes is a “genuine” regularity, and so reveals the nature of the things under observation (Haslanger 1993, 106–7)[^haslanger-1993].
 
 Haslanger argues that, under conditions of social hierarchy, the Norm of Assumed Objectivity would perpetuate the existing patterns of women’s objectification. Therefore, our efforts at social change would become unmotivated. The norm in question should be rejected in this case because it has bad practical consequences for women, while serving the interests of men (it is *pragmatically* bad). Furthermore, Haslanger argues that the norm of Assumed Objectivity should be rejected because it yields false beliefs, like the belief that women are submissive and object-like by their nature (it is *epistemically* bad) (Haslanger 1993, 108–115)[^haslanger-1993].
 
@@ -191,7 +191,7 @@ Undoubtedly, objectification is a concept difficult to define, as Nussbaum also 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-objectification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-objectification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-objectification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-objectification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=feminism-objectification" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/feminism-objectification/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=feminism-objectification&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/feminism-objectification/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

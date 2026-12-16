@@ -77,7 +77,7 @@ which is pretty clearly a reference to *M* VIII 131, and at *M* VI 61 he says:
 which is either a reference to *PH* III 136–50 or *M* X 169–247 (Brochard 1887: 319–20)[^brochard-1887]. Most of Sextus’ references to his own works can be explained this way. However, a couple of times Sextus refers to his writings in ways which suggest that there are some treatises we no longer have (in addition to the part of *M* corresponding to *PH* I):
 
 1. *M* VII 202: ‘medical notes’ (ἰατρικὰ ὑπομνήματα); presumably the same as *M* I 61: ‘notes on empiricism’ (ἐμπειρικὰ ὑπομνήματα);
-2. *M* VI 55, ‘notes on the soul’, and X 284 ‘in the writings on the soul’.
+1. *M* VI 55, ‘notes on the soul’, and X 284 ‘in the writings on the soul’.
 
 ## 3. The nature of Sextus’ Pyrrhonism (*PH* I)
 
@@ -198,9 +198,9 @@ Roughly speaking, Frede is proposing that the difference between the kinds of be
 Examples of the kind of belief the Skeptic could have, following Frede’s interpretation, are ones such as the following:
 
 1. (a) The belief that it is day outside, *where this belief is formed immediately from the perceptual appearance to you that it is day outside*. Contrast: someone believing that it is day outside on the basis of performing a calculation about the sun’s position at that precise time relative to their position on the earth (Morison 2011: 267)[^morison-2011]. Or again, contrast someone who believes that it is day outside because they run through an argument such as this in their heads: my senses are reliable; it appears right now to my senses that it is day outside; therefore it must be day. (b) The belief that 1+1=2, *where this belief is formed as a result of it just striking your intellect that 1+1=2*. Contrast: believing that 1+1=2 as a result of running through the proof in *Principia Mathematica*.
-2. The belief that you should eat something right now, *where this belief is formed immediately from the feeling you have of being hungry*. Contrast: someone, an athlete perhaps, who weighs up the pros and cons of having something to eat now, and decides that they should, because on balance, the pros outweigh the cons.
-3. The belief that the Stoic God exists, *where this belief is formed simply from acculturation*; ‘imagine someone who has been raised by the Stoics and who thus has the Stoic concept of God’ (Frede 1979: 23)[^frede-1979]. Contrast: a philosopher who believes that the Stoic God exists, formed as a result of running through and accepting the proofs the Stoics give of the existence of this sort of God.
-4. The belief that you should make the table in this way, *where this belief is formed from your craft-experience*. Imagine the apprentice carpenter who simply follows the example set by his teacher, without actually holding that the way his teacher does things is the correct one. Or perhaps you make the table this way just because every time you have made a table this way it has stayed upright. Contrast: the master-carpenter who has an account of why pieces of wood stick together better this way than any other way, and who believes on this basis that you should make the table this way accordingly.
+1. The belief that you should eat something right now, *where this belief is formed immediately from the feeling you have of being hungry*. Contrast: someone, an athlete perhaps, who weighs up the pros and cons of having something to eat now, and decides that they should, because on balance, the pros outweigh the cons.
+1. The belief that the Stoic God exists, *where this belief is formed simply from acculturation*; ‘imagine someone who has been raised by the Stoics and who thus has the Stoic concept of God’ (Frede 1979: 23)[^frede-1979]. Contrast: a philosopher who believes that the Stoic God exists, formed as a result of running through and accepting the proofs the Stoics give of the existence of this sort of God.
+1. The belief that you should make the table in this way, *where this belief is formed from your craft-experience*. Imagine the apprentice carpenter who simply follows the example set by his teacher, without actually holding that the way his teacher does things is the correct one. Or perhaps you make the table this way just because every time you have made a table this way it has stayed upright. Contrast: the master-carpenter who has an account of why pieces of wood stick together better this way than any other way, and who believes on this basis that you should make the table this way accordingly.
 
 These examples are deliberately chosen in order to reflect the fourfold sources of appearances guiding our actions that Sextus relates in *PH* I 21–24, which Frede will take to be a fourfold source of beliefs open to the Skeptic, providing him with the wherewithal to lead an ordinary life:
 
@@ -300,15 +300,15 @@ By far the longest single discussion in *PH* I concerns the modes of Skepticism 
 This charming group of modes is attributed by Sextus in *PH* I 36 to unnamed ‘older skeptics’, but in *M* VII 345 to Aenesidemus (fl. first century BCE; see Schofield 2007; Hankinson 2010; Polito 2014)[^hankinson-2010][^polito-2014][^schofield-2007]. They get the longest treatment of all the groups of modes:
 
 1. The mode depending on the variations among animals (I 40–78);
-2. The mode depending on the differences among humans (I 79–90);
-3. The mode depending on the differing constitutions of the sense-organs (I 91–99);
-4. The mode depending on circumstance (I 100–117);
-5. The mode depending on positions and intervals and places (I 118–23);
-6. The mode depending on admixtures (I 124–28);
-7. The mode depending on the quantities and preparations of existing things (I 129–34);
-8. The mode deriving from relativity (I 135–40);
-9. The mode depending on frequent or rare encounters (I 141–44);
-10. The mode depending on persuasions and customs and laws and belief in myths and dogmatic suppositions (I 145–62).
+1. The mode depending on the differences among humans (I 79–90);
+1. The mode depending on the differing constitutions of the sense-organs (I 91–99);
+1. The mode depending on circumstance (I 100–117);
+1. The mode depending on positions and intervals and places (I 118–23);
+1. The mode depending on admixtures (I 124–28);
+1. The mode depending on the quantities and preparations of existing things (I 129–34);
+1. The mode deriving from relativity (I 135–40);
+1. The mode depending on frequent or rare encounters (I 141–44);
+1. The mode depending on persuasions and customs and laws and belief in myths and dogmatic suppositions (I 145–62).
 
 The point of the Ten Modes is to provide us with propositions to use against dogmatists who make their usual rash claims about the way the world is. They exploit the relativity at the heart of appearances to undermine these claims. There is a pattern underlying them, since they each supply us with two propositions: *x* (a thing) appears *F* in (situation) *S*, and *x* appears *F*\* (i.e., something incompatible with *F*) in another situation *S*\* (Annas and Barnes 1985: 24)[^annas-1985]. Here are some representative examples:
 
@@ -446,13 +446,13 @@ The idea here is that the Skeptic can apply pressure to the Dogmatist’s attemp
 As a Skeptic, what do you say when suspension of judgment comes upon you in the face of all the arguments and counterarguments you frame in the course of your investigations? Sextus offers the following options:
 
 1. ‘No more’ (*PH* I 188–91), which is an expression intended to capture the Skeptic’s state of mind when ‘I do not know which of these things I should assent to and which not assent to’ (191) (for extended discussion, see Castagnoli 2010: 256–77)[^castagnoli-2010];
-2. ‘Perhaps’, ‘Maybe’, and ‘Possibly’ (194–5), short for ‘perhaps it is and perhaps it isn’t’ (194);
-3. ‘I suspend judgment’ (196), capturing the Skeptic’s state of mind when ‘I cannot say which of the things proposed I should find convincing and which I should not find convincing’ (ibid);
-4. ‘I determine nothing’ (197), capturing the fact that ‘I now feel in such a way as neither to posit dogmatically nor to reject any of the things falling under this investigation’ (ibid);
-5. ‘Everything is undetermined’ (198–9), short for ‘Those of the matter investigated by the Dogmatists which I have considered appear such to me that none of them seems to me to exceed in convincingness or lack of convincingness what conflicts with it’ (199);
-6. ‘Everything is inapprehensible’ (200), short for ‘I suppose that up to now I have not apprehended any of these things because of the equipollence of their opposites’ (ibid);
-7. ‘I have no apprehension’ and ‘I do not apprehend’ (201);
-8. ‘Opposed to every account there is an equal account’ (202–5), short for ‘To every account I have scrutinized which purports to establish something in dogmatic fashion, there appears to me to be opposed another account, purporting to establish something in dogmatic fashion, equal to it in convincingness or lack of convincingness’ (203).
+1. ‘Perhaps’, ‘Maybe’, and ‘Possibly’ (194–5), short for ‘perhaps it is and perhaps it isn’t’ (194);
+1. ‘I suspend judgment’ (196), capturing the Skeptic’s state of mind when ‘I cannot say which of the things proposed I should find convincing and which I should not find convincing’ (ibid);
+1. ‘I determine nothing’ (197), capturing the fact that ‘I now feel in such a way as neither to posit dogmatically nor to reject any of the things falling under this investigation’ (ibid);
+1. ‘Everything is undetermined’ (198–9), short for ‘Those of the matter investigated by the Dogmatists which I have considered appear such to me that none of them seems to me to exceed in convincingness or lack of convincingness what conflicts with it’ (199);
+1. ‘Everything is inapprehensible’ (200), short for ‘I suppose that up to now I have not apprehended any of these things because of the equipollence of their opposites’ (ibid);
+1. ‘I have no apprehension’ and ‘I do not apprehend’ (201);
+1. ‘Opposed to every account there is an equal account’ (202–5), short for ‘To every account I have scrutinized which purports to establish something in dogmatic fashion, there appears to me to be opposed another account, purporting to establish something in dogmatic fashion, equal to it in convincingness or lack of convincingness’ (203).
 
 Sextus makes clear that in uttering these phrases, the Skeptic is engaging in a particular form of ‘non-assertion’ (*PH* I 192–3; see Stough 1984)[^stough-1984]. The phrases all represent how things appear to the Skeptic, so, for instance, Sextus insists that when the Skeptic says ‘I suspend judgment’, he reports only how the arguments appear to him: ‘we say what appears to us about them, when they make an impression on us’ (196). This might appear to settle the question of the beliefs of the Skeptic, since it does seem as though the Skeptic, in saying what appears to him, states the *content* of these appearances, and not just that things appear thus-and-so (see above, 3.4). However, Sextus also tells us that the Skeptic ‘takes ‘is’ in the sense of ‘appears to me’’ (I 198; cf. I 135), so the question is not so easily settled after all. One thing is worth noting: if Frede is right about the beliefs of the Skeptic, then one of the beliefs of the Skeptic is that ‘Everything is inapprehensible’ (I 200). If this is the kind of belief that the Skeptic can have, then it can’t be a belief held as a matter of assembling reasons on either side, but must instead be a belief that he has on the basis of his multiple *experiences* of coming to suspension of judgment, rather than on the basis of having a philosophical argument to that effect (Frede 1984: 138–9)[^frede-1984]. This opens up the possibility that the Skeptic can in fact have the belief that Myles Burnyeat says is necessary for the Skeptic to attain tranquillity – although this belief based on experience will have to be distinguished from the belief that everything is inapprehensible held on the basis of theoretical reflection, the belief denied to the Skeptics in *PH* I 2 (see above, 3.3).
 
@@ -619,7 +619,7 @@ For the fascinating story of the rediscovery of Sextus’ writings in the Renais
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sextus-empiricus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sextus-empiricus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sextus-empiricus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sextus-empiricus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sextus-empiricus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sextus-empiricus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sextus-empiricus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sextus-empiricus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

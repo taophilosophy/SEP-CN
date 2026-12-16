@@ -35,12 +35,12 @@ Following a number of journeys to Herat, Ray, and Iṣfahān (the latter being t
 Khayyam wrote little, but his works—some fourteen treatises identified to date—were remarkable. They can be categorized primarily in three genres: mathematics, philosophy, and poetry. His philosophical works which have been edited and published recently are (we have not translated *risālah* (*treatise*) in the titles):
 
 1. [**Lucid Discourse**] “A Translation of Ibn Sīnā’s (Avicenna’s) *Lucid Discourse*” (*Khutbah al-gharrā’*).
-2. [**On Being and Obligation**] “On Being and Obligation” (*Risālah fī’l-kawn wa’l-taklīf*).
-3. [**The Necessity of Contrariety**] “The Response to Three Problems: The Necessity of Contrariety in the World, Predeterminism and Persistence” (*Al-jawāb ‘an thalāth masā’il: Ḍarūrat al-taḍād fi’l-ʿālam wa’l-jabr wa’l-baqā’*).
-4. [**The Light of the Intellect**] “The Light of the Intellect on the Subject of Universal Knowledge” (*Risālah al-ḍiyā’ al-‘aqlī fī mawḍū‘ al-‘ilm al-kullī*).
-5. [**Principles of Existence**] “On the Knowledge of the Universal Principles of Existence” (*Risālah dar ‘ilm kulliyāt-i wujūd*).
-6. [**On Existence**] “On Existence” (*Risālah fi’l-wujūd*).
-7. [**A Response**] “A Response to Three Problems” (*Risālah jawāban lī thalāth masā’il*). (3 and 7 are distinct works.)
+1. [**On Being and Obligation**] “On Being and Obligation” (*Risālah fī’l-kawn wa’l-taklīf*).
+1. [**The Necessity of Contrariety**] “The Response to Three Problems: The Necessity of Contrariety in the World, Predeterminism and Persistence” (*Al-jawāb ‘an thalāth masā’il: Ḍarūrat al-taḍād fi’l-ʿālam wa’l-jabr wa’l-baqā’*).
+1. [**The Light of the Intellect**] “The Light of the Intellect on the Subject of Universal Knowledge” (*Risālah al-ḍiyā’ al-‘aqlī fī mawḍū‘ al-‘ilm al-kullī*).
+1. [**Principles of Existence**] “On the Knowledge of the Universal Principles of Existence” (*Risālah dar ‘ilm kulliyāt-i wujūd*).
+1. [**On Existence**] “On Existence” (*Risālah fi’l-wujūd*).
+1. [**A Response**] “A Response to Three Problems” (*Risālah jawāban lī thalāth masā’il*). (3 and 7 are distinct works.)
 
 Except the first work mentioned above which is a free translation and commentary on a discourse by Ibn Sīnā, the other six philosophical treatises represent Khayyam’s own independent philosophical views. It is noteworthy that Khayyam’s philosophical treatises were written in the Peripatetic tradition at a time when philosophy in general and rationalism in particular were under attack by orthodox Muslim jurists—so much that Khayyam had to defend himself against the charge of “being a philosopher.”
 
@@ -53,12 +53,12 @@ Except the first work mentioned above which is a free translation and commentary
 Khayyam identifies the main types of inquiry in “philosophy” along the Peripatetic line: “The essential and real inquiries that are discussed in philosophy are three inquiries, [first], ‘is it?’…second, ‘what is it?’…third, ‘why is it?’” (*On Being and Obligation*, Malik (ed.) 1998, 335). While these are standard Aristotelian questions, for Khayyam they have a wider range of philosophical implications, especially with regard to the following topics:
 
 1. The existence of God, His attributes and knowledge
-2. Hierarchy of Existents and the problem of multiplicity
-3. Eschatology
-4. Theodicy
-5. Predeterminism and free will
-6. Subjects and predicates
-7. Existence and essence
+1. Hierarchy of Existents and the problem of multiplicity
+1. Eschatology
+1. Theodicy
+1. Predeterminism and free will
+1. Subjects and predicates
+1. Existence and essence
 
 ### 2.1 The Existence of God, His Attributes and Knowledge
 
@@ -89,8 +89,8 @@ Qāḍī Abū Naṣr, a statesman and scholar from Shirāz, posed the following 
 The first sentence of the above quote is in fact the conclusion of a short argument, described on the previous page. Here is a slightly revised formulation of that argument:
 
 1. Evil and contrary events occur in this world.
-2. The evil and contrary events that occur in this world are either necessary existents or contingent existents.
-3. They cannot be necessary existents (because, this implies that multiple things are necessary existents, but it has been demonstrated that there is one and only one Necessary Existent, which is absolutely simple and one in all respects).
+1. The evil and contrary events that occur in this world are either necessary existents or contingent existents.
+1. They cannot be necessary existents (because, this implies that multiple things are necessary existents, but it has been demonstrated that there is one and only one Necessary Existent, which is absolutely simple and one in all respects).
 
 So,
 
@@ -103,7 +103,7 @@ But
 Thus,
 
 1. The Necessary Existent is the ultimate cause of the occurrence of evil and contrary events.
-2. If A is the cause of B and B is the cause of C, then A is the cause of C (Khayyam has formulated this premise explicitly in his response to the question).
+1. If A is the cause of B and B is the cause of C, then A is the cause of C (Khayyam has formulated this premise explicitly in his response to the question).
 
 Therefore,
 
@@ -124,8 +124,8 @@ Both his Western and Eastern expositors consider Khayyam to be a predeterminist 
 Aminrazavi (2007, 177–80)[^aminrazavi-2007], then, identifies and explains three types of “determinism” in Khayyam’s view as follows:
 
 1. Universal-cosmic
-2. Socio-economic
-3. Ontological
+1. Socio-economic
+1. Ontological
 
 In the universal and cosmic sense, our presence in this world and our entry and exit is predetermined, a condition that Khayyam bemoans throughout his *Rubā‘iyyāt*. The universal-cosmic determinism is the cause of our bewilderment and existential anxiety. Khayyam expresses this when he says:
 
@@ -176,8 +176,8 @@ Khayyam offers a series of arguments for the thesis that “existence is a ‘co
 In Aminrazavi and Van Brummelen (2017) earlier edition of this entry, as well as in Nasr (2002, 38)[^nasr-2002] and Aminrazavi (2007, 168–71)[^aminrazavi-2007], it is suggested that “Clearly Khayyam supports the principality of essence” (i.e., the second view) among the following three views:
 
 1. The existence of an existent is the same as its essence. This view is attributed to Abu’l-Ḥasan Ash‘arī, Abu’l-Ḥasan Baṣrī, and some of the other Ash‘arite theologians.
-2. Commonly known as the principality of essence (*aṣālat al-māhiyyah*), this view maintains that essence is primary and existence is added to it. Many philosophers such as Abū Hāshim Jubā’ī and later Suhrawardī and Mīr Dāmād came to advocate this view.
-3. Commonly known as the principality of existence (*aṣālat al-wujūd*), this view maintains that existence is primary and essence is then added (Aminrazavi 2007, 168)[^aminrazavi-2007].
+1. Commonly known as the principality of essence (*aṣālat al-māhiyyah*), this view maintains that essence is primary and existence is added to it. Many philosophers such as Abū Hāshim Jubā’ī and later Suhrawardī and Mīr Dāmād came to advocate this view.
+1. Commonly known as the principality of existence (*aṣālat al-wujūd*), this view maintains that existence is primary and essence is then added (Aminrazavi 2007, 168)[^aminrazavi-2007].
 
 Nasr (2002, 38)[^nasr-2002] who prefers the same reading, that is “Khayyam asserts that for each existent, it is the quiddity that is principal while *wujud* is a conceptual (*i‘tibari*) quality,” immediately qualifies his view by adding that “the distinction between the principality of *wujud* (*asalat al-wujud)* and the principality of *mahiyyah* (*asalat al-mahiyyah*) goes back to the School of Isfahan and especially Mulla Sadra,” and Khayyam “does not use the term *asalat al-mahiyyah* as was done by Mullā Ṣadrā.” We find Nasr’s comment on the notion of “principality” important and take it to indicate that there may be room to argue that not only the term “principality of quiddity” but also the corresponding concept is absent from Khayyam’s philosophical treatises. What one finds in Khayyam’s work is a series of arguments for the thesis that existence is a considerational (or “secondary” as translated by Aminrazavi) attribute. If one further grants the conditional claim that if existence is a considerational attribute, then quiddity is principal (in the sense at stake in the debate over the principality of existence vs. the principality of quiddity in the post Isfahan school), then one might derive the conclusion that Khayyam supports the principality of quiddity. The latter conditional presumption, however, is in need of a sound argument, and as far we can see, no such argument has yet been provided.
 
@@ -188,8 +188,8 @@ The above concerns and the ensuing questions are based on the assumption that Kh
 In *The Light of the Intellect*, Khayyam offers three reasons why existence is not added to essence *in re*. A summary of his reasons goes as follows:
 
 1. Existence cannot be added to essence *in re*; otherwise an infinite regress will follow, which is untenable.
-2. Existence is not added to essence *in re*; otherwise essence should have existed prior to its existence, and this is absurd.
-3. With regard to the Necessary Existence, existence clearly is not added to essence *in re*, for dualism would follow.
+1. Existence is not added to essence *in re*; otherwise essence should have existed prior to its existence, and this is absurd.
+1. With regard to the Necessary Existence, existence clearly is not added to essence *in re*, for dualism would follow.
 
 Some have also read *The Light of the Intellect* as providing an argument for the principality of essence (or quiddity); we believe such readings face problems similar to the ones discussed above. This treatise reconfirms the view that Khayyam believes that *existence*, *oneness*, and many other key metaphysical and scientific attributes (e.g., *color*), are considerational, not existential, attributes.
 
@@ -212,12 +212,12 @@ The word Ruba‘ī (plural: *Rubā‘iyyāt*), meaning “quatrain,” comes fro
 The overwhelming majority of the literary works on the *Rubā‘iyyāt* have been devoted to the monumental task of determining the authentic *Rubā‘iyyāt* from the inauthentic ones. In our current discussion, we shall bypass that controversy and rely on the most authoritative *Rubā‘iyyāt* in order to provide a commentary on Khayyam’s critique of the fundamental tenets of organized religion(s). The salient features of his critique address the following:
 
 1. Impermanence and the quest for the meaning of life
-2. Theodicy
-3. The here and now
-4. Epistemology
-5. Eschatology
-6. Determinism and free will
-7. Philosophical wisdom
+1. Theodicy
+1. The here and now
+1. Epistemology
+1. Eschatology
+1. Determinism and free will
+1. Philosophical wisdom
 
 ### 3.1 Impermanence and the quest for the meaning of life
 
@@ -338,8 +338,8 @@ Thus a reading of the *Rubā‘iyyāt* in conjunction with Khayyam’s philosoph
 Khayyam uses the concept of “wine and intoxication” throughout his *Rubā‘iyyāt* in three distinct ways:
 
 1. The intoxicant wine
-2. The mystical wine
-3. The wine of wisdom
+1. The mystical wine
+1. The wine of wisdom
 
 The pedestrian use of wine in the *Rubā‘iyyāt*, devoid of any intellectual significance, emphasizes the need to forget our daily suffering. The mystical allusions to wine pertain to a type of intoxication which stands opposed to discursive thought. The esoteric use of wine and drinking, which has a long history in Persian Sufi literature, refers to the state of ecstasy in which one is intoxicated with Divine love. Those supporting the Sufi interpretation of *Rubā‘iyyāt* rely on this literary genre. While Khayyam was not a Sufi in the traditional sense of the word, he includes the mystical use of wine among his allusions.
 
@@ -368,9 +368,9 @@ In several respects Khayyam’s mathematical writings are similar to his texts i
 Khayyam’s mathematical works with recent editions and publications are:
 
 1. “Treatise on the division of a quadrant of a circle” (*Risāla fī taqsīm rub‘ al-dā‘ira*) in *Hakim Omare Khayyam as an Algebraist*, Arabic text and Persian translation in Mossaheb, 1960, 59–74, 251–291; English translation and critical edition in Rashed and Vahabzadeh, 2000, 165–180.
-2. “Treatise on Algebra” (*Risāla fi’l-barāhīn ‘alā masā’il al-jabr wa’l-muqābala*) in *Hakim Omare Khayyam as an Algebraist*, Persian translation in Mossaheb, 1960, 159–250; English translation and critical edition in Rashed and Vahabzadeh, 2000, 111–164.
-3. “Commentary on the Difficulties of Certain Postulates of Euclid’s Work” (*Sharḥ mā ashkal min muṣādirāt al-uqlidis*) in *Dānish nāmah-yi Khayyāmī*, Malik (ed.) 1377 (A.H.s.), 71–112; English translation and critical edition in Rashed and Vahabzadeh, 2000, 217–255.
-4. “Problems of Arithmetic” (*Mushkilāt al-ḥisāb*), (only the title page is extant at the University of Leiden library collection Cod. or. 199, but Khayyam references the work in his *Algebra*).
+1. “Treatise on Algebra” (*Risāla fi’l-barāhīn ‘alā masā’il al-jabr wa’l-muqābala*) in *Hakim Omare Khayyam as an Algebraist*, Persian translation in Mossaheb, 1960, 159–250; English translation and critical edition in Rashed and Vahabzadeh, 2000, 111–164.
+1. “Commentary on the Difficulties of Certain Postulates of Euclid’s Work” (*Sharḥ mā ashkal min muṣādirāt al-uqlidis*) in *Dānish nāmah-yi Khayyāmī*, Malik (ed.) 1377 (A.H.s.), 71–112; English translation and critical edition in Rashed and Vahabzadeh, 2000, 217–255.
+1. “Problems of Arithmetic” (*Mushkilāt al-ḥisāb*), (only the title page is extant at the University of Leiden library collection Cod. or. 199, but Khayyam references the work in his *Algebra*).
 
 ### 4.1 Solutions of Cubic Equations
 
@@ -417,8 +417,8 @@ Khayyam moved to Iṣfahān in 1074 to help establish a new observatory under th
 Remaining works attributed to Khayyam in other fields are:
 
 1. “Treatise on the Difficulties of the ‘Book of Music’ (by Euclid)” (*Sharḥ al-mushkil min kitāb al-musiqī*). Only one chapter titled “Discussion on Genera Contained in a Fourth” (*Al-Qawl ‘alā ajnās allatī bi’l-arba‘a*) is extant. For a critical edition see Chāvoshī, “Omar al-Khayyam wa’l-musiqī al-naḍariyyah,” translated into English by M.M. ‘Abd al-Jalil, *Farhang* vol. 12 , no. 29–32 (2000/1378 A.H.s.): 203–214.
-2. “The Balance of Wisdoms” (*Mizān al-ḥikmah*), “Two Treatises on the Level Balance” (*Fi*’*l-qusṭas al-mustaqīm)*, and “On the Art of Determination of Gold and Silver in a Body Consisting of Them” (*Risālah fi’l- iḥtiyāj lima​‘rifat miqdāṛī al-dhahab wa’l-fiḍah fī jism murakkab minhā*) in *Dānish nāmah-yi Khayyāmī*, Malik (ed.) 1377 A.H.s., 293–300, and Persian trans., 301–304.
-3. “On discovering the truth of Norūz” (*Risālah dar kashf ḥaqiqat Norūz)* in *Dānish nāmah-yi Khayyāmī*, Malik (ed.) 1377 A.H.s., 424–438.
+1. “The Balance of Wisdoms” (*Mizān al-ḥikmah*), “Two Treatises on the Level Balance” (*Fi*’*l-qusṭas al-mustaqīm)*, and “On the Art of Determination of Gold and Silver in a Body Consisting of Them” (*Risālah fi’l- iḥtiyāj lima​‘rifat miqdāṛī al-dhahab wa’l-fiḍah fī jism murakkab minhā*) in *Dānish nāmah-yi Khayyāmī*, Malik (ed.) 1377 A.H.s., 293–300, and Persian trans., 301–304.
+1. “On discovering the truth of Norūz” (*Risālah dar kashf ḥaqiqat Norūz)* in *Dānish nāmah-yi Khayyāmī*, Malik (ed.) 1377 A.H.s., 424–438.
 
 Book III of “Commentary on the Difficulties of Certain Postulates of Euclid’s Work” shows Khayyam discussing how compounding ratios in music composition are numerical. In this discussion, Khayyam refers to his earlier commentary of Euclid’s “Book of Music” (Rashed and Vahabzadeh, 2000, 251–252)[^rashed-2000]. However, only one chapter “Discussion on Genera Contained in a Fourth” of Khayyam’s commentary discussing tetrachords (a series of four notes separated by three intervals) survives (Aminrazavi 2007, 198–199)[^aminrazavi-2007].
 
@@ -464,7 +464,7 @@ For Khayyam, there are two discourses, each of which pertains to one dimension o
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=umar-khayyam" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/umar-khayyam/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=umar-khayyam&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/umar-khayyam/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=umar-khayyam" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/umar-khayyam/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=umar-khayyam&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/umar-khayyam/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

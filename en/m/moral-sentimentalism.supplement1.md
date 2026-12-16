@@ -34,9 +34,10 @@ Here is one natural reading of this influential argument in contemporary terms:
 
 > The Anti-Rationalist Practicality Argument
 >
+>
 > 1. Moral judgments are intrinsically motivating. (Moral Judgment Internalism)
-> 2. Reason(ing) alone does not motivate. (Inertia of Reason Thesis)
-> 3. So, moral judgments cannot be conclusions of reason. (Anti-Rationalism)
+> 1. Reason(ing) alone does not motivate. (Inertia of Reason Thesis)
+> 1. So, moral judgments cannot be conclusions of reason. (Anti-Rationalism)
 
 The first premise says that moral judgments themselves move us to act. It is now standardly taken as an a priori claim, but for the arch-empiricist Hume, it is probably just an a posteriori observation. He says that “common experience” informs us that
 
@@ -55,10 +56,10 @@ How should the *conclusion* of the Practicality Argument be understood? Some hav
 Even if reason could move us to act, it doesn’t follow that it can, as such, either tell us or determine what the right thing to do is. That is a further question. Content sceptics about practical reason believe that reason by itself cannot offer guidance to action, or inform us of what intuitionists call the fitness of an attitude or response. Hume’s argument for content scepticism proceeds by elimination:
 
 1. “As the operations of human understanding divide themselves into two kinds, the comparing of ideas, and the inferring of matter of fact; were virtue discovered by the understanding; it must be an object of one of these operations, nor is there any third operation of the understanding, which can discover it.” (T 463)
-2. “[So,] [i]f the thought and understanding were alone capable of fixing the boundaries of right and wrong, the character of virtuous and vicious either must lie in some relations of objects, or must be a matter of fact, which is discovered by our reasoning.” (T 463) (from 1)
-3. Virtue does not consist in an a priori discoverable relation between ideas.
-4. Virtue does not consist in a matter of fact that can be inferred.
-5. So, we cannot discover what is right or wrong by reasoning. (from 2, 3, 4)
+1. “[So,] [i]f the thought and understanding were alone capable of fixing the boundaries of right and wrong, the character of virtuous and vicious either must lie in some relations of objects, or must be a matter of fact, which is discovered by our reasoning.” (T 463) (from 1)
+1. Virtue does not consist in an a priori discoverable relation between ideas.
+1. Virtue does not consist in a matter of fact that can be inferred.
+1. So, we cannot discover what is right or wrong by reasoning. (from 2, 3, 4)
 
 The most natural reading of the conclusion of Hume’s content sceptical argument is an epistemological one: we cannot discover what is right and wrong by reason. Premises 3 and 4 are conclusions of supplemental metaphysical arguments aiming to show that facts about right and wrong don’t consist in facts that could be discovered by reason, as Hume understands it. In support of Premise 3, he presents a number of cases in which animals, plants, or inanimate objects stand in the same relation to each other as virtuous or vicious people and those affected by their action do, while nevertheless lacking both virtue and vice. This, Hume believes, shows that it’s not *merely* the fact that people stand in a certain relation to each other that makes an action right or wrong.
 

@@ -10,7 +10,7 @@ Generalized quantifiers are now standard equipment in the toolboxes of both logi
 
 The term “generalized quantifier” reflects that these entities were introduced in logic as generalizations of the standard quantifiers of modern logic, $\forall$ and $\exists$.[^note-1] In retrospect one may say that $\forall$ and $\exists$ have been found to be just two instances of a much more general concept of quantifier, making the term “generalized” superfluous. Today it is also common to use just “quantifier” for the general notion, but “generalized quantifier” is still frequent for historical reasons. This article employs both terms, with a tendency to insert “generalized” in logical contexts, and to drop it in linguistic contexts.
 
-We distinguish *quantifier expressions* from what they signify or denote, the (generalized) quantifiers themselves. In logical languages, quantifier expressions are variable-binding operators. Thus, $\exists$ is the familiar operator such that in a formula $\exists x\varphi$,[^note-2] $\exists x$ binds all free occurrences of *x* in $\varphi$. It signifies the quantifier “there exists”—we’ll see shortly exactly what this object is. Likewise, the symbol $Q_0$ is often used as a variable-binding operator signifying “there exist infinitely many”.
+We distinguish *quantifier expressions* from what they signify or denote, the (generalized) quantifiers themselves. In logical languages, quantifier expressions are variable-binding operators. Thus, $\exists$ is the familiar operator such that in a formula $\exists x\varphi$,[^note-2] $\exists x$ binds all free occurrences of *x* in *φ*. It signifies the quantifier “there exists”—we’ll see shortly exactly what this object is. Likewise, the symbol $Q_0$ is often used as a variable-binding operator signifying “there exist infinitely many”.
 
 In natural languages a variety of expressions have been seen as quantifier expressions, for example, each of the following English expressions:
 
@@ -83,7 +83,7 @@ Note that these properties depend only on the universe *M*, not on the rest of t
 
 **(5)**
 
-a. syntactically, a variable-binding operator such that whenever $\varphi$ is a formula so is $Qx\varphi$, and $Qx$ binds all free occurrences of *x* in $\varphi$;
+a. syntactically, a variable-binding operator such that whenever *φ* is a formula so is $Qx\varphi$, and $Qx$ binds all free occurrences of *x* in *φ*;
 
 **b.**
 
@@ -177,7 +177,7 @@ One easily checks that all the generalized quantifiers exemplified so far are in
 
 **Fact 2**
 
-If $L = \textit{FO}(Q_1,\ldots,Q_n)$, each $Q_i$ is Isom, $\varphi$ is an *L-sentence*, and $\mathcal{M} \cong \mathcal{M}'$, then $\mathcal{M}\models\varphi \Leftrightarrow \mathcal{M}'\models\varphi$.
+If $L = \textit{FO}(Q_1,\ldots,Q_n)$, each $Q_i$ is Isom, *φ* is an *L-sentence*, and $\mathcal{M} \cong \mathcal{M}'$, then $\mathcal{M}\models\varphi \Leftrightarrow \mathcal{M}'\models\varphi$.
 
 Second, Isom takes a particularly interesting form for *monadic* quantifiers. If $\mathcal{M} = (M,A_1,\ldots,A_k)$, where $A_i \subseteq M$ for each *i*, then $A_1,\ldots,A_k$ *partition* *M* into $2^k$ pairwise disjoint subsets (some of which may be empty); let us call them the *parts* of $\mathcal{M}$. We illustrate with $k=2$ and $\mathcal{M} = (M,A,B)$:
 
@@ -225,9 +225,9 @@ There is an obvious way to compare the expressive power of model-theoretic logic
 
 $$L_1 \leq L_2$$
 
-if every $L_1$-sentence $\varphi$ is *logically equivalent* to some $L_2$-sentence $\psi$, i.e., $\varphi$ and $\psi$ are true in the same models. Also, $L_1$ and $L_2$ have the *same expressive power*, $L_1 \equiv L_2$, if $L_1 \leq L_2$ and $L_2 \leq L_1$, and $L_2$ is *stronger* than $L_1$, $L_1 < L_2$, if $L_1 \leq L_2$ but $L_2 \not\leq L_1$. Thus, $L_1 < L_2$ if everything that can be said in $L_1$ can also be said in $L_2$, but there is some $L_2$-sentence which is not equivalent to any sentence in $L_1$.
+if every $L_1$-sentence *φ* is *logically equivalent* to some $L_2$-sentence *ψ*, i.e., *φ* and *ψ* are true in the same models. Also, $L_1$ and $L_2$ have the *same expressive power*, $L_1 \equiv L_2$, if $L_1 \leq L_2$ and $L_2 \leq L_1$, and $L_2$ is *stronger* than $L_1$, $L_1 < L_2$, if $L_1 \leq L_2$ but $L_2 \not\leq L_1$. Thus, $L_1 < L_2$ if everything that can be said in $L_1$ can also be said in $L_2$, but there is some $L_2$-sentence which is not equivalent to any sentence in $L_1$.
 
-How does one establish facts about expressive power? It seems as if in order to show $L_1 \leq L_2$ one has to go through all of the infinitely many sentences in $L_1$ and for each one find an equivalent in $L_2$. But in practice it suffices to show that the generalized quantifiers in $L_1$ are *definable* in $L_2$. If *Q* is of type ${\langle}1,2{\rangle}$, say, *Q* is *definable* in $L_2$ if there is an $L_2$-sentence $\psi$ whose non-logical vocabulary consists exactly of one unary and one binary predicate symbol, such that for all models $\mathcal{M} = (M,A,R)$,
+How does one establish facts about expressive power? It seems as if in order to show $L_1 \leq L_2$ one has to go through all of the infinitely many sentences in $L_1$ and for each one find an equivalent in $L_2$. But in practice it suffices to show that the generalized quantifiers in $L_1$ are *definable* in $L_2$. If *Q* is of type ${\langle}1,2{\rangle}$, say, *Q* is *definable* in $L_2$ if there is an $L_2$-sentence *ψ* whose non-logical vocabulary consists exactly of one unary and one binary predicate symbol, such that for all models $\mathcal{M} = (M,A,R)$,
 
 $$Q_M(A,R) \iff (M,A,R)\models\psi$$
 
@@ -593,7 +593,7 @@ It can be shown that $Br(\textit{most},\textit{most})$ is not expressible in $\t
 
 ## 17. GQ Theory and Linguistics
 
-The advent of generalized quantifiers had a huge impact on linguistic semantics via Montague’s work in the late 60s, reinforced by the application of model-theoretic methods in the early 80s by Barwise and Cooper, Keenan and Stavi, and others (see note [21)](notes.html#note-21). In almost all examples in these works, the natural language was English. Linguists have since applied and tested the tools and methods of “GQ theory” on other languages. The collection Bach et al. (1995) has, among many other things, seven case studies of quantification in other languages. It also emphasizes the distinction between *D-quantification* and *A-quantification*. In D-quantification, which most of our examples so far exhibit, the quantifier expression is (usually) a determiner which applies to a noun. A-quantification is performed by other means—A stands for adverbs, auxiliaries, affixes, and argument-structure adjusters. Many languages prefer A-quantification, some exclusively. English has both types; recall the adverbs of quantification in (38).[^note-36]
+The advent of generalized quantifiers had a huge impact on linguistic semantics via Montague’s work in the late 60s, reinforced by the application of model-theoretic methods in the early 80s by Barwise and Cooper, Keenan and Stavi, and others (see note [^note-21]. In almost all examples in these works, the natural language was English. Linguists have since applied and tested the tools and methods of “GQ theory” on other languages. The collection Bach et al. (1995) has, among many other things, seven case studies of quantification in other languages. It also emphasizes the distinction between *D-quantification* and *A-quantification*. In D-quantification, which most of our examples so far exhibit, the quantifier expression is (usually) a determiner which applies to a noun. A-quantification is performed by other means—A stands for adverbs, auxiliaries, affixes, and argument-structure adjusters. Many languages prefer A-quantification, some exclusively. English has both types; recall the adverbs of quantification in (38).[^note-36]
 
 More recently, the volumes Keenan and Paperno (2012) and Paperno and Keenan (2017) have a separate chapter answering a fixed set of questions about expressing quantification for each of 34 different languages (different also from those mentioned above), in order to make an extensive inventory of their expressive resources.[^note-37] The approach is semantic: the questions are of the form “Can one express X in your language, and if so in what ways?”, which allows precise questions about conservativity, monotonicity, polarity items, monadic vs. polyadic quantification, etc. to be put to each language. The summary in the last chapter shows that many of the generalizations that hold for English, concerning the existence of expressions denoting certain quantifiers and the properties of those, hold in all or most of the other languages studied as well (Keenan and Paperno list 25 such generalizations).
 
@@ -647,7 +647,7 @@ These are just glimpses of ongoing research. The investigation of how speakers p
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=generalized-quantifiers" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/generalized-quantifiers/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=generalized-quantifiers&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/generalized-quantifiers/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=generalized-quantifiers" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/generalized-quantifiers/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=generalized-quantifiers&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/generalized-quantifiers/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -711,7 +711,7 @@ Note the quantification over *n*: $\textit{TC}(R)$ is not in general definable i
 
 $$a\textit{TC}(R)b \iff aRb \vee \exists x [aRx \wedge x\textit{TC}(R)b]$$
 
-To be able to do this *inside* our logic we can add formulas of the form $\textit{TC}(x,y,\varphi)(u,v)$ whenever $\varphi$ is a formula, and the semantic rule that when $a,b \in M$, $\psi(x,y,\bar{z})$ has the free variables shown, and $\bar{c}$ corresponds to $\bar{z}$,
+To be able to do this *inside* our logic we can add formulas of the form $\textit{TC}(x,y,\varphi)(u,v)$ whenever *φ* is a formula, and the semantic rule that when $a,b \in M$, $\psi(x,y,\bar{z})$ has the free variables shown, and $\bar{c}$ corresponds to $\bar{z}$,
 
 $$\mathcal{M}\models \textit{TC}(x,y,\psi(x,y,\bar{c}))(a,b) \iff (a,b) \in \textit{TC}(\psi(x,y,\bar{c})^{\mathcal{M},x,y})$$
 

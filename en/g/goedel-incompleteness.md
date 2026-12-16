@@ -127,7 +127,7 @@ In sum, we have:
 **The Representability Theorem** In any consistent formal system which contains **Q**:
 
 1. A set (or relation) is strongly representable if and only if it is recursive;
-2. A set (or relation) is weakly representable if and only if it is recursively enumerable.
+1. A set (or relation) is weakly representable if and only if it is recursively enumerable.
 
 Both notions of representability—strong and weak—must be clearly distinguished from mere *definability* (in the standard sense of the word). A set $S$ is *definable* in the language of arithmetic if there is a formula $A(x)$ in the language such that $A(\overline{n})$ is true in the standard structure of natural numbers (the intended interpretation) if and only if $\boldsymbol{n} \in S.$ There are many sets which can be defined in the language of arithmetic but not (even weakly) represented in any $F$, such as the set of the Gödel numbers of consistent formulas, of sentences unprovable in the system $F$, or of the Diophantine equations with no solutions (see below).
 
@@ -182,7 +182,7 @@ Assume that $F \vdash \neg G_F$. Then $F$ cannot prove $G_F$, for otherwise $F$ 
 Assume $F$ is a formalized system which contains Robinson arithmetic **Q**. Then a sentence $G_F$ of the language of $F$ can be mechanically constructed from $F$ such that:
 
 1. If $F$ is consistent, then $F \not\vdash G_F$.
-2. If $F$ is 1-consistent, then $F \not\vdash \neg G_F$
+1. If $F$ is 1-consistent, then $F \not\vdash \neg G_F$
 
 Such an independent, or “undecidable” (that is, neither provable nor refutable in $F)$ statement $G_F$ in $F$ is often called “the Gödel sentence” of $F$.
 
@@ -495,7 +495,7 @@ Finally, there is an open-source e-book that contains a presentation of the inco
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=goedel-incompleteness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/goedel-incompleteness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=goedel-incompleteness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/goedel-incompleteness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=goedel-incompleteness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/goedel-incompleteness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=goedel-incompleteness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/goedel-incompleteness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -9,9 +9,9 @@ Arguments from precedent and analogy are two central forms of reasoning found in
 The study of precedent and analogy is of interest for a number of reasons:
 
 1. some theorists claim that precedent involves a form of reasoning different to reasoning using rules;
-2. although arguments from precedent are extremely common in many institutional and quasi-institutional settings, not merely the law, there is no consensus on the rational basis for their force, nor indeed on whether such arguments have any rational force;
-3. some theorists argue that the use of analogies in law is not a form of ‘reasoning’ at all; and finally,
-4. even if there is an intelligible form of analogical reasoning, it is unclear why the similarity between two situations provides a reason for treating them both in the same manner.
+1. although arguments from precedent are extremely common in many institutional and quasi-institutional settings, not merely the law, there is no consensus on the rational basis for their force, nor indeed on whether such arguments have any rational force;
+1. some theorists argue that the use of analogies in law is not a form of ‘reasoning’ at all; and finally,
+1. even if there is an intelligible form of analogical reasoning, it is unclear why the similarity between two situations provides a reason for treating them both in the same manner.
 
 The law presents a useful context for considering these issues because its use of precedent and analogy is well articulated and explicit. This entry is organised into the following sections:
 
@@ -42,10 +42,10 @@ This problem is easier to understand if a number of distinct aspects of legal ca
 A precedent is the *decision* on the law in a *case* before a court or some similar legal decision-maker such as a tribunal. Paradigmatically in Common Law legal systems a judicial decision is given in a *judgment* which has five aspects to it:
 
 1. a recitation of the *facts* of the case, i.e., an account of what happened[^note-4];
-2. an identification of the legal *issue*—the disputed question of law—which the court is being asked to resolve;
-3. the *reasoning* over the appropriate resolution of that issue;
-4. the *ruling* resolving the issue put before the court, e.g. that in these circumstances the defendant has breached a contract, or does not owe the plaintiff a duty of care, or holds the property on trust for a third party, or made a decision contrary to natural justice; and
-5. the *result* or outcome of the case, i.e., which party succeeded in the action; which follows from (d).
+1. an identification of the legal *issue*—the disputed question of law—which the court is being asked to resolve;
+1. the *reasoning* over the appropriate resolution of that issue;
+1. the *ruling* resolving the issue put before the court, e.g. that in these circumstances the defendant has breached a contract, or does not owe the plaintiff a duty of care, or holds the property on trust for a third party, or made a decision contrary to natural justice; and
+1. the *result* or outcome of the case, i.e., which party succeeded in the action; which follows from (d).
 
 (For a more detailed discussion, see MacCormick 1987, 170ff.) To take an example, the court may be faced with a case in which the trustee of property held on behalf of the plaintiff has wrongfully transferred that property to the defendant. The plaintiff sues the defendant to recover the property which was transferred in breach of trust. The plaintiff argues that since (i) the defendant has received trust property (ii) in breach of trust and (iii) has not paid for the property, she should restore the property to the trust. The defendant argues, on the other hand, that since (iv) the trustee had a good title to the property, (v) the power to transfer it and (vi) the defendant acted in good faith, unaware of the breach of trust, she is entitled to retain it. The court will assess the situation and may rule that factors (i)–(iii) do give the plaintiff a good action, i.e., that a recipient of trust property transferred in breach of trust who has not paid for the property must restore it. In its reasoning the court will explain why the fact that the defendant received the property as a *gift* means that it should be restored to the trust, despite the trustee having the legal power to transfer the title.
 
@@ -130,9 +130,9 @@ So one question that can be raised about precedent is why it is justifiable for 
 The doctrine of precedent thus raises two justificatory issues: (a) why treat court decisions as partly constituting the law, and (b) why require later courts to follow *erroneous* decisions of earlier courts?[^note-14] The most influential arguments responding to these issues are based upon considerations of:
 
 1. consistency
-2. expectations
-3. replicability
-4. the need for law-making
+1. expectations
+1. replicability
+1. the need for law-making
 
 (For general discussions of the justification for precedent, see: Schauer 1987, 595–602, Golding 1984, 98–100, Benditt 1987, 89–93.)[^benditt-1987][^golding-1984][^schauer-1987]
 

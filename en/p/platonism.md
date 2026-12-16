@@ -87,13 +87,13 @@ It is worth noting, however, that while Meinongianism has mostly been rejected, 
 All the views considered so far can be thought of as either platonist views or anti-platonist views. A final view, *Non-Factualism*, is that there’s no fact of the matter whether platonism is true because there’s no fact of the matter whether abstract objects exist. Views of this kind have been endorsed by Balaguer (1998a, 2021)[^balaguer-1998a][^balaguer-2021], Yablo (2009)[^yablo-2009], and Warren (2016)[^warren-2016]. On Balaguer’s version of the view, “abstract objects exist” is *catastrophically imprecise*—i.e., so imprecise that it lacks truth conditions and truth value. Roughly speaking, the idea here is that
 
 1. it’s built into the meaning of “abstract objects exist” that some substantive fact is required of reality to make that sentence true, but
-2. it’s catastrophically unclear what this substantive extra fact could be.
+1. it’s catastrophically unclear what this substantive extra fact could be.
 
 A different sort of non-factualist view, developed by Carnap (1950)[^carnap-1950] and Maddy (2011)[^maddy-2011], says that
 
 1. sentences like “3 is prime” and “Numbers exist” are trivially true (or analytic) in some languages (which we can call *trivialist languages*); and
-2. these sentences are false in other languages (*non-trivialist languages*); and
-3. there are no other facts to discover here.
+1. these sentences are false in other languages (*non-trivialist languages*); and
+1. there are no other facts to discover here.
 
 But while this view implies that there’s no language-independent fact of the matter whether “Numbers exist” is true, it isn’t happily thought of as implying that there’s no fact of the matter whether platonism is true (or whether abstract objects exist); for on this view, sentences like “Numbers exist” are *trivially true* in trivialist languages—and so nothing is required of reality to make these sentences true in those languages.
 
@@ -128,7 +128,7 @@ The Quine-Devitt response to the One Over Many begins with the claim that we can
 This is where the appeal to bruteness comes in. Nominalists can say that
 
 1. we can keep giving explanations of the above sort (i.e., explanations of the sort “*a* is *F* because it is *G*”, or because its parts are *G*s, *H*s, and *I*s, or whatever) for as long as we can, and
-2. when explanations of this sort cannot be given, no explanation at all can be given.
+1. when explanations of this sort cannot be given, no explanation at all can be given.
 
 The thought here is that at this point, we will have arrived at fundamental facts that do not admit of explanations—e.g., facts about the basic physical natures of elementary particles. When we arrive at facts like this, we will say: “There’s no reason why these particles are this way; they just *are*”.
 
@@ -177,13 +177,13 @@ The One Over Many argument is now widely considered to be a bad argument. Ironic
 Very roughly, an ontological-commitment argument for platonism is an argument that proceeds by locating an ordinary sentence *S* and claiming that
 
 1. *S* is true, and
-2. *S* has a logical form that makes it the case that it has an ontological commitment to certain objects—or certain kinds of objects—that could only be abstract objects.
+1. *S* has a logical form that makes it the case that it has an ontological commitment to certain objects—or certain kinds of objects—that could only be abstract objects.
 
 The three most important logical forms here—i.e., the three logical forms that feature most often in these arguments—are
 
 1. “*a* is *F*” (as in, e.g., “3 is prime”), and
-2. “*a* is *R*-related to *b*” (as in, e.g., “4 is greater than 3”), and
-3. “There are some *F*s” (as in, e.g., “There are some prime numbers between 10 and 20”).
+1. “*a* is *R*-related to *b*” (as in, e.g., “4 is greater than 3”), and
+1. “There are some *F*s” (as in, e.g., “There are some prime numbers between 10 and 20”).
 
 Ontological-commitment arguments for platonism are arguably already present in the works of Plato, but the first really clear formulation of an ontological-commitment argument was given by Frege (see, e.g., his 1884, 1892, 1893/1903, 1918/19).
 
@@ -256,7 +256,7 @@ Once we appreciate the fact that psychologism involves a semantic thesis, the vi
 You might think that the above arguments target an implausible version of psychologism; more specifically, you might think that advocates of psychologism could say not that our mathematical theories are about *actual* mental things that really exist in really human heads, but rather that our mathematical theories are claims about what sorts of ideas it would be *possible to construct* in our heads. But now we have to ask what a *possible idea* is. Assuming that we don’t endorse a Lewisian (1986) modal realism according to which every possible idea really exists in a real human head in some real possible world, then it would seem that either
 
 1. possible ideas are abstract objects of some kind (thus, making this possible-idea view a version of platonism, rather than psychologism), or
-2. there are really no such things as possible ideas (thus, making this view a version of nominalism—in particular, this view would involve a rejection of premise [2], rather than premise [8]).
+1. there are really no such things as possible ideas (thus, making this view a version of nominalism—in particular, this view would involve a rejection of premise [2], rather than premise [8]).
 
 #### 4.1.2 Physicalism/Immanent Realism and the Rejection of Premise [7]
 
@@ -281,15 +281,15 @@ One way for nominalists to respond to the argument in [1]–[11] is to reject pr
 *Mathematical Error Theory* (aka, *Mathematical Fictionalism*):
 
 1. The platonist’s face-value semantics of mathematical discourse is correct (i.e., sentences like “3 is prime” do *purport* to be about abstract objects); but
-2. there are no such things as abstract objects; and so
-3. these sentences (and, indeed, our mathematical theories) are not true.
+1. there are no such things as abstract objects; and so
+1. these sentences (and, indeed, our mathematical theories) are not true.
 
 Thus, on this view, just as *Alice in Wonderland* is not true because there are no such things as talking rabbits, hookah-smoking caterpillars, and so on, so too our mathematical theories are not true because there are no such things as numbers and sets and so on.[^note-7] (Fictionalist views have been developed by numerous philosophers, as we will see in discussing the objections to fictionalism and the responses to those objections that fictionalists have mounted.)
 
 There are a few different ways that platonists might try to argue against fictionalism. The most famous and widely discussed argument against fictionalism is the *Quine-Putnam indispensability argument* (see Quine 1948, 1951; Putnam 1972, 2012; and Colyvan 2001)[^colyvan-2001][^putnam-1972][^putnam-2012][^quine-1948][^quine-1951]. This argument (or at any rate, one version of it) proceeds as follows: it cannot be that mathematics is untrue, as fictionalists suggest, because
 
 1. mathematics is an indispensable part of our physical theories (e.g., quantum mechanics, general relativity theory, evolutionary theory, and so on) and so
-2. if we want to maintain that our physical theories are true (and surely we do—we don’t want our disbelief in abstract objects to force us to be anti-realists about natural science), then we have to maintain that our mathematical theories are true.
+1. if we want to maintain that our physical theories are true (and surely we do—we don’t want our disbelief in abstract objects to force us to be anti-realists about natural science), then we have to maintain that our mathematical theories are true.
 
 Fictionalists have developed two different responses to the Quine-Putnam argument. *The hard-road response*, developed by Field (1980, 1989)[^field-1980][^field-1989] and Balaguer (1998a)[^balaguer-1998a], is based on the claim that mathematics is, in fact, not indispensable to empirical science—i.e., that our empirical theories can be *nominalized*, or reformulated in a way that avoids reference to abstract objects. The *easy-road* response, developed by Balaguer (1998a)[^balaguer-1998a], Rosen (2001)[^rosen-2001], Yablo (2001, 2002, 2005)[^yablo-2001][^yablo-2002][^yablo-2005], Bueno (2009)[^bueno-2009], Leng (2005a, 2010)[^leng-2005a][^leng-2010], and perhaps Melia (2000)[^melia-2000], is to grant the indispensability of mathematics to empirical science and to simply account for the relevant applications from a fictionalist point of view. (A counterresponse to the easy-road response has been given by Colyvan (2002)[^colyvan-2002], Baker (2005, 2009)[^baker-2005][^baker-2009], and Baron (2020)[^baron-2020], who argue that fictionalists can’t account for the *explanatory* role that mathematics plays in science; responses to the explanatory version of the indispensability argument have been given by Melia (2002)[^melia-2002], Leng (2005b)[^leng-2005b], Bangu (2008)[^bangu-2008], Daly and Langford (2009), Martínez-Vidal and Rivas-de-Castro (2020), and Boyce (2021)[^boyce-2021].)
 
@@ -334,8 +334,8 @@ It is of course true that we can endorse a replacement view of this kind. But it
 A third nominalist strategy is to reject premise [3] and the standard criterion of ontological commitment. The most obvious way to do this is to endorse the following view:
 
 1. simple mathematical sentences like “3 is prime” should be read as being of the form “*a* is *F*” and as being about abstract objects (e.g., “3” should be taken as denoting the number 3, which could only be an abstract object, and “3 is prime” should be taken as being a claim about that object); and
-2. abstract objects—in particular, mathematical objects like the number 3—don’t exist (and the claim here is that they don’t have any sort of being whatsoever, so this is not a Meinongian view); but
-3. sentences like “3 is prime” are still literally true.
+1. abstract objects—in particular, mathematical objects like the number 3—don’t exist (and the claim here is that they don’t have any sort of being whatsoever, so this is not a Meinongian view); but
+1. sentences like “3 is prime” are still literally true.
 
 Thus, on this view, a claim about an object *a* can be true even if that object doesn’t exist at all. Let’s call this view *thin-truth-ism*. Views of this general kind have been endorsed by Azzouni (1994, 2004)[^azzouni-1994][^azzouni-2004], Salmon (1998)[^salmon-1998], and Bueno (2005)[^bueno-2005].
 
@@ -346,15 +346,15 @@ Most philosophers find this view extremely hard to believe. Indeed, a lot of phi
 Here’s a quick argument for thinking that thin-truth-ists are using “true” in a non-standard way:
 
 1. sentences like “Mars doesn’t exist at all, but it’s red” seem contradictory to us (ordinary speakers of English); but
-2. thin-truth-ism implies that they’re not contradictory; and so
-3. thin-truth-ism is out of step with ordinary usage.
+1. thin-truth-ism implies that they’re not contradictory; and so
+1. thin-truth-ism is out of step with ordinary usage.
 
 Another worry one might raise about thin-truth-ism is that it only differs from fictionalism in a merely verbal way. Let “thin-true” express the kind of truth that thin-truth-ists have in mind, and let “thick-true” express the kind of truth that everyone else in the debate has in mind (i.e., platonists, fictionalists, paraphrase nominalists, and so on). Given this, fictionalists and thin-truth-ists will both endorse all of the following claims:
 
 1. platonists are right that “3 is prime” is a claim about the number 3; and
-2. there is no such thing as the number 3; so
-3. “3 is prime” isn’t thick-true; but despite this,
-4. “3 is prime” is thin-true.
+1. there is no such thing as the number 3; so
+1. “3 is prime” isn’t thick-true; but despite this,
+1. “3 is prime” is thin-true.
 
 Now, of course, thin-truth-ists and fictionalists will disagree about whether “3 is prime” is *true*, but this will collapse into a disagreement about whether thin-truth or thick-truth is *real* truth, and this is just a disagreement about what the word “true” means in ordinary folk English, and it’s hard to see why an empirical question about how the folk happen to use some word is relevant to the debate about the existence of mathematical objects.
 
@@ -369,7 +369,7 @@ It can be hard to pin down the difference between this view and fictionalism. Wa
 The standard view since Quine (1948)[^quine-1948], in analytic philosophy, is that conventionalist views of the kind under discussion here aren’t true because sentences of the form “*a* is *F*” and “There are some *F*s”—aren’t analytic. The reason these sentences aren’t analytic according to this view is that
 
 1. the standard criterion of ontological commitment articulated in section 3 is true, and so sentences of the form “*a* is *F*” and “There are some *F*s” can’t be true unless objects of the relevant kinds actually exist in reality; and
-2. we can’t define objects into existence.
+1. we can’t define objects into existence.
 
 ### 4.2 Properties and Relations
 
@@ -418,12 +418,12 @@ where “*m*” denotes Mars, “*v*” denotes Venus, “$\exists$” is a seco
 Another view that employs higher-order resources, developed by Trueman (2024) and Button and Trueman (2024), combines a fictionalist/error-theoretic view of *universals* with a realist view of *properties*, where
 
 1. universals are (or are *supposed* to be) objects of a kind that are picked out by words like “wisdom” and “redness”, and
-2. properties aren’t objects at all and are, rather, higher-type entities picked out by expressions like “…is wise” and “…is red”.
+1. properties aren’t objects at all and are, rather, higher-type entities picked out by expressions like “…is wise” and “…is red”.
 
 It might seem that this view is just a non-standard version of platonism—because it might seem that properties of this kind could only be abstract entities. And this is especially true if we endorse the existence of *uninstantiated* properties, as Button and Trueman do. Now, higher-order-ists of the Button-Trueman kind could respond here by claiming that the idea that these properties are abstract is unintelligible—because if we tried to articulate this idea, we’d end up saying things like “Is red is abstract”, which isn’t even grammatical. But there might be ways to press the issue here and force higher-order-ists to choose between
 
 1. a non-standard version of platonism according to which properties are non-physical, non-mental entities, and
-2. a nominalistic view according to which properties don’t really exist in an “out-there-in-reality” kind of way.
+1. a nominalistic view according to which properties don’t really exist in an “out-there-in-reality” kind of way.
 
 ### 4.3 Propositions
 
@@ -436,8 +436,8 @@ Obama believes that snow is white.
 The idea, then, is to argue for a platonistic view of propositions by arguing that
 
 1. sentences like [O] are true, and
-2. they involve ontological commitments to propositions, and
-3. propositions are abstract objects.
+1. they involve ontological commitments to propositions, and
+1. propositions are abstract objects.
 
 (The most important figure in the development of arguments of this kind is Frege [1892, 1918/19]. Other relevant figures [who wouldn’t all endorse an argument of this kind] include Russell [1905, 1911], Church [1950, 1954], Quine [1956], Kaplan [1968, 1989], Kripke [1972, 1979], Schiffer [1977, 1987, 1994], Perry [1979], Evans [1981], Peacocke [1981], Barwise and Perry [1983], Bealer [1982, 1993], Zalta [1983, 1988], Katz [1986], Salmon [1986], Soames [1987, 2014], Forbes [1987], Crimmins and Perry [1989], Richard [1990], Crimmins [1998], Recanati [1993, 2000], King [1995, 2014], Braun [1998], and Saul [1999].)
 
@@ -472,14 +472,14 @@ Boris believes that snow is white. Jerry believes that snow is white. Therefore,
 This argument seems clearly valid; but this seems to rule out the idea that the belief reports here are about sentence tokens. For (a) in order to account for the validity of the argument, we have to take the two “that”-clauses to refer to the same thing, and (b) there is no sentence token that they could both refer to. First of all, they couldn’t refer to any external sentence token (or, for that matter, any sentence type associated with any natural language), because
 
 1. if the first “that”-clause refers to such a sentence, it would presumably be a Russian sentence, since Boris speaks only Russian;[^note-9] and
-2. if the second “that”-clause refers to such a sentence, it would presumably be an English sentence, since Jerry speaks only English; and so
-3. the two “that”-clauses cannot both refer to the same external sentence token (or natural-language sentence type).
+1. if the second “that”-clause refers to such a sentence, it would presumably be an English sentence, since Jerry speaks only English; and so
+1. the two “that”-clauses cannot both refer to the same external sentence token (or natural-language sentence type).
 
 And second, they cannot refer to any mentalese sentence token, because
 
 1. if the first “that”-clause refers to such a sentence, it would presumably be in Boris’s head; and
-2. if the second “that”-clause refers to such a sentence, it would presumably be in Jerry’s head; and so
-3. the two “that”-clauses cannot both refer to the same mentalese sentence token.
+1. if the second “that”-clause refers to such a sentence, it would presumably be in Jerry’s head; and so
+1. the two “that”-clauses cannot both refer to the same mentalese sentence token.
 
 Therefore, it seems to follow that the “that”-clauses in the above argument do not refer to sentence tokens of any kind. And since these are ordinary belief ascriptions, it follows that, in general, the “that”-clauses that appear in ordinary belief ascriptions do not refer to sentence tokens.
 
@@ -544,8 +544,8 @@ On Frege’s view, principles like these are true, and so they commit us to the 
 Frege’s definitions of numbers, lines, and shapes in terms of extensions can be formulated as follows:
 
 1. the number of *F*s is the extension of the concept *equinumerous with F* (that is, it is the set of all concepts that have exactly as many objects falling under them as does *F*); and
-2. the direction of line *a* is the extension of the concept *parallel to a*; and
-3. the shape of figure *a* is the extension of the concept *geometrically similar to a*.
+1. the direction of line *a* is the extension of the concept *parallel to a*; and
+1. the shape of figure *a* is the extension of the concept *geometrically similar to a*.
 
 A similar approach can be used to define other kinds of logical objects. For instance, the truth value of the proposition *p* can be identified with the extension of the concept *equivalent to p* (i.e., the concept *true if and only if p is true*).
 
@@ -636,8 +636,8 @@ In any event, most of the philosophers who have rejected [B3] have been happy to
 One version of the reject-[B3] strategy, implicit in the writings of Quine (1951: §6) and developed by Steiner (1975: chapter four, especially section IV) and Resnik (1997: chapter 7), is to argue that we have good reason to believe that our mathematical theories are true, even though we don’t have any contact with mathematical objects, because
 
 1. these theories are embedded in our empirical theories, and
-2. these empirical theories (including their mathematical parts) have been confirmed by empirical evidence, and so
-3. we have empirical evidence for believing that our mathematical theories are true and, hence, that abstract mathematical objects exist.
+1. these empirical theories (including their mathematical parts) have been confirmed by empirical evidence, and so
+1. we have empirical evidence for believing that our mathematical theories are true and, hence, that abstract mathematical objects exist.
 
 Notice that this view involves the controversial thesis that *confirmation is holistic*, i.e., that entire theories are confirmed by pieces of evidence that seem to confirm only parts of theories. One might doubt that confirmation is holistic in this way (see, e.g., Sober 1993, Maddy 1992, and Balaguer 1998a)[^balaguer-1998a][^maddy-1992][^sober-1993]. Moreover, even if one grants that confirmation is holistic, one might worry that this view leaves unexplained the fact that mathematicians are capable of acquiring knowledge of their theories before these theories are applied in empirical science.
 
@@ -659,7 +659,7 @@ The FBP-based response to the epistemological argument has probably been the mos
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=platonism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/platonism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=platonism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/platonism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=platonism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/platonism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=platonism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/platonism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -680,7 +680,7 @@ The FBP-based response to the epistemological argument has probably been the mos
 [^note-4]: It is worth pausing to note why this principle says only that we’re committed by the singular terms in *simple* sentences and the existential quantifiers in *existential* sentences. The reason is that some singular terms and existential quantifiers are not ontologically committing. For instance, if I say “If Santa Claus lives at the North Pole, then we should be able to find him”, I have not committed to the existence of Santa Claus; and if I say “If there is a God, then there is a tooth fairy”, I have not committed to the existence of a God or a tooth fairy. This problem is avoided by concentrating on
 
 1. (a) singular terms within simple sentences, or atomic sentences, i.e., sentences of form “*a* is *F*”, “*a* is *R*-related to *b*”, “*a*, *b*, and *c* are *S*-related”, etc.; and
-2. (b) existential quantifiers in what we are calling existential sentences, i.e., sentences in which the existential quantifier is the *main logical operator*, i.e., sentences of the form “There is an object such that…”.
+1. (b) existential quantifiers in what we are calling existential sentences, i.e., sentences in which the existential quantifier is the *main logical operator*, i.e., sentences of the form “There is an object such that…”.
 
 Now, it would be wrong to say that these are the only sentences that are ontologically committing—e.g., we’re committed by the singular term and existential quantifier in the sentence “Mars is a planet and there exist some teeth”, and this sentence doesn’t fit into category (a) or (b)—but for present purposes, we can ignore such sentences and concentrate on sentences in categories (a) and (b).
 

@@ -17,12 +17,12 @@ This article has several related aims. The first is to provide a general overvie
 Political representation, on almost any account, will exhibit the following seven components:
 
 1. *a representing party* (e.g., the representative, an organization, movement, state agency);
-2. *a represented party* (e.g., the constituents, the clients, the voters);
-3. *something that is being represented* (e.g., opinions, perspectives, preferences, interests, needs, claims, discourses);
-4. *the main activity of a representative* (e.g., constructing claims, building constituencies, mobilizing, advocating);
-5. *a setting in which the representation occurs*;
-6. *an audience before which the representation occurs*; and
-7. *something that is left out* (e.g., the opinions, interests, and perspectives not voiced).
+1. *a represented party* (e.g., the constituents, the clients, the voters);
+1. *something that is being represented* (e.g., opinions, perspectives, preferences, interests, needs, claims, discourses);
+1. *the main activity of a representative* (e.g., constructing claims, building constituencies, mobilizing, advocating);
+1. *a setting in which the representation occurs*;
+1. *an audience before which the representation occurs*; and
+1. *something that is left out* (e.g., the opinions, interests, and perspectives not voiced).
 
 Theories of political representation often begin by specifying the terms for the first six components. For instance, historically, democratic theorists have focused primarily on formal representatives—that is, on representatives who hold elected or appointed public offices. Their accounts tend to emphasize the essential role that authorization and accountability mechanisms play in making someone a representative. Other theorists instead focus their discussions on informal representatives (e.g., Montanaro 2012; Salkin 2024)[^montanaro-2012][^salkin-2024]. Because theories of political representation can focus on different kinds of political actors and different political contexts, a fully general concept of political representation remains elusive (but see Rehfeld (2006)[^rehfeld-2006] who offers a general theory of representation which simply identifies representation by reference to a relevant audience accepting a person as a representative). The seventh component—something that is left out—can be inferred or explicitly identified (Dovi 2020)[^dovi-2020][^dovi-2020-2].
 
@@ -31,29 +31,29 @@ As discussed throughout this article, a rich literature on representation has de
 Pitkin offers one of the most comprehensive and influential discussions of the concept of political representation (for a discussion of her influence, see Dovi 2015)[^dovi-2015]. Pitkin provides an ordinary language conceptual analysis of different conceptions of political representation, maintaining that to understand the concept of political representation, one must consider the different ways the term *representation* is used. Each use of *representation* provides what Pitkin calls a “view” of the concept of representation. For Pitkin, the four different views of representation are formalistic representation, descriptive representation, symbolic representation, and substantive representation. For a brief description of each of these views, see the following chart.
 
 1. **Formalistic Representation**:
-2. *Brief Description*. Concerns the institutional arrangements that precede and initiate representation. Formal representation has two dimensions: authorization and accountability.
-3. *Main Research Question*. What is the institutional position of a representative?
-4. *Implicit Standards for Evaluating Representatives*. None.
-5. **Authorization:**
-6. *Brief Description*. The means by which a representative obtains their standing, status, position, or office.
-7. *Main Research Questions*. What is the process by which a representative gains power (e.g., elections or appointment) and how does a representative enforce their decisions?
-8. *Implicit Standards for Evaluating Representatives*. No standards for assessing how well a representative behaves. One can merely assess whether a representative legitimately holds their position.
-9. **Accountability:**
-10. *Brief Description*. The ability of constituents to punish their representative for failing to act in accordance with their wishes (e.g., voting an elected official out of office) or the responsiveness of the representative to the constituents.
-11. *Main Research Questions*. What are the sanctioning mechanisms available to constituents? Is the representative responsive to their constituents’ preferences? Does the representative justify their actions to the represented?
-12. *Implicit Standards for Evaluating Representatives*. No standards for assessing how well a representative behaves. One can merely determine whether a representative can be sanctioned or has been responsive.
-13. **Symbolic Representation:**
-14. *Brief Description*. The ways a representative “stands for” the represented—that is, the emblematic meaning that a representative has for those being represented.
-15. *Main Research Question*. What kind of response is invoked by the representative in those being represented?
-16. *Implicit Standards for Evaluating Representatives*. A representative is assessed in terms of the degree of acceptance that the representative has among the represented.
-17. **Descriptive Representation:**
-18. *Brief Description*. The extent to which a representative resembles those being represented.
-19. *Main Research Question*. Does the representative look like, have common interests with, or share certain experiences with the represented?
-20. *Implicit Standards for Evaluating Representatives*. A representative is assessed by the accuracy of the resemblance between the representative and the represented.
-21. **Substantive Representation:**
-22. *Brief Description*. The activity of representatives—that is, the actions taken on behalf of, in the interest of, as an agent of, and as a substitute for the represented.
-23. *Main Research Question*. Does the representative advance policy preferences that serve the interests of the represented?
-24. *Implicit Standards for Evaluating Representatives*. A representative is assessed by the extent to which policy outcomes they advance serve the best interests of their constituents. Some understand best interests in terms of constituents’ expressed preferences while others invoke objective standards to identify best interests.
+1. *Brief Description*. Concerns the institutional arrangements that precede and initiate representation. Formal representation has two dimensions: authorization and accountability.
+1. *Main Research Question*. What is the institutional position of a representative?
+1. *Implicit Standards for Evaluating Representatives*. None.
+1. **Authorization:**
+1. *Brief Description*. The means by which a representative obtains their standing, status, position, or office.
+1. *Main Research Questions*. What is the process by which a representative gains power (e.g., elections or appointment) and how does a representative enforce their decisions?
+1. *Implicit Standards for Evaluating Representatives*. No standards for assessing how well a representative behaves. One can merely assess whether a representative legitimately holds their position.
+1. **Accountability:**
+1. *Brief Description*. The ability of constituents to punish their representative for failing to act in accordance with their wishes (e.g., voting an elected official out of office) or the responsiveness of the representative to the constituents.
+1. *Main Research Questions*. What are the sanctioning mechanisms available to constituents? Is the representative responsive to their constituents’ preferences? Does the representative justify their actions to the represented?
+1. *Implicit Standards for Evaluating Representatives*. No standards for assessing how well a representative behaves. One can merely determine whether a representative can be sanctioned or has been responsive.
+1. **Symbolic Representation:**
+1. *Brief Description*. The ways a representative “stands for” the represented—that is, the emblematic meaning that a representative has for those being represented.
+1. *Main Research Question*. What kind of response is invoked by the representative in those being represented?
+1. *Implicit Standards for Evaluating Representatives*. A representative is assessed in terms of the degree of acceptance that the representative has among the represented.
+1. **Descriptive Representation:**
+1. *Brief Description*. The extent to which a representative resembles those being represented.
+1. *Main Research Question*. Does the representative look like, have common interests with, or share certain experiences with the represented?
+1. *Implicit Standards for Evaluating Representatives*. A representative is assessed by the accuracy of the resemblance between the representative and the represented.
+1. **Substantive Representation:**
+1. *Brief Description*. The activity of representatives—that is, the actions taken on behalf of, in the interest of, as an agent of, and as a substitute for the represented.
+1. *Main Research Question*. Does the representative advance policy preferences that serve the interests of the represented?
+1. *Implicit Standards for Evaluating Representatives*. A representative is assessed by the extent to which policy outcomes they advance serve the best interests of their constituents. Some understand best interests in terms of constituents’ expressed preferences while others invoke objective standards to identify best interests.
 
 However, Pitkin never explains how these different views of political representation fit together. At times, she suggests that the concept of representation is unified. For instance, she compares the concept of representation “to a rather complicated, convoluted three dimensional structure in the middle of a dark enclosure” (1967: 10). The different views of representation are “unified” to the extent that they share an underlying structure.
 
@@ -170,8 +170,8 @@ Williams identifies three dimensions of representation that affect how this conv
 Williams further identifies three requirements for proper mediation (voice, trust, and memory) and for justifying the presence of marginalized groups in politics:
 
 1. *Voice*: Drawing on the experiences of American women trying to gain equal citizenship, Williams argues that historically disadvantaged groups need a voice in legislative decision-making. The deliberative quality of legislative institutions requires individuals who have been politically excluded to be present.
-2. *Trust:* Trust is necessary for representatives to properly mediate the legislator-constituent relationship. Given the consistent patterns of betrayal of African Americans by privileged white citizens, African Americans have good reason to distrust white representatives and the institutions themselves. Accordingly, Williams recommends that relationships of distrust can be “at least partially mended if the disadvantaged group is represented by its own members” (1998: 14).
-3. *Memory*: Finally, Williams shows how the aggregation of citizens into representable constituencies must be mediated in light of memory. In particular, she argues that the boundaries of collective political identities are partially determined by past experiences of the group—what Williams calls “memory”. Certain persistent and recurring patterns of marginalization can justify having institutional mechanisms that guarantee certain oppressed populations presence in decision-making bodies and influence on public policy outcomes.
+1. *Trust:* Trust is necessary for representatives to properly mediate the legislator-constituent relationship. Given the consistent patterns of betrayal of African Americans by privileged white citizens, African Americans have good reason to distrust white representatives and the institutions themselves. Accordingly, Williams recommends that relationships of distrust can be “at least partially mended if the disadvantaged group is represented by its own members” (1998: 14).
+1. *Memory*: Finally, Williams shows how the aggregation of citizens into representable constituencies must be mediated in light of memory. In particular, she argues that the boundaries of collective political identities are partially determined by past experiences of the group—what Williams calls “memory”. Certain persistent and recurring patterns of marginalization can justify having institutional mechanisms that guarantee certain oppressed populations presence in decision-making bodies and influence on public policy outcomes.
 
 Williams advances the *representation as mediation* account because she found existing descriptive and normative accounts of liberal representation lacking. Williams identifies two strands in liberal representation: first, the “ideal of fair representation as an outcome of free and open elections in which every citizen has an equally weighted vote” (1998: 57); second, interest group pluralism, which Williams describes as the “theory of the organization of shared social interests with the purpose of securing the equitable representation … of those groups in public policies” (1998: 57). Together, the two strands are thought to provide sufficient grounds for fair representation. However, the unjust treatment of marginalized groups in the United States reveals how liberal representation does not adequately transform the values and concerns of certain groups into public policies. Accordingly, Williams designed her conception of representation as mediation to supplement existing accounts of liberal representation. Her work thereby expands the main question of representation beyond that of institutional design and challenges those who understand representation simply as matters of formal procedures of authorization and accountability.
 
@@ -220,9 +220,9 @@ Others recognize its problems and limitations too. For instance, some descriptiv
 Consider how in response to Pitkin’s criticism of descriptive representation, Anne Phillips (1998: 228)[^phillips-1998] offers four arguments about why descriptive representation matters:
 
 1. In her “role model argument”, Phillips claims that members of historically disadvantaged groups benefit from seeing members of their group in positions of representation. Their presence inspires imitation. As a result, having a woman in office can increase other women’s self-esteem and their capacity to assume leadership roles.
-2. In her “justice argument”, Phillips maintains that descriptive representatives are needed to compensate for past and continued injustices toward certain groups. Past and present betrayals by privileged groups create a belief that trust can be given only to descriptive representatives. The presence of descriptive representatives can also partially compensate for those betrayals. The justice argument examines patterns of inequality to reveal the need for descriptive representation.
-3. Her third argument focuses on “overlooked interests”. Descriptive representation allows historically excluded groups to get onto the political agenda their previously ignored perspectives, issues, and interests. Deliberations about public policy will be improved by having a more diverse set of representatives whose experiences allow them to identify what is missing in current policy debates.
-4. Finally, Phillips advances the “revitalized democracy” argument, which asserts that a commitment to diverse representation is necessary for increasing political participation and strengthening the legitimacy of democratic institutions. (For an updated discussion of arguments for descriptive representation, see Dovi 2007a.)[^dovi-2007a]
+1. In her “justice argument”, Phillips maintains that descriptive representatives are needed to compensate for past and continued injustices toward certain groups. Past and present betrayals by privileged groups create a belief that trust can be given only to descriptive representatives. The presence of descriptive representatives can also partially compensate for those betrayals. The justice argument examines patterns of inequality to reveal the need for descriptive representation.
+1. Her third argument focuses on “overlooked interests”. Descriptive representation allows historically excluded groups to get onto the political agenda their previously ignored perspectives, issues, and interests. Deliberations about public policy will be improved by having a more diverse set of representatives whose experiences allow them to identify what is missing in current policy debates.
+1. Finally, Phillips advances the “revitalized democracy” argument, which asserts that a commitment to diverse representation is necessary for increasing political participation and strengthening the legitimacy of democratic institutions. (For an updated discussion of arguments for descriptive representation, see Dovi 2007a.)[^dovi-2007a]
 
 Iris Marion Young (1986, 2000)[^young-1986][^young-2000] offers an alternative account of descriptive representation. Young stresses that attempts to include more voices in the political arena can suppress other voices. She illustrates this point using the example of a Latino representative who might inadvertently represent straight Latinos at the expense of gay and lesbian Latinos (1986: 350). For Young, the suppression of differences is a problem for *all* representation (1986: 351) arising from the general difficulty of one person representing many. Hence, it is unreasonable to assume that representation should be characterized by a “relation of identity” (1986: 351, 354–355, 357). The legitimacy of a representative is not primarily a function of their similarities to the represented.
 
@@ -235,10 +235,10 @@ In her discussion of informal representation, Wendy Salkin (2024: 203)[^salkin-2
 After revealing the limitations and problems with these arguments for descriptive informal political representatives, Salkin (2024: 223–234)[^salkin-2024] argues that informal political representation by *nondescriptive representatives*—that is, representatives “who share[] neither characteristic nor experience nor background with a given group’s members”—“may be permissible in contexts in which (1) descriptive informal political representation is unavailable or inadvisable but (2) informal political representation of some sort would benefit the represented group or even be necessary for them to receive some political good” (2024: 223). Salkin identifies “five contexts in which there are compelling, though not necessarily dispositive, reasons to allow for nondescriptive [informal political representatives]”:
 
 1. *restricted access*: in fora from which descriptive informal political representatives are excluded;
-2. *burden*: when it would be objectionably burdensome for descriptive informal political representatives to represent;
-3. *discounting*: when it is reasonably foreseeable that a given audience is likely to regard a descriptive informal political representative to be less credible than a nondescriptive informal political representative as a source of information about a represented group;
-4. *explicit request*: when a represented group’s members explicitly request representation by nondescriptive informal political representatives; and
-5. *risk of exposure*: when serving as descriptive informal political representatives would require representatives to publicly disclose their relationship to or membership in the represented group in a manner that would render them vulnerable to serious harm.
+1. *burden*: when it would be objectionably burdensome for descriptive informal political representatives to represent;
+1. *discounting*: when it is reasonably foreseeable that a given audience is likely to regard a descriptive informal political representative to be less credible than a nondescriptive informal political representative as a source of information about a represented group;
+1. *explicit request*: when a represented group’s members explicitly request representation by nondescriptive informal political representatives; and
+1. *risk of exposure*: when serving as descriptive informal political representatives would require representatives to publicly disclose their relationship to or membership in the represented group in a manner that would render them vulnerable to serious harm.
 
 ### 3.6 What is the Relationship Between Democracy and Representation?
 
@@ -306,7 +306,7 @@ In addition to these lines of inquiry, Salkin (2024: 265–275)[^salkin-2024] id
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=political-representation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/political-representation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=political-representation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/political-representation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=political-representation" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/political-representation/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=political-representation&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/political-representation/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -35,8 +35,8 @@ The relation between these general sorts of contextualism—the substantive and 
 Again, EC is a semantic thesis: it concerns the *truth conditions* of ‘knowledge’ sentences, and/or the propositions expressed by utterances thereof.[^note-4] The thesis is that it is only relative to a contextually-determined standard that a ‘knowledge’ sentence expresses a complete proposition: change the standard, and you change what the sentence expresses; acontextually, however, no such proposition is expressed. In this respect, ‘knowledge’ utterances are supposed to resemble utterances involving uncontroversially context-sensitive terms. For instance, just what proposition is expressed by an utterance of
 
 1. ‘It is raining,’
-2. ‘I’m hungry,’ or
-3. ‘That’s red,’
+1. ‘I’m hungry,’ or
+1. ‘That’s red,’
 
 depends upon such facts as the location or identity of the speaker, and/or the referent of the demonstrative. Similarly, it is plausible (though not universally accepted—see, e.g., Cappelen and LePore, 2005a,b)[^cappelen-2005a] that ‘tallness’ and ‘flatness’ are context-sensitive, insofar as there are varying standards that one might have mind in applying either predicate which affect what is thereby said. Note, though, that insofar as the truth *value* of such utterances depends on context, that is because their truth *conditions*—or, the propositions expressed thereby—are so dependent. That is, it is not that (1)-(3) each has fixed truth-evaluable content, the truth *value* of which depends on context. Rather, *what propositions these sentences express* depends on the location of the utterer of (1), the identity of the speaker (2), and so on. It is only relative to such facts that tokenings of such sentences have specific contents, and just what contents they do have depends on context. So too for EC. It is misleading to say that ‘knowledge’ sentences’ truth *values* are context-variable (as do, e.g., Rieber (1998, 190)[^rieber-1998] and Cohen (1998, 289 and 2014, 70)). According to EC, those truth values shift only because *different propositions are expressed in different contexts*.
 
@@ -70,8 +70,8 @@ On the face of it, then, we are confronted with a paradox—a set of independent
 At first blush, it might seem that there are just three possible responses to SA:
 
 1. we can accept the skeptical conclusion;
-2. we can reject P2 and the closure principle upon which it trades; or
-3. we can reject P1.
+1. we can reject P2 and the closure principle upon which it trades; or
+1. we can reject P1.
 
 Essential to EC is the idea that these three options do not exhaust the possible responses to SA. And, according to proponents of EC, that is a good thing, since they generally hold that skepticism is unacceptable, that the closure principle is *extremely* plausible, but also that it is hard to see how P1 could be false.[^note-7] But if none of (i)-(iii) make for an attractive response to SA, what is left to deny?
 
@@ -334,7 +334,7 @@ Which, if either, of these responses to the problem Lewis sets is correct is a m
 A number of philosophers have found very plausible the idea that, in asserting that *p*, one represents oneself as knowing that *p*.[^note-23] Here, very quickly, is one route to this idea: If our talk is governed by ‘the Cooperative Principle’ (CP), then ‘saying’ itself presumes one’s striving to fulfill certain credal-epistemic conditions: chief among the Gricean maxims is that of Quality, ‘Try to make your contribution one that is true,’ along with its two more specific sub-maxims:
 
 1. ‘Do not say what you believe to be false;’ and
-2. ‘Do not say that for which you lack adequate evidence.’ (Grice 1989, 27)[^grice-1989]
+1. ‘Do not say that for which you lack adequate evidence.’ (Grice 1989, 27)[^grice-1989]
 
 Now notice that the properties addressed by Quality and its sub-maxims closely approximate what are generally taken to be the central conditions on knowing (so long as we are open-minded as to how to read ii—such that, e.g., ‘justification’ could be substituted for ‘evidence’). So it seems that, if one is striving to conform to CP, one will assert something only if one takes oneself to know it.
 
@@ -388,7 +388,7 @@ The various strengths and weakness of each of these views — considered both on
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contextualism-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/contextualism-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=contextualism-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/contextualism-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=contextualism-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/contextualism-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=contextualism-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/contextualism-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

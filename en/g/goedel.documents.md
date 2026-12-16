@@ -23,11 +23,11 @@ In recent years a number of teams have transcibed, either paritally or in toto, 
 In this section we direct the reader’s attention to document number 040363 in the Gödel Nachlass, a list entitled “My Notes, 1940–1970.” (For the list and a discussion of it see pp.94–99 of Wang 1996.) It was written during a period of illness, perhaps in order to direct future readers of the Nachlass to the material in it Gödel thought important. The list is as follows:
 
 1. About 1,000 stenographic pages (6 x 8 inches) of clearly written philosophical notes $(=$phil. [philosophical] assertions).
-2. Two phil. [philosophy] papers almost ready for print.
-3. Several 1,000s of pages of phil. [philosophical] excerpts and literature.
-4. The clearly written proofs of my cosmological results.
-5. About 600 clearly written pages of set-theoretical and logical results, quest. and conjectures (to some extent outstripped by recent developments).
-6. Many notes on intuit. [intuitionism] (the whole Ev. [Evidenz] on Main qu. [question] and other (pertaining to the Dial. [Dialetica] work and another work)) and other foundational questions, auch Literat. [Literatur]
+1. Two phil. [philosophy] papers almost ready for print.
+1. Several 1,000s of pages of phil. [philosophical] excerpts and literature.
+1. The clearly written proofs of my cosmological results.
+1. About 600 clearly written pages of set-theoretical and logical results, quest. and conjectures (to some extent outstripped by recent developments).
+1. Many notes on intuit. [intuitionism] (the whole Ev. [Evidenz] on Main qu. [question] and other (pertaining to the Dial. [Dialetica] work and another work)) and other foundational questions, auch Literat. [Literatur]
 
 Regarding item 2, a complicated footnote indicates that the two papers are one on Kant (Gödel \*1946/9-B2, Gödel \*1946/9-C1) and secondly, “Is Mathematics a Syntax of Language?” (Gödel \*1953/9-III and Gödel 1953/9-V.) Other manuscripts are mentioned in the footnote are his ontological proof, and his notes on his new consistency proof of the axiom of choice.
 

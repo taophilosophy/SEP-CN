@@ -19,7 +19,7 @@ This essay aims to clarify and evaluate some of these disagreements by exploring
 Two kinds of questions concerning redistribution can be identified:
 
 1. *Meaning/Status*: What does ‘redistribution’ mean? Does it have a unified and coherent meaning? What *kind* of a term is ‘redistribution’: Is it purely descriptive, so that we can classify practices as redistributive without evaluating them? Or does the correct application of the term, like democracy, liberty, and perhaps also coercion depend on evaluative judgments?[^note-1] To what kinds of social practices does redistribution refer, and in what sense are these practices redistributive? Does the concept of redistribution provide a helpful framework for understanding and evaluating institutional arrangements, or does it invite confusion?
-2. *Moral Significance*: Can social practices that are commonly said to involve redistribution be justified? In what contexts and for what purposes is it permissible to adopt these practices? Does the fact that a social practice involves redistribution count for or against it, or does it lack basic moral significance?
+1. *Moral Significance*: Can social practices that are commonly said to involve redistribution be justified? In what contexts and for what purposes is it permissible to adopt these practices? Does the fact that a social practice involves redistribution count for or against it, or does it lack basic moral significance?
 
 We might begin to address these questions by looking more closely at the *structure* of the concept of redistribution.
 
@@ -28,9 +28,9 @@ The concept of redistribution can be characterized in terms of four parameters. 
 In assessing whether and how redistribution has occurred, then, the following four questions must be answered:
 
 1. Among which (if any) *subjects* did the redistribution take place?
-2. Which (if any) *baseline* can be defined, of which the present distribution can be seen as a modification?
-3. Through which (if any) *social mechanism* was the redistribution brought about?
-4. Which (if any) *goods* have been redistributed?
+1. Which (if any) *baseline* can be defined, of which the present distribution can be seen as a modification?
+1. Through which (if any) *social mechanism* was the redistribution brought about?
+1. Which (if any) *goods* have been redistributed?
 
 Redistribution refers to modifications of the holdings of particular persons, collective agents, or groups (as defined in terms of non-resource holding characteristics), or changes in holdings by groups (as defined by resource holdings). Sometimes those from and to whom resources are redistributed are defined as individuals, other times as groups to which individuals are rigidly assigned (for example, Whites and Hispanics), and other times to groups that are defined by their holdings (for example, the top and bottom quintile). We can identify patterns in terms of rigidly identifiable persons (John and Sally) or groups (Whites and Hispanics) or, alternatively, ‘anonymously’ (for example, as a percentile graph or Lorenz curve). We can imagine a scenario in which, pursuant to some institutional reform, the average holdings of the richest quintile and the poorest quintile shift from <5,3> at time *t*₁ to <6,2> at time *t*₂, while the average holdings of Whites and Hispanics or the actual holdings of John and Sally remain unchanged. Whether redistribution has occurred, then, *can only be determined relative to the set of subjects that is identified*.
 
@@ -71,8 +71,8 @@ It is hard to see how redistribution in any of the diachronic senses could have 
 Purposive taking may appear to have basic moral significance, such that the fact that a policy involves purposive taking always counts against it. The thought here would be that we tend to develop plans and projects based on things in our physical possession — and it therefore seems wrong to us if these goods are expropriated from us and given to others. But our assessments of takings seem to depend wholly on background facts. With respect to the expropriated condominium discussed above, for example, our assessment of whether or not the Joneses’ rights were violated or infringed, or their interests unfairly harmed would seem to depend on the answers to three interconnected questions:
 
 1. Did the Jones family acquire the condominium that the government has redistributed through legitimate means?
-2. If the answer to 1 was ‘yes’, did the Jones family acquire a claim to exclusive and enduring use of the condominium?
-3. If the answer to 1 or 2 was ‘no’, was the government agency that carried out the expropriation exercising right authority in so doing?[^note-7]
+1. If the answer to 1 was ‘yes’, did the Jones family acquire a claim to exclusive and enduring use of the condominium?
+1. If the answer to 1 or 2 was ‘no’, was the government agency that carried out the expropriation exercising right authority in so doing?[^note-7]
 
 We can see the relevance of these considerations by imagining contexts in which the Jones family has stolen the condominium, or perhaps signed a time-sharing agreement, which entitle them to exclusive use of it only for two months of each year. Regardless of their deep attachment to the condominium, or the unpleasantness of having physical possessions forcefully expropriated, their interests are not unfairly harmed since they lack valid moral claims to its exclusive and enduring use.
 
@@ -130,7 +130,7 @@ But couching discussions of distributive justice in terms implied by redistribut
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=redistribution" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/redistribution/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=redistribution&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/redistribution/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=redistribution" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/redistribution/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=redistribution&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/redistribution/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

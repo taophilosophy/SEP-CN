@@ -111,20 +111,20 @@ The problem of the anaclastic is a complex, imperfectly understood problem. It n
 Descartes reduces the problem of the anaclastic into a series of five simpler problems (see Table 1):
 
 1. What is the shape of a line (lens) that focuses parallel rays of light to the same point?
-2. What is the relation between angle of incidence and angle of refraction (i.e., the law of refraction)?
-3. How is refraction caused by light passing from one medium to another?
-4. How does a ray of light penetrate a transparent body?
-5. What is the nature of the action of light?
-6. What is a natural power?
+1. What is the relation between angle of incidence and angle of refraction (i.e., the law of refraction)?
+1. How is refraction caused by light passing from one medium to another?
+1. How does a ray of light penetrate a transparent body?
+1. What is the nature of the action of light?
+1. What is a natural power?
 
 Problem (6) must be solved first by means of intuition, and the remaining problems must be answered in order:
 
 1. A natural power is…
-2. The nature of the action of light is…
-3. A ray of light penetrates a transparent body by…
-4. Refraction is caused by light passing from one medium to another when…
-5. The relation between the angle of incidence and the angle of refraction is…
-6. The shape of the line (lens) that focuses parallel rays of light to the same point is…
+1. The nature of the action of light is…
+1. A ray of light penetrates a transparent body by…
+1. Refraction is caused by light passing from one medium to another when…
+1. The relation between the angle of incidence and the angle of refraction is…
+1. The shape of the line (lens) that focuses parallel rays of light to the same point is…
 
 Table 1: Descartes’ proposed deduction of the anaclastic line (Garber 2001: 37)[^garber-2001]
 
@@ -314,15 +314,15 @@ These lines can only be found by means of the addition, subtraction, multiplicat
 
 A very elementary example of how multiplication may be performed on lines can be seen in the problem of squaring a line. Let line *a* be the given line, and let it be required to multiply *a* by itself $(x=a^2).$ To find the value of *x*, I simply construct the square $a^2$ below (see Fig. 7):
 
-![a line ](../assets/descartes-method/fg-lsc-a-line.svg)
+![a line](../assets/descartes-method/fg-lsc-a-line.svg)
 
 $a$
 
-![a square ](../assets/descartes-method/fg-lsc-b-square.svg)
+![a square](../assets/descartes-method/fg-lsc-b-square.svg)
 
 $a^2$
 
-![a cube ](../assets/descartes-method/fg-lsc-c-cube.svg)
+![a cube](../assets/descartes-method/fg-lsc-c-cube.svg)
 
 $a^3$
 
@@ -412,7 +412,7 @@ Other primary sources include:
 
 ## Academic Tools
 
-> <table> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-method" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-method/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-method&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/descartes-method/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-method" target="other">How to cite this entry</a>.</td> </tr> <tr> <td> <img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /> </td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-method/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td> <img src="../../symbols/inpho.png" alt="inpho icon" /> </td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-method&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td> <img src="../../symbols/pp.gif" alt="phil papers icon" /> </td> <td><a href="https://philpapers.org/sep/descartes-method/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

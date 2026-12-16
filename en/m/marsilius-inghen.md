@@ -15,16 +15,16 @@ Marsilius was a prolific writer. His work was the fruit of his teachings in Pari
 **Works on Logic and Epistemology**
 
 1. *Exposition of the Old Logic*
-2. Various *Questions* on the Old and New Logic
-3. *Summary* [Abbreviationes] *of the Old and New Logic*
-4. Treatises on the Properties of Terms: *On Supposition, Ampliation, Appellation, Restriction, Obligation, Insolubles, and Consequences*.
+1. Various *Questions* on the Old and New Logic
+1. *Summary* [Abbreviationes] *of the Old and New Logic*
+1. Treatises on the Properties of Terms: *On Supposition, Ampliation, Appellation, Restriction, Obligation, Insolubles, and Consequences*.
 
 **Works on Natural Philosophy and Metaphysics**
 
 1. *Summary* [Abbreviationes] *of Aristotle’s ‘Physics’*
-2. *Questions on Aristotle’s ‘On Generation and Corruption’*
-3. *Questions on Aristotle’s ‘De anima’*
-4. *Questions on Aristotle’s ‘Metaphysics’*
+1. *Questions on Aristotle’s ‘On Generation and Corruption’*
+1. *Questions on Aristotle’s ‘De anima’*
+1. *Questions on Aristotle’s ‘Metaphysics’*
 
 **Works on Ethics**
 
@@ -146,7 +146,7 @@ There are nine extant manuscripts of Marsilius’s commentary on the *Sentences*
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marsilius-inghen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marsilius-inghen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marsilius-inghen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marsilius-inghen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=marsilius-inghen" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/marsilius-inghen/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=marsilius-inghen&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/marsilius-inghen/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

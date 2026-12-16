@@ -15,9 +15,9 @@ We recall and refine some definitions from the entries on [classical logic](../l
 If K is a signature, then a *structure of signature* K, say *A*, consists of the following items:
 
 1. A set called the *domain* of *A* and written dom(*A*); it is usually assumed to be nonempty;
-2. for each individual constant *c* in K, an element *cᴬ* of dom(*A*);
-3. for each predicate symbol *P* of arity *n*, an *n*-ary relation *Pᴬ* on dom(*A*);
-4. for each function symbol *F* of arity *n*, an *n*-ary function *Fᴬ* from dom(*A*) to dom(*A*).
+1. for each individual constant *c* in K, an element *cᴬ* of dom(*A*);
+1. for each predicate symbol *P* of arity *n*, an *n*-ary relation *Pᴬ* on dom(*A*);
+1. for each function symbol *F* of arity *n*, an *n*-ary function *Fᴬ* from dom(*A*) to dom(*A*).
 
 The *elements* of *A* are the elements of dom(*A*). Likewise the *cardinality* or *power* of *A* is the cardinality of its domain. Since we can recover the signature K from the first-order language L that it generates, we can and will refer to structures of signature K as L-*structures*. We think of *c* as a name for the element *c*<sup>*A*</sup> in the structure *A*, and likewise with the other symbols.
 
@@ -245,7 +245,7 @@ In Shelah’s programme of classification theory, a central rôle is played by *
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modeltheory-fo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modeltheory-fo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modeltheory-fo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modeltheory-fo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modeltheory-fo" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modeltheory-fo/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modeltheory-fo&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modeltheory-fo/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

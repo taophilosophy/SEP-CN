@@ -33,15 +33,15 @@ Following the Five Precepts is said to lead to rebirth as a human and prevent re
 Other notable aspects of Buddhist moral discipline are captured in a list known as the Ten Good Courses of Action (Pāli *dasa-kusala-kamma-patha*). They are negatively phrased: each of the Ten Good Courses of Action just consists in refraining from the corresponding element of the Ten Bad Courses of Action. The Ten Bad Courses of Action are:
 
 1. Taking life
-2. Stealing
-3. Sexual misconduct
-4. Lying
-5. Divisive speech
-6. Harsh speech
-7. Idle chitchat
-8. Covetousness
-9. Malice
-10. Wrong view
+1. Stealing
+1. Sexual misconduct
+1. Lying
+1. Divisive speech
+1. Harsh speech
+1. Idle chitchat
+1. Covetousness
+1. Malice
+1. Wrong view
 
 (See Keown, 1992, 30 for this list, with somewhat different translations.)[^keown-1992] Note that the behaviors forbidden by four of the five precepts are included in this list, with the exception of drunkenness. The reason for omitting drunkenness may be that getting drunk does not necessarily harm others, though it may put one in a state in which the risk of harming others is much greater.
 
@@ -70,11 +70,11 @@ Most emotions that ordinary people experience are overcome or transformed by the
 The Mahāyāna path to awakening, like many textual discussions of that path, is organized around the qualities known as the Six Perfections (Skt. *pāramitā*). The Six Perfections are:
 
 1. Generosity (*dāna*)
-2. Moral discipline (*śīla*)
-3. Patient endurance (*kṣānti*)
-4. Perseverance (*vīrya*)
-5. Meditative stability (*dhyāna*)
-6. Wisdom (*prajñā)*
+1. Moral discipline (*śīla*)
+1. Patient endurance (*kṣānti*)
+1. Perseverance (*vīrya*)
+1. Meditative stability (*dhyāna*)
+1. Wisdom (*prajñā)*
 
 *Kṣānti*, the third perfection, is a complex concept, difficult to render with a single English word. It has three main aspects. One is the ability to endure and maintain one’s calm and clarity of intention in the face of obstacles such as frustrations, delays, and unpleasant sensations. “Patience” would be a plausible translation for this aspect of *kṣānti*. The second, and most important, aspect of the perfection is the ability to remain peaceful, not becoming angry, when other people harm us or cause difficulties for us. This second and primary aspect could justify a translation as “forbearance”. When insulted, someone with strong moral discipline would not retaliate, but might become angry and restrain the expression of the anger; someone with strong patient endurance would not become angry in the first place. The term *kṣānti* is also often used to refer to the ability to remain calm and not react with fear or anger when hearing presentations of the ultimate truth, the way things really are.
 
@@ -260,7 +260,7 @@ The moral concerns that AI, social media, and other forms of information technol
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-indian-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-indian-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-indian-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-indian-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ethics-indian-buddhism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ethics-indian-buddhism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ethics-indian-buddhism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ethics-indian-buddhism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

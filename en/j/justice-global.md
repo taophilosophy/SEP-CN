@@ -29,10 +29,10 @@ For further discussion of international justice, see the entry on [international
 In general, a theory of global justice aims to give us an account of what justice on a global scale consists in and this often includes discussion of the following components:
 
 1. identifying what should count as important problems of global justice
-2. positing solutions to each identified problem
-3. identifying who might have responsibilities in addressing the target problem
-4. arguing for positions about what particular agents (or collections of agents) ought to do in connection with solving each problem and
-5. providing a normative view which grounds (1)–(4).
+1. positing solutions to each identified problem
+1. identifying who might have responsibilities in addressing the target problem
+1. arguing for positions about what particular agents (or collections of agents) ought to do in connection with solving each problem and
+1. providing a normative view which grounds (1)–(4).
 
 Theories of global justice aim to help us understand our world better and what our responsibilities are in it. While some theorists aim purely at theoretical understanding, others hope also to provide an analysis that can be useful in practical policy making concerning global justice matters.
 
@@ -41,9 +41,9 @@ Theories of global justice aim to help us understand our world better and what o
 Problems of global justice arise when one (or more) of the following conditions obtain:
 
 1. Actions stemming from an agent, institution, practice, activity (and so on) that can be traced to one (or more) states negatively affect residents in another state.
-2. Institutions, practices, policies, activities (and so on) in one (or more) states could bring about a benefit or reduce harm to those resident in another state.
-3. There are normative considerations that require agents in one state to take certain actions with respect to agents or entities in another. Such actions might be mediated through institutions, policies, or norms.
-4. We cannot solve a problem that affects residents of one or more states without co-operation from other states.
+1. Institutions, practices, policies, activities (and so on) in one (or more) states could bring about a benefit or reduce harm to those resident in another state.
+1. There are normative considerations that require agents in one state to take certain actions with respect to agents or entities in another. Such actions might be mediated through institutions, policies, or norms.
+1. We cannot solve a problem that affects residents of one or more states without co-operation from other states.
 
 So, in general, a problem is one of global justice when the problem either affects agents resident in more than one state or the problem is unresolvable without their co-operation. For the problem to be considered genuinely global rather than regional it should affect more than one regional area.
 
@@ -72,13 +72,13 @@ Defenders of Rawls’s views argue that his position is more complex than is com
 Some key questions are:
 
 1. What principles should govern interactions among peoples at the global level?
-2. What are the causes of prosperity and are they traceable entirely to domestic factors or are international considerations relevant?
-3. What should count as the kind of prosperity or well-being that we are aiming to promote?
-4. Do we have an obligation to ensure people have their basic needs met and can otherwise lead “decent” lives, or should we be more concerned with global socio-economic equality?
-5. What duties do we have to those peoples who do not yet have what they need for self-determination or prosperity?
-6. If human rights serve an important role in world affairs, which rights should be on our list of those to endorse? What duties arise from such commitment?
-7. Can we properly hold nations to be entirely responsible for the well-being of their people and if so, in what kinds of conditions might this make sense? How do we encourage nations to take responsibility for their people’s well-being?
-8. When we consider what we owe one another, do compatriots deserve special consideration?
+1. What are the causes of prosperity and are they traceable entirely to domestic factors or are international considerations relevant?
+1. What should count as the kind of prosperity or well-being that we are aiming to promote?
+1. Do we have an obligation to ensure people have their basic needs met and can otherwise lead “decent” lives, or should we be more concerned with global socio-economic equality?
+1. What duties do we have to those peoples who do not yet have what they need for self-determination or prosperity?
+1. If human rights serve an important role in world affairs, which rights should be on our list of those to endorse? What duties arise from such commitment?
+1. Can we properly hold nations to be entirely responsible for the well-being of their people and if so, in what kinds of conditions might this make sense? How do we encourage nations to take responsibility for their people’s well-being?
+1. When we consider what we owe one another, do compatriots deserve special consideration?
 
 We trace some of the influential positions that have shaped answers to these questions next.
 
@@ -245,9 +245,9 @@ There are a number of global justice problems that need to be addressed, and thi
 In contrast to the idea of responsibility as involving finding fault and individual liability, Iris Marion Young develops a forward-looking model which she argues is more appropriate. She draws on the idea that participation via institutions sometimes produces injustice, so we have particular responsibilities to address injustice. We share responsibility for addressing injustice but we may have different degrees and kinds of responsibility. She offers different parameters of reasoning that can help individuals and organizations decide what might make the most sense for them to do in efforts to remedy injustice, given that there are so many injustices, whereas time and resources are limited. Using the case study of the global apparel industry she illustrates how the fact that we are positioned differently can entail varying but important responsibilities for all who participate in activities that sustain sweatshops. There are at least four parameters that agents can use in their reasoning:
 
 1. Power: we have different levels of influence and capacities to change processes. We should focus on those areas where we have greater capacities to change worrisome structural processes. This might mean focusing on a few key players who have both greater capacity to make changes themselves and to influence others.
-2. Privilege: some people have more privilege than others in relation to structures. So middle-class clothing consumers have more discretionary income, choice and ability to absorb costs – they can change their clothing purchasing practices more easily than those who earn minimum wage, have little discretionary income, and little ability to absorb further costs.
-3. Interest: All who have an interest in changing oppressive structures have responsibilities in connection with remedying these. This entails that “victims” too have important responsibilities since they have a great interest in eliminating oppression. In a nuanced analysis she argues that they might have responsibilities in certain contexts, such as to speak out about the harsh conditions in which they work. They must take some responsibility for resisting and challenging the structures. Without their participation the need for reforms may be rationalized away or reforms may not take the required form. These obligations may not always exist, especially when the costs of resistance would require extraordinary sacrifices.
-4. Collective ability: In some cases we already have collective organization capacities and resources that are well established. Sometimes it just makes good practical sense to draw on these. So, for instance, sometimes student associations, faith-based organizations, unions, or stockholder groups already exercise significant power in being able to coordinate like-minded members who are willing to take certain actions. She encourages us to harness organizational resources where doing so would prove effective.
+1. Privilege: some people have more privilege than others in relation to structures. So middle-class clothing consumers have more discretionary income, choice and ability to absorb costs – they can change their clothing purchasing practices more easily than those who earn minimum wage, have little discretionary income, and little ability to absorb further costs.
+1. Interest: All who have an interest in changing oppressive structures have responsibilities in connection with remedying these. This entails that “victims” too have important responsibilities since they have a great interest in eliminating oppression. In a nuanced analysis she argues that they might have responsibilities in certain contexts, such as to speak out about the harsh conditions in which they work. They must take some responsibility for resisting and challenging the structures. Without their participation the need for reforms may be rationalized away or reforms may not take the required form. These obligations may not always exist, especially when the costs of resistance would require extraordinary sacrifices.
+1. Collective ability: In some cases we already have collective organization capacities and resources that are well established. Sometimes it just makes good practical sense to draw on these. So, for instance, sometimes student associations, faith-based organizations, unions, or stockholder groups already exercise significant power in being able to coordinate like-minded members who are willing to take certain actions. She encourages us to harness organizational resources where doing so would prove effective.
 
 In summary, Young encourages us to think about how we can best take responsibility for reducing structural injustice by reflecting on these four parameters – different positions of power, privilege, interest and collective ability. (For comprehensive review of the merits of Young’s approach see McKeown 2018, 2021.)[^mckeown-2021][^mckeown-2018]
 
@@ -285,7 +285,7 @@ Philosophers also play central roles in methodological innovation, which can in 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-global" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-global/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-global&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justice-global/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=justice-global" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/justice-global/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=justice-global&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/justice-global/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

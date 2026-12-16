@@ -75,9 +75,9 @@ Another disagreement concerns whether forgiveness can be mistargeted. Many philo
 Most philosophers claim that the forgiver still judges that she was wronged and still judges that the wrongdoer had no good excuse, but has now moved on, gotten over it, or let it go. The forgiver no longer holds the wrong against the wrongdoer. Let us hold this assumption fixed throughout the remaining sections. In giving a more complete account of forgiveness we must specify the relevant sense in which, after forgiveness, the forgiver does not hold the wrong against the perpetrator. There is enormous disagreement on this matter. Some common but contested claims include the following:
 
 1. *Emotion*: forgiving necessarily includes moving past particular kinds of negative emotion. Forgiveness requires *feeling* more positively about the wrongdoer.
-2. *Judgments / Attitudes*: Forgiving necessarily includes forming comparatively positive judgements about and attitudes towards the wrongdoer. Forgiveness requires *thinking* more positively about the wrongdoer.
-3. *Behaviour*: Forgiving necessarily includes moving past particular kinds of negative treatment of the wrongdoer. Forgiveness requires *acting* more positively towards the wrongdoer.
-4. *Normative Power*: Forgiving is a commitment and/or an action that functions to change the *obligations* that bind the victim and the wrongdoer.
+1. *Judgments / Attitudes*: Forgiving necessarily includes forming comparatively positive judgements about and attitudes towards the wrongdoer. Forgiveness requires *thinking* more positively about the wrongdoer.
+1. *Behaviour*: Forgiving necessarily includes moving past particular kinds of negative treatment of the wrongdoer. Forgiveness requires *acting* more positively towards the wrongdoer.
+1. *Normative Power*: Forgiving is a commitment and/or an action that functions to change the *obligations* that bind the victim and the wrongdoer.
 
 Some philosophers believe that a single one of these claims captures the sense in which the forgiver has moved on and no longer holds the wrong against the perpetrator. Others endorse various combinations of these claims.
 
@@ -176,7 +176,7 @@ Many cases of forgiveness occur in political contexts but nonetheless feature in
 As we have seen, there is great disagreement as to which key properties must be possessed by the forgiver in a normal interpersonal case of forgiveness. Some say forgivers must be able to feel emotions such as resentment, to revise beliefs in light of reasons, and to make commitments to act in certain ways. When we ask whether group forgiveness is possible, there are additional disagreements over the following claims:
 
 1. Group forgiveness is possible only if a group can possess the same key properties as individuals who forgive and are forgiven
-2. Groups can in fact possess the requisite properties that are required for forgiving or being forgiven (whichever those properties happen to be)
+1. Groups can in fact possess the requisite properties that are required for forgiving or being forgiven (whichever those properties happen to be)
 
 Griswold endorses (1) and rejects (2). He maintains that normal interpersonal forgiveness can occur only when the victim feels negative reactive attitudes including resentment and then removes those negative emotions in response to the wrongdoer’s remorse and apology (2007a: 41, 52). Since a group of people cannot feel an emotion such as resentment as a group, Griswold argues, groups are not the kind of thing that can forgive (2007a: 142). Nonetheless, Griswold claims, groups sometimes do engage in a related but distinct process which he calls political apology and reconciliation. Notable examples include the Truth and Reconciliation Commission in South Africa (Tutu 1999; Griswold 2007a: 136; Allais 2008: 40; Cherry 2023: 65)[^allais-2008][^cherry-2023][^griswold-2007a][^tutu-1999] and the German Chancellor’s 1951 apology on behalf of Germany to the Jewish people for Nazi war crimes. (See also Brooks 2004; Biggar 2008)[^biggar-2008][^brooks-2004].
 
@@ -209,7 +209,7 @@ It is more common for people to take a morally positive view of forgiveness. Som
 In addition to the question of which positive moral property is universally possessed by forgiveness, we must distinguish between the following two kinds of universality claim (Russell 2023a: 76)[^russell-2023a]:
 
 1. *Universal positive evaluation*: every instance of forgiving has the relevant positive moral quality (e.g. is good, or is right, or is virtuous)
-2. *Universal recommendation*: every victim of culpable wrongdoing morally ought to forgive those who wronged them (or, it would be virtuous or praiseworthy for every victim of wrongdoing to forgive)
+1. *Universal recommendation*: every victim of culpable wrongdoing morally ought to forgive those who wronged them (or, it would be virtuous or praiseworthy for every victim of wrongdoing to forgive)
 
 Let us say that someone who asserts one or both of these claims is strongly endorsing forgiveness. The most wholehearted supporters of forgiveness would claim that every instance of forgiveness is morally good, *and* that every victim of wrongdoing ought to forgive. For example, they might believe that God has commanded us to forgive all who wrong us, and that God approves of every act of forgiveness.
 
@@ -247,7 +247,7 @@ Others claim that the virtue of forgiveness consists in a character trait that d
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=forgiveness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/forgiveness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=forgiveness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/forgiveness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=forgiveness" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/forgiveness/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=forgiveness&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/forgiveness/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

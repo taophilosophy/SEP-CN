@@ -9,9 +9,9 @@ Sortals have played an instrumental role in resolving various theoretical challe
 Despite its importance, the notion of a sortal remains vague and ambiguous. There are conflicting interpretations of this notion, and authors write at cross-purposes. As a result, readers of any text about sortals should approach the subject with caution. This confusion partly stems from its origin as a technical term introduced by John Locke in 1690, who focused on concepts that define the essence of things. Later philosophers have reinterpreted the term to align with their philosophical goals, leading to a situation where the criteria for what constitutes a sortal predicate can vary. For instance, Peter Strawson, who revived the term in 1959, emphasized sortals as providing criteria for counting. For their part, Wiggins (1967, 2001)[^wiggins-1967][^wiggins-2001] looked at sortals as telling us what a thing is, Dummett (1973)[^dummett-1973] as providing persistence criteria, Quine (1964)[^quine-1964] as a predicate that divides its reference, and Geach (1980) as conveying identity criteria. In general, most of the authors working with the notion of a sortal have proposed one or more of the following interpretations:
 
 1. A sortal defines the essence of a thing or, at the very least, provides an answer to the question “What is it?”
-2. A sortal offers a principle of individuation, enabling us to single out an entity
-3. A sortal establishes criteria for identity and differentiation, specifying when something is the same as or different from a given object
-4. A sortal provides a persistence criterion, determining when something continues or ceases to exist
+1. A sortal offers a principle of individuation, enabling us to single out an entity
+1. A sortal establishes criteria for identity and differentiation, specifying when something is the same as or different from a given object
+1. A sortal provides a persistence criterion, determining when something continues or ceases to exist
 
 These different characterizing features of sortals are not necessarily independent. For example, counting criteria presupposes identity and differentiation criteria, and the same applies to persistence criteria. It is also claimed that a principle of individuation entails identity and differentiation criteria.
 
@@ -39,7 +39,7 @@ On the other hand, the defining features of sortals, in line with various philos
 
 ## 3. Pre-1959 views on sortals
 
-Many philosophers (e.g., Wallace 1965)[^wallace-1965] have claimed that the notion of a sortal is the same notion as developed by Aristotle under the label “secondary substance” in several of his writings. However, this concept is complex and controversial (see Furth 1988 and the entry on Aristotle metaphysics [Aristotle’s metaphysics](../a/aristotle-metaphysics.md)). For this reason, the present discussion will not pursue the connection further.
+Many philosophers (e.g., Wallace 1965)[^wallace-1965] have claimed that the notion of a sortal is the same notion as developed by Aristotle under the label “secondary substance” in several of his writings. However, this concept is complex and controversial (see Furth 1988 and the entry on Aristotle metaphysics [Aristotle’s metaphysics](../a/aristotle-metaphysics.md))[^furth-1988]. For this reason, the present discussion will not pursue the connection further.
 
 The first use of the term “sortal” is in Locke’s *Essay Concerning Human Understanding* (1975 [1690]).
 
@@ -247,7 +247,7 @@ The closest Quine comes to an explicit formulation of a characterization is in c
 
 > So-called *mass* terms like “water”, “footwear” and “red” have the semantical property of referring cumulatively: any sum of parts which are water is water. (1960: 91)
 
-By “sum” here he almost certainly means the mereological sum, not the result of physical juxtaposition. This would mean that “object” and “space time region” would not be sortals, but “spatio-temporally continuous object” and “space-time region with volume less than *x*” are sortals. These results may be consistent with Quine’s views given that he has indicated that he accepts “object”, but they diverge from the Strawson-Wiggins intent. Note that the three terms listed above have some significant differences; “water” refers to a kind of stuff, “footwear” to a kind of thing, and “red” is a property of both stuff and things. (See Laycock 2011 and the entry on [object](../o/object.md) for further discussion.)
+By “sum” here he almost certainly means the mereological sum, not the result of physical juxtaposition. This would mean that “object” and “space time region” would not be sortals, but “spatio-temporally continuous object” and “space-time region with volume less than *x*” are sortals. These results may be consistent with Quine’s views given that he has indicated that he accepts “object”, but they diverge from the Strawson-Wiggins intent. Note that the three terms listed above have some significant differences; “water” refers to a kind of stuff, “footwear” to a kind of thing, and “red” is a property of both stuff and things. (See Laycock 2011 and the entry on [object](../o/object.md) for further discussion.)[^laycock-2011]
 
 In any event, Quine’s view of the distinction is much more pragmatic than most. In explaining the distinction, he says:
 
@@ -363,7 +363,7 @@ A large number of thoughtful philosophers have believed that the category of *so
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sortals" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sortals/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sortals&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sortals/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sortals" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sortals/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sortals&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sortals/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -158,7 +158,7 @@ Supplementary documents are available for the philosophers:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotions-17th18th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emotions-17th18th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emotions-17th18th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emotions-17th18th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=emotions-17th18th" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/emotions-17th18th/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=emotions-17th18th&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/emotions-17th18th/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -501,7 +501,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^rorty-1986]: –––, 1986, “Cartesian Passions and the Union of Mind and Body,” in *Essays on Descartes’* Meditations, Berkeley: University of California Press.
 
-[^santos-2015]: Santos Castro, J.S., 2015, *The Historical Convergence of Happiness and Virtue: A Reading of Hume’s Theory of Moral Motivation*, Ph.D. Thesis, University of Alberta, [<https://doi.org/10.7939/R3DB7W25R.](https://doi.org/10.7939/R3DB7W25R)>
+[^santos-2015]: Santos Castro, J.S., 2015, *The Historical Convergence of Happiness and Virtue: A Reading of Hume’s Theory of Moral Motivation*, Ph.D. Thesis, University of Alberta, [https://doi.org/10.7939/R3DB7W25R.](https://doi.org/10.7939/R3DB7W25R)
 
 [^sayre-mccord-1994]: Sayre-McCord, G., 1994, “On Why Hume’s ”General Point of View“ Isn’t Ideal–and Shouldn’t Be,” *Social Philosophy and Policy*, 11: 202–228.
 

@@ -29,7 +29,7 @@ It was however Khūnajī’s incomplete magnum opus, *Kashf al-Asrār* *ʿan Gha
 Khūnajī’s significance as a logician and his impact on later thinkers lie primarily in his revisions of Avicenna’s logic, which had remained the dominant framework among Arabic logicians for more than two centuries. The cornerstone of Khūnajī’s revision of Avicenna’s logic is a semantic shift, or more precisely, a modification of the domain of objects. It is important to note that Khūnajī’s revisions of Avicenna’s logic should not be understood as a wholesale change of framework. He remains within the Avicennian system, and his ideas must therefore be discussed in comparison with those of Avicenna. From a general perspective, Khūnajī’s revisions of Avicenna’s logic consist of two main aspects:
 
 1. *Extension of the domain of objects*: For Avicenna, there are two modes of existence: external (*khārijī*) and mental (*dhihnī*). Objects exist either in the external world or in the mind. The domain of objects in Avicenna’s logic includes both externally existent objects (which also have a mental existence) and those that exist only in the mind, i.e. possible objects that do not exist in the external world, such as the number two. In contrast to Avicenna, Khūnajī extends the domain of objects in demonstrative syllogisms to include impossibilities, in addition to externally existent and possible non-existent objects. In his *Kashf al-Asrār*, Khūnajī never mentions mental existence. Thus, in the *Kashf al-Asrār*, we find only analyses involving external existence, and objects are only treated as existent or non-existent in this sense, and non-existent objects include possible and impossible ones.
-2. *Multi-domain semantics*: For Avicenna, there is only one domain of objects, consisting of quiddities that exist either in the mind or in the external world. In contrast, Khūnajī considers two domains of objects, (1) one made up of only externally existent objects, and (2) another of everything, including externally existent objects, possible and impossible non-existent objects.
+1. *Multi-domain semantics*: For Avicenna, there is only one domain of objects, consisting of quiddities that exist either in the mind or in the external world. In contrast, Khūnajī considers two domains of objects, (1) one made up of only externally existent objects, and (2) another of everything, including externally existent objects, possible and impossible non-existent objects.
 
 Khūnajī’s applications of these two domains vary across logical topics. For instance, in his discussion of conversion (*ʿaks*), Khūnajī considers the two domains separately (for definitions of conversion and contraposition, see §3.4). A proposition is first considered with respect to one domain, then he discusses the implication of its converse in respect of that domain. In his treatment of contraposition (*ʿaks al-naqīḍ*), however, he also allows for propositions in which the subject belongs to one domain and the predicate to another domain. This is in contrast with his account of modal syllogisms (*mukhtaliṭāt*), where he presents his account only with respect to one of the two domains of objects, noting merely that the validity of his account in the other domain is uncertain.
 
@@ -78,16 +78,16 @@ These two domains of objects are the result of the application of two ways of re
 Rāzī had raised several objections refuting Avicennian mental existence (for a brief survey see Mihirig 2024, ch. 9; Zamboni 2024, ch. 3.2)[^mihirig-2024][^zamboni-2024]. Likely as a result of these refutations, Rāzī introduced two readings of the subject term of a proposition, such as “every $J$ is $B$”.
 
 1. The externalist reading (*bi* *ḥasab al-khārij*) where the subject term “$J$” refers only to $J$s that exist in the concrete external world. Thus “every $J$ is $B$” is true if and only if all $J$s that exist in the external world are $B$.
-2. The essentialist reading (*bi* *ḥasab al-ḥaqīqa*) where the subject term “$J$” refers to all $J$s, whether externally existent or not. Thus, “every $J$ is $B$” is true if and only if, were $J$s to exist, they would be $B$.
+1. The essentialist reading (*bi* *ḥasab al-ḥaqīqa*) where the subject term “$J$” refers to all $J$s, whether externally existent or not. Thus, “every $J$ is $B$” is true if and only if, were $J$s to exist, they would be $B$.
 
 Yet, like Avicenna, Rāzī excludes impossibilities from the domain. In fact, Rāzī’s essentialist reading corresponds to Avicenna’s domain of objects, as it includes externally existent and possible non-existent objects.
 
 The distinction between externalist and essentialist readings, however, does not play a crucial role in Rāzī’s logic. There are a few instances where Rāzī treats logical implications differently based on each of these readings of the subject term of a proposition, such as in his discussions of conversion. Thus, it was Rāzī who first applied a multi-domain semantics, however in a very restricted way. By contrast, Khūnajī adopted Rāzī’s externalist–essentialist distinction, modified it and applied it to almost all topics concerning the predicate logic that he discussed in his *Kashf al-Asrār*. Khūnajī modified Rāzī’s dual reading in four ways:
 
 1. Impossibilities are also included in the domain in the essentialist reading.
-2. Khūnajī explained the meaning of the essentialist reading of a proposition like “every $J$ is $B$” as “whatever implies $J$, it implies $B$ as well” (*Kashf al-Asrār*, 148). This is in addition to Rāzī’s formulation that the essentialist reading of “every $J$ is $B$” means “every $J$, were it to exist, would be $B$.”
-3. Khūnajī applied the essentialist–externalist reading not only to subject terms but also to predicate terms.
-4. Unlike Rāzī, who applied this distinction only to his account of conversion, Khūnajī applies it almost throughout his logical framework.
+1. Khūnajī explained the meaning of the essentialist reading of a proposition like “every $J$ is $B$” as “whatever implies $J$, it implies $B$ as well” (*Kashf al-Asrār*, 148). This is in addition to Rāzī’s formulation that the essentialist reading of “every $J$ is $B$” means “every $J$, were it to exist, would be $B$.”
+1. Khūnajī applied the essentialist–externalist reading not only to subject terms but also to predicate terms.
+1. Unlike Rāzī, who applied this distinction only to his account of conversion, Khūnajī applies it almost throughout his logical framework.
 
 Before proceeding further, a few remarks are in order regarding how the essentialist reading should be understood. As mentioned above, Rāzī formulates the essentialist reading using a conditional: “Every $J$ is $B$” is true in this reading if and only if, were $J$ to exist, it would be $B$. Based on this formulation, Fallahī (2013, 34–37) paraphrases the essentialist reading of “Every $J$ is $B$” as follows:
 
@@ -118,7 +118,7 @@ Khūnajī’s method throughout *Kashf al-Asrār* reveals his distinctive logica
 Khūnajī’s divergence from Avicenna starts from the definition of the subject matter of the discipline of logic (for Avicenna, see Strobino 2018, §2)[^strobino-2018]. Logic is a discipline used as a tool in order to lead one from the known to the unknown (Avicenna, *Isagoge*, 29). This can be achieved in two different general ways:
 
 1. Conception (*taṣawwur*): this is attained by definition (*ḥadd*) and description (*rasm*) in which known conceptions yield unknown conceptions, for example, defining the human as the rational animal.
-2. Assertion (*taṣdīq*): this is attained by logical implication and truth conditions of propositions, such as cases in which an unknown true proposition is derived from previously known true propositions. These topics concern assertions (*taṣdīqāt*) and include discussions of contradiction, immediate implications such as conversion and contraposition, as well as absolute and modal predicative syllogisms and hypothetical syllogisms.
+1. Assertion (*taṣdīq*): this is attained by logical implication and truth conditions of propositions, such as cases in which an unknown true proposition is derived from previously known true propositions. These topics concern assertions (*taṣdīqāt*) and include discussions of contradiction, immediate implications such as conversion and contraposition, as well as absolute and modal predicative syllogisms and hypothetical syllogisms.
 
 Avicenna distinguishes between two orders of intelligible meanings: First-order intelligibles (*maʿqūlāt awwaliyya*), which are roughly speaking the characteristics of objects, such as “rational,” “animal,” and the like, and second-order intelligibles (*maʿqūlāt thāniya*) that characterize first-order intelligibles themselves, such as “genus,” “accident,” “subject,” or “predicate.”
 
@@ -169,10 +169,10 @@ Avicenna does not appear to be particularly interested in the implication relati
 Unlike Avicenna, Khūnajī explicitly discusses the implication relations between the *de re* and *de dicto* modalities, by considering the two readings of the subject term of a predicative proposition, namely the externalist and the essentialist (*Kashf al-Asrār*, 110–111). Accordingly, Khūnajī argues that in the essentialist reading, the following implications hold:
 
 1. $\Diamond \forall x Fx \Rightarrow \forall x\Diamond Fx$
-2. $\exists x \Diamond Fx \Leftrightarrow \Diamond \exists x Fx$
-3. $\exists x\Diamond \neg Fx \Leftrightarrow \Diamond \exists x\neg Fx$
-4. $\exists x \Box \neg Fx \Rightarrow \Box \exists x\neg Fx$
-5. $\forall x\Box \neg Fx \Leftrightarrow \Box \forall x \neg Fx$
+1. $\exists x \Diamond Fx \Leftrightarrow \Diamond \exists x Fx$
+1. $\exists x\Diamond \neg Fx \Leftrightarrow \Diamond \exists x\neg Fx$
+1. $\exists x \Box \neg Fx \Rightarrow \Box \exists x\neg Fx$
+1. $\forall x\Box \neg Fx \Leftrightarrow \Box \forall x \neg Fx$
 
 (1) is known as the Buridan formula and is equivalent to (4). (5) is the Barcan formula and its converse and is equivalent to (2) (for a detailed discussion, see Zolghadr 2025)[^zolghadr-2025].
 
@@ -233,13 +233,13 @@ Boethius’ theses: $ (A \to B) \to \neg (A \to \neg B)$ and $ (A \to \neg B) \t
 In particular, Khūnajī rejects the following equivalence that Avicenna held to be valid. (Avicenna (*Qiyās*, 366–367) in fact considers the implication of (b) from (a), though Khūnajī ascribes the equivalence between (a) and (b) to Avicenna in *Kashf al-Asrār*, 208.)
 
 1. Never: if $p$ then $q$.
-2. Always: if $p$ then not-$q$
+1. Always: if $p$ then not-$q$
 
 The equivalence between the two indicates a different form of Boethius’ theses: roughly, that no contradictory pair follows from the same antecedent. Khūnajī’s main argument is that reductio arguments provide counterexamples to this equivalence (El-Rouayheb 2009; Zolghadr forthcoming-b)[^el-rouayheb-2009]. Roughly speaking, in reductio arguments, the contradictory of the conclusion is assumed together with one or more premises, and these yield the contradictory of a premise. For example, consider the proof of Cesare in the second figure (El-Rouayheb 2009, 211)[^el-rouayheb-2009]:
 
 1. Every $J$ is $B$.
-2. No $A$ is $B$.
-3. No $J$ is $A$.
+1. No $A$ is $B$.
+1. No $J$ is $A$.
 
 The reductio argument that proves the productivity of this syllogism assumes the contradictory of the conclusion:
 
@@ -387,7 +387,7 @@ Khūnajī’s multi-domain semantics and his account of the objecthood of the im
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-khunaji" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-khunaji/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-khunaji&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-khunaji/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=al-khunaji" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/al-khunaji/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=al-khunaji&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/al-khunaji/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

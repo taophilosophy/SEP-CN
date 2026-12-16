@@ -54,7 +54,7 @@ There is an actual past situation *s* that Beryl saw, and *s* supports the truth
 
 Beryl saw Meryl feed the animals hay.
 
-The publication of Barwise 1981 in the *Journal of Philosophy* was followed by two papers providing commentary: Higginbotham 1983 in the same journal, and Vlach 1983 in *Synthese*. The peer verdict on situations was that they were not needed for the semantics of direct perception reports: the facts could just as well be explained by Davidsonian event semantics. (Davidson 1967a, 1980. See the entries [Donald Davidson](../d/davidson.md) and [events](../e/events.md).) In fact, Barwise’s argument showing that direct perception *see* selects a situation is very much like Davidson’s argument showing that the verb *cause* expresses a relation between events (Davidson 1967b, 1980)[^davidson-1967b][^davidson-1980]. Comparison with Davidsonian event semantics has been an issue for situation semantics throughout its history. The relation between situation semantics and Davidsonian event semantics will be taken up in section 9.
+The publication of Barwise 1981 in the *Journal of Philosophy* was followed by two papers providing commentary: Higginbotham 1983 in the same journal, and Vlach 1983 in *Synthese*. The peer verdict on situations was that they were not needed for the semantics of direct perception reports: the facts could just as well be explained by Davidsonian event semantics. (Davidson 1967a, 1980. See the entries [Donald Davidson](../d/davidson.md) and [events](../e/events.md).)[^davidson-1967a][^davidson-1980] In fact, Barwise’s argument showing that direct perception *see* selects a situation is very much like Davidson’s argument showing that the verb *cause* expresses a relation between events (Davidson 1967b, 1980)[^davidson-1967b][^davidson-1980]. Comparison with Davidsonian event semantics has been an issue for situation semantics throughout its history. The relation between situation semantics and Davidsonian event semantics will be taken up in section 9.
 
 ## 2. States of affairs, infons, and information content
 
@@ -134,7 +134,7 @@ It is surprising that there is a past tense in the second sentence, even though 
 
 \# There was a book on the table. It is in Russian.
 
-Translated into a situation semantics (Klein himself talks about topic times, rather than topic situations), Klein’s explanation is that tense relates utterance situations to topic situations, which do not necessarily coincide with the situations described by the main predication of a sentence. In Klein’s scenario, the topic situation for the second part of the witness’s answer was the past situation that she saw when she looked into the room. Since the topic situation was past, tense marking in the second sentence of (16) has to be past, too. Via their temporal locations, topic situations play an important role in the semantics of both tense and aspect (see the entry on [tense and aspect](../t/tense-aspect.md); also Smith 1991, Kamp & Reyle 1993, and Cipria & Roberts 2000).
+Translated into a situation semantics (Klein himself talks about topic times, rather than topic situations), Klein’s explanation is that tense relates utterance situations to topic situations, which do not necessarily coincide with the situations described by the main predication of a sentence. In Klein’s scenario, the topic situation for the second part of the witness’s answer was the past situation that she saw when she looked into the room. Since the topic situation was past, tense marking in the second sentence of (16) has to be past, too. Via their temporal locations, topic situations play an important role in the semantics of both tense and aspect (see the entry on [tense and aspect](../t/tense-aspect.md); also Smith 1991, Kamp & Reyle 1993, and Cipria & Roberts 2000)[^cipria-2000][^kamp-1993][^smith-1991].
 
 If Austinian topic situations play a role in the grammars of natural languages, there should be grammatical devices in at least some languages that track them. Recent work by Andrew McKenzie (McKenzie 2012, 2015)[^mckenzie-2012][^mckenzie-2015] has suggested that certain Switch Reference systems in a number of genetically unrelated languages seem to track Austinian topic situations. For example, the North American language Kiowa (Tanoan, spoken in Oklahoma) uses different forms for certain sentential connectives (including conjunction), depending on whether the topic situations of the conjoined conjuncts changes or stays the same.
 
@@ -272,7 +272,7 @@ There are several proposals in the literature that elucidate the relation betwee
 
 ## 7. Minimality and exemplification
 
-In possibilistic versions of situation semantics, possible situations are parts of possible worlds. Some authors also assume that the parts of a possible world *w* form a join semi-lattice with maximal element *w* (Bach 1986; Lasersohn 1988, 1990; Portner 1992; see also the entry [mereology](../m/mereology.md)). The part relation ≤<sub>*p*</sub> and the sum operation + are then related as usual: *s* ≤<sub>*p*</sub> *s*′ iff *s* + *s*′ = *s*′. Propositions are sets of possible situations or their characteristic functions (see the entry [propositions](../p/propositions.md)). The notion of a situation that exemplifies a proposition might be defined as in (29), which is a variation of a definition that appears in Kratzer 1990 (Other Internet Resources), 1998, 2002:
+In possibilistic versions of situation semantics, possible situations are parts of possible worlds. Some authors also assume that the parts of a possible world *w* form a join semi-lattice with maximal element *w* (Bach 1986; Lasersohn 1988, 1990; Portner 1992; see also the entry [mereology](../m/mereology.md))[^bach-1986][^lasersohn-1988][^lasersohn-1990][^portner-1992][^lasersohn-1990-2]. The part relation ≤<sub>*p*</sub> and the sum operation + are then related as usual: *s* ≤<sub>*p*</sub> *s*′ iff *s* + *s*′ = *s*′. Propositions are sets of possible situations or their characteristic functions (see the entry [propositions](../p/propositions.md)). The notion of a situation that exemplifies a proposition might be defined as in (29), which is a variation of a definition that appears in Kratzer 1990 (Other Internet Resources), 1998, 2002:
 
 **(29)**
 
@@ -282,7 +282,7 @@ Intuitively, a situation that exemplifies a proposition *p* is one that does not
 
 **Case One: Mud**
 
-<table> <tbody> <tr> <td> <img alt="mud (solid circle)" src="../assets/situations-semantics/mud.png" style="height:84px; width:90px" /> </td> <td>Mud is a situation that consists of mud and only mud.</td> </tr> </tbody> </table>
+<table class="cellpad-med"> <tbody> <tr> <td> <img alt="mud (solid circle)" src="../assets/situations-semantics/mud.png" style="height:84px; width:90px" /> </td> <td>Mud is a situation that consists of mud and only mud.</td> </tr> </tbody> </table>
 
 Assuming that Mud and all of its parts are mud, Mud and all of its parts exemplify the proposition in 30(b), since there are no parts of Mud where there is no mud.
 
@@ -298,7 +298,7 @@ a. There is mud.
 
 **Case Two: Mud & Moss**
 
-<table> <tbody> <tr> <td> <img alt="mud and moss (mixed circle)" src="../assets/situations-semantics/mudandmoss.png" style="height:84px; width:90px" /> </td> <td>Mud &amp; Moss is a situation that consists of some mud and some moss and nothing else.</td> </tr> </tbody> </table>
+<table class="cellpad-med"> <tbody> <tr> <td> <img alt="mud and moss (mixed circle)" src="../assets/situations-semantics/mudandmoss.png" style="height:84px; width:90px" /> </td> <td>Mud &amp; Moss is a situation that consists of some mud and some moss and nothing else.</td> </tr> </tbody> </table>
 
 Mud & Moss has parts where 30(b) is not true: the parts where there is only moss. But Mud & Moss is not a minimal situation in which 30(b) is true.
 
@@ -316,7 +316,7 @@ a. There are three teapots.
 
 **Case Three: Teapots**
 
-<table> <tbody> <tr> <td> <img alt="teapots" src="../assets/situations-semantics/teapots.png" style="height:115px; width:168px" /> </td> <td>Teapots has three teapots and nothing else in it.</td> </tr> </tbody> </table>
+<table class="cellpad-med"> <tbody> <tr> <td> <img alt="teapots" src="../assets/situations-semantics/teapots.png" style="height:115px; width:168px" /> </td> <td>Teapots has three teapots and nothing else in it.</td> </tr> </tbody> </table>
 
 There is no proper subsituation of Teapots in which 31(b) is true. Since Teapots has nothing but three teapots in it, any proper subsituation of Teapots would have to be one where a part of at least one of the three teapots is missing. But 31(b) is true in Teapots itself, and Teapots is thus a minimal situation in which 31(b) is true.
 
@@ -346,7 +346,7 @@ In contrast to Teapots, Teapots & Scissors (Case Four below) does not exemplify 
 
 **Case Four: Teapots and Scissors**
 
-<table> <tbody> <tr> <td> <img alt="teapots and scissors" src="../assets/situations-semantics/teapotsandscissors.png" style="height:115px; width:168px" /> </td> <td>Teapots &amp; Scissors has three teapots and a pair of scissors and nothing else in it.</td> </tr> </tbody> </table>
+<table class="cellpad-med"> <tbody> <tr> <td> <img alt="teapots and scissors" src="../assets/situations-semantics/teapotsandscissors.png" style="height:115px; width:168px" /> </td> <td>Teapots &amp; Scissors has three teapots and a pair of scissors and nothing else in it.</td> </tr> </tbody> </table>
 
 Definition (29) has the consequence that Teapots does not exemplify the proposition 34(b) below, even though 34(b) is true in Teapots.
 
@@ -532,7 +532,7 @@ This section discussed and tested a particular possibilistic account of the rela
 
 ## 8. Exemplification and exhaustive interpretations
 
-Minimal interpretations of sentences are a common phenomenon and are not only found in the antecedents of donkey sentences. Among the most widely discussed cases are exhaustive answers to questions, or more generally, exhaustive interpretations (Groenendijk & Stokhof 1984, Bonomi & Casalegno 1993, Sevi 2005, Schulz and van Rooij 2006, Spector 2006, Fox 2007, Fox & Hackl 2006; see also the entry [implicature](../i/implicature.md)). Here is an illustration.
+Minimal interpretations of sentences are a common phenomenon and are not only found in the antecedents of donkey sentences. Among the most widely discussed cases are exhaustive answers to questions, or more generally, exhaustive interpretations (Groenendijk & Stokhof 1984, Bonomi & Casalegno 1993, Sevi 2005, Schulz and van Rooij 2006, Spector 2006, Fox 2007, Fox & Hackl 2006; see also the entry [implicature](../i/implicature.md))[^bonomi-1993][^fox-2007][^fox-2006][^groenendijk-1984][^schulz-2006][^sevi-2005][^spector-2006]. Here is an illustration.
 
 **(53)**
 
@@ -644,7 +644,7 @@ Additional suggestions are most welcome.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=situations-semantics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/situations-semantics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=situations-semantics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/situations-semantics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=situations-semantics" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/situations-semantics/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=situations-semantics&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/situations-semantics/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

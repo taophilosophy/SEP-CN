@@ -221,7 +221,7 @@ An [enhanced copy of the bibliography for this entry with links at PhilPapers](h
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=content-nonconceptual" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/content-nonconceptual/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=content-nonconceptual&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/content-nonconceptual/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=content-nonconceptual" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/content-nonconceptual/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=content-nonconceptual&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/content-nonconceptual/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -251,7 +251,7 @@ An [enhanced copy of the bibliography for this entry with links at PhilPapers](h
 
 [^many-2003]: Many of the papers listed below are reprinted in the anthology *Essays on Nonconceptual Content*, York Gunther (ed.), Cambridge, MA: MIT Press, 2003.
 
-[^ablondi-2002]: Ablondi, F., 2002. Kelly and McDowell on perceptual content. *Electronic Journal of Analytic Philosophy*, 7, URL = [<http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf](http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf).>
+[^ablondi-2002]: Ablondi, F., 2002. Kelly and McDowell on perceptual content. *Electronic Journal of Analytic Philosophy*, 7, URL = [http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf](http://ejap.louisiana.edu/EJAP/2002/Ablondi.pdf).
 
 [^arcangeli-2021]: Arcangeli, M., 2021. The conceptual nature of imaginative content. *Synthese*, 199(1): 3189–3205.
 

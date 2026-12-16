@@ -39,8 +39,8 @@ While $t_{E}$ represents an important limit for how long quantum state vectors c
 The vast majority of these quantum chaology studies focus on three questions:
 
 1. What’s the behavior of quantized classically chaotic systems?
-2. Are there any quantum mechanical manifestations or “precursors” of classical chaos?
-3. Is there a rigorous distinction between chaotic and non-chaotic quantum systems?
+1. Are there any quantum mechanical manifestations or “precursors” of classical chaos?
+1. Is there a rigorous distinction between chaotic and non-chaotic quantum systems?
 
 The first two questions focus on different directions of research, both related to what is known as semi-classical mechanics. In the first, investigation starts with a classical chaotic system and seeks to quantize it to study its quantum behavior. To quantize a classical model, one replaces functions in the equations of motion with their corresponding quantum operators (e.g., position and momentum operators replace the classical variables for position and momentum). There are various results demonstrating that strongly ergodic classical billiards, when quantized, exhibit quantum ergodicity. But this isn’t the same as showing that a classical chaotic system, when quantized, exhibit the marks of classical chaotic behavior. There are no examples of the latter due to the reasons listed at the beginning of this subsection.
 

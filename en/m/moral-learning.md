@@ -37,9 +37,9 @@ Tomasello’s view (2018a) on moral starting states involves two maturational ch
 Below we review four cognitive capacities important for moral learning and describe a timeline for their emergence in human development:
 
 1. the capacity to understand that agents act *intentionally* with respect to their *goals*,
-2. the capacity to represent *social* or *interpersonal goals* including the goal of helping or harming another agent,
-3. the capacity to understand deontic *rules, social conventions, and norms*, and
-4. the capacity to view individual agents as members of social *groups* and to make inductive inferences about the properties of those groups, such as typical behaviors and attitudes of group members.
+1. the capacity to represent *social* or *interpersonal goals* including the goal of helping or harming another agent,
+1. the capacity to understand deontic *rules, social conventions, and norms*, and
+1. the capacity to view individual agents as members of social *groups* and to make inductive inferences about the properties of those groups, such as typical behaviors and attitudes of group members.
 
 For each subsection, we briefly review what is known about the developmental emergence of these capacities based on existing empirical evidence. Section 1.2.5 briefly addresses how these cognitive capacities manifest in early social behaviors.
 
@@ -321,7 +321,7 @@ In this entry, we have reviewed the main threads of work on moral learning in co
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-learning" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-learning/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-learning&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-learning/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=moral-learning" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/moral-learning/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=moral-learning&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/moral-learning/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -210,7 +210,7 @@ Even if none of these arguments proves consequentialism, there still might be no
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentialism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentialism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentialism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentialism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=consequentialism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/consequentialism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=consequentialism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/consequentialism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -368,7 +368,7 @@ Even if none of these arguments proves consequentialism, there still might be no
 
 [^norcross-2006]: –––, 2006. “The Scalar Approach to Utilitarianism”, in H. West (ed.) *The Blackwell Guide to Mill’s Utilitarianism*, Hoboken: Wiley-Blackwell, 217–232.
 
-[^consequentialism-2020]: ___, 2020. *Morality By Degrees: Reasons Without Demands*, New York: Oxford University Press.
+[^consequentialism-2020]: \_\_\_, 2020. *Morality By Degrees: Reasons Without Demands*, New York: Oxford University Press.
 
 [^nozick-1974]: Nozick, R., 1974. *Anarchy, State, and Utopia*, New York: Basic Books.
 
@@ -394,9 +394,9 @@ Even if none of these arguments proves consequentialism, there still might be no
 
 [^portmore-2009]: –––, 2009. “Consequentializing”, *Philosophy Compass*, 4.
 
-[^consequentialism-2011]: ___, 2011. *Commonsense Consequentialism: Wherein Morality Meets Rationality*, New York: Oxford University Press.
+[^consequentialism-2011]: \_\_\_, 2011. *Commonsense Consequentialism: Wherein Morality Meets Rationality*, New York: Oxford University Press.
 
-[^consequentialism-2020-2]: ___ (ed.), 2020. *The Oxford Handbook of Consequentialism*. New York: Oxford University Press.
+[^consequentialism-2020-2]: \_\_\_ (ed.), 2020. *The Oxford Handbook of Consequentialism*. New York: Oxford University Press.
 
 [^railton-1984]: Railton, P., 1984. “Alienation, Consequentialism, and the Demands of Morality”, *Philosophy and Public Affairs*, 13: 134–71; reprinted in Railton 2003.
 
@@ -466,7 +466,7 @@ Even if none of these arguments proves consequentialism, there still might be no
 
 [^sinnott-armstrong-2005]: –––, 2005. “You Ought to be Ashamed of Yourself (When you Violate an Imperfect Moral Obligation)”, *Philosophical Issues*, 15: 193–208.
 
-[^consequentialism-2007]: ___, 2007. “Preventive War—What is it Good For?” in *Preemption: Military Action and Moral Justification*, ed. H. Shue and D. Rodin, Oxford: Oxford University Press.
+[^consequentialism-2007]: \_\_\_, 2007. “Preventive War—What is it Good For?” in *Preemption: Military Action and Moral Justification*, ed. H. Shue and D. Rodin, Oxford: Oxford University Press.
 
 [^consequentialism-2009]: –––, 2009. “How strong is this obligation? An argument for consequentialism from concomitant variation”, *Analysis*, 69: 438–442.
 

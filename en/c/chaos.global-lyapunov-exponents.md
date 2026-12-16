@@ -43,8 +43,8 @@ No matter which kind of method is used, in practice, it is the finite-time Lyapu
 In much physics and philosophy literature, something like the following set of conditions are assumed as adequately defining chaos:
 
 1. Trajectories are confined due to some kind of stretching and folding mechanism.
-2. Some trajectory orbits are aperiodic, meaning that they don’t repeat themselves on any time scales (that we can determine) and are dense in at least some neighborhood of state space.
-3. Trajectories exhibit Chaos$_{\lambda}$.
+1. Some trajectory orbits are aperiodic, meaning that they don’t repeat themselves on any time scales (that we can determine) and are dense in at least some neighborhood of state space.
+1. Trajectories exhibit Chaos$_{\lambda}$.
 
 Although usually suspected as being related to the other two, exponential growth in uncertainties characterized by *λ* is taken to be a property of a particular kind of dynamics that can only exist in nonlinear systems and models.
 

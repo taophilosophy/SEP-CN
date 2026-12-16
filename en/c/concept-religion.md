@@ -19,10 +19,10 @@ The concept *religion* did not originally refer to a social genus or cultural ty
 The most significant shift in the history of the concept is when people began to use *religion* as a genus of which Christian and non-Christian groups were species. One sees a clear example of this use in the writings of Edward Herbert (1583–1648). As the post-Reformation Christian community fractured into literal warring camps, Herbert sought to remind the different protesting groups of what they nevertheless had in common. Herbert identified five “articles” or “elements” that he proposed were found in every religion, which he called the Common Notions, namely: the beliefs that
 
 1. there is a supreme deity,[^note-2]
-2. this deity should be worshipped,
-3. the most important part of religious practice is the cultivation of virtue,
-4. one should seek repentance for wrong-doing, and
-5. one is rewarded or punished in this life and the next.
+1. this deity should be worshipped,
+1. the most important part of religious practice is the cultivation of virtue,
+1. one should seek repentance for wrong-doing, and
+1. one is rewarded or punished in this life and the next.
 
 Ignoring rituals and group membership, this proposal takes an idealized Protestant monotheism as the model of religion as such. Herbert was aware of peoples who worshipped something other than a single supreme deity. He noted that ancient Egyptians, for instance, worshipped multiple gods and people in other cultures worshipped celestial bodies or forces in nature. Herbert might have argued that, lacking a belief in a supreme deity, these practices were not religions at all but belonged instead in some other category such as superstition, heresy, or magic. But Herbert did include them, arguing that they were religions because the multiple gods were actually servants to or even aspects of the one supreme deity, and those who worshiped natural forces worshipped the supreme deity “in His works”.
 
@@ -61,17 +61,17 @@ Monothetic approaches use a single property (or a single *set* of properties) as
 There are also monothetic definitions that define religion in terms of a single set of criteria. Herbert’s five Common Notions are an early example. More recently, Clifford Geertz (1973: ch. 4) proposes a definition that he breaks down into five elements:
 
 1. a system of symbols
-2. about the nature of things,
-3. that inculcate dispositions for behavior
-4. through ritual and cultural performance,[^note-3]
-5. so that the conceptions held by the group are taken as real.
+1. about the nature of things,
+1. that inculcate dispositions for behavior
+1. through ritual and cultural performance,[^note-3]
+1. so that the conceptions held by the group are taken as real.
 
 One can find each of these five elements separately, of course: not all symbols are religious symbols; historians (but not novelists) typically consider their conceptions factual; and so on. For Geertz, however, any religious form of life will have all five. Aware of functional approaches like that of Tillich, Geertz is explicit that symbols and rituals that lack reference to a metaphysical framework—that is, those without the substantive element he requires as his (2)—would be secular and not religious, no matter how intense or important one’s feelings about them are (1973: 98). Reference to a metaphysical entity or power is what marks the other four elements as religious. Without it, Geertz writes, “the empirical differentia of religious activity or religious experience would not exist” (1973: 98). As a third example, Bruce Lincoln (2006: ch. 1) enumerates four elements that a religion would have, namely:
 
 1. “a discourse whose concerns transcend the human, temporal, and contingent, and that claims for itself a similarly transcendent status”,
-2. practices connected to that discourse,
-3. people who construct their identity with reference to that discourse and those practices, and
-4. institutional structures to manage those people.
+1. practices connected to that discourse,
+1. people who construct their identity with reference to that discourse and those practices, and
+1. institutional structures to manage those people.
 
 This definition is monothetic since, for Lincoln, religions always have these four features “at a minimum” (2006: 5).[^note-4] To be sure, people constantly engage in practices that generate social groups that then have to be maintained and managed by rules or authorities. However, when the practices, communities, and institutions lack the distinctive kind of discourse that claims transcendent status for itself, they would not count for Lincoln as religions.
 
@@ -100,10 +100,10 @@ In discussions of the concept *religion*, this anti-essentialist approach is usu
 The most basic kind of polythetic approach holds that membership in a given class is not determined by the presence of a single crucial characteristic. Instead, the concept maps a cluster of characteristics and, to count as a member of that class, a particular case has to have a certain number of them, no particular one of which is required. To illustrate, imagine that there are five characteristics typical of religions (call this the “properties set”) and that, to be a religion, a form of life has to have a minimum of three of them (call this the “threshold number”). Because this illustration limits the number of characteristics in the properties set, I will call this first kind a “bounded” polythetic approach. For example, the five religion-making characteristics could be these:
 
 1. belief in superempirical beings or powers,
-2. ethical norms,
-3. worship rituals,
-4. participation believed to bestow benefits on participants, and
-5. those who participate in this form of life see themselves as a distinct community.
+1. ethical norms,
+1. worship rituals,
+1. participation believed to bestow benefits on participants, and
+1. those who participate in this form of life see themselves as a distinct community.
 
 Understanding the concept *religion* in this polythetic way produces a graded hierarchy of instances.[^note-9] A form of life that has all five of these characteristics would be a *prototypical* example of a religion. Historically speaking, prototypical examples of the concept are likely to be instances to which the concept was first applied. Psychologically speaking, they are also likely to be the example that comes to mind first to those who use the concept. For instance, robins and finches are prototypical examples of a bird, and when one is prompted to name a bird, people are more likely to name a robin or a finch than an ostrich or a penguin. A form of life that has only four of these characteristics would nevertheless still be a *clear* example of a religion.[^note-10] If a form of life has only three, then it would be a *borderline* example. A form of life that has only two of these characteristics would not be included in the category, though such cases might be considered “quasi-religions” and they might be the most interesting social forms to compare to religions (J. E. Smith 1994)[^smith-1994]. A form of life that only had one of the five characteristics would be unremarkable. The forms of life that had three, four, or five of these characteristics would not be an unrelated set but rather a “family” with multiple shared features, but no one characteristic (not even belief in superempirical beings or powers) possessed by all of them. On this polythetic approach, the concept *religion* has no essence, and a member of this family that only lacked one of the five characteristics—*no matter which one*—would still clearly be a religion.[^note-11] As Benson Saler (1993)[^saler-1993] points out, one can use this non-essentialist approach not only for the concept *religion* but also for the elements within a religion (sacrifice, scripture, and so on) and to individual religions (Christianity, Hinduism, and so on).
 
@@ -111,7 +111,7 @@ Some have claimed that, lacking an essence, polythetic approaches to *religion* 
 
 Scholars of religion who have used a polythetic approach have typically worked with a “bounded” approach (that is, with a properties set that is fixed), but this is not actually the view for which Wittgenstein himself argues. Wittgenstein’s goal is to draw attention to the fact that the actual use of concepts is typically *not* bound: “the extension of the concept is not closed by a frontier” (Wittgenstein 1953, §67)[^wittgenstein-1953]. We can call this an “open” polythetic approach. To grasp the open approach, consider a group of people who have a concept they apply to a certain range of instances. In time, a member of the group encounters something new that resembles the other instances enough in her eyes that she applies the concept to it. When the linguistic community adopts this novel application, the extension of the concept grows. If their use of the concept is “open”, however, then, as the group adds a new member to the category named by a concept, properties of that new member that had not been part of the earlier uses can be added to the properties set and thereby increase the range of legitimate applications of the concept in the future. We might say that a bounded polythetic approach produces concepts that are fuzzy, and an open polythetic approach produces concepts that are fuzzy *and evolving*. Timothy Williamson calls this “the dynamic quality of family resemblance concepts” (1994: 86). One could symbolize the shift of properties over time this way:
 
-<table> <tbody> <tr> <th scope="row"><em>Religion 1</em>:</th> <td>A</td> <td>B</td> <td>C</td> <td>D</td> <td>E</td> </tr> <tr> <th scope="row"><em>Religion 2</em>:</th> <td>B</td> <td>C</td> <td>D</td> <td>E</td> <td>F</td> </tr> <tr> <th scope="row"><em>Religion 3</em>:</th> <td>C</td> <td>D</td> <td>E</td> <td>F</td> <td>G</td> </tr> <tr> <th scope="row"><em>Religion 4</em>:</th> <td>D</td> <td>E</td> <td>F</td> <td>G</td> <td>H</td> </tr> <tr> <th scope="row"><em>Religion 5</em>:</th> <td>E</td> <td>F</td> <td>G</td> <td>H</td> <td>I</td> </tr> <tr> <th scope="row"><em>Religion 6</em>:</th> <td>F</td> <td>G</td> <td>H</td> <td>I</td> <td>J</td> </tr> </tbody> <tr> <th scope="row" aria-label="and so on">&hellip;</th> <td colspan="5">&hellip;</td> </tr> </table>
+<table class="cell-center cellpad-small-dense centered"> <tbody> <tr> <th scope="row"><em>Religion 1</em>:</th> <td>A</td> <td>B</td> <td>C</td> <td>D</td> <td>E</td> </tr> <tr> <th scope="row"><em>Religion 2</em>:</th> <td>B</td> <td>C</td> <td>D</td> <td>E</td> <td>F</td> </tr> <tr> <th scope="row"><em>Religion 3</em>:</th> <td>C</td> <td>D</td> <td>E</td> <td>F</td> <td>G</td> </tr> <tr> <th scope="row"><em>Religion 4</em>:</th> <td>D</td> <td>E</td> <td>F</td> <td>G</td> <td>H</td> </tr> <tr> <th scope="row"><em>Religion 5</em>:</th> <td>E</td> <td>F</td> <td>G</td> <td>H</td> <td>I</td> </tr> <tr> <th scope="row"><em>Religion 6</em>:</th> <td>F</td> <td>G</td> <td>H</td> <td>I</td> <td>J</td> </tr> </tbody> <tr> <th scope="row" aria-label="and so on">&hellip;</th> <td colspan="5">&hellip;</td> </tr> </table>
 
 Wittgenstein famously illustrated this open polythetic approach with the concept *game*, and he also applied it to the concepts of *language* and *number* (Wittgenstein 1953, §67)[^wittgenstein-1953]. If we substitute our concept as Wittgenstein’s example, however, his treatment fits *religion* just as well:
 
@@ -209,7 +209,7 @@ This realist claim that social structures have existed without being conceptuali
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/concept-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=concept-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/concept-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=concept-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/concept-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=concept-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/concept-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

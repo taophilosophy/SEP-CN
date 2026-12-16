@@ -90,7 +90,7 @@ To conclude our discussion of compositionality, it should be noted that what Chu
 
 According to Church (1941, 1956a), one can, by the process known as “functional abstraction”, obtain a closed expression or “name” of the function corresponding to a given form by prefixing “$\lambda x$” to that form (as is discussed in [supplement D](church.supplementD.md)). For example, prefixing “$\lambda x$” to the singulary form “$x$ is a planet” yields the closed expression “$\lambda x \mathbin{\mathbf{.}} x$ is a planet”. According to Church, this expresses a class concept—in this case the concept of the class of planets—and designates the characteristic function of this class, the function that that maps any potential value of $x$ to truth iff it is a planet. In this way, one can designate the function that corresponds semantically to the form.
 
-Here we see an important departure from Frege (1892b), who insisted that functions are *incomplete abstractions* (they are “unsaturated”), and so are not the kind of complete thing (or object) that can be designated. In particular, Frege insisted that the function *___ is a horse* is not a function, since “*___ is a horse*” appears to designate it, thereby suggesting that it is an object and not a function. This consequence of Frege’s rather inflexible attitude towards functions is extremely odd, if not paradoxical, and can be avoided by Church’s proposal that the function in question can be designated by “$\lambda x \mathbin{\mathbf{.}} x$ is a horse”. (Church’s proposal is endorsed by Burge [2005b, 2019] and Kaplan [2005]; cf. Terrance Parsons [1986].)
+Here we see an important departure from Frege (1892b), who insisted that functions are *incomplete abstractions* (they are “unsaturated”), and so are not the kind of complete thing (or object) that can be designated. In particular, Frege insisted that the function *\_\_\_ is a horse* is not a function, since “*\_\_\_ is a horse*” appears to designate it, thereby suggesting that it is an object and not a function. This consequence of Frege’s rather inflexible attitude towards functions is extremely odd, if not paradoxical, and can be avoided by Church’s proposal that the function in question can be designated by “$\lambda x \mathbin{\mathbf{.}} x$ is a horse”. (Church’s proposal is endorsed by Burge [2005b, 2019] and Kaplan [2005]; cf. Terrance Parsons [1986].)
 
 ### E.3 The Logic of Sense and Denotation
 
@@ -101,10 +101,10 @@ First, Church’s account of the types does not tell us *which* concept of a giv
 This bring us to the second objection, which arises from the fact that (as we have already seen in the main text) intensional contexts can be iterated:
 
 1. Hesperus is a planet
-2. Hammurabi believes that (1)
-3. Monica said that (2)
-4. Sam believes that (3)
-5. *Ad infinitum.*
+1. Hammurabi believes that (1)
+1. Monica said that (2)
+1. Sam believes that (3)
+1. *Ad infinitum.*
 
 Replacing such constructions with the corresponding ones in LSD requires an infinity of independent names, “$a_0$”–“$a_n$”, corresponding to the occurrences of “Hesperus” in (1), (2), (3), (4), etc. Likewise, (1), (2), (3), etc. are also an infinity of names expressing *propositional* concepts. If these names named an infinity of primitive and independent concepts, Church’s proposal would be subject to Davidson’s objection that a language for which LSD was a semantic theory could not be learned (1965). To meet this objection, something needs to be said about the nature of the relation $\Delta$ described in the main text.
 

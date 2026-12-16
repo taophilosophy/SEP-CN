@@ -17,35 +17,35 @@ Brito’s philosophical output consists mainly of question-commentaries on the c
 His grammatical and logical works, which are those that have been most thoroughly studied, consist of the following question-commentaries:
 
 1. *Quaestiones super Priscianum minorem* (= *QPm*)
-2. *Quaestiones super librum De divisione Boethii* (two versions)
-3. *Quaestiones super librum Topicorum Boethii*
-4. *Quaestiones super artem veterem* (= *QAV*)
-5. 4.1 *Quaestiones super Porphyrium* (= *QsP*)
-6. 4.2 *Quaestiones super librum Praedicamentorum*
-7. 4.3 *Quaestiones super librum Perihermeneias*
-8. *Quaestiones super librum Priorum Analyticorum*
-9. *Quaestiones super librum Posteriorum Analyticorum*
-10. *Quaestiones super librum Topicorum*
-11. *Quaestiones super Sophisticos Elenchos*
-12. *Quaestiones in librum Sex principiorum*
-13. *Sophismata*
+1. *Quaestiones super librum De divisione Boethii* (two versions)
+1. *Quaestiones super librum Topicorum Boethii*
+1. *Quaestiones super artem veterem* (= *QAV*)
+1. 4.1 *Quaestiones super Porphyrium* (= *QsP*)
+1. 4.2 *Quaestiones super librum Praedicamentorum*
+1. 4.3 *Quaestiones super librum Perihermeneias*
+1. *Quaestiones super librum Priorum Analyticorum*
+1. *Quaestiones super librum Posteriorum Analyticorum*
+1. *Quaestiones super librum Topicorum*
+1. *Quaestiones super Sophisticos Elenchos*
+1. *Quaestiones in librum Sex principiorum*
+1. *Sophismata*
 
 Although most of these works are only extant in manuscript form, there are editions of 1 (*QPm-1980*), 3 (*QTB-1978*) and 5 (*QPA-2016*), and editions of 2, 7 and 8 are forthcoming. There are also editions in progress of 9, 10, 4.1 and 4.2. There is a fifteenth-century edition (*QR-1499*) and a Renaissance Greek translation by Gennadios Scholarios (Ebbesen & Pinborg 1981–1982)[^ebbesen-1981][^ebbesen-1981-2] of 4, as well as a number of partial editions of 4–10. See in particular Ebbesen & Pinborg 1981–1982 for an edition of the prooemium of 4.1.[^note-2]
 
 Much less studied is the remaining part of Brito’s philosophical corpus, which consists of the following question-commentaries:
 
 1. *Quaestiones super libros I–XII Metaphysicae* (= *QMet*)
-2. *Quaestiones super librum Physicorum*
-3. *Quaestiones in libros De anima* (= *QDA*)
-4. *Quaestiones in parva naturalia* (including *Quaestiones De memoria et reminiscentia* (= *QDM*))
-5. *Quaestiones super librum Meteorologicorum*
-6. *Quaestiones super libros I–II Politicorum*
-7. *Quaestiones super librum Ethicorum* (= *QEN*; two versions)
-8. *Quaestiones in parva mathematicalia*
-9. *Quaestiones in librum De substantia orbis* (the attribution to Brito remains uncertain; see *QE-2008*: 103)
-10. *Quaestiones super librum De motibus animalium*
-11. *Quaestiones super Physiognomicam*
-12. *Quaestiones super librum De causis*
+1. *Quaestiones super librum Physicorum*
+1. *Quaestiones in libros De anima* (= *QDA*)
+1. *Quaestiones in parva naturalia* (including *Quaestiones De memoria et reminiscentia* (= *QDM*))
+1. *Quaestiones super librum Meteorologicorum*
+1. *Quaestiones super libros I–II Politicorum*
+1. *Quaestiones super librum Ethicorum* (= *QEN*; two versions)
+1. *Quaestiones in parva mathematicalia*
+1. *Quaestiones in librum De substantia orbis* (the attribution to Brito remains uncertain; see *QE-2008*: 103)
+1. *Quaestiones super librum De motibus animalium*
+1. *Quaestiones super Physiognomicam*
+1. *Quaestiones super librum De causis*
 
 Most of these works are also extant only in manuscript. There are editions in progress of 1 and 8. Only 7 (*QE-2008*) and 12 (*QDc-2016*) have been fully edited. Regarding 3, the questions on *De anima* I (*QDA-2012-I*)[^qda--2012] and on *De anima* III (*QDA-1974-III*) are fully edited, and there is a partial edition of the questions on *De anima* II (*QDA-2012-II*)[^qda--2012]. Finally, there are partial editions of 1, 4–6 and 8.[^note-3]
 
@@ -58,8 +58,8 @@ Almost completely unexplored are Brito’s theological writings, virtually all o
 In his commentary on *Priscian Minor*, Brito endeavors to show that grammar meets the criteria a medieval discipline must meet in order to be considered a theoretical science. In doing so, he puts forth his own account of grammar as an independent theoretical, yet instrumental, science in terms of both subject matter and principles (for Brito’s theoretical grammar, see Pinborg 1967; Rosier-Catach 1983, 1999, 2010; Ebbesen 1998a.)[^ebbesen-1998a][^pinborg-1967][^rosier-catach-1983][^rosier-catach-1999][^rosier-catach-2010]. Regarding grammar’s subject matter, Brito’s position is that, from the point of view of predication, signifying speech (*sermo significativus*) is the general subject matter. In fact, signifying speech is:
 
 1. the common predicate of what we firstly aim to know in grammar;
-2. that the existence of which is presupposed by grammar; and
-3. that the features of which are demonstrated in grammar (*QPm*; *QPm-1980*: 103–104).
+1. that the existence of which is presupposed by grammar; and
+1. that the features of which are demonstrated in grammar (*QPm*; *QPm-1980*: 103–104).
 
 However, from the point of view of attribution, the expression (*oratio*) can also be considered the subject matter of grammar, as everything that grammar considers is in one way or another related to it (*QPm*; *QPm-1980*: 104). More specifically, from the point of view of predication, the expression is discussed in the so-called *Priscian Minor* (books XVII–XVIII of Priscian’s *Institutiones*), which is exclusively concerned with the principles of grammatical expressions and with the demonstration of their features (*QPm*; *QPm-1980*: 107).
 
@@ -138,7 +138,7 @@ The intellectual cognition of an essence involves two operations that correspond
 Brito rejects two alternative accounts that explain this act of abstraction either as
 
 1. the impression of a disposition in the image, or as
-2. the removal of the accidental features that accompany the essence in the image.
+1. the removal of the accidental features that accompany the essence in the image.
 
 The former, (i), is rejected because whatever is impressed in a material power immediately becomes material, and hence the impression of a disposition in the image cannot make the essence immaterial (*QDA-1974-III*: 218). The latter, (ii), is rejected because either the result of the removal remains in the *phantasia*—a material power—and we end up again with the same problem as in (i), or the result is transferred to the possible intellect and we end up with a problematic transfer of an accidental form from one subject to another—from the organ of the *phantasia* to the soul (*QDA-1974-III*: 230). An accident only has being in a substance; hence, if the transfer of accidents from one subject to another were possible, one would need to posit a time *t* where the accident has no supporting substance, which is impossible. Brito’s own account is that the agent intellect functions as a ‘light’ that enables the essence in the image to trigger a corresponding act of intellection without any removal, impression, or transfer of a form. Brito explains his point by means of an analogy with seeing milk’s whiteness: thanks to the action of light, the milk’s whiteness is seen, without other features of the milk being seen, e.g., its sweetness; but the action of light on the milk involves neither the impression of a disposition on the milk’s whiteness (namely, visibility) nor a real removal of the whiteness from the sweetness (*QDA-1974-III*: 237). In fact, the milk’s whiteness is in itself potentially visible and the action of light does nothing more than to make it actually visible. The same goes for the agent intellect: it makes the essence in the image, which is in itself potentially intelligible, be actually intelligible.
 
@@ -177,9 +177,9 @@ Brito also contributes to the medieval debate on whether there is a fundamental 
 Brito’s position is that essence and being are identical (*QMet*: IV.2). His argument can be summarized as follows:
 
 1. A thing *x* has being either by itself (i.e., essentially) or by something else, say by $x_{1}$.
-2. If by itself, then being belongs to its essence; if by $x_{1}$, then $x_{1}$ has being either by itself or by something else, say by $x_{2}$.
-3. If by itself, then the same conclusion must obtain with respect to *x*; if by something else, then there would be an infinite regress.
-4. Therefore, *x* has being by itself.
+1. If by itself, then being belongs to its essence; if by $x_{1}$, then $x_{1}$ has being either by itself or by something else, say by $x_{2}$.
+1. If by itself, then the same conclusion must obtain with respect to *x*; if by something else, then there would be an infinite regress.
+1. Therefore, *x* has being by itself.
 
 Brito’s opponents attack either step 2 or step 3 of his argument. The objection to step 2 states that a thing’s being does not need to have being, in the same way that the whiteness that makes something white need not be white; so, $x_{1}$ need not have being. A first objection to step 3 rejects the infinite regress, because there may be a $x_{n}$ that has being by itself—the first cause (*QMet*: IV.2). According to a second objection to step 3, not everything is such that its being and essence differ, so some $x_{n}$’s being and essence can be the same without this leading to the same conclusion with respect to *x*.
 
@@ -235,7 +235,7 @@ Regarding the essence of moral virtue, Brito holds different positions in his tw
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=radulphus-brito" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/radulphus-brito/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=radulphus-brito&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/radulphus-brito/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=radulphus-brito" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/radulphus-brito/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=radulphus-brito&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/radulphus-brito/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

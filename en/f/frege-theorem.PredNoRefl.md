@@ -25,8 +25,8 @@ $$\begin{align*} &[\neg\mathit{Precedes}^{*}(0,0)\mathbin{\&} \mathit{Precedes}^
 So to establish $\neg\mathit{Precedes}^{*}(b,b)$, we need to show each of the following conjuncts of the antecedent:
 
 1. $\neg\mathit{Precedes}^{*}(0,0)$
-2. $\mathit{Precedes}^{+}(0,b)$
-3. $\mathit{Her}([\lambda z\, \neg\mathit{Precedes}^{*}(z,z)], \mathit{Precedes})$
+1. $\mathit{Precedes}^{+}(0,b)$
+1. $\mathit{Her}([\lambda z\, \neg\mathit{Precedes}^{*}(z,z)], \mathit{Precedes})$
 
 To prove (a), note that in the Proof of Theorem 2 (i.e., $\neg\exists x(Nx\mathbin{\&} \mathit{Precedes}(x,0)))$, we established that $\neg\exists x(\mathit{Precedes}(x,0)$). But it is an instance of Fact 4 concerning $R^{*}$, that
 

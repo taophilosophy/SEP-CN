@@ -57,8 +57,8 @@ More generally, analogies can play an important programmatic role by guiding con
 This entry, however, concentrates specifically on analogical arguments. Specifically, it focuses on three central epistemological questions:
 
 1. What criteria should we use to evaluate analogical arguments?
-2. What philosophical justification can be provided for analogical inferences?
-3. How do analogical arguments fit into a broader inferential context (i.e., how do we combine them with other forms of inference), especially theoretical confirmation?
+1. What philosophical justification can be provided for analogical inferences?
+1. How do analogical arguments fit into a broader inferential context (i.e., how do we combine them with other forms of inference), especially theoretical confirmation?
 
 Following a preliminary discussion of the basic structure of analogical arguments, the entry reviews selected attempts to provide answers to these three questions. To find such answers would constitute an important first step towards understanding the nature of analogical reasoning. To isolate these questions, however, is to make the non-trivial assumption that there can be a *theory of* *analogical arguments*—an assumption which, as we shall see, is attacked in different ways by both philosophers and cognitive scientists.
 
@@ -85,8 +85,8 @@ Finally, an example from legal reasoning:
 What, if anything, do all of these examples have in common? We begin with a simple, quasi-formal characterization. Similar formulations are found in elementary critical thinking texts (e.g., Copi and Cohen 2005)[^copi-2005] and in the literature on argumentation theory (e.g., Govier 1999, Guarini 2004, Walton and Hyra 2018)[^govier-1999][^guarini-2004][^walton-2018]. An analogical argument has the following form:
 
 1. $S$ is similar to $T$ in certain (known) respects.
-2. $S$ has some further feature $Q$.
-3. Therefore, $T$ also has the feature $Q$, or some feature $Q^*$ similar to $Q$.
+1. $S$ has some further feature $Q$.
+1. Therefore, $T$ also has the feature $Q$, or some feature $Q^*$ similar to $Q$.
 
 (1) and (2) are premises. (3) is the conclusion of the argument. The argument form is *ampliative*; the conclusion is not guaranteed to follow from the premises.
 
@@ -96,7 +96,7 @@ Formally, an *analogy* between $S$ and $T$ is a one-to-one mapping between objec
 
 We can improve on this preliminary characterization of the argument from analogy by introducing the *tabular representation* found in Hesse (1966)[^hesse-1966]. We place corresponding objects, properties, relations and propositions side-by-side in a table of two columns, one for each domain. For instance, Reid’s argument (*Example 2*) can be represented as follows (using $\Rightarrow$ for the analogical inference):
 
-<table> <tbody> <tr> <td>&nbsp;</td> <th scope="col">Earth $(S)$</th> <td>&nbsp;</td> <th scope="col">Mars $(T)$</th> </tr> <tr> <th scope="row" class="rotate" rowspan="6"><strong>$\leftarrow$vertical$ \rightarrow$</strong></th> <th scope="col" colspan="3" style="text-align: center;">Known similarities:</th> </tr> <tr> <td>orbits the sun</td> <th scope="row" rowspan="4" style="vertical-align: center">$\leftarrow$horizontal$ \rightarrow$</th> <td>orbits the sun</td> </tr> <tr> <td>has a moon</td> <td>has moons</td> </tr> <tr> <td>revolves on axis</td> <td>revolves on axis</td> </tr> <tr> <td>subject to gravity</td> <td>subject to gravity</td> </tr> <tr> <th scope="col" colspan="3" style="text-align: center;">Inferred similarity:</th> </tr> <tr> <th>&nbsp;</th> <td>supports life</td> <td style="text-align:center">$\Rightarrow$</td> <td><em>may</em> support life</td> </tr> </tbody> </table>
+<table class="normalth" style="border-spacing:5pt 2pt; line-height:100%"> <tbody> <tr> <td>&nbsp;</td> <th scope="col">Earth $(S)$</th> <td>&nbsp;</td> <th scope="col">Mars $(T)$</th> </tr> <tr> <th scope="row" class="rotate" rowspan="6"><strong>$\leftarrow$vertical$ \rightarrow$</strong></th> <th scope="col" colspan="3" style="text-align: center;">Known similarities:</th> </tr> <tr> <td>orbits the sun</td> <th scope="row" rowspan="4" style="vertical-align: center">$\leftarrow$horizontal$ \rightarrow$</th> <td>orbits the sun</td> </tr> <tr> <td>has a moon</td> <td>has moons</td> </tr> <tr> <td>revolves on axis</td> <td>revolves on axis</td> </tr> <tr> <td>subject to gravity</td> <td>subject to gravity</td> </tr> <tr> <th scope="col" colspan="3" style="text-align: center;">Inferred similarity:</th> </tr> <tr> <th>&nbsp;</th> <td>supports life</td> <td style="text-align:center">$\Rightarrow$</td> <td><em>may</em> support life</td> </tr> </tbody> </table>
 
 *Figure 1.*
 
@@ -282,8 +282,8 @@ Most theories of analogy agree with Aristotle and Hume on this general point. Di
 Hesse (1966)[^hesse-1966] offers a sharpened version of Aristotle’s theory, specifically focused on analogical arguments in the sciences. She formulates three requirements that an analogical argument must satisfy in order to be acceptable:
 
 1. *Requirement of material analogy*. The horizontal relations must include similarities between observable properties.
-2. *Causal condition*. The vertical relations must be causal relations “in some acceptable scientific sense” (1966: 87).
-3. *No-essential-difference condition*. The essential properties and causal relations of the source domain must not have been shown to be part of the negative analogy.
+1. *Causal condition*. The vertical relations must be causal relations “in some acceptable scientific sense” (1966: 87).
+1. *No-essential-difference condition*. The essential properties and causal relations of the source domain must not have been shown to be part of the negative analogy.
 
 #### 3.3.1 Requirement of material analogy
 
@@ -501,7 +501,7 @@ The argument is vulnerable to two sorts of concerns. First, there are questions 
 
 ### 4.4 Pragmatic justification
 
-Arguably, the most promising available defense of analogical reasoning may be found in its application to case law (see [Precedent and Analogy in Legal Reasoning](../l/legal-reas-prec.md)). Judicial decisions are based on the verdicts and reasoning that have governed relevantly similar cases, according to the doctrine of *stare decisis* (Levi 1949; Llewellyn 1960; Cross and Harris 1991; Sunstein 1993)[^cross-1991][^levi-1949][^llewellyn-1960][^sunstein-1993]. Individual decisions by a court are *binding* on that court and lower courts; judges are obligated to decide future cases ‘in the same way.’ That is, the reasoning applied in an individual decision, referred to as the *ratio decidendi*, must be applied to similar future cases (see *Example 10*). In practice, of course, the situation is extremely complex. No two cases are identical. The *ratio* must be understood in the context of the facts of the original case, and there is considerable room for debate about its generality and its applicability to future cases. If a consensus emerges that a past case was wrongly decided, later judgments will *distinguish* it from new cases, effectively restricting the scope of the *ratio* to the original case.
+Arguably, the most promising available defense of analogical reasoning may be found in its application to case law (see [Precedent and Analogy in Legal Reasoning](../l/legal-reas-prec.md#JusForPre)). Judicial decisions are based on the verdicts and reasoning that have governed relevantly similar cases, according to the doctrine of *stare decisis* (Levi 1949; Llewellyn 1960; Cross and Harris 1991; Sunstein 1993)[^cross-1991][^levi-1949][^llewellyn-1960][^sunstein-1993]. Individual decisions by a court are *binding* on that court and lower courts; judges are obligated to decide future cases ‘in the same way.’ That is, the reasoning applied in an individual decision, referred to as the *ratio decidendi*, must be applied to similar future cases (see *Example 10*). In practice, of course, the situation is extremely complex. No two cases are identical. The *ratio* must be understood in the context of the facts of the original case, and there is considerable room for debate about its generality and its applicability to future cases. If a consensus emerges that a past case was wrongly decided, later judgments will *distinguish* it from new cases, effectively restricting the scope of the *ratio* to the original case.
 
 The practice of following precedent can be justified by two main practical considerations. First, and above all, the practice is *conservative*: it provides a relatively stable basis for replicable decisions. People need to be able to predict the actions of the courts and formulate plans accordingly. *Stare decisis* serves as a check against arbitrary judicial decisions. Second, the practice is still reasonably *progressive*: it allows for the gradual evolution of the law. Careful judges distinguish bad decisions; new values and a new consensus can emerge in a series of decisions over time.
 
@@ -577,7 +577,7 @@ Accordingly, Linneman and Visser formulate explicit analogical arguments for eac
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-analogy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-analogy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-analogy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-analogy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=reasoning-analogy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/reasoning-analogy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=reasoning-analogy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/reasoning-analogy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

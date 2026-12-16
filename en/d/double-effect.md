@@ -17,18 +17,19 @@ Later versions of the double effect principle all emphasize the distinction betw
 *The New Catholic Encyclopedia* provides four conditions for the application of the principle of double effect:
 
 1. The act itself must be morally good or at least indifferent.
-2. The agent may not positively will the bad effect but may permit it. If he could attain the good effect without the bad effect he should do so. The bad effect is sometimes said to be indirectly voluntary.
-3. The good effect must flow from the action at least as immediately (in the order of causality, though not necessarily in the order of time) as the bad effect. In other words the good effect must be produced directly by the action, not by the bad effect. Otherwise the agent would be using a bad means to a good end, which is never allowed.
-4. The good effect must be sufficiently desirable to compensate for the allowing of the bad effect (see Connell, 1021).
+1. The agent may not positively will the bad effect but may permit it. If he could attain the good effect without the bad effect he should do so. The bad effect is sometimes said to be indirectly voluntary.
+1. The good effect must flow from the action at least as immediately (in the order of causality, though not necessarily in the order of time) as the bad effect. In other words the good effect must be produced directly by the action, not by the bad effect. Otherwise the agent would be using a bad means to a good end, which is never allowed.
+1. The good effect must be sufficiently desirable to compensate for the allowing of the bad effect (see Connell, 1021).
 
 The conditions provided by Joseph Mangan include the explicit requirement that the bad effect not be intended:
 
 > A person may licitly perform an action that he foresees will produce a good effect and a bad effect provided that four conditions are verified at one and the same time:
 >
+>
 > 1. that the action in itself from its very object be good or at least indifferent;
-> 2. that the good effect and not the evil effect be intended;
-> 3. that the good effect be not produced by means of the evil effect;
-> 4. that there be a proportionately grave reason for permitting the evil effect (Mangan 1949, p. 43)[^mangan-1949].
+> 1. that the good effect and not the evil effect be intended;
+> 1. that the good effect be not produced by means of the evil effect;
+> 1. that there be a proportionately grave reason for permitting the evil effect (Mangan 1949, p. 43)[^mangan-1949].
 
 In both of these accounts, the fourth condition, the proportionality condition is usually understood to involve determining if the extent of the harm is adequately offset by the magnitude of the proposed benefit.
 
@@ -137,8 +138,8 @@ These considerations suggest that the principle of double effect does not contai
 The principle of double effect is often mentioned in discussions of what is known as palliative care, medical care for patients with terminal illness in need of pain relief. Double effect is cited as a justification for the view that it is permissible to administer opioid drugs to relieve the suffering of a terminally ill patient, foreseeing that the hastening of death will occur as a side effect. Double effect reasoning in this context seems to express the compassionate view that physicians may not intend to cause the death of a patient, but may accept that actions intended to relieve pain might hasten death. Three assumptions often operate in the background of these discussions:
 
 1. It would be impermissible to administer an opioid drug in a dose high enough to hasten the patient’s death in order to cut short the suffering of a terminally ill patient in the process of dying.
-2. The side effect of hastening death is an inevitable or at least likely result of the administration of an opioid drug in order to relieve the pain of a terminally ill patient.
-3. The hastening of death is a not unwelcome side effect of providing pain relief in the context of palliative care.
+1. The side effect of hastening death is an inevitable or at least likely result of the administration of an opioid drug in order to relieve the pain of a terminally ill patient.
+1. The hastening of death is a not unwelcome side effect of providing pain relief in the context of palliative care.
 
 If the first assumption is not made, double effect has no explanatory role to play. Those who appeal to double effect in this context must also assume that it would be impermissible to hasten the death *intentionally* of a terminally ill patient whom one was treating with opioids for pain in order to shorten the process of dying. If one believes that this is permissible, then double effect is not needed to explain its permissibility.
 
@@ -178,7 +179,7 @@ Some have developed this kind of criticism by arguing that the appeal of the pri
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=double-effect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/double-effect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=double-effect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/double-effect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=double-effect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/double-effect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=double-effect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/double-effect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

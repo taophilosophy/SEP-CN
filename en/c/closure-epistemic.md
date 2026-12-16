@@ -133,14 +133,14 @@ Here are three closure principles that are implied by SPC:
 It is widely claimed that renouncing *these* closure principles is *extremely* unintuitive (Hawthorne 2013, Holliday 2015, McGlynn 2014a)[^hawthorne-2013][^holliday-2015][^mcglynn-2014a]. But we can get to $\neg BIV$ from $H$ by a combination of either AC and EC or SC and EC. Here’s the first way:
 
 1. $H$
-2. So, $H \lor \neg BIV$ 1, AC
-3. So, $\neg BIV$ 2, EC[^note-24]
+1. So, $H \lor \neg BIV$ 1, AC
+1. So, $\neg BIV$ 2, EC[^note-24]
 
 And here’s the second:
 
 1. $H$
-2. So, $H \mathbin{\&} \neg BIV$ 1, EC[^note-25]
-3. So, $\neg BIV$ 2, SC
+1. So, $H \mathbin{\&} \neg BIV$ 1, EC[^note-25]
+1. So, $\neg BIV$ 2, SC
 
 So both Nozick and Dretske must either deny both SC and AC or deny EC on pain of allowing knowledge of $\neg BIV$ by inference from $H$. If a belief is basis-sensitive then so is any belief logically equivalent to it.[^note-26] So both Nozick and Dretske have to, and did, affirm EC. But Nozick, while denying SC, affirmed AC (Nozick 1981, 228)[^nozick-1981], and so is susceptible to the first way above; and Dretske affirmed both AC and SC, and so is susceptible to both ways (Dretske 1970, 1009)[^dretske-1970]. Since both claim that closure fails from $H$ to $\neg BIV$, both accounts are, as written, inconsistent.
 
@@ -264,7 +264,7 @@ That intuition is particularly strong with respect to lottery propositions. Perh
 
 So the frontloader needs to explain these intuitions. One popular approach is that of the contextualist.
 
-The standards for knowledge, according to the contextualist, can vary from one context of attribution to another. In ordinary contexts, wherein the standards are relatively low, you count as knowing both the ordinary claim $P$ and the denial of the skeptical hypothesis $Q$. But when the person who attributes knowledge (who may or may not be you) contemplates $Q$, doing so typically raises the standards applicable in their context to the point where you count as knowing neither $P$ nor $Q$. So, when the attributor intuits that you don’t know $Q$, they’re right; but that’s only because they’re contemplating it. In ordinary contexts, when they’re not contemplating $Q$, you do know it. In neither context is closure false. The contextualist applies this explanation of our intuitions, not just to lottery propositions, but to all piecemeal and wholesale skeptical hypotheses (Cohen 1988, DeRose 2009, Lewis 1996; see also the entry on [epistemic contextualism](../c/contextualism-epistemology.md)).
+The standards for knowledge, according to the contextualist, can vary from one context of attribution to another. In ordinary contexts, wherein the standards are relatively low, you count as knowing both the ordinary claim $P$ and the denial of the skeptical hypothesis $Q$. But when the person who attributes knowledge (who may or may not be you) contemplates $Q$, doing so typically raises the standards applicable in their context to the point where you count as knowing neither $P$ nor $Q$. So, when the attributor intuits that you don’t know $Q$, they’re right; but that’s only because they’re contemplating it. In ordinary contexts, when they’re not contemplating $Q$, you do know it. In neither context is closure false. The contextualist applies this explanation of our intuitions, not just to lottery propositions, but to all piecemeal and wholesale skeptical hypotheses (Cohen 1988, DeRose 2009, Lewis 1996; see also the entry on [epistemic contextualism](../c/contextualism-epistemology.md))[^cohen-1988][^derose-2009][^lewis-1996].
 
 Contextualism does not, however, require that closure is true. Heller 1999 claims that, although you know neither $P$ nor $Q$ in high-standards contexts, you know $P$ but *not* $Q$ in ordinary, low-standards contexts, so that closure fails in the latter contexts. The closure-affirming contextualist needs to explain both why we need to attribute knowledge of the denials of skeptical hypotheses in ordinary cases and where that knowledge comes from.
 
@@ -368,7 +368,7 @@ In general, there’s much yet to explore concerning the relationship between cl
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=closure-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/closure-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=closure-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/closure-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=closure-epistemic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/closure-epistemic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=closure-epistemic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/closure-epistemic/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -403,7 +403,7 @@ In general, there’s much yet to explore concerning the relationship between cl
 
 [^note-11]: In general, “were $P$ true then $Q$ would be true” is standardly understood to require that $Q$ is true in the $P$-worlds nearest to the actual world (although there can be $P$-worlds further out in which $Q$ is false.) This widely endorsed interpretation of subjunctive conditionals is due to Stalnaker 1968 and Lewis 1973. Nozick’s interpretation was a bit more elaborate; see Nozick 1981, 681, fn. 8. Nozick was also somewhat noncommittal about the correct possible-worlds interpretation of sensitivity and adherence; his primary commitment was to the subjunctive conditionals themselves (Nozick 1981, 173–174)[^nozick-1981]. Williamson 2023 argues that a viable interpretation of both the sensitivity and safety conditionals (see §2.6) actually preserves closure.
 
-[^note-12]: See section §4 of the entry on [skepticism](../s/skepticism.md) for an overview of this argument.
+[^note-12]: See section §4 of the entry on [skepticism](../s/skepticism.md#ArguForCartSkepEmplClosPrin) for an overview of this argument.
 
 [^note-13]: Roush 2010 argues that it’s not as easy to extend the skeptical hypothesis to other ordinary claims as it might seem.
 

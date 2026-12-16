@@ -39,13 +39,13 @@ One might say, then, that the objective norm of morality on Paul’s account is 
 In sum, we might follow Sorabji’s suggestion that this phase in the development of the concept of conscience—that is, from its origins in fifth-century BCE Greek literature to the first-century CE—has eight features (Sorabji 2014: 36)[^sorabji-2014].
 
 1. It involves a consciousness of the self rather than of others.
-2. It draws on values to which one feels personally committed or that are “not necessarily shared by others”.
-3. It is self-reflexive insofar as it suggests a “split person”: an “I” that has secret knowledge which it shares with itself.
-4. Its original purpose was “retrospective” or judicial, although it later incorporated into its definition a “prospective” or legislative function.
-5. Although it draws on general moral principles, it is chiefly concerned with their application to the specific circumstances in which the agent finds him or herself.
-6. It began as a secular concept.
-7. In the Christian tradition it is regarded as susceptible to error, and
-8. although cognitive in character, it possesses motivating or affective power.
+1. It draws on values to which one feels personally committed or that are “not necessarily shared by others”.
+1. It is self-reflexive insofar as it suggests a “split person”: an “I” that has secret knowledge which it shares with itself.
+1. Its original purpose was “retrospective” or judicial, although it later incorporated into its definition a “prospective” or legislative function.
+1. Although it draws on general moral principles, it is chiefly concerned with their application to the specific circumstances in which the agent finds him or herself.
+1. It began as a secular concept.
+1. In the Christian tradition it is regarded as susceptible to error, and
+1. although cognitive in character, it possesses motivating or affective power.
 
 ### 1.3 St. Jerome: The Invention of Synderesis
 
@@ -108,8 +108,8 @@ It would seem, then, that synderesis is a potentiality, albeit an unusual one. I
 On the matter of conscience and how it is related to synderesis, Philip distinguishes them. For one thing, conscience can be mistaken while synderesis cannot. Specifically, conscience is the result of a concurrence of synderesis with free decision (*liberum arbitrium*). Put otherwise, it is the specific application of a general moral principle that is the outcome of deliberation. When correctly applied, conscience is correct. When incorrectly applied, it errs. In either case, the judgement of conscience generates a moral obligation to act. Philip uses the following example of how synderesis, which is always right, can nonetheless conjoin with an erring conscience (Potts 1980: 104)[^potts-1980]:
 
 1. Unerring universal premise of synderesis: “Everyone who falsely claims to be the Son of God should be put to death”.
-2. Erring minor premise of reason: “This Christ fellow is falsely claiming to be the Son of God”.
-3. Erring judgement of conscience: “Therefore this Christ fellow should be put to death”
+1. Erring minor premise of reason: “This Christ fellow is falsely claiming to be the Son of God”.
+1. Erring judgement of conscience: “Therefore this Christ fellow should be put to death”
 
 From the foregoing example, it is clear that synderesis delivers a general, non-deliberative proposition, while conscience yields what Potts calls a particular, “deontic proposition”:
 
@@ -227,7 +227,7 @@ What is motivating Ockham’s novel suggestion? Even Aquinas admitted that we ha
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conscience-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conscience-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conscience-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=conscience-medieval" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/conscience-medieval/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=conscience-medieval&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/conscience-medieval/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

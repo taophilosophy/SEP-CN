@@ -17,13 +17,13 @@ The puzzle arises as soon as there is an object without clearly demarcated borde
 The paradox arises because in the story as told the following eight claims each seem to be true, but they are mutually inconsistent.
 
 1. There are several distinct sets of water droplets *sₖ* such that for each such set, it is not clear whether the water droplets in *sₖ* form a cloud.
-2. There is a cloud in the sky.
-3. There is at most one cloud in the sky.
-4. For each set *sₖ*, there is an object *oₖ* that the water droplets in *sₖ* compose.
-5. If the water droplets in *sᵢ* compose *oᵢ*, and the objects in *sⱼ* compose *oⱼ*, and the sets *sᵢ* and *sₖ* are not identical, then the objects *oᵢ* and *oⱼ* are not identical.
-6. If *oᵢ* is a cloud in the sky, and *oⱼ* is a cloud in the sky, and *oᵢ* is not identical with *oⱼ*, then there are at least two clouds in the sky.
-7. If any of these sets *sᵢ* is such that its members compose a cloud, then for any other set *sⱼ*, if its members compose an object *oⱼ*, then *oⱼ* is a cloud.
-8. Any cloud is composed of a set of water droplets.
+1. There is a cloud in the sky.
+1. There is at most one cloud in the sky.
+1. For each set *sₖ*, there is an object *oₖ* that the water droplets in *sₖ* compose.
+1. If the water droplets in *sᵢ* compose *oᵢ*, and the objects in *sⱼ* compose *oⱼ*, and the sets *sᵢ* and *sₖ* are not identical, then the objects *oᵢ* and *oⱼ* are not identical.
+1. If *oᵢ* is a cloud in the sky, and *oⱼ* is a cloud in the sky, and *oᵢ* is not identical with *oⱼ*, then there are at least two clouds in the sky.
+1. If any of these sets *sᵢ* is such that its members compose a cloud, then for any other set *sⱼ*, if its members compose an object *oⱼ*, then *oⱼ* is a cloud.
+1. Any cloud is composed of a set of water droplets.
 
 To see the inconsistency, note that by 1 and 7 there is a cloud composed of water droplets. Say this cloud is composed of the water droplets in *sᵢ*, and let *sⱼ* be any other set whose members might, for all we can tell, form a cloud. (Premise 0 guarantees the existence of such a set.) By 3, the water droplets in *sⱼ* compose an object *oⱼ*. By 4, *oⱼ* is not identical to our original cloud. By 6, *oⱼ* is a cloud, and since it is transparently in the sky, it is a cloud in the sky. By 5, there are at least two clouds in the sky. But this is inconsistent with 2. A solution to the paradox must provide a reason for rejecting one of the premises, or a reason to reject the reasoning that led us to the contradiction, or the means to live with the contradiction. Since none of the motivations for believing in the existence of [dialetheia](../d/dialetheism.md) apply here, let us ignore the last possibility. And since 0 follows directly from the way the story is told, let us ignore that option as well. That leaves open eight possibilities.
 
@@ -260,7 +260,7 @@ The numbers after each entry refer to the sections to which that book or article
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=problem-of-many" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/problem-of-many/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=problem-of-many&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/problem-of-many/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=problem-of-many" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/problem-of-many/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=problem-of-many&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/problem-of-many/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

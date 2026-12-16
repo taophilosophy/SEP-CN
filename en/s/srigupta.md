@@ -98,8 +98,8 @@ The structure of Śrīgupta’s argument in support of the minor premise, *all t
 Śrīgupta’s argument against material simples is a concise line of reasoning that gestures to a long history of anti-atomist arguments, bearing notable resemblances to those found in Āryadeva’s *Four Hundred Stanzas* (*Catuḥśataka*, CŚ 9.15–17) and Vasubandhu’s (fourth–fifth century) *Autocommentary on the Treasury of Abhidharma* (*Abhidharmakośabhāṣya*, AKBh *ad* AK 1.43d) as well as his *Twenty Verses* (*Viṃśikā*, Vś 11–15) (see the entries on [ancient atomism](../a/atomism-ancient.md) and [naturalism in Classical Indian Philosophy](../n/naturalism-india.md)). All the external world realists in Śrīgupta’s intellectual context were atomists of one kind or another, who supposed that the material world is founded in and constituted by simple fundamental particles. There were broadly three live views on how fundamental particles constitute a composite:
 
 1. *Conjoined View*: Each fundamental particle is in contact with adjacent fundamental particles (e.g., Nyāya and Vaiśeṣika).
-2. *Intervening Space View*: Fundamental particles are not in contact with adjacent particles, but have intervening space between them (e.g., the Kāśmīri Sarvāstivāda-Vaibhāṣika, Saṅghabhadra, c. fourth–fifth century).
-3. *Spatially Continuous View*: Fundamental particles are spatially continuous, without being in contact with one another and without intervening space (e.g., Vasumitra, c. second century CE, and Vasubandhu in the AKBh).
+1. *Intervening Space View*: Fundamental particles are not in contact with adjacent particles, but have intervening space between them (e.g., the Kāśmīri Sarvāstivāda-Vaibhāṣika, Saṅghabhadra, c. fourth–fifth century).
+1. *Spatially Continuous View*: Fundamental particles are spatially continuous, without being in contact with one another and without intervening space (e.g., Vasumitra, c. second century CE, and Vasubandhu in the AKBh).
 
 The common case against the *Conjoined View* runs as follows: each fundamental particle in a composite is in contact with neighboring particles either wholly or partially. If, in the first case, the entirety of a particle were in contact with each adjacent particle, then all the particles would merge with one another and the composite would collapse into the size of a single particle.[^note-16] In other words, no quantity of point-like, unextended particles could ever conjoin to yield an extended composite. On the other hand, if a particle were only partially in contact with adjacent particles—e.g., if particle *x* were in contact with particle *y* on its left side at a locus $l_1$ and in contact with particle *z* on its right side at $l_2$—then it follows that particle *x* would have spatially distinct parts, and would fail the simplicity criterion for being a fundamental particle.
 
@@ -129,7 +129,7 @@ Having rejected Buddhist and non-Buddhist external world realist views, Śrīgup
 Śrīgupta’s case against mental simples turns on an analysis of the relation between the mind and mental content, or consciousness/awareness (*jñāna*) and a mental representation (*ākāra*).[^note-24] The argument is structured by two implicit dilemmas:
 
 1. *Real-or-Unreal Dilemma*: a mental representation is either real (*satya*) in the same way that consciousness is supposed to be or it is an unreal (*alīka*) figment.
-2. *Distinct-or-Identical Dilemma*: consciousness and a mental representation taken together are either distinct (*bheda*) things or one identical (*abheda*) thing.
+1. *Distinct-or-Identical Dilemma*: consciousness and a mental representation taken together are either distinct (*bheda*) things or one identical (*abheda*) thing.
 
 The *Distinct-or-Identical Dilemma* is often regarded as a variation of the *One-nor-Many Dilemma* insofar as it asks: are *x* and *y* one thing or more than one thing? However, as Tom Tillemans (1983: 305)[^tillemans-1983] has pointed out, the *Distinct-or-Identical Dilemma* is run on a dyadic subject, (either $Fxy$ or $-Fxy$, where *F* signifies the property of being distinct), while the *One-nor-Many Dilemma* is run on a monadic subject (either $Fx$ or $-Fx$, where *F* signifies the property of being truly unitary).
 
@@ -137,13 +137,16 @@ The *Real-or-Unreal Dilemma* and the *Distinct-or-Identical Dilemma* jointly yie
 
 > Realist Views about Representations:
 >
+>
 > 1. Consciousness is non-distinct from real representations.
-> 2. Consciousness is distinct from real representations.
+> 1. Consciousness is distinct from real representations.
+>
 >
 > Antirealist Views about Representations:
 >
+>
 > 1. Consciousness is non-distinct from unreal representations.
-> 2. Consciousness is distinct from unreal representations.
+> 1. Consciousness is distinct from unreal representations.
 
 Śrīgupta argues that none of these four views offer a viable account on which consciousness could either be a true unity or a true multiplicity. He runs a multitiered argument from dilemma relying heavily on a version of the Law of Non-Contradiction, according to which contradictory properties cannot be predicated of the same subject (*viruddhadharmādhyāsa*).
 
@@ -251,14 +254,14 @@ Still, one might worry that, having rejected the possibility of a true unity—a
 But what precisely does it mean to be a conventional unity or to be conventionally real? In his *Introduction to Reality*, Śrīgupta formulates an influential threefold criterion for conventional reality:
 
 1. Satisfying only when not analyzed,
-2. [things] arise from that which is similar to themselves.
-3. Those things enact their respective forms of causal efficacy.[^note-36] [TA 11]
+1. [things] arise from that which is similar to themselves.
+1. Those things enact their respective forms of causal efficacy.[^note-36] [TA 11]
 
 In other words, whatever exists conventionally
 
 1. is satisfactory when not critically analyzed (\**avicāraikaramaṇīya*),[^note-37]
-2. arises from conditions similar to itself, i.e., is dependently originated (*pratītyasamutpanna*),[^note-38] and
-3. has the capacity for causal, or pragmatic, efficacy (*\*arthakriyāsamartha/arthakriyāśakti*).[^note-39]
+1. arises from conditions similar to itself, i.e., is dependently originated (*pratītyasamutpanna*),[^note-38] and
+1. has the capacity for causal, or pragmatic, efficacy (*\*arthakriyāsamartha/arthakriyāśakti*).[^note-39]
 
 Thus, whatever is conventionally real (i) does not withstand the kind of analysis into its ultimate nature that seeks to uncover some ontologically independent entity, and yet it (ii) comes into being in dependence on other conventionally real things, and (iii) fulfills our practical expectations in accordance with how it appears.
 
@@ -470,7 +473,7 @@ Jñānagarbha, *Satyadvayavibhaṅgavṛtti*, see SDV.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=srigupta" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/srigupta/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=srigupta&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/srigupta/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=srigupta" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/srigupta/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=srigupta&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/srigupta/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

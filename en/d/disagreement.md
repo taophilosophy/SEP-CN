@@ -125,10 +125,10 @@ A related question is whether there is any important difference between cases wh
 Another challenge in answering the Better Position Question occurs when you are a novice about some topic and you are trying to determine who the experts on the topic are. This is what Goldman terms the ‘novice/expert problem’ (Goldman 2001)[^goldman-2001]. While novices ought to turn to experts for intellectual guidance, a novice in some domain seems ill-equipped to even determine who the experts in that domain are. Hardwig (1985, 1991)[^hardwig-1985][^hardwig-1991] claims that such novice reliance on an expert must necessarily be blind, and thus exhibit an unjustified trust. In contrast, Goldman explores five potential evidential sources for reasonably determining someone to be an expert in a domain:
 
 1. Arguments presented by the contending experts to support their own views and critique their rivals’ views.
-2. Agreement from additional putative experts on one side or other of the subject in question.
-3. Appraisals by “meta-experts” of the experts’ expertise (including appraisals reflected in formal credentials earned by the experts).
-4. Evidence of the experts’ interests and biases vis-a-vis the question at issue.
-5. Evidence of the experts’ past “track-records”. (Goldman 2001, 93.)[^goldman-2001]
+1. Agreement from additional putative experts on one side or other of the subject in question.
+1. Appraisals by “meta-experts” of the experts’ expertise (including appraisals reflected in formal credentials earned by the experts).
+1. Evidence of the experts’ interests and biases vis-a-vis the question at issue.
+1. Evidence of the experts’ past “track-records”. (Goldman 2001, 93.)[^goldman-2001]
 
 The vast majority of the literature on the epistemic significance of disagreement, however, concerns recognized peer disagreement (for disagreement with superiors, see Frances 2013)[^frances-2013]. We turn now to this issue.
 
@@ -191,8 +191,8 @@ To most, line $B$ seems to be longer, but a careful measurement reveals that $A$
 Third, Defeat has been denied by denying that peer opinions about $P$ are evidence that pertains to $P$. Kelly 2005 distinguishes the following three claims:
 
 1. Proposition $P$ is true.
-2. Body of evidence $E$ is good evidence that $P$ is true.
-3. A competent peer believes $P$ on the basis of $E$.
+1. Body of evidence $E$ is good evidence that $P$ is true.
+1. A competent peer believes $P$ on the basis of $E$.
 
 Kelly 2005 argues that while 3 is evidence for 2 it is not evidence for 1. If 3 is not evidence for 1, then in learning 3 (by discovering the peer disagreement) one does not gain any evidence relevant to the disputed proposition. If learning of the peer disagreement doesn’t affect one’s evidence relevant to the disputed proposition, then such a discovery makes no change for which doxastic attitude is justified for the peers to take toward the target proposition. On this view, the discovery of peer disagreement makes no difference for what you should believe about the disputed proposition.
 
@@ -381,7 +381,7 @@ A related point is that the consequences discussed here are doxastic consequence
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disagreement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/disagreement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=disagreement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/disagreement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=disagreement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/disagreement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=disagreement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/disagreement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

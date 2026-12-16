@@ -66,7 +66,7 @@ Axiom 3 (Additivity): Assume that $H_{1}$ and $H_{2}$ are mutually exclusive and
 
 $$\begin{align} Q(H_1\vee H_2) &\gt Q(H_1) + Q(H_2), \text{ and} \\ Q(H_1\vee H_2) &\lt Q(H_1) + Q(H_2). \end{align}$$
 
-If $Q(H_{1}\vee H_{2}) \lt Q(H_{1}) + Q(H_{2})$, then the bookie will offer the agent the bet that pays \$1 if $H_{1}$ and 0 otherwise for $Q(H_{1})$ and the bet that pays \$1 if $H_{2}$ is true and 0 otherwise for $Q(H_{2})$. The bookie then buys the bet that will pay him \$1, if $(H_{1}\vee H_{2})$ is true and 0 otherwise, for the price of $Q(H_{1}\vee H_{2})$. The possible payoffs to the agent are summed up in the following table:
+If $Q(H_{1}\vee H_{2}) \lt Q(H_{1}) + Q(H_{2})$, then the bookie will offer the agent the bet that pays \$1 if $H\_{1}$ and 0 otherwise for $Q(H\_{1})$ and the bet that pays \$1 if $H_{2}$ is true and 0 otherwise for $Q(H_{2})$. The bookie then buys the bet that will pay him \$1, if $(H\_{1}\vee H\_{2})$ is true and 0 otherwise, for the price of $Q(H\_{1}\vee H\_{2})$. The possible payoffs to the agent are summed up in the following table:
 
 | $H_{1}$ | $H_{2}$ | Net Payoff |
 | ------- | ------- | ---------- |
@@ -84,7 +84,7 @@ Thus, for each axiom, the individual bets involved in making the book are fair, 
 
 ### 1.2 A Detailed Version of the Dutch Book Argument
 
-The Dutch Book argument has often been presented as establishing that degrees of belief that violate the axioms are irrational because they can (or do) lead to bad consequences. It assumes that an agent’s degrees of belief are associated with her betting quotients such that (1) for an agent with degree of belief $q$ in $M$ a bet on or against $M$ at corresponding odds will be acceptable. With payoffs in dollars and stake $S$, this amounts to the claim that the agent should be willing to take either direction of a bet with a cost of $\$Sq$ that pays
+The Dutch Book argument has often been presented as establishing that degrees of belief that violate the axioms are irrational because they can (or do) lead to bad consequences. It assumes that an agent’s degrees of belief are associated with her betting quotients such that (1) for an agent with degree of belief $q$ in $M$ a bet on or against $M$ at corresponding odds will be acceptable. With payoffs in dollars and stake $S$, this amounts to the claim that the agent should be willing to take either direction of a bet with a cost of \$$Sq$ that pays
 
 | $\$S$ | if $M$ |
 | ----- | ------ |
@@ -152,7 +152,7 @@ In “Truth and Probability”, Ramsey assumes that, at least under idealized co
 
 ### 2.2 Depragmatized Arguments
 
-Several philosophers have sought to establish coherence as a consistency constraint on degrees of belief through a version of the DBA that does not presuppose any definite connection between degrees of belief and preference (Christensen 1996, 2004; Howson and Urbach 1993; Hellman 1997)[^christensen-1996][^christensen-2004][^howson-1993]. These so-called *depragmatized* arguments purport to improve upon Ramsey’s treatment by making clear how coherence is supposed to mirror the ordinary notion of consistency. Howson and Urbach attempt this by identifying an agent’s degree of belief in $M$ with the bets she regards as fair, such that for credence $q$ in $M$, a bet with cost $\$Sq$ that pays
+Several philosophers have sought to establish coherence as a consistency constraint on degrees of belief through a version of the DBA that does not presuppose any definite connection between degrees of belief and preference (Christensen 1996, 2004; Howson and Urbach 1993; Hellman 1997)[^christensen-1996][^christensen-2004][^howson-1993]. These so-called *depragmatized* arguments purport to improve upon Ramsey’s treatment by making clear how coherence is supposed to mirror the ordinary notion of consistency. Howson and Urbach attempt this by identifying an agent’s degree of belief in $M$ with the bets she regards as fair, such that for credence $q$ in $M$, a bet with cost \$$Sq$ that pays
 
 | $\$S$ | if $M$ |
 | ----- | ------ |
@@ -202,15 +202,15 @@ The basic idea behind the Dutch Book argument for probabilism has been used in d
 
 The Rule of Conditionalization is commonly endorsed for updating probabilities in response to new information. It states that an agent with the probability function $\mathrm{pr}_1$ at time $t_1$ who learns $E$ and nothing stronger at time $t_2$ should obtain her new probability function $\mathrm{pr}_2$ from her old probability function by conditionalizing on $E$, i.e. for each proposition $A$, $\mathrm{pr}_2(A) = \mathrm{pr}_1(A\mid E)$, where the conditional probability $\mathrm{pr}(A\mid E)$ is given in terms of the ratio formula: $\mathrm{pr}(A\mid E) = \mathrm{pr}(A \& E)/\mathrm{pr}(E)$. There is a Dutch Book (strategy) argument purporting to show that an agent ought to change beliefs by conditionalization, which was constructed by Lewis (1999)[^lewis-1999], but was first reported by Teller (1973)[^teller-1973]. If an agent violates this rule by adjusting her probabilities such that $\mathrm{pr}_2(A) \lt \mathrm{pr}_1(A\mid E)$, a bookie can inflict a sure loss by first selling the agent the following three bets:
 
-<table> <tbody> <tr> <td>(Bet 1)</td> <td colspan="2">for $\mathrm{pr}_1(A\wedge E)$:</td> </tr> <tr> <td> </td> <td>$$1$</td> <td>if $A \wedge E$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 1)</td> <td colspan="2">for $\mathrm{pr}_1(A\wedge E)$:</td> </tr> <tr> <td> </td> <td>$$1$</td> <td>if $A \wedge E$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr> <td>(Bet 2)</td> <td colspan="2">for $\mathrm{pr}_1(A\mid E)\mathrm{pr}_1(\neg E)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$\mathrm{pr}_1(A\mid E)$</td> <td>if $\neg E$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 2)</td> <td colspan="2">for $\mathrm{pr}_1(A\mid E)\mathrm{pr}_1(\neg E)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$\mathrm{pr}_1(A\mid E)$</td> <td>if $\neg E$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr> <td>(Bet 3)</td> <td colspan="2">for $[\mathrm{pr}_1(A\mid E) - \mathrm{pr}_2(A)]\cdot \mathrm{pr}_1(E)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$\mathrm{pr}_1(A\mid E) - \mathrm{pr}_2(A)$</td> <td>if $E$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 3)</td> <td colspan="2">for $[\mathrm{pr}_1(A\mid E) - \mathrm{pr}_2(A)]\cdot \mathrm{pr}_1(E)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$\mathrm{pr}_1(A\mid E) - \mathrm{pr}_2(A)$</td> <td>if $E$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
 If $E$ is false, the agent has a net loss of [$\mathrm{pr}_{1}(A\mid E) -$ $\mathrm{pr}_{2}(A)$] $\mathrm{pr}_{1}(E)$. If $E$ is true, then the bookie buys back a fourth bet:
 
-<table> <tbody> <tr> <td>(Bet 4)</td> <td colspan="2">for $\mathrm{pr}_2(A)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$1$</td> <td>if $A$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 4)</td> <td colspan="2">for $\mathrm{pr}_2(A)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$1$</td> <td>if $A$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
 Bets 1 and 2 together amount to a conditional bet on $A$, which is called off if $E$ is false. In the event that $E$ is true, this bet is bought back at the lower price of $\mathrm{pr}_{2}(A)$. Bet 3 spreads the expected winnings of that exchange in order to assure a profit in the case that $E$ is false. Thus, if $E$ is true the agent suffers a net loss of [ $\mathrm{pr}_{1}(A\mid E) - \mathrm{pr}_{2}(A)$] $\mathrm{pr}_{1}(E)$. If $\mathrm{pr}_{2}(A) \gt \mathrm{pr}_{1}(A\mid E)$, then the strategy involves reversing the direction of the above bets. Where dollars are taken as measures of utility, each bet is fair given the agent’s beliefs at the time offered. There is also a converse Dutch Book theorem that shows that adhering to conditionalization avoids Dutch Book vulnerability Skyrms (1987b)[^skyrms-1987b].
 
@@ -246,11 +246,11 @@ While the Rule of Conditionalization is generally presented as demanding that ag
 
 A Dutch Strategy argument has also been given for the controversial Principle of Reflection, which requires that for any proposition $A$ and any future time $t$, an agent’s current probability for $A$ conditional on later assigning it probability $r$ is itself $r$, that is pr $(A\mid \mathrm{pr}_{t}(A) = r) = r$. In violating Reflection, the agent fails to endorse certain of her possible future judgments, which as van Fraassen showed (van Fraassen 1984)[^fraassen-1984], opens the door to a Dutch Strategy. If the agent violates Reflection in that $\mathrm{pr}(A\mid \mathrm{pr}_{t}(A) = r) \gt r$, the bookie sells the following bets:
 
-<table> <tbody> <tr> <td>(Bet 1)</td> <td colspan="2">for $\mathrm{pr}(A \wedge \mathrm{pr}_t(A) = r)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$1$</td> <td>if $(A \wedge \mathrm{pr}_t(A) = r)$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 1)</td> <td colspan="2">for $\mathrm{pr}(A \wedge \mathrm{pr}_t(A) = r)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$1$</td> <td>if $(A \wedge \mathrm{pr}_t(A) = r)$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr> <td>(Bet 2)</td> <td colspan="2">for $x\,\mathrm{pr}(\mathrm{pr}_t(A)\ne r)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$x$</td> <td>if $\mathrm{pr}_t(A)\ne r$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 2)</td> <td colspan="2">for $x\,\mathrm{pr}(\mathrm{pr}_t(A)\ne r)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$x$</td> <td>if $\mathrm{pr}_t(A)\ne r$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
-<table> <tbody> <tr> <td>(Bet 3)</td> <td colspan="2">for $(x-r)\,\mathrm{pr}(\mathrm{pr}_{t}(A) = r)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$x-r$</td> <td>if $\mathrm{pr}_t(A) = r$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med-dense"> <tbody> <tr> <td>(Bet 3)</td> <td colspan="2">for $(x-r)\,\mathrm{pr}(\mathrm{pr}_{t}(A) = r)$:</td> </tr> <tr> <td>&nbsp;</td> <td>$$x-r$</td> <td>if $\mathrm{pr}_t(A) = r$</td> </tr> <tr> <td>&nbsp;</td> <td>$$0$</td> <td>otherwise</td> </tr> </tbody> </table>
 
 where $x = \mathrm{pr}(A \mid \mathrm{pr}_{t}(A) = r)$.
 
@@ -314,7 +314,7 @@ Among those who endorse at least certain Dutch Book arguments, some regard them 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dutch-book" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dutch-book/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dutch-book&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dutch-book/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=dutch-book" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/dutch-book/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=dutch-book&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/dutch-book/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

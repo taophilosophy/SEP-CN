@@ -174,10 +174,10 @@ Reichenbach (1956)[^reichenbach-1956] formulated a principle he dubbed the ‘Co
 But suppose that neither *A* nor *B* is a cause of the other. Then Reichenbach maintained that there will be a common cause, *C*, of *A* and *B*, satisfying the following conditions:
 
 1. $0 \lt \mathrm{P}(C) \lt 1$
-2. $\mathrm{P}(A \mathbin{\&} B \mid C) = \mathrm{P}(A \mid C) \times \mathrm{P}(B \mid C)$
-3. $\mathrm{P}(A \mathbin{\&} B \mid {\mathord{\sim}}C) = \mathrm{P}(A \mid {\mathord{\sim}}C) \times \mathrm{P}(B \mid {\mathord{\sim}}C)$
-4. $\mathrm{P}(A \mid C) \gt \mathrm{P}(A \mid {\mathord{\sim}}C)$
-5. $\mathrm{P}(B \mid C) \gt \mathrm{P}(B \mid {\mathord{\sim}}C)$.
+1. $\mathrm{P}(A \mathbin{\&} B \mid C) = \mathrm{P}(A \mid C) \times \mathrm{P}(B \mid C)$
+1. $\mathrm{P}(A \mathbin{\&} B \mid {\mathord{\sim}}C) = \mathrm{P}(A \mid {\mathord{\sim}}C) \times \mathrm{P}(B \mid {\mathord{\sim}}C)$
+1. $\mathrm{P}(A \mid C) \gt \mathrm{P}(A \mid {\mathord{\sim}}C)$
+1. $\mathrm{P}(B \mid C) \gt \mathrm{P}(B \mid {\mathord{\sim}}C)$.
 
 When events *A*, *B*, and *C* satisfy these conditions, they are said to form a *conjunctive fork*. 5 and 6 follow from *C* being a cause of *A* and a cause of *B*. Conditions 2 and 3 stipulate that *C* and ${\mathord{\sim}}C$ screen off *A* from *B*.
 
@@ -279,7 +279,7 @@ An arrow from *Y* to *Z* in a DAG represents that *Y* is a *direct cause* of *Z*
 
 A second type of graph that we will consider is an *acyclic directed mixed graph* (ADMG). An ADMG, will contain double-headed arrows, as well as single-headed arrows. A double-headed arrow represents a *latent* common cause. A latent common cause of variables *X* and *Y* is a common cause that is not included in the variable set $\mathbf{V}$. For example, suppose that *X* and *Y* share a common cause *L* (Figure 4(a)). An ADMG on the variable set $\mathbf{V} = \{X, Y\}$ will look like Figure 4(b).
 
-<table> <tr> <td> <img src="../assets/causation-probabilistic/figure4a.svg" alt="a diagram of three letters. L has arrows pointint to X and Y" /> </td> <td>&nbsp;</td> <td> <img src="../assets/causation-probabilistic/figure4b.svg" id="fig4b" alt="a diagram of two letters. X and Y have a double-headed arrow connecting them." /> </td> </tr> <tr> <td>(a)</td> <td>&nbsp;</td> <td>(b)</td> </tr> </table>
+<table class="cellpad-med-dense cell-center"> <tr> <td> <img src="../assets/causation-probabilistic/figure4a.svg" alt="a diagram of three letters. L has arrows pointint to X and Y" /> </td> <td>&nbsp;</td> <td> <img src="../assets/causation-probabilistic/figure4b.svg" id="fig4b" alt="a diagram of two letters. X and Y have a double-headed arrow connecting them." /> </td> </tr> <tr> <td>(a)</td> <td>&nbsp;</td> <td>(b)</td> </tr> </table>
 
 *Figure 4*
 
@@ -340,8 +340,8 @@ In Figure 6, MC entails that *X* and *Y* will be unconditionally independent, bu
 MC is not expected to hold for arbitrary sets of variables $\mathbf{V}$, even when the graph $\mathbf{G}$ accurately represents the causal relations among those variables. For example, MC will typically fail in the following kinds of case:
 
 1. In an EPR (Einstein-Podolsky-Rosen) set-up, we have two particles prepared in the singlet state. If *X* represents a spin measurement on one particle, *Y* a spin measurement (in the same direction) on the other, then *X* and *Y* are perfectly anti-correlated. (One particle will be spin-up just in case the other is spin-down.) The measurements can be conducted sufficiently far away from each other that it is impossible for one outcome to causally influence the other. However, it can be shown that there is no (local) common cause *Z* that screens off the two measurement outcomes.
-2. The variables in $\mathbf{V}$ are not appropriately distinct. For example, suppose that *X*, *Y*, and *Z* are variables that are probabilistically independent and causally unrelated. Now define $U = X + Y$ and $W = Y + Z$, and let $\mathbf{V} = \{U, W\}$. Then *U* and *W* will be probabilistically dependent, even though there is no causal relation between them.
-3. MC may fail if the variables are too coarsely grained. Suppose *X*, *Y*, and *Z* are quantitative variables, *Z* is a common cause of *X* and *Y*, and neither *X* nor *Y* causes the other. Suppose we replace *Z* with a coarser variable, $Z'$ indicating only whether *Z* is high or low. Then we would not expect $Z'$ to screen *X* off from *Y*. The value of *X* may well contain information about the value of *Z* beyond what is given by $Z'$, and this may affect the probability of *Y*.
+1. The variables in $\mathbf{V}$ are not appropriately distinct. For example, suppose that *X*, *Y*, and *Z* are variables that are probabilistically independent and causally unrelated. Now define $U = X + Y$ and $W = Y + Z$, and let $\mathbf{V} = \{U, W\}$. Then *U* and *W* will be probabilistically dependent, even though there is no causal relation between them.
+1. MC may fail if the variables are too coarsely grained. Suppose *X*, *Y*, and *Z* are quantitative variables, *Z* is a common cause of *X* and *Y*, and neither *X* nor *Y* causes the other. Suppose we replace *Z* with a coarser variable, $Z'$ indicating only whether *Z* is high or low. Then we would not expect $Z'$ to screen *X* off from *Y*. The value of *X* may well contain information about the value of *Z* beyond what is given by $Z'$, and this may affect the probability of *Y*.
 
 If there are latent common causes, we expect MC<sub>Screening off</sub> and MC<sub>Factorization</sub> to fail if we apply them in a naïve way. For example, suppose that the true causal structure on $\mathbf{V} = \{X, Y, Z\}$ is shown by the ADMG in Figure 7.
 
@@ -356,7 +356,7 @@ Both SGS 2000 and Pearl 2009 contain statements of a principle called the *Causa
 In SGS 2000, the CMC has more the status of an empirical posit. If $\mathbf{V}$ is set of macroscopic variables that are well-chosen, meaning that they are free from the sorts of defects described in points (ii) and (iii) above; $\mathbf{G}$ is a graph representing the causal structure on $\mathbf{V}$; and P is the objective probability distribution resulting from this causal structure; then P can be expected to satisfy MC relative to $\mathbf{G}$. More precisely, P will satisfy all three versions of MC if $\mathbf{G}$ is a directed acyclic graph, and P will satisfy MC<sub>*d*-separation</sub> if $\mathbf{G}$ is an ADMG with double-headed arrows. SGS defend this empirical posit in two different ways:
 
 1. Empirically, it seems that a great many systems do in fact satisfy MC.
-2. Many of the methods that are in fact used to detect causal relationships tacitly presuppose the MC. In particular, the use of randomized trials presupposes a special case of the MC. Suppose that an experimenter determines randomly which subjects will receive treatment with a drug $(D = 1)$ and which will receive a placebo $(D = 0)$, and that under this regimen, treatment is probabilistically correlated with recovery (*R*). The effect of randomization is to eliminate all of the parents of *D*, so MC tells us that if *R* is not a descendant of *D*, then *R* and *D* should be probabilistically independent. If we do not make this assumption, how can we infer from the experiment that *D* is a cause of *R*?
+1. Many of the methods that are in fact used to detect causal relationships tacitly presuppose the MC. In particular, the use of randomized trials presupposes a special case of the MC. Suppose that an experimenter determines randomly which subjects will receive treatment with a drug $(D = 1)$ and which will receive a placebo $(D = 0)$, and that under this regimen, treatment is probabilistically correlated with recovery (*R*). The effect of randomization is to eliminate all of the parents of *D*, so MC tells us that if *R* is not a descendant of *D*, then *R* and *D* should be probabilistically independent. If we do not make this assumption, how can we infer from the experiment that *D* is a cause of *R*?
 
 Cartwright (1993, 2007: chapter 8) has argued that MC need not hold for genuinely indeterministic systems. Hausman and Woodward (1999, 2004) attempt to defend MC for indeterministic systems.
 
@@ -391,9 +391,9 @@ Pearl (1988: Chapter 3) proves the following theorem:
 If
 
 1. the variables in $\mathbf{V}$ are time-indexed, such that only earlier variables can cause later ones;
-2. the probability P assigns positive probability to every possible assignment of values of the variables in $\mathbf{V}$;
-3. there are no latent common causes, so that the correct causal graph $\mathbf{G}$ is a DAG;
-4. and the probability measure P satisfies the Markov and Minimality Conditions with respect to $\mathbf{G}$;
+1. the probability P assigns positive probability to every possible assignment of values of the variables in $\mathbf{V}$;
+1. there are no latent common causes, so that the correct causal graph $\mathbf{G}$ is a DAG;
+1. and the probability measure P satisfies the Markov and Minimality Conditions with respect to $\mathbf{G}$;
 
 then it will be possible to uniquely identify $\mathbf{G}$ on the basis of P.
 
@@ -605,7 +605,7 @@ The anthologies Collins et al. 2004 and Dowe & Noordhof 2004 contain a number of
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-probabilistic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-probabilistic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-probabilistic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causation-probabilistic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causation-probabilistic" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causation-probabilistic/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causation-probabilistic&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causation-probabilistic/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

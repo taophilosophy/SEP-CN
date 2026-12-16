@@ -59,15 +59,15 @@ When he began his research, Bodin was drawn to analysis and systematics as metho
 Bodin ascribes a unique role to political knowledge, thereby distinguishing his writings from many similar treatments of the *ars historica* which were published at the end of the fifteenth century.[^note-11] The masterpieces of this genre were produced in Italy such as Francesco Patrizi, *Della historia dialoghi dece*, 1560; and in France by François Bauduin, *De institutione historiae universae et ejus cum jurisprudentia conjunctione*, Paris 1561. Although he does not cite Bauduin, Bodin was indebted to this French author who was the first to describe in a scientific manner the multiple connections between law and universal history. The chapter headings include:
 
 > 1. What History is and of How Many Categories
-> 2. The Order of Reading Historical Treatises
-> 3. The Proper Arrangement of Historical Material
-> 4. The Choice of Historians
-> 5. The Correct Evaluation of Histories
-> 6. The Type of Government in States
-> 7. Refutation of those who Postulate Four Monarchies and the Golden Age
-> 8. A System of Universal Time
-> 9. Criteria by which to Test the Origins of Peoples
-> 10. The Order and Collection of Historians[^note-12]
+> 1. The Order of Reading Historical Treatises
+> 1. The Proper Arrangement of Historical Material
+> 1. The Choice of Historians
+> 1. The Correct Evaluation of Histories
+> 1. The Type of Government in States
+> 1. Refutation of those who Postulate Four Monarchies and the Golden Age
+> 1. A System of Universal Time
+> 1. Criteria by which to Test the Origins of Peoples
+> 1. The Order and Collection of Historians[^note-12]
 
 For Bodin, methodologies were visual representations of systems of knowledge. He makes this point in his work *Exposition*, where he states that the concept of “division,” which Plato had called divine, is the “universal rule of the sciences” (See also *Juris*, 1578). If history is divided into divine history, natural history, and human history, then law can be divided into natural law, human law, the laws of nations, public law, and civil law. From there, Bodin briefly describes and defines legal matters including: contracts, crimes, property, obligation, authority, jurisdiction, etc. Here more than in the *Method*, the reader sees Bodin’s pedagogical preoccupation with brevity and conciseness. The work is also illustrated with a number of schematic tables. In the private sphere, Bodin demonstrated his talent for teaching in *A Letter to his Nephew* (*Épître*, 1585), and in the short *Advice on the Education of a Prince* (*Conseil*, 1574–1586), which had limited circulation.
 
@@ -88,11 +88,11 @@ His antipapal sentiments, interspersed throughout his writings, have provided hi
 Bodin’s major work, the *Six Books of the Commonwealth*, is a treatment of “political science,” a term which Bodin justly claimed he has coined. The books are titled:
 
 > 1. The Final End of the Well-ordered Commonwealth
-> 2. Of the Different Kinds of Commonwealth
-> 3. The Council
-> 4. The Rise and Fall of Commonwealths
-> 5. The Order to be Observed in Adapting the Form of the Commonwealth to the Diverse Condition of Men and the Means of Determining their Dispositions
-> 6. The Census and the Censorship.
+> 1. Of the Different Kinds of Commonwealth
+> 1. The Council
+> 1. The Rise and Fall of Commonwealths
+> 1. The Order to be Observed in Adapting the Form of the Commonwealth to the Diverse Condition of Men and the Means of Determining their Dispositions
+> 1. The Census and the Censorship.
 
 Bodin’s primary contribution to political science of his day is his definition of sovereignty. Sovereignty, he contends, has an impact upon both the internal affairs of the State (such as in its exercise of full political power) as well as its external affairs (such as in its conduct of war and international relations). “Majesty or sovereignty is the most high, absolute, and perpetual power over the citizens and subjects in a Commonwealth, which the Latins call *Majestas*” (République, I, 8 [Mc] 84). Bodin’s discussion of tyrannicide is consistent with his political theory. For instance, while he states that there are instances when tyrannicide is justified (for example against tyrannical usurpers), killing a prince presumed to be a tyrant is forbidden if “the prince is an absolute sovereign.” Bodin explains (*République* II, 5):
 
@@ -209,7 +209,7 @@ Despite this welcome resurgence of interest in Bodin, a remaining deisderatum is
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bodin" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bodin/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bodin&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/bodin/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bodin" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bodin/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bodin&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/bodin/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

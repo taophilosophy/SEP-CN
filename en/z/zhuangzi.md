@@ -76,7 +76,7 @@ Neo-Daoist discussion practices around this metaphysical issue were influential 
 Modern philosophical theory concerning the Zhuangzi grows from two recent discoveries.
 
 1. The reconstruction of the Later Mohist dialectical works and
-2. Archaeological reconstructions of the text of the *Daode Jing*.
+1. Archaeological reconstructions of the text of the *Daode Jing*.
 
 The following section discusses their twin impact on our view of Zhuangzi.
 
@@ -98,7 +98,7 @@ Confucian *dào*s were broadly humanist. The earliest version (Confucius 551–4
 
 Mencius was reacting to Mohism. Mozi (470–391 BC) initiated a shift in focus to more natural and objective, less culturally relative Ways of grounding normative language, statuses, and social practices—utility. He argued that *tiān* (nature:sky) “favored” courses that lead to general human well-being. So humans should use that natural norm, the *biàn* (辯 distinction) between *lì-hài* (利害 benefit-harm), in constructing our social *dào*, including the norms of language.
 
-Mozi’s version of “rectifying names” (correctly using terms) is using them to mark the optimific structure of cooperative social practices—a utilitarian social *dào* (path) (Fraser 2016; Hansen 1989)[^fraser-2016][^hansen-1989]. He grounded normative authority in *tiān* rather than the sage kings by attributing a *will* to nature. Nature *intends* us to follow its structures in ways that lead to universal human *well-being* (*lì* 利 benefit). Ethical questions thus have a single correct answer in an ideally engineered and shared normative linguistic practice. Mozi’s utilitarian metaethics began the turn to natural realism, but it remained human-centered and instrumentalist in his early formulations. The [Mohist Canons](../m/mohist-canons.md), however, backed away from instrumentalism on the familiar realist grounds that the most efficient and effective way to use words is to mark real distinctions between thing-kinds that are accessible to ordinary folk’s “eyes and ears”.
+Mozi’s version of “rectifying names” (correctly using terms) is using them to mark the optimific structure of cooperative social practices—a utilitarian social *dào* (path) (Fraser 2016; Hansen 1989)[^fraser-2016][^hansen-1989]. He grounded normative authority in *tiān* rather than the sage kings by attributing a *will* to nature. Nature *intends* us to follow its structures in ways that lead to universal human *well-being* (*lì* 利 benefit). Ethical questions thus have a single correct answer in an ideally engineered and shared normative linguistic practice. Mozi’s utilitarian metaethics began the turn to natural realism, but it remained human-centered and instrumentalist in his early formulations. The [Mohist Canons](../m/mohist-canons.md#PhilLang), however, backed away from instrumentalism on the familiar realist grounds that the most efficient and effective way to use words is to mark real distinctions between thing-kinds that are accessible to ordinary folk’s “eyes and ears”.
 
 Daoist primitivism (represented by the mythical Laozi and the anonymous text known as the *Dàodé Jing*) was, as noted above, a further trend toward a broader ethical naturalism, but with anti-language, absolutist implications. We should forget or ignore all social norms and practices, including linguistic ones. Utility (perhaps egoistic utility) does motivate our behavior as naturally as water follows the paths created by natural contours of earth. Language should not interfere in any way with this natural guiding interaction between us and the open course(es) of nature.
 
@@ -430,7 +430,7 @@ This theme of the limits of virtuosity is pursued explicitly in the *Zhuangzi*�
 Zhuangzi does not ground his skepticism in an account of specifically human epistemic deficiencies. We are one among many natural creatures with different capacities, choosing paths from their indexed point in space and time. The skeptical theme is not the absence of, but the plethora of, different perspectives and perspectives on perspectives. We are limited in two senses:
 
 1. There is no behavior from the point of view of the whole—there is no omniscient perspective on nature’s path structure.
-2. We will die out before we have discovered and understood all of nature’s *dào*s (道 paths).
+1. We will die out before we have discovered and understood all of nature’s *dào*s (道 paths).
 
 We will always wonder if our judgment about which is the best path will be our later judgment. All we can substitute for a global, eternal perspective is some local consensus.
 
@@ -456,7 +456,7 @@ The number of philosophical articles published on Zhuangzi’s philosophy has gr
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zhuangzi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/zhuangzi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=zhuangzi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/zhuangzi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=zhuangzi" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/zhuangzi/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=zhuangzi&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/zhuangzi/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -15,14 +15,14 @@ The frame problem originated as a narrowly defined technical problem in [logic-b
 Put succinctly, the frame problem in its narrow, technical form is this (McCarthy & Hayes 1969)[^mccarthy-1969]. Using mathematical logic, how is it possible to write formulae that describe the effects of actions without having to write a large number of accompanying formulae that describe the mundane, obvious non-effects of those actions? Let's take a look at an example. The difficulty can be illustrated without the full apparatus of formal logic, but it should be borne in mind that the devil is in the mathematical details. Suppose we write two formulae, one describing the effects of painting an object and the other describing the effects of moving an object.
 
 1. *Colour*(*x*, *c*) holds after *Paint*(*x*, *c*)
-2. *Position*(*x*, *p*) holds after *Move*(*x*, *p*)
+1. *Position*(*x*, *p*) holds after *Move*(*x*, *p*)
 
 Now, suppose we have an initial situation in which *Colour*(*A*, *Red*) and *Position*(*A*, *House*) hold. According to the machinery of deductive logic, what then holds after the action *Paint*(*A*, *Blue*) followed by the action *Move*(*A*, *Garden*)? Intuitively, we would expect *Colour*(*A*, *Blue*) and *Position*(*A*, *Garden*) to hold. Unfortunately, this is not the case. If written out more formally in classical predicate logic, using a suitable formalism for representing time and action such as the situation calculus (McCarthy & Hayes 1969)[^mccarthy-1969], the two formulae above only license the conclusion that *Position*(*A*, *Garden*) holds. This is because they don't rule out the possibility that the colour of *A* gets changed by the *Move* action.
 
 The most obvious way to augment such a formalisation so that the right common sense conclusions fall out is to add a number of formulae that explicitly describe the non-effects of each action. These formulae are called *frame axioms*. For the example at hand, we need a pair of frame axioms.
 
 1. *Colour*(*x*, *c*) holds after *Move*(*x*, *p*) if *Colour*(*x*, *c*) held beforehand
-2. *Position*(*x*, *p*) holds after *Paint*(*x*, *c*) if *Position*(*x*, *p*) held beforehand
+1. *Position*(*x*, *p*) holds after *Paint*(*x*, *c*) if *Position*(*x*, *p*) held beforehand
 
 In other words, painting an object will not affect its position, and moving an object will not affect its colour. With the addition of these two formulae (written more formally in predicate logic), all the desired conclusions can be drawn. However, this is not at all a satisfactory solution. Since *most* actions do not affect *most* properties of a situation, in a domain comprising *M* actions and *N* properties we will, in general, have to write out almost *MN* frame axioms. Whether these formulae are destined to be stored explicitly in a computer's memory, or are merely part of the designer's specification, this is an unwelcome burden.
 

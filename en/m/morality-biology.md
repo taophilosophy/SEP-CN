@@ -33,8 +33,8 @@ Moral philosophers tend to focus on questions about the justification of moral c
 Talk of ‘evolutionary ethics’ may suggest a well-defined field of inquiry, but in practice it can refer to any or all of the following:
 
 1. *Descriptive Evolutionary Ethics*: appeals to evolutionary theory in the scientific explanation of the origins of certain human capacities, tendencies, or patterns of thought, feeling and behavior. For example: the appeal to natural selection pressures in the distant past to explain the evolution of a capacity for normative guidance, or the origins of our sense of fairness or our resentment of cheaters. (See section 2.)
-2. *Prescriptive Evolutionary Ethics*: appeals to evolutionary theory in justifying or undermining certain normative ethical claims or theories—for example, to justify free market capitalism or male-dominant social structures, or to undermine the claim that human beings have a special dignity that non-human animals lack. (See section 3.)
-3. *Evolutionary Metaethics*: appeals to evolutionary theory in supporting or undermining various [metaethical](../m/metaethics.md) theories (i.e., theories *about* moral discourse and its subject matter)—for example, to support a non-cognitivist account of the semantics of moral judgment (the idea that moral judgments do not purport to represent moral facts but instead just express emotions, attitudes or commitments), or to undermine the claim that there are objective moral values, or to cast doubt on whether we could have justified beliefs about such values. (See section 4.)
+1. *Prescriptive Evolutionary Ethics*: appeals to evolutionary theory in justifying or undermining certain normative ethical claims or theories—for example, to justify free market capitalism or male-dominant social structures, or to undermine the claim that human beings have a special dignity that non-human animals lack. (See section 3.)
+1. *Evolutionary Metaethics*: appeals to evolutionary theory in supporting or undermining various [metaethical](../m/metaethics.md) theories (i.e., theories *about* moral discourse and its subject matter)—for example, to support a non-cognitivist account of the semantics of moral judgment (the idea that moral judgments do not purport to represent moral facts but instead just express emotions, attitudes or commitments), or to undermine the claim that there are objective moral values, or to cast doubt on whether we could have justified beliefs about such values. (See section 4.)
 
 All three types of project have broadly to do with *how neo-Darwinian evolutionary theory might bear on our understanding of ethics or morality*. The driving questions, concerns, methodologies and implications, however, differ greatly among these three lines of inquiry.
 
@@ -71,11 +71,11 @@ Having distinguished various issues and questions, we may turn now to consider f
 Evolutionary explanations for morality in the empirical sense are offered at various levels, and this makes for very different explanatory projects with different implications. Some typical *explananda* in accounts of “the evolution of morality” are:
 
 1. The general capacity for normative judgment and guidance, and the tendency to exercise this capacity in social life;
-2. The capacity for certain sentiments and the ability to detect them in others;
-3. The tendency to experience and to be motivated by certain sentiments in certain types of situation;
-4. The tendency to make certain particular kinds of moral judgment or inference, or to have certain characteristic moral intuitions (i.e., a ‘moral sense’);
-5. The tendency to exhibit certain particular types of behavior in certain types of situation (as a result of D);
-6. The tendency of societies to exhibit certain particular systems of norms or types of practice (due to D and E).
+1. The capacity for certain sentiments and the ability to detect them in others;
+1. The tendency to experience and to be motivated by certain sentiments in certain types of situation;
+1. The tendency to make certain particular kinds of moral judgment or inference, or to have certain characteristic moral intuitions (i.e., a ‘moral sense’);
+1. The tendency to exhibit certain particular types of behavior in certain types of situation (as a result of D);
+1. The tendency of societies to exhibit certain particular systems of norms or types of practice (due to D and E).
 
 ### 2.1 Levels and Types of Explanation: Some Possibilities
 
@@ -348,7 +348,7 @@ Thus, although the evolutionary story fits naturally with a merely non-cognitivi
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=morality-biology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/morality-biology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=morality-biology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/morality-biology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=morality-biology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/morality-biology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=morality-biology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/morality-biology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -101,16 +101,16 @@ Second, the example also indicates that, when confronted with facts or objects a
 Affective phenomena are variegated and multifarious. One of the most sophisticated accounts of these phenomena is developed by Scheler (Scheler 1913/16: 341ff; see also Mulligan 2008a; Schloßberger 2020)[^scheler-1913][^mulligan-2008a][^schloßberger-2020]. Scheler distinguishes four kinds of affective phenomena or feelings (*Gefühle*, the German term equally applies to bodily feelings and episodic emotions):
 
 1. sensible feelings like pleasure or displeasure deriving, e.g., from eating food;
-2. vital feelings (*Vitalgefühle*), which affect body (*Leibgefühle*) or life (*Lebensgefühle*): they include feeling sick, feeling old, feeling tired, vigour, etc.;
-3. mental or psychic feelings (*seelische Gefühle*) like happiness, sadness, sorrow, or grief; and
-4. spiritual feelings like bliss or despair, etc. (Scheler 1913/16: 341ff; Mulligan 2008a; Schloßberger 2020)[^scheler-1913][^mulligan-2008a][^schloßberger-2020].
+1. vital feelings (*Vitalgefühle*), which affect body (*Leibgefühle*) or life (*Lebensgefühle*): they include feeling sick, feeling old, feeling tired, vigour, etc.;
+1. mental or psychic feelings (*seelische Gefühle*) like happiness, sadness, sorrow, or grief; and
+1. spiritual feelings like bliss or despair, etc. (Scheler 1913/16: 341ff; Mulligan 2008a; Schloßberger 2020)[^scheler-1913][^mulligan-2008a][^schloßberger-2020].
 
 This taxonomy is enriched by other phenomenologists in various ways. To mention but a few lines of investigation: Pfänder (1913, 1916)[^pfänder-1913][^pfänder-1916] discusses various kinds of sentiments (Uemura & Yaegashi 2020)[^uemura-2020]; Geiger (1911b)[^geiger-1911b] tackles moods and their intentional correlates (Schloßberger 2019)[^schloßberger-2019]; Else Voigtländer (1910)[^voigtländer-1910] offers an articulated description of self-conscious feelings and emotions in her dissertation (Vendrell Ferran 2020)[^vendrell-2020]. Interestingly, Scheler claims that his four-part distinction of affective phenomena correlates with four different kinds of values (that are hierarchically ordered, Scheler 1913/16: 125ff)[^scheler-1913]:
 
 1. the values of the agreeable and the disagreeable (which occupy the lowest level in the hierarchy);
-2. vital values like weakness, well-being, nobility or vulgarity;
-3. aesthetic, moral, and epistemic values; and, finally,
-4. the values of the holy and the unholy, which are in the highest position of the hierarchy.
+1. vital values like weakness, well-being, nobility or vulgarity;
+1. aesthetic, moral, and epistemic values; and, finally,
+1. the values of the holy and the unholy, which are in the highest position of the hierarchy.
 
 *Conative Attitudes*. Conative experiences are the third kind of attitudes that attracted substantial attention in early phenomenology (see Pfänder 1900, 1911a, 1913, 1916; von Hildebrand 1916; Scheler 1913/16, esp. 141ff; Reinach 1912/13, and Reiner 1927)[^pfänder-1900][^pfänder-1911a][^pfänder-1913][^pfänder-1916][^reinach-1912][^reinach-1912-2][^reiner-1927][^scheler-1913][^hildebrand-1916]. Conative attitudes share the core properties of doxastic and affective attitudes: once a subject is confronted with certain facts in cognitions or presentations, it is possible for her to respond to those facts by adopting a conative position. To go back to the previous example, the acquaintance with the disvalue of the child falling on the street can motivate you to adopt a particular conative stance, e.g., by forming the will to help the child.
 
@@ -210,7 +210,7 @@ Early phenomenologists constitute a philosophical tradition that, although large
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology-mg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phenomenology-mg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phenomenology-mg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phenomenology-mg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=phenomenology-mg" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/phenomenology-mg/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=phenomenology-mg&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/phenomenology-mg/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

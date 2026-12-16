@@ -25,9 +25,11 @@ At the core of this diagram are three nodes *Rain* pointing to *Sprinkler* and t
 * *Rain* has the table
 
   <table class="cell-center cellpad-small-dense"> <tr> <td>&nbsp;</td> <td colspan="2">Rain</td></tr> <tr> <td></td> <td>T</td> <td>F</td></tr> <tr> <td></td> <td>0.2</td> <td>0.8</td></tr> </table>
+
 * *Sprinkler* has the table
 
   <table class="cell-center cellpad-small-dense"> <tr> <td></td> <td colspan="2">Sprinkler</td></tr> <tr> <td>Rain</td> <td>T</td> <td>F</td></tr> <tr> <td>F</td> <td>0.4</td> <td>0.6</td></tr> <tr> <td>T</td> <td>0.01</td> <td>0.99</td></tr> </table>
+
 * *Grass Wet* has the table
 
   <table class="cell-center cellpad-small-dense"> <tr> <td></td> <td></td> <td colspan="2">Grass Wet</td></tr> <tr> <td>Sprinkler</td> <td>Rain</td> <td>T</td> <td>F</td></tr> <tr> <td>F</td> <td>F</td> <td>0.0</td> <td>1.0</td></tr> <tr> <td>F</td> <td>T</td> <td>0.8</td> <td>0.2</td></tr> <tr> <td>T</td> <td>F</td> <td>0.9</td> <td>0.1</td></tr> <tr> <td>T</td> <td>T</td> <td>0.99</td> <td>0.01</td></tr> </table>

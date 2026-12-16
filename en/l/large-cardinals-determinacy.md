@@ -87,10 +87,10 @@ There is, however, a related notion that we shall employ, namely, the notion of 
 To illustrate this it is best to give some examples. Consider the following equivalences:
 
 1. Over the base theory EFA (Exponential Function Arithmetic), the Finite Ramsey Theorem is equivalent to the totality of superexponentiation (see Friedman (2011)[^friedman-2011], §0.5).[^note-5]
-2. Over the base theory RCA₀ (Recursive Comprehension Axiom), the Hilbert Basis Theorem is equivalent to the statement that ω<sup>ω</sup> is well-ordered (see Friedman (2011)[^friedman-2011], §0.6D).
-3. Over the base theory ACA′ (Arithemetical Comprehension Axiom (with finite Turing Jumps for all reals)), Goodstein's Theorem and the Hydra Theorem are each equivalent to the Σ01-soundness of PA (see Friedman (2011)[^friedman-2011], §§0.8B, 0.8E).
-4. Over the base theory RCA₀, Kruskal's Tree Theorem is equivalent to the statement that θΩ<sub>ω</sub> is well-ordered (see Friedman (2011)[^friedman-2011], §0.9B).
-5. Over the base theory ACA′, the Exotic Case (of Boolean Relation Theory) is equivalent to the Σ01-soundness of SMAH (ZFC with strongly *n*-Mahlo cardinals) (see Friedman (2011)[^friedman-2011], §0.14C).
+1. Over the base theory RCA₀ (Recursive Comprehension Axiom), the Hilbert Basis Theorem is equivalent to the statement that ω<sup>ω</sup> is well-ordered (see Friedman (2011)[^friedman-2011], §0.6D).
+1. Over the base theory ACA′ (Arithemetical Comprehension Axiom (with finite Turing Jumps for all reals)), Goodstein's Theorem and the Hydra Theorem are each equivalent to the Σ01-soundness of PA (see Friedman (2011)[^friedman-2011], §§0.8B, 0.8E).
+1. Over the base theory RCA₀, Kruskal's Tree Theorem is equivalent to the statement that θΩ<sub>ω</sub> is well-ordered (see Friedman (2011)[^friedman-2011], §0.9B).
+1. Over the base theory ACA′, the Exotic Case (of Boolean Relation Theory) is equivalent to the Σ01-soundness of SMAH (ZFC with strongly *n*-Mahlo cardinals) (see Friedman (2011)[^friedman-2011], §0.14C).
 
 In each of the above cases, the second statement is more evident than the first and there is general agreement on this fact. For example, the Hilbert Basis Theorem is far from immediate. It is the sort of thing that we set out to prove from things that are more evident. In contrast, the statement that ω<sup>ω</sup> is well-founded is something that becomes clear by reflecting on the concepts involved. It is not the sort of thing that we set out to prove from something more evident. This is what lies behind the fact that the Hilbert Basis Theorem is called a theorem and not an axiom. As one climbs up through the other examples, the asymmetry becomes even more dramatic. For example, the Hydra Theorem and Kruskal's Theorem are actually quite surprising and counter-intuitive. These are definitely the sort of statements that require proof on the basis of statements that are more evident.
 
@@ -346,7 +346,7 @@ Since definable determinacy lay at the heart of the structure theory, much of th
 In early 1979, Woodin extended this by showing that PD follows from much stronger large cardinal hypotheses. To describe this, let us introduce some terminology: Suppose *j* : *V*<sub>λ+1</sub> → *V*<sub>λ+1</sub> is a non-trivial elementary embedding. Let κ₀(*j*) be the critical point of *j* and for each *n* let κ<sub>*n*+1</sub>(*j*) = *j*(κ<sub>*n*</sub>(*j*)). Let κ<sub>*w*</sub>(*j*) ={sup}<sub>n<ω</sub>κ<sub>*n*</sub>(*j*). (Notice that *j*(κ<sub>ω</sub>(*j*)) = κ<sub>ω</sub>(*j*).) A sequence of embeddings *j*₀,…, *j*<sub>*n*</sub> is an *n-fold strong rank to rank embedding sequence* if there exists a λ such that
 
 1. for each *i* ≤ *n*, *j*<sub>*i*</sub> : *V*<sub>λ+1</sub> → *V*<sub>λ+1</sub> is a non-trivial elementary embedding and
-2. for each *i* < *n*, κ<sub>ω</sub>(*j*<sub>*i*</sub>) < κ<sub>ω</sub>(*j*<sub>*i*+1</sub>).
+1. for each *i* < *n*, κ<sub>ω</sub>(*j*<sub>*i*</sub>) < κ<sub>ω</sub>(*j*<sub>*i*+1</sub>).
 
 **Theorem 3.9** (Woodin 1979).
 
@@ -594,13 +594,13 @@ It should be mentioned that the non-pluralist about AD<sup>*L*(ℝ)</sup> is ope
 
 [^note-8]: We intend to use this term in the same sense as Parsons. See Parsons (2000)[^parsons-2000] and chapter 9 of Parsons (2008)[^parsons-2008] for a more detailed discussion of the notion and some of the themes we touch upon here.
 
-[^note-9]: This structure is homeomorphic to the irrationals (as standardly construed). The reason for working with ω^{ω} instead of ℝ is that ω^{ω} is homeomorphic to its finite products, (ω^{ω})^{*n*}, in contrast to the situation with ℝ. This enables one to concentrate on proving results for ω^{ω}, and simply note that they lift (through the natural homeomorphisms) to the finite products.
+[^note-9]: This structure is homeomorphic to the irrationals (as standardly construed). The reason for working with ω<sup>ω</sup> instead of ℝ is that ω<sup>ω</sup> is homeomorphic to its finite products, (ω<sup>ω</sup>)<sup>*n*</sup>, in contrast to the situation with ℝ. This enables one to concentrate on proving results for ω<sup>ω</sup>, and simply note that they lift (through the natural homeomorphisms) to the finite products.
 
 [^note-10]: It is straightforward to see that this collection is the least collection containing the closed sets and closed under the operations of complementation and countable union.
 
 [^note-11]: We shall not discuss the details but let us note that the result is that the Δ01 sets coincide with the recursive sets and the lightface version of the Borel hierarchy coincides with the hyperarithmetical hierarchy.
 
-[^note-12]: Inner model theory is a very advanced subbranch of set theory and we will not be able to describe it in any detail here. Suffice it to say that the goal of inner model theory is to find “*L*-like” models that can contain large cardinals. In the results below *M*_{ω} is the canonical inner model for ω-many Woodin cardinals and *M*♯ω is the “sharp” of this model. For a more detailed discussion of these results see Koellner and Woodin (2010).
+[^note-12]: Inner model theory is a very advanced subbranch of set theory and we will not be able to describe it in any detail here. Suffice it to say that the goal of inner model theory is to find “*L*-like” models that can contain large cardinals. In the results below *M*<sub>ω</sub> is the canonical inner model for ω-many Woodin cardinals and *M*♯ω is the “sharp” of this model. For a more detailed discussion of these results see Koellner and Woodin (2010).
 
 [^note-13]: Under the same hypothesis one has that all of the “provably-Δ21” sets of reals are universally Baire.
 

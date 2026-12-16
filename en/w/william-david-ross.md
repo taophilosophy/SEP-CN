@@ -55,10 +55,10 @@ In a review of *Foundations of Ethics*, C. D. Broad writes *The Right and the Go
 Ross subscribes to five underivative or foundational duties (Hurka 2014; McNaughton 1996; Phillips 2019; Pickard-Cambridge 1932b; Stratton-Lake 2002a, 2011a; cf. Jack 1971)[^hurka-2014][^jack-1971][^mcnaughton-1996][^phillips-2019][^pickard-cambridge-1932b][^stratton-lake-2002a][^stratton-lake-2011a]:
 
 1. A duty of *fidelity*, that is, a duty to keep our promises (RG 21; FE 76–77; KT 21);
-2. A duty of *reparation*, that is, a duty to correct a previous wrong we have done (RG 21; FE 76; KT 21);
-3. A duty of *gratitude*, that is, a duty to return services to those from whom we have in the past accepted benefits (RG 21; FE 76; KT 21);
-4. A duty of *beneficence*, that is, a duty to maximise aggregate or general good (RG 25, 27, 30, 39; FE 67, 99, 130, 252, 257, 271, 313; KT 21); and finally
-5. A duty of *non-maleficence*, that is, a duty not to harm or injure others (RG 21–22, 26; FE 75, 130n1, 272).
+1. A duty of *reparation*, that is, a duty to correct a previous wrong we have done (RG 21; FE 76; KT 21);
+1. A duty of *gratitude*, that is, a duty to return services to those from whom we have in the past accepted benefits (RG 21; FE 76; KT 21);
+1. A duty of *beneficence*, that is, a duty to maximise aggregate or general good (RG 25, 27, 30, 39; FE 67, 99, 130, 252, 257, 271, 313; KT 21); and finally
+1. A duty of *non-maleficence*, that is, a duty not to harm or injure others (RG 21–22, 26; FE 75, 130n1, 272).
 
 Ross’s major innovation involves characterising these as *prima facie* duties rather than *absolute* or *exceptionless* duties. The notion of a *prima facie* duty may not be easy to grasp. Ross himself admits ‘*prima facie*’ is an unfortunate phrase to use to specify what he has in mind, for two reasons (RG 20; FE 84–85).
 
@@ -111,8 +111,8 @@ Classical utilitarians might think in this case we should revise common-sense mo
 In an engaging set of essays, W. A. Pickard-Cambridge presses Ross on the issue of whether ideal utilitarianism is actually as at odds with common-sense morality as Ross suggests (Pickard-Cambridge 1932a, 1932b, 1932c)[^pickard-cambridge-1932a][^pickard-cambridge-1932b][^pickard-cambridge-1932c]. Pickard-Cambridge first argues there are strong direct and indirect reasons for taking promises very seriously (Pickard-Cambridge 1932b, 153–157)[^pickard-cambridge-1932b]. He argues further ideal utilitarianism accounts better for our common-sense attitudes about cases of the following kind:
 
 1. Chuck has promised Peter he will replace a string on his violin by 4:00 pm tomorrow. Just before Chuck intends to fulfil the promise Peter contracts an illness making it impossible for him ever to use his violin. It appears Chuck is not bound to fulfil the promise. This is the verdict of the plain man and the verdict of the ideal utilitarian, but it is not the verdict entailed by Ross’s view (Pickard-Cambridge 1932b, 158)[^pickard-cambridge-1932b].
-2. A rich miser pretends to be a pauper in order to get Richard to agree to pay him \$100. Richard takes pity on him, and he agrees to pay him the money in six months. Richard discovers a few months later through newspapers reports the miser is a fraud. Richard has no reason to fulfil the promise. Again, this is the verdict of the plain man and the verdict of the ideal utilitarian, but it is not the verdict that seems entailed by Ross’s view (Pickard-Cambridge 1932b, 165–166)[^pickard-cambridge-1932b].
-3. A poor man contacts Anne via the Internet asking her to please pay him \$100.00 in six months. Anne agrees to give him the money. Three months later, before Anne has paid the money, the poor man wins the lottery and is rich. The ideal utilitarian says she is not bound to fulfil the promise and the plain man agrees, but this is not Ross’s verdict (Pickard-Cambridge 1932b, 166)[^pickard-cambridge-1932b].
+1. A rich miser pretends to be a pauper in order to get Richard to agree to pay him \$100. Richard takes pity on him, and he agrees to pay him the money in six months. Richard discovers a few months later through newspapers reports the miser is a fraud. Richard has no reason to fulfil the promise. Again, this is the verdict of the plain man and the verdict of the ideal utilitarian, but it is not the verdict that seems entailed by Ross’s view (Pickard-Cambridge 1932b, 165–166)[^pickard-cambridge-1932b].
+1. A poor man contacts Anne via the Internet asking her to please pay him \$100.00 in six months. Anne agrees to give him the money. Three months later, before Anne has paid the money, the poor man wins the lottery and is rich. The ideal utilitarian says she is not bound to fulfil the promise and the plain man agrees, but this is not Ross’s verdict (Pickard-Cambridge 1932b, 166)[^pickard-cambridge-1932b].
 
 In response to (1), Ross argues we must insist on ‘some common sense in the interpretation of the promise’ (FE 94; also 95, 96). Both Peter and Chuck assume if by 3:00 Peter is rendered unable ever to use his violin, the promise is null and void. But the ideal utilitarian may say she can provide an interpretation of the promise and that her interpretation and its explanation fit more easily with common-sense morality. Peter and Chuck assume what they do because no good would otherwise come from insisting on the promise being fulfilled.
 
@@ -173,9 +173,9 @@ There are other issues of justice Ross does not touch on. For example, Ross says
 In RG, Ross argues four things are intrinsically good (RG 27, 102, 134–141, 160):
 
 1. Virtue (or, ‘virtuous disposition and action, i.e. action, or disposition to act, from any one of certain motives [desires], of which at all events the most notable are the desire to do one’s duty, the desire to bring into being something that is good, and the desire to give pleasure or save pain to others’);
-2. Knowledge (or apprehension of fact) and (to a lesser extent) right opinion (or correct belief about the ways things are);
-3. Justice (or happiness apportioned to merit or virtue); and
-4. Pleasure[^note-2].
+1. Knowledge (or apprehension of fact) and (to a lesser extent) right opinion (or correct belief about the ways things are);
+1. Justice (or happiness apportioned to merit or virtue); and
+1. Pleasure[^note-2].
 
 Virtue, knowledge and pleasure are states of mind, while justice is a relation between states of mind (virtue and pleasure) (RG 140).[^note-3]
 
@@ -190,16 +190,16 @@ The least valuable is pleasure (RG 152). It is unclear where exactly to place ju
 In FE, Ross defends a slightly different view. He appears to maintain there are four non-instrumental values (FE 19, 73, 180, 262, 278, 288–289):
 
 1. virtue;
-2. intellectual and aesthetic activities;
-3. justice; and
-4. (others’) pleasure.
+1. intellectual and aesthetic activities;
+1. justice; and
+1. (others’) pleasure.
 
 In RG, Ross maintains all non-instrumental values are valuable in the same way: their goodness is intrinsic to them (RG 115, 118, 132; also OJ 119; he returns to this position at KT 11–12;). In FE, he adopts a different stance. The value of virtue and intellectual activities is a ‘quality intrinsic to them’ (FE 278). These items are ‘fit objects of admiration’ or objects ‘worthy of admiration’ (FE 282–283). By contrast, the value of justice and pleasure is not intrinsic to them; rather, their value is based on a relation involving us rightly taking an interest or rightly finding (some kind of) satisfaction in them (FE 278). The pleasure of others and justice are ‘worthy objects of satisfaction’ or things in which it is right to take satisfaction or an interest (FE 275, 278, 282, 283, 288–89). The difference in the source of value of the things in the two categories appears to follow from the fact ‘while it is self-evident that the only ground on which a thing is worthy of admiration is that it is good in itself, it is not self-evident that the only ground on which a thing is worthy of our interest or liking is that it is good in itself’ (FE 279).[^note-5]
 
 This distinction between types of non-instrumental value permits Ross to explain two things he thinks true of pleasure:
 
 1. Only *innocent* pleasure is good, that is, pleasure not undeserved or taken in the misfortune of others or in lust or in cruelty (RG 136–137, 151; FE 271–272).
-2. Only the innocent *pleasure of others* is good and hence why we think we have a duty to promote it and not our own (even innocent) pleasure (FE 74–75, 272, 276, 279, 283, 322).[^note-6]
+1. Only the innocent *pleasure of others* is good and hence why we think we have a duty to promote it and not our own (even innocent) pleasure (FE 74–75, 272, 276, 279, 283, 322).[^note-6]
 
 The reason only innocent pleasure is valuable is only it is an object worthy of satisfaction. For Ross, it is not right to take satisfaction in, for instance, undeserved pleasure or pleasure in cruelty or lust. The reason only the pleasure of others is valuable is, again, only in it is it right for one to take satisfaction. It is not right, thinks Ross, for one to take satisfaction in one’s own pleasure.
 
@@ -350,7 +350,7 @@ Ross also outlines a moral epistemology distinct from the coherentist reflective
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-david-ross" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-david-ross/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-david-ross&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/william-david-ross/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=william-david-ross" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/william-david-ross/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=william-david-ross&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/william-david-ross/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

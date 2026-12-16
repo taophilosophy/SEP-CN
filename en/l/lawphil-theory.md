@@ -21,7 +21,7 @@ The idea of the basic norm serves three theoretical functions in Kelsen’s theo
 Kelsen rightly noticed that legal norms necessarily come in systems. There are no free-floating legal norms. If, for example, somebody suggests that “the law requires a will to be attested by two witnesses”, one should always wonder which legal system is talked about; is it US law, Canadian law, German law, or the law in some other legal system? Furthermore, legal systems are themselves organized in a hierarchical structure, manifesting a great deal of complexity but also a certain systematic unity. We talk about Canadian law, or German law, etc., not only because these are separate countries in which there is law. They are also separate legal systems, manifesting a certain cohesion and unity. This systematic unity Kelsen meant to capture by the following two postulates:
 
 1. Every two norms that ultimately derive their validity from one basic norm belong to the same legal system.
-2. All legal norms of a given legal system ultimately derive their validity from one basic norm.
+1. All legal norms of a given legal system ultimately derive their validity from one basic norm.
 
 Whether these two postulates are actually true is a contentious issue. Joseph Raz argued that they are both inaccurate, at best. Two norms can derive their validity from the same basic norm, but fail to belong to the same system as, for example, in case of an orderly secession whereby a new legal system is created by the legal authorization of another. Nor is it necessarily true that all the legally valid norms of a given system derive their validity from the same basic norm (Raz 1979, 127–129)[^raz-1979].
 
@@ -36,8 +36,8 @@ What about the basic norm, is efficacy a condition of its validity? One might ha
 Common wisdom has it that Kelsen’s argument for the presupposition of the basic norm takes the form of a Kantian transcendental argument. The structure is as follows:
 
 1. *P* is possible only if *Q*
-2. *P* is possible (or, possibly *P*)
-3. Therefore, *Q*.
+1. *P* is possible (or, possibly *P*)
+1. Therefore, *Q*.
 
 In Kelsen’s argument, *P* stands for the fact that legal norms are “ought” statements , and *Q* is the presupposition of the basic norm. In other words, the necessary presupposition of the basic norm is derived from the possibility conditions for ascribing legal significance to actions and events. In order to interpret an action as one of creating or modifying the law, it is necessary to show that the relevant legal significance of the act/event is conferred on it by some other legal norm. At some point, as we have noted, we necessarily run out of legal norms that confer the relevant validity on law creating acts, and at that point the legal validity has to be presupposed. The content of this presupposition is the basic norm.
 
@@ -84,7 +84,7 @@ Other relevant publications in English include:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lawphil-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lawphil-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lawphil-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lawphil-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=lawphil-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/lawphil-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=lawphil-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/lawphil-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

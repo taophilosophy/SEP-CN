@@ -105,9 +105,9 @@ A model $\mathscr{M}$ for propositional temporal logic consists of a nonempty se
 **Definition 1.** *Let $\mathscr{M}$ be a model, then $I_{\mathscr{M} ,t}(\phi)$ is defined by the following clauses:*
 
 1. $I_{\mathscr{M} ,t}(\mathbf{G}\phi) = 1$ *iff for all* $t' \in T$ *such that* $t \prec t' : I_{\mathscr{M} ,t'}(\phi) = 1$.
-2. $I_{\mathscr{M} ,t}(\mathbf{H}\phi) = 1$ *iff for all* $t' \in T$ *such that* $t' \prec t : I_{\mathscr{M} ,t'}(\phi) = 1$.
-3. $I_{\mathscr{M} ,t}(\mathbf{F}\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t \prec t' : I_{\mathscr{M} ,t'}(\phi) = 1$.
-4. $I_{\mathscr{M} ,t}(\mathbf{P}\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t' \prec t : I_{\mathscr{M} ,t'}(\phi) = 1$.
+1. $I_{\mathscr{M} ,t}(\mathbf{H}\phi) = 1$ *iff for all* $t' \in T$ *such that* $t' \prec t : I_{\mathscr{M} ,t'}(\phi) = 1$.
+1. $I_{\mathscr{M} ,t}(\mathbf{F}\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t \prec t' : I_{\mathscr{M} ,t'}(\phi) = 1$.
+1. $I_{\mathscr{M} ,t}(\mathbf{P}\phi) = 1$ *iff there exists* $t' \in T$ *such that* $t' \prec t : I_{\mathscr{M} ,t'}(\phi) = 1$.
 
 These clauses are analogous to the clauses which define the modal operators $\Box$ and $\unicode{x2B26}$—with $\mathbf{G}$ and $\mathbf{H}$ corresponding to $\Box$, and $\mathbf{F}$ and $\mathbf{P}$ to $\unicode{x2B26}$—but instead of possible worlds the valuation function takes moments of time as arguments. Therefore principle (5) is valid in any model, since the modal analogue is valid for $\Box$ independently of the accessibility relation.
 
@@ -193,11 +193,11 @@ Given an event structure satisfying these axioms, the set of instants and their 
 **Definition 2.** *Let $\langle E, P, O\rangle$ be a structure which satisfies axioms A1–7.*
 
 1. An instant of $\langle E, P, O\rangle$ is a maximal subset of pairwise overlapping events, i.e., $i$ is an instant of $\langle E, P, O\rangle$iff
-2. $i \subseteq E$
-3. For any $a, b \in i : O(a, b)$
-4. if $e \in E$ but $e \not\in i$ then there is $d \in i$ such that $\neg O(d, e)$
-5. Let $I$ be the set of instants of $\langle E, P, O\rangle$
-6. For $i_1, i_2 \in I$ put $i_1 \lt i_2$ iff there are $e_1 \in i_1$ and $e_2 \in i_2$ such that $P(e_1, e_2)$
+1. $i \subseteq E$
+1. For any $a, b \in i : O(a, b)$
+1. if $e \in E$ but $e \not\in i$ then there is $d \in i$ such that $\neg O(d, e)$
+1. Let $I$ be the set of instants of $\langle E, P, O\rangle$
+1. For $i_1, i_2 \in I$ put $i_1 \lt i_2$ iff there are $e_1 \in i_1$ and $e_2 \in i_2$ such that $P(e_1, e_2)$
 
 We will first illustrate the Russell-Kamp construction by way of an example and then show that $\langle I,\lt \rangle$ has the properties specified in Theorem 1: it is a strict linear ordering which gives rise to an interval structure.
 
@@ -1015,7 +1015,7 @@ This short note on discourse structure completes our article on tense and aspect
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tense-aspect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tense-aspect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tense-aspect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tense-aspect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=tense-aspect" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/tense-aspect/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=tense-aspect&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/tense-aspect/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

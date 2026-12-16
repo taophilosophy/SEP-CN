@@ -11,16 +11,16 @@ There is a famous argument of Davidson’s to the effect that if true statements
 The argument is in substance the following (we talk of sentences where Davidson talks of statements). Let ‘*s*’ and ‘*t*’ be two true sentences, consider the sentences of following list, and assume they all correspond to facts:
 
 1. *s*
-2. ι*x*[*x* = Socrates and *s*] = ι*x*[*x* = Socrates]
-3. ι*x*[*x* = Socrates and *t*] = ι*x*[*x* = Socrates]
-4. *t*
+1. ι*x*[*x* = Socrates and *s*] = ι*x*[*x* = Socrates]
+1. ι*x*[*x* = Socrates and *t*] = ι*x*[*x* = Socrates]
+1. *t*
 
 Then under certain assumptions about definite descriptions, we can prove that these four sentences correspond to the same fact. So under these assumptions, we can draw the following general conclusion: any two true sentences ‘*u*’ and ‘*v*’ correspond to the same fact if they correspond to facts at all. The assumptions are the following:
 
 1. Sentences ‘*u*’ and ‘*v*’ correspond to the same fact (if they correspond to facts at all) if ‘*u*’ and ‘*v*’ are logically equivalent;
-2. Sentences ‘*u*’ and ‘*v*’ correspond to the same fact (if they correspond to facts at all) if ‘*u*’ can be obtained from ‘*v*’ by replacing a definite description by another, co-referential definite description;
-3. ‘ι*x*[*x* = Socrates and *u*] = ι*x*[*x* = Socrates]’ is logically equivalent to ‘*u*’;
-4. If sentences ‘*u*’ and ‘*v*’ are both true, then ‘ι*x*[*x* = Socrates and *u*]’ and ‘ι*x*[*x* = Socrates and *v*]’ are co-referential.
+1. Sentences ‘*u*’ and ‘*v*’ correspond to the same fact (if they correspond to facts at all) if ‘*u*’ can be obtained from ‘*v*’ by replacing a definite description by another, co-referential definite description;
+1. ‘ι*x*[*x* = Socrates and *u*] = ι*x*[*x* = Socrates]’ is logically equivalent to ‘*u*’;
+1. If sentences ‘*u*’ and ‘*v*’ are both true, then ‘ι*x*[*x* = Socrates and *u*]’ and ‘ι*x*[*x* = Socrates and *v*]’ are co-referential.
 
 (Here we understand ‘*a*’ and ‘*b*’ are co-referential’ as meaning that ‘*a* = *b*’ is true.)
 

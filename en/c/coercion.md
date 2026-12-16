@@ -101,11 +101,11 @@ Beginning in 1969, a spate of short articles was published on coercion. The earl
 Nozick’s essay was by far the most influential of these early works. Besides being first, his essay established a framework for thinking about coercion which provided an intuitively compelling picture of how coercion works. Nozick analyzed coercion by offering a list of necessary and sufficient conditions for judging the truth of the claim that *P* coerces *Q*. Somewhat simplified, he argued that *P* coerces *Q* if and only if:
 
 1. *P* aims to keep *Q* from choosing to perform action *A*;
-2. *P* communicates a claim to *Q*;
-3. *P*’s claim indicates that if *Q* performs *A*, then *P* will bring about some consequence that would make *Q*’s *A*-ing less desirable to *Q* than *Q*’s not *A*-ing;
-4. *P*’s claim is credible to *Q*;
-5. *Q* does not do *A*;
-6. Part of *Q*’s reason for not doing *A* is to lessen the likelihood that *P* will bring about the consequence announced in (3) (Nozick 1969, 441–445)[^nozick-1969].[^note-5]
+1. *P* communicates a claim to *Q*;
+1. *P*’s claim indicates that if *Q* performs *A*, then *P* will bring about some consequence that would make *Q*’s *A*-ing less desirable to *Q* than *Q*’s not *A*-ing;
+1. *P*’s claim is credible to *Q*;
+1. *Q* does not do *A*;
+1. Part of *Q*’s reason for not doing *A* is to lessen the likelihood that *P* will bring about the consequence announced in (3) (Nozick 1969, 441–445)[^nozick-1969].[^note-5]
 
 Many theorists adopted this framework explicitly or implicitly, and it has influenced almost all subsequent analytic philosophical discussions of the topic. Subsequent sections will address the aspects of Nozick’s analysis which have received the most attention and debate. The remainder of this section sketches some of the less remarked ways in which Nozick’s analysis differs from the more traditional understanding of coercion, exhibited in the historical survey above. Specifically, (1) it associates coercion only with proposals (e.g., conditional threats[^note-6]), and excludes direct uses of force or violence[^note-7]; (2) it insists that coercion takes place only when the coercee acquiesces to it; and (3) it makes coercion explicitly dependent on the coercee’s choice to take or not take a specific action *A*, and mandates that a judgment about coercion must refer to facts about the coercee’s psychology, such as her assessment of the consequences *A-*ing in light of the coercer’s proposal. The overall effect of these differences is to focus the analysis of coercion on how the coercee is affected by it, rather than on what the coercer does, and what is required for him to do it successfully. (See Anderson 2008b.)[^anderson-2008b]
 
@@ -384,7 +384,7 @@ For a discussion of the sub-legal and super-legal uses of coercion in domestic a
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=coercion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/coercion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=coercion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/coercion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=coercion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/coercion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=coercion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/coercion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

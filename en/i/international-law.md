@@ -203,9 +203,9 @@ Two more general obligations are then appealed to by Dworkin in answering this q
 The first is a general obligation incumbent upon all states to undertake steps that enhance their own political legitimacy, as well as of the international legal order in which states operate. Such steps include
 
 1. upholding human rights at home and abroad;
-2. guaranteeing the assistance of the international community against invasion and other external threats to a state’s independence;
-3. encouraging international cooperation; and
-4. enabling people to have some role in their own government (Dworkin 2013: 18)[^dworkin-2013].
+1. guaranteeing the assistance of the international community against invasion and other external threats to a state’s independence;
+1. encouraging international cooperation; and
+1. enabling people to have some role in their own government (Dworkin 2013: 18)[^dworkin-2013].
 
 But this obligation of mitigation suffers from considerable indeterminacy, given the existence of reasonable disagreement about the best way to improve the legitimacy of the existing international legal order. As a remedy, Dworkin invokes a second basic obligation on states, the principle of salience:
 
@@ -293,7 +293,7 @@ Yet a serious problem remains with another component of the rule of law, which i
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=international-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/international-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=international-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/international-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=international-law" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/international-law/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=international-law&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/international-law/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

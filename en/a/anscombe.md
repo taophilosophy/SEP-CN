@@ -159,8 +159,8 @@ Needless to say, this view was controversial. Bernard Williams and Michael Tanne
 What is it that we perceive? The world? Or only our ideas or sense-data? Something else? Anscombe deployed some of the conceptual machinery she had developed in the philosophy of action to topics in the philosophy of sense-perception. Three relevant theses from the philosophy of action include:
 
 1. Not any true description of what you do is an intentional action. (“She tripped over the rug”)
-2. The descriptions of what you intentionally do can be vague. (“I’m intentionally eating some jelly beans – but I’m not intentionally eating some specific number of them.”)
-3. When you make a mistake, you might not do what you intend. (“He intended to unlock the door, but he mistakenly broke the knob.”)
+1. The descriptions of what you intentionally do can be vague. (“I’m intentionally eating some jelly beans – but I’m not intentionally eating some specific number of them.”)
+1. When you make a mistake, you might not do what you intend. (“He intended to unlock the door, but he mistakenly broke the knob.”)
 
 As we will see shortly, analogous claims can be made about sensation or perception.
 
@@ -171,8 +171,8 @@ She makes a foray into grammatical theory to illustrate the possibility of this 
 In light of the three claims above, Anscombe makes three analogous claims about sense-perception:
 
 1. Not any true description of what you perceive is the intentional object of what you perceive. For example, what you see might be a picture of a duck-rabbit drawn by the Queen, but you might not see it as a picture of a duck-rabbit, nor as a picture drawn by the Queen – you happen to see only a picture of a duck, the intentional object of sight.
-2. You might perceive something vaguely. For example, although the tree you see has 125 leaves (material object), you see only a tree with an indeterminate number of leaves (intentional object).
-3. You can perceive something that doesn’t materially exist. For example, after rubbing your eyes you might see stars (intentional object), even though materially there are no stars to be seen.
+1. You might perceive something vaguely. For example, although the tree you see has 125 leaves (material object), you see only a tree with an indeterminate number of leaves (intentional object).
+1. You can perceive something that doesn’t materially exist. For example, after rubbing your eyes you might see stars (intentional object), even though materially there are no stars to be seen.
 
 Anscombe maintained that certain philosophical views look inescapable only if we conflate these two distinct senses. Idealism is the view that we see only sense data, taking what is the intentional object of perception also to be the material objection of perception. On the other hand, direct realism (or what she calls ‘ordinary language philosophy’) holds that we see only material objects without any intermediaries, overlooking or dismissing the legitimate use of saying things like “Now I see stars” after getting hit on the head. They thereby ignore or misunderstand the relevance of the intentional sense of sense-perception. Thus neither idealism nor direct realism recognizes the importance of the distinction between two ways of thinking about verbs of sense-perception. Both views thus fail to recognize the distinct intentionality of sensation.
 
@@ -238,7 +238,7 @@ Major translations by Anscombe include:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anscombe" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anscombe/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anscombe&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anscombe/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=anscombe" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/anscombe/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=anscombe&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/anscombe/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

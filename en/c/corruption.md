@@ -109,9 +109,9 @@ In light of the above discussion the following normative theory of corruption su
 An act *x* (whether a single or joint action) performed by an agent (or set of agents) *A* is an act of institutional corruption if and only if:
 
 1. *x* has an effect, or is an instance of a kind of act that has a tendency to have an effect, of undermining, or contributing to the undermining of, some institutional process and/or purpose (understood as a collective good) of some institution, *I*, and/or an effect of contributing to the despoiling of the moral character of some role occupant of *I*, agent (or set of agents) *B*, *qua* role occupant of *I*;
-2. At least one of (a) or (b) is true:
-3. *A* is a role occupant of *I* who used the opportunities afforded by their role to perform *x*, and in so doing *A* intended or foresaw the untoward effects in question, or should have foreseen them;
-4. *B* could have avoided the untoward effects, if *B* had chosen to do so.[^note-5]
+1. At least one of (a) or (b) is true:
+1. *A* is a role occupant of *I* who used the opportunities afforded by their role to perform *x*, and in so doing *A* intended or foresaw the untoward effects in question, or should have foreseen them;
+1. *B* could have avoided the untoward effects, if *B* had chosen to do so.[^note-5]
 
 Note that (2) (a) tells us that *A* is a corruptor and is, therefore, either (straightforwardly) morally responsible for the corrupt action, or *A* is not morally responsible for *A*’s corrupt character and the corrupt action is an expression of *A*’s corrupt character.
 
@@ -241,7 +241,7 @@ Corruption is a highly diverse phenomenon, including bribery, nepotism, false te
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=corruption" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/corruption/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=corruption&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/corruption/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=corruption" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/corruption/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=corruption&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/corruption/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

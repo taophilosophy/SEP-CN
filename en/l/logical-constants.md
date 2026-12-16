@@ -244,7 +244,7 @@ Along these lines, it has been proposed that the logical constants are just thos
 
 To make such a proposal precise, we would have to make a number of additional decisions:
 
-* We would have to decide whether to use natural deduction rules or sequent rules. (See the entry on [the development of proof theory](../p/proof-theory-development.md).)
+* We would have to decide whether to use natural deduction rules or sequent rules. (See the entry on [the development of proof theory](../p/proof-theory-development.md#NatDedSeqCal).)
 * If we opted to use sequent rules, we would have to decide whether or not to allow “substructure” (see the entry on [substructural logics](../l/logic-substructural.md)) and whether to allow multiple conclusions in the sequents. We would also have to endorse a particular set of purely structural rules (rules not involving any expression of the language essentially).
 * We would have to specify whether it is introduction or elimination rules, or both, that are to characterize the meanings of logical constants.<sup>[[^note-22]]</sup> (In a sequent formulation, we would have to distinguish between right and left introduction and elimination rules.)
 * We would have to allow for subpropositional structure in our rules, in order to make room for quantifier rules.
@@ -443,9 +443,9 @@ I am grateful to Fabrizio Cariani, Kosta Došen, Solomon Feferman, Mario Gómez-
 [^note-18]: McGee backs up this intuitive claim with the following argument:
 
 1. If ${\text{“}\#\text{”}}$ is a logical constant, then ${\text{“}\#\neg (0=0) \vee \neg (0=0)\text{”}}$ is a logical truth (that is, it is true in every domain on every interpretation of its nonlogical constants).
-2. But ${\text{“}\#\neg (0=0) \vee \neg (0=0)\text{”}}$ entails “water is H₂O”, which is not a logical truth.
-3. And logical truths entail only logical truths. Thus,
-4. ${\text{“}\#\text{”}}$ is not a logical constant.
+1. But ${\text{“}\#\neg (0=0) \vee \neg (0=0)\text{”}}$ entails “water is H₂O”, which is not a logical truth.
+1. And logical truths entail only logical truths. Thus,
+1. ${\text{“}\#\text{”}}$ is not a logical constant.
 
 The argument is problematic, because it is not clear what McGee means by “entails” in (2) and (3). If he has in mind the standard notion of logical implication (truth preservation on every domain and interpretation of the nonlogical constants), then (2) is false: ${\text{“}\#\neg(0=0) \vee \neg(0=0)\text{”}}$ is true on every interpretation, but “water = H₂O” is false on many interpretations (those that assign distinct referents to the nonlogical constants “water” and “H₂O”). If he has in mind the standard modal notion of entailment ($A$ entails $B$ just in case it is impossible for $A$ to be true and $B$ false), then (3) is false, for in that sense of entailment, logical truths entail all necessary truths, not just other logical truths. Perhaps McGee has in mind some other notion of entailment that makes both premises true, but pending clarification on this point, the force of his argument remains unclear.
 

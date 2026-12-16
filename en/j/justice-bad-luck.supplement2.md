@@ -11,7 +11,7 @@ Many discussions of justice and bad luck assume that bad (brute) luck somehow ca
 Assume again, for the sake of simplicity, that a just distribution is an equal one; and assume that we are dealing with thick control luck. We can then distinguish between the following two views:
 
 1. It is in itself bad if *X* is worse off than *Y* through bad luck on *X*’s part.
-2. It is in itself bad if *Y* is better off than *X* through good luck on *Y*’s part.
+1. It is in itself bad if *Y* is better off than *X* through good luck on *Y*’s part.
 
 It might be thought that the difference between these views is merely nominal. For if *X* is worse off than *Y* through bad luck on *X*’s part how can it fail to be the case that *Y* is better off than *X* through good luck on *Y*’s part, and vice versa? However, this is a mistake.
 

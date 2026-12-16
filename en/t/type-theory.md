@@ -25,8 +25,8 @@ It is clear from this account that an idea of types was already present in Frege
 As we saw above, the distinction: objects, predicates, predicate of predicates, etc., seems enough to block Russell’s paradox (and this was recognised by Chwistek and Ramsey). We first describe the type structure as it is in *Principia* and later in this section we present the elegant formulation due to Church 1940 based on *λ*-calculus. The types can be defined as
 
 1. $i$ is the type of individuals
-2. $(\,)$ is the type of propositions
-3. if $A_1,\dots,A_n$ are types then $(A_1,\dots,A_n)$ is the type of $n$-ary relations over objects of respective types $A_1,\dots,A_n$
+1. $(\,)$ is the type of propositions
+1. if $A_1,\dots,A_n$ are types then $(A_1,\dots,A_n)$ is the type of $n$-ary relations over objects of respective types $A_1,\dots,A_n$
 
 For instance, the type of binary relations over individuals is $(i,i)$, the type of binary connectives is $((\,),(\,))$, the type of quantifiers over individuals is $((i))$.
 
@@ -41,7 +41,7 @@ We have objects of type 0, for individuals, objects of type 1, for classes of in
 In these versions of type theory, as in set theory, functions are not primitive objects, but are represented as functional relations. The addition function for instance is represented as a ternary relation by an object of type $(i,i,i)$. An elegant formulation of the simple type theory which extends it by introducing functions as primitive objects was given by Church in 1940. It uses the *λ*-calculus notation (Barendregt 1997)[^barendregt-1997]. Since such a formulation is important in computer science, for the connection with category theory, and for Martin-Löf type theory, we describe it in some detail. In this formulation, predicates are seen as a special kind of functions (propositional functions), an idea that goes back to Frege (see for instance Quine 1940)[^quine-1940]. Furthermore, the notion of function is seen as more primitive than the notion of predicates and relations, and a function is not defined anymore as a special kind of relation. (Oppenheimer and Zalta 2011 presents some arguments against such a primitive representation of functions.)[^oppenheimer-2011] The types of this system are defined inductively as follows
 
 1. there are two basic types $i$ (the type of individuals) and $o$ (the type of propositions)
-2. if $A, B$ are types then $A \to B$, the type of functions from $A$ to $B$, is a type
+1. if $A, B$ are types then $A \to B$, the type of functions from $A$ to $B$, is a type
 
 We can form in this way the types: $$\begin{align*} & i \to o && \text{(type of predicates)}\\ & (i \to o) \to o && \text{(type of predicates of predicates)} \end{align*}$$ which correspond to the types $(i)$ and $((i))$ but also the new types $$\begin{align*} & i \to i && \text{(type of functions)}\\ & (i \to i) \to i && \text{(type of functionals)} \end{align*}$$ It is convenient to write $$A_1,\dots,A_n \to B$$ for $$A_1 \to (A_2 \to \dots \to (A_n \to B))$$ In this way $$A_1,\dots,A_n \to o$$ corresponds to the type $(A_1,\dots,A_n)$.
 
@@ -155,8 +155,8 @@ J.Y. Girard’s motivation for considering a type system with polymorphism was t
 Martin-Löf’s introduction of a type of all types comes from the identification of the concept of propositions and types, suggested by the work of Curry and Howard (Howard 1980)[^howard-1980]. It is worth recalling here his three motivating points:
 
 1. Russell’s definition of types as ranges of significance of propositional functions
-2. the fact that one needs to quantify over all propositions (impredicativity of simple type theory)
-3. identification of proposition and types
+1. the fact that one needs to quantify over all propositions (impredicativity of simple type theory)
+1. identification of proposition and types
 
 Given (1) and (2) we should have a type of propositions (as in simple type theory), and given (3) this should also be the type of all types. Girard’s paradox shows that one cannot have (1), (2) and (3) simultaneously. Martin-Löf’s choice was to take away (2), restricting type theory to be predicative (and, indeed, the notion of universe appeared first in type theory as a predicative version of the type of all types). The alternative choice of taking away (3) is discussed in Coquand 1986.
 
@@ -186,7 +186,7 @@ Both Russell 1919 and Russell 1959 stress the importance of the notion of struct
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/type-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=type-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/type-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=type-theory" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/type-theory/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=type-theory&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/type-theory/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

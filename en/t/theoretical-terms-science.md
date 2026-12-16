@@ -109,7 +109,7 @@ As is well known, Kripke (1980)[^kripke-1980] set forth a causal-historical acco
 A purely causal or causal-historical account of reference does not seem a viable option for theoretical terms. More promising are hybrid accounts that combine descriptivist intuitions with causal elements. Such an account has been given by Psillos (1999: 296)[^psillos-1999]:
 
 1. A term *t* refers to an entity $x$ if and only if $x$ satisfies the core causal description associated with *t*.
-2. Two terms $t'$ and *t* denote the same entity if and only if (a) their putative referents play the same causal role with respect to a network of phenomena; and (b) the core causal description of $t'$ takes up the kind-constitutive properties of the core causal description associated with *t*.
+1. Two terms $t'$ and *t* denote the same entity if and only if (a) their putative referents play the same causal role with respect to a network of phenomena; and (b) the core causal description of $t'$ takes up the kind-constitutive properties of the core causal description associated with *t*.
 
 This account has two particular merits. First, it is much closer to the way scientists understand and use theoretical terms than purely causal accounts. Because of this, it is not only an account of reference but also one of meaning for theoretical terms. In purely causal accounts, by contrast, there is a tendency to abandon the notion of meaning altogether. Second, it promises to ensure a more stable notion of reference than in purely descriptivist accounts of reference and meaning. Notably, the kind of causation that Psillos’s hybrid account refers to is different from the causal-historical chains that Kripke thought responsible for the transmission of reference among speakers. No further explanation, however, is given of what a kind-constitutive property is and how we are to recognize such a property. Psillos (1999: 288n) merely infers the existence of such properties from the assumption of there being natural kinds.
 
@@ -210,15 +210,15 @@ In more formal terms (Andreas 2010: 373; Przelecki 1969: ch. 6)[^andreas-2010][^
 **Definition 3 (Set $\mathcal{S}$ of admissible structures)** Let $\mathcal{A}_o$ designate the intended interpretation of the observation language. Further, $\mathord{\textit{MOD}}(A(\mathord{\textit{TC}}))$ designates the set of $L(V_o,V_t)$ structures that satisfy the axioms $A(\mathord{\textit{TC}})$. $\mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t)$ is the set of $L(V_o,V_t)$ structures that extend $\mathcal{A}_o$ to interpret the theoretical terms, where the domain of interpretation may be extended by a domain $D_t$ of theoretical entities.
 
 1. $\mathcal{S} := \mathord{\textit{MOD}}(A(\mathord{\textit{TC}})) \cap \mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t)$ if     $\mathord{\textit{MOD}}(A(\mathord{\textit{TC}})) \cap \mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t) \ne \varnothing$;
-2. $\mathcal{S} := \mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t)$ if     $\mathord{\textit{MOD}}(A(\mathord{\textit{TC}})) \cap \mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t) = \varnothing$.
+1. $\mathcal{S} := \mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t)$ if     $\mathord{\textit{MOD}}(A(\mathord{\textit{TC}})) \cap \mathord{\textit{EXT}}(\mathcal{A}_o,V_t,D_t) = \varnothing$.
 
 Given there is a range of admissible, i.e., intended structures, the following semantic rules for theoretical sentences suggest themselves:
 
 **Definition 4 (Semantics of theoretical sentences)** $\nu : L(V_o,V_t) \rightarrow \{T, F, I\}.$
 
 1. $\nu(\phi) := T$ if and only if for all structures $\mathcal{A} \in \mathcal{S}, \mathcal{A} \vDash \phi$;
-2. $\nu(\phi) := F$ if and only if for all structures $\mathcal{A} \in \mathcal{S}, \mathcal{A} \not\vDash \phi$;
-3. $\nu(\phi) := I$ (indeterminate) if and only if there are structures $\mathcal{A}_1, \mathcal{A}_2 \in \mathcal{S}$ such that $\mathcal{A}_1 \vDash \phi$ but not $\mathcal{A}_2 \vDash \phi$.
+1. $\nu(\phi) := F$ if and only if for all structures $\mathcal{A} \in \mathcal{S}, \mathcal{A} \not\vDash \phi$;
+1. $\nu(\phi) := I$ (indeterminate) if and only if there are structures $\mathcal{A}_1, \mathcal{A}_2 \in \mathcal{S}$ such that $\mathcal{A}_1 \vDash \phi$ but not $\mathcal{A}_2 \vDash \phi$.
 
 These semantic rules are motivated by supervaluation logic (van Fraassen 1969; Priest 2001: ch. 7)[^priest-2001][^fraassen-1969]. A sentence is true if and only if it is true in every admissible structure. It is false, by contrast, if and only if it is false in every admissible structure. And a sentence lacks a determinate truth value if and only if it is true in at least one admissible structure and false in at least one other structure that is also admissible.
 
@@ -294,7 +294,7 @@ The theory-observation distinction has been attacked heavily and is presumably d
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theoretical-terms-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theoretical-terms-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theoretical-terms-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/theoretical-terms-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theoretical-terms-science" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/theoretical-terms-science/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=theoretical-terms-science&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/theoretical-terms-science/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

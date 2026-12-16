@@ -272,7 +272,7 @@ This section of the bibliography corresponds to Section 4 of the main entry, and
 * Posy, Carl J., (ed.), 1992, *Kant’s Philosophy of Mathematics*, Dordrecht: Kluwer [includes Brittan 1992, Friedman 1985, Hintikka 1967, 1984, Kitcher 1975, Parsons 1969, Young 1984]
 * Priest, Graham, 2002, *Beyond the Limits of Thought*, Oxford: Oxford University Press [ch. 6: Kant’s antinomies] {§5.8, §6.5}
 * Proust, Joelle, 1986, *Questions de forme*, Paris: Fayard, tr. as *Questions of Form: Logic and the Analytic Proposition from Kant to Carnap* by A.A. Brenner, Minneapolis: University of Minnesota Press, 1989 [I: Kant] {§1.2}
-* Raysmith, Thomas, ‘Kant's Original Space and Time as Mere Grounds for Possibilities’, *Kantian Review* 27.1: 23–42, [<https://doi.org/10.1017/S1369415421000182](https://doi.org/10.1017/S1369415421000182)>
+* Raysmith, Thomas, ‘Kant's Original Space and Time as Mere Grounds for Possibilities’, *Kantian Review* 27.1: 23–42, [https://doi.org/10.1017/S1369415421000182](https://doi.org/10.1017/S1369415421000182)
 * Shabel, Lisa, 1998, ‘Kant on the “Symbolic Construction” of Mathematical Concepts’, *Studies in History and Philosophy of Science* 29: 589–621
 * –––, 2003, *Mathematics in Kant’s Critical Philosophy*, New York: Routledge
 * Walker, Ralph C.S., (ed.), 1982, *Kant on Pure Reason*, Oxford: Oxford University Press [includes Parsons 1969]

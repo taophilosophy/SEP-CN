@@ -25,17 +25,17 @@ This conception of free will immediately invites the thought that determinism mi
 Here is an incompatibilist argument that codifies the considerations set out above:
 
 1. Any agent, *x*, performs an act *a* of *x’s* own free will iff *x* has control over *a*.
-2. *x* has control over *a* only if *x* has the ability to select among alternative courses of action to act *a*.
-3. If *x* has the ability to select among alternative courses of action to act *a*, then there are alternative courses of action to act *a* open to *x* (i.e., *x* could have done otherwise than *a*).
-4. If determinism is true, then only one future is possible holding fixed the actual past and the laws of nature.
-5. If only one future is possible holding fixed the actual past and the laws of nature, then there are no alternative courses of action to any act open to *x* (i.e., *x* could not have done otherwise than she actually does).
-6. Therefore, if determinism is true, it is not the case that any agent, *x*, performs any act, *a,* of her own free will.
+1. *x* has control over *a* only if *x* has the ability to select among alternative courses of action to act *a*.
+1. If *x* has the ability to select among alternative courses of action to act *a*, then there are alternative courses of action to act *a* open to *x* (i.e., *x* could have done otherwise than *a*).
+1. If determinism is true, then only one future is possible holding fixed the actual past and the laws of nature.
+1. If only one future is possible holding fixed the actual past and the laws of nature, then there are no alternative courses of action to any act open to *x* (i.e., *x* could not have done otherwise than she actually does).
+1. Therefore, if determinism is true, it is not the case that any agent, *x*, performs any act, *a,* of her own free will.
 
 For ease of reference and discussion throughout this entry, let us simplify the above argument as follows:
 
 1. If someone acts of her own free will, then she could have done otherwise. (A – C)
-2. If determinism is true, no one can do otherwise than one actually does. (D – E)
-3. Therefore, if determinism is true, no one acts of her own free will (F).
+1. If determinism is true, no one can do otherwise than one actually does. (D – E)
+1. Therefore, if determinism is true, no one acts of her own free will (F).
 
 Call this simplified argument the *Classical Incompatibilist Argument*. According to the argument, if determinism is true, no one has access to alternatives of the sort you might plausibly think to be required for free will.
 
@@ -50,20 +50,20 @@ What is meant here by an ultimate source, and not just a source? An agent is an 
 Here is an incompatibilist argument that codifies the considerations set out above:
 
 1. Any agent, *x*, performs an any act, *a,* of her own free will iff *x* has control over *a*.
-2. *x* has control over *a* only if *x* is the ultimate source of *a*.
-3. If *x* is the ultimate source of *a*, then some condition, *b,* necessary for *a,* originates with *x*.
-4. If any condition, *b,* originates with *x*, then there are no conditions sufficient for *b* independent of *x*.
-5. If determinism is true, then the facts of the past, in conjunction with the laws of nature, entail every truth about the future.
-6. If the facts of the past, in conjunction with the laws of nature, entail every truth about the future, then for any condition, *b*, necessary for any action, *a,* performed by any agent, *x*, there are conditions independent of *x* (in *x’s* remote past, before *x’s* birth) that are sufficient for *b*.
-7. If, for any condition, *b*, necessary for any action, *a,* performed by any agent, *x*, there are conditions independent of *x* that are sufficient for *b*, then no agent, *x*, is the ultimate source of any action, *a*. (This follows from C and D.)
-8. If determinism is true, then no agent, *x*, is the ultimate source of any action, *a*. (This follows from E, F, and G.)
-9. Therefore, if determinism is true, then no agent, *x*, performs any action, *a*, of her own free will. (This follows from A, B, and H.)
+1. *x* has control over *a* only if *x* is the ultimate source of *a*.
+1. If *x* is the ultimate source of *a*, then some condition, *b,* necessary for *a,* originates with *x*.
+1. If any condition, *b,* originates with *x*, then there are no conditions sufficient for *b* independent of *x*.
+1. If determinism is true, then the facts of the past, in conjunction with the laws of nature, entail every truth about the future.
+1. If the facts of the past, in conjunction with the laws of nature, entail every truth about the future, then for any condition, *b*, necessary for any action, *a,* performed by any agent, *x*, there are conditions independent of *x* (in *x’s* remote past, before *x’s* birth) that are sufficient for *b*.
+1. If, for any condition, *b*, necessary for any action, *a,* performed by any agent, *x*, there are conditions independent of *x* that are sufficient for *b*, then no agent, *x*, is the ultimate source of any action, *a*. (This follows from C and D.)
+1. If determinism is true, then no agent, *x*, is the ultimate source of any action, *a*. (This follows from E, F, and G.)
+1. Therefore, if determinism is true, then no agent, *x*, performs any action, *a*, of her own free will. (This follows from A, B, and H.)
 
 For ease of reference and discussion throughout this entry, let us simplify the above argument as follows:
 
 1. A person acts of her own free will only if she is its ultimate source. (A – B)
-2. If determinism is true, no one is the ultimate source of her actions. (C – H)
-3. Therefore, if determinism is true, no one acts of her own free will (I).
+1. If determinism is true, no one is the ultimate source of her actions. (C – H)
+1. Therefore, if determinism is true, no one acts of her own free will (I).
 
 Call this simplified argument the *Source Incompatibilist Argument*. It is important to see that the demand for alternative possibilities is not (at least not obviously) relevant to this incompatibilist argument. Suppose that a putatively freely willing agent had access to the relevant sort of alternative possibilities. According to the Source Incompatibilist Argument, a *further* condition is that she must have been the ultimate source of her freely willed actions. That is, the sourcehood theorist denies that alternative possibilities are enough to guarantee freedom.
 
@@ -120,8 +120,8 @@ This argument invokes a compelling pattern of inference (one that is perhaps lur
 The intuitive pattern of inference applied to these claims is this. If a person has no power over a certain fact, and if she also has no power over the further fact that the original fact has some other fact as a consequence, then she also has no power over the consequent fact. Powerlessness, it seems, transfers from one fact to its consequences. For example, if poker-playing Diamond Jim, who is holding only two pairs, has no power over the fact that Calamity Sam draws a straight flush, and if a straight flush beats two pairs (and assuming Jim has no power to alter this fact), then it follows that Jim has no power over the fact that Sam’s hand beats Jim’s. This general pattern of inference is applied to the thesis of causal determinism to yield a powerful argument for incompatibilism. The argument requires the assumption that determinism is true, and that the facts of the past and the laws of nature are fixed. Given these assumptions, here is a rough, non-technical sketch of the argument:
 
 1. No one has power over the facts of the past and the laws of nature.
-2. No one has power over the fact that the facts of the past and the laws of nature entail every fact of the future (i.e., determinism is true).
-3. Therefore, no one has power over the facts of the future.
+1. No one has power over the fact that the facts of the past and the laws of nature entail every fact of the future (i.e., determinism is true).
+1. Therefore, no one has power over the facts of the future.
 
 According to the Consequence Argument, *if* determinism is true, it appears that no person has any power to alter how her own future will unfold.
 
@@ -164,8 +164,8 @@ Three major contributions in the 1960s profoundly altered the face of compatibil
 The Consequence Argument (section 3.1) makes a strong case for the incompatibility of determinism and the freedom to do otherwise. Assuming that determinism is true, it states that:
 
 1. No one has power over the facts of the past and the laws of nature.
-2. No one has power over the fact that the facts of the past and the laws of nature entail every fact of the future (i.e., determinism is true).
-3. Therefore, no one has power over the facts of the future.
+1. No one has power over the fact that the facts of the past and the laws of nature entail every fact of the future (i.e., determinism is true).
+1. Therefore, no one has power over the facts of the future.
 
 Compatibilists who accept that alternative possibilities are necessary for moral responsibility must show what is wrong with this powerful argument. They also should offer some account of what John Martin Fischer (1994)[^fischer-1994] has called *regulative control*—a form of control agents possess when they can bring about *X* and can refrain from bringing about *X*— that makes clear how it is possible even at a determined world. We will first consider three different compatibilist attempts to unseat the Consequence Argument. Then we will consider how some compatibilists, the so-called New Dispositionalists, explain regulative control, that is, how they might explain the freedom to do otherwise in a way that is compatible with causal determinism.
 
@@ -295,7 +295,7 @@ And finally, perhaps the most detailed recent defense of Strawsonian compatibili
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=compatibilism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/compatibilism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=compatibilism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/compatibilism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=compatibilism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/compatibilism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=compatibilism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/compatibilism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

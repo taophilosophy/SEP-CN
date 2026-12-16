@@ -175,9 +175,9 @@ $$\tag*{2.31} \vdash (\beta_1 \mathbin{I_m} \beta_2) \leftrightarrow (\beta_1 \m
 Proof:
 
 1. $(\beta_1 \mathbin{I_m} \beta_2) \rightarrow ((\beta_1 \mathbin{I} \beta_1)\rightarrow (\beta_1 \mathbin{I} \beta_2))$
-2. $(\beta_1 \mathbin{I_m} \beta_2) \rightarrow (\beta_1 \mathbin{I} \beta_2)$
-3. $(\beta_1 \mathbin{I} \beta_2) \rightarrow (\beta_1 \mathbin{I_m} \beta_2)$
-4. $(\beta_1 \mathbin{I_m} \beta_2) \leftrightarrow (\beta_1 \mathbin{I} \beta_2)$
+1. $(\beta_1 \mathbin{I_m} \beta_2) \rightarrow (\beta_1 \mathbin{I} \beta_2)$
+1. $(\beta_1 \mathbin{I} \beta_2) \rightarrow (\beta_1 \mathbin{I_m} \beta_2)$
+1. $(\beta_1 \mathbin{I_m} \beta_2) \leftrightarrow (\beta_1 \mathbin{I} \beta_2)$
 
 The first step of the proof follows from the definition of $\mathbin{I_m}$. If $\beta_2$ is materially identical to $\beta_1$, it has all the properties of $\beta_1$. So, if one of $\beta_1$’s properties is to be strictly, that is, necessarily identical to $\beta_1$, i.e., $\hat\alpha(\beta_1 \mathbin{I} \alpha)$, then $\beta_2$ has that property too. The abstraction axiom is also needed to transform expressions like $\hat\alpha(\beta_1 \mathbin{I} \alpha)(\beta)$ into $(\beta_1 \mathbin{I} \beta)$. Given \\ref{th2.6}, that is $\vdash \beta_1 \mathbin{I} \beta_1$, step 2 follows from 1. Step 3 follows from $\vdash \mathord{\square} (\beta_1 \mathbin{I_m} \beta_2) \Rightarrow (\beta_1 \mathbin{I_m} \beta_2)$ and \\ref{ex2.23}, the equivalence of identity to the necessity of material identity: if the necessity of material identity strictly and so materially implies material identity so does identity, by substitutivity of equivalents. Step 4 combines 2 and 3.
 
@@ -446,7 +446,7 @@ Genuine Aristotelian essentialism, claims Marcus, is sortal and general. Neither
 Reading the necessity as causal necessity, it follows that
 
 1. being (a sample of) gold disposes $s$ to dissolve (if immersed) in aqua regia and that
-2. being immersed in aqua regia causes (sample $s$ of) gold to dissolve.
+1. being immersed in aqua regia causes (sample $s$ of) gold to dissolve.
 
 Formally:
 
@@ -598,7 +598,7 @@ Like her metaphysical views and her extended view of rationality, Marcus’s tak
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ruth-barcan-marcus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ruth-barcan-marcus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ruth-barcan-marcus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ruth-barcan-marcus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=ruth-barcan-marcus" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/ruth-barcan-marcus/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=ruth-barcan-marcus&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/ruth-barcan-marcus/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

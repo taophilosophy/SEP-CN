@@ -25,8 +25,8 @@ One quick word on this distinction between multiple realiz*ability* and realiz*a
 Stated in canonical form, Putnam’s original multiple realizability argument draws an anti-identity theory conclusion from two premises:
 
 1. (the multiple realizability contention) (At least) some mental kinds are multiply realizable by distinct physical kinds.
-2. If a given mental kind is multiply realizable by distinct physical kinds, then it cannot be identical to any one (of those) specific physical kind.
-3. (the anti-identity thesis conclusion) (At least) some mental kinds are not identical to any one specific physical kind.
+1. If a given mental kind is multiply realizable by distinct physical kinds, then it cannot be identical to any one (of those) specific physical kind.
+1. (the anti-identity thesis conclusion) (At least) some mental kinds are not identical to any one specific physical kind.
 
 In this simple form, this argument is deductively valid.
 
@@ -147,7 +147,7 @@ Shapiro’s dilemma is in the spirit of an earlier “causal powers” argument 
 Mark Couch (2004)[^couch-2004] presses a related dilemma. Defending a claimed multiple realization involves two steps. Proponents must show
 
 1. that the physical states (of the realizers) are type distinct, and
-2. that the functional properties are type identical.
+1. that the functional properties are type identical.
 
 Challenges to claimed multiple realizations can attack either step, and most importantly, the step challenged can differ from case to case. Successfully challenging either step blocks any multiple realizability argument appealing to that kind. As we saw in the previous section, Bechtel and Mundale (1999) describe cases in which cognitive neuroscientists treat the physical realizers (brain states) as type-identical across species, thus attacking step (i). In other cases—Couch’s example is primate versus octopus eyes—one can appeal to easily-found differences in functional properties, attacking step (ii). The two types of eyes have different visual pigments in their photoreceptors, different retinas, and different ways of focusing light. These physical differences lead to straightforward input-output (functional) differences: in the optic stimuli the two eyes respond to, in reaction times, and more. Their functions may be similar, but similarity isn’t identity and the multiple realization argument since Putnam’s original version (see §1.2 above) requires identity at the realized functional kinds. Cross-species functional similarities are often quite superficial, especially across species from widely differing taxa (a point stressed by both Couch and Shapiro). In actual scientific practice, discovered physical (neural) differences typically incline psychologists to search for functional differences. Couch’s point is that the individuation of psychological states, like the individuation of brain states, is an empirical issue; Shapiro and Couch both suggest that claims about multiple realizability often rely heavily on “folk” psychological intuitions about individuating mental kinds.
 
@@ -297,7 +297,7 @@ In closing this section, it should be clear that the extension of philosophical 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=multiple-realizability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/multiple-realizability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=multiple-realizability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/multiple-realizability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=multiple-realizability" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/multiple-realizability/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=multiple-realizability&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/multiple-realizability/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

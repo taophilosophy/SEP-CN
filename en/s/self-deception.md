@@ -65,11 +65,11 @@ Others, however, argue the needed motivation can as easily be supplied by uncert
 Mele (2001, 2012)[^mele-2012][^mele-2001] has offered the most fully articulated deflationary account, and his view has been the target of the most scrutiny, so it is worth stating what he takes to be the jointly sufficient conditions for entering self-deception:
 
 1. The belief that *p,* which *S* acquires, is false
-2. *S* treats data relevant, or at least seemingly relevant, to the truth value of *p* in a motivationally biased way
-3. This biased treatment is a nondeviant cause of *S’*s acquiring the belief that *p*
-4. The body of data possessed by *S* at the time provides greater warrant for ~*p* than for *p*
-5. *S* consciously believes at the time that there is a significant chance that ~*p*
-6. *S*’s acquiring the belief that *p* is a product of “reflective, critical reasoning,” and *S* is wrong in regarding that reasoning as properly directed
+1. *S* treats data relevant, or at least seemingly relevant, to the truth value of *p* in a motivationally biased way
+1. This biased treatment is a nondeviant cause of *S’*s acquiring the belief that *p*
+1. The body of data possessed by *S* at the time provides greater warrant for ~*p* than for *p*
+1. *S* consciously believes at the time that there is a significant chance that ~*p*
+1. *S*’s acquiring the belief that *p* is a product of “reflective, critical reasoning,” and *S* is wrong in regarding that reasoning as properly directed
 
 Mele (2012)[^mele-2012] added the last two conditions to clarify his account in view of some of the criticisms of this kind of approach addressed in the next section.
 
@@ -219,7 +219,7 @@ Given the capacity of collective self-deception to entrench false beliefs and to
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-deception" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-deception/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-deception&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-deception/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=self-deception" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/self-deception/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=self-deception&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/self-deception/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -7,11 +7,11 @@
 This entry focuses on six major questions concerning the rationality and morality of voting:
 
 1. Is it rational for an individual citizen to vote?
-2. Is there a moral duty to vote?
-3. Are there moral obligations regarding how citizens vote?
-4. Is it justifiable for governments to compel citizens to vote?
-5. Is it permissible to buy, trade, and sell votes?
-6. Who ought to have the right to vote, and should every citizen have an equal vote?
+1. Is there a moral duty to vote?
+1. Are there moral obligations regarding how citizens vote?
+1. Is it justifiable for governments to compel citizens to vote?
+1. Is it permissible to buy, trade, and sell votes?
+1. Who ought to have the right to vote, and should every citizen have an equal vote?
 
 Question 6 concerns the broader question of whether democratic forms of government are preferable to the alternatives; see Christiano (2006)[^christiano-2006] on the justification of democracy for a longer discussion. See also Pacuit (2011)[^pacuit-2011] for a discussion of which voting method is best suited to reflect the “will of the group”. See Gosseries (2005)[^gosseries-2005] for a discussion of arguments for and against the secret ballot.
 
@@ -104,9 +104,9 @@ A defender of a duty to vote might thus argue that non-voters free ride on voter
 There are at least a few arguments for a duty to vote that do not depend on the controversial assumption that individual votes make a difference:
 
 1. *The Generalization/Public Goods/Debt to Society Argument*: Claims that citizens who abstain from voting thereby free ride on the provision of good government, or fail to pay their “debts to society”.
-2. *The Civic Virtue Argument*: Claims that citizens have a duty to exercise civic virtue, and thus to vote.
-3. *The Complicity Argument*: Claims that citizens have a duty to vote (for just outcomes) in order to avoid being complicit in the injustice their governments commit.
-4. *The Role Morality Argument*: Claims that citizens have a duty to fulfill their roles as members of a democratic order (Elliott 2023).
+1. *The Civic Virtue Argument*: Claims that citizens have a duty to exercise civic virtue, and thus to vote.
+1. *The Complicity Argument*: Claims that citizens have a duty to vote (for just outcomes) in order to avoid being complicit in the injustice their governments commit.
+1. *The Role Morality Argument*: Claims that citizens have a duty to fulfill their roles as members of a democratic order (Elliott 2023).
 
 However, there is a general challenge to these arguments in support of a duty to vote. Call this the *particularity problem*: To show that there is a duty to vote, it is not enough to appeal to some goal *G* that citizens plausibly have a duty to support, and then to argue that voting is one way they can support or help achieve *G*. Instead, proponents of a duty to vote need to show specifically that voting is the only way, or the required way, to support *G* (J. Brennan 2011a)[^brennan-2011a]. The worry is that the four arguments above might only show that voting is one way among many to discharge the duty in question. Indeed, it might not be even be an especially good way, let alone the only or obligatory way to discharge the duty.
 
@@ -131,8 +131,8 @@ Note that the question of how one ought to vote is distinct from the question of
 A theory of voting ethics might include answers to any of the following questions:
 
 1. *The Intended Beneficiary of the Vote*: Whose interests should the voter take into account when casting a vote? May the voter vote selfishly, or should she vote sociotropically? If the latter, on behalf of which group ought she vote: her demographic group(s), her local jurisdiction, the nation, or the entire world? Is it permissible to vote when one has no stake in the election, or is otherwise indifferent to the outcome?
-2. *The Substance of the Vote*: Are there particular candidates or policies that the voter is obligated to support, or not to support? For instance, is a voter obligated to vote for whatever would best produce the most just outcomes, according to the correct theory of justice? Must the voter vote for candidates with good character? May the voter vote strategically, or must she vote in accordance with her sincere preferences?
-3. *Epistemic Duties Regarding Voting*: Are voters required to have a particular degree of knowledge, or exhibit a particular kind of epistemic rationality, in forming their voting preferences? Is it permissible to vote in ignorance, on the basis of beliefs about social scientific matters that are formed without sufficient evidence?
+1. *The Substance of the Vote*: Are there particular candidates or policies that the voter is obligated to support, or not to support? For instance, is a voter obligated to vote for whatever would best produce the most just outcomes, according to the correct theory of justice? Must the voter vote for candidates with good character? May the voter vote strategically, or must she vote in accordance with her sincere preferences?
+1. *Epistemic Duties Regarding Voting*: Are voters required to have a particular degree of knowledge, or exhibit a particular kind of epistemic rationality, in forming their voting preferences? Is it permissible to vote in ignorance, on the basis of beliefs about social scientific matters that are formed without sufficient evidence?
 
 ### 3.1 The Expressivist Ethics of Voting
 
@@ -240,7 +240,7 @@ One important deontological objection to epistocracy is that it may be incompati
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voting" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/voting/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=voting&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/voting/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=voting" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/voting/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=voting&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/voting/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

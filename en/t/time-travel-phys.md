@@ -79,7 +79,7 @@ General relativity thus appears to provide ample opportunity for time travel. No
 In order to get a feeling for the sorts of implications that closed timelike curves can have, it may be useful to consider two simple models. In space-times with closed timelike curves the traditional initial value problem cannot be framed in the usual way. For it presupposes the existence of Cauchy surfaces, and if there are CTCs then no Cauchy surface exists. (A Cauchy surface is a spacelike surface such that every inextendable timelike curve crosses it exactly once. One normally specifies initial conditions by giving the conditions on such a surface.) Nonetheless, if the topological complexities of the manifold are appropriately localized, we can come quite close. Let us call an edgeless spacelike surface $S$ a *quasi-Cauchy* surface if it divides the rest of the manifold into two parts such that
 
 1. every point in the manifold can be connected by a timelike curve to $S$, and
-2. any timelike curve which connects a point in one region to a point in the other region intersects $S$ exactly once.
+1. any timelike curve which connects a point in one region to a point in the other region intersects $S$ exactly once.
 
 It is obvious that a quasi-Cauchy surface must entirely inhabit the normal region of the space-time; if any point $p$ of $S$ is in the time travel region, then any timelike curve which intersects $p$ can be extended to a timelike curve which intersects $S$ near $p$ again. In extreme cases of time travel, a model may have no normal region at all (e.g., Minkowski space-time rolled up like a cylinder in a time-like direction), in which case our usual notions of temporal precedence will not apply. But temporal anomalies like wormholes (and time machines) can be sufficiently localized to permit the existence of quasi-Cauchy surfaces.
 
@@ -214,9 +214,9 @@ Since it is not obvious that one can rid oneself of all constraints in realistic
 **Counterresponse 2.** The constraints imposed by the existence of closed time-like lines are of quite a different character from the constraint imposed by $\varrho = \text{div}(\boldsymbol{E})$. The constraints imposed by $\varrho = \text{div}(\boldsymbol{E})$ on the state on a space-like hypersurface are:
 
 1. local constraints (i.e., to check whether the constraint holds in a region you just need to see whether it holds at each point in the region),
-2. quite independent of the global space-time structure,
-3. quite independent of how the space-like surface in question is embedded in a given space-time, and
-4. very simply and generally stateable.
+1. quite independent of the global space-time structure,
+1. quite independent of how the space-like surface in question is embedded in a given space-time, and
+1. very simply and generally stateable.
 
 On the other hand, the consistency constraints imposed by the existence of closed time-like curves (i) are not local, (ii) are dependent on the global structure of space-time, (iii) depend on the location of the space-like surface in question in a given space-time, and (iv) appear not to be simply stateable other than as the demand that the state on that space-like surface embedded in such and such a way in a given space-time, do not lead to inconsistency. On some views of laws (e.g., David Lewis’ view) this plausibly implies that such constraints, even if they hold, could not possibly be laws. But even if one does not accept such a view of laws, one could claim that the bizarre features of such constraints imply that it is implausible that such constraints hold in our world or in any world remotely like ours.
 
@@ -324,7 +324,7 @@ Similarly, even if all of our consistency conditions can be met, it does not fol
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-travel-phys" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time-travel-phys/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time-travel-phys&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time-travel-phys/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=time-travel-phys" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/time-travel-phys/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=time-travel-phys&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/time-travel-phys/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

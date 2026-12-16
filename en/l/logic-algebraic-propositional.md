@@ -29,8 +29,8 @@ Tarski’s work (1930a, 1930b, 1935, 1936) on the methodology of the deductive s
 Given a logical deduction system $H$ and an arbitrary set of formulas $X$, a formula $a$ is *deducible* in $H$ from $X$ if there is a finite sequence of formulas any one of which belongs to $X$ or is an axiom of $H$ or is obtained from previous formulas in the sequence by one of the inference rules of $H$. Such a sequence is a deduction (or proof) in $H$ of $a$ with premises or hypotheses in $X$. Let $Cn(X)$ be the set of formulas deducible in $H$ from the formulas in $X$ taken as premises or hypothesis. This set is called the set of consequences of $X$ (relative to the logical deduction system $H$). $Cn$ is then an operation that is applied to sets of formulas to obtain new sets of formulas. It has the following properties: For every set of formulas $X$
 
 1. $X \subseteq Cn(X)$
-2. $Cn(Cn(X)) = Cn(X)$
-3. $Cn(X) = \bigcup\{Cn(Y): Y \subseteq X, Y \textrm{ finite}\}$
+1. $Cn(Cn(X)) = Cn(X)$
+1. $Cn(X) = \bigcup\{Cn(Y): Y \subseteq X, Y \textrm{ finite}\}$
 
 The third condition stipulates that $Cn(X)$ is equal to the union of the set of formulas derivable from finite subsets of $X$. Tarski took these properties to define the notion of consequence operation axiomatically. In fact, he added that there is a formula $x$ such that $Cn(\{x\})$ is the set $A$ of all the formulas and that this set must be finite or of the cardinality of the set of the natural numbers. Condition (3) implies the weaker, and important, condition of monotonicity
 
@@ -45,8 +45,8 @@ Given a consequence operation $C$ on a set $A$, a subset $X$ of $A$ is said to b
 A different, but mathematically equivalent, (formal) approach is to consider consequence relations on a set of formulas instead of consequence operations. A(n) (abstract) *consequence relation* on the set of formulas of a formal language is a relation $\vdash$ between sets of formulas and formulas that satisfies the following conditions:
 
 1. if $a \in X$, then $X \vdash a$
-2. if $X \vdash a$ and $X \subseteq Y$, then $Y \vdash a$
-3. if $X \vdash a$ and for every $b \in X, Y \vdash b$, then $Y \vdash a$.
+1. if $X \vdash a$ and $X \subseteq Y$, then $Y \vdash a$
+1. if $X \vdash a$ and for every $b \in X, Y \vdash b$, then $Y \vdash a$.
 
 It is *finitary* if in addition it satisfies
 
@@ -77,14 +77,14 @@ A *propositional language* (a language, for short) $L$ is a set of connectives, 
 Given a language $L$ and a set of propositional variables $V$ (which is disjoint from $L)$, the *formulas* of $L$, or $L$-*formulas*, are defined inductively as follows:
 
 1. Every variable is a formula.
-2. Every 0-ary symbol is a formula.
-3. If $*$ is a connective and $n \gt 0$ is its arity, then for all formulas $\phi_1 ,\ldots ,\phi_n, * \phi_1 \ldots \phi_n$ is also a formula.
+1. Every 0-ary symbol is a formula.
+1. If $*$ is a connective and $n \gt 0$ is its arity, then for all formulas $\phi_1 ,\ldots ,\phi_n, * \phi_1 \ldots \phi_n$ is also a formula.
 
 A *substitution* *σ* for $L$ is a map from the set of variables $V$ to the set of formulas of $L$. It tells us which formula must replace which variable when we perform the substitution. If $p$ is a variable, then $\sigma(p)$ denotes the formula that the substitution *σ* assigns to $p$. The result of applying a substitution *σ* to a formula *φ* is the formula $\mathbf{\sigma}(\phi)$ obtained from *φ* by simultaneously replacing the variables in *φ*, say $p_1 , \ldots ,p_k$, by, respectively, the formulas $\sigma(p_1), \ldots ,\sigma(p_k)$. In this way, a substitution *σ* gives a unique map $\mathbf{\sigma}$ from the set of formulas to itself that satisfies
 
 1. $\mathbf{\sigma}(p) = \sigma(p)$, for every variable $p$,
-2. $\mathbf{\sigma}(\dagger) = \dagger$, for every 0-ary connective $\dagger$,
-3. $\mathbf{\sigma}(* \phi_1 \ldots \phi_n) = * \mathbf{\sigma}(\phi_1)\ldots \mathbf{\sigma}(\phi_n)$, for every connective $*$ of arity $n \gt 0$ and formulas $\phi_1 , \ldots ,\phi_n$.
+1. $\mathbf{\sigma}(\dagger) = \dagger$, for every 0-ary connective $\dagger$,
+1. $\mathbf{\sigma}(* \phi_1 \ldots \phi_n) = * \mathbf{\sigma}(\phi_1)\ldots \mathbf{\sigma}(\phi_n)$, for every connective $*$ of arity $n \gt 0$ and formulas $\phi_1 , \ldots ,\phi_n$.
 
 A formula *ψ* is a *substitution instance* of a formula *φ* if there is a substitution *σ* such that when applied to *φ* gives *ψ*, that is, if $\mathbf{\sigma}(\phi) = \psi$.
 
@@ -271,9 +271,9 @@ For more information, see the entry on [linear logic](../l/logic-linear.md).
 The language we consider is the set $\{\wedge , \vee , \rightarrow , \neg \}$, where $\wedge , \vee , \rightarrow$ are binary connectives and $\neg$ a unary connective. A Hilbert style axiomatization for $\mathbf{R}$ can be given by the rules of Intuitionistic Linear Logic without exponentials and the axioms L2, L3, L7-L12 of this logic together with the axioms
 
 1. $(\phi \rightarrow(\phi \rightarrow \psi)) \rightarrow(\phi \rightarrow \psi)$
-2. $(\phi \rightarrow \neg \psi) \rightarrow(\psi \rightarrow \neg \psi)$
-3. $(\phi \wedge(\psi \vee \delta)) \rightarrow((\phi \wedge \psi) \vee \phi \wedge \delta))$
-4. $\neg \neg \phi \rightarrow \phi$
+1. $(\phi \rightarrow \neg \psi) \rightarrow(\psi \rightarrow \neg \psi)$
+1. $(\phi \wedge(\psi \vee \delta)) \rightarrow((\phi \wedge \psi) \vee \phi \wedge \delta))$
+1. $\neg \neg \phi \rightarrow \phi$
 
 For more information, see the entry on [relevance logic](../l/logic-relevance.md).
 
@@ -296,8 +296,8 @@ A way to introduce algebras is as the models of some algebraic first-order langu
 A *valuation* on an $L$-algebra $\mathbf{A}$ is a map $v$ from the set of variables into its carrier $A$. Algebras together with valuations are used to interpret in a compositional way the formulas of $L$, assuming that a connective $*$ of $L$ is interpreted in an $L$-algebra $\mathbf{A}$ by the function $* ^{\mathbf{A}}$. Let $\mathbf{A}$ be an algebra of type $L$ and $v$ a valuation on $\mathbf{A}$. The value of a compound formula $* \phi_1 \ldots \phi_n$ is computed by applying the function $* ^{\mathbf{A}}$ that interprets $*$ in $\mathbf{A}$ to the previously computed values $\boldsymbol{v}(\phi_1), \ldots,\boldsymbol{v}(\phi_n)$ of the formulas $\phi_1,\ldots,\phi_n$. Precisely speaking, the value $\boldsymbol{v}(\phi)$ of a formula *φ* is defined inductively as follows:
 
 1. $\boldsymbol{v}(p) = v(p)$, for each variable $p$,
-2. $\boldsymbol{v}(\dagger) = \dagger^{\mathbf{A}}$, if $\dagger$ is a 0-ary connective
-3. $\boldsymbol{v}(* \phi_1 \ldots \phi_n) = * ^{\mathbf{A} }(\boldsymbol{v}(\phi_1), \ldots ,\boldsymbol{v}(\phi_n))$, if $*$ is a $n$-ary $(n \gt 0)$ connective.
+1. $\boldsymbol{v}(\dagger) = \dagger^{\mathbf{A}}$, if $\dagger$ is a 0-ary connective
+1. $\boldsymbol{v}(* \phi_1 \ldots \phi_n) = * ^{\mathbf{A} }(\boldsymbol{v}(\phi_1), \ldots ,\boldsymbol{v}(\phi_n))$, if $*$ is a $n$-ary $(n \gt 0)$ connective.
 
 Note that in this way we have obtained a map $\boldsymbol{v}$ from the set of $L$-formulas to the carrier of $\mathbf{A}$. It is important to notice that the value of a formula under a valuation depends only on the propositional variables that actually appear in the formula. Accordingly, if *φ* is a formula, then we use the notation $\phi(p_1 , \ldots ,p_n)$ to indicate that the variables that appear in *φ* are in the list $p_1 , \ldots ,p_n$, and given elements $a_1 , \ldots ,a_n$ of an algebra $\mathbf{A}$ we refer by $\phi^{\mathbf{A} }[a_1 , \ldots ,a_n]$ to the value of $\phi(p_1 , \ldots ,p_n)$ under any valuation $v$ on $\mathbf{A}$ such that $v(p_1) = a_1 , \ldots ,v(p_n) = a_n$.
 
@@ -314,14 +314,14 @@ $$ \textrm{if } a_1\theta b_1 , \ldots ,a_n \theta b_1, \textrm{ then } *^{\math
 Given a congruence *θ* of $\mathbf{A}$ we can reduce the algebra by identifying the elements which are related by *θ*. The algebra obtained is the *quotient algebra* of $\mathbf{A}$ modulo *θ*. It is denoted by $\mathbf{A}/\theta$, its carrier is the set $A/\theta$ of equivalence classes $[a]$ of the elements $a$ of $A$ modulo the equivalence relation *θ*, and the operations are defined as follows:
 
 1. $\dagger^{\mathbf{A}/\theta} = [\dagger^{\mathbf{A}}]$, for every 0-ary connective $\dagger$,
-2. $* ^{\mathbf{A}/\theta}([a_1], \ldots, [a_n]) = [* ^{\mathbf{A} }(a_1 ,\ldots ,a_n)]$, for every connective $*$ whose arity is $n$ and $n \gt 0$.
+1. $* ^{\mathbf{A}/\theta}([a_1], \ldots, [a_n]) = [* ^{\mathbf{A} }(a_1 ,\ldots ,a_n)]$, for every connective $*$ whose arity is $n$ and $n \gt 0$.
 
 The compatibility property ensures that the definition is sound.
 
 Let $\mathbf{A}$ and $\mathbf{B}$ be $L$-algebras. A *homomorphism* $h$ from $\mathbf{A}$ to $\mathbf{B}$ is a map $h$ from $A$ to $B$ such that for every 0-ary symbol $\dagger \in L$ and every $n$-ary connective $* \in L$
 
 1. $h(\dagger^{\mathbf{A} }) = \dagger^{\mathbf{B}}$
-2. $h(* ^{\mathbf{A} }(a_1 ,\ldots ,a_n)) = * ^{\mathbf{B} }(h(b_1),\ldots ,h(b_n))$, for all $a_1 , \ldots ,a_n \in A$.
+1. $h(* ^{\mathbf{A} }(a_1 ,\ldots ,a_n)) = * ^{\mathbf{B} }(h(b_1),\ldots ,h(b_n))$, for all $a_1 , \ldots ,a_n \in A$.
 
 We say that $\mathbf{B}$ is a *homomorphic image* of $\mathbf{A}$ if there is a homomorphism from $\mathbf{A}$ to $\mathbf{B}$ which is an onto map from $A$ to $B$. An homomorphism from $\mathbf{A}$ to $\mathbf{B}$ is an *isomorphism* if it is a one-to-one and onto map from $A$ to $B$. If an isomorphism from $\mathbf{A}$ to $\mathbf{B}$ exists, we say that $\mathbf{A}$ and $\mathbf{B}$ are *isomorphic* and that $\mathbf{B}$ is an *isomorphic image* (or a copy) of $\mathbf{A}$.
 
@@ -372,8 +372,8 @@ $\Gamma \vdash_{\mathbf{R} } \phi\;\textrm{ iff }\;$ for every $\mathbf{A} \in \
 The common pattern in the examples above is that the algebraic semantics is given by
 
 1. a class of algebras $\mathbf{K}$,
-2. in each algebra in $\mathbf{K}$ a set of designated elements that plays the role $1^{\mathbf{A}}$ (more precisely the set $\{1^{\mathbf{A} }\})$ plays in the cases of classical and intuitionistic logic, and
-3. this set of designated elements is definable (in the same manner on every algebra) by an equation in the sense that it is the set of elements of the algebra that satisfy the equation (i.e., its solutions). For **BA** and **HA** the equation is $p \approx \top$. For $\mathbf{Ral}$ it is $p \rightarrow(p \wedge p) \approx p \rightarrow p$, and for $\mathbf{IL_0}$ it is $1 \wedge p \approx 1$.
+1. in each algebra in $\mathbf{K}$ a set of designated elements that plays the role $1^{\mathbf{A}}$ (more precisely the set $\{1^{\mathbf{A} }\})$ plays in the cases of classical and intuitionistic logic, and
+1. this set of designated elements is definable (in the same manner on every algebra) by an equation in the sense that it is the set of elements of the algebra that satisfy the equation (i.e., its solutions). For **BA** and **HA** the equation is $p \approx \top$. For $\mathbf{Ral}$ it is $p \rightarrow(p \wedge p) \approx p \rightarrow p$, and for $\mathbf{IL_0}$ it is $1 \wedge p \approx 1$.
 
 The main point in Blok and Pigozzi’s concept of algebraic semantics comes from the realization, mentioned in (3) above, that the set of designated elements considered in the algebraic semantics of known logics is in fact the set of solutions of an equation, and that what practice forced researchers to look for when they tried to obtain algebraic semantics for new logics was in fact, although not explicitly formulated in these terms, an equational way to define uniformly in every algebra a set of designated elements in order to obtain an algebraic soundness and completeness theorem.
 
@@ -456,10 +456,10 @@ The Lindenbaum-Tarski method can be outlined as follows. To prove that a class o
 Let $\mathbf{L}$ be one of the logics discussed in the examples in Section 5. Let $\mathbf{K}$ be the corresponding class of algebras we considered there and let $\delta(p) \approx \varepsilon(p)$ be the equation in one variable involved in the soundness and completeness theorem. To prove the completeness theorem one proceeds as follows. Given any set of formulas *Γ*:
 
 1. The theory $C_{\mathbf{L} }(\Gamma) = \{\phi : \Gamma \vdash_{\mathbf{L} } \phi \}$ of *Γ*, which we denote by $T$, is considered and the binary relation $\theta(T)$ on the set of formulas is defined using the formula $p \leftrightarrow q$ as follows: $$\langle \phi , \psi \rangle \in \theta(T) \;\textrm{ iff }\; \phi \leftrightarrow \psi \in T.$$
-2. It is shown that $\theta(T)$ is a congruence relation on $\mathbf{Fm}_L$. The set $[\phi]$ of the formulas related to the formula *φ* by $\theta(T)$ is called the equivalence class of *φ*.
-3. A new matrix $\langle \mathbf{Fm}/\theta(T), T/\theta(T) \rangle$ is obtained by identifying the formulas related by $\theta(T)$, that is, $\mathbf{Fm}/\theta(T)$ is the quotient algebra of $\mathbf{Fm}$ modulo $\theta(T)$ and $T/\theta(T)$ is the set of equivalence classes of the elements of $T$. Recall that the algebraic operations of the quotient algebra are defined by: $$* ^{\mathbf{Fm}/\theta(T) }([\phi_1],\ldots ,[\phi_n]) = [* \phi_1 \ldots \phi_n ] \;\;\; \text{and} \;\;\; \dagger^{\mathbf{Fm}/\theta(T) } = [\dagger]$$
-4. It is shown that $\theta(T)$ is a relation compatible with $T$, i.e., that if $\langle \phi , \psi \rangle \in \theta(T)$ and $\phi \in T$, then $\psi \in T$. This implies that $$\phi \in T \;\textrm{ iff }\; [\phi] \subseteq T \;\textrm{ iff }\; [\phi] \in T/\theta(T).$$
-5. It is proved that the matrix $\langle \mathbf{Fm}/\theta(T), T/\theta(T) \rangle$ is reduced, that $\mathbf{Fm}/\theta(T)$ belongs to $\mathbf{K}$ and that $T/\theta(T)$ is the set of elements of $\mathbf{Fm}/\theta(T)$ that satisfy the equation $\delta(p) \approx \varepsilon(p)$ in $\mathbf{Fm}/\theta(T)$.
+1. It is shown that $\theta(T)$ is a congruence relation on $\mathbf{Fm}_L$. The set $[\phi]$ of the formulas related to the formula *φ* by $\theta(T)$ is called the equivalence class of *φ*.
+1. A new matrix $\langle \mathbf{Fm}/\theta(T), T/\theta(T) \rangle$ is obtained by identifying the formulas related by $\theta(T)$, that is, $\mathbf{Fm}/\theta(T)$ is the quotient algebra of $\mathbf{Fm}$ modulo $\theta(T)$ and $T/\theta(T)$ is the set of equivalence classes of the elements of $T$. Recall that the algebraic operations of the quotient algebra are defined by: $$* ^{\mathbf{Fm}/\theta(T) }([\phi_1],\ldots ,[\phi_n]) = [* \phi_1 \ldots \phi_n ] \;\;\; \text{and} \;\;\; \dagger^{\mathbf{Fm}/\theta(T) } = [\dagger]$$
+1. It is shown that $\theta(T)$ is a relation compatible with $T$, i.e., that if $\langle \phi , \psi \rangle \in \theta(T)$ and $\phi \in T$, then $\psi \in T$. This implies that $$\phi \in T \;\textrm{ iff }\; [\phi] \subseteq T \;\textrm{ iff }\; [\phi] \in T/\theta(T).$$
+1. It is proved that the matrix $\langle \mathbf{Fm}/\theta(T), T/\theta(T) \rangle$ is reduced, that $\mathbf{Fm}/\theta(T)$ belongs to $\mathbf{K}$ and that $T/\theta(T)$ is the set of elements of $\mathbf{Fm}/\theta(T)$ that satisfy the equation $\delta(p) \approx \varepsilon(p)$ in $\mathbf{Fm}/\theta(T)$.
 
 The proof of the completeness theorem then proceeds as follows. (4) and (5) imply that for every formula $\psi , \Gamma \vdash_{\mathbf{L} } \psi$ if and only if $[\psi]$ satisfies the equation $\delta(p) \approx \varepsilon(p)$ in the algebra $\mathbf{Fm}/\theta(T)$. Thus, considering the valuation $id$ mapping every variable $p$ to its equivalence class $[p]$, whose extension $\boldsymbol{id}$ to the set of all formulas is such that $\boldsymbol{id}(\phi) = [\phi]$ for every formula *φ*, we have for every formula *ψ*,
 
@@ -472,8 +472,8 @@ The Lindenbaum-Tarski method, when successful, shows that the class of algebras 
 Let us make some remarks on the Lindenbaum-Tarski method just described. The first is important for the generalizations leading to the classes of algebras associated with a logic. The others, to obtain the conditions in the definition of the concept of algebraizable logic.
 
 1. Conditions (4) and (5) imply that $\theta(T)$ is in fact the Leibniz congruence of $\langle \mathbf{Fm}_L, T \rangle$.
-2. When the Lindenbaum-Tarski method succeeds, it usually holds that in every algebra $\mathbf{A} \in \mathbf{K}$, the relation defined by the equation $$\delta(p \leftrightarrow q) \approx \varepsilon(p \leftrightarrow q),$$ which is the result of replacing in $\delta(p) \approx \varepsilon(p)$ the letter $p$ by the formula $p \leftrightarrow q$ that defines the congruence relation of a theory, is the identity relation on $A$.
-3. For every formula *φ*, the formulas $\delta(p/\phi) \leftrightarrow \varepsilon(p/\phi)$ and *φ* are interderivable in $\mathbf{L}$ (i.e., $\phi \vdash_{\mathbf{L} } \delta(p/\phi) \leftrightarrow \varepsilon(p/\phi)$ and $\delta(p/\phi) \leftrightarrow \varepsilon(p/\phi) \vdash_{\mathbf{L} } \phi)$.
+1. When the Lindenbaum-Tarski method succeeds, it usually holds that in every algebra $\mathbf{A} \in \mathbf{K}$, the relation defined by the equation $$\delta(p \leftrightarrow q) \approx \varepsilon(p \leftrightarrow q),$$ which is the result of replacing in $\delta(p) \approx \varepsilon(p)$ the letter $p$ by the formula $p \leftrightarrow q$ that defines the congruence relation of a theory, is the identity relation on $A$.
+1. For every formula *φ*, the formulas $\delta(p/\phi) \leftrightarrow \varepsilon(p/\phi)$ and *φ* are interderivable in $\mathbf{L}$ (i.e., $\phi \vdash_{\mathbf{L} } \delta(p/\phi) \leftrightarrow \varepsilon(p/\phi)$ and $\delta(p/\phi) \leftrightarrow \varepsilon(p/\phi) \vdash_{\mathbf{L} } \phi)$.
 
 The concept of algebraizable logic introduced by Blok and Pigozzi, which we will discuss in Section 9, can be described roughly by saying that a logic $\mathbf{L}$ is algebraizable if it has an algebraic semantics $(\mathbf{K}, \textit{Eq})$ such that (1) $\mathbf{K}$ is included in the natural class of algebras $\mathbf{Alg}^*\mathbf{L}$ associated with $\mathbf{L}$ and (2) the fact that $(\mathbf{K}, \textit{Eq})$ is an algebraic semantics can be proved by using the Lindenbaum-Tarski method slightly generalized.
 
@@ -526,17 +526,17 @@ $$\{\langle a, b \rangle : a, b \in A \textrm{ and } \mathbf{A} \vDash \textit{E
 The formal definition of algebraizable logic is as follows. A logic $\mathbf{L}$ is *algebraizable* if there is a class of algebras $\mathbf{K}$, a set of equations $\textit{Eq}(p)$ in one variable and a set of formulas $\Delta(p, q)$ in two variables such that
 
 1. $\mathbf{K}$ is an $\textit{Eq}$-algebraic semantics for $\mathbf{L}$, namely $\Gamma \vdash_{\mathbf{L} } \phi\;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}[\Gamma] \subseteq \textrm{Eq}(\mathbf{A})$, then $\boldsymbol{v}(\phi) \in \textrm{Eq}(\mathbf{A})$.
-2. For every $\mathbf{A} \in \mathbf{K}$, the relation defined by the set of equations in two variables $\textit{Eq}(\Delta(p, q))$ is the identity relation on $A$.
+1. For every $\mathbf{A} \in \mathbf{K}$, the relation defined by the set of equations in two variables $\textit{Eq}(\Delta(p, q))$ is the identity relation on $A$.
 
 A class of algebras $\mathbf{K}$ for which there are sets $\textit{Eq}(p)$ and $\Delta(p, q)$ with these two properties is said to be an *equivalent algebraic semantics* for $\mathbf{L}$. The set of formulas $\Delta$ is called a *set of equivalence formulas* and the set of equations $\textit{Eq}$ a *set of defining equations*.
 
 The conditions of the definition imply:
 
 1. $p$ is inter-derivable in $\mathbf{L}$ with the set of formulas $\Delta(\textit{Eq})$, that is $$\Delta(\textit{Eq}) \vdash_{\mathbf{L} } p \textrm{ and } p \vdash_{\mathbf{L} } \Delta(\textit{Eq}).$$
-2. For every $\mathbf{L}$-theory $T$, the Leibniz congruence of $\langle \mathbf{Fm}_L, T\rangle$ is the relation defined by $\Delta(p, q)$, namely $$\langle \phi , \psi \rangle \in \mathbf{\Omega}_{\mathbf{Fm} }(T)\;\textrm{ iff }\;\Delta(p/\phi , q/\psi) \subseteq T.$$
-3. If $\Delta$ and $\Delta '$ are two sets of equivalence formulas, $\Delta \vdash_{\mathbf{L} } \Delta '$ and $\Delta ' \vdash_{\mathbf{L} } \Delta$. Similarly, if $\textit{Eq}(p)$ and $\textit{Eq}'(p)$ are two sets of defining equations, for every algebra $\mathbf{A} \in \mathbf{K}, \textit{Eq}(\mathbf{A}) = \textit{Eq}'(\mathbf{A})$.
-4. The class of algebras $\mathbf{Alg}^*\mathbf{L}$ also satisfies conditions (1) and (2), and hence it is an equivalent algebraic semantics for $\mathbf{L}$. Moreover, it is an SP-class and includes every other class of algebras that is an equivalent algebraic semantics for $\mathbf{L}$. Accordingly, it is called *the greatest equivalent algebraic semantics* of $\mathbf{L}$.
-5. For every $\mathbf{A} \in \mathbf{Alg}^*\mathbf{L}$ there is exactly one $\mathbf{L}$-filter $F$ such that the matrix $\langle \mathbf{A}, F\rangle$ is reduced, and this filter is the set $\textit{Eq}(\mathbf{A})$. Or, to put it in other terms, the class of reduced matrix models of $\mathbf{L}$ is $\{\langle \mathbf{A}, \textit{Eq}(\mathbf{A}) \rangle : \mathbf{A} \in \mathbf{Alg}^*\mathbf{L}\}$.
+1. For every $\mathbf{L}$-theory $T$, the Leibniz congruence of $\langle \mathbf{Fm}_L, T\rangle$ is the relation defined by $\Delta(p, q)$, namely $$\langle \phi , \psi \rangle \in \mathbf{\Omega}_{\mathbf{Fm} }(T)\;\textrm{ iff }\;\Delta(p/\phi , q/\psi) \subseteq T.$$
+1. If $\Delta$ and $\Delta '$ are two sets of equivalence formulas, $\Delta \vdash_{\mathbf{L} } \Delta '$ and $\Delta ' \vdash_{\mathbf{L} } \Delta$. Similarly, if $\textit{Eq}(p)$ and $\textit{Eq}'(p)$ are two sets of defining equations, for every algebra $\mathbf{A} \in \mathbf{K}, \textit{Eq}(\mathbf{A}) = \textit{Eq}'(\mathbf{A})$.
+1. The class of algebras $\mathbf{Alg}^*\mathbf{L}$ also satisfies conditions (1) and (2), and hence it is an equivalent algebraic semantics for $\mathbf{L}$. Moreover, it is an SP-class and includes every other class of algebras that is an equivalent algebraic semantics for $\mathbf{L}$. Accordingly, it is called *the greatest equivalent algebraic semantics* of $\mathbf{L}$.
+1. For every $\mathbf{A} \in \mathbf{Alg}^*\mathbf{L}$ there is exactly one $\mathbf{L}$-filter $F$ such that the matrix $\langle \mathbf{A}, F\rangle$ is reduced, and this filter is the set $\textit{Eq}(\mathbf{A})$. Or, to put it in other terms, the class of reduced matrix models of $\mathbf{L}$ is $\{\langle \mathbf{A}, \textit{Eq}(\mathbf{A}) \rangle : \mathbf{A} \in \mathbf{Alg}^*\mathbf{L}\}$.
 
 Blok and Pigozzi’s definition of algebraizable logic in Blok & Pigozzi 1989 was given only for finitary logics and, moreover, they imposed that the sets of defining equations and of equivalence formulas should be finite. Today we say that an algebraizable logic is *finitely algebraizable* if the sets of equivalence formulas $\Delta$ and of defining equations $\textit{Eq}$ can both be taken finite. And we say that a logic is Blok-Pigozzi algebraizable (BP-algebraizable) if it is finitary and finitely algebraizable.
 
@@ -679,8 +679,8 @@ The class of protoalgebraic logics turned out to be the class of logics for whic
 An important characterization of protoalgebraic logics is via the behavior of the Leibniz operator. The following conditions are equivalent:
 
 1. $\mathbf{L}$ is protoalgebraic.
-2. The Leibniz operator $\mathbf{\Omega}_{\mathbf{Fm}_L}$ is monotone on the set of $\mathbf{L}$-theories with respect to the inclusion relation, that is, if $T \subseteq T'$ are $\mathbf{L}$-theories, then $\mathbf{\Omega}_{\mathbf{Fm}_L }(T) \subseteq \mathbf{\Omega}_{\mathbf{Fm}_L }(T')$.
-3. For every algebra $\mathbf{A}$, the Leibniz operator $\mathbf{\Omega}_{\mathbf{A}}$ is monotone on the set of $\mathbf{L}$-filters of $\mathbf{A}$ with respect to the inclusion relation.
+1. The Leibniz operator $\mathbf{\Omega}_{\mathbf{Fm}_L}$ is monotone on the set of $\mathbf{L}$-theories with respect to the inclusion relation, that is, if $T \subseteq T'$ are $\mathbf{L}$-theories, then $\mathbf{\Omega}_{\mathbf{Fm}_L }(T) \subseteq \mathbf{\Omega}_{\mathbf{Fm}_L }(T')$.
+1. For every algebra $\mathbf{A}$, the Leibniz operator $\mathbf{\Omega}_{\mathbf{A}}$ is monotone on the set of $\mathbf{L}$-filters of $\mathbf{A}$ with respect to the inclusion relation.
 
 Due to the monotonicity property of the Leibniz operator, for every protoalgebraic logic $\mathbf{L}$ the class of algebras $\mathbf{Alg}^*\mathbf{L}$ is closed under subdirect products and therefore it is equal to $\mathbf{Alg}\mathbf{L}$. Hence, for protoalgebraic logics the two ways we encountered to associate a class of algebras with a logic produce, as we already mentioned, the same result.
 
@@ -807,9 +807,9 @@ The generalized matrices of the form $\langle \mathbf{A}, \textrm{Fi}_{\mathbf{L
 Let $\mathbf{L}$ be a logic system.
 
 1. $\mathbf{L}$ is protoalgebraic if and only if for every full g-model $\langle \mathbf{A}, \mathcal{C} \rangle$ there exists an $\mathbf{L}$-filter $F$ of $\mathbf{A}$ such that $\mathcal{C} = \{G \in \textrm{Fi}_{\mathbf{L} }\mathbf{A}: F \subseteq G\}$.
-2. If $\mathbf{L}$ is finitary, $\mathbf{L}$ is finitely algebraizable if and only if for every algebra $\mathbf{A}$ and every $\mathbf{L}$-filter $F$ of $\mathbf{A}$, the generalized matrix $\langle \mathbf{A}, \{G \in \textrm{Fi}_{\mathbf{L} }\mathbf{A}: F \subseteq G\} \rangle$ is a full g-model and $\mathbf{Alg}\mathbf{L}$ is a quasivariety.
-3. The class $\mathbf{Alg}\mathbf{L}$ is both the class of algebras of the reduced generalized matrix models of $\mathbf{L}$ and the class $\{\mathbf{A}: \langle \mathbf{A}, \textrm{Fi}_{\mathbf{L} }\mathbf{A} \rangle$ is reduced$\}$.
-4. For every algebra $\mathbf{A}$ there is an isomorphism between the family of closed-set systems $\mathcal{C}$ on $A$ such that $\langle\mathbf{A}, \mathcal{C}\rangle$ is a full g-model of $\mathbf{L}$ and the family of congruences *θ* of $\mathbf{A}$ such that $\mathbf{A}/\theta \in \mathbf{Alg}\mathbf{L}$. The isomorphism is given by the Tarski operator that sends a generalized matrix to its Tarski congruence.
+1. If $\mathbf{L}$ is finitary, $\mathbf{L}$ is finitely algebraizable if and only if for every algebra $\mathbf{A}$ and every $\mathbf{L}$-filter $F$ of $\mathbf{A}$, the generalized matrix $\langle \mathbf{A}, \{G \in \textrm{Fi}_{\mathbf{L} }\mathbf{A}: F \subseteq G\} \rangle$ is a full g-model and $\mathbf{Alg}\mathbf{L}$ is a quasivariety.
+1. The class $\mathbf{Alg}\mathbf{L}$ is both the class of algebras of the reduced generalized matrix models of $\mathbf{L}$ and the class $\{\mathbf{A}: \langle \mathbf{A}, \textrm{Fi}_{\mathbf{L} }\mathbf{A} \rangle$ is reduced$\}$.
+1. For every algebra $\mathbf{A}$ there is an isomorphism between the family of closed-set systems $\mathcal{C}$ on $A$ such that $\langle\mathbf{A}, \mathcal{C}\rangle$ is a full g-model of $\mathbf{L}$ and the family of congruences *θ* of $\mathbf{A}$ such that $\mathbf{A}/\theta \in \mathbf{Alg}\mathbf{L}$. The isomorphism is given by the Tarski operator that sends a generalized matrix to its Tarski congruence.
 
 The isomorphism theorem (4) above is a generalization of the isomorphism theorems we encountered earlier for algebraizable logics. What is interesting here is that the theorem holds for every logic system. Using (2) above, theorem (4) entails the isomorphism theorem for finitary and finitely algebraizable logics. Thus theorem (4) can be seen as the most general formulation of the mathematical logical phenomena that underlies the isomorphism theorems between the congruences of the algebras in a certain class and some kind of subsets of them we mentioned in Section 9.
 
@@ -857,7 +857,7 @@ Examples of fully Fregean logics are classical and intuitionistic logic an also 
 
 We address the reader to Chapter 7 of Font 2016a for an introduction to the main facts of the Frege hierarchy and for examples of logic systems in the families of the Frege hierarchy. A discussion of the Frege and Leibniz hierarchies related to assertional logics can be found in Albuquerque et al. 2018 where also several examples of logic systems are discussed and classified.
 
-![A diagram of three levels level 1: 'fully Fregean' with arrows pointing to level 2 objects: 'Fregean logics' and 'fully selfextensional'; both of these have arrows pointing to level 1 object 'selfextensional' ](../assets/logic-algebraic-propositional/frege-hierarchy.svg)
+![A diagram of three levels level 1: 'fully Fregean' with arrows pointing to level 2 objects: 'Fregean logics' and 'fully selfextensional'; both of these have arrows pointing to level 1 object 'selfextensional'](../assets/logic-algebraic-propositional/frege-hierarchy.svg)
 
 *Figure.* The Frege Hierarchy
 
@@ -877,7 +877,7 @@ Another recent line of research that extends the framework described in this ent
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-algebraic-propositional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-algebraic-propositional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-algebraic-propositional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-algebraic-propositional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-algebraic-propositional" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-algebraic-propositional/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-algebraic-propositional&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-algebraic-propositional/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

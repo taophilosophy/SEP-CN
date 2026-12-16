@@ -66,13 +66,13 @@ See paragraph above Figure 8.1 for an explanation.
 This and Figure S2 are similar. For this figure parts include
 
 1. A long horizontal arrow pointing right and labelled “time(ordinary, clock)”, on the time line are two points marked below with $t_1$ and $t_2$. Below that is a left-right arrow labelled to the right with “*T* = duration of sensory stimulus”. Below that is another left-right arrow labelled below with “event (=*N*)” and to the right with “*R* = duration of event perceived or represented”.
-2. Above the time arrow is a large grey rectangle with a horizontal left-right arrow and labelled “*S* = phenomenal duration of experience *E*”. An arrow goes from the $t_1$ point to the lower left-hand corner of the rectangle. Another arrow goes from the $t_2$ point to the lower right-hand corner of the rectangle.
-3. The upper left-hand corner of the rectangle is marked with $t_{1}^*$ and the upper right-hand corner with $t_{2}^*$. A bracket above connects $t_{1}^*$ and $t_{2}^*$ and above that is the label “*O* = objective duration of experience *E*”
+1. Above the time arrow is a large grey rectangle with a horizontal left-right arrow and labelled “*S* = phenomenal duration of experience *E*”. An arrow goes from the $t_1$ point to the lower left-hand corner of the rectangle. Another arrow goes from the $t_2$ point to the lower right-hand corner of the rectangle.
+1. The upper left-hand corner of the rectangle is marked with $t_{1}^*$ and the upper right-hand corner with $t_{2}^*$. A bracket above connects $t_{1}^*$ and $t_{2}^*$ and above that is the label “*O* = objective duration of experience *E*”
 
 ### Figure S2 description
 
 This and Figure S1 are similar. For this figure parts include
 
 1. A long horizontal arrow pointing right and not labelled (but we'll call it the time line) on the time line are two points marked below with $t_1$ and $t_2$. Below that is a left-right arrow labelled to the right with “*T* = duration of sensory stimulus”. Below that is another left-right arrow labelled below with “event (=*N*)” and to the right with “*R* = duration of event perceived or represented”.
-2. Above the time line, instead of the rectangle and arrows of Figure S1, are 13 parallel vertical lines with arrowheads at the top and bottom of each line. On the left these arrows are bracketed with a label of “*S* = phenomenal duration of experience *E*”.
-3. The upper left-hand corner of the block of arrows is marked with $t_{1}^*$ and the upper right-hand corner with $t_{2}^*$. A bracket above connects $t_{1}^*$ and $t_{2}^*$ and above that is the label “*O* = objective duration of *experiencing* of *E*” (note the wording is slightly different from the same area in Figure S2).
+1. Above the time line, instead of the rectangle and arrows of Figure S1, are 13 parallel vertical lines with arrowheads at the top and bottom of each line. On the left these arrows are bracketed with a label of “*S* = phenomenal duration of experience *E*”.
+1. The upper left-hand corner of the block of arrows is marked with $t_{1}^*$ and the upper right-hand corner with $t_{2}^*$. A bracket above connects $t_{1}^*$ and $t_{2}^*$ and above that is the label “*O* = objective duration of *experiencing* of *E*” (note the wording is slightly different from the same area in Figure S2).

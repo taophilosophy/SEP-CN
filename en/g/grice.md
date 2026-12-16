@@ -17,7 +17,7 @@ This distinction between meaning and use has found many applications in philosop
 Grice and Strawson begin their article with a dissection of the various ways one can reject a dichotomy and conclude that Quine’s rejection of the analytic/synthetic distinction is one of the more extreme cases: “He declares, or seems to declare, not merely that the distinction is useless or inadequately clarified, but that it is altogether illusory, that the belief in its existence is a philosophical mistake” (Grice & Strawson, 142). They deploy a number of arguments against Quine’s position. But the two main ones involve the distinction between an utterance meaning something and not meaning anything, and between the kind of revision of belief that merely recognize a previous belief as false and the kind which involves a change of concept, and hence a change in the meaning of a word. These can both be illustrated with their pair of example sentences:
 
 1. My neighbor’s three year old child understands Russell’s theory of types.
-2. My neighbor’s three year old child is an adult.
+1. My neighbor’s three year old child is an adult.
 
 They claim that it is not difficult to understand what someone would mean by uttering (1), and it is fairly clear what it would take to persuade someone that (1) is not false, as seems initially evident. But in the case of (2), they argue, in effect, that with further investigation one would either conclude that the speaker was using familiar words to express new concepts, or else would conclude that nothing at all was being said.
 
@@ -36,7 +36,7 @@ A key component of analysis of implicature is the Cooperative Principle: “Make
 Perhaps the first thing to note is that conversational maxims often come into conflict. One party to the conversation may be caught between saying something less informative than is desired (violating Quantity) and saying something for which there is insufficient evidence (violating Quality). One example of the application of these principles given by Grice is the following exchange between A and B:
 
 1. I’m low on gas.
-2. There is a station around the corner on Main St.
+1. There is a station around the corner on Main St.
 
 In this situation the sentence *B* uttered does not logically imply that the station is open. However, the remark is irrelevant unless the station is open, so *A* can infer from the combination of Manner and Quality that *B* believes he has good evidence that the station is open. Thus *B*’s utterance conversationally implicates that the station is open. One characteristic of conversational implicatures is that they can be cancelled. Thus if *B* adds to his remark above, “but I don’t know whether it is open” then there is no conversational implicature that the station is open. This contrasts with logical or semantic implications which cannot be cancelled without contradiction.
 
@@ -65,8 +65,8 @@ Grice offers analyses of speaker meaning (the act of meaning something on a part
 The 1957 article begins with a series of sample statements that lead to the distinction between natural and non-natural meaning. The discussion is an excellent example of an analysis in the style of mid-twentieth century Oxford Ordinary Language philosophy (see Section 8). The point is to raise the question of what distinguishes the two cases. To introduce Grice’s answer, imagine you are stopped at night at an intersection when the driver in an oncoming car flashes her lights. You reason as follows: “Why is she doing that? Oh, she must intend me to believe that my lights are not on. If she has that intention, it must be that my lights are not on. So, they are not.” To summarize, The driver flashes her lights intending:
 
 > 1. that you believe that your lights are not on;
-> 2. that you recognize her intention (1);
-> 3. that this recognition be part of your reason for believing that your lights are not on.
+> 1. that you recognize her intention (1);
+> 1. that this recognition be part of your reason for believing that your lights are not on.
 
 As Stephen Schiffer notes (Schiffer 1972, 11)[^schiffer-1972], this ‘reason for believing’ formulation is essentially the restatement Strawson offers in “Intention and Convention in Speech Acts” (Strawson 1964)[^strawson-1964]. Grice motivates the “reason for believing” requirement by asking us to reflect on examples. He asks us, for example, to imagine Herold presenting Salome with the head of John The Baptist. Grice comments, “Herod intended to make Salome believe that St. John the Baptist was dead and no doubt also intended Salome to recognize that he intended her to believe that St. John the Baptist was dead.” But he takes it to be clear on reflection that Herod did not mean that he was dead because his intended reason for Salome’s believing that John The Baptist was dead was that she could see his severed head, not that Herod intended her to believe that.
 
@@ -83,9 +83,9 @@ There are three problems with this analysis.
 The following example (adapted from Schiffer 1972)[^schiffer-1972] begins the series. Alice is singing and playing the piano alone in her home when Bob enters the room. She wants Bob to leave, but she does not want to explicitly tell him to leave, so she adopts the following plan. She sings “Moon Over Miami” in a raucous voice, which she knows Bob finds annoying. She sings with the following intentions:
 
 1. Bob should leave;
-2. Bob should recognize her intention (1)
-3. his recognition should be part of his reason for leaving;
-4. Bob should mistakenly believe that Alice does not have intention (3).
+1. Bob should recognize her intention (1)
+1. his recognition should be part of his reason for leaving;
+1. Bob should mistakenly believe that Alice does not have intention (3).
 
 Alice’s plan is that Bob should think “She intends me to think that her singing will make me leave the room, but I see through that. I see that she intends my reason for leaving to be that she intends me to leave.” There is a discrepancy between the reason Alice intends Bob to think Alice intends him to have and the reason Alice actually intends him to have for leaving. Given that deception, Schiffer takes it to be clear that Alice does not mean that Bob should leave. An obvious solution is to change (4) to: Bob should recognize Alice’s intention (3). (Compare Strawson, 1964)[^strawson-1964].
 
@@ -98,10 +98,10 @@ there is a counterexample in which the speaker has the *n*+1th intention that th
 To illustrate, suppose that a few days after the “Moon Over Miami” incident, Bob again joins Alice as she is singing. This time, to reveal her distain for Bob’s intrusion, her plan it to trick him into thinking falsely that he is in another another “Moon Over Miami situation.” She sings “Tipperary” in a raucous voice, intending:
 
 1. Bob should leave;
-2. Bob should recognize her intention (1);
-3. his recognition should be part of his reason for leaving;
-4. Bob should recognize her intention (3).
-5. Bob should mistakenly believe that she does not have the intention (4).
+1. Bob should recognize her intention (1);
+1. his recognition should be part of his reason for leaving;
+1. Bob should recognize her intention (3).
+1. Bob should mistakenly believe that she does not have the intention (4).
 
 Before this incident, Alice arranged for a friend and co-conspirator to send Bob a text telling him that, the next time he intruded on Alice’s singing, she would try to make him think he was in another “Moon Over Miami” situation but would actually intend part of his reason for leaving to be that she intends him to leave. Her plan succeeds. Bob thinks: “She intends part of my reason for leaving to be that she intends me to leave, but she does not intend me to realize that she has that intention. She still intends me to think that she intends her singing to be my reason for leaving.” Again, Alice does not mean that Bob should leave.
 
@@ -119,8 +119,10 @@ Grice offers a revised version of his 1957 account of utterers meaning. He notes
 
 > [in] the earlier (1957) account I took the view that the M-intended effect is, in the case of indicatives-type utterance, that the hearer should *believe* something, and, in the case of imperative-type utterances, that the hearer should *do* something. I wish for present purposes to make two changes here.
 >
+>
 > 1. I wish to represent the M-intended effect of imperative-type utterances as being that the hearer should *intend* to do something (with, of course, the ulterior intention on the part of the utter that the hearer go on to do the act in question).
-> 2. I wish to regard the M-intended effect common to indicative-type utterances as being, not that the hearer should believe something (though there will frequently be an ulterior intention to that effect), but the hearer should *think that the utterer believes* something.
+> 1. I wish to regard the M-intended effect common to indicative-type utterances as being, not that the hearer should believe something (though there will frequently be an ulterior intention to that effect), but the hearer should *think that the utterer believes* something.
+>
 >
 > (1968, 230).
 
@@ -135,14 +137,15 @@ To state his new approach to keeping that requirement , Grice introduces notatio
 Grice captures the role of moods in specifying meaning by introducing a special notation. He represents the indicative case this way: $U$ means that $\vdash$(the door is closed); the imperative: $U$ means that !(the door is closed). Here ‘the door is closed’ represents a moodless, underlying syntactical element Grice calls a sentence radical; it designates the moodless proposition that the door is closed. Grice calls ‘$\vdash$’ and ‘!’ *mood operators*, and he explains them contextually as follows:
 
 1. $U$ means that $\vdash(p)$ by uttering $x$ if and only if, for some $A$, $U$ utters $x$ M-intending $A$ to think $U$ *thinks* that $p$;
-2. $U$ means that $!(p)$ by uttering $x$ if and only, for some $A$, if $U$ utters $x$ M-intending (a) $A$ to think $U$ *intends* (to bring it about) that $p$; and (b) $A$ to *intend* that $p$—having, as part of his reason $U$’s intention (a).
+1. $U$ means that $!(p)$ by uttering $x$ if and only, for some $A$, if $U$ utters $x$ M-intending (a) $A$ to think $U$ *intends* (to bring it about) that $p$; and (b) $A$ to *intend* that $p$—having, as part of his reason $U$’s intention (a).
 
 More than two operators are required to handle the full range of things utterers mean, but a complete list is not necessary to formulate the revised account of meaning. The account can be stated as follows. Given a function from psychological states onto mood operators, if *ψ* is a psychological state and $*_{\psi}$ the associated mood operator,
 
 > $U$ means that $*_{\psi}(p)$ by uttering $x$ if and only if, for some $A$, $U$ utters $x$ M-intending
 >
+>
 > 1. that $A$ should think $U$ to *ψ* that $p$; and (in some cases only), depending on $*_{\psi}$,
-> 2. that $A$ should via fulfillment of (i), himself *ψ* that $p$.
+> 1. that $A$ should via fulfillment of (i), himself *ψ* that $p$.
 
 ### 4.2 Sentence Meaning
 
@@ -294,7 +297,7 @@ The sophistication and inventiveness of Grice’s work is well-known. What is le
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=grice" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/grice/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=grice&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/grice/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

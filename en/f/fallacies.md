@@ -29,7 +29,7 @@ there are several interpretations that can be given to the premise because it is
 3 & 4. The fallacies of *composition* and *division* occur when the properties of parts and composites are mistakenly thought to be transferable from one to the other. Consider the two sentences:
 
 1. Every member of the investigative team was an excellent researcher.
-2. It was an excellent investigative team.
+1. It was an excellent investigative team.
 
 Here it is ‘excellence’ that is the property in question. The fallacy of composition is the inference from (a) to (b) but it need not hold if members of the team cannot work cooperatively with each other. The reverse inference from (b) to (a)—the fallacy of division—may also fail if some essential members of the team have a supportive or administrative role rather than a research role.
 
@@ -329,10 +329,10 @@ to be the scheme for the appeal-to-expertise kind of argument,[^note-8] then the
 The definition of fallacy Walton proposes (1995, 255) has five parts. A fallacy:
 
 1. an argument (or at least something that purports to be an argument) that
-2. falls short of some standard of correctness;
-3. is used in a context of dialogue;
-4. has a semblance of correctness about it; and
-5. poses a serious problem to the realization of the goal of the dialogue.
+1. falls short of some standard of correctness;
+1. is used in a context of dialogue;
+1. has a semblance of correctness about it; and
+1. poses a serious problem to the realization of the goal of the dialogue.
 
 Here we find that Walton has relaxed two of the necessary conditions of SDF. Purporting to be an argument is enough (it doesn’t really have to be an argument), while falling short of a standard (one that will vary with the kind of dialogue under consideration) replaces the invalidity condition. However, the appearance condition, here expressed as fallacies having a semblance of correctness about them, remains in full force. The two extra conditions added to fallacy are that they occur only in contexts of dialogue and that they frustrate the realization of the goal of the kind of dialogue in which they occur. In insisting on this dialogical dimension, Walton is in full sympathy with those who think that fallacies can only be rightly analysed within a dialectical framework similar to the ones Aristotle originally studied, and later better defined by Hamblin and Lorenzen. Walton volunteers a shorter version of the definition of a fallacy as “a deceptively bad argument that impedes the progress of a dialogue” (1995, 256).
 
@@ -392,7 +392,7 @@ In response to these findings, one can admit their relevance to the pedagogy of 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fallacies" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fallacies/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fallacies&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fallacies/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=fallacies" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/fallacies/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=fallacies&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/fallacies/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -595,7 +595,7 @@ The author would like to thank the executive and subject editors who suggested a
 
 [^van-2004]: –––, 2004, *A Systematic Theory of Argumentation*, Cambridge: Cambridge University Press.
 
-[^fallacies-2018]: ___, 2018, *Argumentation Theory: A Practical Dialectical Perspective*, Cham: Springer.
+[^fallacies-2018]: \_\_\_, 2018, *Argumentation Theory: A Practical Dialectical Perspective*, Cham: Springer.
 
 [^walton-1991]: Walton, D. N., 1991, *Begging the Question*, New York: Greenwood.
 

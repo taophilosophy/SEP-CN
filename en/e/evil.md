@@ -21,12 +21,12 @@ What properties must something have if it is to be an appropriate object of wors
 What one has here, however, is not just a puzzle, since the question can, of course, be recast as an argument for the non-existence of God. Thus if, for simplicity, we focus on a conception of God as all-powerful, all-knowing, and perfectly good, one very concise way of formulating such an argument is as follows:
 
 1. If God exists, then God is omnipotent, omniscient, and morally perfect.
-2. If God is omnipotent, then God has the power to eliminate all evil.
-3. If God is omniscient, then God knows when evil exists.
-4. If God is morally perfect, then God has the desire to eliminate all evil.
-5. Evil exists.
-6. If evil exists and God exists, then either God doesn’t have the power to eliminate all evil, or doesn’t know when evil exists, or doesn’t have the desire to eliminate all evil.
-7. Therefore, God doesn’t exist.
+1. If God is omnipotent, then God has the power to eliminate all evil.
+1. If God is omniscient, then God knows when evil exists.
+1. If God is morally perfect, then God has the desire to eliminate all evil.
+1. Evil exists.
+1. If evil exists and God exists, then either God doesn’t have the power to eliminate all evil, or doesn’t know when evil exists, or doesn’t have the desire to eliminate all evil.
+1. Therefore, God doesn’t exist.
 
 That this argument is valid is perhaps most easily seen by a *reductio* argument, in which one assumes that the conclusion—(7)—is false, and then shows that the denial of (7), along with premises (1) through (6), leads to a contradiction. Thus if, contrary to (7), God exists, it follows from (1) that God is omnipotent, omniscient, and morally perfect. This, together with (2), (3), and (4) then entails that God has the power to eliminate all evil, that God knows when evil exists, and that God has the desire to eliminate all evil. But when (5) is conjoined with the reductio assumption that God exists, it then follows via modus ponens from (6) that either God doesn’t have the power to eliminate all evil, or doesn’t know when evil exists, or doesn’t have the desire to eliminate all evil. Thus we have a contradiction, and so premises (1) through (6) do validly imply (7).
 
@@ -87,13 +87,13 @@ Plantinga’s view here, however, is very implausible. For not only can the argu
 Consider, now, the following formulation of the argument from evil, which, in contrast to the abstract version of the argument from evil set out in section 1.1, focuses on quite concrete types of evil:
 
 1. There exist states of affairs in which animals die agonizing deaths in forest fires, or where children undergo lingering suffering and eventual death due to cancer, and that (a) are intrinsically bad or undesirable, and (b) are such that any omnipotent person has the power to prevent them without thereby either allowing an equal or greater evil, or preventing an equal or greater good.
-2. For any state of affairs (that is actual), the existence of that state of affairs is not prevented by anyone.
-3. For any state of affairs, and any person, if the state of affairs is intrinsically bad, and the person has the power to prevent that state of affairs without thereby either allowing an equal or greater evil, or preventing an equal or greater good, but does not do so, then that person is not both omniscient and morally perfect.
+1. For any state of affairs (that is actual), the existence of that state of affairs is not prevented by anyone.
+1. For any state of affairs, and any person, if the state of affairs is intrinsically bad, and the person has the power to prevent that state of affairs without thereby either allowing an equal or greater evil, or preventing an equal or greater good, but does not do so, then that person is not both omniscient and morally perfect.
 
 Therefore, from (1), (2), and (3):
 
 1. There is no omnipotent, omniscient, and morally perfect person.
-2. If God exists, then he is an omnipotent, omniscient, and morally perfect person.
+1. If God exists, then he is an omnipotent, omniscient, and morally perfect person.
 
 Therefore:
 
@@ -156,22 +156,22 @@ Such a direct inductive argument might, for example, take the following form:
 Therefore it is ***likely*** that:
 
 1. For any such action, the totality of the wrongmaking properties, ***both known and unknown***, outweighs the totality of the rightmaking properties, ***both known and unknown***.
-2. Any action whose wrongmaking properties outweigh its rightmaking properties is morally wrong.
+1. Any action whose wrongmaking properties outweigh its rightmaking properties is morally wrong.
 
 Therefore, from (2) and (3) :
 
 1. Such actions are morally wrong.
-2. For any action whatever, an omnipotent and omniscient being is capable of not performing that action.
+1. For any action whatever, an omnipotent and omniscient being is capable of not performing that action.
 
 Therefore, from (4) and (5):
 
 1. If there is an omnipotent and omniscient being, then that being performs some morally wrong actions.
-2. A being that performs morally wrong actions is not morally perfect.
+1. A being that performs morally wrong actions is not morally perfect.
 
 Therefore, from (6) and (7):
 
 1. If there is an omnipotent and omniscient being, that being is not morally perfect.
-2. God is by definition an omnipotent, omniscient, and morally perfect person.
+1. God is by definition an omnipotent, omniscient, and morally perfect person.
 
 Therefore, from (8) and (9):
 
@@ -227,7 +227,7 @@ Finally, Rowe points out that:
 >
 >
 > 1. One is entitled to infer Q from P only if she has a good reason to think that if some good had J it would be a good that she knows of.
-> 2. One is entitled to infer Q from P only if she has no reason to think that if some good had J it would likely not be a good that she knows of.
+> 1. One is entitled to infer Q from P only if she has no reason to think that if some good had J it would likely not be a good that she knows of.
 >
 >
 > Plantinga’s criticism is of type (A). For the reason given, it is not a cogent criticism. But a criticism of type (B) is entirely proper to advance against any inductive inference of the sort we are considering. (1991, 73–4)
@@ -535,9 +535,9 @@ What is the appropriate theory of logical probability? Tooley (2008 and 2012) em
 To establish that the inductive step in the version of the evidential argument from evil set out above is sound requires a rather technical argument in inductive logic. But one can gain an intuitive understanding of the underlying idea in the following way. Suppose that there is a rightmaking property of which we have no knowledge. If an action of allowing a child to be brutally killed possessed that property, then it might not be wrong to allow that action, depending upon the weightiness of that unknown rightmaking property. But the existence of unknown rightmaking properties is no more likely, a priori, than of unknown wrongmaking properties. So let us suppose, then, for this illustration, that there are two morally significant properties of which we humans have no knowledge—a rightmaking property $R$, and a wrongmaking property $W$. Let us suppose, further, that these two properties are equally weighty, since, a priori, there is no reason for supposing that one is more significant than the other. Finally, let $A$ be an action of knowingly allowing a child to be brutally killed, and let us suppose that the unknown morally significant rightmaking property $R$ is weightier than the wrongmaking property of knowingly allowing a child to be brutally killed. One can then see that there are the following four possibilities:
 
 1. Action $A$ has both unknown properties, $R$ and $W$. In this case, those two unknown properties cancel one another out, and action $A$ will be morally wrong, all things considered.
-2. Action $A$ has the unknown rightmaking property $R$, but not the unknown wrongmaking property $W$. In this case, action $A$ may be morally permissible, all things considered, on the assumption that property $R$ is sufficiently strong to outweigh the known wrongmaking property of allowing a child to be brutally killed.
-3. Action $A$ has the unknown wrongmaking property $W$, but not the unknown rightmaking property $R$. In this case, action $A$ is even more wrong, all things considered, than it initially appeared to be.
-4. Action $A$ does not have either of the unknown, morally significant properties, $R$ and $W$. In this case action $A$ is morally wrong to precisely the degree that it initially appeared to be.
+1. Action $A$ has the unknown rightmaking property $R$, but not the unknown wrongmaking property $W$. In this case, action $A$ may be morally permissible, all things considered, on the assumption that property $R$ is sufficiently strong to outweigh the known wrongmaking property of allowing a child to be brutally killed.
+1. Action $A$ has the unknown wrongmaking property $W$, but not the unknown rightmaking property $R$. In this case, action $A$ is even more wrong, all things considered, than it initially appeared to be.
+1. Action $A$ does not have either of the unknown, morally significant properties, $R$ and $W$. In this case action $A$ is morally wrong to precisely the degree that it initially appeared to be.
 
 The upshot is that in this simplified example, at least three of the four possibilities that we have considered are such that action $A$ turns out to be morally wrong, all things considered.
 
@@ -634,9 +634,9 @@ If one accepts a deontological approach to ethics, this response seems decisive.
 Initially, it might seem that by combining the ‘no best of all possible worlds’ response with consequentialism, one can construct a successful, total refutation. For assume that the following things are true:
 
 1. An action is, by definition, objectively morally right if and only if it is, among the actions that one could have performed, at least one of the actions that produces at least as much value as every alternative action;
-2. An action is objectively morally wrong if and only if it is not objectively morally right;
-3. One is morally blameworthy only if one performs some objectively wrong action when one could instead have performed an objectively right action;
-4. If one is an omnipotent and omniscient being, then for any action whatever, there is always some other action that produces greater value.
+1. An action is objectively morally wrong if and only if it is not objectively morally right;
+1. One is morally blameworthy only if one performs some objectively wrong action when one could instead have performed an objectively right action;
+1. If one is an omnipotent and omniscient being, then for any action whatever, there is always some other action that produces greater value.
 
 Then it follows that it is impossible for an omnipotent and omniscient being to perform a morally wrong action, and therefore that the failure of such a being to prevent various evils in this world cannot be morally wrong.
 
@@ -808,7 +808,7 @@ The situation as regards an appeal to global properties is, in short, as follows
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/evil/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=evil&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/evil/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=evil" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/evil/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=evil&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/evil/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

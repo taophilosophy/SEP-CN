@@ -73,15 +73,15 @@ An approach of this kind has been developed by Martha Nussbaum (see especially N
 More concretely: What activities and related capabilities seem important to us when we consider whether someone who has undergone a major change in their capacities is still capable of a human life? What activities and related capabilities are important to people when they differentiate between the human and the non-human (sub-human or superhuman) in, say, constructing stories? Proceeding inductively through reflection on these questions, Nussbaum claims to identify a range of “central human functional capabilities”, capabilities people must have if they are to be able to live a truly human life. These include (for more details, see Nussbaum 1999: 40–41)[^nussbaum-1999]:
 
 1. the capability for physical survival;
-2. the capability for bodily health;
-3. the capability for bodily integrity;
-4. the capability for the exercise of imagination;
-5. the capability for emotional response and exploration;
-6. the capability for practical reason;
-7. the capability for love and friendship;
-8. the capability for connection with nature and other species;
-9. the capability for play;
-10. the capability for the exercise of control over environment, including political control.
+1. the capability for bodily health;
+1. the capability for bodily integrity;
+1. the capability for the exercise of imagination;
+1. the capability for emotional response and exploration;
+1. the capability for practical reason;
+1. the capability for love and friendship;
+1. the capability for connection with nature and other species;
+1. the capability for play;
+1. the capability for the exercise of control over environment, including political control.
 
 Adopting this approach, then, we would elaborate the concept of the social minimum by agreeing on a specific list of capabilities, such as that above, as necessary to a “minimally decent life”, and by working out the kinds and levels of resources that people need to have these capabilities to an adequate extent. The above list is clearly pitched at a high level of generality, and so it will make sense in applying this approach to consider how the various capabilities are typically manifested in particular national societies. At the same time, such a list arguably provides a safeguard against excessive cultural relativism in thinking about the social minimum. If we can see no way in which a given capability on the list is adequately satisfied for a given group, then we must conclude that the society is denying these people the opportunity to lead a “minimally decent life”. The idea of the social minimum can in this way have some critical bite in evaluating existing social arrangements.
 
@@ -274,9 +274,9 @@ These questions invite us to consider explicitly the *political processes* throu
 In the health-care context, the issue of limit-setting is explored in an important paper by Norman Daniels and James Sabin (Daniels and Sabin 1997)[^daniels-1997]. Daniels and Sabin argue that for limit-setting decisions in this context to have legitimacy, the decision-making process must satisfy four conditions (see Daniels and Sabin 1997: 322–325; also Ham and Robert 2003: 2)[^daniels-1997][^ham-2003]:
 
 1. *Publicity*. The rationales for limit-setting decisions must be made public.
-2. *Reasonableness*. The rationales for limit-setting decisions should be reasonable; that is, they should appeal to reasons and principles that can be accepted as relevant by people who are disposed to look for reasons and principles agreeable to all.
-3. *Contestability*. There should be a mechanism through which decisions can be challenged, with adequate opportunity to present new arguments and evidence.
-4. *Enforcement*. There should be a mechanism for forcing the limit-setting body to respect the first three conditions.
+1. *Reasonableness*. The rationales for limit-setting decisions should be reasonable; that is, they should appeal to reasons and principles that can be accepted as relevant by people who are disposed to look for reasons and principles agreeable to all.
+1. *Contestability*. There should be a mechanism through which decisions can be challenged, with adequate opportunity to present new arguments and evidence.
+1. *Enforcement*. There should be a mechanism for forcing the limit-setting body to respect the first three conditions.
 
 The idea is not that the people who are affected by a given limit-setting decision will necessarily agree with this decision if these conditions are met, e.g., agree with a decision to exclude a specific medical treatment from the health-care package provided under the social minimum policy regime. Rather, the idea is that all parties will be able to regard the decision as legitimate, even if they disagree with it and some of them continue to oppose it. The conditions of publicity and reasonableness work to ensure that a given decision is grounded in reasons of a kind that affected parties can see at least see as relevant. The contestability condition helps to ensure that the reasonableness of the decision is robust, that all relevant reasons and evidence have indeed been weighed by the decision-making body in coming to its decision. In these circumstances, even the person who “loses” in such a case can feel assured that their interests and point of view have not been overruled arbitrarily. In this sense, they are fairly treated and the decision ought to have, even in their eyes, legitimacy, even if they continue to think it mistaken and oppose it.
 
@@ -310,7 +310,7 @@ Thirdly, even when considering economic and social arrangements within a given n
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-minimum" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/social-minimum/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=social-minimum&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/social-minimum/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=social-minimum" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/social-minimum/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=social-minimum&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/social-minimum/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

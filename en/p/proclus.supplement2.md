@@ -7,11 +7,11 @@
 ## Proclus’ Complete Works (extant, lost, and spurious)
 
 1. Systematic Philosophical Works
-2. Commentaries on Plato, Aristotle, Plotinus, and Porphyry
-3. Physics, Mathematics, and Astronomy
-4. Theological Tradition and Theurgy
-5. Hymns and Epigrams
-6. pseudo-Proclus
+1. Commentaries on Plato, Aristotle, Plotinus, and Porphyry
+1. Physics, Mathematics, and Astronomy
+1. Theological Tradition and Theurgy
+1. Hymns and Epigrams
+1. pseudo-Proclus
 
 ### A. Systematic Philosophical works (extant)
 

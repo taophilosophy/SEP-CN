@@ -52,7 +52,7 @@ In Newcomb’s Problem an agent may choose either to take an opaque box or to ta
 
 Figure 1 displays the agent’s options and their outcomes. A row represents an option, a column a state of the world, and a cell an option’s outcome in a state of the world.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td style="line-height:normal">Prediction <br /> one-boxing</td> <td style="line-height:normal">Prediction <br /> two-boxing</td> </tr> <tr> <td>Take one box</td> <td>$\$1{,}000{,}000$</td> <td>$\$0$</td> </tr> <tr> <td>Take two boxes</td> <td>$\$1{,}001{,}000$</td> <td>$\$1{,}000$</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense smaller two-rules"> <tbody> <tr> <td>&nbsp;</td> <td style="line-height:normal">Prediction <br /> one-boxing</td> <td style="line-height:normal">Prediction <br /> two-boxing</td> </tr> <tr> <td>Take one box</td> <td>$\$1{,}000{,}000$</td> <td>$\$0$</td> </tr> <tr> <td>Take two boxes</td> <td>$\$1{,}001{,}000$</td> <td>$\$1{,}000$</td> </tr> </tbody> </table>
 
 *Figure 1.* Newcomb’s Problem
 
@@ -156,7 +156,7 @@ An act’s expected utility is partition invariant if and only if it is the same
 
 Partition invariance ensures that various representations of the same decision problem yield solutions that agree. Take Newcomb’s problem with Figure 2’s representation.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>Right prediction</td> <td>Wrong prediction</td> </tr> <tr> <td>Take only one box</td> <td>$\$1{,}000{,}000$</td> <td>$\$0$</td> </tr> <tr> <td>Take two boxes</td> <td>$\$1{,}000$</td> <td>$\$1{,}001{,}000$</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense smaller two-rules"> <tbody> <tr> <td>&nbsp;</td> <td>Right prediction</td> <td>Wrong prediction</td> </tr> <tr> <td>Take only one box</td> <td>$\$1{,}000{,}000$</td> <td>&#36;0</td> </tr> <tr> <td>Take two boxes</td> <td>$\$1{,}000$</td> <td>$\$1{,}001{,}000$</td> </tr> </tbody> </table>
 
 *Figure 2.* New States for Newcomb’s Problem
 
@@ -314,7 +314,7 @@ Most texts on decision theory are consistent with causal decision theory. Many d
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-causal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/decision-causal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=decision-causal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/decision-causal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=decision-causal" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/decision-causal/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=decision-causal&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/decision-causal/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -11,9 +11,9 @@ Robert Franscecotti (1999, 2014) has outlined an analysis that takes the concept
 Francescotti does not give an entirely precise statement of his account. On one way of spelling it out, however, the account is as follows. First, a property $F$ is defined to be a d-relational property of $x$ iff: $x$ has $F$, and either
 
 1. There is a relation $R$, and an item $y$, such that (i) the state of affairs of $x$ having $F$ is the state of affairs of $x$ bearing $R$ to $y$, and (ii) $y$ is not part of $x$; or
-2. There is a relation $R$, and a set of items $C$, such that (i) the state of affairs of $x$ having $F$ is the state of affairs of there being some member of $C$ to which $x$ bears $R$, and (ii) at least one member of $C$ to which $x$ bears $R$ is not part of $x$; or
-3. There is a relation $R$, and a set of items $C$, such that (i) the state of affairs of $x$ having $F$ is the state of affairs of $x$ bearing $R$ to every member of $C$, and (ii) it is possible that there is a member of $C$ that is not part of $x$; or
-4. The state of affairs of $x$ having $F$ can be expressed by a truth-functional compound, at least one of whose constituents expresses a state of affairs satisfying (a), (b) or (c).
+1. There is a relation $R$, and a set of items $C$, such that (i) the state of affairs of $x$ having $F$ is the state of affairs of there being some member of $C$ to which $x$ bears $R$, and (ii) at least one member of $C$ to which $x$ bears $R$ is not part of $x$; or
+1. There is a relation $R$, and a set of items $C$, such that (i) the state of affairs of $x$ having $F$ is the state of affairs of $x$ bearing $R$ to every member of $C$, and (ii) it is possible that there is a member of $C$ that is not part of $x$; or
+1. The state of affairs of $x$ having $F$ can be expressed by a truth-functional compound, at least one of whose constituents expresses a state of affairs satisfying (a), (b) or (c).
 
 Secondly, an internal property of $x$ is defined to be a property had by $x$ that is not a d-relational property of $x$. Thirdly, $F$ is defined to be an intrinsic property of $x$ iff there are internal properties $I_1 ,\ldots ,I_n$ such that the state of affairs of $x$ having $F$ is identical to the state of affairs of $x$ having $I_1 ,\ldots ,I_n$. Finally, $F$ is claimed to be an intrinsic property iff, necessarily, for any $x$, if $x$ has $F$, then $F$ is an intrinsic property of $x$.
 

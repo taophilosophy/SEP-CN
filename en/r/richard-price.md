@@ -65,9 +65,9 @@ In opposition to sentimentalism were ranged those, such as Cudworth, Clarke, Bal
 Price offers both defensive and offensive strategies against sentimentalism. On the defensive side, he tries to meet the following objections to his view.
 
 1. How can reason, rather than our feelings of approval and disapproval, be the origin of our moral concepts?
-2. How can we discern moral properties and make true moral claims about them?
-3. What is the connection between feeling and cognition?
-4. How can reason move us to act?
+1. How can we discern moral properties and make true moral claims about them?
+1. What is the connection between feeling and cognition?
+1. How can reason move us to act?
 
 I briefly discussed the first two questions in §2.1. It turns out that the last two are connected.
 
@@ -264,14 +264,14 @@ Price’s illuminating discussion of Hume’s notorious attack on the credibilit
 Price disputes four claims, on which he thinks Hume’s argument rests. The most important are the first three.
 
 1. “That the credit we give to testimony, is derived *solely* from experience”
-2. “That a miracle is a fact *contrary* to experience”
-3. “That the previous improbability of a fact is a proof against it, diminishing, in proportion to the degree of it, the proof from testimony for it” (D 389).
+1. “That a miracle is a fact *contrary* to experience”
+1. “That the previous improbability of a fact is a proof against it, diminishing, in proportion to the degree of it, the proof from testimony for it” (D 389).
 
 Price’s rebuttals are as follows.
 
 1. Our confidence in the reliability of testimony rests, and should rest, not only on the frequency with which testimony has been confirmed balanced against the frequency with which it has been disconfirmed, but also on our knowledge of the character(s) of those bearing witness, and of people in general. One action, or one conversation with a man, may convince us of his integrity and induce us to believe his testimony, though we have never, in a single instance, experienced his veracity. (D 399)
-2. “A miracle is more properly an event *different* from experience than *contrary* to it” (D 402). Testimony to an unusual event, while it provides evidence for the occurrence of that event, does not *contradict* our experience of what happened before, or even conflict with it. We would continue to be as justified as we were previously in believing that this kind of event had not happened before. Prior uniform observation is not *experiential* evidence against the occurrence of the unusual. “[I]t can be no part of any one’s experience, that the course of nature will continue always the same” (D 402). Were this not so, we could never have reason to believe that something we previously took to be a law of nature was not in fact one.
-3. Price argues that it is very common for “the slightest testimony to overcome an almost infinite improbability” (D 406). The prior probability of many common facts is extremely low, yet the evidence of testimony is sufficient to confirm them. Take an example where the prior probability can be calculated: the odds against any particular distribution of cards in a game of Bridge are enormous. Yet the testimony of the players as to what was in each hand is quite sufficient to establish that as a fact. What is more, Price argues, variations in the prior improbability of the event are irrelevant when it comes to the weight of testimony. “The only causes of falsehood in testimony are the intention to deceive, and the danger of being deceived” (D 415). But the degree of prior improbability does not increase or diminish either of these. Improbabilities … *as such*, do not affect the *capacity* of testimony to report truth. They … should not be considered as a *counter-evidence* invalidating, in proportion to their degree, its reports.—But tho’ this is true, it by no means follows, that they may not in many circumstances affect the *credit* of testimony, or cause us to question its veracity. (D 417)
+1. “A miracle is more properly an event *different* from experience than *contrary* to it” (D 402). Testimony to an unusual event, while it provides evidence for the occurrence of that event, does not *contradict* our experience of what happened before, or even conflict with it. We would continue to be as justified as we were previously in believing that this kind of event had not happened before. Prior uniform observation is not *experiential* evidence against the occurrence of the unusual. “[I]t can be no part of any one’s experience, that the course of nature will continue always the same” (D 402). Were this not so, we could never have reason to believe that something we previously took to be a law of nature was not in fact one.
+1. Price argues that it is very common for “the slightest testimony to overcome an almost infinite improbability” (D 406). The prior probability of many common facts is extremely low, yet the evidence of testimony is sufficient to confirm them. Take an example where the prior probability can be calculated: the odds against any particular distribution of cards in a game of Bridge are enormous. Yet the testimony of the players as to what was in each hand is quite sufficient to establish that as a fact. What is more, Price argues, variations in the prior improbability of the event are irrelevant when it comes to the weight of testimony. “The only causes of falsehood in testimony are the intention to deceive, and the danger of being deceived” (D 415). But the degree of prior improbability does not increase or diminish either of these. Improbabilities … *as such*, do not affect the *capacity* of testimony to report truth. They … should not be considered as a *counter-evidence* invalidating, in proportion to their degree, its reports.—But tho’ this is true, it by no means follows, that they may not in many circumstances affect the *credit* of testimony, or cause us to question its veracity. (D 417)
 
 As Hume pointed out, mankind are lovers of the marvelous, and raconteurs delight in feeding that credulity. If someone reports a truly astonishing event, especially if it redounds to the narrator’s credit, or supports some ideology she is keen to promote, that may lead us “to question the faithfulness of a report, and give just ground to suspect a design to misrepresent or exaggerate” (D 420). Price points out, however, that this only applies when the reporter is aware of the marvelous nature of their tale. *Mere* coincidence does not diminish the evidential weight of testimony.
 
@@ -343,10 +343,10 @@ Oddly, Price does not include the liberty of the citizen as well as the liberty 
 The best ways to secure a free government are the following:
 
 1. all parts of the state should be represented in the governing legislature
-2. the representatives must be freely chosen by the electorate
-3. the representatives must be independent of any outside source of power
-4. they should be subject to frequent re-election
-5. they should be accountable to their constituents in all their acts
+1. the representatives must be freely chosen by the electorate
+1. the representatives must be independent of any outside source of power
+1. they should be subject to frequent re-election
+1. they should be accountable to their constituents in all their acts
 
 These proposals may now appear fairly modest, but few societies match up to them. For example, the power of corporate owners and lobbyists in funding elections in the United States breaches clause 3. The existence of dependent territories, such as Puerto Rico, breaches clause 1. The existence of the House of Lords in the United Kingdom breaches clauses 2 and 4. Revolutionary for the time, Price’s suggestions remain radical even today.
 
@@ -382,7 +382,7 @@ An extensive collection of extracts from the above authors can be found in:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=richard-price" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/richard-price/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=richard-price&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/richard-price/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=richard-price" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/richard-price/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=richard-price&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/richard-price/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

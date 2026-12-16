@@ -419,8 +419,8 @@ It might seem that a separate argument for the C&D Rule is unneeded – that hav
 In short, the most straightforward consequence of an all-perfect creator would seem to be the universal rule: *If I form a judgment, then it is true*. Yet quite clearly, *this* rule doesn’t hold. What emerges is an instance of the problem of evil, here applied to judgment error. As the passage reasons:
 
 1. Judgment error occurs.
-2. That judgment error occurs is incompatible with the hypothesis that I am the creation of an all-perfect God.
-3. Therefore, I am not the creation of an all-perfect God.
+1. That judgment error occurs is incompatible with the hypothesis that I am the creation of an all-perfect God.
+1. Therefore, I am not the creation of an all-perfect God.
 
 These First Meditation remarks set the stage for the discussion that comes in the Fourth Meditation. Descartes needs a theodicy for error – *theodicy* being an effort to explain how an all-perfect God is compatible with evil. The theodicy needs to show that the existence of such a God is compatible with some forms of judgment error, but not others; somehow, God allows error in our sensory judgments, while guaranteeing the inerrancy of judgments based on clear and distinct perception. In contrast with the First Meditation setting, the context of the Fourth Meditation comes on the heels of a demonstration of the existence of an all-perfect God. The argument of the Fourth Meditation thus begins by reviewing the problem where the First Meditation left it, but in the light of the meditator’s newfound conclusion – “to begin with, I recognize that it is impossible that God should ever deceive me.” The passage continues:
 
@@ -439,8 +439,8 @@ The theodicy that emerges is a version of the free will defense. Accordingly, we
 Not only is the theodicy used to explain the kinds of error God *can* allow, it serves to clarify the kinds of error God *cannot* allow. From the latter arises a proof of the C&D Rule. God can allow errors that are *our* fault, but not errors that would be *God’s* fault. On occasions when my perception is clear and distinct, my assent is involuntary and thus not a result of a *misuse* of my free will. In such cases, assent is a necessary consequence of my cognitive nature – a point made in many passages, as we’ve seen: “our mind is of such a nature that it cannot help assenting to what it clearly understands” (AT 3:64, CSMK 147). Since, on occasions of clarity and distinctness, my assent is the unavoidable consequence of my God-given cognitive nature, God would properly get the blame if those judgments resulted in error. Therefore, they are not in error; indeed they *could* not be. That an evil genius might have created me casts doubt on my clear and distinct judgments. That, instead, an all-perfect God created me guarantees that these judgments are true. A clever strategy of argument thus unfolds – effectively inverting the usual reasoning in the problem of evil:
 
 1. I am the creation of an all-perfect God.
-2. That I am the creation of an all-perfect God is incompatible with the sceptical hypothesis that I am in error about what I clearly and distinctly perceive.
-3. Therefore, I am not in error about what I clearly and distinctly perceive.
+1. That I am the creation of an all-perfect God is incompatible with the sceptical hypothesis that I am in error about what I clearly and distinctly perceive.
+1. Therefore, I am not in error about what I clearly and distinctly perceive.
 
 The first premise is argued in the Third Meditation. The second premise arises from the discussion of the Fourth Meditation. The result is a divine guarantee of the C&D Rule. Whatever I perceive clearly and distinctly is guaranteed true, because I am the creature of an all-perfect God.
 
@@ -641,8 +641,8 @@ It follows that my sensations are caused by external world objects – i.e., obj
 On Descartes’ analysis, there are three possible options for the kind of external thing causing sensations:
 
 1. God
-2. Material/corporeal substance
-3. Some other created substance
+1. Material/corporeal substance
+1. Some other created substance
 
 That is, the cause is either infinite substance (God), or finite substance; and if finite, then either corporeal, or something else. Descartes thinks he eliminates options (a) and (c) by appeal to God being no deceiver:
 
@@ -665,8 +665,8 @@ On another kind of interpretation, the troubling passage appealing to a “great
 This *rule* is more expansive than the C&D Rule, in that it licenses more kinds of judgments. Clauses (i) and (ii) are tailored to the problematic passage wherein, as we’ve seen, Descartes invokes two conditions: “God has given me *no faculty at all for recognizing any such* source for these ideas; on the contrary, he has given me *a great propensity to believe* that they are produced by corporeal things.” If this is on the right interpretive track, then Descartes needs some way to justify this rule. Assuming a proof similar in structure to the proof of the C&D Rule, the justification might run as follows:
 
 1. There is an all-perfect God.
-2. An all-perfect God cannot allow me to be in error in cases in which (i) I have a natural propensity to believe, and (ii) God provided me no faculty by which to correct a false such belief.
-3. Therefore, I am not in error in cases in which (i) I have a natural propensity to believe, and (ii) God provided me no faculty by which to correct a false such belief.
+1. An all-perfect God cannot allow me to be in error in cases in which (i) I have a natural propensity to believe, and (ii) God provided me no faculty by which to correct a false such belief.
+1. Therefore, I am not in error in cases in which (i) I have a natural propensity to believe, and (ii) God provided me no faculty by which to correct a false such belief.
 
 If Descartes affirms premise 2, it explains why he thinks he’s entitled to this more expansive rule, and without relaxing his epistemic standards. Indeed, a number of texts indicate that he holds some version of premise 2. The relevant Sixth Meditation passage states that from “the very fact that God is not a deceiver” there is a “consequent impossibility of there being any falsity in my opinions which cannot be corrected by some other faculty supplied by God” (AT 7:80, CSM 2:55f). Another passage adds that we would be “doing God an injustice” if we implied “that God had endowed us with such an imperfect nature that even the proper use of our powers of reasoning allowed us to go wrong” (*Prin*. 3:43, AT 8a:99, CSM 1:255). And in the Second Replies, Descartes addresses case of judgments that “could not be corrected by any clearer judgements or by means of any other natural faculty,” adding that “in such cases I simply assert that it is impossible for us to be deceived” (Replies 2, AT 7:143f, CSM 2:102f). These passages make a strong case that something like premise 2 is in play, indeed implying that God’s benevolent nature entails a more expansive rule of truth than the C&D Rule. (As will emerge, Descartes looks again to call on this more expansive *rule* in his effort to prove that he is not dreaming.)
 
@@ -821,7 +821,7 @@ Dates in parentheses indicate a reference to Descartes’ correspondence. All qu
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/descartes-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=descartes-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/descartes-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=descartes-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/descartes-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

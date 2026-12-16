@@ -176,7 +176,7 @@ The twofold evolution from the Conditional Jury Theorem is that the competence p
 
 Table 1 summarizes the three jury theorems.
 
-<table> <caption>Table 1. Three jury theorems compared</caption> <tbody> <tr> <td>&nbsp;</td> <td><em>Condorcet&rsquo;s <br /> Jury Theorem</em></td> <td><em>Conditional <br /> Jury Theorem</em></td> <td><em>Competence-Sensitive <br /> Jury Theorem</em></td> </tr> <tr> <td><em>Premise 1</em></td> <td>Unconditional <br /> Independence</td> <td>Conditional <br /> Independence</td> <td>Conditional <br /> Independence</td> </tr> <tr> <td><em>Premise 2</em></td> <td>Unconditional <br /> Competence</td> <td>Conditional <br /> Competence</td> <td>Tendency to <br /> Competence</td> </tr> <tr> <td><em>Conclusion&nbsp;1</em></td> <td>Increasing <br /> Reliability</td> <td>Increasing <br /> Reliability</td> <td>Increasing <br /> Reliability</td> </tr> <tr> <td><em>Conclusion&nbsp;2</em></td> <td>Asymptotic <br /> Infallibility</td> <td>Asymptotic <br /> Infallibility</td> <td>Asymptotic <br /> Fallibility</td> </tr> </tbody> </table>
+<table class="cellpad-med centered hrules shortcap vert-top"> <caption>Table 1. Three jury theorems compared</caption> <tbody> <tr> <td>&nbsp;</td> <td><em>Condorcet&rsquo;s <br /> Jury Theorem</em></td> <td><em>Conditional <br /> Jury Theorem</em></td> <td><em>Competence-Sensitive <br /> Jury Theorem</em></td> </tr> <tr> <td><em>Premise 1</em></td> <td>Unconditional <br /> Independence</td> <td>Conditional <br /> Independence</td> <td>Conditional <br /> Independence</td> </tr> <tr> <td><em>Premise 2</em></td> <td>Unconditional <br /> Competence</td> <td>Conditional <br /> Competence</td> <td>Tendency to <br /> Competence</td> </tr> <tr> <td><em>Conclusion&nbsp;1</em></td> <td>Increasing <br /> Reliability</td> <td>Increasing <br /> Reliability</td> <td>Increasing <br /> Reliability</td> </tr> <tr> <td><em>Conclusion&nbsp;2</em></td> <td>Asymptotic <br /> Infallibility</td> <td>Asymptotic <br /> Infallibility</td> <td>Asymptotic <br /> Fallibility</td> </tr> </tbody> </table>
 
 All theorems yield increasing reliability, but only the first two yield asymptotic infallibility. The independence assumption evolves from unconditional to conditional.
 
@@ -187,8 +187,8 @@ All theorems yield increasing reliability, but only the first two yield asymptot
 Figure 3 illustrates how the competence assumption evolves:
 
 1. Condorcet’s Jury Theorem focuses on *general* competence, i.e., the fixed probability $P(R_{i})$, which must exceed $\frac{1}{2}$ (see Plot a).
-2. The Conditional Jury Theorem focuses on *specific* competence, i.e., the facts-dependent probability $P(R_{i}|\mathbf{x})$, which must always exceed $\frac{1}{2}$. If one takes $\mathbf{x}$ to be the state of the world, i.e., considers the *State*-Conditional Jury Theorem, then (assuming the state is binary) only two competence levels are possible, one for each state (see Plot b1). Richer facts allow for many possible competence levels (see Plot b2).
-3. The Competence-Sensitive Jury Theorem assumes, less demandingly, that specific competence *tends* to exceed $\frac{1}{2}$ (see Plot c).
+1. The Conditional Jury Theorem focuses on *specific* competence, i.e., the facts-dependent probability $P(R_{i}|\mathbf{x})$, which must always exceed $\frac{1}{2}$. If one takes $\mathbf{x}$ to be the state of the world, i.e., considers the *State*-Conditional Jury Theorem, then (assuming the state is binary) only two competence levels are possible, one for each state (see Plot b1). Richer facts allow for many possible competence levels (see Plot b2).
+1. The Competence-Sensitive Jury Theorem assumes, less demandingly, that specific competence *tends* to exceed $\frac{1}{2}$ (see Plot c).
 
 Mathematically, the Competence-Sensitive Jury Theorem generalises the Conditional Jury Theorem, which generalises Condorcet’s Jury Theorem. Why?
 
@@ -378,8 +378,8 @@ $$F(x_{1},\ldots,x_{n})=\frac{1}{n}\sum_{i=1}^{n}x_{i}$$
 for any group size $n$ and any individual estimates $x_{1},\ldots,x_{n}\in\mathcal{A}$. The state $\mathbf{s}$ is the true amount in $\mathcal{A}$ ($=\mathcal{S}$). Assume that, conditional on the state $\mathbf{s}$, the individual estimates $\mathbf{v}_{1},\mathbf{v}_{2},\ldots$ are
 
 1. independent,
-2. identically distributed, and
-3. correct in expectation.[^note-26]
+1. identically distributed, and
+1. correct in expectation.[^note-26]
 
 Condition (i) and (ii) reflect familiar ideas of voter independence and homogeneity. Condition (iii) captures competence as unbiasedness. Then, by Kolmogorov’s (1930)[^kolmogorov-1930] (strong) Law of Large Numbers, the average estimate $F(\mathbf{v}_{1},\ldots,\mathbf{v}_{n})$ converges to the true state $\mathbf{s}$ with probability one as $n$ tends to infinity.[^note-27] This implies asymptotic infallibility.[^note-28]
 
@@ -391,7 +391,7 @@ Some option, prospect, or other object is being evaluated (“graded”) in term
 
 ### 5.5 Judgment aggregation over interconnected propositions
 
-In judgment aggregation, a group forms yes/no judgments on several propositions (List & Pettit 2002; Dietrich 2007; and see the entry on [belief merging](../b/belief-merging.md)). The group might judge whether economic growth will increase (proposition $p$), whether some climate goals will be missed (proposition $q$), and whether the former implies the latter (proposition $p\rightarrow q$). The three judgments are interconnected: one cannot consistently accept $p$, $p\rightarrow q$, and $\lnot q$. Let alternatives be complete and consistent judgment sets; in the example,
+In judgment aggregation, a group forms yes/no judgments on several propositions (List & Pettit 2002; Dietrich 2007; and see the entry on [belief merging](../b/belief-merging.md))[^dietrich-2007][^list-2002]. The group might judge whether economic growth will increase (proposition $p$), whether some climate goals will be missed (proposition $q$), and whether the former implies the latter (proposition $p\rightarrow q$). The three judgments are interconnected: one cannot consistently accept $p$, $p\rightarrow q$, and $\lnot q$. Let alternatives be complete and consistent judgment sets; in the example,
 
 $$\mathcal{A}=\{\{p,p\rightarrow q,q\},\{\lnot p,p\rightarrow q,q\},\ldots\}.$$
 
@@ -459,7 +459,7 @@ Jury theorems fall into the epistemic camp. What distinguishes them within epist
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jury-theorems" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jury-theorems/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jury-theorems&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jury-theorems/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=jury-theorems" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/jury-theorems/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=jury-theorems&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/jury-theorems/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

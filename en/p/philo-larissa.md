@@ -19,7 +19,7 @@ Since the evidence for Philo’s various epistemological views is philosophicall
 Our evidence indicates (and no scholar disputes this) that Philo began as an adherent of the radical skepticism attributed to Carneades by Clitomachus. The two central questions that the evidence appears to leave open are:
 
 1. Did Philo change his epistemological position in the period preceding the Roman Books?
-2. What was the epistemological position of the Roman Books?
+1. What was the epistemological position of the Roman Books?
 
 In order to understand these questions it is important to know something about the context in which Philo’s views evolved. Several sources make it clear that when Philo arrived in Athens in the 130s BCE, the Academy was sharply divided over the legacy of Carneades. One side, led by Clitomachus, advocated radical skepticism as the authentic Carneadean position, while another, led by Metrodorus of Stratonicea, promoted some form of mitigated skepticism. We know, however, that Philo was elected scholarch in 110/9 BCE as a representative of the Clitomachian, i.e., radically skeptical, wing of the Academy (see Numenius fragment 28). We also know that the epistemological views in his Roman Books in 88 BCE were regarded as shocking innovations by Academics of all kinds (see Cicero *Academica* [*Ac*.] 2.18).
 
@@ -52,24 +52,24 @@ The Stoics’ epistemology was designed to accommodate their belief that it must
 The Academics attacked every part of this Stoic theory—their practice was to argue against all philosophical positions—but their criticism focused, unsurprisingly, on the central notion of the cognitive impression. The Stoics standardly defined a cognitive impression as one that came from what is, was stamped and impressed exactly in accordance with it, and was, accordingly, such that it couldn’t be false (see, e.g., Sextus *Adversus Mathematicos* [*M*] 7.248 or Cicero *Ac*. 2.77). They took this to mean, roughly, that an impression is cognitive if and only if
 
 1. its content is true
-2. it is caused in the appropriate way for correctly representing its object, and
-3. its truth is warranted by the inimitable richness and detail of representation guaranteed by its causal history (see M. Frede 1999)[^frede-1999].
+1. it is caused in the appropriate way for correctly representing its object, and
+1. its truth is warranted by the inimitable richness and detail of representation guaranteed by its causal history (see M. Frede 1999)[^frede-1999].
 
 The general Academic tactic against this view was to concede the possibility that an impression might meet conditions [a] and [b], but argue that condition [c] never obtained. They appealed to our experience of twins etc. and in abnormal states such as dreams, illusions and episodes of madness to show that it was always possible to have a false impression with exactly the same richness and detail of representation as a true one; it follows that meeting condition [b] could never suffice to show that condition [c] obtains, with the result that the warrant claimed in [c] is never available to us. (See, e.g., Sextus *M* 7.402–10 & Cicero *Ac*. 2.84–90).
 
 The Academics used these arguments to point out that if our impressions are never self-warranting in the way cognitive impressions are supposed to be, and if the Stoic definition of the cognitive impression is correct, there is no cognition. Hence, if all knowledge depends on cognitions, as the Stoics claim, nothing at all can be known. The Academics also offered a corollary to this argument, drawing on the Stoic principle of rationality mentioned above:
 
 1. if there are no cognitive impressions (as the Academics have argued)
-2. and if the wise person never assents to a non-cognitive impression (as the Stoics think)
-3. then the wise person will never assent to anything, viz. she will suspend her assent universally.
+1. and if the wise person never assents to a non-cognitive impression (as the Stoics think)
+1. then the wise person will never assent to anything, viz. she will suspend her assent universally.
 
 Thus, according to the Stoic theory, once it is shown that there are no cognitive impressions as they define them, if there are any wise people, they will have no beliefs; and, whether there are any wise people or not, it is never rational to assent to any impression. (See, e.g., Sextus *M* 7.150–7 & Cicero *Ac*. 2.66–8 & 2.77–8).
 
 The Stoics, of course, came up with plenty of sophisticated counter-arguments to the criticisms of the cognitive impression, to which the Academics devised equally subtle responses. But one argument in particular seems to have seriously troubled the Academic students of Carneades: the Stoic “inactivity” objection. This was a very simple practical *reductio*, connected to the corollary argument given above: if the Academics were right it would be impossible to act at all (let alone well), since voluntary action depends on beliefs and thus on assent (see, e.g., Cicero *Ac*. 2.24–5 and 2.34–7). But since action (indeed, good action) is possible, the Academics must be mistaken. The later Academics saw three ways in which they could respond to this counter-argument without giving up their arguments against cognitive impressions. They could:
 
 1. deny the connection the Stoics discerned between voluntary action and belief or assent; or
-2. reject the Stoic principle of rationality by allowing for rationally defensible assent to non-cognitive impressions, i.e., opinions (thus rejecting premise [ii] above and the conclusion [iii]); or
-3. accept the force of the Stoic position by allowing that knowledge must after all be possible, though on some weaker definition of cognition than the Stoic one.
+1. reject the Stoic principle of rationality by allowing for rationally defensible assent to non-cognitive impressions, i.e., opinions (thus rejecting premise [ii] above and the conclusion [iii]); or
+1. accept the force of the Stoic position by allowing that knowledge must after all be possible, though on some weaker definition of cognition than the Stoic one.
 
 These three options turn out to define the three Academic positions Philo held: position [1] was the core of Clitomachus’ defense of radical skepticism; position [2] was the basis of Philo’s defense of mitigated skepticism; and position [3] was the one Philo defended in the Roman Books.
 
@@ -159,7 +159,7 @@ On this reconstruction of his work, Philo eventually abandoned both radical and 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philo-larissa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philo-larissa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philo-larissa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philo-larissa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=philo-larissa" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/philo-larissa/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=philo-larissa&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/philo-larissa/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

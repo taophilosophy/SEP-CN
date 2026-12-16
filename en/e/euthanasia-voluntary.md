@@ -37,10 +37,10 @@ With that brief sketch of the historical background in place, we will proceed fi
 Advocates of voluntary euthanasia typically contend that if a person
 
 1. is suffering from a terminal illness;
-2. is unlikely to benefit from the discovery of a cure for that illness during what remains of her life expectancy;
-3. is, as a direct result of the illness, either suffering intolerable pain, or only has available a life that is unacceptably burdensome (e.g., because the illness has to be treated in ways that lead to her being unacceptably dependent on others or on technological means of life support);
-4. has an enduring, voluntary and competent wish to die (or has, prior to losing the competence to do so, expressed a wish to be assisted to die in the event that conditions (a)-(c) are satisfied); and
-5. is unable without assistance to end her life,
+1. is unlikely to benefit from the discovery of a cure for that illness during what remains of her life expectancy;
+1. is, as a direct result of the illness, either suffering intolerable pain, or only has available a life that is unacceptably burdensome (e.g., because the illness has to be treated in ways that lead to her being unacceptably dependent on others or on technological means of life support);
+1. has an enduring, voluntary and competent wish to die (or has, prior to losing the competence to do so, expressed a wish to be assisted to die in the event that conditions (a)-(c) are satisfied); and
+1. is unable without assistance to end her life,
 
 there should be legal and medical provision to facilitate her being allowed to die or assisted to die.
 
@@ -93,9 +93,9 @@ Perhaps, though, what is really at issue in this objection is whether anyone can
 According to the traditional interpretation of the ‘doctrine of double effect’ it is permissible to act in a way which it is foreseen will have a bad effect, provided only that
 
 1. the bad effect occurs as a side-effect (i.e., indirectly) to the achievement of the act that is directly aimed at;
-2. the act directly aimed at is itself morally good or, at least, morally neutral;
-3. the good effect is not achieved by way of the bad, that is, the bad must not be a means to the good; and
-4. the bad effect must not be so serious as to outweigh the good effect.
+1. the act directly aimed at is itself morally good or, at least, morally neutral;
+1. the good effect is not achieved by way of the bad, that is, the bad must not be a means to the good; and
+1. the bad effect must not be so serious as to outweigh the good effect.
 
 Hence, it is permissible, according to the doctrine of double effect, to, for example, alleviate pain (a good effect) by administering a drug, knowing that doing so will shorten life, but impermissible to administer the same drug with the direct intention of terminating a patient’s life (a bad effect). This latter claim is said to apply regardless of whether the drug is given at the person’s request.
 
@@ -149,7 +149,7 @@ Suppose that the moral case for legalizing voluntary euthanasia and physician-as
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=euthanasia-voluntary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/euthanasia-voluntary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=euthanasia-voluntary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/euthanasia-voluntary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=euthanasia-voluntary" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/euthanasia-voluntary/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=euthanasia-voluntary&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/euthanasia-voluntary/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

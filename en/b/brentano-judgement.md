@@ -314,13 +314,13 @@ To begin with, Brentano challenges the logic contained in the traditional square
 Among others, the following logical relations have been claimed to hold among these propositions (see Parsons 2017)[^parsons-2017]:
 
 1. A contradicts O, and vice versa.
-2. E contradicts I, and vice versa.
-3. A and E can be false but not true together (= law of contrariety)
-4. I and O can be true but not false together (= law of subcontrariety)
-5. A implies I (= subalternation)
-6. E implies O (= subalternation)
-7. I converts into “Some *P* are *S*” (simple conversion)
-8. E converts into “No *P* is *S*” (simple conversion)
+1. E contradicts I, and vice versa.
+1. A and E can be false but not true together (= law of contrariety)
+1. I and O can be true but not false together (= law of subcontrariety)
+1. A implies I (= subalternation)
+1. E implies O (= subalternation)
+1. I converts into “Some *P* are *S*” (simple conversion)
+1. E converts into “No *P* is *S*” (simple conversion)
 
 Brentano rejects almost all these principles. After translating the categorical propositions into existential form, he concludes that (i) and (ii) are the only rules correctly identified by traditional logic. (iii) to (vi) turn out to be mistaken if *S* is an empty term. (vii) and (viii) are correct principles, but no real conversion of a judgement takes place. The converted propositions simply express *one* judgement in two ways. This is why Brentano says that his theory
 
@@ -402,7 +402,7 @@ In sum, Brentano’s theory of double-judgement shows why a reduction of all cat
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=brentano-judgement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/brentano-judgement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=brentano-judgement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/brentano-judgement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=brentano-judgement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/brentano-judgement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=brentano-judgement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/brentano-judgement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

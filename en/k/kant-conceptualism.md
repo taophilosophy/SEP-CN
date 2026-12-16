@@ -58,7 +58,7 @@ Conceptualist readings of Kant thus claim that there is a relevant sense in whic
 
 **Nonconceptualism:** The ‘content’ of an intuition is at least partly nonconceptual, and is sufficient to constitute a cognitive relation to a (putatively) mind-independent object
 
-One caveat worth noting: the qualification concerning “putatively” mind-independent objects is meant to allow for hallucination and illusion (see Allais 2010, 2011a; Roche 2011; Stephenson 2015, 2017; Grüne 2017a; McLear 2017)[^allais-2010][^allais-2011a][^grüne-2017a][^mclear-2017][^roche-2011][^stephenson-2015][^stephenson-2017]. This qualification also provides leeway concerning exactly what is meant by “mind-independent”, especially since Kant’s articulation of Transcendental Idealism entails that finite beings intuit (in some sense) mind-dependent appearances and not (in some sense) mind-independent things as they are in themselves (Allais 2015; see also the entry on Kant’s [transcendental idealism](../k/kant-transcendental-idealism.md)).
+One caveat worth noting: the qualification concerning “putatively” mind-independent objects is meant to allow for hallucination and illusion (see Allais 2010, 2011a; Roche 2011; Stephenson 2015, 2017; Grüne 2017a; McLear 2017)[^allais-2010][^allais-2011a][^grüne-2017a][^mclear-2017][^roche-2011][^stephenson-2015][^stephenson-2017]. This qualification also provides leeway concerning exactly what is meant by “mind-independent”, especially since Kant’s articulation of Transcendental Idealism entails that finite beings intuit (in some sense) mind-dependent appearances and not (in some sense) mind-independent things as they are in themselves (Allais 2015; see also the entry on Kant’s [transcendental idealism](../k/kant-transcendental-idealism.md))[^allais-2015].
 
 One might argue that Kant articulates an endorsement of Conceptualism in §17 of B-Deduction of the first *Critique*, where he says that
 
@@ -81,10 +81,10 @@ One straightforward challenge to the Conceptualism thesis comes from close exami
 Moreover, Kant describes intuition and concept as having opposing kinds of relation to the object they represent. Intuitions are immediately related to their objects while concepts are only mediately so related (B93; see also B33, B41, A109, B3767; Prolegomena, §8 (4: 281); What Real Progress, 20: 266). This gives us the material for the following argument.
 
 1. The content of a cognition (whether intuition or concept) consists in—i.e., is nothing but—a relation to an object
-2. Concepts and intuitions relate to objects in different ways—viz. mediately and immediately
-3. ∴ The content of intuition is different from the content of concepts
-4. Representations are individuated as to type—i.e., intuition or concept—at least partly in virtue of their content
-5. ∴ Intuitions cannot have conceptual content
+1. Concepts and intuitions relate to objects in different ways—viz. mediately and immediately
+1. ∴ The content of intuition is different from the content of concepts
+1. Representations are individuated as to type—i.e., intuition or concept—at least partly in virtue of their content
+1. ∴ Intuitions cannot have conceptual content
 
 This argument, if sound, shows that intuition cannot be related to an object (and thus have ‘content’) by virtue of a *conceptual* content. Thus, one initial worry about Conceptualism is that its framing of its position in terms of ‘content’ does not obviously cohere with how Kant thinks of content. However, the above argument fails to show that concepts (or conceptual synthesis, or the capacity for concept employment) do not play any *other* role in the constitution of an intuition’s relation to an object—perhaps concepts are not the contents of intuitions but are nevertheless necessary for an intuition’s having a relation to an object. Let’s turn then to discussion of how conceptual synthesis could constitute this relation.
 
@@ -135,8 +135,8 @@ Some advocates of Conceptualism (e.g., McDowell 1996, 1998; Ginsborg 2006b; Grü
 Why think that Kant rejects the Content View? McLear (2016b)[^mclear-2016b] provides three arguments against the applicability of the Content View to Kant’s conception of intuition:
 
 1. Kant denies that illusion/hallucination is to be explained by appeal to veridicality conditions of intuitive representation.
-2. Kant holds that a state’s possession of correctness conditions requires combination, which can only occur via acts of the understanding.
-3. Kant’s “modal condition” on cognition requires that sense experience contribute something over and above a correctness condition to the “proof” of the real possibility of a represented object.
+1. Kant holds that a state’s possession of correctness conditions requires combination, which can only occur via acts of the understanding.
+1. Kant’s “modal condition” on cognition requires that sense experience contribute something over and above a correctness condition to the “proof” of the real possibility of a represented object.
 
 According to the first argument, Kant denies that error due to hallucination or illusion may be traced to misrepresentation by intuition. As Kant says,
 
@@ -287,8 +287,8 @@ The Sensibilist case for an alternative reading of the Deduction is abetted by a
 The problem with construing the pure forms of intuition as the product of acts of synthesis is that Kant’s characterization of the mereological structure of a representation produced by such a synthesis is at odds with his characterization of the mereological structure of the pure intuitions. One version or other of this point has been noted by a variety of scholars (Wilson 1975; Aquila 1994; Falkenstein 1995: 139; Mohr 1998: 112–113; Aquila 2001; Bell 2001; Fichant 2004; Banham 2005: ch.6; Messina 2014; McLear 2015; Allison 2015, 410ff; Onof and Schulting 2015; Guyer 2018; Roche 2018)[^allison-2015][^aquila-1994][^aquila-2001][^banham-2005][^bell-2001][^falkenstein-1995][^fichant-2004][^guyer-2018][^mclear-2015][^messina-2014][^mohr-1998][^onof-2015][^roche-2018][^schulting-2015][^wilson-1975]. Here, in brief, is the most straightforward version of the argument challenging Intellectualism:
 
 1. The structure of pure intuition (or its content) is one according to which the parts of the representation are determined by the whole
-2. The structure of a representation that depends for its generation on an act of synthesis is one according to which the whole is determined by its parts
-3. ∴ The pure representations of space and time cannot be dependent on synthetic acts for their generation.
+1. The structure of a representation that depends for its generation on an act of synthesis is one according to which the whole is determined by its parts
+1. ∴ The pure representations of space and time cannot be dependent on synthetic acts for their generation.
 
 The evidence for premise (1) comes in part from the third argument in the Metaphysical Exposition of space (fourth in the case of time):
 
@@ -410,7 +410,7 @@ Johann Gottfried von Herder’s work cited in this entry (in translation):
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-conceptualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-conceptualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-conceptualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-conceptualism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-conceptualism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-conceptualism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-conceptualism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-conceptualism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

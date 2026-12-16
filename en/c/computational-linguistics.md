@@ -62,21 +62,21 @@ A typical (somewhat simplified) sample fragment of a context-free grammar is the
 
 | S[vform:*v*] | → | NP[pers:*p* numb:*n* case:subj] VP[vform:*v* pers:*p* numb:*n*] |
 | ------------ | - | --------------------------------------------------------------- |
-| VP[vform:*v* pers:*p* numb:*n*] | → | V[subcat:_np vform:*v* pers:*p* numb:*n*] NP[case:obj] |
+| VP[vform:*v* pers:*p* numb:*n*] | → | V[subcat:\_np vform:*v* pers:*p* numb:*n*] NP[case:obj] |
 | NP[pers:3 numb:*n*] | → | Det[pers:3 numb:*n*] N[numb:*n*] |
 | NP[numb:*n* pers:3 case:*c*] | → | Name[numb:*n* pers:3 case:*c*] |
 
 Here *v, n, p, c* are variables that can assume values such as ‘past’, ‘pres’, ‘base’, ‘pastparticiple’, … (i.e., various verb forms), ‘1’, ‘2’, ‘3’ (1ˢᵗ, 2ⁿᵈ, and 3ʳᵈ person), ‘sing’, ‘plur’, and ‘subj’, ‘obj’. The *subcat* feature indicates the complement requirements of the verb. The lexicon would supply entries such as
 
-> | V[subcat:_np vform:*pres* numb:sing pers:3] | → | **loves** |
-> | ------------------------------------------- | - | --------- |
+> | V[subcat:\_np vform:*pres* numb:sing pers:3] | → | **loves** |
+> | -------------------------------------------- | - | --------- |
 > | Det[pers:3 numb:sing] | → | **a** |
 > | N[pers:3 numb:sing] | → | **mortal** |
 > | Name[pers:3 numb:sing gend:fem case:subj] | → | **Thetis**, |
 
 allowing, for example, a phrase structure analysis of the sentence “Thetis loves a mortal” (where we have omitted the feature names for simplicity, leaving only their values, and ignored the case feature):
 
-> ![[a tree diagram: at the top, S[pres], a line connects the top node to first, NP[3 sing subj], which connects to, Name[3 sing subj], which connects to ‘Thetis’. A second line from the top node connects to VP[pres 3 sing] which in turn first connects to V[_np pres 3 sing] that connects to ‘loves’. Second it connects to NP[3 sing] that in turn connects to Def[3 sing] (and that to ‘a’) and N[3 sing] (and that to ‘mortal’).]](../assets/computational-linguistics/fig1.png)
+> ![[a tree diagram: at the top, S[pres], a line connects the top node to first, NP[3 sing subj], which connects to, Name[3 sing subj], which connects to ‘Thetis’. A second line from the top node connects to VP[pres 3 sing] which in turn first connects to V[\_np pres 3 sing] that connects to ‘loves’. Second it connects to NP[3 sing] that in turn connects to Def[3 sing] (and that to ‘a’) and N[3 sing] (and that to ‘mortal’).]](../assets/computational-linguistics/fig1.png)
 > **Figure 1**: Syntactic analysis of a sentence as a parse tree
 
 As a variant of CFGs, *dependency grammars* (*DGs*) also enjoy wide popularity. The difference from CFGs is that hierarchical grouping is achieved by directly subordinating words to words (allowing for multiple *dependents* of a *head* *word*), rather than phrases to phrases. For example, in the sentence of figure 1 we would treat *Thetis* and *mortal* as dependents of *loves*, using dependency links labeled *subj* and *obj* respectively, and the determiner *a* would in turn be a dependent of *mortal*, *via* a dependency link *mod* (for *modifier*). *Projective* dependency grammars are ones with no crossing dependencies (so that the descendants of a node form a continuous text segment), and these generate the same languages as CFGs. Significantly, mildly non-projective dependency grammars, allowing a head word to dominate two separated blocks, provide the same generative capacity as the previously mentioned mildly context-sensitive frameworks that are needed for some languages (Kuhlmann 2013)[^kuhlmann-2013].

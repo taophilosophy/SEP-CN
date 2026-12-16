@@ -11,10 +11,10 @@
 So far in Section 3, we have concentrated on the connection between transcendental idealism and Kant’s theory of the meaning and truth of empirical judgments. But in a sense this has gotten the cart before the horse, because above all Kant wants to show that the synthetic a priori judgments expressing the first principles of Kant’s own metaphysics of nature are meaningful and true only if transcendental idealism is correct. As a first step towards showing this, Kant offers the following very famous argument:
 
 1. Empirical judgments, or judgments of experience, are “about,” or directed to, objects of experience.
-2. Given the strongest version of transcendental idealism, the logical forms implicit in the propositional contents of judgments of experience are imposed upon unstructured sensory representations, or conscious perceptions, in order to constitute the objects of experience.
-3. These logical forms are “pure concepts of the understanding” (a priori concepts) or “categories” (a priori concepts insofar as they specifically apply to objects) that are originally derived from pure general logic, when construed as an exhaustive theory of logico-syntactic and logico-semantic forms *of* and *in* propositional contents.
-4. Since the spatiotemporal forms of intuition that necessarily govern all conscious perceptions, and also the pure concepts of the understanding or categories that govern all propositional contents of judgments, alike fall under the faculty of apperception, or rational self-consciousness, when apperception is directly combined with the faculty of the imagination and its figural synthesis or *synthesis speciosa* (the combination of which Kant calls “the original synthetic unity of apperception”), *and since the strongest version of transcendental idealism is true*, it follows that the objectivity of any object of experience is strictly determined by the forms of intuition plus the categories that are alike implicit in judgments of experience about those objects and also literally imposed upon those objects of experience by the faculties of the judging subject in acts of judgment.
-5. Therefore the categories necessarily apply to all and only the objects of experience, and are objectively valid.
+1. Given the strongest version of transcendental idealism, the logical forms implicit in the propositional contents of judgments of experience are imposed upon unstructured sensory representations, or conscious perceptions, in order to constitute the objects of experience.
+1. These logical forms are “pure concepts of the understanding” (a priori concepts) or “categories” (a priori concepts insofar as they specifically apply to objects) that are originally derived from pure general logic, when construed as an exhaustive theory of logico-syntactic and logico-semantic forms *of* and *in* propositional contents.
+1. Since the spatiotemporal forms of intuition that necessarily govern all conscious perceptions, and also the pure concepts of the understanding or categories that govern all propositional contents of judgments, alike fall under the faculty of apperception, or rational self-consciousness, when apperception is directly combined with the faculty of the imagination and its figural synthesis or *synthesis speciosa* (the combination of which Kant calls “the original synthetic unity of apperception”), *and since the strongest version of transcendental idealism is true*, it follows that the objectivity of any object of experience is strictly determined by the forms of intuition plus the categories that are alike implicit in judgments of experience about those objects and also literally imposed upon those objects of experience by the faculties of the judging subject in acts of judgment.
+1. Therefore the categories necessarily apply to all and only the objects of experience, and are objectively valid.
 
 The argument just sketched is a thumbnail version of the Transcendental Deduction of the Pure Concepts of the Understanding in the B edition of the *Critique of Pure Reason* (B129–B169), more commonly known as “the B Deduction.” This is certainly not the place to engage in a critical discussion of the many different possible interpretations of the B Deduction; nor is it the place to relate the B Deduction to the A Deduction. For our purposes right now, the crucial points to notice are three.
 
@@ -32,17 +32,20 @@ The transcendental doctrine of the power of judgment consists of two parts: (1) 
 
 > *Table of Categories*
 >
+>
 > 1. Categories of Quantity: Unity, Plurality, Totality
-> 2. Categories of Quality: Reality, Negation, Limitation
-> 3. Categories of Relation: Inherence and Subsistence (substantia et accidens), Causality and Dependence (cause and effect), community (reciprocity between agent and patient)
-> 4. Categories of Modality: Possibility--Impossibility, Existence--Non-existence, Necessity--Contingency (CPR A80/B106)
+> 1. Categories of Quality: Reality, Negation, Limitation
+> 1. Categories of Relation: Inherence and Subsistence (substantia et accidens), Causality and Dependence (cause and effect), community (reciprocity between agent and patient)
+> 1. Categories of Modality: Possibility--Impossibility, Existence--Non-existence, Necessity--Contingency (CPR A80/B106)
+>
 >
 > *System of Principles*
 >
+>
 > 1. Axioms of Intuition
-> 2. Anticipations of Perception
-> 3. Analogies of Experience
-> 4. Postulates of Empirical Thinking in General (CPR A161/B200)
+> 1. Anticipations of Perception
+> 1. Analogies of Experience
+> 1. Postulates of Empirical Thinking in General (CPR A161/B200)
 
 Two leading questions can now be formulated. First, what bearing does the transcendental schematism of the categories have on the transcendental doctrine of the judgment? As we saw in passing in Section 1, schemata are products of the faculty of imagination, and more specifically, they are supplementary rules for interpreting general conceptual rules in terms of more specific figural spatiotemporal forms and sensory images. Schemata are needed by Kant in order to overcome two apparent gaps: an ontological gap between abstract universals and concrete particulars on the one hand, and a cognitive gap between concepts and intuitions on the other hand. This holds not only at the level of empirical judgment, where the cognitive gap is between the conceptual (attributive or descriptive) parts of the judgment on the one hand and the intuitional (directly referential) parts of the judgment on the other, but also at the transcendental level, where the gap is between pure concepts or categories on the one hand and individual objects of experience on the other. Kant’s seminal idea here is that schemata can mediate between the one side (abstract universals, empirical concepts, pure concepts) and the other side (concrete particulars, empirical intuitions, objects of experience) precisely because they are at once figural-formal and *also* intrinsically sensory. But there is also a decidedly semantic aspect to the doctrine of schematism, because the schemata can be properly regarded as special rules for *interpreting* otherwise uninterpreted items on the one side, in terms of intermediate spatiotemporal sensory structures or models, so that the items on the one side can then be *applied* to items on the other side, which will in turn function as the semantic values of the items on the first side. All the transcendental schemata, according to Kant, express various formal properties of time: properties of “the time-series, the content of time, the order of time, and the sum total of time” (A145/B184–185). What this means then is that every objectively valid judgment, whether empirical or a priori, and in particular synthetic a priori, must implicitly include a schematic a priori formal temporal component that functions as an intermediate structure for interpreting the purely logical elements of judgments and thereby securing their applicability to objects of actual or possible experience.
 

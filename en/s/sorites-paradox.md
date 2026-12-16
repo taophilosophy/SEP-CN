@@ -71,7 +71,7 @@ As with any paradox, four broad types of response appear to be available. One mi
 Alternatively, one might accept that the paradox is a legitimate argument to which logic applies, but then deny its soundness by either
 
 1. rejecting some premise(s), or
-2. denying that it’s valid.
+1. denying that it’s valid.
 
 The most drastic response would be to
 
@@ -204,7 +204,7 @@ According to the multi–range view, an application of a vague term to a given v
 The multi-range theorist hypothesizes that the major premise of the paradox seems true because we confuse it with two weaker, true principles (*op.cit.*:172–5):
 
 1. For any vague term ‘*Φ*’: If $\alpha_{n}$ and $\alpha_{n+1}$ are only incrementally different on a decisive dimension, then any differential application of ‘*Φ*’ as between them is arbitrary. (Of course, differential application is permissible only in the “middle” region of the series where the extensions of the relevant terms overlap.)
-2. For any vague term ‘*Φ*’: If $\alpha_{n}$ and $\alpha_{n+1}$ are only incrementally different on a decisive dimension, then $\Phi\alpha_{n}$ if and only if $\Phi\alpha_{n+1}$, *insofar as $\alpha_{n}$ and $\alpha_{n+1}$ are considered pairwise*. (When speakers consider the items in a sorites series pairwise—1/2, 2/3, 3/4, etc.—they shift categories between pairs.[^note-8])
+1. For any vague term ‘*Φ*’: If $\alpha_{n}$ and $\alpha_{n+1}$ are only incrementally different on a decisive dimension, then $\Phi\alpha_{n}$ if and only if $\Phi\alpha_{n+1}$, *insofar as $\alpha_{n}$ and $\alpha_{n+1}$ are considered pairwise*. (When speakers consider the items in a sorites series pairwise—1/2, 2/3, 3/4, etc.—they shift categories between pairs.[^note-8])
 
 For further development of the idea that vagueness is a form of arbitrariness, see Salles 2021. For criticisms of the multi-range approach generally, see Åkerman 2014, Égré 2015, Sainsbury 2015, Scharp 2015, and Caie 2015. While there isn’t space to review them here, we should note that theorists of vagueness have done a variety of revealing empirical studies investigating ordinary speakers’ use of vague terms. Just for example, see Égré 2009, Ripley 2011, Alxatib & Pelletier 2010, Serchuk *et al.* 2011, Huang 2012, 2013, Égré *et al.* 2013, Leib & Zelcer 2013, Raffman 2014: 136–175.
 
@@ -262,7 +262,7 @@ As with earlier problems concerning the role of existential quantification in su
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sorites-paradox" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sorites-paradox/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sorites-paradox&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sorites-paradox/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sorites-paradox" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sorites-paradox/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sorites-paradox&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sorites-paradox/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -89,10 +89,10 @@ IF first-order logic is an extension of first-order logic. Now, any first-order 
 A formula of $\mathbf{FO}[\tau]$ is in *negation normal form*, if all occurrences of the negation symbol ${\sim}$ immediately precede an atomic formula. The set of *formulas* of IF first-order logic of vocabulary *τ* (or $\mathbf{IFL}[\tau])$ can be defined as the smallest set such that:
 
 1. If *φ* is a formula of $\mathbf{FO}[\tau]$ in negation normal form, *φ* is a formula.
-2. If *φ* is a formula and in *φ* a token of $(\exists x)$ occurs in the syntactic scope of a number of universal quantifiers which include $(\forall y_1),\ldots ,(\forall y_n)$, the result of replacing in *φ* that token of $(\exists x)$ by $(\exists x/\forall y_1 ,\ldots ,\forall y_n)$ is a formula.
-3. If *φ* is a formula and in *φ* a token of $\vee$ occurs in the syntactic scope of a number of universal quantifiers which include $(\forall y_1),\ldots ,(\forall y_n)$, the result of replacing in *φ* that token of $\vee$ by $(\vee /\forall y_1 ,\ldots ,\forall y_n)$ is a formula.
-4. If *φ* is a formula and in *φ* a token of $(\forall x)$ occurs in the syntactic scope of a number of existential quantifiers which include $(\exists y_1),\ldots ,(\exists y_n)$, the result of replacing in *φ* that token of $(\forall x)$ by $(\forall x/\exists y_1 ,\ldots ,\exists y_n)$ is a formula.
-5. If *φ* is a formula and in *φ* a token of $\wedge$ occurs in the syntactic scope of a number of existential quantifiers which include $(\exists y_1),\ldots ,(\exists y_n)$, the result of replacing in *φ* that token of $\wedge$ by $(\wedge /\exists y_1 ,\ldots ,\exists y_n)$ is a formula.
+1. If *φ* is a formula and in *φ* a token of $(\exists x)$ occurs in the syntactic scope of a number of universal quantifiers which include $(\forall y_1),\ldots ,(\forall y_n)$, the result of replacing in *φ* that token of $(\exists x)$ by $(\exists x/\forall y_1 ,\ldots ,\forall y_n)$ is a formula.
+1. If *φ* is a formula and in *φ* a token of $\vee$ occurs in the syntactic scope of a number of universal quantifiers which include $(\forall y_1),\ldots ,(\forall y_n)$, the result of replacing in *φ* that token of $\vee$ by $(\vee /\forall y_1 ,\ldots ,\forall y_n)$ is a formula.
+1. If *φ* is a formula and in *φ* a token of $(\forall x)$ occurs in the syntactic scope of a number of existential quantifiers which include $(\exists y_1),\ldots ,(\exists y_n)$, the result of replacing in *φ* that token of $(\forall x)$ by $(\forall x/\exists y_1 ,\ldots ,\exists y_n)$ is a formula.
+1. If *φ* is a formula and in *φ* a token of $\wedge$ occurs in the syntactic scope of a number of existential quantifiers which include $(\exists y_1),\ldots ,(\exists y_n)$, the result of replacing in *φ* that token of $\wedge$ by $(\wedge /\exists y_1 ,\ldots ,\exists y_n)$ is a formula.
 
 Clauses (2) and (3) allow the degenerate case that the list of universal quantifiers is empty $(n = 0)$. The resulting expressions $(\exists x$/) and $(\vee$/) are identified with the usual existential quantifier $(\exists x)$ and the usual disjunction $\vee$, respectively. Similar stipulations are made about clauses (4) and (5).
 
@@ -119,13 +119,13 @@ Defining the semantics of a logic using GTS is a two-step process. The first ste
 For every vocabulary *τ*, $\mathbf{IFL}[\tau]$ formula *φ*, model $(\tau$ structure) $M$, and variable assignment $g$, a two-player zero-sum game $G(\phi , M, g)$ between player 1 and player 2 is associated.[^note-20] If $g$ is a variable assignment, $g[x/a]$ is the variable assignment which is otherwise like $g$ but maps the variable $x$ to the object $a$.
 
 1. If $\phi = R(t_1 ,\ldots ,t_n)$ and $M, g \vDash R(t_1 ,\ldots ,t_n)$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
-2. If $\phi = t_1 = t_2$ and $M, g \vDash t_1 = t_2$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
-3. If $\phi = {\sim}R(t_1 ,\ldots ,t_n)$ and $M, g \not\vDash R(t_1 ,\ldots ,t_n)$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
-4. If $\phi = {\sim}t_1 = t_2$ and $M, g \not\vDash t_1 = t_2$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
-5. If $\phi = (\psi \; (\wedge /\exists y_1 ,\ldots ,\exists y_n) \; \chi)$, player 1 chooses $\theta \in \{\psi ,\chi \}$ and the rest of the game is as in $G(\theta , M, g)$.
-6. If $\phi = (\psi \; (\vee /\forall y_1 ,\ldots ,\forall y_n) \; \chi)$, player 2 chooses $\theta \in \{\psi ,\chi \}$ and the rest of the game is as in $G(\theta , M, g)$.
-7. If $\phi = (\forall x/\exists y_1 ,\ldots ,\exists y_n)\psi$, player 1 chooses an element $a$ from $\mathrm{M}$, and the rest of the game is as in $G(\psi , M, g[x/a]$).
-8. If $\phi = (\exists x/\forall y_1 ,\ldots ,\forall y_n)\psi$, player 2 chooses an element $a$ from $\mathrm{M}$, and the rest of the game is as in $G(\psi , M, g[x/a]$).
+1. If $\phi = t_1 = t_2$ and $M, g \vDash t_1 = t_2$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
+1. If $\phi = {\sim}R(t_1 ,\ldots ,t_n)$ and $M, g \not\vDash R(t_1 ,\ldots ,t_n)$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
+1. If $\phi = {\sim}t_1 = t_2$ and $M, g \not\vDash t_1 = t_2$, player 2 wins (and player 1 loses); otherwise player 1 wins (and player 2 loses).
+1. If $\phi = (\psi \; (\wedge /\exists y_1 ,\ldots ,\exists y_n) \; \chi)$, player 1 chooses $\theta \in \{\psi ,\chi \}$ and the rest of the game is as in $G(\theta , M, g)$.
+1. If $\phi = (\psi \; (\vee /\forall y_1 ,\ldots ,\forall y_n) \; \chi)$, player 2 chooses $\theta \in \{\psi ,\chi \}$ and the rest of the game is as in $G(\theta , M, g)$.
+1. If $\phi = (\forall x/\exists y_1 ,\ldots ,\exists y_n)\psi$, player 1 chooses an element $a$ from $\mathrm{M}$, and the rest of the game is as in $G(\psi , M, g[x/a]$).
+1. If $\phi = (\exists x/\forall y_1 ,\ldots ,\forall y_n)\psi$, player 2 chooses an element $a$ from $\mathrm{M}$, and the rest of the game is as in $G(\psi , M, g[x/a]$).
 
 Observe that the independence indications play no role in the game rules. Indeed, quantifier independence will be implemented on the level of strategies.
 
@@ -464,7 +464,7 @@ In this entry IF first-order logic and extended IF first-order logic have been s
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-if" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-if/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-if&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-if/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=logic-if" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/logic-if/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=logic-if&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/logic-if/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

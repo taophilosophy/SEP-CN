@@ -184,8 +184,8 @@ As philosophers and psychologists refined the Incongruity Theory in the late 20�
 One way to correct this flaw is to say that humorous amusement is not just any response to incongruity, but a way of *enjoying* incongruity. Michael Clark, for example, offers these three features as necessary and sufficient for humor:
 
 1. A person perceives (thinks, imagines) an object as being incongruous.
-2. The person enjoys perceiving (thinking, imagining) the object.
-3. The person enjoys the perceived (thought, imagined) incongruity at least partly for itself, rather than solely for some ulterior reason (in Morreall 1987, 139–155)[^morreall-1987].
+1. The person enjoys perceiving (thinking, imagining) the object.
+1. The person enjoys the perceived (thought, imagined) incongruity at least partly for itself, rather than solely for some ulterior reason (in Morreall 1987, 139–155)[^morreall-1987].
 
 This version of the Incongruity Theory is an improvement on theories which describe amusement as the perception of incongruity, but it still seems not specific enough. Amusement is one way of enjoying incongruity, but not the only way. Mike W. Martin offers several examples from the arts (in Morreall, 1987, 176)[^morreall-1987]. Sophocles’ *Oedipus the King* has many lines in which Oedipus vows to do whatever it takes to bring King Laius’ killer to justice. We in the audience, knowing that Oedipus is himself that killer, may enjoy the incongruity of a king threatening himself, but that enjoyment need not be humorous amusement. John Morreall (1987, 204–205)[^morreall-1987] argues that a number of aesthetic categories— the grotesque, the macabre, the horrible, the bizarre, and the fantastic—involve a non-humorous enjoyment of some violation of our mental patterns and expectations.
 
@@ -222,10 +222,10 @@ This account of the value of play in children and young animals does not automat
 In humor the abilities we exercise in unusual and extreme ways in a safe setting are related to thinking and interacting with other people. What is enjoyed is incongruity, the violation of our mental patterns and expectations. In joking with friends, for example, we break rules of conversation such as these formulated by H. P. Grice (1975)[^grice-1975]:
 
 1. Do not say what you believe to be false.
-2. Do not say that for which you lack adequate evidence.
-3. Avoid obscurity of expression.
-4. Avoid ambiguity.
-5. Be brief.
+1. Do not say that for which you lack adequate evidence.
+1. Avoid obscurity of expression.
+1. Avoid ambiguity.
+1. Be brief.
 
 We break Rule 1 when for a laugh we exaggerate wildly or say the opposite of what we think. To break Rule 2 we present funny fantasies as if they were facts. If two people at work are rumored to be having an affair, and they haven’t been seen since lunch, we might quip, “They must be in the boiler room making hot monkey love.” Rule 3 is broken to create humor when we reply to an embarrassing question with an evasive answer. “You want to know why I didn’t chip in for the dinner? Well, you know that I’ve been saving up for a new house, right?” We violate Rule 4 in telling most prepared jokes, as Victor Raskin (1984)[^raskin-1984] has shown. A comment or story starts off with an assumed interpretation for a phrase, but then at the punch line, switches to a second, usually opposed interpretation. Consider the line “I love cats. They taste a lot like chicken.” Rule 5 is broken when we turn an ordinary complaint into five minutes of comic rant like those of Lewis Black.
 
@@ -302,7 +302,7 @@ In philosophy of mind, Matthew Hurley, Daniel Dennett, and Reginald Adams (2011)
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humor" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/humor/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=humor&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/humor/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=humor" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/humor/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=humor&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/humor/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

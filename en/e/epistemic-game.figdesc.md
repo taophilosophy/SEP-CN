@@ -104,4 +104,4 @@ The changes from Figure 17 are in what nodes $o_1$ through $o_3$ enclose:
 
 A diagram including a decision table. Circle node *A* has a vertical line labeled *O* to a rectangle enclosing $2,2$. It also has a horizontal line labeled *I* to the
 
-<table> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><i>B</i></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><i>l</i></th> <th><i>r</i></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><i>A</i></th> <th><i>u</i></th> <td>$3,1$</td> <td>$0,0$</td> </tr> <tr> <th><i>d</i></th> <td>$0,0$</td> <td>$1,3$</td> </tr> </tbody> </table>
+<table class="cell-center cellpad-small-dense centered vert-mid inner-boxTH"> <thead style="line-height:1.1em"> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th colspan="2"><i>B</i></th> </tr> <tr> <th>&nbsp;</th> <th>&nbsp;</th> <th><i>l</i></th> <th><i>r</i></th> </tr> </thead> <tbody class="cellpad-small"> <tr> <th rowspan="2"><i>A</i></th> <th><i>u</i></th> <td>$3,1$</td> <td>$0,0$</td> </tr> <tr> <th><i>d</i></th> <td>$0,0$</td> <td>$1,3$</td> </tr> </tbody> </table>

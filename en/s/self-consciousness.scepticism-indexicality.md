@@ -31,7 +31,7 @@ One way to think about Capellen and Dever’s argument against Necessity is as a
 This challenge is taken up by Bermúdez (2016, 2017) whose argument can be simplified as follows:
 
 1. no rationalisation can be complete if an agent can hold every propositional attitude yet not act,
-2. it is possible to hold every propositional attitude in an impersonal action rationalisation yet not act since one believes that one is not the person referred to in the rationalisation (Bermúdez 2017: 15).
+1. it is possible to hold every propositional attitude in an impersonal action rationalisation yet not act since one believes that one is not the person referred to in the rationalisation (Bermúdez 2017: 15).
 
 It follows that impersonal action rationalisations are incomplete, thus vindicating the first conjunct of IIC.
 

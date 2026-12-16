@@ -7,15 +7,15 @@
 *Actual* facts are facts about how things are. For example, Mary *actually* wore her white dress to the party. *Modal* facts, by contrast, are facts about how things could, must, or could not have been. For example, Mary *could have* worn her red dress; but she *couldn’t have* worn a dress that is red and green all over at the same time. Modal reasoning is central to human cognition, since it is pervasive both in philosophy and in every-day contexts. It involves investigating and evaluating claims about what is possible, impossible, essential, necessary, and contingent. Some things could have been different than they actually are, other things could not have been. And some things could have more easily been true than other things. Here are some examples of different kinds of modal claims:
 
 1. Although Antonella, Michael, and Anand are philosophers, they *could have been* musicians in a band called *Supervenience*.
-2. While Hillary Clinton lost the 2016 election, she could have won.
-3. It is impossible for Franco to have parents other than Mario and Emilia, since Franco’s parents are essential to him.
-4. Necessarily, if it is raining, then it is raining.
-5. It is impossible for something to fall under both the concept of a bachelor and the concept of a married male at the same time.
-6. Mark must be in the room, since I hear him in there.
-7. It is not possible for material objects to move faster than the speed of light.
-8. One cannot travel from Rome to New York in less than 3 hours.
-9. Lisa can fit both a beach umbrella and a beach chair into the trunk of her car.
-10. Italy could more easily have been in the 2018 World Cup Final than the U.S.
+1. While Hillary Clinton lost the 2016 election, she could have won.
+1. It is impossible for Franco to have parents other than Mario and Emilia, since Franco’s parents are essential to him.
+1. Necessarily, if it is raining, then it is raining.
+1. It is impossible for something to fall under both the concept of a bachelor and the concept of a married male at the same time.
+1. Mark must be in the room, since I hear him in there.
+1. It is not possible for material objects to move faster than the speed of light.
+1. One cannot travel from Rome to New York in less than 3 hours.
+1. Lisa can fit both a beach umbrella and a beach chair into the trunk of her car.
+1. Italy could more easily have been in the 2018 World Cup Final than the U.S.
 
 Sentences (1)–(10) instantiate different kinds of modality. (1–3) are most naturally interpreted to be about *metaphysical* modality; (4) about *logical* modality, (5) about *conceptual* modality, (6) about *epistemic* modality, (7) about *physical* modality, (8) about *technological* modality, and (9–10) about *practical* modality.
 
@@ -168,8 +168,8 @@ Chalmers (1996, 2002, 2010: Ch. 6) affirms an even stronger link between conceiv
 (WMR) is constructed out of three distinctions:
 
 1. *prima facie* vs. *ideal* conceivability
-2. *positive* vs. *negative* conceivability
-3. *primary* vs. *secondary* conceivability and possibility
+1. *positive* vs. *negative* conceivability
+1. *primary* vs. *secondary* conceivability and possibility
 
 *Prima facie* conceivability is one’s initial assessment of whether a described hypothesis is possible, without engaging in careful reasoning about the hypothesis. Better reasoning often gives one reason to doubt *prima facie* conceivability. *Ideal* conceivability, by contrast, involves a kind of reasoning that cannot be weakened by further reasoning. If some proposition is ideally conceivable, then that proposition is the case from the perspective of a hypothetical reasoner who is “free of all cognitive limitations” (Chalmers 2002: 148)[^chalmers-2002] and free from error due to lack of attention. For Chalmers this is sufficient for ideal reasoning to be safe from modal error. This is why, for Chalmers, an *entailment* link between conceivability and possibility can be forged only when *ideal* conceivability is in play.
 
@@ -318,7 +318,7 @@ Importantly, many that defend intuition hold that they are fallible and revisabl
 
 Nothing can be red all over and green all over at the same time.
 
-BonJour maintains that we directly grasp the necessity of (RG). For him, (RG) is self-evident or just *seems* necessarily true. So, on the view that intuitions justify, our intuitions provide at least *prima facie* justification for (RG). (See Levin 2007 for skepticism about the justificatory status of intuitions in relation to essentialism, such as the essentiality of origins or fundamental kind; for further discussion see [arguments for origin essentialism](https://plato.stanford.edu/entries/essential-accidental/origin-essentialism.html) in the entry on [essential vs. accidental properties](../e/essential-accidental.md).)
+BonJour maintains that we directly grasp the necessity of (RG). For him, (RG) is self-evident or just *seems* necessarily true. So, on the view that intuitions justify, our intuitions provide at least *prima facie* justification for (RG). (See Levin 2007 for skepticism about the justificatory status of intuitions in relation to essentialism, such as the essentiality of origins or fundamental kind; for further discussion see [arguments for origin essentialism](https://plato.stanford.edu/entries/essential-accidental/origin-essentialism.html) in the entry on [essential vs. accidental properties](../e/essential-accidental.md).)[^levin-2007]
 
 George Bealer (1996, 1998, 1999a,b, 2002; Bealer in Bealer & Strawson 1992)[^bealer-1992] integrates understanding and intuition in order to explain knowledge of modality. As an intuitionist, Bealer takes intuitions to count as (*prima facie*) evidence. According to Bealer’s *Modal Reliabilism* “something is a basic source of evidence iff it has an appropriate kind of reliable tie to the truth” (Bealer 1999a: 34)[^bealer-1999a]. He articulates a notion of *determinate understanding* (or determinate concept possession) that casts light on how our modal intuitions can be appropriately truth-tracking and, thus *reliable*. Roughly, *determinate understanding* (or concept possession) excludes any partial misunderstanding or incomplete understanding of the concept(s) in question. It ultimately amounts to a form of understanding that is *incorrigible* by improvement of the subject’s cognitive condition or conceptual repertoire (see Bealer 2002: 104)[^bealer-2002]. So, if we determinately understand a specific concept, we will have truth-tracking intuitions (and therefore also truth-tracking *modal intuitions*) about propositions in which this concept is involved. For example, it is because one determinately understands the concepts of a *square* and a *triangle*, that their intuition that nothing can be both a square and a triangle is truth-tracking and, thus, provides them with evidence that it is *impossible* for something to be both a square and a triangle.
 
@@ -365,7 +365,7 @@ One of the reasons for the growth of interest in essentialism in the epistemolog
 The essentialist claim *that our modal knowledge depends on our essentialist knowledge* raises two main questions:
 
 1. How do we *gain* knowledge of essences in the first place?
-2. How do we *transition* from essentialist knowledge to modal knowledge?
+1. How do we *transition* from essentialist knowledge to modal knowledge?
 
 Following Fine, E.J. Lowe (2008, 2012)[^lowe-2008][^lowe-2012] characterizes the essence of $x$ as the real definition of $x$. Lowe’s answer to (a) is thus straightforward: we know the essence of $x$ simply by *understanding what x is*. Unfortunately, Lowe does not elaborate on his notion of *understanding* (see Tahko 2017, 2018 for discussion)[^tahko-2017][^tahko-2018]. Instead, he puts forward a transcendental argument for the claim that we have knowledge of essence. According to this,
 
@@ -526,10 +526,10 @@ For other discussions involving abduction see Hanrahan (2017)[^hanrahan-2017].
 **The Priority Question:** Fischer’s TEM makes it seem that our justification for extraordinary modal claims always comes by way of having a theory first. However, one might wonder if sometimes we have justification for extraordinary modal claims prior to building theories that would justify them. Consider the following:
 
 1. For Berkeley, it is inconceivable for a tree to exist unperceived by anyone.
-2. If $p$ is inconceivable for $S$, then $S$ has justification for believing that p is impossible.
-3. So, Berkeley has justification for believing that it is impossible for a tree to exist, or anything for that matter, unperceived by anyone.
-4. Idealism is the view that existence depends on perception. *Esse est percipe*.
-5. So, Berkeley has justification for idealism.
+1. If $p$ is inconceivable for $S$, then $S$ has justification for believing that p is impossible.
+1. So, Berkeley has justification for believing that it is impossible for a tree to exist, or anything for that matter, unperceived by anyone.
+1. Idealism is the view that existence depends on perception. *Esse est percipe*.
+1. So, Berkeley has justification for idealism.
 
 However, Fischer’s TEM appears to hold that Berkeley must first believe with justification Idealism, for him to believe that a tree cannot exist unperceived by anyone. This result appears to contradict how we sometimes use conceivability to gain justification in order to believe a theory. (For further critical discussion of Fischer’s account, see Biggs 2017 and Wirling 2020)[^biggs-2017][^biggs-2017-2][^biggs-2020][^fischer-2017][^fischer-2017-2][^wirling-2020].
 
@@ -565,7 +565,7 @@ Possibility and necessity are thus to be explained by reference to semantic rule
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modality-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modality-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modality-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modality-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=modality-epistemology" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/modality-epistemology/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=modality-epistemology&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/modality-epistemology/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

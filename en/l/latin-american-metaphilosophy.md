@@ -37,8 +37,8 @@ The principal purely descriptive question in those debates concerns whether phil
 The descriptive question about the existence of a Latin American (academic) philosophy can be sharpened by breaking it down into smaller questions concerning the truth of each of the following claims:
 
 1. Philosophy exists in Latin America as a practice or discipline autonomous from the sciences, theology, literature, politics, and education.
-2. There are stable philosophical traditions and communities in the region, of the sort commonly found in major centers of Western philosophy.
-3. Philosophy has acquired professional and institutional status according to current Western standards (i.e., it is properly represented in educational systems, learned societies, associations, journals, presses, etc.).
+1. There are stable philosophical traditions and communities in the region, of the sort commonly found in major centers of Western philosophy.
+1. Philosophy has acquired professional and institutional status according to current Western standards (i.e., it is properly represented in educational systems, learned societies, associations, journals, presses, etc.).
 
 #### 2.1.1 Philosophy’s Autonomy and “Normalcy”
 
@@ -91,8 +91,8 @@ Therefore, it seems that the invisibility problem is closely connected with the 
 According to distinctivists, a chief distinguishing characteristic of Latin American philosophy is—or should be—authenticity, a feature of any “philosophical product that, like any other cultural product has integrity and is devoid of falsity or pretense. In this sense, we say, for example, that Kant’s philosophy is authentic, but spiritism is pseudo-philosophy” (Salazar Bondy 1968, pp. 100–101, my translation)[^salazar-1968]. Salazar (1968, p. 101) and (Hurtado 2006, p. 209)[^hurtado-2006] distinguish authenticity from *peculiarity*, the regional coloring of a philosophical product that is characteristically Latin American. A philosophical work may be peculiar by virtue of discussing a Latin American theme or by virtue of being the product of a Latin American author, even when it could lack authenticity, originality, or both. At the same time, it could be original and/or authentic without being peculiar. Since a full account of such conceptual inter-relations goes beyond our present purpose, let’s stipulate that a Latin American philosophy is
 
 1. *Original* just in case it is creative, non-imitative, or novel;
-2. *Authentic* just in case it is genuine or non-spurious; and
-3. *Peculiar* just in case it is characteristically Latin American.
+1. *Authentic* just in case it is genuine or non-spurious; and
+1. *Peculiar* just in case it is characteristically Latin American.
 
 As pointed out by Salazar, feature (3) is the cheapest of all: it can easily be obtained by a work whose topic, or even author, is relevantly related to Latin America. Although, as we’ll soon see, peculiarity may be what some distinctivists actually have in mind, more often they care most about authenticity—holding that originality will come ‘for añadidura’ (as an addition).
 
@@ -118,8 +118,8 @@ Objections along these lines (e.g., Gracia 2003 and Hurtado 2007)[^gracia-2003][
 There is, however, another distinctivist theory that might be plausible: circumstantialism. Famously expounded by the Mexican Leopoldo Zea (1912–2004), its main concern is authenticity. Putting aside its contention that an authentic philosophy is bound to acquire originality and peculiarity at some point, here is circumstantialism’s main argument:
 
 1. All philosophical works are authentic in that they invariably show the cultural circumstance of their production.
-2. *Therefore*, all Latin American philosophical works show the cultural circumstance of their production.
-3. *Therefore*, all Latin American philosophical works are authentic.
+1. *Therefore*, all Latin American philosophical works show the cultural circumstance of their production.
+1. *Therefore*, all Latin American philosophical works are authentic.
 
 Consistent with this argument, the circumstantialist maintains,
 
@@ -170,7 +170,7 @@ According to Moulines, conditions (1) through (4) express an understanding of La
 Another mid-way position to be considered here was developed in Nuccetelli 2002, 2009, and 2020. It proposes a set of conditions that are taken to be both necessary and jointly sufficient for being an instance of a *characteristically* Latin American philosophy—namely, that any qualifying work must
 
 1. Contain philosophical arguments or methods that are sufficiently original, and
-2. Be sensitive to a Latin America context.
+1. Be sensitive to a Latin America context.
 
 Any work satisfying (1) and (2) would count as characteristically Latin American in Nuccetelli’s sense. She further contends that there is a robust body of philosophical work in Latin America that satisfies these conditions. It is mostly devoted to issues of moral, social, and political philosophy and includes the works of both, non-academic and academic philosophers. Thus construed, Latin American philosophy comes out as a branch of applied philosophy and its existence is consistent with that of universal philosophy—which is grounded in a variety of traditions of Western philosophy and devoted to problems that have universal import such as knowledge and skepticism, the nature of consciousness, moral reasoning, and the existence and attributes of God. A Latin American philosopher may cultivate either universal philosophy or some branch of applied philosophy, including Latin American philosophy. From the time of the Founders to the present, there has been a long list of those who in fact did both.
 
@@ -203,7 +203,7 @@ At the same time, ‘Hispanic philosophy’ and ‘Latinx/o/a philosophy’ are 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-metaphilosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/latin-american-metaphilosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=latin-american-metaphilosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/latin-american-metaphilosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=latin-american-metaphilosophy" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/latin-american-metaphilosophy/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=latin-american-metaphilosophy&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/latin-american-metaphilosophy/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

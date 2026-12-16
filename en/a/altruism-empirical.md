@@ -165,15 +165,15 @@ Subjects assigned to the high-empathy condition were instructed to
 Four steps were taken to manipulate the perceived potential for negative social evaluation. In the low-potential condition (1991: 132):
 
 1. Subjects were told that they would be the only person ever to read the communicator’s notes, and the notes were delivered in a sealed envelope.
-2. Subjects were assured that the questionnaires reporting their reactions to Janet’s note would be anonymous.
-3. Subjects’ responses to the invitation to participate in the long-term relationship study were returned to the professor in a sealed envelope, so no one would know if they did not want to help Janet. (Since they believed the professor had not read Janet’s note, they could be expected to surmise that he would not know that Janet needed a friend.)
-4. In the letter inviting them to participate in the relationship study, subjects were told that Janet would be contacted “only if you want a meeting; if you do not, then we will not contact the communicator and he or she will not know that you were ever asked about actually meeting”.
+1. Subjects were assured that the questionnaires reporting their reactions to Janet’s note would be anonymous.
+1. Subjects’ responses to the invitation to participate in the long-term relationship study were returned to the professor in a sealed envelope, so no one would know if they did not want to help Janet. (Since they believed the professor had not read Janet’s note, they could be expected to surmise that he would not know that Janet needed a friend.)
+1. In the letter inviting them to participate in the relationship study, subjects were told that Janet would be contacted “only if you want a meeting; if you do not, then we will not contact the communicator and he or she will not know that you were ever asked about actually meeting”.
 
 In the high-potential condition (1991: 133):
 
 1. Subjects were told that the experimenter would read the communicator’s notes, collect the questionnaire when the subject completed it, and compare the content of the notes with the impressions the subject formed.
-2. No envelope was provided for their response to the invitation to participate in the long-term relationship study, so subjects could infer that the experimenter would know about Janet’s need for a friend, about their emotional reaction to Janet, and would also know whether or not they had agreed to help Janet.
-3. Subjects were told that Janet would know if they decided not to help.
+1. No envelope was provided for their response to the invitation to participate in the long-term relationship study, so subjects could infer that the experimenter would know about Janet’s need for a friend, about their emotional reaction to Janet, and would also know whether or not they had agreed to help Janet.
+1. Subjects were told that Janet would know if they decided not to help.
 
 As Batson notes, procedures in the high-potential condition
 
@@ -303,7 +303,7 @@ On a more positive note, it seems that Batson and his associates have shown quit
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism-empirical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/altruism-empirical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=altruism-empirical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/altruism-empirical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=altruism-empirical" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/altruism-empirical/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=altruism-empirical&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/altruism-empirical/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

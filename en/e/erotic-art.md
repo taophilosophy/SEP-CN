@@ -165,11 +165,11 @@ Pornographic representations are sexually explicit and rich in anatomical detail
 Levinson also wishes to separate erotic art from pornography in terms of the kind of response they call for, yet his argument is markedly different from Scruton’s. Here’s a summary of Levinson’s argument:
 
 1. Erotic art consists of images centrally aimed at a certain sort of reception (R1).
-2. Pornography consists of images centrally aimed at a certain sort of reception (R2).
-3. R1 essentially involves attention to form/vehicle/medium/manner, and so entails treating images as in part opaque.
-4. R2 essentially excludes attention to form/vehicle/medium/manner, and so entails treating images as wholly transparent.
-5. R1 and R2 are incompatible.
-6. Hence, nothing can be both erotic art and pornography; or at the least, nothing can be coherently projected as both erotic art and pornography; or at the very least, nothing can succeed as erotic art and pornography at the same time. (2005: 239)
+1. Pornography consists of images centrally aimed at a certain sort of reception (R2).
+1. R1 essentially involves attention to form/vehicle/medium/manner, and so entails treating images as in part opaque.
+1. R2 essentially excludes attention to form/vehicle/medium/manner, and so entails treating images as wholly transparent.
+1. R1 and R2 are incompatible.
+1. Hence, nothing can be both erotic art and pornography; or at the least, nothing can be coherently projected as both erotic art and pornography; or at the very least, nothing can succeed as erotic art and pornography at the same time. (2005: 239)
 
 Elsewhere in the article Levinson makes it clear that by “R1” he means aesthetic delight or aesthetic experience and that “R2” refers to sexual arousal and release:
 
@@ -180,11 +180,11 @@ This has been the single most influential argument in recent debates on the rela
 As opposed to key representatives of modern aesthetics, both Levinson and Scruton have no problem acknowledging the existence of erotic art. However, they do object very strongly to the possibility of there being pornographic art, and it’s not hard to discern in their respective objections—which rely on notions such as beauty, contemplation, ideal form, aesthetic experience—the remnants and residual influence of modern aesthetics. This is less obvious in Christy Mag Uidhir’s attempt to draw a line between pornography and art. While Scruton insists on the controversial connection between art and beauty, and Levinson builds his case on the idea that a work of art’s main purpose is to produce an aesthetic experience and draw attention to its own formal features, Mag Uidhir’s argument does not rely on any such substantial claims. He does not even claim that art has or should have a purpose. Mag Uidhir asks us only to accept that *if* a work of art has a purpose, including perhaps the purpose of sexual titillation as is the case in erotic art, then that purpose must be manner specific. Here’s how he arrives at his exclusivist position (2009: 194):
 
 1. If something is pornography, then that something has the purpose of sexual arousal (of some audience).
-2. If something is pornography, then that something has the purpose of sexual arousal and that purpose is manner inspecific.
-3. If something is art, then if that something has a purpose, then that purpose is manner specific.
-4. If something is art, then if that something has the purpose of sexual arousal, then that purpose is manner specific.
-5. A purpose cannot be both manner specific and manner inspecific.
-6. Therefore, if something is pornography, then it is not art.
+1. If something is pornography, then that something has the purpose of sexual arousal and that purpose is manner inspecific.
+1. If something is art, then if that something has a purpose, then that purpose is manner specific.
+1. If something is art, then if that something has the purpose of sexual arousal, then that purpose is manner specific.
+1. A purpose cannot be both manner specific and manner inspecific.
+1. Therefore, if something is pornography, then it is not art.
 
 For a purpose to be manner specific, according to Mag Uidhir, is for it to be essentially constituted both by an action (or state of affairs) and a manner, such that the purpose is to perform that action (or bring about that state of affairs) in that particular manner. A purpose is manner inspecific, on the other hand, if failure to perform the action (or bring about the state of affairs) in the prescribed manner does not necessarily constitute failure to satisfy the purpose.
 
@@ -284,7 +284,7 @@ In sum, it will be clear that any serious thinking about erotic art leads to fun
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erotic-art" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/erotic-art/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=erotic-art&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/erotic-art/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=erotic-art" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/erotic-art/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=erotic-art&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/erotic-art/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

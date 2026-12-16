@@ -97,8 +97,8 @@ This is about the only clear point about how forgiveness relates to atonement. T
 Many defend the common view, arguing that forgiveness should (or maybe even conceptually must only) be done in response to the wrongdoer’s performance of various acts that constitute at least partial atonement. Charles Griswold, developing an approach that has been inspired by Bishop Butler’s seminal discussion of forgiveness and resentment, argues that *x* forgives *y* for *R* iff
 
 1. *x* foreswears revenge against *y* for *R*, and
-2. *x* appropriately moderates *x*’s resentment of *y* due to *R*, and
-3. *x* “commits to work to a frame of mind in which even that resentment is let go” (Griswold 2007: 42)[^griswold-2007].
+1. *x* appropriately moderates *x*’s resentment of *y* due to *R*, and
+1. *x* “commits to work to a frame of mind in which even that resentment is let go” (Griswold 2007: 42)[^griswold-2007].
 
 Condition (iii) implies that the wrongdoer must have done something to warrant the victim’s letting go of resentment; these things will amount to offering atonement. Why?
 
@@ -195,9 +195,9 @@ Apology isn’t always necessary for atonement, such as in Radzik’s rubber vas
 One repents of a wrong action when one
 
 1. admits that one performed the action in question,
-2. admits that the action was wrong,
-3. admits that one bears at least some blame for having performed the action, and
-4. resolves to amend one’s ways (Swinburne 1989: 82)[^swinburne-1989].
+1. admits that the action was wrong,
+1. admits that one bears at least some blame for having performed the action, and
+1. resolves to amend one’s ways (Swinburne 1989: 82)[^swinburne-1989].
 
 The resolution to amend one’s ways includes a resolution to make amends to the victim, and a resolution to not perform similar actions in the future. The latter resolution may require one to repudiate and seek to change aspects of one’s character (J. Murphy 2003)[^murphy-2003]. The Greek word that translates as “repentance” is “metanoia”, which means to make a fundamental change of one’s mind or outlook. A repentant person changes her outlook about her past actions for the right reason; you’re not repentant if you decide to amend your ways not because you care at all about being blameworthy for having done something wrong, but because you don’t want to be caught, or you don’t want to be thought of poorly. One repents when one resolves to amend one’s ways because of how one has blameworthily wronged another person.
 
@@ -248,10 +248,10 @@ The relationship between punishment and atonement has been highly disputed. Part
 According to contemporary western views of punishment, for an act to count as punishment it must
 
 1. impose some cost or hardship (which could amount to the loss of an opportunity or privilege),
-2. be done intentionally by the punisher,
-3. be imposed in response to what is believed to be a wrong act,
-4. be imposed as a way of expressing condemnation or censure of the act, and
-5. be performed by a recognized authority (see the entry on [punishment](../l/legal-punishment.md)).
+1. be done intentionally by the punisher,
+1. be imposed in response to what is believed to be a wrong act,
+1. be imposed as a way of expressing condemnation or censure of the act, and
+1. be performed by a recognized authority (see the entry on [punishment](../l/legal-punishment.md)).
 
 In this sense, most acts of penance and reparation—unless imposed by a recognized authority—will not amount to punishment. Typical punishments, on this notion, include: fines, prison sentences, the death penalty, court ordered community service, and time-outs declared by parents.
 
@@ -446,8 +446,8 @@ More sophisticated moral influence views work around the above objections. They 
 However, even these more sophisticated views face a host of objections:
 
 1. they do not adequately account for the Biblical ideas that Christ’s atoning work is substitutionary, representative, and expiatory (Crisp 2020b)[^crisp-2020b],
-2. they cannot explain why Christ’s death is crucial for atonement (Pugh 2014: 132)[^pugh-2014], and
-3. they cannot account for the Biblical language of sacrifice.
+1. they cannot explain why Christ’s death is crucial for atonement (Pugh 2014: 132)[^pugh-2014], and
+1. they cannot account for the Biblical language of sacrifice.
 
 ## 5. Recent Theories
 
@@ -540,7 +540,7 @@ One thing the feminist and womanist critiques show is that there is need for fur
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atonement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/atonement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=atonement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/atonement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=atonement" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/atonement/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=atonement&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/atonement/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -601,18 +601,18 @@ On this view, forgiveness should come after atonement.
 [^note-15]: A categorical apology includes:
 
 1. a corroboration of the factual record of the events relevant to the wrong in question,
-2. acceptance of blame (as opposed to merely expressing sympathy for the harm done, or describing the action as accidental),
-3. possession of appropriate standing to accept blame for the wrongdoing,
-4. identification of each harm,
-5. identification of the moral principles underlying each harm, thus indicating an awareness of the values that were at stake with the wrong,
-6. commitment to moral principles underlying each harm,
-7. recognition of the victim as a moral interlocutor—as someone to be morally respected who is worthy of engaging in moral discourse,
-8. categorical regret—believing the action was a mistake and wishing that one hadn’t done it,
-9. performance of the apology—expressing the apology to the victim,
-10. reform—committing to not reoffend and demonstrating this commitment,
-11. redress—taking practical responsibility for the harms caused and offering appropriate remedies and redress, and accepting appropriate legal sanctions for the wrong,
-12. intentions for apologizing—the primary aim of apologizing is to advance the victim’s well-being and right the wrong, and
-13. emotions—feeling an appropriate range of sorrow and guilt for the wrongdoing and sympathy and empathy towards the victim.
+1. acceptance of blame (as opposed to merely expressing sympathy for the harm done, or describing the action as accidental),
+1. possession of appropriate standing to accept blame for the wrongdoing,
+1. identification of each harm,
+1. identification of the moral principles underlying each harm, thus indicating an awareness of the values that were at stake with the wrong,
+1. commitment to moral principles underlying each harm,
+1. recognition of the victim as a moral interlocutor—as someone to be morally respected who is worthy of engaging in moral discourse,
+1. categorical regret—believing the action was a mistake and wishing that one hadn’t done it,
+1. performance of the apology—expressing the apology to the victim,
+1. reform—committing to not reoffend and demonstrating this commitment,
+1. redress—taking practical responsibility for the harms caused and offering appropriate remedies and redress, and accepting appropriate legal sanctions for the wrong,
+1. intentions for apologizing—the primary aim of apologizing is to advance the victim’s well-being and right the wrong, and
+1. emotions—feeling an appropriate range of sorrow and guilt for the wrongdoing and sympathy and empathy towards the victim.
 
 [^note-16]: Costly apologies may involve a thoughtful or costly gift, or may be offered in a way that is inconvenient or embarrassing for the wrongdoer. Even costly apologies may not suffice to atone when the wrongdoing is severe and has resulted in considerable harm to the victim. In those cases, the wrongdoer seems to owe more to the victim than just apology—reparation or restitution is also required. The victim may be unable to reconcile with the wrongdoer until reparation or restitution has been provided (or has begun to be provided).
 

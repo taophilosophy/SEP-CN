@@ -47,26 +47,26 @@ We know that *Or Hashem* was written over a long period of Crescas’s life – 
 The structure of *Or Hashem* is based on a hierarchical arrangement of Jewish dogma opposed to the Maimonides thirteen principles of faith.[^note-13] Crescas separates his book into four different essays:
 
 1. The existence of God (and relevant topics like his unity, his attributes, etc.). This is the foundation of all religious belief.[^note-14]
-2. The six foundations of the law, without which the existence of the Torah (and in general of all revealed law) is impossible (*Or Hashem*, 123). These six foundations are:
-3. God’s knowledge of all things in existence (including all particulars)
-4. God’s providence
-5. God’s power
-6. Prophecy
-7. Free will
-8. The purpose of the Torah
-9. Obligatory beliefs. The existence of the Torah is possible without them, but if someone denies them he is a heretic. There are eight general beliefs in the obligatory category:
-10. The creation of the world
-11. The survival of the soul after death
-12. Reward and Punishment (as per degree of conformity to the divine commandments)
-13. Resurrection
-14. The eternity of the Torah
-15. The prophetic stature of Moses
-16. The *Urim and Tumim* (a mystical tool of the High Priest through which he could ask God questions)
-17. The Messiah There are three specific obligatory beliefs related to special religious obligations:
-18. Prayer and the priestly benediction
-19. Repentance
-20. Rosh Hashana, The Fast of Kippur and the three pilgrimage festivals.
-21. Fourteen beliefs for which the Torah does not clearly establish what the correct opinions are. Regarding these beliefs Crescas explores the different options and tries, using the interpretation of the traditional Jewish sources together with philosophical enquiry, to establish the correct view.
+1. The six foundations of the law, without which the existence of the Torah (and in general of all revealed law) is impossible (*Or Hashem*, 123). These six foundations are:
+1. God’s knowledge of all things in existence (including all particulars)
+1. God’s providence
+1. God’s power
+1. Prophecy
+1. Free will
+1. The purpose of the Torah
+1. Obligatory beliefs. The existence of the Torah is possible without them, but if someone denies them he is a heretic. There are eight general beliefs in the obligatory category:
+1. The creation of the world
+1. The survival of the soul after death
+1. Reward and Punishment (as per degree of conformity to the divine commandments)
+1. Resurrection
+1. The eternity of the Torah
+1. The prophetic stature of Moses
+1. The *Urim and Tumim* (a mystical tool of the High Priest through which he could ask God questions)
+1. The Messiah There are three specific obligatory beliefs related to special religious obligations:
+1. Prayer and the priestly benediction
+1. Repentance
+1. Rosh Hashana, The Fast of Kippur and the three pilgrimage festivals.
+1. Fourteen beliefs for which the Torah does not clearly establish what the correct opinions are. Regarding these beliefs Crescas explores the different options and tries, using the interpretation of the traditional Jewish sources together with philosophical enquiry, to establish the correct view.
 
 ## 3. God’s existence and attributes
 
@@ -87,8 +87,8 @@ In the early stage of his writing[^note-16] Crescas accepted the opinion of Maim
 The major elements of this synthesis are:
 
 1. The opinion that human attributes and divine attributes are common in essence but divergent in quantity. Crescas’s most probable source here is Gersonides.[^note-18]
-2. The infinity of the divine attributes both in number and in strength. His source here is probably Duns Scotus.
-3. The differentiation between the indefinable essence of God and the attributes that are related to that essence. His source for this position is the apostate Abner of Burgos.
+1. The infinity of the divine attributes both in number and in strength. His source here is probably Duns Scotus.
+1. The differentiation between the indefinable essence of God and the attributes that are related to that essence. His source for this position is the apostate Abner of Burgos.
 
 The three elements of this approach existed before Crescas in the writings of different thinkers, but no one had put them all together. In Crescas’s opinion, humans cannot understand the true essence of God, and nor can they speak of him but negatively (like the opinion of Maimonides). But according to Crescas, there is another kind of attribute: those that are relative to the divine essence. These attributes do not describe the divine essence, but they do describe things that always accompany the divine essence, in much the same way a flame accompanies a live coal. These attributes have the same essence as human attributes, but they are infinite in both number and strength. With this position Crescas pulls together the Aristotelian anti-Maimonidean opinion of Gersonides, Duns Scotus’s Franciscan critique of Aquinas’s understanding of Aristotle, and the Neo-Platonic opinion of Abner in his formulation of a new anti-Aristotelian critique of Maimonides (Sadik 2011)[^sadik-2011].
 
@@ -105,8 +105,8 @@ In Aristotle’s opinion, the infinite does not exist in practice but only in po
 Crescas holds three original opinions regarding the infinite:[^note-20]
 
 1. The possibility of adding something to the infinite
-2. The possibility of including an infinite within another infinite
-3. Mathematical applications derived from the difference between an infinite in potential and an infinite in practice.
+1. The possibility of including an infinite within another infinite
+1. Mathematical applications derived from the difference between an infinite in potential and an infinite in practice.
 
 In the philosophy of Crescas, two infinites are not automatically the same. There are differences between various infinite things. We know two very different categories of infinite: the infinite that is limitless without qualification, and the infinite that is limitless in one entire dimension but limited in other dimensions. For example, we can imagine a line that is infinite in both directions (the first category of infinite) and a line that is infinite in only one direction, i.e. a ray (the second category of infinite). The differences between the two categories are of course more apparent (and more complex) in the case of spatial planes and volumes. Crescas accepts the existence of the second category and draws the conclusion that in such cases we can add something to an infinite. If we have two distinct infinite rays starting at the same point, and I add some dimension (A) to the finite end of one of them, the consequence of this act is that I have now two infinite rays that are different in their dimensions, for one is smaller (only infinite) and one bigger (infinite + A). The same is true regarding the question of an infinite that can include another infinite. If, for example, we posit two infinitely long rectangles before us, with one being 10-meters high and the other being 1-meter high, then in Crescas’s opinion the first one is ten times bigger than the second despite the fact that both squares are infinite in area.
 
@@ -143,7 +143,7 @@ This deterministic description of the world (based on rational arguments) resolv
 But this deterministic description leads to two theological problems:
 
 1. why God sent commandments to people that do not really have the choice to observe or violate them
-2. how people can receive reward and punishment for actions that they cannot control
+1. how people can receive reward and punishment for actions that they cannot control
 
 Crescas solves the second problem by saying that the forbidden things are naturally bad. The punishment of the sinner is not a special act of divine providence to punish him, but rather the natural consequence of the sinner’s bad actions. At this point we can solve the first problem: according to Crescas, the goal of the Torah is to influence people to do right. The only way to influence someone to do something is to give him enough causes to do it. The Torah is only another cause that tries to influence humans to do good. It is also the reason why God punishes only the actions that are under the control of one’s choice and the will of humans. The aim of the retribution is to guide people towards doing what is right. According to this, aiming to punish other actions that are not under the control of humans will be inappropriate.
 
@@ -195,7 +195,7 @@ Crescas is not a part of the very limited group of medieval Jewish philosophers 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=crescas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/crescas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=crescas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/crescas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=crescas" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/crescas/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=crescas&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/crescas/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

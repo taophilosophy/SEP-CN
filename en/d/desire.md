@@ -101,16 +101,16 @@ So far, only single-feature theories of desire have been considered. But there a
 A list of desire-like features for a holistic theory is rarely provided in full, but certain desire-like features are commonly mentioned and can be expected to play a role in most holistic theories. These are the features just considered as candidates for the essential feature of desires.
 
 1. A creature typically desires *p* if and only if it is disposed to take whatever actions it believes are likely to bring about *p*.
-2. A creature typically desires *p* if and only if it is disposed to take pleasure in it seeming that *p*, and to take displeasure in it seeming that not-*p*.
-3. A creature typically desires *p* if and only if it is disposed to believe that *p* is good.
-4. A creature typically desires *p* if and only if it is disposed to attend to reasons to have *p*.
+1. A creature typically desires *p* if and only if it is disposed to take pleasure in it seeming that *p*, and to take displeasure in it seeming that not-*p*.
+1. A creature typically desires *p* if and only if it is disposed to believe that *p* is good.
+1. A creature typically desires *p* if and only if it is disposed to attend to reasons to have *p*.
 
 Additional features that might well play a role in a holistic theory include any platitudinous observation about desires. A few follow, though platitudes about desire are so numerous that the list could be quite a bit longer than it is.
 
 1. Creatures tend to desire what is good.
-2. Creatures tend to desire what they need to survive and reproduce.
-3. Creatures normally desire pleasure and do not desire (better: are averse to) pain.
-4. Creatures that desire *p* tend to have their attention captured by information that bears on whether or not *p*.
+1. Creatures tend to desire what they need to survive and reproduce.
+1. Creatures normally desire pleasure and do not desire (better: are averse to) pain.
+1. Creatures that desire *p* tend to have their attention captured by information that bears on whether or not *p*.
 
 Holistic theories of desire come in two main forms: functionalist and interpretationist. In the functionalist form, a desire is an internal state-type that plays enough of the causal roles suggested by (1)–(8) etc. (e.g., Lewis 1972)[^lewis-1972]. In the interpretationist form, desires are not treated as internal state-types found in a causal network. Rather, desires are treated as states of the whole organism, states that exist in virtue of the organism's displaying enough of the sorts of behaviors suggested by (1)–(8) etc. to be legitimately interpreted (in accordance with general principles of interpretation, such as a requirement to interpret creatures as means-end consistent) as having desires (e.g., Davidson 1980)[^davidson-1980].
 
@@ -129,9 +129,9 @@ A competing way of thinking about desires holds that some or all desires are des
 A response, though, is that the natural phrasing conceals some of the complexity inherent in desire, and that the non-human animals who have desires have structure to their cognitive capacities that is expressed by talking about propositional content. If Nora desires tea, there is a fact of the matter about which of the following four states of affairs is one in which her desire is satisfied:
 
 1. Nora possesses but does not drink a cup of tea in the near future.
-2. Nora possesses but does not drink a cup of tea someday.
-3. Nora drinks a cup of tea in the near future.
-4. Nora drinks a cup of tea someday.
+1. Nora possesses but does not drink a cup of tea someday.
+1. Nora drinks a cup of tea in the near future.
+1. Nora drinks a cup of tea someday.
 
 If it is (3) that would satisfy Nora's desire, then there seems much gained and little lost in saying that Nora's desire is for a state of affairs: that she drink a cup of tea in the near future. And likewise, if an owl desires a vole it seems that there is a fact of the matter about which of the counterpart states of affairs it is that would satisfy the owl's desire (and the counterpart to (3) seems most likely).
 

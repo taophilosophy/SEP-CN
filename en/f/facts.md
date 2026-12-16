@@ -77,8 +77,8 @@ Kratzer’s (2002)[^kratzer-2002] account of knowledge of facts is applied to Ge
 $S$ knows $p$ if and only if
 
 1. There is a fact $f$ that exemplifies $p$,
-2. $S$ believes $p$ *de re* of $f$, and
-3. $S$ can rule out relevant possible alternatives of $f$ that do not exemplify $p$.
+1. $S$ believes $p$ *de re* of $f$, and
+1. $S$ can rule out relevant possible alternatives of $f$ that do not exemplify $p$.
 
 It is condition (ii), Kratzer argues, which deals with Gettier cases. Take the second type of case discussed by Gettier. Smith is justified in believing the false proposition that Jones owns a Ford. Therefore he is justified in believing the proposition that Jones owns a Ford or Brown is in Barcelona. Now Brown happens to be in Barcelona, but Smith has no idea about where Brown is—in particular, he is not justified in believing that Brown is in Barcelona. Intuitively, Smith does not know the disjunctive proposition he is justified in believing. But that proposition is true, and so the standard analysis of knowledge fails. The analysis in terms of beliefs *de re* of facts fares better, Kratzer argues. For, she claims, the fact exemplified by the disjunctive proposition is the fact that Brown is in Barcelona, and Smith’s belief is not a *de re* belief about that fact.
 
@@ -394,7 +394,7 @@ If $G\in \varrho(F)$, then $G^{\textbf{d}} = G^{\delta}$.
 
 Here is a table indicating, for some theories, which operations they allow $(+$ means acceptance and $-$ rejection):
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td><em>negation</em></td> <td><em>conjunction</em></td> <td><em>disjunction</em></td> </tr> <tr> <td><em>Armstrong 1997</em></td> <td>&minus;</td> <td>+</td> <td>&minus;</td> </tr> <tr> <td><em>Fine 1982 &#42;</em></td> <td>+ for theory F(A)-Cond <br /> &minus; for theory C-Cond</td> <td>+ for F(A)-Cond <br /> + for C-Cond</td> <td>+ for F(A)-Cond <br /> &minus; for C-Cond</td> </tr> <tr> <td><em>Restall 2004</em></td> <td>+</td> <td>+</td> <td>+</td> </tr> <tr> <td><em>Russell PLA</em></td> <td>neither + nor &minus;</td> <td>&minus;</td> <td>&minus;</td> </tr> <tr> <td><em>Suszko 1968 &#42;</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Taylor 1985</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Van Fraassen 1969 (modalized version) &#42;</em></td> <td>+ for a distinguished class of &ldquo;atomic&rdquo; facts only</td> <td>+</td> <td>&minus;</td> </tr> <tr> <td><em>Wittgenstein</em> TLP</td> <td>&minus;</td> <td>&minus;</td> <td>&minus;</td> </tr> <tr> <td><em>Zalta 1991 first interpretation &#42;</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Zalta 1991 second interpretation &#42;</em></td> <td>&minus;</td> <td>+ restricted to finite collections of facts</td> <td>&minus;</td> </tr> </tbody> </table>
+<table class="avoid-break cellpad-med centered hrules smaller vert-top"> <tbody> <tr> <td>&nbsp;</td> <td><em>negation</em></td> <td><em>conjunction</em></td> <td><em>disjunction</em></td> </tr> <tr> <td><em>Armstrong 1997</em></td> <td>&minus;</td> <td>+</td> <td>&minus;</td> </tr> <tr> <td><em>Fine 1982 &#42;</em></td> <td>+ for theory F(A)-Cond <br /> &minus; for theory C-Cond</td> <td>+ for F(A)-Cond <br /> + for C-Cond</td> <td>+ for F(A)-Cond <br /> &minus; for C-Cond</td> </tr> <tr> <td><em>Restall 2004</em></td> <td>+</td> <td>+</td> <td>+</td> </tr> <tr> <td><em>Russell PLA</em></td> <td>neither + nor &minus;</td> <td>&minus;</td> <td>&minus;</td> </tr> <tr> <td><em>Suszko 1968 &#42;</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Taylor 1985</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Van Fraassen 1969 (modalized version) &#42;</em></td> <td>+ for a distinguished class of &ldquo;atomic&rdquo; facts only</td> <td>+</td> <td>&minus;</td> </tr> <tr> <td><em>Wittgenstein</em> TLP</td> <td>&minus;</td> <td>&minus;</td> <td>&minus;</td> </tr> <tr> <td><em>Zalta 1991 first interpretation &#42;</em></td> <td>+</td> <td>+ restricted to finite collections of facts</td> <td>+ restricted to finite collections of facts</td> </tr> <tr> <td><em>Zalta 1991 second interpretation &#42;</em></td> <td>&minus;</td> <td>+ restricted to finite collections of facts</td> <td>&minus;</td> </tr> </tbody> </table>
 
 (On the entries containing a \*, see the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md).) In the case of Restall, commitment to all three operations directly follows from the fact that his theory validates W4 and *Modal Criterion*. Taylor in fact has no modal theory of facts, but it seems that in a natural modal extension of his theory the previously mentioned acceptance claims should be correct. The restrictions in Taylor’s case are due to the fact that he works with standard first-order languages. Taylor is concerned with giving a theory of the facts “posited” by standard first-order languages, i.e., of the facts which play a role in determining the truth-values of the sentences of that language. Standard first-order languages admit of conjunction and disjunction only on finite collections of sentences, hence the restrictions relative to facts. But clearly, moving to languages in which infinite conjunctions and disjunctions are freely allowed, the restrictions would vanish.
 
@@ -486,7 +486,7 @@ $F$ is a bijection from $W$ onto the set of all maximal consistent sets of facts
 
 Some properties of our theories are depicted in the following table, where ‘+’ means ‘holds’, ‘−’ means ‘fails to hold’ and ‘?’ means ‘indeterminate’.
 
-<table> <tbody> <tr> <td>&nbsp;</td> <td>$\textrm{T}_1$</td> <td>$\textrm{T}_3$</td> <td>$\textrm{T}_4$</td> </tr> <tr> <td>B1</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>B2</td> <td>&minus;</td> <td>+</td> <td>+</td> </tr> <tr> <td>B3</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>B4</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W1</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W2</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W3</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W4</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W$1'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$2'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$3'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$4'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td><em>Plenitude</em></td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td><em>No Twins</em></td> <td>?</td> <td>?</td> <td>?</td> </tr> <tr> <td><em>Modal Criterion</em></td> <td>+</td> <td>+</td> <td>+</td> </tr> </tbody> </table>
+<table class="avoid-break cell-center cellpad-med-dense centered two-rules vert-top"> <tbody> <tr> <td>&nbsp;</td> <td>$\textrm{T}_1$</td> <td>$\textrm{T}_3$</td> <td>$\textrm{T}_4$</td> </tr> <tr> <td>B1</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>B2</td> <td>&minus;</td> <td>+</td> <td>+</td> </tr> <tr> <td>B3</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>B4</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W1</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W2</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W3</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W4</td> <td>&minus;</td> <td>&minus;</td> <td>?</td> </tr> <tr> <td>W$1'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$2'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$3'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td>W$4'$</td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td><em>Plenitude</em></td> <td>&minus;</td> <td>&minus;</td> <td>+</td> </tr> <tr> <td><em>No Twins</em></td> <td>?</td> <td>?</td> <td>?</td> </tr> <tr> <td><em>Modal Criterion</em></td> <td>+</td> <td>+</td> <td>+</td> </tr> </tbody> </table>
 
 In the presence of *No Twins*, $\textrm{T}_4$ entails all the Ws.
 
@@ -533,7 +533,7 @@ Let us say that a property *φ* is a *fact-condition* iff it is a binary relatio
 *Determination*. For every proposition $p$ and every world $w$ at which it is true, there exists a fact-condition *φ* and a set *Γ* of sets of facts such that
 
 1. $\phi(\Gamma ,w)$, and
-2. for every world $v$ such that $\phi(\Gamma ,v), p$ is true at $v$.
+1. for every world $v$ such that $\phi(\Gamma ,v), p$ is true at $v$.
 
 *Determination* clearly entails *Supervenience*.
 
@@ -560,7 +560,7 @@ Theory F(A)-Cond described in Fine 1982 licences P1, as well as the theory put f
 P1 might be accepted by a proponent of theory $\textrm{T}_4$. Consider the following assumptions $(H_0$ is a selected independent set which generates $F$ via Booleanization):
 
 1. All propositions are Boolean compounds of propositions taken from a special set, the set of *atomic propositions*;
-2. To each atomic proposition $p$ corresponds a fact $x$ in $H_0$ such that $\textrm{es}(x) = \textrm{ts}(p)$.
+1. To each atomic proposition $p$ corresponds a fact $x$ in $H_0$ such that $\textrm{es}(x) = \textrm{ts}(p)$.
 
 A friend of $\textrm{T}_4$ may be willing to accept them, and doing so he will thereby endorse P1.
 
@@ -572,7 +572,7 @@ Those who take these to be problems may endorse the following weaker principle: 
 
 $\forall p\in P^{\circ} \exists G\subseteq F \, \textrm{des}(G) = \textrm{ts}(p)$.
 
-This principle is endorsed by Armstrong (1997)[^armstrong-1997], and seems to be taken by Fine as fitting his theory C-Cond (Fine 1982; cf. the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md)).
+This principle is endorsed by Armstrong (1997)[^armstrong-1997], and seems to be taken by Fine as fitting his theory C-Cond (Fine 1982; cf. the supplementary document [Some Formal Theories in the Literature](facts.formal-theories.md))[^fine-1982].
 
 But there are still potential problems, this time related to conjunction.
 
@@ -595,7 +595,7 @@ P3 says that the following is true of every proposition $p$ which can be true: f
 P3 might be accepted by a proponent of theory $\textrm{T}_1$. Consider the following assumptions:
 
 1. All propositions are Boolean compounds of propositions taken from a special set, the set of *atomic propositions*;
-2. To each atomic proposition $p$ corresponds a fact $x$ in $F$ such that $\textrm{es}(x) = \textrm{ts}(p)$.
+1. To each atomic proposition $p$ corresponds a fact $x$ in $F$ such that $\textrm{es}(x) = \textrm{ts}(p)$.
 
 A friend of $\textrm{T}_1$ may be willing to accept them—Wittgenstein (*TLP*) does—and if he does, he will thereby accept P3.
 
@@ -616,7 +616,7 @@ The existence-conditions of a whole often depend upon facts about its parts. If 
 When we come to substantial facts, things are not so straightforward. A comparison with sets may be useful. There is a view according to which the existence of a set requires that of its members: in a world where, say, Socrates exists but not Plato, the set {Socrates, Plato} does not exist. And there is the more liberal view which says that every set exists necessarily. Corresponding to these two positions are the following two views about facts:
 
 1. A substantial fact exists in a world iff in that world (i) the objects have that property and (ii) the objects and the property exist;
-2. A substantial fact exists in a world iff in that world the objects have that property.
+1. A substantial fact exists in a world iff in that world the objects have that property.
 
 The two views are identical if no objects can have a property unless the objects and the property exist. Otherwise they are distinct. Suppose there is such a thing as the fact [being human; Socrates]. Both views can countenance such an object. But for the first the fact will exist only in worlds where Socrates exists, while for the second it is sufficient that Socrates has the property of being human. And it may be held that Socrates has the property in all possible worlds, even in those where he fails to exist. (Of course, there is a similar issue regarding the existence-conditions of facts across times.)
 
@@ -636,7 +636,7 @@ The identity-conditions of a whole often depends upon facts about its parts. Whe
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=facts" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/facts/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=facts&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/facts/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=facts" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/facts/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=facts&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/facts/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -119,9 +119,9 @@ The pragmatists saw their epistemology as providing a return to common sense and
 The roots of pragmatism’s anti-skepticism can be found in Peirce’s early (1868) paper ‘Some Consequences of Four Incapacities’ (EP1: 28–30). Here he identifies ‘Cartesianism’ as a philosophical pathology that lost sight of certain insights that were fundamental to scholastic thought (for all its faults), and – he argued – more suited to the philosophical needs of his own time. The paper begins by identifying four problematic teachings of modern philosophy:
 
 1. One can and should doubt all one’s beliefs at once.
-2. The ultimate test of certainty lies in individual consciousness.
-3. The ‘multiform argumentation’ characteristic of the Middle Ages should be replaced by a single chain of inference.
-4. Where scholasticism consciously limited its explanatory capacity (purporting to explain only ‘all created things’), ironically, Cartesianism’s stated ambition to explain everything renders its own presuppositions hidden, mysterious and philosophically dangerous.
+1. The ultimate test of certainty lies in individual consciousness.
+1. The ‘multiform argumentation’ characteristic of the Middle Ages should be replaced by a single chain of inference.
+1. Where scholasticism consciously limited its explanatory capacity (purporting to explain only ‘all created things’), ironically, Cartesianism’s stated ambition to explain everything renders its own presuppositions hidden, mysterious and philosophically dangerous.
 
 The first, and most important of these Cartesian teachings was the method of universal doubt, whereby we should retain only beliefs that are absolutely certain. The test of this certainty, as Peirce next points out, lies in whether the individual consciousness is satisfied. Importantly, this self-examination includes reflection on hypothetical possibilities: we cannot trust our perceptual beliefs, for example, because we cannot rule out that they might be produced by a dream, or an evil demon. (See Hookway 2012, ch. 2,3.)[^hookway-2012] The initial pragmatist response is that this is a strategy that in practice we cannot carry out effectively, and there is no reason to adopt it anyway. Peirce claims that any attempt to adopt the method of doubt will be an exercise in self-deception because we possess a variety of certainties which it does not occur to us *can* be questioned. So there will be no ‘real doubt’; these beliefs will lurk in the background, influencing our reflection. Peirce urges us not to ‘pretend to doubt in philosophy what we do not doubt in our hearts’ (EP1: 29).
 
@@ -174,14 +174,14 @@ The third illustration comes from Peirce’s general theory of signs, or *semiot
 A further triadic distinction deriving from Peirce’s theory of signs which has been influential in disciplines from Biology to Media Studies holds between three ways in which a sign may pick out its *object*:
 
 1. by resembling it (or more generally, by possessing the very properties that the sign aims to signify), e.g. a map
-2. by indicating it in some brute unmediated fashion, e.g. a weather-vane signifying the wind’s direction
-3. via some arbitrary convention that must be learned, e.g. words in English.
+1. by indicating it in some brute unmediated fashion, e.g. a weather-vane signifying the wind’s direction
+1. via some arbitrary convention that must be learned, e.g. words in English.
 
 These three kinds of signs Peirce termed: *icon*, *index* and *symbol* respectively. Meanwhile, the three ways in which a sign may give rise to its *interpretant* were categorised by Peirce as:
 
 1. the rheme (essentially: a term)
-2. the proposition
-3. the argument
+1. the proposition
+1. the argument
 
 Peirce continued to richly evolve and clarify his sign theory right to the end of his life (Jappy 2016; Bellucci 2017)[^bellucci-2017][^jappy-2016], *albeit* by means of some rather forbidding special-purpose technical terminology.
 
@@ -235,7 +235,7 @@ For reasons of space, preference is given to monographs where possible.
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=pragmatism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/pragmatism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=pragmatism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/pragmatism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

@@ -19,8 +19,8 @@ What follows is the briefest possible summary of the order-theoretic notions use
 A *partial ordering*—henceforth, just an ordering—on a set $P$ is a reflexive, anti-symmetric, and transitive binary relation $\unlhd$ on $P$. Thus, for all $p, q, r \in P$, we have
 
 1. $p \unlhd p$
-2. $p \unlhd q$ and $q \unlhd p$ only if $p = q$.
-3. if $p \unlhd q$ and $q \unlhd r$ then $p \unlhd r$
+1. $p \unlhd q$ and $q \unlhd p$ only if $p = q$.
+1. if $p \unlhd q$ and $q \unlhd r$ then $p \unlhd r$
 
 If $p \unlhd q$, we speak of $p$ as being *less than*, or *below* $q$, and of $q$ as being *greater than*, or *above* $p$, in the ordering.
 
@@ -29,7 +29,7 @@ A *partially ordered set*, or *poset*, is a pair $(P, \unlhd)$ where $P$ is a se
 Let $P$ be a poset. The *meet*, or *greatest lower bound*, of $p, q \in P$, denoted by $p\wedge q$, is the greatest element of $P$—if there is one—lying below both $p$ and $q$. The *join*, or *least upper bound*, of $p$ and $q$, denoted by $p\vee q$, is the least element of $P$—if there is one—lying above both $p$ and $q$. Thus, for any elements $p, q, r$ of $P$, we have
 
 1. if $r \unlhd p\wedge q$, then $r \unlhd p$ and $r \unlhd q$
-2. if $p\vee q \unlhd r$, then $p \unlhd r$ and $q \unlhd r$
+1. if $p\vee q \unlhd r$, then $p \unlhd r$ and $q \unlhd r$
 
 Note that $p\wedge p = p\vee p = p$ for all $p$ in $P$. Note also that $p \unlhd q$ iff $p\wedge q = p$ iff $p\vee q = q$.
 
@@ -76,7 +76,7 @@ If a lattice $is$ distributive, it may be that some of its elements have a compl
 In some non-uniquely complemented (hence, non-distributive) lattices, it is possible to pick out, for each element $p$, a preferred complement $p'$ in such a way that
 
 1. if $p \unlhd q$ then $q' \unlhd p'$
-2. $p'' = p$
+1. $p'' = p$
 
 When these conditions are satisfied, one calls the mapping $p\rightarrow p'$ an *orthocomplementation* on $L$, and the structure $(L, \unlhd ,')$ an *orthocomplemented lattice*, or an *ortholattice* for short.
 
@@ -123,11 +123,11 @@ In this case, we call $f$ a *left adjoint* for $g$, and call $g$ a *right adjoin
 **Proposition**: Let $f : L \rightarrow M$ be an order-preserving map between complete lattices $L$ and $M$. Then
 
 1. $f$ preserves arbitrary joins if and only if it has a right adjoint.
-2. $f$ preserves arbitrary meets if and only if it has a left adjoint.
+1. $f$ preserves arbitrary meets if and only if it has a left adjoint.
 
 **Proposition**: Let $(f, g)$ be an adjunction between complete lattices $L$ and $M$. Then
 
 1. $g \circ f : L \rightarrow L$ is a closure operator.
-2. $f \circ g : M \rightarrow M$ is an interior operator.
+1. $f \circ g : M \rightarrow M$ is an interior operator.
 
 Return to Quantum Logic and Quantum Probability

@@ -162,7 +162,7 @@ Beyond this, he could not pass, yearn though he might to reach God himself (BOI 
 
 ![a diagram of concentric circles and hexagons](../assets/bruno/concentric.png)
 
-*Figure 4:* Giordano Bruno, “Figura intellectus”, discussed in *Corpus iconographicum. Le incisioni nelle opere a stampa*, ed. M. Gabriele (Milan, 2001) 374–379; and reconstructed by Raymond Kotty at [<https://www.youtube.com/watch?v=rAw8thcZsgU](https://www.youtube.com/watch?v=rAw8thcZsgU)>
+*Figure 4:* Giordano Bruno, “Figura intellectus”, discussed in *Corpus iconographicum. Le incisioni nelle opere a stampa*, ed. M. Gabriele (Milan, 2001) 374–379; and reconstructed by Raymond Kotty at [https://www.youtube.com/watch?v=rAw8thcZsgU](https://www.youtube.com/watch?v=rAw8thcZsgU)
 
 ## 10. Religion
 
@@ -244,7 +244,7 @@ The website *La biblioteca ideale di Giordano Bruno. Le opere e le fonti* (in th
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bruno" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bruno/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bruno&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bruno/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=bruno" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/bruno/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=bruno&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/bruno/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

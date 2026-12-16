@@ -23,8 +23,8 @@ $$ \begin{align} & (p \rightarrow q) \rightarrow r \end{align} $$
 which have different truth-conditions: the former is true and the latter false when all three arguments are false, for instance. Parentheses clutter a formula visually and graphically. Peano and Russell instead used clusters of dots to disambiguate formulas, but like parentheses they are difficult to comprehend visually and track manually once formulas become relatively complex. Frege, in his branching-tree logical notation, had worked out an elegant parenthesis-free way to notate propositional formulas, but being non-linear, it is space-consuming and difficult to typeset. It had long been the practice of mathematicians to place general function symbols before their arguments, and Leon Chwistek mentioned this to Łukasiewicz in the early 1920s as a possibility for propositional connectives. Łukasiewicz then worked out the principles of the notation, possibly by experimenting with wooden blocks to compose formulas. All functors (connectives) are written before their arguments, each connective is represented by a different upper-case Latin letter and has a fixed number of arguments. In practice only unary (one-place) or binary (two-placed) connectives are frequently used. Propositional variables are lower-case Latin letters. Well-formedness of propositional formulas is then defined recursively:
 
 1. A propositional variable standing alone is a well-formed formula (wff).
-2. If $Z$ is an $n$-placed connective and $a_1, \ldots, a_n$ are $n$ wffs, then $Za_1 \ldots a_n$ is a wff.
-3. Nothing else is a wff.
+1. If $Z$ is an $n$-placed connective and $a_1, \ldots, a_n$ are $n$ wffs, then $Za_1 \ldots a_n$ is a wff.
+1. Nothing else is a wff.
 
 The most frequently employed connectives in this notation, with their infix counterparts, are given with their simplest formulas:
 

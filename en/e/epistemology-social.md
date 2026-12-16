@@ -119,12 +119,12 @@ Let’s start with judgement aggregation. Judgement aggregation assumes that ind
 A sticky problem that emerges is the “doctrinal paradox,” originally formulated by Kornhauser and Sager (1986) in the context of legal judgments. Suppose that a court consisting of three judges must render a judgment. The group judgment is to be based on each of three related propositions, where the first two propositions are premises and the third the conclusion. For example:
 
 1. The defendant was legally obliged not to do a certain action.
-2. The defendant did do that action.
-3. The defendant is liable for breach of contract.
+1. The defendant did do that action.
+1. The defendant is liable for breach of contract.
 
 Legal doctrine entails that obligation and action are jointly necessary and sufficient for liability. That is, conclusion (3) is true if and only if the two preceding premises are each true. Suppose, however, as shown in the table below, that the three judges form the indicated beliefs, vote accordingly, and the judgment-aggregation function delivers a conclusion guided by majority rule.
 
-<table> <tbody> <tr> <td> </td> <td>Obligation?</td> <td>Action?</td> <td>Liable?</td> </tr> <tr> <td>Judge 1</td> <td>True</td> <td>True</td> <td>True</td> </tr> <tr> <td>Judge 2</td> <td>True</td> <td>False</td> <td>False</td> </tr> <tr> <td>Judge 3</td> <td>False</td> <td>True</td> <td>False</td> </tr> <tr> <td>Group</td> <td>True</td> <td>True</td> <td>False</td> </tr> </tbody> </table>
+<table class="cellpad-small centered hrules"> <tbody> <tr> <td> </td> <td>Obligation?</td> <td>Action?</td> <td>Liable?</td> </tr> <tr> <td>Judge 1</td> <td>True</td> <td>True</td> <td>True</td> </tr> <tr> <td>Judge 2</td> <td>True</td> <td>False</td> <td>False</td> </tr> <tr> <td>Judge 3</td> <td>False</td> <td>True</td> <td>False</td> </tr> <tr> <td>Group</td> <td>True</td> <td>True</td> <td>False</td> </tr> </tbody> </table>
 
 In this example, each of the three judges has a logically self-consistent set of beliefs. Moreover, a majority aggregation function seems eminently reasonable. Nonetheless, the upshot is that the court’s judgments are jointly inconsistent.
 
@@ -264,7 +264,7 @@ To be sure, there are many other types of dysfunction that are discussed by soci
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-social" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-social/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-social&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-social/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=epistemology-social" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/epistemology-social/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=epistemology-social&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/epistemology-social/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

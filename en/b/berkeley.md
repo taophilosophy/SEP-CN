@@ -33,7 +33,7 @@ The starting point of Berkeley’s attack on the materialism of his contemporari
 Berkeley presents here the following argument (see Winkler 1989, 138)[^winkler-1989]:
 
 1. We perceive ordinary objects (houses, mountains, etc.).
-2. We perceive only ideas.
+1. We perceive only ideas.
 
 Therefore,
 
@@ -126,7 +126,7 @@ Berkeley’s ontology is not exhausted by the ideal, however. In addition to per
 The last major item in Berkeley’s ontology is God, himself a spirit, but an infinite one. Berkeley believes that once he has established idealism, he has a novel and convincing argument for God’s existence as the cause of our sensory ideas. He argues by elimination: What could cause my sensory ideas? Candidate causes, supposing that Berkeley has already established that matter doesn’t exist, are (1) other ideas, (2) myself, or (3) some other spirit. Berkeley eliminates the first option with the following argument (PHK 25):
 
 1. Ideas are manifestly passive—no power or activity is perceived in them.
-2. But because of the mind-dependent status of ideas, they cannot have any characteristics which they are not perceived to have.
+1. But because of the mind-dependent status of ideas, they cannot have any characteristics which they are not perceived to have.
 
 Therefore,
 
@@ -468,7 +468,7 @@ Other useful editions include:
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=berkeley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/berkeley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=berkeley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/berkeley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=berkeley" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/berkeley/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=berkeley&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/berkeley/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

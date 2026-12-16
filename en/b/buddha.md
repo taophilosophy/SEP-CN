@@ -27,9 +27,9 @@ Some scholars (e.g., Gombrich 2009, Shulman 2014)[^gombrich-2009] are more sangu
 The Buddha’s basic teachings are usually summarized using the device of the Four Nobles’ Truths:
 
 1. There is suffering.
-2. There is the origination of suffering.
-3. There is the cessation of suffering.
-4. There is a path to the cessation of suffering.
+1. There is the origination of suffering.
+1. There is the cessation of suffering.
+1. There is a path to the cessation of suffering.
 
 The first of these claims might seem obvious, even when ‘suffering’ is understood to mean not mere pain but existential suffering, the sort of frustration, alienation and despair that arise out of our experience of transitoriness. But there are said to be different levels of appreciation of this truth, some quite subtle and difficult to attain; the highest of these is said to involve the realization that everything is of the nature of suffering. Perhaps it is sufficient for present purposes to point out that while this is not the implausible claim that all of life’s states and events are necessarily experienced as unsatisfactory, still the realization that all (oneself included) is impermanent can undermine a precondition for real enjoyment of the events in a life: that such events are meaningful by virtue of their having a place in an open-ended narrative.
 
@@ -131,7 +131,7 @@ The Buddhist philosophical tradition grew out of earlier efforts to systematize 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddha" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buddha/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buddha&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buddha/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=buddha" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/buddha/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=buddha&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/buddha/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

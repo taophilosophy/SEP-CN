@@ -37,7 +37,7 @@ Figure 5b consistes in the upper tier of a single shaded circle labelled $o_2$. 
 
 This is a complex diagram in a two by two table. Each of the body cells in the table has a caption and a diagram.
 
-<table> <thead> <tr> <th>&nbsp;</th> <th><em>Locational Perdurance</em></th> <th><em>Locational Endurance</em></th> </tr> </thead> <tbody> <tr> <th><em>Mereological Perdurance</em></th> <td>Cell 1: caption is &ldquo;A singly located persisting thing with instantaneous temporal parts&rdquo;</td> <td>Cell 2: caption is &ldquo;A multilocated persisting thing with instantaneous temporal parts&rdquo;</td> </tr> <tr> <th><em>Mereological endurance</em></th> <td>Cell 3: caption is &ldquo;A singly located persisting thing without temporal parts&rdquo;</td> <td>Cell 4: caption is &ldquo;A multilocated persisting thing without temporal parts&rdquo;</td> </tr> </tbody> </table>
+<table class="cell-left cellpad-small hrulesTH smaller vert-top"> <thead> <tr> <th>&nbsp;</th> <th><em>Locational Perdurance</em></th> <th><em>Locational Endurance</em></th> </tr> </thead> <tbody> <tr> <th><em>Mereological Perdurance</em></th> <td>Cell 1: caption is &ldquo;A singly located persisting thing with instantaneous temporal parts&rdquo;</td> <td>Cell 2: caption is &ldquo;A multilocated persisting thing with instantaneous temporal parts&rdquo;</td> </tr> <tr> <th><em>Mereological endurance</em></th> <td>Cell 3: caption is &ldquo;A singly located persisting thing without temporal parts&rdquo;</td> <td>Cell 4: caption is &ldquo;A multilocated persisting thing without temporal parts&rdquo;</td> </tr> </tbody> </table>
 
 ### Figure 7 description
 

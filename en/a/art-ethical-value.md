@@ -397,7 +397,7 @@ This omission argument provides a way for Wills & Holt to explain why the aesthe
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=art-ethical-value" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/art-ethical-value/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=art-ethical-value&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/art-ethical-value/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=art-ethical-value" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/art-ethical-value/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=art-ethical-value&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/art-ethical-value/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -743,7 +743,7 @@ Please send edit-worthy omissions, errors, and misinterpretations to the authors
 
 [^ofili-1996]: Ofili, C., 1996, *The Holy Virgin Mary*, New York: The Museum of Modern Art.
 
-[^pappas-2020]: Pappas, N., 2020, “Plato’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), URL = [<https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/](../p/plato-aesthetics.md)>>.
+[^pappas-2020]: Pappas, N., 2020, “Plato’s Aesthetics,” *The Stanford Encyclopedia of Philosophy* (Spring 2024 Edition), URL = [https://plato.stanford.edu/archives/spr2024/entries/plato-aesthetics/](../p/plato-aesthetics.md)>.
 
 [^paris-2018]: Paris, P., 2018, “The ‘Moralism’ in Immoralism: A Critique of Immoralism in Aesthetics,” *The British Journal of Aesthetics*, 59(1): 13–33.
 

@@ -173,13 +173,13 @@ One essential element of Chisholm’s view is the idea that there is a distincti
 Consider the following list of kinds of things:
 
 1. Concrete, individual objects, or “substances”
-2. Properties, attributes, qualities, relations
-3. Times
-4. Places
-5. Propositions
-6. Concrete, individual events, or “happenings”
-7. Facts
-8. Sets
+1. Properties, attributes, qualities, relations
+1. Times
+1. Places
+1. Propositions
+1. Concrete, individual events, or “happenings”
+1. Facts
+1. Sets
 
 We can imagine a metaphysician making a grand claim about this list. He could say that there really are things in each of those eight categories. Furthermore, he could say, there is no redundancy in the list: there is nothing that belongs in more than one of the categories. Finally, this metaphysician could claim that the list is complete: everything that exists falls into one or another of the categories in the list. In this way our metaphysician would have endorsed a fairly robust ontological scheme.[^note-2]
 
@@ -210,11 +210,11 @@ He presents an ingenious system for counting events (“John was injured while t
 We can see, then, that around the time of [P&O], Chisholm probably would have accepted an ontological scheme more like this:
 
 1. Concrete, individual objects, or “substances”
-2. Properties, attributes, qualities, relations
-3. Times
-4. Places
-5. States of affairs (some of which are event-like; some of which are proposition-like; and some of which are fact-like)
-6. Sets
+1. Properties, attributes, qualities, relations
+1. Times
+1. Places
+1. States of affairs (some of which are event-like; some of which are proposition-like; and some of which are fact-like)
+1. Sets
 
 As time went by, Chisholm became dissatisfied with this picture. One main source of difficulty, as he saw it, was the commitment to *times*. Furthermore, in spite of their utterly central place in this ontology, he began to feel uneasy about states of affairs. Some of his concern evidently arose as a result of conversations with his colleague Jaegwon Kim, who had developed a different theory of events. On Kim’s theory, if we have a suitable object *a*, property *F*, and time *t*, and *a* has *F* at *t*, then there is an event, *a*’s *having F at t*. An event is the having of a property by a thing at a time.
 
@@ -231,9 +231,9 @@ Third, by the time of “Events without Times”, Chisholm had become a presenti
 So the new ontological scheme looks more like this:
 
 1. Concrete, individual objects, or “substances”
-2. Properties, attributes, qualities, relations
-3. States; some of which are event-like
-4. Sets
+1. Properties, attributes, qualities, relations
+1. States; some of which are event-like
+1. Sets
 
 [OM] contains a final summing up of Chisholm’s metaphysical system. In [OM] Chisholm pares away still further. Among other things, he proposes to get rid of sets in favor of attributes.
 
@@ -461,7 +461,7 @@ No list of Chisholm’s contributions to ethics could be complete without mentio
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chisholm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chisholm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chisholm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chisholm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=chisholm" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/chisholm/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=chisholm&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/chisholm/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

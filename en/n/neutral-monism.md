@@ -17,10 +17,10 @@ Any version of neutral monism will therefore have to answer the following three 
 Both of the terms that make up the label “neutral monism” are problematical. Because the questions to which the notion of neutrality gives rise are unique to neutral monism, they need to be addressed first. Most versions of neutral monism assume a plurality of basic, neutral entities (these could be substances, events, tropes, universals, etc., depending on the specific form of the view). What does it mean for an entity to be neutral? Here are five proposals:
 
 1. *The Neither View:* A basic entity is neutral just in case it is intrinsically neither mental nor physical.
-2. *The Actual Constituent View:* A basic entity is neutral just in case it is a constituent of both physical and mental non-basic entities.
-3. *The Possible Constituent View:* A basic entity is neutral just in case it can be a constituent of both physical and mental non-basic entities.
-4. *The Law View:* A basic entity is neutral just in case both mental laws and physical laws are applicable to it.
-5. *The Both View:* A basic entity is neutral just in case it is intrinsically both mental and physical.
+1. *The Actual Constituent View:* A basic entity is neutral just in case it is a constituent of both physical and mental non-basic entities.
+1. *The Possible Constituent View:* A basic entity is neutral just in case it can be a constituent of both physical and mental non-basic entities.
+1. *The Law View:* A basic entity is neutral just in case both mental laws and physical laws are applicable to it.
+1. *The Both View:* A basic entity is neutral just in case it is intrinsically both mental and physical.
 
 (1)–(5) are not always clearly distinguished; but even when they are, two or more of these criteria may be used concurrently. This invites confusion on the part of the neutral monists, as well as their critics.
 
@@ -452,7 +452,7 @@ Until quite recently it seemed that neutral monism (in its traditional form) was
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neutral-monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neutral-monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neutral-monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neutral-monism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=neutral-monism" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/neutral-monism/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=neutral-monism&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/neutral-monism/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

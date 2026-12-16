@@ -214,12 +214,12 @@ To evaluate this counterfactual, we first change the equation for *Flame* to *Fl
 The differences between structural counterfactuals and Stalnaker-Lewis counterfactuals stem from the following two features of structural counterfactuals:
 
 1. The antecedent of a counterfactual is always thought of as being realized by an intervention, even if the antecedent is already true in a given world. For instance, in our gas grill world, *Flame* = 3. Nonetheless, if we evaluate a counterfactual with antecedent *Flame* = 3 in this world, we replace the equation for *Flame* with *Flame* = 3.
-2. The truth values of counterfactuals are determined solely by the causal structures of worlds, together with the interventions specified in the their antecedents. No further considerations of *similarity* play a role. For example, the counterfactual $$ {\textit{Flame}= 1} \lor {\textit{Flame} = 2} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {\textit{Flame}= 2} $$ would be false in our gas grill world (and indeed in all possible worlds). We do not reason that a world in which *Flame* = 2 is *closer* to our world (in which *Flame* = 3) than a world in which *Flame* = 1.
+1. The truth values of counterfactuals are determined solely by the causal structures of worlds, together with the interventions specified in the their antecedents. No further considerations of *similarity* play a role. For example, the counterfactual $$ {\textit{Flame}= 1} \lor {\textit{Flame} = 2} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {\textit{Flame}= 2} $$ would be false in our gas grill world (and indeed in all possible worlds). We do not reason that a world in which *Flame* = 2 is *closer* to our world (in which *Flame* = 3) than a world in which *Flame* = 1.
 
 These features of structural counterfactuals lead to some unusual properties in the full language developed by Briggs (2012)[^briggs-2012]:
 
 1. The analog of *modus ponens* fails for the structural conditional; i.e., from *A* and $A\mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} B$ we cannot infer *B*. For example, in our gas grill world, *Flame* = 3 and $$ {\textit{Flame} = 3} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {({\textit{Gas level} = 2} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {\textit{Meat cooked} = 3})} $$ are both true, but $$ {\textit{Gas level} = 2} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {\textit{Meat cooked} = 3} $$ is false. To evaluate the last counterfactual, we replace the equation for *Gas level* with *Gas level* = 2. This results in *Flame* = 2 and *Meat cooked* = 2. To evaluate the prior counterfactual, we first substitute in the equation *Flame* = 3. Now, the value of *Flame* no longer depends upon the value of *Gas level*, so when we substitute in *Gas level* = 2, we get *Meat cooked* = 3. Even though the actual value of *Flame* is 3, we evaluate the counterfactual by intervening on *Flame* to set it to 3. With this intervention in place, a further intervention on *Gas level* makes no difference to *Flame* or *Meat cooked.*
-2. The substitution of logically equivalent propositions into the antecedent of a counterfactual does not always preserve truth value. For example, $$ {\textit{Gas level} = 2} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {\textit{Meat cooked} = 2} $$ is true, but $$\begin{align} & ({\textit{Gas level} = 2} \mathbin{\&} ({\textit{Flame} = 2} \lor {{\sim}(\textit{Flame} =2))}\\ & \qquad \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}}\, {\textit{Meat cooked} = 2} \end{align}$$ is false. The first counterfactual does not require us to intervene on the value of *Flame*, but the second counterfactual requires us to consider interventions that set *Flame* to all of its possible values.
+1. The substitution of logically equivalent propositions into the antecedent of a counterfactual does not always preserve truth value. For example, $$ {\textit{Gas level} = 2} \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {\textit{Meat cooked} = 2} $$ is true, but $$\begin{align} & ({\textit{Gas level} = 2} \mathbin{\&} ({\textit{Flame} = 2} \lor {{\sim}(\textit{Flame} =2))}\\ & \qquad \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}}\, {\textit{Meat cooked} = 2} \end{align}$$ is false. The first counterfactual does not require us to intervene on the value of *Flame*, but the second counterfactual requires us to consider interventions that set *Flame* to all of its possible values.
 
 To handle the second kind of case, Briggs (2012)[^briggs-2012] defines a relation of *exact* *equivalence* among Boolean propositions using the state space semantics of Fine (2012)[^fine-2012]. Within a world, the state that makes a proposition true is the collection of values of variables that contribute to the truth of the proposition. In our example world, the state that makes *Gas level* = 3 true is the valuation *Gas level* = 3. By contrast, the state that makes
 
@@ -280,10 +280,10 @@ A number of authors have used SEMs to try to formulate adequate analyses of actu
 (**AC**) $X = x$ is an actual cause of $Y = y$ in world *w* just in case:
 
 1. *X* and *Y* are different variables
-2. $X = x$ and $Y = y$ in *w*
-3. There exist disjoint sets of variables $\mathbf{X}$ and $\mathbf{Z}$ with $X \in \mathbf{X}$, with values $\mathbf{X} = \mathbf{x}$ and $\mathbf{Z} = \mathbf{z}$ in *w*, such that:
-4. There exists $\mathbf{x}' \ne \mathbf{x}$ such that $$({\mathbf{X} = \mathbf{x}'} \mathbin{\&} {\mathbf{Z} = \mathbf{z}}) \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {Y \ne y}$$ is true in *w*
-5. No subset of $\mathbf{X}$ satisfies (3a)
+1. $X = x$ and $Y = y$ in *w*
+1. There exist disjoint sets of variables $\mathbf{X}$ and $\mathbf{Z}$ with $X \in \mathbf{X}$, with values $\mathbf{X} = \mathbf{x}$ and $\mathbf{Z} = \mathbf{z}$ in *w*, such that:
+1. There exists $\mathbf{x}' \ne \mathbf{x}$ such that $$({\mathbf{X} = \mathbf{x}'} \mathbin{\&} {\mathbf{Z} = \mathbf{z}}) \mathbin{{\square}\kern-1.5pt{\raise.7pt{\rightarrow}}} {Y \ne y}$$ is true in *w*
+1. No subset of $\mathbf{X}$ satisfies (3a)
 
 That is, *X* belongs to a minimal set of variables $\mathbf{X}$, such that when we intervene to hold the variables in $\mathbf{Z}$ fixed at the values they actually take in *w*, *Y* counterfactually depends upon the values of the variables in $\mathbf{X}.$ We will illustrate this account with our examples of preemption and overdetermination.
 
@@ -367,15 +367,15 @@ Let $V_i$ and $V_j$ be two distinct variables in $\mathbf{V}$, with correspondin
 MC is not expected to hold for arbitrary sets of variables $\mathbf{V}$, even when the DAG $\mathbf{G}$ accurately represents the causal relations among those variables. For example, (MC) will typically fail in the following kinds of case:
 
 1. In an EPR (Einstein-Podolski-Rosen) set-up, we have two particles prepared in the singlet state. If *X* represents a spin measurement on one particle, *Y* a spin measurement (in the same direction) on the other, then *X* and *Y* are perfectly anti-correlated. (One particle will be spin-up just in case the other is spin-down.) The measurements can be conducted sufficiently far away from each other that it is impossible for one outcome to causally influence the other. However, it can be shown that there is no (local) common cause *Z* that screens off the two measurement outcomes.
-2. The variables in $\mathbf{V}$ are not appropriately distinct. For example, suppose that *X*, *Y*, and *Z* are variables that are probabilistically independent and causally unrelated. Now define $U = X + Y$ and $W = Y + Z$, and let $\mathbf{V} = \{U, W\}$. Then *U* and *W* will be probabilistically dependent, even though there is no causal relation between them.
-3. MC may fail if the variables are too coarsely grained. Suppose *X*, *Y*, and *Z* are quantitative variables. *Z* is a common cause of *X* and *Y*, and neither *X* nor *Y* causes the other. Suppose we replace *Z* with a coarser variable, $Z'$ indicating only whether *Z* is high or low. Then we would not expect $Z'$ to screen *X* off from *Y*. The value of *X* may well contain information about the value of *Z* beyond what is given by $Z'$, and this may affect the probability of *Y*.
+1. The variables in $\mathbf{V}$ are not appropriately distinct. For example, suppose that *X*, *Y*, and *Z* are variables that are probabilistically independent and causally unrelated. Now define $U = X + Y$ and $W = Y + Z$, and let $\mathbf{V} = \{U, W\}$. Then *U* and *W* will be probabilistically dependent, even though there is no causal relation between them.
+1. MC may fail if the variables are too coarsely grained. Suppose *X*, *Y*, and *Z* are quantitative variables. *Z* is a common cause of *X* and *Y*, and neither *X* nor *Y* causes the other. Suppose we replace *Z* with a coarser variable, $Z'$ indicating only whether *Z* is high or low. Then we would not expect $Z'$ to screen *X* off from *Y*. The value of *X* may well contain information about the value of *Z* beyond what is given by $Z'$, and this may affect the probability of *Y*.
 
 Both SGS (2000) and Pearl (2009)[^pearl-2009] contain statements of a principle called the *Causal Markov Condition* (CMC). The statements are in fact quite different from one another. In Pearl’s formulation, (CMC) is just a statement of the mathematical theorem described above: If each variable in $\mathbf{V}$ is a deterministic product of its parents in $\mathbf{V}$, together with an error term; and the errors are probabilistically independent of each other; then the probability distribution on $\mathbf{V}$ will satisfy (MC) with respect to the DAG $\mathbf{G}$ representing the functional dependence relations among the variables in $\mathbf{V}$. Pearl interprets this result in the following way: Macroscopic systems, he believes, are deterministic. In practice, however, we never have access to all of the causally relevant variables affecting a macroscopic system. But if we include enough variables in our model so that the excluded variables are probabilistically independent of one another, then our model will satisfy the MC, and we will have a powerful set of analytic tools for studying the system. Thus MC characterizes a point at which we have constructed a useful approximation of the complete system.
 
 In SGS (2000), the (CMC) has more the status of an empirical posit. If $\mathbf{V}$ is set of macroscopic variables that are well-chosen, meaning that they are free from the sorts of defects described above; $\mathbf{G}$ is a DAG representing the causal structure on $\mathbf{V}$; and P is the empirical probability distribution resulting from this causal structure; then P can be expected to satisfy MC relative to $\mathbf{G}$. They defend this assumption in (at least) two ways:
 
 1. Empirically, it seems that a great many systems do in fact satisfy MC.
-2. Many of the methods that are in fact used to detect causal relationships tacitly presuppose the MC. In particular, the use of randomized trials presupposes a special case of the MC. Suppose that an experimenter determines randomly which subjects will receive treatment with a drug $(D = 1)$ and which will receive a placebo $(D = 0)$, and that under this regimen, treatment is probabilistically correlated with recovery $(R)$. The effect of randomization is to eliminate all of the parents of *D*, so MC tells us that if *R* is not a descendant of *D*, then *R* and *D* should be probabilistically independent. If we do not make this assumption, how can we infer from the experiment that *D* is a cause of *R*?
+1. Many of the methods that are in fact used to detect causal relationships tacitly presuppose the MC. In particular, the use of randomized trials presupposes a special case of the MC. Suppose that an experimenter determines randomly which subjects will receive treatment with a drug $(D = 1)$ and which will receive a placebo $(D = 0)$, and that under this regimen, treatment is probabilistically correlated with recovery $(R)$. The effect of randomization is to eliminate all of the parents of *D*, so MC tells us that if *R* is not a descendant of *D*, then *R* and *D* should be probabilistically independent. If we do not make this assumption, how can we infer from the experiment that *D* is a cause of *R*?
 
 Cartwright (1993, 2007: chapter 8) has argued that MC need not hold for genuinely indeterministic systems. Hausman and Woodward (1999, 2004) attempt to defend MC for indeterministic systems.
 
@@ -410,9 +410,9 @@ Pearl (1988: Chapter 3) proves the following theorem:
 (**Identifiability with time-order**) If
 
 1. the variables in $\mathbf{V}$ are time-indexed, such that only earlier variables can cause later ones;
-2. the probability P assigns positive probability to every possible assignment of values of the variables in $\mathbf{V}$;
-3. there are no latent variables, so that the correct causal graph $\mathbf{G}$ is a DAG;
-4. and the probability measure P satisfies the Markov and Minimality Conditions with respect to $\mathbf{G}$;
+1. the probability P assigns positive probability to every possible assignment of values of the variables in $\mathbf{V}$;
+1. there are no latent variables, so that the correct causal graph $\mathbf{G}$ is a DAG;
+1. and the probability measure P satisfies the Markov and Minimality Conditions with respect to $\mathbf{G}$;
 
 then it will be possible to uniquely identify $\mathbf{G}$ on the basis of P.
 
@@ -466,23 +466,23 @@ Now for the good news. There are fairly general assumptions that allow us to inf
 (**LiNGaM**) (Shimizu et al. 2006)[^shimizu-2006] If:
 
 1. The variables in $\mathbf{V}$ are continuous;
-2. The functions $f_i$ are linear;
-3. The probability distributions on the error variables $U_i$ are not Gaussian (or at most one is Gaussian);
-4. The error variables $U_i$ are probabilistically independent in $\mathrm{P}'$;
+1. The functions $f_i$ are linear;
+1. The probability distributions on the error variables $U_i$ are not Gaussian (or at most one is Gaussian);
+1. The error variables $U_i$ are probabilistically independent in $\mathrm{P}'$;
 
 then the correct DAG on $\mathbf{V}$ can be uniquely determined by the induced probability distribution P on $\mathbf{V}$.
 
 (**Non-linear additive**) (Hoyer et al. 2009)[^hoyer-2009] Almost all functions of the following form allow the correct DAG on $\mathbf{V}$ to be uniquely determined by the induced probability distribution P on $\mathbf{V}$.:
 
 1. The functions $f_i$ are nonlinear and the errors are additive (so $X_i = f_i (\textbf{PA}(X_i)) + U_i$, with $f_i$ nonlinear);
-2. The error variables $U_i$ are probabilistically independent in $\mathrm{P}'$;
+1. The error variables $U_i$ are probabilistically independent in $\mathrm{P}'$;
 
 In fact, this case can be generalized considerably:
 
 (**Post non-linear**) (Zhang & Hyvärinen 2009)[^zhang-2009] With the exception of five specific cases that can be fully specified, all functions of the following form allow the correct DAG on $\mathbf{V}$ to be uniquely determined by the induced probability distribution P on $\mathbf{V}$.:
 
 1. The functions have the form $X_i = g_i (f_i (\textbf{PA}(X_i)) + U_i)$ with $f_i$ and $g_i$ nonlinear, and $g_i$ invertible;
-2. The error variables $U_i$ are probabilistically independent in $\mathrm{P}'$;
+1. The error variables $U_i$ are probabilistically independent in $\mathrm{P}'$;
 
 See also Peters et al. (2017) for discussion.
 
@@ -565,7 +565,7 @@ Pearl (2009: Chapter 3) develops an axiomatic system he calls the *do-calculus* 
 *Back-Door Criterion*. Let *X* and *Y* be variables in $\mathbf{V}$, and $\mathbf{Z} \subseteq \mathbf{V} \setminus \{X, Y\}$ such that:
 
 1. no member of $\mathbf{Z}$ is a descendant of *X*; and
-2. every path between *X* and *Y* that terminates with an arrow into *X* either (a) includes a non-collider in $\mathbf{Z}$, or (b) includes a collider that has no descendants in $\mathbf{Z}$;
+1. every path between *X* and *Y* that terminates with an arrow into *X* either (a) includes a non-collider in $\mathbf{Z}$, or (b) includes a collider that has no descendants in $\mathbf{Z}$;
 
 then $\mathrm{P}(Y \mid \textit{do}(X), \mathbf{Z}) = \mathrm{P}(Y \mid X, \mathbf{Z})$.
 
@@ -640,8 +640,8 @@ $$X_i = f_i (\textbf{PA}(X_i), U_i)$$
 We have a probability distribution $\mathrm{P}'$ on $\mathbf{U}$, which induces a probability distribution P on $\mathbf{U} \cup \mathbf{V}$. Suppose that we observe the value of some of the variables: $X_j = x_j$ for all $j \in \mathbf{S} \subseteq \{1,\ldots ,n\}$. We now want to assess the counterfactual “if $X_k$ had been $x_k$, then $X_l$ would have been $x_l$”, where *k* and *l* may be in $\mathbf{S}$ but need not be. We can evaluate the probability of this counterfactual using this three-step process:
 
 1. Update the probability P by conditioning on the observations, to get a new probability distribution $\mathrm{P}(• \mid \cap_{j \in \mathbf{S}} X_j = x_j)$. Call the restriction of this probability function to $\mathbf{U}$ $\mathrm{P}''$.
-2. Replace the equation for $X_k$ with $X_k = x_k$.
-3. Use the distribution $\mathrm{P}''$ on $\mathbf{U}$ together with the modified set of equations to induce a new probability distribution P\* on $\mathbf{V}$. $\mathrm{P}^*( X_l = x_l)$ is then the probability of the counterfactual.
+1. Replace the equation for $X_k$ with $X_k = x_k$.
+1. Use the distribution $\mathrm{P}''$ on $\mathbf{U}$ together with the modified set of equations to induce a new probability distribution P\* on $\mathbf{V}$. $\mathrm{P}^*( X_l = x_l)$ is then the probability of the counterfactual.
 
 This procedure differs from the procedure for interventions (discussed in Section 4.7) in that steps 1 and 2 have been reversed. We first update the probability distribution, then perform the intervention. This reflects the fact that the observations tell us about the actual world, in which the intervention did not (necessarily) occur.
 
@@ -702,7 +702,7 @@ This entry has focused on topics that are likely to be of most interest to philo
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causal-models" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causal-models/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causal-models&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causal-models/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=causal-models" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/causal-models/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=causal-models&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="http://philpapers.org/sep/causal-models/" target="other">Enhanced bibliography for this entry</a> at <a href="http://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

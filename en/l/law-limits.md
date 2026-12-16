@@ -349,7 +349,7 @@ This remark could be taken as the essence of legal moralism. The basic core of l
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=law-limits" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/law-limits/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=law-limits&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/law-limits/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=law-limits" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/law-limits/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=law-limits&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/law-limits/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
@@ -575,7 +575,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^green-2000]: –––, 2000, “Pornographies”, *Journal of Political Philosophy*, 8(1): 27–52. doi:10.1111/1467-9760.00091
 
-[^green-2004]: –––, 2004 [2012], “Legal Obligation and Authority”, in *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](../l/legal-obligation.md)>
+[^green-2004]: –––, 2004 [2012], “Legal Obligation and Authority”, in *The Stanford Encyclopedia of Philosophy* (Winter 2012 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2012/entries/legal-obligation/](../l/legal-obligation.md)
 
 [^green-2008]: –––, 2008, “On Being Tolerated”, in Kramer et al. 2008: 277–298.
 
@@ -583,7 +583,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^green-2013]: –––, 2013, “The Nature of Limited Government”, in Keown and George 2013: 186–203. doi:10.1093/acprof:oso/9780199675500.003.0013
 
-[^green-2019]: Green, Leslie and Thomas Adams, 2019, “Legal Positivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = [<https://plato.stanford.edu/archives/win2019/entries/legal-positivism/](../l/legal-positivism.md)>>.
+[^green-2019]: Green, Leslie and Thomas Adams, 2019, “Legal Positivism”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = [https://plato.stanford.edu/archives/win2019/entries/legal-positivism/](../l/legal-positivism.md)>.
 
 [^green-2005]: Green, Leslie and Brian Leiter, 2005, “H.L.A. Hart and *The Concept of Law*”, Letters to the Editor, *Times Literary Supplement*, 11 March 2005, p. 15, issue 5319.
 
@@ -705,7 +705,7 @@ There are also, of course, divine command theories. As we have seen Devlin simpl
 
 [^quong-2011]: Quong, Jonathan, 2011, *Liberalism without Perfection*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780199594870.001.0001
 
-[^quong-2018]: –––, 2018, “Public Reason”, in *The Stanford Encyclopedia of Philosophy* (Spring 2018 edition), Edward N. Zalta (ed.), URL = <[<https://plato.stanford.edu/archives/spr2018/entries/public-reason/](../p/public-reason.md)>
+[^quong-2018]: –––, 2018, “Public Reason”, in *The Stanford Encyclopedia of Philosophy* (Spring 2018 edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/public-reason/](../p/public-reason.md)
 
 [^rawls-1993]: Rawls, John, 1993, *Political Liberalism*, New York: Columbia.
 

@@ -132,6 +132,7 @@ The contrast between ordinary cases of inference (e.g., house to human builder) 
 > | ------- | - | ----------------------------------- |
 > | ***Y*** | = | effects (houses) |
 >
+>
 > <table> <tbody> <tr> <td>1.</td> <td><em>Y</em><sup>1</sup> ---- <em>X</em><sup>1</sup></td> <td>&nbsp;</td> </tr> <tr> <td>2.</td> <td><em>Y</em><sup>2</sup> ---- <em>X</em><sup>2</sup></td> <td>&nbsp;</td> </tr> <tr> <td>3.</td> <td><em>Y</em><sup>3</sup> ---- <em>X</em><sup>3</sup></td> <td>&hellip;</td> </tr> <tr> <td>&#42;.</td> <td><em>Y</em><sup><em>n</em></sup> / [<em>X</em><sup><em>n</em></sup>]</td> <td><strong>?</strong></td> </tr> </tbody> </table>
 
 In this case our experience of the constant conjunction of ***X***s/***Y***s enables us to draw the inference to ***X***<sup>*n*</sup>, the unobserved cause of ***Y***<sup>*n*</sup>. Our experience is of a *series* of conjunctions (1,2,3) where there is a *close* resemblance within each species of objects (i.e., among ***X***s and among ***Y***s). We have direct experience of *both* kinds of objects (i.e., both ***X***s and **Y**s). In the case of the design argument our inference has this form.
@@ -139,6 +140,7 @@ In this case our experience of the constant conjunction of ***X***s/***Y***s ena
 > | ***Z*** | = | cause (God/creator) |
 > | ------- | - | ------------------- |
 > | ***W*** | = | effect (world/universe) |
+>
 >
 > \* <***W***> / [***Z***\*] **?**
 
@@ -388,7 +390,7 @@ In the entry above, we Follow the convention given in the Nortons’ *Treatise* 
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hume-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hume-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hume-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=hume-religion" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/hume-religion/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=hume-religion&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/hume-religion/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

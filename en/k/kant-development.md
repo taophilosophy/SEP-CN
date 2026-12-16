@@ -21,9 +21,9 @@ Third, in terms of culture, Kant’s early views may be placed in a global rathe
 Scholars split Kant’s development into stages:
 
 1. the pre-critical period (1745–1770), during which Kant works within the tradition of Leibniz/Wolff and writes his impressive early works on natural phenomena;
-2. “silent decade” (1770–1781), during which Kant refrained from publishing texts other than advertisements and endorsements for classes;
-3. the critical period (1781–1791), which marks the time of insights or “the astonishing decade” (Beck 1969: 433)[^beck-1969] of his critical philosophy; and
-4. the post-critical period (1798–1802), often cited as works of old age.[^note-4]
+1. “silent decade” (1770–1781), during which Kant refrained from publishing texts other than advertisements and endorsements for classes;
+1. the critical period (1781–1791), which marks the time of insights or “the astonishing decade” (Beck 1969: 433)[^beck-1969] of his critical philosophy; and
+1. the post-critical period (1798–1802), often cited as works of old age.[^note-4]
 
 Recent studies indicate that Kant’s philosophical development was far more unified (Schönfeld 2000)[^schönfeld-2000], and, in terms of its stages, involved deeper continuities (Edwards 2000)[^edwards-2000] than previously recognized. From the start, Kant was pushing quite a unique agenda. Recent scholarship contends Kant’s earliest works are not only commensurate and continuous with his late claims, but also offer insight into some oddities of the critical period, such as the Third Analogy of the *Critique*.[^note-5] The new picture of Kant’s development indicates that his intellectual trajectory was not as fractured and erratic as scholarship used to assume, and it also indicates that Kant was not a late bloomer, but, rather, that he was innovative from the start.
 
@@ -325,7 +325,7 @@ References to Kant’s texts follow the Academy edition (*Gesammelte Schriften*,
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-development" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-development/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-development&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-development/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kant-development" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/kant-development/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=kant-development&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/kant-development/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 

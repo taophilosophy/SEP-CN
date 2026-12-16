@@ -249,7 +249,8 @@ In a world that science teaches us is a blooming, buzzing confusion of unobserva
 If this argument is right, then the postulation of sense impressions must differ in some important ways from the kind of theoretical postulation that typically results in a belief in new microentities. And this is what Sellars argues.
 
 > [T]he theory of sense impressions does not *introduce*, for example, cubical volumes of pink. It reinterprets the *categorial* status of the cubical volumes of pink of which we are perceptually aware. Conceived in the manifest image as, in standard cases, *constituents* of physical objects and in abnormal cases, as somehow ‘unreal’ or ‘illusory’, they are *recategorized* as sensory states of the perceiver and assigned various explanatory roles in the theory of perception… .
-> 47. The pinkness of a pink sensation is ‘analogous’ to the pinkness of a manifest pink ice cube, not by being a *different quality* which is in some respect analogous to pinkness (as the quality a Martian experiences in certain magnetic fields might be analogous to pink with respect to its place in a quality space), but by being the same ‘content’ in a different categorical ‘form’ (FMPP III: 73).
+>
+> 1. The pinkness of a pink sensation is ‘analogous’ to the pinkness of a manifest pink ice cube, not by being a *different quality* which is in some respect analogous to pinkness (as the quality a Martian experiences in certain magnetic fields might be analogous to pink with respect to its place in a quality space), but by being the same ‘content’ in a different categorical ‘form’ (FMPP III: 73).
 
 Sellars holds, then, that the logical space of the sensible qualities has been successively recategorized in different stages of human development. He proposes that this history will take one more turn as science develops further: unable to reduce or eliminate the sensibles, science will postulate a distinctive set of entities, *sensa*, to be the final embodiment of the sensible qualities, physical₁ but not physical₂. Sellars is a physicalist about color, not because he thinks colors can be reduced to more basic properties and relations of physical objects, but because physics will have to expand to accommodate the sensible qualities, color included, as primitive entities.
 
@@ -309,16 +310,20 @@ To use “So-be-it” properly, one must be able to distinguish between what is 
 
 > 94\. Thus C[onjunction] I[ntroduction] together with So-be-it, takes our separate purposes and relevant beliefs and puts them together into encompassing alternatives:
 >
+>
 > 1. Shall be [I do *A* at *t*, which means that …]?
-> 2. Shall be [I do *B* at *t*, which means that …]?
-> 3. Shall be [I do *C* at *t*, which means that …]?
+> 1. Shall be [I do *B* at *t*, which means that …]?
+> 1. Shall be [I do *C* at *t*, which means that …]?
+>
 >
 > The successive steps are
 >
+>
 > 1. elaboration by CI and So-be-it, and the drawing of implications
-> 2. choice, e.g. (2), or, continuing indecision
-> 3. simplification. Shall be [I do *B* at *t*]
-> 4. intention to act. Shall [I do *B* at *t*]
+> 1. choice, e.g. (2), or, continuing indecision
+> 1. simplification. Shall be [I do *B* at *t*]
+> 1. intention to act. Shall [I do *B* at *t*]
+>
 >
 > which, when time t comes (and I do not change my mind), generates a doing (or an attempt to do) *B*.
 >
@@ -375,7 +380,7 @@ constitutes a categorically reasonable intention. This intention
 This is Sellars’s reconstruction of the basic logic of moral judgments. What remains is to construct an argument demonstrating the reality of the moral community, that there really is an appropriate ‘we’ to invoke. Sellars thinks this could be done if the following claims can be justified (SM VII §144: 225):
 
 1. To think of oneself as rational being is (implicitly) to think of oneself as subject to epistemic oughts binding on rational beings generally.
-2. The intersubjective intention to promote *epistemic* welfare implies the intersubjective intention to promote welfare *sans phrase*.
+1. The intersubjective intention to promote *epistemic* welfare implies the intersubjective intention to promote welfare *sans phrase*.
 
 While he thinks the first is plausible, Sellars does not claim to have an argument for the second, so the question of the reality of the moral community remains problematic. For further examination of Sellars’ ethics and an argument that the moral community is real enough, see Koons (2019)[^koons-2019].
 
@@ -488,7 +493,7 @@ There is an almost universally used standard citation format for Sellars’s wor
 
 ## Academic Tools
 
-> <table> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sellars" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sellars/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sellars&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sellars/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
+> <table class="vert-top"> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=sellars" target="other">How to cite this entry</a>.</td> </tr> <tr> <td><img src="../../symbols/sepman-icon.jpg" alt="sep man icon" /></td> <td><a href="https://leibniz.stanford.edu/friends/preview/sellars/" target="other">Preview the PDF version of this entry</a> at the <a href="https://leibniz.stanford.edu/friends/" target="other">Friends of the SEP Society</a>.</td> </tr> <tr> <td><img src="../../symbols/inpho.png" alt="inpho icon" /></td> <td><a href="https://www.inphoproject.org/entity?sep=sellars&amp;redirect=True" target="other">Look up topics and thinkers related to this entry</a> at the Internet Philosophy Ontology Project (InPhO).</td> </tr> <tr> <td><img src="../../symbols/pp.gif" alt="phil papers icon" /></td> <td><a href="https://philpapers.org/sep/sellars/" target="other">Enhanced bibliography for this entry</a> at <a href="https://philpapers.org/" target="other">PhilPapers</a>, with links to its database.</td> </tr> </table>
 
 ## Other Internet Resources
 
