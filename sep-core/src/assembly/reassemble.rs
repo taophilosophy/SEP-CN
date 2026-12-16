@@ -53,6 +53,35 @@ static VIS_NUM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+\]").unw
 static DOLLAR_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$]*\$").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
 
+/// `&lt;`／`&gt;` 前的连续反斜杠折半（向下取整）：`\<` → `<`，`\\\<` → `\\<`
+/// （转义符消失，成对反斜杠保留为字面）。与 `unescape_literal_angles` 的口径一致。
+fn collapse_escaped_angles(s: &str) -> String {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut out = String::with_capacity(s.len());
+    let mut i = 0usize;
+    while i < n {
+        if chars[i] != '\\' {
+            out.push(chars[i]);
+            i += 1;
+            continue;
+        }
+        let mut j = i;
+        while j < n && chars[j] == '\\' {
+            j += 1;
+        }
+        let count = j - i;
+        let rest: String = chars[j..(j + 4).min(n)].iter().collect();
+        if rest.starts_with("&lt;") || rest.starts_with("&gt;") {
+            out.extend(std::iter::repeat_n('\\', count / 2));
+        } else {
+            out.extend(std::iter::repeat_n('\\', count));
+        }
+        i = j;
+    }
+    out
+}
+
 /// 链接文字内的 `\[`/`\]` 是 ADR-0122 的方括号转义，不是 `\[…\]` 数学定界符。
 /// 在标签内就地换成控制符占位，避免被 `scan_stash_math` 收成显示公式。
 fn stash_label_brackets(s: &str) -> String {
@@ -1639,6 +1668,10 @@ impl Reassembler {
         // 数学先占位——TeX 内的 _{x}/^{x} 不得被 sub/sup 规则改写
         let mut math_store: Vec<String> = Vec::new();
         s = scan_stash_math(&s, &mut math_store);
+        // 反斜杠转义的字面尖括号（`\<`／`\>`，ADR-0121 表示层）：奇数个反斜杠时
+        // 末个反斜杠是转义符，应消失；偶数时每两个是字面反斜杠。此处已在 `&<>`
+        // 实体化之后、反斜杠占位之前，只看 `&lt;`／`&gt;` 前的连续反斜杠。
+        s = collapse_escaped_angles(&s);
         // 正文层字面星/美元/反斜杠占位（数学占位之后）
         s = s.replace("\\\\", "\x12");
         s = s.replace("\\*", "\x01");
@@ -2583,6 +2616,28 @@ mod tests {
             ctx(&a),
             ctx(&b)
         );
+    }
+
+    #[test]
+    fn escaped_literal_angles_roundtrip() {
+        let md = "# T\n\npast \\<propositions\\> cannot change\n";
+        let html = reassemble_article(md, &[], None);
+        assert!(html.contains("past &lt;propositions&gt; cannot"), "html={html}");
+        let md2 = convert_from_parts("t", "T", &[], &html, None);
+        assert_eq!(md2.trim_end(), md.trim_end(), "md2={md2}");
+    }
+
+    #[test]
+    fn math_ampersand_roundtrip() {
+        let md = "# T\n\nSo we know $R^{+}(a,d)\\mathbin{\\&} Rdb$. Now since $R$ is 1-1.\n";
+        let html = reassemble_article(md, &[], None);
+        let md2 = convert_from_parts("t", "T", &[], &html, None);
+        assert_eq!(md2.trim_end(), md.trim_end(), "md2={md2}");
+        // 同段两处 `\&`（一处带方括号）是 frege-theorem 的失败形态。
+        let md = "# T\n\nfrom $R^{*}(a,b)$ that $\\exists z[R^{+}(a,z)\\mathbin{\\&} Rzb]$. So call it ‘$d$’. So we know $R^{+}(a,d)\\mathbin{\\&} Rdb$. Done.\n";
+        let html = reassemble_article(md, &[], None);
+        let md2 = convert_from_parts("t", "T", &[], &html, None);
+        assert_eq!(md2.trim_end(), md.trim_end(), "md2={md2}");
     }
 
     #[test]

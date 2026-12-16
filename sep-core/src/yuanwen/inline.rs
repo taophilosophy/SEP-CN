@@ -646,6 +646,11 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         }
         return format!("[{text}]({h})");
     }
+    // 本地 en 交叉引用（ADR-0122 的 `../<letter>/<slug>.md`，可带锚点）：
+    // 是语料内的合法链接，原样保留；丢了它往返就不动。
+    if href.split('#').next().is_some_and(|p| p.ends_with(".md")) {
+        return format!("[{text}]({href})");
+    }
     text
 }
 
@@ -956,6 +961,22 @@ mod tests {
         assert_eq!(
             inline_to_md("<a href=\"../shared-agency/\">agency: shared</a>", Some("action")),
             "[agency: shared](../s/shared-agency.md)"
+        );
+    }
+
+    #[test]
+    fn local_md_link_kept() {
+        // 判官往返（logic-ai 判例）：R 还原的 `../<letter>/<slug>.md` 链接不得降为纯文本。
+        assert_eq!(
+            inline_to_md(
+                "<a href=\"../l/logic-nonmonotonic.md\">https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/</a>",
+                Some("logic-ai")
+            ),
+            "[https://plato.stanford.edu/archives/win2012/entries/logic-nonmonotonic/](../l/logic-nonmonotonic.md)"
+        );
+        assert_eq!(
+            inline_to_md("<a href=\"../a/alpha.md#sec-2\">Alpha</a>", None),
+            "[Alpha](../a/alpha.md#sec-2)"
         );
     }
 

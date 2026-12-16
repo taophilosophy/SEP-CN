@@ -29,7 +29,9 @@ static REF_DEST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^(\s*\[[
 static REF_DEF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s{0,3}\[([^\]]+)\]:\s").unwrap());
 static CODE_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`\n]*`").unwrap());
 static HTML_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>\n]*>").unwrap());
-static BARE_URL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:https?://|www\.)[^\s<>]+").unwrap());
+// `$` 与暂存占位符（STASH_OPEN/CLOSE）排除：裸链后紧跟数学（`https://…/$x$`）时
+// 数学已被 stash_protected_spans 换成占位符，不得被吞进自动链接。
+static BARE_URL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:https?://|www\.)[^\s<>$\x18\x19]+").unwrap());
 static EMAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
         r"[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)+",
@@ -1211,6 +1213,13 @@ mod tests {
     fn www_and_email_become_autolinks() {
         let out = normalize_markdown("see www.example.org and a@b.org");
         assert_eq!(out, "see <www.example.org> and <a@b.org>");
+    }
+
+    #[test]
+    fn bare_url_stops_before_math() {
+        // logic-ai 判例：裸链后紧贴 `$\rangle$.`，旧正则把公式吞进 `<…>`。
+        let out = normalize_markdown("URL https://example.org/x$\\rangle$.");
+        assert_eq!(out, "URL <https://example.org/x>$\\rangle$.");
     }
 
     #[test]

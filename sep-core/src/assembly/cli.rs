@@ -94,6 +94,9 @@ fn judge_slug(
     baseline: &HashMap<String, Value>,
     patches: &HashMap<String, Vec<crate::yuanwen::patches::Patch>>,
 ) -> Value {
+    // 与写盘链（entry_slug→article_and_stash）一致：上游 local.js 宏表按词条生效。
+    // 判官不加载宏表时 notes.html 里的 `\amp` 之类不会展开，恒报假差。
+    crate::yuanwen::macros::set_active(crate::yuanwen::macros::load(root, slug));
     let Some(rec) = baseline.get(slug) else {
         return json!({"slug": slug, "ok": false, "skipped": "not in baseline"});
     };

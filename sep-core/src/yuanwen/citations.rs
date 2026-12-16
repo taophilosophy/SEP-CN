@@ -382,14 +382,28 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
             }
         }
         if hits.is_empty() && BARE_CITE_RE.is_match(group) {
-            let pre_txt = &stashed[safe_start(&stashed, gs, 90)..gs];
+            let pre_raw = &stashed[safe_start(&stashed, gs, 90)..gs];
+            // 链接先于本规则暂存：作者名若是行内链接（`[Strawson](../s/strawson.md) (1962)`），
+            // 前文只剩占位符，姓氏判据会漏配。匹配前把占位符换回链接文字。
+            let mut pre_txt = pre_raw.to_string();
+            for (i, t) in links.iter().enumerate() {
+                let marker = format!("\x04LINK{i}\x04");
+                if pre_txt.contains(&marker) {
+                    let label = t
+                        .strip_prefix('[')
+                        .and_then(|x| x.split_once("]("))
+                        .map(|(l, _)| l.to_string())
+                        .unwrap_or_default();
+                    pre_txt = pre_txt.replace(&marker, &label);
+                }
+            }
             if !pre_txt.is_empty() {
                 for k in keys {
                     let Some(year) = k.year.as_deref() else { continue };
                     if !super::pycompat::contains_year_boundary(group, year, &k.suffix) {
                         continue;
                     }
-                    if k.pre.iter().any(|p| p.is_match(pre_txt)) {
+                    if k.pre.iter().any(|p| p.is_match(&pre_txt)) {
                         hits.push(k.key.clone());
                     }
                 }
@@ -437,6 +451,20 @@ mod tests {
         let (md, n, _) = link_citations("See (Davidson 1963).", &keys);
         assert_eq!(n, 1);
         assert_eq!(md, "See (Davidson 1963)[^davidson-1963].");
+    }
+
+    #[test]
+    fn linked_author_name_still_matches() {
+        // mental-causation 判例：作者名是行内链接时，前文只剩链接占位符。
+        let keys = build_cite_keys(
+            &[entry("Strawson, P. F. 1962. Freedom and Resentment.")],
+            Some("x"),
+            true,
+        );
+        let (md, n, _) = link_citations("what [Strawson](../s/strawson.md) (1962) calls", &keys);
+        assert_eq!(n, 1);
+        assert!(md.contains("(1962)[^strawson-1962]"), "{md}");
+        assert!(md.contains("[Strawson](../s/strawson.md)"), "{md}");
     }
 
     #[test]
