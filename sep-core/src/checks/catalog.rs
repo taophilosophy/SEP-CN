@@ -872,4 +872,37 @@ mod tests {
         assert!(v["error"].as_str().expect("error").contains("快照不可读"));
         fs::remove_dir_all(&root).expect("cleanup");
     }
+
+    #[test]
+    fn zh_doc_from_lines_three_levels_match_common_py() {
+        // 073-A3.1：对齐 test_common.py 的 TestZhDocFromLines。
+        let lines: Vec<String> = [
+            "* [先天与语言 and language (Fiona Cowie)](a/and-language.md)",
+            "* [跨性别女性主义 trans feminism (T. A)](f/feminism-trans.md)",
+            "* [音乐史（至1800） history of philosophy of music to 1800 (T. A)](h/hist-westphilmusic-to-1800.md)",
+            "* [语言哲学 philosophy of language (S. A)](p/philosophy-language.md)",
+            "* [伦理学 ethics (Ross)](e/ethics.md)",
+        ]
+        .into_iter()
+        .map(str::to_string)
+        .collect();
+        assert_eq!(
+            zh_doc_from_lines(
+                "abduction",
+                "Abduction",
+                &["* [统筹 abduction (I. Douven)](a/abduction.md)".to_string()]
+            ),
+            Some("a/abduction.md".to_string())
+        );
+        assert_eq!(zh_doc_from_lines("trans", "trans philosophy", &lines), None);
+        assert_eq!(zh_doc_from_lines("music", "philosophy of", &lines), None);
+        assert_eq!(
+            zh_doc_from_lines(
+                "solo",
+                "quiet unique match",
+                &["* [独条 quiet unique match (A. B)](q/quiet-match.md)".to_string()]
+            ),
+            Some("q/quiet-match.md".to_string())
+        );
+    }
 }

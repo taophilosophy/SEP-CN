@@ -3,11 +3,11 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 19,
+  "total": 18,
   "nontest": 11,
   "golden": 0,
-  "tests": 8,
-  "deleted": 178,
+  "tests": 7,
+  "deleted": 179,
   "rust": {
    "ported": 5,
    "partial": 0,
@@ -1664,7 +1664,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "be124ba6c",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_compare.py",
@@ -2381,7 +2383,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 19,
-  "deleted_entries": 178
+  "tracked": 18,
+  "deleted_entries": 179
  }
 }

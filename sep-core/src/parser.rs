@@ -874,4 +874,256 @@ mod tests {
         let html = r#"<a href="&nbsp;">n</a><a href="m&x">junk</a><a href="plainword">w</a>"#;
         assert!(package_asset_refs(html).is_empty(), "{:?}", package_asset_refs(html));
     }
+
+    // 073-A3.1：对齐 `test_common.py` 的 TestParser／TestCatalog。
+
+    fn repo_root() -> std::path::PathBuf {
+        std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("仓库根")
+            .to_path_buf()
+    }
+
+    fn fixture(name: &str) -> String {
+        let p = repo_root().join("tools/tests/fixtures").join(name);
+        std::fs::read_to_string(&p).unwrap_or_else(|e| panic!("读夹具 {} 失败: {e}", p.display()))
+    }
+
+    fn latest_catalog_snapshot() -> Option<String> {
+        let dir = repo_root().join("html/_catalog");
+        let mut files: Vec<std::path::PathBuf> = std::fs::read_dir(&dir)
+            .ok()?
+            .filter_map(|e| e.ok())
+            .map(|e| e.path())
+            .filter(|p| {
+                p.file_name()
+                    .and_then(|s| s.to_str())
+                    .is_some_and(|s| s.ends_with("-contents.html"))
+            })
+            .collect();
+        files.sort();
+        files.last().and_then(|p| std::fs::read_to_string(p).ok())
+    }
+
+    #[test]
+    fn parse_entry_fixtures_match_python_contract() {
+        let e = parse_entry(&fixture("entry-set-theory.html"));
+        assert_eq!(e["in_article_markers"], true);
+        let supp = e["supplements"].as_array().expect("supplements");
+        assert!(
+            supp.iter().any(|s| s.as_str() == Some("basic-set-theory.html")),
+            "{supp:?}"
+        );
+        let blocks = e["blocks"].as_array().expect("blocks");
+        let pubinfo: Vec<_> = blocks.iter().filter(|b| b["type"] == "pubinfo").collect();
+        assert_eq!(pubinfo.len(), 1);
+        assert!(!pubinfo[0]["first_published"].is_null());
+        let h2 = blocks.iter().filter(|b| b["type"] == "h2").count();
+        assert!(h2 > 10, "{h2}");
+
+        let e = parse_entry(&fixture("entry-bayes-theorem.html"));
+        assert!(e["notes_refs"].as_array().expect("notes_refs").len() >= 16);
+        let tables = e["blocks"]
+            .as_array()
+            .expect("blocks")
+            .iter()
+            .filter(|b| b["type"] == "table")
+            .count();
+        assert!(tables >= 3, "{tables}");
+
+        let e = parse_entry(&fixture("entry-bell-theorem.html"));
+        let imgs: Vec<_> = e["blocks"]
+            .as_array()
+            .expect("blocks")
+            .iter()
+            .filter(|b| b["type"] == "img")
+            .collect();
+        assert!(imgs.iter().any(|i| i["src"].as_str() == Some("image1.jpg")), "{imgs:?}");
+        assert!(
+            imgs.iter().any(|i| i
+                .get("figlabel")
+                .and_then(|v| v.as_str())
+                .is_some_and(|s| s.contains("Figure 1"))),
+            "{imgs:?}"
+        );
+
+        let e = parse_entry(&fixture("arch-anaxagoras-fall2026.html"));
+        let pubinfo: Vec<_> = e["blocks"]
+            .as_array()
+            .expect("blocks")
+            .iter()
+            .filter(|b| b["type"] == "pubinfo")
+            .collect();
+        assert_eq!(pubinfo.len(), 1);
+        assert_eq!(pubinfo[0]["first_published"], "Aug 22, 2007");
+        assert_eq!(pubinfo[0]["substantive_revision"], "Aug 9, 2026");
+
+        let e = parse_entry(&fixture("entry-logic-classical.html"));
+        let text: String = e["blocks"]
+            .as_array()
+            .expect("blocks")
+            .iter()
+            .filter_map(|b| b.get("text").and_then(|t| t.as_str()))
+            .collect::<Vec<_>>()
+            .join(" ");
+        assert!(text.matches("\\(").count() > 1000, "{}", text.matches("\\(").count());
+
+        let ai = parse_archinfo(&fixture("archinfo-anaxagoras.html"));
+        assert_eq!(ai["latest_edition"], "Fall 2026");
+        assert!(
+            ai["history"]
+                .as_array()
+                .expect("history")
+                .iter()
+                .any(|h| h["edition"] == "Winter 2019"),
+            "{ai}"
+        );
+    }
+
+    #[test]
+    fn parse_catalog_nested_fixture_matches_python() {
+        let html = "<ul>\
+            <li> <a href=\"entries/parent/\"><strong>parent</strong></a> (P Author)\
+             <ul>\
+             <li> <a href=\"entries/parent-first/\"><strong>first</strong></a> (F Author) </li>\
+             <li> <a href=\"entries/parent-second/\"><strong><em>Second</em> title </strong></a> (S Author) </li>\
+             </ul></li>\
+            <li> <a href=\"entries/solo/\"><strong>solo</strong></a> (So Author) </li>\
+            <li> alias-one &mdash; see <a href=\"entries/parent/\"><strong>parent</strong></a> </li>\
+            <li> ghost &mdash; see <a href=\"entries/ghost-target/\"><strong>ghost target</strong></a> </li>\
+            </ul>";
+        let items = parse_catalog(html);
+        let by: std::collections::HashMap<&str, &Value> = items
+            .iter()
+            .filter_map(|i| i["slug"].as_str().map(|s| (s, i)))
+            .collect();
+        assert!(by.contains_key("parent-first"), "{by:?}");
+        assert_eq!(by["parent-first"]["authors"], "F Author");
+        assert_eq!(by["parent-second"]["title"], "Second title");
+        assert_eq!(by["parent"]["level"], 1);
+        assert_eq!(by["parent-first"]["level"], 2);
+        assert!(
+            by["parent"]["aliases"]
+                .as_array()
+                .is_some_and(|a| a.iter().any(|x| x.as_str() == Some("alias-one"))),
+            "{:?}",
+            by["parent"]
+        );
+        assert!(!by["ghost-target"]["alias_of"].is_null());
+        assert_eq!(by["ghost-target"]["title"], "ghost");
+        let normal = items.iter().filter(|i| i["alias_of"].is_null()).count();
+        assert_eq!(normal, 4, "{items:?}");
+    }
+
+    #[test]
+    fn parse_catalog_full_doc_order_matches_python() {
+        let html = "<ul>\
+            <li> mother-label <ul>\
+             <li> <a href=\"entries/child/\"><strong>child</strong></a> (C Author) </li>\
+             </ul></li>\
+            <li> <a href=\"entries/cluster-head/\"><strong>cluster head</strong></a> (H Author)\
+             <ul>\
+             <li> <a href=\"entries/sub/\"><strong>sub</strong></a> </li>\
+             </ul></li>\
+            <li> old-name &mdash; see <a href=\"entries/child/\"><strong>child</strong></a> </li>\
+            <li> <a href=\"entries/tail/\"><strong>tail</strong></a> (T Author) </li>\
+            </ul>";
+        let full = parse_catalog_full(html);
+        let mut by_doc: Vec<&Value> = full["items"].as_array().expect("items").iter().collect();
+        by_doc.sort_by_key(|i| i["doc_order"].as_u64().unwrap_or(0));
+        let slugs: Vec<&str> = by_doc.iter().filter_map(|i| i["slug"].as_str()).collect();
+        assert_eq!(slugs, vec!["child", "cluster-head", "sub", "tail"]);
+        let orders: Vec<u64> = by_doc.iter().filter_map(|i| i["doc_order"].as_u64()).collect();
+        assert_eq!(orders, vec![1, 2, 3, 5]);
+        assert_eq!(by_doc[0]["has_children"], false);
+        assert_eq!(by_doc[1]["has_children"], true);
+        assert_eq!(by_doc[3]["has_children"], false);
+        assert_eq!(
+            full["cluster_mothers"],
+            json!([{"label": "mother-label", "level": 1, "doc_order": 0}])
+        );
+        let alias_rows = full["alias_rows"].as_array().expect("alias_rows");
+        assert_eq!(alias_rows.len(), 1);
+        assert_eq!(alias_rows[0]["slug"], "child");
+        assert_eq!(alias_rows[0]["label"], "old-name");
+        assert_eq!(alias_rows[0]["href_text"], "child");
+        assert_eq!(alias_rows[0]["doc_order"], 4);
+        let legacy = parse_catalog(html);
+        let child = legacy.iter().find(|i| i["slug"] == "child").expect("child");
+        assert!(
+            child["aliases"]
+                .as_array()
+                .is_some_and(|a| a.iter().any(|x| x.as_str() == Some("old-name"))),
+            "{child:?}"
+        );
+    }
+
+    #[test]
+    fn parse_catalog_latest_snapshot_matches_python_contract() {
+        let Some(html) = latest_catalog_snapshot() else {
+            return;
+        };
+        let items = parse_catalog(&html);
+        let normal = items.iter().filter(|i| i["alias_of"].is_null()).count();
+        let alias = items
+            .iter()
+            .map(|i| i["aliases"].as_array().map_or(0, Vec::len))
+            .sum::<usize>()
+            + items.iter().filter(|i| !i["alias_of"].is_null()).count();
+        assert!(normal > 1800, "正常词条数异常: {normal}");
+        assert!(alias > 300, "别名词条数异常: {alias}");
+        let by: std::collections::HashMap<&str, &Value> = items
+            .iter()
+            .filter_map(|i| i["slug"].as_str().map(|s| (s, i)))
+            .collect();
+        assert_eq!(by["abduction"]["authors"], "Igor Douven");
+        assert!(
+            by["weakness-will"]["aliases"]
+                .as_array()
+                .is_some_and(|a| a.iter().any(|x| x.as_str() == Some("akrasia"))),
+            "{:?}",
+            by["weakness-will"]
+        );
+        for slug in [
+            "altruism-biological",
+            "kant-reason",
+            "shared-agency",
+            "arabic-islamic-liar",
+            "aristotle-de-motu",
+            "newton-principia",
+        ] {
+            let it = by
+                .get(slug)
+                .unwrap_or_else(|| panic!("曾被吞没的集群首子词条缺失: {slug}"));
+            assert!(it["alias_of"].is_null(), "{slug} 应为正常词条");
+        }
+    }
+
+    #[test]
+    fn parse_catalog_full_latest_snapshot_page_order() {
+        let Some(html) = latest_catalog_snapshot() else {
+            return;
+        };
+        let full = parse_catalog_full(&html);
+        let re = Regex::new(r#"href="entries/([^"]+)/">"#).unwrap();
+        let page_seq: Vec<String> = html
+            .split('\n')
+            .filter(|ln| ln.contains("<strong>") && !ln.contains(" &mdash; see "))
+            .filter_map(|ln| re.captures(ln).map(|c| c[1].to_string()))
+            .collect();
+        let mut items = full["items"].as_array().expect("items").clone();
+        items.sort_by_key(|i| i["doc_order"].as_u64().unwrap_or(0));
+        let acc_seq: Vec<String> = items
+            .iter()
+            .filter_map(|i| i["slug"].as_str().map(str::to_string))
+            .collect();
+        assert_eq!(acc_seq, page_seq);
+        let page_alias = html
+            .split('\n')
+            .filter(|ln| {
+                (ln.contains(" &mdash; see ") || ln.contains(" &ndash; see ")) && ln.contains("href=\"entries/")
+            })
+            .count();
+        assert_eq!(full["alias_rows"].as_array().expect("alias_rows").len(), page_alias);
+    }
 }
