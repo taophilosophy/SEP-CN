@@ -82,6 +82,6 @@
 | [077-image-two-copy](077-image-two-copy/spec.md) | 077 — 图片两套制：html 原始钉＋en/assets 唯一派生库 | 实施中（2026-12-05 开工） | — | ✓ | 单文件 |
 | [078-independent-security-audit](078-independent-security-audit/spec.md) | 078 — 独立全量安全审计（2026-12-08） | 执行完成（2026-12-08；结论见 `results/report.md`） | ✓ | ✓ | — |
 | [079-theme-generalization](079-theme-generalization/spec.md) | 079 — 主题通用化：核心＋预设＋按卷 TOC（2026-12-08） | 执行中（用户 2026-12-08 全部批准，含子代理滚动批准） | — | ✓ | — |
-| [080-coverage-backfill](080-coverage-backfill/spec.md) | 080 — sep-core 测试覆盖率补测（2026-12-15 立项） | 立项（未开工） | — | — | — |
+| [080-coverage-backfill](080-coverage-backfill/spec.md) | 080 — sep-core 测试覆盖率补测（2026-12-15 立项） | 立项（未开工） | — | ✓ | — |
 
 共 77 个规格目录。
