@@ -27,7 +27,7 @@
 
 ## CodeQL 误报登记
 
-`py/clear-text-storage-sensitive-data` @ `specs/013-person-attribution/bin/gnd_triage.py`：
+`py/clear-text-storage-sensitive-data` @ `specs/013-person-attribution/bin/gnd_triage.py`（历史冻结脚本：2026-11-26 一次性分诊，结果快照 `specs/013-person-attribution/results/gnd-*.tsv`；073-A3.6 起不再作活跃命令）：
 
 - GND（Gemeinsame Normdatei）是德国国家图书馆的公开规范档；脚本只把公开的出生／死亡**年份**写入公开台账 `specs/013-person-attribution/results/`。
 - 不写入完整生日、地址、联系方式或其他个人数据，也不涉及凭据。

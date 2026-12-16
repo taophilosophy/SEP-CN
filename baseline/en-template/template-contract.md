@@ -48,7 +48,7 @@
 | 同文重复 H1（旧模板 citation_title 无条件前置） | `_drop_duplicate_h1` 留首删余 |
 | 上游字面 `#` | `\#` 转义（md 语义保护） |
 
-## 7. B0 十谓词（模板一致性判据，判官 `specs/044-b0b1-baseline/bin/b0_scan_all.py`）
+## 7. B0 十谓词（模板一致性判据；历史判官 `specs/044-b0b1-baseline/bin/b0_scan_all.py` 已于 2026-11-18 一次性全库扫描，结果快照 `results/b0-scan-all.json`，073-A3.6 起冻结）
 
 | 谓词 | 判据 |
 | ---- | ---- |

@@ -11,7 +11,7 @@
 ## 口径
 
 - 对象：`en/` 全库（主件 1,872＋点号件 545＝2,417 件）中“成句引文（≥40 字符且 ≥6 词）且判为非英文”的片段。
-- **314 条基线的可复现口径**：复刻 `specs/060-six-axis-quality-gates/bin/nonlatin_scan.py` 在 **2026-11-25 07:17 之前**的 `lang_of`（每个提示词去重计 1 次）。现行脚本改为按出现次数累计，同一全库会跑出 2,284 条，两者不可混读；差异见 `specs/073-residual-consolidation/results/f1-report.md`。
+- **314 条基线的可复现口径**：复刻历史冻结脚本 `specs/060-six-axis-quality-gates/bin/nonlatin_scan.py`（073-A3.6 冻结；结果快照 `results/nonlatin-scan.json`）在 **2026-11-25 07:17 之前**的 `lang_of`（每个提示词去重计 1 次）。现行脚本改为按出现次数累计，同一全库会跑出 2,284 条，两者不可混读；差异见 `specs/073-residual-consolidation/results/f1-report.md`。
 - 语种构成：拉丁 161、德 79、希腊 34、法 20、汉 17、意 2、西 1；主件 290、点号件 24。
 - 314 是**扫描基线**，不是 Q 层有效条数。启发式会把英文句夹外语术语、书名、纯英文句判进来，故每条有 `disposition`：
 

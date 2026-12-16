@@ -70,7 +70,7 @@
 
 - 073 组序：A（前置）→ B–H（分线）→ I（AZ）→ Z（收尾）；最后一组 Z 为收尾、全量复核与结束补遗。
 - 073 执行单元：A36＋B5＋C3＋D7＋E5＋F3＋G2＋H4＋I35＋Z8＝**108**。
-- 075 证据迁入：`specs/073-residual-consolidation/bin/p11_triage.py`、`results/p11-inventory.tsv`、`results/p11-triage.json`。
+- 075 证据迁入：`specs/073-residual-consolidation/bin/p11_triage.py`（历史冻结脚本，073-A3.6 转结果快照）、`results/p11-inventory.tsv`、`results/p11-triage.json`。
 - 074 执行面迁入：`specs/073-residual-consolidation/i-az-sweep.md`。
 
 ## 2 并行性、完备性、依赖闭合

@@ -36,7 +36,7 @@
 2. `results/findings.json` 每条含 `rule_id, cwe, severity, file, line, snippet, rationale, disposition` 七字段，缺任一即判未完成。
 3. `results/disposition.csv` 行数 == `findings.json` 条数；`disposition` 取值受控（`CONFIRMED_DEFECT / ACCEPTED_RISK / FALSE_POSITIVE / OUT_OF_SCOPE`），无空值。
 4. `results/validation.md` 记录变异测试：每个规则至少 1 个正样本（应命中）+ 1 个负样本（不应命中），列出命中率。
-5. `python specs/078-independent-security-audit/bin/audit.py` 可独立复跑，二次运行 `findings.json` 幂等（空 diff）。
+5. 历史结果快照可复核：审计已于 2026-12-08 执行完成，`results/findings.json` 为冻结快照；原审计器 `bin/audit.py` 按 073-A3.6 转历史冻结脚本（不再作可独立复跑命令，不要求二次运行幂等）。
 6. `results/report.md` 给出结论 + 按 CWE 聚合 + 真问题清单 + 残余风险 + 建议，不写「未核证即符合」。
 
 ### 0.6 作废条件（rules/08 §1）
@@ -94,7 +94,7 @@
 
 ## 4 交付物
 
-- `bin/audit.py`（审计器，可独立复跑）
+- `bin/audit.py`（历史冻结审计器，2026-12-08 一次性审计；随 073-A3.6 只保留源码与结果快照，不再作可复跑命令）
 - `bin/mutation_samples/`（变异测试正/负样本）
 - `results/methodology-sources.md`（联网文献凭证）
 - `results/inventory.json` / `run-manifest.json`

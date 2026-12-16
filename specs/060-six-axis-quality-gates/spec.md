@@ -321,7 +321,7 @@ pending → cleared → s0_source_checked → drafted
 | 证据 | 位置 |
 | ---- | ---- |
 | 六类判据全文 | `checklists/q1-cite.md` … `checklists/q6-punct.md` |
-| 引文构成摸底（扫描脚本与结果） | `bin/nonlatin_scan.py`、`results/nonlatin-scan.json`（2026-11-25，2417 文件；成句引文 34458 片段，确定非英文 315 占 0.91%；术语级片段约 1.27 万） |
+| 引文构成摸底（扫描脚本与结果） | `bin/nonlatin_scan.py`（历史冻结脚本）、`results/nonlatin-scan.json`（2026-11-25，2417 文件；成句引文 34458 片段，确定非英文 315 占 0.91%；术语级片段约 1.27 万；073-A3.6 起转结果快照，不再作活跃命令） |
 | 试金石选型（扫描脚本与结果） | `bin/entry_scale_scan.py`、`results/entry-scale-scan.json`（2026-11-25，1,881 词条；长度按字符／汉字／正文汉字，复杂度按 14 类构件与对数加权密度；§5.4 名单据此固定） |
 | 现状落点与行号 | 本文件 §2.1 |
 | 标准现行性核对 | 本文件 §2.3（2026-11-25 联网核对） |

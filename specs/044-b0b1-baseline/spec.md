@@ -107,7 +107,7 @@ B 系列语义从「翻译前置基线」扩为「保真基线」：正向判据
 
 - `specs/044-b0b1-baseline/spec.md`：本方案。
 - `specs/044-b0b1-baseline/bin/verify_b0b1.py`：可执行判定器（B0 10 谓词 + B1 2 不变量，可注入路径，`--selftest` 负向证伪）。
-- `specs/044-b0b1-baseline/bin/b0_scan_all.py`：B0 单面全库遍历（B1 未跑时的快速面）。
+- `specs/044-b0b1-baseline/bin/b0_scan_all.py`：B0 单面全库遍历（B1 未跑时的快速面；历史冻结脚本，2026-11-18 一次性执行，产物 `results/b0-scan-all.json` 为结果快照，073-A3.6 起不再作活跃命令）。
 - `specs/044-b0b1-baseline/bin/b0b1_scan_all.py`：B0+B1 统一全库扫描，含**对账律**（失败件 join 全部已知账，见 §6）。
 - `specs/044-b0b1-baseline/bin/verify_patch_intersection.py`：补丁池 × B0 交集验证（可重跑凭证）。
 - `results/trial-5.json`：5 词条试金石；`results/b0b1-scan-all.json`：全库机读；`results/b0b1-scan-triage.md`：全库对账成文。
