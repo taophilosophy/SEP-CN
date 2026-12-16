@@ -337,4 +337,138 @@ mod tests {
         assert_eq!(alias[0]["alias"], "Beta");
         assert_eq!(alias[0]["slug"], "alpha");
     }
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = SystemTime::now().duration_since(UNIX_EPOCH).expect("clock").as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-catsnap-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).expect("mkdir");
+        }
+        fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn strip_tags_and_snap_time_formats() {
+        assert_eq!(strip_tags("<b>a</b> <i>b</i>"), "a b");
+        assert_eq!(
+            snap_time(Path::new("20261027T171130Z-contents.html")),
+            "2026-10-27 17:11:30 UTC"
+        );
+        // 无时间名 → 当前 UTC（只校验格式）
+        let now = snap_time(Path::new("contents.html"));
+        let re = Regex::new(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2} UTC$").expect("re");
+        assert!(re.is_match(&now), "{now}");
+        let utc = utc_now();
+        assert!(re.is_match(&utc), "{utc}");
+    }
+
+    #[test]
+    fn latest_snap_picks_newest_and_errors_when_empty() {
+        let root = unique("snap");
+        write(&root, "html/_catalog/20260101T000000Z-contents.html", "a");
+        write(&root, "html/_catalog/20260202T000000Z-contents.html", "b");
+        write(&root, "html/_catalog/notes.txt", "ignored");
+        let p = latest_snap(&root.join("html/_catalog")).expect("snap");
+        assert!(p.to_string_lossy().ends_with("20260202T000000Z-contents.html"));
+        let empty = unique("empty");
+        fs::create_dir_all(empty.join("html/_catalog")).expect("dir");
+        let err = latest_snap(&empty.join("html/_catalog")).expect_err("empty");
+        assert!(err.contains("没有 contents.html"), "{err}");
+        fs::remove_dir_all(&root).expect("cleanup");
+        fs::remove_dir_all(&empty).expect("cleanup");
+    }
+
+    #[test]
+    fn parse_contents_alias_with_strong_is_main_and_duplicates_collected() {
+        let raw = r#"<li><a href="entries/alpha/"><strong>Alpha</strong></a> (Smith)</li>
+<li><a href="entries/alpha/"><strong>Alpha Again</strong></a></li>
+<li><a href="entries/beta/">Gamma — see Delta</li>"#;
+        let (main, alias, dup) = parse_contents(raw.as_bytes());
+        assert_eq!(main.len(), 1);
+        assert_eq!(dup, vec!["alpha"]);
+        assert_eq!(alias.len(), 1, "无 strong 的 — see 行进 alias：{alias:?}");
+        assert_eq!(alias[0]["alias"], "Gamma");
+        assert_eq!(alias[0]["slug"], "beta");
+        assert_eq!(main["alpha"]["title"], "Alpha Again");
+        // strong 与 — see 同行时按 main 处理
+        let raw2 = r#"<li><a href="entries/x/"><strong>X</strong> — see Y</a></li>"#;
+        let (main2, alias2, _) = parse_contents(raw2.as_bytes());
+        assert_eq!(main2.len(), 1);
+        assert!(alias2.is_empty());
+    }
+
+    fn big_snapshot(main_n: usize, alias_n: usize) -> String {
+        let mut s = String::new();
+        for i in 0..main_n {
+            s.push_str(&format!(
+                "<li><a href=\"entries/s{i}/\"><strong>Title {i}</strong></a> (Author {i})</li>\n"
+            ));
+        }
+        for i in 0..alias_n {
+            s.push_str(&format!("<li><a href=\"entries/s0/\">Alias {i} — see Title</li>\n"));
+        }
+        s
+    }
+
+    #[test]
+    fn snapshot_refuses_small_parse_and_accepts_big_write() {
+        let root = unique("run");
+        write(
+            &root,
+            "html/_catalog/20260101T000000Z-contents.html",
+            &big_snapshot(3, 1),
+        );
+        let env = snapshot(&root, None, false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(env.errors[0].message.contains("低于护栏"), "{:?}", env.errors);
+        // 足够大的快照：解析通过并与基线比较
+        write(
+            &root,
+            "html/_catalog/20260202T000000Z-contents.html",
+            &big_snapshot(1800, 600),
+        );
+        write(
+            &root,
+            ".github/sep-baseline/official-snapshot.json",
+            &json!({"fetched_at": "2026-01-01 00:00:00 UTC", "main": {"s0": {"title": "Old", "authors": "A"}}, "alias": []}).to_string(),
+        );
+        let env = snapshot(&root, None, false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["changed"], true);
+        assert_eq!(env.data["main"]["old"], 1);
+        assert_eq!(env.data["main"]["new"], 1800);
+        assert_eq!(env.data["written"], false);
+        assert_eq!(env.data["new_fetched_at"], "2026-02-02 00:00:00 UTC");
+        assert!(
+            env.data["title_changed"]
+                .as_array()
+                .expect("tc")
+                .iter()
+                .any(|v| v["slug"] == "s0")
+        );
+        // --write 写回并读回一致
+        let env = snapshot(&root, None, true);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["written"], true);
+        let text = fs::read_to_string(root.join(".github/sep-baseline/official-snapshot.json")).expect("read");
+        let doc: Value = serde_json::from_str(&text).expect("json");
+        assert_eq!(doc["main"].as_object().expect("main").len(), 1800);
+        assert_eq!(doc["alias"].as_array().expect("alias").len(), 600);
+        // 指定快照名
+        let env = snapshot(&root, Some("20260101T000000Z-contents.html"), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        let env = snapshot(&root, Some("missing.html"), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        // 基线缺失
+        fs::remove_file(root.join(".github/sep-baseline/official-snapshot.json")).expect("rm");
+        let env = snapshot(&root, None, false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
 }
