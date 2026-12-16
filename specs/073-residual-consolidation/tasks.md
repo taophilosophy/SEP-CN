@@ -57,7 +57,7 @@
 - [x] A3.7 历史 specs .py 冻结登记（**补遗**：约 446 件一次性脚本建 `results/py-history-manifest.tsv`，不迁 Rust、不进删除面；与 `git ls-files` 对账 0 漏登）
 - [ ] A3.8 零 Python 防复发门（**补遗**：`sep check python-zero`；`tools/*.py`=0、`specs/**/*.py` ⊆ 冻结清单、活跃文档引用 0；新增即红）
 - [x] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
-- [ ] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
+- [x] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）——**待执行（等日历）**：2026-12-10 复核 `results/` 无任何 `netbuild-*.md`，0/4，原“部分完成”不成立
 - [x] A4.4 T067 `sep clean` mtime 保留期筛选（age／retention／eligible；--go 幂等；保护件 0 误删；`results/a4-4-report.md`）
 - [x] A5.1 T063 账外 77 件补登（77／77 已在 `files[]`、sha 一致；闭包 72／上游残留 5；0 未判；`results/a5-1-report.md`）
@@ -180,7 +180,7 @@
 | A0.0b 台账与死引用刷新 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 43 | 30 | 13 |
+| A | 43 | 31 | 12 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -190,7 +190,7 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 58 | 61 |
+| 合计 | 119 | 59 | 60 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
@@ -271,5 +271,7 @@
 > 2026-12-16 rev 47：**A3.1 第 33 批（yuanwen 两测试删件）**——`test_yuanwen`（实测 92 例）＋`test_yuanwen_backslash`（8 例）共 100 例，新增 Rust 96 例（yuanwen 六文件），`cargo test --lib yuanwen` 189 passed；删件提交 `8be2d5049`；映射 `results/a3-1-yuanwen-map.md`。`tools/*.py` 16→14、tests 5→3、台账已删 181→183；Python 单测 109→9（仅余 test_cnki_query）。
 
 > 2026-12-16 rev 48：**A3.5／A3.7／A4.1 完成**——A3.5 活跃文档旧 Python 工具命令全量改写为 `sep` 等价（外部 `rg "python tools/"` 除 ADR 外 0；死引用 77 条已改写＋2 历史注记保留＋1 原误标已改写；证据 `results/a3-5-report.md`）；A3.7 历史 specs 脚本冻结清单 `results/py-history-manifest.tsv`（460＝446 历史＋13 A3.6 活跃＋1 PDF 豁免；生成器 `bin/a3_7_manifest.py --check` 0 差异；`rules/05/tools.md` 写入口径）；A4.1 `cli/{mod,check,fetch,term,catalog,journal,ops}.rs` 域拆分（`lib.rs` 1911→63 行；`cargo test --locked` 1066＋12 集成全绿；clippy／fmt 0；`--help` 15 子命令逐字节同；证据 `results/a4-1-report.md`）。提交后 `sep check --all` 27/27、`sep golden --all` 53/53。计数 A 组 30／43、合计 58／119（余 61）。
+
+> 2026-12-16 rev 49：**A4.2 release 首跑完成**——`v0.1.0` 首触（`49736114182`）因 syft 1.18 不支持 `spdx-json@3.0.1` 按裁定停手不降级；核上游 PR #4269（v1.46.0 起支持，格式标识 `spdx-json@3.0`，tools-golang `v3_0` 输出 SPDX 3.0.1），改 `release.yml` syft v1.57.2＋`spdx-json@3.0`＋jq 3.0.1 校验，重打 `v0.1.0` 后 run `49741454391` 成功：3 附件（sep／sep-core.spdx.json／SHA256SUMS）＋attestation＋release note（rustc／cargo／lock 哈希）；下载复核 sha256 相符、specVersion／@context 3.0.1、ISO/IEC 命中 0。证据 `results/a4-2-report.md`。计数 A 组 31／43、合计 59／119。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
