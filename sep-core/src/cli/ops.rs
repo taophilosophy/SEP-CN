@@ -412,7 +412,9 @@ fn selftest() -> Envelope {
 
 #[cfg(test)]
 mod tests {
+    use super::super::Cli;
     use super::*;
+    use clap::Parser;
 
     #[test]
     fn selftest_starts_both_runtimes() {
@@ -420,5 +422,49 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_OK);
         assert_eq!(env.data["tokio"], 42);
         assert_eq!(env.data["rayon"], 55);
+    }
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cli-ops-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).expect("root dir");
+        root
+    }
+
+    fn run(args: &[&str], root: &Path) -> Envelope {
+        let mut argv = vec!["sep", "--root", root.to_str().expect("path")];
+        argv.extend_from_slice(args);
+        let cli = Cli::try_parse_from(argv).expect("parse");
+        dispatch(cli.command, &cli.root)
+    }
+
+    #[test]
+    fn ops_domains_dispatch_and_wrong_domain() {
+        let root = unique("flow");
+        // selftest 经解析分发
+        let env = run(&["selftest"], &root);
+        assert_eq!(env.command, "selftest");
+        assert_eq!(env.exit_code, 0);
+        // clean --check：临时目录非 git 仓库 → 非 0，显式错误
+        let env = run(&["clean", "--check"], &root);
+        assert_eq!(env.command, "clean");
+        assert_ne!(env.exit_code, 0);
+        // task show：缺任务 JSON
+        let env = run(&["task", "show", "demo"], &root);
+        assert_eq!(env.command, "task");
+        assert_ne!(env.exit_code, 0);
+        // progress：缺输入
+        let env = run(&["progress"], &root);
+        assert_eq!(env.command, "progress");
+        assert_ne!(env.exit_code, 0);
+        // 非本域命令 → 内部错误
+        let env = run(&["check", "summary"], &root);
+        assert_eq!(env.command, "internal");
+        assert!(env.errors.iter().any(|e| e.code == "E_DOMAIN"));
+        std::fs::remove_dir_all(&root).ok();
     }
 }

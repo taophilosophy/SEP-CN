@@ -158,3 +158,60 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
         other => wrong_domain("fetch", &other),
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::super::Cli;
+    use super::*;
+    use clap::Parser;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cli-fetch-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).expect("root dir");
+        root
+    }
+
+    fn run(args: &[&str], root: &Path) -> Envelope {
+        let mut argv = vec!["sep", "--root", root.to_str().expect("path")];
+        argv.extend_from_slice(args);
+        let cli = Cli::try_parse_from(argv).expect("parse");
+        dispatch(cli.command, &cli.root)
+    }
+
+    #[test]
+    fn fetch_domains_dispatch_and_wrong_domain() {
+        let root = unique("flow");
+        // sync status：临时目录非 git 仓库 → 非 0，但不 panic
+        let env = run(&["sync", "status"], &root);
+        assert_eq!(env.command, "sync");
+        assert_ne!(env.exit_code, 0);
+        // 抓取子命令解析（不触发网络：仅解析后断言结构）
+        let cli = Cli::try_parse_from([
+            "sep",
+            "--root",
+            root.to_str().expect("path"),
+            "fetch",
+            "entry",
+            "demo",
+            "--force",
+        ])
+        .expect("parse fetch entry");
+        assert!(matches!(
+            cli.command,
+            Command::Fetch {
+                command: Some(FetchCommand::Entry { force: true, .. }),
+                ..
+            }
+        ));
+        // 非本域命令 → 内部错误
+        let env = run(&["journal", "view"], &root);
+        assert_eq!(env.command, "internal");
+        assert!(env.errors.iter().any(|e| e.code == "E_DOMAIN"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+}
