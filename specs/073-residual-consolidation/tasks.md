@@ -52,11 +52,11 @@
 - [ ] A3.2 T041 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 Tier C＋uv 链路；85 ported／9 partial／81 测试已随对件删除，不重复；终验 `git ls-files 'tools/*.py'` 为空
 - [ ] A3.3 T042 `git ls-files 'tools/*.py'` 为空＋CI 绿
 - [ ] A3.4 T055／T069 unittest 门移除＋CI 去 Python＋红项演练（**补遗验收**：CodeQL 去 `python` 语言、`sonar.yml` 去 3 个 python 规则键、`checks.yml` 去 setup-python；`create-pdf.yml` 豁免单独登记）
-- [ ] A3.5 文档与契约命令清零（**补遗**：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts 等 `python tools/…` 换 `sep` 等价；ADR 与历史 results 豁免；验收白名单外 `rg 'python tools/'` 0）
+- [x] A3.5 文档与契约命令清零（**补遗**：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts 等 `python tools/…` 换 `sep` 等价；ADR 与历史 results 豁免；验收白名单外 `rg 'python tools/'` 0）
 - [ ] A3.6 specs 活跃证据脚本退役（**补遗**：14 件逐件迁 `sep` 子命令／Rust 测试／结果快照；035 `entry_pdf` 随 PDF 豁免；验收活跃引用 0 或逐条豁免）
-- [ ] A3.7 历史 specs .py 冻结登记（**补遗**：约 446 件一次性脚本建 `results/py-history-manifest.tsv`，不迁 Rust、不进删除面；与 `git ls-files` 对账 0 漏登）
+- [x] A3.7 历史 specs .py 冻结登记（**补遗**：约 446 件一次性脚本建 `results/py-history-manifest.tsv`，不迁 Rust、不进删除面；与 `git ls-files` 对账 0 漏登）
 - [ ] A3.8 零 Python 防复发门（**补遗**：`sep check python-zero`；`tools/*.py`=0、`specs/**/*.py` ⊆ 冻结清单、活跃文档引用 0；新增即红）
-- [ ] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
+- [x] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
 - [ ] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）——**待执行（等日历）**：2026-12-10 复核 `results/` 无任何 `netbuild-*.md`，0/4，原“部分完成”不成立
 - [x] A4.4 T067 `sep clean` mtime 保留期筛选（age／retention／eligible；--go 幂等；保护件 0 误删；`results/a4-4-report.md`）
@@ -180,7 +180,7 @@
 | A0.0b 台账与死引用刷新 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 43 | 27 | 16 |
+| A | 43 | 30 | 13 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -190,7 +190,7 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 55 | 64 |
+| 合计 | 119 | 58 | 61 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
@@ -269,5 +269,7 @@
 > 2026-12-16 rev 46：**A3.1 第 32 批（test_rust_parity／test_security_hardening 特殊删件）**——前者 32 例由 `sep golden --all` 53/53＋`audit_chain` 既有单测承接，后者测 Python 路径钳制／脱敏助手（随 `a3-1-test-map` 特殊删除）；提交 `763ea67ef`。`tools/*.py` 18→16、tests 7→5、台账已删 179→181；Python 单测 109 OK（0 skipped）。
 
 > 2026-12-16 rev 47：**A3.1 第 33 批（yuanwen 两测试删件）**——`test_yuanwen`（实测 92 例）＋`test_yuanwen_backslash`（8 例）共 100 例，新增 Rust 96 例（yuanwen 六文件），`cargo test --lib yuanwen` 189 passed；删件提交 `8be2d5049`；映射 `results/a3-1-yuanwen-map.md`。`tools/*.py` 16→14、tests 5→3、台账已删 181→183；Python 单测 109→9（仅余 test_cnki_query）。
+
+> 2026-12-16 rev 48：**A3.5／A3.7／A4.1 完成**——A3.5 活跃文档旧 Python 工具命令全量改写为 `sep` 等价（外部 `rg "python tools/"` 除 ADR 外 0；死引用 77 条已改写＋2 历史注记保留＋1 原误标已改写；证据 `results/a3-5-report.md`）；A3.7 历史 specs 脚本冻结清单 `results/py-history-manifest.tsv`（460＝446 历史＋13 A3.6 活跃＋1 PDF 豁免；生成器 `bin/a3_7_manifest.py --check` 0 差异；`rules/05/tools.md` 写入口径）；A4.1 `cli/{mod,check,fetch,term,catalog,journal,ops}.rs` 域拆分（`lib.rs` 1911→63 行；`cargo test --locked` 1066＋12 集成全绿；clippy／fmt 0；`--help` 15 子命令逐字节同；证据 `results/a4-1-report.md`）。提交后 `sep check --all` 27/27、`sep golden --all` 53/53。计数 A 组 30／43、合计 58／119（余 61）。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
