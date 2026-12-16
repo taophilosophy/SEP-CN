@@ -37,6 +37,14 @@ static META_TITLE_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"<meta name="citation_title" content="([^"]*)""#).unwrap());
 static META_AUTHOR_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"<meta name="citation_author" content="([^"]*)""#).unwrap());
+/// ADR-0122：en 的 Related Entries 交叉引用已本地化为 `[文字](../<letter>/<slug>.md)`，
+/// 而重组器按上游 HTML 只还原链接文字。往返等值因此只看链接文字、不比链接目标，
+/// 与 `assembly::reassemble` 测试的 parity 口径一致。
+static LINK_TARGET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\[\]]*)\]\([^)]*\)").unwrap());
+
+fn strip_link_targets(s: &str) -> String {
+    LINK_TARGET_RE.replace_all(s, "$1").to_string()
+}
 
 fn read_text(path: &Path) -> Result<String, String> {
     let s = std::fs::read_to_string(path).map_err(|e| format!("读 {} 失败：{e}", path.display()))?;
@@ -148,15 +156,28 @@ fn judge_slug(
                 .is_some_and(|t| t.starts_with('h'))
         })
     });
-    let md2 = reassemble::convert_from_parts(slug, &title, &authors, &article_r, notes_html.as_deref());
-    let ok = md2 == md0;
+    // 复刻写盘链路的后处理：特殊表格原始 HTML（ADR-0121，thread-local 开关，
+    // 并行安全）→ 格式归一 → 交叉引用本地化（ADR-0122）。判官按同一条链比，
+    // 否则恒报假差。
+    let md2 = {
+        crate::yuanwen::table::set_special_tables_html(true);
+        crate::yuanwen::inline::set_supsub_html(true);
+        let md = reassemble::convert_from_parts(slug, &title, &authors, &article_r, notes_html.as_deref());
+        crate::yuanwen::table::set_special_tables_html(false);
+        crate::yuanwen::inline::set_supsub_html(false);
+        md
+    };
+    let md2 = crate::yuanwen::normalize::normalize_markdown(&md2);
+    let md0_cmp = strip_link_targets(&md0);
+    let md2_cmp = strip_link_targets(&md2);
+    let ok = md2_cmp == md0_cmp;
     let mut res = Map::new();
     res.insert("slug".into(), json!(slug));
     res.insert("ok".into(), json!(ok));
     res.insert("md_len".into(), json!(md0.chars().count()));
     res.insert("b0_mini".into(), json!({"sections": sections, "parses": true}));
     if !ok {
-        res.insert("first_diff".into(), first_diff(&md0, &md2));
+        res.insert("first_diff".into(), first_diff(&md0_cmp, &md2_cmp));
     }
     Value::Object(res)
 }
@@ -431,6 +452,204 @@ mod tests {
         let text = fs::read_to_string(&p).expect("read");
         assert!(text.ends_with('\n'));
         assert_eq!(serde_json::from_str::<Value>(&text).expect("json")["a"], 1);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    fn repo_root() -> std::path::PathBuf {
+        Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .expect("仓库根")
+            .to_path_buf()
+    }
+
+    #[test]
+    fn strip_link_targets_keeps_text_only() {
+        assert_eq!(strip_link_targets("[条目](../a/alpha.md) 与 [x](y)"), "条目 与 x");
+        assert_eq!(strip_link_targets("无链接"), "无链接");
+    }
+
+    #[test]
+    fn judge_slug_reports_all_skip_branches() {
+        let root = unique("judge-skip");
+        fs::create_dir_all(root.join("baseline")).expect("baseline");
+        fs::create_dir_all(root.join("html/hashtml")).expect("html");
+        fs::write(root.join("html/hashtml/index.html"), "<html></html>").expect("html");
+        fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [
+                {"slug": "nohtml", "yuanwen": {"md": "en/nohtml.md"}},
+                {"slug": "nomdkey", "yuanwen": {}},
+                {"slug": "hashtml", "yuanwen": {"md": "en/hashtml.md"}}
+            ]})
+            .to_string(),
+        )
+        .expect("entries");
+        let baseline = load_baseline(&root).expect("baseline");
+        let patches = HashMap::new();
+        for (slug, want) in [
+            ("ghost", "not in baseline"),
+            ("nohtml", "no en package"),
+            ("nomdkey", "no yuanwen md"),
+            ("hashtml", "no yuanwen md"),
+        ] {
+            let r = judge_slug(&root, slug, &baseline, &patches);
+            assert_eq!(r["ok"], false, "{r}");
+            assert_eq!(r["skipped"], want, "{r}");
+        }
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    /// 真实件往返：ADR-0122 后等值判据只看链接文字（sign-language-semantics
+    /// 是 053 B3.1 校准集里目前仍为不动点的样本）。
+    #[test]
+    fn judge_slug_real_entry_matches_with_link_text_scope() {
+        let repo = repo_root();
+        let baseline = load_baseline(&repo).expect("baseline");
+        let patches = crate::yuanwen::patches::load(&repo).expect("patches");
+        let r = judge_slug(&repo, "sign-language-semantics", &baseline, &patches);
+        assert_eq!(r["ok"], true, "{r}");
+        assert!(r["md_len"].as_u64().unwrap_or(0) > 0);
+        assert_eq!(r["b0_mini"]["parses"], true);
+    }
+
+    #[test]
+    fn roundtrip_counts_skips_and_failures_and_writes_out() {
+        let root = unique("rt");
+        fs::create_dir_all(root.join("baseline/en-patches")).expect("patches");
+        fs::write(root.join("baseline/en-patches/INDEX.json"), "{}").expect("index");
+        fs::create_dir_all(root.join("en")).expect("en");
+        fs::write(root.join("en/ghost.md"), "# Ghost\n").expect("ghost md");
+        fs::create_dir_all(root.join("html/alpha")).expect("html");
+        fs::write(
+            root.join("html/alpha/index.html"),
+            r#"<meta name="citation_title" content="Alpha"><meta name="citation_author" content="A. Author">"#,
+        )
+        .expect("html");
+        fs::write(root.join("en/alpha.md"), "# Alpha\n\nnot a real entry body\n").expect("md");
+        fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [
+                {"slug": "ghost", "yuanwen": {"md": "en/ghost.md"}},
+                {"slug": "alpha", "yuanwen": {"md": "en/alpha.md"}}
+            ]})
+            .to_string(),
+        )
+        .expect("entries");
+        let out = root.join("out/roundtrip.json");
+        let env = roundtrip(
+            &root,
+            &["ghost".to_string(), "alpha".to_string()],
+            false,
+            false,
+            Some(&out),
+        );
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        assert_eq!(env.data["total"], 2);
+        assert_eq!(env.data["skipped"], 1);
+        assert_eq!(env.data["fail"], 1);
+        let payload: Value = serde_json::from_str(&fs::read_to_string(&out).expect("out")).expect("json");
+        assert_eq!(payload["schema"], "sep-cn-b31-assembly/1");
+        assert!(
+            payload["entries"]
+                .as_array()
+                .expect("entries")
+                .iter()
+                .any(|e| e["slug"] == "alpha" && e["ok"] == false)
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn roundtrip_default_out_path_and_trial_list() {
+        let root = unique("rt-default");
+        fs::create_dir_all(root.join("baseline/en-patches")).expect("patches");
+        fs::write(root.join("baseline/en-patches/INDEX.json"), "{}").expect("index");
+        fs::write(root.join("baseline/entries.json"), json!({"entries": []}).to_string()).expect("entries");
+        let env = roundtrip(&root, &[], false, false, None);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["total"].as_u64(), Some(TRIAL.len() as u64));
+        assert_eq!(env.data["skipped"].as_u64(), Some(TRIAL.len() as u64));
+        let out = root.join("specs/053-en-template-audit/results/assembly-trial.json");
+        assert!(out.exists());
+        let payload: Value = serde_json::from_str(&fs::read_to_string(&out).expect("out")).expect("json");
+        assert_eq!(payload["total"].as_u64(), Some(TRIAL.len() as u64));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn selftest_reports_missing_and_no_deletable_line() {
+        let root = unique("selftest");
+        fs::create_dir_all(root.join("baseline")).expect("baseline");
+        fs::write(root.join("baseline/entries.json"), json!({"entries": []}).to_string()).expect("entries");
+        let env = roundtrip(&root, &[], false, true, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("缺 leucippus")),
+            "{:?}",
+            env.errors
+        );
+        // leucippus 有 md 但全文皆块起始行 → 找不到可删正文段
+        fs::create_dir_all(root.join("en")).expect("en");
+        fs::write(root.join("en/leucippus.md"), "# Leucippus\n\n## A\n\n## B\n\n### C\n").expect("md");
+        fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [{"slug": "leucippus", "yuanwen": {"md": "en/leucippus.md"}}]}).to_string(),
+        )
+        .expect("entries");
+        let env = roundtrip(&root, &[], false, true, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("找不到可删正文段")),
+            "{:?}",
+            env.errors
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    fn page_fixture(tag: &str, layout: Value) -> std::path::PathBuf {
+        let root = unique(tag);
+        fs::create_dir_all(root.join("baseline/en-template/skeleton")).expect("skel");
+        fs::write(root.join("baseline/en-template/page-layout.json"), layout.to_string()).expect("layout");
+        let ledger = json!({"entries": {}});
+        fs::write(
+            root.join("baseline/en-template/article-ledger.json"),
+            ledger.to_string(),
+        )
+        .expect("ledger");
+        fs::write(root.join("baseline/entries.json"), json!({"entries": []}).to_string()).expect("entries");
+        root
+    }
+
+    #[test]
+    fn page_gap_and_empty_all_branch() {
+        let root = page_fixture("page", json!({"entries": []}));
+        let out = root.join("out/page.json");
+        let env = page(&root, &["ghost".to_string()], false, false, false, Some(&out));
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["counts"]["gap"], 1);
+        let payload: Value = serde_json::from_str(&fs::read_to_string(&out).expect("out")).expect("json");
+        assert_eq!(payload["mode"], "judge");
+        assert_eq!(payload["counts"]["gap"], 1);
+        // 全库空清单：无缺口 → 退出 0
+        let out2 = root.join("out/page-all.json");
+        let env2 = page(&root, &[], true, false, false, Some(&out2));
+        assert_eq!(env2.exit_code, EXIT_OK);
+        assert_eq!(env2.data["total"], 0);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn page_build_pool_gap_for_missing_en() {
+        let root = page_fixture(
+            "page-build",
+            json!({"entries": [{"slug": "ghost", "era": {}, "title_html": "<title>x</title>"}]}),
+        );
+        let out = root.join("out/page-build.json");
+        let env = page(&root, &["ghost".to_string()], false, true, true, Some(&out));
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["counts"]["gap"], 1);
+        let payload: Value = serde_json::from_str(&fs::read_to_string(&out).expect("out")).expect("json");
+        assert_eq!(payload["mode"], "build-pool");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 }

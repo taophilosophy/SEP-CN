@@ -1624,6 +1624,10 @@ impl Reassembler {
         s = s.replace("\\.", "\x18");
         s = s.replace("\\+", "\x19");
         s = s.replace("\\-", "\x1a");
+        // 归一器转义的字面下划线 / 反引号（ADR-0121：MD049、MD038）先占位，
+        // 免得被 sub/sup 与代码跨度规则误读；星号解析后还原为字面字符。
+        s = s.replace("\\_", "\x0b");
+        s = s.replace("\\`", "\x0c");
         // 原生上/下标 Unicode 字形 → <sup>/<sub>
         s = self.unsubsup(&s, &SUP_REV, "sup");
         s = self.unsubsup(&s, &SUB_REV, "sub");
@@ -1669,6 +1673,8 @@ impl Reassembler {
         s = s.replace('\x18', ".");
         s = s.replace('\x19', "+");
         s = s.replace('\x1a', "-");
+        s = s.replace('\x0b', "_");
+        s = s.replace('\x0c', "`");
         for (idx, tag) in tbl_store.iter().enumerate() {
             s = s.replace(&format!("\x07T{idx}\x07"), &table_restore(tag));
         }
@@ -2552,6 +2558,17 @@ mod tests {
             ctx(&a),
             ctx(&b)
         );
+    }
+
+    #[test]
+    fn raw_special_table_keeps_attributes() {
+        let md = "# Alpha\n\nCaption paragraph.\n\n<table class=\"smaller\"> <thead> <tr> <td></td> <th>H</th> </tr> </thead> <tbody> <tr> <td>a</td> <td>b</td> </tr> </tbody> </table>\n";
+        let html = reassemble_article(md, &[], None);
+        assert!(html.contains("<table class=\"smaller\">"), "html={html}");
+        crate::yuanwen::table::set_special_tables_html(true);
+        let md2 = convert_from_parts("alpha", "Alpha", &[], &html, None);
+        crate::yuanwen::table::set_special_tables_html(false);
+        assert!(md2.contains("<table class=\"smaller\">"), "md2={md2}");
     }
 
     #[test]

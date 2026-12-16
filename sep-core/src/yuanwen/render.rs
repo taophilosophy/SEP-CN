@@ -353,7 +353,12 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
             }
             "table" => {
                 ctx.out.push(String::new());
-                ctx.out.push(table_to_md(inner, Some(&ctx.slug)));
+                // 还原开标签属性（class/id）：方表分支按 inner 生成 `<table>` 会丢属性，
+                // 特殊表保留 HTML 时属性必须原样（B3.1 往返不动点，sign-language-semantics 判例）。
+                ctx.out.push(table_to_md(
+                    &format!("<table{}>{inner}</table>", b.attrs),
+                    Some(&ctx.slug),
+                ));
             }
             "figure" => {
                 ctx.out.push(String::new());
