@@ -456,4 +456,143 @@ mod tests {
         assert!(!relevant("Kant's ethics", "aesthetic judgments"));
         assert!(!relevant("", "x"));
     }
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-taudit-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    fn row(term: &str, trans: &str, basis: &str, line: usize) -> crate::checks::terms::Row {
+        crate::checks::terms::Row {
+            term: term.to_string(),
+            orig: Some(term.to_string()),
+            trans: trans.to_string(),
+            first: String::new(),
+            basis: basis.to_string(),
+            date: "2026-12-01".to_string(),
+            line,
+        }
+    }
+
+    #[test]
+    fn fold_tokens_strips_diacritics_and_plural() {
+        let t = fold_tokens("Running, Runs; Café");
+        assert!(t.contains("run"));
+        assert!(t.contains("cafe"));
+        assert!(t.contains("running"), "非复数词不截尾：{t:?}");
+    }
+
+    #[test]
+    fn truthy_and_first_truthy_respect_python_truthiness() {
+        assert!(!truthy(&Value::Null));
+        assert!(!truthy(&json!(0)));
+        assert!(!truthy(&json!("")));
+        assert!(!truthy(&json!([])));
+        assert!(!truthy(&json!({})));
+        assert!(truthy(&json!(1)));
+        assert!(truthy(&json!("x")));
+        let h = json!({"standard": "", "code": [], "subject": "philosophy"});
+        assert_eq!(
+            first_truthy(&h, &["standard", "code", "subject"]),
+            Some(&json!("philosophy"))
+        );
+        assert!(first_truthy(&h, &["standard", "code"]).is_none());
+    }
+
+    #[test]
+    fn audit_rows_four_states_and_wiki_flag() {
+        let root = unique("rows");
+        // queries 两个 provider：一个 ok 命中一致，一个 ok 命中不一致，一个 error（查无）
+        write(
+            &root,
+            "queries/prov-a/supervenience.json",
+            &json!({"status": "ok", "hits": [{"en": "supervenience", "cn": "随附性", "standard": "GB"}]}).to_string(),
+        );
+        write(
+            &root,
+            "queries/prov-b/supervenience.json",
+            &json!({"status": "ok", "hits": [{"en": "supervenience", "cn": "附随性"}]}).to_string(),
+        );
+        write(
+            &root,
+            "queries/prov-a/natural_kind.json",
+            &json!({"status": "error"}).to_string(),
+        );
+        let rows = vec![
+            row("supervenience", "随附性", "学界惯例（维基百科）", 2),
+            row("natural kind", "自然类", "ADR", 3),
+            row("unchecked term", "未查", "ADR", 4),
+        ];
+        let (out, providers) = audit_rows(&rows, "术语", &root.join("queries"));
+        assert_eq!(providers, vec!["prov-a".to_string(), "prov-b".to_string()]);
+        assert_eq!(out.len(), 3);
+        assert_eq!(out[0]["status"], "一致");
+        assert_eq!(out[0]["hits"].as_array().expect("hits").len(), 2);
+        assert_eq!(out[0]["wiki"], true);
+        assert_eq!(out[1]["status"], "查无");
+        assert_eq!(out[2]["status"], "未查证");
+        // 不一致：仅 prov-b 命中且译法不同
+        write(
+            &root,
+            "queries/prov-a/supervenience.json",
+            &json!({"status": "ok", "hits": []}).to_string(),
+        );
+        let rows2 = vec![row("supervenience", "随附性", "", 2)];
+        let (out2, _) = audit_rows(&rows2, "术语", &root.join("queries"));
+        assert_eq!(out2[0]["status"], "不一致");
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_dry_run_does_not_write_and_counts_states() {
+        let root = unique("run");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| supervenience | — | 随附性 | a/demo | ADR | 2026-12-01 |\n",
+        );
+        write(&root, "zh/ren-ming-biao.md", "");
+        write(
+            &root,
+            "specs/008-terminology-campaign/results/queries/prov-a/supervenience.json",
+            &json!({"status": "ok", "hits": [{"en": "supervenience", "cn": "随附性"}]}).to_string(),
+        );
+        let env = run(&root, None, None, None, None, true);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["rows"], 1);
+        assert_eq!(env.data["counts"]["一致"], 1);
+        assert_eq!(env.data["out_md"], Value::Null);
+        let today = crate::task::now_iso()[..10].to_string();
+        assert!(
+            !root
+                .join(format!("specs/008-terminology-campaign/results/audit-{today}.md"))
+                .exists()
+        );
+        // 非 dry-run 落盘
+        let env = run(&root, None, None, None, None, false);
+        assert!(
+            env.data["out_md"]
+                .as_str()
+                .expect("md")
+                .ends_with(&format!("audit-{today}.md"))
+        );
+        assert!(
+            root.join(format!("specs/008-terminology-campaign/results/audit-{today}.md"))
+                .is_file()
+        );
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
 }
