@@ -343,11 +343,12 @@ mod tests {
         assert!(promoted.is_empty());
         // 单叶：根＝叶
         let leaf = "aa".repeat(32);
-        let (r, p) = tree_root(&[leaf.clone()]);
+        let (r, p) = tree_root(std::slice::from_ref(&leaf));
         assert_eq!(r, leaf);
         assert!(p.is_empty());
         // 双叶：父＝sha256(hex32(a)‖hex32(b))
-        let (r2, p2) = tree_root(&[leaf.clone(), leaf.clone()]);
+        let leaves = [leaf.clone(), leaf.clone()];
+        let (r2, p2) = tree_root(&leaves);
         let mut h = Sha256::new();
         h.update(hex32(&leaf));
         h.update(hex32(&leaf));
