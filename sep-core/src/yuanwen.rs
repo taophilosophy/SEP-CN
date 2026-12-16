@@ -1301,4 +1301,203 @@ mod tests {
         let s = "$$ a $$\n\n\\begin{align} b \\end{align}";
         assert_eq!(wrap_naked_envs(s), "$$ a $$\n\n$$\\begin{align} b \\end{align}$$");
     }
+
+    // ---- 080 补遗：转换入口与调试通道 ----
+
+    const ARTICLE_HTML: &str = r#"<!DOCTYPE html><html><head>
+<meta name="citation_title" content="Alpha">
+<meta name="citation_author" content="A. Author">
+</head><body>
+<!-- BEGIN ARTICLE HTML -->
+<h1>Alpha</h1><div id="pubinfo"><em>First published Mon Jan 1, 2024</em></div>
+<p>Body text.</p>
+<!-- END ARTICLE HTML -->
+</body></html>"#;
+
+    fn yuanwen_root(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-yuanwen-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("html/alpha")).unwrap();
+        std::fs::create_dir_all(root.join("baseline/en-patches")).unwrap();
+        std::fs::write(root.join("baseline/en-patches/INDEX.json"), "{}").unwrap();
+        std::fs::write(root.join("html/alpha/index.html"), ARTICLE_HTML).unwrap();
+        root
+    }
+
+    #[test]
+    fn div_kind_classification() {
+        assert_eq!(div_kind(r#" id="pubinfo""#), "pubinfo");
+        assert_eq!(div_kind(r#" class="preamble""#), "preamble");
+        assert_eq!(div_kind(r#" id="bibliography""#), "bib-container");
+        assert_eq!(div_kind(r#" class="figure""#), "figure");
+        assert_eq!(div_kind(r#" id="toc""#), "skip");
+        assert_eq!(div_kind(""), "wrapper");
+        assert_eq!(div_kind(r#" class="other""#), "wrapper");
+    }
+
+    #[test]
+    fn find_close_nesting_and_implied_p_end() {
+        let html = "<div>a<div>b</div>c</div>tail";
+        let end = find_close(html, "div", 5);
+        assert_eq!(&html[..end], "<div>a<div>b</div>c</div>");
+        let html = "<p>one<p>two";
+        let end = find_close(html, "p", 3);
+        assert_eq!(&html[..end], "<p>one");
+        // 无闭标签 → 到文末
+        let html = "<div>open";
+        assert_eq!(find_close(html, "div", 5), html.len());
+    }
+
+    #[test]
+    fn missing_entry_links_only_reports_absent_targets() {
+        let root = yuanwen_root("missing-links");
+        std::fs::create_dir_all(root.join("en/a")).unwrap();
+        std::fs::write(root.join("en/a/alpha.md"), "# Alpha\n").unwrap();
+        let md = "see [ok](../a/alpha.md) and [bad](../g/ghost.md)\n[bad2](../g/ghost.md)";
+        assert_eq!(missing_entry_links(md, &root), vec!["g/ghost".to_string()]);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn sha256_hex_matches_known_vector() {
+        assert_eq!(
+            sha256_hex(b"abc"),
+            "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+        );
+    }
+
+    #[test]
+    fn debug_entry_points_on_synthetic_package() {
+        let root = yuanwen_root("debug");
+        let env = blocks(&root, "alpha");
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        let arr = env.data["blocks"].as_array().expect("blocks");
+        assert!(arr.len() >= 3, "{arr:?}");
+        assert_eq!(arr[0]["type"], "h1");
+        let env = inline_block(&root, "alpha", 0);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert!(env.data["text"].as_str().unwrap_or("").contains("Alpha"));
+        let env = inline_block(&root, "alpha", 99);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("越界")),
+            "{:?}",
+            env.errors
+        );
+        let env = render_slug(&root, "alpha");
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        let md = env.data["markdown"].as_str().unwrap_or("");
+        assert!(md.starts_with("# Alpha"), "{md}");
+        // 无 notes.html → 输入缺失；引用建键无书目 → 0 键
+        let env = notes_slug(&root, "alpha");
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        let env = citations_slug(&root, "alpha");
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["cite_defs"], 0);
+        // 无包
+        let env = blocks(&root, "ghost");
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        assert!(env.errors.iter().any(|e| e.code == "E_BLOCKS"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn entry_slug_dry_run_and_write() {
+        let root = yuanwen_root("entry");
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [{"slug": "alpha", "title": "Alpha"}]}).to_string(),
+        )
+        .unwrap();
+        let env = entry_slug(&root, "alpha", false, false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["written"], false);
+        let md = env.data["markdown"].as_str().expect("markdown");
+        assert!(md.starts_with("# Alpha"), "{md}");
+        assert!(md.contains("Body text."), "{md}");
+        assert!(!root.join("en/a/alpha.md").exists());
+        // 写盘：en 件与 baseline 登记同步
+        let env = entry_slug(&root, "alpha", true, false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["written"], true);
+        let out = std::fs::read_to_string(root.join("en/a/alpha.md")).expect("en md");
+        assert!(out.ends_with('\n'));
+        let base: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/entries.json")).unwrap()).unwrap();
+        assert_eq!(base["entries"][0]["yuanwen"]["md"], "en/a/alpha.md");
+        assert_eq!(env.data["images"].as_array().map(|a| a.len()), Some(0));
+        // 缺包
+        let env = entry_slug(&root, "ghost", false, false);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn convert_all_dry_run_counts_and_from_start() {
+        let root = yuanwen_root("all");
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [{"slug": "alpha"}, {"slug": "ghost"}]}).to_string(),
+        )
+        .unwrap();
+        let env = convert_all(&root, false, false, None);
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION);
+        assert_eq!(env.data["total"], 2);
+        assert_eq!(env.data["ok"], 1);
+        assert_eq!(env.data["failed"].as_array().map(|a| a.len()), Some(1));
+        assert_eq!(env.data["write"], false);
+        let env = convert_all(&root, false, false, Some("ghost"));
+        assert_eq!(env.data["start"], 1);
+        assert_eq!(env.data["total"], 1);
+        assert_eq!(env.data["ok"], 0);
+        let env = convert_all(&root, false, false, Some("nope"));
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        // 无 baseline
+        let bare = yuanwen_root("all-bare");
+        let env = convert_all(&bare, false, false, None);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        std::fs::remove_dir_all(&root).ok();
+        std::fs::remove_dir_all(&bare).ok();
+    }
+
+    #[test]
+    fn write_summary_rewrites_links_and_is_idempotent() {
+        let root = yuanwen_root("summary");
+        std::fs::create_dir_all(root.join("zh/b")).unwrap();
+        std::fs::create_dir_all(root.join("en/a")).unwrap();
+        std::fs::write(root.join("zh/b/beta.md"), "# Beta\n").unwrap();
+        std::fs::write(root.join("en/a/alpha.md"), "# Alpha\n").unwrap();
+        std::fs::write(root.join("README.md"), "root").unwrap();
+        // 缺 zh/SUMMARY.md
+        let env = write_summary(&root, false);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        std::fs::create_dir_all(root.join("zh")).unwrap();
+        std::fs::write(
+            root.join("zh/SUMMARY.md"),
+            "# Summary\n\n- [zh 件](b/beta.md)\n- [en 件](a/alpha.md)\n- [根文件](README.md)\n\
+             - [外链](https://example.org)\n- [已有](../en/a/alpha.md)\n",
+        )
+        .unwrap();
+        let env = write_summary(&root, false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["written"], false);
+        let md = env.data["markdown"].as_str().expect("summary");
+        assert!(md.contains("](../zh/b/beta.md)"), "{md}");
+        assert!(md.contains("](a/alpha.md)"), "{md}");
+        assert!(md.contains("](../README.md)"), "{md}");
+        assert!(md.contains("https://example.org"), "{md}");
+        assert!(md.contains("](../en/a/alpha.md)"), "{md}");
+        // 写盘后再跑：matches 且不再写
+        let env = write_summary(&root, true);
+        assert_eq!(env.data["written"], true);
+        assert_eq!(std::fs::read_to_string(root.join("en/SUMMARY.md")).unwrap(), md);
+        let env = write_summary(&root, true);
+        assert_eq!(env.data["matches"], true);
+        assert_eq!(env.data["written"], false);
+        std::fs::remove_dir_all(&root).ok();
+    }
 }
