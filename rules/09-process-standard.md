@@ -27,7 +27,7 @@
 | P3 二校 tr-04 | 译者/校者 | 译文、反欧化条款 | check_prose 告警清零或豁免留痕 | 修改 diff、语体结论 |
 | P4 术语校 rv-01 | 译者/校者 | 两登记册 | check_terms --docs 硬错误拦 | 登记册对照核验记录（ADR-0043） |
 | P5 审计 rv-02 | 校者（宜非译者） | html/、en/、译文 | check_math_zh 默认档＋check_style（O1）＋独立性机检 | 三向比对记录、密度统计、增项处置 |
-| P5.5 形态清账（rv-09 前置独立步骤） | 校者/管线会话 | 已译集合、html/ 正典形态 | `indep_review.py --scan` 该字头该类残余 0 或全登记豁免（告警级，不进 CI） | scan JSON、裁定表、manifest（ADR-0047） |
+| P5.5 形态清账（rv-09 前置独立步骤） | 校者/管线会话 | 已译集合、html/ 正典形态 | 原六类形态扫描器已退役（073-A2.9，retire；同口径由 `sep check style`／`sep check pairs` 等分担）；该字头该类残余 0 或全登记豁免（告警级，不进 CI） | scan JSON、裁定表、manifest（ADR-0047） |
 | P6 三校 rv-09 | 译者/校者 | 译文、ADR-0041 规范清单 | check_academic --strict＋check_math_zh --strict＋check_style 0 issue＋markdownlint（中英同一规则面，ADR-0121）＋中文 md-padding／autocorrect | 体例处置记录、规范基线筛查结论 |
 | P7 三审 sg-01–sg-03 | 评审线 | 前六阶段全部输出 | check_academic --strict、CI、独立性机检、competence 机检、sg-03 须用户指定终审会话（ADR-0054） | 自审/复核/验收签字、问题单 |
 | P8 收尾 done | 评审线/治理线 | sg-03 凭证 | CI 全绿 | 归档任务、PROGRESS |
@@ -89,7 +89,7 @@
 
 * **形态三分**：单页卡＝仅 `spec.md`（允许 `plan.md` 单存为规划卡）；标准三件＝`spec.md`＋`plan.md`＋`tasks.md`，有 `tasks.md` 必有 `plan.md`；登记／规则类不建 `specs/` 空壳。判据见 [ADR-0092](adr/0092-文档形态三分与规则作用域派生.md)。
 * **作用域派生**：规则作用域只从 `rules/pipeline.json` 的 `criteria_owner`／`criteria_carrier` 派生；`rules/0X-*.md` 头部不得手写 `applies_to`。
-* **机检**：`python tools/check_doc_shape.py`；正反例 `tools/tests/test_doc_shape.py`。
+* **机检**：`sep check doc-shape`；正反例见 `sep-core/src/checks/doc_shape.rs` 单测。
 
 ### 3.2 项目规格字段（`project_spec`，ADR-0093）
 
@@ -128,11 +128,11 @@
 
 ### 4.1 异常分类（IEEE 1044 对齐）
 
-四方对照表钉死于 [specs/004 §五](../specs/004-engineering-doctrine/spec.md)（MQM 维 × A–D 类 × Critical/Major/Minor × 译者–R5 成因）；任何会话不应再造新分类体系，跨体系换算以该表为准。配对/方向/数量/引用一致性/悬空的机检由 `tools/check_pairs.py` 承载（告警级，ADR-0046）。返工按 ADR-0039 四元组登记，同一成因二次发案防线升级（约定→门禁→硬门禁）。
+四方对照表钉死于 [specs/004 §五](../specs/004-engineering-doctrine/spec.md)（MQM 维 × A–D 类 × Critical/Major/Minor × 译者–R5 成因）；任何会话不应再造新分类体系，跨体系换算以该表为准。配对/方向/数量/引用一致性/悬空的机检由 `sep check pairs` 承载（告警级，ADR-0046）。返工按 ADR-0039 四元组登记，同一成因二次发案防线升级（约定→门禁→硬门禁）。
 
 ## 5. 度量与测量过程（ISO/IEC 15939）
 
-* 测量三要素应成对登记：**指标—数据源—判定阈值**。已运行指标：门禁硬错误数（check_all，门禁清单以 `--list-gates` 为准）、灭错率候选（校对规程 75%/75%/≤1‱ 模型）、差错率候选（CY/T 266 四档）、密度统计（破折号/“一个”/AI 词）。
+* 测量三要素应成对登记：**指标—数据源—判定阈值**。已运行指标：门禁硬错误数（`sep check --all`，门禁清单以 `--list-gates` 为准）、灭错率候选（校对规程 75%/75%/≤1‱ 模型）、差错率候选（CY/T 266 四档）、密度统计（破折号/“一个”/AI 词）。
 * 评分卡与抽样（T173）：`rules/qa-scorecard.json`；计分 `sep check v2 --score <findings>`；抽样 `sep qa-sample <zh-doc>`；评估者登记 `rules/evaluator-registry.json`。
 * 新指标入 rules/05 登记表并声明：数据源（哪份信息项）、采集命令、阈值来源（标准条款或基线报告）；无阈值来源的指标只报告不判定。
 * 量化验收线研究（specs/028 校者）产出基线报告后方可立判定阈值；不以无基线的阈值设门。
@@ -147,9 +147,9 @@
 
 ## 6. 过程符合性自检
 
-* **批次开工**（P10）：方向声明（含适用规范基线行）｜卡钉基准｜作废条件｜试金石计划｜`check_doc_shape`（形态与作用域）。
+* **批次开工**（P10）：方向声明（含适用规范基线行）｜卡钉基准｜作废条件｜试金石计划｜`sep check doc-shape`（形态与作用域）。
 * **阶段推进**（P1–P8）：本表门禁通过｜evidence 五属性齐（§3）｜actor 记名｜禁跳步。
-* **收工**：`check_all.py` 全绿（门禁清单以 `--list-gates` 为准）｜`git log origin/main..main` 为空（提交即推，ADR-0059）｜不留半成品｜本次改变了哪个决策/产物/门禁（[08](08-intent-first.md) §4）。
+* **收工**：`sep check --all` 全绿（门禁清单以 `--list-gates` 为准）｜`git log origin/main..main` 为空（提交即推，ADR-0059）｜不留半成品｜本次改变了哪个决策/产物/门禁（[08](08-intent-first.md) §4）。
 * 自检结论入对应信息项（任务 evidence、execution-log）；缺失视为未立项（[06](06-governance.md) 质量门）。
 
 ## 7. 裁剪与反形式主义

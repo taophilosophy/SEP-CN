@@ -95,9 +95,9 @@ v3 新增三查（首跑 22 条，精化后全部处置）：
 sep check --all
 
 # 单项
-python tools/check_terms.py           # 两登记册一致性门禁（CI 已接入，他会话维护）
-python script/check_mulu_s.py         # mu-lu-s 对应性（只检测不改动）
-python script/extract_terms.py        # 术语候选提取（语料扩充后重跑）
+sep check terms           # 两登记册一致性门禁（CI 已接入，他会话维护）
+sep check mulu            # mu-lu-s 对应性（只检测不改动）
+sep termbase harvest      # 术语候选提取（语料扩充后重跑）
 ```
 
 **门禁分工**（ADR-0036 起单门）：`tools/check_terms.py`（specs/002，CI 侧）查两登记册自洽（废弃行、裁定日期、同键重复、译法列混 slug）。原 `script/glossary_lint.py`（发布表英文键归一与结构检查）随发布表并网退役，脚本存档于 `script/` 不再使用。

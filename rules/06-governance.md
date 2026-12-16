@@ -8,13 +8,13 @@
 
 | 事实域 | 登记源 | 派生视图 / 校验工具 |
 | ---- | ---- | ---- |
-| 目录结构与标题 | `zh/SUMMARY.md` | 各文件 H1（CI 同步，别名行不覆盖）；`tools/check_summary.py` |
-| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `tools/check_mulu_s.py` 对应性检测 |
-| 英文原文镜像 | `en/<letter>/<slug>.md`（管线转换，不入库） | `sep compare`、`rebuild_dir.py check`、`baseline_audit.py` |
+| 目录结构与标题 | `zh/SUMMARY.md` | 各文件 H1（CI 同步，别名行不覆盖）；`sep check summary` |
+| 学科分类目录 | `zh/mu-lu-s.md`（手编） | `sep check mulu` 对应性检测 |
+| 英文原文镜像 | `en/<letter>/<slug>.md`（管线转换，不入库） | `sep compare`、`sep check fidelity --gate`、`sep audit baseline` |
 | 术语译法 | `zh/shu-yu-biao.md` 登记册（ADR-0036 改名） | ——（发布词汇表已并网删除，ADR-0036） |
 | 人名译法 | `zh/ren-ming-biao.md` 登记册（ADR-0012） | ——（发布词汇表已并网删除，ADR-0036） |
-| 词条版本事实 | `baseline/` 元数据清单 | `tools/baseline_audit.py` |
-| 文档任务状态 | `tasks/<首字母>/<slug>.json` | `tools/task_ops.py show` |
+| 词条版本事实 | `baseline/` 元数据清单 | `sep audit baseline` |
+| 文档任务状态 | `tasks/<首字母>/<slug>.json` | `sep task show` |
 | 流程与验收标准 | `specs/<NNN>-*/spec.md`、`plan.md` | `checklists/`、`demo-log.md` |
 | 最高原则 | `.specify/memory/constitution.md` | 本目录规则为其操作性展开 |
 
@@ -40,7 +40,7 @@
 3. **推送先 pull**（2026-10-27 教训固化）：`git push` 被拒（non-fast-forward）或对方已推送时，先 `sep sync pull`（含 fetch+rebase+判弃自检，ADR-0028）再推；带未授权 force push 期间，其他会话应停手或改为先 pull 再推——本日两次 force push 各孤儿化了并行会话的一个提交（587ec741、fb2a3317），其内容需对方会话重新落地。**提交即推**（ADR-0059，2026-11-16 用户裁定）：每次 commit 成功后立即 push，不再等用户要求；本条其余纪律不变。
 4. **目录所有权边界**：词条内容归翻译会话；`specs/`、`.specify/`、`tools/`（管线包）、`baseline/` 归管线会话；`rules/`、`tasks/README.md`、`AGENTS.md` 归治理。跨界修改先在提交信息说明理由。
 5. **不抢改他人正在写的文件**：发现非本人改动先读再动，禁止用 `git checkout --` / `reset --hard` 清理他人未提交工作。
-6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `tools/clean.py` 定期清理。
+6. **`script/` 为个人草稿区** （gitignore），一次性脚本与临时日志放这里；沉淀为正式工具的脚本移入 `tools/` 并登记 README；`script/tmp/` 临时文件用 `sep clean` 定期清理。
 
 ### 子代理禁用（2026-11-10 用户裁定，ADR-0034）
 
@@ -53,21 +53,21 @@
 ### 多机并行（2026-11-09 起，ADR-0026；sync_guard 判弃自检 ADR-0028；提交即推 ADR-0059；定岗取消收编 ADR-0066）
 
 * 两台机各持**独立克隆**：M1 `C:\Users\ykla\Documents\SEP-CN`（DESKTOP-RLOEIG9）、M2 `D:\SEP-CN`（Desktop-m5p610n）。**唯一同步面是 `origin/main`**，不以对方工作树为真值；共享克隆时代结束。（M1 侧的 `D:` 是映射网络盘 `\\Desktop-m5p610n\d`，只作只读观测，不写。）
-* **分工不设岗（ADR-0066 收编 2026-11-16 用户裁定，取代 ADR-0028 定岗分工）**：任一机可做全部工作，无“词条翻译机／管线机”之分；同工种并行时按批次认领互斥（`campaign.py claim`/`release`），唯一同步面仍是 `origin/main`。ADR-0028 中继续有效的是 sync_guard 判弃自检与孤儿件处置（ADR-0059 已将其“积压线”作废）。
+* **分工不设岗（ADR-0066 收编 2026-11-16 用户裁定，取代 ADR-0028 定岗分工）**：任一机可做全部工作，无“词条翻译机／管线机”之分；同工种并行时按批次认领互斥（`sep campaign claim`/`release`），唯一同步面仍是 `origin/main`。ADR-0028 中继续有效的是 sync_guard 判弃自检与孤儿件处置（ADR-0059 已将其“积压线”作废）。
 * 开工先对齐：`git fetch && git status -sb && sep sync pull`（包装 `pull --rebase`，判弃自检实拦，ADR-0028），落后不干活。
-* **提交即推（ADR-0059，2026-11-16 用户裁定）**：每次 `git commit` 成功后立即 `git push`；推前 `git fetch`，落后先 `sep sync pull`，被拒重跑再推；`--force` 仍禁。ADR-0028 的“积压线”（途中 ≤1、收工清零）作废，收工核对改为 `git log origin/main..main` 为空；推不出去（代理不可用、网络中断）时记录失败命令与时间，恢复后第一时间补推。批次认领／`campaign.py advance`／条目 done 三个检查点仍必须已推送。
+* **提交即推（ADR-0059，2026-11-16 用户裁定）**：每次 `git commit` 成功后立即 `git push`；推前 `git fetch`，落后先 `sep sync pull`，被拒重跑再推；`--force` 仍禁。ADR-0028 的“积压线”（途中 ≤1、收工清零）作废，收工核对改为 `git log origin/main..main` 为空；推不出去（代理不可用、网络中断）时记录失败命令与时间，恢复后第一时间补推。批次认领／`sep campaign advance`／条目 done 三个检查点仍必须已推送。
 * **孤儿件处置（ADR-0028）**：本地提交不在远程历史时，先 `git cherry` 判内容是否已在远程；已在→本地弃置；不在→reflog 恢复后推送。处置记入对应 spec execution-log，禁止静默。
-* **机器身份以 IP 区分**（两机 git 用户名同为 `ykla`）：M1 `192.168.5.6` → `pc6`，M2 `192.168.5.4` → `pc4`；标签存各克隆本地配置 `git config --local ykla.machine`，会话 ID 前缀取之（`pc6-c-s3-20261109`）。当场取法：`ipconfig | grep -a IPv4 | head -1`。批次交接用 `campaign.py release <批> --note`，接手方重新 claim。
-* **生成物冲突不手工解**：`zh/PROGRESS.md` 任取一侧后 `sep progress` 重生成；`zh/SUMMARY.md` 取并集后 `check_summary.py`；账本 rebase 后重放 `campaign.py advance`（幂等）；术语表／人名表追加式书写，冲突取并集后 `check_terms.py`。
+* **机器身份以 IP 区分**（两机 git 用户名同为 `ykla`）：M1 `192.168.5.6` → `pc6`，M2 `192.168.5.4` → `pc4`；标签存各克隆本地配置 `git config --local ykla.machine`，会话 ID 前缀取之（`pc6-c-s3-20261109`）。当场取法：`ipconfig | grep -a IPv4 | head -1`。批次交接用 `sep campaign release <批> --note`，接手方重新 claim。
+* **生成物冲突不手工解**：`zh/PROGRESS.md` 任取一侧后 `sep progress` 重生成；`zh/SUMMARY.md` 取并集后 `sep check summary`；账本 rebase 后重放 `sep campaign advance`（幂等）；术语表／人名表追加式书写，冲突取并集后 `sep check terms`。
 * 两机尽量不同时开工同一字母批，压低 `zh/SUMMARY.md` 与登记册的文本冲突面；本地相（`script/`、`state/`、`.secrets/`；`html/`、`en/` 已随 ADR-0027 入库）各机自持，不入库不共享。
-* **M1 的 GitHub 访问经 M2 代理**（`192.168.5.4:7890`，本机直连因 TLS 吊销检查脱机不可用）；M2 关机时 M1 无法 push/pull，需等其上线或改用局域网直连仓库应急。`check_all --all` 每次会改写 `specs/001/en-integrity-full.json` 的 `ran_at`，提交前还原，别把时间戳当改动。
+* **M1 的 GitHub 访问经 M2 代理**（`192.168.5.4:7890`，本机直连因 TLS 吊销检查脱机不可用）；M2 关机时 M1 无法 push/pull，需等其上线或改用局域网直连仓库应急。`sep check --all` 每次会改写 `specs/001/en-integrity-full.json` 的 `ran_at`，提交前还原，别把时间戳当改动。
 
 ## 质量门与完成定义
 
 * **一键全量复核**：`sep check --all`——门禁清单以 `sep check --list-gates` 为准（`sep-core/src/checks/all.rs` 为唯一事实源，ADR-0107；本文件不复制项数，ADR-0015）；`--all` 另加基线审计、英文镜像复核与分歧深核。收工前与推审前必跑。
 * **Rust 工程门**：结构、工具链、依赖、构建、缓存、清理、发布与脚本迁移以 [05/rust-engineering.md](05/rust-engineering.md) 为准；Rust 侧 `cargo fmt --check`、`cargo test`、`cargo clippy -D warnings -D unsafe_code`、`cargo deny check`、`cargo doc -D warnings` 应全绿。
-* **文档任务 done** = 六道与 s2.4/s2.5 前置环节全部完成（状态机 `r3_reviewed → done`，含 `s2.4_termchecked`/`s2.5_checked`，ADR-0040/0043；**r3 终审仅用户显式指定的会话执行，未指定时条目停 r2_reviewed、done 冻结，ADR-0054**）+ 学术规范挂钩通过（s3/r3 自动跑 `check_academic --docs --strict`，0 硬错误）+ `tools/check_style.py` 0 issue + markdownlint 绿 + CI 全绿。
-* **结构改动 done** = `check_summary.py` 与 `check_mulu_s.py` 报告 0 坏链 0 标题不一致；`rebuild_dir.py check` 镜像无缺口。
+* **文档任务 done** = 六道与 s2.4/s2.5 前置环节全部完成（状态机 `r3_reviewed → done`，含 `s2.4_termchecked`/`s2.5_checked`，ADR-0040/0043；**r3 终审仅用户显式指定的会话执行，未指定时条目停 r2_reviewed、done 冻结，ADR-0054**）+ 学术规范挂钩通过（s3/r3 自动跑 `sep check academic --docs --strict`，0 硬错误）+ `sep check style` 0 issue + markdownlint 绿 + CI 全绿。
+* **结构改动 done** = `sep check summary` 与 `sep check mulu` 报告 0 坏链 0 标题不一致；镜像覆盖按 `sep check fidelity --gate` 验收。
 * **术语改动 done** = 登记册新行有首现与裁定日期（ADR-0036：发布词汇表已并网删除，无同步步骤）。
 * **更新任务输入** = `sep compare <slug>` 的段落级变更清单（spec 001 US-3），evidence 以 `changes:` 开头引用。
 * **完成定义以验收判据为准**：不以工具使用、流程走完、文档篇幅或工时衡量；收工自检“本次改变了哪个决策、产物或门禁”（[08](08-intent-first.md)）。

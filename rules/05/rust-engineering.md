@@ -58,10 +58,10 @@
 ## 7 CI 第三方白名单
 
 **R7.1** 白名单只允许三类：格式（markdownlint-cli2／autocorrect／md-padding）、分析（lychee／CodeQL／Sonar／Scorecard）、PDF（weasyprint／mdconv）。每项应在 `rules/05/ci-workflows.md` 注明理由与替代方案。
-**R7.2** 白名单外不应出现 `setup-python`、`python tools/` 或内联 Python；`create-pdf.yml` 按 2026-12-03 裁定豁免。
+**R7.2** 白名单外不应出现 `setup-python`、以 `python` 直接调用 `tools/` 下脚本或内联 Python；`create-pdf.yml` 按 2026-12-03 裁定豁免。
 **R7.3** `Auto-Assign` 与 GitHub 平台 action 不占白名单名额，但不应承载门禁判据；`cargo-deny-action` 应改直跑 `cargo deny` 或显式钉版并说明。
 **R7.4** 新增第三方 action 应钉 SHA；分析类只产报告，不阻断，除非另立 ADR。
-- owner：§7；判定器：`rg 'setup-python|python tools/|python3 -c' .github/workflows`、工作流 diff；偏离出口：ADR。
+- owner：§7；判定器：`rg 'setup-python|python\s+tools/|python3 -c' .github/workflows`、工作流 diff；偏离出口：ADR。
 
 ## 8 脚本分层
 

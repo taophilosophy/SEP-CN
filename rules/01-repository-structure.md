@@ -2,7 +2,7 @@
 
 本规则展开宪法第 III 条（单一事实源）与第 VI 条（体例即契约）中与仓库结构有关的部分。
 
-结构改动属不可逆决策：动手前先写清目标结构、影响范围与验收（`check_summary.py`、`check_mulu_s.py`、`rebuild_dir.py check` 全绿），再选手段（脚本、命令）；不以“跑过某工具”代替判断（[08](08-intent-first.md)）。
+结构改动属不可逆决策：动手前先写清目标结构、影响范围与验收（`sep check summary`、`sep check mulu` 全绿，镜像覆盖按 `sep check fidelity --gate` 验收），再选手段（脚本、命令）；不以“跑过某工具”代替判断（[08](08-intent-first.md)）。
 
 ## 目录职责
 
@@ -12,7 +12,7 @@
 | `html/` | 英文原始抓取 HTML（原始网页钉；ADR-0027 起入库，ADR-0062 绝对冻结）：`html/<slug>/index.html`，图片随包存 `html/<slug>/` | 是 |
 | `zh/qian-yan/`、`zh/guan-yu/` | 项目说明页（版权、日志、编辑信息等） | 是 |
 | `zh/SUMMARY.md` | **目录结构唯一数据源**，GitBook 侧边栏由它生成 | 是 |
-| `.gitbook.yaml` | GitBook 空间内容配置（ADR-0056）：根层一份对应中文空间（`summary: zh/SUMMARY.md`）；`en/.gitbook.yaml` 对应英文空间，其 `structure.summary` 指向生成物 `en/SUMMARY-en.md`（`tools/gen_en_summary.py` 派生，不手改） | 是 |
+| `.gitbook.yaml` | GitBook 空间内容配置（ADR-0056）：根层一份对应中文空间（`summary: zh/SUMMARY.md`）；`en/.gitbook.yaml` 对应英文空间，其 `structure.summary` 指向生成物 `en/SUMMARY-en.md`（`sep check gen-en-summary` 派生，不手改） | 是 |
 | `zh/mu-lu-s.md` | 手工维护的 **分类目录** （独立于 SUMMARY 的学科分类视图） | 是 |
 | `baseline/termbase/terms.tbx` | 术语 **唯一机器载体**（TBX-Core；ADR-0106） | 是 |
 | `baseline/termbase/persons.tbx` | 人名 **唯一机器载体**（TBX person profile；ADR-0106） | 是 |
@@ -64,7 +64,7 @@
 | `clippy.toml` | clippy 配置入口（T064） | 是 |
 | `rustfmt.toml` | rustfmt 配置（edition 2024／max_width 120；T064） | 是 |
 
-> 上表与 `rules/layout.json` 同源：路径集合由 `tools/check_layout.py` 的 L2 谓词双向核对（缺一或多一即红，ADR-0067）。新增根级条目须先登记 layout.json 并走 ADR。
+> 上表与 `rules/layout.json` 同源：路径集合由 `sep check layout` 的 L2 谓词双向核对（缺一或多一即红，ADR-0067）。新增根级条目须先登记 layout.json 并走 ADR。
 
 ## 根目录白名单（ADR-0023）
 
@@ -79,11 +79,11 @@
 
 * 第一行 `# Table of contents` 绝对不能变更，否则 GitBook 同步失效。
 * 条目格式 `* [标题](路径)`，嵌套子条目缩进两格。
-* **无链接行**两类，**都不指向任何文件**：①**分组行**（集群占位母行）写作 `* \*分类名`，必须带子条目（空分组行是硬错误，`check_summary.py` 实拦）；②**别名行**（标题含“——见 / — see”的 SEP 索引名）写作 `* \*X——见Y`，可无子条目。GitBook 要求一文件一页：分组行指向 `README.md`、别名行指向目标词条，都会让导入报 `multiple entries referencing`（ADR-0057、ADR-0060）。行首裸 `*` 须转义为 `\*`。
-* **改标题只改 `zh/SUMMARY.md` 一处**；各文件 H1 必须与条目文字一致，本地门禁与 CI 用同一检查器 `tools/check_summary.py` 实拦；改后跑 `python tools/check_summary.py --sync-headers` 同步 H1（ADR-0024：CI 只校验，不再写回远端）。
+* **无链接行**两类，**都不指向任何文件**：①**分组行**（集群占位母行）写作 `* \*分类名`，必须带子条目（空分组行是硬错误，`sep check summary` 实拦）；②**别名行**（标题含“——见 / — see”的 SEP 索引名）写作 `* \*X——见Y`，可无子条目。GitBook 要求一文件一页：分组行指向 `README.md`、别名行指向目标词条，都会让导入报 `multiple entries referencing`（ADR-0057、ADR-0060）。行首裸 `*` 须转义为 `\*`。
+* **改标题只改 `zh/SUMMARY.md` 一处**；各文件 H1 必须与条目文字一致，本地门禁与 CI 用同一检查器 `sep check summary` 实拦；改后跑 `sep check summary --sync-headers` 同步 H1（ADR-0024：CI 只校验，不再写回远端）。
 * 同步/校验时会把标题中的转义还原：`\*`→`*`、`\[`→`[`、`\]`→`]`。SUMMARY 源码内的这些转义是 markdown 链接语法所需，**保留不删**。
 * 首行是 `---`（YAML frontmatter）的文件（如 `zh/mu-lu-s.md`）不参与 H1 同步与校验。
-* 别名词条行（含 `— see`）左侧英文必须写目标词条的**完整标题**（`baseline/entries.json` 的 `title`），不得留截断片段（`in biology`、`and informed consent`）或索引倒装残段（`clinical research, ethics of`）；右侧 `— see` 之后仍写 SEP 索引名。门禁 `python tools/check_summary.py` 的 `alias fragment` 项实拦（2026-11-07 裁定，ADR-0024）。
+* 别名词条行（含 `— see`）左侧英文必须写目标词条的**完整标题**（`baseline/entries.json` 的 `title`），不得留截断片段（`in biology`、`and informed consent`）或索引倒装残段（`clinical research, ethics of`）；右侧 `— see` 之后仍写 SEP 索引名。门禁 `sep check summary` 的 `alias fragment` 项实拦（2026-11-07 裁定，ADR-0024）。
 
 ## zh/mu-lu-s.md（分类目录）规则
 
@@ -129,5 +129,5 @@ SUMMARY 与 mu-lu-s 的条目行、别名行、分组行与 mu-lu-s 标题层的
 
 * 叙事/规则/规格/指南类 markdown 单文件超过 **1000 行或 100KB** 任一，必须按文件夹拆分：`X.md` → `X/index.md` + 按节/附录归类的拼音命名子文件（注：拼音命名仅适用于叙事文档子文件，与词条 SEP slug 命名分属两个约定，见上文废除条款；拼音文件名属**标识符约定**，不受 GB/T 16159-2012 词式书写约束——词式书写仅约束拼音文本，豁免登记 ADR-0041）；`git mv` 保留历史；SUMMARY 收录状态不变。
 * 豁免：登记册（`zh/SUMMARY.md`、`zh/mu-lu-s.md`、`zh/shu-yu-biao.md`（ADR-0036 改名）、`zh/ren-ming-biao.md`（ADR-0012））、生成物（`zh/PROGRESS.md`）；发布词汇表已并网删除（ADR-0036）；豁免文件超限须走 spec 改解析器后另行裁定。
-* 门禁 `python tools/check_doc_size.py`（本地与 `checks.yml`）；SEP 词条本体不在管辖内。
-* **规则文本专用阈值（2026-10-27）**：约束性规则 `rules/0X.md` 超过 **300 行或 30KB** 任一，必须按主题拆分为目录 `rules/0X/`，每文件一主题、分别存放具体规则，规则地图（`rules/README.md`）同步；`check_doc_size` 机检（当前最大 rules/03 174 行，全部达标）。
+* 门禁 `sep check doc-size`（本地与 `checks.yml`）；SEP 词条本体不在管辖内。
+* **规则文本专用阈值（2026-10-27）**：约束性规则 `rules/0X.md` 超过 **300 行或 30KB** 任一，必须按主题拆分为目录 `rules/0X/`，每文件一主题、分别存放具体规则，规则地图（`rules/README.md`）同步；`sep check doc-size` 机检（当前最大 rules/03 174 行，全部达标）。
