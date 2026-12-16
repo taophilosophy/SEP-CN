@@ -260,4 +260,6 @@
 
 > 2026-12-16 rev 42：**A3.1 第 28 批（check_all／patch_codec 测试迁移）**——`checks/all.rs` 新增 2 例、`assembly/codec.rs` 新增 3 例覆盖 `test_check_all` 4 例与 `test_patch_codec` 6 例；两测试文件删除（随并发提交 `17879de29` 落库）；`rules/05/tools.md` 计数改 23／11／0／12、已删 174。`cargo test --locked --lib` 962 passed、`sep check --all` 27/27、`sep golden --all` 53/53、fmt 0、clippy 0；Python 单测 191 OK（2 skipped）。`tools/*.py` 25→23、tests 14→12、台账已删 172→174；死引用 80 条／19 文件。
 
+> 2026-12-16 rev 43：**A3.1 第 29 批（补丁三测试删件）**——`test_adr0063`（4 例）／`test_en_patch_pool`（8 例）／`test_en_patch_reverse`（4 例）删件，由 `yuanwen::patches` 20 例单测承接；`sep check en-patches` 4/4 绿。`rules/05/tools.md` 计数改 20／11／0／9、已删 177。Python 单测 175 OK（2 skipped）。`tools/*.py` 23→20、tests 12→9、台账已删 174→177。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。
