@@ -1026,4 +1026,188 @@ and Zorpia Theoretica revised it twice over.
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         std::fs::remove_dir_all(&tmp).ok();
     }
+
+    #[test]
+    fn min_freq_by_type() {
+        assert_eq!(min_freq("phrase"), PHRASE_MIN_FREQ);
+        assert_eq!(min_freq("quoted"), 3);
+        assert_eq!(min_freq("person"), 5);
+        assert_eq!(min_freq("topic"), 1);
+        for t in ["greek", "hebrew", "cyrillic", "devanagari", "cjk"] {
+            assert_eq!(min_freq(t), 1);
+        }
+        // 未单列的类型（含 arabic）走 OTHER 门。
+        assert_eq!(min_freq("other"), OTHER_MIN_FREQ);
+        assert_eq!(min_freq("arabic"), OTHER_MIN_FREQ);
+        assert_eq!(fold_low("ṢADRA"), "ṣadra");
+    }
+
+    #[test]
+    fn clean_topic_trims_stopword_edges_and_limits() {
+        assert_eq!(clean_topic("the nature of consciousness"), "nature of consciousness");
+        assert_eq!(clean_topic("of the"), "");
+        // 超过四词即弃（与 clean_phrase 同上门）。
+        assert_eq!(clean_topic("a one b two c"), "");
+        assert_eq!(clean_topic("consciousness"), "consciousness");
+        assert_eq!(clean_topic("x"), "");
+    }
+
+    #[test]
+    fn cache_roundtrip_and_corrupt_inputs() {
+        let tmp = harvest_tmp("cache");
+        let mut ex = Extraction::default();
+        ex.counts.insert("natural kind".to_string(), 4);
+        ex.forms.insert("natural kind".to_string(), "natural kinds".to_string());
+        ex.types.insert("natural kind".to_string(), "phrase".to_string());
+        let path = tmp.join("cache/a.json");
+        write_cache(&path, &ex).expect("write cache");
+        let loaded = load_cache(&path);
+        assert_eq!(loaded.counts.get("natural kind"), Some(&4));
+        assert_eq!(
+            loaded.forms.get("natural kind").map(String::as_str),
+            Some("natural kinds")
+        );
+        assert_eq!(loaded.types.get("natural kind").map(String::as_str), Some("phrase"));
+        // 缺失或非法缓存：返回空提取，不报错（下次全量重算）。
+        assert!(load_cache(&tmp.join("none.json")).counts.is_empty());
+        std::fs::write(tmp.join("bad.json"), "not json").unwrap();
+        assert!(load_cache(&tmp.join("bad.json")).counts.is_empty());
+        // 只有部分字段的缓存：缺的字段为空。
+        std::fs::write(tmp.join("partial.json"), r#"{"counts":{"x":2}}"#).unwrap();
+        let partial = load_cache(&tmp.join("partial.json"));
+        assert_eq!(partial.counts.get("x"), Some(&2));
+        assert!(partial.forms.is_empty() && partial.types.is_empty());
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn registered_keys_include_registry_parts_and_pool() {
+        let tmp = harvest_tmp("keys");
+        std::fs::create_dir_all(tmp.join("zh")).unwrap();
+        std::fs::create_dir_all(tmp.join("tasks")).unwrap();
+        std::fs::write(
+            tmp.join("zh/shu-yu-biao.md"),
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n\
+             | --- | --- | --- | --- | --- | --- |\n\
+             | supervenience | — | 随附性 | a/demo | ADR | 2026-12-01 |\n\
+             | natural kind / kind | — | 自然类 | a/demo | ADR | 2026-12-01 |\n",
+        )
+        .unwrap();
+        std::fs::write(
+            tmp.join("zh/ren-ming-biao.md"),
+            "| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现 | 依据 | 裁定日期 |\n\
+             | --- | --- | --- | --- | --- | --- | --- | --- |\n\
+             | Abelard | — | 阿伯拉尔 | 法国 | 1079-1142 | a/abelard | ADR | 2026-12-01 |\n",
+        )
+        .unwrap();
+        std::fs::write(
+            tmp.join(POOL_REL),
+            serde_json::json!({"candidates": [{"en": "veil of ignorance / ignorance veil"}]}).to_string(),
+        )
+        .unwrap();
+        let keys = load_registered_keys(&tmp);
+        // 术语表整键与斜线部件都算已登记。
+        assert!(keys.contains(&norm_key_quote("supervenience")));
+        assert!(keys.contains(&norm_key_quote("natural kind / kind")));
+        assert!(keys.contains(&norm_key_quote("natural kind")));
+        assert!(keys.contains(&norm_key_quote("kind")));
+        assert!(keys.contains(&norm_key_quote("Abelard")));
+        // 候选池只登记斜线部件（整键不拆时不含斜线本身）。
+        assert!(keys.contains(&norm_key_quote("veil of ignorance")));
+        assert!(keys.contains(&norm_key_quote("ignorance veil")));
+        // 两表与池都缺失时为空集。
+        let bare = harvest_tmp("keys-empty");
+        assert!(load_registered_keys(&bare).is_empty());
+        std::fs::remove_dir_all(&tmp).ok();
+        std::fs::remove_dir_all(&bare).ok();
+    }
+
+    #[test]
+    fn collect_docs_filters_letter_excludes_assets_and_non_md() {
+        let tmp = harvest_tmp("collect");
+        let corpus = tmp.join("corpus");
+        std::fs::create_dir_all(corpus.join("b")).unwrap();
+        std::fs::write(corpus.join("b/doc-b.md"), "B doc").unwrap();
+        std::fs::write(corpus.join("SUMMARY.md"), "# summary").unwrap();
+        std::fs::write(corpus.join("a/notes.txt"), "not md").unwrap();
+        std::fs::create_dir_all(corpus.join("assets")).unwrap();
+        std::fs::write(corpus.join("assets/img.md"), "![x](y)").unwrap();
+        let all = collect_docs(&corpus, None, &[]);
+        assert_eq!(all.len(), 3, "{all:?}");
+        assert!(all.iter().all(|(rel, _)| rel.ends_with(".md")));
+        assert!(
+            !all.iter()
+                .any(|(rel, _)| rel == "SUMMARY.md" || rel.starts_with("assets/"))
+        );
+        // 字母过滤大小写不敏感。
+        assert_eq!(collect_docs(&corpus, Some("A"), &[]).len(), 2);
+        assert_eq!(collect_docs(&corpus, Some("b"), &[]).len(), 1);
+        // 显式 docs 列表：相对路径相对语料目录，缺失文件忽略。
+        let explicit = collect_docs(&corpus, None, &["a/doc-one.md".to_string(), "missing.md".to_string()]);
+        assert_eq!(explicit.len(), 1);
+        assert_eq!(explicit[0].0, "a/doc-one.md");
+        // 绝对路径同样按语料目录取相对名。
+        let abs = tmp.join("corpus/b/doc-b.md").to_string_lossy().into_owned();
+        let abs_docs = collect_docs(&corpus, None, &[abs]);
+        assert_eq!(abs_docs.len(), 1);
+        assert_eq!(abs_docs[0].0, "b/doc-b.md");
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn docs_mode_refresh_and_cache_reuse() {
+        let tmp = harvest_tmp("docs-mode");
+        let repo = harvest_repo();
+        let mut args = harvest_args(&tmp, Some("a"));
+        args.docs = vec!["a/doc-one.md".to_string()];
+        let env = run(&repo, &args);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["files_processed"], 1);
+        assert_eq!(env.data["cache_written"], 1);
+        // 缓存命中：第二次不再重写。
+        let env2 = run(&repo, &args);
+        assert_eq!(env2.data["cache_written"], 0);
+        // 强制刷新：重写缓存。
+        args.refresh = true;
+        let env3 = run(&repo, &args);
+        assert_eq!(env3.data["cache_written"], 1);
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn supplement_files_counted() {
+        let tmp = harvest_tmp("supplement-count");
+        std::fs::write(tmp.join("corpus/a/doc.extra.md"), "Quuxological realism again.\n").unwrap();
+        let env = run(&harvest_repo(), &harvest_args(&tmp, Some("a")));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["files_processed"], 3);
+        assert_eq!(env.data["supplement_files"], 1);
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn dry_run_leaves_pool_untouched() {
+        let tmp = harvest_tmp("nowrite");
+        let mut args = harvest_args(&tmp, Some("a"));
+        args.write = false;
+        let env = run(&harvest_repo(), &args);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(env.data["pool_written"].is_null());
+        assert!(!tmp.join("pool.json").exists());
+        // 缓存与写池无关，照常落盘。
+        assert!(tmp.join("cache/a.doc-one.json").exists());
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn whole_corpus_meta_scope_all() {
+        let tmp = harvest_tmp("scope-all");
+        std::fs::create_dir_all(tmp.join("corpus/b")).unwrap();
+        std::fs::write(tmp.join("corpus/b/doc-b.md"), "Zorpia Theoretica agrees.\n").unwrap();
+        let env = run(&harvest_repo(), &harvest_args(&tmp, None));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["meta"]["scope"].as_str(), Some("all"));
+        assert_eq!(env.data["files_processed"], 3);
+        std::fs::remove_dir_all(&tmp).ok();
+    }
 }
