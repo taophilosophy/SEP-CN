@@ -334,4 +334,85 @@ mod tests {
         assert_eq!(store.len(), 1);
         assert!(s.contains("\x00T0\x00"));
     }
+
+    #[test]
+    fn nested_table_sanitized() {
+        // 对齐 Python test_nested_table_sanitized
+        let html = "<table><tr><td>\
+<table><tr><td><font size=\"+2\">|</font></td><td>\\(a &lt; b\\)</td></tr></table>\
+</td></tr></table>";
+        let out = crate::yuanwen::inline::inline_to_md(&format!("<td>{html}</td>"), Some("t"));
+        assert!(!out.contains("<font"), "{out}");
+        assert!(out.contains("&#124;"), "{out}");
+        assert!(!out.replace("&lt;", "LT").contains(" <table"), "{out}");
+        assert!(!out.contains("\n<table"), "{out}");
+    }
+
+    #[test]
+    fn nested_table_img_src_rewritten() {
+        // 对齐 Python test_nested_table_img_src_rewritten
+        let html = "<table><tr><td><table><tr>\
+<td><img src=\"triangle-s-dagger.jpg\" alt=\"x\" /></td>\
+</tr></table></td></tr></table>";
+        let out = crate::yuanwen::inline::inline_to_md(html, Some("t"));
+        assert!(out.contains("../assets/t/triangle-s-dagger.jpg"), "{out}");
+    }
+
+    #[test]
+    fn table_to_md_accepts_full_table_html() {
+        // 对齐 Python test_table_to_md_accepts_full_table_html
+        let out = table_to_md("<table><tr><td>a</td></tr></table>", Some("t"));
+        assert!(out.contains("| a |"), "{out}");
+    }
+
+    #[test]
+    fn table_last_cell_without_closing_td() {
+        // 对齐 Python test_table_last_cell_without_closing_td
+        let md = table_to_md(
+            "<table><tr><td>a</td><td>b</td></tr>\
+<tr><td>Group</td><td><sub>Yes</sub>&#9586;<sup>No</sup>\n</tr></table>",
+            Some("x"),
+        );
+        assert!(md.contains("Group"), "{md}");
+        assert!(md.contains("_{Yes}"), "{md}");
+        assert!(md.contains("╲"), "{md}");
+    }
+
+    #[test]
+    fn passthrough_backslash_doubled() {
+        // 对齐 Python test_passthrough_backslash_doubled
+        let seg = "<table><tr><td><em>B</em>\\<em>A</em></td></tr></table>";
+        let out = sanitize_table_html(seg, Some("t"));
+        assert!(out.contains(r"<em>B</em>\\<em>A</em>"), "{out}");
+        let masked = out.replace("\\\\", "\u{0}");
+        assert!(!masked.contains("<em>B</em>\\<em>A"), "{out}");
+    }
+
+    #[test]
+    fn passthrough_backslash_idempotent() {
+        // 对齐 Python test_passthrough_backslash_idempotent
+        let seg = "<table><tr><td>x\\<em>A</em></td></tr></table>";
+        let once = sanitize_table_html(seg, Some("t"));
+        let twice = sanitize_table_html(&once, Some("t"));
+        assert_eq!(once, twice);
+    }
+
+    #[test]
+    fn passthrough_latex_backslash_untouched() {
+        // 对齐 Python test_passthrough_latex_backslash_untouched
+        let seg = "<table><tr><td>\\(\\frac{a}{b}\\)</td></tr></table>";
+        let out = sanitize_table_html(seg, Some("t"));
+        assert!(out.contains("$"), "{out}");
+        assert!(!out.contains("\\\\frac"), "{out}");
+    }
+
+    #[test]
+    fn passthrough_star_entity_escaped() {
+        // 对齐 Python test_passthrough_star_entity_escaped
+        let seg = "<table><tr><td>a</td><td>*</td><td><em>i</em></td><td>*</td></tr></table>";
+        let out = sanitize_table_html(seg, Some("t"));
+        assert!(!out.contains("*"), "{out}");
+        assert!(out.contains("&#42;"), "{out}");
+        assert_eq!(out.matches("&#42;").count(), seg.matches('*').count());
+    }
 }

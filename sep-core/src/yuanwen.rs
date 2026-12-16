@@ -1199,4 +1199,106 @@ mod tests {
         assert_eq!(wrap_naked_envs(env), format!("$${env}$$"));
         assert_eq!(wrap_naked_envs(&format!("$${env}$$")), format!("$${env}$$"));
     }
+
+    #[test]
+    fn cross_block_nested_inline_math_restored() {
+        // 对齐 Python test_cross_block_nested_inline_math
+        let (region, stash) = protect_cross_block_math(r"<p>\(a \(b\) <p>c\)</p>");
+        assert_eq!(stash.len(), 1);
+        let text = restore_cross_block_math(&region, &stash);
+        assert!(text.contains(r"$a \(b\) <p>c$"), "{text}");
+    }
+
+    #[test]
+    fn cross_block_display_math_restored() {
+        // 对齐 Python test_cross_block_display_math
+        let (region, stash) = protect_cross_block_math(r"<p>\[a <p>b\]</p>");
+        assert_eq!(stash.len(), 1);
+        let blocks = extract_blocks_raw(&region);
+        let mut ctx = render::Ctx::new("t");
+        render::render_blocks(&blocks, &mut ctx, false);
+        let text = restore_cross_block_math(&ctx.out.join("\n"), &stash);
+        let collapsed = text.split_whitespace().collect::<Vec<_>>().join(" ");
+        assert!(collapsed.contains("$$a <p>b$$"), "{collapsed}");
+    }
+
+    #[test]
+    fn extract_keeps_tagless_content() {
+        // 对齐 Python test_extract_keeps_tagless_content
+        let blocks = extract_blocks_raw("plain quote with \\(m = 0\\) math");
+        let text = blocks
+            .iter()
+            .map(|b| inline::inline_to_md(&b.inner, Some("t")))
+            .collect::<Vec<_>>()
+            .join("\n");
+        assert!(text.contains("m = 0"), "{text}");
+    }
+
+    #[test]
+    fn same_text_body_h1_dropped() {
+        // 对齐 Python test_same_text_body_h1_dropped
+        let md = "# T\n\n*Author*\n\n![img]\n\n*cap*\n\n# T\n\n**First published**";
+        assert_eq!(
+            drop_duplicate_h1(md),
+            "# T\n\n*Author*\n\n![img]\n\n*cap*\n\n**First published**"
+        );
+    }
+
+    #[test]
+    fn different_text_h1_untouched() {
+        // 对齐 Python test_different_text_h1_untouched
+        let md = "# T\n\nbody\n\n# Other";
+        assert_eq!(drop_duplicate_h1(md), md);
+    }
+
+    #[test]
+    fn single_h1_untouched() {
+        // 对齐 Python test_single_h1_untouched
+        let md = "# T\n\nbody";
+        assert_eq!(drop_duplicate_h1(md), md);
+    }
+
+    #[test]
+    fn fence_hash_not_counted() {
+        // 对齐 Python test_fence_hash_not_counted
+        let md = "# T\n\n```sh\n# not a heading\n```\n\n# T\n\ntail";
+        let out = drop_duplicate_h1(md);
+        assert_eq!(out.matches("# T").count(), 1);
+        assert!(out.contains("# not a heading"));
+    }
+
+    #[test]
+    fn naked_env_delimited_with_space_untouched() {
+        // 对齐 Python TestNakedEnvGuard.test_already_delimited_with_space_untouched
+        let s = "$$ \\begin{align} a &= b \\end{align} $$";
+        assert_eq!(wrap_naked_envs(s), s);
+    }
+
+    #[test]
+    fn naked_env_gather_no_double_dollar() {
+        // 对齐 Python TestNakedEnvGuard.test_no_double_dollar_created
+        let s = "$$ \\begin{gather} x \\end{gather} $$";
+        assert_eq!(wrap_naked_envs(s).matches("$$").count(), 2);
+    }
+
+    #[test]
+    fn naked_env_inside_display_untouched() {
+        // 对齐 Python TestNakedEnvGuard.test_env_inside_display_untouched
+        let s = "$$ \\frac{\\begin{gathered} x \\\\ y \\end{gathered}}{\\neg Rc} $$";
+        assert_eq!(wrap_naked_envs(s), s);
+    }
+
+    #[test]
+    fn naked_env_inside_inline_dollar_untouched() {
+        // 对齐 Python TestNakedEnvGuard.test_env_inside_inline_dollar_untouched
+        let s = "$\\begin{align*} A \\vdash B \\end{align*}$";
+        assert_eq!(wrap_naked_envs(s), s);
+    }
+
+    #[test]
+    fn naked_env_after_closed_display_wrapped() {
+        // 对齐 Python TestNakedEnvGuard.test_bare_env_after_closed_display_wrapped
+        let s = "$$ a $$\n\n\\begin{align} b \\end{align}";
+        assert_eq!(wrap_naked_envs(s), "$$ a $$\n\n$$\\begin{align} b \\end{align}$$");
+    }
 }

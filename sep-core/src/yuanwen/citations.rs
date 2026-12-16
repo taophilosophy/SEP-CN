@@ -449,4 +449,294 @@ mod tests {
         assert_eq!(keys[0].key, "smith-2000");
         assert_eq!(keys[1].key, "smith-2000-2");
     }
+
+    #[test]
+    fn acronym_krs() {
+        // 对齐 Python test_acronym_krs
+        let keys = build_cite_keys(
+            &[entry(
+                "Kirk, G. S., Raven, J. E. and Schofield, M., (eds.), 1983, The Presocratic Philosophers.",
+            )],
+            None,
+            true,
+        );
+        let (new, _n, _used) = link_citations("(Guthrie 1962, 341; KRS 1983, 339)", &keys);
+        assert!(new.contains("[^kirk-1983]"), "{new}");
+    }
+
+    #[test]
+    fn initials_filtered() {
+        // 对齐 Python test_initials_filtered
+        let keys = build_cite_keys(
+            &[entry("Zhmud, L., 2012a, Pythagoras and the Early Pythagoreans.")],
+            None,
+            true,
+        );
+        assert_eq!(keys[0].key, "zhmud-2012a");
+        assert!(keys[0].pats.iter().any(|p| p.name.as_str().contains("Zhmud")));
+    }
+
+    #[test]
+    fn yearless_entry_kept() {
+        // 对齐 Python test_yearless_entry_kept
+        let keys = build_cite_keys(
+            &[entry(
+                "Leibniz, G.W., Sämtliche Schriften und Briefe, Berlin: Akademie Verlag; abbreviated [A].",
+            )],
+            None,
+            true,
+        );
+        assert_eq!(keys.len(), 1);
+        assert!(keys[0].key.starts_with("leibniz-nd"));
+        assert!(keys[0].pats.is_empty());
+    }
+
+    #[test]
+    fn comma_style_citation_linked() {
+        // 对齐 Python test_comma_style_citation_linked
+        let keys = build_cite_keys(
+            &[entry("Opoku, K. A., 1978, West African Traditional Religion.")],
+            None,
+            true,
+        );
+        let (new, n, _used) = link_citations("(Opoku, 1978: 152)", &keys);
+        assert!(new.contains("[^opoku-1978]"), "{new}");
+        assert_eq!(n, 1);
+    }
+
+    #[test]
+    fn group_with_several_citations() {
+        // 对齐 Python test_group_with_several_citations
+        let keys = build_cite_keys(
+            &[
+                entry("Gbadegesin, Segun, 1991, African Philosophy."),
+                entry("Opoku, K. A., 1978, West African Traditional Religion."),
+            ],
+            None,
+            true,
+        );
+        let (new, n, _used) = link_citations("(Gbadegesin, 1991: 45; Opoku 1978: 152)", &keys);
+        assert!(new.contains("[^gbadegesin-1991]"), "{new}");
+        assert!(new.contains("[^opoku-1978]"), "{new}");
+        assert_eq!(n, 2);
+    }
+
+    #[test]
+    fn semicolon_blocks_cross_match() {
+        // 对齐 Python test_semicolon_blocks_cross_match
+        let keys = build_cite_keys(&[entry("Smith, A., 1990, Book One.")], None, true);
+        let (_new, n, _used) = link_citations("(Smith, 1990; Jones, 1991)", &keys);
+        assert_eq!(n, 1);
+        let (_new2, n2, _used2) = link_citations("(Smith, 1999; Jones, 1991)", &keys);
+        assert_eq!(n2, 0);
+    }
+
+    #[test]
+    fn name_outside_parens_linked() {
+        // 对齐 Python test_name_outside_parens_linked
+        let keys = build_cite_keys(&[entry("van der Kuijp, Leonard W.J., 1989, Review.")], None, true);
+        let (new, n, _used) = link_citations("Following van der Kuijp (1989) one can", &keys);
+        assert!(new.contains("(1989)[^kuijp-1989]"), "{new}");
+        assert_eq!(n, 1);
+    }
+
+    #[test]
+    fn name_outside_parens_needs_year_only() {
+        // 对齐 Python test_name_outside_parens_needs_year_only
+        let keys = build_cite_keys(&[entry("Smith, A., 1990, Book One.")], None, true);
+        let (_new, n, _used) = link_citations("Smith (as everyone agrees, 1990) said", &keys);
+        assert_eq!(n, 0);
+    }
+
+    #[test]
+    fn bare_year_without_name_not_linked() {
+        // 对齐 Python test_bare_year_without_name_not_linked
+        let keys = build_cite_keys(&[entry("Smith, A., 1990, Book One.")], None, true);
+        let (_new, n, _used) = link_citations("He wrote in (1990) that Smith agreed", &keys);
+        assert_eq!(n, 0);
+    }
+
+    #[test]
+    fn year_leading_entry_ignores_section_by_default() {
+        // 对齐 Python test_year_leading_entry_ignores_section_by_default
+        let item = (
+            "1913, “On the constitution of atoms and molecules,”".to_string(),
+            "Works by Bohr".to_string(),
+        );
+        let keys = build_cite_keys(std::slice::from_ref(&item), None, true);
+        assert!(keys.is_empty());
+        let keys = build_cite_keys(std::slice::from_ref(&item), Some("bohr-correspondence"), true);
+        assert_eq!(keys[0].key, "bohr-correspondence-1913");
+    }
+
+    #[test]
+    fn year_leading_entry_section_author_when_section_free_off() {
+        // 对齐 Python test_year_leading_entry_section_author_when_section_free_off
+        let item = (
+            "1913, “On the constitution of atoms and molecules,”".to_string(),
+            "Works by Bohr".to_string(),
+        );
+        let keys = build_cite_keys(&[item], None, false);
+        assert_eq!(keys.len(), 1);
+        assert_eq!(keys[0].key, "bohr-1913");
+        let (new, n, _used) = link_citations("(Bohr 1913, p. 4)", &keys);
+        assert!(new.contains("[^bohr-1913]"), "{new}");
+        assert_eq!(n, 1);
+        let item = (
+            "1946, “A Functional Calculus of First Order”".to_string(),
+            "Ruth Barcan Marcus’s Works".to_string(),
+        );
+        let keys = build_cite_keys(&[item], None, false);
+        assert_eq!(keys[0].key, "marcus-1946");
+    }
+
+    #[test]
+    fn year_leading_entry_without_section_still_dropped() {
+        // 对齐 Python test_year_leading_entry_without_section_still_dropped
+        let keys = build_cite_keys(
+            &[entry("1913, “On the constitution of atoms and molecules,”")],
+            None,
+            true,
+        );
+        assert!(keys.is_empty());
+    }
+
+    #[test]
+    fn name_outside_parens_with_page() {
+        // 对齐 Python test_name_outside_parens_with_page
+        let keys = build_cite_keys(&[entry("Lazarus, R. S., 1991, Emotion and Adaptation.")], None, true);
+        let (new, n, _used) = link_citations("(see Lazarus (1991, 122) for the list)", &keys);
+        assert!(new.contains("(1991, 122)[^lazarus-1991]"), "{new}");
+        assert_eq!(n, 1);
+    }
+
+    #[test]
+    fn uppercase_year_suffix_kept_in_key() {
+        // 对齐 Python test_uppercase_year_suffix_kept_in_key
+        let keys = build_cite_keys(
+            &[entry(
+                "Gethin, R., 1992A, The Buddhist Path to Awakening, Leiden: Brill.",
+            )],
+            None,
+            true,
+        );
+        assert_eq!(keys[0].key, "gethin-1992a");
+        let keys = build_cite_keys(
+            &[entry("Cox, C., 2004B, “Mainstream Buddhist Schools,” in Encyclopedia.")],
+            None,
+            true,
+        );
+        assert_eq!(keys[0].key, "cox-2004b");
+    }
+
+    #[test]
+    fn year_leading_entries_kept_with_fallback() {
+        // 对齐 Python test_year_leading_entries_kept_with_fallback
+        let entries = [
+            entry("1936a, *La Transcendance de l’ego*, Paris: J. Vrin."),
+            entry("1936b [2012], *L’imagination*, Paris: F. Alcan."),
+            entry("Sartre, Jean-Paul, 1943, *L’être et le néant*, Paris: Gallimard."),
+        ];
+        let keys = build_cite_keys(&entries, None, true);
+        assert_eq!(keys.len(), 1);
+        let keys_fb = build_cite_keys(&entries, Some("sartre"), true);
+        assert_eq!(keys_fb.len(), 3);
+        assert_eq!(keys_fb[0].key, "sartre-1936a");
+        assert_eq!(keys_fb[1].key, "sartre-1936b");
+        assert_eq!(keys_fb[2].key, "sartre-1943");
+    }
+
+    #[test]
+    fn fallback_not_used_when_surnames_resolvable() {
+        // 对齐 Python test_fallback_not_used_when_surnames_resolvable
+        let entries = [
+            entry("Sartre, Jean-Paul, 1943, *L’être et le néant*."),
+            entry("1936a, *La Transcendance de l’ego*."),
+        ];
+        let keys = build_cite_keys(&entries, Some("sartre"), true);
+        assert_eq!(
+            keys.iter().map(|k| k.key.as_str()).collect::<Vec<_>>(),
+            vec!["sartre-1943", "sartre-1936a"]
+        );
+        assert!(!keys[1].pats.is_empty());
+    }
+
+    #[test]
+    fn continued_led_section_uses_fallback() {
+        // 对齐 Python test_continued_led_section_uses_fallback
+        let keys = build_cite_keys(
+            &[entry("———, 1976, Ta’liqat fi Kitab Bari Arminiyas.")],
+            Some("ibn-bajja"),
+            true,
+        );
+        assert_eq!(keys.len(), 1);
+        assert_eq!(keys[0].key, "ibn-bajja-1976");
+        assert!(keys[0].text.contains("Ta’liqat"));
+    }
+
+    #[test]
+    fn continued_led_section_uses_section_author() {
+        // 对齐 Python test_continued_led_section_uses_section_author
+        let item = ("———, 1934, Atomic Theory.".to_string(), "Works by Bohr".to_string());
+        let keys = build_cite_keys(&[item], Some("bohr"), true);
+        assert_eq!(keys[0].key, "bohr-1934");
+    }
+
+    #[test]
+    fn abbrev_bare_name_kept_as_nd_entry() {
+        // 对齐 Python test_abbrev_bare_name_kept_as_nd_entry
+        let keys = build_cite_keys(&[entry("Descartes, René"), entry("Leibniz, G. W.")], None, true);
+        assert_eq!(
+            keys.iter().map(|k| k.key.as_str()).collect::<Vec<_>>(),
+            vec!["descartes-nd", "leibniz-nd"]
+        );
+        assert!(keys.iter().all(|k| k.pats.is_empty() && k.pre.is_empty()));
+        assert_eq!(keys[0].text, "Descartes, René");
+    }
+
+    #[test]
+    fn prefix_surname_does_not_match_longer_surname_group() {
+        // 对齐 Python test_prefix_surname_does_not_match_longer_surname_group
+        let keys = build_cite_keys(
+            &[
+                entry("Clark, Philip, 2010, “Aspects, Guises, Species and Knowing”, *Journal of Philosophy*."),
+                entry("Clarke, Randolph, 2010, “Omissions”, between others."),
+                entry("Clarke, Randolph, 2014, “Omissions: A Reply”, somewhere."),
+            ],
+            None,
+            true,
+        );
+        assert!(keys.iter().any(|k| k.key == "clark-2010"));
+        let (new, _count, _used) = link_citations("This follows Clarke (Clarke 2010; 2014).", &keys);
+        assert!(!new.contains("[^clark-2010]"), "{new}");
+        assert!(new.contains("[^clarke-2010]"), "{new}");
+        assert!(!new.contains("[^clarke-2014]"), "{new}");
+    }
+
+    #[test]
+    fn direct_citation_still_matches() {
+        // 对齐 Python test_direct_citation_still_matches
+        let keys = build_cite_keys(
+            &[
+                entry("Clark, Philip, 2010, “Aspects, Guises, Species and Knowing”, *Journal of Philosophy*."),
+                entry("Clarke, Randolph, 2010, “Omissions”, between others."),
+                entry("Clarke, Randolph, 2014, “Omissions: A Reply”, somewhere."),
+            ],
+            None,
+            true,
+        );
+        let (new, _count, _used) = link_citations(
+            "The guise of the good (Tenenbaum 2007; Clark 2010; Schafer 2013).",
+            &keys,
+        );
+        assert!(new.contains("[^clark-2010]"), "{new}");
+    }
+
+    #[test]
+    fn apostrophe_surname_unaffected() {
+        // 对齐 Python test_apostrophe_surname_unaffected
+        let keys = build_cite_keys(&[entry("O'Brien, Robert, 2007, “Do”.")], None, true);
+        let (new, _count, _used) = link_citations("as argued (O’Brien 2007: 5).", &keys);
+        assert!(new.contains("[^o’brien-2007]"), "{new}");
+    }
 }

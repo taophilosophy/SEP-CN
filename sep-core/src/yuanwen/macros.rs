@@ -458,4 +458,24 @@ mod tests {
             r"\begin{prooftree}\AxiomC{\(p\)} \UnaryInfC{\(q\)}\end{prooftree}"
         );
     }
+
+    #[test]
+    fn local_macros_expand() {
+        // 对齐 Python test_local_macros_expand
+        let text = r#"
+        window.MathJax = {
+            TeX: { Macros: {
+                rA: "\\text{A}",
+                turnstile: ['\\mathbin{\\scriptsize #1}', 1],
+            } }
+        };
+        "#;
+        let macros = parse_macros_text(text);
+        assert_eq!(macros["rA"].definition, r"\text{A}");
+        assert_eq!(macros["rA"].argc, 0);
+        assert_eq!(macros["turnstile"].definition, r"\mathbin{\scriptsize #1}");
+        assert_eq!(macros["turnstile"].argc, 1);
+        assert_eq!(expand(r"\rA", &macros), r"\text{A}");
+        assert_eq!(expand(r"\turnstile{\CPC}", &macros), r"\mathbin{\scriptsize \CPC}");
+    }
 }

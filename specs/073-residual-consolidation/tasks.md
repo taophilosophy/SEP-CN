@@ -268,4 +268,6 @@
 
 > 2026-12-16 rev 46：**A3.1 第 32 批（test_rust_parity／test_security_hardening 特殊删件）**——前者 32 例由 `sep golden --all` 53/53＋`audit_chain` 既有单测承接，后者测 Python 路径钳制／脱敏助手（随 `a3-1-test-map` 特殊删除）；提交 `763ea67ef`。`tools/*.py` 18→16、tests 7→5、台账已删 179→181；Python 单测 109 OK（0 skipped）。
 
+> 2026-12-16 rev 47：**A3.1 第 33 批（yuanwen 两测试删件）**——`test_yuanwen`（实测 92 例）＋`test_yuanwen_backslash`（8 例）共 100 例，新增 Rust 96 例（yuanwen 六文件），`cargo test --lib yuanwen` 189 passed；删件提交 `8be2d5049`；映射 `results/a3-1-yuanwen-map.md`。`tools/*.py` 16→14、tests 5→3、台账已删 181→183；Python 单测 109→9（仅余 test_cnki_query）。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

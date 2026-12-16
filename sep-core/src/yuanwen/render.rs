@@ -428,4 +428,359 @@ mod tests {
         assert_eq!(escape_leading_hash("1. x"), "1\\. x");
         assert_eq!(escape_leading_hash("1.x"), "1.x");
     }
+
+    #[test]
+    fn escape_leading_hash_non_hash_untouched() {
+        // 对齐 Python test_escape_leading_hash_non_hash_untouched
+        assert_eq!(escape_leading_hash("普通正文"), "普通正文");
+        assert_eq!(escape_leading_hash(""), "");
+    }
+
+    fn render_html(html: &str, slug: &str) -> String {
+        let mut ctx = Ctx::new(slug);
+        render_blocks(&crate::yuanwen::extract_blocks_raw(html), &mut ctx, false);
+        ctx.out.join("\n")
+    }
+
+    #[test]
+    fn preamble_rendered() {
+        // 对齐 Python test_preamble_rendered
+        let blocks =
+            crate::yuanwen::extract_blocks_raw(r#"<div id="preamble"><p>Intro paragraph here.</p></div><p>body</p>"#);
+        let mut ctx = Ctx::new("t");
+        render_blocks(&blocks, &mut ctx, false);
+        let text = ctx.out.join("\n");
+        assert!(text.contains("Intro paragraph here."), "{text}");
+    }
+
+    #[test]
+    fn in_bib_resets_at_next_heading() {
+        // 对齐 Python test_in_bib_resets_at_next_heading
+        let html = concat!(
+            "<h2><a id=\"Bib\">Bibliography</a></h2>",
+            "<ul><li>Entry One 2001, Book.</li></ul>",
+            "<h2>Other Internet Resources</h2>",
+            "<p>[Please contact the author.]</p>",
+            "<h2>Related Entries</h2>",
+            "<p>related stuff here</p>",
+        );
+        let blocks = crate::yuanwen::extract_blocks_raw(html);
+        let mut ctx = Ctx::new("t");
+        render_blocks(&blocks, &mut ctx, false);
+        let text = ctx.out.join("\n");
+        assert!(text.contains("Please contact the author"), "{text}");
+        assert!(text.contains("related stuff here"), "{text}");
+        let entries: Vec<&str> = ctx
+            .bib_entries
+            .iter()
+            .filter(|(t, _)| t.contains("Entry One"))
+            .map(|(t, _)| t.as_str())
+            .collect();
+        assert_eq!(entries, vec!["Entry One 2001, Book."]);
+    }
+
+    #[test]
+    fn bib_lead_in_sentence_stays_paragraph() {
+        // 对齐 Python test_bib_lead_in_sentence_stays_paragraph
+        let html = concat!(
+            "<h2>Bibliography</h2>",
+            "<h3>More Readings</h3>",
+            "<p>Among standard treatments, see Quine 1982 and in:</p>",
+            "<ul><li>Buss, Samuel R., 1998, Proof Theory.</li></ul>",
+        );
+        let blocks = crate::yuanwen::extract_blocks_raw(html);
+        let mut ctx = Ctx::new("t");
+        render_blocks(&blocks, &mut ctx, false);
+        let text = ctx.out.join("\n");
+        assert!(text.contains("Among standard treatments"), "{text}");
+        assert!(
+            ctx.bib_entries.iter().all(|(t, _)| !t.contains("Among")),
+            "{:?}",
+            ctx.bib_entries
+        );
+        let entries: Vec<&str> = ctx
+            .bib_entries
+            .iter()
+            .filter(|(t, _)| t.contains("Buss"))
+            .map(|(t, _)| t.as_str())
+            .collect();
+        assert_eq!(entries, vec!["Buss, Samuel R., 1998, Proof Theory."]);
+    }
+
+    #[test]
+    fn display_math_gap_block() {
+        // 对齐 Python test_display_math_gap_block
+        let blocks = crate::yuanwen::extract_blocks_raw("<p>text before</p> \\[\\tag{27} x = y\\] <p>after</p>");
+        let kinds = blocks.iter().filter(|b| b.ty == "p").count();
+        assert_eq!(kinds, 3);
+        let mut ctx = Ctx::new("t");
+        render_blocks(&blocks, &mut ctx, false);
+        assert!(ctx.out.join("\n").contains("tag{27}"));
+    }
+
+    #[test]
+    fn blockquote_keeps_gap_math_and_lists() {
+        // 对齐 Python test_blockquote_keeps_gap_math_and_lists
+        let html = r"<p>given by</p>\[\tau_1 = x\]<p>after</p><ul><li>plain li with \(y\)</li></ul>";
+        let text = render_html(html, "t");
+        assert!(text.contains(r"$$\tau_1 = x$$"), "{text}");
+        assert!(text.contains("plain li with $y$"), "{text}");
+    }
+
+    #[test]
+    fn figure_keeps_caption_formula() {
+        // 对齐 Python test_figure_keeps_caption_formula
+        let html = r#"<div class="figure"><table><tr><td>\(a\)</td></tr></table><p><span class="figlabel">Table 2:</span> a \(2 \times 2\) table</p></div>"#;
+        let text = render_html(html, "t");
+        assert!(text.contains(r"2 \times 2"), "{text}");
+    }
+
+    #[test]
+    fn figure_caption_not_duplicated() {
+        // 对齐 Python test_figure_caption_not_duplicated
+        let html = r#"<div class="figure" id="f1"><p><strong>Theory A</strong></p><p class="center"><span class="figlabel">Figure 1.</span></p></div>"#;
+        let text = render_html(html, "t");
+        assert_eq!(text.matches("Figure 1.").count(), 1, "{text}");
+        assert!(text.find("Theory A") < text.find("Figure 1."), "{text}");
+    }
+
+    #[test]
+    fn h5_heading_rendered() {
+        // 对齐 Python test_h5_heading_rendered
+        let html = "<h4>2.1 x</h4><p>body</p><h5>Bundle theory</h5><p>y</p>";
+        let text = render_html(html, "t");
+        assert!(text.contains("##### Bundle theory"), "{text}");
+    }
+
+    #[test]
+    fn nested_table_cells_and_passthrough() {
+        // 对齐 Python test_nested_table_cells_not_lost 与 test_nested_table_html_passthrough
+        let html = concat!(
+            "<table><tr><td>outer</td>",
+            "<td>inner<table><tr><td>x</td><td>y</td></tr></table></td>",
+            "<td>\\(z\\)</td></tr></table>",
+        );
+        let text = render_html(html, "t");
+        assert!(text.contains("outer"), "{text}");
+        assert!(text.contains('x'), "{text}");
+        assert!(text.contains("$z$"), "{text}");
+        assert!(text.contains("<table>"), "{text}");
+        assert!(!text.contains("（嵌套表："), "{text}");
+    }
+
+    #[test]
+    fn pdf_comment_toggles_stripped() {
+        // 对齐 Python test_pdf_comment_toggles_stripped
+        let html = concat!(
+            "<div class=\"figure\">",
+            "<!--pdf include <table id=\"x\"><tr><td>pdf</td></tr></table> pdf include-->",
+            "<p>caption \\(c\\)</p></div>",
+        );
+        let text = render_html(&crate::yuanwen::strip_closed_comments(html), "t");
+        assert!(text.contains("$c$"), "{text}");
+        assert!(!text.contains("pdf"), "{text}");
+    }
+
+    #[test]
+    fn blockquote_br_keeps_line_structure() {
+        // 对齐 Python test_blockquote_br_keeps_line_structure
+        let html = concat!(
+            "<blockquote><p>All <i>A</i>s are <i>B</i>s.<br />",
+            "<i>a</i> is an <i>A</i>.<br />Hence, <i>a</i> is a <i>B</i>.</p></blockquote>",
+        );
+        let text = render_html(html, "t");
+        assert!(
+            text.contains("> All *A*s are *B*s.\n> *a* is an *A*.\n> Hence, *a* is a *B*."),
+            "{text}"
+        );
+    }
+
+    #[test]
+    fn blockquote_br_bare_text_lines() {
+        // 对齐 Python test_blockquote_br_bare_text_lines
+        let html = "<blockquote>96 per cent speak Dutch and French.<br />Louise is Flemish.</blockquote>";
+        let text = render_html(html, "t");
+        assert!(
+            text.contains("> 96 per cent speak Dutch and French.\n> Louise is Flemish."),
+            "{text}"
+        );
+    }
+
+    #[test]
+    fn br_keeps_nbsp_indentation() {
+        // 对齐 Python test_br_keeps_nbsp_indentation
+        let html = "<blockquote><p>line one,&nbsp;&nbsp;Thou<br />&nbsp;&nbsp;next line</p></blockquote>";
+        let text = render_html(html, "t");
+        assert!(
+            text.contains("> line one,\u{00a0}\u{00a0}Thou\n> \u{00a0}\u{00a0}next line"),
+            "{text}"
+        );
+    }
+
+    #[test]
+    fn br_outside_blockquote_unchanged() {
+        // 对齐 Python test_br_outside_blockquote_unchanged
+        assert_eq!(inline_to_md("a<br />b", None), "a b");
+        let html = "<blockquote><ul><li>a<br />b</li></ul></blockquote>";
+        let text = render_html(html, "t");
+        assert!(text.contains("- a b"), "{text}");
+    }
+
+    #[test]
+    fn unclosed_p_does_not_swallow_sections() {
+        // 对齐 Python test_unclosed_p_does_not_swallow_sections
+        let html = concat!(
+            "<p>para without close.",
+            "<h2><a id=\"s1\">1. First Section</a></h2>",
+            "<p>section one body.</p>",
+            "<h2><a id=\"s2\">2. Second Section</a></h2>",
+            "<p>section two body.</p>",
+        );
+        let text = render_html(html, "t");
+        assert!(text.contains("para without close."), "{text}");
+        assert!(text.contains("section one body."), "{text}");
+        assert!(text.contains("section two body."), "{text}");
+    }
+
+    #[test]
+    fn li_table_indented_md_table() {
+        // 对齐 Python test_li_table_indented_md_table
+        let html = concat!(
+            "<ul><li>rule text",
+            "<table><tr><td>a</td><td>b</td></tr>",
+            "<tr><td>1</td><td>2</td></tr></table>",
+            "trailing</li></ul>",
+        );
+        let text = render_html(html, "t");
+        assert!(text.contains("- rule text"), "{text}");
+        assert!(text.contains("\n  | a | b |"), "{text}");
+        assert!(text.contains("\n  | --- | --- |"), "{text}");
+        assert!(text.contains("\n\n  trailing"), "{text}");
+        assert!(!text.contains("<table"), "{text}");
+    }
+
+    #[test]
+    fn dd_table_emitted() {
+        // 对齐 Python test_dd_table_emitted
+        let html = "<dl><dt>term</dt><dd>def text<table><tr><td>x</td></tr></table>after</dd></dl>";
+        let text = render_html(html, "t");
+        assert!(text.contains("def text"), "{text}");
+        assert!(text.contains("| x |"), "{text}");
+        assert!(!text.contains("<table"), "{text}");
+    }
+
+    #[test]
+    fn bib_li_table_kept() {
+        // 对齐 Python test_bib_li_table_kept
+        let html = concat!(
+            "<h2>References</h2><ul><li>Author, <i>Book</i>",
+            "<table><tr><td>(a)</td><td>edition one</td></tr></table></li></ul>",
+        );
+        let blocks = crate::yuanwen::extract_blocks_raw(html);
+        let mut ctx = Ctx::new("t");
+        render_blocks(&blocks, &mut ctx, false);
+        let keys = crate::yuanwen::citations::build_cite_keys(&ctx.bib_entries, Some("t"), true);
+        assert!(
+            keys.iter().any(|k| k.text.contains("<table>")),
+            "{:?}",
+            keys.iter().map(|k| &k.text).collect::<Vec<_>>()
+        );
+    }
+
+    #[test]
+    fn dd_leading_hash_escaped() {
+        // 对齐 Python test_dd_leading_hash_escaped
+        let html = r#"<dl class="sentag"><dt>b.</dt><dd># Absolument! Et elle ira.</dd></dl>"#;
+        let text = render_html(html, "disjunction");
+        assert!(text.contains(r"\# Absolument! Et elle ira."), "{text}");
+    }
+
+    #[test]
+    fn hash_tight_no_space_escaped() {
+        // 对齐 Python test_hash_tight_no_space_escaped
+        let html = "<p>#Absolument! Et ils étudient même les deux.</p>";
+        let text = render_html(html, "disjunction");
+        assert!(text.contains(r"\#Absolument"), "{text}");
+    }
+
+    #[test]
+    fn nested_dl_trailing_paragraphs_kept() {
+        // 对齐 Python test_nested_dl_trailing_paragraphs_kept
+        let inner = concat!(
+            "<dd>Coincidental conditional: two interpretations:",
+            "<dl class=\"sentag\"><dt>(i)</dt><dd>weak reading.</dd>",
+            "<dt>(ii)</dt><dd>strong reading, merely coinciding.</dd></dl>",
+            "</dd></dl><p>In neither case is there any implicative relation.</p>",
+            "<p>Avicenna used both definitions of coincidental conditionals.</p></dd>",
+            "<dt>(2)</dt><dd>Disjunctive conditional.</dd>",
+        );
+        let mut ctx = Ctx::new("probe");
+        render_blocks(&[block("dl", inner)], &mut ctx, false);
+        let out = ctx.out.join("\n");
+        assert!(
+            out.contains("In neither case is there any implicative relation"),
+            "{out}"
+        );
+        assert!(out.contains("Avicenna used both definitions"), "{out}");
+        assert!(out.contains("Disjunctive conditional"), "{out}");
+    }
+
+    #[test]
+    fn wellformed_dl_no_extra_output() {
+        // 对齐 Python test_wellformed_dl_no_extra_output
+        let mut ctx = Ctx::new("probe");
+        render_blocks(&[block("dl", "<dt>term</dt><dd>definition</dd>")], &mut ctx, false);
+        let out = ctx.out.join("\n");
+        assert!(!out.contains("定义"), "{out}");
+        assert_eq!(out.matches("**term**").count(), 1, "{out}");
+        assert_eq!(out.matches("definition").count(), 1, "{out}");
+    }
+
+    #[test]
+    fn gap_with_nested_dt_not_duplicated() {
+        // 对齐 Python test_gap_with_nested_dt_not_duplicated
+        let inner = "<dd>a<dl><dt>x</dt><dd>b</dd></dl></dd><dt>orphan</dt><dd>c</dd>";
+        let mut ctx = Ctx::new("probe");
+        render_blocks(&[block("dl", inner)], &mut ctx, false);
+        let out = ctx.out.join("\n");
+        assert_eq!(out.matches("orphan").count(), 1, "{out}");
+    }
+
+    #[test]
+    fn unclosed_dt_keeps_text() {
+        // 对齐 Python test_unclosed_dt_keeps_text
+        let html =
+            "<dl class=\"sentag tag3em\">\n<dt id=\"ex1\">(1)\n<dd>John is down by the bank of the river.</dd>\n</dl>";
+        let out = render_html(html, "probe");
+        assert!(out.contains("**(1)**"), "{out}");
+        assert!(out.contains("John is down by the bank of the river."), "{out}");
+    }
+
+    #[test]
+    fn unclosed_dd_keeps_text() {
+        // 对齐 Python test_unclosed_dd_keeps_text
+        let html =
+            "<dl class=\"sentag tag4em\">\n<dt>(2)</dt>\n<dd>We control \\(X\\) if we have a reasonable chance.\n</dl>";
+        let out = render_html(html, "probe");
+        assert!(out.contains("**(2)**"), "{out}");
+        assert!(out.contains("reasonable chance"), "{out}");
+    }
+
+    #[test]
+    fn wellformed_dl_optional_tags_unchanged() {
+        // 对齐 Python test_wellformed_unchanged
+        let out = render_html("<dl><dt>(a)</dt><dd>alpha</dd></dl>", "probe");
+        assert_eq!(out.matches("**(a)**").count(), 1, "{out}");
+        assert_eq!(out.matches("alpha").count(), 1, "{out}");
+    }
+
+    #[test]
+    fn nested_dl_body_untouched() {
+        // 对齐 Python test_nested_dl_body_untouched
+        let html = "<dl><dt>A</dt><dd>outer<dl><dt>B</dt><dd>inner</dd></dl>tail</dd></dl>";
+        let out = render_html(html, "probe");
+        assert!(out.contains("outer"), "{out}");
+        assert!(out.contains("inner"), "{out}");
+        assert!(out.contains("tail"), "{out}");
+    }
 }

@@ -1050,4 +1050,267 @@ mod tests {
             "<a href=\"../l/levinas.md#fn-note-3\">3</a>"
         );
     }
+
+    #[test]
+    fn sub_sup_clean_text() {
+        // 对齐 Python test_sub_sup_clean_text
+        assert_eq!(inline_to_md("P<sub>H</sub>(E)", None), "P_{H}(E)");
+        assert_eq!(inline_to_md("3<sup>rd</sup> century", None), "3ʳᵈ century");
+        assert_eq!(inline_to_md("V<sub>alpha</sub>", None), "Vₐₗₚₕₐ");
+        assert!(!inline_to_md("V<sub>alpha</sub>", None).contains("<sub>"));
+    }
+
+    #[test]
+    fn math_entities_decoded() {
+        // 对齐 Python test_math_entities_decoded
+        let out = inline_to_md(r"\(\beta &lt; \alpha\)", None);
+        assert!(!out.contains("&lt;"), "{out}");
+        assert!(out.contains("$\\beta < \\alpha$"), "{out}");
+    }
+
+    #[test]
+    fn nested_inline_math_balanced() {
+        // 对齐 Python test_nested_inline_math_balanced
+        let src =
+            r"\(\begin{prooftree} \AxiomC{\(\rA\supset\rB\)}\AxiomC{\(\rA\)}\BinaryInfC{\(\rB\)} \end{prooftree}\)";
+        let out = inline_to_md(src, None);
+        assert_eq!(out, format!("${}$", &src[2..src.len() - 2]));
+        assert_eq!(out.matches('$').count(), 2);
+        assert_eq!(crate::yuanwen::macros::math_spans(src, true), vec![(0, src.len())]);
+    }
+
+    #[test]
+    fn prooftree_commands_normalized() {
+        // 对齐 Python test_prooftree_commands_normalized
+        let src = r"$$\begin{prooftree} \Axiom$A$ \UnaryInf$B$ \end{prooftree}$$";
+        let out = inline_to_md(src, None);
+        assert!(out.contains(r"\AxiomC{\(A\)}"), "{out}");
+        assert!(out.contains(r"\UnaryInfC{\(B\)}"), "{out}");
+        assert!(!out.contains(r"\Axiom$"), "{out}");
+        assert_eq!(
+            crate::yuanwen::macros::normalize_prooftree(r"\AxiomC{\(A\)}"),
+            r"\AxiomC{\(A\)}"
+        );
+    }
+
+    #[test]
+    fn nested_math_in_env_no_sentinel_leak() {
+        // 对齐 Python test_nested_math_in_env_no_sentinel_leak
+        let html =
+            r"\begin{align} \cM \vDash_{v} \forall fX & \mbox{for every \(f\)-variant \(w\) of \(v\)} \end{align}";
+        let out = inline_to_md(html, None);
+        assert!(!out.contains('\x00'), "{out}");
+        assert!(out.contains(r"\(f\)-variant \(w\)"), "{out}");
+        assert!(!out.contains("$f$"), "{out}");
+    }
+
+    #[test]
+    fn note_ref_prefixed_anchor() {
+        // 对齐 Python test_note_ref_prefixed_anchor
+        let out = inline_to_md(
+            r#"x<sup>[<a href="notes.html#note-8" id="ref-8">8</a>]</sup>"#,
+            Some("s"),
+        );
+        assert_eq!(out, "x[^note-8]");
+        assert!(!out.contains("note-note"));
+    }
+
+    #[test]
+    fn subsup_native_unicode() {
+        // 对齐 Python test_subsup_native_unicode（x² 已由 sup_sub_native_chars 覆盖）
+        assert_eq!(inline_to_md("u(a<sub>1</sub>)", None), "u(a₁)");
+        assert_eq!(inline_to_md("S<sub>x</sub>", None), "Sₓ");
+        assert_eq!(inline_to_md("v<sub>max</sub>", None), "vₘₐₓ");
+        assert_eq!(inline_to_md("X<sup>T</sup>", None), "Xᵀ");
+        assert_eq!(inline_to_md("E<sup>−1</sup>", None), "E⁻¹");
+        assert_eq!(inline_to_md("E<sub>q</sub>", None), "E_{q}");
+        assert_eq!(inline_to_md("a<sup>⊥</sup>", None), "a^{⊥}");
+        assert_eq!(inline_to_md("(x<sup>2</sup>)<sup>−1/2</sup>", None), "(x²)^{−1/2}");
+        assert_eq!(inline_to_md("<sub><i>x</i></sub>", None), "_{*x*}");
+    }
+
+    #[test]
+    fn note_ref_and_links() {
+        // 对齐 Python test_note_ref_and_links
+        let out = inline_to_md(r#"x<sup>[<a href="notes.html#1">1</a>]</sup>"#, Some("s"));
+        assert_eq!(out, "x[^note-1]");
+        let out = inline_to_md(r#"<a href="basic.html">Supp</a>"#, Some("q"));
+        assert_eq!(out, "[Supp](q.basic.md)");
+        let out = inline_to_md(r#"<a href="../other/">o</a>"#, None);
+        assert_eq!(out, "[o](../o/other.md)");
+    }
+
+    #[test]
+    fn em_with_trailing_star_escaped() {
+        // 对齐 Python test_em_with_trailing_star_escaped
+        assert_eq!(inline_to_md("<em>W*</em>", None), "*W\\**");
+        assert_eq!(inline_to_md("<em>L**</em>", None), "*L\\*\\**");
+        assert_eq!(
+            inline_to_md("laws, <em>L*</em>, of nature", None),
+            "laws, *L\\**, of nature"
+        );
+        assert_eq!(inline_to_md("<em>abductive </em>ones", None), "*abductive* ones");
+    }
+
+    #[test]
+    fn em_with_attributes_keeps_italics() {
+        // 对齐 Python test_em_with_attributes_keeps_italics
+        assert_eq!(
+            inline_to_md(r#"<em lang="zh-Latn-pinyin">dao</em> 道"#, None),
+            "*dao* 道"
+        );
+        assert_eq!(
+            inline_to_md(r#"<em style="text-indent:-2em">The Variation</em>, two volumes"#, None),
+            "*The Variation*, two volumes"
+        );
+    }
+
+    #[test]
+    fn em_boundary_spaces_moved_outside() {
+        // 对齐 Python test_em_boundary_spaces_moved_outside
+        assert_eq!(inline_to_md("<em>abductive </em>ones", None), "*abductive* ones");
+        assert_eq!(inline_to_md("a<em> x</em>b", None), "a *x*b");
+        assert_eq!(inline_to_md("<strong>word </strong>next", None), "**word** next");
+        assert_eq!(inline_to_md("<em>x</em>", None), "*x*");
+        assert_eq!(inline_to_md("a<em> </em>b", None), "a b");
+    }
+
+    #[test]
+    fn b_tag_bold_preserved() {
+        // 对齐 Python test_b_tag_bold_preserved
+        assert_eq!(
+            inline_to_md("Peirce, C. S. [<b>CP</b>]", None),
+            "Peirce, C. S. [**CP**]"
+        );
+        assert_eq!(inline_to_md("<b>P</b>(<em>H</em>)", None), "**P**(*H*)");
+        assert_eq!(inline_to_md("<b><em>x</em>+1</b>", None), "***x*+1**");
+        assert_eq!(inline_to_md("<em>a<em>b</em>c</em>", None), "*abc*");
+        assert_eq!(inline_to_md("<strong>a<strong>b</strong>c</strong>", None), "**abc**");
+        assert_eq!(inline_to_md("a<em>b", None), "ab");
+        assert_eq!(inline_to_md("a</em>b", None), "ab");
+    }
+
+    #[test]
+    fn double_escaped_entity_carried_once() {
+        // 对齐 Python test_double_escaped_entity_carried_once
+        let out = inline_to_md("the author&rsquo;s &amp;rsquo; note", None);
+        assert!(!out.contains("&amp;"), "{out}");
+        assert!(out.contains("&rsquo;"), "{out}");
+    }
+
+    #[test]
+    fn lone_greek_inline_to_text() {
+        // 对齐 Python test_lone_greek_inline_to_text
+        assert_eq!(inline_to_md(r"\(\omega\)-路径", None), "*ω*-路径");
+        assert_eq!(
+            inline_to_md(r"解释 \(\omega\) 与 \(\varphi\) 的距离", None),
+            "解释 *ω* 与 *φ* 的距离"
+        );
+        assert_eq!(inline_to_md(r"\(\phi\) 与 \(\varphi\) 同归", None), "*φ* 与 *φ* 同归");
+    }
+
+    #[test]
+    fn c_deferred_stay_formula() {
+        // 对齐 Python test_c_deferred_stay_formula
+        assert_eq!(inline_to_md(r"\(\mu\)-演算", None), r"$\mu$-演算");
+        assert_eq!(inline_to_md(r"有限字母表 \(\Sigma\)", None), r"有限字母表 $\Sigma$");
+        assert_eq!(inline_to_md(r"状态集 \(\Omega\)", None), r"状态集 $\Omega$");
+    }
+
+    #[test]
+    fn composite_and_primed_stay_formula() {
+        // 对齐 Python test_composite_and_primed_stay_formula
+        assert_eq!(
+            inline_to_md(r"\(\neg\varphi\) 与 \(\varphi \in A\)", None),
+            r"$\neg\varphi$ 与 $\varphi \in A$"
+        );
+        assert_eq!(
+            inline_to_md(r"则 \(\omega'\) 取距 \(\omega\) 最近的那个", None),
+            r"则 $\omega'$ 取距 *ω* 最近的那个"
+        );
+        assert_eq!(
+            inline_to_md(r"\(\alpha_1\) 换成 \(\alpha\)", None),
+            r"$\alpha_1$ 换成 *α*"
+        );
+    }
+
+    #[test]
+    fn display_math_untouched() {
+        // 对齐 Python test_display_math_untouched
+        assert_eq!(inline_to_md(r"\[\omega\]", None), r"$$\omega$$");
+    }
+
+    #[test]
+    fn naked_env_wrapped() {
+        // 对齐 Python test_naked_env_wrapped
+        let src = r"\begin{align}
+f_{1}(\{0\}) &amp;= 0 \\
+f_{1}(\{1\}) &amp;= 1
+\end{align}";
+        let expect = r"$$\begin{align} f_{1}(\{0\}) &= 0 \\ f_{1}(\{1\}) &= 1 \end{align}$$";
+        assert_eq!(inline_to_md(src, None), expect);
+    }
+
+    #[test]
+    fn env_already_in_display_delims_not_rewrapped() {
+        // 对齐 Python test_env_already_in_display_delims_not_rewrapped
+        assert_eq!(
+            inline_to_md(r"\[\begin{align} x &= 1 \end{align}\]", None),
+            r"$$\begin{align} x &= 1 \end{align}$$"
+        );
+        assert_eq!(
+            inline_to_md(r"$$\begin{align} x &= 1 \end{align}$$", None),
+            r"$$\begin{align} x &= 1 \end{align}$$"
+        );
+    }
+
+    #[test]
+    fn prose_with_env_and_inline() {
+        // 对齐 Python test_prose_with_env_and_inline
+        let src = r"若 \(\Delta\) 为算子，则 \begin{gather} a \\ b \end{gather} 成立";
+        let out = inline_to_md(src, None);
+        assert!(out.contains(r"$\Delta$"), "{out}");
+        assert!(out.contains("$$\\begin{gather}"), "{out}");
+    }
+
+    #[test]
+    fn textual_note_link_keeps_words() {
+        // 对齐 Python test_textual_note_link_keeps_words
+        let out = inline_to_md("see\n <a href=\"notes.html#note-6\">note 6</a>.", None);
+        assert!(out.contains("[note 6](notes.html#note-6)"), "{out}");
+    }
+
+    #[test]
+    fn numeric_note_ref_stays_marker() {
+        // 对齐 Python test_numeric_note_ref_stays_marker
+        let out = inline_to_md(r#"x.<a href="notes.html#note-3" id="ref-3"><sup>[3]</sup></a>"#, None);
+        assert!(out.contains("[^note-3]"), "{out}");
+        assert!(!out.contains("notes.html#note-3)"), "{out}");
+    }
+
+    #[test]
+    fn supsub_span_unwrapped_before_emphasis_merge() {
+        // 对齐 Python test_supsub_span_unwrapped_before_emphasis_merge
+        let out = inline_to_md(
+            r#"<em>a</em><span class="supsub"><em>n</em><span class="lower">1</span></span>"#,
+            None,
+        );
+        assert_eq!(out, "*an*1");
+    }
+
+    #[test]
+    fn unbalanced_paren_in_url_percent_encoded() {
+        // 对齐 Python test_unbalanced_paren_in_url_percent_encoded
+        let out = inline_to_md(r#"<a href="https://e.org/x?f=1%27)">Zedler</a>, v."#, None);
+        assert!(out.contains("%27%29)"), "{out}");
+    }
+
+    #[test]
+    fn render_chain_no_orphan_close() {
+        // 对齐 Python test_render_chain_no_orphan_close
+        let html = "<table><tr><td>outer</td><td>inner<table><tr><td><em>B</em>\\<em>A</em></td></tr></table></td></tr></table>";
+        let text = inline_to_md(html, Some("t"));
+        assert!(text.contains(r"\\<em>A</em>"), "{text}");
+        assert_eq!(text.matches("<em>").count(), text.matches("</em>").count());
+    }
 }

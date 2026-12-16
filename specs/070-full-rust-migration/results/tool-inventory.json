@@ -3,11 +3,11 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 16,
+  "total": 14,
   "nontest": 11,
   "golden": 0,
-  "tests": 5,
-  "deleted": 181,
+  "tests": 3,
+  "deleted": 183,
   "rust": {
    "ported": 5,
    "partial": 0,
@@ -2270,7 +2270,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "8be2d5049",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_yuanwen_backslash.py",
@@ -2280,7 +2282,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "8be2d5049",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_yuanwen_fidelity.py",
@@ -2387,7 +2391,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 16,
-  "deleted_entries": 181
+  "tracked": 14,
+  "deleted_entries": 183
  }
 }
