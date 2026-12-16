@@ -266,4 +266,47 @@ mod tests {
         deduped.dedup();
         assert_eq!(gate_keys.len(), deduped.len(), "门禁清单键重复");
     }
+
+    // ---- 073-A3.1：对齐 test_check_all.py 四例 ----
+
+    #[test]
+    fn list_gates_data_is_compact_single_line_json() {
+        let env = list_gates();
+        let compact = serde_json::to_string(&env.data).unwrap();
+        assert!(!compact.contains('\n'));
+        assert!(compact.starts_with('{'));
+    }
+
+    #[test]
+    fn gate_entries_shape_and_commands_point_to_sep() {
+        let env = list_gates();
+        let items = env.data["include"].as_array().expect("include 数组");
+        assert!(!items.is_empty());
+        let mut keys = Vec::new();
+        let mut non_unittest = 0usize;
+        for it in items {
+            let obj = it.as_object().expect("条目对象");
+            assert_eq!(obj.len(), 3, "{it}");
+            for k in ["key", "name", "run"] {
+                assert!(obj.contains_key(k), "缺键 {k}：{it}");
+            }
+            let key = it["key"].as_str().unwrap();
+            let name = it["name"].as_str().unwrap();
+            let run = it["run"].as_str().unwrap();
+            assert!(!name.is_empty(), "{key}");
+            assert_eq!(key, key.to_lowercase(), "{key}");
+            assert!(key.replace('-', "").chars().all(|c| c.is_ascii_alphanumeric()), "{key}");
+            if key == "unittest" {
+                assert!(run.starts_with("python -m unittest "), "{run}");
+            } else {
+                assert!(run.starts_with("state/sep "), "{run}");
+                non_unittest += 1;
+            }
+            keys.push(key.to_string());
+        }
+        assert!(non_unittest > 0);
+        assert!(keys.iter().any(|k| k == "unittest"));
+        let dedup: std::collections::BTreeSet<_> = keys.iter().collect();
+        assert_eq!(keys.len(), dedup.len());
+    }
 }

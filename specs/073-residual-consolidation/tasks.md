@@ -258,4 +258,6 @@
 
 > 2026-12-16 rev 41：**A3.1 第 27 批（golden Python runner 清理）**——删 `tools/golden/run_golden.py`、`tools/golden/fixtures/fake_tool.py`、`tools/tests/test_golden.py`（Python 录制／回放器与其 9 例框架测试退役；Rust `sep golden` 8 单测＋5 集成测试承接，53 例已换轨无 Python 命令）；`tools/golden/README.md` 改 Rust-only 用法（去 Python runner／假工具）；`rules/05/tools.md` 计数改 25／11／0／14、已删 172（golden 清零）。`cargo test --locked` 930 不变＋golden 集成 5 passed、`sep check --all` 27/27、`sep golden --all` 53/53；Python 单测 201 OK（2 skipped，210−9）。`tools/*.py` 28→25、tests 15→14、台账已删 169→172；死引用 80 条／19 文件。
 
+> 2026-12-16 rev 42：**A3.1 第 28 批（check_all／patch_codec 测试迁移）**——`checks/all.rs` 新增 2 例、`assembly/codec.rs` 新增 3 例覆盖 `test_check_all` 4 例与 `test_patch_codec` 6 例；两测试文件删除（随并发提交 `17879de29` 落库）；`rules/05/tools.md` 计数改 23／11／0／12、已删 174。`cargo test --locked --lib` 962 passed、`sep check --all` 27/27、`sep golden --all` 53/53、fmt 0、clippy 0；Python 单测 191 OK（2 skipped）。`tools/*.py` 25→23、tests 14→12、台账已删 172→174；死引用 80 条／19 文件。
+
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

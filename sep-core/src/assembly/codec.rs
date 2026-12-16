@@ -269,4 +269,80 @@ mod tests {
         let seq = bitmap(&kinds);
         assert_eq!(unbitmap(&seq, kinds.len()).unwrap(), kinds);
     }
+
+    // ---- 073-A3.1：对齐 test_patch_codec.py 六例 ----
+
+    fn codec_entries() -> Vec<String> {
+        vec![" ".to_string(), "\n".to_string(), "<em>".to_string()]
+    }
+
+    fn codec_payload(patches: Value) -> Value {
+        let n = patches.as_array().map_or(0, Vec::len);
+        json!({
+            "slug": "t",
+            "generated_by": "test",
+            "note": "n",
+            "stats": {"n_patches": n},
+            "patches": patches,
+        })
+    }
+
+    fn codec_round(patches: Value) -> Value {
+        let entries = codec_entries();
+        let idx = dict_index(&entries);
+        let dsha = dict_sha256(&entries);
+        let packed = pack_pool(&codec_payload(patches), &idx, &dsha).expect("pack");
+        let unpacked = unpack_pool(&packed, &entries).expect("unpack");
+        unpacked["patches"].clone()
+    }
+
+    #[test]
+    fn pool_alt_seq_empty_roundtrip() {
+        let entries = codec_entries();
+        let idx = dict_index(&entries);
+        let dsha = dict_sha256(&entries);
+        let p = json!({
+            "u": 0, "len": 6, "sha": "a".repeat(16),
+            "items": [["mk", " "], ["tx", 0, 2], ["mk", "\n"], ["tx", 2, 3]],
+        });
+        assert_eq!(codec_round(json!([p.clone()]))[0]["items"], p["items"]);
+        let packed = pack_pool(&codec_payload(json!([p])), &idx, &dsha).expect("pack");
+        assert!(packed["patches"][0].get("alt").is_some(), "{packed}");
+        let p2 = json!({
+            "u": 10, "len": 6, "sha": "b".repeat(16),
+            "items": [["mk", " "], ["mk", "\n"], ["tx", 0, 2], ["tx", 3, 1]],
+        });
+        let packed2 = pack_pool(&codec_payload(json!([p2.clone()])), &idx, &dsha).expect("pack");
+        let out = &packed2["patches"][0];
+        assert!(out.get("seq").is_some(), "{out}");
+        assert_eq!(Value::Array(unpack_u(out, &entries).expect("unpack")), p2["items"]);
+        let p3 = json!({"u": 0, "len": 0, "sha": "c".repeat(16), "items": []});
+        assert_eq!(codec_round(json!([p3]))[0]["items"], json!([]));
+    }
+
+    #[test]
+    fn pool_mr_passthrough_and_delta_gaps() {
+        let ps = json!([
+            {"m": 5, "len": 2, "sha": "d".repeat(16), "after": "<p>\n"},
+            {"r": 9, "len": 4, "sha": "e".repeat(16), "after": " x "},
+        ]);
+        assert_eq!(codec_round(ps.clone()), ps);
+        let p = json!({
+            "u": 0, "len": 9, "sha": "f".repeat(16),
+            "items": [["tx", 4, 2], ["mk", " "], ["tx", 40, 1], ["mk", " "], ["tx", 41, 3]],
+        });
+        assert_eq!(codec_round(json!([p.clone()]))[0]["items"], p["items"]);
+    }
+
+    #[test]
+    fn pack_unknown_mk_is_error() {
+        let entries = codec_entries();
+        let idx = dict_index(&entries);
+        let dsha = dict_sha256(&entries);
+        let p = json!({
+            "u": 0, "len": 1, "sha": "0".repeat(16),
+            "items": [["mk", "not-in-dict"]],
+        });
+        assert!(pack_pool(&codec_payload(json!([p])), &idx, &dsha).is_err());
+    }
 }

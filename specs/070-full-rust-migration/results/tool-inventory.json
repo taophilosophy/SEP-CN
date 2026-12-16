@@ -3,11 +3,11 @@
  "generated": "2026-12-16",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
-  "total": 25,
+  "total": 23,
   "nontest": 11,
   "golden": 0,
-  "tests": 14,
-  "deleted": 172,
+  "tests": 12,
+  "deleted": 174,
   "rust": {
    "ported": 5,
    "partial": 0,
@@ -1400,7 +1400,9 @@
    "rust": "missing",
    "deps": [],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "17879de29",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_check_doc_size.py",
@@ -1936,7 +1938,9 @@
     "patch_codec"
    ],
    "notes": "迁 cargo test 或黄金 runner",
-   "state": "tracked"
+   "state": "deleted",
+   "deleted_commit": "17879de29",
+   "deleted_date": "2026-12-16"
   },
   {
    "path": "tools/tests/test_progress.py",
@@ -2369,7 +2373,7 @@
  "refresh": {
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
-  "tracked": 25,
-  "deleted_entries": 172
+  "tracked": 23,
+  "deleted_entries": 174
  }
 }
