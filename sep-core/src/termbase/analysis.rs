@@ -551,4 +551,146 @@ mod tests {
         assert_eq!(main_slug_from_rel("en/a/abduction.peirce.md"), "abduction");
         assert_eq!(main_slug_from_rel("en/a/abduction.md"), "abduction");
     }
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-analysis-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn file_stem_and_tokens_helpers() {
+        assert_eq!(file_stem_from_rel("en/a/abduction.peirce.md"), "abduction.peirce");
+        assert_eq!(file_stem_from_rel("en/a/abduction.md"), "abduction");
+        let t = text_tokens("The Ṣadrā and Rāzī discuss being.");
+        assert!(t.contains(&"sadra".to_string()));
+        assert!(t.contains(&"razi".to_string()));
+        assert_eq!(tsv("a\tb\nc\rd"), "a b c d");
+    }
+
+    #[test]
+    fn reverse_lookup_counts_per_file_including_supplement_identity() {
+        let root = unique("lookup");
+        write(&root, "en/a/alpha.md", "supervenience and supervenience again");
+        write(&root, "en/a/alpha.supplement.md", "supervenience once");
+        write(&root, "en/b/beta.md", "nothing relevant");
+        let docs = en_docs(&root);
+        assert_eq!(docs.len(), 3);
+        let targets = vec![vec!["supervenience".to_string()]];
+        let hits = reverse_lookup(&targets, &docs);
+        assert_eq!(hits[0].per_file.get("alpha"), Some(&2));
+        assert_eq!(hits[0].per_file.get("alpha.supplement"), Some(&1));
+        assert!(!hits[0].per_file.contains_key("beta"));
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn parse_mulu_indexes_by_slug_first_heading_wins() {
+        let root = unique("mulu");
+        write(
+            &root,
+            "zh/mu-lu-s.md",
+            "# 一级\n## 二级\n* [Alpha](a/alpha.md)\n* [Alpha 二次](a/alpha.md)\n## 另一节\n* [Beta](b/beta.md)\n",
+        );
+        let idx = parse_mulu(&root);
+        assert_eq!(idx.by_slug.get("alpha").map(|t| t.0.as_str()), Some("一级"));
+        assert_eq!(idx.by_slug.get("alpha").map(|t| t.1.as_str()), Some("二级"));
+        assert_eq!(idx.by_slug.get("beta").map(|t| t.1.as_str()), Some("另一节"));
+        assert_eq!(idx.by_slug.get("alpha").map(|t| t.2.as_str()), Some("Alpha"));
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    fn terms_fixture(root: &Path) {
+        use crate::termbase::tbx::{self, Kind, Record};
+        let mut recs = Vec::new();
+        let mut r = Record::base(Kind::Terms, "alpha", "alpha", "甲");
+        r.first = "alpha".to_string();
+        r.date = "2026-12-01".to_string();
+        recs.push(r);
+        let mut r = Record::base(Kind::Terms, "beta", "beta", "乙");
+        r.first = "首现（beta）".to_string();
+        r.date = "2026-12-01".to_string();
+        recs.push(r);
+        let mut r = Record::base(Kind::Terms, "supervenience", "supervenience", "随附性");
+        r.first = "—".to_string();
+        r.date = "2026-12-01".to_string();
+        recs.push(r);
+        let mut r = Record::base(Kind::Terms, "nowhere-term", "nowhere-term", "无");
+        r.first = "—".to_string();
+        r.date = "2026-12-01".to_string();
+        recs.push(r);
+        let c = tbx::counts(&recs);
+        write(
+            root,
+            "baseline/termbase/terms.tbx",
+            &tbx::serialize(Kind::Terms, &recs, &c),
+        );
+    }
+
+    #[test]
+    fn anchors_classifies_valid_parsed_rebuild_and_zero() {
+        let root = unique("anchors");
+        terms_fixture(&root);
+        write(&root, "en/a/alpha.md", "Alpha entry");
+        write(&root, "en/b/beta.md", "Beta entry");
+        write(&root, "en/s/supervenience.md", "A supervenience discussion.");
+        let args = AnchorArgs {
+            out_map: "results/map.tsv",
+            out_none: "results/none.tsv",
+            json_out: Some("results/anchors.json"),
+        };
+        let env = anchors(&root, &args);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["total"], 4);
+        assert_eq!(env.data["valid"], 1);
+        assert_eq!(env.data["parsed"], 1);
+        assert_eq!(env.data["rebuild_hit"], 1);
+        assert_eq!(env.data["zero_hit"], 1);
+        let map = std::fs::read_to_string(root.join("results/map.tsv")).expect("map");
+        assert!(map.contains("supervenience\t随附性\t—\trebuild"));
+        assert!(map.contains("alpha\t甲\talpha\tvalid"));
+        let none = std::fs::read_to_string(root.join("results/none.tsv")).expect("none");
+        assert!(none.contains("nowhere-term"));
+        assert!(root.join("results/anchors.json").is_file());
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn domains_maps_anchor_and_falls_back_to_undetermined() {
+        let root = unique("domains");
+        write(&root, "zh/mu-lu-s.md", "# 一级\n## 二级\n* [Alpha](a/alpha.md)\n");
+        write(
+            &root,
+            "results/map.tsv",
+            "key\ttarget\tcurrent_first\tclass\tfiles\toccurrences\tmain_anchor\tsecondary\tzero_hit\n\
+             supervenience\t随附性\t—\trebuild\t1\t1\talpha\t\t0\n",
+        );
+        write(
+            &root,
+            "results/anchor-none.tsv",
+            "key\ttarget\tcurrent_first\treason\nnowhere-term\t无\t—\t零命中\n",
+        );
+        let env = domains(&root, "results/map.tsv", "results/domain.tsv");
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["domained"], 1);
+        assert_eq!(env.data["undetermined"], 1);
+        let out = std::fs::read_to_string(root.join("results/domain.tsv")).expect("domain");
+        assert!(out.contains("一级\t二级\t一级.二级\t候选，不是结论"));
+        assert!(out.contains("nowhere-term"));
+        let env = domains(&root, "results/missing.tsv", "results/x.tsv");
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
 }
