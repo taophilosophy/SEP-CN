@@ -217,3 +217,49 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
         other => wrong_domain("catalog", &other),
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::super::Cli;
+    use super::*;
+    use clap::Parser;
+
+    fn empty_root(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cli-catalog-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn run(args: &[&str], root: &Path) -> Envelope {
+        let mut argv = vec!["sep", "--root", root.to_str().expect("path")];
+        argv.extend_from_slice(args);
+        let cli = Cli::try_parse_from(argv).expect("parse");
+        dispatch(cli.command, &cli.root)
+    }
+
+    #[test]
+    fn catalog_domains_dispatch_and_wrong_domain() {
+        let root = empty_root("flow");
+        // specs index --check：缺 specs → 违规
+        let env = run(&["specs", "index", "--check"], &root);
+        assert_eq!(env.command, "specs.index");
+        assert_eq!(env.exit_code, 1);
+        // catalog snapshot：缺快照 → 数据错误
+        let env = run(&["catalog", "snapshot"], &root);
+        assert_eq!(env.command, "catalog.snapshot");
+        assert_eq!(env.exit_code, 3);
+        // convert entry：缺 html → 输入缺失
+        let env = run(&["convert", "entry", "demo"], &root);
+        assert_eq!(env.command, "convert.entry");
+        assert_eq!(env.exit_code, 2);
+        // 非本域命令 → 内部错误
+        let env = run(&["journal", "view"], &root);
+        assert_eq!(env.command, "internal");
+        assert!(env.errors.iter().any(|e| e.code == "E_DOMAIN"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+}

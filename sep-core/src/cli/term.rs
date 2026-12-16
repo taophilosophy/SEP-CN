@@ -50,3 +50,49 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
         other => wrong_domain("term", &other),
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::super::Cli;
+    use super::*;
+    use clap::Parser;
+
+    fn empty_root(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-cli-term-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn run(args: &[&str], root: &Path) -> Envelope {
+        let mut argv = vec!["sep", "--root", root.to_str().expect("path")];
+        argv.extend_from_slice(args);
+        let cli = Cli::try_parse_from(argv).expect("parse");
+        dispatch(cli.command, &cli.root)
+    }
+
+    #[test]
+    fn term_domains_dispatch_and_wrong_domain() {
+        let root = empty_root("flow");
+        // termbase：缺 baseline/termbase → 输入缺失
+        let env = run(&["termbase", "check", "--inventory"], &root);
+        assert_eq!(env.command, "termbase check");
+        assert_eq!(env.exit_code, 2);
+        // merkle：manifest 不存在 → 输入缺失
+        let env = run(&["merkle", "verify", "--manifest", "nope.json"], &root);
+        assert_eq!(env.command, "merkle verify");
+        assert_eq!(env.exit_code, 2);
+        // registry azsort：空根无路径 → 正常
+        let env = run(&["registry", "azsort"], &root);
+        assert_eq!(env.command, "registry.azsort");
+        // 非本域命令 → 内部错误而非 panic
+        let env = run(&["check", "doc-size"], &root);
+        assert_eq!(env.command, "internal");
+        assert_eq!(env.exit_code, 3);
+        assert!(env.errors.iter().any(|e| e.code == "E_DOMAIN"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+}
