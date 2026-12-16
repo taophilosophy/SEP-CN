@@ -39,10 +39,6 @@ static CELL_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t\r\n\f\v]+").unwrap());
 static NEWLINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[ \t]*\n\s*").unwrap());
 static CELL_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
-static ESC_PAREN_OPEN_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\(").unwrap());
-static ESC_PAREN_CLOSE_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\)").unwrap());
-static ESC_BRACKET_OPEN_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\[").unwrap());
-static ESC_BRACKET_CLOSE_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\\]").unwrap());
 static ESC_LT_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?<!\\)\\<").unwrap());
 static MATH_SPLIT_RE: LazyLock<FancyRegex> =
     LazyLock::new(|| FancyRegex::new(r"(?s)(\$\$.*?\$\$|(?<!\\)\$(?:\\.|[^$\\])*\$)").unwrap());
@@ -79,14 +75,119 @@ pub fn split_tables(html: &str) -> Vec<(bool, String)> {
     segs
 }
 
-/// 嵌套表消毒：font 剥壳、定界符转 `$`／`$$`、图片基座、竖线/星号实体、
-/// 反斜杠贴标签翻倍、空白压单行。
+/// 特殊表格 HTML 内的数学处理（保形 HTML 分支）：`\(…\)`→`$…$`、`\[…\]`→`$$…$$`，
+/// 展开当前词条 local.js 宏；字面 `$`（如货币 `$100,000`、紧邻 `\(…\)` 的 `$`）
+/// 不能留在原始 HTML 文本里被 MathJax 当作定界符——独立字面量转 `&#36;`，
+/// 紧邻行内数学的与数学合为一个 `$…\$…$`（旧盘面 `$\$5$` 形态）。
+fn sanitize_table_math(seg: &str) -> String {
+    let b = seg.as_bytes();
+    let mut out = String::with_capacity(seg.len() + 16);
+    let mut i = 0usize;
+    while i < b.len() {
+        if b[i] == b'<' {
+            // 原样复制 HTML 标签（含属性），不在其中找定界符。
+            let end = seg[i..].find('>').map_or(seg.len(), |off| i + off + 1);
+            out.push_str(&seg[i..end]);
+            i = end;
+            continue;
+        }
+        if b[i] == b'\\' && i + 1 < b.len() {
+            if b[i + 1] == b'$' {
+                out.push_str("\\$");
+                i += 2;
+                continue;
+            }
+            if b[i + 1] == b'(' || b[i + 1] == b'[' {
+                let close = if b[i + 1] == b'(' { "\\)" } else { "\\]" };
+                if let Some(rel) = seg[i + 2..].find(close) {
+                    let j = i + 2 + rel;
+                    let inner = super::macros::expand_active(&seg[i + 2..j]);
+                    let (open, shut) = if b[i + 1] == b'(' { ("$", "$") } else { ("$$", "$$") };
+                    out.push_str(open);
+                    out.push_str(&inner);
+                    out.push_str(shut);
+                    i = j + 2;
+                    continue;
+                }
+            }
+            let ch = seg[i..].chars().next().expect("非空");
+            out.push(ch);
+            i += ch.len_utf8();
+            continue;
+        }
+        if b[i] == b'$' {
+            if i + 1 < b.len() && b[i + 1] == b'$' {
+                if let Some(rel) = seg[i + 2..].find("$$") {
+                    let j = i + 2 + rel;
+                    let inner = super::macros::expand_active(&seg[i + 2..j]);
+                    out.push_str("$$");
+                    out.push_str(&inner);
+                    out.push_str("$$");
+                    i = j + 2;
+                    continue;
+                }
+            } else {
+                // 单 `$`：在同一文本片段（不跨 `<` 标签）找闭合 `$`。
+                let mut j = i + 1;
+                let mut close = None;
+                while j < b.len() {
+                    if b[j] == b'<' {
+                        break;
+                    }
+                    if b[j] == b'\\' {
+                        j += 2;
+                        continue;
+                    }
+                    if b[j] == b'$' {
+                        if j + 1 < b.len() && b[j + 1] == b'$' {
+                            j += 2;
+                            continue;
+                        }
+                        close = Some(j);
+                        break;
+                    }
+                    j += 1;
+                }
+                if let Some(c) = close {
+                    let inner = super::macros::expand_active(&seg[i + 1..c]);
+                    out.push('$');
+                    out.push_str(&inner);
+                    out.push('$');
+                    i = c + 1;
+                    continue;
+                }
+                // 字面 `$` 紧邻行内数学 `\(…\)`：合并为单个数学跨度并转义美元。
+                if i + 2 < b.len()
+                    && b[i + 1] == b'\\'
+                    && b[i + 2] == b'('
+                    && let Some(rel) = seg[i + 3..].find("\\)")
+                {
+                    let j = i + 3 + rel;
+                    let inner = super::macros::expand_active(&seg[i + 3..j]);
+                    out.push('$');
+                    out.push_str("\\$");
+                    out.push_str(&inner);
+                    out.push('$');
+                    i = j + 2;
+                    continue;
+                }
+                out.push_str("&#36;");
+                i += 1;
+                continue;
+            }
+        }
+        let ch = seg[i..].chars().next().expect("非空");
+        out.push(ch);
+        i += ch.len_utf8();
+    }
+    out
+}
+
+/// 嵌套表消毒：font 剥壳、定界符转 `$`／`$$`（含宏展开与字面美元处理）、
+/// 图片基座、竖线/星号实体、反斜杠贴标签翻倍、空白压单行。
 pub fn sanitize_table_html(seg: &str, slug: Option<&str>) -> String {
     let mut seg = FONT_RE.replace_all(seg, "").to_string();
-    seg = fancy_replace_all(&ESC_PAREN_OPEN_RE, &seg, "$");
-    seg = fancy_replace_all(&ESC_PAREN_CLOSE_RE, &seg, "$");
-    seg = fancy_replace_all(&ESC_BRACKET_OPEN_RE, &seg, "$$");
-    seg = fancy_replace_all(&ESC_BRACKET_CLOSE_RE, &seg, "$$");
+    seg = sanitize_table_math(&seg);
     if let Some(slug) = slug {
         seg = IMG_SRC_RE
             .replace_all(&seg, |caps: &regex::Captures| {
@@ -414,5 +515,31 @@ mod tests {
         assert!(!out.contains("*"), "{out}");
         assert!(out.contains("&#42;"), "{out}");
         assert_eq!(out.matches("&#42;").count(), seg.matches('*').count());
+    }
+
+    #[test]
+    fn special_table_expands_macros_and_escapes_literal_dollar() {
+        let mut table = std::collections::HashMap::new();
+        table.insert(
+            "bfrac".to_string(),
+            super::super::macros::MacroDef {
+                definition: "{^{#1}\\unicode{x2044}_{#2}}".to_string(),
+                argc: 2,
+            },
+        );
+        super::super::macros::set_active(table);
+        let expanded = sanitize_table_html("<table><tr><td>\\(\\bfrac{1}{2}\\)</td></tr></table>", None);
+        let dollars = sanitize_table_html("<table><tr><td>$100,000</td><td>$25,000</td></tr></table>", None);
+        let merged = sanitize_table_html("<table><tr><td>$\\(5\\)</td></tr></table>", None);
+        let math = sanitize_table_html("<table><tr><td>$P_1$</td></tr></table>", None);
+        super::super::macros::set_active(std::collections::HashMap::new());
+        assert_eq!(
+            expanded,
+            "<table><tr><td>${^{1}\\unicode{x2044}_{2}}$</td></tr></table>"
+        );
+        assert!(dollars.contains("&#36;100,000"), "{dollars}");
+        assert!(dollars.contains("&#36;25,000"), "{dollars}");
+        assert!(merged.contains("$\\$5$"), "{merged}");
+        assert!(math.contains("$P_1$"), "{math}");
     }
 }

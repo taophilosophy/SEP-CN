@@ -413,6 +413,9 @@ specs/073-residual-consolidation/bin/a1_subject_fields.py	10b1cc7de118a27dfce797
 specs/073-residual-consolidation/bin/a1_wave_ledger.py	5b0e7c538dfb4b45a182d2d7f768566dbd7553cc1e8cb2d712e5396eac8bd3b7	073-residual-consolidation	A1.8 波次台账骨架：生成 results/az/ 下 27 个 TSV（1＋a..z）。	2026-12-05	history
 specs/073-residual-consolidation/bin/a2_2_apply_add_drill.py	8f63229219d61c14d95f2afb82ddee415f08623bebce8ea7914424aee49986cb	073-residual-consolidation	A2.2 apply-add 实跑演练（073-A2.2，2026-12-06）。	2026-12-06	history
 specs/073-residual-consolidation/bin/a2_2b_e2e.py	927a470d87113dd914d09d72beb8195b4fc95cd7b9083599e989d80eca311e38	073-residual-consolidation	A2.2b e2e：apply-add 的 1.1 en lint 门可红可绿（073-A2.2b，2026-12-13）。	2026-12-13	history
+specs/073-residual-consolidation/bin/a2_3_collect_norm.py	3da53a8cf36c3c888f471921c2cb92c0d64123bcd2d04de6ce4a359c4dee1ed8	073-residual-consolidation			history
+specs/073-residual-consolidation/bin/a2_3_dispositions.py	17cdab382e3528682ca2696604127ebfb003db985ba30972b154f31984ea443f	073-residual-consolidation	073-A2.3 归一全量差异逐 hunk 判定账（只读分析）。		history
+specs/073-residual-consolidation/bin/a2_3_python_oracle.py	e79ce7d88055a688e828e926d2d3c4685b51a6f0edf587cd0dadd4ef41a94104	073-residual-consolidation	073-A2.3 差异逐件判断用：以当前工作树 Python 转换器为 oracle，		history
 specs/073-residual-consolidation/bin/a2_3c_audit_all.py	4bedfbc270798bd5be101243be0b1487d4bb44966849c44d3ae03e16d6b0df7c	073-residual-consolidation	073 既有补丁逐条复核：补丁池 4 条、notes 链接、有序列表，回 HTML／en 双侧取证。	2026-12-13	history
 specs/073-residual-consolidation/bin/a2_3c_audit_esc.py	8a460bb0016ccb3d70b8eaee44ee07cd25f71470dc3c7ad1292be7d7464fd765	073-residual-consolidation	073-A2.3c 逐条复核：en 中每处 `\<…\>` 回到上游 HTML 核对同文实体。	2026-12-13	history
 specs/073-residual-consolidation/bin/a2_3c_precheck.py	54f252eab6b4055ed962530ad8ea1916b4cc9e51729f31bcdf57ab61ab57efee	073-residual-consolidation	073-A2.3c 写前前置门：42 个主 slug 的 dry-run 与盘面比对。	2026-12-13	history

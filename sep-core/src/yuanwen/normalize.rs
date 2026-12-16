@@ -69,6 +69,101 @@ fn fence_flags(lines: &[String]) -> Vec<bool> {
     out
 }
 
+/// 归一后的特殊表格是单行原始 HTML（`<table>…</table>`，可带 `> ` 块引用前缀）。
+/// Markdown 规则不进入 HTML 块：避免在属性／文本里插入反斜杠、包裹裸链或改写 `@`。
+fn is_html_table_line(line: &str) -> bool {
+    let mut s = line.trim_start();
+    loop {
+        let t = s.trim_start();
+        if let Some(rest) = t.strip_prefix('>') {
+            s = rest;
+            continue;
+        }
+        return t.get(..6).is_some_and(|h| h.eq_ignore_ascii_case("<table"));
+    }
+}
+
+/// 数学跨度（字节区间）：`$$…$$`、`$…$`（`\$` 转义不闭合）、`\(…\)`、`\[…\]`。
+/// 归一化层不改写数学，所有插入反斜杠 / 包裹裸链 / 转义 @ 的规则都须跳过这些区间。
+fn math_ranges(s: &str) -> Vec<(usize, usize)> {
+    let b = s.as_bytes();
+    let mut out: Vec<(usize, usize)> = Vec::new();
+    let mut i = 0usize;
+    while i < b.len() {
+        if b[i] == b'\\' {
+            if i + 1 < b.len() && (b[i + 1] == b'(' || b[i + 1] == b'[') {
+                let close = if b[i + 1] == b'(' { b')' } else { b']' };
+                let mut j = i + 2;
+                while j + 1 < b.len() && !(b[j] == b'\\' && b[j + 1] == close) {
+                    j += 1;
+                }
+                if j + 1 < b.len() && b[j] == b'\\' && b[j + 1] == close {
+                    out.push((i, j + 2));
+                    i = j + 2;
+                    continue;
+                }
+            }
+            i += if i + 1 < b.len() { 2 } else { 1 };
+            continue;
+        }
+        if b[i] == b'$' {
+            let mut m = 1usize;
+            while i + m < b.len() && b[i + m] == b'$' {
+                m += 1;
+            }
+            let mut j = i + m;
+            let mut found = None;
+            while j < b.len() {
+                if b[j] == b'\\' {
+                    j += 2;
+                    continue;
+                }
+                if b[j] == b'$' {
+                    let mut k = j;
+                    while k < b.len() && b[k] == b'$' {
+                        k += 1;
+                    }
+                    if k - j == m {
+                        found = Some(k);
+                        break;
+                    }
+                    j = k;
+                    continue;
+                }
+                j += 1;
+            }
+            if let Some(end) = found {
+                out.push((i, end));
+                i = end;
+                continue;
+            }
+            i += m;
+            continue;
+        }
+        i += 1;
+    }
+    out
+}
+
+fn stash_math_spans(line: &str, store: &mut Vec<String>) -> String {
+    let ranges = math_ranges(line);
+    if ranges.is_empty() {
+        return line.to_string();
+    }
+    let mut out = String::with_capacity(line.len() + ranges.len() * 4);
+    let mut last = 0usize;
+    for (start, end) in ranges {
+        out.push_str(&line[last..start]);
+        store.push(line[start..end].to_string());
+        out.push(STASH_OPEN);
+        out.push_str(&(store.len() - 1).to_string());
+        out.push(STASH_CLOSE);
+        last = end;
+    }
+    out.push_str(&line[last..]);
+    out
+}
+
 fn strip_trailing_spaces(lines: &mut [String], fences: &[bool]) {
     for (i, line) in lines.iter_mut().enumerate() {
         if !fences[i] {
@@ -152,12 +247,13 @@ fn normalize_link_labels(lines: &mut [String], fences: &[bool]) {
 const STASH_OPEN: char = '\x18';
 const STASH_CLOSE: char = '\x19';
 
-/// 暂存不应被裸 URL 规则触碰的片段：行内代码、HTML 标签（含既有自动链接）、
-/// 链接目标与引用定义 URL。返回（替换后的文本，暂存表）。
+/// 暂存不应被裸 URL 规则触碰的片段：引用定义 URL、数学跨度、行内代码、
+/// HTML 标签（含既有自动链接）与链接目标。返回（替换后的文本，暂存表）。
 fn stash_protected_spans(line: &str) -> (String, Vec<String>) {
     let mut store: Vec<String> = Vec::new();
-    let mut s = REF_DEST_RE
-        .replace_all(line, |caps: &regex::Captures| {
+    let mut s = stash_math_spans(line, &mut store);
+    s = REF_DEST_RE
+        .replace_all(&s, |caps: &regex::Captures| {
             store.push(caps.get(2).unwrap().as_str().to_string());
             format!(
                 "{}{}{}{}",
@@ -188,8 +284,20 @@ fn stash_protected_spans(line: &str) -> (String, Vec<String>) {
 }
 
 fn restore_spans(mut s: String, store: &[String]) -> String {
-    for (idx, v) in store.iter().enumerate() {
-        s = s.replace(&format!("{STASH_OPEN}{idx}{STASH_CLOSE}"), v);
+    // 暂存值本身可含更早的占位（如链接目标先暂存后再被外层规则整段暂存），
+    // 由前向后单轮替换可能把早先已替换出的占位留在结果里：循环到不动点。
+    for _ in 0..=store.len() {
+        let mut changed = false;
+        for (idx, v) in store.iter().enumerate() {
+            let marker = format!("{STASH_OPEN}{idx}{STASH_CLOSE}");
+            if s.contains(&marker) {
+                s = s.replace(&marker, v);
+                changed = true;
+            }
+        }
+        if !changed {
+            break;
+        }
     }
     s
 }
@@ -272,7 +380,7 @@ fn bracket_spans(s: &str) -> Vec<(usize, usize)> {
 
 fn normalize_bare_urls(lines: &mut [String], fences: &[bool]) {
     for (i, line) in lines.iter_mut().enumerate() {
-        if fences[i] {
+        if fences[i] || is_html_table_line(line) {
             continue;
         }
         let (stashed, store) = stash_protected_spans(line);
@@ -285,7 +393,10 @@ fn normalize_bare_urls(lines: &mut [String], fences: &[bool]) {
         let s = BARE_URL_RE
             .replace_all(&s, |caps: &regex::Captures| {
                 let m = caps.get(0).unwrap();
-                if spans.iter().any(|(a, b)| m.start() >= *a && m.end() <= *b) {
+                // 链接文字 `[https://…](…)` 与方括号内裸地址：起点落在括号跨度内即视为
+                // 受保护（旧判据要求 URL 整段落在 `[…]` 内，`[url](dest)` 的匹配会越过 `]`
+                // 而被误包成 `<url](dest)>`，破坏链接）。
+                if spans.iter().any(|(a, b)| m.start() < *b && m.end() > *a) {
                     return m.as_str().to_string();
                 }
                 let url = m.as_str().trim_end_matches([',', ';', ':']);
@@ -340,7 +451,7 @@ fn escape_undefined_refs(lines: &mut [String], fences: &[bool]) {
         }
     }
     for (i, line) in lines.iter_mut().enumerate() {
-        if fences[i] || !line.contains('[') {
+        if fences[i] || !line.contains('[') || is_html_table_line(line) {
             continue;
         }
         let (stashed, store) = stash_protected_spans(line);
@@ -378,7 +489,7 @@ fn escape_undefined_refs(lines: &mut [String], fences: &[bool]) {
 
 fn escape_literal_underscores(lines: &mut [String], fences: &[bool]) {
     for (li, line) in lines.iter_mut().enumerate() {
-        if fences[li] || !line.contains('_') {
+        if fences[li] || !line.contains('_') || is_html_table_line(line) {
             continue;
         }
         let chars: Vec<char> = line.chars().collect();
@@ -469,10 +580,13 @@ fn escape_literal_underscores(lines: &mut [String], fences: &[bool]) {
 /// 不是代码，转义反引号以保留字面（MD038）。
 fn escape_quote_backticks(lines: &mut [String], fences: &[bool]) {
     for (i, line) in lines.iter_mut().enumerate() {
-        if fences[i] || !line.contains('`') {
+        if fences[i] || !line.contains('`') || is_html_table_line(line) {
             continue;
         }
-        let chars: Vec<char> = line.chars().collect();
+        // 数学内反引号是 TeX 字符（如 `$R`y$`），不按引号转义。
+        let mut mstore: Vec<String> = Vec::new();
+        let stashed = stash_math_spans(line, &mut mstore);
+        let chars: Vec<char> = stashed.chars().collect();
         let mut out = String::with_capacity(line.len() + 4);
         let mut k = 0usize;
         while k < chars.len() {
@@ -503,7 +617,7 @@ fn escape_quote_backticks(lines: &mut [String], fences: &[bool]) {
             }
             k = end + 1;
         }
-        *line = out;
+        *line = restore_spans(out, &mstore);
     }
 }
 
@@ -1202,5 +1316,47 @@ mod tests {
             "note [available on line: www.example.org]"
         );
         assert_eq!(normalize_markdown("see www.example.org"), "see <www.example.org>");
+    }
+
+    #[test]
+    fn bare_url_in_link_label_untouched() {
+        // 链接文字本身是裸 URL（`<a href=URL>URL</a>` 转换产物）不得再包 `<…>`。
+        let link = "[https://example.org/x](https://example.org/x)";
+        assert_eq!(normalize_markdown(link), link);
+        assert_eq!(
+            normalize_markdown("[http://a.example/f](https://web.archive.org/x)"),
+            "[http://a.example/f](https://web.archive.org/x)"
+        );
+        assert_eq!(
+            normalize_markdown("see https://example.org/x"),
+            "see <https://example.org/x>"
+        );
+    }
+
+    #[test]
+    fn normalize_keeps_math_and_html_table_untouched() {
+        // 数学内的 `[`、反引号、`@` 不得触发引用／引号／@ 转义。
+        assert_eq!(normalize_markdown("$(a)[b]$"), "$(a)[b]$");
+        assert_eq!(normalize_markdown("$$ (a+|b)[c] $$"), "$$ (a+|b)[c] $$");
+        assert_eq!(normalize_markdown("$ R`y $"), "$ R`y $");
+        assert_eq!(normalize_markdown("$w_@$"), "$w_@$");
+        assert_eq!(normalize_markdown("$\\mathtt{@_a p}$"), "$\\mathtt{@_a p}$");
+        // 原始 HTML 表格行（归一后单行）整行不改写。
+        let html = "<table> <tr> <td>P(H)[<b>LR</b>(H, E) - 1]</td> <td>$w_@$</td> <td>\\\\(x\\\\)</td> </tr> </table>";
+        assert_eq!(normalize_markdown(html), html);
+    }
+
+    #[test]
+    fn url_label_in_footnote_line_untouched() {
+        let line = "* Andrew, A., 2022, “Genotype/Phenotype”, URL = [https://plato.stanford.edu/archives/fall2026/entries/genotype-phenotype/](../g/genotype-phenotype.md).";
+        assert_eq!(normalize_markdown(line), line);
+    }
+
+    #[test]
+    fn footnote_definition_leading_math_keeps_brackets() {
+        // 脚注定义首 token 为数学时，`REF_DEST_RE` 不得先截断数学跨度。
+        let line = "[^note-21]: $\\textrm{Trans}(\\varphi )[u]$ is defined by induction.";
+        assert_eq!(normalize_markdown(line), line);
+        assert_eq!(normalize_markdown("[^x]: $a$ b"), "[^x]: $a$ b");
     }
 }
