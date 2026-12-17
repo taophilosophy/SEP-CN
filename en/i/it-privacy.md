@@ -228,7 +228,7 @@ Within the relation between privacy and information technology, we thus see that
 * Gellman, R., 2014, “[Fair information practices: a basic history](http://bobgellman.com/rg-docs/rg-FIPShistory.pdf),”, Version 2.12, August 3, 2014, online manuscript.
 * Germain, R., 2023, “[Google Says It’ll Scrape Everything You Post Online for AI](https://gizmodo.com/google-says-itll-scrape-everything-you-post-online-for-1850601486)”, Gizmodo.
 * Inan, H. A., Ramadan, O., Wutschitz, L., Jones, D., Rühle, V., Withers, J., & Sim, R., 2021, “[Training data leakage analysis in language models](https://arxiv.org/abs/2101.05405)”, arXiv.org
-* Nakamoto, S., [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf), <www.bitcoin.org.>
+* Nakamoto, S., [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf), <www.bitcoin.org>.
 * [Neuralink](https://neuralink.com/).
 * [OpenAI, ChatGPT](https://chat.openai.com/).
 * PCI DSS (= Payment Card Industry Data Security Standard), v3.2 (2018), [PCI DSS related documents](https://www.pcisecuritystandards.org/document_library), PCI Security Standards Council, LLC.

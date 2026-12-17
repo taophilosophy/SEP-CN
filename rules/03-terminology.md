@@ -101,7 +101,7 @@
 <!-- d3-collision-cases:start -->
 ## 撞形判例表（073-D3）
 
-四出口：**豁免**（同概念异语）／**改定**（一方译法确错）／**处置**（同形异义，按语境分列）／**残余并键**（同概念重复登记，formerId 留痕）。27 组逐组规范句与成员键见 `specs/073-residual-consolidation/results/d3-cases.md`（机器核对 `bin/d7_check.py`）；改判须同步本指针与表文件。
+四出口：**豁免**（同概念异语）／**改定**（一方译法确错）／**处置**（同形异义，按语境分列）／**残余并键**（同概念重复登记，formerId 留痕）。27 组逐组规范句与成员键见 `specs/073-residual-consolidation/results/d3-cases.md`（机器核对 `sep-core/tests/d7_closure.rs`，073-A3.6 自 `bin/d7_check.py` 迁移）；改判须同步本指针与表文件。
 
 <!-- d3-collision-cases:end -->
 

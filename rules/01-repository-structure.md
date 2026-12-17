@@ -65,7 +65,7 @@
 
 ## 根目录白名单（ADR-0023）
 
-根目录是**可枚举的契约面**：只允许登记在 `tools/check_junk.py` 的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/` 等）与构建壳历史豁免。
+根目录是**可枚举的契约面**：只允许登记在 Rust `checks::junk`（`sep check junk`）的 `ROOT_ALLOW` 中的条目，四类——工具链配置（`.github/`、`.specify/`、`.zcode/` 与点文件）、顶层叙事文档（`README.md` 等访客文档）、结构目录（`zh/`、`html/`、`en/`、`rules/`、`specs/`、`tools/`、`tasks/`、`baseline/` 等）与构建壳历史豁免。
 
 * **新增根级条目须走 ADR**（`rules/adr/`），同时在 `ROOT_ALLOW` 登记说明；不登记即门禁红灯。
 * **散件归置唯一路径**：本地会话草稿 → `script/`；运行态与临时文件（含 `*.tmp`）→ `state/`；批次工件与入库凭证 → `specs/<NNN>-*/bin|results/`。根目录不放中间产物、一次性脚本、抓取快照、提示词工作台。

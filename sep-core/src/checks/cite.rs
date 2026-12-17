@@ -213,7 +213,12 @@ fn para_layout(text: &str) -> Vec<ParaInfo> {
         }
         if !in_fence && line.trim_start().starts_with('#') {
             if in_para {
-                out.push(ParaInfo { heading, ordinal, start, end: ln - 1 });
+                out.push(ParaInfo {
+                    heading,
+                    ordinal,
+                    start,
+                    end: ln - 1,
+                });
                 in_para = false;
             }
             heading += 1;
@@ -222,7 +227,12 @@ fn para_layout(text: &str) -> Vec<ParaInfo> {
         }
         if line.trim().is_empty() {
             if in_para {
-                out.push(ParaInfo { heading, ordinal, start, end: ln - 1 });
+                out.push(ParaInfo {
+                    heading,
+                    ordinal,
+                    start,
+                    end: ln - 1,
+                });
                 in_para = false;
                 ordinal += 1;
             }
@@ -234,7 +244,12 @@ fn para_layout(text: &str) -> Vec<ParaInfo> {
         }
     }
     if in_para {
-        out.push(ParaInfo { heading, ordinal, start, end: last });
+        out.push(ParaInfo {
+            heading,
+            ordinal,
+            start,
+            end: last,
+        });
     }
     out
 }
@@ -274,10 +289,7 @@ fn anchor_candidates(root: &Path, zh_path: &Path, items: &[Item]) -> Vec<(usize,
         let Some(ze) = zmap.iter().find(|e| e.start <= line && line <= e.end) else {
             continue;
         };
-        if let Some(ee) = emap
-            .iter()
-            .find(|e| e.heading == ze.heading && e.ordinal == ze.ordinal)
-        {
+        if let Some(ee) = emap.iter().find(|e| e.heading == ze.heading && e.ordinal == ze.ordinal) {
             out.push((i, format!("{en_rel}#L{}", ee.start)));
         }
     }

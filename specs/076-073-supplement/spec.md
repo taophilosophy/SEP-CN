@@ -77,7 +77,7 @@
 
 详见 `results/parallelism-completeness-2026-12-04.md`。摘要：
 
-- **并行宽度**：A 完成后，B／C／D／E／G1／H／I 七条线可同时读取与起草；但 TBX 写面只有一条（B／D／E／I 串行），`sep-core` 写面一条（A2／A3／A4 串行），`SUMMARY`／`recheck.py` 写面一条（H 与 A3.4 串行）。
+- **并行宽度**：A 完成后，B／C／D／E／G1／H／I 七条线可同时读取与起草；但 TBX 写面只有一条（B／D／E／I 串行），`sep-core` 写面一条（A2／A3／A4 串行），`SUMMARY` 与 `sep check toc-titles` 复算面（原 `recheck.py`，已迁 Rust）写面一条（H 与 A3.4 串行）。
 - **关键路径**：A1→A2.7→A0→I0→27 波→I28／I34→Z4／Z5→Z7→Z8。
 - **零前置**：A1、A2.1、A4.1、A5.1 可立即起；A3 等 A2；B–H 等各自 A 子项；I 等 A0；Z 等全部。
 - **依赖闭合**：无循环依赖；所有组最终汇入 Z；Z 内部串行。
@@ -107,7 +107,7 @@
 - **H**（P11）：H1 可立即起（ADR）；H2／H3 可并行；H4 待 A3.4 与索引。
 - **A3**（测试／删 Python／CI）：A2 后串行；A3.4 是 H4／Z1 的前置。
 
-**并行安全线**：TBX 写锁一条、`sep-core` 写锁一条、`SUMMARY`／`recheck.py` 写锁一条；同树串行提交；不调用子代理。
+**并行安全线**：TBX 写锁一条、`sep-core` 写锁一条、`SUMMARY` 与 `sep check toc-titles`（原 `recheck.py`，已迁 Rust）写锁一条；同树串行提交；不调用子代理。
 
 ### 3.3 最后收尾（P14，Z 组串行）
 

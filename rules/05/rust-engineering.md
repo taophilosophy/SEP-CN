@@ -68,7 +68,7 @@
 **R8.1** 脚本分四层：Tier A＝`rules/05/tools.md` 登记的非废弃长期工具；Tier B＝CI 直接调用脚本；Tier C＝`specs/**/bin` 一次性战役脚本；Tier D＝`script/` 本地草稿。
 **R8.2** Tier A＋B 应全部由 `sep` 承担；Tier C 应分类留档，仍被文档调用者升 Tier B；Tier D 不应迁移，按清理策略处置。
 **R8.3** 每件迁移应以 Python 为 oracle 做逐字节／逐字段 parity，过 ≥3 件试金石，补 Rust 单测，删 Python，更新 `rules/05/tools.md` 与 `tool-inventory.json`。
-**R8.4** 目标态 `git ls-files 'tools/*.py'` 应为空；原 `unittest` 子进程门不应作为门禁（已随 ADR-0126 移除，代以 `sep check python-zero`）；`pyproject.toml`／`uv.lock`／`tools/__init__.py` 应退役（前二者已删）。
+**R8.4** 目标态 `git ls-files 'tools/*.py'` 应为空；原 `unittest` 子进程门不应作为门禁（已随 ADR-0126 移除，代以 `sep check python-zero`）；禁止新增 Python 脚本——`tools/**/*.py` 出现即红、`specs/**/*.py` 必须 ⊆ 冻结清单、活跃文档不得出现 Python 调用；`pyproject.toml`／`uv.lock`／`tools/__init__.py` 应退役（前二者已删）。
 - owner：§8；判定器：`git ls-files 'tools/*.py'`、`sep check --list-gates`、`results/tool-inventory.json`；偏离出口：ADR。
 
 ## 9 标准对标

@@ -518,7 +518,7 @@ Many thanks to David Chalmers, Lloyd Humberstone, Frank Jackson, Robert Stalnake
 
 [^byrne-1999]: Byrne, A., 1999, “Cosmic Hermeneutics”, *Philosophical Perspectives*, 13: 347–384.
 
-[^byrne-2001]: –––, 2001, “Chalmers on Epistemic Content”, *SOFIA conference on Metaphysics of Mind*: URL $= \lt$<http://web.mit.edu/abyrne/www/Epistemic.pdf$\gt$.>
+[^byrne-2001]: –––, 2001, “Chalmers on Epistemic Content”, *SOFIA conference on Metaphysics of Mind*: URL $= \lt$<http://web.mit.edu/abyrne/www/Epistemic.pdf>$\gt$.
 
 [^byrne-2006]: Byrne, A. and J. Pryor, 2006, “Bad Intensions”, in *Two-Dimensional Semantics: Foundations and Applications*, M. Garcia-Carpintero and J. Macia (eds.), Oxford: Oxford University Press, pp. 38–54.
 
@@ -772,7 +772,7 @@ Many thanks to David Chalmers, Lloyd Humberstone, Frank Jackson, Robert Stalnake
 
 [^soames-2005]: Soames, S., 2005, *Reference and Description: The Case against Two-Dimensionalism*, Princeton: Princeton University Press.
 
-[^soames-2006a]: –––, 2006a, “Reply to Critics of *Reference and Description*”, *Central Division Meetings of the American Philosophical Association*: URL $= \lt$<http://www-rcf.usc.edu/${\sim}$soames/replies/Rep_Chicago.pdf$\gt$.>
+[^soames-2006a]: –––, 2006a, “Reply to Critics of *Reference and Description*”, *Central Division Meetings of the American Philosophical Association*: URL $= \lt$<http://www-rcf.usc.edu/>${\sim}$soames/replies/Rep_Chicago.pdf$\gt$.
 
 [^soames-2006b]: –––, 2006b, “Understanding Assertion”, in *Content and Modality: Themes from the Philosophy of Robert Stalnaker*, J. Thomson and A. Byrne (eds.), Oxford: Clarendon Press, pp. 222–250.
 

@@ -576,9 +576,18 @@ mod tests {
     #[test]
     fn m4_unit_only_not_codes() {
         let m = scan_text("面积 5 m2，代号 AC2 与图 fig2 和 A2 标签。", "demo", &tables());
-        let m4: Vec<String> = m.issues.iter().filter(|i| i.rule == "M-4").map(|i| i.detail.clone()).collect();
+        let m4: Vec<String> = m
+            .issues
+            .iter()
+            .filter(|i| i.rule == "M-4")
+            .map(|i| i.detail.clone())
+            .collect();
         assert!(m4.iter().any(|d| d.contains("m2")), "{m4:?}");
-        assert!(!m4.iter().any(|d| d.contains("AC2") || d.contains("fig2") || d.contains("A2")), "{m4:?}");
+        assert!(
+            !m4.iter()
+                .any(|d| d.contains("AC2") || d.contains("fig2") || d.contains("A2")),
+            "{m4:?}"
+        );
     }
 
     #[test]
@@ -590,7 +599,11 @@ mod tests {
 
     #[test]
     fn page_citation_ranges_not_mixed_with_value_ranges() {
-        let m = scan_text("见（Gaut 2010: 60–97）与（第 240–241 页）；生卒 1929—2026，数值 0—50。", "demo", &tables());
+        let m = scan_text(
+            "见（Gaut 2010: 60–97）与（第 240–241 页）；生卒 1929—2026，数值 0—50。",
+            "demo",
+            &tables(),
+        );
         assert!(!m.issues.iter().any(|i| i.rule == "M-6"), "{:?}", m.issues);
     }
 

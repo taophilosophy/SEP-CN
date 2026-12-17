@@ -1,6 +1,6 @@
 # q1 引文台账（060 只读镜像）
 
-> 自动生成，勿手改。正本：`baseline/citations/citations.json`（SHA-256 前 16：`d20117a3fa249aa0`）。生成器：`specs/073-residual-consolidation/bin/citations_ledger.py mirror`。
+> 自动生成，勿手改。正本：`baseline/citations/citations.json`（SHA-256 前 16：`1dfaa3e728b2e534`）。生成器：`sep audit citations mirror`。
 > 口径：071-T056／q1-cite；扫描复刻 2026-11-25 07:17 前 `nonlatin_scan.py` 的判定（每个提示词去重计 1 次），314 条基线可复现。
 
 ## 汇总

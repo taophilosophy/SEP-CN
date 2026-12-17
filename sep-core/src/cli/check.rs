@@ -376,6 +376,23 @@ pub enum AuditCommand {
         #[arg(long)]
         all: bool,
     },
+    /// Q 层引文台账管理（073-A3.6 自 citations_ledger.py 迁移）
+    Citations {
+        #[command(subcommand)]
+        command: CitationsCommand,
+    },
+}
+
+#[derive(Debug, Subcommand)]
+pub enum CitationsCommand {
+    /// 只读扫描并输出摘要
+    Scan,
+    /// 生成／更新正本（已有条目只刷新自动字段，保留人工字段）
+    Build,
+    /// 从正本生成 060 只读镜像
+    Mirror,
+    /// 校验字段、hash、枚举、count 与镜像 SHA
+    Check,
 }
 
 fn audit_paths(all: bool, paths: &[String]) -> Option<Vec<String>> {
@@ -671,6 +688,12 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
             ) => crate::checks::register::run(root, audit_paths(all, &paths).as_deref(), init, gate, out.as_deref()),
             (None, Some(AuditCommand::Baseline { slugs })) => crate::checks::baseline_audit::run(root, &slugs),
             (None, Some(AuditCommand::Biblio { slugs, all })) => crate::checks::biblio::run(root, &slugs, all),
+            (None, Some(AuditCommand::Citations { command })) => match command {
+                CitationsCommand::Scan => crate::checks::citations_ledger::run_scan(root),
+                CitationsCommand::Build => crate::checks::citations_ledger::run_build(root),
+                CitationsCommand::Mirror => crate::checks::citations_ledger::run_mirror(root),
+                CitationsCommand::Check => crate::checks::citations_ledger::run_check(root),
+            },
             (None, None) => Envelope::new("audit", EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少审计子命令或 --axis")]),
         },
@@ -721,6 +744,42 @@ mod tests {
         let env = run(&["termbase", "check", "--inventory"], &root);
         assert_eq!(env.command, "internal");
         assert!(env.errors.iter().any(|e| e.code == "E_DOMAIN"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn citations_subcommands_dispatch() {
+        let root = empty_root("citations");
+        let env = run(&["audit", "citations", "scan"], &root);
+        assert_eq!(env.command, "audit.citations.scan");
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["files"].as_u64(), Some(0));
+        assert_eq!(env.data["rows"].as_u64(), Some(0));
+
+        let env = run(&["audit", "citations", "check"], &root);
+        assert_eq!(env.command, "audit.citations.check");
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(
+            env.data["problems"],
+            serde_json::json!(["缺少正本 baseline/citations/citations.json", "缺 060 镜像"])
+        );
+
+        let env = run(&["audit", "citations", "build"], &root);
+        assert_eq!(env.command, "audit.citations.build");
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert!(root.join("baseline/citations/citations.json").exists());
+
+        let env = run(&["audit", "citations", "mirror"], &root);
+        assert_eq!(env.command, "audit.citations.mirror");
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert!(
+            root.join("specs/060-six-axis-quality-gates/results/q1-cite-ledger.md")
+                .exists()
+        );
+
+        let env = run(&["audit", "citations", "check"], &root);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["count"].as_u64(), Some(0));
         std::fs::remove_dir_all(&root).ok();
     }
 }

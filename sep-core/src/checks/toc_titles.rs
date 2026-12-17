@@ -19,7 +19,8 @@ static P3_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\S ——见").unw
 static P5_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"——见.*?： ").unwrap());
 static P6_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\* \\\*[A-Za-z]").unwrap());
 static P7_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#{1,6} ").unwrap());
-static P12_HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^#{1,6} .*[0-9][\u{2013}\u{2014}\u{2015}][0-9]").unwrap());
+static P12_HEAD_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"^#{1,6} .*[0-9][\u{2013}\u{2014}\u{2015}][0-9]").unwrap());
 static AUTHOR_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\* \[(.*)\]\([^)]*\)\s*$").unwrap());
 static AUTHOR_SEP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\band\b|&|;|,|，|；").unwrap());
 static FRAG_LEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[）)》)\s]+").unwrap());
@@ -161,7 +162,11 @@ fn compute(root: &Path) -> Result<Value, String> {
     let count_in = |text: &str, token: &str| text.matches(token).count();
 
     // P1/P2：字符层，全两文件
-    let p1: usize = summary.iter().chain(mulu.iter()).map(|l| l.matches('\u{2027}').count()).sum();
+    let p1: usize = summary
+        .iter()
+        .chain(mulu.iter())
+        .map(|l| l.matches('\u{2027}').count())
+        .sum();
     let p2: usize = summary
         .iter()
         .chain(mulu.iter())
@@ -206,17 +211,20 @@ fn compute(root: &Path) -> Result<Value, String> {
     );
     res.insert(
         "P7_mulu_en_dash_heading".into(),
-        json!(mulu
-            .iter()
-            .filter(|l| P7_RE.is_match(l) && (l.contains('\u{2013}') || l.contains('\u{2015}')))
-            .count()),
+        json!(
+            mulu.iter()
+                .filter(|l| P7_RE.is_match(l) && (l.contains('\u{2013}') || l.contains('\u{2015}')))
+                .count()
+        ),
     );
     res.insert(
         "P8_alias_missing_zh_link".into(),
-        json!(alias_lines
-            .iter()
-            .filter(|(_, _, l)| !l.contains("——见") && !l.contains("：见"))
-            .count()),
+        json!(
+            alias_lines
+                .iter()
+                .filter(|(_, _, l)| !l.contains("——见") && !l.contains("：见"))
+                .count()
+        ),
     );
 
     res.insert("N_lines_SUMMARY".into(), json!(summary.len()));
@@ -259,9 +267,7 @@ fn compute(root: &Path) -> Result<Value, String> {
                     if a_bad.len() < 10 {
                         a_bad.push(json!({"file": fname, "line": lineno, "frag": frag}));
                     }
-                    if !full.contains(&nr) && !up_rights.contains(&nr) && !variants.contains(&nf)
-                        && b_bad.len() < 10
-                    {
+                    if !full.contains(&nr) && !up_rights.contains(&nr) && !variants.contains(&nf) && b_bad.len() < 10 {
                         b_bad.push(json!({"file": fname, "line": lineno, "frag": frag}));
                     }
                 }
@@ -346,11 +352,12 @@ pub fn run(root: &Path) -> Envelope {
     let data = match compute(root) {
         Ok(v) => v,
         Err(err) => {
-            return Envelope::new("check.toc-titles", 2)
-                .with_errors(vec![crate::Diagnostic::error("E_INPUT", err)]);
+            return Envelope::new("check.toc-titles", 2).with_errors(vec![crate::Diagnostic::error("E_INPUT", err)]);
         }
     };
-    let ok = zero_keys().iter().all(|k| data.get(*k).and_then(Value::as_u64) == Some(0));
+    let ok = zero_keys()
+        .iter()
+        .all(|k| data.get(*k).and_then(Value::as_u64) == Some(0));
     let code = if ok { EXIT_OK } else { EXIT_VIOLATION };
     Envelope::new("check.toc-titles", code).with_data(data)
 }
@@ -437,7 +444,11 @@ mod tests {
         write(&root, "baseline/p11-variants.tsv", "path\tnote\nKnown Frag\tx\n");
         let env = run(&root);
         assert_eq!(env.exit_code, EXIT_VIOLATION);
-        assert!(env.data["P11a_upstream_or_title"].as_u64().unwrap() >= 1, "{}", env.data);
+        assert!(
+            env.data["P11a_upstream_or_title"].as_u64().unwrap() >= 1,
+            "{}",
+            env.data
+        );
         assert!(env.data["P11b_orphan_left"].as_u64().unwrap() >= 1, "{}", env.data);
         let _ = fs::remove_dir_all(&root);
     }
@@ -445,11 +456,7 @@ mod tests {
     #[test]
     fn p13_author_separator_detected() {
         let root = tmp("p13");
-        fixture(
-            &root,
-            "# T\n\n* [Alpha Beta (A, B)](a/alpha.md)\n",
-            "# T\n\n## A\n",
-        );
+        fixture(&root, "# T\n\n* [Alpha Beta (A, B)](a/alpha.md)\n", "# T\n\n## A\n");
         let env = run(&root);
         assert_eq!(env.exit_code, EXIT_VIOLATION);
         assert_eq!(env.data["P13_author_separator"], 1, "{}", env.data);

@@ -277,7 +277,7 @@ Menn (2013: 144–147)[^menn-2013] highlights the points that Avicenna and Arist
 
 [^mabdaʾ-1984]: *K. al-Mabdaʾ wa al-Maʿād*, A. Nūrānī, Muʾassasa Matalʿat Daneshga Mc Gīl, Tehran 1342h/1984.
 
-[^livre-2002]: *Livre de la Genèse et du Retour*, Traduction française intégrale par Y. Michot, Oxford 2002. <http://www.muslimphilosophy.com/sina/works/AN195.pdf.>
+[^livre-2002]: *Livre de la Genèse et du Retour*, Traduction française intégrale par Y. Michot, Oxford 2002. <http://www.muslimphilosophy.com/sina/works/AN195.pdf>.
 
 [^le-1955]: [*Science*] *Le livre de Science: I (Logique, Métaphysique), II (Science naturelle, Mathématiques)*, trad. par M. Achena et H. Massé, Paris: Les Belles Lettres, 1955–1958 [2. éd. revue et corrigée 1986].
 

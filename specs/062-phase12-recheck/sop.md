@@ -2,6 +2,8 @@
 
 两类阶段的固定作业。命令可照抄复跑；退出码 0 为全绿。
 
+> **2026-12-17 073-A3.6 迁移注记**：阶段 1.1／1.2 已全线切 Rust `sep`；下文出现的 `phase11.py`／`phase12.py` 及 `bin/*.py` 作为历史脚本名保留在流程说明中，不再作可执行命令（036/A3.7 冻结清单）。
+
 > 九步与 stages 子节的映射见 specs/063 §1.6。
 
 ## 阶段 1.1 — 目录抓取与四方互转
@@ -13,20 +15,26 @@
 **一键**：
 
 ```bash
-python specs/062-phase12-recheck/bin/phase11.py            # 联网抓目录 + 全链复核
-python specs/062-phase12-recheck/bin/phase11.py --offline  # 不联网，用最新钉存重放
+# 联网抓目录 + 全链复核（Rust，原 phase11.py 已冻结）
+sep fetch catalog && sep catalog summary-report && sep fetch drift --latest \
+  && sep catalog rebuild && sep check catalog-network --gate \
+  && sep check gen-en-summary --check && sep check mulu && sep catalog snapshot
+# 不联网，用最新钉存重放
+sep catalog summary-report && sep fetch drift --latest \
+  && sep catalog rebuild && sep check catalog-network --gate \
+  && sep check gen-en-summary --check && sep check mulu && sep catalog snapshot
 ```
 
 内部顺序固定：
 
-1. `tools/fetch_catalog.py`：落 `en/_catalog/<ts>-contents.html`，重建 `baseline/catalog.json`（含各条目的 `bundle`：包内文件名与 sha256），输出 added／removed／renamed／alias_changed／bundle_changed。
-2. `tools/summary_sync.py report`：裁决表（add／remove／mapped）。
-3. `tools/catalog_drift.py --latest`：四方差集（10 项＋挂起集）＋“目录条目 ↔ bundle ↔ 盘面”三向差集（次级页增删在此可见）。
-4. `tools/rebuild_catalog.py --check`：目录域 B3.2 装配 sha 全等。
-5. `tools/check_catalog_network.py --gate`：G1–G5 五向重放。
-6. `tools/gen_en_summary.py --check`：英文 TOC 镜像最新。
-7. `tools/check_mulu_s.py`：mu-lu-s 六项（空节硬拦）。
-8. `tools/sync_official_snapshot.py --check`：官方快照三处一致。
+1. `sep fetch catalog`：落 `en/_catalog/<ts>-contents.html`，重建 `baseline/catalog.json`（含各条目的 `bundle`：包内文件名与 sha256），输出 added／removed／renamed／alias_changed／bundle_changed。
+2. `sep catalog summary-report`：裁决表（add／remove／mapped）。
+3. `sep fetch drift --latest`：四方差集（10 项＋挂起集）＋“目录条目 ↔ bundle ↔ 盘面”三向差集（次级页增删在此可见）。
+4. `sep catalog rebuild`：目录域 B3.2 装配 sha 全等。
+5. `sep check catalog-network --gate`：G1–G5 五向重放。
+6. `sep check gen-en-summary --check`：英文 TOC 镜像最新。
+7. `sep check mulu`：mu-lu-s 六项（空节硬拦）。
+8. `sep catalog snapshot`：官方快照三处一致。
 
 **通过判据**：四差集为空（或逐条解释并建账）；G1–G5 全绿；装配 sha 全等；mulu 0 硬错；`bundle_changed` 逐条有出口（上游增删／本地残件／账外补登）。**漂移处置**：ADD／REMOVE／RENAME 走 `summary_sync` → 人工裁定 → `apply-*` → 重建池 → 复跑 G1–G5；次级页增删按 ADR-0112 决策 5 处理，不改词条号。
 
@@ -37,9 +45,10 @@ python specs/062-phase12-recheck/bin/phase11.py --offline  # 不联网，用最�
 **一键**：
 
 ```bash
-python specs/062-phase12-recheck/bin/phase12.py --fetch --config A
-python specs/062-phase12-recheck/bin/phase12.py --no-fetch          # 只复核出报告
-# 可选：--no-convert / --limit N / --only slug...
+sep phase12 --fetch --config A
+sep phase12 --no-fetch          # 只复核出报告
+# 可选：--no-convert / --limit N / --only slug... / --rebuild-b3
+# 原命令 python specs/062-phase12-recheck/bin/phase12.py 已随 073-A3.6 迁 Rust
 ```
 
 流程：

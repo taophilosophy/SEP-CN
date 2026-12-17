@@ -57,8 +57,8 @@ Philosophy of mathematics, especially 19th century geometry
 * *Philosophy of Geometry from Riemann to Poincaré.* Dordrecht: D. Reidel Publishing Co., 1978. xiii + 458 pp. Corrected reprint. Dordrecht: D. Reidel Publishing Co., 1984. xiii+458 pp.
 * *Relativity and Geometry.* Oxford: Pergamon Press, 1983. xi + 395 pp. Corrected reprint. New York: Dover, 1996. xiv + 395 pp.
 * *Creative Understanding: Philosophical Reflections on Physics.* Chicago: The University of Chicago Press, 1990. xvi + 369 pp.
-* (With Carla Cordua) *Variedad en la Razón: Ensayos sobre Kant.* Rio Piedras: Editorial de la Universidad de Puerto Rico, 1992. x + 248 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).>
-* *La geometría del universo y otros ensayos de filosofía natural.* Mérida: Consejo de Publicaciones de la Universidad de los Andes, 1994. x + 296 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).>
+* (With Carla Cordua) *Variedad en la Razón: Ensayos sobre Kant.* Rio Piedras: Editorial de la Universidad de Puerto Rico, 1992. x + 248 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>.
+* *La geometría del universo y otros ensayos de filosofía natural.* Mérida: Consejo de Publicaciones de la Universidad de los Andes, 1994. x + 296 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>.
 * *Sophocles' Philoctetes.* Text and Commentary. Bryn Mawr, PA: Thomas Library, Bryn Mawr College, 1997. 94 pp. (Bryn Mawr Greek Commentaries).
 * *El Paraíso de Cantor: La tradición conjuntista en la filosofía matemática.* Santiago de Chile: Editorial Universitaria, 1998. xiv + 589 pp. Available in searchable PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>
 * *The Philosophy of Physics.* New York: Cambridge University Press, 1999. xv + 512 pp.
@@ -149,7 +149,7 @@ Philosophy of mathematics, especially 19th century geometry
 * "Einstein's luckiest thought". In: Jarrett Leplin, ed. *The Creation of Ideas in Physics.* Dordrecht: Kluwer, 1995, pp. 89-96.
 * "Realismo cientifico y ciencia real". *Theoria*, XI.26: 29-43 (1996).
 * "Las analogías de la experiencia de Kant y la filosofía de la física". *Anales de la Universidad de Chile*, Sexta Serie, 4: 77-96 (1996). Available in PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>
-* "Ruptura y continuidad en la historia de la física". *Revista de Filosofía* (Chile), 49/50: 29-44 (1997). Available in PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-).>
+* "Ruptura y continuidad en la historia de la física". *Revista de Filosofía* (Chile), 49/50: 29-44 (1997). Available in PDF format at <http://www.memoriachilena.cl/mchilena01/temas/documentos.asp?id_ut=robertotorretti(1930-)>.
 * "From Physics to Metaphysics". *Studies in the History and Philosophy of Modern Physics.* 28: 291-298 (1997).
 * "On Relativity, Time-Reckoning, and the Topology of Time Series", in Jeremy Butterfield, ed., *The Arguments of Time.* Oxford: Published for the British Academy by Oxford University Press, 1999. Pp. 66-82.
 * "Spacetime Models for the World". *Studies in the History and Philosophy of Modern Physics*, 31: 171-186 (2000).

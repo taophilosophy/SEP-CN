@@ -174,4 +174,4 @@
 * 改 Rust 结构 / 工具链 / 依赖 / 构建 / 缓存 / 发布 / 脚本迁移 / CI 白名单 → 先读 [05/rust-engineering.md](05/rust-engineering.md)；预算数值以 ADR-0111 表 1 为准，标准登记以 `rules/standards.json` 为准。
 * 改站点构建 / 主题 / 搜索 → 先读 [specs/072-zola-site/spec.md](../specs/072-zola-site/spec.md)；命令与门禁口径仍以 [05](05/index.md) 为准。
 * 标准化中文 markdown / 尾序·编号·H1·脚注位次 / 回退重走体例校 → 按 [04](04-translation-workflow.md) rv-01 双轴与 ADR-0063；体例判定表在 04，判定权与规则所有权在 [05](05/index.md)。
-* 动 `html/` 或 `en/` 的"看起来错了"处 → 先读 ADR-0062 三出口（文字→全局勘误表＋译注；HTML 格式→`baseline/en-patches/`；转换器缺陷→改 `tools/yuanwen.py`）；`html/` 与 `en/` 文字一致性由不变量 I2/I3 机检（ADR-0063），禁手改产物。
+* 动 `html/` 或 `en/` 的"看起来错了"处 → 先读 ADR-0062 三出口（文字→全局勘误表＋译注；HTML 格式→`baseline/en-patches/`；转换器缺陷→改 Rust 转换器 `sep-core/src/yuanwen*`）；`html/` 与 `en/` 文字一致性由不变量 I2/I3 机检（ADR-0063），禁手改产物。

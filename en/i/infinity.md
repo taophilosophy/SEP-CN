@@ -1223,7 +1223,7 @@ We thank especially Christopher Bottomley, Eddy Chen, Nicholas DiBella, Michael 
 
 [^grünbaum-nd]: –––, “Reply to JQ Adams’ ‘Grünbaum’s solution to Zeno’s paradoxes’”, *Philosophia*, 3(1): 51–57.
 
-[^hájek-2003a]: Hájek, A., 2003a, “Waging War on Pascal’s Wager”, *Philosophical Review*, 113: 27–56. Reprinted in The Philosopher’s Annual 2004, ed. Patrick Grim, <www.philosophersannual.org.>
+[^hájek-2003a]: Hájek, A., 2003a, “Waging War on Pascal’s Wager”, *Philosophical Review*, 113: 27–56. Reprinted in The Philosopher’s Annual 2004, ed. Patrick Grim, <www.philosophersannual.org>.
 
 [^hájek-2003b]: –––, 2003b, “What Conditional Probability Could Not Be”, *Synthese*, 137(3): 273–323.
 
@@ -1361,7 +1361,7 @@ We thank especially Christopher Bottomley, Eddy Chen, Nicholas DiBella, Michael 
 
 [^koyré-1957]: Koyré, A., 1957, *From the Closed World to the Infinite Universe*, Baltimore: The Johns Hopkins University Press.
 
-[^kragh-2014]: Kragh, H., 2014, “The True (?) Story of Hilbert’s Infinite Hotel”, <http://arxiv.org/abs/1403.0059.>
+[^kragh-2014]: Kragh, H., 2014, “The True (?) Story of Hilbert’s Infinite Hotel”, <http://arxiv.org/abs/1403.0059>.
 
 [^kraitchik-1942]: Kraitchik, M., 1942, “The Saint Petersburg Paradox”, in *Mathematical Recreations*, New York: Norton, 138–9.
 

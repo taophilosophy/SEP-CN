@@ -5,7 +5,7 @@
 | 文件 | 角色 | 写者 | 门禁 |
 | ---- | ---- | ---- | ---- |
 | `en-errata.md` | 全局勘误表：上游缺陷唯一人读登记处（ADR-0062 决策 3；自 `specs/001-sep-sync-pipeline/results/` 收编） | 各战役会话（人审登记） | `check_pairs` errata-apply 轴（中文承载校验） |
-| `divergences.json` | 分歧账（机器账）：ADR-0045 双账语义，只承载上游真变（carry）与审计面（自 `baseline/` 根收编） | `tools/divergence.py` | `divergence.py verify`（check_all 第 10 项） |
+| `divergences.json` | 分歧账（机器账）：ADR-0045 双账语义，只承载上游真变（carry）与审计面（自 `baseline/` 根收编） | Rust `checks::divergence`（`sep divergence`） | `sep check divergence`（check_all `divergence` 门） |
 | `note-anchors.json` | 译注挂载台账：勘误 ID→词条→圈号锚点（specs/053 P4 产物，建账时落盘） | specs/053 P4 批次 | `check_pairs` note-anchor |
 
 纪律：

@@ -406,7 +406,7 @@ We thank Adrian Blau, Adam Cureton, Alan Hamlin, Jonathan Quong, Ben Saunders, H
 
 [^raz-1979]: Raz, Joseph, 1979. *The Authority of Law: Essays on Law and Morality*, Oxford: Clarendon Press.
 
-[^regan-2004]: Regan, Tom, 2004, “The Case Against Vandalism and Violence,” *Satya*, April: <http://www.satyamag.com/apr04/regan.html.>
+[^regan-2004]: Regan, Tom, 2004, “The Case Against Vandalism and Violence,” *Satya*, April: <http://www.satyamag.com/apr04/regan.html>.
 
 [^russell-1998]: Russell, Bertrand, 1998. *Autobiography*, London: Routledge.
 

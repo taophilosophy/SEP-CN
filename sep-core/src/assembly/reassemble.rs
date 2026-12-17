@@ -1373,12 +1373,16 @@ impl Reassembler {
             let before = parts[i - 1].clone();
             let after = parts.get(i + 1).cloned().unwrap_or_default();
             let bc = char_vec(&before);
+            // 转义标点占位符（\_→\x0b、\`→\x0c、\[→\x1c、\]→\x1d、\@→\x1e）语义上是
+            // 字面标点，不是空白；`py_isspace` 会把 0x0b/0x0c/0x1c-1f 当空白，
+            // 导致 `*\_Meets…*` 的星号判不紧贴（femapproach 判例）。
+            let star_space = |c: char| !matches!(c, '\u{0b}' | '\u{0c}' | '\u{1c}'..='\u{1f}') && py_isspace(c);
             let prev_tight = !before.is_empty()
-                && (!py_isspace(*bc.last().unwrap())
+                && (!star_space(*bc.last().unwrap())
                     || (bc.len() > 1
-                        && !py_isspace(bc[bc.len() - 2])
+                        && !star_space(bc[bc.len() - 2])
                         && (marks.contains_key("em") || marks.contains_key("strong"))));
-            let next_tight = !after.is_empty() && !py_isspace(after.chars().next().unwrap());
+            let next_tight = !after.is_empty() && !star_space(after.chars().next().unwrap());
             let mut nn = run.chars().count();
             let nxt_run = parts.get(i + 2).cloned().unwrap_or_default();
             if nn == 2
@@ -2671,6 +2675,23 @@ mod tests {
         let html = reassemble_article(md, &[], None);
         assert!(html.contains("Ibn Sina [Avicenna]"), "html={html}");
         assert!(!html.contains("$$Avicenna$$"), "html={html}");
+    }
+
+    #[test]
+    fn escaped_punct_is_tight_for_emphasis() {
+        // femapproach-prag-cont 判例：`*\_Meets_OncoMouse*` 的星号紧贴 `\_` 占位符。
+        for md in [
+            "# T\n\nx *\\_Meets_OncoMouse* y\n",
+            "# T\n\nx *A* y\n",
+            "# T\n\nx \\_A y\n",
+            "# T\n\nx _A y\n",
+        ] {
+            let html = reassemble_article(md, &[], None);
+            println!("MD {:?} -> {:?}", md, html);
+        }
+        let md = "# T\n\nx *\\_Meets_OncoMouse* y\n";
+        let html = reassemble_article(md, &[], None);
+        assert!(html.contains("<em>_Meets_OncoMouse</em>"), "html={html}");
     }
 
     #[test]

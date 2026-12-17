@@ -187,7 +187,7 @@ Initial work on these entries was supported by a fellowship from Stanford Humani
 
 [^augustine-1973]: Augustine, Selections in *Philosophy in the Middle Ages*, ed. A. Hyman and J. Walsch, Indianapolis, IN: Hackett Publishing Company, 1973. (Selections from Augustine and Aquinas.)
 
-[^augustine-1887]: Augustine, *On the Two Souls, against the Manicheans*, in *Nicene and Post-Nicene Fathers*, Series One, Volume 4, ed. P. Schaff, 1887; reprinted by Peabody, MA: Hendrickson, 1992 (also available at <http://www.newadvent.org/fathers/1403.htm> edition copyrighted 2004 by K. Knight). [Cited by chapter and paragraph.]
+[^augustine-1887]: Augustine, *On the Two Souls, against the Manicheans*, in *Nicene and Post-Nicene Fathers*, Series One, Volume 4, ed. P. Schaff, 1887; reprinted by Peabody, MA: Hendrickson, 1992 (also available at <http://www.newadvent.org/fathers/1403.htm>, edition copyrighted 2004 by K. Knight). [Cited by chapter and paragraph.]
 
 [^augustine-1982]: Augustine, *De genesi ad litteram* (*The Literal Meaning of Genesis*), 2 vol., tr. J.H. Taylor, New York: Newman, 1982. [Cited by book, chapter and paragraph.]
 

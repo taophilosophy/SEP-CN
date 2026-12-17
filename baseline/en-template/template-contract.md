@@ -1,6 +1,6 @@
 # SEP 词条 HTML 模板契约（正典）
 
-**地位**：本文是 SEP 词条 HTML 模板契约的**唯一正典**（ADR-0076，specs/053 P0 汇编）。来源：specs/001 spec.md 顶部“网站结构事实基础”（2026-10-26 九词条抽样，历史记录保留原文）＋ `tools/parser.py` 契约 ＋ specs/044 B0 十谓词 ＋ specs/039 结构实测基线（2026-11-16 全库扫描）。修订走 ADR。
+**地位**：本文是 SEP 词条 HTML 模板契约的**唯一正典**（ADR-0076，specs/053 P0 汇编）。来源：specs/001 spec.md 顶部“网站结构事实基础”（2026-10-26 九词条抽样，历史记录保留原文）＋ Rust 解析器 `sep-core/src/parser.rs` 契约 ＋ specs/044 B0 十谓词 ＋ specs/039 结构实测基线（2026-11-16 全库扫描）。修订走 ADR。
 
 **求值视图**：一切“模板是否符合契约”的判定都在 `en ⊕ baseline/en-patches/`（转换输入）上求值——补丁修的正是使 HTML 可解析的格式层缺陷，在原始字节上判会把已热修缺陷误报为失败（specs/044 §1.0，ADR-0073 同源对照条）。
 
@@ -11,7 +11,7 @@
 - 补充材料：词条目录下任意命名 `.html`（如 set-theory 的 `basic-set-theory.html`）。
 - 图片：`<div class="figure">` 内 `<img src="imageN.jpg">`，词条目录相对路径文件。
 - 数学宏：`en/<slug>/local.js`（MathJax 2.7.2 全 TeX 源码，零 MathML）。
-- 引用闭包由 `tools/en_integrity.py` 全命名空间解析（包完整性面，不并入模板契约判定）。
+- 引用闭包由 `sep check en-integrity --all`（Rust `checks::en_integrity`）全命名空间解析（包完整性面，不并入模板契约判定）。
 
 ## 2. 正文结构契约
 

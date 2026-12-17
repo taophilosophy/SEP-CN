@@ -1235,7 +1235,7 @@ Other resources:
 
 [^ferguson-1976]: Ferguson, J. P., 1976, *Dr. Samuel Clarke: An Eighteenth Century Heretic*, Kineton: Roundwood Press.
 
-[^gaston-2007]: Gaston, T., 2007, *Proto-Trinity: The Development of the Doctrine of the Trinity in the First and Second Christian Centuries*, M. Phil Thesis, University of Birmingham, <http://etheses.bham.ac.uk/151/.>
+[^gaston-2007]: Gaston, T., 2007, *Proto-Trinity: The Development of the Doctrine of the Trinity in the First and Second Christian Centuries*, M. Phil Thesis, University of Birmingham, <http://etheses.bham.ac.uk/151/>.
 
 [^gaston-2023]: –––, 2023, *Dynamic Monarchianism: The Earliest Christology? 2nd ed.*, Nashville: Theophilus Press.
 

@@ -740,7 +740,7 @@ Thanks to Sebastian Ebert, Ulrike Hahn, Ralph Hertwig, Konstantinos Katsikopoulo
 
 [^howe-2011]: Howe, Mark L., 2011, “The Adaptive Nature of Memory and Its Illusions”, *Current Directions in Psychological Science*, 20(5): 312–315. doi:10.1177/0963721411416571
 
-[^hume-1738]: Hume, David, 1738 [2008], *A Treatise of Human Nature*, Jonathan Bennett (ed.), <www.earlymoderntexts.com> 2008. [[Hume 1738 available online](http://www.earlymoderntexts.com/authors/hume)]
+[^hume-1738]: Hume, David, 1738 [2008], *A Treatise of Human Nature*, Jonathan Bennett (ed.), <www.earlymoderntexts.com>, 2008. [[Hume 1738 available online](http://www.earlymoderntexts.com/authors/hume)]
 
 [^hutchinson-2012]: Hutchinson, John M., Carola Fanselow, and Peter M. Todd, 2012, “Car Parking as a Game Between Simple Heuristics”, in Todd et al. 2012: 454–484. doi:10.1093/acprof:oso/9780195315448.003.0133
 

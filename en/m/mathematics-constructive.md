@@ -543,7 +543,7 @@ For further information about the state of modern constructive mathematics, we r
 * [Coq](https://en.wikipedia.org/wiki/Coq), entry in Wikipedia.
 * [James Dent’s Diagram](https://docs.zoho.com/file/3rxha57eec879e68f420c810738a9e966f4e9).
 * Bauer, A., 2005, “[Realizability as the connection between computable and constructive mathematics](http://math.andrej.com/2005/08/23/realizability-as-the-connection-between-computable-and-constructive-mathematics/)”.
-* Veldman, W., 2014, “[Brouwer’s Fan Theorem as an Axiom and as a Contrast to Kleene’s Alternative](https://arxiv.org/abs/1106.2738)”, arxiv:1106.2738<https://arxiv.org/abs/1106.2738.>
+* Veldman, W., 2014, “[Brouwer’s Fan Theorem as an Axiom and as a Contrast to Kleene’s Alternative](https://arxiv.org/abs/1106.2738)”, arxiv:1106.2738<https://arxiv.org/abs/1106.2738>.
 
 ## Related Entries
 

@@ -16,7 +16,10 @@
 - `sep clean --cache`：`state`（运行报告）与 `script`（会话草稿）改为逐文件保留期清理（删过期、留新、回收空目录），报告新增 `eligible_files`／`eligible_bytes`。
 - `sep check python-zero`（073-A3.8；ADR-0126）：防 Python 面复发门（`tools/**/*.py` 不许存在、`specs/**/*.py` ⊆ 冻结清单、活跃文档无 Python 调用命令）；取代原 CI `unittest` 过渡门并进入 `check --all` 门禁矩阵。
 - `sep check toc-titles`（073-A3.6）：`specs/059 recheck.py` 迁 Rust（P1–P8／P11d 旧影子／P13／P14 标题层复算）。
-- `specs/073-residual-consolidation/results/a3-6-report.md` 与 `a3-6-specs-scripts.tsv`：A3.6 脚本退役分析与处置表入库。
+- `sep phase12`（073-A3.6）：`specs/062 phase12.py` 迁 Rust（`--fetch/--no-fetch`／`--config`／`--limit`／`--only`／`--no-convert`／`--rebuild-b3`／`--no-write`；补齐阶段 1.2 编排，`--rebuild-b3` 的 B 族账本未迁部分显式 `W_B3_LEDGER` 告警）。
+- `sep audit citations scan|build|mirror|check`（073-A3.6）：`specs/073 citations_ledger.py` 迁 Rust，Q 层引文台账正本与 060 镜像维护、校验。
+- `specs/073-residual-consolidation/results/a3-6-report.md` 与 `a3-6-specs-scripts.tsv`：A3.6 脚本退役分析与处置表入库；收口处置见 `a3-6-final-disposition.tsv`／`a3-6-close-report.md`。
+- Rust 测试 `sep-core/tests/term_collision_notes.rs`（6 例）与 `sep-core/tests/d7_closure.rs`（5 例）：`specs/058 term_collision_notes.py` 与 `specs/073 d7_check.py` 迁为集成测试（撞形记录体例 430 行／D7 双向闭包 27 组等基线断言）。
 
 ### Changed
 
@@ -42,6 +45,10 @@
 - B3.1 判官 `notes.html` 路径由 `en/<slug>/notes.html` 改为上游包 `html/<slug>/notes.html`（原路径不存在，导致全库 1,310 件假红的主因）。
 - reassembler 补归一器引入的字面 `\_`／`` \` `` 转义还原（原样透传会出现 `\\_` 计数漂移）。
 - `yuanwen::render` 的 table 分支补回开标签属性（`class`/`id`）：原按 inner 重建 `<table>` 丢失属性，特殊表往返不等。
+- `yuanwen::normalize` 裸 URL 规则：排除 `[` `]` 避免把 `)[^footnote]` 吞入导致整段跳过；剥离尾随标点／不成对右括号时保留 suffix（`<url>).`），修复 MD034 及原规则会丢弃尾随 `,;:` 的文字层缺陷；空有序项标记（仅 `5.` 无尾随空格）纳入全 `1.` 归一，修复 MD029。经转换器重转 68 个受影响词条（69 个 `en/` 文件），`baseline/entries.json` 同步，`sep check en-lint --strict` 通过（073-A3.4 CI 红项修复）。
+- `checks::math` 全库检查把 `unescape(&md_norm)` 提到逐式循环外（语义不变；全库 2031s→126s，golden `check_math` 回到 600s 门限内）。
+- 060-T1 遗留 golden 三条按现行行为重录：`grammar_audit`（G-7 规则移除）、`measure_audit`（M-2／M-4／M-6 误报排除）、`qchain`（action.md measure items 1→0）；`tools/golden/cases/*/expected.json` 与当前 Rust 行为一致。
+- `sep-core/src/checks/{cite,measure}.rs` 补 `cargo fmt`（2026-12-17 CI Rust 内核格式门红项）。
 
 ## [0.1.0] - 2026-12-01
 

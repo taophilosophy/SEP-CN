@@ -28,7 +28,7 @@
 ## 4 基准钉与约束
 
 - 基准 HEAD：`5bc61de2d`；开工前 `sync_guard pull` 已判“本地与远端一致”，`SUMMARY.md`／`mu-lu-s.md` mtime 距开工 >1.5 h（并行会话已落定，无在途 M）。
-- 行数基线（`recheck.py` 实测，`split('\\n')` 口径含尾空串）：SUMMARY 2,788、mu-lu-s 5,275（`wc -l` 2,787／5,274）；条目行 3,772（SUMMARY 1,872＋mu-lu-s 1,866＝3,738，另 34 行为并行会话 2026-11-25 新增条目）；别名行 638、分组行 182。
+- 行数基线（`recheck.py` 实测，`split('\\n')` 口径含尾空串；现行复算命令 `sep check toc-titles`，原脚本已随 A3.6 冻结）：SUMMARY 2,788、mu-lu-s 5,275（`wc -l` 2,787／5,274）；条目行 3,772（SUMMARY 1,872＋mu-lu-s 1,866＝3,738，另 34 行为并行会话 2026-11-25 新增条目）；别名行 638、分组行 182。
 - 改前谓词基线（`results/before.json`）：P1=1、P2=1、P3=3、P4=4、P5=2、P6=2、P7=2、P8=11，合计 26 处。
 - 写回前置门（rules/05）：脚本仅做**整行精确匹配替换**（`old_line` 唯一命中，命中 0 或 >1 即中止不写），逐行身份追踪 old→new，幂等（已应用则 changed 不含该项）。
 - 目标态谓词：建议书 §5 谓词 1–7 ＋ 乙类 `缺连接=0、：见=0`。
@@ -42,7 +42,7 @@
 | J3 | 行数守恒 | `wc -l SUMMARY.md mu-lu-s.md` | 2787／5274 不变 |
 | J4 | 改动面受控 | `git diff --numstat -- SUMMARY.md mu-lu-s.md` | 仅两文件；改动行数＝26（±26），且逐行落 old→new 白名单 |
 | J5 | 门禁 | `python tools/check_summary.py`、`python tools/check_mulu_s.py`、`python tools/check_all.py` | HARD ERRORS: 0／全绿 |
-| J6 | **全量复扫（独立复算）** | `python -I specs/059-*/bin/recheck.py` | 七类谓词全 0 命中；与改前快照逐项对照，无新增违例、无误伤非目标行 |
+| J6 | **全量复扫（独立复算）** | `sep check toc-titles`（原 `python -I specs/059-*/bin/recheck.py`，A3.6 迁 Rust） | 七类谓词全 0 命中；与改前快照逐项对照，无新增违例、无误伤非目标行 |
 
 - **作废条件**：①并行会话在我方窗口内改动两文件（mtime 或 diff 意外增长）→ 停手重新基点核对（R3）；②J1 出现命中≠1 的替换 → 禁止写回（残余不为 0 禁写回）；③J5 任一门禁红且非本卡引入 → 按 rules/06 竞态纪律先复跑定性；④J6 发现本卡引入的新缺陷 → `git revert` 本卡提交（一行回退）。
 
@@ -56,7 +56,7 @@
 
 ## 7 落地清单
 
-1. `bin/apply.py`（写回）＋ `bin/recheck.py`（J6 独立复算）；凭证 `results/apply-report.json`、`results/recheck.txt`、`results/before-snapshot.txt`。
+1. `bin/apply.py`（写回）＋ `bin/recheck.py`（J6 独立复算；2026-12-17 A3.6 起复算迁 `sep check toc-titles`）；凭证 `results/apply-report.json`、`results/recheck.txt`、`results/before-snapshot.txt`。
 2. 写回 → J1–J6 → pathspec 提交（禁裸 commit，防并行树收编）。
 3. ADR-0078 判据入 `rules/01`；rules/README 标准清单增补三行；建议书标注裁定与结案。
 

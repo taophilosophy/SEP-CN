@@ -866,7 +866,7 @@ He added that this remark contains his “main argument against the claims of Hi
 
 [^note-33]: Proof-theoretic studies play an important role in areas such as temporal and modal logics with applications to software verification. Linear logic and the other substructural logics are being used successfully in linguistics. Here the computational aspects of the logics are important, and the development of proof systems for such logics aims to find systems that are both expressive and efficient. Our list of “Related Entries” below points the interested reader to information concerning these logics and their applications.
 
-[^note-34]: The best-known systems are Coq, Isabel, HOL, and the more recent theorem prover Lean. Sieg has developed with collaborators and students the system AProS; see <www.phil.cmu.edu/projects/apros.>
+[^note-34]: The best-known systems are Coq, Isabel, HOL, and the more recent theorem prover Lean. Sieg has developed with collaborators and students the system AProS; see <www.phil.cmu.edu/projects/apros>.
 
 ### Notes to Appendix A
 

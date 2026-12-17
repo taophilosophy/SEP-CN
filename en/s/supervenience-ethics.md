@@ -668,7 +668,7 @@ Many thanks to Jamie Dreier, David Plunkett, Bart Streumer, Kelly Trogdon, and J
 
 [^smith-2004]: Smith, Michael, 2004, “Does the Evaluative Supervene on the Natural?” in M. Smith, *Ethics and the A Priori*, Cambridge: Cambridge University Press, pp. 208–233.
 
-[^stamataidis-brehier-2025]: Stamataidis-Brehier, Alexios, 2025, “Neo-Humean Moral Contingentism”, *Acta Analytica*, <https://doi.org/10.1007/s12136-025-00665-z.>
+[^stamataidis-brehier-2025]: Stamataidis-Brehier, Alexios, 2025, “Neo-Humean Moral Contingentism”, *Acta Analytica*, <https://doi.org/10.1007/s12136-025-00665-z>.
 
 [^stratton-lake-2006]: Stratton-Lake, Phillip and Brad Hooker, 2006, “Scanlon vs. Moore on Goodness”, in Terence Horgan and Mark Timmons (eds.), *Metaethics after Moore*, Oxford: Oxford University Press, pp. 149–68.
 

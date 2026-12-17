@@ -796,7 +796,7 @@ Hence, for those already committed to believing in the supernatural, the cosmolo
 
 [^park-2016]: Park, John J., 2016, “The Kalām Cosmological Argument, the Big Bang, and Atheism”, *Acta Analytica*, 31: 323–335. doi:10.1007/s12136-015-0273-9
 
-[^pearson-2025]: Pearson, Ezzy, Nov. 4, 2025, “We Might Finally Know What Came before the Big Bang”, *BBC Science Focus*, <https://www.sciencefocus.com/space/big-bounce-expansion-cosmology.> Retrieved Nov. 8, 2025.
+[^pearson-2025]: Pearson, Ezzy, Nov. 4, 2025, “We Might Finally Know What Came before the Big Bang”, *BBC Science Focus*, <https://www.sciencefocus.com/space/big-bounce-expansion-cosmology>. Retrieved Nov. 8, 2025.
 
 [^plantinga-1967]: Plantinga, Alvin, 1967, *God and Other Minds*, Ithaca: Cornell University Press.
 

@@ -742,7 +742,7 @@ The use of the $\mathbin{{\scriptsize\text{OR}}}$-notation in the three cases ab
 
 [^hodes-2004]: Hodes, Harold, 2004, “On the Sense and Reference of a Logical Constant”, *Philosophical Quarterly*, 54: 134–165.
 
-[^horn-2022]: Horn, Laurence R., and Heinrich Wansing, 2022, “Negation”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL $= \lt$<https://plato.stanford.edu/archives/win2022/entries/negation/$\gt$.>
+[^horn-2022]: Horn, Laurence R., and Heinrich Wansing, 2022, “Negation”, *The Stanford Encyclopedia of Philosophy* (Winter 2022 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL $= \lt$<https://plato.stanford.edu/archives/win2022/entries/negation/>$\gt$.
 
 [^hjortland-2012]: Hjortland, Ole, 2012, “Harmony and the Context of Deducibility”, in *Insolubles and Consequences: Essays in Honour of Stephen Read*, Dutilh Novaes, C., and O. T. Hjorltand (eds.), London: College Publications, pp. 105–117.
 

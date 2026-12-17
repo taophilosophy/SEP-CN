@@ -732,7 +732,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^hanke-2024]: –––, 2024, “Scholastická logika “vědění” V.: Systémy epistemické logiky”, *Studia Neoaristotelica*, 21(3): 1–42. [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://www.pdcnet.org/852577E000563C54/file/C9D361BA1F96933B85258C5100681B4E/\$FILE/studneoar_2024_0021_0003_0001_0042.pdf)] doi: <https://doi.org/10.5840/studneoar202421311>
 
-[^hanke-2025a]: –––, 2025a, “John of Holland on Epistemic Sophisms”, *Vivarium*, 63(1): 1–27. doi: <https://doi.org/10.1163/15685349-06301001.> [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)]
+[^hanke-2025a]: –––, 2025a, “John of Holland on Epistemic Sophisms”, *Vivarium*, 63(1): 1–27. doi: <https://doi.org/10.1163/15685349-06301001>. [[Hanke 20](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)[25a available online](https://brill.com/view/journals/viv/63/1/article-p1_1.xml?srsltid=AfmBOorqp30VVH39vm26x8RscWkeOwkMmxo-guttV_GMSCQfKpJCUABB)]
 
 [^hanke-2025b]: –––, 2025b, “Epistemic Sophisms in ‘Conclusiones Hesbri’ (Also Known as ‘Probationes Conclusionum’)”, *Studia Neoaristotelica*, 22(2): 109–161. doi: <https://doi.org/10.5840/studneoar20252224>
 
@@ -808,7 +808,7 @@ Other contexts include [IHT] arg. 11. Also, disjunctive and conditional form of 
 
 [^strobino-2012]: Strobino, Riccardo, 2012, “Truth and Paradox in Late XIVth Century Logic: Peter of Mantua’s Treatise on Insoluble Propositions”, *Documenti e studi sulla tradizione filosofica medievale*, 23: 475–519.
 
-[^strobino-2022]: Strobino, Riccardo and Simmo Knuuttila, 2022, “William of Heytesbury and Peter of Mantua on Demonstrative Pronouns in Epistemic Contexts”, in Francesco Ademollo, Fabrizio Amerini, Vincenzo De Risi (eds.), *Thinking and Calculating: Essays in Logic, Its History and Its Philosophical Applications in Honour of Massimo Mugnai* (Logic, Epistemology, and the Unity of Science, vol. 54), Springer, Cham, pp. 205–230. doi: <https://doi.org/10.1007/978-3-030-97303-2_10.>
+[^strobino-2022]: Strobino, Riccardo and Simmo Knuuttila, 2022, “William of Heytesbury and Peter of Mantua on Demonstrative Pronouns in Epistemic Contexts”, in Francesco Ademollo, Fabrizio Amerini, Vincenzo De Risi (eds.), *Thinking and Calculating: Essays in Logic, Its History and Its Philosophical Applications in Honour of Massimo Mugnai* (Logic, Epistemology, and the Unity of Science, vol. 54), Springer, Cham, pp. 205–230. doi: <https://doi.org/10.1007/978-3-030-97303-2_10>.
 
 [^stump-1989]: Stump, Eleonore, 1989, *Dialectic and Its Place in the Development of Medieval Logic*, London: Cornell University Press.
 

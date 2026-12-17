@@ -59,7 +59,7 @@
 
 ## 5. 阶段 1.2 执行记录（2026-11-25）
 
-**执行方式**：`python specs/062-phase12-recheck/bin/phase12.py --fetch --config A`（16 路，ADR-0069 无强制间隔）。
+**执行方式（2026-11-25 历史记录）**：`python specs/062-phase12-recheck/bin/phase12.py --fetch --config A`（16 路，ADR-0069 无强制间隔）；**现行命令**：`sep phase12 --fetch --config A`（Rust，073-A3.6 迁移）。
 
 **前置修复**（本阶段发现并修复，见 tools 单测）：
 
@@ -107,5 +107,5 @@
 
 1. `catalog-drift.yml` 增“目录网络五门（G1–G5）”步骤：此前定时面只跑 G1 装配核验，G2–G5 仅在 push 的 `checks.yml`；现每日三班的 1.1 判据完整。目录四方无漂移而五门红（派生链断裂）另报 `sep-sync-broken`。
 2. `en-roundtrip.yml` 增“②′ 补丁池体检（`check_en_patches --strict`）”步骤（约 2 秒，含公共性探针），并把 `en-patches` 登记进 `tools/check_all.py` 的 `GATES`（现 20 项）；巡检自身失败条件并入补丁池红。
-3. 1.2 的全量重抓**不进定时 CI**（4528 资产请求 × 日三次不礼貌、CI 只读不能落钉），保持本地 `bin/phase12.py --fetch`；上游修订的 CI 面由 `detect_updates`（元数据）与基线差集承载。
+3. 1.2 的全量重抓**不进定时 CI**（4528 资产请求 × 日三次不礼貌、CI 只读不能落钉），保持本地 `sep phase12 --fetch`（原 `bin/phase12.py --fetch`，已迁 Rust）；上游修订的 CI 面由 `detect_updates`（元数据）与基线差集承载。
 

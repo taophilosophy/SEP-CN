@@ -465,7 +465,7 @@ The authors and editors would like to thank Taylor & Francis for granting permis
 
 [^knobe-2013]: Knobe, Joshua, and Richard Samuels, 2013, “Thinking like a Scientist: Innateness as a Case Study,” *Cognition*, 126(1): 72–86.
 
-[^kuo-1921]: Kuo, Zing Yang, 1921, “Giving up Instincts in Psychology,” *The Journal of Philosophy*, 18(24): 645–664. <https://doi.org/10.2307/2939656.>
+[^kuo-1921]: Kuo, Zing Yang, 1921, “Giving up Instincts in Psychology,” *The Journal of Philosophy*, 18(24): 645–664. <https://doi.org/10.2307/2939656>.
 
 [^kuo-1922]: –––, 1922, “How Are Our Instincts Acquired?” *Psychological Review*, 29: 344–365.
 

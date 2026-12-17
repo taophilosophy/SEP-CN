@@ -72,7 +72,7 @@
 | 列表行合计 | 2,709 | 条目行＋导航行 |
 | 文件行 | 2,788 | `split('\n')` 口径含尾空串（`wc -l` 2,787）；与词条数无关 |
 
-**复核谓词与证据**：① 磁盘 `zh/<a–z0–9>/*.md` 中文件名不含点号者 1,873，与 SUMMARY 主件集合**双向差集 0**；点号次级页 16 件不计入。② `python tools/check_summary.py` 首三行即三分账，三数须满足 `主件＋前件页＝条目行`、`别名＋占位＝导航行`。③ `python -I specs/059-toc-title-normalize/bin/recheck.py` 的 `N_lines_*`／`N_entries`／`N_alias`／`N_group` 作独立复算。
+**复核谓词与证据**：① 磁盘 `zh/<a–z0–9>/*.md` 中文件名不含点号者 1,873，与 SUMMARY 主件集合**双向差集 0**；点号次级页 16 件不计入。② `sep check summary` 首三行即三分账，三数须满足 `主件＋前件页＝条目行`、`别名＋占位＝导航行`。③ `sep check toc-titles` 的 `N_lines_*`／`N_entries`／`N_alias`／`N_group` 作独立复算（原 `specs/059` `recheck.py` 已迁 Rust，A3.6）。
 
 **落地与边界**：`check_summary` 只改人读标签（`linked entries`／`nav rows`／`list rows`），**不动 JSON schema 与退出码**——Rust 端口（`sep check summary`）与黄金案例按 canonical-json 对拍，加字段属跨端变更，另案评估。不改目录域：不增删条目、不动别名行与占位母行。
 

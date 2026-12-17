@@ -195,7 +195,7 @@ Zachary Braiterman is credited as a coauthor on this entry for his work with Mic
 
 [^landshut-1929]: Landshut, Siegfried, 1929, *Kritik der Soziologie. Freiheit und Gleichheit als Ursprungsproblem der Soziologie*, Munich and Leipzig: Duncker & Humblot.
 
-[^lappin-1997]: Lappin, Eleonore, 1997, “The Position of Martin Buber’s Monthly Der Jude Within the Zionist Movement” in *Proceedings of the World Congress of Jewish Studies* 1997/12, 33–44 (online at <http://www.jstor.org/stable/23535805> accessed 1 Jan. 2026].
+[^lappin-1997]: Lappin, Eleonore, 1997, “The Position of Martin Buber’s Monthly Der Jude Within the Zionist Movement” in *Proceedings of the World Congress of Jewish Studies* 1997/12, 33–44 (online at <http://www.jstor.org/stable/23535805>, accessed 1 Jan. 2026].
 
 [^levy-2019]: Levy, Amit, Pollock, Benjamin, Weidner, Daniel, Wiese Christian (ed.), 2019, “Die Kreatur – Lesarten einer Zeitschrift” in *Naharaim* vol. 13/1–2.
 

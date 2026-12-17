@@ -722,7 +722,7 @@ Particular thanks are due to Don Garrett and Tom Sterkenburg for helpful feedbac
 
 [^sterkenburg-2020]: –––, 2020, “The meta-inductive justification of induction”, *Episteme*, 17: 519–541.
 
-[^sterkenburg-nd]: –––, forthcoming, “Explaining the success of induction”, *British Journal for the Philosophy of Science*, <https://doi.org/10.1086/717068.>
+[^sterkenburg-nd]: –––, forthcoming, “Explaining the success of induction”, *British Journal for the Philosophy of Science*, <https://doi.org/10.1086/717068>.
 
 [^sterkenburg-2021]: Sterkenburg, Tom and Peter Grünwald, 2021, “The no-free-lunch theorems of supervised learning”, *Synthese*, 199: 9979–10015.
 

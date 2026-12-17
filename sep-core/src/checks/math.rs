@@ -72,6 +72,7 @@ fn check_entry(root: &Path, rec: &Value) -> (usize, Vec<Value>, Vec<String>) {
         return (0, Vec::new(), Vec::new());
     };
     let md_norm = norm(&md);
+    let md_unesc = unescape(&md_norm);
     let mut formulas = 0usize;
     let mut missing = Vec::new();
     let mut unbalanced = Vec::new();
@@ -91,7 +92,7 @@ fn check_entry(root: &Path, rec: &Value) -> (usize, Vec<Value>, Vec<String>) {
     for h in &htmls {
         for (kind, inner) in raw_formulas(h) {
             formulas += 1;
-            match classify_formula(&inner, &unescape(&md_norm)) {
+            match classify_formula(&inner, &md_unesc) {
                 "ok" => {}
                 "warning" => unbalanced.push(format!("[unclosed-delimiter] {}", excerpt(&norm(&inner)))),
                 _ => missing.push(json!({"kind": kind, "excerpt": excerpt(&norm(&inner))})),

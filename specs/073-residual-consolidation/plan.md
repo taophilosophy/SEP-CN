@@ -38,7 +38,7 @@ Z1 ─> Z2 ─> Z3 ─> Z4 ─> Z5 ─> Z6 ─> Z7 ─> Z8
 | P4 | Z 组 | 串行 |
 
 **并行安全线**：
-- 同一文件域只允许一个写者：`baseline/termbase/*.tbx`（A5／B／D／E／I）、`sep-core`（A2／A3／A4）、`zh/SUMMARY.md` 与 `specs/059/recheck.py`（H）、CI（A3.4）。
+- 同一文件域只允许一个写者：`baseline/termbase/*.tbx`（A5／B／D／E／I）、`sep-core`（A2／A3／A4）、`zh/SUMMARY.md` 与 `sep check toc-titles` 复算面（原 `specs/059/recheck.py`，已迁 Rust；H）、CI（A3.4）。
 - 读取可并行；写回必须经 manifest／写锁；同树串行提交。
 - 不调用子代理（ADR-0034）；I 组交外部模型时仍守此约束。
 
@@ -100,7 +100,7 @@ Z1 ─> Z2 ─> Z3 ─> Z4 ─> Z5 ─> Z6 ─> Z7 ─> Z8
 | 删 Python 超前 | 先补后删（ADR-0107）；A0.0 以当前 Python 复核＋对件验收全等即删（2026-12-10 裁定）；仍有消费者随迁移完成即删；保留 parity 分支；按单件提交 `git revert` |
 | TBX 写回破坏登记册 | 按 B3 回退演练；`formerId`＋旧行保留；TBX／MD 双产物 |
 | I 组写库冲突 | 并行只到 manifest；写库单线程；冲突即停 |
-| P11 判据改错 | ADR 先行；`recheck.py` 一行回退；旧谓词 484 逐条 class 保留 |
+| P11 判据改错 | ADR 先行；`sep check toc-titles`（原 `recheck.py` 已迁 Rust）可按原谓词回退；旧谓词 484 逐条 class 保留 |
 | 引文台账误建 | 独立目录，删除不影响 TBX；DC-2 未定不写 |
 | 4 周净构未满 | 标“进行中”，不得宣称完成；Z1 只认记录 |
 | release 首跑失败 | 失败即停；不降级 SPDX 版本；不伪造附件 |

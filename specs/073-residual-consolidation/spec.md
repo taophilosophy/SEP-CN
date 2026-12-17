@@ -231,7 +231,7 @@
 | 073-Z | 收尾：全量复核与结束补遗 | Z1–Z8 | A–I 全部、I 回传 | Z1→Z2→Z3→Z4→Z5→Z6→Z7→Z8 |
 
 - **A 是唯一前置组**：A0 未签，I 组不得开工；B–H 只依赖 A 的对应子项（B←A2.7／A5.6；C←A2.6／A3.4；D／E／F←A1／A2.7；G←A5；H←A3.4），不互为前置；Z 依赖 A–I 与 I 回传。
-- **共享写面**：`baseline/termbase/*.tbx` 由 A5／B／D／E／I 写，必须单线程＋写锁；`sep-core` 由 A2／A3／A4 写，串行提交；`zh/SUMMARY.md`／`specs/059/recheck.py` 由 H 写，与 A3.4 串行。
+- **共享写面**：`baseline/termbase/*.tbx` 由 A5／B／D／E／I 写，必须单线程＋写锁；`sep-core` 由 A2／A3／A4 写，串行提交；`zh/SUMMARY.md` 与 `sep check toc-titles` 复算面（原 `specs/059/recheck.py`，已迁 Rust）由 H 写，与 A3.4 串行。
 - **D／E／F／H 只读为主**：裁定与清单可并行起草；写 TBX／登记册仍单线程。
 - **G2／Z4／Z5 必须等 I 回传**：不得以“27 波已跑”自报收口。
 

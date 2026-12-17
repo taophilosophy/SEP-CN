@@ -1435,7 +1435,7 @@ The notion of information has become central in both our society and in the scie
 
 [^mugur-schächter-2003]: Mugur-Schächter, Mioara, 2003, “Quantum Mechanics Versus a Method of Relativized Conceptualization”, in *Quantum Mechanics, Mathematics, Cognition and Action*, Mioara Mugur-Schächter and Alwyn van der Merwe (eds.), Dordrecht: Springer Netherlands, 109–307. doi:10.1007/0-306-48144-8_7
 
-[^napier-1614]: Napier, John, 1614, *Mirifici Logarithmorum Canonis Descriptio* (*The Description of the Wonderful Canon of Logarithms*), Edinburgh: Andre Hart. Translated and annotated by Ian Bruce, <www.17centurymaths.com.> [[Napier 1614 [Bruce translation] available online](http://www.17centurymaths.com/contents/napiercontents.html)].
+[^napier-1614]: Napier, John, 1614, *Mirifici Logarithmorum Canonis Descriptio* (*The Description of the Wonderful Canon of Logarithms*), Edinburgh: Andre Hart. Translated and annotated by Ian Bruce, <www.17centurymaths.com>. [[Napier 1614 [Bruce translation] available online](http://www.17centurymaths.com/contents/napiercontents.html)].
 
 [^nielsen-2000]: Nielsen, Michael A. and Isaac L. Chuang, 2000, *Quantum Computation and Quantum Information*, Cambridge: Cambridge University Press.
 

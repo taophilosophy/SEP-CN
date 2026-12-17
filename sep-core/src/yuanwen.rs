@@ -1005,7 +1005,7 @@ pub fn check_all(root: &std::path::Path, normalize_md: bool) -> crate::Envelope 
                 Ok(v) => v,
                 Err(err) => {
                     errors += 1;
-                    if issues.len() < 50 {
+                    if issues.len() < 500 {
                         issues.push(json!({"slug": slug, "kind": "convert_error", "error": err}));
                     }
                     continue;
@@ -1026,14 +1026,14 @@ pub fn check_all(root: &std::path::Path, normalize_md: bool) -> crate::Envelope 
                         md_ok += 1;
                     } else {
                         md_diff += 1;
-                        if issues.len() < 50 {
+                        if issues.len() < 500 {
                             issues.push(json!({"slug": slug, "kind": "md_diff"}));
                         }
                     }
                 }
                 Err(_) => {
                     md_missing += 1;
-                    if issues.len() < 50 {
+                    if issues.len() < 500 {
                         issues.push(json!({"slug": slug, "kind": "md_missing"}));
                     }
                 }
@@ -1048,14 +1048,14 @@ pub fn check_all(root: &std::path::Path, normalize_md: bool) -> crate::Envelope 
                             supp_ok += 1;
                         } else {
                             supp_diff += 1;
-                            if issues.len() < 50 {
+                            if issues.len() < 500 {
                                 issues.push(json!({"slug": slug, "kind": "supp_diff", "base": base}));
                             }
                         }
                     }
                     Err(_) => {
                         supp_missing += 1;
-                        if issues.len() < 50 {
+                        if issues.len() < 500 {
                             issues.push(json!({"slug": slug, "kind": "supp_missing", "base": base}));
                         }
                     }
@@ -1069,7 +1069,7 @@ pub fn check_all(root: &std::path::Path, normalize_md: bool) -> crate::Envelope 
                         let base = &n[prefix.len()..n.len() - 3];
                         if !expected_bases.contains(base) {
                             supp_extra += 1;
-                            if issues.len() < 50 {
+                            if issues.len() < 500 {
                                 issues.push(json!({"slug": slug, "kind": "supp_extra", "base": base}));
                             }
                         }

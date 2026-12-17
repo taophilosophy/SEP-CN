@@ -1178,7 +1178,7 @@ Initially, computers were used to aid scientists with their complex and often te
 
 [^kerber-1998]: Kerber, M., Kohlhase and V. Sorge, 1998, “Integrating Computer Algebra into Proof Planning”, *Journal of Automated Reasoning*, 21: 327–355.
 
-[^kirchner-2017]: Kirchner, D., 2017, “Representation and Partial Automation of the Principia Logico-Metaphysica in Isabelle/HOL”, *Archive of Formal Proofs*. Formal proof development. ISSN: 2150–914x. URL: <http://isa-afp.org/entries/PLM.html.>
+[^kirchner-2017]: Kirchner, D., 2017, “Representation and Partial Automation of the Principia Logico-Metaphysica in Isabelle/HOL”, *Archive of Formal Proofs*. Formal proof development. ISSN: 2150–914x. URL: <http://isa-afp.org/entries/PLM.html>.
 
 [^kirchner-2021]: –––, 2021, *Computer-Verified Foundations of Metaphysics and an Ontology of Natural Numbers in Isabelle/HOL*, Ph.D. Dissertation, Fachbereich Mathematik und Informatik, Freie Universität Berlin.
 

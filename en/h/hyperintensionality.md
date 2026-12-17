@@ -1011,7 +1011,7 @@ Versions of this entry have been presented at the Arché Metaphysics and Logic r
 
 [^vacek-2025]: Vacek, Daniela and Martin Vacek, 2025, “The Hyperintensionality of Art”, *Synthese*, 205(2): 1–16. doi:10.1007/s11229-024-04909-0
 
-[^vacek-2023]: Vacek, Martin, 2023, “Impossible Worlds”, *Internet Encyclopedia of Philosophy,* <https://iep.utm.edu/impossible-worlds/.>
+[^vacek-2023]: Vacek, Martin, 2023, “Impossible Worlds”, *Internet Encyclopedia of Philosophy,* <https://iep.utm.edu/impossible-worlds/>.
 
 [^vacek-nd]: –––, forthcoming, “Worlds, Possible and Impossible”, in Hilary Nesi and Petar Milin (eds.), *International Encyclopedia of Language and Linguistics*, forthcoming. [[Vacek forthcoming available online](https://philpapers.org/archive/VACWPA.pdf)]
 

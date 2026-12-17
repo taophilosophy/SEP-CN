@@ -577,7 +577,7 @@ Harman and Street have advanced explanatory challenges to moral properties that 
 
 [^mancosu-2008]: –––, 2008, “Mathematical Explanation: Why it Matters”, in P. Mancosu (ed.), *The Philosophy of Mathematical Practice*, Oxford University Press, pp. 134–150.
 
-[^mancosu-2021]: –––, 2021, “Mathematical Style”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), <https://plato.stanford.edu/archives/win2021/entries/mathematical-style/.>
+[^mancosu-2021]: –––, 2021, “Mathematical Style”, *The Stanford Encyclopedia of Philosophy* (Winter 2021 Edition), Edward N. Zalta (ed.), <https://plato.stanford.edu/archives/win2021/entries/mathematical-style/>.
 
 [^mancosu-2023]: Mancosu, P. and Mugnai, M. 2023, *Syllogistic Logic and Mathematical Proof*, Oxford University Press.
 

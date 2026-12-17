@@ -1072,7 +1072,7 @@ A few months before stepping down, the military government had proclaimed a “s
 
 [^margáin-1978]: Margáin, Hugo, 1978, *Racionalidad, lenguaje y filosofía*, Mexico: UNAM.
 
-[^martí-1998]: Martí, Oscar, 1998, “Analytical Philosophy in Latin America”, in *Routledge Encyclopedia of Philosophy,* Taylor and Francis. Retrieved 5 Mar. 2023, from <https://www.rep.routledge.com/articles/thematic/analytical-philosophy-in-latin-america/v-1.> doi:10.4324/9780415249126-ZA001-1
+[^martí-1998]: Martí, Oscar, 1998, “Analytical Philosophy in Latin America”, in *Routledge Encyclopedia of Philosophy,* Taylor and Francis. Retrieved 5 Mar. 2023, from <https://www.rep.routledge.com/articles/thematic/analytical-philosophy-in-latin-america/v-1>. doi:10.4324/9780415249126-ZA001-1
 
 [^mastroleo-2020]: Mastroleo, Ignacio, et al., 2020, “Allocating Scarce Unproven Interventions during Public Health Emergencies: Insights from the WHO MEURI Framework”, *The American Journal of Bioethics*, 20 (9): 41–44.
 

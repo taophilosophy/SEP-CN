@@ -47,15 +47,15 @@
 - [x] A2.7 T036 term_harvest 五路引擎＋缓存（I 组硬条件；全库 parity 2,420/2,420；`results/a2-7-report.md`）
 - [x] A2.8 T037 术语在线四件（**经 ADR-0126 冻结退役**：四件＋依赖已删，2026-12-17；非迁移完成）
 - [x] A2.9 T038 mandatory_backfill 迁 `sep task backfill`（幂等＋indent=1 单测；retire 清单归 A3.2；`results/a2-9-report.md`）
-- [ ] A3.0 T068 伞任务：Tier A＋B Python 计数 0＋tools.md 同步
-- [ ] A3.1 T040 测试与 golden 迁 Rust（**补遗口径**：实测 60 件测试＝58 `test_*`＋2 辅助，任务书“77”为旧口径；测试分三批见 A3.1b，golden 53 案例中 31 件 python-oracle 换轨见 A3.1c；迁一件、验一件、删一件；A0.0 同规）
-- [ ] A3.2 T041 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 Tier C＋uv 链路；85 ported／9 partial／81 测试已随对件删除，不重复；终验 `git ls-files 'tools/*.py'` 为空
-- [ ] A3.3 T042 `git ls-files 'tools/*.py'` 为空＋CI 绿
-- [ ] A3.4 T055／T069 unittest 门移除＋CI 去 Python＋红项演练（**补遗验收**：CodeQL 去 `python` 语言、`sonar.yml` 去 3 个 python 规则键、`checks.yml` 去 setup-python；`create-pdf.yml` 豁免单独登记）
+- [x] A3.0 T068 伞任务：Tier A＋B Python 计数 0＋tools.md 同步（**完成 2026-12-18**：`tools/*.py` 0、台账 total=0／已删 197、`rules/05/tools.md` 同步；证据 `results/a3-0-report.md`）
+- [x] A3.1 T040 测试与 golden 迁 Rust（**补遗口径**：实测 60 件测试＝58 `test_*`＋2 辅助，任务书“77”为旧口径；测试分三批见 A3.1b，golden 53 案例中 31 件 python-oracle 换轨见 A3.1c；迁一件、验一件、删一件；A0.0 同规）——**收口 2026-12-18**：`cargo test --locked` 1179 passed／0 failed、`golden --all` 53/53、golden meta python 命令 0、`tools/tests` 无 `.py`；证据 `results/a3-1-close-report.md`（原 `a3-1-report.md` 保留为首批快照）
+- [x] A3.2 T041 残项收口与终验：13 retire（含 `tools/__init__.py`）＋6 Tier C＋uv 链路；85 ported／9 partial／81 测试已随对件删除，不重复；终验 `git ls-files 'tools/*.py'` 为空——**完成 2026-12-18**：`pyproject.toml`／`uv.lock`／`.venv`／`uv-shadow.yml` 均退役，13 retire＋6 Tier C 全删、0 未删净；证据 `results/a3-2-report.md`
+- [x] A3.3 T042 `git ls-files 'tools/*.py'` 为空＋CI 绿——**完成 2026-12-18**：27 门全 `state/sep`、`sep check --all` 27/27、`golden --all` 53/53；证据 `results/a3-3-report.md`
+- [x] A3.4 T055／T069 unittest 门移除＋CI 去 Python＋红项演练（**补遗验收**：CodeQL 去 `python` 语言、`sonar.yml` 去 3 个 python 规则键、`checks.yml` 去 setup-python；`create-pdf.yml` 豁免单独登记）——**完成 2026-12-18**：`checks.yml` 无 setup-python／unittest，`codeql.yml` 无 python，`sonar.yml` 4 条 python 键清零，`create-pdf.yml` 豁免；红→绿见 `results/a3-4-report.md`、`results/a3-8-redgreen.log`；证据 `results/a3-4-report.md`
 - [x] A3.5 文档与契约命令清零（**补遗**：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts 等 `python tools/…` 换 `sep` 等价；ADR 与历史 results 豁免；验收白名单外 `rg 'python tools/'` 0）
-- [ ] A3.6 specs 活跃证据脚本退役（**补遗**：14 件逐件迁 `sep` 子命令／Rust 测试／结果快照；035 `entry_pdf` 随 PDF 豁免；验收活跃引用 0 或逐条豁免）
+- [x] A3.6 specs 活跃证据脚本退役（**补遗**：14 件逐件迁 `sep` 子命令／Rust 测试／结果快照；035 `entry_pdf` 随 PDF 豁免；验收活跃引用 0 或逐条豁免）——**完成 2026-12-18**：4 `migrate-sep`（en-patches --refresh／toc-titles／phase12／audit citations）＋2 `rust-test`（term_collision_notes／d7_closure）＋7 快照＋1 PDF 豁免；manifest history 462／active 0／exempt 1；证据 `results/a3-6-close-report.md`、`a3-6-final-disposition.tsv`
 - [x] A3.7 历史 specs .py 冻结登记（**补遗**：约 446 件一次性脚本建 `results/py-history-manifest.tsv`，不迁 Rust、不进删除面；与 `git ls-files` 对账 0 漏登）
-- [ ] A3.8 零 Python 防复发门（**补遗**：`sep check python-zero`；`tools/*.py`=0、`specs/**/*.py` ⊆ 冻结清单、活跃文档引用 0；新增即红）
+- [x] A3.8 零 Python 防复发门（**补遗**：`sep check python-zero`；`tools/*.py`=0、`specs/**/*.py` ⊆ 冻结清单、活跃文档引用 0；新增即红）——**完成 2026-12-18**：门入 `--list-gates` 27 门／`--all`，5 单测＋红→绿演练，真库绿；证据 `results/a3-8-report.md`、`a3-8-redgreen.log`
 - [x] A4.1 T064 `cli/*` 域拆分（lib.rs 减负；语义不变）
 - [x] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）——**待执行（等日历）**：2026-12-10 复核 `results/` 无任何 `netbuild-*.md`，0/4，原“部分完成”不成立
@@ -180,7 +180,7 @@
 | A0.0b 台账与死引用刷新 | 1 | 1 | 0 |
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
-| A | 43 | 35 | 8 |
+| A | 43 | 42 | 1 |
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
@@ -190,7 +190,7 @@
 | H | 4 | 4 | 0 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 63 | 56 |
+| 合计 | 119 | 70 | 49 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
@@ -275,5 +275,7 @@
 > 2026-12-16 rev 49：**A4.2 release 首跑完成**——`v0.1.0` 首触（`49736114182`）因 syft 1.18 不支持 `spdx-json@3.0.1` 按裁定停手不降级；核上游 PR #4269（v1.46.0 起支持，格式标识 `spdx-json@3.0`，tools-golang `v3_0` 输出 SPDX 3.0.1），改 `release.yml` syft v1.57.2＋`spdx-json@3.0`＋jq 3.0.1 校验，重打 `v0.1.0` 后 run `49741454391` 成功：3 附件（sep／sep-core.spdx.json／SHA256SUMS）＋attestation＋release note（rustc／cargo／lock 哈希）；下载复核 sha256 相符、specVersion／@context 3.0.1、ISO/IEC 命中 0。证据 `results/a4-2-report.md`。计数 A 组 31／43、合计 59／119。
 
 > 2026-12-17 rev 50：**A2.3 逐差审计＋全量归一重生成＋转换器链删件；A2.8 ADR-0126 退役**——逐差判定账 5,451 hunk／0 未归类（`results/a2-3-diff-dispositions.tsv`、`results/a2-3-diff-review-report.md`）；修转换器 B1–B5（特殊表宏展开 877→0、数学区反斜杠转义 166→0、裸链误包 71 处、字面美元、哨兵泄漏；提交 `e24b5ce89`）；经用户批准执行 `sep convert all --write --normalize`（1876 ok）；`convert check-all --normalize` **1876/1876＋547/547 全等**；`check --all` 27/27、`golden --all` 53/53（3 例 en 基线快照重录）、cargo 1113 passed；删 yuanwen／parser／en_patch_lib（`525da5727`）与 ADR-0126 退役 11 件（`2442fe7e6`），`tools/*.py`＝0；A2.2／A2.3／A2.4／A2.8 关闭；计数 A 35／43、合计 63／119。
+
+> 2026-12-18 rev 51：**A 组收口（A3.0／A3.1／A3.2／A3.3／A3.4／A3.6／A3.8 完成；A 组 42／43，余 A4.3 等日历）**——① A3.0：`tools/*.py` 0、台账 197 已删、`tools.md` 同步（`a3-0-report.md`）；② A3.1：测试 60 件全迁／删、`cargo test --locked` 1179 passed（lib 1156＋集成 23）、`golden --all` 53/53、golden meta python 命令 0（`a3-1-close-report.md`）；③ A3.2：13 retire＋6 Tier C＋`pyproject.toml`／`uv.lock`／`.venv`／`uv-shadow.yml` 退役，0 未删净（`a3-2-report.md`）；④ A3.3：27 门全 `state/sep`、`check --all` 27/27（`a3-3-report.md`）；⑤ A3.4：`checks.yml` 去 setup-python／unittest、`codeql.yml` 去 python、`sonar.yml` 4 条 python 键清零、`create-pdf.yml` 单独豁免；红→绿演练与 CI 红项根因修复（normalize 裸 URL／空有序项，重转 68 词条／69 en 文件；`a3-4-report.md`、`a3-8-redgreen.log`）；⑥ A3.6：4 `migrate-sep`（`en-patches --refresh`／`toc-titles`／`phase12`／`audit citations`）＋2 `rust-test`（`term_collision_notes`／`d7_closure`）＋7 快照＋1 PDF 豁免；manifest 463 行＝history 462／active 0／exempt 1；新增 `sep phase12`、`sep audit citations scan|build|mirror|check`、`phase12.rs`、`citations_ledger.rs`、`tests/{d7_closure,term_collision_notes}.rs`（`a3-6-close-report.md`、`a3-6-final-disposition.tsv`）；⑦ A3.8：`sep check python-zero` 入 27 门／`--all`，5 单测＋红→绿（`a3-8-report.md`）。合计 119：**70 完成／49 剩余**（E 5、G2 1、I 34、Z 8、A4.3 1）。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

@@ -428,7 +428,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^halpern-1998]: Halpern, Diane F., 1998, “Teaching Critical Thinking for Transfer Across Domains: Disposition, Skills, Structure Training, and Metacognitive Monitoring”, *American Psychologist*, 53(4): 449–455. doi:10.1037/0003-066X.53.4.449
 
-[^halpern-2016]: –––, 2016, *Manual: Halpern Critical Thinking Assessment*, Mödling, Austria: Schuhfried. Available at <https://pdfcoffee.com/hcta-test-manual-pdf-free.html> last accessed 2022 07 16.
+[^halpern-2016]: –––, 2016, *Manual: Halpern Critical Thinking Assessment*, Mödling, Austria: Schuhfried. Available at <https://pdfcoffee.com/hcta-test-manual-pdf-free.html>; last accessed 2022 07 16.
 
 [^hamby-2014]: Hamby, Benjamin, 2014, *The Virtues of Critical Thinkers*, Doctoral dissertation, Philosophy, McMaster University. [[Hamby 2014 available online](http://hdl.handle.net/11375/15847)]
 
@@ -502,7 +502,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^norris-1990b]: –––, 1990b, *Test on Appraising Observations: Manual*, St. John’s, NL: Institute for Educational Research and Development, Memorial University of Newfoundland, 2nd edition.
 
-[^ocr-2011]: OCR [Oxford, Cambridge and RSA Examinations], 2011, *AS/A Level GCE: Critical Thinking – H052, H452*, Cambridge: OCR. Past papers available at <https://pastpapers.co/ocr/?dir=A-Level/Critical-Thinking-H052-H452> last accessed 2022 07 16.
+[^ocr-2011]: OCR [Oxford, Cambridge and RSA Examinations], 2011, *AS/A Level GCE: Critical Thinking – H052, H452*, Cambridge: OCR. Past papers available at <https://pastpapers.co/ocr/?dir=A-Level/Critical-Thinking-H052-H452>; last accessed 2022 07 16.
 
 [^ontario-2013]: Ontario Ministry of Education, 2013, *The Ontario Curriculum Grades 9 to 12: Social Sciences and Humanities*. Available at [http://www.edu.gov.on.ca/eng/curriculum/secondary/ssciences9to122013.pdf](https://www.edu.gov.on.ca/eng/curriculum/secondary/ssciences9to122013.pdf); last accessed 2022 07 16.
 
@@ -552,7 +552,7 @@ As to creative thinking, it overlaps with critical thinking (Bailin 1987, 1988)[
 
 [^simpson-1966]: Simpson, Elizabeth, 1966–67, “The Classification of Educational Objectives: Psychomotor Domain”, *Illinois Teacher of Home Economics*, 10(4): 110–144, ERIC document ED0103613. [[Simpson 1966–67 available online](https://eric.ed.gov/?id=ED010368)]
 
-[^skolverket-2018]: Skolverket, 2018, *Curriculum for the Compulsory School, Preschool Class and School-age Educare*, Stockholm: Skolverket, revised 2018. Available at <https://www.skolverket.se/download/18.31c292d516e7445866a218f/1576654682907/pdf3984.pdf> last accessed 2022 07 15.
+[^skolverket-2018]: Skolverket, 2018, *Curriculum for the Compulsory School, Preschool Class and School-age Educare*, Stockholm: Skolverket, revised 2018. Available at <https://www.skolverket.se/download/18.31c292d516e7445866a218f/1576654682907/pdf3984.pdf>; last accessed 2022 07 15.
 
 [^smith-1953]: Smith, B. Othanel, 1953, “The Improvement of Critical Thinking”, *Progressive Education*, 30(5): 129–134.
 

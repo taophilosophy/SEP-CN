@@ -6,6 +6,7 @@ pub mod biblio;
 pub mod catalog;
 pub mod catalog_network;
 pub mod citation_overlap;
+pub mod citations_ledger;
 pub mod cite;
 pub mod clean;
 pub mod divergence;

@@ -252,7 +252,7 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 [^bird-2014]: Bird, A., 2014, “When is There a Group that Knows? Distributed Cognition, Scientific Knowledge, and the Social Epistemic Subject”, in J. Lackey (ed.), *Essays in Collective Epistemology*, Oxford: Oxford University Press, 42–63.
 
-[^blackburn-2014]: Blackburn, S., 2014, “Creativity and Not-So-Dumb Luck”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn. <https://doi.org/10.1093/acprof:oso/9780199836963.003.0008.>
+[^blackburn-2014]: Blackburn, S., 2014, “Creativity and Not-So-Dumb Luck”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn. <https://doi.org/10.1093/acprof:oso/9780199836963.003.0008>.
 
 [^blackwell-1969]: Blackwell, R.J., 1969, *Discovery in the Physical Sciences*, Notre Dame: University of Notre Dame Press.
 
@@ -410,7 +410,7 @@ This essay has illustrated that philosophy of discovery has come full circle. Ph
 
 [^pasquale-2016]: Pasquale, J.-F. de and Poirier, P., 2016, “Convolution and Modal Representations in Thagard and Stewart’s Neural Theory of Creativity: A Critical Analysis ”, *Synthese*, 193: 1535–1560
 
-[^paul-2014a]: Paul, E. S. and Kaufman, S. B. (eds.), 2014a, *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn., <https://doi.org/10.1093/acprof:oso/9780199836963.001.0001.>
+[^paul-2014a]: Paul, E. S. and Kaufman, S. B. (eds.), 2014a, *The Philosophy of Creativity: New Essays*, New York: Oxford Academic online edn., <https://doi.org/10.1093/acprof:oso/9780199836963.001.0001>.
 
 [^paul-2014b]: –––, 2014b, “Introducing: The Philosophy of Creativity”, in Paul, E. S. and Kaufman, S. B. (eds.), *The Philosophy of Creativity: New Essays*, New York: Oxford Academic. doi:10.1093/acprof:oso/9780199836963.003.0001
 

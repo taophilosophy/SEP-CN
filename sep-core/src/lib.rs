@@ -32,6 +32,7 @@ mod mech_audit;
 pub mod merkle;
 mod parser;
 mod patch_pool;
+pub mod phase12;
 mod progress;
 mod qa_sample;
 mod qchain;
@@ -49,9 +50,9 @@ pub mod termbase;
 mod yuanwen;
 
 pub use cli::{
-    AssembleCommand, AuditCommand, CatalogCommand, CheckCommand, Cli, Command, ConvertCommand, Diagnostic,
-    DivergenceCommand, Envelope, FetchCommand, JournalCommand, RegistryCommand, SpecsCommand, SyncCommand, TaskCommand,
-    print_envelope,
+    AssembleCommand, AuditCommand, CatalogCommand, CheckCommand, CitationsCommand, Cli, Command, ConvertCommand,
+    Diagnostic, DivergenceCommand, Envelope, FetchCommand, JournalCommand, RegistryCommand, SpecsCommand, SyncCommand,
+    TaskCommand, print_envelope,
 };
 pub use cli::{EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
 

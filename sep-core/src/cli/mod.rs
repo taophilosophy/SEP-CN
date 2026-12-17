@@ -16,7 +16,7 @@ mod ops;
 mod term;
 
 pub use catalog::{CatalogCommand, ConvertCommand, SpecsCommand};
-pub use check::{AuditCommand, CheckCommand, DivergenceCommand};
+pub use check::{AuditCommand, CheckCommand, CitationsCommand, DivergenceCommand};
 pub use fetch::{FetchCommand, SyncCommand};
 pub use journal::JournalCommand;
 pub use ops::{AssembleCommand, TaskCommand};
@@ -356,6 +356,36 @@ pub enum Command {
         #[command(subcommand)]
         command: RegistryCommand,
     },
+    /// 阶段 1.2 编排（062 SOP）：HTML 重抓·基线更新·补丁复核·转换进度
+    Phase12 {
+        /// 显式抓取（默认即抓取；--no-fetch 时跳过）
+        #[arg(long)]
+        fetch: bool,
+        /// 只复核出报告，不抓取
+        #[arg(long = "no-fetch")]
+        no_fetch: bool,
+        /// 并发配置 A=16／B=64
+        #[arg(long, default_value = "A")]
+        config: String,
+        /// 限定抓取词条数
+        #[arg(long)]
+        limit: Option<usize>,
+        /// 限定抓取词条（可多个）
+        #[arg(long, num_args = 1..)]
+        only: Vec<String>,
+        /// 抓取后不转换
+        #[arg(long = "no-convert")]
+        no_convert: bool,
+        /// en/ 变化后重建 B3.1／B3.2 账本与池
+        #[arg(long = "rebuild-b3")]
+        rebuild_b3: bool,
+        /// 结果目录（默认 specs/062-phase12-recheck/results）
+        #[arg(long = "out-dir")]
+        out_dir: Option<PathBuf>,
+        /// 干跑：不写任何文件
+        #[arg(long = "no-write")]
+        no_write: bool,
+    },
 }
 
 /// 域路由不应命中的兜底：保持可诊断的内部错误，而非 panic。
@@ -387,7 +417,8 @@ pub(crate) fn dispatch(command: Command, root: &Path) -> Envelope {
         | Command::QaSample { .. }
         | Command::Qchain { .. }
         | Command::MechAudit { .. }
-        | Command::Golden { .. } => ops::dispatch(command, root),
+        | Command::Golden { .. }
+        | Command::Phase12 { .. } => ops::dispatch(command, root),
     }
 }
 

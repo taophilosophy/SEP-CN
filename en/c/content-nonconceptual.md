@@ -429,7 +429,7 @@ An [enhanced copy of the bibliography for this entry with links at PhilPapers](h
 
 [^millikan-1984]: Millikan, R. G., 1984. *Language, Thought and Other Biological Categories*, Cambridge MA: MIT Press.
 
-[^mitchell-2018]: Mitchell, J., 2018. On the non-conceptual content of affective-evaluative experience. *Synthese*. <https://doi.org/10.1007/s11229-018-1872-y.>
+[^mitchell-2018]: Mitchell, J., 2018. On the non-conceptual content of affective-evaluative experience. *Synthese*. <https://doi.org/10.1007/s11229-018-1872-y>.
 
 [^mithen-1996]: Mithen, S., 1996. *The Prehistory of the Mind*, London: Thames and Hudson.
 

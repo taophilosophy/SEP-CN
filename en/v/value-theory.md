@@ -351,7 +351,7 @@ The questions of whether there is such a thing as agent-relative value, and if s
 
 [^scheffler-1983]: Scheffler, Samuel, 1983. *The Rejection of Consequentialism*, Oxford: Oxford University Press.
 
-[^schroeder-2005]: Schroeder, Mark, 2005. Cudworth and Normative Explanations. *Journal of Ethics and Social Philosophy*, vol 1, issue 3. <www.jesp.org.>
+[^schroeder-2005]: Schroeder, Mark, 2005. Cudworth and Normative Explanations. *Journal of Ethics and Social Philosophy*, vol 1, issue 3. <www.jesp.org>.
 
 [^schroeder-2007]: –––, 2007. “Teleology, Agent-Relative Value, and ‘Good’”, *Ethics*, 116: 265–295.
 

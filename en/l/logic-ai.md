@@ -903,7 +903,7 @@ I am grateful to John McCarthy, who read an early draft of this article and prov
 
 [^hintikka-1962]: Hintikka, Jaakko, 1962, *Knowledge and Belief*, Ithaca, New York: Cornell University Press.
 
-[^hitchcock-2022]: Hitchcock, Christopher, 2022, “Causal models”, in *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL $= \langle$<https://plato.stanford.edu/archives/spr2022/entries/causal-models/$\rangle$.>
+[^hitchcock-2022]: Hitchcock, Christopher, 2022, “Causal models”, in *The Stanford Encyclopedia of Philosophy*, Edward N. Zalta (ed.), URL $= \langle$<https://plato.stanford.edu/archives/spr2022/entries/causal-models/>$\rangle$.
 
 [^hobbs-2005]: Hobbs, Jerry and Gordon, Andrew, 2005, “Encoding knowledge of commonsense psychology”, *7th International Symposium on Logical Formalizations of Commonsense Reasoning.* May 22–24, 2005, Corfu, Greece.
 

@@ -697,7 +697,7 @@ At the moment, philosophical debates about the appropriate conceptual and explan
 
 [^pradeu-2016]: Pradeu, Thomas, 2016, “Organisms or Biological Individuals? Combining Physiological and Evolutionary Individuality”, *Biology & Philosophy*, 31(6): 797–817. doi:10.1007/s10539-016-9551-1
 
-[^pradeu-2012]: Pradeu, Thomas, and Edwin L. Cooper, 2012, “The Danger Theory: 20 Years Later”, *Frontiers in Immunology*, 3(September). <https://doi.org/10.3389/fimmu.2012.00287.>
+[^pradeu-2012]: Pradeu, Thomas, and Edwin L. Cooper, 2012, “The Danger Theory: 20 Years Later”, *Frontiers in Immunology*, 3(September). <https://doi.org/10.3389/fimmu.2012.00287>.
 
 [^provine-1989]: Provine, Will B., 1989, “Progress in Evolution and Meaning in Life”, in Matthew H. Nitecki, *Evolutionary Progress*, Chicago: University of Chicago Press, 49–74.
 

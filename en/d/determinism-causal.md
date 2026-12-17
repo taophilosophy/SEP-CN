@@ -383,7 +383,7 @@ The author would like to acknowledge the invaluable help of John Norton in the p
 
 [^wallace-2020]: Wallace, D., 2020, “Lessons from Realistic Physics for the Metaphysics of Quantum Theory,” *Synthese*, 197: 4303–4318.
 
-[^werndl-2016]: Werndl, C., 2016, *The Oxford Handbook of Philosophy of Science*, Oxford: Oxford University Press. Online at <www.oxfordhandbooks.com> December 2015.
+[^werndl-2016]: Werndl, C., 2016, *The Oxford Handbook of Philosophy of Science*, Oxford: Oxford University Press. Online at <www.oxfordhandbooks.com>, December 2015.
 
 [^winnie-1997]: Winnie, J. A., 1997, “Deterministic Chaos and the Nature of Chance,” in *The Cosmos of Science—Essays of Exploration*, J. Earman and J. Norton (eds.), Pittsburgh: University of Pittsburgh Press, pp. 299–324.
 

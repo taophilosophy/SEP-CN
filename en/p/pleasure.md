@@ -770,7 +770,7 @@ Bertrand Russell, in his behaviorist-influenced 1921, also accomodates inactive 
 
 [^katz-1982]: Katz, Leonard D., 1982, “Hedonic arousal, memory and motivation,” *Behavioral and Brain Sciences*, 5(1): 60. A commentary on Wise 1982 by a philosopher, showing how to interpret and state Wise’s scientific views in a way friendly to elements of the simple picture of pleasure.
 
-[^katz-1986]: Katz, Leonard D., 1986, *Hedonism as Metaphysics of Mind and Value*. Ph.D. diss., Princeton University, published and distributed through ProQuest/UMI (URL = <http://www.umi.com/umi/dissertations).> An attempt to revive and reform pleasure-centered theorizing in both areas, in the spirit of the simple picture of pleasure. Includes discussion of the ancients, utilitarians, and of neuroscience through 1985. The last is updated in §3 below. Some points are used and some improved upon or corrected here.
+[^katz-1986]: Katz, Leonard D., 1986, *Hedonism as Metaphysics of Mind and Value*. Ph.D. diss., Princeton University, published and distributed through ProQuest/UMI (URL = <http://www.umi.com/umi/dissertations>). An attempt to revive and reform pleasure-centered theorizing in both areas, in the spirit of the simple picture of pleasure. Includes discussion of the ancients, utilitarians, and of neuroscience through 1985. The last is updated in §3 below. Some points are used and some improved upon or corrected here.
 
 [^katz-2005a]: Katz, Leonard D., 2005a, Review of Fred Feldman, *Pleasure and the Good Life*, *Notre Dame Philosophical Reviews*, 2005.03.02. [[Available online](http://ndpr.nd.edu/review.cfm?id=2021)]
 

@@ -364,7 +364,7 @@ Since Newell and Simon’s Turing award lecture, it has been clear that computer
 
 * ACM (ed.), 2013, [ACM Turing Award Lectures](http://amturing.acm.org/byyear.cfm).
 * [APA Newsletter on Philosophy and Computers](https://cdn.ymaws.com/www.apaonline.org/resource/collection/EADE8D52-8D02-4136-9A2A-729368501E43/v09n1Computers.pdf), 9(1): Fall 2009.
-* Huss, Eric, 1997, [The C Library Reference Guide](http://www.fortran-2000.com/ArnaudRecipes/Cstd/), at Fortran 90+ (<www.fortran-2000.com).>
+* Huss, Eric, 1997, [The C Library Reference Guide](http://www.fortran-2000.com/ArnaudRecipes/Cstd/), at Fortran 90+ (<www.fortran-2000.com>).
 * Smith, Barry, 2012, [“Logic and Formal Ontology”](http://ontology.buffalo.edu/smith/articles/lfo.pdf). A revised version of the paper which appeared in J. N. Mohanty and W. McKenna (eds), 1989, *Husserl’s Phenomenology: A Textbook*, Lanham: University Press of America.
 * Turner, Ray and Amon Eden, 2011, “The Philosophy of Computer Science”, *Stanford Encyclopedia of Philosophy* (Winter 2011 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2011/entries/computer-science/](../c/computer-science.md)>. [This was the previous entry on the philosophy of computer science in the *Stanford Encyclopedia of Philosophy*—see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=computer-science).]
 

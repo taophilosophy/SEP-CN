@@ -416,7 +416,7 @@ I am indebted to SEP’s anonymous readers for their critiques of earlier versio
 
 [^barnes-1982]: –––, 1982. *The Presocratic Philosophers*, London: Routledge & Kegan Paul.
 
-[^béziau-2023]: Béziau, Jean-Yves, 2023. “Ex incompatibilitate sequitur quodlibet (The explosiveness of incompatibility and the compatibility of negation)”, in T. Madigan and J.-Y. Béziau (eds.), *Universal Logic, Ethics, and Truth - Essays in Honor of John Corcoran (1937-2021),* Birkhäuser, Cham, to appear. Downloadable at <http://www.jyb-logic.org/papers.html.>
+[^béziau-2023]: Béziau, Jean-Yves, 2023. “Ex incompatibilitate sequitur quodlibet (The explosiveness of incompatibility and the compatibility of negation)”, in T. Madigan and J.-Y. Béziau (eds.), *Universal Logic, Ethics, and Truth - Essays in Honor of John Corcoran (1937-2021),* Birkhäuser, Cham, to appear. Downloadable at <http://www.jyb-logic.org/papers.html>.
 
 [^benveniste-1956]: Benveniste, Émile, 1956. “Remarks on the function of language in Freudian theory,” reprinted in*Problems in General Linguistics*, M. E. Meek (trans.), Coral Gables: University of Miami Press, 1971, pp. 65–75.
 
@@ -514,7 +514,7 @@ I am indebted to SEP’s anonymous readers for their critiques of earlier versio
 
 [^rahlwes-2022]: Rahlwes, Chris. 2022. “Nāgārguna’s negation”, *Journal of Indian Philosophy*, 50: 307–44.
 
-[^rahlwes-2023]: Rahlwes, Chris. 2023. “Silence and contradiction in the Jaina *Saptabhangī*, *Journal of Indian Philosophy*, online version, <https://doi.org/10.1007/s10781-023-09545-5.>
+[^rahlwes-2023]: Rahlwes, Chris. 2023. “Silence and contradiction in the Jaina *Saptabhangī*, *Journal of Indian Philosophy*, online version, <https://doi.org/10.1007/s10781-023-09545-5>.
 
 [^raju-1954]: Raju, P. T., 1954. “The principle of four-cornered negation in Indian philosophy,” *Review of Metaphysics*, 7: 694–713.
 

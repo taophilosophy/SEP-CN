@@ -22,8 +22,9 @@
     200 字符；无 docstring 记空。
   * last_ref_date：`git log -1 --format=%as -- <path>` 的等价聚合实现
     （单次 `git log --format=%as --name-only` 按路径取首次出现），无记录记空。
-  * category：`active-a3-6`（A3.6 点名的 13 件活跃证据脚本）、
+  * category：`active-a3-6`（A3.6 收口后为空；保留键以兼容计数）、
     `exempt-pdf`（035 entry_pdf，随 PDF 豁免）、其余为 `history`。
+    A3.6 迁移完成后原 13 个活跃脚本全部降为 `history`（2026-12-17）。
 
 用法：
   python specs/073-residual-consolidation/bin/a3_7_manifest.py
@@ -45,21 +46,7 @@ REPO = pathlib.Path(__file__).resolve().parents[3]
 OUT_REL = "specs/073-residual-consolidation/results/py-history-manifest.tsv"
 SELF_REL = "specs/073-residual-consolidation/bin/a3_7_manifest.py"
 
-ACTIVE_A3_6 = {
-    "specs/013-person-attribution/bin/gnd_triage.py",
-    "specs/039-md-standardization/bin/migrate_en_patches.py",
-    "specs/044-b0b1-baseline/bin/b0_scan_all.py",
-    "specs/058-term-full-reextraction/bin/term_collision_notes.py",
-    "specs/059-toc-title-normalize/bin/recheck.py",
-    "specs/060-six-axis-quality-gates/bin/nonlatin_scan.py",
-    "specs/062-phase12-recheck/bin/phase12.py",
-    "specs/070-full-rust-migration/bin/t013_check.py",
-    "specs/073-residual-consolidation/bin/citations_ledger.py",
-    "specs/073-residual-consolidation/bin/d7_check.py",
-    "specs/073-residual-consolidation/bin/p11_reclass.py",
-    "specs/073-residual-consolidation/bin/p11_triage.py",
-    "specs/078-independent-security-audit/bin/audit.py",
-}
+ACTIVE_A3_6: set[str] = set()  # 2026-12-17 A3.6 收口：原 13 件全部降为 history
 
 EXEMPT_PDF = {
     "specs/035-entry-pdf/bin/entry_pdf.py",

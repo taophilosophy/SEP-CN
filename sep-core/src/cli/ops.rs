@@ -378,6 +378,29 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
             list,
             check_map,
         } => crate::golden::run(root, case.as_deref(), all, list, check_map),
+        Command::Phase12 {
+            fetch: _,
+            no_fetch,
+            config,
+            limit,
+            only,
+            no_convert,
+            rebuild_b3,
+            out_dir,
+            no_write,
+        } => crate::phase12::run(
+            root,
+            crate::phase12::Phase12Args {
+                fetch: !no_fetch,
+                config,
+                limit,
+                only,
+                no_convert,
+                rebuild_b3,
+                out_dir,
+                no_write,
+            },
+        ),
         other => wrong_domain("ops", &other),
     }
 }

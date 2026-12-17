@@ -31,7 +31,8 @@ static CODE_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`\n]*`")
 static HTML_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>\n]*>").unwrap());
 // `$` 与暂存占位符（STASH_OPEN/CLOSE）排除：裸链后紧跟数学（`https://…/$x$`）时
 // 数学已被 stash_protected_spans 换成占位符，不得被吞进自动链接。
-static BARE_URL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?:https?://|www\.)[^\s<>$\x18\x19]+").unwrap());
+static BARE_URL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?:https?://|www\.)[^\s<>$\[\]\x18\x19]+").unwrap());
 static EMAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
         r"[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)+",
@@ -202,13 +203,13 @@ fn normalize_list_markers(lines: &mut [String], fences: &[bool]) {
         // 历史形态相同（073-A2.3c 判例，2026-12-13）。
         let rest = &line[pos..];
         let digits = rest.bytes().take_while(|b| b.is_ascii_digit()).count();
-        let ol_digits = if digits > 0 && digits + 1 < rest.len() {
-            let b = rest.as_bytes();
-            if (b[digits] == b'.' || b[digits] == b')') && (b[digits + 1] == b' ' || b[digits + 1] == b'\t') {
-                Some(digits)
-            } else {
-                None
-            }
+        let b = rest.as_bytes();
+        let ol_digits = if digits > 0
+            && digits < b.len()
+            && (b[digits] == b'.' || b[digits] == b')')
+            && (digits + 1 == b.len() || b[digits + 1] == b' ' || b[digits + 1] == b'\t')
+        {
+            Some(digits)
         } else {
             None
         };
@@ -401,8 +402,22 @@ fn normalize_bare_urls(lines: &mut [String], fences: &[bool]) {
                 if spans.iter().any(|(a, b)| m.start() < *b && m.end() > *a) {
                     return m.as_str().to_string();
                 }
-                let url = m.as_str().trim_end_matches([',', ';', ':']);
-                format!("<{url}>")
+                // 行末标点／不成对的右括号留在自动链接外：`<url>).` 保留原文标点。
+                let raw = m.as_str();
+                let mut end = raw.trim_end_matches([',', ';', ':', '.', '!', '?']).len();
+                loop {
+                    if end > 0 && raw.as_bytes()[end - 1] == b')' {
+                        let close = raw[..end].matches(')').count();
+                        let open = raw[..end].matches('(').count();
+                        if close > open {
+                            end -= 1;
+                            continue;
+                        }
+                    }
+                    break;
+                }
+                let (url, suffix) = raw.split_at(end);
+                format!("<{url}>{suffix}")
             })
             .to_string();
         let s = escape_stray_at(&s);
@@ -1132,6 +1147,11 @@ mod tests {
         );
         // 正文里的年份等非列表形态不动
         assert_eq!(normalize_markdown("in 2020. Text"), "in 2020. Text");
+        // 空项标记（仅 `N.` 无尾随空格）同样是列表项，必须归一（MD029）
+        assert_eq!(
+            normalize_markdown("1.\n\n1. a\n\n5.\n\n1. b"),
+            "1.\n\n1. a\n\n1.\n\n1. b"
+        );
     }
 
     #[test]
@@ -1173,6 +1193,18 @@ mod tests {
     fn urls_in_html_attributes_are_not_wrapped() {
         let out = normalize_markdown("<a href=\"https://example.org/x\">x</a>");
         assert_eq!(out, "<a href=\"https://example.org/x\">x</a>");
+    }
+
+    #[test]
+    fn bare_url_keeps_trailing_punctuation_and_footnote() {
+        let out =
+            normalize_markdown("(Benson 1989; https://www.libertarianism.org/topics/law-merchant)[^benson-1989].");
+        assert_eq!(
+            out,
+            "(Benson 1989; <https://www.libertarianism.org/topics/law-merchant>)[^benson-1989]."
+        );
+        let out = normalize_markdown("See https://en.wikipedia.org/wiki/Foo_(bar), ok.");
+        assert_eq!(out, "See <https://en.wikipedia.org/wiki/Foo_(bar)>, ok.");
     }
 
     #[test]

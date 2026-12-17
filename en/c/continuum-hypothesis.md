@@ -581,7 +581,7 @@ Assuming that the conjecture holds the case of CH parallels that of ¬CH, only n
 1. for every such *A* the associated *T*<sub>*A*</sub> contains ¬CH, and
 1. there is a *T*<sub>*A*</sub> which is maximal, namely, *T*<sub>(∗)</sub> and this theory contains 2<sup>ℵ₀</sup> = ℵ₂.
 
-5.
+1.
 
 1. there are Σ22-axioms *A* such that ZFC + *A* is Ω-complete for Σ22
 1. for every such *A* the associated *T*<sub>*A*</sub> contains CH, and

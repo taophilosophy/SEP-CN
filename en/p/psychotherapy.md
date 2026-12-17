@@ -229,7 +229,7 @@ As a growing research area, the philosophy of psychotherapy offers new ways to a
 ## Other Internet Resources
 
 * Society of Clinical Psychology, [Psychological Treatments](https://societyofclinicalpsychology.org/resources/psychological-treatments/)
-* Making Therapy Better, Podcast (<https://makingtherapybetter.com/what-makes-therapy-work-with-scott-miller-phd/)>
+* Making Therapy Better, Podcast (<https://makingtherapybetter.com/what-makes-therapy-work-with-scott-miller-phd/>)
 * International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use (ICH), 2016, *Integrated Addendum to ICH E6(R1): Guideline for Good Clinical Practice*, Geneva: ICH. [[ICH 2016 available online](https://database.ich.org/sites/default/files/E6_R2_Addendum.pdf)]
 
 ## Related Entries

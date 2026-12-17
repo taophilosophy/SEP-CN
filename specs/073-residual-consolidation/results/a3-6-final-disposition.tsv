@@ -1,0 +1,15 @@
+script	final_disposition	rust_or_snapshot_evidence	active_refs_final
+specs/013-person-attribution/bin/gnd_triage.py	snapshot	results/gnd-triage-2026-11-26.tsv；sep check terms latest_ledger 只读消费；manifest history	0（.github/SECURITY.md 已标历史冻结脚本）
+specs/039-md-standardization/bin/migrate_en_patches.py	migrate-sep	Rust yuanwen::patches；sep check en-patches --refresh；rules/05/patches.md 已改；manifest history	0
+specs/044-b0b1-baseline/bin/b0_scan_all.py	snapshot	results/b0-scan-all.json；baseline/en-template/template-contract.md §7 已标历史冻结；manifest history	0
+specs/058-term-full-reextraction/bin/term_collision_notes.py	rust-test	sep-core/tests/term_collision_notes.rs（6 passed）；terms.tpl→zh/shu-yu-biao 已重渲染；manifest history	0
+specs/059-toc-title-normalize/bin/recheck.py	migrate-sep	sep check toc-titles（checks/toc_titles.rs 6 tests）；rules/01 已改；manifest history	0（规范文档已指 Rust 命令）
+specs/060-six-axis-quality-gates/bin/nonlatin_scan.py	snapshot	results/nonlatin-scan.json；specs/060 spec／ q1-cite 已标历史冻结；manifest history	0
+specs/062-phase12-recheck/bin/phase12.py	migrate-sep	sep phase12（phase12.rs 8 tests）；specs/062 spec/sop 与 specs/063 已改指 Rust；manifest history	0（历史命令注记保留）
+specs/070-full-rust-migration/bin/t013_check.py	snapshot	results/t013/T013-0.md 等结果快照；manifest history	0
+specs/073-residual-consolidation/bin/citations_ledger.py	migrate-sep	sep audit citations scan|build|mirror|check（citations_ledger.rs 7 tests）；baseline/citations/README 与镜像已改；manifest history	0
+specs/073-residual-consolidation/bin/d7_check.py	rust-test	sep-core/tests/d7_closure.rs（5 passed）；rules/03 判例表指针已改；manifest history	0
+specs/073-residual-consolidation/bin/p11_reclass.py	snapshot	results/h1-484-reclass.tsv 等快照；manifest history	0
+specs/073-residual-consolidation/bin/p11_triage.py	snapshot	results/p11-* 结果快照；specs/073 spec 与 specs/076 已标历史冻结；manifest history	0
+specs/078-independent-security-audit/bin/audit.py	snapshot	specs/078 results/* 快照；spec 已改为历史结果快照；manifest history	0
+specs/035-entry-pdf/bin/entry_pdf.py	exempt-pdf	PDF 链 ADR-0107 §5 豁免；create-pdf.yml 保留；manifest exempt-pdf	豁免（PDF 链）

@@ -2,11 +2,11 @@
 
 - 正本：`citations.json`（本目录，唯一事实源）。
 - 镜像：`specs/060-six-axis-quality-gates/results/q1-cite-ledger.md`，由生成器自动产出，**只读，勿手改**。
-- 生成器：`specs/073-residual-consolidation/bin/citations_ledger.py`
-  - `scan` 只读扫描并打印摘要；
-  - `build` 生成／更新正本（已有条目只刷新自动字段，不覆盖人工字段）；
-  - `mirror` 从正本生成 060 镜像；
-  - `check` 校验字段、hash 与镜像 SHA 一致性（幂等只读判官）。
+- 生成器：Rust `sep audit citations`（073-A3.6 自 `specs/073-residual-consolidation/bin/citations_ledger.py` 迁移）
+  - `sep audit citations scan` 只读扫描并打印摘要；
+  - `sep audit citations build` 生成／更新正本（已有条目只刷新自动字段，不覆盖人工字段）；
+  - `sep audit citations mirror` 从正本生成 060 镜像；
+  - `sep audit citations check` 校验字段、hash 与镜像 SHA 一致性（幂等只读判官）。
 
 ## 口径
 

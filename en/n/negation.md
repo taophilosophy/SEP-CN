@@ -816,7 +816,7 @@ We would like to thank a number of anonymous referees of the Stanford Encycloped
 
 [^berto-2014]: Berto, F., 2014, “A Modality Called ‘Negation’”, *Mind*, 124: 761–793.
 
-[^berto-2019]: Berto, F. and G. Restall, 2019, “Negation on the Australian Plan”, *Journal of Philosophical Logic*, <https://doi.org/10.1007/s10992-019-09510-2.>
+[^berto-2019]: Berto, F. and G. Restall, 2019, “Negation on the Australian Plan”, *Journal of Philosophical Logic*, <https://doi.org/10.1007/s10992-019-09510-2>.
 
 [^bimbó-2008]: Bimbó, K. and J.M. Dunn, 2008, *Generalized Galois Logics. Relational Semantics of Nonclassical Logical Calculi*, Stanford: CSLI Publications.
 

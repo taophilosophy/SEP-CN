@@ -462,7 +462,7 @@ where that participation is part of our inheritance thorough social solidarity w
 * [Sin](https://www.newadvent.org/cathen/14004b.htm), in the *Catholic Encyclopedia*.
 * [Bibliography on Sin](https://philpapers.org/browse/sin) at philpapers.org.
 * [Bibliography on Evil](https://philpapers.org/browse/evil) at philpapers.org.
-* [Why Talk About Structural Sin?](https://www.thepublicdiscourse.com/2019/01/48918/), at <www.thepublicdiscourse.com.>
+* [Why Talk About Structural Sin?](https://www.thepublicdiscourse.com/2019/01/48918/), at <www.thepublicdiscourse.com>.
 
 ## Related Entries
 

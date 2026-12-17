@@ -1,6 +1,6 @@
 {
  "schema": "sep-cn/citations/v1",
- "generated_by": "specs/073-residual-consolidation/bin/citations_ledger.py",
+ "generated_by": "sep audit citations build",
  "scan_profile": "nonlatin-scan/pre-2026-11-25T0717 (dedup hint count)",
  "count": 314,
  "citations": [

@@ -769,7 +769,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 [^haakonssen-2012]: –––, 2012, “Enlightenment and the Ubiquity of Natural Law,” *Time in the Age of Enlightenment*, W. Schmale (ed.), Bochum: Winkler, pp.
 
-[^haakonssen-2010]: –––, 2010, “Natural Law and Personhood: Samuel Pufendorf on Social Explanation,” European University Institute, *Max Weber Program Lecture No. 2010/06*, CADMUS: EUI Research Repository – <https://hdl.handle.net/1814/14934.>
+[^haakonssen-2010]: –––, 2010, “Natural Law and Personhood: Samuel Pufendorf on Social Explanation,” European University Institute, *Max Weber Program Lecture No. 2010/06*, CADMUS: EUI Research Repository – <https://hdl.handle.net/1814/14934>.
 
 [^haakonssen-2006]: –––, 2006, “German Natural Law,” in *The Cambridge History of Eighteenth-Century Political Thought*, M. Goldie and R. Wokler (eds.), New York: Cambridge University Press, pp. 251–90.
 
@@ -1069,7 +1069,7 @@ On a more abstract, philosophical level the canon has also begun to acknowledge 
 
 [^moore-1983]: –––, and M. Silverthorne, 1983, “Gershom Carmichael and the Natural Jurisprudence Tradition in Eighteenth-Century Scotland,” in *Wealth and Virtue: The Shaping of Political Economy in the Scottish Enlightenment*, I. Hont and M. Ignatieff (eds.), Cambridge: Cambridge University Press, pp. 73–87.
 
-[^moraes-2016]: Moraes, B. B. Q. d., 2016, “Family Law from Pufendorf to the Twenty-first Century: Systems and Microsystems,” *Forum Historia Juris*, at <http://www.forhistiur.de/2016-04-moraes/.>
+[^moraes-2016]: Moraes, B. B. Q. d., 2016, “Family Law from Pufendorf to the Twenty-first Century: Systems and Microsystems,” *Forum Historia Juris*, at <http://www.forhistiur.de/2016-04-moraes/>.
 
 [^moyn-2012]: Moyn, S., 2012, *The Last Utopia. Human Rights in History*, Cambridge, MA: Harvard University Press.
 
