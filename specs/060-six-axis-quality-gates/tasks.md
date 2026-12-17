@@ -33,13 +33,15 @@
 
 | ID | 任务 | 产出 | 验收 | 状态 |
 | ---- | ---- | ---- | ---- | ---- |
-| T-15 | T0 全库摸底 | `state/axis/qchain-latest.json` 与各类命中数 | 六类皆有数；误报样本登记 | in_progress |
+| T-15 | T0 全库摸底 | `state/axis/qchain-latest.json` 与各类命中数 | 六类皆有数；误报样本登记 | done |
 | T-16 | 试金石 3 件 | 三件 q1–q6 工单与人工裁定 | 三件走通至 r1/r2；gate 按预期拦未裁定项 | pending |
 | T-17 | 语域样章基准 | `baseline/register-baseline.md` | 用户裁定 3–5 段后入库 | done（2026-12-01：五段扩展集，用户裁定） |
 | T-18 | 逻辑骨架金样本 | `baseline/logic-baseline.jsonl` | 用户定 100 句试标后扩至 500 句 | blocked（待裁） |
 | T-19 | T1 新件硬拦 | `pipeline.json` 六节点 `gate_owner=true` | 新件 q 链 pass；存量不受影响 | pending |
 | T-20 | T2 存量回炉 | A–Z 分批记录 | 每类残余 0 或全部豁免 | pending |
 | T-21 | T3 固化 | `check_all` GATES 挂六器；CI 绿 | `--list-gates` 含六器；CI 通过 | pending |
+
+> T-15 证据（2026-12-17）：`sep qchain --all`：11 件、rv-03 514／rv-04 5729／rv-05 391（修正误报后；初跑 399）／rv-06 12／rv-07 52／rv-08 215、failed_nodes 0；误报样本 5 条与待裁定 9 条见 `results/t0-baseline-2026-12-17.md`。
 
 ## D 已知限制
 

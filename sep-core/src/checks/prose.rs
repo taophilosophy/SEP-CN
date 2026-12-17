@@ -88,7 +88,10 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                 });
             }
         }
-        let de_text = sent.replace("目的论", "\x00\x00\x00").replace("目的", "\x00\x00");
+        let de_text = sent
+            .replace("目的论", "\x00\x00\x00")
+            .replace("目的", "\x00\x00")
+            .replace("有的", "\x00\x00");
         if DE_CHAIN_RE.is_match(&de_text) || de_text.matches('的').count() >= 6 {
             issues.push(Issue {
                 path: path.to_string(),
@@ -149,7 +152,8 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                 detail: format!("时态词冗余（曾于/已于，时间靠语境）：{excerpt}"),
             });
         }
-        if CONJ_HE_VERB_RE.is_match(sent) || CONJ_HE_CLAUSE_RE.is_match(sent) {
+        let conj_text = sent.replace("和歌", "\x00\x00");
+        if CONJ_HE_VERB_RE.is_match(&conj_text) || CONJ_HE_CLAUSE_RE.is_match(&conj_text) {
             issues.push(Issue {
                 path: path.to_string(),
                 line: lineno,
@@ -257,6 +261,16 @@ mod tests {
     fn passive_masks_terms() {
         assert!(rules("他被批评，又被误解，于是决定离开这个领域。").contains(&"passive-bei"));
         assert!(!rules("被动语态与被试设计在实验中出现，这个句子足够长。").contains(&"passive-bei"));
+    }
+
+    #[test]
+    fn youde_not_counted_as_de_chain() {
+        assert!(!rules("真心之中，有的聪慧，有的愚钝，有的善，有的恶，各自不同。").contains(&"de-chain"));
+    }
+
+    #[test]
+    fn waka_masked_from_conj_he() {
+        assert!(!rules("按传统，和歌被认为是神的发明，因而最终超出人的理解。").contains(&"conj-he-verb"));
     }
 
     #[test]

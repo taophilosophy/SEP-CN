@@ -22,7 +22,6 @@ static MIXED_G5_YOUYU: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"由于[^�
 static MIXED_G7_BUDAN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"不但[^。]{0,30}反而").unwrap());
 static MIXED_G7_ZHIYOU: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"只有[^。]{0,30}就").unwrap());
 static MIXED_G7_SUIRAN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"虽然[^。]{0,40}但是[^。]{0,20}但是").unwrap());
-static MIXED_G7_WULUN: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"无论[^。]{0,30}也").unwrap());
 static G1_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^(由于|针对|对于|关于)[^。]{4,40}(，|,)\s*(导致|使|造成|致使)").unwrap());
 
@@ -134,7 +133,6 @@ fn scan(root: &Path, path: &Path, rel: &str) -> (String, Vec<Issue>) {
                     .is_some_and(|m| !sent[m.end()..].starts_with('业')),
             ),
             ("G-7", MIXED_G7_SUIRAN.is_match(sent)),
-            ("G-7", MIXED_G7_WULUN.is_match(sent)),
         ] {
             if hit {
                 issues.push(Issue {
@@ -342,12 +340,13 @@ mod tests {
 
     #[test]
     fn g7_mismatched_conjunction_flagged() {
-        assert!(rules("g7", "# 样本\n\n无论天气如何，他也坚持出门。\n").contains(&"G-7"));
+        assert!(rules("g7", "# 样本\n\n他不但没有反对，反而全力支持。\n").contains(&"G-7"));
     }
 
     #[test]
     fn g7_clean_sentence_not_flagged() {
         assert!(!rules("g7-clean", "# 样本\n\n无论天气如何，他都坚持出门。\n").contains(&"G-7"));
+        assert!(!rules("g7-wulun-ye", "# 样本\n\n无论天气如何，他也坚持出门。\n").contains(&"G-7"));
     }
 
     #[test]
