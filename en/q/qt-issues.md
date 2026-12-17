@@ -66,7 +66,7 @@ $$ U(t) = \exp\left(\frac{{-}i H t}{\hbar}\right). $$
 
 This operator is a linear operator that implements a one-one mapping of the Hilbert space to itself that preserves the inner product of any two vectors; operators with these properties are called *unitary operators*, and, for this reason, evolution according to the Schrödinger equation is called *unitary evolution.*
 
-For our purposes, the most important features of this equation is that it is *deterministic* and *linear*. The state vector at any time, together with the equation, uniquely determines the state vector at any other time. Linearity means that, if two vectors ${\left\lvert \psi_1(0) \right\rangle}$ and ${\left\lvert \psi_2(0) \right\rangle}$ evolve into vectors ${\left\lvert \psi_1(t)  \right\rangle}$ and ${\left\lvert \psi_2(t) \right\rangle}$, respectively, then, if the state at time 0 is a linear combination of these two, the state at any time $t$ will be the corresponding linear combination of ${\left\lvert \psi_1(t) \right\rangle}$ and ${\left\lvert \psi_2(t) \right\rangle}$.
+For our purposes, the most important features of this equation is that it is *deterministic* and *linear*. The state vector at any time, together with the equation, uniquely determines the state vector at any other time. Linearity means that, if two vectors ${\left\lvert \psi_1(0) \right\rangle}$ and ${\left\lvert \psi_2(0) \right\rangle}$ evolve into vectors ${\left\lvert \psi_1(t) \right\rangle}$ and ${\left\lvert \psi_2(t) \right\rangle}$, respectively, then, if the state at time 0 is a linear combination of these two, the state at any time $t$ will be the corresponding linear combination of ${\left\lvert \psi_1(t) \right\rangle}$ and ${\left\lvert \psi_2(t) \right\rangle}$.
 
 $$ a{\left\lvert \psi_{1}(0) \right\rangle} + b{\left\lvert \psi_{2}(0) \right\rangle} \rightarrow a{\left\lvert \psi_{1}(t) \right\rangle} + b{\left\lvert \psi_{2}(t) \right\rangle} . $$
 
@@ -136,9 +136,9 @@ Consider a schematized experiment. Suppose we have a quantum system that can be 
 
 If the apparatus is working properly, and if the measurement is a minimally disturbing one, the coupling of the system $S$ with the apparatus $A$ should result in an evolution that predictably yields results of the form
 
-$$ {\left\lvert 0 \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \Rightarrow {\left\lvert 0 \right\rangle} _{S}{\left\lvert “0”  \right\rangle} _{A} $$ $$ {\left\lvert 1 \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \Rightarrow {\left\lvert 1 \right\rangle} _{S}{\left\lvert “1” \right\rangle} _{A} $$
+$$ {\left\lvert 0 \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \Rightarrow {\left\lvert 0 \right\rangle} _{S}{\left\lvert “0” \right\rangle} _{A} $$ $$ {\left\lvert 1 \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \Rightarrow {\left\lvert 1 \right\rangle} _{S}{\left\lvert “1” \right\rangle} _{A} $$
 
-where ${\left\lvert “0”  \right\rangle} _{A}$ and ${\left\lvert “1” \right\rangle} _{A}$ are apparatus states indicating results 0 and 1, respectively.
+where ${\left\lvert “0” \right\rangle} _{A}$ and ${\left\lvert “1” \right\rangle} _{A}$ are apparatus states indicating results 0 and 1, respectively.
 
 Now suppose that the system $S$ is prepared in a superposition of the states ${\left\lvert 0 \right\rangle} _{S}$ and ${\left\lvert 1 \right\rangle}_{S}$.
 
@@ -146,7 +146,7 @@ $$ {\left\lvert \psi(0) \right\rangle} _{S} = a{\left\lvert 0 \right\rangle} _{S
 
 where $a$ and $b$ are both nonzero. If the evolution that leads from the pre-experimental state to the post-experimental state is linear Schrödinger evolution, then we will have
 
-$$ {\left\lvert \psi(0) \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \rightarrow a{\left\lvert 0 \right\rangle} _{S} {\left\lvert “0”  \right\rangle} _{A} + b{\left\lvert 1 \right\rangle} _{S}{\left\lvert “1”  \right\rangle} _{A}. $$
+$$ {\left\lvert \psi(0) \right\rangle} _{S} {\left\lvert R \right\rangle} _{A} \rightarrow a{\left\lvert 0 \right\rangle} _{S} {\left\lvert “0” \right\rangle} _{A} + b{\left\lvert 1 \right\rangle} _{S}{\left\lvert “1” \right\rangle} _{A}. $$
 
 This is not an eigenstate of the instrument reading variable, but is, rather, a state in which the reading variable and the system variable are entangled with each other. The eigenstate-eigenvalue link, applied to a state like this, does not yield a definite result for the instrument reading. The problem of what to make of this is called the “measurement problem” which is discussed in more detail below.
 
@@ -226,7 +226,7 @@ This is often expressed in terms of a difference between classical and quantum p
 
 Suppose, now, that the electrons interact with something else (call it the *environment*) on the way to the screen, that could serve as a “which-way” detector; that is, the state of this auxiliary system becomes entangled with the state of the electron in such a way that its state is correlated with ${\left\lvert \psi_{1} \right\rangle}$ and ${\left\lvert \psi_{2} \right\rangle}$. Then the state of the quantum system, $s$, and its environment, $e$, is
 
-$$ {\left\lvert \psi \right\rangle} _{se} = a {\left\lvert  \psi_{1} \right\rangle} _{s} {\left\lvert  \phi_{1} \right\rangle} _{e} + b {\left\lvert  \psi_{2} \right\rangle}_{s} {\left\lvert  \phi_{2} \right\rangle} _{e} $$
+$$ {\left\lvert \psi \right\rangle} _{se} = a {\left\lvert \psi_{1} \right\rangle} _{s} {\left\lvert \phi_{1} \right\rangle} _{e} + b {\left\lvert \psi_{2} \right\rangle}_{s} {\left\lvert \phi_{2} \right\rangle} _{e} $$
 
 If the environment states ${\left\lvert \phi_{1} \right\rangle} _{e}$ are ${\left\lvert \phi_{2} \right\rangle}_{e}$ are distinguishable states, then this completely destroys the interference fringes: the particles interact with the screen as if they determinately went through one slit or the other, and the pattern that emerges is the result of overlaying the two single-slit patterns. That is, we can treat the particles as if they followed (approximately) definite trajectories, and apply probabilities in a classical manner.
 

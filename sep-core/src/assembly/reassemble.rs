@@ -565,6 +565,32 @@ fn table_restore(tag: &str) -> String {
     unstash_math_tbl(&tag)
 }
 
+/// 表内 inline `$…$` 配对：遇 `<` 即停（不跨 `</td><td>` 配对）。
+fn inline_end_tbl(chars: &[char], i: usize) -> Option<usize> {
+    let n = chars.len();
+    let mut j = i;
+    while j < n {
+        if chars[j] == '\\' {
+            j += 2;
+            continue;
+        }
+        if chars[j] == '<' {
+            return None;
+        }
+        if chars[j] == '$' {
+            return Some(j);
+        }
+        j += 1;
+    }
+    None
+}
+
+/// 片段内是否已含 TeX 数学定界符（`\(`／`\)`／`\[`／`\]`）。
+fn has_tex_delim(chars: &[char]) -> bool {
+    let s = chars_to_string(chars);
+    s.contains("\\(") || s.contains("\\)") || s.contains("\\[") || s.contains("\\]")
+}
+
 fn unstash_math_tbl(t: &str) -> String {
     let chars = char_vec(t);
     let n = chars.len();
@@ -585,9 +611,30 @@ fn unstash_math_tbl(t: &str) -> String {
                 i = j + 2;
                 continue;
             }
+            // 未闭合的 `$$…$`（dutch-book `\($1\)`→`$$1$` 判例）：上游是
+            // 「行内数学体以字面 `$` 开头」，还原为 `\(` + 字面 `$` + 体 + `\)`，
+            // C 再输出同一 `$`+体+`$` 形态。
+            if let Some(j) = inline_end_tbl(&chars, i + 2) {
+                out.push_str("\\(");
+                out.push_str(&chars_to_string(&chars[i + 1..j]));
+                out.push_str("\\)");
+                i = j + 1;
+                continue;
+            }
+            // 连闭合 `$` 都没有：两个 `$` 都是字面，整体保留。
+            out.push_str("$$");
+            i += 2;
+            continue;
         } else if chars[i] == '$'
-            && let Some(j) = inline_end(&chars, i + 1)
+            && let Some(j) = inline_end_tbl(&chars, i + 1)
         {
+            if has_tex_delim(&chars[i + 1..j]) {
+                // 内层已有 `\(…\)`（epistemology-bayesian 判例）：原样留给 C 的
+                // `$…$` 分支，避免转成嵌套/错配的 `\( … \)30`。
+                out.push_str(&chars_to_string(&chars[i..=j]));
+                i = j + 1;
+                continue;
+            }
             out.push_str("\\(");
             out.push_str(&chars_to_string(&chars[i + 1..j]));
             out.push_str("\\)");
@@ -2708,6 +2755,22 @@ mod tests {
         let md = "# T\n\nx *\\_Meets_OncoMouse* y\n";
         let html = reassemble_article(md, &[], None);
         assert!(html.contains("<em>_Meets_OncoMouse</em>"), "html={html}");
+    }
+
+    #[test]
+    fn table_literal_dollars_roundtrip() {
+        // dutch-book `$$0$` 与 epistemology-bayesian 表内嵌套 `\(…\)` 的 `$…$`。
+        for md in [
+            "# T\n\n<table class=\"x\"> <tr> <td colspan=\"2\">$$0$</td> </tr> </table>\n",
+            "# T\n\n<table class=\"x\"> <tr> <td></td> <th>buy “win $100 if \\(\\neg A\\) is true” at $30</th> </tr> </table>\n",
+        ] {
+            let html = reassemble_article(md, &[], None);
+            crate::yuanwen::table::set_special_tables_html(true);
+            let md2 = convert_from_parts("t", "T", &[], &html, None);
+            crate::yuanwen::table::set_special_tables_html(false);
+            let md2 = crate::yuanwen::normalize::normalize_markdown(&md2);
+            assert_eq!(md2.trim_end(), md.trim_end(), "md={md:?}\nhtml={html:?}\nmd2={md2:?}");
+        }
     }
 
     #[test]

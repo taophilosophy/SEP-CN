@@ -764,10 +764,21 @@ fn greek_of(name: &str) -> Option<char> {
     GREEK_UNI.iter().find(|(n, _)| *n == name).map(|(_, c)| *c)
 }
 
+/// 宏展开后的数学空白归一：只把空白串折成一个空格，**不 trim**。
+/// 初次转换时宏模板自带空格与源空格叠加会产出双空格；不在展开后折一次，
+/// 往返时已展开文本首次经过折叠即变单空格（B3.1 logic-manyvalued 等 7 件）。
+/// 不能 trim：全库 354 件数学体以单空格开头（`\( \begin…`）。
+fn fold_math_ws(s: &str) -> String {
+    WS_RE.replace_all(s, " ").to_string()
+}
+
 fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
     let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
     if v.starts_with("\\(") && v.ends_with("\\)") {
-        let body = esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), false);
+        let body = fold_math_ws(&esc_math_dollar(
+            &super::macros::expand_active(&v[2..v.len() - 2]),
+            false,
+        ));
         if body.trim().is_empty() {
             return r"\(\)".to_string();
         }
@@ -791,7 +802,10 @@ fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
     if v.starts_with("\\[") && v.ends_with("\\]") {
         return format!(
             "$${}$$",
-            esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), true)
+            fold_math_ws(&esc_math_dollar(
+                &super::macros::expand_active(&v[2..v.len() - 2]),
+                true
+            ))
         );
     }
     v
@@ -895,7 +909,7 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
         s = s.replace(
             &format!("\x14{idx}\x14"),
-            &format!("$${}$$", super::macros::expand_active(&v)),
+            &format!("$${}$$", fold_math_ws(&super::macros::expand_active(&v))),
         );
     }
     for (idx, val) in store.iter().enumerate() {
@@ -905,7 +919,10 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         }
         let v = WS_RE.replace_all(&unescape(val), " ").trim().to_string();
         let v = if v.starts_with("\\(") && v.ends_with("\\)") {
-            let body = esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), false);
+            let body = fold_math_ws(&esc_math_dollar(
+                &super::macros::expand_active(&v[2..v.len() - 2]),
+                false,
+            ));
             if body.trim().is_empty() {
                 r"\(\)".to_string()
             } else {
@@ -914,7 +931,10 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
         } else if v.starts_with("\\[") && v.ends_with("\\]") {
             format!(
                 "$${}$$",
-                esc_math_dollar(&super::macros::expand_active(&v[2..v.len() - 2]), true)
+                fold_math_ws(&esc_math_dollar(
+                    &super::macros::expand_active(&v[2..v.len() - 2]),
+                    true
+                ))
             )
         } else {
             v
@@ -1194,6 +1214,18 @@ mod tests {
         assert_eq!(inline_to_md("<strong>word </strong>next", None), "**word** next");
         assert_eq!(inline_to_md("<em>x</em>", None), "*x*");
         assert_eq!(inline_to_md("a<em> </em>b", None), "a b");
+    }
+
+    #[test]
+    fn macro_expanded_math_ws_folded() {
+        // qm-collapse 判例：宏模板自带空格 + 源空格叠加成双空格，展开后须再归一。
+        crate::yuanwen::macros::set_active(crate::yuanwen::macros::parse_macros_text(
+            r#"macros: { near: "\\ \\mathrm{near}\\ " }"#,
+        ));
+        let got = inline_to_md(r"a \(\near t\) b", None);
+        // 清空活动宏表，避免污染其它测试线程。
+        crate::yuanwen::macros::set_active(crate::yuanwen::macros::parse_macros_text(""));
+        assert_eq!(got, r"a $\ \mathrm{near}\ t$ b", "{got}");
     }
 
     #[test]

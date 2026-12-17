@@ -88065,9 +88065,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-manyvalued.md",
-        "sha256": "0eccf62f54152be8116ad886c9d370a624628891f5771f6092e449351474d243",
+        "sha256": "5042e8497da98eace79889afe275683d94db479ad72495743a506a104deeab32",
         "source_sha256": "5a549597b7c78fe2d5d3252f0bc4bcf0e1e48afeff6314e1f05a9dd505773169",
-        "converted_at": "2026-12-16T19:10:46Z",
+        "converted_at": "2026-12-17T19:25:03Z",
         "cite_markers": 232,
         "cite_defs": 234,
         "supplements": [],
@@ -89923,9 +89923,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logical-constants.md",
-        "sha256": "99a96d37fee34140bf522046f74c3ccb7a5aa3d18db53538cda7c8015aec22cd",
+        "sha256": "244b63e941970a933ae74f4676d9b342ebfc0fe2cd8d80ef3f2e4da3c6ea00b7",
         "source_sha256": "424a24d7d6afd852497e0e79dbfb61fb311fd6a65824626b412fa823d92a6497",
-        "converted_at": "2026-12-16T19:10:58Z",
+        "converted_at": "2026-12-17T19:25:09Z",
         "cite_markers": 149,
         "cite_defs": 110,
         "supplements": [],
@@ -122390,9 +122390,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/q/qm-collapse.md",
-        "sha256": "aa690af7308fcce9654bea298605fb4ab38b642295cb0d96989dcf0480e55281",
+        "sha256": "19f07f1d6ba1b920e8a151317e5d015532d07228e66296bc848db443150225c2",
         "source_sha256": "4403377309688fafc6aebae176c97d812d14cf05377c8b5b9c944b77be2b1cbb",
-        "converted_at": "2026-12-16T19:15:28Z",
+        "converted_at": "2026-12-17T19:25:15Z",
         "cite_markers": 154,
         "cite_defs": 150,
         "supplements": [],
@@ -123284,9 +123284,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/q/qt-entangle.md",
-        "sha256": "c94fd642959ce5fe3d42c99a833d6cc16ce91c65e16fdcb13f9f486f9b722dc9",
+        "sha256": "aad9b011099dffe6adf6fedf10984c77422ff0458a4b143ba43f2724c4f87d50",
         "source_sha256": "d0632164142ce9200e5d9d52783057f36e1b02fbce0f947d478e5dc59876da1a",
-        "converted_at": "2026-12-16T19:15:32Z",
+        "converted_at": "2026-12-17T19:25:18Z",
         "cite_markers": 16,
         "cite_defs": 51,
         "supplements": [],
@@ -123531,9 +123531,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/q/qt-issues.md",
-        "sha256": "bd9211e2ba6a34e512410f55d5fa20305c0f454ee01858068861e093ad6b0133",
+        "sha256": "904f825e5b86f3a55107535876d2a1cf8e51a8afcff7a689e4a97459984a5306",
         "source_sha256": "30568f329b150d5e3de576d47d12f70f8b10de07f6d93a15b18c2f97736f6e2c",
-        "converted_at": "2026-12-16T19:15:34Z",
+        "converted_at": "2026-12-17T19:25:24Z",
         "cite_markers": 70,
         "cite_defs": 103,
         "supplements": [],
@@ -127447,9 +127447,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/recursive-functions.md",
-        "sha256": "0a34dadf2af6377cd61928d8ff07018ff1f5447499a9cbf0f7a7d1f644477cb9",
+        "sha256": "57bd9516026efcef8e0cedbe5c4917b62bc02a4e2e65e3173cdb0c336f6c1526",
         "source_sha256": "e2bd0e7712b3aa9cadc0deee5789ed61fdb361f84de9d38ec74e1a0c264bd6db",
-        "converted_at": "2026-12-16T19:15:55Z",
+        "converted_at": "2026-12-17T19:25:35Z",
         "cite_markers": 180,
         "cite_defs": 149,
         "supplements": [
@@ -129805,9 +129805,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/reverse-mathematics.md",
-        "sha256": "ef0f6339c2e91522d870f586508f1937659422ded9a84613752793968f78a7fc",
+        "sha256": "0a4e3ef3b481f5d52ee4d896da072f4acfa9514a93f5e7101bb425dc28d2e35c",
         "source_sha256": "7fe486014db6d646094393a7a18a4458737ca188f8404c375d6356014d6384ce",
-        "converted_at": "2026-12-16T19:16:15Z",
+        "converted_at": "2026-12-17T19:25:40Z",
         "cite_markers": 155,
         "cite_defs": 144,
         "supplements": [],
@@ -155430,9 +155430,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/z/zeno-elea.md",
-        "sha256": "4b3f4ebc2da45db52fa7849ad6598a3ac551f9e52a2ef16fd8f4fba1ac95ce6d",
+        "sha256": "a07d3b5a5f124b030bf8cdf67a7f8713feb538fbf07c4281179ed0e6b2ac65fe",
         "source_sha256": "e006bb7a64b7180f2d547fe4d32b86b72203452dd1f5078afdebe4b4765fa89f",
-        "converted_at": "2026-12-16T19:18:30Z",
+        "converted_at": "2026-12-17T22:14:16Z",
         "cite_markers": 2,
         "cite_defs": 116,
         "supplements": [],
@@ -155730,5 +155730,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-17T19:25:41Z"
+  "updated_at": "2026-12-17T22:14:16Z"
 }

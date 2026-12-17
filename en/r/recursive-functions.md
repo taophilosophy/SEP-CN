@@ -521,11 +521,11 @@ Note that the second clause of (\\ref{pred}) does not depend on the prior value 
 
 The *proper subtraction* function is given by
 
-$$x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y = \begin{cases} x - y & \text{ if } y \leq x \\ 0 & \text{otherwise} \end{cases}$$
+$$x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y = \begin{cases} x - y & \text{ if } y \leq x \\ 0 & \text{otherwise} \end{cases}$$
 
 This function is also primitive recursive since it may be defined as
 
-$$\begin{align} \label{dotminus} x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} 0 & = x \\ \nonumber x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (y+1) & = \textit{pred}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \end{align}$$
+$$\begin{align} \label{dotminus} x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} 0 & = x \\ \nonumber x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (y+1) & = \textit{pred}(x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \end{align}$$
 
 ##### d. Absolute difference, signum, minimum, and maximum
 
@@ -533,23 +533,23 @@ The absolute difference function is defined as
 
 $$|x - y| = \begin{cases} x - y & \text{ if } y \leq x \\ y - x & \text{otherwise} \end{cases}$$
 
-$|x - y|$ may be defined by composition as $(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) + (y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x)$ and is hence primitive recursive since $ \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}}$ is.
+$|x - y|$ may be defined by composition as $(x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) + (y \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x)$ and is hence primitive recursive since $ \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}}$ is.
 
 The *signum* function is defined as
 
 $$\textit{sg}(x) = \begin{cases} 1 & \text{ if } x \neq 0 \\ 0 & \text{otherwise} \end{cases}$$
 
-This function may be defined by composition as $\textit{sg}(x) = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x)$ and is hence primitive recursive as is the *inverted signum* function defined by $\overline{\textit{sg}}(x) = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \textit{sg}(y)$ which returns 1 if $x = 0$ and 1 otherwise.
+This function may be defined by composition as $\textit{sg}(x) = 1 \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (1 \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x)$ and is hence primitive recursive as is the *inverted signum* function defined by $\overline{\textit{sg}}(x) = 1 \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \textit{sg}(y)$ which returns 1 if $x = 0$ and 1 otherwise.
 
 The minimum and maximum functions may be similarly defined by composition from functions previously seen to be primitive recursive as follows:
 
-$$\begin{aligned} \min(x,y) & = \overline{\textit{sg}}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \times x + \textit{sg}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \times y\\ \max(x,y) & = \textit{sg}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \times x + \overline{\textit{sg}}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \times y\end{aligned}$$
+$$\begin{aligned} \min(x,y) & = \overline{\textit{sg}}(x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \times x + \textit{sg}(y \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \times y\\ \max(x,y) & = \textit{sg}(x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) \times x + \overline{\textit{sg}}(y \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \times y\end{aligned}$$
 
 ##### e. Order and identity
 
 The characteristic functions of the *less than* relation ($<$) and *equality* relation ($=$) on the natural numbers are definable as follows:
 
-$$\begin{aligned} \chi_<(x,y) & = \textit{sg}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \\ \nonumber \chi_=(x,y) & = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (\textit{sg}(x  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) + \textit{sg}(y  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x))\end{aligned}$$
+$$\begin{aligned} \chi_<(x,y) & = \textit{sg}(y \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x) \\ \nonumber \chi_=(x,y) & = 1 \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} (\textit{sg}(x \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} y) + \textit{sg}(y \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} x))\end{aligned}$$
 
 These relations are hence primitive recursive.
 
@@ -561,7 +561,7 @@ The set of primitive recursive relations is *closed under boolean operations*. I
 
 Given the interdefinability of the classical connectives, this follows upon noting the following:
 
-$$\begin{align*} \chi_{\neg P}(\vec{x}) & = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \chi_{P}(\vec{x}) \\ \chi_{P \wedge Q}(\vec{x}) & = \chi_{P}(\vec{x}) \times \chi_{Q}(\vec{x}) \end{align*}$$
+$$\begin{align*} \chi_{\neg P}(\vec{x}) & = 1 \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \chi_{P}(\vec{x}) \\ \chi_{P \wedge Q}(\vec{x}) & = \chi_{P}(\vec{x}) \times \chi_{Q}(\vec{x}) \end{align*}$$
 
 ##### g. Bounded sums and products
 
@@ -631,7 +631,7 @@ It is straightforward to see that a function defined by cases with primitive rec
 
 Finally observe that $\textit{element}(s,i)$ is equal to the smallest exponent $n$ such that $p_i^{n+1} \mathbin{\mid} s$ but $p_i^{n+2} \mathbin{\not\mid} s$ and that such an exponent is also bounded by $s$. We may thus provide a primitive recursive definition of $\textit{element}(s,i)$ as follows:
 
-$$\begin{aligned} \textit{element}(s,i) = \begin{cases} 0 & \text{ if $i \geq len(s)$ or $\neg Seq(s)$}\\ m_{p_i^{z+1} \mathbin{\mid} s \wedge p_i^{z+2} \mathbin{\not\mid} s}(s,s)  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} 1 & \text{ otherwise} \end{cases}\end{aligned}$$
+$$\begin{aligned} \textit{element}(s,i) = \begin{cases} 0 & \text{ if $i \geq len(s)$ or $\neg Seq(s)$}\\ m_{p_i^{z+1} \mathbin{\mid} s \wedge p_i^{z+2} \mathbin{\not\mid} s}(s,s) \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} 1 & \text{ otherwise} \end{cases}\end{aligned}$$
 
 The conventional abbreviation $(s)_i = \textit{element}(s,i)$ will be employed for this function below.
 
@@ -918,7 +918,7 @@ Part iv of Proposition 3.2 also provides a convenient uniform notation for compu
 1. The computably enumerable sets are effectively closed under union, intersection, and cross product—i.e., there are computable functions $\textit{un}(x,y),$ $\textit{int}(x,y)$ and $\textit{cr}(x,y)$ such that if $A = W_i$ and $B = W_j$ then $$A \cup B = W_{\textit{un}(i,j)}, A \cap B = W_{\textit{int}(i,j)}$$ and $$\{\langle x,y \rangle : x \in A \ \& \ y \in B\} = W_{\textit{cr}(i,j)}.$$
 1. The computable sets are additionally closed under complementation and relative complementation—i.e., if $A$ and $B$ are recursive, then so are $\overline{A}$ and $A - B$.
 
-The proofs of these facts are also straightforward upon appeal to Church’s Thesis. For instance, if $\textrm{dom}(\phi_i) = A$ and $\textrm{dom}(\phi_j) = B$ then $\textit{un}(i,j)$ can be taken to be an index for a program which simulates the computation of $\phi_i(n)$ and $\phi_j(n)$ in alternate stages and halts just in case one of these subcomputations halt. Note also that if $A = W_i$ is computable, then $\chi_{\overline{A}}(x) = 1  \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \chi_A(x)$ is also computable, from which it follows that $\overline{A}$ is computable.[^note-23]
+The proofs of these facts are also straightforward upon appeal to Church’s Thesis. For instance, if $\textrm{dom}(\phi_i) = A$ and $\textrm{dom}(\phi_j) = B$ then $\textit{un}(i,j)$ can be taken to be an index for a program which simulates the computation of $\phi_i(n)$ and $\phi_j(n)$ in alternate stages and halts just in case one of these subcomputations halt. Note also that if $A = W_i$ is computable, then $\chi_{\overline{A}}(x) = 1 \mathbin{\scriptstyle\dot{\smash{\raise -.1ex \textstyle-}}} \chi_A(x)$ is also computable, from which it follows that $\overline{A}$ is computable.[^note-23]
 
 A related observation is the following:
 

@@ -106,7 +106,7 @@ The Quinean approach identifies the logical constants as the expressions that pl
 *Recursive Clauses:*
 
 * For all assignments $a$ and all sentences $\phi, \psi$, ${\ulcorner \phi \text{ or } \psi \urcorner}$ is satisfied by $a$ iff *φ* is satisfied by $a$ or *ψ* is satisfied by $a$.
-* For all assignments $a$, all sentences $\phi, \psi$, and all variables $\upsilon$, ${\ulcorner [\text{Some}~\upsilon : \phi]~\psi  \urcorner}$ is satisfied by $a$ iff there is an assignment $a'$ that differs from $a$ at most in the value it assigns to $\upsilon$, satisfies *φ*, and satisfies *ψ*.
+* For all assignments $a$, all sentences $\phi, \psi$, and all variables $\upsilon$, ${\ulcorner [\text{Some}~\upsilon : \phi]~\psi \urcorner}$ is satisfied by $a$ iff there is an assignment $a'$ that differs from $a$ at most in the value it assigns to $\upsilon$, satisfies *φ*, and satisfies *ψ*.
 
 Davidson suggests that “[t]he logical constants may be identified as those iterative features of the language that require a recursive clause in the characterization of truth or satisfaction” (1984, 71). (In our example, “or” and “some”.)
 
@@ -114,7 +114,7 @@ This criterion certainly gives reasonable results when applied to standard truth
 
 1\. We might have recursive clauses for “large” and other gradable adjectives, along these lines:
 
-For all assignments $a$, terms *τ*, and sentences *φ*, ${\ulcorner \tau \text{ is a large } \phi  \urcorner}$ is satisfied by $a$ iff Ref(*τ*, $a$) is a large satisfier of *φ* on $a$. (cf. Evans 1976, 203)[^evans-1976]
+For all assignments $a$, terms *τ*, and sentences *φ*, ${\ulcorner \tau \text{ is a large } \phi \urcorner}$ is satisfied by $a$ iff Ref(*τ*, $a$) is a large satisfier of *φ* on $a$. (cf. Evans 1976, 203)[^evans-1976]
 
 We would in this case have to use a metalanguage with a stronger logic, one that provides rules for manipulating “large satisfier of *φ* on $a$.” (As Evans notes, all we would really need in order to derive T-sentences would be a rule licensing the derivation of ${\ulcorner \tau \text{ is a large satisfier of } \phi \text{ on } a \urcorner}$ from ${\ulcorner \phi \equiv \psi \urcorner}$ and ${\ulcorner \tau \text{ is a larger satisfier of } \psi \text{ on } a \urcorner}$.) But such a metalanguage cannot be ruled out without begging the question about the logicality of “large.”
 
@@ -122,7 +122,7 @@ We would in this case have to use a metalanguage with a stronger logic, one that
 
 *Base:* For all assignments $a$, Ref(“or”, $a$) = Boolean disjunction (the binary truth function that takes the value True when either argument is True, and False otherwise).
 
-*Recursive:* For all assignments $a$, sentences $\phi, \psi$, and truth-functional connectives $@$, ${\ulcorner \phi @ \psi  \urcorner}$ is satisfied by $a$ iff Ref($@, a$)(Val($\phi, a$), Val($\psi,a$)) = True (where Val($\phi, a$) = True if *φ* is satisfied by $a$, False if *φ* is not satisfied by $a$). (cf. Evans 1976, 214)[^evans-1976]
+*Recursive:* For all assignments $a$, sentences $\phi, \psi$, and truth-functional connectives $@$, ${\ulcorner \phi @ \psi \urcorner}$ is satisfied by $a$ iff Ref($@, a$)(Val($\phi, a$), Val($\psi,a$)) = True (where Val($\phi, a$) = True if *φ* is satisfied by $a$, False if *φ* is not satisfied by $a$). (cf. Evans 1976, 214)[^evans-1976]
 
 This approach requires a stronger metatheory than the usual approach, since it requires quantification over truth functions. But it is not clear why this is an objection. It is still possible to derive T-sentences whose right sides are no more ontologically committed than the sentences named on their left sides, like
 
@@ -206,7 +206,7 @@ It may seem that the only principled position is to demand invariance under *all
 
 There is another problem that afflicts any attempt to demarcate the logical constants by appeal to mathematical properties like invariance. As McCarthy puts it: “the logical status of an expression is not settled by the functions it introduces, independently of how these functions are *specified*” (1981, 516). Consider a two-place predicate ${\text{“}\approx\text{”}}$, whose meaning is given by the following definition:
 
-$$ {\ulcorner \alpha \approx \beta  \urcorner}\text{ is true on an assignment } a \text{ just in case }\\ a(\alpha) \text{ and } a(\beta) \text{ have exactly the same mass.} $$
+$$ {\ulcorner \alpha \approx \beta \urcorner}\text{ is true on an assignment } a \text{ just in case }\\ a(\alpha) \text{ and } a(\beta) \text{ have exactly the same mass.} $$
 
 According to the invariance criterion, ${\text{“}\approx\text{”}}$ is a logical constant just in case its extension on every domain is invariant under every permutation of that domain. On a domain $D$ containing no two objects with exactly the same mass, ${\text{“}\approx\text{”}}$ has the same extension as ${\text{“}=\text{”}}$—the set $\{ \langle x, x \rangle : x \in D\}$—and as we have seen, this extension is invariant under every permutation of the domain. Hence, if there is *no* domain containing two objects with exactly the same mass, ${\text{“}\approx\text{”}}$ counts as a logical constant, and ${\text{“}\forall x (x \approx x)\text{”}}$ as a logical truth.<sup>[[^note-16]]</sup> But it seems odd that the logical status of ${\text{“}\approx\text{”}}$ and ${\text{“}\forall x (x \approx x)\text{”}}$ should depend on a matter of contingent fact: whether there are distinct objects with identical mass. Do we really want to say that if we lived in a world in which no two objects had the same mass, ${\text{“}\approx\text{”}}$ would be a logical constant?<sup>[[^note-17]]</sup>
 
@@ -226,11 +226,11 @@ McGee’s strategy is to invoke semantic notions instead of modal ones: he sugge
 
 Sher’s response to the objection is radically different from McGee’s or McCarthy’s. She suggests that “logical terms are identified with their (actual) extensions,” so that ${\text{“}\#\text{”}}$, ${\text{“}\%\text{”}}$, and ${\text{“}\neg\text{”}}$ are just different notations for the same term. More precisely: if these expressions are used the way a logical constant must be used—as rigid designators<sup>[[^note-19]]</sup> of their semantic values—then they can be identified with the operation of Boolean negation and hence with each other. “Qua quantifiers, ‘the number of planets’ and ‘9’ are indistinguishable” (Sher 1991, 64)[^sher-1991]. But it is not clear what Sher can mean when she says that logical terms can be identified with their extensions. We normally individuate connectives *intentionally*, by the conditions for grasping them or the rules for their use, and not by the truth functions they express. For example, we recognize a difference between ${\text{“}\,\&\,\text{”}}$, defined by
 
-$$ {\ulcorner \phi \,\&\, \psi  \urcorner} \text{ is true on an assignment \(a\) just in case}\\ \phi \text{ is true on \(a\) and \(\psi\) is true on \(a\)}, $$
+$$ {\ulcorner \phi \,\&\, \psi \urcorner} \text{ is true on an assignment \(a\) just in case}\\ \phi \text{ is true on \(a\) and \(\psi\) is true on \(a\)}, $$
 
 and ${\text{“}@\text{”}}$, defined by
 
-$$ {\ulcorner \phi\ @\ \psi  \urcorner} \text{ is true on an assignment \(a\) just in case}\\ \text{it is not the case either that \(\phi\) is not true on \(a\)}\\ \text{or that \(\psi\) is not true on \(a\)}, $$
+$$ {\ulcorner \phi\ @\ \psi \urcorner} \text{ is true on an assignment \(a\) just in case}\\ \text{it is not the case either that \(\phi\) is not true on \(a\)}\\ \text{or that \(\psi\) is not true on \(a\)}, $$
 
 even though they express the same truth function. The distinction between these terms is not erased, as Sher seems to suggest, if we use them as rigid designators for the truth functions they express. (That “Hesperus”, “Phosphorus”, and “the planet I actually saw near the horizon on the morning of November 1, 2004” all rigidly designate Venus does not entail that they have the same meaning.) Thus Sher’s proposal can only be understood as a *stipulation* that if one of a pair of coreferential rigid designators counts as a logical constant, the other does too. But it is not clear why we should accept this stipulation. It certainly has some counterintuitive consequences: for example, that ${\text{“}P \vee \#P\text{”}}$ is a logical truth, at least when ${\text{“}\#\text{”}}$ is used rigidly (see Gómez-Torrente 2002, 19, and the response in Sher 2003)[^gómez-torrente-2002][^sher-2003].
 

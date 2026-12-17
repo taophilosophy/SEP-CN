@@ -55,7 +55,7 @@ $$\begin{align} \tag{1} (\textit{initial state}){:}\ & {\lvert b_k \rangle} {\lv
 
 Equation (1) and the hypothesis that the superposition principle governs all natural processes tell us that, if the initial state of the microsystem is a linear superposition of different eigenstates (for simplicity we will consider only two of them), one has:
 
-$$\begin{align} \tag{2} (\textit{initial state}){:}\ & (a{\lvert b_k \rangle} + b{\lvert b_j \rangle}){\lvert A_0  \rangle} \\ (\textit{final state}){:}\ & (a{\lvert b_k \rangle} {\lvert A_k \rangle} + b{\lvert b_j \rangle} {\lvert A_j \rangle}). \end{align}$$
+$$\begin{align} \tag{2} (\textit{initial state}){:}\ & (a{\lvert b_k \rangle} + b{\lvert b_j \rangle}){\lvert A_0 \rangle} \\ (\textit{final state}){:}\ & (a{\lvert b_k \rangle} {\lvert A_k \rangle} + b{\lvert b_j \rangle} {\lvert A_j \rangle}). \end{align}$$
 
 Some remarks about this are in order:
 
@@ -110,7 +110,7 @@ It is straightforward to see that the hitting process leads, when it occurs, to 
 
 We can now discuss the most important feature of the theory: the Trigger Mechanism. To understand the way in which the spontaneous localization mechanism is enhanced by increasing the number of particles which are in far apart spatial regions (as compared to $d)$, one can consider, for simplicity, the superposition ${\lvert S \rangle}$, with equal weights, of two macroscopic pointer states ${\lvert H \rangle}$ and ${\lvert T \rangle}$, corresponding to two different pointer positions $H$ and $T$, respectively. Taking into account that the pointer is ‘almost rigid’ and contains a macroscopic number $N$ of microscopic constituents, the state can be written, in obvious notation, as:
 
-$$\tag{4} {\lvert S \rangle} = [{\lvert 1 \ \mathrm{near}\  h_1 \rangle} \ldots {\lvert N \ \mathrm{near}\  h_N \rangle} + {\lvert 1 \ \mathrm{near}\  t_1 \rangle} \ldots {\lvert N \ \mathrm{near}\  t_N \rangle}], $$
+$$\tag{4} {\lvert S \rangle} = [{\lvert 1 \ \mathrm{near}\ h_1 \rangle} \ldots {\lvert N \ \mathrm{near}\ h_N \rangle} + {\lvert 1 \ \mathrm{near}\ t_1 \rangle} \ldots {\lvert N \ \mathrm{near}\ t_N \rangle}], $$
 
 where $h_i$ is near $H$, and $t_i$ is near $T$. The states appearing in first term on the right-hand side of equation (4) are different from zero only when their arguments $(1,\ldots ,N)$ are all near $H$, while those of the second term are different from zero only when they are all near $T$. It is now evident that if any of the particles (say, the $i$-th particle) undergoes a hitting process, for example around $h_i$, the multiplication prescription leads practically to the suppression of the second term in (4). Thus, any spontaneous localization of any of the constituents amounts to a localization of the pointer. The hitting frequency is therefore effectively amplified proportionally to the number of constituents. Notice that, for simplicity, the argument refers to an almost rigid body, one for which all particles are around $H$ in one of the states of the superposition and around $T$ in the other state. It should however be obvious that what really matters in amplifying the reductions is the number of particles which are in different positions in the two states appearing in the superposition itself.
 

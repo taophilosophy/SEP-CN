@@ -251,7 +251,22 @@ fn figure_to_md(inner: &str, slug: &str) -> String {
     render_blocks(&super::extract_blocks_raw(&replaced), &mut sub, false);
     let mut body = sub.out.join("\n").trim().to_string();
     for (i, lab) in labels.iter().enumerate() {
-        body = body.replace(&format!("\x17{i}\x17"), &format!("*{lab}*"));
+        let mark = format!("\x17{i}\x17");
+        // 标签占位符落在原始 HTML 表格行内时，表格已按 `*`→`&#42;` 消毒
+        // （table.rs sanitize_table_html）；标签星号须同形，否则往返时
+        // R 的 table_restore 解成 `*`、C 再消毒成 `&#42;`（zeno-elea 判例）。
+        let mut lines: Vec<String> = body.split('\n').map(str::to_string).collect();
+        for line in &mut lines {
+            if line.contains(&mark) {
+                let rep = if line.contains("<table") {
+                    format!("&#42;{lab}&#42;")
+                } else {
+                    format!("*{lab}*")
+                };
+                *line = line.replace(&mark, &rep);
+            }
+        }
+        body = lines.join("\n");
     }
     let mut out = Vec::new();
     if !cap.is_empty() && !body.contains(&cap) {
@@ -787,5 +802,15 @@ mod tests {
         assert!(out.contains("outer"), "{out}");
         assert!(out.contains("inner"), "{out}");
         assert!(out.contains("tail"), "{out}");
+    }
+
+    #[test]
+    fn figlabel_inside_table_uses_entity_stars() {
+        // zeno-elea 判例：figlabel 落在 figure 内的原始 HTML 表格行内，
+        // 星号须与表格消毒同形（`&#42;`）。
+        let html = "<div class=\"figure\"><table class=\"cellpad-small-dense\"><tr><td><table><tr><td>x</td></tr></table><p class=\"center\"><span class=\"figlabel\">Diagram 2</span></p></td></tr></table></div>";
+        let out = render_html(html, "probe");
+        assert!(out.contains("&#42;Diagram 2&#42;"), "{out}");
+        assert!(!out.contains("*Diagram 2*"), "{out}");
     }
 }
