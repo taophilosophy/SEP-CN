@@ -181,6 +181,9 @@ pub enum CheckCommand {
         slug: Option<String>,
         #[arg(long)]
         dir: Option<String>,
+        /// 先重生成 INDEX.json 再校验（维护用写操作）
+        #[arg(long)]
+        refresh: bool,
     },
     /// EN 互转漂移对比（只读报告）
     RoundtripDrift {
@@ -259,6 +262,10 @@ pub enum CheckCommand {
         #[arg(long)]
         gate: bool,
     },
+    /// 零 Python 防复发门（073-A3.8；ADR-0126）
+    PythonZero,
+    /// 目录标题层独立复算（073-A3.6：P1–P8／P11／P13／P14）
+    TocTitles,
 }
 
 #[derive(Debug, Subcommand)]
@@ -493,13 +500,15 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                         no_public,
                         slug,
                         dir,
-                    } => crate::yuanwen::patches::check(
+                        refresh,
+                    } => crate::yuanwen::patches::check_with(
                         root,
                         dir.as_deref(),
                         slug.as_deref(),
                         strict,
                         !no_git_check,
                         no_public,
+                        refresh,
                     ),
                     CheckCommand::TermConcepts {
                         registry,
@@ -575,6 +584,8 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                             .with_errors(vec![Diagnostic::error("E_INPUT", e)]),
                     },
                     CheckCommand::CatalogNetwork { gate } => crate::checks::catalog_network::run(root, gate),
+                    CheckCommand::PythonZero => crate::checks::python_zero::run(root),
+                    CheckCommand::TocTitles => crate::checks::toc_titles::run(root),
                 },
             }
         }

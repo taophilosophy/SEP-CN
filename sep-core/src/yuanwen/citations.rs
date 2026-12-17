@@ -411,6 +411,17 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
         }
         out.push_str(group);
         if !hits.is_empty() {
+            // 幂等：紧跟组尾的既有标记序列里已有的键不重复插入（原样 HTML 表格等）。
+            let after = &stashed[ge..];
+            let mut existing: Vec<&str> = Vec::new();
+            let mut rest = after;
+            while let Some(r) = rest.strip_prefix("[^")
+                && let Some((k, tail)) = r.split_once(']')
+            {
+                existing.push(k);
+                rest = tail;
+            }
+            hits.retain(|h| !existing.contains(&h.as_str()));
             count += hits.len();
             for h in &hits {
                 used.insert(h.clone());
@@ -450,6 +461,18 @@ mod tests {
         assert_eq!(keys[0].key, "davidson-1963");
         let (md, n, _) = link_citations("See (Davidson 1963).", &keys);
         assert_eq!(n, 1);
+        assert_eq!(md, "See (Davidson 1963)[^davidson-1963].");
+    }
+
+    #[test]
+    fn existing_marker_not_duplicated() {
+        let keys = build_cite_keys(
+            &[entry("Davidson, Donald. 1963. Actions, Reasons, and Causes.")],
+            Some("x"),
+            true,
+        );
+        let (md, n, _) = link_citations("See (Davidson 1963)[^davidson-1963].", &keys);
+        assert_eq!(n, 0);
         assert_eq!(md, "See (Davidson 1963)[^davidson-1963].");
     }
 

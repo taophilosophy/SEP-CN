@@ -42,7 +42,7 @@ sep check terms                            # 术语一致性门禁（登记册�
 sep clean                                  # 本地垃圾只读清单（--check --strict 门禁档；--go 实删）
 sep progress                                # 重新生成 PROGRESS.md
 sep task show <slug>                        # 查任务状态
-python -m unittest discover -s tools/tests   # 管线单元测试
+sep check --list-gates                     # 全部门禁清单（唯一事实源）
 bunx markdownlint-cli2                       # lint（配置见 .markdownlint-cli2.jsonc；ADR-0014 只用 bunx）
 ```
 

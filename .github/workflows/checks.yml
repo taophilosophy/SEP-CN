@@ -84,12 +84,6 @@ jobs:
           chmod +x state/sep
           state/sep --version
 
-      - name: Setup Python（仅 unittest 门）
-        if: matrix.key == 'unittest'
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7
-        with:
-          python-version: '3.15'
-
       - name: 执行门禁
         run: |
           set -o pipefail
@@ -107,6 +101,6 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
-# baseline_audit.py / en_integrity.py 依赖本地 en/ 原始物，compare.py、drift_scan.py
-# 依赖网络抓取：均只本地跑，不进 CI（rules/05）。
+# 全部门禁（`sep check --list-gates` 为唯一事实源）均经 `state/sep` 执行；
+# 原 Python `unittest` 过渡门已随 ADR-0126 Python 面清零移除。
 # 规则见 rules/05/ci-workflows.md；变更本工作流须同步该表。

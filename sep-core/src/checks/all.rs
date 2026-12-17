@@ -5,8 +5,7 @@
 //! 结果按固定作业表顺序收集，避免线程完成顺序影响输出。
 //!
 //! 作业表键集合必须与 [`gates`] 完全一致（单测断言）；`clean` 是清理动词，
-//! 本编排按 `--check --strict` 干跑等价接入。`unittest` 在 T041 删除 Python
-//! 前仍是过渡门，以子进程执行；A3.4 移除本作业与 `gates()` 对应项。
+//! 本编排按 `--check --strict` 干跑等价接入；T041 后全部门禁由 Rust 承担（`unittest` 过渡门已随 ADR-0126 退役移除）。
 
 use rayon::prelude::*;
 use serde_json::json;
@@ -21,33 +20,6 @@ fn divergence_job(root: &Path) -> Envelope {
     let (data, failures) = crate::checks::divergence::verify(root, false);
     let code = if failures > 0 { EXIT_VIOLATION } else { EXIT_OK };
     Envelope::new("check.divergence", code).with_data(data)
-}
-
-/// 过渡门：T041 删除 `tools/*.py` 后本作业随 unittest 门一并移除。
-fn unittest_job(root: &Path) -> Envelope {
-    let output = std::process::Command::new("python")
-        .args(["-m", "unittest", "discover", "-s", "tools/tests"])
-        .current_dir(root)
-        .output();
-    match output {
-        Ok(out) => {
-            let ok = out.status.success();
-            let tail = |buf: &[u8]| {
-                let text = String::from_utf8_lossy(buf);
-                let chars: Vec<char> = text.chars().collect();
-                let start = chars.len().saturating_sub(2000);
-                chars[start..].iter().collect::<String>()
-            };
-            let code = if ok { EXIT_OK } else { EXIT_VIOLATION };
-            Envelope::new("check.unittest", code).with_data(json!({
-                "status": out.status.code(),
-                "stdout_tail": tail(&out.stdout),
-                "stderr_tail": tail(&out.stderr),
-            }))
-        }
-        Err(err) => Envelope::new("check.unittest", EXIT_DATA_ERROR)
-            .with_errors(vec![Diagnostic::error("E_PYTHON", format!("无法启动 python：{err}"))]),
-    }
 }
 
 fn jobs() -> Vec<Job> {
@@ -86,7 +58,7 @@ fn jobs() -> Vec<Job> {
         }),
         ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
         ("citation-overlap", |root| crate::checks::citation_overlap::run(root)),
-        ("unittest", unittest_job),
+        ("python-zero", |root| crate::checks::python_zero::run(root)),
     ]
 }
 
@@ -158,7 +130,11 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "Q 台账与 TBX 双登记（073-F3）",
             "state/sep check citation-overlap",
         ),
-        ("unittest", "管线单元测试", "python -m unittest discover -s tools/tests"),
+        (
+            "python-zero",
+            "零 Python 防复发（073-A3.8；ADR-0126）",
+            "state/sep check python-zero",
+        ),
     ]
 }
 
@@ -296,16 +272,12 @@ mod tests {
             assert!(!name.is_empty(), "{key}");
             assert_eq!(key, key.to_lowercase(), "{key}");
             assert!(key.replace('-', "").chars().all(|c| c.is_ascii_alphanumeric()), "{key}");
-            if key == "unittest" {
-                assert!(run.starts_with("python -m unittest "), "{run}");
-            } else {
-                assert!(run.starts_with("state/sep "), "{run}");
-                non_unittest += 1;
-            }
+            assert!(run.starts_with("state/sep "), "{run}");
+            non_unittest += 1;
             keys.push(key.to_string());
         }
         assert!(non_unittest > 0);
-        assert!(keys.iter().any(|k| k == "unittest"));
+        assert!(!keys.iter().any(|k| k == "unittest"), "unittest 过渡门应已移除");
         let dedup: std::collections::BTreeSet<_> = keys.iter().collect();
         assert_eq!(keys.len(), dedup.len());
     }

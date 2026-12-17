@@ -20,3 +20,7 @@
 - 正面：`tools/*.py` 归零，A3.2 退役、A3.3 零 Python 门禁、A3.8 `python-zero` 门可按“仓内可执行面清零”收口；不再为休眠通道保留 Python 依赖面。
 - 负面：术语在线重抓能力仅存于 Git 历史；若需要复用须重新恢复并补试金石（ADR-0113 第 3 条）。
 - 跟进：A3.4 移除 `unittest` 门与 CI Python 面（CodeQL python、`checks.yml` setup-python、`sonar.yml` python 规则键）；`rules/05/tools.md`／`rules/03-terminology.md` 的命令与消费面表述同步。
+
+## 补记（2026-12-17，A3.4 落地）
+
+A3.4 落地 Python 面清零时，ADR-0098 的根级 Python 项目条目（`pyproject.toml`、`uv.lock`）与 `.venv` 本地态随 Python 依赖面清零一并退役：删除两文件、`rules/layout.json` v4 移除三条、`rules/01-repository-structure.md` 同步；ADR-0098 标 `superseded（0126）`。CI 面移除 `checks.yml` setup-python、`codeql.yml` python 语言位、`sonar.yml` 4 条 python 规则键与 `unittest` 过渡门，并以 Rust 新门 `sep check python-zero`（`checks/python_zero.rs`）防复发，进入 `check --all` 门禁矩阵。

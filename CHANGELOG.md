@@ -14,6 +14,9 @@
 - `specs/080` 覆盖率补测第一波：新增约 130 例单测（覆盖 checks、termbase、assembly、merkle、patch_pool、summary_sync、campaign、catalog_snapshot 等模块），本地行覆盖 51.75%→73.60%。
 - 080 补遗（2026-12-16）：`termbase/harvest` 10 例、`fetch/all` 4 例、`assembly/cli` 8 例、`yuanwen` 7 例、`assembly/reassemble` 2 例；并补 B3.1 判官对齐回归。
 - `sep clean --cache`：`state`（运行报告）与 `script`（会话草稿）改为逐文件保留期清理（删过期、留新、回收空目录），报告新增 `eligible_files`／`eligible_bytes`。
+- `sep check python-zero`（073-A3.8；ADR-0126）：防 Python 面复发门（`tools/**/*.py` 不许存在、`specs/**/*.py` ⊆ 冻结清单、活跃文档无 Python 调用命令）；取代原 CI `unittest` 过渡门并进入 `check --all` 门禁矩阵。
+- `sep check toc-titles`（073-A3.6）：`specs/059 recheck.py` 迁 Rust（P1–P8／P11d 旧影子／P13／P14 标题层复算）。
+- `specs/073-residual-consolidation/results/a3-6-report.md` 与 `a3-6-specs-scripts.tsv`：A3.6 脚本退役分析与处置表入库。
 
 ### Changed
 
@@ -23,6 +26,9 @@
 - `deny.toml` 精确豁免旧版 `windows-sys 0.61`／`windows-link 0.2`（anstream 1.0 与 tokio 的传递依赖分裂；新版仍受检，上游统一后删除）；允许集加 `unused-allowed-license = "allow"`，消除“允许但未遇到”告警。
 - README／CONTRIBUTING 的旧 Python 命令更新为现行 `sep` 子命令。
 - `cli/` 按域拆分（`check/fetch/term/catalog/journal/ops`）后补四域分发测试，含 `wrong_domain` 兜底。
+- 073-A3.4／ADR-0126 Python 面清零：退役根级 `pyproject.toml`／`uv.lock`／`.venv`（`layout.json` v4、`rules/01` 同步），移除 CI `checks.yml` 的 setup-python、`codeql.yml` 的 python 语言位、`sonar.yml` 的 4 条 python 规则键；ADR-0098 标 superseded（0126）。
+- `yuanwen::citations`：链接作者名可匹配引文且为已有标记序列去重；`en/` 14 件相应重转换（`baseline/entries.json` sha256／cite_markers 同步）。
+- `baseline/en-patches` 四个补丁重新生成 hunk 上下文，并经 `sep check en-patches --refresh` 重建 `INDEX.json`。
 
 ### Fixed
 
@@ -30,6 +36,8 @@
 - `sep-core/src/yuanwen/inline.rs` 的 rustfmt 红项（超长行折行，无语义变化）。
 - `checks::catalog_network::find_zh_doc` 精确匹配分支切片错误（原返回链接文字残段而非路径，与 Python `re.search(...).group(1)` 不符）；已改为取路径段并补三级匹配测试。
 - `sep clean --cache --go` 对已被逐文件清理回收的目标（如 `script/__pycache__`）不再报错，保持幂等。
+- `sep check en-patches --refresh`：以 Rust 重生成 `INDEX.json`，取代已退役的 `specs/039` Python 生成器；`--root` 相对路径下 `git apply --check` 的补丁路径先规范化（Windows `\\?\` 前缀剥离）。
+- `baseline/en-patches/` 四个补丁（P-001/002/003/005）的 hunk 上下文按当前 `html/` 重生成，`git apply --check` 全部可应用。
 - `sep assemble roundtrip`（B3.1 判官）与现行转换链对齐：补 `normalize_markdown`、链接文字等值（ADR-0121/0122）与特殊表格渲染开关；比较范围仍为全文，非弱化。
 - B3.1 判官 `notes.html` 路径由 `en/<slug>/notes.html` 改为上游包 `html/<slug>/notes.html`（原路径不存在，导致全库 1,310 件假红的主因）。
 - reassembler 补归一器引入的字面 `\_`／`` \` `` 转义还原（原样透传会出现 `\\_` 计数漂移）。

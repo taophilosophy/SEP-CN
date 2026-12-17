@@ -1684,6 +1684,10 @@ impl Reassembler {
         // 免得被 sub/sup 与代码跨度规则误读；星号解析后还原为字面字符。
         s = s.replace("\\_", "\x0b");
         s = s.replace("\\`", "\x0c");
+        // 数学已占位：余下的 `\[`／`\]` 是字面方括号转义，`\@` 是防邮箱转义。
+        s = s.replace("\\[", "\x1c");
+        s = s.replace("\\]", "\x1d");
+        s = s.replace("\\@", "\x1e");
         // 原生上/下标 Unicode 字形 → <sup>/<sub>
         s = self.unsubsup(&s, &SUP_REV, "sup");
         s = self.unsubsup(&s, &SUB_REV, "sub");
@@ -1733,6 +1737,7 @@ impl Reassembler {
         s = s.replace('\x0c', "`");
         s = s.replace('\x1c', "[");
         s = s.replace('\x1d', "]");
+        s = s.replace('\x1e', "@");
         for (idx, tag) in tbl_store.iter().enumerate() {
             s = s.replace(&format!("\x07T{idx}\x07"), &table_restore(tag));
         }
@@ -2625,6 +2630,26 @@ mod tests {
         assert!(html.contains("past &lt;propositions&gt; cannot"), "html={html}");
         let md2 = convert_from_parts("t", "T", &[], &html, None);
         assert_eq!(md2.trim_end(), md.trim_end(), "md2={md2}");
+    }
+
+    #[test]
+    fn lone_marker_lines_roundtrip() {
+        // 字面单标点行在 Markdown 中必须转义（否则被解析为列表）；往返以转义形为规范形。
+        for (md, want) in [
+            ("# T\n\na\n", "# T\n\na\n"),
+            ("# T\n\na\n\n*\n\nb\n", "# T\n\na\n\n\\*\n\nb\n"),
+            ("# T\n\n5.\n\nc\n", "# T\n\n5\\.\n\nc\n"),
+            ("# T\n\n> a\n>\n> 1. b\n", "# T\n\n> a\n>\n> 1. b\n"),
+            ("# T\n\n> a\n>\n> b\n", "# T\n\n> a\n>\n> b\n"),
+        ] {
+            let html = reassemble_article(md, &[], None);
+            let md2 = convert_from_parts("t", "T", &[], &html, None);
+            assert_eq!(md2.trim_end(), want.trim_end(), "md={md:?}\nhtml={html:?}\nmd2={md2:?}");
+        }
+        let md = "# T\n\na\n\n\\*\n\nb\n\n5\\.\n\nc\n";
+        let html = reassemble_article(md, &[], None);
+        let md2 = convert_from_parts("t", "T", &[], &html, None);
+        assert_eq!(md2.trim_end(), md.trim_end(), "html={html}\nmd2={md2}");
     }
 
     #[test]

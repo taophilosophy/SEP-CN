@@ -10,8 +10,12 @@
 # created: 2026-11-26
 --- a/html/augustine/index.html
 +++ b/html/augustine/index.html
-@@ -2791,3 +2791,3 @@
+@@ -2789,7 +2789,7 @@ Trap&eacute; et al. (eds.), Roma: Citt&agrave; Nuova Editrice,
+ 
+ <li>
  
 -<h4>Spanish</h4> </li>
 +</ul> <h4>Spanish</h4> <ul class="hanging">
  
+ <li>[<em>BAC</em>] <em>Obras completas de San Agust&iacute;n.
+ Edici&oacute;n biling&uuml;e (Biblioteca de Autores Cristianos)</em>,

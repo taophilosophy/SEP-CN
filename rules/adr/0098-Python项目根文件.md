@@ -1,6 +1,6 @@
 # 0098. Python 项目根文件（pyproject.toml／uv.lock）
 
-状态：accepted　日期：2026-11-29（064 R1 T030／T034）
+状态：superseded（0126，2026-12-17：Python 面清零后 `pyproject.toml`／`uv.lock`／`.venv` 退役；见 ADR-0126 补记）　日期：2026-11-29（064 R1 T030／T034）
 
 ## 背景
 

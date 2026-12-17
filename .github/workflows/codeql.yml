@@ -24,8 +24,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # 语言自检：固定分析 actions / javascript-typescript / python；
+  # 语言自检：固定分析 actions / javascript-typescript；
   # 仓库出现 *.rs 时自动追加 rust（CodeQL Rust 已 GA，build-mode: none）。
+  # Python 语言已于 2026-12-17 A3.4／ADR-0126 Python 面清零后移除。
   detect:
     name: Detect languages
     runs-on: ubuntu-latest
@@ -39,9 +40,9 @@ jobs:
         id: set
         shell: bash
         run: |
-          matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"},{"language":"python"}]}'
+          matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"}]}'
           if git ls-files '*.rs' | grep -q .; then
-            matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"},{"language":"python"},{"language":"rust"}]}'
+            matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"},{"language":"rust"}]}'
           fi
           echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
 

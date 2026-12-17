@@ -196,7 +196,7 @@ fn sha256_hex(bytes: &[u8]) -> String {
 fn index_issues(base: &Path) -> Vec<String> {
     let path = base.join("INDEX.json");
     if !path.exists() {
-        return vec!["INDEX.json 缺失（生成物：跑 specs/039 bin/migrate_en_patches.py --refresh）".to_string()];
+        return vec!["INDEX.json 缺失（生成物：跑 sep check en-patches --refresh）".to_string()];
     }
     let Ok(text) = fs::read_to_string(&path) else {
         return vec!["INDEX.json 不可读".to_string()];
@@ -266,6 +266,54 @@ fn public_hits(root: &Path, keys: &HashSet<String>) -> HashMap<String, Vec<Strin
     out
 }
 
+/// 重生成 `INDEX.json`（原 specs/039 Python 生成器的 Rust 替代；只写索引，不改正本）。
+/// 字段取自各 `*.patch` 头部元数据，`sha256` 为正本字节摘要。
+pub fn refresh_index(base: &Path) -> Result<usize, String> {
+    let mut files: Vec<PathBuf> = fs::read_dir(base)
+        .map_err(|e| format!("读 {} 失败: {e}", base.display()))?
+        .filter_map(|e| e.ok())
+        .map(|e| e.path())
+        .filter(|p| p.extension().is_some_and(|x| x == "patch"))
+        .collect();
+    files.sort();
+    let mut patches = Vec::new();
+    for path in &files {
+        let raw = fs::read(path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
+        let text = String::from_utf8_lossy(&raw);
+        let mut meta: HashMap<String, String> = HashMap::new();
+        for line in text.lines() {
+            let Some(rest) = line.strip_prefix("# ") else { continue };
+            let Some((k, v)) = rest.split_once(':') else { continue };
+            meta.insert(k.trim().to_string(), v.trim().to_string());
+        }
+        let file_name = path
+            .file_name()
+            .map(|n| n.to_string_lossy().to_string())
+            .unwrap_or_default();
+        let mut entry = serde_json::Map::new();
+        for key in ["id", "slug", "file", "category", "source", "origin"] {
+            entry.insert(key.to_string(), json!(meta.get(key).cloned().unwrap_or_default()));
+        }
+        entry.insert(
+            "expect".to_string(),
+            json!(meta.get("expect").and_then(|s| s.parse::<usize>().ok()).unwrap_or(0)),
+        );
+        entry.insert("patch".to_string(), json!(format!("baseline/en-patches/{file_name}")));
+        entry.insert("sha256".to_string(), json!(sha256_hex(&raw)));
+        patches.push(Value::Object(entry));
+    }
+    let idx = json!({
+        "schema": "sep-cn-en-patches-dir/1",
+        "generated_at": crate::checks::en_source::utc_now_iso(),
+        "note": "生成物，禁手改；正本为同目录 *.patch（ADR-0063 补丁池目录化）。",
+        "count": patches.len(),
+        "patches": patches,
+    });
+    let text = serde_json::to_string_pretty(&idx).map_err(|e| e.to_string())?;
+    fs::write(base.join("INDEX.json"), format!("{text}\n")).map_err(|e| e.to_string())?;
+    Ok(files.len())
+}
+
 /// `check_en_patches`：命中计数、准入谓词、INDEX、git apply 预演、公共性探针。
 pub fn check(
     root: &Path,
@@ -275,6 +323,27 @@ pub fn check(
     git_check: bool,
     no_public: bool,
 ) -> crate::Envelope {
+    check_with(root, dir, only, strict, git_check, no_public, false)
+}
+
+/// 同 [`check`]，`refresh` 为真时先重生成 `INDEX.json`（维护用写操作）。
+pub fn check_with(
+    root: &Path,
+    dir: Option<&str>,
+    only: Option<&str>,
+    strict: bool,
+    git_check: bool,
+    no_public: bool,
+    refresh: bool,
+) -> crate::Envelope {
+    // --root 可以是相对路径（如 `..`）；git apply 以 root 为 cwd，补丁路径必须先规范化。
+    // Windows canonicalize 会加 `\\?\` 前缀，git 打不开，剥掉再用。
+    let root = root.canonicalize().unwrap_or_else(|_| root.to_path_buf());
+    let root = match root.to_string_lossy().strip_prefix(r"\\?\") {
+        Some(s) => PathBuf::from(s),
+        None => root,
+    };
+    let root = &root;
     let base = dir.map_or_else(
         || root.join("baseline").join("en-patches"),
         |d| {
@@ -282,6 +351,16 @@ pub fn check(
             if p.is_absolute() { p } else { root.join(p) }
         },
     );
+    let mut refreshed = Value::Null;
+    if refresh {
+        match refresh_index(&base) {
+            Ok(n) => refreshed = json!(n),
+            Err(err) => {
+                return crate::Envelope::new("check.en-patches", crate::EXIT_DATA_ERROR)
+                    .with_errors(vec![crate::Diagnostic::error("E_PATCH", err)]);
+            }
+        }
+    }
     let loaded = match load_from(&base) {
         Ok(v) => v,
         Err(err) => {
@@ -334,13 +413,15 @@ pub fn check(
             bad += 1;
         }
         if git_check {
-            let ok = std::process::Command::new("git")
+            let out = std::process::Command::new("git")
                 .args(["apply", "--check", &p.patch_file])
                 .current_dir(root)
-                .output()
-                .map(|o| o.status.success())
-                .unwrap_or(false);
+                .output();
+            let ok = out.as_ref().map(|o| o.status.success()).unwrap_or(false);
             if !ok {
+                if let Ok(o) = &out {
+                    eprintln!("{}", String::from_utf8_lossy(&o.stderr).trim());
+                }
                 eprintln!("GIT-CHECK {} 补丁 {} 上下文不适用", p.slug, p.id);
                 git_bad += 1;
                 bad += 1;
@@ -383,6 +464,7 @@ pub fn check(
         "index_bad": index_bad,
         "git_check_bad": git_bad,
         "public_candidates": public_candidates,
+        "index_refreshed": refreshed,
     }))
 }
 
@@ -609,7 +691,7 @@ mod tests {
 
     #[test]
     fn check_real_repo_is_green() {
-        let env = check(&repo_root(), None, None, true, false, true);
+        let env = check_with(&repo_root(), None, None, true, false, true, false);
         assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["mismatch"], 0, "{}", env.data);
         assert!(env.data["patches"].as_u64().unwrap_or(0) >= 3, "{}", env.data);
@@ -618,8 +700,33 @@ mod tests {
     #[test]
     fn check_missing_pool_is_input_error() {
         let d = tmp("check-missing");
-        let env = check(&d, None, None, true, false, true);
+        let env = check_with(&d, None, None, true, false, true, false);
         assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.errors);
+    }
+
+    #[test]
+    fn refresh_index_rewrites_generated_index() {
+        let d = tmp("refresh");
+        fs::write(d.join("P-1.patch"), patch_text(Some("upstream-typo"))).unwrap();
+        let n = refresh_index(&d).unwrap();
+        assert_eq!(n, 1);
+        assert!(index_issues(&d).is_empty(), "{:?}", index_issues(&d));
+        let idx: Value = serde_json::from_str(&fs::read_to_string(d.join("INDEX.json")).unwrap()).unwrap();
+        assert_eq!(idx["patches"][0]["id"], "P-1");
+        assert_eq!(idx["patches"][0]["slug"], "x");
+        assert_eq!(idx["patches"][0]["expect"], 1);
+        assert_eq!(idx["patches"][0]["origin"], "upstream-typo");
+        // 正本变更后 --refresh 重新对齐
+        fs::write(d.join("P-1.patch"), format!("{}\n", patch_text(Some("upstream-typo")))).unwrap();
+        assert!(!index_issues(&d).is_empty());
+        let dir = d.to_string_lossy().to_string();
+        let env = check_with(&d, Some(&dir), None, false, false, true, true);
+        assert_eq!(
+            env.data["index_refreshed"], 1,
+            "exit={} data={} errors={:?}",
+            env.exit_code, env.data, env.errors
+        );
+        assert_eq!(env.data["index_bad"], 0, "{}", env.data);
     }
 
     #[test]

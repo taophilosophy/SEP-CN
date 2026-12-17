@@ -174,7 +174,7 @@ Possibilism would almost surely not be taken as seriously as it is were it not f
 
 ### 3.1 Basic Possible World Semantics
 
-Possible world semantics is built upon [Tarski](../t/tarski.md#Tru)’s (1936, 1944) epochal theory of truth in the first half of the twentieth century. Tarski’s theory provided a rigorous account of the fundamental semantic connections between the languages of classical logic and non-linguistic reality that determine the truth conditions for the sentences of those languages. By generalizing Tarski’s theory to modal languages,[^note-29] possible world semantics promised an equally rigorous account of the semantic connections between those languages and *modal* reality, and thereby an equally rigorous account of modal truth conditions. It is illuminating therefore to start with an account of Tarskian semantics.
+Possible world semantics is built upon [Tarski](../t/tarski.md#Tru)’s (1936, 1944)[^tarski-1936][^tarski-1944] epochal theory of truth in the first half of the twentieth century. Tarski’s theory provided a rigorous account of the fundamental semantic connections between the languages of classical logic and non-linguistic reality that determine the truth conditions for the sentences of those languages. By generalizing Tarski’s theory to modal languages,[^note-29] possible world semantics promised an equally rigorous account of the semantic connections between those languages and *modal* reality, and thereby an equally rigorous account of modal truth conditions. It is illuminating therefore to start with an account of Tarskian semantics.
 
 #### 3.1.1 Tarskian Interpretations
 

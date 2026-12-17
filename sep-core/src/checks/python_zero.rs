@@ -1,0 +1,326 @@
+//! 零 Python 防复发门（073-A3.8；ADR-0126 Python 面清零）。
+//!
+//! 三条判据：
+//! 1. `tools/**/*.py` 不得存在（Tier A＋B 已全迁 Rust）；
+//! 2. `specs/**/*.py` 必须 ⊆ 冻结清单 `specs/073-residual-consolidation/results/py-history-manifest.tsv`
+//!    （含生成器自身 `bin/a3_7_manifest.py` 白名单；历史脚本冻结、不迁 Rust、不进删除面）；
+//! 3. 活跃文档不得出现 Python 调用命令（`python … .py`／`python -m …`／`uv run … python`）。
+//!
+//! 白名单：`rules/adr/**`（ADR 历史豁免）、历史 results／results-full／execution-log、
+//! `specs/035-entry-pdf` PDF 链与 `.github/workflows/create-pdf.yml`（ADR-0107 §5）、
+//! 以及冻结清单生成器自身。判官只读。
+
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
+use regex::Regex;
+use serde_json::{Value, json};
+use std::collections::BTreeSet;
+use std::fs;
+use std::path::Path;
+use std::process::Command;
+use std::sync::LazyLock;
+
+const MANIFEST: &str = "specs/073-residual-consolidation/results/py-history-manifest.tsv";
+const GENERATOR: &str = "specs/073-residual-consolidation/bin/a3_7_manifest.py";
+
+static PY_INVOKE_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r#"(?i)\bpython[0-9.]*\s+(?:-[A-Za-z]+\s+)*(?:[^\s`'"]*\.py\b|-m\s+[A-Za-z0-9_.]+)"#).unwrap()
+});
+static UV_RUN_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?i)\buv\s+run\b[^\n`]*\bpython[0-9.]*\b"#).unwrap());
+static ROOT_DOCS: [&str; 7] = [
+    "AGENTS.md",
+    "README.md",
+    "CONTRIBUTING.md",
+    "GOVERNANCE.md",
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "DEPENDENCIES.md",
+];
+
+fn git_tracked(root: &Path) -> Result<Vec<String>, String> {
+    let out = Command::new("git")
+        .args(["ls-files", "-z"])
+        .current_dir(root)
+        .output()
+        .map_err(|e| format!("git 不可用：{e}"))?;
+    if !out.status.success() {
+        return Err("git ls-files 失败".to_string());
+    }
+    Ok(out
+        .stdout
+        .split(|b| *b == 0)
+        .filter(|p| !p.is_empty())
+        .map(|p| String::from_utf8_lossy(p).to_string())
+        .collect())
+}
+
+fn load_manifest(root: &Path) -> Result<BTreeSet<String>, String> {
+    let path = root.join(MANIFEST);
+    let text = fs::read_to_string(&path).map_err(|e| format!("读冻结清单失败 {}: {e}", path.display()))?;
+    let mut out = BTreeSet::new();
+    for (i, line) in text.lines().enumerate() {
+        if i == 0 || line.trim().is_empty() {
+            continue;
+        }
+        if let Some(first) = line.split('\t').next()
+            && !first.is_empty()
+        {
+            out.insert(first.to_string());
+        }
+    }
+    Ok(out)
+}
+
+fn is_results_history(path: &str) -> bool {
+    path.contains("/results/")
+        || path.contains("/results-full/")
+        || path.contains("/execution-log/")
+        || path.ends_with("/execution-log.md")
+}
+
+/// 活跃文档面：规范、根文档、README、baseline 文本、.github、001 契约。
+/// ADR／历史 results／PDF 工作流另有白名单。
+fn is_active_doc(path: &str) -> bool {
+    if path.starts_with("rules/adr/") || is_results_history(path) {
+        return false;
+    }
+    if path == ".github/workflows/create-pdf.yml" {
+        return false;
+    }
+    let ext_ok = path.ends_with(".md") || path.ends_with(".yml") || path.ends_with(".yaml");
+    if !ext_ok {
+        return false;
+    }
+    if ROOT_DOCS.contains(&path) {
+        return true;
+    }
+    path.starts_with("rules/")
+        || path == "tasks/README.md"
+        || path.starts_with("tools/")
+        || path == "journal/README.md"
+        || path.starts_with("baseline/")
+        || path.starts_with(".github/")
+        || path.starts_with("specs/001-sep-sync-pipeline/contracts/")
+}
+
+fn scan_text_hits(text: &str) -> Vec<String> {
+    let mut hits = Vec::new();
+    for (i, line) in text.lines().enumerate() {
+        if PY_INVOKE_RE.is_match(line) || UV_RUN_RE.is_match(line) {
+            hits.push(format!("L{}: {}", i + 1, line.trim()));
+        }
+    }
+    hits
+}
+
+#[derive(Debug)]
+struct Report {
+    tracked: usize,
+    tools_py: Vec<String>,
+    specs_py: usize,
+    specs_py_outside_frozen: Vec<String>,
+    frozen: usize,
+    active_ref_hits: Vec<Value>,
+    ok: bool,
+}
+
+fn evaluate(root: &Path, tracked: &[String], frozen: &BTreeSet<String>) -> Result<Report, String> {
+    let tools_py: Vec<String> = tracked
+        .iter()
+        .filter(|p| p.starts_with("tools/") && p.ends_with(".py"))
+        .cloned()
+        .collect();
+    let specs_py_paths: Vec<&String> = tracked
+        .iter()
+        .filter(|p| p.starts_with("specs/") && p.ends_with(".py"))
+        .collect();
+    let mut allowed = frozen.clone();
+    allowed.insert(GENERATOR.to_string());
+    let mut outside: Vec<String> = specs_py_paths
+        .iter()
+        .filter(|p| !allowed.contains(p.as_str()))
+        .map(|p| (*p).clone())
+        .collect();
+    outside.sort();
+    let mut hits: Vec<Value> = Vec::new();
+    for p in tracked {
+        if !is_active_doc(p) {
+            continue;
+        }
+        let Ok(text) = fs::read_to_string(root.join(p)) else {
+            continue;
+        };
+        for h in scan_text_hits(&text) {
+            hits.push(json!({"path": p, "hit": h}));
+        }
+    }
+    let ok = tools_py.is_empty() && outside.is_empty() && hits.is_empty();
+    Ok(Report {
+        tracked: tracked.len(),
+        tools_py,
+        specs_py: specs_py_paths.len(),
+        specs_py_outside_frozen: outside,
+        frozen: frozen.len(),
+        active_ref_hits: hits,
+        ok,
+    })
+}
+
+pub fn run(root: &Path) -> Envelope {
+    let tracked = match git_tracked(root) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.python-zero", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_GIT", err)]);
+        }
+    };
+    let frozen = match load_manifest(root) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.python-zero", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_MANIFEST", err)]);
+        }
+    };
+    let report = match evaluate(root, &tracked, &frozen) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.python-zero", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_DATA", err)]);
+        }
+    };
+    let code = if report.ok { EXIT_OK } else { EXIT_VIOLATION };
+    let mut env = Envelope::new("check.python-zero", code).with_data(json!({
+        "tracked": report.tracked,
+        "tools_py": report.tools_py,
+        "specs_py": report.specs_py,
+        "specs_py_outside_frozen": report.specs_py_outside_frozen,
+        "manifest_paths": report.frozen,
+        "active_ref_hits": report.active_ref_hits,
+        "whitelist": [
+            "rules/adr/**",
+            "**/results/**",
+            "**/results-full/**",
+            "**/execution-log/**",
+            ".github/workflows/create-pdf.yml",
+            GENERATOR,
+        ],
+        "ok": report.ok,
+    }));
+    if !report.ok {
+        let mut details = Vec::new();
+        if !report.tools_py.is_empty() {
+            details.push(format!("tools 下仍有 Python {} 件", report.tools_py.len()));
+        }
+        if !report.specs_py_outside_frozen.is_empty() {
+            details.push(format!(
+                "specs 下未冻结 Python {} 件",
+                report.specs_py_outside_frozen.len()
+            ));
+        }
+        if !report.active_ref_hits.is_empty() {
+            details.push(format!("活跃文档仍有 Python 调用 {} 处", report.active_ref_hits.len()));
+        }
+        env = env.with_errors(vec![Diagnostic::error("E_PYTHON_ZERO", details.join("；"))]);
+    }
+    env
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::path::PathBuf;
+    use std::sync::atomic::{AtomicU64, Ordering};
+
+    fn tmp(tag: &str) -> PathBuf {
+        static SEQ: AtomicU64 = AtomicU64::new(0);
+        let n = SEQ.fetch_add(1, Ordering::Relaxed);
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-python-zero-{}-{tag}-{n}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        root
+    }
+
+    fn write(root: &Path, rel: &str, text: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            fs::create_dir_all(parent).unwrap();
+        }
+        fs::write(p, text).unwrap();
+    }
+
+    #[test]
+    fn clean_tree_passes() {
+        let root = tmp("clean");
+        write(&root, "rules/01.md", "运行 `sep check terms`。\n");
+        write(&root, "specs/foo/bin/hist.py", "pass\n");
+        let frozen: BTreeSet<String> = ["specs/foo/bin/hist.py".to_string()].into_iter().collect();
+        let tracked = vec![
+            "rules/01.md".to_string(),
+            "specs/foo/bin/hist.py".to_string(),
+            GENERATOR.to_string(),
+        ];
+        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        assert!(rep.ok, "{rep:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn tools_py_counterexample_is_red() {
+        let root = tmp("tools");
+        write(&root, "tools/check_x.py", "print(1)\n");
+        let frozen = BTreeSet::new();
+        let tracked = vec!["tools/check_x.py".to_string()];
+        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        assert!(!rep.ok);
+        assert_eq!(rep.tools_py, vec!["tools/check_x.py".to_string()]);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn unfrozen_spec_py_counterexample_is_red() {
+        let root = tmp("specs");
+        write(&root, "specs/999-new/bin/oneoff.py", "pass\n");
+        let frozen = BTreeSet::new();
+        let tracked = vec!["specs/999-new/bin/oneoff.py".to_string()];
+        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        assert!(!rep.ok);
+        assert_eq!(
+            rep.specs_py_outside_frozen,
+            vec!["specs/999-new/bin/oneoff.py".to_string()]
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn active_doc_python_invocation_counterexample_is_red() {
+        let root = tmp("docs");
+        write(&root, "rules/05/tools.md", "运行 `python tools/old.py --check`\n");
+        write(&root, "rules/adr/0001.md", "历史：`python tools/old.py`\n");
+        write(&root, "specs/x/results/r.md", "`python tools/old.py`\n");
+        write(&root, ".github/workflows/create-pdf.yml", "run: python mdconv.py\n");
+        let frozen = BTreeSet::new();
+        let tracked = vec![
+            "rules/05/tools.md".to_string(),
+            "rules/adr/0001.md".to_string(),
+            "specs/x/results/r.md".to_string(),
+            ".github/workflows/create-pdf.yml".to_string(),
+        ];
+        let rep = evaluate(&root, &tracked, &frozen).unwrap();
+        assert!(!rep.ok);
+        assert_eq!(rep.active_ref_hits.len(), 1, "{:?}", rep.active_ref_hits);
+        assert_eq!(rep.active_ref_hits[0]["path"], "rules/05/tools.md");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn python_dash_m_and_uv_run_detected() {
+        assert!(!scan_text_hits("python -m unittest discover -s tools/tests").is_empty());
+        assert!(!scan_text_hits("uv run --with typst python x.py").is_empty());
+        assert!(scan_text_hits("sfp sep check terms").is_empty());
+        assert!(scan_text_hits("历史 `tools/old.py` 已退役").is_empty());
+    }
+}

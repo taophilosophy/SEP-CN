@@ -21931,10 +21931,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/chinese-room.md",
-        "sha256": "a8b6d4540d0caec59f5bc1c68adb5aab450fb8d88d1f8bdd713b9dffd7900ad3",
+        "sha256": "3f3945d5476de751337a2185439497ad422aacd4e579ac56c7f7570a087a4059",
         "source_sha256": "80f33258e50d2d46591bdfb73020e0f4c31089308e6624226355f8a4cfa95894",
-        "converted_at": "2026-12-16T19:05:07Z",
-        "cite_markers": 81,
+        "converted_at": "2026-12-17T07:18:29Z",
+        "cite_markers": 82,
         "cite_defs": 106,
         "supplements": [],
         "images": [],
@@ -31279,10 +31279,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/counterfactuals.md",
-        "sha256": "54a4ca72855d79c0e2f17cc400cfa7b626d7c682a359e969204bf4ac8c750051",
+        "sha256": "d3925fae2aad4492bcae8b5b783717dda64da4ba6659eb23407ee372edfc3c5c",
         "source_sha256": "ef79ba4dab514a69d38550227b37be5ffca461fd59fed462bfddfb6b70402da2",
-        "converted_at": "2026-12-16T19:05:51Z",
-        "cite_markers": 492,
+        "converted_at": "2026-12-17T07:18:44Z",
+        "cite_markers": 495,
         "cite_defs": 502,
         "supplements": [
           "counterfactuals.debates.md"
@@ -31491,10 +31491,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/creationism.md",
-        "sha256": "99906b105b49ac791b49e5933ad650c5c973d66784ec7b879c36523e25f1e55d",
+        "sha256": "bf55a88d64f0ad48338c6d6d350366c8985d7297e3b151a313798ae365d98747",
         "source_sha256": "d03b0d92ed89f5dbd0b414f16460a0cca232ae737ea2d1eab6520b27576fd43f",
-        "converted_at": "2026-12-16T19:05:52Z",
-        "cite_markers": 64,
+        "converted_at": "2026-12-17T07:18:48Z",
+        "cite_markers": 65,
         "cite_defs": 82,
         "supplements": [],
         "images": [],
@@ -40703,10 +40703,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/e/economics.md",
-        "sha256": "470cb77867d819d3ba6a35d4f8454f74163cec9ef9ebcb83fe8f84190536c4a8",
+        "sha256": "20115a64116ae3859aee4aeb0f623989939af8ff59b5ed356cac96df4405d6e6",
         "source_sha256": "9f9285bfc19e244ab16e1a7b2e868fd3ce2d514a8e4bf896567b301ca3f8ae0d",
-        "converted_at": "2026-12-16T19:06:22Z",
-        "cite_markers": 346,
+        "converted_at": "2026-12-17T07:18:58Z",
+        "cite_markers": 347,
         "cite_defs": 919,
         "supplements": [],
         "images": [],
@@ -64824,10 +64824,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/h/history.md",
-        "sha256": "03d5f514cb3508a08546570e613a68f8b12b66ddd79f85b5befc6b5d143b967b",
+        "sha256": "b94164a985b85a5a71af547d2147fe19307571620d66ea7ea70eb30067148886",
         "source_sha256": "7bd055ac660150ff212128f3983087e660a8c2eb3067a8e684f2898e1807a4ff",
-        "converted_at": "2026-12-16T19:08:32Z",
-        "cite_markers": 238,
+        "converted_at": "2026-12-17T07:19:04Z",
+        "cite_markers": 240,
         "cite_defs": 194,
         "supplements": [],
         "images": [],
@@ -89251,10 +89251,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-provability.md",
-        "sha256": "f20ea653fccab7a1563a9b347e83c655e9bf230c659b7bcbb712e17ccd851525",
+        "sha256": "f50211baa112af00d19ec11a1c2f49f773607c834d81766e11156e6b21eeba33",
         "source_sha256": "7fb4661215d94936e2c978dcf45799d821941cd8976d8c4b5fc53e05d7ec3801",
-        "converted_at": "2026-12-16T19:10:54Z",
-        "cite_markers": 153,
+        "converted_at": "2026-12-17T07:19:08Z",
+        "cite_markers": 154,
         "cite_defs": 211,
         "supplements": [],
         "images": [],
@@ -90203,10 +90203,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logical-form.md",
-        "sha256": "06c84224b92060bc3de2b611db038492d90705ef8cc9f2bba4bf47322d229aff",
+        "sha256": "bb0b5d87e5139fadbe8d1218ec4ad7f741deb2ce5e4f0c42ec1ef2cd8272ba9e",
         "source_sha256": "dfc47b7a57e1fe1c65bd17ec665dfbc5dafd600932f1fe9e08a22d94f297a217",
-        "converted_at": "2026-12-16T19:11:00Z",
-        "cite_markers": 49,
+        "converted_at": "2026-12-17T07:19:12Z",
+        "cite_markers": 50,
         "cite_defs": 89,
         "supplements": [],
         "images": [],
@@ -96158,10 +96158,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/m/mental-causation.md",
-        "sha256": "2b6509aa6aa5071e0917d502cd55867a7c2e69d74e1ebb2f0aab643047afd52b",
+        "sha256": "82543ff795594301ecc77f95157cf0dfc87e81547ba25dcab58e9f9292a1048d",
         "source_sha256": "f1b11f7336462c6087c2aae121fc8580aa241ba06d6f0e4cc018efd7a62cad38",
-        "converted_at": "2026-12-16T19:11:48Z",
-        "cite_markers": 291,
+        "converted_at": "2026-12-17T07:19:56Z",
+        "cite_markers": 292,
         "cite_defs": 235,
         "supplements": [],
         "images": [],
@@ -97393,10 +97393,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/m/metaphysics-massexpress.md",
-        "sha256": "02be507b7fc2494caeaf7c79f12b061167f102c88e0262bfa987307ec936fa8f",
+        "sha256": "8c32db570449e7c398980337eb967a4cee764488809b7c4a850a0083acbc86a8",
         "source_sha256": "4b8aa5189d4bf1945ae8da221869e0b3134436417e66c8a32877da5198896a93",
-        "converted_at": "2026-12-16T19:12:09Z",
-        "cite_markers": 144,
+        "converted_at": "2026-12-17T07:19:18Z",
+        "cite_markers": 145,
         "cite_defs": 243,
         "supplements": [
           "metaphysics-massexpress.challenges-mereological-essentialism.md",
@@ -113442,10 +113442,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/physicalism.md",
-        "sha256": "f9dc26c119aba85616f58bea5af74058c958ffdd6080a1ab4fdcae371095f5ce",
+        "sha256": "429bff99aea0f290241aad07d95af4206a45a3a81d30db875bbeafd70c0bf2e0",
         "source_sha256": "830d9f12b87829ff2f9da8103948c678bb1341492f3116860e9d3014032bef77",
-        "converted_at": "2026-12-16T19:14:35Z",
-        "cite_markers": 146,
+        "converted_at": "2026-12-17T07:19:23Z",
+        "cite_markers": 147,
         "cite_defs": 169,
         "supplements": [
           "physicalism.associated.md",
@@ -116880,10 +116880,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/possibilism-actualism.md",
-        "sha256": "4f5695c45f64ccad4ea06be96eba591b6043cd91b073012d9bf561f990c11a1e",
+        "sha256": "131d383d1dee09ca264990132e10f52752c0b519e12fabcbeb1b11cf152d2e6f",
         "source_sha256": "d9ae18c62d79dfca7a467444bf9884e7d790c799474c6e4da71a276bd2b2ddad",
-        "converted_at": "2026-12-16T19:14:55Z",
-        "cite_markers": 136,
+        "converted_at": "2026-12-17T07:19:34Z",
+        "cite_markers": 138,
         "cite_defs": 187,
         "supplements": [
           "possibilism-actualism.lewis.md"
@@ -127601,10 +127601,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/reduction-biology.md",
-        "sha256": "3555a46efc55568a2011ce879d822db6eff0897d27200ce1bcc75c8185b87e46",
+        "sha256": "e4e23f36bfabc71d1c8100831de7a1c5139e6819111503b34513da9586979da9",
         "source_sha256": "217c5f07035bc3e73df88f58d84cc2ee45feca6dfb758eb266201d3030e1a239",
-        "converted_at": "2026-12-16T19:16:00Z",
-        "cite_markers": 564,
+        "converted_at": "2026-12-17T07:19:42Z",
+        "cite_markers": 568,
         "cite_defs": 359,
         "supplements": [],
         "images": [],
@@ -141637,10 +141637,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/s/speech-acts.md",
-        "sha256": "fd0bf8948705e0f9a8cf756f3f7a95363ff69c139ccb3c8e89fe1844fc1e31db",
+        "sha256": "62e32088ca626b0e1ae2bdc05f55272d9122cc6ff694deb78db701edcd17b52f",
         "source_sha256": "cbf3a5a46c1fcac8733dca53892725de3e644edc9217c012aff6f257866546c9",
-        "converted_at": "2026-12-16T19:17:19Z",
-        "cite_markers": 52,
+        "converted_at": "2026-12-17T07:19:47Z",
+        "cite_markers": 53,
         "cite_defs": 139,
         "supplements": [],
         "images": [],
@@ -148834,10 +148834,10 @@
       "missing": [],
       "yuanwen": {
         "md": "en/t/truth-deflationary.md",
-        "sha256": "f5fc400f72e490deb3d9cfbeab3a9efbeb1a9d652813430b5ae3570e60e74995",
+        "sha256": "571cb12a1036a03a8b1b7e07f37d5c0d2ad681e5585765c0b00b4246fcadddf0",
         "source_sha256": "4deb94c79c3efb0d5199db39fc7295c3a64b28c89a06acee908c7462caff86d7",
-        "converted_at": "2026-12-16T19:17:58Z",
-        "cite_markers": 234,
+        "converted_at": "2026-12-17T07:19:52Z",
+        "cite_markers": 239,
         "cite_defs": 201,
         "supplements": [],
         "images": [],
@@ -155730,5 +155730,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T19:18:31Z"
+  "updated_at": "2026-12-17T07:19:56Z"
 }
