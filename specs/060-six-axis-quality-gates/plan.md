@@ -18,7 +18,7 @@
 | 阶段 | 内容 | 验收判据 | 状态 |
 | ---- | ---- | ---- | ---- |
 | T0 报告档 | 六器全库扫描出数，不拦任何提交；建 `state/axis/` 与 `qchain-latest.json` | 六类各出命中数与误报样本；`check_all` 全绿 | 进行中 |
-| T1 新件 | 新译件走完整 q1–q6；机检硬拦项按各判据档位 | 试金石 3 件走通；新件 q 链 pass 率可核 | 未开始 |
+| T1 新件 | 新译件走完整 q1–q6；机检硬拦项按各判据档位 | 试金石 3 件走通；新件 q 链 pass 率可核 | 已启用（2026-12-17：六节点 `gate_owner=true`） |
 | T2 存量 | A–Z 分批回炉；机检类清零后 `gate_owner=true` | 每类“残余 0 或全部登记豁免” | 未开始 |
 | T3 固化 | 六器入 `check_all` 与 CI；规则定稿；ADR 状态转 accepted | CI 全绿；rules／pipeline／axioms／standards 四处一致 | 未开始 |
 

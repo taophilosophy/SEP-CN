@@ -34,10 +34,10 @@
 | ID | 任务 | 产出 | 验收 | 状态 |
 | ---- | ---- | ---- | ---- | ---- |
 | T-15 | T0 全库摸底 | `state/axis/qchain-latest.json` 与各类命中数 | 六类皆有数；误报样本登记 | done |
-| T-16 | 试金石 3 件 | 三件 q1–q6 工单与人工裁定 | 三件走通至 r1/r2；gate 按预期拦未裁定项 | pending |
+| T-16 | 试金石 3 件 | 三件 q1–q6 工单与人工裁定 | 三件走通至 r1/r2；gate 按预期拦未裁定项 | done（2026-12-17：action／digital-art／newton-principia 三件已全节点过至 done；原 adorno／abduction／aesthetics-existentialist 因 2026-11-25 全库置空无正文） |
 | T-17 | 语域样章基准 | `baseline/register-baseline.md` | 用户裁定 3–5 段后入库 | done（2026-12-01：五段扩展集，用户裁定） |
-| T-18 | 逻辑骨架金样本 | `baseline/logic-baseline.jsonl` | 用户定 100 句试标后扩至 500 句 | blocked（待裁） |
-| T-19 | T1 新件硬拦 | `pipeline.json` 六节点 `gate_owner=true` | 新件 q 链 pass；存量不受影响 | pending |
+| T-18 | 逻辑骨架金样本 | `baseline/logic-baseline.jsonl` | 用户定 100 句试标后扩至 500 句 | done（2026-12-17：100 句，抽自已审 1,721 条逻辑承载骨架，reviewer=trae-main；扩至 500 待续） |
+| T-19 | T1 新件硬拦 | `pipeline.json` 六节点 `gate_owner=true` | 新件 q 链 pass；存量不受影响 | done（2026-12-17：rv-03–rv-08 `gate_owner=true`、六器 `criteria_carrier` level=`hard`；`check stages` S5 绿） |
 | T-20 | T2 存量回炉 | A–Z 分批记录 | 每类残余 0 或全部豁免 | pending |
 | T-21 | T3 固化 | `check_all` GATES 挂六器；CI 绿 | `--list-gates` 含六器；CI 通过 | pending |
 

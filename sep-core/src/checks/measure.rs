@@ -17,7 +17,9 @@ static NUM_UNIT: LazyLock<Regex> =
 static RANGE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(\d+(?:[.,]\d+)?)\s*([-–—~～])\s*(\d+(?:[.,]\d+)?)\s*([A-Za-zµμ°Ω%‰/²³]*)").unwrap());
 static BAD_M2: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"\b([A-Za-z]+)\s*\^\s*([23])\b|\b([A-Za-z]+)([23])\b").unwrap());
+    LazyLock::new(|| Regex::new(r"\b([A-Za-z]+)\s*\^\s*([23])\b|\b([a-z]+)([23])\b").unwrap());
+static CITE_BEFORE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?:[0-9]{3,4}[a-z]?|chaps?|chapters?|pp?\.|页)[[:space:]]*$").unwrap());
 
 fn default_units() -> HashMap<&'static str, &'static str> {
     let mut m = HashMap::new();
@@ -291,7 +293,24 @@ fn scan_text(text: &str, slug: &str, tables: &Tables) -> Manifest {
             note: String::new(),
         });
     }
-    for m in BAD_M2.find_iter(&masked) {
+    for c in BAD_M2.captures_iter(&masked) {
+        let Some(m) = c.get(0) else { continue };
+        let mut base = "";
+        let mut is_tight = false;
+        if let Some(t) = c.get(3) {
+            base = t.as_str();
+            is_tight = true;
+        }
+        if let Some(s) = c.get(1) {
+            base = s.as_str();
+        }
+        // 只在上标位候选的底是单位符号（小写）或已知误写单位时判 M-4；AC2／A2／fig2 等代号不判。
+        if is_tight && !base.chars().all(|c| c.is_ascii_lowercase()) {
+            continue;
+        }
+        if !tables.units.contains_key(base) && !tables.bad.contains_key(base) {
+            continue;
+        }
         let line_no = line_of(&masked, m.start());
         issues.push(Issue {
             rule: "M-4",
@@ -300,10 +319,35 @@ fn scan_text(text: &str, slug: &str, tables: &Tables) -> Manifest {
             verdict: "pending".to_string(),
         });
     }
+    let lines: Vec<&str> = text.lines().collect();
+    let mut biblio_at: Vec<bool> = Vec::new();
+    let mut in_biblio = false;
+    for line in &lines {
+        if line.trim_start().starts_with('#') {
+            in_biblio =
+                line.contains("参考文献") || line.contains("Bibliography") || line.contains("References（引用注释）");
+        }
+        biblio_at.push(in_biblio);
+    }
     let mut ranges = Vec::new();
     for c in RANGE.captures_iter(&masked) {
         let Some(m) = c.get(0) else { continue };
         let line_no = line_of(&masked, m.start());
+        if biblio_at.get(line_no.saturating_sub(1)).copied().unwrap_or(false) {
+            continue;
+        }
+        // 页码引注（如“（Gaut 2010: 60–97）”“（第 240–241 页）”）不是数值范围，不入 M-6 混用比较。
+        let before = masked[..m.start()].trim_end();
+        let prev_ns = before.chars().next_back();
+        let mut page_ref = prev_ns.is_some_and(|ch| {
+            ch == ':' || ch == '：' || ch == ',' || ch == '，' || ch == '第' || ch == ';' || ch == '；'
+        });
+        if masked[m.end()..].trim_start().starts_with("页") || CITE_BEFORE_RE.is_match(before) {
+            page_ref = true;
+        }
+        if page_ref {
+            continue;
+        }
         ranges.push(RangeItem {
             line: line_no,
             dash: c.get(2).map(|x| x.as_str().to_string()).unwrap_or_default(),
@@ -527,5 +571,32 @@ mod tests {
     fn space_ok_no_m2() {
         let m = scan_text("速度达到 5 km。", "demo", &tables());
         assert!(!m.issues.iter().any(|i| i.rule == "M-2"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn m4_unit_only_not_codes() {
+        let m = scan_text("面积 5 m2，代号 AC2 与图 fig2 和 A2 标签。", "demo", &tables());
+        let m4: Vec<String> = m.issues.iter().filter(|i| i.rule == "M-4").map(|i| i.detail.clone()).collect();
+        assert!(m4.iter().any(|d| d.contains("m2")), "{m4:?}");
+        assert!(!m4.iter().any(|d| d.contains("AC2") || d.contains("fig2") || d.contains("A2")), "{m4:?}");
+    }
+
+    #[test]
+    fn trial_g5_false_positives_skipped() {
+        let m = scan_text("1920s 与 No. 5 以及 2nd 均非量值。", "demo", &tables());
+        assert!(m.issues.is_empty(), "{:?}", m.issues);
+        assert!(m.items.is_empty(), "{:?}", m.items);
+    }
+
+    #[test]
+    fn page_citation_ranges_not_mixed_with_value_ranges() {
+        let m = scan_text("见（Gaut 2010: 60–97）与（第 240–241 页）；生卒 1929—2026，数值 0—50。", "demo", &tables());
+        assert!(!m.issues.iter().any(|i| i.rule == "M-6"), "{:?}", m.issues);
+    }
+
+    #[test]
+    fn biblio_ranges_excluded_from_m6() {
+        let m = scan_text("数值 0—50。\n\n## 参考文献\n\nBook 1990: 111–115.\n", "demo", &tables());
+        assert!(!m.issues.iter().any(|i| i.rule == "M-6"), "{:?}", m.issues);
     }
 }

@@ -175,6 +175,115 @@ fn build_items(text: &str, slug: &str) -> Vec<Item> {
         .collect()
 }
 
+struct ParaInfo {
+    heading: usize,
+    ordinal: usize,
+    start: usize,
+    end: usize,
+}
+
+fn count_headings(text: &str) -> usize {
+    let mut n = 0usize;
+    let mut in_fence = false;
+    for line in text.lines() {
+        if line.trim_start().starts_with("```") {
+            in_fence = !in_fence;
+            continue;
+        }
+        if !in_fence && line.trim_start().starts_with('#') {
+            n += 1;
+        }
+    }
+    n
+}
+
+fn para_layout(text: &str) -> Vec<ParaInfo> {
+    let mut out = Vec::new();
+    let mut heading = 0usize;
+    let mut ordinal = 0usize;
+    let mut start = 0usize;
+    let mut in_para = false;
+    let mut in_fence = false;
+    let mut last = 1usize;
+    for (i, line) in text.lines().enumerate() {
+        let ln = i + 1;
+        last = ln;
+        if line.trim_start().starts_with("```") {
+            in_fence = !in_fence;
+        }
+        if !in_fence && line.trim_start().starts_with('#') {
+            if in_para {
+                out.push(ParaInfo { heading, ordinal, start, end: ln - 1 });
+                in_para = false;
+            }
+            heading += 1;
+            ordinal = 0;
+            continue;
+        }
+        if line.trim().is_empty() {
+            if in_para {
+                out.push(ParaInfo { heading, ordinal, start, end: ln - 1 });
+                in_para = false;
+                ordinal += 1;
+            }
+            continue;
+        }
+        if !in_para {
+            start = ln;
+            in_para = true;
+        }
+    }
+    if in_para {
+        out.push(ParaInfo { heading, ordinal, start, end: last });
+    }
+    out
+}
+
+/// G4 中文段→英文段自动对齐：按“标题序号＋节内段序”对齐 en/<letter>/<slug>.md，产出候选 anchor（en/...#Lnn）。
+/// 对齐只在两侧标题数相等时进行；无主题词对齐处留空，由人审补；不代替 C-6 人审。
+fn anchor_candidates(root: &Path, zh_path: &Path, items: &[Item]) -> Vec<(usize, String)> {
+    let mut out = Vec::new();
+    let rel = zh_path
+        .strip_prefix(root)
+        .map(|x| x.to_string_lossy().replace('\\', "/"))
+        .unwrap_or_else(|_| zh_path.to_string_lossy().replace('\\', "/"));
+    let Some(rest) = rel.strip_prefix("zh/") else {
+        return out;
+    };
+    let en_rel = format!("en/{rest}");
+    let Some(en_text) = axis::read_doc(&root.join(&en_rel)) else {
+        return out;
+    };
+    let zh_text = axis::read_doc(zh_path).unwrap_or_default();
+    let n_zh = count_headings(&zh_text);
+    if n_zh == 0 || n_zh != count_headings(&en_text) {
+        return out;
+    }
+    let zmap = para_layout(&zh_text);
+    let emap = para_layout(&en_text);
+    for (i, it) in items.iter().enumerate() {
+        if !it.anchor.is_empty() {
+            continue;
+        }
+        let Some(num) = it.loc.strip_prefix("L") else {
+            continue;
+        };
+        let Ok(line) = num.parse::<usize>() else {
+            continue;
+        };
+        let Some(ze) = zmap.iter().find(|e| e.start <= line && line <= e.end) else {
+            continue;
+        };
+        if let Some(ee) = emap
+            .iter()
+            .find(|e| e.heading == ze.heading && e.ordinal == ze.ordinal)
+        {
+            out.push((i, format!("{en_rel}#L{}", ee.start)));
+        }
+    }
+    out
+}
+
 fn manifest_path(root: &Path, slug: &str) -> PathBuf {
     root.join("state").join("axis").join(format!("{slug}.cite.json"))
 }
@@ -376,7 +485,19 @@ pub fn run(
             .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
         let text = axis::read_doc(&p).unwrap_or_default();
         let slug = axis::slug_of(&p);
-        let items = build_items(&text, &slug);
+        let mut items = build_items(&text, &slug);
+        if init {
+            let anchors = anchor_candidates(root, &p, &items);
+            if !anchors.is_empty() {
+                for (i, it) in items.iter_mut().enumerate() {
+                    if it.anchor.is_empty() {
+                        if let Some((_, a)) = anchors.iter().find(|(j, _)| *j == i) {
+                            it.anchor = a.clone();
+                        }
+                    }
+                }
+            }
+        }
         let mut by_lang = BTreeMap::new();
         for it in &items {
             *by_lang.entry(it.quote_lang.clone()).or_insert(0) += 1;
@@ -499,5 +620,31 @@ mod tests {
         assert!(is_quote_level("the unexamined life is not worth living"));
         let items = build_items("# 样本\n\n他说：“凡不可说的，应当沉默。”\n", "demo");
         assert!(items.iter().any(|i| i.quote_lang == "zh"), "{items:?}");
+    }
+
+    #[test]
+    fn anchor_prefilled_by_paragraph_layout() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-cite-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0)
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        std::fs::create_dir_all(root.join("en").join("a")).unwrap();
+        let zh = "# 题 Demo（作者）\n\n## 1. 引文\n\n第一段正文。\n\n“这一句中文引文足够长且含引号。”\n";
+        let en = "# Demo\n\n## 1. Quotes\n\nFirst paragraph.\n\n“This English quotation is long enough.”\n";
+        let zp = root.join("zh").join("a").join("demo.md");
+        std::fs::write(&zp, zh).unwrap();
+        std::fs::write(root.join("en").join("a").join("demo.md"), en).unwrap();
+        let text = std::fs::read_to_string(&zp).unwrap();
+        let items = build_items(&text, "demo");
+        let cand = anchor_candidates(&root, &zp, &items);
+        assert_eq!(cand.len(), 1, "{cand:?}");
+        assert_eq!(cand[0].1, "en/a/demo.md#L7".to_string());
+        let _ = std::fs::remove_dir_all(&root);
     }
 }
