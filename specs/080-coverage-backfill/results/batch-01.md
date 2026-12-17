@@ -45,9 +45,21 @@
    （返回形如 `Alpha](a/alpha.m`），与 Python `re.search(...).group(1)` 不符。已改为截取
    路径段，并补用例覆盖三级匹配。该函数只被 G4 的 `is_none()` 消费，历史判定未受影响。
 
+## 补遗（2026-12-17）
+
+| 模块 | 新增用例 | 覆盖路径 |
+| ---- | ----: | ---- |
+| `termbase::harvest` | 10 | 门限表、`clean_topic`、缓存往返、登记键（术语表＋人名表＋候选池）、文档收集、docs 模式／refresh、补充件计数、dry-run、全库 scope |
+| `fetch::all` | 4 | 配置校验、空清单、resume 跳过、日志与检查点落盘 |
+| `assembly::cli` | 8 | 判官 skip 四分支、真实件（无笔记／有笔记）、roundtrip 计数与写出、TRIAL 缺省、selftest 两分支、page gap／全库／build-pool |
+| `yuanwen` | 7 | `div_kind`、`find_close`、缺失链接、sha 向量、调试入口、entry 写盘、convert all、SUMMARY 生成 |
+| `assembly::reassemble` | 4 | 转义尖括号、数学内 `&`、链接标签内方括号、特殊表属性 |
+| `yuanwen::normalize`／`citations`／`patches` | 6 | 裸链不吞数学、链接作者名引用、标记幂等、INDEX 重生成 |
+
+`cargo test --locked` 当前 **1,133 passed／0 failed**。本地行覆盖率复测留待下一波统一跑（llvm-cov 与全库 B3.1 判官互斥 CPU）。
+
 ## 未完成（留待下一波）
 
-- 仍低于 25% 的模块：`termbase::analysis`、`termbase::harvest`、`yuanwen.rs`、`lib.rs`、
-  `fetch::all`（并行会话迁移中，避免共树冲突暂缓）。
-- `assembly::cli` 仍约 25%（主体 `roundtrip`/`page` 需完整装配 fixture，留待 080-B5 二期）。
+- 仍低于 25% 的模块：`termbase::analysis`、`termbase::harvest`（本轮已补，待复测）、`yuanwen.rs`（本轮已补，待复测）、`lib.rs`、`fetch::all`（本轮已补，待复测）。
+- `assembly::cli` 本轮已补 8 例，待复测。
 - 60% 门已达成（CI 68.15%）；本卡仍处执行中：余下 B5 二期与低覆盖模块补测继续。
