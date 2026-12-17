@@ -56,7 +56,7 @@
 | `assembly::reassemble` | 4 | 转义尖括号、数学内 `&`、链接标签内方括号、特殊表属性 |
 | `yuanwen::normalize`／`citations`／`patches` | 6 | 裸链不吞数学、链接作者名引用、标记幂等、INDEX 重生成 |
 
-`cargo test --locked` 当前 **1,133 passed／0 failed**。本地行覆盖率复测留待下一波统一跑（llvm-cov 与全库 B3.1 判官互斥 CPU）。
+`cargo test --locked` 当前 **1,160 passed／0 failed**（2026-12-18；含 073/060 并行批次新增）。本地行覆盖率复测留待下一波统一跑（llvm-cov 与全库 B3.1 判官互斥 CPU）。
 
 ## 未完成（留待下一波）
 
