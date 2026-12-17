@@ -18,7 +18,7 @@
 
 ## 2 最终复跑
 
-- `sep check --all`：提交前预跑 27 门中 26 门通过，唯一失败为 `stages` ST5（marks 源文件存在未提交改动）；提交后干净树复跑目标 **27/27**（含 `python-zero`／`en-patches`／`fidelity`／`en-integrity`），结果记录于最终收工回报。
+- `sep check --all`：提交前预跑 27 门中 26 门通过，唯一失败为 `stages` ST5（marks 源文件存在未提交改动）；**提交后复跑 27/27 通过、failed=0**（耗时 194,932 ms；含 `python-zero`／`en-patches`／`fidelity`／`en-integrity`）。
 - GitHub Actions 最终结果：以本轮提交推送后 `checks.yml` 等矩阵运行为准（`a3-4-report.md` 记录 run 号与时长）。
 
 ## 3 说明

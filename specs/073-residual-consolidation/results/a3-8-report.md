@@ -27,7 +27,7 @@
 
 ## 3 红→绿演练与真实仓库
 
-- 演练日志：`results/a3-8-redgreen.log`（临时独立 git 仓实跑）。绿灯基线 exit 0；反例 1 `tools/check_x.py` exit 1 `tools_py=["tools/check_x.py"]`；反例 2 `specs/foo/bin/oneoff.py` exit 1 `specs_py_outside_frozen=[...]`；反例 3 活跃文档调用 exit 1 `active_ref_hits=1`；恢复后回绿 exit 0。
+- 演练日志：`results/a3-8-redgreen.md`（临时独立 git 仓实跑）。绿灯基线 exit 0；反例 1 `tools/check_x.py` exit 1 `tools_py=["tools/check_x.py"]`；反例 2 `specs/foo/bin/oneoff.py` exit 1 `specs_py_outside_frozen=[...]`；反例 3 活跃文档调用 exit 1 `active_ref_hits=1`；恢复后回绿 exit 0。
 - 真实仓库：`sep check --root . python-zero --json` → `ok=true`、`exit_code=0`、`tools_py=[]`、`specs_py=464`、`specs_py_outside_frozen=[]`、`manifest_paths=463`、`active_ref_hits=[]`。
 - `--list-gates --json`：27 门，`python-zero` 在列，全部 `run` 为 `state/sep …`；`jobs_match_gates_exactly` 通过。
 

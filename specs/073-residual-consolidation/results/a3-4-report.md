@@ -21,7 +21,7 @@
 
 ## 3 红→绿演练
 
-### 3.1 反例门演练（实际运行，见 `results/a3-8-redgreen.log`）
+### 3.1 反例门演练（实际运行，见 `results/a3-8-redgreen.md`）
 
 | 状态 | 输入 | 退出码／输出 |
 | ---- | ---- | ---- |
@@ -44,6 +44,6 @@
 
 ## 4 最终复跑与 CI 结果
 
-- 本地复跑：`sep check --all` 27/27（提交后干净树；含 `python-zero`／`en-patches`／`fidelity`／`en-integrity`）；`sep golden --all` 53/53；`cargo test --locked` 1179 passed、fmt／clippy 0；`sep convert check-all --normalize` 全库重放 1876 主件＋547 补充件（逐件零差）。
+- 本地复跑：`sep check --all` **27/27 通过**（`elapsed_ms=194932`，含 `python-zero`／`en-patches`／`fidelity`／`en-integrity`）；`sep golden --all` **53/53 通过**、`failed=0`；`cargo test --locked` 1179 passed、fmt／clippy 0；`sep convert check-all --normalize` 全库重放 **1876/1876 主件＋547/547 补充件零差**（`md_diff=0`、`supp_diff=0`）。
 - 060-T1 遗留 golden 重录（本任务外的既有行为变更，不声称由 A3 引入）：`grammar_audit`（G-7 误报规则移除）、`measure_audit`（M-2／M-4／M-6 误报排除）、`qchain`（action.md measure items 1→0）按现行行为重录；`check_math` 归一回退性能优化（`unescape` 提至循环外，全库 2031s→126s，回归 600s 门内通过）。
 - GitHub Actions：本轮提交推送后由 `checks.yml`／`rust.yml`／`format.yml` 等矩阵验证，run 号与结论记入执行日志与收工回报；对照上一轮 checks 成功 run `50056105489`（5m34s），验收线 ≤ 基线＋20%。
