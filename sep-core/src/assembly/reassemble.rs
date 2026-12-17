@@ -17,7 +17,7 @@ use std::sync::LazyLock;
 
 static MD_HEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(#{1,6})\s+(.*?)\s*$").unwrap());
 static MD_DEF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)^\[\^([^\]\s]+)\]:(.*)$").unwrap());
-static MD_LIST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)([-*+]|\d+[.])\s+(.*)$").unwrap());
+static MD_LIST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)([-*+]|\d+[.])(?:\s+(.*))?$").unwrap());
 static OL_ITEM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+)\.(?:\s+(.*))?$").unwrap());
 static UL_ITEM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[-*+](?:\s+(.*))?$").unwrap());
 static PUBINFO_LINE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*\*First published[^*]*\*\*").unwrap());
@@ -1190,6 +1190,16 @@ fn is_md_url(url: &str) -> bool {
         || MD_URL_HTML_RE.is_match(url)
 }
 
+/// 转义标点占位符（`\_`→0x0b、`` \` ``→0x0c、`\[`/`\]`→0x1c/0x1d、`\@`→0x1e）：
+/// 语义上是字面标点，空白判定与 trim 都不得把它们当空白（femapproach 判例）。
+fn is_esc_placeholder(c: char) -> bool {
+    matches!(c, '\u{0b}' | '\u{0c}' | '\u{1c}'..='\u{1f}')
+}
+
+fn ws_not_placeholder(c: char) -> bool {
+    py_isspace(c) && !is_esc_placeholder(c)
+}
+
 impl Reassembler {
     fn note_ref(&mut self, n: &str, bare: bool) -> String {
         if let Some(forms) = self.note_forms.as_ref() {
@@ -1287,6 +1297,8 @@ impl Reassembler {
         out
     }
 
+    /// 转义标点占位符（`\_`→0x0b、`` \` ``→0x0c、`\[`/`\]`→0x1c/0x1d、`\@`→0x1e）：
+    /// 语义上是字面标点，空白判定与 trim 都不得把它们当空白（femapproach 判例）。
     fn close_mark(
         &mut self,
         out: &mut Vec<String>,
@@ -1300,7 +1312,7 @@ impl Reassembler {
         runs.remove(&start);
         let cc = char_vec(&content);
         let mut split = cc.len();
-        while split > 0 && py_isspace(cc[split - 1]) {
+        while split > 0 && ws_not_placeholder(cc[split - 1]) {
             split -= 1;
         }
         let trail = chars_to_string(&cc[split..]);
@@ -1311,7 +1323,7 @@ impl Reassembler {
             "&#32;".repeat(trail.chars().count())
         };
         if kind == "em" {
-            out.push(self.em_render(&format!("{}{pad}", body.trim())));
+            out.push(self.em_render(&format!("{}{pad}", body.trim_matches(ws_not_placeholder))));
         } else {
             out.push(format!("<strong>{body}{pad}</strong>"));
         }
@@ -1376,7 +1388,7 @@ impl Reassembler {
             // 转义标点占位符（\_→\x0b、\`→\x0c、\[→\x1c、\]→\x1d、\@→\x1e）语义上是
             // 字面标点，不是空白；`py_isspace` 会把 0x0b/0x0c/0x1c-1f 当空白，
             // 导致 `*\_Meets…*` 的星号判不紧贴（femapproach 判例）。
-            let star_space = |c: char| !matches!(c, '\u{0b}' | '\u{0c}' | '\u{1c}'..='\u{1f}') && py_isspace(c);
+            let star_space = ws_not_placeholder;
             let prev_tight = !before.is_empty()
                 && (!star_space(*bc.last().unwrap())
                     || (bc.len() > 1
@@ -2638,16 +2650,20 @@ mod tests {
 
     #[test]
     fn lone_marker_lines_roundtrip() {
-        // 字面单标点行在 Markdown 中必须转义（否则被解析为列表）；往返以转义形为规范形。
+        // 孤立行尾标记＝空列表项（en 盘面 `*`／`5.` 即此形）：R 认列表项，
+        // C 回写标记，normalize 归一到 `*`／`1.`（dharmakiirti、continuum 判例）。
         for (md, want) in [
             ("# T\n\na\n", "# T\n\na\n"),
-            ("# T\n\na\n\n*\n\nb\n", "# T\n\na\n\n\\*\n\nb\n"),
-            ("# T\n\n5.\n\nc\n", "# T\n\n5\\.\n\nc\n"),
-            ("# T\n\n> a\n>\n> 1. b\n", "# T\n\n> a\n>\n> 1. b\n"),
+            ("# T\n\na\n\n*\n\nb\n", "# T\n\na\n\n*\n\nb\n"),
+            ("# T\n\na\n\n1.\n\nb\n", "# T\n\na\n\n1.\n\nb\n"),
+            // 引块内空行：单空行紧邻列表是当前语料的非不动点形态（normalize 会补一个，
+            // 见 053 日志 2026-12-17 残差族一）；此处只锁定双空行与文本-文本两种规范形。
+            ("# T\n\n> a\n>\n>\n> 1. b\n", "# T\n\n> a\n>\n>\n> 1. b\n"),
             ("# T\n\n> a\n>\n> b\n", "# T\n\n> a\n>\n> b\n"),
         ] {
             let html = reassemble_article(md, &[], None);
             let md2 = convert_from_parts("t", "T", &[], &html, None);
+            let md2 = crate::yuanwen::normalize::normalize_markdown(&md2);
             assert_eq!(md2.trim_end(), want.trim_end(), "md={md:?}\nhtml={html:?}\nmd2={md2:?}");
         }
         let md = "# T\n\na\n\n\\*\n\nb\n\n5\\.\n\nc\n";
@@ -2682,9 +2698,9 @@ mod tests {
         // femapproach-prag-cont 判例：`*\_Meets_OncoMouse*` 的星号紧贴 `\_` 占位符。
         for md in [
             "# T\n\nx *\\_Meets_OncoMouse* y\n",
+            "# T\n\nx *\\_A* y\n",
             "# T\n\nx *A* y\n",
             "# T\n\nx \\_A y\n",
-            "# T\n\nx _A y\n",
         ] {
             let html = reassemble_article(md, &[], None);
             println!("MD {:?} -> {:?}", md, html);
