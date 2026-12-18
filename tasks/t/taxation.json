@@ -1,7 +1,6 @@
 {
   "slug": "taxation",
   "kind": "retranslate",
-  "zh_doc": "zh/t/taxation.md",
   "state": "cleared",
   "translation_mode": "human",
   "project_spec": {
@@ -37,5 +36,11 @@
     "pubinfo_date": "Dec 3, 2026",
     "archive_edition": null,
     "sha256": "b745b285b22ee763955695ebf1c3fa9be78fda2ee1539f09987f9d07e4c665e2"
-  }
+  },
+  "zh_docs": [
+    "zh/t/taxation.md"
+  ],
+  "scope_files": [
+    "en/t/taxation.md"
+  ]
 }

@@ -1,5 +1,7 @@
 # A5.2 证据：catalog `bundle` 正本＋`bundles.json` 投影
 
+> **2026-12-18 复核整改**：后续上游同步（`6d619c843`、`56eedadd5` 等）新增/变更条目后未重建 bundle，`sep catalog bundle --check` 曾红 `changed=[pseudo-scotus, social-procedures, understanding]`；已执行 `sep catalog bundle --write` 重建，实测 `checked=1876`、`changed=[]`、`missing_package=[]`，`baseline/catalog.json` 1,876 项全部含 `bundle`、`baseline/bundles.json` 1,876 个 bundle，Rust 测试 `a_group_evidence.rs` 守护投影一致。涉及上游条目已联网复核（SEP `pseudo-scotus` 页面 HTTP 200，First published Thu Dec 10, 2026）。
+
 - 日期：2026-12-05
 - 范围：`baseline/catalog.json` 增 `bundle`（包内文件名＋sha256 有序清单）；自动生成 `baseline/bundles.json` 只读投影
 - 状态：完成（A5.2）

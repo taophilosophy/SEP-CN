@@ -3,12 +3,11 @@
 //! 三条判据：
 //! 1. `tools/**/*.py` 不得存在（Tier A＋B 已全迁 Rust）；
 //! 2. `specs/**/*.py` 必须 ⊆ 冻结清单 `specs/073-residual-consolidation/results/py-history-manifest.tsv`
-//!    （含生成器自身 `bin/a3_7_manifest.py` 白名单；历史脚本冻结、不迁 Rust、不进删除面）；
+//!    （清单生成／校验已迁 Rust：`sep audit py-manifest`；历史脚本冻结、不迁 Rust、不进删除面）；
 //! 3. 活跃文档不得出现 Python 调用命令（`python … .py`／`python -m …`／`uv run … python`）。
 //!
 //! 白名单：`rules/adr/**`（ADR 历史豁免）、历史 results／results-full／execution-log、
-//! `specs/035-entry-pdf` PDF 链与 `.github/workflows/create-pdf.yml`（ADR-0107 §5）、
-//! 以及冻结清单生成器自身。判官只读。
+//! `specs/035-entry-pdf` PDF 链与 `.github/workflows/create-pdf.yml`（ADR-0107 §5）。判官只读。
 
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
@@ -20,7 +19,6 @@ use std::process::Command;
 use std::sync::LazyLock;
 
 const MANIFEST: &str = "specs/073-residual-consolidation/results/py-history-manifest.tsv";
-const GENERATOR: &str = "specs/073-residual-consolidation/bin/a3_7_manifest.py";
 
 static PY_INVOKE_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(r#"(?i)\bpython[0-9.]*\s+(?:-[A-Za-z]+\s+)*(?:[^\s`'"]*\.py\b|-m\s+[A-Za-z0-9_.]+)"#).unwrap()
@@ -134,8 +132,7 @@ fn evaluate(root: &Path, tracked: &[String], frozen: &BTreeSet<String>) -> Resul
         .iter()
         .filter(|p| p.starts_with("specs/") && p.ends_with(".py"))
         .collect();
-    let mut allowed = frozen.clone();
-    allowed.insert(GENERATOR.to_string());
+    let allowed = frozen;
     let mut outside: Vec<String> = specs_py_paths
         .iter()
         .filter(|p| !allowed.contains(p.as_str()))
@@ -202,7 +199,6 @@ pub fn run(root: &Path) -> Envelope {
             "**/results-full/**",
             "**/execution-log/**",
             ".github/workflows/create-pdf.yml",
-            GENERATOR,
         ],
         "ok": report.ok,
     }));
@@ -258,11 +254,7 @@ mod tests {
         write(&root, "rules/01.md", "运行 `sep check terms`。\n");
         write(&root, "specs/foo/bin/hist.py", "pass\n");
         let frozen: BTreeSet<String> = ["specs/foo/bin/hist.py".to_string()].into_iter().collect();
-        let tracked = vec![
-            "rules/01.md".to_string(),
-            "specs/foo/bin/hist.py".to_string(),
-            GENERATOR.to_string(),
-        ];
+        let tracked = vec!["rules/01.md".to_string(), "specs/foo/bin/hist.py".to_string()];
         let rep = evaluate(&root, &tracked, &frozen).unwrap();
         assert!(rep.ok, "{rep:?}");
         let _ = fs::remove_dir_all(&root);

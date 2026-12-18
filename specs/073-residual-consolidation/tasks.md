@@ -28,7 +28,7 @@
 - [x] A1.5 T005 锚点重建（3,593 反查＋1,828 剥壳；`results/anchor-map.tsv`／`anchor-none.tsv`；`a1-5-6-report.md`）
 - [x] A1.6 T006 域聚类（36 个二级分区；`results/domain-draft.tsv`；`a1-5-6-report.md`）
 - [x] A1.7 T007 强制门实战（10 条＋1 反例退出 1；`results/a1-7-gate-live.md`）
-- [x] A1.8 T008 波次台账骨架（27 个 TSV；1,873 行；`results/a1-8-wave-ledger.md`）
+- [x] A1.8 T008 波次台账骨架（27 个 TSV；完成时 1,873 行→2026-12-09 上游重钉 1,875 行（`de9616392`）；`results/a1-8-wave-ledger.md`）
 - [x] A1.9 T010a `term-anchor` 门接线（阈值 2.0%；`results/a1-9-report.md`）
 - [x] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；`results/a1-10-subject-fields.md`）
 - [x] A2.1 T039 共享库四 partial（四库转 ported；仅测试 API 清单；`results/a2-1-report.md`）
@@ -60,12 +60,12 @@
 - [x] A4.2 T065 release 首跑（SPDX 3.0.1＋attestation＋SHA256SUMS）
 - [ ] A4.3 T066 连续 4 周净构复验（4 份记录）——**待执行（等日历）**：2026-12-10 复核 `results/` 无任何 `netbuild-*.md`，0/4，原“部分完成”不成立
 - [x] A4.4 T067 `sep clean` mtime 保留期筛选（age／retention／eligible；--go 幂等；保护件 0 误删；`results/a4-4-report.md`）
-- [x] A5.1 T063 账外 77 件补登（77／77 已在 `files[]`、sha 一致；闭包 72／上游残留 5；0 未判；`results/a5-1-report.md`）
-- [x] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5；`results/a5-2-report.md`）
+- [x] A5.1 T063 账外 77 件补登（77／77 已在 `files[]`、sha 一致；闭包 72／上游残留 5；0 未判；2026-12-18 复核恢复 TSV 定性列并加防回归测试；`results/a5-1-report.md`）
+- [x] A5.2 T064 catalog `bundle` 正本＋`baseline/bundles.json` 投影（≥3 试金石；G1–G5；2026-12-18 复核重建：1,876／1,876 项含 bundle、`catalog bundle --check` changed=[]；`results/a5-2-report.md`）
 - [x] A5.3 T065 包内全量发现（axiom-choice／logic-preference 试金石；`results/a5-3-report.md`）
 - [x] A5.4 T066 点号文件保真扩面（I2／I3；1 反例；`results/a5-4-report.md`）
 - [x] A5.5 T067 compare `supplement-changed`（3 用例＋shared 反例；`--bundle` 按 files[].kind=supplement sha 判定；`results/supplement-compare-cases.md`）
-- [x] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容层＋1,873 回填＋幂等；`zh_doc` 移除开关备 A3.2 后；`results/a5-6-report.md`）
+- [x] A5.6 T068 任务账 `zh_docs`／`scope_files`（兼容层＋1,873 回填＋幂等；2026-12-18 Rust `sep task backfill-fields --go --drop-legacy` 覆盖 1,876 件、`zh_doc` 0 残留、scope_files 全量；`results/a5-6-report.md`）
 - [x] A5.7 T069 抽取扩源＋`from_supplement`＋任意 `<slug>.<base>`（I 组硬条件；`results/a5-7-report.md`）
 
 ## B 069 TBX 收口（5）
@@ -277,5 +277,7 @@
 > 2026-12-17 rev 50：**A2.3 逐差审计＋全量归一重生成＋转换器链删件；A2.8 ADR-0126 退役**——逐差判定账 5,451 hunk／0 未归类（`results/a2-3-diff-dispositions.tsv`、`results/a2-3-diff-review-report.md`）；修转换器 B1–B5（特殊表宏展开 877→0、数学区反斜杠转义 166→0、裸链误包 71 处、字面美元、哨兵泄漏；提交 `e24b5ce89`）；经用户批准执行 `sep convert all --write --normalize`（1876 ok）；`convert check-all --normalize` **1876/1876＋547/547 全等**；`check --all` 27/27、`golden --all` 53/53（3 例 en 基线快照重录）、cargo 1113 passed；删 yuanwen／parser／en_patch_lib（`525da5727`）与 ADR-0126 退役 11 件（`2442fe7e6`），`tools/*.py`＝0；A2.2／A2.3／A2.4／A2.8 关闭；计数 A 35／43、合计 63／119。
 
 > 2026-12-18 rev 51：**A 组收口（A3.0／A3.1／A3.2／A3.3／A3.4／A3.6／A3.8 完成；A 组 42／43，余 A4.3 等日历）**——① A3.0：`tools/*.py` 0、台账 197 已删、`tools.md` 同步（`a3-0-report.md`）；② A3.1：测试 60 件全迁／删、`cargo test --locked` 1179 passed（lib 1156＋集成 23）、`golden --all` 53/53、golden meta python 命令 0（`a3-1-close-report.md`）；③ A3.2：13 retire＋6 Tier C＋`pyproject.toml`／`uv.lock`／`.venv`／`uv-shadow.yml` 退役，0 未删净（`a3-2-report.md`）；④ A3.3：27 门全 `state/sep`、`check --all` 27/27（`a3-3-report.md`）；⑤ A3.4：`checks.yml` 去 setup-python／unittest、`codeql.yml` 去 python、`sonar.yml` 4 条 python 键清零、`create-pdf.yml` 单独豁免；红→绿演练与 CI 红项根因修复（normalize 裸 URL／空有序项，重转 68 词条／69 en 文件；`a3-4-report.md`、`a3-8-redgreen.md`）；⑥ A3.6：4 `migrate-sep`（`en-patches --refresh`／`toc-titles`／`phase12`／`audit citations`）＋2 `rust-test`（`term_collision_notes`／`d7_closure`）＋7 快照＋1 PDF 豁免；manifest 463 行＝history 462／active 0／exempt 1；新增 `sep phase12`、`sep audit citations scan|build|mirror|check`、`phase12.rs`、`citations_ledger.rs`、`tests/{d7_closure,term_collision_notes}.rs`（`a3-6-close-report.md`、`a3-6-final-disposition.tsv`）；⑦ A3.8：`sep check python-zero` 入 27 门／`--all`，5 单测＋红→绿（`a3-8-report.md`）。合计 119：**70 完成／49 剩余**（E 5、G2 1、I 34、Z 8、A4.3 1）。
+
+> 2026-12-18 rev 52：**A 组全量复核与整改（6 项待裁全部按用户批准执行）**——① A5.6 补口：新增 Rust `sep task backfill-fields [--go] [--drop-legacy]`，覆盖 1,876 任务补齐/校正 `scope_files`（含新件 `art-ethical-value`／`taxation`／`pseudo-scotus` 与 `perception-contents` 漏列 supplement）并移除 `zh_doc`（0 残留），任务创建改单写 `zh_docs`＋`scope_files`，读取面同步；② A5.2 重建 `catalog bundle`：`--write` 修复 3 件漂移后 `checked=1876 changed=[]`，`catalog.json` 1,876 项与 `bundles.json` 1,876 项一致；③ A5.1 恢复 `supplement-ledger-gap.tsv` 被 `926c2abfe` 覆写的 verdict/action（72／5／0，LF），冻结 triage 不再重跑；④ A1.5／A1.6 恢复被 `6c9a5153b` 覆盖的 `anchor-map.tsv`／`domain-draft.tsv`（9,168＋76＝9,244；domain 9,244／8,940／304）并补注；⑤ A2.8 口径同步：任务书／spec 状态改记 ADR-0126 冻结退役关闭（非迁移完成），A 组各节状态回填；⑥ A3.7／A3.8 生成器迁 Rust `sep audit py-manifest [--write]`，`git rm` `a3_7_manifest.py`，移除 `GENERATOR` 白名单，现 `git ls-files 'specs/**/*.py'` 463＝manifest 463 严格 ⊆；另补 A3.4 CI 实测 run 号（76b3 checks `50161453556` 5m50s vs 基线 `50056105489` 5m34s +4.8%；01f checks `50186661739` 4m40s）、A1.8 1,875 重钉注记、A3.6 最终表指针。新增 Rust 测试 `sep-core/tests/a_group_evidence.rs`（4 例）与任务字段回填测试；复核报告 `results/a-group-audit-2026-12-18.md`。计数不变：A 42／43（余 A4.3 等日历）、合计 70／119。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

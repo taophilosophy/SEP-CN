@@ -1,7 +1,6 @@
 {
   "slug": "logic-preference",
   "kind": "retranslate",
-  "zh_doc": "zh/l/logic-preference.md",
   "translation_mode": "llm-pe",
   "project_spec": {
     "audience": "中文哲学读者（研究者与研究生为主）",

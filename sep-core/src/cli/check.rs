@@ -381,6 +381,13 @@ pub enum AuditCommand {
         #[command(subcommand)]
         command: CitationsCommand,
     },
+    /// 历史 specs .py 冻结清单生成与校验（073-A3.7）
+    PyManifest {
+        #[arg(long)]
+        write: bool,
+        #[arg(long)]
+        out: Option<String>,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -694,6 +701,9 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 CitationsCommand::Mirror => crate::checks::citations_ledger::run_mirror(root),
                 CitationsCommand::Check => crate::checks::citations_ledger::run_check(root),
             },
+            (None, Some(AuditCommand::PyManifest { write, out })) => {
+                crate::checks::py_manifest::run(root, write, out.as_deref())
+            }
             (None, None) => Envelope::new("audit", EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "缺少审计子命令或 --axis")]),
         },

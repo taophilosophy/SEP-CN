@@ -144,6 +144,13 @@ pub enum TaskCommand {
         #[arg(long, default_value_t = 6)]
         jobs: usize,
     },
+    /// 任务账字段回填与旧字段清理（073-A5.6：zh_docs／scope_files；默认干跑）
+    BackfillFields {
+        #[arg(long)]
+        go: bool,
+        #[arg(long = "drop-legacy")]
+        drop_legacy: bool,
+    },
 }
 
 #[derive(Debug, Subcommand)]
@@ -338,6 +345,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 } => {
                     return crate::backfill::run(root, all, &slugs, limit, apply, recheck, jobs);
                 }
+                TaskCommand::BackfillFields { go, drop_legacy } => crate::task::backfill_fields(root, go, drop_legacy),
             };
             // 1.3 门：默认只报告；`--en-lint-gate` 且红 → 退出码 3（Precondition 档）。
             let mut gate_failed = false;

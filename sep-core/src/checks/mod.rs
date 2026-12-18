@@ -33,6 +33,7 @@ pub mod net_guard;
 pub mod pairs;
 pub mod prose;
 pub mod punct;
+pub mod py_manifest;
 pub mod python_zero;
 pub mod quotes;
 pub mod register;

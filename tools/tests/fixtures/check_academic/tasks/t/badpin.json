@@ -1,7 +1,6 @@
 {
   "slug": "badpin",
   "kind": "retranslate",
-  "zh_doc": "argument/beta-li-si.md",
   "state": "drafted",
   "created_at": "2026-10-27T00:00:00Z",
   "version_pin": {
@@ -10,5 +9,8 @@
     "sha256": "zzz"
   },
   "steps": [],
-  "blockers": []
+  "blockers": [],
+  "zh_docs": [
+    "argument/beta-li-si.md"
+  ]
 }

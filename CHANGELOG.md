@@ -20,6 +20,9 @@
 - `sep audit citations scan|build|mirror|check`（073-A3.6）：`specs/073 citations_ledger.py` 迁 Rust，Q 层引文台账正本与 060 镜像维护、校验。
 - `specs/073-residual-consolidation/results/a3-6-report.md` 与 `a3-6-specs-scripts.tsv`：A3.6 脚本退役分析与处置表入库；收口处置见 `a3-6-final-disposition.tsv`／`a3-6-close-report.md`。
 - Rust 测试 `sep-core/tests/term_collision_notes.rs`（6 例）与 `sep-core/tests/d7_closure.rs`（5 例）：`specs/058 term_collision_notes.py` 与 `specs/073 d7_check.py` 迁为集成测试（撞形记录体例 430 行／D7 双向闭包 27 组等基线断言）。
+- `sep audit py-manifest [--write] [--out]`（073-A3.7 复核整改）：历史 `specs/**/*.py` 冻结清单生成／校验自 Python 迁 Rust；删除 `specs/073-residual-consolidation/bin/a3_7_manifest.py`，`specs/**/*.py` 463 件与清单 463 行严格 ⊆；输出与旧 Python 逐字节一致。
+- `sep task backfill-fields [--go] [--drop-legacy]`（073-A5.6 复核整改）：任务账 `zh_docs`／`scope_files` 回填与旧 `zh_doc` 清理（1,876 任务 `zh_doc` 0 残留、`scope_files` 全量覆盖，幂等）。
+- `sep-core/tests/a_group_evidence.rs`：A5.1／A5.2／A5.6／A1.5／A1.6 证据防回归 4 例；`task::tests::backfill_fields_populates_scope_and_drops_legacy` 1 例。
 
 ### Changed
 
@@ -32,10 +35,12 @@
 - 073-A3.4／ADR-0126 Python 面清零：退役根级 `pyproject.toml`／`uv.lock`／`.venv`（`layout.json` v4、`rules/01` 同步），移除 CI `checks.yml` 的 setup-python、`codeql.yml` 的 python 语言位、`sonar.yml` 的 4 条 python 规则键；ADR-0098 标 superseded（0126）。
 - `yuanwen::citations`：链接作者名可匹配引文且为已有标记序列去重；`en/` 14 件相应重转换（`baseline/entries.json` sha256／cite_markers 同步）。
 - `baseline/en-patches` 四个补丁重新生成 hunk 上下文，并经 `sep check en-patches --refresh` 重建 `INDEX.json`。
+- 任务账统一 `zh_docs`／`scope_files`：`task::create` 单写并自动计算 `scope_files`，`task`／`taskfile`／`academic`／`backfill` 读取面切换；学术测试夹具任务 JSON 同步；`specs/064-flow-spec-audit/results/t174-archive-template.json` 的 `tasks/h/habermas.json` 归档 sha256 同步。
 
 ### Fixed
 
 - 升级 `pin-project-lite` 0.2.18 → 0.2.19，修复 yanked 依赖导致的 CI `cargo deny` 红。
+- `specs/073-residual-consolidation/results/a-group-audit-2026-12-18.md` 复核整改：恢复 A5.1 `supplement-ledger-gap.tsv` 被 `926c2abfe` 覆写的 72／5 定性列（LF）并加测试；A5.2 重建 `catalog bundle`（`--write` 修复 3 件漂移，1,876 项与投影一致）；A1.5／A1.6 恢复被 `6c9a5153b` 覆盖的 `anchor-map.tsv`／`domain-draft.tsv`（9,168＋76＝9,244）；A2.8 口径按 ADR-0126 同步；A3.4 CI run 实测回填；A1.8 1,875 重钉注记。
 - `sep-core/src/yuanwen/inline.rs` 的 rustfmt 红项（超长行折行，无语义变化）。
 - `checks::catalog_network::find_zh_doc` 精确匹配分支切片错误（原返回链接文字残段而非路径，与 Python `re.search(...).group(1)` 不符）；已改为取路径段并补三级匹配测试。
 - `sep clean --cache --go` 对已被逐文件清理回收的目标（如 `script/__pycache__`）不再报错，保持幂等。

@@ -315,9 +315,7 @@ fn load_task_states(root: &Path) -> HashMap<String, String> {
             let Ok(rec) = serde_json::from_str::<serde_json::Value>(&text) else {
                 continue;
             };
-            let zh = rec
-                .get("zh_doc")
-                .and_then(|v| v.as_str())
+            let zh = crate::task::zh_doc(&rec)
                 .unwrap_or_default()
                 .replace('\\', "/")
                 .trim()
@@ -655,12 +653,7 @@ fn check_tasks(
         n += 1;
         let rel = norm_rel(&fp, root);
         if rec.get("kind").and_then(|v| v.as_str()) == Some("glossary-maintenance")
-            || rec
-                .get("zh_doc")
-                .and_then(|v| v.as_str())
-                .unwrap_or("")
-                .trim()
-                .is_empty()
+            || crate::task::zh_doc(&rec).is_none()
         {
             continue;
         }

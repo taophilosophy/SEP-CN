@@ -1,5 +1,7 @@
 # A1.5／A1.6 证据：锚点重建与域聚类
 
+> **2026-12-18 复核整改**：`results/anchor-map.tsv`／`domain-draft.tsv` 曾被后续无关提交 `6c9a5153b` 覆盖（丢失 `Mīmāṃsā`、`Sittlichkeit` 两键、rebuild 3593→3591、rows 9244→9242）。已恢复 `628cce74a` 版本并与本报告数字对齐：anchor-map 9,168 数据行（valid 3,747／parsed 1,828／rebuild 3,593）＋anchor-none 76＝9,244；domain-draft 9,244 行（domained 8,940／undetermined 304）；新增 Rust 测试 `a_group_evidence.rs` 守护。
+
 - 日期：2026-12-05
 - 范围：无有效首现术语的 `en/` 全文反查；以主锚点赋初域
 - 状态：完成（A1.5、A1.6）

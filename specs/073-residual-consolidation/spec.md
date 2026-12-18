@@ -137,7 +137,7 @@
 | T034 1.3 交割链 | 部分 | 073-A2.5 | task_ops 残项；notes 变更视为主词条变更（重译主词条），不新建 notes 任务；补充材料随主任务 `scope_files` 交割，不写 `SUMMARY`／`mu-lu-s` |
 | T035 其余检查/审计 | 部分 | 073-A2.6 | check_all 9→25 编排 |
 | T036 术语/登记工具 | 部分 | 073-A2.7 | term_harvest 五路引擎；mandatory_backfill |
-| T037 抓取/浏览器 | 留项 | 073-A2.8 | 术语在线四件按 ADR-0113；不计完成 |
+| T037 抓取/浏览器 | 冻结退役关闭（ADR-0126） | 073-A2.8 | 术语在线四件原按 ADR-0113 留项、不计完成；2026-12-16 用户裁定按 ADR-0126 冻结退役关闭（非迁移完成） |
 | T038 生成器/运维 | 部分 | 073-A2.9 | mandatory_backfill、indep_review 等 |
 | T039 共享库 | 部分 | 073-A2.1 | axis／common／naming／register 四 partial |
 | T040 测试支撑 | 部分 | 073-A3.1 | 77 测试文件＋golden runner |

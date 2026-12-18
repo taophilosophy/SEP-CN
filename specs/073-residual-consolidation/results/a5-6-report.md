@@ -1,5 +1,7 @@
 # A5.6 任务账 `zh_docs`／`scope_files` 报告（2026-12-06）
 
+> **2026-12-18 复核整改**：Rust `sep task backfill-fields --go --drop-legacy` 已执行（原 `a5_6_backfill.py` 按冻结政策不再作活跃命令）：1,876 个 `retranslate` 任务全部保留 `zh_docs` 并补齐/校正 `scope_files`（新件 `art-ethical-value`／`taxation`／`pseudo-scotus` 与 `perception-contents` 漏列 `supplement`），旧字段 `zh_doc` 已从全部任务移除（0 残留）；幂等复跑 `changed=0`，`sep check taskfile --strict` 绿，任务创建与读取面统一到 `zh_docs`／`scope_files`；新增测试 `a_group_evidence.rs` 与 `task::tests::backfill_fields_populates_scope_and_drops_legacy` 守护。
+
 - 任务：073-A5.6（源 071-T068）任务账扩 `zh_docs`／`scope_files`：兼容层先行，全量回填 1,873 件，验证后移除 `zh_doc`。
 - 结论：完成兼容层＋全量回填＋回归验证。`zh_doc` 移除提供 `--drop-legacy` 开关，**待 A3.2 删除 Python 消费方后执行**（Python `task_ops` 仍读旧字段，提前移除会断链）。
 

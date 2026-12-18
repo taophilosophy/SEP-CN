@@ -1,7 +1,6 @@
 {
   "slug": "pseudo-scotus",
   "kind": "retranslate",
-  "zh_doc": "zh/p/pseudo-scotus.md",
   "state": "pending",
   "translation_mode": "human",
   "project_spec": {
@@ -32,5 +31,9 @@
   },
   "zh_docs": [
     "zh/p/pseudo-scotus.md"
+  ],
+  "scope_files": [
+    "en/p/pseudo-scotus.md",
+    "en/p/pseudo-scotus.figdesc.md"
   ]
 }

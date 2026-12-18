@@ -551,20 +551,14 @@ fn gate_ok(env: crate::Envelope, label: &str) -> Result<(), String> {
     Err(format!("{label}门禁未通过：{msg}"))
 }
 
-/// 中文文档路径（073-A5.6 兼容层）：优先 `zh_docs[0]`，回落旧 `zh_doc`。
-fn zh_doc(task: &Value) -> Option<String> {
+/// 中文文档路径（073-A5.6）：任务账唯一字段 `zh_docs[0]`（主文在首）。
+pub(crate) fn zh_doc(task: &Value) -> Option<String> {
     task["zh_docs"]
         .as_array()
         .and_then(|a| a.first())
         .and_then(|v| v.as_str())
         .map(str::to_string)
         .filter(|s| !s.trim().is_empty())
-        .or_else(|| {
-            task["zh_doc"]
-                .as_str()
-                .filter(|s| !s.trim().is_empty())
-                .map(str::to_string)
-        })
 }
 
 fn history_steps(task: &Value, reg: &Registry) -> HashSet<String> {
@@ -1221,6 +1215,192 @@ fn baseline_title(ctx: &Ctx, slug: &str) -> Option<String> {
         .map(str::to_string)
 }
 
+/// 由 catalog bundle 的包内文件清单推导原子内 en 清单（主文在首，其余按路径排序）。
+fn scope_from_bundle(slug: &str, files: &[Value]) -> Vec<String> {
+    let letter = slug.chars().next().map(|c| c.to_string()).unwrap_or_else(|| "1".into());
+    let main = format!("en/{letter}/{slug}.md");
+    let mut set = std::collections::BTreeSet::new();
+    for item in files {
+        let Some(name) = item.get("file").and_then(Value::as_str) else {
+            continue;
+        };
+        if !name.ends_with(".html") {
+            continue;
+        }
+        let base = &name[..name.len() - 5];
+        // notes.html 是脚注承载，en 转换并入主文（073-G1 判例），不是独立原子。
+        if base == "notes" {
+            continue;
+        }
+        set.insert(if base == "index" {
+            main.clone()
+        } else {
+            format!("en/{letter}/{slug}.{base}.md")
+        });
+    }
+    let mut out: Vec<String> = set.into_iter().collect();
+    out.sort_by_key(|p| (*p != main, p.clone()));
+    out
+}
+
+fn load_bundle_map(root: &Path) -> Result<HashMap<String, Vec<Value>>, String> {
+    let path = root.join("baseline/bundles.json");
+    let text = fs::read_to_string(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
+    let doc: Value = serde_json::from_str(&text).map_err(|e| format!("解析 bundles.json 失败: {e}"))?;
+    let mut out = HashMap::new();
+    if let Some(obj) = doc.get("bundles").and_then(Value::as_object) {
+        for (slug, files) in obj {
+            out.insert(slug.clone(), files.as_array().cloned().unwrap_or_default());
+        }
+    }
+    Ok(out)
+}
+
+fn task_scope_files(root: &Path, slug: &str) -> Vec<String> {
+    let Ok(map) = load_bundle_map(root) else {
+        return Vec::new();
+    };
+    map.get(slug)
+        .map(|files| scope_from_bundle(slug, files))
+        .unwrap_or_default()
+}
+
+/// 073-A5.6 字段回填与旧字段清理（`zh_docs`／`scope_files`；`--drop-legacy` 移除 `zh_doc`）。
+///
+/// 默认干跑，`go=true` 才写回；写回走 `Ctx::save_task` 原子替换。对每个
+/// `tasks/*/*.json`（排除 `manifests/`）的 `retranslate` 任务：
+/// - `zh_docs` 取已有 `zh_docs` 或旧 `zh_doc` 单值转列表（若两者皆空则保持空）；
+/// - `scope_files` 由 `baseline/bundles.json` 投影推导并核对盘面存在；
+/// - 只有字段变化或需要移除 `zh_doc` 时才写，保证幂等。
+pub fn backfill_fields(root: &Path, go: bool, drop_legacy: bool) -> TaskResult<Value> {
+    let bundles = load_bundle_map(root).map_err(TaskError::from)?;
+    let ctx = Ctx::new(root);
+    let tasks_dir = root.join("tasks");
+    let mut paths: Vec<PathBuf> = Vec::new();
+    let dirs = fs::read_dir(&tasks_dir).map_err(|e| format!("读 tasks/ 失败: {e}"))?;
+    for d in dirs.flatten() {
+        let p = d.path();
+        if !p.is_dir() || d.file_name().to_string_lossy() == "manifests" {
+            continue;
+        }
+        let files = fs::read_dir(&p).map_err(|e| format!("读 {} 失败: {e}", p.display()))?;
+        for f in files.flatten() {
+            let fp = f.path();
+            if fp.extension().and_then(|x| x.to_str()) == Some("json") && fp.is_file() {
+                paths.push(fp);
+            }
+        }
+    }
+    paths.sort();
+    let mut tasks = 0usize;
+    let mut skipped = 0usize;
+    let mut changed = 0usize;
+    let mut written = 0usize;
+    let mut missing: Vec<Value> = Vec::new();
+    let mut no_bundle: Vec<String> = Vec::new();
+    for path in paths {
+        let bytes = fs::read(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
+        let mut task: Value =
+            serde_json::from_slice(&bytes).map_err(|e| format!("解析 {} 失败: {e}", path.display()))?;
+        let Some(slug) = task.get("slug").and_then(Value::as_str).map(str::to_string) else {
+            continue;
+        };
+        if task.get("kind").and_then(Value::as_str) != Some("retranslate") {
+            continue;
+        }
+        tasks += 1;
+        let old_zh_docs = task.get("zh_docs").cloned();
+        let old_scope = task.get("scope_files").cloned();
+        let has_legacy = task.get("zh_doc").is_some();
+        let zh = old_zh_docs
+            .as_ref()
+            .and_then(Value::as_array)
+            .and_then(|a| a.first())
+            .and_then(Value::as_str)
+            .filter(|s| !s.trim().is_empty())
+            .map(str::to_string)
+            .or_else(|| {
+                task.get("zh_doc")
+                    .and_then(Value::as_str)
+                    .filter(|s| !s.trim().is_empty())
+                    .map(str::to_string)
+            });
+        let new_zh_docs = match zh {
+            Some(z) => json!([z]),
+            None => old_zh_docs.clone().unwrap_or_else(|| json!([])),
+        };
+        let files = bundles.get(&slug);
+        if files.is_none() {
+            no_bundle.push(slug.clone());
+        }
+        let scope = scope_from_bundle(&slug, files.map(Vec::as_slice).unwrap_or(&[]));
+        let missing_paths: Vec<String> = scope.iter().filter(|p| !root.join(p).is_file()).cloned().collect();
+        if !missing_paths.is_empty() {
+            missing.push(json!({"slug": slug, "paths": missing_paths}));
+        }
+        let new_scope = json!(scope);
+        let mut changed_this = old_zh_docs.as_ref() != Some(&new_zh_docs) || old_scope.as_ref() != Some(&new_scope);
+        if drop_legacy && has_legacy {
+            changed_this = true;
+        }
+        if !changed_this {
+            skipped += 1;
+            continue;
+        }
+        changed += 1;
+        if go {
+            // 保持既有键序：仅移除 zh_doc、原位更新 zh_docs／scope_files，缺失时追加到末尾。
+            let old = std::mem::take(&mut task);
+            let mut obj = Map::new();
+            if let Value::Object(old_obj) = old {
+                for (k, v) in old_obj {
+                    if k == "zh_doc" && drop_legacy {
+                        continue;
+                    }
+                    if k == "zh_docs" {
+                        obj.insert(k, new_zh_docs.clone());
+                        continue;
+                    }
+                    if k == "scope_files" {
+                        obj.insert(k, new_scope.clone());
+                        continue;
+                    }
+                    obj.insert(k, v);
+                }
+                if !obj.contains_key("zh_docs") {
+                    obj.insert("zh_docs".to_string(), new_zh_docs);
+                }
+                if !obj.contains_key("scope_files") {
+                    obj.insert("scope_files".to_string(), new_scope);
+                }
+                task = Value::Object(obj);
+            }
+            ctx.save_task(&task).map_err(TaskError::from)?;
+            written += 1;
+        }
+    }
+    if !missing.is_empty() || !no_bundle.is_empty() {
+        return Err(TaskError::precondition(format!(
+            "字段回填未闭合：missing={} no_bundle={}（样本：{}）",
+            missing.len(),
+            no_bundle.len(),
+            no_bundle
+                .first()
+                .cloned()
+                .or_else(|| missing.first().map(|v| v.to_string()))
+                .unwrap_or_default()
+        )));
+    }
+    Ok(json!({
+        "go": go,
+        "drop_legacy": drop_legacy,
+        "tasks": tasks,
+        "skipped": skipped,
+        "changed": changed,
+        "written": written,
+    }))
+}
+
 /// 建账（1.3.1）。kind 仅 retranslate（ADR-0068 W5）。
 #[allow(clippy::too_many_arguments)]
 pub fn create(
@@ -1277,7 +1457,6 @@ pub fn create(
     let mut task = json!({
         "slug": slug,
         "kind": kind,
-        "zh_doc": zh_doc,
         "state": "pending",
         "translation_mode": translation_mode,
         "project_spec": spec,
@@ -1293,16 +1472,16 @@ pub fn create(
         });
     }
     task["version_pin"] = version_pin(ctx, slug).map_err(TaskError::precondition)?;
-    if task["zh_doc"].is_null()
-        && let Some(z) = find_zh_doc(ctx, slug, baseline_title(ctx, slug).as_deref())
-    {
-        task["zh_doc"] = json!(format!("zh/{z}"));
-    }
-    // 073-A5.6：兼容期双写 `zh_docs`（主文在首）；`zh_doc` 待验证后移除。
-    task["zh_docs"] = match task["zh_doc"].as_str() {
+    let resolved_zh = match zh_doc {
+        Some(z) => Some(z.to_string()),
+        None => find_zh_doc(ctx, slug, baseline_title(ctx, slug).as_deref()).map(|z| format!("zh/{z}")),
+    };
+    // 073-A5.6：`zh_docs` 为唯一中文文档字段（主文在首）；`scope_files` 为原子内 en 清单。
+    task["zh_docs"] = match resolved_zh.as_deref() {
         Some(z) if !z.trim().is_empty() => json!([z]),
         _ => json!([]),
     };
+    task["scope_files"] = json!(task_scope_files(ctx.root.as_path(), slug));
     ctx.save_task(&task)?;
     Ok(task)
 }
@@ -1340,7 +1519,7 @@ mod tests {
         let task = json!({
             "slug": "a",
             "kind": "retranslate",
-            "zh_doc": "zh/a/a.md",
+            "zh_docs": ["zh/a/a.md"],
             "state": "cleared",
             "translation_mode": "human",
             "steps": [],
@@ -2217,7 +2396,8 @@ mod tests {
         let empty = Map::new();
         let out = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty).unwrap();
         assert_eq!(out["state"], "pending");
-        assert_eq!(out["zh_doc"], "zh/a/a.md");
+        assert_eq!(out["zh_docs"][0], "zh/a/a.md");
+        assert!(out.get("zh_doc").is_none());
         assert_eq!(out["project_spec"]["pe_level"], "n/a（人工翻译）");
         assert_eq!(out["version_pin"]["sha256"], "abc");
         assert_eq!(out["version_pin"]["archive_edition"], "e1");
@@ -2297,5 +2477,62 @@ mod tests {
             "competences": {"tester": {"qualification": "q", "experience": "e", "domain": "d", "training": "t"}}
         });
         assert!(competence_gate(&ok, "tester").is_ok());
+    }
+
+    #[test]
+    fn backfill_fields_populates_scope_and_drops_legacy() {
+        static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+        let n = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        let nanos = SystemTime::now()
+            .duration_since(UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-task-fields-{}-{n}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("tasks/a")).unwrap();
+        fs::create_dir_all(root.join("baseline")).unwrap();
+        fs::create_dir_all(root.join("en/a")).unwrap();
+        fs::create_dir_all(root.join("zh/a")).unwrap();
+        fs::write(root.join("zh/a/a.md"), "# A\n").unwrap();
+        fs::write(root.join("en/a/a.md"), "# A\n").unwrap();
+        fs::write(root.join("en/a/a.sup.md"), "# A sup\n").unwrap();
+        fs::write(
+            root.join("baseline/bundles.json"),
+            r#"{"bundles":{"a":[{"file":"index.html"},{"file":"notes.html"},{"file":"sup.html"}]}}"#,
+        )
+        .unwrap();
+        let legacy = json!({
+            "slug": "a",
+            "kind": "retranslate",
+            "zh_doc": "zh/a/a.md",
+            "state": "cleared",
+            "steps": [],
+            "blockers": [],
+        });
+        fs::write(
+            root.join("tasks/a/a.json"),
+            serde_json::to_string_pretty(&legacy).unwrap(),
+        )
+        .unwrap();
+
+        let dry = backfill_fields(&root, false, false).unwrap();
+        assert_eq!(dry["tasks"], 1);
+        assert_eq!(dry["changed"], 1);
+        assert_eq!(dry["written"], 0);
+        let still_legacy: Value =
+            serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
+        assert!(still_legacy.get("zh_doc").is_some());
+
+        let go = backfill_fields(&root, true, true).unwrap();
+        assert_eq!(go["written"], 1);
+        let task: Value = serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
+        assert!(task.get("zh_doc").is_none());
+        assert_eq!(task["zh_docs"], json!(["zh/a/a.md"]));
+        assert_eq!(task["scope_files"], json!(["en/a/a.md", "en/a/a.sup.md"]));
+
+        let again = backfill_fields(&root, false, true).unwrap();
+        assert_eq!(again["skipped"], 1);
+        assert_eq!(again["changed"], 0);
+        let _ = fs::remove_dir_all(&root);
     }
 }

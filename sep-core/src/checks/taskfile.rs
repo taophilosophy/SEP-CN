@@ -122,12 +122,7 @@ pub fn run(root: &Path, strict: bool) -> Envelope {
             let mut violations = Vec::new();
             let slug = task["slug"].as_str().unwrap_or_default().to_string();
             let state = task["state"].as_str().unwrap_or_default().to_string();
-            let zh_doc = task
-                .get("zh_doc")
-                .and_then(|v| v.as_str())
-                .unwrap_or_default()
-                .trim()
-                .to_string();
+            let zh_doc = crate::task::zh_doc(task).unwrap_or_default().trim().to_string();
             if zh_doc.is_empty() {
                 return violations;
             }
@@ -261,8 +256,9 @@ mod tests {
             "slug": slug,
             "state": state,
             "kind": kind,
-            "zh_doc": format!("{letter}/{slug}.md"),
+            "zh_docs": [format!("{letter}/{slug}.md")],
             "steps": [],
+            "scope_files": [],
         });
         let tp = root.join("tasks").join(letter).join(format!("{slug}.json"));
         fs::create_dir_all(tp.parent().unwrap()).unwrap();

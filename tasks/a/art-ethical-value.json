@@ -1,7 +1,6 @@
 {
   "slug": "art-ethical-value",
   "kind": "retranslate",
-  "zh_doc": "zh/a/art-ethical-value.md",
   "state": "cleared",
   "translation_mode": "human",
   "project_spec": {
@@ -37,5 +36,11 @@
     "pubinfo_date": "Dec 5, 2026",
     "archive_edition": null,
     "sha256": "08675d2c0f7f84df41da7dae790bdad976f7b5566bdc1b9fa1c1e7b4ca058f76"
-  }
+  },
+  "zh_docs": [
+    "zh/a/art-ethical-value.md"
+  ],
+  "scope_files": [
+    "en/a/art-ethical-value.md"
+  ]
 }

@@ -1,5 +1,7 @@
 # 073-A3.6 specs 活跃证据脚本退役分析报告
 
+> **2026-12-18 收口注记**：本报告为 2026-12-16 分析与推荐快照；最终处置见 `results/a3-6-close-report.md` 与 `results/a3-6-final-disposition.tsv`。已披露边界：`sep phase12 --rebuild-b3` 的 B 族账本生成未迁（`W_B3_LEDGER` 显式告警），`sep audit citations build` 扫描比正本多 2 条候选待 B3 人工定性。
+
 - 日期：2026-12-16
 - 任务：073-A3.6（specs 活跃证据脚本退役；只读分析与处置草案）
 - 状态：分析完成，未修改／删除任何现有脚本、文档或源码；未执行 git add／commit／push／stash／checkout／reset。仅新建本报告与 `results/a3-6-specs-scripts.tsv`。

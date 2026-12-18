@@ -1,7 +1,6 @@
 {
   "slug": "donenoev",
   "kind": "update",
-  "zh_doc": "argument/epsilon-wang-wu.md",
   "state": "done",
   "created_at": "2026-10-27T00:00:00Z",
   "version_pin": {
@@ -10,8 +9,23 @@
     "sha256": "ddd"
   },
   "steps": [
-    {"step": "s1", "status": "done", "actor": "test", "at": "2026-10-27T00:00:00Z", "evidence": "ok"},
-    {"step": "s2", "status": "done", "actor": "test", "at": "2026-10-27T00:00:00Z", "evidence": ""}
+    {
+      "step": "s1",
+      "status": "done",
+      "actor": "test",
+      "at": "2026-10-27T00:00:00Z",
+      "evidence": "ok"
+    },
+    {
+      "step": "s2",
+      "status": "done",
+      "actor": "test",
+      "at": "2026-10-27T00:00:00Z",
+      "evidence": ""
+    }
   ],
-  "blockers": []
+  "blockers": [],
+  "zh_docs": [
+    "argument/epsilon-wang-wu.md"
+  ]
 }

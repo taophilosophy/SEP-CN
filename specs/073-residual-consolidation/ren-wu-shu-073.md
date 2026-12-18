@@ -48,7 +48,7 @@
 
 ### 073-A0.0 存量 Python 替换差异复核（删除前置；A 组第一项）
 
-- **状态**：待执行（2026-12-10 用户指令新增）。不占源任务号，单列计数。
+- **状态**：完成（2026-12-11 首轮；2026-12-15 A0.0b 刷新为历史快照）。不占源任务号，单列计数。
 - **目标**：凡“Rust 替换件已存在、Python 原件仍在”的件，逐件以**当前工作树 Python** 为 oracle 重跑差异复核；Python 在移植后可能继续改动，移植时的 parity 报告只能作线索，不能作删除依据。
 - **任务**：
   1. 建全量清单：`git ls-files '*.py'` ∩ 替换台账（`tool-inventory.json`、A2／B1 parity 记录），分三类：已替换未删（本件对象）／无替换件（留 A3.2 或留项）／豁免（`create-pdf.yml` 的 PDF 链按 ADR-0107 §5 保留，不在删除面）。
@@ -107,7 +107,7 @@
 
 ### 073-A1 071 W0 前置（源 071-T001–T010）
 
-- **状态**：待执行；T009 与 T010 的 citation-overlap 分项移 F 组，不阻塞 A0。
+- **状态**：完成（2026-12-05）；T009 与 T010 的 citation-overlap 分项移 F 组，不阻塞 A0。
 - **目标**：把关系审计、锚点、域、门禁、波次台账的底座修好，供 D／E／F 与 073-I 使用。
 - **任务**：
 
@@ -129,7 +129,7 @@
 
 ### 073-A2 Rust 工具迁移残项（源 070-T031–T039）
 
-- **状态**：部分完成；T056 已完成，不在本组重复（其 6 个 Tier C 依赖随 A3.2 退役）。
+- **状态**：完成（A2.8 按 ADR-0126 冻结退役关闭，非迁移完成）；T056 已完成，不在本组重复（其 6 个 Tier C 依赖随 A3.2 退役）。
 - **目标**：把 073-I 与 D／E／F 需要的 Rust 入口补齐，关闭 9 个 partial 与 5 个 missing 中的可迁项；T037 按 ADR-0113 留项。
 - **任务**：
 
@@ -145,7 +145,7 @@
 | A2.5b | 2026-12-10 新增 | 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121／0122） | 三条命令各有用例；报告含缺失目标；门可红可绿 |
 | A2.6 | T035 | `check_all` 9→25 编排：每门带必要参数；`sep check --all` 覆盖 25 门 | `total:25`；与 `--list-gates` 键集合一致；红项可归因 |
 | A2.7 | T036 | `term_harvest` 五路提取引擎＋缓存；`termhood_ok` 守卫保持；`mandatory_backfill` 依赖的 `check terms --docs` 定点先迁 | ≥3 件试金石；全库抽取 parity；I 组可调用；`mandatory_backfill` 解除阻塞或标留项 |
-| A2.8 | T037 | 术语在线四件：`termonline_token`／`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`；ADR-0113 留项 | 不新增 DPAPI 依赖；恢复有效会话后三条查询试金石；未恢复则保持留项，不计完成 |
+| A2.8 | T037 | 术语在线四件：`termonline_token`／`tl_crawler`／`tl_browser_batch`／`tl_jwt_crawl`；ADR-0113 留项 | 不新增 DPAPI 依赖；恢复有效会话后三条查询试金石；原口径“未恢复则保持留项，不计完成”已由 2026-12-16 用户裁定取代：按 ADR-0126 冻结退役关闭（非迁移完成） |
 | A2.9 | T038 | `mandatory_backfill`、`indep_review` 等生成器／运维残项；retire 项清单交 A3.2 统一退役 | 幂等＋产物字节全等；retire 清单完整移交 A3.2；`rules/05/tools.md` 同步 |
 
 - **依赖**：A2.1→A2.2／A2.5；A2.7 是 A0 硬条件；A2.9 等 A2.7 的 `--docs`。
@@ -154,7 +154,7 @@
 
 ### 073-A3 测试迁移、删 Python 与 CI 零 Python（源 070-T040–T042、T055、T068、T069）
 
-- **状态**：待执行／部分；本组是 070 的“红线组”，不完成则 070 不能关闭。
+- **状态**：完成（2026-12-18；A3.0–A3.8 全收口，2026-12-18 复核整改完善证据）；本组是 070 的“红线组”，不完成则 070 不能关闭。
 - **目标**：把 81 个 Python 测试文件与 195 个 `tools/*.py` 清零，25 门全 Rust，CI 白名单外无 Python。
 - **任务**：
 
@@ -166,7 +166,7 @@
 | A3.3 | T042 | 零 Python 门禁：`sep check`／`fetch`／`audit`／`termbase` 覆盖全部原命令；CI 绿 | `git ls-files 'tools/*.py'` 为空；`sep --help` 覆盖登记表；CI 实际运行绿 |
 | A3.4 | T055／T069 | CI 收口：移除 `unittest` 门；CodeQL 去 `python` 语言；白名单外无 `setup-python`／`python tools/`／内联 Python；红项演练（补遗验收：`sonar.yml` 去 3 个 python 规则键；`create-pdf.yml` 豁免单独登记） | 25 门全 `sep`；工作流 grep 0；红→绿演练日志；CI 时长 ≤ 基线＋20% |
 | A3.5 | 2026-12-15 补遗 | 文档与契约命令清零：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts、`journal/README.md`、`baseline/term-concepts.md`、`.github/pull_request_template.md` 中 `python tools/…` 换 `sep` 等价；ADR 与历史 `results/` 豁免不改写；死引用随之清零 | 白名单外 `rg 'python tools/'` 0；命令抽样 ≥3 件可跑；死引用 0 未登记；证据 `results/a3-5-*` |
-| A3.6 | 2026-12-15 补遗 | specs 活跃证据脚本退役：059 `recheck`、073 `p11_triage`／`p11_reclass`／`d7_check`／`citations_ledger`、060 `nonlatin_scan`、058 `term_collision_notes`、044 `b0_scan_all`、039 `migrate_en_patches`、013 `gnd_triage`、078 `audit`、062 `phase12`、070 `t013_check` 逐件三选一（迁 `sep` 子命令／改 Rust 测试／转结果快照）；035 `entry_pdf` 随 PDF 豁免 | 活跃引用 0 或逐条豁免登记；清单与 `git ls-files 'specs/**/*.py'` 对账；证据 `results/a3-6-specs-scripts.tsv` |
+| A3.6 | 2026-12-15 补遗 | specs 活跃证据脚本退役：059 `recheck`、073 `p11_triage`／`p11_reclass`／`d7_check`／`citations_ledger`、060 `nonlatin_scan`、058 `term_collision_notes`、044 `b0_scan_all`、039 `migrate_en_patches`、013 `gnd_triage`、078 `audit`、062 `phase12`、070 `t013_check` 逐件三选一（迁 `sep` 子命令／改 Rust 测试／转结果快照）；035 `entry_pdf` 随 PDF 豁免 | 活跃引用 0 或逐条豁免登记；清单与 `git ls-files 'specs/**/*.py'` 对账；证据 `results/a3-6-close-report.md`、`results/a3-6-final-disposition.tsv`（`results/a3-6-specs-scripts.tsv` 为分析快照）；已披露边界：`sep phase12 --rebuild-b3` B 族账本生成未迁（`W_B3_LEDGER`）、`sep audit citations build` 扫描较正本多 2 条候选待 B3 人工定性 |
 | A3.7 | 2026-12-15 补遗（用户裁定） | 历史 specs .py 冻结登记：约 446 件一次性脚本（058 178／021 46 等）不迁 Rust、不进删除面；建 `results/py-history-manifest.tsv`（路径／sha256／所属规格／用途／最后引用日期）；口径写入 `rules/05/tools.md` | 0 漏登；manifest 与 `git ls-files` 可对账；历史脚本不得再被当活跃证据引用 |
 | A3.8 | 2026-12-15 补遗 | 零 Python 防复发门：新增 `sep check python-zero`（判据：`tools/*.py`＝0；`specs/**/*.py` ⊆ 冻结清单；活跃文档 python 引用 0；白名单：ADR／历史 results／`create-pdf`）；计入 `--list-gates`；规则写明禁止新增 .py | 门可红可绿＋3 反例；`--list-gates` 与实现一致；CI 矩阵自动纳入；证据 `results/a3-8-*` |
 
@@ -177,7 +177,7 @@
 
 ### 073-A4 Rust 工程治理残项（源 070-T064–T067）
 
-- **状态**：部分完成。
+- **状态**：部分完成（A4.1／A4.2／A4.4 完成；A4.3 等日历 4 周，0／4）。
 - **目标**：把 W6 六项 partial 中的四项收口，使工程面可交付；T066 的 4 周复验按日历滚动。
 - **任务**：
 
@@ -193,7 +193,7 @@
 
 ### 073-A5 supplement 工具与账目（源 071-T063–T069）
 
-- **状态**：待执行；T062 已完成。
+- **状态**：完成（2026-12-05；T062 已完成；2026-12-18 复核整改补齐 A5.1／A5.2／A5.6 收口）。
 - **目标**：把“词条原子＝主文＋全部次级页”的工具与账目做齐，供 073-I 按原子全量抽取。
 - **任务**：
 

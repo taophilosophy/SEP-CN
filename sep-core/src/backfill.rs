@@ -165,17 +165,7 @@ fn process(
     reg: Option<&journal::Registry>,
 ) -> Value {
     let task = load_task(root, slug);
-    let zh = task
-        .as_ref()
-        .and_then(|t| {
-            t["zh_docs"]
-                .as_array()
-                .and_then(|a| a.first())
-                .and_then(|v| v.as_str())
-                .or_else(|| t["zh_doc"].as_str())
-        })
-        .unwrap_or("")
-        .to_string();
+    let zh = task.as_ref().and_then(crate::task::zh_doc).unwrap_or_default();
     let mut rec = json!({
         "slug": slug,
         "state": task.as_ref().and_then(|t| t["state"].as_str()),
@@ -404,7 +394,7 @@ mod tests {
         .unwrap();
         fs::write(
             root.join("tasks/a/a.json"),
-            serde_json::to_string(&json!({"slug":"a","zh_doc":"zh/a/a.md","state":"done"})).unwrap(),
+            serde_json::to_string(&json!({"slug":"a","zh_docs":["zh/a/a.md"],"state":"done"})).unwrap(),
         )
         .unwrap();
         fs::write(
@@ -469,7 +459,7 @@ mod tests {
         assert_eq!(before, after, "干跑不得写事件");
         assert!(rec["nodes"].as_object().is_some());
         let mut task: Value = serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
-        task["zh_doc"] = json!("");
+        task["zh_docs"] = json!([]);
         fs::write(root.join("tasks/a/a.json"), serde_json::to_string(&task).unwrap()).unwrap();
         let bad = process(&root, "a", true, true, &batch, reg.as_ref());
         assert_eq!(bad["nodes"]["ex-04"]["status"], "fail");

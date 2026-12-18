@@ -1,5 +1,7 @@
 # A5.1 账外 77 件补登报告（2026-12-06）
 
+> **2026-12-18 复核整改**：`results/supplement-ledger-gap.tsv` 的 verdict/action 列曾被提交 `926c2abfe`（仅修 LF 的提交）误在 apply 后重跑 triage 覆盖为 77 行全 `误判`；已按 `50cf00845` 恢复正确内容并保持 LF（闭包补抓 72／上游残留 5／误判 0），`baseline/entries.json` 实际结果复核一致（77 路径均在 `files[]`、`orphan_retained=true` 5 条）。冻结 Python 脚本不再作活跃命令；新增 Rust 测试 `sep-core/tests/a_group_evidence.rs` 守护。
+
 - 任务：073-A5.1（源 071-T063）账外 77 件补登：逐件定性（闭包补抓／上游残留／脚本误判），补 `files[]` 或 `orphan_retained`；77 件 0 未判；不动 `html/`。
 - 基线：HEAD（A2.6／A2.1 之后）；输入 `specs/071-az-term-person-sweep/results/supplement-crosswalk.json`（545 件、unledgered 77）。
 - 结论：完成。77 件全部定性并写回 `baseline/entries.json`：闭包补抓 72、上游残留 5、脚本误判 0；`orphan_retained=true` 5 条；`html/` 未动。

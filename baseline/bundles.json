@@ -1,6 +1,6 @@
 {
   "source": "baseline/catalog.json",
-  "catalog_fetched_at": "2026-12-08T21:44:41Z",
+  "catalog_fetched_at": "2026-12-13T16:07:49Z",
   "bundles": {
     "18thGerman-preKant": [
       {
@@ -20204,6 +20204,32 @@
         "sha256": "17f94992404f2b8ad5ed4033ee191c68025e34e2ea80aa5b348a52cf7705ffd8"
       }
     ],
+    "pseudo-scotus": [
+      {
+        "file": "figdesc.html",
+        "sha256": "a331e7890c5f744fbb3a12e3c39ec95bc7ca34aceb72c8110121fd341759001b"
+      },
+      {
+        "file": "figure1.svg",
+        "sha256": "36089fe5b07e671b6dc066f43578a38794a1d2f670cee67876370cb39c8e4bf1"
+      },
+      {
+        "file": "figure2.svg",
+        "sha256": "4a3e8e846cd51146762edc6f1eac4e785974d18b600137bfd9d8f0c5c7c0e3c9"
+      },
+      {
+        "file": "index.html",
+        "sha256": "b41147628c409df7af6c4da998ab049cc1c9fa12fc02c6c3eda62a250046da44"
+      },
+      {
+        "file": "local.js",
+        "sha256": "162f9a917636559566d8e2386e6ec359b8f11fc3009fb5169ebb0fe6bfc35d1a"
+      },
+      {
+        "file": "notes.html",
+        "sha256": "6e86e098be42951dd0724d9ddee4473351ac31b06873122b89c66b7770a3f738"
+      }
+    ],
     "psychiatry": [
       {
         "file": "index.html",
@@ -22789,7 +22815,7 @@
     "social-procedures": [
       {
         "file": "index.html",
-        "sha256": "b0a2311b4426396323f371a258899eaee203bbd104e053befbd0c3fb15d815a7"
+        "sha256": "bb114b867e095279e302e22c2f3a2297202ed9b86c9ae40a6be1094ee14ab54f"
       },
       {
         "file": "local.js",
@@ -22797,7 +22823,7 @@
       },
       {
         "file": "notes.html",
-        "sha256": "504aa0b63355b12b9d117ed529a3da0f9635c472ce6b931f2e41f1891bfb76c7"
+        "sha256": "3e6e691b420376bfde6fb553df81273ab8d28c8fa8bbb43bac6724b0b0b28792"
       }
     ],
     "socialism": [
@@ -24745,7 +24771,11 @@
       },
       {
         "file": "index.html",
-        "sha256": "e0e306d5a087b2b84033a5701fc2fb87c335d66b2e0fbd6052d03f1e6ffb4bff"
+        "sha256": "17b3b9835cef15c9e9cc96cc4017091c7e73b0464b54a6d998dbe87ff6b82e07"
+      },
+      {
+        "file": "local.js",
+        "sha256": "e46b8e5ec622893c6bcb6238bab2010d1bd3c8bcea8b2e9ebd43a1e708d314b4"
       }
     ],
     "universals-medieval": [

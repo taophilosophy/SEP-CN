@@ -1,5 +1,7 @@
 # 073-A3.7 历史 specs .py 冻结登记报告
 
+> **2026-12-18 复核整改**：生成器已迁 Rust `sep audit py-manifest [--write]`（默认只读校验），`specs/073-residual-consolidation/bin/a3_7_manifest.py` 已 `git rm`；现 `git ls-files 'specs/**/*.py'` = 463 件，与 `py-history-manifest.tsv` 463 行逐行 0 差（Rust 输出与旧 Python 输出逐字节一致），无自指排除。`sep check python-zero` 白名单已移除生成器，实测 `specs_py=463`、`manifest_paths=463`、`specs_py_outside_frozen=[]`。下文为 2026-12-16 历史快照。
+
 - 日期：2026-12-16
 - 任务：073-A3.7（历史 specs .py 冻结登记；用户裁定：不迁 Rust、不进删除面）
 - 状态：交付物已生成并通过复核；本会话未提交（按边界留主会话处理）。`rules/05/tools.md` 口径与 A3.6 退役不在本报告改动范围。

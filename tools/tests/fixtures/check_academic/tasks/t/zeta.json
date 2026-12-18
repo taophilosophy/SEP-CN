@@ -1,7 +1,6 @@
 {
   "slug": "zeta",
   "kind": "retranslate",
-  "zh_doc": "argument/zeta-done.md",
   "state": "done",
   "created_at": "2026-11-04T00:00:00Z",
   "version_pin": {
@@ -10,12 +9,51 @@
     "sha256": "zeta000000000000000000000000000000000000000000000000000000000000"
   },
   "steps": [
-    {"step": "clear", "status": "ok", "actor": "test", "at": "2026-11-04T00:00:00Z", "evidence": "baseline gate: hash_ok"},
-    {"step": "draft", "status": "ok", "actor": "test", "at": "2026-11-04T00:00:00Z", "evidence": "草稿成文"},
-    {"step": "s1", "status": "ok", "actor": "test", "at": "2026-11-04T00:00:00Z", "evidence": "一校通过"},
-    {"step": "s2", "status": "ok", "actor": "test", "at": "2026-11-04T00:00:00Z", "evidence": "二校通过"},
-    {"step": "s3", "status": "ok", "actor": "test", "at": "2026-11-04T00:00:00Z", "evidence": "三校通过"},
-    {"step": "done", "status": "ok", "actor": "test", "at": "2026-11-04T00:00:00Z", "evidence": "收口"}
+    {
+      "step": "clear",
+      "status": "ok",
+      "actor": "test",
+      "at": "2026-11-04T00:00:00Z",
+      "evidence": "baseline gate: hash_ok"
+    },
+    {
+      "step": "draft",
+      "status": "ok",
+      "actor": "test",
+      "at": "2026-11-04T00:00:00Z",
+      "evidence": "草稿成文"
+    },
+    {
+      "step": "s1",
+      "status": "ok",
+      "actor": "test",
+      "at": "2026-11-04T00:00:00Z",
+      "evidence": "一校通过"
+    },
+    {
+      "step": "s2",
+      "status": "ok",
+      "actor": "test",
+      "at": "2026-11-04T00:00:00Z",
+      "evidence": "二校通过"
+    },
+    {
+      "step": "s3",
+      "status": "ok",
+      "actor": "test",
+      "at": "2026-11-04T00:00:00Z",
+      "evidence": "三校通过"
+    },
+    {
+      "step": "done",
+      "status": "ok",
+      "actor": "test",
+      "at": "2026-11-04T00:00:00Z",
+      "evidence": "收口"
+    }
   ],
-  "blockers": []
+  "blockers": [],
+  "zh_docs": [
+    "argument/zeta-done.md"
+  ]
 }

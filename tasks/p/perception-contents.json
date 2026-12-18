@@ -1,7 +1,6 @@
 {
   "slug": "perception-contents",
   "kind": "retranslate",
-  "zh_doc": "zh/p/perception-contents.md",
   "state": "cleared",
   "translation_mode": "human",
   "project_spec": {
@@ -32,6 +31,7 @@
     "zh/p/perception-contents.md"
   ],
   "scope_files": [
-    "en/p/perception-contents.md"
+    "en/p/perception-contents.md",
+    "en/p/perception-contents.supplement.md"
   ]
 }
