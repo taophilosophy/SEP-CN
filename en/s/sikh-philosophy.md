@@ -21,7 +21,6 @@ The key term in these explanations is *satguru*, which, in the broader context o
 
 > *gurmat(i)*:
 >
->
 > * *satguru dī nassīhat* - the counsel/instruction of the *satguru*
 > * *gurmat(i) mn nijh-ghar vasiā -* the teaching through which mind/self comes to reside in its ground-state (true home) (Nabha 1981: 418)[^nabha-1981]
 
@@ -226,7 +225,6 @@ The main body of the SGGS (pp. 14–1353) is a vast collection of around 6000 hy
 
 > **mat(i)**
 >
->
 > * *āhamkār* = forms of individuation (‘I-making)
 > * *antahkaran* = faculty for processing raw sensuous data of perception by interiorizing it
 > * *mat(i)* has four essential faculties – *mn*, *buddhī*, *chit* and *āhamkār* – but is identifiable with the fourth part *āhamkār*
@@ -236,9 +234,7 @@ The main body of the SGGS (pp. 14–1353) is a vast collection of around 6000 hy
 > * *āhamkār*: individuation of the type where the self learns to distinguish between itself and other things or entities
 > * *mati* is identifiable with the fourth faculty (*āhamkār*) insofar as *āhamkār* involves the process of synthesizing the other three into a single faculty of individuation or self-making
 >
->
 > **gur(u)**
->
 >
 > * **t**he principle that is causative of effort/elevation/self-death
 > * from the root *gṛh* to swallow or take in

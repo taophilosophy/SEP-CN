@@ -1663,7 +1663,9 @@ impl Reassembler {
         if lead_br {
             if inner.starts_with("<p>") {
                 inner = format!("<p><br />{}", &inner[3..]);
-            } else {
+            } else if !(inner.starts_with("<ul") || inner.starts_with("<ol") || inner.starts_with("<table")) {
+                // 前导空行紧贴容器时不得插裸 `<br />`：C 会把 `<br />` 与容器边界
+                // 各自发一个 `>`，造成 4 连空行（qualia-inverted 判例）。
                 inner = format!("<br />{inner}");
             }
         }
@@ -2696,6 +2698,18 @@ mod tests {
     }
 
     #[test]
+    fn quote_leading_blank_and_container_roundtrip() {
+        // qualia-inverted 判例：引块前导空行紧贴列表时，不得把 `<br />` 与容器
+        // 边界各发一个 `>`；单/双空行在列表前都应保持原运行长。
+        for md in ["# T\n\n> intro\n>\n> * x\n", "# T\n\n>\n> intro\n>\n> * x\n"] {
+            let html = reassemble_article(md, &[], None);
+            let md2 = convert_from_parts("t", "T", &[], &html, None);
+            let md2 = crate::yuanwen::normalize::normalize_markdown(&md2);
+            assert_eq!(md2.trim_end(), md.trim_end(), "md={md:?}\nhtml={html:?}");
+        }
+    }
+
+    #[test]
     fn lone_marker_lines_roundtrip() {
         // 孤立行尾标记＝空列表项（en 盘面 `*`／`5.` 即此形）：R 认列表项，
         // C 回写标记，normalize 归一到 `*`／`1.`（dharmakiirti、continuum 判例）。
@@ -2703,9 +2717,8 @@ mod tests {
             ("# T\n\na\n", "# T\n\na\n"),
             ("# T\n\na\n\n*\n\nb\n", "# T\n\na\n\n*\n\nb\n"),
             ("# T\n\na\n\n1.\n\nb\n", "# T\n\na\n\n1.\n\nb\n"),
-            // 引块内空行：单空行紧邻列表是当前语料的非不动点形态（normalize 会补一个，
-            // 见 053 日志 2026-12-17 残差族一）；此处只锁定双空行与文本-文本两种规范形。
-            ("# T\n\n> a\n>\n>\n> 1. b\n", "# T\n\n> a\n>\n>\n> 1. b\n"),
+            // 引块内空行：单空行紧邻列表是规范形（双空行已在语料规范化中重转为单）。
+            ("# T\n\n> a\n>\n> 1. b\n", "# T\n\n> a\n>\n> 1. b\n"),
             ("# T\n\n> a\n>\n> b\n", "# T\n\n> a\n>\n> b\n"),
         ] {
             let html = reassemble_article(md, &[], None);
@@ -2759,9 +2772,10 @@ mod tests {
 
     #[test]
     fn table_literal_dollars_roundtrip() {
-        // dutch-book `$$0$` 与 epistemology-bayesian 表内嵌套 `\(…\)` 的 `$…$`。
+        // dutch-book 的 `$\$0$`（行内数学体内字面美元）与 epistemology-bayesian
+        // 表内嵌套 `\(…\)` 的 `$…$`。
         for md in [
-            "# T\n\n<table class=\"x\"> <tr> <td colspan=\"2\">$$0$</td> </tr> </table>\n",
+            "# T\n\n<table class=\"x\"> <tr> <td colspan=\"2\">$\\$0$</td> </tr> </table>\n",
             "# T\n\n<table class=\"x\"> <tr> <td></td> <th>buy “win $100 if \\(\\neg A\\) is true” at $30</th> </tr> </table>\n",
         ] {
             let html = reassemble_article(md, &[], None);

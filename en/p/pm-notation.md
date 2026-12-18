@@ -239,7 +239,6 @@ So $y$ and *φ* are called “real” variables in ∗10·1 not only because the
 >
 > **Example 1**: If all men are mortal, and Socrates is a man, then Socrates is mortal.
 >
->
 > * Vocabulary:
 > * $ a^{\iota } $     (an individual constant for Socrates)
 > * $ M^{( \iota)/1} x^{\iota} $     ($x$ is mortal)
@@ -247,9 +246,7 @@ So $y$ and *φ* are called “real” variables in ∗10·1 not only because the
 > * (By convention the type of a symbol is only indicated when it first appears in a formula.)
 > * The sentence is symbolized as: $ ( \forall x^{\iota} ) ( H^{( \iota)/1} x \supset M^{( \iota)/1} x )\ \&\ Ha\ \supset\ Ma $
 >
->
 > **Example 2**: If bravery is a property of all great generals and Napoleon is a great general, then Napoleon is brave.
->
 >
 > * Vocabulary:
 > * $ G^{(\iota)/1}x^{\iota} $    ($x$ is a great general)

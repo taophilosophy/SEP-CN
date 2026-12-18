@@ -253,11 +253,9 @@ So, Fodor’s idea is that the additional factors whose existence is required by
 
 > (7) A factor $C$ is a completer relative to a realizer $R$ of $A$ and a consequent predicate $B$ iff:
 >
->
 > 1. $R$ and $C$ is strictly sufficient for $B$
 > 1. $R$ on its own is not strictly sufficient for $B$
 > 1. $C$ on its own is not strictly sufficient for $B$.
->
 >
 > (Fodor 1991, 23)[^fodor-1991]
 
@@ -288,7 +286,6 @@ For the cp-law to be acceptable in spite of the counter-instance we need indepen
 Pietroski and Rey (1995, 92) take a cp-law to be non-vacuously true and hence epistemically acceptable iff (in simplified words) the following conditions are met:
 
 > (10) cp$(A\rightarrow B)$ is non-vacuously true iff
->
 >
 > 1. ‘$A$’ and ‘$B$’ are otherwise nomological and
 > 1. For all $x$, if $Ax$, then (either $Bx$ or there exists an independently confirmable factor that explains why $\neg Bx)$, and

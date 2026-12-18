@@ -26,7 +26,6 @@ The opening sentence of the *Aphorisms on Inquiry* is a list of sixteen items th
 
 > The highest good is achieved through the knowledge of the nature of:
 >
->
 > 1. methods of knowing and knowable entities;
 > 1. uncertainty, purpose, public examples, settled opinion, extrapolative demonstration, suppositional reasoning, final conclusion;
 > 1. truth-directed debate, victory-directed debate, destructive debate, defective reasoning, tricks, checks, defeat situations (*Nyāyasūtra* 1.1.1, Thakur 1967: 2)[^thakur-1967].

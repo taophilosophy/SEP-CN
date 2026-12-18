@@ -312,13 +312,11 @@ In his seminal work *Convention*, David Lewis developed the idea of sender-recei
 
 > A *two-sided signaling problem* is a situation $S$ involving an agent called the *communicator* and one or more other agents called the *audience*, such that it is true that, and it is common knowledge for the communicator and the audience that:
 >
->
 > 1. Exactly one of several alternative states of affairs $s_1 , \ldots ,s_m$ holds. The communicator, but not the audience, is in a good position to tell which one it is.
 > 1. Each member of the audience can do any one of several alternative actions $r_1 , \ldots ,r_m$ called *responses*. Everyone involved wants the audience’s responses to depend in a certain way upon the state of affairs that holds. There is a certain one-to-one function $F$ from $\{s_i\}$ onto $\{r_j\}$ such that everyone prefers that each member of the audience do $F(s_i)$ on condition that $s_i$ holds, for each $s_i$.
 > 1. The communicator can do any one of several alternative actions $\sigma_1 , \ldots ,\sigma_n (n \ge m)$ called *signals*. The audience is in a good position to tell which one he does. No one involved has any preference regarding these actions which is strong enough to outweigh his preference for the dependence $F$ of audience’s responses upon states of affairs. […]
 > 1. A *communicator’s contingency plan* is any possible way in which the communicator’s signal may depend upon the state of affairs that he observes to hold. It is a function $Fc$ from $\{s_i\}$ into $\{\sigma_k \}$. […]
 > 1. Similarly, an *audience’s contingency plan* is any possible way in which the response of a member of the audience may depend upon the signal he observes the communicator to give. It is a one-to-one function $Fa$ from part of $\{\sigma_k\}$ into $\{r_j\}$. […]
->
 >
 > Whenever $Fc$ and $Fa$ combine […] to give the preferred dependence of the audience’s response upon the state of affairs, we call $\langle Fc, Fa\rangle$ a *signaling system*. (Lewis, 1969, pp. 130–132)[^lewis-1969]
 

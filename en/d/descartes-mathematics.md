@@ -54,22 +54,16 @@ On the other hand, the algebraic, symbolic analysis of geometrical problems that
 >
 > In the *zetetic* (analytic) stage of Viète’s analysis, we follow Pappus’s directive to treat “what is sought as if it has been achieved” precisely by naming the unknowns by variables. Then, by assuming the equivalence between proportions (as Viète does), we can solve for the variables $x$ and $y$ and establish that $x$ and $y$ have the following relationship to $a$ and $b$:
 >
->
 > 1. $x^2 = ay$ and
 > 1. $y^2 = xb$.
 >
->
 > Solving (1) for $y$, we have $y = x^2 /a$, and by substitution into (2), we get $y^2 = (x^2 /a)^2 = x^4 /a^2 = xb$, which yields:
->
 >
 > 1. $x^3 = a^2 b$.
 >
->
 > Solving (2) for $x$, we have $x = y^2 /b$, and by substitution into (1), we get $x^2 = (y^2 /b)^2 = y^4 /b^2 = ay$, which yields:
 >
->
 > 1. $y^3 = ab^2.$
->
 >
 > Algebraically, then, the problem of finding two mean proportional can be elaborated as follows:
 >

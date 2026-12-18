@@ -151,7 +151,6 @@ These successes for the approach to randomness based on the impossibility of gam
 
 > **Theorem 2 (Ville).** For any countable set of place selections $\{\phi_n\}$ (including the identity), there exists an infinite binary sequence $x$ such that:
 >
->
 > 1. for all $m$, $\lim_{m \rightarrow \infty} (\sum^{m}_{k=1}(\phi_n (x))_k)/m = \frac{1}{2}$; but
 > 1. for all $m, (\sum^{m}_{n=1}x_{n})/m \gt \frac{1}{2}$.
 

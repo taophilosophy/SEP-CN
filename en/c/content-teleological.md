@@ -162,7 +162,6 @@ The other is a requirement that is designed to solve the problem of distal conte
 
 > A sensory-perceptual representation, *R*, in a sensory-perceptual system *S*, has the descriptive content *C is present* and not *Prox-C is present* if:
 >
->
 > 1. *S* was selected for producing *R*s in response to *C*s and,
 > 1. if *S* was selected for producing *R*s in response to both *C*s and *Prox-C*s, it was selected for producing *R*s in response to *Prox-C*s because this was a means to its producing *R*s in response to *C*s and not *vice-versa* (cf. Neander 2013, 34; 2017, 222)[^neander-2013].
 

@@ -109,7 +109,6 @@ Finally, some epistemological theories are in conflict with CP.[^note-10] Robert
 
 > *S* knows that *p* *iff*:
 >
->
 > 1. *S* believes *p*;
 > 1. *p* is true;
 > 1. if *p* were true, *S* would believe *p*;

@@ -343,7 +343,6 @@ While Kolmogorov’s work remained unknown in the West, an independent initiativ
 
 > By its very nature, Brouwer’s set theory cannot be identified with the conclusions formally derivable in a certain pasigraphic system [i.e., universal notation system]. Nevertheless certain regularities may be observed in the language which Brouwer uses to give expression to his mathematical intuition; these regularities may be codified in a formal mathematical system. It is asked to
 >
->
 > 1. construct such a system and to indicate its deviations from Brouwer’s theories;
 > 1. to investigate whether from the system to be constructed a dual system may be obtained by (formally) interchanging the *principium tertii exclusi* and the *principium contradictionis*. (Troelstra 1990: 4)[^troelstra-1990]
 

@@ -289,7 +289,6 @@ Allais (1953)[^allais-1953] and Ellsberg (1961)[^ellsberg-1961] propose examples
 
 > *Independence*. Suppose that $A$ and $A^*$ are two acts that produce the same outcomes in the event that $E$ is false. Then, for any act $B$, one must have
 >
->
 > * $A$ is preferred to $A^*$ if and only if $A_E {\, \& \,} B_{\sim E}$ is preferred to $A^*_E {\, \& \,} B_{\sim E}$
 > * The agent is indifferent between $A$ and $A^*$ if and only if she is indifferent between $A_E {\, \& \,} B_{\sim E}$ and $A^*_E {\, \& \,} B_{\sim E}$
 

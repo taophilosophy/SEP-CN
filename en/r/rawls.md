@@ -198,7 +198,6 @@ These guiding ideas of justice as fairness are given institutional form by its t
 >
 > **Second Principle**: Social and economic inequalities are to satisfy two conditions:
 >
->
 > 1. They are to be attached to offices and positions open to all under conditions of *fair equality of opportunity*;
 > 1. They are to be to the greatest benefit of the least-advantaged members of society (the *difference principle*) (*JF*, 42–43).
 

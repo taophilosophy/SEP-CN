@@ -94,7 +94,6 @@ Kant’s table of judgments lays out a (putatively) exhaustive list of the diffe
 
 > *Table of Judgments*
 >
->
 > 1. Quantity of Judgments: Universal, Particular, Singular.
 > 1. Quality: Affirmative, Negative, Infinite
 > 1. Relation: Categorical, Hypothetical, Disjunctive

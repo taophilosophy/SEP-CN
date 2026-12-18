@@ -12,16 +12,13 @@ There is a number of rather different scenarios which would seem, intuitively, t
 
 > **Time travel**
 >
->
 > * *Doctor*. Doctor Who steps into a machine in 2024. Observers outside the machine see it disappear. Inside the machine, time seems to Doctor Who to pass for ten minutes. Observers in 1984 (or 3072) see the machine appear out of nowhere. Doctor Who steps out.[^note-2]
 > * *Leap*. The time traveller takes hold of a special device (or steps into a machine) and suddenly disappears; she appears at an earlier (or later) time. Unlike in *Doctor*, the time traveller experiences no lapse of time between her departure and arrival: from her point of view, she instantaneously appears at the destination time.[^note-3]
 > * *Putnam*. Oscar Smith steps into a machine in 2024. From his point of view, things proceed much as in *Doctor* : time seems to Oscar Smith to pass for a while; then he steps out in 1984. For observers outside the machine, things proceed differently. Observers of Oscar’s arrival in the past see a time machine suddenly appear out of nowhere and immediately divide into two copies of itself: Oscar Smith steps out of one; and (through the window) they see inside the other something that looks just like what they would see if a film of Oscar Smith were played backwards (his hair gets shorter; food comes out of his mouth and goes back into his lunch box in a pristine, uneaten state; etc.). Observers of Oscar’s departure from the future do not simply see his time machine disappear after he gets into it: they see it collide with the apparently backwards-running machine just described, in such a way that both are simultaneously annihilated.[^note-4]
 > * *Gödel*. The time traveller steps into an ordinary rocket ship (not a special time machine) and flies off on a certain course. At no point does she disappear (as in *Leap*) or ‘turn back in time’ (as in *Putnam*)—yet thanks to the overall structure of spacetime (as conceived in the General Theory of Relativity), the traveller arrives at a point in the past (or future) of her departure. (Compare the way in which someone can travel continuously westwards, and arrive to the east of her departure point, thanks to the overall curved structure of the surface of the earth.)[^note-5]
 > * *Einstein*. The time traveller steps into an ordinary rocket ship and flies off at high speed on a round trip. When he returns to Earth, thanks to certain effects predicted by the Special Theory of Relativity, only a very small amount of time has elapsed for him—he has aged only a few months—while a great deal of time has passed on Earth: it is now hundreds of years in the future of his time of departure.[^note-6]
 >
->
 > **Not time travel**
->
 >
 > * *Sleep*. One is very tired, and falls into a deep sleep. When one awakes twelve hours later, it seems from one’s own point of view that hardly any time has passed.
 > * *Coma*. One is in a coma for a number of years and then awakes, at which point it seems from one’s own point of view that hardly any time has passed.

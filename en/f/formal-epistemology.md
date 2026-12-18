@@ -545,7 +545,7 @@ To see how the weighing works, let’s start with a very simple example: betting
 
 So far, taking the bet looks pretty good: you stand to gain almost twice as much as you stand to lose. What the table doesn’t show, however, is that you’re twice as likely to lose as to win: $2/3$ vs. $1/3$. So let’s add this information in:
 
-<table class="all-rules centered cell-center cellpad-med-dense avoid-break"> <tr> <td></td> <td>Roll 1&ndash;4</td> <td>Roll 5 or 6</td> </tr> <tr> <td>Bet</td> <td>$\substack{-$10\\ p=2/3}$</td> <td>$\substack{+$19\\ p=1/3}$</td> </tr> <tr> <td>Don&rsquo;t bet</td> <td>$\substack{-$0\\ p=2/3}$</td> <td>$\substack{+$0\\ p=1/3}$</td> </tr> </table>
+<table class="all-rules centered cell-center cellpad-med-dense avoid-break"> <tr> <td></td> <td>Roll 1&ndash;4</td> <td>Roll 5 or 6</td> </tr> <tr> <td>Bet</td> <td>$\substack{-\$10\\ p=2/3}$</td> <td>$\substack{+\$19\\ p=1/3}$</td> </tr> <tr> <td>Don&rsquo;t bet</td> <td>$\substack{-\$0\\ p=2/3}$</td> <td>$\substack{+\$0\\ p=1/3}$</td> </tr> </table>
 
 Now we can see that the potential downside of betting, namely losing \$10, isn’t outweighed by the potential upside. What you stand to win isn’t quite twice what you’d lose, but the probability of losing *is* twice as much. Formally, we can express this line of thinking as follows:
 

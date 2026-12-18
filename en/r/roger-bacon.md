@@ -70,7 +70,6 @@ This imporant aspect of “the magical power of words” has again been examined
 
 > Bacon’s Logic (1240s):
 >
->
 > * *Summa de sophismatibus et distinctionibus* (SSD)
 > * *Summula super totam logicam* (= *Sumulae dialectices*) (SD)
 

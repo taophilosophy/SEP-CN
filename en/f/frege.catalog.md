@@ -44,7 +44,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 > *Concept Script, a formal language of pure thought modelled upon that of arithmetic*;
 >
->
 > * Complete translation by S. Bauer-Mengelberg in van Heijenoort [1967] (pp. 1–82)
 > * Complete translation by T. Bynum in Bynum [1972] (pp. 101–203)
 > * Partial translation (§§1–12) by P. Geach in Geach and Black [1980] (pp. 1–20)
@@ -74,7 +73,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 > ‘On the Scientific Justification of a Concept Script’
 >
->
 > * Translation by J. Bartlett in Bartlett [1964]
 > * Translation by T. Bynum in Bynum [1972] (pp. 83–89)
 > * Translation/transcription in Keller & Foresee 2019, [available online](https://docs.wixstatic.com/ugd/e2a905_ab9239dc83884164b9bc8d26087d8f39.pdf).
@@ -82,7 +80,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 • [**1882b**] ‘Über den Zweck der Begriffsschrift’, Vortrag, gehalten in der Sitzung vom 27. Januar 1882 der Jenaischen Gesellschaft für Medizin und Naturwissenschaft, *Jenaische Zeitschrift für Naturwissenschaft*, 16/Supplement (1882/1883) (= Sitzungsberichte der Jenaischen Gesellschaft für Medizin und Naturwissenschaft für das Jahr 1882), pp. 1–10 reprinted in Angelelli [1964] (pp. 97–106)
 
 > ‘On the Purpose of Concept Script (Lecture at the January 27, 1882 meeting of Jena’s Society for Medicine and Natural Science)
->
 >
 > * Translation by V. Dudman in Dudman [1968]
 > * Translation by T. Bynum in Bynum [1972] (pp. 90–100)
@@ -106,7 +103,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 • [**1884**] *Die Grundlagen der Arithmetik: eine logisch mathematische Untersuchung über den Begriff der Zahl*, Breslau: W. Koebner, 1884; reprinted Breslau: M. & H. Marcus, 1934; reprinted Darmstadt: Wissenschaftliche Buchgesellschaft and Hildesheim: Olms, 1961; reprinted in Thiel [1988]
 
 > *The Foundations of Arithmetic: A logico-mathematical enquiry into the concept of number*
->
 >
 > * Complete translation by J. L. Austin in Austin [1953]. Pp. v–viii and §§21–27 of this translation reprinted in Kennick and Lazerowitz [1966] (pp. 67–74)
 > * Complete translation by D. Jacquette in Jacquette [2007]. [But see the [Review](https://ndpr.nd.edu/reviews/the-foundations-of-arithmetic/) of Jacquette’s translation by Michael Kremer.]
@@ -139,7 +135,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 > ‘On the Law of Inertia’
 >
->
 > * Translation by H. Kaal in McGuinness [1984] (pp. 123–136)
 > * Translation by R. Rand in Rand [1961]
 
@@ -154,7 +149,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 • [**1892a**] ‘Über Sinn und Bedeutung’, in *Zeitschrift für Philosophie und philosophische Kritik*, 100 (1892), pp. 25–50; reprinted in Angelelli [1967] (pp. 143–162) and in Patzig [1962] (pp. 40–65)
 
 > ‘On Sense and Meaning’
->
 >
 > * Translation by M. Black in Black [1948], Geach and Black [1980] (pp. 56–78), McGuinness [1984] (pp. 157–177), Martinich [1985] (pp. 200–212), and (with minor revisions) Beaney [1997] (pp. 151–171)
 > * Translation by H. Feigl in Feigl and Sellars [1949] (pp. 85–102), Nagel and Brandt [1965] (pp. 69–78) in Martinich [1996] (pp. 186–198)
@@ -175,7 +169,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 > *Basic Laws of Arithmetic* (Volume I)
 >
->
 > * Complete translation by P. Ebert and M. Rossberg (with C. Wright), Oxford: Oxford University Press, 2013 [2016].
 > * Partial translation (Preface, Introduction, §§1–52) by M. Furth in Furth [1964 [1982]]
 > * Partial translation (almost all of the Preface, Introduction, §§1–7) by Stachelroth and Jourdain in Stachelroth and Jourdain [1915-1917], and (Preface abridged further) in Geach and Black [1980] (pp. 137–159), and (only small part of the Preface) in Copi and Gould [1964] (pp. 205–210)
@@ -184,7 +177,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 • [**1894**] ‘Rezension von: E. Husserl, *Philosophie der Arithmetik I*’, in *Zeitschrift für Philosophie und philosophische Kritik*, 103 (1894), pp. 313–332; reprinted in Angelelli [1967] (pp. 179–192)
 
 > ‘Review of E. Husserl’s *Philosophy of Arithmetic I*’
->
 >
 > * Translation by H. Kaal in McGuinness [1984] (pp. 195–209) (complete) and in Beaney [1997] (pp. 224–226) (partial)
 > * Partial translation by P. Geach in Geach and Black [1980] (pp. 79–85)
@@ -229,7 +221,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 > *Basic Laws of Arithmetic* (Volume II)
 >
->
 > * Complete translation by P. Ebert and M. Rossberg (with C. Wright), Oxford: Oxford University Press, 2013 [2016].
 > * Partial translation (§§56–67, §§139–144, §§146–147, and Appendix) by P. Geach in Geach and Black [1980] (pp. 159–172, 173–179, 179–181, 234–244) and in Runes [1962 [2011]] (329–342) [Note: the Geach translation in Runes covers only §§56–67 (‘Definitions’) and the source is incorrectly labeled as Frege [1884].]
 > * Partial translation (§§86–137) by M. Black in Black [1950]; reprinted in Geach and Black [1980] (pp. 182–233)
@@ -240,10 +231,8 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 
 > ‘On the Foundations of Geometry’ (First Series),
 >
->
 > * Translation by M. Szabo in Szabo [1960] and in Klemke [1968] (pp. 559–575)
 > * Translation by E.-H. W. Kluge in Kluge [1971] (pp. 22–37) and in McGuinness [1984] (pp. 273–284)
->
 >
 > [Note: In this article, Frege criticizes Hilbert’s understanding and use of the axiomatic method. There is a reply in defense of Hilbert by A. Korselt in *Jahresbericht der Deutschen Mathematiker-Vereinigung*, 12 (1903), pp.~402–407. It has been translated by E.-H. W. Kluge in Kluge [1971] (pp.~38–48).]
 
@@ -306,7 +295,6 @@ I’m indebted to Wolfgang Kienzler for suggesting several important improvement
 • [**1918a**] ‘Der Gedanke. Eine logische Untersuchung’, in *Beiträge zur Philosophie des deutschen Idealismus*, I (1918–1919), pp. 58–77; reprinted in Angelelli [1967] (pp. 342–362), Patzig [1966] (pp. 30–53), and Künne [2010] (pp. 86–112).
 
 > ‘Thoughts: A Logical Enquiry’,
->
 >
 > * Translation by P. Geach and R. Stoothoff in Geach [1977] (pp. 1–30), McGuinness [1984] (pp. 351–372), Salmon and Soames [1988] (pp. 33–55), and Beaney [1997] (pp. 325–345)
 > * Translation by A. Quinton and M. Quinton in Quinton and Quinton [1956], Strawson [1967] (pp. 17–38), and Klemke [1968] (pp. 507–35)

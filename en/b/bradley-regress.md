@@ -56,7 +56,6 @@ In this famous passage, Bradley does not make it sufficiently clear what exactly
 
 > *Regress 1* – *against “independent” relations as unifiers of qualities*
 >
->
 > 1. Suppose that there is an independent relation *C*, in which qualities *A* and *B* stand.
 > 1. Independent relations are different from their relata and as such cannot relate.
 > 1. Therefore, an independent relation *C* cannot relate *A* and *B*.
@@ -81,7 +80,6 @@ For Bradley, as we saw above, only internal relations stand a chance of being �
 
 > *Regress 2* – *against internal<sub>B</sub> relations as unifiers of qualities*
 >
->
 > 1. Relating relations are *internal<sub>B</sub>* in the sense that they are grounded in *parts* of qualities that they relate.
 > 1. Qualities need relations to differentiate them from other qualities.
 > 1. Qualities need relations to unite them with other qualities.
@@ -103,7 +101,6 @@ Finally, let’s consider the third and final regress brought forward by Bradley
 The regress presented here is somewhat similar to the one expressed in *Regress 1* above. In both cases relations are assumed to be incapable of relating. In *Regress 1*, however, Bradley explicitly targeted only the “independent” relations. Here, Bradley is assuming the results of his previous arguments, and attacking *all* relations, i.e., relations as such.
 
 > *Regress 3* – *against relations as such as unifiers of qualities*
->
 >
 > 1. Suppose that there is a relation *R* uniting qualities *A* and *B*.
 > 1. If *R* is nothing to *A* and *B*, they are not related.

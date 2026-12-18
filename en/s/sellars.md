@@ -310,20 +310,16 @@ To use “So-be-it” properly, one must be able to distinguish between what is 
 
 > 94\. Thus C[onjunction] I[ntroduction] together with So-be-it, takes our separate purposes and relevant beliefs and puts them together into encompassing alternatives:
 >
->
 > 1. Shall be [I do *A* at *t*, which means that …]?
 > 1. Shall be [I do *B* at *t*, which means that …]?
 > 1. Shall be [I do *C* at *t*, which means that …]?
 >
->
 > The successive steps are
->
 >
 > 1. elaboration by CI and So-be-it, and the drawing of implications
 > 1. choice, e.g. (2), or, continuing indecision
 > 1. simplification. Shall be [I do *B* at *t*]
 > 1. intention to act. Shall [I do *B* at *t*]
->
 >
 > which, when time t comes (and I do not change my mind), generates a doing (or an attempt to do) *B*.
 >

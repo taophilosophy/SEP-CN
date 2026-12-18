@@ -87,7 +87,6 @@ Now we can ask when believing a proposition maximizes expected utility from the 
 
 > **Expectation Theorem for the Lockean Thesis (Hempel 1962; Easwaran 2016; Dorst 2017)[^dorst-2017][^easwaran-2016][^hempel-1962]** Suppose your credence in $X$ is $p$. Then:
 >
->
 > * If $p \mathbin{>} \frac{W}{R+W}$, then believing $X$ uniquely maximizes expected epistemic utility. (That is, believing has strictly greater expected utility than suspending.)
 > * If $p = \frac{W}{R+W}$, then believing $X$ and suspending judgment on $X$ both maximize expected epistemic utility. (That is, believing has the same expected utility as suspending.)
 > * If $p \mathbin{<} \frac{W}{R + W}$, then suspending judgment on $X$ uniquely maximizes expected epistemic utility. (That is, believing has strictly less expected utility than suspending.)
@@ -97,7 +96,6 @@ Easwaran and Dorst both appeal to this result to argue for the Lockean Thesis, w
 > **The Lockean Thesis with threshold $t$**
 >
 > Suppose your credence in $X$ is $p$. Then
->
 >
 > * If $p \mathbin{>} t$, you are rationally required to believe $X$;
 > * If $p = t$, you are rationally permitted to believe $X$ and rationally permitted to suspend on $X$;
@@ -180,7 +178,6 @@ As Shear and Fitelson (2019) show, we can justify Success, Inclusion, and Extens
 Patrick Rooyakkers (ms) has extended Rothschild’s argument for the Lockean Thesis so that it establishes a version of Almost Lockean Completeness but for combinations of belief sets and updating plans. The idea is this: Suppose you’re about to learn some new evidence. You don’t know what it is, but you know it will be one of the propositions $E_1, \ldots, E_k$, which together form a partition—that is, the propositions are exhaustive and mutually exclusive. Then, as well as your prior belief set, which we’ll call $\mathbf{B}$, you should have an updating plan in place for how you’ll respond to each of the possible pieces of evidence you might receive; for each $E_i$, this should give the belief set $\beta_{E_i}$ you plan to have if $E_i$ is the proposition you learn. Then the following norm governs this plan:
 
 > **Almost Lockean Completeness for Plans with threshold $t$** Rationality requires that there is a probabilistic credence function such that:
->
 >
 > 1. If the unconditional credence it assigns to $X$ is greater than $t$, then $X$ is in $\mathbf{B}$; if it is less than $t$, then $X$ is not in $\mathbf{B}$;
 > 1. For each $E_i$, if the conditional credence it assigns to $X$ given $E_i$ is greater than $t$, then $X$ is in $\beta_{E_i}$; if it is less than $t$, then $X$ is not in $\beta_{E_i}$.
@@ -282,7 +279,6 @@ As before, we also appeal to a mathematical theorem to derive Probabilism from t
 
 > **Dominance Theorem for Probabilism (de Finetti 1974; Savage 1971; Predd, et al. 2009; Pettigrew 2022; Nielsen 2022)[^finetti-1974][^nielsen-2022][^pettigrew-2022][^predd-2009]** Suppose our epistemic utility function is continuous and strictly proper. Then
 >
->
 > 1. Every non-probabilistic credence function defined on a particular agenda is strongly dominated by a probabilistic credence function defined on that agenda.
 > 1. No probabilistic credence function defined on a particular agenda is even weakly dominated by any credence function defined on that agenda.
 
@@ -314,7 +310,6 @@ The final objection to the argument begins with the following sort of case (Grea
 
 > **Thwarted Accuracy** Suppose I can read your mind. You have opinions only about two propositions, $X$ and $\neg X$. And suppose that I have control over the truth of $X$ and $\neg X$. I decide to do the following. First, define the non-probabilistic credence function $C^{\dagger}(X) = 0.8$ and $C^{\dagger}(\neg X) = 0.1$. Then:
 >
->
 > 1. If your credence function is $C^{\dagger}$, I will make $X$ true (and thereby make your credence function very accurate);
 > 1. If your credence function is not $C^{\dagger}$ and your credence in $X$ is greater than 0.5, I will make $X$ false (and thereby make your credence function rather inaccurate);
 > 1. If your credence function is not $C^{\dagger}$ and your credence in $X$ is at most 0.5, I will make $X$ true (and thereby make your credence function rather inaccurate).
@@ -345,7 +340,6 @@ Strong Kleene logic has three truth values: True, False, and Neither. Our first 
 
 > **Generalized Probabilism** Suppose $\models$ is the logical consequence relation of the correct logic. Rationality requires that your credence function $C$ at a given time should be a generalized probability function for that logic. That is:
 >
->
 > 1. If $\bot \models$, then $C(\bot) = 0$.
 > 1. If $\models \top$, then $C(\top) = 1$.
 > 1. If $X \models Y$, then $C(X)\leq C(Y)$.
@@ -373,7 +367,6 @@ And then we appeal to the following corollary of the Chance Dominance Theorem fo
 
 > **Chance Dominance Corollary for the Principal Principle** Suppose your epistemic utility function is continuous and strictly proper. And suppose no possible chance function is modest in the presence of your evidence. Then:
 >
->
 > 1. If a credence function does not satisfy Probabilism + Principal Principle, there is an alternative credence function that does satisfy Probabilism + Principal Principle such that the latter strongly chance dominates the former in the presence of your total evidence;
 > 1. If a credence function does satisfy Probabilism + Principal Principle, there is no alternative credence function that even weakly chance dominates it in the presence of your total evidence.
 
@@ -396,7 +389,6 @@ So far, we’ve assumed that chances are not modest. But in fact we can still sa
 * the *closed convex hull* of a set of credence functions is the smallest closed and convex set that contains it; that is, for any other set of credence functions that is closed and convex and contains that set, the closed convex hull is a subset of it.
 
 > **Chance Dominance Theorem for Chance-Credence Norms (Pettigrew 2022, Nielsen 2022)[^nielsen-2022][^pettigrew-2022]** Suppose your epistemic utility function is continuous and strictly proper. Then:
->
 >
 > 1. If your credence function does not lie in the closed convex hull of the set of possible chance functions conditional on your evidence, then there is an alternative credence function that does lie in that closed convex hull such that the latter strongly chance dominates the former;
 > 1. If your credence function does lie in the closed convex hull of the set of possible chance functions conditional on your evidence, then there is no alternative credence function that weakly chance dominates it.
@@ -427,12 +419,10 @@ In fact, however, the original epistemic utility arguments in this area did not 
 
 > **Partitional Plan Conditionalization (narrow scope)** If
 >
->
 > * $C$ is your credence function at an earlier time $t$,
 > * the propositions $E_1, \ldots, E_n$ form a partition,
 > * between $t$ and $t'$, you’ll learn which $E_i$ is true, and nothing more,
 > * you plan to update as follows: if you learn $E_i$, then you’ll adopt $R_{E_i}$ as your credence function at $t'$,
->
 >
 > then rationality requires that, if $C(E_i) \mathbin{>} 0$, then for all $X$ in $\mathcal{F}$,
 >
@@ -442,12 +432,10 @@ This says that, if $C$ is your prior, rationality requires you to plan to update
 
 > **Partitional Plan Conditionalization (wide scope)** Rationality requires that: if
 >
->
 > * $C$ is your credence function at an earlier time $t$,
 > * the propositions $E_1, \ldots, E_n$ form a partition,
 > * between $t$ and $t'$, you’ll learn which $E_i$ is true, and nothing more,
 > * you plan to update as follows: if you learn $E_i$, then you’ll adopt $R_{E_i}$ as your credence function at $t'$,
->
 >
 > then, if $C(E_i) \mathbin{>} 0$, then for all $X$ in $\mathcal{F}$,
 >
@@ -486,7 +474,6 @@ Maximize Expected Utility is a well-known norm of decision theory, but it is not
 The second argument for Partitional Plan Conditionalization is due to Ray Briggs and Richard Pettigrew (2020), with an improvement by Michael Nielsen (2021)[^nielsen-2021]. They show that, assuming Additivity + Continuity + Strict Propriety, if you look not only at the epistemic utility of your updating plan, but at the sum of the epistemic utility of your prior and the epistemic utility of your updating plan, then if you violate Partitional Plan Conditionalization (wide scope), there is an alternative prior and updating plan you might have had instead that dominates yours.
 
 > **Dominance Theorem for Partitional Plan Conditionalization (wide scope) (Briggs & Pettigrew 2020; Nielsen 2021)[^briggs-2020][^nielsen-2021]** Suppose your epistemic utility function is additive, continuous, and strictly proper measure. Then:
->
 >
 > 1. If your updating plan is available but it is not a conditionalizing plan for your prior, then there is an alternative prior and alternative available updating plan such that, at every state of the world, the sum of the epistemic utility of your prior and the epistemic utility of your updating plan is less than the sum of the epistemic utility of the alternative prior and the epistemic utility of the alternative updating plan.
 > 1. If your updating plan is a conditionalizing plan for your prior, then there is no alternative prior and alternative updating plan such that, at every state of the world, the sum of the epistemic utility of your prior and the epistemic utility of your updating plan is less than the sum of the epistemic utility of the alternative prior and the epistemic utility of the alternative updating plan.
@@ -528,7 +515,6 @@ Second, Factivity. There are two ways to approach this, but the second is also t
 Pettigrew proves the following theorem:
 
 > **Dominance Theorem for Weak General Reflection (Pettigrew 2023)[^pettigrew-2023]** Suppose your epistemic utility function is additive, continuous, and strictly proper measure. Then:
->
 >
 > 1. If your prior credence function is not a mixture of your possible posterior credence functions, then there is an alternative prior and, for each possible posterior credence function, an alternative posterior such that, at every state of the world and for every possible posterior, the sum of the epistemic utility of your prior and the epistemic utility of that posterior is less than the sum of the epistemic utility of the alternative prior and the epistemic utility of the alternative posterior.
 > 1. If your prior credence function is a mixture of your possible posterior credence functions, then there is no alternative prior and, for each possible posterior credence function, an alternative posterior such that, at every state of the world and for every possible posterior, the sum of the epistemic utility of your prior and the epistemic utility of that posterior is less than the sum of the epistemic utility of the alternative prior and the epistemic utility of the alternative posterior.
@@ -630,7 +616,6 @@ We can now ask: for which norms can we provide epistemic utility arguments using
 
 > **Strict Quasi-Additivity**
 >
->
 > * If $X$ is strictly stronger than $Y$, $X$ and $Z$ are mutually exclusive, and $Y$ and $Z$ are mutually exclusive, then $X \vee Z \prec Y \vee Z$.
 > * If $X$ is equivalent to $Y$, $X$ and $Z$ are mutually exclusive, and $Y$ and $Z$ are mutually exclusive, then $X \vee Z \sim Y \vee Z$.
 
@@ -641,7 +626,6 @@ From this, we can derive a number of further norms:
 > **Regularity** $\bot \prec X \prec \top$, if $\bot$ is a contradiction, $\top$ is a tautology, and $X$ is contingent.
 >
 > **Strict Monotonicity**
->
 >
 > * If $X$ is strictly stronger than $Y$, then rationality requires that $X \prec Y$.
 > * If $X$ is equivalent to $Y$, then rationality requires that $X \sim Y$.

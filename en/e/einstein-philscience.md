@@ -158,10 +158,8 @@ Here is how Einstein explained his change of perspective in a letter to Paul Ehr
 
 > In §12 of my work of last year, everything is correct (in the first three paragraphs) up to that which is printed with emphasis at the end of the third paragraph. From the fact that the two systems $G(x)$ and $G'(x)$, referred to the same reference system, satisfy the conditions of the grav. field, no contradiction follows with the univocalness of events. That which was apparently compelling in these reflections founders immediately, if one considers that
 >
->
 > 1. the reference system signifies nothing real
 > 1. that the (simultaneous) realization of two different $g$-systems (or better, two different grav. fields) in the same region of the continuum is impossible according to the nature of the theory.
->
 >
 > In place of §12, the following reflections must appear. The physically real in the universe of events (in contrast to that which is dependent upon the choice of a reference system) consists in *spatiotemporal coincidences*.\* [Footnote \*: and in nothing else!] Real are, e.g., the intersections of two different world lines, or the statement that they *do not* intersect. Those statements that refer to the physically real therefore do not founder on any univocal coordinate transformation. If two systems of the $g_{\mu v}$ (or in general the variables employed in the description of the world) are so created that one can obtain the second from the first through mere spacetime transformation, then they are completely equivalent. For they have all spatiotemporal point coincidences in common, i.e., everything that is observable.
 >

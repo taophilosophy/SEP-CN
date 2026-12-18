@@ -341,7 +341,6 @@ Thus for an inductive problem to be solvable with at most $n$ mind changes, the 
 
 > *Ockham Theorem*. Let $\mathbf{H}$ be a set of empirical hypotheses with optimal mind change bound n. Then an inductive method is mind change optimal if and only if it satisfies the following conditions.
 >
->
 > 1. Whenever the method adopts one of the hypotheses from $\mathbf{H},$ this hypothesis is the uniquely simplest one consistent with the evidence.
 > 1. If the method changes its mind at inquiry time $t+1$, the uniquely simplest hypothesis at time $t$ is falsified at time $t+1.$
 

@@ -234,7 +234,6 @@ It is remarkable what can be deduced cleanly and quickly using this principle. F
 
 > There is a total function $f : \mathbf{N} \times \mathbf{N} \rightarrow \{0,1\}$ such that
 >
->
 > * for each $m$ there exists at most one $n$ such that $f(m,n) = 1$; and
 > * for each total function $f : \mathbf{N} \rightarrow \{0,1\}$, there exist $m,k$ in $\mathbf{N}$ such that $f(m,2k+f(m)) = 1$.
 

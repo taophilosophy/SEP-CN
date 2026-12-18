@@ -212,7 +212,6 @@ Suppose that the realist is able to somehow specify the intended model. Call thi
 
 > We define properties of being a cat\* and being a mat\* such that:
 >
->
 > 1. In the actual world cherries are cats\* and trees are mats\*.
 > 1. In every possible world the two sentences “A cat is on a mat” and “A cat\* is on a mat\*” have precisely the same truth value.
 

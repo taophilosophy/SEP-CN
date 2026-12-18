@@ -103,7 +103,6 @@ Knuth (1973)[^knuth-1973] recalls and deepens the analyses of Markov (1954)[^mar
 
 > Besides merely being a finite set of rules that gives a sequence of operations for solving a specific type of problem, an algorithm has five important features:
 >
->
 > 1. *Finiteness.* An algorithm must always terminate after a finite number of steps. […]
 > 1. *Definiteness.* Each step of an algorithm must be precisely defined; the actions to be carried out must be rigorously and unambiguously specified for each case. […]
 > 1. *Input.* An algorithm has zero or more inputs. […]
@@ -133,7 +132,6 @@ Vardi (2012)[^vardi-2012] underlines how, despite the many formal and informal d
 Rapaport (2012, Appendix) provides an attempt to summarize the three classical definitions of algorithm sketched above stating that:
 
 > An algorithm (for executor E to accomplish goal G) is:
->
 >
 > 1. a procedure, that is, a finite set (or sequence) of statements (or rules, or instructions), such that each statement is:
 > 1. composed of a finite number of symbols (or marks) from a finite alphabet

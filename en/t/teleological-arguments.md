@@ -30,14 +30,11 @@ Design arguments are routinely classed as *analogical* arguments—various paral
 
 > *Schema 1*:
 >
->
 > 1. Entity *e* within nature (or the cosmos, or nature itself) is *like* specified human artifact *a* (e.g., a machine) in relevant respects *R*.
 > 1. *a* has *R* precisely *because* it is a product of deliberate design by intelligent human agency.
 > 1. *Like* effects typically have *like* causes (or *like* explanations, *like* existence requirements, etc.)
 >
->
 > Therefore
->
 >
 > 1. It is (highly) probable that *e* has *R* precisely because it too is a product of deliberate design by intelligent, relevantly human-*like* agency.
 
@@ -69,13 +66,10 @@ That allows specification of a second design inference pattern:
 
 > *Schema 2*:
 >
->
 > 1. Some things in nature (or nature itself, the cosmos) are design-like (exhibit a cognition-resonating, intention-shaped character *R*)
 > 1. Design-like properties (*R*) are not producible by (unguided) natural means—i.e., any phenomenon exhibiting such *R*s must be a product of intentional design.
 >
->
 > Therefore
->
 >
 > 1. Some things in nature (or nature itself, the cosmos) are products of intentional design, which in turn requires agency of some type.
 
@@ -143,14 +137,11 @@ A general schema deployed in the current case would give us the following:
 
 > *Schema 3*:
 >
->
 > 1. Some things in nature (or nature itself, the cosmos) exhibit exquisite complexity, delicate adjustment of means to ends (and other relevant *R* characteristics).
 > 1. The hypothesis that those characteristics are products of deliberate, intentional design (Design Hypothesis) would adequately explain them.
 > 1. In fact, the hypothesis that those characteristics are products of deliberate, intentional design (Design Hypothesis) is the best available overall explanation of them.
 >
->
 > Therefore (probably)
->
 >
 > 1. Some things in nature (or nature itself, the cosmos) are products of deliberate, intentional design (i.e., the Design Hypothesis is likely true).
 
@@ -164,13 +155,10 @@ One key underlying structure in this context is typically traced to Peirce’s n
 
 > *Schema 3:*
 >
->
 > * The surprising fact, *C*, is observed.
 > * But if *A* were true, *C* would be a matter of course.
 >
->
 > Hence,
->
 >
 > * There is reason to suspect that *A* is true.
 

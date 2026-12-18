@@ -52,7 +52,6 @@ In the course of his argument, Boethius makes it quite clear what sort of entity
 
 > A universal must be common to several particulars
 >
->
 > 1. in its entirety, and not only in part
 > 1. simultaneously, and not in a temporal succession, and
 > 1. it should constitute the substance of its particulars.[^note-7]
@@ -117,14 +116,12 @@ Another major issue connected to the doctrine of divine ideas, as should also be
 
 > **The Augustinian Argument for Illumination**.
 >
->
 > 1. I can come to know from experience only something that can be found in experience [self-evident]
 > 1. Absolute unity cannot be found in experience [assumed]
 > 1. Therefore, I cannot come to know absolute unity from experience. [1,2]
 > 1. Whatever I know, but I cannot come to know from experience, I came to know from a source that is not in this world of experiences. [self-evident]
 > 1. I know absolute unity. [assumed]
 > 1. Therefore, I came to know absolute unity from a source that is not in this world of experiences. [3,4,5]
->
 >
 > *Proof of 2*. Whatever can be found in experience is some material being, extended in space, and so it has to have a multitude of spatially distinct parts. Therefore, it is many in respect of those parts. But what is many in some respect is not one in that respect, and what is not one in some respect is not absolutely one. Therefore, nothing can be found in experience that is absolutely one, that is, nothing in experience is an absolute unity.
 >
@@ -137,7 +134,6 @@ It is important to notice here that this argument (crucially) assumes that the i
 On the basis of these and similar considerations, therefore, one may construct a rather plausible Aristotelian counterargument, which is designed to show that we need not necessarily gain our concept of absolute unity from a supernatural source, for it is possible for us to obtain it from experience by means of the active intellect. Of course, similar considerations should apply to other concepts as well.
 
 > **An Aristotelian-Thomistic counterargument from abstraction**.
->
 >
 > 1. I know from experience everything whose concept my active intellect is able to abstract from experience. [self-evident]
 > 1. But my active intellect is able to abstract from experience the concept of unity, since we all experience each singular thing as being one, distinct from another. [self-evident, common experience][^note-19]

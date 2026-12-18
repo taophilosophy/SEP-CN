@@ -36,13 +36,11 @@ Instead of focusing on repeated co-ordination problems, Lewis just focussed on r
 
 > A regularity $R$ in the behaviour of members of a population $P$ when they are agents in a recurrent situation $S$ is a *convention* if and only if it is true that, and it is common knowledge in $P$ that, in almost any instance of $S$ among members of $P$,
 >
->
 > 1. almost everyone conforms to $R$;
 > 1. almost everyone expects everyone else to conform to $R$;
 > 1. almost everyone has approximately the same preferences regarding all possible combinations of actions;
 > 1. almost everyone prefers that any member conform to $R$, on condition that almost everyone conform to $R$;
 > 1. almost everyone would prefer that any member conform to $R'$, on condition that almost everyone conform to $R'$,
->
 >
 > where $R'$ is some possible regularity in the behaviour of members of $P$ in $S$, such that almost no one in almost any instance of $S$ among members of $P$ could conform to both $R'$ and to $R$. (Lewis 1969: 78)
 

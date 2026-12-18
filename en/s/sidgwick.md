@@ -334,7 +334,6 @@ Whether Sidgwick’s memory was entirely accurate is uncertain. In a letter actu
 >
 > I reply; I find
 >
->
 > 1. in me an inherited predisposition to this faith.
 > 1. In human history the belief is that of the best part of mankind: it has nearly, though not quite, the authority of a belief of Common Sense. (quoted in Schultz 2004: 441)[^schultz-2004].
 

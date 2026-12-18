@@ -194,7 +194,6 @@ First, it is interesting how the Nazis themselves classified Mally’s philosoph
 > 1. National Socialist philosophers;
 > 1. Positive junior scholars (*Nachwuchskräfte*).
 >
->
 > (Korotin 2007: 8)[^korotin-2007]
 
 Mally was ranked in group 2 and thus categorized as “liberal”, which here meant “neither national socialist nor system dependent” according to Korotin (2007: 8)[^korotin-2007]. The term ‘liberal’ was used by the Nazis for German nationalists who were not considered to be National Socialists.

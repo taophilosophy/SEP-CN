@@ -108,12 +108,10 @@ Next up is the conditional stroke. In *Begriffsschrift* Frege explains the condi
 
 > If $A$ and $B$ denote judgeable contents (§2), then there are the following four possibilities:
 >
->
 > 1. $A$ is affirmed and $B$ is affirmed;
 > 1. $A$ is affirmed and $B$ is denied;
 > 1. $A$ is denied and $B$ is affirmed;
 > 1. $A$ is denied and $B$ is denied.
->
 >
 > ![judgement conditional term B term A.](../assets/frege-logic/sec2-1-A.svg)
 >
@@ -891,10 +889,8 @@ The final primitive notation of the logic of *Grundgesetze* is the *backslash*. 
 >
 > with the specification to distinguish two cases:
 >
->
 > 1. if, for the argument, there is an object $\Delta$ such that $ἐ(\Delta = \varepsilon)$ is the argument, then the value of the function $\backslash\xi$ is to be $\Delta$ itself.
 > 1. if, for the argument, there is no object $\Delta$ such that $ἐ(\Delta = \varepsilon)$ is the argument, then the argument itself is to be the value of the function $\backslash\xi$.
->
 >
 > (1893/1903: §11)
 

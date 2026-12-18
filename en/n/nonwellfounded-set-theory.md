@@ -492,7 +492,6 @@ Up until now, we have said what bisimulation is, but we did not describe its rel
 
 > **Theorem** Assume *AFA*. Let *G* be a graph, let *x* and *y* be nodes of *G*, and let *d* be the decoration of *G*. Then the following are equivalent:
 >
->
 > 1. *d*(*x*) = *d*(*y*).
 > 1. There is a bisimulation relating *x* and *y*.
 

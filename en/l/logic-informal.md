@@ -249,12 +249,9 @@ Different systems of IL may standardize arguments in different ways. In its simp
 
 > EXAMPLE 6:
 >
->
 > * The weather report indicates heavy rain this afternoon, so you should take an umbrella to work.
 >
->
 > EXAMPLE 6 STANDARDIZED:
->
 >
 > * *Premise*: The weather report indicates heavy rain this afternoon.
 > * *Conclusion*: You should take an umbrella to work.
@@ -506,7 +503,6 @@ The most common approach to argument schemes combines a pattern of argument with
 > 1. Is A someone who can be trusted?
 > 1. Is T consistent with what other experts assert?
 > 1. Is A’s assertion of T based on evidence?
->
 >
 
 Prakken 2010b understands argument schemes as inference rules. On this account, some critical questions ensuring the truth of an argument’s premises, others ensuring that the context of the inference is appropriate. Another approach to schemes builds the answers to critical questions into a ‘full’ definition of the scheme, treating them as required premises in convincing instances of the scheme. Taking this approach, the scheme *Argument from Authority* can be defined as follows.

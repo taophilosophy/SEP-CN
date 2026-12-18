@@ -174,7 +174,6 @@ In his 2004 (p. 18), Mark van Atten says that
 
 > … [i]ntuitionistically, there are four [“possibilities for a proposition with respect to truth”]:
 >
->
 > 1. $p$ has been experienced as true
 > 1. $p$ has been experienced as false
 > 1. Neither 1 nor 2 has occurred yet, but we know a procedure to decide $p$ (i.e., a procedure that will prove $p$ or prove $\neg p)$

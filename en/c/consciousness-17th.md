@@ -238,7 +238,6 @@ Many of the crucial phrases are ambiguous here, but as a first attempt, we might
 
 > A mind has a conscious thought of *P* iff
 >
->
 > 1. the mind has an idea that represents its body being affected by *P*; and
 > 1. the mind has a second idea representing the first to itself.
 

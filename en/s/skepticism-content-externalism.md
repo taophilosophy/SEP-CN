@@ -160,18 +160,14 @@ In non-skeptical contexts the standard solution to this problem is roughly to sa
 
 > Suppose that in the actual world $w_1$, at a given time $t$,
 >
->
 > * speaker $A$ uses a sentence $S$ to express content $p$, on the basis of $A$’s sensory evidence $E,$
 > * the negation of $S$ is true in $w_1$, and
 > * speaker A lacks sufficient evidence to judge responsibly that the negation of $S$ is true in $w_1$.
 >
->
 > Then it is “epistemically possible<sub>K</sub>” that $p$ for speaker $A$ with sensory evidence $E$ at time $t$ if and only if there exists a counterfactual possible world $w_2$ in which
->
 >
 > 1. There exists an epistemic counterpart $A^*$ of $A$ whose sensory evidence $E$ and linguistic behavior up to and including time $t$ are the same as $A$’s,
 > 1. $A^*$’s utterances of sentence $S$ express a true content $q$.
->
 >
 > (The subscript “K” in “epistemically possible<sub>K</sub>” refers to Kripke, who first sketched this analysis in Kripke 1980 [103–104]. For applications of the same sort of analysis, see Block & Stalnaker 1999: 6–7; Putnam 1990: 62; and Yablo 2008: 185–188.)[^block-1999][^kripke-1980][^putnam-1990][^yablo-2008]
 

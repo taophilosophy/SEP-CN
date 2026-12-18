@@ -206,7 +206,6 @@ Peano arithmetic $\mathbf{PA}$ comes from Heyting arithmetic $\mathbf{HA}$ by ad
 
 > **Burr’s Theorem:**
 >
->
 > * Every arithmetical formula is provably equivalent in $\mathbf{HA}$ to a formula in one of the classes $\Phi_n.$
 > * Every formula in $\Phi_n$ is provably equivalent in $\mathbf{PA}$ to a formula in $\Pi_n,$ and conversely.
 > * Every formula in $\Psi_n$ is provably equivalent in $\mathbf{PA}$ to a formula in $\Sigma_n,$ and conversely.
@@ -410,7 +409,6 @@ Without claiming that number-realizability coincides with intuitionistic arithme
 
 > **Troelstra’s Characterization Theorem (for number-realizability over $\mathbf{HA}$) [1973]**
 > If $A$ is a closed formula of the language $L(\mathbf{HA}),$ then:
->
 >
 > 1. $\mathbf{HA}$ + ECT $\vdash$ $(A \leftrightarrow \exists y (y \mathrel{\mathrm{re}} A)).$
 > 1. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \mathrel{\mathrm{re}} A).$

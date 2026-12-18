@@ -830,6 +830,13 @@ fn is_list_line(line: &str) -> bool {
     LIST_ITEM_RE.is_match(quote_stripped(line))
 }
 
+/// 空行判定（含引块空行 `>`）：引块里的 `>` 空行与裸空行同义。
+/// 列表前后已有空行时不再插裸空行；否则 `>` 被当正文行、再经 blockquote_blanks
+/// 提升，形成双 `>`（B3.1 9 件假差、normalize 不幂等）。
+fn is_blankish(line: &str) -> bool {
+    line.trim().is_empty() || quote_stripped(line).trim().is_empty()
+}
+
 fn is_list_continuation(line: &str) -> bool {
     let rest = quote_stripped(line);
     !rest.trim().is_empty() && rest.starts_with("  ")
@@ -844,14 +851,14 @@ fn normalize_list_blanks(lines: Vec<String>, fences: &[bool]) -> Vec<String> {
             i += 1;
             continue;
         }
-        if out.last().is_some_and(|l| !l.trim().is_empty() && !is_list_line(l)) {
+        if out.last().is_some_and(|l| !is_blankish(l) && !is_list_line(l)) {
             out.push(String::new());
         }
         while i < lines.len() && !fences[i] && (is_list_line(&lines[i]) || is_list_continuation(&lines[i])) {
             out.push(lines[i].clone());
             i += 1;
         }
-        if i < lines.len() && !lines[i].trim().is_empty() && !is_list_line(&lines[i]) {
+        if i < lines.len() && !is_blankish(&lines[i]) && !is_list_line(&lines[i]) {
             out.push(String::new());
         }
     }
@@ -1245,6 +1252,22 @@ mod tests {
     fn www_and_email_become_autolinks() {
         let out = normalize_markdown("see www.example.org and a@b.org");
         assert_eq!(out, "see <www.example.org> and <a@b.org>");
+    }
+
+    #[test]
+    fn quote_blank_adjacent_to_list_is_idempotent() {
+        // B3.1 9 件残差（sellars、ibn-gabirol 等）：`>` 空行紧邻列表时不得再插空行。
+        for src in [
+            "# T\n\n> a\n>\n> 1. b\n",
+            "# T\n\n> a\n>\n>\n> 1. b\n",
+            "# T\n\n> (God)\n>\n> 1. a\n>\n> (Earth)\n",
+        ] {
+            assert_eq!(
+                normalize_markdown(src).trim_end(),
+                src.trim_end(),
+                "src={src:?}"
+            );
+        }
     }
 
     #[test]

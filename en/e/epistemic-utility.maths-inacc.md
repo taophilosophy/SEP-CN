@@ -26,12 +26,10 @@ Then the Expectation Theorem for the Lockean Thesis follows from this lemma:
 
 > **Expectation Lemma for the Lockean Thesis**. Suppose $P$ is a probability function on $\mathcal{F}$, $X$ is a proposition in $\mathcal{X}$, and $0 \mathbin{<} R, W$. Then:
 >
->
 > 1. If $P(X) \mathbin{>} \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) \mathbin{>} 0$.
 > 1. If $P(X) = \frac{W}{R+W}$, then $P(X) \times R + P(\neg X) \times (-W) = 0$.
 >
 > **Dominance Theorem for Almost Lockean Completeness**. Suppose $\mathbf{B}$ is a belief set and $0 \leq t \leq 1$ is a threshold. Then the following are equivalent:
->
 >
 > 1. Relative to any Jamesian epistemic utility function with uniform ratio $t$, $\mathbf{B}$ is not strictly dominated;
 > 1. $\mathbf{B}$ satisfies Almost Lockean Completeness with threshold $t$.
@@ -74,7 +72,6 @@ The Dominance Theorem for Probabilism and the Chance Dominance Theorem for the G
 
 > **Dominance Lemma for Convex Hulls**. Suppose $EU$ is continuous and strictly proper. And suppose $\mathcal{X} \subseteq \mathcal{P}$. Then:
 >
->
 > 1. For every $C$ that is not in in $\mathrm{cl}(\mathcal{X}^+)$, there is $C^*$ in $\mathrm{cl}(\mathcal{X}^+)$ such that, for all $P$ in $\mathcal{X}$, $$ \sum_{w \in \mathcal{W}} P(w)EU(C, w) \mathbin{<} \sum_{w \in \mathcal{W}} P(w)EU(C^*, w) $$
 > 1. For every $C$ in $\mathrm{cl}(\mathcal{X}^+)$ and any $C^* \neq C$ there is $P$ in $\mathcal{X}$ such that, $$ \sum_{w \in \mathcal{W}} P(w)EU(C^*, w) \mathbin{<} \sum_{w \in \mathcal{W}} P(w)EU(C, w) $$
 
@@ -107,7 +104,6 @@ Then:
 1. An updating rule $R$ is a *conditionalizing rule for prior credence function $C$ and evidential situation $\mathcal{E}$* if, for every world $w$, if $C(\mathcal{E}(w)) \mathbin{<} 0$, then $R_w(-) = C(- \mid \mathcal{E}(w))$.
 
 > **Expectation Theorem for Partitional Plan Conditionalization**. Suppose $EU$ is strictly proper, $\mathcal{E}$ is a factive and partitional evidential situation, and $C$ is a probabilistic credence function. Then:
->
 >
 > 1. For any updating rules $R, R'$, if $R$ and $R'$ are both conditionalizing rules for $C$ and $\mathcal{E}$, $$ \sum_{w \in \mathcal{W}} C(w)EU(R_w, w) = \sum_{w \in \mathcal{W}} C(w)EU({R'}_w, w) $$
 > 1. For any available updating rules $R, R'$, if $R$ is a conditionalizing rule for $C$ and $\mathcal{E}$, but $R'$ is not, then $$ \sum_{w \in \mathcal{W}} C(w)EU(R'_w, w) \mathbin{<} \sum_{w \in \mathcal{W}} C(w)EU(R'_w, w) $$

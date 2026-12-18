@@ -186,14 +186,11 @@ Young and Kant are concerned with genius, specifically, but if we extend their r
 
 > *The imitation argument*
 >
->
 > 1. All learning is a form of imitation.
 > 1. Imitating someone or something is incompatible with being creative.
 > 1. So, one cannot learn to be creative.
 >
->
 > *The rules argument*
->
 >
 > 1. All learning consists in the following of rules.
 > 1. Following rules is incompatible with being creative.
@@ -411,10 +408,8 @@ First, researchers have developed methods for using subjective report, where sub
 
 > Each of the three words in (a) and (b) below can form a compound word or two-word phrase with the solution word. The solution word can come before or after any of the problem words.
 >
->
 > 1. french, car, shoe
 > 1. boot, summer, ground[^note-1]
->
 >
 > (Bowden et al. 2005: 324)[^bowden-2005]
 

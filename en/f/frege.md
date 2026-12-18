@@ -258,7 +258,6 @@ More generally, if given a series of facts of the form $aRb$, $bRc$, $cRd$, and 
 
 > $x$ *precedes* $y$ iff there is a concept $F$ and an object $z$ such that:
 >
->
 > * $z$ falls under $F$,
 > * $y$ is the (cardinal) number of the concept $F$, and
 > * $x$ is the (cardinal) number of the concept *object falling under* $F$ *other than* $z$

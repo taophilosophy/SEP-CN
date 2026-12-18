@@ -258,11 +258,9 @@ The U.K. Data Archive (2011 [Other Internet Resources]) provides guidance on con
 
 > When research involves obtaining data from people, researchers are expected to maintain high ethical standards such as those recommended by professional bodies, institutions and funding organisations, both during research and when sharing data. Research data — even sensitive and confidential data — can be shared ethically and legally if researchers pay attention, from the beginning of research, to three important aspects:
 >
->
 > * when gaining informed consent, include provision for data sharing
 > * where needed, protect people’s identities by anonymising data
 > * consider controlling access to data
->
 >
 > These measures should be considered jointly. The same measures form part of good research practice and data management, even if data sharing is not envisioned. Data collected from and about people may hold personal, sensitive or confidential information. This does not mean that all data obtained by research with participants are personal or confidential. (p. 23)
 

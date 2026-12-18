@@ -138,7 +138,6 @@ The theses are presented in “Under Heaven” as follows:
 
 > Hui Shi had many directions (*fang*, also “methods”). His books filled five carts; his *dao* (way) was contrary; his sayings did not hit the mark. Intending to tabulate things, he said:
 >
->
 > 1. The ultimately great has no outside, call it the Great One. The ultimately small has no inside, call it the Small One.
 > 1. The dimensionless cannot be accumulated, its size is a thousand miles.
 > 1. Heaven is as low as earth, mountains are level with marshes.
@@ -149,7 +148,6 @@ The theses are presented in “Under Heaven” as follows:
 > 1. Linked rings can be disconnected.
 > 1. I know the center of the world. It is north of Yan [the northernmost state] and south of Yue [the southernmost].
 > 1. Universally care for the myriad things. Heaven and earth are one unit.
->
 >
 > Hui Shi took these to be of great significance. He displayed them to the world to let the disputers know of them, and the disputers of the world enjoyed them with him.
 

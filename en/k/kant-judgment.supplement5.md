@@ -32,15 +32,12 @@ The transcendental doctrine of the power of judgment consists of two parts: (1) 
 
 > *Table of Categories*
 >
->
 > 1. Categories of Quantity: Unity, Plurality, Totality
 > 1. Categories of Quality: Reality, Negation, Limitation
 > 1. Categories of Relation: Inherence and Subsistence (substantia et accidens), Causality and Dependence (cause and effect), community (reciprocity between agent and patient)
 > 1. Categories of Modality: Possibility--Impossibility, Existence--Non-existence, Necessity--Contingency (CPR A80/B106)
 >
->
 > *System of Principles*
->
 >
 > 1. Axioms of Intuition
 > 1. Anticipations of Perception

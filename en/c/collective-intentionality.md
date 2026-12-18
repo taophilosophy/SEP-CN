@@ -99,7 +99,6 @@ What do the agents *A* and *B* have to intend for their intention to go for a wa
 
 > We intend to *J* if and only if
 >
->
 > 1. (a) I intend that we *J* and (b) you intend that we *J*.
 > 1. I intend that we *J* in accordance with and because of 1a, 1b, and meshing subplans of 1a and 1b; you intend that we *J* in accordance with and because of 1a, 1b, and meshing subplans of 1a and 1b.
 > 1. 1 and 2 are common knowledge between us. (Bratman 1999: 121)[^bratman-1999]
@@ -138,10 +137,8 @@ The description of this strand of the debate sidesteps the fact that it is not e
 
 > (*JI*) Agents *A*₁, …, *A*<sub>*i*</sub>, …, *A*<sub>*m*</sub> have the *joint intention to perform a joint action* *X* if and only if
 >
->
 > 1. these agents have the we-intention (or are disposed to form the we-intention) to perform *X*; and
 > 1. there is a mutual belief among them to the effect that (a).
->
 >
 > In the case of joint intention the conatively used ‘We will do *X*’ is true of each participant *A*<sub>*i*</sub>. (Tuomela 2005: 342)[^tuomela-2005]
 

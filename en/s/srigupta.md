@@ -137,13 +137,10 @@ The *Real-or-Unreal Dilemma* and the *Distinct-or-Identical Dilemma* jointly yie
 
 > Realist Views about Representations:
 >
->
 > 1. Consciousness is non-distinct from real representations.
 > 1. Consciousness is distinct from real representations.
 >
->
 > Antirealist Views about Representations:
->
 >
 > 1. Consciousness is non-distinct from unreal representations.
 > 1. Consciousness is distinct from unreal representations.

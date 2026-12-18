@@ -138,14 +138,11 @@ The reasoning in these types of derivations can be displayed schematically like 
 
 > For a particular idealized physical interaction, if:
 >
->
 > * certain conservation principles are true, such as the principle of conservation of energy and the principle of conservation of momentum,
 > * the two principles at the core of special relativity are true, i.e., the principle of relativity and the light principle, and
 > * a body, treated as an un-analyzed whole, absorbs or emits an amount of energy $E_o$ as measured in its rest frame,
 >
->
 > then:
->
 >
 > * its mass increases or decreases by an amount $E_o /c^2$.
 

@@ -563,7 +563,6 @@ Given a revision rule $\delta_{D,M}$, we can generalize the notion of a *revisio
 
 > **Definition 5.1.**
 >
->
 > * A sentence $B$ is *valid on the definition* $D$ *in the ground model* $M$ *in the system* $\mathbf{S}^*$ (notation $M \vDash_{*,D} B)$ iff $B$ is stably true relative to each revision sequence for the revision rule $\delta_{D,M}$.
 > * A sentence $B$ is *valid on the definition* $D$ *in the ground model* $M$ *in the system* $\mathbf{S}^{\#}$ (notation $M \vDash_{\#,D} B)$ iff $B$ is *nearly* stably true relative to each revision sequence for the revision rule $\delta_{D,M}$.
 > * A sentence $B$ is *valid on the definition* $D$ *in the system* $\mathbf{S}^*$ (notation $\vDash_{*,D} B)$ iff for all classical ground models $M$, we have $M \vDash_{*,D} B$.

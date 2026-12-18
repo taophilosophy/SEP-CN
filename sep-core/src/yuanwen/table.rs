@@ -79,6 +79,21 @@ pub fn split_tables(html: &str) -> Vec<(bool, String)> {
 /// 展开当前词条 local.js 宏；字面 `$`（如货币 `$100,000`、紧邻 `\(…\)` 的 `$`）
 /// 不能留在原始 HTML 文本里被 MathJax 当作定界符——独立字面量转 `&#36;`，
 /// 紧邻行内数学的与数学合为一个 `$…\$…$`（旧盘面 `$\$5$` 形态）。
+/// 数学体内未转义的 `$` 加反斜杠（`\$` 保持）：`\($1\)`→`$\$1$`，
+/// 否则 `$…$` 在第一个内层 `$` 处提前闭合（formal-epistemology 判例）。
+fn escape_inner_dollars(s: &str) -> String {
+    let mut out = String::with_capacity(s.len() + 4);
+    let mut prev = '\0';
+    for c in s.chars() {
+        if c == '$' && prev != '\\' {
+            out.push('\\');
+        }
+        out.push(c);
+        prev = c;
+    }
+    out
+}
+
 fn sanitize_table_math(seg: &str) -> String {
     let b = seg.as_bytes();
     let mut out = String::with_capacity(seg.len() + 16);
@@ -104,7 +119,7 @@ fn sanitize_table_math(seg: &str) -> String {
                     let inner = super::macros::expand_active(&seg[i + 2..j]);
                     let (open, shut) = if b[i + 1] == b'(' { ("$", "$") } else { ("$$", "$$") };
                     out.push_str(open);
-                    out.push_str(&inner);
+                    out.push_str(&escape_inner_dollars(&inner));
                     out.push_str(shut);
                     i = j + 2;
                     continue;

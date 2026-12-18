@@ -48,12 +48,9 @@ Here is a schematic summary of current theories about the nature of the represen
 
 > *Explanation target:*
 >
->
 > * Why do people make the inferences they do?
 >
->
 > *Explanatory pattern:*
->
 >
 > * People have mental representations similar to sentences in predicate logic.
 > * People have deductive and inductive procedures that operate on those sentences.
@@ -67,12 +64,9 @@ Much of human knowledge is naturally described in terms of rules of the form IF 
 
 > *Explanation target:*
 >
->
 > * Why do people have a particular kind of intelligent behavior?
 >
->
 > *Explanatory pattern:*
->
 >
 > * People have mental rules.
 > * People have procedures for using these rules to search a space of possible solutions, and procedures for generating new rules.
@@ -86,12 +80,9 @@ Concepts, which partly correspond to the words in spoken and written language, a
 
 > *Explanatory target:*
 >
->
 > * Why do people have a particular kind of intelligent behavior?
 >
->
 > *Explanation pattern:*
->
 >
 > * People have a set of concepts, organized via kind and part hierarchies and other associations.
 > * People have a set of procedures for concept application, including spreading activation, matching, and inheritance.
@@ -106,12 +97,9 @@ Analogies play an important role in human thinking, in areas as diverse as probl
 
 > *Explanation target:*
 >
->
 > * Why do people have a particular kind of intelligent behavior?
 >
->
 > *Explanatory pattern:*
->
 >
 > * People have verbal and visual representations of situations that can be used as cases or analogs.
 > * People have processes of retrieval, mapping, and adaptation that operate on those analogs.
@@ -125,12 +113,9 @@ Visual and other kinds of images play an important role in human thinking. Picto
 
 > *Explanation target:*
 >
->
 > * Why do people have a particular kind of intelligent behavior?
 >
->
 > *Explanatory pattern:*
->
 >
 > * People have visual images of situations.
 > * People have processes such as scanning and rotation that operate on those images.
@@ -144,12 +129,9 @@ Connectionist networks consisting of simple nodes and links are very useful for 
 
 > *Explanation target:*
 >
->
 > * Why do people have a particular kind of intelligent behavior?
 >
->
 > *Explanatory pattern:*
->
 >
 > * People have representations that involve simple processing units linked to each other by excitatory and inhibitory connections.
 > * People have processes that spread activation between the units via their connections, as well as processes for modifying the connections.
@@ -163,12 +145,9 @@ Theoretical neuroscience is the attempt to develop mathematical and computationa
 
 > *Explanation target:*
 >
->
 > * How does the brain carry out functions such as cognitive tasks?
 >
->
 > *Explanatory pattern:*
->
 >
 > * The brain has neurons organized by synaptic connections into populations and brain areas.
 > * The neural populations have spiking patterns that are transformed via sensory inputs and the spiking patterns of other neural populations.
@@ -182,12 +161,9 @@ Bayesian models are prominent in cognitive science, with applications to such ps
 
 > *Explanation target:*
 >
->
 > * How does the mind carry out functions such as inference?
 >
->
 > *Explanatory pattern:*
->
 >
 > * The mind has representations for statistical correlations and conditional probabilities.
 > * The mind has the capacity for probabilistic computations such as applications of Bayes’ theorem.
@@ -201,12 +177,9 @@ Artificial intelligence has been a central part of cognitive since the 1950s, an
 
 > *Explanation target:*
 >
->
 > * How does the brain carry out functions such as cognitive tasks?
 >
->
 > *Explanatory pattern:*
->
 >
 > * The brain has large numbers of neurons organized into 6–20 layers.
 > * The brain has powerful mechanisms for learning from examples and for learning actions that are reinforced by their successes.
@@ -222,12 +195,9 @@ The explanatory schema for active inference is:
 
 > *Explanation target:*
 >
->
 > * How does the brain function to support perception and action?
 >
->
 > *Explanatory pattern:*
->
 >
 > * The brain is a prediction engine that uses probabilistic models to anticipate perceptions and the results of actions.
 > * To reduce prediction error, the brain uses Bayesian updating to change its models and uses actions to change its environment, e.g. by moving.

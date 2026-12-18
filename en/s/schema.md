@@ -115,9 +115,7 @@ Schemas have also played a prominent role in semantics. Tarski held that an inst
 
 > The general scheme of this kind of sentence can be depicted in the following way:
 >
->
 > * (2) $x$ is a true sentence if and only if $p$.
->
 >
 > In order to obtain concrete definitions we substitute in the place of the symbol ‘$p$’ in this scheme any sentence, and in the place of ‘$x$’ any individual name of this sentence. (Tarski 1933/1983: 155–6)[^tarski-1933][^tarski-1983]
 

@@ -119,10 +119,8 @@ Grice offers a revised version of his 1957 account of utterers meaning. He notes
 
 > [in] the earlier (1957) account I took the view that the M-intended effect is, in the case of indicatives-type utterance, that the hearer should *believe* something, and, in the case of imperative-type utterances, that the hearer should *do* something. I wish for present purposes to make two changes here.
 >
->
 > 1. I wish to represent the M-intended effect of imperative-type utterances as being that the hearer should *intend* to do something (with, of course, the ulterior intention on the part of the utter that the hearer go on to do the act in question).
 > 1. I wish to regard the M-intended effect common to indicative-type utterances as being, not that the hearer should believe something (though there will frequently be an ulterior intention to that effect), but the hearer should *think that the utterer believes* something.
->
 >
 > (1968, 230).
 
@@ -142,7 +140,6 @@ Grice captures the role of moods in specifying meaning by introducing a special 
 More than two operators are required to handle the full range of things utterers mean, but a complete list is not necessary to formulate the revised account of meaning. The account can be stated as follows. Given a function from psychological states onto mood operators, if *ψ* is a psychological state and $*_{\psi}$ the associated mood operator,
 
 > $U$ means that $*_{\psi}(p)$ by uttering $x$ if and only if, for some $A$, $U$ utters $x$ M-intending
->
 >
 > 1. that $A$ should think $U$ to *ψ* that $p$; and (in some cases only), depending on $*_{\psi}$,
 > 1. that $A$ should via fulfillment of (i), himself *ψ* that $p$.

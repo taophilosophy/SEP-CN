@@ -60,7 +60,6 @@ Like Leitgeb and Pettigrew, D’Agostino and Sinigaglia (2010) offer a set of co
 
 > **Difference and Order Sensitivity** Every legitimate measure of inaccuracy is *difference and order sensitive*. That is:
 >
->
 > 1. Difference Sensitivity: For any credence function $C$ and any world $w$, $$\mathfrak{I}(C, w) = \sum_{X \in \mathcal{F}} f(|V_w(X) - C(X)|)$$
 > 1. Order Sensitivity: If
 > 1. $C$ and $C'$ are both credence functions defined on an agenda $\mathcal{F}$;

@@ -367,7 +367,6 @@ This definition relies upon the notion of an *intervention variable* (for *X* wi
 
 > *I* is an intervention variable for *X* with respect to *Y*, relative to $\mathbf{V}$, iff:
 >
->
 > 1. *I* influences *X*;
 > 1. there are values of *I* such that, when *I* takes on those values, *X*’s value does not change when any of the other variables in $\mathbf{V}$ which influence *X* change their values; instead, the value of *X* is determined by the value of *I* alone;
 > 1. every directed path of influence leading from *I* to *Y* travels through *X*—that is, if there’s some collection of variables $Z_1, Z_2, \dots, Z_N \in \mathbf{V}$ such that $I$ directly influences $Z_1$, $Z_1$ directly influences $Z_2$, $\dots$, and $Z_N $ directly influences $Y$, then $X = Z_i$, for some $i \in \{ 1, 2, \dots, N \}$

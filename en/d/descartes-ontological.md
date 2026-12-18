@@ -28,7 +28,6 @@ Although Descartes maintains that God’s existence is ultimately known through 
 
 > **Version A**:
 >
->
 > 1. Whatever I clearly and distinctly perceive to be contained in the idea of something is true of that thing.
 > 1. I clearly and distinctly perceive that necessary existence is contained in the idea of God.
 > 1. Therefore, God exists.
@@ -40,7 +39,6 @@ When presenting this version of the argument in the First Replies, Descartes set
 Descartes sometimes uses traditional arguments as heuristic devices, not merely to appease a scholastically trained audience but to help induce clear and distinct perceptions. This is evident for example in the version of the ontological argument standardly associated with his name:
 
 > **Version B**:
->
 >
 > 1. I have an idea of supremely perfect being, i.e. a being having all perfections.
 > 1. Necessary existence is a perfection.

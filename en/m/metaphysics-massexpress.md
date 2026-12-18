@@ -30,7 +30,6 @@ But if the world is a world of things, what are they in general? What things, in
 
 > (*Thinghood*) *x* is a *thing* or *object* if and only if:
 >
->
 > 1. *x* falls under some *F*, and *F* is singular. [Furthermore, the plural “the *F*s” is well-formed and does not refer to kinds (e.g., in ‘the wines of France’).]
 > 1. *x* can be unqualifiedly counted as *one*. [i.e., *x* can take ‘one’ as an unqualified numerical determiner, without recourse to measurement, ‘packaging’, or partitive phrases (e.g., ‘one dog’, versus ‘one gallon of water’ or ‘one water molecule’).] (See Laycock 2006, chapter 2)
 > 1. *x* is concrete (i.e., *x* is not a universal, property, relation, or abstract entity).

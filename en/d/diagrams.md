@@ -275,7 +275,6 @@ Euclid’s proof is:
 
 > ![A triangle ABC with the segment BC extending to point D and a line BF that intersects segment AC](../assets/diagrams/euclid-a.png)
 >
->
 > * Let ABC be a triangle, and let one side of it BC be produced to D;
 > * I say that the angle ACD is greater than the interior and opposite angle BAC.
 > * Let AC be bisected at E [I, 10], and let BE be joined and produced in a straight line to F;
@@ -404,7 +403,6 @@ Perhaps the most simple example of this is due to Lemon and Pratt (see e.g., 199
 To understand the ramifications of this, consider the following problem:
 
 > **Example 4**. Using Euler Circles, represent the following premises:
->
 >
 > * $A \cap B \cap C \ne \varnothing$
 > * $B \cap C \cap D \ne \varnothing$

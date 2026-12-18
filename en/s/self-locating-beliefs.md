@@ -56,7 +56,6 @@ We can summarize the Simple Picture as follows:
 
 > The Simple Picture:
 >
->
 > 1. Belief is a binary relation between believers and objects of belief.
 > 1. The objects of belief are traditional propositions.
 

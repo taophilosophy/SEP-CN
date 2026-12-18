@@ -276,10 +276,8 @@ Lande, Arnold, and Wade, all at University of Chicago, found that evolution by s
 
 > across an entire metapopulation, $\textrm{CovTotal}(z, w[z])$, can be partitioned into two components (Price 1972)[^price-1972]:
 >
->
 > 1. average individual selection within populations, $\textrm{CovIndividual}(z,w[z]) = \Sigma j\textrm{Cov}j(z, w[z])/T$; and
 > 1. group selection among populations, $\textrm{CovGroup}(Z, W[Z])$.
->
 >
 > This simple partitioning gave us a method for empirically comparing the relative strengths of individual and group selection. (Wade 2016: 88)[^wade-2016][^wade-2016-2]
 

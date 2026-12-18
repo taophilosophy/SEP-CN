@@ -124,11 +124,9 @@ According to the Transmission View, testimonial knowledge can only be transmitte
 
 > **TV-S**: For every speaker, *A*, and hearer, *B*, if
 >
->
 > 1. *A* knows that *p*,
 > 1. *B* comes to believe that *p* on the basis of *A*’s testimony and
 > 1. *B* has no undefeated defeaters for believing that *p*, then *B* comes to know that *p* too.
->
 >
 > (See Austin 1946 [1979]; Welbourne 1979, 1981, 1986, 1994; Evans 1982; E. Fricker 1987; Coady 1992; McDowell 1994; Adler 1996, 2002; Owens 2000, 2006; Burge 1993; Williamson 1996, 2000; and Audi 1997)[^adler-1996][^adler-2002][^audi-1997][^austin-1946][^burge-1993][^coady-1992][^evans-1982][^fricker-1987][^mcdowell-1994][^owens-2000][^owens-2006][^welbourne-1979][^welbourne-1981][^welbourne-1986][^welbourne-1994][^williamson-1996][^williamson-2000].
 >
@@ -215,7 +213,6 @@ In order to get a handle on this view, there are two things that need unpacking 
 First, proponents of the Assurance View maintain that the speech act of *telling* is key to understanding the relationship that a speaker has with their audience. This is because when a speaker *tells* their audience that *p* is true, she is doing much more than merely uttering *p*. Rather, she is inviting her audience to trust her that *p* is true; that is, she is assuring, or guaranteeing her audience that *p* is the case. More specifically, in order for a hearer to acquire testimonial justification, the speaker must tell them that *p* is true, where telling is understood along the following lines:
 
 > Telling: *S* tells *A* that *p* iff
->
 >
 > 1. *A* recognizes that *S*, in asserting that *p*, intends:
 > 1. that *A* gain access to an epistemic reason to believe that *p*,

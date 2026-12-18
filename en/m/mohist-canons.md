@@ -314,12 +314,9 @@ In response, the “Lesser Selection” contends that the critics are mistaken t
 > * Boats are wood; [but] getting in boats isn’t getting in wood.
 > * Robber-people are people; [but] there being many robbers isn’t there being many people; there being no robbers isn’t there being no people.
 >
->
 > How do we clarify it?
 >
->
 > * Detesting there being many robbers isn’t detesting there being many people; desiring there be no robbers isn’t desiring there be no people.
->
 >
 > All the world accompany each other in together deeming these right (*shì* 是). If it is like this, then although robber-people are people, caring about robbers isn’t caring about people [it is not practicing inclusive care]; not caring about robbers isn’t not caring about people [it is not failing to practice inclusive care]; killing robber-people isn’t killing people.
 >

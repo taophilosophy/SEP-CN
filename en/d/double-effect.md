@@ -25,7 +25,6 @@ The conditions provided by Joseph Mangan include the explicit requirement that t
 
 > A person may licitly perform an action that he foresees will produce a good effect and a bad effect provided that four conditions are verified at one and the same time:
 >
->
 > 1. that the action in itself from its very object be good or at least indifferent;
 > 1. that the good effect and not the evil effect be intended;
 > 1. that the good effect be not produced by means of the evil effect;

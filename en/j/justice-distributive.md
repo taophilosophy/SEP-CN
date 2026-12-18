@@ -166,11 +166,9 @@ Nozick proposes a 3-part “Entitlement Theory”.
 
 > If the world were wholly just, the following definition would exhaustively cover the subject of justice in holdings:
 >
->
 > 1. A person who acquires a holding in accordance with the principle of justice in acquisition is entitled to that holding.
 > 1. A person who acquires a holding in accordance with the principle of justice in transfer, from someone else entitled to the holding, is entitled to the holding.
 > 1. No one is entitled to a holding except by (repeated) applications of (a) and (b).
->
 >
 > The complete principle of distributive justice would say simply that a distribution is just if everyone is entitled to the holdings they possess under the distribution (Nozick, p.151).
 

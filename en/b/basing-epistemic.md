@@ -44,11 +44,9 @@ An interesting possible solution to the problem is provided by Kevin McCain (McC
 
 > A person *S*’s belief that *p* at time *t* is based on her reasons *R* if and only if at *t*:
 >
->
 > 1. each *rᵢ* ∈ *R* is a direct cause of *S*’s believing that *p*, and
 > 1. each *rᵢ* ∈ *R* is an actual cause of *S*’s believing that *p*, and
 > 1. It is not the case that intervening to set the values of all direct causes of *S*’s believing that *p*, other than the members of *R*, to zero will result in *S*’s not believing that *p* when every *rᵢ* ∈ *R* is held fixed at its actual value.
->
 >
 > (McCain 2012, p. 364)[^mccain-2012]
 
@@ -86,7 +84,6 @@ Among the most widely discussed theories of the basing relation is that presente
 
 > (DPO) Where *c* and *e* are occurrent events, *c* is a pseudo-overdeterminant of *e* if and only if:
 >
->
 > 1. *c* is not a cause of *e* (that is, there is no causal chain from *c* to *e* and *c* is not a genuine overdeterminant of *e*); and
 > 1. there is some set of occurrent events, *D* = {*d*₁, *d*₂,…, *dₙ*} (possibly having only one member), such that
 > 1. each *dᵢ* in *D* is a cause of *e*; and
@@ -99,7 +96,6 @@ It’s important to note that a potential reason will not pseudo-overdetermine a
 Swain’s theory of the basing relation counts pseudo-overdeterminants of a belief as reasons upon which a belief is based, as we can see from the definition of the basing relation Swain offers (Swain 1981, p. 74 and pp. 86–87)[^swain-1981][^note-7]:
 
 > (DB) *S*’s belief that *h* is based upon the set of causal reasons *R* at a time *t* =*<sub>df</sub>*
->
 >
 > 1. *S* believes that *h* at *t*; and
 > 1. For every member *rⱼ* of *R*, there is some time *tₙ* (which may be identical with or earlier than *t*) such that
@@ -148,7 +144,6 @@ The basic idea of causal-doxastic theories is that a belief may be based on a re
 Keith Allen Korcz’s version of a causal-doxastic theory, somewhat simplified, is as follows (Korcz 2000)[^korcz-2000]:
 
 > (CD) Person *S*’s belief that *p* is based on reason *r* possessed by *S* at time *t* if and only if
->
 >
 > 1. *S* believes that *p* at *t*, and
 > 1. Either

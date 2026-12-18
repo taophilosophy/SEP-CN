@@ -244,11 +244,9 @@ Reichenbach continues with an illustration of “screening off” and a definiti
 
 > Definition 1. An event *A₂* is causally between the events *A₁* and *A₃* if the relations hold:
 >
->
 > 1. 1 > *P*(*A*₂, *A*₃) > *P*(*A*₁, *A*₃) > *P*(*A*₃) > 0
 > 1. 1 > *P*(*A*₂, *A*₁) > *P*(*A*₃, *A*₁) > *P*(*A*₁) > 0
 > 1. *P*(*A*₁. *A*₂, *A*₃) = *P*(A₂, *A*₃)
->
 >
 > (p. 190)
 

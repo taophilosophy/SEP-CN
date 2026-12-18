@@ -457,12 +457,10 @@ To conclude, we give a simple application of this theorem. Let ***A*** = ⟨*A*,
 >
 > **Proof**. Let ***A*** = ⟨*A*, ∈ ⨡ *A*⟩ be a transitive model of **ZFC** and let L be the first-order language of set theory augmented by a name **a** for each *a* ∈ *A*, and an additional constant **c**. Let Δ be the set of L*<sub>A</sub>*-sentences comprising:
 >
->
 > * all axioms of **ZFC**;
 > * **c** ≠ **a**, for each *a* ∈ *A*;
 > * ∀*x*(*x* ∈ **a** → ∨<sub>*b*∈*a*</sub> *x* = **b**), for each *a* ∈ *A*;
 > * **a** ∈ **b**, for each *a* ∈ *b* ∈ *A*.
->
 >
 > It is easily shown that Δ is a subset of *A* which is definable in ***A*** by a formula of the language of set theory. Also, each subset Δ′ ⊆ Δ such that Δ′ ∈ *A* has a model. For the set *C* of all *a* ∈ *A* for which **a** occurs in Δ′ belongs to *A* — since Δ′ does — and so, if we interpret **c** as any member of the (necessarily nonempty) set *A − C*, then ***A*** is a model of Δ′. Accordingly, (5.5) implies that Δ has a model ⟨*B, E*⟩. If we interpret each constant **a** as the element *a* ∈ *A*, then ⟨*B, E*⟩ is a proper end-extension of ***A***. The proof is complete.
 

@@ -380,7 +380,6 @@ It seems that modern hylomorphism faces the following dilemma. The following arg
 >
 > 1. If something is essential to a valid mode of explanation or understanding, then it should be conceived realistically.
 >
->
 > therefore
 >
 > 3\. There are real structures in the world.

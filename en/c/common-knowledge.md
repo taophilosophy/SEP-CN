@@ -426,13 +426,11 @@ Lewis concludes that a necessary condition for agents to be following a conventi
 
 > A regularity $R$ in the behavior of members of a population $P$ when they are agents in a recurrent situation $S$ is a *convention* if and only if it is true that, and it is common knowledge in $P$ that, in any instance of $S$ among the members of $P$,
 >
->
 > 1. everyone conforms to $R$;
 > 1. everyone expects everyone else to conform to $R$;
 > 1. everyone has approximately the same preferences regarding all possible combinations of actions;
 > 1. everyone prefers that everyone conform to $R$, on condition that at least all but one conform to R;
 > 1. everyone would prefer that everyone conform to $R'$, on condition that at least all but one conform to $R'$,
->
 >
 > where $R'$ is some possible regularity in the behavior of members of $P$ in $S$, such that no one in any instance of $S$ among members of $P$ could conform both to $R'$ and to $R$.
 > (Lewis 1969, p. 76)[^lewis-1969][^lewis-1969-2][^note-22]
