@@ -66,10 +66,10 @@
 | 区域 | 7,971 | 1,730 | 76.36% |
 | 函数 | — | — | 78.30% |
 
-较上一波本地 73.60% 提升 3.66 个百分点（主要为 `termbase::harvest`／`yuanwen`／`assembly::cli` 补测）。CI 侧仍以 `cargo llvm-cov report --fail-under-lines 60` 为硬门。`sep check --all` 终态 27/27 全绿（2026-12-19）。
+较上一波本地 73.60% 提升 3.66 个百分点（主要为 `termbase::harvest`／`yuanwen`／`assembly::cli` 补测）。CI 侧终态实测（`46d855e93` 的 coverage 作业）：行 **75.32%**（62,145 行／15,336 未覆盖）、区域 74.54%、函数 75.55%；仍以 `cargo llvm-cov report --fail-under-lines 60` 为硬门。`sep check --all` 终态 27/27 全绿（2026-12-19）。
 
 ## 未完成（留待下一波）
 
-- 仍低于 25% 的模块：`termbase::analysis`、`termbase::harvest`（本轮已补，待复测）、`yuanwen.rs`（本轮已补，待复测）、`lib.rs`、`fetch::all`（本轮已补，待复测）。
-- `assembly::cli` 本轮已补 8 例，待复测。
-- 60% 门已达成（CI 68.15%）；本卡仍处执行中：余下 B5 二期与低覆盖模块补测继续。
+- 仍低于 25% 的模块：`termbase::analysis`、`lib.rs`（其余本轮已补模块：`harvest`／`yuanwen`／`fetch::all`／`assembly::cli` 已复测）。
+- `assembly::cli` 本轮已补 8 例。
+- 卡仍处执行中：余下 B5 二期与低覆盖模块补测继续。
