@@ -411,7 +411,7 @@ Salmon’s tenet that causal explanation provides a key to scientific understand
 * Salmon, Wesley C., [“Italian Science and Letters: Draft”](https://digital.library.pitt.edu/islandora/object/pitt%3A31735033465448/viewer#page/6/mode/2up), Doc. 31735033465448, Box 26, Folder 1.
 * [*Wesley C. Salmon*](https://en.wikipedia.org/w/index.php?title=Wesley_C._Salmon&oldid=839406219), entry in Wikipedia, dated 3 May, 2018.
 * [Wesley C. Salmon](http://www.utimes.pitt.edu/?p=1775), Obituary, *University Times*, University of Pittsburgh, May 3, 2001
-* Dowe, Phil, “Causal Processes,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2018/entries/causation-process/](../c/causation-process.md)>.
+* Dowe, Phil, “Causal Processes,” *Stanford Encyclopedia of Philosophy* (Summer 2018 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/sum2018/entries/causation-process/>.
 
 ## Related Entries
 
@@ -637,6 +637,6 @@ Salmon’s tenet that causal explanation provides a key to scientific understand
 
 [^woodward-1984]: Woodward, James, 1984, “A Theory of Singular Causal Explanation”, *Erkenntnis*, 21(3): 231–262. doi:10.1007/BF00169275
 
-[^woodward-2003]: –––, 2003 [2017], “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2017/entries/scientific-explanation/](../s/scientific-explanation.md)>.
+[^woodward-2003]: –––, 2003 [2017], “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Fall 2017 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/fall2017/entries/scientific-explanation/>.
 
 [^woodward-2021]: –––, 2021, *Causation with a Human Face. Normative Theory and Descriptive Psychology*, Oxford: Oxford University Press.

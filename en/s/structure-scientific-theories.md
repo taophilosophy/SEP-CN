@@ -543,7 +543,7 @@ The following provided helpful feedback or conversation, or both, Jácome Armas,
 
 [^downes-1992]: Downes, S., 1992, “The Importance of Models in Theorizing: A Deflationary Semantic View,” *PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association 1992*, (1): 142–153.
 
-[^downes-2014]: –––, “Heritability,” *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/heredity/](../h/heredity.md)>.
+[^downes-2014]: –––, “Heritability,” *The Stanford Encyclopedia of Philosophy* (Spring 2014 Edition), E. N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2014/entries/heredity/](../h/heritability.md)>.
 
 [^dreyfus-1986]: Dreyfus, H., 1986, “Why Studies of Human Capacities Modeled on Ideal Natural Science Can Never Achieve their Goal,” in *Rationality, Relativism, and the Human Sciences*, J. Margolis, M. Krausz, and R. Burian (eds.), Dordrecht: Martinus Nijhoff, pp. 3–22.
 

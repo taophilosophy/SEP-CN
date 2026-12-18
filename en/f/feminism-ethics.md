@@ -877,7 +877,7 @@ This entry exists thanks to the steady work of Research Assistant Collin Chepeka
 
 [^truth-1867]: Truth, Sojourner, 1867, “When Woman Gets Her Rights Man Will Be Right,” in Beverly Guy-Sheftall (ed.), *Words of Fire: An Anthology of African-American Feminist Thought*, New York: The New Press, 1995, pp. 37–38.
 
-[^tuana-2018]: Tuana, Nancy, 2018, “Approaches to Feminism,” *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2018/entries/feminism-approaches/](../f/feminism-approaches.md)>.
+[^tuana-2018]: Tuana, Nancy, 2018, “Approaches to Feminism,” *The Stanford Encyclopedia of Philosophy* (Spring 2018 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/spr2018/entries/feminism-approaches/>.
 
 [^tulloch-2005]: Tulloch, Gail, 2005, “A Feminist Utilitarian Perspective on Euthanasia: From Nancy Crick to Terri Schiavo,” *Nursing Inquiry*, 12 (2): 155–160.
 

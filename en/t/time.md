@@ -459,7 +459,7 @@ Finally this entry does not discuss [temporal logic](../l/logic-temporal.md) in 
 
 [^le-1998]: Le Poidevin, Robin (ed.), 1998, *Questions of Time and Tense*, Oxford: Oxford University Press.
 
-[^le-2000]: –––, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2019/entries/time-experience/](../t/time-experience.md)>.
+[^le-2000]: –––, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/sum2019/entries/time-experience/>.
 
 [^le-1993]: Le Poidevin, Robin and Murray McBeath (eds.), 1993, *The Philosophy of Time*, Oxford: Oxford University Press.
 

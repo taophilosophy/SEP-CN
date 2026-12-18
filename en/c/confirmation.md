@@ -909,7 +909,7 @@ I would like to thank Gustavo Cevolani, Paul Dicken, and Jan Sprenger for useful
 
 [^woodward-1983]: Woodward, J., 1983, “Glymour on Theory Confirmation”, *Philosophical Studies*, 43: 147–152.
 
-[^woodward-2019]: –––, 2019, “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), E.N. Zalta (ed.), URL= <[https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/](../s/scientific-explanation.md)>.
+[^woodward-2019]: –––, 2019, “Scientific Explanation”, *The Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), E.N. Zalta (ed.), URL= <https&#58;//plato.stanford.edu/archives/win2019/entries/scientific-explanation/>.
 
 [^worrall-1978]: Worrall, J., 1978, “The Ways in Which the Methodology of Scientific Research Programmes Improves on Popper’s Methodology”, in G. Radnitzky and G. Andersson (eds.), *Progress and Rationality in Science*, Dordrecht: Reidel, 1978, pp. 45–70.
 

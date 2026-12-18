@@ -4,7 +4,7 @@
 
 *Downes, Stephen M., Matthews, Lucas*
 
-[*Editor's Note: The following entry replaces and is based on the former entry titled [Heritability](../h/heredity.md).*]
+[*Editor's Note: The following entry replaces and is based on the former entry titled Heritability.*]
 
 A heritable trait is most simply an offspring’s trait that resembles the parents’ corresponding trait more than it resembles the same trait in a random individual in the population. Inheritance or heredity was a focus of systematic research before its inclusion as a key concept within evolutionary theory. The systematic study of heredity in the 20ᵗʰ century focused on the gene as the unit of heredity. (There is a vast amount of helpful work on the history of heredity including Keller (2002)[^keller-2002], Griesemer (1994)[^griesemer-1994], Morange (1998), Moss (2003)[^moss-2003], Sapp (2003), Sarkar (1998)[^sarkar-1998], Wade (1992)[^wade-1992], Winther (2000; 2001)[^winther-2000][^winther-2001] and contributors to Buerton et al. (eds.) (2000).) Two traditions now dominate the study of heredity: population genetics and molecular biology. The notion of a quantitative measure of the heritability of any given trait comes from population genetics and heritability measures are commonly used in behavioral genetics (Plomin et al. 1990 and Plomin et al. 1997 and see Panofsky 2014, Tabery 2014, Taylor 2014 and Turkheimer 2000 for critical reflection on behavioral genetics and heritability analysis)[^panofsky-2014][^plomin-1990][^plomin-1997][^tabery-2014][^taylor-2014][^turkheimer-2000]. The idea that what is inherited is a stock of DNA, or the information contained in the DNA sequence, comes from molecular biology.
 

@@ -299,7 +299,7 @@ Four abbreviations are used for citations in the above text:
 
 ### Acknowledgments
 
-This entry includes, in section 1.3, a revised and edited version of Gary Kemp’s, former entry “Croce’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/croce-aesthetics/](../c/croce-aesthetics.md)>.
+This entry includes, in section 1.3, a revised and edited version of Gary Kemp’s, former entry “Croce’s Aesthetics”, *The Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <https&#58;//plato.stanford.edu/archives/win2025/entries/croce-aesthetics/>.
 
 [^opere-1902]: The *Opere di Benedetto Croce* published by Laterza of Bari from 1902–55, and organised according to Croce’s own plan and consisting of the last editions of each book as approved by the author, comes to 53 vols. The best bibliography of these works and their various editions is Silvano Borsari, *L’opera di Benedetto Croce. Bibliografia*, Napoli, Istituto italiano per gli studi storici, 1964. To these works can be added his voluminous correspondance with Gentile, Sorel and other major figures of the time, which are still in the process of publication by a variety of different publishers. The National Edition of his works, involving a full scholarly apparatus, has at the time of writing reached 29 volumes. Various digital resources are available from the web site of the Library of the Croce Foundation, including a link to an on line version of Borsari’s bibliography -- see the Other Internet Resources section below.
 

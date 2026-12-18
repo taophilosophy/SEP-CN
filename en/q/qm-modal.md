@@ -443,7 +443,7 @@ As of the December 2012 update, the credited authors for this entry are Olimpia 
 
 [^maudlin-1995]: Maudlin, T., 1995, “Three measurement problems,” *Topoi*, 14: 7–15.
 
-[^menzel-2018]: Menzel, C., 2018, “Actualism,” in *The Stanford Encyclopedia of Philosophy*, Summer 2018 Edition, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/sum2018/entries/actualism/](../a/actualism.md)>).
+[^menzel-2018]: Menzel, C., 2018, “Actualism,” in *The Stanford Encyclopedia of Philosophy*, Summer 2018 Edition, Edward N. Zalta (ed.), URL=<https&#58;//plato.stanford.edu/archives/sum2018/entries/actualism/>).
 
 [^myrvold-2002]: Myrvold, W., 2002, “Modal interpretations and relativity,” *Foundations of Physics*, 32: 1773–1784.
 

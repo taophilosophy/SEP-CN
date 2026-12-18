@@ -180,7 +180,7 @@ Some have suggested, though, that these kinds of studies are flawed from the out
 
 [^viney-2020]: Viney, Donald, 2020, “Process Theism,” *The Stanford Encyclopedia of Philosophy* (Summer 2012 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2020/entries/process-theism/](../p/process-theism.md)>.
 
-[^wainwright-2010]: Wainwright, William, 2010, “Concepts of God,” *The Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2010/entries/concepts-god/](../c/concepts-god.md)>.
+[^wainwright-2010]: Wainwright, William, 2010, “Concepts of God,” *The Stanford Encyclopedia of Philosophy* (Winter 2010 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/win2010/entries/concepts-god/>.
 
 [^white-2019]: White, Heath, 2019, *Fate and Free Will: A Defense of Theological Determinism*, Notre Dame, IN: University of Notre Dame Press.
 

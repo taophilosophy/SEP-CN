@@ -241,9 +241,9 @@ The profound urgency of this task becomes apparent once we recognize that unlike
 
 [^briggle-2008]: Briggle, A., 2008, “Real Friends: How the Internet can Foster Friendship,” *Ethics and Information Technology*, 10(1): 71–79.
 
-[^buchanan-2012]: Buchanan, E.A. and M. Zimmer, 2012, “Internet Research Ethics,” *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2015/entries/ethics-internet-research/](../e/ethics-computer.md)>
+[^buchanan-2012]: Buchanan, E.A. and M. Zimmer, 2012, “Internet Research Ethics,” *The Stanford Encyclopedia of Philosophy* (Spring 2015 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2015/entries/ethics-internet-research/](../e/ethics-internet-research.md)>
 
-[^bynum-2011]: Bynum, T., 2011, “Computer and Information Ethics,” *The Stanford Encyclopedia of Philosophy* (Spring 2011 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2011/entries/ethics-computer/](../e/ethics-computer.md)>
+[^bynum-2011]: Bynum, T., 2011, “Computer and Information Ethics,” *The Stanford Encyclopedia of Philosophy* (Spring 2011 Edition), Edward N. Zalta (ed.), URL=<https&#58;//plato.stanford.edu/archives/spr2011/entries/ethics-computer/>
 
 [^capurro-2005]: Capurro, R., 2005, “Privacy. An Intercultural Perspective,” *Ethics and Information Technology*, 7(1): 37–47.
 

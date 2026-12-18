@@ -219,7 +219,7 @@ S. O. was partially supported by NIH R01 DA015789–01, NIA P01–AG0225000–01
 
 [^dietrich-1994]: Dietrich, M. R., 1994. “The origins of the neutral theory of molecular evolution,” *Journal of the History of Biology*, 27: 21–59.
 
-[^dowe-2008]: Dowe, P., 2008. “Causal processes,” The Stanford Encyclopedia of Philosophy, Edward N. Zalta(ed.), URL = <[https://plato.stanford.edu/archives/fall2008/entries/causation-process/](../c/causation-process.md)>.
+[^dowe-2008]: Dowe, P., 2008. “Causal processes,” The Stanford Encyclopedia of Philosophy, Edward N. Zalta(ed.), URL = <https&#58;//plato.stanford.edu/archives/fall2008/entries/causation-process/>.
 
 [^dupré-1987]: Dupré, J. (ed.), 1987. *The latest on the best*, Cambridge: MIT Press.
 

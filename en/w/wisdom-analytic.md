@@ -182,7 +182,7 @@ A further question is whether being wise entails being morally good. Aristotle (
 
 ### Acknowledgments
 
-This entry by Shane Ryan and Sharon Ryan includes some short passages from the older entry on [wisdom](../w/wisdom.md) by Sharon Ryan.
+This entry by Shane Ryan and Sharon Ryan includes some short passages from the older entry on wisdom by Sharon Ryan.
 
 [^annas-2011]: Annas, Julia, 2011, *Intelligent Virtue*, Oxford/New York: Oxford University Press. doi:10.1093/acprof:oso/9780199228782.001.0001
 

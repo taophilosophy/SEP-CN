@@ -4,7 +4,7 @@
 
 *Flynn, Jennifer*
 
-[*Editor’s Note: The following entry replaces and is based on the former entry titled [Theory and Bioethics](../t/theory-bioethics.md).*]
+[*Editor’s Note: The following entry replaces and is based on the former entry titled Theory and Bioethics.*]
 
 Bioethics refers to a branch of applied ethics that examines the ethical issues emerging from medicine, the life sciences, and science more generally.[^note-1] This entry focuses upon approaches to or methods of moral reasoning in bioethics. What follows is a discussion of the main methodological movements in normative bioethics, as well as of recent work on the relation between bioethics and moral theory, and the relation between bioethics and philosophy. Much of the focus is on bioethics as an academic pursuit.
 
@@ -179,8 +179,8 @@ We have seen approaches to moral reasoning in bioethics shift from relying on st
 
 ## Other Internet Resources
 
-* [Theory and Bioethics](../t/theory-bioethics.md), an older SEP entry on this topic by Jennifer Flynn.
-* Arras, John, “Theory and Bioethics,” *Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2020/entries/theory-bioethics/](../t/theory-bioethics.md)>. [This was the previous entry on Theory and Bioethics in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theory-bioethics).]
+* Theory and Bioethics, an older SEP entry on this topic by Jennifer Flynn.
+* Arras, John, “Theory and Bioethics,” *Stanford Encyclopedia of Philosophy* (Fall 2020 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/fall2020/entries/theory-bioethics/>. [This was the previous entry on Theory and Bioethics in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=theory-bioethics).]
 * [Bioethics](https://iep.utm.edu/bioethics/), entry by John-Steward Gordon in the *Internet Encyclopedia of Philosophy*.
 * [Applied Ethics](https://iep.utm.edu/applied-ethics/), entry by Joel Dittmer in the *Internet Encyclopedia of Philosophy*.
 

@@ -335,7 +335,7 @@ On historiographical matters, Connell and Janssen-Lauret (2022) discuss the excl
 
 ## Related Entries
 
-[Feminist History of Philosophy](../f/feminist-history-of-philosophy.md) | [algebra of logic tradition](../a/algebra-logic-tradition.md) | [Frege, Gottlob](../f/frege.md) | [Jevons, William Stanley](../w/william-jevons.md) | [Langer](../l/langer.md) | [Moore](../m/moore.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Psychologism](../p/psychologism.md) | [Russell, Bertrand](../r/russell.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md) | [Sidgwick, Henry](../s/sidgwick.md) | [Stebbing, Susan](../s/stebbing.md)
+[Feminist History of Philosophy](../f/feminism-femhist.md) | [algebra of logic tradition](../a/algebra-logic-tradition.md) | [Frege, Gottlob](../f/frege.md) | [Jevons, William Stanley](../w/william-jevons.md) | [Langer](../l/langer.md) | [Moore](../m/moore.md) | [Port Royal Logic](../p/port-royal-logic.md) | [Psychologism](../p/psychologism.md) | [Russell, Bertrand](../r/russell.md) | [Russell, Bertrand: moral philosophy](../r/russell-moral.md) | [Sidgwick, Henry](../s/sidgwick.md) | [Stebbing, Susan](../s/stebbing.md)
 
 ### Acknowledgements
 

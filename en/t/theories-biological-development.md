@@ -359,7 +359,7 @@ The nowadays of the twenty-first century may take us back to some of the underst
 
 ### Acknowledgments
 
-The authors would like to thank Alan Love and Karin Ekholm for helpful and constructive comments on a earlier draft. This entry includes portions of the former entry on [Epigenesis and Preformationism (Spring 2017)](../e/epigenesis.md).
+The authors would like to thank Alan Love and Karin Ekholm for helpful and constructive comments on a earlier draft. This entry includes portions of the former entry on Epigenesis and Preformationism (Spring 2017).
 
 [^agutter-2000]: Agutter, Paul S., P. Colm Malone, and Denys N. Wheatley, 2000, “Diffusion Theory in Biology: A Relic of Mechanistic Materialism”, *Journal of the History of Biology*, 33(1): 71–111. doi:10.1023/A:1004745516972
 

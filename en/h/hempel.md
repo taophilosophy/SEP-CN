@@ -653,6 +653,6 @@ A recent trend presumes that the philosophy of science has been misconceived and
 
 [^fraassen-1989]: van Fraassen, Bas, 1989, *Laws and Symmetry*, Oxford: Oxford University Press.
 
-[^woodward-1999]: Woodward, James, 1999, “Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2019/entries/scientific-explanation/](../s/scientific-explanation.md)>
+[^woodward-1999]: Woodward, James, 1999, “Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2019 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/win2019/entries/scientific-explanation/>
 
 [^woodward-2025]: Woodward, James, and Lauren Ross, 2025, “20th Century Theories of Scientific Explanation”, *Stanford Encyclopedia of Philosophy* (Winter 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/win2025/entries/scientific-explanation-20th/](../s/scientific-explanation-20th.md)>

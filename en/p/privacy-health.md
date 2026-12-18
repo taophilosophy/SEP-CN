@@ -4,7 +4,7 @@
 
 *Francis, Leslie*
 
-[*Editor’s Note: The following new entry by Leslie Francis replaces the [former entry](../p/privacy-medicine.md) on this topic by the previous author.*]
+[*Editor’s Note: The following new entry by Leslie Francis replaces the former entry on this topic by the previous author.*]
 
 This entry treats “privacy” as used in health care and health research. “[Privacy](../p/privacy.md)” itself is conceptually protean, used to encompass interests in information, bodily integrity, mental privacy, personal spaces, and choice about intimate matters. Medical privacy in each of these related areas is highly valued and deeply contested. Although medical information is ubiquitous in the world of the Internet and social media, this entry treats medical privacy in health care and health research.
 
@@ -264,7 +264,7 @@ Philosophers have identified and debated many meanings of “privacy” deployed
 
 ## Other Internet Resources
 
-* Allen, Anita, “Privacy and Medicine”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/fall2026/entries/privacy-medicine/](../p/privacy-medicine.md)>. [The previous entry covering this topic in the *Stanford Encyclopedia of Philosophy* was published under the title “Privacy and Medicine”.]
+* Allen, Anita, “Privacy and Medicine”, *Stanford Encyclopedia of Philosophy* (Fall 2026 Edition), Edward N. Zalta & Uri Nodelman (eds.), URL = <https&#58;//plato.stanford.edu/archives/fall2026/entries/privacy-medicine/>. [The previous entry covering this topic in the *Stanford Encyclopedia of Philosophy* was published under the title “Privacy and Medicine”.]
 * [World Medical Association Declaration of Helsinki](https://www.wma.net/policies-post/wma-declaration-of-helsinki/)
 * [American Medical Association Code of Ethics](https://code-medical-ethics.ama-assn.org/)
 * [American Psychological Association Ethical Principles](https://www.apa.org/ethics/code)

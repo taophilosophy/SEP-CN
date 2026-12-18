@@ -466,7 +466,7 @@ To conclude, there are a number of interesting philosophical issues surrounding 
 
 [^turner-2019]: Turner, D. and Havstad, J.C., 2019, ‘Philosophy of Macroevolution’, *The Stanford Encyclopedia of Philosophy (Fall 2019 Edition)*, Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/fall2019/entries/macroevolution/](../m/macroevolution.md)>.
 
-[^wade-2005]: Wade, M.J., 2005, ‘Evolutionary and Ecological Genetics,’ *Stanford Encyclopedia of Philosophy* (Spring 2005 Edition), Edward N. Zalta (ed.), URL=<[https://plato.stanford.edu/archives/spr2005/entries/evolutionary-genetics/](../e/evolutionary-genetics.md)>.
+[^wade-2005]: Wade, M.J., 2005, ‘Evolutionary and Ecological Genetics,’ *Stanford Encyclopedia of Philosophy* (Spring 2005 Edition), Edward N. Zalta (ed.), URL=<https&#58;//plato.stanford.edu/archives/spr2005/entries/evolutionary-genetics/>.
 
 [^wakeley-2008]: Wakeley, J., 2008, *Coalescent Theory: an Introduction*, Greenwood Village, CO: Roberts.
 

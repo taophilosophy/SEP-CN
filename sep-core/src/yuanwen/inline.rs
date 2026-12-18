@@ -6,8 +6,9 @@
 use crate::html_entities::unescape;
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
-use std::cell::Cell;
+use std::cell::{Cell, RefCell};
 use std::collections::HashMap;
+use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
 use super::wrap_naked_envs;
@@ -16,6 +17,25 @@ thread_local! {
     /// 归一模式下，无法用 Unicode 下标/上标表示的 sub/sup 保留 HTML；
     /// 默认关闭以保持既有转换字节。
     static SUPSUB_HTML: Cell<bool> = const { Cell::new(false) };
+    /// 写盘链上下文：Some(root) 时，本地缺失目标的 SEP 条目链接按 ADR-0128
+    /// 逐个按引用标题判定；None 时保持旧行为（纯行内单测／旧夹具）。
+    static LOCAL_ENTRY_ROOT: RefCell<Option<PathBuf>> = const { RefCell::new(None) };
+    static LOCAL_TITLE_INDEX: RefCell<Option<(PathBuf, HashMap<String, String>)>> =
+        const { RefCell::new(None) };
+}
+
+/// `entry_slug`／判官写盘链的作用域守卫；Drop 清除 thread-local 上下文。
+pub struct LocalEntriesScope;
+
+impl Drop for LocalEntriesScope {
+    fn drop(&mut self) {
+        LOCAL_ENTRY_ROOT.with(|r| *r.borrow_mut() = None);
+    }
+}
+
+pub fn enter_local_entries(root: &Path) -> LocalEntriesScope {
+    LOCAL_ENTRY_ROOT.with(|r| *r.borrow_mut() = Some(root.to_path_buf()));
+    LocalEntriesScope
 }
 
 pub fn set_supsub_html(on: bool) {
@@ -243,6 +263,8 @@ static NOTE_REF_RE: LazyLock<Regex> = LazyLock::new(|| {
 });
 static LINK_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?is)<a\b[^>]*href="(?P<href>[^"]*)"[^>]*>(?P<t>.*?)</a>"#).unwrap());
+static QUOTED_TITLE_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"(?s)(?:&ldquo;|&quot;|\x{201c})(.*?)(?:&rdquo;|&quot;|\x{201d})").unwrap());
 static CODE_SRC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<code>([^<]*)</code>").unwrap());
 static CODE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
 static ESC_LIT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>|[^<]+").unwrap());
@@ -588,6 +610,162 @@ fn entry_slug_from_absolute(href: &str) -> Option<String> {
     Some(normalize_entry_slug(slug))
 }
 
+/// 归档版 SEP 条目 URL 的 slug（ADR-0128：仅在本地缺目标且处于写盘上下文时参与判定）。
+fn archived_entry_slug(href: &str) -> Option<String> {
+    let no_frag = href.split('#').next().unwrap_or(href);
+    let rest = no_frag
+        .strip_prefix("https://plato.stanford.edu")
+        .or_else(|| no_frag.strip_prefix("http://plato.stanford.edu"))?;
+    let rest = rest.strip_prefix("/archives/")?;
+    let (_edition, after) = rest.split_once('/')?;
+    let slug = after.strip_prefix("entries/")?.trim_end_matches('/');
+    if slug == "assets" || !valid_entry_slug(slug) {
+        return None;
+    }
+    Some(normalize_entry_slug(slug))
+}
+
+/// 显示文字本身是 SEP 档案/条目 URL 时取其 slug（用于上游 href 与显示 URL 不一致的判例）。
+fn display_url_entry_slug(text: &str) -> Option<String> {
+    let t = text.trim();
+    let rest = t
+        .strip_prefix("https://plato.stanford.edu")
+        .or_else(|| t.strip_prefix("http://plato.stanford.edu"))?;
+    let rest = match rest.strip_prefix("/archives/") {
+        Some(a) => a.split_once('/').map(|(_, r)| r)?,
+        None => rest,
+    };
+    let slug = rest.strip_prefix("/entries/")?.trim_end_matches('/');
+    if slug == "assets" || !valid_entry_slug(slug) {
+        return None;
+    }
+    Some(normalize_entry_slug(slug))
+}
+
+/// 写盘上下文下判断本地条目是否存在；无上下文返回 None（保持旧行为）。
+fn local_entry_exists(slug: &str) -> Option<bool> {
+    LOCAL_ENTRY_ROOT.with(|cell| {
+        cell.borrow().as_ref().map(|root| {
+            root.join("en")
+                .join(entry_letter(slug))
+                .join(format!("{slug}.md"))
+                .is_file()
+        })
+    })
+}
+
+/// 标题归一比较（忽略大小写、重音无关标点与空白）；只用于 ADR-0128 标题存在性判断。
+fn norm_title(s: &str) -> String {
+    let mut out = String::new();
+    let mut sep = false;
+    for ch in s.chars() {
+        if ch.is_alphanumeric() {
+            if sep && !out.is_empty() {
+                out.push(' ');
+            }
+            sep = false;
+            out.extend(ch.to_lowercase());
+        } else {
+            sep = true;
+        }
+    }
+    out
+}
+
+/// `baseline/entries.json` 的 `title → slug` 索引（按 root 缓存于本线程，仅在缺失链接判定时加载）。
+fn local_title_lookup(title: &str) -> Option<String> {
+    let root = LOCAL_ENTRY_ROOT.with(|r| r.borrow().clone())?;
+    let key = norm_title(title);
+    if key.is_empty() {
+        return None;
+    }
+    LOCAL_TITLE_INDEX.with(|cell| {
+        let mut c = cell.borrow_mut();
+        let stale = !matches!(c.as_ref(), Some((p, _)) if p == &root);
+        if stale {
+            let mut map: HashMap<String, String> = HashMap::new();
+            if let Ok(text) = std::fs::read_to_string(root.join("baseline").join("entries.json"))
+                && let Ok(v) = serde_json::from_str::<serde_json::Value>(&text)
+                && let Some(entries) = v.get("entries").and_then(|e| e.as_array())
+            {
+                for e in entries {
+                    if let (Some(t), Some(s)) = (
+                        e.get("title").and_then(|x| x.as_str()),
+                        e.get("slug").and_then(|x| x.as_str()),
+                    ) {
+                        map.entry(norm_title(t)).or_insert_with(|| s.to_string());
+                    }
+                }
+            }
+            *c = Some((root.clone(), map));
+        }
+        c.as_ref().and_then(|(_, m)| m.get(&key).cloned())
+    })
+}
+
+fn plain_link_title(text: &str) -> String {
+    let stripped = TAG_STRIP_RE.replace_all(text, "");
+    unescape(&stripped).trim().to_string()
+}
+
+/// 脚注引用里 URL 前最近一个引号标题（`“Heritability,”` 等）；只在 URL 型链接的标题回退用。
+fn quoted_title_before(s_before: &str) -> Option<String> {
+    let caps = QUOTED_TITLE_RE.captures_iter(s_before).last()?;
+    let raw = caps.get(1)?.as_str();
+    let stripped = TAG_STRIP_RE.replace_all(raw, "");
+    let title = unescape(&stripped).trim().to_string();
+    if title.is_empty() { None } else { Some(title) }
+}
+
+/// ADR-0128 缺失本地目标的逐个判定：引用标题对应本地现存条目才改指其本地链接；
+/// 否则返回 None，由调用方退回纯文字。自指（候选即当前词条）也返回 None。
+fn resolve_missing_local_target(target: &str, text: &str, s_before: &str, current: Option<&str>) -> Option<String> {
+    let is_url = text.trim_start().starts_with("http://") || text.trim_start().starts_with("https://");
+    let mut found: Option<String> = None;
+    if is_url {
+        if let Some(slug) = display_url_entry_slug(text)
+            && slug != target
+            && local_entry_exists(&slug) == Some(true)
+        {
+            found = Some(slug);
+        }
+        if found.is_none()
+            && let Some(q) = quoted_title_before(s_before)
+            && let Some(slug) = local_title_lookup(&q)
+        {
+            found = Some(slug);
+        }
+    } else {
+        let plain = plain_link_title(text);
+        if let Some(slug) = local_title_lookup(&plain) {
+            found = Some(slug);
+        }
+    }
+    let cand = found?;
+    if Some(cand.as_str()) == current {
+        return None;
+    }
+    if local_entry_exists(&cand) == Some(true) {
+        Some(cand)
+    } else {
+        None
+    }
+}
+
+/// 退回纯文字（不链接）：保留原显示文字；URL 文本把冒号换成 `&#58;` 实体，阻止
+/// CommonMark 自动链接与 `normalize_bare_urls` 二次包成 `<url>`；实体在 B3.1 往返
+/// （R 把 `&` 实体化为 `&amp;`，C 单趟 unescape）下保持等值（占位符末尾还原）。
+fn plain_text_fallback(text: &str) -> String {
+    let safe = text.replace('[', "\x17A").replace(']', "\x17B");
+    let trimmed = safe.trim_start();
+    if (trimmed.starts_with("http://") || trimmed.starts_with("https://"))
+        && let Some(pos) = safe.find(':')
+    {
+        return format!("{}{}{}", &safe[..pos], "\x17C", &safe[pos + 1..]);
+    }
+    safe
+}
+
 fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
     let caps = LINK_RE.captures(m).unwrap();
     let href = caps.name("href").map_or("", |x| x.as_str()).trim().to_string();
@@ -612,8 +790,24 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         return format!("[^note-{ref_}]");
     }
     // SEP 条目交叉引用：Related Entries 的 ../<slug>/ 与当前版绝对 URL
-    // 统一指向本地 en/<letter>/<slug>.md；归档版 URL 保留外链。
-    if let Some(target) = entry_slug_from_href(&href).or_else(|| entry_slug_from_absolute(&href)) {
+    // 统一指向本地 en/<letter>/<slug>.md；归档版 URL 是否本地化由转换层口径决定。
+    // ADR-0128：本地目标缺失时逐个判定——引用标题对应本地现存条目才改指该条目，
+    // 否则退回纯文字（不链接）；归档 URL 在本地目标缺失时也纳入同一判定。
+    let mut sep_target = entry_slug_from_href(&href).or_else(|| entry_slug_from_absolute(&href));
+    if sep_target.is_none()
+        && let Some(arch) = archived_entry_slug(&href)
+        && local_entry_exists(&arch) == Some(false)
+    {
+        sep_target = Some(arch);
+    }
+    if let Some(target) = sep_target {
+        let target = match local_entry_exists(&target) {
+            Some(false) => match resolve_missing_local_target(&target, &text, s_before, slug) {
+                Some(resolved) => resolved,
+                None => return plain_text_fallback(&text),
+            },
+            _ => target,
+        };
         // Related Entries 的显示文字常含 [= ...] 内层方括号；按 rules/01 必须转义，
         // 否则 Markdown 在第一个 ] 处断链。用占位符避开后续 esc_lit 的反斜杠加倍，
         // 在 inline_to_md 末尾还原为 \[ / \]。
@@ -949,7 +1143,10 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
             .replace("\x16C", "<sup>")
             .replace("\x16D", "</sup>");
     }
-    s = s.replace("\x17A", "\\[").replace("\x17B", "\\]");
+    s = s
+        .replace("\x17A", "\\[")
+        .replace("\x17B", "\\]")
+        .replace("\x17C", "&#58;");
     for (i, v) in tstore.iter().enumerate() {
         // 嵌套表段原样还原：不解码、不归一（HTML 段不参与 markdown 处理）。
         s = s.replace(&format!("\x00T{i}\x00"), v);
@@ -1365,5 +1562,131 @@ f_{1}(\{1\}) &amp;= 1
         let text = inline_to_md(html, Some("t"));
         assert!(text.contains(r"\\<em>A</em>"), "{text}");
         assert_eq!(text.matches("<em>").count(), text.matches("</em>").count());
+    }
+    fn temp_link_root(tag: &str, entries: &[(&str, &str)], en_files: &[&str]) -> std::path::PathBuf {
+        static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+        let n = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-inline-links-{tag}-{}-{nanos}-{n}", std::process::id()));
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        let arr: Vec<serde_json::Value> = entries
+            .iter()
+            .map(|(s, t)| serde_json::json!({"slug": s, "title": t}))
+            .collect();
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            serde_json::json!({"entries": arr}).to_string(),
+        )
+        .unwrap();
+        for rel in en_files {
+            let p = root.join(rel);
+            if let Some(parent) = p.parent() {
+                std::fs::create_dir_all(parent).unwrap();
+            }
+            std::fs::write(p, "# x\n").unwrap();
+        }
+        root
+    }
+
+    #[test]
+    fn missing_entry_link_falls_back_to_plain_text() {
+        // ADR-0128：引用标题不在本地条目表 → 退回纯文字；URL 文本以 \: 防自动链接。
+        let root = temp_link_root("plain", &[("qm-modal", "The Modal Logic of Quantum Mechanics")], &[]);
+        let out = {
+            let _scope = enter_local_entries(&root);
+            inline_to_md(
+                "URL = &lt;<a href=\"https://plato.stanford.edu/archives/sum2018/entries/actualism/\">https://plato.stanford.edu/archives/sum2018/entries/actualism/</a>&gt;.",
+                Some("qm-modal"),
+            )
+        };
+        assert_eq!(
+            out, "URL = <https&#58;//plato.stanford.edu/archives/sum2018/entries/actualism/>.",
+            "{out}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_entry_link_resolves_local_title_from_citation() {
+        // 引用标题 Heritability 对应本地现存条目的 title → 改指本地 heritability。
+        let root = temp_link_root(
+            "quote",
+            &[
+                ("structure-scientific-theories", "Structure of Scientific Theories"),
+                ("heritability", "Heritability"),
+            ],
+            &["en/h/heritability.md"],
+        );
+        let out = {
+            let _scope = enter_local_entries(&root);
+            inline_to_md(
+                "&ldquo;Heritability,&rdquo; URL = &lt;<a href=\"https://plato.stanford.edu/archives/spr2014/entries/heredity/\">https://plato.stanford.edu/archives/spr2014/entries/heredity/</a>&gt;.",
+                Some("structure-scientific-theories"),
+            )
+        };
+        assert_eq!(
+            out,
+            "“Heritability,” URL = <[https://plato.stanford.edu/archives/spr2014/entries/heredity/](../h/heritability.md)>.",
+            "{out}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_entry_link_resolves_display_url_slug() {
+        // 上游 href 指向 ethics-computer、显示 URL 是 ethics-internet-research：按显示 URL 的本地条目。
+        let root = temp_link_root(
+            "display",
+            &[
+                ("ethics-social-networking", "Ethics of Social Networking"),
+                ("ethics-internet-research", "Internet Research Ethics"),
+            ],
+            &["en/e/ethics-internet-research.md"],
+        );
+        let out = {
+            let _scope = enter_local_entries(&root);
+            inline_to_md(
+                "&ldquo;Internet Research Ethics,&rdquo; URL=&lt;<a href=\"https://plato.stanford.edu/archives/spr2011/entries/ethics-computer/\">https://plato.stanford.edu/archives/spr2015/entries/ethics-internet-research/</a>&gt;",
+                Some("ethics-social-networking"),
+            )
+        };
+        assert_eq!(
+            out,
+            "“Internet Research Ethics,” URL=<[https://plato.stanford.edu/archives/spr2015/entries/ethics-internet-research/](../e/ethics-internet-research.md)>",
+            "{out}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_entry_title_matching_self_falls_back_to_text() {
+        // heritability 的 Editor's Note 指向前条 heredity；同名候选即本页，自链无意义 → 纯文字。
+        let root = temp_link_root("self", &[("heritability", "Heritability")], &["en/h/heritability.md"]);
+        let out = {
+            let _scope = enter_local_entries(&root);
+            inline_to_md(
+                "<a href=\"https://plato.stanford.edu/archives/win2023/entries/heredity/\">Heritability</a>",
+                Some("heritability"),
+            )
+        };
+        assert_eq!(out, "Heritability", "{out}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn existing_local_entry_still_localized_under_scope() {
+        let root = temp_link_root("exists", &[("alpha", "Alpha"), ("beta", "Beta")], &["en/a/alpha.md"]);
+        let out = {
+            let _scope = enter_local_entries(&root);
+            inline_to_md(
+                "<a href=\"https://plato.stanford.edu/entries/alpha/\">Alpha</a>",
+                Some("beta"),
+            )
+        };
+        assert_eq!(out, "[Alpha](../a/alpha.md)", "{out}");
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

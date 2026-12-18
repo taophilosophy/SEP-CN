@@ -534,7 +534,7 @@ Now, the explanation of the heat capacity embeds its *explanandum* into patterns
 
 [^woodward-2003a]: –––, 2003a, *Making Things Happen*, Oxford: Oxford University Press. doi:10.1093/0195155270.001.0001
 
-[^woodward-2003b]: –––, 2003b [2019], “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition], Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/spr2017/entries/scientific-explanation/](../s/scientific-explanation.md)>
+[^woodward-2003b]: –––, 2003b [2019], “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Winter 2019 edition], Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/spr2017/entries/scientific-explanation/>
 
 [^woodward-2007]: –––, 2007, “Causation with a Human Face”, in *Causation, Physics, and the Constitution of Reality: Russell’s Republic Revisited*, Huw Price and Richard Corry (eds.), Oxford: Oxford University Press, 66–105.
 

@@ -4,7 +4,7 @@
 
 *Bobonich, Chris, Meadows, Katherine*
 
-[*Editor’s Note: The following entry replaces and is partially based on the former entry titled [Plato on utopia](../p/plato-utopia.md).*]
+[*Editor’s Note: The following entry replaces and is partially based on the former entry titled Plato on utopia.*]
 
 The texts of all great philosophers give rise to interpretative disagreements, but the extent of disagreement in Plato interpretation is greater than in most of the other philosophers in the Western canon. This is at least in part because Plato interpreters often employ different methodologies in arriving at their accounts. There are, for example, those who work in the tradition of Leo Strauss (1975)[^strauss-1975], or Eric Voegelin (1966)[^voegelin-1966], those who give especially significant weight to the literary aspects of the dialogues (e.g., Kahn 2013)[^kahn-2013], those working in the history of ideas tradition who emphasize the *Laws*’ connections with contemporaneous literary and historical texts (e.g., Nightingale 1993, Wilburn 2021)[^nightingale-1993][^wilburn-2021], and those working in the Tübingen tradition (e.g., Gaiser 1963 [1998], Krämer 1982 [2001], and Reale 1993 [2000])[^gaiser-1963][^krämer-1982][^reale-1993].
 

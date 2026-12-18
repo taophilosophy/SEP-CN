@@ -4,7 +4,7 @@
 
 *Babushkina, Dina, Crossley, David*
 
-[*Editor’s Note: The following entry replaces and includes material from the former entry titled [Bradley’ Moral and Political Philosophy](../b/bradley-moral-political.md).*]
+[*Editor’s Note: The following entry replaces and includes material from the former entry titled Bradley’ Moral and Political Philosophy.*]
 
 F.H. Bradley’s moral philosophy remains a source for debates among the historians of philosophy; its rich—and under-researched—material has much to offer not only to the history of philosophy but also to contemporary normative ethics and meta-ethics (especially moral psychology). Luckily, after a period of neglect, there is a revival of interest in Bradley’s ethics. New attempts are made to reconstruct and reinterpret his ideas, giving them a well-deserved place within the current debates.
 

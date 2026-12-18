@@ -519,7 +519,7 @@ We are grateful to Adam Carter, Dennis Whitcomb, Miranda Fricker, and Jose Medin
 
 [^russell-1948]: Russell, Bertrand, 1948, *Human Knowledge: Its Scope and Limits*, London: Routledge.
 
-[^ryan-2014]: Ryan, Sharon, 2014, “Wisdom”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2014/entries/wisdom/](../w/wisdom.md)>
+[^ryan-2014]: Ryan, Sharon, 2014, “Wisdom”, *The Stanford Encyclopedia of Philosophy* (Winter 2014 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/win2014/entries/wisdom/>
 
 [^rysiew-2016]: Rysiew, Patrick, 2016, “Epistemic contextualism”, *Stanford Encyclopedia of Philosophy* (Winter 2016 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/win2016/entries/contextualism-epistemology/](../c/contextualism-epistemology.md)>
 

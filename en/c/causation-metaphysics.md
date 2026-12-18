@@ -476,7 +476,7 @@ Thanks to Phillip Bricker, Christopher Read Hitchcock, Doug Kutach, Laurie Paul,
 
 [^dowe-1992]: Dowe, Phil, 1992, “Wesley Salmon’s Process Theory of Causality and the Conserved Quantity Theory”, *Philosophy of Science*, 59(2): 195–216. doi:10.1086/289662
 
-[^dowe-1997]: –––, 1997 [2008], *Causal Processes* (Fall 2008 edition), Edward N. Zalta (ed.), first version published 1997. URL= <[https://plato.stanford.edu/archives/fall2008/entries/causation-process/](../c/causation-process.md)>
+[^dowe-1997]: –––, 1997 [2008], *Causal Processes* (Fall 2008 edition), Edward N. Zalta (ed.), first version published 1997. URL= <https&#58;//plato.stanford.edu/archives/fall2008/entries/causation-process/>
 
 [^dowe-2000]: –––, 2000, *Physical Causation*, Cambridge: Cambridge University Press. doi:10.1017/CBO9780511570650
 

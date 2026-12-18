@@ -1116,7 +1116,7 @@ Mabbott (1951: 165)[^mabbott-1951] usefully summarizes Boring’s changes of vie
 
 [^lee-2014b]: –––, 2014b, “Extensionalism, Atomism, and Continuity”, in Oaklander 2014: 149—173 (ch. 8).
 
-[^le-2000]: Le Poidevin, Robin, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.). URL= <[https://plato.stanford.edu/archives/sum2019/entries/time-experience/](../t/time-experience.md)>.
+[^le-2000]: Le Poidevin, Robin, 2000 [2019], “The Experience and Perception of Time”, *The Stanford Encyclopedia of Philosophy* (Summer 2019 edition), Edward N. Zalta (ed.). URL= <https&#58;//plato.stanford.edu/archives/sum2019/entries/time-experience/>.
 
 [^le-2004]: –––, 2004, “A Puzzle Concerning Time Perception”, *Synthese*, 142(1): 109–142. doi:10.1023/B:SYNT.0000047710.71824.b1
 

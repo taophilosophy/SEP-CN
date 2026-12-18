@@ -553,6 +553,7 @@ pub(crate) fn drop_duplicate_h1(md: &str) -> String {
 
 /// 完整词条转换（dry-run 默认；`write=true` 写 `en/<letter>/<slug>.md`）。
 pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md: bool) -> crate::Envelope {
+    let _local_scope = inline::enter_local_entries(root);
     let (article, stash) = match article_and_stash(root, slug) {
         Ok(v) => v,
         Err(err) => {

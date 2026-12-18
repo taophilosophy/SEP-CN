@@ -1801,7 +1801,7 @@ This generalized semantics, without totality, is effectively equivalent to the p
 
 [^woodward-2023]: –––, 2023, “Causation and Manipulability”, in *The Stanford Encyclopedia of Philosophy* (Summer 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/sum2023/entries/causation-mani/](../c/causation-mani.md)>
 
-[^woodward-2021]: Woodward, James and Lauren Ross, 2021, “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/sum2021/entries/scientific-explanation/](../s/scientific-explanation.md)>
+[^woodward-2021]: Woodward, James and Lauren Ross, 2021, “Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Summer 2021 Edition), Edward N. Zalta (ed.), URL = <https&#58;//plato.stanford.edu/archives/sum2021/entries/scientific-explanation/>
 
 [^woodward-2023-2]: –––, 2023, “Causal Approaches to Scientific Explanation”, in *The Stanford Encyclopedia of Philosophy* (Spring 2023 Edition), Edward N. Zalta and Uri Nodelman (eds.), URL = <[https://plato.stanford.edu/archives/spr2023/entries/causal-explanation-science/](../c/causal-explanation-science.md)>
 

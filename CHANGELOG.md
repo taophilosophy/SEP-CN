@@ -56,6 +56,7 @@
 - `yuanwen::render` 的 table 分支补回开标签属性（`class`/`id`）：原按 inner 重建 `<table>` 丢失属性，特殊表往返不等。
 - `checks::images` 的 `norm` 保留前导 `..`：`--root ..` 等相对根下 `../../en/assets/…` 不再被静默解析成 cwd 相对路径（原 `out.pop()` 对空路径无效，导致 readable=0、75 件假悬空）；`sep check --all` 27/27 全绿。
 - `yuanwen::normalize`：`>` 空行按空行处理（列表邻接不再插空行，引块单 `>` 成为规范形）；裸 URL 规则：排除 `[` `]` 避免把 `)[^footnote]` 吞入导致整段跳过；剥离尾随标点／不成对右括号时保留 suffix（`<url>).`），修复 MD034 及原规则会丢弃尾随 `,;:` 的文字层缺陷；空有序项标记（仅 `5.` 无尾随空格）纳入全 `1.` 归一，修复 MD029。经转换器重转 68 个受影响词条（69 个 `en/` 文件），`baseline/entries.json` 同步，`sep check en-lint --strict` 通过（073-A3.4 CI 红项修复）。
+- `yuanwen::inline` 缺失本地条目链接按 ADR-0128 逐个按引用标题判定：显示 URL／引号标题／显示标题命中本地现存条目且非自指才改指本地，否则退回纯文字（URL 冒号写 `&#58;` 防自动链接并保 B3.1 往返）；A2.5c 缺失基线 30 行／19 目标清零，重生成 29 个 `en/` 源文件（34 处）。
 - `checks::math` 全库检查把 `unescape(&md_norm)` 提到逐式循环外（语义不变；全库 2031s→126s，golden `check_math` 回到 600s 门限内）。
 - 060-T1 遗留 golden 三条按现行行为重录：`grammar_audit`（G-7 规则移除）、`measure_audit`（M-2／M-4／M-6 误报排除）、`qchain`（action.md measure items 1→0）；`tools/golden/cases/*/expected.json` 与当前 Rust 行为一致。
 - `sep-core/src/checks/{cite,measure}.rs` 补 `cargo fmt`（2026-12-17 CI Rust 内核格式门红项）。

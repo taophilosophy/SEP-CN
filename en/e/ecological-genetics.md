@@ -186,7 +186,7 @@ The interaction of selection and random drift across linked regions of DNA seque
 
 ### Acknowledgments
 
-This entry replaces and is based on the former entry titled [Evolutionary Genetics](../e/evolutionary-genetics.md) by the same author.
+This entry replaces and is based on the former entry titled Evolutionary Genetics by the same author.
 
 [^behura-2013]: Behura, Susanta K. and David W. Severson, 2013, “Codon Usage Bias: Causative Factors, Quantification Methods and Genome-Wide Patterns: With Emphasis on Insect Genomes”, *Biological Reviews*, 88(1): 49–61. doi:10.1111/j.1469-185X.2012.00242.x
 
