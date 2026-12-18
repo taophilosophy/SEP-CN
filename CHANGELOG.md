@@ -53,6 +53,7 @@
 - B3.1 判官 `notes.html` 路径由 `en/<slug>/notes.html` 改为上游包 `html/<slug>/notes.html`（原路径不存在，导致全库 1,310 件假红的主因）。
 - reassembler 补归一器引入的字面 `\_`／`` \` `` 转义还原（原样透传会出现 `\\_` 计数漂移）。
 - `yuanwen::render` 的 table 分支补回开标签属性（`class`/`id`）：原按 inner 重建 `<table>` 丢失属性，特殊表往返不等。
+- `checks::images` 的 `norm` 保留前导 `..`：`--root ..` 等相对根下 `../../en/assets/…` 不再被静默解析成 cwd 相对路径（原 `out.pop()` 对空路径无效，导致 readable=0、75 件假悬空）；`sep check --all` 27/27 全绿。
 - `yuanwen::normalize`：`>` 空行按空行处理（列表邻接不再插空行，引块单 `>` 成为规范形）；裸 URL 规则：排除 `[` `]` 避免把 `)[^footnote]` 吞入导致整段跳过；剥离尾随标点／不成对右括号时保留 suffix（`<url>).`），修复 MD034 及原规则会丢弃尾随 `,;:` 的文字层缺陷；空有序项标记（仅 `5.` 无尾随空格）纳入全 `1.` 归一，修复 MD029。经转换器重转 68 个受影响词条（69 个 `en/` 文件），`baseline/entries.json` 同步，`sep check en-lint --strict` 通过（073-A3.4 CI 红项修复）。
 - `checks::math` 全库检查把 `unescape(&md_norm)` 提到逐式循环外（语义不变；全库 2031s→126s，golden `check_math` 回到 600s 门限内）。
 - 060-T1 遗留 golden 三条按现行行为重录：`grammar_audit`（G-7 规则移除）、`measure_audit`（M-2／M-4／M-6 误报排除）、`qchain`（action.md measure items 1→0）；`tools/golden/cases/*/expected.json` 与当前 Rust 行为一致。

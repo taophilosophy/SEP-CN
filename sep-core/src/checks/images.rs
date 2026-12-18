@@ -83,7 +83,13 @@ fn norm(path: &Path) -> PathBuf {
         match c {
             Component::CurDir => {}
             Component::ParentDir => {
-                out.pop();
+                // 保留前导 `..`：`--root ..` 等相对根下引用 `../../en/assets/…`
+                // 时，空串 pop 会静默丢掉上跳，导致全部解析成 cwd 相对路径（假悬空）。
+                if matches!(out.components().next_back(), Some(Component::Normal(_))) {
+                    out.pop();
+                } else {
+                    out.push("..");
+                }
             }
             other => out.push(other.as_os_str()),
         }
@@ -491,6 +497,11 @@ mod tests {
     fn norm_and_is_img_helpers() {
         let p = Path::new("a/../b/c.png");
         assert_eq!(norm(p), PathBuf::from("b/c.png"));
+        // 相对根：前导 `..` 必须保留（--root .. 下 `../../en/assets/…` 判例）
+        assert_eq!(
+            norm(Path::new("../zh/i/../../en/assets/a/b.png")),
+            PathBuf::from("../en/assets/a/b.png")
+        );
         assert!(is_img(Path::new("X.PNG")));
         assert!(!is_img(Path::new("x.txt")));
         assert_eq!(rel(Path::new("/r"), Path::new("/r/a/b")), "a/b");
