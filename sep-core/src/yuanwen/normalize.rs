@@ -1262,11 +1262,7 @@ mod tests {
             "# T\n\n> a\n>\n>\n> 1. b\n",
             "# T\n\n> (God)\n>\n> 1. a\n>\n> (Earth)\n",
         ] {
-            assert_eq!(
-                normalize_markdown(src).trim_end(),
-                src.trim_end(),
-                "src={src:?}"
-            );
+            assert_eq!(normalize_markdown(src).trim_end(), src.trim_end(), "src={src:?}");
         }
     }
 
