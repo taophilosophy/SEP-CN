@@ -41,14 +41,14 @@
 - `sep clean --cache --go` 对已被逐文件清理回收的目标（如 `script/__pycache__`）不再报错，保持幂等。
 - `sep check en-patches --refresh`：以 Rust 重生成 `INDEX.json`，取代已退役的 `specs/039` Python 生成器；`--root` 相对路径下 `git apply --check` 的补丁路径先规范化（Windows `\\?\` 前缀剥离）。
 - `baseline/en-patches/` 四个补丁（P-001/002/003/005）的 hunk 上下文按当前 `html/` 重生成，`git apply --check` 全部可应用。
-- `sep assemble roundtrip`（B3.1 判官）与现行转换链对齐：补 `normalize_markdown`、链接文字等值（ADR-0121/0122）、特殊表格渲染开关与词条宏表；全库 `en` 1,876 件复判 **1,867 不动点／9 残差（99.52%，2026-12-18）**。
+- `sep assemble roundtrip`（B3.1 判官）与现行转换链对齐：补 `normalize_markdown`、链接文字等值（ADR-0121/0122）、特殊表格渲染开关与词条宏表；全库 `en` 1,876 件复判 **1,875 不动点／1 残差（99.95%，2026-12-18）**。
 - `yuanwen::inline`：宏展开后再折数学空白（不 trim），修复宏模板空格与源空格叠加造成的 7 件往返漂移。
 - `assembly::reassemble`：空列表项标记（`*`／`5.` 行）按列表项往返；表内 `$$…$` 还原为“行内数学 + 字面 `$`”；`\_` 等转义标点占位符不再当空白（星号紧贴、em 内容 trim）。
 - `yuanwen::render`：figlabel 落在原始 HTML 表格行内时星号用 `&#42;` 与表格消毒同形（zeno-elea 判例）。
 - B3.1 判官 `notes.html` 路径由 `en/<slug>/notes.html` 改为上游包 `html/<slug>/notes.html`（原路径不存在，导致全库 1,310 件假红的主因）。
 - reassembler 补归一器引入的字面 `\_`／`` \` `` 转义还原（原样透传会出现 `\\_` 计数漂移）。
 - `yuanwen::render` 的 table 分支补回开标签属性（`class`/`id`）：原按 inner 重建 `<table>` 丢失属性，特殊表往返不等。
-- `yuanwen::normalize` 裸 URL 规则：排除 `[` `]` 避免把 `)[^footnote]` 吞入导致整段跳过；剥离尾随标点／不成对右括号时保留 suffix（`<url>).`），修复 MD034 及原规则会丢弃尾随 `,;:` 的文字层缺陷；空有序项标记（仅 `5.` 无尾随空格）纳入全 `1.` 归一，修复 MD029。经转换器重转 68 个受影响词条（69 个 `en/` 文件），`baseline/entries.json` 同步，`sep check en-lint --strict` 通过（073-A3.4 CI 红项修复）。
+- `yuanwen::normalize`：`>` 空行按空行处理（列表邻接不再插空行，引块单 `>` 成为规范形）；裸 URL 规则：排除 `[` `]` 避免把 `)[^footnote]` 吞入导致整段跳过；剥离尾随标点／不成对右括号时保留 suffix（`<url>).`），修复 MD034 及原规则会丢弃尾随 `,;:` 的文字层缺陷；空有序项标记（仅 `5.` 无尾随空格）纳入全 `1.` 归一，修复 MD029。经转换器重转 68 个受影响词条（69 个 `en/` 文件），`baseline/entries.json` 同步，`sep check en-lint --strict` 通过（073-A3.4 CI 红项修复）。
 - `checks::math` 全库检查把 `unescape(&md_norm)` 提到逐式循环外（语义不变；全库 2031s→126s，golden `check_math` 回到 600s 门限内）。
 - 060-T1 遗留 golden 三条按现行行为重录：`grammar_audit`（G-7 规则移除）、`measure_audit`（M-2／M-4／M-6 误报排除）、`qchain`（action.md measure items 1→0）；`tools/golden/cases/*/expected.json` 与当前 Rust 行为一致。
 - `sep-core/src/checks/{cite,measure}.rs` 补 `cargo fmt`（2026-12-17 CI Rust 内核格式门红项）。
