@@ -291,7 +291,6 @@ We can standardize the argument as:
 > *Premise*: Anyone who comes into the United States of America illegally ... is not a lawful combatant.
 > *Implicit Premise*: All people who deserve to be treated as prisoners of war are people who are lawful combatants.
 > *Conclusion*: Anyone who comes into the United States of America illegally doesn’t deserve to be treated as a prisoner of war.
->
 
 As in many other cases, this argument’s implicit premise identifies the link that ties the explicit premise to the conclusion. In other enthymemes, the conclusion of an argument may be implicit. In a debate over the question whether witnesses to a particular crime can be trusted, an arguer might state: “*They* are friends of the accused, and no friends of the accused can be trusted.” In this context, such claims clearly imply that the witnesses cannot be trusted. This is a claim that needs to be recognized as an implicit conclusion in an attempt to standardize this argument.
 
@@ -503,7 +502,6 @@ The most common approach to argument schemes combines a pattern of argument with
 > 1. Is A someone who can be trusted?
 > 1. Is T consistent with what other experts assert?
 > 1. Is A’s assertion of T based on evidence?
->
 
 Prakken 2010b understands argument schemes as inference rules. On this account, some critical questions ensuring the truth of an argument’s premises, others ensuring that the context of the inference is appropriate. Another approach to schemes builds the answers to critical questions into a ‘full’ definition of the scheme, treating them as required premises in convincing instances of the scheme. Taking this approach, the scheme *Argument from Authority* can be defined as follows.
 

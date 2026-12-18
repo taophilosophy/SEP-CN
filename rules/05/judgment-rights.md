@@ -2,6 +2,8 @@
 
 **判官只读**：判定“是否合规”的工具不应同时具备写回能力；能写的工具只当修理工。这是 ADR-0062 立“en 冻结”后的延伸口径——可写的判定器等于可改的尺子。
 
+**判官须复刻写盘链（ADR-0127，2026-12-18）**：判定“派生物与源是否一致”的判官必须与被判对象的写盘链**同视图、同后处理**，否则恒报假差。B3.1 往返判官（`sep assemble roundtrip`）的固定序列：①按词条设置上游 `local.js` 宏表（`html/<slug>/local.js`）；②取补丁后的 `html/<slug>/index.html` 与 `html/<slug>/notes.html`（**不在** `en/<slug>/`）；③`convert_from_parts` 期间开特殊表 HTML 与上下标 HTML（与 `convert entry --normalize` 同）；④`normalize_markdown`（ADR-0121）；⑤链接等值只比文字、不比本地化目标（ADR-0122）。此复刻属“同视图”，不是收窄判据；除已批准的表示层外仍逐字节比，禁以“判官等值”消音。引块空行规范形：列表邻接不插空行、引块尾部不落 `>`（`yuanwen::render` 尾部 `trim_end_matches('\n')`），`en` 语料按此单形刷新（ADR-0127）。
+
 | 判定对象 | 唯一判官 | 不应承担 |
 | ---- | ---- | ---- |
 | `en/` 结构有效性（可解析、标签/注释配对） | `sep check en-source`＋`sep check en-integrity` | markdown 格式化工具、LaTeX |

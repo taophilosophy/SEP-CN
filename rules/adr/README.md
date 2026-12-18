@@ -154,3 +154,8 @@
 | [0120](0120-en-markdown千文件变动前置批准.md) | en markdown 千文件变动前置批准（一次操作／批次写入或重写 `en/**/*.md` ≥1000 件，或覆盖全部 `en/` 的重转，须先询用户并取得明确批准；不得拆批规避；批准不继承） | accepted |
 | [0121](0121-Markdown-lint中英共用与转换链集成.md) | Markdown lint 中英共用规则面与 1.1／1.2／1.3 集成（`MD060` compact＋aligned_delimiter、CJK 记 2；中文加 md-padding＋autocorrect；en 不通过改转换器／补丁，禁关规则；补丁与转换规则分工；`lint-en` 只读 CI） | accepted |
 | [0122](0122-en-Related-Entries本地交叉引用.md) | en Related Entries 本地交叉引用（相对／绝对／归档 SEP 条目链接统一为 `../<letter>/<slug>.md`；内层方括号转义；本地目标缺失只登记 `missing_entry_links`／TSV，不回退外链、不删链；纳入 1.1／1.2／1.3 验收） | accepted |
+| [0123](0123-主题通用化与按卷TOC.md) | 主题通用化：核心＋预设＋按卷 TOC（放弃 GitBook 适配；`zola-sep` 由 SEP 专属改为通用文档主题＋SEP 预设；按卷目录与两套目录切换） | accepted |
+| [0124](0124-数学渲染单文件MathJax-3.2.2.md) | 数学渲染改用单文件 MathJax 3.2.2（CSP 与零外联约束） | superseded（0125） |
+| [0125](0125-恢复MathJax-4与自托管字形.md) | 恢复 MathJax 4.1.3 并自托管 newcm 字形（禁止无安全／功能理由的降级；取代 0124） | accepted |
+| [0126](0126-术语在线通道冻结退役与Python面清零.md) | 术语在线通道冻结退役与 Python 面清零（四件 Python 工具退役；`tools/*.py` 清零、防复发门） | accepted |
+| [0127](0127-B3.1判官复刻写盘链与引块空行规范形.md) | B3.1 判官复刻写盘链与引块空行规范形（notes 包路径、词条宏表、归一化、链接文字、特殊表开关；引块空行单形与尾部不落 `>`；判官只读、禁收窄判据） | accepted |

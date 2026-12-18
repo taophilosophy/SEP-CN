@@ -46,7 +46,7 @@
 - `sep clean --cache --go` 对已被逐文件清理回收的目标（如 `script/__pycache__`）不再报错，保持幂等。
 - `sep check en-patches --refresh`：以 Rust 重生成 `INDEX.json`，取代已退役的 `specs/039` Python 生成器；`--root` 相对路径下 `git apply --check` 的补丁路径先规范化（Windows `\\?\` 前缀剥离）。
 - `baseline/en-patches/` 四个补丁（P-001/002/003/005）的 hunk 上下文按当前 `html/` 重生成，`git apply --check` 全部可应用。
-- `sep assemble roundtrip`（B3.1 判官）与现行转换链对齐：补 `normalize_markdown`、链接文字等值（ADR-0121/0122）、特殊表格渲染开关与词条宏表；全库 `en` 1,876 件复判 **1,875 不动点／1 残差（99.95%，2026-12-18）**。
+- `sep assemble roundtrip`（B3.1 判官）与现行转换链对齐：补 `normalize_markdown`、链接文字等值（ADR-0121/0122）、特殊表格渲染开关与词条宏表；全库 `en` 1,876 件复判 **1,876 不动点／0 残差（100%，2026-12-18）**。
 - `yuanwen::inline`：宏展开后再折数学空白（不 trim），修复宏模板空格与源空格叠加造成的 7 件往返漂移。
 - `assembly::reassemble`：空列表项标记（`*`／`5.` 行）按列表项往返；表内 `$$…$` 还原为“行内数学 + 字面 `$`”；`\_` 等转义标点占位符不再当空白（星号紧贴、em 内容 trim）。
 - `yuanwen::render`：figlabel 落在原始 HTML 表格行内时星号用 `&#42;` 与表格消毒同形（zeno-elea 判例）。

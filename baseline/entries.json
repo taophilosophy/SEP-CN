@@ -87319,9 +87319,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-informal.md",
-        "sha256": "c194dbe08039c8a88af8a57e161ee0e6161721854500979cfcfead687b78e7f6",
+        "sha256": "3e2227a12384765cd675749aa6011b0b84816e623e837cd5edb84e7f49a4a5ff",
         "source_sha256": "df35565a99bbccba84bc737464a2d05c358cc6b1152febfba43cd5f867014247",
-        "converted_at": "2026-12-18T04:28:23Z",
+        "converted_at": "2026-12-18T13:23:49Z",
         "cite_markers": 64,
         "cite_defs": 141,
         "supplements": [],
@@ -154286,9 +154286,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/w/wittgenstein-atomism.md",
-        "sha256": "a652a202fdd7e135ec798e1a7ce7a0e370f1ec6bbd2b7753198dd5a49fec16cc",
+        "sha256": "cbb9b2612cdb8cb29ceef17052327335937f9bc1d9b8709f86390d3cfff3f6bd",
         "source_sha256": "4598d15b77a2538fee4994f3b8d83e6dbe977837769061e7c21d470d34b5fdab",
-        "converted_at": "2026-12-16T19:18:24Z",
+        "converted_at": "2026-12-18T13:23:52Z",
         "cite_markers": 28,
         "cite_defs": 61,
         "supplements": [],
@@ -155730,5 +155730,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-18T05:38:59Z"
+  "updated_at": "2026-12-18T13:23:53Z"
 }

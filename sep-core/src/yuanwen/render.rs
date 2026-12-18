@@ -351,6 +351,9 @@ pub fn render_blocks(blocks: &[RawBlock], ctx: &mut Ctx, bib_container: bool) {
                 render_blocks(&super::extract_blocks_raw(&prepared), &mut sub, false);
                 let body = sub.out.join("\n").trim().replace(BR_MARK, "\n");
                 let body = BLANK_RUN_RE.replace_all(&body, "\n\n").to_string();
+                // 引块末尾的空行不承载内容（`<br />` 收尾/尾空段）：落盘不写尾部 `>`。
+                // 否则 R 侧尾 `<br />` 与 C 块边界各发一个 `>`（logic-informal 判例）。
+                let body = body.trim_end_matches('\n').to_string();
                 if !body.is_empty() {
                     ctx.out.push(String::new());
                     for ln in body.split('\n') {
@@ -802,6 +805,14 @@ mod tests {
         assert!(out.contains("outer"), "{out}");
         assert!(out.contains("inner"), "{out}");
         assert!(out.contains("tail"), "{out}");
+    }
+
+    #[test]
+    fn blockquote_trailing_blank_not_emitted() {
+        // logic-informal 判例：引块以 `<br />` 收尾时不落盘尾部 `>`。
+        let out = render_html("<blockquote><p>a</p><br /></blockquote>", "t");
+        assert!(out.contains("> a"), "{out}");
+        assert!(!out.trim_end().ends_with('>'), "{out}");
     }
 
     #[test]
