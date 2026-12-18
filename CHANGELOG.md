@@ -32,6 +32,7 @@
 - `deny.toml` 精确豁免旧版 `windows-sys 0.61`／`windows-link 0.2`（anstream 1.0 与 tokio 的传递依赖分裂；新版仍受检，上游统一后删除）；允许集加 `unused-allowed-license = "allow"`，消除“允许但未遇到”告警。
 - README／CONTRIBUTING 的旧 Python 命令更新为现行 `sep` 子命令。
 - `cli/` 按域拆分（`check/fetch/term/catalog/journal/ops`）后补四域分发测试，含 `wrong_domain` 兜底。
+- 规则：新增 ADR-0127（B3.1 判官复刻写盘链、引块空行规范形）；`rules/05/judgment-rights.md` 增“判官须复刻写盘链”条款；`rules/adr/README.md` 补登 0123–0127。
 - 073-A3.4／ADR-0126 Python 面清零：退役根级 `pyproject.toml`／`uv.lock`／`.venv`（`layout.json` v4、`rules/01` 同步），移除 CI `checks.yml` 的 setup-python、`codeql.yml` 的 python 语言位、`sonar.yml` 的 4 条 python 规则键；ADR-0098 标 superseded（0126）。
 - `yuanwen::citations`：链接作者名可匹配引文且为已有标记序列去重；`en/` 14 件相应重转换（`baseline/entries.json` sha256／cite_markers 同步）。
 - `baseline/en-patches` 四个补丁重新生成 hunk 上下文，并经 `sep check en-patches --refresh` 重建 `INDEX.json`。
