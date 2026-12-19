@@ -269,6 +269,8 @@ pub enum CheckCommand {
     PythonZero,
     /// 目录标题层独立复算（073-A3.6：P1–P8／P11／P13／P14）
     TocTitles,
+    /// 本地可选 TBX parity（073-B3 T048；不在 --list-gates／CI 矩阵）
+    TermbaseParity,
 }
 
 #[derive(Debug, Subcommand)]
@@ -618,6 +620,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::CatalogNetwork { gate } => crate::checks::catalog_network::run(root, gate),
                     CheckCommand::PythonZero => crate::checks::python_zero::run(root),
                     CheckCommand::TocTitles => crate::checks::toc_titles::run(root),
+                    CheckCommand::TermbaseParity => crate::termbase::local_parity(root),
                 },
             }
         }
@@ -798,6 +801,17 @@ mod tests {
         let env = run(&["audit", "citations", "check"], &root);
         assert_eq!(env.exit_code, EXIT_OK);
         assert_eq!(env.data["count"].as_u64(), Some(0));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn termbase_parity_is_local_optional_and_skips_without_tbx() {
+        let root = empty_root("termbase-parity");
+        let env = run(&["check", "termbase-parity"], &root);
+        assert_eq!(env.command, "check.termbase-parity");
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["status"], "skipped");
+        assert!(env.data["reason"].as_str().is_some_and(|s| s.contains("未入库")));
         std::fs::remove_dir_all(&root).ok();
     }
 }

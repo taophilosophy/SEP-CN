@@ -30,3 +30,10 @@
 - RNG 只描述结构（元素、属性、id 模式、descrip 类型枚举）；**不替代** `sep termbase check` 的必填、计数摘要复算与幂等校验。
 - 反例只覆盖结构面；必填缺失类（如缺 `key` descrip）RNG 因 descrip 可多可少而不拒，属“schema 与校验器职责不同”，未纳入 V22 的“结论一致”集合，已在表外说明。
 - 文件：`baseline/termbase/schema/terms.rng`、`persons.rng`。
+
+## 4 2026-12-19 现行表复跑
+
+- 范围：按 2026-12-19 现行 `baseline/termbase/terms.tbx`（10,030 个 `conceptEntry`）与 `persons.tbx`（4,935 个）重跑；仍为一次性 `lxml 6.2.1` 验证（脚本在 `%TEMP%`，不入库、不进 CI、不写 `pyproject.toml`）。
+- 正例：terms `true`；persons `true`。
+- 反例（同一组三项）：根 `style="foo"` → lxml `false`／Rust `termbase check` exit 1；删 `<tbxHeader>` → `false`／exit 1；`conceptEntry` id 前缀 `x-` → `false`／exit 1；三项 `consistent=true`。
+- 结论：`consistent_all=true`。§2 的 2026-12-06 历史对账记录保留；本轮仅补现行快照复跑证据。

@@ -61,3 +61,10 @@ B 组整改中可归属本会话的文件已按批准方案全部落地：标准
 - **B5 现行门禁**：`sep check --all` 现为 **28/28**（新增 `toc-titles`），非 27/27；main CI `6f57726b7` 的 Rust／checks／format／sonar／CodeQL／Scorecard 全 success（2026-12-19）。
 - **仍留项**：T048（Rust 本地 optional parity 等价，未实现；现由 `rust.yml` termbase 作业承担）、T050（真实 CI 红→绿演练未做）、T091 现行 TBX 上 RNG 复跑未做；B3 保持部分完成，其余 B1／B2／B4／B5 完成。
 - 标准在线方法限制与采购待用户事项同 §4；`secondary.md` v1 历史口径未改。
+
+## 7 2026-12-19 B3 收口（T048／T050／T091）
+
+- **T048**：Rust `sep check termbase-parity` 落地（`termbase::local_parity`＋`CheckCommand::TermbaseParity`）；不入 `--list-gates`／CI 矩阵，缺 TBX 显式 skipped，齐全时两表 × (`check-idempotent`／`render-check`／`check-md`) 共 6 项。现行实跑 `status=ok`、6 项全绿；`--list-gates` 28 项无该命令；单测通过（缺件 skip）。
+- **T050**：隔离 worktree 真实 CI 红→绿——红 run `50494477067`（`f25c9f545`）`termbase` 作业 `error[E_MD]` exit 1，checks `50494477037` 预期失败；revert 绿 run `50495969643`（`624d5d855`）全 job success，checks `50495969690` success。
+- **T091**：现行 `terms.tbx` 10,030／`persons.tbx` 4,935 复跑 lxml 6.2.1：两正例 true、三反例 false 且 Rust exit 1，`consistent_all=true`。
+- 状态更新：上述三项关闭；B3 10 项全闭合，B 组 5／5 完成。§4 第 1／2／4 项由本节取代（历史记录保留）；§4 第 3 项已由 §6 关闭；§4 第 5–8 项边界仍有效。

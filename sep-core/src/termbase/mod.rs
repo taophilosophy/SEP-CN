@@ -345,6 +345,68 @@ pub enum TermbaseCommand {
     },
 }
 
+/// 073-B3 T048：本地可选 TBX parity 档（`sep check termbase-parity`）。
+///
+/// 原 `check_all.py` 的 OPTIONAL parity 两项在 Python 退役后的 Rust 等价物：
+/// 不入 `--list-gates`／27+1 门 CI 矩阵；TBX 未入库时显式 skipped（退出 0）；
+/// 两表各自跑 `check --idempotent`、`render --check`、`check-md`，任一失败即违例。
+pub fn local_parity(root: &Path) -> Envelope {
+    use serde_json::json;
+
+    let missing: Vec<&str> = ["terms", "persons"]
+        .into_iter()
+        .filter(|kind| {
+            let file = if *kind == "terms" { "terms.tbx" } else { "persons.tbx" };
+            !root.join("baseline/termbase").join(file).is_file()
+        })
+        .collect();
+    if !missing.is_empty() {
+        let reason = format!(
+            "baseline/termbase/{} 未入库；本地 optional parity 显式 skip",
+            missing
+                .iter()
+                .map(|k| format!("{k}.tbx"))
+                .collect::<Vec<_>>()
+                .join("、")
+        );
+        return Envelope::new("check.termbase-parity", crate::EXIT_OK).with_data(json!({
+            "status": "skipped",
+            "reason": reason,
+            "checks": [],
+        }));
+    }
+    let mut checks = Vec::new();
+    let mut errors = Vec::new();
+    let mut failed = false;
+    for kind in ["terms", "persons"] {
+        let results = [
+            ("check-idempotent", extract::run_check(root, kind, true)),
+            ("render-check", render::run(root, kind, true)),
+            ("check-md", render::check_md(root, kind)),
+        ];
+        for (name, env) in results {
+            let ok = env.is_ok();
+            if !ok {
+                failed = true;
+                errors.push(crate::Diagnostic::error(
+                    "E_TERMBASE_PARITY",
+                    format!("{kind} {name} 失败（exit {}）", env.exit_code),
+                ));
+            }
+            checks.push(json!({"kind": kind, "name": name, "ok": ok, "exit_code": env.exit_code}));
+        }
+    }
+    let code = if failed { crate::EXIT_VIOLATION } else { crate::EXIT_OK };
+    let mut env = Envelope::new("check.termbase-parity", code).with_data(json!({
+        "status": if failed { "fail" } else { "ok" },
+        "checks": checks,
+    }));
+    if !errors.is_empty() {
+        env = env.with_errors(errors);
+    }
+    env
+}
+
 pub fn run(root: &Path, command: TermbaseCommand) -> Envelope {
     match command {
         TermbaseCommand::Extract {

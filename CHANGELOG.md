@@ -26,6 +26,7 @@
 - `sep-core/tests/a_group_evidence.rs`：A5.1／A5.2／A5.6／A1.5／A1.6 证据防回归 4 例；`task::tests::backfill_fields_populates_scope_and_drops_legacy` 1 例。
 - `sep check render-artifacts --exclude <dir>`（可重复；073-C1 复核整改）：G29 中文硬门一次扫 `public` 并排除 `en`／`zh`，补覆盖根级 `index.html`／`404.html`；`render-artifacts` 增根级测试。
 - `sep audit citations build --admit`（073-F1 复核整改）：默认 fail-closed 拒绝未裁新条目；`--admit` 以 `pending` 入账，20 必填字段与枚举校验、人工 `quote_lang`／`origin_lang` 保护、`refreshed` 统计与 F3 canonical hash＋`norm_hash`。
+- `sep check termbase-parity`（073-B3 T048）：本地可选 TBX parity（terms／persons 各查 idempotent／render／check-md，缺 TBX 显式 skipped；不入 `--list-gates`／CI 矩阵）。
 - `rules/adr/0129-术语指纹算法与profile版本规则.md`（B4 TBD-08）；标准基线 v2（`specs/069-tbx-standardization/results/standards/baseline.tsv`，19 条官方 URL／阶段／日期校正）；`specs/073-residual-consolidation/results/{a0-0b,b,c,d,f,h}-*.md` 复核整改证据。
 
 ### Changed

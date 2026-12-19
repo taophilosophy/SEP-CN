@@ -51,6 +51,7 @@ cargo deny check
 | `sep check summary` | `tools/check_summary.py` | R4（T063） | `tools/golden/cases/check_summary` |
 | `sep check taskfile` | `tools/check_taskfile_invariant.py` | R4（T064） | `tools/golden/cases/check_taskfile` |
 | `sep check --all` | 上述八门并行编排 | R4（T065） | `specs/064-flow-spec-audit/results/t065-bench.json` |
+| `sep check termbase-parity` | 本地可选 TBX parity（073-B3 T048；不入 `--list-gates`／CI 矩阵） | 069 WP-05 | 现行实跑 6 项 ok；缺 TBX 显式 skipped |
 | `sep check fidelity` | `tools/check_yuanwen_fidelity.py` | R6（T081） | `tools/golden/cases/check_fidelity` |
 | `sep check style` | `tools/check_style.py` | R6（T082） | `tools/golden/cases/check_style` |
 | `sep check academic` | `tools/check_academic.py` | R6（T083） | `tools/golden/cases/check_academic` |

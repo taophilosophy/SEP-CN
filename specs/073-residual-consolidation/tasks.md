@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 53）
+# 073 任务清单（勾选摘要，rev 54）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -11,6 +11,7 @@
 > 2026-12-11 rev 8：A0.0 首轮完成，计数 114／51／63（A 组 25／39）；删除 20 件、缓删 1 件、修 Rust 3 组老化、登记 4 件真实缺口。证据 `results/a0-0-report.md`。
 > 2026-12-15 rev 16（用户签认 2026-12-15）：用户裁定**目标面＝仓内可执行面清零**（tools＋tests＋golden＋活跃 specs 脚本＋CI＋文档命令；约 446 件历史 specs 脚本冻结登记、不迁 Rust）。补遗新增 A0.0b（单列）与 A3.5／A3.6／A3.7／A3.8（A 组 39→43）；**计数口径修正**：A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余。实测 A 组 27 完成／16 剩余；合计 119／54／65（入册时）。
 > 2026-12-19 当前计数（rev 53）：合计 **119** 单元——已完成 **65**、剩余 **54**；分组见文末“计数”表与 rev 53 记录（A 42／43＋单列 4／4，B 4／5，C 3／3，D 5／7，E 0／5，F 2／3，G 1／2，H 3／4，I 1／35，Z 0／8）。
+> 2026-12-19 rev 54（B3 收口）：T048 本地 optional parity＋T050 真实 CI 红→绿演练＋T091 现行表复跑完成；B 组 5／0，合计 **119** 单元——已完成 **66**、剩余 **53**（剩余＝A4.3 1＋D5／D7 2＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 5／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/b-group-audit-2026-12-19.md` §7、`069 results/m7/wp05.md`、`069 results/m8/t091-rng-report.md`。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
@@ -73,7 +74,7 @@
 
 - [x] B1 T022 WP-03 残项（T028；render 字节／幂等／check-md；2026-12-05 删 Python 版，证据 `results/b1-baseline-2026-12-05.md`）
 - [x] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证；证据 `069 results/m4/wp04.md`）——**2026-12-19 补证**：T035 由壳仓站点部署 run `50439295205`（2026-12-19T03:44:24Z，commit `f428721`，success；zh 硬门 G29 与 linkcheck broken=0）补证（另 quality run `50439295170` success；local 实跑已验；见 `results/b-group-audit-2026-12-19.md`）
-- [ ] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）——**部分完成（2026-12-19 复核整改）**：T041–T047、T049 完成；T048 本地 optional parity 等价与 T050 真实 CI 红→绿演练待补（不声称完成；见 `results/b-group-audit-2026-12-19.md`）
+- [x] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）——**完成（2026-12-19 B3 收口）**：T041–T047、T049 前轮完成；本轮关闭 T048 Rust 本地 optional parity（`sep check termbase-parity`：现行实跑 `status=ok`、6 项全绿，不入 `--list-gates`／CI 矩阵，缺 TBX 显式 skipped；单测通过）、T050 真实 CI 红→绿演练（红 run `50494477067`：`termbase` 作业 `error[E_MD]` exit 1；revert 绿 run `50495969643` 全 job success，checks `50495969690` success）、T091 现行 TBX lxml 6.2.1 复跑（terms 10,030／persons 4,935；两正例 true，3 反例 false 且 Rust exit 1，`consistent_all=true`）；见 `results/b-group-audit-2026-12-19.md` §7。
 - [x] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**23 完成／2 不适用（T086／T105 条件任务）**；T098 已裁分支合并（ADR-0119）；T091 V22 已对账（lxml 2 正 3 反全一致）；见 `069 results/m8/b4-report.md`、`t090-t103-report.md`、`t091-rng-report.md`；**2026-12-19 补**：ADR-0129、标准 baseline v2（A19／E0）、b4 证据校正（T091 历史快照注记；见 `results/b-group-audit-2026-12-19.md`）
 - [x] B5 T026 069 收口（T051–T053，3 项）——**3 项已执行**（`069 results/m9/wp06.md`）；2026-12-10 复核关闭：`check stages` 红项 0（原记 ST5 红已消），`sep check --all` 27 门 26 绿，唯一红 `unittest` 归 golden 陈旧（A3.1／Z1 前置），非 B5 遗留；证据 `results/b5-close-2026-12-10.md`；**2026-12-19 现行口径**：`sep check --all` 28/28 门（`sep check --list-gates` 28 项；`results/b-group-audit-2026-12-19.md`）
 
@@ -182,7 +183,7 @@
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
 | A | 43 | 42 | 1 |
-| B | 5 | 4 | 1 |
+| B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 5 | 2 |
 | E | 5 | 0 | 5 |
@@ -191,7 +192,7 @@
 | H | 4 | 3 | 1 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 65 | 54 |
+| 合计 | 119 | 66 | 53 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
