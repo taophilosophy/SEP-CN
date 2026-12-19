@@ -45,4 +45,5 @@
 - **D6**：因两条原文列补正，现行“第二列为 —”归并行 **334** 行（`d6-alias.tsv`／`d6-judgments.tsv` 重生成，全不补 334）。
 - **D3**：`d3-groups-current.tsv` 重生成，现行 `relations --all` ① 25 组全部命中 27 组判例；`—` 组当前成员 12,201（旧快照 12,205）；判例表与 `d3-collisions.tsv` 保持 27 组冻结记录，D7 验证通过。
 - **D7**：`d7_closure` 常数改为 D1 49／D5 289／D6 334／D3 27，`real_repo_d7_closure` 通过；现行三清单 0 未判、当前 25 组全有判例。D5／D7 收口。
-- **仍留内容项**：`专家知识`、《宗义摩尼鬘》、I-c 遗留并键／疑似撞形申请、`persons.tpl.md` 43 行、`stare decisis` 域归属等不属 D5／D7 自动判定；保留为后续内容裁定或 I 组 backlog。
+- **persons.tpl 复核更正**：`baseline/termbase/persons.tpl.md` 与渲染件 `zh/ren-ming-biao.md` 的 43 行登记格式示例实际均在代码围栏内（L5081–L5125 开闭），不在围栏外；`d_group_data.py` 解析已跳过（不进入 14,965 登记行）。保留为模板说明，不迁 TBX；§2 第 4 项按此关闭，无需改数据。
+- **仍留内容项**：`专家知识`、《宗义摩尼鬘》、I-c 遗留并键／疑似撞形申请、`stare decisis` 域归属等不属 D5／D7 自动判定；保留为后续内容裁定或 I 组 backlog。
