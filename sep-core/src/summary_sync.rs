@@ -853,4 +853,198 @@ mod tests {
         assert!(latest_snapshot(&root).is_none());
         fs::remove_dir_all(&root).ok();
     }
+
+    // ---- 080 补遗：summary_sync 写路径端到端 ----
+
+    const SS_HTML: &str = "<!DOCTYPE html><html><head><meta name=\"citation_title\" content=\"Alpha Entry\"><meta name=\"citation_author\" content=\"Author, A.\"></head><body><!-- BEGIN ARTICLE HTML --><h1>Alpha Entry</h1><div id=\"pubinfo\"><em>First published Mon Jan 1, 2024</em></div><p>Body text.</p><!-- END ARTICLE HTML --></body></html>";
+
+    fn ss_fixture(tag: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        write(&root, "zh/SUMMARY.md", "* [Alpha](a/alpha.md)\n* [Beta](b/beta.md)\n");
+        write(&root, "zh/a/alpha.md", "# Alpha\n\n正文 [Beta](b/beta.md)\n");
+        write(&root, "zh/b/beta.md", "# Beta\n\n见 [Alpha](a/alpha.md)\n");
+        write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [
+                {"slug": "alpha", "title": "Alpha Entry", "authors": ["Author, A."]},
+                {"slug": "beta", "title": "Beta"}
+            ]})
+            .to_string(),
+        );
+        root
+    }
+
+    #[test]
+    fn mu_lu_s_dedupe_removes_repeated_links() {
+        let root = unique("dedupe");
+        assert_eq!(mu_lu_s_dedupe(&root).exit_code, crate::EXIT_INPUT_MISSING);
+        let text = "# 目录\n* [Alpha](a/alpha.md)\n* [Beta](b/beta.md)\n* [Alpha 重复](a/alpha.md)\n* [Gamma](c/gamma.md)\n* [Beta 重复](b/beta.md)\n";
+        write(&root, "zh/mu-lu-s.md", text);
+        let env = mu_lu_s_dedupe(&root);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["duplicates_removed"], 2);
+        let lines = env.data["lines"].as_array().unwrap();
+        assert_eq!(lines.len(), 2);
+        let after = fs::read_to_string(root.join("zh/mu-lu-s.md")).unwrap();
+        assert!(!after.contains("Alpha 重复") && !after.contains("Beta 重复"), "{after}");
+        assert!(after.contains("a/alpha.md") && after.contains("b/beta.md") && after.contains("c/gamma.md"));
+        // 幂等：已有去重结果再跑不再删除
+        let env = mu_lu_s_dedupe(&root);
+        assert_eq!(env.data["duplicates_removed"], 0);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn migrate_plan_reports_renames_and_cluster_children() {
+        let root = unique("migrate");
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "* [Alpha](z/alpha.md)\n* [Beta](b/beta.md)\n* [Natural Kind Theory](n/old-name.md)\n",
+        );
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"items": [
+                {"slug": "alpha", "title": "Alpha"},
+                {"slug": "beta", "title": "Beta"},
+                {"slug": "natural-kind", "title": "Natural Kind Theory"},
+                {"slug": "alias", "alias_of": "alpha", "title": "Alias"}
+            ]})
+            .to_string(),
+        );
+        let env = migrate_plan(&root);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["file_renames"], 1);
+        assert_eq!(env.data["phase2_cluster_children"], 1);
+        let plan: Value = serde_json::from_str(
+            &fs::read_to_string(root.join("specs/001-sep-sync-pipeline/migration-plan.json")).unwrap(),
+        )
+        .unwrap();
+        let renames = plan["renames"].as_array().unwrap();
+        assert_eq!(renames.len(), 1);
+        assert_eq!(renames[0]["old"], "n/old-name.md");
+        assert_eq!(renames[0]["new"], "n/natural-kind.md");
+        assert_eq!(renames[0]["slug"], "natural-kind");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn apply_remove_dry_run_then_executes() {
+        let root = ss_fixture("remove");
+        assert_eq!(apply_remove(&root, "ghost", false).exit_code, crate::EXIT_DATA_ERROR);
+        // dry-run：只出计划，不动文件
+        let env = apply_remove(&root, "alpha", false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["summary_line"], "a/alpha.md");
+        assert_eq!(env.data["delete_file"], "a/alpha.md");
+        let refs = env.data["referenced_by"].as_array().unwrap();
+        assert!(
+            refs.iter().any(|r| r.as_str().unwrap_or("") == "zh/b/beta.md"),
+            "{refs:?}"
+        );
+        assert!(root.join("zh/a/alpha.md").exists());
+        // 执行
+        let env = apply_remove(&root, "alpha", true);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["executed"], true);
+        assert!(!root.join("zh/a/alpha.md").exists());
+        let summary = fs::read_to_string(root.join("zh/SUMMARY.md")).unwrap();
+        assert!(!summary.contains("a/alpha.md"), "{summary}");
+        assert!(summary.contains("b/beta.md"), "{summary}");
+        let base: Value =
+            serde_json::from_str(&fs::read_to_string(root.join("baseline/entries.json")).unwrap()).unwrap();
+        let slugs: Vec<&str> = base["entries"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter_map(|e| e["slug"].as_str())
+            .collect();
+        assert_eq!(slugs, vec!["beta"]);
+        assert!(base.get("updated_at").is_some());
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn apply_rename_dry_run_lists_references_and_missing() {
+        let root = ss_fixture("rename");
+        assert_eq!(
+            apply_rename(&root, "ghost", "ghost2", false).exit_code,
+            crate::EXIT_DATA_ERROR
+        );
+        let env = apply_rename(&root, "alpha", "alpha-new", false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["old"], "a/alpha.md");
+        assert_eq!(env.data["new"], "a/alpha-new.md");
+        let refs = env.data["links_to_rewrite"].as_array().unwrap();
+        assert!(
+            refs.iter().any(|r| r.as_str().unwrap_or("") == "zh/b/beta.md"),
+            "{refs:?}"
+        );
+        assert!(
+            refs.iter().any(|r| r.as_str().unwrap_or("") == "zh/SUMMARY.md"),
+            "{refs:?}"
+        );
+        assert!(root.join("zh/a/alpha.md").exists(), "dry-run 不得移动文件");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn apply_add_writes_summary_stub_baseline_and_guards() {
+        let root = unique("add");
+        write(&root, "zh/SUMMARY.md", "* [Beta](b/beta.md)\n");
+        write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [
+                {"slug": "alpha", "title": "Alpha Entry", "authors": ["Author, A."]},
+                {"slug": "notitle", "title": ""}
+            ]})
+            .to_string(),
+        );
+        write(&root, "baseline/en-patches/INDEX.json", "{}");
+        write(&root, "html/alpha/index.html", SS_HTML);
+        // 缺基线与缺 title
+        assert_eq!(
+            apply_add(&root, "ghost", "幽灵", None, false).exit_code,
+            crate::EXIT_DATA_ERROR
+        );
+        assert_eq!(
+            apply_add(&root, "notitle", "无题", None, false).exit_code,
+            crate::EXIT_DATA_ERROR
+        );
+        let env = apply_add(&root, "alpha", "阿尔法", None, false);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["added"], "alpha");
+        assert_eq!(env.data["file"], "a/alpha.md");
+        assert_eq!(env.data["link_text"], "阿尔法 Alpha Entry (A. Author)");
+        assert_eq!(env.data["anchor"], "append（上游顺序无锚点，回退尾部）");
+        assert_eq!(env.data["convert_ok"], true, "{}", env.data);
+        let summary = fs::read_to_string(root.join("zh/SUMMARY.md")).unwrap();
+        assert!(
+            summary.contains("* [阿尔法 Alpha Entry (A. Author)](a/alpha.md)"),
+            "{summary}"
+        );
+        assert!(root.join("zh/a/alpha.md").is_file());
+        let base: Value =
+            serde_json::from_str(&fs::read_to_string(root.join("baseline/entries.json")).unwrap()).unwrap();
+        let alpha = base["entries"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .find(|e| e["slug"] == "alpha")
+            .unwrap();
+        assert_eq!(alpha["zh_doc"], "zh/a/alpha.md");
+        assert!(alpha["yuanwen"]["sha256"].is_string(), "{alpha}");
+        // 目标文件已存在 → 拒绝重复添加
+        let env = apply_add(&root, "alpha", "阿尔法", None, false);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("目标文件已存在")),
+            "{:?}",
+            env.errors
+        );
+        fs::remove_dir_all(&root).ok();
+    }
 }

@@ -13,6 +13,7 @@
 - CI 覆盖率作业：`cargo llvm-cov` 生成 lcov 报告并上传产物；行覆盖最低门按 `specs/080` 逐级上调：46%（2026-12-14 初值；CI Linux 实测 46.13%）→52%（2026-12-15 实测 61.70% 后上调）→56%→60%（2026-12-16，各级连续两次 CI 绿后上调）。
 - `specs/080` 覆盖率补测第一波：新增约 130 例单测（覆盖 checks、termbase、assembly、merkle、patch_pool、summary_sync、campaign、catalog_snapshot 等模块），本地行覆盖 51.75%→73.60%。
 - 080 补遗（2026-12-16）：`termbase/harvest` 10 例、`fetch/all` 4 例、`assembly/cli` 8 例、`yuanwen` 7 例、`assembly/reassemble` 2 例；并补 B3.1 判官对齐回归。
+- 080 补遗（2026-12-19）：`termbase::flow` 4 例、`termbase::relations` 3 例、`summary_sync` 6 例；本地行覆盖 78.87%。
 - `sep clean --cache`：`state`（运行报告）与 `script`（会话草稿）改为逐文件保留期清理（删过期、留新、回收空目录），报告新增 `eligible_files`／`eligible_bytes`。
 - `sep check python-zero`（073-A3.8；ADR-0126）：防 Python 面复发门（`tools/**/*.py` 不许存在、`specs/**/*.py` ⊆ 冻结清单、活跃文档无 Python 调用命令）；取代原 CI `unittest` 过渡门并进入 `check --all` 门禁矩阵。
 - `sep check toc-titles`（073-A3.6）：`specs/059 recheck.py` 迁 Rust（P1–P8／P11d 旧影子／P13／P14 标题层复算）。
