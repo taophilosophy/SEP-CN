@@ -747,4 +747,241 @@ mod tests {
         assert_eq!(items[0].target, "此在");
         assert_eq!(validate(&items)["errors"].as_array().unwrap().len(), 0);
     }
+
+    // ---- 080 补遗：tbx_export 解析／校验／导出／样本 ----
+
+    fn tbx_write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).unwrap();
+        }
+        std::fs::write(p, content).unwrap();
+    }
+
+    const TBX_REG: &str = "## A\n\n| 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| Alpha | Dasein | 此在 | a/demo | ADR | 2026-12-01 |\n| Beta | — | 乙 | b/demo | ADR | 2026-12-02 |\n| Gamma | GammaSrc | 伽马 | g/demo | ADR | 2026-12-04 |\n";
+    const TBX_CON: &str = "| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| Alpha | 定义A | 本体论 | 相关 Beta | 依据A | 2026-12-03 |\n| Gamma | 定义G | 认识论 | — | 依据G | 2026-12-04 |\n";
+    const TBX_REN: &str = "## A\n\n| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| Abelard | 阿伯 | 阿伯拉尔 | 法国 | 1079-1142 | demo | ADR | 2026-12-05 |\n";
+
+    fn tbx_root(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-tbxexp-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        tbx_write(&root, "zh/shu-yu-biao.md", TBX_REG);
+        tbx_write(&root, "baseline/term-concepts.md", TBX_CON);
+        tbx_write(&root, "zh/ren-ming-biao.md", TBX_REN);
+        root
+    }
+
+    #[test]
+    fn escape_and_attr_helpers() {
+        assert_eq!(xml_escape("a<b&c>d"), "a&lt;b&amp;c&gt;d");
+        assert_eq!(quote_attr("a\"b\nc\td\re&f"), "\"a&quot;b&#10;c&#9;d&#13;e&amp;f\"");
+        assert_eq!(py_repr("a'b\\c"), "'a\\'b\\\\c'");
+    }
+
+    #[test]
+    fn parse_rows_and_concepts_merge_concept_fields() {
+        let root = tbx_root("concepts");
+        let reg = parse_rows(&root.join("zh/shu-yu-biao.md"));
+        let con = parse_rows(&root.join("baseline/term-concepts.md"));
+        assert_eq!(reg.len(), 3);
+        assert_eq!(reg[0].section, "A");
+        assert_eq!(con.len(), 2);
+        let items = concepts(&reg, &con).unwrap();
+        assert_eq!(items.len(), 3);
+        assert_eq!(reg.len(), 3);
+        let alpha = items.iter().find(|r| r.key == "Alpha").unwrap();
+        assert_eq!(alpha.source, "Dasein");
+        assert_eq!(alpha.target, "此在");
+        assert_eq!(alpha.definition, "定义A");
+        assert_eq!(alpha.field, "本体论");
+        assert_eq!(alpha.relation, "相关 Beta");
+        assert_eq!(alpha.date, "2026-12-03", "概念表非空日期应覆盖登记日期");
+        assert_eq!(alpha.source_ref, "依据A");
+        assert_eq!(alpha.first, "a/demo");
+        let beta = items.iter().find(|r| r.key == "Beta").unwrap();
+        assert_eq!(beta.source, "", "空占位符 — 归一为空");
+        assert_eq!(beta.date, "2026-12-02");
+        let gamma = items.iter().find(|r| r.key == "Gamma").unwrap();
+        assert_eq!(gamma.definition, "定义G");
+        assert_eq!(gamma.source, "GammaSrc");
+        // 重复键／空键错误分支
+        let dup = [Row::default(), Row::default()].map(|_| {
+            let mut r = Row::default();
+            r.cells.push(("键".to_string(), "Alpha".to_string()));
+            r
+        });
+        assert!(concepts(&dup, &[]).err().unwrap_or_default().contains("键重复"));
+        let mut empty = Row::default();
+        empty.cells.push(("键".to_string(), " ".to_string()));
+        assert!(concepts(&[empty], &[]).err().unwrap_or_default().contains("空键行"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn migrate_items_limits_and_maps_views() {
+        let root = tbx_root("migrate");
+        let reg = parse_rows(&root.join("zh/shu-yu-biao.md"));
+        let con = parse_rows(&root.join("baseline/term-concepts.md"));
+        let name = parse_rows(&root.join("zh/ren-ming-biao.md"));
+        let items = migrate_items(&reg, &con, &name, 10);
+        assert_eq!(items.len(), 4);
+        let a = items.iter().find(|r| r.key == "Alpha").unwrap();
+        assert_eq!(a.view, "shu-yu");
+        assert_eq!(a.section, "A");
+        assert_eq!(a.definition, "定义A");
+        let p = items.iter().find(|r| r.key == "Abelard").unwrap();
+        assert_eq!(p.view, "ren-ming");
+        assert_eq!(p.alias, "阿伯");
+        assert_eq!(p.nationality, "法国");
+        assert_eq!(p.life, "1079-1142");
+        assert_eq!(p.definition, "人名条目");
+        assert_eq!(p.field, "人名");
+        // limit=1 每类各取 1 条
+        let limited = migrate_items(&reg, &con, &name, 1);
+        assert_eq!(limited.len(), 2);
+        assert_eq!(limited[0].key, "Alpha");
+        assert_eq!(limited[1].key, "Abelard");
+        assert!(migrate_items(&reg, &con, &name, 0).is_empty());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn render_view_formats_and_escapes_cells() {
+        let mut a = base("K1", "", "A|B");
+        a.date = "2026-12-01".to_string();
+        a.first = "demo".to_string();
+        let mut p = base("P", "Abelard", "阿伯拉尔");
+        p.view = "ren-ming".to_string();
+        p.alias = "阿伯".to_string();
+        p.date = "2026-12-02".to_string();
+        let shu = render_view(&[a, p.clone()], "shu-yu");
+        assert!(
+            shu.starts_with("| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |"),
+            "{shu}"
+        );
+        assert!(shu.contains("| K1 | — | A\\|B | demo | — | 2026-12-01 |"), "{shu}");
+        assert!(!shu.contains("Abelard"), "{shu}");
+        let ren = render_view(&[p], "ren-ming");
+        assert!(
+            ren.starts_with("| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现 | 依据 | 裁定日期 |"),
+            "{ren}"
+        );
+        assert!(
+            ren.contains("| Abelard | 阿伯 | 阿伯拉尔 | — | — | — | — | 2026-12-02 |"),
+            "{ren}"
+        );
+    }
+
+    #[test]
+    fn validate_reports_errors_and_warnings() {
+        let mut bad = base("", "", "");
+        bad.status = "weird".to_string();
+        bad.view = "bad".to_string();
+        bad.date = "2026/12/01".to_string();
+        bad.owner.clear();
+        let res = validate(&[bad]);
+        let errs = res["errors"].as_array().unwrap();
+        let all = errs
+            .iter()
+            .map(|v| v.as_str().unwrap_or(""))
+            .collect::<Vec<_>>()
+            .join("|");
+        for needle in [
+            "缺 conceptEntry/@id",
+            "缺 term",
+            "状态非法",
+            "日期缺失",
+            "缺 owner",
+            "view 非法",
+        ] {
+            assert!(all.contains(needle), "缺 {needle}: {all}");
+        }
+        let mut cur = base("K", "S", "T");
+        cur.id = "K".to_string();
+        cur.date = "2026-12-01".to_string();
+        let res = validate(&[cur.clone(), cur]);
+        assert!(
+            res["errors"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|v| v.as_str().unwrap_or("").contains("重复 conceptEntry/@id"))
+        );
+        assert!(
+            res["warnings"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|v| v.as_str().unwrap_or("").contains("缺定义"))
+        );
+    }
+
+    #[test]
+    fn run_export_check_and_sample_paths() {
+        let root = tbx_root("run");
+        // 导出为文本（不写盘）
+        let env = run(&root, None, None, None, None, None, None, None, 0);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["items"], 3);
+        let text = env.data["text"].as_str().unwrap();
+        assert!(
+            text.contains("<tbx") && text.contains("conceptEntry"),
+            "{}",
+            &text[..200.min(text.len())]
+        );
+        // 写盘（out 父目录需已存在）
+        std::fs::create_dir_all(root.join("out")).unwrap();
+        let env = run(&root, None, None, None, Some("out/terms.tbx"), None, None, None, 0);
+        assert_eq!(env.data["out"], "out/terms.tbx");
+        assert!(root.join("out/terms.tbx").is_file());
+        // 校验：缺文件 / 坏 XML / 好文件 / 违规文件
+        let env = run(&root, None, None, None, None, Some("nope.tbx"), None, None, 0);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        tbx_write(&root, "badxml.tbx", "<not-xml");
+        let env = run(&root, None, None, None, None, Some("badxml.tbx"), None, None, 0);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        let env = run(&root, None, None, None, None, Some("out/terms.tbx"), None, None, 0);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?} data={}", env.errors, env.data);
+        let bad_tbx = text.replace("type=\"status\">current", "type=\"status\">weird");
+        tbx_write(&root, "bad-status.tbx", &bad_tbx);
+        let env = run(&root, None, None, None, None, Some("bad-status.tbx"), None, None, 0);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(env.errors.iter().any(|e| e.code == "E_TBX_INVALID"));
+        // 样本：缺 --sample-views
+        let env = run(&root, None, None, None, None, None, Some("sample.tbx"), None, 1);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(
+            &root,
+            None,
+            None,
+            None,
+            None,
+            None,
+            Some("sample.tbx"),
+            Some("views"),
+            1,
+        );
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["items"], 2);
+        assert!(root.join("sample.tbx").is_file());
+        assert!(root.join("views/shu-yu-sample.md").is_file());
+        assert!(root.join("views/ren-ming-sample.md").is_file());
+        // 缺登记册
+        std::fs::remove_file(root.join("zh/shu-yu-biao.md")).unwrap();
+        let env = run(&root, None, None, None, None, None, None, None, 0);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        // 重复键 → 数据错误
+        tbx_write(
+            &root,
+            "zh/shu-yu-biao.md",
+            &format!("{TBX_REG}| Alpha | — | 重 | a/demo | ADR | 2026-12-01 |\n"),
+        );
+        let env = run(&root, None, None, None, None, None, None, None, 0);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        std::fs::remove_dir_all(&root).ok();
+    }
 }

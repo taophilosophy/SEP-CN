@@ -279,4 +279,107 @@ mod tests {
         let p = probe_text("Achinstein, P., 2001. The Book of Evidence, Oxford.");
         assert!(!likely_chinese(&p));
     }
+
+    // ---- 080 补遗：标题归一、单件分析与 run 汇总 ----
+
+    #[test]
+    fn canon_heading_variants() {
+        assert_eq!(canon_heading("Bibliography"), Some("Bibliography"));
+        assert_eq!(canon_heading("bibliography of works"), Some("Bibliography"));
+        assert_eq!(canon_heading("Secondary Literature"), Some("Secondary Literature"));
+        assert_eq!(canon_heading("Other Sections"), None);
+    }
+
+    #[test]
+    fn analyze_slug_sections_links_and_probe() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-biblio-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let dir = root.join("html/alpha");
+        std::fs::create_dir_all(&dir).unwrap();
+        let html = "\
+<html><body>
+<h2 id=\"Bib\">Bibliography</h2>
+<ul>
+<li><a href=\"https://doi.org/10.1000/x\">doi</a></li>
+<li><a href=\"https://ctext.org/analects\">Analects</a> 中国哲学 阎步克</li>
+</ul>
+<h2>Secondary Literature</h2>
+<p><a href=\"https://doi.org/10.1000/y\">More</a></p>
+<h2>Other</h2>
+<p>ignored</p>
+</body></html>";
+        std::fs::write(dir.join("index.html"), html).unwrap();
+        let r = analyze_slug(&root, "alpha").expect("analysis");
+        let secs = r["sections"].as_array().unwrap();
+        assert_eq!(secs.len(), 2);
+        assert_eq!(secs[0]["heading"], "Bibliography");
+        assert_eq!(secs[0]["items"], 2);
+        assert_eq!(secs[0]["links"], 2);
+        assert_eq!(secs[0]["top_domains"]["doi.org"], 1);
+        assert_eq!(secs[0]["top_domains"]["ctext.org"], 1);
+        assert_eq!(secs[0]["likely_chinese"], true);
+        assert_eq!(secs[1]["heading"], "Secondary Literature");
+        assert_eq!(secs[1]["likely_chinese"], false);
+        // 缺文件 / 无正典标题
+        assert!(analyze_slug(&root, "ghost").is_none());
+        std::fs::create_dir_all(root.join("html/empty")).unwrap();
+        std::fs::write(root.join("html/empty/index.html"), "<h2>Intro</h2>").unwrap();
+        assert!(analyze_slug(&root, "empty").is_none());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_aggregates_slugs_and_flags() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-biblio-run-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        for (slug, body) in [
+            ("alpha", "<h2>Bibliography</h2><ul><li>阎步克 中国哲学</li></ul>"),
+            (
+                "beta",
+                "<h2>References</h2><ul><li><a href=\"https://doi.org/1\">x</a></li><li><a href=\"https://doi.org/2\">y</a></li></ul>",
+            ),
+        ] {
+            let d = root.join("html").join(slug);
+            std::fs::create_dir_all(&d).unwrap();
+            std::fs::write(d.join("index.html"), body).unwrap();
+        }
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [{"slug": "alpha"}, {"slug": "beta"}]}).to_string(),
+        )
+        .unwrap();
+        let env = run(
+            &root,
+            &["alpha".to_string(), "beta".to_string(), "ghost".to_string()],
+            false,
+        );
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let data = &env.data;
+        assert_eq!(data["audited"], 3);
+        assert_eq!(data["total_items"], 3);
+        assert_eq!(data["flagged_entries"], 1);
+        assert_eq!(data["top_link_domains"]["doi.org"], 2);
+        assert_eq!(data["flagged"][0]["slug"], "alpha");
+        // --all 走 baseline 清单
+        let env = run(&root, &[], true);
+        assert_eq!(env.data["audited"], 2);
+        assert_eq!(env.data["flagged_entries"], 1);
+        // 无 slug 且非 all → 用法错误
+        let env = run(&root, &[], false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::remove_dir_all(&root).ok();
+    }
 }

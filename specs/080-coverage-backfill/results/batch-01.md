@@ -58,18 +58,20 @@
 | `termbase::flow` | 4 | 缺／坏输入分支、插入＋池 publish＋dry-run、缺锚点／二分失败不写盘、中文主形告警；修 `bisect_insert` 跳表头缺陷 |
 | `termbase::relations` | 3 | 四节报告＋TSV／Markdown 写出＋绝对路径、all／nonstub 选择、`tsv_cell` 截断与 slug 助手 |
 | `summary_sync` | 6 | `mu_lu_s_dedupe`、`migrate_plan`（改名＋cluster 计数）、`apply_remove` 干跑／执行、`apply_rename` 干跑引用、`apply_add` 写盘与守卫 |
+| `termbase::tbx_export` | 6 | 转义助手、`parse_rows`/`concepts` 合并与错误、`migrate_items` 限流与视图映射、`render_view` 转义、`validate` 错误／告警、`run` 导出／校验／样本路径 |
+| `checks::biblio` | 3 | 标题归一、单件分析与探针、`run` 汇总／`--all`／用法错误 |
 
-`cargo test --locked` 当前 **1,212 passed／0 failed**（lib；另集成 4＋6＋5＋3＋4＋6 例全过，2026-12-19 复核轮；含并行批次新增）。
+`cargo test --locked` 当前 **1,222 passed／0 failed**（lib；另集成 4＋6＋5＋3＋4＋6 例全过，2026-12-20 复核轮；含并行批次新增）。
 
 本地覆盖率终态复测（2026-12-19，树干净，`cargo llvm-cov --lib --summary-only`，无跳过）：
 
 | 指标 | 覆盖 | 未覆盖 | 比例 |
 | ---- | ----: | ----: | ----: |
-| 行 | 63,842 | 13,487 | **78.87%** |
-| 区域 | — | — | 78.00% |
-| 函数 | — | — | 79.53% |
+| 行 | 64,194 | 13,089 | **79.61%** |
+| 区域 | 91,344 | 19,437 | 78.72% |
+| 函数 | — | — | 80.19% |
 
-较上一波本地 73.60% 提升 5.27 个百分点（`termbase::harvest`／`yuanwen`／`assembly::cli`／`termbase::flow` 98.89%／`termbase::relations` 97.93%／`summary_sync` 72.64%）。CI 侧终态实测（`46d855e93` 的 coverage 作业）：行 **75.32%**（62,145 行／15,336 未覆盖）、区域 74.54%、函数 75.55%；仍以 `cargo llvm-cov report --fail-under-lines 60` 为硬门。`sep check --all` 终态 27/27 全绿（2026-12-19）。
+较上一波本地 73.60% 提升 6.01 个百分点（`termbase::harvest`／`yuanwen`／`assembly::cli`／`termbase::flow` 98.89%／`termbase::relations` 97.93%／`summary_sync` 72.64%／`termbase::tbx_export` 93.90%／`checks::biblio` 98.72%）。CI 侧终态实测（`46d855e93` 的 coverage 作业）：行 **75.32%**（62,145 行／15,336 未覆盖）、区域 74.54%、函数 75.55%；仍以 `cargo llvm-cov report --fail-under-lines 60` 为硬门。`sep check --all` 终态 27/27 全绿（2026-12-19）。
 
 ## 未完成（留待下一波）
 
