@@ -3,8 +3,8 @@
 *.md linguist-generated=false
 *.md linguist-documentation=false
 *.md linguist-detectable=true
-# 默认启用文本自动规范化
-* text=auto
+# 默认启用文本自动规范化并统一 LF（Windows CI 检出不得转 CRLF）
+* text=auto eol=lf
 # 明确指定 Markdown / 文本使用 LF
 *.md  text eol=lf
 *.txt text eol=lf
