@@ -30,7 +30,7 @@
 2. 不改被测代码的生产行为（确需可测性改造时单独出卡，并在 `results/refactors.md` 逐条登记理由）。
 3. 不补 `bin/sep.rs` 的进程级 e2e（由现有 `golden` 与 CI 冒烟覆盖）。
 4. 不以 `#[ignore]`、`cfg(test)` 排除或删断言的方式"提高"覆盖率。
-5. 不把覆盖率门与既有 27 门禁混排（覆盖率是独立作业，见 `.github/workflows/rust.yml`）。
+5. 不把覆盖率门与既有 28 门禁混排（覆盖率是独立作业，见 `.github/workflows/rust.yml`）。
 
 ### 0.5 验收判据（rules/08 §4，二值可执行）
 

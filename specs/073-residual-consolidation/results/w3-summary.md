@@ -73,3 +73,5 @@ python specs/073-residual-consolidation/bin/d5_variants.py
 python specs/073-residual-consolidation/bin/d6_judge.py
 python specs/073-residual-consolidation/bin/d7_check.py
 ```
+
+> **2026-12-19 复核整改**：D5 `严谨性` 改判误报、`约翰·柯林斯` 留项关闭；D6 两条原文列补正；TBX 现 10,030 术语／14,965 登记行，`relations --all` 现 25／510／50；D5 现行 302 形（新增 51）待 Z4 复算，D7 仅旧快照闭合、现行未闭合。历史 `d7_check.py` 已迁 `sep-core/tests/d7_closure.rs`（新增纠正记录测试）；详见 `d-group-audit-2026-12-19.md`。

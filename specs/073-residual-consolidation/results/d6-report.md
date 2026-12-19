@@ -38,3 +38,5 @@ python specs/073-residual-consolidation/bin/d6_judge.py       # 336 行，不补
 ```
 
 `termbase relations --all` 的别名计数 510（D6 未写库；旧记 511 含 1 行代码围栏示例）。
+
+> **2026-12-19 复核整改**：`vijñaptimātra / weishi` 原文列补 `Vijñaptimātra (विज्ञप्तिमात्र)`，`aspect(rnam pa) / ākāra` 原文列补 `ākāra (आकार)`（wisdomlib 有独立条目，撤回“查无”结论）；其余 4 条“查无”未取得可访问反证，待 Z4 逐条复核；当前 336 行键集与现行别名集合一致，180／336 行号漂移仅作历史快照注记。详见 `d-group-audit-2026-12-19.md`。

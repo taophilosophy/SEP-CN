@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 7）
+# 073 任务清单（勾选摘要，rev 53）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -10,16 +10,17 @@
 > 2026-12-10 rev 7（用户裁定，任务书 rev 3 同步）：Python 删除改为 **A0.0 复核＋替换确认即删**——对件 Rust 替换先经 A0.0 以**当前** Python 重跑差异复核（禁引用移植时旧 parity），再通过本件验收（parity 全等／测试等价／CI 同面实跑绿）后当场 `git rm`，不再归 A3.2；A3.2 收窄为 13 retire＋6 Tier C＋uv 链路与终验。A2.2／A2.3／A2.4 原“删 Python 归 A3.2”注记与 A3.1 旧迁移口径作废，改为 A0.0 复核＋验收全等即删（rev 7）；新增 A0.0 单列计数，合计 114／50／64（A2.2／A2.3／A2.4 因删除未执行重开）。
 > 2026-12-11 rev 8：A0.0 首轮完成，计数 114／51／63（A 组 25／39）；删除 20 件、缓删 1 件、修 Rust 3 组老化、登记 4 件真实缺口。证据 `results/a0-0-report.md`。
 > 2026-12-15 rev 16（用户签认 2026-12-15）：用户裁定**目标面＝仓内可执行面清零**（tools＋tests＋golden＋活跃 specs 脚本＋CI＋文档命令；约 446 件历史 specs 脚本冻结登记、不迁 Rust）。补遗新增 A0.0b（单列）与 A3.5／A3.6／A3.7／A3.8（A 组 39→43）；**计数口径修正**：A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余。实测 A 组 27 完成／16 剩余；合计 119／54／65（入册时）。
+> 2026-12-19 当前计数（rev 53）：合计 **119** 单元——已完成 **65**、剩余 **54**；分组见文末“计数”表与 rev 53 记录（A 42／43＋单列 4／4，B 4／5，C 3／3，D 5／7，E 0／5，F 2／3，G 1／2，H 3／4，I 1／35，Z 0／8）。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
-- [x] **A0b 壳站 CI 全绿**：`quality` 与“站点部署”两条红工作流根因定位并修复——① builder 单测非 hermetic（`../docs` 依赖调用方 cwd，CI 不检出 docs 即红）；② 17 处 en 锚点不存在（上游 HTML 标题自带短 id／旧式 `<a name>`，`en/` 镜像按标题文字重算 slug 致断）。修法：**只在壳仓 builder 转换层继承上游标题 id**，`en/` 与 `html/` 零改动，`yuanwen.py` 未改；余 1 处上游自身死锚（`recursive-functions#1.6`，目标二义）走站点层显式豁免＋勘误表 §二十五 登记。验证：builder 27＋6 测试绿（移走 docs 软链亦绿）、`bun run build` 成功、`bun run check` 三关全过、`test:quality` 9/9、`linkcheck broken=0 ignored=1`（修前 17）。证据 `results/shell-ci-anchor-fix.md`
+- [x] **A0b 壳站 CI 全绿**：`quality` 与“站点部署”两条红工作流根因定位并修复——① builder 单测非 hermetic（`../docs` 依赖调用方 cwd，CI 不检出 docs 即红）；② 17 处 en 锚点不存在（上游 HTML 标题自带短 id／旧式 `<a name>`，`en/` 镜像按标题文字重算 slug 致断）。修法：**只在壳仓 builder 转换层继承上游标题 id**，`en/` 与 `html/` 零改动，`yuanwen.py` 未改；余 1 处上游自身死锚（`recursive-functions#1.6`，目标二义）走站点层显式豁免＋勘误表 §二十五 登记。验证：builder 27＋6 测试绿（移走 docs 软链亦绿）、`bun run build` 成功、`bun run check` 三关全过、`test:quality` 9/9、`linkcheck broken=0 ignored=1`（修前 17）。证据 `results/shell-ci-anchor-fix.md`；**2026-12-19 复核**：修复验证通过，壳仓 deploy run `50439295205`（commit `f428721`，success；zh 硬门 G29 与 linkcheck broken=0）与 quality run `50439295170` success
 - [x] **A0c 部署触发链改造**：实测确认两个缺口——① 主题仓／内容仓 push **不触发**壳仓（壳仓只监听自身 push/schedule）；② 高频 cron 被实质降频（`7,37` 的 59 次运行中位间隔 8.37 小时，达成率约 6%；对照组 3 次/天的低频 cron 达成率也仅 61%，即降频为账号级普遍现象）。用户裁定“只靠定时轮询、不引跨仓 token”。改造：`cron: "17 0,6,12,18 * * *"` 低频开窗 ＋ `tools/poll-upstream.sh` 窗口内每 5 分钟 `ls-remote` 轮询（320 分钟窗口，受 6 小时作业上限约束），有变立即更新子模块并构建；`sync` 放独立并发组 `poll-upstream`（否则长跑会把 push 构建堵在 `pages` 组外最长 5 小时）；子模块更新后按用户要求留在 `main`（`merge-base --is-ancestor` 判真领先，避免误报）。验证：push 档两条 CI 连跑两次全绿、手动同步档两次全绿、本地窗口实测抓到双指针变化、探针已清理。证据 `results/trigger-chain-test.md`
 
 ## A 必要前提与 I 组交付门（43；A0.0／A0.0b 单列）
 
 - [x] A0.0 存量 Python 替换差异复核（**完成首轮**：`tools/*.py` 195→175，20 件 `git rm`；缓删 `check_summary.py`（Rust 缺 `--sync-headers`）；Rust 跟随修正转换器 12-10/12-11 三项＋format-closure 12-11＋catalog-network G2；发现 4 件真实缺口 `logic/punct/register audit`＋`check_terms`；全库 format-closure 2,424 件 0/0、catalog-network G1–G5 全绿、pair-index 四部深等、term_relations 逐字节相等；golden 6 例重录；证据 `results/a0-0-report.md`、`a0-0-python-rust-diff.tsv`）
-- [x] A0.0b 台账与死引用刷新（**完成（2026-12-15）**：tool-inventory 195→131 逐件对账（66 条已删标日期／提交、2 条台账外入账，盘上＝ported 48／partial 4／missing 4／retire 13＋golden 2＋tests 60）；a0-0-report 标历史快照；死引用 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5、1 历史注记）；`rules/05/tools.md` 计数同步）
+- [x] A0.0b 台账与死引用刷新（**完成（2026-12-15）**：tool-inventory 195→131 逐件对账（66 条已删标日期／提交、2 条台账外入账，盘上＝ported 48／partial 4／missing 4／retire 13＋golden 2＋tests 60）；a0-0-report 标历史快照；死引用 35 条／18 文件入 `results/a0-0b-deadrefs.tsv`（34 待 A3.5、1 历史注记）；`rules/05/tools.md` 计数同步）；**2026-12-19 复核**：历史路径补全至 **205** 条（0 在盘／205 已删；`results/a0-0b-report.md`）
 - [x] A0 I 组开工门（7 条全绿＋用户签“可开工”并批准写库；证据 `results/handoff-gate-074.md`）
 - [x] A1.1 T001 路径与表头修复（Rust 主＋Python oracle；3 回归；证据 `results/a1-1-1-2-report.md`）
 - [x] A1.2 T002 `--all` 模式（1,889 件；分节 TSV；`results/a1-relations-all.tsv`）
@@ -37,7 +38,7 @@
 - [x] A2.4 T033 辅助链 parity 汇总（parity 已完成：9 ported＋2 retire、三门绿；**rev 7 重开**：对件删除待 A0.0 复核＋消费者核查；`results/a2-4-report.md`）
 - [x] A2.5 T034 task_ops 残项（spec flags／三级匹配／--docs 定点／错误码 1-2-3；e2e 7/7；`results/a2-5-report.md`）
 - [x] A2.2b 1.1 lint 门：**写 `en/` 命令面＝`apply-add`**（经 `entry_slug` 产主件＋补充件）；重建后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121/0122）——**完成（2026-12-13）**：首增量（2026-12-12）共享 `en_lint` 模块与 `sep check en-lint` 落地、`entry_slug` 内存复检；修 `apply-add` 归一开关与有序列表编号缺陷（归一全库主件全等 917→1195）；补遗（2026-12-12）MD060、跨页／notes 锚点解析、已知缺失基线（`results/a2-lint-supplement-report.md`）；**收口（2026-12-13）**：`apply-add` 挂 `en_gate`（现盘主件＋补充件复检），默认只报告、`--en-lint-gate` 红退 1；e2e 12/12（`bin/a2_2b_e2e.py`）；**口径修正**：`rebuild_catalog` 只写 baseline 两账、summary 其余子命令不写 `en/`（Python 原版文件头即注“不写回 en/_catalog/”），均不属门面；余 113 处 HTML 纯度待 ADR（与 A2.3b 同留项）、`rules/pipeline.json` markdownlint 登记待 ADR
-- [x] A2.3c HTML 纯度 113 处修复（用户 2026-12-13 裁定：弃行内代码，改**反斜杠转义**）——**完成（2026-12-13）**：上游 `&lt;…&gt;` 实体解码后成 CommonMark 标签形态，Zola／pandoc 实测渲染**丢字**；转换器文本层 `unescape` 后对非白名单标签形态两端加 `\`（`\<…\>`），判据与 `en_lint::literal_tag_spans` 同源（转换器所修即判据所判）；Rust＋Python 双改；45 件重生成（写前前置门：归一后仅本次规则＋既有修正）；**html-purity 113→0、真实 markdownlint 全库 0、en_lint 全库 0**；重生成暴露两处回归均在转换器层修复（MD029 列表全 `1.`、MD051 notes 链接转脚注引用）；判据分叉修复三类（MD060 尾管道不计、`\` 计宽、MD049 掩码）；reassemble parity 判据收窄（oracle 不重录）；`cargo test` 499 passed；证据 `results/a2-3c-report.md`、`bin/a2_3c_precheck.py`、`bin/a2_3c_regen.py`
+- [x] A2.3c HTML 纯度 113 处修复（用户 2026-12-13 裁定：弃行内代码，改**反斜杠转义**）——**完成（2026-12-13）**：上游 `&lt;…&gt;` 实体解码后成 CommonMark 标签形态，Zola／pandoc 实测渲染**丢字**；转换器文本层 `unescape` 后对非白名单标签形态两端加 `\`（`\<…\>`），判据与 `en_lint::literal_tag_spans` 同源（转换器所修即判据所判）；Rust＋Python 双改；45 件重生成（写前前置门：归一后仅本次规则＋既有修正）；**html-purity 113→0、真实 markdownlint 全库 0、en_lint 全库 0**；重生成暴露两处回归均在转换器层修复（MD029 列表全 `1.`、MD051 notes 链接转脚注引用）；判据分叉修复三类（MD060 尾管道不计、`\` 计宽、MD049 掩码）；reassemble parity 判据收窄（oracle 不重录）；`cargo test` 499 passed；证据 `results/a2-3c-report.md`、`bin/a2_3c_precheck.py`、`bin/a2_3c_regen.py`；**2026-12-19 复核**：全 en 单反斜杠转义 `\<` 197／`\>` 197 覆盖 47 件（旧 189／43 为 12-13 快照），notes 相对残留 0；见 `results/a2-3c-report.md`
 - [x] A2.3b 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接（ADR-0121/0122）——**主体完成（2026-12-13）**：`sep check en-lint`（MD004／MD022／MD049／MD060／HTML 纯度／本地链接／锚点）；判据与真实 markdownlint 对拍一致（MD060 94/94）；en 全库 markdownlint **0 issue**；MD060 255→0、MD049 53→0、锚点缺失 5→0、缺失链接 30 全在基线；新增 `sep convert normalize` 与 6 例 golden（en_lint_clean／md004／md022／md049／md060／links）；**HTML 纯度 113 处留项**：须先立 ADR 定表示层口径（回转义破坏 I2/I3）；证据 `results/a2-lint-supplement-report.md`
 - [x] A2.5b 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121/0122）——**完成（2026-12-12）**：三命令接共享 `en_lint`（compare 取变更 slug、detect-updates 取队列、reopen 仅 `--upstream-sync`）；默认只报告，`--en-lint-gate` 硬红（compare 3／detect-updates 1／reopen 3）；已知缺失基线只对新增判红；e2e 9/9；证据 `results/a2-5b-report.md`、`bin/a2_5b_e2e.py`
 
@@ -71,16 +72,16 @@
 ## B 069 TBX 收口（5）
 
 - [x] B1 T022 WP-03 残项（T028；render 字节／幂等／check-md；2026-12-05 删 Python 版，证据 `results/b1-baseline-2026-12-05.md`）
-- [x] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证；证据 `069 results/m4/wp04.md`）
-- [x] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）
-- [x] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**23 完成／2 不适用（T086／T105 条件任务）**；T098 已裁分支合并（ADR-0119）；T091 V22 已对账（lxml 2 正 3 反全一致）；见 `069 results/m8/b4-report.md`、`t090-t103-report.md`、`t091-rng-report.md`
-- [x] B5 T026 069 收口（T051–T053，3 项）——**3 项已执行**（`069 results/m9/wp06.md`）；2026-12-10 复核关闭：`check stages` 红项 0（原记 ST5 红已消），`sep check --all` 27 门 26 绿，唯一红 `unittest` 归 golden 陈旧（A3.1／Z1 前置），非 B5 遗留；证据 `results/b5-close-2026-12-10.md`
+- [x] B2 T023 WP-04（069 T031–T037，7 项；写入器清零／站点验证；证据 `069 results/m4/wp04.md`）——**2026-12-19 补证**：T035 由壳仓站点部署 run `50439295205`（2026-12-19T03:44:24Z，commit `f428721`，success；zh 硬门 G29 与 linkcheck broken=0）补证（另 quality run `50439295170` success；local 实跑已验；见 `results/b-group-audit-2026-12-19.md`）
+- [ ] B3 T024 WP-05（069 T041–T050，10 项；三次 parity／回退演练／CI termbase 作业；证据 `069 results/m7/wp05.md`、ADR-0117）——**部分完成（2026-12-19 复核整改）**：T041–T047、T049 完成；T048 本地 optional parity 等价与 T050 真实 CI 红→绿演练待补（不声称完成；见 `results/b-group-audit-2026-12-19.md`）
+- [x] B4 T025 WP-07（069 T081–T105，25 项；标准／追溯／并发／零 unsafe／Merkle）——**23 完成／2 不适用（T086／T105 条件任务）**；T098 已裁分支合并（ADR-0119）；T091 V22 已对账（lxml 2 正 3 反全一致）；见 `069 results/m8/b4-report.md`、`t090-t103-report.md`、`t091-rng-report.md`；**2026-12-19 补**：ADR-0129、标准 baseline v2（A19／E0）、b4 证据校正（T091 历史快照注记；见 `results/b-group-audit-2026-12-19.md`）
+- [x] B5 T026 069 收口（T051–T053，3 项）——**3 项已执行**（`069 results/m9/wp06.md`）；2026-12-10 复核关闭：`check stages` 红项 0（原记 ST5 红已消），`sep check --all` 27 门 26 绿，唯一红 `unittest` 归 golden 陈旧（A3.1／Z1 前置），非 B5 遗留；证据 `results/b5-close-2026-12-10.md`；**2026-12-19 现行口径**：`sep check --all` 28/28 门（`sep check --list-gates` 28 项；`results/b-group-audit-2026-12-19.md`）
 
 ## C 064 残项（3）
 
-- [x] C1 T016 G29 渲染残留扫描接线（不恢复已删工作流；壳仓 `deploy.yml` build job＋本地红／绿实跑；`results/c1-render-artifacts.md`）
-- [x] C2 T017 G31 机检误报词表（四器共用；`tools/data/inspection-false-positives.json` v1；`results/c2-false-positives.md`）
-- [x] C3 T018 G32 术语生命周期（未用撤回／并键＋审计日志；`results/c3-flow-lifecycle.md`）
+- [x] C1 T016 G29 渲染残留扫描接线（不恢复已删工作流；壳仓 `deploy.yml` build job＋本地红／绿实跑；`results/c1-render-artifacts.md`）——**2026-12-19 复核**：G29 根级页面扫描修复（`--exclude en --exclude zh` 覆盖根级 `index.html`／`404.html` 与字母目录），壳仓 deploy run `50439295205`（commit `f428721`）zh 硬门 0 残留、linkcheck broken=0；见 `results/c-group-audit-2026-12-19.md`
+- [x] C2 T017 G31 机检误报词表（四器共用；`tools/data/inspection-false-positives.json` v1；`results/c2-false-positives.md`）——**2026-12-19 复核**：现行词表 v3（6 条）／证据 JSON `results/c2-false-positives-v3-2026-12-19.json`（suppressed logic 78／register 19／measure 1／punct 4）／`false_positive_list.errors` 非空判红（`E_FALSE_POSITIVES`）／四例 golden 同步 v3；见 `results/c2-false-positives.md` §7、`results/c-group-audit-2026-12-19.md`
+- [x] C3 T018 G32 术语生命周期（未用撤回／并键＋审计日志；`results/c3-flow-lifecycle.md`）——**2026-12-19 复核**：并键语义（`from` 键＋`from.alias` 去重保序、输出 `skipped_aliases`）＋审计 fail-closed（`E_AUDIT`、`tbx_written`）＋4 新回归测试；见 `results/c3-flow-lifecycle.md` §7、`results/c-group-audit-2026-12-19.md`
 
 ## D 关系处置（7）
 
@@ -88,9 +89,9 @@
 - [x] D2 T041 分行键格式统一（半角 `键(限定语)`＋`formerId`；4 个全角键归一；`results/d2-format.md`）
 - [x] D3 T042 27 组真撞形逐组规范句（豁免 8／处置 17／残余并键 2；`results/d3-cases.md`、`d3-report.md`）
 - [x] D4 T043 表头污染修复＋① 项 28→27（并修 `term` 键误杀；2026-12-06 再修代码围栏示例计入；`results/d4-header-fix.md`）
-- [x] D5 T044 译法变体层撞形检测（251 形 0 未判，3 改定候选；`results/d5-report.md`）
-- [x] D6 T045 别名补齐判定（真实归并行 510 中 336 行判不补／补 0；旧记 511 含 1 行示例；`results/d6-report.md`）
-- [x] D7 T046 W3 收口（双向核对＋`w3-summary.md`；`bin/d7_check.py`；2026-12-06 第二轮复核 `results/d-group-review-2.md`）
+- [ ] D5 T044 译法变体层撞形检测（251 形 0 未判，3 改定候选；`results/d5-report.md`）——**部分完成（2026-12-19 复核整改）**：历史 251 快照完成；现行复算 302 形含 51 新候选待 Z4；严谨性改误报、John Collins 留项关闭（见 `results/d-group-audit-2026-12-19.md`）
+- [x] D6 T045 别名补齐判定（真实归并行 510 中 336 行判不补／补 0；旧记 511 含 1 行示例；`results/d6-report.md`）——**2026-12-19 复核**：补两原文列 `vijñaptimātra`／`aspect`（撤回“查无”结论；`radical evil` 按体例置 `—`），余 4 条“查无”待 Z4；见 `results/d-group-audit-2026-12-19.md`
+- [ ] D7 T046 W3 收口（双向核对＋`w3-summary.md`；`bin/d7_check.py`；2026-12-06 第二轮复核 `results/d-group-review-2.md`）——**部分完成（2026-12-19 复核整改）**：历史快照闭合；现行待 Z4；`d7_closure` 新增 d5 纠正测试（见 `results/d-group-audit-2026-12-19.md`）
 
 ## E 候选池分层（5）
 
@@ -102,9 +103,9 @@
 
 ## F 非英文引文（3）
 
-- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）
-- [x] F2 T057 Q-T 层 ≤200（DC-1=A：ADR-0118／profile v2／`quotations.tbx` 入册 1；`results/f2-report.md`）
-- [x] F3 T058 交叠检查＋`citation-overlap` 门（第 27 门；绿 0／红 1；`results/f3-report.md`）
+- [ ] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）——**部分完成（2026-12-19 复核整改）**：正本 316＝314 历史＋2 waived 新；Q 层 75；B3 23 条 `editorial` 待核，F1-B3 未闭合（见 `results/f-group-audit-2026-12-19.md`）
+- [x] F2 T057 Q-T 层 ≤200（DC-1=A：ADR-0118／profile v2／`quotations.tbx` 入册 1；`results/f2-report.md`）——**2026-12-19 复核**：文档数据勘误（候选表 48 行＝36 `q_layer`＋12 `pool:italic`；入册 1 条、留候 2 条；ADR-0118 追加勘误注记）；见 `results/f-group-audit-2026-12-19.md`
+- [x] F3 T058 交叠检查＋`citation-overlap` 门（第 27 门；绿 0／红 1；`results/f3-report.md`）——**2026-12-19 复核**：`hash` 改取 F1 canonical＋新增 `norm_hash`；历史报告加 2026-12-06 快照横幅；`tbx_entries=14966`／`q_layer=75`／`hits=0`；见 `results/f-group-audit-2026-12-19.md`
 
 ## G 补充材料重评（2）
 
@@ -115,10 +116,10 @@
 
 > H0 已完成：484 条分诊、五类闭合、L257 修复；证据 `results/p11-*`、`bin/p11_triage.py`。H0 不计入本组待执行数。
 
-- [x] H1 B1 P11 判据改判＋ADR（ADR-0116 accepted；P11a／P11b 硬门 0；旧影子 373＝H0 原口径 484 修正解析缺陷后；影子观察期进行中，转 Z7）
-- [x] H2 B2 E 类 20 条逐条核（20 条全 retain：A7／B12／E1；`results/h2-p11-e-class.tsv`）
-- [x] H3 B3 D 类 122 条对照上游（122 条全 retain：A55／B65／D2；0 条补全；`results/h3-p11-d-class.tsv`）
-- [x] H4 P11 收口（`triage --check` 484 五类和 484；`check_summary` 硬 0；075 无残留；索引更新）
+- [ ] H1 B1 P11 判据改判＋ADR（ADR-0116 accepted；P11a／P11b 硬门 0；旧影子 373＝H0 原口径 484 修正解析缺陷后；影子观察期进行中，转 Z7）——**部分完成（2026-12-19 复核整改）**：硬门 P11a／P11b＝0、legacy 373；影子观察期至 2027-01-04，从严 2027-01-15，未到期（见 `results/h1-status-2026-12-19.md`）
+- [x] H2 B2 E 类 20 条逐条核（20 条全 retain：A7／B12／E1；`results/h2-p11-e-class.tsv`）——**2026-12-19 复核**：`toc_titles.rs` P11a／P11b 独立计数器修复样本上限截断（新增 12 条命中单测）；20 条按四字段与现行 `SUMMARY.md` 全匹配、仅行号漂移；见 `results/h-group-audit-2026-12-19.md`
+- [x] H3 B3 D 类 122 条对照上游（122 条全 retain：A55／B65／D2；0 条补全；`results/h3-p11-d-class.tsv`）——**2026-12-19 复核**：`toc-titles` 纳入 28 门矩阵（`jobs()`／`gates()`＋测试）；122 条按四字段全匹配、仅行号漂移；见 `results/h-group-audit-2026-12-19.md`
+- [x] H4 P11 收口（`triage --check` 484 五类和 484；`check_summary` 硬 0；075 无残留；索引更新）——**2026-12-19 复核**：H2 20 条／H3 122 条四字段全匹配（仅行号漂移）、历史 TSV 保留；输入钉方案（SUMMARY／entries／p11-variants／快照 sha256）与 H4 验收口径见 `results/h-group-audit-2026-12-19.md` §5
 
 ## I AZ 遍历（原 074，35）
 
@@ -163,7 +164,7 @@
 
 ## Z 收尾（8）
 
-- [ ] Z1 070-T060 全量验证（cargo 四件＋25 门＋黄金 31/31）
+- [ ] Z1 070-T060 全量验证（cargo 四件＋28 门＋黄金 53/53）
 - [ ] Z2 070-T061 文档同步（specs／README／rules／PROGRESS）
 - [ ] Z3 070-T062 070 收口（064／069／070 清零或标阻塞；074／075 无残留）
 - [ ] Z4 071-T059 全量回归（anchor／concept／relation／citation 四专项；等 I）
@@ -181,16 +182,16 @@
 | A0b 壳站 CI | 1 | 1 | 0 |
 | A0c 触发链 | 1 | 1 | 0 |
 | A | 43 | 42 | 1 |
-| B | 5 | 5 | 0 |
+| B | 5 | 4 | 1 |
 | C | 3 | 3 | 0 |
-| D | 7 | 7 | 0 |
+| D | 7 | 5 | 2 |
 | E | 5 | 0 | 5 |
-| F | 3 | 3 | 0 |
+| F | 3 | 2 | 1 |
 | G | 2 | 1 | 1 |
-| H | 4 | 4 | 0 |
+| H | 4 | 3 | 1 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 70 | 49 |
+| 合计 | 119 | 65 | 54 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
@@ -279,5 +280,7 @@
 > 2026-12-18 rev 51：**A 组收口（A3.0／A3.1／A3.2／A3.3／A3.4／A3.6／A3.8 完成；A 组 42／43，余 A4.3 等日历）**——① A3.0：`tools/*.py` 0、台账 197 已删、`tools.md` 同步（`a3-0-report.md`）；② A3.1：测试 60 件全迁／删、`cargo test --locked` 1179 passed（lib 1156＋集成 23）、`golden --all` 53/53、golden meta python 命令 0（`a3-1-close-report.md`）；③ A3.2：13 retire＋6 Tier C＋`pyproject.toml`／`uv.lock`／`.venv`／`uv-shadow.yml` 退役，0 未删净（`a3-2-report.md`）；④ A3.3：27 门全 `state/sep`、`check --all` 27/27（`a3-3-report.md`）；⑤ A3.4：`checks.yml` 去 setup-python／unittest、`codeql.yml` 去 python、`sonar.yml` 4 条 python 键清零、`create-pdf.yml` 单独豁免；红→绿演练与 CI 红项根因修复（normalize 裸 URL／空有序项，重转 68 词条／69 en 文件；`a3-4-report.md`、`a3-8-redgreen.md`）；⑥ A3.6：4 `migrate-sep`（`en-patches --refresh`／`toc-titles`／`phase12`／`audit citations`）＋2 `rust-test`（`term_collision_notes`／`d7_closure`）＋7 快照＋1 PDF 豁免；manifest 463 行＝history 462／active 0／exempt 1；新增 `sep phase12`、`sep audit citations scan|build|mirror|check`、`phase12.rs`、`citations_ledger.rs`、`tests/{d7_closure,term_collision_notes}.rs`（`a3-6-close-report.md`、`a3-6-final-disposition.tsv`）；⑦ A3.8：`sep check python-zero` 入 27 门／`--all`，5 单测＋红→绿（`a3-8-report.md`）。合计 119：**70 完成／49 剩余**（E 5、G2 1、I 34、Z 8、A4.3 1）。
 
 > 2026-12-18 rev 52：**A 组全量复核与整改（6 项待裁全部按用户批准执行）**——① A5.6 补口：新增 Rust `sep task backfill-fields [--go] [--drop-legacy]`，覆盖 1,876 任务补齐/校正 `scope_files`（含新件 `art-ethical-value`／`taxation`／`pseudo-scotus` 与 `perception-contents` 漏列 supplement）并移除 `zh_doc`（0 残留），任务创建改单写 `zh_docs`＋`scope_files`，读取面同步；② A5.2 重建 `catalog bundle`：`--write` 修复 3 件漂移后 `checked=1876 changed=[]`，`catalog.json` 1,876 项与 `bundles.json` 1,876 项一致；③ A5.1 恢复 `supplement-ledger-gap.tsv` 被 `926c2abfe` 覆写的 verdict/action（72／5／0，LF），冻结 triage 不再重跑；④ A1.5／A1.6 恢复被 `6c9a5153b` 覆盖的 `anchor-map.tsv`／`domain-draft.tsv`（9,168＋76＝9,244；domain 9,244／8,940／304）并补注；⑤ A2.8 口径同步：任务书／spec 状态改记 ADR-0126 冻结退役关闭（非迁移完成），A 组各节状态回填；⑥ A3.7／A3.8 生成器迁 Rust `sep audit py-manifest [--write]`，`git rm` `a3_7_manifest.py`，移除 `GENERATOR` 白名单，现 `git ls-files 'specs/**/*.py'` 463＝manifest 463 严格 ⊆；另补 A3.4 CI 实测 run 号（76b3 checks `50161453556` 5m50s vs 基线 `50056105489` 5m34s +4.8%；01f checks `50186661739` 4m40s）、A1.8 1,875 重钉注记、A3.6 最终表指针。新增 Rust 测试 `sep-core/tests/a_group_evidence.rs`（4 例）与任务字段回填测试；复核报告 `results/a-group-audit-2026-12-18.md`。计数不变：A 42／43（余 A4.3 等日历）、合计 70／119。
+
+> 2026-12-19 rev 53（复核整改计数）：按 2026-12-19 复核整改结果更新当前计数为 **119 单元／65 完成／54 剩余**（剩余＝A4.3 1＋B3 1＋D5／D7 2＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；单列 A0.0／A0.0b／A0b／A0c 各 1 完成共 4；A 42／43；B 4／5；C 3／3；D 5／7；E 0／5；F 2／3；G 1／2；H 3／4；I 1／35；Z 0／8）。本轮关闭／补证：A0b 修复验证（壳仓 deploy run `50439295205`，commit `f428721`，success；quality run `50439295170` success）、A0.0b 205 历史路径台账（`results/a0-0b-report.md`）、A2.3c 197（47 件；`results/a2-3c-report.md`）、B2 站点部署 run `50439295205` 补证、B4 ADR-0129＋标准 baseline v2＋证据校正、B5 现行 28/28 门（`--list-gates` 28 项）、C1 G29 根级页面扫描修复与 run `50439295205`、C2 v3 词表／证据 JSON／errors 判红／golden 更新、C3 并键语义＋审计 fail-closed＋测试、D6 两原文列补正（`vijñaptimātra`／`aspect`）、F2 文档数据勘误、F3 `hash` canonical＋`norm_hash` 与历史横幅、H2 计数截断修复、H3 纳入 28 门矩阵、H4 对账／行号／输入钉与验收口径。重新打开（部分完成，保留旧记录与证据）：B3（T041–T047、T049 完成；T048 本地 optional parity 等价与 T050 真实 CI 红→绿演练待补）、D5（历史 251 快照；现行复算 302 形含 51 新候选待 Z4；严谨性改误报、John Collins 留项关闭）、D7（历史快照闭合；现行待 Z4；`d7_closure` 新增 d5 纠正测试）、F1（正本 316＝314 历史＋2 waived 新；Q 层 75；B3 23 条 `editorial` 待核，F1-B3 未闭合）、H1（硬门 P11a／P11b＝0、legacy 373；影子观察期至 2027-01-04，从严 2027-01-15，未到期）。证据：`results/a-group-audit-2026-12-18.md`、`b-group-audit-2026-12-19.md`、`c-group-audit-2026-12-19.md`、`d-group-audit-2026-12-19.md`、`f-group-audit-2026-12-19.md`、`h-group-audit-2026-12-19.md`、`h1-status-2026-12-19.md`。
 
 > H0（原 075-B0）与 070 已完成项、071-T062、070-T056 只记在基线，不重复勾选。I 组进度见 `i-az-sweep.md` 与原 074 回传；销号后以 073 为准。

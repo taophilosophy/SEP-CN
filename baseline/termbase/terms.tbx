@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=10030; keys_unique=10030; owner_missing=0; basis_missing=0; und_lang=107</p></encodingDesc>
+    <encodingDesc><p>entries=10030; keys_unique=10030; owner_missing=0; basis_missing=0; und_lang=106</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -7758,7 +7758,7 @@
       </conceptEntry>
       <conceptEntry id="t-72d18dd5acbcb538">
         <descrip type="key">aspect(rnam pa) / ākāra</descrip>
-        <descrip type="source">量论通行（rnam pa/ākāra=行相）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 aspect（rnam pa）；异形键 ākāra 并入（2026-11-25；行内原已注 ākāra=行相）</descrip>
+        <descrip type="source">量论通行（rnam pa/ākāra=行相）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 aspect（rnam pa）；异形键 ākāra 并入（2026-11-25；行内原已注 ākāra=行相）；2026-12-19 D6 复核补正原文列：wisdomlib 有 Ākāra（आकार）独立条目，原“查无”结论撤回</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7766,6 +7766,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">635</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
+        <langSec xml:lang="sa"><termSec><term>ākāra (आकार)</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>行相（aspect）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-08cb5c7ee0bcace0">
@@ -92057,7 +92058,7 @@
       </conceptEntry>
       <conceptEntry id="t-6714837a2df0f023">
         <descrip type="key">radical evil</descrip>
-        <descrip type="source">学界惯例；康德术语通行汉译（亦作“根本的恶”）</descrip>
+        <descrip type="source">学界惯例；康德术语通行汉译（亦作“根本的恶”）；2026-12-19 D1 复核：radix / Hang zum Bösen 系同段说明，非原文直接对译；原文列按体例置 —</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -92065,7 +92066,7 @@
         <descrip type="section">R</descrip>
         <descrip type="order">6795</descrip>
         <descrip type="firstOccurrence">evil-kinds-origins</descrip>
-        <langSec xml:lang="und"><termSec><term>radix / Hang zum Bösen</term></termSec></langSec>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>根本恶（亦作“根本的恶”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-dec99fbb6a2281a3">
@@ -120772,7 +120773,7 @@
       </conceptEntry>
       <conceptEntry id="t-1d9349f3cf97a4f2">
         <descrip type="key">vijñaptimātra / weishi</descrip>
-        <descrip type="source">汉传唯识学千年通行；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；异形键 weishi 并入（2026-11-25）</descrip>
+        <descrip type="source">汉传唯识学千年通行；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；异形键 weishi 并入（2026-11-25）；2026-12-19 D6 复核补正原文列：wisdomlib 有 Vijñaptimātra（विज्ञप्तिमात्र）独立条目，原“查无”结论撤回</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -120780,6 +120781,7 @@
         <descrip type="section">V</descrip>
         <descrip type="order">8948</descrip>
         <descrip type="firstOccurrence">yogacara 首译</descrip>
+        <langSec xml:lang="sa"><termSec><term>Vijñaptimātra (विज्ञप्तिमात्र)</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>唯识</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-0ef8870ea16c4dba">

@@ -406,3 +406,30 @@ fn real_repo_d7_closure() {
     // 当前 ① 25 组：27 组判例中 2 组残余并键已因并键消失（判例表允许多于当前）。
     assert_eq!(rep.cur_forms.len(), 25, "当前 relations 撞形组应为 25 组");
 }
+
+#[test]
+fn d5_review_corrections_are_recorded() {
+    let root = repo_root();
+    let d5 = fs::read_to_string(root.join("specs/073-residual-consolidation/results/d5-variants.tsv"))
+        .expect("读 d5-variants.tsv 失败");
+    let rows = tsv_rows(&d5);
+    let strict = rows
+        .iter()
+        .find(|r| r.get(1).map(String::as_str) == Some("严谨性"))
+        .expect("缺少 严谨性 行");
+    assert_eq!(strict.get(5).map(String::as_str), Some("误报"));
+    assert!(
+        strict.get(6).is_some_and(|s| s.contains("删亦作")),
+        "{:?}",
+        strict.get(6)
+    );
+    let collins = rows
+        .iter()
+        .find(|r| r.get(1).map(String::as_str) == Some("约翰·柯林斯"))
+        .expect("缺少 约翰·柯林斯 行");
+    assert!(
+        collins.get(6).is_some_and(|s| s.contains("留项关闭")),
+        "{:?}",
+        collins.get(7)
+    );
+}

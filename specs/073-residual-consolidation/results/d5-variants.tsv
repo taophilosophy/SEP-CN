@@ -11,7 +11,7 @@
 10	下确界	主形＋亦作	greatest lower bound；infimum	greatest lower bound|—|最大下界|术语L3392；infimum|—|下确界|术语L3944	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
 11	专家知识	主形＋亦作	expert knowledge；expertise	expert knowledge|—|专家知识|术语L2838；expertise|—|专长（亦作“专家知识”）|术语L2839	改定候选	同概念而主形不一致，改定候选；交译法变更流程，本任务不写库；expert knowledge 主形与 expertise（专长，亦作“专家知识”）主形不一致，改定候选	交译法变更流程（不写库）
 12	世界	主形	loka；world (modal logic)	world (modal logic)|—|世界|术语L115；loka|लोक|世界|术语L4708	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
-13	严谨性	主形＋亦作	Rigor；conscientiousness	conscientiousness|—|尽责性|术语L1564；Rigor|—|严谨性|术语L7227	改定候选	同概念而主形不一致，改定候选；交译法变更流程，本任务不写库；Rigor 与 conscientiousness（尽责性）混用“严谨性”，改定候选	交译法变更流程（不写库）
+13	严谨性	主形＋亦作	Rigor；conscientiousness	conscientiousness|—|尽责性|术语L1564；Rigor|—|严谨性|术语L7227	误报	误报（2026-12-19 复核）：conscientiousness 现行译法仅“尽责性”，依据列已记“删亦作‘严谨性’”（2026-11-21）；旧检测把删除记录误读为亦作形，不改 TBX	无（只报告；销项）
 14	主动理智	主形＋亦作	active intellect；agent intellect	active intellect|—|主动理智|术语L226；agent intellect|—|能动理智|术语L335	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
 15	义	主形	artha；yi	artha|अर्थ|义|术语L626；yi|义|义（appropriateness 义；宜）|术语L9324	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
 16	义务	主形	obligation；taklīf	obligation|—|义务|术语L5730；taklīf|تکلیف|义务（taklīf 诫命义）|术语L8332	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
@@ -185,7 +185,7 @@
 184	索引集族	主形	indexed collection；indexed family	indexed collection|—|索引集族|术语L3884；indexed family|—|索引集族|术语L3885	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
 185	约定	主形	nomos；saṅketa	nomos|νόμος|约定（亦作“习俗”）|术语L5586；saṅketa|संकेत|约定|术语L7363	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
 186	约翰·弗里德里希	主形	Johann Friedrich；Johann-Friedrich of Pfalz-Hilpoltstein	Johann Friedrich|—|约翰·弗里德里希（汉诺威公爵）|人名L2318；Johann-Friedrich of Pfalz-Hilpoltstein|—|约翰·弗里德里希（普法尔茨-希尔波尔特施泰因伯爵）|人名L2323	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Johann Friedrich 与 Johann-Friedrich of Pfalz-Hilpoltstein 异人	无（只报告）
-187	约翰·柯林斯	主形	Collins, John；Collins, John (philosophy of language)	Collins, John|—|约翰·柯林斯|人名L958；Collins, John (philosophy of language)|—|约翰·柯林斯|人名L959	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Collins, John 两行疑同一人重复登记，须回源核（不改动）	无（只报告）
+187	约翰·柯林斯	主形	Collins, John；Collins, John (philosophy of language)	Collins, John|—|约翰·柯林斯|人名L958；Collins, John (philosophy of language)|—|约翰·柯林斯|人名L959	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；2026-11-24 复核已定性异人合法并存（17 世纪数学通信枢纽 vs 当代语言哲学家 Columbia；people-dup-triage-2026-11-24.md），旧“疑同人重复”留项关闭	无（只报告；留项关闭）
 188	纯音乐	主形＋亦作	absolute music；music alone	absolute music|—|绝对音乐|术语L158；music alone|—|纯音乐（music alone）|术语L5361	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
 189	组合	主形＋亦作	compositio；tarkīb	compositio|—|组合（ordo compositivus 组合秩序；compositive method 组合法）|术语L1446；tarkīb|ترکیب|综合（synthesis；图像构造语境亦作“组合”）|术语L8352	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
 190	终极实在	主形	ultimate reality；ḥaqīqa	ḥaqīqa|حقيقة|终极实在|术语L3482；ultimate reality|—|终极实在|术语L8849	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）

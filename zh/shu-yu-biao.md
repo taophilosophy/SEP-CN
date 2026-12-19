@@ -650,7 +650,7 @@
 | Ashʿariyya / Ashʿarism | ٱلْأَشْعَرِيَّةُ | 艾什尔里派 | arabic-islamic-* 集群 | 学界通行 | 2026-10-28 |
 | asōmata | ἀσώματα | 无形者 | intentionality-ancient | 学界惯例；斯多葛本体论通行译法（incorporeals）；原文列联网查证：LSJ《希腊英语大辞典》ἀσώματος 条（中性复数 ἀσώματα）（2026-11-13 查，凭证 orig-verify-2026-11-13-b2.tsv） | 2026-11-13 |
 | Aspect | — | 体（体貌） | 语料回收（词汇表并网） | 语言学范畴，与 tense（时态）相对；旧译“体态”易与 posture 混，此行系 2026-10-27 复核时漏改、v2 工具复查补正；词汇表并网（ADR-0036）；FLAG 裁定 2026-11-21：审定名词库作“体”（语言学·语法学·句法篇章），维持；用语列待重抓（维持现译） | 2026-11-21 |
-| aspect(rnam pa) / ākāra | — | 行相（aspect） | epistemology-language-tibetan | 量论通行（rnam pa/ākāra=行相）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 aspect（rnam pa）；异形键 ākāra 并入（2026-11-25；行内原已注 ākāra=行相） | 2026-11-21 |
+| aspect(rnam pa) / ākāra | ākāra (आकार) | 行相（aspect） | epistemology-language-tibetan | 量论通行（rnam pa/ākāra=行相）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 aspect（rnam pa）；异形键 ākāra 并入（2026-11-25；行内原已注 ākāra=行相）；2026-12-19 D6 复核补正原文列：wisdomlib 有 Ākāra（आकार）独立条目，原“查无”结论撤回 | 2026-11-21 |
 | āsrava | आस्रव | 流入（亦作“漏入”） | jaina-philosophy | 耆那教学界通行（业质流入；亦作“漏入”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并 | 2026-11-21 |
 | āśraya | आश्रय | 所依 | yogacara 首译 | 汉传唯识学通行（玄奘译“所依”）；凭证 2026-11-11；原文列联网查证：Edgerton《佛教混合梵语辞典》āśraya 条（Cologne 数字词典天城体词头渲染）（2026-11-13 查，凭证 orig-verify-2026-11-13-b4.tsv） | 2026-11-13 |
 | āśrayāsiddha | आश्रयासिद्ध | 所依不成 | srigupta | 汉传因明传统译名（似因过失之一）；原文列联网查证：Monier-Williams《梵英辞典》 lnum 27673（p. 158,3），csl-devanagar（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv） | 2026-11-14 |
@@ -7499,7 +7499,7 @@
 | radical conventionalism | — | 激进约定论 | lvov-warsaw | Ajdukiewicz 术语通行译法；凭证 2026-11-09 | 2026-11-09 |
 | radical democracy | — | 激进民主 | global-democracy 首译 | 学界通行（Laclau/Mouffe 谱系） | 2026-11-12 |
 | radical empiricism | — | 彻底经验主义 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| radical evil | radix / Hang zum Bösen | 根本恶（亦作“根本的恶”） | evil-kinds-origins | 学界惯例；康德术语通行汉译（亦作“根本的恶”） | 2026-11-12 |
+| radical evil | — | 根本恶（亦作“根本的恶”） | evil-kinds-origins | 学界惯例；康德术语通行汉译（亦作“根本的恶”）；2026-12-19 D1 复核：radix / Hang zum Bösen 系同段说明，非原文直接对译；原文列按体例置 — | 2026-11-12 |
 | radical interpretation | — | 彻底解释 | davidson 首译 | 学界惯例；戴维森语言哲学通行；凭证 2026-11-10 | 2026-11-10 |
 | radical minimalism | — | 激进最小主义 | gregory-rimini | Friedman 三一论研究术语直译；凭证 2026-11-10 | 2026-11-10 |
 | radical pluralism | — | 激进多元论 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
@@ -9833,7 +9833,7 @@
 | vijñāna | विज्ञान | 识（佛教） | 语料回收 | 中华思想文化术语传播工程作“识”（Vijñāna / Consciousness；非审定公布库，2026-11-26 配对复核） | 2026-11-26 |
 | vijñānavāda | विज्ञानवाद | 唯识论 | yogacara 首译 | 学界通行（vijñāna 识＋vāda 论）；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》／Böhtlingk–Roth《大彼得堡梵语词典》“Vijñānavā（2026-11-14 查，凭证 orig-verify-2026-11-14-b6.tsv） | 2026-11-14 |
 | vijñapti | विज्ञप्ति | 了别 | yogacara 首译 | 玄奘译“了别”（识之了别义；vijñaptimātra 唯识）；凭证 2026-11-11；原文列联网查证：Edgerton《佛教混合梵语辞典》vijñapti 条（Cologne 数字词典天城体词头渲染）（2026-11-13 查，凭证 orig-verify-2026-11-13-b4.tsv） | 2026-11-13 |
-| vijñaptimātra / weishi | — | 唯识 | yogacara 首译 | 汉传唯识学千年通行；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；异形键 weishi 并入（2026-11-25） | 2026-11-11 |
+| vijñaptimātra / weishi | Vijñaptimātra (विज्ञप्तिमात्र) | 唯识 | yogacara 首译 | 汉传唯识学千年通行；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；异形键 weishi 并入（2026-11-25）；2026-12-19 D6 复核补正原文列：wisdomlib 有 Vijñaptimātra（विज्ञप्तिमात्र）独立条目，原“查无”结论撤回 | 2026-11-11 |
 | vikalpa | — | 分别（虚妄分别） | yogacara 首译 | 学界惯例；汉传唯识学通行；原文列待考；凭证 2026-11-11 | 2026-11-11 |
 | Viṃśikā | — | 《唯识二十论》 | yogacara 首译 | 汉文古译（玄奘译）；文献译名；原文列待考；凭证 2026-11-11；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030） | 2026-11-11 |
 | vinaya | विनय | 毗奈耶 | gelukpa | 佛学界通行译名（律藏） | 2026-11-01 |

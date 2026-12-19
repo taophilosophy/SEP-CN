@@ -23,6 +23,9 @@
 - `sep audit py-manifest [--write] [--out]`（073-A3.7 复核整改）：历史 `specs/**/*.py` 冻结清单生成／校验自 Python 迁 Rust；删除 `specs/073-residual-consolidation/bin/a3_7_manifest.py`，`specs/**/*.py` 463 件与清单 463 行严格 ⊆；输出与旧 Python 逐字节一致。
 - `sep task backfill-fields [--go] [--drop-legacy]`（073-A5.6 复核整改）：任务账 `zh_docs`／`scope_files` 回填与旧 `zh_doc` 清理（1,876 任务 `zh_doc` 0 残留、`scope_files` 全量覆盖，幂等）。
 - `sep-core/tests/a_group_evidence.rs`：A5.1／A5.2／A5.6／A1.5／A1.6 证据防回归 4 例；`task::tests::backfill_fields_populates_scope_and_drops_legacy` 1 例。
+- `sep check render-artifacts --exclude <dir>`（可重复；073-C1 复核整改）：G29 中文硬门一次扫 `public` 并排除 `en`／`zh`，补覆盖根级 `index.html`／`404.html`；`render-artifacts` 增根级测试。
+- `sep audit citations build --admit`（073-F1 复核整改）：默认 fail-closed 拒绝未裁新条目；`--admit` 以 `pending` 入账，20 必填字段与枚举校验、人工 `quote_lang`／`origin_lang` 保护、`refreshed` 统计与 F3 canonical hash＋`norm_hash`。
+- `rules/adr/0129-术语指纹算法与profile版本规则.md`（B4 TBD-08）；标准基线 v2（`specs/069-tbx-standardization/results/standards/baseline.tsv`，19 条官方 URL／阶段／日期校正）；`specs/073-residual-consolidation/results/{a0-0b,b,c,d,f,h}-*.md` 复核整改证据。
 
 ### Changed
 
@@ -37,6 +40,9 @@
 - `yuanwen::citations`：链接作者名可匹配引文且为已有标记序列去重；`en/` 14 件相应重转换（`baseline/entries.json` sha256／cite_markers 同步）。
 - `baseline/en-patches` 四个补丁重新生成 hunk 上下文，并经 `sep check en-patches --refresh` 重建 `INDEX.json`。
 - 任务账统一 `zh_docs`／`scope_files`：`task::create` 单写并自动计算 `scope_files`，`task`／`taskfile`／`academic`／`backfill` 读取面切换；学术测试夹具任务 JSON 同步；`specs/064-flow-spec-audit/results/t174-archive-template.json` 的 `tasks/h/habermas.json` 归档 sha256 同步。
+- `sep check --all` 门禁矩阵 27→**28 门**：`toc-titles`（目录标题与 P11 影子）正式入 `all.rs jobs/gates`；`sep check python-zero` 仍为末项。
+- `termbase::write` 并键语义统一（from 键＋全部 from 别名去重合并，仅返回实际新增 `alias_added`／`aliasAdded`，新增 `skipped_aliases`）；审计追加失败不再静默成功（`E_AUDIT`／非零退出，注明 TBX 已落盘）。`citations_ledger` 校验按 20 必填字段／枚举／`pending` 问题；`citations.json` 当前 316 条（新增 2 条 B0 定性的 waived 候选，镜像 rebuilt）。
+- 073 `tasks.md`／`ren-wu-shu-073.md`／`spec.md` 状态回填与计数刷新：2026-12-19 复核整改后 **65／119**（剩余 54；B3／D5／D7／F1／H1 标部分完成，见 rev 53 与各组 audit 报告）；`rules/05/ci-workflows.md`／`tools.md`／`specs/080` 门数同步 28。
 
 ### Fixed
 
@@ -60,6 +66,10 @@
 - `checks::math` 全库检查把 `unescape(&md_norm)` 提到逐式循环外（语义不变；全库 2031s→126s，golden `check_math` 回到 600s 门限内）。
 - 060-T1 遗留 golden 三条按现行行为重录：`grammar_audit`（G-7 规则移除）、`measure_audit`（M-2／M-4／M-6 误报排除）、`qchain`（action.md measure items 1→0）；`tools/golden/cases/*/expected.json` 与当前 Rust 行为一致。
 - `sep-core/src/checks/{cite,measure}.rs` 补 `cargo fmt`（2026-12-17 CI Rust 内核格式门红项）。
+- 壳站部署 36 断锚（2026-12-19 复核整改）：转换器 `notes.html` 任意子锚点经 `anchor_footnote_map` 归到所属脚注（`alternate`→note-2、`note24figa`→note-24），嵌套方括号 notes 链接转脚注；归档 URL 按 ADR-0128 本地化并丢弃旧 fragment；builder 继承非标题 `<p>`／`<div indent|figures>` id、标题键支持 TeX 命令宽松匹配与 `Bibliography`↔`References（引用注释）；25 条上游死锚逐条进入 `tools/linkcheck-ignore.txt` 与 `baseline/en-errata/en-errata.md` §二十七；本地重建 linkcheck `broken=0 ignored=29`、G29 根级扫描 2471 页 0 残留；壳仓 deploy run `50439295205`／quality `50439295170` success。
+- 073 C2 v3 词表证据与判红：四器 `false_positive_list.errors` 非空返回 `EXIT_VIOLATION`＋`E_FALSE_POSITIVES`；`false_positives.rs` 9 例（通配／`any`／坏正则／缺 reason/date／缺表）、四器真实抑制回归 8 例；四处 golden `dynamic_fields` 清空并同步 v3／6 条 expected；证据 `c2-false-positives-v3-2026-12-19.json`。
+- 073 D6／D1 原文列：`vijñaptimātra / weishi` 补 `Vijñaptimātra (विज्ञप्तिमात्र)`、`aspect(rnam pa) / ākāra` 补 `ākāra (आकार)`、`radical evil` 原文列置 `—`（依据列留痕）；`zh/shu-yu-biao.md` 重渲染；D5 `严谨性` 改判误报、`约翰·柯林斯` 留项关闭（`d7_closure` 增防回归测试，6 例）。
+- 073 F1 证据与数据：`f1-disposition.tsv` 第 155 行 `c-ikhwan-al-safa-002` 修正为 `q/french`；`c-hermann-lotze-002` 改 `editorial`／`to_verify`，`c-brentano-001`／`c-henry-ghent-007` notes 标注非严格逐字；`baseline/citations/README.md` 计数同步（316 条、Q 75、B3 23 待核）。
 
 ## [0.1.0] - 2026-12-01
 

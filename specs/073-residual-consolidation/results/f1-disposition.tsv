@@ -152,7 +152,7 @@ c-ibn-gabirol-004	q	latin	Q 层：整条引文为外文（B0 人工判定）
 c-ibn-rushd-natural-001	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
 c-ibn-rushd-natural-002	mixed	latin	英文引文夹外语术语（q1 §9），不入 Q 层
 c-ikhwan-al-safa-001	q	french	Q 层：整条引文为外文（B0 人工判定）
-c-ikhwan-al-safa-002	english	latin	旧口径误判为外语，实为英文
+c-ikhwan-al-safa-002	q	french	Q 层：整条引文为外文（B0 人工改判，2026-12-06；复核补正 TSV）
 c-ikhwan-al-safa-003	q_qt	german	Q 层短套语，交 F2 Q-T 候选（B0 人工判定）
 c-ikhwan-al-safa-004	q	french	Q 层：整条引文为外文（B0 人工判定）
 c-ikhwan-al-safa-005	q	french	Q 层：整条引文为外文（B0 人工判定）
