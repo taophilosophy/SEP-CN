@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 57）
+# 073 任务清单（勾选摘要，rev 58）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -14,6 +14,7 @@
 > 2026-12-19 rev 54（B3 收口）：T048 本地 optional parity＋T050 真实 CI 红→绿演练＋T091 现行表复跑完成；B 组 5／0，合计 **119** 单元——已完成 **66**、剩余 **53**（剩余＝A4.3 1＋D5／D7 2＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 5／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/b-group-audit-2026-12-19.md` §7、`069 results/m7/wp05.md`、`069 results/m8/t091-rng-report.md`。
 > 2026-12-20 rev 55（D5／D7 收口）：D5 解析器修“删亦作”否定语境，现行 **289** 形 0 未判（豁免 166／处置 106／既有 12／改定 1／误报 4；`专家知识` 回源 R→C）；D1 49、D6 334、D3 27 判例与现行 25 组；`d7_closure` 常数 49／289／334，现行三清单 0 未判。D 组 7／7，合计 **119** 单元——已完成 **68**、剩余 **51**（剩余＝A4.3 1＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 7／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/d-group-audit-2026-12-19.md` §3、`results/d5-report.md` §6、`results/w3-summary.md`。
 > 2026-12-20 rev 57（I32 收口）：I32 T050 人名占位串治理按已裁 B 关闭（`tbx-person-profile.md` 固定 `subjectField=人名`／`definition=人名条目`，4,935 条全符合、无 `relatedConcept`；`termbase check --kind persons --idempotent` 绿）；I 组 2／35，合计 **119** 单元——已完成 **70**、剩余 **49**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 33＋Z 8）。证据 `results/d-residuals-2026-12-20.md` §4。
+> 2026-12-20 rev 58（I33 收口）：`results/pool-l2.tsv` 生成 8,325 行（与 persons 折叠键命中 1＝Henry VIII／未命中 8,324／0 未分），`sep-core/tests/i33_l2.rs` 逐行复算通过；不建行、不动终态。I 组 3／35，合计 **119** 单元——已完成 **71**、剩余 **48**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 32＋Z 8）。证据 `results/pool-l2-report.md`。
 > 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，`to_verify` 清零；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=faef6af02b7c4559`，镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
@@ -163,7 +164,7 @@
 - [ ] I30 T048 13 族混指拆键
 - [ ] I31 T049 别名归并复核
 - [x] I32 T050 人名占位串治理（已裁 B：记例外；profile 登记；4,935 条不改）——**完成（2026-12-20 复核）**：`baseline/termbase/tbx-person-profile.md` 固定 `subjectField=人名`／`definition=人名条目`，4,935 条全符合、无 `relatedConcept`；`termbase check --kind persons --idempotent` 绿；证据 `results/d-residuals-2026-12-20.md` §4
-- [ ] I33 T052 L2 人名差集（8,325 条；不建行）
+- [x] I33 T052 L2 人名差集（8,325 条；不建行）——**完成（2026-12-20）**：`results/pool-l2.tsv` 8,325 行（`recorded=yes` 1＝Henry VIII／`no` 8,324，0 未分）；`sep-core/tests/i33_l2.rs` 从当前池与 `persons.tbx` 重算逐行校验通过；证据 `results/pool-l2-report.md`、`results/pool-l2.tsv`
 - [ ] I34 回传 `results/az-handback.md`（八项）
 
 ## Z 收尾（8）
@@ -193,9 +194,9 @@
 | F | 3 | 3 | 0 |
 | G | 2 | 1 | 1 |
 | H | 4 | 3 | 1 |
-| I | 35 | 2 | 33 |
+| I | 35 | 3 | 32 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 70 | 49 |
+| 合计 | 119 | 71 | 48 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
