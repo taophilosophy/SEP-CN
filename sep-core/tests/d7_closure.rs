@@ -4,7 +4,7 @@
 //! 1. `results/d3-cases.md` 判例表 27 行 ↔ `results/d3-collisions.tsv` 27 行
 //!    （编号／撞形／出口逐行一致，两边撞形形态集合相等）；
 //! 2. 当前 `sep termbase relations --all --tsv` 的 ① 重名撞形组全部落在判例表形态集合内；
-//! 3. `pool-d1.tsv` 50 行、`d5-variants.tsv` 251 行、`d6-judgments.tsv` 336 行，
+//! 3. `pool-d1.tsv` 49 行、`d5-variants.tsv` 289 行、`d6-judgments.tsv` 334 行，
 //!    结论列（0-based 分别为 12／5／7）均非空。
 #![forbid(unsafe_code)]
 
@@ -16,9 +16,9 @@ use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{SystemTime, UNIX_EPOCH};
 
 const D3_EXPECTED: usize = 27;
-const D1_EXPECTED: usize = 50;
-const D5_EXPECTED: usize = 251;
-const D6_EXPECTED: usize = 336;
+const D1_EXPECTED: usize = 49;
+const D5_EXPECTED: usize = 289;
+const D6_EXPECTED: usize = 334;
 
 static TMP_SEQ: AtomicU64 = AtomicU64::new(0);
 
@@ -355,7 +355,7 @@ fn fixture_incomplete_pools_fail() {
     let short_d1 = d1.lines().take(D1_EXPECTED).collect::<Vec<_>>().join("\n") + "\n";
     let rep = check_snapshots(&d3, &cases, &short_d1, &d5, &d6);
     assert!(
-        rep.problems.iter().any(|p| p.contains("D1 应为 50 行")),
+        rep.problems.iter().any(|p| p.contains("D1 应为 49 行")),
         "D1 行数不足应 FAIL：{:?}",
         rep.problems
     );
@@ -400,9 +400,9 @@ fn real_repo_d7_closure() {
     );
     assert_eq!(rep.tab_rows, 27, "判例表应 27 行");
     assert_eq!(rep.d3_rows, 27, "D3 清单应 27 行");
-    assert_eq!(rep.d1_rows, 50, "D1 应 50 行");
-    assert_eq!(rep.d5_rows, 251, "D5 应 251 行");
-    assert_eq!(rep.d6_rows, 336, "D6 应 336 行");
+    assert_eq!(rep.d1_rows, 49, "D1 应 49 行");
+    assert_eq!(rep.d5_rows, 289, "D5 应 289 行");
+    assert_eq!(rep.d6_rows, 334, "D6 应 334 行");
     // 当前 ① 25 组：27 组判例中 2 组残余并键已因并键消失（判例表允许多于当前）。
     assert_eq!(rep.cur_forms.len(), 25, "当前 relations 撞形组应为 25 组");
 }
@@ -413,15 +413,32 @@ fn d5_review_corrections_are_recorded() {
     let d5 = fs::read_to_string(root.join("specs/073-residual-consolidation/results/d5-variants.tsv"))
         .expect("读 d5-variants.tsv 失败");
     let rows = tsv_rows(&d5);
-    let strict = rows
+    // 2026-12-20 Z4：解析器跳过“删亦作”历史注记后，13 个误报形退出候选。
+    for removed in ["严谨性", "技术", "良知", "常识"] {
+        assert!(
+            rows.iter().all(|r| r.get(1).map(String::as_str) != Some(removed)),
+            "已删除别名形不应再进入 D5 候选：{removed}"
+        );
+    }
+    let consequentialism = rows
         .iter()
-        .find(|r| r.get(1).map(String::as_str) == Some("严谨性"))
-        .expect("缺少 严谨性 行");
-    assert_eq!(strict.get(5).map(String::as_str), Some("误报"));
+        .find(|r| r.get(1).map(String::as_str) == Some("后果主义"))
+        .expect("缺少 后果主义 行");
+    assert_eq!(consequentialism.get(5).map(String::as_str), Some("误报"));
     assert!(
-        strict.get(6).is_some_and(|s| s.contains("删亦作")),
+        consequentialism.get(6).is_some_and(|s| s.contains("解析误报")),
         "{:?}",
-        strict.get(6)
+        consequentialism.get(6)
+    );
+    let paradigm = rows
+        .iter()
+        .find(|r| r.get(1).map(String::as_str) == Some("范式"))
+        .expect("缺少 范式 行");
+    assert_eq!(paradigm.get(5).map(String::as_str), Some("处置"));
+    assert!(
+        paradigm.get(6).is_some_and(|s| s.contains("normal form")),
+        "{:?}",
+        paradigm.get(6)
     );
     let collins = rows
         .iter()
@@ -429,6 +446,11 @@ fn d5_review_corrections_are_recorded() {
         .expect("缺少 约翰·柯林斯 行");
     assert!(
         collins.get(6).is_some_and(|s| s.contains("留项关闭")),
+        "{:?}",
+        collins.get(6)
+    );
+    assert!(
+        collins.get(7).is_some_and(|s| s.contains("留项关闭")),
         "{:?}",
         collins.get(7)
     );

@@ -18,9 +18,10 @@ RES = os.path.join(ROOT, "specs", "073-residual-consolidation", "results")
 SPLIT = re.compile(r"[/／；、;，]")
 YIZUO = re.compile(r'(?:亦作|又称|亦译)[“"]([^”"]{1,40})[”"]')
 CJK = re.compile(r"[\u4e00-\u9fff]")
-from d5_codes import CODES, NOTES  # noqa: E402
+from d5_codes import ACTIONS, CODES, NOTES  # noqa: E402
 # 技术性占位／非术语译法值
 PLACEHOLDER = {"保留原文", "拉丁原文保留"}
+DELETED_ALIAS = re.compile(r"删[^；;。]*$")
 
 
 def chinese_forms(trans, basis):
@@ -28,7 +29,11 @@ def chinese_forms(trans, basis):
     main = [v.strip() for v in SPLIT.split(head) if v.strip()]
     aliases = []
     for part in (trans, basis):
-        aliases += [x.strip() for x in YIZUO.findall(part)]
+        for m in YIZUO.finditer(part):
+            # 依据列的历史注记“删亦作‘…’”/“删生造亦作‘…’”不是现行别名。
+            if DELETED_ALIAS.search(part[max(0, m.start() - 12):m.start()]):
+                continue
+            aliases.append(m.group(1).strip())
     return main, aliases
 
 
@@ -138,7 +143,7 @@ def main():
             detail.append(f"{r['key']}|{r['orig']}|{r['trans']}|{r['table']}L{r['line']}")
         kinds = "＋".join(sorted({k for _, k in hits}))
         out.append([str(i), form, kinds, "；".join(sorted(seen)), "；".join(detail), verdict, why,
-                    "无（只报告）" if verdict != "改定候选" else "交译法变更流程（不写库）"])
+                    ACTIONS.get(form, "无（只报告）" if verdict != "改定候选" else "交译法变更流程（不写库）")])
     with io.open(os.path.join(RES, "d5-variants.tsv"), "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["序号", "中文形", "形态", "键集合", "键详情（键|原文|译法|表行）", "结论", "理由", "动作"])

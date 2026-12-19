@@ -4,6 +4,7 @@
 - 范围：键含 `/` 且第二列（术语＝原文、人名＝别名）为“—”的归并行
 - 产物：`results/d6-alias.tsv`（取数）、`results/d6-judgments.tsv`（逐行判定）、`bin/d6_judge.py`
 - 状态：完成；0 补、336 不补、0 未判、0 写库
+- **2026-12-20 Z4 现行复算**：2026-12-19 两条原文列补正（`vijñaptimātra / weishi`、`aspect(rnam pa) / ākāra`）使两条归并行不再属“第二列为 —”，现行判定对象 **334** 行（`d6-alias.tsv` / `d6-judgments.tsv` 重生成）；334 行全判不补，行号按现行 14,965 行刷新。
 
 ## 1 口径澄清
 
