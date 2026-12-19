@@ -10,6 +10,7 @@
 - rev 8（2026-12-20 F1 B3 收口）：计数 **119 单元／69 完成／50 剩余**（F 3／3；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）；24 条原 editorial 逐条核，`to_verify` 0，Q 层 75 全 pass（2 条改 published），镜像与 check 绿。
 - rev 9（2026-12-20 I32 收口）：计数 **119 单元／70 完成／49 剩余**（I 2／35；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 33＋Z 8）；I32 T050 按已裁 B 关闭（profile 固定字段＋4,935 条不改，`termbase check --idempotent` 绿）。
 - rev 10（2026-12-20 I33 收口）：计数 **119 单元／71 完成／48 剩余**（I 3／35；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 32＋Z 8）；`pool-l2.tsv` 8,325 行（命中 1＝Henry VIII、未命中 8,324、0 未分），复算测试 `i33_l2` 通过。
+- rev 11（2026-12-20 I31 收口）：计数 **119 单元／72 完成／47 剩余**（I 4／35；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 31＋Z 8）；persons 多值 alias 5 条交叉核零冲突，`i31_alias` 测试通过。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -552,7 +553,7 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 
 - **I29 新增人名登记（源 T047）**：折叠键差集；A／B／C；籍属／生卒“填／终态”；禁 GND 批量；终态 ≥767。
 - **I30 13 族混指拆键（源 T048）**：Leland／Cosimo／Crates／Nicholas V／Philip II／Pythodorus／Radcliff／Sotion／Vacca／Wimsatt／Sherman／Hippolytus／Marcella；逐族消歧备注；不并条。
-- **I31 别名归并复核（源 T049）**：多值 `；` 与术语别名链交叉核；防同名不同人误并。
+- **I31 别名归并复核（源 T049）**：多值 `；` 与术语别名链交叉核；防同名不同人误并。**2026-12-20 完成**：persons 多值 alias 5 条，逐值与两表 key／alias（含剥括注简形）零冲突；`sep-core/tests/i31_alias.rs` 通过；证据 `results/i31-alias-review.md`。
 - **I32 人名占位串治理（源 T050）**：**已裁 B（记例外），2026-12-20 关闭**：人名条目无概念层，profile 显式登记（`subjectField=人名`、`definition=人名条目`）；4,935 条占位串不改，检查器按 profile 通过；不写伪概念定义。证据 `baseline/termbase/tbx-person-profile.md`、`results/d-residuals-2026-12-20.md` §4。
 - **I33 L2 人名差集（源 T052）**：8,325 条与 persons 折叠键求差；`results/pool-l2.tsv`；不建行、不动终态。**2026-12-20 完成**：8,325 行（`recorded=yes` 1＝Henry VIII／`no` 8,324，0 未分），`sep-core/tests/i33_l2.rs` 逐行复算通过；证据 `results/pool-l2-report.md`、`results/pool-l2.tsv`。
 - **验收**：I29 新增全登记、终态不降；I30 13 族逐族结论；I31 多值 alias 0 未判；I32 有裁定或阻塞记录；I33 8,325 条 0 未分。
@@ -654,11 +655,11 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | F | 3 | 3 | 0 | F1–F3 |
 | G | 2 | 1 | 1 | G1–G2；余 G2（等 I 回传） |
 | H | 4 | 3 | 1 | H1–H4（H0 已完成，不计）；余 H1（影子观察期未满） |
-| I | 35 | 3 | 32 | I0＋27 波＋I28＋I29–I33＋I34（I32／I33 完成） |
+| I | 35 | 4 | 31 | I0＋27 波＋I28＋I29–I33＋I34（I31／I32／I33 完成） |
 | Z | 8 | 0 | 8 | Z1–Z8 |
-| **合计** | **119** | **71** | **48** | 114＋A3.5–A3.8 四单元＋A0.0b 单列；T068 为伞任务，与 A2／A3 重叠计数；剩余 48＝A4.3 1＋E 5＋G2 1＋H1 1＋I 32＋Z 8 |
+| **合计** | **119** | **72** | **47** | 114＋A3.5–A3.8 四单元＋A0.0b 单列；T068 为伞任务，与 A2／A3 重叠计数；剩余 47＝A4.3 1＋E 5＋G2 1＋H1 1＋I 31＋Z 8 |
 
-- 当前计数（2026-12-20 I33 收口／rev 58）：**119 单元／71 完成／48 剩余**（分组见上表；证据见 `results/a-group-audit-2026-12-18.md`、`b-group-audit-2026-12-19.md`、`c-group-audit-2026-12-19.md`、`d-group-audit-2026-12-19.md`、`f-group-audit-2026-12-19.md`、`h-group-audit-2026-12-19.md`、`h1-status-2026-12-19.md`、`pool-l2-report.md`）。
+- 当前计数（2026-12-20 I31 收口／rev 59）：**119 单元／72 完成／47 剩余**（分组见上表；证据见 `results/a-group-audit-2026-12-18.md`、`b-group-audit-2026-12-19.md`、`c-group-audit-2026-12-19.md`、`d-group-audit-2026-12-19.md`、`f-group-audit-2026-12-19.md`、`h-group-audit-2026-12-19.md`、`h1-status-2026-12-19.md`、`pool-l2-report.md`、`i31-alias-review.md`）。
 - 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108；再计入 A0.0／A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门，合计 114（T068 伞任务只计一次）。rev 4 草案（2026-12-15）再增 A0.0b 与 A3.5–A3.8，合计 119；A0.0／A0.0b 单列，A 组为 43。
 - 批次：A 组按 A0.0→A1→A2→A5→A3→A4 分 6 批（A0.0 为删除前置）；B 组 5 批；C／D／E／F／G／H 各按任务分批；I 组按 8 批（P0＋6 大节＋8 中节＋8 小节＋W2＋W4＋回传）；Z 组 1 批＋Z7 复算 1 批。具体批次在 `plan.md`。A3.2 只作残项收口与终验，不再承担批量删除。
 - 检查点：A0.0、A0、A2.7、A3.2、A5.7、B1／B3／B5、D7、E5、F3、G2、H4、I34、Z3、Z7。
@@ -675,4 +676,5 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - 2026-12-20 F1 B3 收口修订摘要（rev 8）：24 条原 `editorial` 逐条核（22 保留本库转译、2 改 published＝Carlyle 1824／Boethius Loeb 1918；修订 Francis-Marchia 与 Richard-Sophister 译文）；`to_verify` 0，Q 层 75 分布 41／8／4／22，镜像 `ledger_sha=faef6af02b7c4559`，check 绿；F 组 3／3，计数 119／69／50。证据：`results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7。
 - 2026-12-20 内容留项复核与 I32 收口修订摘要（rev 9）：D5 `专家知识` 经文献回源由 R 改判 C（289 形分布豁免 166／处置 106／既有 12／改定 1／误报 4）；`stare decisis` 无现行 `subjectField`（首现锚点正确）；《宗义摩尼鬘》书名误置待批准；I32 按 profile 例外与 4,935 条实查关闭，I 组 2／35，计数 119／70／49。证据：`results/d-residuals-2026-12-20.md`。
 - 2026-12-20 I33 收口修订摘要（rev 10）：`pool-l2.tsv` 8,325 行（命中 1＝Henry VIII、未命中 8,324、0 未分），`i33_l2` 逐行复算通过；I 组 3／35，计数 119／71／48。证据：`results/pool-l2-report.md`、`results/pool-l2.tsv`。
+- 2026-12-20 I31 收口修订摘要（rev 11）：persons 多值 alias 5 条与两表 key／alias（含剥括注简形）交叉核零冲突；`i31_alias` 测试通过；I 组 4／35，计数 119／72／47。证据：`results/i31-alias-review.md`。
 - 本任务书不替代 073 `spec.md`／`plan.md`／`tasks.md`；冲突时以用户最新裁定为准，其次本任务书，其次 `spec.md`。

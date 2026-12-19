@@ -35,6 +35,7 @@
 - 073-F1 B3 收口（2026-12-20）：24 条 `editorial` 引文逐条核，`to_verify` 清零；`c-grice-001`（Carlyle 1824）与 `c-personalism-001`（Boethius Loeb 1918）改 `published`，另修订 2 条英译；Q 层 75 分布 41／8／4／22，镜像与 check 绿。
 - 073 D 组留项复核与 I32 收口（2026-12-20）：`专家知识` 回源判为跨概念同形（D5 R→C，289 形分布处置 106／改定 1）；`stare decisis` 无现行 `subjectField`，`《宗义摩尼鬘》` 书名误置待批；I32 按 profile 例外关闭（4,935 条人名条目实查一致，`check --idempotent` 绿），计数 119／70／49。
 - 073 I33 L2 人名差集（2026-12-20）：`results/pool-l2.tsv` 8,325 行（`recorded=yes` 1＝Henry VIII／`no` 8,324，0 未分）；`sep-core/tests/i33_l2.rs` 逐行复算通过；不建行、不动终态，计数 119／71／48。
+- 073 I31 别名归并复核（2026-12-20）：persons 多值 alias 5 条与两表 key／alias（含剥括注简形）交叉核零冲突；`sep-core/tests/i31_alias.rs` 1 例通过；计数 119／72／47。
 - `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
 - `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
 - 升级 Cargo 锁文件中的补丁级依赖 25 项（tokio 1.54.2、rustls 0.23.49 等），并复跑测试／clippy／deny／门禁。
