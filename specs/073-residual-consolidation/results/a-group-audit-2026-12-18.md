@@ -47,3 +47,9 @@ A 组 43 单元中 42 项按记录完成（仅 A4.3 余日历）；本轮 7 项�
 - **A0.0b 台账 205**：`tool-inventory.json` 由 197 补全至 **205**（补 8 个早期删除历史路径；盘上 `tools/*.py` 0 件，`counts.deleted=205`、`refresh.deleted_entries=205`）；见 `a0-0b-report.md`。
 - **A2.3c 当前 197**：全 en 单反斜杠转义 `\<` 197／`\>` 197，覆盖 **47 件**（2026-12-18 实测；旧 189／43 为 12-13 快照）；notes.html 基线 19 处／9 件中，13 处旧相对链接已由转换器修复重生成（当前相对残留 0），6 处 SEP 外部绝对链接保留；见 `a2-3c-report.md`“2026-12-19 复核整改”。
 - **A4.3 仍 0／4**：`results/netbuild-*.md` 仍不存在，等日历；A 组计数仍 **42／43**（A4.3 为唯一剩余）。
+
+## 2026-12-19 整改完成复核（同日收尾）
+
+- **A0b 恢复完成**：主仓 `cfbede400`（转换器 notes 锚点／归档 fragment／builder 配套修复）与壳仓 `f428721`（builder 继承非标题与宽松标题键、`tools/linkcheck-ignore.txt` 25 条上游死锚、deploy G29 根级扫描）已推送；壳仓部署 run **50439295205 success**（2026-12-19T03:44:24Z，`f428721`；linkcheck `broken=0 ignored=29`，zh 硬门 G29 通过）、quality run **50439295170 success**；随后 sync 提交 `a7e9574b1` 部署 run 50454219347 亦 success。
+- **36 断锚闭环**：25 个唯一上游死锚（26 次出现）逐条豁免＋勘误 §二十七；3 处 notes 子锚点映射、2 处归档 URL 带旧 fragment、3 处非标题 id、2 处标题键失配由转换器／builder 修复；本地重建 `pages=7392 links=… broken=0 ignored=29`，G29 中文根级范围扫描 `pages=2471 pages_with_artifacts=0`（en 报告 2451 页／97 页残留，不阻断）。
+- **A0.0b／A2.3c**：205 台账与 `a0-0b-report.md`、A2.3c 历史快照／197 复核节已入 `cfbede400`；main CI `cfbede400` 六工作流与 `6f57726b7`（`.gitattributes` 恢复 `eol=lf`，修 Windows CI source-drift）六工作流均 success；`sep check --all` 28/28（2026-12-19，新增 `toc-titles` 门）。

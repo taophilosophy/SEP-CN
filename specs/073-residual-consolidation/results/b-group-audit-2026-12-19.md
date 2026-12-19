@@ -53,4 +53,11 @@
 
 ## 5 结论
 
-B 组整改中可归属本会话的文件已按批准方案全部落地：标准基线 v2 与 spec §3.1 同步、watch／README／TBD-08 更新、ADR-0129 与索引、tasks 勾选与计数修正、B 组证据文档追加复核节、traceability 闭合、本摘要留痕。B4 的 25 项计数明确为 23 完成／2 不适用；B5 的现行 27/27 与 CI 成功 run 已记录。T048／T050、T035 站点部署、T091 复跑与标准在线访问限制按 §4 显式保留，不静默升级为“已完成”。
+B 组整改中可归属本会话的文件已按批准方案全部落地：标准基线 v2 与 spec §3.1 同步、watch／README／TBD-08 更新、ADR-0129 与索引、tasks 勾选与计数修正、B 组证据文档追加复核节、traceability 闭合、本摘要留痕。B4 的 25 项计数明确为 23 完成／2 不适用；B5 的现行 27/27 与 CI 成功 run 已记录。T048／T050、T091 复跑与标准在线访问限制按 §4 显式保留，不静默升级为“已完成”。
+
+## 6 2026-12-19 执行收尾（主代理）
+
+- **B2／T035 站点验证补证完成**：壳仓 `f428721` 部署 run **50439295205 success**（2026-12-19T03:44:24Z；Zola 构建 4,862 页、`sep-site-tools linkcheck public` `broken=0 ignored=29`、G29 中文硬门通过、deploy 成功），quality run **50439295170 success**；后续 sync 后部署 run 50454219347 亦 success。B2 由部分完成改回**完成**（任务表已同步补注）。
+- **B5 现行门禁**：`sep check --all` 现为 **28/28**（新增 `toc-titles`），非 27/27；main CI `6f57726b7` 的 Rust／checks／format／sonar／CodeQL／Scorecard 全 success（2026-12-19）。
+- **仍留项**：T048（Rust 本地 optional parity 等价，未实现；现由 `rust.yml` termbase 作业承担）、T050（真实 CI 红→绿演练未做）、T091 现行 TBX 上 RNG 复跑未做；B3 保持部分完成，其余 B1／B2／B4／B5 完成。
+- 标准在线方法限制与采购待用户事项同 §4；`secondary.md` v1 历史口径未改。

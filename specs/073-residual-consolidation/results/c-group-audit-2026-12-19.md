@@ -76,3 +76,10 @@
 - 现有 TBX 无需因本次语义改动重写：profile、字段与序列化未变，改写仅影响后续 `merge`／`withdraw`；既有 `formerId`／`alias` 与历史审计行保持有效。
 - C1／C2 文件本轮未改；C2 现行 v3 与 C2 报告历史口径的差异已显式登记为待同步项，不静默视为已闭合。
 - C3 代码与文档整改已按批准范围落地；待主代理完成第 5 节验证后可将 C 组记为复核收口。
+
+## 7 2026-12-19 执行收尾（主代理）
+
+- **C1**：壳仓 `f428721` 已推送，部署 run **50439295205 success**（本地同样验证 G29 根级范围 `pages=2471 pages_with_artifacts=0`、en 报告 2451 页／97 页残留不阻断）；C1 由历史快照更新为现行可通过（`c1-render-artifacts.md` 已补 Zola 时期记录）。
+- **C2**：`false_positive_list.errors` 非空判红已落地四器；`false_positives.rs` 9 例与四器真实抑制回归 8 例在 `cargo test --lib` 1200 例中通过；v3 证据 `c2-false-positives-v3-2026-12-19.json`、golden 四例 expected/meta 更新且 `golden --all` 53/53 通过；`c2-false-positives.md` 已追加整改节。
+- **C3**：`termbase::write` 新语义与审计 fail-closed 已通过 `cargo test --lib`（含新增 6 个相关测试）及 `cargo clippy -D warnings`；生产 TBX 未因此重写。
+- 结论：C1／C2／C3 均按批准收口；`sep check --all` 28/28、main CI `6f57726b7` 六工作流 success。

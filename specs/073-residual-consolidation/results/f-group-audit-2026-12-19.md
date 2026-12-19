@@ -99,3 +99,9 @@ sep check --all
 6. `citation_overlap` 命中 `hash` 等于 F1 canonical hash，`norm_hash` 等于归一化文本 hash。
 
 **未执行**：本轮未运行 `cargo build`／`cargo test`／`cargo clippy`／`cargo deny`／`cargo fmt`，未运行 `sep.exe` 写子命令；未修改 `citations.json`、060 镜像、`en/**`、`zh/**`、`html/**`、任务书；未执行任何 git 变更命令。代码与文档仅为静态整改结果，最终以主代理构建、测试、重生成及门禁实跑为准。
+
+## 6 主代理 2026-12-19 执行收尾
+
+- `cargo test --lib` 1200 例绿（含 citations_ledger／citation_overlap 新增测试）；`sep audit citations build` 默认返回 exit 3 并列出 2 个新 ID、未写盘；`--admit` 得 316 条、`refreshed=283`；两条候选 B0 定性为 `english/waived`（art-ethical-value）与 `book/waived`（japanese-confucian）；`c-hermann-lotze-002` 改 `editorial`／`to_verify`，`c-brentano-001`／`c-henry-ghent-007` notes 标注非严格逐字；`f1-disposition.tsv:155` 改为 `q/french`。
+- `sep audit citations mirror` 重建 060 镜像（`ledger_sha=b73601bbee28cf8a`、316 条）；`sep audit citations check` → `OK：正本 316 条，镜像与 SHA 一致`；`sep check citation-overlap` 仍 `q_layer=75` / `hits=0`。
+- **仍留项**：B3 23 条 editorial `to_verify` 逐条核实；F1 保持“部分完成”；F2 文档小勘误（候选 36＋12、key 4 词、order 注记）随 `cfbede400` 入库；F3 hash 字段与 `norm_hash` 已落地并测过。
