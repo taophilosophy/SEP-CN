@@ -85,10 +85,20 @@ fn build_row(spec: &Value, top_date: &str) -> String {
     }
 }
 
+/// 登记册表头行（`| 键 | … |`／`| 原文 | … |`）：二分插入须跳过。否则任何 ASCII 键
+/// 都因「键／原文」码位大于 ASCII 而被插到表头之前（人名登记判例）。
+fn is_header_row(line: &str) -> bool {
+    let cell = line.trim().trim_matches('|').split('|').next().unwrap_or("").trim();
+    matches!(
+        cell,
+        "键" | "原文" | "人名" | "别名" | "英文" | "术语" | "term" | "Term" | "name"
+    )
+}
+
 fn bisect_insert(lines: &mut Vec<String>, row: &str) -> Option<usize> {
     let k = key_of(row);
     for (i, ln) in lines.iter().enumerate() {
-        if ln.starts_with('|') && key_of(ln) > k && !ln.contains("----") {
+        if ln.starts_with('|') && !is_header_row(ln) && key_of(ln) > k && !ln.contains("----") {
             lines.insert(i, row.to_string());
             return Some(i);
         }
@@ -372,5 +382,194 @@ mod tests {
     fn key_of_strips_pipes_and_whitespace() {
         assert_eq!(key_of("|  A  B | x |"), "a b");
         assert_eq!(key_of("| *Italic* | — |"), "italic");
+    }
+
+    // ---- 080 补遗：run 流水线端到端 ----
+
+    const REG: &str = "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| Alpha | — | 甲 | a/demo | ADR | 2026-12-01 |\n| Gamma | — | 丙 | a/demo | ADR | 2026-12-01 |\n";
+    const REN: &str = "| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现 | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| Abelard | — | 阿伯拉尔 | 法国 | 1079-1142 | a/abelard | ADR | 2026-12-01 |\n| Zed | — | 泽德 | 美国 | 1900-1980 | z/zed | ADR | 2026-12-01 |\n";
+
+    fn flow_root(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-flow-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh")).unwrap();
+        std::fs::create_dir_all(root.join("tasks")).unwrap();
+        std::fs::write(root.join("zh/shu-yu-biao.md"), REG).unwrap();
+        std::fs::write(root.join("zh/ren-ming-biao.md"), REN).unwrap();
+        std::fs::write(root.join("tasks/term-pool.json"), json!({"candidates": []}).to_string()).unwrap();
+        root
+    }
+
+    fn write_spec(root: &Path, name: &str, spec: &Value) -> String {
+        let rel = format!("specs/{name}");
+        std::fs::create_dir_all(root.join("specs")).unwrap();
+        std::fs::write(root.join(&rel), spec.to_string()).unwrap();
+        rel
+    }
+
+    #[test]
+    fn run_rejects_missing_and_malformed_inputs() {
+        let root = flow_root("inputs");
+        let env = run(&root, None, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(&root, Some("specs/nope.json"), false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::create_dir_all(root.join("specs")).unwrap();
+        std::fs::write(root.join("specs/bad.json"), "not json").unwrap();
+        let env = run(&root, Some("specs/bad.json"), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        let good = write_spec(&root, "ok.json", &json!({"rows": []}));
+        // 缺登记册／池
+        std::fs::remove_file(root.join("zh/shu-yu-biao.md")).unwrap();
+        let env = run(&root, Some(&good), false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::write(root.join("zh/shu-yu-biao.md"), REG).unwrap();
+        std::fs::remove_file(root.join("zh/ren-ming-biao.md")).unwrap();
+        let env = run(&root, Some(&good), false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::write(root.join("zh/ren-ming-biao.md"), REN).unwrap();
+        std::fs::remove_file(root.join("tasks/term-pool.json")).unwrap();
+        let env = run(&root, Some(&good), false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::write(root.join("tasks/term-pool.json"), "bad").unwrap();
+        let env = run(&root, Some(&good), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_inserts_rows_publishes_pool_and_respects_dry_run() {
+        let root = flow_root("insert");
+        std::fs::write(
+            root.join("tasks/term-pool.json"),
+            json!({"candidates": [
+                {"en": "Beta", "status": "new"},
+                {"en": "Other", "status": "new"},
+                {"en": "Beta", "status": "done"}
+            ]})
+            .to_string(),
+        )
+        .unwrap();
+        let spec = json!({
+            "date": "2026-12-15",
+            "rows": [
+                {"en": "Beta", "zh": "乙", "anchor": "| Alpha |", "first_seen": "b/demo", "basis": "ADR"},
+                {"en": "M", "zh": "姆", "table": "person"},
+                {"en": "Alpha", "zh": "甲", "anchor": "| Alpha |"}
+            ]
+        });
+        let rel = write_spec(&root, "rows.json", &spec);
+        let reg_before = std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap();
+        let ren_before = std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap();
+        // 干跑：不写盘，计数照报
+        let env = run(&root, Some(&rel), true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["inserted"], 2);
+        assert_eq!(env.data["skipped"], 1);
+        assert_eq!(env.data["skipped_en"][0], "Alpha");
+        assert_eq!(env.data["published"], 1);
+        assert_eq!(env.data["wrote"], false);
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap(),
+            reg_before
+        );
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap(),
+            ren_before
+        );
+        // 实写
+        let env = run(&root, Some(&rel), false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["wrote"], true);
+        let reg = std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap();
+        let lines: Vec<&str> = reg.split('\n').collect();
+        let alpha = lines.iter().position(|l| l.starts_with("| Alpha |")).unwrap();
+        assert!(lines[alpha + 1].starts_with("| Beta |"), "{reg}");
+        let ren = std::fs::read_to_string(root.join("zh/ren-ming-biao.md")).unwrap();
+        let ren_lines: Vec<&str> = ren.split('\n').collect();
+        let m_row = ren_lines.iter().position(|l| l.starts_with("| M |")).unwrap();
+        let zed = ren_lines.iter().position(|l| l.starts_with("| Zed |")).unwrap();
+        let abelard = ren_lines.iter().position(|l| l.starts_with("| Abelard |")).unwrap();
+        let header = ren_lines.iter().position(|l| l.starts_with("| 原文 |")).unwrap();
+        assert!(header < m_row && m_row < zed && abelard < m_row, "{ren}");
+        let pool = std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap();
+        assert!(pool.contains("\"published@2026-12-15\""), "{pool}");
+        assert!(
+            pool.contains("{\"en\": \"Beta\", \"status\": \"published@2026-12-15\"}"),
+            "{pool}"
+        );
+        assert!(pool.contains("{\"en\": \"Other\", \"status\": \"new\"}"), "{pool}");
+        assert!(pool.contains("{\"en\": \"Beta\", \"status\": \"done\"}"), "{pool}");
+        // 幂等：再跑同一 spec，两行均已存在（跳过）
+        let env = run(&root, Some(&rel), false);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["inserted"], 0);
+        assert_eq!(env.data["skipped"], 3);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_missing_anchor_or_bisect_blocks_write() {
+        let root = flow_root("miss");
+        let spec = json!({
+            "date": "2026-12-15",
+            "rows": [
+                {"en": "Beta", "zh": "乙", "anchor": "| Nope |"},
+                {"en": "ZZZ", "zh": "最末", "table": "person"}
+            ]
+        });
+        let rel = write_spec(&root, "rows.json", &spec);
+        let reg_before = std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap();
+        let env = run(&root, Some(&rel), false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["inserted"], 0);
+        assert_eq!(env.data["wrote"], false);
+        let miss = env.data["missing"].as_array().unwrap();
+        assert!(
+            miss.iter().any(|m| m.as_str().unwrap_or("").contains("锚点 | Nope |")),
+            "{miss:?}"
+        );
+        assert!(
+            miss.iter().any(|m| m.as_str().unwrap_or("").contains("二分失败")),
+            "{miss:?}"
+        );
+        assert!(env.errors.iter().any(|e| e.code == "E_ANCHOR_MISSING"));
+        assert_eq!(
+            std::fs::read_to_string(root.join("zh/shu-yu-biao.md")).unwrap(),
+            reg_before
+        );
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_warns_duplicate_zh_main_form_but_not_slash_key() {
+        let root = flow_root("warn");
+        let reg = format!(
+            "{REG}| OldKey | — | 乙（某域） | a/demo | ADR | 2026-12-01 |\n| Old/Beta | — | 丁 | a/demo | ADR | 2026-12-01 |\n"
+        );
+        std::fs::write(root.join("zh/shu-yu-biao.md"), reg).unwrap();
+        let spec = json!({
+            "date": "2026-12-15",
+            "rows": [
+                {"en": "NewOne", "zh": "乙", "anchor": "| Alpha |"},
+                {"en": "Beta", "zh": "丁", "anchor": "| Alpha |"}
+            ]
+        });
+        let rel = write_spec(&root, "rows.json", &spec);
+        let env = run(&root, Some(&rel), true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let warns = env
+            .warnings
+            .iter()
+            .filter(|w| w.code == "W_ZH_MAIN")
+            .collect::<Vec<_>>();
+        assert_eq!(warns.len(), 1, "{:?}", env.warnings);
+        assert!(warns[0].message.contains("NewOne"), "{}", warns[0].message);
+        assert_eq!(env.data["inserted"], 2);
+        std::fs::remove_dir_all(&root).ok();
     }
 }

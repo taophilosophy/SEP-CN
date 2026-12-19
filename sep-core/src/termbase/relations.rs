@@ -470,4 +470,133 @@ mod tests {
         assert_eq!(rows.len(), 1, "代码围栏内的格式示例不得计入登记行");
         assert_eq!(rows[0].term, "Abelard, Peter");
     }
+
+    // ---- 080 补遗：relations 审计端到端 ----
+
+    fn relations_root(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-rel-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh/a")).unwrap();
+        std::fs::create_dir_all(root.join("zh/b")).unwrap();
+        std::fs::write(root.join("zh/a/alpha.md"), "# Alpha\n\n正文\n").unwrap();
+        std::fs::write(root.join("zh/b/beta.md"), "# Beta\n\n正文\n").unwrap();
+        std::fs::write(
+            root.join("zh/shu-yu-biao.md"),
+            "\
+| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| key-one | 同形 | 一 | a/alpha | ADR | 2026-12-01 |
+| key-two | 同形 | 二 | a/alpha | ADR | 2026-12-01 |
+| alias/row | 甲 | 别名行 | a/alpha | ADR | 2026-12-01 |
+| poly-row | 甲；乙 | 多义 | a/alpha | ADR | 2026-12-01 |
+| also-row | 丙（亦作“亦名”） | 亦作 | a/alpha | ADR | 2026-12-01 |
+",
+        )
+        .unwrap();
+        std::fs::write(
+            root.join("zh/ren-ming-biao.md"),
+            "\
+| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现 | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Person One | — | 人一 | 国 | 1900–1980 | a/alpha | ADR | 2026-12-01 |
+",
+        )
+        .unwrap();
+        let cache_dir = root.join(CACHE);
+        std::fs::create_dir_all(&cache_dir).unwrap();
+        std::fs::write(
+            cache_dir.join("a.alpha.json"),
+            serde_json::json!({
+                "counts": {"quuxology": 5, "single": 1, "registered term": 4, "badtype": 3},
+                "types": {"quuxology": "phrase", "single": "phrase", "registered term": "phrase", "badtype": "greek"},
+                "forms": {"quuxology": "Quuxology"}
+            })
+            .to_string(),
+        )
+        .unwrap();
+        root
+    }
+
+    #[test]
+    fn run_reports_sections_and_writes_tsv_or_markdown() {
+        let root = relations_root("run");
+        let docs = vec!["zh/a/alpha.md".to_string()];
+        let env = run(&root, &docs, None, false, false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["docs"], 1);
+        assert_eq!(env.data["rows"], 6);
+        // 同形两行 → 1 组重名；poly-row 的「甲；乙」与 alias/row 的「甲」再撞 1 组 → 2 组；
+        // 归并 1 行＋亦作 1 行 → 别名 2；多义 1 行
+        assert_eq!(env.data["collisions"], 2);
+        assert_eq!(env.data["aliases"], 2);
+        assert_eq!(env.data["polysemy"], 1);
+        // 匿名：quuxology 计入；single 频次<2、registered term 无登记但有空格键？登记键为别名甲 等
+        // 注意登记键集合含 Person One 与别名甲／别名乙，不阻断 quuxology
+        assert_eq!(env.data["cache_hits"], 1);
+        let report = env.data["report"].as_str().unwrap();
+        assert!(report.contains("## ① 重名"), "{report}");
+        assert!(report.contains("## ② 别名"), "{report}");
+        assert!(report.contains("## ③ 一词多义"), "{report}");
+        assert!(report.contains("## ④ 匿名"), "{report}");
+        assert!(report.contains("quuxology") || report.contains("Quuxology"), "{report}");
+        assert!(env.data["anonymous"].as_u64().unwrap() >= 1);
+        assert!(env.data["tsv_rows"].as_u64().unwrap() >= 4);
+        // TSV 写出
+        std::fs::create_dir_all(root.join("out")).unwrap();
+        let env = run(&root, &docs, Some("out/relations.tsv"), false, true);
+        assert_eq!(env.data["out"], "out/relations.tsv");
+        let tsv = std::fs::read_to_string(root.join("out/relations.tsv")).unwrap();
+        assert!(
+            tsv.starts_with("section\tkey\ttable\tline\ttarget\tforms\tdetail\n"),
+            "{tsv}"
+        );
+        assert!(tsv.contains("collision\t同形\t\t\t2\t\t"), "{tsv}");
+        assert!(tsv.contains("alias\talias/row\t术语\t"), "{tsv}");
+        assert!(tsv.contains("polysemy\tpoly-row\t术语\t"), "{tsv}");
+        assert!(
+            tsv.contains("anonymous\tquuxology\t\t\tzh/a/alpha.md\t5\tphrase"),
+            "{tsv}"
+        );
+        // Markdown 写出（相对 out 路径；绝对路径分支另测）
+        let env = run(&root, &docs, Some("out/relations.md"), false, false);
+        assert_eq!(env.data["out"], "out/relations.md");
+        let md = std::fs::read_to_string(root.join("out/relations.md")).unwrap();
+        assert!(md.contains("=== 术语关系审计"), "{md}");
+        let abs = root.join("out/abs.md");
+        let env = run(&root, &docs, Some(&abs.to_string_lossy()), false, false);
+        assert_eq!(env.data["out"], abs.to_string_lossy().to_string());
+        assert!(abs.is_file());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_all_and_nonstub_target_selection() {
+        let root = relations_root("all");
+        let env = run(&root, &[], None, true, false);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["docs"], 2, "all_docs 应列出 zh/a、zh/b 两件");
+        assert_eq!(env.data["all"], true);
+        // 非 all 且无 docs：走 nonstub_docs（短桩不入选，空跑不报错）
+        let env = run(&root, &[], None, false, false);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["all"], false);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn helpers_cover_truncation_and_slug() {
+        assert_eq!(doc_letter_slug("zh/a/alpha.md"), ("a".to_string(), "alpha".to_string()));
+        assert_eq!(doc_letter_slug("bad"), (String::new(), "bad".to_string()));
+        let cell = tsv_cell("a\tb\nc\rd");
+        assert_eq!(cell, "a b c d");
+        let long = "x".repeat(2010);
+        let t = tsv_cell(&long);
+        assert!(t.ends_with("…(+10)"), "{}", &t[t.len() - 20..]);
+        assert!(main_forms("甲（释义）；乙").len() == 1);
+        assert!(main_forms("").is_empty());
+    }
 }

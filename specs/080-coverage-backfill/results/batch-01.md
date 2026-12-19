@@ -55,8 +55,10 @@
 | `yuanwen` | 7 | `div_kind`、`find_close`、缺失链接、sha 向量、调试入口、entry 写盘、convert all、SUMMARY 生成 |
 | `assembly::reassemble` | 4 | 转义尖括号、数学内 `&`、链接标签内方括号、特殊表属性 |
 | `yuanwen::normalize`／`citations`／`patches` | 6 | 裸链不吞数学、链接作者名引用、标记幂等、INDEX 重生成 |
+| `termbase::flow` | 4 | 缺／坏输入分支、插入＋池 publish＋dry-run、缺锚点／二分失败不写盘、中文主形告警；修 `bisect_insert` 跳表头缺陷 |
+| `termbase::relations` | 3 | 四节报告＋TSV／Markdown 写出＋绝对路径、all／nonstub 选择、`tsv_cell` 截断与 slug 助手 |
 
-`cargo test --locked` 当前 **1,168 passed／0 failed**（2026-12-19；含 073/060 并行批次新增；另集成 4＋5＋5＋3 例全过）。
+`cargo test --locked` 当前 **1,207 passed／0 failed**（lib；另集成 4＋6＋5＋3＋4＋6 例全过，2026-12-19 复核轮；含并行批次新增）。
 
 本地覆盖率终态复测（2026-12-19，树干净，`cargo llvm-cov --lib --summary-only`，无跳过）：
 
