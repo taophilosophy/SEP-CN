@@ -71,3 +71,14 @@
 - `specs/073-residual-consolidation/bin/{citations_ledger.py,f2_candidates.py}`
 - `baseline/citations/{citations.json,schema.json,README.md}`、`baseline/termbase/quotations.tbx`、`rules/adr/0118-*.md`
 - 本报告复算命令与输出见 §1–§3
+
+## 7 2026-12-19 复核整改注记
+
+本节只追加 2026-12-19 F 组复核整改记录，不改写 §1–§6 的 2026-12-06 历史正文；完整清单见 `f-group-audit-2026-12-19.md`。
+
+- **F1 代码安全**：Rust `sep audit citations build` 改为默认 fail-closed（发现正本不存在的新 ID 即非零报错、列 ID、不写盘；新增 `--admit` 才以 `disposition=pending`／`q_layer=false`／`verdict=fail` 入账）；初始条目补齐 schema 全部 20 必填字段及 `note`／`batch`／`suspect`／`source_file`／`len`／`words`；`validate_ledger` 扩至 20 必填字段、类型／枚举、`q_layer` 与 `disposition` 一致性，pending 必报问题使 `check` 非绿。
+- **F1 人工字段保护**：`quote_lang`／`origin_lang` 已有非空值保留（仅新条目或空值自动填），`c-ikhwan-al-safa-002` 的手工 `french／fr` 不再被扫描回写；自动字段 `loc`／`anchor`／`hash`／`quote`／`len`／`words`／`form` 可刷新，保留人工值不计 `drifted`，实际自动更新记录于 `refreshed`。
+- **F1 数据待主代理**：当前正本 314 条／扫描 2,422 件 316 行（新增 2 候选待 B0：`art-ethical-value` 应 `english`、`japanese-confucian` 应 `book`）；283／314 条 anchor 需刷新；`f1-disposition.tsv` 第 155 行与正本不一致待修正；3 条英文摘录异常（`c-hermann-lotze-002` 改 `editorial`／`to_verify`，`c-brentano-005`／`c-henry-ghent-005` note）待数据修正；B3 23 条 editorial 仍待核，F1 状态拆为“主体完成／B3 未完成”。
+- **F2 勘误**：候选来源实际 36 条 `q_layer`＋12 条 `pool:italic`＝48；入册 key 4 词、候选整句 6 词；TBX `order=1` 与 TSV `order=0` 不一致留注；入册 1 条（非 2），ADR-0118 已追加勘误注记，原决定不改。
+- **F3 hash 口径**：命中 `hash` 改取 F1/Q 台账原文 canonical hash，新增 `norm_hash` 保留归一化 hash；当前 `tbx_entries=14966`、`q_layer=75`、`hits=0` 成立；历史 Python 路径已删。
+- **验证边界**：本轮未运行 `cargo build/test`、未改 `citations.json`／镜像／`en`／`zh`／`html`；代码仅静态复核，待主代理统一构建、`cargo test`／`clippy`／`deny`、重生成台账与镜像后验收。

@@ -4,7 +4,8 @@
 //! HTML 纯度（表格外裸尖括号，白名单 sub/sup/br/wbr/span/img）、
 //! Related Entries 本地链接缺失（相对 `](../L/slug.md)` 与 HTML `href` 两种形态）。
 //! 只读：不写盘；是否致红由调用方（`--strict`／命令内联）决定。
-//! MD060 表格对齐与跨页锚点解析留后续增量，`anchors_unverified` 先计数不判红。
+//! 跨页锚点须命中上游标题／块级 id（与壳仓 builder 同口径），已解析缺失项
+//! `anchors_missing` 直接判红；上游页缺失等无法判定的 `anchors_unverified` 仅计数。
 
 use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use fancy_regex::Regex as FancyRegex;
@@ -50,8 +51,37 @@ static NOTES_ABS_RE: LazyLock<Regex> = LazyLock::new(|| {
     )
     .unwrap()
 });
-/// 上游自身死锚（壳仓 `linkcheck-ignore.txt` 已豁免；A0b 登记）。
-const KNOWN_DEAD_ANCHORS: [(&str, &str); 1] = [("recursive-functions", "1.6")];
+/// 上游自身死锚（壳仓 `linkcheck-ignore.txt` 已豁免；A0.0b/073 复核登记）。
+const KNOWN_DEAD_ANCHORS: [(&str, &str); 28] = [
+    ("recursive-functions", "1.6"),
+    ("logic-classical", "2"),
+    ("logic-classical", "Sema"),
+    ("buridan", "3"),
+    ("cosmological-argument", "KalaCosmArgu"),
+    ("aristotle-psychology", "6"),
+    ("counterfactuals", "BayeNetwStruEquaCausMode"),
+    ("grice", "Mea"),
+    ("reference", "HybThe"),
+    ("science-theory-observation", "HowObsEviMigTheLad"),
+    ("logic-probability", "ExpProProWitLinCom"),
+    ("respect", "KanAccResForPer"),
+    ("experimental-philosophy", "DefePrivIntuRathThanThosOrdiExpePart"),
+    ("feminist-sex-markets", "ShouSomeSexMarkProh"),
+    ("olivi", "SouBod"),
+    ("arabic-islamic-natural", "CriAtoMinNat"),
+    ("arabic-islamic-natural", "InfCon"),
+    ("imagination", "ImagSupp"),
+    ("criminal-law", "CriPubWro"),
+    ("identity", "8"),
+    ("essential-accidental", "SuspAbouModeEsse"),
+    ("fictionalism", "OldProNewBot"),
+    ("david-lewis", "5"),
+    ("logic-classical", "4"),
+    ("properties-emergent", "OntEme"),
+    ("biology-developmental", "NorStaPhePla"),
+    ("scientific-reduction", "ModSciRedMin"),
+    ("experimental-philosophy", "ArguDive"),
+];
 const INLINE_OK: [&str; 6] = ["sub", "sup", "br", "wbr", "span", "img"];
 
 #[derive(Serialize, Debug, Clone, PartialEq, Eq)]
@@ -536,7 +566,7 @@ pub fn lint_md(md: &str, path: &str, root: &Path, strict: bool) -> Report {
     let (missing, anchors_unverified, anchors_missing) = missing_links(md, path, root);
     let known = known_missing_set(root);
     let (known_missing, new_missing) = split_known(missing, &known);
-    let pass = issues.is_empty() && (!strict || new_missing.is_empty());
+    let pass = issues.is_empty() && (!strict || new_missing.is_empty()) && anchors_missing.is_empty();
     Report {
         files: 1,
         issues,
@@ -642,7 +672,7 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
     let (known_missing, new_missing) = split_known(missing, &known);
     let mut missing_all = known_missing.clone();
     missing_all.extend(new_missing.iter().cloned());
-    let pass = issues.is_empty() && (!strict || new_missing.is_empty());
+    let pass = issues.is_empty() && (!strict || new_missing.is_empty()) && anchors_missing.is_empty();
     Envelope::new("check.en-lint", if pass { EXIT_OK } else { EXIT_VIOLATION }).with_data(json!({
         "files": files,
         "issues": issues,

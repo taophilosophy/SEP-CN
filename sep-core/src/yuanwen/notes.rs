@@ -5,6 +5,7 @@
 
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
+use std::collections::HashMap;
 use std::sync::LazyLock;
 
 use super::extract_blocks_raw;
@@ -40,6 +41,61 @@ static ATTR_ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\bid="([
 /// mark 段内出现 supplement 回链块的起点（`<p><a name/id=... href=...>`）。
 static SUP_START_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<p\b[^>]*>\s*<a\b[^>]*\b(?:name|id)="[^"]+""#).unwrap());
+static NOTE_DIV_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)<div\b[^>]*\bid="note-(\d+)""#).unwrap());
+static ANY_ANCHOR_ATTR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)\b(?:id|name)="([^"]+)""#).unwrap());
+
+/// 上游 notes.html 中任意锚点 → 所在脚注定义 `<div id="note-N">` 的 N。
+///
+/// 例：`evil/notes.html` 的 `<a name="alternate">` 位于 note-2 内，
+/// `natural-deduction/notes.html` 的 `<div id="note24figa">` 位于 note-24 内。
+/// 供补充件把 `notes.html#alternate` 这类子锚点归一到所属脚注，避免生成
+/// 不存在的 `#fn-note-alternate`／`#fn-note-note24figa`。
+pub fn anchor_footnote_map(html: &str) -> HashMap<String, u32> {
+    let mut map = HashMap::new();
+    let starts: Vec<(usize, u32)> = NOTE_DIV_RE
+        .captures_iter(html)
+        .filter_map(|c| {
+            let m0 = c.get(0)?;
+            let n = c.get(1)?.as_str().parse::<u32>().ok()?;
+            Some((m0.start(), n))
+        })
+        .collect();
+    for (i, (start, n)) in starts.iter().enumerate() {
+        let end = starts.get(i + 1).map_or(html.len(), |(s, _)| *s);
+        for c in ANY_ANCHOR_ATTR_RE.captures_iter(&html[*start..end]) {
+            if let Some(attr) = c.get(1) {
+                map.entry(attr.as_str().to_string()).or_insert(*n);
+            }
+        }
+    }
+    // 旧式 notes（如 logic-normative）没有 `<div id="note-N">` 包裹：
+    // `<p id="origref13">` 紧接 `<a href="index.html#ref-12" id="note-12">`。
+    // 未由 div 归属的任意锚点按文档顺序落到其后的首个 `note-N` 锚点。
+    let attrs: Vec<(usize, String)> = ANY_ANCHOR_ATTR_RE
+        .captures_iter(html)
+        .filter_map(|c| {
+            let m0 = c.get(0)?;
+            let v = c.get(1)?.as_str().to_string();
+            Some((m0.start(), v))
+        })
+        .collect();
+    let note_targets: Vec<(usize, u32)> = attrs
+        .iter()
+        .filter_map(|(pos, v)| {
+            let n = v.strip_prefix("note-")?.parse::<u32>().ok()?;
+            Some((*pos, n))
+        })
+        .collect();
+    for (pos, v) in &attrs {
+        if map.contains_key(v) {
+            continue;
+        }
+        if let Some((_, n)) = note_targets.iter().find(|(p, _)| p >= pos) {
+            map.insert(v.clone(), *n);
+        }
+    }
+    map
+}
 
 /// 只有指向**其他 html 文件**的回链才是 supplement 回链；`index.html#ref-*`／
 /// `index.html#note-*` 是本 mark 块内的回链，不能切分掉。
@@ -299,6 +355,15 @@ mod tests {
         let defs = convert_notes(html, "x");
         assert!(defs.iter().any(|d| d.starts_with("[^note-1]: ")), "{defs:?}");
         assert!(defs.iter().any(|d| d.starts_with("[^note-A2-1]: ")), "{defs:?}");
+    }
+
+    #[test]
+    fn arbitrary_anchor_maps_to_enclosing_note() {
+        let html = r#"<div id="note-2"><p>See <a href="alternate.html" name="alternate">alt</a></p></div>
+<div id="note-24"><p>x</p><div id="note24figa"><p>fig</p></div></div>"#;
+        let map = anchor_footnote_map(html);
+        assert_eq!(map.get("alternate"), Some(&2));
+        assert_eq!(map.get("note24figa"), Some(&24));
     }
 
     #[test]

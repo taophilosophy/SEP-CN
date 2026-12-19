@@ -33,7 +33,7 @@
      "hash": {"type": "string", "pattern": "^[0-9a-f]{16}$"},
      "verdict": {"enum": ["pass", "fail", "waived"]},
      "reviewer": {"type": "string"},
-     "disposition": {"enum": ["q", "q_qt", "book", "mixed", "english"]},
+     "disposition": {"enum": ["q", "q_qt", "book", "mixed", "english", "pending"]},
      "q_layer": {"type": "boolean"},
      "note": {"type": "string"},
      "batch": {"type": "string"},

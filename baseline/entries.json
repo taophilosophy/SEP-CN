@@ -23573,9 +23573,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/c/cognitive-disability.md",
-        "sha256": "98fdbbc3814677297d2d44b45e5f8a21bbf349567ca8794d24a2316a309c52ff",
+        "sha256": "3ac7c2e711fb6effd2752c85cfde6281111d6be461204be127d1d0ce3345ff59",
         "source_sha256": "485133bbc937414bcbb4b84becdd1cfcdee7addbdbffa76b964768167c7e265f",
-        "converted_at": "2026-12-16T19:05:14Z",
+        "converted_at": "2026-12-19T02:47:07Z",
         "cite_markers": 100,
         "cite_defs": 75,
         "supplements": [],
@@ -48986,9 +48986,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/f/femapproach-analytic.md",
-        "sha256": "726277593725ee6608ab02f149e96b38cd821f9f6d2a95e16b5ef3cb58fba260",
+        "sha256": "6a9f1d2c3ad4232b16d781bd549bdb4cf5f0e1364f1bd6a5bdedeec749df1e44",
         "source_sha256": "cd4e660fc4a0fcce59e6bdea7e5ad52e1fbc8ad7d5f215f726c9b2a6c5e20069",
-        "converted_at": "2026-12-16T19:07:08Z",
+        "converted_at": "2026-12-19T02:54:13Z",
         "cite_markers": 166,
         "cite_defs": 203,
         "supplements": [],
@@ -88624,9 +88624,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/l/logic-normative.md",
-        "sha256": "e57ed4cfa904838915800b7c4886f3d8041e06e48df9d565db76d145be877b98",
+        "sha256": "e7af9f1ef01d23b13667d920a6c218f9605d9427a60cd283e8c4cec55c228a10",
         "source_sha256": "a771e9a31a67b8551c1277691e410f97b240c7d709295ce6dc32cf1bc8d71611",
-        "converted_at": "2026-12-16T19:10:50Z",
+        "converted_at": "2026-12-19T02:47:00Z",
         "cite_markers": 105,
         "cite_defs": 99,
         "supplements": [
@@ -94210,9 +94210,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/m/mathphil-indis.md",
-        "sha256": "fe2fce63c6c8da3135fe7492a02ff996953ddaf633204469eef682d9fc2a2ada",
+        "sha256": "1a1cc031101e9578758a7913c7fd6d713f219c6a32d07dfd7e41ef049e0a8d8b",
         "source_sha256": "817eb49523f77a97a7204d6f2b9c03c6a3628e5cf893b2dd4221feed3734f5b8",
-        "converted_at": "2026-12-16T19:11:33Z",
+        "converted_at": "2026-12-19T02:47:06Z",
         "cite_markers": 51,
         "cite_defs": 103,
         "supplements": [],
@@ -102938,7 +102938,7 @@
         "md": "en/n/natural-deduction.md",
         "sha256": "af9638512587cbf0206d5405714f1afc29cbb78477c01dffa2b8cd277fd86a25",
         "source_sha256": "8f6e3b0103cf59bcfe73a1fe3fdaa9e212bd1fc517bbb49a54548c129bc4503c",
-        "converted_at": "2026-12-16T19:13:21Z",
+        "converted_at": "2026-12-19T02:54:02Z",
         "cite_markers": 89,
         "cite_defs": 75,
         "supplements": [
@@ -116880,9 +116880,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/p/possibilism-actualism.md",
-        "sha256": "131d383d1dee09ca264990132e10f52752c0b519e12fabcbeb1b11cf152d2e6f",
+        "sha256": "5b92a40778d37186b3bee3cbab1076bd8ac71df40a441f6ac9b0c3afdeeac52a",
         "source_sha256": "d9ae18c62d79dfca7a467444bf9884e7d790c799474c6e4da71a276bd2b2ddad",
-        "converted_at": "2026-12-17T07:19:34Z",
+        "converted_at": "2026-12-19T02:54:09Z",
         "cite_markers": 138,
         "cite_defs": 187,
         "supplements": [
@@ -126503,9 +126503,9 @@
       "missing": [],
       "yuanwen": {
         "md": "en/r/realism-sem-challenge.md",
-        "sha256": "e4f34f3bbbd3b460d48ba2126b7fee2953d05d5b8066c2c1054f0fc0622becd5",
+        "sha256": "2bbfd932d7478527ddf4166b9e995d1d675ce75b37d262bd442a32ea1f28fe7b",
         "source_sha256": "9a59ae060547d98097796c2807eb71bb1300fc0fb5327e018fc8af34806641c5",
-        "converted_at": "2026-12-18T04:29:03Z",
+        "converted_at": "2026-12-19T02:54:15Z",
         "cite_markers": 107,
         "cite_defs": 195,
         "supplements": [
@@ -155730,5 +155730,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-18T22:47:18Z"
+  "updated_at": "2026-12-19T02:54:16Z"
 }

@@ -1,0 +1,54 @@
+{
+  "schema": "c2-false-positives-v3-verification/v1",
+  "date": "2026-12-19",
+  "head": "92ba94ace5983fdd43f4bb53388f0132964a546d",
+  "binary": "sep-core/target/debug/sep.exe",
+  "list": "tools/data/inspection-false-positives.json",
+  "note": "2026-12-19 复核整改实跑记录：以现有 sep-core/target/debug/sep.exe 只读执行四条 audit --all --json，摘录 data.false_positive_list；当前 --all 实际扫描 11 件（axis::target_paths 过滤口径）；HEAD 为开工时 git rev-parse HEAD，工作树另含并行整改未提交改动。",
+  "detectors": [
+    {
+      "detector": "logic",
+      "command": "./sep-core/target/debug/sep.exe audit logic --all --json",
+      "exit_code": 0,
+      "files": 11,
+      "version": 3,
+      "updated": "2026-12-17",
+      "entries": 6,
+      "suppressed": 78,
+      "errors": []
+    },
+    {
+      "detector": "register",
+      "command": "./sep-core/target/debug/sep.exe audit register --all --json",
+      "exit_code": 0,
+      "files": 11,
+      "version": 3,
+      "updated": "2026-12-17",
+      "entries": 6,
+      "suppressed": 19,
+      "errors": []
+    },
+    {
+      "detector": "measure",
+      "command": "./sep-core/target/debug/sep.exe audit measure --all --json",
+      "exit_code": 0,
+      "files": 11,
+      "version": 3,
+      "updated": "2026-12-17",
+      "entries": 6,
+      "suppressed": 1,
+      "errors": []
+    },
+    {
+      "detector": "punct",
+      "command": "./sep-core/target/debug/sep.exe audit punct --all --json",
+      "exit_code": 0,
+      "files": 11,
+      "version": 3,
+      "updated": "2026-12-17",
+      "entries": 6,
+      "suppressed": 4,
+      "errors": []
+    }
+  ]
+}

@@ -354,10 +354,10 @@
   ],
   "problems": [],
   "false_positive_list": {
-   "version": 2,
-   "updated": "2026-12-05",
+   "version": 3,
+   "updated": "2026-12-17",
    "path": "tools/data/inspection-false-positives.json",
-   "entries": 4,
+   "entries": 6,
    "rules": [
     {
      "detector": "logic",
@@ -386,6 +386,20 @@
      "scope": "line",
      "date": "2026-12-05",
      "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）"
+    },
+    {
+     "detector": "measure",
+     "rule": "M-2",
+     "scope": "line",
+     "date": "2026-12-17",
+     "reason": "古典文献 Stepanus／Bekker 页码引注（如 467c–8d）中的字母附号不是量单位（trial G5；action:369 判例）"
+    },
+    {
+     "detector": "punct",
+     "rule": "P-13",
+     "scope": "line",
+     "date": "2026-12-17",
+     "reason": "ISBN／书号内部连字符属编号分段，非数值范围连接号（trial G6）"
     }
    ],
    "suppressed": 4,

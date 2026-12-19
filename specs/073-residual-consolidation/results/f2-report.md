@@ -61,3 +61,12 @@
 - `baseline/termbase/quotations.tbx`、`baseline/termbase/tbx-profile.md` §7
 - `specs/073-residual-consolidation/results/{f2-candidates.tsv,f2-verdicts.tsv}`
 - `sep termbase check --kind quotations --idempotent` 输出
+
+## 7 2026-12-19 小勘误
+
+本节仅更正计数与字段口径，不重新核改 §1–§6 的审定结论：
+
+- **候选来源分项**：按 `results/f2-candidates.tsv` 48 条数据行复算，实际为 **36 条 `q_layer` ＋ 12 条 `pool:italic` ＝ 48 条**；§2 原记 37＋11 为笔误，以 48 行为准。
+- **词数口径**：入册 key `adaequatio rei et intellectus` 为 **4 词**；候选整句 `Veritas est adaequatio rei et intellectus` 为 **6 词**；二者均满足 ≤12 词。§4“入册 6 词”应分记“入册 key 4 词／候选整句 6 词”。
+- **order 不一致**：TBX `quotations.tbx` 首条 `order` 为 **1**，`f2-verdicts.tsv` 该行 `order=0`；两者不一致，留注待统一（不改原决定）。
+- **入册条数**：入册为 **1 条**（另有留候 2 条），不是 2 条；`rules/adr/0118-QT准术语层TBX-profile-v2.md` 末尾已追加 2026-12-19 勘误注记，原决定不改。

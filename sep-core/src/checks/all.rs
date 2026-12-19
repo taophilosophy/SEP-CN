@@ -59,6 +59,7 @@ fn jobs() -> Vec<Job> {
         ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
         ("citation-overlap", |root| crate::checks::citation_overlap::run(root)),
         ("python-zero", |root| crate::checks::python_zero::run(root)),
+        ("toc-titles", |root| crate::checks::toc_titles::run(root)),
     ]
 }
 
@@ -135,6 +136,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
             "零 Python 防复发（073-A3.8；ADR-0126）",
             "state/sep check python-zero",
         ),
+        ("toc-titles", "目录标题与 P11 影子", "state/sep check toc-titles"),
     ]
 }
 
@@ -228,7 +230,21 @@ mod tests {
         // 073-A2.6 验收：`--all` 作业表与 `--list-gates` 键集合一致。
         let job_keys = sorted_keys(jobs().iter().map(|(name, _)| *name));
         let gate_keys = sorted_keys(gates().iter().map(|(key, _, _)| *key));
+        assert_eq!(job_keys.len(), 28, "28 门方案");
+        assert_eq!(gate_keys.len(), 28, "28 门方案");
         assert_eq!(job_keys, gate_keys);
+    }
+
+    #[test]
+    fn toc_titles_gate_is_registered() {
+        let env = list_gates();
+        let items = env.data["include"].as_array().expect("include 数组");
+        let gate = items
+            .iter()
+            .find(|it| it["key"] == "toc-titles")
+            .expect("含 toc-titles 门");
+        assert_eq!(gate["name"], "目录标题与 P11 影子");
+        assert_eq!(gate["run"], "state/sep check toc-titles");
     }
 
     #[test]

@@ -1,5 +1,7 @@
 # 073-F1 Q 层台账报告（2026-12-05）
 
+> **历史快照（2026-12-05／06）**：以下 §1–§5 保留当时结项记录，不改写历史正文；2026-12-19 复核整改、现行状态与待主代理数据动作见文末“2026-12-19 复核整改”节及 `f-group-audit-2026-12-19.md`。
+
 ## 1 目标与口径
 
 任务：从 `cite_audit` 的 314 条非英文片段导入，逐条补 `origin_lang`／可得性／承载形态；正本落 `baseline/citations/`，自动生成 `specs/060` q1-cite 只读镜像（DC-2=C）；与 `check_quotes`／`cite_audit` 同 hash 可对账。
@@ -56,3 +58,16 @@
 - `baseline/citations/{citations.json,schema.json,README.md}`
 - `specs/060-six-axis-quality-gates/results/q1-cite-ledger.md`
 - `python -I specs/073-residual-consolidation/bin/citations_ledger.py check` → `OK：正本 314 条，镜像与 SHA 一致`
+
+## 6 2026-12-19 复核整改
+
+本节记录 2026-12-19 已批准的 F 组复核整改与尚未由主代理落盘的数据事项；不改写 §1–§5 历史结论。
+
+- **状态拆分**：F1 的台账主体（314 条生成、字段／hash／镜像校验、B0 定性、B1 补齐）已完成；但 **B3 仍未完成**（23 条 `editorial` 均标 `to_verify`，待逐条核实通行译本或原文版本；“verifiable 未给原文＝0”与不可用说明仍待收口）。因此 F1 不能整体宣称闭合，需拆记“主体完成／B3 未完成／数据对账待主代理”。
+- **扫描与现行统计（2026-12-19 只读复核）**：`sep audit citations scan` 为 2,422 件／316 行（拉丁 162、德 79、希腊 34、法 21、汉 17、意 2、西 1；主件行 292、点号件行 24）；正本仍为 314 条（拉丁 160、德 79、希腊 34、法 21、汉 17、意 2、西 1；主件 290、点号件 24）。差异 2 条候选为 `art-ethical-value`（应判 `english`）与 `japanese-confucian`（应判 `book`），扫描层语种启发式不改，待 B0 人工定稿。
+- **判定表漂移**：`f1-disposition.tsv` 第 155 行 `c-ikhwan-al-safa-002` 仍记 `english／latin／旧口径误判`，与正本中的 `q／french`（`origin_lang=fr`，人工改判）不一致；TSV 不在本轮可改清单，待主代理修正第 155 行后与正本对账。
+- **anchor 刷新**：复核发现当前扫描相对正本有 **283／314 条** anchor（及配套 loc）需按现行源行号刷新（如 `c-hermann-lotze-002`、`c-henry-ghent-005` 等偏移）。anchor／loc 属自动字段，重建时刷新并计入 `refreshed`，不视为人工字段漂移；待主代理统一 `build` 落盘。
+- **3 条英文摘录异常（待主代理数据面修正）**：`c-hermann-lotze-002` 的 `english_source` 由 `sep-paraphrase` 改 `editorial` 并在 note 标 `to_verify`（不冒充上游逐字英译）；`c-brentano-005`、`c-henry-ghent-005` 的 note 按摘录异常修正。三条均不改 `en/`／`zh/`／`html/` 正文，只改 `baseline/citations/citations.json` 数据。
+- **build 安全（fail-closed）**：Rust `sep audit citations build` 默认拒绝扫描中出现但正本不存在的新 ID：非零报错、列出新增 id、不写盘；只有新增 `--admit` 才把新条目以 `disposition=pending`、`q_layer=false`、`verdict=fail` 写入（初始条目已补 schema 全部 20 必填字段，并写齐 `note`／`batch`／`suspect`／`source_file`／`len`／`words`）。已有条目刷新自动字段（`loc`／`anchor`／`hash`／`quote`／`len`／`words`／`form`）及结构定位字段；`quote_lang`／`origin_lang` 已有非空值保留（仅新条目或空值补填）；人工字段被保留不计漂移，hash 变化计入 `drifted`，实际自动更新计入 `refreshed`。
+- **schema 与校验**：`schema.json` 的 `disposition` 补 `pending`；`validate_ledger` 按 schema 20 个必填字段、类型／枚举、id 唯一、hash 复算、count、`q_layer` 与 `disposition` 一致性校验；`pending` 必使 `check` 返回问题（非 ok），避免未裁定候选假绿。生成器／校验单测已补（未在本轮运行，待主代理 `cargo test` 验证）。
+- **待主代理数据步骤**：按 `f-group-audit-2026-12-19.md` §3 执行：先验证默认 `build` 拒绝并列出 2 个新 ID；用 `--admit` 写入 pending 与 283 条 anchor 刷新；完成 2 条候选 B0 定性、第 155 行 TSV、3 条摘录异常与 B3 23 条 editorial 核验；运行 `sep audit citations mirror` 与 `sep audit citations check`（pending 未清前 check 预期报问题，不得假绿）。

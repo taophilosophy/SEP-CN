@@ -4,6 +4,7 @@
 //! 并在报告 `false_positive_list` 里带 version／updated／suppressed，供 rv 记录引用。
 //! 词表变更须改 `updated` 并在条目上留 `date`／`reason`，不得只写“已知误报”散记。
 
+use crate::Diagnostic;
 use regex::Regex;
 use serde_json::{Value, json};
 use std::path::Path;
@@ -28,7 +29,7 @@ pub struct List {
 }
 
 impl List {
-    /// 读词表；文件缺失或条目坏正则不阻断检查，记入 errors 并在报告里显式列出。
+    /// 读词表；文件缺失、非法条目、缺 reason／date 或坏正则均记入 errors 并在报告里显式列出；四器据此判红。
     pub fn load(root: &Path) -> Self {
         let path = root.join(LIST_REL);
         let mut list = Self {
@@ -65,14 +66,26 @@ impl List {
                 list.errors.push(format!("条目 {i} scope 非法：{scope}"));
                 continue;
             }
+            let reason = e.get("reason").and_then(Value::as_str).unwrap_or("");
+            let date = e.get("date").and_then(Value::as_str).unwrap_or("");
+            let missing = match (reason.trim().is_empty(), date.trim().is_empty()) {
+                (true, true) => "reason／date",
+                (true, false) => "reason",
+                (false, true) => "date",
+                _ => "",
+            };
+            if !missing.is_empty() {
+                list.errors.push(format!("条目 {i} 缺 {missing}"));
+                continue;
+            }
             match Regex::new(pattern) {
                 Ok(re) => list.entries.push(Entry {
                     detector: detector.to_string(),
                     rule: rule.to_string(),
                     scope: scope.to_string(),
                     pattern: re,
-                    reason: e.get("reason").and_then(Value::as_str).unwrap_or("").to_string(),
-                    date: e.get("date").and_then(Value::as_str).unwrap_or("").to_string(),
+                    reason: reason.to_string(),
+                    date: date.to_string(),
                 }),
                 Err(err) => list.errors.push(format!("条目 {i} 正则非法：{err}")),
             }
@@ -80,7 +93,7 @@ impl List {
         list
     }
 
-    /// 该诊断是否命中词表。`rule` 支持 `*` 通配；`detail` 为诊断文本，`line` 为源行全文。
+    /// 该诊断是否命中词表。`detector`／`rule` 支持 `*` 通配；`detail` 为诊断文本，`line` 为源行全文。
     pub fn suppress(&self, detector: &str, rule: &str, detail: &str, line: &str) -> bool {
         self.entries.iter().any(|e| {
             (e.detector == detector || e.detector == "*")
@@ -91,6 +104,14 @@ impl List {
                     _ => e.pattern.is_match(detail),
                 }
         })
+    }
+
+    /// 词表加载错误转成信封错误诊断；非空时四器须判红并透出 errors。
+    pub fn error_diagnostics(&self) -> Vec<Diagnostic> {
+        self.errors
+            .iter()
+            .map(|e| Diagnostic::error("E_FALSE_POSITIVES", e.clone()))
+            .collect()
     }
 
     /// 报告用摘要；rv 记录引用 version 即可对齐同一清单（rules 带逐条依据便于追溯）。
@@ -168,11 +189,118 @@ mod tests {
     }
 
     #[test]
+    fn wildcards_match_detector_and_rule() {
+        let root = root_with(
+            r#"{"detector":"*","rule":"P-13","scope":"detail","pattern":"页码","reason":"r","date":"2026-12-05"},
+               {"detector":"punct","rule":"*","scope":"detail","pattern":"孤引号","reason":"r","date":"2026-12-05"},
+               {"detector":"*","rule":"*","scope":"detail","pattern":"双通配","reason":"r","date":"2026-12-05"}"#,
+        );
+        let list = List::load(&root);
+        assert!(list.errors.is_empty(), "{:?}", list.errors);
+        assert!(list.suppress("logic", "P-13", "页码 en dash", ""));
+        assert!(!list.suppress("logic", "P-11", "页码 en dash", ""));
+        assert!(list.suppress("punct", "P-11", "孤引号", ""));
+        assert!(!list.suppress("measure", "P-11", "孤引号", ""));
+        assert!(list.suppress("measure", "M-2", "双通配", ""));
+        assert!(!list.suppress("logic", "L-1", "其他", ""));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn any_scope_matches_detail_or_line() {
+        let root = root_with(
+            r#"{"detector":"logic","rule":"L-1","scope":"any","pattern":"命中","reason":"r","date":"2026-12-05"}"#,
+        );
+        let list = List::load(&root);
+        assert!(list.errors.is_empty(), "{:?}", list.errors);
+        assert!(list.suppress("logic", "L-1", "detail 命中", ""));
+        assert!(list.suppress("logic", "L-1", "", "line 也命中"));
+        assert!(list.suppress("logic", "L-1", "detail 命中", "line 也命中"));
+        assert!(!list.suppress("logic", "L-1", "detail 无", "line 无"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn detail_and_line_scopes_are_exclusive() {
+        let root = root_with(
+            r#"{"detector":"punct","rule":"P-13","scope":"detail","pattern":"^页码","reason":"r","date":"2026-12-05"},
+               {"detector":"measure","rule":"M-6","scope":"line","pattern":"公元前","reason":"r","date":"2026-12-05"}"#,
+        );
+        let list = List::load(&root);
+        assert!(list.errors.is_empty(), "{:?}", list.errors);
+        assert!(list.suppress("punct", "P-13", "页码 en dash", "公元前 500—400 年"));
+        assert!(!list.suppress("punct", "P-13", "en dash", "页码 12–34"));
+        assert!(list.suppress("measure", "M-6", "数值范围", "公元前 500—400 年"));
+        assert!(!list.suppress("measure", "M-6", "公元前 detail", "温度 10—20 °C"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn bad_regex_is_recorded_and_entry_skipped() {
+        let root = root_with(
+            r#"{"detector":"punct","rule":"P-13","scope":"detail","pattern":"[","reason":"r","date":"2026-12-05"},
+               {"detector":"punct","rule":"P-11","scope":"detail","pattern":"省略","reason":"r","date":"2026-12-05"}"#,
+        );
+        let list = List::load(&root);
+        assert_eq!(list.entries.len(), 1, "{:?}", list.errors);
+        assert_eq!(list.version, 7);
+        assert!(list.errors.iter().any(|e| e.contains("正则非法")), "{:?}", list.errors);
+        assert!(!list.suppress("punct", "P-13", "[", ""));
+        assert!(list.suppress("punct", "P-11", "省略号", ""));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn invalid_scope_is_recorded_and_entry_skipped() {
+        let root = root_with(
+            r#"{"detector":"logic","rule":"L-1","scope":"sentence","pattern":"a","reason":"r","date":"2026-12-05"}"#,
+        );
+        let list = List::load(&root);
+        assert_eq!(list.entries.len(), 0, "{:?}", list.errors);
+        assert!(
+            list.errors.iter().any(|e| e.contains("scope 非法")),
+            "{:?}",
+            list.errors
+        );
+        assert!(!list.suppress("logic", "L-1", "a", "a"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_reason_or_date_is_rejected() {
+        let root = root_with(
+            r#"{"detector":"logic","rule":"L-1","scope":"detail","pattern":"a","date":"2026-12-05"},
+               {"detector":"logic","rule":"L-2","scope":"detail","pattern":"b","reason":"r"},
+               {"detector":"logic","rule":"L-3","scope":"detail","pattern":"c","reason":"","date":""}"#,
+        );
+        let list = List::load(&root);
+        assert_eq!(list.entries.len(), 0, "{:?}", list.errors);
+        assert_eq!(list.errors.len(), 3, "{:?}", list.errors);
+        assert!(
+            list.errors[0].contains("条目 0") && list.errors[0].contains("reason"),
+            "{:?}",
+            list.errors
+        );
+        assert!(
+            list.errors[1].contains("条目 1") && list.errors[1].contains("date"),
+            "{:?}",
+            list.errors
+        );
+        assert!(
+            list.errors[2].contains("条目 2") && list.errors[2].contains("reason／date"),
+            "{:?}",
+            list.errors
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
     fn missing_list_is_explicit_and_does_not_suppress() {
         let root = std::env::temp_dir().join(format!("sep-fp-missing-{}", std::process::id()));
         let list = List::load(&root);
         assert_eq!(list.version, 0);
-        assert!(!list.errors.is_empty());
+        assert!(list.errors.iter().any(|e| e.contains("词表缺失")), "{:?}", list.errors);
+        assert_eq!(list.error_diagnostics().len(), list.errors.len());
         assert!(!list.suppress("logic", "L-3/4/5/6", "each", ""));
     }
 }

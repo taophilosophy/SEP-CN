@@ -381,7 +381,9 @@ pub fn run(
         files,
         problems: problems.clone(),
     };
-    let exit = if gate_flag && !problems.is_empty() {
+    let fp_errors = fp_list.error_diagnostics();
+    let gate_failed = gate_flag && !problems.is_empty();
+    let exit = if !fp_errors.is_empty() || gate_failed {
         EXIT_VIOLATION
     } else {
         EXIT_OK
@@ -394,11 +396,12 @@ pub fn run(
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);
     let mut envelope = Envelope::new("audit.logic", exit).with_data(payload);
-    if exit != EXIT_OK {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_LOGIC",
-            format!("{} 项未处置", problems.len()),
-        )]);
+    let mut diagnostics = fp_errors;
+    if gate_failed {
+        diagnostics.push(Diagnostic::error("E_LOGIC", format!("{} 项未处置", problems.len())));
+    }
+    if !diagnostics.is_empty() {
+        envelope = envelope.with_errors(diagnostics);
     }
     envelope
 }
@@ -484,5 +487,98 @@ mod tests {
         assert!(rows.iter().any(|r| r["verdict"] == "trivial"), "{rows:?}");
         let rows = skeleton("uni", "如果\u{00a0}下雨，那么地面会湿。\n");
         assert!(!rows.is_empty(), "{rows:?}");
+    }
+
+    use std::fs;
+
+    fn temp_root(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-logic-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).expect("root");
+        root
+    }
+
+    fn write_list(root: &std::path::Path, entries: &str) {
+        fs::create_dir_all(root.join("tools/data")).expect("data dir");
+        fs::write(
+            root.join("tools/data/inspection-false-positives.json"),
+            format!("{{\"version\": 3, \"updated\": \"2026-12-17\", \"entries\": [{entries}]}}"),
+        )
+        .expect("write list");
+    }
+
+    #[test]
+    fn false_positive_list_suppresses_target_ops_only() {
+        let root = temp_root("fp");
+        fs::create_dir_all(root.join("zh/a")).expect("zh dir");
+        fs::create_dir_all(root.join("en/s")).expect("en dir");
+        fs::write(
+            root.join("zh/a/sample.md"),
+            "## 1. 示例\n\n猫是黑的。\n\n狗是白的。\n\n鸟不是蓝色的。\n",
+        )
+        .expect("write zh");
+        fs::write(
+            root.join("en/s/sample.md"),
+            "## 1. Sample\n\nAll cats are black.\n\nSome dogs are white.\n\nNo birds are all blue.\n",
+        )
+        .expect("write en");
+        write_list(
+            &root,
+            r#"{"detector":"logic","rule":"L-3/4/5/6","scope":"detail","pattern":"^(each|all|some)$","reason":"fixture","date":"2026-12-05"}"#,
+        );
+        let list = super::super::false_positives::List::load(&root);
+        assert!(list.errors.is_empty(), "{:?}", list.errors);
+        for op in ["each", "all", "some"] {
+            assert!(list.suppress("logic", "L-3/4/5/6", op, ""), "{op}");
+        }
+        assert!(!list.suppress("logic", "L-3/4/5/6", "no", ""));
+        let paths = ["zh/a/sample.md".to_string()];
+        let env = run(&root, Some(&paths[..]), false, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["false_positive_list"]["version"].as_u64(), Some(3));
+        assert_eq!(env.data["false_positive_list"]["entries"].as_u64(), Some(1));
+        assert_eq!(env.data["false_positive_list"]["suppressed"].as_u64(), Some(3));
+        assert!(
+            env.data["false_positive_list"]["errors"]
+                .as_array()
+                .is_some_and(|a| a.is_empty())
+        );
+        assert_eq!(env.data["files"][0]["candidates"].as_u64(), Some(1));
+        let samples = env.data["files"][0]["samples"].as_array().expect("samples");
+        assert_eq!(samples.len(), 1);
+        assert_eq!(samples[0]["rule"].as_str(), Some("L-3/4/5/6"));
+        assert_eq!(samples[0]["op"].as_str(), Some("no"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_false_positive_list_is_red() {
+        let root = temp_root("fp-missing");
+        fs::create_dir_all(root.join("zh/a")).expect("zh dir");
+        fs::write(
+            root.join("zh/a/sample.md"),
+            "## 1. 节\n\n这是一段足够长的中文句子用于扫描。\n",
+        )
+        .expect("write zh");
+        let paths = ["zh/a/sample.md".to_string()];
+        let env = run(&root, Some(&paths[..]), false, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "缺词表应判红");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| { e.code == "E_FALSE_POSITIVES" && e.message.contains("词表缺失") }),
+            "{:?}",
+            env.errors
+        );
+        assert!(
+            env.data["false_positive_list"]["errors"]
+                .as_array()
+                .is_some_and(|a| a.iter().any(|x| x.as_str().is_some_and(|s| s.contains("词表缺失"))))
+        );
+        let _ = fs::remove_dir_all(&root);
     }
 }

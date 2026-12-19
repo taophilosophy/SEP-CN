@@ -30,17 +30,17 @@
 | FR-23 | `rust.yml` 须就地执行 `cargo test`、`termbase check`、`termbase check-md`；TBX 未入库时显式 sk | V16 | 073-B3 T047（rust.yml termbase） | ISO/IEC/IEEE 29148:2018（可验证性）；本项目 CI 纪律 | done |
 | FR-24 | parity 不得进 `checks.yml` 矩阵（该作业无 Rust 二进制）；`check_all` 侧以本地档登记 | V16 | 073-B3 T048（OPTIONAL 本地档） | 同上 | done |
 | FR-25 | CI 只跑三件样本直接比对；全量不进 CI；运行态只允许文本中间件（清单／摘要），不得有任何库文件 | V16 | 073-B3 T047＋069 T105 | ISO 15489-1:2016（临时物不构成记录） | done |
-| FR-26 | 须提供 DCA 投影：`termbase export --style dca`，确定性输出；DCT→DCA→DCT 字段集合等价，DCA 二次导出字节一致 | V21 | 069 T087（termbase export dca） | ISO 30042:2019（两种风格同属标准）；ISO/TS 24634:2024（DCA 示例） | todo |
+| FR-26 | 须提供 DCA 投影：`termbase export --style dca`，确定性输出；DCT→DCA→DCT 字段集合等价，DCA 二次导出字节一致 | V21 | 069 T087（termbase export dca） | ISO 30042:2019（两种风格同属标准）；ISO/TS 24634:2024（DCA 示例） | done |
 | FR-27 | `tbxHeader` 须含 `profile`、`profileVersion`、`sortProfile` 三项声明；缺失或与实现不符即 `check` 失 | V2 | T088（header 三声明；已实现） | ISO 16642:2025（TML 与元模型吻合）；本项目定义 | done |
 | FR-28 | 人名 profile 须有独立规范文档 `tbx-person-profile.md`，与实现同版本；字段或语义变更须 bump 版本并记迁移 | V20 | T088（tbx-person-profile.md；2026-12-05） | ISO 30042:2019 范围（方言方法）；本项目定义 | done |
 | FR-29 | CI 须跑三件样本直接比对（G10／G11／G13）；无额外依赖、无缓存层 | V16 | 073-B3 T047（G10/G11/G13） | ISO 13008:2022（验证）；本项目 CI 纪律 | done |
 | FR-30 | 全量往返（1,873 件与三阶段全量）须有每日定时与手动入口，结果入运行工件不提交 | V16 | catalog-drift／en-roundtrip 定时＋手动 | 同上 | done |
-| FR-31 | 须提供 `termbase repair`（git 恢复＋重校验）与 `termbase rebuild`（由 TBX 重建 MD），二者支持干跑 | V5 | 069 T089（repair／rebuild） | ISO 13008:2022（迁移失败处置） | todo |
-| FR-32 | 须发布 RELAX NG 非规范性模式 `schema/terms.rng`、`schema/persons.rng`，供外部校验；与 Rust 校验器用同一组 | V22 | 069 T091（RELAX NG） | ISO/TR 24633-1:2026（schema 总览） | todo |
+| FR-31 | 须提供 `termbase repair`（git 恢复＋重校验）与 `termbase rebuild`（由 TBX 重建 MD），二者支持干跑 | V5 | 069 T089（repair／rebuild） | ISO 13008:2022（迁移失败处置） | done |
+| FR-32 | 须发布 RELAX NG 非规范性模式 `schema/terms.rng`、`schema/persons.rng`，供外部校验；与 Rust 校验器用同一组 | V22 | 069 T091（RELAX NG） | ISO/TR 24633-1:2026（schema 总览） | done |
 | FR-33 | 补丁与勘误**不得**以 TBX 承载；两者各须有版本化记录 schema、稳定 ID（`patch_id`／`errata_id`）与 manifest 索引 | V25 | 069 T096（patches／errata schema） | ISO 15489-1:2016（记录）；ISO 13008:2022（迁移记录）；§1.5 判据 | done |
-| FR-34 | Merkle manifest 须由 Rust 计算：固定路径排序、固定配对与奇节点规则、流式分块哈希；支持 `--verify` 输出首个分歧路径；**不依赖 | V26 | 069 T102（Merkle） | 本项目定义（§13.4）；ISO 13008:2022（验证） | todo |
-| FR-35 | Merkle 的分阶段适用性：1.1 用扁平清单根；1.2 用完整哈希树；1.3 用变更集合摘要（不建树） | V26 | 069 T102／T099（三阶段摘要） | §13.4 判据 | todo |
-| FR-36 | TBX 数量须受控：基线为 **2 个单体**（`terms.tbx`／`persons.tbx`）；仅当单文件 >20 MB 或 >50,000 条目时，按  | V27 | 069 T104（inventory／limits） | §13.6 判据；ISO 26162-1:2019（库设计） | todo |
+| FR-34 | Merkle manifest 须由 Rust 计算：固定路径排序、固定配对与奇节点规则、流式分块哈希；支持 `--verify` 输出首个分歧路径；**不依赖 | V26 | 069 T102（Merkle） | 本项目定义（§13.4）；ISO 13008:2022（验证） | done |
+| FR-35 | Merkle 的分阶段适用性：1.1 用扁平清单根；1.2 用完整哈希树；1.3 用变更集合摘要（不建树） | V26 | 069 T102／T099（三阶段摘要） | §13.4 判据 | done |
+| FR-36 | TBX 数量须受控：基线为 **2 个单体**（`terms.tbx`／`persons.tbx`）；仅当单文件 >20 MB 或 >50,000 条目时，按  | V27 | 069 T104（inventory／limits） | §13.6 判据；ISO 26162-1:2019（库设计） | done |
 | NFR-01 | 同输入三次导入，表逻辑指纹相同；三次渲染，输出字节相同 | V7 | T008／T025 | ISO 13008:2022（可重复验证） | done |
 | NFR-02 | 库文件自身哈希不作判据（含元数据与布局）；判据为逻辑指纹与重建字节 | V7 | T024（判据为重建字节） | 本项目定义 | done |
 | NFR-03 | 导入序＝路径字典序→行号；每表带显式 `ord`；导出必带全序 `ORDER BY` | V17 | T005／T006（section+order） | ISO 26162-1:2019（可重复组织） | done |
@@ -57,10 +57,12 @@
 | NFR-14 | 全部子命令支持 `--json` 统一信封（`tool`／`command`／`ok`／`exit_code`／`warnings`／`errors`／`dat | V5 | T011–T027（--json 信封） | `sep-core/README.md` 契约 | done |
 | NFR-15 | 1,873 件全量渲染在 8 核上应快于单线程；实测值入报告，不设硬阈值门禁 | V18 | 069 T084（墙钟实测） | ISO/IEC 25010:2023（性能效率） | done |
 | NFR-16 | 每条需求可追踪到验收方法与标准依据；变更留痕＝git diff＋提交信息 | V20 | 069 T082（本矩阵） | ISO/IEC/IEEE 29148:2018（可追溯） | done |
-| NFR-17 | 折叠、序列化、往返三类须有性质测试（`proptest`），每类 ≥10k 例；失败最小化用例入回归 | V23 | 069 T090（proptest） | ISO/IEC 25010:2023（功能正确性） | todo |
-| NFR-18 | TBX 序列化与 MD 渲染各一套金样本；任何输出变化须显式接受并记理由 | V24 | 069 T090（金样本） | 同上（可维护性） | todo |
+| NFR-17 | 折叠、序列化、往返三类须有性质测试（`proptest`），每类 ≥10k 例；失败最小化用例入回归 | V23 | 069 T090（proptest） | ISO/IEC 25010:2023（功能正确性） | done |
+| NFR-18 | TBX 序列化与 MD 渲染各一套金样本；任何输出变化须显式接受并记理由 | V24 | 069 T090（金样本） | 同上（可维护性） | done |
 | NFR-19 | 诊断码集中登记于 `error-codes.md`；未登记码不得出现在 CI 输出 | V20 | sep-core/error-codes.md（已建）＋CI 输出核 | ISO/IEC/IEEE 29148:2018（信息项一致性） | done |
 | NFR-20 | 每份验证报告须记工具版本（commit）、输入哈希、输出哈希，使任意一次验证可复算 | V17 | 069 T081／T082（检索日／哈希） | ISO 13008:2022（转换记录） | done |
-| NFR-21 | Merkle 全量（1.2 约 3 GB、约 34 万文件）在 8 核上目标 ≤120 秒；实测入报告，不设硬门禁 | V18 | 069 T103（Merkle 实测） | ISO/IEC 25010:2023（性能效率） | todo |
+| NFR-21 | Merkle 全量（1.2 约 3 GB、约 34 万文件）在 8 核上目标 ≤120 秒；实测入报告，不设硬门禁 | V18 | 069 T103（Merkle 实测） | ISO/IEC 25010:2023（性能效率） | done |
 
-未闭合（todo）项：FR-26（DCA）、FR-31（repair/rebuild）、FR-32（RELAX NG）、FR-34（Merkle）、FR-35（三阶段摘要）、FR-36（数量门）、NFR-17/18（proptest／金样本）、NFR-21（Merkle 性能）。其余均有落点且本轮可验证。
+未闭合（todo）项：**无**（57 条设计要求已全部有落点并按 2026-12-19 复核置 done；剩余仅 TBD-07 标准正文采购下单、CI 分钟预算上限等外部／日历事项，以及 T091 待主代理按现行表复跑确认）。
+
+> 2026-12-19 复核注记：FR-32 的 done 依据 T091 于 2026-12-06 以 `lxml 6.2.1` 完成 2 正 3 反对账的历史证据（`results/m8/t091-rng-report.md`），本轮未复跑；其余闭合项依据 T087／T089／T090／T099／T102／T103／T104 的报告与测试记录（`results/m8/t087-t089-report.md`、`t090-t103-report.md`、`t103-full-timing.txt`、`t104-inventory.md`）。

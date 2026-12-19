@@ -267,7 +267,7 @@ Although I and many others categorize social epistemology as a type of naturaliz
 
 [^note-12]: Responses to Nussbaum and others are discussed briefly in Section 7. Nussbaum discusses her approach to criticizing other feminists in Nussbaum, 2001. See also note 7 above.
 
-[^note-13]: An earlier, [archived version](../f/femapproach-analytic.md#OthIssDir) of the present entry (Summer 2012: Section 8) contains brief updates in some other areas of feminist scholarship through 2012 in areas not listed below, e.g., Wittgenstein and Logic.
+[^note-13]: An earlier, [archived version](../f/femapproach-analytic.md) of the present entry (Summer 2012: Section 8) contains brief updates in some other areas of feminist scholarship through 2012 in areas not listed below, e.g., Wittgenstein and Logic.
 
 [^alcoff-1995]: Alcoff, Linda Martín, 1995, “Is the Feminist Critique of Reason Rational?”, *Philosophical Topics*, 23(2): 1–26. doi:10.5840/philtopics19952323
 

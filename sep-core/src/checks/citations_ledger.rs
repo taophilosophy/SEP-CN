@@ -99,19 +99,12 @@ static ENGLISH_STOP: LazyLock<HashSet<&'static str>> = LazyLock::new(|| {
     .collect()
 });
 
-/// 自动字段；build 时可刷新。人工字段一律不覆盖。`scan` 行不含 `suspect`，故已有条目的
-/// `suspect` 与其它人工字段一样保留。
-const AUTO_FIELDS: [&str; 9] = [
-    "loc",
-    "anchor",
-    "hash",
-    "quote",
-    "len",
-    "words",
-    "quote_lang",
-    "suspect",
-    "form",
-];
+/// 自动派生字段；build 时可刷新。人工字段一律不覆盖。`quote_lang`／`origin_lang`
+/// 仅在新条目或旧值为空时自动补填，已有非空值按人工改判保留；`suspect` 不在扫描行中，
+/// 与其它人工字段一样保留。
+const AUTO_FIELDS: [&str; 7] = ["loc", "anchor", "hash", "quote", "len", "words", "form"];
+
+static ID_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^c-.+-[0-9]{3}$").expect("id regex"));
 
 fn register_of(lang: &str) -> &'static str {
     match lang {
@@ -568,12 +561,11 @@ fn initial_entry(row: &Row) -> Map<String, Value> {
     let words: Vec<&str> = INITIAL_WORD_RE.find_iter(&lower).map(|m| m.as_str()).collect();
     let en_ratio = words.iter().filter(|w| ENGLISH_STOP.contains(**w)).count() as f64 / words.len().max(1) as f64;
     let suspect = matches!(lang, "latin" | "german" | "french" | "italian" | "spanish") && en_ratio >= 0.35;
-    let (verdict, source, note) = if !english.is_empty() {
-        ("pass", "sep-inline", "引文自带英文对译，B0 采信")
-    } else if suspect {
-        ("fail", "—", "B0：疑似英文片段被判为外语，待人工改判")
+    // 新条目一律先以 pending／fail 入账，不因扫描启发式命中而放行；人工 B0 定性后再改判。
+    let (source, note) = if !english.is_empty() {
+        ("sep-inline", "B0：新候选待定性（检测到引文自带英文对译，核实前不放行）")
     } else {
-        ("fail", "—", "B0：非英文直引，english 待补（B1–B3）")
+        ("—", "B0：新候选待定性（pending；待人工裁定 disposition／verdict）")
     };
     let mut m = Map::new();
     m.insert("id".to_string(), Value::String(row.id.clone()));
@@ -599,7 +591,7 @@ fn initial_entry(row: &Row) -> Map<String, Value> {
     );
     m.insert("anchor".to_string(), Value::String(row.anchor.clone()));
     m.insert("hash".to_string(), Value::String(row.hash.clone()));
-    m.insert("verdict".to_string(), Value::String(verdict.to_string()));
+    m.insert("verdict".to_string(), Value::String("fail".to_string()));
     m.insert("reviewer".to_string(), Value::String("b0-machine".to_string()));
     m.insert("note".to_string(), Value::String(note.to_string()));
     m.insert("batch".to_string(), Value::String("B0".to_string()));
@@ -610,6 +602,8 @@ fn initial_entry(row: &Row) -> Map<String, Value> {
     m.insert("quote".to_string(), Value::String(quote.to_string()));
     m.insert("len".to_string(), Value::from(row.len));
     m.insert("words".to_string(), Value::from(row.words));
+    m.insert("disposition".to_string(), Value::String("pending".to_string()));
+    m.insert("q_layer".to_string(), Value::Bool(false));
     m
 }
 
@@ -664,9 +658,23 @@ struct BuildOutcome {
     entries: usize,
     drifted: Vec<String>,
     vanished: Vec<String>,
+    refreshed: Vec<String>,
+    admitted: Vec<String>,
 }
 
-fn build_ledger(root: &Path) -> Result<BuildOutcome, String> {
+fn has_text(v: Option<&Value>) -> bool {
+    matches!(v, Some(Value::String(s)) if !s.trim().is_empty())
+}
+
+fn set_if_changed(e: &mut Map<String, Value>, key: &str, new_val: Value) -> bool {
+    let changed = !json_eq_py(e.get(key), &new_val);
+    if changed {
+        e.insert(key.to_string(), new_val);
+    }
+    changed
+}
+
+fn build_ledger(root: &Path, admit: bool) -> Result<BuildOutcome, String> {
     let files = source_files(root);
     let rows = scan_rows(&files)?;
     let old = load_ledger(root)?;
@@ -682,26 +690,70 @@ fn build_ledger(root: &Path) -> Result<BuildOutcome, String> {
             }
         }
     }
+    let mut admitted: Vec<String> = rows
+        .iter()
+        .filter(|row| !oldmap.contains_key(&row.id))
+        .map(|row| row.id.clone())
+        .collect();
+    admitted.sort();
+    admitted.dedup();
+    if !admit && !admitted.is_empty() {
+        return Err(format!(
+            "扫描出现正本不存在的新条目 {} 条（未写盘；确认后加 --admit 以 pending 入账）：{}",
+            admitted.len(),
+            admitted.join("、")
+        ));
+    }
     let mut entries: Vec<Value> = Vec::new();
     let mut drifted: Vec<String> = Vec::new();
+    let mut refreshed: Vec<String> = Vec::new();
     let mut row_ids = HashSet::new();
     for row in &rows {
         row_ids.insert(row.id.clone());
         if let Some(old_entry) = oldmap.get(&row.id) {
             let mut e = old_entry.clone();
+            let mut entry_refreshed = false;
             for f in AUTO_FIELDS {
                 if let Some(new_val) = row.field(f)
-                    && !json_eq_py(e.get(f), &new_val)
+                    && set_if_changed(&mut e, f, new_val)
                 {
+                    entry_refreshed = true;
                     if f == "hash" {
                         drifted.push(row.id.clone());
                     }
-                    e.insert(f.to_string(), new_val);
                 }
             }
-            e.insert("slug".to_string(), Value::String(row.slug.clone()));
-            e.insert("scope".to_string(), Value::String(row.scope.clone()));
-            e.insert("source_file".to_string(), Value::String(row.source_file.clone()));
+            // quote_lang／origin_lang 属人工可改判字段：已有非空值一律保留，仅空值补填。
+            if !has_text(e.get("quote_lang")) {
+                let new_val = Value::String(row.quote_lang.clone());
+                if set_if_changed(&mut e, "quote_lang", new_val) {
+                    entry_refreshed = true;
+                }
+            }
+            if !has_text(e.get("origin_lang")) {
+                let origin = e
+                    .get("quote_lang")
+                    .and_then(Value::as_str)
+                    .filter(|s| !s.is_empty())
+                    .unwrap_or(&row.quote_lang)
+                    .to_string();
+                if set_if_changed(&mut e, "origin_lang", Value::String(origin)) {
+                    entry_refreshed = true;
+                }
+            }
+            // 结构定位字段随扫描刷新（slug／scope／source_file）。
+            for (key, value) in [
+                ("slug", row.slug.clone()),
+                ("scope", row.scope.clone()),
+                ("source_file", row.source_file.clone()),
+            ] {
+                if set_if_changed(&mut e, key, Value::String(value)) {
+                    entry_refreshed = true;
+                }
+            }
+            if entry_refreshed {
+                refreshed.push(row.id.clone());
+            }
             entries.push(Value::Object(e));
         } else {
             entries.push(Value::Object(initial_entry(row)));
@@ -717,6 +769,8 @@ fn build_ledger(root: &Path) -> Result<BuildOutcome, String> {
         entries: entries_count,
         drifted,
         vanished,
+        refreshed,
+        admitted,
     })
 }
 
@@ -866,39 +920,156 @@ fn py_display(v: &Value) -> String {
     }
 }
 
+const REQUIRED_FIELDS: [&str; 20] = [
+    "id",
+    "loc",
+    "form",
+    "carrier",
+    "quote_lang",
+    "origin_lang",
+    "original",
+    "original_status",
+    "english",
+    "english_source",
+    "register_system",
+    "anchor",
+    "hash",
+    "verdict",
+    "reviewer",
+    "disposition",
+    "q_layer",
+    "quote",
+    "slug",
+    "scope",
+];
+
+fn is_sha16_hex(s: &str) -> bool {
+    s.len() == 16 && s.bytes().all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))
+}
+
 fn validate_ledger(doc: &Value) -> Vec<String> {
     let mut problems = Vec::new();
     let Some(citations) = doc.get("citations").and_then(Value::as_array) else {
         problems.push("正本缺少 citations 数组".to_string());
         return problems;
     };
-    const REQ: [&str; 15] = [
-        "id",
-        "loc",
-        "form",
-        "carrier",
-        "quote_lang",
-        "origin_lang",
-        "original",
-        "original_status",
-        "english",
-        "english_source",
-        "register_system",
-        "anchor",
-        "hash",
-        "verdict",
-        "reviewer",
-    ];
     let mut ids: HashSet<String> = HashSet::new();
     for e in citations {
         let id = e.get("id").and_then(Value::as_str).unwrap_or("?").to_string();
         let id_display = e.get("id").map_or_else(|| "?".to_string(), py_display);
-        for f in REQ {
+        for f in REQUIRED_FIELDS {
             if e.get(f).is_none() {
                 problems.push(format!("{id_display}: 缺字段 {f}"));
             }
         }
+        if let Some(v) = e.get("id") {
+            let ok = v.as_str().is_some_and(|s| ID_RE.is_match(s));
+            if !ok {
+                problems.push(format!("{id_display}: id 非法"));
+            }
+        }
+        for f in [
+            "loc",
+            "original",
+            "english",
+            "register_system",
+            "anchor",
+            "reviewer",
+            "slug",
+            "quote",
+            "note",
+            "batch",
+            "source_file",
+        ] {
+            if e.get(f).is_some_and(|v| !v.is_string()) {
+                problems.push(format!("{id}: 字段 {f} 类型非法（应为字符串）"));
+            }
+        }
+        if e.get("form")
+            .is_some_and(|v| !matches!(v.as_str(), Some("block" | "inline" | "note")))
+        {
+            problems.push(format!("{id}: form 非法"));
+        }
+        if e.get("carrier")
+            .is_some_and(|v| !matches!(v.as_str(), Some("bilingual" | "zh+manifest" | "—")))
+        {
+            problems.push(format!("{id}: carrier 非法"));
+        }
+        if e.get("scope")
+            .is_some_and(|v| !matches!(v.as_str(), Some("main" | "supplement")))
+        {
+            problems.push(format!("{id}: scope 非法"));
+        }
+        if let Some(v) = e.get("quote_lang") {
+            match v.as_str() {
+                Some(s) if s.trim().is_empty() || s == "—" => {
+                    problems.push(format!("{id}: quote_lang 空"));
+                }
+                Some(s) if s.chars().count() < 2 => {
+                    problems.push(format!("{id}: quote_lang 非法"));
+                }
+                Some(_) => {}
+                None => problems.push(format!("{id}: quote_lang 非法")),
+            }
+        }
+        if e.get("origin_lang")
+            .is_some_and(|v| !matches!(v.as_str(), Some(s) if !s.trim().is_empty()))
+        {
+            problems.push(format!("{id}: origin_lang 非法"));
+        }
+        if let Some(v) = e.get("original_status")
+            && !matches!(v.as_str(), Some("na" | "present" | "verifiable" | "unavailable"))
+        {
+            problems.push(format!("{id}: original_status 非法"));
+        }
+        if let Some(v) = e.get("english_source")
+            && !matches!(
+                v.as_str(),
+                Some("self" | "sep-inline" | "sep-paraphrase" | "published" | "editorial" | "—")
+            )
+        {
+            problems.push(format!("{id}: english_source 非法"));
+        }
         let verdict = e.get("verdict").and_then(Value::as_str);
+        if let Some(v) = e.get("verdict")
+            && !matches!(v.as_str(), Some("pass" | "fail" | "waived"))
+        {
+            problems.push(format!("{id}: verdict 非法"));
+        }
+        match e.get("disposition") {
+            None => {}
+            Some(Value::String(d)) => match d.as_str() {
+                "q" | "q_qt" | "book" | "mixed" | "english" => {}
+                "pending" => problems.push(format!("{id}: disposition=pending（待 B0 人工定性）")),
+                _ => problems.push(format!("{id}: disposition 非法")),
+            },
+            Some(_) => problems.push(format!("{id}: disposition 非法")),
+        }
+        match e.get("q_layer") {
+            None => {}
+            Some(Value::Bool(_)) => {}
+            Some(_) => problems.push(format!("{id}: q_layer 类型非法（应为布尔）")),
+        }
+        if let (Some(d), Some(q)) = (
+            e.get("disposition").and_then(Value::as_str),
+            e.get("q_layer").and_then(Value::as_bool),
+        ) {
+            match d {
+                "q" | "q_qt" if !q => problems.push(format!("{id}: q_layer 与 disposition 不一致（{d} 应为 true）")),
+                "book" | "mixed" | "english" | "pending" if q => {
+                    problems.push(format!("{id}: q_layer 与 disposition 不一致（{d} 应为 false）"))
+                }
+                _ => {}
+            }
+        }
+        if e.get("suspect").is_some_and(|v| !v.is_boolean()) {
+            problems.push(format!("{id}: suspect 类型非法（应为布尔）"));
+        }
+        for f in ["len", "words"] {
+            if e.get(f).is_some_and(|v| v.as_i64().is_none() && v.as_u64().is_none()) {
+                problems.push(format!("{id}: {f} 类型非法（应为整数）"));
+            }
+        }
         let ql_exempt = match e.get("quote_lang") {
             None | Some(Value::Null) => true,
             Some(Value::String(s)) => s == "en",
@@ -910,6 +1081,11 @@ fn validate_ledger(doc: &Value) -> Vec<String> {
         if !ids.insert(id.clone()) {
             problems.push(format!("{id}: id 重复"));
         }
+        if let Some(v) = e.get("hash")
+            && !v.as_str().is_some_and(is_sha16_hex)
+        {
+            problems.push(format!("{id}: hash 非法"));
+        }
         match (e.get("quote").and_then(Value::as_str), e.get("hash")) {
             (Some(q), Some(hv)) => {
                 if hv.as_str() != Some(sha16(q).as_str()) {
@@ -918,28 +1094,6 @@ fn validate_ledger(doc: &Value) -> Vec<String> {
             }
             (None, Some(_)) => problems.push(format!("{id}: hash 不符（引文被改？）")),
             _ => {}
-        }
-        if !matches!(
-            e.get("original_status").and_then(Value::as_str),
-            Some("na" | "present" | "verifiable" | "unavailable")
-        ) {
-            problems.push(format!("{id}: original_status 非法"));
-        }
-        if !matches!(
-            e.get("english_source").and_then(Value::as_str),
-            Some("self" | "sep-inline" | "sep-paraphrase" | "published" | "editorial" | "—")
-        ) {
-            problems.push(format!("{id}: english_source 非法"));
-        }
-        if !matches!(verdict, Some("pass" | "fail" | "waived")) {
-            problems.push(format!("{id}: verdict 非法"));
-        }
-        let ql_empty = match e.get("quote_lang") {
-            Some(Value::String(s)) => s.is_empty() || s == "—",
-            other => !is_truthy(other),
-        };
-        if ql_empty {
-            problems.push(format!("{id}: quote_lang 空"));
         }
     }
     let count_ok = match doc.get("count") {
@@ -1009,12 +1163,19 @@ pub fn run_scan(root: &Path) -> Envelope {
     }
 }
 
+#[cfg(test)]
 pub fn run_build(root: &Path) -> Envelope {
-    match build_ledger(root) {
+    run_build_with_admit(root, false)
+}
+
+pub fn run_build_with_admit(root: &Path, admit: bool) -> Envelope {
+    match build_ledger(root, admit) {
         Ok(out) => Envelope::new("audit.citations.build", EXIT_OK).with_data(json!({
             "entries": out.entries,
             "drifted": out.drifted,
             "vanished": out.vanished,
+            "refreshed": out.refreshed,
+            "admitted": out.admitted,
             "ledger": LEDGER_REL,
         })),
         Err(e) => Envelope::new("audit.citations.build", EXIT_DATA_ERROR)
@@ -1220,7 +1381,7 @@ mod tests {
    "loc": "L1 §stale",
    "form": "inline",
    "carrier": "bilingual",
-   "quote_lang": "latin",
+   "quote_lang": "french",
    "origin_lang": "german",
    "original": "old quote",
    "original_status": "present",
@@ -1251,11 +1412,13 @@ mod tests {
 "#;
         write(&root, LEDGER_REL, old);
 
-        let env = run_build(&root);
+        let env = run_build_with_admit(&root, true);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["entries"], 2);
         assert_eq!(env.data["drifted"], json!(["c-alpha-001"]));
         assert_eq!(env.data["vanished"], json!(["c-gone-001"]));
+        assert_eq!(env.data["refreshed"], json!(["c-alpha-001"]));
+        assert_eq!(env.data["admitted"], json!(["c-beta-001"]));
 
         let text1 = fs::read_to_string(ledger_path(&root)).expect("read built ledger");
         assert!(text1.ends_with('\n'));
@@ -1318,10 +1481,10 @@ mod tests {
         assert_eq!(c0["suspect"], true);
         assert_eq!(c0["disposition"], "q");
         assert_eq!(c0["q_layer"], true);
-        // 自动字段刷新 + slug/scope/source_file 无条件写回
+        // 自动字段刷新 + slug/scope/source_file 写回；quote_lang／origin_lang 人工值保留
         assert_eq!(c0["loc"], "L5 §Sec");
         assert_eq!(c0["form"], "block");
-        assert_eq!(c0["quote_lang"], "german");
+        assert_eq!(c0["quote_lang"], "french");
         assert_eq!(c0["anchor"], "en/a/alpha.md#L5");
         assert_eq!(c0["hash"], sha16(DE_QUOTE));
         assert_eq!(c0["quote"], DE_QUOTE);
@@ -1359,7 +1522,9 @@ mod tests {
                 "source_file",
                 "quote",
                 "len",
-                "words"
+                "words",
+                "disposition",
+                "q_layer"
             ]
         );
         assert_eq!(c1["id"], "c-beta-001");
@@ -1377,7 +1542,10 @@ mod tests {
         assert_eq!(c1["hash"], sha16(DE_QUOTE2));
         assert_eq!(c1["verdict"], "fail");
         assert_eq!(c1["reviewer"], "b0-machine");
-        assert_eq!(c1["note"], "B0：非英文直引，english 待补（B1–B3）");
+        assert_eq!(
+            c1["note"],
+            "B0：新候选待定性（pending；待人工裁定 disposition／verdict）"
+        );
         assert_eq!(c1["batch"], "B0");
         assert_eq!(c1["suspect"], false);
         assert_eq!(c1["slug"], "beta");
@@ -1386,16 +1554,142 @@ mod tests {
         assert_eq!(c1["quote"], DE_QUOTE2);
         assert_eq!(c1["len"], DE_QUOTE2.chars().count());
         assert_eq!(c1["words"], DE_QUOTE2.split_whitespace().count());
-        assert!(c1.get("disposition").is_none());
-        assert!(c1.get("q_layer").is_none());
+        assert_eq!(c1["disposition"], "pending");
+        assert_eq!(c1["q_layer"], false);
 
-        // 二次 build 字节一致、无漂移
+        // 二次 build 字节一致、无漂移（已无新增 ID，默认 build 放行）
         let env2 = run_build(&root);
-        assert_eq!(env2.exit_code, EXIT_OK);
+        assert_eq!(env2.exit_code, EXIT_OK, "{:?}", env2.errors);
         assert_eq!(env2.data["drifted"], json!([]));
         assert_eq!(env2.data["vanished"], json!([]));
+        assert_eq!(env2.data["refreshed"], json!([]));
+        assert_eq!(env2.data["admitted"], json!([]));
         let text2 = fs::read_to_string(ledger_path(&root)).expect("read built ledger 2");
         assert_eq!(text1, text2);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn build_fail_closed_rejects_new_ids_unless_admit() {
+        let root = tmp("fail-closed");
+        write(
+            &root,
+            "en/a/alpha.md",
+            &format!("# Alpha\n\n## Sec\n\n> “{DE_QUOTE}”\n"),
+        );
+        let env = run_build(&root);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.message.contains("c-alpha-001") && e.message.contains("--admit")),
+            "{:?}",
+            env.errors
+        );
+        assert!(!ledger_path(&root).exists());
+
+        let old = r#"{
+ "schema": "sep-cn/citations/v1",
+ "generated_by": "fixture",
+ "scan_profile": "fixture",
+ "count": 0,
+ "citations": []
+}"#;
+        write(&root, LEDGER_REL, old);
+        let env = run_build(&root);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(env.errors.iter().any(|e| e.message.contains("c-alpha-001")));
+        assert_eq!(fs::read_to_string(ledger_path(&root)).expect("read old ledger"), old);
+
+        let env = run_build_with_admit(&root, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["entries"], 1);
+        assert_eq!(env.data["admitted"], json!(["c-alpha-001"]));
+        let doc = reload(&root);
+        let entry = &doc["citations"][0];
+        assert_eq!(entry["disposition"], "pending");
+        assert_eq!(entry["q_layer"], false);
+        assert_eq!(entry["verdict"], "fail");
+        for f in REQUIRED_FIELDS {
+            assert!(entry.get(f).is_some(), "新条目缺必填字段 {f}");
+        }
+        assert_eq!(run_mirror(&root).exit_code, EXIT_OK);
+        let env = run_check(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["ok"], false);
+        assert_eq!(
+            env.data["problems"],
+            json!(["c-alpha-001: disposition=pending（待 B0 人工定性）"])
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_schema_required_fields_are_reported() {
+        let root = tmp("required");
+        write(
+            &root,
+            "en/a/alpha.md",
+            &format!("# Alpha\n\n## Sec\n\n> “{DE_QUOTE}”\n"),
+        );
+        assert_eq!(run_build_with_admit(&root, true).exit_code, EXIT_OK);
+        let mut doc = reload(&root);
+        doc["citations"][0]["disposition"] = json!("q");
+        doc["citations"][0]["q_layer"] = json!(true);
+        assert!(validate_ledger(&doc).is_empty(), "{:?}", validate_ledger(&doc));
+        for f in REQUIRED_FIELDS {
+            let mut broken = doc.clone();
+            broken["citations"][0].as_object_mut().expect("obj").remove(f);
+            let problems = validate_ledger(&broken);
+            assert!(
+                problems.iter().any(|p| p.contains(&format!("缺字段 {f}"))),
+                "缺 {f} 未报：{problems:?}"
+            );
+        }
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn pending_and_q_layer_consistency_are_enforced() {
+        let root = tmp("consistency");
+        write(
+            &root,
+            "en/a/alpha.md",
+            &format!("# Alpha\n\n## Sec\n\n> “{DE_QUOTE}”\n"),
+        );
+        assert_eq!(run_build_with_admit(&root, true).exit_code, EXIT_OK);
+        let mut doc = reload(&root);
+        assert_eq!(
+            validate_ledger(&doc),
+            vec!["c-alpha-001: disposition=pending（待 B0 人工定性）".to_string()]
+        );
+        doc["citations"][0]["q_layer"] = json!(true);
+        let problems = validate_ledger(&doc);
+        assert!(
+            problems
+                .iter()
+                .any(|p| p.contains("q_layer 与 disposition 不一致（pending 应为 false）")),
+            "{problems:?}"
+        );
+        doc["citations"][0]["disposition"] = json!("q");
+        doc["citations"][0]["q_layer"] = json!(false);
+        let problems = validate_ledger(&doc);
+        assert!(
+            problems
+                .iter()
+                .any(|p| p.contains("q_layer 与 disposition 不一致（q 应为 true）")),
+            "{problems:?}"
+        );
+        doc["citations"][0]["q_layer"] = json!(true);
+        assert!(validate_ledger(&doc).is_empty(), "{:?}", validate_ledger(&doc));
+        doc["citations"][0]["disposition"] = json!("english");
+        let problems = validate_ledger(&doc);
+        assert!(
+            problems
+                .iter()
+                .any(|p| p.contains("q_layer 与 disposition 不一致（english 应为 false）")),
+            "{problems:?}"
+        );
         let _ = fs::remove_dir_all(&root);
     }
 
@@ -1408,7 +1702,11 @@ mod tests {
             "en/a/alpha.md",
             &format!("# Alpha\n\n## Mirror\n\n> “{quote}”\n"),
         );
-        assert_eq!(run_build(&root).exit_code, EXIT_OK);
+        assert_eq!(run_build_with_admit(&root, true).exit_code, EXIT_OK);
+        let mut doc = reload(&root);
+        doc["citations"][0]["disposition"] = json!("q");
+        doc["citations"][0]["q_layer"] = json!(true);
+        save(&root, &doc);
         let env = run_mirror(&root);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         let ledger_text = fs::read_to_string(ledger_path(&root)).expect("ledger");
@@ -1445,7 +1743,11 @@ mod tests {
         let quote =
             "Die Natur ist nicht das, was wir sehen und glauben, sondern das, was wir wirklich tun und lassen wollen.";
         write(&root, "en/a/alpha.md", &format!("# Alpha\n\n## Sec\n\n> “{quote}”\n"));
-        assert_eq!(run_build(&root).exit_code, EXIT_OK);
+        assert_eq!(run_build_with_admit(&root, true).exit_code, EXIT_OK);
+        let mut doc = reload(&root);
+        doc["citations"][0]["disposition"] = json!("q");
+        doc["citations"][0]["q_layer"] = json!(true);
+        save(&root, &doc);
         assert_eq!(run_mirror(&root).exit_code, EXIT_OK);
         assert_eq!(run_check(&root).exit_code, EXIT_OK);
 

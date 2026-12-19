@@ -3,9 +3,7 @@
  "command": [],
  "commit": "2fbd76661ffc6f7770603df1f7cf805f171289eb",
  "compare_mode": "canonical-json",
- "dynamic_fields": [
-  "false_positive_list"
- ],
+ "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "punct_audit",

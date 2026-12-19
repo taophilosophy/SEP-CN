@@ -27,6 +27,9 @@ static FRAG_LEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[）)》)\
 static UP_LI_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"<li>\s*([^<]*?)\s*&mdash;\s*see\s*<a[^>]*>([^<]*)</a>").unwrap());
 
+/// P11a／P11b／P13 样本列表最多保留的条目数；总数另用独立计数，不得由样本长度截断。
+const SAMPLE_LIMIT: usize = 10;
+
 fn norm(s: &str) -> String {
     let low = s.to_lowercase();
     let mut out = String::new();
@@ -242,6 +245,8 @@ fn compute(root: &Path) -> Result<Value, String> {
             let mut b_bad: Vec<Value> = Vec::new();
             let mut legacy: Vec<Value> = Vec::new();
             let mut n_legacy = 0usize;
+            let mut n_a = 0usize;
+            let mut n_b = 0usize;
             for (fname, lineno, line) in &alias_lines {
                 let Some((left, right)) = line.split_once("— see") else {
                     continue;
@@ -259,21 +264,25 @@ fn compute(root: &Path) -> Result<Value, String> {
                 let nr = norm(right);
                 if !frag.is_empty() && !full.contains(&nf) && nf != nr {
                     n_legacy += 1;
-                    if legacy.len() < 10 {
+                    if legacy.len() < SAMPLE_LIMIT {
                         legacy.push(json!({"file": fname, "line": lineno, "frag": frag}));
                     }
                 }
                 if !frag.is_empty() && !up_lefts.contains(&nf) && !full.contains(&nf) && !variants.contains(&nf) {
-                    if a_bad.len() < 10 {
+                    n_a += 1;
+                    if a_bad.len() < SAMPLE_LIMIT {
                         a_bad.push(json!({"file": fname, "line": lineno, "frag": frag}));
                     }
-                    if !full.contains(&nr) && !up_rights.contains(&nr) && !variants.contains(&nf) && b_bad.len() < 10 {
-                        b_bad.push(json!({"file": fname, "line": lineno, "frag": frag}));
+                    if !full.contains(&nr) && !up_rights.contains(&nr) && !variants.contains(&nf) {
+                        n_b += 1;
+                        if b_bad.len() < SAMPLE_LIMIT {
+                            b_bad.push(json!({"file": fname, "line": lineno, "frag": frag}));
+                        }
                     }
                 }
             }
-            res.insert("P11a_upstream_or_title".into(), json!(a_bad.len()));
-            res.insert("P11b_orphan_left".into(), json!(b_bad.len()));
+            res.insert("P11a_upstream_or_title".into(), json!(n_a));
+            res.insert("P11b_orphan_left".into(), json!(n_b));
             res.insert("P11_legacy_shadow".into(), json!(n_legacy));
             res.insert("P11_alias_left_not_baseline_title".into(), json!(n_legacy));
             res.insert("P11a_samples".into(), Value::Array(a_bad));
@@ -320,7 +329,7 @@ fn compute(root: &Path) -> Result<Value, String> {
     res.insert("P13_author_separator".into(), json!(bad_author.len()));
     res.insert(
         "P13_samples".into(),
-        Value::Array(bad_author.into_iter().take(10).collect()),
+        Value::Array(bad_author.into_iter().take(SAMPLE_LIMIT).collect()),
     );
 
     // P14：根层残留
@@ -450,6 +459,33 @@ mod tests {
             env.data
         );
         assert!(env.data["P11b_orphan_left"].as_u64().unwrap() >= 1, "{}", env.data);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn p11_counts_are_not_truncated_by_sample_limit() {
+        let root = tmp("p11-counts");
+        let mut summary = String::from("# T\n\n");
+        for i in 0..12 {
+            summary.push_str(&format!("* \\*未知{i}——见某目标 frag {i} — see Missing Target {i}\n"));
+        }
+        fixture(&root, &summary, "# T\n\n## A\n");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{}", env.data);
+        assert_eq!(env.data["P11a_upstream_or_title"].as_u64().unwrap(), 12, "{}", env.data);
+        assert_eq!(env.data["P11b_orphan_left"].as_u64().unwrap(), 12, "{}", env.data);
+        assert_eq!(
+            env.data["P11a_samples"].as_array().unwrap().len(),
+            SAMPLE_LIMIT,
+            "{}",
+            env.data
+        );
+        assert_eq!(
+            env.data["P11b_samples"].as_array().unwrap().len(),
+            SAMPLE_LIMIT,
+            "{}",
+            env.data
+        );
         let _ = fs::remove_dir_all(&root);
     }
 

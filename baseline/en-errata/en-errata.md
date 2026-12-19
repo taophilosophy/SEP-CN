@@ -816,3 +816,35 @@
 | possibilism-actualism | note-30（`notes.html`；en `p/possibilism-actualism.md` L1147） | `<a href="https://plato.stanford.edu/entries/logic-classical/#Sema">§4 of the entry on classical logic</a>` | ③结构错位（`Sema` 锚点缺失：§4 “Semantics” 实际 id 为 `Sem`） | 按节号指 §4 `Sem`；上游死链，**不猜改 en** | 待重译时按 §4（`Sem`）呈现；属链接形态，无需译注 | 上游 `html/possibilism-actualism/notes.html` L355；`html/logic-classical/index.html` 锚点对照；2026-12-13 现网 notes 仍作 `#Sema`、目标页无 `Sema` |
 
 **处置**：`html/` 冻结（ADR-0062）、`en/` 忠实照录，故两处锚点均不改；壳仓 `tools/linkcheck-ignore.txt` 显式豁免并逐条留证（一条一因）。两处目标按节号均可唯一判定（§2 `Lan`／§4 `Sem`），但按“不猜改”口径仍不在 `en/` 改链；如后续用户裁定允许修锚，可按参考读法落 patch。修法与验证见 `specs/073-residual-consolidation/results/shell-ci-anchor-fix.md` §6。
+
+## 二十七、2026-12-18／19 壳站 CI 链接检查新发现（上游死锚 25 条）
+
+> 来源：073-A2.3 全量归一（`33c1d2bae`）恢复跨页 fragment 后，壳仓 `站点部署` 自 2026-12-16T23:59Z 起连续 6 次在 linkcheck 失败（`broken=36`，去重 35 个 `page|raw` 对）。逐条回源 `html/` 与 SEP 现网复核：**25 个唯一上游死锚**（本表；`imaginative-resistance → imagination#ImagSupp` 同页出现两次，计入 36 与 35 差额）、3 处非标题 id、2 处标题 id 继承失配、2 处归档 URL 本地化时携带旧 fragment（按 ADR-0128 本地化到当前页并丢弃旧归档锚点）、3 处 notes 子锚点误映射属**转换器／builder 缺陷**，已在内容仓转换层与壳仓 builder 修复（不记上游文字勘误）；本表 25 条为上游自身死锚，`html/` 冻结、`en/` 忠实照录，逐条在壳仓 `tools/linkcheck-ignore.txt` 显式豁免（一条一因）。机器可读清单见 `specs/073-residual-consolidation/results/linkcheck-ignore-audit-2026-12-19.tsv`。
+
+| 源页 | 目标锚点 | 上游原文 href | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| a/analysis-s3 | b/buridan/ | `#3` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/buridan/index.html` 无 `3`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| a/arabic-islamic-natural | c/cosmological-argument/ | `#KalaCosmArgu` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/cosmological-argument/index.html` 无 `KalaCosmArgu`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| a/aristotle-natphil | a/aristotle-psychology/ | `#6` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/aristotle-psychology/index.html` 无 `6`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| c/causation-counterfactual | c/counterfactuals/ | `#BayeNetwStruEquaCausMode` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/counterfactuals/index.html` 无 `BayeNetwStruEquaCausMode`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| d/depiction | g/grice/ | `#Mea` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/grice/index.html` 无 `Mea`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| d/depiction | r/reference/ | `#HybThe` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/reference/index.html` 无 `HybThe`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| d/depiction | s/science-theory-observation/ | `#HowObsEviMigTheLad` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/science-theory-observation/index.html` 无 `HowObsEviMigTheLad`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| d/dynamic-epistemic-appendix-l-probability | l/logic-probability/ | `#ExpProProWitLinCom` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/logic-probability/index.html` 无 `ExpProProWitLinCom`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| e/ethics-manipulation | r/respect/ | `#KanAccResForPer` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/respect/index.html` 无 `KanAccResForPer`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| e/experimental-aesthetics | e/experimental-philosophy/ | `#DefePrivIntuRathThanThosOrdiExpePart` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/experimental-philosophy/index.html` 无 `DefePrivIntuRathThanThosOrdiExpePart`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| f/feminism-law | f/feminist-sex-markets/ | `#ShouSomeSexMarkProh` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/feminist-sex-markets/index.html` 无 `ShouSomeSexMarkProh`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| i/ibn-rushd | o/olivi/ | `#SouBod` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/olivi/index.html` 无 `SouBod`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| i/ibn-sina-natural | a/arabic-islamic-natural/ | `#CriAtoMinNat` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/arabic-islamic-natural/index.html` 无 `CriAtoMinNat`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| i/ibn-sina-natural | a/arabic-islamic-natural/ | `#InfCon` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/arabic-islamic-natural/index.html` 无 `InfCon`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| i/imaginative-resistance | i/imagination/ | `#ImagSupp` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/imagination/index.html` 无 `ImagSupp`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| l/legal-punishment | c/criminal-law/ | `#CriPubWro` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/criminal-law/index.html` 无 `CriPubWro`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| m/material-constitution | i/identity/ | `#8` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/identity/index.html` 无 `8`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| m/metaphysical-explanation | e/essential-accidental/ | `#SuspAbouModeEsse` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/essential-accidental/index.html` 无 `SuspAbouModeEsse`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| m/moral-cognitivism-embedding-problem-responses | f/fictionalism/ | `#OldProNewBot` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/fictionalism/index.html` 无 `OldProNewBot`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| n/natural-properties | d/david-lewis/ | `#5` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/david-lewis/index.html` 无 `5`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| p/possible-worlds | l/logic-classical/ | `#4` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/logic-classical/index.html` 无 `4`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| p/possible-worlds | p/properties-emergent/ | `#OntEme` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/properties-emergent/index.html` 无 `OntEme`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| r/reduction-biology | b/biology-developmental/ | `#NorStaPhePla` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/biology-developmental/index.html` 无 `NorStaPhePla`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| r/reduction-biology | s/scientific-reduction/ | `#ModSciRedMin` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/scientific-reduction/index.html` 无 `ModSciRedMin`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+| t/two-dimensional-semantics-objections-2d | e/experimental-philosophy/ | `#ArguDive` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/experimental-philosophy/index.html` 无 `ArguDive`；2026-12-18 现网仍无；壳仓 ignore 已登记 |

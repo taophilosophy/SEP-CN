@@ -599,15 +599,33 @@ fn entry_slug_from_href(href: &str) -> Option<String> {
 
 fn entry_slug_from_absolute(href: &str) -> Option<String> {
     let no_frag = href.split('#').next().unwrap_or(href);
-    if !(no_frag.starts_with("https://plato.stanford.edu/") || no_frag.starts_with("http://plato.stanford.edu/")) {
-        return None;
-    }
-    let pos = no_frag.find("/entries/")?;
-    let slug = no_frag[pos + "/entries/".len()..].trim_end_matches('/');
+    let rest = no_frag
+        .strip_prefix("https://plato.stanford.edu")
+        .or_else(|| no_frag.strip_prefix("http://plato.stanford.edu"))?;
+    // 归档版 URL 仍按 ADR-0128 处理：本地目标存在时本地化、缺失时逐个回退纯文字；
+    // 但旧归档锚点不得带入当前页（见 link_replace 的 !archived 条件）。
+    let (rest, archived) = match rest.strip_prefix("/archives/") {
+        Some(after) => (after.split_once('/').map(|(_, r)| r)?, true),
+        None => (rest, false),
+    };
+    let rest = if archived {
+        rest.strip_prefix("entries/")?
+    } else {
+        rest.strip_prefix("/entries/")?
+    };
+    let slug = rest.trim_end_matches('/');
     if slug == "assets" || !valid_entry_slug(slug) {
         return None;
     }
     Some(normalize_entry_slug(slug))
+}
+
+fn is_archived_entry_href(href: &str) -> bool {
+    let no_frag = href.split('#').next().unwrap_or(href);
+    no_frag
+        .strip_prefix("https://plato.stanford.edu")
+        .or_else(|| no_frag.strip_prefix("http://plato.stanford.edu"))
+        .is_some_and(|r| r.starts_with("/archives/"))
 }
 
 /// 归档版 SEP 条目 URL 的 slug（ADR-0128：仅在本地缺目标且处于写盘上下文时参与判定）。
@@ -790,9 +808,9 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         return format!("[^note-{ref_}]");
     }
     // SEP 条目交叉引用：Related Entries 的 ../<slug>/ 与当前版绝对 URL
-    // 统一指向本地 en/<letter>/<slug>.md；归档版 URL 是否本地化由转换层口径决定。
-    // ADR-0128：本地目标缺失时逐个判定——引用标题对应本地现存条目才改指该条目，
-    // 否则退回纯文字（不链接）；归档 URL 在本地目标缺失时也纳入同一判定。
+    // 统一指向本地 en/<letter>/<slug>.md；归档版 URL 按 ADR-0128 逐个判定，
+    // 本地化时丢弃旧归档 fragment（否则成为当前页死锚）。
+    let archived_entry = is_archived_entry_href(&href);
     let mut sep_target = entry_slug_from_href(&href).or_else(|| entry_slug_from_absolute(&href));
     if sep_target.is_none()
         && let Some(arch) = archived_entry_slug(&href)
@@ -812,9 +830,11 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
         // 否则 Markdown 在第一个 ] 处断链。用占位符避开后续 esc_lit 的反斜杠加倍，
         // 在 inline_to_md 末尾还原为 \[ / \]。
         let safe = text.replace('[', "\x17A").replace(']', "\x17B");
-        // 锚点随链接保留（上游 #KolmCompRand／#HaltProbEnts 等）；只替换路径。
+        // 锚点随链接保留（上游 #KolmCompRand／#HaltProbEnts 等）；归档版 URL
+        // 指向旧版本锚点，本地化到当前页时不得携带（ADR-0128）。
         let mut url = local_entry_link(&target);
-        if let Some((_, anchor)) = href.split_once('#')
+        if !archived_entry
+            && let Some((_, anchor)) = href.split_once('#')
             && !anchor.is_empty()
         {
             url.push('#');
@@ -861,14 +881,20 @@ fn link_replace(m: &str, s_before: &str, slug: Option<&str>) -> String {
 ///
 /// 注：Zola（pulldown-cmark）脚注定义 id 为 `note-N`（实测 2026-12-14），
 /// 曾误写 `fn-note-N` 造成表格内死锚（073-A2.3d 判例）。
+#[cfg(test)]
 pub fn fix_crossrefs(md: &str, cross_page: Option<&str>) -> String {
+    fix_crossrefs_with_anchors(md, cross_page, &HashMap::new())
+}
+
+pub fn fix_crossrefs_with_anchors(md: &str, cross_page: Option<&str>, anchors: &HashMap<String, u32>) -> String {
     static HREF_NOTES: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r#"href="notes\.html#(note-[A-Za-z0-9_-]+)""#).unwrap());
     static MD_NOTES: LazyLock<Regex> = LazyLock::new(|| {
         // 整条链接（含显示文字）：`[note 10](notes.html#note-10)` → `[^note-10]`。
         // 转脚注引用而非 fragment 链接：渲染器自生成回链，markdownlint 的
         // MD051（link-fragments）不以裸 fragment 判无效（073-A2.3c 判例）。
-        Regex::new(r"\[([^\]]*)\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
+        // 链接文字允许一层嵌套方括号（上游 `<sup>[3]</sup>` 生成的 `[<sup>[3]</sup>]`）。
+        Regex::new(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(notes\.html#(note-[A-Za-z0-9_-]+)\)").unwrap()
     });
     static HREF_REL: LazyLock<Regex> =
         LazyLock::new(|| Regex::new(r#"href="\.\./([A-Za-z0-9][A-Za-z0-9_-]*)/?(#[^"]*)?""#).unwrap());
@@ -880,8 +906,16 @@ pub fn fix_crossrefs(md: &str, cross_page: Option<&str>) -> String {
     let has_note = |ref_: &str| md.contains(&format!("[^{ref_}]:"));
     // 跨页基底（补充件 → 主件）；None（主件）时无定义即保留原样。
     let cross = |r: &str| -> Option<String> { cross_page.map(|s| format!("../{}/{s}.md#fn-{r}", entry_letter(s))) };
+    // 上游 notes.html 任意子锚点（alternate、note24figa…）归属到脚注定义 N。
+    // 输入 r 可能已由 link_replace 加过 `note-` 前缀（note-alternate／note-note24figa）。
+    let mapped_ref = |r: &str| -> String {
+        let cand = r.strip_prefix("note-").unwrap_or(r);
+        anchors.get(cand).map_or_else(|| r.to_string(), |n| format!("note-{n}"))
+    };
     let out = HREF_NOTES.replace_all(md, |caps: &regex::Captures<'_>| {
-        let r = &caps[1];
+        let raw = &caps[1];
+        let mapped = mapped_ref(raw);
+        let r = mapped.as_str();
         if has_note(r) {
             format!("href=\"#{r}\"")
         } else if let Some(url) = cross(r) {
@@ -892,7 +926,9 @@ pub fn fix_crossrefs(md: &str, cross_page: Option<&str>) -> String {
     });
     let out = MD_NOTES.replace_all(&out, |caps: &regex::Captures<'_>| {
         let text = &caps[1];
-        let r = &caps[2];
+        let raw = &caps[2];
+        let mapped = mapped_ref(raw);
+        let r = mapped.as_str();
         if has_note(r) {
             format!("[^{r}]")
         } else if let Some(url) = cross(r) {
@@ -1217,13 +1253,52 @@ mod tests {
     }
 
     #[test]
-    fn archived_entry_link_localized() {
+    fn archived_entry_link_localized_without_fragment() {
         assert_eq!(
             inline_to_md(
                 "<a href=\"https://plato.stanford.edu/archives/win2018/entries/experimental-moral/\">experimental moral</a>",
                 Some("x")
             ),
             "[experimental moral](../e/experimental-moral.md)"
+        );
+        // 旧归档页锚点（sum2012/#OthIssDir）本地化时不得带入当前页（避免死锚）。
+        assert_eq!(
+            inline_to_md(
+                "<a href=\"https://plato.stanford.edu/archives/sum2012/entries/femapproach-analytic/#OthIssDir\">archived version</a>",
+                Some("femapproach-analytic")
+            ),
+            "[archived version](../f/femapproach-analytic.md)"
+        );
+    }
+
+    #[test]
+    fn notes_arbitrary_anchor_maps_to_enclosing_footnote() {
+        let mut anchors = HashMap::new();
+        anchors.insert("alternate".to_string(), 2u32);
+        anchors.insert("note24figa".to_string(), 24u32);
+        assert_eq!(
+            fix_crossrefs_with_anchors(
+                "see [Return](../e/evil.md#fn-note-alternate) and [Figures](../n/natural-deduction.md#fn-note-note24figa)",
+                None,
+                &anchors
+            ),
+            "see [Return](../e/evil.md#fn-note-alternate) and [Figures](../n/natural-deduction.md#fn-note-note24figa)"
+        );
+        assert_eq!(
+            fix_crossrefs_with_anchors(
+                "see [Return](notes.html#note-alternate) and [Figures](notes.html#note-note24figa)",
+                Some("evil"),
+                &anchors
+            ),
+            "see [Return](../e/evil.md#fn-note-2) and [Figures](../e/evil.md#fn-note-24)"
+        );
+        assert_eq!(
+            fix_crossrefs_with_anchors(
+                "see [Return](notes.html#note-alternate)\n\n[^note-2]: x",
+                None,
+                &anchors
+            ),
+            "see [^note-2]\n\n[^note-2]: x"
         );
     }
 
@@ -1265,6 +1340,9 @@ mod tests {
         // 无定义：保留原样，避免悬空
         let md2 = "see [note 3](notes.html#note-3)";
         assert_eq!(fix_crossrefs(md2, None), md2);
+        // 上游 `<sup>[3]</sup>` 产生的嵌套方括号链接文字也要转脚注引用
+        let md3 = "see [<sup>[3]</sup>](notes.html#note-3)\n\n[^note-3]: def";
+        assert_eq!(fix_crossrefs(md3, None), "see [^note-3]\n\n[^note-3]: def");
     }
 
     #[test]
@@ -1563,6 +1641,7 @@ f_{1}(\{1\}) &amp;= 1
         assert!(text.contains(r"\\<em>A</em>"), "{text}");
         assert_eq!(text.matches("<em>").count(), text.matches("</em>").count());
     }
+
     fn temp_link_root(tag: &str, entries: &[(&str, &str)], en_files: &[&str]) -> std::path::PathBuf {
         static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
         let n = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
@@ -1593,7 +1672,7 @@ f_{1}(\{1\}) &amp;= 1
 
     #[test]
     fn missing_entry_link_falls_back_to_plain_text() {
-        // ADR-0128：引用标题不在本地条目表 → 退回纯文字；URL 文本以 \: 防自动链接。
+        // ADR-0128：引用标题不在本地条目表 → 退回纯文字；URL 文本以 &#58; 防自动链接。
         let root = temp_link_root("plain", &[("qm-modal", "The Modal Logic of Quantum Mechanics")], &[]);
         let out = {
             let _scope = enter_local_entries(&root);

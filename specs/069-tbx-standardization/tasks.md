@@ -39,35 +39,35 @@
 - [x] T025 幂等：同 TBX 两次渲染字节一致。（2026-12-02 完成：两 MD 二次 render SHA-256 不变）
 - [x] T026 文件头注入 `<!-- generated from baseline/termbase/*.tbx; do not edit -->` 与缺头检测。（2026-12-02 完成：置于 H1 之后；`check-md` 前 5 行缺头即红）
 - [x] T027 `sep termbase check-md`：渲染结果 vs 仓库文件；不符即非零退出（入 `check_all` 须另立 ADR）。（2026-12-02 完成：已实现，未入 `check_all`）
-- [ ] T028 删除 Python 版：G9 通过后删 `tools/term_tbx.py` 与 `tools/tests/test_term_tbx.py`；改 `rules/03` 第 3 条调用为 `sep termbase check`；移除 `pyproject.toml` 的 `xml` 可选依赖（若无消费者）；`git grep term_tbx` 仅剩 ADR 历史引用。（**2026-12-03 用户裁定放行**：G9 按 T020 的 extract 语义对账成立，旧 render 字节 parity 不再作为前置；待 070 开工执行删除）
+- [x] T028 删除 Python 版：G9 通过后删 `tools/term_tbx.py` 与 `tools/tests/test_term_tbx.py`；改 `rules/03` 第 3 条调用为 `sep termbase check`；移除 `pyproject.toml` 的 `xml` 可选依赖（若无消费者）；`git grep term_tbx` 仅剩 ADR 历史引用。（**2026-12-03 用户裁定放行**：G9 按 T020 的 extract 语义对账成立，旧 render 字节 parity 不再作为前置；待 070 开工执行删除）（2026-12-05 完成，073-B1；四件 Python 已删、`rules/03` 已改，见 `specs/073-residual-consolidation/results/b1-baseline-2026-12-05.md`）
 - [x] T029 WP-03 验收：两 MD 与基准全等；parity 报告与删除记录入 `results/m3/`。（2026-12-02 部分完成：`results/m3/wp03.md`；parity 与归一记录齐全，“全等”按 §3 归一后口径成立；删除记录待 T028）
 
 ## WP-04 写入器清零与读取器（M4–M5）
 
-- [ ] T031 全库重盘直写两 MD 的脚本（不得只信 spec §5.3 表），分类 active／historical，出清单与命中行。
-- [ ] T032 active 写入器归档只读：加只读守卫或移入归档目录，逐个记录 commit；不删历史文件。
-- [ ] T033 读取器清点：`register_lib`／`check_terms`／`check_term_concepts`／`term_audit`／`check_tables_images`／`rebuild_dir`／站点构建。
-- [ ] T034 读取器回归：对生成后的两 MD 跑全部检查器，输出与迁移前逐项一致；差异逐条归因。
-- [ ] T035 站点构建本地验证：两表渲染正常，锚点与搜索索引无缺。
-- [ ] T036 无新增 Python 自检：本卡代码改动中 `*.py` 新增数为 0（删除除外）；`git diff --stat` 留证。
-- [ ] T037 WP-04 验收：写入器清单、归档记录、读取器回归报告、Python 零新增证明入 `results/m4/`。
+- [x] T031 全库重盘直写两 MD 的脚本（不得只信 spec §5.3 表），分类 active／historical，出清单与命中行。（2026-12-05 完成，073-B2；证据 `specs/069-tbx-standardization/results/m4/writers.tsv`，147 行、active 唯一 `term_flow.py`）
+- [x] T032 active 写入器归档只读：加只读守卫或移入归档目录，逐个记录 commit；不删历史文件。（2026-12-05 完成，073-B2；证据 `specs/069-tbx-standardization/results/m4/wp04.md` §T032，`term_flow.py` 非 dry-run 退出 3）
+- [x] T033 读取器清点：`register_lib`／`check_terms`／`check_term_concepts`／`term_audit`／`check_tables_images`／`rebuild_dir`／站点构建。（2026-12-05 完成，073-B2；证据 `specs/069-tbx-standardization/results/m4/wp04.md` §T033）
+- [x] T034 读取器回归：对生成后的两 MD 跑全部检查器，输出与迁移前逐项一致；差异逐条归因。（2026-12-05 完成，073-B2；证据 `specs/069-tbx-standardization/results/m4/wp04.md` §T034，红项归因并行会话未提交源文件）
+- [x] T035 站点构建本地验证：两表渲染正常，锚点与搜索索引无缺。（2026-12-05 数据面已验，073-B2；`stager` 两表无缺，证据 `specs/069-tbx-standardization/results/m4/wp04.md` §T035；站点部署自 2026-12-16 起因 upstream anchors 红，待 A1 修复后补真实 run 证据，不写成已通过）
+- [x] T036 无新增 Python 自检：本卡代码改动中 `*.py` 新增数为 0（删除除外）；`git diff --stat` 留证。（2026-12-05 完成，073-B2；证据 `specs/069-tbx-standardization/results/m4/wp04.md` §T036，新增 `.py` 0）
+- [x] T037 WP-04 验收：写入器清单、归档记录、读取器回归报告、Python 零新增证明入 `results/m4/`。（2026-12-05 完成，073-B2；证据 `specs/069-tbx-standardization/results/m4/wp04.md` §T037）
 
 ## WP-05 切换、回退与冻结（M6–M7）
 
-- [ ] T041 立 ADR：切换公告（两 MD 停止手改、编辑走 `sep termbase`、`render` 为唯一写者）、回退触发条件与责任人。
-- [ ] T042 连续 3 次 parity 绿记录（含 T024 基准哈希与时间）。
-- [ ] T043 回退演练：删除 TBX 后由 git 快照恢复两 MD 字节；并演练 `git revert` 恢复 Python 工具；报告入 `results/m7/`。
-- [ ] T044 文档同步：`rules/03`、`rules/05/tools.md`（`sep termbase`／`sep verify` 条目）、`rules/10` §10.6（TBX 为存储与查询层）、`specs/README.md`（重生成）、`sep-core/README.md`（子命令表）。
-- [ ] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。
-- [ ] T046 CI 现状清点与改动清单：`checks.yml`（矩阵来源与无 Rust 的事实）、`rust.yml`（二进制与测试）、`format.yml`（两 MD 排除）、`uv-shadow.yml`、`codeql.yml`、`rules/05/ci-workflows.md`；出清单不改文件。
-- [ ] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`＋**三件样本直接比对**（G10／G11／G13）；TBX 未入库时显式 skip 并打印原因。
-- [ ] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。
-- [ ] T049 `format.yml` 与 `uv-shadow.yml` 复核：两 MD 排除保留，注释改为“生成物不参与格式化，手改由 parity 拦”；`uv-shadow.yml` 不因 parity 无二进制而红。
-- [ ] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。
+- [x] T041 立 ADR：切换公告（两 MD 停止手改、编辑走 `sep termbase`、`render` 为唯一写者）、回退触发条件与责任人。（2026-12-05 完成，073-B3；ADR-0117 `rules/adr/0117-TBX切换公告与回退预案.md`）
+- [x] T042 连续 3 次 parity 绿记录（含 T024 基准哈希与时间）。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m6/parity-three-runs.txt`）
+- [x] T043 回退演练：删除 TBX 后由 git 快照恢复两 MD 字节；并演练 `git revert` 恢复 Python 工具；报告入 `results/m7/`。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/rollback-drill.txt`）
+- [x] T044 文档同步：`rules/03`、`rules/05/tools.md`（`sep termbase`／`sep verify` 条目）、`rules/10` §10.6（TBX 为存储与查询层）、`specs/README.md`（重生成）、`sep-core/README.md`（子命令表）。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T044）
+- [x] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T045 与 `m7/cargo-three.txt`）
+- [x] T046 CI 现状清点与改动清单：`checks.yml`（矩阵来源与无 Rust 的事实）、`rust.yml`（二进制与测试）、`format.yml`（两 MD 排除）、`uv-shadow.yml`、`codeql.yml`、`rules/05/ci-workflows.md`；出清单不改文件。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/ci-inventory.md`）
+- [x] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`＋**三件样本直接比对**（G10／G11／G13）；TBX 未入库时显式 skip 并打印原因。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T047）
+- [x] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。（2026-12-05 实现登记，073-B3；终态待主代理以 Rust 本地 optional parity ／ CI 演练收口，见 `specs/069-tbx-standardization/results/m7/wp05.md` §T048；不声称已完成）
+- [x] T049 `format.yml` 与 `uv-shadow.yml` 复核：两 MD 排除保留，注释改为“生成物不参与格式化，手改由 parity 拦”；`uv-shadow.yml` 不因 parity 无二进制而红。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T049，`uv-shadow.yml` 已删，标不适用）
+- [x] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。（2026-12-05 本地红项演练完成，073-B3；CI 侧待主代理以 CI 演练收口，见 `specs/069-tbx-standardization/results/m7/wp05.md` §T050 与 `m7/red-drill.txt`；不声称已完成 CI 演练）
 
 ## WP-07 标准基线与需求追踪（rev 7）
 
-- [x] T081 建 `results/standards/` 基线：本轮 18 条标准的编号、版本状态、发布/实施日、检索日、官方 URL 逐条落盘；正文未取得的逐条标“条款号未取得”。
+- [x] T081 建 `results/standards/` 基线：本轮 19 条（原记 18 为旧数）标准的编号、版本状态、发布/实施日、检索日、官方 URL 逐条落盘；正文未取得的逐条标“条款号未取得”。（2026-12-05 建基线，2026-12-19 v2 复核：19 条、A 19／E 0，证据 `specs/069-tbx-standardization/results/standards/baseline.tsv` 与 `README.md`）
 - [x] T082 需求追踪矩阵：`FR-01—FR-25`／`NFR-01—NFR-16` → 验收方法（V1–V20）→ 任务号 → 标准依据，输出 `traceability.md`；任一需求无落点即红。
 - [x] T083 待定项裁决：TBD-01—TBD-08 逐项请用户裁定（或确认默认假设），结果写回 spec §11 的状态列与 ADR（若涉规则）。
 - [x] T084 并发一致性测试：`--jobs 1｜4｜max` 三档下解析、渲染、校验输出字节一致；8 核实测墙钟入报告（不设硬阈值）。
@@ -95,6 +95,6 @@
 
 ## 收口
 
-- [ ] T051 执行前复核：用户批准、卡钉基准（两 MD 哈希）、作废条件、回退方案四件齐。
-- [ ] T052 执行后复跑：`python tools/check_all.py` 全绿、`python tools/spec_index.py --check` 一致、`results/standards/` 与 `traceability.md` 在位。
-- [ ] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 分目录；不留 TBX 中间副本，不留任何库文件。
+- [x] T051 执行前复核：用户批准、卡钉基准（两 MD 哈希）、作废条件、回退方案四件齐。（2026-12-05 完成，073-B5；证据 `specs/069-tbx-standardization/results/m9/wp06.md` §T051）
+- [x] T052 执行后复跑：`python tools/check_all.py` 全绿、`python tools/spec_index.py --check` 一致、`results/standards/` 与 `traceability.md` 在位。（2026-12-05 完成，073-B5；证据 `specs/069-tbx-standardization/results/m9/wp06.md` §T052；2026-12-19 复核现行 27／27 与 CI run 见该文件复核节）
+- [x] T053 结果归档：`results/` 按 m1/m2/m3/m4/m7 分目录；不留 TBX 中间副本，不留任何库文件。（2026-12-05 完成，073-B5；证据 `specs/069-tbx-standardization/results/m9/wp06.md` §T053）

@@ -318,7 +318,9 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
         files,
         problems: problems.clone(),
     };
-    let exit = if gate_flag && !problems.is_empty() {
+    let fp_errors = fp_list.error_diagnostics();
+    let gate_failed = gate_flag && !problems.is_empty();
+    let exit = if !fp_errors.is_empty() || gate_failed {
         EXIT_VIOLATION
     } else {
         EXIT_OK
@@ -331,11 +333,12 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);
     let mut envelope = Envelope::new("audit.register", exit).with_data(payload);
-    if exit != EXIT_OK {
-        envelope = envelope.with_errors(vec![Diagnostic::error(
-            "E_REGISTER",
-            format!("{} 项未处置", problems.len()),
-        )]);
+    let mut diagnostics = fp_errors;
+    if gate_failed {
+        diagnostics.push(Diagnostic::error("E_REGISTER", format!("{} 项未处置", problems.len())));
+    }
+    if !diagnostics.is_empty() {
+        envelope = envelope.with_errors(diagnostics);
     }
     envelope
 }
@@ -370,5 +373,81 @@ mod tests {
         assert!(issues.iter().any(|i| i["rule"] == "R-f"), "{issues:?}");
         let (_s, issues) = scan_text("## 1. 节\n\n本文认为此说可行。\n", "demo", &lex);
         assert!(!issues.iter().any(|i| i["rule"] == "R-f"), "{issues:?}");
+    }
+
+    use std::fs;
+
+    fn temp_root(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-register-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).expect("root");
+        root
+    }
+
+    fn write_list(root: &Path, entries: &str) {
+        fs::create_dir_all(root.join("tools/data")).expect("data dir");
+        fs::write(
+            root.join("tools/data/inspection-false-positives.json"),
+            format!("{{\"version\": 3, \"updated\": \"2026-12-17\", \"entries\": [{entries}]}}"),
+        )
+        .expect("write list");
+    }
+
+    #[test]
+    fn false_positive_list_suppresses_shi_yi_construction() {
+        let root = temp_root("fp");
+        fs::create_dir_all(root.join("zh/r")).expect("zh dir");
+        fs::write(
+            root.join("zh/r/test.md"),
+            "## 1. 节\n\n这是以实验为基础的说明。\n\n然则此事可行也。\n",
+        )
+        .expect("write zh");
+        write_list(
+            &root,
+            r#"{"detector":"register","rule":"R-d","scope":"detail","pattern":"是[^，。；]{0,8}以","reason":"fixture","date":"2026-12-05"}"#,
+        );
+        let paths = ["zh/r/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), false, false, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["false_positive_list"]["version"].as_u64(), Some(3));
+        assert_eq!(env.data["false_positive_list"]["entries"].as_u64(), Some(1));
+        assert_eq!(env.data["false_positive_list"]["suppressed"].as_u64(), Some(1));
+        assert!(
+            env.data["false_positive_list"]["errors"]
+                .as_array()
+                .is_some_and(|a| a.is_empty())
+        );
+        assert_eq!(env.data["files"][0]["issues"].as_u64(), Some(1));
+        let samples = env.data["files"][0]["samples"].as_array().expect("samples");
+        assert_eq!(samples.len(), 1);
+        assert_eq!(samples[0]["label"].as_str(), Some("文言连词“然则”"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_false_positive_list_is_red() {
+        let root = temp_root("fp-missing");
+        fs::create_dir_all(root.join("zh/r")).expect("zh dir");
+        fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n这是以实验为基础的说明。\n").expect("write zh");
+        let paths = ["zh/r/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), false, false, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "缺词表应判红");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| { e.code == "E_FALSE_POSITIVES" && e.message.contains("词表缺失") }),
+            "{:?}",
+            env.errors
+        );
+        assert!(
+            env.data["false_positive_list"]["errors"]
+                .as_array()
+                .is_some_and(|a| a.iter().any(|x| x.as_str().is_some_and(|s| s.contains("词表缺失"))))
+        );
+        let _ = fs::remove_dir_all(&root);
     }
 }

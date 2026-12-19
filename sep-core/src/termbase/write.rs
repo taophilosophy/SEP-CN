@@ -531,6 +531,16 @@ fn audit_append(root: &Path, entry: &Value) -> Result<(), String> {
     writeln!(f, "{line}").map_err(|e| format!("{}: {e}", path.display()))
 }
 
+/// 审计失败不得静默成功：返回非 ok 错误信封，说明 TBX 已落盘并保留原始错误。
+fn audit_failure(command: &str, error: &str, data: Value) -> Envelope {
+    Envelope::new(command, EXIT_DATA_ERROR)
+        .with_errors(vec![Diagnostic::error(
+            "E_AUDIT",
+            format!("审计日志写入失败（TBX 已落盘，需修复审计）：{error}"),
+        )])
+        .with_data(data)
+}
+
 /// T018 `sep termbase withdraw`：未用撤回，置 deprecated 并保留原行；逐键写审计日志。
 pub fn withdraw(root: &Path, kind_name: &str, keys: &[String], date: &str, reason: &str, dry_run: bool) -> Envelope {
     let kind = match resolve_kind(kind_name) {
@@ -601,6 +611,15 @@ pub fn withdraw(root: &Path, kind_name: &str, keys: &[String], date: &str, reaso
                         audit_errors.push(e);
                     }
                 }
+                if !audit_errors.is_empty() {
+                    return audit_failure(
+                        "termbase withdraw",
+                        &audit_errors.join("; "),
+                        json!({"kind": kind_name, "changed": changed, "skipped": skipped,
+                               "check": chk, "audit": rel_audit(root), "tbx_written": true,
+                               "audit_errors": &audit_errors}),
+                    );
+                }
                 ok(
                     "termbase withdraw",
                     json!({"kind": kind_name, "changed": changed, "skipped": skipped, "check": chk,
@@ -621,7 +640,61 @@ fn rel_audit(root: &Path) -> String {
         .replace('\\', "/")
 }
 
+/// 拆分 `；` 连接的别名：去空白、去空项、去重（保留首次出现顺序）。
+fn split_aliases(raw: &str) -> Vec<String> {
+    let mut out: Vec<String> = Vec::new();
+    for part in raw.split('；') {
+        let item = part.trim();
+        if item.is_empty() || out.iter().any(|x| x.as_str() == item) {
+            continue;
+        }
+        out.push(item.to_string());
+    }
+    out
+}
+
+/// 合并候选别名：from 键本身在前，其后是 from.alias 按 `；` 拆分的项；去重保序。
+fn merge_candidates(from: &str, from_alias: &str) -> Vec<String> {
+    let mut out = vec![from.to_string()];
+    for alias in split_aliases(from_alias) {
+        if !out.contains(&alias) {
+            out.push(alias);
+        }
+    }
+    out
+}
+
+/// 对照 to.alias 现有别名，返回（实际新增，已存在跳过），均按候选顺序。
+fn plan_aliases(to_alias: &str, candidates: &[String]) -> (Vec<String>, Vec<String>) {
+    let existing = split_aliases(to_alias);
+    let mut added = Vec::new();
+    let mut skipped = Vec::new();
+    for alias in candidates {
+        if existing.contains(alias) {
+            skipped.push(alias.clone());
+        } else {
+            added.push(alias.clone());
+        }
+    }
+    (added, skipped)
+}
+
+/// 把新增别名以 `；` 追加到现有 alias（现有字符串原样保留）。
+fn append_aliases(existing: &str, added: &[String]) -> String {
+    let mut merged = existing.to_string();
+    for alias in added {
+        if !merged.is_empty() {
+            merged.push('；');
+        }
+        merged.push_str(alias);
+    }
+    merged
+}
+
 /// T018 `sep termbase merge`：并键，from 行并入 to 行后删除；旧 id 入 to 的 formerId。
+///
+/// 别名合并：from 键本身与 from.alias 按 `；` 拆分的项共同作为候选（去重保序），
+/// 只把 to.alias 中尚不存在的项以 `；` 追加；返回值与审计记录实际新增数组。
 pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, reason: &str, dry_run: bool) -> Envelope {
     let kind = match resolve_kind(kind_name) {
         Ok(k) => k,
@@ -650,17 +723,8 @@ pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, rea
         return reject("termbase merge", vec![format!("未找到 to key：{to}")]);
     };
     let from_id = parsed.records[from_idx].id.clone();
-    let from_aliases: Vec<String> = if parsed.records[from_idx].alias.is_empty() {
-        vec![from.to_string()]
-    } else {
-        parsed.records[from_idx]
-            .alias
-            .split('；')
-            .map(str::trim)
-            .filter(|x| !x.is_empty())
-            .map(str::to_string)
-            .collect()
-    };
+    let candidates = merge_candidates(from, &parsed.records[from_idx].alias);
+    let (alias_added, skipped_aliases) = plan_aliases(&parsed.records[to_idx].alias, &candidates);
     let old_former = parsed.records[to_idx].former_id.clone();
     let new_former = if old_former.is_empty() {
         from_id.clone()
@@ -669,31 +733,22 @@ pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, rea
     } else {
         format!("{old_former},{from_id}")
     };
-    if !dry_run {
-        let to_rec = &mut parsed.records[to_idx];
-        to_rec.former_id = new_former.clone();
-        let mut merged_alias = to_rec.alias.clone();
-        for alias in &from_aliases {
-            if !merged_alias.split('；').map(str::trim).any(|x| x == alias.as_str()) {
-                if merged_alias.is_empty() {
-                    merged_alias = alias.clone();
-                } else {
-                    merged_alias.push('；');
-                    merged_alias.push_str(alias);
-                }
-            }
-        }
-        to_rec.alias = merged_alias;
-        to_rec.date = date.to_string();
-        let remove_idx = find_index(&parsed.records, from).expect("from 仍在");
-        parsed.records.remove(remove_idx);
-    }
     if dry_run {
         return ok(
             "termbase merge",
             json!({"kind": kind_name, "dry_run": true, "from": from, "to": to,
-                   "former_id": new_former, "alias_added": &from_aliases, "message": "干跑，未写 TBX 与审计"}),
+                   "former_id": new_former, "alias_added": &alias_added,
+                   "skipped_aliases": &skipped_aliases, "message": "干跑，未写 TBX 与审计"}),
         );
+    }
+    {
+        let to_rec = &mut parsed.records[to_idx];
+        to_rec.former_id = new_former.clone();
+        let merged_alias = append_aliases(&to_rec.alias, &alias_added);
+        to_rec.alias = merged_alias;
+        to_rec.date = date.to_string();
+        let remove_idx = find_index(&parsed.records, from).expect("from 仍在");
+        parsed.records.remove(remove_idx);
     }
     match save(root, kind, &mut parsed.records) {
         Ok(_) => match check_after(root, kind) {
@@ -705,17 +760,27 @@ pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, rea
                     "from": from,
                     "to": to,
                     "formerId": new_former,
-                    "aliasAdded": &from_aliases,
+                    "aliasAdded": &alias_added,
+                    "skippedAliases": &skipped_aliases,
                     "date": date,
                     "reason": reason,
                     "actor": actor(),
                 });
-                let audit_error = audit_append(root, &entry).err();
+                if let Err(e) = audit_append(root, &entry) {
+                    return audit_failure(
+                        "termbase merge",
+                        &e,
+                        json!({"kind": kind_name, "from": from, "to": to, "former_id": new_former,
+                               "alias_added": &alias_added, "skipped_aliases": &skipped_aliases,
+                               "check": chk, "audit": rel_audit(root), "tbx_written": true,
+                               "audit_error": &e}),
+                    );
+                }
                 ok(
                     "termbase merge",
                     json!({"kind": kind_name, "from": from, "to": to, "former_id": new_former,
-                           "alias_added": &from_aliases, "check": chk, "audit": rel_audit(root),
-                           "audit_error": audit_error}),
+                           "alias_added": &alias_added, "skipped_aliases": &skipped_aliases,
+                           "check": chk, "audit": rel_audit(root), "audit_error": null}),
                 )
             }
             Err(e) => e,
@@ -860,6 +925,20 @@ mod tests {
 
     fn failed(e: &Envelope) -> String {
         format!("{:?}", e.errors)
+    }
+
+    fn set_alias(root: &Path, key: &str, value: &str) -> Envelope {
+        set(
+            root,
+            &SetArgs {
+                kind: "terms",
+                key,
+                field: "alias",
+                value,
+                date: None,
+                reason: None,
+            },
+        )
     }
 
     #[test]
@@ -1020,13 +1099,33 @@ mod tests {
         let from_id = tbx::id_for(Kind::Terms, "此在");
         let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "同概念异拼写", false);
         assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert_eq!(e.data["alias_added"], json!(["此在"]));
+        assert_eq!(e.data["skipped_aliases"], json!([]));
         let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
         assert_eq!(p.records.len(), 1);
         assert_eq!(p.records[0].key, "存在");
         assert_eq!(p.records[0].former_id, from_id);
-        assert!(p.records[0].alias.contains("此在"), "alias={}", p.records[0].alias);
+        assert_eq!(p.records[0].alias, "此在");
         let audit = fs::read_to_string(root.join("baseline/termbase/audit.jsonl")).expect("audit");
         assert!(audit.contains("\"action\":\"merge\""), "{audit}");
+        assert!(audit.contains("\"aliasAdded\":[\"此在\"]"), "{audit}");
+    }
+
+    #[test]
+    fn merge_adds_from_key_to_alias_without_alias() {
+        let root = setup("merge-key-alias");
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert_eq!(set_alias(&root, "存在", "甲").exit_code, EXIT_OK);
+        let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "同概念异拼写", false);
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert_eq!(e.data["alias_added"], json!(["此在"]));
+        assert_eq!(e.data["skipped_aliases"], json!([]));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records.len(), 1);
+        assert_eq!(p.records[0].alias, "甲；此在");
+        let audit = fs::read_to_string(root.join("baseline/termbase/audit.jsonl")).expect("audit");
+        assert!(audit.contains("\"aliasAdded\":[\"此在\"]"), "{audit}");
     }
 
     #[test]
@@ -1034,26 +1133,30 @@ mod tests {
         let root = setup("merge-alias");
         let e = add(&root, &base_args("terms", "存在"));
         assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
-        let set_alias = |key: &str, value: &str| {
-            set(
-                &root,
-                &SetArgs {
-                    kind: "terms",
-                    key,
-                    field: "alias",
-                    value,
-                    date: None,
-                    reason: None,
-                },
-            )
-        };
-        assert_eq!(set_alias("此在", "甲；乙").exit_code, EXIT_OK);
-        assert_eq!(set_alias("存在", "甲").exit_code, EXIT_OK);
+        assert_eq!(set_alias(&root, "此在", "甲；乙").exit_code, EXIT_OK);
+        assert_eq!(set_alias(&root, "存在", "甲").exit_code, EXIT_OK);
         let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "同概念异拼写", false);
         assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert_eq!(e.data["alias_added"], json!(["此在", "乙"]));
+        assert_eq!(e.data["skipped_aliases"], json!(["甲"]));
         let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
         assert_eq!(p.records.len(), 1);
-        assert_eq!(p.records[0].alias, "甲；乙");
+        assert_eq!(p.records[0].alias, "甲；此在；乙");
+        let audit = fs::read_to_string(root.join("baseline/termbase/audit.jsonl")).expect("audit");
+        assert!(audit.contains("\"aliasAdded\":[\"此在\",\"乙\"]"), "{audit}");
+        assert!(audit.contains("\"skippedAliases\":[\"甲\"]"), "{audit}");
+    }
+
+    #[test]
+    fn merge_candidates_filter_empty_and_dedupe_in_order() {
+        let candidates = merge_candidates("此在", "乙； ；甲；乙；此在；甲");
+        assert_eq!(candidates, vec!["此在", "乙", "甲"]);
+        let to_existing = vec!["此在".to_string(), "甲".to_string(), "乙".to_string()];
+        let (added, skipped) = plan_aliases("甲", &to_existing);
+        assert_eq!(added, vec!["此在", "乙"]);
+        assert_eq!(skipped, vec!["甲"]);
+        assert_eq!(append_aliases("甲", &added), "甲；此在；乙");
+        assert_eq!(append_aliases("", &added), "此在；乙");
     }
 
     #[test]
@@ -1068,12 +1171,49 @@ mod tests {
         let root = setup("merge-dry");
         let e = add(&root, &base_args("terms", "存在"));
         assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert_eq!(set_alias(&root, "此在", "甲；乙").exit_code, EXIT_OK);
+        assert_eq!(set_alias(&root, "存在", "甲").exit_code, EXIT_OK);
         let before = fs::read_to_string(root.join("baseline/termbase/terms.tbx")).expect("read");
         let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "x", true);
         assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert_eq!(e.data["alias_added"], json!(["此在", "乙"]));
+        assert_eq!(e.data["skipped_aliases"], json!(["甲"]));
         let after = fs::read_to_string(root.join("baseline/termbase/terms.tbx")).expect("read");
         assert_eq!(before, after);
         assert!(!root.join("baseline/termbase/audit.jsonl").exists());
+    }
+
+    #[test]
+    fn merge_audit_failure_returns_error_with_tbx_written() {
+        let root = setup("merge-audit-fail");
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        fs::create_dir_all(root.join("baseline/termbase/audit.jsonl")).expect("audit dir");
+        let e = merge(&root, "terms", "此在", "存在", "2026-12-05", "同概念异拼写", false);
+        assert_eq!(e.exit_code, EXIT_DATA_ERROR);
+        let msgs = failed(&e);
+        assert!(msgs.contains("E_AUDIT"), "{msgs}");
+        assert!(msgs.contains("TBX 已落盘"), "{msgs}");
+        assert_eq!(e.data["tbx_written"].as_bool(), Some(true));
+        assert_eq!(e.data["alias_added"], json!(["此在"]));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records.len(), 1);
+        assert_eq!(p.records[0].key, "存在");
+    }
+
+    #[test]
+    fn withdraw_audit_failure_returns_error_with_tbx_written() {
+        let root = setup("withdraw-audit-fail");
+        fs::create_dir_all(root.join("baseline/termbase/audit.jsonl")).expect("audit dir");
+        let keys = vec!["此在".to_string()];
+        let e = withdraw(&root, "terms", &keys, "2026-12-05", "登记未用", false);
+        assert_eq!(e.exit_code, EXIT_DATA_ERROR);
+        let msgs = failed(&e);
+        assert!(msgs.contains("E_AUDIT"), "{msgs}");
+        assert!(msgs.contains("TBX 已落盘"), "{msgs}");
+        assert_eq!(e.data["tbx_written"].as_bool(), Some(true));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records[0].status, "deprecated");
     }
 
     #[test]

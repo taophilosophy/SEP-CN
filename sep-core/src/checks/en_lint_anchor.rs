@@ -115,11 +115,49 @@ pub fn resolve_cross_page(root: &Path, slug: &str, base: Option<&str>, anchor: &
     if anchor.is_empty() {
         return AnchorStatus::Resolved;
     }
-    if upstream_heading_keys(&text).iter().any(|key| key == anchor) {
+    let heading_hit = upstream_heading_keys(&text).iter().any(|key| key == anchor);
+    let block_hit = upstream_block_ids(&text).iter().any(|id| id == anchor);
+    if heading_hit || block_hit {
         AnchorStatus::Resolved
     } else {
         AnchorStatus::Missing
     }
+}
+
+/// 正文块级锚点 id（与壳仓 builder 的 `extract_block_anchors` 同口径）：
+/// `<p id="…">` 以及 `class` 含 `indent`／`figures` 的 `<div id="…">`。
+/// 这些 id 在站点构建时由 builder 注入为 `<a id="…"></a>`，故跨页引用应判已解析。
+pub fn upstream_block_ids(html: &str) -> Vec<String> {
+    let mut out = Vec::new();
+    for open in ["<p", "<div"] {
+        let mut pos = 0;
+        while let Some(rel) = html[pos..].find(open) {
+            let start = pos + rel;
+            let after = start + open.len();
+            let Some(next) = html.as_bytes().get(after).copied() else {
+                break;
+            };
+            if !(next.is_ascii_whitespace() || next == b'>') {
+                pos = after;
+                continue;
+            }
+            let Some(close_rel) = html[after..].find('>') else {
+                break;
+            };
+            let tag_end = after + close_rel;
+            let attrs = &html[after..tag_end];
+            let eligible = match open {
+                "<p" => true,
+                _ => attr_value(attrs, "class")
+                    .is_some_and(|c| c.split_whitespace().any(|x| x == "indent" || x == "figures")),
+            };
+            if eligible && let Some(id) = attr_value(attrs, "id") {
+                out.push(id);
+            }
+            pos = tag_end + 1;
+        }
+    }
+    out
 }
 
 /// `notes.html#<note_ref>` 折叠后的目标是否落在主词条的 Notes 节里。

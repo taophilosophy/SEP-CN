@@ -145,6 +145,9 @@ pub enum CheckCommand {
         /// dist 目录（默认 .vitepress/dist）
         #[arg(long)]
         dir: Option<String>,
+        /// 排除的相对子目录（可重复；如 --exclude en --exclude zh）
+        #[arg(long)]
+        exclude: Vec<String>,
     },
     /// 生成／校验 en/SUMMARY-en.md
     GenEnSummary {
@@ -394,8 +397,12 @@ pub enum AuditCommand {
 pub enum CitationsCommand {
     /// 只读扫描并输出摘要
     Scan,
-    /// 生成／更新正本（已有条目只刷新自动字段，保留人工字段）
-    Build,
+    /// 生成／更新正本（已有条目只刷新自动字段，保留人工字段；默认拒绝新条目）
+    Build {
+        /// 接纳扫描中新出现的条目（以 pending 写入；默认 fail-closed 拒绝）
+        #[arg(long)]
+        admit: bool,
+    },
     /// 从正本生成 060 只读镜像
     Mirror,
     /// 校验字段、hash、枚举、count 与镜像 SHA
@@ -482,8 +489,9 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     }
                     CheckCommand::NetGuard { urls, fetch } => crate::checks::net_guard::run(root, &urls, fetch),
                     CheckCommand::Mulu => crate::checks::mulu::run(root),
-                    CheckCommand::RenderArtifacts { dir } => {
-                        let (data, has) = crate::checks::render_artifacts::scan(root, dir.as_deref());
+                    CheckCommand::RenderArtifacts { dir, exclude } => {
+                        let (data, has) =
+                            crate::checks::render_artifacts::scan_with_excludes(root, dir.as_deref(), &exclude);
                         let code = if has { EXIT_VIOLATION } else { EXIT_OK };
                         Envelope::new("check.render-artifacts", code).with_data(data)
                     }
@@ -697,7 +705,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
             (None, Some(AuditCommand::Biblio { slugs, all })) => crate::checks::biblio::run(root, &slugs, all),
             (None, Some(AuditCommand::Citations { command })) => match command {
                 CitationsCommand::Scan => crate::checks::citations_ledger::run_scan(root),
-                CitationsCommand::Build => crate::checks::citations_ledger::run_build(root),
+                CitationsCommand::Build { admit } => crate::checks::citations_ledger::run_build_with_admit(root, admit),
                 CitationsCommand::Mirror => crate::checks::citations_ledger::run_mirror(root),
                 CitationsCommand::Check => crate::checks::citations_ledger::run_check(root),
             },

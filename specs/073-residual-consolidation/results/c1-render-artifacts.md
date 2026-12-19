@@ -1,5 +1,7 @@
 # 073-C1 G29 渲染残留扫描接线
 
+> **历史快照（2026-12-05／06，VitePress 时期）**：下文为 VitePress 站时期的接线、首跑与修复记录，页面数与链路口径均为当时状态；Zola 时期现状见文末“Zola 时期记录（2026-12-19 复核）”。
+
 - 日期：2026-12-05
 - 状态：壳仓接线完成（待壳仓提交推送）；本地红／绿实跑通过
 - 依赖说明：任务书标注依赖 A3.4（CI 面）。A3.4 尚未完成；本卡只改壳仓 `deploy.yml` 的站点构建 job 与主仓 `rules/05`，不涉及主仓 CI 矩阵，故未等 A3.4。
@@ -68,3 +70,9 @@ sep --root <repo> check render-artifacts --dir <tmp>/dist --json
 - 壳仓改动须单独提交并推送；推送后下一次构建才会实际执行该步。若壳仓 CI 的 cargo 冷编译时间不可接受，可改 `cargo run --locked`（debug，当前选择）或预算内加缓存，不在本卡先行优化。
 - 该步依赖 `docs` 子模块已包含 `sep check render-artifacts`；该命令在 2026-12-05 前已存在，历史子模块指针也可用。
 - en 镜像残留（84／2,446 页）分三类：literal** 74 页（CommonMark 粗体边界失败，需成对 HTML）、md-link 8 页（文本方括号未转义，需先保护脚注/链接）、raw[^ 2 页（上游 notes.html 缺条）。待转换器专项，不阻断；修好后把 en 步骤改回硬门。
+
+## Zola 时期记录（2026-12-19 复核）
+
+- **12-16 成功 run `49855217287`**（schedule，12-16 17:08 UTC）：sync／build／deploy 全绿；zh（默认语言）硬门 **0 残留**，en 镜像 **129 页**有残留仅报告（`pages_with_artifacts=129`，`continue-on-error: true`）。
+- **12-16 起连续 6 次失败**：`49936973745`／`49986278194`／`50057958873`／`50167801348`／`50230572802`／`50296656380` 均败在 build 的 `sep-site-tools linkcheck public`：`pages=7392 links=869040 broken=36 ignored=3`；A1 修复中（壳仓 builder 锚点继承修正＋`tools/linkcheck-ignore.txt` 25 条上游死锚逐条留证，见 `results/linkcheck-ignore-audit-2026-12-19.tsv`）。
+- **现行 G29 两步根目录扫描（2026-12-19 修复）**：壳仓 `deploy.yml` build job 在 `zola build` 与站内链接／锚点检查之后：① 中文成品硬门——`check render-artifacts --dir "$GITHUB_WORKSPACE/public" --exclude en --exclude zh`（覆盖根级 `index.html`、`404.html` 与各字母目录，修正此前逐目录循环漏根级页）；② `public/en` 镜像另跑 `check render-artifacts --dir "$GITHUB_WORKSPACE/public/en"`，`continue-on-error: true` 仅报告。主仓 `rules/05/site.md` 已同步该两步口径（当前工作树改动，待统一提交）。

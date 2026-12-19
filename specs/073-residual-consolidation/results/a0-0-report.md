@@ -1,6 +1,6 @@
 # A0.0 存量 Python 替换差异复核报告（2026-12-11）
 
-> **历史快照（2026-12-11 执行）**：本报告数字为当时状态，不得再作当前证据。当前台账见 `specs/070-full-rust-migration/results/tool-inventory.json`（2026-12-15 A0.0b 刷新：盘上 131 件、已删 66 条）；4 件真实缺口已由 rev 14 清零、门禁已 27/27、golden 已 53/53。活跃文档死引用见 `results/a0-0b-deadrefs.tsv`。
+> **历史快照（2026-12-11 执行）**：本报告数字为当时状态，不得再作当前证据。历史快照；当前台账（2026-12-19 补全）0 件在盘／205 条已删，见 `specs/070-full-rust-migration/results/tool-inventory.json`；4 件真实缺口已由 rev 14 清零、门禁已 27/27、golden 已 53/53。活跃文档死引用见 `results/a0-0b-deadrefs.tsv`。
 
 - 任务：073-A0.0（A 组第一项、对件删除前置）。以**当前工作树 Python** 为 oracle，逐件重跑差异与 parity，禁抽样、禁引用旧报告；确认完全替代的当场 `git rm`。
 - 结果：**完成审计与首轮删除**。`tools/*.py` 195→175（20 件 `git rm`）；缓删 1 件（`check_summary.py`，Rust 缺 `--sync-headers`）；发现并修复 2 组 Rust 老化（转换器 12-10/12-11 三项改动、format-closure 12-11 判据、catalog-network G2 口径）；发现 4 件真实 Rust 缺口（`logic_audit`／`punct_audit`／`register_audit`／`check_terms`），均有测试消费者，登记待修。

@@ -260,7 +260,7 @@ The second (b) described from the bottom up is
 * branch 1: above and to the left is $a=b$
 * branch 2: above and to the right is $F(a)$
 
-### [Figures in note 24](../n/natural-deduction.md#fn-note-note24figa) description
+### [Figures in note 24](../n/natural-deduction.md#fn-note-24) description
 
 Note 24 has five Gentzen style proofs.
 
@@ -307,7 +307,7 @@ Figure (e):
 * above is ⋮
 * above is $[\neg \phi]$
 
-### [Figures in note 25](../n/natural-deduction.md#fn-note-note25figa) description
+### [Figures in note 25](../n/natural-deduction.md#fn-note-25) description
 
 Six Fitch style proofs.
 

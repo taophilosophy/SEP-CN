@@ -5,7 +5,9 @@
 //! 相等，即双登记。只比 `key`／`source`，不比 `context`——Q-T 的 `context` 按
 //! ADR-0118 承载原句全文，属语境内嵌，不是独立登记。
 //!
-//! 归一化：去斜体标记、标点、弯引号、空白，统一小写。0 命中退出 0，任一命中退出 1。
+//! 归一化：去斜体标记、标点、弯引号、空白，统一小写。命中输出的 `hash` 沿用
+//! F1/Q 台账条目的原文 hash（同一口径），`norm_hash` 为归一化文本的 SHA-256 前 16。
+//! 0 命中退出 0，任一命中退出 1。
 
 use crate::termbase::tbx;
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
@@ -46,14 +48,20 @@ pub fn run(root: &Path) -> Envelope {
         }
     };
     let entries = doc["citations"].as_array().cloned().unwrap_or_default();
-    let q_layer: Vec<(String, String)> = entries
+    let q_layer: Vec<(String, String, String, String)> = entries
         .iter()
         .filter(|e| e["q_layer"].as_bool().unwrap_or(false))
         .map(|e| {
-            (
-                e["id"].as_str().unwrap_or("").to_string(),
-                norm(e["quote"].as_str().unwrap_or("")),
-            )
+            let id = e["id"].as_str().unwrap_or("").to_string();
+            let raw = e["quote"].as_str().unwrap_or("");
+            let f1_hash = e["hash"]
+                .as_str()
+                .filter(|s| !s.is_empty())
+                .map(str::to_string)
+                .unwrap_or_else(|| sha16(raw));
+            let normalized = norm(raw);
+            let norm_hash = sha16(&normalized);
+            (id, normalized, f1_hash, norm_hash)
         })
         .collect();
 
@@ -89,7 +97,7 @@ pub fn run(root: &Path) -> Envelope {
 
     let mut hits = Vec::new();
     let mut seen = std::collections::HashSet::new();
-    for (id, quote) in &q_layer {
+    for (id, quote, f1_hash, norm_hash) in &q_layer {
         if quote.is_empty() {
             continue;
         }
@@ -102,7 +110,8 @@ pub fn run(root: &Path) -> Envelope {
                     "id": id,
                     "tbx": file,
                     "field": field,
-                    "hash": sha16(quote),
+                    "hash": f1_hash,
+                    "norm_hash": norm_hash,
                     "quote": quote.chars().take(120).collect::<String>(),
                 }));
             }
@@ -127,8 +136,8 @@ pub fn run(root: &Path) -> Envelope {
 
 #[cfg(test)]
 mod tests {
-    use super::norm;
     use super::*;
+    use super::{norm, sha16};
     use crate::termbase::tbx::{Kind, Record};
     use std::fs;
 
@@ -215,11 +224,13 @@ mod tests {
     fn run_flags_overlap_with_key_or_source() {
         let root = unique("hit");
         tbx_fixture(&root, "此在", "Dasein");
+        let raw = "Dasein.";
+        let f1_hash = sha16(raw);
         write(
             &root,
             "baseline/citations/citations.json",
             &json!({"citations": [
-                {"id": "Q1", "q_layer": true, "quote": "Dasein."},
+                {"id": "Q1", "q_layer": true, "quote": raw, "hash": f1_hash},
                 {"id": "Q2", "q_layer": false, "quote": "此在"}
             ]})
             .to_string(),
@@ -228,7 +239,36 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_VIOLATION);
         assert_eq!(env.data["hits"], 1, "{:?}", env.data);
         assert_eq!(env.data["details"][0]["field"], "source");
+        assert_eq!(env.data["details"][0]["id"], "Q1");
+        assert_eq!(env.data["details"][0]["hash"], json!(f1_hash));
+        assert_eq!(env.data["details"][0]["norm_hash"], json!(sha16("dasein")));
+        assert_ne!(env.data["details"][0]["hash"], env.data["details"][0]["norm_hash"]);
         // 非 Q 层不参与
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn hit_hash_keeps_f1_canonical_and_adds_norm_hash() {
+        let root = unique("hashes");
+        let raw = "*Veritas est adaequatio rei et intellectus*.";
+        let f1_hash = sha16(raw);
+        tbx_fixture(&root, "此在", raw);
+        write(
+            &root,
+            "baseline/citations/citations.json",
+            &json!({"citations": [
+                {"id": "Q1", "q_layer": true, "quote": raw, "hash": f1_hash}
+            ]})
+            .to_string(),
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["hits"], 1, "{:?}", env.data);
+        let detail = &env.data["details"][0];
+        let norm_hash = sha16(&norm(raw));
+        assert_eq!(detail["hash"], json!(f1_hash));
+        assert_eq!(detail["norm_hash"], json!(norm_hash), "norm_hash 应取归一化文本");
+        assert_ne!(detail["hash"], detail["norm_hash"]);
         fs::remove_dir_all(&root).expect("cleanup");
     }
 }

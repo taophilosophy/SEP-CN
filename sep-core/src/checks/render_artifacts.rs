@@ -26,12 +26,23 @@ fn text_of(path: &Path) -> String {
     crate::html_entities::unescape(&t)
 }
 
-fn walk_html(dir: &Path, out: &mut Vec<PathBuf>) {
+fn is_excluded(rel: &str, excludes: &[String]) -> bool {
+    excludes.iter().any(|ex| {
+        let ex = ex.trim_matches('/');
+        !ex.is_empty() && (rel == ex || rel.starts_with(&format!("{ex}/")))
+    })
+}
+
+fn walk_html(dir: &Path, dist: &Path, excludes: &[String], out: &mut Vec<PathBuf>) {
     let Ok(rd) = std::fs::read_dir(dir) else { return };
     for e in rd.filter_map(|x| x.ok()) {
         let p = e.path();
+        let rel = p.strip_prefix(dist).unwrap_or(&p).to_string_lossy().replace('\\', "/");
+        if is_excluded(&rel, excludes) {
+            continue;
+        }
         if p.is_dir() {
-            walk_html(&p, out);
+            walk_html(&p, dist, excludes, out);
         } else if p.extension().is_some_and(|x| x == "html") {
             out.push(p);
         }
@@ -39,10 +50,15 @@ fn walk_html(dir: &Path, out: &mut Vec<PathBuf>) {
 }
 
 /// 扫描 dist 目录；返回 (summary, 是否有残留)。
+#[cfg(test)]
 pub fn scan(root: &Path, dir: Option<&str>) -> (Value, bool) {
+    scan_with_excludes(root, dir, &[])
+}
+
+pub fn scan_with_excludes(root: &Path, dir: Option<&str>, excludes: &[String]) -> (Value, bool) {
     let dist = dir.map_or_else(|| root.join(".vitepress").join("dist"), |d| root.join(d));
     let mut files = Vec::new();
-    walk_html(&dist, &mut files);
+    walk_html(&dist, &dist, excludes, &mut files);
     files.sort();
     let mut by_kind: std::collections::BTreeMap<&str, Vec<(String, usize)>> = std::collections::BTreeMap::new();
     for p in &files {
@@ -106,6 +122,33 @@ mod tests {
         let (v, has) = scan(&dir, Some(dir.to_str().unwrap()));
         assert!(has);
         assert_eq!(v["pages"], 1);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn excludes_language_dirs_but_keeps_root_pages() {
+        let dir = std::env::temp_dir().join(format!(
+            "sep-render-root-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map_or(0, |d| d.as_nanos())
+        ));
+        std::fs::create_dir_all(dir.join("en")).unwrap();
+        std::fs::create_dir_all(dir.join("zh")).unwrap();
+        std::fs::create_dir_all(dir.join("a")).unwrap();
+        std::fs::write(dir.join("index.html"), "<p>root **残留**</p>").unwrap();
+        std::fs::write(dir.join("a/ok.html"), "<p>ok</p>").unwrap();
+        std::fs::write(dir.join("en/x.html"), "<p>[^en]</p>").unwrap();
+        std::fs::write(dir.join("zh/x.html"), "<p>](zh)</p>").unwrap();
+        let excludes = vec!["en".to_string(), "zh".to_string()];
+        let (v, has) = scan_with_excludes(&dir, Some(dir.to_str().unwrap()), &excludes);
+        assert!(has);
+        assert_eq!(v["pages"], 2, "{v}");
+        assert_eq!(v["pages_with_artifacts"], 1);
+        assert!(v["kinds"].get("literal**").is_some(), "{v}");
+        assert!(v["kinds"].get("raw[^").is_none(), "{v}");
+        assert!(v["kinds"].get("md-link](").is_none(), "{v}");
         let _ = std::fs::remove_dir_all(&dir);
     }
 }

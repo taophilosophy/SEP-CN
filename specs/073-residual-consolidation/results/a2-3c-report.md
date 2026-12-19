@@ -1,5 +1,7 @@
 # A2.3c HTML 纯度修复（反斜杠转义）报告（2026-12-13）
 
+> **历史快照（2026-12-13）**：本报告主体为 2026-12-13 修复记录，旧数字（113→0、189／43 件、notes 残留 62 条／27 件等）保持当时口径；2026-12-19 复核与整改见文末“2026-12-19 复核整改”节。
+
 - 任务：073-A2.3c。用户 2026-12-13 裁定：弃行内代码方案，改**反斜杠转义**。
 - 结论：**完成**。113 处→0；真实 markdownlint 全库 0 issue；顺带修复 2 处重生成回归与 3 类判据分叉。
 
@@ -116,3 +118,21 @@
 ### 9.4 25 件差异评估（若重生成会带入的既有修正）
 
 前置门逐件比较：4 件完全一致、25 件有差异，类别为 notes 引用化、列表全 `1.`、被引锚点补全（`../f/frege.md#AnaStaNum`）、引用标记补齐（`[^dawkins-1976]`）、孤立希腊字母转文字（`$\varphi$`→`*φ*`）、特殊表格转 md 表（`ibn-sina-logic`），另有段落换行等未归一残留。**结论：不局部重生成**，与 9.3 同因。
+
+## 2026-12-19 复核整改
+
+- **历史口径**：§7 的 189／189、43 件与 §9 的 notes 残留 62 条／27 件均为 2026-12-13 快照，旧文不改写；本节为 2026-12-19 复核结论。
+- **全 en 单反斜杠转义**：`\<` **197**／`\>` **197**，覆盖 **47 件**（2026-12-18 实测；配对差 0；旧 189／43 为 12-13 快照，增量来自 12-14～12-18 重生成件）。`results/a2-3c-patch-audit-esc.tsv` 仍为 189 条历史快照（190 行含表头），当前无现成 Rust 重生成工具，不手改、不伪造 TSV；当前 197 可按下方 `rg` 与全库审计记录复算：
+
+  ```sh
+  rg --pcre2 -o -g '*.md' '(?<!\\)\\<' en | wc -l   # 197
+  rg --pcre2 -o -g '*.md' '(?<!\\)\\>' en | wc -l   # 197
+  rg --pcre2 -l -g '*.md' '(?<!\\)\\<' en | wc -l   # 47
+  ```
+
+- **notes.html 残留**：HEAD 基线（SEP notes 口径）**19 处／9 件** = 13 处旧相对链接（4 件：cognitive-disability／logic-normative／mathphil-indis／possibilism-actualism）＋ 6 处 SEP 绝对外链（6 件：argument.supplement／inheritance-systems／numenius／possibilism-actualism／possibilism-actualism.lewis／secession；possibilism-actualism 两属，去重后 9 件）。
+  - **13 处旧相对链接已由转换器修复重生成**（2026-12-19 工作树 A2.5c 重生成派生的 en）；当前工作树相对 `notes.html` 残留 **0**。
+  - **剩余外部绝对链接 6 处**（SEP 站内跨条目／同条绝对 URL，按绝对外链保留；另有第三方站点 fitelson.org／web.mit.edu 的 `notes.html` 5 处不在本口径）。
+  - **转换器修复**（`sep-core/src/yuanwen/` 层，未手改 en）：① **归档 URL 按 ADR-0128 本地化并丢弃旧 fragment**：`/archives/<edition>/entries/<slug>/` 本地目标存在时本地化到当前词条、缺失时按引用标题决定改指或回退纯文字（`archived_entry_slug`）；本地化时不携带归档 fragment，防归档锚点变当前页死锚；② **notes 任意子锚点映射**：`notes.rs::anchor_footnote_map` 把 `notes.html` 内任意 `id`／`name` 锚点归到所在 `<div id="note-N">`（如 `alternate`→note-2、`note24figa`→note-24；旧式无 div 按文档序落到后随 `note-N`），避免生成不存在的 `#fn-note-*`；③ **嵌套方括号脚注链接**：`fix_crossrefs` 的 notes 链接正则允许一层嵌套方括号（如 `[<sup>[3]</sup>](notes.html#note-3)`），转脚注引用或子锚点映射时不再漏匹配。
+- **壳站 linkcheck／G29 现状**（只读复核壳仓工作树与 run 记录，未改壳仓）：12-16 schedule run `49855217287` 成功——zh（默认语言）**0 残留**、en 镜像 **129 页**有残留仅报告（`pages_with_artifacts=129`）；12-16 23:59 起连续 **6 次** schedule 运行失败（`49936973745`／`49986278194`／`50057958873`／`50167801348`／`50230572802`／`50296656380`），失败步为 build 的 `sep-site-tools linkcheck public`：`pages=7392 links=869040 broken=36 ignored=3`，A1 修复中（壳仓 builder 工作树补 TeX／References 宽松标题键与块锚继承；`tools/linkcheck-ignore.txt` 增补 25 条上游死锚逐条留证 `results/linkcheck-ignore-audit-2026-12-19.tsv`，待提交与运行验证）。
+- **G29 根目录扫描（2026-12-19 修复）**：壳仓 `deploy.yml` 中文硬门改为对 `public` 根一次扫描 `check render-artifacts --dir "$GITHUB_WORKSPACE/public" --exclude en --exclude zh`（覆盖根级 `index.html`、`404.html` 与各字母目录，此前逐目录循环漏根级页）；en 镜像仍 `continue-on-error: true` 仅报告。主仓 `rules/05/site.md` 已同步该两步口径（当前工作树改动，待统一提交）。

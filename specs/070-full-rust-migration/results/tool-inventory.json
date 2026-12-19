@@ -1,13 +1,13 @@
 {
  "schema": "sep-cn-tool-inventory/1",
- "generated": "2026-12-17",
+ "generated": "2026-12-19",
  "source": "git ls-files 'tools/*.py'",
  "counts": {
   "total": 0,
   "nontest": 0,
   "golden": 0,
   "tests": 0,
-  "deleted": 197,
+  "deleted": 205,
   "rust": {
    "ported": 0,
    "partial": 0,
@@ -35,6 +35,18 @@
    "state": "deleted",
    "deleted_commit": "2442fe7e6",
    "deleted_date": "2026-12-17"
+  },
+  {
+   "path": "tools/_assemble_cordemoy.py",
+   "purpose": "早期一次性装配脚本：从 `tasks/c/cordemoy.ledger.yaml` 抽取 step2 组装 `c/cordemoy.md`（用完即删）。",
+   "chain": "ops",
+   "batch": "T038",
+   "rust": "retire",
+   "deps": [],
+   "notes": "一次性装配脚本（2026-11-03 入，2026-11-15 随 6bc9af59c 清退回本地）；A0.0b 历史路径补登",
+   "state": "deleted",
+   "deleted_commit": "6bc9af59c",
+   "deleted_date": "2026-11-15"
   },
   {
    "path": "tools/axis_lib.py",
@@ -152,6 +164,18 @@
    "rust": "ported",
    "deps": [],
    "notes": "sep check catalog",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
+  },
+  {
+   "path": "tools/check_citation_overlap.py",
+   "purpose": "citation-overlap 门禁（Python 过渡实现，073-F3）：Q 层引文与 TBX 条目 key／source 归一化后完全相等即双登记，0 命中退出 0。",
+   "chain": "check",
+   "batch": "T035",
+   "rust": "ported",
+   "deps": [],
+   "notes": "台账外补登（2026-12-11 A0.0 删除，随 c22cbcc01）；Rust 主实现 `sep check citation-overlap`（checks/citation_overlap.rs）；A0.0 对拍 q_layer 75／hits 0／details 0 同，TBX 计数口径差登记",
    "state": "deleted",
    "deleted_commit": "c22cbcc01",
    "deleted_date": "2026-12-11"
@@ -471,6 +495,18 @@
    "deleted_date": "2026-12-05"
   },
   {
+   "path": "tools/check_term_anchor.py",
+   "purpose": "锚点零命中率门禁（073-A1.9 临时 Python 入口）：读 anchor-none.tsv 零命中行与 terms.tbx 条目总数，超阈值（默认 2.0%）即红。",
+   "chain": "check",
+   "batch": "T035",
+   "rust": "ported",
+   "deps": [],
+   "notes": "台账外补登（2026-12-11 A0.0 删除，随 c22cbcc01）；Rust 主实现 `sep check term-anchor`（checks/term_anchor.rs）；A0.0 对拍 total 10,030／zero_hit 76／threshold 2.0／ok true 同，rate 精度与字段名差异登记",
+   "state": "deleted",
+   "deleted_commit": "c22cbcc01",
+   "deleted_date": "2026-12-11"
+  },
+  {
    "path": "tools/check_term_concepts.py",
    "purpose": "术语概念层校验（ADR-0084 D5=B）：新登记术语必须同时有概念行。",
    "chain": "term",
@@ -603,6 +639,18 @@
    "deleted_date": "2026-12-16"
   },
   {
+   "path": "tools/deploy_bump.py",
+   "purpose": "把站点壳仓 docs 指针前移到本仓最新提交并推送（推送即部署，ADR-0064 试行）。",
+   "chain": "ops",
+   "batch": "T038",
+   "rust": "retire",
+   "deps": [],
+   "notes": "deploy 指针前移；retire（2026-11-17 ADR-0064 终局裁定撤 push 触发、恢复壳仓拉取制两入口），2026-11-17 随 862669de1 删；A0.0b 历史路径补登",
+   "state": "deleted",
+   "deleted_commit": "862669de1",
+   "deleted_date": "2026-11-17"
+  },
+  {
    "path": "tools/detect_updates.py",
    "purpose": "上游变更检测（specs/001 T020-21 契约实现）：What's New ＋ 版次核对 → 待办队列。",
    "chain": "1.3",
@@ -675,6 +723,18 @@
    "deleted_date": "2026-12-15"
   },
   {
+   "path": "tools/epoch_lib.py",
+   "purpose": "进度纪元库（ADR-0081）：全库置空后按 rules/epoch.json 过滤本纪元及之后的事件。",
+   "chain": "shared",
+   "batch": "T039",
+   "rust": "retire",
+   "deps": [],
+   "notes": "纪元机制；retire（2026-11-25 ADR-0082 撤除纪元机制，同日 12407aff1 删）；A0.0b 历史路径补登",
+   "state": "deleted",
+   "deleted_commit": "12407aff1",
+   "deleted_date": "2026-11-25"
+  },
+  {
    "path": "tools/extract_text.py",
    "purpose": "原始 HTML → 带节号块序列文本（零信任 II：同输入必得同输出，可复算复核）。",
    "chain": "1.2",
@@ -745,6 +805,18 @@
    "state": "deleted",
    "deleted_commit": "6fc1fdfc0",
    "deleted_date": "2026-12-16"
+  },
+  {
+   "path": "tools/fix_emphasis_spacing.py",
+   "purpose": "强调星内空格批量修正（2026-10-31，ADR-0019 配套）：按体例改星内空格，写回前跑 git diff 结构审计。",
+   "chain": "ops",
+   "batch": "T038",
+   "rust": "retire",
+   "deps": [],
+   "notes": "早期一次性批量修正脚本（2026-10-31 入，2026-11-15 随 6bc9af59c 清退回本地）；A0.0b 历史路径补登",
+   "state": "deleted",
+   "deleted_commit": "6bc9af59c",
+   "deleted_date": "2026-11-15"
   },
   {
    "path": "tools/gen_en_summary.py",
@@ -1699,6 +1771,20 @@
    "deleted_date": "2026-12-16"
   },
   {
+   "path": "tools/tests/test_deploy_bump.py",
+   "purpose": "deploy_bump.py 单测：临时双仓＋gitlink 验证指针前移、幂等、dry-run 与脏区／未推送拒绝。",
+   "chain": "test",
+   "batch": "T040",
+   "rust": "retire",
+   "deps": [
+    "deploy_bump"
+   ],
+   "notes": "deploy_bump 单测（ADR-0064 时 7 例），随工具 2026-11-17 退役删除（862669de1）；A0.0b 历史路径补登",
+   "state": "deleted",
+   "deleted_commit": "862669de1",
+   "deleted_date": "2026-11-17"
+  },
+  {
    "path": "tools/tests/test_divergence.py",
    "purpose": "单元测试：tests/test_divergence.py",
    "chain": "test",
@@ -2015,6 +2101,20 @@
    "state": "deleted",
    "deleted_commit": "47e4606f1",
    "deleted_date": "2026-12-15"
+  },
+  {
+   "path": "tools/tests/test_reassemble.py",
+   "purpose": "reassemble 单测（specs/053 B3.1）：书目区嵌套 References 标题再生与固定注不搬运。",
+   "chain": "test",
+   "batch": "T040",
+   "rust": "ported",
+   "deps": [
+    "reassemble"
+   ],
+   "notes": "T056 阶段D：B3 装配切 sep assemble，Rust assembly::reassemble parity 测试覆盖，2026-12-04 随 604eb0a58 删；A0.0b 历史路径补登",
+   "state": "deleted",
+   "deleted_commit": "604eb0a58",
+   "deleted_date": "2026-12-04"
   },
   {
    "path": "tools/tests/test_rebuild_catalog.py",
@@ -2420,6 +2520,6 @@
   "task": "073-A0.0b",
   "source": "git ls-files 'tools/*.py'",
   "tracked": 0,
-  "deleted_entries": 197
+  "deleted_entries": 205
  }
 }

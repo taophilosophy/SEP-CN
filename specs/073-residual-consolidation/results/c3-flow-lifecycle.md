@@ -80,3 +80,43 @@ sep --root <tmp> termbase merge --from "Ajari" --to "AI art" --date 2026-12-05 -
 
 - 本卡只提供工具，不代替 D2／D3／D6 的并键与别名裁定；生产库的撤回／并键须逐条有内容裁定与证据。
 - `withdraw` 目前逐键操作；批量核销清单可由调用方循环或后续扩 `--keys-file`，本卡不预造需求。
+
+## 7 复核整改（2026-12-19）
+
+本节为经用户批准的 C3 复核整改记录，追加于既有报告之后；§1–§6 历史内容不改写。
+
+### 7.1 并键别名语义统一
+
+- `sep-core/src/termbase/write.rs` 的 `merge` 现以 **`from` 键本身＋`from.alias` 按 `；` 拆分的全部别名** 为候选别名；每项去空白、过滤空项，并对候选去重（保留首次出现顺序）。
+- 候选与 `to.alias` 按 `；` 拆分的现有别名（同样去空白、过滤空项、去重后比较）逐项比对；只有 `to.alias` 中尚不存在的项才以 `；` 追加，`to.alias` 原有字符串原样保留在前。
+- 覆盖两种情形：`from` 无 alias 时 `from` 键本身成为别名；`from.alias` 非空时 `from` 键与全部别名都参与合并。示例：`from` 键 `此在`、`from.alias` 为 `甲；乙`，`to.alias` 为 `甲` → 合并后 `to.alias` 为 `甲；此在；乙`，实际新增数组为 `["此在","乙"]`（`甲` 记入 `skipped_aliases`／审计 `skippedAliases`）。
+- 辅助函数：`split_aliases`（拆分去空白去重）、`merge_candidates`（候选构造）、`plan_aliases`（对照现有别名得出实际新增与跳过）、`append_aliases`（以 `；` 追加且不改写既有别名串）。
+- 返回与审计：`alias_added` 与审计 `aliasAdded` 改为**实际新增数组**（`Vec<String>`）；dry-run 走同一计算并返回相同的 `alias_added`／`skipped_aliases`，但不写 TBX 与审计。输出新增 `skipped_aliases` 字段，审计新行新增 `skippedAliases` 字段；既有字段语义不变（`former_id`、`check`、`audit` 等保持原义，成功信封保留 `audit_error: null`／`audit_errors: []` 的既有形状）。
+
+### 7.2 审计写入 fail-closed
+
+- `audit_append` 返回 `Err` 时不再返回 success 信封。`audit_failure()` 统一返回 `EXIT_DATA_ERROR`（退出码 3，`ok=false`）的错误信封，诊断码 `E_AUDIT`，错误信息为“审计日志写入失败（TBX 已落盘，需修复审计）：{原始错误}”；信封 `data` 带 `tbx_written: true`、原始错误（`merge` 的 `audit_error`／`withdraw` 的 `audit_errors` 数组）及计算结果（`alias_added`、`former_id`、`check`、`audit` 等），不丢失错误上下文。
+- `merge` 在 `save`＋`check_after` 成功后追加审计；追加失败即返回上述非零错误。
+- `withdraw` 尽量继续尝试其余键的审计写入并收集全部错误；只要存在任一错误即返回上述非零错误（`audit_errors` 为全部错误数组）。`changed` 中无键或全部键已 `deprecated` 时不写审计，仍按成功返回。
+- 采用最小稳妥做法：未在写 TBX 前预检审计路径可写，也不自动回滚 TBX；失败时以非零错误显式说明“TBX 已落盘，需修复审计”，由操作者补齐审计行或按审计修复流程处理。行为不是“静默成功”。
+
+### 7.3 审计历史两代格式
+
+- `baseline/termbase/audit.jsonl` 历史行不改写。已存在两代 `aliasAdded`：2026-12-05 最初两行 `merge` 为字符串（如 `"aliasAdded":"Sittlichkeit"`、`"aliasAdded":"Mīmāṃsā"`）；2026-12-05 复核整改后至 2026-12-10 的行已为数组（如 `"aliasAdded":["Critical Theory"]`）。2026-12-19 起新写入的 `merge` 行 `aliasAdded` 恒为实际新增数组（即使为空也写 `[]`），并新增 `skippedAliases` 数组。
+- `sep-core` 无 `audit.jsonl` 读侧；本仓 `specs/073-residual-consolidation/bin/d_review.py` 仅读取 `action`／`from`／`to`／`formerId` 并忽略 `aliasAdded`，故无需代码兼容层。若后续新增审计分析读取 `aliasAdded`，须同时接受字符串与数组两代格式。`withdraw` 审计行（`key`、`status`、`date`、`reason`、`actor`）未改。
+
+### 7.4 测试变化
+
+- 更新 `merge_moves_former_id_and_removes_row`：校验 `alias` 精确为 `此在`、返回 `alias_added` 为 `["此在"]`、审计 `aliasAdded` 为数组。
+- 更新 `merge_dedupes_multi_alias`：按新语义期望 `to.alias` 为 `甲；此在；乙`，返回 `alias_added=["此在","乙"]`、`skipped_aliases=["甲"]`，审计 `aliasAdded=["此在","乙"]`、`skippedAliases=["甲"]`。
+- 新增 `merge_adds_from_key_to_alias_without_alias`：`from` 无 alias、`to.alias=甲` → 追加 `此在`，返回与审计均为 `["此在"]`。
+- 新增 `merge_candidates_filter_empty_and_dedupe_in_order`：直接校验辅助函数的空项过滤、去重保序与追加逻辑（不依赖文件系统与平台）。
+- 更新 `merge_dry_run_leaves_tbx_and_audit_untouched`：dry-run 下 `alias_added`／`skipped_aliases` 与实际计算一致，TBX 字节不变、无审计文件。
+- 新增 `merge_audit_failure_returns_error_with_tbx_written` 与 `withdraw_audit_failure_returns_error_with_tbx_written`：把 `baseline/termbase/audit.jsonl` 预建为目录（跨平台稳定的不可追加路径），断言退出码 `EXIT_DATA_ERROR`、诊断含 `E_AUDIT` 与“TBX 已落盘”、`data.tbx_written=true`，并核对 TBX 实际已变更（`merge` 删 from 行／`withdraw` 置 `deprecated`）。Windows 与其他平台在目录作为目标时打开均失败，无须平台分支，故未退化为仅测辅助函数。
+- 既有 `withdraw`／`merge` 其他用例（缺键全拒、自并拒绝、审计内容等）经静态复核签名与断言与新行为一致。**本轮按要求未执行 `cargo` 与 `sep.exe`**（主代理并行转换中），上述测试待主代理统一执行 `cargo test -p sep-core --locked termbase::write`、`cargo test -p sep-core --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code` 与格式检查后确认。
+
+### 7.5 影响与不重写既有 TBX
+
+- 本次仅改 `merge`／`withdraw` 的写回语义与审计错误处理，不改 TBX profile、字段、序列化顺序、锁与校验逻辑；现有 `terms.tbx`／`persons.tbx`／`quotations.tbx` 无需因语义改动重写或迁移。
+- 既有已并入条目的 `alias`／`formerId` 保持有效；历史上已完成的并键不追溯更改（如需补全某条别名，按正常 `termbase set` 或后续并键流程处理）。
+- 历史审计行保持原样且仍是合法 JSON；新旧 `aliasAdded` 类型差异仅影响未来可能的审计统计脚本，已在 §7.3 注明兼容要求。
