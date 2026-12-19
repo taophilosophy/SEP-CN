@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 55）
+# 073 任务清单（勾选摘要，rev 56）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -13,6 +13,7 @@
 > 2026-12-19 当前计数（rev 53）：合计 **119** 单元——已完成 **65**、剩余 **54**；分组见文末“计数”表与 rev 53 记录（A 42／43＋单列 4／4，B 4／5，C 3／3，D 5／7，E 0／5，F 2／3，G 1／2，H 3／4，I 1／35，Z 0／8）。
 > 2026-12-19 rev 54（B3 收口）：T048 本地 optional parity＋T050 真实 CI 红→绿演练＋T091 现行表复跑完成；B 组 5／0，合计 **119** 单元——已完成 **66**、剩余 **53**（剩余＝A4.3 1＋D5／D7 2＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 5／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/b-group-audit-2026-12-19.md` §7、`069 results/m7/wp05.md`、`069 results/m8/t091-rng-report.md`。
 > 2026-12-20 rev 55（D5／D7 收口）：D5 解析器修“删亦作”否定语境，现行 **289** 形 0 未判（豁免 166／处置 105／既有 12／改定 2／误报 4）；D1 49、D6 334、D3 27 判例与现行 25 组；`d7_closure` 常数 49／289／334，现行三清单 0 未判。D 组 7／7，合计 **119** 单元——已完成 **68**、剩余 **51**（剩余＝A4.3 1＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 7／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/d-group-audit-2026-12-19.md` §3、`results/d5-report.md` §6、`results/w3-summary.md`。
+> 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，`to_verify` 清零；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=faef6af02b7c4559`，镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
@@ -105,7 +106,7 @@
 
 ## F 非英文引文（3）
 
-- [ ] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）——**部分完成（2026-12-19 复核整改）**：正本 316＝314 历史＋2 waived 新；Q 层 75；B3 23 条 `editorial` 待核，F1-B3 未闭合（见 `results/f-group-audit-2026-12-19.md`）
+- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）——**完成（2026-12-20 B3 收口）**：正本 316＝314 历史＋2 waived 新；Q 层 75 全 pass；24 条原 editorial 逐条核、`to_verify` 清零（22 保留本库转译、2 改 published、2 译文修订）；镜像 `ledger_sha=faef6af02b7c4559`，`sep audit citations check` 绿；证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7
 - [x] F2 T057 Q-T 层 ≤200（DC-1=A：ADR-0118／profile v2／`quotations.tbx` 入册 1；`results/f2-report.md`）——**2026-12-19 复核**：文档数据勘误（候选表 48 行＝36 `q_layer`＋12 `pool:italic`；入册 1 条、留候 2 条；ADR-0118 追加勘误注记）；见 `results/f-group-audit-2026-12-19.md`
 - [x] F3 T058 交叠检查＋`citation-overlap` 门（第 27 门；绿 0／红 1；`results/f3-report.md`）——**2026-12-19 复核**：`hash` 改取 F1 canonical＋新增 `norm_hash`；历史报告加 2026-12-06 快照横幅；`tbx_entries=14966`／`q_layer=75`／`hits=0`；见 `results/f-group-audit-2026-12-19.md`
 
@@ -188,12 +189,12 @@
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
 | E | 5 | 0 | 5 |
-| F | 3 | 2 | 1 |
+| F | 3 | 3 | 0 |
 | G | 2 | 1 | 1 |
 | H | 4 | 3 | 1 |
 | I | 35 | 1 | 34 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 68 | 51 |
+| 合计 | 119 | 69 | 50 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 

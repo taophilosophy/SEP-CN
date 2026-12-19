@@ -1,6 +1,6 @@
 # q1 引文台账（060 只读镜像）
 
-> 自动生成，勿手改。正本：`baseline/citations/citations.json`（SHA-256 前 16：`b73601bbee28cf8a`）。生成器：`sep audit citations mirror`。
+> 自动生成，勿手改。正本：`baseline/citations/citations.json`（SHA-256 前 16：`faef6af02b7c4559`）。生成器：`sep audit citations mirror`。
 > 口径：071-T056／q1-cite；扫描复刻 2026-11-25 07:17 前 `nonlatin_scan.py` 的判定（每个提示词去重计 1 次），314 条基线可复现。
 
 ## 汇总
@@ -137,7 +137,7 @@
 | c-goedel.documents-001 | german | na | — | waived | en/g/goedel.documents.md#L9 | Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes, |
 | c-goedel-001 | german | na | — | waived | en/g/goedel.md#L31 | Über eine bisher noch nicht benützte Erweiterung des finiten Standpunktes, |
 | c-gomez-pereira-001 | latin | present | sep-inline | pass | en/g/gomez-pereira.md#L77 | *nosco me aliquid noscere, et quicquid noscit est, ergo ego sum* |
-| c-grice-001 | german | present | editorial | pass | en/g/grice.md#L81 | Kennst du das Land, wo die Zitronen blühen |
+| c-grice-001 | german | present | published | pass | en/g/grice.md#L81 | Kennst du das Land, wo die Zitronen blühen |
 | c-hamann-001 | french | na | sep-inline | waived | en/h/hamann.md#L33 | The French have a saying: *Le stile c’est l’homme meme* (‘The style is the ma… |
 | c-heaven-hell-001 | german | na | sep-inline | waived | en/h/heaven-hell.md#L65 | was condemned in its apostate head by a divine judgment so just that even if … |
 | c-heidegger-aesthetics-001 | french | na | — | waived | en/h/heidegger-aesthetics.md#L293 | This is not a pipe [*Ceci n’est pas une pipe*] |
@@ -256,7 +256,7 @@
 | c-occasionalism-002 | latin | na | — | waived | en/o/occasionalism.md#L49 | it is impossible to bring about something when one does not know how it is br… |
 | c-occasionalism-003 | french | na | — | waived | en/o/occasionalism.md#L183 | [a] true cause *as I understand it* [*c’est ainsi que je l’etends*] is one su… |
 | c-olivi-001 | latin | na | — | waived | en/o/olivi.md#L77 | personhood is the same as per se existence, governing, free, and reflexively … |
-| c-personalism-001 | latin | present | editorial | pass | en/p/personalism.md#L33 | persona est naturae rationalis individua substantia. |
+| c-personalism-001 | latin | present | published | pass | en/p/personalism.md#L33 | persona est naturae rationalis individua substantia. |
 | c-phil-multimodallogic-001 | greek | na | — | waived | en/p/phil-multimodallogic.md#L162 | if *φ* holds, then do *α*, and otherwise do *β* |
 | c-pm-notation-001 | greek | na | — | waived | en/p/pm-notation.md#L609 | Thus   means, roughly speaking, that   goes on longer than  , just as   means… |
 | c-postmodernism-001 | latin | na | — | waived | en/p/postmodernism.md#L91 | There cannot be a science of difference itself in its operation, as it is imp… |

@@ -105,3 +105,11 @@ sep check --all
 - `cargo test --lib` 1200 例绿（含 citations_ledger／citation_overlap 新增测试）；`sep audit citations build` 默认返回 exit 3 并列出 2 个新 ID、未写盘；`--admit` 得 316 条、`refreshed=283`；两条候选 B0 定性为 `english/waived`（art-ethical-value）与 `book/waived`（japanese-confucian）；`c-hermann-lotze-002` 改 `editorial`／`to_verify`，`c-brentano-001`／`c-henry-ghent-007` notes 标注非严格逐字；`f1-disposition.tsv:155` 改为 `q/french`。
 - `sep audit citations mirror` 重建 060 镜像（`ledger_sha=b73601bbee28cf8a`、316 条）；`sep audit citations check` → `OK：正本 316 条，镜像与 SHA 一致`；`sep check citation-overlap` 仍 `q_layer=75` / `hits=0`。
 - **仍留项**：B3 23 条 editorial `to_verify` 逐条核实；F1 保持“部分完成”；F2 文档小勘误（候选 36＋12、key 4 词、order 注记）随 `cfbede400` 入库；F3 hash 字段与 `norm_hash` 已落地并测过。
+
+## 7 2026-12-20 F1 B3 收口
+
+- **24 条原 `editorial` 逐条核**（B1 23 条＋2026-12-19 新增 `c-hermann-lotze-002`）：原文均为 `original_status=present`，核对 SEP 英文原文并复核英译；`to_verify` 清零。
+- **2 条改采通行英译**（`english_source=published`）：`c-grice-001` Goethe → Thomas Carlyle 1824（`Know’st thou the land where the lemon-trees bloom?`）；`c-personalism-001` Boethius → Stewart & Rand Loeb 1918（`the individual substance of a rational nature.`）。
+- **2 条译文修订**（仍 `editorial`）：`c-francis-marchia.primum-001`（there is such power in the ideas…）、`c-richard-sophister-001`（being of relation / being which is the operation of a being）。
+- **现行分布**：Q 层 75 条全 pass＝sep-inline 41、sep-paraphrase 8、published 4、editorial 22；`verifiable` 未给原文 0、`unavailable` 0；镜像 `ledger_sha=faef6af02b7c4559`（316 条），`sep audit citations check` 绿。
+- **状态**：F1 完成（B1–B3 闭环）；F 组 3／3，合计 69／119、剩余 50。历史记录保留。

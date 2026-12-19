@@ -71,3 +71,13 @@
 - **build 安全（fail-closed）**：Rust `sep audit citations build` 默认拒绝扫描中出现但正本不存在的新 ID：非零报错、列出新增 id、不写盘；只有新增 `--admit` 才把新条目以 `disposition=pending`、`q_layer=false`、`verdict=fail` 写入（初始条目已补 schema 全部 20 必填字段，并写齐 `note`／`batch`／`suspect`／`source_file`／`len`／`words`）。已有条目刷新自动字段（`loc`／`anchor`／`hash`／`quote`／`len`／`words`／`form`）及结构定位字段；`quote_lang`／`origin_lang` 已有非空值保留（仅新条目或空值补填）；人工字段被保留不计漂移，hash 变化计入 `drifted`，实际自动更新计入 `refreshed`。
 - **schema 与校验**：`schema.json` 的 `disposition` 补 `pending`；`validate_ledger` 按 schema 20 个必填字段、类型／枚举、id 唯一、hash 复算、count、`q_layer` 与 `disposition` 一致性校验；`pending` 必使 `check` 返回问题（非 ok），避免未裁定候选假绿。生成器／校验单测已补（未在本轮运行，待主代理 `cargo test` 验证）。
 - **待主代理数据步骤**：按 `f-group-audit-2026-12-19.md` §3 执行：先验证默认 `build` 拒绝并列出 2 个新 ID；用 `--admit` 写入 pending 与 283 条 anchor 刷新；完成 2 条候选 B0 定性、第 155 行 TSV、3 条摘录异常与 B3 23 条 editorial 核验；运行 `sep audit citations mirror` 与 `sep audit citations check`（pending 未清前 check 预期报问题，不得假绿）。
+
+## 7 2026-12-20 F1 B3 收口
+
+- **逐条核**：24 条原 `editorial`（23 条 B1＋2026-12-19 新增 `c-hermann-lotze-002`）全部核对原文（`original_status=present`，引文见 SEP 英文原文）并复核本库英译；`to_verify` 清零；`reviewer` 保留 `b0-machine`，逐条在 `note` 记账。
+- **改采通行英译 2 条**（`english_source: editorial → published`）：
+  - `c-grice-001`（Goethe）：`Know’st thou the land where the lemon-trees bloom?`（Thomas Carlyle 1824 英译，Wikisource《Mignon》）；
+  - `c-personalism-001`（Boethius）：`the individual substance of a rational nature.`（H. F. Stewart & E. K. Rand, Loeb 1918, Contra Eutychen III）。
+- **译文修订 2 条**（仍 `editorial`）：`c-francis-marchia.primum-001` 改为 `there is such power in the ideas that no one can be wise without them.`；`c-richard-sophister-001` 改为 `being of relation / being which is the operation of a being`。
+- **现行分布**：Q 层 75 条（pass 75／fail 0）＝sep-inline 41、sep-paraphrase 8、published 4、editorial 22；`verifiable` 未给原文＝0、`unavailable`＝0；`sep audit citations mirror` 重建（`ledger_sha=faef6af02b7c4559`，316 条）、`sep audit citations check` 绿（`OK：正本 316 条，镜像与 SHA 一致`）。
+- **计数**：F1 完成（B1–B3 闭环）；F 组 3／3，合计 69／119、剩余 50（A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。

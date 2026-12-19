@@ -32,6 +32,7 @@
 ### Changed
 
 - 073-Z4 D5／D7 现行复算（2026-12-20）：`d5_variants.py` 跳过依据列“删亦作”历史注记（13 个误报形退出），D5 现行 289 形 0 未判；D1 49／D6 334／D3 27 判例（现行 25 组）刷新，`d7_closure` 常数同步 49／289／334。
+- 073-F1 B3 收口（2026-12-20）：24 条 `editorial` 引文逐条核，`to_verify` 清零；`c-grice-001`（Carlyle 1824）与 `c-personalism-001`（Boethius Loeb 1918）改 `published`，另修订 2 条英译；Q 层 75 分布 41／8／4／22，镜像与 check 绿。
 - `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
 - `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
 - 升级 Cargo 锁文件中的补丁级依赖 25 项（tokio 1.54.2、rustls 0.23.49 等），并复跑测试／clippy／deny／门禁。
