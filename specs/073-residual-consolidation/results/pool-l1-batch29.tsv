@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Children’s Rights	phrase	23	11	2	B_check	term_shape	A_direct	儿童权利
+Chinese history	phrase	23	15	2	B_check	term_shape	C_deferred	
+Classic utilitarianism	phrase	23	2	2	B_check	term_shape	R_registered	
+Clifford’s Rule	phrase	23	1	2	B_check	term_shape	A_direct	克利福德准则
+Condition requires	phrase	23	18	2	B_check	term_shape	C_deferred	
+Condorcet’s jury	phrase	23	9	2	B_check	term_shape	C_deferred	
+Conservativism	ism	23	14	1	B_check	term_shape	A_direct	保守主义
+Continental feminists	phrase	23	4	2	B_check	term_shape	C_deferred	
+DRN book	phrase	23	2	2	B_check	term_shape	C_deferred	
+Default interpretations	phrase	23	2	2	B_check	term_shape	C_deferred	
+Descartes’ Physics	phrase	23	11	2	B_check	term_shape	A_direct	笛卡尔物理学
+Direct realists	phrase	23	6	2	B_check	term_shape	A_direct	直接实在论者
+Dutch Strategy argument	phrase	23	1	3	B_check	term_shape	A_direct	荷兰策略论证
+Early eighteenth century	phrase	23	20	3	B_check	term_shape	C_deferred	
+Ethical truths	phrase	23	12	2	B_check	term_shape	A_direct	伦理真理
+General jurisprudence	phrase	23	4	2	B_check	term_shape	A_direct	一般法理学
+German term	phrase	23	21	2	B_check	term_shape	C_deferred	
+Gestalt qualities	phrase	23	2	2	B_check	term_shape	R_registered	
+Hobbes Locke	phrase	23	19	2	B_check	term_shape	I_person	
+Horgan Tienson	phrase	23	13	2	B_check	term_shape	I_person	
+Humanity formula	phrase	23	2	2	B_check	term_shape	A_direct	人性公式
+Humean view	phrase	23	20	2	B_check	term_shape	C_deferred	
+Justification terms	phrase	23	3	2	B_check	term_shape	C_deferred	
+Kant rejects	phrase	23	13	2	B_check	term_shape	C_deferred	
+Kantian sense	phrase	23	22	2	B_check	term_shape	C_deferred	
+Kantian tradition	phrase	23	21	2	B_check	term_shape	C_deferred	
+Kant’s work	phrase	23	18	2	B_check	term_shape	C_deferred	
+Kripke frames	phrase	23	11	2	B_check	term_shape	R_registered	
+Let’s assume	phrase	23	20	2	B_check	term_shape	C_deferred	
+Locke’s Moral	phrase	23	3	2	B_check	term_shape	C_deferred	
+Logic carnap	phrase	23	8	2	B_check	term_shape	C_deferred	
+Meno’s paradox	phrase	23	11	2	B_check	term_shape	A_direct	美诺悖论
+Modern History	phrase	23	19	2	B_check	term_shape	C_deferred	
+Notable examples	phrase	23	19	2	B_check	term_shape	C_deferred	
+Primary matter	phrase	23	9	2	B_check	term_shape	A_direct	原初质料
+Rawls’ Theory	phrase	23	18	2	B_check	term_shape	C_deferred	
+Reasoning based	phrase	23	19	2	B_check	term_shape	C_deferred	
+Reform movement	phrase	23	16	2	B_check	term_shape	C_deferred	
+Spinoza claims	phrase	23	5	2	B_check	term_shape	C_deferred	
+Spinoza’s Ethics	phrase	23	15	2	B_check	term_shape	W_work	
+Strawson’s argument	phrase	23	12	2	B_check	term_shape	C_deferred	
+Szilard engine	phrase	23	1	2	B_check	term_shape	A_direct	西拉德引擎
+Tarski’s theory	phrase	23	12	2	B_check	term_shape	A_direct	塔尔斯基理论
+Thomas Kuhn’s	phrase	23	21	2	B_check	term_shape	C_deferred	
+Trinitarian theology	phrase	23	12	2	B_check	term_shape	A_direct	三位一体神学
+Using another	phrase	23	7	2	B_check	term_shape	C_deferred	
+act-consequentialist counterpart theory	phrase	23	1	3	B_check	term_shape	R_registered	
+anti-black racism	phrase	23	7	2	B_check	term_shape	R_registered	
+book-length treatment	phrase	23	18	2	B_check	term_shape	C_deferred	
+cannibalism	ism	23	14	1	B_check	term_shape	A_direct	食人
+caring relationships	phrase	23	8	2	B_check	term_shape	A_direct	关怀关系
+dimorphism	ism	23	10	1	B_check	term_shape	A_direct	二态性
+direct democracy	phrase	23	14	2	B_check	term_shape	A_direct	直接民主
+ecofeminism	ism	23	10	1	B_check	term_shape	A_direct	生态女性主义
+empathy-altruism hypothesis	phrase	23	1	2	B_check	term_shape	A_direct	共情—利他假说
+expected well-being	phrase	23	3	2	B_check	term_shape	A_direct	预期福祉
+feminist epistemologies	phrase	23	4	2	B_check	term_shape	R_registered	
+feminist scholarship	phrase	23	14	2	B_check	term_shape	C_deferred	
+first-order moral	phrase	23	10	2	B_check	term_shape	C_deferred	
+first-order sentence	phrase	23	11	2	B_check	term_shape	A_direct	一阶语句
+higher-order representation	phrase	23	5	2	B_check	term_shape	A_direct	高阶表征
+human organisms	phrase	23	8	2	B_check	term_shape	A_direct	人类有机体
+mechanical atomism	phrase	23	2	2	B_check	term_shape	A_direct	机械原子论
+mended ship	phrase	23	1	2	B_check	term_shape	C_deferred	
+mind-independent object	phrase	23	11	2	B_check	term_shape	A_direct	独立于心灵的对象
+modern technology	phrase	23	11	2	B_check	term_shape	C_deferred	
+moral awareness	phrase	23	12	2	B_check	term_shape	A_direct	道德觉察
+non-natural property	phrase	23	8	2	B_check	term_shape	A_direct	非自然属性
+phenomenal blueness	phrase	23	3	2	B_check	term_shape	A_direct	现象蓝
+procreative autonomy	phrase	23	2	2	B_check	term_shape	A_direct	生育自主性
+relative nothingness	phrase	23	5	2	B_check	term_shape	A_direct	相对虚无
+self-deceptive belief	phrase	23	1	2	B_check	term_shape	A_direct	自欺信念
+sure-thing principle	phrase	23	7	2	B_check	term_shape	A_direct	确定事件原则
+twenty-first centuries	phrase	23	21	2	B_check	term_shape	C_deferred	
+unionism	ism	23	4	1	B_check	term_shape	A_direct	工会主义
+Animal Social Cognition	phrase	22	3	3	B_check	term_shape	A_direct	动物社会认知
+Aquinas’s view	phrase	22	12	2	B_check	term_shape	C_deferred	
+Arabic philosophers	phrase	22	13	2	B_check	term_shape	C_deferred	
+Aristotle Physics	phrase	22	13	2	B_check	term_shape	W_work	
+Aristotle’s list	phrase	22	8	2	B_check	term_shape	C_deferred	
+Billy’s throw	phrase	22	2	2	B_check	term_shape	C_deferred	
+Bohm theory	phrase	22	5	2	B_check	term_shape	A_direct	玻姆理论
+Buddhist thinkers	phrase	22	17	2	B_check	term_shape	C_deferred	
+CONSISTENCY STRENGTH	phrase	22	11	2	B_check	term_shape	A_direct	一致性强度
+Cartesian metaphysics	phrase	22	12	2	B_check	term_shape	A_direct	笛卡尔形而上学
+Categories Aristotle	phrase	22	10	2	B_check	term_shape	W_work	
+Ceva Ferretti	phrase	22	1	2	B_check	term_shape	I_person	
+Christian church	phrase	22	15	2	B_check	term_shape	A_direct	基督教会
+Cicero Acad	phrase	22	6	2	B_check	term_shape	W_work	
+Clark Kent’	phrase	22	3	2	B_check	term_shape	C_deferred	
+Coherence theories	phrase	22	10	2	B_check	term_shape	A_direct	融贯论
+Compelling arguments	phrase	22	20	2	B_check	term_shape	C_deferred	
+Continental feminist	phrase	22	6	2	B_check	term_shape	C_deferred	
+DNA molecule	phrase	22	7	2	B_check	term_shape	A_direct	DNA 分子
+Dispositional accounts	phrase	22	6	2	B_check	term_shape	C_deferred	
+English words	phrase	22	18	2	B_check	term_shape	C_deferred	
+Especially noteworthy	phrase	22	22	2	B_check	term_shape	C_deferred	
+Fregean view	phrase	22	15	2	B_check	term_shape	C_deferred	
+Gadamer’s philosophical	phrase	22	3	2	B_check	term_shape	C_deferred	
+Gender differences	phrase	22	13	2	B_check	term_shape	A_direct	性别差异

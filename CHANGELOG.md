@@ -48,6 +48,7 @@
 - 073 E1 batch22–26 复核补遗（2026-12-21）：变体比对补正 `Identity relations`、`Regress Arguments`、`microorganisms` 3 条为 `R_registered`；记录 9 组同概念异形 A 译名对供写库归并。
 - 073 E1 term_shape batch27（2026-12-21）：`pool-l1-batch27`（100：A 33／C 53／I 2／W 11／R 1）并入 `pool-l1-final.tsv`；final 3,606＝A 1,250／C 2,170／I 69／W 75／R 42；E1 余 1,031 条 term_shape；`e1_l1` 测试更新通过。
 - 073 E1 term_shape batch28（2026-12-21）：`pool-l1-batch28`（100：A 38／C 48／I 6／W 5／R 3）并入 `pool-l1-final.tsv`；final 3,706＝A 1,288／C 2,218／I 75／W 80／R 45；E1 余 931 条 term_shape；`e1_l1` 测试更新通过。
+- 073 E1 term_shape batch29（2026-12-21）：`pool-l1-batch29`（100：A 42／C 45／I 3／W 4／R 6）并入 `pool-l1-final.tsv`；final 3,806＝A 1,330／C 2,263／I 78／W 84／R 51；E1 余 831 条 term_shape；`e1_l1` 测试更新通过。
 - `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
 - `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
 - 升级 Cargo 锁文件中的补丁级依赖 25 项（tokio 1.54.2、rustls 0.23.49 等），并复跑测试／clippy／deny／门禁。
