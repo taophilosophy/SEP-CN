@@ -81,3 +81,10 @@
 3. E4 new_candidate 2,768 条人工判定；68 条补列与判定后的新登记写 TBX。
 4. E5 写池（layer／triage）与 I33 回传后复算。
 5. E 组收口时更新 `tasks.md` 与 `execution-log.md`。
+
+## 6 2026-12-20 验收复核追加
+
+- E2：按任务书验收口径复核通过（20,140 行三态；in_catalog 1,165 全有 `first_source`／owner／date 且无整句；deferred 18,926 有判据；registered 49）；证据 `e2-l3-report.md`、`tests/e2_l3.rs`。1,165 条候选汉译与 TBX 登记不属 E2 产出验收，归后续写队列。
+- E3：已完成复核（7,619 条 0 未分；转 Q 22／留池 7,597；`e3-l4-report.md`、`tests/e3_l4.rs`）。
+- E4：按任务书验收口径复核通过（5,294 条五态 0 未分；new_candidate 2,768 均有 owner/date；`l5-und-review.tsv` 100 条 68 补列／32 留—）；证据 `e4-l5-report.md`、`tests/e4_l5.rs`。实际 TBX 写入归后续写队列。
+- 其余 E1（人工裁定）与 E5（写池收口）待办；本文件 §5 历史待办保留不改写。
