@@ -23,7 +23,7 @@
 - 机检建议：B_check 4,348（unclear 2,249＋term_shape 2,099）、C_deferred 9,670（lowfreq_generic 8,560＋fragment 677＋generic 228＋verbal 108＋bib_frag 62＋struct 31＋trunc 4）、registered 15、person_like 16、work_like 5。
 - 抽样复核：B 档含真术语（physical objects、Turing machine、propositional attitudes、definite descriptions）与泛搭配（small number、another context、well known）；C 档 generic 有误杀风险，已收窄为“泛修饰＋泛中心词”，并把 freq<50 且无术语形态者降为 `lowfreq_generic`（deferred，留池待复评），使 B 档压到任务书预期的 3,000–5,000 量级。
 - 人工复核：3,006 条已逐条判（freq≥50 的 2,841 条＋term_shape freq≥40 的 165 条；`pool-l1-batch1`–`19.tsv`）：A_direct 547、B_check 492、C_deferred 1,876、I_person 51、W_work 35、registered 5；累积表 `pool-l1-final.tsv`。
-- **未完成**：余 2,123 条（term_shape freq<40 的 1,631 条＋已判 B 待查证 492 条）继续分批；追加 `pool-l1-final.tsv`。
+- **未完成**：余 2,123 条（term_shape freq<40 的 1,631 条＋已判 B 待查证 492 条）继续分批；追加 `pool-l1-final.tsv`。（2026-12-20 补记：B_check 492 已核完并入 final，B_check 清零，余 1,631 条 term_shape，见 §7。）
 
 ### E2 L3 书名／刊名
 
@@ -76,7 +76,7 @@
 
 ## 5 剩余工作
 
-1. E1 人工裁定余 2,264 条（term_shape 与低频 unclear；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。
+1. E1 人工裁定余 2,264 条（term_shape 与低频 unclear；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。（2026-12-20 补记：其中 B_check 492 已核完；余 term_shape 1,631 条。）
 2. E2 入册候选 1,165 条译名；可选用 termonline 书目库抽样配对。
 3. E4 new_candidate 2,768 条人工判定；68 条补列与判定后的新登记写 TBX。
 4. E5 写池（layer／triage）与 I33 回传后复算。
@@ -95,3 +95,9 @@
 - `pool-l1-batch20.tsv` 100 条（A_direct 91／C_deferred 9）、`pool-l1-batch21.tsv` 392 条（A_direct 383／C_deferred 9）已并入 `pool-l1-final.tsv`；B_check 清零。
 - `pool-l1-final.tsv` 3,006 条：A_direct 1,021／C_deferred 1,894／I_person 51／W_work 35／R_registered 5；A 行译法 0 空。
 - E1 剩余降为 **1,631 条**（term_shape 低频候选尚未进 final）；`sep-core/tests/e1_l1.rs` 通过；报告 `results/e1-bcheck-report.md`。E 组计数不变（1／5，119／73／46）。
+
+## 8 2026-12-20 E1 term_shape 首批（batch22）
+
+- `pool-l1-batch22.tsv` 100 条（A_direct 39／C_deferred 51／I_person 3／W_work 3／R_registered 4）并入 `pool-l1-final.tsv`。
+- `pool-l1-final.tsv` 3,106 条：A_direct 1,060／C_deferred 1,945／I_person 54／W_work 38／R_registered 9；A 行译法 0 空。
+- E1 剩余降为 **1,531 条**（term_shape 低频候选）；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组计数不变（1／5，119／73／46）。

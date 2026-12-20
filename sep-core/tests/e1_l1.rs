@@ -1,4 +1,4 @@
-//! E1 L1 终表复核（只读）：B_check 清零、A 译法非空、批次 20/21 已入表。
+//! E1 L1 终表复核（只读）：B_check 清零、A 译法非空、批次 20/21/22 已入表。
 #![forbid(unsafe_code)]
 
 use std::collections::BTreeSet;
@@ -21,7 +21,7 @@ fn l1_final_bcheck_resolved_and_batches_present() {
     let base = repo_root().join("specs/073-residual-consolidation/results");
     let final_text = fs::read_to_string(base.join("pool-l1-final.tsv")).expect("读 pool-l1-final.tsv 失败");
     let final_rows = rows(&final_text);
-    assert_eq!(final_rows.len(), 3_006);
+    assert_eq!(final_rows.len(), 3_106);
     let mut counts = std::collections::BTreeMap::new();
     let mut keys = BTreeSet::new();
     for r in &final_rows {
@@ -34,22 +34,32 @@ fn l1_final_bcheck_resolved_and_batches_present() {
         }
     }
     assert_eq!(counts.get("B_check"), None, "B_check 应清零");
-    assert_eq!(counts.get("A_direct"), Some(&1_021));
-    assert_eq!(counts.get("C_deferred"), Some(&1_894));
-    assert_eq!(counts.get("I_person"), Some(&51));
-    assert_eq!(counts.get("W_work"), Some(&35));
-    assert_eq!(counts.get("R_registered"), Some(&5));
+    assert_eq!(counts.get("A_direct"), Some(&1_060));
+    assert_eq!(counts.get("C_deferred"), Some(&1_945));
+    assert_eq!(counts.get("I_person"), Some(&54));
+    assert_eq!(counts.get("W_work"), Some(&38));
+    assert_eq!(counts.get("R_registered"), Some(&9));
 
     let mut batch_keys = 0usize;
-    for file in ["pool-l1-batch20.tsv", "pool-l1-batch21.tsv"] {
+    for (file, allowed) in [
+        ("pool-l1-batch20.tsv", &["A_direct", "C_deferred"][..]),
+        ("pool-l1-batch21.tsv", &["A_direct", "C_deferred"][..]),
+        (
+            "pool-l1-batch22.tsv",
+            &["A_direct", "C_deferred", "I_person", "W_work", "R_registered"][..],
+        ),
+    ] {
         let batch_text = fs::read_to_string(base.join(file)).expect("读 batch 失败");
         let b = rows(&batch_text);
         batch_keys += b.len();
         for r in &b {
             assert_eq!(r.len(), 9);
             assert!(keys.contains(r[0]), "{file} 键不在 final：{}", r[0]);
-            assert!(r[7] == "A_direct" || r[7] == "C_deferred");
+            assert!(allowed.contains(&r[7]), "{file} 非法终态：{}", r[7]);
+            if r[7] == "A_direct" {
+                assert!(!r[8].is_empty(), "A_direct 缺译法：{}", r[0]);
+            }
         }
     }
-    assert_eq!(batch_keys, 492);
+    assert_eq!(batch_keys, 592);
 }

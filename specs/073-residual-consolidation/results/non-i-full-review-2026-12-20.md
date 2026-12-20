@@ -41,3 +41,7 @@
 - **E2／E4**：用户选 2——在 I 组后置基础上**重开并补写库**；E2／E4 改部分完成（E 组 1／5，合计 119／73／46）。待办：E2 1,165 条书名汉译与登记写 TBX；E4 68 条补原文列＋2,768 条新登记写 TBX。
 - **《宗义摩尼鬘》**：用户指示继续联网查论文；已检索 Exa（中文论文／书目）与 Bing：中文可见的《正理之花》系 Jayanta 的 Nyāyamañjarī（另一书），未检得 `Nyāyasiddhāntamañjarī` 权威汉译；仍待进一步检索或用户定名，不写 TBX。
 - **E1**：用户选择先核 B_check 492 条（随后再 term_shape 1,631）；E5 写池仍待。
+
+## 5 后续补记（2026-12-20）
+
+- E1 B_check 492 已核证并入 `pool-l1-final.tsv`：batch20 100 条（A 91／C 9）、batch21 392 条（A 383／C 9），B_check 清零；final 3,006 条＝A 1,021／C 1,894／I 51／W 35／R 5；E1 余 **1,631** 条 term_shape；证据 `e1-bcheck-report.md`、`e-group-report.md` §7、`sep-core/tests/e1_l1.rs`。计数不变 119／73／46。
