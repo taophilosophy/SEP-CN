@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+VII VIII	phrase	25	15	2	B_check	term_shape	C_deferred	
+WKR problem	phrase	25	1	2	B_check	term_shape	C_deferred	
+assets sign-language-semantics image	phrase	25	1	3	B_check	term_shape	C_deferred	
+catechism	ism	25	15	1	B_check	term_shape	A_direct	教理问答
+causal asymmetry	phrase	25	5	2	B_check	term_shape	R_registered	
+first-order desires	phrase	25	12	2	B_check	term_shape	R_registered	
+higher-order variables	phrase	25	11	2	B_check	term_shape	A_direct	高阶变元
+intrinsic goodness	phrase	25	8	2	B_check	term_shape	A_direct	内在善
+necessary truth-preservation	phrase	25	6	2	B_check	term_shape	R_registered	
+normal consciousness	phrase	25	5	2	B_check	term_shape	A_direct	正常意识
+proper parthood	phrase	25	4	2	B_check	term_shape	A_direct	真部分关系
+psychological hedonism	phrase	25	11	2	B_check	term_shape	A_direct	心理享乐主义
+semantic realism	phrase	25	6	2	B_check	term_shape	A_direct	语义实在论
+sense-datum theorist	phrase	25	7	2	B_check	term_shape	A_direct	感觉材料论者
+sign-language-semantics image	phrase	25	1	2	B_check	term_shape	C_deferred	
+Aesthetic considerations	phrase	24	12	2	B_check	term_shape	C_deferred	
+American political	phrase	24	16	2	B_check	term_shape	C_deferred	
+Arabic logicians	phrase	24	3	2	B_check	term_shape	C_deferred	
+Aristotelian virtue	phrase	24	15	2	B_check	term_shape	A_direct	亚里士多德式德性
+Aristotle’s Organon	phrase	24	19	2	B_check	term_shape	W_work	
+Aristotle’s modal	phrase	24	8	2	B_check	term_shape	C_deferred	
+Aufbau Carnap	phrase	24	10	2	B_check	term_shape	W_work	
+BIV argument	phrase	24	2	2	B_check	term_shape	A_direct	缸中之脑论证
+Black arts	phrase	24	4	2	B_check	term_shape	C_deferred	
+Bodily features	phrase	24	10	2	B_check	term_shape	C_deferred	
+Buddha’s teachings	phrase	24	9	2	B_check	term_shape	A_direct	佛陀教法
+Cohen’s account	phrase	24	9	2	B_check	term_shape	C_deferred	
+Confucian classics	phrase	24	13	2	B_check	term_shape	A_direct	儒家经典
+Connectionist networks	phrase	24	11	2	B_check	term_shape	A_direct	连接主义网络
+Dedekind-Peano axioms	phrase	24	5	2	B_check	term_shape	A_direct	戴德金—皮亚诺公理
+Einstein’s field	phrase	24	10	2	B_check	term_shape	C_deferred	
+Einstein’s field equations	phrase	24	10	3	B_check	term_shape	A_direct	爱因斯坦场方程
+Ethical Works	phrase	24	16	2	B_check	term_shape	W_work	
+Forming beliefs	phrase	24	19	2	B_check	term_shape	C_deferred	
+Frege’s Theory	phrase	24	16	2	B_check	term_shape	C_deferred	
+God’s free	phrase	24	16	2	B_check	term_shape	C_deferred	
+Goods like	phrase	24	19	2	B_check	term_shape	C_deferred	
+Greek texts	phrase	24	19	2	B_check	term_shape	C_deferred	
+Henkin models	phrase	24	4	2	B_check	term_shape	A_direct	Henkin 模型
+Hume’s skepticism	phrase	24	12	2	B_check	term_shape	A_direct	休谟怀疑论
+Intentional Fallacy	phrase	24	2	2	B_check	term_shape	A_direct	意图谬误
+Juana Ines	phrase	24	7	2	B_check	term_shape	I_person	
+Kant famously	phrase	24	23	2	B_check	term_shape	C_deferred	
+King Henry	phrase	24	9	2	B_check	term_shape	I_person	
+Language Argument	phrase	24	12	2	B_check	term_shape	C_deferred	
+Latin medieval	phrase	24	15	2	B_check	term_shape	C_deferred	
+Luxemburg RLR	phrase	24	1	2	B_check	term_shape	C_deferred	
+Mill claims	phrase	24	4	2	B_check	term_shape	C_deferred	
+Moore’s Open Question	phrase	24	12	3	B_check	term_shape	A_direct	摩尔的开放问题
+National Security	phrase	24	14	2	B_check	term_shape	C_deferred	
+Neumann ordinals	phrase	24	6	2	B_check	term_shape	A_direct	冯·诺伊曼序数
+Ordinal representation	phrase	24	6	2	B_check	term_shape	A_direct	序数表示
+Others disagree	phrase	24	22	2	B_check	term_shape	C_deferred	
+Philosophical argumentation	phrase	24	19	2	B_check	term_shape	C_deferred	
+Platonic form	phrase	24	13	2	B_check	term_shape	A_direct	柏拉图式相
+Player link back	phrase	24	1	3	B_check	term_shape	C_deferred	
+Quine's criterion	phrase	24	2	2	B_check	term_shape	A_direct	蒯因标准
+Rawls contends	phrase	24	4	2	B_check	term_shape	C_deferred	
+Reid’s view	phrase	24	6	2	B_check	term_shape	C_deferred	
+Relativistic quantum	phrase	24	7	2	B_check	term_shape	C_deferred	
+Ross’s view	phrase	24	7	2	B_check	term_shape	C_deferred	
+Stoic doctrine	phrase	24	14	2	B_check	term_shape	A_direct	斯多葛学说
+Tarskian semantics	phrase	24	13	2	B_check	term_shape	A_direct	塔尔斯基语义学
+Thomas Aquinas’s	phrase	24	15	2	B_check	term_shape	C_deferred	
+Tolerance Metaphysics	phrase	24	8	2	B_check	term_shape	C_deferred	
+Zeno’s arguments	phrase	24	5	2	B_check	term_shape	A_direct	芝诺论证
+arithmetic geometry	phrase	24	21	2	B_check	term_shape	A_direct	算术几何
+contemporary scholarship	phrase	24	23	2	B_check	term_shape	C_deferred	
+early childhood	phrase	24	24	2	B_check	term_shape	C_deferred	
+epistemic relativism	phrase	24	6	2	B_check	term_shape	A_direct	认识论相对主义
+facie rightness	phrase	24	2	2	B_check	term_shape	C_deferred	
+family relationships	phrase	24	20	2	B_check	term_shape	A_direct	家庭关系
+first-order reasons	phrase	24	7	2	B_check	term_shape	A_direct	一阶理由
+human autonomy	phrase	24	18	2	B_check	term_shape	A_direct	人类自主性
+long-term consequences	phrase	24	12	2	B_check	term_shape	C_deferred	
+motivational hedonism	phrase	24	1	2	B_check	term_shape	A_direct	动机享乐主义
+prima facie rightness	phrase	24	2	3	B_check	term_shape	A_direct	初显正当性
+relational egalitarianism	phrase	24	9	2	B_check	term_shape	A_direct	关系平等主义
+revolutionary fictionalism	phrase	24	5	2	B_check	term_shape	A_direct	革命虚构主义
+time asymmetry	phrase	24	7	2	B_check	term_shape	A_direct	时间不对称性
+Abraham Lincoln	phrase	23	10	2	B_check	term_shape	I_person	
+American liberalism	phrase	23	5	2	B_check	term_shape	A_direct	美国自由主义
+Anderson Belnap	phrase	23	13	2	B_check	term_shape	I_person	
+Angle Tiwald	phrase	23	2	2	B_check	term_shape	I_person	
+Arabic sources	phrase	23	14	2	B_check	term_shape	C_deferred	
+Aristotelian account	phrase	23	19	2	B_check	term_shape	C_deferred	
+Aristotelian solution	phrase	23	5	2	B_check	term_shape	C_deferred	
+Aristotle defines	phrase	23	17	2	B_check	term_shape	C_deferred	
+Aristotle offers	phrase	23	10	2	B_check	term_shape	C_deferred	
+Aristotle thought	phrase	23	19	2	B_check	term_shape	C_deferred	
+Aristotle’s Political	phrase	23	11	2	B_check	term_shape	C_deferred	
+Aristotle’s Psychology	phrase	23	15	2	B_check	term_shape	W_work	
+Aristotle’s arguments	phrase	23	20	2	B_check	term_shape	C_deferred	
+Aristotle’s claim	phrase	23	21	2	B_check	term_shape	C_deferred	
+Arrow’s framework	phrase	23	2	2	B_check	term_shape	C_deferred	
+Black women’s	phrase	23	13	2	B_check	term_shape	C_deferred	
+Brentano’s Theory	phrase	23	6	2	B_check	term_shape	C_deferred	
+Brief Demonstration	phrase	23	2	2	B_check	term_shape	W_work	
+Brighouse Swift	phrase	23	5	2	B_check	term_shape	I_person	
+Catholic doctrine	phrase	23	15	2	B_check	term_shape	A_direct	天主教教义
