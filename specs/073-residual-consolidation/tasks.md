@@ -105,7 +105,7 @@
 
 ## E 候选池分层（5）
 
-- [ ] E1 T051 L1 术语主战场 15,721——**部分完成（2026-12-05 机检分层；2026-12-20 复核）**：入队 14,054；3,006 条人工已判；余 2,123 条待复核（term_shape 1,631＋B_check 待查证 492）；证据 `results/e1-report`／`e-group-report.md`、`pool-l1.tsv`、`pool-l1-final.tsv`
+- [ ] E1 T051 L1 术语主战场 15,721——**部分完成（2026-12-05 机检分层；2026-12-20 B_check 核完）**：入队 14,054；`pool-l1-final.tsv` 3,006 条（A_direct 1,021／C_deferred 1,894／I_person 51／W_work 35／R_registered 5；B_check=0）；余 **1,631 条** term_shape 低频候选待复核；`pool-l1-batch20.tsv`（100）／`batch21.tsv`（392）；`sep-core/tests/e1_l1.rs` 通过；证据 `results/e1-bcheck-report.md`、`e-group-report.md`
 - [ ] E2 T053 L3 书名／刊名 20,140——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库）**：产出 `pool-l3.tsv` 20,140 行三态（in_catalog 1,165 全有正文用例、deferred 18,926、registered 49）；实际 1,165 条书名汉译与登记写 TBX 尚未执行；`sep-core/tests/e2_l3.rs` 通过；证据 `results/e2-l3-report.md`
 - [x] E3 T054 L4 引文 7,619（转 Q，不裁为术语）——**完成（2026-12-20）**：`results/pool-l4.tsv` 7,619 行 0 未分（转 Q 22／留池 7,597；判据 pure_fragment 7,227／verb_review 376／sentence_like 16）；`results/pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 22 行一致；`sep-core/tests/e3_l4.rs` 通过；证据 `results/e3-l4-report.md`
 - [ ] E4 T055 L5 原文 5,294（补列／新登记／留池）——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库）**：产出 `pool-l5.tsv` 5,294 行五态（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；实际 68 条补列与 2,768 条新登记写 TBX 尚未执行；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`

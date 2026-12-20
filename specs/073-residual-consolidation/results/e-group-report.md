@@ -89,3 +89,9 @@
 - E4：按任务书验收口径复核通过（5,294 条五态 0 未分；new_candidate 2,768 均有 owner/date；`l5-und-review.tsv` 100 条 68 补列／32 留—）；证据 `e4-l5-report.md`、`tests/e4_l5.rs`。实际 TBX 写入归后续写队列。
 - 其余 E1（人工裁定）与 E5（写池收口）待办；本文件 §5 历史待办保留不改写。
 - **2026-12-20 用户裁定（E2／E4 选 2）**：撤销“仅验收产出关闭”，E2／E4 改部分完成；待补 E2 1,165 条书名汉译与登记、E4 68 条补原文列＋2,768 条新登记写 TBX。E 组 1／5，计数 119／73／46。E1 下一步先核 B_check 492。
+
+## 7 2026-12-20 E1 B_check 492 收口
+
+- `pool-l1-batch20.tsv` 100 条（A_direct 91／C_deferred 9）、`pool-l1-batch21.tsv` 392 条（A_direct 383／C_deferred 9）已并入 `pool-l1-final.tsv`；B_check 清零。
+- `pool-l1-final.tsv` 3,006 条：A_direct 1,021／C_deferred 1,894／I_person 51／W_work 35／R_registered 5；A 行译法 0 空。
+- E1 剩余降为 **1,631 条**（term_shape 低频候选尚未进 final）；`sep-core/tests/e1_l1.rs` 通过；报告 `results/e1-bcheck-report.md`。E 组计数不变（1／5，119／73／46）。

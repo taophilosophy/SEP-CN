@@ -5,7 +5,7 @@ moral principles	A_direct	道德原则
 physical objects	A_direct	物理对象
 philosophical work	C_deferred	
 Turing machine	A_direct	图灵机
-physical world	B_check	
+physical world	A_direct	物理世界
 causal relations	A_direct	因果关系
 natural sciences	A_direct	自然科学
 central role	C_deferred	
@@ -128,7 +128,7 @@ special kind	C_deferred
 substantial forms	A_direct	实体形式
 terms like	C_deferred	
 causal explanations	A_direct	因果说明
-synthetic priori	B_check	
+synthetic priori	C_deferred	
 long time	C_deferred	
 moral agent	A_direct	道德能动者
 others argue	C_deferred	
@@ -136,7 +136,7 @@ general principle	C_deferred
 individual human	C_deferred	
 episodic memory	A_direct	情景记忆
 mental anomalism	A_direct	心理异常论
-morally permissible	B_check	
+morally permissible	A_direct	道德上可允许的
 Aristotle’s Categories	W_work	
 mathematical theory	C_deferred	
 cases like	C_deferred	
@@ -190,7 +190,7 @@ semantic value	A_direct	语义值
 certain conditions	C_deferred	
 every human	C_deferred	
 logically possible	C_deferred	
-proposition expressed	B_check	
+proposition expressed	A_direct	所表达的命题
 way around	C_deferred	
 equally well	C_deferred	
 fourteenth century	C_deferred	
@@ -234,10 +234,10 @@ philosophical debates	C_deferred
 philosophical studies	C_deferred	
 recent developments	C_deferred	
 small number	C_deferred	
-worlds semantics	B_check	
+worlds semantics	C_deferred	
 Every world	C_deferred	
 philosophical traditions	C_deferred	
-Political Regime	B_check	
+Political Regime	A_direct	政治体制
 doing something	C_deferred	
 political philosophers	C_deferred	
 Kant’s Theory	C_deferred	
@@ -257,7 +257,7 @@ widely used	C_deferred
 causal processes	A_direct	因果过程
 certain types	C_deferred	
 daily life	C_deferred	
-equal opportunity	B_check	
+equal opportunity	A_direct	平等机会
 falls short	C_deferred	
 important philosophical	C_deferred	
 mere fact	C_deferred	
@@ -274,8 +274,8 @@ general account	C_deferred
 rule-consequentialism	A_direct	规则后果主义
 setting aside	C_deferred	
 well beyond	C_deferred	
-building blocks	B_check	
-formalisms	B_check	
+building blocks	C_deferred	
+formalisms	C_deferred	
 now known	C_deferred	
 one’s body	C_deferred	
 philosophical debate	C_deferred	
@@ -291,8 +291,8 @@ mental acts	A_direct	心理行为
 place within	C_deferred	
 thick concepts	A_direct	厚概念
 inner sense	A_direct	内感觉
-legal rules	B_check	
-ontologically committed	B_check	
+legal rules	A_direct	法律规则
+ontologically committed	C_deferred	
 philosophical significance	C_deferred	
 value judgments	A_direct	价值判断
 well aware	C_deferred	
@@ -313,11 +313,11 @@ family members	C_deferred
 human history	C_deferred	
 large numbers	C_deferred	
 sentence like	C_deferred	
-social entities	B_check	
+social entities	A_direct	社会实体
 collected works	C_deferred	
 fellow citizens	C_deferred	
 generally accepted	C_deferred	
-justified true	B_check	
+justified true	C_deferred	
 moral philosophers	C_deferred	
 political action	C_deferred	
 special attention	C_deferred	
@@ -325,8 +325,8 @@ von Wright	I_person
 worth mentioning	C_deferred	
 Aristotle’s theory	C_deferred	
 Justice requires	C_deferred	
-political rights	B_check	
-round square	B_check	
+political rights	A_direct	政治权利
+round square	A_direct	圆的方
 agent knows	C_deferred	
 certain forms	C_deferred	
 cognitive process	A_direct	认知过程
@@ -347,7 +347,7 @@ important distinction	C_deferred
 important feature	C_deferred	
 primarily concerned	C_deferred	
 twenty-first century	C_deferred	
-Economic Analysis	B_check	
+Economic Analysis	A_direct	经济分析
 case studies	C_deferred	
 classical propositional	C_deferred	
 moral intuitions	A_direct	道德直觉
@@ -377,7 +377,7 @@ justified beliefs	C_deferred
 simple example	C_deferred	
 utility functions	A_direct	效用函数
 world semantics	C_deferred	
-Christian doctrine	B_check	
+Christian doctrine	A_direct	基督教教义
 Roman Empire	C_deferred	
 Taylor Mill	I_person	
 adequate account	C_deferred	
@@ -393,7 +393,7 @@ theory itself	C_deferred
 valid argument	A_direct	有效论证
 Causal laws	A_direct	因果律
 contemporary discussions	C_deferred	
-essential features	B_check	
+essential features	A_direct	本质特征
 essential role	C_deferred	
 good example	C_deferred	
 human thought	C_deferred	
@@ -414,18 +414,18 @@ treat them	C_deferred
 Concerning Human Understanding	W_work	
 formal systems	A_direct	形式系统
 group members	C_deferred	
-moral progress	B_check	
+moral progress	A_direct	道德进步
 nonconceptual content	A_direct	非概念内容
 ordered pairs	A_direct	有序对
 universal intellect	A_direct	普遍理智
-actual existence	B_check	
+actual existence	A_direct	现实存在
 best explained	C_deferred	
 disabled people	C_deferred	
 every object	C_deferred	
 infinite series	A_direct	无穷序列
 obvious way	C_deferred	
 raises questions	C_deferred	
-social roles	B_check	
+social roles	A_direct	社会角色
 Free Rider	A_direct	搭便车者
 broad range	C_deferred	
 cardinal axioms	A_direct	基数公理
@@ -436,10 +436,10 @@ fall within	C_deferred
 higher levels	C_deferred	
 it’s like	C_deferred	
 medieval Jewish	C_deferred	
-modal claims	B_check	
+modal claims	A_direct	模态主张
 ordinary sense	C_deferred	
 philosophical arguments	C_deferred	
-power relations	B_check	
+power relations	A_direct	权力关系
 sensible qualities	A_direct	可感性质
 central question	C_deferred	
 certain type	C_deferred	
@@ -448,21 +448,21 @@ essential part	C_deferred
 every time	C_deferred	
 good evidence	C_deferred	
 main point	C_deferred	
-natural philosophers	B_check	
+natural philosophers	A_direct	自然哲学家
 one’s actions	C_deferred	
 similar argument	C_deferred	
-true sentences	B_check	
+true sentences	A_direct	真句子
 wise person	C_deferred	
 African descent	C_deferred	
 attitudes toward	C_deferred	
 closely tied	C_deferred	
-conventionally real	B_check	
+conventionally real	C_deferred	
 distinctive feature	C_deferred	
 extensive discussion	C_deferred	
 fundamental principles	C_deferred	
-human agents	B_check	
-human person	B_check	
-human psychology	B_check	
+human agents	A_direct	人类行动者
+human person	A_direct	人类位格
+human psychology	A_direct	人类心理学
 intuitionistic type theory	A_direct	直觉主义类型论
 several philosophers	C_deferred	
 subject term	A_direct	主词
@@ -497,15 +497,15 @@ Borderline cases	C_deferred
 case study	C_deferred	
 certain features	C_deferred	
 commonly used	C_deferred	
-computational models	B_check	
-formal languages	B_check	
-four elements	B_check	
+computational models	A_direct	计算模型
+formal languages	A_direct	形式语言
+four elements	A_direct	四元素
 material conditional	A_direct	实质条件句
 multiple realization	A_direct	多重可实现性
 purely formal	C_deferred	
 serious problem	C_deferred	
-strict laws	B_check	
-welfare state	B_check	
+strict laws	A_direct	严格定律
+welfare state	A_direct	福利国家
 Early Years	C_deferred	
 alternative approach	C_deferred	
 analytic tradition	C_deferred	
@@ -519,28 +519,28 @@ mental health	C_deferred
 mid-twentieth century	C_deferred	
 moral action	C_deferred	
 past events	C_deferred	
-physical facts	B_check	
-physical processes	B_check	
-political order	B_check	
+physical facts	A_direct	物理事实
+physical processes	A_direct	物理过程
+political order	A_direct	政治秩序
 several decades	C_deferred	
 social group	C_deferred	
 widely read	C_deferred	
 Global supervenience	A_direct	全局随附性
 leads him	C_deferred	
-moral requirements	B_check	
+moral requirements	A_direct	道德要求
 normative reasons	A_direct	规范理由
 opposite direction	C_deferred	
 perceptual states	A_direct	知觉状态
 present day	C_deferred	
-sexual difference	B_check	
+sexual difference	A_direct	性别差异
 sexually explicit	C_deferred	
-temporally extended	B_check	
+temporally extended	A_direct	时间延展的
 Aristotle’s Physics	W_work	
 Barcan formula	A_direct	巴坎公式
 basic liberties	A_direct	基本自由
 divine command	A_direct	神圣命令
 empirically adequate	A_direct	经验上适当的
-empty space	B_check	
+empty space	A_direct	虚空
 fifteenth century	C_deferred	
 objective world	C_deferred	
 psychological state	A_direct	心理状态
@@ -552,8 +552,8 @@ empirical results	C_deferred
 major work	C_deferred	
 universally valid	C_deferred	
 various aspects	C_deferred	
-Disability Theory	B_check	
-Personal Relationship Goods	B_check	
+Disability Theory	A_direct	残障理论
+Personal Relationship Goods	A_direct	个人关系善品
 cast doubt	C_deferred	
 causal connections	A_direct	因果联系
 contemporary philosophical	C_deferred	
@@ -574,32 +574,32 @@ acted upon	C_deferred
 alternative view	C_deferred	
 better understand	C_deferred	
 better understanding	C_deferred	
-classical mathematics	B_check	
-gravitational field	B_check	
+classical mathematics	A_direct	经典数学
+gravitational field	A_direct	引力场
 held responsible	C_deferred	
 hundred years	C_deferred	
-intrinsically valuable	B_check	
-mathematical structures	B_check	
+intrinsically valuable	A_direct	内在有价值的
+mathematical structures	A_direct	数学结构
 particular interest	C_deferred	
-perfect knowledge	B_check	
+perfect knowledge	A_direct	完全知识
 practical reasons	A_direct	实践理由
-question argument	B_check	
+question argument	C_deferred	
 social learning	C_deferred	
 third parties	C_deferred	
-analogical arguments	B_check	
-basic laws	B_check	
+analogical arguments	A_direct	类比论证
+basic laws	A_direct	基本定律
 causal model	A_direct	因果模型
 common view	C_deferred	
 direct realist	A_direct	直接实在论者
-empirical sciences	B_check	
+empirical sciences	A_direct	经验科学
 ethical supervenience	A_direct	伦理随附性
 indigenous peoples	C_deferred	
 logical connectives	A_direct	逻辑联结词
-musical works	B_check	
+musical works	A_direct	音乐作品
 practical purposes	C_deferred	
 rational reflection	C_deferred	
-social practice	B_check	
-standard theory	B_check	
+social practice	A_direct	社会实践
+standard theory	A_direct	标准理论
 turn now	C_deferred	
 widely shared	C_deferred	
 Inductive inferences	A_direct	归纳推理
@@ -609,37 +609,37 @@ least since	C_deferred
 little attention	C_deferred	
 problem solving	C_deferred	
 question concerns	C_deferred	
-white horse	B_check	
+white horse	A_direct	白马
 world itself	C_deferred	
 Another question	C_deferred	
-Price equation	B_check	
+Price equation	A_direct	普赖斯方程
 beliefs desires	C_deferred	
 causal power	A_direct	因果力
 central problem	C_deferred	
 certain knowledge	C_deferred	
 every instance	C_deferred	
 experience itself	C_deferred	
-fundamental entities	B_check	
+fundamental entities	A_direct	基本实体
 human affairs	C_deferred	
 identity conditions	A_direct	同一性条件
 intentional objects	A_direct	意向对象
 logical empiricists	A_direct	逻辑经验主义者
 moral disagreements	C_deferred	
-necessarily existing	B_check	
+necessarily existing	A_direct	必然存在的
 nervous system	C_deferred	
-nonhuman animals	B_check	
+nonhuman animals	A_direct	非人类动物
 research programs	A_direct	研究纲领
 specific kind	C_deferred	
 upon them	C_deferred	
 world around	C_deferred	
-Christian faith	B_check	
+Christian faith	A_direct	基督教信仰
 complex expression	C_deferred	
-coordinate system	B_check	
+coordinate system	A_direct	坐标系
 especially since	C_deferred	
 every formula	C_deferred	
 finite modes	A_direct	有限样态
 five years	C_deferred	
-general laws	B_check	
+general laws	A_direct	一般规律
 interesting question	C_deferred	
 logical necessity	A_direct	逻辑必然性
 one’s moral	C_deferred	
@@ -656,20 +656,20 @@ world without	C_deferred
 Leibniz’s law	A_direct	莱布尼茨律
 certain cases	C_deferred	
 current state	C_deferred	
-dynamical systems	B_check	
+dynamical systems	A_direct	动力系统
 efficient causes	A_direct	动力因
 equivalence classes	A_direct	等价类
-fictional characters	B_check	
+fictional characters	A_direct	虚构人物
 fifty years	C_deferred	
 human moral	C_deferred	
-life sciences	B_check	
+life sciences	A_direct	生命科学
 manifests itself	C_deferred	
 philosophers argue	C_deferred	
 philosophical positions	C_deferred	
 primary substances	A_direct	基本实体
 prominent role	C_deferred	
 proper understanding	C_deferred	
-quantified modal	B_check	
+quantified modal	A_direct	量化模态
 social environment	C_deferred	
 standard quantum	C_deferred	
 ten categories	A_direct	十范畴
@@ -680,27 +680,27 @@ Anima III	W_work
 Church’s Thesis	A_direct	丘奇论题
 Kant’s Account	C_deferred	
 Russell’s Theory	C_deferred	
-action models	B_check	
+action models	A_direct	行动模型
 another possible	C_deferred	
-bodily sensations	B_check	
+bodily sensations	A_direct	身体感觉
 bound variables	A_direct	约束变元
 critics argue	C_deferred	
 explain away	C_deferred	
-feminisms	B_check	
+feminisms	A_direct	女性主义
 knowledge requires	C_deferred	
 morally justified	C_deferred	
 morally perfect	C_deferred	
 nature itself	C_deferred	
 philosophers including	C_deferred	
-semantic theories	B_check	
+semantic theories	A_direct	语义理论
 something similar	C_deferred	
 Kant’s Transcendental	C_deferred	
 another sense	C_deferred	
 aphorisms	C_deferred	
 economic system	C_deferred	
-essential nature	B_check	
+essential nature	A_direct	本质
 fundamental physical	C_deferred	
-legal norms	B_check	
+legal norms	A_direct	法律规范
 main text	C_deferred	
 mental event	A_direct	心理事件
 modern philosophers	C_deferred	
@@ -712,7 +712,7 @@ public life	C_deferred
 recent philosophical	C_deferred	
 significant difference	C_deferred	
 simple picture	C_deferred	
-social categories	B_check	
+social categories	A_direct	社会范畴
 social status	C_deferred	
 ultimate goal	C_deferred	
 Western tradition	C_deferred	
@@ -725,26 +725,26 @@ individual members	C_deferred
 individual preferences	C_deferred	
 laws governing	C_deferred	
 ordinal numbers	A_direct	序数
-physical sciences	B_check	
-psychological processes	B_check	
+physical sciences	A_direct	物理科学
+psychological processes	A_direct	心理过程
 several years	C_deferred	
 ultimately real	C_deferred	
 visual experiences	A_direct	视觉经验
 Temporal logics	A_direct	时态逻辑
 Western philosophical	C_deferred	
 brief discussion	C_deferred	
-causally determined	B_check	
+causally determined	A_direct	因果决定的
 computable functions	A_direct	可计算函数
-deductively valid	B_check	
+deductively valid	A_direct	演绎有效的
 following form	C_deferred	
 fundamental physics	C_deferred	
-human persons	B_check	
-human subjects	B_check	
+human persons	A_direct	人类位格
+human subjects	A_direct	人类主体
 long commentary	C_deferred	
 major philosophical	C_deferred	
 morphisms	A_direct	态射
-natural causes	B_check	
-natural facts	B_check	
+natural causes	A_direct	自然原因
+natural facts	A_direct	自然事实
 particular type	C_deferred	
 second-order arithmetic	A_direct	二阶算术
 significant differences	C_deferred	
@@ -756,7 +756,7 @@ another argument	C_deferred
 background conditions	C_deferred	
 cardinal number	R_registered	
 classical propositional logic	A_direct	经典命题逻辑
-divine mind	B_check	
+divine mind	A_direct	神圣心灵
 equal moral	C_deferred	
 every individual	C_deferred	
 every person	C_deferred	
@@ -768,16 +768,16 @@ major role	C_deferred
 modern world	C_deferred	
 person’s life	C_deferred	
 philosophical thinking	C_deferred	
-pure properties	B_check	
-set theoretic	B_check	
-species concepts	B_check	
+pure properties	A_direct	纯粹属性
+set theoretic	C_deferred	
+species concepts	A_direct	物种概念
 structural features	C_deferred	
-subjective experience	B_check	
-wide scope	B_check	
+subjective experience	A_direct	主观经验
+wide scope	A_direct	宽辖域
 Another objection	C_deferred	
 central issue	C_deferred	
-conscious experiences	B_check	
-epistemic access	B_check	
+conscious experiences	A_direct	意识经验
+epistemic access	A_direct	认知通达
 general discussion	C_deferred	
 great importance	C_deferred	
 highly controversial	C_deferred	
@@ -786,37 +786,37 @@ medieval authors	C_deferred
 metaphysical possibility	A_direct	形而上学可能性
 particle physics	C_deferred	
 philosophical problem	C_deferred	
-probability distributions	B_check	
+probability distributions	A_direct	概率分布
 rationality requires	C_deferred	
-wave mechanics	B_check	
+wave mechanics	A_direct	波动力学
 Women Philosophers	C_deferred	
 across time	C_deferred	
 ancient Chinese	C_deferred	
-continued existence	B_check	
+continued existence	A_direct	持续存在
 equally important	C_deferred	
 following sections	C_deferred	
 following year	C_deferred	
-health inequalities	B_check	
-moral standards	B_check	
-personal relationships	B_check	
-pragmatic theories	B_check	
+health inequalities	A_direct	健康不平等
+moral standards	A_direct	道德标准
+personal relationships	A_direct	个人关系
+pragmatic theories	A_direct	语用理论
 probability calculus	A_direct	概率演算
 quotation marks	C_deferred	
-tort law	B_check	
+tort law	A_direct	侵权法
 vantage point	C_deferred	
 von Neumann’s	I_person	
 wider range	C_deferred	
 Plato Aristotle	I_person	
 Pyrrhonian skepticism	A_direct	皮浪主义怀疑论
 certain degree	C_deferred	
-infinitely divisible	B_check	
+infinitely divisible	A_direct	无限可分
 issues surrounding	C_deferred	
 know something	C_deferred	
-legal right	B_check	
+legal right	A_direct	法律权利
 liberal critics	C_deferred	
 metaphysically necessary	A_direct	形而上学必然的
 moral concern	C_deferred	
-physical phenomena	B_check	
+physical phenomena	A_direct	物理现象
 present king	C_deferred	
 within single	C_deferred	
 general philosophical	C_deferred	
@@ -831,7 +831,7 @@ philosophical logic	A_direct	哲学逻辑
 propositional calculus	A_direct	命题演算
 sentences containing	C_deferred	
 speaker meaning	A_direct	说话者意义
-theoretical concepts	B_check	
+theoretical concepts	A_direct	理论概念
 theorists argue	C_deferred	
 John Duns Scotus	I_person	
 Plato’s Republic	W_work	
@@ -843,20 +843,20 @@ high probability	C_deferred
 main argument	C_deferred	
 middle ground	C_deferred	
 positive account	C_deferred	
-pure mathematics	B_check	
+pure mathematics	A_direct	纯数学
 relevant information	C_deferred	
 relevantly similar	C_deferred	
 set forth	C_deferred	
-spacetime points	B_check	
+spacetime points	A_direct	时空点
 technical term	C_deferred	
 universal human	C_deferred	
-voluntary control	B_check	
+voluntary control	A_direct	自愿控制
 allow them	C_deferred	
-animal self-motion	B_check	
+animal self-motion	A_direct	动物自身运动
 brain activity	C_deferred	
-cognitive abilities	B_check	
+cognitive abilities	A_direct	认知能力
 distinctive features	C_deferred	
-economic theory	B_check	
+economic theory	A_direct	经济理论
 elimination rules	A_direct	消去规则
 free variable	A_direct	自由变元
 know them	C_deferred	
@@ -865,9 +865,9 @@ main problem	C_deferred
 objective moral	C_deferred	
 ongoing debate	C_deferred	
 ontological category	A_direct	本体论范畴
-particular objects	B_check	
+particular objects	A_direct	个别对象
 philosophical account	C_deferred	
-political morality	B_check	
+political morality	A_direct	政治道德
 probability functions	A_direct	概率函数
 since every	C_deferred	
 view holds	C_deferred	
@@ -881,25 +881,25 @@ another set	C_deferred
 axiom system	A_direct	公理系统
 body parts	C_deferred	
 central place	C_deferred	
-evil demon	B_check	
+evil demon	A_direct	恶魔
 general claim	C_deferred	
 it’s possible	C_deferred	
 left open	C_deferred	
 less well	C_deferred	
 liberal democratic	C_deferred	
-natural objects	B_check	
+natural objects	A_direct	自然对象
 necessary means	C_deferred	
 numerically identical	A_direct	数值同一的
 philosophical research	C_deferred	
 philosophically interesting	C_deferred	
 scientific investigation	C_deferred	
-temporal order	B_check	
+temporal order	A_direct	时间秩序
 Black skin	C_deferred	
 Political Writings	W_work	
 abstract mathematical	C_deferred	
-basic rights	B_check	
+basic rights	A_direct	基本权利
 causal relationship	A_direct	因果关系
-coercive power	B_check	
+coercive power	A_direct	强制权力
 contemporary literature	C_deferred	
 empirical question	C_deferred	
 exactly like	C_deferred	
@@ -909,13 +909,13 @@ general notion	C_deferred
 human happiness	C_deferred	
 liberal political	C_deferred	
 modal properties	A_direct	模态属性
-moral discourse	B_check	
-normative claims	B_check	
+moral discourse	A_direct	道德话语
+normative claims	A_direct	规范主张
 past experience	C_deferred	
 posthumously published	C_deferred	
 primary substance	A_direct	基本实体
-received view	B_check	
-relevant evidence	B_check	
+received view	A_direct	公认观点
+relevant evidence	A_direct	相关证据
 similar lines	C_deferred	
 singular proposition	A_direct	单称命题
 social position	C_deferred	
@@ -928,7 +928,7 @@ agent believes	C_deferred
 broadly construed	C_deferred	
 cognitive scientists	C_deferred	
 considerable attention	C_deferred	
-cultural property	B_check	
+cultural property	A_direct	文化财产
 empirical claims	C_deferred	
 individual variables	A_direct	个体变元
 late nineteenth century	C_deferred	
@@ -938,11 +938,11 @@ modal knowledge	A_direct	模态知识
 modern times	C_deferred	
 natural environment	C_deferred	
 natural kind terms	A_direct	自然种类词项
-normal conditions	B_check	
+normal conditions	A_direct	正常条件
 one’s mind	C_deferred	
 related issues	C_deferred	
 specific way	C_deferred	
-suspend judgment	B_check	
+suspend judgment	A_direct	悬置判断
 them without	C_deferred	
 turning point	C_deferred	
 young man	C_deferred	
@@ -952,13 +952,13 @@ Plato’s Timaeus	W_work
 allows them	C_deferred	
 another form	C_deferred	
 carry information	C_deferred	
-classical theory	B_check	
+classical theory	A_direct	经典理论
 draws attention	C_deferred	
 early century	C_deferred	
-equal rights	B_check	
+equal rights	A_direct	平等权利
 filial piety	A_direct	孝
 generally agreed	C_deferred	
-golden mountain	B_check	
+golden mountain	A_direct	金山
 intentional actions	A_direct	意向行动
 late century	C_deferred	
 latter view	C_deferred	
@@ -968,15 +968,15 @@ modal sentences	A_direct	模态语句
 moral issues	C_deferred	
 moral propositions	A_direct	道德命题
 normal human	C_deferred	
-normal modal	B_check	
+normal modal	A_direct	正规模态
 normative concepts	A_direct	规范概念
-paradigm case	B_check	
+paradigm case	A_direct	范式案例
 particular circumstances	C_deferred	
 paying attention	C_deferred	
 previous paragraph	C_deferred	
 simple theory	C_deferred	
 social interactions	C_deferred	
-social relationships	B_check	
+social relationships	A_direct	社会关系
 special role	C_deferred	
 Buddhist tradition	C_deferred	
 Enquiry concerning	W_work	
@@ -988,10 +988,10 @@ closely linked	C_deferred
 deductive reasoning	A_direct	演绎推理
 evidence suggests	C_deferred	
 far away	C_deferred	
-general term	B_check	
+general term	A_direct	一般词项
 good consequences	C_deferred	
 human cognitive	C_deferred	
-human consciousness	B_check	
+human consciousness	A_direct	人类意识
 immune system	C_deferred	
 important issue	C_deferred	
 important respects	C_deferred	
@@ -1005,26 +1005,26 @@ moral sentences	A_direct	道德语句
 particular time	C_deferred	
 quantified modal logic	A_direct	量化模态逻辑
 random sequences	A_direct	随机序列
-rational principles	B_check	
+rational principles	A_direct	理性原则
 reference point	C_deferred	
 relatively simple	C_deferred	
 relatively small	C_deferred	
 standard way	C_deferred	
 strong evidence	C_deferred	
 strong form	C_deferred	
-theoretical knowledge	B_check	
+theoretical knowledge	A_direct	理论知识
 various versions	C_deferred	
 God’s power	C_deferred	
 Ibn Sina’s	I_person	
-Women’s Rights	B_check	
+Women’s Rights	A_direct	女性权利
 analytic-synthetic distinction	A_direct	分析-综合区分
 another issue	C_deferred	
 another option	C_deferred	
 another person’s	C_deferred	
 biological systems	C_deferred	
-circular motion	B_check	
+circular motion	A_direct	圆周运动
 competing theories	C_deferred	
-created beings	B_check	
+created beings	A_direct	受造物
 declarative sentences	A_direct	陈述句
 ethical concerns	C_deferred	
 fair equality	C_deferred	
@@ -1036,7 +1036,7 @@ noun phrase	A_direct	名词短语
 plausible account	C_deferred	
 renewed interest	C_deferred	
 right hand	C_deferred	
-secondary meaning	B_check	
+secondary meaning	A_direct	次要含义
 several times	C_deferred	
 social movements	C_deferred	
 true without	C_deferred	
@@ -1045,18 +1045,18 @@ without qualification	C_deferred
 cases involving	C_deferred	
 causal account	A_direct	因果说明
 central importance	C_deferred	
-civil law	B_check	
+civil law	A_direct	民法
 conscious state	A_direct	意识状态
-constituent parts	B_check	
+constituent parts	A_direct	构成部分
 contained within	C_deferred	
 created world	C_deferred	
 detailed analysis	C_deferred	
 epistemological problem	C_deferred	
-essential feature	B_check	
+essential feature	A_direct	本质特征
 explained away	C_deferred	
 individual constants	A_direct	个体常项
 individual substance	A_direct	个体实体
-mathematical reasoning	B_check	
+mathematical reasoning	A_direct	数学推理
 mean something	C_deferred	
 mere means	C_deferred	
 modal notions	A_direct	模态概念
@@ -1079,7 +1079,7 @@ Zhu Xi’s	I_person
 along similar	C_deferred	
 brute luck	A_direct	原生运气
 certain sense	C_deferred	
-concrete entities	B_check	
+concrete entities	A_direct	具体实体
 contemporary political	C_deferred	
 critical reflection	C_deferred	
 distinctive kind	C_deferred	
@@ -1107,35 +1107,35 @@ prime numbers	A_direct	素数
 question concerning	C_deferred	
 rival theories	C_deferred	
 science itself	C_deferred	
-scientific understanding	B_check	
+scientific understanding	A_direct	科学理解
 social factors	C_deferred	
 supervenience thesis	A_direct	随附论题
 trivially true	C_deferred	
 true self	C_deferred	
 universal laws	A_direct	普遍规律
 von Mises	I_person	
-welfare function	B_check	
+welfare function	A_direct	福利函数
 Essay Concerning Human	W_work	
 Islamic world	C_deferred	
 Kant’s Moral	C_deferred	
-absolutely necessary	B_check	
+absolutely necessary	A_direct	绝对必然的
 central concern	C_deferred	
 civitate dei	W_work	
-created substances	B_check	
+created substances	A_direct	受造实体
 directly aware	C_deferred	
-distinct perception	B_check	
+distinct perception	A_direct	清晰知觉
 external reasons	A_direct	外在理由
-field equations	B_check	
+field equations	A_direct	场方程
 finite time	C_deferred	
 four main	C_deferred	
 four types	C_deferred	
 growing interest	C_deferred	
 human needs	C_deferred	
-intended interpretation	B_check	
-intrinsic reality	B_check	
+intended interpretation	A_direct	预期解释
+intrinsic reality	A_direct	内在实在
 issue concerns	C_deferred	
 life itself	C_deferred	
-mathematical knowledge	B_check	
+mathematical knowledge	A_direct	数学知识
 medieval thinkers	C_deferred	
 metaphysical views	C_deferred	
 natural resources	C_deferred	
@@ -1147,84 +1147,84 @@ third party	C_deferred
 widely known	C_deferred	
 without regard	C_deferred	
 Another view	C_deferred	
-Morning Star	B_check	
+Morning Star	A_direct	晨星
 Simpson’s paradox	A_direct	辛普森悖论
 active role	C_deferred	
 affective states	A_direct	情感状态
 certain amount	C_deferred	
-cognitive value	B_check	
+cognitive value	A_direct	认知价值
 color vision	C_deferred	
 commonly accepted	C_deferred	
-computational systems	B_check	
+computational systems	A_direct	计算系统
 contemporary debate	C_deferred	
-epistemic position	B_check	
+epistemic position	A_direct	认知立场
 experimental work	C_deferred	
 extended discussion	C_deferred	
-extensive form	B_check	
+extensive form	A_direct	扩展式
 following principle	C_deferred	
 important source	C_deferred	
 it’s hard	C_deferred	
-literal meaning	B_check	
+literal meaning	A_direct	字面意义
 morning hours	C_deferred	
 natural processes	C_deferred	
 next generation	C_deferred	
-objectively valid	B_check	
-paradigm cases	B_check	
+objectively valid	A_direct	客观有效的
+paradigm cases	A_direct	范式案例
 pioneering work	C_deferred	
 political theorists	C_deferred	
-political values	B_check	
+political values	A_direct	政治价值
 previous sections	C_deferred	
 rational agency	A_direct	理性能动性
 religious experiences	A_direct	宗教经验
 research questions	C_deferred	
 sensory experiences	A_direct	感官经验
 sentence meaning	A_direct	语句意义
-social contract theory	B_check	
+social contract theory	A_direct	社会契约论
 textual evidence	C_deferred	
-type token	B_check	
-universal Turing	B_check	
+type token	A_direct	类型与个例
+universal Turing	A_direct	通用图灵
 visual system	C_deferred	
 Gifford lectures	W_work	
 Others including	C_deferred	
 along similar lines	C_deferred	
 another type	C_deferred	
-background theory	B_check	
-basic level	B_check	
+background theory	A_direct	背景理论
+basic level	A_direct	基本层次
 causal reasoning	A_direct	因果推理
-cause principle	B_check	
+cause principle	A_direct	原因原则
 certain actions	C_deferred	
 certain mental	C_deferred	
 direct control	C_deferred	
-external reality	B_check	
-facie duty	B_check	
+external reality	A_direct	外部实在
+facie duty	C_deferred	
 final analysis	C_deferred	
 functional roles	A_direct	功能角色
 high level	C_deferred	
 important features	C_deferred	
 intellectual life	C_deferred	
 internal relations	A_direct	内在关系
-kinetic theory	B_check	
+kinetic theory	A_direct	运动论
 least four	C_deferred	
 left behind	C_deferred	
 less plausible	C_deferred	
-logically independent	B_check	
+logically independent	A_direct	逻辑独立的
 main focus	C_deferred	
-mathematical truth	B_check	
-natural philosopher	B_check	
+mathematical truth	A_direct	数学真理
+natural philosopher	A_direct	自然哲学家
 next step	C_deferred	
 ordinary English	C_deferred	
 ordinary experience	C_deferred	
-philosophical concepts	B_check	
+philosophical concepts	A_direct	哲学概念
 philosophical point	C_deferred	
-physical entities	B_check	
+physical entities	A_direct	物理实体
 possible without	C_deferred	
-purely descriptive	B_check	
+purely descriptive	A_direct	纯描述性的
 qualitative properties	A_direct	质性属性
-real entities	B_check	
-relative frequencies	B_check	
+real entities	A_direct	实在实体
+relative frequencies	A_direct	相对频率
 small part	C_deferred	
-social goods	B_check	
-standard interpretation	B_check	
+social goods	A_direct	社会善品
+standard interpretation	A_direct	标准解释
 states like	C_deferred	
 various philosophical	C_deferred	
 whole universe	C_deferred	
@@ -1232,35 +1232,35 @@ Bell’s Theorem	A_direct	贝尔定理
 Greek philosophers	C_deferred	
 Ibn Rushd’s	I_person	
 It’s worth	C_deferred	
-Learning Theory	B_check	
+Learning Theory	A_direct	学习理论
 auxiliary hypotheses	A_direct	辅助假说
-brain states	B_check	
+brain states	A_direct	大脑状态
 bridge principles	A_direct	桥接原则
 center stage	C_deferred	
-component parts	B_check	
+component parts	A_direct	组成部分
 correlated equilibrium	A_direct	相关均衡
 descriptive psychology	A_direct	描述心理学
 early stage	C_deferred	
 empirical study	C_deferred	
 evil actions	C_deferred	
-false proposition	B_check	
+false proposition	A_direct	假命题
 famous example	C_deferred	
 following definition	C_deferred	
-game theoretic	B_check	
+game theoretic	C_deferred	
 greater detail	C_deferred	
 human capacities	C_deferred	
-individual agents	B_check	
-individual objects	B_check	
+individual agents	A_direct	个体行动者
+individual objects	A_direct	个别对象
 liberal democracies	C_deferred	
-linguistic expression	B_check	
-logically true	B_check	
+linguistic expression	A_direct	语言表达式
+logically true	A_direct	逻辑真的
 main difference	C_deferred	
 metaphysical issues	C_deferred	
 modern scholars	C_deferred	
 null hypothesis	A_direct	零假设
 ontological questions	C_deferred	
-phenomenally conscious	B_check	
-pointed Kripke	B_check	
+phenomenally conscious	C_deferred	
+pointed Kripke	C_deferred	
 precise nature	C_deferred	
 semantic rules	A_direct	语义规则
 single individual	C_deferred	
@@ -1278,15 +1278,15 @@ Recent research	C_deferred
 argument depends	C_deferred	
 binary relations	A_direct	二元关系
 certain contexts	C_deferred	
-classical first-order	B_check	
+classical first-order	A_direct	经典一阶
 common kind	C_deferred	
 conceptual resources	C_deferred	
 debate concerning	C_deferred	
 distinct objects	C_deferred	
 entailment relation	A_direct	蕴涵关系
 every moment	C_deferred	
-first-order predicate	B_check	
-fundamental properties	B_check	
+first-order predicate	A_direct	一阶谓词
+fundamental properties	A_direct	基本属性
 fundamental questions	C_deferred	
 logical works	C_deferred	
 material conditions	C_deferred	
@@ -1295,9 +1295,9 @@ object itself	C_deferred
 one’s belief	C_deferred	
 option luck	A_direct	选项运气
 particular set	C_deferred	
-perfectly natural properties	B_check	
+perfectly natural properties	A_direct	完全自然属性
 philosophical implications	C_deferred	
-physical science	B_check	
+physical science	A_direct	物理科学
 political communities	C_deferred	
 population size	C_deferred	
 possible values	C_deferred	
@@ -1310,16 +1310,16 @@ usually understood	C_deferred
 well suited	C_deferred	
 words like	C_deferred	
 Darwin’s theory	C_deferred	
-Mechanistic explanations	B_check	
-Pragmatic Theory	B_check	
+Mechanistic explanations	A_direct	机制解释
+Pragmatic Theory	A_direct	实用主义理论
 adequate theory	C_deferred	
 causal chains	A_direct	因果链
 central feature	C_deferred	
-cognitive significance	B_check	
+cognitive significance	A_direct	认知意义
 conceptual engineering	A_direct	概念工程
 contingent truths	A_direct	偶然真理
 crucial question	C_deferred	
-differential equations	B_check	
+differential equations	A_direct	微分方程
 early Greek	C_deferred	
 empirical fact	C_deferred	
 environmental factors	C_deferred	
@@ -1331,13 +1331,13 @@ four years	C_deferred
 historical background	C_deferred	
 human free	C_deferred	
 human interests	C_deferred	
-intellectual cognition	B_check	
+intellectual cognition	A_direct	理智认知
 interesting questions	C_deferred	
-non-actual possible	B_check	
+non-actual possible	C_deferred	
 normative power	A_direct	规范权力
-ontologically dependent	B_check	
+ontologically dependent	A_direct	本体论依赖的
 particular attention	C_deferred	
-physical effects	B_check	
+physical effects	A_direct	物理效应
 prime number	A_direct	素数
 problems arise	C_deferred	
 proper object	C_deferred	
@@ -1346,50 +1346,50 @@ published work	C_deferred
 relies upon	C_deferred	
 revolves around	C_deferred	
 third century	C_deferred	
-welfare level	B_check	
+welfare level	A_direct	福利水平
 Another line	C_deferred	
 Locke’s account	C_deferred	
 act upon	C_deferred	
-aesthetic qualities	B_check	
+aesthetic qualities	A_direct	审美性质
 allowed him	C_deferred	
 certain beliefs	C_deferred	
 direct experience	C_deferred	
-dynamical system	B_check	
+dynamical system	A_direct	动力系统
 early stages	C_deferred	
-electromagnetic field	B_check	
+electromagnetic field	A_direct	电磁场
 epistemological issues	C_deferred	
 every point	C_deferred	
 example according	C_deferred	
-external relations	B_check	
+external relations	A_direct	外在关系
 following sense	C_deferred	
 general definition	C_deferred	
 individual substances	A_direct	个体实体
 introduction rule	A_direct	引入规则
-intuitionistic propositional	B_check	
+intuitionistic propositional	A_direct	直觉主义命题
 know priori	C_deferred	
 lecture notes	C_deferred	
 line labeled	C_deferred	
-metaphysical commitments	B_check	
+metaphysical commitments	A_direct	形而上学承诺
 minimal state	A_direct	最小国家
 modern sense	C_deferred	
 moral claim	C_deferred	
 philosophers working	C_deferred	
 philosophical study	C_deferred	
-physically possible	B_check	
+physically possible	A_direct	物理上可能的
 primitive recursive functions	A_direct	原始递归函数
 proper sense	C_deferred	
 related discussion	C_deferred	
 relevant respects	C_deferred	
 transcendental method	A_direct	先验方法
-true motion	B_check	
+true motion	A_direct	真实运动
 universal Turing machine	A_direct	通用图灵机
 working within	C_deferred	
 Cantor’s theorem	A_direct	康托定理
 Einstein’s theory	C_deferred	
 Gogh’s painting	C_deferred	
 Kant’s conception	C_deferred	
-Lyapunov exponents	B_check	
-Newtonian physics	B_check	
+Lyapunov exponents	A_direct	李雅普诺夫指数
+Newtonian physics	A_direct	牛顿物理学
 Prime Minister	C_deferred	
 Van Gogh’s painting	C_deferred	
 atomic facts	A_direct	原子事实
@@ -1401,7 +1401,7 @@ composite objects	A_direct	复合对象
 deductive argument	A_direct	演绎论证
 evolutionary process	C_deferred	
 finite sets	A_direct	有限集
-first-order evidence	B_check	
+first-order evidence	A_direct	一阶证据
 function symbols	A_direct	函数符号
 future research	C_deferred	
 global level	C_deferred	
@@ -1411,16 +1411,16 @@ highest degree	C_deferred
 human conduct	C_deferred	
 know anything	C_deferred	
 lively debate	C_deferred	
-mathematical statements	B_check	
-measurement outcomes	B_check	
-mental objects	B_check	
-morally obligatory	B_check	
+mathematical statements	A_direct	数学陈述
+measurement outcomes	A_direct	测量结果
+mental objects	A_direct	心理对象
+morally obligatory	A_direct	道德上义务性的
 physical process	C_deferred	
 present moment	C_deferred	
 present state	C_deferred	
 pure experience	A_direct	纯粹经验
 questions like	C_deferred	
-sensory input	B_check	
+sensory input	A_direct	感觉输入
 skeptical arguments	C_deferred	
 social arrangements	C_deferred	
 statements like	C_deferred	
@@ -1434,13 +1434,13 @@ world including	C_deferred
 Aristotle’s definition	C_deferred	
 Free Rider Problem	A_direct	搭便车问题
 Ibn Ezra’s	I_person	
-Language Semantics	B_check	
+Language Semantics	A_direct	语言语义学
 Western thought	C_deferred	
 ancient Greeks	C_deferred	
 animal behavior	C_deferred	
 best response	C_deferred	
 broadest sense	C_deferred	
-causal condition	B_check	
+causal condition	A_direct	因果条件
 classical utilitarianism	A_direct	古典功利主义
 communicative intentions	A_direct	交际意图
 complex numbers	A_direct	复数
@@ -1456,7 +1456,7 @@ ethical questions	C_deferred
 forward looking	C_deferred	
 human souls	C_deferred	
 last decade	C_deferred	
-legal rule	B_check	
+legal rule	A_direct	法律规则
 particular situation	C_deferred	
 persistence conditions	A_direct	持存条件
 phenomenal states	A_direct	现象状态
@@ -1465,24 +1465,24 @@ philosophical investigation	C_deferred
 political decisions	C_deferred	
 pure wave	C_deferred	
 purely physical	C_deferred	
-relevant properties	B_check	
+relevant properties	A_direct	相关属性
 research participants	C_deferred	
 set containing	C_deferred	
 terms used	C_deferred	
-universal principles	B_check	
+universal principles	A_direct	普遍原则
 usual way	C_deferred	
 without recourse	C_deferred	
 without using	C_deferred	
 English language	C_deferred	
 God wills	C_deferred	
 Leaving aside	C_deferred	
-Zermelo-Fraenkel set	B_check	
+Zermelo-Fraenkel set	A_direct	策梅洛—弗兰克尔集合
 Zermelo-Fraenkel set theory	A_direct	ZF 集合论
 certain social	C_deferred	
 commonly known	C_deferred	
-conceptual space	B_check	
+conceptual space	A_direct	概念空间
 contingent propositions	A_direct	偶然命题
-cultural appropriation	B_check	
+cultural appropriation	A_direct	文化挪用
 cultural practices	C_deferred	
 digital computers	C_deferred	
 divine grace	A_direct	神圣恩典
@@ -1502,12 +1502,12 @@ material substance	A_direct	物质实体
 medical care	C_deferred	
 metaphysical question	C_deferred	
 minority groups	C_deferred	
-moral code	B_check	
-normative standards	B_check	
+moral code	A_direct	道德准则
+normative standards	A_direct	规范标准
 philosophical question	C_deferred	
 physical universe	C_deferred	
 present themselves	C_deferred	
-proof interpretation	B_check	
+proof interpretation	A_direct	证明解释
 reason itself	C_deferred	
 social systems	C_deferred	
 step towards	C_deferred	
@@ -1516,16 +1516,16 @@ universal set	A_direct	全集
 valid inference	A_direct	有效推理
 without assuming	C_deferred	
 world contains	C_deferred	
-Free market	B_check	
+Free market	A_direct	自由市场
 Greek word	C_deferred	
-abstract ideas	B_check	
+abstract ideas	A_direct	抽象观念
 alternative way	C_deferred	
 answer questions	C_deferred	
 best scientific theories	C_deferred	
 causal dependence	A_direct	因果依赖
 certain facts	C_deferred	
-chaotic dynamics	B_check	
-cognitive awareness	B_check	
+chaotic dynamics	A_direct	混沌动力学
+cognitive awareness	A_direct	认知觉察
 compositional semantics	A_direct	组合语义学
 conclusion follows	C_deferred	
 conversational implicatures	A_direct	会话含义
@@ -1556,7 +1556,7 @@ relevant notion	C_deferred
 representational states	A_direct	表征状态
 scientific work	C_deferred	
 social role	C_deferred	
-speech episodes	B_check	
+speech episodes	A_direct	言语事件
 structurally similar	C_deferred	
 various reasons	C_deferred	
 women’s oppression	C_deferred	
@@ -1565,22 +1565,22 @@ Buddhist thought	C_deferred
 Cook Wilson’s	I_person	
 Negative consequences	C_deferred	
 Philosophical Foundations	C_deferred	
-approval voting	B_check	
+approval voting	A_direct	赞成投票
 authors like	C_deferred	
 background information	C_deferred	
-basic income	B_check	
+basic income	A_direct	基本收入
 belief states	A_direct	信念状态
 better able	C_deferred	
 casts doubt	C_deferred	
 causally related	C_deferred	
 certain respects	C_deferred	
 directly related	C_deferred	
-divine action	B_check	
+divine action	A_direct	神圣行动
 draws distinction	C_deferred	
 early days	C_deferred	
 early works	C_deferred	
 following question	C_deferred	
-health ethics	B_check	
+health ethics	A_direct	健康伦理学
 identity theorist	A_direct	同一论者
 important issues	C_deferred	
 individual persons	C_deferred	
@@ -1592,22 +1592,22 @@ literal sense	C_deferred
 little reason	C_deferred	
 logical constant	A_direct	逻辑常项
 logical reasoning	A_direct	逻辑推理
-logically valid	B_check	
+logically valid	A_direct	逻辑有效的
 lower levels	C_deferred	
-mathematical proofs	B_check	
-mental images	B_check	
+mathematical proofs	A_direct	数学证明
+mental images	A_direct	心理意象
 moral realists	A_direct	道德实在论者
 nonempty set	A_direct	非空集
 notable exception	C_deferred	
 now lost	C_deferred	
 philosophical perspective	C_deferred	
-physical bodies	B_check	
+physical bodies	A_direct	物理物体
 political issues	C_deferred	
 primary focus	C_deferred	
 principles governing	C_deferred	
 propositional contents	A_direct	命题内容
 public health ethics	A_direct	公共卫生伦理
-scientific concepts	B_check	
+scientific concepts	A_direct	科学概念
 stance toward	C_deferred	
 testimonial justification	A_direct	证言辩护
 unified account	C_deferred	
@@ -1621,55 +1621,55 @@ Porphyry’s Isagoge	W_work
 Recent studies	C_deferred	
 Skeptical theists	C_deferred	
 art form	C_deferred	
-biological sciences	B_check	
+biological sciences	A_direct	生物科学
 central fire	C_deferred	
 closer inspection	C_deferred	
 constitutive rules	A_direct	构成性规则
-conventional reality	B_check	
+conventional reality	A_direct	约定实在
 counterfactual conditionals	A_direct	反事实条件句
 defining feature	C_deferred	
-dynamism	B_check	
+dynamism	C_deferred	
 emotional state	A_direct	情绪状态
 ethical thought	C_deferred	
 exist outside	C_deferred	
 falls within	C_deferred	
 famous passage	C_deferred	
-fundamental theory	B_check	
+fundamental theory	A_direct	基础理论
 great detail	C_deferred	
-higher type	B_check	
+higher type	A_direct	高阶类型
 implicit measures	C_deferred	
-limiting case	B_check	
+limiting case	A_direct	极限情形
 linguistic theory	A_direct	语言学理论
-logically consistent	B_check	
+logically consistent	A_direct	逻辑一致的
 loved ones	C_deferred	
-macroscopic objects	B_check	
+macroscopic objects	A_direct	宏观物体
 main concern	C_deferred	
-mathematical model	B_check	
-metaphysical principles	B_check	
+mathematical model	A_direct	数学模型
+metaphysical principles	A_direct	形而上学原则
 modern art	C_deferred	
 morality requires	C_deferred	
 non-existent objects	A_direct	非存在对象
 one’s evidence	C_deferred	
 particular context	C_deferred	
 phenomenal unity	A_direct	现象统一性
-phenomenal world	B_check	
+phenomenal world	A_direct	现象世界
 popular culture	C_deferred	
 problems associated	C_deferred	
-rationally required	B_check	
-relative motion	B_check	
+rationally required	A_direct	理性要求的
+relative motion	A_direct	相对运动
 representational properties	A_direct	表征属性
 scientific thought	C_deferred	
 significant contributions	C_deferred	
 since according	C_deferred	
 spoken language	C_deferred	
-state coercion	B_check	
+state coercion	A_direct	国家强制
 structural requirements	C_deferred	
 syntactic structure	A_direct	句法结构
 temporal part	A_direct	时间部分
 thousand years	C_deferred	
 universal access	C_deferred	
 universally accepted	C_deferred	
-white supremacy	B_check	
+white supremacy	A_direct	白人至上主义
 within certain	C_deferred	
 Another source	C_deferred	
 Born rule	A_direct	玻恩规则
@@ -1678,32 +1678,32 @@ Relationalism	A_direct	关系论
 assets frege-logic	C_deferred	
 background beliefs	C_deferred	
 built upon	C_deferred	
-complete theory	B_check	
+complete theory	A_direct	完备理论
 complex systems	C_deferred	
 death penalty	C_deferred	
 direct evidence	C_deferred	
 empirical world	C_deferred	
-internal states	B_check	
-jointly sufficient	B_check	
+internal states	A_direct	内部状态
+jointly sufficient	A_direct	共同充分的
 last resort	C_deferred	
-living organisms	B_check	
+living organisms	A_direct	生命有机体
 logically impossible	C_deferred	
-logically necessary	B_check	
+logically necessary	A_direct	逻辑必然的
 material substances	A_direct	物质实体
-mental concepts	B_check	
+mental concepts	A_direct	心理概念
 moral questions	C_deferred	
 necessarily involves	C_deferred	
 norms governing	C_deferred	
-omnipotent agent	B_check	
+omnipotent agent	A_direct	全能行动者
 philosophical activity	C_deferred	
 philosophical methodology	A_direct	哲学方法论
 political culture	C_deferred	
 purely mathematical	C_deferred	
 regard them	C_deferred	
 satisfactory account	C_deferred	
-scientific psychology	B_check	
-target systems	B_check	
-temporal experience	B_check	
+scientific psychology	A_direct	科学心理学
+target systems	A_direct	目标系统
+temporal experience	A_direct	时间经验
 within particular	C_deferred	
 Cognitive impressions	A_direct	认知印象
 German Idealists	C_deferred	
@@ -1711,7 +1711,7 @@ God’s creation	C_deferred
 Lewis’s account	C_deferred	
 accidental forms	A_direct	偶性形式
 ancient times	C_deferred	
-causal history	B_check	
+causal history	A_direct	因果历史
 causally responsible	C_deferred	
 certain time	C_deferred	
 close attention	C_deferred	
@@ -1719,22 +1719,22 @@ common way	C_deferred
 correct interpretation	C_deferred	
 counterfactual dependence	A_direct	反事实依赖
 draw distinction	C_deferred	
-empirical methods	B_check	
+empirical methods	A_direct	经验方法
 entities like	C_deferred	
-existentially quantified	B_check	
+existentially quantified	A_direct	存在量化的
 experimental method	R_registered	
 false since	C_deferred	
 feminist approaches	C_deferred	
 full understanding	C_deferred	
 general agreement	C_deferred	
 genuine knowledge	C_deferred	
-global Lyapunov	B_check	
+global Lyapunov	A_direct	全局李雅普诺夫
 hand side	C_deferred	
 help explain	C_deferred	
 intellectual development	C_deferred	
 legal practice	C_deferred	
 lends itself	C_deferred	
-logical notions	B_check	
+logical notions	A_direct	逻辑概念
 main philosophical	C_deferred	
 nominal essences	A_direct	名义本质
 noun phrases	A_direct	名词短语
@@ -1765,19 +1765,19 @@ arguments based	C_deferred
 basic elements	C_deferred	
 best outcome	C_deferred	
 best thought	C_deferred	
-causal activity	B_check	
+causal activity	A_direct	因果活动
 certain level	C_deferred	
-classical model	B_check	
+classical model	A_direct	经典模型
 computer scientists	C_deferred	
 dispositional properties	A_direct	倾向属性
-epistemic role	B_check	
+epistemic role	A_direct	认知角色
 epistemological questions	C_deferred	
 existential statements	A_direct	存在陈述
 explicitly stated	C_deferred	
 fair coin	C_deferred	
 half century	C_deferred	
 help others	C_deferred	
-individual organisms	B_check	
+individual organisms	A_direct	个体有机体
 influential work	C_deferred	
 large scale	C_deferred	
 leave open	C_deferred	
@@ -1785,26 +1785,26 @@ legal theorists	C_deferred
 less obvious	C_deferred	
 long enough	C_deferred	
 long term	C_deferred	
-metaphysical claims	B_check	
+metaphysical claims	A_direct	形而上学主张
 modern Western	C_deferred	
-motivating reasons	B_check	
-observable phenomena	B_check	
+motivating reasons	A_direct	动机性理由
+observable phenomena	A_direct	可观察现象
 obviously true	C_deferred	
 overall good	C_deferred	
-person affecting	B_check	
+person affecting	A_direct	影响个人的
 philosophical analyses	C_deferred	
 philosophical approach	C_deferred	
 positive value	C_deferred	
 principled way	C_deferred	
 public announcements	C_deferred	
 public opinion	C_deferred	
-rational capacities	B_check	
+rational capacities	A_direct	理性能力
 relatively recent	C_deferred	
 right reasons	C_deferred	
 situation semantics	A_direct	情境语义学
-spatial relations	B_check	
+spatial relations	A_direct	空间关系
 typically understood	C_deferred	
-universal concepts	B_check	
+universal concepts	A_direct	普遍概念
 universal generalization	A_direct	全称概括
 using them	C_deferred	
 Another strategy	C_deferred	
@@ -1813,7 +1813,7 @@ Aristotle’s text	C_deferred
 Central Questions	C_deferred	
 God’s creative	C_deferred	
 Ibn Gabirol's	I_person	
-bodily movements	B_check	
+bodily movements	A_direct	身体运动
 cause harm	C_deferred	
 clear distinction	C_deferred	
 common interests	C_deferred	
@@ -1825,7 +1825,7 @@ empirical claim	C_deferred
 epistemic virtues	A_direct	理智德性
 ethical views	C_deferred	
 every single	C_deferred	
-finite minds	B_check	
+finite minds	A_direct	有限心灵
 fundamental difference	C_deferred	
 gain knowledge	C_deferred	
 general level	C_deferred	
@@ -1833,64 +1833,64 @@ general question	C_deferred
 good character	C_deferred	
 greatest happiness	A_direct	最大幸福
 human reasoning	C_deferred	
-human right	B_check	
-implicit biases	B_check	
+human right	A_direct	人权
+implicit biases	A_direct	内隐偏见
 individual essence	A_direct	个体本质
 language learning	C_deferred	
 latter claim	C_deferred	
 linguistic practices	C_deferred	
-logic systems	B_check	
+logic systems	A_direct	逻辑系统
 logical entailment	A_direct	逻辑蕴涵
-metaphysical explanations	B_check	
-modal status	B_check	
-moral skeptics	B_check	
+metaphysical explanations	A_direct	形而上学解释
+modal status	A_direct	模态地位
+moral skeptics	A_direct	道德怀疑论者
 morally neutral	C_deferred	
 mutually beneficial	C_deferred	
 normative questions	C_deferred	
 others think	C_deferred	
 particular importance	C_deferred	
 political activity	C_deferred	
-political principles	B_check	
+political principles	A_direct	政治原则
 pregnant women	C_deferred	
-simple type	B_check	
+simple type	A_direct	简单类型
 sixth century	C_deferred	
 social contexts	C_deferred	
 something important	C_deferred	
 something true	C_deferred	
-spacetime structure	B_check	
+spacetime structure	A_direct	时空结构
 stance towards	C_deferred	
-structural equations	B_check	
+structural equations	A_direct	结构方程
 sufficiently strong	C_deferred	
 three-valued logic	A_direct	三值逻辑
 truth tables	A_direct	真值表
-unified theory	B_check	
-unobservable entities	B_check	
+unified theory	A_direct	统一理论
+unobservable entities	A_direct	不可观察实体
 valid arguments	A_direct	有效论证
 Atlantic slavery	C_deferred	
 English sentence	C_deferred	
 Every physical	C_deferred	
-Natural Language Semantics	B_check	
+Natural Language Semantics	A_direct	自然语言语义学
 Rights Movement	C_deferred	
 argument based	C_deferred	
 axiomatic system	A_direct	公理系统
-behavioral dispositions	B_check	
+behavioral dispositions	A_direct	行为倾向
 bridge laws	A_direct	桥接定律
 categorical propositions	A_direct	直言命题
 central theme	C_deferred	
-cognitive systems	B_check	
+cognitive systems	A_direct	认知系统
 competing hypotheses	C_deferred	
 conceptual frameworks	A_direct	概念框架
-contingent facts	B_check	
+contingent facts	A_direct	偶然事实
 credence functions	A_direct	信念度函数
 difficult questions	C_deferred	
 every element	C_deferred	
 extend beyond	C_deferred	
 external conditions	C_deferred	
-field theories	B_check	
+field theories	A_direct	场论
 finite sequence	A_direct	有限序列
 free actions	A_direct	自由行动
-free choices	B_check	
-fundamental concepts	B_check	
+free choices	A_direct	自由选择
+fundamental concepts	A_direct	基本概念
 fundamental particles	C_deferred	
 fundamental problem	C_deferred	
 grouped together	C_deferred	
@@ -1902,7 +1902,7 @@ logical problem	C_deferred
 member units	C_deferred	
 metaphysical view	C_deferred	
 narrower sense	C_deferred	
-naturalistic account	B_check	
+naturalistic account	A_direct	自然主义说明
 nothing like	C_deferred	
 objective knowledge	C_deferred	
 philosophical perspectives	C_deferred	
@@ -1910,13 +1910,13 @@ physical quantities	C_deferred
 place relation	C_deferred	
 political economic	C_deferred	
 positive integers	A_direct	正整数
-potentially infinite	B_check	
+potentially infinite	A_direct	潜无限的
 prime example	C_deferred	
 principle according	C_deferred	
-probability assignments	B_check	
-psychological laws	B_check	
+probability assignments	A_direct	概率赋值
+psychological laws	A_direct	心理规律
 purely qualitative	C_deferred	
-quantum probabilities	B_check	
+quantum probabilities	A_direct	量子概率
 raise questions	C_deferred	
 recent times	C_deferred	
 relevant facts	C_deferred	
@@ -1928,8 +1928,8 @@ sexual pleasure	C_deferred
 something akin	C_deferred	
 stark contrast	C_deferred	
 systematic way	C_deferred	
-ten modes	B_check	
-theoretical commitments	B_check	
+ten modes	A_direct	十式
+theoretical commitments	A_direct	理论承诺
 universal quantifiers	A_direct	全称量词
 various parts	C_deferred	
 world history	C_deferred	
@@ -1939,16 +1939,16 @@ Jewish sage	C_deferred
 Kant’s Critique	W_work	
 Locke’s theory	C_deferred	
 agent-relative agent-neutral	A_direct	行动者相对-行动者中立
-auxiliary assumptions	B_check	
+auxiliary assumptions	A_direct	辅助假设
 broad content	A_direct	宽内容
 classical concepts	C_deferred	
-complete description	B_check	
+complete description	A_direct	完整描述
 conceptual schemes	A_direct	概念图式
 deeply influenced	C_deferred	
 digital computer	C_deferred	
 eqref eqn	C_deferred	
-ethical principles	B_check	
-folk psychological	B_check	
+ethical principles	A_direct	伦理原则
+folk psychological	A_direct	常识心理学的
 function defined	C_deferred	
 general method	C_deferred	
 happy life	C_deferred	
@@ -1960,14 +1960,14 @@ life without	C_deferred
 logical consequences	A_direct	逻辑后承
 logical operations	A_direct	逻辑运算
 main types	C_deferred	
-metaphysical thesis	B_check	
+metaphysical thesis	A_direct	形而上学论题
 moral persons	C_deferred	
 one's evidence	C_deferred	
 particular occasion	C_deferred	
 philosophical history	C_deferred	
-priori principles	B_check	
+priori principles	A_direct	先天原则
 proposed solution	C_deferred	
-propositions expressed	B_check	
+propositions expressed	A_direct	所表达的命题
 pure concepts	A_direct	纯粹概念
 reasonably reject	C_deferred	
 specific type	C_deferred	
@@ -1978,7 +1978,7 @@ veridical perceptions	A_direct	真实知觉
 whole range	C_deferred	
 without believing	C_deferred	
 Another point	C_deferred	
-Confucian ethics	B_check	
+Confucian ethics	A_direct	儒家伦理学
 Feminist Thought	C_deferred	
 God’s commands	C_deferred	
 God’s presence	C_deferred	
@@ -1986,7 +1986,7 @@ Hume’s argument	C_deferred
 International Congress	C_deferred	
 Locke’s view	C_deferred	
 Problem posed	C_deferred	
-aesthetic objects	B_check	
+aesthetic objects	A_direct	审美对象
 alternative accounts	C_deferred	
 around them	C_deferred	
 clearly false	C_deferred	
@@ -1995,7 +1995,7 @@ counterpart relation	A_direct	对应体关系
 cultural groups	C_deferred	
 democratic politics	C_deferred	
 epistemic principles	A_direct	认识原则
-formal theories	B_check	
+formal theories	A_direct	形式理论
 generally regarded	C_deferred	
 helps explain	C_deferred	
 higher pleasures	A_direct	高级快乐
@@ -2003,16 +2003,16 @@ information technologies	C_deferred
 logical matrices	A_direct	逻辑矩阵
 love God	C_deferred	
 many-valued logics	A_direct	多值逻辑
-mathematical sciences	B_check	
+mathematical sciences	A_direct	数学科学
 naturalized epistemology	A_direct	自然化认识论
 necessarily false	C_deferred	
 normative principles	A_direct	规范原则
-physical causes	B_check	
+physical causes	A_direct	物理原因
 physical event	A_direct	物理事件
-physical nature	B_check	
-political equality	B_check	
+physical nature	A_direct	物理自然
+political equality	A_direct	政治平等
 political implications	C_deferred	
-primary meaning	B_check	
+primary meaning	A_direct	基本意义
 provides evidence	C_deferred	
 questions raised	C_deferred	
 relevant logics	A_direct	相关逻辑
@@ -2025,48 +2025,48 @@ special relationship	C_deferred
 special sort	C_deferred	
 specific features	C_deferred	
 theistic belief	A_direct	有神论信念
-theorem prover	B_check	
+theorem prover	A_direct	定理证明器
 theoretical reasoning	A_direct	理论推理
 theory since	C_deferred	
-third man	B_check	
+third man	A_direct	第三人
 throughout history	C_deferred	
-true statements	B_check	
-voting method	B_check	
+true statements	A_direct	真陈述
+voting method	A_direct	投票方法
 whatever else	C_deferred	
 worth considering	C_deferred	
 Arrow’s Theorem	A_direct	阿罗定理
 Chinese texts	C_deferred	
-Church’s Type	B_check	
+Church’s Type	A_direct	丘奇类型
 Church’s Type Theory	A_direct	丘奇类型论
 Illocutionary acts	A_direct	以言行事行为
 Legal moralism	A_direct	法律道德主义
 Similar reasons	C_deferred	
 Wittgenstein’s Tractatus	W_work	
 agent acts	C_deferred	
-alternative hypotheses	B_check	
+alternative hypotheses	A_direct	备择假设
 basic physical	C_deferred	
-causal factor	B_check	
+causal factor	A_direct	因果因素
 certain point	C_deferred	
 correct account	C_deferred	
 critical analysis	C_deferred	
 democratic process	C_deferred	
-direct awareness	B_check	
+direct awareness	A_direct	直接意识
 emphasis upon	C_deferred	
-empirical success	B_check	
+empirical success	A_direct	经验成功
 epistemic possibility	A_direct	认识可能性
 error theorist	A_direct	错误论者
 explicit material	C_deferred	
 extreme form	C_deferred	
 following conditions	C_deferred	
 following four	C_deferred	
-formal definition	B_check	
+formal definition	A_direct	形式定义
 forty years	C_deferred	
 fundamental nature	C_deferred	
 generally understood	C_deferred	
 great interest	C_deferred	
 historical events	C_deferred	
 historical record	C_deferred	
-intrinsically bad	B_check	
+intrinsically bad	A_direct	内在恶的
 introduction rules	A_direct	引入规则
 intuitionistic mathematics	A_direct	直觉主义数学
 large body	C_deferred	
@@ -2086,15 +2086,15 @@ part due	C_deferred
 phenomenological tradition	C_deferred	
 philosophical doctrine	C_deferred	
 potential problem	C_deferred	
-practical deliberation	B_check	
-primary function	B_check	
+practical deliberation	A_direct	实践慎思
+primary function	A_direct	主要功能
 problems concerning	C_deferred	
 processes involved	C_deferred	
 professional philosophers	C_deferred	
 proper way	C_deferred	
 provide justification	C_deferred	
 provide reasons	C_deferred	
-psychological explanation	B_check	
+psychological explanation	A_direct	心理学解释
 published works	C_deferred	
 radical skepticism	A_direct	激进怀疑论
 recent development	C_deferred	
@@ -2134,9 +2134,9 @@ certain form	C_deferred
 choice sequences	A_direct	选择序列
 cognitive system	A_direct	认知系统
 command theory	A_direct	命令论
-common natures	B_check	
+common natures	A_direct	共同本性
 complex Ideas	A_direct	复杂观念
-conscious awareness	B_check	
+conscious awareness	A_direct	意识觉察
 considerable influence	C_deferred	
 contemporary discussion	C_deferred	
 contemporary work	C_deferred	
@@ -2146,7 +2146,7 @@ crucial difference	C_deferred
 current theories	C_deferred	
 data analysis	C_deferred	
 debate concerns	C_deferred	
-distinct perceptions	B_check	
+distinct perceptions	A_direct	清晰知觉
 every kind	C_deferred	
 every property	C_deferred	
 every state	C_deferred	
@@ -2155,7 +2155,7 @@ far removed	C_deferred
 feminist work	C_deferred	
 functional calculus	A_direct	函项演算
 human form	C_deferred	
-ideal conditions	B_check	
+ideal conditions	A_direct	理想条件
 individual human beings	C_deferred	
 influential account	C_deferred	
 latter kind	C_deferred	
@@ -2163,28 +2163,28 @@ law itself	C_deferred
 local motion	R_registered	
 logical empiricist	A_direct	逻辑经验主义者
 logical equivalence	A_direct	逻辑等价
-mathematical sentences	B_check	
-mathematical terms	B_check	
+mathematical sentences	A_direct	数学句子
+mathematical terms	A_direct	数学术语
 maximize expected	C_deferred	
-modal fiction	B_check	
+modal fiction	A_direct	模态虚构
 moral nihilism	A_direct	道德虚无主义
-moral order	B_check	
+moral order	A_direct	道德秩序
 non-epistemic values	A_direct	非认识价值
 nothing wrong	C_deferred	
-possible experience	B_check	
+possible experience	A_direct	可能经验
 present time	C_deferred	
-propositional modal	B_check	
+propositional modal	A_direct	命题模态
 psychological continuity	A_direct	心理连续性
-public discourse	B_check	
+public discourse	A_direct	公共话语
 rational choice theory	A_direct	理性选择理论
 reality itself	C_deferred	
 religious reasons	C_deferred	
-sense organ	B_check	
+sense organ	A_direct	感觉器官
 significant degree	C_deferred	
 social power	C_deferred	
-sublunary world	B_check	
+sublunary world	A_direct	月下世界
 teleological judgment	A_direct	目的论判断
-weakly dominated	B_check	
+weakly dominated	A_direct	弱劣的
 Aristotelian conception	C_deferred	
 Black men	C_deferred	
 Buddhist philosophers	C_deferred	
@@ -2198,14 +2198,14 @@ analytic feminists	C_deferred
 arrow pointing	C_deferred	
 auditory experience	A_direct	听觉经验
 axiomatic theory	A_direct	公理理论
-basic features	B_check	
+basic features	A_direct	基本特征
 biomedical research	C_deferred	
-character trait	B_check	
+character trait	A_direct	品格特质
 characteristic feature	C_deferred	
 close relationship	C_deferred	
 cognitive phenomenology	A_direct	认知现象学
 commonly referred	C_deferred	
-complex sentences	B_check	
+complex sentences	A_direct	复合句
 despite appearances	C_deferred	
 empirical inquiry	C_deferred	
 evolutionarily stable	A_direct	演化稳定的
@@ -2215,7 +2215,7 @@ experimental data	C_deferred
 extends beyond	C_deferred	
 external senses	A_direct	外感觉
 fits well	C_deferred	
-formal features	B_check	
+formal features	A_direct	形式特征
 fundamental question	C_deferred	
 human bodies	C_deferred	
 human lives	C_deferred	
@@ -2223,7 +2223,7 @@ imitation game	A_direct	模仿游戏
 important works	C_deferred	
 including human	C_deferred	
 individual choice	C_deferred	
-infinitely small	B_check	
+infinitely small	A_direct	无限小
 intentional contents	A_direct	意向内容
 intuitive notion	C_deferred	
 language users	C_deferred	
@@ -2231,8 +2231,8 @@ late twentieth	C_deferred
 lexical items	A_direct	词汇项
 lies behind	C_deferred	
 lies beyond	C_deferred	
-linguistic data	B_check	
-mathematical theorems	B_check	
+linguistic data	A_direct	语言数据
+mathematical theorems	A_direct	数学定理
 medical research	C_deferred	
 methods used	C_deferred	
 modal systems	A_direct	模态系统
@@ -2251,8 +2251,8 @@ people believe	C_deferred
 people’s lives	C_deferred	
 philosophical concerns	C_deferred	
 philosophical systems	C_deferred	
-physical body	B_check	
-political conception	B_check	
+physical body	A_direct	物理物体
+political conception	A_direct	政治构想
 posterior probabilities	A_direct	后验概率
 primitive notion	A_direct	原始概念
 problems facing	C_deferred	
@@ -2260,37 +2260,37 @@ programming language	C_deferred
 property dualism	A_direct	属性二元论
 provide basis	C_deferred	
 reflect upon	C_deferred	
-religious discourse	B_check	
+religious discourse	A_direct	宗教话语
 role within	C_deferred	
 scholarly debate	C_deferred	
-scientific evidence	B_check	
-scientific hypotheses	B_check	
+scientific evidence	A_direct	科学证据
+scientific hypotheses	A_direct	科学假设
 since nothing	C_deferred	
 single object	C_deferred	
-social preference	B_check	
+social preference	A_direct	社会偏好
 speaker’s intention	A_direct	说话者意图
-statistical evidence	B_check	
-subject object	B_check	
+statistical evidence	A_direct	统计证据
+subject object	A_direct	主体—客体
 systematic account	C_deferred	
 time instant	A_direct	时间瞬间
 total number	C_deferred	
-untruthful statement	B_check	
+untruthful statement	A_direct	虚假陈述
 various arguments	C_deferred	
 wholly distinct	C_deferred	
 wise man	C_deferred	
-wrong action	B_check	
+wrong action	A_direct	错误行动
 Anne Conway	I_person	
 Father Son	C_deferred	
 God’s absolute	C_deferred	
 Greek thought	C_deferred	
 Grundlagen der	W_work	
 Human perfection	C_deferred	
-Individual autonomy	B_check	
+Individual autonomy	A_direct	个人自主
 Latin American feminist	C_deferred	
 Latin American philosophers	C_deferred	
 White women	C_deferred	
 across generations	C_deferred	
-act freely	B_check	
+act freely	A_direct	自由行动
 adult human	C_deferred	
 aesthetic experiences	A_direct	审美经验
 argument relies	C_deferred	
@@ -2298,8 +2298,8 @@ better position	C_deferred
 black Americans	C_deferred	
 careful attention	C_deferred	
 causally connected	C_deferred	
-central concepts	B_check	
-central notion	B_check	
+central concepts	A_direct	核心概念
+central notion	A_direct	核心观念
 certainly true	C_deferred	
 classic example	C_deferred	
 coalition logic	A_direct	联盟逻辑
@@ -2312,30 +2312,30 @@ default logic	A_direct	默认逻辑
 developed theory	C_deferred	
 differ significantly	C_deferred	
 direct influence	C_deferred	
-divine commands	B_check	
+divine commands	A_direct	神圣命令
 draws upon	C_deferred	
 epistemic authority	A_direct	认识权威
 exist necessarily	C_deferred	
 feminist critiques	C_deferred	
-formal framework	B_check	
+formal framework	A_direct	形式框架
 framework within	C_deferred	
 future time	C_deferred	
 held together	C_deferred	
 high levels	C_deferred	
-human law	B_check	
+human law	A_direct	人法
 ice cream	C_deferred	
-ideal city	B_check	
+ideal city	A_direct	理想城邦
 individual level	C_deferred	
-intended meaning	B_check	
-intuitive judgments	B_check	
-legal order	B_check	
+intended meaning	A_direct	意图意义
+intuitive judgments	A_direct	直觉判断
+legal order	A_direct	法律秩序
 less attention	C_deferred	
 like God	C_deferred	
 main idea	C_deferred	
 map onto	C_deferred	
 mind-independent objects	A_direct	心灵独立对象
-moral reality	B_check	
-necessarily equivalent	B_check	
+moral reality	A_direct	道德实在
+necessarily equivalent	A_direct	必然等价的
 negative effects	C_deferred	
 normative competence	A_direct	规范能力
 notoriously difficult	C_deferred	
@@ -2344,7 +2344,7 @@ paradigmatic example	C_deferred
 particular events	C_deferred	
 philosophical commitments	C_deferred	
 philosophical papers	C_deferred	
-physical cause	B_check	
+physical cause	A_direct	物理原因
 political ideas	C_deferred	
 political organization	C_deferred	
 probability axioms	A_direct	概率公理
@@ -2352,13 +2352,13 @@ propositional justification	A_direct	命题辩护
 reduced theory	A_direct	归约理论
 reducing theory	A_direct	归约者理论
 represent them	C_deferred	
-representative government	B_check	
+representative government	A_direct	代议制政府
 resulting theory	C_deferred	
 right angles	C_deferred	
 right side	C_deferred	
 sentences express	C_deferred	
 specific cases	C_deferred	
-state action	B_check	
+state action	A_direct	国家行为
 third approach	C_deferred	
 third book	C_deferred	
 traditional account	C_deferred	
@@ -2367,16 +2367,16 @@ van Leeuwen	I_person
 widely agreed	C_deferred	
 without exception	C_deferred	
 without requiring	C_deferred	
-word meanings	B_check	
+word meanings	A_direct	词义
 David Hume’s	I_person	
 David Lewis’s	I_person	
 Dialogues concerning	W_work	
-Epistemic Condition	B_check	
+Epistemic Condition	A_direct	认知条件
 God’s attributes	C_deferred	
 Jewish philosopher	C_deferred	
 Kant holds	C_deferred	
 Medieval logicians	C_deferred	
-Newton’s laws	B_check	
+Newton’s laws	A_direct	牛顿定律
 Petersburg game	A_direct	圣彼得堡博弈
 Plato’s theory	C_deferred	
 abstract entity	A_direct	抽象实体
@@ -2386,8 +2386,8 @@ arbitrary power	C_deferred
 best described	C_deferred	
 bound together	C_deferred	
 centered around	C_deferred	
-classical interpretation	B_check	
-complete set	B_check	
+classical interpretation	A_direct	经典解释
+complete set	A_direct	完备集
 conceptual role	A_direct	概念角色
 contradictory negation	A_direct	矛盾否定
 correspondence theories	A_direct	符合论
@@ -2415,28 +2415,28 @@ led them	C_deferred
 legal philosophers	C_deferred	
 logical rules	A_direct	逻辑规则
 main reasons	C_deferred	
-metaphysical claim	B_check	
+metaphysical claim	A_direct	形而上学主张
 metaphysical dependence	A_direct	形而上学依赖
 modal fictionalist	A_direct	模态虚构论者
 modal syllogistic	A_direct	模态三段论
-moral attitudes	B_check	
-moral conduct	B_check	
+moral attitudes	A_direct	道德态度
+moral conduct	A_direct	道德行为
 moral laws	A_direct	道德法则
 moral statements	A_direct	道德陈述
-narrow scope	B_check	
-natural tendency	B_check	
-normative standard	B_check	
+narrow scope	A_direct	窄辖域
+natural tendency	A_direct	自然倾向
+normative standard	A_direct	规范标准
 one’s desires	C_deferred	
 plausible explanation	C_deferred	
 positive liberty	A_direct	积极自由
 rational animal	A_direct	理性动物
 rational inquiry	C_deferred	
 religious freedom	C_deferred	
-ritual propriety	B_check	
+ritual propriety	A_direct	礼
 similar problems	C_deferred	
 simple reason	C_deferred	
 social scientific	C_deferred	
-theorem proving	B_check	
+theorem proving	A_direct	定理证明
 truth predicates	A_direct	真值谓词
 virtually every	C_deferred	
 wishful thinking	C_deferred	
@@ -2445,7 +2445,7 @@ Aristotle’s Ethics	W_work
 Chinese philosophers	C_deferred	
 God’s foreknowledge	C_deferred	
 Hume’s account	C_deferred	
-Language Models	B_check	
+Language Models	A_direct	语言模型
 agent-neutral distinction	A_direct	行动者中立区分
 agent-relative agent-neutral distinction	A_direct	行动者相对-行动者中立区分
 argument rests	C_deferred	
@@ -2453,8 +2453,8 @@ autonomous agency	A_direct	自主能动性
 behave like	C_deferred	
 beyond good	C_deferred	
 broader context	C_deferred	
-causal contribution	B_check	
-cause-law principle	B_check	
+causal contribution	A_direct	因果贡献
+cause-law principle	A_direct	因果律原则
 certain principles	C_deferred	
 certain values	C_deferred	
 clear sense	C_deferred	
@@ -2468,11 +2468,11 @@ equally likely	C_deferred
 ethical norms	A_direct	伦理规范
 far enough	C_deferred	
 feeling pain	C_deferred	
-formal models	B_check	
+formal models	A_direct	形式模型
 function symbol	A_direct	函数符号
-future self	B_check	
-general model	B_check	
-generalized consequence	B_check	
+future self	A_direct	未来自我
+general model	A_direct	一般模型
+generalized consequence	A_direct	广义后承
 helping behavior	C_deferred	
 highest level	C_deferred	
 holds true	C_deferred	
@@ -2489,24 +2489,24 @@ libertarian freedom	A_direct	自由意志论自由
 like human	C_deferred	
 little sense	C_deferred	
 logical concepts	A_direct	逻辑概念
-logical language	B_check	
-mathematical proposition	B_check	
+logical language	A_direct	逻辑语言
+mathematical proposition	A_direct	数学命题
 medical school	C_deferred	
-metaphysical status	B_check	
+metaphysical status	A_direct	形而上学地位
 middle class	C_deferred	
-natural inclination	B_check	
+natural inclination	A_direct	自然倾向
 non-classical logics	A_direct	非经典逻辑
 now define	C_deferred	
 obviously false	C_deferred	
 oriented toward	C_deferred	
 oriented towards	C_deferred	
 outside world	C_deferred	
-paradigmatic cases	B_check	
+paradigmatic cases	A_direct	范式案例
 parallel postulate	A_direct	平行公设
 particular facts	C_deferred	
 philosophers believe	C_deferred	
 popular sovereignty	A_direct	人民主权
-real self	B_check	
+real self	A_direct	真实自我
 related issue	C_deferred	
 related questions	C_deferred	
 relative importance	C_deferred	
@@ -2528,13 +2528,13 @@ typically involves	C_deferred
 ultimate nature	C_deferred	
 women’s bodies	C_deferred	
 works including	C_deferred	
-Attitude Reports	B_check	
+Attitude Reports	A_direct	态度报告
 Christian thinkers	C_deferred	
-Copernican revolution	B_check	
+Copernican revolution	A_direct	哥白尼式革命
 Franciscan order	C_deferred	
 Fundamental Ideas	C_deferred	
 Roman republic	C_deferred	
-absolute certainty	B_check	
+absolute certainty	A_direct	绝对确定性
 account according	C_deferred	
 actual scientific	C_deferred	
 axiom schemas	A_direct	公理模式
@@ -2547,7 +2547,7 @@ broader philosophical	C_deferred
 classical notion	C_deferred	
 clear cases	C_deferred	
 close enough	C_deferred	
-coercive laws	B_check	
+coercive laws	A_direct	强制性法律
 cognitive faculty	A_direct	认知能力
 common feature	C_deferred	
 conditions necessary	C_deferred	
@@ -2559,13 +2559,13 @@ discourse referents	A_direct	话语指称对象
 dynamical laws	A_direct	动力学定律
 educational institutions	C_deferred	
 empirical laws	A_direct	经验规律
-empirical reality	B_check	
+empirical reality	A_direct	经验实在
 epistemic states	A_direct	认识状态
 equal citizens	C_deferred	
 essentially involves	C_deferred	
 ethical properties	A_direct	伦理属性
 every day	C_deferred	
-explanatory relevance	B_check	
+explanatory relevance	A_direct	解释相关性
 facial expressions	C_deferred	
 folk morality	A_direct	俗民道德
 fundamental distinction	C_deferred	
@@ -2577,13 +2577,13 @@ historical time	C_deferred
 human relationships	C_deferred	
 imaginative faculty	A_direct	想象能力
 important example	C_deferred	
-independently existing	B_check	
+independently existing	A_direct	独立存在的
 infinite divisibility	A_direct	无限可分性
 information states	A_direct	信息状态
 know nothing	C_deferred	
 lead them	C_deferred	
 living body	C_deferred	
-logic programming	B_check	
+logic programming	A_direct	逻辑编程
 logic without	C_deferred	
 main ideas	C_deferred	
 main points	C_deferred	
@@ -2592,7 +2592,7 @@ modern societies	C_deferred
 morally better	C_deferred	
 non-consequentialist theory	A_direct	非后果主义理论
 ontological priority	A_direct	本体论优先
-paradigmatic examples	B_check	
+paradigmatic examples	A_direct	典型例子
 particular instances	C_deferred	
 past experiences	C_deferred	
 philosophical doctrines	C_deferred	
@@ -2604,33 +2604,33 @@ proof systems	A_direct	证明系统
 published Sun	C_deferred	
 qualitative character	A_direct	质性特征
 qualitatively identical	A_direct	质性同一的
-rationally permissible	B_check	
+rationally permissible	A_direct	理性允许的
 related question	C_deferred	
 rights violations	C_deferred	
 scientific communities	C_deferred	
 sense datum	A_direct	感觉材料
-sexual objectification	B_check	
+sexual objectification	A_direct	性物化
 simplest case	C_deferred	
 social networks	C_deferred	
 spatiotemporal relations	A_direct	时空关系
 subjective probabilities	A_direct	主观概率
-temporal dimension	B_check	
-theorem provers	B_check	
+temporal dimension	A_direct	时间维度
+theorem provers	A_direct	定理证明器
 theory holds	C_deferred	
 traces back	C_deferred	
-underlying structure	B_check	
+underlying structure	A_direct	底层结构
 use language	C_deferred	
 virtuous activity	A_direct	德性活动
 white people	C_deferred	
-Aristotelian science	B_check	
-Constructive set	B_check	
+Aristotelian science	A_direct	亚里士多德科学
+Constructive set	A_direct	构造性集合
 Indian philosophers	C_deferred	
 Kant thought	C_deferred	
 Kant’s critical	C_deferred	
 Muslim philosophers	C_deferred	
 Peter van	I_person	
 Relationism	A_direct	关系论
-aesthetic values	B_check	
+aesthetic values	A_direct	审美价值
 alternative explanation	C_deferred	
 alternative explanations	C_deferred	
 amino acid	C_deferred	
@@ -2642,22 +2642,22 @@ brief overview	C_deferred
 certain basic	C_deferred	
 certain class	C_deferred	
 challenge posed	C_deferred	
-chaotic behavior	B_check	
-cognitive sciences	B_check	
+chaotic behavior	A_direct	混沌行为
+cognitive sciences	A_direct	认知科学
 commonly thought	C_deferred	
 complete account	C_deferred	
 comprehensive account	C_deferred	
-comprehensive theory	B_check	
+comprehensive theory	A_direct	综合理论
 computational theory	A_direct	计算理论
 computer programs	C_deferred	
-conceptual structure	B_check	
+conceptual structure	A_direct	概念结构
 consciousness itself	C_deferred	
-created substance	B_check	
-creative power	B_check	
+created substance	A_direct	受造实体
+creative power	A_direct	创造力
 critical scrutiny	C_deferred	
 democratic decision-making	C_deferred	
 democratic states	C_deferred	
-divine persons	B_check	
+divine persons	A_direct	神圣位格
 divine presence	C_deferred	
 effective method	C_deferred	
 effective way	C_deferred	
@@ -2672,28 +2672,28 @@ figures like	C_deferred
 four possible	C_deferred	
 frequently used	C_deferred	
 fundamental idea	C_deferred	
-genuine perception	B_check	
+genuine perception	A_direct	真实知觉
 human evolution	C_deferred	
-human subject	B_check	
+human subject	A_direct	人类主体
 infinitely large	C_deferred	
 intellective soul	A_direct	理智灵魂
 interested reader	C_deferred	
-intrinsic features	B_check	
+intrinsic features	A_direct	内在特征
 intuitionistic propositional logic	A_direct	直觉主义命题逻辑
 lack thereof	C_deferred	
 language used	C_deferred	
 law theorists	C_deferred	
 leave room	C_deferred	
 legal institutions	C_deferred	
-libertarian free	B_check	
+libertarian free	A_direct	自由意志论的
 live well	C_deferred	
-logical vocabulary	B_check	
+logical vocabulary	A_direct	逻辑词汇
 main features	C_deferred	
-mass count	B_check	
+mass count	C_deferred	
 mental lives	C_deferred	
 modal propositions	A_direct	模态命题
 molecular level	C_deferred	
-moral deliberation	B_check	
+moral deliberation	A_direct	道德慎思
 moral equality	A_direct	道德平等
 mutual respect	C_deferred	
 natural human	C_deferred	
@@ -2703,10 +2703,10 @@ one’s knowledge	C_deferred
 orthodox view	C_deferred	
 parental rights	C_deferred	
 particularly influential	C_deferred	
-place predicate	B_check	
+place predicate	A_direct	位置谓词
 precise formulation	C_deferred	
 problems raised	C_deferred	
-productive forces	B_check	
+productive forces	A_direct	生产力
 propositional variable	A_direct	命题变元
 pure consciousness	A_direct	纯粹意识
 qualitatively indiscernible	A_direct	质性不可分辨的
@@ -2729,15 +2729,15 @@ third option	C_deferred
 tissue damage	C_deferred	
 toward others	C_deferred	
 traditional accounts	C_deferred	
-traditional metaphysics	B_check	
+traditional metaphysics	A_direct	传统形而上学
 understood along	C_deferred	
 understood without	C_deferred	
 unified whole	C_deferred	
 widespread agreement	C_deferred	
 without necessarily	C_deferred	
 Another major	C_deferred	
-Axiomatic Set	B_check	
-Biological processes	B_check	
+Axiomatic Set	A_direct	公理集合
+Biological processes	A_direct	生物过程
 Dutch book argument	A_direct	荷兰赌论证
 Lewis’s theory	C_deferred	
 Platonic dialogues	W_work	
@@ -2749,11 +2749,11 @@ alternative interpretation	C_deferred
 amongst others	C_deferred	
 art history	C_deferred	
 ask questions	C_deferred	
-base theory	B_check	
+base theory	A_direct	基础理论
 biological research	C_deferred	
-causal basis	B_check	
+causal basis	A_direct	因果基础
 common life	C_deferred	
-conceptual thought	B_check	
+conceptual thought	A_direct	概念思维
 contra gentiles	W_work	
 dating back	C_deferred	
 direct way	C_deferred	
@@ -2763,12 +2763,12 @@ entailment relations	A_direct	蕴涵关系
 exact nature	C_deferred	
 experience them	C_deferred	
 explicitly rejects	C_deferred	
-external causes	B_check	
+external causes	A_direct	外因
 facie duties	A_direct	初显义务
 finite sequences	A_direct	有限序列
 first-order predicate logic	A_direct	一阶谓词逻辑
 follows immediately	C_deferred	
-free occurrences	B_check	
+free occurrences	A_direct	自由出现
 freely chosen	C_deferred	
 general argument	C_deferred	
 great apes	C_deferred	
@@ -2779,7 +2779,7 @@ individual actions	C_deferred
 instrumental music	C_deferred	
 intentional state	A_direct	意向状态
 interpersonal comparisons	A_direct	人际比较
-interpretive experience	B_check	
+interpretive experience	A_direct	解释经验
 language games	A_direct	语言游戏
 late ancient	C_deferred	
 left hand	C_deferred	
@@ -2796,7 +2796,7 @@ material force	C_deferred
 mathematical problems	C_deferred	
 medical treatment	C_deferred	
 metric space	A_direct	度量空间
-moral weight	B_check	
+moral weight	A_direct	道德分量
 motivation behind	C_deferred	
 naturally occurring	C_deferred	
 non-identity problem	A_direct	非同一性问题
@@ -2805,9 +2805,9 @@ observation language	A_direct	观察语言
 ontological distinction	A_direct	本体论区分
 ontologically prior	A_direct	本体论上优先的
 opposing view	C_deferred	
-parallel lines	B_check	
+parallel lines	A_direct	平行线
 personal experience	C_deferred	
-philosophical knowledge	B_check	
+philosophical knowledge	A_direct	哲学知识
 philosophical view	C_deferred	
 political practice	C_deferred	
 political questions	C_deferred	
@@ -2815,17 +2815,17 @@ predicates like	C_deferred
 primary concern	C_deferred	
 prominent example	C_deferred	
 provides useful	C_deferred	
-psychological phenomena	B_check	
-quantum phenomena	B_check	
+psychological phenomena	A_direct	心理现象
+quantum phenomena	A_direct	量子现象
 rational action	A_direct	理性行动
 rational faculty	A_direct	理性能力
 rational requirements	A_direct	理性要求
-religious toleration	B_check	
-salient features	B_check	
-scientific models	B_check	
+religious toleration	A_direct	宗教宽容
+salient features	A_direct	显著特征
+scientific models	A_direct	科学模型
 scientific study	C_deferred	
-sensory organs	B_check	
-sign languages	B_check	
+sensory organs	A_direct	感觉器官
+sign languages	A_direct	手语
 similar cases	C_deferred	
 subjunctive conditionals	A_direct	虚拟条件句
 systems like	C_deferred	
@@ -2833,7 +2833,7 @@ theological fatalism	A_direct	神学宿命论
 theory without	C_deferred	
 time since	C_deferred	
 traditional Aristotelian	C_deferred	
-value problem	B_check	
+value problem	A_direct	价值问题
 van Inwagen’s	I_person	
 vary across	C_deferred	
 virtuous agent	A_direct	德性行动者
@@ -2852,7 +2852,7 @@ homomorphisms	A_direct	同态
 Aquinas Summa	W_work	
 Aristotle thinks	C_deferred	
 Aristotle’s Rhetoric	W_work	
-Bayesian statistics	B_check	
+Bayesian statistics	A_direct	贝叶斯统计
 English translations	C_deferred	
 Pythagorean tradition	C_deferred	
 Sanders Peirce	I_person	
@@ -2870,37 +2870,37 @@ Hard treatment	C_deferred
 Kant describes	C_deferred	
 Locke’s Essay	W_work	
 Reasonable people	C_deferred	
-Representation Theory	B_check	
+Representation Theory	A_direct	表示论
 Various approaches	C_deferred	
 Written language	C_deferred	
 al-Din al-Razi	I_person	
-behavioral ecology	B_check	
+behavioral ecology	A_direct	行为生态学
 left-hand side	C_deferred	
-split-brain subjects	B_check	
+split-brain subjects	A_direct	裂脑受试者
 Aristotle’s Politics	W_work	
 Confucian tradition	C_deferred	
 Del Medigo’s	I_person	
 Fregean senses	A_direct	弗雷格涵义
 Hume’s theory	C_deferred	
 Inquiry concerning	W_work	
-Necessary Beings	B_check	
+Necessary Beings	A_direct	必然存在者
 Western culture	C_deferred	
 mind-body dualism	A_direct	心身二元论
 modern scholarship	C_deferred	
 Aristotle claims	C_deferred	
 Buddhist schools	C_deferred	
 Descartes holds	C_deferred	
-Evil Genius Doubt	B_check	
+Evil Genius Doubt	A_direct	恶魔怀疑
 God’s love	C_deferred	
-Greek mathematics	B_check	
+Greek mathematics	A_direct	希腊数学
 Jewish people	C_deferred	
-Natural Law Tradition	B_check	
-Semantic memory	B_check	
+Natural Law Tradition	A_direct	自然法传统
+Semantic memory	A_direct	语义记忆
 Similar remarks	C_deferred	
 Van der Hoek	I_person	
 Zeno’s paradoxes	A_direct	芝诺悖论
 truth-value gaps	A_direct	真值间隙
-Aristotelian natural	B_check	
+Aristotelian natural	C_deferred	
 Borda count	A_direct	博尔达计数
 Four Journeys	W_work	
 Frege’s system	C_deferred	
@@ -2918,7 +2918,7 @@ Similar claims	C_deferred
 Western philosophers	C_deferred	
 agent-relative reasons	A_direct	行动者相对理由
 moral rightness	A_direct	道德正确性
-unified consciousness	B_check	
+unified consciousness	A_direct	统一意识
 American countries	C_deferred	
 American philosopher	C_deferred	
 Announcement Logic	A_direct	公告逻辑
@@ -2926,8 +2926,8 @@ Argument begins	C_deferred
 Buddhist teachings	C_deferred	
 Civil government	C_deferred	
 God’s wisdom	C_deferred	
-Greek Geometry	B_check	
-Holmes stories	B_check	
+Greek Geometry	A_direct	希腊几何学
+Holmes stories	A_direct	福尔摩斯故事
 Implicit attitudes	A_direct	内隐态度
 John Stuart Mill’s	I_person	
 John loves Mary	C_deferred	
@@ -2941,9 +2941,9 @@ States period	C_deferred
 Stoic view	C_deferred	
 Stuart Mill’s	I_person	
 Warring States period	C_deferred	
-composite-object question	B_check	
+composite-object question	A_direct	复合对象问题
 feminist empiricism	A_direct	女性主义经验论
-interpersonal relationships	B_check	
+interpersonal relationships	A_direct	人际关系
 mind-independent world	A_direct	心灵独立世界
 Aristotelian theory	C_deferred	
 Aristotle’s Views	C_deferred	
@@ -2956,23 +2956,23 @@ Frege Russell	I_person
 Frege’s Logic	C_deferred	
 God’s mind	C_deferred	
 Islamic philosophical	C_deferred	
-Luck egalitarians	B_check	
+Luck egalitarians	A_direct	运气平等主义者
 Philosophers use	C_deferred	
-Roman law	B_check	
+Roman law	A_direct	罗马法
 Stoic theory	C_deferred	
 World Wars	C_deferred	
-Aristotelian physics	B_check	
+Aristotelian physics	A_direct	亚里士多德物理学
 Book chapter	C_deferred	
 British Journal	C_deferred	
 Chinese thinkers	C_deferred	
 Christian doctrines	C_deferred	
 Condorcet winner	A_direct	孔多塞赢家
-Developmental processes	B_check	
+Developmental processes	A_direct	发展过程
 HOT theory	A_direct	高阶思想理论
 Hill Collins	I_person	
 Kant’s argument	C_deferred	
 Latin tradition	C_deferred	
-Law Theories	B_check	
+Law Theories	A_direct	法律理论
 Locke thinks	C_deferred	
 Modern Concept	C_deferred	
 Natural Law Theories	A_direct	自然法理论
@@ -2981,7 +2981,7 @@ North Whitehead	I_person
 Peano axioms	A_direct	皮亚诺公理
 Pico della Mirandola	I_person	
 Readers interested	C_deferred	
-Skin White	B_check	
+Skin White	C_deferred	
 Wave functions	A_direct	波函数
 Arabic tradition	C_deferred	
 Aristotelian doctrine	C_deferred	
@@ -2997,11 +2997,11 @@ Higher-Order Theories	A_direct	高阶理论
 Kant thinks	C_deferred	
 Latin American countries	C_deferred	
 Muslim theologians	C_deferred	
-Pain experiences	B_check	
+Pain experiences	A_direct	疼痛经验
 Skin White Masks	W_work	
 York City	C_deferred	
-antagonism	B_check	
-mind-independent reality	B_check	
+antagonism	A_direct	对抗
+mind-independent reality	A_direct	心灵独立的实在
 model-theoretic validity	A_direct	模型论有效性
 moral autonomy	A_direct	道德自主
 second-order quantification	A_direct	二阶量化

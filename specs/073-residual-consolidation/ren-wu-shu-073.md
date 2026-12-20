@@ -370,7 +370,7 @@
 
 ### 073-E1 L1 术语主战场（源 T051）
 
-- **状态**：部分完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；3,006 条人工已判＝A_direct 547／B_check 492／C_deferred 1,876／I_person 51／W_work 35／R_registered 5；余 2,123 条待复核：term_shape 1,631＋B_check 待查证 492；证据 `results/pool-l1.tsv`、`pool-l1-final.tsv`、`e-group-report.md`）。
+- **状态**：部分完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；2026-12-20 B_check 492 核完：batch20 100＝A 91／C 9、batch21 392＝A 383／C 9；`pool-l1-final.tsv` 3,006 条＝A_direct 1,021／C_deferred 1,894／I_person 51／W_work 35／R_registered 5，B_check 0；余 **1,631 条** term_shape 低频候选待复核；证据 `results/pool-l1.tsv`、`pool-l1-final.tsv`、`pool-l1-batch20.tsv`、`pool-l1-batch21.tsv`、`e1-bcheck-report.md`）。
 - **目标**：`phrase`＋`ism`＋`topic` 15,721 条；过 `termhood_ok` 且（freq≥5 或跨≥2 件）者入裁定队列；逐条 A／B／C 与译法。
 - **任务**：产出 `results/pool-l1.tsv`（键／类型／频次／跨件数／档／出口）；预计真候选 3,000–5,000，其余 `triage=deferred`。
 - **验收**：15,721 条全有 layer 标记；入队者 0 未判；不清零、不伪造进度。

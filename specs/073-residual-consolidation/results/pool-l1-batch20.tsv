@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+physical world	phrase	472	218	2	C_deferred	generic	A_direct	物理世界
+synthetic priori	phrase	185	52	2	B_check	unclear	C_deferred	
+morally permissible	phrase	180	80	2	B_check	unclear	A_direct	道德上可允许的
+proposition expressed	phrase	160	64	2	B_check	unclear	A_direct	所表达的命题
+worlds semantics	phrase	147	47	2	B_check	unclear	C_deferred	
+Political Regime	phrase	145	17	2	B_check	term_shape	A_direct	政治体制
+equal opportunity	phrase	139	38	2	B_check	unclear	A_direct	平等机会
+building blocks	phrase	136	92	2	B_check	unclear	C_deferred	
+formalisms	ism	136	55	1	B_check	term_shape	C_deferred	
+legal rules	phrase	133	26	2	B_check	unclear	A_direct	法律规则
+ontologically committed	phrase	133	26	2	B_check	unclear	C_deferred	
+social entities	phrase	130	22	2	B_check	unclear	A_direct	社会实体
+justified true	phrase	129	49	2	B_check	unclear	C_deferred	
+political rights	phrase	128	52	2	B_check	unclear	A_direct	政治权利
+round square	phrase	128	31	2	B_check	unclear	A_direct	圆的方
+Economic Analysis	phrase	124	29	2	B_check	term_shape	A_direct	经济分析
+Christian doctrine	phrase	119	64	2	B_check	term_shape	A_direct	基督教教义
+essential features	phrase	118	83	2	B_check	unclear	A_direct	本质特征
+moral progress	phrase	116	39	2	B_check	unclear	A_direct	道德进步
+actual existence	phrase	115	79	2	B_check	unclear	A_direct	现实存在
+social roles	phrase	115	60	2	B_check	unclear	A_direct	社会角色
+modal claims	phrase	114	23	2	B_check	unclear	A_direct	模态主张
+power relations	phrase	114	53	2	B_check	unclear	A_direct	权力关系
+natural philosophers	phrase	113	52	2	B_check	unclear	A_direct	自然哲学家
+true sentences	phrase	113	64	2	B_check	unclear	A_direct	真句子
+conventionally real	phrase	112	7	2	B_check	unclear	C_deferred	
+human agents	phrase	112	71	2	B_check	unclear	A_direct	人类行动者
+human person	phrase	112	52	2	C_deferred	generic	A_direct	人类位格
+human psychology	phrase	112	86	2	B_check	term_shape	A_direct	人类心理学
+computational models	phrase	109	45	2	B_check	unclear	A_direct	计算模型
+formal languages	phrase	109	52	2	B_check	unclear	A_direct	形式语言
+four elements	phrase	109	56	2	B_check	unclear	A_direct	四元素
+strict laws	phrase	109	15	2	B_check	unclear	A_direct	严格定律
+welfare state	phrase	109	37	2	B_check	unclear	A_direct	福利国家
+physical facts	phrase	108	46	2	B_check	unclear	A_direct	物理事实
+physical processes	phrase	108	65	2	B_check	unclear	A_direct	物理过程
+political order	phrase	108	65	2	B_check	unclear	A_direct	政治秩序
+moral requirements	phrase	107	44	2	B_check	unclear	A_direct	道德要求
+sexual difference	phrase	107	26	2	B_check	unclear	A_direct	性别差异
+temporally extended	phrase	107	48	2	B_check	unclear	A_direct	时间延展的
+empty space	phrase	106	53	2	B_check	unclear	A_direct	虚空
+Disability Theory	phrase	104	6	2	B_check	term_shape	A_direct	残障理论
+Personal Relationship Goods	phrase	104	2	3	B_check	term_shape	A_direct	个人关系善品
+classical mathematics	phrase	103	39	2	B_check	unclear	A_direct	经典数学
+gravitational field	phrase	103	31	2	B_check	unclear	A_direct	引力场
+intrinsically valuable	phrase	103	59	2	B_check	unclear	A_direct	内在有价值的
+mathematical structures	phrase	103	51	2	B_check	unclear	A_direct	数学结构
+perfect knowledge	phrase	103	38	2	B_check	unclear	A_direct	完全知识
+question argument	phrase	103	18	2	B_check	unclear	C_deferred	
+analogical arguments	phrase	102	9	2	B_check	unclear	A_direct	类比论证
+basic laws	phrase	102	34	2	B_check	unclear	A_direct	基本定律
+empirical sciences	phrase	102	63	2	B_check	unclear	A_direct	经验科学
+musical works	phrase	102	13	2	B_check	unclear	A_direct	音乐作品
+social practice	phrase	102	71	2	B_check	unclear	A_direct	社会实践
+standard theory	phrase	102	17	2	B_check	unclear	A_direct	标准理论
+white horse	phrase	101	11	2	B_check	unclear	A_direct	白马
+Price equation	phrase	100	4	2	B_check	term_shape	A_direct	普赖斯方程
+fundamental entities	phrase	100	40	2	B_check	unclear	A_direct	基本实体
+necessarily existing	phrase	100	21	2	B_check	unclear	A_direct	必然存在的
+nonhuman animals	phrase	100	40	2	B_check	unclear	A_direct	非人类动物
+Christian faith	phrase	99	65	2	B_check	term_shape	A_direct	基督教信仰
+coordinate system	phrase	99	29	2	B_check	unclear	A_direct	坐标系
+general laws	phrase	99	57	2	B_check	unclear	A_direct	一般规律
+dynamical systems	phrase	98	27	2	B_check	unclear	A_direct	动力系统
+fictional characters	phrase	98	35	2	B_check	unclear	A_direct	虚构人物
+life sciences	phrase	98	42	2	B_check	unclear	A_direct	生命科学
+quantified modal	phrase	98	29	2	B_check	unclear	A_direct	量化模态
+action models	phrase	97	7	2	B_check	unclear	A_direct	行动模型
+bodily sensations	phrase	97	24	2	B_check	unclear	A_direct	身体感觉
+feminisms	ism	97	18	1	B_check	term_shape	A_direct	女性主义
+semantic theories	phrase	97	47	2	B_check	unclear	A_direct	语义理论
+essential nature	phrase	96	58	2	B_check	unclear	A_direct	本质
+legal norms	phrase	96	30	2	B_check	unclear	A_direct	法律规范
+social categories	phrase	96	23	2	B_check	unclear	A_direct	社会范畴
+physical sciences	phrase	95	67	2	B_check	unclear	A_direct	物理科学
+psychological processes	phrase	95	58	2	B_check	unclear	A_direct	心理过程
+causally determined	phrase	94	45	2	B_check	unclear	A_direct	因果决定的
+deductively valid	phrase	94	35	2	B_check	unclear	A_direct	演绎有效的
+human persons	phrase	94	46	2	B_check	unclear	A_direct	人类位格
+human subjects	phrase	94	39	2	B_check	unclear	A_direct	人类主体
+natural causes	phrase	94	54	2	B_check	unclear	A_direct	自然原因
+natural facts	phrase	94	31	2	B_check	unclear	A_direct	自然事实
+divine mind	phrase	93	34	2	B_check	unclear	A_direct	神圣心灵
+pure properties	phrase	93	1	2	B_check	unclear	A_direct	纯粹属性
+set theoretic	phrase	93	42	2	B_check	unclear	C_deferred	
+species concepts	phrase	93	13	2	B_check	unclear	A_direct	物种概念
+subjective experience	phrase	93	56	2	B_check	unclear	A_direct	主观经验
+wide scope	phrase	93	51	2	B_check	unclear	A_direct	宽辖域
+conscious experiences	phrase	92	35	2	B_check	unclear	A_direct	意识经验
+epistemic access	phrase	92	62	2	B_check	unclear	A_direct	认知通达
+probability distributions	phrase	92	51	2	B_check	unclear	A_direct	概率分布
+wave mechanics	phrase	92	10	2	B_check	unclear	A_direct	波动力学
+continued existence	phrase	91	61	2	B_check	unclear	A_direct	持续存在
+health inequalities	phrase	91	9	2	B_check	unclear	A_direct	健康不平等
+moral standards	phrase	91	60	2	B_check	unclear	A_direct	道德标准
+personal relationships	phrase	91	34	2	B_check	term_shape	A_direct	个人关系
+pragmatic theories	phrase	91	8	2	B_check	unclear	A_direct	语用理论
+tort law	phrase	91	16	2	B_check	unclear	A_direct	侵权法
+infinitely divisible	phrase	90	47	2	B_check	unclear	A_direct	无限可分
+legal right	phrase	90	33	2	B_check	unclear	A_direct	法律权利
