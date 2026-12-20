@@ -30,6 +30,12 @@
 - 主题浏览器门禁 `browser` 未在本机跑（Linux CI 腿执行；本机无对应 Chrome 流程）。
 - 主题仓 `site.toml`/`sep-site.toml` 1.x 回退由 `sepctl/tests/site.rs` + fixtures 覆盖；实际 CI 需待推送后复跑。
 
+## 推送后 CI 复验（2026-12-20）
+
+- 首次推送暴露并修复三处：deploy 的 sync 作业在 push 时因无子模块指针变化而失败（现只判 `docs themes/zola-sep` 指针并空变更跳过）；quality 的 `--fail-on` 取值字面量拼写错误（改取主题接受的 `serious`）；站点 `zola.toml` 缺 `[markdown.highlighting]` 导致 `giallo-light.css`/`giallo-dark.css` 404（补配置后首页网络与 log 失败清零）。另在主题 browser 摘要中增加网络/日志失败明细输出，便于 CI 诊断。
+- 最终三仓 CI：主题仓 `build`/`Pages`/`CodeQL` 均 success（run 50589136122、50589136000、50589135119）；部署壳 `quality` 7m54s success（run 50590977936）、站点部署 11m40s success（run 50590977724，`linkcheck broken=0 ignored=29`、`smoke 通过：2 条用例`、`budget=ok`）、CodeQL success（50590977399）。
+- 说明：deploy build 的 en 镜像 G29 残留扫描按既有裁定 `continue-on-error: true` 只报告，故其步骤退出码 1 不阻断工作流；工作流整体结论为 success。
+
 ## 结论
 
-A1–A8、A10、A11 已落盘并本地验收；A9 的 `eager-first-image` 与 `linkcheck` 已迁入主题 `sepctl`（部署链改用主题命令），站点 `sep-site-tools` 仅保留站点内容级 `metrics`（含 HTML p95 等主题不计算的指标，阈值已数据化到 `tests/site-budgets.toml`），其进一步并入主题可在后续主题版本处理。
+A1–A12 全部落盘并验收：A9 的 `eager-first-image`、`linkcheck` 与 `site-metrics`（HTML p95 等站点内容级指标，阈值读 `tests/site-budgets.toml`）均已迁入主题 `sepctl`，壳仓 `builder/src/bin/site_tools.rs` 与 `sep-site-tools` bin 已删除；部署链、质量链与 CodeQL 的最终 CI 均绿。
