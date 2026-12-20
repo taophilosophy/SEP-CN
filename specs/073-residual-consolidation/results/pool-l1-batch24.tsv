@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Aristotle’s Posterior	phrase	32	27	2	B_check	term_shape	W_work	
+Aristotle’s Posterior Analytics	phrase	32	27	3	B_check	term_shape	W_work	
+Aristotle’s Prior	phrase	32	21	2	B_check	term_shape	W_work	
+Aristotle’s treatment	phrase	32	26	2	B_check	term_shape	C_deferred	
+Buddhist texts	phrase	32	11	2	B_check	term_shape	C_deferred	
+Combinatorialism	ism	32	3	1	B_check	term_shape	A_direct	组合主义
+Descartes’ view	phrase	32	11	2	B_check	term_shape	C_deferred	
+God commands	phrase	32	17	2	B_check	term_shape	C_deferred	
+God’s causal	phrase	32	16	2	B_check	term_shape	C_deferred	
+God’s providence	phrase	32	19	2	B_check	term_shape	R_registered	
+Greek commentators	phrase	32	25	2	B_check	term_shape	C_deferred	
+Hegel’s logic	phrase	32	12	2	B_check	term_shape	A_direct	黑格尔逻辑学
+Heidegger’s account	phrase	32	6	2	B_check	term_shape	C_deferred	
+Identity relations	phrase	32	11	2	B_check	term_shape	A_direct	同一关系
+Jewish law	phrase	32	18	2	B_check	term_shape	A_direct	犹太律法
+Lombard’s Sentences	phrase	32	20	2	B_check	term_shape	W_work	
+Luther King	phrase	32	24	2	B_check	term_shape	I_person	
+Marxist tradition	phrase	32	19	2	B_check	term_shape	C_deferred	
+Marx’s theory	phrase	32	14	2	B_check	term_shape	C_deferred	
+Meinong’s theory	phrase	32	12	2	B_check	term_shape	C_deferred	
+Natural Deduction Systems	phrase	32	16	3	B_check	term_shape	A_direct	自然演绎系统
+Natural virtues	phrase	32	13	2	B_check	term_shape	A_direct	自然德性
+Negation Elimination	phrase	32	19	2	B_check	term_shape	A_direct	否定消去
+Quantum chaology	phrase	32	2	2	B_check	term_shape	R_registered	
+Scientific Image	phrase	32	12	2	B_check	term_shape	R_registered	
+System VII	phrase	32	1	2	B_check	term_shape	C_deferred	
+cognitive mechanism	phrase	32	8	2	B_check	term_shape	A_direct	认知机制
+common-sense morality	phrase	32	8	2	B_check	term_shape	A_direct	常识道德
+decision-making process	phrase	32	22	2	B_check	term_shape	A_direct	决策过程
+first-order beliefs	phrase	32	9	2	B_check	term_shape	A_direct	一阶信念
+mid-nineteenth century	phrase	32	30	2	B_check	term_shape	C_deferred	
+political activism	phrase	32	23	2	B_check	term_shape	C_deferred	
+set-theoretic paradoxes	phrase	32	16	2	B_check	term_shape	A_direct	集合论悖论
+social relationship	phrase	32	11	2	B_check	term_shape	A_direct	社会关系
+space-time points	phrase	32	16	2	B_check	term_shape	A_direct	时空点
+substance monism	phrase	32	16	2	B_check	term_shape	A_direct	实体一元论
+traditional theism	phrase	32	13	2	B_check	term_shape	A_direct	传统有神论
+two-place predicate	phrase	32	21	2	B_check	term_shape	A_direct	二元谓词
+whole organism	phrase	32	20	2	B_check	term_shape	A_direct	完整有机体
+American legal	phrase	31	14	2	B_check	term_shape	C_deferred	
+Aristotelian essentialism	phrase	31	9	2	B_check	term_shape	A_direct	亚里士多德式本质主义
+Aristotle’s distinction	phrase	31	24	2	B_check	term_shape	C_deferred	
+Aristotle’s logical	phrase	31	24	2	B_check	term_shape	C_deferred	
+Boyd Richerson	phrase	31	9	2	B_check	term_shape	I_person	
+Brownian motion	phrase	31	11	2	B_check	term_shape	A_direct	布朗运动
+First-order Model	phrase	31	15	2	B_check	term_shape	A_direct	一阶模型
+Inductive arguments	phrase	31	18	2	B_check	term_shape	A_direct	归纳论证
+It’s natural	phrase	31	23	2	B_check	term_shape	C_deferred	
+Jewish authors	phrase	31	11	2	B_check	term_shape	C_deferred	
+Kant distinguishes	phrase	31	19	2	B_check	term_shape	C_deferred	
+Martin Luther King	phrase	31	24	3	B_check	term_shape	I_person	
+Mary loves John	phrase	31	5	3	B_check	term_shape	C_deferred	
+Meyers Diana Tietjens	phrase	31	1	3	B_check	term_shape	I_person	
+Molecular biologists	phrase	31	14	2	B_check	term_shape	C_deferred	
+Newtonian theory	phrase	31	23	2	B_check	term_shape	A_direct	牛顿理论
+Plato’s works	phrase	31	12	2	B_check	term_shape	W_work	
+Religious Ideas	phrase	31	22	2	B_check	term_shape	C_deferred	
+Similar questions	phrase	31	30	2	B_check	term_shape	C_deferred	
+Tarski’s theorem	phrase	31	9	2	B_check	term_shape	A_direct	塔尔斯基定理
+Yale shooting	phrase	31	4	2	B_check	term_shape	R_registered	
+Zen Buddhist	phrase	31	12	2	B_check	term_shape	C_deferred	
+computer technologies	phrase	31	2	2	B_check	term_shape	C_deferred	
+confirmational holism	phrase	31	8	2	B_check	term_shape	A_direct	确证整体论
+equal citizenship	phrase	31	17	2	B_check	term_shape	A_direct	平等公民身份
+first-order languages	phrase	31	16	2	B_check	term_shape	A_direct	一阶语言
+hermeneutic fictionalism	phrase	31	5	2	B_check	term_shape	A_direct	解释学虚构主义
+mind-brain identity	phrase	31	9	2	B_check	term_shape	A_direct	心脑同一
+second-order variables	phrase	31	13	2	B_check	term_shape	A_direct	二阶变元
+sense-datum theories	phrase	31	3	2	B_check	term_shape	A_direct	感觉材料理论
+standard first-order	phrase	31	24	2	B_check	term_shape	C_deferred	
+well-known example	phrase	31	29	2	B_check	term_shape	C_deferred	
+Antisemitism	ism	30	14	1	B_check	term_shape	R_registered	
+Aristocles passage	phrase	30	1	2	B_check	term_shape	C_deferred	
+Aristotelian notion	phrase	30	27	2	B_check	term_shape	C_deferred	
+Aristotle’s Prior Analytics	phrase	30	19	3	B_check	term_shape	W_work	
+Aristotle’s argument	phrase	30	25	2	B_check	term_shape	C_deferred	
+Double Negation Elimination	phrase	30	17	3	B_check	term_shape	A_direct	双重否定消去
+Economic Life	phrase	30	20	2	B_check	term_shape	C_deferred	
+European languages	phrase	30	26	2	B_check	term_shape	C_deferred	
+European thought	phrase	30	24	2	B_check	term_shape	C_deferred	
+Frege’s view	phrase	30	14	2	B_check	term_shape	C_deferred	
+Greek letters	phrase	30	18	2	B_check	term_shape	C_deferred	
+Hegel’s Dialectics	phrase	30	5	2	B_check	term_shape	A_direct	黑格尔辩证法
+Indefinite descriptions	phrase	30	9	2	B_check	term_shape	A_direct	不定摹状词
+Intellectual works	phrase	30	2	2	B_check	term_shape	C_deferred	
+International Distributive Justice	phrase	30	13	3	B_check	term_shape	A_direct	国际分配正义
+Isabelle HOL	phrase	30	4	2	B_check	term_shape	C_deferred	
+Kant suggests	phrase	30	17	2	B_check	term_shape	C_deferred	
+Kant’s position	phrase	30	20	2	B_check	term_shape	C_deferred	
+Kant’s thought	phrase	30	22	2	B_check	term_shape	C_deferred	
+Lebesgue measure	phrase	30	9	2	B_check	term_shape	R_registered	
+Lyapunov exponent	phrase	30	5	2	B_check	term_shape	R_registered	
+Mohist texts	phrase	30	8	2	B_check	term_shape	C_deferred	
+Mohist thought	phrase	30	6	2	B_check	term_shape	A_direct	墨家思想
+Newton's theory	phrase	30	3	2	B_check	term_shape	A_direct	牛顿理论
+Newtonian science	phrase	30	16	2	B_check	term_shape	A_direct	牛顿科学
+Non-monotonic Logic	phrase	30	15	2	B_check	term_shape	A_direct	非单调逻辑
+Peter Lombard’s	phrase	30	17	2	B_check	term_shape	C_deferred	
+Pyrrhonian skeptics	phrase	30	12	2	B_check	term_shape	C_deferred	
+Socratic dialogues	phrase	30	17	2	B_check	term_shape	A_direct	苏格拉底对话
