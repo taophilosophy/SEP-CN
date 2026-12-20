@@ -100,6 +100,17 @@ impl Ctx {
         self.root.join(rel)
     }
 
+    /// 任务 slug 的字符白名单：ASCII 字母数字、`-`、`_`，非空且不以 `-` 开头（现有
+    /// slug 的实测字符集如此）。拒绝 `/`、`.`、空白与控制字符——防止经 slug 拼
+    /// `tasks/<letter>/<slug>.json` 时越出 `tasks/`。
+    fn is_safe_slug(slug: &str) -> bool {
+        if slug.is_empty() || slug.starts_with('-') {
+            return false;
+        }
+        slug.chars()
+            .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
+    }
+
     /// `tasks/<首字符>/<slug>.json`（与 task_ops._os_path 同构）。
     fn task_path(&self, slug: &str) -> PathBuf {
         let letter = slug.chars().next().map(|c| c.to_string()).unwrap_or_else(|| "0".into());
@@ -107,6 +118,9 @@ impl Ctx {
     }
 
     fn load_task(&self, slug: &str) -> Result<Option<Value>, String> {
+        if !Self::is_safe_slug(slug) {
+            return Err(format!("非法任务 slug: {slug:?}"));
+        }
         let path = self.task_path(slug);
         if !path.exists() {
             return Ok(None);
@@ -119,6 +133,9 @@ impl Ctx {
     /// 写 JSON 并自校验：临时文件→读回比对→原子替换→再读回比对。
     fn save_task(&self, task: &Value) -> Result<(), String> {
         let slug = task.get("slug").and_then(|v| v.as_str()).ok_or("任务缺 slug")?;
+        if !Self::is_safe_slug(slug) {
+            return Err(format!("非法任务 slug: {slug:?}"));
+        }
         let path = self.task_path(slug);
         if let Some(dir) = path.parent() {
             fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}: {e}", dir.display()))?;
@@ -442,8 +459,15 @@ pub fn clear(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
     } else {
         ctx.p(&zh)
     };
-    if !full.exists() {
+    if !full.exists() || !full.is_file() {
         return Err(TaskError::precondition(format!("中文文档缺失: {zh:?}")));
+    }
+    // 包含性校验（078 审计 RS-ZH-ABS-WRITE）：任务 JSON 的 zh_docs 不可信——绝对路径、
+    // `..` 与符号链接都不许把 clear 的写盘带出仓库根。
+    let root_canon = fs::canonicalize(&ctx.root).map_err(|e| format!("解析仓库根失败: {e}"))?;
+    let full_canon = fs::canonicalize(&full).map_err(|e| format!("解析中文文档路径失败: {e}"))?;
+    if !full_canon.starts_with(&root_canon) {
+        return Err(TaskError::precondition(format!("中文文档越出仓库根，拒绝清空: {zh:?}")));
     }
     let text = fs::read_to_string(&full).map_err(|e| format!("读中文文档失败: {e}"))?;
     let first = text.split('\n').next().unwrap_or("");
@@ -2534,5 +2558,19 @@ mod tests {
         assert_eq!(again["skipped"], 1);
         assert_eq!(again["changed"], 0);
         let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn slug_whitelist_rejects_path_characters() {
+        assert!(Ctx::is_safe_slug("abduction"));
+        assert!(Ctx::is_safe_slug("18thGerman-preKant"));
+        assert!(Ctx::is_safe_slug("a_b-2"));
+        assert!(!Ctx::is_safe_slug(""));
+        assert!(!Ctx::is_safe_slug("../x"));
+        assert!(!Ctx::is_safe_slug("a/b"));
+        assert!(!Ctx::is_safe_slug("a\\b"));
+        assert!(!Ctx::is_safe_slug("a.b"));
+        assert!(!Ctx::is_safe_slug("-lead"));
+        assert!(!Ctx::is_safe_slug("a b"));
     }
 }

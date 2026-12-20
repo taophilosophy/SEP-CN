@@ -68,7 +68,7 @@ jobs:
         if: steps.filter.outputs.has_files == '1'
         continue-on-error: true
         run: |
-          xargs -r -d '\n' bunx markdownlint-cli2 --config .markdownlint-cli2.jsonc < "$RUNNER_TEMP/lint-files.txt"
+          xargs -r -d '\n' bunx markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc < "$RUNNER_TEMP/lint-files.txt"
 
   # en/ 由转换器生成，禁止 --fix 直接写（ADR-0120 千文件前置批准、ADR-0062 派生保真）。
   # 本作业只读跑同一规则面；不通过项由转换器或补丁修，不关闭 markdownlint 规则。
