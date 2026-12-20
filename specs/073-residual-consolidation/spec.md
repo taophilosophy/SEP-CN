@@ -174,7 +174,7 @@
 | T011–T039 | 不预留 | 073-I-c…073-I-1 | 27 波，071 §5 即执行清单 |
 | T040–T046 W3 | 完成（D1–D7；2026-12-20 Z4 复算） | 073-D1…D7 | 多义／撞形／别名；现行 D1 49／D5 289／D6 334 0 未判 |
 | T047–T050 W4 | 进行中（I31／I32 完成，I29／I30 待） | 073-I29…I32 | 人名新增／拆键／归并／概念层裁定 |
-| T051 L1 | 部分完成（E1；2026-12-20/21 B_check 492 核完、term_shape batch22–25） | 073-E1 | 14,054 入队；final 3,406（A 1,183／C 2,072／I 62／W 60／R 29）；余 1,231 条 |
+| T051 L1 | 部分完成（E1；2026-12-20/21 B_check 492 核完、term_shape batch22–26） | 073-E1 | 14,054 入队；final 3,506（A 1,220／C 2,117／I 67／W 64／R 38）；余 1,131 条 |
 | T052 L2 | 完成（I33；2026-12-20） | 073-I33 | 人名差集 8,325 行，0 未分，不建行 |
 | T053 L3 | 部分完成（E2；2026-12-20 用户裁定选 2 重开补写库） | 073-E2 | 20,140 条三态产出过；1,165 条书名汉译与 TBX 登记待办 |
 | T054 L4 | 完成（E3；2026-12-20） | 073-E3 | 7,619 条 0 未分；转 Q 22／留池 7,597 |
@@ -328,5 +328,5 @@
 ### 9.2 复核结论与依据
 
 - 关闭／补证：A0b 修复验证、A0.0b 205、A2.3c 197、B2 站点部署 run 50439295205、B3（T048／T050／T091 收口）、B4 标准与 ADR-0129／T091 现行复跑、B5 现行 28/28、C1／C2／C3、D5／D6／D7（2026-12-20 Z4 复算）、E3（L4 7,619 条 0 未分）、F1／F2／F3（2026-12-20 F1 B3 收口）、H2／H3／H4、I31（别名归并复核 5 条零冲突）、I32（T050 profile 例外与 4,935 条复核）、I33（L2 人名差集 8,325 行）；证据见 `results/a-group-audit-2026-12-18.md`、`results/b-group-audit-2026-12-19.md`、`results/c-group-audit-2026-12-19.md`、`results/d-group-audit-2026-12-19.md`、`results/e3-l4-report.md`、`results/f-group-audit-2026-12-19.md`、`results/h-group-audit-2026-12-19.md`、`results/d-residuals-2026-12-20.md`、`results/pool-l2-report.md`、`results/i31-alias-review.md`。
-- 部分完成（reopen，保留旧记录）：E1（机检分层＋3,406 条已判，B_check 492 已核、term_shape batch22–25；余 1,231 条 term_shape 待复核）、E2（产出验收过；1,165 条书名汉译与登记待写 TBX）、E4（产出验收过；68 条补列与 2,768 条新登记待写 TBX）、E5（dry-run 过；待 E1 与写池）、H1（硬门 P11a／P11b＝0、legacy 373；影子观察至 2027-01-04，从严 2027-01-15）。证据同上及 `results/h1-status-2026-12-19.md`、`results/e2-l3-report.md`、`results/e4-l5-report.md`、`results/non-i-full-review-2026-12-20.md`、`results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`。
+- 部分完成（reopen，保留旧记录）：E1（机检分层＋3,506 条已判，B_check 492 已核、term_shape batch22–26；余 1,131 条 term_shape 待复核）、E2（产出验收过；1,165 条书名汉译与登记待写 TBX）、E4（产出验收过；68 条补列与 2,768 条新登记待写 TBX）、E5（dry-run 过；待 E1 与写池）、H1（硬门 P11a／P11b＝0、legacy 373；影子观察至 2027-01-04，从严 2027-01-15）。证据同上及 `results/h1-status-2026-12-19.md`、`results/e2-l3-report.md`、`results/e4-l5-report.md`、`results/non-i-full-review-2026-12-20.md`、`results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`。
 - S1 生效口径：本卡与 076 补遗的生效计数以 119 单元为总量、当前 73 完成／46 剩余；076 的 108 等历史文本保持历史口径不改写。

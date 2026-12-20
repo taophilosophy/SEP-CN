@@ -44,6 +44,7 @@
 - 073 E1 term_shape batch23（2026-12-21）：`pool-l1-batch23`（100：A 38／C 40／I 1／W 10／R 11）并入 `pool-l1-final.tsv`；final 3,206＝A 1,098／C 1,985／I 55／W 48／R 20；E1 余 1,431 条 term_shape；`e1_l1` 测试更新通过。
 - 073 E1 term_shape batch24（2026-12-21）：`pool-l1-batch24`（100：A 40／C 43／I 4／W 6／R 7）并入 `pool-l1-final.tsv`；final 3,306＝A 1,138／C 2,028／I 59／W 54／R 27；E1 余 1,331 条 term_shape；`e1_l1` 测试更新通过。
 - 073 E1 term_shape batch25（2026-12-21）：`pool-l1-batch25`（100：A 45／C 44／I 3／W 6／R 2）并入 `pool-l1-final.tsv`；final 3,406＝A 1,183／C 2,072／I 62／W 60／R 29；E1 余 1,231 条 term_shape；`e1_l1` 测试更新通过。
+- 073 E1 term_shape batch26（2026-12-21）：`pool-l1-batch26`（100：A 37／C 45／I 5／W 4／R 9）并入 `pool-l1-final.tsv`；final 3,506＝A 1,220／C 2,117／I 67／W 64／R 38；E1 余 1,131 条 term_shape；`e1_l1` 测试更新通过。
 - `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
 - `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
 - 升级 Cargo 锁文件中的补丁级依赖 25 项（tokio 1.54.2、rustls 0.23.49 等），并复跑测试／clippy／deny／门禁。
