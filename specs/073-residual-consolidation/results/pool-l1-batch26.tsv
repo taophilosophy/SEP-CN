@@ -1,6 +1,6 @@
 key	type	freq	docs	word_count	suggest	reason	final	translation
 Ramified Type Theory	phrase	28	19	3	B_check	term_shape	A_direct	分支类型论
-Regress Arguments	phrase	28	6	2	B_check	term_shape	A_direct	倒退论证
+Regress Arguments	phrase	28	6	2	B_check	term_shape	R_registered	
 Russell’s Logical	phrase	28	17	2	B_check	term_shape	C_deferred	
 Skolem functions	phrase	28	8	2	B_check	term_shape	R_registered	
 Traditional theories	phrase	28	25	2	B_check	term_shape	C_deferred	
@@ -74,7 +74,7 @@ first-order sentences	phrase	27	12	2	B_check	term_shape	A_direct	一阶语句
 harms-based approach	phrase	27	1	2	B_check	term_shape	A_direct	基于伤害的进路
 in-depth discussion	phrase	27	19	2	B_check	term_shape	C_deferred	
 mathematical formalism	phrase	27	18	2	B_check	term_shape	A_direct	数学形式主义
-microorganisms	ism	27	10	1	B_check	term_shape	A_direct	微生物
+microorganisms	ism	27	10	1	B_check	term_shape	R_registered	
 modern skepticism	phrase	27	5	2	B_check	term_shape	A_direct	现代怀疑论
 no-go theorems	phrase	27	12	2	B_check	term_shape	R_registered	
 non-classical logic	phrase	27	19	2	B_check	term_shape	R_registered	

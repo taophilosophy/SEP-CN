@@ -12,7 +12,7 @@ God’s providence	phrase	32	19	2	B_check	term_shape	R_registered
 Greek commentators	phrase	32	25	2	B_check	term_shape	C_deferred	
 Hegel’s logic	phrase	32	12	2	B_check	term_shape	A_direct	黑格尔逻辑学
 Heidegger’s account	phrase	32	6	2	B_check	term_shape	C_deferred	
-Identity relations	phrase	32	11	2	B_check	term_shape	A_direct	同一关系
+Identity relations	phrase	32	11	2	B_check	term_shape	R_registered	
 Jewish law	phrase	32	18	2	B_check	term_shape	A_direct	犹太律法
 Lombard’s Sentences	phrase	32	20	2	B_check	term_shape	W_work	
 Luther King	phrase	32	24	2	B_check	term_shape	I_person	

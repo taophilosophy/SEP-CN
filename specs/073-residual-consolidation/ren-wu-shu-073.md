@@ -20,7 +20,7 @@
 - rev 18（2026-12-21 E1 term_shape batch23）：batch23（100 条：A 38／C 40／I 1／W 10／R 11）并入 `pool-l1-final.tsv`；final 3,206 条（A 1,098／C 1,985／I 55／W 48／R 20）；E1 余 **1,431** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 19（2026-12-21 E1 term_shape batch24）：batch24（100 条：A 40／C 43／I 4／W 6／R 7）并入 `pool-l1-final.tsv`；final 3,306 条（A 1,138／C 2,028／I 59／W 54／R 27）；E1 余 **1,331** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 20（2026-12-21 E1 term_shape batch25）：batch25（100 条：A 45／C 44／I 3／W 6／R 2）并入 `pool-l1-final.tsv`；final 3,406 条（A 1,183／C 2,072／I 62／W 60／R 29）；E1 余 **1,231** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
-- rev 21（2026-12-21 E1 term_shape batch26）：batch26（100 条：A 37／C 45／I 5／W 4／R 9）并入 `pool-l1-final.tsv`；final 3,506 条（A 1,220／C 2,117／I 67／W 64／R 38）；E1 余 **1,131** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
+- rev 21（2026-12-21 E1 term_shape batch26）＋复核补遗：batch26（100 条：A 35／C 45／I 5／W 4／R 11，含复核补正 2 条；batch24 另补正 1 条）并入 `pool-l1-final.tsv`；final 3,506 条（A 1,217／C 2,117／I 67／W 64／R 41）；E1 余 **1,131** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -376,7 +376,7 @@
 
 ### 073-E1 L1 术语主战场（源 T051）
 
-- **状态**：部分完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；2026-12-20 B_check 492 核完：batch20 100＝A 91／C 9、batch21 392＝A 383／C 9；2026-12-20/21 term_shape batch22 100＝A 39／C 51／I 3／W 3／R 4、batch23 100＝A 38／C 40／I 1／W 10／R 11、batch24 100＝A 40／C 43／I 4／W 6／R 7、batch25 100＝A 45／C 44／I 3／W 6／R 2、batch26 100＝A 37／C 45／I 5／W 4／R 9；`pool-l1-final.tsv` 3,506 条＝A_direct 1,220／C_deferred 2,117／I_person 67／W_work 64／R_registered 38，B_check 0；余 **1,131 条** term_shape 低频候选待复核；证据 `results/pool-l1.tsv`、`pool-l1-final.tsv`、`pool-l1-batch20.tsv`–`batch26.tsv`、`e1-bcheck-report.md`、`e1-term-shape-report.md`）。
+- **状态**：部分完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；2026-12-20 B_check 492 核完：batch20 100＝A 91／C 9、batch21 392＝A 383／C 9；2026-12-20/21 term_shape batch22 100＝A 39／C 51／I 3／W 3／R 4、batch23 100＝A 38／C 40／I 1／W 10／R 11、batch24 100＝A 39／C 43／I 4／W 6／R 8、batch25 100＝A 45／C 44／I 3／W 6／R 2、batch26 100＝A 35／C 45／I 5／W 4／R 11（含复核补正 3 条）；`pool-l1-final.tsv` 3,506 条＝A_direct 1,217／C_deferred 2,117／I_person 67／W_work 64／R_registered 41，B_check 0；余 **1,131 条** term_shape 低频候选待复核；证据 `results/pool-l1.tsv`、`pool-l1-final.tsv`、`pool-l1-batch20.tsv`–`batch26.tsv`、`e1-bcheck-report.md`、`e1-term-shape-report.md`）。
 - **目标**：`phrase`＋`ism`＋`topic` 15,721 条；过 `termhood_ok` 且（freq≥5 或跨≥2 件）者入裁定队列；逐条 A／B／C 与译法。
 - **任务**：产出 `results/pool-l1.tsv`（键／类型／频次／跨件数／档／出口）；预计真候选 3,000–5,000，其余 `triage=deferred`。
 - **验收**：15,721 条全有 layer 标记；入队者 0 未判；不清零、不伪造进度。

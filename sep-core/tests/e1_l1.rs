@@ -34,11 +34,11 @@ fn l1_final_bcheck_resolved_and_batches_present() {
         }
     }
     assert_eq!(counts.get("B_check"), None, "B_check 应清零");
-    assert_eq!(counts.get("A_direct"), Some(&1_220));
+    assert_eq!(counts.get("A_direct"), Some(&1_217));
     assert_eq!(counts.get("C_deferred"), Some(&2_117));
     assert_eq!(counts.get("I_person"), Some(&67));
     assert_eq!(counts.get("W_work"), Some(&64));
-    assert_eq!(counts.get("R_registered"), Some(&38));
+    assert_eq!(counts.get("R_registered"), Some(&41));
 
     let mut batch_keys = 0usize;
     for (file, allowed) in [
