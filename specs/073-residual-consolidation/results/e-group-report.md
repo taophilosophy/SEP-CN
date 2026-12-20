@@ -96,8 +96,8 @@
 - `pool-l1-final.tsv` 3,006 条：A_direct 1,021／C_deferred 1,894／I_person 51／W_work 35／R_registered 5；A 行译法 0 空。
 - E1 剩余降为 **1,631 条**（term_shape 低频候选尚未进 final）；`sep-core/tests/e1_l1.rs` 通过；报告 `results/e1-bcheck-report.md`。E 组计数不变（1／5，119／73／46）。
 
-## 8 2026-12-20/21 E1 term_shape batch22–26
+## 8 2026-12-20/21 E1 term_shape batch22–27
 
-- `pool-l1-batch22.tsv` 100 条（A_direct 39／C_deferred 51／I_person 3／W_work 3／R_registered 4）；`pool-l1-batch23.tsv` 100 条（A_direct 38／C_deferred 40／I_person 1／W_work 10／R_registered 11）；`pool-l1-batch24.tsv` 100 条（A_direct 39／C_deferred 43／I_person 4／W_work 6／R_registered 8）；`pool-l1-batch25.tsv` 100 条（A_direct 45／C_deferred 44／I_person 3／W_work 6／R_registered 2）；`pool-l1-batch26.tsv` 100 条（A_direct 35／C_deferred 45／I_person 5／W_work 4／R_registered 11）并入 `pool-l1-final.tsv`。
-- `pool-l1-final.tsv` 3,506 条：A_direct 1,217／C_deferred 2,117／I_person 67／W_work 64／R_registered 41；A 行译法 0 空。
-- E1 剩余降为 **1,131 条**（term_shape 低频候选）；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组计数不变（1／5，119／73／46）。
+- `pool-l1-batch22.tsv` 100 条（A_direct 39／C_deferred 51／I_person 3／W_work 3／R_registered 4）；`pool-l1-batch23.tsv` 100 条（A_direct 38／C_deferred 40／I_person 1／W_work 10／R_registered 11）；`pool-l1-batch24.tsv` 100 条（A_direct 39／C_deferred 43／I_person 4／W_work 6／R_registered 8）；`pool-l1-batch25.tsv` 100 条（A_direct 45／C_deferred 44／I_person 3／W_work 6／R_registered 2）；`pool-l1-batch26.tsv` 100 条（A_direct 35／C_deferred 45／I_person 5／W_work 4／R_registered 11）；`pool-l1-batch27.tsv` 100 条（A_direct 33／C_deferred 53／I_person 2／W_work 11／R_registered 1）并入 `pool-l1-final.tsv`。
+- `pool-l1-final.tsv` 3,606 条：A_direct 1,250／C_deferred 2,170／I_person 69／W_work 75／R_registered 42；A 行译法 0 空。
+- E1 剩余降为 **1,031 条**（term_shape 低频候选）；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组计数不变（1／5，119／73／46）。

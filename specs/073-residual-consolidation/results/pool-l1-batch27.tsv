@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Conscious Mind	phrase	26	18	2	B_check	term_shape	W_work	
+Davidson’s argument	phrase	26	12	2	B_check	term_shape	C_deferred	
+Dialogues concerning Natural	phrase	26	22	3	B_check	term_shape	W_work	
+Economic Value	phrase	26	16	2	B_check	term_shape	A_direct	经济价值
+Frege’s work	phrase	26	15	2	B_check	term_shape	C_deferred	
+Giovanni Pico della	phrase	26	20	3	B_check	term_shape	C_deferred	
+God’s action	phrase	26	17	2	B_check	term_shape	A_direct	上帝的行动
+Health problems	phrase	26	20	2	B_check	term_shape	C_deferred	
+Indeed since	phrase	26	25	2	B_check	term_shape	C_deferred	
+Jewish faith	phrase	26	6	2	B_check	term_shape	A_direct	犹太信仰
+Kant held	phrase	26	22	2	B_check	term_shape	C_deferred	
+Kant’s system	phrase	26	16	2	B_check	term_shape	C_deferred	
+Laboratory School	phrase	26	8	2	B_check	term_shape	C_deferred	
+Large parts	phrase	26	25	2	B_check	term_shape	C_deferred	
+Locke Berkeley	phrase	26	16	2	B_check	term_shape	I_person	
+Logica ingredientibus	phrase	26	5	2	B_check	term_shape	W_work	
+Lois believes	phrase	26	3	2	B_check	term_shape	C_deferred	
+Mally’s Deontic	phrase	26	5	2	B_check	term_shape	W_work	
+Marx’s account	phrase	26	10	2	B_check	term_shape	C_deferred	
+Mary knows	phrase	26	7	2	B_check	term_shape	C_deferred	
+Metaphysics XII	phrase	26	13	2	B_check	term_shape	W_work	
+Mill’s view	phrase	26	21	2	B_check	term_shape	C_deferred	
+Mohist ethics	phrase	26	4	2	B_check	term_shape	A_direct	墨家伦理学
+Moral Decision-Making	phrase	26	12	2	B_check	term_shape	A_direct	道德决策
+Muslim thinkers	phrase	26	9	2	B_check	term_shape	C_deferred	
+Now assume	phrase	26	23	2	B_check	term_shape	C_deferred	
+Peter Lombard’s Sentences	phrase	26	16	3	B_check	term_shape	W_work	
+Quine’s view	phrase	26	14	2	B_check	term_shape	C_deferred	
+Sex differences	phrase	26	10	2	B_check	term_shape	A_direct	性别差异
+Spinoza’s view	phrase	26	9	2	B_check	term_shape	C_deferred	
+Standard moral	phrase	26	8	2	B_check	term_shape	C_deferred	
+Trinity theories	phrase	26	4	2	B_check	term_shape	A_direct	三位一体理论
+VII CSM	phrase	26	4	2	B_check	term_shape	C_deferred	
+Yang Mills	phrase	26	1	2	B_check	term_shape	A_direct	杨-米尔斯
+analytic epistemology	phrase	26	18	2	B_check	term_shape	A_direct	分析认识论
+anti-realist views	phrase	26	12	2	B_check	term_shape	C_deferred	
+capitalist economy	phrase	26	16	2	B_check	term_shape	C_deferred	
+case-by-case basis	phrase	26	26	2	B_check	term_shape	C_deferred	
+divine hiddenness	phrase	26	9	2	B_check	term_shape	A_direct	神圣隐藏
+epistemic conservatism	phrase	26	5	2	B_check	term_shape	A_direct	认识论保守主义
+first-person pronoun	phrase	26	17	2	B_check	term_shape	A_direct	第一人称代词
+judgment internalism	phrase	26	7	2	B_check	term_shape	A_direct	判断内在主义
+life-friendly conditions	phrase	26	1	2	B_check	term_shape	C_deferred	
+modal syllogisms	phrase	26	8	2	B_check	term_shape	A_direct	模态三段论
+non-causal explanations	phrase	26	5	2	B_check	term_shape	A_direct	非因果解释
+overall well-being	phrase	26	16	2	B_check	term_shape	A_direct	整体福祉
+proof-theoretic strength	phrase	26	9	2	B_check	term_shape	A_direct	证明论强度
+religious worship	phrase	26	10	2	B_check	term_shape	A_direct	宗教崇拜
+second-order language	phrase	26	16	2	B_check	term_shape	A_direct	二阶语言
+African peoples	phrase	25	5	2	B_check	term_shape	C_deferred	
+Aristotle Politics	phrase	25	19	2	B_check	term_shape	W_work	
+Aristotle means	phrase	25	19	2	B_check	term_shape	C_deferred	
+Aristotle’s Natural	phrase	25	22	2	B_check	term_shape	C_deferred	
+Aristotle’s conception	phrase	25	24	2	B_check	term_shape	C_deferred	
+Aristotle’s thought	phrase	25	17	2	B_check	term_shape	C_deferred	
+Avicenna’s account	phrase	25	7	2	B_check	term_shape	C_deferred	
+Bob’s assumption	phrase	25	4	2	B_check	term_shape	C_deferred	
+Brentano’s thesis	phrase	25	9	2	B_check	term_shape	R_registered	
+Christian morality	phrase	25	20	2	B_check	term_shape	A_direct	基督教道德
+Civil Rights Act	phrase	25	7	3	B_check	term_shape	A_direct	民权法案
+Critical responses	phrase	25	23	2	B_check	term_shape	C_deferred	
+Daoist texts	phrase	25	12	2	B_check	term_shape	C_deferred	
+Davidson’s view	phrase	25	10	2	B_check	term_shape	C_deferred	
+Democratic Party	phrase	25	12	2	B_check	term_shape	A_direct	民主党
+Early attempts	phrase	25	24	2	B_check	term_shape	C_deferred	
+Einstein’s general theory	phrase	25	16	3	B_check	term_shape	A_direct	爱因斯坦广义相对论
+European culture	phrase	25	21	2	B_check	term_shape	C_deferred	
+Friedrich von	phrase	25	20	2	B_check	term_shape	C_deferred	
+German culture	phrase	25	12	2	B_check	term_shape	C_deferred	
+German philosophers	phrase	25	18	2	B_check	term_shape	C_deferred	
+God’s omniscience	phrase	25	15	2	B_check	term_shape	A_direct	上帝的全知
+Greek philosopher	phrase	25	22	2	B_check	term_shape	C_deferred	
+Greek world	phrase	25	22	2	B_check	term_shape	C_deferred	
+Hesperus Phosphorus’	phrase	25	2	2	B_check	term_shape	C_deferred	
+Hume’s dictum	phrase	25	7	2	B_check	term_shape	A_direct	休谟箴言
+John Locke’s	phrase	25	23	2	B_check	term_shape	C_deferred	
+Kant’s arguments	phrase	25	16	2	B_check	term_shape	C_deferred	
+Legal theorist	phrase	25	23	2	B_check	term_shape	C_deferred	
+Lockean theory	phrase	25	3	2	B_check	term_shape	A_direct	洛克式理论
+Maimonides’ Guide	phrase	25	12	2	B_check	term_shape	W_work	
+Modern Europe	phrase	25	22	2	B_check	term_shape	C_deferred	
+Moore’s open	phrase	25	13	2	B_check	term_shape	C_deferred	
+Moral Non-Naturalism	phrase	25	14	2	B_check	term_shape	A_direct	道德非自然主义
+Paolini Paoletti	phrase	25	5	2	B_check	term_shape	I_person	
+Philosophical Interpretations	phrase	25	19	2	B_check	term_shape	C_deferred	
+Plato thinks	phrase	25	11	2	B_check	term_shape	C_deferred	
+Plato’s Academy	phrase	25	19	2	B_check	term_shape	A_direct	柏拉图学园
+Plato’s Phaedo	phrase	25	18	2	B_check	term_shape	W_work	
+Plato’s view	phrase	25	20	2	B_check	term_shape	C_deferred	
+Pure Reason Kant	phrase	25	22	3	B_check	term_shape	W_work	
+Pure Theory	phrase	25	11	2	B_check	term_shape	W_work	
+Qing dynasty	phrase	25	19	2	B_check	term_shape	A_direct	清朝
+RTT COMP	phrase	25	1	2	B_check	term_shape	C_deferred	
+Recent commentators	phrase	25	21	2	B_check	term_shape	C_deferred	
+Reduction axioms	phrase	25	8	2	B_check	term_shape	A_direct	归约公理
+Searle’s argument	phrase	25	3	2	B_check	term_shape	C_deferred	
+Spinoza’s metaphysics	phrase	25	12	2	B_check	term_shape	C_deferred	
+Strict equality	phrase	25	5	2	B_check	term_shape	A_direct	严格平等
+Tarskian truth	phrase	25	11	2	B_check	term_shape	A_direct	塔尔斯基式真理
+Time averages	phrase	25	3	2	B_check	term_shape	A_direct	时间平均
