@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+introspectionism	ism	4	3	1	B_check	term_shape	A_direct	内省主义
+origin-essentialism	ism	4	2	1	B_check	term_shape	R_registered	
+parallelisms	ism	4	4	1	B_check	term_shape	R_registered	
+philistinism	ism	4	3	1	B_check	term_shape	A_direct	庸俗主义
+progressionism	ism	4	2	1	B_check	term_shape	A_direct	渐进主义
+providentialism	ism	4	4	1	B_check	term_shape	A_direct	神意主义
+restrictivism	ism	4	2	1	B_check	term_shape	A_direct	限制论
+ritualism	ism	4	4	1	B_check	term_shape	A_direct	仪式主义
+structured-propositionalism	ism	4	2	1	B_check	term_shape	A_direct	结构化命题主义
+transfeminism	ism	4	2	1	B_check	term_shape	A_direct	跨性别女性主义
+vandalism	ism	4	2	1	B_check	term_shape	C_deferred	
+Basic Proof Theory	topic	3	3	3	B_check	term_shape	C_deferred	
+Benthamism	ism	3	2	1	B_check	term_shape	A_direct	边沁主义
+Berkeleianism	ism	3	2	1	B_check	term_shape	A_direct	贝克莱主义
+Biographical Background	topic	3	3	2	B_check	term_shape	C_deferred	
+Brief Historical Background	topic	3	3	3	B_check	term_shape	C_deferred	
+Cardinal Cajetan	topic	3	2	2	B_check	term_shape	I_person	
+Chaos Definition Counterexamples	topic	3	3	3	B_check	term_shape	C_deferred	
+Classical Legacy	topic	3	3	2	B_check	term_shape	C_deferred	
+Concrete Encounter	topic	3	3	2	B_check	term_shape	C_deferred	
+Congregationalism	ism	3	2	1	B_check	term_shape	A_direct	公理会主义
+Current Scholarship	topic	3	3	2	B_check	term_shape	C_deferred	
+Definition of Art	topic	3	3	3	B_check	term_shape	A_direct	艺术定义
+Dispositional Categorical Distinction	topic	3	3	3	B_check	term_shape	A_direct	倾向性与范畴性区分
+Dynamic Loci	topic	3	2	2	B_check	term_shape	C_deferred	
+Four Teachings	topic	3	2	2	B_check	term_shape	C_deferred	
+Historical Outline	topic	3	3	2	B_check	term_shape	C_deferred	
+Hybrid Approaches	topic	3	3	2	B_check	term_shape	C_deferred	
+Maimonideanism	ism	3	2	1	B_check	term_shape	A_direct	迈蒙尼德主义
+Main contentions	topic	3	3	2	B_check	term_shape	C_deferred	
+Mormonism	ism	3	2	1	B_check	term_shape	A_direct	摩门教
+Nature of Law	topic	3	3	3	B_check	term_shape	A_direct	法律的性质
+Philosophical diagnoses	topic	3	2	2	B_check	term_shape	C_deferred	
+Principal Contributions	topic	3	3	2	B_check	term_shape	C_deferred	
+Programmatic Reading Guide	topic	3	2	3	B_check	term_shape	C_deferred	
+Prometheanism	ism	3	2	1	B_check	term_shape	A_direct	普罗米修斯主义
+Proof of Lemma	topic	3	3	3	B_check	term_shape	C_deferred	
+Shared Intellectual Contexts	topic	3	2	3	B_check	term_shape	C_deferred	
+Short biography	topic	3	3	2	B_check	term_shape	C_deferred	
+Systematic Biology	topic	3	2	2	B_check	term_shape	A_direct	系统生物学
+Vaishnavism	ism	3	2	1	B_check	term_shape	A_direct	毗湿奴派
+accessibilism	ism	3	2	1	B_check	term_shape	A_direct	可及主义
+anti-absolutism	ism	3	2	1	B_check	term_shape	A_direct	反绝对主义
+anti-colonialism	ism	3	2	1	B_check	term_shape	A_direct	反殖民主义
+anti-dualism	ism	3	3	1	B_check	term_shape	A_direct	反二元论
+anti-idealism	ism	3	2	1	B_check	term_shape	A_direct	反唯心主义
+anti-indivisibilism	ism	3	2	1	B_check	term_shape	A_direct	反不可分主义
+anti-physicalism	ism	3	3	1	B_check	term_shape	A_direct	反物理主义
+anti-positivism	ism	3	3	1	B_check	term_shape	A_direct	反实证主义
+anti-theism	ism	3	2	1	B_check	term_shape	A_direct	反有神论
+anticlericalism	ism	3	2	1	B_check	term_shape	A_direct	反教权主义
+artifactualism	ism	3	3	1	B_check	term_shape	A_direct	人工物主义
+aspectualism	ism	3	2	1	B_check	term_shape	A_direct	方面主义
+bimetallism	ism	3	2	1	B_check	term_shape	A_direct	复本位制
+catechisms	ism	3	3	1	B_check	term_shape	A_direct	教理问答
+correspondentism	ism	3	2	1	B_check	term_shape	A_direct	符合主义
+counter-terrorism	ism	3	2	1	B_check	term_shape	C_deferred	
+endomorphisms	ism	3	3	1	B_check	term_shape	R_registered	
+eudaemonism	ism	3	2	1	B_check	term_shape	A_direct	幸福主义
+exorcisms	ism	3	2	1	B_check	term_shape	C_deferred	
+fictionalisms	ism	3	3	1	B_check	term_shape	R_registered	
+geocentrism	ism	3	3	1	B_check	term_shape	A_direct	地心说
+geometry-finitism	ism	3	3	1	B_check	term_shape	A_direct	几何有限主义
+heliocentricism	ism	3	2	1	B_check	term_shape	A_direct	日心说
+heterosexualism	ism	3	2	1	B_check	term_shape	A_direct	异性恋主义
+hyper-essentialism	ism	3	2	1	B_check	term_shape	A_direct	过度本质主义
+illuminationism	ism	3	3	1	B_check	term_shape	A_direct	照明主义
+industrialism	ism	3	3	1	B_check	term_shape	A_direct	工业主义
+jingoism	ism	3	3	1	B_check	term_shape	A_direct	沙文主义
+logocentrism	ism	3	2	1	B_check	term_shape	A_direct	逻各斯中心主义
+mannerisms	ism	3	3	1	B_check	term_shape	C_deferred	
+masculinism	ism	3	2	1	B_check	term_shape	A_direct	男性主义
+mind-indian-buddhism	ism	3	2	1	B_check	term_shape	C_deferred	
+neo-Hegelianism	ism	3	2	1	B_check	term_shape	A_direct	新黑格尔主义
+neo-idealism	ism	3	3	1	B_check	term_shape	A_direct	新唯心主义
+neurofeminism	ism	3	2	1	B_check	term_shape	A_direct	神经女性主义
+nihilisms	ism	3	2	1	B_check	term_shape	R_registered	
+omnivorism	ism	3	2	1	B_check	term_shape	A_direct	杂食主义
+panorganicism	ism	3	2	1	B_check	term_shape	A_direct	泛有机主义
+pauperism	ism	3	3	1	B_check	term_shape	A_direct	贫困主义
+post-positivism	ism	3	2	1	B_check	term_shape	A_direct	后实证主义
+postcolonialism	ism	3	3	1	B_check	term_shape	A_direct	后殖民主义
+potentialism	ism	3	2	1	B_check	term_shape	A_direct	潜能主义
+proportionalism	ism	3	3	1	B_check	term_shape	A_direct	比例主义
+proto-structuralism	ism	3	2	1	B_check	term_shape	A_direct	原结构主义
+pseudorationalism	ism	3	2	1	B_check	term_shape	A_direct	伪理性主义
+rheumatism	ism	3	2	1	B_check	term_shape	C_deferred	
+role-functionalism	ism	3	2	1	B_check	term_shape	A_direct	角色功能主义
+self-representationalism	ism	3	2	1	B_check	term_shape	A_direct	自我表象主义
+space-time point	phrase	3	3	2	B_check	term_shape	A_direct	时空点
+specialism	ism	3	3	1	B_check	term_shape	C_deferred	
+spiritism	ism	3	2	1	B_check	term_shape	A_direct	唯灵论
+theocentrism	ism	3	2	1	B_check	term_shape	A_direct	神中心主义
+two-dimensionalism	ism	3	3	1	B_check	term_shape	A_direct	二维主义
+verbalism	ism	3	2	1	B_check	term_shape	A_direct	言语主义
+volitionism	ism	3	2	1	B_check	term_shape	A_direct	意志主义
+AIXI Architecture	topic	2	2	2	B_check	term_shape	C_deferred	
+Afropolitanism	ism	2	2	1	B_check	term_shape	A_direct	非洲世界主义
+Anti-Newtonianism	ism	2	2	1	B_check	term_shape	A_direct	反牛顿主义
+Antihumanism	ism	2	2	1	B_check	term_shape	A_direct	反人道主义

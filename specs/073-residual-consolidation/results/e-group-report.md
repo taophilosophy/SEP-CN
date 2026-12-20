@@ -96,8 +96,8 @@
 - `pool-l1-final.tsv` 3,006 条：A_direct 1,021／C_deferred 1,894／I_person 51／W_work 35／R_registered 5；A 行译法 0 空。
 - E1 剩余降为 **1,631 条**（term_shape 低频候选尚未进 final）；`sep-core/tests/e1_l1.rs` 通过；报告 `results/e1-bcheck-report.md`。E 组计数不变（1／5，119／73／46）。
 
-## 8 2026-12-20/21 E1 term_shape batch22–33
+## 8 2026-12-20/21 E1 term_shape batch22–38（人工复核收口）
 
-- `pool-l1-batch22.tsv` 100 条（A_direct 39／C_deferred 51／I_person 3／W_work 3／R_registered 4）；`pool-l1-batch23.tsv` 100 条（A_direct 38／C_deferred 40／I_person 1／W_work 10／R_registered 11）；`pool-l1-batch24.tsv` 100 条（A_direct 39／C_deferred 43／I_person 4／W_work 6／R_registered 8）；`pool-l1-batch25.tsv` 100 条（A_direct 45／C_deferred 44／I_person 3／W_work 6／R_registered 2）；`pool-l1-batch26.tsv` 100 条（A_direct 35／C_deferred 45／I_person 5／W_work 4／R_registered 11）；`pool-l1-batch27.tsv` 100 条（A_direct 33／C_deferred 53／I_person 2／W_work 11／R_registered 1）；`pool-l1-batch28.tsv` 100 条（A_direct 38／C_deferred 48／I_person 6／W_work 5／R_registered 3）；`pool-l1-batch29.tsv` 100 条（A_direct 42／C_deferred 45／I_person 3／W_work 4／R_registered 6）；`pool-l1-batch30.tsv` 100 条（A_direct 33／C_deferred 48／I_person 6／W_work 6／R_registered 7）；`pool-l1-batch31.tsv` 100 条（A_direct 35／C_deferred 51／I_person 3／W_work 7／R_registered 4）；`pool-l1-batch32.tsv` 100 条（A_direct 25／C_deferred 50／I_person 9／W_work 12／R_registered 4）；`pool-l1-batch33.tsv` 100 条（A_direct 75／C_deferred 15／I_person 0／W_work 0／R_registered 10）并入 `pool-l1-final.tsv`。
-- `pool-l1-final.tsv` 4,206 条：A_direct 1,498／C_deferred 2,427／I_person 96／W_work 109／R_registered 76；A 行译法 0 空。
-- E1 剩余降为 **431 条**（term_shape 低频候选）；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组计数不变（1／5，119／73／46）。
+- batch22–38 共 1,631 条全部并入 `pool-l1-final.tsv`；其中 batch34–38 共 431 条：batch34 100（A 80／C 6／R 14）、batch35 100（A 70／C 17／W 1／R 12）、batch36 100（A 68／C 26／I 1／R 5）、batch37 100（A 53／C 39／I 2／W 1／R 5）、batch38 31（A 15／C 1／I 1／R 14）。
+- `pool-l1-final.tsv` 4,637 条：A_direct 1,784／C_deferred 2,516／I_person 100／W_work 111／R_registered 126；B_check 4,348 全清零、term_shape 剩余 0。
+- E1 人工复核阶段完成，仍部分完成待 E5 写池；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组计数不变（1／5，119／73／46）。
