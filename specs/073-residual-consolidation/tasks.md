@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 59）
+# 073 任务清单（勾选摘要，rev 60）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -16,6 +16,7 @@
 > 2026-12-20 rev 57（I32 收口）：I32 T050 人名占位串治理按已裁 B 关闭（`tbx-person-profile.md` 固定 `subjectField=人名`／`definition=人名条目`，4,935 条全符合、无 `relatedConcept`；`termbase check --kind persons --idempotent` 绿）；I 组 2／35，合计 **119** 单元——已完成 **70**、剩余 **49**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 33＋Z 8）。证据 `results/d-residuals-2026-12-20.md` §4。
 > 2026-12-20 rev 58（I33 收口）：`results/pool-l2.tsv` 生成 8,325 行（与 persons 折叠键命中 1＝Henry VIII／未命中 8,324／0 未分），`sep-core/tests/i33_l2.rs` 逐行复算通过；不建行、不动终态。I 组 3／35，合计 **119** 单元——已完成 **71**、剩余 **48**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 32＋Z 8）。证据 `results/pool-l2-report.md`。
 > 2026-12-20 rev 59（I31 收口）：persons 多值 alias 5 条逐条交叉核（两表 key／alias，含剥括注简形）零冲突；`sep-core/tests/i31_alias.rs` 通过；不并键、不改 TBX。I 组 4／35，合计 **119** 单元——已完成 **72**、剩余 **47**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 31＋Z 8）。证据 `results/i31-alias-review.md`。
+> 2026-12-20 rev 60（E3 收口，暂停 I 组）：L4 引文层 7,619 条 0 未分（转 Q 22／留池 7,597；判据 pure 7,227／verb_review 376／sentence 16），人工复核表 22 行与 Q 清单一致；`sep-core/tests/e3_l4.rs` 通过。E 组 1／5，合计 **119** 单元——已完成 **73**、剩余 **46**（剩余＝A4.3 1＋E 4＋G2 1＋H1 1＋I 31＋Z 8）。证据 `results/e3-l4-report.md`。
 > 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，`to_verify` 清零；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=faef6af02b7c4559`，镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
@@ -103,7 +104,7 @@
 
 - [ ] E1 T051 L1 术语主战场 15,721
 - [ ] E2 T053 L3 书名／刊名 20,140
-- [ ] E3 T054 L4 引文 7,619（转 Q，不裁为术语）
+- [x] E3 T054 L4 引文 7,619（转 Q，不裁为术语）——**完成（2026-12-20）**：`results/pool-l4.tsv` 7,619 行 0 未分（转 Q 22／留池 7,597；判据 pure_fragment 7,227／verb_review 376／sentence_like 16）；`results/pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 22 行一致；`sep-core/tests/e3_l4.rs` 通过；证据 `results/e3-l4-report.md`
 - [ ] E4 T055 L5 原文 5,294（补列／新登记／留池）
 - [ ] E5 W5 收口（57,099 分层闭合；`w5-summary.md`；I33 回传后复算）
 
@@ -191,13 +192,13 @@
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
-| E | 5 | 0 | 5 |
+| E | 5 | 1 | 4 |
 | F | 3 | 3 | 0 |
 | G | 2 | 1 | 1 |
 | H | 4 | 3 | 1 |
 | I | 35 | 4 | 31 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 72 | 47 |
+| 合计 | 119 | 73 | 46 |
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
