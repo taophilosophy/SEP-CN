@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 74）
+# 073 任务清单（勾选摘要，rev 75）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -31,6 +31,7 @@
 > 2026-12-21 rev 72（E1 term_shape batch29）：`pool-l1-batch29.tsv`（100 条：A_direct 42／C_deferred 45／I_person 3／W_work 4／R_registered 6）并入 `pool-l1-final.tsv`；final 3,806 条（A 1,330／C 2,263／I 78／W 84／R 51）；E1 余 **831** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。证据 `results/e1-term-shape-report.md`。
 > 2026-12-21 rev 73（E1 term_shape batch30）：`pool-l1-batch30.tsv`（100 条：A_direct 33／C_deferred 48／I_person 6／W_work 6／R_registered 7）并入 `pool-l1-final.tsv`；final 3,906 条（A 1,363／C 2,311／I 84／W 90／R 58）；E1 余 **731** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。证据 `results/e1-term-shape-report.md`。
 > 2026-12-21 rev 74（E1 term_shape batch31）：`pool-l1-batch31.tsv`（100 条：A_direct 35／C_deferred 51／I_person 3／W_work 7／R_registered 4）并入 `pool-l1-final.tsv`；final 4,006 条（A 1,398／C 2,362／I 87／W 97／R 62）；E1 余 **631** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。证据 `results/e1-term-shape-report.md`。
+> 2026-12-21 rev 75（E1 term_shape batch32）：`pool-l1-batch32.tsv`（100 条：A_direct 25／C_deferred 50／I_person 9／W_work 12／R_registered 4）并入 `pool-l1-final.tsv`；final 4,106 条（A 1,423／C 2,412／I 96／W 109／R 66）；E1 余 **531** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。证据 `results/e1-term-shape-report.md`。
 > 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，原待核项清零（22 条仍为 editorial，按 q1-cite C-4 保留 `to_verify` 标记）；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=7084a5ce2efa32f5`（2026-12-20 复核补正），镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
@@ -116,7 +117,7 @@
 
 ## E 候选池分层（5）
 
-- [ ] E1 T051 L1 术语主战场 15,721——**部分完成（2026-12-05 机检分层；2026-12-20/21 B_check 核完＋term_shape batch22–31，含复核补遗）**：入队 14,054；`pool-l1-final.tsv` 4,006 条（A_direct 1,398／C_deferred 2,362／I_person 87／W_work 97／R_registered 62；B_check=0）；余 **631 条** term_shape 低频候选待复核；`pool-l1-batch20.tsv`（100）／`batch21.tsv`（392）／`batch22.tsv`–`batch31.tsv`（各 100）；`sep-core/tests/e1_l1.rs` 通过；证据 `results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`、`e-group-report.md`
+- [ ] E1 T051 L1 术语主战场 15,721——**部分完成（2026-12-05 机检分层；2026-12-20/21 B_check 核完＋term_shape batch22–32，含复核补遗）**：入队 14,054；`pool-l1-final.tsv` 4,106 条（A_direct 1,423／C_deferred 2,412／I_person 96／W_work 109／R_registered 66；B_check=0）；余 **531 条** term_shape 低频候选待复核；`pool-l1-batch20.tsv`（100）／`batch21.tsv`（392）／`batch22.tsv`–`batch32.tsv`（各 100）；`sep-core/tests/e1_l1.rs` 通过；证据 `results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`、`e-group-report.md`
 - [ ] E2 T053 L3 书名／刊名 20,140——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库）**：产出 `pool-l3.tsv` 20,140 行三态（in_catalog 1,165 全有正文用例、deferred 18,926、registered 49）；实际 1,165 条书名汉译与登记写 TBX 尚未执行；`sep-core/tests/e2_l3.rs` 通过；证据 `results/e2-l3-report.md`
 - [x] E3 T054 L4 引文 7,619（转 Q，不裁为术语）——**完成（2026-12-20）**：`results/pool-l4.tsv` 7,619 行 0 未分（转 Q 22／留池 7,597；判据 pure_fragment 7,227／verb_review 376／sentence_like 16）；`results/pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 22 行一致；`sep-core/tests/e3_l4.rs` 通过；证据 `results/e3-l4-report.md`
 - [ ] E4 T055 L5 原文 5,294（补列／新登记／留池）——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库）**：产出 `pool-l5.tsv` 5,294 行五态（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；实际 68 条补列与 2,768 条新登记写 TBX 尚未执行；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`

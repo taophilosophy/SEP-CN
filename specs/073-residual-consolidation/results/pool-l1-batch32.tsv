@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Boyle’s law	phrase	20	8	2	B_check	term_shape	A_direct	玻意耳定律
+Buddha nature	phrase	20	4	2	B_check	term_shape	R_registered	
+CCTM RTM	phrase	20	1	2	B_check	term_shape	C_deferred	
+Cell Research	phrase	20	10	2	B_check	term_shape	C_deferred	
+Christian bible	phrase	20	10	2	B_check	term_shape	A_direct	基督教圣经
+Christian theism	phrase	20	11	2	B_check	term_shape	A_direct	基督教有神论
+Christian view	phrase	20	18	2	B_check	term_shape	C_deferred	
+Christian von	phrase	20	16	2	B_check	term_shape	C_deferred	
+Confucian Way	phrase	20	6	2	B_check	term_shape	A_direct	儒家之道
+Contemporary defenders	phrase	20	19	2	B_check	term_shape	C_deferred	
+DNA match	phrase	20	1	2	B_check	term_shape	C_deferred	
+Descartes’ Meditations	phrase	20	17	2	B_check	term_shape	W_work	
+Editor’s Note	phrase	20	19	2	B_check	term_shape	C_deferred	
+Empiricism Semantics	phrase	20	11	2	B_check	term_shape	C_deferred	
+English philosopher	phrase	20	18	2	B_check	term_shape	C_deferred	
+Fischer Ravizza	phrase	20	7	2	B_check	term_shape	I_person	
+Fitch’s Paradox	phrase	20	7	2	B_check	term_shape	R_registered	
+Frege’s definition	phrase	20	7	2	B_check	term_shape	C_deferred	
+Galilean spacetime	phrase	20	3	2	B_check	term_shape	A_direct	伽利略时空
+Gay Science	phrase	20	9	2	B_check	term_shape	W_work	
+Geluk tradition	phrase	20	2	2	B_check	term_shape	A_direct	格鲁派传统
+Gettier case	phrase	20	9	2	B_check	term_shape	R_registered	
+God possesses	phrase	20	18	2	B_check	term_shape	C_deferred	
+God’s creating	phrase	20	12	2	B_check	term_shape	A_direct	上帝的创造
+God’s moral	phrase	20	12	2	B_check	term_shape	C_deferred	
+God’s plan	phrase	20	17	2	B_check	term_shape	A_direct	上帝的计划
+God’s unity	phrase	20	15	2	B_check	term_shape	A_direct	上帝的统一性
+Heidegger thinks	phrase	20	5	2	B_check	term_shape	C_deferred	
+Hilbert Ackermann	phrase	20	9	2	B_check	term_shape	I_person	
+Hume claims	phrase	20	10	2	B_check	term_shape	C_deferred	
+Hume offers	phrase	20	11	2	B_check	term_shape	C_deferred	
+Hume thinks	phrase	20	11	2	B_check	term_shape	C_deferred	
+Humean skepticism	phrase	20	7	2	B_check	term_shape	A_direct	休谟式怀疑论
+Iamblichus’ catalogue	phrase	20	2	2	B_check	term_shape	W_work	
+Informational encapsulation	phrase	20	1	2	B_check	term_shape	A_direct	信息封装
+Innate Knowledge thesis	phrase	20	1	3	B_check	term_shape	A_direct	天赋知识论题
+Involuntarism	ism	20	3	1	B_check	term_shape	A_direct	非意志主义
+Islamic theology	phrase	20	14	2	B_check	term_shape	A_direct	伊斯兰神学
+Jaina philosophers	phrase	20	3	2	B_check	term_shape	C_deferred	
+John von	phrase	20	14	2	B_check	term_shape	C_deferred	
+Judgment Kant	phrase	20	12	2	B_check	term_shape	W_work	
+Kant Fichte	phrase	20	20	2	B_check	term_shape	I_person	
+Kant Hegel	phrase	20	19	2	B_check	term_shape	I_person	
+Kant offers	phrase	20	15	2	B_check	term_shape	C_deferred	
+Kantian notion	phrase	20	13	2	B_check	term_shape	C_deferred	
+Kant’s doctrine	phrase	20	18	2	B_check	term_shape	C_deferred	
+Latin Middle Ages	phrase	20	17	3	B_check	term_shape	A_direct	拉丁中世纪
+Leibniz’s Theory	phrase	20	12	2	B_check	term_shape	C_deferred	
+Leibniz’s conception	phrase	20	15	2	B_check	term_shape	C_deferred	
+Leibniz’s views	phrase	20	9	2	B_check	term_shape	C_deferred	
+Let represent	phrase	20	12	2	B_check	term_shape	C_deferred	
+Lettre sur	phrase	20	4	2	B_check	term_shape	W_work	
+Lettre sur les	phrase	20	4	3	B_check	term_shape	W_work	
+Lewis notes	phrase	20	9	2	B_check	term_shape	C_deferred	
+Lives Matter	phrase	20	10	2	B_check	term_shape	C_deferred	
+Locke’s Views	phrase	20	13	2	B_check	term_shape	C_deferred	
+Locke’s discussion	phrase	20	11	2	B_check	term_shape	C_deferred	
+Logic carnap inductive-logic	phrase	20	6	3	B_check	term_shape	C_deferred	
+Loosely speaking	phrase	20	18	2	B_check	term_shape	C_deferred	
+Maclaurin Sterelny	phrase	20	3	2	B_check	term_shape	I_person	
+Mark Twain’	phrase	20	4	2	B_check	term_shape	C_deferred	
+Meditation Descartes	phrase	20	10	2	B_check	term_shape	W_work	
+Muʿtazilite theologians	phrase	20	3	2	B_check	term_shape	C_deferred	
+Nichols Stich	phrase	20	12	2	B_check	term_shape	I_person	
+Now ask	phrase	20	20	2	B_check	term_shape	C_deferred	
+Ortega Gasset	phrase	20	10	2	B_check	term_shape	I_person	
+Pareto efficiency	phrase	20	11	2	B_check	term_shape	A_direct	帕累托效率
+Physically reasonable	phrase	20	4	2	B_check	term_shape	C_deferred	
+Plato’s Aesthetics	phrase	20	3	2	B_check	term_shape	C_deferred	
+Presocratic philosophers	phrase	20	15	2	B_check	term_shape	C_deferred	
+Proclus’ Elements	phrase	20	10	2	B_check	term_shape	W_work	
+Proper Name Theory	phrase	20	1	3	B_check	term_shape	A_direct	专名理论
+Protestant Ethic	phrase	20	3	2	B_check	term_shape	W_work	
+RNA molecules	phrase	20	3	2	B_check	term_shape	A_direct	RNA 分子
+Ralph Waldo Emerson	phrase	20	11	3	B_check	term_shape	I_person	
+Real propositions	phrase	20	9	2	B_check	term_shape	R_registered	
+Reality including	phrase	20	20	2	B_check	term_shape	C_deferred	
+Rosenzweig suggests	phrase	20	2	2	B_check	term_shape	C_deferred	
+Russell’s analysis	phrase	20	14	2	B_check	term_shape	C_deferred	
+Saul Kripke’s	phrase	20	17	2	B_check	term_shape	C_deferred	
+Schleiermacher’s hermeneutics	phrase	20	5	2	B_check	term_shape	A_direct	施莱尔马赫诠释学
+School theorists	phrase	20	2	2	B_check	term_shape	C_deferred	
+Science Movement	phrase	20	8	2	B_check	term_shape	C_deferred	
+Selfish Gene	phrase	20	5	2	B_check	term_shape	W_work	
+Simple bodies	phrase	20	12	2	B_check	term_shape	A_direct	简单物体
+Simplicity principles	phrase	20	1	2	B_check	term_shape	A_direct	简单性原则
+Simplicius’ commentary	phrase	20	8	2	B_check	term_shape	W_work	
+Socratic method	phrase	20	9	2	B_check	term_shape	A_direct	苏格拉底方法
+Song-Ming period	phrase	20	2	2	B_check	term_shape	A_direct	宋明时期
+Tarski’s Truth Definitions	phrase	20	16	3	B_check	term_shape	A_direct	塔尔斯基真定义
+Taylor Mill’s	phrase	20	2	2	B_check	term_shape	C_deferred	
+Theorem Let	phrase	20	11	2	B_check	term_shape	C_deferred	
+Thomas Aquinas Summa	phrase	20	13	3	B_check	term_shape	W_work	
+Trade Organization	phrase	20	11	2	B_check	term_shape	C_deferred	
+Valid deductive	phrase	20	19	2	B_check	term_shape	C_deferred	
+Venn diagrams	phrase	20	9	2	B_check	term_shape	A_direct	文氏图
+Virtue consists	phrase	20	16	2	B_check	term_shape	C_deferred	
+Waldo Emerson	phrase	20	11	2	B_check	term_shape	I_person	
+Western metaphysics	phrase	20	11	2	B_check	term_shape	C_deferred	
+Western political	phrase	20	16	2	B_check	term_shape	C_deferred	
