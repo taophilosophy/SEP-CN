@@ -32,12 +32,13 @@
 ### Changed
 
 - 073-Z4 D5／D7 现行复算（2026-12-20）：`d5_variants.py` 跳过依据列“删亦作”历史注记（13 个误报形退出），D5 现行 289 形 0 未判；D1 49／D6 334／D3 27 判例（现行 25 组）刷新，`d7_closure` 常数同步 49／289／334。
-- 073-F1 B3 收口（2026-12-20）：24 条 `editorial` 引文逐条核，`to_verify` 清零；`c-grice-001`（Carlyle 1824）与 `c-personalism-001`（Boethius Loeb 1918）改 `published`，另修订 2 条英译；Q 层 75 分布 41／8／4／22，镜像与 check 绿。
+- 073-F1 B3 收口（2026-12-20）：24 条 `editorial` 引文逐条核，原待核项清零；`c-grice-001`（Carlyle 1824）与 `c-personalism-001`（Boethius Loeb 1918）改 `published`，另修订 2 条英译；22 条 `editorial` 按 q1-cite C-4 保留 `to_verify` 标记；Q 层 75 分布 41／8／4／22，镜像 `7084a5ce2efa32f5` 与 check 绿。
 - 073 D 组留项复核与 I32 收口（2026-12-20）：`专家知识` 回源判为跨概念同形（D5 R→C，289 形分布处置 106／改定 1）；`stare decisis` 无现行 `subjectField`，`《宗义摩尼鬘》` 书名误置待批；I32 按 profile 例外关闭（4,935 条人名条目实查一致，`check --idempotent` 绿），计数 119／70／49。
 - 073 I33 L2 人名差集（2026-12-20）：`results/pool-l2.tsv` 8,325 行（`recorded=yes` 1＝Henry VIII／`no` 8,324，0 未分）；`sep-core/tests/i33_l2.rs` 逐行复算通过；不建行、不动终态，计数 119／71／48。
 - 073 I31 别名归并复核（2026-12-20）：persons 多值 alias 5 条与两表 key／alias（含剥括注简形）交叉核零冲突；`sep-core/tests/i31_alias.rs` 1 例通过；计数 119／72／47。
 - 073 E3 T054 L4 引文层（2026-12-20）：7,619 条 0 未分（转 Q 22／留池 7,597）；`pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 一致；`sep-core/tests/e3_l4.rs` 通过；E 组 1／5，计数 119／73／46。
 - 073 E2／E4 验收复核（2026-12-20）：E2 L3 20,140 条三态（in_catalog 1,165 有正文用例；deferred 18,926；registered 49）；E4 L5 5,294 条五态（new_candidate 2,768 有 owner/date；und 100 条复核 68／32）；`sep-core/tests/e2_l3.rs`、`e4_l5.rs` 通过；E 组 3／5，计数 119／75／44。
+- 073 I 组以外全量复核（2026-12-20）：F1 22 条 `editorial` 按 q1-cite C-4 恢复 `to_verify` 标记，镜像 `ledger_sha=7084a5ce2efa32f5`；补正 spec／069 tasks／任务书／任务清单／C2 报告／D6 终态／H1 边界状态；计数不变 119／75／44。
 - `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
 - `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
 - 升级 Cargo 锁文件中的补丁级依赖 25 项（tokio 1.54.2、rustls 0.23.49 等），并复跑测试／clippy／deny／门禁。

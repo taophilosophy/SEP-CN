@@ -74,10 +74,11 @@
 
 ## 7 2026-12-20 F1 B3 收口
 
-- **逐条核**：24 条原 `editorial`（23 条 B1＋2026-12-19 新增 `c-hermann-lotze-002`）全部核对原文（`original_status=present`，引文见 SEP 英文原文）并复核本库英译；`to_verify` 清零；`reviewer` 保留 `b0-machine`，逐条在 `note` 记账。
+- **逐条核**：24 条原 `editorial`（23 条 B1＋2026-12-19 新增 `c-hermann-lotze-002`）全部核对原文（`original_status=present`，引文见 SEP 英文原文）并复核本库英译；原待核项清零；22 条仍为 `editorial`（无通行英译）按 q1-cite C-4 保留 `to_verify` 标记，`reviewer` 保留 `b0-machine`，逐条在 `note` 记账。
 - **改采通行英译 2 条**（`english_source: editorial → published`）：
   - `c-grice-001`（Goethe）：`Know’st thou the land where the lemon-trees bloom?`（Thomas Carlyle 1824 英译，Wikisource《Mignon》）；
   - `c-personalism-001`（Boethius）：`the individual substance of a rational nature.`（H. F. Stewart & E. K. Rand, Loeb 1918, Contra Eutychen III）。
 - **译文修订 2 条**（仍 `editorial`）：`c-francis-marchia.primum-001` 改为 `there is such power in the ideas that no one can be wise without them.`；`c-richard-sophister-001` 改为 `being of relation / being which is the operation of a being`。
-- **现行分布**：Q 层 75 条（pass 75／fail 0）＝sep-inline 41、sep-paraphrase 8、published 4、editorial 22；`verifiable` 未给原文＝0、`unavailable`＝0；`sep audit citations mirror` 重建（`ledger_sha=faef6af02b7c4559`，316 条）、`sep audit citations check` 绿（`OK：正本 316 条，镜像与 SHA 一致`）。
+- **现行分布**：Q 层 75 条（pass 75／fail 0）＝sep-inline 41、sep-paraphrase 8、published 4、editorial 22；`verifiable` 未给原文＝0、`unavailable`＝0；`sep audit citations mirror` 重建（`ledger_sha=7084a5ce2efa32f5`，316 条）、`sep audit citations check` 绿（`OK：正本 316 条，镜像与 SHA 一致`）。
+- **2026-12-20 全量复核补正**：按 q1-cite C-4，`editorial` 必标 `to_verify`；22 条 editorial 已恢复该标记（`note` 记“B3 已核… editorial，to_verify”），原待核项仍为 0；镜像 SHA 随之更新为 `7084a5ce2efa32f5`。
 - **计数**：F1 完成（B1–B3 闭环）；F 组 3／3，合计 69／119、剩余 50（A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。

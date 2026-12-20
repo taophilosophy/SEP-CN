@@ -25,7 +25,7 @@
 | `english` | 纯英文或英译，旧口径误判 | `verdict=waived`，不入 Q |
 | `pending` | 新扫描候选尚未裁定（`build --admit` 初始状态） | `q_layer=false`、`verdict=fail`；`check` 报 pending 问题，不得放行 |
 
-实测（2026-12-20 B3 后）：`q` 73＋`q_qt` 2＝Q 层 75；`book` 46、`mixed` 113、`english` 82，`pending` 0（当前正本 316 条）。Q 层 75 条 English 全部 pass：sep-inline 41、sep-paraphrase 8、published 4、editorial 22。B3 已收口：24 条原 `editorial` 逐条核（22 保留本库转译，2 条采用通行英译并改 `published`：`c-grice-001` Thomas Carlyle 1824、`c-personalism-001` Boethius Stewart & Rand Loeb 1918；另修订 `c-francis-marchia.primum-001`、`c-richard-sophister-001` 译文）；`to_verify`＝0，`verifiable` 未给原文者＝0，`unavailable`＝0。
+实测（2026-12-20 B3 后）：`q` 73＋`q_qt` 2＝Q 层 75；`book` 46、`mixed` 113、`english` 82，`pending` 0（当前正本 316 条）。Q 层 75 条 English 全部 pass：sep-inline 41、sep-paraphrase 8、published 4、editorial 22。B3 已收口：24 条原 `editorial` 逐条核（22 保留本库转译，2 条采用通行英译并改 `published`：`c-grice-001` Thomas Carlyle 1824、`c-personalism-001` Boethius Stewart & Rand Loeb 1918；另修订 `c-francis-marchia.primum-001`、`c-richard-sophister-001` 译文）；22 条 `editorial` 按 q1-cite C-4 保留 `to_verify` 标记（B3 已核、无待核项）；`verifiable` 未给原文者＝0，`unavailable`＝0。
 
 ## 字段
 
@@ -45,6 +45,6 @@
 | B0 | 314＋2 条逐条定性（disposition／origin_lang／original_status／carrier） | 完成 2026-12-05；2026-12-19 新增 2 条已判 english／book 并 waived |
 | B1 | 希腊、拉丁、德、法 Q 层：补英文或原文（`sep-inline`／`sep-paraphrase`／`published`；末位 `editorial` 标 `to_verify`） | 完成 2026-12-06：75／75 pass（原分布 sep-inline 41、sep-paraphrase 9、published 2、editorial 23；B3 后现行分布见上） |
 | B2 | 阿拉伯、梵、巴利、藏、汉、日：转写与原文 | 本批 Q 层无此类整句 |
-| B3 | 收口：`verifiable` 未给原文＝0、`unavailable` 有说明、镜像空 diff | 完成 2026-12-20：24 条原 editorial 逐条核（22 保留本库转译、2 改 published；修订 2 条译文）；`verifiable`／`unavailable` 0；镜像重建 SHA `faef6af02b7c4559`，`sep audit citations check` 绿 |
+| B3 | 收口：`verifiable` 未给原文＝0、`unavailable` 有说明、镜像空 diff | 完成 2026-12-20：24 条原 editorial 逐条核（22 保留本库转译并保留 `to_verify` 标记、2 改 published；修订 2 条译文）；`verifiable`／`unavailable` 0；镜像重建 SHA `7084a5ce2efa32f5`，`sep audit citations check` 绿 |
 
 判定明细见 `specs/073-residual-consolidation/results/f1-disposition.tsv`（2026-12-19 已修正第 155 行 `c-ikhwan-al-safa-002` 为 `q/french`，与正本一致）。

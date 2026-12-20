@@ -7,12 +7,13 @@
 - rev 5（2026-12-19 复核整改）：当前计数 **119 单元／65 完成／54 剩余**（A 42／43；单列 A0.0／A0.0b／A0b／A0c 各 1 完成累加 4；B 4／5；C 3／3；D 5／7；E 0／5；F 2／3；G 1／2；H 3／4；I 1／35；Z 0／8）；§2–§8 任务状态按复核整改回填，修订摘要见 §12。
 - rev 6（2026-12-19 B3 收口）：计数 **119 单元／66 完成／53 剩余**（B 5／5；剩余＝A4.3 1＋D5／D7 2＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8）；B3 T048 本地 optional parity、T050 真实 CI 红→绿演练、T091 现行表复跑关闭，B3 10 项全闭合。
 - rev 7（2026-12-20 D5／D7 收口）：计数 **119 单元／68 完成／51 剩余**（D 7／7；剩余＝A4.3 1＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8）；D5 解析器排除“删亦作”后现行 289 形 0 未判；D1 49／D6 334／D3 27 判例与现行 25 组，现行三清单 0 未判；D7 `d7_closure` 通过。
-- rev 8（2026-12-20 F1 B3 收口）：计数 **119 单元／69 完成／50 剩余**（F 3／3；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）；24 条原 editorial 逐条核，`to_verify` 0，Q 层 75 全 pass（2 条改 published），镜像与 check 绿。
+- rev 8（2026-12-20 F1 B3 收口）：计数 **119 单元／69 完成／50 剩余**（F 3／3；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）；24 条原 editorial 逐条核，原待核项 0，Q 层 75 全 pass（2 条改 published；22 条按 C-4 保留 `to_verify` 标记），镜像 `ledger_sha=7084a5ce2efa32f5`（复核补正）、check 绿。
 - rev 9（2026-12-20 I32 收口）：计数 **119 单元／70 完成／49 剩余**（I 2／35；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 33＋Z 8）；I32 T050 按已裁 B 关闭（profile 固定字段＋4,935 条不改，`termbase check --idempotent` 绿）。
 - rev 10（2026-12-20 I33 收口）：计数 **119 单元／71 完成／48 剩余**（I 3／35；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 32＋Z 8）；`pool-l2.tsv` 8,325 行（命中 1＝Henry VIII、未命中 8,324、0 未分），复算测试 `i33_l2` 通过。
 - rev 11（2026-12-20 I31 收口）：计数 **119 单元／72 完成／47 剩余**（I 4／35；剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 31＋Z 8）；persons 多值 alias 5 条交叉核零冲突，`i31_alias` 测试通过。
 - rev 12（2026-12-20 E3 收口，暂停 I 组）：计数 **119 单元／73 完成／46 剩余**（E 1／5；剩余＝A4.3 1＋E 4＋G2 1＋H1 1＋I 31＋Z 8）；E3 L4 7,619 条 0 未分（转 Q 22／留池 7,597），`e3_l4` 测试通过。
 - rev 13（2026-12-20 E2／E4 验收收口，暂停 I 组）：计数 **119 单元／75 完成／44 剩余**（E 3／5；剩余＝A4.3 1＋E 2＋G2 1＋H1 1＋I 31＋Z 8）；E2 L3 20,140 条三态、E4 L5 5,294 条五态按任务书验收通过，`e2_l3`／`e4_l5` 测试通过；实际 TBX 写入仍归后续写队列。
+- rev 14（2026-12-20 I 组以外全量复核）：计数不变 **119／75／44**；F1 editorial `to_verify` 标记按 C-4 校正、镜像 `7084a5ce2efa32f5`；补正若干状态／历史注记，待用户裁定 E2／E4 写库口径与《宗义摩尼鬘》书名；详见 `results/non-i-full-review-2026-12-20.md`。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -175,7 +176,7 @@
 | A3.3 | T042 | 零 Python 门禁：`sep check`／`fetch`／`audit`／`termbase` 覆盖全部原命令；CI 绿 | `git ls-files 'tools/*.py'` 为空；`sep --help` 覆盖登记表；CI 实际运行绿 |
 | A3.4 | T055／T069 | CI 收口：移除 `unittest` 门；CodeQL 去 `python` 语言；白名单外无 `setup-python`／`python tools/`／内联 Python；红项演练（补遗验收：`sonar.yml` 去 3 个 python 规则键；`create-pdf.yml` 豁免单独登记） | 28 门全 `sep`（现行）；工作流 grep 0；红→绿演练日志；CI 时长 ≤ 基线＋20% |
 | A3.5 | 2026-12-15 补遗 | 文档与契约命令清零：`rules/**`、`AGENTS.md`、`tasks/README.md`、`tools/README.md`、`tools/golden/README.md`、`specs/001` contracts、`journal/README.md`、`baseline/term-concepts.md`、`.github/pull_request_template.md` 中 `python tools/…` 换 `sep` 等价；ADR 与历史 `results/` 豁免不改写；死引用随之清零 | 白名单外 `rg 'python tools/'` 0；命令抽样 ≥3 件可跑；死引用 0 未登记；证据 `results/a3-5-*` |
-| A3.6 | 2026-12-15 补遗 | specs 活跃证据脚本退役：059 `recheck`、073 `p11_triage`／`p11_reclass`／`d7_check`／`citations_ledger`、060 `nonlatin_scan`、058 `term_collision_notes`、044 `b0_scan_all`、039 `migrate_en_patches`、013 `gnd_triage`、078 `audit`、062 `phase12`、070 `t013_check` 逐件三选一（迁 `sep` 子命令／改 Rust 测试／转结果快照）；035 `entry_pdf` 随 PDF 豁免 | 活跃引用 0 或逐条豁免登记；清单与 `git ls-files 'specs/**/*.py'` 对账；证据 `results/a3-6-close-report.md`、`results/a3-6-final-disposition.tsv`（`results/a3-6-specs-scripts.tsv` 为分析快照）；已披露边界：`sep phase12 --rebuild-b3` B 族账本生成未迁（`W_B3_LEDGER`）、`sep audit citations build` 扫描较正本多 2 条候选待 B3 人工定性 |
+| A3.6 | 2026-12-15 补遗 | specs 活跃证据脚本退役：059 `recheck`、073 `p11_triage`／`p11_reclass`／`d7_check`／`citations_ledger`、060 `nonlatin_scan`、058 `term_collision_notes`、044 `b0_scan_all`、039 `migrate_en_patches`、013 `gnd_triage`、078 `audit`、062 `phase12`、070 `t013_check` 逐件三选一（迁 `sep` 子命令／改 Rust 测试／转结果快照）；035 `entry_pdf` 随 PDF 豁免 | 活跃引用 0 或逐条豁免登记；清单与 `git ls-files 'specs/**/*.py'` 对账；证据 `results/a3-6-close-report.md`、`results/a3-6-final-disposition.tsv`（`results/a3-6-specs-scripts.tsv` 为分析快照）；已披露边界：`sep phase12 --rebuild-b3` B 族账本生成未迁（`W_B3_LEDGER`）、`sep audit citations build` 扫描较正本多 2 条候选已于 2026-12-19 定性为 waived（`art-ethical-value`→english、`japanese-confucian`→book） |
 | A3.7 | 2026-12-15 补遗（用户裁定） | 历史 specs .py 冻结登记：约 446 件一次性脚本（058 178／021 46 等）不迁 Rust、不进删除面；建 `results/py-history-manifest.tsv`（路径／sha256／所属规格／用途／最后引用日期）；口径写入 `rules/05/tools.md` | 0 漏登；manifest 与 `git ls-files` 可对账；历史脚本不得再被当活跃证据引用 |
 | A3.8 | 2026-12-15 补遗 | 零 Python 防复发门：新增 `sep check python-zero`（判据：`tools/*.py`＝0；`specs/**/*.py` ⊆ 冻结清单；活跃文档 python 引用 0；白名单：ADR／历史 results／`create-pdf`）；计入 `--list-gates`；规则写明禁止新增 .py | 门可红可绿＋3 反例；`--list-gates` 与实现一致；CI 矩阵自动纳入；证据 `results/a3-8-*` |
 
@@ -368,7 +369,7 @@
 
 ### 073-E1 L1 术语主战场（源 T051）
 
-- **状态**：未开始。
+- **状态**：部分完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；3,006 条人工已判＝A_direct 547／B_check 492／C_deferred 1,876／I_person 51／W_work 35／R_registered 5；余 2,123 条待复核：term_shape 1,631＋B_check 待查证 492；证据 `results/pool-l1.tsv`、`pool-l1-final.tsv`、`e-group-report.md`）。
 - **目标**：`phrase`＋`ism`＋`topic` 15,721 条；过 `termhood_ok` 且（freq≥5 或跨≥2 件）者入裁定队列；逐条 A／B／C 与译法。
 - **任务**：产出 `results/pool-l1.tsv`（键／类型／频次／跨件数／档／出口）；预计真候选 3,000–5,000，其余 `triage=deferred`。
 - **验收**：15,721 条全有 layer 标记；入队者 0 未判；不清零、不伪造进度。
@@ -404,7 +405,7 @@
 
 ### 073-E5 W5 收口（新增，源 §9 分层对账）
 
-- **状态**：未开始。
+- **状态**：部分完成（2026-12-05 dry-run：57,099 分层闭合、`w5-summary.md` 产出；2026-12-20 I33 复核 `pool-l2.tsv` 8,325 与 L2 一致；待 E1 完成及写队列批准后执行 `pool` layer/triage 写入并复算）。
 - **目标**：57,099 条分层求和闭合；池 meta 记 `layer=Ln; triage=deferred`；产出 `results/w5-summary.md`。
 - **验收**：L1 15,721＋L2 8,325（I33）＋L3 20,140＋L4 7,619＋L5 5,294＝57,099；0 层未归；未裁者不被伪造成“已裁”。
 - **证据**：`results/w5-summary.md`、池 meta 统计。
@@ -414,7 +415,7 @@
 
 ### 073-F1 Q 层台账（源 T056）
 
-- **状态**：完成（2026-12-20 B3 收口：正本 316＝314 历史＋2 waived 新；Q 层 75 全 pass；24 条原 `editorial` 逐条核、`to_verify` 清零（22 保留本库转译、2 改 published、2 译文修订）；060 镜像 `ledger_sha=faef6af02b7c4559`，`sep audit citations check` 绿；证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7）。
+- **状态**：完成（2026-12-20 B3 收口：正本 316＝314 历史＋2 waived 新；Q 层 75 全 pass；24 条原 `editorial` 逐条核、原待核项清零（22 保留本库转译并按 q1-cite C-4 保留 `to_verify` 标记、2 改 published、2 译文修订）；060 镜像 `ledger_sha=7084a5ce2efa32f5`（复核补正），`sep audit citations check` 绿；证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7）。
 - **目标**：从 `cite_audit` 的 314 条非英文片段导入；逐条补 `origin_lang`／可得性／承载形态；正本落 `baseline/citations/`，自动生成 `specs/060` q1-cite 只读镜像。
 - **任务**：建 schema（id／slug／原文／语种／origin_lang／可得性／承载形态／译文／凭证日期）；导入 314 条历史（2026-12-19 正本 316＝314 历史＋2 waived 新）；写生成器产出 060 镜像；与 `check_quotes`／`cite_audit` 同 hash。
 - **验收**：正本 0 未判；正本与镜像一致（镜像可重生成、空 diff）；台账与引文审计可对账；不建第二套真相。
@@ -516,7 +517,7 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | 传递依赖 | A5.2→A5.3→A5.7；A5.2→A5.4→A5.7 | A5.7 必须等 A5.2、A5.3、A5.4；A5.3 与 A5.4 可并行 | — |
 | 运行条件 | A0 条件 4–7 | 命令面可用、基准钉、写锁／写队列空、用户批准写库批次 | 已满足（2026-12-05 签门） |
 | 组内顺序 | I0 → I1–I27 → I28／I29–I33 → I34 | I0 前置核验；27 波串行；I28 与 W4 在波后；I34 回传 | 进行中（I0 完成；I-c 进行中） |
-| 可提前 | **I33**（L2 差集）可在 A0 后先做；**I32**（T050 已裁 B）可在 I0 后做 | 不等 27 波；只读／profile 例外 | 未开始 |
+| 可提前 | **I33**（L2 差集）已在 A0 后完成（2026-12-20）；**I32**（T050 已裁 B）已完成（2026-12-20） | 不等 27 波；只读／profile 例外 | I33、I32 完成（I31 亦完成） |
 
 **不是 I 组硬前置**（不要误列）：
 
@@ -675,7 +676,7 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - 2026-12-19 复核整改修订摘要（rev 5）：按 2026-12-19 复核结果回填 §2–§8 任务状态与 §11 计数（119／65／54）；B1／B2／B4／B5／C1–C3／D1–D4／D6／F2／F3／G1／H2–H4 完成，B3／D5／D7／F1／H1 记部分完成并保留剩余项（B3 T048／T050；D5 现行 302 形含 51 新候选待 Z4、D7 现行待 Z4、`d7_closure` 增纠正测试；F1 正本 316、B3 23 条 `editorial` 待核；H1 影子观察至 2027-01-04、从严 2027-01-15）；B3 范围改 T041–T050，D1 52→50、D6 511→510（口径更正注记），现行门禁口径改 28 门（`sep check --list-gates` 28 项）；历史变更控制段落保留不动。证据：`results/b-group-audit-2026-12-19.md`、`c-group-audit-2026-12-19.md`、`d-group-audit-2026-12-19.md`、`f-group-audit-2026-12-19.md`、`h-group-audit-2026-12-19.md`、`h1-status-2026-12-19.md`。
 - 2026-12-19 B3 收口修订摘要（rev 6）：T048 本地 optional parity（`sep check termbase-parity`，6 项全绿、不入矩阵）、T050 真实 CI 红→绿演练（红 run `50494477067`／绿 run `50495969643`）、T091 现行表 lxml 复跑（`consistent_all=true`）关闭；B3 10 项全闭合，B 组 5／5，计数 119／66／53。证据：`069 results/m7/wp05.md`、`069 results/m8/t091-rng-report.md`、`results/b-group-audit-2026-12-19.md` §7。
 - 2026-12-20 D5／D7 收口修订摘要（rev 7）：D5 修“删亦作”解析后现行 289 形 0 未判（13 个误报形退出、51 新形补齐结论）；D1 49／D6 334（因 2026-12-19 原文列补正）；D3 判例 27 与现行 25 组一致；`d7_closure` 通过，现行三清单 0 未判，D 组 7／7，计数 119／68／51。证据：`results/d5-report.md` §6、`results/w3-summary.md`、`results/d-group-audit-2026-12-19.md` §3。
-- 2026-12-20 F1 B3 收口修订摘要（rev 8）：24 条原 `editorial` 逐条核（22 保留本库转译、2 改 published＝Carlyle 1824／Boethius Loeb 1918；修订 Francis-Marchia 与 Richard-Sophister 译文）；`to_verify` 0，Q 层 75 分布 41／8／4／22，镜像 `ledger_sha=faef6af02b7c4559`，check 绿；F 组 3／3，计数 119／69／50。证据：`results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7。
+- 2026-12-20 F1 B3 收口修订摘要（rev 8）：24 条原 `editorial` 逐条核（22 保留本库转译并按 q1-cite C-4 保留 `to_verify` 标记、2 改 published＝Carlyle 1824／Boethius Loeb 1918；修订 Francis-Marchia 与 Richard-Sophister 译文）；原待核项 0，Q 层 75 分布 41／8／4／22，镜像 `ledger_sha=7084a5ce2efa32f5`（复核补正），check 绿；F 组 3／3，计数 119／69／50。证据：`results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7。
 - 2026-12-20 内容留项复核与 I32 收口修订摘要（rev 9）：D5 `专家知识` 经文献回源由 R 改判 C（289 形分布豁免 166／处置 106／既有 12／改定 1／误报 4）；`stare decisis` 无现行 `subjectField`（首现锚点正确）；《宗义摩尼鬘》书名误置待批准；I32 按 profile 例外与 4,935 条实查关闭，I 组 2／35，计数 119／70／49。证据：`results/d-residuals-2026-12-20.md`。
 - 2026-12-20 I33 收口修订摘要（rev 10）：`pool-l2.tsv` 8,325 行（命中 1＝Henry VIII、未命中 8,324、0 未分），`i33_l2` 逐行复算通过；I 组 3／35，计数 119／71／48。证据：`results/pool-l2-report.md`、`results/pool-l2.tsv`。
 - 2026-12-20 I31 收口修订摘要（rev 11）：persons 多值 alias 5 条与两表 key／alias（含剥括注简形）交叉核零冲突；`i31_alias` 测试通过；I 组 4／35，计数 119／72／47。证据：`results/i31-alias-review.md`。

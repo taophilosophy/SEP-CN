@@ -18,7 +18,8 @@
 > 2026-12-20 rev 59（I31 收口）：persons 多值 alias 5 条逐条交叉核（两表 key／alias，含剥括注简形）零冲突；`sep-core/tests/i31_alias.rs` 通过；不并键、不改 TBX。I 组 4／35，合计 **119** 单元——已完成 **72**、剩余 **47**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 31＋Z 8）。证据 `results/i31-alias-review.md`。
 > 2026-12-20 rev 60（E3 收口，暂停 I 组）：L4 引文层 7,619 条 0 未分（转 Q 22／留池 7,597；判据 pure 7,227／verb_review 376／sentence 16），人工复核表 22 行与 Q 清单一致；`sep-core/tests/e3_l4.rs` 通过。E 组 1／5，合计 **119** 单元——已完成 **73**、剩余 **46**（剩余＝A4.3 1＋E 4＋G2 1＋H1 1＋I 31＋Z 8）。证据 `results/e3-l4-report.md`。
 > 2026-12-20 rev 61（E2／E4 验收收口，暂停 I 组）：E2 L3 20,140 条三态（in_catalog 1,165 全有正文用例／deferred 18,926 全有判据／registered 49，0 未分）；E4 L5 5,294 条五态（new_candidate 2,768 全有 owner/date／补列 100 条复核 68＋32），均按任务书验收口径通过；`e2_l3`／`e4_l5` 测试通过。未写 TBX（实际写库归后续写队列）。E 组 3／5，合计 **119** 单元——已完成 **75**、剩余 **44**（剩余＝A4.3 1＋E 2＋G2 1＋H1 1＋I 31＋Z 8）。证据 `results/e2-l3-report.md`、`results/e4-l5-report.md`。
-> 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，`to_verify` 清零；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=faef6af02b7c4559`，镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7。
+> 2026-12-20 rev 62（I 组以外全量复核）：F1 22 条 `editorial` 恢复 q1-cite C-4 要求的 `to_verify` 标记（原待核项仍 0；镜像 `ledger_sha=7084a5ce2efa32f5`）；补正 spec W6／069 T048／T050／T091／ren-wu A3.6／E1／E5 状态、D6 四条查无终态、C2 历史横幅、H1 边界；计数仍 **119／75／44**（E1／E5 为部分完成，E2／E4 仅产出验收、未写 TBX）。证据 `results/non-i-full-review-2026-12-20.md`。
+> 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，原待核项清零（22 条仍为 editorial，按 q1-cite C-4 保留 `to_verify` 标记）；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=7084a5ce2efa32f5`（2026-12-20 复核补正），镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
@@ -98,20 +99,20 @@
 - [x] D3 T042 27 组真撞形逐组规范句（豁免 8／处置 17／残余并键 2；`results/d3-cases.md`、`d3-report.md`）
 - [x] D4 T043 表头污染修复＋① 项 28→27（并修 `term` 键误杀；2026-12-06 再修代码围栏示例计入；`results/d4-header-fix.md`）
 - [x] D5 T044 译法变体层撞形检测（251 形 0 未判，3 改定候选；`results/d5-report.md`）——**完成（2026-12-20 Z4 复算）**：解析器跳过“删亦作”历史注记，13 个误报形退出；现行 **289** 形 0 未判（豁免 166／处置 106／既有组 12／改定候选 1／误报 4；`专家知识` 回源 R→C），历史 251 保留于报告与 git 历史；证据 `results/d5-report.md` §6、`results/d-residuals-2026-12-20.md`、`results/d-group-audit-2026-12-19.md` §3
-- [x] D6 T045 别名补齐判定（真实归并行 510 中 336 行判不补／补 0；旧记 511 含 1 行示例；`results/d6-report.md`）——**2026-12-19 复核**：补两原文列 `vijñaptimātra`／`aspect`（撤回“查无”结论；`radical evil` 按体例置 `—`），余 4 条“查无”待 Z4；**2026-12-20 Z4 复算**：两条补正后现行判定对象 **334** 行（334 不补），见 `results/d6-report.md`、`results/d-group-audit-2026-12-19.md`
+- [x] D6 T045 别名补齐判定（真实归并行 510 中 336 行判不补／补 0；旧记 511 含 1 行示例；`results/d6-report.md`）——**2026-12-19 复核**：补两原文列 `vijñaptimātra`／`aspect`（撤回“查无”结论；`radical evil` 按体例置 `—`）；**2026-12-20 Z4 复算**：两条补正后现行判定对象 **334** 行（334 不补）；4 条非英语“查无”仍无权威显式配对，按 ADR-0087 留 `—` 终态；见 `results/d6-report.md`、`results/d-group-audit-2026-12-19.md`
 - [x] D7 T046 W3 收口（双向核对＋`w3-summary.md`；`bin/d7_check.py`；2026-12-06 第二轮复核 `results/d-group-review-2.md`）——**完成（2026-12-20 Z4 复算）**：D1 49／D5 289／D6 334 现行三清单 0 未判；D3 27 判例与现行① 25 组双向核对通过；`d7_closure` 常数同步通过；证据 `results/w3-summary.md`、`results/d-group-audit-2026-12-19.md` §3
 
 ## E 候选池分层（5）
 
-- [ ] E1 T051 L1 术语主战场 15,721
+- [ ] E1 T051 L1 术语主战场 15,721——**部分完成（2026-12-05 机检分层；2026-12-20 复核）**：入队 14,054；3,006 条人工已判；余 2,123 条待复核（term_shape 1,631＋B_check 待查证 492）；证据 `results/e1-report`／`e-group-report.md`、`pool-l1.tsv`、`pool-l1-final.tsv`
 - [x] E2 T053 L3 书名／刊名 20,140——**完成（2026-12-20 验收）**：`pool-l3.tsv` 20,140 行（in_catalog 1,165 全有 `first_source` 正文用例、owner/date，`word_count≤4` 无整句；deferred 18,926 全有判据；registered 49）；`sep-core/tests/e2_l3.rs` 通过；证据 `results/e2-l3-report.md`（候选汉译／TBX 写库不属 E2 验收，归后续写队列）
 - [x] E3 T054 L4 引文 7,619（转 Q，不裁为术语）——**完成（2026-12-20）**：`results/pool-l4.tsv` 7,619 行 0 未分（转 Q 22／留池 7,597；判据 pure_fragment 7,227／verb_review 376／sentence_like 16）；`results/pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 22 行一致；`sep-core/tests/e3_l4.rs` 通过；证据 `results/e3-l4-report.md`
 - [x] E4 T055 L5 原文 5,294（补列／新登记／留池）——**完成（2026-12-20 验收）**：`pool-l5.tsv` 5,294 行 0 未分（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`（实际 TBX 写入归后续写队列）
-- [ ] E5 W5 收口（57,099 分层闭合；`w5-summary.md`；I33 回传后复算）
+- [ ] E5 W5 收口（57,099 分层闭合；`w5-summary.md`；I33 回传后复算）——**部分完成（2026-12-05 dry-run；2026-12-20 复核）**：57,099 闭合、w5-summary 产出；I33 L2 8,325 已核；待 E1 完成及写队列批准后写池 layer/triage 并复算
 
 ## F 非英文引文（3）
 
-- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）——**完成（2026-12-20 B3 收口）**：正本 316＝314 历史＋2 waived 新；Q 层 75 全 pass；24 条原 editorial 逐条核、`to_verify` 清零（22 保留本库转译、2 改 published、2 译文修订）；镜像 `ledger_sha=faef6af02b7c4559`，`sep audit citations check` 绿；证据 `results/f1-report.md` §7、`results/f-group-audit-2026-12-19.md` §7
+- [x] F1 T056 Q 层台账 314（DC-2=C：`baseline/citations/` 正本＋060 镜像；B0 定性 Q 75＋B1 english 全补、editorial 23 待核；`results/f1-report.md`）——**完成（2026-12-20 B3 收口）**：正本 316＝314 历史＋2 waived 新；Q 层 75 全 pass；24 条原 editorial 逐条核、原待核项清零（22 保留本库转译并按 C-4 保留 `to_verify` 标记、2 改 published、2 译文修订）；镜像 `ledger_sha=7084a5ce2efa32f5`，`sep audit citations check` 绿；证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7
 - [x] F2 T057 Q-T 层 ≤200（DC-1=A：ADR-0118／profile v2／`quotations.tbx` 入册 1；`results/f2-report.md`）——**2026-12-19 复核**：文档数据勘误（候选表 48 行＝36 `q_layer`＋12 `pool:italic`；入册 1 条、留候 2 条；ADR-0118 追加勘误注记）；见 `results/f-group-audit-2026-12-19.md`
 - [x] F3 T058 交叠检查＋`citation-overlap` 门（第 27 门；绿 0／红 1；`results/f3-report.md`）——**2026-12-19 复核**：`hash` 改取 F1 canonical＋新增 `norm_hash`；历史报告加 2026-12-06 快照横幅；`tbx_entries=14966`／`q_layer=75`／`hits=0`；见 `results/f-group-audit-2026-12-19.md`
 

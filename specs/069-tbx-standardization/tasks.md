@@ -61,9 +61,9 @@
 - [x] T045 WP-05 验收：ADR 生效、演练通过、文档同步、`cargo test`＋`clippy -D unsafe_code`＋`cargo deny` 全过。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T045 与 `m7/cargo-three.txt`）
 - [x] T046 CI 现状清点与改动清单：`checks.yml`（矩阵来源与无 Rust 的事实）、`rust.yml`（二进制与测试）、`format.yml`（两 MD 排除）、`uv-shadow.yml`、`codeql.yml`、`rules/05/ci-workflows.md`；出清单不改文件。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/ci-inventory.md`）
 - [x] T047 `rust.yml` 增 `termbase` 作业：`cargo test --locked`（覆盖 termbase 模块）＋`sep termbase check --kind terms|persons`＋`sep termbase check-md`＋**三件样本直接比对**（G10／G11／G13）；TBX 未入库时显式 skip 并打印原因。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T047）
-- [x] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。（2026-12-05 实现登记，073-B3；终态待主代理以 Rust 本地 optional parity ／ CI 演练收口，见 `specs/069-tbx-standardization/results/m7/wp05.md` §T048；不声称已完成）
+- [x] T048 `check_all` 登记 parity 为本地档：以 OPTIONAL 登记，确认 `--list-gates` 不输出、`checks.yml` 矩阵不展开；本地无二进制时给出明确跳过信息；入册进矩阵须另立 ADR。（2026-12-05 实现登记，073-B3；终态待主代理以 Rust 本地 optional parity ／ CI 演练收口，见 `specs/069-tbx-standardization/results/m7/wp05.md` §T048；不声称已完成；2026-12-19 收口：`sep check termbase-parity` 6 项 ok、不入矩阵，CI 红绿 run 50494477067／50495969643，见 073-B3 收口）
 - [x] T049 `format.yml` 与 `uv-shadow.yml` 复核：两 MD 排除保留，注释改为“生成物不参与格式化，手改由 parity 拦”；`uv-shadow.yml` 不因 parity 无二进制而红。（2026-12-05 完成，073-B3；证据 `specs/069-tbx-standardization/results/m7/wp05.md` §T049，`uv-shadow.yml` 已删，标不适用）
-- [x] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。（2026-12-05 本地红项演练完成，073-B3；CI 侧待主代理以 CI 演练收口，见 `specs/069-tbx-standardization/results/m7/wp05.md` §T050 与 `m7/red-drill.txt`；不声称已完成 CI 演练）
+- [x] T050 CI 红项演练与文档同步：故意改一行 MD 触发 parity 失败→确认 `rust.yml` 对应作业红；恢复后转绿；更新 `rules/05/ci-workflows.md` 作业表与 `rules/05` 的 CI 节，记录 job 名与日志片段。（2026-12-05 本地红项演练完成，073-B3；CI 侧待主代理以 CI 演练收口，见 `specs/069-tbx-standardization/results/m7/wp05.md` §T050 与 `m7/red-drill.txt`；不声称已完成 CI 演练；2026-12-19 收口：红 run 50494477067 termbase `E_MD` exit 1、绿 run 50495969643 全 job success、checks 50495969690 success）
 
 ## WP-07 标准基线与需求追踪（rev 7）
 
@@ -77,7 +77,7 @@
 - [x] T088 profile 版本化：`tbxHeader` 增 `profile`／`profileVersion`／`sortProfile` 三声明；出 `tbx-person-profile.md`；写 bump 与迁移流程（FR-27／28）。
 - [x] T089 恢复工具：`termbase repair`（git 恢复＋重校验）与 `termbase rebuild`（TBX→MD），均支持 `--dry-run`（FR-31）。（2026-12-06 完成）
 - [x] T090 测试强度：`proptest` 覆盖折叠／序列化／往返三类，每类 ≥10k 例；TBX 与 MD 各一套金样本，变更须显式接受（NFR-17／18）。（2026-12-06 完成）
-- [x] T091 RELAX NG 非规范性模式：`schema/terms.rng`、`schema/persons.rng`；与 Rust 校验器用同一组正反例对账（V22）。（2026-12-06 完成：lxml 一次性校验，2 正 3 反全一致；证据 `results/m8/t091-rng-report.md`）
+- [x] T091 RELAX NG 非规范性模式：`schema/terms.rng`、`schema/persons.rng`；与 Rust 校验器用同一组正反例对账（V22）。（2026-12-06 完成：lxml 一次性校验，2 正 3 反全一致；证据 `results/m8/t091-rng-report.md`；2026-12-19 按现行 TBX 复跑 terms 10,030／persons 4,935，两正例 true、三反例 false 且 Rust exit 1，`consistent_all=true`，见同报告 §4）
 - [x] T092 标准正文采购：按 TBD-07 优先级出采购清单与预算（含 ISO 12620-2）；到货后逐条补条款号并更新 §3.4 缺口表（T086 的采购侧执行）。
 - [x] T093 版本观察与巡检：按 §3.5 观察表建 `results/standards/watch.md`，每半年巡检一次在研阶段；任一观察项达 60.60 即启动 90 天评估。
 - [x] T094 版本影响评估模板：固定“受影响需求／需改字段／迁移代价／是否立即切换”四栏；评估结论入 `results/standards/`，切换另立 ADR。
