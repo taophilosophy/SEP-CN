@@ -107,8 +107,7 @@ impl Ctx {
         if slug.is_empty() || slug.starts_with('-') {
             return false;
         }
-        slug.chars()
-            .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
+        slug.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
     }
 
     /// `tasks/<首字符>/<slug>.json`（与 task_ops._os_path 同构）。
