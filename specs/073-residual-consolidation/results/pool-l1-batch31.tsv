@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+God freely	phrase	21	10	2	B_check	term_shape	C_deferred	
+God’s activity	phrase	21	16	2	B_check	term_shape	A_direct	上帝的活动
+God’s commanding ing	phrase	21	1	3	B_check	term_shape	C_deferred	
+God’s infinite	phrase	21	14	2	B_check	term_shape	C_deferred	
+God’s law	phrase	21	15	2	B_check	term_shape	A_direct	上帝的律法
+God’s willing	phrase	21	10	2	B_check	term_shape	A_direct	上帝的意愿
+Greek tragedy	phrase	21	12	2	B_check	term_shape	C_deferred	
+Hebrew poetry	phrase	21	7	2	B_check	term_shape	C_deferred	
+Helmholtz’s work	phrase	21	1	2	B_check	term_shape	C_deferred	
+Hilary Putnam’s	phrase	21	20	2	B_check	term_shape	C_deferred	
+Human limitations	phrase	21	18	2	B_check	term_shape	C_deferred	
+Hypocritical blame	phrase	21	2	2	B_check	term_shape	A_direct	虚伪责备
+Indian tradition	phrase	21	17	2	B_check	term_shape	C_deferred	
+Inductive Logic carnap	phrase	21	6	3	B_check	term_shape	C_deferred	
+Intellectual System	phrase	21	10	2	B_check	term_shape	W_work	
+Intuitively speaking	phrase	21	17	2	B_check	term_shape	C_deferred	
+Islamic tradition	phrase	21	16	2	B_check	term_shape	C_deferred	
+Kant explicitly	phrase	21	13	2	B_check	term_shape	C_deferred	
+Kantian terms	phrase	21	21	2	B_check	term_shape	C_deferred	
+Kant’s point	phrase	21	11	2	B_check	term_shape	C_deferred	
+Kaplan’s theory	phrase	21	4	2	B_check	term_shape	C_deferred	
+Karl Popper’s	phrase	21	21	2	B_check	term_shape	C_deferred	
+King’s College	phrase	21	13	2	B_check	term_shape	A_direct	国王学院
+Kyoto School thinkers	phrase	21	2	3	B_check	term_shape	C_deferred	
+Laertius VII	phrase	21	6	2	B_check	term_shape	W_work	
+Language carnap syntax	phrase	21	7	3	B_check	term_shape	C_deferred	
+Leibniz claims	phrase	21	12	2	B_check	term_shape	C_deferred	
+Leibniz’s view	phrase	21	12	2	B_check	term_shape	C_deferred	
+Locke’s argument	phrase	21	10	2	B_check	term_shape	C_deferred	
+Macroscopic systems	phrase	21	12	2	B_check	term_shape	A_direct	宏观系统
+McTaggart’s argument	phrase	21	6	2	B_check	term_shape	A_direct	麦克塔加特论证
+Metaphysical conclusions	phrase	21	20	2	B_check	term_shape	C_deferred	
+Metaphysics VII	phrase	21	14	2	B_check	term_shape	W_work	
+Moore’s proof	phrase	21	4	2	B_check	term_shape	A_direct	摩尔的证明
+Nazi party	phrase	21	8	2	B_check	term_shape	A_direct	纳粹党
+Newtonian gravitational	phrase	21	12	2	B_check	term_shape	C_deferred	
+Newton’s Principia	phrase	21	16	2	B_check	term_shape	W_work	
+Now according	phrase	21	20	2	B_check	term_shape	C_deferred	
+Physics Aristotle	phrase	21	14	2	B_check	term_shape	W_work	
+Pyrrhonian skeptic	phrase	21	7	2	B_check	term_shape	A_direct	皮浪派怀疑论者
+Richerson Boyd	phrase	21	5	2	B_check	term_shape	I_person	
+Russellian monists	phrase	21	3	2	B_check	term_shape	A_direct	罗素式一元论者
+Samuel Clemens’	phrase	21	5	2	B_check	term_shape	C_deferred	
+School Critical	phrase	21	8	2	B_check	term_shape	C_deferred	
+School thinkers	phrase	21	2	2	B_check	term_shape	C_deferred	
+Scotus Ordinatio	phrase	21	6	2	B_check	term_shape	W_work	
+Secondary intelligibles	phrase	21	4	2	B_check	term_shape	R_registered	
+Semantics carnap	phrase	21	8	2	B_check	term_shape	C_deferred	
+Similar objections	phrase	21	20	2	B_check	term_shape	C_deferred	
+Similar remarks apply	phrase	21	14	3	B_check	term_shape	C_deferred	
+Soon thereafter	phrase	21	20	2	B_check	term_shape	C_deferred	
+Transitive Verbs	phrase	21	14	2	B_check	term_shape	A_direct	及物动词
+Trinity doctrine	phrase	21	3	2	B_check	term_shape	A_direct	三位一体教义
+Twin Earth thought	phrase	21	10	3	B_check	term_shape	A_direct	孪生地球思想实验
+Various models	phrase	21	20	2	B_check	term_shape	C_deferred	
+Vedic texts	phrase	21	5	2	B_check	term_shape	C_deferred	
+Western countries	phrase	21	17	2	B_check	term_shape	C_deferred	
+White horses	phrase	21	3	2	B_check	term_shape	A_direct	白马
+Word types	phrase	21	5	2	B_check	term_shape	A_direct	词类型
+Zen practitioner	phrase	21	1	2	B_check	term_shape	C_deferred	
+anti-realist view	phrase	21	12	2	B_check	term_shape	C_deferred	
+bears witness	phrase	21	21	2	B_check	term_shape	C_deferred	
+biological organisms	phrase	21	17	2	B_check	term_shape	A_direct	生物有机体
+decision-making procedures	phrase	21	8	2	B_check	term_shape	A_direct	决策程序
+existence-conditioned characterization	phrase	21	1	2	B_check	term_shape	C_deferred	
+global economy	phrase	21	12	2	B_check	term_shape	C_deferred	
+intellectual biography	phrase	21	18	2	B_check	term_shape	C_deferred	
+introspective awareness	phrase	21	13	2	B_check	term_shape	A_direct	内省觉察
+multi-agent systems	phrase	21	12	2	B_check	term_shape	R_registered	
+non-logical constants	phrase	21	7	2	B_check	term_shape	A_direct	非逻辑常项
+non-realism	ism	21	6	1	B_check	term_shape	R_registered	
+non-zero probability	phrase	21	13	2	B_check	term_shape	A_direct	非零概率
+numerical sameness	phrase	21	7	2	B_check	term_shape	A_direct	数值同一性
+one’s consciousness	phrase	21	15	2	B_check	term_shape	C_deferred	
+political decision-making	phrase	21	17	2	B_check	term_shape	A_direct	政治决策
+political leadership	phrase	21	12	2	B_check	term_shape	C_deferred	
+post-World War	phrase	21	14	2	B_check	term_shape	C_deferred	
+pragmatic naturalism	phrase	21	6	2	B_check	term_shape	A_direct	实用主义自然主义
+psychophysical anomalism	phrase	21	4	2	B_check	term_shape	A_direct	心理物理反常论
+reprogenetic technologies	phrase	21	1	2	B_check	term_shape	A_direct	生殖遗传技术
+second-order evidence	phrase	21	3	2	B_check	term_shape	A_direct	二阶证据
+set membership	phrase	21	19	2	B_check	term_shape	A_direct	集合成员关系
+space-time region	phrase	21	14	2	B_check	term_shape	A_direct	时空区域
+space-time regions	phrase	21	12	2	B_check	term_shape	A_direct	时空区域
+spatio-temporal relations	phrase	21	8	2	B_check	term_shape	A_direct	时空关系
+stem cell biology	phrase	21	1	3	B_check	term_shape	A_direct	干细胞生物学
+subjective consciousness	phrase	21	12	2	B_check	term_shape	A_direct	主观意识
+third-party punishment	phrase	21	2	2	B_check	term_shape	A_direct	第三方惩罚
+Amida’s Vow	phrase	20	2	2	B_check	term_shape	A_direct	阿弥陀佛本愿
+Analytic Philosophy’	phrase	20	7	2	B_check	term_shape	C_deferred	
+Anarchy State	phrase	20	8	2	B_check	term_shape	W_work	
+Arabic translations	phrase	20	13	2	B_check	term_shape	C_deferred	
+Aristotelian terms	phrase	20	19	2	B_check	term_shape	C_deferred	
+Aristotelian text	phrase	20	16	2	B_check	term_shape	C_deferred	
+Aristotle believes	phrase	20	13	2	B_check	term_shape	C_deferred	
+Aristotle’s thesis	phrase	20	10	2	B_check	term_shape	C_deferred	
+Asian American women	phrase	20	1	3	B_check	term_shape	C_deferred	
+Baltag Moss	phrase	20	6	2	B_check	term_shape	I_person	
+Bayesian rationality	phrase	20	6	2	B_check	term_shape	R_registered	
+Benthem Gerbrandy	phrase	20	5	2	B_check	term_shape	I_person	
