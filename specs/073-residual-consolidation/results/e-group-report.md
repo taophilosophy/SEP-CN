@@ -63,8 +63,8 @@
 
 | 验收 | 状态 |
 | ---- | ---- |
-| E1 15,721 全有 layer 标记 | 机检可给出；待 E5 写池 |
-| E1 入队者 0 未判 | **部分**：2,841 条（freq≥50）已判；B 档余 2,264 条待人工逐条 |
+| E1 15,721 全有 layer 标记 | 达（E5 写池后 57,099 全带 layer，见 §9） |
+| E1 入队者 0 未判 | 达（B_check 4,348 清零；term_shape 余 0；final 4,637 已判） |
 | E2 入册者有配对或正文用例 | 达（`first_source`）；译名待补 |
 | E2 其余 deferred | 达（18,926） |
 | E3 7,619 条 0 未分 | 达（22 Q／7,597 pool） |
@@ -72,14 +72,14 @@
 | E4 5,294 条 0 未分 | 达（五态全有 decision） |
 | E4 补列可复核 | 达（`l5-und-review.tsv`，68 条有依据） |
 | E4 新登记有 owner／日期 | 清单有 owner／date；实际登记排队 |
-| E5 57,099 闭合 | dry-run 达；写池待执行 |
+| E5 57,099 闭合 | 达（2026-12-21 写池，见 §9） |
 
 ## 5 剩余工作
 
-1. E1 人工裁定余 2,264 条（term_shape 与低频 unclear；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。（2026-12-20 补记：其中 B_check 492 已核完；余 term_shape 1,631 条。）
+1. E1 人工裁定余 2,264 条（term_shape 与低频 unclear；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。（2026-12-20 补记：其中 B_check 492 已核完；余 term_shape 1,631 条；2026-12-21 全部完成，见 §8。）
 2. E2 入册候选 1,165 条译名；可选用 termonline 书目库抽样配对。
 3. E4 new_candidate 2,768 条人工判定；68 条补列与判定后的新登记写 TBX。
-4. E5 写池（layer／triage）与 I33 回传后复算。
+4. E5 写池（layer／triage）与 I33 回传后复算。（2026-12-21 已写池并核 I33 L2，见 §9。）
 5. E 组收口时更新 `tasks.md` 与 `execution-log.md`。
 
 ## 6 2026-12-20 验收复核追加
@@ -100,4 +100,10 @@
 
 - batch22–38 共 1,631 条全部并入 `pool-l1-final.tsv`；其中 batch34–38 共 431 条：batch34 100（A 80／C 6／R 14）、batch35 100（A 70／C 17／W 1／R 12）、batch36 100（A 68／C 26／I 1／R 5）、batch37 100（A 53／C 39／I 2／W 1／R 5）、batch38 31（A 15／C 1／I 1／R 14）。
 - `pool-l1-final.tsv` 4,637 条：A_direct 1,784／C_deferred 2,516／I_person 100／W_work 111／R_registered 126；B_check 4,348 全清零、term_shape 剩余 0。
-- E1 人工复核阶段完成，仍部分完成待 E5 写池；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组计数不变（1／5，119／73／46）。
+- E1 人工复核阶段完成并随 E5 写池收口；`sep-core/tests/e1_l1.rs` 更新通过；报告 `results/e1-term-shape-report.md`。E 组 3／5，合计 119／75／44。
+
+## 9 2026-12-21 E5 写池收口
+
+- `python -I specs/073-residual-consolidation/bin/e5_pool.py --write` 执行成功：写前池 SHA `0fa2aac0…` 与基线一致，57,099 条分层闭合（L1 15,721／L2 8,325／L3 20,140／L4 7,619／L5 5,294）；写后池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`。
+- triage 全量落盘：deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22；`status=new` 57,099 条全部带 layer／triage，0 缺件。I33 L2 8,325 计数一致。
+- `sep-core/tests/e5_pool.rs` 新增并通过（层／triage 计数与闭合校验）。E1、E5 完成，E 组 3／5，合计 **119／75／44**；证据 `results/w5-summary.md`。

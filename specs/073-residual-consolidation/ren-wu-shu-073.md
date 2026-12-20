@@ -29,6 +29,7 @@
 - rev 27（2026-12-21 E1 term_shape batch32）：batch32（100 条：A 25／C 50／I 9／W 12／R 4）并入 `pool-l1-final.tsv`；final 4,106 条（A 1,423／C 2,412／I 96／W 109／R 66）；E1 余 **531** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 28（2026-12-21 E1 term_shape batch33）：batch33（100 条：A 75／C 15／I 0／W 0／R 10）并入 `pool-l1-final.tsv`；final 4,206 条（A 1,498／C 2,427／I 96／W 109／R 76）；E1 余 **431** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 29（2026-12-21 E1 term_shape batch34–38 收口）：batch34–38 共 431 条并入 `pool-l1-final.tsv`；final 4,637 条（A 1,784／C 2,516／I 100／W 111／R 126；复核补正 3 条连字符异形 R），**B_check 4,348 全清零、term_shape 剩余 0**；E1 人工复核阶段完成（待 E5 写池）；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
+- rev 30（2026-12-21 E1／E5 收口）：E5 写池完成（池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；57,099 条闭合；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22）；E1 人工复核完成并随写池收口（final 4,637，B_check 0）；E1／E5 完成，E 组 3／5；合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8）。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -384,7 +385,7 @@
 
 ### 073-E1 L1 术语主战场（源 T051）
 
-- **状态**：部分完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；人工复核阶段完成：**B_check 4,348 全清零、term_shape 剩余 0**；`pool-l1-final.tsv` 4,637 条＝A_direct 1,784／C_deferred 2,516／I_person 100／W_work 111／R_registered 126；batch20–38 明细见 `e1-bcheck-report.md`、`e1-term-shape-report.md`；待 E5 写池收口）。
+- **状态**：完成（2026-12-05 机检分层完成：15,721 条中入队 14,054；2026-12-21 人工复核完成并随 E5 写池收口：**B_check 4,348 全清零、term_shape 剩余 0**；`pool-l1-final.tsv` 4,637 条＝A_direct 1,784／C_deferred 2,516／I_person 100／W_work 111／R_registered 126；batch20–38 明细见 `e1-bcheck-report.md`、`e1-term-shape-report.md`；池 layer／triage 已写，见 `w5-summary.md`）。
 - **目标**：`phrase`＋`ism`＋`topic` 15,721 条；过 `termhood_ok` 且（freq≥5 或跨≥2 件）者入裁定队列；逐条 A／B／C 与译法。
 - **任务**：产出 `results/pool-l1.tsv`（键／类型／频次／跨件数／档／出口）；预计真候选 3,000–5,000，其余 `triage=deferred`。
 - **验收**：15,721 条全有 layer 标记；入队者 0 未判；不清零、不伪造进度。
@@ -420,7 +421,7 @@
 
 ### 073-E5 W5 收口（新增，源 §9 分层对账）
 
-- **状态**：部分完成（2026-12-05 dry-run：57,099 分层闭合、`w5-summary.md` 产出；2026-12-20 I33 复核 `pool-l2.tsv` 8,325 与 L2 一致；待 E1 完成及写队列批准后执行 `pool` layer/triage 写入并复算）。
+- **状态**：完成（2026-12-05 dry-run：57,099 分层闭合、`w5-summary.md` 产出；2026-12-20 I33 复核 `pool-l2.tsv` 8,325 与 L2 一致；**2026-12-21 已执行 `--write` 写池**：57,099 条 layer／triage 全量落盘，写后池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22；`sep-core/tests/e5_pool.rs` 通过）。
 - **目标**：57,099 条分层求和闭合；池 meta 记 `layer=Ln; triage=deferred`；产出 `results/w5-summary.md`。
 - **验收**：L1 15,721＋L2 8,325（I33）＋L3 20,140＋L4 7,619＋L5 5,294＝57,099；0 层未归；未裁者不被伪造成“已裁”。
 - **证据**：`results/w5-summary.md`、池 meta 统计。
@@ -669,7 +670,7 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | B | 5 | 5 | 0 | B1–B5 |
 | C | 3 | 3 | 0 | C1–C3 |
 | D | 7 | 7 | 0 | D1–D7 |
-| E | 5 | 1 | 4 | E1–E5（T052 移 I33；E3 完成；E1／E2／E4／E5 部分完成） |
+| E | 5 | 3 | 2 | E1–E5（T052 移 I33；E1／E3／E5 完成；E2／E4 部分完成待写库） |
 | F | 3 | 3 | 0 | F1–F3 |
 | G | 2 | 1 | 1 | G1–G2；余 G2（等 I 回传） |
 | H | 4 | 3 | 1 | H1–H4（H0 已完成，不计）；余 H1（影子观察期未满） |
