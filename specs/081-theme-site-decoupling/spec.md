@@ -1,6 +1,6 @@
 # 081 — 主题与部署站去硬编码、去耦合（2026-12-20）
 
-* 编号：`specs/081-theme-site-decoupling`；立项日期：2026-12-20；**状态**：执行中
+* 编号：`specs/081-theme-site-decoupling`；立项日期：2026-12-20；**状态**：完成（三仓 CI 绿；验收记录见 `results/2026-12-20-acceptance.md`）
 * 承办：主会话（ADR-0034 主代理单干）
 * 上位：项目宪法、`rules/` 与 ADR；ADR-0123（主题通用化）、ADR-0130（站点身份契约扩展与主题工具下沉）
 * 范围：主题仓 `taophilosophy/zola-sep`、壳仓 `taophilosophy.github.io`；不含正文与冻结面
@@ -25,7 +25,7 @@
 - A6 发布 `contracts/hooks.md`，把构建器输出的主题内容钩子列为公开契约；
 - A7 deploy 工作流的内容字面量断言改为 `tests/deploy-smoke.toml` + 主题 `sepctl smoke`；预算/指标去硬编码；
 - A8 站点浏览器 QA 改走主题 `sepctl browser`，站点去除 Bun/Playwright（package.json、bun.lock、tests/quality、quality.yml 旧链）；
-- A9 站点 `sep-site-tools` 的 `eager-first-image` / `linkcheck` / 预算指标迁入主题 `sepctl`；
+- A9 站点 `sep-site-tools` 的 `eager-first-image` / `linkcheck` / 预算指标（`metrics`→`site-metrics`）全数迁入主题 `sepctl`，壳仓 `builder/src/bin/site_tools.rs` 与 `sep-site-tools` bin 删除；
 - A10 README 默认值、命令与演示配置漂移修正；`theme-contract` 新增 E09/E10/E11（README 默认值列、演示 zola.toml 死键/漏项）；
 - A11 主题可选能力（CSP 扩展、允许 scheme、搜索参数）按需增加；
 - A12 建卡、契约/ADR、验收与证据落地。

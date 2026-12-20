@@ -1,4 +1,4 @@
-# Node/Bun 边界契约（构建部署禁、测试允许）
+# Node/Bun 边界契约（构建部署与测试均禁；2026-12-20 修订）
 
 * 正本：`specs/079-theme-generalization/spec.md`
 * 用户指令（2026-12-08）：`去 bun nodejs`
@@ -14,9 +14,9 @@
 2. 主题仓自身：构建、检查、fixtures、快照、产物审计、Pages 部署。
 3. 壳仓（`taophilosophy.github.io`）：构建器、Zola、Pagefind、产物预算、站内链接检查、部署。
 
-**测试例外**（用户 2026-12-09 裁定）：
+**测试面**（2026-12-20 起撤销 2026-12-09 的 Bun 测试例外）：
 
-4. 浏览器 QA 由主题仓 Rust `sepctl browser`（`--features browser`）执行；壳仓与主题仓均不再引入 Bun + Playwright + `@axe-core/playwright`（2026-12-20 起；2026-12-09 的测试例外对两个仓均撤销）。
+4. 浏览器 QA 由主题仓 Rust `sepctl browser`（`--features browser`）执行；壳仓与主题仓均不再引入 Bun + Playwright + `@axe-core/playwright`（2026-12-09 的测试例外对两个仓均撤销）。
 
 ## 2 允许的运行时
 
@@ -25,8 +25,7 @@
 | Zola 0.23.6 | 站点构建 | 二进制钉版；`min_version` 一致 |
 | Rust stable | 构建器、审计器 | `Cargo.lock` 入库；`cargo deny`；禁 `unsafe` |
 | Pagefind 1.6（extended） | 静态搜索索引 | 独立二进制＋`.sha256` 校验 |
-| Python 3.11+ | 维护侧校验、产物预算（`metrics.py`） | 标准库优先；不进入使用者运行时 |
-| bash | 维护脚本 | 仅主题维护 |
+| bash | 维护脚本 | 仅主题/壳仓维护 |
 
 **构建/部署禁止**：`node`、`npm`、`npx`、`bun`、`yarn`、`pnpm`、`deno`、`vite`、`webpack`（含测试面）。
 
@@ -52,9 +51,9 @@ git grep -nE 'setup-bun|oven-sh/setup-bun|actions/setup-node' -- '.github/workfl
 | 现状 | 处置 |
 | ---- | ---- |
 | `tools/nav-fragment.mjs` | 删除；构建器直出 `toc.doc.<key>.json` |
-| `tools/metrics.mjs` | 删除；`tools/metrics.py`（Python 标准库） |
-| `tools/linkcheck.py` | 保留（Python，维护侧） |
-| `bun run build` | 删除；构建链为 `cargo run` + `zola` + `pagefind` + `python3 tools/metrics.py` |
+| `tools/metrics.mjs` | 删除；`sepctl site-metrics`（阈值读 `tests/site-budgets.toml`） |
+| `tools/linkcheck.py` | 删除；`sepctl linkcheck` |
+| `bun run build` | 删除；构建链为 `cargo run`（builder）+ `zola` + `pagefind` + `sepctl` |
 | `bun install --frozen-lockfile` | 删除（2026-12-20）；`package.json`/`bun.lock` 不保留 |
 | `setup-bun` | 全仓删除（部署与质量工作流） |
 | `tests/quality/*.mjs` | 删除；壳仓 QA 改主题 `sepctl browser`（Rust） |
@@ -64,7 +63,7 @@ git grep -nE 'setup-bun|oven-sh/setup-bun|actions/setup-node' -- '.github/workfl
 ## 5 例外与批准
 
 - 浏览器端运行时 JS 不属于本契约的"Node/Bun 依赖"，不受限。
-- 测试类工具不受限，但只能出现在 `tests/` 与 `quality.yml`。
+- 测试类工具限主题 Rust 套件 `sepctl browser`（`--features browser`）；不得使用 Bun/Playwright/node_modules。
 - 构建/部署如需引入 Node 类工具，须走 ADR 并限定在 `tools/` 维护侧、产物入库、
   使用者零依赖；默认拒绝。
 - 本契约不追溯否定历史提交；但新增与修改必须遵守。

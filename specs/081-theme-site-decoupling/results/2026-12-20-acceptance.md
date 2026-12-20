@@ -1,6 +1,6 @@
 # 081 验收记录（2026-12-20）
 
-## 主题仓（`zola-sep`，提交 `a11d512`，2.1.0）
+## 主题仓（`zola-sep`，2.1.0；最终提交 `dbb7e28`）
 
 - `cargo test --locked --manifest-path tools/Cargo.toml`：全部通过（sepctl-core 117 项、sepctl 单元/集成、fixtures 等）。
 - `sepctl gates --leg linux --run --except browser`：跑 15 条，失败 0 条（build / check-links / check-site / snapshot / i18n / fixtures / jsonld / lock / audit / theme-contract / budgets / install-check / docs / vendor-pins / no-legacy-scripts）。
@@ -12,8 +12,8 @@
 
 ## 部署壳（`taophilosophy.github.io`）
 
-- 主题子模块快进 `a11d512`。
-- `cargo test --locked --manifest-path builder/Cargo.toml`：47 单元 + 12 site_tools + 7 安全测试全通过（含 `[build]` 解析与 TOC `extra_entries` 单测）。
+- 主题子模块快进 `dbb7e28`（初版 `a11d512`）。
+- `cargo test --locked --manifest-path builder/Cargo.toml`：47 单元 + 7 安全测试全通过（含 `[build]` 解析与 TOC `extra_entries` 单测；`site_tools` 已删除）。
 - 全量构建：`sep-site-builder --site site.toml` → `pages=4862 sections=58 unresolved=0`；`zola build --minify` → `4862 pages (0 orphan), 58 sections`（65.4s）。
 - `public/a/abduction/index.html`：`ScholarlyArticle` 1 次，`sep-entry-authors/meta/pubinfo/source` 均出现（A1 回归恢复）。
 - 英文 TOC 渲染：`public/en/a/abduction/index.html` 出现 `Pages not in the catalog`，无“未列入目录的页面”；`content/toc.doc.a.en.json` 含 `"key": "extra_entries"`、无中文字面量。
@@ -22,13 +22,13 @@
 - `sepctl smoke public --cases tests/deploy-smoke.toml`：2 条用例通过（含 `ScholarlyArticle`、分类目录面板、`sep-nav` 与英文 `<em>insolubilia</em>`）。
 - `zola check --skip-external-links`：通过（4862 页，58 sections）。
 - `sepctl linkcheck public --ignore tools/linkcheck-ignore.txt`：`pages=7392 links=876552 broken=0 ignored=29`。
-- `sep-site-tools metrics --budgets tests/site-budgets.toml`：budget=ok（阈值已从 Rust 常量移到 `tests/site-budgets.toml`）。
+- `sepctl site-metrics --public public --theme themes/zola-sep --budgets tests/site-budgets.toml`：budget=ok（原 `sep-site-tools metrics`；阈值已数据化到 `tests/site-budgets.toml`；壳仓 `site_tools.rs` 与 bin 已删除）。
 - 工作流去 Bun/Playwright：`package.json`、`bun.lock`、`tests/quality/*` 删除；`quality.yml` 只用 Zola/Rust/Pagefind + 主题 `sepctl browser --features browser --axe ... --allowlist ...`；deploy 用 `site.toml`、`sepctl eager-first-image/smoke/linkcheck`、数据化 `--budgets`。
 
-## 已知未变/待 CI 验证
+## 说明
 
-- 主题浏览器门禁 `browser` 未在本机跑（Linux CI 腿执行；本机无对应 Chrome 流程）。
-- 主题仓 `site.toml`/`sep-site.toml` 1.x 回退由 `sepctl/tests/site.rs` + fixtures 覆盖；实际 CI 需待推送后复跑。
+- 主题浏览器门禁 `browser` 在 Linux CI 腿通过；本机以 `--preflight` 验证 Chrome 可用。
+- 主题仓 `site.toml`/`sep-site.toml` 1.x 回退由 `sepctl/tests/site.rs` + fixtures 覆盖；推送后 CI 已复跑通过。
 
 ## 推送后 CI 复验（2026-12-20）
 
