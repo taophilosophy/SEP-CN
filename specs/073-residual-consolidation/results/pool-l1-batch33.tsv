@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Western science	phrase	20	13	2	B_check	term_shape	C_deferred	
+Western world	phrase	20	18	2	B_check	term_shape	C_deferred	
+White person	phrase	20	12	2	B_check	term_shape	C_deferred	
+Zeno’s argument	phrase	20	8	2	B_check	term_shape	A_direct	芝诺论证
+all-perfect God	phrase	20	2	2	B_check	term_shape	A_direct	全善全能的上帝
+androcentrism	ism	20	9	1	B_check	term_shape	A_direct	男性中心主义
+assets dynamic-epistemic	phrase	20	2	2	B_check	term_shape	C_deferred	
+autonomous decision-making	phrase	20	12	2	B_check	term_shape	A_direct	自主决策
+carnap inductive-logic	phrase	20	6	2	B_check	term_shape	C_deferred	
+classical realism	phrase	20	2	2	B_check	term_shape	A_direct	古典实在论
+constitutional democracy	phrase	20	15	2	B_check	term_shape	A_direct	宪政民主
+empiricist epistemology	phrase	20	17	2	B_check	term_shape	A_direct	经验主义认识论
+experimental biology	phrase	20	6	2	B_check	term_shape	A_direct	实验生物学
+extra-nuclear properties	phrase	20	3	2	B_check	term_shape	A_direct	核外属性
+first-order variables	phrase	20	13	2	B_check	term_shape	A_direct	一阶变元
+higher-order perception	phrase	20	11	2	B_check	term_shape	R_registered	
+human biology	phrase	20	13	2	B_check	term_shape	A_direct	人类生物学
+literalism	ism	20	9	1	B_check	term_shape	R_registered	
+logical relationship	phrase	20	18	2	B_check	term_shape	A_direct	逻辑关系
+mind-body relation	phrase	20	8	2	B_check	term_shape	A_direct	心身关系
+model-theoretic argument	phrase	20	7	2	B_check	term_shape	A_direct	模型论论证
+model-theoretic interpretation	phrase	20	3	2	B_check	term_shape	A_direct	模型论解释
+non-Western cultures	phrase	20	14	2	B_check	term_shape	C_deferred	
+non-actual possible worlds	phrase	20	7	3	B_check	term_shape	A_direct	非现实可能世界
+non-standard models	phrase	20	11	2	B_check	term_shape	A_direct	非标准模型
+one’s happiness	phrase	20	16	2	B_check	term_shape	C_deferred	
+perceptual psychology	phrase	20	10	2	B_check	term_shape	R_registered	
+political relationship	phrase	20	7	2	B_check	term_shape	C_deferred	
+reproductive technologies	phrase	20	9	2	B_check	term_shape	A_direct	生殖技术
+second-level concept	phrase	20	6	2	B_check	term_shape	A_direct	二阶概念
+second-order desires	phrase	20	10	2	B_check	term_shape	R_registered	
+second-order theory	phrase	20	5	2	B_check	term_shape	A_direct	二阶理论
+subject-predicate structure	phrase	20	10	2	B_check	term_shape	A_direct	主谓结构
+temporal-ontology question	phrase	20	1	2	B_check	term_shape	C_deferred	
+theory-observation distinction	phrase	20	2	2	B_check	term_shape	A_direct	理论—观察区分
+two-stream model	phrase	20	1	2	B_check	term_shape	A_direct	双流模型
+well-being levels	phrase	20	3	2	B_check	term_shape	A_direct	福祉水平
+well-formed formula	phrase	20	17	2	B_check	term_shape	A_direct	合式公式
+witnessing consciousness	phrase	20	2	2	B_check	term_shape	A_direct	见证意识
+Circularity Problem	topic	19	13	2	B_check	term_shape	A_direct	循环性问题
+futurism	ism	19	2	1	B_check	term_shape	A_direct	未来主义
+infallibilism	ism	19	10	1	B_check	term_shape	A_direct	不可错主义
+emanationism	ism	18	7	1	B_check	term_shape	A_direct	流溢主义
+heliocentrism	ism	18	9	1	B_check	term_shape	A_direct	日心说
+journalism	ism	18	14	1	B_check	term_shape	C_deferred	
+neorealism	ism	18	2	1	B_check	term_shape	A_direct	新实在论
+perspectivalism	ism	18	10	1	B_check	term_shape	A_direct	视角主义
+representationism	ism	18	3	1	B_check	term_shape	A_direct	表象主义
+supersubstantivalism	ism	18	2	1	B_check	term_shape	A_direct	超实体主义
+Anti-Platonism	ism	17	7	1	B_check	term_shape	A_direct	反柏拉图主义
+denialism	ism	17	3	1	B_check	term_shape	A_direct	否认主义
+non-pluralism	ism	17	2	1	B_check	term_shape	A_direct	非多元主义
+propositionalism	ism	17	5	1	B_check	term_shape	A_direct	命题主义
+recidivism	ism	17	7	1	B_check	term_shape	A_direct	累犯
+sortalism	ism	17	2	1	B_check	term_shape	A_direct	种类主义
+Cognitive Theory	topic	16	15	2	B_check	term_shape	A_direct	认知理论
+Priorism	ism	16	8	1	B_check	term_shape	A_direct	普莱尔主义
+Stalinism	ism	16	9	1	B_check	term_shape	A_direct	斯大林主义
+generativism	ism	16	2	1	B_check	term_shape	A_direct	生成主义
+immoralism	ism	16	9	1	B_check	term_shape	R_registered	
+neo-logicism	ism	16	7	1	B_check	term_shape	R_registered	
+paganism	ism	16	13	1	B_check	term_shape	A_direct	异教
+Millianism	ism	15	5	1	B_check	term_shape	A_direct	密尔主义
+No-ableism	ism	15	1	1	B_check	term_shape	C_deferred	
+Peirceanism	ism	15	3	1	B_check	term_shape	A_direct	皮尔士主义
+conformism	ism	15	13	1	B_check	term_shape	A_direct	从众主义
+conservationism	ism	15	6	1	B_check	term_shape	A_direct	自然保护主义
+exorcism	ism	15	7	1	B_check	term_shape	C_deferred	
+innatism	ism	15	10	1	B_check	term_shape	A_direct	天赋论
+naturalisms	ism	15	6	1	B_check	term_shape	R_registered	
+ostracism	ism	15	14	1	B_check	term_shape	A_direct	陶片放逐
+sufficientism	ism	15	1	1	B_check	term_shape	A_direct	充分主义
+Jansenism	ism	14	4	1	B_check	term_shape	A_direct	詹森主义
+Surrealism	ism	14	8	1	B_check	term_shape	A_direct	超现实主义
+Variantism	ism	14	2	1	B_check	term_shape	A_direct	变体主义
+antireductionism	ism	14	6	1	B_check	term_shape	A_direct	反还原论
+apriorism	ism	14	10	1	B_check	term_shape	A_direct	先验主义
+contingentism	ism	14	6	1	B_check	term_shape	A_direct	偶然主义
+idealisms	ism	14	8	1	B_check	term_shape	R_registered	
+impartialism	ism	14	4	1	B_check	term_shape	A_direct	不偏不倚主义
+intensionalism	ism	14	4	1	B_check	term_shape	A_direct	内涵主义
+neo-Meinongianism	ism	14	2	1	B_check	term_shape	A_direct	新迈农主义
+non-dualism	ism	14	6	1	B_check	term_shape	A_direct	非二元论
+nonfoundationalism	ism	14	2	1	B_check	term_shape	A_direct	非基础主义
+predeterminism	ism	14	2	1	B_check	term_shape	A_direct	前定论
+quasi-realism	ism	14	7	1	B_check	term_shape	A_direct	准实在论
+Intuitive Distinction	topic	13	11	2	B_check	term_shape	A_direct	直觉区分
+Left-Libertarianism	ism	13	4	1	B_check	term_shape	A_direct	左翼自由至上主义
+Peripateticism	ism	13	3	1	B_check	term_shape	R_registered	
+Veritism	ism	13	4	1	B_check	term_shape	A_direct	真理主义
+classism	ism	13	11	1	B_check	term_shape	A_direct	阶级主义
+eroticism	ism	13	9	1	B_check	term_shape	C_deferred	
+exclusivism	ism	13	7	1	B_check	term_shape	A_direct	排他主义
+indivisibilism	ism	13	2	1	B_check	term_shape	A_direct	不可分主义
+pragmaticism	ism	13	6	1	B_check	term_shape	A_direct	实效主义
+resourcism	ism	13	4	1	B_check	term_shape	R_registered	
+self-criticism	ism	13	12	1	B_check	term_shape	C_deferred	
+Fregeanism	ism	12	4	1	B_check	term_shape	A_direct	弗雷格主义
+Meliorism	ism	12	6	1	B_check	term_shape	A_direct	改善主义
+Proof of Proposition	topic	12	12	3	B_check	term_shape	C_deferred	
