@@ -2,7 +2,7 @@
 
 * 正本：`specs/079-theme-generalization/spec.md`
 * 适用：`zola-sep` 主题读取的站点身份文件
-* 状态：冻结（2026-12-08）
+* 状态：冻结（2026-12-08；2026-12-20 按 ADR-0130／specs/081 修订：site.toml 首选名落地、language_labels、build 表）
 
 ## 1 文件名与回退
 
@@ -30,6 +30,8 @@
 | `brand` | table | 否 | 本地化品牌 |
 | `tagline` | table | 否 | 本地化副标题 |
 | `description` | table | 否 | 本地化描述 |
+| `language_labels` | table | 否 | 语言码 → 该语言自称（如 `zh = "简体中文"`）；缺省回退 i18n `lang_<code>`，再缺回退语言码 |
+| `build` | table | 否 | 站点构建器显示文案（主题不消费；构建器 `--site` 读取）：`summary_title`/`home_fallback_title`/`supplement_suffix`/`date_formats`（本地化表）与 `reference_note_marker`（字符串） |
 | `nav` | array | 否 | 顶部导航 |
 | `analytics` | table | 否 | 可选统计配置 |
 
@@ -58,6 +60,6 @@
 
 ## 4 校验
 
-`zola-sep-audit check-site` 校验：未知键、类型、二选一、scheme、语言码白名单、本地化表非空。违规退出码 1，并给出 `file:line`（行号尽力）。
+`sepctl check-site` 校验：未知键、类型、二选一、scheme、语言码白名单、本地化表非空；`language_labels` 必须是非空字符串表，`build` 键必须在白名单（`summary_title`/`home_fallback_title`/`supplement_suffix`/`date_formats`/`reference_note_marker`）内。未显式给路径时默认 `site.toml`，缺失回退 `sep-site.toml`；两者并存时告警并按 `site.toml` 校验。违规退出码 1，并给出诊断。
 
 主题侧对缺失/非法字段一律回退，不中断构建；只有模板注入 CSS 变量的文案受“不得含双引号/反斜杠/换行”约束（沿用 1.x `check-i18n.sh` 规则）。

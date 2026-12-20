@@ -2,7 +2,7 @@
 
 * 正本：`specs/079-theme-generalization/spec.md`
 * 适用范围：`taophilosophy/zola-sep` 主题的侧栏/目录数据；生产方为站点构建器（如 `gitbook2zola`）或手写
-* 状态：冻结（2026-12-08）
+* 状态：冻结（2026-12-08；2026-12-20 按 ADR-0130／specs/081 修订：空 title + key 的 i18n 解析）
 
 ## 1 文件与选择顺序
 
@@ -46,7 +46,7 @@
 
 | 字段 | 类型 | 说明 |
 | ---- | ---- | ---- |
-| `title` | string | 默认语言标题；渲染必需 |
+| `title` | string | 默认语言标题；渲染必需（空 title 且无 key 时不渲染；空 title 有 key 时主题按 `i18n[key]` 解析） |
 | `titles` | table | `{ "<lang>": "..." }`；缺当前语言回退 `title` |
 | `path` | string | Zola 站内路径，`@/...md`；用于校验与回退解析 |
 | `href` | string | 预计算 URL（站内绝对或外链）；优先于 `path` |
@@ -68,7 +68,7 @@
 
 - 数组顺序即渲染顺序；生成器负责按 SUMMARY 顺序输出。
 - `collapsed` 只影响非活跃分组；当前分组与祖先展开；首页可 `expand_all`。
-- 空 `title` 不渲染；节点无 `href` 且无 `path` 时渲染为不可点击分组标题。
+- 空 `title` 且无 `key` 不渲染；空 `title` 有 `key` 时主题按 `i18n[key]` 解析标题（例如 `key = "extra_entries"` 表示“未列入目录的页面”，由构建器只写 key、不写本地化文案）；节点无 `href` 且无 `path` 时渲染为不可点击分组标题。
 - 分隔线（SUMMARY 的 `***`/`---`）不进入 JSON；渲染层不产生空分组。生成器可将其转为 `separator: true` 的节点，主题可忽略该字段。
 
 ## 6 校验
