@@ -1,4 +1,4 @@
-//! E1 L1 终表复核（只读）：B_check 清零、A 译法非空、批次 20–24 已入表。
+//! E1 L1 终表复核（只读）：B_check 清零、A 译法非空、批次 20–25 已入表。
 #![forbid(unsafe_code)]
 
 use std::collections::BTreeSet;
@@ -21,7 +21,7 @@ fn l1_final_bcheck_resolved_and_batches_present() {
     let base = repo_root().join("specs/073-residual-consolidation/results");
     let final_text = fs::read_to_string(base.join("pool-l1-final.tsv")).expect("读 pool-l1-final.tsv 失败");
     let final_rows = rows(&final_text);
-    assert_eq!(final_rows.len(), 3_306);
+    assert_eq!(final_rows.len(), 3_406);
     let mut counts = std::collections::BTreeMap::new();
     let mut keys = BTreeSet::new();
     for r in &final_rows {
@@ -34,11 +34,11 @@ fn l1_final_bcheck_resolved_and_batches_present() {
         }
     }
     assert_eq!(counts.get("B_check"), None, "B_check 应清零");
-    assert_eq!(counts.get("A_direct"), Some(&1_138));
-    assert_eq!(counts.get("C_deferred"), Some(&2_028));
-    assert_eq!(counts.get("I_person"), Some(&59));
-    assert_eq!(counts.get("W_work"), Some(&54));
-    assert_eq!(counts.get("R_registered"), Some(&27));
+    assert_eq!(counts.get("A_direct"), Some(&1_183));
+    assert_eq!(counts.get("C_deferred"), Some(&2_072));
+    assert_eq!(counts.get("I_person"), Some(&62));
+    assert_eq!(counts.get("W_work"), Some(&60));
+    assert_eq!(counts.get("R_registered"), Some(&29));
 
     let mut batch_keys = 0usize;
     for (file, allowed) in [
@@ -56,6 +56,10 @@ fn l1_final_bcheck_resolved_and_batches_present() {
             "pool-l1-batch24.tsv",
             &["A_direct", "C_deferred", "I_person", "W_work", "R_registered"][..],
         ),
+        (
+            "pool-l1-batch25.tsv",
+            &["A_direct", "C_deferred", "I_person", "W_work", "R_registered"][..],
+        ),
     ] {
         let batch_text = fs::read_to_string(base.join(file)).expect("读 batch 失败");
         let b = rows(&batch_text);
@@ -69,5 +73,5 @@ fn l1_final_bcheck_resolved_and_batches_present() {
             }
         }
     }
-    assert_eq!(batch_keys, 792);
+    assert_eq!(batch_keys, 892);
 }

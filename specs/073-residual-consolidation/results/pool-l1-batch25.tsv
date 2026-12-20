@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Thornian time	phrase	30	1	2	B_check	term_shape	C_deferred	
+anti-psychologism	ism	30	14	1	B_check	term_shape	A_direct	反心理主义
+contemporary epistemology	phrase	30	23	2	B_check	term_shape	A_direct	当代认识论
+cosmic censorship	phrase	30	3	2	B_check	term_shape	A_direct	宇宙监督
+intimate relationship	phrase	30	25	2	B_check	term_shape	A_direct	亲密关系
+left-to-right direction	phrase	30	18	2	B_check	term_shape	C_deferred	
+multicellular organisms	phrase	30	11	2	B_check	term_shape	A_direct	多细胞生物
+non-conceptualism	ism	30	2	1	B_check	term_shape	R_registered	
+non-moral facts	phrase	30	17	2	B_check	term_shape	A_direct	非道德事实
+normative naturalism	phrase	30	5	2	B_check	term_shape	A_direct	规范性自然主义
+political democracy	phrase	30	12	2	B_check	term_shape	A_direct	政治民主
+responsibility skepticism	phrase	30	1	2	B_check	term_shape	A_direct	责任怀疑论
+right-to-left direction	phrase	30	15	2	B_check	term_shape	C_deferred	
+three-place relation	phrase	30	25	2	B_check	term_shape	A_direct	三元关系
+truth-conditional semantics	phrase	30	14	2	B_check	term_shape	A_direct	真值条件语义学
+American Feminisms	phrase	29	2	2	B_check	term_shape	A_direct	美国女性主义
+American Philosophical Association	phrase	29	24	3	B_check	term_shape	A_direct	美国哲学协会
+Animal models	phrase	29	11	2	B_check	term_shape	A_direct	动物模型
+Aristotelian texts	phrase	29	18	2	B_check	term_shape	C_deferred	
+Aristotle Nicomachean	phrase	29	22	2	B_check	term_shape	W_work	
+Aristotle Nicomachean Ethics	phrase	29	22	3	B_check	term_shape	W_work	
+Aristotle’s notion	phrase	29	26	2	B_check	term_shape	C_deferred	
+Black folks	phrase	29	5	2	B_check	term_shape	C_deferred	
+Boethius’ theses	phrase	29	4	2	B_check	term_shape	C_deferred	
+Buddhist doctrine	phrase	29	19	2	B_check	term_shape	A_direct	佛教教义
+Careful study	phrase	29	28	2	B_check	term_shape	C_deferred	
+Church history	phrase	29	6	2	B_check	term_shape	C_deferred	
+Descartes’ Theory	phrase	29	19	2	B_check	term_shape	C_deferred	
+Epistemic normativity	phrase	29	12	2	B_check	term_shape	A_direct	认知规范性
+Fermat’s Last	phrase	29	15	2	B_check	term_shape	C_deferred	
+Fermat’s Last Theorem	phrase	29	15	3	B_check	term_shape	A_direct	费马大定理
+God since	phrase	29	26	2	B_check	term_shape	C_deferred	
+Goldbach’s conjecture	phrase	29	14	2	B_check	term_shape	A_direct	哥德巴赫猜想
+Greek thinkers	phrase	29	23	2	B_check	term_shape	C_deferred	
+John knows	phrase	29	9	2	B_check	term_shape	C_deferred	
+Julia Cooper	phrase	29	13	2	B_check	term_shape	I_person	
+Kemp Smith	phrase	29	8	2	B_check	term_shape	I_person	
+Language carnap	phrase	29	11	2	B_check	term_shape	C_deferred	
+Latin American Feminism	phrase	29	8	3	B_check	term_shape	A_direct	拉丁美洲女性主义
+Latin term	phrase	29	22	2	B_check	term_shape	C_deferred	
+Latin translations	phrase	29	26	2	B_check	term_shape	C_deferred	
+Les temps	phrase	29	4	2	B_check	term_shape	C_deferred	
+Moral conclusions	phrase	29	20	2	B_check	term_shape	C_deferred	
+Neutral monist	phrase	29	6	2	B_check	term_shape	A_direct	中立一元论者
+Newton’s law	phrase	29	24	2	B_check	term_shape	A_direct	牛顿定律
+Others focus	phrase	29	27	2	B_check	term_shape	C_deferred	
+Quaestiones super librum	phrase	29	6	3	B_check	term_shape	W_work	
+Roman letters	phrase	29	7	2	B_check	term_shape	C_deferred	
+Romantic movement	phrase	29	13	2	B_check	term_shape	A_direct	浪漫主义运动
+Scholarly attention	phrase	29	27	2	B_check	term_shape	C_deferred	
+Special problems	phrase	29	24	2	B_check	term_shape	C_deferred	
+Tarski’s Truth	phrase	29	18	2	B_check	term_shape	C_deferred	
+Various strategies	phrase	29	28	2	B_check	term_shape	C_deferred	
+belief-forming process	phrase	29	10	2	B_check	term_shape	A_direct	信念形成过程
+canonical syllogism	phrase	29	2	2	B_check	term_shape	A_direct	标准三段论
+conceptual awareness	phrase	29	3	2	B_check	term_shape	A_direct	概念意识
+ersatzism	ism	29	9	1	B_check	term_shape	A_direct	替代主义
+general skepticism	phrase	29	27	2	B_check	term_shape	A_direct	普遍怀疑论
+logical determinism	phrase	29	11	2	B_check	term_shape	A_direct	逻辑决定论
+methodological structuralism	phrase	29	2	2	B_check	term_shape	A_direct	方法论结构主义
+non-actual possible objects	phrase	29	1	3	B_check	term_shape	A_direct	非现实的可能对象
+philosophical skepticism	phrase	29	17	2	B_check	term_shape	A_direct	哲学怀疑论
+predicativism	ism	29	8	1	B_check	term_shape	A_direct	直谓主义
+quantum formalism	phrase	29	11	2	B_check	term_shape	A_direct	量子形式主义
+reasonable pluralism	phrase	29	12	2	B_check	term_shape	A_direct	合理多元主义
+sensory awareness	phrase	29	14	2	B_check	term_shape	A_direct	感觉意识
+so-called problem	phrase	29	28	2	B_check	term_shape	C_deferred	
+technical terminology	phrase	29	26	2	B_check	term_shape	C_deferred	
+Abd al-Latif’s	phrase	28	1	2	B_check	term_shape	C_deferred	
+Aristotelian idea	phrase	28	24	2	B_check	term_shape	C_deferred	
+Aristotle refers	phrase	28	15	2	B_check	term_shape	C_deferred	
+Boolean operations	phrase	28	12	2	B_check	term_shape	A_direct	布尔运算
+Brier score	phrase	28	3	2	B_check	term_shape	A_direct	布里尔分数
+Buddhist ethics	phrase	28	10	2	B_check	term_shape	A_direct	佛教伦理学
+Buddhist traditions	phrase	28	19	2	B_check	term_shape	C_deferred	
+Christian life	phrase	28	14	2	B_check	term_shape	C_deferred	
+Conserved quantities	phrase	28	10	2	B_check	term_shape	A_direct	守恒量
+Currie Ravenscroft	phrase	28	8	2	B_check	term_shape	I_person	
+DKB LMD	phrase	28	1	2	B_check	term_shape	C_deferred	
+Descartes’ Method	phrase	28	11	2	B_check	term_shape	W_work	
+Early eighteenth	phrase	28	21	2	B_check	term_shape	C_deferred	
+Einstein’s general	phrase	28	17	2	B_check	term_shape	C_deferred	
+Ergodic Hierarchy	phrase	28	7	2	B_check	term_shape	R_registered	
+Expression like	phrase	28	25	2	B_check	term_shape	C_deferred	
+Feminist Social Epistemology	phrase	28	13	3	B_check	term_shape	A_direct	女性主义社会认识论
+First-order Model Theory	phrase	28	13	3	B_check	term_shape	A_direct	一阶模型论
+German transl	phrase	28	1	2	B_check	term_shape	C_deferred	
+Hui Shi’s	phrase	28	6	2	B_check	term_shape	C_deferred	
+Kant means	phrase	28	23	2	B_check	term_shape	C_deferred	
+Kantian conception	phrase	28	23	2	B_check	term_shape	C_deferred	
+Latin American feminisms	phrase	28	1	3	B_check	term_shape	A_direct	拉丁美洲女性主义
+Letter Concerning	phrase	28	9	2	B_check	term_shape	W_work	
+Let’s start	phrase	28	21	2	B_check	term_shape	C_deferred	
+Maxwell’s equations	phrase	28	13	2	B_check	term_shape	A_direct	麦克斯韦方程组
+Metaphysics Aristotle	phrase	28	14	2	B_check	term_shape	W_work	
+Mill holds	phrase	28	2	2	B_check	term_shape	C_deferred	
+Mirror Stage	phrase	28	2	2	B_check	term_shape	A_direct	镜像阶段
+Nagelian model	phrase	28	4	2	B_check	term_shape	A_direct	内格尔模型
+Plato’s views	phrase	28	20	2	B_check	term_shape	C_deferred	
+Possibilism-Actualism Debate	phrase	28	14	2	B_check	term_shape	C_deferred	
