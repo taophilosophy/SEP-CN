@@ -394,7 +394,7 @@ specs/059-toc-title-normalize/bin/recheck.py	35c7b9acd5da43e4e0a916180f1601cf948
 specs/060-six-axis-quality-gates/bin/entry_scale_scan.py	aa88033f5c1a02bfd93e4d7caed49f23c14a9db16d7704d0ccbdbbd961c21d65	060-six-axis-quality-gates	词条长度与格式复杂度扫描（只读，specs/060 试金石池凭证）。	2026-12-08	history
 specs/060-six-axis-quality-gates/bin/nonlatin_scan.py	25bb1efc350c4f27373fac973afba93bf85756a622d61776903136f4c7b998d9	060-six-axis-quality-gates	非英文引文摸底扫描（只读，specs/060 T0 凭证）。	2026-12-08	history
 specs/060-six-axis-quality-gates/bin/probe_merge.py	9a7763d97d4ab7cbbd98499bbf364bc3070bbd818a91a47d3160dcc1097d6266	060-six-axis-quality-gates	归并探针（specs/060 分析用）：构造“六轴并入 S3”的假想 pipeline，跑 check_stages。	2026-12-08	history
-specs/060-six-axis-quality-gates/bin/trial.py	f713bbe463863f8f4ef32e08e7c0aa1be5106f358e894ab127084e5741bf747d	060-six-axis-quality-gates	试金石执行器（specs/060 T0 阶段；只生成清单与拦截报告，不代签 verdict）。	2026-12-07	history
+specs/060-six-axis-quality-gates/bin/trial.py	8f73d692bc6650e5a0adbe39e2d06ddd4f513f2eeeb993108755dc89f2c25c8a	060-six-axis-quality-gates	试金石执行器（specs/060 T0 阶段；只生成清单与拦截报告，不代签 verdict）。	2026-12-07	history
 specs/060-six-axis-quality-gates/bin/verify_six_axis.py	dc999c5b7a3ab01a782f81841f2fd43f2a5d54d8a63dfbc0756ac7e1c41a38ba	060-six-axis-quality-gates	六轴工序公理化验证器（specs/060；只读，产验证凭证）。	2026-12-08	history
 specs/062-phase12-recheck/bin/en_delta.py	d84884996f23efad054ea49a3c8e20eba2f87613cb4734edea36d2f4ec563a0d	062-phase12-recheck	阶段 1.2 辅助：en/ 本轮变化性质分类（specs/062 SOP §1.2）。	2026-12-08	history
 specs/062-phase12-recheck/bin/entry_meta_delta.py	a09ac25e3e76bdb2b5777d72a165683b6b6c34b1e4699530c030a3344a46ff65	062-phase12-recheck	阶段 1.2 辅助：钉账元数据变化（上游修订信号，specs/062 SOP §1.2）。	2026-12-08	history
