@@ -28,6 +28,7 @@
 - `sep audit citations build --admit`（073-F1 复核整改）：默认 fail-closed 拒绝未裁新条目；`--admit` 以 `pending` 入账，20 必填字段与枚举校验、人工 `quote_lang`／`origin_lang` 保护、`refreshed` 统计与 F3 canonical hash＋`norm_hash`。
 - `sep check termbase-parity`（073-B3 T048）：本地可选 TBX parity（terms／persons 各查 idempotent／render／check-md，缺 TBX 显式 skipped；不入 `--list-gates`／CI 矩阵）。
 - `rules/adr/0129-术语指纹算法与profile版本规则.md`（B4 TBD-08）；标准基线 v2（`specs/069-tbx-standardization/results/standards/baseline.tsv`，19 条官方 URL／阶段／日期校正）；`specs/073-residual-consolidation/results/{a0-0b,b,c,d,f,h}-*.md` 复核整改证据。
+- `sep catalog build-mulu`（2026-12-21）：mu-lu-s 归类账重建自 Python `check_catalog_network.py --build-mulu` 迁 Rust（`zh/mu-lu-s.md` → `baseline/mulu-map.json`：rows＋fixed_rows／head／tail 同式，对旧账逐字节复现；`sep check catalog-network` 非 `--gate` 提示改指该命令）。
 
 ### Changed
 
@@ -70,6 +71,7 @@
 - `sep check --all` 门禁矩阵 27→**28 门**：`toc-titles`（目录标题与 P11 影子）正式入 `all.rs jobs/gates`；`sep check python-zero` 仍为末项。
 - `termbase::write` 并键语义统一（from 键＋全部 from 别名去重合并，仅返回实际新增 `alias_added`／`aliasAdded`，新增 `skipped_aliases`）；审计追加失败不再静默成功（`E_AUDIT`／非零退出，注明 TBX 已落盘）。`citations_ledger` 校验按 20 必填字段／枚举／`pending` 问题；`citations.json` 当前 316 条（新增 2 条 B0 定性的 waived 候选，镜像 rebuilt）。
 - 073 `tasks.md`／`ren-wu-shu-073.md`／`spec.md` 状态回填与计数刷新：2026-12-19 复核整改后 **65／119**（剩余 54；B3／D5／D7／F1／H1 标部分完成，见 rev 53 与各组 audit 报告）；`rules/05/ci-workflows.md`／`tools.md`／`specs/080` 门数同步 28。
+- 上游目录同步（issue #73，2026-12-21）：`fetch catalog` 快照 `20261221T091620Z-contents.html`（main 1877／alias 653）；接入 `ibn-arabi-school`（伊本·阿拉比学派；`summary-add`＋`task create`，锚 after ibn-arabi）；2 件作者变更写入 SUMMARY／H1／mu-lu-s（`model-theory`、`william-champeaux`），`justice-bad-luck` 的 contents.html 作者拼写误（Rasmussn）不入中文显示侧、登记备查；`mu-lu-s` 补 `pseudo-scotus`；五门全绿，`sep check --all` 28/28，`sep golden --all` 53/53（重录 11 例）。
 
 ### Fixed
 
@@ -98,6 +100,8 @@
 - 073 C2 v3 词表证据与判红：四器 `false_positive_list.errors` 非空返回 `EXIT_VIOLATION`＋`E_FALSE_POSITIVES`；`false_positives.rs` 9 例（通配／`any`／坏正则／缺 reason/date／缺表）、四器真实抑制回归 8 例；四处 golden `dynamic_fields` 清空并同步 v3／6 条 expected；证据 `c2-false-positives-v3-2026-12-19.json`。
 - 073 D6／D1 原文列：`vijñaptimātra / weishi` 补 `Vijñaptimātra (विज्ञप्तिमात्र)`、`aspect(rnam pa) / ākāra` 补 `ākāra (आकार)`、`radical evil` 原文列置 `—`（依据列留痕）；`zh/shu-yu-biao.md` 重渲染；D5 `严谨性` 改判误报、`约翰·柯林斯` 留项关闭（`d7_closure` 增防回归测试，6 例）。
 - 073 F1 证据与数据：`f1-disposition.tsv` 第 155 行 `c-ikhwan-al-safa-002` 修正为 `q/french`；`c-hermann-lotze-002` 改 `editorial`／`to_verify`，`c-brentano-001`／`c-henry-ghent-007` notes 标注非严格逐字；`baseline/citations/README.md` 计数同步（316 条、Q 75、B3 23 待核）。
+- 依赖升级（dependabot 合并：fancy-regex 0.21、sha1 0.11、sha2 0.11、ureq 3.6、roxmltree 0.21.3）导致的 Rust 内核编译断：`fancy_regex::Captures<'_, str>` 泛型化（render／inline／macros／harvest 传 `body.as_str()`），digest 0.11 摘要输出改 `hex_lower()` 辅助（`LowerHex` 不再实现）。
+- `specs/073-residual-consolidation/results/py-history-manifest.tsv` 随 078 复核 `audit.py` 改动刷新 `last_ref_date`（2026-12-08→2026-12-21），`python-zero` 门复绿。
 
 ## [0.1.0] - 2026-12-01
 

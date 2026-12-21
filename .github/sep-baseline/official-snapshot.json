@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13 16:07:34 UTC",
+ "fetched_at": "2026-12-21 09:16:20 UTC",
  "main": {
   "abduction": {
    "title": "abduction",
@@ -3121,6 +3121,10 @@
    "title": "Ibn ‘Arabī",
    "authors": "William Chittick"
   },
+  "ibn-arabi-school": {
+   "title": "Ibn ʿArabi, school of",
+   "authors": "Fitzroy Morrissey and Ismail Lala"
+  },
   "ibn-bajja": {
    "title": "Ibn Bâjja [Avempace]",
    "authors": "Josep Puig Montada"
@@ -4215,7 +4219,7 @@
   },
   "justice-bad-luck": {
    "title": "justice and bad luck",
-   "authors": "Kasper Lippert-Rasmussen"
+   "authors": "Kasper Lippert-Rasmussn"
   },
   "moral-luck": {
    "title": "moral",
@@ -4671,7 +4675,7 @@
   },
   "model-theory": {
    "title": "model theory",
-   "authors": "Wilfrid Hodges"
+   "authors": "Wilfrid Hodges and H. Dugald Macpherson"
   },
   "modeltheory-fo": {
    "title": "first-order",
@@ -7387,7 +7391,7 @@
   },
   "william-champeaux": {
    "title": "William of Champeaux",
-   "authors": "Kevin Guilfoy"
+   "authors": "Irene Binini and Charles Girard"
   },
   "william-sherwood": {
    "title": "William of Sherwood",
@@ -9774,6 +9778,10 @@
   {
    "alias": "scepticism",
    "slug": "skepticism"
+  },
+  {
+   "alias": "School of Ibn ʿArabi",
+   "slug": "ibn-arabi-school"
   },
   {
    "alias": "models in",

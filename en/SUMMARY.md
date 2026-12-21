@@ -1209,6 +1209,7 @@
 
 * [杨布里科斯 Iamblichus (Riccardo Chiaradonna、Adrien Lecerf)](i/iamblichus.md)
 * [伊本·阿拉比 Ibn ‘Arabī (William Chittick)](i/ibn-arabi.md)
+* [伊本·阿拉比学派 The School of Ibn ʿArabi (Fitzroy Morrissey、Ismail Lala)](i/ibn-arabi-school.md)
 * [伊本·巴哲 Ibn Bâjja \[Avempace\] (Josep Puig Montada)](i/ibn-bajja.md)
 * [亚伯拉罕·伊本·达乌德 Abraham Ibn Daud (Resianne Fontaine、Amira Eran)](a/abraham-daud.md)
 * [亚伯拉罕·伊本·以斯拉 Abraham Ibn Ezra (Tzvi Langermann)](i/ibn-ezra.md)
@@ -1769,7 +1770,7 @@
 * [科学哲学中基于主体的模型 Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)](a/agent-modeling-philscience.md)
 * [模式生物 Model Organisms (Michael Dietrich、Nedah Nemati)](m/model-organisms.md)
 * [科学模型 Models in Science (Roman Frigg、Stephan Hartmann)](m/models-science.md)
-* [模型论 Model Theory (Wilfrid Hodges)](m/model-theory.md)
+* [模型论 Model Theory (Wilfrid Hodges、H. Dugald Macpherson)](m/model-theory.md)
   * [一阶模型论 First-order Model Theory (Wilfrid Hodges、Thomas Scanlon)](m/modeltheory-fo.md)
 * [谦逊与谦卑 Modesty and Humility (Nicolas Bommarito)](m/modesty-humility.md)
 * \*墨家——见中国哲学：墨家 Mohism — see Chinese Philosophy: Mohism
@@ -2156,6 +2157,7 @@
 * [普罗塔戈拉 Protagoras (Mauro Bonazzi)](p/protagoras.md)
 * [神意 Divine Providence (Hugh J. McCann、Daniel M. Johnson)](p/providence-divine.md)
 * [伪狄奥尼修斯 Pseudo-Dionysius the Areopagite (Kevin Corrigan、L. Michael Harrington)](p/pseudo-dionysius-areopagite.md)
+* [伪司各脱 Pseudo-Scotus (Boaz Faraday Schuman)](p/pseudo-scotus.md)
 * \*科学与伪科学——见科学：科学与伪科学 Science and Pseudo-Science — see science: and pseudo-science
 * \*灵魂——见古代灵魂理论 psyche — see Ancient Theories of Soul
 * [精神病学哲学 Philosophy of Psychiatry (Dominic Murphy)](p/psychiatry.md)
@@ -2741,7 +2743,7 @@
 * \*本杰明·惠科特——见剑桥柏拉图学派 Whichcote, Benjamin — see The Cambridge Platonists
 * [阿弗烈·诺夫·怀特海 Alfred North Whitehead (Ronald Desmet、Andrew David Irvine)](w/whitehead.md)
 * [奥弗涅的威廉 William of Auvergne (Neil Lewis、Katrin Fischer)](w/william-auvergne.md)
-* [尚波的威廉 William of Champeaux (Kevin Guilfoy)](w/william-champeaux.md)
+* [尚波的威廉 William of Champeaux (Irene Binini、Charles Girard)](w/william-champeaux.md)
 * \*奥卡姆的威廉——见奥卡姆的威廉 William of Ockham — see Ockham, William
 * [舍伍德的威廉 William of Sherwood (Sara L. Uckelman)](w/william-sherwood.md)
 * [伯纳德·威廉斯 Bernard Williams (Sophie-Grace Chappell、Nicholas Smyth)](w/williams-bernard.md)

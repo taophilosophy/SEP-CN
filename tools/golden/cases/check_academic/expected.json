@@ -4,11 +4,11 @@
  "stdout_json": {
   "stats": {
    "entry": 15,
-   "stub": 2407,
+   "stub": 2408,
    "nonentry": 0,
    "inflight": 0
   },
-  "tasks": 1878,
+  "tasks": 1879,
   "hard": [],
   "warnings": [
    "[biblio-missing] sep-core/SUPPLY-CHAIN.md 非存根词条无“参考文献”节",

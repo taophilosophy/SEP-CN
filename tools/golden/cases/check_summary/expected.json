@@ -2,7 +2,7 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "entries": 1892,
+  "entries": 1893,
   "nav_groups": 820,
   "paths_by_top_dir": {
    "..": 1,
@@ -16,7 +16,7 @@
    "g": 49,
    "guan-yu": 7,
    "h": 61,
-   "i": 76,
+   "i": 77,
    "j": 38,
    "k": 36,
    "l": 144,
@@ -40,7 +40,7 @@
    "z": 6
   },
   "indent_levels": {
-   "0": 1178,
+   "0": 1179,
    "2": 714
   },
   "missing": [],
@@ -600,7 +600,7 @@
   "frontmatter": [
    "mu-lu-s.md"
   ],
-  "near_empty": 1865,
+  "near_empty": 1866,
   "h1_mismatch": [],
   "alias_fragments": [],
   "empty_nav_groups": [],

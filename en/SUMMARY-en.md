@@ -1186,6 +1186,7 @@
 
 * [Iamblichus (Riccardo Chiaradonna, Adrien Lecerf)](i/iamblichus.md)
 * [Ibn ‘Arabī (William Chittick)](i/ibn-arabi.md)
+* [The School of Ibn ʿArabi (Fitzroy Morrissey, Ismail Lala)](i/ibn-arabi-school.md)
 * [Ibn Bâjja \[Avempace\] (Josep Puig Montada)](i/ibn-bajja.md)
 * [Abraham Ibn Daud (Resianne Fontaine, Amira Eran)](a/abraham-daud.md)
 * [Abraham Ibn Ezra (Tzvi Langermann)](i/ibn-ezra.md)
@@ -1742,7 +1743,7 @@
 * [Agent-Based Modeling in the Philosophy of Science (Dunja Šešelja)](a/agent-modeling-philscience.md)
 * [Model Organisms (Michael Dietrich, Nedah Nemati)](m/model-organisms.md)
 * [Models in Science (Roman Frigg, Stephan Hartmann)](m/models-science.md)
-* [Model Theory (Wilfrid Hodges)](m/model-theory.md)
+* [Model Theory (Wilfrid Hodges, H. Dugald Macpherson)](m/model-theory.md)
   * [First-order Model Theory (Wilfrid Hodges, Thomas Scanlon)](m/modeltheory-fo.md)
 * [Modesty and Humility (Nicolas Bommarito)](m/modesty-humility.md)
 * Mohism — see Chinese Philosophy: Mohism
@@ -2705,7 +2706,7 @@
 * Whichcote, Benjamin — see The Cambridge Platonists
 * [Alfred North Whitehead (Ronald Desmet, Andrew David Irvine)](w/whitehead.md)
 * [William of Auvergne (Neil Lewis, Katrin Fischer)](w/william-auvergne.md)
-* [William of Champeaux (Kevin Guilfoy)](w/william-champeaux.md)
+* [William of Champeaux (Irene Binini, Charles Girard)](w/william-champeaux.md)
 * William of Ockham — see Ockham, William
 * [William of Sherwood (Sara L. Uckelman)](w/william-sherwood.md)
 * [Bernard Williams (Sophie-Grace Chappell, Nicholas Smyth)](w/williams-bernard.md)

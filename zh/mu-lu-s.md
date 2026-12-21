@@ -314,7 +314,7 @@ outline: [1, 6]
 ##### 共相之争
 
 * [中世纪的“普遍性”问题 The Medieval Problem of Universals (Gyula Klima)](u/universals-medieval.md)
-* [尚波的威廉 William of Champeaux (Kevin Guilfoy)](w/william-champeaux.md)
+* [尚波的威廉 William of Champeaux (Irene Binini、Charles Girard)](w/william-champeaux.md)
 * [巴黎的阿尔贝里克 Alberic of Paris (Heine Hansen、Boaz Faraday Schuman)](a/alberic-paris.md)
 
 #### 12 世纪人文与逻辑学派
@@ -389,6 +389,7 @@ outline: [1, 6]
 * [威廉·彭比尔 William Penbygull (Alessandro Conti)](p/penbygull.md)
 * [法弗舍姆的西蒙 Simon of Faversham (Ana María Mora-Márquez)](s/simon-faversham.md)
 * [埃尔福特的托马斯 Thomas of Erfurt (Jack Zupko)](e/erfurt.md)
+* [伪司各脱 Pseudo-Scotus (Boaz Faraday Schuman)](p/pseudo-scotus.md)
 
 ##### 自然哲学与百科
 
@@ -2027,6 +2028,7 @@ outline: [1, 6]
 #### 伊本·阿拉比与苏非
 
 * [伊本·阿拉比 Ibn ‘Arabī (William Chittick)](i/ibn-arabi.md)
+* [伊本·阿拉比学派 The School of Ibn ʿArabi (Fitzroy Morrissey、Ismail Lala)](i/ibn-arabi-school.md)
 
 #### 神学与逻辑
 
@@ -4480,7 +4482,7 @@ outline: [1, 6]
 
 ##### 模型论
 
-* [模型论 Model Theory (Wilfrid Hodges)](m/model-theory.md)
+* [模型论 Model Theory (Wilfrid Hodges、H. Dugald Macpherson)](m/model-theory.md)
 * [一阶模型论 First-order Model Theory (Wilfrid Hodges、Thomas Scanlon)](m/modeltheory-fo.md)
 
 ##### 证明论与反推数学

@@ -187,3 +187,19 @@ cron `0 1,9,17 * * *`（北京 09:00／17:00／次日 01:00）；抓 contents.ht
 
 ### 验收
 `check catalog-network --gate` 五门全绿；`check summary／mulu／catalog／fidelity --gate`（2,420 件）绿；`check en-integrity` 两件绿；`check_all` 27 项仅余“判据登记表一致性”1 红——ST5 指并行会话在途的 `specs/060-six-axis-quality-gates/results/q1-cite-ledger.md` 未提交，非本线改动。黄金按 R4.3 录制纪律重录 9 例（catalog_drift／check_academic／check_academic_strict／check_catalog／check_fidelity／check_pairs／check_summary／fetch_all_dryrun／fetch_audit）；`sep golden --all` 28/31，余 3（logic／punct／register）为 073-C2 已登记项（`test_rust_parity` 显式 skip 注记），非本轮引入。附带修 Python `check_academic.collect_docs` 未剪 `target` 目录（`sep-core/target/doc` 的 cargo doc 产物误计 nonentry；Rust 侧本已剪枝）。issue #67 由下一班巡检四方向全等自动关闭。
+
+## 2026-12-21 issue #73 落地：接入 ibn-arabi-school（1876→1877）＋作者变更与账重冻
+
+### 目录（catalog 层）
+巡检漂移一件（contents.html 四方巡检＋B3.2 装配全等）：`ibn-arabi-school`（The School of Ibn ʿArabi，Fitzroy Morrissey、Ismail Lala，first published Dec 18 2026；1 文件 `index.html`，archive Winter 2026）。`fetch catalog` 落快照 `20261221T091620Z-contents.html`（main 1877／alias 653），`new_vs_baseline` added 1；`fetch entry` 一件（1 文件，缺件 0）；`catalog bundle --write` 恢复 `bundle` 正本并重投影（1,877）。
+作者变更 3 件：`model-theory`（+ H. Dugald Macpherson）、`william-champeaux`（Kevin Guilfoy → Irene Binini、Charles Girard）按上游词条页作者栏更新 SUMMARY／H1／mu-lu-s；`justice-bad-luck` 上游 contents.html 拼作 `Kasper Lippert-Rasmussn`（词条页与本地原 H1 均作 `Kasper Lippert-Rasmussen`，词条页 `citation_author` 亦作 `Lippert-Rasmussen, Kasper`），判为 contents 手误，中文显示侧保持 `Kasper Lippert-Rasmussen` 不改，登记于此备查（catalog.json 仍按快照原样承载以便 G5 装配等值）。
+
+### 标题与归类裁定（联网取证）
+- `ibn-arabi-school → 伊本·阿拉比学派`：中文伊斯兰哲学文献通行（中国社科院《世界宗教研究》论文与陕西师大讲座均作“伊本·阿拉比学派”）；沿用人名表既有 `Ibn ʿArabī → 伊本·阿拉比`。
+- mu-lu-s：`ibn-arabi-school` 入“伊斯兰哲学／后期／伊本·阿拉比与苏非”紧接主条 `ibn-arabi` 之后；`pseudo-scotus`（14 世纪匿名逻辑学家）入“中世纪哲学／经院哲学的逻辑与自然哲学／逻辑与语言”节末（同节为 14 世纪逻辑学家组）。
+
+### 账与门禁
+`summary-report` add 1 → `summary-add ibn-arabi-school --title-zh 伊本·阿拉比学派`（锚 after ibn-arabi；H1 桩＋`en/i/ibn-arabi-school.md` 转换＋baseline.zh_doc；en lint 绿）→ 复跑 add 0（mapped 1877）；`task create --kind retranslate` 再 `task backfill-fields --go` 回填 `scope_files=en/i/ibn-arabi-school.md`；新迁 `sep catalog build-mulu`（1887 链接行／fixed 3393／head 5／tail 2；对 12-20 账逐字节复现）；`rebuild --build`（exact 2523／残差池 194）；`snapshot --write`（main 1877／alias 653）；`convert summary --write`（en/SUMMARY.md）；`check gen-en-summary`（1877）。黄金重录 11 例（catalog_drift／check_academic／check_academic_strict／check_catalog／check_fidelity／check_math／check_pairs／check_summary／fetch_all_dryrun／fetch_audit／gen_en_summary）。
+
+### 验收
+`sep check catalog-network --gate` 五门全绿；`sep check --all` 28/28；`sep golden --all` 53/53；issue #73 由下一班巡检目录四方全等自动关闭。

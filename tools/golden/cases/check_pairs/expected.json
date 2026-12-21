@@ -2,7 +2,7 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "files": 2421,
+  "files": 2422,
   "issues": [
    {
     "path": "zh/1/18thGerman-preKant.md",
@@ -9375,6 +9375,18 @@
     "line": 0,
     "rule": "count-vs-source",
     "detail": "书目条数 zh 0 vs en 178（容差 2）"
+   },
+   {
+    "path": "zh/i/ibn-arabi-school.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "节标题数 zh 0 vs en 12（容差 2）"
+   },
+   {
+    "path": "zh/i/ibn-arabi-school.md",
+    "line": 0,
+    "rule": "count-vs-source",
+    "detail": "书目条数 zh 0 vs en 193（容差 2）"
    },
    {
     "path": "zh/i/ibn-arabi.md",

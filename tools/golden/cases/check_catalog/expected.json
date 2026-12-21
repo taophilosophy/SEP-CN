@@ -10,9 +10,9 @@
     "checks": [
      {
       "equal": true,
-      "sha_rebuilt": "2e89958595a08e1e74c36fdb287929a3b76de97dcbd02483623cc43a4b557d1e",
-      "sha_snapshot": "2e89958595a08e1e74c36fdb287929a3b76de97dcbd02483623cc43a4b557d1e",
-      "snapshot": "20261213T160734Z-contents.html",
+      "sha_rebuilt": "41607d992d8e201c4d89eedcfa97e86c56b7ea3379339469a71eb5cfa5537079",
+      "sha_snapshot": "41607d992d8e201c4d89eedcfa97e86c56b7ea3379339469a71eb5cfa5537079",
+      "snapshot": "20261221T091620Z-contents.html",
       "residual_used": 194,
       "tag": "latest",
       "ok": true
@@ -40,7 +40,7 @@
    {
     "gate": "G4",
     "ok": true,
-    "upstream": 1876,
+    "upstream": 1877,
     "unmapped": [],
     "unmapped_count": 0,
     "extra": [],
@@ -50,11 +50,11 @@
    {
     "gate": "G5",
     "ok": true,
-    "snapshot": "20261213T160734Z-contents.html",
-    "baseline_fetched_at": "2026-12-13 16:07:34 UTC",
-    "main_old": 1876,
-    "main_new": 1876,
-    "account": 1876,
+    "snapshot": "20261221T091620Z-contents.html",
+    "baseline_fetched_at": "2026-12-21 09:16:20 UTC",
+    "main_old": 1877,
+    "main_new": 1877,
+    "account": 1877,
     "main_added": [],
     "main_removed": [],
     "alias_added": [],

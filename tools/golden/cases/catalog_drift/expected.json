@@ -1,11 +1,11 @@
 {
- "exit_code": 1,
+ "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "generated_at": "2026-12-13T19:44:50Z",
+  "generated_at": "2026-12-21T11:52:04Z",
   "upstream": {
-   "items": 1876,
-   "alias_rows": 652,
+   "items": 1877,
+   "alias_rows": 653,
    "cluster_mothers": 187
   },
   "catalog": {
@@ -19,14 +19,12 @@
   "local": {
    "upstream_missing_in_summary": [],
    "summary_only_upstream": [],
-   "upstream_missing_in_mulu": [
-    "pseudo-scotus"
-   ],
+   "upstream_missing_in_mulu": [],
    "mulu_only_upstream": []
   },
   "suspended": [],
   "assembly": null,
-  "changed": true,
-  "snapshot": "20261213T160734Z-contents.html"
+  "changed": false,
+  "snapshot": "20261221T091620Z-contents.html"
  }
 }

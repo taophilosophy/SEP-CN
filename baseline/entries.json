@@ -66682,6 +66682,49 @@
       }
     },
     {
+      "slug": "ibn-arabi-school",
+      "fetched_at": "2026-12-21T09:28:56Z",
+      "source_url": "https://plato.stanford.edu/entries/ibn-arabi-school/",
+      "title": "The School of Ibn ʿArabi",
+      "authors": [
+        "Morrissey, Fitzroy",
+        "Lala, Ismail"
+      ],
+      "pubinfo": {
+        "first_published": "Dec 18, 2026",
+        "substantive_revision": null
+      },
+      "in_article_markers": true,
+      "zh_doc": "zh/i/ibn-arabi-school.md",
+      "archinfo": {
+        "latest_edition": "Winter 2026",
+        "latest_change_type": "first archived",
+        "pending_change_type": null,
+        "history": []
+      },
+      "archive_edition": "Winter 2026",
+      "files": [
+        {
+          "path": "html/ibn-arabi-school/index.html",
+          "sha256": "08df0ac62de42600b40ebde62306cb2025e67874e1e3fd62323d7c367728a34c",
+          "bytes": 190050,
+          "kind": "main"
+        }
+      ],
+      "missing": [],
+      "yuanwen": {
+        "md": "en/i/ibn-arabi-school.md",
+        "sha256": "e1301c7467e103020fe738a632b8e0ab4b389742a374d1a6d9cbec73b0f51e6d",
+        "source_sha256": "08df0ac62de42600b40ebde62306cb2025e67874e1e3fd62323d7c367728a34c",
+        "converted_at": "2026-12-21T09:31:58Z",
+        "cite_markers": 288,
+        "cite_defs": 193,
+        "supplements": [],
+        "images": [],
+        "notes": 0
+      }
+    },
+    {
       "slug": "ibn-bajja",
       "fetched_at": "2026-11-14T21:39:05Z",
       "source_url": "https://plato.stanford.edu/entries/ibn-bajja/",
@@ -155730,5 +155773,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-19T02:54:16Z"
+  "updated_at": "2026-12-21T09:31:58Z"
 }
