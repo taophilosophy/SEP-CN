@@ -82,6 +82,8 @@ pub enum CatalogCommand {
     },
     /// mu-lu-s 去重
     MuLuSDedupe,
+    /// mu-lu-s 归类账重建：从 zh/mu-lu-s.md 抽 rows＋骨架写 baseline/mulu-map.json
+    BuildMulu,
     /// 存量文件名 → slug 改名计划（dry-run JSON）
     MigratePlan,
 }
@@ -192,6 +194,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 crate::summary_sync::apply_rename(root, &slug, &new_slug, yes)
             }
             CatalogCommand::MuLuSDedupe => crate::summary_sync::mu_lu_s_dedupe(root),
+            CatalogCommand::BuildMulu => crate::summary_sync::build_mulu(root),
             CatalogCommand::MigratePlan => crate::summary_sync::migrate_plan(root),
         },
         Command::Specs { command } => match command {

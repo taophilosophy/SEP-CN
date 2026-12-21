@@ -451,8 +451,10 @@ fn gate(root: &Path) -> Envelope {
 
 pub fn run(root: &Path, gate_only: bool) -> Envelope {
     if !gate_only {
-        return Envelope::new("check.catalog-network", EXIT_INPUT_MISSING)
-            .with_errors(vec![Diagnostic::error("E_INPUT", "需 --gate（--build-mulu 尚未迁移）")]);
+        return Envelope::new("check.catalog-network", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_INPUT",
+            "需 --gate（建账走 sep catalog build-mulu）",
+        )]);
     }
     gate(root)
 }

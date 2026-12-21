@@ -15,6 +15,8 @@ static SLUG_PATH_RE: LazyLock<Regex> =
 static TITLE_WORD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[A-Za-z]+").unwrap());
 static NON_ALNUM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[^a-z0-9]+").unwrap());
 static LINK_TEXT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[([^\]]+)\]").unwrap());
+static MULU_ROW_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\*\s\[(.+)\]\(([^)]+)\)\s*$").unwrap());
+static MULU_GROUP_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\s*)\*\s\\\\\*(.+)$").unwrap());
 
 fn slug_file(slug: &str) -> String {
     SLUG_SAFE_RE.replace_all(slug, "_").to_string()
@@ -474,6 +476,86 @@ pub fn mu_lu_s_dedupe(root: &Path) -> crate::Envelope {
     }))
 }
 
+/// `build-mulu`：从 `zh/mu-lu-s.md` 现状抽归类账＋骨架写 `baseline/mulu-map.json`
+/// （建账动作，非判定；原 Python `check_catalog_network.py --build-mulu` 承接，specs/054 A6）。
+///
+/// 数据行＝链接行／组行，`order` 按出现序从 0 递增；其余行进 `skeleton.fixed_rows`
+/// （`[锚, 文本]`，锚＝下一条数据行的 `order`；锚 ≥ 数据行数入 `tail`）；锚 0 的骨架行
+/// 另冗余入 `head`（重放只走 `fixed_rows`，避免双插）。
+pub fn build_mulu(root: &Path) -> crate::Envelope {
+    let path = root.join("zh").join("mu-lu-s.md");
+    let text = match std::fs::read_to_string(&path) {
+        Ok(t) => t,
+        Err(err) => {
+            return crate::Envelope::new("catalog.build-mulu", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err.to_string())]);
+        }
+    };
+    let mut rows: Vec<Value> = Vec::new();
+    let mut skeleton: Vec<(i64, String)> = Vec::new();
+    let mut order: i64 = 0;
+    let mut links = 0usize;
+    let mut groups = 0usize;
+    for ln in text.split('\n') {
+        if let Some(c) = MULU_ROW_RE.captures(ln) {
+            let indent = c.get(1).map_or(0, |m| m.as_str().chars().count());
+            rows.push(json!({
+                "kind": "link",
+                "path": c.get(3).map_or("", |m| m.as_str()),
+                "text": c.get(2).map_or("", |m| m.as_str()),
+                "indent": indent,
+                "order": order,
+            }));
+            links += 1;
+            order += 1;
+        } else if let Some(c) = MULU_GROUP_RE.captures(ln) {
+            let indent = c.get(1).map_or(0, |m| m.as_str().chars().count());
+            rows.push(json!({
+                "kind": "group",
+                "text": c.get(2).map_or("", |m| m.as_str()),
+                "indent": indent,
+                "order": order,
+            }));
+            groups += 1;
+            order += 1;
+        } else {
+            skeleton.push((order, ln.to_string()));
+        }
+    }
+    let mut fixed: Vec<Value> = Vec::new();
+    let mut tail: Vec<Value> = Vec::new();
+    let mut head: Vec<Value> = Vec::new();
+    for (anchor, line) in skeleton {
+        if anchor >= order {
+            tail.push(json!(line));
+        } else {
+            if anchor == 0 {
+                head.push(json!(line));
+            }
+            fixed.push(json!([anchor, line]));
+        }
+    }
+    let data = json!({
+        "rows": rows.len(),
+        "links": links,
+        "groups": groups,
+        "fixed": fixed.len(),
+        "head": head.len(),
+        "tail": tail.len(),
+        "map": "baseline/mulu-map.json",
+    });
+    let doc = json!({
+        "source": "zh/mu-lu-s.md",
+        "rows": rows,
+        "skeleton": {"fixed_rows": fixed, "head": head, "tail": tail},
+    });
+    if let Err(err) = write_json_verified(&root.join("baseline").join("mulu-map.json"), &doc) {
+        return crate::Envelope::new("catalog.build-mulu", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
+    }
+    crate::Envelope::new("catalog.build-mulu", crate::EXIT_OK).with_data(data)
+}
+
 /// `apply-remove`：SUMMARY 行 + stub + baseline 清理（默认 dry-run）。
 pub fn apply_remove(root: &Path, slug: &str, yes: bool) -> crate::Envelope {
     let lines = summary_lines(root);
@@ -893,6 +975,42 @@ mod tests {
         let env = mu_lu_s_dedupe(&root);
         assert_eq!(env.data["duplicates_removed"], 0);
         fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn build_mulu_extracts_rows_skeleton_and_tail() {
+        let root = unique("mulubuild");
+        let text = "---\noutline: [1, 6]\n---\n# H\n\n* [Alpha](a/alpha.md)\n\n## S\n\n  * [Beta](b/beta.md)\ntail\n";
+        write(&root, "zh/mu-lu-s.md", text);
+        let env = build_mulu(&root);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["rows"], 2);
+        assert_eq!(env.data["links"], 2);
+        assert_eq!(env.data["head"], 5);
+        assert_eq!(env.data["tail"], 2);
+        let doc: Value =
+            serde_json::from_str(&fs::read_to_string(root.join("baseline/mulu-map.json")).unwrap()).unwrap();
+        assert_eq!(doc["source"], "zh/mu-lu-s.md");
+        let rows = doc["rows"].as_array().unwrap();
+        assert_eq!(rows[0]["kind"], "link");
+        assert_eq!(rows[0]["path"], "a/alpha.md");
+        assert_eq!(rows[0]["text"], "Alpha");
+        assert_eq!(rows[0]["indent"], 0);
+        assert_eq!(rows[0]["order"], 0);
+        assert_eq!(rows[1]["indent"], 2);
+        assert_eq!(rows[1]["order"], 1);
+        let fixed = doc["skeleton"]["fixed_rows"].as_array().unwrap();
+        assert_eq!(fixed.len(), 8);
+        assert_eq!(fixed[0], json!([0, "---"]));
+        assert_eq!(fixed[5], json!([1, ""]));
+        assert_eq!(fixed[6], json!([1, "## S"]));
+        assert_eq!(doc["skeleton"]["head"].as_array().unwrap().len(), 5);
+        assert_eq!(doc["skeleton"]["tail"], json!(["tail", ""]));
+        // 缺文件 → EXIT_INPUT_MISSING
+        let empty = unique("mulubuild-none");
+        assert_eq!(build_mulu(&empty).exit_code, crate::EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+        fs::remove_dir_all(&empty).ok();
     }
 
     #[test]

@@ -43,5 +43,5 @@ python tools/check_catalog_network.py --gate    # 四子门全绿退出 0；判�
 
 - **G1 装配等值**：rebuild_catalog --check（最新快照＋旧快照各一）；
 - **G2 en-SUMMARY 重放**：`gen_en_summary.py --check` 退出码直通；
-- **G3 mu-lu 重放**：baseline/mulu-map.json ⊕ SUMMARY.md → 重建 mu-lu-s.md 目录行，与现文件逐行全等（前言等非目录段按模板账冻结比对）；
+- **G3 mu-lu 重放**：baseline/mulu-map.json ⊕ SUMMARY.md → 重建 mu-lu-s.md 目录行，与现文件逐行全等（前言等非目录段按模板账冻结比对）；改 mu-lu-s 后以 `sep catalog build-mulu` 重抽归类账（原 `check_catalog_network.py --build-mulu`，2026-12-21 迁 Rust）；
 - **G4 目录↔SUMMARY 对账**：catalog.json 条目集 ↔ SUMMARY slug 行集双向差＝0（映射判定沿用 summary_sync report 规则：反向唯一命中才算成立，同题歧义转人工不计入）。
