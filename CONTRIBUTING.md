@@ -11,7 +11,7 @@
 
 任何任务开工前，先按 `rules/08-intent-first.md` 写方向声明：复述用户到底要什么、目标/非目标与验收判据；需求含糊先问不猜。
 
-1. **翻译 / 校对词条**：在 [PROGRESS.md](PROGRESS.md) 与 `tasks/` 领取任务 → `sep task create <slug> --kind retranslate`（前置：词条已建英文基线）→ 按六道状态机推进（一校→二校→三校→初审→复审→终审，禁止跳步）→ 每步留 `evidence` 凭证 → 完成即提交（中文一行信息）。
+1. **翻译 / 校对词条**：在 [PROGRESS.md](zh/PROGRESS.md) 与 `tasks/` 领取任务 → `sep task create <slug> --kind retranslate`（前置：词条已建英文基线）→ 按六道状态机推进（一校→二校→三校→初审→复审→终审，禁止跳步）→ 每步留 `evidence` 凭证 → 完成即提交（中文一行信息）。
 2. **新词条 / 新页面**：文件与路径由 ykla 统一创建；缺条目请开 issue。
 3. **术语**：先登记 `shu-yu-biao.md`（人名登记 `ren-ming-biao.md`）后使用（见 `rules/03-terminology.md`；ADR-0036 发布词汇表已并网删除）。
 4. **改结构 / 标题**：只改 `SUMMARY.md`，各文件 H1 由 CI 同步；分类目录 `mu-lu-s.md` 改动后跑 `sep check mulu`。
@@ -35,7 +35,7 @@ bun run serve          # 本地预览
 ## 历史说明
 
 * 早期条目由机器翻译（GPT-3.5，工具链与参数见 git 历史）生成，质量不达标。项目已裁定 **全量重译**：既有译文不作底稿或修改依据，一律以新抓取的英文源为唯一底稿（宪法 I、FR-013）。
-* 当前进度见 [PROGRESS.md](PROGRESS.md)（由 `sep progress` 自动生成）。
+* 当前进度见 [PROGRESS.md](zh/PROGRESS.md)（由 `sep progress` 自动生成）。
 
 ## 许可
 

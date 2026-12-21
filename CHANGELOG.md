@@ -102,6 +102,7 @@
 - 073 F1 证据与数据：`f1-disposition.tsv` 第 155 行 `c-ikhwan-al-safa-002` 修正为 `q/french`；`c-hermann-lotze-002` 改 `editorial`／`to_verify`，`c-brentano-001`／`c-henry-ghent-007` notes 标注非严格逐字；`baseline/citations/README.md` 计数同步（316 条、Q 75、B3 23 待核）。
 - 依赖升级（dependabot 合并：fancy-regex 0.21、sha1 0.11、sha2 0.11、ureq 3.6、roxmltree 0.21.3）导致的 Rust 内核编译断：`fancy_regex::Captures<'_, str>` 泛型化（render／inline／macros／harvest 传 `body.as_str()`），digest 0.11 摘要输出改 `hex_lower()` 辅助（`LowerHex` 不再实现）。
 - `specs/073-residual-consolidation/results/py-history-manifest.tsv` 随 078 复核 `audit.py` 改动刷新 `last_ref_date`（2026-12-08→2026-12-21），`python-zero` 门复绿。
+- 链接检查（issue #74，2026-12-21）：`.github/lychee.toml` `include_verbatim = false`（代码块示例 URL 不检）、`exclude_path` 增 `specs/*/results/` 与 `tools/golden/fixtures/`、两条实测死链（angelfire 上游 OIR／pdaniell.org）逐 URL 带理由 exclude；`CONTRIBUTING.md` `PROGRESS.md` 链接改 `zh/PROGRESS.md`；ADR 0048／0049／0063／0074 与 reference 两件的旧路径链接改指现行 `rules/05/*`、`rules/08-intent-first.md`、`rules/03-terminology.md`；`zh/guan-yu/bian-wei-hui.md` 三条人物主页更新为现行 URL；`specs/001` 日志占位链接改行内代码。
 
 ## [0.1.0] - 2026-12-01
 

@@ -4,7 +4,7 @@
 
 
 
-对 `qian-yan/ci-hui-biao.md` 词汇表的真实性与有效性做了全面复核：共修正 46 处，联网核查 24 项，并新增本地检查工具 `script/glossary_lint.py`。修正已随提交 d4f13ed4 入库；本报告记录方法、依据与遗留事项。配套文档见 [正反误用手册](zheng-fan-wu-yong-shou-ce.md) 与 [翻译工程方法](gong-cheng-fang-fa.md)。
+对 `qian-yan/ci-hui-biao.md` 词汇表的真实性与有效性做了全面复核：共修正 46 处，联网核查 24 项，并新增本地检查工具 `script/glossary_lint.py`。修正已随提交 d4f13ed4 入库；本报告记录方法、依据与遗留事项。配套文档见 [正反误用手册](../03-terminology.md) 与 [翻译工程方法](gong-cheng-fang-fa.md)。
 
 ## 结论摘要
 

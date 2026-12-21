@@ -85,18 +85,31 @@ skip_missing = false
 
 # Check links inside `<code>` and `<pre>` blocks as well as Markdown code
 # blocks.
-include_verbatim = true
+# 2026-12-21：置 false——行内代码与围栏块里是示例 URL（如 `http://…/a/abduction`、
+# `<https://…>`、`http://ip/.*`），不是可点击链接，检查只会报 URL 解析噪声。
+include_verbatim = false
 
 # Ignore case of paths when matching glob patterns.
 glob_ignore_case = false
 
 # Exclude URLs and mail addresses from checking (supports regex).
 # 2026-11-16 适配：删除上一位宿主（FreeBSD 书）遗留的 ftp.freebsd.org / http://ip/ 项。
-exclude = ['.*ip:.*', '.*localhost.*', '.*\$.*', '.*0\.0\.0\.0.*']
+# 2026-12-21 已知死链逐条豁免（带理由；实测不可达，正文保留原文）：
+#   * angelfire ActionTheory：上游 action 词条 Other Internet Resources 原样链接，镜像冻结不改；
+#   * pdaniell.org：SEP 旧搜索引擎开发者个人站域名已失效，about 页译文保留人名链接。
+exclude = [
+  '.*ip:.*',
+  '.*localhost.*',
+  '.*\$.*',
+  '.*0\.0\.0\.0.*',
+  '^https?://www\.angelfire\.com/ab3/freewill/ActionTheory\.html$',
+  '^https?://pdaniell\.org/?$',
+]
 
 # Exclude these filesystem paths from getting checked.
 # 只查站点内容与治理文档：原文镜像（yuanwen/，逐字符照录的英文侧）、抓取原始物（en/）、
-# 本地草稿（script/）、运行态（state/）、构建产物与测试夹具一律不进链接检查。
+# 本地草稿（script/）、运行态（state/）、历史运行结果（specs/*/results/，含旧 preview 件）、
+# 构建产物与测试夹具（tools/tests/fixtures/、tools/golden/fixtures/）一律不进链接检查。
 exclude_path = [
   "^en/",
   "^yuanwen/",
@@ -106,6 +119,8 @@ exclude_path = [
   "^\\.specify/",
   "^node_modules/",
   "^tools/tests/fixtures/",
+  "^tools/golden/fixtures/",
+  "^specs/.*/results/",
   "^\\.github/",
   "^SUMMARY\\.md$",
 ]
