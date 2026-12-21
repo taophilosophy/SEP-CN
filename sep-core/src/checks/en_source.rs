@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! html 源文档本体审计（064 T092；`tools/en_source_audit.py` 移植）。
 //! 页面真实性／typo 候选／死链与锚点／图片／公式／表格／结构；`--net` 活体检查
 //! 走 `net_guard::fetch_public`（逐跳公网护栏），缓存 `state/link_cache.json`。
@@ -362,10 +361,10 @@ fn check_links(
         }
         let (scope, target, frag) = classify(&href, slug);
         if scope == "fragment" {
-            if let Some(f) = frag {
-                if !ids.contains(&f) {
-                    hard.push(json!({"class": "anchor_missing", "msg": "页内锚点无目标", "href": href}));
-                }
+            if let Some(f) = frag
+                && !ids.contains(&f)
+            {
+                hard.push(json!({"class": "anchor_missing", "msg": "页内锚点无目标", "href": href}));
             }
             continue;
         }
@@ -377,16 +376,14 @@ fn check_links(
                 }
                 continue;
             }
-            if catalog.is_some() {
-                if slug2 != slug && !lower.contains(&slug2.to_lowercase()) {
-                    hard.push(json!({"class": "entry_link_bad", "msg": format!("站内词条链接不在目录: {href}（catalog 可能过期，先 fetch_catalog）")}));
-                }
+            if catalog.is_some() && slug2 != slug && !lower.contains(&slug2.to_lowercase()) {
+                hard.push(json!({"class": "entry_link_bad", "msg": format!("站内词条链接不在目录: {href}（catalog 可能过期，先 fetch_catalog）")}));
             }
             *entry_counts.entry(slug2).or_insert(0) += 1;
-        } else if scope == "external" {
-            if let Some(t) = target {
-                external.push(t);
-            }
+        } else if scope == "external"
+            && let Some(t) = target
+        {
+            external.push(t);
         }
     }
     counts.insert("entry_links".to_string(), entry_counts.values().sum());
@@ -403,14 +400,12 @@ fn check_images(root: &Path, raw: &str, slug: &str, hard: &mut Vec<Value>, warn:
         };
         let src = c.get(1).map(|x| x.as_str()).unwrap_or("");
         let (scope, target, _frag) = classify(src, slug);
-        if scope == "entry" {
-            if let Some(t) = target {
-                if !t.trim_end_matches('/').contains('/') {
-                    if !root.join("html").join(slug).join(&t).exists() {
-                        hard.push(json!({"class": "asset_missing", "msg": format!("图片不在包内: {src}")}));
-                    }
-                }
-            }
+        if scope == "entry"
+            && let Some(t) = target
+            && !t.trim_end_matches('/').contains('/')
+            && !root.join("html").join(slug).join(&t).exists()
+        {
+            hard.push(json!({"class": "asset_missing", "msg": format!("图片不在包内: {src}")}));
         }
         if !tag_s.contains("alt=") {
             warn.push(json!({"cls": "img_no_alt", "msg": "img 缺 alt", "src": src}));

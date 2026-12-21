@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! 反欧化语言质量预检（064 T090 依赖；`tools/check_prose.py` 移植）。
 //! 供 q3 语法审计复用；规则与阈值逐条照搬，只读。
 

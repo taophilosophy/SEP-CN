@@ -39,12 +39,17 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
         with:
           path: sep-cn
+          persist-credentials: false
 
       - name: 检出 gitbook-pdf-export 工具（只读使用，不回写）
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
         with:
           repository: FreeBSD-Ask/gitbook-pdf-export
+          # 供应链钉版：外部仓库代码在 CI 中执行（python mdconv.py），必须钉提交；
+          # 升级时先联网复核该提交内容与差异，再改此 SHA。
+          ref: eafd03835caa221f0e01f38d1b3b285bb5ecc15f
           path: pdf-generator
+          persist-credentials: false
 
       # ================= 环境配置部分 =================
       - name: 设置 Python 环境

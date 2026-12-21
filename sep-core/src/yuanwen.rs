@@ -84,7 +84,6 @@ impl RawBlock {
 }
 
 /// 裸排显示环境包 `$$`（ADR-0049 决策 6）：只包数学之外的裸环境。
-#[allow(dead_code)]
 pub fn wrap_naked_envs(s: &str) -> String {
     let mut out = String::with_capacity(s.len());
     let mut display = false;
@@ -162,7 +161,6 @@ pub fn protect_cross_block_math(region: &str) -> (String, Vec<(String, String)>)
     (out, stash)
 }
 
-#[allow(dead_code)]
 pub fn restore_cross_block_math(text: &str, stash: &[(String, String)]) -> String {
     let mut out = text.to_string();
     for (key, inner) in stash {
@@ -331,7 +329,17 @@ fn article_of(root: &std::path::Path, slug: &str) -> Result<String, String> {
 }
 
 /// 调试／对照入口：输出某词条的原始块序列（不写盘）。
+fn invalid_slug_envelope(command: &str, slug: &str) -> crate::Envelope {
+    crate::Envelope::new(command, crate::EXIT_INPUT_MISSING).with_errors(vec![crate::Diagnostic::error(
+        "E_SLUG",
+        format!("非法 slug: {slug:?}（仅 ASCII 字母数字、-、_，非空且不以 - 开头）"),
+    )])
+}
+
 pub fn blocks(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.blocks", slug);
+    }
     let article = match article_of(root, slug) {
         Ok(a) => a,
         Err(err) => {
@@ -345,6 +353,9 @@ pub fn blocks(root: &std::path::Path, slug: &str) -> crate::Envelope {
 
 /// 调试／对照入口：对某词条第 N 块执行行内转换。
 pub fn inline_block(root: &std::path::Path, slug: &str, index: usize) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.inline", slug);
+    }
     let article = match article_of(root, slug) {
         Ok(a) => a,
         Err(err) => {
@@ -369,6 +380,9 @@ pub fn inline_block(root: &std::path::Path, slug: &str, index: usize) -> crate::
 
 /// 调试／对照入口：对全部块执行行内转换。
 pub fn inline_all(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.inline-all", slug);
+    }
     let article = match article_of(root, slug) {
         Ok(a) => a,
         Err(err) => {
@@ -393,6 +407,9 @@ pub fn inline_all(root: &std::path::Path, slug: &str) -> crate::Envelope {
 
 /// 调试／对照入口：块渲染为 Markdown（不写盘）。
 pub fn render_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.render", slug);
+    }
     let article = match article_of(root, slug) {
         Ok(a) => a,
         Err(err) => {
@@ -409,6 +426,9 @@ pub fn render_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
 
 /// 调试／对照入口：notes.html → 脚注定义列表（不写盘）。
 pub fn notes_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.notes", slug);
+    }
     let path = root.join("html").join(slug).join("notes.html");
     let html = match std::fs::read_to_string(&path) {
         Ok(h) => h,
@@ -438,6 +458,9 @@ pub fn notes_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
 
 /// 调试／对照入口：正文引用建键与链接（不写盘）。
 pub fn citations_slug(root: &std::path::Path, slug: &str) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.citations", slug);
+    }
     let article = match article_of(root, slug) {
         Ok(a) => a,
         Err(err) => {
@@ -553,6 +576,9 @@ pub(crate) fn drop_duplicate_h1(md: &str) -> String {
 
 /// 完整词条转换（dry-run 默认；`write=true` 写 `en/<letter>/<slug>.md`）。
 pub fn entry_slug(root: &std::path::Path, slug: &str, write: bool, normalize_md: bool) -> crate::Envelope {
+    if !crate::slug::is_valid(slug) {
+        return invalid_slug_envelope("convert.entry", slug);
+    }
     let _local_scope = inline::enter_local_entries(root);
     let (article, stash) = match article_and_stash(root, slug) {
         Ok(v) => v,
@@ -1502,5 +1528,22 @@ mod tests {
         assert_eq!(env.data["matches"], true);
         assert_eq!(env.data["written"], false);
         std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn invalid_slug_rejected_before_path_use() {
+        for bad in ["../x", "a/b", "-lead", "", "a.b"] {
+            for env in [
+                entry_slug(std::path::Path::new("."), bad, true, false),
+                blocks(std::path::Path::new("."), bad),
+                inline_block(std::path::Path::new("."), bad, 0),
+                render_slug(std::path::Path::new("."), bad),
+                notes_slug(std::path::Path::new("."), bad),
+                citations_slug(std::path::Path::new("."), bad),
+            ] {
+                assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "slug {bad:?}");
+                assert_eq!(env.errors[0].code, "E_SLUG", "slug {bad:?}");
+            }
+        }
     }
 }

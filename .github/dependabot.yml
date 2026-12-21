@@ -11,3 +11,11 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 7
+
+  # Rust 依赖（根 Cargo.toml workspace ＋ sep-core/Cargo.toml，锁在根 Cargo.lock）。
+  - package-ecosystem: "cargo"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7

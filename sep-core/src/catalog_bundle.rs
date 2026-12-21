@@ -2,7 +2,6 @@
 //!
 //! `baseline/catalog.json` 的 `bundle` 为唯一正本；`baseline/bundles.json` 是由
 //! catalog 自动生成的只读投影，供消费与 diff。默认干跑（`--check`），`--write` 才写回。
-#![allow(clippy::collapsible_if)]
 
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde_json::{Map, Value, json};
@@ -62,6 +61,10 @@ fn bundle_from_json(v: &Value) -> Option<Bundle> {
 }
 
 pub fn run(root: &Path, write: bool, check: bool, slugs: &[String]) -> Envelope {
+    if let Some(bad) = slugs.iter().find(|s| !crate::slug::is_valid(s)) {
+        return Envelope::new("catalog.bundle", crate::EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("bundle", format!("非法 slug: {bad:?}"))]);
+    }
     let catalog_path = root.join("baseline/catalog.json");
     let raw = match std::fs::read_to_string(&catalog_path) {
         Ok(t) => t,
@@ -108,10 +111,16 @@ pub fn run(root: &Path, write: bool, check: bool, slugs: &[String]) -> Envelope 
         let Some(slug) = obj.get("slug").and_then(Value::as_str).map(str::to_string) else {
             continue;
         };
-        if let Some(f) = &filter {
-            if !f.contains(slug.as_str()) {
-                continue;
-            }
+        if !crate::slug::is_valid(&slug) {
+            return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "bundle",
+                format!("catalog.json 含非法 slug: {slug:?}"),
+            )]);
+        }
+        if let Some(f) = &filter
+            && !f.contains(slug.as_str())
+        {
+            continue;
         }
         let computed = match scan_package(root, &slug) {
             Ok(b) => b,

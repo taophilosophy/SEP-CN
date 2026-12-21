@@ -48,16 +48,10 @@ timeout = 30
 retry_wait_time = 3
 
 # Comma-separated list of accepted status codes for valid links.
-# Supported values are:
-#
-# accept = ["200..=204", "429"]
-# accept = "200..=204, 429"
-# accept = ["200", "429"]
-# accept = "200, 429"
-accept = ["200", "429", "403", "418", "402"]
-
-# Proceed for server connections considered insecure (invalid TLS).
-insecure = true
+# 2026-12-21 安全与质量复核：只接受 200 与 429（限流按暂时不可达重试报告）；
+# 403／418／402 不再计入成功（此前无依据放水）。已知站点若需豁免，
+# 用带理由的 exclude 逐条留痕，禁止全局放宽。
+accept = ["200", "429"]
 
 # Only test links with the given schemes (e.g. https).
 # Omit to check links with any other scheme.

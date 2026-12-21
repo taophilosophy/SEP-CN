@@ -12,7 +12,10 @@ use super::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope, wrong_domain};
 use crate::Command;
 
 #[derive(Debug, Subcommand)]
-#[allow(clippy::large_enum_variant)]
+#[allow(
+    clippy::large_enum_variant,
+    reason = "clap derive 子命令枚举：变体大小由 CLI 参数面决定，无法安全 Box 化"
+)]
 pub enum TaskCommand {
     /// 输出任务 JSON
     Show { slug: String },

@@ -1,0 +1,90 @@
+name: pins
+
+# 每周核对 `.github/` 里 action 钉版（40 位小写 hex）与注释所标的上游 tag 是否仍对应。
+#   * tag 类（`# vX`）：钉版必须等于 tag 指向的提交（注解标签会解包到 commit）；
+#   * branch 类（`# stable`）：只输出 note（Q5 C 滚动 stable 口径，更新非必需），不失败；
+#   * 本地 composite（`./`）与其它标签跳过。
+# 不进 PR 门禁；核对失败即红（结果看 Actions 运行）。
+
+on:
+  schedule:
+    - cron: "43 4 * * 1"   # 每周一 04:43 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pin-drift:
+    name: action 钉版↔上游 tag 核验
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: 核验 .github 的 uses 钉版
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          fail=0
+          checked=0
+          for f in .github/workflows/*.yml .github/actions/*/action.yml; do
+            [ -f "$f" ] || continue
+            while IFS= read -r line; do
+              trim=$(echo "$line" | sed -E 's/^[[:space:]]+//')
+              case "$trim" in
+                uses:*|"- uses:"*) ;;
+                *) continue ;;
+              esac
+              spec=${trim#*uses: }
+              spec=${spec%%#*}
+              spec=$(echo "$spec" | sed -E 's/^[[:space:]]+//; s/[[:space:]]+$//')
+              case "$spec" in
+                *@*) ;;
+                *) continue ;;
+              esac
+              case "$spec" in ./*) continue ;; esac
+              sha=${spec##*@}
+              name=${spec%@*}
+              label=$(echo "${line#*#}" | sed -E 's/^[[:space:]]+//; s/[^A-Za-z0-9._-].*$//; s/[[:space:]]+$//')
+              case "$sha" in
+                *[!0-9a-f]*) echo "FAIL $f: 钉版不是 40 位小写 hex：$spec"; fail=1; continue ;;
+              esac
+              if [ "${#sha}" -ne 40 ]; then
+                echo "FAIL $f: 钉版不是 40 位 SHA：$spec"; fail=1; continue
+              fi
+              owner=${name%%/*}; rest=${name#*/}; repo=${rest%%/*}
+              checked=$((checked + 1))
+              case "$label" in
+                v*)
+                  otype=$(gh api "repos/$owner/$repo/git/refs/tags/$label" --jq '.object.type' 2>/dev/null || true)
+                  osha=$(gh api "repos/$owner/$repo/git/refs/tags/$label" --jq '.object.sha' 2>/dev/null || true)
+                  if [ "$otype" = "tag" ]; then
+                    osha=$(gh api "repos/$owner/$repo/git/tags/$osha" --jq '.object.sha' 2>/dev/null || true)
+                  fi
+                  if [ "$osha" != "$sha" ]; then
+                    echo "FAIL $f: $name 钉 $sha，但 tag $label 指向 $osha"; fail=1
+                  else
+                    echo "ok   $name@$label"
+                  fi
+                  ;;
+                stable)
+                  osha=$(gh api "repos/$owner/$repo/git/refs/heads/stable" --jq '.object.sha' 2>/dev/null || true)
+                  if [ "$osha" = "$sha" ]; then
+                    echo "ok   $name@stable"
+                  else
+                    echo "note $f: $name 钉的是旧 stable 提交（当前 stable=$osha；Q5 C 滚动口径，更新非必需）"
+                  fi
+                  ;;
+                *)
+                  echo "note $f: $name@$sha 的标签 {$label} 不是 v* 或 stable，跳过"
+                  ;;
+              esac
+            done < "$f"
+          done
+          echo "checked=$checked fail=$fail"
+          exit "$fail"

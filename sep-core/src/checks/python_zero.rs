@@ -1,10 +1,11 @@
 //! 零 Python 防复发门（073-A3.8；ADR-0126 Python 面清零）。
 //!
-//! 三条判据：
+//! 四条判据：
 //! 1. `tools/**/*.py` 不得存在（Tier A＋B 已全迁 Rust）；
 //! 2. `specs/**/*.py` 必须 ⊆ 冻结清单 `specs/073-residual-consolidation/results/py-history-manifest.tsv`
 //!    （清单生成／校验已迁 Rust：`sep audit py-manifest`；历史脚本冻结、不迁 Rust、不进删除面）；
-//! 3. 活跃文档不得出现 Python 调用命令（`python … .py`／`python -m …`／`uv run … python`）。
+//! 3. 冻结清单内容必须与当前重算结果逐字节一致（防止改了冻结脚本不重生成清单）；
+//! 4. 活跃文档不得出现 Python 调用命令（`python … .py`／`python -m …`／`uv run … python`）。
 //!
 //! 白名单：`rules/adr/**`（ADR 历史豁免）、历史 results／results-full／execution-log、
 //! `specs/035-entry-pdf` PDF 链与 `.github/workflows/create-pdf.yml`（ADR-0107 §5）。判官只读。
@@ -185,13 +186,18 @@ pub fn run(root: &Path) -> Envelope {
                 .with_errors(vec![Diagnostic::error("E_DATA", err)]);
         }
     };
-    let code = if report.ok { EXIT_OK } else { EXIT_VIOLATION };
+    let manifest_error = crate::checks::py_manifest::verify_manifest(root).err();
+    let manifest_ok = manifest_error.is_none();
+    let ok = report.ok && manifest_ok;
+    let code = if ok { EXIT_OK } else { EXIT_VIOLATION };
     let mut env = Envelope::new("check.python-zero", code).with_data(json!({
         "tracked": report.tracked,
         "tools_py": report.tools_py,
         "specs_py": report.specs_py,
         "specs_py_outside_frozen": report.specs_py_outside_frozen,
         "manifest_paths": report.frozen,
+        "manifest_ok": manifest_ok,
+        "manifest_error": manifest_error,
         "active_ref_hits": report.active_ref_hits,
         "whitelist": [
             "rules/adr/**",
@@ -200,9 +206,9 @@ pub fn run(root: &Path) -> Envelope {
             "**/execution-log/**",
             ".github/workflows/create-pdf.yml",
         ],
-        "ok": report.ok,
+        "ok": ok,
     }));
-    if !report.ok {
+    if !ok {
         let mut details = Vec::new();
         if !report.tools_py.is_empty() {
             details.push(format!("tools 下仍有 Python {} 件", report.tools_py.len()));
@@ -215,6 +221,9 @@ pub fn run(root: &Path) -> Envelope {
         }
         if !report.active_ref_hits.is_empty() {
             details.push(format!("活跃文档仍有 Python 调用 {} 处", report.active_ref_hits.len()));
+        }
+        if let Some(err) = &manifest_error {
+            details.push(err.clone());
         }
         env = env.with_errors(vec![Diagnostic::error("E_PYTHON_ZERO", details.join("；"))]);
     }

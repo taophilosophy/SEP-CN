@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! 术语登记册门禁与生成侧（064 T091；`tools/check_terms.py` 全量移植）。
 //!
 //! 覆盖：两表解析与自洽（废弃链／重复／译法混 slug／缺日期／同键异译）、
@@ -88,7 +87,6 @@ pub(crate) struct Row {
     pub(crate) trans: String,
     pub(crate) first: String,
     pub(crate) basis: String,
-    #[allow(dead_code)]
     pub(crate) date: String,
     pub(crate) line: usize,
 }

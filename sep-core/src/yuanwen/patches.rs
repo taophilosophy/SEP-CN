@@ -3,9 +3,6 @@
 //! 目录正本 `baseline/en-patches/*.patch`；行锚定，命中数必须等于 expect，
 //! 失配即该件转换硬失败（ADR-0062/0063）。
 
-// 迁移期保留的判据函数，待 070-3 en-patches 命令接线后启用。
-#![allow(dead_code)]
-
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::{HashMap, HashSet};

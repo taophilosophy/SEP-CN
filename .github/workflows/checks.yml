@@ -5,8 +5,8 @@ permissions:
   contents: read
 
 # 门禁清单不抄在本文件里：plan 作业先构建 `sep`，再跑 `sep check --list-gates`
-# 把清单展开成矩阵作业（ADR-0061／ADR-0107）。已迁门的 run 是 `./sep ...`，
-# 未迁门暂留 Python；逐门迁移只改 `sep-core/src/checks/all.rs` 的 gates()。
+# 把清单展开成矩阵作业（ADR-0061／ADR-0107）。全部门禁的 run 是 `state/sep ...`，
+# 清单唯一事实源是 `sep-core/src/checks/all.rs` 的 gates()。
 on:
   push:
   workflow_dispatch:
@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
 
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal
@@ -72,6 +74,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
 
       - name: 下载 sep 二进制
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2

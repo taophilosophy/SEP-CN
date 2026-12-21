@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! q3 语法扫描器（064 T090；`tools/grammar_audit.py` 移植）。
 //! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.grammar.json`，`--gate` 校验处置。
 
@@ -253,25 +252,26 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
             let path = state_path(root, &slug);
             let old_text = axis::read_doc(&path);
             let mut old: BTreeMap<(String, usize, String), String> = BTreeMap::new();
-            if let Some(text) = old_text {
-                if let Ok(v) = serde_json::from_str::<Value>(&text) {
-                    for it in v.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
-                        let k = (
-                            it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
-                            it.get("line").and_then(|x| x.as_u64()).unwrap_or(0) as usize,
-                            it.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
-                        );
-                        let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("").to_string();
-                        old.insert(k, verdict);
-                    }
+            if let Some(text) = old_text
+                && let Ok(v) = serde_json::from_str::<Value>(&text)
+            {
+                for it in v.get("issues").and_then(|x| x.as_array()).into_iter().flatten() {
+                    let k = (
+                        it.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
+                        it.get("line").and_then(|x| x.as_u64()).unwrap_or(0) as usize,
+                        it.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
+                    );
+                    let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("").to_string();
+                    old.insert(k, verdict);
                 }
             }
             for it in &mut issues {
                 let k = (it.rule.to_string(), it.line, it.detail.clone());
-                if let Some(verdict) = old.get(&k) {
-                    if !verdict.is_empty() && verdict != "pending" {
-                        it.verdict = verdict.clone();
-                    }
+                if let Some(verdict) = old.get(&k)
+                    && !verdict.is_empty()
+                    && verdict != "pending"
+                {
+                    it.verdict = verdict.clone();
                 }
             }
             save(root, &slug, &issues);
@@ -308,10 +308,10 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     };
     let mut envelope =
         Envelope::new("audit.grammar", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
-    if let Some(out) = out {
-        if let Ok(text) = serde_json::to_string_pretty(&report) {
-            let _ = fs::write(root.join(out), text + "\n");
-        }
+    if let Some(out) = out
+        && let Ok(text) = serde_json::to_string_pretty(&report)
+    {
+        let _ = fs::write(root.join(out), text + "\n");
     }
     if exit != EXIT_OK {
         envelope = envelope.with_errors(vec![Diagnostic::error(

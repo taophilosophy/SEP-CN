@@ -404,23 +404,38 @@ fn render_queue_md(doc: &Value) -> String {
     l.join("\n")
 }
 
+/// `sep detect-updates` 的运行参数（具名结构，避免长参数列表）。
+pub struct RunArgs<'a> {
+    pub new_html: Option<&'a str>,
+    pub feed: Option<&'a str>,
+    pub months: i64,
+    pub archinfo: bool,
+    pub archinfo_max: usize,
+    pub only: Option<&'a [String]>,
+    pub out: Option<&'a str>,
+    pub md: Option<&'a str>,
+    pub verify_web: bool,
+    pub no_write: bool,
+    pub en_lint_gate: bool,
+    pub quiet: bool,
+}
+
 /// CLI 入口：`sep detect-updates ...`。
-#[allow(clippy::too_many_arguments)]
-pub fn run(
-    root: &Path,
-    new_html: Option<&str>,
-    feed: Option<&str>,
-    months: i64,
-    archinfo: bool,
-    archinfo_max: usize,
-    only: Option<&[String]>,
-    out: Option<&str>,
-    md: Option<&str>,
-    verify_web: bool,
-    no_write: bool,
-    en_lint_gate: bool,
-    quiet: bool,
-) -> Envelope {
+pub fn run(root: &Path, args: RunArgs<'_>) -> Envelope {
+    let RunArgs {
+        new_html,
+        feed,
+        months,
+        archinfo,
+        archinfo_max,
+        only,
+        out,
+        md,
+        verify_web,
+        no_write,
+        en_lint_gate,
+        quiet,
+    } = args;
     let mut sources = serde_json::Map::new();
     let text = match new_html {
         Some(p) => {

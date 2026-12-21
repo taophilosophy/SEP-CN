@@ -284,6 +284,10 @@ pub fn roundtrip(root: &Path, slugs: &[String], all: bool, selftest_flag: bool, 
     } else {
         slugs.to_vec()
     };
+    if let Some(bad) = list.iter().find(|s| !crate::slug::is_valid(s)) {
+        return Envelope::new("assemble.roundtrip", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_ASSEMBLE", format!("非法 slug: {bad:?}"))]);
+    }
     let done = AtomicUsize::new(0);
     let total = list.len();
     let entries: Vec<Value> = list
@@ -354,6 +358,10 @@ pub fn page(root: &Path, slugs: &[String], all: bool, build: bool, dry: bool, ou
     } else {
         slugs.to_vec()
     };
+    if let Some(bad) = list.iter().find(|s| !crate::slug::is_valid(s)) {
+        return Envelope::new("assemble.page", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_ASSEMBLE", format!("非法 slug: {bad:?}"))]);
+    }
     let entries: Vec<Value> = list
         .par_iter()
         .map(|slug| {

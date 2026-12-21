@@ -119,8 +119,6 @@ pub fn lib_of(std: &str) -> Option<&'static str> {
 }
 
 /// 缓存文件名推导（与 cnki_query.safe_key 同式：非字母数字折下划线）。
-/// 分类判定接线（`classify_row` 等）前暂未被调用，保留为 Python API 对应实现。
-#[allow(dead_code)]
 pub fn cache_filename(key: &str) -> String {
     CACHE_RE
         .replace_all(&key.trim().to_lowercase(), "_")

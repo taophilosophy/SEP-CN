@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! `sep check fidelity`：html→en 转换保真（064 T081；ADR-0063 不变量 I2/I3）。
 //!
 //! 默认档 I2-lite 只查基线钉（md/source sha256）；`--deep` 走 I3 字母多重集比对。
@@ -247,20 +246,20 @@ fn check_pins(slug: &str, relpath: &Path, baseline: &HashMap<String, Value>) -> 
     }
     let mut issues = Vec::new();
     let md_sha = yw.get("sha256").and_then(|v| v.as_str()).unwrap_or_default();
-    if relpath.exists() && !md_sha.is_empty() {
-        if let Some(got) = sha256_file(relpath) {
-            if got != md_sha {
-                issues.push(Issue {
-                    slug: slug.to_string(),
-                    rule: "md-hand-edited",
-                    detail: format!(
-                        "md sha256 {} ≠ 登记 {}（产物被手改或未重转即改字）",
-                        &got[..12.min(got.len())],
-                        &md_sha[..12.min(md_sha.len())]
-                    ),
-                });
-            }
-        }
+    if relpath.exists()
+        && !md_sha.is_empty()
+        && let Some(got) = sha256_file(relpath)
+        && got != md_sha
+    {
+        issues.push(Issue {
+            slug: slug.to_string(),
+            rule: "md-hand-edited",
+            detail: format!(
+                "md sha256 {} ≠ 登记 {}（产物被手改或未重转即改字）",
+                &got[..12.min(got.len())],
+                &md_sha[..12.min(md_sha.len())]
+            ),
+        });
     }
     issues
 }
@@ -670,20 +669,20 @@ fn check_supplement_pins(entry: &EntryRef, root: &Path, baseline: &HashMap<Strin
         .unwrap_or_default()
         .to_string();
     let src_path = entry.source_path(root);
-    if src_path.exists() && !src_sha.is_empty() {
-        if let Some(got) = sha256_file(&src_path) {
-            if got != src_sha {
-                issues.push(Issue {
-                    slug: entry.key.clone(),
-                    rule: "source-drift",
-                    detail: format!(
-                        "html {base}.html sha256 {} ≠ 登记 {}（源变未重转）",
-                        &got[..12.min(got.len())],
-                        &src_sha[..12.min(src_sha.len())]
-                    ),
-                });
-            }
-        }
+    if src_path.exists()
+        && !src_sha.is_empty()
+        && let Some(got) = sha256_file(&src_path)
+        && got != src_sha
+    {
+        issues.push(Issue {
+            slug: entry.key.clone(),
+            rule: "source-drift",
+            detail: format!(
+                "html {base}.html sha256 {} ≠ 登记 {}（源变未重转）",
+                &got[..12.min(got.len())],
+                &src_sha[..12.min(src_sha.len())]
+            ),
+        });
     }
     issues
 }
@@ -775,27 +774,26 @@ fn check_entry(
         check_pins(&entry.key, &entry.relpath, baseline)
     };
     // 主文源钉核对：html/<slug>/index.html（补充材料源钉见 check_supplement_pins）
-    if entry.base.is_none() {
-        if let Some(rec) = baseline.get(&entry.key) {
-            if let Some(yw) = rec.get("yuanwen") {
-                let src_sha = yw.get("source_sha256").and_then(|v| v.as_str()).unwrap_or_default();
-                let src_path = root.join("html").join(&entry.key).join("index.html");
-                if src_path.exists() && !src_sha.is_empty() {
-                    if let Some(got) = sha256_file(&src_path) {
-                        if got != src_sha {
-                            issues.push(Issue {
-                                slug: entry.key.clone(),
-                                rule: "source-drift",
-                                detail: format!(
-                                    "html index.html sha256 {} ≠ 登记 {}（源变未重转）",
-                                    &got[..12.min(got.len())],
-                                    &src_sha[..12.min(src_sha.len())]
-                                ),
-                            });
-                        }
-                    }
-                }
-            }
+    if entry.base.is_none()
+        && let Some(rec) = baseline.get(&entry.key)
+        && let Some(yw) = rec.get("yuanwen")
+    {
+        let src_sha = yw.get("source_sha256").and_then(|v| v.as_str()).unwrap_or_default();
+        let src_path = root.join("html").join(&entry.key).join("index.html");
+        if src_path.exists()
+            && !src_sha.is_empty()
+            && let Some(got) = sha256_file(&src_path)
+            && got != src_sha
+        {
+            issues.push(Issue {
+                slug: entry.key.clone(),
+                rule: "source-drift",
+                detail: format!(
+                    "html index.html sha256 {} ≠ 登记 {}（源变未重转）",
+                    &got[..12.min(got.len())],
+                    &src_sha[..12.min(src_sha.len())]
+                ),
+            });
         }
     }
     if !deep {

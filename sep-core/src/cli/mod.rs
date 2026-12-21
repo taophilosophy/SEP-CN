@@ -114,7 +114,6 @@ pub struct Cli {
 }
 
 #[derive(Debug, Subcommand)]
-#[allow(clippy::large_enum_variant)]
 pub enum Command {
     /// 判据检查（R3–R4 迁移）
     Check {

@@ -286,8 +286,8 @@
    "role": "record",
    "naming": "fixed",
    "lifecycle": "transient",
-   "retention": "生成物；随时可由 tools/progress.py 重生成",
-   "writer": "tools/progress.py",
+   "retention": "生成物；随时可由 `sep progress` 重生成",
+   "writer": "`sep progress`",
    "gate": [],
    "index": null,
    "tracked": true,
@@ -376,14 +376,14 @@
    "role": "derived",
    "naming": "slug",
    "lifecycle": "permanent",
-   "retention": "≡ convert(yuanwen ⊕ patches)；禁手改（I2/I3）",
-   "writer": "tools/yuanwen.py",
+   "retention": "≡ convert(html ⊕ patches)；禁手改（I2/I3）",
+   "writer": "`sep convert`（`sep convert entry --write`／`sep convert all --write`）",
    "gate": [
     "fidelity"
    ],
    "index": "en/SUMMARY-en.md",
    "tracked": true,
-   "desc": "英文原文转换镜像（与 yuanwen HTML 文字一致）"
+   "desc": "英文原文转换镜像（与 html HTML 文字一致）"
   },
   {
    "path": "zh/fang-fa-lun",
@@ -469,7 +469,7 @@
    "role": "tool",
    "naming": "fixed",
    "lifecycle": "transient",
-   "retention": "可随时清理（tools/clean.py）；不入库",
+   "retention": "可随时清理（`sep clean`）；不入库",
    "writer": "本地会话",
    "gate": [],
    "index": null,
@@ -511,7 +511,7 @@
    "naming": "slug",
    "lifecycle": "permanent",
    "retention": "steps 只追加；任务 JSON 永久保留",
-   "writer": "tools/task_ops.py",
+   "writer": "`sep task`（create／advance／clear／reopen 等）",
    "gate": [
     "check_academic"
    ],
@@ -844,7 +844,7 @@
    "naming": "slug",
    "lifecycle": "permanent",
    "retention": "事件只追加（P5）；不得删改既有事件",
-   "writer": "tools/journal_ops.py（推进）/ tools/journal_migrate.py（一次性迁移）",
+   "writer": "`sep task`（推进）／`sep fetch entry`（lock）／`sep journal migrate`（一次性迁移）",
    "gate": [],
    "index": "journal/README.md",
    "tracked": true,

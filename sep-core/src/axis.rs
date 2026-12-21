@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! 六轴共享底座（064 R7；ADR-0079）。逐项移植 `tools/axis_lib.py`：
 //! 保护域掩码（等字符数空白）、正文行/散句抽取、直引候选、语种判定、目标枚举。
 //!
@@ -388,10 +387,10 @@ pub fn lang_of(text: &str) -> &'static str {
         })
         .collect();
     scored.sort_by(|a, b| b.cmp(a));
-    if let Some((n, k)) = scored.first() {
-        if *n >= 2 {
-            return k;
-        }
+    if let Some((n, k)) = scored.first()
+        && *n >= 2
+    {
+        return k;
     }
     if ratio >= 0.45 {
         return "none";

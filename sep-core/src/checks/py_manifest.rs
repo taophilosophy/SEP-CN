@@ -396,6 +396,23 @@ fn resolve_out(root: &Path, out: Option<&str>) -> PathBuf {
     }
 }
 
+/// 校验已入库冻结清单与当前重算结果逐字节一致（供 `python-zero` 门内容防漂移复用）。
+pub(crate) fn verify_manifest(root: &Path) -> Result<(), String> {
+    let rows = build_rows(root)?;
+    let payload = render(&rows);
+    let path = root.join(MANIFEST_REL);
+    let current = fs::read(&path).map_err(|e| format!("读冻结清单失败 {}: {e}", path.display()))?;
+    if current == payload {
+        Ok(())
+    } else {
+        Err(format!(
+            "冻结清单与当前内容不一致（现有 {} 字节，重算 {} 字节）：运行 `sep audit py-manifest --write` 重生成",
+            current.len(),
+            payload.len()
+        ))
+    }
+}
+
 pub fn run(root: &Path, write: bool, out: Option<&str>) -> Envelope {
     let rows = match build_rows(root) {
         Ok(v) => v,
@@ -503,5 +520,48 @@ mod tests {
     fn escape_decoding_common_forms() {
         let src = "\"\"\"a\\tb\\u4e2d\\x41\"\"\"\n";
         assert_eq!(module_purpose(src.as_bytes()), "a b中A");
+    }
+
+    #[test]
+    fn verify_manifest_detects_drift_after_frozen_script_edit() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-py-manifest-{}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("specs/x/bin")).unwrap();
+        let script = root.join("specs/x/bin/a.py");
+        fs::write(&script, "pass\n").unwrap();
+        let git = |args: &[&str]| {
+            let out = Command::new("git").args(args).current_dir(&root).output().unwrap();
+            assert!(
+                out.status.success(),
+                "git {:?}: {}",
+                args,
+                String::from_utf8_lossy(&out.stderr)
+            );
+        };
+        git(&["init", "-q"]);
+        git(&["add", "."]);
+        git(&[
+            "-c",
+            "user.name=t",
+            "-c",
+            "user.email=t@example.invalid",
+            "-c",
+            "commit.gpgsign=false",
+            "commit",
+            "-q",
+            "-m",
+            "init",
+        ]);
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(verify_manifest(&root).is_ok());
+        fs::write(&script, "pass  # changed\n").unwrap();
+        let err = verify_manifest(&root).unwrap_err();
+        assert!(err.contains("冻结清单"), "{err}");
+        let _ = fs::remove_dir_all(&root);
     }
 }

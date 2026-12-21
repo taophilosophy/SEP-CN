@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::regex_creation_in_loops, clippy::too_many_arguments)]
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
@@ -231,10 +230,10 @@ fn check_heading_number(path: &str, text: &str, yw_text: Option<&str>, issues: &
     let yw = yw_text.map(headings_in).unwrap_or_default();
     let mut yw_h2 = Vec::new();
     for (lvl, title) in &yw {
-        if let Some(c) = RE_NUM_TOP.captures(title) {
-            if *lvl == 2 {
-                yw_h2.push(c[1].parse::<usize>().unwrap_or(0));
-            }
+        if let Some(c) = RE_NUM_TOP.captures(title)
+            && *lvl == 2
+        {
+            yw_h2.push(c[1].parse::<usize>().unwrap_or(0));
         }
     }
     let mut h2_num = Vec::new();
@@ -357,18 +356,18 @@ fn check_note_anchor(path: &str, text: &str, issues: &mut Vec<Issue>) {
             if let Some(num) = circled_index(c) {
                 body_nums.push(num);
                 let prev = t[..idx].trim_end().chars().last();
-                if let Some(p) = prev {
-                    if !ANCHOR_OK_PREV.contains(&p) {
-                        issues.push(Issue {
-                            path: path.into(),
-                            line: 0,
-                            rule: "note-anchor",
-                            detail: format!(
-                                "锚点 {c} 未紧贴句末标点（前一字符 `{p}`）：{}",
-                                t.chars().take(36).collect::<String>()
-                            ),
-                        });
-                    }
+                if let Some(p) = prev
+                    && !ANCHOR_OK_PREV.contains(&p)
+                {
+                    issues.push(Issue {
+                        path: path.into(),
+                        line: 0,
+                        rule: "note-anchor",
+                        detail: format!(
+                            "锚点 {c} 未紧贴句末标点（前一字符 `{p}`）：{}",
+                            t.chars().take(36).collect::<String>()
+                        ),
+                    });
                 }
             }
         }
@@ -579,18 +578,16 @@ fn check_brackets(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>
 
 fn check_pubinfo(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
     let s = line.trim();
-    if s.contains("首次发表于") || s.contains("First published") {
-        if !RE_PUBINFO.is_match(s) {
-            issues.push(Issue {
-                path: path.into(),
-                line: lineno,
-                rule: "pubinfo-form",
-                detail: format!(
-                    "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：{}",
-                    s.chars().take(44).collect::<String>()
-                ),
-            });
-        }
+    if (s.contains("首次发表于") || s.contains("First published")) && !RE_PUBINFO.is_match(s) {
+        issues.push(Issue {
+            path: path.into(),
+            line: lineno,
+            rule: "pubinfo-form",
+            detail: format!(
+                "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：{}",
+                s.chars().take(44).collect::<String>()
+            ),
+        });
     }
 }
 
@@ -706,18 +703,19 @@ fn check_authoryear(
         if hit {
             continue;
         }
-        if let Some(en_bib) = en_bib {
-            if !en_bib.is_empty() && bib_mentions(en_bib, surname, year) {
-                issues.push(Issue {
-                    path: path.into(),
-                    line: lineno,
-                    rule: "cite-authoryear",
-                    detail: format!(
-                        "文内引注（{surname} {year}）在 en 书目有对应条目而 zh 书目缺失：{}",
-                        t.trim().chars().take(40).collect::<String>()
-                    ),
-                });
-            }
+        if let Some(en_bib) = en_bib
+            && !en_bib.is_empty()
+            && bib_mentions(en_bib, surname, year)
+        {
+            issues.push(Issue {
+                path: path.into(),
+                line: lineno,
+                rule: "cite-authoryear",
+                detail: format!(
+                    "文内引注（{surname} {year}）在 en 书目有对应条目而 zh 书目缺失：{}",
+                    t.trim().chars().take(40).collect::<String>()
+                ),
+            });
         }
     }
 }
@@ -881,13 +879,12 @@ pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
                 if name.len() == 1
                     && name.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit())
                     && e.path().is_dir()
+                    && let Ok(files) = fs::read_dir(e.path())
                 {
-                    if let Ok(files) = fs::read_dir(e.path()) {
-                        for f in files.flatten() {
-                            let n = f.file_name().to_string_lossy().to_string();
-                            if n.ends_with(".md") {
-                                out.push(format!("zh/{name}/{n}"));
-                            }
+                    for f in files.flatten() {
+                        let n = f.file_name().to_string_lossy().to_string();
+                        if n.ends_with(".md") {
+                            out.push(format!("zh/{name}/{n}"));
                         }
                     }
                 }

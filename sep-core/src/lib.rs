@@ -39,6 +39,7 @@ mod qchain;
 mod rebuild_catalog;
 mod registry_azsort;
 mod replay_state;
+mod slug;
 mod specs_index;
 mod stage_of;
 mod summary_sync;

@@ -415,7 +415,7 @@ fn pristine_html(root: &Path, slug: &str, rec: &Value) -> Result<String, Value> 
     let Some(d) = divergence_for(root, &old_path, pin.as_deref()) else {
         return Err(json!({
             "slug": slug,
-            "error": "本地 en/ 副本与原始钉不符且未登记分歧：先 tools/divergence.py verify/register（ADR-0045）",
+            "error": "本地 en/ 副本与原始钉不符且未登记分歧：先 `sep check divergence`（verify/register，ADR-0045）",
         }));
     };
     let rel = old_path
@@ -536,6 +536,9 @@ fn compare_bundle(slug: &str, rec: &Value, bundle_dir: &Path) -> Vec<Value> {
 }
 
 fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Option<&Path>) -> (Value, i32) {
+    if !crate::slug::is_valid(slug) {
+        return (json!({"slug": slug, "error": format!("非法 slug: {slug:?}")}), 2);
+    }
     if let Some(dir) = bundle_dir
         && !dir.is_dir()
     {
@@ -557,7 +560,7 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
         .find(|r| r["slug"].as_str() == Some(slug))
     else {
         return (
-            json!({"slug": slug, "error": format!("词条不在 baseline，先 fetch_entry.py {slug}")}),
+            json!({"slug": slug, "error": format!("词条不在 baseline，先 `sep fetch entry {slug}`")}),
             2,
         );
     };
@@ -915,5 +918,14 @@ mod tests {
         assert_eq!(changes[0]["zh_line"], 3);
         assert_eq!(changes[0]["zh_section"], "3. Third Section");
         std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn compare_slug_rejects_invalid_slug_before_path_use() {
+        for bad in ["../x", "a/b", "-lead", ""] {
+            let (res, code) = compare_slug(Path::new("."), bad, None, None);
+            assert_eq!(code, 2, "slug {bad:?}");
+            assert!(res["error"].as_str().unwrap_or("").contains("非法 slug"), "{res}");
+        }
     }
 }

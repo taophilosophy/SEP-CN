@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! q2 逻辑一致性扫描器（064 T093；`tools/logic_audit.py` 移植）。
 //! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.logic.jsonl`。
 
@@ -388,10 +387,10 @@ pub fn run(
     } else {
         EXIT_OK
     };
-    if let Some(out) = out {
-        if let Ok(text) = serde_json::to_string_pretty(&report) {
-            let _ = fs::write(root.join(out), text + "\n");
-        }
+    if let Some(out) = out
+        && let Ok(text) = serde_json::to_string_pretty(&report)
+    {
+        let _ = fs::write(root.join(out), text + "\n");
     }
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);

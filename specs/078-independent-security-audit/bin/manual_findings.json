@@ -1,47 +1,14 @@
 {
-  "_note": "人工深审发现（静态规则表达不了的语义判断）。由 audit.py 合并进 findings.json，字段与规则发现同构；line 为 1 基。",
+  "_note": "人工深审发现（静态规则表达不了的语义判断）。由 audit.py 合并进 findings.json，字段与规则发现同构；line 为 1 基。2026-12-21 复核：已移除随源码修复／删除而失效的 MANUAL-CI-UNPINNED-BUNX、MANUAL-FETCH-HTTP-SCHEME（Rust http.rs 已改 https-only）、MANUAL-GOLDEN-CMD-FROM-JSON（Rust 黄金回放改为进程内）。",
   "findings": [
-    {
-      "rule_id": "MANUAL-CI-UNPINNED-BUNX",
-      "cwe": "CWE-1357",
-      "severity": "low",
-      "file": ".github/workflows/format.yml",
-      "line": 71,
-      "snippet": "xargs -r -d '\\n' bunx markdownlint-cli2 --config .markdownlint-cli2.jsonc < \"$RUNNER_TEMP/lint-files.txt\"",
-      "rationale": "PR 触发的 lint 作业用未钉版本的 bunx 现取现跑 markdownlint-cli2；同文件其他调用已钉 @0.24.2。该作业只读（contents: read）且 continue-on-error，影响面限于 runner，但供应链上仍应统一钉版。",
-      "disposition": "CONFIRMED_DEFECT",
-      "layer": "M"
-    },
     {
       "rule_id": "MANUAL-CI-UNTRUSTED-ARGS",
       "cwe": "CWE-78",
       "severity": "low",
       "file": ".github/workflows/sonar.yml",
-      "line": 39,
-      "snippet": "${{ ... format('-Dsonar.pullrequest.branch={0}', github.head_ref) ... }}",
-      "rationale": "把不可信的 PR 分支名传入第三方 Action 的 args。该 Action 已钉 v8.5.1（2026-11-23 提交），其 v6 起以 JavaScript + string-argv + @actions/exec 传参，GHSA-5xq9（<6.0.0）与 GHSA-f79p（<5.3.1）均已修复；当前版本不受影响。保留为监控项：升级时须复核该修复不回退。",
-      "disposition": "ACCEPTED_RISK",
-      "layer": "M"
-    },
-    {
-      "rule_id": "MANUAL-FETCH-HTTP-SCHEME",
-      "cwe": "CWE-319",
-      "severity": "low",
-      "file": "tools/fetch.py",
-      "line": 29,
-      "snippet": "ALLOWED_SCHEMES = (\"http\", \"https\")",
-      "rationale": "抓取白名单允许明文 http。主机已固定为 plato.stanford.edu，但明文首跳可被中间人注入上游 HTML，污染 en/ 与译文底稿。上游支持 https；建议收窄为 https-only（测试夹具另走显式参数）。",
-      "disposition": "CONFIRMED_DEFECT",
-      "layer": "M"
-    },
-    {
-      "rule_id": "MANUAL-GOLDEN-CMD-FROM-JSON",
-      "cwe": "CWE-78",
-      "severity": "low",
-      "file": "tools/golden/run_golden.py",
-      "line": 82,
-      "snippet": "proc = subprocess.run(_command(meta[\"command\"]), cwd=str(ROOT), env=env, ...)",
-      "rationale": "黄金回放器执行 case meta.json 里的 command 数组。用例与命令均随仓库受审，且该器不在 CI 工作流中调用；属本地回归工具，攻击面等于改仓库代码。按本地威胁模型接受；若将来接入 CI，须先加命令白名单。",
+      "line": 44,
+      "snippet": "${{ ... format('-Dsonar.pullrequest.branch={0}', env.PR_BRANCH) ... }}",
+      "rationale": "PR 分支名经 step env 中转后传入钉版 SonarSource/sonarqube-scan-action v8.5.1 的 args；v6 起该 Action 以 JavaScript + string-argv + @actions/exec 传参，GHSA-5xq9（<6.0.0）与 GHSA-f79p（<5.3.1）均已修复，且 Git ref 规则限制分支名不含空格与元字符。保留为监控项：升级时须复核修复不回退。",
       "disposition": "ACCEPTED_RISK",
       "layer": "M"
     },

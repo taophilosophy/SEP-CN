@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! 抓取传输层（064 R5；`tools/fetch.py` 移植）：URL 白名单、重定向复核、
 //! 退避重试、逐请求留痕、显式失败。禁静默跳过（宪法 V）。
 
@@ -15,6 +14,9 @@ pub const BASE: &str = "https://plato.stanford.edu";
 pub const UA: &str =
     "SEP-CN-translation-pipeline/0.1 (GitBook community project; contact via github.com/taophilosophy/SEP-CN)";
 pub const BACKOFF_S: u64 = 1;
+/// 响应体上限（显式设置；ureq `BodyWithConfig` 不设则无上限）。
+/// 上游 SEP 单页 HTML 远小于此值；超限显式失败并写 http-log，避免内存耗尽。
+pub const MAX_BODY_BYTES: u64 = 64 * 1024 * 1024;
 
 const ALLOWED_HOSTS: [&str; 2] = ["plato.stanford.edu", "www.plato.stanford.edu"];
 
@@ -49,14 +51,14 @@ fn validate_url(url: &str) -> Result<(), FetchError> {
         return Err(FetchError {
             url: url.to_string(),
             status: None,
-            detail: "URL 不在抓取白名单（仅 http/https + plato.stanford.edu）".to_string(),
+            detail: "URL 不在抓取白名单（仅 https + plato.stanford.edu）".to_string(),
         });
     };
-    if scheme != "http" && scheme != "https" {
+    if scheme != "https" {
         return Err(FetchError {
             url: url.to_string(),
             status: None,
-            detail: "URL 不在抓取白名单（仅 http/https + plato.stanford.edu）".to_string(),
+            detail: "URL 不在抓取白名单（仅 https + plato.stanford.edu）".to_string(),
         });
     }
     let authority = rest.split('/').next().unwrap_or("");
@@ -76,37 +78,74 @@ fn validate_url(url: &str) -> Result<(), FetchError> {
         return Err(FetchError {
             url: url.to_string(),
             status: None,
-            detail: "URL 不在抓取白名单（仅 http/https + plato.stanford.edu）".to_string(),
+            detail: "URL 不在抓取白名单（仅 https + plato.stanford.edu）".to_string(),
         });
     }
-    let expected = if scheme == "https" { "443" } else { "80" };
-    if let Some(p) = port {
-        if p != expected {
-            return Err(FetchError {
-                url: url.to_string(),
-                status: None,
-                detail: "URL 端口或用户信息不在抓取白名单".to_string(),
-            });
-        }
+    if let Some(p) = port
+        && p != "443"
+    {
+        return Err(FetchError {
+            url: url.to_string(),
+            status: None,
+            detail: "URL 端口或用户信息不在抓取白名单".to_string(),
+        });
     }
     Ok(())
 }
 
+/// RFC 3986 路径点段归一（仅用于相对重定向解析，保留尾斜杠）。
+fn normalize_path(path: &str) -> String {
+    let trailing = path.ends_with('/') || path.ends_with("/.") || path.ends_with("/..");
+    let mut out: Vec<&str> = Vec::new();
+    for seg in path.split('/') {
+        match seg {
+            "" | "." => {}
+            ".." => {
+                out.pop();
+            }
+            s => out.push(s),
+        }
+    }
+    let mut res = String::from("/");
+    res.push_str(&out.join("/"));
+    if trailing && !res.ends_with('/') {
+        res.push('/');
+    }
+    res
+}
+
 pub(crate) fn resolve_redirect(base: &str, loc: &str) -> String {
-    if loc.starts_with("http://") || loc.starts_with("https://") {
+    // 带 scheme 的绝对 URI 原样返回：http/https 由调用方白名单校验，其它 scheme
+    // （file:/ftp: 等）也原样交给 validate_url／validate_public_url 显式拒绝。
+    if loc.contains("://") {
         return loc.to_string();
     }
     let (scheme, rest) = base.split_once("://").unwrap_or(("https", base));
-    let authority = rest.split('/').next().unwrap_or("");
     if let Some(proto_rel) = loc.strip_prefix("//") {
         return format!("{scheme}://{proto_rel}");
     }
-    if loc.starts_with('/') {
-        return format!("{scheme}://{authority}{loc}");
+    let (authority, path_and_query) = match rest.find('/') {
+        Some(i) => (&rest[..i], &rest[i..]),
+        None => (rest, "/"),
+    };
+    if loc.is_empty() {
+        return format!("{scheme}://{authority}{path_and_query}");
     }
-    let path = rest.split('?').next().unwrap_or(rest);
-    let base_dir = &path[..path.rfind('/').map(|i| i + 1).unwrap_or(0)];
-    format!("{scheme}://{authority}{base_dir}{loc}")
+    let base_path = path_and_query.split('?').next().unwrap_or(path_and_query);
+    if loc.starts_with('?') {
+        return format!("{scheme}://{authority}{base_path}{loc}");
+    }
+    let (loc_path, loc_tail) = match loc.find(['?', '#']) {
+        Some(i) => (&loc[..i], &loc[i..]),
+        None => (loc, ""),
+    };
+    let merged = if loc_path.starts_with('/') {
+        loc_path.to_string()
+    } else {
+        let dir_end = base_path.rfind('/').map_or(0, |i| i + 1);
+        format!("{}{}", &base_path[..dir_end], loc_path)
+    };
+    format!("{scheme}://{authority}{}{loc_tail}", normalize_path(&merged))
 }
 
 fn log_record(root: &Path, record: &serde_json::Value) {
@@ -146,34 +185,46 @@ pub fn get(root: &Path, url: &str, dest: Option<&Path>, retries: usize) -> Resul
             match resp {
                 Ok(mut r) => {
                     let status = r.status().as_u16();
-                    if (300..400).contains(&status) {
-                        if let Some(loc) = r
+                    if (300..400).contains(&status)
+                        && let Some(loc) = r
                             .headers()
                             .get("location")
                             .and_then(|v| v.to_str().ok())
                             .map(|s| s.to_string())
-                        {
-                            if redirects >= 10 {
-                                return Err(FetchError {
-                                    url: url.to_string(),
-                                    status: Some(status),
-                                    detail: "重定向过多".to_string(),
-                                });
-                            }
-                            let next = resolve_redirect(&current, &loc);
-                            if let Err(e) = validate_url(&next) {
-                                log_record(
-                                    root,
-                                    &json!({"at": utc_now_iso(), "url": next, "status": null, "bytes": 0, "attempt": attempt, "error": format!("url_rejected: {e}")}),
-                                );
-                                return Err(e);
-                            }
-                            redirects += 1;
-                            current = next;
-                            continue;
+                    {
+                        if redirects >= 10 {
+                            return Err(FetchError {
+                                url: url.to_string(),
+                                status: Some(status),
+                                detail: "重定向过多".to_string(),
+                            });
                         }
+                        let next = resolve_redirect(&current, &loc);
+                        if let Err(e) = validate_url(&next) {
+                            log_record(
+                                root,
+                                &json!({"at": utc_now_iso(), "url": next, "status": null, "bytes": 0, "attempt": attempt, "error": format!("url_rejected: {e}")}),
+                            );
+                            return Err(e);
+                        }
+                        redirects += 1;
+                        current = next;
+                        continue;
                     }
-                    let body = r.body_mut().read_to_vec().unwrap_or_default();
+                    let body = match r.body_mut().with_config().limit(MAX_BODY_BYTES).read_to_vec() {
+                        Ok(b) => b,
+                        Err(err) => {
+                            log_record(
+                                root,
+                                &json!({"at": utc_now_iso(), "url": current, "status": status, "bytes": 0, "attempt": attempt, "error": format!("body_read_failed: {err}")}),
+                            );
+                            return Err(FetchError {
+                                url: url.to_string(),
+                                status: Some(status),
+                                detail: format!("读取响应体失败（或超过 {MAX_BODY_BYTES} 字节上限）: {err}"),
+                            });
+                        }
+                    };
                     break (status, body, current.clone());
                 }
                 Err(err) => {
@@ -249,9 +300,8 @@ mod tests {
     fn allows_sep_hosts() {
         for url in [
             "https://plato.stanford.edu/entries/abduction/",
-            "http://www.plato.stanford.edu/contents.html",
+            "https://www.plato.stanford.edu/contents.html",
             "https://plato.stanford.edu:443/contents.html",
-            "http://plato.stanford.edu:80/contents.html",
         ] {
             assert!(validate_url(url).is_ok(), "{url}");
         }
@@ -261,6 +311,8 @@ mod tests {
     fn rejects_other_schemes_and_hosts() {
         for url in [
             "file:///etc/passwd",
+            "http://plato.stanford.edu/entries/abduction/",
+            "http://www.plato.stanford.edu/contents.html",
             "http://127.0.0.1/x",
             "https://evil.example/x",
             "ftp://plato.stanford.edu/x",
@@ -273,10 +325,46 @@ mod tests {
     fn rejects_nonstandard_port_and_userinfo() {
         for url in [
             "https://plato.stanford.edu:8443/x",
-            "http://plato.stanford.edu:443/x",
+            "https://plato.stanford.edu:80/x",
             "https://user:pass@plato.stanford.edu/x",
         ] {
             assert!(validate_url(url).is_err(), "{url}");
         }
+    }
+
+    #[test]
+    fn resolves_redirects_rfc3986() {
+        let base = "https://plato.stanford.edu/entries/abduction/notes.html?x=1";
+        assert_eq!(
+            resolve_redirect(base, "https://plato.stanford.edu/entries/b/"),
+            "https://plato.stanford.edu/entries/b/"
+        );
+        assert_eq!(resolve_redirect(base, "file:///etc/passwd"), "file:///etc/passwd");
+        assert_eq!(
+            resolve_redirect(base, "//plato.stanford.edu/entries/c/"),
+            "https://plato.stanford.edu/entries/c/"
+        );
+        assert_eq!(
+            resolve_redirect(base, "/contents.html"),
+            "https://plato.stanford.edu/contents.html"
+        );
+        assert_eq!(
+            resolve_redirect(base, "?y=2"),
+            "https://plato.stanford.edu/entries/abduction/notes.html?y=2"
+        );
+        assert_eq!(
+            resolve_redirect(base, "../b/index.html#frag"),
+            "https://plato.stanford.edu/entries/b/index.html#frag"
+        );
+        assert_eq!(
+            resolve_redirect(base, "./same.html"),
+            "https://plato.stanford.edu/entries/abduction/same.html"
+        );
+        assert_eq!(
+            resolve_redirect(base, ""),
+            "https://plato.stanford.edu/entries/abduction/notes.html?x=1"
+        );
+        assert_eq!(normalize_path("/a/b/../c/./d/"), "/a/c/d/");
+        assert_eq!(normalize_path("/../../x"), "/x");
     }
 }

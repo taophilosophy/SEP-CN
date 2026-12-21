@@ -27,7 +27,10 @@ use clap::Subcommand;
 use crate::Envelope;
 
 #[derive(Debug, Subcommand)]
-#[allow(clippy::large_enum_variant)]
+#[allow(
+    clippy::large_enum_variant,
+    reason = "clap derive 子命令枚举：变体大小由 CLI 参数面决定，无法安全 Box 化"
+)]
 pub enum TermbaseCommand {
     /// 一次性把两 MD 抽取为 TBX（跑完封存；日常编辑走 add/set/render）
     Extract {

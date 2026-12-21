@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! q1–q6 六轴链编排（064 T093）。
 //!
 //! `sep audit --axis q3` 单轴；`--axis q1,q2,q3,q4,q5,q6` 或 `--axis all` 全链。

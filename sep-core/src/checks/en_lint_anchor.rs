@@ -11,7 +11,6 @@
 //!
 //! 只读：不写盘。路径段先过字符白名单，拼出的路径必在 `root` 内（无分隔符、无 `..`、
 //! 无盘符）；校验不过、上游件缺失或不可读一律 `Unverified`／`false`，不 panic、不猜。
-#![allow(dead_code)] // 073-A2.3b：接入 en_lint 之前仅测试使用，接入后删除此行
 
 use std::path::Path;
 

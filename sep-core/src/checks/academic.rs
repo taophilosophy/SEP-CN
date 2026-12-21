@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! `sep check academic`：学术规范门禁（064 T083；specs/003、rules/07）。
 //!
 //! 逐项移植 `tools/check_academic.py`：文档级（pubinfo／参考文献节／脚注配对／译注／
@@ -388,12 +387,12 @@ fn check_doc(
                 .collect();
             if note_lines.is_empty() {
                 warns.push(format!("[biblio-note-missing] {rel}:{start} “参考文献”节缺“照录”说明"));
-            } else if !note_lines.iter().any(|line| line.contains("中国文献")) {
-                if !note_lines.iter().any(|line| line.contains("已转为脚注引用")) {
-                    warns.push(format!(
-                        "[biblio-note-outdated] {rel}:{start} 节首说明为 ADR-0011 前旧措辞，应含“中国文献译为中文”"
-                    ));
-                }
+            } else if !note_lines.iter().any(|line| line.contains("中国文献"))
+                && !note_lines.iter().any(|line| line.contains("已转为脚注引用"))
+            {
+                warns.push(format!(
+                    "[biblio-note-outdated] {rel}:{start} 节首说明为 ADR-0011 前旧措辞，应含“中国文献译为中文”"
+                ));
             }
             let mut zh_rows = 0usize;
             for line in &in_sec {
@@ -572,10 +571,11 @@ fn check_footnotes(
             ));
             continue;
         }
-        if let Some((b0, b1)) = biblio_span {
-            if *lineno >= b0 && b1.is_none_or(|s| *lineno < s) {
-                continue;
-            }
+        if let Some((b0, b1)) = biblio_span
+            && *lineno >= b0
+            && b1.is_none_or(|s| *lineno < s)
+        {
+            continue;
         }
         if YEAR_RE.is_match(dline) || ND_RE.is_match(key) || OLD_YEAR_RE.is_match(dline) {
             continue;

@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! SEP HTML 结构解析（064 R5；`tools/parser.py` 移植）。
 //! 词条块解析（正文/版本元数据/图表/脚注/补充材料/图片）、archinfo、contents.html 目录。
 
@@ -297,10 +296,10 @@ impl BlockParser {
             if tag == "div" {
                 cur.div_depth += 1;
             } else if tag == "a" {
-                if let Some(id) = attr("id") {
-                    if cur.anchor.is_none() {
-                        cur.anchor = Some(id);
-                    }
+                if let Some(id) = attr("id")
+                    && cur.anchor.is_none()
+                {
+                    cur.anchor = Some(id);
                 }
             } else if tag == "img" {
                 cur.parts.push(" ".to_string());
@@ -332,11 +331,9 @@ impl BlockParser {
             } else if cls.contains("figure") {
                 self.in_figure = true;
             }
-        } else if tag == "span" {
-            if attr("class").unwrap_or_default().contains("figlabel") {
-                self.in_figlabel = true;
-                self.figlabel_parts.clear();
-            }
+        } else if tag == "span" && attr("class").unwrap_or_default().contains("figlabel") {
+            self.in_figlabel = true;
+            self.figlabel_parts.clear();
         }
         if tag == "img" && self_closing && self.in_figure {
             self.blocks.push(json!({
@@ -492,7 +489,6 @@ pub fn parse_entry(html_text: &str) -> Value {
     })
 }
 
-#[allow(dead_code)]
 pub fn parse_archinfo(html_text: &str) -> Value {
     let stripped = Regex::new(r"<[^>]+>").unwrap().replace_all(html_text, " ").to_string();
     let text = WS_RE.replace_all(&stripped, " ").to_string();
@@ -584,38 +580,40 @@ impl CatalogParser {
                 doc_order: self.doc_seq - 1,
             });
         } else if tag == "a" {
-            if let Some(fr) = self.stack.last_mut() {
-                if !fr.frozen {
-                    fr.saw_a = true;
-                    if fr.slug.is_none() {
-                        let href = attrs
-                            .iter()
-                            .find(|(k, _)| k == "href")
-                            .map(|(_, v)| v.clone())
-                            .unwrap_or_default();
-                        if let Some(c) = ENTRY_HREF_RE.captures(&href) {
-                            fr.slug = Some(c[1].to_string());
+            if let Some(fr) = self.stack.last_mut()
+                && !fr.frozen
+            {
+                fr.saw_a = true;
+                if fr.slug.is_none() {
+                    let href = attrs
+                        .iter()
+                        .find(|(k, _)| k == "href")
+                        .map(|(_, v)| v.clone())
+                        .unwrap_or_default();
+                    if let Some(c) = ENTRY_HREF_RE.captures(&href) {
+                        let slug = c[1].to_string();
+                        if crate::slug::is_valid(&slug) {
+                            fr.slug = Some(slug);
                             fr.in_a = true;
                         }
                     }
                 }
             }
-        } else if tag == "strong" {
-            if let Some(fr) = self.stack.last_mut() {
-                if fr.in_a {
-                    fr.in_strong = true;
-                }
-            }
+        } else if tag == "strong"
+            && let Some(fr) = self.stack.last_mut()
+            && fr.in_a
+        {
+            fr.in_strong = true;
         }
     }
 
     fn end(&mut self, tag: &str) {
         if tag == "a" {
-            if let Some(fr) = self.stack.last_mut() {
-                if fr.in_a {
-                    fr.in_a = false;
-                    fr.in_strong = false;
-                }
+            if let Some(fr) = self.stack.last_mut()
+                && fr.in_a
+            {
+                fr.in_a = false;
+                fr.in_strong = false;
             }
         } else if tag == "strong" {
             if let Some(fr) = self.stack.last_mut() {
@@ -623,10 +621,10 @@ impl CatalogParser {
             }
         } else if tag == "ul" {
             self.depth = self.depth.saturating_sub(1);
-        } else if tag == "li" {
-            if let Some(fr) = self.stack.pop() {
-                self.finish(fr);
-            }
+        } else if tag == "li"
+            && let Some(fr) = self.stack.pop()
+        {
+            self.finish(fr);
         }
     }
 

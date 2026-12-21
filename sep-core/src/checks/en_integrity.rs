@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! html/ 镜像逐词条完整性深度复核（064 T092；`tools/en_integrity.py` 移植）。
 //! 页面真实性、引用闭包（含跨词条入站）、补丁命中、目录结构一致性、游离件。
 
@@ -174,10 +173,11 @@ fn inbound_map(root: &Path, slugs: &[String]) -> HashMap<String, HashSet<String>
             let body = COMMENT_RE.replace_all(&text, "").to_string();
             for c in REF_RE.captures_iter(&body) {
                 let src = c.get(1).map(|x| x.as_str()).unwrap_or("");
-                if let Some(("entry", slug2, fname)) = resolve_ref(src, slug) {
-                    if slug2 != *slug && !fname.is_empty() {
-                        m.entry(slug2).or_default().insert(fname);
-                    }
+                if let Some(("entry", slug2, fname)) = resolve_ref(src, slug)
+                    && slug2 != *slug
+                    && !fname.is_empty()
+                {
+                    m.entry(slug2).or_default().insert(fname);
                 }
             }
         }

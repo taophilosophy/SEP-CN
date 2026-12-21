@@ -614,7 +614,6 @@ fn missing(p: &Path) -> Envelope {
     )])
 }
 
-#[allow(clippy::too_many_arguments)]
 pub fn run(
     root: &Path,
     registry: Option<&str>,

@@ -5,8 +5,8 @@ permissions:
   contents: read
   issues: write
 
-# 范围由 .github/lychee.toml 的 exclude_path 单点决定（原文 en/、镜像 yuanwen/、
-# 草稿 script/、构建产物、测试夹具除外），本文件不再重复路径清单。
+# 范围由 .github/lychee.toml 的 exclude_path 单点决定（冻结原文 html/、英文镜像 en/、
+# 旧镜像名 yuanwen/、草稿 script/、构建产物、测试夹具除外），本文件不再重复路径清单。
 on:
   repository_dispatch:
   workflow_dispatch:
@@ -19,6 +19,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
 
       - name: Link Checker
         id: lychee

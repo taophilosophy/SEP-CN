@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! 全量抓取驱动（064 T070/T071；`tools/fetch_all.py` 移植）。
 //! tokio multi-thread 编排 + spawn_blocking（ureq 阻塞客户端）；A=16／B=64 路。
 

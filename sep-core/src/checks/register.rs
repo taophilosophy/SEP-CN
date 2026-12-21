@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! q4 语域扫描器（064 T093；`tools/register_audit.py` 移植）。
 //! 语义判断归人审，机检只产候选；`--init` 写 `state/axis/<slug>.register.json`。
 
@@ -181,18 +180,16 @@ fn merge(root: &Path, slug: &str, fresh: &mut Value) {
     }
     if let Some(arr) = fresh.get_mut("sections").and_then(|x| x.as_array_mut()) {
         for s in arr {
-            if let Some(name) = s.get("section").and_then(|x| x.as_str()) {
-                if let Some(prev) = old_sections.get(name) {
-                    if prev
-                        .get("register")
-                        .and_then(|x| x.as_str())
-                        .is_some_and(|v| !v.is_empty())
-                    {
-                        s["register"] = prev.get("register").cloned().unwrap_or_default();
-                        s["verdict"] = prev.get("verdict").cloned().unwrap_or(json!("pending"));
-                        s["note"] = prev.get("note").cloned().unwrap_or(json!(""));
-                    }
-                }
+            if let Some(name) = s.get("section").and_then(|x| x.as_str())
+                && let Some(prev) = old_sections.get(name)
+                && prev
+                    .get("register")
+                    .and_then(|x| x.as_str())
+                    .is_some_and(|v| !v.is_empty())
+            {
+                s["register"] = prev.get("register").cloned().unwrap_or_default();
+                s["verdict"] = prev.get("verdict").cloned().unwrap_or(json!("pending"));
+                s["note"] = prev.get("note").cloned().unwrap_or(json!(""));
             }
         }
     }
@@ -325,10 +322,10 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     } else {
         EXIT_OK
     };
-    if let Some(out) = out {
-        if let Ok(text) = serde_json::to_string_pretty(&report) {
-            let _ = fs::write(root.join(out), text + "\n");
-        }
+    if let Some(out) = out
+        && let Ok(text) = serde_json::to_string_pretty(&report)
+    {
+        let _ = fs::write(root.join(out), text + "\n");
     }
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);

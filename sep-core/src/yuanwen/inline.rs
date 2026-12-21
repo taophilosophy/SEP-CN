@@ -574,7 +574,7 @@ fn local_entry_link(slug: &str) -> String {
 }
 
 fn valid_entry_slug(slug: &str) -> bool {
-    !slug.is_empty() && slug.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
+    crate::slug::is_valid(slug)
 }
 
 fn normalize_entry_slug(slug: &str) -> String {

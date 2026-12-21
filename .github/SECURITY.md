@@ -4,8 +4,9 @@
 
 本仓库是《斯坦福哲学百科全书》（SEP）词条简体中文翻译与工具链仓库，不发布可执行服务或库。安全维护覆盖：
 
-- `tools/`、`specs/*/bin/` 下的脚本；
+- `sep-core/` 的 Rust 内核与 CLI；
 - `.github/workflows/` 中的 GitHub Actions；
+- 历史冻结的 `specs/*/bin/` 脚本（不再作为活跃入口运行）；
 - 抓取、转换与校对流程中的凭据处理。
 
 翻译正文与 `baseline/` 数据不属于可执行面，但数据泄露、供应链或 Actions 权限问题仍按本策略报告。
@@ -52,6 +53,7 @@
 
 ## 供应链
 
-- GitHub Actions 的第三方 action 一律固定到提交 SHA（标签仅作注释），官方 action 按最小必要权限配置。
-- CodeQL 采用 advanced setup（`.github/workflows/codeql.yml`）：`python`／`javascript-typescript`／`actions` 三语言，`security-extended` 查询套件，push、PR 与每周一 02:23 UTC 扫描；默认设置已停用。
+- GitHub Actions 的第三方 action 一律固定到提交 SHA（标签仅作注释），官方 action 按最小必要权限配置；`.github/workflows/pins.yml` 每周核验钉版与上游 tag；`actions/checkout` 全部 `persist-credentials: false`。
+- CodeQL 采用 advanced setup（`.github/workflows/codeql.yml`）：`actions`／`javascript-typescript`，检测到 `*.rs` 时自动追加 `rust`（`build-mode: none`）；Python 面已于 2026-12-17 清零（ADR-0126）；`security-extended` 查询套件，push、PR 与每周一 02:23 UTC 扫描；默认设置已停用。2026-12-21 将 `codeql-action` 钉版由 v4.39.6 升到 v4.39.7（修复 GHSA-r4rr-x8p7-qv2x）。
+- **2026-12-21 复核**：CodeQL 告警 `#877`（`py/clear-text-storage-sensitive-data`，`specs/078-independent-security-audit/bin/audit.py`）经核查为误报——审计器只写 `_redact` 脱敏后的片段，已在安全扫描界面标 false positive 并留说明；复核后开启告警为 0。
 - 发现可疑提交、依赖或工作流权限变更，请按“报告漏洞”一节私密报告。

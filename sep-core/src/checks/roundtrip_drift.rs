@@ -63,7 +63,6 @@ fn sorted_set_diff(a: &HashMap<String, Option<bool>>, b: &HashMap<String, Option
 }
 
 /// 执行对比；`json_out`／`md_out` 可选写盘。
-#[allow(clippy::too_many_arguments)]
 pub fn run(
     fresh: &str,
     baseline: &str,
@@ -250,7 +249,7 @@ pub fn run(
     if i2_failed {
         md.push("### ② I2 红灯".into());
         md.push(String::new());
-        md.push("`check_yuanwen_fidelity --gate` 非 0——md 与 convert(en) 不一致；先跑 `python tools/check_yuanwen_fidelity.py` 看逐件明细。".into());
+        md.push("`sep check fidelity --gate` 非 0——`en/` 镜像与 convert(html) 不一致；先跑 `sep check fidelity --deep` 看逐件明细。".into());
         md.push(String::new());
     }
     if !newly_failing.is_empty() {
@@ -320,7 +319,7 @@ pub fn run(
             md.push(String::new());
         }
     }
-    md.push("**落地方向**：③ 新残差 → 人审定四出口（勘误／补丁／转换器／例外登记）；④ 转好 → 重跑 `python specs/053-en-template-audit/bin/reassemble.py --all --out specs/053-en-template-audit/results/assembly-scan-all.json` 并提交基线；⑥ 转差 → 重跑 `page_assemble.py --all --build` 复核池面，人审缺口族；⑦ 转好 → 重跑 B3.2 判定并提交 page-scan-all 基线；① → 走 update 任务（specs/001）；② → 查 yuanwen 是否被手改。".into());
+    md.push("**落地方向**：③ 新残差 → 人审定四出口（勘误／补丁／转换器／例外登记）；④ 转好 → 重跑 `sep assemble roundtrip --all --out specs/053-en-template-audit/results/assembly-scan-all.json` 并提交基线；⑥ 转差 → 重跑 `sep assemble page --all --build` 复核池面，人审缺口族；⑦ 转好 → 重跑 B3.2 判定并提交 page-scan-all 基线；① → 走 update 任务（specs/001）；② → 查 `en/` 镜像是否被手改。".into());
     let md_text = format!("{}\n", md.join("\n"));
     if let Some(p) = md_out {
         if let Some(parent) = Path::new(p).parent() {

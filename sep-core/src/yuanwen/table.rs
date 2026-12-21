@@ -320,7 +320,6 @@ fn special_table_html(inner: &str, slug: Option<&str>) -> Option<String> {
 }
 
 /// 表格 HTML → Markdown 管道表；caption 作斜体题注。
-#[allow(dead_code)] // render_blocks 接入前仅测试使用
 pub fn table_to_md(inner: &str, slug: Option<&str>) -> String {
     if special_tables_html()
         && let Some(html) = special_table_html(inner, slug)

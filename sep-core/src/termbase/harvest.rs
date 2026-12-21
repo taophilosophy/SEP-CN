@@ -4,7 +4,6 @@
 //! 非拉丁文字／罗马化外语重分类。`termhood_ok` 守卫沿用 `crate::term_hood`。
 //! 输入为 `en/` 全量（含点号次级页）；缓存按 `<letter>.<slug>[.<base>].json` 落盘。
 //! 默认只读（不写候选池）；`--write` 才写回。
-#![allow(clippy::collapsible_if)]
 
 use crate::term_hood::{NONASCII_LATIN_RE, WORD_RE, termhood_ok};
 use crate::termbase::fold::{norm_key, norm_key_quote};
@@ -357,10 +356,10 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
     // 候选池更新（语义同 Python：旧池是裁定账本，未被本轮触达的条目保留）。
     let mut known: HashMap<String, usize> = HashMap::new();
     for (i, c) in old_candidates.iter().enumerate() {
-        if let Some(en) = c.get("en").and_then(Value::as_str) {
-            if !en.contains('/') {
-                known.insert(norm_key(en), i);
-            }
+        if let Some(en) = c.get("en").and_then(Value::as_str)
+            && !en.contains('/')
+        {
+            known.insert(norm_key(en), i);
         }
     }
     let mut updated = old_candidates.clone();
@@ -522,10 +521,10 @@ fn walk(root: &Path, dir: &Path, letter: Option<&str>, out: &mut Vec<(String, Pa
         if top == "assets" || top == "ASSETS" || rel == "SUMMARY.md" {
             continue;
         }
-        if let Some(l) = letter {
-            if !top.eq_ignore_ascii_case(l) {
-                continue;
-            }
+        if let Some(l) = letter
+            && !top.eq_ignore_ascii_case(l)
+        {
+            continue;
         }
         out.push((rel, p));
     }
@@ -600,16 +599,15 @@ fn load_registered_keys(root: &Path) -> HashSet<String> {
         }
     }
     let pool_path = root.join(POOL_REL);
-    if let Ok(text) = std::fs::read_to_string(pool_path) {
-        if let Ok(v) = serde_json::from_str::<Value>(&text) {
-            if let Some(cands) = v.get("candidates").and_then(Value::as_array) {
-                for c in cands {
-                    if let Some(en) = c.get("en").and_then(Value::as_str) {
-                        for part in SLASH_RE.split(en) {
-                            if !part.trim().is_empty() {
-                                keys.insert(norm_key_quote(part));
-                            }
-                        }
+    if let Ok(text) = std::fs::read_to_string(pool_path)
+        && let Ok(v) = serde_json::from_str::<Value>(&text)
+        && let Some(cands) = v.get("candidates").and_then(Value::as_array)
+    {
+        for c in cands {
+            if let Some(en) = c.get("en").and_then(Value::as_str) {
+                for part in SLASH_RE.split(en) {
+                    if !part.trim().is_empty() {
+                        keys.insert(norm_key_quote(part));
                     }
                 }
             }

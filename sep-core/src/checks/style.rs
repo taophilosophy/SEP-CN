@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! `sep check style`：体例检查（064 T082；宪法 VI / FR-015）。
 //!
 //! 逐行移植 `tools/check_style.py`。17 处 lookaround 按 T080 处置表保留原式，
@@ -228,20 +227,18 @@ fn mask_start_quote(seg: &str) -> String {
         if chars.get(i) == Some(&'A') {
             continue;
         }
-        if chars.get(i) == Some(&'\u{2018}') {
-            if let Some(close) = seg
+        if chars.get(i) == Some(&'\u{2018}')
+            && let Some(close) = seg
                 .chars()
                 .enumerate()
                 .skip(i + 1)
                 .find(|(_, c)| *c == '\u{2019}')
                 .map(|(k, _)| k)
-            {
-                if chars.get(close) != Some(&'A') {
-                    chars[i] = 'A';
-                    chars[close] = 'A';
-                    continue;
-                }
-            }
+            && chars.get(close) != Some(&'A')
+        {
+            chars[i] = 'A';
+            chars[close] = 'A';
+            continue;
         }
         chars[i] = 'A';
     }
@@ -443,45 +440,47 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
                 None
             };
             let after = seg[end..].chars().next();
-            if let Some(b) = before {
-                if !" \t".contains(b) && !"（“‘【《—…，。、；：？！）】》”’".contains(b) {
-                    let s0 = seg[..start]
-                        .chars()
-                        .rev()
-                        .take(8)
-                        .collect::<Vec<_>>()
-                        .into_iter()
-                        .rev()
-                        .collect::<String>();
-                    issues.push(Issue {
-                        path: path.to_string(),
-                        line: lineno,
-                        rule: "bold-spacing",
-                        detail: format!(
-                            "** 前缺空格: …{}",
-                            format!("{s0}{}", &seg[start..end]).chars().take(30).collect::<String>()
-                        ),
-                    });
-                }
+            if let Some(b) = before
+                && !" \t".contains(b)
+                && !"（“‘【《—…，。、；：？！）】》”’".contains(b)
+            {
+                let s0 = seg[..start]
+                    .chars()
+                    .rev()
+                    .take(8)
+                    .collect::<Vec<_>>()
+                    .into_iter()
+                    .rev()
+                    .collect::<String>();
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "bold-spacing",
+                    detail: format!(
+                        "** 前缺空格: …{}",
+                        format!("{s0}{}", &seg[start..end]).chars().take(30).collect::<String>()
+                    ),
+                });
             }
-            if let Some(a) = after {
-                if !" \t".contains(a) && !AFTER_PUNCT.contains(a) {
-                    let tail: String = seg[start..].chars().take(seg[start..end].chars().count() + 8).collect();
-                    let last30: String = tail
-                        .chars()
-                        .rev()
-                        .take(30)
-                        .collect::<Vec<_>>()
-                        .into_iter()
-                        .rev()
-                        .collect();
-                    issues.push(Issue {
-                        path: path.to_string(),
-                        line: lineno,
-                        rule: "bold-spacing",
-                        detail: format!("** 后缺空格: {last30}…"),
-                    });
-                }
+            if let Some(a) = after
+                && !" \t".contains(a)
+                && !AFTER_PUNCT.contains(a)
+            {
+                let tail: String = seg[start..].chars().take(seg[start..end].chars().count() + 8).collect();
+                let last30: String = tail
+                    .chars()
+                    .rev()
+                    .take(30)
+                    .collect::<Vec<_>>()
+                    .into_iter()
+                    .rev()
+                    .collect();
+                issues.push(Issue {
+                    path: path.to_string(),
+                    line: lineno,
+                    rule: "bold-spacing",
+                    detail: format!("** 后缺空格: {last30}…"),
+                });
             }
         }
         // cjk-spacing

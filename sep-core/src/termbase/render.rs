@@ -3,8 +3,6 @@
 //! 模板 `baseline/termbase/{terms,persons}.tpl.md` 冻结静态骨架，
 //! 数据行位置以 `@@ROW:<id>@@` 标记，按记录 id 回填。render 不读其它数据来源。
 
-#![allow(clippy::result_large_err)]
-
 use std::fs;
 use std::path::{Path, PathBuf};
 
@@ -40,6 +38,10 @@ fn tpl_path(root: &Path, kind: Kind) -> PathBuf {
     root.join("baseline/termbase").join(name)
 }
 
+#[allow(
+    clippy::result_large_err,
+    reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+)]
 fn resolve_kind(name: &str) -> Result<Kind, Envelope> {
     match name {
         "terms" => Ok(Kind::Terms),
@@ -151,6 +153,10 @@ pub fn render_text(kind: Kind, records: &[Record], template: &str) -> String {
     out
 }
 
+#[allow(
+    clippy::result_large_err,
+    reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+)]
 fn load(root: &Path, kind_name: &str) -> Result<(Kind, ParsedTbx), Envelope> {
     let kind = resolve_kind(kind_name)?;
     let path = root.join("baseline/termbase").join(kind.file_name());

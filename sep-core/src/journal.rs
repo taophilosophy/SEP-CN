@@ -1,8 +1,7 @@
 //! journal 事件原语（自 `tools/journal_lib.py` 迁移，ADR-0068 W3）。
 //!
-//! 职责单一：事件读写与 step→event 映射；状态机逻辑仍在 task_ops（后续迁移）。
+//! 职责单一：事件读写与 step→event 映射；状态机逻辑由 `task` 模块承担。
 //! 只追加写入，写后读回校验。
-#![allow(dead_code)] // 原语库：append/step_to_event 待 task_ops 迁移接入
 
 use serde_json::{Value, json};
 use std::collections::HashMap;

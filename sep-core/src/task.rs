@@ -100,14 +100,9 @@ impl Ctx {
         self.root.join(rel)
     }
 
-    /// 任务 slug 的字符白名单：ASCII 字母数字、`-`、`_`，非空且不以 `-` 开头（现有
-    /// slug 的实测字符集如此）。拒绝 `/`、`.`、空白与控制字符——防止经 slug 拼
-    /// `tasks/<letter>/<slug>.json` 时越出 `tasks/`。
+    /// 任务 slug 的字符白名单：统一由 [`crate::slug::is_valid`] 单点定义。
     fn is_safe_slug(slug: &str) -> bool {
-        if slug.is_empty() || slug.starts_with('-') {
-            return false;
-        }
-        slug.chars().all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
+        crate::slug::is_valid(slug)
     }
 
     /// `tasks/<首字符>/<slug>.json`（与 task_ops._os_path 同构）。
@@ -1425,7 +1420,6 @@ pub fn backfill_fields(root: &Path, go: bool, drop_legacy: bool) -> TaskResult<V
 }
 
 /// 建账（1.3.1）。kind 仅 retranslate（ADR-0068 W5）。
-#[allow(clippy::too_many_arguments)]
 pub fn create(
     ctx: &Ctx,
     slug: &str,

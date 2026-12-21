@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! 词条包抓取与台账（064 T072/T074；`tools/fetch_entry.py` 移植）。
 //! 双账语义（ADR-0045）：上游与钉一致不写盘不动账；未搬运分歧拒抓。
 
@@ -169,10 +168,10 @@ fn journal_lock(
     let existing = fs::read_to_string(&path).unwrap_or_default();
     let mut max_seq = 0u64;
     for line in existing.lines() {
-        if let Ok(v) = serde_json::from_str::<Value>(line) {
-            if let Some(seq) = v.get("seq").and_then(|x| x.as_u64()) {
-                max_seq = max_seq.max(seq);
-            }
+        if let Ok(v) = serde_json::from_str::<Value>(line)
+            && let Some(seq) = v.get("seq").and_then(|x| x.as_u64())
+        {
+            max_seq = max_seq.max(seq);
         }
     }
     let event = json!({
@@ -223,12 +222,12 @@ pub struct Ctx {
 pub fn load_ctx(root: &Path) -> Ctx {
     let mut divergent = std::collections::HashSet::new();
     let path = root.join("baseline").join("en-errata").join("divergences.json");
-    if let Ok(t) = fs::read_to_string(path) {
-        if let Ok(v) = serde_json::from_str::<Value>(&t) {
-            for d in v.get("divergences").and_then(|x| x.as_array()).into_iter().flatten() {
-                if let Some(s) = d.get("slug").and_then(|x| x.as_str()) {
-                    divergent.insert(s.to_string());
-                }
+    if let Ok(t) = fs::read_to_string(path)
+        && let Ok(v) = serde_json::from_str::<Value>(&t)
+    {
+        for d in v.get("divergences").and_then(|x| x.as_array()).into_iter().flatten() {
+            if let Some(s) = d.get("slug").and_then(|x| x.as_str()) {
+                divergent.insert(s.to_string());
             }
         }
     }
@@ -362,6 +361,9 @@ pub fn fetch_one(
     force: bool,
     archive_edition: Option<&str>,
 ) -> Value {
+    if !crate::slug::is_valid(slug) {
+        return json!({"slug": slug, "error": format!("非法 slug: {slug:?}")});
+    }
     let base = entry_base(slug, archive_edition);
     let mut rec = json!({
         "slug": slug,
@@ -392,7 +394,7 @@ pub fn fetch_one(
     let new_main_sha = sha256_hex(&data);
     let index_same = old_main_sha.as_deref() == Some(new_main_sha.as_str());
     if old_main_sha.is_some() && !index_same && !force && ctx.divergent.contains(slug) {
-        return json!({"slug": slug, "error": "上游已变且该词条存在未搬运分歧（baseline/en-errata/divergences.json）：先 compare.py 差异裁定，divergence.py carry <path> --new <快照> 随迁，再重抓"});
+        return json!({"slug": slug, "error": "上游已变且该词条存在未搬运分歧（baseline/en-errata/divergences.json）：先 `sep compare` 差异裁定、`sep check divergence carry <path> --new <快照>` 随迁，再重抓"});
     }
     if force || !idx_path.exists() || !index_same {
         let _ = fs::write(&idx_path, &data);
@@ -775,6 +777,19 @@ mod tests {
             entry_base("pineal-gland", Some("spr2017")),
             "https://plato.stanford.edu/archives/spr2017/entries/pineal-gland/"
         );
+    }
+
+    #[test]
+    fn invalid_slug_is_rejected_before_any_disk_write() {
+        let root = std::env::temp_dir().join(format!("sep-fetch-slug-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        let state = Mutex::new(BaselineState::load(&root));
+        let ctx = load_ctx(&root);
+        let rec = fetch_one(&root, &state, &ctx, "../outside", false, None);
+        assert!(rec["error"].as_str().unwrap_or("").contains("非法 slug"), "{rec}");
+        assert!(!root.join("html").exists(), "非法 slug 不得建目录");
+        let _ = fs::remove_dir_all(&root);
     }
 
     #[test]

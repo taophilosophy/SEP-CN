@@ -24,7 +24,6 @@ fn strip_one_sublist_tag(s: &str) -> String {
 }
 
 /// `<ul>`／`<ol>` 内容 → Markdown 列表。
-#[allow(dead_code)] // render_blocks 接入前仅测试使用
 pub fn list_to_md(inner: &str, ordered: bool, slug: Option<&str>, indent: usize) -> String {
     let pad = " ".repeat(indent);
     let items: Vec<&str> = LI_SPLIT_RE.split(inner).skip(1).collect();

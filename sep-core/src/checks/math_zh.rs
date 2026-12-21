@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! 译文侧数学公式门禁（064 T091；`tools/check_math_zh.py` 移植）。
 //! C1–C10 十类；C1–C6/C8 为硬错误，--strict 加 C7/C9，C10 恒告警。
 

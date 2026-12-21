@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::too_many_arguments)]
 //! 抓取栈（064 R5）。离线解析（T072 黄金面）、dry-run 计数（T070）、
 //! 词条包抓取与台账（fetch/entry）、目录快照与漂移、全量并发驱动（fetch/all）。
 
@@ -264,12 +263,12 @@ fn render_drift_md(rep: &Value) -> String {
         ));
         l.push(String::new());
     }
-    if let Some(susp) = rep.get("suspended").and_then(|v| v.as_array()) {
-        if !susp.is_empty() {
-            let names: Vec<&str> = susp.iter().filter_map(|v| v.as_str()).collect();
-            l.push(format!("（已挂起不计：{}）", names.join("、")));
-            l.push(String::new());
-        }
+    if let Some(susp) = rep.get("suspended").and_then(|v| v.as_array())
+        && !susp.is_empty()
+    {
+        let names: Vec<&str> = susp.iter().filter_map(|v| v.as_str()).collect();
+        l.push(format!("（已挂起不计：{}）", names.join("、")));
+        l.push(String::new());
     }
     if let Some(a) = rep.get("assembly").and_then(|v| v.as_object()) {
         l.push("### 装配核验（B3.2）".to_string());
@@ -310,17 +309,15 @@ pub fn catalog_drift(
     let mut targets: Vec<String> = Vec::new();
     if let Some(f) = fetched {
         targets.push(f.to_string());
-    } else if latest {
-        if let Ok(entries) = fs::read_dir(root.join("html").join("_catalog")) {
-            let mut snaps: Vec<String> = entries
-                .flatten()
-                .map(|e| e.file_name().to_string_lossy().to_string())
-                .filter(|n| n.ends_with("-contents.html"))
-                .collect();
-            snaps.sort();
-            if let Some(last) = snaps.last() {
-                targets.push(format!("html/_catalog/{last}"));
-            }
+    } else if latest && let Ok(entries) = fs::read_dir(root.join("html").join("_catalog")) {
+        let mut snaps: Vec<String> = entries
+            .flatten()
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.ends_with("-contents.html"))
+            .collect();
+        snaps.sort();
+        if let Some(last) = snaps.last() {
+            targets.push(format!("html/_catalog/{last}"));
         }
     }
     if targets.is_empty() {
@@ -377,10 +374,10 @@ pub fn catalog_drift(
             rep["changed"] = json!(true);
         }
     }
-    if let Some(path) = json_out {
-        if let Ok(text) = serde_json::to_string_pretty(&rep) {
-            let _ = fs::write(path, format!("{text}\n"));
-        }
+    if let Some(path) = json_out
+        && let Ok(text) = serde_json::to_string_pretty(&rep)
+    {
+        let _ = fs::write(path, format!("{text}\n"));
     }
     if let Some(path) = md {
         let _ = fs::write(path, format!("{}\n", render_drift_md(&rep)));
@@ -543,49 +540,49 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
             .filter(|n| n.ends_with("-contents.html") && *n != cur_name)
             .collect();
         snaps.sort();
-        if let Some(prev_name) = snaps.last() {
-            if let Some(prev_text) = read_file(&root.join("html").join("_catalog").join(prev_name)) {
-                let prev = parser::parse_catalog(&prev_text);
-                let prev_map: std::collections::BTreeMap<String, Value> = prev
-                    .iter()
-                    .filter_map(|i| {
-                        i.get("slug")
-                            .and_then(|s| s.as_str())
-                            .map(|s| (s.to_string(), i.clone()))
-                    })
-                    .collect();
-                let cur_items = catalog
-                    .get("items")
-                    .and_then(|x| x.as_array())
-                    .cloned()
-                    .unwrap_or_default();
-                let cur_map: std::collections::BTreeMap<String, Value> = cur_items
-                    .iter()
-                    .filter_map(|i| {
-                        i.get("slug")
-                            .and_then(|s| s.as_str())
-                            .map(|s| (s.to_string(), i.clone()))
-                    })
-                    .collect();
-                let added: Vec<String> = cur_map.keys().filter(|k| !prev_map.contains_key(*k)).cloned().collect();
-                let removed: Vec<String> = prev_map.keys().filter(|k| !cur_map.contains_key(*k)).cloned().collect();
-                let mut renamed = Vec::new();
-                let mut alias_changed = Vec::new();
-                for slug in cur_map.keys() {
-                    if let Some(p) = prev_map.get(slug) {
-                        let c = &cur_map[slug];
-                        if p.get("title") != c.get("title") {
-                            renamed.push(json!({"slug": slug, "old": p.get("title"), "new": c.get("title")}));
-                        }
-                        let pa = p.get("alias_of").is_some_and(|x| !x.is_null());
-                        let ca = c.get("alias_of").is_some_and(|x| !x.is_null());
-                        if pa != ca {
-                            alias_changed.push(slug);
-                        }
+        if let Some(prev_name) = snaps.last()
+            && let Some(prev_text) = read_file(&root.join("html").join("_catalog").join(prev_name))
+        {
+            let prev = parser::parse_catalog(&prev_text);
+            let prev_map: std::collections::BTreeMap<String, Value> = prev
+                .iter()
+                .filter_map(|i| {
+                    i.get("slug")
+                        .and_then(|s| s.as_str())
+                        .map(|s| (s.to_string(), i.clone()))
+                })
+                .collect();
+            let cur_items = catalog
+                .get("items")
+                .and_then(|x| x.as_array())
+                .cloned()
+                .unwrap_or_default();
+            let cur_map: std::collections::BTreeMap<String, Value> = cur_items
+                .iter()
+                .filter_map(|i| {
+                    i.get("slug")
+                        .and_then(|s| s.as_str())
+                        .map(|s| (s.to_string(), i.clone()))
+                })
+                .collect();
+            let added: Vec<String> = cur_map.keys().filter(|k| !prev_map.contains_key(*k)).cloned().collect();
+            let removed: Vec<String> = prev_map.keys().filter(|k| !cur_map.contains_key(*k)).cloned().collect();
+            let mut renamed = Vec::new();
+            let mut alias_changed = Vec::new();
+            for slug in cur_map.keys() {
+                if let Some(p) = prev_map.get(slug) {
+                    let c = &cur_map[slug];
+                    if p.get("title") != c.get("title") {
+                        renamed.push(json!({"slug": slug, "old": p.get("title"), "new": c.get("title")}));
+                    }
+                    let pa = p.get("alias_of").is_some_and(|x| !x.is_null());
+                    let ca = c.get("alias_of").is_some_and(|x| !x.is_null());
+                    if pa != ca {
+                        alias_changed.push(slug);
                     }
                 }
-                diff = json!({"added": added, "removed": removed, "renamed": renamed, "alias_changed": alias_changed});
             }
+            diff = json!({"added": added, "removed": removed, "renamed": renamed, "alias_changed": alias_changed});
         }
     }
     Envelope::new("fetch.catalog", EXIT_OK).with_data(json!({
@@ -680,6 +677,11 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
     let mut results: Vec<Value> = Vec::new();
     let mut code = 0;
     for slug in targets.drain(..) {
+        if !crate::slug::is_valid(&slug) {
+            results.push(json!({"slug": slug, "error": format!("非法 slug: {slug:?}")}));
+            code = code.max(2);
+            continue;
+        }
         let d = root.join("html").join(&slug);
         if !d.is_dir() {
             results.push(json!({"slug": slug, "error": format!("html/{slug} 不存在")}));
@@ -772,7 +774,12 @@ pub(super) fn select_slugs(
     resume: bool,
 ) -> Result<(Vec<String>, usize), String> {
     let mut slugs: Vec<String> = match only {
-        Some(slug) => vec![slug.to_string()],
+        Some(slug) => {
+            if !crate::slug::is_valid(slug) {
+                return Err(format!("非法 slug: {slug:?}"));
+            }
+            vec![slug.to_string()]
+        }
         None => {
             let Some(cat) = load_json(&root.join("baseline").join("catalog.json")) else {
                 return Err("baseline/catalog.json 不可读".to_string());
@@ -785,6 +792,9 @@ pub(super) fn select_slugs(
                 .filter(|it| it.get("alias_of").is_none_or(|a| a.is_null()))
                 .filter_map(|it| it.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
                 .collect();
+            if let Some(bad) = v.iter().find(|s| !crate::slug::is_valid(s)) {
+                return Err(format!("baseline/catalog.json 含非法 slug: {bad:?}"));
+            }
             v.sort();
             v
         }

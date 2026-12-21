@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! q1 引文锁定扫描器（064 T090；`tools/cite_audit.py` 移植）。
 //! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.cite.json`。
 
@@ -442,13 +441,14 @@ fn gate(root: &Path, slug: &str, items: &[Item]) -> Vec<String> {
     }
     let current: std::collections::HashSet<String> = items.iter().map(|i| i.hash.clone()).collect();
     for it in &mi {
-        if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
-            if !h.is_empty() && !current.contains(h) {
-                problems.push(format!(
-                    "C-7 {} 引文已变动（hash 不在当前文本）",
-                    it.get("id").and_then(|v| v.as_str()).unwrap_or("")
-                ));
-            }
+        if let Some(h) = it.get("hash").and_then(|v| v.as_str())
+            && !h.is_empty()
+            && !current.contains(h)
+        {
+            problems.push(format!(
+                "C-7 {} 引文已变动（hash 不在当前文本）",
+                it.get("id").and_then(|v| v.as_str()).unwrap_or("")
+            ));
         }
     }
     problems
@@ -502,10 +502,10 @@ pub fn run(
             let anchors = anchor_candidates(root, &p, &items);
             if !anchors.is_empty() {
                 for (i, it) in items.iter_mut().enumerate() {
-                    if it.anchor.is_empty() {
-                        if let Some((_, a)) = anchors.iter().find(|(j, _)| *j == i) {
-                            it.anchor = a.clone();
-                        }
+                    if it.anchor.is_empty()
+                        && let Some((_, a)) = anchors.iter().find(|(j, _)| *j == i)
+                    {
+                        it.anchor = a.clone();
                     }
                 }
             }
@@ -548,10 +548,10 @@ pub fn run(
     } else {
         EXIT_OK
     };
-    if let Some(out) = out {
-        if let Ok(text) = serde_json::to_string_pretty(&report) {
-            let _ = fs::write(root.join(out), text + "\n");
-        }
+    if let Some(out) = out
+        && let Ok(text) = serde_json::to_string_pretty(&report)
+    {
+        let _ = fs::write(root.join(out), text + "\n");
     }
     let mut envelope = Envelope::new("audit.cite", exit).with_data(serde_json::to_value(&report).unwrap_or(json!({})));
     if exit != EXIT_OK {

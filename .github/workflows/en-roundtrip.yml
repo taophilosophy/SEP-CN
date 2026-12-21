@@ -1,6 +1,6 @@
 name: EN 互转漂移巡检（HTML ↔ markdown）
 
-# 每日三次核验“本地 HTML 目录（en/）↔ 英文 markdown（yuanwen/）”双向互转，
+# 每日三次核验“本地原始 HTML（html/）↔ 英文 markdown（en/）”双向互转，
 # 相对已提交基线检测变动，有变动时开/更新 issue（specs/053 B3 系列运营化）。
 #
 #   正向 en→md：sep check fidelity --gate（I2 重放等值，md ≡ convert(en)）
@@ -35,6 +35,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
 
       - name: 安装 Rust stable
         run: rustup toolchain install stable --profile minimal

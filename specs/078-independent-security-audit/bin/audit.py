@@ -33,6 +33,14 @@ SIGNATURES = json.loads((HERE / "signatures.json").read_text(encoding="utf-8"))
 
 SEVERITY_ORDER = {"high": 0, "medium": 1, "low": 2, "info": 3}
 
+# 审计器自测样本与报告中的合成密钥示例：为验证扫描器而存在，不是真实凭证，
+# 密钥扫描跳过（否则 --secrets-all 会把自测样本报成 high）。
+SELF_FIXTURE_PATHS = {
+    "specs/078-independent-security-audit/bin/mutation_samples/samples.json",
+    "specs/078-independent-security-audit/results/report.md",
+    "specs/078-independent-security-audit/results/recheck-2026-12-21.md",
+}
+
 # 规则级默认处置：人工已复核各类命中（见 results/report.md §4）。
 # CONFIRMED_DEFECT 的规则在报告里逐条给修复建议；ACCEPTED_RISK 给威胁模型理由。
 RULE_DISPOSITION = {
@@ -893,11 +901,14 @@ def audit(root: Path, secrets_all: bool, include_content: bool, rev: str | None 
             findings += check_shell(p, text, PS_RULES)
         elif p.suffix == ".sh":
             findings += check_shell(p, text, SH_RULES)
-        findings += check_secrets(p, text)
+        if rel not in SELF_FIXTURE_PATHS:
+            findings += check_secrets(p, text)
 
     for p in text_files:
         rel = p.relative_to(root).as_posix()
         inventory["files"].append({"path": rel, "secret_scan_only": True})
+        if rel in SELF_FIXTURE_PATHS:
+            continue
         is_content = any(part in CONTENT_DIRS for part in p.parts)
         findings += check_secrets(p, read_text(p, rev, root), entropy=not is_content)
 
@@ -947,7 +958,7 @@ def main() -> int:
 
     manifest = {
         "tool": "specs/078-independent-security-audit/bin/audit.py",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "secrets_all": args.secrets_all,
         "rules_hash": hashlib.sha256((HERE / "signatures.json").read_bytes()).hexdigest(),
         "engine_hash": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),

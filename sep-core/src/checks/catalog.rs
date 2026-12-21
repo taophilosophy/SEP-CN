@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::regex_creation_in_loops)]
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
@@ -124,14 +123,12 @@ fn rebuild(account: &Value, skel: &Value, resid: &Value) -> String {
     let events = events_from_account(account);
     let mut fixed: HashMap<i64, Vec<String>> = HashMap::new();
     for pair in arr(skel, "fixed_rows") {
-        if let Some(a) = pair.as_array() {
-            if a.len() == 2 {
-                if let Some(order) = a[0].as_i64() {
-                    if let Some(text) = a[1].as_str() {
-                        fixed.entry(order).or_default().push(text.to_string());
-                    }
-                }
-            }
+        if let Some(a) = pair.as_array()
+            && a.len() == 2
+            && let Some(order) = a[0].as_i64()
+            && let Some(text) = a[1].as_str()
+        {
+            fixed.entry(order).or_default().push(text.to_string());
         }
     }
     let mut pool: HashMap<i64, String> = HashMap::new();
@@ -271,10 +268,10 @@ fn summary_links(path: &Path) -> Result<HashMap<String, String>, String> {
                 p = format!("zh/{p}");
             }
             let title = c.get(2).unwrap().as_str().to_string();
-            if let Some(old) = out.get(&p) {
-                if old != &title {
-                    return Err(format!("SUMMARY path 重复且文字不一致: {p}"));
-                }
+            if let Some(old) = out.get(&p)
+                && old != &title
+            {
+                return Err(format!("SUMMARY path 重复且文字不一致: {p}"));
             }
             out.insert(p, title);
         }
@@ -294,12 +291,11 @@ fn g3(root: &Path) -> Value {
     let mut fixed: HashMap<i64, Vec<String>> = HashMap::new();
     if let Some(sk) = map.get("skeleton") {
         for pair in arr(sk, "fixed_rows") {
-            if let Some(a) = pair.as_array() {
-                if a.len() == 2 {
-                    if let (Some(o), Some(t)) = (a[0].as_i64(), a[1].as_str()) {
-                        fixed.entry(o).or_default().push(t.to_string());
-                    }
-                }
+            if let Some(a) = pair.as_array()
+                && a.len() == 2
+                && let (Some(o), Some(t)) = (a[0].as_i64(), a[1].as_str())
+            {
+                fixed.entry(o).or_default().push(t.to_string());
             }
         }
     }
@@ -361,19 +357,18 @@ fn g3(root: &Path) -> Value {
 
 pub(crate) fn zh_doc_from_lines(slug: &str, title_en: &str, lines: &[String]) -> Option<String> {
     let joined = lines.join("\n");
-    if let Ok(re) = Regex::new(&format!(r"\]\(([a-z0-9]/{}[.]md)\)", regex::escape(slug))) {
-        if let Some(c) = re.captures(&joined) {
-            if !c[1].to_lowercase().contains("-see-") {
-                return Some(c[1].to_string());
-            }
-        }
+    if let Ok(re) = Regex::new(&format!(r"\]\(([a-z0-9]/{}[.]md)\)", regex::escape(slug)))
+        && let Some(c) = re.captures(&joined)
+        && !c[1].to_lowercase().contains("-see-")
+    {
+        return Some(c[1].to_string());
     }
+    let Ok(link_re) = Regex::new(r"\]\(([^)]+)\)") else {
+        return None;
+    };
     let mut cands = Vec::new();
     for line in lines {
-        let Ok(re) = Regex::new(r"\]\(([^)]+)\)") else {
-            continue;
-        };
-        let Some(pm) = re.captures(line) else {
+        let Some(pm) = link_re.captures(line) else {
             continue;
         };
         let path = pm[1].to_string();
@@ -402,10 +397,7 @@ pub(crate) fn zh_doc_from_lines(slug: &str, title_en: &str, lines: &[String]) ->
             let re = Regex::new(&format!(r"\b{phrase}\b")).ok()?;
             let mut hits = HashSet::new();
             for line in lines {
-                let Ok(pre) = Regex::new(r"\]\(([^)]+)\)") else {
-                    continue;
-                };
-                let Some(pm) = pre.captures(line) else {
+                let Some(pm) = link_re.captures(line) else {
                     continue;
                 };
                 let path = pm[1].to_string();
@@ -486,6 +478,7 @@ fn parse_contents(raw: &[u8]) -> (HashMap<String, Value>, Vec<Value>, Vec<String
     let href_re = Regex::new(r#"href="entries/([^"/]+)/""#).unwrap();
     let strong_re = Regex::new(r"(?s)<strong>(.*?)</strong>").unwrap();
     let tag_re = Regex::new(r"<[^>]+>").unwrap();
+    let ws_re = Regex::new(r"\s+").unwrap();
     let mut main = HashMap::new();
     let mut alias = Vec::new();
     let mut dup = Vec::new();
@@ -501,23 +494,19 @@ fn parse_contents(raw: &[u8]) -> (HashMap<String, Value>, Vec<Value>, Vec<String
             .captures(line)
             .map(|c| c[1].to_string())
             .unwrap_or_else(|| line.to_string());
-        if let Some(a) = alias_re.captures(&inner) {
-            if !inner.contains("<strong>") {
-                let name = tag_re.replace_all(&a[1], "").trim().to_string();
-                alias.push(json!({"alias": name, "slug": slug}));
-                continue;
-            }
+        if let Some(a) = alias_re.captures(&inner)
+            && !inner.contains("<strong>")
+        {
+            let name = tag_re.replace_all(&a[1], "").trim().to_string();
+            alias.push(json!({"alias": name, "slug": slug}));
+            continue;
         }
         let Some(t) = strong_re.captures(&inner) else {
             continue;
         };
         let title = tag_re.replace_all(&t[1], "").trim().to_string();
         let mut authors = tag_re.replace_all(&inner[t.get(0).unwrap().end()..], "").to_string();
-        authors = Regex::new(r"\s+")
-            .unwrap()
-            .replace_all(&authors, " ")
-            .trim()
-            .to_string();
+        authors = ws_re.replace_all(&authors, " ").trim().to_string();
         authors = authors.trim_matches(|c| c == '(' || c == ')').trim().to_string();
         if main.contains_key(&slug) {
             dup.push(slug.clone());
@@ -718,11 +707,11 @@ fn build_en_summary(root: &Path) -> Result<String, String> {
         if let Some(c) = bare_re.captures(line) {
             let indent = c[1].to_string();
             let title = c[2].to_string();
-            if mark_re.is_match(&title) {
-                if let Some(en) = english_title(&title) {
-                    let label = mark_re.replace(&en, "").to_string();
-                    out.push(format!("{indent}* {label}"));
-                }
+            if mark_re.is_match(&title)
+                && let Some(en) = english_title(&title)
+            {
+                let label = mark_re.replace(&en, "").to_string();
+                out.push(format!("{indent}* {label}"));
             }
         }
     }

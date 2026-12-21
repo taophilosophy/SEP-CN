@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if, clippy::regex_creation_in_loops)]
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
@@ -444,10 +443,10 @@ fn evaluate_registry(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>
         let nid = s(n, "id");
         let prefix = nid.split('-').next().unwrap_or_default();
         let seg = s(n, "seg");
-        if let Some(allow) = seg_prefix.get(seg.as_str()) {
-            if !allow.contains(&prefix) {
-                seg_bad.push(format!("{nid} 与 {seg} 不符"));
-            }
+        if let Some(allow) = seg_prefix.get(seg.as_str())
+            && !allow.contains(&prefix)
+        {
+            seg_bad.push(format!("{nid} 与 {seg} 不符"));
         }
     }
     rec(
@@ -537,12 +536,10 @@ fn validate_naming(reg: &Value) -> Vec<String> {
     let mut states = HashSet::new();
     let mut aliases: HashMap<String, String> = HashMap::new();
     let mut reserved = HashSet::new();
+    let range_re = Regex::new(r"^(ex|tr|rv|sg)-(\d{2}) 至 (ex|tr|rv|sg)-(\d{2})$").unwrap();
     for seg in arr(reg, "segments") {
         let r = s(seg, "reserved");
-        if let Some(c) = Regex::new(r"^(ex|tr|rv|sg)-(\d{2}) 至 (ex|tr|rv|sg)-(\d{2})$")
-            .unwrap()
-            .captures(&r)
-        {
+        if let Some(c) = range_re.captures(&r) {
             let a: u32 = c.get(2).unwrap().as_str().parse().unwrap_or(0);
             let b: u32 = c.get(4).unwrap().as_str().parse().unwrap_or(0);
             for i in a..=b {
@@ -585,10 +582,10 @@ fn validate_naming(reg: &Value) -> Vec<String> {
             }
         }
         for a in arr(n, "aliases").iter().filter_map(|x| x.as_str()) {
-            if let Some(prev) = aliases.get(a) {
-                if prev != &id {
-                    errs.push(format!("alias 冲突: {a}"));
-                }
+            if let Some(prev) = aliases.get(a)
+                && prev != &id
+            {
+                errs.push(format!("alias 冲突: {a}"));
             }
             aliases.insert(a.to_string(), id.clone());
         }
@@ -636,9 +633,10 @@ fn validate_naming(reg: &Value) -> Vec<String> {
             errs.push(format!("stage status 越界: {sid}"));
         }
     }
+    let spec_id_re = Regex::new(r"^specs/[0-9]{3}$").unwrap();
     for c in campaigns {
         let cid = s(c, "identifier");
-        if !Regex::new(r"^specs/[0-9]{3}$").unwrap().is_match(&cid) {
+        if !spec_id_re.is_match(&cid) {
             errs.push(format!("campaign id 不合规: {cid}"));
         }
         if !CAMPAIGN_STATUS.contains(&s(c, "status").as_str()) {
@@ -669,10 +667,10 @@ fn validate_naming(reg: &Value) -> Vec<String> {
         if !known.contains(k) {
             errs.push(format!("state_stage_map 键未知: {k}"));
         }
-        if let Some(sid) = v.as_str() {
-            if !sids.contains(sid) {
-                errs.push(format!("state_stage_map 值不存在: {k}->{sid}"));
-            }
+        if let Some(sid) = v.as_str()
+            && !sids.contains(sid)
+        {
+            errs.push(format!("state_stage_map 值不存在: {k}->{sid}"));
         }
     }
     errs
@@ -797,12 +795,13 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     let mut dup = Vec::new();
     let mut seen = HashSet::new();
     let mut bad_id = Vec::new();
+    let stage_id_re = Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$").unwrap();
     for st in stages {
         let id = s(st, "id");
         if !seen.insert(id.clone()) {
             dup.push(id.clone());
         }
-        if !Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$").unwrap().is_match(&id) {
+        if !stage_id_re.is_match(&id) {
             bad_id.push(id);
         }
     }
@@ -970,12 +969,13 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     rec("ST5", "marks 注册自洽", mk_bad.is_empty(), format!("不符={mk_bad:?}"));
     let mut camp_bad = Vec::new();
     let mut cids = HashSet::new();
+    let camp_spec_re = Regex::new(r"^specs/[0-9]{3}$").unwrap();
     for c in campaigns {
         let cid = s(c, "identifier");
         if !cids.insert(cid.clone()) {
             camp_bad.push(format!("{cid} 重复"));
         }
-        if !Regex::new(r"^specs/[0-9]{3}$").unwrap().is_match(&cid) {
+        if !camp_spec_re.is_match(&cid) {
             camp_bad.push(format!("{cid} 形态非法"));
         } else if !spec_dir_exists(root, &cid) {
             camp_bad.push(format!("{cid} 目录不存在"));
@@ -1257,9 +1257,10 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     let mut scope_bad = Vec::new();
     if let Ok(entries) = fs::read_dir(root.join("rules")) {
         let hand = Regex::new(r"(?mi)^\s*applies_to\s*:").unwrap();
+        let scope_file_re = Regex::new(r"^0\d-.*\.md$").unwrap();
         for e in entries.flatten() {
             let name = e.file_name().to_string_lossy().to_string();
-            if !Regex::new(r"^0\d-.*\.md$").unwrap().is_match(&name) {
+            if !scope_file_re.is_match(&name) {
                 continue;
             }
             let text = fs::read_to_string(e.path()).unwrap_or_default();

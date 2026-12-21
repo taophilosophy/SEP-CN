@@ -214,7 +214,7 @@
  "migration": {
   "from": [
    "tasks/*.json 的 state 与 steps",
-   "tools/task_ops.py 的 ORDER"
+   "`sep task` 的 ORDER（原 tools/task_ops.py 已退役）"
   ],
   "to": "journal/<letter>/<slug>.ndjson + rules/pipeline.json",
   "synthetic_rule": "steps 中无任何阶段节点的条目，一律 import{synthetic:true, basis:rework-only}；不得推断中间节点",

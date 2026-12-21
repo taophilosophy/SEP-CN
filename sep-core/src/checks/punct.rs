@@ -1,4 +1,3 @@
-#![allow(clippy::collapsible_if)]
 //! q6 标点扫描器（064 T090；`tools/punct_audit.py` 移植）。
 //! 形态可机判，语义类只出告警；`--init` 写 `state/axis/<slug>.punct.json`。
 
@@ -82,20 +81,20 @@ fn load_rules(root: &Path) -> Rules {
     let mut clauses = HashMap::new();
     let mut hard = default_hard();
     let path = root.join("tools").join("data").join("punct-rules.json");
-    if let Some(text) = axis::read_doc(&path) {
-        if let Ok(v) = serde_json::from_str::<Value>(&text) {
-            if let Some(m) = v.get("clauses").and_then(|x| x.as_object()) {
-                for (k, val) in m {
-                    if let Some(s) = val.as_str() {
-                        clauses.insert(k.clone(), s.to_string());
-                    }
+    if let Some(text) = axis::read_doc(&path)
+        && let Ok(v) = serde_json::from_str::<Value>(&text)
+    {
+        if let Some(m) = v.get("clauses").and_then(|x| x.as_object()) {
+            for (k, val) in m {
+                if let Some(s) = val.as_str() {
+                    clauses.insert(k.clone(), s.to_string());
                 }
             }
-            if let Some(a) = v.get("hard").and_then(|x| x.as_array()) {
-                for x in a {
-                    if let Some(s) = x.as_str() {
-                        hard.insert(s.to_string());
-                    }
+        }
+        if let Some(a) = v.get("hard").and_then(|x| x.as_array()) {
+            for x in a {
+                if let Some(s) = x.as_str() {
+                    hard.insert(s.to_string());
                 }
             }
         }
@@ -390,10 +389,11 @@ fn merge(root: &Path, fresh: &mut Manifest) {
     }
     for it in &mut fresh.issues {
         let k = (it.rule.to_string(), it.line as u64, it.detail.clone());
-        if let Some(v) = old.get(&k) {
-            if !v.is_empty() && v != "pending" {
-                it.verdict = v.clone();
-            }
+        if let Some(v) = old.get(&k)
+            && !v.is_empty()
+            && v != "pending"
+        {
+            it.verdict = v.clone();
         }
     }
 }
@@ -487,10 +487,10 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     } else {
         EXIT_OK
     };
-    if let Some(out) = out {
-        if let Ok(text) = serde_json::to_string_pretty(&report) {
-            let _ = fs::write(root.join(out), text + "\n");
-        }
+    if let Some(out) = out
+        && let Ok(text) = serde_json::to_string_pretty(&report)
+    {
+        let _ = fs::write(root.join(out), text + "\n");
     }
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);

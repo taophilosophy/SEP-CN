@@ -4,7 +4,6 @@
 //! 词边界（token 级）＋变音符折叠＋多词弹性空白；主锚点取命中次数最高者，
 //! 同频按字母路径序；零命中不猜，入 `anchor-none.tsv`。
 //! A1.6：以主锚点词条在 `zh/mu-lu-s.md` 的二级分区赋初域；未锚定者标“未定”。
-#![allow(clippy::collapsible_if)]
 
 use crate::termbase::fold::fold_nfd;
 use crate::termbase::tbx;
@@ -41,20 +40,20 @@ fn classify_first(first: &str, slugs: &HashSet<String>) -> AnchorClass {
     if slugs.contains(f) {
         return AnchorClass::Valid(f.to_string());
     }
-    if let Some(c) = SLUG_FIRST_RE.captures(f) {
-        if slugs.contains(&c[1]) {
-            return AnchorClass::Parsed(c[1].to_string());
-        }
+    if let Some(c) = SLUG_FIRST_RE.captures(f)
+        && slugs.contains(&c[1])
+    {
+        return AnchorClass::Parsed(c[1].to_string());
     }
-    if let Some(c) = FIRST_TRANS_RE.captures(f) {
-        if slugs.contains(&c[1]) {
-            return AnchorClass::Parsed(c[1].to_string());
-        }
+    if let Some(c) = FIRST_TRANS_RE.captures(f)
+        && slugs.contains(&c[1])
+    {
+        return AnchorClass::Parsed(c[1].to_string());
     }
-    if let Some(c) = FIRST_TRANS_PAREN_RE.captures(f) {
-        if slugs.contains(&c[1]) {
-            return AnchorClass::Parsed(c[1].to_string());
-        }
+    if let Some(c) = FIRST_TRANS_PAREN_RE.captures(f)
+        && slugs.contains(&c[1])
+    {
+        return AnchorClass::Parsed(c[1].to_string());
     }
     // `首现（slug）` 可能带后缀说明；宽松剥壳后再核 slug。
     if let Some(rest) = f.strip_prefix("首现") {
