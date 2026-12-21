@@ -77,6 +77,12 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: 补全 git 历史（python-zero）
+        # py-history-manifest 的 last_ref_date 由 `git log` 聚合；浅克隆下 git 把根提交当全量新增，
+        # 全部行会算成 HEAD 日期而误红。只给该作业补全历史，其余 27 门保持浅克隆。
+        if: matrix.key == 'python-zero'
+        run: git fetch --unshallow --no-tags --prune origin
+
       - name: 下载 sep 二进制
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
         with:

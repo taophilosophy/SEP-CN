@@ -103,6 +103,7 @@
 - 依赖升级（dependabot 合并：fancy-regex 0.21、sha1 0.11、sha2 0.11、ureq 3.6、roxmltree 0.21.3）导致的 Rust 内核编译断：`fancy_regex::Captures<'_, str>` 泛型化（render／inline／macros／harvest 传 `body.as_str()`），digest 0.11 摘要输出改 `hex_lower()` 辅助（`LowerHex` 不再实现）。
 - `specs/073-residual-consolidation/results/py-history-manifest.tsv` 随 078 复核 `audit.py` 改动刷新 `last_ref_date`（2026-12-08→2026-12-21），`python-zero` 门复绿。
 - 链接检查（issue #74，2026-12-21）：`.github/lychee.toml` `include_verbatim = false`（代码块示例 URL 不检）、`exclude_path` 增 `specs/*/results/` 与 `tools/golden/fixtures/`、两条实测死链（angelfire 上游 OIR／pdaniell.org）逐 URL 带理由 exclude；`CONTRIBUTING.md` `PROGRESS.md` 链接改 `zh/PROGRESS.md`；ADR 0048／0049／0063／0074 与 reference 两件的旧路径链接改指现行 `rules/05/*`、`rules/08-intent-first.md`、`rules/03-terminology.md`；`zh/guan-yu/bian-wei-hui.md` 三条人物主页更新为现行 URL；`specs/001` 日志占位链接改行内代码。
+- `checks.yml` 的 python-zero 作业补全 git 历史（`if: matrix.key == 'python-zero'` 后 `git fetch --unshallow`）：078 复核新增的 `py-history-manifest` 内容校验依赖 `git log` 聚合的 `last_ref_date`，浅克隆下 git 把根提交当全量新增、全部行算成 HEAD 日期而假红；其余 27 门保持浅克隆。
 
 ## [0.1.0] - 2026-12-01
 
