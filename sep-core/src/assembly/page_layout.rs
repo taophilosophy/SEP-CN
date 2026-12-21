@@ -123,7 +123,7 @@ pub fn split_page(t: &str) -> Result<SplitPage, String> {
 pub fn era_id(text: &str) -> String {
     let mut h = Sha1::new();
     h.update(text.as_bytes());
-    format!("{:x}", h.finalize())[..8].to_string()
+    crate::hex_lower(h.finalize())[..8].to_string()
 }
 
 pub fn render_email(addr: &str) -> String {

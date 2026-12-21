@@ -39,7 +39,7 @@ fn sha256_file(path: &Path) -> Result<String, String> {
     let bytes = fs::read(path).map_err(|e| format!("读文件失败: {e}"))?;
     let mut hasher = Sha256::new();
     hasher.update(&bytes);
-    Ok(format!("{:x}", hasher.finalize()))
+    Ok(crate::hex_lower(hasher.finalize()))
 }
 
 fn render_blocks(entry: &Value) -> String {

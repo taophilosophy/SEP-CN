@@ -1079,7 +1079,7 @@ pub fn inline_to_md(html: &str, slug: Option<&str>) -> String {
     s = math_stashed;
     let mut env_store: Vec<String> = Vec::new();
     s = ENV_SPAN_RE
-        .replace_all(&s, |caps: &fancy_regex::Captures| {
+        .replace_all(&s, |caps: &fancy_regex::Captures<'_, str>| {
             env_store.push(caps.get(0).unwrap().as_str().to_string());
             format!("\x14{}\x14", env_store.len() - 1)
         })

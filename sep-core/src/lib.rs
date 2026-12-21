@@ -59,6 +59,17 @@ pub use cli::{EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION};
 
 use std::path::Path;
 
+/// 摘要字节转小写十六进制（digest 0.11 的 `finalize()` 返回 hybrid-array `Array`，不再实现 `LowerHex`）。
+pub fn hex_lower<T: AsRef<[u8]>>(bytes: T) -> String {
+    use std::fmt::Write as _;
+    let bytes = bytes.as_ref();
+    let mut out = String::with_capacity(bytes.len() * 2);
+    for b in bytes {
+        let _ = write!(out, "{b:02x}");
+    }
+    out
+}
+
 /// 以已解析的命令调用对应域；CLI 与 golden 回放共用同一调度。
 pub fn run(command: Command, root: &Path) -> Envelope {
     cli::dispatch(command, root)

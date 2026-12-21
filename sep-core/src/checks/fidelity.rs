@@ -118,7 +118,7 @@ fn sha256_file(path: &Path) -> Option<String> {
     let data = fs::read(path).ok()?;
     let mut hasher = Sha256::new();
     hasher.update(&data);
-    Some(format!("{:x}", hasher.finalize()))
+    Some(crate::hex_lower(hasher.finalize()))
 }
 
 fn load_baseline(root: &Path) -> HashMap<String, Value> {

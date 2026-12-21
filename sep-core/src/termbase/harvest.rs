@@ -744,24 +744,24 @@ fn extract_slug(path: &Path) -> Result<Extraction, String> {
         .join("\n");
 
     let mut ex = Extraction::default();
-    for m in ITALIC_RE.captures_iter(&body) {
+    for m in ITALIC_RE.captures_iter(body.as_str()) {
         let c = clean_phrase(&m[1]);
         if !c.is_empty() && !YEAR_RE.is_match(&c) {
             add(&mut ex, &c, "italic");
         }
     }
-    for m in QUOTED_RE.captures_iter(&body) {
+    for m in QUOTED_RE.captures_iter(body.as_str()) {
         let c = clean_phrase(&m[1]);
         if !c.is_empty() {
             add(&mut ex, &c, "quoted");
         }
     }
-    for m in ISM_RE.captures_iter(&body).flatten() {
+    for m in ISM_RE.captures_iter(body.as_str()).flatten() {
         if !ISM_STOP.contains(fold_low(&m[1]).as_str()) {
             add(&mut ex, &m[1], "ism");
         }
     }
-    for m in CAP_PAIR_RE.captures_iter(&body).flatten() {
+    for m in CAP_PAIR_RE.captures_iter(body.as_str()).flatten() {
         let pair = format!("{} {}", &m[1], &m[2]);
         if !STOPWORDS.contains(fold_low(&m[1]).as_str()) {
             add(&mut ex, &pair, "person");

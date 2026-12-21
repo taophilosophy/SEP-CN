@@ -133,7 +133,7 @@ fn ws_decoded(s: &str) -> String {
 pub fn seg_sha(s: &str) -> String {
     let mut h = Sha1::new();
     h.update(s.as_bytes());
-    format!("{:x}", h.finalize())[..16].to_string()
+    crate::hex_lower(h.finalize())[..16].to_string()
 }
 
 fn tok_spans(s: &str) -> Vec<(usize, usize, String)> {

@@ -142,7 +142,7 @@ impl Record {
 
 pub fn id_for(kind: Kind, key: &str) -> String {
     let digest = Sha256::digest(key.as_bytes());
-    let hex = format!("{:x}", digest);
+    let hex = crate::hex_lower(digest);
     format!("{}{}", kind.prefix(), &hex[..16])
 }
 

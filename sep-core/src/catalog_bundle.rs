@@ -13,7 +13,7 @@ type Bundle = Vec<(String, String)>;
 fn sha256_file(path: &Path) -> std::io::Result<String> {
     let bytes = std::fs::read(path)?;
     let digest = Sha256::digest(&bytes);
-    Ok(format!("{digest:x}"))
+    Ok(crate::hex_lower(digest))
 }
 
 fn scan_package(root: &Path, slug: &str) -> std::io::Result<Bundle> {

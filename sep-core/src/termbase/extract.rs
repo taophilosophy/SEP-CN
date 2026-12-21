@@ -54,7 +54,7 @@ fn path_of(root: &Path, value: Option<&str>, default: &str) -> PathBuf {
 }
 
 fn sha256_hex(text: &str) -> String {
-    format!("{:x}", Sha256::digest(text.as_bytes()))
+    crate::hex_lower(Sha256::digest(text.as_bytes()))
 }
 
 fn build_terms(

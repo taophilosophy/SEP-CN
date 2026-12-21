@@ -122,7 +122,7 @@ fn split_br_lines(inner: &str) -> String {
     out
 }
 
-fn rewrite_fancy(s: &str, re: &FancyRegex, build: impl Fn(&fancy_regex::Captures) -> String) -> String {
+fn rewrite_fancy(s: &str, re: &FancyRegex, build: impl Fn(&fancy_regex::Captures<'_, str>) -> String) -> String {
     let mut out = String::with_capacity(s.len());
     let mut last = 0usize;
     for cap in re.captures_iter(s).flatten() {

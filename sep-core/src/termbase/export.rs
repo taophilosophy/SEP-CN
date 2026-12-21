@@ -76,7 +76,7 @@ fn dca_text(kind: Kind, records: &[Record], counts: &HeaderCounts) -> String {
 fn sha256_hex(text: &str) -> String {
     let mut h = Sha256::new();
     h.update(text.as_bytes());
-    format!("{:x}", h.finalize())
+    crate::hex_lower(h.finalize())
 }
 
 pub fn run(root: &Path, kind_name: &str, style: &str, out: Option<&str>, check: bool) -> Envelope {

@@ -163,7 +163,7 @@ fn log_record(root: &Path, record: &serde_json::Value) {
 fn sha256_hex(data: &[u8]) -> String {
     let mut h = Sha256::new();
     h.update(data);
-    format!("{:x}", h.finalize())
+    crate::hex_lower(h.finalize())
 }
 
 /// GET 一个 URL；dest 给出时落盘原始字节。返回 (status, data)。

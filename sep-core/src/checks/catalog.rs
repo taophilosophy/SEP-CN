@@ -46,7 +46,7 @@ fn sha(data: &[u8]) -> String {
     use sha2::{Digest, Sha256};
     let mut h = Sha256::new();
     h.update(data);
-    format!("{:x}", h.finalize())
+    crate::hex_lower(h.finalize())
 }
 
 fn html4() -> &'static HashMap<char, String> {

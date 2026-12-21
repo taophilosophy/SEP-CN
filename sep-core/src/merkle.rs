@@ -51,7 +51,7 @@ pub fn sha256_file(path: &Path) -> std::io::Result<(String, u64)> {
         h.update(&buf[..n]);
         total += n as u64;
     }
-    Ok((format!("{:x}", h.finalize()), total))
+    Ok((crate::hex_lower(h.finalize()), total))
 }
 
 fn collect(root: &Path, dirs: &[String]) -> Result<Vec<(String, PathBuf)>, String> {
@@ -118,7 +118,7 @@ pub fn sorted_rows(mut rows: Vec<(String, String, u64)>) -> Vec<(String, String,
 pub fn tree_root(hashes: &[String]) -> (String, Vec<String>) {
     let mut promoted = Vec::new();
     if hashes.is_empty() {
-        return (format!("{:x}", Sha256::digest(b"")), promoted);
+        return (crate::hex_lower(Sha256::digest(b"")), promoted);
     }
     let mut level: Vec<String> = hashes.to_vec();
     while level.len() > 1 {
@@ -129,7 +129,7 @@ pub fn tree_root(hashes: &[String]) -> (String, Vec<String>) {
                 let mut h = Sha256::new();
                 h.update(hex32(&level[i]));
                 h.update(hex32(&level[i + 1]));
-                next.push(format!("{:x}", h.finalize()));
+                next.push(crate::hex_lower(h.finalize()));
                 i += 2;
             } else {
                 promoted.push(level[i].clone());
@@ -147,7 +147,7 @@ fn flat_root(rows: &[(String, String, u64)]) -> String {
     for (path, sha, bytes) in rows {
         h.update(format!("{path}\t{sha}\t{bytes}\n").as_bytes());
     }
-    format!("{:x}", h.finalize())
+    crate::hex_lower(h.finalize())
 }
 
 fn set_root(rows: &[(String, String, u64)]) -> String {
@@ -155,7 +155,7 @@ fn set_root(rows: &[(String, String, u64)]) -> String {
     for (path, sha, _bytes) in rows {
         h.update(format!("{path}\t{sha}\n").as_bytes());
     }
-    format!("{:x}", h.finalize())
+    crate::hex_lower(h.finalize())
 }
 
 pub fn build(root: &Path, dirs: &[String], form: &str, out: Option<&str>) -> Envelope {
@@ -352,7 +352,7 @@ mod tests {
         let mut h = Sha256::new();
         h.update(hex32(&leaf));
         h.update(hex32(&leaf));
-        assert_eq!(r2, format!("{:x}", h.finalize()));
+        assert_eq!(r2, crate::hex_lower(h.finalize()));
         assert!(p2.is_empty());
         // 三叶：奇节点提升记入 promoted
         let (_, p3) = tree_root(&[leaf.clone(), leaf.clone(), leaf.clone()]);

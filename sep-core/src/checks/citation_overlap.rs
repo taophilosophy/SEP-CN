@@ -23,7 +23,7 @@ static SPACE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").expect("spac
 fn sha16(text: &str) -> String {
     let mut hasher = Sha256::new();
     hasher.update(text.as_bytes());
-    let hex = format!("{:x}", hasher.finalize());
+    let hex = crate::hex_lower(hasher.finalize());
     hex[..16].to_string()
 }
 

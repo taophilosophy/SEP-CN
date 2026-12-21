@@ -69,7 +69,7 @@ struct Report {
 fn sha16(s: &str) -> String {
     let mut hasher = Sha256::new();
     hasher.update(s.as_bytes());
-    let hex = format!("{:x}", hasher.finalize());
+    let hex = crate::hex_lower(hasher.finalize());
     hex[..16].to_string()
 }
 

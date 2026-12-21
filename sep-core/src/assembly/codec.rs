@@ -61,7 +61,7 @@ pub fn dict_sha256(entries: &[String]) -> String {
     let v = Value::Array(entries.iter().map(|s| json!(s)).collect());
     let mut h = Sha256::new();
     h.update(dump(&v));
-    format!("{:x}", h.finalize())
+    crate::hex_lower(h.finalize())
 }
 
 fn item_kind(it: &Value) -> Option<&str> {

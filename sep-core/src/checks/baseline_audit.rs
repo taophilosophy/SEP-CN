@@ -8,7 +8,7 @@ use std::path::Path;
 
 fn sha256_file(path: &Path) -> Result<String, String> {
     let bytes = std::fs::read(path).map_err(|e| e.to_string())?;
-    Ok(format!("{:x}", Sha256::digest(&bytes)))
+    Ok(crate::hex_lower(Sha256::digest(&bytes)))
 }
 
 fn load_divergences(root: &Path) -> HashMap<String, Value> {

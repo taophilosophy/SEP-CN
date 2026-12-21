@@ -173,7 +173,7 @@ fn sha256(path: &Path) -> Option<String> {
         }
         h.update(&buf[..n]);
     }
-    Some(format!("{:x}", h.finalize()))
+    Some(crate::hex_lower(h.finalize()))
 }
 
 #[derive(Default)]

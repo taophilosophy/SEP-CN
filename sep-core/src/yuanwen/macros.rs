@@ -348,7 +348,7 @@ pub fn normalize_prooftree(text: &str) -> String {
         .replace_all(text, |caps: &regex::Captures<'_>| {
             let block = caps.get(0).map_or("", |m| m.as_str());
             PROOFTREE_INF_RE
-                .replace_all(block, |caps: &fancy_regex::Captures<'_>| {
+                .replace_all(block, |caps: &fancy_regex::Captures<'_, str>| {
                     let name = caps.get(1).map_or("", |m| m.as_str());
                     let body = caps.get(2).map_or("", |m| m.as_str());
                     format!("\\{name}C{{\\({body}\\)}}")

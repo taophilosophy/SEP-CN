@@ -21,7 +21,7 @@ fn sha_hex(parts: &[&[u8]]) -> String {
     for p in parts {
         h.update(p);
     }
-    format!("{:x}", h.finalize())
+    sep_core::hex_lower(h.finalize())
 }
 
 fn decode(hex: &str) -> Vec<u8> {
