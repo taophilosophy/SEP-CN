@@ -104,6 +104,121 @@ exclude = [
   '.*0\.0\.0\.0.*',
   '^https?://www\.angelfire\.com/ab3/freewill/ActionTheory\.html$',
   '^https?://pdaniell\.org/?$',
+  # -- 403 抗爬或拒绝自动化请求（站仍在；2026-12-22 实测） --
+  '^http://hdl\.handle\.net/2027/spo\.3521354\.0019\.019$',  # zh/a/action.md
+  '^http://philosophy\.columbia\.edu/directories/faculty/axel\-honneth$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.columbia\.edu/directories/faculty/christia\-mercer$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.jhu\.edu/bios/hilary\-bok/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.unc\.edu/people/faculty/alan\-nelson/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philpapers\.org/$',  # zh/k/kokugaku-school.md
+  '^http://philpapers\.org/sep/axiom\-choice/$',  # zh/a/axiom-choice.md
+  '^http://philpapers\.org/sep/kokugaku\-school/$',  # zh/k/kokugaku-school.md
+  '^http://philpapers\.org/sep/newton\-principia/$',  # zh/n/newton-principia.md
+  '^http://research\.ucc\.ie/profiles/A026/kcawley$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://rhizome\.org/artbase/$',  # zh/d/digital-art.md
+  '^http://scholar\.princeton\.edu/astilz/home$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://validator\.w3\.org/$',  # zh/guan-yu/te-shu-zi-fu.md
+  '^http://www\-personal\.umich\.edu/\~jjoyce/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\-personal\.umich\.edu/\~sdarwall/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.as\.miami\.edu/personal/obueno/Site/Otavio_Bueno\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.columbia\.edu/\~av72/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.oxfordbibliographies\.com/view/document/obo\-9780195396577/obo\-9780195396577\-0071\.xml$',  # zh/d/digital-art.md
+  '^https://aaas\.fas\.harvard\.edu/people/tommie\-shelby$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://anthology\.rhizome\.org/transborder\-immigrant\-tool$',  # zh/d/digital-art.md
+  '^https://cacm\.acm\.org/research/how\-amazon\-web\-services\-uses\-formal\-methods/$',  # specs/065-lean-formalization/spec.md
+  '^https://dl\.acm\.org/doi/10\.1145/3815784$',  # specs/065-lean-formalization/spec.md
+  '^https://docs\.lib\.purdue\.edu/cgi/viewcontent\.cgi\?article=4919\&context=atg$',  # zh/guan-yu/guan-yu-sep.md
+  '^https://french\.columbia\.edu/content/souleymane\-bachir\-diagne$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://history\.jhu\.edu/directory/christopher\-s\-celenza/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://lsa\.umich\.edu/philosophy/people/faculty/kldotson\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.arizona\.edu/person/hannah\-kim/$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^https://philosophy\.fas\.harvard\.edu/people/jeffrey\-mcdonough$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.fas\.harvard\.edu/people/susanna\-siegel$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.la\.psu\.edu/people/lul19$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.la\.psu\.edu/people/nicolas\-de\-warren/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.princeton\.edu/people/benjamin\-morison$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philpapers\.org/$',  # zh/d/digital-art.md
+  '^https://philpapers\.org/sep/action/$',  # zh/a/action.md
+  '^https://philpapers\.org/sep/digital\-art/$',  # zh/d/digital-art.md
+  '^https://philpapers\.org/sep/environmental\-aesthetics/$',  # zh/e/environmental-aesthetics.md
+  '^https://philpapers\.org/sep/habermas/$',  # zh/h/habermas.md
+  '^https://philpapers\.org/sep/imprecise\-probabilities/$',  # zh/i/imprecise-probabilities.md
+  '^https://philpapers\.org/sep/japanese\-aesthetics/$',  # zh/j/japanese-aesthetics.md
+  '^https://philpapers\.org/sep/logic\-dynamic/$',  # zh/l/logic-dynamic.md
+  '^https://philpapers\.org/sep/logic\-preference/$',  # zh/l/logic-preference.md
+  '^https://researchers\.anu\.edu\.au/researchers/barry\-ch$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://scholar\.harvard\.edu/sberker/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.academia\.edu/27802061/Is_Causation_Extensional$',  # zh/a/action.md
+  '^https://www\.academia\.edu/7329800/Visual_media_in_environmental_aesthetics$',  # zh/e/environmental-aesthetics.md
+  '^https://www\.american\.edu/cas/faculty/jypark\.cfm$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.cmich\.edu/colleges/chsbs/PHLREL/philosophy/faculty/Pages/stecker\.aspx$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.oxfordbibliographies\.com/display/document/obo\-9780195396577/obo\-9780195396577\-0428\.xml$',  # zh/e/environmental-aesthetics.md
+  # -- 404 已失效（2026-12-22 实测） --
+  '^http://cogs\.indiana\.edu/people/profile\.php\?u=reberle$',  # zh/guan-yu/guan-yu-sep.md
+  '^http://eis\.bris\.ac\.uk/\~rp3959/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://hss\.divisions\.caltech\.edu/people/christopher\-r\-hitchcock$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://mycroftproject\.com/search\-engines\.html\?author=Simon\+Ives$',  # zh/guan-yu/gao-ji-gong-ju.md
+  '^http://philosophy\.anu\.edu\.au/profile/alan\-hajek/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.cass\.anu\.edu\.au/people/daniel\-stoljar$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.emory\.edu/home/people/faculty/mcafee\-noelle\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.ku\.edu/ben\-caplan$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.rutgers\.edu/for\-faculty/385\-schaffer\-jonathan$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.rutgers\.edu/people/faculty/629\-smith\-holly$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.stanford\.edu/profile/R\+Anderson/$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^http://philosophy\.ucr\.edu/luca\-ferrero/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://sites\.duke\.edu/wsa/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://sophos\.berkeley\.edu/kolodny$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.albany\.edu/history/john_monfasani\.php$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.brown\.edu/Departments/Philosophy/people\-facultymember\.php\?key=16$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.koenigproject\.nl/indexe\.htm$',  # zh/d/digital-art.md
+  '^http://www\.lse\.ac\.uk/CPNSS/research/currentResearchProjects/ChoiceGroup/PDF_files/bradleyS\-ImpreciseChoice\.pdf$',  # zh/i/imprecise-probabilities.md
+  '^http://www\.luc\.edu/roman\-emperors/zalta\.htm$',  # zh/guan-yu/guan-yu-sep.md
+  '^http://www\.mittag\-leffler\.se/sites/default/files/IML\-0001\-40\.pdf$',  # zh/a/axiom-choice.md
+  '^http://www\.philosophy\.northwestern\.edu/people/faculty/lackey\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.philosophy\.su\.se/english/research/our\-researchers/faculty/dag\-westerst%C3%A5hl\-1\.165620$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.philosophy\.umd\.edu/people/faculty/manekin_charles/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.philosophy\.umd\.edu/people/pacuit$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.politics\.ox\.ac\.uk/index\.php/profile/zofia\-stemplowska\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.psychopen\.eu/fileadmin/user/upload/documents/guidelines/publication/ethics/and/publication/malpractice/statement\.pdf$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^http://www\.psychopen\.eu/fileadmin/user/upload/documents/guidelines/publication/ethics/and/publication/malpractice/statement\.pdf%EF%BC%89%E3%80%82$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^http://www\.rochester\.edu/College/phl/people/faculty/conee_earl/index\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.smith\.edu/philosophy/jgarfield\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://as\.tufts\.edu/philosophy/people/faculty/mcPherson$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://cjishields\.com/about\-us/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://classics\.northwestern\.edu/people/faculty/emeritus\-faculty/richard\-kraut\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://classics\.yale\.edu/people/brad\-inwood$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://mally\.stanford\.edu/alama\-cv\.html$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^https://philosophy\.northwestern\.edu/people/continuing\-faculty/zuckert\-cv\-for\-phil\-dept\-website\-2021\.pdf$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.rutgers\.edu/people/faculty/details/182\-faculty1/faculty\-profiles/736\-camp\-elisabeth$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.rutgers\.edu/people/faculty/details/182\-faculty1/faculty\-profiles/952\-bennett\-karen$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.virginia\.edu/faculty/profile/al4h$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://socsc\.smu\.edu\.sg/faculty/profile/156466/TAN\-Sor\-Hoon$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://swsblog\.stanford\.edu/about\-stanford\-web\-services$',  # zh/guan-yu/guan-yu-sep.md
+  '^https://www\-csli\.stanford\.edu/people/barker\-plummer\-dave$',  # zh/guan-yu/guan-yu-sep.md
+  '^https://www\-csli\.stanford\.edu/people/pease\-emma$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^https://www\.jyu\.fi/hytk/fi/laitokset/yfi/en/staff/heinamaa\-sara/2022heinamaacv2017\.pdf$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.philosophie\.uzh\.ch/en/seminar/people/research/theory_glock/glock\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.philosophy\.pitt\.edu/person/sara\-magrin$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.st\-andrews\.ac\.uk/philosophy/dept/staffprofiles/\?staffid=94$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.umsl\.edu/\~philo/People/Faculty/index\.html$',  # zh/guan-yu/bian-wei-hui.md
+  # -- 超时不可达（2026-12-22 实测） --
+  '^http://philosophy\.usf\.edu/faculty/djesseph/$',  # zh/shu-yu-biao.md
+  '^http://timmons\.faculty\.arizona\.edu/$',  # zh/shu-yu-biao.md
+  '^http://www\.cs\.cmu\.edu/\~qbayes/Tutorial/$',  # zh/shu-yu-biao.md
+  '^http://www\.cs\.man\.ac\.uk/\~petera/gambino\-aczel\.ps\.gz$',  # zh/shu-yu-biao.md
+  '^http://www\.newtonproject\.sussex\.ac\.uk/$',  # zh/shu-yu-biao.md
+  # -- TLS／连接错误（2026-12-22 实测） --
+  '^http://helendecruz\.net/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.cherylmisak\.com/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.essex\.ac\.uk/people/TURNE84707/Ray\-Turner$',  # zh/guan-yu/bian-wei-hui.md
+  # -- 重定向异常 300（2026-12-22 实测） --
+  '^https://www\.ualberta\.ca/arts/about/people\-collection/jack\-zupko$',  # zh/guan-yu/bian-wei-hui.md
+  # -- 5xx 站点故障（2026-12-22 实测） --
+  '^http://artsfaculty\.auckland\.ac\.nz/staff/\?UPI=fkro002$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.krismcdaniel\.com/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.sipta\.org/$',  # zh/i/imprecise-probabilities.md
+  '^http://www\.sipta\.org/isipta15/data/paper/9\.pdf$',  # zh/i/imprecise-probabilities.md
+  '^https://www\.law\.upenn\.edu/cf/faculty/kferzan/$',  # zh/guan-yu/bian-wei-hui.md
 ]
 
 # Exclude these filesystem paths from getting checked.

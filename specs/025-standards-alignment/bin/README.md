@@ -7,6 +7,6 @@
 | `gbt15834-2011.pdf` | GB/T 15834-2011《标点符号用法》（25 页官方扫描件） | `62902da31f6f131dc898a5db690b633fe68d52b8312bbfce456282e3f1cc68d7` | http://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091548267.pdf |
 | `gbt15835-2011.pdf` | GB/T 15835-2011《出版物上数字用法》（10 页官方扫描件） | `6b007605b50ad0a43060cf72e889e9b523323a8fe18c7a517c2fcf104714168a` | http://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091154536.pdf |
 | `gbt16159-2012.pdf` | GB/T 16159-2012《汉语拼音正词法基本规则》（16 页官方扫描件） | `850ee681d2d01ff6f0683c642b734f30d4a8712766513c86d797adda5a3c3712` | http://www.moe.gov.cn/ewebeditor/uploadfile/2015/01/13/20150113091717604.pdf |
-| `gbt15834-2011-电子文本副本.txt` | GB/T 15834-2011 电子文本（民间校对版，仅供快速检索；**争议处以上方官方扫描件为准**） | 见 `git log` 本文件首次提交 | https://people.ubuntu.com/~happyaron/l10n/GB(T)15834-2011.html（扫描校对电子版，标注转载保留来源链接） |
+| `gbt15834-2011-电子文本副本.txt` | GB/T 15834-2011 电子文本（民间校对版，仅供快速检索；**争议处以上方官方扫描件为准**） | 见 `git log` 本文件首次提交 | https://people.ubuntu.com/~happyaron/l10n/GB(T)15834-2011.html （扫描校对电子版，标注转载保留来源链接） |
 
 其余研读依据（ISO、IEEE、CY/T 154、GB/T 7714-2025 等）为在线核对的标准页面与解读文章，清单与链接登记于 `../execution-log.md`。
