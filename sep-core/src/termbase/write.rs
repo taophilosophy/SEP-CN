@@ -3,8 +3,6 @@
 //! 写库流程：加载 → 变更 → `validate` → 重算计数 → 序列化 → 持锁原子写。
 //! `render`（TBX→MD）属 WP-03，本模块写后只自动跑 `check`。
 
-#![allow(clippy::result_large_err)]
-
 use std::fs;
 use std::path::{Path, PathBuf};
 
@@ -14,6 +12,10 @@ use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLA
 
 use super::tbx::{self, Kind, ParsedTbx, Record};
 
+#[allow(
+    clippy::result_large_err,
+    reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+)]
 fn resolve_kind(name: &str) -> Result<Kind, Envelope> {
     match name {
         "terms" => Ok(Kind::Terms),
@@ -32,6 +34,10 @@ fn file_of(root: &Path, kind: Kind) -> PathBuf {
     root.join("baseline/termbase").join(kind.file_name())
 }
 
+#[allow(
+    clippy::result_large_err,
+    reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+)]
 fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
     let path = file_of(root, kind);
     if !path.exists() && kind == Kind::Quotations {
@@ -62,6 +68,10 @@ struct Lock {
 }
 
 impl Lock {
+    #[allow(
+        clippy::result_large_err,
+        reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+    )]
     fn acquire(root: &Path, kind: Kind) -> Result<Self, Envelope> {
         let path = file_of(root, kind).with_extension(format!("{}.lock", kind.file_name()));
         match fs::OpenOptions::new().write(true).create_new(true).open(&path) {
@@ -95,6 +105,10 @@ impl Drop for Lock {
     }
 }
 
+#[allow(
+    clippy::result_large_err,
+    reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+)]
 fn save(root: &Path, kind: Kind, records: &mut [Record]) -> Result<ParsedTbx, Envelope> {
     let _lock = Lock::acquire(root, kind)?;
     // 重算 order（缺省 0 时按现有次第补）与计数。
@@ -169,6 +183,10 @@ fn ok(name: &str, data: Value) -> Envelope {
     Envelope::new(name, EXIT_OK).with_data(data)
 }
 
+#[allow(
+    clippy::result_large_err,
+    reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
+)]
 fn check_after(root: &Path, kind: Kind) -> Result<Value, Envelope> {
     let parsed = load(root, kind)?;
     let mut errors = tbx::validate(&parsed.records, kind);
@@ -330,6 +348,7 @@ pub struct SetArgs<'a> {
 
 const SETTABLE: &[&str] = &[
     "source",
+    "source_lang",
     "target",
     "source_ref",
     "date",
@@ -379,6 +398,7 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
             rec.source = a.value.to_string();
             rec.source_lang = tbx::source_lang(&rec.source, &rec.first);
         }
+        "source_lang" => rec.source_lang = a.value.to_string(),
         "target" => rec.target = a.value.to_string(),
         "source_ref" => rec.source_ref = a.value.to_string(),
         "date" => rec.date = a.value.to_string(),
@@ -991,6 +1011,25 @@ mod tests {
         );
         assert_ne!(e.exit_code, EXIT_OK);
         assert!(failed(&e).contains("不可写字段"));
+    }
+
+    #[test]
+    fn set_source_lang_overrides_autodetect() {
+        let root = setup("set-lang");
+        let e = set(
+            &root,
+            &SetArgs {
+                kind: "terms",
+                key: "此在",
+                field: "source_lang",
+                value: "de",
+                date: None,
+                reason: None,
+            },
+        );
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records[0].source_lang, "de");
     }
 
     #[test]

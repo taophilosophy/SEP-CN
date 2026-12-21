@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=10030; keys_unique=10030; owner_missing=0; basis_missing=0; und_lang=106</p></encodingDesc>
+    <encodingDesc><p>entries=10030; keys_unique=10030; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -5430,7 +5430,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">445</descrip>
         <descrip type="firstOccurrence">s/sovereignty 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>ancien régime</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>ancien régime</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>旧制度（法文原词保留斜体）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-1c58c404855d0055">
@@ -5979,7 +5979,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">490</descrip>
         <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="und"><termSec><term>Anti-Dühring</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Anti-Dühring</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《反杜林论》（恩格斯）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f5f47370a9d20eea">
@@ -6438,7 +6438,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">527</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>གཞན་སེལ་</term></termSec></langSec>
+        <langSec xml:lang="sa"><termSec><term>anyāpoha</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>遣他（亦作“遮诠”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-48a1137d570c33da">
@@ -6664,7 +6664,7 @@
         <descrip type="section">A</descrip>
         <descrip type="order">545</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>སྣང་ཡུལ་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>snang yul</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>显现境（snang yul）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ffa733db6c069b08">
@@ -11330,7 +11330,7 @@
         <descrip type="section">B</descrip>
         <descrip type="order">874</descrip>
         <descrip type="firstOccurrence">jaina-philosophy</descrip>
-        <langSec xml:lang="und"><termSec><term>Vyākhyāprajñaptisūtra</term></termSec></langSec>
+        <langSec xml:lang="sa"><termSec><term>Bhagavatīsūtra</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《世尊经》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-9041bedcf1a23d0d">
@@ -12078,7 +12078,7 @@
         <descrip type="section">B</descrip>
         <descrip type="order">935</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Bodenständigkeit</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Bodenständigkeit</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>扎根性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-20c065202e0ea69c">
@@ -15555,7 +15555,7 @@
         <descrip type="section">C</descrip>
         <descrip type="order">1188</descrip>
         <descrip type="firstOccurrence">korean-buddhism</descrip>
-        <langSec xml:lang="und"><termSec><term>주인공</term></termSec></langSec>
+        <langSec xml:lang="ko"><termSec><term>주인공</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>主人公</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-2694e9fa50f8a7c0">
@@ -17093,7 +17093,7 @@
         <descrip type="section">C</descrip>
         <descrip type="order">1315</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>བསྡུས་གྲྭ་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>bsdus grwa</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>摄类学（bsdus grwa）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-a4754f13840f91fa">
@@ -21928,7 +21928,7 @@
         <descrip type="section">C</descrip>
         <descrip type="order">1716</descrip>
         <descrip type="firstOccurrence">语料回收（specs/050 候选池）</descrip>
-        <langSec xml:lang="und"><termSec><term>corvée</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>corvée</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>劳役制</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-17e4843b2c16038d">
@@ -26746,7 +26746,7 @@
         <descrip type="section">D</descrip>
         <descrip type="order">1892</descrip>
         <descrip type="firstOccurrence">s/sovereignty 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>De la république</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>De la république</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《国家六论》（法文原词保留斜体，博丹 1576）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b993e773ef0de4d5">
@@ -29588,7 +29588,7 @@
         <descrip type="section">D</descrip>
         <descrip type="order">2127</descrip>
         <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="und"><termSec><term>différance</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>différance</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>延异（德里达定译）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-3b598921da23ebb0">
@@ -31593,7 +31593,7 @@
         <descrip type="section">D</descrip>
         <descrip type="order">2293</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>ཐེ་ཚོམ་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>the tshom</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>疑（the tshom）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e20f3394ee95033c">
@@ -33317,7 +33317,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2392</descrip>
         <descrip type="firstOccurrence">landmann-kalischer</descrip>
-        <langSec xml:lang="und"><termSec><term>Einfühlung</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Einfühlung</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>移情</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-bc3192ce624c6cac">
@@ -33824,7 +33824,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2434</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Empfindungsrealität</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Empfindungsrealität</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>感觉实在性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-426e732d555fa291">
@@ -34247,7 +34247,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2469</descrip>
         <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="und"><termSec><term>Encyclopédie</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Encyclopédie</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《百科全书》（狄德罗主编）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-6a3bb70515dd29bd">
@@ -35870,7 +35870,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2603</descrip>
         <descrip type="firstOccurrence">gadamer-aesthetics</descrip>
-        <langSec xml:lang="und"><termSec><term>Erfahrung-Ästhetik</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Erfahrung-Ästhetik</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>经验美学</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-3179a24b216308ad">
@@ -35907,7 +35907,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2606</descrip>
         <descrip type="firstOccurrence">jaspers 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Erklärende Psychologie</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Erklärende Psychologie</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>说明心理学</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-3d020ba694c0ca50">
@@ -35945,7 +35945,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2609</descrip>
         <descrip type="firstOccurrence">gadamer-aesthetics</descrip>
-        <langSec xml:lang="und"><termSec><term>Erlebnis-Ästhetik</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Erlebnis-Ästhetik</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>体验美学</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-125d2fb2ae223a3b">
@@ -36285,7 +36285,7 @@
         <descrip type="section">E</descrip>
         <descrip type="order">2637</descrip>
         <descrip type="firstOccurrence">reinach</descrip>
-        <langSec xml:lang="und"><termSec><term>Wesenszusammenhänge</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Wesenszusammenhänge</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>本质结构（亦作“本质关联”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-bb1c23f78cb02e23">
@@ -39979,7 +39979,7 @@
         <descrip type="section">F</descrip>
         <descrip type="order">2880</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>ཡིད་དཔྱོད་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>yid dpyod</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>伺察识（yid dpyod）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-331c28b14d8898d5">
@@ -40173,7 +40173,7 @@
         <descrip type="section">F</descrip>
         <descrip type="order">2896</descrip>
         <descrip type="firstOccurrence">occasionalism 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>falâsifa</term></termSec></langSec>
+        <langSec xml:lang="ar"><termSec><term>falâsifa</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>法拉西法（亚里士多德派哲学家）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e85a6413c1bd537b">
@@ -43997,7 +43997,7 @@
         <descrip type="section">G</descrip>
         <descrip type="order">3186</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Gefühl</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Gefühl</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>情感</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f639f3e7a57c24b7">
@@ -44010,7 +44010,7 @@
         <descrip type="section">G</descrip>
         <descrip type="order">3187</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Gefühl der Vergänglichkeit</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Gefühl der Vergänglichkeit</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>无常感</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-719aed92d0a8fe80">
@@ -44100,7 +44100,7 @@
         <descrip type="section">G</descrip>
         <descrip type="order">3194</descrip>
         <descrip type="firstOccurrence">gelukpa</descrip>
-        <langSec xml:lang="und"><termSec><term>དགེ་ལུགས་པ</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>gelukpa</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>格鲁派</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b5316349ef302b49">
@@ -44617,7 +44617,7 @@
         <descrip type="section">G</descrip>
         <descrip type="order">3237</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>དོན་སྤྱི་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>sgra spyi / don spyi</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>声总／义共相</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d1111e00c9675411">
@@ -46311,7 +46311,7 @@
         <descrip type="section">G</descrip>
         <descrip type="order">3376</descrip>
         <descrip type="firstOccurrence">existentialism-mexican</descrip>
-        <langSec xml:lang="und"><termSec><term>grupo Hiperión</term></termSec></langSec>
+        <langSec xml:lang="es"><termSec><term>grupo Hiperión</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>许珀里翁小组</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-9232f864fff574e8">
@@ -54534,7 +54534,7 @@
         <descrip type="section">I</descrip>
         <descrip type="order">4017</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>ཞེན་ཡུལ་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>zhen yul</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>意向境（zhen yul，亦作“所执境”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e93e37e5265ecb15">
@@ -56901,7 +56901,7 @@
         <descrip type="section">J</descrip>
         <descrip type="order">4161</descrip>
         <descrip type="firstOccurrence">首译（sikh-philosophy）</descrip>
-        <langSec xml:lang="und"><termSec><term>janamsākhī</term></termSec></langSec>
+        <langSec xml:lang="pa"><termSec><term>janamsakhi</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>生平传</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c07e89b6bb903dc9">
@@ -59410,7 +59410,7 @@
         <descrip type="section">K</descrip>
         <descrip type="order">4354</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Kraftübertragung</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Kraftübertragung</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>力量传递</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-00f2dade85b8e058">
@@ -59690,7 +59690,7 @@
         <descrip type="section">L</descrip>
         <descrip type="order">4369</descrip>
         <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="und"><termSec><term>La Géométrie</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>La Géométrie</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《几何学》（笛卡尔）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-cf22d8e655305ee9">
@@ -60430,7 +60430,7 @@
         <descrip type="section">L</descrip>
         <descrip type="order">4430</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="und"><termSec><term>Le Système du Monde</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Le Système du Monde</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《世界体系》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8ab9a306fd6cf4fe">
@@ -60516,7 +60516,7 @@
         <descrip type="section">L</descrip>
         <descrip type="order">4437</descrip>
         <descrip type="firstOccurrence">dilthey 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Lebensbezüge</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Lebensbezüge</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>生命关切</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e03aae7a387fb427">
@@ -60529,7 +60529,7 @@
         <descrip type="section">L</descrip>
         <descrip type="order">4438</descrip>
         <descrip type="firstOccurrence">dilthey 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Lebensgefühl</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Lebensgefühl</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>生命情感</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-9a12bd3746dd907e">
@@ -63046,7 +63046,7 @@
         <descrip type="section">L</descrip>
         <descrip type="order">4645</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>བློ་རིགས་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>blo rigs</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>心类学（blo rigs）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-04eb5afca7b37812">
@@ -64563,7 +64563,7 @@
         <descrip type="section">M</descrip>
         <descrip type="order">4738</descrip>
         <descrip type="firstOccurrence">f/falaquera 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>maqâmah</term></termSec></langSec>
+        <langSec xml:lang="ar"><termSec><term>maqāmah</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>玛卡梅（保留音译，首现括注）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-135308c1eedbac16">
@@ -68119,7 +68119,7 @@
         <descrip type="section">M</descrip>
         <descrip type="order">5033</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>ལོག་ཤེས་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>log shes</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>颠倒识（log shes）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-bafab7d916513545">
@@ -71086,7 +71086,7 @@
         <descrip type="section">M</descrip>
         <descrip type="order">5278</descrip>
         <descrip type="firstOccurrence">adorno</descrip>
-        <langSec xml:lang="und"><termSec><term>Mündigkeit</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Mündigkeit</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>成熟（康德启蒙语境“自行成熟”；阿多诺政治语境“政治成熟”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-239fd01d781b54ba">
@@ -73404,7 +73404,7 @@
         <descrip type="section">N</descrip>
         <descrip type="order">5398</descrip>
         <descrip type="firstOccurrence">reinach</descrip>
-        <langSec xml:lang="und"><termSec><term>Vernehmungsbedürftigkeit</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Vernehmungsbedürftigkeit</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>需被听闻性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-52fc22d46a937a63">
@@ -76041,7 +76041,7 @@
         <descrip type="section">N</descrip>
         <descrip type="order">5615</descrip>
         <descrip type="firstOccurrence">语料回收（词汇表并网）</descrip>
-        <langSec xml:lang="und"><termSec><term>Nyāya-Vaiśeṣika</term></termSec></langSec>
+        <langSec xml:lang="sa"><termSec><term>Nyāya-Vaiśeṣika</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>正理-胜论派</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-89d2e0aa2998da6f">
@@ -77176,7 +77176,7 @@
         <descrip type="section">O</descrip>
         <descrip type="order">5675</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Okularität</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Okularität</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>目视性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4b56e39f4f21d01c">
@@ -79074,7 +79074,7 @@
         <descrip type="section">O</descrip>
         <descrip type="order">5832</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="und"><termSec><term>Œuvres théologiques</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Œuvres théologiques</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《神学著作集》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-813784a20bff5ef0">
@@ -80804,7 +80804,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">5958</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="und"><termSec><term>Pensées diverses sur la comète</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Pensées diverses sur la comète</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《关于彗星的种种思考》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e2eae059a382804d">
@@ -80817,7 +80817,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">5959</descrip>
         <descrip type="firstOccurrence">语料回收</descrip>
-        <langSec xml:lang="und"><termSec><term>Pensées philosophiques</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Pensées philosophiques</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《哲学思想录》（狄德罗）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8b7e9860f0caba0b">
@@ -80869,7 +80869,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">5963</descrip>
         <descrip type="firstOccurrence">umar-khayyam</descrip>
-        <langSec xml:lang="und"><termSec><term>kath’ hauto sembebêkôs</term></termSec></langSec>
+        <langSec xml:lang="la"><termSec><term>per se accidents</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>自身偶性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-19a0954c55c5801c">
@@ -84004,7 +84004,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">6222</descrip>
         <descrip type="firstOccurrence">heraclitus 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>polumathiê</term></termSec></langSec>
+        <langSec xml:lang="el"><termSec><term>polumathiê</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>博闻多识</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-2529aca22915cce8">
@@ -84609,7 +84609,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">6272</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>བཅད་ཤེས་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>bcad shes</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>已决识（bcad shes）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d67c26e9624e8a3a">
@@ -86331,7 +86331,7 @@
         <descrip type="section">P</descrip>
         <descrip type="order">6413</descrip>
         <descrip type="firstOccurrence">heraclitus 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>prêstêr</term></termSec></langSec>
+        <langSec xml:lang="el"><termSec><term>prêstêr</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>火旋</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-0f8e236d874f928d">
@@ -92176,7 +92176,7 @@
         <descrip type="section">R</descrip>
         <descrip type="order">6804</descrip>
         <descrip type="firstOccurrence">s/sovereignty 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>raison d’état</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>raison d’état</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>国家理性（法文原词保留斜体）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-787ad141056f16b0">
@@ -92358,7 +92358,7 @@
         <descrip type="section">R</descrip>
         <descrip type="order">6819</descrip>
         <descrip type="firstOccurrence">语料回收（词汇表并网）</descrip>
-        <langSec xml:lang="und"><termSec><term>Rasâ’il</term></termSec></langSec>
+        <langSec xml:lang="ar"><termSec><term>Rasâ’il</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《论文集》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-3ecf5ed94e95f96a">
@@ -92455,7 +92455,7 @@
         <descrip type="section">R</descrip>
         <descrip type="order">6827</descrip>
         <descrip type="firstOccurrence">18thGerman-preKant</descrip>
-        <langSec xml:lang="und"><termSec><term>vernünftige Liebe</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>vernünftige Liebe</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>合理的爱（德文原词保留斜体）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-034627d39a124eac">
@@ -93733,7 +93733,7 @@
         <descrip type="section">R</descrip>
         <descrip type="order">6933</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="und"><termSec><term>Réflexions critiques</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Réflexions critiques</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《批判反思》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-a82295c095ab5598">
@@ -94574,7 +94574,7 @@
         <descrip type="section">R</descrip>
         <descrip type="order">7003</descrip>
         <descrip type="firstOccurrence">epistemology-language-tibetan</descrip>
-        <langSec xml:lang="und"><termSec><term>ཚད་མ་</term></termSec></langSec>
+        <langSec xml:lang="bo"><termSec><term>tshad ma</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>可靠认知（即“量”；藏文 tshad ma 本词条通译作“量”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d22e06760375add9">
@@ -97678,7 +97678,7 @@
         <descrip type="section">S</descrip>
         <descrip type="order">7214</descrip>
         <descrip type="firstOccurrence">18thGerman-preKant</descrip>
-        <langSec xml:lang="und"><termSec><term>salonnière</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>salonnière</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>沙龙女主人（法文原词保留斜体）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e54a5becb809ab12">
@@ -105542,7 +105542,7 @@
         <descrip type="section">S</descrip>
         <descrip type="order">7860</descrip>
         <descrip type="firstOccurrence">首现（buddha）</descrip>
-        <langSec xml:lang="und"><termSec><term>śramaṇa</term></termSec></langSec>
+        <langSec xml:lang="sa"><termSec><term>śramana</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>沙门</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-b24efdeff65e71a5">
@@ -105811,7 +105811,7 @@
         <descrip type="section">S</descrip>
         <descrip type="order">7882</descrip>
         <descrip type="firstOccurrence">august-rehberg 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Stände</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Stände</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>等级（邦等级）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-dce2b451e8f0a492">
@@ -105824,7 +105824,7 @@
         <descrip type="section">S</descrip>
         <descrip type="order">7883</descrip>
         <descrip type="firstOccurrence">august-rehberg 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Ständesstaat</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Ständesstaat</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>等级国家</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-58be6d633b4ed6c6">
@@ -106343,7 +106343,7 @@
         <descrip type="section">S</descrip>
         <descrip type="order">7926</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Sterblichkeitsgefühl</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Sterblichkeitsgefühl</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>有死感</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c64a99d0be725762">
@@ -111635,7 +111635,7 @@
         <descrip type="section">T</descrip>
         <descrip type="order">8257</descrip>
         <descrip type="firstOccurrence">landmann-kalischer</descrip>
-        <langSec xml:lang="und"><termSec><term>Täuschung</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Täuschung</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>错觉</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-7a3d117afb19c876">
@@ -113962,7 +113962,7 @@
         <descrip type="section">T</descrip>
         <descrip type="order">8449</descrip>
         <descrip type="firstOccurrence">reinach</descrip>
-        <langSec xml:lang="und"><termSec><term>Schlußlehre</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Schlußlehre</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>推论学说</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-236112b6f1e9ae7e">
@@ -115501,7 +115501,7 @@
         <descrip type="section">T</descrip>
         <descrip type="order">8576</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="und"><termSec><term>Traité de l’Esprit de l’Homme</term></termSec></langSec>
+        <langSec xml:lang="fr"><termSec><term>Traité de l’Esprit de l’Homme</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《论人的心灵》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-3a83e95dbc70c87b">
@@ -116127,7 +116127,7 @@
         <descrip type="section">T</descrip>
         <descrip type="order">8628</descrip>
         <descrip type="firstOccurrence">dreams-dreaming</descrip>
-        <langSec xml:lang="und"><termSec><term>Träume eines Geistersehers</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Träume eines Geistersehers</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《视灵者的梦》（康德）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8e7f62071f5914e0">
@@ -117252,7 +117252,7 @@
         <descrip type="section">T</descrip>
         <descrip type="order">8721</descrip>
         <descrip type="firstOccurrence">korean-buddhism</descrip>
-        <langSec xml:lang="und"><termSec><term>통불교</term></termSec></langSec>
+        <langSec xml:lang="ko"><termSec><term>T’ong Pulgyo</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>统一佛教</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e9d99087177d5bc8">
@@ -117781,7 +117781,7 @@
         <descrip type="section">U</descrip>
         <descrip type="order">8723</descrip>
         <descrip type="firstOccurrence">gadamer-aesthetics</descrip>
-        <langSec xml:lang="und"><termSec><term>Überlieferung</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Überlieferung</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>传承（伽达默尔语境）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-a1c3b7e839314e6e">
@@ -119371,7 +119371,7 @@
         <descrip type="section">U</descrip>
         <descrip type="order">8854</descrip>
         <descrip type="firstOccurrence">landmann-kalischer</descrip>
-        <langSec xml:lang="und"><termSec><term>Urphänomen</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Urphänomen</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>原初现象</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f66d58a0bab8ccc1">
@@ -120530,7 +120530,7 @@
         <descrip type="section">V</descrip>
         <descrip type="order">8928</descrip>
         <descrip type="firstOccurrence">yorck 首译</descrip>
-        <langSec xml:lang="und"><termSec><term>Verräumlichung</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Verräumlichung</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>空间化</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-51b593fe5c8f1294">
@@ -120931,7 +120931,7 @@
         <descrip type="section">V</descrip>
         <descrip type="order">8960</descrip>
         <descrip type="firstOccurrence">语料回收（外文术语审计 2026-11-25）</descrip>
-        <langSec xml:lang="und"><termSec><term>virtù</term></termSec></langSec>
+        <langSec xml:lang="it"><termSec><term>virtù</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>德性（马基雅维利 virtù；与 aretê 德性按原文分列）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-6a1a38cbd5ff3bb7">
@@ -122177,7 +122177,7 @@
         <descrip type="section">W</descrip>
         <descrip type="order">9048</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <langSec xml:lang="und"><termSec><term>Was heißt: sich im Denken orientiren?</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Was heißt: sich im Denken orientiren?</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《什么叫做在思维中定向？》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-2c637a16a6926951">
@@ -124741,7 +124741,7 @@
         <descrip type="section">Z</descrip>
         <descrip type="order">9241</descrip>
         <descrip type="firstOccurrence">hegel-social-political</descrip>
-        <langSec xml:lang="und"><termSec><term>Zusätze</term></termSec></langSec>
+        <langSec xml:lang="de"><termSec><term>Zusätze</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>补充</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8be86c985bdd293">

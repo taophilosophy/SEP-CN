@@ -412,7 +412,7 @@
 
 ### 073-E4 L5 原文层（源 T055）
 
-- **状态**：部分完成（2026-12-20 验收复核过；用户裁定选 2 重开补写库：`pool-l5.tsv` 5,294 行 0 未分（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`。待办：68 条补原文列与 2,768 条 new_candidate 新登记实际写 TBX）。
+- **状态**：部分完成（2026-12-20 验收复核过；用户裁定选 2 重开补写库：`pool-l5.tsv` 5,294 行 0 未分（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；`sep-core/tests/e4_l5.rs` 通过；**2026-12-21 68 条补原文列已写 TBX**（source/source_lang 与复核表 68/68 一致，MD 重渲染；`tests/e4_l5.rs` 增 TBX 防回归断言）；待办：2,768 条 new_candidate 人工判定与新登记写 TBX）。
 - **目标**：`foreign`＋`arabic`＋`greek`＋`cjk`＋`devanagari`＋`hebrew`＋`cyrillic` 5,294 条；与 TBX 现有键对账，分“补原文列／新登记／留池”三态。
 - **任务**：补列按 ADR-0087（查无留“—”为终态）；新登记走 W1 同批判定；产出 `results/pool-l5.tsv`。
 - **验收**：5,294 条 0 未分；补列可复核；新登记有 owner／日期。

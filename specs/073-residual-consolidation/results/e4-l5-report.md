@@ -12,6 +12,7 @@
 | 补列可复核 | 100 条 und 源语逐条复核：`add_original 68`（有 `assign_lang`＋`assign_term`）、`keep_dash 32`（保留 `—` 终态），每条有 note；见 `l5-und-review.tsv` | 达 |
 | TBX 现有键对账 | `registered 164` 有 TBX 溯源（142 条 `tbx_id`＋`tbx_key`；22 条 cjk 中文译名命中记于 note） | 达 |
 
-- 复算校验：`sep-core/tests/e4_l5.rs`（1 例）断言 5,294 行、五态计数、`new_candidate` owner/date、registered 溯源、und 复核 100 行及 68／32。
+- 复算校验：`sep-core/tests/e4_l5.rs`（2 例）断言 5,294 行、五态计数、`new_candidate` owner/date、registered 溯源、und 复核 100 行及 68／32；并逐条核对 68 条 `add_original` 的 TBX `source`／`source_lang` 与复核表一致。
 - **边界**：68 条补原文列与 2,768 条新登记候选的实际 TBX 写入属写库队列（I 组／W1 同批），不在 E4 只读出表验收内；本轮不写 TBX、池 SHA 不变。`l5-und.tsv` 中 decision 为初始 `review`，复核结论在 `l5-und-review.tsv`。
+- **2026-12-21 写入**：68 条 `add_original` 已按 `l5-und-review.tsv` 的 `assign_term`／`assign_lang` 写入 `terms.tbx` 的原文列与 `source_lang`（68/68 核对；`zh/shu-yu-biao.md` 已重渲染）；`sep-core/tests/e4_l5.rs` 增 TBX 防回归断言；`sep termbase set --field source_lang` 已开放（写后自动 check）。**待办**：2,768 条 `new_candidate` 新登记仍待人工判定与写 TBX。
 - **2026-12-20 用户裁定（选 2：重开并补写库）**：E4 改记**部分完成**；本报告产出验收事实保留，待办为 68 条补原文列与 2,768 条 `new_candidate` 新登记实际写 TBX（需内容裁定与写库批准）。E 组 1／5，合计 119 单元中 73 完成／46 剩余。

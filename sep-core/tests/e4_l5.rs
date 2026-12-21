@@ -83,3 +83,28 @@ fn l5_pool_all_decided_and_und_review_complete() {
     }
     assert_eq!((add_original, keep_dash), (68, 32));
 }
+
+#[test]
+fn e4_add_original_rows_written_to_tbx() {
+    let root = repo_root();
+    let review = fs::read_to_string(root.join("specs/073-residual-consolidation/results/l5-und-review.tsv"))
+        .expect("读 l5-und-review.tsv 失败");
+    let parsed =
+        sep_core::termbase::tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("解析 terms.tbx 失败");
+    let mut checked = 0usize;
+    for r in rows(&review) {
+        assert_eq!(r.len(), 8, "und 复核列数");
+        if r[6] != "add_original" {
+            continue;
+        }
+        let rec = parsed
+            .records
+            .iter()
+            .find(|x| x.key == r[1])
+            .unwrap_or_else(|| panic!("TBX 缺键：{}", r[1]));
+        assert_eq!(rec.source, r[5], "原文列未落库：{}", r[1]);
+        assert_eq!(rec.source_lang, r[4], "源语未落库：{}", r[1]);
+        checked += 1;
+    }
+    assert_eq!(checked, 68);
+}

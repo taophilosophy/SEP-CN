@@ -55,6 +55,7 @@
 - 073 E1 term_shape batch33（2026-12-21）：`pool-l1-batch33`（100：A 75／C 15／I 0／W 0／R 10）并入 `pool-l1-final.tsv`；final 4,206＝A 1,498／C 2,427／I 96／W 109／R 76；E1 余 431 条 term_shape；`e1_l1` 测试更新通过。
 - 073 E1 term_shape batch34–38 收口（2026-12-21）：batch34–38 共 431 条并入 `pool-l1-final.tsv`；final 4,637＝A 1,784／C 2,516／I 100／W 111／R 126；复核补正 `neo-liberalism`、`post-modernism`、`Neo-colonialism` 3 条为 R；`suggest=B_check` 4,348 全清零、term_shape 剩余 0；E1 人工复核阶段完成，待 E5 写池；`e1_l1` 测试更新通过。
 - 073 E5 写池收口（2026-12-21）：`e5_pool.py --write` 写后池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；57,099 条 layer／triage 全量落盘（L1 15,721／L2 8,325／L3 20,140／L4 7,619／L5 5,294；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22）；E1／E5 完成，E 组 3／5，合计 119／75／44；新增 `e5_pool.rs` 测试通过。
+- 073 E4 68 条原文列补写（2026-12-21）：新增 `sep termbase set --field source_lang` 白名单字段（写后自动 check，单测覆盖）；按 `l5-und-review.tsv` 写入 68 条 `assign_term`／`assign_lang` 并刷新 `zh/shu-yu-biao.md`；`e4_l5.rs` 增 TBX 防回归断言；E4 余 2,768 条新登记待判。
 - `cargo fmt` 统一为 edition 2024／max_width 120；补齐 `.editorconfig`、`.gitattributes`、`clippy.toml`、`rustfmt.toml`。
 - `check_academic` 跳过任意 `target/` 目录，避免构建产物中的第三方许可证 `.md` 被计为非词条文档。
 - 升级 Cargo 锁文件中的补丁级依赖 25 项（tokio 1.54.2、rustls 0.23.49 等），并复跑测试／clippy／deny／门禁。
