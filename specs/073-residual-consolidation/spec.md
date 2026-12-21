@@ -178,7 +178,7 @@
 | T052 L2 | 完成（I33；2026-12-20） | 073-I33 | 人名差集 8,325 行，0 未分，不建行 |
 | T053 L3 | 部分完成（E2；2026-12-20 用户裁定选 2 重开补写库） | 073-E2 | 20,140 条三态产出过；1,165 条书名汉译与 TBX 登记待办 |
 | T054 L4 | 完成（E3；2026-12-20） | 073-E3 | 7,619 条 0 未分；转 Q 22／留池 7,597 |
-| T055 L5 | 部分完成（E4；2026-12-20 用户裁定选 2 重开补写库） | 073-E4 | 5,294 条五态产出过；68 条补列与 2,768 条新登记写 TBX 待办 |
+| T055 L5 | 部分完成（E4；2026-12-21 68 条补列写 TBX＋20 条变体归 registered） | 073-E4 | 5,294 条五态产出过（new_candidate 2,748／registered 184）；68 条补列已写；2,748 条新登记仍待写 TBX |
 | T056–T058 W6 | 完成（F1／F2／F3；2026-12-20 复核） | 073-F1…F3 | Q 层／Q-T 层／交叠；F1 正本 316、Q 75 全 pass |
 | T059–T061 W7 | 未开始 | 073-Z4…Z6 | 回归／汇总／changelog |
 | T062 交叉评估 | 完成 | 不迁移 | 基线已记 |
@@ -328,5 +328,5 @@
 ### 9.2 复核结论与依据
 
 - 关闭／补证：A0b 修复验证、A0.0b 205、A2.3c 197、B2 站点部署 run 50439295205、B3（T048／T050／T091 收口）、B4 标准与 ADR-0129／T091 现行复跑、B5 现行 28/28、C1／C2／C3、D5／D6／D7（2026-12-20 Z4 复算）、E1／E5（2026-12-21 人工复核完成并写池：final 4,637、池 SHA bbed9841…、57,099 闭合）、E3（L4 7,619 条 0 未分）、F1／F2／F3（2026-12-20 F1 B3 收口）、H2／H3／H4、I31（别名归并复核 5 条零冲突）、I32（T050 profile 例外与 4,935 条复核）、I33（L2 人名差集 8,325 行）；证据见 `results/a-group-audit-2026-12-18.md`、`results/b-group-audit-2026-12-19.md`、`results/c-group-audit-2026-12-19.md`、`results/d-group-audit-2026-12-19.md`、`results/e3-l4-report.md`、`results/e1-term-shape-report.md`、`results/w5-summary.md`、`results/f-group-audit-2026-12-19.md`、`results/h-group-audit-2026-12-19.md`、`results/d-residuals-2026-12-20.md`、`results/pool-l2-report.md`、`results/i31-alias-review.md`。
-- 部分完成（reopen，保留旧记录）：E2（产出验收过；1,165 条书名汉译与登记待写 TBX）、E4（产出验收过；68 条补列与 2,768 条新登记待写 TBX）、H1（硬门 P11a／P11b＝0、legacy 373；影子观察至 2027-01-04，从严 2027-01-15）。证据同上及 `results/h1-status-2026-12-19.md`、`results/e2-l3-report.md`、`results/e4-l5-report.md`、`results/non-i-full-review-2026-12-20.md`、`results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`。
+- 部分完成（reopen，保留旧记录）：E2（产出验收过；1,165 条书名汉译与登记待写 TBX）、E4（产出验收过；68 条补列已写 TBX、20 条变体归 registered；2,748 条新登记待写 TBX）、H1（硬门 P11a／P11b＝0、legacy 373；影子观察至 2027-01-04，从严 2027-01-15）。证据同上及 `results/h1-status-2026-12-19.md`、`results/e2-l3-report.md`、`results/e4-l5-report.md`、`results/non-i-full-review-2026-12-20.md`、`results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`。
 - S1 生效口径：本卡与 076 补遗的生效计数以 119 单元为总量、当前 75 完成／44 剩余；076 的 108 等历史文本保持历史口径不改写。

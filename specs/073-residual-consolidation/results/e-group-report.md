@@ -41,7 +41,7 @@
 
 ### E4 L5 原文层
 
-- 对象 5,294；registered 164、new_candidate 2,768（cjk 1,111＋foreign 1,468＋arabic 112＋greek 72＋其他 5）、person_like 228、work_like 164、pool 1,970。
+- 对象 5,294；registered 184、new_candidate 2,748（复核后；初 164／2,768）、person_like 228、work_like 164、pool 1,970。
 - TBX und 源语 100 条逐条人工判：**68 条补 langSec**（德语 28、法语 14、藏语 11、梵语 4、阿拉伯语 3、希腊语 2、韩语 2、拉丁语 1、西班牙语 1、意大利语 1、旁遮普语 1）、**32 条留“—”**（英语短语或语言无显式配对，ADR-0087 终态）。判定表 `l5-und-review.tsv`；2026-12-21 68 条已写入 TBX 并渲染。
 - **未完成**：补列与 new_candidate 实际写 TBX。写库单线程，须与 I 组写队列协调；当前 I 组未启动 27 波写库，TBX SHA 未漂移。
 
@@ -55,7 +55,7 @@
 
 | 写面 | 内容 | 前置 |
 | ---- | ---- | ---- |
-| `baseline/termbase/terms.tbx` | E4 补列 68 条；new_candidate 2,768 条经人工判定后登记 | 单线程写；I 组 27 波期间不得并行；写前重钉 |
+| `baseline/termbase/terms.tbx` | E4 补列 68 条（已完成）；new_candidate 2,748 条经人工判定后登记 | 单线程写；I 组 27 波期间不得并行；写前重钉 |
 | `tasks/term-pool.json` | 57,099 条 `layer`／`triage` | 单线程写；写前 SHA 校验；I 组三源对账也写池 |
 | `zh/shu-yu-biao.md` | TBX 渲染产物 | 随 TBX 写后 render |
 
@@ -78,7 +78,7 @@
 
 1. E1 人工裁定余 2,264 条（term_shape 与低频 unclear；分批）：`final`＋`translation` 追加到 `pool-l1-final.tsv`，C 档降 deferred。（2026-12-20 补记：其中 B_check 492 已核完；余 term_shape 1,631 条；2026-12-21 全部完成，见 §8。）
 2. E2 入册候选 1,165 条译名；可选用 termonline 书目库抽样配对。
-3. E4 new_candidate 2,768 条人工判定；68 条补列与判定后的新登记写 TBX。
+3. E4 new_candidate 2,748 条人工判定；68 条补列已写 TBX。
 4. E5 写池（layer／triage）与 I33 回传后复算。（2026-12-21 已写池并核 I33 L2，见 §9。）
 5. E 组收口时更新 `tasks.md` 与 `execution-log.md`。
 
@@ -107,3 +107,9 @@
 - `python -I specs/073-residual-consolidation/bin/e5_pool.py --write` 执行成功：写前池 SHA `0fa2aac0…` 与基线一致，57,099 条分层闭合（L1 15,721／L2 8,325／L3 20,140／L4 7,619／L5 5,294）；写后池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`。
 - triage 全量落盘：deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22；`status=new` 57,099 条全部带 layer／triage，0 缺件。I33 L2 8,325 计数一致。
 - `sep-core/tests/e5_pool.rs` 新增并通过（层／triage 计数与闭合校验）。E1、E5 完成，E 组 3／5，合计 **119／75／44**；证据 `results/w5-summary.md`。
+
+## 10 2026-12-21 E4 补列写入与变体复核
+
+- 68 条 `add_original` 按 `l5-und-review.tsv` 写入 `terms.tbx` 的 `source`／`source_lang`（68/68 核对；`zh/shu-yu-biao.md` 重渲染）；`sep termbase set --field source_lang` 白名单开放并补单测。
+- 复核扩展变体匹配（引号／连字符／单复数／括注）：20 条 `new_candidate` 命中既有 TBX，改归 `registered` 并填 `tbx_id`／`tbx_key`／`tbx_src_lang`（`erôs`→`erôs / eros`、`kleśas`→`kleśa`、`Upaniṣads`→`Upaniṣad`、`ākāra`、`pramāṇas`、`lektón`、`vijñānas`、`Nyāya Vaiśeṣika`、`anyāpoha`、`kanôn`、`viśeṣa`、`禮記`、`Nyāyasūtra`、`guṇas`、`śramanas`、`春秋`、`Löwenheim Skolem Theorem`、`Nyāya Vaiśeṣikas`、`六經`、`psuchê`）。
+- `pool-l5.tsv` 现行：new_candidate 2,748／registered 184／pool 1,970／person_like 228／work_like 164（合计 5,294）；`tests/e4_l5.rs` 更新为 2,748／184 并通过。E4 仍部分完成，待 2,748 条新登记；计数 119／75／44。

@@ -3,7 +3,7 @@ Ibn Tibbon	arabic	229	9	ibn tibbon				person_like	人名形态（Ibn/Abu/bint �
 Ibn Arabī	foreign	111	11	ibn arabi				person_like	人名形态（Ibn/Abu/bint 明确标记），交 I 组人名线		
 zhī	foreign	95	26	zhi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Abraham Ibn	arabic	62	12	abraham ibn				person_like	人名形态（Ibn/Abu/bint 明确标记），交 I 组人名线		
-erôs	foreign	61	20	eros				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+erôs	foreign	61	20	eros	t-125d2fb2ae223a3b	erôs / eros	el	registered	复核：变体匹配既有 TBX（erôs / eros）		
 Zeitschrift für	foreign	51	12	zeitschrift fur				work_like	期刊/著作形态（德语冠词/Zeitschrift），交 E2		
 理	cjk	49	18	理	t-00a9e4255a5b6306	li	zh-Hant	registered	TBX 源语列已含该原文（li）		
 Ibn ʿAdī	foreign	43	4	ibn ʿadi				person_like	人名形态（Ibn/Abu/bint 明确标记），交 I 组人名线		
@@ -24,7 +24,7 @@ prakṛti	foreign	25	7	prakrti	t-a0d4d21217ddc992	prakṛti	sa	registered	TBX �
 心	cjk	25	15	心	t-1791019474d9bf53	kokoro	ja	registered	汉字候选等于 TBX 中文译名（citta）		
 Ibn Kammūna’s	foreign	24	1	ibn kammuna’s				person_like	人名形态（Ibn/Abu/bint 明确标记），交 I 组人名线		
 imām	foreign	24	3	imam				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-psuchê	foreign	24	10	psuche				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+psuchê	foreign	24	10	psuche	t-025d674c4e65f0dd	psuchê (ψυχή)	el	registered	复核：变体匹配既有 TBX（psuchê (ψυχή)）		
 性	cjk	24	14	性	t-7ea4713e0da79b3e	xing	zh-Hant	registered	TBX 源语列已含该原文（xing）		
 Fakhr al-Dīn’s	foreign	23	2	fakhr al-din’s				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 ethos	foreign	23	15	ethos				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -40,11 +40,11 @@ Zeitschrift für Physik	foreign	18	1	zeitschrift fur physik				work_like	期刊/
 disponibilité	foreign	18	1	disponibilite				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Cārvāka Lokāyata	foreign	17	1	carvaka lokayata				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 giān	foreign	17	1	gian				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-kleśas	foreign	17	2	klesas				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+kleśas	foreign	17	2	klesas	t-ee9bae7a31cbd6e9	kleśa	sa	registered	复核：变体匹配既有 TBX（kleśa）		
 yǒu	foreign	17	2	you				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Gesellschaft für	foreign	16	4	gesellschaft fur				work_like	期刊/著作形态（德语冠词/Zeitschrift），交 E2		
 Kitâb al-Shifâ’	foreign	16	3	kitab al-shifa’				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-Upaniṣads	foreign	16	9	upanisads				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+Upaniṣads	foreign	16	9	upanisads	t-d3444e9102376104	Upaniṣad	sa	registered	复核：变体匹配既有 TBX（Upaniṣad）		
 Yogācāra Cittamātra	foreign	16	1	yogacara cittamatra				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 ʿAbd al-Jabbār SUK	arabic	16	1	ʿabd al-jabbar suk				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 自然	cjk	16	6	自然	t-c4f4c77456cfe04e	ziran	zh-Hant	registered	汉字候选等于 TBX 中文译名（phusis）		
@@ -76,7 +76,7 @@ für Psychologie	foreign	14	2	fur psychologie				work_like	期刊/著作形态�
 privilège	foreign	14	7	privilege				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 relatively young	foreign	14	13	relatively young				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 und Naturwissenschaft	foreign	14	2	und naturwissenschaft				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-ākāra	foreign	14	8	akara				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+ākāra	foreign	14	8	akara	t-72d18dd5acbcb538	aspect(rnam pa) / ākāra	sa	registered	复核：变体匹配既有 TBX（aspect(rnam pa) / ākāra）		
 ālaya-vijñāna	foreign	14	4	alaya-vijnana				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Educación Cultura	foreign	13	1	educacion cultura				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Educación Cultura Deporte	foreign	13	1	educacion cultura deporte				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
@@ -117,7 +117,7 @@ Vākyapadīya	foreign	12	6	vakyapadiya				new_candidate	拉丁化外来词且频
 adoxastôs	foreign	12	2	adoxastos				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 experience Erfahrung	foreign	12	7	experience erfahrung				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 poíêsis	foreign	12	9	poiesis	t-c6e8ca2f297466c1	poíêsis		registered	TBX 键已存在		
-pramāṇas	foreign	12	6	pramanas				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+pramāṇas	foreign	12	6	pramanas	t-4318bf5f06dae398	pramāṇa	sa	registered	复核：变体匹配既有 TBX（pramāṇa）		
 svalakṣaṇa	foreign	12	9	svalaksana				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 sêmeion	foreign	12	5	semeion				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 too young	foreign	12	11	too young				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -144,7 +144,7 @@ für Philosophie	foreign	11	5	fur philosophie				work_like	期刊/著作形态�
 fūdo	foreign	11	3	fudo				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 ittisâl	foreign	11	8	ittisal				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 kū	foreign	11	3	ku				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-lektón	foreign	11	3	lekton				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+lektón	foreign	11	3	lekton	t-e6901787529c878c	lekton (lekta)		registered	复核：变体匹配既有 TBX（lekton (lekta)）		
 many young	foreign	11	11	many young				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 māhiyya	foreign	11	8	mahiyya				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 物	cjk	11	4	物				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
@@ -179,7 +179,7 @@ katalêpsis	foreign	10	6	katalepsis				new_candidate	拉丁化外来词且频次
 reference Bedeutung	foreign	10	6	reference bedeutung				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 rūpa	foreign	10	7	rupa				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 tashkīk al-wujūd	foreign	10	3	tashkik al-wujud				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-vijñānas	foreign	10	1	vijnanas				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+vijñānas	foreign	10	1	vijnanas	t-4f55383b85b31a7f	vijñāna	sa	registered	复核：变体匹配既有 TBX（vijñāna）		
 無	cjk	10	5	無				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 體	cjk	10	7	體				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 Abū Ḥāmid al-Ghazālī	arabic	9	4	abu hamid al-ghazali				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -198,7 +198,7 @@ Jamshīd Nijād Awwal	foreign	9	1	jamshid nijad awwal				new_candidate	双词以
 Josef Ibn	arabic	9	2	josef ibn				person_like	人名形态（Ibn/Abu/bint 明确标记），交 I 组人名线		
 Juwaynī Proofs	foreign	9	1	juwayni proofs				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Nijād Awwal	foreign	9	1	nijad awwal				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
-Nyāya Vaiśeṣika	foreign	9	4	nyaya vaisesika				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
+Nyāya Vaiśeṣika	foreign	9	4	nyaya vaisesika	t-ab3b52969b04c164	Nyāya-Vaiśeṣika	sa	registered	复核：变体匹配既有 TBX（Nyāya-Vaiśeṣika）		
 O’Regan Noë	foreign	9	5	o’regan noe				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Upward Löwenheim-Skolem	foreign	9	5	upward lowenheim-skolem				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 al-Dīn Shirāzī	foreign	9	3	al-din shirazi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -259,7 +259,7 @@ akolouthôn	foreign	8	2	akolouthon				new_candidate	拉丁化外来词且频次�
 akāl	foreign	8	1	akal				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 al-Dīn al-Suhrawardī	foreign	8	6	al-din al-suhrawardi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 al-Jabbār SUK	foreign	8	1	al-jabbar suk				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-anyāpoha	foreign	8	3	anyapoha				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+anyāpoha	foreign	8	3	anyapoha	t-be6e10271d3741dd	anyāpoha(gzhan sel)	sa	registered	复核：变体匹配既有 TBX（anyāpoha(gzhan sel)）		
 aufheben	foreign	8	3	aufheben				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 biàn xīn	foreign	8	1	bian xin				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 biàn xīn lùn	foreign	8	1	bian xin lun				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -339,7 +339,7 @@ für Sozialforschung	foreign	7	4	fur sozialforschung				work_like	期刊/著作�
 fēn	foreign	7	6	fen				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 inshāʾ	foreign	7	1	inshaʾ				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 ittifāqī	foreign	7	1	ittifaqi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-kanôn	foreign	7	3	kanon				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+kanôn	foreign	7	3	kanon	t-1d57623ecef4f64c	Kanon (Epicurus)	el	registered	复核：变体匹配既有 TBX（Kanon (Epicurus)）		
 lienü	foreign	7	1	lienu				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 mabāḥith	foreign	7	1	mabahith				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 mafhūm	foreign	7	1	mafhum				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -348,7 +348,7 @@ rêve	foreign	7	2	reve				new_candidate	拉丁化外来词且频次≥5，新登
 sklêrotês	foreign	7	1	sklerotes				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 sophistês	foreign	7	3	sophistes				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 sūtras	foreign	7	4	sutras				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-viśeṣa	foreign	7	4	visesa				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+viśeṣa	foreign	7	4	visesa	t-fef5c5922813391c	viśeṣa(胜论句义)	sa	registered	复核：变体匹配既有 TBX（viśeṣa(胜论句义)）		
 wasfî	foreign	7	3	wasfi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 women Young	foreign	7	7	women young				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 zur Grundlegung	foreign	7	6	zur grundlegung				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -357,7 +357,7 @@ zur Grundlegung	foreign	7	6	zur grundlegung				new_candidate	拉丁化外来词�
 事	cjk	7	4	事				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 意	cjk	7	3	意				registered	汉字候选等于 TBX 中文译名（manas）		
 法家	cjk	7	6	法家				registered	汉字候选等于 TBX 中文译名（Legalism）		
-禮記	cjk	7	6	禮記				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
+禮記	cjk	7	6	禮記	t-1b68949ffa622fac	Liji	zh-Hant	registered	复核：变体匹配既有 TBX（Liji）		
 空	cjk	7	6	空				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 Abd al-Jabbar	arabic	6	1	abd al-jabbar				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Abraham Abulafia	arabic	6	2	abraham abulafia				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
@@ -434,7 +434,7 @@ Naturwissenschaft für	foreign	6	1	naturwissenschaft fur				work_like	期刊/著
 Naṣīr al-Dīn Ṭūsī	arabic	6	3	nasir al-din tusi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Naṣīr-e Khosraw	foreign	6	1	nasir-e khosraw				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Neue Zürcher Zeitung	foreign	6	1	neue zurcher zeitung				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
-Nyāyasūtra	foreign	6	5	nyayasutra				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+Nyāyasūtra	foreign	6	5	nyayasutra	t-d3746f9de0e1333b	Nyāya-sūtra / Nyāyasūtra (Gautama)	sa	registered	复核：变体匹配既有 TBX（Nyāya-sūtra / Nyāyasūtra (Gautama)）		
 Philosophers Tahāfut al-falāsifa	foreign	6	6	philosophers tahafut al-falasifa				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Risāla Jāmiʿat al-Jāmiʿa	arabic	6	1	risala jamiʿat al-jamiʿa				work_like	书名/著作形态，交 E2 书名线		
 Rivera López	foreign	6	3	rivera lopez				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
@@ -477,7 +477,7 @@ epokhé	foreign	6	1	epokhe				new_candidate	拉丁化外来词且频次≥5，�
 example young	foreign	6	6	example young				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 für Naturwissenschaft	foreign	6	1	fur naturwissenschaft				work_like	期刊/著作形态（德语冠词/Zeitschrift），交 E2		
 für Naturwissenschaft Supplement	foreign	6	1	fur naturwissenschaft supplement				work_like	期刊/著作形态（德语冠词/Zeitschrift），交 E2		
-guṇas	foreign	6	2	gunas				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+guṇas	foreign	6	2	gunas	t-625360c8aec205c8	guṇa	sa	registered	复核：变体匹配既有 TBX（guṇa）		
 homoiôsis theôi	foreign	6	2	homoiosis theoi				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 hōs	foreign	6	3	hos				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 katêgoria	foreign	6	2	kategoria				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -668,7 +668,7 @@ zêtêsis	foreign	5	2	zetesis				new_candidate	拉丁化外来词且频次≥5�
 Ähnl	foreign	5	1	ahnl				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Über Gestaltqualitäten’	foreign	5	2	uber gestaltqualitaten’				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 œuvre	foreign	5	3	œuvre				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
-śramanas	foreign	5	1	sramanas				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
+śramanas	foreign	5	1	sramanas	t-499c84a364045589	śramana	sa	registered	复核：变体匹配既有 TBX（śramana）		
 śīla	foreign	5	2	sila				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 ʿilm al-ilāhiyyāt	arabic	5	2	ʿilm al-ilahiyyat				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
 Ḥikmat al-ishrāq	arabic	5	2	hikmat al-ishraq				new_candidate	拉丁化外来词且频次≥5，新登记候选	术语员（交 I 组同批）	2026-12-05
@@ -686,7 +686,7 @@ zêtêsis	foreign	5	2	zetesis				new_candidate	拉丁化外来词且频次≥5�
 慈	cjk	5	4	慈				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 文	cjk	5	5	文				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 易經	cjk	5	5	易經	t-c9fe09df84124d6b	Yijing / I Ching	zh-Hant	registered	TBX 源语列已含该原文（Yijing / I Ching）		
-春秋	cjk	5	5	春秋				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
+春秋	cjk	5	5	春秋	t-9443acfe98e78ad0	Chunqiu	zh-Hant	registered	复核：变体匹配既有 TBX（Chunqiu）		
 無為	cjk	5	4	無為				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 理學	cjk	5	4	理學				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 生	cjk	5	3	生				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
@@ -1343,7 +1343,7 @@ Luis Recaséns Siches	foreign	3	2	luis recasens siches				new_candidate	双词�
 Lukács’ History	foreign	3	2	lukacs’ history				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Lwów Warsaw	foreign	3	1	lwow warsaw				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Lwów Warsaw School	foreign	3	1	lwow warsaw school				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
-Löwenheim Skolem Theorem	foreign	3	2	lowenheim skolem theorem				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
+Löwenheim Skolem Theorem	foreign	3	2	lowenheim skolem theorem	t-6dda5823ada50bf2	Löwenheim-Skolem theorem / Löwenheim–Skolem theorem	und	registered	复核：变体匹配既有 TBX（Löwenheim-Skolem theorem / Löwenheim–Skolem theorem）		
 Löwenheim-Skolem Theorem Let	foreign	3	1	lowenheim-skolem theorem let				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 MMK Candrakīrti	foreign	3	2	mmk candrakirti				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Madhyāntavibhāgabhāṣya	foreign	3	2	madhyantavibhagabhasya				pool	低频外来片段，留池		
@@ -1383,7 +1383,7 @@ Nihon shisō	foreign	3	2	nihon shiso				pool	低频外来片段，留池
 Nishida Kitarō Tanabe	foreign	3	3	nishida kitaro tanabe				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Nouvelles Littéraires	foreign	3	2	nouvelles litteraires				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
 Nyāya School London	foreign	3	3	nyaya school london				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
-Nyāya Vaiśeṣikas	foreign	3	1	nyaya vaisesikas				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
+Nyāya Vaiśeṣikas	foreign	3	1	nyaya vaisesikas	t-ab3b52969b04c164	Nyāya-Vaiśeṣika	sa	registered	复核：变体匹配既有 TBX（Nyāya-Vaiśeṣika）		
 Nyāya-vārttika	foreign	3	2	nyaya-varttika				pool	低频外来片段，留池		
 Nyāyamañjarī	foreign	3	3	nyayamanjari				pool	低频外来片段，留池		
 Nāgārjuna’s Fundamental	foreign	3	2	nagarjuna’s fundamental				new_candidate	双词以上全大写开头（人名/专名/书名形态），待人工判	术语员（交 I 组同批）	2026-12-05
@@ -4470,7 +4470,7 @@ zāwiya	foreign	2	1	zawiya				pool	低频外来片段，留池
 兩行	cjk	1	1	兩行				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 公孫鞅	cjk	1	1	公孫鞅				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
 公羊傳	cjk	1	1	公羊傳	t-b7c2d03edca5fb26	Gongyang Zhuan	zh-Hant	registered	TBX 源语列已含该原文（Gongyang Zhuan）		
-六經	cjk	1	1	六經				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05
+六經	cjk	1	1	六經	t-129414f22e6c3f37	Liu yi / Liu jing	zh-Hant	registered	复核：变体匹配既有 TBX（Liu yi / Liu jing）		
 六經載道	cjk	1	1	六經載道	t-d80a7c3b9abe1b9e	Liujing zaidao	zh-Hant	registered	TBX 源语列已含该原文（Liujing zaidao）		
 六藝	cjk	1	1	六藝	t-bc353ca178625791	Six Arts	ja	registered	TBX 源语列已含该原文（Six Arts）		
 共名	cjk	1	1	共名				new_candidate	汉字词/字，候选中文术语；核英文键后新登记	术语员（交 I 组同批）	2026-12-05

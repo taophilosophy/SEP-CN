@@ -30,6 +30,7 @@
 - rev 28（2026-12-21 E1 term_shape batch33）：batch33（100 条：A 75／C 15／I 0／W 0／R 10）并入 `pool-l1-final.tsv`；final 4,206 条（A 1,498／C 2,427／I 96／W 109／R 76）；E1 余 **431** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 29（2026-12-21 E1 term_shape batch34–38 收口）：batch34–38 共 431 条并入 `pool-l1-final.tsv`；final 4,637 条（A 1,784／C 2,516／I 100／W 111／R 126；复核补正 3 条连字符异形 R），**B_check 4,348 全清零、term_shape 剩余 0**；E1 人工复核阶段完成（待 E5 写池）；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 30（2026-12-21 E1／E5 收口）：E5 写池完成（池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；57,099 条闭合；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22）；E1 人工复核完成并随写池收口（final 4,637，B_check 0）；E1／E5 完成，E 组 3／5；合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8）。
+- rev 31（2026-12-21 E4 补列与变体复核）：68 条 `add_original` 写入 TBX（source／source_lang 68/68，MD 重渲染；`termbase set --field source_lang` 开放）；20 条 `new_candidate` 变体匹配既有 TBX 归 registered（pool-l5 new_candidate 2,748／registered 184）；E4 待 2,748 条新登记；计数不变 **119／75／44**。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -412,7 +413,7 @@
 
 ### 073-E4 L5 原文层（源 T055）
 
-- **状态**：部分完成（2026-12-20 验收复核过；用户裁定选 2 重开补写库：`pool-l5.tsv` 5,294 行 0 未分（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；`sep-core/tests/e4_l5.rs` 通过；**2026-12-21 68 条补原文列已写 TBX**（source/source_lang 与复核表 68/68 一致，MD 重渲染；`tests/e4_l5.rs` 增 TBX 防回归断言）；待办：2,768 条 new_candidate 人工判定与新登记写 TBX）。
+- **状态**：部分完成（2026-12-20 验收复核过；用户裁定选 2 重开补写库：`pool-l5.tsv` 5,294 行 0 未分（new_candidate 2,748 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 184）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；`sep-core/tests/e4_l5.rs` 通过；**2026-12-21 68 条补原文列已写 TBX**（source/source_lang 与复核表 68/68 一致，MD 重渲染）；20 条变体匹配既有 TBX 归 registered；待办：2,748 条 new_candidate 人工判定与新登记写 TBX）。
 - **目标**：`foreign`＋`arabic`＋`greek`＋`cjk`＋`devanagari`＋`hebrew`＋`cyrillic` 5,294 条；与 TBX 现有键对账，分“补原文列／新登记／留池”三态。
 - **任务**：补列按 ADR-0087（查无留“—”为终态）；新登记走 W1 同批判定；产出 `results/pool-l5.tsv`。
 - **验收**：5,294 条 0 未分；补列可复核；新登记有 owner／日期。

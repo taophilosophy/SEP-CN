@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 78）
+# 073 任务清单（勾选摘要，rev 79）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -35,6 +35,7 @@
 > 2026-12-21 rev 76（E1 term_shape batch33）：`pool-l1-batch33.tsv`（100 条：A_direct 75／C_deferred 15／I_person 0／W_work 0／R_registered 10）并入 `pool-l1-final.tsv`；final 4,206 条（A 1,498／C 2,427／I 96／W 109／R 76）；E1 余 **431** 条 term_shape；`e1_l1` 测试更新通过；计数不变 **119／73／46**。证据 `results/e1-term-shape-report.md`。
 > 2026-12-21 rev 77（E1 term_shape batch34–38 收口）：batch34 100（A 80／C 6／R 14）、batch35 100（A 70／C 17／W 1／R 12）、batch36 100（A 68／C 26／I 1／R 5）、batch37 100（A 53／C 39／I 2／W 1／R 5）、batch38 31（A 15／C 1／I 1／R 14）并入 `pool-l1-final.tsv`；final 4,637 条（A 1,784／C 2,516／I 100／W 111／R 126；复核补正 3 条连字符异形 R），**B_check 4,348 全清零、term_shape 剩余 0**；E1 人工复核阶段完成，仍部分完成待 E5 写池；`e1_l1` 测试更新通过；计数不变 **119／73／46**。证据 `results/e1-term-shape-report.md`。
 > 2026-12-21 rev 78（E1／E5 收口）：E5 写池完成（`tasks/term-pool.json` SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；57,099 条闭合；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22）；E1 人工复核完成并随 E5 写池收口（final 4,637；B_check 0）；E1／E5 完成，E 组 3／5，合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8）；`e1_l1`、`e5_pool` 测试通过。证据 `results/e1-term-shape-report.md`、`results/w5-summary.md`。
+> 2026-12-21 rev 79（E4 补列与复核补遗）：68 条 `add_original` 已写 `terms.tbx`（source／source_lang 68/68，MD 重渲染；`sep termbase set --field source_lang` 开放）；扩展变体匹配复核 20 条 `new_candidate` 归 `registered`（`erôs`／`kleśas`／`Upaniṣads`／`禮記`／`春秋` 等，填 tbx_id／key／src_lang）；`pool-l5.tsv` new_candidate 2,748／registered 184；E4 仍部分完成待 2,748 条新登记；计数不变 **119／75／44**。证据 `results/e4-l5-report.md`。
 > 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，原待核项清零（22 条仍为 editorial，按 q1-cite C-4 保留 `to_verify` 标记）；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=7084a5ce2efa32f5`（2026-12-20 复核补正），镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
@@ -123,7 +124,7 @@
 - [x] E1 T051 L1 术语主战场 15,721——**完成（2026-12-21 E5 写池后收口）**：入队 14,054；`pool-l1-final.tsv` 4,637 条（A_direct 1,784／C_deferred 2,516／I_person 100／W_work 111／R_registered 126；B_check=0、term_shape 余 0）；`pool-l1-batch20.tsv`（100）／`batch21.tsv`（392）／`batch22.tsv`–`batch37.tsv`（各 100）／`batch38.tsv`（31）；`sep-core/tests/e1_l1.rs` 通过；证据 `results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`、`e-group-report.md`
 - [ ] E2 T053 L3 书名／刊名 20,140——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库）**：产出 `pool-l3.tsv` 20,140 行三态（in_catalog 1,165 全有正文用例、deferred 18,926、registered 49）；实际 1,165 条书名汉译与登记写 TBX 尚未执行；`sep-core/tests/e2_l3.rs` 通过；证据 `results/e2-l3-report.md`
 - [x] E3 T054 L4 引文 7,619（转 Q，不裁为术语）——**完成（2026-12-20）**：`results/pool-l4.tsv` 7,619 行 0 未分（转 Q 22／留池 7,597；判据 pure_fragment 7,227／verb_review 376／sentence_like 16）；`results/pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 22 行一致；`sep-core/tests/e3_l4.rs` 通过；证据 `results/e3-l4-report.md`
-- [ ] E4 T055 L5 原文 5,294（补列／新登记／留池）——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库；2026-12-21 68 条补列已写 TBX）**：产出 `pool-l5.tsv` 5,294 行五态（new_candidate 2,768 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 164）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；68 条 `add_original` 已写 `terms.tbx`（source／source_lang 68/68 核对，MD 重渲染）；实际 2,768 条新登记写 TBX 尚未执行；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`
+- [ ] E4 T055 L5 原文 5,294（补列／新登记／留池）——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库；2026-12-21 68 条补列已写 TBX＋20 条变体归 registered）**：产出 `pool-l5.tsv` 5,294 行五态（new_candidate 2,748 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 184）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；68 条 `add_original` 已写 `terms.tbx`（source／source_lang 68/68 核对，MD 重渲染）；20 条变体匹配既有 TBX 归 registered；实际 2,748 条新登记写 TBX 尚未执行；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`
 - [x] E5 W5 收口（57,099 分层闭合；`w5-summary.md`；I33 回传后复算）——**完成（2026-12-21 写池）**：57,099 闭合（L1 15,721／L2 8,325／L3 20,140／L4 7,619／L5 5,294）；`--write` 落盘 layer／triage（deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22），写后池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；I33 L2 8,325 已核；`sep-core/tests/e5_pool.rs` 通过；证据 `results/w5-summary.md`
 
 ## F 非英文引文（3）

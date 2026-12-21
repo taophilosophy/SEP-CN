@@ -60,7 +60,7 @@ fn l5_pool_all_decided_and_und_review_complete() {
             registered,
             registered_by_text
         ),
-        (2_768, 1_970, 228, 164, 164, 22)
+        (2_748, 1_970, 228, 164, 184, 22)
     );
 
     let review = fs::read_to_string(base.join("l5-und-review.tsv")).expect("读 l5-und-review.tsv 失败");
