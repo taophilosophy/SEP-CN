@@ -18,7 +18,7 @@
 - **标题一致性**：75 条中 40 条与 SUMMARY 一致（含 1 条用登记亦作形、1 条按实际页标题校正 P3 记录），35 条需关注：一般不一致 14 条、与 SUMMARY 不一致但合术语表 8 条、简称 4 条、用登记亦作形 2 条、标点 2 条、意译标题 1 条、旧题／通名 1 条、非译文 1 条、选译篇名 1 条、与 SUMMARY 一致但与术语表不一致 1 条（hedonism）。
 - **重点不一致（已归档全文）**：ancient-soul（斐多中的灵魂理论／古代灵魂理论）、reasons-agent（行为理由／行动的原因）、impartiality（不偏不倚性／公正）、qualia（感受质／感质）、epistemology（知识论／认识论）、essential-accidental（本质与偶性／本质属性与偶然属性）、law-interpretivist（法律诠释主义／法律解释主义）、rule-of-law（法治／法治与程序正义）、rawls（约翰.罗尔斯）、war（正义战争理论）、history（历史哲学／历史与史学史哲学）、property（财产权与所有权／财产和所有权）。
 - **口径备注**：liberty-positive-negative 实际抓取页标题“积极自由和消极自由”与 SUMMARY 一致；P3 曾记“消极自由与积极自由”，已按页面校正（见 TSV）。
-- **全文纳入**：成功抓取 25 篇（P4 直抓 21＋并发补遗 ancient-soul、adorno、legitimacy、wang-yangming 4）；12 条升 `admitted` 并全文入 `texts/zh-Hans/`（consequentialism-rule、reasons-agent、liberty-positive-negative、adorno、legitimacy、hedonism、impartiality、qualia、epistemology、metaphysics、ancient-soul、wang-yangming）；13 条 pending／rejected 存正文快照；2 条（history、moral-luck）抓取遇验证页仅存目。P3 其余 48 条 pending 维持原状。
+- **全文纳入**：成功抓取 27 篇（P4 直抓 21＋后续补遗 6）；14 条升 `admitted` 并全文入 `texts/zh-Hans/`（consequentialism-rule、reasons-agent、liberty-positive-negative、meritocracy、adorno、legitimacy、hedonism、impartiality、qualia、epistemology、metaphysics、property、ancient-soul、wang-yangming）；13 条 pending／rejected 存正文快照；2 条（history、moral-luck）抓取遇验证页仅存目。其余 46 条 pending 维持原状。
 - **表间既有冲突（非公众号独有）**：hedonism（享乐主义／快乐主义）、impartiality（公正／公正性）、rule-of-law（法治与程序正义／法治）、history（历史与史学史哲学／历史哲学）、epistemology-virtue（美德认识论／德性知识论）、perfectionism-moral（完美主义／至善论）、meritocracy（优绩主义／贤能政治）、legitimacy（政治合法性／正当性）、hume-moral 与 smith-moral-political（伦理学／道德哲学）、property（财产和所有权／属性、财产权、所有权）；人名表 Malebranche（马勒布朗士／SUMMARY 马勒伯朗士）、Pascal（布莱兹／SUMMARY 布莱士）等。按 073 口径只读核对、未手改两表，差异列入移交清单待裁定。
 
 ## 3 重点不一致条目逐条表
@@ -41,7 +41,7 @@
 | scottish-18th／18 世纪苏格兰哲学 | 十八世纪苏格兰启蒙运动（节选）（政治哲学研究／unknown） | scottish philosophy→苏格兰哲学 | 不涉及 | 不一致 | SUMMARY 作“18 世纪苏格兰哲学”，公众号作“十八世纪苏格兰启蒙运动（节选）”：以“启蒙运动”代“哲学”、数字体例“十八”异于“18”，且标“节选”。 | pending；仅存目，无全文 |
 | foucault／米歇尔·福柯 | 福柯（政治哲学研究／unknown） | 不涉及 | Foucault, Michel→米歇尔·福柯 | 部分一致（简称） | 公众号仅作“福柯”，SUMMARY/人名表作“米歇尔·福柯”。 | pending；仅存目，无全文 |
 | hume-moral／休谟的伦理学 | 休谟的道德哲学（政治哲学研究／unknown） | moral philosophy→道德哲学 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“休谟的伦理学”，公众号作“休谟的道德哲学”；原文 Moral Philosophy，术语表作道德哲学。 | pending；仅存目，无全文 |
-| meritocracy／优绩主义 | 贤能政治（法哲学与政治哲学论坛／unknown） | meritocracy→贤能政治 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“优绩主义”，公众号/术语表作“贤能政治”；术语表注为儒家政治哲学语境，与条目通义有张力。 | pending；仅存目，无全文 |
+| meritocracy／优绩主义 | 贤能政治（法哲学与政治哲学论坛／2024-04-20） | meritocracy→贤能政治 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“优绩主义”，公众号/术语表作“贤能政治”；术语表注为儒家政治哲学语境，与条目通义有张力。 | admitted；全文入 baseline/xref/texts/zh-Hans/meritocracy--zzzx__meritocracy.md |
 | elisabeth-bohemia／普法尔茨的伊丽莎白公主 | 波西米亚公主伊丽莎白（政治哲学研究／unknown） | 不涉及 | Elisabeth, Princess of Bohemia→普法尔茨的伊丽莎白公主 | 不一致 | SUMMARY/人名表作“普法尔茨的伊丽莎白公主”，公众号作“波西米亚公主伊丽莎白”：头衔与语序均异。 | pending；仅存目，无全文 |
 | bodin／让·博丹 | 若望·博丹（政治哲学研究／unknown） | 不涉及 | Bodin, Jean→让·博丹 | 不一致 | SUMMARY/人名表作“让·博丹”，公众号作“若望·博丹”（天主教译名）。 | pending；仅存目，无全文 |
 | pascal／布莱士·帕斯卡 | 帕斯卡尔（政治哲学研究／unknown） | Pascal’s Wager→帕斯卡尔赌注（亦作“帕斯卡赌注”） | Pascal, Blaise→布莱兹·帕斯卡 | 不一致 | SUMMARY 作“布莱士·帕斯卡”，人名表作“布莱兹·帕斯卡”，公众号作“帕斯卡尔”；三处用字不一，且人名表与 SUMMARY 的“兹/士”已先不一致。 | pending；仅存目，无全文 |
@@ -58,7 +58,7 @@
 | rule-of-law／法治与程序正义 | 法治（广富林法哲学研习会／2022-08-22） | rule of law→法治 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“法治与程序正义”，公众号作“法治”，术语表 rule of law 作“法治”；系 SUMMARY 与术语表既有差异，公众号与术语表一致。 | pending；正文快照入 baseline/xref/evidence/weixin-cn/snapshots/weixin-cn__rule-of-law-guangfulin.md（不入参照集） |
 | war／战争 | 什么是战争中的正义：正义战争理论（反思平衡／2022-02-28） | War→战争 | 不涉及 | 不一致（意译标题） | SUMMARY 作“战争”，公众号作“什么是战争中的正义：正义战争理论”，为主题化意译，非词条名对译。 | rejected；正文快照入 baseline/xref/evidence/weixin-cn/snapshots/weixin-cn__war.md（不入参照集） |
 | history／历史与史学史哲学 | 历史哲学（待核／2022） | philosophy of history→历史哲学 | 不涉及 | 与 SUMMARY 不一致（旧题/通名） | SUMMARY 随 2026 英文新题 Philosophy of History and Historiography 改作“历史与史学史哲学”；公众号作“历史哲学”，与术语表 philosophy of history 一致，对应旧题。 | pending；仅存目，无全文 |
-| property／财产和所有权 | 财产权与所有权（哲学园／unknown） | property→属性；性质；property rights→财产权；ownership→所有权 | 不涉及 | 不一致 | SUMMARY 作“财产和所有权”，公众号作“财产权与所有权”：以 property rights（财产权）对译 property，且与 SUMMARY 结构不同；术语表 property 政治哲学义未单列。 | pending；仅存目，无全文 |
+| property／财产和所有权 | 财产权与所有权（法哲学与政治哲学论坛／2024-10-01） | property→属性；性质；property rights→财产权；ownership→所有权 | 不涉及 | 不一致 | SUMMARY 作“财产和所有权”，公众号作“财产权与所有权”：以 property rights（财产权）对译 property，且与 SUMMARY 结构不同；术语表 property 政治哲学义未单列。 | admitted；全文入 baseline/xref/texts/zh-Hans/property--weixin-cn__property.md |
 | ancient-soul／古代灵魂理论 | 翻译 ｜ 《斐多》中的灵魂理论（哲学前沿philontier／2023-10-30） | ancient theories of soul 未单列；soul 族见术语表“灵魂”各行 | Hendrik Lorenz 未入人名表 | 不一致（标题为选译篇名） | SUMMARY 作“古代灵魂理论”，公众号标题作“翻译 ｜ 《斐多》中的灵魂理论”：以选译篇名（《斐多》中的灵魂理论）代词条题名，且篇首明言选译、非全词条。 | admitted；全文入 baseline/xref/texts/zh-Hans/ancient-soul--weixin-cn__ancient-soul.md |
 
 ## 4 一致条目简表
@@ -108,13 +108,14 @@
 
 ## 5 全文纳入 083 处理结果
 
-### 5.1 升 admitted（12 条，全文入 `baseline/xref/texts/zh-Hans/`）
+### 5.1 升 admitted（14 条，全文入 `baseline/xref/texts/zh-Hans/`）
 
 | 条目 id | slug | 公众号 | 译者（单位） | 所据版次 | 正文路径 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | weixin-cn__consequentialism-rule | consequentialism-rule | 哲学合作社 | 鲁一帆（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–5 节））；李若菡（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 6–9 节）） | Win2016 | baseline/xref/texts/zh-Hans/consequentialism-rule--weixin-cn__consequentialism-rule.md |
 | weixin-cn__reasons-agent | reasons-agent | 哲学合作社 | 杨贞儒（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–4 节））；王甫凡（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 5–7 节）） | Fall 2017 | baseline/xref/texts/zh-Hans/reasons-agent--weixin-cn__reasons-agent.md |
 | weixin-cn__liberty-positive-negative | liberty-positive-negative | 政治哲学研究 | 张嘉赫（北京大学哲学系） | edition_unknown | baseline/xref/texts/zh-Hans/liberty-positive-negative--weixin-cn__liberty-positive-negative.md |
+| zzzx__meritocracy | meritocracy | 法哲学与政治哲学论坛 | 段语璇（复旦大学哲学学院 22 级中国哲学专业博士生） | edition_unknown | baseline/xref/texts/zh-Hans/meritocracy--zzzx__meritocracy.md |
 | zzzx__adorno | adorno | 政治哲学研究 | 陈毅（浙江大学哲学学院 2023 级本科生）；赵玉霞（浙江大学哲学学院 2023 级本科生） | Winter 2015 | baseline/xref/texts/zh-Hans/adorno--zzzx__adorno.md |
 | zzzx__legitimacy | legitimacy | 政治哲学研究 | 傅航颖（浙江大学哲学学院 2020 级强基计划本科生（即将直博））；汪宸（浙江大学哲学学院 2022 级硕士研究生） | Winter 2023 | baseline/xref/texts/zh-Hans/legitimacy--zzzx__legitimacy.md |
 | weixin-cn__hedonism | hedonism | 哲学合作社 | 郭骏林（武汉大学哲学学院 2020 级现代哲学国际班本科生） | edition_unknown | baseline/xref/texts/zh-Hans/hedonism--weixin-cn__hedonism.md |
@@ -122,6 +123,7 @@
 | weixin-cn__qualia-philontier | qualia | 哲学前沿philontier | 林崧驰（厦门大学哲学系学生） | Fall 2021 | baseline/xref/texts/zh-Hans/qualia--weixin-cn__qualia-philontier.md |
 | weixin-cn__epistemology | epistemology | 中国科学院哲学研究所 | 关迪（中国科学院哲学研究所、中国科学院大学哲学系学生（译 1–5 章））；王煜萍（中国科学院哲学研究所、中国科学院大学哲学系学生（译第 6 章）） | Spring 2020 | baseline/xref/texts/zh-Hans/epistemology--weixin-cn__epistemology.md |
 | weixin-cn__metaphysics | metaphysics | 中国科学院哲学研究所 | 胡思扬（厦门大学哲学系学生（初稿））；漆丹阳（厦门大学哲学系学生（二稿批注））；樊林君（厦门大学哲学系学生（三稿审订润色）） | Fall 2014 | baseline/xref/texts/zh-Hans/metaphysics--weixin-cn__metaphysics.md |
+| weixin-cn__property | property | 法哲学与政治哲学论坛 | 周飞童（中国社会科学院大学哲学院外国哲学专业博士研究生） | Fall 2023 | baseline/xref/texts/zh-Hans/property--weixin-cn__property.md |
 | weixin-cn__ancient-soul | ancient-soul | 哲学前沿philontier | 蒋旻霏（中国政法大学外国哲学专业硕士在读） | Summer 2009 | baseline/xref/texts/zh-Hans/ancient-soul--weixin-cn__ancient-soul.md |
 | weixin-cn__wang-yangming | wang-yangming | 政治哲学研究 | 曹明宇（浙江大学哲学学院 2022 级硕士研究生）；张羽翩（中国人民大学国学院 2023 级硕士研究生） | Fall 2024 | baseline/xref/texts/zh-Hans/wang-yangming--web-cn__wang-yangming.md |
 
@@ -150,7 +152,7 @@
 | weixin-cn__history | history | 历史哲学 | pending／unreachable | 启明哲译02（複調輕波），2022；标题与目录见豆瓣 SEP 中译索引；正文抓取遇微信验证页，暂记 pending。 |
 | weixin-cn__moral-luck | moral-luck | 道德运气 | pending／unreachable | “翻译”斯坦福哲学百科SEP：道德运气（一）（二），2022；正文抓取遇微信验证页，暂记 pending。 |
 
-> P3 既有 48 条 pending（含 30 条 zzzx、哲学园等）维持原状，未逐条列入本表；另有 P3 报告所列未入账候选：boundary 边界（一致）、scheler 马克斯·舍勒（一致）、berkeley 贝克莱（简称，与 SUMMARY“乔治·贝克莱”不一致）等，因无 URL／全文未入 catalog，维持 P3 待核状态。
+> P3 既有 46 条 pending（含 30 条 zzzx、哲学园等）维持原状，未逐条列入本表；另有 P3 报告所列未入账候选：boundary 边界（一致）、scheler 马克斯·舍勒（一致）、berkeley 贝克莱（简称，与 SUMMARY“乔治·贝克莱”不一致）等，因无 URL／全文未入 catalog，维持 P3 待核状态。
 
 ## 6 术语、人名表按 073 要求处理
 
