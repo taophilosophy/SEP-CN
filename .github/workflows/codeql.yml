@@ -42,8 +42,13 @@ jobs:
         id: set
         shell: bash
         run: |
+          # 不用 `git ls-files '*.rs' | grep -q .`：`-o pipefail` 下 grep -q 命中首行即退出并关闭
+          # 管道，git 若尚未写完会收到 SIGPIPE（141），整条管道判失败，rust 就静默进不了矩阵。
+          # 用 $(...) 全量捕获再判空，同时把计数打进日志留证（2026-12-22 修：此前近 60 次运行均无 rust 作业）。
+          rs_count=$(git ls-files -- '*.rs' | wc -l | tr -d '[:space:]')
+          echo "rust source files: $rs_count"
           matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"}]}'
-          if git ls-files '*.rs' | grep -q .; then
+          if [ "$rs_count" -gt 0 ]; then
             matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"},{"language":"rust"}]}'
           fi
           echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
