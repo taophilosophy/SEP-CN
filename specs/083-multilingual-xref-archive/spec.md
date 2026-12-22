@@ -280,8 +280,13 @@ baseline/xref/
 - `cargo clippy --all-targets -- -D warnings`：新增 `xref.rs` 0 告警；余 2 项报错来自他人未提交/未跟踪文件（`assembly/article_ledger_extract.rs`、`yuanwen/macros.rs`）。
 - `sep xref lookup cognitive-science`、`sep xref show locke-personal-identity --lang zh-Hans --path-only`、`sep xref list --status admitted`（9 条）实测通过。
 
-### 10.3 待续（P1 剩余）
+### 10.3 P1 续查（2026-12-22 晚）
 
-- 俄：核 `philosophy.ru` 是否有逐篇译者页／纸本版权页；核 `brickofknowledge` 团队页是否能对应到逐篇译者（现仅团队级）。
-- 葡：SIF 其余册；日：其余期刊单篇；波斯：Qoqnoos 书系（逐册译者单位）；土：Öncül Analitik Felsefe；中他译：期刊与公众号逐篇审（排除 ChatGPT/DeepL 标注）。
+- **葡 SIF 42 册已全量核完**（Zenodo `gpif2025` 社区）：42 册均 CC BY 4.0；237 篇；40 册有书内 SEP 授权声明；`Teologia II`（15616889）与 `Teologia III`（15616939）书内无授权声明；237 篇中 236 篇书内有可核译者单位，唯《Filosofia das Emoções》（15616460）第 1 篇译者 Flávio Williges 书内无单位待外部核；第 38 册（17203290）为葡中双语（葡 3 篇＋中 3 篇）。详见 `results/p1-2026-12-22.md` 与 `results/sif-audit-2026-12-22.json`。
+- 其他 P1：philosophy.ru／brickofknowledge 维持 pending（无逐篇译者）；土耳其 Öncül Analitik Felsefe 有译者名无单位；波斯 Qoqnoos 官网 1–11 合集＋单册有译者名无单位；日 早稻田 1 条已入 pilot，CiNii 其余 19 条多为引文非译本；意／法／西／德／韩仍未证实成规模项目。
+
+### 10.4 待续（P1 剩余）
+
+- 俄：核 `philosophy.ru` 纸本版权页／逐篇译者页，`brickofknowledge` 文章级署名；日：其他期刊单篇；波斯：Qoqnoos 逐册译者单位；土：译者单位；中他译：期刊与公众号逐篇审（排除 ChatGPT/DeepL 标注）。
+- 葡 SIF：P2 前逐篇落账（slug 映射／页码／译者单位结构化／所据 SEP 版次）；Teologia II/III 授权证据待补；Flávio Williges 单位待外部核；第 38 册中文 3 篇转 `zh-Hans` 层。
 - 意／法／西／德／韩：专项探测（尚无成规模项目证据）。

@@ -1,0 +1,541 @@
+{
+ "schema": "sep-cn-xref-sif-audit/1",
+ "checked_at": "2026-12-22",
+ "source_id": "pt-sif-ufpel",
+ "zenodo_community": "gpif2025",
+ "volumes": 42,
+ "entries_total": 237,
+ "license": "CC BY 4.0 (all 42 records)",
+ "separation": {
+  "sep_permission_stated": 40,
+  "sep_permission_not_stated": 2,
+  "translator_unit_verified_entries": 236,
+  "translator_unit_pending_entries": 1
+ },
+ "volume_rows": [
+  {
+   "recid": "19637924",
+   "doi": "10.5281/zenodo.19637924",
+   "year": "2026-04-18",
+   "title": "Série Investigação Filosófica: Textos selecionados sobre Racismo e Filosofia Crítica da Raça",
+   "license": "cc-by-4.0",
+   "pages": 313,
+   "entries": 6,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "Série IF - TEXTOS SELECIONADOS SOBRE RACISMO E FILOSOFIACRÍTICA DA RAÇA.pdf"
+  },
+  {
+   "recid": "15467771",
+   "doi": "10.5281/zenodo.15467771",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos selecionados de Filosofia da Ciência III (Philosophical Investigation Series - Selected Texts on the Philosophy of Science III)",
+   "license": "cc-by-4.0",
+   "pages": 228,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "3.SIF - Textos Selecionados  de Filosofia Ciência III.pdf"
+  },
+  {
+   "recid": "15453820",
+   "doi": "10.5281/zenodo.15453820",
+   "year": "2021",
+   "title": "Série Investigação Filosófica - Textos selecionados de Filosofia da Ciência (Philosophical Investigation Series - Selected Texts on the Philosophy of Science)",
+   "license": "cc-by-4.0",
+   "pages": 305,
+   "entries": 6,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "1.SIF - Textos Selecionados de Filosofia da Ciência.pdf"
+  },
+  {
+   "recid": "15454063",
+   "doi": "10.5281/zenodo.15454063",
+   "year": "2021",
+   "title": "Série Investigação Filosófica- TEXTOS SELECIONADOS DE FILOSOFIA DA CIÊNCIA II (Philosophical Research Series - SELECTED TEXTS ON PHILOSOPHY OF SCIENCE II)",
+   "license": "cc-by-4.0",
+   "pages": 422,
+   "entries": 8,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "2.SIF - Textos Selecionados de Filosofia da Ciência II.pdf"
+  },
+  {
+   "recid": "15514299",
+   "doi": "10.5281/zenodo.15514299",
+   "year": "2021",
+   "title": "Série Investigação Filosófica -Textos selecionados de Metafísica (Philosophical Investigation Series - Selected Texts on Metaphysics)",
+   "license": "cc-by-4.0",
+   "pages": 259,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "4.SIf - Textos Selecionados de  Metafísica.pdf"
+  },
+  {
+   "recid": "15514381",
+   "doi": "10.5281/zenodo.15514381",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos selecionados de Filosofia da Biologia (Philosophical Inquiry Series - Selected Texts on the Philosophy of Biology)",
+   "license": "cc-by-4.0",
+   "pages": 184,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "5.SIF - Textos Selecionados de  Filosofia da Biologia.pdf"
+  },
+  {
+   "recid": "15514438",
+   "doi": "10.5281/zenodo.15514438",
+   "year": "2022",
+   "title": "Série Investigação Filosófica  - Textos selecionados de Filosofia da Biologia II  ( Philosophical Research Series  - Selected Texts on Philosophy of Biology II",
+   "license": "cc-by-4.0",
+   "pages": 256,
+   "entries": 7,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "6.SIF - Textos selecionados de Filosofia da Biologia II.pdf"
+  },
+  {
+   "recid": "15514493",
+   "doi": "10.5281/zenodo.15514493",
+   "year": "2022",
+   "title": "Série Investigação Filosófica -Textos selecionados de Filosofia da Religião",
+   "license": "cc-by-4.0",
+   "pages": 330,
+   "entries": 7,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "7.SIF Textos selecionados de Filosofia da Religião.pdf"
+  },
+  {
+   "recid": "15514535",
+   "doi": "10.5281/zenodo.15514535",
+   "year": "2021",
+   "title": "Série Investigação Filosófica -Textos Selecionados de Filosofia Latino-Americana I (Philosophical Research Series Selected Texts on Latin American Philosophy I)",
+   "license": "cc-by-4.0",
+   "pages": 161,
+   "entries": 5,
+   "flags": [],
+   "notes": [
+    "全书单译者 Carla Regina Rachid Otávio Murad、审校 Lúcio Álvaro Marques（书前名单）；正文无逐篇署名；书末简介已核单位"
+   ],
+   "pdf_file": "8.SIF - Textos Selecionados de Filosofia Latino Americana I.pdf"
+  },
+  {
+   "recid": "15521691",
+   "doi": "10.5281/zenodo.15521691",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia  Latino - Americana , vol.2 (Philosophical Research Series - Selected Texts on Latin American Philosophy, vol.2)",
+   "license": "cc-by-4.0",
+   "pages": 255,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "9.SIF -Textos selecionados de Filosofia da América Latina II.pdf"
+  },
+  {
+   "recid": "15521822",
+   "doi": "10.5281/zenodo.15521822",
+   "year": "2022",
+   "title": "Série Investigação Filosófica- Textos selecionados de Filosofia da Economia (Philosophical Research Series - Selected Texts on the Philosophy of Economics)",
+   "license": "cc-by-4.0",
+   "pages": 319,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "10. SIF -Textos selecionados de Filosofia da Economia.pdf"
+  },
+  {
+   "recid": "15522084",
+   "doi": "10.5281/zenodo.15522084",
+   "year": "2023",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia da Economia II (Philosophical Research Series - Selected Texts on Philosophy of Economics II)",
+   "license": "cc-by-4.0",
+   "pages": 200,
+   "entries": 6,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "11.SIF Textos Selecionados - FilosofiadaEconomia II.pdf"
+  },
+  {
+   "recid": "15522402",
+   "doi": "10.5281/zenodo.15522402",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia da Cognição (Philosophical Research Series - Selected Texts on the Philosophy of Cognition)",
+   "license": "cc-by-4.0",
+   "pages": 424,
+   "entries": 7,
+   "flags": [],
+   "notes": [
+    "解析含 2 条书目中的 “Tradução” 误命中已剔除；补 1 条无冒号署名（Tradução Rodrigo Ulhôa）"
+   ],
+   "pdf_file": "12.SIF Textos Selecionados- Filosofia da Cognição.pdf"
+  },
+  {
+   "recid": "15539871",
+   "doi": "10.5281/zenodo.15539871",
+   "year": "2021",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Estética",
+   "license": "cc-by-4.0",
+   "pages": 150,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "13.SIF. Textos selecionados de  Estética.pdf"
+  },
+  {
+   "recid": "15540213",
+   "doi": "10.5281/zenodo.15540213",
+   "year": "2021",
+   "title": "Investigação Filosófica - Textos Selecionados de Epistemologia",
+   "license": "cc-by-4.0",
+   "pages": 487,
+   "entries": 9,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "14.SIF - Textos Selecionados de Epistemologia.pdf"
+  },
+  {
+   "recid": "15540335",
+   "doi": "10.5281/zenodo.15540335",
+   "year": "2020",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Epistemologia e Filosofia da Ciência (Philosophical Investigation Series - Selected Texts from the Epistemology and Philosophy of Science)",
+   "license": "cc-by-4.0",
+   "pages": 204,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "15.SIF -Textos Selecionados - Epistemologia e Filosofia da Ciência.pdf"
+  },
+  {
+   "recid": "15540464",
+   "doi": "10.5281/zenodo.15540464",
+   "year": "2022",
+   "title": "Série Investigação Filosófica -  Textos Selecionados de Filosofia da Psicologia Moral (Philosophical Research Series - Selected Texts on the Philosophy of Moral Psychology)",
+   "license": "cc-by-4.0",
+   "pages": 367,
+   "entries": 7,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "16.SIF  -  Textos Selecionados de Filosofia da Psicologia Moral.pdf"
+  },
+  {
+   "recid": "15540515",
+   "doi": "10.5281/zenodo.15540515",
+   "year": "2022",
+   "title": "Série Investigação Filosófica- Textos Selecionados de Filosofia Chinesa I (Philosophical Research Series - Selected Texts in Chinese Philosophy I)",
+   "license": "cc-by-4.0",
+   "pages": 454,
+   "entries": 9,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "17.SIF- Textos Selecionados de Filosofia Chinesa I.pdf"
+  },
+  {
+   "recid": "15547043",
+   "doi": "10.5281/zenodo.15547043",
+   "year": "2023",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia Chinesa II (Philosophical Research Series - Selected Texts in Chinese Philosophy II)",
+   "license": "cc-by-4.0",
+   "pages": 507,
+   "entries": 10,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "18.SIF Textos Selecionados de Filosofia Chinesa II.pdf"
+  },
+  {
+   "recid": "15547183",
+   "doi": "10.5281/zenodo.15547183",
+   "year": "2023",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia Chinesa III (Philosophical Research Series - Selected Texts in Chinese Philosophy III)",
+   "license": "cc-by-4.0",
+   "pages": 350,
+   "entries": 8,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "19. SIF - Textos Selecionados de Filosofia Chinesa III.pdf"
+  },
+  {
+   "recid": "15547312",
+   "doi": "10.5281/zenodo.15547312",
+   "year": "2022",
+   "title": "Série Investigação Filosófica -Textos Selecionados de Filosofia Chinesa IV (Philosophical Research Series - Selected Texts in Chinese Philosophy IV)",
+   "license": "cc-by-4.0",
+   "pages": 213,
+   "entries": 3,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "20.SIF - Textos Selecionados de Filosofia Chinesa IV.pdf"
+  },
+  {
+   "recid": "15571579",
+   "doi": "10.5281/zenodo.15571579",
+   "year": "2023",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre pensar o feminismo (Philosophical research series - Selected texts on Thinking about feminism)",
+   "license": "cc-by-4.0",
+   "pages": 224,
+   "entries": 6,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "21 SIF - TEXTOS SELECIONADOS SOBRE PENSAR O FEMINISMO.pdf"
+  },
+  {
+   "recid": "15571624",
+   "doi": "10.5281/zenodo.15571624",
+   "year": "2024",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre categorias (Philosophical Inquiry Series -Selected Texts on Categories)",
+   "license": "cc-by-4.0",
+   "pages": 226,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "22.SIF - Textos selecionados sobre categorias.pdf"
+  },
+  {
+   "recid": "15616323",
+   "doi": "10.5281/zenodo.15616323",
+   "year": "2025",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre Normatividade (Philosophical Research Series - Selected Texts on Normativity)",
+   "license": "cc-by-4.0",
+   "pages": 271,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "23.SIF - Textos selecionados sobre normatividade.pdf"
+  },
+  {
+   "recid": "15616460",
+   "doi": "10.5281/zenodo.15616460",
+   "year": "2023",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia das Emoções (Philosophical Research Series - Selected Texts on the Philosophy of Emotions)",
+   "license": "cc-by-4.0",
+   "pages": 247,
+   "entries": 4,
+   "flags": [
+    "translator_unit_pending"
+   ],
+   "notes": [
+    "第 1 篇译者 Flávio Williges 书内无单位（为组织者之一），待外部核"
+   ],
+   "pdf_file": "24.SIF - Textos selecionados de Filosofia da emoções.pdf"
+  },
+  {
+   "recid": "15616742",
+   "doi": "10.5281/zenodo.15616742",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos selecionados de Filosofia da Teologia (Philosophical Investigation Series - Selected Texts on the Philosophy of Theology)",
+   "license": "cc-by-4.0",
+   "pages": 303,
+   "entries": 6,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "25.SIF - Textos Selecionados de Filosofia da Teologia.pdf"
+  },
+  {
+   "recid": "15616939",
+   "doi": "10.5281/zenodo.15616939",
+   "year": "2024",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre Filosofia da Teologia III -(Philosophical Research Series - Selected Texts on Philosophy of Theology III)",
+   "license": "cc-by-4.0",
+   "pages": 94,
+   "entries": 4,
+   "flags": [
+    "sep_permission_not_stated"
+   ],
+   "notes": [
+    "书内未见 SEP 授权声明（仅版权页称 organizers 对版权负责）"
+   ],
+   "pdf_file": "27.SIF - Textos selecionados sobre Filosofia da Teologia III.pdf"
+  },
+  {
+   "recid": "15700879",
+   "doi": "10.5281/zenodo.15700879",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos Selecionados de Filosofia Antiga",
+   "license": "cc-by-4.0",
+   "pages": 209,
+   "entries": 4,
+   "flags": [],
+   "notes": [
+    "剔除 1 条 “Nota do tradutor” 误命中"
+   ],
+   "pdf_file": "28.SIF - Textos Selecionados de Filosofia Antiga.pdf"
+  },
+  {
+   "recid": "15700972",
+   "doi": "10.5281/zenodo.15700972",
+   "year": "2025-06-19",
+   "title": "Série Investigação Filosófica- Textos Selecionados sobre Memória e Imaginação (Philosophical Research Series - Selected Texts on Memory and Imagination)",
+   "license": "cc-by-4.0",
+   "pages": 288,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "29.SIF - Textos Selecionados sobre Memória e Imaginação.pdf"
+  },
+  {
+   "recid": "15701043",
+   "doi": "10.5281/zenodo.15701043",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos selecionados de Ferramentas Formais para a Filosofia (Philosophical Inquiry Series - Selected Texts from Formal Tools for Philosophy)",
+   "license": "cc-by-4.0",
+   "pages": 427,
+   "entries": 11,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "30. SIF - Textos Selecionados de Ferramentas Formais para a Filosofia.pdf"
+  },
+  {
+   "recid": "15701142",
+   "doi": "10.5281/zenodo.15701142",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos Selecionados sobre a Filosofia das Virtudes (Philosophical Investigation Series - Selected Texts on the Philosophy of Virtues)",
+   "license": "cc-by-4.0",
+   "pages": 244,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "31- SIf -Textos selecionados de Filosofia das Virtudes.pdf"
+  },
+  {
+   "recid": "15701797",
+   "doi": "10.5281/zenodo.15701797",
+   "year": "2020",
+   "title": "Série Investigação Filosófica - Textos selecionados de Lógica (Philosophical Investigation Series - Selected Texts on Logic)",
+   "license": "cc-by-4.0",
+   "pages": 142,
+   "entries": 3,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "32. SIF -Textos  selecionados de Lógica.pdf"
+  },
+  {
+   "recid": "15717640",
+   "doi": "10.5281/zenodo.15717640",
+   "year": "2023",
+   "title": "Série Investigação Filosófica- Textos selecionados  de Filosofia Feminista (Philosophical Research Series - Selected Texts on Feminist Philosophy)",
+   "license": "cc-by-4.0",
+   "pages": 375,
+   "entries": 8,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "33_SIF - Textos selecionados de Filosofia Feminista.pdf"
+  },
+  {
+   "recid": "15717680",
+   "doi": "10.5281/zenodo.15717680",
+   "year": "2021",
+   "title": "Série Investigação Filosófica - Textos selecionados de Filosofia política (Philosophical Research Series - Selected Texts on Political Philosophy)",
+   "license": "cc-by-4.0",
+   "pages": 349,
+   "entries": 7,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "34_SIF - Textos selecionados de Filosofia Política.pdf"
+  },
+  {
+   "recid": "15717723",
+   "doi": "10.5281/zenodo.15717723",
+   "year": "2022",
+   "title": "Série Investigação Filosófica - Textos selecionados de Pensadoras em tempos indigentes (Philosophical Research Series - Selected Writings by Women Thinkers in Destitute Times)",
+   "license": "cc-by-4.0",
+   "pages": 230,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "35.SIF - Textos selecionados de Pensadoras em tempos indigentes.pdf"
+  },
+  {
+   "recid": "15717786",
+   "doi": "10.5281/zenodo.15717786",
+   "year": "2024",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre Lógica II (Philosophical Research Series - Selected Texts on Logic II)",
+   "license": "cc-by-4.0",
+   "pages": 248,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "36.SIF - Textos selecionados sobre Lógica II.pdf"
+  },
+  {
+   "recid": "15717818",
+   "doi": "10.5281/zenodo.15717818",
+   "year": "2020",
+   "title": "Série Investigação Filosófica - Textos selecionados de Metafísica, Linguagem e Mente (Philosophical Inquiry Series - Selected Texts on Metaphysics, Language and Mind)",
+   "license": "cc-by-4.0",
+   "pages": 190,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "37.sif - Textos selecionados de Metafísica, Linguagem e Mente.pdf"
+  },
+  {
+   "recid": "17203290",
+   "doi": "10.5281/zenodo.17203290",
+   "year": "2025",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre Filosofia Chinesa V",
+   "license": "cc-by-4.0",
+   "pages": 401,
+   "entries": 6,
+   "flags": [],
+   "notes": [
+    "葡中双语：葡文 3 篇（Eduardo Vichi Antunes、Gustavo Fiorello）＋中文 3 篇（傅瑜/胡一乐、孙怡/张雨婕 等），译者简介均含单位"
+   ],
+   "pdf_file": "SIFV-TEXTOS SELECIONADOS SOBRE FILOSOFIA CHINESA V.pdf"
+  },
+  {
+   "recid": "17420071",
+   "doi": "10.5281/zenodo.17420071",
+   "year": "2025",
+   "title": "Série Investigação Filosófica - Textos selecionados sobre Paradoxos I",
+   "license": "cc-by-4.0",
+   "pages": 208,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "SIf- Textos selecionados sobre Paradoxos I.pdf"
+  },
+  {
+   "recid": "17420157",
+   "doi": "10.5281/zenodo.17420157",
+   "year": "2025",
+   "title": "Série Investigação Filosófica -  Textos Selecionados sobre Paradoxos II",
+   "license": "cc-by-4.0",
+   "pages": 248,
+   "entries": 5,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "SIf- Textos selecionados sobre Paradoxos II.pdf"
+  },
+  {
+   "recid": "18776708",
+   "doi": "10.5281/zenodo.18776708",
+   "year": "2026-02-24",
+   "title": "Série Investigação Filosófica - Textos selecionados de Filosofia da Vida e da Morte",
+   "license": "cc-by-4.0",
+   "pages": 171,
+   "entries": 4,
+   "flags": [],
+   "notes": [],
+   "pdf_file": "SIF_VeM_VF_260224_181132.pdf"
+  },
+  {
+   "recid": 15616889,
+   "doi": "10.5281/zenodo.15616889",
+   "year": "2024",
+   "title": "SÉRIE INVESTIGAÇÃO FILOSÓFICA - TEXTOS SELECIONADOS SOBRE FILOSOFIA DA TEOLOGIA II (PHILOSOPHICAL RESEARCH SERIES - SELECTED TEXTS ON PHILOSOPHY OF THEOLOGY II)",
+   "license": "cc-by-4.0",
+   "pages": 132,
+   "entries": 4,
+   "flags": [
+    "sep_permission_not_stated"
+   ],
+   "notes": [
+    "书内未见 SEP 授权声明（仅版权页称 organizers 对版权负责）"
+   ],
+   "pdf_file": "26.SIF - Textos selecionados sobre Filosofia da Teologia II.pdf"
+  }
+ ]
+}
