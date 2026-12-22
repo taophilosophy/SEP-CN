@@ -1,0 +1,138 @@
+{
+  "schema": "sep-cn-xref-sources/1",
+  "updated_at": "2026-12-22",
+  "sources": [
+    {
+      "id": "pt-sif-ufpel",
+      "lang": "pt",
+      "name": "Série Investigação Filosófica (SIF) — NEPFil/UFPel",
+      "kind": "book_series",
+      "url": "https://wp.ufpel.edu.br/nepfil/serie-investigacao-filosofica/",
+      "host_institution": "Universidade Federal de Pelotas (UFPel), Departamento de Filosofia / NEPFil; Universidade Federal do Amapá (UNIFAP), Grupo de Pesquisa Investigação Filosófica",
+      "editors": [
+        {
+          "name": "Eros Moreira de Carvalho",
+          "affiliation": "UFRGS",
+          "role": "organizador (vol. 12)"
+        },
+        {
+          "name": "Juliano do Carmo",
+          "affiliation": "UFPel",
+          "role": "editor-chefe"
+        },
+        {
+          "name": "Rodrigo Cid",
+          "affiliation": "UNIFAP",
+          "role": "editor"
+        }
+      ],
+      "translators_scope": "逐篇署名于篇首：Tradução: Nome (单位)；Revisão: Nome (单位)",
+      "sep_permission": {
+        "status": "granted",
+        "evidence_url": "https://zenodo.org/records/15522401",
+        "quote": "A autorização para a tradução dos verbetes da Stanford Encyclopedia of Philosophy neste volume foi obtida pelo Grupo de Pesquisa Investigação Filosófica."
+      },
+      "license_note": "CC BY 4.0（Zenodo record 15522401，metadata.license.id=cc-by-4.0）",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/pt-sif-ufpel/credit-and-license.md"
+      ],
+      "notes": "试点采用第 12 册《Textos selecionados de Filosofia da Cognição》（2022，424 页，ISBN 978-65-86440-87-9），共 7 篇均入库；Templeton grant 62166（2021–2022）资助；SEP 授权由研究组取得。"
+    },
+    {
+      "id": "ja-waseda-2024",
+      "lang": "ja",
+      "name": "早稲田法学 翻訳「道徳的責任」（Matthew Talbert, SEP 2022年秋）",
+      "kind": "journal",
+      "url": "https://waseda.repo.nii.ac.jp/records/2000639",
+      "host_institution": "早稲田大学法学会（The Waseda University Law Association）／早稲田大学リポジトリ",
+      "editors": [
+        {
+          "name": "十河隼人",
+          "affiliation": "広島修道大学法学部 准教授",
+          "role": "訳者"
+        }
+      ],
+      "translators_scope": "回次タイトル下に「十河隼人 訳」と明記；所属は researchmap で外部照合（論文本体に所属記載なし）",
+      "sep_permission": {
+        "status": "not_stated",
+        "evidence_url": "",
+        "quote": ""
+      },
+      "license_note": "早稲田大学リポジトリ open access（item_access_right=open access）；版权归早稲田大学法学会",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/ja-waseda-2024/credit-and-source.md"
+      ],
+      "notes": "3 回掲載：99(1) pp.85–110 (2023-11-20)、99(4) pp.69–79 (2024-07-15)、100(1) pp.263–279 (2024-12-20)；SEP 许可声明未见，按学术期刊译文收录（Q4 公开裁定）。"
+    },
+    {
+      "id": "zh-thepaper-2024",
+      "lang": "zh-Hans",
+      "name": "澎湃新闻·澎湃号·湃客《斯坦福哲学百科全书词条：洛克论人格同一性》（转自「法哲学与政治哲学论坛」）",
+      "kind": "article",
+      "url": "https://thepaper.cn/newsDetail_forward_28906665",
+      "host_institution": "澎湃新闻·澎湃号·湃客（原载微信公众号「法哲学与政治哲学论坛」）",
+      "editors": [
+        {
+          "name": "周飞童",
+          "affiliation": "中国社会科学院大学哲学院 外国哲学专业博士研究生",
+          "role": "译者"
+        }
+      ],
+      "translators_scope": "正文开头署「译者：周飞童，中国社会科学院大学哲学院外国哲学专业博士研究生」；另有译者说明与术语对照",
+      "sep_permission": {
+        "status": "not_stated",
+        "evidence_url": "",
+        "quote": ""
+      },
+      "license_note": "媒体公开转载；版权归原作者／译者／原发媒体；按用户 Q4 裁定全文公开，权利人异议即撤回",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/zh-thepaper-2024/credit-and-source.md"
+      ],
+      "notes": "中文他译单列 zh-Hans 层；与本项目 zh/ 隔离；页面未标所据 SEP 版次，仅标首版 2019-02-11。"
+    },
+    {
+      "id": "ru-philosophy-ru",
+      "lang": "ru",
+      "name": "Стэнфордская философская энциклопедия: переводы избранных статей (philosophy.ru)",
+      "kind": "project",
+      "url": "https://www.philosophy.ru/",
+      "host_institution": "Moscow Center for Consciousness Studies（MSU 哲学系），联合 SPbSU、HSE、IF RAN；Templeton grant 57610（2015–2018）",
+      "editors": [
+        {
+          "name": "В. В. Волков",
+          "affiliation": "Moscow Center for Consciousness Studies (MSU)",
+          "role": "editor"
+        },
+        {
+          "name": "В. В. Васильев",
+          "affiliation": "MSU / RAS（待逐人核）",
+          "role": "editor"
+        },
+        {
+          "name": "М. О. Кедрова",
+          "affiliation": "MSU（待逐人核）",
+          "role": "editor"
+        }
+      ],
+      "translators_scope": "页面引用区块仅署「под ред. Д.Б. Волкова, В.В. Васильева, М.О. Кедровой」，未见逐篇译者署名；不满足 Q2「单篇译者单位可核」→ pending",
+      "sep_permission": {
+        "status": "granted",
+        "evidence_url": "https://philosophy.ru/en/fk/fk-19/",
+        "quote": "The translations are published with a permission of the Stanford Encyclopedia of Philosophy."
+      },
+      "license_note": "页面声明经 SEP 许可；全文未入库（待逐篇译者署名核实）",
+      "admission": "pending",
+      "reason_code": "no_author",
+      "evidence": [
+        "baseline/xref/evidence/ru-philosophy-ru/credit-and-permission.md"
+      ],
+      "notes": "本轮经 Wayback Machine 读取 index 与 /ru/free_will/：目录约 54 条；条目引用页无译者姓名。按 Q2 裁定不入参照集，留来源账待补证。"
+    }
+  ]
+}

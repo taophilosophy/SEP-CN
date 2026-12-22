@@ -209,6 +209,8 @@ pub enum CheckCommand {
         #[arg(long)]
         quiet: bool,
     },
+    /// 多语种译本对照归档校验（083；ADR-0132）
+    Xref,
     TermConcepts {
         #[arg(long)]
         registry: Option<String>,
@@ -620,6 +622,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::CatalogNetwork { gate } => crate::checks::catalog_network::run(root, gate),
                     CheckCommand::PythonZero => crate::checks::python_zero::run(root),
                     CheckCommand::TocTitles => crate::checks::toc_titles::run(root),
+                    CheckCommand::Xref => crate::xref::run(root),
                     CheckCommand::TermbaseParity => crate::termbase::local_parity(root),
                 },
             }

@@ -48,6 +48,7 @@ mod task;
 mod term_hood;
 mod term_pairing;
 pub mod termbase;
+pub mod xref;
 mod yuanwen;
 
 pub use cli::{

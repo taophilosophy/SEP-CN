@@ -82,6 +82,9 @@
 | [077-image-two-copy](077-image-two-copy/spec.md) | 077 — 图片两套制：html 原始钉＋en/assets 唯一派生库 | 实施中（2026-12-05 开工） | — | ✓ | 单文件 |
 | [078-independent-security-audit](078-independent-security-audit/spec.md) | 078 — 独立全量安全审计（2026-12-08） | 执行完成（2026-12-08；结论见 `results/report.md`） | ✓ | ✓ | — |
 | [079-theme-generalization](079-theme-generalization/spec.md) | 079 — 主题通用化：核心＋预设＋按卷 TOC（2026-12-08） | 执行中（用户 2026-12-08 全部批准，含子代理滚动批准） | — | ✓ | — |
-| [080-coverage-backfill](080-coverage-backfill/spec.md) | 080 — sep-core 测试覆盖率补测（2026-12-15 立项） | 执行中（第 1 波完成，见 `results/batch-01.md`；门限 46→52→56→60，CI 实测 68.15%，终级目标已达；余低覆盖模块与 B5 二期继续） | — | ✓ | — |
+| [080-coverage-backfill](080-coverage-backfill/spec.md) | 080 — sep-core 测试覆盖率补测（2026-12-15 立项） | 执行中（第 1 波完成，见 `results/batch-01.md`；门限 46→52→56→60，终级目标已达；终态实测 CI 行覆盖 **75.32%**／本地 **79.61%**〔2026-12-20，1,222 测试〕；余低覆盖模块与 B5 二期继续） | — | ✓ | — |
+| [081-theme-site-decoupling](081-theme-site-decoupling/spec.md) | 081 — 主题与部署站去硬编码、去耦合（2026-12-20） | 完成（三仓 CI 绿；验收记录见 `results/2026-12-20-acceptance.md`） | — | ✓ | — |
+| [082-theme-out-of-box](082-theme-out-of-box/spec.md) | 082 — 主题开箱即用与部署链精简（2026-12-22） | 执行中（用户 2026-12-22 批准全部推荐方案） | — | ✓ | — |
+| [083-multilingual-xref-archive](083-multilingual-xref-archive/spec.md) | 083 — 多语种 SEP 译本对照归档任务书（2026-12-22） | 执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定「所有的都公开」；rev 1） | — | — | — |
 
-共 77 个规格目录。
+共 80 个规格目录。

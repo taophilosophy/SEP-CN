@@ -306,6 +306,11 @@ pub enum Command {
         #[arg(long)]
         quiet: bool,
     },
+    /// 多语种译本对照归档（083；ADR-0132）
+    Xref {
+        #[command(subcommand)]
+        command: crate::xref::XrefCommand,
+    },
     /// 目录与规格索引（1.1 阶段迁移）
     Specs {
         #[command(subcommand)]
@@ -405,6 +410,7 @@ pub(crate) fn dispatch(command: Command, root: &Path) -> Envelope {
         | Command::DetectUpdates { .. } => fetch::dispatch(command, root),
         Command::Termbase { .. } | Command::Merkle { .. } | Command::Registry { .. } => term::dispatch(command, root),
         Command::Catalog { .. } | Command::Specs { .. } | Command::Convert { .. } => catalog::dispatch(command, root),
+        Command::Xref { .. } => crate::xref::dispatch(&command, root),
         Command::Journal { .. } => journal::dispatch(command, root),
         Command::Clean { .. }
         | Command::Selftest
