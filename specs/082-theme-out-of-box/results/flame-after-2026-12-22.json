@@ -1,0 +1,2402 @@
+{
+  "by_viewport": [
+    {
+      "busy_ms": 70598.517,
+      "folded": "flame-1440x900-all.folded",
+      "idle_ms": 52190.562,
+      "program_ms": 51748.287,
+      "runs": 5,
+      "svg": "flame-1440x900-all.svg",
+      "top_pages": [
+        {
+          "busy_ms": 30249.922,
+          "route": "/shu-yu-biao/",
+          "viewport": "1440x900"
+        },
+        {
+          "busy_ms": 16491.647,
+          "route": "/ren-ming-biao/",
+          "viewport": "1440x900"
+        },
+        {
+          "busy_ms": 13284.751,
+          "route": "/en/c/common-knowledge/",
+          "viewport": "1440x900"
+        },
+        {
+          "busy_ms": 10097.814,
+          "route": "/en/l/logic-propositional/",
+          "viewport": "1440x900"
+        },
+        {
+          "busy_ms": 474.383,
+          "route": "/",
+          "viewport": "1440x900"
+        }
+      ],
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 5,
+          "self_ms": 3096.093
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 5,
+          "self_ms": 2380.704
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "parse",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 775.462
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 597.704
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttribute",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 557.631
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "fontSize",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 541.05
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enter",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 333.335
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 323.207
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "quoteHTML",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 320.663
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pi",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 294.455
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 5,
+          "self_ms": 262.434
+        },
+        {
+          "file": "toc.js",
+          "function": "absoluteTop",
+          "line": 18,
+          "runs": 5,
+          "self_ms": 248.055
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "allAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 241.656
+        },
+        {
+          "file": "toc.js",
+          "function": "activate",
+          "line": 64,
+          "runs": 4,
+          "self_ms": 217.107
+        },
+        {
+          "file": "theme.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 4,
+          "self_ms": 209.057
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "set",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 197.578
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 121.239
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInheritedAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 119.919
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 5,
+          "self_ms": 118.714
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 110.108
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "visitDefault",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 101.207
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeSize",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 97.582
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "handleAttributes",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 93.969
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "value",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 92.18
+        },
+        {
+          "file": "toc.js",
+          "function": "(anonymous)",
+          "line": 25,
+          "runs": 4,
+          "self_ms": 91.43
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addChildren",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 90.683
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "childNodes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 90.65
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "hasExplicit",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 89.898
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "create",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 84.366
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "Q",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 82.467
+        },
+        {
+          "file": "",
+          "function": "createElementNS",
+          "line": 0,
+          "runs": 2,
+          "self_ms": 79.614
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "C",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 79.39
+        },
+        {
+          "file": "",
+          "function": "appendChild",
+          "line": 0,
+          "runs": 4,
+          "self_ms": 75.308
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get isEmbellished",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 69.7
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 69.591
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "toSVG",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 68.996
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enrich",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 68.161
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributeList",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 66.722
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInherited",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 66.571
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setStyle",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 63.856
+        }
+      ],
+      "viewport": "1440x900"
+    },
+    {
+      "busy_ms": 228996.314,
+      "folded": "flame-390x844-all.folded",
+      "idle_ms": 67439.43,
+      "program_ms": 151017.005,
+      "runs": 5,
+      "svg": "flame-390x844-all.svg",
+      "top_pages": [
+        {
+          "busy_ms": 86479.56,
+          "route": "/shu-yu-biao/",
+          "viewport": "390x844"
+        },
+        {
+          "busy_ms": 65452.584,
+          "route": "/en/c/common-knowledge/",
+          "viewport": "390x844"
+        },
+        {
+          "busy_ms": 39860.849,
+          "route": "/ren-ming-biao/",
+          "viewport": "390x844"
+        },
+        {
+          "busy_ms": 35656.232,
+          "route": "/en/l/logic-propositional/",
+          "viewport": "390x844"
+        },
+        {
+          "busy_ms": 1547.089,
+          "route": "/",
+          "viewport": "390x844"
+        }
+      ],
+      "top_self": [
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 5,
+          "self_ms": 15109.752
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 5,
+          "self_ms": 10387.151
+        },
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 5,
+          "self_ms": 9217.028
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "parse",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 2495.206
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttribute",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 2458.283
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "fontSize",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 2111.396
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 1800.873
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 1450.02
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "quoteHTML",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 938.365
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enter",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 904.78
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "allAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 845.551
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pi",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 805.888
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 5,
+          "self_ms": 728.083
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "set",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 569.097
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pushString",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 543.572
+        },
+        {
+          "file": "theme.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 484.812
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeSize",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 472.733
+        },
+        {
+          "file": "",
+          "function": "createElementNS",
+          "line": 0,
+          "runs": 2,
+          "self_ms": 448.193
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 442.466
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "childNodes",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 433.903
+        },
+        {
+          "file": "",
+          "function": "appendChild",
+          "line": 0,
+          "runs": 3,
+          "self_ms": 416.312
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addChildren",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 400.392
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInheritedAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 393.139
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "handleAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 344.451
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "toSVG",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 334.487
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributes",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 294.769
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "visitDefault",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 293.882
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "create",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 270.132
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get isEmbellished",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 250.332
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "hasExplicit",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 242.899
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setStyle",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 238.094
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addAttributes",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 233.633
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pc",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 227.619
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributeList",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 226.194
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttributes",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 213.975
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttribute",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 212.768
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "th",
+          "line": 1,
+          "runs": 2,
+          "self_ms": 211.476
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeIsKind",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 208.209
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "value",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 199.248
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "postNext",
+          "line": 1,
+          "runs": 3,
+          "self_ms": 191.269
+        }
+      ],
+      "viewport": "390x844"
+    }
+  ],
+  "runs": [
+    {
+      "busy_ms": 474.383,
+      "elapsed_ms": 3503,
+      "folded": "flame-1440x900-home.folded",
+      "id": "/ 1440x900 light",
+      "idle_ms": 2456.238,
+      "program_ms": 428.812,
+      "route": "/",
+      "samples": 3375,
+      "svg": "flame-1440x900-home.svg",
+      "theme": "light",
+      "throttle": "none",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 9.213
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 8.802
+        },
+        {
+          "file": "toc.js",
+          "function": "absoluteTop",
+          "line": 18,
+          "runs": 1,
+          "self_ms": 6.897
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 5.028
+        },
+        {
+          "file": "toc.js",
+          "function": "headingMarks",
+          "line": 23,
+          "runs": 1,
+          "self_ms": 3.249
+        },
+        {
+          "file": "search.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 3.152
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 2.57
+        },
+        {
+          "file": "toc.js",
+          "function": "update",
+          "line": 80,
+          "runs": 1,
+          "self_ms": 2.006
+        },
+        {
+          "file": "footnotes.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 1.515
+        },
+        {
+          "file": "theme-init.js",
+          "function": "(anonymous)",
+          "line": 3,
+          "runs": 1,
+          "self_ms": 1.323
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1.176
+        },
+        {
+          "file": "theme-init.js",
+          "function": "syncHighlight",
+          "line": 7,
+          "runs": 1,
+          "self_ms": 0.64
+        }
+      ],
+      "total_ms": 2930.621,
+      "viewport": "1440x900"
+    },
+    {
+      "busy_ms": 1547.089,
+      "elapsed_ms": 12753,
+      "folded": "flame-390x844-home.folded",
+      "id": "/ 390x844 light",
+      "idle_ms": 7825.296,
+      "program_ms": 1449.532,
+      "route": "/",
+      "samples": 13523,
+      "svg": "flame-390x844-home.svg",
+      "theme": "light",
+      "throttle": "slow4g+cpu4x",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 31.875
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 18.917
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 12.352
+        },
+        {
+          "file": "search.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 10.162
+        },
+        {
+          "file": "theme-init.js",
+          "function": "syncHighlight",
+          "line": 7,
+          "runs": 1,
+          "self_ms": 6.863
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 6.155
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 3.159
+        },
+        {
+          "file": "",
+          "function": "setTimeout",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1.783
+        },
+        {
+          "file": "",
+          "function": "querySelectorAll",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1.321
+        },
+        {
+          "file": "toc.js",
+          "function": "createOutline",
+          "line": 49,
+          "runs": 1,
+          "self_ms": 1.303
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1.203
+        },
+        {
+          "file": "toc.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 0.694
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 8,
+          "runs": 1,
+          "self_ms": 0.601
+        },
+        {
+          "file": "a11y.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 0.594
+        },
+        {
+          "file": "theme.js",
+          "function": "window.addEventListener.passive",
+          "line": 82,
+          "runs": 1,
+          "self_ms": 0.575
+        }
+      ],
+      "total_ms": 9372.385,
+      "viewport": "390x844"
+    },
+    {
+      "busy_ms": 13284.751,
+      "elapsed_ms": 42124,
+      "folded": "flame-1440x900-en-c-common-knowledge.folded",
+      "id": "/en/c/common-knowledge/ 1440x900 light",
+      "idle_ms": 4210.749,
+      "program_ms": 6387.808,
+      "route": "/en/c/common-knowledge/",
+      "samples": 17577,
+      "svg": "flame-1440x900-en-c-common-knowledge.svg",
+      "theme": "light",
+      "throttle": "none",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 538.887
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "parse",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 446.738
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 316.087
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttribute",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 313.505
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 292.711
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enter",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 171.714
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 171.402
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "quoteHTML",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 156.618
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "allAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 150.396
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pi",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 131.681
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 114.181
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "set",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 104.954
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "handleAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 67.077
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 65.135
+        },
+        {
+          "file": "toc.js",
+          "function": "activate",
+          "line": 64,
+          "runs": 1,
+          "self_ms": 60.644
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInheritedAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 60.172
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeSize",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 56.091
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "childNodes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 55.276
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "C",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 52.917
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "create",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 52.684
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "visitDefault",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 52.446
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addChildren",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 50.778
+        },
+        {
+          "file": "",
+          "function": "createElementNS",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 49.855
+        },
+        {
+          "file": "",
+          "function": "appendChild",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 46.36
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 44.702
+        }
+      ],
+      "total_ms": 17495.5,
+      "viewport": "1440x900"
+    },
+    {
+      "busy_ms": 65452.584,
+      "elapsed_ms": 93560,
+      "folded": "flame-390x844-en-c-common-knowledge.folded",
+      "id": "/en/c/common-knowledge/ 390x844 light",
+      "idle_ms": 3689.424,
+      "program_ms": 40469.455,
+      "route": "/en/c/common-knowledge/",
+      "samples": 80821,
+      "svg": "flame-390x844-en-c-common-knowledge.svg",
+      "theme": "light",
+      "throttle": "slow4g+cpu4x",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 1634.413
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "parse",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 1564.668
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttribute",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 1559.315
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 1064.901
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 864.261
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "quoteHTML",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 646.621
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 611.197
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enter",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 561.604
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "allAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 554.464
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pi",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 462.318
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeSize",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 343.305
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "set",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 338.802
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "childNodes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 277.285
+        },
+        {
+          "file": "",
+          "function": "createElementNS",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 265.945
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 240.32
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addChildren",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 236.459
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "visitDefault",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 228.799
+        },
+        {
+          "file": "",
+          "function": "appendChild",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 205.169
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInheritedAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 204.74
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributeList",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 192.103
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 185.636
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "toSVG",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 180.755
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "hasExplicit",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 174.61
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 173.27
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "handleAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 170.029
+        }
+      ],
+      "total_ms": 69142.008,
+      "viewport": "390x844"
+    },
+    {
+      "busy_ms": 10097.814,
+      "elapsed_ms": 30033,
+      "folded": "flame-1440x900-en-l-logic-propositional.folded",
+      "id": "/en/l/logic-propositional/ 1440x900 light",
+      "idle_ms": 3611.719,
+      "program_ms": 3882.527,
+      "route": "/en/l/logic-propositional/",
+      "samples": 13480,
+      "svg": "flame-1440x900-en-l-logic-propositional.svg",
+      "theme": "light",
+      "throttle": "none",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 553.289
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 402.119
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "parse",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 326.571
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttribute",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 244.126
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 219.323
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "quoteHTML",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 163.349
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pi",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 162.774
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enter",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 160.833
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 151.086
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "set",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 91.407
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "allAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 91.26
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 91.232
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "hasExplicit",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 66.435
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInheritedAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 59.747
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 56.104
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "visitDefault",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 48.761
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 45.621
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "toSVG",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 44.755
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeSize",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 41.491
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addChildren",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 39.287
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "Q",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 38.077
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "computeBBox",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 37.887
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "childNodes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 35.374
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 35.147
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "standardSvgNodes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 34.645
+        }
+      ],
+      "total_ms": 13709.533,
+      "viewport": "1440x900"
+    },
+    {
+      "busy_ms": 35656.232,
+      "elapsed_ms": 57973,
+      "folded": "flame-390x844-en-l-logic-propositional.folded",
+      "id": "/en/l/logic-propositional/ 390x844 light",
+      "idle_ms": 4063.672,
+      "program_ms": 19206.806,
+      "route": "/en/l/logic-propositional/",
+      "samples": 39139,
+      "svg": "flame-390x844-en-l-logic-propositional.svg",
+      "theme": "light",
+      "throttle": "slow4g+cpu4x",
+      "top_self": [
+        {
+          "file": "tex-svg.js",
+          "function": "parse",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 922.13
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setAttribute",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 896.254
+        },
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 679.195
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 595.588
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 585.115
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 538.95
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pi",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 343.57
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "enter",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 343.176
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "quoteHTML",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 291.142
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "allAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 291.087
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "set",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 216.137
+        },
+        {
+          "file": "",
+          "function": "appendChild",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 205.461
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setInheritedAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 188.399
+        },
+        {
+          "file": "",
+          "function": "createElementNS",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 182.248
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "handleAttributes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 174.422
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "addChildren",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 163.323
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "childNodes",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 156.02
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 155.072
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "toSVG",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 153.732
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "get isEmbellished",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 149.837
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "create",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 125.084
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "th",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 122.718
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "setStyle",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 117.877
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "nodeSize",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 112.527
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pc",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 110.257
+        }
+      ],
+      "total_ms": 39719.904,
+      "viewport": "390x844"
+    },
+    {
+      "busy_ms": 16491.647,
+      "elapsed_ms": 31159,
+      "folded": "flame-1440x900-ren-ming-biao.folded",
+      "id": "/ren-ming-biao/ 1440x900 light",
+      "idle_ms": 9334.205,
+      "program_ms": 14118.137,
+      "route": "/ren-ming-biao/",
+      "samples": 30298,
+      "svg": "flame-1440x900-ren-ming-biao.svg",
+      "theme": "light",
+      "throttle": "none",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 1992.086
+        },
+        {
+          "file": "toc.js",
+          "function": "absoluteTop",
+          "line": 18,
+          "runs": 1,
+          "self_ms": 72.683
+        },
+        {
+          "file": "theme.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 71.438
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 53.983
+        },
+        {
+          "file": "toc.js",
+          "function": "activate",
+          "line": 64,
+          "runs": 1,
+          "self_ms": 44.636
+        },
+        {
+          "file": "toc.js",
+          "function": "(anonymous)",
+          "line": 25,
+          "runs": 1,
+          "self_ms": 23.445
+        },
+        {
+          "file": "",
+          "function": "querySelectorAll",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 17.118
+        },
+        {
+          "file": "math.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 9.935
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 9.883
+        },
+        {
+          "file": "",
+          "function": "getComputedStyle",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 9.534
+        },
+        {
+          "file": "toc.js",
+          "function": "headingMarks",
+          "line": 23,
+          "runs": 1,
+          "self_ms": 9.433
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 8,
+          "runs": 1,
+          "self_ms": 6.742
+        },
+        {
+          "file": "toc.js",
+          "function": "markAt",
+          "line": 35,
+          "runs": 1,
+          "self_ms": 6.673
+        },
+        {
+          "file": "toc.js",
+          "function": "update",
+          "line": 80,
+          "runs": 1,
+          "self_ms": 6.249
+        },
+        {
+          "file": "theme-init.js",
+          "function": "syncHighlight",
+          "line": 7,
+          "runs": 1,
+          "self_ms": 6.151
+        },
+        {
+          "file": "",
+          "function": "setTimeout",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 4.437
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 4.229
+        },
+        {
+          "file": "search.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 3.943
+        },
+        {
+          "file": "copy-code.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 3.25
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 2.963
+        },
+        {
+          "file": "toc.js",
+          "function": "(anonymous)",
+          "line": 166,
+          "runs": 1,
+          "self_ms": 2.431
+        },
+        {
+          "file": "toc.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 1.332
+        },
+        {
+          "file": "toc.js",
+          "function": "createOutline",
+          "line": 49,
+          "runs": 1,
+          "self_ms": 1.318
+        },
+        {
+          "file": "toc.js",
+          "function": "schedule",
+          "line": 163,
+          "runs": 1,
+          "self_ms": 1.317
+        },
+        {
+          "file": "",
+          "function": "requestAnimationFrame",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1.274
+        }
+      ],
+      "total_ms": 25825.852,
+      "viewport": "1440x900"
+    },
+    {
+      "busy_ms": 39860.849,
+      "elapsed_ms": 65681,
+      "folded": "flame-390x844-ren-ming-biao.folded",
+      "id": "/ren-ming-biao/ 390x844 light",
+      "idle_ms": 17960.798,
+      "program_ms": 29291.555,
+      "route": "/ren-ming-biao/",
+      "samples": 56518,
+      "svg": "flame-390x844-ren-ming-biao.svg",
+      "theme": "light",
+      "throttle": "slow4g+cpu4x",
+      "top_self": [
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 6842.601
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 3267.893
+        },
+        {
+          "file": "theme.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 173.7
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 117.702
+        },
+        {
+          "file": "",
+          "function": "requestAnimationFrame",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 36.514
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 20.904
+        },
+        {
+          "file": "",
+          "function": "querySelectorAll",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 15.963
+        },
+        {
+          "file": "math.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 15.323
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 15.21
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 8,
+          "runs": 1,
+          "self_ms": 11.038
+        },
+        {
+          "file": "",
+          "function": "setTimeout",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 10.311
+        },
+        {
+          "file": "",
+          "function": "querySelector",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 8.996
+        },
+        {
+          "file": "toc.js",
+          "function": "update",
+          "line": 80,
+          "runs": 1,
+          "self_ms": 7.448
+        },
+        {
+          "file": "search.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 7.316
+        },
+        {
+          "file": "theme-init.js",
+          "function": "(anonymous)",
+          "line": 3,
+          "runs": 1,
+          "self_ms": 2.937
+        },
+        {
+          "file": "theme-init.js",
+          "function": "syncHighlight",
+          "line": 7,
+          "runs": 1,
+          "self_ms": 2.339
+        },
+        {
+          "file": "copy-code.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 2.336
+        },
+        {
+          "file": "toc.js",
+          "function": "createOutline",
+          "line": 49,
+          "runs": 1,
+          "self_ms": 1.721
+        },
+        {
+          "file": "nav.js",
+          "function": "markCurrent",
+          "line": 197,
+          "runs": 1,
+          "self_ms": 1.668
+        },
+        {
+          "file": "theme.js",
+          "function": "window.addEventListener.passive",
+          "line": 82,
+          "runs": 1,
+          "self_ms": 1.271
+        },
+        {
+          "file": "theme.js",
+          "function": "applyTopState",
+          "line": 64,
+          "runs": 1,
+          "self_ms": 1.23
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1.19
+        },
+        {
+          "file": "nav.js",
+          "function": "(anonymous)",
+          "line": 248,
+          "runs": 1,
+          "self_ms": 0.986
+        },
+        {
+          "file": "catalog.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 0.76
+        },
+        {
+          "file": "nav.js",
+          "function": "initGroups",
+          "line": 168,
+          "runs": 1,
+          "self_ms": 0.7
+        }
+      ],
+      "total_ms": 57821.647,
+      "viewport": "390x844"
+    },
+    {
+      "busy_ms": 30249.922,
+      "elapsed_ms": 70822,
+      "folded": "flame-1440x900-shu-yu-biao.folded",
+      "id": "/shu-yu-biao/ 1440x900 light",
+      "idle_ms": 32577.651,
+      "program_ms": 26931.003,
+      "route": "/shu-yu-biao/",
+      "samples": 67530,
+      "svg": "flame-1440x900-shu-yu-biao.svg",
+      "theme": "light",
+      "throttle": "none",
+      "top_self": [
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 1623.089
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "fontSize",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 501.713
+        },
+        {
+          "file": "theme.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 121.126
+        },
+        {
+          "file": "toc.js",
+          "function": "absoluteTop",
+          "line": 18,
+          "runs": 1,
+          "self_ms": 113.49
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 108.967
+        },
+        {
+          "file": "toc.js",
+          "function": "activate",
+          "line": 64,
+          "runs": 1,
+          "self_ms": 80.427
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "value",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 72.987
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 62.294
+        },
+        {
+          "file": "toc.js",
+          "function": "(anonymous)",
+          "line": 25,
+          "runs": 1,
+          "self_ms": 57.822
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 50.065
+        },
+        {
+          "file": "",
+          "function": "setTimeout",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 39.347
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "next",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 37.379
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 32.011
+        },
+        {
+          "file": "toc.js",
+          "function": "markAt",
+          "line": 35,
+          "runs": 1,
+          "self_ms": 30.888
+        },
+        {
+          "file": "",
+          "function": "getComputedStyle",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 27.987
+        },
+        {
+          "file": "",
+          "function": "querySelectorAll",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 26.857
+        },
+        {
+          "file": "toc.js",
+          "function": "update",
+          "line": 80,
+          "runs": 1,
+          "self_ms": 20.023
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "find",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 16.014
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttribute",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 15.78
+        },
+        {
+          "file": "search.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 14.631
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "defineChars",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 14.424
+        },
+        {
+          "file": "",
+          "function": "requestAnimationFrame",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 13.939
+        },
+        {
+          "file": "math.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 13.293
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "flattenRanges",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 11.396
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "firstChild",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 10.711
+        }
+      ],
+      "total_ms": 62827.573,
+      "viewport": "1440x900"
+    },
+    {
+      "busy_ms": 86479.56,
+      "elapsed_ms": 130275,
+      "folded": "flame-390x844-shu-yu-biao.folded",
+      "id": "/shu-yu-biao/ 390x844 light",
+      "idle_ms": 33900.24,
+      "program_ms": 60599.657,
+      "route": "/shu-yu-biao/",
+      "samples": 154422,
+      "svg": "flame-390x844-shu-yu-biao.svg",
+      "theme": "light",
+      "throttle": "slow4g+cpu4x",
+      "top_self": [
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 15036.282
+        },
+        {
+          "file": "",
+          "function": "(garbage collector)",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 5950.194
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "fontSize",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 1983.496
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "pushString",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 537.904
+        },
+        {
+          "file": "",
+          "function": "scrollTo",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 318.969
+        },
+        {
+          "file": "theme.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 293.477
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "value",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 152.479
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 140.384
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "kind",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 114.124
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "firstChild",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 84.584
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "defineChars",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 75.657
+        },
+        {
+          "file": "",
+          "function": "querySelectorAll",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 65.153
+        },
+        {
+          "file": "",
+          "function": "requestAnimationFrame",
+          "line": 0,
+          "runs": 1,
+          "self_ms": 47.498
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "next",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 46.448
+        },
+        {
+          "file": "math.js",
+          "function": "(anonymous)",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 35.433
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "s",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 35.216
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "i",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 33.953
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "find",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 31.535
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "findMathFromStrings",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 31.363
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "getAttribute",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 31.077
+        },
+        {
+          "file": "theme.js",
+          "function": "updateTopState",
+          "line": 73,
+          "runs": 1,
+          "self_ms": 28.944
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "handleContainer",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 26.191
+        },
+        {
+          "file": "toc.js",
+          "function": "update",
+          "line": 80,
+          "runs": 1,
+          "self_ms": 23.698
+        },
+        {
+          "file": "",
+          "function": "(anonymous)",
+          "line": 8,
+          "runs": 1,
+          "self_ms": 22.435
+        },
+        {
+          "file": "tex-svg.js",
+          "function": "sort",
+          "line": 1,
+          "runs": 1,
+          "self_ms": 19.26
+        }
+      ],
+      "total_ms": 120379.8,
+      "viewport": "390x844"
+    }
+  ],
+  "schema": "sepctl-flame/1"
+}
