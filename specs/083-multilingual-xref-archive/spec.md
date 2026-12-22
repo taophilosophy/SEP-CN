@@ -238,6 +238,7 @@ baseline/xref/
 
 * rev 0（2026-12-22）：初稿；完成首轮普查（俄、葡、波斯、日、土、中他译；意／法／西／德／韩未证实）；提出准入线、schema、目录、门禁四件套与试金石；待用户裁定 Q1–Q7。
 * rev 1（2026-12-22）：用户裁定记录（见 §9）；开工 P1/P2；Q4 改为**全文全部公开**（用户承担版权风险）。
+* rev 2（2026-12-22）：SIF 42 册全量抓取落地（230 条 SEP 记录；227 admitted＋3 pending）；新增 `pt-sif-ufpel-*`/`zh-sif-ufpel-17203290` 条目与来源。
 
 ## 9 用户裁定（2026-12-22 18:17）
 
@@ -284,6 +285,13 @@ baseline/xref/
 
 - **葡 SIF 42 册已全量核完**（Zenodo `gpif2025` 社区）：42 册均 CC BY 4.0；237 篇；40 册有书内 SEP 授权声明；`Teologia II`（15616889）与 `Teologia III`（15616939）书内无授权声明；237 篇中 236 篇书内有可核译者单位，唯《Filosofia das Emoções》（15616460）第 1 篇译者 Flávio Williges 书内无单位待外部核；第 38 册（17203290）为葡中双语（葡 3 篇＋中 3 篇）。详见 `results/p1-2026-12-22.md` 与 `results/sif-audit-2026-12-22.json`。
 - 其他 P1：philosophy.ru／brickofknowledge 维持 pending（无逐篇译者）；土耳其 Öncül Analitik Felsefe 有译者名无单位；波斯 Qoqnoos 官网 1–11 合集＋单册有译者名无单位；日 早稻田 1 条已入 pilot，CiNii 其余 19 条多为引文非译本；意／法／西／德／韩仍未证实成规模项目。
+
+### 10.5 P2 落地（2026-12-22 晚）
+
+- SIF 42 册全量落库：`catalog.jsonl` 232 条（SIF 230＝`pt-sif-ufpel` 227［224 admitted＋3 pending］＋`zh-sif-ufpel-17203290` 3 admitted；另有 ja 1、zh 1）；`texts/` 共 229 个 admitted 正文；`sep check xref` 0 违规。详见 `results/p2-sif-2026-12-22.md`。
+- 计数修正：P1 237 → 230（去组织者名单误命中 1、IEP《Encarnação》非 SEP 1、第 30 册 11 个正文/补篇合并为 6 条减 5）。
+- 3 条 pending：`15547043__xunzi`（Leandro Ferrari 无院校单位）、`19637924__affirmative-action`（Peri Alexander da Silveira）、`19637924__hate-speech`（Lucas Melchior）；不入参照集。
+- 42 册 CC BY 4.0；40/42 书内有 SEP 授权；Teologia II/III（15616889/15616939）逐条 rights_note 标注。
 
 ### 10.4 待续（P1 剩余）
 

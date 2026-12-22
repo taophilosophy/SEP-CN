@@ -30,15 +30,16 @@
       "sep_permission": {
         "status": "granted",
         "evidence_url": "https://zenodo.org/records/15522401",
-        "quote": "A autorização para a tradução dos verbetes da Stanford Encyclopedia of Philosophy neste volume foi obtida pelo Grupo de Pesquisa Investigação Filosófica."
+        "quote": "A autorização para a tradução dos verbetes da Stanford Encyclopedia of Philosophy neste volume foi obtida pelo Grupo de Pesquisa Investigação Filosófica. (40/42 册；Teologia II/III 未检得)"
       },
       "license_note": "CC BY 4.0（Zenodo record 15522401，metadata.license.id=cc-by-4.0）",
       "admission": "admitted",
       "reason_code": "",
       "evidence": [
-        "baseline/xref/evidence/pt-sif-ufpel/credit-and-license.md"
+        "baseline/xref/evidence/pt-sif-ufpel/credit-and-license.md",
+        "baseline/xref/evidence/pt-sif-ufpel/all-volumes-2026-12-22.md"
       ],
-      "notes": "试点采用第 12 册《Textos selecionados de Filosofia da Cognição》（2022，424 页，ISBN 978-65-86440-87-9），共 7 篇均入库；Templeton grant 62166（2021–2022）资助；SEP 授权由研究组取得。"
+      "notes": "全量 42 册（Zenodo gpif2025；2026-12-22 核验）：42 册均 CC BY 4.0；共 230 条 SIF 译文记录（本来源 pt 227 条＝224 admitted＋3 pending；第 38 册中文 3 条另立 zh-sif-ufpel-17203290）。书内 SEP 授权 40/42 册；Teologia II（15616889）与 Teologia III（15616939）未检得授权声明（已逐条 rights_note）。3 条 pending（无院校单位）：Xunzi（Leandro Ferrari）、Ação Afirmativa（Peri Alexander da Silveira）、Discurso de Ódio（Lucas Melchior）。非 SEP 条目：《Encarnação》（第 25 册，David Werther，译自 IEP）未入库。第 30 册 11 个正文/补篇合并为 6 条。"
     },
     {
       "id": "ja-waseda-2024",
@@ -133,6 +134,39 @@
         "baseline/xref/evidence/ru-philosophy-ru/credit-and-permission.md"
       ],
       "notes": "本轮经 Wayback Machine 读取 index 与 /ru/free_will/：目录约 54 条；条目引用页无译者姓名。按 Q2 裁定不入参照集，留来源账待补证。"
+    },
+    {
+      "id": "zh-sif-ufpel-17203290",
+      "lang": "zh-Hans",
+      "name": "Série Investigação Filosófica 第 38 册《Filosofia Chinesa V》中文译文（Mohism、Mohist Canons、School of Names）",
+      "kind": "book_series_part",
+      "url": "https://zenodo.org/records/17203290",
+      "host_institution": "Universidade Federal de Pelotas (UFPel), Departamento de Filosofia / NEPFil; Universidade Federal do Amapá (UNIFAP), Grupo de Pesquisa Investigação Filosófica",
+      "editors": [
+        {
+          "name": "Pedro Regis Cabral",
+          "affiliation": "Universidade de Macau（博士）",
+          "role": "organizador"
+        },
+        {
+          "name": "Matheus Oliva da Costa",
+          "affiliation": "UNIFESP/USP（博士后）",
+          "role": "organizador"
+        }
+      ],
+      "translators_scope": "中文半逐篇署「作者／翻译／校对」；译者单位见书末中葡双语简介",
+      "sep_permission": {
+        "status": "granted",
+        "evidence_url": "https://zenodo.org/records/17203290",
+        "quote": "We’d like to thank the Editors of the Stanford Encyclopedia of Philosophy, mainly Prof. Dr. Edward Zalta, for granting permission to translate and to publish this entry."
+      },
+      "license_note": "CC BY 4.0（Zenodo record 17203290）",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/zh-sif-ufpel-17203290/credit-and-license.md"
+      ],
+      "notes": "第 38 册葡中双语；中文 3 条（zh-Hans）与本来源对应，葡文 3 条在 pt-sif-ufpel。"
     }
   ]
 }
