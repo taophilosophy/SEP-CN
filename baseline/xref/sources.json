@@ -167,6 +167,28 @@
         "baseline/xref/evidence/zh-sif-ufpel-17203290/credit-and-license.md"
       ],
       "notes": "第 38 册葡中双语；中文 3 条（zh-Hans）与本来源对应，葡文 3 条在 pt-sif-ufpel。"
+    },
+    {
+      "id": "weixin-cn",
+      "lang": "zh-Hans",
+      "name": "微信公众号 SEP 词条中译（多号）",
+      "kind": "article",
+      "url": "weixin://公众号/<号名>",
+      "host_institution": "各译者所在高校或研究机构（逐条见 translator.affiliation）",
+      "editors": [],
+      "translators_scope": "逐篇署名；单位见正文或公众号编者按",
+      "sep_permission": {
+        "status": "not_stated",
+        "evidence_url": "",
+        "quote": ""
+      },
+      "license_note": "公开推送；版权归原作者、译者、公众号；按 Q4 全文公开，权利人异议即撤回；现无稳定 URL，正文暂未入库",
+      "admission": "pending",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/weixin-cn/survey-2026-12-23.md"
+      ],
+      "notes": "2026-12-23 P3 普查：搜狗微信与腾讯元宝搜索在本机均被验证码拦截；按用户 D 裁定以公众号名为 url 登记为 pending。"
     }
   ]
 }
