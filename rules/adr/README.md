@@ -163,3 +163,4 @@
 | [0129](0129-术语指纹算法与profile版本规则.md) | 术语指纹算法与 profile 版本规则（TBD-08；SHA-256＋长度前缀编码＋字段序、TBX 逻辑指纹 v1、Merkle 树／扁平／集合三形态、奇节点提升、64 KiB 流式；`sortProfile v1` 与 profileVersion／指纹版本升版与迁移；编号因 0128 占用顺延） | accepted |
 
 | [0130](0130-站点身份契约扩展与主题工具下沉.md) | 站点身份契约扩展与主题工具下沉（081：site.toml 首选名＋language_labels＋[build]；preset i18n 层；TOC 分组 key 本地化；hooks 契约；sepctl eagar/smoke/linkcheck/browser 选项；站点 QA 去 Bun/Playwright） | accepted |
+| [0131](0131-主题开箱即用与构建器下沉主题.md) | 主题开箱即用与构建器下沉主题（082：sepctl site build/init、GitBook 通用暂存、构建器下沉主题、配置统一到 zola.toml [extra.sep.site]、复合 action 与精简工作流、README 精简＋docs） | accepted |
