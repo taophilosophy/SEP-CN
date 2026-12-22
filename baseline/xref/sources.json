@@ -43,7 +43,7 @@
     {
       "id": "ja-waseda-2024",
       "lang": "ja",
-      "name": "早稲田法学 翻訳「道徳的責任」（Matthew Talbert, SEP 2022年秋）",
+      "name": "早稲田法学 翻訳“道徳的責任”（Matthew Talbert, SEP 2022年秋）",
       "kind": "journal",
       "url": "https://waseda.repo.nii.ac.jp/records/2000639",
       "host_institution": "早稲田大学法学会（The Waseda University Law Association）／早稲田大学リポジトリ",
@@ -54,7 +54,7 @@
           "role": "訳者"
         }
       ],
-      "translators_scope": "回次タイトル下に「十河隼人 訳」と明記；所属は researchmap で外部照合（論文本体に所属記載なし）",
+      "translators_scope": "回次タイトル下に“十河隼人 訳”と明記；所属は researchmap で外部照合（論文本体に所属記載なし）",
       "sep_permission": {
         "status": "not_stated",
         "evidence_url": "",
@@ -71,10 +71,10 @@
     {
       "id": "zh-thepaper-2024",
       "lang": "zh-Hans",
-      "name": "澎湃新闻·澎湃号·湃客《斯坦福哲学百科全书词条：洛克论人格同一性》（转自「法哲学与政治哲学论坛」）",
+      "name": "澎湃新闻·澎湃号·湃客《斯坦福哲学百科全书词条：洛克论人格同一性》（转自“法哲学与政治哲学论坛”）",
       "kind": "article",
       "url": "https://thepaper.cn/newsDetail_forward_28906665",
-      "host_institution": "澎湃新闻·澎湃号·湃客（原载微信公众号「法哲学与政治哲学论坛」）",
+      "host_institution": "澎湃新闻·澎湃号·湃客（原载微信公众号“法哲学与政治哲学论坛”）",
       "editors": [
         {
           "name": "周飞童",
@@ -82,7 +82,7 @@
           "role": "译者"
         }
       ],
-      "translators_scope": "正文开头署「译者：周飞童，中国社会科学院大学哲学院外国哲学专业博士研究生」；另有译者说明与术语对照",
+      "translators_scope": "正文开头署“译者：周飞童，中国社会科学院大学哲学院外国哲学专业博士研究生”；另有译者说明与术语对照",
       "sep_permission": {
         "status": "not_stated",
         "evidence_url": "",
@@ -120,7 +120,7 @@
           "role": "editor"
         }
       ],
-      "translators_scope": "页面引用区块仅署「под ред. Д.Б. Волкова, В.В. Васильева, М.О. Кедровой」，未见逐篇译者署名；不满足 Q2「单篇译者单位可核」→ pending",
+      "translators_scope": "页面引用区块仅署“под ред. Д.Б. Волкова, В.В. Васильева, М.О. Кедровой”，未见逐篇译者署名；不满足 Q2“单篇译者单位可核”→ pending",
       "sep_permission": {
         "status": "granted",
         "evidence_url": "https://philosophy.ru/en/fk/fk-19/",

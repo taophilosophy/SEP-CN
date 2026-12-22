@@ -8,7 +8,7 @@
 `admitted` 须同时满足：
 
 1. **人证**：译者／编者实名，且可核其学术或机构单位（论文未印时，机构主页／researchmap 等外部证据可作单位证据，但须记入 `notes` 与 `evidence`）；SEP 原文作者与单位不替代译者署名。
-2. **非机翻**：无 ChatGPT／DeepL／Google Translate／「机器翻译」「AI 翻译」标注；「机翻＋人工校对」仍判机翻。
+2. **非机翻**：无 ChatGPT／DeepL／Google Translate／“机器翻译”“AI 翻译”标注；“机翻＋人工校对”仍判机翻。
 3. **非本项目**：排除 `taophilosophy/SEP-CN`、`Rivensa/SEP-CN` 及其镜像／分叉／衍生。
 4. **来源可溯**：学术期刊、学术出版社、大学机构库、获 SEP 许可的学术项目、有署名单位的公开译文；记录 URL、抓取日、所据 SEP 版次（无则 `edition_unknown`）、原始与规范化 SHA-256、许可／权利说明（可为 `not_stated`）。
 5. `pending` 不入参照集；`rejected` 必填 `reason_code`（`self_project`、`machine_translation`、`ai_translation`、`no_author`、`no_affiliation`、`anonymous`、`nonacademic`、`unreachable`、`copyright`、`duplicate`、`other`）。
@@ -40,11 +40,11 @@ baseline/xref/
 - 定位：按节标题对应，不假设段落对齐；记录 `xref:<item_id>@<section>` 于审校记录。
 - 用途：术语译法佐证（仍须按 `rules/03` 查证）、长难句歧义探测、疑似漏译／错译提示、版本差异提示。
 - 冲突：以 `en/` 为准；疑 `en/`／`html/` 有误走 `baseline/en-errata/` 勘误流程。
-- 禁项：不得整段抄入 `zh/`；不得以「某外译本如此」替代术语查证；不得在正文引用外译本。
+- 禁项：不得整段抄入 `zh/`；不得以“某外译本如此”替代术语查证；不得在正文引用外译本。
 
 ## 4 公开归档与撤回（Q4 裁定）
 
-用户 2026-12-22 明示「所有的都公开」：`texts/` 全文入库公开仓。各条目 `rights_note` 记权利状态（葡 SIF：CC BY 4.0；日 早稻田：机构库 open access；中 澎湃：公开转载）。
+用户 2026-12-22 明示“所有的都公开”：`texts/` 全文入库公开仓。各条目 `rights_note` 记权利状态（葡 SIF：CC BY 4.0；日 早稻田：机构库 open access；中 澎湃：公开转载）。
 
 权利人异议时：删除对应 `texts/…md`、`catalog.jsonl` 行与 `evidence` 证据，并在 `sources.json` 该源 `notes` 记撤回日期；`sep check xref` 不要求已撤回条目存在。
 
