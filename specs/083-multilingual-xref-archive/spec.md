@@ -239,6 +239,7 @@ baseline/xref/
 * rev 0（2026-12-22）：初稿；完成首轮普查（俄、葡、波斯、日、土、中他译；意／法／西／德／韩未证实）；提出准入线、schema、目录、门禁四件套与试金石；待用户裁定 Q1–Q7。
 * rev 1（2026-12-22）：用户裁定记录（见 §9）；开工 P1/P2；Q4 改为**全文全部公开**（用户承担版权风险）。
 * rev 2（2026-12-22）：SIF 42 册全量抓取落地（230 条 SEP 记录；227 admitted＋3 pending）；新增 `pt-sif-ufpel-*`/`zh-sif-ufpel-17203290` 条目与来源。
+* rev 3（2026-12-23）：P4 公众号标题一致性核对与全文归档：73 条 `weixin-cn` 条目逐条对照 `zh/SUMMARY.md`、`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`（38 一致／35 需关注）；9 条升 admitted 全文入 `texts/zh-Hans/`，13 条 pending／rejected 存正文快照，2 条仅存目；报告 `results/p4-title-consistency-2026-12-23.md`（机读 `.tsv`）。
 
 ## 9 用户裁定（2026-12-22 18:17）
 
@@ -292,6 +293,14 @@ baseline/xref/
 - 计数修正：P1 237 → 230（去组织者名单误命中 1、IEP《Encarnação》非 SEP 1、第 30 册 11 个正文/补篇合并为 6 条减 5）。
 - 3 条 pending：`15547043__xunzi`（Leandro Ferrari 无院校单位）、`19637924__affirmative-action`（Peri Alexander da Silveira）、`19637924__hate-speech`（Lucas Melchior）；不入参照集。
 - 42 册 CC BY 4.0；40/42 书内有 SEP 授权；Teologia II/III（15616889/15616939）逐条 rights_note 标注。
+
+### 10.6 P4 公众号标题核对与全文归档（2026-12-23）
+
+- 范围：`catalog.jsonl` 中 `source_id=weixin-cn` 的全部 73 条（截至 2026-12-23 06:20 快照；P3 主表、P3 补遗、P4 新抓 21 篇＋并发补遗 ancient-soul）；逐条对照 SUMMARY 标题、术语表、人名表，产出 `results/p4-title-consistency-2026-12-23.md` 与 `.tsv`。
+- 结论：38 条一致／35 条需关注（14 一般不一致、8 与 SUMMARY 不一致但合术语表、4 简称、2 亦作形、2 标点、1 意译、1 旧题、1 非译文、1 选译篇名、1 与 SUMMARY 一致但与术语表不一致）。
+- 全文：直抓 21 篇 mp.weixin.qq.com 原文＋并发补遗 ancient-soul 1 篇；9 条升 admitted（consequentialism-rule、reasons-agent、liberty-positive-negative、hedonism、impartiality、qualia-philontier、epistemology、metaphysics、ancient-soul），全文入 `texts/zh-Hans/`；13 条 pending／rejected 存 `evidence/weixin-cn/snapshots/`；2 条（history、moral-luck）遇验证页仅存目。`weixin-cn` 来源升 admitted（多号容器，单条仍逐条按 Q2）。
+- 术语／人名：只读核对 TBX 渲染表，未手改 `zh/shu-yu-biao.md`／`zh/ren-ming-biao.md`、未写 TBX；既有表间冲突列入报告 §6 移交 073 写队列裁定。
+- 证据：`baseline/xref/evidence/weixin-cn/p4-2026-12-23.md`；`sep check xref` 0 违规。
 
 ### 10.4 待续（P1 剩余）
 
