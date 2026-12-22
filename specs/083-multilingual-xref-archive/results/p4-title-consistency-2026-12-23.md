@@ -1,7 +1,7 @@
 # 083 P4：微信公众号 SEP 词条标题翻译核对与全文归档（2026-12-23）
 
 > 依据：用户 2026-12-23 指令；`specs/083-multilingual-xref-archive/spec.md` rev 1（Q2 准入线、Q4 全文公开）；`rules/03-terminology.md`；`specs/073-residual-consolidation/ren-wu-shu-073.md` §0.2（TBX 单一事实源，禁手改装配产物）。
-> 范围：`baseline/xref/catalog.jsonl` 中 `source_id=weixin-cn` 的全部 73 条（截至 2026-12-23 06:20 快照：P3 主表 4 条＋P3 补遗 4＋32＋2＋1 条＋P4 新抓 21 篇）；另附 P3 报告所列未入账候选。
+> 范围：`baseline/xref/catalog.jsonl` 中 `source_id=weixin-cn` 的全部 73 条（收尾快照：P3 主表 4 条＋P3 补遗 4＋32＋2＋1 条＋P4 新抓 21 篇）；另附 P3 报告所列未入账候选。
 > 机读表：`results/p4-title-consistency-2026-12-23.tsv`（73 行，逐条列原词条、公众号标题、术语、人名表、判断、差异、083 处理）；抓取证据：`baseline/xref/evidence/weixin-cn/p4-2026-12-23.md`。
 
 ## 1 方法与口径
@@ -18,7 +18,7 @@
 - **标题一致性**：73 条中 38 条与 SUMMARY 一致（含 1 条用登记亦作形、1 条按实际页标题校正 P3 记录），35 条需关注：一般不一致 14 条、与 SUMMARY 不一致但合术语表 8 条、简称 4 条、用登记亦作形 2 条、标点 2 条、意译标题 1 条、旧题／通名 1 条、非译文 1 条、选译篇名 1 条、与 SUMMARY 一致但与术语表不一致 1 条（hedonism）。
 - **重点不一致（已归档全文）**：ancient-soul（斐多中的灵魂理论／古代灵魂理论）、reasons-agent（行为理由／行动的原因）、impartiality（不偏不倚性／公正）、qualia（感受质／感质）、epistemology（知识论／认识论）、essential-accidental（本质与偶性／本质属性与偶然属性）、law-interpretivist（法律诠释主义／法律解释主义）、rule-of-law（法治／法治与程序正义）、rawls（约翰.罗尔斯）、war（正义战争理论）、history（历史哲学／历史与史学史哲学）、property（财产权与所有权／财产和所有权）。
 - **口径备注**：liberty-positive-negative 实际抓取页标题“积极自由和消极自由”与 SUMMARY 一致；P3 曾记“消极自由与积极自由”，已按页面校正（见 TSV）。
-- **全文纳入**：成功抓取 22 篇（P4 直抓 21＋并发补遗 ancient-soul 1）；9 条升 `admitted` 并全文入 `texts/zh-Hans/`（consequentialism-rule、reasons-agent、liberty-positive-negative、hedonism、impartiality、qualia-philontier、epistemology、metaphysics、ancient-soul）；13 条 pending／rejected 存正文快照；2 条（history、moral-luck）抓取遇验证页仅存目。P3 其余 49 条 pending 维持原状。
+- **全文纳入**：成功抓取 24 篇（P4 直抓 21＋并发补遗 ancient-soul、adorno、legitimacy 3）；11 条升 `admitted` 并全文入 `texts/zh-Hans/`（consequentialism-rule、reasons-agent、liberty-positive-negative、adorno、legitimacy、hedonism、impartiality、qualia、epistemology、metaphysics、ancient-soul）；13 条 pending／rejected 存正文快照；2 条（history、moral-luck）抓取遇验证页仅存目。P3 其余 47 条 pending 维持原状。
 - **表间既有冲突（非公众号独有）**：hedonism（享乐主义／快乐主义）、impartiality（公正／公正性）、rule-of-law（法治与程序正义／法治）、history（历史与史学史哲学／历史哲学）、epistemology-virtue（美德认识论／德性知识论）、perfectionism-moral（完美主义／至善论）、meritocracy（优绩主义／贤能政治）、legitimacy（政治合法性／正当性）、hume-moral 与 smith-moral-political（伦理学／道德哲学）、property（财产和所有权／属性、财产权、所有权）；人名表 Malebranche（马勒布朗士／SUMMARY 马勒伯朗士）、Pascal（布莱兹／SUMMARY 布莱士）等。按 073 口径只读核对、未手改两表，差异列入移交清单待裁定。
 
 ## 3 重点不一致条目逐条表
@@ -45,8 +45,8 @@
 | elisabeth-bohemia／普法尔茨的伊丽莎白公主 | 波西米亚公主伊丽莎白（政治哲学研究／unknown） | 不涉及 | Elisabeth, Princess of Bohemia→普法尔茨的伊丽莎白公主 | 不一致 | SUMMARY/人名表作“普法尔茨的伊丽莎白公主”，公众号作“波西米亚公主伊丽莎白”：头衔与语序均异。 | pending；仅存目，无全文 |
 | bodin／让·博丹 | 若望·博丹（政治哲学研究／unknown） | 不涉及 | Bodin, Jean→让·博丹 | 不一致 | SUMMARY/人名表作“让·博丹”，公众号作“若望·博丹”（天主教译名）。 | pending；仅存目，无全文 |
 | pascal／布莱士·帕斯卡 | 帕斯卡尔（政治哲学研究／unknown） | Pascal’s Wager→帕斯卡尔赌注（亦作“帕斯卡赌注”） | Pascal, Blaise→布莱兹·帕斯卡 | 不一致 | SUMMARY 作“布莱士·帕斯卡”，人名表作“布莱兹·帕斯卡”，公众号作“帕斯卡尔”；三处用字不一，且人名表与 SUMMARY 的“兹/士”已先不一致。 | pending；仅存目，无全文 |
-| adorno／西奥多·W·阿多诺 | 西奥多·W. 阿多诺（政治哲学研究／unknown） | 不涉及 | Theodor W. Adorno→西奥多·W·阿多诺 | 不一致（标点） | SUMMARY/人名表作“西奥多·W·阿多诺”，公众号作“西奥多·W. 阿多诺”：半角句点加空格代间隔号。 | pending；仅存目，无全文 |
-| legitimacy／政治合法性 | 政治正当性（政治哲学研究／unknown） | legitimacy→正当性（政治哲学；与 legality 合法性分列） | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“政治合法性”，公众号/术语表作“政治正当性”；术语表明列 legitimacy 正当性与 legality 合法性分列。 | pending；仅存目，无全文 |
+| adorno／西奥多·W·阿多诺 | 西奥多·W. 阿多诺（政治哲学研究／2024-06-16） | 不涉及 | Theodor W. Adorno→西奥多·W·阿多诺 | 不一致（标点） | SUMMARY/人名表作“西奥多·W·阿多诺”，公众号作“西奥多·W. 阿多诺”：半角句点加空格代间隔号。 | admitted；全文入 baseline/xref/texts/zh-Hans/adorno--zzzx__adorno.md |
+| legitimacy／政治合法性 | 政治正当性（政治哲学研究／2024-06-29） | legitimacy→正当性（政治哲学；与 legality 合法性分列） | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“政治合法性”，公众号/术语表作“政治正当性”；术语表明列 legitimacy 正当性与 legality 合法性分列。 | admitted；全文入 baseline/xref/texts/zh-Hans/legitimacy--zzzx__legitimacy.md |
 | hedonism／享乐主义 | 享乐主义（／2022-01-30） | hedonism→快乐主义 | 不涉及 | 与 SUMMARY 一致、与术语表不一致 | SUMMARY/公众号作“享乐主义”，术语表 hedonism 主形作“快乐主义”，未列“享乐主义”为亦作；属既有 SUMMARY/术语表差异。 | admitted；全文入 baseline/xref/texts/zh-Hans/hedonism--weixin-cn__hedonism.md |
 | impartiality／公正 | 不偏不倚性（／2022-01-26） | impartiality→公正性（审定“无偏性”为形式认识论义留亦作） | 不涉及 | 不一致 | SUMMARY 作“公正”，术语表作“公正性”，公众号作“不偏不倚性”；三形并存，公众号用形未在术语表登记。 | admitted；全文入 baseline/xref/texts/zh-Hans/impartiality--weixin-cn__impartiality.md |
 | qualia／感质 | 感受质（／2022-07-29） | qualia→感质（亦作“感受质”） | 不涉及 | 不一致（用亦作形） | 同上：SUMMARY 主形“感质”，公众号标题“感受质”；属登记亦作形，非未登记新译。 | admitted；全文入 baseline/xref/texts/zh-Hans/qualia--weixin-cn__qualia-philontier.md |
@@ -106,13 +106,15 @@
 
 ## 5 全文纳入 083 处理结果
 
-### 5.1 升 admitted（9 条，全文入 `baseline/xref/texts/zh-Hans/`）
+### 5.1 升 admitted（11 条，全文入 `baseline/xref/texts/zh-Hans/`）
 
 | 条目 id | slug | 公众号 | 译者（单位） | 所据版次 | 正文路径 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | weixin-cn__consequentialism-rule | consequentialism-rule |  | 鲁一帆（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–5 节））；李若菡（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 6–9 节）） | Win2016 | baseline/xref/texts/zh-Hans/consequentialism-rule--weixin-cn__consequentialism-rule.md |
 | weixin-cn__reasons-agent | reasons-agent |  | 杨贞儒（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–4 节））；王甫凡（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 5–7 节）） | Fall 2017 | baseline/xref/texts/zh-Hans/reasons-agent--weixin-cn__reasons-agent.md |
 | weixin-cn__liberty-positive-negative | liberty-positive-negative |  | 张嘉赫（北京大学哲学系） | edition_unknown | baseline/xref/texts/zh-Hans/liberty-positive-negative--weixin-cn__liberty-positive-negative.md |
+| zzzx__adorno | adorno | 政治哲学研究 | 陈毅（浙江大学哲学学院 2023 级本科生）；赵玉霞（浙江大学哲学学院 2023 级本科生） | Winter 2015 | baseline/xref/texts/zh-Hans/adorno--zzzx__adorno.md |
+| zzzx__legitimacy | legitimacy | 政治哲学研究 | 傅航颖（浙江大学哲学学院 2020 级强基计划本科生（即将直博））；汪宸（浙江大学哲学学院 2022 级硕士研究生） | Winter 2023 | baseline/xref/texts/zh-Hans/legitimacy--zzzx__legitimacy.md |
 | weixin-cn__hedonism | hedonism |  | 郭骏林（武汉大学哲学学院 2020 级现代哲学国际班本科生） | edition_unknown | baseline/xref/texts/zh-Hans/hedonism--weixin-cn__hedonism.md |
 | weixin-cn__impartiality | impartiality |  | 邴铄（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–3 节））；张振策（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 4–7 节）） | Fall 2021 | baseline/xref/texts/zh-Hans/impartiality--weixin-cn__impartiality.md |
 | weixin-cn__qualia-philontier | qualia |  | 林崧驰（厦门大学哲学系学生） | Fall 2021 | baseline/xref/texts/zh-Hans/qualia--weixin-cn__qualia-philontier.md |
@@ -181,12 +183,10 @@
 | zzzx__bodin | bodin | 若望·博丹 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
 | zzzx__pascal | pascal | 帕斯卡尔 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
 | zzzx__jefferson | jefferson | 托马斯·杰斐逊 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
-| zzzx__adorno | adorno | 西奥多·W. 阿多诺 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
-| zzzx__legitimacy | legitimacy | 政治正当性 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
 | zzzx__equality | equality | 平等 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
 | zzzx__paine | paine | 托马斯·潘恩 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
 | zzzx__berlin | berlin | 以赛亚·伯林 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
-| zzzx__public-reason | public-reason | 公共理性 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
+| zzzx__public-reason | public-reason | 公共理性 | pending／unreachable | 待补 URL 与正文。篇首署译者与单位；附译校说明四条。 |
 | zzzx__weber | weber | 马克斯·韦伯 | pending／no_affiliation | 据公众号译文目录登记；逐篇译者单位未核，不合准入线；补齐单位与 URL 后升 admitted。 |
 | weixin-cn__experimental-jurisprudence | experimental-jurisprudence | 实验法理学 | pending／unreachable | 待补 URL 与正文。篇首署译者与单位；外标题系编辑所加。 |
 | weixin-cn__international-law | international-law | 国际法哲学 | pending／unreachable | 待补 URL 与正文。篇首署译者与单位。 |
@@ -194,7 +194,7 @@
 | weixin-cn__moral-luck | moral-luck | 道德运气 | pending／unreachable | “翻译”斯坦福哲学百科SEP：道德运气（一）（二），2022；正文抓取遇微信验证页，暂记 pending。 |
 | weixin-cn__property | property | 财产权与所有权 | pending／unreachable | 待补 URL 与正文。篇首署译者与单位，附译者说明四条；同译者另译 locke-personal-identity。 |
 
-> P3 既有 49 条 pending（含 32 条 zzzx、哲学园等）维持原状，未逐条列入本表；另有 P3 报告所列未入账候选：boundary 边界（一致）、scheler 马克斯·舍勒（一致）、berkeley 贝克莱（简称，与 SUMMARY“乔治·贝克莱”不一致）等，因无 URL／全文未入 catalog，维持 P3 待核状态。
+> P3 既有 47 条 pending（含 30 条 zzzx、哲学园等）维持原状，未逐条列入本表；另有 P3 报告所列未入账候选：boundary 边界（一致）、scheler 马克斯·舍勒（一致）、berkeley 贝克莱（简称，与 SUMMARY“乔治·贝克莱”不一致）等，因无 URL／全文未入 catalog，维持 P3 待核状态。
 
 ## 6 术语、人名表按 073 要求处理
 
