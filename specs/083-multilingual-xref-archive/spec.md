@@ -1,6 +1,6 @@
 # 083 — 多语种 SEP 译本对照归档任务书（2026-12-22）
 
-* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；rev 8）
+* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；同日晚按用户 7 条指令扩展去重／原文标准化／元数据化／三表交叉／评价书；Q8–Q11 已裁定；rev 10）
 * 交付物类型：研究结论＋方案＋待裁定问题（不含实施；实施须按批次另行批准）
 * 承办：主会话（ADR-0034 主代理单干；本轮未调用子代理）
 * 上位：项目宪法、`rules/08-intent-first.md`、`rules/04-translation-workflow.md`、`rules/03-terminology.md`、`rules/07-academic-norms.md`、ADR-0012、ADR-0034、ADR-0039、ADR-0042、ADR-0062、ADR-0126
@@ -374,3 +374,125 @@ baseline/xref/
 - `lex-tbx.jsonl`：key 归一化（小写、去冠词、去括注），解析 TBX 的「亦作／又作／或译」别名与「；」多值；`zh_quality=weak` 的切片不参与冲突判定。
 - 结论：absent 2,883、consistent 68、conflict-high 18、conflict-low 38、lex-no-zh 17、tbx-no-zh 6。
 - 冲突清单 `results/p6-lex-tbx-conflicts-2026-12-23.tsv`（47 行）交 073 写队列；083 不改两表、不写 TBX。
+
+## 12 去重：同译者同一译文只留一份（2026-12-23 用户指令）
+
+### 12.1 判据
+
+同一 `slug`、译者集合相同、正文归一化后相似度 ≥0.95，判定为重复（转载、重刊、合集重复收录）。
+
+### 12.2 保留规则（canonical）
+
+1. 所据 SEP 版次明确且更新者优先；
+2. 版次相同或均未知时，首次归档者优先（`fetched_at` 早）；
+3. 双语卷（同一册含中／葡两半）优先于单语册；
+4. 其余标 `superseded`：`archive_path` 置空、删除正文、保留 `url`／`raw_sha256`／`norm_sha256`／`publication` 与 `superseded_by`，**不再参与校对与评价**。
+
+### 12.3 已识别重复（2026-12-23 勘察）
+
+| slug | 译者 | 重复条目 | 处置 |
+| ---- | ---- | ---- | ---- |
+| `mohism` | Eduardo Vichi Antunes | `pt-sif-ufpel-15547043__mohism`／`pt-sif-ufpel-17203290__mohism` | 后者（双语册）canonical，前者 superseded |
+| `mohist-canons` | Gustavo Fiorello | 同上两册 | 同上 |
+| `school-names` | Eduardo Vichi Antunes | 同上两册 | 同上 |
+
+其余 6 个「同 slug 多 admitted」为不同语种／不同译者，不属重复。
+
+### 12.4 验收
+
+`catalog.jsonl` 无「同 slug＋同译者集合」的重复 `admitted`；`superseded` 条目无 `archive_path`；`sep check xref` 增 `duplicate` 校验项（同 slug＋同译者集合出现两次 admitted 即红）。
+
+## 13 合格译文：SEP 原文版本标准化与句子级差异（2.1）
+
+### 13.1 原文取源与版次
+
+- 取源：`https://plato.stanford.edu/archives/<edition>/entries/<slug>/`（`edition` 取 `sep_edition`；未标版次者按 §18 Q8 裁定处理）。
+- 版次证据优先级：译文题注所引 `archives/…` URL ＞ 译者说明 ＞ `sep_edition` 字段 ＞ 推定（须标 `edition_inferred=true`）。
+
+### 13.2 清洗与归一化（存 `baseline/xref/src/<edition>/<slug>.jsonl`）
+
+- 清洗：去导航／页眉页脚／「About SEP」／搜索框／版权横幅；保留正文、Notes、Bibliography、Related Entries，按 `role=body|note|bib|related` 分类。
+- 归一化：HTML 实体解码、软连字符（U+00AD）删除、`&nbsp;` 转空格、连续空白折叠、弯引号统一、破折号统一、脚注标记统一为 `[n]`、数学与斜体保留原字符。
+- 结构化：`{"schema":"sep-cn-xref-src/1","slug","edition","p_id","role","order","text","sha256"}`；段级一行，`p_id=<edition>/<slug>#<role>.pNN`。
+- **删除未清洗原文**：raw HTML 只在内存中存在，落盘即删；仅保留 `raw_sha256`、`url`、`fetched_at`、`http_status` 于 `src/manifest.jsonl`（否则无法复算与追责）。
+
+### 13.3 与既有底本逐句比较
+
+- 句子切分：英文按 `[.!?]` ＋缩写／编号／书名保护；中文按 `[。！？]` ＋引号保护。
+- 比较对象：`src/<edition>/<slug>.jsonl`（译文所据版次）与 `en/<letter>/<slug>.md`（当前工作底本）。
+- 输出 `baseline/xref/diff/sentence-diff.jsonl`：`{"slug","edition","sent_id","src_text","en_text","verdict":"same|changed|only-src|only-en","sim"}`；`sim` 为归一化后字符级相似度，≥0.92 判 `same`。
+- 差异处置：`only-src`／`changed` 对应的译文句子写 `align/scope.jsonl`，`proofread_scope=excluded`，理由 `edition-mismatch`；**不参与**以 `en/` 为底本的校对。评审如需，只能以 `src/<edition>` 为底本另行校对。
+
+### 13.4 验收
+
+- 每条 `admitted` 且有明确版次的条目，`src/` 有对应结构化文件与 manifest 记录；
+- `diff/sentence-diff.jsonl` 覆盖全部可比条目，`scope.jsonl` 的 excluded 句可从 `diff` 复算；
+- 仓库无未清洗 raw HTML（`git ls-files | grep -E '\.html$' | grep xref` 为空）。
+
+## 14 不合格译文：仅留元数据（2.2）
+
+- 对象：`pending`／`rejected` 条目。
+- 保留：`id`／`source_id`／`slug`／`title`／`translator`／`publication`／`url`／`reason_code`／`fetched_at`／`raw_sha256`／`norm_sha256`／`admission`。
+- 删除：正文文件（`texts/` 下非 admitted）、正文快照（`evidence/*/snapshots/*.md|*.html|*.json`）。
+- 防复发：`catalog.jsonl` 置 `refetch_policy=deny`（`rejected` 永久；`pending` 需用户逐条批准方可再抓）。
+- 验收：`pending`／`rejected` 无 `archive_path`；`snapshots/` 目录为空或已删；`refetch_policy` 字段齐全。
+
+## 15 三表与目录交叉复核（限中文）
+
+### 15.1 抽取（`lex.jsonl` 扩充）
+
+| 类 | 抽取法 | 字段 |
+| ---- | ---- | ---- |
+| 术语 | 「中文（English）」括注对；高频复现译名（≥2 次且英文原形可锚定） | `kind=term`、`zh`、`en_candidate`、`zh_quality` |
+| 人名 | 括注对（首字母大写 2–3 词）；中文译名与拉丁串同段邻近 | `kind=person` |
+| 目录 | 节标题译文 ↔ `en` 节标题；译本自带目录行 | `kind=toc` |
+
+### 15.2 比对
+
+- 术语 ↔ `baseline/termbase/terms.tbx`；人名 ↔ `persons.tbx`；目录 ↔ `en` 节标题与 `zh/SUMMARY.md`／`zh/mu-lu-s.md` 分类。
+- 结论四态：`consistent`／`conflict`／`absent`（新候选）／`table-missing`（表无中文名）。
+- 输出 `align/lex-tbx.jsonl`（已有）与新增 `align/toc-crosswalk.jsonl`。
+
+### 15.3 边界
+
+- 仅 `lang=zh-Hans`；非中文不参与（§16）。
+- 083 **不写 TBX**、不改 `zh/shu-yu-biao.md`／`zh/ren-ming-biao.md`／`zh/SUMMARY.md`；冲突只交 073 写队列。
+
+## 16 非中文译本边界
+
+`pt`／`ja`／`ru` 等：不翻译为中文；不参与术语、人名、目录交叉复核；只参与 §12 去重、§13 原文标准化与差异标记、§17 评价（可分语种维度）。
+
+## 17 综合评价体系与评价书
+
+### 17.1 维度与权重（满分 100，全部可复算）
+
+| 维度 | 权重 | 量化口径 |
+| ---- | ----: | ---- |
+| 来源可靠性 | 25 | 译者实名＋单位（10）、SEP 许可或学术期刊（8）、许可／授权明确（4）、URL 可核（3） |
+| 完整性 | 20 | 中英字符比（正文段，0.18–0.55 满分，偏离线性扣分）、节覆盖率、文献节是否译 |
+| 术语一致性 | 15 | 与 `terms.tbx` 冲突率（`clean` 切片），0 冲突满分 |
+| 人名一致性 | 10 | 与 `persons.tbx` 冲突率 |
+| 结构可对齐性 | 10 | `confidence=high` 占比、`anchor` 占比 |
+| 译注与学术规范 | 10 | 译者注／术语对照／无 AI 标注／无删节声明缺失 |
+| 底本可核性 | 10 | 版次明确（5）、`src/` 原文可得（5） |
+
+- 总分 = Σ(权重×维度得分)。人工项（准确性抽检）单列 `accuracy_not_scored`，不混入总分，避免主观污染。
+- 层级：`ex≥95`｜`sss 90–94`｜`ss 85–89`｜`s 80–84`｜`a 75–79`｜`b 70–74`｜`c 60–69`｜`d 50–59`｜`e 40–49`｜`f<40`。
+
+### 17.2 输出
+
+- `baseline/xref/eval/score.jsonl`（条目级，含各维度分与依据字段）、`eval/source-score.jsonl`（来源级汇总）。
+- `specs/083-…/results/eval-report-2026-12-23.md`（人类可读结论）。
+- **`specs/083-…/results/评价书.pdf`**：封面、方法与口径、全库汇总、分层名单、来源对比、异常与改进项；由 Chrome 无头打印生成（`chrome --headless --print-to-pdf`），HTML 母版一并入库。
+
+### 17.3 验收
+
+- 逐条可复算（每维度给公式与数据源）；分层名单与 `score.jsonl` 一致；PDF 与 HTML 母版同源同版。
+
+## 18 裁定记录（Q8–Q11，2026-12-23 用户答复）
+
+- **Q8 版次未知**：按**译文发布时间＋文内信息**推断（题注 `archives/…` URL ＞ 译者说明所引版次 ＞ 文内「首版／修订」日期 ＞ 发布时点对应的最近归档版次），推定结果标 `edition_inferred=true` 与 `edition_basis`；不得简单套用「最新版」。
+- **Q9 去重保留**：按 §12.2（版次明确且新者优先 → 首归档者 → 双语卷优先）；本轮 3 组均取双语卷 17203290 为 canonical。
+- **Q10 原文证据**：raw HTML 不落盘，`src/manifest.jsonl` 记 `raw_sha256`／`url`／`fetched_at`／`http_status`／`bytes`，可复算、可追责。
+- **Q11 评价范围**：260 条全评；分层名单分**中文榜（35）**与**非中文榜（225）**，非中文不设术语／人名维度。
+
