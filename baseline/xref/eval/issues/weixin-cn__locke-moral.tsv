@@ -1,0 +1,18 @@
+p_id	type	finding	evidence	suggestion	status
+locke-moral#front.p01	structure	转载页的公众号导航（其他词条目录、版权声明、致谢）16 段仍在正文	正文前 16 段	移入 front-matter 或剥离	open
+locke-moral#s2.2.p01	term	nomologically 应为「规律上／法则上」，「法理意义」属法律语义	2.2 节	改「规律意义上」并交 073	open
+locke-moral#s2.3.p01	term	同上，nomologically 误译	2.3 节	改「规律意义上的规律性」	open
+locke-moral#s2.1.p01	wording	双「为」不成句	2.1 节	改「为了给道德建立…」	open
+locke-moral#s2.2.p06	wording	「即、」标点衍文	2.2 节	删「即、」	open
+locke-moral#s2.3.p01	wording	「这儿」口语且指代不明	2.3 节	删「这儿」	open
+locke-moral#s2.3.p08	typo	「概念的的原型」叠「的」	2.3 节	改「概念的原型」	open
+locke-moral#s2.3.p09	typo	「什么什么」叠字	2.3 节	改「得到什么帮助」	open
+locke-moral#s2.3.p09	typo	「三角型」应为「三角形」	2.3 节	改「三角形」	open
+locke-moral#s3.1.p01	wording	「作出回应行动」语病	3.1 节	改「作出反应」	open
+locke-moral#s3.2.p02	typo	「存粹」应为「纯粹」	3.2 节	改「纯粹」	open
+locke-moral#s4.1.p04	term	ethics of belief 通译「信念伦理学」；「信仰伦理学」易与 faith 混	4.1 节	改「信念伦理学」并交 073	open
+locke-moral#s4.1.p04	term	同上	4.1 节	统一「信念伦理学」	open
+locke-moral#s4.2.p07	structure	连续两条译者括注各自挂脚注，末注合并为「[5] [6]」，编号体例混乱	4.2 节	规范译注编号	open
+locke-moral#s2.1.p04	structure	脚注编号重复：前有 [2]（括号内为译者所加），此处再出 [2]；[3] 无定义	2.1 节末	重编号为 [3]	open
+locke-moral#front.p01	punctuation	小号星号「﹡」代替「*」	front-matter	改「*」	open
+locke-moral#d.p03	structure	节号「1」与标题「导言」被拆成独立段，且与目录重复	导言	合并为一行标题	open

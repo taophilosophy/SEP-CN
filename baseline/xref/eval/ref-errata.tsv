@@ -126,6 +126,23 @@ weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-p
 weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p01	structure	校对名单 7 段仍在正文（front-matter 只截走标签，名单未截）	正文前 7 段	并入 front-matter 并重跑对齐	repair-then-read	083-repair	open	2026-12-23
 weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p01	structure	译者导言 3 段仍在正文（含致谢、邮箱）	正文前	移入 front-matter	repair-then-read	083-repair	open	2026-12-23
 weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p18	structure	图片说明「▲ …」共 7 处留在正文且无图	1/2/3.2/4/5/6 节	标为 caption 或剥离	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#front.p01	structure	转载页的公众号导航（其他词条目录、版权声明、致谢）16 段仍在正文	正文前 16 段	移入 front-matter 或剥离	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.2.p01	term	nomologically 应为「规律上／法则上」，「法理意义」属法律语义	2.2 节	改「规律意义上」并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.3.p01	term	同上，nomologically 误译	2.3 节	改「规律意义上的规律性」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.1.p01	wording	双「为」不成句	2.1 节	改「为了给道德建立…」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.2.p06	wording	「即、」标点衍文	2.2 节	删「即、」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.3.p01	wording	「这儿」口语且指代不明	2.3 节	删「这儿」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.3.p08	typo	「概念的的原型」叠「的」	2.3 节	改「概念的原型」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.3.p09	typo	「什么什么」叠字	2.3 节	改「得到什么帮助」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.3.p09	typo	「三角型」应为「三角形」	2.3 节	改「三角形」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s3.1.p01	wording	「作出回应行动」语病	3.1 节	改「作出反应」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s3.2.p02	typo	「存粹」应为「纯粹」	3.2 节	改「纯粹」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s4.1.p04	term	ethics of belief 通译「信念伦理学」；「信仰伦理学」易与 faith 混	4.1 节	改「信念伦理学」并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s4.1.p04	term	同上	4.1 节	统一「信念伦理学」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s4.2.p07	structure	连续两条译者括注各自挂脚注，末注合并为「[5] [6]」，编号体例混乱	4.2 节	规范译注编号	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#s2.1.p04	structure	脚注编号重复：前有 [2]（括号内为译者所加），此处再出 [2]；[3] 无定义	2.1 节末	重编号为 [3]	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#front.p01	punctuation	小号星号「﹡」代替「*」	front-matter	改「*」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__locke-moral	locke-moral	zh-Hans	locke-moral#d.p03	structure	节号「1」与标题「导言」被拆成独立段，且与目录重复	导言	合并为一行标题	repair-then-read	083-repair	open	2026-12-23
 weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#d.p01	structure	首段正文前残留「（中国人民大学2023级逻辑学硕士研究生）」译者身份括注，前置段未剥净	通读单 d.p01	待移入 front-matter	repair-then-read	083-repair	open	2026-12-23
 weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#d.p08	structure	「3. 问题」标题内嵌段末	通读单 d.p08	拆为独立标题	repair-then-read	083-repair	open	2026-12-23
 weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#d.p13	structure	「4. 困境和一致性」标题内嵌段末	通读单 d.p13	拆为独立标题	repair-then-read	083-repair	open	2026-12-23
