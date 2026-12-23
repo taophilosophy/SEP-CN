@@ -2,7 +2,7 @@
 
 - 条目：`zzzx__rawls`｜译者：陈爽（四川大学哲学系硕士研究生）
 - 出版：公众号“哲学园”（转自“法哲学与政治哲学论坛”）｜所据版次：**Winter 2023**（basis=pub-date-upper-bound）
-- 中文段：332｜对齐行：205｜法：全篇逐段读，判 ok / query / changed
+- 中文段：332｜对齐行：244｜法：全篇逐段读，判 ok / query / changed
 
 ### rawls#sx.p01  [(intro)]  ratio=2.815  
 **中**：哈佛大学哲学博士，斯坦福大学哲学系教授。研究领域为伦应用伦理学、伦理学和政治哲学。著有专著Blood Oil: Tyrants, Violence, and the Rules that Run the World，并于Mind, Analysis, Philosophy & Public Affairs, Ethics, The Journal of Political Philosophy等期刊发表论文。 译者、校对者简介 / 陈爽、赵宇飞 译者：陈爽，四川大学哲学系硕士研究生，研究兴趣为政治现实主义、政治合法性。 校对者：赵宇飞，波士顿学院政治学系博士候选人。 文章来源 https://plato.stanford.edu/entries/rawls/#TwoGuiIdeJusFai 首次发表于2008年3月25日（星期二）；内容修订于2021年4月12日（星期一）。 译者说明 1. 在政治哲学中，liberal一词可被译为“自由的”或者“自由主义的”，具体选取哪个义项视具体语境而定。另外，在第五章中，罗尔斯将民族分为liberal和decent（正派的）两类。在这一部分，“自由的”和“自由主义的”两个译法均不太恰当，因为与liberal民族相区别的decent民族既不是非自由的，也不仅仅是非自由主义的。因此，考虑到liberal在此与decent相对照的具体含义，本文在此将其译为“开明的”； 2. 本文将justify与justification主要译为“证成”，少数情况下译为“辩护”，具体原因参见周濂专著《现代政治的正当性基础》（上海三联书店2021版）第11页； 3. 在政治哲学中，legitimacy可被译为“正当性”或“合法性”。考虑到罗尔斯的政治道德主义立场，本文将legitimacy译为“正当性”。更多说明参见周濂的论文《威廉斯“合法性解释”批判》（2022年）的第一个注释； 4. original position可被译为“原初状态”、“原初地位”或“原初情境”。本文选取“原初地位”这一译法，具体原因参见由威尔·金里卡编写，刘莘翻译的《当代政治哲学》（上海译文出版社2015版）第73页译者注； 5. reasonable和rational都可被翻译为“理性的”或“合理的”。两词区别在于，reasonable偏向于价值或道德理性，rational更偏向于工具理性。中文中并无很好的两个词来表现这种区别，因此本文在这两个词的翻译上更多考虑行文的流畅，具体为哪一词需要立足于语境进行判断。对此，更详细的说明参见由威尔·金里卡编写，刘莘翻译的《当代政治哲学》（上海译文出版社2015版）第35页译者注； 6. conception一词可被译为“概念”或“观念”。当其为复数时，多译为“观念”，因为它意指对同一概念的不同理解或解释。例如，conceptions of justice意指不同的正义观，而不是正义这一概念。本文基于这一点选取义项； 7. 文章2.2节和5.2节中出现了society of nations这一词组，以表示不同民族组成的国际社会。仅将其译为“国际社会”，容易使其被误解为不同国家（state）组成的国际社会；而仅将其译为“民族社会”，又无法表达出作为复数的nations的“民族间”或“国际”这一含义。因此，出于准确性的考虑，本文将society of nations译为“国际民族社会”； 8. 为方便读者查阅，“延伸阅读”一章中除著名哲学家外，其余人名均未作翻译； 感谢刘莘老师在翻译过程中提供的帮助。 约翰·罗尔斯（1921-2002）是自由主义传统中的一位美国政治哲学家。他在《作为公平的正义》中的理论描绘了一个这样的社会：这个社会的自由公民们都拥有平等的基本权利，他们在一个平等主义的经济系统中互相合作；他在《政治自由主义》中的理论探索了在民主政体下政治权力的正当行使，并且想象了在自由制度允许范围内的世界观多样化条件下，公民团结可能怎样实现；他在《万民法》中阐述了一种致力于永久和平和宽容的国际秩序的自由外交政策。
@@ -823,3 +823,120 @@
 ### rawls#s6.p66  [6 延伸阅读]  ratio=0.85  
 **中**：Vatican Council II, 1965, Dignitas Humanae (Declaration on Religious Freedom), in Documents of Vatican II, W. Abbott (ed.), New York: Herder and Herder, 1966. Voice, P., 2011, Rawls Explained: From Fairness to Utopia, Chicago: Open Court. Young, S. (ed.), 2016, Reflections on Rawls: An Assessment of His Legacy, London: Routledge. Weithman, P., 2011, Why Political Liberalism? On John Rawls’s Political Turn, Oxford: Oxford University Press.
 **英**：Rawls’s work continues to inspire reflections on issues of contemporary interest, from environmental justice (Kim 2019, Töns 2021)[^kim-2019][^töns-2021] and reparations (Shelby 2023)[^shelby-2023] an
+
+### rawls#un.p019  [-]  ratio=0.0  ratio=0.0
+**中**：1
+
+### rawls#un.p020  [-]  ratio=0.0  ratio=0.0
+**中**：生平与作品
+
+### rawls#un.p024  [-]  ratio=0.0  ratio=0.0
+**中**：2
+
+### rawls#un.p025  [-]  ratio=0.0  ratio=0.0
+**中**：目标与方法
+
+### rawls#un.p026  [-]  ratio=0.0  ratio=0.0
+**中**：2.1 政治哲学的四个作用
+
+### rawls#un.p032  [-]  ratio=0.0  ratio=0.0
+**中**：2.2 理论序列
+
+### rawls#un.p044  [-]  ratio=0.0  ratio=0.0
+**中**：2.3 理想理论与非理想理论
+
+### rawls#un.p047  [-]  ratio=0.0  ratio=0.0
+**中**：2.4 反思平衡
+
+### rawls#un.p053  [-]  ratio=0.0  ratio=0.0
+**中**：2.5 道德和政治理论的独立性
+
+### rawls#un.p056  [-]  ratio=0.0  ratio=0.0
+**中**：3
+
+### rawls#un.p057  [-]  ratio=0.0  ratio=0.0
+**中**：政治自由主义：
+
+### rawls#un.p063  [-]  ratio=0.0  ratio=0.0
+**中**：3.1 正当性：自由主义正当性原则
+
+### rawls#un.p067  [-]  ratio=0.0  ratio=0.0
+**中**：3.2 理性公民
+
+### rawls#un.p071  [-]  ratio=0.0  ratio=0.0
+**中**：3.3 理性多元化和公共政治文化
+
+### rawls#un.p078  [-]  ratio=0.0  ratio=0.0
+**中**：3.4 政治正义观
+
+### rawls#un.p088  [-]  ratio=0.0  ratio=0.0
+**中**：3.5 稳定性：一个交叠共识
+
+### rawls#un.p100  [-]  ratio=0.0  ratio=0.0
+**中**：3.6 公共理性
+
+### rawls#un.p112  [-]  ratio=0.0  ratio=0.0
+**中**：4
+
+### rawls#un.p113  [-]  ratio=0.0  ratio=0.0
+**中**：作为公平的正义：
+
+### rawls#un.p119  [-]  ratio=0.0  ratio=0.0
+**中**：4.1 社会基本结构
+
+### rawls#un.p122  [-]  ratio=0.0  ratio=0.0
+**中**：4.2 作为公平的正义的两个主导思想
+
+### rawls#un.p126  [-]  ratio=0.0  ratio=0.0
+**中**：4.3 作为公平的正义的两条原则
+
+### rawls#un.p143  [-]  ratio=0.0  ratio=0.0
+**中**：4.4 公民观念
+
+### rawls#un.p155  [-]  ratio=0.0  ratio=0.0
+**中**：4.5 社会观念
+
+### rawls#un.p159  [-]  ratio=0.0  ratio=0.0
+**中**：4.6 原初地位
+
+### rawls#un.p175  [-]  ratio=0.0  ratio=0.0
+**中**：4.7 原初地位的论证：原则的选择
+
+### rawls#un.p185  [-]  ratio=0.0  ratio=0.0
+**中**：4.8 原初地位的论证：稳定性检验
+
+### rawls#un.p189  [-]  ratio=0.0  ratio=0.0
+**中**：4.9 正义制度：四阶段序列
+
+### rawls#un.p201  [-]  ratio=0.0  ratio=0.0
+**中**：4.10 正当性：自由主义正当性原则
+
+### rawls#un.p207  [-]  ratio=0.0  ratio=0.0
+**中**：5
+
+### rawls#un.p208  [-]  ratio=0.0  ratio=0.0
+**中**：万民法：自由外交政策
+
+### rawls#un.p214  [-]  ratio=0.0  ratio=0.0
+**中**：5.1 国际基本结构和万民法原则
+
+### rawls#un.p226  [-]  ratio=0.0  ratio=0.0
+**中**：5.2 民族：开明的和正派的
+
+### rawls#un.p239  [-]  ratio=0.0  ratio=0.0
+**中**：5.3 国际宽容和人权
+
+### rawls#un.p244  [-]  ratio=0.0  ratio=0.0
+**中**：5.4 国际原初地位
+
+### rawls#un.p251  [-]  ratio=0.0  ratio=0.0
+**中**：5.5 非理想理论：非法国家与重负社会
+
+### rawls#un.p256  [-]  ratio=0.0  ratio=0.0
+**中**：5.6 和解与现实主义乌托邦
+
+### rawls#un.p262  [-]  ratio=0.0  ratio=0.0
+**中**：6
+
+### rawls#un.p263  [-]  ratio=0.0  ratio=0.0
+**中**：延伸阅读

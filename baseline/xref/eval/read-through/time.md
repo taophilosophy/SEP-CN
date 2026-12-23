@@ -2,7 +2,7 @@
 
 - 条目：`weixin-cn__time`｜译者：詹嘉明（中国人民大学哲学院本科生）
 - 出版：公众号“哲学园”｜所据版次：**Summer 2024**（basis=pub-date-upper-bound）
-- 中文段：166｜对齐行：74｜法：全篇逐段读，判 ok / query / changed
+- 中文段：166｜对齐行：107｜法：全篇逐段读，判 ok / query / changed
 
 ### time#sx.p01  [(intro)]  ratio=0.214  
 **中**：时间 作者：Nina Emery, Ned Markosian, Meghan Sullivan 译者：詹嘉明，中国人民大学哲学院本科生 文章来源： https://plato.stanford.edu/entries/time/ *First published Mon Nov 25, 2002; substantive revision Tue Nov 24, 2020 关于时间本质的讨论和许多与时间相关的问题始终在哲学中有着重要地位，但直到20世纪初，这种重要性才凸显出来。本文将概述时间哲学的几个主要话题——
@@ -20,13 +20,9 @@
 **中**：5. A理论和B理论(The A-Theory and the B-Theory)
 **英**：Aristotle and Leibniz, among others, have argued that time is not independent of the events that occur in time. This view is typically called either “reductionism with respect to time” or “relationism
 
-### time#s2.p03  [3. 时间拓扑学(The Topology of Time)]  ratio=0.015  ratio=0.015
+### time#s2.p03  [3. 时间拓扑学(The Topology of Time)]  ratio=0.013  ratio=0.013
 **中**：6. 当下主义，永恒主义和生长块理论(Presentism, Eternalism, and the Growing Block Theory)
 **英**：Another way to present this distinction is to say that those like Plato and Newton who think that time is independent of the events that occur in time believe in “absolute time”. Those like Aristotle 
-
-### time#s2.p04  [3. 时间拓扑学(The Topology of Time)]  ratio=0.159  
-**中**：7. 三维主义和四维主义(Three-Dimensionalism and Four-Dimensionalism) 8. 动态论和静态论(The Dynamic and the Static Theory)
-**英**：**Suggestions for Further Reading**: Alexander 1956; Ariew 2000; Arntzenius 2012; Coope 2001; Dasgupta 2015; Mitchell 1993; Newton, *Philosophical Writings*; Newton-Smith 1980; Pooley 2013; Shoemaker 
 
 ### time#s3.p01  [1 宿命论]  ratio=1.106  
 **中**：从历史上来看，很多有关时间的逻辑问题都是可以归结到自由和决定论(determinism)的问题上——特别是对宿命论的担忧。宿命论可以被理解为一种信念，即相信未来将要发生的事都已是注定的（在这里称一件事是注定的是说没有任何事物可以阻止这件事的发生）。下面给出一个宿命论的典型论证： （1）一切关于未来可能发生的事情的命题已经在当下存在了 （2）任一命题要么为真要么为假 （3）如果（1）和（2）都成立，就会有某个真命题集被用来预测且能够准确预测未来将要发生什么
@@ -299,3 +295,105 @@
 ### time#s13.3.p01  [12 时间和合理性]  ratio=1.239  
 **中**：如果我们否认三维主义，而将自己视为通过具有时间部分而在时间中持续存在的客观事物，那么这是否证明我们有理由减少对遥远未来中与我们当前部分联系不那么紧密的时间部分的关心呢？德里克·帕菲特(Derek Parfit)有一个著名的论点，他认为，当我们关心自己未来的延续性(persistence)时，对我们关心的事情的正确理解应该会激励我们减少自私自利，并且对将资源重新分配给他人给感兴趣。持久论者(Endurantists)认为，关于我们如何在时间中持续存在的事实，证明了道德原则（涉及当下的我们对他人的责任）与审慎理性(prudential rationality)（涉及我们对未来的自己的责任）之间显著的区别。 另一个有趣的研究方向是利用心理学的实证工作，更好地理解当我们判断时间流逝时，认知上发生了什么。这对于B理论者来说尤为迫切，他们必须解释为什么时间似乎以心理或理性上重要的方式流逝，尽管所有流逝实际上只是永恒流形中的变化。一些 B 理论者将时间的明显流逝解释为一种流动的错觉，这种错觉是由感知过程造成的，感知过程将明显的运动归因于依次发生的事件。另一种兼容的方法认为，进化的压力可能塑造了情感和认知的启发式的方式，这给出我们在推理中对过去和未来强烈的区分。 *参考文献从略
 **英**：This entry does not discuss the consciousness, perception, experience, or phenomenology of time. A historical overview and general presentation of the various views is available in the entry on [tempo
+
+### time#un.p008  [-]  ratio=0.0  ratio=0.0
+**中**：1. 宿命论(Fatalism)
+
+### time#un.p010  [-]  ratio=0.0  ratio=0.0
+**中**：3. 时间拓扑学(The Topology of Time)
+
+### time#un.p014  [-]  ratio=0.0  ratio=0.0
+**中**：7. 三维主义和四维主义(Three-Dimensionalism and Four-Dimensionalism)
+
+### time#un.p015  [-]  ratio=0.0  ratio=0.0
+**中**：8. 动态论和静态论(The Dynamic and the Static Theory)
+
+### time#un.p016  [-]  ratio=0.0  ratio=0.0
+**中**：9. 移动聚光灯理论(The Moving Spotlight Theory)
+
+### time#un.p017  [-]  ratio=0.0  ratio=0.0
+**中**：10. 时间旅行(Time Travel)
+
+### time#un.p018  [-]  ratio=0.0  ratio=0.0
+**中**：11. 时间和物理学(Time and Physics)
+
+### time#un.p019  [-]  ratio=0.0  ratio=0.0
+**中**：12. 时间和合理性(Time and Rationality)
+
+### time#un.p020  [-]  ratio=0.0  ratio=0.0
+**中**：1
+
+### time#un.p021  [-]  ratio=0.0  ratio=0.0
+**中**：宿命论
+
+### time#un.p040  [-]  ratio=0.0  ratio=0.0
+**中**：2
+
+### time#un.p041  [-]  ratio=0.0  ratio=0.0
+**中**：时间的还原论和柏拉图主义
+
+### time#un.p051  [-]  ratio=0.0  ratio=0.0
+**中**：3
+
+### time#un.p052  [-]  ratio=0.0  ratio=0.0
+**中**：时间拓扑学
+
+### time#un.p059  [-]  ratio=0.0  ratio=0.0
+**中**：4
+
+### time#un.p060  [-]  ratio=0.0  ratio=0.0
+**中**：麦克塔格特的论证
+
+### time#un.p067  [-]  ratio=0.0  ratio=0.0
+**中**：5
+
+### time#un.p068  [-]  ratio=0.0  ratio=0.0
+**中**：A理论和B理论
+
+### time#un.p074  [-]  ratio=0.0  ratio=0.0
+**中**：6
+
+### time#un.p075  [-]  ratio=0.0  ratio=0.0
+**中**：当下主义，永恒主义和生长块理论
+
+### time#un.p086  [-]  ratio=0.0  ratio=0.0
+**中**：7
+
+### time#un.p087  [-]  ratio=0.0  ratio=0.0
+**中**：三维主义和四维主义
+
+### time#un.p106  [-]  ratio=0.0  ratio=0.0
+**中**：8
+
+### time#un.p107  [-]  ratio=0.0  ratio=0.0
+**中**：动态论和静态论
+
+### time#un.p112  [-]  ratio=0.0  ratio=0.0
+**中**：2.任何在不同时间中的物理对象都在所处的不同时刻中各自有不同的时间部分
+
+### time#un.p121  [-]  ratio=0.0  ratio=0.0
+**中**：2.任何位于不同时间中的物理对象在他们所处的时刻完全是当下的
+
+### time#un.p129  [-]  ratio=0.0  ratio=0.0
+**中**：9
+
+### time#un.p130  [-]  ratio=0.0  ratio=0.0
+**中**：移动聚光灯理论
+
+### time#un.p135  [-]  ratio=0.0  ratio=0.0
+**中**：10
+
+### time#un.p136  [-]  ratio=0.0  ratio=0.0
+**中**：时间旅行
+
+### time#un.p145  [-]  ratio=0.0  ratio=0.0
+**中**：11
+
+### time#un.p146  [-]  ratio=0.0  ratio=0.0
+**中**：时间和物理学
+
+### time#un.p162  [-]  ratio=0.0  ratio=0.0
+**中**：12
+
+### time#un.p163  [-]  ratio=0.0  ratio=0.0
+**中**：时间和合理性
