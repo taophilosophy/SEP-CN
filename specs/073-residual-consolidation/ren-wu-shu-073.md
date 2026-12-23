@@ -701,3 +701,15 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - 2026-12-20 E2／E4 验收收口修订摘要（rev 13，暂停 I 组）：E2 20,140 条三态、入册候选正文用例与整句排除达标；E4 5,294 条五态、new_candidate owner/date、100 条 und 复核 68／32 达标；均不写 TBX（写库归后续写队列）；E 组 3／5，计数 119／75／44。证据：`results/e2-l3-report.md`、`results/e4-l5-report.md`。
 - 2026-12-20 用户裁定（rev 15）：E2／E4 选 2“重开并补写库”；两项改部分完成，待补 1,165 条书名汉译／登记与 68 条补列＋2,768 条新登记写 TBX；E 组 1／5，计数 119／73／46；E1 下一步先核 B_check 492；《宗义摩尼鬘》按用户指示继续联网查论文后再定。
 - 本任务书不替代 073 `spec.md`／`plan.md`／`tasks.md`；冲突时以用户最新裁定为准，其次本任务书，其次 `spec.md`。
+
+## 13 关联子任务：083 多语种译本对照与段落级校对（2026-12-23 用户裁定）
+
+- 用户指令（2026-12-23）：原文链接非必要，有公众号名即可；083 并入整体校对流程，坚持 0 信任；先以段落为单位确定底本；中文译本先查自身质量，再与 `en/` 交叉校对；结果独立结构化存储；并把术语／人名／目录提取复用到 073 的术语表、人名表。
+- 归属：083 是 073 的**子任务**，由 `specs/083-multilingual-xref-archive/spec.md` §11 定义流程与数据格式；**不计入 073 的 119 单元**，不改变 073 的六道验收与判定权。
+- 输入：`baseline/xref/catalog.jsonl` 中 `lang=zh-Hans` 的 admitted 条目（当前 30 条）；`en/<letter>/<slug>.md` 为唯一底本。
+- 输出（只读候选，不写库）：
+  - `baseline/xref/align/align.jsonl`：段落级对齐（节标题＋段，`mapping=merged` 表中文合并多段）。
+  - `baseline/xref/align/quality.jsonl`：🔴🟡⚪ 质量问题标记（漏译、整节缺失、衍文、未译长串、段数不符）。
+  - `baseline/xref/align/lex.jsonl`：term／person／toc 候选，与 `terms.tbx`、`persons.tbx` 的冲突交由本任务书写队列裁定。
+- 边界：083 不手改 `zh/`、`zh/SUMMARY.md`、`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`，不写 TBX；非中文译本不翻译，只作结构与术语参照。
+- 验收：首批 3 条（moral-dilemmas、concepts、legitimacy）产出可复算 JSONL 与 `results/p6-align-pilot-2026-12-23.md`；`sep check xref` 仍 0 违规。

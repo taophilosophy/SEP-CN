@@ -323,3 +323,41 @@ baseline/xref/
 - 俄：核 `philosophy.ru` 纸本版权页／逐篇译者页，`brickofknowledge` 文章级署名；日：其他期刊单篇；波斯：Qoqnoos 逐册译者单位；土：译者单位；中他译：期刊与公众号逐篇审（排除 ChatGPT/DeepL 标注）。
 - 葡 SIF：P2 前逐篇落账（slug 映射／页码／译者单位结构化／所据 SEP 版次）；Teologia II/III 授权证据待补；Flávio Williges 单位待外部核；第 38 册中文 3 篇转 `zh-Hans` 层。
 - 意／法／西／德／韩：专项探测（尚无成规模项目证据）。
+
+## 11 并入 073：段落级 0 信任校对与术语/人名提取（rev 7，2026-12-23）
+
+### 11.1 定位方式变更（用户 2026-12-23 指令）
+
+- **原文链接非必要**：条目的定位符可以是「公众号名＋标题（＋发布日期）」。`url` 字段可写 `weixin://公众号/<号名>`；真实 `mp.weixin.qq.com` 链接在可得时仍优先记录。
+- 正文可来自可核镜像（freewechat PoW 页、新浪／澎湃／网易转载页），仍须 `raw_sha256`＋`norm_sha256`；无正文者保持 pending。
+- 该变更只放宽「定位」，不放宽「人证」（译者实名＋单位）与「非机翻」两条准入线。
+
+### 11.2 0 信任原则
+
+1. 先以 `en/<letter>/<slug>.md` 为**底本**按段落切分（`p_id = <slug>#s<节>.p<段>`）；译本段落只作对齐对象。
+2. 译本「自带原文」（中英对照页）不豁免复核：须逐段核对所引英文与 `en/` 是否一致，版本差显式记 `sep_edition` 与差异。
+3. 对齐先按节标题，再按段；中文常合并英文多段，记 `mapping=merged`，不据此判漏译。
+4. 任何 🔴/🟡 标记均须对照 `en/` 原文人工复判后才可 `confirmed`；不得凭字数比例直接改 `zh/`。
+
+### 11.3 中文译本质量检查（仅中文层）
+
+- 检查项：漏译（整节／整段）、衍文、未译英文长串、术语前后不一致、人名译法冲突、数字与引文错误、语句不通。
+- 非中文译本（葡、日、俄、波斯等）**不翻译**，只作术语、结构与歧义参照；不参与中文质量判定。
+
+### 11.4 独立结构化存储
+
+- `baseline/xref/align/align.jsonl`（`sep-cn-xref-align/1`）
+- `baseline/xref/align/quality.jsonl`（`sep-cn-xref-quality/1`，🔴🟡⚪＋`status`）
+- `baseline/xref/align/lex.jsonl`（`sep-cn-xref-lex/1`，term／person／toc）
+- 字段与使用规则见 `baseline/xref/align/README.md`。
+
+### 11.5 对 073 的接口
+
+- 083 是 073 的**子任务**，登记于 `specs/073-.../ren-wu-shu-073.md` §13；不改变 073 的 119 单元计数。
+- `lex.jsonl` 的 term／person／toc 候选与 `baseline/termbase/terms.tbx`、`persons.tbx` 的冲突，只提交 073 写队列裁定；083 不手改两表、不写 TBX。
+- 083 只提供证据与候选，不改变 073 的六道验收与判定权。
+
+### 11.6 首批试点
+
+- 3 条中文 admitted：`moral-dilemmas`、`concepts`、`legitimacy`；产出 381 条对齐、337 条质量标记、662 条词条候选（启发式，全部 `needs_human`/`open`）。
+- 报告：`results/p6-align-pilot-2026-12-23.md`。
