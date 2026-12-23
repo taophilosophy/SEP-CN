@@ -1,5 +1,17 @@
 p_id	type	finding	evidence	suggestion	status
-time#sx.p01	structure	首段混入元信息（作者三人、译者、原文 URL、首次发表与修订日期），未剥离	通读单 sx.p01：「时间 作者：Nina Emery…译者：詹嘉明…*First published…」与正文同段	拆出元信息入 front-matter，正文从「关于时间本质的讨论…」起	open
-time#s1.p01	structure	译本开头有目录块（1–6 节标题），无「目 录」标记，被当作正文段并误认作节标题，导致整条节错位	通读单 s1.p01「2. 时间的还原论和柏拉图主义…」对英文 §1 宿命论首段；s2.p01「4. McTaggart的论证」对 §3	按「同一标题在文中出现两次，前次为目录」剔除目录块后重排	open
-time#s3.p09	term	「二值原理(the Principle of Bivalence)」与常见译名「二值原则」并存，需与 TBX 核对	通读单 s3.p09；英文 "the Principle of Bivalence"	交 073 术语队列裁定，勿单方改	open
-time#s3.p07	style	「骇人听闻（的程度）(shockingness)」直译生硬；「一个恰当的关于宿命论的讨论应先斟酌前提」句式冗赘	通读单 s3.p07、s3.p12	建议润色为「令人震惊之处在于…」「讨论宿命论宜先检讨前提（1）与（4）」	open
+time#sx.p01	structure	首段曾混入元信息（作者三人、译者、原文 URL、首发表与修订日期）	旧通读单 sx.p01	v3.2 已剥离为 front-matter（6 段），正文从「关于时间本质的讨论…」起	closed
+time#s1.p01	structure	译本开头曾有 12 行目录块，无「目 录」标记，被误认作节标题导致整条错位	旧通读单 s1.p01/s2.p01	v3.2 已按「开头连续≥5 条编号短行即目录」剔除，§1 起对齐恢复 1:1	closed
+time#s1.p16	mistranslation	「所以最好的方案是，带时态的命题形式有一个暂时的真值」误译：英文 so it has, at best, a temporary truth value 意为「它充其量只有暂时的真值」	中英对照 s1.p16；at best=充其量	改「它充其量只有暂时的真值」（译文勘误）	open
+time#s1.p13	residue	括注内保留未译英文整句「（This strategy for rejecting fatalism is sometimes referred to as the “Open Future” response. ）」，与紧接的中译重复	中段原文	删英文残留句	open
+time#s1.p11	wording	「（4）骇人听闻（的程度）(shockingness)还取决于…」英文词硬嵌中文，句义不明	中英对照 s1.p11	改「（4）之所以令人震惊，还取决于…」；术语随 073 定	open
+time#s1.p17	structure	中文 p17 与英文段序错位：前半是 p16「无时态命题」例子的续文，末尾增「无时态命题总是真的」一句（英文无）	中英对照 s1.p16–p17	p16/p17 重切并核增句来源	open
+time#s4.p02	punctuation	「…来排序，。」双标点	中文原文	删多余逗号	open
+time#s6.p06	punctuation	「生长宇宙理论(the growing universe theory）当下主义…」全半角括号不配对、句末缺句号	中文原文	统一全角括号并断句	open
+time#s7.p05	punctuation	「（注：标准的四维观点还有一种变体…（the worm view）」。…）」多层括号不闭合	中文原文	重排括号	open
+time#s2.p05	term	同段并用「空间实体主义者(substantivalist about space)」「时间实体主义(substantivalism)」「时间绝对主义」，与 TBX「实体论／绝对主义」不统一	lex-tbx conflict-low（substantivalism）	交 073 统一	open
+time#s2.p03	term	「时间的关系论(relationism with respect to time)」与 §3 用「关系主义」并存	中文原文	统一为「关系论」	open
+time#s1.p10	term	「二值原理(the Principle of Bivalence)」，TBX 与通行作「二值原则」	lex-tbx	交 073 裁定	open
+time#s11.p01	term	「时间之矢」与同节「时间箭头」（arrow of time）并存	中文原文	统一	open
+time#s8.p02	structure	「时间静态论：」小标题并入正文段尾未单列；六个论点未分列	中英对照	核是否漏排小标题（影响可读性，不影响语义）	open
+time#s8	align	§8 六个论点曾因「编号紧贴汉字」被误判为节标题，导致 §8 之后整段错位（§9 标题显示为「2.任何在不同时间中的物理对象…」）	本轮 v3.2 修复；现 s8.p05「2.任何…」↔ EN "1. Any physical object…"	已修，记录备查	closed
+time#s13.1.p02	omission	译本末尾「*参考文献从略」，参考文献节未译	中文原文	属常见省略，评价「完整性」维度扣分，不改	closed

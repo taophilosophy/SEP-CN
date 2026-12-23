@@ -15,10 +15,12 @@
 
 ## align 字段
 
-`item_id`、`slug`、`p_id`、`en_path`、`en_line`、`en_heading`、`en_span`、`en_sha256`、`en_chars`、`zh_path`、`zh_heading`、`zh_sha256`、`zh_chars`、`len_ratio`（zh_chars/en_chars）、`mapping`（`one-to-one`｜`merged`｜`anchor`｜`front-matter`）、`confidence`（`high`｜`low`）、`review`、`notes`。
+`item_id`、`slug`、`p_id`、`en_path`、`en_line`、`en_heading`、`en_span`、`en_sha256`、`en_chars`、`zh_path`、`zh_heading`、`zh_sha256`、`zh_chars`、`len_ratio`（zh_chars/en_chars）、`mapping`（`dp-1:1`｜`merged`｜`heading`｜`unaligned`｜`front-matter`）、`confidence`（`high`｜`low`）、`review`、`notes`。
 
 - `p_id` 形如 `<slug>#s<节号>.p<段号>`；译本无编号节标题时为 `<slug>#d.p<段号>`；前置元信息为 `<slug>#front.p<段号>`。
-- `mapping=anchor`：该中文段的术语括注英文在英文段命中并锁定，置信度最高。
+- `mapping=dp-1:1`：节内 DP 单调对齐的一段对一段；`merged` 为中文一段覆盖英文多段。
+- `mapping=heading`（`role=heading`）：中文节标题段（含单独成段的编号行），**不参与逐句对齐**，故不计入 `unaligned`。
+- `mapping=unaligned`：DP 未配对，且非本节标题——须人工判是漏译、衍文还是结构错位；宁可显式标出，不伪造配对。
 - `mapping=front-matter`：刊载说明、译者行、「首次发表于」行、目录行等元信息，`en_chars=0`，**不参与正文对齐与漏译判定**。
 - `len_ratio` 仅作提示；中文压缩、合段、未译文献节都会使其偏低，**不得据此判漏译**。
 
