@@ -4,9 +4,9 @@
 # rust:S5856（正则语法有效性）对 sep-core/src/checks/style.rs 不适用：该文件的正则
 # 由 fancy-regex 执行，lookaround（(?<=…)／(?<!…)）合法且运行时已由测试验证；
 # Sonar 的 Rust 校验器按标准 regex 语法判定，故对 6 处 lookaround 误报。按规则+文件排除。
-# rust:S4790（弱哈希）对 B3 装配三文件的 SHA-1 不适用：该哈希是内容指纹（era_id/
-# seg_sha/sha1_16），不是安全原语；与 Python 原实现及已入库池的 ID 兼容，改算法会破坏
-# 逐字节 parity。按规则+文件排除。
+# rust:S4790（弱哈希）对 B3 装配四文件的 SHA-1 不适用：该哈希是内容指纹（era_id/
+# seg_sha/sha1_16/dollar_blank），不是安全原语；与 Python 原实现及已入库池的 ID 兼容，
+# 改算法会破坏逐字节 parity。按规则+文件排除。
 # T069：覆盖率面移除（coverage 指标对本仓不适用，原 Python coverage 步骤已删）。
 # 2026-12-17 A3.4／ADR-0126：Python 面清零，`tools/**` 的 4 条 python 规则排除键一并移除。
 name: sonar
@@ -44,7 +44,7 @@ jobs:
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.branch={0}', env.PR_BRANCH) || '' }}
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.base={0}', env.PR_BASE) || '' }}
             -Dsonar.coverage.exclusions=**
-            -Dsonar.issue.ignore.multicriteria=e1,e2,e3,e4
+            -Dsonar.issue.ignore.multicriteria=e1,e2,e3,e4,e5
             -Dsonar.issue.ignore.multicriteria.e1.ruleKey=rust:S5856
             -Dsonar.issue.ignore.multicriteria.e1.resourceKey=sep-core/src/checks/style.rs
             -Dsonar.issue.ignore.multicriteria.e2.ruleKey=rust:S4790
@@ -53,4 +53,6 @@ jobs:
             -Dsonar.issue.ignore.multicriteria.e3.resourceKey=sep-core/src/assembly/page_layout.rs
             -Dsonar.issue.ignore.multicriteria.e4.ruleKey=rust:S4790
             -Dsonar.issue.ignore.multicriteria.e4.resourceKey=sep-core/src/assembly/pool.rs
+            -Dsonar.issue.ignore.multicriteria.e5.ruleKey=rust:S4790
+            -Dsonar.issue.ignore.multicriteria.e5.resourceKey=sep-core/src/assembly/article_ledger_extract.rs
             -Dsonar.exclusions=html/**,zh/**,en/**,baseline/**,tasks/**,state/**,script/**,specs/*/results/**,specs/*/bin/**,node_modules/**,tools/tests/fixtures/**,**/*.pdf,**/*.zip,**/*.woff,**/*.woff2,**/*.png,**/*.jpg,**/*.gif,**/*.ico
