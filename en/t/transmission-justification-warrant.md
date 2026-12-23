@@ -32,7 +32,7 @@ Therefore:
 
 Jones will shortly die.
 
-Here $s$ can deductively infer $\mathrm{Q}_1$ from $\mathrm{P}_1$ given background information.[^note-1] Suppose $s$ acquires justification for $\mathrm{P}_1$ by learning $\mathrm{E}_1$. $ s$ will also acquire justification for $\mathrm{Q}_1$ in virtue of her knowledge of the inferential relation from $\mathrm{P}_1$ to $\mathrm{Q}_1$ and her justification for $\mathrm{P}_1$.[^note-2] Thus, $s$’s justification for $\mathrm{P}_1$ will transmit to $\mathrm{Q}_1$.
+Here $s$ can deductively infer $\mathrm{Q}_1$ from $\mathrm{P}_1$ given background information.[^note-1] Suppose $s$ acquires justification for $\mathrm{P}_1$ by learning $\mathrm{E}_1$. $s$ will also acquire justification for $\mathrm{Q}_1$ in virtue of her knowledge of the inferential relation from $\mathrm{P}_1$ to $\mathrm{Q}_1$ and her justification for $\mathrm{P}_1$.[^note-2] Thus, $s$’s justification for $\mathrm{P}_1$ will transmit to $\mathrm{Q}_1$.
 
 It is widely recognized that epistemic justification sometimes *fails* to transmit across an inference or argument. In interesting cases of transmission failure, $s$ has justification for believing $p$ and knows the inferential link between $p$ and $q$, but $s$ has no justification for believing $q$ *in virtue of* her justification for $p$ and her knowledge of the inferential link. Here is an example from Wright (2003)[^wright-2003]. Suppose $s$’s background information entails that Jessica and Jocelyn are indistinguishable twins. Consider this possible reasoning:
 

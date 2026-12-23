@@ -60,11 +60,11 @@ When the division theorem is proved in intuitionistic type theory, we do not onl
 
 $$\textrm{div} : \forall m, n {:} \mathrm{N}.\, m > 0 \supset \exists q, r {:} \mathrm{N}.\, mq + r = n \wedge m > r $$
 
-to express that $\textrm{div}$ is a proof-object for the division theorem, that is, an element of the type representing the division theorem. When propositions are represented as types, the $\forall$-quantifier is identified with the dependent function space former (or general cartesian product) *Π*, the $\exists$-quantifier with the dependent pairs type former (or general disjoint sum) $\Sigma$, conjunction $\wedge$ with cartesian product $ \times $, the identity relation = with the type former $\mathrm{I}$ of proof-objects of identities, and the greater than relation $>$ with the type former $\mathrm{GT}$ of proof-objects of greater-than statements. Using “type-notation” we thus write
+to express that $\textrm{div}$ is a proof-object for the division theorem, that is, an element of the type representing the division theorem. When propositions are represented as types, the $\forall$-quantifier is identified with the dependent function space former (or general cartesian product) *Π*, the $\exists$-quantifier with the dependent pairs type former (or general disjoint sum) $\Sigma$, conjunction $\wedge$ with cartesian product $\times$, the identity relation = with the type former $\mathrm{I}$ of proof-objects of identities, and the greater than relation $>$ with the type former $\mathrm{GT}$ of proof-objects of greater-than statements. Using “type-notation” we thus write
 
 $$ \textrm{div} : \Pi m, n {:} \mathrm{N}.\, \mathrm{GT}(m,0)\rightarrow \Sigma q, r {:} \mathrm{N}.\, \mathrm{I}(\mathrm{N},mq + r,n) \times \mathrm{GT}(m,r) $$
 
-to express that the proof object “$\textrm{div}$” is a function that maps two numbers $m$ and $n$ and a proof-object $p$ witnessing that $m > 0$ to a quadruple $(q,(r,(s,t)))$, where $q$ is the quotient and $r$ is the remainder obtained when dividing $n$ by $m$. The third component $s$ is a proof-object witnessing the fact that $mq + r = n$ and the fourth component $t$ is a proof object witnessing $m > r $.
+to express that the proof object “$\textrm{div}$” is a function that maps two numbers $m$ and $n$ and a proof-object $p$ witnessing that $m > 0$ to a quadruple $(q,(r,(s,t)))$, where $q$ is the quotient and $r$ is the remainder obtained when dividing $n$ by $m$. The third component $s$ is a proof-object witnessing the fact that $mq + r = n$ and the fourth component $t$ is a proof object witnessing $m > r$.
 
 Crucially, $\textrm{div}$ is not only a function in the classical sense; it is also a function in the intuitionistic sense, that is, a program which computes the output $(q,(r,(s,t)))$ when given $m$, $n$, $p$ as inputs. This program is a term in a lambda calculus with special constants, that is, a program in a functional programming language.
 
@@ -102,7 +102,7 @@ The type system of intuitionistic type theory is very expressive. As a consequen
 
 #### 2.1.5 Semantics
 
-While a standard presentation of first-order logic would follow Tarski in defining the notion of model, intuitionistic type theory follows the tradition of Brouwerian meaning theory as further developed by Heyting and Kolmogorov, the so called BHK-interpretation of logic. The key point is that the proof of an implication $A \supset B $ is a *method* that transforms a proof of $A$ to a proof of $B$. In intuitionistic type theory this method is formally represented by the program $f {:} A \supset B$ or $f {:} A \rightarrow B$: the type of proofs of an implication $A \supset B$ is the type of functions which maps proofs of $A$ to proofs of $B$.
+While a standard presentation of first-order logic would follow Tarski in defining the notion of model, intuitionistic type theory follows the tradition of Brouwerian meaning theory as further developed by Heyting and Kolmogorov, the so called BHK-interpretation of logic. The key point is that the proof of an implication $A \supset B$ is a *method* that transforms a proof of $A$ to a proof of $B$. In intuitionistic type theory this method is formally represented by the program $f {:} A \supset B$ or $f {:} A \rightarrow B$: the type of proofs of an implication $A \supset B$ is the type of functions which maps proofs of $A$ to proofs of $B$.
 
 Moreover, whereas Tarski semantics is usually presented meta-mathematically, and assumes set theory, Martin-Löf’s meaning theory of intuitionistic type theory should be understood directly and “pre-mathematically”, that is, without assuming a meta-language such as set theory.
 
@@ -182,7 +182,7 @@ We write this *hypothetical judgment* as a so-called *Gentzen sequent*
 
 $$A_1, \ldots, A_n {\vdash}B.$$
 
-Note that this is a single judgment that should not be confused with the derivation of the judgment ${\vdash}B$ from the judgments ${\vdash}A_1, \ldots, {\vdash}A_n$. When $n=0$, then the *categorical judgment* $ {\vdash}B$ states that $B$ is true without any assumptions. With sequent notation the familiar rule for conjunctive introduction becomes
+Note that this is a single judgment that should not be confused with the derivation of the judgment ${\vdash}B$ from the judgments ${\vdash}A_1, \ldots, {\vdash}A_n$. When $n=0$, then the *categorical judgment* ${\vdash}B$ states that $B$ is true without any assumptions. With sequent notation the familiar rule for conjunctive introduction becomes
 
 $$\begin{prooftree} \AxiomC{\(A_1, \ldots,A_n {\vdash}B\)} \AxiomC{\(A_1, \ldots, A_n {\vdash}C\)} \RightLabel{\((\land I)\).} \BinaryInfC{\(A_1, \ldots, A_n {\vdash}B \land C\)} \end{prooftree}$$
 

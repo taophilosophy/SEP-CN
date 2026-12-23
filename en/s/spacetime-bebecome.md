@@ -236,7 +236,7 @@ The first question one will surely want to ask about this view is: how can an in
 
 If the definition or schema above were relativized to inertial frames $F, F'$, etc., so as to connect existence to relativistically acceptable “primary now-pictures”, its interpretation would be either unhelpful or mysterious. Consider the following modification of Sellars’ schema above:
 
-$a$ be existent *now* in $F \equiv$ $ \exists x(x$ be *now* in $F$ *and* $x$ be $\Phi_1 ,\ldots \Phi_n$ *and* ‘$\Phi_1$’,…,‘$\Phi_n$’ be our criteria *now* for ‘$a$’)
+$a$ be existent *now* in $F \equiv$ $\exists x(x$ be *now* in $F$ *and* $x$ be $\Phi_1 ,\ldots \Phi_n$ *and* ‘$\Phi_1$’,…,‘$\Phi_n$’ be our criteria *now* for ‘$a$’)
 
 Suppose it is not the case that $a$ be existent *now* in some other frame $F'$. It seems as if this difference must result from $a$’s being simultaneous with some spacetime point $\mathbf{O}$, say, in $F$ while not being simultaneous with the same point $\mathbf{O}$ in $F'$. But on this reading Sellars’ schema is just a round-about way to indicate that simultaneity is relative—the point of departure for our metaphysical questions rather than the answer to any.
 

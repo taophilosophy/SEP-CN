@@ -46,7 +46,7 @@ We represent Albert’s and Bernard’s knowledge just after Cheryl asks “Can 
 
 ![Figure B1](../assets/dynamic-epistemic/figure-cheryl1.jpg)
 
-$ M_{cb} $
+$M_{cb}$
 
 *Figure B1.* The Kripke model $M_{cb}$: the situation just after Cheryl asks “Can you figure it out now?” but before Albert and Bernard have their conversation. Red *a*-arrows represent Albert’s uncertainty, and blue *b*-arrows represent Bernard’s uncertainty. For simplicity, the picture omits reflexive arrows for each agent at each date (i.e., to complete the picture, we must add at each world both an *a*-arrow and a *b*-arrow pointing in a loop from the date in question back to itself).
 

@@ -285,7 +285,7 @@ The upshot is that the perfect model framework underestimates difficulties deali
 Some authors have argued SDIC opens a door for quantum influences in “infect” chaotic macroscopic systems (e.g., Barone et al. 1993; Hobbs 1991; Kellert 1993)[^barone-1993][^hobbs-1991][^kellert-1993].[^note-16] The central argument runs as follows and is known as the sensitive dependence argument (SD argument):
 
 1. For systems exhibiting SDIC, trajectories starting in a highly localized region of state space will diverge on-average exponentially fast from one another.
-1. Quantum effects limit the precision with which physical systems can be specified to a neighborhood in state space of no less than a magnitude of $1/(2\pi/h)^{N}$, where $h$ is Plank’s constant and $N $ is the dimension of the system in question.[^note-17]
+1. Quantum effects limit the precision with which physical systems can be specified to a neighborhood in state space of no less than a magnitude of $1/(2\pi/h)^{N}$, where $h$ is Plank’s constant and $N$ is the dimension of the system in question.[^note-17]
 1. Given enough time, two trajectories of the same chaotic system will have future states localizable to a much larger region *δ* in phase space (from (1) and 2)).
 1. Therefore, quantum effects will influence systems exhibiting SDIC leading to violations of unique evolution (§1.1.3).
 

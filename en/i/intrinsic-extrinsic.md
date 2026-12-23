@@ -351,7 +351,7 @@ $p$ is a qualitative property iff $p$ is a property, and $p$ can be expressed by
 
 **(18)**
 
-The initial occurrence of ‘Some’ in $\ulcorner [\text{Some } v|Fv]Gv\urcorner$ quantifies only over parts of $x$ iff, for any set $\Pi $ of names of all the parts of $x$, the property expressed by $F$ necessitates the property expressed by $\ulcorner\lambda v\bigvee\{\ulcorner v\leq a\urcorner \mid a\in\Pi\}\urcorner$.
+The initial occurrence of ‘Some’ in $\ulcorner [\text{Some } v|Fv]Gv\urcorner$ quantifies only over parts of $x$ iff, for any set $\Pi$ of names of all the parts of $x$, the property expressed by $F$ necessitates the property expressed by $\ulcorner\lambda v\bigvee\{\ulcorner v\leq a\urcorner \mid a\in\Pi\}\urcorner$.
 
 For example, according to this account, if $d$ has exactly three proper parts (which are $a$, $b$ and $c$), then ‘some’ in ‘[Some $v \mid Fv](Gv)$’ quantifies only over parts of $d$ iff the property of being $F$ necessitates the property of being part of either $a$, $b$, $c$ or $d$ (that is, iff, necessarily, any thing that is $F$ is part of either $a$, $b$, $c$ or $d$). More generally, this account endorses (19).
 

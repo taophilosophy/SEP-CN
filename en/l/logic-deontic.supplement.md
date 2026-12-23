@@ -36,12 +36,12 @@ The following alternative axiom system, which is provably equivalent to SDL, “
 
 | SDL′ | All tautologous formulae of the language | (TAUT) |
 | ---- | ---------------------------------------- | ------ |
-| | $\mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q) $ | ($\mathord{\textbf{O}\mathrm{B}}$-M) |
-| | $(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q) \rightarrow \mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) $ | ($\mathord{\textbf{O}\mathrm{B}}$-C) |
-| | $\neg \mathord{\textbf{O}\mathrm{B}} \bot $ | ($\mathord{\textbf{O}\mathrm{B}}$-OD) |
-| | $\mathord{\textbf{O}\mathrm{B}} \top $ | ($\mathord{\textbf{O}\mathrm{B}}$-N) |
+| | $\mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q)$ | ($\mathord{\textbf{O}\mathrm{B}}$-M) |
+| | $(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} q) \rightarrow \mathord{\textbf{O}\mathrm{B}} (p \mathbin{\&} q)$ | ($\mathord{\textbf{O}\mathrm{B}}$-C) |
+| | $\neg \mathord{\textbf{O}\mathrm{B}} \bot$ | ($\mathord{\textbf{O}\mathrm{B}}$-OD) |
+| | $\mathord{\textbf{O}\mathrm{B}} \top$ | ($\mathord{\textbf{O}\mathrm{B}}$-N) |
 | | If $\vdash p$ and $\vdash p \rightarrow q$, then $\vdash q$ | (MP) |
-| | If $\vdash p \leftrightarrow q$, then $\mathord{\textbf{O}\mathrm{B}} p\leftrightarrow \mathord{\textbf{O}\mathrm{B}} q $ | ($\mathord{\textbf{O}\mathrm{B}}$-RE) |
+| | If $\vdash p \leftrightarrow q$, then $\mathord{\textbf{O}\mathrm{B}} p\leftrightarrow \mathord{\textbf{O}\mathrm{B}} q$ | ($\mathord{\textbf{O}\mathrm{B}}$-RE) |
 
 Regarding SDL’s expressive powers, advocates typically endorse the Traditional Definitional Scheme discussed in Section 1.2. So let us note here that given those definitions of the remaining operators, we can derive a variety of theorems and rules governing them, some suggestive of alternative axiomatizations. For example, given $\mathord{\textbf{P}\mathrm{E}} p \stackrel{\tiny\textit{def}}{=} \neg \mathord{\textbf{O}\mathrm{B}} \neg p$, it is easy to show that $\mathord{\textbf{O}\mathrm{B}}$-K is equivalent to
 
@@ -187,7 +187,7 @@ If $\vdash \neg p$ then $\vdash \neg \mathord{\textbf{O}\mathrm{B}} p$.
 
 This is easily derivable in SDL from $\mathord{\textbf{O}\mathrm{B}}$-NEC and NC. Claiming that Romeo is not obligated to square the circle even if he solemnly promised Juliet is a reasonable stance, and one essential to the vast majority of deontic systems, since they endorse $\mathord{\textbf{O}\mathrm{B}}$-OD (i.e., $\vdash \neg \mathord{\textbf{O}\mathrm{B}} \bot)$.[^note-107]
 
-However, this points to another puzzle for SDL. The rule above is equivalent to $\vdash \mathord{\textbf{O}\mathrm{B}}$-OD in any system with $\mathord{\textbf{O}\mathrm{B}}$-RE, and in fact, in the context of SDL, these are both equivalent to NC. That is, we could replace the latter axiom with either $\mathord{\textbf{O}\mathrm{B}}$-OD or the preceding rule and have a system equivalent to SDL. In particular, in any system with K and RM, $(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p) \leftrightarrow \mathord{\textbf{O}\mathrm{B}} \bot $ is a theorem. The distinction between conflicts of obligation and logically impossible obligations collapses. Separating NC from $\mathord{\textbf{O}\mathrm{B}}$-OD is now quite routine in conflict-allowing deontic logics.[^note-108]
+However, this points to another puzzle for SDL. The rule above is equivalent to $\vdash \mathord{\textbf{O}\mathrm{B}}$-OD in any system with $\mathord{\textbf{O}\mathrm{B}}$-RE, and in fact, in the context of SDL, these are both equivalent to NC. That is, we could replace the latter axiom with either $\mathord{\textbf{O}\mathrm{B}}$-OD or the preceding rule and have a system equivalent to SDL. In particular, in any system with K and RM, $(\mathord{\textbf{O}\mathrm{B}} p \mathbin{\&} \mathord{\textbf{O}\mathrm{B}} \neg p) \leftrightarrow \mathord{\textbf{O}\mathrm{B}} \bot$ is a theorem. The distinction between conflicts of obligation and logically impossible obligations collapses. Separating NC from $\mathord{\textbf{O}\mathrm{B}}$-OD is now quite routine in conflict-allowing deontic logics.[^note-108]
 
 ### H. A Puzzle About Kant’s Law
 

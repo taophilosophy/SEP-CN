@@ -44,4 +44,4 @@ For all statements $A$, $B$, and $C$ in $L$:
 1. $P[A \mid C] \ge P[(A \cdot B) \mid C]$;
 1. $P[(A \cdot C) \mid C] \ge P[A \mid C ]$;
 1. $P[C \mid C] = P[(A \cdot C) \mid C] + P[(\neg A \cdot C) \mid C]$, unless $P[\neg C \mid C] \ge P[C \mid C]$;
-1. $P[((A \cdot B) \cdot C) \mid C] = $ $P[(A \cdot (B \cdot C)) \mid (B \cdot C)] \times P[(B \cdot C) \mid C]$.
+1. $P[((A \cdot B) \cdot C) \mid C] =$ $P[(A \cdot (B \cdot C)) \mid (B \cdot C)] \times P[(B \cdot C) \mid C]$.

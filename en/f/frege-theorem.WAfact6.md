@@ -44,7 +44,7 @@ To show (2), we have to show that $P$ is hereditary on $R$. If we expand the def
 
 So assume
 
-(A)   $Rxy $ (B)   $\exists z(R^{+}(a,z)\mathbin{\&} Rzx)$
+(A)   $Rxy$ (B)   $\exists z(R^{+}(a,z)\mathbin{\&} Rzx)$
 
 to show: $\exists z(R^{+}(a,z)\mathbin{\&} Rzy)$. From (B), we know that there is some object, say $d$, such that:
 

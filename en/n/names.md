@@ -255,7 +255,7 @@ Generally speaking, the point of a singular negative existential cannot be to ma
 
 Let *C*(“Socrates”) stand for the (putative) cluster condition that determines the referent of “Socrates”. We are able to state the condition under which (6) is true as:
 
-* (7) $ \exists x. C( \textrm{‘Socrates’})(x) \wedge \textsf{drank.hemlock}(x) $
+* (7) $\exists x. C( \textrm{‘Socrates’})(x) \wedge \textsf{drank.hemlock}(x)$
 
 While (7) is an accurate statement of the truth condition of (6), it may not be the truth condition we get when we put together the semantic contributions of the parts. (Once again, following Kripke, Burge and others, we must maintain a distinction between the semantic contribution—or semantic value—of an uttered expression, and that expression’s linguistic meaning.) In particular, if we think that “Socrates” contributes its referent (and only its referent) to the compositional truth condition of a sentence, then we will prefer the following statement (where *s* is an individual constant denoting Socrates):
 
@@ -283,11 +283,11 @@ Either premise (i)–(ii) in this argument could be challenged. So, one could di
 
 A different approach would replace *C*(“Moses”)—which is just shorthand for a cluster condition—with a truly metalinguistic condition, one that includes the reference relation itself. Note that (10) entails (9b), given that *C*(“Moses”) is the condition that determines the referent of “Moses”.
 
-* (10) $\neg\exists x.\textsf{refers}(\textrm{“Moses”})(x) \wedge \textsf{past}(\textsf{alive}(x)) $
+* (10) $\neg\exists x.\textsf{refers}(\textrm{“Moses”})(x) \wedge \textsf{past}(\textsf{alive}(x))$
 
 Metalinguistic analyses of nonexistence statements face certain objections. One is that “Moses did not exist” and its translation into French have different semantic values, since they say of different words that they don’t refer to someone who once lived. This particular problem could be addressed if there was a common *sense*—associated with at most one referent—expressed by English speakers uttering “Moses” and French speakers uttering its translation “Moïse” (see Cumming 2013 for a proposal)[^cumming-2013]. The truth condition could then replace parochial reference to language with reference to sense. If we let *δ* denote the sense expressed by “Moses”, then the truth condition would be:
 
-* (11) $ \neg\exists x.\textsf{refers}(\delta)(x) \wedge \textsf{past}(\textsf{alive}(x)) $
+* (11) $\neg\exists x.\textsf{refers}(\delta)(x) \wedge \textsf{past}(\textsf{alive}(x))$
 
 A further advantage of (11) is that we can give a compositional semantics on which “Moses” contributes its sense, *δ*, while the predicate contributes the existential quantification over the variable *x* as well as the relation connecting the sense of an expression to its referent (glossed simply as refers in (11)). Musan (1997)[^musan-1997] and others have given empirical arguments that a large class of predicates (those that are not “existence independent” in her terminology) have such an existential component to their meaning. It is eminently reasonable to place “exists” in their company.
 

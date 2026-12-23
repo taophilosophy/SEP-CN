@@ -121,7 +121,7 @@ In the general case, one normally chooses distinct variables $x_{i1},$…,$x_{in
 
 $$ Q\bar{x}_1,\ldots,\bar{x}_k(\varphi_1,\ldots,\varphi_k) $$
 
-where all free occurrences of $x_{i1},\ldots,x_{in_i} $ in $\varphi_i$ become bound. Now *Q* associates with each universe *M* a *k*-ary relation $Q_M$ between relations over *M*, where the *i*th argument is an $n_i$-ary relation between individuals. The corresponding clause in the truth definition becomes
+where all free occurrences of $x_{i1},\ldots,x_{in_i}$ in $\varphi_i$ become bound. Now *Q* associates with each universe *M* a *k*-ary relation $Q_M$ between relations over *M*, where the *i*th argument is an $n_i$-ary relation between individuals. The corresponding clause in the truth definition becomes
 
 $$\begin{align} \tag{9}&\mathcal{M}\models Q\bar{x}_1,\ldots,\bar{x}_k (\psi_1(\bar{x}_1,\bar{a}),\ldots,\psi_k(\bar{x}_k,\bar{a})) \textrm{ iff }\\ &Q_M(\psi_1(\bar{x}_1,\bar{a})^{\mathcal{M},\bar{x}_1},\ldots,\psi_k(\bar{x}_k,\bar{a})^{\mathcal{M},\bar{x}_k}) \end{align}$$
 

@@ -199,7 +199,7 @@ These postulates are closely related to the supplementary postulates for contrac
 
 The following postulate was introduced by Hans Rott:
 
-*Disjunctive factoring*: $K* (p\vee q) $ is equal to one of $K* p$, $K* q$, and $K* p\cap K* q$.
+*Disjunctive factoring*: $K* (p\vee q)$ is equal to one of $K* p$, $K* q$, and $K* p\cap K* q$.
 
 Rott showed that in the presence of the six basic AGM postulates, the two supplementary AGM postulates, Superexpansion and Subexpansion, both hold if and only if Disjunctive factoring holds. (Rott’s proof was first published in Gärdenfors 1988, pp. 212 and 244.)[^gärdenfors-1988][^gärdenfors-1988-2]
 
@@ -549,11 +549,11 @@ Descriptor revision (Hansson 2017)[^hansson-2017] is based on two major formal c
 
 The other major formal construction is a choice function (selection function) that operates directly on the set of potential outcomes of an operation. Hence, the operation $K \circ \mathfrak{B}p$ is performed by choosing one among the potential belief sets that contain $p$ (presumably that which is most choiceworthy, or closest at hand). Operations based on these principles have been axiomatically characterized. Notably, the recovery postulate that creates problems in the AGM framework does not hold in the descriptor revision framework. The application of a choice function to potential belief outcomes is arguably more plausible than its application to possible worlds or remainders, since the latter two entities are logically infinite (if the language is so), and therefore cognitively inaccessible.
 
-Descriptor revision makes it possible to investigate operations of change more generally, and to discuss properties that can hold for operations with different types of the success conditions. Let $ \Psi$ and *Ξ* be descriptors, i.e. sets of sentences containing the $ \mathfrak{B}$ operator. Let $K ⊩\Psi$ denote that $K$ satisfies all the conditions in *Ψ*. Some examples of such general properties of descriptor revision are:
+Descriptor revision makes it possible to investigate operations of change more generally, and to discuss properties that can hold for operations with different types of the success conditions. Let $\Psi$ and *Ξ* be descriptors, i.e. sets of sentences containing the $\mathfrak{B}$ operator. Let $K ⊩\Psi$ denote that $K$ satisfies all the conditions in *Ψ*. Some examples of such general properties of descriptor revision are:
 
 *Closure*: $K \circ \Psi = \mathrm{Cn}(K \circ \Psi)$
 
-*Relative success*: $K \circ \Psi \Vdash \Psi$ or $ K \circ \Psi=K$
+*Relative success*: $K \circ \Psi \Vdash \Psi$ or $K \circ \Psi=K$
 
 *Regularity*: If $K \circ \Xi \Vdash \Psi$, then $K \circ \Psi \Vdash \Psi$
 

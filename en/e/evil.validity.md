@@ -21,14 +21,14 @@ That the argument is deductively valid can be seen as follows. First, let us int
 
 The argument just set out can then be formulated as follows:
 
-* (1) $\exists x [ \textit{State}(x) \,\wedge$ $ ( \textit{Dying}(x) \vee \textit{Suffering}(x) ) \,\wedge$ $ \textit{Bad}(x) \,\wedge $ $ \forall y ( \textit{Omnipotent}(y) \rightarrow \textit{HasPowerToPreventWithout}(y,x) ) ]$
+* (1) $\exists x [ \textit{State}(x) \,\wedge$ $( \textit{Dying}(x) \vee \textit{Suffering}(x) ) \,\wedge$ $\textit{Bad}(x) \,\wedge$ $\forall y ( \textit{Omnipotent}(y) \rightarrow \textit{HasPowerToPreventWithout}(y,x) ) ]$
 * (2) $\forall x [ \textit{State}(x) \rightarrow \forall z \neg \textit{PreventsExistence}(z,x) ]$
-* (3) $\forall x \forall y [ ( \textit{Bad}(x) \,\wedge$ $ \textit{HasPowerToPreventWithout}(y,x) \,\wedge$ $ \neg \textit{PreventsExistence}(y,x) ) \rightarrow \neg ( \textit{Omniscient}(y) \,\wedge$ $ \textit{MorallyPerfect}(y) ) ]$
+* (3) $\forall x \forall y [ ( \textit{Bad}(x) \,\wedge$ $\textit{HasPowerToPreventWithout}(y,x) \,\wedge$ $\neg \textit{PreventsExistence}(y,x) ) \rightarrow \neg ( \textit{Omniscient}(y) \,\wedge$ $\textit{MorallyPerfect}(y) ) ]$
 
 Therefore, from (1), (2), and (3),
 
-* (4) $\forall x \neg [ \textit{Omnipotent}(x) \,\wedge$ $ \textit{Omniscient}(x) \,\wedge$ $ \textit{MorallyPerfect(x)}]$
-* (5) $\forall x [ \textit{God}(x) \,\rightarrow$ $ (\textit{Omnipotent}(x) \wedge \textit{Omniscient}(x) \wedge \textit{MorallyPerfect}(x) )]$
+* (4) $\forall x \neg [ \textit{Omnipotent}(x) \,\wedge$ $\textit{Omniscient}(x) \,\wedge$ $\textit{MorallyPerfect(x)}]$
+* (5) $\forall x [ \textit{God}(x) \,\rightarrow$ $(\textit{Omnipotent}(x) \wedge \textit{Omniscient}(x) \wedge \textit{MorallyPerfect}(x) )]$
 
 Therefore,
 
@@ -38,12 +38,12 @@ The premises here are (1), (2), (3), and (5), and they can be shown to entail th
 
 ### The Inference from (1), (2), and (3) to (4)
 
-* (i) $\textit{State}(A) \wedge (\textit{Dying}(A) \vee \textit{Suffering}(A)) \,\wedge$ $ \textit{Bad}(a) \,\wedge$ $ \forall y (\textit{Omnipotent}(y) \rightarrow \textit{HasPowerToPreventWithout}(y,A))$ From (1), via EE (Existential Elimination).
+* (i) $\textit{State}(A) \wedge (\textit{Dying}(A) \vee \textit{Suffering}(A)) \,\wedge$ $\textit{Bad}(a) \,\wedge$ $\forall y (\textit{Omnipotent}(y) \rightarrow \textit{HasPowerToPreventWithout}(y,A))$ From (1), via EE (Existential Elimination).
 * (ii) $\forall z \neg \textit{PreventsExistence}(z,A)$ From (2) and 1st conjunct of (i) by UE and MP.
 * (iii) $\textit{Omnipotent}(G)$ Assumption for conditional proof (‘$G$’ arbitrary)
 * (iv) $\textit{HasPowerToPreventWithout}(G,A)$ From 4th conjunct of (i), by instantiating ‘$G$’ and using MP.
 * (v) $\neg \textit{PreventsExistence}(G,A)$ From (ii), by UE.
-* (vi) $\textit{Bad}(A) \wedge \textit{HasPowerToPreventWithout}(G,A) \,\wedge$ $ \neg \textit{PreventsExistence}(G,A))$ Conjoin 3rd conjunct of (i) with (iv) and (v).
+* (vi) $\textit{Bad}(A) \wedge \textit{HasPowerToPreventWithout}(G,A) \,\wedge$ $\neg \textit{PreventsExistence}(G,A))$ Conjoin 3rd conjunct of (i) with (iv) and (v).
 * (vii) $\neg(\textit{Omniscient}(y) \wedge \textit{MorallyPerfect}(G))$ From (3) and (6), by UE and MP.
 * (viii) $\textit{Omnipotent}(G) \rightarrow \neg(\textit{Omniscient}(G) \wedge \textit{MorallyPerfect}(G))$ Conditional Proof, (iii)–(vii).
 * (ix) $\neg(\textit{Omnipotent}(G) \wedge \textit{Omniscient}(G) \wedge \textit{MorallyPerfect}(G))$ From (viii), by the equivalence of $A \rightarrow B$ with $\neg(A \wedge \neg B)$, double negation elimination, and associativity of conjunctions.

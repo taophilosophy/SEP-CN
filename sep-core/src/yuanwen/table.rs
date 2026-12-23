@@ -116,10 +116,16 @@ fn sanitize_table_math(seg: &str) -> String {
                 let close = if b[i + 1] == b'(' { "\\)" } else { "\\]" };
                 if let Some(rel) = seg[i + 2..].find(close) {
                     let j = i + 2 + rel;
-                    let inner = super::macros::expand_active(&seg[i + 2..j]);
+                    let expanded = super::macros::expand_active(&seg[i + 2..j]);
                     let (open, shut) = if b[i + 1] == b'(' { ("$", "$") } else { ("$$", "$$") };
+                    // 行内 `$…$` 首尾空白无语义，与 inline::restore_math_value 同口径裁掉。
+                    let inner = if open == "$" {
+                        super::inline::trim_math_boundary_ws(&expanded)
+                    } else {
+                        expanded.as_str()
+                    };
                     out.push_str(open);
-                    out.push_str(&escape_inner_dollars(&inner));
+                    out.push_str(&escape_inner_dollars(inner));
                     out.push_str(shut);
                     i = j + 2;
                     continue;
@@ -555,5 +561,19 @@ mod tests {
         assert!(dollars.contains("&#36;25,000"), "{dollars}");
         assert!(merged.contains("$\\$5$"), "{merged}");
         assert!(math.contains("$P_1$"), "{math}");
+    }
+
+    #[test]
+    fn special_table_trims_inline_math_boundary_ws() {
+        let out = sanitize_table_html("<table><tr><td>\\( \\Box \\)</td></tr></table>", None);
+        assert!(out.contains("$\\Box$"), "{out}");
+        let disp = sanitize_table_html("<table><tr><td>\\[ x \\]</td></tr></table>", None);
+        assert!(disp.contains("$$ x $$"), "{disp}");
+        // 上游表格内数学跨行：换行同属边界空白，须裁掉（判例 game-evolutionary／reasoning-analogy）。
+        let nl = sanitize_table_html("<table><tr><td>\\( \\left( x \\right)\n\\)</td></tr></table>", None);
+        assert!(nl.contains("$\\left( x \\right)$"), "{nl}");
+        assert!(!nl.contains("$ "), "{nl}");
+        let nl2 = sanitize_table_html("<table><tr><td>\\( \\Box \n\\rightarrow\\)</td></tr></table>", None);
+        assert!(nl2.contains("$\\Box \\rightarrow$"), "{nl2}");
     }
 }

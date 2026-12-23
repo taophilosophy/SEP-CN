@@ -25,7 +25,7 @@ The next axiom asserts that given any sets $x$ and $y$, there exists a pair set 
 > **Pairs**:
 > $\forall x\forall y \exists z \forall w (w\in z \leftrightarrow w=x \lor w=y)$
 
-Since it is provable that there is a unique pair set for each given $x$ and $y$, we introduce the notation ‘{$x$,$y$}’ to denote it. In the particular case when $ x =y$, the axiom asserts the existence of the *singleton* $ \{ x\}$, namely the set having $ x$ as its unique member.
+Since it is provable that there is a unique pair set for each given $x$ and $y$, we introduce the notation ‘{$x$,$y$}’ to denote it. In the particular case when $x =y$, the axiom asserts the existence of the *singleton* $\{ x\}$, namely the set having $x$ as its unique member.
 
 The next axiom asserts that for any set $x$, there is a set $y$ which contains as members all those sets whose members are also elements of $x$, i.e., $y$ contains all of the subsets of $x$:
 

@@ -110,7 +110,7 @@ The product $xx$ of an element with itself is denoted $x^2$. Likewise $xxx$ is d
 * The set of all functions $f: X \rightarrow X$ on a set $X$ under the operation of function composition.
 * The set of integer $n\times n$ matrices under matrix multiplication, for a fixed positive integer $n$.
 
-Concatenation $uv$ of words $u, v$ is associative because when a word is cut into two, the concatenation of the two parts is the original word regardless of where the cut is made. The concatenation of **al** and **gebra** is the same as that of **algeb** and **ra**, illustrating associativity of concatenation for the case $x = $ **al**, $y =$ **geb**, $z =$ **ra**.
+Concatenation $uv$ of words $u, v$ is associative because when a word is cut into two, the concatenation of the two parts is the original word regardless of where the cut is made. The concatenation of **al** and **gebra** is the same as that of **algeb** and **ra**, illustrating associativity of concatenation for the case $x =$ **al**, $y =$ **geb**, $z =$ **ra**.
 
 Composition $f\cdot g$ of two functions $f$ and $g$ is associative via the reasoning
 

@@ -257,7 +257,7 @@ A figure of 5% a year for $\mu$ implies a capital-output ratio $(1/\mu)$ of 20 y
 
 We now turn our attention to the values of the two ethical parameters in equation (11b) that were chosen by three economists in their study of the economics of climate change.
 
-$$\begin{align} \tag*{Cline (1992)[^cline-1992]} \sigma = 1.5 \quad &\text{and} \quad \delta = 0 \\ \tag*{Nordhaus (1994)[^nordhaus-1994]} \sigma = 1 \quad &\text{and} \quad \delta = 0.03 \text{ (3% a year)} \\ \tag*{Stern (2007)} \sigma = 1 \quad &\text{and} \quad \delta = 0.001 \text{ (0.1% a year)} \end{align}$$
+$$\begin{align} \tag*{Cline (1992)} \sigma = 1.5 \quad &\text{and} \quad \delta = 0 \\ \tag*{Nordhaus (1994)} \sigma = 1 \quad &\text{and} \quad \delta = 0.03 \text{ (3% a year)} \\ \tag*{Stern (2007)} \sigma = 1 \quad &\text{and} \quad \delta = 0.001 \text{ (0.1% a year)} \end{align}$$
 
 (NB: $\sigma = 1$ corresponds to the logarithmic well-being function, that is $U(C) =$ log$C$, and can be obtained as a limit of the functional form of $U(C)$ in equation (11b) as $\sigma \rightarrow 1.)$
 

@@ -61,8 +61,8 @@ A diagram of 8 solid circle nodes in a grid two high and four wide. Each vertica
 
 For each node top to bottom left to right:
 
-* top first node has $(t_1,t'_1,u,l)$ above it and $p_a=0.25$ and $ p_b=0.25$ below it
-* top second node has $(t_1,t'_2,u,l)$ above it and $p_a=0.20$ and $ p_b=0.05$ below it
+* top first node has $(t_1,t'_1,u,l)$ above it and $p_a=0.25$ and $p_b=0.25$ below it
+* top second node has $(t_1,t'_2,u,l)$ above it and $p_a=0.20$ and $p_b=0.05$ below it
 * top third node has $(t_1,t'_1,u,r)$ above it and $p_a=0.00$ and $p_b=0.25$ below it
 * top fourth node has $(t_1,t'_2,u,r)$ above it and $p_a=0.05$ and $p_b=0.05$ below it
 * bottom first node has $(t_1,t'_1,d,l)$ above it and $p_a=0.25$ and $p_b=0.00$ below it

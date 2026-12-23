@@ -172,7 +172,7 @@ It can be shown[^note-11] that test space $\mathcal{A}$ is algebraic if and only
 
 For all events $A, B$ of $\mathcal{A}$, if $A\sim B$, then any complement of $B$ is a complement of $A$.
 
-From this, it is not hard to see that, for an algebraic test space $\mathcal{A}$, the relation $\sim $ of perspectivity is then an equivalence relation on the set of $\mathcal{A}$-events. More than this, if $\mathcal{A}$ is algebraic, then $\sim $ is a *congruence* for the partial binary operation of forming unions of orthogonal events: in other words, for all $\mathcal{A}$-events $A, B$, and $C, A\sim B$ and $B\mathbin{\bot} C$ imply that $A\mathbin{\bot} C$ and $A\cup C \sim B\cup C$.
+From this, it is not hard to see that, for an algebraic test space $\mathcal{A}$, the relation $\sim$ of perspectivity is then an equivalence relation on the set of $\mathcal{A}$-events. More than this, if $\mathcal{A}$ is algebraic, then $\sim$ is a *congruence* for the partial binary operation of forming unions of orthogonal events: in other words, for all $\mathcal{A}$-events $A, B$, and $C, A\sim B$ and $B\mathbin{\bot} C$ imply that $A\mathbin{\bot} C$ and $A\cup C \sim B\cup C$.
 
 Let $\Pi(\mathcal{A})$ be the set of equivalence classes of $\mathcal{A}$-events under perspectivity, and denote the equivalence class of an event $A$ by $p(A)$; we then have a natural partial binary operation on $\Pi(\mathcal{A})$ defined by $p(A)\oplus p(B) = p(A\cup B)$ for orthogonal events $A$ and $B$. Setting 0 :$= p(\varnothing)$ and 1 :$= p(E), E$ any member of $\mathcal{A}$, we obtain a partial-algebraic structure $(\Pi(\mathcal{A}),\oplus ,0,1)$, called the *logic* of $\mathcal{A}$. This satisfies the following conditions:
 

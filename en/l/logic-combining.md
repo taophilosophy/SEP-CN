@@ -26,7 +26,7 @@ A. Prior (1960)[^prior-1960], using the apparatus of contemporary modal logic, t
 
 formalized as:
 
-* (1′) $\texttt{d} \,\vdash\, \texttt{d} \vee {\raise.3ex\scriptsize \bigcirc} \texttt{s} $.
+* (1′) $\texttt{d} \,\vdash\, \texttt{d} \vee {\raise.3ex\scriptsize \bigcirc} \texttt{s}$.
 
 and
 

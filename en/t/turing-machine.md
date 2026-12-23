@@ -153,7 +153,7 @@ The machine $T_{\textrm{Add}_i}$ uses the principle of shifting the addends to t
 
 $$\begin{align} N_1 & = n_1 + n_2 + 1\\ N_2 & = N_1 + n_3 \\ N_3 &= N_2 + n_4\\ &\vdots\\ N_i &= N_{i-1} + n_i + 1 \end{align} $$
 
-The most important difference between $T_{\textrm{Add}_2}$ and $T_{\textrm{Add}_i}$ is that $T_{\textrm{Add}_i}$ needs to verify if the leftmost addend $N_j, 1 < j \leq i$ is equal to $N_i$. This is achieved by checking whether the first 0 to the right of $N_j$ is followed by another 0 or not (states $q_2$ and $q_3$). If it is not the case, then there is at least one more addend $n_{j+1}$ to be added. Note that, as was the case for $T_{\textrm{Add}_2}$, the machine needs to erase an additional one from the addend $n_{j+1}$ which is done via state $q_5$. It then moves back to state $q_1$. If, on the other hand, $N_j = N_i$, the machine moves to the leftmost 1 of $N_i = n_1 + n_2 + \ldots + n_i + 1 $ and halts. A full simulation, with the possibility of changing the input and the behavior of $T_{\textrm{Add}_i}$, can be accessed [here](https://www.turingmachine.io/?import-gist=35df4f570d9c971f958a5314089d28b9)
+The most important difference between $T_{\textrm{Add}_2}$ and $T_{\textrm{Add}_i}$ is that $T_{\textrm{Add}_i}$ needs to verify if the leftmost addend $N_j, 1 < j \leq i$ is equal to $N_i$. This is achieved by checking whether the first 0 to the right of $N_j$ is followed by another 0 or not (states $q_2$ and $q_3$). If it is not the case, then there is at least one more addend $n_{j+1}$ to be added. Note that, as was the case for $T_{\textrm{Add}_2}$, the machine needs to erase an additional one from the addend $n_{j+1}$ which is done via state $q_5$. It then moves back to state $q_1$. If, on the other hand, $N_j = N_i$, the machine moves to the leftmost 1 of $N_i = n_1 + n_2 + \ldots + n_i + 1$ and halts. A full simulation, with the possibility of changing the input and the behavior of $T_{\textrm{Add}_i}$, can be accessed [here](https://www.turingmachine.io/?import-gist=35df4f570d9c971f958a5314089d28b9)
 
 ### 2.2 Computable Numbers and Decision Problems
 
@@ -258,7 +258,7 @@ In a similar manner, Turing defines the following functions:
 * $\textrm{COPY}(q_i,a)$: copy the sequence of symbols marked with $a$’s to the right of the last complete configuration and erase the marks.
 * $\textrm{COPY}_{n}(q_i, a_1,a_2,\ldots ,a_n)$: copy down the sequences marked $a_1$ to $a_n$ to the right of the last complete configuration and erase all marks $a_i.$
 * $\textrm{REPLACE}(q_i, a,b)$: replace all letters $a$ by $b.$
-* $\textrm{MARK}\_\textrm{NEXT}\_\textrm{CONFIG}(q_i,a) $: mark the first configuration $q_iS_j$ to the right of the machine’s head with the letter $a.$
+* $\textrm{MARK}\_\textrm{NEXT}\_\textrm{CONFIG}(q_i,a)$: mark the first configuration $q_iS_j$ to the right of the machine’s head with the letter $a.$
 * $\textrm{FIND}\_\textrm{RIGHT}(q_i,a)$: find the rightmost symbol $a.$
 
 Using the basic functions COPY, REPLACE and COMPARE, Turing constructs a universal Turing machine.

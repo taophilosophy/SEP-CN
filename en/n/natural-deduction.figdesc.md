@@ -97,7 +97,7 @@ The second (b) is
 
 The third (c) is
 
-* 1 $\neg(\phi\rightarrow \psi) $
+* 1 $\neg(\phi\rightarrow \psi)$
 * 2 ⋮
 * 3 $(\phi\land\neg \psi)$ rule: $\neg\rightarrow$-E
 

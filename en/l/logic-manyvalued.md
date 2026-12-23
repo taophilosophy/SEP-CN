@@ -735,7 +735,7 @@ If ones identifies the set $\{\tfrac{1}{2},1\}$ with ‘being tolerantly true’
 
 Finally, a two-dimensional consequence-theoretic framework for dealing with entailment relations induced by the two-dimensional logical matrix $\mathcal{M}^2$ involves, first of all, changing the shape of consecutions into $(2\times 2)$-place expressions, and dividing both the premise set and the conclusion set in two parts so as to fill this new pattern (see Bochman 1998; Blasio et al. 2017)[^blasio-2017][^bochman-1998]. Next, one may define:
 
-$ \begin{array}{c|c} \Phi_{11} & \Phi_{12}\\\hline \Phi_{21} &\Phi_{22}\\ \end{array} $ is $\mathcal{M}^2$-valid iff
+$\begin{array}{c|c} \Phi_{11} & \Phi_{12}\\\hline \Phi_{21} &\Phi_{22}\\ \end{array}$ is $\mathcal{M}^2$-valid iff
 
 * it is not the case that
 * all sentences in $\Phi_{11}$ are non-rejected,

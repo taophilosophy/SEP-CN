@@ -52,9 +52,9 @@ Cautious Montony (resp. Cut) states that adding a consequence *φ* to the premis
 
 Rational Monotony states that conclusions of $\Sigma$ are not lost when adding formulas *φ* to $\Sigma$ that are not contradicted by $\Sigma$. Rational Monotony is a more controversial property than Cautious Monotony. For instance, Stalnaker (1994)[^stalnaker-1994] gave a counter-example to it (see the [supplementary document](logic-nonmonotonic.suppl1.md)) in view of which it is clear that not in all application contexts Rational Monotony is a desirable property of defeasible reasoning.
 
-Weaker properties than Rational Monotony have been proposed, such as Disjunctive Rationality (Makinson (1994)[^makinson-1994]). It states that $ \psi $ does not follow from $ \Sigma \cup \{ \phi_1 \vee \phi_2 \} $ if it neither follows from $ \Sigma \cup \{ \phi_1 \} $ nor from $ \Sigma \cup \{ \phi_2 \} $. We state the contraposition formally:
+Weaker properties than Rational Monotony have been proposed, such as Disjunctive Rationality (Makinson (1994)[^makinson-1994]). It states that $\psi$ does not follow from $\Sigma \cup \{ \phi_1 \vee \phi_2 \}$ if it neither follows from $\Sigma \cup \{ \phi_1 \}$ nor from $\Sigma \cup \{ \phi_2 \}$. We state the contraposition formally:
 
-* **Disjunctive Rationality**: If $ \Sigma \cup \{ \phi_1 \vee \phi_2 \} \mathop{{\rvert}\!{\sim}} \psi $ then $ \Sigma \cup \{ \phi_1 \} \mathop{{\rvert}\!{\sim}} \psi $ or $ \Sigma \cup \{ \phi_2 \} \mathop{{\rvert}\!{\sim}} \psi $.
+* **Disjunctive Rationality**: If $\Sigma \cup \{ \phi_1 \vee \phi_2 \} \mathop{{\rvert}\!{\sim}} \psi$ then $\Sigma \cup \{ \phi_1 \} \mathop{{\rvert}\!{\sim}} \psi$ or $\Sigma \cup \{ \phi_2 \} \mathop{{\rvert}\!{\sim}} \psi$.
 
 ## 2. Dealing with conflicts
 
@@ -344,7 +344,7 @@ Especially the latter link is rather remarkable since the subject matter of the 
 
 Various modal semantics have been proposed for autoepistemic logic (see the entry on [modal logic](../l/logic-modal.md) for more background on modal logics). For instance, Moore (1984)[^moore-1984] proposes an S5-based Kripkean possible world semantics and Lin and Shoham (1990) propose bi-modal preferential semantics (see Section Selection semantics below) for both autoepistemic logic and default logic. In Konolige (1988)[^konolige-1988] it has been observed that the fixed point characterization of stable expansions can be alternatively phrased only on the basis of the set of formulas $\Gamma_0$ in *Γ* that do not contain occurrences of the modal operator $\mathsf{B}$:
 
-> $ \Gamma = \mathrm{Cn}_{\mathsf{K45}}\bigl( \Xi \cup \{ \mathsf{B}\phi \mid \phi \in \Gamma_0\} \cup \{\neg \mathsf{B}\phi \mid \phi \notin \Gamma_0\}\bigr)$
+> $\Gamma = \mathrm{Cn}_{\mathsf{K45}}\bigl( \Xi \cup \{ \mathsf{B}\phi \mid \phi \in \Gamma_0\} \cup \{\neg \mathsf{B}\phi \mid \phi \notin \Gamma_0\}\bigr)$
 
 where $\mathrm{Cn}_{\mathsf{K45}}(\cdot)$ is the consequence function of the modal logic $\mathsf{K45}$.
 

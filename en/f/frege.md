@@ -109,7 +109,7 @@ The table below compares statements of generality in Frege’s notation and in t
 
 Note the last line. Here again, Frege uses the identity sign to help state the material equivalence of two concepts. He can do this because materially equivalent concepts $F$ and $G$ are such that $F$ maps an object $x$ to The True whenever $G$ maps $x$ to The True; i.e., for all arguments $x$, $F$ and $G$ map $x$ to the same truth-value.
 
-In the modern predicate calculus, the symbols ‘$\forall$’ (‘every’) and ‘$\exists$’ (‘some’) are called the ‘universal’ and ‘existential’ quantifier, respectively, and the variable ‘$x$’ in the sentence ‘$\forall xMx$’ is called a ‘quantified variable’, or ‘variable bound by the quantifier’. We will follow this practice of calling statements involving one of these quantifier phrases ‘quantified statements’. As one can see from the table above, Frege didn’t use an existential quantifier. He was aware that a statement of the form ‘$\exists x\phi $’ could always be defined as ‘$\neg \forall x \neg \phi$’, where *φ* is any formula.
+In the modern predicate calculus, the symbols ‘$\forall$’ (‘every’) and ‘$\exists$’ (‘some’) are called the ‘universal’ and ‘existential’ quantifier, respectively, and the variable ‘$x$’ in the sentence ‘$\forall xMx$’ is called a ‘quantified variable’, or ‘variable bound by the quantifier’. We will follow this practice of calling statements involving one of these quantifier phrases ‘quantified statements’. As one can see from the table above, Frege didn’t use an existential quantifier. He was aware that a statement of the form ‘$\exists x\phi$’ could always be defined as ‘$\neg \forall x \neg \phi$’, where *φ* is any formula.
 
 It is important to mention here that the predicate calculus formulable in Frege’s logic is a ‘second-order’ predicate calculus. This means it allows quantification over functions as well as quantification over objects; i.e., statements of the form ‘Every function $f$ is such that …’ and ‘Some function $f$ is such that …’ are allowed. Thus, the statement ‘objects *a* and *b* fall under the same concepts’ would be written as follows in Frege’ notation:
 
@@ -117,7 +117,7 @@ It is important to mention here that the predicate calculus formulable in Frege�
 
 and in the modern second-order predicate calculus, we write this as:
 
-> $\forall F (Fa \equiv Fb) $
+> $\forall F (Fa \equiv Fb)$
 
 Readers interested in learning more about Frege’s notation can consult Beaney (1997, Appendix 2), Furth (1967)[^furth-1967], Reck & Awodey (2004, 26–34), and Cook (2013)[^cook-2013]. In what follows, however, we shall continue to use the notation of the modern predicate calculus instead of Frege’s notation. In particular, we adopt the following conventions:
 
@@ -191,7 +191,7 @@ Frege used the a Greek epsilon with a smooth breathing mark above it as part of 
 where the first occurrence of the Greek *ε* (with the smooth breathing mark above it) is a ‘variable-binding operator’ which we might read as ‘the course-of-values of’. To avoid the appearance of variable clash, we may also use a Greek *α* (also with a smooth breathing mark above) as a variable-binding operator. Using this notation, Frege formally represented Basic Law V in his system as:
 
 > **Basic Law V**
-> $ \stackrel{,}{\varepsilon}\!\!f(\varepsilon) = \, \stackrel{,}{\alpha}\!g(\alpha) \equiv \forall x(f(x) = g(x)) $
+> $\stackrel{,}{\varepsilon}\!\!f(\varepsilon) = \, \stackrel{,}{\alpha}\!g(\alpha) \equiv \forall x(f(x) = g(x))$
 
 (Actually, Frege used an identity sign instead of the biconditional as the main connective of this principle, for reasons described above.)
 
@@ -264,7 +264,7 @@ More generally, if given a series of facts of the form $aRb$, $bRc$, $cRd$, and 
 
 If we again use the notation $\#F$ to denote the number of $F$s and the *λ*-notation $[\lambda u \: \phi]$ to name the complex concept *being an object* $u$ *such that* *φ*, Frege’s definition becomes:
 
-> $ \mathit{Precedes}(x,y) =_\mathit{df} \exists F \exists z (Fz \,\mathbin{\&}\, y\! =\! \#F \,\mathbin{\&}\, x\! =\! \#[\lambda u \: Fu \mathbin{\&} u\! \neq\! z]) $
+> $\mathit{Precedes}(x,y) =_\mathit{df} \exists F \exists z (Fz \,\mathbin{\&}\, y\! =\! \#F \,\mathbin{\&}\, x\! =\! \#[\lambda u \: Fu \mathbin{\&} u\! \neq\! z])$
 
 To see the intuitive idea behind this definition, consider how the definition is satisfied in the case of the number 1 preceding the number $2$: there is a concept $F$ (e.g., let $F$ = *being an author of Principia Mathematica*) and an object $z$ (e.g., let $z$ = Alfred North Whitehead) such that:
 
@@ -274,7 +274,7 @@ To see the intuitive idea behind this definition, consider how the definition is
 
 Note that the last conjunct is true because there is exactly 1 object (namely, Bertrand Russell) that falls under the concept *author of Principia Mathematica other than Whitehead*.
 
-Thus, Frege has a definition of *precedes* which applies to the ordered pairs $\langle 0,1\rangle$, $\langle 1,2\rangle $, $\langle 2,3\rangle$, … . Frege then defined the ancestral of this relation, namely, $x$ *is an ancestor of* $y$ *in the predecessor-series*, or $\mathit{Precedes}^*$. Though the exact definition will not be given here, we note that it has the following consequence: from the facts that $10$ precedes $11$ and $11$ precedes $12$, it follows that $10$ precedes$^*$ $12$ in the predecessor-series. Note, however, that although $10$ precedes$^*$ $12$, $10$ does not precede $12$, for the notion of *precedes* is that of *immediately* precedes. Note also that by defining the ancestral of the precedence relation, Frege had in effect defined $x$ < $y$ relative to the predecessor-series.
+Thus, Frege has a definition of *precedes* which applies to the ordered pairs $\langle 0,1\rangle$, $\langle 1,2\rangle$, $\langle 2,3\rangle$, … . Frege then defined the ancestral of this relation, namely, $x$ *is an ancestor of* $y$ *in the predecessor-series*, or $\mathit{Precedes}^*$. Though the exact definition will not be given here, we note that it has the following consequence: from the facts that $10$ precedes $11$ and $11$ precedes $12$, it follows that $10$ precedes$^*$ $12$ in the predecessor-series. Note, however, that although $10$ precedes$^*$ $12$, $10$ does not precede $12$, for the notion of *precedes* is that of *immediately* precedes. Note also that by defining the ancestral of the precedence relation, Frege had in effect defined $x$ < $y$ relative to the predecessor-series.
 
 Recall that Frege defined the number $0$ as the number of the concept *being non-self-identical*, and that $0$ thereby becomes identified with the extension of all concepts which fail to be exemplified. Using this definition, Frege then defined (1884, §83) *natural number* as follows:
 
@@ -282,7 +282,7 @@ Recall that Frege defined the number $0$ as the number of the concept *being non
 
 which we might represent formally as:
 
-> $ \mathit{Number}(x) =_\mathit{df} x\! =\! 0 ∨ \mathit{Precedes}^*(0,x)$
+> $\mathit{Number}(x) =_\mathit{df} x\! =\! 0 ∨ \mathit{Precedes}^*(0,x)$
 
 In other words, a natural number is any member of the predecessor-series beginning with 0.
 
@@ -363,11 +363,11 @@ But this brings us to one final issue that is crucial to Frege’s conception of
 
 in the first instance, as:
 
-> $ \neg \exists x(\mathit{Number}(x) \mathbin{\&} \mathit{Precedes}(x,0)) $
+> $\neg \exists x(\mathit{Number}(x) \mathbin{\&} \mathit{Precedes}(x,0))$
 
 Then if we substitute Frege’s definitions of $\mathit{Number}(x)$, $\mathit{Precedes}(x,y)$, and $0$, as described in Sections 2.5 and 2.6 above, his representation of the arithmetical law becomes:
 
-> $\neg \exists x((x\! =\! 0 \lor \mathit{Precedes}^*(0,x)) \mathbin{\&} \\ \ \ \ \exists F \exists z(Fz \mathbin{\&} 0\! =\! \#F \mathbin{\&} x\! =\! \#[\lambda u \: Fu \mathbin{\&} u \! \neq\! z])) $
+> $\neg \exists x((x\! =\! 0 \lor \mathit{Precedes}^*(0,x)) \mathbin{\&} \\ \ \ \ \exists F \exists z(Fz \mathbin{\&} 0\! =\! \#F \mathbin{\&} x\! =\! \#[\lambda u \: Fu \mathbin{\&} u \! \neq\! z]))$
 
 Though the formal representation could be taken further, if we expand the definitions of $\mathit{Precedes}^*$, $\#F$, and $\#[\lambda u \: Fu \mathbin{\&} u \!\neq\! z]$, enough has been said to pose the question: why think that by deriving the formal representation from more fundamental principles, Frege has derived the arithmetic law that no natural number precedes Zero? This question is tackled in some detail in in the early part of Blanchette 2012, which investigates Frege’s understanding of conceptual analysis. Her answer (Chapter 4) is that the formal representation of the arithmetic law has to be (self-evidently) logically equivalent to a good analysis of the original. If it is, then notwithstanding Frege’s failed reduction of numbers to extensions, a derivation of the formal representation from more general logical laws of the kind represented in his system would have in fact achieved the goal of reducing arithmetic to logic. The reader is directed to her work for discussion of this important point.
 
@@ -552,9 +552,9 @@ It should be mentioned that Kreiser 2001 (in German) is a comprehensive biograph
 
 [^note-4]: Weierstrass (1872)[^weierstrass-1872] describes the following function:
 
-> $ f(x) = \sum\limits_{n\!=\! 0}^{\infty} b^n \cos (a^n\pi x) $
+> $f(x) = \sum\limits_{n\!=\! 0}^{\infty} b^n \cos (a^n\pi x)$
 
-where $0 < b < 1$, and $a$ is a positive odd integer, and $ab > 1 + (3/2)\pi $.
+where $0 < b < 1$, and $a$ is a positive odd integer, and $ab > 1 + (3/2)\pi$.
 
 [^note-5]: Though Frege’s 1892a essay ‘Über Sinn und Bedeutung’ is often translated as ‘On Sense and Reference’, I have used the word ‘denotation’ instead of ‘reference’ because the latter, not the former, is also used to indicate what a person does with language, e.g., as in “John used the term … to refer to …” or “John referred to …”. But the notion Frege is getting at with the German *Bedeutung* is only a relation between an expression and an object, and doesn’t involve humans as a relatum.
 

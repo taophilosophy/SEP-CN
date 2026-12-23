@@ -24,13 +24,13 @@ $$\begin{array}{rccccccc} & \mathbf{I} & ; & > & \sharp & \flat & \\ \mbox{in an
 
 This understanding justifies the following display rules for $\sharp$ and $\flat$ and the following left and right introduction rules for the four negation connectives:
 
-$\sharp X \vdash Y \, / \, \flat Y \vdash X$ and $\flat Y \vdash X \, / \, \sharp X \vdash Y $,
+$\sharp X \vdash Y \, / \, \flat Y \vdash X$ and $\flat Y \vdash X \, / \, \sharp X \vdash Y$,
 
-$X \vdash \sharp Y \, / \, Y \vdash \flat X$ and $Y \vdash \flat X \, / \, X \vdash \sharp Y $,
+$X \vdash \sharp Y \, / \, Y \vdash \flat X$ and $Y \vdash \flat X \, / \, X \vdash \sharp Y$,
 
-$X \vdash A \, / \, \rhd A \vdash \sharp X $, $\quad X \vdash \sharp A \, / \, X \vdash \rhd A$, $\quad X \vdash A \, / \, \lhd A \vdash \flat X$, $\quad X \vdash \flat A \, / \, X \vdash \lhd A$,
+$X \vdash A \, / \, \rhd A \vdash \sharp X$, $\quad X \vdash \sharp A \, / \, X \vdash \rhd A$, $\quad X \vdash A \, / \, \lhd A \vdash \flat X$, $\quad X \vdash \flat A \, / \, X \vdash \lhd A$,
 
-$\sharp A \vdash X \, / \, \blacktriangleright A \vdash X $, $\quad A \vdash X \, / \, \sharp X \vdash \blacktriangleright A$, $\quad \flat A \vdash X \, / \, \blacktriangleleft A \vdash X$, $\quad A \vdash X \, / \, \flat X \vdash \blacktriangleleft A$.
+$\sharp A \vdash X \, / \, \blacktriangleright A \vdash X$, $\quad A \vdash X \, / \, \sharp X \vdash \blacktriangleright A$, $\quad \flat A \vdash X \, / \, \blacktriangleleft A \vdash X$, $\quad A \vdash X \, / \, \flat X \vdash \blacktriangleleft A$.
 
 If these rules are added to the display calculus for bi-intuitionistic logic, one obtains a sequent calculus \(\delta\)*Bi*N that admits cut-elimination. The following sequent rules and sequents are valid on any *Bi*N-frame (the first rule is admissible, the remaining rules and sequents are derivable in \(\delta\)*Bi*N):
 
@@ -56,7 +56,7 @@ Onishi then defines a dualization function, $(\cdot )^t$ (notation adjusted), th
 
 $$ \begin{array}{ccccccc} (A \wedge B )^t & = & (A ^t \vee B^t) & \; & (A \vee B )^t & = & (A ^t \wedge B^t) \\ (A \rightarrow B )^t & = & (B^t \mathbin{-\kern-.5em<} A^t) & \; & (A \mathbin{-\kern-.5em<} B )^t & = & (B ^t \rightarrow A^t) \\ (\rhd A)^t & = & \blacktriangleright A ^t & \; & (\lhd A )^t & = & \blacktriangleleft A ^t \\ (\blacktriangleright A)^t & = & \rhd A ^t & \; & (\blacktriangleleft A )^t & = & \lhd A ^t \\ \end{array} $$
 
-This translation is extended to sequents and to the first-order language of conditions on frames, so as to obtain dual frame correspondences for sequents in the language with $\blacktriangleright$ and a dual kite of negations as unnecessity, charting negations dual to the ones form the kite of negations as impossibility. Moreover, Onishi notes that the dual Ockham, dual de Morgan, and dual classical negations are just the Ockham, de Morgan, and classical negations expressed by unnecessity. Since the characteristic principles of preminimal negation as impossibility are translated as the characteristic principles of negation as unnecessity, and vice versa, the identification of $\rhd$ and $\blacktriangleright $ results in Ockham negation. The axioms that express the identification of negation as impossibility and negation as unnecessity, $\rhd A \vdash \blacktriangleright A$ and $\blacktriangleright A \vdash \rhd A$, correspond with the following frame conditions and structural sequent rules:
+This translation is extended to sequents and to the first-order language of conditions on frames, so as to obtain dual frame correspondences for sequents in the language with $\blacktriangleright$ and a dual kite of negations as unnecessity, charting negations dual to the ones form the kite of negations as impossibility. Moreover, Onishi notes that the dual Ockham, dual de Morgan, and dual classical negations are just the Ockham, de Morgan, and classical negations expressed by unnecessity. Since the characteristic principles of preminimal negation as impossibility are translated as the characteristic principles of negation as unnecessity, and vice versa, the identification of $\rhd$ and $\blacktriangleright$ results in Ockham negation. The axioms that express the identification of negation as impossibility and negation as unnecessity, $\rhd A \vdash \blacktriangleright A$ and $\blacktriangleright A \vdash \rhd A$, correspond with the following frame conditions and structural sequent rules:
 
 $$ \begin{array}{ccc} \rhd A \vdash \blacktriangleright A & \forall x \exists y (x \frown y \mathbin{\&} x \smile y) & \flat X \vdash \flat Y \, / \, Y \vdash X \\ \blacktriangleright A \vdash \rhd A & \forall x \forall y \forall z ((x \frown y \mathbin{\&} x \smile z) \Rightarrow y \leq z) & X \vdash Y \, / \, \sharp Y \vdash \sharp X \\ \end{array}$$
 

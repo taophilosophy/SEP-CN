@@ -38,7 +38,7 @@ If we adopt this principle instead of PP (modulo some important qualifications t
 
 **(3)**
 
-$ C(F \mid \ulcorner\mathrm{Ch}(F\mid E) = x\urcorner \wedge E) = x$.
+$C(F \mid \ulcorner\mathrm{Ch}(F\mid E) = x\urcorner \wedge E) = x$.
 
 Since it follows immediately if $E$ includes facts about the present chances that $E$ and $F$ are inconsistent, the chance of $F$ conditional on $E$ is zero and therefore $x = 0$—we cannot derive from the analyst-expert role of chance the problematic claim. This is just to say that if the present evidence suffices to establish the chances, it also suffices to rule out undermining futures which would falsify what $E$ says about the present chances (though, since undermining futures are possible, evidence about chances is not perfectly admissible).
 

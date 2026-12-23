@@ -598,23 +598,23 @@ The principle driving the Backward Induction algorithm is that no player should 
 
 **Public announcement of rationality** In one perspective, Backward Induction can be understood as a process of prior-to-play deliberation, executed by players whose minds proceed in harmony. Deliberation steps are repeated public announcements ($!\textsf{rat}$) of rationality-at-nodes:
 
-**$\textsf{rat} $**
+**$\textsf{rat}$**
 
 no player arrived at the current node via a strictly dominated move
 
 Dominance here is a relation between the outcomes available after a certain move has been made. In one interpretation, some move *a* dominates another move *b* if every outcome that remains obtainable after *a* is preferred to any outcome reachable after a *b* move. However, there is a dynamic twist: crucially, the game tree considered, and hence the outcomes available, changes during the deliberation procedure.
 
-The semantics of [announcement updates](../d/dynamic-epistemic.md) works by trimming models. $!\varphi$ transforms a model *M* into a sub-model $M_{|\varphi}$ consisting of all those points in *M* that satisfy *φ*, while deleting all $\neg\varphi$ nodes. Relations on $M_{|\varphi}$ are those inherited from *M*. Crucially, deletion may change the truth value of formulas: after announcing $!\varphi$, some nodes in $M_{|\varphi}$ may satisfy $\neg\varphi$. In particular, with *M* the set of points in a game tree, the set of available histories may keep shrinking as successive announcements are made. Hence, repeated announcements of $!\textsf{rat} $ make sense. In finite games, this process always reaches a limit, a smallest subgame where no move is dominated by another.
+The semantics of [announcement updates](../d/dynamic-epistemic.md) works by trimming models. $!\varphi$ transforms a model *M* into a sub-model $M_{|\varphi}$ consisting of all those points in *M* that satisfy *φ*, while deleting all $\neg\varphi$ nodes. Relations on $M_{|\varphi}$ are those inherited from *M*. Crucially, deletion may change the truth value of formulas: after announcing $!\varphi$, some nodes in $M_{|\varphi}$ may satisfy $\neg\varphi$. In particular, with *M* the set of points in a game tree, the set of available histories may keep shrinking as successive announcements are made. Hence, repeated announcements of $!\textsf{rat}$ make sense. In finite games, this process always reaches a limit, a smallest subgame where no move is dominated by another.
 
 **Example** Solving games through iterated assertions of rationality.
 
-Consider the following game, already introduced in Section 1.1. Iterated announcements of $!\textsf{rat} $ removes nodes that can only be reached by dominated moves as long as this can be done. The trace of this procedure is:
+Consider the following game, already introduced in Section 1.1. Iterated announcements of $!\textsf{rat}$ removes nodes that can only be reached by dominated moves as long as this can be done. The trace of this procedure is:
 
 ![This has three game tree diagrams illustrating the example. The extended description (link in figure caption) will describe the tree.](../assets/logics-for-games/fig15.svg)
 
 *Figure 15.* ⓘ
 
-Here, the Backward Induction solution emerges step by step. Stage 1 of the procedure rules out the leaf labeled with ($2,2$) as the only point where $\textsf{rat} $ fails. Stage 2 then rules out *E*’s choice node as new node where $\textsf{rat}$ fails. In the resulting game tree, $\textsf{rat} $ holds throughout.
+Here, the Backward Induction solution emerges step by step. Stage 1 of the procedure rules out the leaf labeled with ($2,2$) as the only point where $\textsf{rat}$ fails. Stage 2 then rules out *E*’s choice node as new node where $\textsf{rat}$ fails. In the resulting game tree, $\textsf{rat}$ holds throughout.
 
 More generally, let $(!\varphi, M)^\#$ be the limit (i.e., the first fixed point) of *M* under repeatedly announcing *φ* as long as it still true. In any game tree, the fixed-point $(!\textsf{rat} , M)^\#$ has $\textsf{rat}$ true throughout. Its nodes contain the actual play computed by the Backward Induction algorithm (van Benthem 2014)[^benthem-2014][^benthem-2014-2][^benthem-2014-3].
 

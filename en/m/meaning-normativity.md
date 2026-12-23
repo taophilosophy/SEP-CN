@@ -322,13 +322,13 @@ The belief that $p$ is correct if and only if $p$.
 
 **$(\textrm{NB}_1)$**
 
-$ S$ ought to believe that $p$ if and only if $p$.
+$S$ ought to believe that $p$ if and only if $p$.
 
 The trouble is that $(\textrm{NB}_1)$ implies that $S$ ought to believe everything that is true, an impossible task. This difficulty, it has been argued, is not solved by appealing to a wide-scope reading of “ought” since there are values of $p$ that are such that $S$ could neither bring it about that $p$ is false, nor bring it about that she believes $p$ (Bykvist & Hattiangadi 2007: 284)[^bykvist-2007][^hattiangadi-2007].[^note-45] The most common reaction, instead, is to weaken the norm (Boghossian 2003: 37)[^boghossian-2003]:
 
 **$(\textrm{NB}_2)$**
 
-$ S$ ought to believe that $p$ only if $p$.
+$S$ ought to believe that $p$ only if $p$.
 
 This norm does not imply that $S$ ought to believe everything that is true, and hence does not put impossible demands on $S$. However, as noted in the discussion of $(\textrm{ME}_1)$ above, the question arises whether $(\textrm{NB}_2)$ suffices to provide any real constraints on $S$‘s belief formation. If $p$ is true it does not follow that $S$ ought to believe $p$, and if $p$ is false it merely follows that it is not the case that $S$ ought to believe $p$—not that $S$ ought not to believe $p$ (Bykvist & Hattiangadi 2007: 280)[^bykvist-2007][^hattiangadi-2007].[^note-46] In response, normativists have made the same move as in the case of meaning, and suggested that the “ought” in $(\textrm{NB}_1)$ is replaced with a “may” (Whiting 2010: 216–217; 2013: 125)[^whiting-2010]. It has been objected that this is too weak since it undermines the fundamental role of the norm of truth when it comes to explaining other evidential and inferential norms (Bykvist & Hattiangadi 2013: 113–114)[^bykvist-2013] and to accounting for some key feature of doxastic deliberation (Sullivan-Bissett & Noordhof 2020)[^sullivan-bissett-2020].[^note-47]
 

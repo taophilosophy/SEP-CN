@@ -54,11 +54,11 @@ Alethic modal logic is the logic of necessary truth and related notions. Conside
 
 Although all of the above operators are generally deemed definable in terms of any one of the first four, the necessity operator, usually symbolized as a box, $\Box$, is typically taken as primitive and the rest defined accordingly. Where “$\neg$”, “&” , and “$\vee$” denote classical negation, conjunction, and disjunction, the definitions are as follows:
 
-> * It is possible that $p$ $(\Diamond p)$ $ \stackrel{\tiny\textit{def}}{=} \neg \Box \neg p$
-> * It is impossible that $p$ $ \stackrel{\tiny\textit{def}}{=} \Box \neg p$
-> * It is non-necessary that $p$ $ \stackrel{\tiny\textit{def}}{=} \neg \Box p$
-> * It is contingent that $p$ $ \stackrel{\tiny\textit{def}}{=} \neg \Box p \mathbin{\&} \neg \Box \neg p$
-> * It is non-contingent that $p$ $ \stackrel{\tiny\textit{def}}{=} \Box p \vee \Box \neg p$
+> * It is possible that $p$ $(\Diamond p)$ $\stackrel{\tiny\textit{def}}{=} \neg \Box \neg p$
+> * It is impossible that $p$ $\stackrel{\tiny\textit{def}}{=} \Box \neg p$
+> * It is non-necessary that $p$ $\stackrel{\tiny\textit{def}}{=} \neg \Box p$
+> * It is contingent that $p$ $\stackrel{\tiny\textit{def}}{=} \neg \Box p \mathbin{\&} \neg \Box \neg p$
+> * It is non-contingent that $p$ $\stackrel{\tiny\textit{def}}{=} \Box p \vee \Box \neg p$
 
 It was also routinely assumed that the following threefold partition of propositions holds:
 
@@ -254,8 +254,8 @@ So in K*d*, $p$ is *obligatory* if $p$ is necessitated by all normative demands 
 
 Proofs of SDL-ish formulas are then just K-proofs of the corresponding modal formulae involving “$d$”.[^note-35] It is well-known that all theorems of SDL are derivable in K*d* and conversely, that if some formula in the language of SDL is not a theorem of SDL, then its translation following the Kangerian reduction is also not a theorem of K*d*.[^note-36] In addition to containing all theorems of SDL, we note a few theorems that are specific to K*d* because of the non-overlapping syntactic ingredients, $d, \Box$, and $\Diamond$:
 
-| $\vdash \mathord{\textbf{O}\mathrm{B}} d $ | $(\mathord{\textbf{O}\mathrm{B}} d)$ |
-| ------------------------------------------ | ------------------------------------ |
+| $\vdash \mathord{\textbf{O}\mathrm{B}} d$ | $(\mathord{\textbf{O}\mathrm{B}} d)$ |
+| ----------------------------------------- | ------------------------------------ |
 | $\vdash \Box(p \rightarrow q) \rightarrow(\mathord{\textbf{O}\mathrm{B}} p \rightarrow \mathord{\textbf{O}\mathrm{B}} q)$ | (RM’) |
 | $\vdash \Box p \rightarrow \mathord{\textbf{O}\mathrm{B}} p$ | (Nec’) |
 | $\vdash \mathord{\textbf{O}\mathrm{B}} p \rightarrow \Diamond p$ | (“Kant’s Law”)[^note-37] |
@@ -365,9 +365,9 @@ One obvious answer would be: just apply SDL to (1′)–(4′) above. The follow
 
 | **First Path** | **Second Path** | **Third Path** |
 | -------------- | --------------- | -------------- |
-| (1′) $\mathord{\textbf{O}\mathrm{B}} g$ | (1′) $\mathord{\textbf{O}\mathrm{B}} g $ | (1′) $\mathord{\textbf{O}\mathrm{B}} g$ |
+| (1′) $\mathord{\textbf{O}\mathrm{B}} g$ | (1′) $\mathord{\textbf{O}\mathrm{B}} g$ | (1′) $\mathord{\textbf{O}\mathrm{B}} g$ |
 | (2′) $\mathord{\textbf{O}\mathrm{B}}(g \rightarrow t)$ | (2′) $\mathord{\textbf{O}\mathrm{B}}(g \rightarrow t)$ | (2″) $g \rightarrow \mathord{\textbf{O}\mathrm{B}} t$ |
-| (3′) $\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t $ | (3″ ) $\mathord{\textbf{O}\mathrm{B}} (\neg g \rightarrow \neg t) $ | (3′) $\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t$ |
+| (3′) $\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t$ | (3″ ) $\mathord{\textbf{O}\mathrm{B}} (\neg g \rightarrow \neg t)$ | (3′) $\neg g \rightarrow \mathord{\textbf{O}\mathrm{B}} \neg t$ |
 | (4′) $\neg g$ | (4′) $\neg g$ | (4′) $\neg g$ |
 | From (1′), (2′), $\mathord{\textbf{O}\mathrm{B}} t.$ From (3′), (4′), $\mathord{\textbf{O}\mathrm{B}} \neg t.$ By NC, consistency is lost. | (1′) implies (3″ ). Independence is lost. | (4′) implies (2″). Independence is lost. |
 

@@ -379,7 +379,7 @@ The argument requires a slight extension of our epistemic logic, to accommodate 
 
 With this addition to our language in place, we can derive the following lemma (see the technical supplement for the derivation):
 
-**Lemma (Unknowns are Unknowable).** $ \neg \Diamond K(\phi \wedge \neg K \phi)$
+**Lemma (Unknowns are Unknowable).** $\neg \Diamond K(\phi \wedge \neg K \phi)$
 
 This lemma basically says you can’t know a fact of the sort, “*φ* is true but I don’t know it’s true”, which seems pretty sensible. If you knew such a conjunction, the second conjunct would have to be true, which conflicts with your knowing the first conjunct. (This is where **$\boldsymbol{\wedge}$-distribution** proves useful.)
 
@@ -561,7 +561,7 @@ Exactly how much is gaining \$19 worth to you? What is $u(+\$19)=\ldots$, exactl
 
 Our full decision theory relies on two functions then, $p$ and $u$. The probability function $p$ reflects how likely you think the various possible outcomes of an action are to obtain, while $u$ represents how desirable each outcome is. Faced with a choice between two possible courses of action, $A$ and $\neg A$, with two possible states the world might be in, $S$ and $\neg S$, there are four possible outcomes, $O_1,\ldots,O_4$. For example, if you bet \$1 on a coin-flip coming up heads and it does comes up heads, outcome $O_1$ obtains and you win \$1; if instead it comes up tails, outcome $O_2$ obtains and you lose \$1. The general shape of such situations is thus:
 
-<table class="all-rules centered cell-center cellpad-med-dense avoid-break"> <tr> <td></td> <td>$S$</td> <td>$\neg S$</td> </tr> <tr> <td>$A$</td> <td>$\substack{u(O_1)\\ p(S)}$</td> <td>$\substack{u(O_2)\\ p(\neg S)}$</td> </tr> <tr> <td>$\neg A$</td> <td>$ \substack{u(O_3)\\p(S)}$</td> <td>$ \substack{u(O_4)\\p(\neg S)}$</td> </tr> </table>
+<table class="all-rules centered cell-center cellpad-med-dense avoid-break"> <tr> <td></td> <td>$S$</td> <td>$\neg S$</td> </tr> <tr> <td>$A$</td> <td>$\substack{u(O_1)\\ p(S)}$</td> <td>$\substack{u(O_2)\\ p(\neg S)}$</td> </tr> <tr> <td>$\neg A$</td> <td>$\substack{u(O_3)\\p(S)}$</td> <td>$\substack{u(O_4)\\p(\neg S)}$</td> </tr> </table>
 
 To weigh the probabilities and the utilities against each other, we then define the notion of *expected utility*:
 
@@ -621,7 +621,7 @@ Could we introduce a new connective with a different semantics than $\supset$ th
 
 **Stalnaker’s Hypothesis** $p(A \rightarrow B) = p(B\mid A)$, for any propositions $A$ and $B$ and probability function $p$ such that $p(A) \neq 0.$
 
-Stalnaker’s Hypothesis might seem obvious at first, even tautological. Isn’t $p(B\mid A)$ just the probability of the proposition $B\mid A$, which is just shorthand for “$B$ is true if $A$ is”? This is a common misconception for newcomers to probability theory, one that Lewis shows leads to disastrous results. If we think of $B\mid A$ as a complex proposition built out of the sentences $A$ and $B$ with a connective $\mid $, probability theory goes to pot (see the technical supplement for a proof):
+Stalnaker’s Hypothesis might seem obvious at first, even tautological. Isn’t $p(B\mid A)$ just the probability of the proposition $B\mid A$, which is just shorthand for “$B$ is true if $A$ is”? This is a common misconception for newcomers to probability theory, one that Lewis shows leads to disastrous results. If we think of $B\mid A$ as a complex proposition built out of the sentences $A$ and $B$ with a connective $\mid$, probability theory goes to pot (see the technical supplement for a proof):
 
 **Theorem (Lewis’ Triviality Theorem).** If Stalnaker’s Hypothesis is true, then $p(B\mid A)=p(B)$ for all propositions $A$ and $B$ such that $p(A) \neq 0$ and $1 > p(B) > 0$.
 

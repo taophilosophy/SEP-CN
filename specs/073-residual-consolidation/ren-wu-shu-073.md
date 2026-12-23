@@ -31,6 +31,7 @@
 - rev 29（2026-12-21 E1 term_shape batch34–38 收口）：batch34–38 共 431 条并入 `pool-l1-final.tsv`；final 4,637 条（A 1,784／C 2,516／I 100／W 111／R 126；复核补正 3 条连字符异形 R），**B_check 4,348 全清零、term_shape 剩余 0**；E1 人工复核阶段完成（待 E5 写池）；`e1_l1` 测试更新通过；计数不变 **119／73／46**。
 - rev 30（2026-12-21 E1／E5 收口）：E5 写池完成（池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；57,099 条闭合；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22）；E1 人工复核完成并随写池收口（final 4,637，B_check 0）；E1／E5 完成，E 组 3／5；合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8）。
 - rev 31（2026-12-21 E4 补列与变体复核）：68 条 `add_original` 写入 TBX（source／source_lang 68/68，MD 重渲染；`termbase set --field source_lang` 开放）；20 条 `new_candidate` 变体匹配既有 TBX 归 registered（pool-l5 new_candidate 2,748／registered 184）；E4 待 2,748 条新登记；计数不变 **119／75／44**。
+- rev 32（2026-12-23 A2.3e 英文页源文定界符补遗，用户指令新增，不计入 119 计数）：修复 Rust 转换器 `link_citations` 数学跨度感知与行内 `$…$` 边界空白归一（保留 TeX 控制空格 `\ `；table／跨块同口径）；全库重生成受影响 en 镜像，`html/`、`zh/` 零改动；证据 `results/a2-3e-report.md`。
 - 正本关系：本文件是 073 的**任务正文**；`spec.md` 管方向、映射与开放项；`tasks.md` 只存勾选摘要；`plan.md` 管顺序与回退；`i-az-sweep.md` 是 I 组执行面；`specs/076-073-supplement/` 是补遗四件套。冲突时以本文件任务定义为准，计数以 `tasks.md` 与实测为准。
 - 取代：070 未完成部分、071 未完成部分、原 074 全部 35 个执行单元、原 075 的 B1–B3 与收口。070／071／074／075 转历史正本，不再单独执行。
 - 外交付：原 074 的 27 波／W2／W4／T052 见 `i-az-sweep.md` 与 I 组；原 075 的 484 条分诊证据见 `bin/p11_triage.py` 与 `results/p11-*`；H 组承接其 B1–B3。
@@ -167,6 +168,7 @@
 | A2.2b | 2026-12-10 新增；2026-12-13 口径修正 | 1.1 lint 门：**写 `en/` 的命令面＝`apply-add`**（经 `entry_slug` 产主件＋补充件）；重建后跑只读 markdownlint＋Related Entries 本地链接检查（ADR-0121／0122）。`rebuild_catalog` 只写 `baseline/catalog-skeleton.json`／`catalog-residual.json`，summary 其余子命令不写 `en/`，均不属门面（Python 原版文件头即注明“不写回 en/_catalog/”） | 受影响件 0 issue；本地链接无缺失或逐条入报告；默认只报告、`--en-lint-gate` 红退 1；不改 `en/` 正文 |
 | A2.3 | T032 | 转换链残项：`baseline/entries.json` 更新；A0.0 复核通过后对件即删；notes 并入主词条 `## Notes（原文脚注）`（中文 `## 脚注`），不产独立 notes 文件 | 全库 1,873＋545 全等（第四次全库已有基线）；entries 更新可复算；无 Python 调用；A0.0 该件结论＋验收全等即删（rev 3）；`en/`／`zh/` 无独立 notes 文件 |
 | A2.3b | 2026-12-10 新增 | 1.2 lint 门：转换器输出过共同规则面＋最小转义／HTML 纯度＋Related Entries 本地链接；golden 覆盖 MD004／MD022／MD049／MD060 与相对／绝对／归档链接；锚点判据与壳仓 `anchor_key` 同口径（剥标签／实体、只留 ASCII 字母数字小写、顺序游标）；`notes.html#note-N` 按 §6.1 折叠后目标落在主词条 notes 节 | 216 处／52 件裸尖括号（`results/en-md-purity-violations.tsv`）清零或逐条登记；13 处跨页标题锚点与 60 处 notes 锚点判据不误报；golden 全绿 |
+| A2.3e | 2026-12-23 新增（用户指令；不计入 119 计数） | 英文页源文定界符补遗（5 页暴露的两类缺陷：`[^key]` 落 `$…$`／`$$…$$` 内，或 `$ …$` 前导空格致 `wrap_math` 配对错位）：修 Rust 转换器 `link_citations` 数学跨度感知（组止于数学内移到跨度后，整组在数学内跳过）＋行内 `$…$` 首尾空白归一（保留 TeX 控制空格 `\ `；`inline`／`table`／跨块同口径） | 全库 en 无 `[^key]` 落数学跨度、无行内 `$` 边界空白错位；受影响 en 重生成且 `html/`、`zh/` 零改动；`convert check-all --normalize` 全等；回归测试＋门禁绿；证据 `results/a2-3e-report.md` |
 | A2.4 | T033 | 辅助链残项：确认 divergence／patch pool／roundtrip 全迁；A0.0 复核通过后对件即删 | 逐项 parity 报告；A0.0 该件结论＋验收全等即 `git rm`（rev 3） |
 | A2.5 | T034 | `task_ops` 残项：create 覆盖 flags、find_zh_doc 三级、term `--docs` 定点、错误码映射；notes 变更随主词条重译，补充材料随主任务 `scope_files` 交割 | `task_plan` 决策逐条一致；二次序列化字节一致；错误码与 Python 对齐；notes 不新建任务 |
 | A2.5b | 2026-12-10 新增 | 1.3 lint 门：`compare`／`detect-updates`／`reopen` 触发 `en/` 变更后跑只读 markdownlint＋本地链接检查，缺失目标入报告（ADR-0121／0122） | 三条命令各有用例；报告含缺失目标；门可红可绿 |
@@ -700,6 +702,7 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - 2026-12-20 E3 收口修订摘要（rev 12，暂停 I 组）：L4 7,619 条 0 未分（转 Q 22／留池 7,597），人工复核 22 行与 Q 清单一致，`e3_l4` 测试通过；E 组 1／5，计数 119／73／46。证据：`results/e3-l4-report.md`。
 - 2026-12-20 E2／E4 验收收口修订摘要（rev 13，暂停 I 组）：E2 20,140 条三态、入册候选正文用例与整句排除达标；E4 5,294 条五态、new_candidate owner/date、100 条 und 复核 68／32 达标；均不写 TBX（写库归后续写队列）；E 组 3／5，计数 119／75／44。证据：`results/e2-l3-report.md`、`results/e4-l5-report.md`。
 - 2026-12-20 用户裁定（rev 15）：E2／E4 选 2“重开并补写库”；两项改部分完成，待补 1,165 条书名汉译／登记与 68 条补列＋2,768 条新登记写 TBX；E 组 1／5，计数 119／73／46；E1 下一步先核 B_check 492；《宗义摩尼鬘》按用户指示继续联网查论文后再定。
+- 2026-12-23 用户指令新增 A2.3e（英文页源文定界符补遗，不计入 119 计数）：修 Rust 转换器 `link_citations` 数学跨度感知与行内 `$…$` 边界空白归一（保留 TeX 控制空格 `\ `；table／跨块同口径）；全库重生成受影响 en 镜像（`html/`、`zh/` 零改动，`baseline/entries.json` 随转）；补回归测试并跑门禁；证据 `results/a2-3e-report.md`。
 - 本任务书不替代 073 `spec.md`／`plan.md`／`tasks.md`；冲突时以用户最新裁定为准，其次本任务书，其次 `spec.md`。
 
 ## 13 关联子任务：083 多语种译本对照与段落级校对（2026-12-23 用户裁定）
@@ -713,3 +716,8 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
   - `baseline/xref/align/lex.jsonl`：term／person／toc 候选，与 `terms.tbx`、`persons.tbx` 的冲突交由本任务书写队列裁定。
 - 边界：083 不手改 `zh/`、`zh/SUMMARY.md`、`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`，不写 TBX；非中文译本不翻译，只作结构与术语参照。
 - 验收：首批 3 条（moral-dilemmas、concepts、legitimacy）产出可复算 JSONL 与 `results/p6-align-pilot-2026-12-23.md`；`sep check xref` 仍 0 违规。
+- 2026-12-23 全量（rev 8）：35 条中文 admitted 已全部对齐（4,611 行）、1,066 条质量标记＋1,066 条复核结论（需人工 465）、3,306 条词条候选、3,306 条两表比对；冲突清单 `results/p6-lex-tbx-conflicts-2026-12-23.tsv`（47 行，其中高置信度 18 条、人工复看真冲突 11 条）待本任务书写队列裁定。报告 `specs/083-multilingual-xref-archive/results/p6-align-full-2026-12-23.md`。
+- 083 复核另修 10 条正文结构缺陷（段落被压平／引文碎片），重算 `norm_sha256`，不改 `zh/` 与本任务书两表。
+- 2026-12-23 用户新增 7 条指令（rev 33，083 §12–§18）：同译者同译文去重（仅留一份，其余 `superseded` 删正文留证据）；合格译文按所据版次取 SEP 归档原文，清洗归一化为 `baseline/xref/src/<edition>/<slug>.jsonl` 并删未清洗原文，与 `en/` 逐句比较，差异句对应的外译本译文 `proofread_scope=excluded` 不参与校对；不合格译文仅留元数据并 `refetch_policy=deny`；仅中文译本参与术语／人名／目录与本任务书 `terms.tbx`、`persons.tbx`、`zh/SUMMARY.md` 交叉复核（结论仍只交写队列，083 不写 TBX、不改两表）；非中文不翻译、不参与三表比较；全量译文按七维客观口径评分并分 `ex/sss/ss/s/a/b/c/d/e/f` 十级，产出 `results/评价书.pdf`。
+- 083 新增交付（均为只读，不改本任务书判定权）：`baseline/xref/src/`（版次原文标准化）、`src/manifest.jsonl`（原始哈希与来源）、`diff/sentence-diff.jsonl`（版次差异句）、`align/scope.jsonl`（排除校对的句）、`align/toc-crosswalk.jsonl`（目录对勘）、`eval/score.jsonl`＋`eval/source-score.jsonl`（评分与依据）。
+- 待裁：083 §18 Q8–Q11（版次未知的推定口径、去重保留规则、原文删除证据尺度、评价范围与榜单）。

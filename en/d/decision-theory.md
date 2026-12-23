@@ -162,7 +162,7 @@ The result Savage proved can be stated as follows:[^note-6]
 
 The above result may seem remarkable; in particular, the fact that a person’s preferences can determine a unique probability function that represents her beliefs. On a closer look, however, it is evident that some of our beliefs can be determined by examining our preferences. Suppose you are offered a choice between two lotteries, one that results in you winning a nice prize if a coin comes up heads but getting nothing if the coin comes up tails, another that results in you winning the same prize if the coin comes up tails but getting nothing if the coin comes up heads. Then assuming that the desirability of the prize (and similarly the desirability of no prize) is independent of how the coin lands, your preference between the two lotteries should be entirely determined by your comparative beliefs for the two ways in which the coin can land. For instance, if you strictly prefer the first lottery to the second, then that suggests you consider heads more likely than tails.
 
-The above observation suggests that one can gauge an agent’s comparative beliefs, and perhaps more, from her preferences. Savage went one step further than this, and *defined* comparative belief in terms of preferences. To state Savage’s definition, let $\mathrel{.\precsim.}$ be a weak comparative belief relation, defined on the set $\mathbf{S}$ of states of the world. ($\mathrel{.\prec.}$ and $\mathrel{.\sim.}$ are defined in terms of $\mathrel{.\precsim.} $ in the usual way.)
+The above observation suggests that one can gauge an agent’s comparative beliefs, and perhaps more, from her preferences. Savage went one step further than this, and *defined* comparative belief in terms of preferences. To state Savage’s definition, let $\mathrel{.\precsim.}$ be a weak comparative belief relation, defined on the set $\mathbf{S}$ of states of the world. ($\mathrel{.\prec.}$ and $\mathrel{.\sim.}$ are defined in terms of $\mathrel{.\precsim.}$ in the usual way.)
 
 **Definition 1** (Comparative Belief). Suppose $E$ and $F$ are two events (i.e., subsets of $\mathbf{S}$). Suppose $X$ and $Y$ are two outcomes and $f$ and $g$ two acts, with the following properties:
 
@@ -224,9 +224,9 @@ The next axiom is arguably not a rationality requirement, but one of Savage’s 
 
 **P5**. There are some $f,g\in\mathbf{F}$ such that $f\prec g$.
 
-When these five axioms are satisfied, the agent’s preferences give rise to a comparative belief relation, $\mathrel{.\precsim.} $, which has the property of being a *qualitative probability* relation, which is necessary for it to be possible to represent $\mathrel{.\precsim.} $ by a probability function. In other words, $\mathrel{.\precsim.} $ satisfies the following three conditions, for any events $E$, $F$ and $G$:
+When these five axioms are satisfied, the agent’s preferences give rise to a comparative belief relation, $\mathrel{.\precsim.}$, which has the property of being a *qualitative probability* relation, which is necessary for it to be possible to represent $\mathrel{.\precsim.}$ by a probability function. In other words, $\mathrel{.\precsim.}$ satisfies the following three conditions, for any events $E$, $F$ and $G$:
 
-1. $\mathrel{.\precsim.} $ is transitive and complete,
+1. $\mathrel{.\precsim.}$ is transitive and complete,
 1. if $E\cap G=\emptyset=F\cap G$, then $E \mathrel{.\precsim.} F\Leftrightarrow E\cup G \mathrel{.\precsim.} F\cup G$,
 1. $\emptyset \mathrel{.\precsim.} E,$ $\emptyset \mathrel{.\prec.} \mathbf{S}$
 
@@ -304,7 +304,7 @@ Nevertheless, it does seem that an argument can be made that any reasonable pers
 
 The first person to prove a theorem stating sufficient conditions for a preference relation to be representable as maximising the value of a Jeffrey-desirability function was actually not Jeffrey himself, but the mathematician Ethan Bolker (1966, 1967)[^bolker-1966][^bolker-1967]. He proved the following result:[^note-11]
 
-**Theorem 4** (Bolker) Let $\Omega$ be a complete and atomless Boolean algebra of propositions, and $\preceq$ a continuous, transitive and complete relation on $\Omega \setminus \bot $, that satisfies Averaging and Impartiality. Then there is a desirability function on $\Omega \setminus \bot $and a probability function on $\Omega$ relative to which $\preceq$ can be represented as maximising desirability.
+**Theorem 4** (Bolker) Let $\Omega$ be a complete and atomless Boolean algebra of propositions, and $\preceq$ a continuous, transitive and complete relation on $\Omega \setminus \bot$, that satisfies Averaging and Impartiality. Then there is a desirability function on $\Omega \setminus \bot$and a probability function on $\Omega$ relative to which $\preceq$ can be represented as maximising desirability.
 
 Unfortunately, Bolker’s representation theorem does not yield a result anywhere near as unique as Savage’s. Even if a person’s preferences satisfy all the conditions in Bolker’s theorem, then it is neither guaranteed that there will be just one probability function that represents her beliefs nor that the desirability function that represents her desires will be unique up to a positive linear transformation (unless her preferences are unbounded). Even worse, the same preference ordering satisfying all these axioms could be represented as maximising desirability relative to two probability functions that do not even agree on how to order propositions according to their probability.[^note-12]
 
@@ -470,8 +470,8 @@ The so-called naïve approach to negotiating sequential decisions serves as a us
 
 There is no need to labour the point that the naïve approach to sequential choice is aptly named. The hallmark of the sophisticated approach, by contrast, is its emphasis on backwards planning: the sophisticated chooser does not assume that all paths through the decision tree, or in other words, all possible combinations of choices at the various choice nodes, will be possible. The agent considers, rather, what they will be inclined to choose at later choice nodes when they get to the temporal position in question. Sophisticated Ulysses would take note of the fact that, if he reaches the island of the sirens unrestrained, he will want to stop there indefinitely, due to the transformative effect of the sirens’ song on his preferences. This is then reflected in the static representation of the decision problem, as per Table 6. The states here concern Ulysses’ future preferences, once he reaches the island. Since the second state has (by assumption) probability zero, the acts are decided on the basis of the first state, so Ulysses wisely chooses to be tied to the mast.
 
-| Act | later choose sirens $ (p = 1)$ | later choose Ithaca $ (p = 0)$ |
-| --- | ------------------------------ | ------------------------------ |
+| Act | later choose sirens $(p = 1)$ | later choose Ithaca $(p = 0)$ |
+| --- | ----------------------------- | ----------------------------- |
 | order tying to mast | home, some humiliation | home, some humiliation |
 | sail unconstrained | life with sirens | home, no humiliation |
 

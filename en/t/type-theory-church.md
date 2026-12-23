@@ -95,7 +95,7 @@ Note, for example, that by (a) ${{\sim}}_{({o}{o})}$ is a wff$_{({o}{o})}$, so b
 * ${\mathbf{A}}_{{o}} \supset {\mathbf{B}}_{{o}}$ stands for $[{{\sim}}_{{o}{o}}{\mathbf{A}}_{{o}}] \lor {\mathbf{B}}_{{o}}$.
 * $\forall {\mathbf{x}}_{\alpha}{\mathbf{A}}_{{o}}$ stands for $\Pi_{{o}({o}\alpha)} [\lambda {\mathbf{x}}_{\alpha}{\mathbf{A}}_{{o}}]$.
 * Other propositional connectives, and the existential quantifier, are defined in familiar ways. In particular, $$ {{\mathbf{A}}_{{o}} \equiv {\mathbf{B}}_{{o}} \quad \text{stands for} \quad [{\mathbf{A}}_{{o}} \supset {\mathbf{B}}_{{o}}] \land [{\mathbf{B}}_{{o}} \supset {\mathbf{A}}_{{o}}]} $$
-* ${\mathsf{Q}}_{{o}\alpha \alpha}$ stands for $\lambda $x$_{\alpha}\lambda $y$_{\alpha}\forall f_{{o}\alpha}{[}f_{{o}\alpha} x_{\alpha} \supset f_{{o}\alpha}y_{\alpha}{]}$.
+* ${\mathsf{Q}}_{{o}\alpha \alpha}$ stands for $\lambda$x$_{\alpha}\lambda$y$_{\alpha}\forall f_{{o}\alpha}{[}f_{{o}\alpha} x_{\alpha} \supset f_{{o}\alpha}y_{\alpha}{]}$.
 * ${\mathbf{A}}_{\alpha} = {\mathbf{B}}_{\alpha}$ stands for ${\mathsf{Q}}_{{o}\alpha \alpha}{\mathbf{A}}_{\alpha}{\mathbf{B}}_{\alpha}$.
 
 The last definition is known as the Leibnizian definition of equality. It asserts that $x$ and $y$ are the same if $y$ has every property that $x$ has. Actually, Leibniz called his definition “the identity of indiscernibles” and gave it in the form of a biconditional: $x$ and $y$ are the same if $x$ and $y$ have exactly the same properties. It is not difficult to show that these two forms of the definition are logically equivalent.

@@ -346,7 +346,7 @@ Hence the solution is to treat the premises as a single conjunction, since from 
 This move solves the problem of syllogisms like the one just above. It needs only slight adaptation to accommodate *modus ponens* within the distinction in question. For *modus ponens* will now have the following form:
 
 * $(\phi \rightarrow \psi ) \land \phi$
-* $\therefore \psi $
+* $\therefore \psi$
 
 Thus, syllogisms and *modus ponens* belong to the type of formal consequence that has a hypothetical premise. So, too, will any other argument with multiple premises, which will now belong to those with a hypothetical antecedent (as, for that matter, will simplification: $\phi \land \psi \vdash \phi$). The rest, which have categorical antecedents, will all belong to the other side of the division. The division is therefore jointly exhaustive and mutually exclusive, as it should be.
 

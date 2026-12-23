@@ -139,7 +139,7 @@ To see why, let $\lambda=0.11$, $Q_1$ (the “consequence” common to $P_1$ and
 
 The upshot of this, by Common Consequence, is then that $P_1\succeq P_2$ iff $P_3\succeq P_4$.[^note-4]
 
-The probability triangle affords a helpful illustration of the incompatibility of the Allais preferences with SEU. Indeed, the segments connecting $P_1$ and $ P_2$, on the one hand, and $ P_3$ and $P_4$ on the other are parallel, so that an EU maximiser, whose indifference curves are also parallel, would be incapable of exhibiting the modal preferences, since no pair of indifference curves could be, as required, such that one crosses the segment $[P_1,P_2]$ from below while the other crosses $[P_3,P_4]$ from above:
+The probability triangle affords a helpful illustration of the incompatibility of the Allais preferences with SEU. Indeed, the segments connecting $P_1$ and $P_2$, on the one hand, and $P_3$ and $P_4$ on the other are parallel, so that an EU maximiser, whose indifference curves are also parallel, would be incapable of exhibiting the modal preferences, since no pair of indifference curves could be, as required, such that one crosses the segment $[P_1,P_2]$ from below while the other crosses $[P_3,P_4]$ from above:
 
 ![Similar to figure 1 except no diagonal lines and the vertical side is labeled 'P(x_1)' and the horizontal 'P(x_3)'. In addition a short vertical segment starts at the right angle vertice and is labeled 'P_1' at the bottom and 'P_2' at the top. Another short vertical segment that seems to be the same length is on the right connecting the horizontal line of the triangle to its hypotenuse; it is labeled 'P_3' on the bottom and 'P_4' on the top.](../assets/decision-theory-descriptive/fig4.svg)
 

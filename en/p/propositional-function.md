@@ -114,7 +114,7 @@ In the *Principles*, the quantifier ‘all’ is analyzed as a part of referring
 
 In what follows, Russell’s notation is used to represent Russell’s propositional functions. (Lambda notation is used in the discussion of Montague grammar). Here is a simple example: where ‘$R(a,b)$’ is a well-formed formula,
 
-> $\hat{x}R(x,b), \hat{y}R(a,y), \hat{x}\hat{y}R(x,y), \hat{X}X(a,b), \ldots $
+> $\hat{x}R(x,b), \hat{y}R(a,y), \hat{x}\hat{y}R(x,y), \hat{X}X(a,b), \ldots$
 
 are propositional functions. More generally, where $A(x)$ is an open formula,
 
@@ -244,7 +244,7 @@ which is extensionally the same as
 
 Note that
 
-> $\hat{R}R(d,c)\textit{Loves}, \hat{x}\textit{Loves}(x,c)d, \ldots $
+> $\hat{R}R(d,c)\textit{Loves}, \hat{x}\textit{Loves}(x,c)d, \ldots$
 
 and similar constructions are not the same as the proposition that Dave loves Carol. That proposition, if it exists (and is a “Russellian proposition”), is not a construction and does not have propositional functions as constituents. But we should also note that the construction of propositional functions allows that there do exist these sorts of *complete* constructions that might substitute for propositions in some contexts.
 

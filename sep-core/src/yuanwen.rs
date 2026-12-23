@@ -169,7 +169,8 @@ pub fn restore_cross_block_math(text: &str, stash: &[(String, String)]) -> Strin
             .trim()
             .to_string();
         if v.starts_with("\\(") && v.ends_with("\\)") {
-            v = format!("${}$", macros::expand_active(&v[2..v.len() - 2]));
+            let expanded = macros::expand_active(&v[2..v.len() - 2]);
+            v = format!("${}$", inline::trim_math_boundary_ws(&expanded));
         } else if v.starts_with("\\[") && v.ends_with("\\]") {
             v = format!("$${}$$", macros::expand_active(&v[2..v.len() - 2]));
         }

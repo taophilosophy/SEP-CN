@@ -112,7 +112,7 @@ By way of illustration, suppose that $\mathcal{O}$ and $\mathcal{C}$ are collect
 
 $$ \begin{align} \mathbf{cl}(A) & = \cap \{C\in \mathcal{C} \mid A \subseteq C\}, \textrm{ and}\\ \mathbf{int}(A) & = \cup \{O\in \mathcal{O} \mid O \subseteq A\} \end{align} $$
 
-Then $\mathbf{cl}$ and $\mathbf{int}$ are interior operators on $\wp(X)$, for which the closed and open sets are precisely $\mathcal{C}$ and $\mathcal{O}$, respectively. The most familiar example, of course, is that in which $\mathcal{O}, \mathcal{C}$ are the open and closed subsets, respectively, of a topological space. Another important special case is that in which $\mathcal{C}$ is the set of linear subspaces of a vector space $\mathbf{V}$; in this case, the mapping *span* :$ \wp(\mathbf{V}) \rightarrow \wp(\mathbf{V})$ sending each subset of $\mathbf{V}$ to its span is a corresponding closure.
+Then $\mathbf{cl}$ and $\mathbf{int}$ are interior operators on $\wp(X)$, for which the closed and open sets are precisely $\mathcal{C}$ and $\mathcal{O}$, respectively. The most familiar example, of course, is that in which $\mathcal{O}, \mathcal{C}$ are the open and closed subsets, respectively, of a topological space. Another important special case is that in which $\mathcal{C}$ is the set of linear subspaces of a vector space $\mathbf{V}$; in this case, the mapping *span* :$\wp(\mathbf{V}) \rightarrow \wp(\mathbf{V})$ sending each subset of $\mathbf{V}$ to its span is a corresponding closure.
 
 An *adjunction* between two posets $P$ and $Q$ is an ordered pair $(f, g)$ of mappings $f : P \rightarrow Q$ and $g : Q \rightarrow P$ connected by the condition that, for all $p \in P, q \in Q$
 

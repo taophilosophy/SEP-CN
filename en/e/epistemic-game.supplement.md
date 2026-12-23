@@ -10,15 +10,15 @@
 
 **Lemma 3.2** Suppose that $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a strategic game. A strategy $s_i\in S_i$ is strictly dominated (possibly by a mixed strategy) with respect to $X\subseteq S_{-i}$ iff there is no probability measure $p\in \Delta(X)$ such that $s_i$ is a best response with respect to $p$.
 
-*Proof:* We start with some preliminary observations. Let $G=\langle \{1, 2\}, (S_1, S_2), (u_1, u_2)\rangle $ be a two-player strategic game. Recall that $\Delta(S_1)$ and $\Delta(S_2)$ denote the mixed strategies for players 1 and 2, respectively. For $p_1\in \Delta(S_1)$, $p_2\in \Delta(S_2)$, we write $U_1(p_1, p_2)$ (respectively $U_2(p_1,p_2)$) for the expected utility that player $1$ (respectively $2$) receives when $1$ uses the mixed strategy $p_1$ and $2$ uses the mixed strategy $p_2$. We assume that the players’ choices are independent, so we have the following calculation for $i=1,2$:
+*Proof:* We start with some preliminary observations. Let $G=\langle \{1, 2\}, (S_1, S_2), (u_1, u_2)\rangle$ be a two-player strategic game. Recall that $\Delta(S_1)$ and $\Delta(S_2)$ denote the mixed strategies for players 1 and 2, respectively. For $p_1\in \Delta(S_1)$, $p_2\in \Delta(S_2)$, we write $U_1(p_1, p_2)$ (respectively $U_2(p_1,p_2)$) for the expected utility that player $1$ (respectively $2$) receives when $1$ uses the mixed strategy $p_1$ and $2$ uses the mixed strategy $p_2$. We assume that the players’ choices are independent, so we have the following calculation for $i=1,2$:
 
 $$U_i(p_1, p_2)=\sum_{x\in S_1}\sum_{y\in S_2} p_1(x)p_2(y) u_i(x,y)$$
 
-A two-player game $G=\langle S_1, S_2, u_1, u_2\rangle $ is **zero-sum** provided for each $x\in S_1$ and $y\in S_2$, $u_1(x,y)+u_2(x,y)=0$. We make use of the following fundamental theorem of von Neumann:
+A two-player game $G=\langle S_1, S_2, u_1, u_2\rangle$ is **zero-sum** provided for each $x\in S_1$ and $y\in S_2$, $u_1(x,y)+u_2(x,y)=0$. We make use of the following fundamental theorem of von Neumann:
 
 **Theorem S2 (von Neumann’s minimax theorem)** For every two-player zero- sum game with finite strategy sets $S_1$ and $S_2$, there is a number $v$, called the **value** of the game such that:
 
-1. $v =\max_{p\in\Delta(S_1)}\min_{q\in \Delta(S_2)} U_1(p,q)$ $ = \min_{q\in \Delta(S_2)}\max_{p\in\Delta(S_1)} U_1(p,q)$
+1. $v =\max_{p\in\Delta(S_1)}\min_{q\in \Delta(S_2)} U_1(p,q)$ $= \min_{q\in \Delta(S_2)}\max_{p\in\Delta(S_1)} U_1(p,q)$
 1. The set of mixed Nash equilibria is nonempty. A mixed strategy profile $(p,q)$ is a Nash equilibrium if and only if $$ \begin{multline} \shoveleft p\in \textrm{argmax}_{p\in\Delta(S_1)}\min_{q\in\Delta(S_2)} U_1(p,q) \\ \shoveleft q\in \textrm{argmax}_{q\in\Delta(S_2)}\min_{p\in\Delta(S_1)} U_1(p,q) \\ \end{multline} $$
 1. For all mixed Nash equilibria $(p,q)$, $U_1(p,q)=v$
 

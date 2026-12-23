@@ -226,9 +226,9 @@ In the above explanations of these kinds of disjunctions some notion of necessit
 
 Khūnajī’s most important contribution on this topic is his rejection of the principles of connexivity, which consist of the following principles that are nowadays known as Aristotle’s theses and Boethius’ theses (see Wansing 2023)[^wansing-2023]:
 
-Aristotle’s theses: $\neg (\neg A \to A)$ and $\neg (A \to \neg A) $
+Aristotle’s theses: $\neg (\neg A \to A)$ and $\neg (A \to \neg A)$
 
-Boethius’ theses: $ (A \to B) \to \neg (A \to \neg B)$ and $ (A \to \neg B) \to \neg (A \to B) $
+Boethius’ theses: $(A \to B) \to \neg (A \to \neg B)$ and $(A \to \neg B) \to \neg (A \to B)$
 
 In particular, Khūnajī rejects the following equivalence that Avicenna held to be valid. (Avicenna (*Qiyās*, 366–367) in fact considers the implication of (b) from (a), though Khūnajī ascribes the equivalence between (a) and (b) to Avicenna in *Kashf al-Asrār*, 208.)
 
@@ -291,7 +291,7 @@ What best showcases Khūnajī’s distinctive account is the condition of the ac
 
 According to Avicenna, the syllogism
 
-Every $J$ is possibly $B$. Every $B$ is necessarily $A$. $\vdash $ Every $J$ is necessarily $A$.
+Every $J$ is possibly $B$. Every $B$ is necessarily $A$. $\vdash$ Every $J$ is necessarily $A$.
 
 is productive (*Qiyās*, 202). Khūnajī rejects the productivity of this syllogism by presenting a counterexample. Suppose Zayd, for whatever reason, only rides donkeys. Although it is possible that he rides horses, there is in fact no horse among his mounts. Now consider a syllogism consisting of the following two premises, interpreted according to the externalist reading: “Every horse is possibly a mount for Zayd,” and “Every mount for Zayd is necessarily a donkey.” If Avicenna were right about the productivity of such a syllogism, the conclusion would be “Every horse is necessarily a donkey,” which is obviously false.
 

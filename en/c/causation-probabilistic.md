@@ -121,7 +121,7 @@ In words, the probability that *E* occurs, given that *C* occurs, is higher than
 
 **$(\textrm{PR}_2)$**
 
-$ \mathrm{P}(E \mid C) \gt \mathrm{P}(E \mid {\mathord{\sim}}C)$;
+$\mathrm{P}(E \mid C) \gt \mathrm{P}(E \mid {\mathord{\sim}}C)$;
 
 the probability that *E* occurs, given that *C* occurs, is higher than the probability that *E* occurs, given that *C* does not occur. These two formulations turn out to be equivalent in the sense that inequality $\textrm{PR}_1$ will hold just in case $\textrm{PR}_2$ holds. Some authors (e.g., Reichenbach 1956, Suppes 1970, Cartwright 1979)[^cartwright-1979][^reichenbach-1956][^suppes-1970] have formulated probabilistic theories of causation using inequalities like $\textrm{PR}_1$, others (e.g., Skyrms 1980, Eells 1991)[^eells-1991][^skyrms-1980] have used inequalities like $\textrm{PR}_2$. This difference is mostly immaterial, but for consistency we will stick with ($\textrm{PR}_2)$. Thus a first stab at a probabilistic theory of causation would be:
 

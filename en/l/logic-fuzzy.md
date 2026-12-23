@@ -182,7 +182,7 @@ Supplementary document:
 
 [^note-2]: The equivalence does not hold for infinite sets of premises. Perhaps surprisingly, the general consequence relation is nevertheless compact in the usual sense: an infinite set of formulas is satisfiable, i.e., there is an evaluation evaluating all its formulas to $1$, whenever each finite subset is satisfiable.
 
-[^note-3]: This follows from the residuation property and the intuition that an implication should be true if and only if the truth value of its consequent is at least as high as that of its antecedent. Indeed: $x\leq y$ iff $x \ast 1 \leq y $ iff $1 \leq x\Rightarrow y$ iff $x\Rightarrow y = 1$.
+[^note-3]: This follows from the residuation property and the intuition that an implication should be true if and only if the truth value of its consequent is at least as high as that of its antecedent. Indeed: $x\leq y$ iff $x \ast 1 \leq y$ iff $1 \leq x\Rightarrow y$ iff $x\Rightarrow y = 1$.
 
 [^note-4]: An algebra $\mathbf A$ with domain [0,1] where $\wedge, \vee, \overline{0}, \overline{1}$ are $\min$, $\max$, $0$, and $1$, respectively, is an MTL-algebra if and only if $\&$ is a left-continuous t-norm and $\to$ its residuum. Taking any MTL-algebra $\mathbf A$ and defining evaluations as homomorphisms from formulas to $\mathbf A$, we can introduce the consequence relation $\models_{\mathbf A}$ in a similar fashion as done for MTL, that is, as preservation of the designated value $\overline{1}$. Then $\Gamma\vdash_\mathrm{MTL}\varphi$ iff $\Gamma\models_{\mathbf A}\varphi$ for each MTL-algebra $\mathbf A$.
 

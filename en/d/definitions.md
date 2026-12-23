@@ -232,7 +232,7 @@ where it is understood that the variables range over humans. For another example
 
 $$\tag{17} (y/x = z) \,=_{\textrm{df}}\, (y = x . z), $$
 
-but with the proviso that $ x \neq 0 $. This practice may appear to violate the Eliminability criterion, for it appears that conditional definitions do not ensure the eliminability of the defined terms in all sentences. Thus (16) does not enable us to prove the equivalence of
+but with the proviso that $x \neq 0$. This practice may appear to violate the Eliminability criterion, for it appears that conditional definitions do not ensure the eliminability of the defined terms in all sentences. Thus (16) does not enable us to prove the equivalence of
 
 $$\tag{18} \exists x F(x, 2) $$
 

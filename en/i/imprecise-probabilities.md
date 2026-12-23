@@ -311,7 +311,7 @@ One standard interpretation of the probability calculus is that probabilities re
 One of the most straightforward understandings of degree of belief is that credences are interpreted in terms of an agent’s limiting willingness to bet. This is an idea which goes back to Ramsey (1926)[^ramsey-1926] and de Finetti (1964, 1990 [1974]). The idea is that your credence in $X$ is *α* just in case *α* is the value at which you are indifferent between the gambles:
 
 * Win $1-\alpha$ if $X$, lose *α* otherwise
-* Lose $1- \alpha $ if $X$, win *α* otherwise
+* Lose $1- \alpha$ if $X$, win *α* otherwise
 
 This is the “betting interpretation”. This is the interpretation behind Dutch book arguments: this interpretation of belief makes the link between betting quotients and belief strong enough to sanction the Dutch book theorem’s claim that *beliefs* must be probabilistic. Williamson in fact takes issue with IP because IP cannot be given this betting interpretation (2010: 68–72). He argues that Smith’s and Walley’s contributions notwithstanding (see [formal appendix](imprecise-probabilities.supplement-formal.md)), the single-value betting interpretation makes sense as a standard for credence in a way that the one-sided betting interpretation doesn’t. The idea is that you may refuse all bets unless they are at extremely favourable odds by your lights. Such behaviour doesn’t speak to your credences. However, *if you were to offer a single value* then this tells us something about your epistemic state. There is something to this idea, but it must be traded off against the worry that *forcing* agents to have such single numbers systematically misrepresents their epistemic states. As Kaplan puts it
 

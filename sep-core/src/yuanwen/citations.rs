@@ -4,7 +4,7 @@
 //! 键取「首作者姓-年份[后缀]」，同键冲突加 `-2`；文内引用组后追加 `[^key]`。
 
 use regex::Regex;
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::sync::LazyLock;
 
 static SECTION_AUTHOR_1: LazyLock<Regex> = LazyLock::new(|| {
@@ -352,6 +352,118 @@ fn find_groups(s: &str) -> Vec<(usize, usize)> {
     out
 }
 
+fn escaped_at(bytes: &[u8], idx: usize) -> bool {
+    let mut n = 0usize;
+    let mut i = idx;
+    while i > 0 && bytes[i - 1] == b'\\' {
+        n += 1;
+        i -= 1;
+    }
+    n % 2 == 1
+}
+
+fn next_char_len(s: &str, idx: usize) -> usize {
+    s[idx..].chars().next().map_or(1, |c| c.len_utf8())
+}
+
+/// 数学跨度（字节区间）：`$$…$$`（可跨行）、`$…$`（同行，`\$` 不参与配对）、`\(…\)`／`\[…\]`。
+/// `link_citations` 用它防止把 `[^key]` 写进公式内部；口径与主题侧 `wrap_math` 一致。
+fn math_ranges(s: &str) -> Vec<(usize, usize)> {
+    let b = s.as_bytes();
+    let mut out = Vec::new();
+    let mut i = 0usize;
+    while i < b.len() {
+        if b[i] == b'\\' {
+            // `\(`／`\[`：TeX 定界符（`\\(` 不算，反斜杠本身被转义）。
+            if !escaped_at(b, i) && i + 1 < b.len() && (b[i + 1] == b'(' || b[i + 1] == b'[') {
+                let close = if b[i + 1] == b'(' { b')' } else { b']' };
+                let mut j = i + 2;
+                let mut end = None;
+                while j + 1 < b.len() {
+                    if b[j] == b'\\' && b[j + 1] == close && !escaped_at(b, j) {
+                        end = Some(j + 2);
+                        break;
+                    }
+                    j += next_char_len(s, j);
+                }
+                if let Some(e) = end {
+                    out.push((i, e));
+                    i = e;
+                    continue;
+                }
+            }
+            // 跳过反斜杠与其后一字符，`\$` 不当作定界符。
+            i += 1;
+            if i < b.len() {
+                i += next_char_len(s, i);
+            }
+            continue;
+        }
+        if b[i] == b'$' && !escaped_at(b, i) {
+            if i + 1 < b.len() && b[i + 1] == b'$' {
+                // 展示公式 `$$…$$`，可跨行。
+                let mut j = i + 2;
+                let mut end = None;
+                while j < b.len() {
+                    if b[j] == b'\\' {
+                        j += 1;
+                        if j < b.len() {
+                            j += next_char_len(s, j);
+                        }
+                        continue;
+                    }
+                    if b[j] == b'$' && j + 1 < b.len() && b[j + 1] == b'$' && !escaped_at(b, j) {
+                        end = Some(j + 2);
+                        break;
+                    }
+                    j += next_char_len(s, j);
+                }
+                if let Some(e) = end {
+                    out.push((i, e));
+                    i = e;
+                    continue;
+                }
+                i += 2;
+                continue;
+            }
+            // 行内 `$…$`：闭合 `$` 必须在同一行。
+            let mut j = i + 1;
+            let mut end = None;
+            while j < b.len() && b[j] != b'\n' {
+                if b[j] == b'\\' {
+                    j += 1;
+                    if j < b.len() {
+                        j += next_char_len(s, j);
+                    }
+                    continue;
+                }
+                if b[j] == b'$' {
+                    if j + 1 < b.len() && b[j + 1] == b'$' {
+                        j += 2;
+                        continue;
+                    }
+                    if !escaped_at(b, j) {
+                        end = Some(j + 1);
+                        break;
+                    }
+                }
+                j += next_char_len(s, j);
+            }
+            if let Some(e) = end
+                && e > i + 2
+            {
+                out.push((i, e));
+                i = e;
+                continue;
+            }
+            i += 1;
+            continue;
+        }
+        i += next_char_len(s, i);
+    }
+    out
+}
+
 /// 文内引用组后追加 `[^key]`；返回 (新文本, 追加数, 命中 key 集)。
 pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSet<String>) {
     let mut imgs: Vec<String> = Vec::new();
@@ -368,12 +480,11 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
             format!("\x04LINK{}\x04", links.len() - 1)
         })
         .to_string();
+    let math = math_ranges(&stashed);
+    let mut insertions: BTreeMap<usize, Vec<String>> = BTreeMap::new();
     let mut used: HashSet<String> = HashSet::new();
     let mut count = 0usize;
-    let mut out = String::with_capacity(stashed.len());
-    let mut last = 0usize;
     for (gs, ge) in find_groups(&stashed) {
-        out.push_str(&stashed[last..gs]);
         let group = &stashed[gs..ge];
         let mut hits: Vec<String> = Vec::new();
         for k in keys {
@@ -409,28 +520,54 @@ pub fn link_citations(md_text: &str, keys: &[CiteKey]) -> (String, usize, HashSe
                 }
             }
         }
-        out.push_str(group);
-        if !hits.is_empty() {
-            // 幂等：紧跟组尾的既有标记序列里已有的键不重复插入（原样 HTML 表格等）。
-            let after = &stashed[ge..];
-            let mut existing: Vec<&str> = Vec::new();
-            let mut rest = after;
-            while let Some(r) = rest.strip_prefix("[^")
-                && let Some((k, tail)) = r.split_once(']')
-            {
-                existing.push(k);
-                rest = tail;
-            }
-            hits.retain(|h| !existing.contains(&h.as_str()));
-            count += hits.len();
-            for h in &hits {
-                used.insert(h.clone());
-            }
-            for h in hits {
-                out.push_str(&format!("[^{h}]"));
-            }
+        if hits.is_empty() {
+            continue;
         }
-        last = ge;
+        // 组尾落在数学跨度内：若整组也在同一跨度内（公式里的 `(1992)` 等记号），跳过；
+        // 若组起于数学外、止于数学内（上游把 `)` 写进 `\(…\)`，如 `$\text{EA})$`），
+        // 把标记挪到该跨度之后，绝不写进公式内部。组尾在数学外则按原位追加
+        // （判例 truth-values：`\((T\)-\(F\)` 使组起点落在数学内，但引用组延伸到数学外）。
+        let insert_at = match math.iter().find(|&&(a, b)| ge > a && ge < b) {
+            Some(&(a, b)) => {
+                if gs > a && gs < b {
+                    continue;
+                }
+                b
+            }
+            None => ge,
+        };
+        // 幂等：紧跟插入位置的既有标记序列里已有的键不重复插入（原样 HTML 表格等）。
+        let after = &stashed[insert_at..];
+        let mut existing: Vec<&str> = Vec::new();
+        let mut rest = after;
+        while let Some(r) = rest.strip_prefix("[^")
+            && let Some((k, tail)) = r.split_once(']')
+        {
+            existing.push(k);
+            rest = tail;
+        }
+        for h in hits {
+            if existing.contains(&h.as_str()) {
+                continue;
+            }
+            let slot = insertions.entry(insert_at).or_default();
+            if slot.contains(&h) {
+                continue;
+            }
+            slot.push(h.clone());
+            used.insert(h);
+            count += 1;
+        }
+    }
+    let mut out = String::with_capacity(stashed.len() + count * 8);
+    let mut last = 0usize;
+    for (pos, markers) in &insertions {
+        let pos = (*pos).max(last);
+        out.push_str(&stashed[last..pos]);
+        for h in markers {
+            out.push_str(&format!("[^{h}]"));
+        }
+        last = pos;
     }
     out.push_str(&stashed[last..]);
     for (i, t) in links.iter().enumerate() {
@@ -789,5 +926,73 @@ mod tests {
         let keys = build_cite_keys(&[entry("O'Brien, Robert, 2007, “Do”.")], None, true);
         let (new, _count, _used) = link_citations("as argued (O’Brien 2007: 5).", &keys);
         assert!(new.contains("[^o’brien-2007]"), "{new}");
+    }
+
+    #[test]
+    fn citation_group_closing_inside_math_moves_marker_after_math() {
+        // 判例 chance-randomness／hilbert-program：上游把右括号写进 \(…\)，渲染后组止于 $…$ 内。
+        let keys = build_cite_keys(
+            &[entry(
+                "Matsumoto, Makoto and Takuji Nishimura, 1998, ‘Mersenne twister’.",
+            )],
+            None,
+            true,
+        );
+        let src = "(e.g., the ‘Mersenne twister’ of Matsumoto and Nishimura 1998 has a period of $2^{19937} - 1)$.";
+        let (md, n, used) = link_citations(src, &keys);
+        assert_eq!(n, 1);
+        assert_eq!(
+            md,
+            "(e.g., the ‘Mersenne twister’ of Matsumoto and Nishimura 1998 has a period of $2^{19937} - 1)$[^matsumoto-1998]."
+        );
+        assert!(used.contains("matsumoto-1998"));
+        // 幂等：标记已在数学跨度之后时不重复插入。
+        let (again, n2, _) = link_citations(&md, &keys);
+        assert_eq!(n2, 0);
+        assert_eq!(again, md);
+    }
+
+    #[test]
+    fn citation_inside_display_math_not_linked() {
+        // 判例 ramsey-economics：`\tag*{Cline (1992)}` 在 $$…$$ 内部，不得注入标记。
+        let keys = build_cite_keys(
+            &[entry("Cline, W.R., 1992, The Economics of Global Warming.")],
+            None,
+            true,
+        );
+        let src = "$$\\begin{align} \\tag*{Cline (1992)} \\sigma = 1.5 \\end{align}$$";
+        let (md, n, used) = link_citations(src, &keys);
+        assert_eq!(n, 0);
+        assert_eq!(md, src);
+        assert!(used.is_empty());
+    }
+
+    #[test]
+    fn citation_group_spanning_out_of_inline_math_still_links() {
+        // 判例 truth-values：`\((T\)-\(F\)` 使引用组起点落在数学跨度内，但组延伸到数学外。
+        let keys = build_cite_keys(
+            &[entry(
+                "Karpenko, Alexander, 1983, ‘Factor semantics for n-valued logics’.",
+            )],
+            None,
+            true,
+        );
+        let src = "truth values $(T$-$F$ sequences, see Karpenko 1983).";
+        let (md, n, used) = link_citations(src, &keys);
+        assert_eq!(n, 1);
+        assert_eq!(
+            md,
+            "truth values $(T$-$F$ sequences, see Karpenko 1983)[^karpenko-1983]."
+        );
+        assert!(used.contains("karpenko-1983"));
+    }
+
+    #[test]
+    fn escaped_dollars_do_not_hide_following_citation() {
+        // `\$$1$M` 的 `\$` 是字面美元；第二个 `$` 起才是 $1$，后面的引用组仍正常链接。
+        let keys = build_cite_keys(&[entry("Smith, A., 1990, Book One.")], None, true);
+        let (md, n, _) = link_citations("price \\$$1$M per unit (Smith 1990).", &keys);
+        assert_eq!(n, 1);
+        assert_eq!(md, "price \\$$1$M per unit (Smith 1990)[^smith-1990].");
     }
 }

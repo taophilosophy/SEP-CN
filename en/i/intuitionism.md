@@ -52,7 +52,7 @@ Brouwer used arguments that involve the Creating Subject to construct counterexa
 
 $$\tag{\({\bf KS}\)} \exists \alpha(A \leftrightarrow \exists n\, \alpha(n) = 1). $$
 
-In **KS**, $A$ ranges over formulas and $ \alpha$ ranges over choice sequences, which are sequences of natural numbers produced by the Creating Subject, who chooses their elements one-by-one. Choice sequences and Kripke’s Schema are discussed further in Section 3.4.
+In **KS**, $A$ ranges over formulas and $\alpha$ ranges over choice sequences, which are sequences of natural numbers produced by the Creating Subject, who chooses their elements one-by-one. Choice sequences and Kripke’s Schema are discussed further in Section 3.4.
 
 In most philosophies of mathematics, for example in Platonism, mathematical statements are tenseless. In intuitionism truth and falsity have a temporal aspect; an established fact will remain so, but a statement that becomes proven at a certain point in time lacks a truth-value before that point. In said formalization of the notion of Creating Subject, which was not formulated by Brouwer but only later by others, the temporal aspect of intuitionism is conspicuously present.
 

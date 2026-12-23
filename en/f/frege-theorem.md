@@ -30,14 +30,14 @@ The object names and variables denote, or take values in, a domain of *objects* 
 From these simple terms, one can define the *formulas* of the language as follows:
 
 * If *Π* is any $n$-place relation term and $v_1,\ldots ,v_n$ are any object terms $( n\geq 1)$, then $\Pi v_1\ldots v_n$ is an (atomic) formula.
-* If $\phi, \psi$ are any formulas, then $\neg\phi$ and $ (\phi\to\psi)$ are (molecular) formulas. (We drop the parenthesis around $(\phi\to\psi)$ when there is no potential for ambiguity.)
+* If $\phi, \psi$ are any formulas, then $\neg\phi$ and $(\phi\to\psi)$ are (molecular) formulas. (We drop the parenthesis around $(\phi\to\psi)$ when there is no potential for ambiguity.)
 * Where *φ* is any formula and *α* any variable, then $\forall\alpha\phi$ is a (quantified) formula.
 
 So, for example, $Pa$, $Rxy$, etc., are atomic formulas and these assert, respectively, that object $a$ exemplifies the 1-place relation $P$ and that $x$ and $y$ stand in the relation $R$. The formulas $\neg Pa$ and $Pa \to Rxy$ are molecular formulas, and these assert, respectively, that it is *not* the case that $a$ exemplifies $P$, and that *if* $a$ exemplifies $P$ *then* $x$ and $y$ stand in the relation $R$. Finally, here are some examples of quantified formulas:
 
 | $\forall xRxa$ | Every $x$ stands in the relation $R$ to $a$. |
 | -------------- | -------------------------------------------- |
-| $\forall x\forall y(Px \to Qy)$ | For all $x$, for all $y$, if $Px$ then $ Qy$ |
+| $\forall x\forall y(Px \to Qy)$ | For all $x$, for all $y$, if $Px$ then $Qy$ |
 | $\forall F \, Fa$ | Every $F$ is such that $a$ falls under $F$ |
 | $\forall F(Fx \to Fy)$ | For all $F$, if $Fx$ then $Fy$ |
 
@@ -51,7 +51,7 @@ But even if we put aside Frege’s notation for complex formulas, it is importan
 
 It is also important to point out that Frege used functional application ‘$f(x)$’ to form complex names in his language and used these names to represent natural language statements. To see how, note that Frege would use the expression ‘$f(x)$’ to denote the value of the function $f$ for the argument $x$. Since he also recognized two special objects he called *truth-values* (The True and The False), he defined a *concept* to be any function that always maps its arguments to truth-values. For example, whereas ‘$x^{2} +3$’ and ‘father-of $x$’ signify ordinary functions, the expressions ‘$x$ is happy’ (which we might represent as ‘$Hx$’) and ‘$x \gt 5$’ signify concepts. The former signifies a concept which maps any object that is happy to The True and all other objects to The False; the latter signifies a concept that maps any object that is greater than 5 to The True and all other objects to The False. In this way, ordinary language predications like ‘$b$ is happy’ and ‘4 is greater than 5’, once represented in Frege’s language as ‘$Hb$’ and ‘$4 \gt 5$’, become *names* of truth-values.
 
-For the purposes of understanding Frege’s Theorem, we can think of our 1-place relation terms as denoting, or ranging over, Fregean concepts. Once we do this, we can take the formula ‘$ Hb$’ to mean that $b$ *falls under* the concept *being happy*. But for the purposes of understanding Frege’s Theorem, it is not necessary to suppose, with Frege, that concepts like *being happy* are functions from objects to truth values. So, in what follows, one should remember that whereas we can interpret the atomic formula $Fx$ to mean either that $x$ *exemplifies* the 1-place relation (i.e., property) $F$ or that $x$ falls under the concept $F$, Frege would understand such formulas as instances of functional application. Nevertheless, we’ll henceforth call 1-place relations *concepts*. For all practical purposes then, we may use the symbols $F$, $G$, … as variables ranging over concepts and though we sometimes write ‘$F(x)$’ instead of ‘$Fx$’ for perspicuity in parsing an expression, we should still think of this as a predication.
+For the purposes of understanding Frege’s Theorem, we can think of our 1-place relation terms as denoting, or ranging over, Fregean concepts. Once we do this, we can take the formula ‘$Hb$’ to mean that $b$ *falls under* the concept *being happy*. But for the purposes of understanding Frege’s Theorem, it is not necessary to suppose, with Frege, that concepts like *being happy* are functions from objects to truth values. So, in what follows, one should remember that whereas we can interpret the atomic formula $Fx$ to mean either that $x$ *exemplifies* the 1-place relation (i.e., property) $F$ or that $x$ falls under the concept $F$, Frege would understand such formulas as instances of functional application. Nevertheless, we’ll henceforth call 1-place relations *concepts*. For all practical purposes then, we may use the symbols $F$, $G$, … as variables ranging over concepts and though we sometimes write ‘$F(x)$’ instead of ‘$Fx$’ for perspicuity in parsing an expression, we should still think of this as a predication.
 
 Frege also supposed that when a *binary* function $f$ (i.e., a function of two arguments) always maps the arguments $x$ and $y$ to a truth value, $f$ is a *relation*. So it should be remembered that when we use the expression ‘$Rxy$’ (or sometimes ‘$R(x,y)$’) to assert that the objects $x$ and $y$ stand in the relation $R$, Frege would say that $R$ maps the pair of objects $x$ and $y$ (in that order) to The True. But again, this Fregean interpretation is not required for understanding Frege’s Theorem. In what follows, we shall sometimes write the symbol that denotes a mathematical relation in the usual ‘infix’ notation; for example, ‘$\gt$’ denotes the greater-than relation in the expression ‘$x \gt y$’.
 
@@ -59,7 +59,7 @@ Finally, it is important to mention that one can add the following clause to the
 
 * If $v_{1}$ and $v_{2}$ are any object terms, $v_{1} = v_{2}$ is a formula.
 
-Thus, formulas such as ‘$x = y$’ are part of the second-order predicate calculus with identity. Frege, too, had primitive identity statements; for him, identity is a binary function that maps a pair of objects to The True whenever those objects are the same object. So whereas we shall suppose that statements like ‘$2^{2} = 4$’ are simply true assertions and statements like ‘$2^{2} = 3$’ are simply false ones, Frege took ‘$2^{2} = 4$’ to be a name of The True and took ‘$2^{2} = 3$’ to be a name of The False. The statement form ‘$f(x) = y$’ plays an important role in Frege’s axioms and definitions, but we shall not need to assert claims of this form in order to derive Frege’s Theorem. Instead, we shall assume (a) that identity is simply a 2-place relation and (b) that a unary function $f$ is really a relation $R$ that has the following property: $Rxy \mathbin{\&} Rxz \to y = z$ (i.e., that functions are relations that always relate their first argument to at most one second argument). We may call such relations *functional relations*. In other words, when Frege asserts $ f(x) = y$, we may represent this as asserting that $f$ is a functional relation $R$ such that $Rxy$. This generalizes to $ n$-place relations for $n\geq2$. For example, where $+$ is the binary addition function of arithmetic, we may represent the arithmetic statement $2+3 = 5$ in our language as a claim of the form $+(2,3,5)$, where $+$ is taken to be a 3-place functional relation that obeys the condition: $+(x,y,z) \mathbin{\&} +(x,y,w) \to z = w$.
+Thus, formulas such as ‘$x = y$’ are part of the second-order predicate calculus with identity. Frege, too, had primitive identity statements; for him, identity is a binary function that maps a pair of objects to The True whenever those objects are the same object. So whereas we shall suppose that statements like ‘$2^{2} = 4$’ are simply true assertions and statements like ‘$2^{2} = 3$’ are simply false ones, Frege took ‘$2^{2} = 4$’ to be a name of The True and took ‘$2^{2} = 3$’ to be a name of The False. The statement form ‘$f(x) = y$’ plays an important role in Frege’s axioms and definitions, but we shall not need to assert claims of this form in order to derive Frege’s Theorem. Instead, we shall assume (a) that identity is simply a 2-place relation and (b) that a unary function $f$ is really a relation $R$ that has the following property: $Rxy \mathbin{\&} Rxz \to y = z$ (i.e., that functions are relations that always relate their first argument to at most one second argument). We may call such relations *functional relations*. In other words, when Frege asserts $f(x) = y$, we may represent this as asserting that $f$ is a functional relation $R$ such that $Rxy$. This generalizes to $n$-place relations for $n\geq2$. For example, where $+$ is the binary addition function of arithmetic, we may represent the arithmetic statement $2+3 = 5$ in our language as a claim of the form $+(2,3,5)$, where $+$ is taken to be a 3-place functional relation that obeys the condition: $+(x,y,z) \mathbin{\&} +(x,y,w) \to z = w$.
 
 ### 1.2 The Logic
 
@@ -106,7 +106,7 @@ Similarly, the following is an instance of the Comprehension Principle for Relat
 
 $\exists R\forall x\forall y(Rxy \equiv (Ox \mathbin{\&} x \gt y))$
 
-This asserts the existence of a relation that objects $x$ and $ y$ bear to one another just in case the complex condition $Ox \mathbin{\&} x \gt y$ holds.
+This asserts the existence of a relation that objects $x$ and $y$ bear to one another just in case the complex condition $Ox \mathbin{\&} x \gt y$ holds.
 
 Logicians nowadays typically distinguish the open formula *φ* in which the variable $x$ is free from the corresponding name of a concept. For example, they use the notation $[\lambda x \, Ox \mathbin{\&} x \gt 5]$ as the name of the complex concept *being an $x$ such that $x$ is odd and $x$ is greater than* 5 (or, more naturally, ‘being odd and greater than 5’). The term-forming operator $\lambda x$ (which we read as ‘being an $x$ such that’) combines with a formula *φ* in which $x$ is free to produce $[\lambda x\,\phi]$. The *λ*-expression is a name of the concept expressed by the formula *φ*. In what follows, the scope of the variable-binding operator $\lambda x$ in $[\lambda x\,\phi]$ applies to the entire formula *φ*, no matter how complex, so that instead of writing, for example, $[\lambda x\,(Ox \mathbin{\&} x \gt 5)]$, we shall simply write: $[\lambda x\, Ox \mathbin{\&} x \gt 5]$.
 
@@ -118,7 +118,7 @@ names the 2-place relation *being an* $x$ *and* $y$ *such that* $x$ *is odd and*
 
 It is important to emphasize that Frege didn’t use *λ*-notation. By contrast, he thought that predicative expressions such as ‘($\, )$ is happy’ are incomplete expressions and that the concepts they denoted were *unsaturated*. We need not discuss Frege’s reasons for this in this entry, though interested readers may consult his 1892 essay “Concept and Object”.
 
-For the purposes of understanding Frege’s Theorem, we only need to introduce one axiom that governs *λ*-notation, namely, the principle known as $\lambda $-Conversion. Let *φ* be any formula and let $\phi^y_x$ be the result of substituting the variable $y$ for free occurrences of $x$ everywhere in *φ*. Then the principle of *λ*-Conversion is:
+For the purposes of understanding Frege’s Theorem, we only need to introduce one axiom that governs *λ*-notation, namely, the principle known as $\lambda$-Conversion. Let *φ* be any formula and let $\phi^y_x$ be the result of substituting the variable $y$ for free occurrences of $x$ everywhere in *φ*. Then the principle of *λ*-Conversion is:
 
 *λ*-**Conversion**: $\forall y([\lambda x \, \phi]y \equiv \phi^y_x)$
 
@@ -150,7 +150,7 @@ It should be noted at this point that instead of using comprehension principles,
 
 [Frege’s Rule of Substitution](frege-theorem.rule-substitution.md)
 
-Finally, it is important to point out that the system we have just described, i.e., second-order logic with identity and comprehension principles, extended with *λ*-expressions and *λ*-Conversion, is consistent. Its axioms are true even in very small interpretations, e.g., ones in which the domain of objects contains a single object and each domain of $n$-place relations $ (n\geq1)$ has just two relations. For example, if the domain of objects contains a single object, say **b**, and the domain of 1-place relations contains two concepts (i.e., one which **b** falls under and one which nothing falls under), then all of the above axioms are true, including the Comprehension Principle for Concepts and 1-place *λ*-Conversion. Even so, the system described above requires that every concept has a negation, every pair of concepts has a conjunction, every pair of concepts has a disjunction, etc. The reader should be able to write down instances of the comprehension principle which demonstrate these claims.
+Finally, it is important to point out that the system we have just described, i.e., second-order logic with identity and comprehension principles, extended with *λ*-expressions and *λ*-Conversion, is consistent. Its axioms are true even in very small interpretations, e.g., ones in which the domain of objects contains a single object and each domain of $n$-place relations $(n\geq1)$ has just two relations. For example, if the domain of objects contains a single object, say **b**, and the domain of 1-place relations contains two concepts (i.e., one which **b** falls under and one which nothing falls under), then all of the above axioms are true, including the Comprehension Principle for Concepts and 1-place *λ*-Conversion. Even so, the system described above requires that every concept has a negation, every pair of concepts has a conjunction, every pair of concepts has a disjunction, etc. The reader should be able to write down instances of the comprehension principle which demonstrate these claims.
 
 Readers whose main goal is to understand Frege’s Theorem can now skip directly to Section 3.
 
@@ -158,7 +158,7 @@ Readers whose main goal is to understand Frege’s Theorem can now skip directly
 
 Though the present section is not required for understanding the proof of Frege’s Theorem, we include it so that the reader can get some sense of how second-order logic (with comprehension) gives rise to Russell’s paradox when one adds Frege’s theory of courses-of-values and extensions. Though we shall briefly discuss Frege’s notation for courses-of-values, we’ll subsequently switch to simpler notation for naming the extensions of concepts. For the purposes of this section, let us suppose that we have primitive function terms $f$, $g$, $h$, … in our language and that functional applications such as $f(x)$, $g(y)$, etc., are allowed.
 
-The principle that undermined Frege’s system, Basic Law V, was one that attempted to systematize the notions ‘course-of-values of a function’ and ‘extension of a concept’. The course-of-values of a function $f$ is something like a set of ordered pairs that records the value $f(x)$ for every argument $ x$. For example, the course-of-values of the function *father of x* records, among other things, that Bill Clinton is the value of the function when Chelsea Clinton is the argument. The course-of-values for the function $x^2$ records, among other things, that the number 4 is the value when the number 2 is the argument, that 9 is the value when 3 is the argument, etc. When a function $f$ is a concept, Frege called the course-of-values for that concept its *extension*. The extension of a concept is something like the set of all objects that fall under the concept, for the extension records all of the objects that the concept maps to The True. For example, the extension of the concept $x$ *is a positive even integer less than 8* is something like the set consisting of the numbers 2, 4, and 6.
+The principle that undermined Frege’s system, Basic Law V, was one that attempted to systematize the notions ‘course-of-values of a function’ and ‘extension of a concept’. The course-of-values of a function $f$ is something like a set of ordered pairs that records the value $f(x)$ for every argument $x$. For example, the course-of-values of the function *father of x* records, among other things, that Bill Clinton is the value of the function when Chelsea Clinton is the argument. The course-of-values for the function $x^2$ records, among other things, that the number 4 is the value when the number 2 is the argument, that 9 is the value when 3 is the argument, etc. When a function $f$ is a concept, Frege called the course-of-values for that concept its *extension*. The extension of a concept is something like the set of all objects that fall under the concept, for the extension records all of the objects that the concept maps to The True. For example, the extension of the concept $x$ *is a positive even integer less than 8* is something like the set consisting of the numbers 2, 4, and 6.
 
 ### 2.1 Notation for Courses-of-Values of Functions
 
@@ -241,7 +241,7 @@ In other words, $x$ is an element of $y$ just in case $x$ falls under a concept 
 | 4. $\exists G (\epsilon H\,{=}\, \epsilon G \mathbin{\&} Gj)$ | from 3, by Existential Introduction |
 | 5. $~ j \in \epsilon H$ | from 4, by definition of $\in$ |
 
-Some readers may wish to examine a somewhat more complex example, in which the above definition of membership is used to prove that 1 $\in \epsilon[\lambda x \, x+2^2 = 5]$ given the premise that $ 1+2^{2} = 5$. ([A More Complex Example](frege-theorem.example.md))
+Some readers may wish to examine a somewhat more complex example, in which the above definition of membership is used to prove that 1 $\in \epsilon[\lambda x \, x+2^2 = 5]$ given the premise that $1+2^{2} = 5$. ([A More Complex Example](frege-theorem.example.md))
 
 Before we turn to Basic Law V, it is important to mention an important fact about our representation of Frege’s system, in which we’ve introduced the term-forming operator *ε* into second-order logic with identity. The resulting system has the following principle, which asserts that every concept has an extension, as a theorem:
 
@@ -331,11 +331,11 @@ $\forall x(x\,{\in}\, b \equiv [\lambda z \, z\,{\notin}\, z]x)$
 
 But we can now instantiate the universally quantified variable to the object $b$ to yield the following contradiction:
 
-$b\,{\in}\, b \equiv [\lambda z \, z\,{\notin}\, z]b $
+$b\,{\in}\, b \equiv [\lambda z \, z\,{\notin}\, z]b$
 
 But since $[\lambda z \, z\,{\notin}\, z]b \equiv b\,{\notin}\, b$ is an instance of *λ*-Conversion, it follows by a hypothetical syllogism that:
 
-$b\,{\in}\, b \equiv b \,{\notin}\, b $
+$b\,{\in}\, b \equiv b \,{\notin}\, b$
 
 But, then, using Existential Introduction (EI) to discharge the assumption that $b$ is a witness to (A), we obtain:
 
@@ -375,7 +375,7 @@ We will not discuss the above research further in the present entry, for none of
 
 Cardinal numbers are the numbers that can be used to answer the question ‘How many $\ldots$ are there?’, and Frege discovered that such numbers bear an interesting relationship to the natural numbers. Frege’s insights concerning this relationship trace back to his work in **Gl**, in which the notion of an extension played very little role. The seminal idea of **Gl** §46 was the observation that a statement of number (e.g., “There are eight planets”) is an assertion about a concept. To explain this idea, Frege noted that one and the same external phenomenon can be counted in different ways; for example, a certain external phenomenon could be counted as 1 army, 5 divisions, 25 regiments, 200 companies, 600 platoons, or 24,000 people. Each way of counting the external phenomenon corresponds to a manner of its conception. The question “How many are there?” is only properly formulated as the question “How many $F$s are there?” where a concept $F$ is supplied. On Frege’s view, the statements of number which answer such questions (e.g., “There are $n$ $F$s”) tell us something about the concept involved. For example, the statement “There are eight planets in the solar system” tells us that the ordinary concept *planet in the solar system* falls under the *second-level* numerical concept *being exemplified by eight objects*.
 
-In **Gl**, Frege then moves from this realization, in which statements of numbers are analyzed as predicating second-level numerical concepts of first-level concepts, to develop an account of the cardinal and natural numbers as ‘self-subsistent’ objects. He introduces a ‘cardinality operator’ on concepts, namely, ‘the number belonging to the concept $ F$’, which designates the cardinal number which numbers the objects falling under $F$. In what follows, we say this more simply as ‘the number of $F$s’ and use the simple notation ‘$\#F$’. Note that the operator # behaves like the *ε* operator – when it is prefixed to a concept name like *planet* ($P$), then $\#P$ (“the number of planets”) denotes an object; when it is prefixed to a variable like $F$, then $\# F$ ranges over the domain of objects (for each concept that $F$ can take as a value, $\#F$ denotes an object relative to that concept). Frege offers both an implicit (i.e., contextual) and an explicit definition of this operator in **Gl**. Both of these definitions require a preliminary definition of when two concepts $F$ and $G$ are in one-to-one correspondence or ‘equinumerous’. The notion of equinumerosity plays an important and fundamental role in the development of Frege’s Theorem. After developing the definition of equinumerosity, we then discuss Frege’s implicit and explicit definition of the number of $F$s. Only the former is needed for the proof of Frege’s Theorem, however.
+In **Gl**, Frege then moves from this realization, in which statements of numbers are analyzed as predicating second-level numerical concepts of first-level concepts, to develop an account of the cardinal and natural numbers as ‘self-subsistent’ objects. He introduces a ‘cardinality operator’ on concepts, namely, ‘the number belonging to the concept $F$’, which designates the cardinal number which numbers the objects falling under $F$. In what follows, we say this more simply as ‘the number of $F$s’ and use the simple notation ‘$\#F$’. Note that the operator # behaves like the *ε* operator – when it is prefixed to a concept name like *planet* ($P$), then $\#P$ (“the number of planets”) denotes an object; when it is prefixed to a variable like $F$, then $\# F$ ranges over the domain of objects (for each concept that $F$ can take as a value, $\#F$ denotes an object relative to that concept). Frege offers both an implicit (i.e., contextual) and an explicit definition of this operator in **Gl**. Both of these definitions require a preliminary definition of when two concepts $F$ and $G$ are in one-to-one correspondence or ‘equinumerous’. The notion of equinumerosity plays an important and fundamental role in the development of Frege’s Theorem. After developing the definition of equinumerosity, we then discuss Frege’s implicit and explicit definition of the number of $F$s. Only the former is needed for the proof of Frege’s Theorem, however.
 
 ### 3.1 Equinumerosity
 
@@ -413,7 +413,7 @@ In this example, no relation $R$ can satisfy the definition of equinumerosity.
 
 Given the discussion so far, it seems reasonable to suggest that concepts $F$ and $G$ will be equinumerous whenever the number of objects falling under $F$ is identical to the number of objects falling under $G$. This suggestion will be codified by Hume’s Principle. However, before discussing this principle, the reader should convince him- or herself of the following four facts: (1) that the material equivalence of two concepts implies their equinumerosity, (2) that equinumerosity is reflexive, (3) that equinumerosity is symmetric, and (4) that equinumerosity is transitive. In formal terms, the following facts are provable:
 
-**Facts About Equinumerosity**: 1. $\forall x(Fx \equiv Gx) \to F\,{\approx}\, G $ 2. $F \approx F$ 3. $F\,{\approx}\, G \to G\,{\approx}\, F$ 4. $F\,{\approx}\, G \mathbin{\&} G\,{\approx}\, H \to F\,{\approx}\, H$
+**Facts About Equinumerosity**: 1. $\forall x(Fx \equiv Gx) \to F\,{\approx}\, G$ 2. $F \approx F$ 3. $F\,{\approx}\, G \to G\,{\approx}\, F$ 4. $F\,{\approx}\, G \mathbin{\&} G\,{\approx}\, H \to F\,{\approx}\, H$
 
 The proofs of these facts, in each case, require the identification of a relation that is a witness to the relevant equinumerosity claim. In some cases, it is easy to identify the relation in question. In other cases, the reader should be able to ‘construct’ such relations (using *λ*-notation) by considering the examples described above. Facts (2) – (4) establish that equinumerosity is an ‘equivalence relation’ which divides up the domain of concepts into ‘equivalence classes’ of equinumerous concepts.
 
@@ -443,7 +443,7 @@ Notice that Hume’s Principle bears an obvious formal resemblance to Basic Law 
 
 Before we examine the powerful consequences that Frege derived from Hume’s Principle, it is worth digressing to describe his attempt to define ‘$\#F$’ explicitly and to derive Hume’s Principle from Basic Law V. The idea behind this attempt was the realization that if given any concept $F$, the notion of equinumerosity can be used to define the second-level concept *being a concept G that is equinumerous to F*. Frege found a way to collect all of the concepts equinumerous to a given concept $F$ into a single extension. In **Gl** §68, he informally took this to be an extension consisting of first-order concepts by stipulating that the number of $F$s is the extension of the second-level concept: *being a first-level concept equinumerous to F*.
 
-In terms of the example used at the end of the previous subsection, this informal definition identifies the number of the concept *author of Principia Mathematica* as the extension consisting of all and only those first-level concepts that are equinumerous to this concept; this extension has both $[\lambda x \, Axp]$ and $[\lambda x \, 1\lt x\lt 4]$ as members. Frege in fact identifies the cardinal number 2 with this extension, for it contains all and only those concepts under which two objects fall. Similarly, Frege identifies the cardinal number 0 with the extension consisting of all those first-level concepts under which no object falls; this extension would include such concepts as *unicorn*, *centaur*, *prime number between* 3 *and* 5, etc. Frege’s insight here inspired Russell to develop a somewhat similar definition in his work, and it is now common to see references to the so-called “Frege-Russell definition of the cardinal numbers” as classes of equinumerous concepts or sets.[^note-8] Of course, this explicit definition of ‘the number of $ F$s’ stands or falls with a coherent conception of ‘extension’. We know that Basic Law V does not offer such a coherent conception.
+In terms of the example used at the end of the previous subsection, this informal definition identifies the number of the concept *author of Principia Mathematica* as the extension consisting of all and only those first-level concepts that are equinumerous to this concept; this extension has both $[\lambda x \, Axp]$ and $[\lambda x \, 1\lt x\lt 4]$ as members. Frege in fact identifies the cardinal number 2 with this extension, for it contains all and only those concepts under which two objects fall. Similarly, Frege identifies the cardinal number 0 with the extension consisting of all those first-level concepts under which no object falls; this extension would include such concepts as *unicorn*, *centaur*, *prime number between* 3 *and* 5, etc. Frege’s insight here inspired Russell to develop a somewhat similar definition in his work, and it is now common to see references to the so-called “Frege-Russell definition of the cardinal numbers” as classes of equinumerous concepts or sets.[^note-8] Of course, this explicit definition of ‘the number of $F$s’ stands or falls with a coherent conception of ‘extension’. We know that Basic Law V does not offer such a coherent conception.
 
 ### 3.4 Derivation of Hume’s Principle
 
@@ -465,7 +465,7 @@ Before we turn to the definitions required for the proof of Frege’s Theorem, i
 
 $$\begin{align*} &C_0 = [\lambda x \, x\,{\neq}\, x] \\ &C_1 = [\lambda x \, x\,{=}\, \#C_0] \\ &C_2 = [\lambda x \, x\,{=}\, \#C_0 \lor x\,{=}\, \#C_1] \\ &C_3 = [\lambda x \, x\,{=}\, \#C_0 \lor x\,{=}\, \#C_1 \lor x\,{=}\, \#C_2] \\ &\text{etc.} \end{align*}$$
 
-The interesting property of this series is that for each concept $ C_k$, all and only the *numbers* of the concepts preceding $C_k$ in the sequence fall under $C_k$. So, for example, the concepts preceding $C_3$ are $C_0$, $C_1$, and $ C_2$. Accordingly, all and only the following numbers fall under $ C_3:\#C_0, \#C_1$, and $\#C_2$.
+The interesting property of this series is that for each concept $C_k$, all and only the *numbers* of the concepts preceding $C_k$ in the sequence fall under $C_k$. So, for example, the concepts preceding $C_3$ are $C_0$, $C_1$, and $C_2$. Accordingly, all and only the following numbers fall under $C_3:\#C_0, \#C_1$, and $\#C_2$.
 
 Frege’ next insight was that these concepts can be used, respectively, to define the finite cardinal numbers, as follows:
 
@@ -487,7 +487,7 @@ Moreover, Frege recognized the need to employ the Principle of Mathematical Indu
 
 To accomplish these further goals, Frege proceeded (**Gl**, §76, and **Gg I**, §43) by defining the concept $x$ (*immediately*) *precedes* $y$:
 
-> $x$ (*immediately*) *precedes* $y$ if and only if there is a concept $F$ and an object $w$ such that: (a) $w$ falls under $F$, (b) $y$ is the number of $F$s, and (c) $ x$ is the number of the concept *object falling under $F$ other than w*.
+> $x$ (*immediately*) *precedes* $y$ if and only if there is a concept $F$ and an object $w$ such that: (a) $w$ falls under $F$, (b) $y$ is the number of $F$s, and (c) $x$ is the number of the concept *object falling under $F$ other than w*.
 
 We may represent Frege’s definition formally in our language as follows:
 
@@ -497,7 +497,7 @@ To illustrate this definition, let us temporarily assume that we know some facts
 
 * Russell falls under the concept *author of Principia Mathematica*, i.e.,     $[\lambda z \, Azp]r$
 * 2 is the number of the concept *author of Principia Mathematica*, i.e.,     $2 = \#[\lambda z \, Azp]$
-* 1 is the number of the concept *author of Principia Mathematica other than Russell*, i.e.,     $1 = \#[\lambda z \, Azp \mathbin{\&} z\,{\neq}\, r] $
+* 1 is the number of the concept *author of Principia Mathematica other than Russell*, i.e.,     $1 = \#[\lambda z \, Azp \mathbin{\&} z\,{\neq}\, r]$
 
 If we assemble these truths into a conjunction and apply existential generalization in the appropriate places, the result is the definiens of the definition of predecessor instantiated to the numbers 1 and 2. Thus, if given certain facts about the number of objects falling under the certain concepts, the definition of predecessor correctly predicts that $\mathit{Precedes}(1,2)$.
 
@@ -621,15 +621,15 @@ The fact that no two natural numbers have the same successor is somewhat more di
 
 **Theorem 3**: $\forall m\forall n\forall o[\mathit{Precedes}(m,o)\mathbin{\&} \mathit{Precedes}(n,o) \to m = n]$
 
-In other words, this theorem asserts that predecessor is a one-to-one relation on the natural numbers. To prove this theorem, it suffices to prove that predecessor is a one-to-one relation full stop. One can prove that predecessor is one-to-one from Hume’s Principle, with the help of the following Equinumerosity Lemma, the proof of which is rather long and involved. The Equinumerosity Lemma asserts that when $F$ and $G$ are equinumerous, $x$ falls under $F$, and $ y$ falls under $G$, then the concept *object falling under F other than x* is equinumerous to the concept *object falling under G other than $y$*. The picture is something like this:
+In other words, this theorem asserts that predecessor is a one-to-one relation on the natural numbers. To prove this theorem, it suffices to prove that predecessor is a one-to-one relation full stop. One can prove that predecessor is one-to-one from Hume’s Principle, with the help of the following Equinumerosity Lemma, the proof of which is rather long and involved. The Equinumerosity Lemma asserts that when $F$ and $G$ are equinumerous, $x$ falls under $F$, and $y$ falls under $G$, then the concept *object falling under F other than x* is equinumerous to the concept *object falling under G other than $y$*. The picture is something like this:
 
 ![graphic illustrating Equinumerosity Lemma](../assets/frege-theorem/equinlem.png)
 
 *Figure 3*
 
-In terms of Figure 3, the Equinumerosity Lemma tells us that if there is a relation $R$ which is a witness to the equinumerosity of $ F$ and $G$, then there is a relation $R'$ which is a witness to the equinumerosity of the concepts that result when you restrict $ F$ and $G$ to the objects other than $x$ and $y$, respectively.
+In terms of Figure 3, the Equinumerosity Lemma tells us that if there is a relation $R$ which is a witness to the equinumerosity of $F$ and $G$, then there is a relation $R'$ which is a witness to the equinumerosity of the concepts that result when you restrict $F$ and $G$ to the objects other than $x$ and $y$, respectively.
 
-To help us formalize the Equinumerosity Lemma, let $F^{-x}$ abbreviate the concept $[\lambda z \, Fz \mathbin{\&} z\neq x]$ and let $G^{-y}$ abbreviate the concept $ [\lambda z \, Gz \mathbin{\&} z \neq y]$. Then we have:
+To help us formalize the Equinumerosity Lemma, let $F^{-x}$ abbreviate the concept $[\lambda z \, Fz \mathbin{\&} z\neq x]$ and let $G^{-y}$ abbreviate the concept $[\lambda z \, Gz \mathbin{\&} z \neq y]$. Then we have:
 
 **Equinumerosity Lemma**: $F\,{\approx}\, G \mathbin{\&} Fx \mathbin{\&} Gy \to F^{-x}\,{\approx}\, G^{-y}$
 
@@ -637,7 +637,7 @@ To help us formalize the Equinumerosity Lemma, let $F^{-x}$ abbreviate the conce
 
 Now we can prove that Predecessor is a one-to-one relation from this Lemma and Hume’s Principle (cf. **Gg I**, §108):
 
-**Predecessor is One-to-One**: $\forall x\forall y\forall z[\mathit{Precedes}(x,z) \mathbin{\&} \mathit{Precedes}(y,z) \to x\,{=}\, y] $
+**Predecessor is One-to-One**: $\forall x\forall y\forall z[\mathit{Precedes}(x,z) \mathbin{\&} \mathit{Precedes}(y,z) \to x\,{=}\, y]$
 
 *Proof*: Assume that both a and b are precedessors of $c$. By the definition of predecessor, we know that there are concepts and objects $P$, $Q$, $d$, and $e$, such that:
 
@@ -814,7 +814,7 @@ seems to be an analytic truth of logic. It says this:
 
 An object $y$ exemplifies the complex property *being such that* *φ* if and only if $y$ is such that *φ*.
 
-One might argue that this is true in virtue of the very meaning of the *λ*-expression, the meaning of $\equiv$, and the meaning of the statement $[\lambda x\, \phi]y$ (which has the form $ Fx)$. However, *λ*-Conversion also implies the Comprehension Principle for Concepts, for the latter follows from the former by existential generalization:
+One might argue that this is true in virtue of the very meaning of the *λ*-expression, the meaning of $\equiv$, and the meaning of the statement $[\lambda x\, \phi]y$ (which has the form $Fx)$. However, *λ*-Conversion also implies the Comprehension Principle for Concepts, for the latter follows from the former by existential generalization:
 
 $\exists F\forall y(Fy \equiv \phi^y_x)$
 
@@ -889,9 +889,9 @@ In **Gl**, Frege solves the problem by giving his explicit definition of numbers
 
 In other words, Basic Law V does not tell us the conditions under which an arbitrarily chosen object $x$ may be identified with some given extension, such as $\epsilon F$.
 
-Until recently, it was thought that Frege solved this problem in §10 by restricting the universal quantifier $\forall x$ of his **Gg** system so that it ranges only over extensions. If Frege could have successfully restricted this quantifier to extensions, then when the question arises, whether (arbitrarily chosen) object $x$ is identical with $\epsilon F$, one could answer that $x$ has to be the extension of some concept, say $ G$, and that Basic Law V would then tell you the conditions under which $x$ is identical to $\epsilon F$. On this interpretation of §10, Frege is alleged to have restricted the quantifiers when he identified the two truth values (The True and The False) with the two extensions that contain just these objects as members, respectively. By doing this, it was thought that all of the objects in the range of his quantifier $\forall x$ in **Gg** become extensions which have been identified as such, for the truth values were the only two objects of his system that had not been introduced as extensions or courses of value.
+Until recently, it was thought that Frege solved this problem in §10 by restricting the universal quantifier $\forall x$ of his **Gg** system so that it ranges only over extensions. If Frege could have successfully restricted this quantifier to extensions, then when the question arises, whether (arbitrarily chosen) object $x$ is identical with $\epsilon F$, one could answer that $x$ has to be the extension of some concept, say $G$, and that Basic Law V would then tell you the conditions under which $x$ is identical to $\epsilon F$. On this interpretation of §10, Frege is alleged to have restricted the quantifiers when he identified the two truth values (The True and The False) with the two extensions that contain just these objects as members, respectively. By doing this, it was thought that all of the objects in the range of his quantifier $\forall x$ in **Gg** become extensions which have been identified as such, for the truth values were the only two objects of his system that had not been introduced as extensions or courses of value.
 
-However, recent work by Wehmeier (1999)[^wehmeier-1999] suggests that, in §10, Frege was not attempting to restrict the quantifiers of his system to extensions (nor, more generally, to courses-of-values). The extensive footnote to §10 indicates that Frege considered, but did not hold much hope of, identifying every object in the domain with the extension consisting of just that object.[^note-18] But, more importantly, Frege later considers cases (in **Gg**, Sections 34 and 35) which seem to presuppose that the domain contains objects which aren’t extensions. (In these sections, Frege considers what happens to the definition of ‘$ x$ is a member of $y$’ when $y$ is not an extension.)[^note-19]
+However, recent work by Wehmeier (1999)[^wehmeier-1999] suggests that, in §10, Frege was not attempting to restrict the quantifiers of his system to extensions (nor, more generally, to courses-of-values). The extensive footnote to §10 indicates that Frege considered, but did not hold much hope of, identifying every object in the domain with the extension consisting of just that object.[^note-18] But, more importantly, Frege later considers cases (in **Gg**, Sections 34 and 35) which seem to presuppose that the domain contains objects which aren’t extensions. (In these sections, Frege considers what happens to the definition of ‘$x$ is a member of $y$’ when $y$ is not an extension.)[^note-19]
 
 Even if Frege somehow could have successfully restricted the quantifiers of **Gg** to avoid the Julius Caesar problem, he would no longer have been able to apply his system by extending it to include names of ordinary non-logical objects. For if he were to attempt to do so, the question, “Under what conditions is $\epsilon F$ identical with Julius Caesar?”, would then be legitimate but have no answer. That means his logical system could not be used for the analysis of ordinary language. But it was just the analysis of ordinary language that led Frege to his insight that a statement of number is an assertion about a concept.
 
@@ -901,7 +901,7 @@ Even when we replace the inconsistent Basic Law V with the powerful Hume’s Pri
 
 These two questions arise because of a limitation in the logical form of these Fregean biconditional principles such as Hume’s Principle and Basic Law V. These contextual definitions combine two jobs which modern logicians now typically accomplish with separate principles. A properly reformulated theory of ‘logical’ objects should have separate principles: (1) one or more principles which assert the *existence* of logical objects, and (2) a separate identity principle which asserts the conditions under which logical objects are *identical*. The latter should specify identity conditions for logical objects in terms of their most salient characteristic, one which distinguishes them from other objects. Such an identity principle would then be more specific than the global identity principle for all objects (Leibniz’s Law) which asserts that if objects $x$ and $y$ fall under the same concepts, they are identical.
 
-By way of example, consider modern set theory. Zermelo set theory $ (Z)$ has several distinctive set existence principles. For example, consider the well-known Subset (or Separation) Axiom:
+By way of example, consider modern set theory. Zermelo set theory $(Z)$ has several distinctive set existence principles. For example, consider the well-known Subset (or Separation) Axiom:
 
 **Subset (Separation) Axiom of Z**: $\forall x[\mathit{Set}(x) \to \exists y[\mathit{Set}(y) \mathbin{\&} \forall z(z \in y \equiv (z \in x \mathbin{\&} \phi))]]$, where *φ* is any formula in which $y$ isn’t free
 
@@ -1011,7 +1011,7 @@ In other words, $x$ is an element of $y$ if and only if $y$ is the extension of 
 That is, in **Gl** (§§71, 72), Frege says that *F* and *G* are equinumerous just in case:
 
 > *R* is functional & *R* is one-to-one &
-> $\forall x(Fx \to \exists y(Gy \mathbin{\&} Rxy)) \mathbin{\&} \forall y(Gy \to \exists x(Fx \mathbin{\&} Rxy)) $
+> $\forall x(Fx \to \exists y(Gy \mathbin{\&} Rxy)) \mathbin{\&} \forall y(Gy \to \exists x(Fx \mathbin{\&} Rxy))$
 
 This is stronger than the definition of equinumerosity we’ve given in the text. The definition we’ve given doesn’t require $R$ to be functional generally; *R* might fail to be functional with respect to any non-$F$ objects it might relate to other things. For example, if *a* is a non-*F* object and *b* and *c* are distinct non-*G* objects, then *R* can witness the equinumerosity of *F* and *G* in the sense that we’ve defined in the text even though *R* relates the non-*F* object *a* to both the non-*G* objects *b* and *c*. But that is ruled out by Frege’s definition.
 

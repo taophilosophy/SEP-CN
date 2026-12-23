@@ -54,7 +54,7 @@ Collection states that if for each element $X$ of a given set $A$ we can find a 
 
 Note that the antecedent of replacement is a strengthening of the antecedent of collection, as it states that for each $X$ in $A$ there is *exactly one* $Y$ such that $\phi(X,Y)$ holds. Replacement can be seen as stating that if the domain of a function is a set, than its range is also a set.
 
-**$7''$. Strong collection schema:** $\forall a[\forall x\in a \exists y \phi(x,y) \rightarrow $ $\exists b(\forall x\in a \exists y\in b \phi(x,y) \wedge \forall y\in b \exists x\in a \phi(x,y))],$   for all formulas $\phi(x,y)$ where $b$ is not free in $\phi(x,y)$.
+**$7''$. Strong collection schema:** $\forall a[\forall x\in a \exists y \phi(x,y) \rightarrow$ $\exists b(\forall x\in a \exists y\in b \phi(x,y) \wedge \forall y\in b \exists x\in a \phi(x,y))],$   for all formulas $\phi(x,y)$ where $b$ is not free in $\phi(x,y)$.
 
 This is a strengthened form of collection which is introduced in systems with bounded separation.
 
@@ -62,7 +62,7 @@ This is a strengthened form of collection which is introduced in systems with bo
 
 Powerset allows us to form a set of all subsets of a given set $X$.
 
-**$8'$. Subset collection schema:** $\forall a\forall b\exists c\forall u[\forall x\in a \exists y\in b \phi(x, y, u) \rightarrow$ $ \exists d\in c(\forall x\in a \exists y\in d \phi(x, y, u) \wedge \forall y \in d \exists x \in a \phi(x, y, u))],$   for all formulas $\phi(x,y,u)$ where $c$ is not free in $\phi(x,y,u)$.
+**$8'$. Subset collection schema:** $\forall a\forall b\exists c\forall u[\forall x\in a \exists y\in b \phi(x, y, u) \rightarrow$ $\exists d\in c(\forall x\in a \exists y\in d \phi(x, y, u) \wedge \forall y \in d \exists x \in a \phi(x, y, u))],$   for all formulas $\phi(x,y,u)$ where $c$ is not free in $\phi(x,y,u)$.
 
 In CZF, the subset collection schema takes the place of the powerset axiom. As the subset collection schema is particularly intricate, we can clarify its meaning by introducing the axiom of **fullness**, which is equivalent to subset collection on the basis of CZF minus subset collection (Aczel 1978). First some terminology. The notion of relation between two sets $A$ and $B$ is defined in CZF as usual: a relation is a set of ordered pairs, the first component of which is an element of $A$ and the second component of which is an element of $B$. The notion of ordered pair is also standard (see example 2 below). We say that a relation $R$ between $A$ and $B$ is *total* if for each element $X$ in $A$ there is an element $Y$ in $B$ such that $R$ holds of $X$ and $Y$. Given sets $A$ and $B$, we say that a set $C$ is *full in* $A$ *and* $B$ if
 

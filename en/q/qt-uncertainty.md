@@ -330,7 +330,7 @@ Note that bulk widths are not so sensitive to the behavior of the tails of the d
 
 $$\begin{align*} \tag{17} W_\alpha (\boldsymbol{Q},\psi) &\leq \frac{2}{\sqrt {1- \alpha}} \Delta_\psi \boldsymbol{Q} \\ \notag W_\beta (\boldsymbol{P}, \psi) &\leq \frac{2}{\sqrt {1- \beta}} \Delta_\psi \boldsymbol{P} \end{align*}$$
 
-so that inequality (16) implies (by choosing $\alpha,\beta$ optimal) that $ \Delta_\psi \boldsymbol{Q} \Delta_\psi \boldsymbol{P} \geq 0.12 \hbar $. This, obviously, is not the best lower bound for the product of standard deviations, but the important point is here that the Landau-Pollak inequality (16) in terms of bulk widths *implies* the existence of a lower bound on the product of standard deviations, while conversely, the Heisenberg-Kennard equality (9) does *not imply* any bound on the product of bulk widths. A generalization of this approach to non-commuting observables in a finite-dimensional Hilbert space is discussed in Uffink 1990.
+so that inequality (16) implies (by choosing $\alpha,\beta$ optimal) that $\Delta_\psi \boldsymbol{Q} \Delta_\psi \boldsymbol{P} \geq 0.12 \hbar$. This, obviously, is not the best lower bound for the product of standard deviations, but the important point is here that the Landau-Pollak inequality (16) in terms of bulk widths *implies* the existence of a lower bound on the product of standard deviations, while conversely, the Heisenberg-Kennard equality (9) does *not imply* any bound on the product of bulk widths. A generalization of this approach to non-commuting observables in a finite-dimensional Hilbert space is discussed in Uffink 1990.
 
 ### 5.2 Entropic uncertainty relations
 
@@ -352,7 +352,7 @@ $$\tag{21} \frac{\hslash}{2} \leq(2\pi e)^{-1} \exp (H(\boldsymbol{Q}, \psi) + H
 
 showing that the entropic uncertainty relation implies the Heisenberg-Kennard uncertainty relation. A drawback of this relation is that it does not completely evade the objection mentioned above, (i.e., these entropic measures of uncertainty can become as large as one pleases while $1-\epsilon$ of the probability in the distribution is concentrated on a very small interval), but the examples needed to show this are admittedly more far-fetched.
 
-For non-commuting observables in a $n$-dimensional Hilbert space, one can similarly define an entropic uncertainty in the probability distribution ${\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2$ for a given state ${\lvert \psi \rangle}$ and a complete set of eigenstates ${\lvert a_i \rangle}$, $ (i= 1, \ldots n)$, of the observable $\boldsymbol{A}$:
+For non-commuting observables in a $n$-dimensional Hilbert space, one can similarly define an entropic uncertainty in the probability distribution ${\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2$ for a given state ${\lvert \psi \rangle}$ and a complete set of eigenstates ${\lvert a_i \rangle}$, $(i= 1, \ldots n)$, of the observable $\boldsymbol{A}$:
 
 $$\tag{22} H(\boldsymbol{A} ,\psi) := -\sum_{i=1}^n {\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2 \ln {\lvert {\langle a_i {\mid} \psi \rangle} \rvert}^2 $$
 

@@ -114,13 +114,13 @@ Three kinds of incompatibility are distinguished: mutual exclusion, contradictio
 
 As all these relations are derived from compatibility and its negation, it is possible to represent them in the form of a genealogical tree (see Šebestík 1992: 174). Simplifying somewhat, we can define Bolzano’s relations for pairs of ideas in the language of set theory as shown below. (Here, we depart from Bolzano by also admitting universal ideas such as “something in general” [*Etwas überhaupt*], along with objectless ideas and the empty set as their extension (for Bolzano, an objectless idea has no extension, and there are no empty collections)).
 
-| $A \textrm{ is } \textit{compatible} \textrm{ with } B $ | $ =_{\textrm{df}} $ | $Ext(A) \cap Ext(B) \not= \emptyset$ |
-| -------------------------------------------------------- | ------------------- | ------------------------------------ |
+| $A \textrm{ is } \textit{compatible} \textrm{ with } B$ | $=_{\textrm{df}}$ | $Ext(A) \cap Ext(B) \not= \emptyset$ |
+| ------------------------------------------------------- | ----------------- | ------------------------------------ |
 | $A \textrm{ is }\textit{incompatible}\textrm{ with } B$ | $=_{\textrm{df}}$ | $Ext(A) \cap Ext(B) = \emptyset$ |
 | $A\textrm{ is }\textit{included}\textrm{ in } B$ | $=_{\textrm{df}}$ | $A$ is compatible with $B$ and $Ext(A) \subseteq Ext(B)$ |
 | $A\textrm{ is }\textit{equivalent}\textrm{ to }B$ | $=_{\textrm{df}}$ | $A$ is included in $B$ and $B$ is included in $A$ |
 | $A\textrm{ is }\textit{subordinate}\textrm{ to }B$ | $=_{\textrm{df}}$ | $A$ is included in but not equivalent to $B$ |
-| $A\textrm{ is }\textit{contradictory}\textrm{ with } B$ | $=_{\textrm{df}}$ | $A$ is incompatible with $B$ and $ Ext(A) \cup Ext(B) = \textrm{universal class}$ |
+| $A\textrm{ is }\textit{contradictory}\textrm{ with } B$ | $=_{\textrm{df}}$ | $A$ is incompatible with $B$ and $Ext(A) \cup Ext(B) = \textrm{universal class}$ |
 | $A$ is *contrary* to $B$ | $=_{\textrm{df}}$ | $A$ and $B$ are incompatible but not contradictory. |
 
 ## 5. The analysis of propositions
@@ -262,13 +262,13 @@ To obtain a clearer overview of these relations, let us introduce some notation 
 Bolzano states and proves a substantial collection of theorems about his relations, including the following:
 
 * If $A, B, C, \ldots$ are incompatible with respect to **i** then any collection of propositions that contains $A, B, C, \ldots$ is also incompatible with respect to **i** (*TS*,§154, no. 10).
-* If **A** is compatible with respect to $i, j, \ldots$, then it is also compatible w.r.t. any collection of variands that contains $i, j, \ldots $ (§154, no. 11).
+* If **A** is compatible with respect to $i, j, \ldots$, then it is also compatible w.r.t. any collection of variands that contains $i, j, \ldots$ (§154, no. 11).
 * If $M$ is deducible from $A, B, C, \ldots$ with respect to $i, j, k, \ldots$ then $M$ is also deducible from $A, B, C, \ldots$ relative to any sub-collection of $i, j, k, \ldots$, provided that $A, B, C, \ldots$ are compatible relative to the sub-collection (§155, no. 19).
 * $\neg M$ is deducible from **A**, a class of compatible premises, iff **A** is incompatible with *M* (§155, nos. 14, 15).
 * If **M** is deducible from **A**, $X$ as well as from **A**, $\neg X$, then **M** is deducible from **A** alone (§155, no. 17).
 * If all propositions deducible from the premises **A** are true, **A** is true (§155, no. 6).
 * If **M** is deducible from **A**, and **X** from **M**, **R** (both with respect to $i, j, k, \ldots$), then **X** is deducible from **A**, **R** with respect to $i, j, k, \ldots$ (§155, no. 24).
-* (§224, no. 2) If the inference: $ \begin{array}{l} A, B, C, D, E, F, G, \ldots \\ \hline M, N, O\\ \end{array} $ is valid, then so is: $ \begin{array}{l} A, B, C, D, \ldots\\ \hline \text{If } E, F, G, \text{ are true, then so are } M, N, O \ldots\\ \end{array} $
+* (§224, no. 2) If the inference: $\begin{array}{l} A, B, C, D, E, F, G, \ldots \\ \hline M, N, O\\ \end{array}$ is valid, then so is: $\begin{array}{l} A, B, C, D, \ldots\\ \hline \text{If } E, F, G, \text{ are true, then so are } M, N, O \ldots\\ \end{array}$
 
 ### 6.4 Conditional probability
 

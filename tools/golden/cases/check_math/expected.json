@@ -62246,11 +62246,6 @@
     "slug": "ramsey"
    },
    {
-    "kind": "display-\\[]",
-    "excerpt": "\\begin{align} \\tag*{Cline (1992)} \\sigma = 1.5 \\quad &\\text{and} \\quad \\delta = ",
-    "slug": "ramsey-economics"
-   },
-   {
     "kind": "inline-\\()",
     "excerpt": "\\cX.",
     "slug": "rationality-normative-nonutility"
@@ -76429,7 +76424,7 @@
    },
    {
     "slug": "frege",
-    "line": "where $0 < b < 1$, and $a$ is a positive odd integer, and $ab > 1 + (3/2)\\pi $."
+    "line": "where $0 < b < 1$, and $a$ is a positive odd integer, and $ab > 1 + (3/2)\\pi$."
    },
    {
     "slug": "frege-logic",
@@ -76462,6 +76457,10 @@
    {
     "slug": "frege-theorem",
     "line": "If we remember that the extension of a concept is something like the set of obje"
+   },
+   {
+    "slug": "frege-theorem",
+    "line": "Some readers may wish to examine a somewhat more complex example, in which the a"
    },
    {
     "slug": "frege-theorem",
@@ -76689,7 +76688,7 @@
    },
    {
     "slug": "imprecise-probabilities",
-    "line": "* Lose $1- \\alpha $ if $X$, win *α* otherwise"
+    "line": "* Lose $1- \\alpha$ if $X$, win *α* otherwise"
    },
    {
     "slug": "indexicals",
@@ -77708,6 +77707,10 @@
     "line": "“By a ‘progression’ we mean a series which is like the series of the inductive c"
    },
    {
+    "slug": "pm-notation",
+    "line": "The last section of PM studies the *rational numbers* and *real* numbers. They a"
+   },
+   {
     "slug": "population-genetics",
     "line": "This simple derivation of the Hardy-Weinberg principle deals with two alleles at"
    },
@@ -78258,10 +78261,6 @@
    {
     "slug": "set-theory",
     "line": "MA has many different equivalent formulations and has been used very successfull"
-   },
-   {
-    "slug": "set-theory",
-    "line": "> For every ccc partial ordering $P$, if an existential statement, containing su"
    },
    {
     "slug": "settheory-alternative",

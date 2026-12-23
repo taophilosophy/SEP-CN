@@ -44,7 +44,7 @@ where the term $2 \mathbb{E}\left[ \left( \mathbb{E}\left[ h \right] - h \right)
 
 $$\begin{align} &\mathbb{E}\left[ \left( \mathbb{E}\left[ h \right] - h \right) \cdot \left( r - \mathbb{E}\left[ h \right] \right) \right] \notag\\ &\qquad = \left(\mathbb{E} \left[ r \cdot \mathbb{E} \left[ h \right] \right] - \mathbb{E}\left[ \mathbb{E}\left[ h \right]^2 \right] - \mathbb{E}\left[ h \cdot r \right] + \mathbb{E}\left[ h\cdot \mathbb{E}\left[ h \right] \right] \right) \nonumber \tag{1}\\ &\qquad = r \cdot \mathbb{E} \left[ h \right] - \mathbb{E}\left[ h \right]^2 - r \cdot \mathbb{E} \left[ h \right] + \mathbb{E}\left[ h \right]^2 \label{eq:owl}\tag{2}\\ &\qquad = 0. \tag{3} \end{align}$$
 
-Note that the frequentist assumption that *r* is a deterministic process is necessary for the derivation to go through; for if *r* were a random quantity, the reduction of $\mathbb{E} \left[ r \cdot \mathbb{E} \left[ h \right] \right]$ to $ r \cdot \mathbb{E} \left[ h \right]$ in line (2) would be invalid.
+Note that the frequentist assumption that *r* is a deterministic process is necessary for the derivation to go through; for if *r* were a random quantity, the reduction of $\mathbb{E} \left[ r \cdot \mathbb{E} \left[ h \right] \right]$ to $r \cdot \mathbb{E} \left[ h \right]$ in line (2) would be invalid.
 
 Finally, the prediction error of $h(X)$ due to noise, *N*, which occurs independent of the model or learning algorithm, adds irreducible error. Thus, the full bias-variance decomposition of the mean-squared error is:
 

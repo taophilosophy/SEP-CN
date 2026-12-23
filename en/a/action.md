@@ -206,7 +206,7 @@ Davidson suggested that the best way to account for these inferential relations 
 
 (3\*)
 
-$\exists x(\textrm{Buttering}(x) \mathbin{\&} \textrm{By}(x, \textrm{Donald}) \mathbin{\&} \textrm{Object}(x, \textrm{toast})\ \mathbin{\&} $ $\textrm{Location}(x, \textrm{bathroom}) \mathbin{\&} \textrm{Time}(x, \textrm{12am}))$
+$\exists x(\textrm{Buttering}(x) \mathbin{\&} \textrm{By}(x, \textrm{Donald}) \mathbin{\&} \textrm{Object}(x, \textrm{toast})\ \mathbin{\&}$ $\textrm{Location}(x, \textrm{bathroom}) \mathbin{\&} \textrm{Time}(x, \textrm{12am}))$
 
 (4\*)
 

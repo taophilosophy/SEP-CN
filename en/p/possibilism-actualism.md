@@ -265,7 +265,7 @@ Two important principles (that is, every instance of them) can be proved in *S5*
 
 **4**:
 
-$\Box \varphi \to \Box\Box \varphi $
+$\Box \varphi \to \Box\Box \varphi$
 
 **B**:
 
@@ -293,7 +293,7 @@ $\Diamond\Box\varphi \to \varphi$
 
 We obtain the full deductive system *SQML* by adding the quantificational and identity axioms of *FOL* and the rule of Generalization to *S5*:
 
-* *Quantificational Axiom Schemas* **Q1**: $\forall \nu ( \varphi \to \psi)\to(\forall \nu \varphi \to \forall \nu \psi)$ **Q2**: $\forall \nu \varphi \to \varphi^\nu_\tau,$ where *τ* is a term that is substitutable for *ν* in *φ* and $\varphi^\nu_\tau$ is the result of replacing every free occurrence of *ν* in *φ* with an occurrence of *τ*[^note-41] **Q3**: $ \varphi \to \forall \nu \varphi ,$ if there are no free occurrences of $ \nu $ in $ \varphi $.
+* *Quantificational Axiom Schemas* **Q1**: $\forall \nu ( \varphi \to \psi)\to(\forall \nu \varphi \to \forall \nu \psi)$ **Q2**: $\forall \nu \varphi \to \varphi^\nu_\tau,$ where *τ* is a term that is substitutable for *ν* in *φ* and $\varphi^\nu_\tau$ is the result of replacing every free occurrence of *ν* in *φ* with an occurrence of *τ*[^note-41] **Q3**: $\varphi \to \forall \nu \varphi ,$ if there are no free occurrences of $\nu$ in $\varphi$.
 * *Identity Axiom Schemas* **Id1**: $\nu = \nu$ **Id2**: $\nu = \nu'\to (\varphi \to \varphi'),$ where $\nu'$ is substitutable for *ν* in *φ* and $\varphi'$ is the result of replacing some or all free occurrences of *ν* in *φ* with occurrences of $\nu'$
 * *Rule of Inference* **Gen**: $\forall\nu\psi$ follows from *ψ*
 
@@ -1193,7 +1193,7 @@ The claim that S5 is the least complicated propositional modal logic needs a bit
 
 [^note-48]: Because Kripke does not introduce *D* up front but rather defines it to be the union of the domains and domains can be empty, it is consistent with Kripke’s 1963 definition of an interpretation (1963b: 84–7) that every domain and, hence, *D* is empty. But this would render his definition of truth ill-defined, as that definition assumes that, in every interpretation, it is possible to assign values to all the variables. Compare, e.g., Fine’s (1978: 128)[^fine-1978] definition of a Kripke-style notion of interpretation in which he stipulates that at least one world of an interpretation has a non-empty domain. This stipulation is unnecessary in the definition here since it follows from the fact that *D* is already stipulated to be non-empty and exactly the union of the world domains.
 
-[^note-49]: More rigorously expressed, the issue here is the logical status of the general principle of (monadic) λ-conversion—$\varphi^\nu_\tau \leftrightarrow [\lambda\nu\,\varphi]\tau $—in modal contexts, where $[\lambda\nu\,\varphi]$ is a complex predicate signifying the property expressed by *φ*. Specifically, it concerns the validity of (notably) the necessitated instance
+[^note-49]: More rigorously expressed, the issue here is the logical status of the general principle of (monadic) λ-conversion—$\varphi^\nu_\tau \leftrightarrow [\lambda\nu\,\varphi]\tau$—in modal contexts, where $[\lambda\nu\,\varphi]$ is a complex predicate signifying the property expressed by *φ*. Specifically, it concerns the validity of (notably) the necessitated instance
 
 $$\Box(\neg\exists \mathsf{y}\ \mathsf{y}=\mathsf{a} \leftrightarrow [\lambda \mathsf{x}\, \neg\exists \mathsf{y}\,\mathsf{y}=\mathsf{x}]\mathsf{a})$$
 

@@ -464,7 +464,7 @@ Definitions 4 and 5 now allow for a formal descripion of the referential differe
 
 **30.**
 
-(a) $\textit{wine}\subseteq \mathfrak{O}\wedge \textit{CUM}(\textit{wine}) $
+(a) $\textit{wine}\subseteq \mathfrak{O}\wedge \textit{CUM}(\textit{wine})$
 
 **(b)**
 
@@ -552,7 +552,7 @@ In Champollion (2015)[^champollion-2015] a variable $E$ that denotes sets of eve
 
 $[[ rain ]] = \lambda E\exists e( rain(e) \wedge E(e))$
 
-We assume here that apart from the basic types $e$ and $t$ there is a type $v$ for events. $E$ is a variable of type $\langle v, t\rangle $ and the expression in (39) is of type $\langle\langle v,t\rangle , t\rangle $.
+We assume here that apart from the basic types $e$ and $t$ there is a type $v$ for events. $E$ is a variable of type $\langle v, t\rangle$ and the expression in (39) is of type $\langle\langle v,t\rangle , t\rangle$.
 
 Intuitively this means that a verb will be true of a set of events when this set contains an event that satisfies the respective verbal denotation. Thus one may think of (39) as a type shifted version of (38). This has consequences for the rest of the grammar. If verbs are systematically type shifted according to (39) other grammatical categories have to be type shifted as well in order for functional application to work.
 
@@ -580,7 +580,7 @@ Since it is assumed that verbs introduce event variables, existential lowest clo
 
 John kissed every girl.
 
-is now interpreted as follows (neglecting tense for simplicity). We assume the following standard representations of *every girl* (44-b) and *John* (44-c). $P$ is as usual a variable of type $\langle e,t\rangle $ and $j$ a constant of type $e$.
+is now interpreted as follows (neglecting tense for simplicity). We assume the following standard representations of *every girl* (44-b) and *John* (44-c). $P$ is as usual a variable of type $\langle e,t\rangle$ and $j$ a constant of type $e$.
 
 **44.**
 
@@ -606,7 +606,7 @@ where $V$ is a variable of type $\langle\langle v,t\rangle, t\rangle$. Expressio
 
 $\lambda E \forall x (girl(x) \rightarrow \exists e (kiss(e) \wedge E(e) \wedge Object(e,x)))$
 
-(46) is the interpretation of the VP *kissed every girl*, again of type $\langle\langle v,t\rangle , t\rangle $. *John* as agent is translated in a similar way as the object NP *every girl*.
+(46) is the interpretation of the VP *kissed every girl*, again of type $\langle\langle v,t\rangle , t\rangle$. *John* as agent is translated in a similar way as the object NP *every girl*.
 
 **47.**
 
@@ -833,7 +833,7 @@ $HoldsAt(run,t) \wedge HoldsAt(distance(a + 1), t) \rightarrow$ $Happens(finish,
 
 **(g)**
 
-$HoldsAt(distance(x), t) \rightarrow $ $Trajectory(run, t, distance(x + g(d)), d)$
+$HoldsAt(distance(x), t) \rightarrow$ $Trajectory(run, t, distance(x + g(d)), d)$
 
 Scenarios formalize the event nucleus of Moens and Steedman (1988). Every accomplishment takes the same form of scenario, the only differences being that the individual scenarios involve different preparatory processes (*run*, *build*, etc.), incremental themes (*distance*$(x)$, *house*$(x)$, etc.) and resultant states. Furthermore, it is obvious that the preparatory process *run*, an activity, is a proper part of scenario (73). The simpler activity scenario can be easily arrived at if we remove clauses (d)–(f) from (73). We are now in the position to solve the imperfective paradox avoiding the problems discussed in section 6. Both a past progressive activity sentence as in (74-a) and a past progressive accomplishment sentence (74-b) will trigger a discourse update as stated in integrity constraint (74-c).
 
@@ -963,17 +963,17 @@ This difference can easily be explained, once we take the coherence relations be
 
 **82.**
 
-(a) $ \phi_{Explanation(\alpha, \beta)} \Rightarrow \neg (e_{\alpha} \prec e_{\beta})$
+(a) $\phi_{Explanation(\alpha, \beta)} \Rightarrow \neg (e_{\alpha} \prec e_{\beta})$
 
 **(b)**
 
-$ \phi_{Explanation(\alpha, \beta)} \Rightarrow (event(e_{\beta}) \Rightarrow e_{\beta} \prec e_{\alpha})$
+$\phi_{Explanation(\alpha, \beta)} \Rightarrow (event(e_{\beta}) \Rightarrow e_{\beta} \prec e_{\alpha})$
 
 The temporal consequences of EXPLANATION depend on whether the second sentence is eventive or not. For an eventive sentence such as in (81-a) the combination of (82-a/b) make sure that this event (e.g., pushing) precedes the eventuality introduced by the first sentence (e.g., falling). In the case of a stative cause (e.g., *Max fell. The road was icy.*), the interpretation is slighly different. Here, it is just guaranteed that the stative cause does not follow its effect. Let us turn to the spatiotemporal consequences of NARRATION (ibid., p. 163). Here is a somewhat simplified characterisation ignoring for the moment that the prestate of the second eventuality is commonly linked to the consequent state of the first one by adverbials (e.g. *five minutes later* or *near the building*).
 
 **83.**
 
-$ \phi_{Narration(\alpha, \beta)} \Rightarrow overlap(prestate(e_{\beta}),consequent\ state(e_{\alpha}))$
+$\phi_{Narration(\alpha, \beta)} \Rightarrow overlap(prestate(e_{\beta}),consequent\ state(e_{\alpha}))$
 
 The spatiotemporal consequences of NARRATION in turn should constrain the aspectual properties of the verbs appearing in the sentences. Altshuler (2012)[^altshuler-2012] observed that imperfective aspect in Russian should in fact be incompatible with sequences of events in a NARRATION relation which make reference to complete events. In fact, aspectual information should in turn have a strong impact on the discourse relations inferred for discourse in the absence of explicit marking of relations via discourse connectives. Altshuler (2012; p. 61) discusses the following example in Russian.
 

@@ -38,7 +38,7 @@ To translate all this into the language of **CDTT**[^note-sup4], one uses the fo
 
 In **CDTT** the logical version **ACL** of *AC* takes the form of the proposition
 
-**ACLT** $ \forall x:{\mathbf{A}}\ \exists y:{\mathbf{B}}{\mathbf{\Phi}}(x,y) \rightarrow \exists f:{\mathbf{B}}^{{\mathbf{A}}}\ \forall x:{\mathbf{A}}{\mathbf{\Phi}}(x,fx). $
+**ACLT** $\forall x:{\mathbf{A}}\ \exists y:{\mathbf{B}}{\mathbf{\Phi}}(x,y) \rightarrow \exists f:{\mathbf{B}}^{{\mathbf{A}}}\ \forall x:{\mathbf{A}}{\mathbf{\Phi}}(x,fx).$
 
 Now **ACLT** is *provable* in **CDTT**, as the following argument shows. To begin with, again following Tait, we introduce the functions *σ*, *π*, $\pi^{\prime}$ of types $\forall x:{\mathbf{A}}({\mathbf{\Phi}}(x) \rightarrow \exists x:{\mathbf{A}} {\mathbf{\Phi}}(x)), \exists x:{\mathbf{A}}{\mathbf{\Phi}}(x) \rightarrow {\mathbf{A}}$, and $\forall y: (\exists x{\mathbf{\Phi}}(x)).{\mathbf{\Phi}}(\pi(y))$ as follows. If $b:{\mathbf{A}}$ and $c: {\mathbf{\Phi}}(b)$, then $\sigma bc$ is $(b, c)$. If $d:\exists x:{\mathbf{A}} {\mathbf{\Phi}}(x)$, then $d$ is of the form $(b, c)$ and in that case $\pi(d) = b$ and $\pi^{\prime}(d) = c$. These yield the equations
 

@@ -564,8 +564,8 @@ Whenever an agent *c* knows all of the formulas in a set *Γ* and *A* follows lo
 
 In particular,
 
-* *c* knows all theorems of their epistemic logic $\Lambda$: if *φ* is a theorem in $\Lambda$ (i.e., a logical consequence of $\Gamma=\emptyset$), then so is $K_i \varphi $ by the inference rule *generalization*, and
-* *c* knows all the logical consequences of any formula that the agent knows (letting *Γ* consist of a single formula): Assume the agent knows *φ*, i.e $K_c \varphi$, and that $\varphi \rightarrow \psi$ is a theorem. By the latter and *generalization*, also $K_c (\varphi \rightarrow \psi)$ is a theorem. Hence we have $K_c (\varphi \rightarrow \psi)$ and $K_c \varphi$. By the axiom *K* $ ((K_c (\varphi \rightarrow \psi) \rightarrow (K_c \varphi \rightarrow K_c \psi))$, we thus also have $K_c \psi$.
+* *c* knows all theorems of their epistemic logic $\Lambda$: if *φ* is a theorem in $\Lambda$ (i.e., a logical consequence of $\Gamma=\emptyset$), then so is $K_i \varphi$ by the inference rule *generalization*, and
+* *c* knows all the logical consequences of any formula that the agent knows (letting *Γ* consist of a single formula): Assume the agent knows *φ*, i.e $K_c \varphi$, and that $\varphi \rightarrow \psi$ is a theorem. By the latter and *generalization*, also $K_c (\varphi \rightarrow \psi)$ is a theorem. Hence we have $K_c (\varphi \rightarrow \psi)$ and $K_c \varphi$. By the axiom *K* $((K_c (\varphi \rightarrow \psi) \rightarrow (K_c \varphi \rightarrow K_c \psi))$, we thus also have $K_c \psi$.
 
 The concern here is that finite agents are constrained by limits on their cognitive capacities and reasoning abilities. The account of knowledge and belief that epistemic logic seems committed to involves superhuman abilities like knowing all the tautologies. Thus, the concern is that epistemic logic is simply unsuited to capturing actual knowledge and belief as these notions figure in ordinary human life.
 

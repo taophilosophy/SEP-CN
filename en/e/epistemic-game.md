@@ -14,13 +14,13 @@ This section provides an overview of the key ideas and concepts that are used th
 
 A *game* refers to an interactive situation involving a group of “self-interested” players, or agents. The defining feature of a game is that the players are engaged in an “interdependent decision problem” where the outcome of the game depends on all of the player’s choices (Schelling 1960)[^schelling-1960]. The mathematical description of a game includes at least the following components:
 
-1. the *players*: in this entry, we only consider games with finitely many players and use $N $ to denote the set of players in a game;
+1. the *players*: in this entry, we only consider games with finitely many players and use $N$ to denote the set of players in a game;
 1. for each player $i\in N$, a finite set of *feasible* options (typically called *actions* or *strategies*); and
 1. for each player $i\in N$, a *utility function* that represents $i$’s preference over the possible outcomes of the game. A standard assumption in game theory is that the outcomes of a game are the sequences of actions, one for each player. A sequence of actions is called a **strategy profile**. Identifying the outcomes of a game with strategy profiles reflects the key idea that the outcome of a game depends on the choices of *all players*.
 
 Different mathematical representations of a game describe other features of the interactive situation, such as the order in which the players move.
 
-**Definition 1.1 (Game in Strategic Form)** A game in **strategic form** is a tuple $\langle N , (S_i)_{i\in N}, (u_i)_{i\in N }\rangle$ where $N $ is a nonempty finite set of players, for each $i\in N$, $S_i$ is a nonempty set of actions for player $i$, and for each $i\in N$, $u_i:\times_{i\in N } S_i\rightarrow\mathbb{R}$ is player $i$’s utility function, where $\times_{i\in N} S_i$ is the set of strategy profiles.
+**Definition 1.1 (Game in Strategic Form)** A game in **strategic form** is a tuple $\langle N , (S_i)_{i\in N}, (u_i)_{i\in N }\rangle$ where $N$ is a nonempty finite set of players, for each $i\in N$, $S_i$ is a nonempty set of actions for player $i$, and for each $i\in N$, $u_i:\times_{i\in N } S_i\rightarrow\mathbb{R}$ is player $i$’s utility function, where $\times_{i\in N} S_i$ is the set of strategy profiles.
 
 A game in strategic form represents a situation in which all the players make a single decision simultaneously without stochastic moves.
 
@@ -135,7 +135,7 @@ We say that an event $E\subseteq W$ *occurs at state $w$* when $w\in E$. Given a
 
 $$G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$$
 
-is a game in strategic form. An **epistemic model for $G$** is a triple $\langle W, (\Pi_i)_{i\in N },\sigma\rangle$, where $W$ is a nonempty set, for each $i\in N $, $\Pi_i$ is a partition on $W$, and $\sigma:W\rightarrow \times_{i\in N} S_i$.
+is a game in strategic form. An **epistemic model for $G$** is a triple $\langle W, (\Pi_i)_{i\in N },\sigma\rangle$, where $W$ is a nonempty set, for each $i\in N$, $\Pi_i$ is a partition on $W$, and $\sigma:W\rightarrow \times_{i\in N} S_i$.
 
 The function *σ* assigns to each state a unique outcome of the game. If $\sigma(w) = \sigma(w')$ then the two worlds $w$ and $w'$ agree on the players’ choices in the game, but, crucially, the players may have different information at $w$ and $w'$ (i.e., $w$ and $w'$ may belong to different elements of $\Pi_i$). So, the possible worlds $W$ are *richer* than the elements of $S$ (more on this below).
 
@@ -145,7 +145,7 @@ Given a state $w\in W$, the element of the partition $\Pi_i$ containing $w$, den
 
 $$K_i(E)=\{w \mid \Pi_i(w)\subseteq E\}$$
 
-**Remark 2.3** It is often convenient to use *equivalence relations* rather than partitions in an epistemic model. In this case, an epistemic model is a triple $\langle W,(\sim_i)_{i\in N },\sigma \rangle$ where $W$ and *σ* are as above and for each $i\in N $, $\sim_i\subseteq W\times W$ is a reflexive, transitive and symmetric relation on $W$. For each $w\in W$ let $[w]_i=\{v\in W \mid w\sim_i v\}$ be the equivalence class of $w$. Since there is a correspondence between equivalence relations and partitions,[^note-8] we will abuse notation and use $\sim_i$ and $\Pi_i$ interchangeably. In particular, an alternative definition of $K_i$ is $K_i(E)=\{w\mid [w]_i\subseteq E\}$. That is, $w\in K_i(E)$ when $E$ contains all states equivalent to $w$ according to $\sim_i$.
+**Remark 2.3** It is often convenient to use *equivalence relations* rather than partitions in an epistemic model. In this case, an epistemic model is a triple $\langle W,(\sim_i)_{i\in N },\sigma \rangle$ where $W$ and *σ* are as above and for each $i\in N$, $\sim_i\subseteq W\times W$ is a reflexive, transitive and symmetric relation on $W$. For each $w\in W$ let $[w]_i=\{v\in W \mid w\sim_i v\}$ be the equivalence class of $w$. Since there is a correspondence between equivalence relations and partitions,[^note-8] we will abuse notation and use $\sim_i$ and $\Pi_i$ interchangeably. In particular, an alternative definition of $K_i$ is $K_i(E)=\{w\mid [w]_i\subseteq E\}$. That is, $w\in K_i(E)$ when $E$ contains all states equivalent to $w$ according to $\sim_i$.
 
 Partitions (or equivalence relations) are intended to represent the players’ *hard information*. It is well-known that the knowledge function based on an epistemic model satisfies the following properties (see Rendsvig & Symons 2019 [2021] for a discussion)[^rendsvig-2019]. For all players $i$ and events $E$ and $F$:
 
@@ -167,7 +167,7 @@ The set of strategy profiles is $S=\{(u,l),(d,l),(u,r),(d,l)\}$ and the set of p
 
 For simplicity, we start by assuming $W=S$, so there is exactly one possible world corresponding to each strategy profile. There are many different partitions on $W$ for the players that we can use to complete the description of this simple epistemic model. However, not all of the partitions are appropriate for analyzing the *ex interim* stage of the decision-making process. For example, suppose $\Pi_{a}=\Pi_{b}=\{W\}$ and consider the event $U=\{(u,l),(u,r)\}$ representing the event that Ann chooses $u$. Notice that $K_a(U)=\emptyset$ since for all $w\in W$, $\Pi_a(w)\not\subseteq U$, so there is no state where Ann *knows* that she chooses $u$. This means that this model is appropriate for representing the *ex ante* rather than the *ex interim* stage of decision-making in the game. This is easily fixed with an additional assumption:
 
-An epistemic model of a game $\langle W, (\Pi_i)_{i\in N },\sigma \rangle$ is an ***ex interim* epistemic model** if for all $i\in N $ and $w,v\in W$, if $v\in\Pi_i(w)$ then $\sigma_i(w)=\sigma_i(v)$
+An epistemic model of a game $\langle W, (\Pi_i)_{i\in N },\sigma \rangle$ is an ***ex interim* epistemic model** if for all $i\in N$ and $w,v\in W$, if $v\in\Pi_i(w)$ then $\sigma_i(w)=\sigma_i(v)$
 
 where $\sigma_i(w)$ is player $i$’s component of the strategy profile $s\in S$ assigned to $w$ by *σ*. An example of an *ex interim* epistemic model with states $W$ is:
 
@@ -202,7 +202,7 @@ Notice that since $\Pi_b(w')=\{w'\}\subseteq U$ we have $w'\in K_b(U)$. That is,
 
 There are different ways to extend an epistemic model of a game with the players’ beliefs. We start by sketching an approach motivated by research on belief revision (see van Benthem 2011; Baltag & Renne 2016; and Baltag & Smets 2006 for an overview)[^baltag-2006][^baltag-2016][^benthem-2011][^benthem-2011-2].
 
-An **epistemic-plausibility model** of a game $G = \langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a tuple $\langle W, (\Pi_i)_{i\in N }, (\succeq_i)_{i\in N },\sigma\rangle$ where $W$ is a nonempty finite set of states, $\langle W, (\Pi_i)_{i\in N },\sigma\rangle$ is an epistemic model of $G$ and for each $i\in N $, $\succeq_i$ is a reflexive and transitive relation on $W$ satisfying the following properties[^note-9], for all $w,v\in W$,
+An **epistemic-plausibility model** of a game $G = \langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a tuple $\langle W, (\Pi_i)_{i\in N }, (\succeq_i)_{i\in N },\sigma\rangle$ where $W$ is a nonempty finite set of states, $\langle W, (\Pi_i)_{i\in N },\sigma\rangle$ is an epistemic model of $G$ and for each $i\in N$, $\succeq_i$ is a reflexive and transitive relation on $W$ satisfying the following properties[^note-9], for all $w,v\in W$,
 
 1. (plausibility implies possibility) if $v\succeq_i w$ then $v\in \Pi_i(w)$, and
 1. (locally-connected) if $v\in \Pi_i(w)$ then either $w\succeq_i v$ or $v\succeq_i w$.
@@ -237,7 +237,7 @@ To simplify notation, for each $i\in N$ and $w\in W$, write $p_i^w$ for $P_i(w)$
 
 Property 1 says that if $i$ assigns a non-zero probability to state $v$ at state $w$ then the player is assigned the same probability measure at both $w$ and $v$. This means that we can view $P_i$ as assigning a probability measure to each of $i$’s information cells. The second property says that any probability measure assigned to an information cell must assign probability zero to all states outside that information cell.
 
-In many applications, it is useful to view the player’s probability measures associate with each information cell as arising from a single probability measure through conditionalization. For each $i\in N $, player $i$’s **(subjective) prior probability** is an element of $p_i\in\Delta(W)$. Then, an epistemic-probability model is defined by specifying for each $i\in N $, (1) a prior probability $p_i\in\Delta(W)$ and (2) a partition $\Pi_i$ on $W$ such that for each $w\in W$, $p_i(\Pi_i(w)) > 0$. The probability measures for each $i\in N $ associated with each possible world are then defined as follows:
+In many applications, it is useful to view the player’s probability measures associate with each information cell as arising from a single probability measure through conditionalization. For each $i\in N$, player $i$’s **(subjective) prior probability** is an element of $p_i\in\Delta(W)$. Then, an epistemic-probability model is defined by specifying for each $i\in N$, (1) a prior probability $p_i\in\Delta(W)$ and (2) a partition $\Pi_i$ on $W$ such that for each $w\in W$, $p_i(\Pi_i(w)) > 0$. The probability measures for each $i\in N$ associated with each possible world are then defined as follows:
 
 $$ P_i(w)(\cdot)= p_i(\cdot \mid \Pi_i(w)) = \frac{p_i(\cdot\cap \Pi_i(w))}{p_i(\Pi_i(w))} $$
 
@@ -351,7 +351,7 @@ We start by defining a non-probabilistic version of a Type Space.
 
 $$G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$$
 
-is a game in strategic form. A **qualitative type space** for $G$ is a tuple $\langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ where for each $i\in N $, $T_i$ is a nonempty set (elements of which are called types), $S$ is the set of strategy profiles in $G$, and
+is a game in strategic form. A **qualitative type space** for $G$ is a tuple $\langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ where for each $i\in N$, $T_i$ is a nonempty set (elements of which are called types), $S$ is the set of strategy profiles in $G$, and
 
 $$ \lambda_i:T_i\rightarrow \wp(T_{-i} \times S_{-i}). $$
 
@@ -400,7 +400,7 @@ Note that the event $B_a(L)$ is an event for Bob and the event $B_b(D)$ is an ev
 
 A small change to the definition of a qualitative type space (Definition 2.6) allows us to represent *probabilistic* beliefs:
 
-**Definition 2.7 (Type Space)** Suppose that $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a game in strategic form. A **type space** for $G$ is a tuple $\langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ where for each $i\in N $, $T_i$ is a nonempty set (elements of which are called types), $S$ is the set of strategy profiles in $G$, and
+**Definition 2.7 (Type Space)** Suppose that $G=\langle N, (S_i)_{i\in N}, (u_i)_{i\in N}\rangle$ is a game in strategic form. A **type space** for $G$ is a tuple $\langle S, (T_i)_{i\in N}, (\lambda_i)_{i\in N}\rangle$ where for each $i\in N$, $T_i$ is a nonempty set (elements of which are called types), $S$ is the set of strategy profiles in $G$, and
 
 $$ \lambda_i:T_i\rightarrow \Delta(\times_{j\ne i} T_j\times S_{-i}). $$
 
@@ -791,13 +791,13 @@ There are many ways to describe the players’ knowledge and beliefs in games in
 
 $$G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$$
 
-is a tuple $\langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ where $W$ is a nonempty set of states; for each $i\in N$, $\Pi_i$ is a partition on $W$; and $\sigma:W\rightarrow \times_{i\in N} S_i$ is a function assigning to each state $w$, a strategy profile for $G$. If $\sigma(w)={\mathbf{s}}$, then we write $\sigma_i(w)$ for ${\mathbf{s}}_i$ and $\sigma_{-i}(w)$ for ${\mathbf{s}}_{-i}$. As usual, we assume that players know their own strategies: for all $w\in W$, if $w'\in \Pi_i(w)$, then $\sigma_i(w)=\sigma_i(w')$.
+is a tuple $\langle W, (\Pi_i)_{i\in N}, \sigma\rangle$ where $W$ is a nonempty set of states; for each $i\in N$, $\Pi_i$ is a partition on $W$; and $\sigma:W\rightarrow \times_{i\in N} S_i$ is a function assigning to each state $w$, a strategy profile for $G$. If $\sigma(w)={\mathbf{s}}$, then we write $\sigma_i(w)$ for ${\mathbf{s}}_i$ and $\sigma_{-i}(w)$ for ${\mathbf{s}}_{-i}$. As usual, we assume that players know their own strategies: for all $w\in W$, if $w'\in \Pi_i(w)$, then $\sigma_i(w)=\sigma_i(w')$.
 
 The rationality of a strategy at a decision node depends both on what actions the strategy prescribes at all future decision nodes *and* what the players know or believe about the strategies that their opponents are following. Since we are working with non-probabilistic models of knowledge in this section, we use a corresponding qualitative notion of rational choice.
 
 Let $S_{-i}(w)=\{\sigma_{-i}(w') \mid w'\in \Pi_i(w)\}$ be the set of strategy profiles of player $i$’s opponents that $i$ thinks are possible at state $w$. Then, ${\textit{Out}}_i(v, s, S_{-i}(w))$ is the set of outcomes that player $i$ thinks are possible starting at node $v$ if she follows strategy $s$.
 
-**Definition 3.9 (Rationality at a decision node)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information (see Definition 3.6) and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$ (see Definition 3.8). Player $i$ is **rational at node $v\in V_i$ in state $w$** provided that, for all strategies $s\in S_i$ such that $s\ne \sigma_i(w)$, there is are terminal nodes $o'\in {\textit{Out}}_i(v, s, S_{-i}(w))$ and $o\in {\textit{Out}}_i(v, \sigma_i(w), S_{-i}(w))$ such that $u_i(o)\ge u_i(o')$.
+**Definition 3.9 (Rationality at a decision node)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information (see Definition 3.6) and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle$ is a model of $G$ (see Definition 3.8). Player $i$ is **rational at node $v\in V_i$ in state $w$** provided that, for all strategies $s\in S_i$ such that $s\ne \sigma_i(w)$, there is are terminal nodes $o'\in {\textit{Out}}_i(v, s, S_{-i}(w))$ and $o\in {\textit{Out}}_i(v, \sigma_i(w), S_{-i}(w))$ such that $u_i(o)\ge u_i(o')$.
 
 Thus, a player $i$ is rational at a decision node $v\in V_i$ in state $w$ provided that $i$ does not know that there is an alternative strategy that would always give her a strictly higher payoff.
 
@@ -805,7 +805,7 @@ Thus, a player $i$ is rational at a decision node $v\in V_i$ in state $w$ provid
 
 $$G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$$
 
-is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $w$.
+is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle$ is a model of $G$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $w$.
 
 Note player $i$ is substantively rational at state $w$ when $i$ is rational at *all* of $i$’s decision nodes, even those that are ruled-out at previous decision nodes of player $i$ according to $i$’s strategy at $w$. The event that player $i$ is substantively rational is defined as follows: ${\mathsf{SRat}}_i=\{w \mid \mbox{player } i$ is substantively rational at state $w\}$; and so, the event that all players are substantively rational is ${\mathsf{SRat}}=\bigcap_{i\in N} {\mathsf{SRat}}_i$. Common knowledge of (substantive) rationality is then defined as in Section 2.3. In the remainder of this section, “common knowledge of rationality” will mean common knowledge of substantive rationality.
 
@@ -848,7 +848,7 @@ Let us assume that *a* always knows what state she is in: $\Pi_A(w_i) = \{w_i\}$
 
 The idea that players might change their mind upon observing deviations from the subgame perfect equilibrium solution has been captured in various ways. In the remainder of this section, following Stalnaker (1996, 1999)[^stalnaker-1996][^stalnaker-1999] and Halpern (2001)[^halpern-2001], we add a **selection function** to the epistemic model from Definition 3.8. See Bicchieri (1988a)[^bicchieri-1988a] for a similar approach to representing how the players revise their beliefs in a game in extensive form.
 
-Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$. A selection function for ${\mathcal M}$ is a function $f:W\times V\rightarrow W$, where $V$ is the set of decision nodes in $T$, mapping pairs $(w, v)$ consisting of a state $w \in W$ and a node $v$ from $T$ to a state $f(w, v)\in W$. Intuitively, $f(w,v)=w'$ means that if the players would reach state $v$ by the strategy profile $\sigma(w)$ (we say **$v$ is reached in the state $w$**), then the players would change their knowledge from what is described at state $w$ to what is described at $w'$. Of course not every such selection function captures rational belief revision policies. Stalnaker (1996)[^stalnaker-1996] imposes the following three postulates for the selection function $f$, inspired by classical belief revision theory (Alchourrón, Gärdenfors, & Makinson 1985)[^alchourrón-1985].
+Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle$ is a model of $G$. A selection function for ${\mathcal M}$ is a function $f:W\times V\rightarrow W$, where $V$ is the set of decision nodes in $T$, mapping pairs $(w, v)$ consisting of a state $w \in W$ and a node $v$ from $T$ to a state $f(w, v)\in W$. Intuitively, $f(w,v)=w'$ means that if the players would reach state $v$ by the strategy profile $\sigma(w)$ (we say **$v$ is reached in the state $w$**), then the players would change their knowledge from what is described at state $w$ to what is described at $w'$. Of course not every such selection function captures rational belief revision policies. Stalnaker (1996)[^stalnaker-1996] imposes the following three postulates for the selection function $f$, inspired by classical belief revision theory (Alchourrón, Gärdenfors, & Makinson 1985)[^alchourrón-1985].
 
 1. (*success*): The node $v$ is reached in $f(w,v)$.
 1. (*centering*): If $v$ is reachable in $w$ then $f(w,v) = w$.
@@ -856,7 +856,7 @@ Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a
 
 The key idea is to adapt the definition of substantive rationality (Definition 3.10) to take into account the possibility that players may change what they know about the other players in response to observed choices.
 
-**Definition 3.12 (Substantive rationality with selection functions)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle $ is a model of $G$, and $f$ is a selection function for ${\mathcal M}$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $f(w,v)$.
+**Definition 3.12 (Substantive rationality with selection functions)** Suppose that $G=\langle N, T, {\textit{Act}}, \tau, (u_i)_{i \in N}\rangle$ is a game in extensive form with perfect information and ${\mathcal M} = \langle W, (\Pi_i)_{i\in N}, \sigma\rangle$ is a model of $G$, and $f$ is a selection function for ${\mathcal M}$. Player $i$ is **substantively rational at state $w$** provided for all decision nodes $v\in V_i$, $i$ is rational at $v$ in state $f(w,v)$.
 
 There is a unique function $f$ satisfying the above three postulates for the model described in Example 3.11. Crucially, we have that $f(w_1, v_2) = w_2$ and $f(w_1, v_3) = w_4$: from the perspective of $w_1$, if $v_3$ was reached then *a* would still play $I_3$ and this would be common knowledge (since $\Pi_A(w_4) = \Pi_B(w_4) = \{w_4\}$). If, however, $v_2$ was reached in $w_1$, then *b* would still play $O_2$. Observe that this choice is not irrational for *b*. The reason is that $f(w_1, v_2) = w_2$, and at $w_2$, we have that *b* is uncertain of what *a* will do at $v_3$: Since, $\Pi_B(w_2) = \{w_2,w_3\}$, he considers it possible that *a* will play either $I_3$ or $O_3$. In this case it is not irrational for *b* to play $O_2$. Now, since $\Pi_A(w_1) = \Pi_B(w_1) = \{w_1\}$, it is common knowledge at $w_1$ that both players are substantively rational at all nodes according to Definition 3.12. Yet, $\sigma(w_1)$ is not the subgame perfect equilibrium of that game.
 

@@ -42,19 +42,19 @@ Fusion and nucleus correspond, in a way, to the set-theoretic notions of union a
 
 **I.05**
 
-$ U =_{df} \mathbin{\mbox{Fu}^\prime} V $ the universe is the fusion of the set of all individuals
+$U =_{df} \mathbin{\mbox{Fu}^\prime} V$ the universe is the fusion of the set of all individuals
 
 **I.06**
 
-$ x + y =_{df} \mathbin{\mbox{Fu}^\prime} (\{x\}\cup \{y\}) $ the mereological sum of $x$ and $y$ is the fusion of the set containing only $x$ and $y$
+$x + y =_{df} \mathbin{\mbox{Fu}^\prime} (\{x\}\cup \{y\})$ the mereological sum of $x$ and $y$ is the fusion of the set containing only $x$ and $y$
 
 **I.07**
 
-$ xy =_{df} \mathbin{\mbox{Nu}^\prime} (\{x\}\cup \{y\}) $ the mereological product of $x$ and $y$ is the nucleus of the set containing only $x$ and $y$
+$xy =_{df} \mathbin{\mbox{Nu}^\prime} (\{x\}\cup \{y\})$ the mereological product of $x$ and $y$ is the nucleus of the set containing only $x$ and $y$
 
 **I.08**
 
-$ -x =_{df} \mathbin{\mbox{Fu}^\prime} \hat{y}(y \int x) $ the complement individual of $x$ is the fusion of the set of all $y$ that are discrete from $x$
+$-x =_{df} \mathbin{\mbox{Fu}^\prime} \hat{y}(y \int x)$ the complement individual of $x$ is the fusion of the set of all $y$ that are discrete from $x$
 
 Note that “$V$” denotes the class of all individuals; “$\cup$” denotes the binary function of set-theoretic union; “{” and “}” are set brackets, so “{$x$}” denotes the singleton set of $x$. “($\iota x$)” is Russell's well-known definite descriptions operator (“the unique $x$ that is …”), and “$\hat{y}$” is the class abstraction operator (see also the entry on [the notation in *Principia Mathematica*](../p/pm-notation.md)). “$R^\prime y$” denotes the nowadays perhaps less familiar “descriptive function” of a relation $R$ for an argument $y$, as defined in Whitehead and Russell's *Principia Mathematica* (Whitehead and Russell 1910–13):
 
@@ -68,7 +68,7 @@ With these definitions in hand, Leonard and Goodman postulate three axioms:
 
 **I.1**
 
-$ \exists x\ x \in \alpha \supset \exists y\ y {\mathbin{\mbox{Fu}}} \alpha$ if set *α* is not empty, then *α* has a fusion (i.e., unrestricted fusion)
+$\exists x\ x \in \alpha \supset \exists y\ y {\mathbin{\mbox{Fu}}} \alpha$ if set *α* is not empty, then *α* has a fusion (i.e., unrestricted fusion)
 
 **I.12**
 
@@ -108,7 +108,7 @@ In fact, Goodman now defines identity in terms of overlap:
 
 **D2.044**
 
-$ x = y =_{df} \forall z\ (z {\mathbin{\mathbf{o}}} x \equiv z {\mathbin{\mathbf{o}}} y)$ $x$ is identical to $y$ iff: anything that overlaps $x$ also overlaps $y$, and *vice versa*
+$x = y =_{df} \forall z\ (z {\mathbin{\mathbf{o}}} x \equiv z {\mathbin{\mathbf{o}}} y)$ $x$ is identical to $y$ iff: anything that overlaps $x$ also overlaps $y$, and *vice versa*
 
 Further, Goodman defines the binary mereological notions of product and sum, and what we called the “complement individual” above (Goodman here chooses the phrase “negate of an individual” for it):
 

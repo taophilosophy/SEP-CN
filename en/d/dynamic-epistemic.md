@@ -117,7 +117,7 @@ Examples of PAL-friendly theories include the common “logic of belief” (mult
 
 * Axiom schemes and rules for the PAL-friendly theory ${\mathsf{L}}$
 * Reduction axioms (all in the language ${({\mathsf{L}}\text{+PAL})}$):
-* $ [F!]p \leftrightarrow (F\to p) $ for letters $p\in{\mathcal P}$ “After a false announcement, every letter holds—a contradiction. After a true announcement, letters retain their truth values.”
+* $[F!]p \leftrightarrow (F\to p)$ for letters $p\in{\mathcal P}$ “After a false announcement, every letter holds—a contradiction. After a true announcement, letters retain their truth values.”
 * $[F!](G\land H)\leftrightarrow([F!]G\land[F!]H)$ “A conjunction is true after an announcement iff each conjunct is.”
 * $[F]\lnot G\leftrightarrow(F\to\lnot[F!]G)$ “*G* is false after an announcement iff the announcement, whenever truthful, does not make *G* true.”
 * $[F!][a]G \leftrightarrow (F\to[a][F!]G)$ “*a* knows *G* after an announcement iff the announcement, whenever truthful, is known by *a* to make *G* true.”

@@ -1514,7 +1514,7 @@
     "path": "zh/a/artificial-intelligence.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 268（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 267（偏差超 10%）"
    },
    {
     "path": "zh/a/artificial-intelligence.neural-nets.md",
@@ -3620,7 +3620,7 @@
     "path": "zh/c/compositionality.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 135（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 133（偏差超 10%）"
    },
    {
     "path": "zh/c/computability.md",
@@ -3650,7 +3650,7 @@
     "path": "zh/c/computational-complexity.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 2117（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 2116（偏差超 10%）"
    },
    {
     "path": "zh/c/computational-linguistics.md",
@@ -3860,7 +3860,7 @@
     "path": "zh/c/connectives-logic.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 1989（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 1987（偏差超 10%）"
    },
    {
     "path": "zh/c/conscience-medieval.md",
@@ -4556,7 +4556,7 @@
     "path": "zh/c/curry-paradox.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 369（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 368（偏差超 10%）"
    },
    {
     "path": "zh/c/cusanus.md",
@@ -6206,7 +6206,7 @@
     "path": "zh/e/epistemology-bayesian.supplement.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 130（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 131（偏差超 10%）"
    },
    {
     "path": "zh/e/epistemology-evolutionary.md",
@@ -6446,7 +6446,7 @@
     "path": "zh/e/ergodic-hierarchy.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 474（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 473（偏差超 10%）"
    },
    {
     "path": "zh/e/ernst-mach.md",
@@ -7652,7 +7652,7 @@
     "path": "zh/f/formal-belief.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 1041（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 1038（偏差超 10%）"
    },
    {
     "path": "zh/f/formal-epistemology.md",
@@ -7934,7 +7934,7 @@
     "path": "zh/f/frege-theorem.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 1058（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 1057（偏差超 10%）"
    },
    {
     "path": "zh/f/frege-theorem.proof1.md",
@@ -10232,7 +10232,7 @@
     "path": "zh/i/intrinsic-extrinsic.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 474（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 473（偏差超 10%）"
    },
    {
     "path": "zh/i/intrinsic-extrinsic.non-disjunctive.md",
@@ -10298,7 +10298,7 @@
     "path": "zh/i/intuitionism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 271（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 270（偏差超 10%）"
    },
    {
     "path": "zh/i/intuitionistic-logic-development.heyting-logic.md",
@@ -11156,7 +11156,7 @@
     "path": "zh/l/lambda-calculus.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 912（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 911（偏差超 10%）"
    },
    {
     "path": "zh/l/lambda-calculus.recursive-functions.md",
@@ -11972,7 +11972,7 @@
     "path": "zh/l/logic-belief-revision.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 793（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 792（偏差超 10%）"
    },
    {
     "path": "zh/l/logic-classical.md",
@@ -12224,7 +12224,7 @@
     "path": "zh/l/logic-higher-order.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 957（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 956（偏差超 10%）"
    },
    {
     "path": "zh/l/logic-hybrid.md",
@@ -12500,7 +12500,7 @@
     "path": "zh/l/logic-nonmonotonic.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 766（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 765（偏差超 10%）"
    },
    {
     "path": "zh/l/logic-nonmonotonic.suppl1.md",
@@ -16352,7 +16352,7 @@
     "path": "zh/p/pm-notation.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 738（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 721（偏差超 10%）"
    },
    {
     "path": "zh/p/poincare.md",
@@ -16502,7 +16502,7 @@
     "path": "zh/p/possibilism-actualism.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 1428（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 1426（偏差超 10%）"
    },
    {
     "path": "zh/p/possible-objects.md",
@@ -16694,7 +16694,7 @@
     "path": "zh/p/principia-mathematica.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 337（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 329（偏差超 10%）"
    },
    {
     "path": "zh/p/principle-beneficence.md",
@@ -16976,7 +16976,7 @@
     "path": "zh/p/proof-theory.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 939（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 938（偏差超 10%）"
    },
    {
     "path": "zh/p/prop-attitude-reports.md",
@@ -18068,7 +18068,7 @@
     "path": "zh/r/reasoning-automated.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 813（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 812（偏差超 10%）"
    },
    {
     "path": "zh/r/reasoning-defeasible.md",
@@ -18704,7 +18704,7 @@
     "path": "zh/r/royce.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 232（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 227（偏差超 10%）"
    },
    {
     "path": "zh/r/rule-following.md",
@@ -19520,7 +19520,7 @@
     "path": "zh/s/set-theory.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 627（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 626（偏差超 10%）"
    },
    {
     "path": "zh/s/settheory-alternative.md",
@@ -21560,7 +21560,7 @@
     "path": "zh/t/type-theory-church.md",
     "line": 0,
     "rule": "count-vs-source",
-    "detail": "公式数 zh 0 vs yuanwen 674（偏差超 10%）"
+    "detail": "公式数 zh 0 vs yuanwen 673（偏差超 10%）"
    },
    {
     "path": "zh/t/type-theory-intuitionistic.md",

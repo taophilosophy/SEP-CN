@@ -255,9 +255,9 @@ Ramsey proposes a notion of propositional functions in extension, so that:
 
 > Thus *φ* (Socrates) may be Queen Anne is dead, *φ*(Plato) may be Einstein is a great man; *φ* being simply an arbitrary association of propositions *φ* to individuals $x$. (Ramsey 1925 [1931: 52])[^ramsey-1925].
 
-A function such as Ramsey’s *φ* can be indefinable in general (what is the value of *φ* for Aristotle, or any other individual?). It seems as though we must rely on our intuitions about the infinity of indefinable functions, working backwards from our intuitions about the sets that are their extensions, as set theory relies on the existence of sets far beyond those that are definable in some arbitrary language. This is certainly suggested by Ramsey in his example of the function $ \phi $ above.
+A function such as Ramsey’s *φ* can be indefinable in general (what is the value of *φ* for Aristotle, or any other individual?). It seems as though we must rely on our intuitions about the infinity of indefinable functions, working backwards from our intuitions about the sets that are their extensions, as set theory relies on the existence of sets far beyond those that are definable in some arbitrary language. This is certainly suggested by Ramsey in his example of the function $\phi$ above.
 
-In his *Introduction to Mathematical Philosophy*, Russell expresses his qualms about the multiplicative axiom with his well-known example of the millionaire who has an $ \aleph_0 $ infinity of boots and of socks:
+In his *Introduction to Mathematical Philosophy*, Russell expresses his qualms about the multiplicative axiom with his well-known example of the millionaire who has an $\aleph_0$ infinity of boots and of socks:
 
 > The product of these classes will pair boots and socks. He says among boots, we can distinguish between right and left and therefore we can make a selection of one out of each pair, namely, we choose all the right boots or all the left boots; but with socks no such principle of selection suggests itself, and we cannot be sure, unless we assume the multiplicative axiom, that there is any class consisting of one sock out of each pair. Hence the problem. (Russell 1919: 126)[^russell-1919]
 
@@ -265,7 +265,7 @@ Those who accepted Ramsey’s broader notion of “function in extension”, wou
 
 Church seems to see Ramsey’s “propositional functions in extension” as in fact the position that was accepted in PM, despite Russell’s own later qualms:
 
-> Of course, there may be such things as indefinable classes, and if $\alpha $ is an indefinable class there is no definable propositional function which determines *α*. But this, as we understand it, is not denied by the authors of *Principia Mathematica.* (Church 2019: 49)[^church-2019]
+> Of course, there may be such things as indefinable classes, and if $\alpha$ is an indefinable class there is no definable propositional function which determines *α*. But this, as we understand it, is not denied by the authors of *Principia Mathematica.* (Church 2019: 49)[^church-2019]
 
 Thus, in this entry we follow Church’s realistic interpretation of propositional functions, allowing for a propositional function to have an arbitrary set as its extension, as well as to see hierarchy of functions as represented by the ramified theory of types.
 
@@ -290,7 +290,7 @@ The system of symbols for *r*-types and the assignment of *r*-types to variables
 The *order* of an entity is defined as follows:
 
 * the *order* of an individual (of *r*-type *ι*) is 0
-* the *order* of a function of *r*-type $ (\tau_1, \ldots, \tau_m ) / n $ is $n+N$ where *N* is the greatest of the orders of the arguments $\tau_1 \ldots, \tau_m$
+* the *order* of a function of *r*-type $(\tau_1, \ldots, \tau_m ) / n$ is $n+N$ where *N* is the greatest of the orders of the arguments $\tau_1 \ldots, \tau_m$
 
 There are no predicate or individual names in this language. There are, however complex terms for propositional functions, defined together with formulas (with the usual notion of bound and free variables):
 
@@ -299,8 +299,8 @@ Let the expressions $\phi_{\tau}$ be variables ranging over propositional functi
 We then can define the *well formed formulas* (wffs) and *terms* of quantificational logic as follows:
 
 * Variables (for individuals and propositional functions) are terms.
-* If $\phi_{\tau}^{n}$ is an *n*-place propositional function variable of *r*-type $(\tau_1 \ldots, \tau_n) /k$ and $x_{i} $ for $ ( 0 \leq i \leq n ) $ are terms of of *r*-types $\tau_1 \ldots, \tau_n$, respectively, then $\phi (x_1, \ldots x_n)$ is a *wff*. (The variables $x_n$ are called “argument” variables. They will include *individual variables* of *r*-type *ι*, but also variables of higher types. The variable *φ* can occur as a predicate in $\phi(x)$ and as an argument in $\Psi (\phi)$, and cannot be of type *ι* to occur in a *wff*.)
-* If *x* is a variable of type $ \tau $ and *A* is a *wff* then $\lambda x A$ is a *term* of *r*-type $(\tau)/n$ (where *n* is one more than the highest order of any bound variable in *A* and at least as high as the order of any free variable in *A*).
+* If $\phi_{\tau}^{n}$ is an *n*-place propositional function variable of *r*-type $(\tau_1 \ldots, \tau_n) /k$ and $x_{i}$ for $( 0 \leq i \leq n )$ are terms of of *r*-types $\tau_1 \ldots, \tau_n$, respectively, then $\phi (x_1, \ldots x_n)$ is a *wff*. (The variables $x_n$ are called “argument” variables. They will include *individual variables* of *r*-type *ι*, but also variables of higher types. The variable *φ* can occur as a predicate in $\phi(x)$ and as an argument in $\Psi (\phi)$, and cannot be of type *ι* to occur in a *wff*.)
+* If *x* is a variable of type $\tau$ and *A* is a *wff* then $\lambda x A$ is a *term* of *r*-type $(\tau)/n$ (where *n* is one more than the highest order of any bound variable in *A* and at least as high as the order of any free variable in *A*).
 * If *x* is an individual variable of type *τ* and *A* is a wff in which *x* occurs $free$ then $\forall x A$ and $\exists x A$ are wffs.
 * If *A* and *B* are wffs, then so are ${\mathord{\sim}} A$, $A \mathbin{\&} B$, $A \lor B$, $A \supset B$, and $A \equiv B$. The conventional precedence ordering of connectives will allow for fewer punctuation signs to indicate scope of connectives, thus $A \lor B \supset C$ is read as $( A \lor B) \supset C$
 
@@ -400,7 +400,7 @@ $$ \tag*{∗14·01} \psi ( \imath x \phi (x) ) \mathrel{=_{\textit{df}}} \exists
 
 The use of the expression $\mathrel{=_{\textit{df}}}$, which makes it appear that both flanking expressions are terms, disguises the fact that in this case of a “contextual definition” what occurs on each side are formulas, the right hand side replacing the left hand side, thus “eliminating” the definite description.
 
-To distinguish the two readings of the expression “The present King of France is not bald”, according to the “scope” of the description (with respect to negation), PM uses a “scope indicator” $ [ \imath x \phi ( x )]$ before the formula from which the description is to be eliminated by the definition above. Symbolize “The present King of France” as $\imath x K(x)$ and “*x* is bald” as $ B(x)$, and the two readings will be symbolized as:
+To distinguish the two readings of the expression “The present King of France is not bald”, according to the “scope” of the description (with respect to negation), PM uses a “scope indicator” $[ \imath x \phi ( x )]$ before the formula from which the description is to be eliminated by the definition above. Symbolize “The present King of France” as $\imath x K(x)$ and “*x* is bald” as $B(x)$, and the two readings will be symbolized as:
 
 $$ [\imath x K(x)] {\mathord{\sim}} B(\imath x K(x)), $$
 
@@ -486,7 +486,7 @@ In effect the class variables can be seen as propositional function variables, r
 The *order* of an entity in the system of *s*-types is defined as follows:
 
 * the *order* of an individual (of *s*-type *ι*) is 0
-* the *order* of a function of *s*-type $ ( \tau_1 \ldots, \tau_m )$ is $n+1$ where *n* is the greatest of the order of the arguments $\tau_1 \ldots, \tau_m$
+* the *order* of a function of *s*-type $( \tau_1 \ldots, \tau_m )$ is $n+1$ where *n* is the greatest of the order of the arguments $\tau_1 \ldots, \tau_m$
 
 Church’s notion of “order” is not quite the one that is familiar from standard logic texts, in which “first-order logic” uses only bound individual variables, and “second-order logic” uses both bound individual variables and bound variables ranging over properties of individuals. In Church's system of s-types, *first*-order logic has bound variables of *s*-type 0, whereas *second*-order logic also includes bound variables of *s*-type 1. Thus, the familiar notion of ‘order’ in logic texts employs one number higher than the highest order of any of the bindable variables in the *s*-type system.
 
@@ -560,7 +560,7 @@ then one can introduce a new function symbol $f_R$, such that
 
 $$\forall x \forall y (x\mathord{R} y \equiv f_R(x) = y).$$
 
-Similarly for an $n+1$ -place relation for each $x_1$, …, $x_n$ there is a unique *y* such that $R(x_1, \ldots, x_n, y)$, then one can introduce an *n*-place function *g* mapping $x_1, \ldots, x_n$ onto *y*. In PM the expressions for mathematical functions are definite descriptions, referring to the last argument of a relation as the “value” of the function described by that relation. We will use the expression $f_R$ to refer to the functional term referring to the function derived from a relation *R*. PM uses the explicit definite description “the *R* of *y*” (written $ R`y $ ) where we would use the functional expression $f_R$. The definition of a *monadic functional term* then is:
+Similarly for an $n+1$ -place relation for each $x_1$, …, $x_n$ there is a unique *y* such that $R(x_1, \ldots, x_n, y)$, then one can introduce an *n*-place function *g* mapping $x_1, \ldots, x_n$ onto *y*. In PM the expressions for mathematical functions are definite descriptions, referring to the last argument of a relation as the “value” of the function described by that relation. We will use the expression $f_R$ to refer to the functional term referring to the function derived from a relation *R*. PM uses the explicit definite description “the *R* of *y*” (written $R`y$ ) where we would use the functional expression $f_R$. The definition of a *monadic functional term* then is:
 
 $$ \tag*{∗30·01} f_Ry \mathrel{=_{\textit{df}}} (\imath x)(x \mathord{R} y) $$
 
@@ -680,7 +680,7 @@ The multiplicative axiom, or “axiom” of choice, is not an axiom of PM, what 
 
 $${}\ \begin{aligned}&\textrm{Multiplicative}\\ &\textrm{Axiom} \end{aligned} \mathrel{=_{\textit{df}}} \forall \alpha \left\{ \begin{split} &\forall \beta (\beta \in \alpha \supset \beta \neq \emptyset ) \mathbin{\&} {}\\ &\;\;\forall \beta \forall \delta \left [ \left( \begin{split} \beta & \in \alpha \mathbin{\&} {}\\ \delta & \in \alpha \mathbin{\&} {}\\ \beta & \neq \delta \end{split} \right) \supset (\beta \cap \delta = \emptyset) \right] \supset \\ &\;\;\;\; \exists \beta \forall \delta \exists \gamma \left[ \begin{split} & \delta \in \alpha \supset \\ & \delta \cap {} \beta = \{\gamma\} \end{split} \right] \end{split} \right\} \tag*{∗88·03} $$
 
-If *α* is a class of mutually exclusive, non-empty, classes, then there is a (“choice”) set *β* such that the intersection of *β* with each member of $ \delta $ of *α* is a unique (chosen) member of $\delta $.
+If *α* is a class of mutually exclusive, non-empty, classes, then there is a (“choice”) set *β* such that the intersection of *β* with each member of $\delta$ of *α* is a unique (chosen) member of $\delta$.
 
 ##### $\mathrm{R}^{\ast}$ The Ancestral Relation
 
@@ -740,7 +740,7 @@ The class of all classes equinumerous with the empty set is just the singleton c
 
 $$ \tag*{∗110·01} \alpha + \beta \mathrel{=_{\textit{df}}} [\{ \beta \cap \emptyset \} \times \{\alpha \}] \cup [ \{ \alpha \times \{ \beta \} ] $$
 
-(If $ \alpha, \beta \neq \emptyset $ , otherwise $ \alpha + \emptyset = \alpha, \emptyset + \beta = \beta $ ). This qualification is hidden in PM by the use of expressions for functional relations that are sometimes undefined. The *arithmetic sum* of *α* and *β* is the union of *α* and *β* after they are made disjoint by summing the pairing the elements of *β* with elements of $\{ \alpha \}$ and the elements of *α* with the elements of $\{ \beta \}$. (The *Cartesian product* of $ \gamma $ and $ \delta $, $ \gamma \times \delta $, is $ \{ \langle x, y \rangle | x \in \gamma \; \mathbin{\&} \; y \in \delta \} $). The classes *α* and *β* are intersected with the empty class, $\emptyset$, to adjust the type of the elements of the sum. It is more recognizable to contemporary set theory by the equivalent definition (subject to the same exception when :
+(If $\alpha, \beta \neq \emptyset$ , otherwise $\alpha + \emptyset = \alpha, \emptyset + \beta = \beta$ ). This qualification is hidden in PM by the use of expressions for functional relations that are sometimes undefined. The *arithmetic sum* of *α* and *β* is the union of *α* and *β* after they are made disjoint by summing the pairing the elements of *β* with elements of $\{ \alpha \}$ and the elements of *α* with the elements of $\{ \beta \}$. (The *Cartesian product* of $\gamma$ and $\delta$, $\gamma \times \delta$, is $\{ \langle x, y \rangle | x \in \gamma \; \mathbin{\&} \; y \in \delta \}$). The classes *α* and *β* are intersected with the empty class, $\emptyset$, to adjust the type of the elements of the sum. It is more recognizable to contemporary set theory by the equivalent definition (subject to the same exception when :
 
 $$\alpha + \beta \mathrel{=_{\textit{df}}} \{ \langle \emptyset, x \rangle | x \in \alpha \} \cup \{ \langle y, \emptyset \rangle | y \in \beta \} $$
 
@@ -801,7 +801,7 @@ Whitehead and Russell do carry out the step of the logicist program of deriving 
 1. 0 is not the successor of any number. $$ \tag*{∗120·124} n +_{c} 1 \neq 0 $$
 1. Any property *φ* which belongs to 0, and belongs to the successor of *m* provided that it belongs to *m*, belongs to all natural numbers *n*. $$ \tag*{∗120·13} \forall n \{ [ n \in \mathrm{N} \; \mathbin{\&} \; \forall m( \phi m \supset \phi (m +_c 1)) \; \mathbin{\&} \; \phi \: 0] \supset \phi n \} $$
 
-In contemporary set theory the notion of the successor of a number is defined directly for the ordinals as $s(x) = x \cup \{x \} $ rather than by adding 1, and addition is defined using the familiar recursive definition:
+In contemporary set theory the notion of the successor of a number is defined directly for the ordinals as $s(x) = x \cup \{x \}$ rather than by adding 1, and addition is defined using the familiar recursive definition:
 
 $$ \begin{align} x + 0 & = x\\ x + s(y) & = s (x + y) \end{align} $$
 
@@ -839,13 +839,13 @@ As use of the axiom of choice is explicitly indicated, and many results do not u
 
 ### 5.3 Part IV: Relation Arithmetic
 
-*Relation arithmetic* is the study of the generalization of cardinal and ordinal numbers to classes of similar classes where similarity is based on an arbitrary relation. A relation *P* is similar to a relation *Q* if there is a one-to-one relation *S* (a *correlator*) relating the domain of *P* to the domain of *Q* so that if $x\mathord{P} y$ for some *x* and *y* then if $x\mathord{S} w$ and $w\mathord{Q} z$ then $z \mathord{\breve{S}} y$. The mapping *S* is an isomorphism between the relations *P* and *Q*. A *relation number* will then be a class of relations that are similar to each other. Relation arithmetic then generalizes the notions of cardinal arithmetic, such as sum and product, to arbitrary relation numbers. Russell himself expressed regret that the material in Part IV of PM was not more carefully studied by his contemporaries (Russell 1959: 86)[^russell-1959]. If a series $ \mathord{P} $ is well-ordered, then the class of relations ordinally similar to $ \mathord{P} $ will be an ordinal number. The sums of ordinal numbers are studied in Tarski 1956, but there has been little interest in the more general notion of relation arithmetic presented in these sections of PM. See Solomon 1989.
+*Relation arithmetic* is the study of the generalization of cardinal and ordinal numbers to classes of similar classes where similarity is based on an arbitrary relation. A relation *P* is similar to a relation *Q* if there is a one-to-one relation *S* (a *correlator*) relating the domain of *P* to the domain of *Q* so that if $x\mathord{P} y$ for some *x* and *y* then if $x\mathord{S} w$ and $w\mathord{Q} z$ then $z \mathord{\breve{S}} y$. The mapping *S* is an isomorphism between the relations *P* and *Q*. A *relation number* will then be a class of relations that are similar to each other. Relation arithmetic then generalizes the notions of cardinal arithmetic, such as sum and product, to arbitrary relation numbers. Russell himself expressed regret that the material in Part IV of PM was not more carefully studied by his contemporaries (Russell 1959: 86)[^russell-1959]. If a series $\mathord{P}$ is well-ordered, then the class of relations ordinally similar to $\mathord{P}$ will be an ordinal number. The sums of ordinal numbers are studied in Tarski 1956, but there has been little interest in the more general notion of relation arithmetic presented in these sections of PM. See Solomon 1989.
 
 #### Ordinal Similarity
 
 * ∗151·01*P* and *Q* are *similar ordinally* $$ \mathrel{=_{\textit{df}}} \exists S [S: \textit{Domain} \; P \stackrel{1-1}{\longrightarrow} \textit{Domain} \; Q \mathbin{\&} P = S \circ Q \circ {\mathord{\breve{S}}} ] $$
 
-*P* and *Q* are *similar ordinally*, written $P \mathbin{\textit{smor}} Q$, just in case there is a one-to-one mapping $ \mathord{S} $ of the domain of *P* into the domain of *Q* such if $x\mathord{P} y$, $x \mathord{S} z$, and $ z \mathord{Q} w $ then $w \mathord{\breve{S}} y$.
+*P* and *Q* are *similar ordinally*, written $P \mathbin{\textit{smor}} Q$, just in case there is a one-to-one mapping $\mathord{S}$ of the domain of *P* into the domain of *Q* such if $x\mathord{P} y$, $x \mathord{S} z$, and $z \mathord{Q} w$ then $w \mathord{\breve{S}} y$.
 
 The *sum* of series *P* and *Q*, $P \oplus Q$, is defined as:
 
@@ -859,11 +859,11 @@ The *product* of series *P* and *Q*, $Q \otimes P$, relates pairs of members of 
 
 As it is put in the headnote to ∗166:
 
-> The product $ \mathord{Q} \otimes P $ is … a relation which has for its field all the couples that can be formed by choosing a the referent in $C ‘ P $ and the relatum in $C ‘ Q $. These couples are arranged by $ \mathord{Q} \otimes \mathord{P} $ on the following principle: If the relatum of the one couple has the relation $ \mathord{Q} $ to the relatum of the other, we put the one before the other, and if the relata of the two couples are equal while the referent of the one has the relation $ \mathord{P} $ to the referent of the other, we put the one before the other.
+> The product $\mathord{Q} \otimes P$ is … a relation which has for its field all the couples that can be formed by choosing a the referent in $C ‘ P$ and the relatum in $C ‘ Q$. These couples are arranged by $\mathord{Q} \otimes \mathord{P}$ on the following principle: If the relatum of the one couple has the relation $\mathord{Q}$ to the relatum of the other, we put the one before the other, and if the relata of the two couples are equal while the referent of the one has the relation $\mathord{P}$ to the referent of the other, we put the one before the other.
 
 $$\begin{align} \tag*{∗166·112} &\ \langle x, z \rangle Q \otimes P \langle y, w \rangle {}\\ &\quad\equiv [ ( x,y \in Field \; P \; \mathbin{\&} \; z,w \in Field \; Q ) \; \mathbin{\&} \; zQw ] \lor ( z = w \; \mathbin{\&} \; xPy ) \end{align}$$
 
-(Notice that while the $ sum $ of two binary relations is a binary relation, their $ product $ is a relation between pairs. This is the generalization from classes to relations of the fact that the cardinality of the relative product of two classes is the cardinality of the class of ordered pairs of elements taken one from each.) It is possible to prove results that show the differences between products and sums of relations and of numbers. The product of relations is associative:
+(Notice that while the $sum$ of two binary relations is a binary relation, their $product$ is a relation between pairs. This is the generalization from classes to relations of the fact that the cardinality of the relative product of two classes is the cardinality of the class of ordered pairs of elements taken one from each.) It is possible to prove results that show the differences between products and sums of relations and of numbers. The product of relations is associative:
 
 $$ \tag*{∗166·42} (P \otimes Q) \otimes R \text{ is ordinally similar to } P \otimes (Q \otimes R) $$
 
@@ -879,7 +879,7 @@ For the purposes of defining rational and real numbers as relations between rela
 
 > … *α* is said to precede *β* … if we consider the two classes $\alpha - \beta$ and $\beta - \alpha$, there are members of $\alpha - \beta$ which are not preceded by any members of $\beta - \alpha$. (Vol. II, 1912: 411 and 1927: 399)
 
-* ∗170·01 $\alpha $ precedes $ \beta $ in the relation $P $ $$ \alpha P_{lc}\beta \equiv \exists x \{ x \in ( \alpha - \beta) \mathbin{\&} {\mathord{\sim}} [ \exists y (y \in \beta - \alpha \mathbin{\&} y\mathord{P} x)] \} $$
+* ∗170·01 $\alpha$ precedes $\beta$ in the relation $P$ $$ \alpha P_{lc}\beta \equiv \exists x \{ x \in ( \alpha - \beta) \mathbin{\&} {\mathord{\sim}} [ \exists y (y \in \beta - \alpha \mathbin{\&} y\mathord{P} x)] \} $$
 
 The notions of the sum and product of relation numbers are defined as the relation numbers of the sum and product of the relations, with adjustments made so that the types of the relations are uniform, and the numbers contain disjoint relations, as was seen in the definition of sum for cardinal numbers in ∗110 above. If *x* and *y* are relation numbers, their sum is $x \dot{+} y$ and the product is $x \dot{\times} y$.
 
@@ -903,7 +903,7 @@ A *series* (*linear ordering*) is defined as a relation that is *irreflexive* $\
 
 > We call a relation “Dedekindian” when it is such that every class [bounded from above] has either a maximum or a sequent with respect to it. (PM Vol. II, “Summary of ∗214”, 1912: 684 or 1927: 659)
 
-In other words, the relation $R$ such as $ < $ is *Dedekindian* when every class $\alpha $ has either a maximum or a sequent with respect to $ R $. This is the standard definition by which every segment with an upper bound has a least upper bound. That least upper bound will either be the maximum of the set or the least individual greater than all members of the set.
+In other words, the relation $R$ such as $<$ is *Dedekindian* when every class $\alpha$ has either a maximum or a sequent with respect to $R$. This is the standard definition by which every segment with an upper bound has a least upper bound. That least upper bound will either be the maximum of the set or the least individual greater than all members of the set.
 
 ## 6. Volume III
 

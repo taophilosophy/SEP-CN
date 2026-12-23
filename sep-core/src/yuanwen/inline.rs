@@ -997,9 +997,30 @@ fn greek_of(name: &str) -> Option<char> {
 /// 宏展开后的数学空白归一：只把空白串折成一个空格，**不 trim**。
 /// 初次转换时宏模板自带空格与源空格叠加会产出双空格；不在展开后折一次，
 /// 往返时已展开文本首次经过折叠即变单空格（B3.1 logic-manyvalued 等 7 件）。
-/// 不能 trim：全库 354 件数学体以单空格开头（`\( \begin…`）。
+/// 不能在折叠层 trim：展示公式以单空格开头（`\( \begin…`）；行内 `$…$` 的边界空白
+/// 在发射点由 [`trim_math_boundary_ws`] 单独裁掉（CommonMark/Pandoc 行内数学语法要求）。
 fn fold_math_ws(s: &str) -> String {
     WS_RE.replace_all(s, " ").to_string()
+}
+
+/// 行内 `$…$` 数学体边界空白归一：裁掉首尾 ASCII 空白，但保留 TeX 控制空格 `\ ` 的尾随空格。
+/// 若把 `\ ` 的空格裁掉会留下尾随反斜杠，把闭合 `$` 转义成 `\$`（判例
+/// computational-complexity 的 `\(\sc{TSP}) \ \)`、logic-dynamic 的 `\leftrightarrow\ `）。
+/// 表格路径的数学体可能带换行，故按 ASCII 空白裁（表格消毒随后会把换行压成空格）。
+pub(crate) fn trim_math_boundary_ws(body: &str) -> &str {
+    let bytes = body.as_bytes();
+    let mut start = 0usize;
+    while start < bytes.len() && bytes[start].is_ascii_whitespace() {
+        start += 1;
+    }
+    let mut end = bytes.len();
+    while end > start && bytes[end - 1].is_ascii_whitespace() {
+        end -= 1;
+    }
+    if end > start && bytes[end - 1] == b'\\' && end < bytes.len() {
+        end += 1;
+    }
+    &body[start..end]
 }
 
 fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
@@ -1027,7 +1048,9 @@ fn restore_math_value(val: &str, idx: usize, s: &str) -> String {
                 return format!("*{ch}*");
             }
         }
-        return format!("${body}$");
+        // 行内 `$…$` 首尾空白无语义：裁掉以免 `$ …$` 在 Markdown 数学语法与站点
+        // wrap_math 中被误判（上游 `\( \Box \)`／`\( {\bf B}p,\)` 判例）。
+        return format!("${}$", trim_math_boundary_ws(&body));
     }
     if v.starts_with("\\[") && v.ends_with("\\]") {
         return format!(
@@ -1382,6 +1405,18 @@ mod tests {
         let out = inline_to_md(r"\(\beta &lt; \alpha\)", None);
         assert!(!out.contains("&lt;"), "{out}");
         assert!(out.contains("$\\beta < \\alpha$"), "{out}");
+    }
+
+    #[test]
+    fn inline_math_trims_boundary_whitespace() {
+        // 上游 `\( \Box \)`／`\( {\bf B}p,\)` 渲染后不得带 `$ ` 前导空格。
+        assert_eq!(inline_to_md(r"\( \Box \)", None), r"$\Box$");
+        assert_eq!(inline_to_md(r"\( {\bf B}p,\)", None), r"${\bf B}p,$");
+        assert_eq!(inline_to_md(r"\( \phi \)", None), r"$\phi$");
+        // 尾随 `\ ` 是 TeX 控制空格，必须保留，否则反斜杠会转义闭合 `$`。
+        assert_eq!(inline_to_md(r"\( \sc{TSP} \ \)", None), r"$\sc{TSP} \ $");
+        // 展示公式保持原有空白口径，不在此处改写。
+        assert_eq!(inline_to_md(r"\[ x \]", None), "$$ x $$");
     }
 
     #[test]

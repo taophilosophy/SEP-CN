@@ -302,7 +302,7 @@ A structure $\mathfrak{A}$ is *second-order characterizable* if there is a secon
 
 Are *all* structures second-order characterizable? There are only countably many second-order sentences, hence only countably many (up to isomorphism) second-order characterizable structures. Therefore there are lots of structures of every infinite cardinality which are not second-order characterizable. However, it is not easy to give examples. One example is $(\kappa,<)$, where *κ* is the first measurable cardinal ($>\omega$). See §7.2 for an explanation. Another example is $(\mathbb{N},<,A)$, where *A* is the set of Gödel numbers of valid second-order sentences in the vocabulary of one binary relation. For an explanation, see §7.2. One may ask whether there is an example which arises from mathematical practice outside of mathematical logic. What about $(\mathbb{R},+,\times,<,A)$, where *A* is a Hamel basis (a basis for the vector space where the reals are the vectors, rationals are the scalars and vector addition is the usual addition of reals)? It is consistent, relative to the consistency of ZF that no such structure $(\mathbb{R},+,\times,<,A)$ is second-order characterizable (Hyttinen, Kangas, & Väänänen 2013)[^hyttinen-2013].
 
-A special property of second-order characterizable structures is that their reducts are also second-order characterizable, because we can use existential second-order quantifiers to “guess” the missing relations and functions. Therefore it is interesting to find characterizable structures that have as many (but only finitely many) relations and functions as possible. We can endow $\mathbb{N}$ with any finite number of recursive functions $f_1,\ldots, f_n $ and relations $R_1,\ldots, R_m$ obtaining the structure $(\mathbb{N},f_1,\ldots, f_n,R_1,\ldots, R_m)$ and this is second-order characterizable. We can endow $\mathbb{R}$ with any familiar analytic functions such as trigonometric functions or any other functions given by a convergent power series the coefficients of which are given by a recursive function, and the result is second-order characterizable.
+A special property of second-order characterizable structures is that their reducts are also second-order characterizable, because we can use existential second-order quantifiers to “guess” the missing relations and functions. Therefore it is interesting to find characterizable structures that have as many (but only finitely many) relations and functions as possible. We can endow $\mathbb{N}$ with any finite number of recursive functions $f_1,\ldots, f_n$ and relations $R_1,\ldots, R_m$ obtaining the structure $(\mathbb{N},f_1,\ldots, f_n,R_1,\ldots, R_m)$ and this is second-order characterizable. We can endow $\mathbb{R}$ with any familiar analytic functions such as trigonometric functions or any other functions given by a convergent power series the coefficients of which are given by a recursive function, and the result is second-order characterizable.
 
 It is easy to see that the second-order theory of a second-order characterizable structure $\mathfrak{A}$ is Turing-reducible to the second-order theory of any bigger second-order characterizable structure $\mathfrak{B}$, as for all second-order *φ*:
 
@@ -462,7 +462,7 @@ If *φ* is a second-order sentence we define
 
 $$\tag{11}\label{henkin} \textit{Mod}_H(\phi)=\{(\mathfrak{M},\mathcal{G}) : (\mathfrak{M},\mathcal{G})\models\phi\} $$
 
-Obviously, $\textrm{Mod}(\phi)\subseteq \textit{Mod}_H(\phi)$. If *φ* characterizes $\mathfrak{M}$ up to isomorphism, then $\mathfrak{M}\in \textrm{Mod}(\phi) $. In all non-trivial cases[^note-16] $\textit{Mod}_H(\phi)\ne \{\mathfrak{M}\}$. For $\mathfrak{M}\in\textrm{Mod}(\phi)$ we can think of $(\mathfrak{M},\mathcal{G})\in\textit{Mod}_H(\phi)$ as “approximations” of $\mathfrak{M}$. One of the approximations is the “real” $\mathfrak{M}$, i.e. $(\mathfrak{M},\mathcal{G}^*)$, but by means of deductions in second-order logic we cannot tell which. Because of the inherent weakness of formal systems, going back to Skolem and Gödel, infinite structures are shrouded by Henkin models and cannot be gotten perfectly into focus by deductive means.
+Obviously, $\textrm{Mod}(\phi)\subseteq \textit{Mod}_H(\phi)$. If *φ* characterizes $\mathfrak{M}$ up to isomorphism, then $\mathfrak{M}\in \textrm{Mod}(\phi)$. In all non-trivial cases[^note-16] $\textit{Mod}_H(\phi)\ne \{\mathfrak{M}\}$. For $\mathfrak{M}\in\textrm{Mod}(\phi)$ we can think of $(\mathfrak{M},\mathcal{G})\in\textit{Mod}_H(\phi)$ as “approximations” of $\mathfrak{M}$. One of the approximations is the “real” $\mathfrak{M}$, i.e. $(\mathfrak{M},\mathcal{G}^*)$, but by means of deductions in second-order logic we cannot tell which. Because of the inherent weakness of formal systems, going back to Skolem and Gödel, infinite structures are shrouded by Henkin models and cannot be gotten perfectly into focus by deductive means.
 
 The *Fraenkel-Mostowski method* is a construction of Henkin models which was first used in set theory to obtain models where Axiom of Choice fails, and later used in second-order logic to obtain similar models before the method of forcing emerged. The method goes as follows: Suppose $\mathfrak{A}$ is a structure and *H* is a group of automorphisms of $\mathfrak{A}$. A subset *B* of $A^n$ is called *symmetric* if there is a finite set $E\subseteq A$, called a *support* of *B*, such that for all $\pi\in H$ which fix *E* pointwise[^note-17],
 
@@ -566,7 +566,7 @@ Here are some other generalized quantifiers that are clearly second-order defina
 
 $$ \begin{align} Q_0x\,\phi(x,z_1,\ldots,z_n)& \iff\exists X( |X|\ge\aleph_0 \land \forall x\in X\phi(x,z_1,\ldots,z_n) )\\ Q_1x\,\phi(x,z_1,\ldots,z_n)&\iff\exists X( |X|\ge\aleph_1 \land{} \forall x\in X\phi(x,z_1,\ldots,z_n) )\\ Q^{MM}_1xy\,\phi(x,y,z_1,\ldots,z_n)&\iff\exists X( |X|\ge\aleph_1 \land{} \forall x,y\in X\phi(x,y,z_1,\ldots,z_n) )\\ Q^{cof}_\omega xy\,\phi(x,y,z_1,\ldots,z_n)&\iff \{(x,y):\phi(x,y,z_1,\ldots,z_n)\} \\ & \qquad\qquad\text{ is a linear order of cofinality } \omega \end{align} $$
 
-In *weak second-order logic* we have no function variables and the relation variables range over finite relations only. The resulting logic is in many ways similar to the extension of first order logic by the generalized quantifier $Q_0$. Another way to limit the power of second-order logic is the following: Suppose *ψ* is a first order formula with an *n*-ary relation variable *X* and no non-logical symbols. For infinite *A*, we define $\mathfrak{A}\models_s Q_{\psi}X\phi$ if and only if there is a relation $P\subseteq M^n$ such that $\mathfrak{A}\models_{s(P/X)}\phi\land\psi$. The quantifier $Q_{\psi}$ allows second-order quantification over relations that satisfies *ψ*. If *ψ* is $\forall x(x=x)$ we obtain the usual second-order quantifier which we denote $Q_{II}$. If moreover $ n=1$ we obtain the monadic second-order quantifier which we denote $Q_{mon}$. If $n=1$ and *ψ* says that *X* is a singleton, we obtain the usual first order quantifier which we now denote $Q_I$. Finally, if *ψ* says *X* is the graph of a permutation of the model, we denote this quantifier by $Q_{1-1}$. Rather surprisingly, it turns out that with the right concept of interpretability the quantifiers $Q_I,Q_{mon},Q_{1-1}$ and $Q_{II}$ are, up to biinterpretability, the *only* second-order quantifiers of the form $Q_{\psi}$ (Shelah 1973)[^shelah-1973].
+In *weak second-order logic* we have no function variables and the relation variables range over finite relations only. The resulting logic is in many ways similar to the extension of first order logic by the generalized quantifier $Q_0$. Another way to limit the power of second-order logic is the following: Suppose *ψ* is a first order formula with an *n*-ary relation variable *X* and no non-logical symbols. For infinite *A*, we define $\mathfrak{A}\models_s Q_{\psi}X\phi$ if and only if there is a relation $P\subseteq M^n$ such that $\mathfrak{A}\models_{s(P/X)}\phi\land\psi$. The quantifier $Q_{\psi}$ allows second-order quantification over relations that satisfies *ψ*. If *ψ* is $\forall x(x=x)$ we obtain the usual second-order quantifier which we denote $Q_{II}$. If moreover $n=1$ we obtain the monadic second-order quantifier which we denote $Q_{mon}$. If $n=1$ and *ψ* says that *X* is a singleton, we obtain the usual first order quantifier which we now denote $Q_I$. Finally, if *ψ* says *X* is the graph of a permutation of the model, we denote this quantifier by $Q_{1-1}$. Rather surprisingly, it turns out that with the right concept of interpretability the quantifiers $Q_I,Q_{mon},Q_{1-1}$ and $Q_{II}$ are, up to biinterpretability, the *only* second-order quantifiers of the form $Q_{\psi}$ (Shelah 1973)[^shelah-1973].
 
 ## 12. Higher Order Logic vis-à-vis Type Theory
 
@@ -722,19 +722,19 @@ $$ \begin{align} &\exists v_1(v_1=c_n), \\ &\forall w^n_m\forall w^n_k(\forall v
 
 for $n,m,k\in\mathbb{N}$. We define a translation $\phi\mapsto\phi^*$ from second-order logic to many-sorted logic as follows:
 
-* $x_n^*$ is $ v_n$, $c^*_n=c_n$,
-* $F^n_m(t_1,\ldots, t_n)^*$ is $ A^{\text{fu}}_n(t^*_1,\ldots, t^*_n,u^n_m)$,
-* $X^n_m(t_1,\ldots, t_n)^*$ is $ A^{\text{re}}_n(t^*_1,\ldots, t^*_n,w^n_m)$,
-* $(t_1=t_2)^*$ is $ t^*_1=t^*_2$,
-* $R(t_1,\ldots, t_n)^*$ is $ R(t^*_1,\ldots, t^*_n)$,
-* $(\neg\phi)^*$ is $ \neg\phi^*$,
-* $(\phi\land\psi)^*$ is $ \phi^*\land\psi^*$,
+* $x_n^*$ is $v_n$, $c^*_n=c_n$,
+* $F^n_m(t_1,\ldots, t_n)^*$ is $A^{\text{fu}}_n(t^*_1,\ldots, t^*_n,u^n_m)$,
+* $X^n_m(t_1,\ldots, t_n)^*$ is $A^{\text{re}}_n(t^*_1,\ldots, t^*_n,w^n_m)$,
+* $(t_1=t_2)^*$ is $t^*_1=t^*_2$,
+* $R(t_1,\ldots, t_n)^*$ is $R(t^*_1,\ldots, t^*_n)$,
+* $(\neg\phi)^*$ is $\neg\phi^*$,
+* $(\phi\land\psi)^*$ is $\phi^*\land\psi^*$,
 
 similarly for $(\phi\lor\psi)^*$, $(\phi\to\psi)^*$, and $(\phi\leftrightarrow\psi)^*$,
 
-* $(\exists x_n\,\phi)^*$ is $ \exists v_n\,\phi^*$,
-* $(\exists X^n_m\,\phi)^*$ is $ \exists w^n_m\,\phi^*$,
-* $(\exists F^n_m\,\phi)^*$ is $ \exists u^n_m\,\phi^*$,
+* $(\exists x_n\,\phi)^*$ is $\exists v_n\,\phi^*$,
+* $(\exists X^n_m\,\phi)^*$ is $\exists w^n_m\,\phi^*$,
+* $(\exists F^n_m\,\phi)^*$ is $\exists u^n_m\,\phi^*$,
 
 similarly for $(\forall x_n\,\phi)^*$, $(\forall X^n_m\,\phi)^*$, and $(\forall F^n_m\,\phi)^*$.
 
@@ -790,7 +790,7 @@ Thus there is $f:M\to M$ such that $f\restriction A$ demonstrates the isomorphis
 
 [^note-19]: The $\Delta$-extension of a logic $\mathcal{L}$ is the smallest extension of $\mathcal{L}$ to a logic $\mathcal{L'}$ in which every model class, i.e., class of models of a fixed vocabulary which is closed under isomorphisms, which is, and the complement of which is, a class of (possibly many-sorted) reducts of an $\mathcal{L}$-definable model class, i.e., a class of all models of a sentence of $\mathcal{L}$, is definable. Such an $\mathcal{L'}$ is denote $\Delta(\mathcal{L})$. It can be shown that the $\Delta$-operation preserves many properties of logics, see Makowsky, Shelah, and Stavi (1976).
 
-[^note-20]: The Löwenheim number of second-order logic is obviously $>2^\omega$, i.e., there is a sentence $\phi $ of second-order logic that has models but none of size $\le 2^\omega$. If the Löwenheim number of a sublogic of second-order logic is $<2^\omega$, then there cannot be any sentence of the sublogic equivalent to *φ*, and in this sense the sublogic is weaker than second-order logic.
+[^note-20]: The Löwenheim number of second-order logic is obviously $>2^\omega$, i.e., there is a sentence $\phi$ of second-order logic that has models but none of size $\le 2^\omega$. If the Löwenheim number of a sublogic of second-order logic is $<2^\omega$, then there cannot be any sentence of the sublogic equivalent to *φ*, and in this sense the sublogic is weaker than second-order logic.
 
 [^note-21]: This theorem states that every bounded sequence of real numbers contains a convergent subsequence.
 

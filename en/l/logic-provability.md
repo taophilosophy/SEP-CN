@@ -64,7 +64,7 @@ The main “modal” result about provability logic is the fixed point theorem, 
 
 $$ \mbox{GL} \vdash B \leftrightarrow A(B). $$
 
-This formula $B$ is called a *fixed point* of $A(p)$. Moreover, the fixed point is unique, or more accurately, if there is another formula $C$ such that $ \mbox{GL} \vdash C \leftrightarrow A(C)$, then we must have $ \mbox{GL} \vdash B \leftrightarrow C$. Most proofs in the literature give an algorithm by which one can compute the fixed point (see Smoryński 1985, Boolos 1993, Sambin and Valentini 1982, Lindström 2006)[^boolos-1993][^smoryński-1985][^sambin-1982][^lindström-2006][^sambin-1982-2][^lindström-2006-2]. A particularly short and clear proof, as well as a very efficient algorithm to compute fixed points, can be found in Reidhaar-Olson (1990)[^reidhaar-olson-1990].
+This formula $B$ is called a *fixed point* of $A(p)$. Moreover, the fixed point is unique, or more accurately, if there is another formula $C$ such that $\mbox{GL} \vdash C \leftrightarrow A(C)$, then we must have $\mbox{GL} \vdash B \leftrightarrow C$. Most proofs in the literature give an algorithm by which one can compute the fixed point (see Smoryński 1985, Boolos 1993, Sambin and Valentini 1982, Lindström 2006)[^boolos-1993][^smoryński-1985][^sambin-1982][^lindström-2006][^sambin-1982-2][^lindström-2006-2]. A particularly short and clear proof, as well as a very efficient algorithm to compute fixed points, can be found in Reidhaar-Olson (1990)[^reidhaar-olson-1990].
 
 For example, suppose that $A(p) = \neg \, \Box p$. Then the fixed point produced by such an algorithm is $\neg \, \Box\bot$, and indeed one can prove that
 
@@ -399,19 +399,19 @@ This 2024 version of the article on provability logic is dedicated to the memory
 
 ## Notes（原文脚注）
 
-[^note-1]: Below we will present a more detailed proof sketch of GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box B$, a simple but surprising theorem that was suggested to us by Nils Kurbis. Let us first gather some ingredients. Note that in the modal logic K, so certainly in GL, we have that for each formula $ C $, the two formulas $ C \rightarrow \bot$ and $\neg C$ are logically equivalent and may be replaced by each other. The same holds for the two formulas $\unicode{x2B26} C$ and $\neg\Box\neg C$. Moreover, by the Generalization Rule, the Distribution Axiom, and the Modus Ponens rule, we have the following derived rule for all formulas $C, D$: If GL $\vdash C \rightarrow D$, then GL $\vdash \Box C \rightarrow \Box D$. Here follows the promised proof sketch.
+[^note-1]: Below we will present a more detailed proof sketch of GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box B$, a simple but surprising theorem that was suggested to us by Nils Kurbis. Let us first gather some ingredients. Note that in the modal logic K, so certainly in GL, we have that for each formula $C$, the two formulas $C \rightarrow \bot$ and $\neg C$ are logically equivalent and may be replaced by each other. The same holds for the two formulas $\unicode{x2B26} C$ and $\neg\Box\neg C$. Moreover, by the Generalization Rule, the Distribution Axiom, and the Modus Ponens rule, we have the following derived rule for all formulas $C, D$: If GL $\vdash C \rightarrow D$, then GL $\vdash \Box C \rightarrow \Box D$. Here follows the promised proof sketch.
 
 1. GL $\vdash \bot \rightarrow \neg A$ (tautology of propositional logic)
 1. GL $\vdash \Box \bot \rightarrow \Box\neg A$ (from line 1 by the derived rule above)
 1. GL $\vdash \bot \rightarrow B$ (tautology of propositional logic)
 1. GL $\vdash \Box\bot \rightarrow \Box B$ (from line 3 by the derived rule above)
-1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box\bot $ (axiom GL)
-1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box B $ (from lines 4, 5 by hypothetical syllogism)
-1. GL $\vdash \unicode{x2B26} A \rightarrow (\Box \bot \rightarrow \bot) $ (from line 2 by contraposition and the above-mentioned equivalences)
-1. GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box(\Box \bot \rightarrow \bot) $ (from line 7 by the derived rule above)
-1. GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box B $ (from lines 6, 8 by hypothetical syllogism).
+1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box\bot$ (axiom GL)
+1. GL $\vdash \Box(\Box \bot \rightarrow \bot) \rightarrow \Box B$ (from lines 4, 5 by hypothetical syllogism)
+1. GL $\vdash \unicode{x2B26} A \rightarrow (\Box \bot \rightarrow \bot)$ (from line 2 by contraposition and the above-mentioned equivalences)
+1. GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box(\Box \bot \rightarrow \bot)$ (from line 7 by the derived rule above)
+1. GL $\vdash \Box\unicode{x2B26} A \rightarrow \Box B$ (from lines 6, 8 by hypothetical syllogism).
 
-Note that semantically, it is easy to see that the formula $\Box\unicode{x2B26} A \rightarrow \Box B $ is valid on transitive, conversely well-founded frames (see Section 3). After all, each formula of the form $\Box\unicode{x2B26} A$ can only hold in the end-points of transitive, conversely well-founded frames; and in all the end-points of such frames, we also have $\Box\bot$, and therefore $\Box B$ for every formula $B$.
+Note that semantically, it is easy to see that the formula $\Box\unicode{x2B26} A \rightarrow \Box B$ is valid on transitive, conversely well-founded frames (see Section 3). After all, each formula of the form $\Box\unicode{x2B26} A$ can only hold in the end-points of transitive, conversely well-founded frames; and in all the end-points of such frames, we also have $\Box\bot$, and therefore $\Box B$ for every formula $B$.
 
 [^note-2]: It turns out that almost the same counterexample works for intuitionistic provability logic, even for the version without $\unicode{x2B26}$, which was proved by Ian Shillito (2023, Theorem 13.2.1). As suggested by Rosalie Iemhoff, one only needs to replace each $\unicode{x2B26}$ in the example above by $\neg\Box\neg$.
 

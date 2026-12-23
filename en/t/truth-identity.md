@@ -208,7 +208,7 @@ $\hat{z}(z\! =\! z \mathbin{\&} R) = \hat{z}(z\! =\! z)$
 
 **(15)**
 
-$\hat{z}(z\! =\! z \mathbin{\&} S) = \hat{z}(z\! =\! z $)
+$\hat{z}(z\! =\! z \mathbin{\&} S) = \hat{z}(z\! =\! z$)
 
 **(16)**
 

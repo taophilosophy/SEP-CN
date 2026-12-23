@@ -413,7 +413,7 @@ Without claiming that number-realizability coincides with intuitionistic arithme
 > 1. $\mathbf{HA}$ + ECT $\vdash$ $(A \leftrightarrow \exists y (y \mathrel{\mathrm{re}} A)).$
 > 1. $\mathbf{HA}$ + ECT $\vdash$ $A$ if and only if $\mathbf{HA}$ $\vdash$ $\exists y (y \mathrel{\mathrm{re}} A).$
 
-In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on [constructive mathematics](../m/mathematics-constructive.md)), every formula of the form $(y \mathrel{\mathrm{re}} A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x $ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
+In $\mathbf{HA}$ $+$ MP $+$ ECT, which Troelstra considers to be a formalization of Russian recursive mathematics (cf. section 3.2 of the entry on [constructive mathematics](../m/mathematics-constructive.md)), every formula of the form $(y \mathrel{\mathrm{re}} A)$ has an equivalent “classical” prenex form $A'(y)$ consisting of a quantifier-free subformula preceded by alternating “classical” quantifiers of the forms $\neg \neg \exists x$ and $\forall z \neg \neg ,$ and so $\exists y A'(y)$ is a kind of prenex form of $A.$
 
 ## 6. Additional Topics and Further Reading
 

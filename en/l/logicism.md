@@ -169,7 +169,7 @@ Let us call (neo-)Fregean abstraction principles (like HP) that seek to specify 
 
 $$ @xFx = @xGx \leftrightarrow \Psi(F,G), $$
 
-where the right-hand side expresses a second-order equivalence relation *Ψ* between $F$ and $G$, and is stated without use of $ @$. But that does not preclude instances of such a principle where either $F$ or $G$, or both, contain occurrences of $@$.
+where the right-hand side expresses a second-order equivalence relation *Ψ* between $F$ and $G$, and is stated without use of $@$. But that does not preclude instances of such a principle where either $F$ or $G$, or both, contain occurrences of $@$.
 
 Typically these double-barreled abstraction principles are laid down as postulates, or axioms (or axiom schemes). But that is not absolutely necessary. All that is important is whether the theory in question contains such a principle as a theorem (or theorem-scheme). Like the earlier abstraction principle for directions, HP is a double-barreled abstraction principle. So too is Frege’s ill-fated Basic Law V, which we shall discuss in due course.
 

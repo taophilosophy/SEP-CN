@@ -324,7 +324,7 @@ The expression $\langle\alpha\rangle B$ means that there is an execution of *α*
 
 A general solution to the problem of total correctness exists in the realm of PDL. But we need to extend it a little. Pratt had already alluded in Pratt [1980b] that PDL is not expressive enough to capture the infinite looping of programs. In reaction, PDL with repeating (RPDL) was introduced by Streett [1982]. It contains, for all programs *α*, the expression $\Delta\alpha$ standing for a new proposition with semantics:
 
-* $V(\Delta\alpha) = \{x: $ there exists an infinite sequence $z_0, z_1, \ldots$ of states such that $z_0 = x$ and for all $n \geq 0, z_n R(\alpha) z_{n+1}\}$.
+* $V(\Delta\alpha) = \{x:$ there exists an infinite sequence $z_0, z_1, \ldots$ of states such that $z_0 = x$ and for all $n \geq 0, z_n R(\alpha) z_{n+1}\}$.
 
 Streett [1982] conjectured that RPDL can be axiomatized by adding to the proof system of PDL precisely the following axiom schemas.
 

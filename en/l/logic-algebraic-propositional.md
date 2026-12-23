@@ -353,13 +353,13 @@ The prototypical examples of algebraic semantics for propositional logics are th
 
 Let $\mathbf{L}$ be classical or intuitionistic logic and let $\mathbf{K}(\mathbf{L})$ be the corresponding class of algebras **BA** or **HA**. It holds that
 
-$\Gamma \vdash_{\mathbf{L} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}(\mathbf{L})$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}(\psi) = 1^{\mathbf{A}}$ for all $\psi \in \Gamma $, then $\boldsymbol{v}(\phi) = 1^{\mathbf{A}}$.
+$\Gamma \vdash_{\mathbf{L} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}(\mathbf{L})$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}(\psi) = 1^{\mathbf{A}}$ for all $\psi \in \Gamma$, then $\boldsymbol{v}(\phi) = 1^{\mathbf{A}}$.
 
 This is the precise content of the statement that **BA** and **HA** are an algebraic semantics for classical logic and for intuitionistic logic, respectively. The implication from left to right in the expression above is an algebraic soundness theorem and the implication from right to left an algebraic completeness theorem.
 
 There are logics for which an algebraic semantics is provided in the literature in a slightly different way from the one given by the schema above. Let us consider the example in Section 3.5 of Intuitionistic Linear Logic without exponentials. We denote by $\mathbf{IL_0}$ the class of IL-algebras with zero defined in Troelstra 1992 (but adapted to the language of $\mathbf{ILL})$. Each $\mathbf{A} \in \mathbf{IL_0}$ is a lattice with extra operations and thus has its lattice order $\le^{\mathbf{A}}$. This lattice order has a greatest element which we take as the interpretation of $\top$. On each one of these algebras $\mathbf{A}$ there is a designated element $1^{\mathbf{A}}$ (the interpretation of the constant 1) that may be different from the greatest element. It holds:
 
-$\Gamma \vdash_{\mathbf{ILL} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{IL_0}$ and every valuation $v$ on $\mathbf{A}$, if $1^{\mathbf{A} } \le^{\mathbf{A} } \boldsymbol{v}(\psi)$ for all $\psi \in \Gamma $, then $1^{\mathbf{A} } \le^{\mathbf{A} } \boldsymbol{v}(\phi)$.
+$\Gamma \vdash_{\mathbf{ILL} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{IL_0}$ and every valuation $v$ on $\mathbf{A}$, if $1^{\mathbf{A} } \le^{\mathbf{A} } \boldsymbol{v}(\psi)$ for all $\psi \in \Gamma$, then $1^{\mathbf{A} } \le^{\mathbf{A} } \boldsymbol{v}(\phi)$.
 
 In this case one does not consider only a designated element in every algebra $\mathbf{A}$ but a set of designated elements, namely the elements of $\mathbf{A}$ greater than or equal to $1^{\mathbf{A}}$, to provide the definition. Let us denote this set by $\mathrm{D} (\mathbf{A})$, and notice that $\mathrm{D} (\mathbf{A}) = \{a \in A: 1^{\mathbf{A} } \wedge^{\mathbf{A}} a = 1^{\mathbf{A} }\}$. Hence,
 
@@ -383,7 +383,7 @@ Before stating Blok and Pigozzi’s definition we need to introduce a notational
 
 (\*\*)
 
-$ \Gamma \vdash_{\mathbf{L} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}[\Gamma] \subseteq \textit{Eq}(\mathbf{A})$, then $\boldsymbol{v}(\phi) \in \textrm{Eq}(\mathbf{A})$.
+$\Gamma \vdash_{\mathbf{L} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}[\Gamma] \subseteq \textit{Eq}(\mathbf{A})$, then $\boldsymbol{v}(\phi) \in \textrm{Eq}(\mathbf{A})$.
 
 In this situation we say that the class of algebras $\mathbf{K}$ is an $\textit{Eq}$-*algebraic semantics* for $\mathbf{L}$, or that the pair $(\mathbf{K}, \textit{Eq})$ is an *algebraic semantics* for $\mathbf{L}$. If $\textit{Eq}$ consists of a single equation $\delta(p) \approx \varepsilon(p)$ we will simply say that $\mathbf{K}$ is a $\delta(p) \approx \varepsilon(p)$-algebraic semantics for $\mathbf{L}$. In fact, Blok and Pigozzi required that $\textit{Eq}$ should be finite in their definition of algebraic semantics. But it is better to be more general. The definition clearly encompasses the situations encountered in the examples.
 
@@ -403,7 +403,7 @@ Let $\mathbf{K}$ be a class of algebras in an algebraic language with a constant
 
 Given a class of algebras $\mathbf{K}$ in an algebraic language with a constant term *φ* for $\mathbf{K}$, the *assertional logic* $\mathbf{L}_{\mathbf{K}}^{\phi}$ *of* ($\mathbf{K}, \phi$) is defined by
 
-$\Gamma \vdash_{\mathbf{L}_{\mathbf{K}}^{\phi} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}(\mathbf{L})$ and every valuation v on $\mathbf{A}$, if $\boldsymbol{v}(\psi) = \phi^{\mathbf{A}}$ for all $\psi \in \Gamma $, then $\boldsymbol{v}(\phi) = \phi^{\mathbf{A}}$.
+$\Gamma \vdash_{\mathbf{L}_{\mathbf{K}}^{\phi} } \phi \;\textrm{ iff }\;$ for every $\mathbf{A} \in \mathbf{K}(\mathbf{L})$ and every valuation v on $\mathbf{A}$, if $\boldsymbol{v}(\psi) = \phi^{\mathbf{A}}$ for all $\psi \in \Gamma$, then $\boldsymbol{v}(\phi) = \phi^{\mathbf{A}}$.
 
 A logic system $\mathbf{L}$ is *assertional* when there exists a class of algebras $\mathbf{K}$ in the algebraic language of $\mathbf{L}$ and a constant term *φ* for $\mathbf{K}$ such that $\mathbf{L}$ = $\mathbf{L}_{\mathbf{K}}^{\phi}$.
 
@@ -425,7 +425,7 @@ A class $\mathbf{M}$ of logical matrices is said to be a *matrix semantics* for 
 
 (\*)
 
-$ \Gamma \vdash_{\mathbf{L} } \phi\;\textrm{ iff }\;$ for every $\langle \mathbf{A}, \mathrm{D} \rangle \in \mathbf{M}$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}[\Gamma] \subseteq D$, then $\boldsymbol{v}(\phi) \in D$.
+$\Gamma \vdash_{\mathbf{L} } \phi\;\textrm{ iff }\;$ for every $\langle \mathbf{A}, \mathrm{D} \rangle \in \mathbf{M}$ and every valuation $v$ on $\mathbf{A}$, if $\boldsymbol{v}[\Gamma] \subseteq D$, then $\boldsymbol{v}(\phi) \in D$.
 
 The implication from left to right says that $\mathbf{L}$ is sound relative to $\mathbf{M}$, and the other implication says that it is complete. In other words, $\mathbf{M}$ is a matrix semantics for $\mathbf{L}$ if and only if every matrix in $\mathbf{M}$ is a model of $\mathbf{L}$ and moreover for every *Γ* and *φ* such that $\Gamma \not\vdash_{\mathbf{L} } \phi$ there is a model $\langle \mathbf{A}, \mathrm{D} \rangle$ of $\mathbf{L}$ in $\mathbf{M}$ that witnesses the fact, namely there is a valuation on the model that sends the formulas in *Γ* to designated elements and *φ* to a non-designated one.
 

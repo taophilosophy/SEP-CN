@@ -34,7 +34,6 @@ Here is one natural reading of this influential argument in contemporary terms:
 
 > The Anti-Rationalist Practicality Argument
 >
->
 > 1. Moral judgments are intrinsically motivating. (Moral Judgment Internalism)
 > 1. Reason(ing) alone does not motivate. (Inertia of Reason Thesis)
 > 1. So, moral judgments cannot be conclusions of reason. (Anti-Rationalism)

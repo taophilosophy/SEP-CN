@@ -105,8 +105,8 @@ Six questions were posed and answered by Boole, the first two being:
 
 Boole answered these two as follows, where intermediate steps that Boole skipped over have been added — an asterisk (\*) follows each equation that is stated exactly as in *LT*:
 
-| 1. | $w - st (p + r- rp ) = 0$ | (\*) write premiss as: *something* $ = 0$ |
-| -- | ------------------------- | ----------------------------------------- |
+| 1. | $w - st (p + r- rp ) = 0$ | (\*) write premiss as: *something* $= 0$ |
+| -- | ------------------------- | ---------------------------------------- |
 | 2. | $(w - st ) (w - stp ) = 0$ | (\*) eliminate $r$ in 1 |
 | 3. | $w^2 - wstp -stw + s^2 t^2 p = 0$ | Multiply out 2 |
 | 4. | $w - wstp - wst + stp = 0$ | (\*) Simplify 3 |

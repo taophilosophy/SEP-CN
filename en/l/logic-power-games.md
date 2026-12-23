@@ -112,7 +112,7 @@ $$\frac{\varphi}{\Box \varphi}$$
 
 and $\Delta$ contains all instances of $\Box(\varphi \to \psi) \to (\Box \varphi \to \Box \psi)$.
 
-When $ R_i$ is a principal filter[^note-3], we say that we say that the modality $\Box_i$ is *normal*. In that case $R_i$can equivalently be represented as a relation of the form $R_i: W \to 2^{W}$, and then we have that $M,w \models \Box_i \phi$ if and only if $M,v \models \phi$ for all $v \in W$ such that $wR_iv$. A *normal modal logic* can be interpreted in structures of the form $M = ((W, R'_1, \ldots, R'_n, \ldots), V)$where every $R'_i$ is a principal filter.
+When $R_i$ is a principal filter[^note-3], we say that we say that the modality $\Box_i$ is *normal*. In that case $R_i$can equivalently be represented as a relation of the form $R_i: W \to 2^{W}$, and then we have that $M,w \models \Box_i \phi$ if and only if $M,v \models \phi$ for all $v \in W$ such that $wR_iv$. A *normal modal logic* can be interpreted in structures of the form $M = ((W, R'_1, \ldots, R'_n, \ldots), V)$where every $R'_i$ is a principal filter.
 
 ### 2.1 Preferences
 
@@ -148,7 +148,7 @@ To characterize connectedness we need to introduce a special type of operator: t
 
 $$ M,w \models A\varphi \hspace{.5em}\mbox{ if and only if }\hspace{.5em} M,w^{\prime} \models \varphi, \mbox{ for all } w^{\prime} \in W$$
 
-The formula $\neg A \neg \varphi$ will be abbreviated $E\varphi$. The symbol $E$ is the existential dual of $A$ and it indicates that a certain formula holds at some state in the model. With the global modality we have a genuine addition of expressivity (together with further costs and further gains, as shown in Goranko & Passy 1992)[^goranko-1992], therefore we can express validity in a model by means of expressing truth in a world, witness the fact that $M,w \models A \varphi$ holds if and only if $ \models_M \varphi$ does.
+The formula $\neg A \neg \varphi$ will be abbreviated $E\varphi$. The symbol $E$ is the existential dual of $A$ and it indicates that a certain formula holds at some state in the model. With the global modality we have a genuine addition of expressivity (together with further costs and further gains, as shown in Goranko & Passy 1992)[^goranko-1992], therefore we can express validity in a model by means of expressing truth in a world, witness the fact that $M,w \models A \varphi$ holds if and only if $\models_M \varphi$ does.
 
 Recall that a relation $R$ is trichotomous if and only if for all $x,y\in W$ it is either the case that $xRy, yRx$ or $y=x$. We can use a combination of preference and global modalities to obtain the following frame correspondence.
 
@@ -479,9 +479,9 @@ holds at a frame $F$ if and only if the core is empty, and a hybrid logic extens
 
 Formalisms such as Coalition Logic are too weak to express Nash equilibria. However, they can express the fact that certain effectivity functions allow for the possibility of a Nash equilibrium. This is what in Hansen & Pauly 2002 is called Nash-consistent Coalition Logic. Nash Equilibrium is in fact not definable in basic modal logic (van Benthem *et al*. 2011)[^benthem-2011], but it can be done with a modality that *intersects* both the preference and the choice relations (van Benthem *et al*. 2011)[^benthem-2011] (for choice relations see Section 3.2.2 below).
 
-$(F,V),w\models \langle \approx_i \cap \succ_i \rangle \varphi$ if and only if $w(\approx_i \cap \succ_i)w'$ implies that $w'\models \varphi $
+$(F,V),w\models \langle \approx_i \cap \succ_i \rangle \varphi$ if and only if $w(\approx_i \cap \succ_i)w'$ implies that $w'\models \varphi$
 
-Then the best response for $i$ is defined as $ \langle \approx_i \cap \succ_i \rangle \top$, as there is no alternative that is at the same time achievable and preferable to $i$. Alternatively a hybrid logic that mentions strategy profiles in the language can provide a solution, similarly to the case of the core.
+Then the best response for $i$ is defined as $\langle \approx_i \cap \succ_i \rangle \top$, as there is no alternative that is at the same time achievable and preferable to $i$. Alternatively a hybrid logic that mentions strategy profiles in the language can provide a solution, similarly to the case of the core.
 
 #### 3.2.1 Injective Games and PDL with Intersection
 

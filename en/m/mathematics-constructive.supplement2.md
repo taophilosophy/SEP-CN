@@ -37,19 +37,19 @@ If $\bowtie$ satisfies the following axioms (in which, for simplicity, we omit t
 
 **A1**
 
-$x \bowtie \varnothing $
+$x \bowtie \varnothing$
 
 **A2**
 
-${-}A \subset{\sim}A $
+${-}A \subset{\sim}A$
 
 **A3**
 
-$ x \bowtie(A \cup B) \Leftrightarrow(x \bowtie A \wedge x \bowtie B) $
+$x \bowtie(A \cup B) \Leftrightarrow(x \bowtie A \wedge x \bowtie B)$
 
 **A4**
 
-${-}A \subset{\sim}B \Rightarrow -A \subset -B $
+${-}A \subset{\sim}B \Rightarrow -A \subset -B$
 
 If, in addition to A1–A4, the pre-apartness satisfies
 
@@ -99,15 +99,15 @@ The really hard work, with significant rewards, in the theory of apartness comes
 
 **B1**
 
-$X \bowtie \varnothing $
+$X \bowtie \varnothing$
 
 **B2**
 
-${-}A \subset{\sim}A $
+${-}A \subset{\sim}A$
 
 **B3**
 
-$(A_1 \cup A_2) \bowtie (B_1 \cup B_2) \Leftrightarrow \forall i, j \in \{1, 2\} (A_i \bowtie B_j) $
+$(A_1 \cup A_2) \bowtie (B_1 \cup B_2) \Leftrightarrow \forall i, j \in \{1, 2\} (A_i \bowtie B_j)$
 
 **B4**
 

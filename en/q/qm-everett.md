@@ -71,7 +71,7 @@ The initial state of the composite system is:
 
 $$|{\text{“}}\mbox{ready}{\text{”}}\rangle_J \frac{1}{\sqrt{2}}(|\mbox{$x$-spin up}\rangle_S + |\mbox{$x$-spin down}\rangle_S).$$
 
-Here $J$ is determinately ready to make an $x$-spin measurement, but the object system $ S$, according to rule 3, has no determinate $x$-spin. Given $J$’s two dispositions and the fact that the deterministic dynamics (rule 4a) is linear, the state of the composite system after her $x$-spin measurement will be:
+Here $J$ is determinately ready to make an $x$-spin measurement, but the object system $S$, according to rule 3, has no determinate $x$-spin. Given $J$’s two dispositions and the fact that the deterministic dynamics (rule 4a) is linear, the state of the composite system after her $x$-spin measurement will be:
 
 $$\frac{1}{\sqrt{2}}(|{\text{“}}\mbox{$x$-spin up}{\text{”}}\rangle_J |\mbox{$x$-spin up}\rangle_S + |{\text{“}}\mbox{$x$-spin down}{\text{”}}\rangle_J|\mbox{$x$-spin down}\rangle_S).$$
 

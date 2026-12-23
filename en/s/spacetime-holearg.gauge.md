@@ -54,7 +54,6 @@ Unfortunately that complicates matters. A nice mathematical condition for when s
 
 > *A transformation may be a gauge transformation and correspond to no real change in the physical reality represented if*
 >
->
 > 1. *(observational verification fails) the changes in mathematical structures do not manifest in anything observable; and*
 > 1. *(determinism fails) the laws of the theory are unable to pick between the two structures related by the transformation, even when given expansive initial conditions on which the two agree*.
 

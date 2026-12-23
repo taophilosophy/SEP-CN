@@ -56,15 +56,15 @@ This approach using consistency (or coherence) plus self-knowledge of belief giv
 
 We might do better at understanding the relations rationality requires between your beliefs and your beliefs about them by adding to the requirements of consistency and coherence a bridge principle between the two orders expressed via conditional (subjective) probability. Conditional probabilities say what your degree of belief in one proposition is (should be) given another proposition, here the relevant propositions being a first-order proposition *q*, and the proposition that one has degree of belief *x* in *q*, respectively. A first pass at how to represent a situation where my beliefs at the two levels don’t match comes from its apparent conflict with the synchronic instance of the Reflection Principle (van Fraassen 1984)[^fraassen-1984].
 
-Reflection $P_0 (q\mid P_1 (q) = x) = x $
+Reflection $P_0 (q\mid P_1 (q) = x) = x$
 
 Reflection says that my current self’s degree of belief in *q* given that my future self will believe it to degree *x* should be *x*. It is implied by the fact that her degrees of belief are represented as probabilities that my future self is coherent, but that alone does not rule out the possibility that her judgment is compromised in some other way—as for example when Ulysses anticipated that he would be entranced by the Sirens—and the principle can be questioned for such cases (Sobel 1987; Christensen 1991; van Fraassen 1995)[^christensen-1991][^sobel-1987][^fraassen-1995]. However, the self-doubt we are imagining is one that the subject has about her current beliefs, and the synchronic version of Reflection
 
-Synchronic Reflection (SR) $P_{0}(q\mid P_{0}(q)=x) = x $
+Synchronic Reflection (SR) $P_{0}(q\mid P_{0}(q)=x) = x$
 
 which says that my degree of belief in *q* now given that I now believe *q* to degree *x* should be *x*, seems less open to question. Christensen (2007b)[^christensen-2007b] also calls this principle Self-Respect (SR). This is not the tautology that if I believe *q* to degree *x* then I believe *q* to degree *x*, for in a logically equivalent form the principle is
 
-Synchronic Reflection/Self-Respect (SR) $[P_{0}(q \mathbin{\&} P_{0}(q)=x)\mid P_{0}(P_{0}(q)=x)] = x $
+Synchronic Reflection/Self-Respect (SR) $[P_{0}(q \mathbin{\&} P_{0}(q)=x)\mid P_{0}(P_{0}(q)=x)] = x$
 
 which does not follow from either deductive logic or the probability axioms alone. But SR has been widely endorsed as unobjectionable, and according to some even undeniable, as a requirement of rationality (van Fraassen 1984: 248; Vickers 2000: 160; Koons 1992: 23—Skyrms 1980 sees as useful a version of it he calls Miller’s Principle, though he also shows it is subject to counterexamples)[^koons-1992][^skyrms-1980][^fraassen-1984][^vickers-2000].
 
@@ -76,7 +76,7 @@ Nevertheless the probabilist—one who thinks that rationality requires probabil
 
 SR has something to recommend it, but it seems to be a rule a self-doubter will violate. Consider our underslept doctor. It looks as if once it is pointed out to her how long it has been since she slept, she should regard her current confidence in *q*, her diagnosis of embolism, as higher than it ought to be. I.e., she would instantiate a principle we could call Refraction:
 
-Refraction $P_{0}(q\mid P_{0}(q)=x) < x $
+Refraction $P_{0}(q\mid P_{0}(q)=x) < x$
 
 Apparently, her degree of belief that it’s an embolism given that she has degree of belief *x* that it’s an embolism should be less than *x*, contradicting SR. Or imagine that the person who tells me a hallucinogenic drug has been slipped into my coffee is a trusted friend who is neither in the habit of joking nor currently smirking. I seem to have an obligation to regard some of my current degrees of belief as higher than they should be.
 
@@ -96,7 +96,7 @@ $$ Cr(q\mid P_{M}(q) = x) = x $$
 
 (Christensen 2010b)[^christensen-2010b] which says that one’s credence in *q* given that the maximally rational subject in one’s situation has credence *x* in *q*, should be *x*. The maximally rational subject obeys the probability axioms and possibly has further rationality properties that one might not possess oneself, though she is assumed to be in your situation, having no more evidence than you do. If one obeys the probability axioms oneself, then this principle becomes:
 
-RatRef $P(q\mid P_{M}(q) = x) = x $
+RatRef $P(q\mid P_{M}(q) = x) = x$
 
 This says that your credence in *q* should be whatever you take the maximally rational credence to be for your situation, an idea that seems hard to argue with. It is a variant of a principle used by Haim Gaifman (1988)[^gaifman-1988] to construct a theory of higher-order probability. There the role of $P_{M}$ was given to what has become known as an *expert function* corresponding, in his use, to the probabilities of a subject who has maximal knowledge.
 
@@ -106,13 +106,13 @@ Because self-doubt is not defined as a violation of the conditional probability 
 
 RatRef has problems that are easiest to see by considering a generalization of it:
 
-Rational Reflection (RR) $P(q\mid P' \textrm{ is ideal}) = P'(q) $
+Rational Reflection (RR) $P(q\mid P' \textrm{ is ideal}) = P'(q)$
 
 Rational Reflection (Elga 2013)[^elga-2013] maintains the idea that my degree of belief in *q* should be in line with that I think the maximally rational subject would have in my situation, but also highlights the fact that my determining what this value is depends on my identifying which probability function is the maximally rational one to have. I can be coherent while being uncertain about that, and there are cases where that seems like the most rational option. This by itself is not a problem because RR is consistent with using an expected value for the ideal subject, a weighted average of the values for *q* of the subjects I think might be the maximally rational subject. But it is not only I who may be uncertain about who the maximally rational subject is. Arguably the maximally rational subject herself may be uncertain that she is—after all, this is a contingent fact, and one might think that anyone’s confidence in it should depend on empirical evidence (Elga 2013)[^elga-2013].
 
 The possibility of this combination of things leads to a problem for RR, for if the subject who is actually the maximally rational one is unsure that she is, then if she follows RR she won’t fully trust her own first-order verdict on *q* but will as I do correct it to a weighted average of the verdicts of those subjects she thinks might be the maximally rational one. In this case my degree of belief in *q* *given* that she is the maximally rational subject should not be her degree of belief in *q*. It should be the one she would have in case she were certain that she were the maximally rational subject:
 
-New Rational Reflection (NRR) $P(q\mid P' \textrm{ is ideal}) = P'(q\mid P' \textrm{ is ideal}) $
+New Rational Reflection (NRR) $P(q\mid P' \textrm{ is ideal}) = P'(q\mid P' \textrm{ is ideal})$
 
 This principle (Elga 2013)[^elga-2013] also faces problems, which are developed below through the approach to self-doubt via higher-order evidence.
 
@@ -215,7 +215,7 @@ Another approach that sees rationality constraints between the two orders as bas
 
 We can write a description of the relation of the subject’s belief in *q* to the way the world is—her reliability—as an objective conditional probability:
 
-Calibration Curve $\textit{PR}(q\mid P(q)=x) = y $
+Calibration Curve $\textit{PR}(q\mid P(q)=x) = y$
 
 The objective probability of *q* given that the subject believes *q* to degree *x* is *y*. This is a curve, a function that allows reliability *y* to vary with the independent variable of confidence, *x*, with different variables used in order to allow for the possibility that the subject’s degree of belief tends not to match the objective probability, and that the level and direction of mismatch can vary with the level of confidence. The curve is specific to proposition *q* and to the subject whose probability function is *P*. A subject is calibrated on *q*, on this definition, if his calibration curve is the line $x = y$.[^note-4]
 
@@ -251,13 +251,13 @@ Principal Principle (PP)[^note-8] $P(q\mid Ch(q)=y) = y$
 
 from chance to any type of objective probability. PP says that your credences in propositions should conform to what you take to be their chances of being true, and, admissibility issues notwithstanding, it is hard to deny that there exists a domain in which the Principal Principle is compelling, and surely one where the generalization to any type of objective probability is too. If so then the answer to the question what the subject’s credence in *q* ought to be in light of her consideration of information about her reliability is:
 
-Cal $P(q\mid (P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y)) = y $
+Cal $P(q\mid (P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y)) = y$
 
 Cal says that your credence in *q* given that your credence in *q* is *x* and the objective probability of *q* given that your credence in *q* is *x* is *y*, should be *y*.
 
 Cal is a synchronic constraint, but if we revise our credences by conditionalization then it implies a diachronic constraint:
 
-Re-Cal $P_{n+1}(q) = P_{n}(q\mid (P_{n}(q)=x \mathbin{\&} \textit{PR}(q\mid P_{n}(q)=x)=y)) = y $
+Re-Cal $P_{n+1}(q) = P_{n}(q\mid (P_{n}(q)=x \mathbin{\&} \textit{PR}(q\mid P_{n}(q)=x)=y)) = y$
 
 This calibration approach tells the subject how to respond to information about her cognitive impairment in every case. It uses the information about herself to correct her belief about the world. Intuitively it is a graded generalization of the thought that if you knew of someone (or yourself) that he invariably had false beliefs, then you could gain a true belief by negating everything he said.
 
@@ -305,17 +305,17 @@ The approach to epistemic self-doubt in terms of higher-order probability allows
 
 [^note-7]: $P(q)=x$ and $\textit{PR}(q\mid P(q)=x)=y$ do not by themselves imply $\textit{PR}(q)=y$. To discharge that conditional probability requires that $\textit{PR}(P(q)=x)$ is high, so one must ask under what conditions the credence being *x* makes the objective probability high that the credence is *x*. Under what conditions does *A* imply that *A* is objectively probable? This is an interesting question but it can be avoided in the derivation by appealing to a variation on the Principal Principle (Vranas 2004)[^vranas-2004],
 
-Conditional Principle (CP) $P(q\mid B \mathbin{\&} Ch(q\mid B)=y) = y $
+Conditional Principle (CP) $P(q\mid B \mathbin{\&} Ch(q\mid B)=y) = y$
 
 to which no one has objected. The generalization of the Conditional Principle from chance to any objective type of probability is:
 
-General Conditional Principle (GCP} $P(q\mid B \mathbin{\&} \textit{PR}(q\mid B)=y) = y $
+General Conditional Principle (GCP} $P(q\mid B \mathbin{\&} \textit{PR}(q\mid B)=y) = y$
 
 This says that the credence in *q* given that *B* is true and that the objective probability of *q* given that *B* is true is *y*, is *y*. Here too there are questions of admissibility, but as with PP it’s easy to expect that there exists a useful domain in which CP and GCP are true.
 
 Cal below is an instance of GCP:
 
-Cal $P(q\mid (P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y)) = y $
+Cal $P(q\mid (P(q)=x \mathbin{\&} \textit{PR}(q\mid P(q)=x)=y)) = y$
 
 [^note-8]: This formulation of PP suppresses a conjunct *r* of the kind that USR above has, meaning that it also requires admissibility conditions to identify the domain in which it is true. Those would be carried over in the use of PP in what follows here.
 

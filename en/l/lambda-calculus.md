@@ -110,7 +110,7 @@ Let us say that terms $M$ and $N$ are ***\(\alpha\)-convertible*** if there is a
 
 **Axiom**. ***\(\beta\)-conversion*** (stated with a no-capture proviso):
 
-$ (\lambda x[M])N \rhd M[x := N]$, provided no variable that occurrs free in $N$ becomes bound after its substitution into $M$.
+$(\lambda x[M])N \rhd M[x := N]$, provided no variable that occurrs free in $N$ becomes bound after its substitution into $M$.
 
 Roughly, we need to adhere to the principle that free variables ought to remain free; when an occurrence of a variable is threatened to become bound by a substitution, simply perform enough *α*-conversions to sidestep the problem. If we keep this in mind, we can work with *λ*-calculus without worrying about these nettlesome syntactic difficulties. So, for example, we can’t apply the function $\lambda x[\lambda y[x(y-5)]]$ to the argument $2y$ because upon substitution of “$2y$” for “$x$”, the “$y$” in “$2y$” would be captured by the variable-binding operator “$\lambda y$”. Such a substitution would yield a function different from the one intended. However, we can first transform $\lambda x[\lambda y[x(y-5)]]$ to $\lambda x[\lambda z[x(z-5)]]$ by *α*-conversion, and then apply this latter function to the argument $2y$. So whereas the following is *not* a valid use of *β*-conversion: $$ (\lambda x[\lambda y[x(y-5)]])2y \rhd \lambda y[2y(y-5)]$$ we can validly use *β*-conversion to conclude: $$ (\lambda x[\lambda z[x(z-5)]])2y \rhd \lambda z[2y(z-5)]$$ This example helps one to see why the proviso to *β*-conversion is so important. The proviso is really no different from the one used in the statement of an axiom of the predicate calculus, namely: $\forall x\phi \to \phi^{\tau}_x$, provided no variable that is free in the term *τ* before the substitution becomes bound after the substitution.
 
@@ -242,7 +242,7 @@ A *β*-reduction strategy may or may not have the property that adhering to the 
 
 Some *β*-reduction strategies are normalizing, but others are not.
 
-* The ***rightmost strategy***, whereby we always choose to reduce the rightmost *β*-redex (if there are any *β*-redexes) is not normalizing. Consider, for example, the term **KI$\Omega$**. This term has two *β*-redexes: itself, and **$\Omega$** (which, recall, is the term $\omega\omega\equiv(\lambda$x[$xx])(\lambda$x[$xx]$)). By working with left-hand *β*-redexes, we can *β*-reduce **KI$\Omega$** to $\mathbf{I}$ in two steps. If we insist on working with the rightmost *β*-redex **$\Omega$** we reduce **KI($\Omega$)** to $\mathbf{KI}$(**$\Omega $**), then $\mathbf{KI}$(**$\Omega$**), ….
+* The ***rightmost strategy***, whereby we always choose to reduce the rightmost *β*-redex (if there are any *β*-redexes) is not normalizing. Consider, for example, the term **KI$\Omega$**. This term has two *β*-redexes: itself, and **$\Omega$** (which, recall, is the term $\omega\omega\equiv(\lambda$x[$xx])(\lambda$x[$xx]$)). By working with left-hand *β*-redexes, we can *β*-reduce **KI$\Omega$** to $\mathbf{I}$ in two steps. If we insist on working with the rightmost *β*-redex **$\Omega$** we reduce **KI($\Omega$)** to $\mathbf{KI}$(**$\Omega$**), then $\mathbf{KI}$(**$\Omega$**), ….
 * The ***leftmost strategy***, whereby we always choose to reduce the leftmost *β*-redex (if there are any *β*-redexes) is normalizing. The proof of this fact is beyond the scope of this entry; see (Barendregt, 1985, section 13.2)[^barendregt-1985] for details.
 
 Once we have defined a reduction strategy, it is natural to ask whether one can improve it. If a term has a *β*-normal form, then a strategy will discover a normal form; but might there be a shorter *β*-reduction sequence that reaches the same normal form (or a term that is *α*-convertible to that normal form)? This is the question of *optimality*. Defining optimal strategies and showing that they are optimal is generally considerably more difficult than simply defining a strategy. For more discussion, see (Barendregt, 1984 chapter 10).
@@ -507,7 +507,7 @@ As a leading example, consider the types that are assigned to the combinators $\
 | ---------- | ------------- |
 | $\mathbf{I}$ | $a \rightarrow a$ |
 | $\mathbf{K}$ | $a \rightarrow(b \rightarrow a)$ |
-| $\mathbf{S}$ | $ (a \rightarrow(b \rightarrow c)) \rightarrow ((a \rightarrow b) \rightarrow(a \rightarrow c))$ |
+| $\mathbf{S}$ | $(a \rightarrow(b \rightarrow c)) \rightarrow ((a \rightarrow b) \rightarrow(a \rightarrow c))$ |
 
 (See Hindley (1997)[^hindley-1997] *Table of principal types* for a more extensive listing.) If we read ‘$\rightarrow$’ as implication and type variables as propositional variables, then we recognize three familiar tautologies in the right-hand column of the table. The language used is meager: there are only propositional variables and implication; there are no other connectives.
 

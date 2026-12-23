@@ -326,7 +326,7 @@ This sentence considers the probability that Tweety (a particular bird) can fly.
 
 In this subsection we will have a closer look at a particular first-order probability logic, whose language is as simple as possible, in order to focus on the probabilistic quantifiers. The language is very much like the language of classical first-order logic, but rather than the familiar universal and existential quantifier, the language contains a probabilistic quantifier.
 
-The language is built on a set of of *individual variables* (denoted by $x, y, z, x_1, x_2, \ldots$), a set of *function symbols* (denoted by $f, g, h, f_1, \ldots$) where an arity is associated with each symbol (nullary function symbols are also called *individual constants*), and a set of *predicate letters* (denoted by $ R, P_1, \ldots$) where an arity is associated with each symbol. The language contains two kinds of syntactical objects, namely *terms* and *formulas*. The terms are defined inductively as follows:
+The language is built on a set of of *individual variables* (denoted by $x, y, z, x_1, x_2, \ldots$), a set of *function symbols* (denoted by $f, g, h, f_1, \ldots$) where an arity is associated with each symbol (nullary function symbols are also called *individual constants*), and a set of *predicate letters* (denoted by $R, P_1, \ldots$) where an arity is associated with each symbol. The language contains two kinds of syntactical objects, namely *terms* and *formulas*. The terms are defined inductively as follows:
 
 * Every individual variable $x$ is a term.
 * Every function symbol $f$ of arity $n$ followed by an $n$-tuple of terms $(t_1,\ldots,t_n)$ is a term.

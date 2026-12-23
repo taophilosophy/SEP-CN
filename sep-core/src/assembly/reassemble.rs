@@ -2966,6 +2966,60 @@ mod tests {
         out
     }
 
+    /// 073-A2.3e：行内 `$…$` 边界空白归一（保留 TeX 控制空格 `\ `）。
+    /// 把已批准的转换器边界裁白规则从 Python 夹具 parity 中摘除；其余差异照判。
+    fn normalize_inline_math_ws(s: &str) -> String {
+        let mut out = String::with_capacity(s.len());
+        for line in s.split_inclusive('\n') {
+            let (body, nl) = match line.strip_suffix('\n') {
+                Some(b) => (b, "\n"),
+                None => (line, ""),
+            };
+            let b = body.as_bytes();
+            let mut i = 0usize;
+            let mut last = 0usize;
+            while i < b.len() {
+                if b[i] == b'\\' {
+                    i += 1;
+                    if i < b.len() {
+                        i += body[i..].chars().next().map_or(1, |c| c.len_utf8());
+                    }
+                    continue;
+                }
+                if b[i] == b'$' && !(i + 1 < b.len() && b[i + 1] == b'$') {
+                    let mut j = i + 1;
+                    let mut close = None;
+                    while j < b.len() {
+                        if b[j] == b'\\' {
+                            j += 1;
+                            if j < b.len() {
+                                j += body[j..].chars().next().map_or(1, |c| c.len_utf8());
+                            }
+                            continue;
+                        }
+                        if b[j] == b'$' {
+                            close = Some(j);
+                            break;
+                        }
+                        j += body[j..].chars().next().map_or(1, |c| c.len_utf8());
+                    }
+                    if let Some(c) = close {
+                        out.push_str(&body[last..i + 1]);
+                        out.push_str(crate::yuanwen::inline::trim_math_boundary_ws(&body[i + 1..c]));
+                        out.push('$');
+                        i = c + 1;
+                        last = i;
+                        continue;
+                    }
+                }
+                i += body[i..].chars().next().map_or(1, |c| c.len_utf8());
+            }
+            out.push_str(&body[last..]);
+            out.push_str(nl);
+        }
+        out
+    }
+
     fn assert_same(label: &str, got: &str, want: &str) {
         let got = strip_link_targets(got);
         let want = strip_link_targets(want);
@@ -3142,12 +3196,14 @@ mod tests {
             let want_plain = read(&dir.join(format!("{slug}.article.plain.html")));
             assert_same(&format!("{slug} 无账正文"), &got_plain, &want_plain);
             let got_md2 = convert_from_parts(slug, title, &authors, &got_plain, notes.as_deref());
-            // 073-A2.3c：夹具为 Python 历史输出（oracle 不可写，不重录）。本次规则
-            // 使字面尖括号以 `\<`/`\>` 表示，两侧归一后再严格比——其余差异照判。
-            let want_md2 = unescape_literal_angles(&read(&dir.join(format!("{slug}.md2.plain.txt"))));
+            // 073-A2.3c／A2.3e：夹具为 Python 历史输出（oracle 不可写，不重录）。本次规则
+            // 使字面尖括号以 `\<`/`\>` 表示、行内 `$…$` 边界空白归一，两侧归一后再严格比。
+            let want_md2 = normalize_inline_math_ws(&unescape_literal_angles(&read(
+                &dir.join(format!("{slug}.md2.plain.txt")),
+            )));
             assert_same(
                 &format!("{slug} 无账 md2"),
-                &unescape_literal_angles(&got_md2),
+                &normalize_inline_math_ws(&unescape_literal_angles(&got_md2)),
                 &want_md2,
             );
 
@@ -3155,10 +3211,12 @@ mod tests {
             let want_led = read(&dir.join(format!("{slug}.article.led.html")));
             assert_same(&format!("{slug} 带账正文"), &got_led, &want_led);
             let got_md2 = convert_from_parts(slug, title, &authors, &got_led, notes.as_deref());
-            let want_md2 = unescape_literal_angles(&read(&dir.join(format!("{slug}.md2.led.txt"))));
+            let want_md2 = normalize_inline_math_ws(&unescape_literal_angles(&read(
+                &dir.join(format!("{slug}.md2.led.txt")),
+            )));
             assert_same(
                 &format!("{slug} 带账 md2"),
-                &unescape_literal_angles(&got_md2),
+                &normalize_inline_math_ws(&unescape_literal_angles(&got_md2)),
                 &want_md2,
             );
         }

@@ -570,7 +570,7 @@ These are all elementary statements. The rules for elementary statements concern
 
 | *Statement* | *Challenge* | *Defence* |
 | ----------- | ----------- | --------- |
-| $\mathbf{X}~ n:\mathbb{N} $ | $\mathbf{Y}\mathop{?} s(n)$ | $\mathbf{X}~ s(n):\mathbb{N}$ |
+| $\mathbf{X}~ n:\mathbb{N}$ | $\mathbf{Y}\mathop{?} s(n)$ | $\mathbf{X}~ s(n):\mathbb{N}$ |
 
 The special Socratic Rule for natural numbers establishes a set of nominal definitions (*defiendum* $\equiv_{df}$ *definiens*):
 
