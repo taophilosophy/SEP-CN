@@ -16,9 +16,9 @@
 | 条目 | 对齐段 | merged | 低置信 | 质量标记 | 词条候选 |
 | ---- | ----: | ----: | ----: | ----: | ----: |
 | `weixin-cn__moral-dilemmas`（道德困境） | 75 | 18 | 44 | 56 | 93 |
-| `weixin-cn__concepts`（概念） | 129 | — | — | — | — |
-| `zzzx__legitimacy`（政治正当性） | 306 | 20 | 233 | 253 | 569 |
-| **合计** | **510** | 38 | 277 | **388** | **662** |
+| `weixin-cn__concepts`（概念，无节标题） | 129 | — | — | 1 | 81 |
+| `zzzx__legitimacy`（政治正当性） | 306 | 20 | 233 | 252 | 571 |
+| **合计** | **510** | 38 | 277 | **388** | **747** |
 
 质量标记分布：`possible-addition` 247、`possible-omission` 108、`paragraph-count` 29、`section-missing` 2（legitimacy 的参考文献／补充节未译）、`section-extra` 1、`no-zh-headings` 1（concepts 译本无节标题）。
 
@@ -27,13 +27,13 @@
 1. **节标题缺失**：`concepts` 译本无「1./2./3.」节标题，仅靠正文分段；交叉校对时无法按节定位，须先补目录/节标题，否则只能全文段序参照。
 2. **整节未译**：`legitimacy` 有 2 节在中文译本中整体缺失（对应英文参考文献/补充部分），属 🔴 级结构缺口，须优先核对是否为译者省略。
 3. **段数不符普遍**：三条均有 `paragraph-count` 差异，中文常把英文 2–3 段合为 1 段；`merged` 38 处属常态，但需逐处核对合段是否漏句。
-4. **术语/人名候选**：662 条候选中以括注术语为主（如「证成（justification）」「公意（general will）」类），人名以拉丁串抽取为主，须与 `terms.tbx`、`persons.tbx` 比对后才能判冲突。
+4. **术语/人名候选**：747 条候选中以括注术语为主（如「证成（justification）」「公意（general will）」类），人名以拉丁串抽取为主，须与 `terms.tbx`、`persons.tbx` 比对后才能判冲突。
 
 ## 4 产出与复算
 
 - `baseline/xref/align/align.jsonl`：510 行，`sep-cn-xref-align/1`；字段见 `baseline/xref/align/README.md`。
 - `baseline/xref/align/quality.jsonl`：388 行，`sep-cn-xref-quality/1`；全部 `status=open`。
-- `baseline/xref/align/lex.jsonl`：662 行，`sep-cn-xref-lex/1`；`conflict_tbx` 全为 `unchecked`／`na`。
+- `baseline/xref/align/lex.jsonl`：747 行，`sep-cn-xref-lex/1`；`conflict_tbx` 全为 `unchecked`／`na`。
 - 复算：`sha256` 逐行记录 `en_sha256`／`zh_sha256`；可用脚本重算比对。`sep check xref` 不受影响（align 目录不在 xref 门禁范围内），仍 0 违规。
 
 ## 5 下一步（待批准后执行）
