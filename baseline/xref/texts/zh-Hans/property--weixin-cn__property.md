@@ -1,8 +1,9 @@
 <!-- sep-xref: {"schema": "sep-cn-xref-text/1", "id": "weixin-cn__property", "source_id": "weixin-cn", "lang": "zh-Hans", "slug": "property", "sep_edition": "Fall 2023", "retrieved": "2026-12-23"} -->
 
-# 财产权与所有权
+# 斯坦福哲学百科全书词条：财产权与所有权
 
-> 来源：新浪看点转载自微信公众号「法哲学与政治哲学论坛」，2024-10-01；https://k.sina.com.cn/article_2642308694_9d7e6e5601904xnou.html
+> 来源：新浪转载公众号「哲学园」／「法哲学与政治哲学论坛」；https://k.sina.com.cn/article_2642308694_9d7e6e5601904xnou.html
+
 斯坦福哲学百科词条
 
 财产权与所有权
@@ -51,7 +52,7 @@ By Jeremy Waldron
 
 3. 财产权是个哲学问题吗？
 
-4. 财产权的起源学
+4. 财产权的起源学
 
 5. 证成：自由与后果
 
