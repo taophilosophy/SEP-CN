@@ -1,0 +1,12 @@
+item_id	issue	evidence	impact	action
+weixin-cn__education-philosophy	en/ 为 2025-02-11 Curren 重写的另一篇文章，非 Spring 2024（Siegel/Phillips/Callan）	en/e/education-philosophy.md 首段与 src/Spring_2024 不同文；86 行 en_line 全错配	align 不可用于校对映射	禁用该条 align，待按 src 重建
+weixin-cn__impartiality	en/ 为 2026-09-17 修订版，非 Fall 2021	en_line 系统性偏移；d.p01 en_line=7 实为 2.3 节标题	align 映射整体错位	按 sentence-diff 排除差异段后仅局部可用；建议按 src 重对齐
+weixin-cn__qualia-philontier	en/ 为 2025 修订版，非 Fall 2021	d.p110 参考文献被映射到 AI 节	局部错配	同左
+weixin-cn__metaphysics	条目自述 2014-09，正文结构实为 Fall 2017；src/Fall_2014 为旧结构；en/ 又含 3.6 节	三源互不一致	src 无法校核，align 底本更晚	改标 Fall 2017 并换 src；align 暂标不可用
+zzzx__meritocracy	正文自述 2023-08-03，catalog 记 Spring 2024	49 段对约 450 英文段，段级对齐不可逐句核对	仅段落级粗对齐	登记；评价时按完整性扣分
+weixin-cn__wang-yangming	item_id/source_id 为 weixin-cn，archive 路径为 web-cn__wang-yangming	转载源为阳明心学网	来源元数据不一致	修 catalog source_id 或路径
+weixin-cn__toleration	archive 头 edition_unknown，catalog 记 Summer 2024	basis=pub-date-upper-bound	版次推定未写入正文头	统一头标
+weixin-cn__locke-political	archive 头 edition_unknown，catalog 记 Winter 2023	同上	同上	统一头标
+zh-thepaper-2024__locke-personal-identity	archive 头 edition unknown，catalog 记 Fall 2024	正文仅记 2019-02-11 首版	版次推定	统一头标
+weixin-cn__political-obligation	正文 d.p23 混入 aesthetic-judgment §1.4 整段（约 920 字）	与同仓库 aesthetic-judgment 文本逐字一致	串稿，非本词条内容	需重抓/切除并重算哈希
+zh-sif-ufpel-17203290__mohism	首段被整段当作 front-matter 剥离；授权声明插入正文句中	通读单 d 段与 src 对照	正文缺首段、句子断裂	需修切分并重跑对齐

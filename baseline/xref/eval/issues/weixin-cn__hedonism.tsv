@@ -1,0 +1,20 @@
+p_id	type	finding	evidence	suggestion	status
+hedonism#d.p01	structure	「译者：郭骏林」「校对：葛四友」「2004年4月20日首次发表；2013年10月17日做大量修订」（L7–11）三段元信息留在正文，未作 front-matter	中文原文 L7–11；align front-matter=2	剥离为 front-matter	open
+hedonism#d.p02	structure	目录残留且与正文标题重复：L19–39 先列「1／心理享乐主义／1.1 支持心理享乐主义的论证／……／3 结语」，L41 起又以「1.心理享乐主义」「1.1 支持心理享乐主义的论证」等标题重出	中文原文 L19–41；旧记录所称「整段重复」应即指此标题块	删目录块，只保留正文标题	open
+hedonism#d.p95	residue	末尾「Bibliography」及 SEP 工具区整段英文原样保留（Academic Tools／Other Internet Resources／Related Entries／Copyright © 2019 by the author；L321–343），与全篇中文体例不一致	中文原文 L209、L321–343	工具区可整体删除或注明「以下为原文工具页，未译」；Bibliography 标题宜作「参考文献」	open
+hedonism#d.p02	typo	「早在边沁之前多个世纪，享乐主义的争论就已很突出，此他之后也争论不休」：「此他之后」不成词，原文 and this has also continued after him	导言（L13）；src body.p001	改「在他之后也一直持续」	open
+hedonism#d.p04	typo	「（也见关于Pleaure的条目）」：英文单词拼错，应为 Pleasure	导言（L17）；src body.p003	改 Pleasure（或径译「快乐」条目）	open
+hedonism#d.p23	typo	「却发现是水是滚烫的」衍字「是」	§1.2（L61）	改「却发现水是滚烫的」	open
+hedonism#d.p37	typo	「善是幸福（Udaimonia）」：eudaimonia 转写误作 Udaimonia	§2.1（L89）	改 Eudaimonia	open
+hedonism#d.p38	term	「经典的效用主义者杰里米·边沁和J.S.密尔」及§3「效用主义和利己主义的伦理思想传统」：utilitarian 通行译「功利主义」，非「效用主义」	§2.1（L91）、§3（L207）	统一作「功利主义（者）」	open
+hedonism#d.p53	term	「事实调整的内在态度享乐主义（Truth-Adjusted …）」：Truth-Adjusted 应作「真值调整」，「事实」误；同段「其价值是不可还原的质量和数量的问题」亦不成句	§2.1（L121）；src body.p049	改「真值调整的内在态度享乐主义」；「其价值不可还原地取决于质量与数量」	open
+hedonism#d.p90	term	「高度调整的、事实调整的和应得调整的内在态度享乐主义」：原文 Altitude-Adjusted 系 SEP 原版误植（应为 Attitude-Adjusted，态度调整）；译文照字面作「高度调整」，并沿用「事实调整」	§2.3.1（L195）、§2.3.2（L201）；src body.p082、p085	改「态度调整（原版 Altitude 系 Attitude 之误）」并统一「真值调整」	open
+hedonism#d.p40	punctuation	「……一些意向性状态和属性的对象并不存在”（见关于意向性(Intentionality)的条目）」：引文有后引号无前引号	§2.1（L95）	补前引号	open
+hedonism#d.p42	punctuation	「强意向论蕴含着“现象性特征纯粹是一个意向性特征，而这又蕴含着“意向性特征穷尽了现象性特征”。」嵌套引号未闭合、两个「蕴含着」层次混乱	§2.1（L99）	重排引号与层级	open
+hedonism#d.p47	typo	「我不能打一个人而不打任何特定神高的人」：「神高」应为「身高」（原文 a person of some particular height）	§2.1（L109）	改「身高」	open
+hedonism#d.p54	typo	「也许有Sidgwich：127」：Sidgwick 拼错	§2.1（L123）	改 Sidgwick	open
+hedonism#d.p33	typo	「即使有些事情本身没有价值或更很坏」：「更很坏」不成词	§2（L81）	改「或很坏」	open
+hedonism#d.p83	typo	「有一些足以成 为价值的东西」：词内多出空格	§2.3.1（L183）	删空格作「足以成为价值」	open
+hedonism#d.p76	translation	「人们对信念伦理享乐主义的声明投来怀疑眼神」：原文 a profession of belief in ethical hedonism＝宣称信奉伦理享乐主义，非「信念伦理享乐主义的声明」	§2.3.1（L167）；src body.p069	改「对有人宣称信奉伦理享乐主义，投以怀疑的目光或许是恰当的反应」	open
+hedonism#d.p23	wording	「垂死之人挣扎求活」宜作「挣扎求生」；同节「士兵真正的动机是这样的一种支撑信念」漏「性」	§1.2（L63–65）	改「挣扎求生」「支撑性信念」	open
+hedonism#d.p38	wording	「它本身就,或者它对主体显得“是什么样子（what it is like）”的某个东西」：半角逗号、谓语残缺（「是……某个东西」）	§2.1（L91）	改「它本身，或它对主体所显现的『是什么样子』的某种东西」	open

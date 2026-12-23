@@ -1,0 +1,23 @@
+p_id	type	finding	evidence	suggestion	status
+adorno#d.p01	structure	作者简介（兰伯特·瑞德瓦特）、译校者简介、出处 URL、首次发表与修订日期（L9–25，共 7 段）留在正文；align 仅认领 front.p01–p02	中文原文 L9–25；align front-matter=2	交 ingest 将作者／译校者／出处／版次信息剥离为 front-matter	open
+adorno#d.p10	structure	目录块 9 行（一、生平概述…参考书目／其他网络资源／相关词条，L31–47）整块留在正文，且「一、生平概述」在 L49 再次出现；目录与正文标题重复，导致段数（216）与对齐（64 行）虚增	中文原文 L31–49；align d.p10 zh_span=11	删目录块（或按 TOC 规则剔除），正文自 L49「一、生平概述」起	open
+adorno#d.p21	structure	6 条图注作为独立正文段保留：「晚年阿多诺」「霍克海默（左）和阿多诺（右）」「卢卡奇」「《启蒙辩证法》中译本书影」「德文版《否定的辩证法》书影」「《美学理论》中译本书影」	中文原文 L53、L67、L89、L79、L127、L109	图注应标注为 figdesc 或删除，不宜计入正文段	open
+adorno#d.p24	wording	「但这些争论并没有阻止他发表了许多卷音乐批评著作」句式误：应为「并未阻止他发表多卷……」；原文 did not prevent him from publishing numerous volumes	一、生平（L57）；src body.p015	改「并未阻止他发表多卷音乐批评著作」	open
+adorno#d.p26	typo	「作者问到，怎么会这样呢？」应作「作者问道」（原文 the authors ask）	二、启蒙辩证法（L61）；src body.p016	改「问道」	open
+adorno#d.p26	structure	「写了一部对……现代性的最为透彻的批判之一（的书）」多出「（的书）」，句子成分重复	二（L61）；src body.p016	删「（的书）」	open
+adorno#d.p28	translation	「纳粹死亡集中营并不是一个反常现象，（就像）盲目的电影制片厂的电影也不是单纯的娱乐」：原文 nor are mindless studio movies innocent entertainment；「mindless」误作「盲目」，「（就像）」为擅增连接	二（L65）；src body.p018	改「……也不是反常现象；无脑的片厂电影同样并非单纯的娱乐」	open
+adorno#d.p34	wording	「通过以及超越这种确定性的否定」：原文 Beyond and through such determinate negation，「以及」误用，应为「通过并超越」	二（L77）；src body.p022	改「通过并超越」	open
+adorno#d.p34	term	determinate negation 同一节内三种译名：「确定的否定性」（L77、L131）、「确定性的否定」（L131）、「确定性否定」（L77）；原文统一作 determinate negation（bestimmte Negation）	二、五（L77、L131）；src body.p022、p042	交 073 定一名（建议「规定的否定」或「确定的否定」）并全篇统一	open
+adorno#d.p43	translation	「将他们对抽象统治的恐惧投射到假设的关于资本主义的中介上」：原文 project their fear of abstract domination onto the supposed mediators of capitalism；supposed=所谓的，非「假设的」	三、批判的社会理论（L95）；src body.p028	改「投射到所谓的资本主义中介者身上」	open
+adorno#d.p44	wording	「不是从社会性规定的使用中承诺自由从而拥有人们可以享受的真正的使用价值，而是以文化工业为中介的产品其使用价值被交换价值所替换」：不是……而是……两支结构不对等，第二支无谓语框架	三（L97）；src body.p029	按原文重排：文化工业中介的产品不是承诺摆脱社会指定的用途……其使用价值反被交换价值取代	open
+adorno#d.p46	typo	「占据了阿多诺文集一半以上的（数量）」：多余「（数量）」，且漏译原文括注 (Gesammelte Schriften)	四、美学理论（L101）；src body.p030	删「（数量）」；补「（《全集》）」	open
+adorno#d.p48	wording	「这部作品也最贴近阿多诺所推崇的一种名为“并置式呈现”……模式」缺「的」；「一个是升级过了的黑格尔主义问题」「升级过了的马克思主义问题」中「升级过了的」生硬（原文 updated）	四（L103、L105）；src body.p031、p032	改「一种名为……的模式」；「更新版的黑格尔式问题／马克思式问题」	open
+adorno#d.p60	typo	「尽管阿多诺分享有黑格尔对……思辨同一性的强调」「尽管阿多诺与马克思分享有许多人类学直觉」：「分享有」不成词，应为「分享／共有」（原文 shares）	五（L129）、六（L149）；src body.p041、p050	改「分享」「共有」	open
+adorno#d.p62	punctuation	「哲学可以释放出它们（它们的同一性超越了强加于其上的分类框架的那些对象)之中所蕴含的部分历史动力」：全角「（」配半角「)」，且插入语位置使句子不可读；原文 objects whose identity exceeds the classifications imposed upon them	五（L133）；src body.p043	重排为「释放出对象（其同一性超出强加于其上的分类）之中蕴含的历史动力」	open
+adorno#d.p63	punctuation	序数后误用顿号：「第一、认识主体本身是……」「第二、……」「第三、……」；L149 亦作「第一、」「第二、」	五（L135）、六（L149）	改为「第一，」「第二，」「第三，」	open
+adorno#d.p65	translation	「如此“矛盾”就巧妙地既不能归因于思想，也不能归因于现实」：原文 cannot be ascribed neatly to either thought or reality；neatly=干脆地／严整地，非「巧妙地」	五（L139）；src body.p046	改「恰当地说，‘矛盾’既不能干净利落地归于思想，也不能归于现实」	open
+adorno#d.p66	term	「阿多诺对康德和黑格尔两人“实践哲学”的侵占」：appropriation 译「侵占」（含贬义、指侵夺），宜作「挪用／占用」	六、奥斯威辛之后的伦理学和形而上学（L145）；src body.p048	改「挪用」	open
+adorno#d.p70	translation	「它对……在工业化晚期资本主义中起作用的权力的掌控上的无能」：原文 its inability to grasp the power at work in industrial late capitalism；grasp=把握／理解，非「掌控」	六（L149）；src body.p050	改「无力把握晚期工业资本主义中运作的权力」	open
+adorno#d.p71	wording	「阿多诺的是“奥斯威辛之后”的伦理学与形而上学」（原文 Adorno’s is an ethics and metaphysics “after Auschwitz”，直译致不成句）；同段「一个超越我们认识的世界的世界的存在」衍出「世界」；「否认乌托邦会抑制……」中 denying it 指前句「超越的世界」，非「乌托邦」	六（L151）；src body.p051	补「的研究」；改「一个超越我们所认识世界的世界」；改「否认它的存在会压制……」	open
+adorno#d.p73	translation	「那种不向可耻的实体之物投降的思想」：原文 Thought that does not capitulate before wretched existence；wretched existence=悲惨的生存，非「可耻的实体之物」。同段「这种外观[vom Scheinlosen]……是由非外观的东西[widerschiene]给予它的」德文标注错位：vom Scheinlosen 修饰「非外观」，且 widerschiene 拼写有误（应为 widerscheine）	六（L155）；src body.p053	改「不向悲惨的生存投降的思想」；按原文重排「艺术从非外观（vom Scheinlosen）获得外观……先验性在人与物上闪现[widerscheine]」	open
+adorno#d.p23	structure	「自20世纪50年代起，（阿多诺的重要著作包括：）《探究瓦格纳》……」括注为编者插入语，位置突兀，且「起」后无谓语	一（L55）；src body.p014	删括注或改为「其重要著作包括：」	open

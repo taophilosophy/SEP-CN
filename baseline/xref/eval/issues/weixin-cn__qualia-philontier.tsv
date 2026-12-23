@@ -1,0 +1,35 @@
+p_id	type	finding	evidence	suggestion	status
+qualia#d.p01	structure	译者说明、校对名单、授权邮件（英文）、词条 URL、标题与修订日期全在正文，front-matter 0 段剥离，且与英文首段对齐，p01 成为前置信息与正文混排	中文 d.p01；通读单 p01	移入 front-matter，重跑对齐	open
+qualia#d.p06	meta	「下面的条目分为十个部分」但随后目录列 12 个部分（源 Fall 2021 p002 也作 ten sections 却列 12 个标题）	中文 p06；src p002	与源文一并核为「十二个部分」或加译注	open
+qualia#d.p22	structure	目录 1–12 项与「参考文献」挤在同一段，无换行／编号分隔	中文 p22	逐条单列	open
+qualia#d.p110	structure	参考文献 110 条挤成一段（约 12,300 字符），编号「305.2.」等粘连，`___参考文献___` 用下划线；不可读	中文 p110	每条换行、规范编号	open
+qualia#d.p109	residue	段末孤立「•」	中文 p109 末	删	open
+qualia#d.p110	meta	正文后「采编 ▏Philontier编辑组」「来源 ▏飞鹭似飞」「排版 ▏莫一」「审核 ▏永方」「点击阅读原文…」「读了好文，点个“在看”」等公众号尾注留在正文	中文 p228–p238	剥离	open
+qualia#d.p110	align	对齐用 `en/q/qualia.md`（2025-09-19 修订，含第13节「Qualia and AI」），档案为 Fall 2021（12节）；d.p110 中文参考文献被映射到英文 p110「What about actual machines?」，尾部整体错位	align d.p110；en/q/qualia.md 首行	改用 Fall_2021 src 重跑	open
+qualia#d.p09	wording	「你主观地经历了某种什么样的体验的经验」重复「体验／经验」	§1	改「你主观地经历那种经验时，有某种“体验起来如何”的特征」	open
+qualia#d.p11	typo	「依此构想个例子」脱「这」	§1 (2)	改「依此构想这个例子」	open
+qualia#d.p22	typo	「纳入清单来?」脱「进」／不成句	§2 末	改「纳入清单进来？」	open
+qualia#d.p24	translation	「黑白相间的房间」误译 black-and-white room（黑白／无彩色房间），非条纹	§3 Mary（src p032）	改「黑白房间」	open
+qualia#d.p24	person	「他的绑架者」应为「她的绑架者」（Mary 为女性）	§3	改「她」	open
+qualia#d.p24	typo	「黑白显视器」应为「显示器」	§3	改「显示器」	open
+qualia#d.p30	translation	「能力假设，正如它经常被认为的」原文 as it is often called，应为「正如它通常被称呼的那样」	§3 Ability Hypothesis（src p038）	改	open
+qualia#d.p30	typo	「我们的对…知识」衍「的」	§3	改「我们对…的知识」	open
+qualia#d.p42	typo	「承担此这般」应为「如此这般」	§4	改	open
+qualia#d.p48	translation	「有知觉生物的完全缺失感受质的功能性复制品」修饰语错挂，原文 functional duplicates of sentient creatures, duplicates that entirely lack qualia	§4 China-body（src p055）	改「完全缺失感受质的有知觉生物的功能性复制品」	open
+qualia#d.p50	translation	「强吞苦果」误译 bite the bullet，宜「硬着头皮接受／咬紧牙关」	§4	改	open
+qualia#d.p52	typo	「也当然也没有」衍「也」	§5 首	改「当然也没有」	open
+qualia#d.p54	wording	「另一种追随者最近在增加的观点」不成句，原文 Another view that has been gaining adherents of late	§5	改「另一种近来追随者日增的观点」	open
+qualia#d.p64	wording	「感受质其实是被表征的性质进入其中的那种体验的表征性内容」句法冗赘难解，原文 qualia are the representational contents of experiences that the represented qualities enter into	§7	改「感受质其实是被表征的性质所进入的那些经验的表征性内容」	open
+qualia#d.p68	translation	「这种经验应该是红色的」误译 the experience is of red；应为「该经验是关于红色的」	§7 末	改	open
+qualia#d.p69	term	「感质爱好者」「感质」与全篇「感受质」不一致；译者注「认为感质不能被物理地解释者」不成句	§7 末	统一「感受质」；改「认为感受质不能被物理解释的人」	open
+qualia#d.p78	citation	「Davison，1986」应为 Davidson（Donald Davidson）	§8 Swampman（src p078）	改 Davidson	open
+qualia#d.p80	typo	「早先的的」叠字	§8 Inverted Earth	改「早先的」	open
+qualia#d.p83	translation	「这些问题包括」应为「这些答复包括」（These involve either denying…）	§8 末	改「这些答复包括」	open
+qualia#d.p85	typo	「它们的的一些属性」叠字	§9	改「它们的某些属性」	open
+qualia#d.p87	person	「比尔布鲁尔」应为「比尔·布鲁尔」；「威廉菲斯(William Fish)」应为「威廉·菲什」	§9	统一译名	open
+qualia#d.p91	wording	「一条比它的平面长，距离远」语义不清；原文 one longer and more distant than its plane 亦费解，宜按错觉图示改写	§9（src p092）	改「一条更长、所在平面更远」	open
+qualia#d.p91	translation	瀑布错觉「水似乎在移动，但却没有同时移动」义反，原文 appears to be moving and not moving at the same time	§9	改「同时看起来既在动又不在动」	open
+qualia#d.p94	typo	「只有在意义(2)-(4)的感受质被否定」衍「在」	§10	改「只有意义(2)–(4)的感受质被否定」	open
+qualia#d.p110	citation	参考文献「No?s」应为「Noûs」（两处）	参考文献第 7、73 条；src bib p113	改 Noûs	open
+qualia#d.p39	wording	「即使物理主义者承认现象意识状态，与内在的…并不严格等同」逗号断句致不成句	§3 末（src p047）	删逗号	open
+qualia#d.p72	wording	「相反，有时则被认为感受质与…是同一的」缺主语	§7 末	改「有时人们则认为」	open

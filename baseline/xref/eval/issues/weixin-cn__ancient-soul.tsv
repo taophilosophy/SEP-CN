@@ -1,0 +1,13 @@
+p_id	type	finding	evidence	suggestion	status
+ancient-soul#d.p01	structure	选译说明成正文首行，且与英文正文首段错配（ratio=0.006）	通读单 d.p01「本文选译自…作者是Hendrik Lorenz」；英为 body 首段	选译说明入 front-matter	open
+ancient-soul#d.p02	structure	原词条 URL 独立成段（ratio=0.012）	「原词条url: https://plato.stanford.edu/…」	入 front-matter	open
+ancient-soul#d.p03	structure	作者/译者简介段（ratio=0.056）	「作者系普林斯顿大学哲学教授…译者蒋旻霏…」	入 front-matter	open
+ancient-soul#d.p01	align	正文首段未获对齐：英文 body.p001 被配给选译说明，d.p05 起整体前移一行	通读单 d.p01 英为正文首段，d.p05 英为正文第 2 段	剥离 front-matter 后重对齐	open
+ancient-soul#d.p01	meta	题名标注「翻译」，实为节译（仅 18 段，正文止于《理想国》灵魂理论），非全篇	标题「翻译 | 《斐多》中的灵魂理论」；文本止于 d.p18	注明「节译」并交 073 记录完整性口径	open
+ancient-soul#d.p05	wording	「格劳孔被苏格拉底的问题大吃一惊」句式	「格劳孔被苏格拉底的问题大吃一惊」	改「被…问题吓了一跳」或「对…大吃一惊」	open
+ancient-soul#d.p08	typo	「其一种事物可感」应为「其一」	「其一种事物可感，由部分构成」	改「其一」或「其中一种」	open
+ancient-soul#d.p10	term	「出于其本性（natural）」词性误置；原文 by its nature	「灵魂出于其本性（natural）…」	改「就其本性（by its nature）而言」	open
+ancient-soul#d.p11	wording	「灵魂不仅仅是取决于…而处于某种状态之中」语序	「灵魂不仅仅是取决于其所关注的对象类型而处于某种状态之中」	改「灵魂的状态并不仅仅取决于…」	open
+ancient-soul#d.p16	punctuation	「Lovibond1991，49」缺空格	「（与Lovibond1991，49相反）」	改「Lovibond 1991, 49」	open
+ancient-soul#d.p17	typo	「相当共洽」应为「相当相容／共容」	「…的观点是相当共洽的」	改「相容」	open
+ancient-soul#d.p18	typo	「或着说」应为「或者说」	「似乎是单个统一主体的活动，或着说…」	改「或者说」	open

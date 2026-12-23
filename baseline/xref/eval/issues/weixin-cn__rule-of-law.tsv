@@ -1,0 +1,23 @@
+p_id	type	finding	evidence	suggestion	status
+rule-of-law#d.p01	structure	正文前元信息未剥离：作者、译者、来源 URL 及英文行「﹡First published June 22, 2016.」（L16–24）；该英文行与全篇中文体例不合	中文原文 L16–24；align front-matter=5	剥离元信息；英文出版行可删或译	open
+rule-of-law#d.p01	structure	目录 35 行（L30–76，1. 诸理想之一 … 9. 法治与法律的概念）以 section-extra 形式留在归档正文，并与正文标题重复（align x376–x393 记 section-extra/needs-human-section）	中文原文 L30–76；align x376–x393	按 TOC 规则剔除目录块	open
+rule-of-law#d.p12	person	「詹姆斯·哈灵顿（1656）」：James Harrington 通译「哈林顿」	§3（L96）；src body.p034	改「哈林顿」	open
+rule-of-law#d.p08	typo	「普通人所关注的特征并未必就是法律哲学家……强调的特征」：「并未必」多字，应「未必」	§2（L88）；src body.p031	改「未必」	open
+rule-of-law#d.p42	translation	「他认为“一致性和善要比恶更有亲和力”」：原文 coherence and goodness [had] more affinity than coherence and evil，对照项是「一致性与恶」，不是「善与恶」	§3.6（L156）；src body.p058	改「一致性与善的亲缘，胜过一致性与恶」	open
+rule-of-law#d.p54	translation	「立法程序仅仅是通过在一个决定产生特定法律的集会中聚集的一群人的德行产生法律」：原文 produces law simply by virtue of a bunch of people … deciding，by virtue of＝凭借，误读为「德行」	§4（L180）；src body.p069	改「立法程序不过是凭一群人在集会中决定要产生某部法律而产生法律」	open
+rule-of-law#d.p39	translation	「但它确实要求国家行为是可量化的」：原文 it does require that state action be calculable；calculable＝可计算、可预期，非「可量化」	§3.5（L150）；src body.p056	改「可计算／可预期」	open
+rule-of-law#d.p46	wording	「它使一种通过普通人的能动性而非借助操纵或恐怖而短路的治理模式成为可能」：「短路」的主语被误置为「治理模式」，原文 short-circuiting it through manipulation or terror	§3.6（L164）；src body.p062	改「它使一种经由普通人的能动性、而非靠操纵或恐怖将其短路的治理模式成为可能」	open
+rule-of-law#d.p47	translation	Finnis 引文漏译 ex hypothesis（按假设／理论上）：「而这些价值正是被暴君所轻视的」	§3.6（L166）；src body.p063	补「（理论上）暴君正蔑视这些价值」	open
+rule-of-law#d.p123	typo	「需要来自国际法及其所代表权力的的保护」：衍字，两个「的」	§8.5（L318）	删一个「的」	open
+rule-of-law#d.p118	wording	「这使得法律的健全和维护的社会参与更有可能」：主宾颠倒，原文 This makes social participation in the integrity and upholding of law more likely	§8.3（L308）；src body.p122	改「这使社会更有可能参与法律的健全与维护」	open
+rule-of-law#d.p25	typo	「（Federalist Papers,§47）」逗号后缺空格；同段「（如，Raz 1977）」标点不合中文体例	§3.3（L122）；src body.p046	改「（Federalist Papers, §47）」；「（如 Raz 1977）」	open
+rule-of-law#d.p64	translation	「杰里米·边沁……概括批评了习惯法」：原文 famously criticized the common law；famously＝著名地／猛烈地，非「概括」	§5.1（L200）；src body.p073	改「著名地（或猛烈）批评了习惯法」	open
+rule-of-law#d.p60	punctuation	「八个形式原则：（1964；另见Finnis1980：270-1；Rawls1999：208-10；Raz1979 [1977]：214-18）普遍性；……」冒号与括注位置错乱，且 Finnis1980／Rawls1999／Raz1979 缺空格	§5.1（L192）	改为「八个形式原则（1964；另见 Finnis 1980: 270–1…）：普遍性；……」	open
+rule-of-law#d.p90	person	同一人名三种译法：「汤姆·宾汉姆」（L234、L238）、「汤姆·宾汉」（L252）、「宾汉姆」（L256）；原文 Tom Bingham	§5.3（L234）、§6（L252–256）	统一作「汤姆·宾汉姆」	open
+rule-of-law#d.p106	wording	「非常多的现代立法仅仅是一个框架性的法规制定机构」：原文 a great deal of modern legislation consists simply of a frame-working statute authoring agencies…，主语与表语错配	§7（L286）；src body.p115	改「大量现代立法不过是授权机构制定细则的框架性法规」	open
+rule-of-law#d.p130	residue	「Bibliography」标题及全篇参考文献（L334–486）保留英文；与中文体例不合（文献不译可接受，标题与说明宜译）	中文原文 L334 起	标题作「参考文献」；如需保留英文文献，加一句说明	open
+rule-of-law#d.p100	wording	「尊重那些规范所适用于的，有能力解释自我的个体的尊严」：「所适用于的」应为「所适用的」	§6（L272）	改「尊重那些受规范约束、能够自我解释的个体的尊严」	open
+rule-of-law#d.p108	wording	「有时，因为明确而勇敢的道德判断不去夸大法律要求的重要性是很重要的」：原文 Sometimes it is important, for the sake of clear and courageous moral judgment, not to exaggerate the importance of something being required by law，译句因果与主语错乱	§7（L288）；src body.p116	改「有时，为了明确而勇敢的道德判断，不夸大『法律要求』的重要性是很重要的」	open
+rule-of-law#d.p120	wording	「紧急情况要求更为强硬和程序上更为简便风格的国家行动」：原文 more peremptory and less procedurally laborious，译入「风格」且「强硬」失当	§8.4（L312）；src body.p123	改「紧急情况要求比常规时期更专断、程序上更省力的国家行动」	open
+rule-of-law#d.p130	wording	「合法性代表了对我们文明中出现的法律一系列的特殊关注」：缺「的」，原文 legality represents a particular set of concerns about law that have emerged in our civilization	§9（L332）；src body.p130	改「合法性代表着对我们文明中形成的法律的一整套特定关切」	open
+rule-of-law#d.p31	wording	「正是法治使英国的统治区分与法国的行政治国以及比利时等国纸面宪法的虚假抽象相区分」：「统治区分」应为「治理」，「行政治国」生硬；原文 distinguished governance in England from the executive domination of droit administratif in France and from the fatuous and abstract certainties of paper constitutions	§3.4（L134）；src body.p049	改「法治曾使英国的治理既区别于法国行政法式的行政专断，也区别于比利时等国纸面宪法那种虚妄而抽象的确定性」	open

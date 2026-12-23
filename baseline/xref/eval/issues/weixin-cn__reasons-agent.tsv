@@ -1,0 +1,37 @@
+p_id	type	finding	evidence	suggestion	status
+reasons-agent#d.p01	structure	首段把「王甫凡（5-7节）／校对：葛四友／2005年8月11日首次发表；2017年7月11日修订」等前置信息并入正文，段末又接「参考书目…注释」目录，正文标题未单列	通读单 d.p01；src p001／front matter	前置信息移入 front-matter，目录剥离后重跑对齐	open
+reasons-agent#d.p01	structure	目录与正文标题重复，节号「1」与标题「基于原则的观念」拆成独立段，全文无标题层级	通读单 d.p01、d.p41；中文 p17–43	节号与标题合并为 heading；目录单列	open
+multiple	residue	微信术语卡碎片成段插入正文（d.p15「在／内」、d.p18「我的」、d.p24「伦理／利己主义／他的／效用／主义／（」、d.p38「主观／不／可／能」、d.p104「并不／为了／避免被看作是不／理性的」等），d.p145–d.p152 还重复正文词句	通读单 d.p15、d.p18、d.p24、d.p104、d.p145–152	删除术语卡碎片，保留正文	open
+reasons-agent#d.p172	residue	结论后「Bibliography」未译；p229–p239「Academic Tools」「How to cite this entry.」「Preview the PDF…」「Look up…」「Enhanced bibliography…」「Other Internet Resources」「Related Entries」「Acknowledgments」及致谢句整块英文残留	中文 d.p172、d.p229–d.p239；src p015–p018	译出或按 front-matter 剥离	open
+reasons-agent#d.p174	align	参考文献起与英文脚注错配：d.p174 中文 Broome 对应 src note 1，d.p229 中文 Williams 对应 note 9，整段注文／书目错位	通读单 d.p174–d.p251；align.jsonl	重跑 align，以 Fall 2017 书目／脚注为锚点	open
+reasons-agent#d.p55	translation	佩蒂特引文首句「为行为者提供的是这种理由的话，就会观察到他承诺…」不成句，原文为「It is the sort of reason provided for an agent by the observation that he promised…」	§2 Pettit 引文（src p035）	改「它是因观察到行为者承诺做所提及的行为…而为其提供的理由」	open
+reasons-agent#d.p67	typo	「可以识别们」脱「它」	§3 Dancy 引文	改「可以识别它们」	open
+reasons-agent#d.p76	term	hedged moral principle 译「有限（hedged）的道德原则」、hardy particularist 译「刚性(hardy)特殊主义者」；hedged 应为「有保留／带限定条件的」，hardy 应为「强硬／坚定的」	§4（src p047）	改「有保留的道德原则」「强硬的特殊主义者」	open
+reasons-agent#d.p76	typo	「模定（craft）」不成词	§4 末	改「构造／打造」	open
+reasons-agent#d.p76	translation	「内格尔是根据纳入的普遍原则作出区分」漏译「his conception of universality」；「我们要有不同的方式」应为「我们需要一种不同的方式」	§4 首（src p047）	改「内格尔是根据包含其普遍性观念的原则作出区分」	open
+reasons-agent#d.p79	translation	「F是大概这样的一个事实」把「to the effect that」误译为「大概」；同误见 d.p86	§4 (P)（src p048）	改「F 是这样一种事实：…」	open
+reasons-agent#d.p80	translation	「这一情境没其他特征无法解释为什么F不是一个理由」双重否定致义反（原文 no other feature explains why F is not a reason）；「并不蕴涵道德思想和判断具有可能性就预设了这些原则」语序颠倒（原文说这些原则被道德思想的可能性所预设）	§4（src p049）	改「没有任何其他特征解释为什么F不是理由」；改「并不蕴涵道德思想和判断的可能性预设了这些原则」	open
+reasons-agent#d.p100	wording	「只有行为理由…才被算作理由时，它就是内在理由」不成句，just in case 未译出	§5（src p061）	改「当且仅当…时，它才是内在理由」	open
+reasons-agent#d.p104	typo	「有用刻」脱「画」	§5 末	改「有用刻画」	open
+reasons-agent#d.p110	term	DR 译名混用：「慎思者相关的」与「慎思者相对」	§5 DR/DN 段	统一「慎思者相对」	open
+reasons-agent#d.p112	translation	BN 释义错乱：「BN—'binding neutral'中立的约束力」；漏译 BR「binding relative／约束力相对」；「一种原则划分了…的原则」不成句	§5（src p067）	改「BN（约束力中立）」「BR（约束力相对）」，理顺句	open
+reasons-agent#d.p112	typo	「DR/DN中立区分」应为「DR/DN区分」	§5	删「中立」	open
+reasons-agent#d.p127	typo	「行为者可都有理由」衍「可」	§5 (A) 后	改「行为者都有理由」	open
+reasons-agent#d.p136	translation	漏译否定：「理由谓述包含自由行为者变量的准则」原文为「the reason predicate not contain a 'free agent variable'」；应作「不包含自由行为者变量」	§5（src p078）	补「不」	open
+reasons-agent#d.p138	citation	Korsgraad 拼写错，应为 Korsgaard	§5	改 Korsgaard	open
+reasons-agent#d.p138	wording	「由此不难看出，…如何容易与私人／公共区分相混淆后，这一区分为什么…」句法破碎	§5	改写为「…从而这一区分为何会与 AR/AN 区分相混淆」	open
+reasons-agent#d.p140	wording	「这样说不是我们事实上会拒绝那个观念」不成句	§5 末	改「这并不是说我们事实上会拒绝那个观念」	open
+reasons-agent#d.p147	typo	「不同点在于不是相对的不是拥有理由的行为者」双「不是」	§5 小结第 4 条	改「不同点在于相对的不是拥有理由的行为者」	open
+reasons-agent#d.p149	translation	小结第 5 条「个人与非个人」应为「私人与非私人」（private/non-private）	§5 小结（src p086）	改「私人与非私人」	open
+reasons-agent#d.p156	punctuation	「不管其后果如何。”」多余右引号	§6 首	删引号	open
+reasons-agent#d.p156	typo	「（这显然义务论的种简陋形式」脱「是」「一」	§6 首	改「这显然是义务论的一种简陋（严苛）形式」	open
+reasons-agent#d.p164	typo	「能起成功」应为「能够成功」	§6 末	改「能够成功」	open
+reasons-agent#d.p166	typo	「问做了题」语序错乱；「受此其论证」衍字	§7 前	改「问题做了研究」「受其论证」	open
+reasons-agent#d.p166	typo	「范围其强度」脱「和」	§7 前	改「范围和强度」	open
+reasons-agent#d.p167	person	「西季维克」与 d.p70「西季威克」不一致	§6	统一「西季威克」	open
+reasons-agent#d.p168	typo	「必须理理解」衍「理」	§6 末	改「必须理解」	open
+reasons-agent#d.p168	translation	「行为者在任何给定时间点的行动都只要符合义务论规则来最好促进…」误译原文「can best promote … only by acting in accord with …」；「good will）」引号未闭合	§6 末（src p095）	改「行为者在任何给定时刻只有依照合适的义务论规则行动，才能最好地促进…」，补引号	open
+reasons-agent#d.p172	typo	「如何解后果主义者与义务论者的分裂」脱「决／释」	§7 结论	改「如何解释」	open
+reasons-agent#d.p143	term	小结「内部的／外部的」与正文「内在理由与外在理由」不一致	§5 小结	统一「内在／外在」	open
+reasons-agent#d.p129	wording	「斯坎伦不辞辛劳地论证」原文 argued at some length，宜「详尽地论证」；「我们允许这种混同是错误的」不成句	§6 前	改「详尽地论证」「我们认为这种混同是错误的」	open
+reasons-agent#d.p135	residue	「去做B（Bing）」「去促进B（promote Bing）」英文／术语残留，Bing 为动词 B 的动名词	§6	改「做 B」「促进 B 的发生」	open

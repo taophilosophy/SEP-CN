@@ -1,0 +1,24 @@
+p_id	type	finding	evidence	suggestion	status
+school-names#front.p02	meta	开篇段与“校对：马源”黏连，被剥离为前置元信息，正文首段未进入通读	md 第9行；src School of Names p001	拆元信息，恢复首段并参与对齐	open
+school-names#d.p01	residue	英文授权声明混入正文，保留“~School of Names~”标记	md 第11行	移出正文并去“~”	open
+school-names#d.p03	typo	“反对他们他们纯理论的、间或轻率的探究”叠字“他们他们”	md 第15行	删其一	open
+school-names#d.p03	structure	节标题“1. 背景和概述”黏在段末	md 第15行	标题独立	open
+school-names#d.p04	citation	“（《汉书》卷三十《书论》）”	《汉书》卷三十为《艺文志》（Treatise on Literature）	改《汉书·艺文志》卷三十	open
+school-names#d.p07	wording	“他们与希腊的智者学派确实有表面上的相似之处，（因为）至少这两个群体都被各自的敌人所描述。”	md 第23行	删“（因为）”，补足“被敌人描述”的宾语	open
+school-names#d.p16	typo	“名辨理论”应为“名辩理论”（全文另有“名辩学派”）	md 第41行	统一“名辩”	open
+school-names#d.p20	structure	节标题“2.2 坚与白”黏在段首	md 第49行	标题独立	open
+school-names#d.p24	wording	““可不可”是邓析的标志性（理论）”括号夹注残留	md 第57行	改“标志性理论”	open
+school-names#d.p29	structure	节标题“3. 邓析”与正文粘连，出现“邓析邓析”	md 第67行	标题独立，删重复	open
+school-names#d.p30	term	“《左氏春秋》”与同段“《左传》”不一致	md 第69行	统一《左传》	open
+school-names#d.p39	term	“尹文提出，“官”有四种品行”，下文论“士”	src 论“士”四行	改“士”（“官”为误）	open
+school-names#d.p46	citation	“（《史记》第130 卷）”	《史记》130 为篇	改“第130篇”	open
+school-names#d.p47	structure	节标题“5. 惠施”粘连成“惠施惠施”	md 第103行	标题独立	open
+school-names#d.p59	punctuation	“（汉森（Hansen） 1992: 262）。”嵌套括号与句号错位；同d.p87“（Hansen（262）”、d.p101“（（Harbsmeier）”	md 第127、187、211行	改“（Hansen 1992: 262）”	open
+school-names#d.p61	structure	十个论题压平为一段（“1. 至大无外… 10. 泛爱万物…”）	md 第131行	分行排列	open
+school-names#d.p69	wording	“那么我们对自己的任何关怀（ai，爱）也应该针对其他所有的万物”	src “our care should extend to all other things”	改“对任何事物的关爱都应扩展到万物”	open
+school-names#d.p92	structure	节标题“6. 公孙龙”粘连成“公孙龙公孙龙”	md 第193行	标题独立	open
+school-names#d.p122	punctuation	“论据 4“ 以“ 有白马为有马” ，谓…”引号破碎、标题与引文合并	md 第253行	重排	open
+school-names#d.p127	translation	“拒绝区分“[同类]白马不是 [同类]马”这一真实陈述与“白马不是[同类]马”这一虚假陈述”两条引文几乎相同，真/假对立无从分辨	md 第263行	前者改“白马是[同类]马”，与后者形成真/假对照	open
+school-names#d.p130	structure	节标题“7. 道家批判”黏在段首；“《庄子》第二卷”应为“第二篇”	md 第269行	标题独立；“卷”改“篇”	open
+school-names#d.p142	punctuation	“......”六点半角省略号；“(《庄子·齐物论》，英文见葛瑞汉（Graham））”半角括号且无页码	md 第293行	改“……”与全角括号	open
+school-names#d.p144	punctuation	“…故以坚白之昧终。”。”引文末多一句号	md 第297行	删多余句号	open

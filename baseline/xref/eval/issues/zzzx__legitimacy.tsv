@@ -1,0 +1,25 @@
+p_id	type	finding	evidence	suggestion	status
+legitimacy#sx.p01	meta	文首保留“致谢：”“译校者简介：”“出处：”及“2010年4月29日初版；2023年12月11日实质性修订”等元信息	归档第13–31行；通读单 sx.p01	移入 front-matter 或删除，正文从“政治正当性是政治建制的优点……”起	open
+legitimacy#sx.p01	structure	目录块未剥离，“参考文献”标签夹在导言末尾，并与§1标题连排（“国际的和全球的语境。参考文献 1.政治正当性的描述性概念和规范性概念”）	归档第37–71行；通读单 sx.p01	将目录移至文首或删除；去掉“参考文献”这一目录尾项；§1标题独立	open
+legitimacy#h27	meta	图片说明“1690年版洛克《政府论》书影”被当作节标题	通读单 h27；归档第97行	删除图注或移入图片元数据，不进入标题层级	open
+legitimacy#sx.p01	meta	正文夹有单词式图片说明：“韦伯”“卢梭”“边沁”“诺齐克”“哈贝马斯”“康德”	归档第75、123、167、207、269、305行	删除这些图片说明，保留正文	open
+legitimacy#s5.2.p15	structure	§5.2 正文段落吞入“注释：”全部27条注释、“参考书目：”及全部英文文献条目（该段 ratio=12.535；后续 p87/p117/p174/p189/p192/p203/p206 均为文献条目）	通读单 s5.2.p15、s5.2.p87 等；归档第327–705行	将注释、参考书目各自分节；文献条目独立为文末 Bibliography，不得并入§5.2正文	open
+legitimacy#s5.2.p211	residue	“相关词条”下保留整行英文词条列表	归档第709行	译为中文或按体例删除	open
+legitimacy#s1.p01	align	“因此，政治权威预先存在于自然状态中……”实为§2.1 洛克论述的续文（源 order 28），却因图片说明被当作标题而归入§1；同组 s1.p05–p07（拉兹）亦误挂§1	通读单 s2.1.p02 末句“社会契约将每个人……移交给一个特定的政治体”，紧接 s1.p01“因此……”；Winter 2023 源 order 28 属 2.1	重切§2.1，把图注移出标题识别，s1.p01–p07 改挂 2.1	open
+legitimacy#s2.1.p02	translation	“享有平等的权力……的状态”误译“a state of equal right”；right 应作“权利”	Winter 2023 源 order 27：“a state of equal right, all being kings.”	改“享有平等权利……的状态”	open
+legitimacy#s2.2.p08	translation	“任何一种公共法律的合法权性”既非原文“conformity with right”（与权利的相符性），且“合法权性”不成词	Winter 2023 源 order 41：“as the test ‘of any public law’s conformity with right’”	改“作为检验任何一种公法是否合乎权利的基准”	open
+legitimacy#s2.2.p10	translation	“对笔法（指‘表达’——译者注）自由的坚持”误译“freedom of the pen”；pen 指写作/出版，非“笔法”	Winter 2023 源 order 43：“his insistence on freedom of the pen”	改“对写作自由（或出版自由）的坚持”	open
+legitimacy#s2.3.p03	term	“而非（基于特定关系而产生的）责任（obligation）”中 obligation 应译“义务”；前文已用“义务”译 obligation，此处“责任”与 liability 混淆	Winter 2023 源 order 49：“the capacity to create a liability …, but not an obligation”	改“而非义务（obligation）”	open
+legitimacy#s3.2.p05	term	“把公共理性理解为……的理性”“公共理性是所有理性人都将会赞同的理性”把 reasons 误作“理性”；此处是“公共理由（public reasons）”	Winter 2023 源 order 64：“understand public reasons as reasons that attract a—hypothetical—consensus”	改“把公共理由理解为……的理由”“公共理由是……的理由”	open
+legitimacy#s3.2.p09	typo	“《社会契约论》（Social Contrast）”英文书名拼写错误，应为“Social Contract”	归档第193行；Winter 2023 源多处作 Social Contract	改“Social Contract”	open
+legitimacy#s3.2.p10	term	“反映作为对共同善的一种理解的众意（a citizen's general will）”名实不符：英文括注是 general will（公意），中文却作“众意”（will of all）	Winter 2023 源 order 69：“a citizen’s general will, which reflects an interpretation of the common good”	改“一个公民的公意（a citizen's general will）”，或保留“众意”并加译注说明与“公意”之别	open
+legitimacy#s3.3.p06	typo	“密尔论证到”“反对到”“拉丰论证到”等把“论证道”误作“论证到”，同类错误见 s3.3.p13、s4.1.p06、s4.1.p11	归档第211、213、225、245行	统一改“论证道”“反对道”	open
+legitimacy#s3.3.p08	typo	“韦尔曼论证为”不成词，应为“论证”	归档第215行	改“韦尔曼论证”	open
+legitimacy#s3.3.p10	translation	“并非只有何为正确的政治决断这一问题，还有被理解为那些能使功利最大化……（的决断）”把“whether construed as”误作“还有”，句子断裂	Winter 2023 源 order 79：“whether construed as those that maximize utility, honor our duties, or realize some perfectionist ideal”	改“无论将其理解为使功利最大化、履行义务，还是实现某种至善理想的决断”	open
+legitimacy#s4.p01	typo	“当代政治哲学主要的替换性观点”中“替换性”应为“替代性”	归档第229行	改“替代性观点”	open
+legitimacy#s4.1.p02	wording	“它认为政治平等不如影响了至善论的标准的那种其他种类的平等重要”语序混乱，定语层层套叠	Winter 2023 源 order 85：“it treats political equality as less important than the other kinds of equality that inform the perfectionist standard”	改“它把政治平等看得不如其他塑造至善论标准的平等种类重要”	open
+legitimacy#s4.1.p06	typo	“民主决断可以优于……（所做出的）的决断”叠用“的”	归档第243行	删去一个“的”，改“所做的决断”	open
+legitimacy#s4.1.p06	translation	“鉴于洪露和斯科特·佩奇（Lu Hong, Scott Page 2004）的研究成果论证道”误译“draws on work by”，且 Lu Hong 被拆成中文姓名“洪露”	Winter 2023 源 order 89：“draws on work by Lu Hong and Scott Page (2004)”	改“借鉴 Lu Hong 与 Scott Page（2004）的研究论证道”；人名按原文作“陆洪”或保留 Lu Hong	open
+legitimacy#s4.1.p06	structure	§4.2 标题“4.2民主正当性的纯粹程序主义概念”被并进§4.1 末段，与后文“根据民主正当性的纯粹程序主义概念……”连排	通读单 s4.1.p06 末尾；归档第247–249行	将“4.2民主正当性的纯粹程序主义概念”独立为节标题	open
+legitimacy#s5.1.p02	person	“托马斯·纳格尔（Thomas Nagel 2005）”与同文“内格尔（Nagel，1987）”译名不一致	归档第135行“内格尔（Nagel，1987）”；第285行“托马斯·纳格尔”	统一为“托马斯·内格尔（Thomas Nagel）”	open
+legitimacy#s5.2.p13	person	“约书亚·柯亨和查尔斯·萨贝尔”与同段“科恩和萨贝尔”译名不一致，同一 Cohen 两种写法	归档第313行	统一为“约书亚·科恩（Joshua Cohen）”	open

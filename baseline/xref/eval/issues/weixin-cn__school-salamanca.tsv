@@ -1,0 +1,25 @@
+p_id	type	finding	evidence	suggestion	status
+school-salamanca#d.p10	structure	节标题以“//萨拉曼卡大学”伪标记出现（全文九节均用“//”），与目录“一、…”不衔接	md 第46行；第76、90、110、160、192、210、228行同	改为“一、萨拉曼卡大学”等规范标题	open
+school-salamanca#d.p13	person	“国王贤明者阿方索十世（“el Sabio”Alfonso IX）”	src Alfonso X（智者）	改 Alfonso X；与上文“阿方索九世（Alfonso IX）”区分	open
+school-salamanca#d.p20	term	“萨拉曼卡学院的作家们”	School 应为“学派”	改“萨拉曼卡学派的作家”	open
+school-salamanca#d.p25	structure	节标题“//耶稣会士的角色”与上段被并为一个对齐单元	md 第74–76行	标题独立	open
+school-salamanca#d.p27	typo	“多明戈·巴内兹（Domingo Bañez ，1528-1604年）”逗号前多空格；Bañez 应为 Báñez	md 第78行	改“Domingo Báñez，1528–1604年”	open
+school-salamanca#d.p28	term	“讨论救援的会议”“论救援”（De auxiliis）	De auxiliis 论恩典辅助	改“论恩典辅助（De auxiliis）”	open
+school-salamanca#d.p29	typo	“耶稣会士相较多米克修士”	应为“多米尼克修士”	改	open
+school-salamanca#d.p31	residue	独立数字行“4”“5”“8”混入正文并与“//神学和教会法”合并	md 第88、108、208行	删页码/节号残留	open
+school-salamanca#d.p36	typo	“一个“自足的”的共同体”叠“的”	md 第96行	删一“的”	open
+school-salamanca#d.p37	term	“圣礼权来自诸师徒”	应为“众使徒”	改	open
+school-salamanca#d.p41	structure	节标题“//自然法、政治理论与国际法的 / 兴起”断为两段	md 第110–112行	合并标题	open
+school-salamanca#d.p48	wording	“他将法律视为由“理性和启蒙”，而非仅仅意志所拟订”引号与句法破碎	md 第120行	改“由理性所拟订，而非仅由意志”	open
+school-salamanca#d.p57	typo	“因为它在没有正当理的情况下”	缺“由”	改“没有正当理由”	open
+school-salamanca#d.p67	wording	“他驳斥英格兰国王詹姆士一世的檄文”	檄文误	改“辩护/驳论”	open
+school-salamanca#d.p76	wording	“君王相信其战争正义并不充分的观点”语病；“捕获用于出口的奴隶的装置”	src apparatus	改“君王相信其战争正义，但这信念并不充分”；“装置”改“做法/机制”	open
+school-salamanca#d.p77	term	“《论照管》（De caritate）”	De caritate 为《论爱德》	改《论爱德》	open
+school-salamanca#d.p80	typo	“天上即是奴隶”	应为“天生即是奴隶”	改	open
+school-salamanca#d.p82	typo	“既包括西班牙裔也美洲印第安居民”缺“包括”；“另一位批判征服人”	md 第188行	改“既包括西班牙裔也包括美洲印第安居民”；“另一位批评征服的人”	open
+school-salamanca#d.p83	citation	“（创世记9：20-7）”应为9:20–27；“裸体幕中”语病；“耐人寻味地是”	md 第190行	改“创世记9:20–27”“赤身而卧”“耐人寻味的是”	open
+school-salamanca#d.p85	wording	“市场在反任何理性计划经济过程的企图时的重要性”语病	md 第194行	改“市场在抵制任何理性计划经济尝试时的重要性”	open
+school-salamanca#d.p96	term	“佩特鲁斯·希斯帕努斯”与同段“佩特鲁斯·伊斯帕努斯”不一致；“亚里斯多德”与“亚里士多德”并用；“（参考1993；德奥斯1983）”缺作者	md 第216行	统一译名；补“（Knuuttila 1993）”	open
+school-salamanca#d.p101	term	“《形而上学争议》”与“《形而上学争论》”同篇异译；标题“//萨拉曼卡学派的影响”并入此段	md 第226–228行	统一书名；标题独立	open
+school-salamanca#d.p107	wording	“被人（迪昂1913, 555-562）视为现代力学思想先驱”	md 第238行	改“被杜昂（Duhem 1913: 555–562）视为”	open
+school-salamanca#d.p117	punctuation	参考文献用中文逗号衔接英文条目（“，1988”“，2004”）	md 第262、266、268、272行	改分号或另起条目	open

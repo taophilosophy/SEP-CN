@@ -1,0 +1,21 @@
+p_id	type	finding	evidence	suggestion	status
+locke-personal-identity#d.p01	structure	正文之前把英文标题与英文首版信息“Locke on Personal Identity / First published Mon Feb 11, 2019, by Jessica Gordon-Roth”原样保留，随后又重复中文标题与“首版于2019年2月11日星期一”；“作者致谢”“译者说明”及术语对照表（substance-实体…agent-主体）均作为正文段落混排	archive 第11–29行；src Fall 2024 body.p001 无此内容	英文标题行删去或译出，致谢、译者说明与术语表单列为前置内容并与正文分开	open
+locke-personal-identity#d.p11	structure	双语目录整段插入正文：第33–49行先列英文节题“1. Locke on Persons and Personal Identity: The Basics”，紧接中文“1.洛克论人格与人格同一性：基本方面”，四节皆然，末列“Bibliography 参考文献”；随后“1.”单独成段（第51行）再接正文	archive 第33–53行；src 无对应	保留一套中文目录并独立排版，删除英文节题与孤立编号	open
+locke-personal-identity#d.p78	structure	句子跨段截断：d.p78 以“另外，还有一个同一性的可传递性(transitivity)对该权限的严格限制，”收尾（逗号未完），下段 d.p79 才接“如温克勒指出的，该限制在里德的反对意见中得到了很好的体现…”	原文 “There is, moreover, a strict limit on this authority that comes through the transitivity of identity, which comes through, as Winkler notes, in Reid’s objection…”	将 d.p78 末句与 d.p79 合并为一段，恢复完整句	open
+locke-personal-identity#d.p116	person	“在安东尼·科林斯(Anthony Collins)与萨缪尔·克拉克(Anthony Collins)的通信中”误把克拉克的括注写成 Anthony Collins，同一人名重复、克拉克原文名缺失	“In Anthony Collins’s correspondence with Samuel Clarke (1707–1708)”（src body.p101）	改为“萨缪尔·克拉克(Samuel Clarke)”	open
+locke-personal-identity#d.p67	term	“我们必须明确我们正在什么种类项目(sortal term)下考虑苏格拉底”把 sortal term 译作“种类项目”，哲学术语通译“种类词/类别词”	“we have to specify under which sortal term we are considering Socrates”（src body.p054）	改为“在什么种类词（sortal term）下”	open
+locke-personal-identity#d.p97	translation	“尽管对于我们现在(present)所做所感的现在(present)的意识，对我们作为一个我们现在所是的人格，是必要的”把 present consciousness of what we at present do and feel 拆成两个“现在”，同句出现三次“现在”，语义纠缠	原文 “present consciousness of what we at present do and feel is necessary to our being the persons we now are”（Butler 1736 [1842: 298]）	改为“尽管对我们此刻所做所感的当下意识，是我们作为此刻之人格的必要条件”	open
+locke-personal-identity#d.p56	term	“在‘赠读者’(即《人类理智论》的作者导言-译者)中”把 Epistle to the Reader 译作“赠读者”，中文习惯作“《致读者书》/致读者”	“In the Epistle to the Reader, Locke describes himself as an ‘underlabourer’”	改为“在《致读者书》中”	open
+locke-personal-identity#d.p70	typo	“洛克认为证明性(demonstrative)的道德科学是可能的的大胆主张”衍一“的”	原文 “Locke’s bold claim that a demonstrative science of morality is possible”	改为“可能的大胆主张”	open
+locke-personal-identity#d.p41	typo	“同一的人格(Person)与同一的人(Man)指的是同一个的事物”中“同一个的”多一“的”	原文 “the same Person, and the same Man, stand for one and the same thing”	改为“同一个事物”	open
+locke-personal-identity#d.p11	wording	“以让读者一瞥洛克对关于人格同一性的争论的所产生的持久影响”中“对关于…的争论的所产生的”连用三个“的”，句子不成立	原文 “to give a glimpse of Locke’s lasting impact on the debate over personal identity”	改为“以让读者一瞥洛克对人格同一性争论所产生的持久影响”	open
+locke-personal-identity#d.p136	typo	“修梅克(shoemaker)”括注中人名首字母小写，应为 Shoemaker	原文 “Sydney Shoemaker (1984)”	改为“(Shoemaker)”	open
+locke-personal-identity#d.p77	wording	“人格向后延伸的程度，只达到那些它们认作(take to be)它们自己的心理(mental)事件或行为的地步”句式杂糅，“只达到…的地步”与“延伸的程度”重复	原文 “persons extend only so far back as they take to be their own mental events or actions”	改为“人格只向后延伸至它们认作自己心理事件或行为的范围”	open
+locke-personal-identity#d.p86	wording	“除了对于意识是什么；以及当洛克说人格的同一性在于意识的同一性时他是什么意思的争论外”分号误置于“是什么”之后，句子成分断裂	原文 “In addition to the debate over what consciousness is, and what Locke means when he says…”	改为“除了关于意识是什么、以及洛克说…时是什么意思的争论外”	open
+locke-personal-identity#d.p100	wording	“但是，将军的意识又不及他被鞭打时那么遥远”直译 the general’s consciousness does not reach so far back as his flogging，“不及…那么遥远”不成搭配	原文 “But the general’s consciousness does not reach so far back as his flogging”	改为“但将军的意识无法回溯到被鞭打时那么远”	open
+locke-personal-identity#d.p104	residue	“（参见Atherton 1983, Weinberg 2016, LoLordo 2012, Thiel 2011, Garrett 2003, Schechtman 2014, etc）”末尾“etc”未译；d.p293“（1997: 137–138, etc.）”同	archive 第217、293行	改为“等”	open
+locke-personal-identity#d.p84	style	译者说明直接嵌入引文句中：“并抓住了对于在时间中持存的第一人称的经验(这里的主语是“瞬时的心理状态”-译者)”	archive 第177行	改为脚注或括注置于句末，与译文分开	open
+locke-personal-identity#d.p135	style	人名体例不一致：同段“John Perry (1975), David Lewis (1976), Sydney Shoemaker (1984), 以及Derek Parfit (1984)”保留英文，而下文“佩里”“李维斯”“修梅克”“帕菲特”均用中译	archive 第279–281行	统一为中文译名（首见附原文），或全篇统一保留原文	open
+locke-personal-identity#d.p85	typo	“要拥有对于一个正在持续的自我的意识(awareness)或知识,也就是上述的(2)”中逗号为半角	archive 第179行	改为全角逗号	open
+locke-personal-identity#d.p105	typo	“《为洛克先生的<人类理智论>辩护》”中文书名号内嵌半角尖括号，排版不统一	archive 第219行	改为“《为洛克先生的〈人类理智论〉辩护》”	open
+locke-personal-identity#d.p129	person	William Hazlitt 译作“威廉·哈茨利特”，通行译名“威廉·哈兹里特”	原文 “William Hazlitt”	改为“威廉·哈兹里特”	open

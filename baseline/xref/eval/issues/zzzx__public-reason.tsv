@@ -1,0 +1,20 @@
+p_id	type	finding	evidence	suggestion	status
+public-reason#sx.p01	structure	译者说明 10 条（编号 1、2、2…9）与正文首段并成一行，元信息未剥离；通读单 sx.p01（ratio=0.856）实含 10 条译注与整段导言	通读单 sx.p01；正文 md 第 21–39 行译注本为独立段	将 10 条译注移入 front-matter，正文自「公共理性要求…」起	open
+public-reason#sx.p01	punctuation	译注编号重复：第 2、3 条均作「2.」，其后 3–9 实为第 4–10 条	「2.“public reason”…」「2. “constituency”…」	重编为 1–10	open
+public-reason#s1.2.p01	punctuation	中文行内用半角逗号	「只诉诸共同利益,从而代表所有公民普遍意愿」	改全角「，」	open
+public-reason#s3.p02	citation	罗尔斯引文把 burdens of judgment 的后果误作「他们（合理的人）」产生；原义为负担的后果	「接受他们对使用公共理性指导立宪政体中政治权力的合法行使所产生的后果」；Rawls 1996, 54	改「接受判断的负担对…所产生的后果」	open
+public-reason#s4.p02	wording	「尤其是相较于…政策相比」句式重复	「尤其是相较于旨在实现普遍善或至善主义价值的政策相比」	改「尤其是相较于…政策而言」	open
+public-reason#s4.p02	wording	「如果要是政治的」不成句	「正义观念，如果要是政治的，就必须适用于…」	改「如果要成为政治的」	open
+public-reason#s5.p03	punctuation	嵌套括号且右括号为半角	「（Macedo 2010（Other Internet Resources)）；Quong 2011」	改为「（Macedo 2010，Other Internet Resources；Quong 2011…）」	open
+public-reason#s7.1.p03	typo	「这一的假设」衍字「的」	「两难困境似乎就建立在这一的假设之上」	删「的」	open
+public-reason#s7.2.p02	typo	「证成什么一个人…」应为「为什么」	「它可以用来证成什么一个人不能被允许胁迫另一个人」；EN: justify why one person cannot permissibly coerce another	改「证成为什么」	open
+public-reason#s7.5.p01	typo	「必须下共同体内的所有成员合理地证成」介词讹误，且主动/被动颠倒	「公共理性要求原则或规则必须下共同体内的所有成员合理地证成」；EN: be reasonably justifiable to all members of the community	改「必须向共同体内的所有成员合理地证成（可证成）」	open
+public-reason#s7.5.p01	translation	「伪装得更具包容性」修饰关系误置	「一种伪装得更具包容性的宗派世俗主义或现代自由主义」；EN: masquerading as something more inclusive	改「以更具包容性的伪装出现的…」	open
+public-reason#s7.5.p04	punctuation	段末缺句号	「（见第 1 节）」	补「。」	open
+public-reason#s7.6.p01	typo	「尤其针对是罗尔斯的论述」衍字「是」	「尤其针对是罗尔斯的论述」	改「尤其是针对罗尔斯的论述」	open
+public-reason#s8.1.p02	typo	「不那么的理想条件」衍字「的」	「适用于不那么的理想条件」	改「不那么理想的条件」	open
+public-reason#s8.3.p05	align	中英错位：中文为 8.4 第 2 段，英文为 8.4 第 1 段；8.4 标题被并入 s8.3.p01，逐段后移	通读单 s8.3.p05；s8.3.p01 末尾含「8.4 保证、稳定性、公共性和信任」	拆出 8.4 标题，并从 8.4 首段重启对齐	open
+public-reason#s8.5.p01	translation	「性别正义的强烈平等原则」误译 strongly egalitarian principles of gender justice	「性别正义的强烈平等原则将无法得到公共证成」；EN: strongly egalitarian principles of gender justice will not be publicly justifiable	改「强烈的平等主义性别正义原则」	open
+public-reason#s8.5.p04	structure	8.6 节全文与参考文献并入 s8.5.p04（ratio=21.637），8.6 标题未单列	通读单 s8.5.p04 含「8.6 视角多样性…」及「参考文献（可上下滑动）」	拆出 8.6 与参考文献，重算对齐	open
+public-reason#s8.5.p04	typo	「政治权力的可以通过…」衍字「的」	「至善主义者认为，政治权力的可以通过诉诸…而被正当地使用」	删「的」	open
+public-reason#s8.5.p04	translation	「但这些人」指代错乱；原文为选民群体中「许多人」	「政治权力必须向其选民群体证成，但这些人往往对美好生活的问题存在深刻而永久的分歧」；EN: a constituency many of whom disagree deeply and permanently about the good life	改「而其成员往往…」	open

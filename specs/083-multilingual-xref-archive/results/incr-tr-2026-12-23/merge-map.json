@@ -1,0 +1,102 @@
+{
+  "items_jsonl": "new-items.jsonl",
+  "sources_json": "sources-add.json",
+  "files": [
+    {
+      "staged": "texts/tr/arabic-islamic-metaphysics--tr-oncul__arabic-islamic-metaphysics.md",
+      "target": "baseline/xref/texts/tr/arabic-islamic-metaphysics--tr-oncul__arabic-islamic-metaphysics.md"
+    },
+    {
+      "staged": "texts/tr/aristotle-commentators--tr-oncul__aristotle-commentators.md",
+      "target": "baseline/xref/texts/tr/aristotle-commentators--tr-oncul__aristotle-commentators.md"
+    },
+    {
+      "staged": "texts/tr/children--tr-oncul__children.md",
+      "target": "baseline/xref/texts/tr/children--tr-oncul__children.md"
+    },
+    {
+      "staged": "texts/tr/epistemology-evolutionary--tr-oncul__epistemology-evolutionary.md",
+      "target": "baseline/xref/texts/tr/epistemology-evolutionary--tr-oncul__epistemology-evolutionary.md"
+    },
+    {
+      "staged": "texts/tr/epistemology-social--tr-oncul__epistemology-social.md",
+      "target": "baseline/xref/texts/tr/epistemology-social--tr-oncul__epistemology-social.md"
+    },
+    {
+      "staged": "texts/tr/euthanasia-voluntary--tr-oncul__euthanasia-voluntary.md",
+      "target": "baseline/xref/texts/tr/euthanasia-voluntary--tr-oncul__euthanasia-voluntary.md"
+    },
+    {
+      "staged": "texts/tr/heaven-hell--tr-oncul__heaven-hell.md",
+      "target": "baseline/xref/texts/tr/heaven-hell--tr-oncul__heaven-hell.md"
+    },
+    {
+      "staged": "texts/tr/hegel-dialectics--tr-oncul__hegel-dialectics.md",
+      "target": "baseline/xref/texts/tr/hegel-dialectics--tr-oncul__hegel-dialectics.md"
+    },
+    {
+      "staged": "texts/tr/knowledge-analysis--tr-oncul__knowledge-analysis.md",
+      "target": "baseline/xref/texts/tr/knowledge-analysis--tr-oncul__knowledge-analysis.md"
+    },
+    {
+      "staged": "texts/tr/life-meaning--tr-oncul__life-meaning.md",
+      "target": "baseline/xref/texts/tr/life-meaning--tr-oncul__life-meaning.md"
+    },
+    {
+      "staged": "texts/tr/marx--tr-oncul__marx.md",
+      "target": "baseline/xref/texts/tr/marx--tr-oncul__marx.md"
+    },
+    {
+      "staged": "texts/tr/moral-animal--tr-oncul__moral-animal.md",
+      "target": "baseline/xref/texts/tr/moral-animal--tr-oncul__moral-animal.md"
+    },
+    {
+      "staged": "texts/tr/moral-realism--tr-oncul__moral-realism.md",
+      "target": "baseline/xref/texts/tr/moral-realism--tr-oncul__moral-realism.md"
+    },
+    {
+      "staged": "texts/tr/natural-theology--tr-oncul__natural-theology.md",
+      "target": "baseline/xref/texts/tr/natural-theology--tr-oncul__natural-theology.md"
+    },
+    {
+      "staged": "texts/tr/pantheism--tr-oncul__pantheism.md",
+      "target": "baseline/xref/texts/tr/pantheism--tr-oncul__pantheism.md"
+    },
+    {
+      "staged": "texts/tr/popper--tr-oncul__popper.md",
+      "target": "baseline/xref/texts/tr/popper--tr-oncul__popper.md"
+    },
+    {
+      "staged": "texts/tr/qm--tr-oncul__qm.md",
+      "target": "baseline/xref/texts/tr/qm--tr-oncul__qm.md"
+    },
+    {
+      "staged": "texts/tr/russell--tr-oncul__russell.md",
+      "target": "baseline/xref/texts/tr/russell--tr-oncul__russell.md"
+    },
+    {
+      "staged": "texts/tr/scientific-realism--tr-oncul__scientific-realism.md",
+      "target": "baseline/xref/texts/tr/scientific-realism--tr-oncul__scientific-realism.md"
+    },
+    {
+      "staged": "texts/tr/time--tr-oncul__time.md",
+      "target": "baseline/xref/texts/tr/time--tr-oncul__time.md"
+    },
+    {
+      "staged": "texts/tr/turing-test--tr-oncul__turing-test.md",
+      "target": "baseline/xref/texts/tr/turing-test--tr-oncul__turing-test.md"
+    },
+    {
+      "staged": "texts/tr/vegetarianism--tr-oncul__vegetarianism.md",
+      "target": "baseline/xref/texts/tr/vegetarianism--tr-oncul__vegetarianism.md"
+    },
+    {
+      "staged": "texts/tr/wittgenstein--tr-oncul__wittgenstein.md",
+      "target": "baseline/xref/texts/tr/wittgenstein--tr-oncul__wittgenstein.md"
+    },
+    {
+      "staged": "evidence/tr-oncul/credit-and-source.md",
+      "target": "baseline/xref/evidence/tr-oncul/credit-and-source.md"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+p_id	type	finding	evidence	suggestion	status
+mohist-canons#d.p01	meta	整行卷次/作者/译者/校对未拆分：“(IV) 墨经61作者：方克涛（Chris Fraser）翻译：孙怡、张雨婕校对：崔佳”，并作为正文段参与对齐	md 第7行	拆为元信息行，“(IV)”与“墨经61”分离	open
+mohist-canons#d.p03	residue	英文授权声明整段混入正文，并保留“~Mohist Canons~”标记	md 第11行	移入前置元信息，去“~”	open
+mohist-canons#d.p11	term	“第40 卷至第45 卷”（Books 40–45）	src p027	改“第40篇至第45篇”	open
+mohist-canons#d.p21	citation	“《墨子》中另一部同样晚期的著作《典范》（第4 卷）”	src p037 “‘Models and Standards’ (Book 4)”	改《法仪》（第4篇）	open
+mohist-canons#d.p46	structure	节标题“4. 语言哲学”黏在段首；5.1/5.2/6/7/7.1/8 等同类	md 第97、133、149、177、223、255、329、377行	标题独立成行	open
+mohist-canons#d.p48	translation	“《诗经》的作者似乎假定这种相似关系是固定不变的”	src p059 “the writers of the Canons seem to assume that such similarity relations are fixed by nature”	改“《墨经》的作者…由自然固定”	open
+mohist-canons#d.p67	punctuation	““知”就是借助“知者”，经过某物并能描述它””引号失配	md 第139行	重排引号	open
+mohist-canons#d.p68	typo	“把“知”的特定（zhī 知）狭义地界定”插入语割裂句法	md 第141行	改“把‘知’特别狭义地界定为…”	open
+mohist-canons#d.p74	wording	“并不假定有任何中介物…存在于对象和心灵之间的中介物”重复	md 第153行	删重复	open
+mohist-canons#d.p75	wording	“而是更基本的知识来源。二者受到同等重视”句意不完整	md 第155行	补“而是同等重视两个更基本来源”	open
+mohist-canons#d.p81	term	“因果过度”与d.p83“因果过度确定”不一致	src p083 “causal overdetermination”	统一“因果过度决定”	open
+mohist-canons#d.p84	typo	“墨家将知识视为“诀”或“实践能力””	src p085 “grounded in know-how, or practical ability”	改“技能/本事（know-how）”	open
+mohist-canons#d.p88	punctuation	“同一个“实“（物体、事件、情况）”后引号误作前引号	md 第181行	改“实”	open
+mohist-canons#d.p89	typo	“这与“不相连或不相连”意义上的“不同”形成对比”重复	md 第183行	改“不相连或不相属”	open
+mohist-canons#d.p97	term	““居迁”（jū yùn 居运）”正文与括注不一致	src p059 “residence and migration (jū yùn 居運)”	统一“居运”	open
+mohist-canons#d.p122	residue	“通常都用动词to be 或系动词来表达”英文未处理	src p092	改“动词‘是’（to be）/系动词”	open
+mohist-canons#d.p131	structure	四种修辞手法压平为一段（“- “类比”… - “并列”… - “拉”… - “推”…”）	md 第269行	改为分行列表	open
+mohist-canons#d.p139	translation	“主观臆断技巧”	src p129/130 “ad hominem techniques”	改“面向对手（ad hominem）的论辩技巧”	open
+mohist-canons#d.p141	typo	拼音音节断裂52处：“bià n 辩”“zhò ng 中”“lè i 类”“mà o 貌”“né ng 能”等	全文（如md 第17、97、139、189行）	合并音节（biàn/zhòng/lèi/mào/néng）	open
+mohist-canons#d.p161	structure	“7.3 方法的局限性”黏在段首	md 第329行	标题独立	open
+mohist-canons#d.p166	translation	“这种“这样”（lè i 类）的情况”括注作“类”，正文却译作“这样”	md 第337行（括注“lè i 类”与正文“这样”自相矛盾）	改“这种‘同类’（类）的情况”	open
+mohist-canons#d.p171	residue	方括号夹注“[不是被雇佣为仆人]”“[这不是性吸引]”“[前面那些据称没有争议的例子]”混入正文	md 第347、355行	改为译注或删除	open
+mohist-canons#d.p183	typo	“共名（gò ng míng）”拼音断字	md 第371行	改“gòng míng”	open
+mohist-canons#d.p184	citation	“《吕不韦年谱》”	src p064 “The Annals of Lu Buwei (Lüshi Chunqiu)”	改《吕氏春秋》	open

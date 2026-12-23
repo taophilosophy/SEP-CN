@@ -1,0 +1,20 @@
+p_id	type	finding	evidence	suggestion	status
+concepts#d.p01	structure	首次发表/修订注、正文首段、完整目录及「一、概念的本体论」标题并成一段	通读单 d.p01 含「﹡于2005年11月7日首次发表…」与目录「一、概念的本体论…（二）对概念分析的反驳」	首次发表注入 front-matter，剥离目录，拆出节标题	open
+concepts#d.p26	structure	小节标题普遍内嵌段尾（d.p26、d.p33、d.p49、d.p57、d.p65、d.p73、d.p86、d.p91、d.p102、d.p106、d.p111、d.p118）	通读单 d.p26 末尾「（一）概念作为心理表征」、d.p33 末尾「（二）概念作为能力」等	各标题独立成段，重算对齐	open
+concepts#d.p36	typo	「翻译为为某种在先的心理语言」衍字「为」	「人们无法将第一语言中的词句进一步翻译为为某种在先的心理语言」	删一个「为」	open
+concepts#d.p39	typo	「（Freg）」拼写缺 e	「参见“弗雷格”（Freg）词条」	改 Frege	open
+concepts#d.p43	typo	「这的“触及”」应为「这里的“触及”」	「但这的“触及”其实是一种需要解释的认知关系的隐喻」	改「这里的」	open
+concepts#d.p48	punctuation	「概念3」缺引号；「“善2”） ，」逗号前多空格	「“概念1”、“概念2”和概念3」「（“善2”） ，」	补引号、删空格	open
+concepts#d.p53	typo	「它才得归属于…概念」应为「才归属于」	「当且仅当某物是一个未婚的男性，它才得归属于“单身汉”的概念」	改「才归属于」	open
+concepts#d.p60	translation	encodes 误译「编译」；括号内多空格	「（PET FISH）编译了诸如“色彩鲜亮”的属性」「（ PET FISH）」	改「编码／蕴含」；删空格	open
+concepts#d.p68	typo	「算数的不完备」与「算术不完备定理」不统一	「施密特（Schmitt）发现了算数的不完备」	统一「算术」	open
+concepts#d.p72	typo	「猫的的概念」衍字「的」	「解释为什么所有不同的猫的的概念都被认为是猫的概念」	删一个「的」	open
+concepts#d.p84	term	embodied mind thesis 译作「具身心灵认知」；应为「具身心灵论题」	「他称作“具身心灵认知”（embodied mind thesis）的例子」	改「具身心灵论题」	open
+concepts#d.p85	person	Prinz 同段三种译名：普林兹、普林茨、普利茨	「杰西·普林兹」「普林茨却显然」「普利茨认为每一个概念」	统一为「普林茨」	open
+concepts#d.p95	typo	「我们只用通过信念…」应为「只有」	「我们只用通过信念在语言解释中的作用，才拥有信念的观念」	改「只有」	open
+concepts#d.p106	typo	「看空间再定位任务」衍字「看」	「依赖于将地标信息与几何信息整合的看空间再定位任务」	改「空间再定位任务」	open
+concepts#d.p108	translation	语言相对论定义反译：原文为「会影响」，译文作「不会影响」	「语言相对论则持较弱的主张，认为一个人所说的语言不会影响她的思维」；EN: Linguistic relativity is the weaker doctrine that the language one speaks influences how one thinks	改「会影响她的思维」	open
+concepts#d.p110	typo	「它使用了循环论证」指 Whorf，应为「他」	「沃夫并未提供…相反，它使用了循环论证」	改「他」	open
+concepts#d.p111	wording	「几乎已经没有人支持了」语病	「如今，几乎已经没有人支持了」	改「几乎没有人支持」	open
+concepts#d.p124	align	末段与脚注错配：英文侧为 [^note-1]（Millikan 补注），非正文	通读单 d.p124 的「英」为脚注	按正文段落重配对，脚注单独存放	open
+concepts#d.p125	align	末句与脚注错配：英文侧为 [^chomsky-1975]，非正文	通读单 d.p125 的「英」为 Chomsky 书目脚注	按正文重配对	open

@@ -1,0 +1,38 @@
+p_id	type	finding	evidence	suggestion	status
+meritocracy#d.p01	structure	作者／译者／来源／首次发表与修订日期／导论／目录与正文首段全并入 p01（front-matter 仅剥 1 段），无分段	中文 p01；通读单 p01	移入 front-matter，目录剥离	open
+meritocracy#d.p01	structure	目录（1–6）与正文标题重复；节标题与正文粘连（「2.概念性问题2.1 何谓贤能」等），全文无标题层级	中文 p07、p10、p13、p26、p38、p45	标题单列	open
+meritocracy#d.p49	structure	源文 Bibliography（body.p024 起，110+ 条）整节未译／未附，只有注释[1]–[19]	src body.p024、bib.p254–p448；中文末尾	补书目或注明删节	open
+meritocracy#d.p38	punctuation	段首孤立「）」（p40、p45 同）；括号跨段断开	中文 p38、p40、p45	并入上段	open
+meritocracy#d.p14	punctuation	「…儿童。]。本节」多余「]。」	中文 p14	删「]」	open
+meritocracy#d.p02	align	49 中文段吞并 450 英文段，align 49 行 dp-1:1/merged 不可逐句核对；d.p02 英文锚点 line 23「Only the briefest survey…」而中文段首为 p029 后半「不过，《教育的危机》…」	align d.p02；src p029–p030	重跑 align（段级）	open
+meritocracy#d.p01	meta	正文自述「first published Thu Aug 3, 2023; last modified on Aug 3, 2023」，catalog 却记 Spring 2024（basis=pub-date-upper-bound），版次归属需复核	中文 p01；catalog	核 Spring 2024 原文与 2023 版差异	open
+meritocracy#d.p07	translation	「贤人（meritocrats）的简化物（simpliciter）」误译，原文 people being meritorious simpliciter＝人们本身是贤能的（simpliciter）	§2.1（src p059）	改「我们谈论人本身是贤能的（simpliciter）」	open
+meritocracy#d.p08	typo	「表现地更差」应为「表现得」	§2.1 Daryl	改	open
+meritocracy#d.p12	translation	「徒步比赛」应为「赛跑」（footrace）	§2.3（src p081）	改「赛跑」	open
+meritocracy#d.p12	typo	「所获得就是不义之奖」脱「的」	§2.3	改「所获得的就是」	open
+meritocracy#d.p14	typo	「还要必须详尽阐明」衍「要」	§3	改「还必须详尽阐明」	open
+meritocracy#d.p15	translation	「制造似是而非的理由来无视不愿证明的」原文 produce plausible-seeming justifications for ignoring unwelcome evidence；应「为无视不愿接受的证据而制造似是而非的理由」	§3	改	open
+meritocracy#d.p16	typo	「Cultureand Dialogue」脱空格；「Philosophy & Social Criticism[2020」缺空格	§3.1	改「Culture and Dialogue」	open
+meritocracy#d.p19	typo	「这既是说」应为「这就是说／也就是说」	§3.1	改	open
+meritocracy#d.p21	translation	密尔引文漏「not」：原文「I answer, not until all are equal in worth as human beings」，译文「我的回答是，除非所有人的价值都是平等的」，语义相反／不完整	§3.3（src p118）	改「我的回答是：并非如此，除非所有人在作为人的价值上平等」	open
+meritocracy#d.p22	term	「民主党人士」应为「民主派人士／民主主义者」（Democrats，指民主理论阵营）	§3.3	改「民主派人士」	open
+meritocracy#d.p25	translation	「会丧失凝聚力」误译 loss of aggregative power；应为「丧失聚合效应／聚合力量」	§3.5（src p146）	改	open
+meritocracy#d.p29	translation	「使他们看到最大限度的尊重／尊严」原文 see them as maximally respectful/dignified；应「使他们被视为享有最大限度的尊重／尊严」	§4.1	改	open
+meritocracy#d.p30	punctuation	Williams 引文开引号「"」与闭引号「”」不配对	§4.2 前	统一	open
+meritocracy#d.p31	translation	「宗族」应为「种族」（race）	§4.2 Miller 引文（src p171）	改「种族」	open
+meritocracy#d.p31	wording	「最终让成功的候选人经过与之互动从而通过竞聘的人」句法破碎，原文 those with whom the successful candidate will interact as a result of filling the relevant position	§4.2	改「成功候选人任职后将与之互动的人」	open
+meritocracy#d.p32	punctuation	段末多余「]」	§4.2 反馈型资格段	删	open
+meritocracy#d.p32	translation	「种族主义顾客可能会对积极地反馈…的女销售员」句法／语义混乱，原文 positively react to a saleswoman of their preferred race	§4.2	改「对属于其偏好种族的女销售员作出积极反应」	open
+meritocracy#d.p39	term	「整全信念」宜「完备性学说／整全性学说」（comprehensive doctrines）	§5.1	改	open
+meritocracy#d.p40	typo	「EAPI争论」应为「EAPI论证」	§5.2	改	open
+meritocracy#d.p42	term	「考察真理」应为「追踪真理」（tracks the truth）	§5.3	改	open
+meritocracy#d.p43	translation	caveats 译「其他典型的警告」，应为「其他典型的例外／保留条件」	§5.4	改	open
+meritocracy#d.p43	typo	「贤能政要求」脱「治」	§5.4	改「贤能政治要求」	open
+meritocracy#d.p43	translation	哈耶克引文「趋势线最大限度的效用」不成句，原文 achieve a maximum of usefulness…；应为「实现最大限度的效用」	§5.4（src p234）	改	open
+meritocracy#d.p44	punctuation	「然而（正如Schmidtz & Boettke…指出的）」括号不配对	§5.4	补／删括号	open
+meritocracy#d.p45	translation	「穷人寅吃卯粮，富人金玉满堂」误译原文 the poor are underpaid given their merit, and the rich are overpaid；应「穷人所得低于其贤能，富人所得高于其贤能」	§5.5（src p239）	改	open
+meritocracy#d.p45	wording	「不承认有贤能政治的政府可以依赖的精英阶层的公民」句法破碎，原文 deny that there is an elite class of citizens on which a meritocratic government could rely	§5.5	改	open
+meritocracy#d.p46	wording	「还有一些人说到」宜「还有一些人认为」	§6	改	open
+meritocracy#d.p47	wording	「事实要求」宜「事实上的要求」	§6	改	open
+meritocracy#d.p49	meta	末尾「编辑｜孙媛媛审核｜王雅静」留在正文	中文 p49	剥离	open
+meritocracy#d.p06	person	「弗朗切斯科·帕特里奇」与同段「帕特里齐」不一致	§1	统一「帕特里齐」	open

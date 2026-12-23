@@ -1,0 +1,17 @@
+p_id	type	finding	evidence	suggestion	status
+al-farabi#d.p01	structure	作者简介与「译者简介 / 周榆皓」混入正文首行（ratio=0.964）	通读单 d.p01「美国天主教大学哲学院荣休教授…译者简介 / 周榆皓」	作者/译者简介入 front-matter，正文自「关于阿尔法拉比的生平…」起	open
+al-farabi#d.p03	structure	译者单位、「文章来源」URL、正文首段与篇目导览并成一段（ratio=10.273）	通读单 d.p03「华东师范大学…文章来源 https…关于阿尔法拉比的生平…」	拆出 front-matter 与正文	open
+al-farabi#d.p11	structure	标题「《各科举要》」内嵌段尾，英文题名另起 d.p13	d.p11 末「《各科举要》」；d.p13 首「（Enumeration of the Sciences）」	标题独立成行并合并英文题名	open
+al-farabi#d.p13	structure	段首仅「（Enumeration of the Sciences）」续行，与正文并段	「（Enumeration of the Sciences） 在下文，我们将强调…」	并入标题或删除	open
+al-farabi#d.p15	residue	段尾残留脚注数字「3」	「…包含了这一部分的英文翻译。 3」	删「3」	open
+al-farabi#d.p20	structure	节标题「4 数学和音乐」与脚注「4」并入段尾	「…最全面考量。 4 数学和音乐」	拆出标题，删脚注数字	open
+al-farabi#d.p38	structure	「8 总结」与脚注「8」并入段尾	「…附录。 8 总结」	拆出标题，删脚注数字	open
+al-farabi#d.p15	typo	Madian 博士论文年份 1922 应为 1992	「Azza Abd al-Hamid Madian于1922年撰写的康奈尔大学博士学位论文」；src: 1992	改 1992	open
+al-farabi#d.p17	person	Wilfird Hodges 拼写有误	「Wilfird Hodges和Saloua Chatti」	改 Wilfrid Hodges	open
+al-farabi#d.p23	translation	the science of weights and mechanics 译作「测量学和工程学」	「数学诸学科包括…音乐、测量学和工程学」；EN: the science of weights and mechanics	改「衡学（重量学）和力学」	open
+al-farabi#d.p29	term	Neo-Platonic descent 译作「新柏拉图主义的堕落」（全篇 7 处），descent 为「下降／流溢性下降」	「新柏拉图主义所说的堕落（Neo-Platonic descent）」等	统一改「下降」	open
+al-farabi#d.p11	typo	David. C. Reisman 多一句点	「David. C. Reisman」	改 David C. Reisman	open
+al-farabi#d.p38	citation	法文书名 ches 拼写错误	「La cité et ses opinions… ches Abû Nasr al-Fârâbî」	改 chez	open
+al-farabi#d.p43	meta	「（参考文献从略）」整节省略，完整性受限	全文末「（参考文献从略）」	补书目或注明从略策略交 073	open
+al-farabi#d.p13	term	Perfect City 忽译「卓越城邦」忽译「完美城邦」	d.p13「《卓越城邦居民意见诸原则之书》」；d.p30「《论完美城邦》」	统一城邦题名译法	open
+al-farabi#d.p34	wording	「简短和内容都无法表明对于整部作品的深入了解」不成句	「但是它的简短和内容都无法表明对于整部作品的深入了解」	改写「篇幅与内容均不足以表明…」	open
