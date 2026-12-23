@@ -68,8 +68,6 @@ static RAW_HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     )
     .unwrap()
 });
-static MD_ENTITY_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"&(?:#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[A-Za-z][A-Za-z0-9]{1,31});").unwrap());
 
 fn html_escape_text(s: &str) -> String {
     s.replace('&', "&amp;")
@@ -95,7 +93,7 @@ fn push_raw_text(out: &mut String, text: &str, map: Option<&HashMap<char, char>>
         return;
     };
     for c in text.chars() {
-        if !c.is_ascii() && map.contains_key(&c) {
+        if map.contains_key(&c) {
             out.push('\x1f');
             out.push_str(&store.len().to_string());
             out.push('\x1f');
@@ -133,15 +131,16 @@ fn stash_raw_html(s: &str, store: &mut Vec<String>) -> String {
         if span.starts_with("<!--") {
             replacement = Some(span.to_string());
         } else if let Some(inner) = span.strip_prefix('<').and_then(|x| x.strip_suffix('>')) {
-            if AUTOLINK_URI_RE.is_match(inner) {
-                let esc = html_escape_text(inner);
-                replacement = Some(format!("<a href=\"{esc}\">{esc}</a>"));
-            } else if AUTOLINK_WWW_RE.is_match(inner) {
-                let esc = html_escape_text(inner);
-                replacement = Some(format!("<a href=\"http://{esc}\">{esc}</a>"));
-            } else if AUTOLINK_EMAIL_RE.is_match(inner) {
-                let esc = html_escape_text(inner);
-                replacement = Some(format!("<a href=\"mailto:{esc}\">{esc}</a>"));
+            if (AUTOLINK_URI_RE.is_match(inner) || AUTOLINK_WWW_RE.is_match(inner) || AUTOLINK_EMAIL_RE.is_match(inner))
+                && !inner.contains("](")
+            {
+                // CommonMark 自动链接（`<https://…>`／`<www.…>`／`<a@b>`）是 C 的
+                // `normalize_bare_urls` 从纯文本 URL 包出的 md 形态；H0 中原文是文字
+                // URL（无 `<a>`）。R 逆向必须还原为纯文字 URL 再交后续实体化，C 重放
+                // 时再包回 `<…>`；若输出 `<a href>`，C 会转成 `[url](url)`，B3.1 破。
+                // 含 `](` 的是 md 链接文字里的残尖括号（genotype-phenotype 判例），
+                // 非自动链接，留给后续转义交给 LINK 规则处理。
+                replacement = Some(html_escape_text(inner));
             } else if RAW_HTML_TAG_RE.is_match(inner) {
                 replacement = Some(span.to_string());
                 let t = inner.trim();
@@ -192,13 +191,6 @@ fn stash_raw_html(s: &str, store: &mut Vec<String>) -> String {
     };
     push_raw_text(&mut out, &s[last..], map, store);
     out
-}
-
-/// CommonMark 文本层实体引用解码（`&#58;` → `:`、`&nbsp;` → NBSP…）。
-fn decode_md_entities(s: &str) -> String {
-    MD_ENTITY_RE
-        .replace_all(s, |c: &regex::Captures| crate::html_entities::unescape(&c[0]))
-        .to_string()
 }
 
 fn collapse_body(body: &str, table: &crate::yuanwen::macros::MacroTable, uses: &[String], idx: &mut usize) -> String {
@@ -1554,6 +1546,24 @@ impl Reassembler {
         let t0 = caps.get(1).map(|m| m.as_str()).unwrap_or("");
         let url = caps.get(2).map(|m| m.as_str()).unwrap_or("");
         let t = t0.replace('\x06', "[").replace('\x07', "]");
+        // 链接文字中的 CommonMark 自动链接（`[<https://…>](url)`，genotype-phenotype
+        // 判例）按上文同律还原为文字 URL（去尖括号），否则 `<…>` 会被 HTML 解析吞掉。
+        let t = RAW_SPAN_RE
+            .replace_all(&t, |c: &regex::Captures| {
+                let span = c.get(0).map(|m| m.as_str()).unwrap_or("");
+                let inner = span.strip_prefix('<').and_then(|x| x.strip_suffix('>'));
+                match inner {
+                    Some(inner)
+                        if AUTOLINK_URI_RE.is_match(inner)
+                            || AUTOLINK_WWW_RE.is_match(inner)
+                            || AUTOLINK_EMAIL_RE.is_match(inner) =>
+                    {
+                        html_escape_text(inner)
+                    }
+                    _ => span.to_string(),
+                }
+            })
+            .to_string();
         if !is_md_url(url) {
             return whole.to_string();
         }
@@ -1973,16 +1983,21 @@ impl Reassembler {
         let mut raw_store: Vec<String> = Vec::new();
         // 表格单元管道转义先行占位（H0 全库无 &#124; 字面）
         s = s.replace("&#124;", "\x1b");
-        // 数学体里的已展开宏先收拢回宏名（必须在实体化之前）。
-        if let Some(table) = crate::yuanwen::macros::active() {
+        // 数学体里的已展开宏先收拢回宏名（必须在实体化之前）。只对带账（`macro_uses`
+        // 非空）的装配生效：B3.1 判官无账，md 已是展开态，收拢只会在宏名后紧跟字母时
+        // 产出不可展开的粘连名（`\bKa`／`\nearh`），令 C 重放不回原 md。
+        if !self.macro_uses.is_empty()
+            && let Some(table) = crate::yuanwen::macros::active()
+        {
             let mut midx = self.macro_use_idx;
             s = collapse_math_spans(&s, &table, &self.macro_uses, &mut midx);
             self.macro_use_idx = midx;
         }
-        // 行内原始 HTML／自动链接先占位透传；文本实体先解码再统一实体化，
-        // 避免 `&#58;` 被写成 `&amp;#58;`（旧行为导致 B3.2 文字层多出实体字面）。
+        // 行内原始 HTML／自动链接先占位透传；文本实体**不预先解码**，按源文本
+        // 统一实体化（`&#58;` → `&amp;#58;`、`&dash;` → `&amp;dash;`），C 单趟
+        // unescape 后精确还原 md 源形态（`plain_text_fallback` 的 `&#58;` 防自动
+        // 链接即靠此往返；解码成字面 `:`／`‐` 会改写 md 且令 H0' 多出字面字符）。
         s = stash_raw_html(&s, &mut raw_store);
-        s = decode_md_entities(&s);
         s = s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;");
         s = stash_imgs(&s, &mut img_store);
         // 引注标记剥除——link_citations 确定性重生成
@@ -2078,8 +2093,20 @@ impl Reassembler {
                     format!("\\[{body}\\]")
                 }
             } else {
-                let body = &val[1..val.len() - 1];
-                format!(r"\({}\)", self.math_dollar_fix(body))
+                let body = self.math_dollar_fix(&val[1..val.len() - 1]);
+                // C 的 `restore_math_value` 对不带边界空白的单希腊命令（`\(\phi\)`）
+                // 输出 `*φ*` 而非 `$…$`；md 源用 `$…$` 形态，故 R 逆向时给该形态补边界
+                // 空白（`\( \phi \)`），C 重放后仍得 `$\phi$`（A2.3e 行内裁白后新出口）。
+                let greek_cmd = body
+                    .strip_prefix('\\')
+                    .filter(|name| !name.is_empty() && name.chars().all(|c| c.is_ascii_alphabetic()))
+                    .and_then(Self::greek_cp)
+                    .is_some();
+                if greek_cmd {
+                    format!(r"\( {} \)", body)
+                } else {
+                    format!(r"\({}\)", body)
+                }
             };
             s = s.replace(&format!("\x02{idx}\x02"), &rep);
         }

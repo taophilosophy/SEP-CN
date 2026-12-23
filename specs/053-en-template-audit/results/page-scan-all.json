@@ -4,12 +4,11 @@
   "mode": "judge",
   "total": 1873,
   "counts": {
-    "stale": 92,
-    "gap": 125,
-    "pool": 1656
+    "gap": 140,
+    "pool": 1733
   },
   "page_bytes": 236257386,
-  "pool_bytes": 104638127,
+  "pool_bytes": 111991421,
   "entries": [
     {
       "slug": "18thGerman-preKant",
@@ -23,7 +22,7 @@
       "page_len": 95709,
       "status": "pool",
       "n_patches": 115,
-      "pool_bytes": 38360
+      "pool_bytes": 38305
     },
     {
       "slug": "abelard",
@@ -44,7 +43,7 @@
       "page_len": 110344,
       "status": "pool",
       "n_patches": 117,
-      "pool_bytes": 46430
+      "pool_bytes": 46434
     },
     {
       "slug": "abner-burgos",
@@ -104,15 +103,16 @@
     {
       "slug": "action",
       "page_len": 201320,
-      "status": "stale",
-      "why": "u segment hash mismatch at 195510"
+      "status": "pool",
+      "n_patches": 325,
+      "pool_bytes": 91622
     },
     {
       "slug": "action-perception",
       "page_len": 153503,
       "status": "pool",
       "n_patches": 274,
-      "pool_bytes": 72649
+      "pool_bytes": 72639
     },
     {
       "slug": "actualism-possibilism-ethics",
@@ -123,15 +123,19 @@
         "(G*1)",
         "(G)"
       ],
-      "status": "stale",
-      "why": "u segment hash mismatch at 146370"
+      "status": "pool",
+      "n_patches": 189,
+      "pool_bytes": 116101
     },
     {
       "slug": "adaptationism",
       "page_len": 84741,
-      "status": "pool",
-      "n_patches": 158,
-      "pool_bytes": 58488
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "addams-jane",
@@ -492,8 +496,9 @@
     {
       "slug": "algebra",
       "page_len": 108453,
-      "status": "stale",
-      "why": "r segment hash mismatch at 103074"
+      "status": "pool",
+      "n_patches": 106,
+      "pool_bytes": 35762
     },
     {
       "slug": "algebra-logic-tradition",
@@ -596,15 +601,16 @@
     {
       "slug": "anaphora",
       "page_len": 134133,
-      "status": "stale",
-      "why": "r segment hash mismatch at 126747"
+      "status": "pool",
+      "n_patches": 174,
+      "pool_bytes": 101356
     },
     {
       "slug": "anarchism",
       "page_len": 121947,
       "status": "pool",
-      "n_patches": 124,
-      "pool_bytes": 21521
+      "n_patches": 123,
+      "pool_bytes": 21359
     },
     {
       "slug": "anaxagoras",
@@ -681,7 +687,7 @@
       "page_len": 179848,
       "status": "pool",
       "n_patches": 224,
-      "pool_bytes": 131135
+      "pool_bytes": 131130
     },
     {
       "slug": "anscombe",
@@ -854,8 +860,9 @@
     {
       "slug": "argument",
       "page_len": 200140,
-      "status": "stale",
-      "why": "u segment hash mismatch at 194907"
+      "status": "pool",
+      "n_patches": 320,
+      "pool_bytes": 116583
     },
     {
       "slug": "aristotelianism-renaissance",
@@ -974,7 +981,7 @@
       "page_len": 160596,
       "status": "pool",
       "n_patches": 238,
-      "pool_bytes": 126979
+      "pool_bytes": 126964
     },
     {
       "slug": "aristotle-text",
@@ -1024,15 +1031,19 @@
     {
       "slug": "artificial-intelligence",
       "page_len": 226148,
-      "status": "stale",
-      "why": "r segment hash mismatch at 220477"
+      "status": "pool",
+      "n_patches": 283,
+      "pool_bytes": 207928
     },
     {
       "slug": "assertion",
       "page_len": 190736,
-      "status": "pool",
-      "n_patches": 364,
-      "pool_bytes": 136062
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "associationist-thought",
@@ -1072,15 +1083,15 @@
       "slug": "atomism-modern",
       "page_len": 139815,
       "status": "pool",
-      "n_patches": 92,
-      "pool_bytes": 32291
+      "n_patches": 93,
+      "pool_bytes": 33223
     },
     {
       "slug": "atonement",
       "page_len": 181589,
       "status": "pool",
       "n_patches": 285,
-      "pool_bytes": 85641
+      "pool_bytes": 85673
     },
     {
       "slug": "attention",
@@ -1100,8 +1111,8 @@
       "slug": "augustine",
       "page_len": 230812,
       "status": "pool",
-      "n_patches": 196,
-      "pool_bytes": 192386
+      "n_patches": 195,
+      "pool_bytes": 192309
     },
     {
       "slug": "auriol",
@@ -1173,8 +1184,8 @@
       "slug": "ayn-rand",
       "page_len": 148026,
       "status": "pool",
-      "n_patches": 241,
-      "pool_bytes": 68866
+      "n_patches": 240,
+      "pool_bytes": 68046
     },
     {
       "slug": "basing-epistemic",
@@ -1260,8 +1271,8 @@
       "slug": "bell-theorem",
       "page_len": 190594,
       "status": "pool",
-      "n_patches": 239,
-      "pool_bytes": 82944
+      "n_patches": 238,
+      "pool_bytes": 84540
     },
     {
       "slug": "benjamin",
@@ -1341,9 +1352,12 @@
         "reflective equilibrium",
         "Virtue ethics"
       ],
-      "status": "pool",
-      "n_patches": 90,
-      "pool_bytes": 22819
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "biology-developmental",
@@ -1442,14 +1456,16 @@
     {
       "slug": "bolzano",
       "page_len": 187567,
-      "status": "stale",
-      "why": "r segment hash mismatch at 182439"
+      "status": "pool",
+      "n_patches": 290,
+      "pool_bytes": 105891
     },
     {
       "slug": "bolzano-logic",
       "page_len": 137827,
-      "status": "stale",
-      "why": "r segment hash mismatch at 132857"
+      "status": "pool",
+      "n_patches": 213,
+      "pool_bytes": 61652
     },
     {
       "slug": "bonaventure",
@@ -1532,7 +1548,7 @@
       "page_len": 160192,
       "status": "pool",
       "n_patches": 319,
-      "pool_bytes": 99304
+      "pool_bytes": 101145
     },
     {
       "slug": "brentano",
@@ -1543,12 +1559,9 @@
         "unity of consciousness",
         "time-consciousness"
       ],
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 154,
+      "pool_bytes": 76029
     },
     {
       "slug": "brentano-judgement",
@@ -1609,9 +1622,12 @@
     {
       "slug": "buddhism-tiantai",
       "page_len": 184069,
-      "status": "pool",
-      "n_patches": 235,
-      "pool_bytes": 104933
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "buridan",
@@ -1623,9 +1639,12 @@
     {
       "slug": "burke",
       "page_len": 111215,
-      "status": "pool",
-      "n_patches": 95,
-      "pool_bytes": 53147
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "burley",
@@ -1771,7 +1790,7 @@
       "page_len": 154825,
       "status": "pool",
       "n_patches": 290,
-      "pool_bytes": 115205
+      "pool_bytes": 116413
     },
     {
       "slug": "causation-backwards",
@@ -1785,7 +1804,7 @@
       "page_len": 135386,
       "status": "pool",
       "n_patches": 164,
-      "pool_bytes": 79108
+      "pool_bytes": 79058
     },
     {
       "slug": "causation-law",
@@ -1821,15 +1840,19 @@
     {
       "slug": "causation-physics",
       "page_len": 129963,
-      "status": "pool",
-      "n_patches": 156,
-      "pool_bytes": 59959
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "causation-probabilistic",
       "page_len": 128188,
-      "status": "stale",
-      "why": "u segment hash mismatch at 122599"
+      "status": "pool",
+      "n_patches": 213,
+      "pool_bytes": 96874
     },
     {
       "slug": "causation-regularity",
@@ -1869,8 +1892,8 @@
       "slug": "ceteris-paribus",
       "page_len": 186708,
       "status": "pool",
-      "n_patches": 295,
-      "pool_bytes": 96405
+      "n_patches": 296,
+      "pool_bytes": 96741
     },
     {
       "slug": "chance-randomness",
@@ -1895,15 +1918,16 @@
     {
       "slug": "chaos",
       "page_len": 164816,
-      "status": "stale",
-      "why": "r segment hash mismatch at 158962"
+      "status": "pool",
+      "n_patches": 233,
+      "pool_bytes": 68580
     },
     {
       "slug": "chemistry",
       "page_len": 181618,
       "status": "pool",
       "n_patches": 211,
-      "pool_bytes": 67999
+      "pool_bytes": 69430
     },
     {
       "slug": "childhood",
@@ -1931,7 +1955,7 @@
       "page_len": 120255,
       "status": "pool",
       "n_patches": 189,
-      "pool_bytes": 64842
+      "pool_bytes": 64936
     },
     {
       "slug": "chinese-epistemology",
@@ -2021,7 +2045,7 @@
       "page_len": 139742,
       "status": "pool",
       "n_patches": 149,
-      "pool_bytes": 56048
+      "pool_bytes": 55998
     },
     {
       "slug": "christiantheology-philosophy",
@@ -2040,8 +2064,8 @@
         "***"
       ],
       "status": "pool",
-      "n_patches": 333,
-      "pool_bytes": 98042
+      "n_patches": 334,
+      "pool_bytes": 100146
     },
     {
       "slug": "church-turing",
@@ -2062,7 +2086,7 @@
       "page_len": 151037,
       "status": "pool",
       "n_patches": 157,
-      "pool_bytes": 59719
+      "pool_bytes": 59713
     },
     {
       "slug": "civic-education",
@@ -2075,8 +2099,8 @@
       "slug": "civil-disobedience",
       "page_len": 126527,
       "status": "pool",
-      "n_patches": 108,
-      "pool_bytes": 33127
+      "n_patches": 106,
+      "pool_bytes": 32932
     },
     {
       "slug": "civil-rights",
@@ -2174,7 +2198,7 @@
       "page_len": 121277,
       "status": "pool",
       "n_patches": 197,
-      "pool_bytes": 71243
+      "pool_bytes": 71228
     },
     {
       "slug": "collective-responsibility",
@@ -2242,8 +2266,8 @@
       "slug": "common-knowledge",
       "page_len": 192908,
       "status": "pool",
-      "n_patches": 401,
-      "pool_bytes": 111004
+      "n_patches": 396,
+      "pool_bytes": 115264
     },
     {
       "slug": "communitarianism",
@@ -2318,7 +2342,7 @@
       "page_len": 367170,
       "status": "pool",
       "n_patches": 522,
-      "pool_bytes": 343462
+      "pool_bytes": 343408
     },
     {
       "slug": "computational-mind",
@@ -2338,8 +2362,8 @@
       "slug": "computer-science",
       "page_len": 183405,
       "status": "pool",
-      "n_patches": 270,
-      "pool_bytes": 103838
+      "n_patches": 269,
+      "pool_bytes": 103691
     },
     {
       "slug": "computing-history",
@@ -2363,7 +2387,7 @@
       "page_len": 104028,
       "status": "pool",
       "n_patches": 129,
-      "pool_bytes": 42815
+      "pool_bytes": 42821
     },
     {
       "slug": "concept-emotion-india",
@@ -2424,8 +2448,12 @@
     {
       "slug": "confirmation",
       "page_len": 160635,
-      "status": "stale",
-      "why": "r segment hash mismatch at 154394"
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "confucian-gender",
@@ -2458,8 +2486,9 @@
     {
       "slug": "connectives-logic",
       "page_len": 264236,
-      "status": "stale",
-      "why": "u segment hash mismatch at 251094"
+      "status": "pool",
+      "n_patches": 136,
+      "pool_bytes": 239345
     },
     {
       "slug": "conscience",
@@ -2530,9 +2559,12 @@
     {
       "slug": "consciousness-temporal",
       "page_len": 234702,
-      "status": "pool",
-      "n_patches": 423,
-      "pool_bytes": 104201
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "consciousness-unity",
@@ -2572,8 +2604,9 @@
     {
       "slug": "conservation-biology",
       "page_len": 149691,
-      "status": "stale",
-      "why": "r segment hash mismatch at 144185"
+      "status": "pool",
+      "n_patches": 252,
+      "pool_bytes": 55012
     },
     {
       "slug": "conservatism",
@@ -2635,8 +2668,8 @@
       "slug": "content-nonconceptual",
       "page_len": 133534,
       "status": "pool",
-      "n_patches": 167,
-      "pool_bytes": 69792
+      "n_patches": 166,
+      "pool_bytes": 69694
     },
     {
       "slug": "content-teleological",
@@ -2653,20 +2686,21 @@
       "page_len": 152648,
       "status": "pool",
       "n_patches": 240,
-      "pool_bytes": 77417
+      "pool_bytes": 77419
     },
     {
       "slug": "continuity",
       "page_len": 200011,
-      "status": "stale",
-      "why": "r segment hash mismatch at 194488"
+      "status": "pool",
+      "n_patches": 335,
+      "pool_bytes": 123035
     },
     {
       "slug": "continuum-hypothesis",
       "page_len": 122110,
       "status": "pool",
       "n_patches": 131,
-      "pool_bytes": 119839
+      "pool_bytes": 119753
     },
     {
       "slug": "contract-law",
@@ -2699,8 +2733,9 @@
     {
       "slug": "contradiction",
       "page_len": 121437,
-      "status": "stale",
-      "why": "r segment hash mismatch at 116402"
+      "status": "pool",
+      "n_patches": 157,
+      "pool_bytes": 74584
     },
     {
       "slug": "convention",
@@ -2748,8 +2783,8 @@
       "slug": "cosmology",
       "page_len": 147246,
       "status": "pool",
-      "n_patches": 178,
-      "pool_bytes": 84545
+      "n_patches": 183,
+      "pool_bytes": 87632
     },
     {
       "slug": "cosmology-30s",
@@ -2763,7 +2798,7 @@
       "page_len": 95556,
       "status": "pool",
       "n_patches": 91,
-      "pool_bytes": 26953
+      "pool_bytes": 26957
     },
     {
       "slug": "cosmopolitanism",
@@ -2775,9 +2810,12 @@
     {
       "slug": "counterfactuals",
       "page_len": 227773,
-      "status": "pool",
-      "n_patches": 346,
-      "pool_bytes": 159112
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "crathorn",
@@ -2839,15 +2877,18 @@
       "slug": "critical-thinking",
       "page_len": 135045,
       "status": "pool",
-      "n_patches": 276,
-      "pool_bytes": 55566
+      "n_patches": 274,
+      "pool_bytes": 55223
     },
     {
       "slug": "croce",
       "page_len": 124629,
-      "status": "pool",
-      "n_patches": 122,
-      "pool_bytes": 44813
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "cudworth",
@@ -3028,13 +3069,14 @@
       "page_len": 139271,
       "status": "pool",
       "n_patches": 183,
-      "pool_bytes": 51580
+      "pool_bytes": 51391
     },
     {
       "slug": "definitions",
       "page_len": 107997,
-      "status": "stale",
-      "why": "r segment hash mismatch at 103262"
+      "status": "pool",
+      "n_patches": 109,
+      "pool_bytes": 46749
     },
     {
       "slug": "dehumanization",
@@ -3156,7 +3198,7 @@
       "page_len": 113643,
       "status": "pool",
       "n_patches": 241,
-      "pool_bytes": 83306
+      "pool_bytes": 83308
     },
     {
       "slug": "descartes-modal",
@@ -3191,7 +3233,7 @@
       "page_len": 167815,
       "status": "pool",
       "n_patches": 339,
-      "pool_bytes": 60783
+      "pool_bytes": 60785
     },
     {
       "slug": "desert",
@@ -3417,8 +3459,9 @@
     {
       "slug": "disjunction",
       "page_len": 134866,
-      "status": "stale",
-      "why": "r segment hash mismatch at 127352"
+      "status": "pool",
+      "n_patches": 260,
+      "pool_bytes": 97558
     },
     {
       "slug": "dispositions",
@@ -3577,8 +3620,9 @@
         "Section 5.3",
         "Epistemic Paradoxes"
       ],
-      "status": "stale",
-      "why": "r segment hash mismatch at 206668"
+      "status": "pool",
+      "n_patches": 199,
+      "pool_bytes": 200299
     },
     {
       "slug": "dynamic-semantics",
@@ -3648,7 +3692,7 @@
       "page_len": 75787,
       "status": "pool",
       "n_patches": 84,
-      "pool_bytes": 30817
+      "pool_bytes": 30812
     },
     {
       "slug": "egalitarianism",
@@ -3669,7 +3713,7 @@
       "page_len": 100158,
       "status": "pool",
       "n_patches": 144,
-      "pool_bytes": 55658
+      "pool_bytes": 55653
     },
     {
       "slug": "einstein-philscience",
@@ -3711,7 +3755,7 @@
       "page_len": 112249,
       "status": "pool",
       "n_patches": 147,
-      "pool_bytes": 98812
+      "pool_bytes": 98814
     },
     {
       "slug": "emily-elizabeth-constance-jones",
@@ -3835,8 +3879,9 @@
     {
       "slug": "epistemic-game",
       "page_len": 272979,
-      "status": "stale",
-      "why": "u segment hash mismatch at 258695"
+      "status": "pool",
+      "n_patches": 379,
+      "pool_bytes": 181406
     },
     {
       "slug": "epistemic-paradoxes",
@@ -3927,8 +3972,8 @@
       "slug": "epistemology-latin-america",
       "page_len": 95134,
       "status": "pool",
-      "n_patches": 123,
-      "pool_bytes": 39454
+      "n_patches": 122,
+      "pool_bytes": 39131
     },
     {
       "slug": "epistemology-naturalized",
@@ -3950,19 +3995,19 @@
     {
       "slug": "epistemology-virtue",
       "page_len": 133119,
-      "status": "pool",
-      "n_patches": 208,
-      "pool_bytes": 43003
-    },
-    {
-      "slug": "epistemology-visual-thinking",
-      "page_len": 139158,
       "status": "gap",
       "why": "unaligned text units",
       "sample": {
         "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
         "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
       }
+    },
+    {
+      "slug": "epistemology-visual-thinking",
+      "page_len": 139158,
+      "status": "pool",
+      "n_patches": 116,
+      "pool_bytes": 132674
     },
     {
       "slug": "epsilon-calculus",
@@ -3996,8 +4041,8 @@
       "slug": "equivME",
       "page_len": 117508,
       "status": "pool",
-      "n_patches": 136,
-      "pool_bytes": 37691
+      "n_patches": 137,
+      "pool_bytes": 39000
     },
     {
       "slug": "erasmus",
@@ -4016,8 +4061,9 @@
     {
       "slug": "ergodic-hierarchy",
       "page_len": 126259,
-      "status": "stale",
-      "why": "u segment hash mismatch at 120120"
+      "status": "pool",
+      "n_patches": 148,
+      "pool_bytes": 64395
     },
     {
       "slug": "ernst-mach",
@@ -4148,9 +4194,12 @@
     {
       "slug": "ethics-social-networking",
       "page_len": 118610,
-      "status": "pool",
-      "n_patches": 159,
-      "pool_bytes": 42380
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "ethics-virtue",
@@ -4178,7 +4227,7 @@
       "page_len": 115151,
       "status": "pool",
       "n_patches": 234,
-      "pool_bytes": 75239
+      "pool_bytes": 75234
     },
     {
       "slug": "evidence",
@@ -4239,8 +4288,8 @@
       "slug": "evolution-development",
       "page_len": 168663,
       "status": "pool",
-      "n_patches": 277,
-      "pool_bytes": 68489
+      "n_patches": 276,
+      "pool_bytes": 68293
     },
     {
       "slug": "evolutionary-psychology",
@@ -4461,9 +4510,12 @@
     {
       "slug": "feminism-ethics",
       "page_len": 167006,
-      "status": "pool",
-      "n_patches": 291,
-      "pool_bytes": 112494
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "feminism-family",
@@ -4497,8 +4549,8 @@
       "slug": "feminism-language",
       "page_len": 165368,
       "status": "pool",
-      "n_patches": 276,
-      "pool_bytes": 77856
+      "n_patches": 277,
+      "pool_bytes": 78237
     },
     {
       "slug": "feminism-latin-america",
@@ -4525,8 +4577,8 @@
       "slug": "feminism-metaphysics",
       "page_len": 146428,
       "status": "pool",
-      "n_patches": 192,
-      "pool_bytes": 80768
+      "n_patches": 191,
+      "pool_bytes": 80634
     },
     {
       "slug": "feminism-moralpsych",
@@ -4574,8 +4626,8 @@
       "slug": "feminism-trans",
       "page_len": 128209,
       "status": "pool",
-      "n_patches": 139,
-      "pool_bytes": 36859
+      "n_patches": 138,
+      "pool_bytes": 36802
     },
     {
       "slug": "feminist-bioethics",
@@ -4725,7 +4777,7 @@
       "page_len": 130463,
       "status": "pool",
       "n_patches": 168,
-      "pool_bytes": 51430
+      "pool_bytes": 55304
     },
     {
       "slug": "fitch-paradox",
@@ -4752,8 +4804,8 @@
       "slug": "fitzralph",
       "page_len": 73896,
       "status": "pool",
-      "n_patches": 54,
-      "pool_bytes": 31540
+      "n_patches": 53,
+      "pool_bytes": 31448
     },
     {
       "slug": "fleck",
@@ -4802,8 +4854,9 @@
         "dynamic epistemic logic",
         "Bayesian epistemology"
       ],
-      "status": "stale",
-      "why": "r segment hash mismatch at 245567"
+      "status": "pool",
+      "n_patches": 512,
+      "pool_bytes": 169248
     },
     {
       "slug": "formal-epistemology",
@@ -4820,7 +4873,7 @@
       "page_len": 116550,
       "status": "pool",
       "n_patches": 123,
-      "pool_bytes": 48556
+      "pool_bytes": 50000
     },
     {
       "slug": "foucault",
@@ -4928,8 +4981,9 @@
     {
       "slug": "frege",
       "page_len": 152964,
-      "status": "stale",
-      "why": "r segment hash mismatch at 147377"
+      "status": "pool",
+      "n_patches": 305,
+      "pool_bytes": 79706
     },
     {
       "slug": "frege-hilbert",
@@ -4942,14 +4996,15 @@
       "slug": "frege-logic",
       "page_len": 209394,
       "status": "pool",
-      "n_patches": 364,
-      "pool_bytes": 159857
+      "n_patches": 363,
+      "pool_bytes": 160028
     },
     {
       "slug": "frege-theorem",
       "page_len": 176998,
-      "status": "stale",
-      "why": "r segment hash mismatch at 168048"
+      "status": "pool",
+      "n_patches": 342,
+      "pool_bytes": 120041
     },
     {
       "slug": "friedrich-hayek",
@@ -5051,14 +5106,15 @@
       "slug": "game-ethics",
       "page_len": 132867,
       "status": "pool",
-      "n_patches": 221,
-      "pool_bytes": 74561
+      "n_patches": 219,
+      "pool_bytes": 75038
     },
     {
       "slug": "game-evolutionary",
       "page_len": 152048,
-      "status": "stale",
-      "why": "r segment hash mismatch at 121591"
+      "status": "pool",
+      "n_patches": 199,
+      "pool_bytes": 112948
     },
     {
       "slug": "game-theory",
@@ -5070,15 +5126,16 @@
     {
       "slug": "games-abstraction",
       "page_len": 128005,
-      "status": "stale",
-      "why": "u segment hash mismatch at 119573"
+      "status": "pool",
+      "n_patches": 198,
+      "pool_bytes": 78215
     },
     {
       "slug": "gametes-donation-sale",
       "page_len": 158446,
       "status": "pool",
-      "n_patches": 269,
-      "pool_bytes": 50080
+      "n_patches": 267,
+      "pool_bytes": 49842
     },
     {
       "slug": "gangesa",
@@ -5169,12 +5226,9 @@
     {
       "slug": "genotype-phenotype",
       "page_len": 119245,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 131,
+      "pool_bytes": 43929
     },
     {
       "slug": "genrel-early",
@@ -5188,7 +5242,7 @@
       "page_len": 69902,
       "status": "pool",
       "n_patches": 97,
-      "pool_bytes": 57239
+      "pool_bytes": 57216
     },
     {
       "slug": "geometry-finitism",
@@ -5390,8 +5444,8 @@
       "slug": "halevi",
       "page_len": 114298,
       "status": "pool",
-      "n_patches": 86,
-      "pool_bytes": 31170
+      "n_patches": 84,
+      "pool_bytes": 30853
     },
     {
       "slug": "hamann",
@@ -5404,8 +5458,8 @@
       "slug": "han-dynasty",
       "page_len": 117502,
       "status": "pool",
-      "n_patches": 159,
-      "pool_bytes": 71215
+      "n_patches": 158,
+      "pool_bytes": 71174
     },
     {
       "slug": "happiness",
@@ -5525,9 +5579,12 @@
     {
       "slug": "hempel",
       "page_len": 142430,
-      "status": "pool",
-      "n_patches": 182,
-      "pool_bytes": 47599
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "henricus-regius",
@@ -5661,7 +5718,7 @@
       "page_len": 164969,
       "status": "pool",
       "n_patches": 192,
-      "pool_bytes": 54753
+      "pool_bytes": 54733
     },
     {
       "slug": "hobbes",
@@ -5803,7 +5860,7 @@
       "page_len": 162260,
       "status": "pool",
       "n_patches": 164,
-      "pool_bytes": 69967
+      "pool_bytes": 69957
     },
     {
       "slug": "humor",
@@ -5829,8 +5886,9 @@
     {
       "slug": "hyperintensionality",
       "page_len": 176751,
-      "status": "stale",
-      "why": "r segment hash mismatch at 172059"
+      "status": "pool",
+      "n_patches": 265,
+      "pool_bytes": 83984
     },
     {
       "slug": "iamblichus",
@@ -5909,14 +5967,14 @@
       "page_len": 195878,
       "status": "pool",
       "n_patches": 506,
-      "pool_bytes": 142187
+      "pool_bytes": 142182
     },
     {
       "slug": "ibn-sina-metaphysics",
       "page_len": 132821,
       "status": "pool",
-      "n_patches": 166,
-      "pool_bytes": 99151
+      "n_patches": 165,
+      "pool_bytes": 99025
     },
     {
       "slug": "ibn-sina-natural",
@@ -5944,7 +6002,7 @@
       "page_len": 113515,
       "status": "pool",
       "n_patches": 117,
-      "pool_bytes": 58025
+      "pool_bytes": 57890
     },
     {
       "slug": "identity-ethics",
@@ -5978,8 +6036,8 @@
       "slug": "identity-relative",
       "page_len": 142308,
       "status": "pool",
-      "n_patches": 157,
-      "pool_bytes": 71203
+      "n_patches": 158,
+      "pool_bytes": 71895
     },
     {
       "slug": "identity-time",
@@ -6020,15 +6078,15 @@
       "slug": "illumination",
       "page_len": 69816,
       "status": "pool",
-      "n_patches": 87,
-      "pool_bytes": 24762
+      "n_patches": 88,
+      "pool_bytes": 24963
     },
     {
       "slug": "imagination",
       "page_len": 161501,
       "status": "pool",
-      "n_patches": 286,
-      "pool_bytes": 77983
+      "n_patches": 280,
+      "pool_bytes": 77241
     },
     {
       "slug": "imaginative-resistance",
@@ -6105,15 +6163,16 @@
     {
       "slug": "imprecise-probabilities",
       "page_len": 144320,
-      "status": "stale",
-      "why": "u segment hash mismatch at 134915"
+      "status": "pool",
+      "n_patches": 281,
+      "pool_bytes": 119972
     },
     {
       "slug": "incommensurability",
       "page_len": 119155,
       "status": "pool",
-      "n_patches": 87,
-      "pool_bytes": 39844
+      "n_patches": 86,
+      "pool_bytes": 39675
     },
     {
       "slug": "incompatibilism-arguments",
@@ -6133,8 +6192,8 @@
       "slug": "independence-large-cardinals",
       "page_len": 60838,
       "status": "pool",
-      "n_patches": 115,
-      "pool_bytes": 51057
+      "n_patches": 113,
+      "pool_bytes": 51089
     },
     {
       "slug": "indexicals",
@@ -6170,8 +6229,9 @@
     {
       "slug": "information",
       "page_len": 280120,
-      "status": "stale",
-      "why": "r segment hash mismatch at 273545"
+      "status": "pool",
+      "n_patches": 549,
+      "pool_bytes": 210597
     },
     {
       "slug": "information-biological",
@@ -6184,8 +6244,8 @@
       "slug": "information-entropy",
       "page_len": 133904,
       "status": "pool",
-      "n_patches": 177,
-      "pool_bytes": 121814
+      "n_patches": 176,
+      "pool_bytes": 121094
     },
     {
       "slug": "information-semantic",
@@ -6217,9 +6277,12 @@
         "units and levels of selection",
         "Natural Selection"
       ],
-      "status": "pool",
-      "n_patches": 153,
-      "pool_bytes": 60330
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "innate-acquired",
@@ -6270,8 +6333,8 @@
       "slug": "insolubles",
       "page_len": 143658,
       "status": "pool",
-      "n_patches": 234,
-      "pool_bytes": 96543
+      "n_patches": 233,
+      "pool_bytes": 96340
     },
     {
       "slug": "integrity",
@@ -6338,8 +6401,9 @@
     {
       "slug": "intrinsic-extrinsic",
       "page_len": 117764,
-      "status": "stale",
-      "why": "r segment hash mismatch at 112393"
+      "status": "pool",
+      "n_patches": 140,
+      "pool_bytes": 39010
     },
     {
       "slug": "introspection",
@@ -6358,8 +6422,9 @@
     {
       "slug": "intuitionism",
       "page_len": 101842,
-      "status": "stale",
-      "why": "u segment hash mismatch at 96765"
+      "status": "pool",
+      "n_patches": 128,
+      "pool_bytes": 54649
     },
     {
       "slug": "intuitionism-ethics",
@@ -6481,7 +6546,7 @@
       "page_len": 85860,
       "status": "pool",
       "n_patches": 119,
-      "pool_bytes": 43595
+      "pool_bytes": 43570
     },
     {
       "slug": "jefferson",
@@ -6631,15 +6696,15 @@
       "slug": "justice-intergenerational",
       "page_len": 164404,
       "status": "pool",
-      "n_patches": 190,
-      "pool_bytes": 124245
+      "n_patches": 189,
+      "pool_bytes": 124134
     },
     {
       "slug": "justice-moral-psych",
       "page_len": 110609,
       "status": "pool",
-      "n_patches": 221,
-      "pool_bytes": 36779
+      "n_patches": 225,
+      "pool_bytes": 38137
     },
     {
       "slug": "justice-retributive",
@@ -6705,7 +6770,7 @@
       "page_len": 132508,
       "status": "pool",
       "n_patches": 119,
-      "pool_bytes": 61333
+      "pool_bytes": 61338
     },
     {
       "slug": "kant-hume-causality",
@@ -6796,7 +6861,7 @@
       "page_len": 137036,
       "status": "pool",
       "n_patches": 134,
-      "pool_bytes": 100101
+      "pool_bytes": 100201
     },
     {
       "slug": "kant-transcendental",
@@ -6810,7 +6875,7 @@
       "page_len": 177976,
       "status": "pool",
       "n_patches": 304,
-      "pool_bytes": 101023
+      "pool_bytes": 101007
     },
     {
       "slug": "karl-reinhold",
@@ -6837,8 +6902,8 @@
       "slug": "kierkegaard",
       "page_len": 151690,
       "status": "pool",
-      "n_patches": 181,
-      "pool_bytes": 76028
+      "n_patches": 180,
+      "pool_bytes": 75863
     },
     {
       "slug": "kilvington",
@@ -6883,7 +6948,7 @@
       "page_len": 111029,
       "status": "pool",
       "n_patches": 210,
-      "pool_bytes": 107081
+      "pool_bytes": 107074
     },
     {
       "slug": "kokugaku-school",
@@ -6992,8 +7057,8 @@
       "slug": "landmann-kalischer",
       "page_len": 103557,
       "status": "pool",
-      "n_patches": 137,
-      "pool_bytes": 44580
+      "n_patches": 136,
+      "pool_bytes": 44468
     },
     {
       "slug": "langer",
@@ -7028,14 +7093,14 @@
       "page_len": 142668,
       "status": "pool",
       "n_patches": 91,
-      "pool_bytes": 139794
+      "pool_bytes": 139451
     },
     {
       "slug": "latin-american-analytic",
       "page_len": 198079,
       "status": "pool",
-      "n_patches": 277,
-      "pool_bytes": 139796
+      "n_patches": 276,
+      "pool_bytes": 139627
     },
     {
       "slug": "latin-american-metaphilosophy",
@@ -7054,9 +7119,12 @@
     {
       "slug": "latinx",
       "page_len": 86363,
-      "status": "pool",
-      "n_patches": 106,
-      "pool_bytes": 34524
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "law-ideology",
@@ -7117,8 +7185,9 @@
     {
       "slug": "learning-formal",
       "page_len": 130341,
-      "status": "stale",
-      "why": "u segment hash mismatch at 123692"
+      "status": "pool",
+      "n_patches": 217,
+      "pool_bytes": 76369
     },
     {
       "slug": "lefevre-etaples",
@@ -7354,8 +7423,8 @@
       "slug": "libertarianism",
       "page_len": 127575,
       "status": "pool",
-      "n_patches": 177,
-      "pool_bytes": 45442
+      "n_patches": 178,
+      "pool_bytes": 46127
     },
     {
       "slug": "liberty-positive-negative",
@@ -7383,7 +7452,7 @@
       "page_len": 264959,
       "status": "pool",
       "n_patches": 476,
-      "pool_bytes": 103911
+      "pool_bytes": 103901
     },
     {
       "slug": "literal-nonliteral-india",
@@ -7409,8 +7478,8 @@
         "\\(s_1\\)"
       ],
       "status": "pool",
-      "n_patches": 366,
-      "pool_bytes": 91315
+      "n_patches": 368,
+      "pool_bytes": 91596
     },
     {
       "slug": "locke",
@@ -7465,8 +7534,8 @@
       "slug": "logic-action",
       "page_len": 103465,
       "status": "pool",
-      "n_patches": 161,
-      "pool_bytes": 48919
+      "n_patches": 163,
+      "pool_bytes": 49241
     },
     {
       "slug": "logic-ai",
@@ -7495,14 +7564,16 @@
     {
       "slug": "logic-belief-revision",
       "page_len": 126392,
-      "status": "stale",
-      "why": "u segment hash mismatch at 119602"
+      "status": "pool",
+      "n_patches": 210,
+      "pool_bytes": 41839
     },
     {
       "slug": "logic-classical",
       "page_len": 138852,
-      "status": "stale",
-      "why": "r segment hash mismatch at 133184"
+      "status": "pool",
+      "n_patches": 202,
+      "pool_bytes": 64429
     },
     {
       "slug": "logic-combinatory",
@@ -7520,8 +7591,9 @@
     {
       "slug": "logic-combining",
       "page_len": 141748,
-      "status": "stale",
-      "why": "u segment hash mismatch at 135334"
+      "status": "pool",
+      "n_patches": 161,
+      "pool_bytes": 88670
     },
     {
       "slug": "logic-conditionals",
@@ -7532,8 +7604,9 @@
         "(\\(*\\)4)",
         "section 5.3.2"
       ],
-      "status": "stale",
-      "why": "r segment hash mismatch at 177754"
+      "status": "pool",
+      "n_patches": 476,
+      "pool_bytes": 101072
     },
     {
       "slug": "logic-connexive",
@@ -7548,8 +7621,9 @@
     {
       "slug": "logic-deontic",
       "page_len": 186633,
-      "status": "stale",
-      "why": "r segment hash mismatch at 178026"
+      "status": "pool",
+      "n_patches": 445,
+      "pool_bytes": 120479
     },
     {
       "slug": "logic-dependence",
@@ -7571,28 +7645,30 @@
     {
       "slug": "logic-dynamic",
       "page_len": 86710,
-      "status": "stale",
-      "why": "r segment hash mismatch at 80509"
+      "status": "pool",
+      "n_patches": 269,
+      "pool_bytes": 32067
     },
     {
       "slug": "logic-epistemic",
       "page_len": 152803,
-      "status": "stale",
-      "why": "u segment hash mismatch at 145360"
+      "status": "pool",
+      "n_patches": 290,
+      "pool_bytes": 90154
     },
     {
       "slug": "logic-firstorder-emergence",
       "page_len": 96616,
       "status": "pool",
-      "n_patches": 88,
-      "pool_bytes": 47232
+      "n_patches": 89,
+      "pool_bytes": 49059
     },
     {
       "slug": "logic-free",
       "page_len": 153853,
       "status": "pool",
-      "n_patches": 282,
-      "pool_bytes": 92447
+      "n_patches": 284,
+      "pool_bytes": 94264
     },
     {
       "slug": "logic-fuzzy",
@@ -7611,46 +7687,50 @@
       "slug": "logic-games",
       "page_len": 94614,
       "status": "pool",
-      "n_patches": 96,
-      "pool_bytes": 35636
+      "n_patches": 100,
+      "pool_bytes": 40423
     },
     {
       "slug": "logic-higher-order",
       "page_len": 169778,
-      "status": "stale",
-      "why": "r segment hash mismatch at 163840"
+      "status": "pool",
+      "n_patches": 274,
+      "pool_bytes": 116728
     },
     {
       "slug": "logic-hybrid",
       "page_len": 72953,
-      "status": "stale",
-      "why": "r segment hash mismatch at 68411"
+      "status": "pool",
+      "n_patches": 95,
+      "pool_bytes": 26011
     },
     {
       "slug": "logic-if",
       "page_len": 160856,
-      "status": "stale",
-      "why": "r segment hash mismatch at 153777"
+      "status": "pool",
+      "n_patches": 254,
+      "pool_bytes": 113489
     },
     {
       "slug": "logic-india",
       "page_len": 136338,
       "status": "pool",
       "n_patches": 412,
-      "pool_bytes": 76031
+      "pool_bytes": 76026
     },
     {
       "slug": "logic-inductive",
       "page_len": 160600,
-      "status": "stale",
-      "why": "r segment hash mismatch at 154744"
+      "status": "pool",
+      "n_patches": 420,
+      "pool_bytes": 120351
     },
     {
       "slug": "logic-infinitary",
       "page_len": 108123,
       "status": "pool",
       "n_patches": 104,
-      "pool_bytes": 104976
+      "pool_bytes": 104395
     },
     {
       "slug": "logic-informal",
@@ -7682,18 +7762,16 @@
     {
       "slug": "logic-intuitionistic",
       "page_len": 126102,
-      "status": "stale",
-      "why": "u segment hash mismatch at 119427"
+      "status": "pool",
+      "n_patches": 251,
+      "pool_bytes": 70745
     },
     {
       "slug": "logic-justification",
       "page_len": 128560,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 203,
+      "pool_bytes": 52480
     },
     {
       "slug": "logic-linear",
@@ -7714,8 +7792,9 @@
     {
       "slug": "logic-many-sorted",
       "page_len": 147026,
-      "status": "stale",
-      "why": "u segment hash mismatch at 140531"
+      "status": "pool",
+      "n_patches": 257,
+      "pool_bytes": 86628
     },
     {
       "slug": "logic-manyvalued",
@@ -7745,8 +7824,9 @@
         "the possibilism-actualism\ndebate",
         "Section 10"
       ],
-      "status": "stale",
-      "why": "u segment hash mismatch at 112270"
+      "status": "pool",
+      "n_patches": 251,
+      "pool_bytes": 46566
     },
     {
       "slug": "logic-modal-origins",
@@ -7758,8 +7838,9 @@
     {
       "slug": "logic-nonmonotonic",
       "page_len": 162315,
-      "status": "stale",
-      "why": "u segment hash mismatch at 150825"
+      "status": "pool",
+      "n_patches": 615,
+      "pool_bytes": 148093
     },
     {
       "slug": "logic-normative",
@@ -7781,8 +7862,9 @@
     {
       "slug": "logic-paraconsistent",
       "page_len": 102021,
-      "status": "stale",
-      "why": "u segment hash mismatch at 95826"
+      "status": "pool",
+      "n_patches": 218,
+      "pool_bytes": 43795
     },
     {
       "slug": "logic-power-games",
@@ -7804,8 +7886,9 @@
     {
       "slug": "logic-probability",
       "page_len": 116808,
-      "status": "stale",
-      "why": "r segment hash mismatch at 111402"
+      "status": "pool",
+      "n_patches": 150,
+      "pool_bytes": 59356
     },
     {
       "slug": "logic-propositional",
@@ -7820,8 +7903,9 @@
     {
       "slug": "logic-provability",
       "page_len": 115458,
-      "status": "stale",
-      "why": "u segment hash mismatch at 109872"
+      "status": "pool",
+      "n_patches": 255,
+      "pool_bytes": 61971
     },
     {
       "slug": "logic-relevance",
@@ -7839,14 +7923,16 @@
     {
       "slug": "logic-substructural",
       "page_len": 84796,
-      "status": "stale",
-      "why": "u segment hash mismatch at 79888"
+      "status": "pool",
+      "n_patches": 116,
+      "pool_bytes": 61916
     },
     {
       "slug": "logic-temporal",
       "page_len": 226237,
-      "status": "stale",
-      "why": "r segment hash mismatch at 217596"
+      "status": "pool",
+      "n_patches": 478,
+      "pool_bytes": 122587
     },
     {
       "slug": "logical-atomism",
@@ -7882,8 +7968,8 @@
       "slug": "logical-construction",
       "page_len": 100672,
       "status": "pool",
-      "n_patches": 133,
-      "pool_bytes": 52552
+      "n_patches": 134,
+      "pool_bytes": 54659
     },
     {
       "slug": "logical-empiricism",
@@ -7897,7 +7983,7 @@
       "page_len": 151151,
       "status": "pool",
       "n_patches": 153,
-      "pool_bytes": 104241
+      "pool_bytes": 104148
     },
     {
       "slug": "logical-pluralism",
@@ -7909,20 +7995,23 @@
     {
       "slug": "logical-truth",
       "page_len": 122568,
-      "status": "stale",
-      "why": "r segment hash mismatch at 116902"
+      "status": "pool",
+      "n_patches": 171,
+      "pool_bytes": 66005
     },
     {
       "slug": "logicism",
       "page_len": 156194,
-      "status": "stale",
-      "why": "r segment hash mismatch at 151040"
+      "status": "pool",
+      "n_patches": 259,
+      "pool_bytes": 85525
     },
     {
       "slug": "logics-for-games",
       "page_len": 289227,
-      "status": "stale",
-      "why": "r segment hash mismatch at 274568"
+      "status": "pool",
+      "n_patches": 550,
+      "pool_bytes": 220182
     },
     {
       "slug": "lorenzo-valla",
@@ -7977,8 +8066,8 @@
       "slug": "lukasiewicz",
       "page_len": 109940,
       "status": "pool",
-      "n_patches": 183,
-      "pool_bytes": 41382
+      "n_patches": 185,
+      "pool_bytes": 42138
     },
     {
       "slug": "luther",
@@ -8201,8 +8290,8 @@
       "slug": "mary-shepherd",
       "page_len": 82269,
       "status": "pool",
-      "n_patches": 71,
-      "pool_bytes": 41581
+      "n_patches": 70,
+      "pool_bytes": 41398
     },
     {
       "slug": "material-constitution",
@@ -8235,8 +8324,9 @@
     {
       "slug": "mathematics-constructive",
       "page_len": 117466,
-      "status": "stale",
-      "why": "r segment hash mismatch at 111822"
+      "status": "pool",
+      "n_patches": 248,
+      "pool_bytes": 69536
     },
     {
       "slug": "mathematics-explanation",
@@ -8313,8 +8403,9 @@
         "\\((\\ME_1)\\)",
         "\\((\\ME_1)\\)"
       ],
-      "status": "stale",
-      "why": "r segment hash mismatch at 171503"
+      "status": "pool",
+      "n_patches": 243,
+      "pool_bytes": 104938
     },
     {
       "slug": "measurement-science",
@@ -8482,8 +8573,8 @@
       "slug": "mereology",
       "page_len": 331478,
       "status": "pool",
-      "n_patches": 392,
-      "pool_bytes": 273485
+      "n_patches": 382,
+      "pool_bytes": 273662
     },
     {
       "slug": "mereology-medieval",
@@ -8559,7 +8650,7 @@
       "page_len": 167008,
       "status": "pool",
       "n_patches": 347,
-      "pool_bytes": 101457
+      "pool_bytes": 101442
     },
     {
       "slug": "methodological-individualism",
@@ -8627,12 +8718,9 @@
     {
       "slug": "modality-medieval",
       "page_len": 103872,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 147,
+      "pool_bytes": 62366
     },
     {
       "slug": "modality-varieties",
@@ -8670,7 +8758,7 @@
       "page_len": 75220,
       "status": "pool",
       "n_patches": 111,
-      "pool_bytes": 59355
+      "pool_bytes": 59228
     },
     {
       "slug": "modesty-humility",
@@ -8823,8 +8911,8 @@
       "slug": "moral-cognitivism",
       "page_len": 169174,
       "status": "pool",
-      "n_patches": 181,
-      "pool_bytes": 48835
+      "n_patches": 180,
+      "pool_bytes": 48744
     },
     {
       "slug": "moral-conventional",
@@ -8958,9 +9046,12 @@
     {
       "slug": "moral-responsibility-epistemic",
       "page_len": 130866,
-      "status": "pool",
-      "n_patches": 167,
-      "pool_bytes": 68797
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "moral-sentimentalism",
@@ -9048,8 +9139,9 @@
     {
       "slug": "names",
       "page_len": 126562,
-      "status": "stale",
-      "why": "u segment hash mismatch at 119923"
+      "status": "pool",
+      "n_patches": 182,
+      "pool_bytes": 54702
     },
     {
       "slug": "nationalism",
@@ -9075,19 +9167,16 @@
     {
       "slug": "natural-deduction",
       "page_len": 121644,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 131,
+      "pool_bytes": 75256
     },
     {
       "slug": "natural-kinds",
       "page_len": 187172,
       "status": "pool",
       "n_patches": 188,
-      "pool_bytes": 84816
+      "pool_bytes": 84818
     },
     {
       "slug": "natural-language-ontology",
@@ -9176,8 +9265,9 @@
     {
       "slug": "negation",
       "page_len": 194607,
-      "status": "stale",
-      "why": "r segment hash mismatch at 189045"
+      "status": "pool",
+      "n_patches": 316,
+      "pool_bytes": 120939
     },
     {
       "slug": "negritude",
@@ -9259,9 +9349,12 @@
     {
       "slug": "newton-principia",
       "page_len": 171347,
-      "status": "pool",
-      "n_patches": 144,
-      "pool_bytes": 175353
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "newton-stm",
@@ -9328,7 +9421,7 @@
       ],
       "status": "pool",
       "n_patches": 298,
-      "pool_bytes": 123753
+      "pool_bytes": 123643
     },
     {
       "slug": "nominalism-metaphysics",
@@ -9354,12 +9447,9 @@
     {
       "slug": "nonwellfounded-set-theory",
       "page_len": 161559,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 203,
+      "pool_bytes": 170285
     },
     {
       "slug": "normativity-metaethics",
@@ -9392,9 +9482,12 @@
     {
       "slug": "numenius",
       "page_len": 106967,
-      "status": "pool",
-      "n_patches": 123,
-      "pool_bytes": 75478
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "oakeshott",
@@ -9652,8 +9745,8 @@
       "slug": "paradoxes-contemporary-logic",
       "page_len": 191809,
       "status": "pool",
-      "n_patches": 249,
-      "pool_bytes": 114647
+      "n_patches": 250,
+      "pool_bytes": 115445
     },
     {
       "slug": "parenthood",
@@ -9726,7 +9819,7 @@
       "page_len": 28705,
       "status": "pool",
       "n_patches": 58,
-      "pool_bytes": 14267
+      "pool_bytes": 14257
     },
     {
       "slug": "peirce-logic",
@@ -9738,8 +9831,8 @@
         "the algebra of logic tradition"
       ],
       "status": "pool",
-      "n_patches": 406,
-      "pool_bytes": 79271
+      "n_patches": 404,
+      "pool_bytes": 80331
     },
     {
       "slug": "peirce-semiotics",
@@ -9783,8 +9876,8 @@
       "slug": "perception-episprob",
       "page_len": 152514,
       "status": "pool",
-      "n_patches": 164,
-      "pool_bytes": 81138
+      "n_patches": 163,
+      "pool_bytes": 81026
     },
     {
       "slug": "perception-india",
@@ -9883,9 +9976,12 @@
     {
       "slug": "petitionary-prayer",
       "page_len": 47816,
-      "status": "pool",
-      "n_patches": 87,
-      "pool_bytes": 18402
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "phenomenal-intentionality",
@@ -10036,8 +10132,8 @@
       "slug": "phylogenetic-inference",
       "page_len": 198043,
       "status": "pool",
-      "n_patches": 245,
-      "pool_bytes": 82820
+      "n_patches": 243,
+      "pool_bytes": 82393
     },
     {
       "slug": "physicalism",
@@ -10056,14 +10152,16 @@
     {
       "slug": "physics-experiment",
       "page_len": 182241,
-      "status": "stale",
-      "why": "u segment hash mismatch at 176362"
+      "status": "pool",
+      "n_patches": 258,
+      "pool_bytes": 68413
     },
     {
       "slug": "physics-holism",
       "page_len": 102302,
-      "status": "stale",
-      "why": "r segment hash mismatch at 96619"
+      "status": "pool",
+      "n_patches": 119,
+      "pool_bytes": 64544
     },
     {
       "slug": "physics-interrelate",
@@ -10076,8 +10174,8 @@
       "slug": "physics-structuralism",
       "page_len": 69909,
       "status": "pool",
-      "n_patches": 95,
-      "pool_bytes": 18497
+      "n_patches": 96,
+      "pool_bytes": 19617
     },
     {
       "slug": "pico-della-mirandola",
@@ -10254,8 +10352,9 @@
         "§6",
         "Section 3.2"
       ],
-      "status": "stale",
-      "why": "r segment hash mismatch at 132664"
+      "status": "pool",
+      "n_patches": 425,
+      "pool_bytes": 86635
     },
     {
       "slug": "poincare",
@@ -10305,9 +10404,12 @@
     {
       "slug": "population-genetics",
       "page_len": 126782,
-      "status": "pool",
-      "n_patches": 130,
-      "pool_bytes": 60236
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "pornography-censorship",
@@ -10356,8 +10458,12 @@
     {
       "slug": "possible-worlds",
       "page_len": 179140,
-      "status": "stale",
-      "why": "r segment hash mismatch at 175654"
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "postmodernism",
@@ -10408,7 +10514,7 @@
       "page_len": 147874,
       "status": "pool",
       "n_patches": 233,
-      "pool_bytes": 59789
+      "pool_bytes": 59783
     },
     {
       "slug": "pragmatism",
@@ -10450,7 +10556,7 @@
       "page_len": 167633,
       "status": "pool",
       "n_patches": 226,
-      "pool_bytes": 127062
+      "pool_bytes": 127042
     },
     {
       "slug": "price",
@@ -10520,9 +10626,12 @@
     {
       "slug": "privacy-health",
       "page_len": 137795,
-      "status": "pool",
-      "n_patches": 137,
-      "pool_bytes": 56697
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "private-language",
@@ -10536,7 +10645,7 @@
       "page_len": 191102,
       "status": "pool",
       "n_patches": 259,
-      "pool_bytes": 88809
+      "pool_bytes": 89072
     },
     {
       "slug": "probability-medieval-renaissance",
@@ -10550,7 +10659,7 @@
       "page_len": 94738,
       "status": "pool",
       "n_patches": 101,
-      "pool_bytes": 70793
+      "pool_bytes": 70783
     },
     {
       "slug": "process-philosophy",
@@ -10577,8 +10686,8 @@
       "slug": "progress",
       "page_len": 99438,
       "status": "pool",
-      "n_patches": 89,
-      "pool_bytes": 38377
+      "n_patches": 88,
+      "pool_bytes": 38231
     },
     {
       "slug": "promises",
@@ -10597,8 +10706,9 @@
     {
       "slug": "proof-theory",
       "page_len": 240754,
-      "status": "stale",
-      "why": "r segment hash mismatch at 232839"
+      "status": "pool",
+      "n_patches": 338,
+      "pool_bytes": 154715
     },
     {
       "slug": "proof-theory-development",
@@ -10654,8 +10764,9 @@
     {
       "slug": "propositional-function",
       "page_len": 73407,
-      "status": "stale",
-      "why": "u segment hash mismatch at 68192"
+      "status": "pool",
+      "n_patches": 139,
+      "pool_bytes": 19528
     },
     {
       "slug": "propositions",
@@ -10682,7 +10793,7 @@
       "page_len": 121035,
       "status": "pool",
       "n_patches": 163,
-      "pool_bytes": 74050
+      "pool_bytes": 73941
     },
     {
       "slug": "protagoras",
@@ -10740,8 +10851,8 @@
       "slug": "psychotherapy",
       "page_len": 137123,
       "status": "pool",
-      "n_patches": 196,
-      "pool_bytes": 41053
+      "n_patches": 195,
+      "pool_bytes": 41019
     },
     {
       "slug": "public-goods",
@@ -10760,12 +10871,9 @@
     {
       "slug": "publichealth-ethics",
       "page_len": 268453,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 322,
+      "pool_bytes": 136504
     },
     {
       "slug": "publicity",
@@ -10784,8 +10892,8 @@
       "slug": "pufendorf",
       "page_len": 301381,
       "status": "pool",
-      "n_patches": 439,
-      "pool_bytes": 159222
+      "n_patches": 438,
+      "pool_bytes": 159054
     },
     {
       "slug": "pyrrho",
@@ -10825,8 +10933,9 @@
     {
       "slug": "qm-bohm",
       "page_len": 162263,
-      "status": "stale",
-      "why": "r segment hash mismatch at 157301"
+      "status": "pool",
+      "n_patches": 246,
+      "pool_bytes": 101834
     },
     {
       "slug": "qm-collapse",
@@ -10859,8 +10968,9 @@
     {
       "slug": "qm-everett",
       "page_len": 113684,
-      "status": "stale",
-      "why": "r segment hash mismatch at 109411"
+      "status": "pool",
+      "n_patches": 87,
+      "pool_bytes": 37534
     },
     {
       "slug": "qm-manyworlds",
@@ -10872,9 +10982,12 @@
     {
       "slug": "qm-modal",
       "page_len": 107560,
-      "status": "pool",
-      "n_patches": 115,
-      "pool_bytes": 26906
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "qm-relational",
@@ -10900,8 +11013,9 @@
     {
       "slug": "qt-entangle",
       "page_len": 69681,
-      "status": "stale",
-      "why": "r segment hash mismatch at 65310"
+      "status": "pool",
+      "n_patches": 78,
+      "pool_bytes": 36139
     },
     {
       "slug": "qt-epr",
@@ -10927,8 +11041,9 @@
     {
       "slug": "qt-nvd",
       "page_len": 147061,
-      "status": "stale",
-      "why": "u segment hash mismatch at 142123"
+      "status": "pool",
+      "n_patches": 120,
+      "pool_bytes": 61237
     },
     {
       "slug": "qt-quantcomp",
@@ -10940,14 +11055,16 @@
     {
       "slug": "qt-quantlog",
       "page_len": 106488,
-      "status": "stale",
-      "why": "r segment hash mismatch at 101054"
+      "status": "pool",
+      "n_patches": 165,
+      "pool_bytes": 70313
     },
     {
       "slug": "qt-uncertainty",
       "page_len": 125523,
-      "status": "stale",
-      "why": "r segment hash mismatch at 120435"
+      "status": "pool",
+      "n_patches": 152,
+      "pool_bytes": 67109
     },
     {
       "slug": "qualia",
@@ -10980,8 +11097,9 @@
     {
       "slug": "quantification",
       "page_len": 163198,
-      "status": "stale",
-      "why": "r segment hash mismatch at 152967"
+      "status": "pool",
+      "n_patches": 273,
+      "pool_bytes": 92490
     },
     {
       "slug": "quantum-bayesian",
@@ -10994,8 +11112,8 @@
       "slug": "quantum-field-theory",
       "page_len": 166541,
       "status": "pool",
-      "n_patches": 169,
-      "pool_bytes": 72960
+      "n_patches": 168,
+      "pool_bytes": 73852
     },
     {
       "slug": "quantum-gravity",
@@ -11126,8 +11244,8 @@
       "slug": "rationality-structural",
       "page_len": 127408,
       "status": "pool",
-      "n_patches": 161,
-      "pool_bytes": 51810
+      "n_patches": 160,
+      "pool_bytes": 51726
     },
     {
       "slug": "ratnakirti",
@@ -11190,8 +11308,8 @@
       "slug": "realism-sem-challenge",
       "page_len": 124941,
       "status": "pool",
-      "n_patches": 211,
-      "pool_bytes": 62416
+      "n_patches": 212,
+      "pool_bytes": 63270
     },
     {
       "slug": "realism-theory-change",
@@ -11203,24 +11321,23 @@
     {
       "slug": "reasoning-analogy",
       "page_len": 159784,
-      "status": "stale",
-      "why": "r segment hash mismatch at 154087"
+      "status": "pool",
+      "n_patches": 295,
+      "pool_bytes": 85535
     },
     {
       "slug": "reasoning-automated",
       "page_len": 283862,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 675,
+      "pool_bytes": 183425
     },
     {
       "slug": "reasoning-defeasible",
       "page_len": 153972,
-      "status": "stale",
-      "why": "u segment hash mismatch at 148133"
+      "status": "pool",
+      "n_patches": 229,
+      "pool_bytes": 75265
     },
     {
       "slug": "reasoning-moral",
@@ -11267,8 +11384,12 @@
     {
       "slug": "recursive-functions",
       "page_len": 299597,
-      "status": "stale",
-      "why": "u segment hash mismatch at 289269"
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "redistribution",
@@ -11309,7 +11430,7 @@
       "page_len": 168717,
       "status": "pool",
       "n_patches": 157,
-      "pool_bytes": 89713
+      "pool_bytes": 89817
     },
     {
       "slug": "reid",
@@ -11335,8 +11456,8 @@
       "slug": "reid-memory-identity",
       "page_len": 68244,
       "status": "pool",
-      "n_patches": 60,
-      "pool_bytes": 33512
+      "n_patches": 61,
+      "pool_bytes": 34709
     },
     {
       "slug": "reinach",
@@ -11616,15 +11737,16 @@
     {
       "slug": "royce",
       "page_len": 123323,
-      "status": "stale",
-      "why": "r segment hash mismatch at 118341"
+      "status": "pool",
+      "n_patches": 115,
+      "pool_bytes": 57311
     },
     {
       "slug": "rule-following",
       "page_len": 142298,
       "status": "pool",
-      "n_patches": 198,
-      "pool_bytes": 69421
+      "n_patches": 197,
+      "pool_bytes": 69252
     },
     {
       "slug": "rule-of-law",
@@ -11985,7 +12107,7 @@
       "page_len": 135461,
       "status": "pool",
       "n_patches": 63,
-      "pool_bytes": 43162
+      "pool_bytes": 43157
     },
     {
       "slug": "selection-units",
@@ -12005,8 +12127,8 @@
       "slug": "self-consciousness-phenomenological",
       "page_len": 100917,
       "status": "pool",
-      "n_patches": 133,
-      "pool_bytes": 42210
+      "n_patches": 132,
+      "pool_bytes": 42056
     },
     {
       "slug": "self-deception",
@@ -12053,8 +12175,9 @@
     {
       "slug": "self-reference",
       "page_len": 141894,
-      "status": "stale",
-      "why": "u segment hash mismatch at 134809"
+      "status": "pool",
+      "n_patches": 301,
+      "pool_bytes": 91316
     },
     {
       "slug": "sellars",
@@ -12093,8 +12216,9 @@
     {
       "slug": "set-theory",
       "page_len": 94873,
-      "status": "stale",
-      "why": "r segment hash mismatch at 89640"
+      "status": "pool",
+      "n_patches": 142,
+      "pool_bytes": 46471
     },
     {
       "slug": "set-theory-constructive",
@@ -12107,14 +12231,15 @@
       "slug": "settheory-alternative",
       "page_len": 170304,
       "status": "pool",
-      "n_patches": 160,
-      "pool_bytes": 62996
+      "n_patches": 162,
+      "pool_bytes": 63712
     },
     {
       "slug": "settheory-early",
       "page_len": 87744,
-      "status": "stale",
-      "why": "u segment hash mismatch at 82405"
+      "status": "pool",
+      "n_patches": 86,
+      "pool_bytes": 26444
     },
     {
       "slug": "sex-sexuality",
@@ -12135,7 +12260,7 @@
       "page_len": 86270,
       "status": "pool",
       "n_patches": 82,
-      "pool_bytes": 54652
+      "pool_bytes": 54648
     },
     {
       "slug": "shaftesbury",
@@ -12200,7 +12325,7 @@
       "page_len": 143829,
       "status": "pool",
       "n_patches": 151,
-      "pool_bytes": 87486
+      "pool_bytes": 87508
     },
     {
       "slug": "sikh-philosophy",
@@ -12228,7 +12353,7 @@
       "page_len": 96264,
       "status": "pool",
       "n_patches": 123,
-      "pool_bytes": 60848
+      "pool_bytes": 60855
     },
     {
       "slug": "simplicius",
@@ -12263,14 +12388,14 @@
       "page_len": 135772,
       "status": "pool",
       "n_patches": 242,
-      "pool_bytes": 69273
+      "pool_bytes": 70908
     },
     {
       "slug": "skeptical-theism",
       "page_len": 113318,
       "status": "pool",
-      "n_patches": 168,
-      "pool_bytes": 53830
+      "n_patches": 163,
+      "pool_bytes": 57464
     },
     {
       "slug": "skepticism",
@@ -12291,7 +12416,7 @@
       "page_len": 116431,
       "status": "pool",
       "n_patches": 196,
-      "pool_bytes": 46958
+      "pool_bytes": 46970
     },
     {
       "slug": "skepticism-latin-america",
@@ -12439,8 +12564,9 @@
     {
       "slug": "sorites-paradox",
       "page_len": 112713,
-      "status": "stale",
-      "why": "u segment hash mismatch at 107224"
+      "status": "pool",
+      "n_patches": 159,
+      "pool_bytes": 44836
     },
     {
       "slug": "sortals",
@@ -12466,8 +12592,9 @@
     {
       "slug": "spacetime-bebecome",
       "page_len": 115842,
-      "status": "stale",
-      "why": "r segment hash mismatch at 110954"
+      "status": "pool",
+      "n_patches": 166,
+      "pool_bytes": 67271
     },
     {
       "slug": "spacetime-convensimul",
@@ -12502,7 +12629,7 @@
       "page_len": 83541,
       "status": "pool",
       "n_patches": 133,
-      "pool_bytes": 55441
+      "pool_bytes": 55432
     },
     {
       "slug": "spacetime-theories",
@@ -12515,7 +12642,7 @@
       ],
       "status": "pool",
       "n_patches": 110,
-      "pool_bytes": 52422
+      "pool_bytes": 52423
     },
     {
       "slug": "spacetime-theories-classical",
@@ -12543,7 +12670,7 @@
       "page_len": 136630,
       "status": "pool",
       "n_patches": 211,
-      "pool_bytes": 118940
+      "pool_bytes": 118946
     },
     {
       "slug": "spencer",
@@ -12652,29 +12779,29 @@
       "slug": "states-of-affairs",
       "page_len": 124034,
       "status": "pool",
-      "n_patches": 200,
-      "pool_bytes": 63253
+      "n_patches": 199,
+      "pool_bytes": 63189
     },
     {
       "slug": "statistics",
       "page_len": 220810,
       "status": "pool",
-      "n_patches": 231,
-      "pool_bytes": 65553
+      "n_patches": 232,
+      "pool_bytes": 68027
     },
     {
       "slug": "statphys-Boltzmann",
       "page_len": 125054,
       "status": "pool",
-      "n_patches": 143,
-      "pool_bytes": 45577
+      "n_patches": 146,
+      "pool_bytes": 47525
     },
     {
       "slug": "statphys-statmech",
       "page_len": 172387,
       "status": "pool",
       "n_patches": 210,
-      "pool_bytes": 85669
+      "pool_bytes": 86795
     },
     {
       "slug": "stebbing",
@@ -12701,8 +12828,8 @@
       "slug": "stevenson",
       "page_len": 111506,
       "status": "pool",
-      "n_patches": 160,
-      "pool_bytes": 76157
+      "n_patches": 161,
+      "pool_bytes": 76776
     },
     {
       "slug": "stoicism",
@@ -12736,8 +12863,8 @@
       "slug": "structuralism-mathematics",
       "page_len": 146069,
       "status": "pool",
-      "n_patches": 133,
-      "pool_bytes": 63751
+      "n_patches": 132,
+      "pool_bytes": 63674
     },
     {
       "slug": "structure-scientific-theories",
@@ -12807,19 +12934,16 @@
     {
       "slug": "supervenience",
       "page_len": 161626,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 287,
+      "pool_bytes": 110836
     },
     {
       "slug": "supervenience-ethics",
       "page_len": 150094,
       "status": "pool",
-      "n_patches": 188,
-      "pool_bytes": 71165
+      "n_patches": 187,
+      "pool_bytes": 71088
     },
     {
       "slug": "susman-margarete",
@@ -12831,8 +12955,9 @@
     {
       "slug": "sylvan-routley",
       "page_len": 149499,
-      "status": "stale",
-      "why": "r segment hash mismatch at 143802"
+      "status": "pool",
+      "n_patches": 270,
+      "pool_bytes": 63800
     },
     {
       "slug": "symmetry-breaking",
@@ -12846,7 +12971,7 @@
       "page_len": 128244,
       "status": "pool",
       "n_patches": 176,
-      "pool_bytes": 84531
+      "pool_bytes": 84533
     },
     {
       "slug": "systems-synthetic-biology",
@@ -12860,7 +12985,7 @@
       "page_len": 117555,
       "status": "pool",
       "n_patches": 190,
-      "pool_bytes": 62624
+      "pool_bytes": 62775
     },
     {
       "slug": "tarski-truth",
@@ -12886,8 +13011,9 @@
     {
       "slug": "teleological-arguments",
       "page_len": 98262,
-      "status": "stale",
-      "why": "u segment hash mismatch at 93123"
+      "status": "pool",
+      "n_patches": 163,
+      "pool_bytes": 51526
     },
     {
       "slug": "teleology-biology",
@@ -12913,8 +13039,12 @@
     {
       "slug": "tense-aspect",
       "page_len": 154845,
-      "status": "stale",
-      "why": "r segment hash mismatch at 146242"
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "territorial-rights",
@@ -13011,8 +13141,8 @@
       "slug": "thought-experiment",
       "page_len": 154561,
       "status": "pool",
-      "n_patches": 213,
-      "pool_bytes": 57471
+      "n_patches": 212,
+      "pool_bytes": 57310
     },
     {
       "slug": "tibbon",
@@ -13024,16 +13154,19 @@
     {
       "slug": "time",
       "page_len": 116504,
-      "status": "pool",
-      "n_patches": 168,
-      "pool_bytes": 48127
+      "status": "gap",
+      "why": "unaligned text units",
+      "sample": {
+        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
+        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
+      }
     },
     {
       "slug": "time-machine",
       "page_len": 87230,
       "status": "pool",
-      "n_patches": 70,
-      "pool_bytes": 54621
+      "n_patches": 68,
+      "pool_bytes": 55908
     },
     {
       "slug": "time-thermo",
@@ -13138,8 +13271,9 @@
         "\\(\\rP_1\\)",
         "\\(\\rE_1\\)."
       ],
-      "status": "stale",
-      "why": "u segment hash mismatch at 127891"
+      "status": "pool",
+      "n_patches": 118,
+      "pool_bytes": 103814
     },
     {
       "slug": "trinity",
@@ -13168,14 +13302,16 @@
     {
       "slug": "truth",
       "page_len": 133368,
-      "status": "stale",
-      "why": "r segment hash mismatch at 129102"
+      "status": "pool",
+      "n_patches": 194,
+      "pool_bytes": 45596
     },
     {
       "slug": "truth-axiomatic",
       "page_len": 103459,
-      "status": "stale",
-      "why": "u segment hash mismatch at 97292"
+      "status": "pool",
+      "n_patches": 133,
+      "pool_bytes": 49053
     },
     {
       "slug": "truth-coherence",
@@ -13198,14 +13334,15 @@
       "slug": "truth-deflationary",
       "page_len": 179426,
       "status": "pool",
-      "n_patches": 241,
-      "pool_bytes": 93827
+      "n_patches": 240,
+      "pool_bytes": 94534
     },
     {
       "slug": "truth-identity",
       "page_len": 111074,
-      "status": "stale",
-      "why": "r segment hash mismatch at 106003"
+      "status": "pool",
+      "n_patches": 134,
+      "pool_bytes": 78747
     },
     {
       "slug": "truth-pluralist",
@@ -13244,18 +13381,16 @@
     {
       "slug": "truth-values",
       "page_len": 147525,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 222,
+      "pool_bytes": 86580
     },
     {
       "slug": "truthlikeness",
       "page_len": 144427,
-      "status": "stale",
-      "why": "u segment hash mismatch at 137655"
+      "status": "pool",
+      "n_patches": 392,
+      "pool_bytes": 64603
     },
     {
       "slug": "truthmakers",
@@ -13276,13 +13411,14 @@
       "page_len": 90863,
       "status": "pool",
       "n_patches": 163,
-      "pool_bytes": 77775
+      "pool_bytes": 77770
     },
     {
       "slug": "turing-machine",
       "page_len": 140609,
-      "status": "stale",
-      "why": "r segment hash mismatch at 133419"
+      "status": "pool",
+      "n_patches": 275,
+      "pool_bytes": 76047
     },
     {
       "slug": "turing-test",
@@ -13302,8 +13438,8 @@
       "slug": "two-dimensional-semantics",
       "page_len": 167531,
       "status": "pool",
-      "n_patches": 266,
-      "pool_bytes": 84720
+      "n_patches": 265,
+      "pool_bytes": 84601
     },
     {
       "slug": "twotruths-india",
@@ -13322,31 +13458,30 @@
     {
       "slug": "type-theory",
       "page_len": 94407,
-      "status": "gap",
-      "why": "unaligned text units",
-      "sample": {
-        "asm": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en",
-        "tgt": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--[if IE 9]>    <html class=\"ie9 ie\"> <![en"
-      }
+      "status": "pool",
+      "n_patches": 116,
+      "pool_bytes": 47364
     },
     {
       "slug": "type-theory-church",
       "page_len": 154682,
-      "status": "stale",
-      "why": "u segment hash mismatch at 149500"
+      "status": "pool",
+      "n_patches": 314,
+      "pool_bytes": 73730
     },
     {
       "slug": "type-theory-intuitionistic",
       "page_len": 121964,
-      "status": "stale",
-      "why": "r segment hash mismatch at 116975"
+      "status": "pool",
+      "n_patches": 157,
+      "pool_bytes": 53282
     },
     {
       "slug": "typelogical-grammar",
       "page_len": 172974,
       "status": "pool",
-      "n_patches": 575,
-      "pool_bytes": 156369
+      "n_patches": 571,
+      "pool_bytes": 156291
     },
     {
       "slug": "types-tokens",
@@ -13462,7 +13597,7 @@
       "page_len": 271059,
       "status": "pool",
       "n_patches": 398,
-      "pool_bytes": 132473
+      "pool_bytes": 132464
     },
     {
       "slug": "vives",
@@ -13495,8 +13630,9 @@
     {
       "slug": "voting-methods",
       "page_len": 177833,
-      "status": "stale",
-      "why": "u segment hash mismatch at 170157"
+      "status": "pool",
+      "n_patches": 421,
+      "pool_bytes": 156159
     },
     {
       "slug": "walter-chatton",
@@ -13548,7 +13684,7 @@
       "page_len": 130550,
       "status": "pool",
       "n_patches": 178,
-      "pool_bytes": 54395
+      "pool_bytes": 54390
     },
     {
       "slug": "well-being",
@@ -13609,8 +13745,8 @@
       "slug": "wilhelm-wundt",
       "page_len": 116109,
       "status": "pool",
-      "n_patches": 242,
-      "pool_bytes": 81158
+      "n_patches": 240,
+      "pool_bytes": 80971
     },
     {
       "slug": "william-auvergne",
@@ -13659,14 +13795,14 @@
       "page_len": 77213,
       "status": "pool",
       "n_patches": 113,
-      "pool_bytes": 22519
+      "pool_bytes": 22509
     },
     {
       "slug": "wilson",
       "page_len": 161878,
       "status": "pool",
       "n_patches": 202,
-      "pool_bytes": 68893
+      "pool_bytes": 68883
     },
     {
       "slug": "wisdom-analytic",
@@ -13678,8 +13814,8 @@
         "(SH*)"
       ],
       "status": "pool",
-      "n_patches": 89,
-      "pool_bytes": 29980
+      "n_patches": 88,
+      "pool_bytes": 29854
     },
     {
       "slug": "wittgenstein",
@@ -13822,7 +13958,7 @@
       "page_len": 138433,
       "status": "pool",
       "n_patches": 227,
-      "pool_bytes": 132759
+      "pool_bytes": 132762
     },
     {
       "slug": "zhu-xi",
