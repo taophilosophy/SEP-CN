@@ -3173,6 +3173,28 @@ mod tests {
     }
 
     #[test]
+    fn issue69_roundtrip_families() {
+        // issue #69（2026-12-24）：自动链接还原文字 URL、实体不预解码、单希腊命令补边界
+        // 空白、上下标内 ASCII 字符实体化；与全库 B3.1 1877/0 同型的最小回归。
+        for md in [
+            "# T\n\nsee <https://example.org/a> and <www.example.org>.\n",
+            "# T\n\nURL = <https&#58;//example.org/x>.\n",
+            "# T\n\nif a conclusion $\\phi$ follows.\n",
+            "# T\n\nabout 10<sup>9</sup> bits and *x*<sup>−1</sup> = 0.\n",
+            "# T\n\ncofinality <sup>cf(δ)</sup> is fixed.\n",
+        ] {
+            let html = reassemble_article(md, &[], None);
+            crate::yuanwen::table::set_special_tables_html(true);
+            crate::yuanwen::inline::set_supsub_html(true);
+            let md2 = convert_from_parts("t", "T", &[], &html, None);
+            crate::yuanwen::table::set_special_tables_html(false);
+            crate::yuanwen::inline::set_supsub_html(false);
+            let md2 = crate::yuanwen::normalize::normalize_markdown(&md2);
+            assert_eq!(md2.trim_end(), md.trim_end(), "md={md:?}\nhtml={html:?}\nmd2={md2:?}");
+        }
+    }
+
+    #[test]
     fn raw_special_table_keeps_attributes() {
         let md = "# Alpha\n\nCaption paragraph.\n\n<table class=\"smaller\"> <thead> <tr> <td></td> <th>H</th> </tr> </thead> <tbody> <tr> <td>a</td> <td>b</td> </tr> </tbody> </table>\n";
         let html = reassemble_article(md, &[], None);

@@ -107,6 +107,8 @@
 - 外链豁免（issue #83，2026-12-22）：`.github/lychee.toml` `exclude` 按 403／404／超时／TLS／5xx／300 六类逐 URL 带注豁免 109 条（`zh/guan-yu/bian-wei-hui.md` 编委会译稿占 65 条，不改译文）；`zh/shu-yu-biao.md` 5 行、`specs/025-standards-alignment/bin/README.md` 1 处、`zh/guan-yu/bian-ji-xin-xi.md` 1 处 URL 与全角标点粘连格式修复。
 - TBX 回写与清单复算（2026-12-22）：`zh/shu-yu-biao.md` 5 行 URL 粘连修复改由 `sep termbase set --field source_ref` 写回 `baseline/termbase/terms.tbx` 后 `termbase render` 重渲染；`specs/073-residual-consolidation/results/py-history-manifest.tsv` 的 `trial.py` 行哈希改回 git LF 字节哈希（本机 CRLF 工作树曾让 `--write` 误算）；`rules/05/ci-workflows.md` 一处直角引号改弯引号。
 
+- EN 互转漂移 issue #69（2026-12-24）：`assembly::reassemble` 修复五族回归——自动链接还原为文字 URL（含 `](` 跨度让位链接规则、链接文字内同律）、删除 `decode_md_entities` 不预解码实体、单希腊行内数学还原补边界空白（`\( \phi \)`）、`collapse_math_spans` 仅限带账（`macro_uses` 非空）、`<sup>`／`<sub>` 内全部映射键字符实体化；B3.1 全库 **1,877／1,877（0 失败）**；全量重建 B3.2 补集池并更新 `page-scan-all.json` 基线（pool **1,733**／gap 140／stale 0）；新增 `issue69_roundtrip_families` 回归用例；记录 `specs/053-en-template-audit/execution-log/2026-12-24.md`。
+
 ## [0.1.0] - 2026-12-01
 
 ### Added
