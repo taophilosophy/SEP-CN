@@ -240,6 +240,7 @@ baseline/xref/
 * rev 1（2026-12-22）：用户裁定记录（见 §9）；开工 P1/P2；Q4 改为**全文全部公开**（用户承担版权风险）。
 * rev 2（2026-12-22）：SIF 42 册全量抓取落地（230 条 SEP 记录；227 admitted＋3 pending）；新增 `pt-sif-ufpel-*`/`zh-sif-ufpel-17203290` 条目与来源。
 * rev 3（2026-12-23）：P4 公众号标题一致性核对与全文归档：84 条 `weixin-cn` 条目逐条对照 `zh/SUMMARY.md`、`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`（49 一致／35 需关注）；19 条 admitted 全文入 `texts/zh-Hans/`，13 条 pending／rejected 存正文快照，2 条仅存目；报告 `results/p4-title-consistency-2026-12-23.md`（机读 `.tsv`）。
+* rev 4（2026-12-23）：freewechat.com 镜像（PoW 后）抓取“哲学园”29 篇 SEP 译文，续补全文与快照：`weixin-cn` 88 条（29 admitted／49 pending／10 rejected）；较 rev 3 升 admitted 10 条（concepts、toleration、education-philosophy、rule-of-law、rawls、perfectionism-moral、locke-moral、political-obligation、aesthetic-judgment、time），新增快照 5 条（qualia、metaethics、reference-sina、justice、kant-transcendental-idealism）；88 条中 52 一致／36 需关注；并更正 kant-transcendental-idealism 一致性误判。
 
 ## 9 用户裁定（2026-12-22 18:17）
 
@@ -296,9 +297,9 @@ baseline/xref/
 
 ### 10.6 P4 公众号标题核对与全文归档（2026-12-23）
 
-- 范围：`catalog.jsonl` 中 `source_id=weixin-cn` 的全部 84 条（收尾快照；含 P3 主表、P3 补遗、P4 新抓、后续新浪转载与元宝检索新增）；逐条对照 SUMMARY 标题、术语表、人名表，产出 `results/p4-title-consistency-2026-12-23.md` 与 `.tsv`。
-- 结论：49 条一致／35 条需关注（14 一般不一致、8 与 SUMMARY 不一致但合术语表、4 简称、2 亦作形、2 标点、1 意译、1 旧题、1 非译文、1 选译篇名、1 与 SUMMARY 一致但与术语表不一致）。
-- 全文：直抓 21 篇 mp.weixin.qq.com 原文＋后续新浪转载/澎湃/元宝检索补遗 11 篇（ancient-soul、adorno、legitimacy、wang-yangming、meritocracy、property、public-reason、moral-dilemmas、al-farabi、school-salamanca、locke-political）；收尾快照 19 条 admitted，全文入 `texts/zh-Hans/`；13 条 pending／rejected 存 `evidence/weixin-cn/snapshots/`；2 条（history、moral-luck）遇验证页仅存目。`weixin-cn` 来源升 admitted（多号容器，单条仍逐条按 Q2）。
+- 范围：`catalog.jsonl` 中 `source_id=weixin-cn` 的全部 88 条（收尾快照；含 P3 主表、P3 补遗、P4 新抓、后续新浪转载、元宝检索与 freewechat 镜像新增）；逐条对照 SUMMARY 标题、术语表、人名表，产出 `results/p4-title-consistency-2026-12-23.md` 与 `.tsv`。
+- 结论：52 条一致／36 条需关注（14 一般不一致、10 与 SUMMARY 不一致但合术语表、3 简称、2 亦作形、2 标点、1 意译、1 旧题、1 非译文、1 选译篇名、1 与 SUMMARY 一致但与术语表不一致）。
+- 全文：直抓 21 篇 mp.weixin.qq.com 原文＋后续新浪转载/澎湃/元宝检索/freewechat 镜像补遗 26 篇（含 ancient-soul、adorno、legitimacy、wang-yangming、meritocracy、property、public-reason、moral-dilemmas、al-farabi、school-salamanca、locke-political、concepts、toleration、education-philosophy、rule-of-law、rawls、perfectionism-moral、locke-moral、political-obligation、aesthetic-judgment、time 等）；收尾快照 29 条 admitted，全文入 `texts/zh-Hans/`；18 条 pending／rejected 存 `evidence/weixin-cn/snapshots/`；2 条（history、moral-luck）遇验证页仅存目。`weixin-cn` 来源升 admitted（多号容器，单条仍逐条按 Q2）。
 - 术语／人名：只读核对 TBX 渲染表，未手改 `zh/shu-yu-biao.md`／`zh/ren-ming-biao.md`、未写 TBX；既有表间冲突列入报告 §6 移交 073 写队列裁定。
 - 证据：`baseline/xref/evidence/weixin-cn/p4-2026-12-23.md`；`sep check xref` 0 违规。
 
