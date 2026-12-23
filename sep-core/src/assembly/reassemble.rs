@@ -52,6 +52,181 @@ static CITE_ANY_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]]*\]
 static VIS_NUM_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+\]").unwrap());
 static DOLLAR_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$]*\$").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
+static RAW_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->|<[^<>\n]*>").unwrap());
+static AUTOLINK_URI_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\A[A-Za-z][A-Za-z0-9+.-]{1,31}:[^\s<>]*\z").unwrap());
+static AUTOLINK_WWW_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\Awww\.[^\s<>]+\z").unwrap());
+static AUTOLINK_EMAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"\A[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+\z").unwrap()
+});
+static RAW_HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
+    // 按 CommonMark 行内 HTML 标签文法：属性名须以 [A-Za-z_:] 开头、只能含
+    // [A-Za-z0-9_.:-]，属性值须合法引号/无空白；不能用宽松的 `\s[^<>]*`，
+    // 否则 `<this very thought won’t make me famous>`、`<an organ’s>` 这类
+    // 含弯引号的字面文本会被误当标签吞掉（action／aristotle-psychology 判例）。
+    Regex::new(
+        r#"(?is)\A(?:[a-z][a-z0-9-]*(?:\s+[a-z_:][a-z0-9_.:-]*(?:\s*=\s*(?:[^"'=<>`\x00-\x20]+|'[^']*'|"[^"]*"))?)*\s*/?|/[a-z][a-z0-9-]*\s*)\z"#,
+    )
+    .unwrap()
+});
+static MD_ENTITY_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(r"&(?:#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[A-Za-z][A-Za-z0-9]{1,31});").unwrap()
+});
+
+fn html_escape_text(s: &str) -> String {
+    s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
+}
+
+/// 行内原始 HTML（`<sub>`／`<em>`／`<br />`…）、HTML 注释与 CommonMark 自动链接
+/// （`<https://…>`、`<www.…>`、`<a@b>`）先占位，转义后再原样还原。
+///
+/// en 归一后正文含大量原始行内 HTML 与自动链接；旧实现把全部 `<` 实体化，导致
+/// B3.2 文字层多出 `<sub>`／`<https://…>` 字面。被反斜杠转义的 `\<`（奇数个 `\`）
+/// 不是 HTML，保持原样交给后续转义。
+fn stash_raw_html(s: &str, store: &mut Vec<String>) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut last = 0usize;
+    let bytes = s.as_bytes();
+    for m in RAW_SPAN_RE.find_iter(s) {
+        let start = m.start();
+        let end = m.end();
+        if start < last {
+            continue;
+        }
+        let mut bs = 0usize;
+        let mut k = start;
+        while k > 0 && bytes[k - 1] == b'\\' {
+            bs += 1;
+            k -= 1;
+        }
+        if bs % 2 == 1 {
+            continue;
+        }
+        let span = m.as_str();
+        let replacement: Option<String> = if span.starts_with("<!--") {
+            Some(span.to_string())
+        } else if let Some(inner) = span.strip_prefix('<').and_then(|x| x.strip_suffix('>')) {
+            if AUTOLINK_URI_RE.is_match(inner) {
+                let esc = html_escape_text(inner);
+                Some(format!("<a href=\"{esc}\">{esc}</a>"))
+            } else if AUTOLINK_WWW_RE.is_match(inner) {
+                let esc = html_escape_text(inner);
+                Some(format!("<a href=\"http://{esc}\">{esc}</a>"))
+            } else if AUTOLINK_EMAIL_RE.is_match(inner) {
+                let esc = html_escape_text(inner);
+                Some(format!("<a href=\"mailto:{esc}\">{esc}</a>"))
+            } else if RAW_HTML_TAG_RE.is_match(inner) {
+                Some(span.to_string())
+            } else {
+                None
+            }
+        } else {
+            None
+        };
+        if let Some(rep) = replacement {
+            out.push_str(&s[last..start]);
+            out.push('\x1f');
+            out.push_str(&store.len().to_string());
+            out.push('\x1f');
+            store.push(rep);
+            last = end;
+        }
+    }
+    out.push_str(&s[last..]);
+    out
+}
+
+/// CommonMark 文本层实体引用解码（`&#58;` → `:`、`&nbsp;` → NBSP…）。
+fn decode_md_entities(s: &str) -> String {
+    MD_ENTITY_RE
+        .replace_all(s, |c: &regex::Captures| crate::html_entities::unescape(&c[0]))
+        .to_string()
+}
+
+fn collapse_body(
+    body: &str,
+    table: &crate::yuanwen::macros::MacroTable,
+    uses: &[String],
+    idx: &mut usize,
+) -> String {
+    if uses.is_empty() {
+        crate::yuanwen::macros::collapse(body, table)
+    } else {
+        crate::yuanwen::macros::collapse_with_uses(body, table, uses, idx)
+    }
+}
+
+/// 对数学定界符（`$…$`／`$$…$$`／`\(…\)`／`\[…\]`）内的宏做收拢。
+///
+/// en 归一后数学体里的 local.js 宏已展开，而冻结 html 保留宏名（`\XOR`、`\bfrac{1}{2}`）；
+/// R 必须收拢才能与 H0 文字层相等。必须在实体化之前调用——`\mathbin{\&}` 的 `&` 一旦
+/// 变成 `&amp;` 就与宏模板失配（action 判例）。`uses` 非空时按 html 侧使用序收拢。
+fn collapse_math_spans(
+    s: &str,
+    table: &crate::yuanwen::macros::MacroTable,
+    uses: &[String],
+    use_idx: &mut usize,
+) -> String {
+    let chars = char_vec(s);
+    let n = chars.len();
+    let mut out = String::with_capacity(s.len());
+    let mut i = 0usize;
+    while i < n {
+        let c = chars[i];
+        if c == '\\' && i + 1 < n {
+            let nxt = chars[i + 1];
+            if nxt == '(' || nxt == '[' {
+                let close = if nxt == '(' { ')' } else { ']' };
+                let mut j = i + 2;
+                let mut end = None;
+                while j + 1 < n {
+                    if chars[j] == '\\' && chars[j + 1] == close {
+                        end = Some(j);
+                        break;
+                    }
+                    j += 1;
+                }
+                if let Some(e) = end {
+                    let body: String = chars[i + 2..e].iter().collect();
+                    out.push('\\');
+                    out.push(nxt);
+                    out.push_str(&collapse_body(&body, table, uses, use_idx));
+                    out.push('\\');
+                    out.push(close);
+                    i = e + 2;
+                    continue;
+                }
+            }
+            // 其它反斜杠转义（含 `\$`）原样成对输出
+            out.push(c);
+            out.push(nxt);
+            i += 2;
+            continue;
+        }
+        if c == '$' {
+            if i + 1 < n && chars[i + 1] == '$' {
+                if let Some(j) = display_end(&chars, i + 2) {
+                    let body: String = chars[i + 2..j].iter().collect();
+                    out.push_str("$$");
+                    out.push_str(&collapse_body(&body, table, uses, use_idx));
+                    out.push_str("$$");
+                    i = j + 2;
+                    continue;
+                }
+            } else if let Some(j) = inline_end(&chars, i + 1) {
+                let body: String = chars[i + 1..j].iter().collect();
+                out.push('$');
+                out.push_str(&collapse_body(&body, table, uses, use_idx));
+                out.push('$');
+                i = j + 1;
+                continue;
+            }
+        }
+        out.push(c);
+        i += 1;
+    }
+    out
+}
 
 /// `&lt;`／`&gt;` 前的连续反斜杠折半（向下取整）：`\<` → `<`，`\\\<` → `\\<`
 /// （转义符消失，成对反斜杠保留为字面）。与 `unescape_literal_angles` 的口径一致。
@@ -545,7 +720,12 @@ fn replace_supsub(s: &str, lead: char, tag: &str, mp: &HashMap<char, char>) -> S
     res
 }
 
-fn table_restore(tag: &str) -> String {
+fn table_restore(
+    tag: &str,
+    table: Option<&crate::yuanwen::macros::MacroTable>,
+    uses: &[String],
+    use_idx: &mut usize,
+) -> String {
     let tag = tag.replace("&#42;", "*");
     // `\\<` → `\<`（C 消毒逆序；正则 `\\\\(?=<)` 的 lookahead 手写）
     let chars = char_vec(&tag);
@@ -562,7 +742,10 @@ fn table_restore(tag: &str) -> String {
     }
     let tag = buf.replace("&#124;", "|");
     let tag = STRIP_IMG_SRC_RE.replace_all(&tag, "$1").to_string();
-    unstash_math_tbl(&tag)
+    // 原始 HTML 表格不走 inline_md_to_html，表内 `[^key]` 引注标记须在此剥除
+    // （C 的 link_citations 会把标记插进表格单元格；note 标记保留待 note_ref 处理）。
+    let tag = strip_cite_markers(&tag);
+    unstash_math_tbl(&tag, table, uses, use_idx)
 }
 
 /// 表内 inline `$…$` 配对：遇 `<` 即停（不跨 `</td><td>` 配对）。
@@ -591,7 +774,12 @@ fn has_tex_delim(chars: &[char]) -> bool {
     s.contains("\\(") || s.contains("\\)") || s.contains("\\[") || s.contains("\\]")
 }
 
-fn unstash_math_tbl(t: &str) -> String {
+fn unstash_math_tbl(
+    t: &str,
+    table: Option<&crate::yuanwen::macros::MacroTable>,
+    uses: &[String],
+    use_idx: &mut usize,
+) -> String {
     let chars = char_vec(t);
     let n = chars.len();
     let mut out = String::new();
@@ -605,8 +793,13 @@ fn unstash_math_tbl(t: &str) -> String {
         }
         if i + 1 < n && chars[i] == '$' && chars[i + 1] == '$' {
             if let Some(j) = display_end(&chars, i + 2) {
+                let body: String = chars[i + 2..j].iter().collect();
+                let body = match table {
+                    Some(tb) => collapse_body(&body, tb, uses, use_idx),
+                    None => body,
+                };
                 out.push_str("\\[");
-                out.push_str(&chars_to_string(&chars[i + 2..j]));
+                out.push_str(&body);
                 out.push_str("\\]");
                 i = j + 2;
                 continue;
@@ -635,8 +828,13 @@ fn unstash_math_tbl(t: &str) -> String {
                 i = j + 1;
                 continue;
             }
+            let body: String = chars[i + 1..j].iter().collect();
+            let body = match table {
+                Some(tb) => collapse_body(&body, tb, uses, use_idx),
+                None => body,
+            };
             out.push_str("\\(");
-            out.push_str(&chars_to_string(&chars[i + 1..j]));
+            out.push_str(&body);
             out.push_str("\\)");
             i = j + 1;
             continue;
@@ -673,6 +871,8 @@ pub struct Reassembler {
     note_forms: Option<Vec<(String, Option<String>)>>,
     note_idx: usize,
     note_seen: HashMap<String, usize>,
+    macro_uses: Vec<String>,
+    macro_use_idx: usize,
 }
 
 impl Default for Reassembler {
@@ -706,6 +906,8 @@ impl Reassembler {
             note_forms: None,
             note_idx: 0,
             note_seen: HashMap::new(),
+            macro_uses: Vec::new(),
+            macro_use_idx: 0,
         }
     }
 
@@ -740,6 +942,18 @@ impl Reassembler {
         }
         let is_caption = CAPTION_LINE_RE.is_match(line);
         let mspans = math_spans(line);
+        // 自动链接／裸 URL 文本不是链接补插位（URL 内的词如 libertarianism 会误命中）。
+        let mut url_spans: Vec<(usize, usize)> = Vec::new();
+        for m in RAW_SPAN_RE.find_iter(line) {
+            let inner = m.as_str().strip_prefix('<').and_then(|x| x.strip_suffix('>'));
+            if let Some(inner) = inner
+                && (AUTOLINK_URI_RE.is_match(inner)
+                    || AUTOLINK_WWW_RE.is_match(inner)
+                    || AUTOLINK_EMAIL_RE.is_match(inner))
+            {
+                url_spans.push((byte_to_char(line, m.start()), byte_to_char(line, m.end())));
+            }
+        }
         let mk_end = MK_RE.find(line).map(|m| byte_to_char(line, m.end())).unwrap_or(0);
         let mut picks: Vec<(usize, usize, usize, LinkRec)> = Vec::new();
         let mut ceiling = 0usize;
@@ -828,6 +1042,7 @@ impl Reassembler {
                 }
             }
             let mut found: Option<(usize, usize, usize, LinkRec, usize)> = None;
+            let mut md_consumed = false;
             for cand in cands {
                 if cand < ceiling {
                     continue;
@@ -843,7 +1058,12 @@ impl Reassembler {
                     continue;
                 }
                 let mut b0 = pos[cand + t.len() - 1] + 1;
+                if url_spans.iter().any(|&(s0, e0)| s0 < b0 && a0 < e0) {
+                    continue;
+                }
                 if mdtxt.iter().any(|&(s0, e0)| s0 < b0 && a0 < e0) {
+                    // md 里已是链接（C 已转换）→ 本条账目已消费，游标前移。
+                    md_consumed = true;
                     continue;
                 }
                 let mut ok = true;
@@ -873,6 +1093,13 @@ impl Reassembler {
                 break;
             }
             let Some((a0, b0, j0, lk0, st)) = found else {
+                if md_consumed {
+                    if j < self.links_used.len() {
+                        self.links_used[j] = true;
+                    }
+                    j += 1;
+                    continue;
+                }
                 break;
             };
             picks.push((a0, b0, j0, lk0));
@@ -1690,8 +1917,19 @@ impl Reassembler {
             s = format!("{}\x07T{k}\x07{}", &s[..*st], &s[*en..]);
         }
         let mut img_store: Vec<String> = Vec::new();
+        let mut raw_store: Vec<String> = Vec::new();
         // 表格单元管道转义先行占位（H0 全库无 &#124; 字面）
         s = s.replace("&#124;", "\x1b");
+        // 数学体里的已展开宏先收拢回宏名（必须在实体化之前）。
+        if let Some(table) = crate::yuanwen::macros::active() {
+            let mut midx = self.macro_use_idx;
+            s = collapse_math_spans(&s, &table, &self.macro_uses, &mut midx);
+            self.macro_use_idx = midx;
+        }
+        // 行内原始 HTML／自动链接先占位透传；文本实体先解码再统一实体化，
+        // 避免 `&#58;` 被写成 `&amp;#58;`（旧行为导致 B3.2 文字层多出实体字面）。
+        s = stash_raw_html(&s, &mut raw_store);
+        s = decode_md_entities(&s);
         s = s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;");
         s = stash_imgs(&s, &mut img_store);
         // 引注标记剥除——link_citations 确定性重生成
@@ -1769,7 +2007,8 @@ impl Reassembler {
         if let Some(policy) = self.em_policy() {
             s = encode_outside_math(&s, Some(policy));
         }
-        // 数学占位还原（$x$ → \(x\)；$$x$$ → \[x\]）
+        // 数学占位还原（$x$ → \(x\)；$$x$$ → \[x\]）；宏收拢已在实体化前的
+        // `collapse_math_spans` 完成（按账收拢，不能在此再无条件 collapse）。
         for (idx, val) in math_store.iter().enumerate() {
             let val = val.clone();
             let rep = if let Some(body) = val.strip_prefix("$$") {
@@ -1804,10 +2043,17 @@ impl Reassembler {
         s = s.replace('\x1d', "]");
         s = s.replace('\x1e', "@");
         for (idx, tag) in tbl_store.iter().enumerate() {
-            s = s.replace(&format!("\x07T{idx}\x07"), &table_restore(tag));
+            let table = crate::yuanwen::macros::active();
+            let mut midx = self.macro_use_idx;
+            let restored = table_restore(tag, table.as_deref(), &self.macro_uses, &mut midx);
+            self.macro_use_idx = midx;
+            s = s.replace(&format!("\x07T{idx}\x07"), &restored);
         }
         for (idx, tag) in img_store.iter().enumerate() {
             s = s.replace(&format!("\x03{idx}\x03"), tag);
+        }
+        for (idx, raw) in raw_store.iter().enumerate() {
+            s = s.replace(&format!("\x1f{idx}\x1f"), raw);
         }
         s = s.replace('\x1b', "|");
         // 斜体希腊哨兵兜底
@@ -2067,6 +2313,11 @@ impl Reassembler {
         self.link_idx = 0;
         self.note_idx = 0;
         self.note_seen.clear();
+        self.macro_uses = get("macro_uses")
+            .and_then(|v| v.as_array())
+            .map(|a| a.iter().filter_map(|x| x.as_str().map(String::from)).collect())
+            .unwrap_or_default();
+        self.macro_use_idx = 0;
         self.ital = get("italics")
             .and_then(|v| v.as_str())
             .filter(|s| !s.is_empty())

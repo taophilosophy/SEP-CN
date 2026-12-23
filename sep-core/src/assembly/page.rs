@@ -119,6 +119,8 @@ impl Library {
         let md0 = std::fs::read_to_string(&md_path).map_err(|e| format!("读 {} 失败：{e}", md_path.display()))?;
         let md0 = md0.trim_end_matches('\n');
         let authors: Vec<String> = Self::raw_authors(rec).iter().map(|a| unescape(a)).collect();
+        // 与 B3.1 判官一致：按词条加载 local.js 宏表，供 R 收拢已展开的宏（B3.2）。
+        crate::yuanwen::macros::set_active(crate::yuanwen::macros::load(&self.root, slug));
         let (flat, misses) = reassemble::reassemble_with_misses(md0, &authors, Some(&led));
         let Some(art) = article::build(&flat, &led) else {
             return Ok((None, json!({"skipped": "article build failed"})));

@@ -6,8 +6,8 @@
 use base64::Engine;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
-use std::collections::HashMap;
-use std::path::Path;
+use std::collections::{HashMap, HashSet};
+use std::path::{Path, PathBuf};
 
 pub const SCHEMA_V4: &str = "sep-cn-assembly-patch/4";
 pub const SCHEMA_COL: &str = "sep-cn-assembly-patch-col/1";
@@ -38,23 +38,24 @@ fn unbitmap(seq: &str, n: usize) -> Result<Vec<bool>, String> {
 }
 
 pub fn dict_entries(pools: &[Value]) -> Vec<String> {
-    let mut seen: Vec<String> = Vec::new();
+    let mut seen: HashSet<String> = HashSet::new();
     for p in pools {
         for x in p.get("patches").and_then(|v| v.as_array()).into_iter().flatten() {
             if x.get("u").is_some() {
                 for it in x.get("items").and_then(|v| v.as_array()).into_iter().flatten() {
                     if it.get(0).and_then(|v| v.as_str()) == Some("mk")
                         && let Some(s) = it.get(1).and_then(|v| v.as_str())
-                        && !seen.iter().any(|e| e == s)
                     {
-                        seen.push(s.to_string());
+                        seen.insert(s.to_string());
                     }
                 }
             }
         }
     }
-    seen.sort();
-    seen
+    let mut out: Vec<String> = seen.into_iter().collect();
+    // Rust String 序即 UTF-8 字节序，与 Python `sorted(key=lambda s: s.encode("utf-8"))` 同。
+    out.sort();
+    out
 }
 
 pub fn dict_sha256(entries: &[String]) -> String {
@@ -226,6 +227,24 @@ pub fn dict_index(entries: &[String]) -> HashMap<String, usize> {
     entries.iter().enumerate().map(|(i, s)| (s.clone(), i)).collect()
 }
 
+/// 写文件带退避重试：Windows 上新写文件常被索引／杀毒瞬时 mmap 占用
+/// （os error 1224 ERROR_USER_MAPPED_FILE），短暂等待后重试即可。
+fn write_retry(path: &Path, text: &str, what: &str) -> Result<(), String> {
+    let mut last = String::new();
+    for attempt in 0..6u64 {
+        match std::fs::write(path, text) {
+            Ok(()) => return Ok(()),
+            Err(e) => {
+                last = format!("{what}：{e}");
+                if attempt < 5 {
+                    std::thread::sleep(std::time::Duration::from_millis(100 * (attempt + 1)));
+                }
+            }
+        }
+    }
+    Err(last)
+}
+
 /// 写池：`compact=true` 紧凑；否则 indent=1 的 v4 形态（与 Python 逐字节同形）。
 pub fn dump_pool(payload: &Value, path: &Path, compact: bool) -> Result<(), String> {
     if let Some(dir) = path.parent() {
@@ -240,7 +259,76 @@ pub fn dump_pool(payload: &Value, path: &Path, compact: bool) -> Result<(), Stri
         serde::Serialize::serialize(payload, &mut ser).map_err(|e| e.to_string())?;
         String::from_utf8(buf).map_err(|e| e.to_string())?
     };
-    std::fs::write(path, format!("{text}\n")).map_err(|e| format!("写池失败：{e}"))
+    write_retry(path, &format!("{text}\n"), "写池失败")
+}
+
+/// 写字典文件（紧凑 JSON，与 Python `patch_codec.save_dict` 同式）。
+pub fn save_dict(entries: &[String], path: &Path) -> Result<(), String> {
+    if let Some(dir) = path.parent() {
+        std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败：{e}"))?;
+    }
+    let obj = json!({
+        "schema": SCHEMA_DICT,
+        "generated_by": "sep assembly pool",
+        "count": entries.len(),
+        "sha256": dict_sha256(entries),
+        "entries": entries,
+    });
+    let text = serde_json::to_string(&obj).map_err(|e| e.to_string())?;
+    write_retry(path, &format!("{text}\n"), "写字典失败")
+}
+
+/// 全池重打包：从池目录重建全局字典（`assembly-dict.json`），再把每件池写为紧凑
+/// 列式 `col/1`。`build_pool` 逐件写出的是未打包 v4（新 mk 字符串尚未进字典），
+/// 全部件写完后调用本函数统一收口；旧 `col/1` 件也能读入后一并重打包。
+pub fn repack_pools(root: &Path) -> Result<usize, String> {
+    let dir = root.join(crate::assembly::pool::POOL_DIR);
+    let dict_path = root.join(crate::assembly::pool::DICT_FILE);
+    let mut files: Vec<PathBuf> = Vec::new();
+    if dir.exists() {
+        for e in std::fs::read_dir(&dir)
+            .map_err(|e| format!("读池目录失败：{e}"))?
+            .flatten()
+        {
+            let p = e.path();
+            if p.extension().and_then(|x| x.to_str()) == Some("json") {
+                files.push(p);
+            }
+        }
+    }
+    files.sort();
+    let old_entries = if dict_path.exists() {
+        Some(load_dict(&dict_path)?)
+    } else {
+        None
+    };
+    let mut payloads: Vec<(PathBuf, Value)> = Vec::new();
+    let mut unpacked_list: Vec<Value> = Vec::new();
+    for p in &files {
+        let text = std::fs::read_to_string(p).map_err(|e| format!("读 {} 失败：{e}", p.display()))?;
+        let v: Value = serde_json::from_str(&text).map_err(|e| format!("{} JSON 非法：{e}", p.display()))?;
+        let payload = if v.get("schema").and_then(|x| x.as_str()) == Some(SCHEMA_COL) {
+            let entries = old_entries
+                .as_ref()
+                .ok_or_else(|| format!("{} 是列式池但缺字典", p.display()))?;
+            unpack_pool(&v, entries)?
+        } else {
+            v
+        };
+        unpacked_list.push(payload.clone());
+        payloads.push((p.clone(), payload));
+    }
+    let entries = dict_entries(&unpacked_list);
+    let dsha = dict_sha256(&entries);
+    save_dict(&entries, &dict_path)?;
+    let index = dict_index(&entries);
+    let mut n = 0usize;
+    for (path, payload) in payloads {
+        let packed = pack_pool(&payload, &index, &dsha)?;
+        dump_pool(&packed, &path, true)?;
+        n += 1;
+    }
+    Ok(n)
 }
 
 #[cfg(test)]

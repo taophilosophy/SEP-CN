@@ -342,6 +342,197 @@ pub fn expand_active(tex: &str) -> String {
     }
 }
 
+/// 反向收拢：把已展开的宏定义文本还原为 `\name`／`\name{arg}`（[`expand`] 的逆）。
+///
+/// 用于 B3.2 逆向装配：en 归一后的数学体里宏已展开，而冻结 `html/` 仍保留宏名
+/// （`\XOR`、`\ket{…}` 等）；R(md) 必须收拢回宏名才能与 H0 文字层相等。
+/// 定义先按 [`expand`] 展开嵌套宏并保留 `#n` 占位，再按展开模板做匹配替换。
+pub fn collapse(tex: &str, macros: &MacroTable) -> String {
+    if macros.is_empty() || !tex.contains('\\') {
+        return tex.to_string();
+    }
+    let mut out = tex.to_string();
+    for _ in 0..4 {
+        let before = out.clone();
+        out = collapse_once(&out, macros);
+        if out == before {
+            break;
+        }
+    }
+    out
+}
+
+/// 按账收拢：`uses` 是 html 侧实际用到的宏名序列（文档序），只收拢账上出现的宏，
+/// 且按出现序匹配模板——避免把字面 `\mathbf{P}` 误收成 `\P`（artificial-intelligence 判例）。
+/// `idx` 是跨数学区间共享的游标；当前区间找不到下一个宏的展开形时留待后续区间。
+pub fn collapse_with_uses(tex: &str, macros: &MacroTable, uses: &[String], idx: &mut usize) -> String {
+    if macros.is_empty() || uses.is_empty() || !tex.contains('\\') {
+        return tex.to_string();
+    }
+    let mut body = tex.to_string();
+    let mut cursor = 0usize;
+    while *idx < uses.len() {
+        let name = &uses[*idx];
+        let Some(def) = macros.get(name) else {
+            *idx += 1;
+            continue;
+        };
+        let templ = macro_template(name, def, macros);
+        if templ.is_empty() || templ == format!("\\{name}") {
+            *idx += 1;
+            continue;
+        }
+        let hit = if def.argc == 0 {
+            body[cursor..].find(&templ).map(|rel| {
+                let pos = cursor + rel;
+                let new_body = format!("{}\\{name}{}", &body[..pos], &body[pos + templ.len()..]);
+                (new_body, pos)
+            })
+        } else {
+            replace_next_arg(&body, &templ, name, def.argc, cursor)
+        };
+        match hit {
+            Some((new_body, start)) => {
+                body = new_body;
+                cursor = start;
+                *idx += 1;
+            }
+            None => break,
+        }
+    }
+    body
+}
+
+fn macro_template(name: &str, def: &MacroDef, macros: &MacroTable) -> String {
+    let argc = def.argc;
+    let mut templ = def.definition.clone();
+    for k in 1..=argc {
+        templ = templ.replace(&format!("#{k}"), &format!("\x00{k}\x00"));
+    }
+    templ = expand_depth(&templ, macros, 0);
+    for k in 1..=argc {
+        templ = templ.replace(&format!("\x00{k}\x00"), &format!("#{k}"));
+    }
+    let _ = name;
+    templ
+}
+
+fn arg_template_regex(templ: &str, argc: usize) -> Option<(Regex, Vec<usize>)> {
+    let chars: Vec<char> = templ.chars().collect();
+    let mut literals: Vec<String> = vec![String::new()];
+    let mut groups: Vec<usize> = Vec::new();
+    let mut i = 0usize;
+    while i < chars.len() {
+        if chars[i] == '#' {
+            let mut j = i + 1;
+            while j < chars.len() && chars[j].is_ascii_digit() {
+                j += 1;
+            }
+            if j > i + 1 {
+                let digits: String = chars[i + 1..j].iter().collect();
+                let num: usize = digits.parse().unwrap_or(0);
+                if (1..=argc).contains(&num) {
+                    groups.push(num);
+                    literals.push(String::new());
+                    i = j;
+                    continue;
+                }
+            }
+        }
+        if let Some(last) = literals.last_mut() {
+            last.push(chars[i]);
+        }
+        i += 1;
+    }
+    if groups.is_empty() {
+        return None;
+    }
+    let mut pattern = String::new();
+    pattern.push_str(&regex::escape(&literals[0]));
+    for (gi, _) in groups.iter().enumerate() {
+        pattern.push_str("(.+?)");
+        pattern.push_str(&regex::escape(&literals[gi + 1]));
+    }
+    Regex::new(&pattern).ok().map(|re| (re, groups))
+}
+
+fn arg_replacement(caps: &regex::Captures, groups: &[usize], name: &str, argc: usize) -> Option<String> {
+    let mut vals: Vec<Option<&str>> = vec![None; argc + 1];
+    for (gi, num) in groups.iter().enumerate() {
+        let v = caps.get(gi + 1).map_or("", |m| m.as_str());
+        match vals[*num] {
+            Some(prev) if prev != v => return None,
+            _ => vals[*num] = Some(v),
+        }
+    }
+    if vals[1..].iter().any(Option::is_none) {
+        return None;
+    }
+    let mut rep = format!("\\{name}");
+    for v in &vals[1..] {
+        rep.push('{');
+        rep.push_str(v.unwrap_or(""));
+        rep.push('}');
+    }
+    if rep == caps[0] {
+        None
+    } else {
+        Some(rep)
+    }
+}
+
+fn replace_next_arg(body: &str, templ: &str, name: &str, argc: usize, cursor: usize) -> Option<(String, usize)> {
+    let (re, groups) = arg_template_regex(templ, argc)?;
+    let mut offset = cursor;
+    while offset <= body.len() && body.is_char_boundary(offset) {
+        let caps = re.captures(&body[offset..])?;
+        let m = caps.get(0)?;
+        let start = offset + m.start();
+        if let Some(rep) = arg_replacement(&caps, &groups, name, argc) {
+            let new_body = format!("{}{}{}", &body[..start], rep, &body[offset + m.end()..]);
+            return Some((new_body, start));
+        }
+        let ch_len = body[offset + m.start()..].chars().next()?.len_utf8();
+        offset = offset + m.start() + ch_len;
+    }
+    None
+}
+
+fn collapse_once(tex: &str, macros: &MacroTable) -> String {
+    let mut items: Vec<(String, String, usize)> = Vec::new();
+    for (name, def) in macros {
+        let templ = macro_template(name, def, macros);
+        if templ.is_empty() || templ == format!("\\{name}") {
+            continue;
+        }
+        items.push((templ, name.clone(), def.argc));
+    }
+    // 长模板先替换，避免短模板吃掉长模板的前缀。
+    items.sort_by(|a, b| b.0.len().cmp(&a.0.len()));
+    let mut out = tex.to_string();
+    for (templ, name, argc) in items {
+        if argc == 0 {
+            let rep = format!("\\{name}");
+            if out.contains(&templ) {
+                out = out.replace(&templ, &rep);
+            }
+        } else {
+            out = collapse_arg_template(&out, &templ, &name, argc);
+        }
+    }
+    out
+}
+
+fn collapse_arg_template(tex: &str, templ: &str, name: &str, argc: usize) -> String {
+    let Some((re, groups)) = arg_template_regex(templ, argc) else {
+        return tex.to_string();
+    };
+    re.replace_all(tex, |caps: &regex::Captures| {
+        arg_replacement(&caps, &groups, name, argc).unwrap_or_else(|| caps[0].to_string())
+    })
+    .to_string()
+}
+
 /// `\Axiom$…$` → `\AxiomC{\(…\)}`（只在 prooftree 环境内；已是 `…C` 的不动）。
 pub fn normalize_prooftree(text: &str) -> String {
     PROOFTREE_RE
@@ -477,5 +668,22 @@ mod tests {
         assert_eq!(macros["turnstile"].argc, 1);
         assert_eq!(expand(r"\rA", &macros), r"\text{A}");
         assert_eq!(expand(r"\turnstile{\CPC}", &macros), r"\mathbin{\scriptsize \CPC}");
+    }
+
+    #[test]
+    fn collapse_reverses_expand() {
+        let text = r#"
+        window.MathJax = { TeX: { Macros: {
+            amp: "\\mathbin{\\&}",
+            bfrac: ["{^{#1}\\unicode{x2044}_{#2}}", 2],
+            ket: ["{\\lvert #1 \\rangle}", 1],
+        } } };
+        "#;
+        let macros = parse_macros_text(text);
+        assert_eq!(collapse(r"A \mathbin{\&} B", &macros), r"A \amp B");
+        assert_eq!(collapse(r"{^{1}\unicode{x2044}_{2}}", &macros), r"\bfrac{1}{2}");
+        assert_eq!(collapse(r"{\lvert \psi_1 \rangle}", &macros), r"\ket{\psi_1}");
+        // 展开→收拢往返
+        assert_eq!(collapse(&expand(r"\bfrac{2}{3} \amp", &macros), &macros), r"\bfrac{2}{3} \amp");
     }
 }

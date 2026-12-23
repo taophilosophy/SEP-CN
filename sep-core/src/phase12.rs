@@ -665,10 +665,7 @@ pub(crate) fn render_report_md(report: &Value) -> String {
 }
 
 fn run_rebuild_b3(root: &Path, no_write: bool, warnings: &mut Vec<Diagnostic>) -> Value {
-    warnings.push(Diagnostic::warn(
-        "W_B3_LEDGER",
-        "版面账／结构账生产未迁 Rust；--rebuild-b3 仅执行 B3.1 往返与 B3.2 池重建／终判（sep assemble）",
-    ));
+    let _ = warnings;
     if no_write {
         warnings.push(Diagnostic::warn(
             "W_REBUILD_B3",
@@ -680,6 +677,32 @@ fn run_rebuild_b3(root: &Path, no_write: bool, warnings: &mut Vec<Diagnostic>) -
     let scan_path = results_dir.join("assembly-scan-all.json");
     let page_path = results_dir.join("page-scan-all.json");
     let mut rows = Vec::new();
+
+    let t0 = Instant::now();
+    let layout = crate::assembly::layout_extract::build(root);
+    let article = crate::assembly::article_ledger_extract::build(root, &[], &[]);
+    let (ok, detail) = match (layout, article) {
+        (Ok((n, skel, ha)), Ok((p, total))) => (
+            true,
+            json!({"layout_entries": n, "skeleton": skel, "head_a": ha, "article_processed": p, "article_entries": total}),
+        ),
+        (l, a) => (
+            false,
+            json!({
+                "layout_err": l.err(),
+                "article_err": a.err(),
+            }),
+        ),
+    };
+    rows.push(json!({
+        "step": "版式账＋结构账抽取",
+        "exit": if ok { EXIT_OK } else { EXIT_DATA_ERROR },
+        "detail": detail,
+        "seconds": (t0.elapsed().as_secs_f64() * 10.0).round() / 10.0,
+    }));
+    if !ok {
+        return Value::Array(rows);
+    }
 
     let t0 = Instant::now();
     let env = crate::assembly::cli::roundtrip(root, &[], true, false, Some(&scan_path));

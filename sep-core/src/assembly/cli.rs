@@ -342,6 +342,43 @@ pub fn roundtrip(root: &Path, slugs: &[String], all: bool, selftest_flag: bool, 
     }))
 }
 
+/// B3.2 版式账／结构账抽取（`page_layout.py`／`article_ledger.py` 生产面迁 Rust）。
+pub fn ledger_build(
+    root: &Path,
+    slugs: &[String],
+    drop_slugs: &[String],
+    layout_only: bool,
+    article_only: bool,
+) -> Envelope {
+    let mut data = Map::new();
+    if !article_only {
+        match crate::assembly::layout_extract::build(root) {
+            Ok((n, skel, head_a)) => {
+                data.insert(
+                    "layout".into(),
+                    json!({"entries": n, "skeleton": skel, "head_a": head_a}),
+                );
+            }
+            Err(e) => {
+                return Envelope::new("assemble.ledger", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_LAYOUT", e)]);
+            }
+        }
+    }
+    if !layout_only {
+        match crate::assembly::article_ledger_extract::build(root, slugs, drop_slugs) {
+            Ok((processed, total)) => {
+                data.insert("article".into(), json!({"processed": processed, "entries": total}));
+            }
+            Err(e) => {
+                return Envelope::new("assemble.ledger", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_LEDGER", e)]);
+            }
+        }
+    }
+    Envelope::new("assemble.ledger", EXIT_OK).with_data(Value::Object(data))
+}
+
 /// B3.2 页面级判定（`page_assemble.py` 主程序同式）。
 pub fn page(root: &Path, slugs: &[String], all: bool, build: bool, dry: bool, out: Option<&Path>) -> Envelope {
     let lib = match Library::new(root) {
@@ -375,6 +412,12 @@ pub fn page(root: &Path, slugs: &[String], all: bool, build: bool, dry: bool, ou
             }
         })
         .collect();
+    if build && !dry
+        && let Err(e) = crate::assembly::codec::repack_pools(root)
+    {
+        return Envelope::new("assemble.page", EXIT_DATA_ERROR)
+            .with_errors(vec![Diagnostic::error("E_ASSEMBLE", format!("池重打包失败：{e}"))]);
+    }
     let mut counts: HashMap<String, usize> = HashMap::new();
     let (mut tot_page, mut tot_pool) = (0usize, 0usize);
     for r in &entries {

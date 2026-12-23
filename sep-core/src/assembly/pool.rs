@@ -567,7 +567,9 @@ impl PoolStore {
             "stats": stats,
             "patches": patches,
         });
-        codec::dump_pool(&payload, &dir.join(format!("{slug}.json")), false)
+        // 逐件阶段先写紧凑 v4 暂存；全部件完成后由 codec::repack_pools 统一重建字典
+        // 并打包为 col/1（新 mk 字符串要先汇总才能进字典）。
+        codec::dump_pool(&payload, &dir.join(format!("{slug}.json")), true)
     }
 
     pub fn remove(&self, slug: &str) {

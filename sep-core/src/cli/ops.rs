@@ -188,6 +188,22 @@ pub enum AssembleCommand {
         #[arg(long)]
         out: Option<std::path::PathBuf>,
     },
+    /// B3.2 版式账／结构账抽取（page_layout.py／article_ledger.py 迁 Rust）
+    Ledger {
+        /// 只抽结构账时的词条 slug（增量合并）；缺省全量
+        slugs: Vec<String>,
+        /// 增量刷新时删除的陈旧 slug（结构账）
+        #[arg(long)]
+        drop: Vec<String>,
+        /// 只抽版式账
+        #[arg(long = "layout-only")]
+        layout_only: bool,
+        /// 只抽结构账
+        #[arg(long = "article-only")]
+        article_only: bool,
+    },
+    /// 补集池重打包：重建字典并把 v4 暂存件收口为紧凑列式 col/1
+    Repack,
 }
 
 pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
@@ -232,6 +248,17 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 dry,
                 out,
             } => crate::assembly::cli::page(root, &slugs, all, build, dry, out.as_deref()),
+            AssembleCommand::Ledger {
+                slugs,
+                drop,
+                layout_only,
+                article_only,
+            } => crate::assembly::cli::ledger_build(root, &slugs, &drop, layout_only, article_only),
+            AssembleCommand::Repack => match crate::assembly::codec::repack_pools(root) {
+                Ok(n) => Envelope::new("assemble.repack", EXIT_OK).with_data(json!({"repacked": n})),
+                Err(e) => Envelope::new("assemble.repack", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_ASSEMBLE", e)]),
+            },
         },
         Command::Task { command } => {
             let ctx = crate::task::Ctx::new(root);

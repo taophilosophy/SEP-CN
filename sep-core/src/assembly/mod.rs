@@ -4,9 +4,11 @@
 //! 试金石 `leucippus`／`david`／`evolution`／`incommensurability`（补丁件）。
 
 pub mod article;
+pub mod article_ledger_extract;
 pub mod cli;
 pub mod codec;
 pub mod difflib;
+pub mod layout_extract;
 pub mod ledger;
 pub mod page;
 pub mod page_layout;
