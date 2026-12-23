@@ -1,0 +1,9 @@
+﻿p_id	type	finding	evidence	suggestion	status
+rawls#s2.2.p02	residue	2.2 节末混入图书广告（《人类学》第13版「点击图片，即可下单」「世界名校使用的通识读本」等），共 9 段	归档原文与通读单 s2.2.p02 尾部	已删并重算 norm_sha256（v3.2 通读）	closed
+rawls#sx.p01	structure	首段曾把作者简介、译者／校对者简介、文章来源、首次发表、译者说明 7 条并入正文	旧通读单 sx.p01（ratio=2.815）	已拆为 17 段 front-matter，正文从「约翰·罗尔斯（1921-2002）是…」起	closed
+rawls#s3	structure	§3 起中文节标题错位：3.1「正当性：自由主义正当性原则」标题被并进正文巨段，3.2 起全部前移一节，导致按位置配对整条错位	旧通读单 s3.1.p01「理性公民」对英文 3.1「political power」	已改为按节号配对（EN 3.3↔ZH 3.3 已验证）；3.1 标题仍需从正文拆出	open
+rawls#s3.p03	structure	中文把 §3 导言、3.1 标题、「自由主义正当性原则」引文并成一段（ratio=1.835），英文为多段	p1 长 1,900+ 字	suggestion：按「3.1 正当性：…」处切分，恢复小节结构	open
+rawls#s1.p02	order	中文段序与英文相反：中文先「成年生活／两次战争」后「被讨论最多的作品」，英文先作品后生平	p1 对照	suggestion：核译者是否调整段序；若为原文顺序差异，记 edition 差异	open
+rawls#h275	structure	「延伸阅读」书目中的年份行（1971／1993／1999…）曾被判为节标题	旧通读单 h275–h288	已修：纯四位年份不再作节标题	closed
+rawls#term	term	译者说明所定术语与 TBX 不一致：original position→「原初地位」（TBX「原初状态」）；justify→「证成」（TBX「辩护」）；legitimacy→「正当性」；liberal→「开明的」；conception→「观念」	译者说明 1–6 条	属译者明示选择，不作错译；交 073 术语队列裁定是否采纳别名	open
+rawls#whole	merit	译者说明 7 条＋引用出处（PL/TJ/JF/CP 页码）随文标注，学术规范良好	全文	评价「译注与学术规范」维度满分依据	closed
