@@ -1,0 +1,7 @@
+p_id	type	finding	evidence	suggestion	status
+justice#s1.2.p02	term	「正义与任意（arbitrariness）相对立」缺「性」，应为「任意性」	中文段原文；TBX property/arbitrariness 记「任意性」	改「任意性」，并入 073 写队列裁定	open
+justice#s1.3.p02	typo	「正义必须涉牵涉到某个行动者」衍字「涉」	中文段原文	删「涉」	open
+justice#s1.p02	citation	引文书名「An Enquiry Concerning the Principle of Morals」应为「Principles of Morals」	Hume 书名通行为 Principles（复数）	改书名，属译者勘误	open
+multiple	term	「效益主义」与 TBX「功利主义」并存	lex-tbx conflict-high（utilitarianism）	由 073 统一，勿单方改	open
+s2（历史）	structure	正文曾整段重复 3 组（分篇抓取），已删重复保留首现	已修，norm_sha256 更新	无需再改，记录备查	closed
+whole	align	通读单 en_line 与中文段错位，对齐表不可直接用于逐句核	align.jsonl 抽样比对	修 align_section 锚点/节匹配后重跑	open

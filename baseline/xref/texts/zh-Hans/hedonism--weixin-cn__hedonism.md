@@ -292,8 +292,6 @@ from The Perseus Digital Library, ed. Gregory Crane.
 
 Plato (4th Cent. BCE), Philebus. Available online in English or Greek
 
-from The Perseus Digital Library, ed. Gregory Crane.
-
 Plato (4th Cent. BCE), Protagoras. Available online in English, from The Perseus Digital Library, ed. Gregory Crane.
 
 Rachels, S. (2000), ‘Is Unpleasantness Intrinsic to Unpleasant Experience?’, Philosophical Studies, 99: 187–210.
