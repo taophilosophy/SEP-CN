@@ -51,3 +51,5 @@ baseline/xref/
 ## 5 校验
 
 `sep check xref`（只读，纳入 `sep check --all`）：字段完整性、admitted 必有人名＋单位、外键闭合、`texts/` 与 `catalog` 双向闭合、哈希一致、无孤立文件、语言码合法、无本项目来源、pending／rejected 不得有正文文件。
+
+`sep check quotes` 豁免 `baseline/xref/`：外译本与证据归档须保留原语种用字（如日文「」），不改写、不删节，故不按中文正文引号规范检查。

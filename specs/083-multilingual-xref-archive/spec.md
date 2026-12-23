@@ -1,6 +1,6 @@
 # 083 — 多语种 SEP 译本对照归档任务书（2026-12-22）
 
-* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；rev 1）
+* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；rev 5）
 * 交付物类型：研究结论＋方案＋待裁定问题（不含实施；实施须按批次另行批准）
 * 承办：主会话（ADR-0034 主代理单干；本轮未调用子代理）
 * 上位：项目宪法、`rules/08-intent-first.md`、`rules/04-translation-workflow.md`、`rules/03-terminology.md`、`rules/07-academic-norms.md`、ADR-0012、ADR-0034、ADR-0039、ADR-0042、ADR-0062、ADR-0126
@@ -241,6 +241,7 @@ baseline/xref/
 * rev 2（2026-12-22）：SIF 42 册全量抓取落地（230 条 SEP 记录；227 admitted＋3 pending）；新增 `pt-sif-ufpel-*`/`zh-sif-ufpel-17203290` 条目与来源。
 * rev 3（2026-12-23）：P4 公众号标题一致性核对与全文归档：84 条 `weixin-cn` 条目逐条对照 `zh/SUMMARY.md`、`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`（49 一致／35 需关注）；19 条 admitted 全文入 `texts/zh-Hans/`，13 条 pending／rejected 存正文快照，2 条仅存目；报告 `results/p4-title-consistency-2026-12-23.md`（机读 `.tsv`）。
 * rev 4（2026-12-23）：freewechat.com 镜像（PoW 后）抓取“哲学园”29 篇 SEP 译文，续补全文与快照：`weixin-cn` 88 条（29 admitted／49 pending／10 rejected）；较 rev 3 升 admitted 10 条（concepts、toleration、education-philosophy、rule-of-law、rawls、perfectionism-moral、locke-moral、political-obligation、aesthetic-judgment、time），新增快照 5 条（qualia、metaethics、reference-sina、justice、kant-transcendental-idealism）；88 条中 52 一致／36 需关注；并更正 kant-transcendental-idealism 一致性误判。
+* rev 5（2026-12-23）：补 P3 试金石验收记录 `results/p3-acceptance-2026-12-23.md`（三件试金石通过）；`sep check quotes` 豁免 `baseline/xref/`（保留外译本原文引号），`sep check --all` 恢复全绿；修正本文件与 `specs/README.md` 的 rev 标注；继续 `weixin-cn` 全文抓取。
 
 ## 9 用户裁定（2026-12-22 18:17）
 
@@ -302,6 +303,12 @@ baseline/xref/
 - 全文：直抓 21 篇 mp.weixin.qq.com 原文＋后续新浪转载/澎湃/元宝检索/freewechat 镜像补遗 26 篇（含 ancient-soul、adorno、legitimacy、wang-yangming、meritocracy、property、public-reason、moral-dilemmas、al-farabi、school-salamanca、locke-political、concepts、toleration、education-philosophy、rule-of-law、rawls、perfectionism-moral、locke-moral、political-obligation、aesthetic-judgment、time 等）；收尾快照 29 条 admitted，全文入 `texts/zh-Hans/`；18 条 pending／rejected 存 `evidence/weixin-cn/snapshots/`；2 条（history、moral-luck）遇验证页仅存目。`weixin-cn` 来源升 admitted（多号容器，单条仍逐条按 Q2）。
 - 术语／人名：只读核对 TBX 渲染表，未手改 `zh/shu-yu-biao.md`／`zh/ren-ming-biao.md`、未写 TBX；既有表间冲突列入报告 §6 移交 073 写队列裁定。
 - 证据：`baseline/xref/evidence/weixin-cn/p4-2026-12-23.md`；`sep check xref` 0 违规。
+
+### 10.7 P3 验收补证与门禁修正（2026-12-23）
+
+- P3 试金石验收：新增 `results/p3-acceptance-2026-12-23.md`，对 pt SIF `cognitive-science`、ja 早稻田 `moral-responsibility`、zh 澎湃 `locke-personal-identity` 三件逐项核对署名单位／许可／版次／规范化／哈希／节级对应，并记录疑点探测演练（日译本 `accountability` 在第 1、2 回分别作“説明可能性／清算可能性”）；结论：P3 通过；俄 `philosophy.ru`、波斯 Qoqnoos 未通过，留 P1。
+- 门禁修正：`sep-core/src/checks/quotes.rs` 的排除前缀加入 `baseline/xref/`（Q4 归档须保留原语种用字，含日文「」），并补单测；`baseline/xref/README.md` §5 记明豁免。`sep check quotes` 0 命中，`sep check --all` 29/29 通过。
+- 文档：本文件头部与 `specs/README.md` 的 rev 标注由 rev 1 校正为 rev 5。
 
 ### 10.4 待续（P1 剩余）
 

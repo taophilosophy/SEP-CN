@@ -6,7 +6,8 @@ use std::fs;
 use std::path::Path;
 use std::process::Command;
 
-const EXCLUDE_PREFIX: [&str; 5] = ["en/", "html/", "specs/", ".zcode/", "node_modules/"];
+// 083 Q4：baseline/xref/ 为外译本与证据归档，须保留原语种用字（含日文「」），不改写，故豁免本门禁。
+const EXCLUDE_PREFIX: [&str; 6] = ["en/", "html/", "specs/", ".zcode/", "node_modules/", "baseline/xref/"];
 const ALLOW_FILES: [&str; 2] = ["j/japanese-aesthetics.md", "zh/j/japanese-aesthetics.md"];
 const MARKERS: [&str; 3] = ["<<<<<<< ", ">>>>>>> ", "||||||| "];
 
@@ -228,7 +229,14 @@ mod tests {
     #[test]
     fn excluded_prefix_is_skipped() {
         let root = tmp_root("exclude");
-        let rels = ["specs/s/exec.md", "en/a/page.md", "html/a/page.md", "a/real.md"];
+        let rels = [
+            "specs/s/exec.md",
+            "en/a/page.md",
+            "html/a/page.md",
+            "baseline/xref/texts/ja/x.md",
+            "baseline/xref/evidence/x.md",
+            "a/real.md",
+        ];
         for rel in rels {
             write(&root, rel, DIRTY);
         }
