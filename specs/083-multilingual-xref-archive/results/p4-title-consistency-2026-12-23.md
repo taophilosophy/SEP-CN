@@ -1,8 +1,8 @@
 # 083 P4：微信公众号 SEP 词条标题翻译核对与全文归档（2026-12-23）
 
 > 依据：用户 2026-12-23 指令；`specs/083-multilingual-xref-archive/spec.md` rev 1（Q2 准入线、Q4 全文公开）；`rules/03-terminology.md`；`specs/073-residual-consolidation/ren-wu-shu-073.md` §0.2（TBX 单一事实源，禁手改装配产物）。
-> 范围：`baseline/xref/catalog.jsonl` 中 `source_id=weixin-cn` 的全部 73 条（收尾快照：P3 主表 4 条＋P3 补遗 4＋32＋2＋1 条＋P4 新抓 21 篇）；另附 P3 报告所列未入账候选。
-> 机读表：`results/p4-title-consistency-2026-12-23.tsv`（73 行，逐条列原词条、公众号标题、术语、人名表、判断、差异、083 处理）；抓取证据：`baseline/xref/evidence/weixin-cn/p4-2026-12-23.md`。
+> 范围：`baseline/xref/catalog.jsonl` 中 `source_id=weixin-cn` 的全部 84 条（含 P3 主表、P3 补遗、P4 直抓、后续新浪转载与组合检索新增）；另附 P3 报告所列未入账候选。
+> 机读表：`results/p4-title-consistency-2026-12-23.tsv`（84 行，逐条列原词条、公众号标题、术语、人名表、判断、差异、083 处理）；抓取证据：`baseline/xref/evidence/weixin-cn/p4-2026-12-23.md`。
 
 ## 1 方法与口径
 
@@ -15,10 +15,10 @@
 
 ## 2 结论摘要
 
-- **标题一致性**：75 条中 40 条与 SUMMARY 一致（含 1 条用登记亦作形、1 条按实际页标题校正 P3 记录），35 条需关注：一般不一致 14 条、与 SUMMARY 不一致但合术语表 8 条、简称 4 条、用登记亦作形 2 条、标点 2 条、意译标题 1 条、旧题／通名 1 条、非译文 1 条、选译篇名 1 条、与 SUMMARY 一致但与术语表不一致 1 条（hedonism）。
+- **标题一致性**：84 条中 49 条与 SUMMARY 一致（含用登记亦作形、按实际页标题校正等），35 条需关注：不一致 14 条、与 SUMMARY 不一致、与术语表一致 8 条、部分一致（简称） 4 条、不一致（用亦作形） 2 条、不一致（标点） 2 条、与 SUMMARY 一致、与术语表不一致 1 条、标题主体一致但非译文 1 条、不一致（意译标题） 1 条、与 SUMMARY 不一致（旧题/通名） 1 条、不一致（标题为选译篇名） 1 条。
 - **重点不一致（已归档全文）**：ancient-soul（斐多中的灵魂理论／古代灵魂理论）、reasons-agent（行为理由／行动的原因）、impartiality（不偏不倚性／公正）、qualia（感受质／感质）、epistemology（知识论／认识论）、essential-accidental（本质与偶性／本质属性与偶然属性）、law-interpretivist（法律诠释主义／法律解释主义）、rule-of-law（法治／法治与程序正义）、rawls（约翰.罗尔斯）、war（正义战争理论）、history（历史哲学／历史与史学史哲学）、property（财产权与所有权／财产和所有权）。
 - **口径备注**：liberty-positive-negative 实际抓取页标题“积极自由和消极自由”与 SUMMARY 一致；P3 曾记“消极自由与积极自由”，已按页面校正（见 TSV）。
-- **全文纳入**：成功抓取 28 篇（P4 直抓 21＋后续补遗 7）；15 条升 `admitted` 并全文入 `texts/zh-Hans/`（consequentialism-rule、reasons-agent、liberty-positive-negative、meritocracy、adorno、legitimacy、public-reason、hedonism、impartiality、qualia、epistemology、metaphysics、property、ancient-soul、wang-yangming）；13 条 pending／rejected 存正文快照；2 条（history、moral-luck）抓取遇验证页仅存目。其余 45 条 pending 维持原状。
+- **全文纳入**：成功抓取 32 篇（P4 直抓 21＋后续补遗 11）；19 条升 `admitted` 并全文入 `texts/zh-Hans/`（consequentialism-rule、reasons-agent、liberty-positive-negative、al-farabi、meritocracy、adorno、legitimacy、public-reason、hedonism、impartiality、qualia、epistemology、metaphysics、property、ancient-soul、wang-yangming、moral-dilemmas、school-salamanca、locke-political）；13 条 pending／rejected 存正文快照；2 条（history、moral-luck）抓取遇验证页仅存目。其余 53 条 pending 维持原状。
 - **表间既有冲突（非公众号独有）**：hedonism（享乐主义／快乐主义）、impartiality（公正／公正性）、rule-of-law（法治与程序正义／法治）、history（历史与史学史哲学／历史哲学）、epistemology-virtue（美德认识论／德性知识论）、perfectionism-moral（完美主义／至善论）、meritocracy（优绩主义／贤能政治）、legitimacy（政治合法性／正当性）、hume-moral 与 smith-moral-political（伦理学／道德哲学）、property（财产和所有权／属性、财产权、所有权）；人名表 Malebranche（马勒布朗士／SUMMARY 马勒伯朗士）、Pascal（布莱兹／SUMMARY 布莱士）等。按 073 口径只读核对、未手改两表，差异列入移交清单待裁定。
 
 ## 3 重点不一致条目逐条表
@@ -33,7 +33,7 @@
 | perfectionism-moral／伦理学和政治哲学中的完美主义 | 道德哲学和政治哲学中的至善论（政治哲学研究／unknown） | perfectionism→至善论；moral philosophy→道德哲学；Ethics→伦理学 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“伦理学和政治哲学中的完美主义”，公众号作“道德哲学和政治哲学中的至善论”：伦理学/道德哲学、完美主义/至善论两处均异，公众号合术语表。 | pending；仅存目，无全文 |
 | malebranche／尼古拉·马勒伯朗士 | 马勒伯朗士（政治哲学研究／unknown） | 不涉及 | Malebranche, Nicolas→尼古拉·马勒布朗士（亦作“马勒布朗士”） | 不一致 | SUMMARY 作“尼古拉·马勒伯朗士”，公众号作“马勒伯朗士”（简称且用“伯”）；人名表主形作“马勒布朗士”（无“伯”），且亦作形与主形重复，三处用字不一。 | pending；仅存目，无全文 |
 | rawls／约翰·罗尔斯 | 罗尔斯（政治哲学研究／unknown） | 不涉及 | Rawls, John→约翰·罗尔斯 | 部分一致（简称） | 公众号仅作“罗尔斯”，SUMMARY/人名表作“约翰·罗尔斯”；属简称。 | pending；仅存目，无全文 |
-| al-farabi／法拉比 | 阿尔法拉比（政治哲学研究／unknown） | 不涉及 | al-Fārābī→法拉比（亦作“阿尔·法拉比”“阿里·法拉比”） | 不一致 | SUMMARY/人名表主形作“法拉比”，公众号作“阿尔法拉比”：冠词音译且缺间隔号，亦作形作“阿尔·法拉比”。 | pending；仅存目，无全文 |
+| al-farabi／法拉比 | 阿尔法拉比（哲学园／2024-02-12） | 不涉及 | al-Fārābī→法拉比（亦作“阿尔·法拉比”“阿里·法拉比”） | 不一致 | SUMMARY/人名表主形作“法拉比”，公众号作“阿尔法拉比”：冠词音译且缺间隔号，亦作形作“阿尔·法拉比”。 | admitted；全文入 baseline/xref/texts/zh-Hans/al-farabi--zzzx__al-farabi.md |
 | stoicism／斯多葛主义 | 斯多亚主义（节选）（政治哲学研究／unknown） | Stoicism→斯多葛主义 | 不涉及 | 不一致 | SUMMARY/术语表作“斯多葛主义”，公众号作“斯多亚主义（节选）”；“斯多亚主义”未登记，且标“节选”。 | pending；仅存目，无全文 |
 | smith-moral-political／亚当·斯密的伦理学和政治哲学 | 亚当·斯密的道德哲学和政治哲学（政治哲学研究／unknown） | moral philosophy→道德哲学；Ethics→伦理学 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“亚当·斯密的伦理学和政治哲学”，公众号作“亚当·斯密的道德哲学和政治哲学”；原文 Moral Philosophy，术语表作道德哲学，SUMMARY 用伦理学。 | pending；仅存目，无全文 |
 | francis-bacon／弗朗西斯·培根 | 弗兰西斯·培根（节选）（政治哲学研究／unknown） | 不涉及 | Bacon, Francis→弗朗西斯·培根 | 不一致 | SUMMARY/人名表作“弗朗西斯·培根”，公众号作“弗兰西斯·培根（节选）”：弗兰/弗朗异译，且标“节选”。 | pending；仅存目，无全文 |
@@ -58,7 +58,7 @@
 | rule-of-law／法治与程序正义 | 法治（广富林法哲学研习会／2022-08-22） | rule of law→法治 | 不涉及 | 与 SUMMARY 不一致、与术语表一致 | SUMMARY 作“法治与程序正义”，公众号作“法治”，术语表 rule of law 作“法治”；系 SUMMARY 与术语表既有差异，公众号与术语表一致。 | pending；正文快照入 baseline/xref/evidence/weixin-cn/snapshots/weixin-cn__rule-of-law-guangfulin.md（不入参照集） |
 | war／战争 | 什么是战争中的正义：正义战争理论（反思平衡／2022-02-28） | War→战争 | 不涉及 | 不一致（意译标题） | SUMMARY 作“战争”，公众号作“什么是战争中的正义：正义战争理论”，为主题化意译，非词条名对译。 | rejected；正文快照入 baseline/xref/evidence/weixin-cn/snapshots/weixin-cn__war.md（不入参照集） |
 | history／历史与史学史哲学 | 历史哲学（待核／2022） | philosophy of history→历史哲学 | 不涉及 | 与 SUMMARY 不一致（旧题/通名） | SUMMARY 随 2026 英文新题 Philosophy of History and Historiography 改作“历史与史学史哲学”；公众号作“历史哲学”，与术语表 philosophy of history 一致，对应旧题。 | pending；仅存目，无全文 |
-| property／财产和所有权 | 财产权与所有权（法哲学与政治哲学论坛／2024-10-01） | property→属性；性质；property rights→财产权；ownership→所有权 | 不涉及 | 不一致 | SUMMARY 作“财产和所有权”，公众号作“财产权与所有权”：以 property rights（财产权）对译 property，且与 SUMMARY 结构不同；术语表 property 政治哲学义未单列。 | admitted；全文入 baseline/xref/texts/zh-Hans/property--weixin-cn__property.md |
+| property／财产和所有权 | 财产权与所有权（哲学园／2024-10-01） | property→属性；性质；property rights→财产权；ownership→所有权 | 不涉及 | 不一致 | SUMMARY 作“财产和所有权”，公众号作“财产权与所有权”：以 property rights（财产权）对译 property，且与 SUMMARY 结构不同；术语表 property 政治哲学义未单列。 | admitted；全文入 baseline/xref/texts/zh-Hans/property--weixin-cn__property.md |
 | ancient-soul／古代灵魂理论 | 翻译 ｜ 《斐多》中的灵魂理论（哲学前沿philontier／2023-10-30） | ancient theories of soul 未单列；soul 族见术语表“灵魂”各行 | Hendrik Lorenz 未入人名表 | 不一致（标题为选译篇名） | SUMMARY 作“古代灵魂理论”，公众号标题作“翻译 ｜ 《斐多》中的灵魂理论”：以选译篇名（《斐多》中的灵魂理论）代词条题名，且篇首明言选译、非全词条。 | admitted；全文入 baseline/xref/texts/zh-Hans/ancient-soul--weixin-cn__ancient-soul.md |
 
 ## 4 一致条目简表
@@ -105,16 +105,26 @@
 | moral-luck／道德运气 | 道德运气（待核） | 一致 | pending；仅存目，无全文 |
 | wang-yangming／王阳明 | 斯坦福哲学百科词条：王阳明（政治哲学研究） | 一致 | admitted；全文入 baseline/xref/texts/zh-Hans/wang-yangming--web-cn__wang-yangming.md |
 | liberalism／自由主义 | 自由主义（分析哲学练习生） | 一致 | pending；仅存目，无全文 |
+| schopenhauer／阿图尔·叔本华 | 阿图尔·叔本华（哲学园） | 一致 | pending；仅存目，无全文 |
+| reference／指称 | 指称（） | 一致 | pending；仅存目，无全文 |
+| locke-moral／洛克的伦理学 | 洛克的道德哲学（） | 一致 | pending；仅存目，无全文 |
+| ideology／意识形态 | 意识形态[观念学/思想观念]（自得哲思读书会） | 一致 | pending；仅存目，无全文 |
+| tsongkhapa／宗喀巴 | 宗喀巴（上/下）（unknown） | 一致 | rejected；仅存目，无全文 |
+| moral-dilemmas／道德困境 | 斯坦福哲学百科全书词条：道德困境（哲学园） | 一致 | admitted；全文入 baseline/xref/texts/zh-Hans/moral-dilemmas--weixin-cn__moral-dilemmas.md |
+| kant-transcendental-idealism／康德的先验唯心论 | 康德的先验观念论（哲学园） | 一致 | pending；仅存目，无全文 |
+| school-salamanca／萨拉曼卡学派 | 斯坦福哲学百科全书词条：萨拉曼卡学派（哲学园） | 一致 | admitted；全文入 baseline/xref/texts/zh-Hans/school-salamanca--weixin-cn__school-salamanca.md |
+| locke-political／洛克的政治哲学 | 斯坦福哲学百科全书词条：洛克的政治哲学（哲学园） | 一致 | admitted；全文入 baseline/xref/texts/zh-Hans/locke-political--weixin-cn__locke-political.md |
 
 ## 5 全文纳入 083 处理结果
 
-### 5.1 升 admitted（15 条，全文入 `baseline/xref/texts/zh-Hans/`）
+### 5.1 升 admitted（19 条，全文入 `baseline/xref/texts/zh-Hans/`）
 
 | 条目 id | slug | 公众号 | 译者（单位） | 所据版次 | 正文路径 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | weixin-cn__consequentialism-rule | consequentialism-rule | 哲学合作社 | 鲁一帆（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–5 节））；李若菡（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 6–9 节）） | Win2016 | baseline/xref/texts/zh-Hans/consequentialism-rule--weixin-cn__consequentialism-rule.md |
 | weixin-cn__reasons-agent | reasons-agent | 哲学合作社 | 杨贞儒（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 1–4 节））；王甫凡（武汉大学哲学学院 2020 级现代哲学国际班本科生（译 5–7 节）） | Fall 2017 | baseline/xref/texts/zh-Hans/reasons-agent--weixin-cn__reasons-agent.md |
 | weixin-cn__liberty-positive-negative | liberty-positive-negative | 政治哲学研究 | 张嘉赫（北京大学哲学系） | edition_unknown | baseline/xref/texts/zh-Hans/liberty-positive-negative--weixin-cn__liberty-positive-negative.md |
+| zzzx__al-farabi | al-farabi | 哲学园 | 周榆皓（华东师范大学政治哲学与思想史专业硕士研究生） | edition_unknown | baseline/xref/texts/zh-Hans/al-farabi--zzzx__al-farabi.md |
 | zzzx__meritocracy | meritocracy | 法哲学与政治哲学论坛 | 段语璇（复旦大学哲学学院 22 级中国哲学专业博士生） | edition_unknown | baseline/xref/texts/zh-Hans/meritocracy--zzzx__meritocracy.md |
 | zzzx__adorno | adorno | 政治哲学研究 | 陈毅（浙江大学哲学学院 2023 级本科生）；赵玉霞（浙江大学哲学学院 2023 级本科生） | Winter 2015 | baseline/xref/texts/zh-Hans/adorno--zzzx__adorno.md |
 | zzzx__legitimacy | legitimacy | 政治哲学研究 | 傅航颖（浙江大学哲学学院 2020 级强基计划本科生（即将直博））；汪宸（浙江大学哲学学院 2022 级硕士研究生） | Winter 2023 | baseline/xref/texts/zh-Hans/legitimacy--zzzx__legitimacy.md |
@@ -124,9 +134,12 @@
 | weixin-cn__qualia-philontier | qualia | 哲学前沿philontier | 林崧驰（厦门大学哲学系学生） | Fall 2021 | baseline/xref/texts/zh-Hans/qualia--weixin-cn__qualia-philontier.md |
 | weixin-cn__epistemology | epistemology | 中国科学院哲学研究所 | 关迪（中国科学院哲学研究所、中国科学院大学哲学系学生（译 1–5 章））；王煜萍（中国科学院哲学研究所、中国科学院大学哲学系学生（译第 6 章）） | Spring 2020 | baseline/xref/texts/zh-Hans/epistemology--weixin-cn__epistemology.md |
 | weixin-cn__metaphysics | metaphysics | 中国科学院哲学研究所 | 胡思扬（厦门大学哲学系学生（初稿））；漆丹阳（厦门大学哲学系学生（二稿批注））；樊林君（厦门大学哲学系学生（三稿审订润色）） | Fall 2014 | baseline/xref/texts/zh-Hans/metaphysics--weixin-cn__metaphysics.md |
-| weixin-cn__property | property | 法哲学与政治哲学论坛 | 周飞童（中国社会科学院大学哲学院外国哲学专业博士研究生） | Fall 2023 | baseline/xref/texts/zh-Hans/property--weixin-cn__property.md |
+| weixin-cn__property | property | 哲学园 | 周飞童（中国社会科学院大学哲学院外国哲学专业博士研究生） | Fall 2023 | baseline/xref/texts/zh-Hans/property--weixin-cn__property.md |
 | weixin-cn__ancient-soul | ancient-soul | 哲学前沿philontier | 蒋旻霏（中国政法大学外国哲学专业硕士在读） | Summer 2009 | baseline/xref/texts/zh-Hans/ancient-soul--weixin-cn__ancient-soul.md |
 | weixin-cn__wang-yangming | wang-yangming | 政治哲学研究 | 曹明宇（浙江大学哲学学院 2022 级硕士研究生）；张羽翩（中国人民大学国学院 2023 级硕士研究生） | Fall 2024 | baseline/xref/texts/zh-Hans/wang-yangming--web-cn__wang-yangming.md |
+| weixin-cn__moral-dilemmas | moral-dilemmas | 哲学园 | 方涵（中国人民大学 2023 级逻辑学硕士研究生） | edition_unknown | baseline/xref/texts/zh-Hans/moral-dilemmas--weixin-cn__moral-dilemmas.md |
+| weixin-cn__school-salamanca | school-salamanca | 哲学园 | 刘乙瑶（南京师范大学法理学 2021 级博士研究生）；高雅（西南政法大学法理学 2018 级硕士，现为海阳市人民法院法官助理）；刘苗苗（西南政法大学法理学 2018 级硕士，现就职于国家税务总局沧州市税务局） | edition_unknown | baseline/xref/texts/zh-Hans/school-salamanca--weixin-cn__school-salamanca.md |
+| weixin-cn__locke-political | locke-political | 哲学园 | 周飞童（中国社会科学院大学哲学院外国哲学专业博士研究生） | edition_unknown | baseline/xref/texts/zh-Hans/locke-political--weixin-cn__locke-political.md |
 
 ### 5.2 pending／rejected 正文快照（13 条，不入参照集）
 
@@ -153,7 +166,7 @@
 | weixin-cn__history | history | 历史哲学 | pending／unreachable | 启明哲译02（複調輕波），2022；标题与目录见豆瓣 SEP 中译索引；正文抓取遇微信验证页，暂记 pending。 |
 | weixin-cn__moral-luck | moral-luck | 道德运气 | pending／unreachable | “翻译”斯坦福哲学百科SEP：道德运气（一）（二），2022；正文抓取遇微信验证页，暂记 pending。 |
 
-> P3 既有 45 条 pending（含 30 条 zzzx、哲学园等）维持原状，未逐条列入本表；另有 P3 报告所列未入账候选：boundary 边界（一致）、scheler 马克斯·舍勒（一致）、berkeley 贝克莱（简称，与 SUMMARY“乔治·贝克莱”不一致）等，因无 URL／全文未入 catalog，维持 P3 待核状态。
+> P3 既有 53 条 pending（含 30 条 zzzx、哲学园等）维持原状，未逐条列入本表；另有 P3 报告所列未入账候选：boundary 边界（一致）、scheler 马克斯·舍勒（一致）、berkeley 贝克莱（简称，与 SUMMARY“乔治·贝克莱”不一致）等，因无 URL／全文未入 catalog，维持 P3 待核状态。
 
 ## 6 术语、人名表按 073 要求处理
 
