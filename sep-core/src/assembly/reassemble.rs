@@ -56,9 +56,8 @@ static RAW_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-
 static AUTOLINK_URI_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"\A[A-Za-z][A-Za-z0-9+.-]{1,31}:[^\s<>]*\z").unwrap());
 static AUTOLINK_WWW_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\Awww\.[^\s<>]+\z").unwrap());
-static AUTOLINK_EMAIL_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"\A[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+\z").unwrap()
-});
+static AUTOLINK_EMAIL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"\A[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+\z").unwrap());
 static RAW_HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     // 按 CommonMark 行内 HTML 标签文法：属性名须以 [A-Za-z_:] 开头、只能含
     // [A-Za-z0-9_.:-]，属性值须合法引号/无空白；不能用宽松的 `\s[^<>]*`，
@@ -69,12 +68,14 @@ static RAW_HTML_TAG_RE: LazyLock<Regex> = LazyLock::new(|| {
     )
     .unwrap()
 });
-static MD_ENTITY_RE: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"&(?:#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[A-Za-z][A-Za-z0-9]{1,31});").unwrap()
-});
+static MD_ENTITY_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r"&(?:#[0-9]{1,7}|#[xX][0-9a-fA-F]{1,6}|[A-Za-z][A-Za-z0-9]{1,31});").unwrap());
 
 fn html_escape_text(s: &str) -> String {
-    s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
+    s.replace('&', "&amp;")
+        .replace('<', "&lt;")
+        .replace('>', "&gt;")
+        .replace('"', "&quot;")
 }
 
 /// 行内原始 HTML（`<sub>`／`<em>`／`<br />`…）、HTML 注释与 CommonMark 自动链接
@@ -83,10 +84,34 @@ fn html_escape_text(s: &str) -> String {
 /// en 归一后正文含大量原始行内 HTML 与自动链接；旧实现把全部 `<` 实体化，导致
 /// B3.2 文字层多出 `<sub>`／`<https://…>` 字面。被反斜杠转义的 `\<`（奇数个 `\`）
 /// 不是 HTML，保持原样交给后续转义。
+/// 原始 HTML `<sup>`／`<sub>` 内文本：把会触发 C 侧 Unicode 上/下标折叠的字面字符
+/// （SUP_MAP／SUB_MAP 的非 ASCII 键，如 π、α、γ）实体化为数字字符引用。原 HTML 里
+/// 这些字符本以 `&pi;` 等实体存在，C 的 balanced_subsup 在实体解码前判定映射，故
+/// 保留为 `<sup>π</sup>`；R 若直接输出字面字符，C 会折成 `ᵠ`（判例
+/// sign-language-semantics、continuum-hypothesis、independence-large-cardinals）。
+fn push_raw_text(out: &mut String, text: &str, map: Option<&HashMap<char, char>>, store: &mut Vec<String>) {
+    let Some(map) = map else {
+        out.push_str(text);
+        return;
+    };
+    for c in text.chars() {
+        if !c.is_ascii() && map.contains_key(&c) {
+            out.push('\x1f');
+            out.push_str(&store.len().to_string());
+            out.push('\x1f');
+            store.push(format!("&#{};", c as u32));
+        } else {
+            out.push(c);
+        }
+    }
+}
+
 fn stash_raw_html(s: &str, store: &mut Vec<String>) -> String {
     let mut out = String::with_capacity(s.len());
     let mut last = 0usize;
     let bytes = s.as_bytes();
+    let mut sup_depth = 0i32;
+    let mut sub_depth = 0i32;
     for m in RAW_SPAN_RE.find_iter(s) {
         let start = m.start();
         let end = m.end();
@@ -103,36 +128,69 @@ fn stash_raw_html(s: &str, store: &mut Vec<String>) -> String {
             continue;
         }
         let span = m.as_str();
-        let replacement: Option<String> = if span.starts_with("<!--") {
-            Some(span.to_string())
+        let mut replacement: Option<String> = None;
+        let mut tag: Option<(char, i32)> = None;
+        if span.starts_with("<!--") {
+            replacement = Some(span.to_string());
         } else if let Some(inner) = span.strip_prefix('<').and_then(|x| x.strip_suffix('>')) {
             if AUTOLINK_URI_RE.is_match(inner) {
                 let esc = html_escape_text(inner);
-                Some(format!("<a href=\"{esc}\">{esc}</a>"))
+                replacement = Some(format!("<a href=\"{esc}\">{esc}</a>"));
             } else if AUTOLINK_WWW_RE.is_match(inner) {
                 let esc = html_escape_text(inner);
-                Some(format!("<a href=\"http://{esc}\">{esc}</a>"))
+                replacement = Some(format!("<a href=\"http://{esc}\">{esc}</a>"));
             } else if AUTOLINK_EMAIL_RE.is_match(inner) {
                 let esc = html_escape_text(inner);
-                Some(format!("<a href=\"mailto:{esc}\">{esc}</a>"))
+                replacement = Some(format!("<a href=\"mailto:{esc}\">{esc}</a>"));
             } else if RAW_HTML_TAG_RE.is_match(inner) {
-                Some(span.to_string())
+                replacement = Some(span.to_string());
+                let t = inner.trim();
+                let closing = t.starts_with('/');
+                let body = t.trim_start_matches('/').trim_start();
+                let name: String = body
+                    .chars()
+                    .take_while(|c| c.is_ascii_alphanumeric() || *c == '-')
+                    .collect();
+                if !t.ends_with('/') {
+                    if name.eq_ignore_ascii_case("sup") {
+                        tag = Some(('p', if closing { -1 } else { 1 }));
+                    } else if name.eq_ignore_ascii_case("sub") {
+                        tag = Some(('b', if closing { -1 } else { 1 }));
+                    }
+                }
+            }
+        }
+        if let Some(rep) = replacement {
+            let map = if sub_depth > 0 {
+                Some(crate::yuanwen::inline::sub_map())
+            } else if sup_depth > 0 {
+                Some(crate::yuanwen::inline::sup_map())
             } else {
                 None
-            }
-        } else {
-            None
-        };
-        if let Some(rep) = replacement {
-            out.push_str(&s[last..start]);
+            };
+            push_raw_text(&mut out, &s[last..start], map, store);
             out.push('\x1f');
             out.push_str(&store.len().to_string());
             out.push('\x1f');
             store.push(rep);
+            if let Some((kind, delta)) = tag {
+                if kind == 'p' {
+                    sup_depth = (sup_depth + delta).max(0);
+                } else {
+                    sub_depth = (sub_depth + delta).max(0);
+                }
+            }
             last = end;
         }
     }
-    out.push_str(&s[last..]);
+    let map = if sub_depth > 0 {
+        Some(crate::yuanwen::inline::sub_map())
+    } else if sup_depth > 0 {
+        Some(crate::yuanwen::inline::sup_map())
+    } else {
+        None
+    };
+    push_raw_text(&mut out, &s[last..], map, store);
     out
 }
 
@@ -143,12 +201,7 @@ fn decode_md_entities(s: &str) -> String {
         .to_string()
 }
 
-fn collapse_body(
-    body: &str,
-    table: &crate::yuanwen::macros::MacroTable,
-    uses: &[String],
-    idx: &mut usize,
-) -> String {
+fn collapse_body(body: &str, table: &crate::yuanwen::macros::MacroTable, uses: &[String], idx: &mut usize) -> String {
     if uses.is_empty() {
         crate::yuanwen::macros::collapse(body, table)
     } else {

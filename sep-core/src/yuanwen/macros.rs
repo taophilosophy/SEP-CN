@@ -474,11 +474,7 @@ fn arg_replacement(caps: &regex::Captures, groups: &[usize], name: &str, argc: u
         rep.push_str(v.unwrap_or(""));
         rep.push('}');
     }
-    if rep == caps[0] {
-        None
-    } else {
-        Some(rep)
-    }
+    if rep == caps[0] { None } else { Some(rep) }
 }
 
 fn replace_next_arg(body: &str, templ: &str, name: &str, argc: usize, cursor: usize) -> Option<(String, usize)> {
@@ -684,6 +680,9 @@ mod tests {
         assert_eq!(collapse(r"{^{1}\unicode{x2044}_{2}}", &macros), r"\bfrac{1}{2}");
         assert_eq!(collapse(r"{\lvert \psi_1 \rangle}", &macros), r"\ket{\psi_1}");
         // 展开→收拢往返
-        assert_eq!(collapse(&expand(r"\bfrac{2}{3} \amp", &macros), &macros), r"\bfrac{2}{3} \amp");
+        assert_eq!(
+            collapse(&expand(r"\bfrac{2}{3} \amp", &macros), &macros),
+            r"\bfrac{2}{3} \amp"
+        );
     }
 }

@@ -54,8 +54,7 @@ static ENT_RE: LazyLock<Regex> =
 static MD_DEF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?m)^\[\^([^\]\s]+)\]:(.*)$").unwrap());
 static LINK_A_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?s)<a href="([^"]*)">(.*?)</a>"#).unwrap());
 static BARE_FRAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^[A-Za-z0-9._-]+\.html#.+$").unwrap());
-static MATH_INLINE_SPAN_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)\\\(.*?\\\)|\\\[.*?\\\]").unwrap());
+static MATH_INLINE_SPAN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)\\\(.*?\\\)|\\\[.*?\\\]").unwrap());
 static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
 static DIGIT_BRACKET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+\]").unwrap());
 static WS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+").unwrap());
@@ -65,15 +64,13 @@ static H1_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<h1[\s>]").un
 static I_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<i[\s>]").unwrap());
 static EM_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<em[\s>]").unwrap());
 static GREEK_ENT_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<em>\s*&[A-Za-z]+;\s*</em>").unwrap());
-static GREEK_UNI_TAG_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"<em>\s*[\u{0370}-\u{03ff}]\s*</em>").unwrap());
+static GREEK_UNI_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<em>\s*[\u{0370}-\u{03ff}]\s*</em>").unwrap());
 static GREEK_MACRO_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\(\\[A-Za-z]+\)").unwrap());
 static NOTE_A_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?s)<a\b[^>]*href="notes\.html#([^"]+)"[^>]*>(.*?)</a>"#).unwrap());
 static SUP_PRE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<sup>\s*(\[)?$").unwrap());
 static SUP_POST_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\])?\s*</sup>").unwrap());
-static SUP_ENT_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"&sup([A-Za-z0-9]+);|&sub([A-Za-z0-9]+);").unwrap());
+static SUP_ENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"&sup([A-Za-z0-9]+);|&sub([A-Za-z0-9]+);").unwrap());
 static SUP_TAG_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"<sup>\s*([^<>]{1,3}?)\s*</sup>|<sub>\s*([^<>]{1,3}?)\s*</sub>").unwrap());
 static ACAD_SCOPE_RE: LazyLock<Regex> =
@@ -92,8 +89,7 @@ static REL_ITEM_RE: LazyLock<Regex> = LazyLock::new(|| {
 static REL_TRAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\|\s*$").unwrap());
 static REL_LEAD_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\s*\|").unwrap());
 static ACK_DIV_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"<div id="acknowledgments">"#).unwrap());
-static ACK_H_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"<h[2-4][^>]*>(?:\s*<a[^>]*>)?\s*Acknowl").unwrap());
+static ACK_H_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<h[2-4][^>]*>(?:\s*<a[^>]*>)?\s*Acknowl").unwrap());
 static TABLE_OPEN_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<table([^>]*)>").unwrap());
 static TABLE_CLOSE_TAIL_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</table\s*>\s*$").unwrap());
 static TR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<tr[^>]*>(.*?)</tr>").unwrap());
@@ -134,7 +130,10 @@ fn strip_tags(s: &str) -> String {
 }
 
 fn norm_html(s: &str) -> String {
-    WS_RE.replace_all(&html_unescape(&strip_tags(s)), " ").trim().to_string()
+    WS_RE
+        .replace_all(&html_unescape(&strip_tags(s)), " ")
+        .trim()
+        .to_string()
 }
 
 fn is_note_key(key: &str) -> bool {
@@ -168,9 +167,8 @@ fn sup_map_has_both_minus() -> bool {
 }
 
 fn norm_md(s: &str) -> String {
-    static LINK_RE: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(((?:[^()\s]|\([^()]*\))*)\)").unwrap()
-    });
+    static LINK_RE: LazyLock<Regex> =
+        LazyLock::new(|| Regex::new(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(((?:[^()\s]|\([^()]*\))*)\)").unwrap());
     static NOTE_REF_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^note-([^\]\s]+)\]").unwrap());
     static FOOT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\^[^\]\s]+\]").unwrap());
     static ESC_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\\(.)").unwrap());
@@ -250,10 +248,8 @@ fn cut_region(s: &str, start: &Regex, end: Option<&FancyRegex>) -> String {
 
 fn cut_doc_regions(art_inner: &str) -> String {
     static TOC_START: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"<div id="toc""#).unwrap());
-    static ACAD_START: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r#"<div id="academic-tools""#).unwrap());
-    static REL_START: LazyLock<Regex> =
-        LazyLock::new(|| Regex::new(r#"<div id="related-entries""#).unwrap());
+    static ACAD_START: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"<div id="academic-tools""#).unwrap());
+    static REL_START: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"<div id="related-entries""#).unwrap());
     static DIV_CLOSE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"</div>").unwrap());
     let s = cut_region(art_inner, &TOC_START, Some(&TOC_END_RE));
     let s = cut_region(&s, &ACAD_START, Some(&DIV_CLOSE));
@@ -461,10 +457,7 @@ fn extract_links(art_inner: &str, skip: &[String]) -> Vec<Value> {
         }
         let href = m.get(1).map_or("", |x| x.as_str());
         let inner = m.get(2).map_or("", |x| x.as_str());
-        if href.starts_with("http://")
-            || href.starts_with("https://")
-            || href.starts_with("notes.html#")
-        {
+        if href.starts_with("http://") || href.starts_with("https://") || href.starts_with("notes.html#") {
             continue;
         }
         let bare_frag = BARE_FRAG_RE.is_match(href);
@@ -641,7 +634,9 @@ fn extract_sup_pos(art_inner: &str) -> Map<String, Value> {
 }
 
 fn extract_acad_icons(art_inner: &str) -> Option<Vec<Value>> {
-    let scope = ACAD_SCOPE_RE.captures(art_inner).and_then(|c| c.get(1).map(|m| m.as_str()));
+    let scope = ACAD_SCOPE_RE
+        .captures(art_inner)
+        .and_then(|c| c.get(1).map(|m| m.as_str()));
     let src = scope.unwrap_or(art_inner);
     let table = ACAD_TABLE_RE.captures(src)?;
     let inner = table.get(1).map_or("", |x| x.as_str());
@@ -853,15 +848,15 @@ fn ital_anchor(text: &str, pos_chars: usize, words: usize) -> String {
     let slice: String = chars[start..end].iter().collect();
     let pre = ANCHOR_DROP_RE.replace_all(&slice, " ").to_string();
     let all: Vec<&str> = ANCHOR_WORD_RE.find_iter(&pre).map(|m| m.as_str()).collect();
-    let tail = if all.len() > words { &all[all.len() - words..] } else { &all[..] };
+    let tail = if all.len() > words {
+        &all[all.len() - words..]
+    } else {
+        &all[..]
+    };
     tail.join(" ")
 }
 
-fn extract_greek_ital(
-    art_inner: &str,
-    md: Option<&str>,
-    greek: &Map<String, Value>,
-) -> Option<Map<String, Value>> {
+fn extract_greek_ital(art_inner: &str, md: Option<&str>, greek: &Map<String, Value>) -> Option<Map<String, Value>> {
     let md = md?;
     if greek.is_empty() {
         return None;
@@ -958,10 +953,7 @@ fn extract_toc(art_inner: &str) -> Option<String> {
     let after = &art_inner[mt.end()..];
     if let Some(hit) = H2_OR_DIV_RE.find(after) {
         let lead = &after[..hit.start()];
-        if !lead.trim().is_empty()
-            && lead.chars().count() <= 2000
-            && !ANY_H_RE.is_match(lead)
-        {
+        if !lead.trim().is_empty() && lead.chars().count() <= 2000 && !ANY_H_RE.is_match(lead) {
             let flat = WS_RE.replace_all(&strip_tags(lead), "").to_string();
             let toc_flat = WS_RE.replace_all(&strip_tags(&toc), "").to_string();
             if !flat.is_empty() && !toc_flat.contains(&flat) {
@@ -980,7 +972,10 @@ enum Block {
     Ul(Vec<(String, String)>),
     Ol(Vec<(String, String)>),
     Table,
-    Dl { attrs: String, pairs: Vec<(String, String, String, String)> },
+    Dl {
+        attrs: String,
+        pairs: Vec<(String, String, String, String)>,
+    },
     Bq,
     P(String),
 }
@@ -1002,7 +997,11 @@ fn split_items(inner: &str) -> Vec<(String, String)> {
         if *s < pos {
             continue;
         }
-        let nxt = if idx + 1 < opens.len() { opens[idx + 1].0 } else { inner.len() };
+        let nxt = if idx + 1 < opens.len() {
+            opens[idx + 1].0
+        } else {
+            inner.len()
+        };
         let t = match_close(inner, *e, r"<li[^>]*>", r"</li>");
         let mut end = t.map(|(st, _)| st).unwrap_or(nxt);
         if end > nxt {
@@ -1253,10 +1252,7 @@ fn tree_nodes(inner: &str, md_plain: &[String], used: &mut HashSet<usize>) -> Ve
             if !node.contains_key("u") {
                 node.insert("u".into(), json!(attrs2.trim()));
             }
-            let mut c = node
-                .remove("c")
-                .and_then(|v| v.as_array().cloned())
-                .unwrap_or_default();
+            let mut c = node.remove("c").and_then(|v| v.as_array().cloned()).unwrap_or_default();
             c.extend(tree_nodes(&inner2, md_plain, used));
             node.insert("c".into(), json!(c));
         }
@@ -1292,7 +1288,8 @@ fn extract_bib_indices(region: &str, defs_plain: &[String]) -> (Vec<Value>, Hash
                     sections.push(json!(c));
                 }
                 cur = Some(Vec::new());
-            }            Block::Ul(items) | Block::Ol(items) => {
+            }
+            Block::Ul(items) | Block::Ol(items) => {
                 let c = cur.get_or_insert_with(Vec::new);
                 for (attrs, inner) in items {
                     let vis = norm_html(&inner);
@@ -1430,8 +1427,7 @@ fn extract_bib_seq_full(region: &str, md: &str, bib_heads: &[Value]) -> (Option<
                             pi = i + 1;
                         } else {
                             if YEAR4_RE.is_match(&ddv) {
-                                let fd = (0..defs_plain.len())
-                                    .find(|&i| !used.contains(&i) && defs_plain[i] == ddv);
+                                let fd = (0..defs_plain.len()).find(|&i| !used.contains(&i) && defs_plain[i] == ddv);
                                 if let Some(i) = fd {
                                     ddef = Some(i);
                                     used.insert(i);
@@ -1494,7 +1490,9 @@ fn extract_bib_seq_full(region: &str, md: &str, bib_heads: &[Value]) -> (Option<
 }
 
 fn rel_push(items: &mut Vec<Value>, mut item: Value, first: &mut bool, cur_sep: bool) {
-    if cur_sep && *first && !items.is_empty()
+    if cur_sep
+        && *first
+        && !items.is_empty()
         && let Some(o) = item.as_object_mut()
     {
         o.insert("sep".to_string(), json!(true));
@@ -1530,7 +1528,10 @@ fn extract_macro_uses(art_inner: &str, macros: &crate::yuanwen::macros::MacroTab
     if macros.is_empty() {
         return Vec::new();
     }
-    let skip: Vec<(usize, usize)> = SKIP_CODE_RE.find_iter(art_inner).map(|m| (m.start(), m.end())).collect();
+    let skip: Vec<(usize, usize)> = SKIP_CODE_RE
+        .find_iter(art_inner)
+        .map(|m| (m.start(), m.end()))
+        .collect();
     let mut out: Vec<String> = Vec::new();
     for (s, e) in crate::yuanwen::macros::math_spans(art_inner, false) {
         if skip.iter().any(|&(a, b)| s < b && e > a) {
@@ -1775,8 +1776,7 @@ pub fn build(root: &Path, slugs: &[String], drop_slugs: &[String]) -> Result<(us
         if !html_path.exists() {
             continue;
         }
-        let html0 =
-            std::fs::read_to_string(&html_path).map_err(|e| format!("读 {} 失败：{e}", html_path.display()))?;
+        let html0 = std::fs::read_to_string(&html_path).map_err(|e| format!("读 {} 失败：{e}", html_path.display()))?;
         let html = crate::yuanwen::patches::apply(&patches, slug, html0, "index.html")
             .map_err(|e| format!("{slug}: 补丁应用失败：{e}"))?;
         if !html.contains(B1) || !html.contains(E1) {

@@ -412,7 +412,8 @@ pub fn page(root: &Path, slugs: &[String], all: bool, build: bool, dry: bool, ou
             }
         })
         .collect();
-    if build && !dry
+    if build
+        && !dry
         && let Err(e) = crate::assembly::codec::repack_pools(root)
     {
         return Envelope::new("assemble.page", EXIT_DATA_ERROR)

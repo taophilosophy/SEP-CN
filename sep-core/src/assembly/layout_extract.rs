@@ -4,7 +4,7 @@
 //! `baseline/en-template/page-layout.json` 与 `baseline/en-template/skeleton/*.html`。
 //! 本模块只做“生产”一侧（判官消费见 `page.rs`）；规则与 Python 版同式，逐字段对齐。
 
-use super::page_layout::{B1, E1, era_id, parse_copyright, read, render_copyright, split_page, slotify};
+use super::page_layout::{B1, E1, era_id, parse_copyright, read, render_copyright, slotify, split_page};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::BTreeMap;
@@ -106,10 +106,22 @@ pub fn build(root: &Path) -> Result<(usize, usize, usize), String> {
         );
         let e_post = era_id(&postrest);
         let e_mid = era_id(&sp.headmid);
-        eras.get_mut("headrest").unwrap().entry(e_head.clone()).or_insert_with(|| sp.headrest.clone());
-        eras.get_mut("pre").unwrap().entry(e_pre.clone()).or_insert_with(|| pre_slot.clone());
-        eras.get_mut("postrest").unwrap().entry(e_post.clone()).or_insert_with(|| postrest.clone());
-        eras.get_mut("headmid").unwrap().entry(e_mid.clone()).or_insert_with(|| sp.headmid.clone());
+        eras.get_mut("headrest")
+            .unwrap()
+            .entry(e_head.clone())
+            .or_insert_with(|| sp.headrest.clone());
+        eras.get_mut("pre")
+            .unwrap()
+            .entry(e_pre.clone())
+            .or_insert_with(|| pre_slot.clone());
+        eras.get_mut("postrest")
+            .unwrap()
+            .entry(e_post.clone())
+            .or_insert_with(|| postrest.clone());
+        eras.get_mut("headmid")
+            .unwrap()
+            .entry(e_mid.clone())
+            .or_insert_with(|| sp.headmid.clone());
         let ha_id = era_id(&sp.head_a);
         head_a.entry(ha_id.clone()).or_insert_with(|| sp.head_a.clone());
         let entry = json!({
@@ -177,7 +189,10 @@ mod tests {
     #[test]
     fn indents_like_python_indent1() {
         let s = to_indent1(&json!({"a": [1, {"b": 2}]})).unwrap();
-        assert!(s.starts_with("{\n \"a\": [\n  1,\n  {\n   \"b\": 2\n  }\n ]\n}\n"), "{s:?}");
+        assert!(
+            s.starts_with("{\n \"a\": [\n  1,\n  {\n   \"b\": 2\n  }\n ]\n}\n"),
+            "{s:?}"
+        );
     }
 
     #[test]
