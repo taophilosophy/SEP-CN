@@ -5,3 +5,6 @@ justice#s1.p02	citation	引文书名「An Enquiry Concerning the Principle of Mo
 multiple	term	「效益主义」与 TBX「功利主义」并存	lex-tbx conflict-high（utilitarianism）	由 073 统一，勿单方改	open
 s2（历史）	structure	正文曾整段重复 3 组（分篇抓取），已删重复保留首现	已修，norm_sha256 更新	无需再改，记录备查	closed
 whole	align	通读单 en_line 与中文段错位，对齐表不可直接用于逐句核	align.jsonl 抽样比对	修 align_section 锚点/节匹配后重跑	open
+justice#s2.3-s4.1	structure	节标题与正文内容错位：s2.3（程序正义）节内出现 §1.1「正义与个人要求」段落，s3.4（效益主义）节内出现「2.4」，s4.2（契约论）节内出现「关系型的正义」标题	通读单 s2.3.p02、s3.4.p01、s4.2.p01 等行；中文段与英文节不一致	按英文节序重排中文正文或标注错位区间	open
+justice#s5.1.p01	translation	「对（在其他情况下）处境最差的人最有利的安排」语义含混，原文为 "the arrangement most advantageous to the worst off"	Cohen 段落；中文括号插入破坏句子	改为「对处境最差者最有利的安排」	open
+justice#s6.3.p02	citation	「不合理的（notreasonable）」拼写粘连，应为 not reasonable	Rawls 1971, p.150 引文段	规范为 not reasonable	open
