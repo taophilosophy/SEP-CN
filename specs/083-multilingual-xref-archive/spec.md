@@ -1,6 +1,6 @@
 # 083 — 多语种 SEP 译本对照归档任务书（2026-12-22）
 
-* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；rev 6）
+* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；rev 8）
 * 交付物类型：研究结论＋方案＋待裁定问题（不含实施；实施须按批次另行批准）
 * 承办：主会话（ADR-0034 主代理单干；本轮未调用子代理）
 * 上位：项目宪法、`rules/08-intent-first.md`、`rules/04-translation-workflow.md`、`rules/03-terminology.md`、`rules/07-academic-norms.md`、ADR-0012、ADR-0034、ADR-0039、ADR-0042、ADR-0062、ADR-0126
@@ -357,7 +357,20 @@ baseline/xref/
 - `lex.jsonl` 的 term／person／toc 候选与 `baseline/termbase/terms.tbx`、`persons.tbx` 的冲突，只提交 073 写队列裁定；083 不手改两表、不写 TBX。
 - 083 只提供证据与候选，不改变 073 的六道验收与判定权。
 
-### 11.6 首批试点
+### 11.6 试点与全量（rev 8）
 
-- 3 条中文 admitted：`moral-dilemmas`、`concepts`、`legitimacy`；产出 381 条对齐、337 条质量标记、662 条词条候选（启发式，全部 `needs_human`/`open`）。
-- 报告：`results/p6-align-pilot-2026-12-23.md`。
+- 首批 3 条（`moral-dilemmas`、`concepts`、`legitimacy`）：381 条对齐、337 条质量标记、662 条词条候选；报告 `results/p6-align-pilot-2026-12-23.md`。
+- 全量 35 条中文 admitted：**4,611 行对齐**（one-to-one 2,145／merged 1,793／anchor 638／front-matter 35）、**1,066 条质量标记**、**1,066 条复核结论**、**3,306 条词条候选**、**3,306 条 TBX 比对**；报告 `results/p6-align-full-2026-12-23.md`。
+- 复核另修 10 条正文结构缺陷（7 条单行合并、education-philosophy 0 段、meritocracy 丢前段、3 条 PDF 引文碎片），并剥离 35 段前置元信息；全部重算 `norm_sha256`，`sep check xref` 仍 0 违规。
+
+### 11.7 质量标记口径（rev 8）
+
+- 不再自动发 🔴；所有结构／比例异常一律 🟡，复核结论另存 `quality-review.jsonl`。
+- `ratio` 异常只作提示：`ratio-low` 记 `en≥200 且 zh<25 且 ratio<0.08`；`ratio-high` 记 `ratio>1.15 且 en≥120`。
+- 复核结论分 `mapping-merged`／`mapping-short-para`／`accepted-omission`／`confirmed-structure`（不必重复劳动）与 `needs-human-*`（进人工队列）。全量需人工 465 条。
+
+### 11.8 与两表的比对（rev 8）
+
+- `lex-tbx.jsonl`：key 归一化（小写、去冠词、去括注），解析 TBX 的「亦作／又作／或译」别名与「；」多值；`zh_quality=weak` 的切片不参与冲突判定。
+- 结论：absent 2,883、consistent 68、conflict-high 18、conflict-low 38、lex-no-zh 17、tbx-no-zh 6。
+- 冲突清单 `results/p6-lex-tbx-conflicts-2026-12-23.tsv`（47 行）交 073 写队列；083 不改两表、不写 TBX。

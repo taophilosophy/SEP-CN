@@ -1,0 +1,57 @@
+item_id	kind	zh_translation	en_candidate	tbx_key	tbx_zh	verdict
+weixin-cn__education-philosophy	person	奈尔·诺丁斯	Nel Noddings	Nel Noddings	内尔·诺丁斯	tbx-conflict-high
+weixin-cn__epistemology	term	透明性	Luminosity	luminosity (nitzutz)	发光性	tbx-conflict-high
+weixin-cn__justice	term	正义与任意	arbitrariness	arbitrariness	任意性	tbx-conflict-high
+weixin-cn__liberty-positive-negative	term	负道德责任	morally responsible	morally responsible	负有道德责任	tbx-conflict-high
+weixin-cn__political-obligation	term	者有限	pro tanto	pro tanto	就某一方面而言	tbx-conflict-high
+weixin-cn__property	term	财产权	property	property	属性 | 性质	tbx-conflict-high
+weixin-cn__property	term	行使这一权利	authority	authority	权威	tbx-conflict-high
+weixin-cn__reasons-agent	term	者甚至例示	instance	instance	实例	tbx-conflict-high
+weixin-cn__school-salamanca	term	个摇摆于统治	domination	domination	支配	tbx-conflict-high
+weixin-cn__school-salamanca	term	财产	property	property	属性 | 性质	tbx-conflict-high
+weixin-cn__time	term	抽象实体	abstract objects	abstract objects	抽象对象	tbx-conflict-high
+weixin-cn__time	term	参照系	a reference frame	reference frame	参考系	tbx-conflict-high
+weixin-cn__wang-yangming	term	本体	entity	entity	实体	tbx-conflict-high
+zh-thepaper-2024__locke-personal-identity	term	凭借于精神	Spirits	spirits	精气	tbx-conflict-high
+zzzx__legitimacy	term	责任	obligation	obligation	义务	tbx-conflict-high
+zzzx__legitimacy	term	政治责任	political obligation	political obligation	政治义务	tbx-conflict-high
+zzzx__legitimacy	term	国家联盟	league of nations	league of nations	国联	tbx-conflict-high
+zzzx__public-reason	term	效益主义	utilitarianism	utilitarianism	功利主义	tbx-conflict-high
+weixin-cn__aesthetic-judgment	term	第三部分考察无利害	disinterestedness	disinterestedness	无利害性 | 无兴趣	tbx-conflict-low
+weixin-cn__concepts	person	如克里斯多夫·皮考克	Christopher Peacocke	Christopher Peacocke	克里斯托弗·皮科克	tbx-conflict-low
+weixin-cn__concepts	term	通过概念的理论理论	The theory theory	theory theory	理论论	tbx-conflict-low
+weixin-cn__consequentialism-rule	term	可责备的	blameworthy	blameworthy	应受责备	tbx-conflict-low
+weixin-cn__education-philosophy	term	对我们可能犯错	fallibility	fallibility	易错性	tbx-conflict-low
+weixin-cn__hedonism	term	快乐的意向论论说	account	Account	解释 | 说明 | 原理	tbx-conflict-low
+weixin-cn__justice	term	我们经常把正义与仁慈	charity	charity	爱德	tbx-conflict-low
+weixin-cn__justice	term	是关系型的	relational	Relational	关系性	tbx-conflict-low
+weixin-cn__justice	term	资源的边际效益	marginal utility	marginal utility	边际效用	tbx-conflict-low
+weixin-cn__justice	term	斯坎伦的观点为汇总	aggregation	aggregation	聚合	tbx-conflict-low
+weixin-cn__political-obligation	term	的解释并不有赖于凭空	ex nihilo	ex nihilo	从无中创生	tbx-conflict-low
+weixin-cn__political-obligation	term	因为法治是维系该政体	polity	polity	政治共同体	tbx-conflict-low
+weixin-cn__property	term	的主体性	agency	agency	能动性	tbx-conflict-low
+weixin-cn__qualia-philontier	term	仅仅是知道怎样	know-how	know-how	知道如何	tbx-conflict-low
+weixin-cn__qualia-philontier	term	她没有足够精细	fine-grained	fine-grained	细粒度	tbx-conflict-low
+weixin-cn__qualia-philontier	term	思想内容的个例化	individuation	individuation	个体化	tbx-conflict-low
+weixin-cn__qualia-philontier	term	他缺乏任何现象的意识	phenomenal consciousness	phenomenal consciousness	现象意识	tbx-conflict-low
+weixin-cn__reasons-agent	term	意味着对于每个标记性	token	token	殊例 | 令牌	tbx-conflict-low
+weixin-cn__reasons-agent	term	初定的	prima facie	prima facie	初显的 | 初步的	tbx-conflict-low
+weixin-cn__reasons-agent	term	默认原则有助于模定	craft	craft	工艺 | 手艺	tbx-conflict-low
+weixin-cn__reasons-agent	term	根据威廉斯的论说	account	Account	解释 | 说明 | 原理	tbx-conflict-low
+weixin-cn__reasons-agent	term	一区分在框定	frame	frame	框架	tbx-conflict-low
+weixin-cn__school-salamanca	person	他介入了詹姆士一世	James I	James I	詹姆斯一世	tbx-conflict-low
+weixin-cn__school-salamanca	term	者称之为所有权	dominium	dominium	支配权	tbx-conflict-low
+weixin-cn__time	term	时指的是二值原理	the Principle of Bivalence	principle of bivalence	二值原则	tbx-conflict-low
+weixin-cn__toleration	term	在某种程度内暂时妥协	modus vivendi	modus vivendi	权宜之计	tbx-conflict-low
+weixin-cn__wang-yangming	term	架构同样也关涉体	Substance	substance	实体	tbx-conflict-low
+weixin-cn__wang-yangming	term	没有人能懂它在经典	locus classicus	locus classicus	经典出处	tbx-conflict-low
+zh-sif-ufpel-17203290__mohism	term	借用游叙弗伦困境	Euthyphro dilemma	Euthyphro dilemma	欧绪弗洛两难	tbx-conflict-low
+zh-sif-ufpel-17203290__school-names	term	的所有事物	shi	shi (actuality)	实 | 时 | 位势	tbx-conflict-low
+zh-thepaper-2024__locke-personal-identity	term	些支持动物主义	animalism	Animalism	动物论	tbx-conflict-low
+zzzx__legitimacy	term	建立的主权	sovereignty by institution	sovereignty by institution	建制主权	tbx-conflict-low
+zzzx__legitimacy	term	取得的主权	sovereignty by acquisition	sovereignty by acquisition	取得主权	tbx-conflict-low
+zzzx__legitimacy	term	拉丰的民主正当性	democratic legitimacy	democratic legitimacy	民主合法性	tbx-conflict-low
+zzzx__meritocracy	term	的复票制	plural voting	plural voting	复数投票	tbx-conflict-low
+zzzx__perfectionism-moral	term	良好生活是通过幸福	well-being	well-being	福祉	tbx-conflict-low
+zzzx__public-reason	term	不明确性	indeterminacy	indeterminacy	非确定性	tbx-conflict-low
+zzzx__rawls	term	非法国家	Outlaw states	outlaw states	法外国家	tbx-conflict-low
