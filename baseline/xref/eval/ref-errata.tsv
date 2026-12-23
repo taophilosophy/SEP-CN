@@ -1,4 +1,41 @@
 item_id	slug	lang	p_id	type	defect	basis	handling	disposition	handoff	status	date
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p02	punctuation	半角逗号＋语病「或也存在」	1 节首段	改「，或还存在」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p05	typo	「反映」应为「反应」（response）	1.1 节	改「反应」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p08	wording	「称之为…具有」句式不成句	1.1 节	改写「我们称审美愉悦具有意向性内容」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p11	citation	页码区间错乱（164– 166–139）	1.2 节康德引文	核原书页码	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p14	citation	页码「2991-292」明显讹误	1.2 节	核原书页码	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p15	citation	页码与括号错（应为 [2000: 98]）	1.2 节	核原书页码	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p18	translation	surprising 宜作「令人惊讶」，非「惊喜」	1.2 节末	改「令人惊讶」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p20	wording	句子成分残缺，语义不明	1.3 节	重写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p28	wording	「有辨识力上的缺陷」语病	1.4 节	改「在辨识力上有缺陷」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p30	wording	漏「不」：应为「并不包含」	1.4 节	补「不」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p30	wording	「许给予…以许可」衍字／不成句	1.4 节	改「使那些声称正确的判断得到许可」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p40	term	law of non-contradiction 通译「矛盾律」／「不矛盾律」	2.1 节	改「矛盾律」并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p41	typo	「可是」应为「可以」	2.1 节	改「可以」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p47	typo	「个的」衍字	2.2 节	改「一个深刻事实」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p51	residue	英文「see」未译	2.3 节	改「参见」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p56	residue	「chapter XI」未译	2.4 节	改「第十一章」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p57	term	nomologically 应为「规律上／法则上」，「法理上」属法律语义	2.4 节	改「规律上」并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p57	residue	英文 nomologically 直接入句未译	2.4 节	改「在规律上」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p58	typo	「这样」应为「这种」	2.4 节	改「这种」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p63	citation	页码分隔符与区间错乱	3.1 节	核原书页码	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p65	translation	逻辑矛盾：以欲望为基础即「有利害」，此处应为「有利害的」	3.1 节	重译该句	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p71	translation	「first page, but not the next」句意丢失，译文不成句	3.2 节	重译	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p72	wording	「共享需要愉悦感的认知官能」语病	3.2 节	改写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p76	typo	「比如颜色和声音」重复	4.1 节	删重复	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p81	wording	语序错乱，应为「从单个事例展开归纳是错误的」	4.2 节	重写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p82	typo	「只包含包括」衍文	4.2 节	改「只包含两个例子」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p86	term	同篇「判决性／裁决性／裁决判断」并用（verdictive）	4.3 节 vs 4.5	统一并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p93	term	evaluative valence 宜作「评价效价」，「评估价」易误读为价格	4.3 节	改「评价效价」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p97	wording	漏「相」：应为「与崇高相排斥」	4.4 节	补「相」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p99	term	同篇《第九交响乐》与《第九交响曲》并用	4.4 节 vs 后文	统一「第九交响曲」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p99	wording	「玩游乐场」应为「去游乐园」	4.4 节	改「去游乐园」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p99	wording	漏「的」：应为「听贝多芬时的面色」	4.4 节	补「的」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p101	typo	「改」应为「该」	4.4 节末	改「该传统」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p92	wording	漏「说明」：应为「为了说明分等级方案的运作方式」	4.3 节	补「说明」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p90	wording	句子成分残缺，语义不明	4.3 节	重写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#d.p48	structure	该节标题未标为标题（以普通段落呈现），与其余节标题体例不一致	2.3 节	标为标题	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__aesthetic-judgment	aesthetic-judgment	zh-Hans	aesthetic-judgment#front.p01	typo	目录作「心灵以来」，正文作「心灵-依赖」；「以来」为讹字	front-matter 目录行	改「心灵依赖」	avoid-or-flag	073-errata	open	2026-12-23
 weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#d.p07	align	目录块被当正文，DP 自第 1 节起累计偏移（d.p37↔utility、d.p43↔diminishing marginal utility）	对齐表	已重跑；dp-1:1 90／118，残留 1 段级偏移待核	repair-then-read	083-repair	open	2026-12-23
 weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#term	term	utility／utilitarianism 通篇译「效用主义」，TBX 与通行作「功利主义」	中文原文多处	交 073 裁定，统一词条内用法	avoid-or-flag	073-errata	open	2026-12-23
 weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#d.p07	typo	音译不一：澳斯汀（Austin）应为「奥斯汀」；「拉美洲人」应为「拉美人」	中文原文	统一音译并改笔误	avoid-or-flag	073-errata	open	2026-12-23

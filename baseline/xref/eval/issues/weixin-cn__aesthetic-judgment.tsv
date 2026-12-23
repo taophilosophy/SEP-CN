@@ -1,0 +1,38 @@
+p_id	type	finding	evidence	suggestion	status
+aesthetic-judgment#d.p02	punctuation	半角逗号＋语病「或也存在」	1 节首段	改「，或还存在」	open
+aesthetic-judgment#d.p05	typo	「反映」应为「反应」（response）	1.1 节	改「反应」	open
+aesthetic-judgment#d.p08	wording	「称之为…具有」句式不成句	1.1 节	改写「我们称审美愉悦具有意向性内容」	open
+aesthetic-judgment#d.p11	citation	页码区间错乱（164– 166–139）	1.2 节康德引文	核原书页码	open
+aesthetic-judgment#d.p14	citation	页码「2991-292」明显讹误	1.2 节	核原书页码	open
+aesthetic-judgment#d.p15	citation	页码与括号错（应为 [2000: 98]）	1.2 节	核原书页码	open
+aesthetic-judgment#d.p18	translation	surprising 宜作「令人惊讶」，非「惊喜」	1.2 节末	改「令人惊讶」	open
+aesthetic-judgment#d.p20	wording	句子成分残缺，语义不明	1.3 节	重写	open
+aesthetic-judgment#d.p28	wording	「有辨识力上的缺陷」语病	1.4 节	改「在辨识力上有缺陷」	open
+aesthetic-judgment#d.p30	wording	漏「不」：应为「并不包含」	1.4 节	补「不」	open
+aesthetic-judgment#d.p30	wording	「许给予…以许可」衍字／不成句	1.4 节	改「使那些声称正确的判断得到许可」	open
+aesthetic-judgment#d.p40	term	law of non-contradiction 通译「矛盾律」／「不矛盾律」	2.1 节	改「矛盾律」并交 073	open
+aesthetic-judgment#d.p41	typo	「可是」应为「可以」	2.1 节	改「可以」	open
+aesthetic-judgment#d.p47	typo	「个的」衍字	2.2 节	改「一个深刻事实」	open
+aesthetic-judgment#d.p51	residue	英文「see」未译	2.3 节	改「参见」	open
+aesthetic-judgment#d.p56	residue	「chapter XI」未译	2.4 节	改「第十一章」	open
+aesthetic-judgment#d.p57	term	nomologically 应为「规律上／法则上」，「法理上」属法律语义	2.4 节	改「规律上」并交 073	open
+aesthetic-judgment#d.p57	residue	英文 nomologically 直接入句未译	2.4 节	改「在规律上」	open
+aesthetic-judgment#d.p58	typo	「这样」应为「这种」	2.4 节	改「这种」	open
+aesthetic-judgment#d.p63	citation	页码分隔符与区间错乱	3.1 节	核原书页码	open
+aesthetic-judgment#d.p65	translation	逻辑矛盾：以欲望为基础即「有利害」，此处应为「有利害的」	3.1 节	重译该句	open
+aesthetic-judgment#d.p71	translation	「first page, but not the next」句意丢失，译文不成句	3.2 节	重译	open
+aesthetic-judgment#d.p72	wording	「共享需要愉悦感的认知官能」语病	3.2 节	改写	open
+aesthetic-judgment#d.p76	typo	「比如颜色和声音」重复	4.1 节	删重复	open
+aesthetic-judgment#d.p81	wording	语序错乱，应为「从单个事例展开归纳是错误的」	4.2 节	重写	open
+aesthetic-judgment#d.p82	typo	「只包含包括」衍文	4.2 节	改「只包含两个例子」	open
+aesthetic-judgment#d.p86	term	同篇「判决性／裁决性／裁决判断」并用（verdictive）	4.3 节 vs 4.5	统一并交 073	open
+aesthetic-judgment#d.p93	term	evaluative valence 宜作「评价效价」，「评估价」易误读为价格	4.3 节	改「评价效价」	open
+aesthetic-judgment#d.p97	wording	漏「相」：应为「与崇高相排斥」	4.4 节	补「相」	open
+aesthetic-judgment#d.p99	term	同篇《第九交响乐》与《第九交响曲》并用	4.4 节 vs 后文	统一「第九交响曲」	open
+aesthetic-judgment#d.p99	wording	「玩游乐场」应为「去游乐园」	4.4 节	改「去游乐园」	open
+aesthetic-judgment#d.p99	wording	漏「的」：应为「听贝多芬时的面色」	4.4 节	补「的」	open
+aesthetic-judgment#d.p101	typo	「改」应为「该」	4.4 节末	改「该传统」	open
+aesthetic-judgment#d.p92	wording	漏「说明」：应为「为了说明分等级方案的运作方式」	4.3 节	补「说明」	open
+aesthetic-judgment#d.p90	wording	句子成分残缺，语义不明	4.3 节	重写	open
+aesthetic-judgment#d.p48	structure	该节标题未标为标题（以普通段落呈现），与其余节标题体例不一致	2.3 节	标为标题	open
+aesthetic-judgment#front.p01	typo	目录作「心灵以来」，正文作「心灵-依赖」；「以来」为讹字	front-matter 目录行	改「心灵依赖」	open

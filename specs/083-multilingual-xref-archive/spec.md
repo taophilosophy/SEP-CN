@@ -1,6 +1,6 @@
 # 083 — 多语种 SEP 译本对照归档任务书（2026-12-22）
 
-* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；同日晚按用户 7 条指令扩展去重／原文标准化／元数据化／三表交叉／评价书；Q8–Q13 已裁定（Q13 改为机械全量＋全篇通读）；原文标准化全量 255 条落地；22:00 再裁定 Q14–Q20：非中文全篇通读、完整性分语种分档、缺陷只登记另建 `ref-errata.tsv`、评价书严格一版到位、非中文逐段判据、§16 口径更正、评价范围更正为 257 篇；22:40 收口 liberty（90 段／27 条）；23:00 重抓重建 aesthetic-judgment（128 段，body_defect 解除）；23:40 交付 sentence-diff（164,492 句对，254／257）与 scope（501 段排除）；23:55 按用户指令把差异表按文章拆为 245 个分片（同文章多语种合一片）并删单体；rev 15）
+* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；同日晚按用户 7 条指令扩展去重／原文标准化／元数据化／三表交叉／评价书；Q8–Q13 已裁定（Q13 改为机械全量＋全篇通读）；原文标准化全量 255 条落地；22:00 再裁定 Q14–Q20：非中文全篇通读、完整性分语种分档、缺陷只登记另建 `ref-errata.tsv`、评价书严格一版到位、非中文逐段判据、§16 口径更正、评价范围更正为 257 篇；22:40 收口 liberty（90 段／27 条）；23:00 重抓重建 aesthetic-judgment（128 段，body_defect 解除）；23:40 交付 sentence-diff（164,492 句对，254／257）与 scope（501 段排除）；23:55 差异表拆 245 片；2026-12-24 01:55 审美判断修目录重复并全篇通读（105 段／37 条）；rev 16）
 * 交付物类型：研究结论＋方案＋待裁定问题（不含实施；实施须按批次另行批准）
 * 承办：主会话（ADR-0034 主代理单干；本轮未调用子代理）
 * 上位：项目宪法、`rules/08-intent-first.md`、`rules/04-translation-workflow.md`、`rules/03-terminology.md`、`rules/07-academic-norms.md`、ADR-0012、ADR-0034、ADR-0039、ADR-0042、ADR-0062、ADR-0126
@@ -244,6 +244,7 @@ baseline/xref/
 * rev 6（2026-12-23）：补证升级 `weixin-cn__justice`（范震亚单位：中国社会科学院哲学研究所）与 `weixin-cn__altruism`（王宝锋单位：中山大学哲学系博士后）为 admitted（`weixin-cn` 31 admitted／47 pending／10 rejected；全库 260 admitted／50 pending／10 rejected）；`qualia--weixin-cn__qualia-philontier`（哲学前沿philontier，林崧驰译）已确认在库；继续抓取剩余 pending：新增 freewechat 账号列表抓取（哲学前沿philontier、法哲学与政治哲学论坛、思考拉儿童哲学研究中心等）与站内/通用检索，未获新全文。
 * rev 5（2026-12-23）：补 P3 试金石验收记录 `results/p3-acceptance-2026-12-23.md`（三件试金石通过）；`sep check quotes` 豁免 `baseline/xref/`（保留外译本原文引号），`sep check --all` 恢复全绿；修正本文件与 `specs/README.md` 的 rev 标注；继续 `weixin-cn` 全文抓取。
 * rev 7–12（2026-12-23）：并入 073 子任务；段落级 0 信任对齐全量 35 条（v3–v3.3 迭代）；去重、原文标准化、元数据化、三表交叉、评价体系；过程见 `results/p6-*`、`p7-spec-revision-2026-12-23.md`、`p8-src-normalize-2026-12-23.md` 与 §11–§18。
+* rev 16（2026-12-24 01:55）：aesthetic-judgment 重建版残留的目录标题块（22 行）并入 front-matter，正文由 128 段修至 105 段（正文 86＋标题 19）；重算 `norm_sha256`、重跑对齐（85 行，其余条目不变）；全篇通读 37 条，台账第 10 条。
 * rev 15（2026-12-23 23:55）：按用户指令把 88 MB 的 `diff/sentence-diff.jsonl` 按文章拆为 `diff/items/<slug>.jsonl`（245 片，同文章多语种合一片）＋`diff/manifest.jsonl`，删除单体；`scope` 复算结果不变（501 段／1,576 句）。
 * rev 14（2026-12-23 23:40）：liberty 收口；aesthetic-judgment 重抓重建（js_content 块级重建 128 段，目录移入 front，body_defect 解除）；交付 `sentence-diff` 与 `scope`；`sep check xref` 0 违规。
 * rev 13（2026-12-23 22:10）：用户追加裁定 Q14–Q20 落文；§16 改写（非中文只排除三表交叉，句子差异照做）；§17.1 完整性改「中文阈值＋非中文分语种分档」；`read-through.jsonl` 升 `/2` 并复算（7 条齐、issue 计数与 TSV 对齐、补 moral-dilemmas）；评价范围按去重后 257 篇计。
