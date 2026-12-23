@@ -765,9 +765,9 @@ fn mask_md(md: &str) -> String {
     let mut out: Vec<char> = md.chars().collect();
     let n = out.len();
     let blank = |out: &mut Vec<char>, a: usize, b: usize| {
-        for k in a..b.min(n) {
-            if out[k] != '\n' {
-                out[k] = ' ';
+        for c in out.iter_mut().take(b.min(n)).skip(a) {
+            if *c != '\n' {
+                *c = ' ';
             }
         }
     };

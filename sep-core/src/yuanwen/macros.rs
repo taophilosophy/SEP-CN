@@ -504,7 +504,7 @@ fn collapse_once(tex: &str, macros: &MacroTable) -> String {
         items.push((templ, name.clone(), def.argc));
     }
     // 长模板先替换，避免短模板吃掉长模板的前缀。
-    items.sort_by(|a, b| b.0.len().cmp(&a.0.len()));
+    items.sort_by_key(|a| std::cmp::Reverse(a.0.len()));
     let mut out = tex.to_string();
     for (templ, name, argc) in items {
         if argc == 0 {
@@ -524,7 +524,7 @@ fn collapse_arg_template(tex: &str, templ: &str, name: &str, argc: usize) -> Str
         return tex.to_string();
     };
     re.replace_all(tex, |caps: &regex::Captures| {
-        arg_replacement(&caps, &groups, name, argc).unwrap_or_else(|| caps[0].to_string())
+        arg_replacement(caps, &groups, name, argc).unwrap_or_else(|| caps[0].to_string())
     })
     .to_string()
 }
