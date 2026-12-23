@@ -1,0 +1,25 @@
+{
+  "slug": "scientific-explanation-20th",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T05:38:14Z",
+  "version_pin": {
+    "pubinfo_date": "Dec 12, 2025",
+    "archive_edition": "Winter 2025",
+    "sha256": "e3085ec53fc866929049a41ec48a68ac7a34988304679b046fc3a552c7de86f0"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/s/scientific-explanation-20th.md"
+  ],
+  "scope_files": [
+    "en/s/scientific-explanation-20th.md"
+  ]
+}

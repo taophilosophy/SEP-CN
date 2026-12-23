@@ -1,0 +1,148 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "batch-b3",
+  "scope": {
+    "slugs": [
+      "chaos"
+    ],
+    "note": "I-c B3 批：chaos 12 条动力系统／混沌术语"
+  },
+  "terms": [
+    {
+      "key": "lyapunov exponent",
+      "target": "李雅普诺夫指数",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "刻画动力系统中相邻轨道指数分离速率的量"
+    },
+    {
+      "key": "chaotic dynamics",
+      "target": "混沌动力学",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "对初始条件高度敏感、轨道长期不可预测的动力系统行为"
+    },
+    {
+      "key": "dynamical system",
+      "target": "动力系统",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "由状态空间与演化规则构成的数学对象"
+    },
+    {
+      "key": "classical chaos",
+      "target": "经典混沌",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "经典力学框架内出现的对初始条件敏感的运动"
+    },
+    {
+      "key": "quantum chaology",
+      "target": "量子混沌学",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "研究量子系统在经典对应混沌极限下行为的领域"
+    },
+    {
+      "key": "ergodic hierarchy",
+      "target": "遍历层级",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "按混合强度递增排列的遍历性层级"
+    },
+    {
+      "key": "strong mixing",
+      "target": "强混合",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "任意两个可测集在长时间演化后趋于独立的性质"
+    },
+    {
+      "key": "faithful model",
+      "target": "忠实模型",
+      "source_ref": "学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "在相关方面与目标系统保持结构对应的模型"
+    },
+    {
+      "key": "quantum system",
+      "target": "量子系统",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "用量子态与算符描述其状态的物理系统"
+    },
+    {
+      "key": "chaotic behavior",
+      "target": "混沌行为",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "初始条件微小差异随时间指数放大的运动模式"
+    },
+    {
+      "key": "target system",
+      "target": "目标系统",
+      "source_ref": "学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "被建模或被解释的现实对象或过程"
+    },
+    {
+      "key": "global lyapunov exponent",
+      "target": "全局李雅普诺夫指数",
+      "source_ref": "学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chaos",
+      "subject_field": "科学、逻辑与数学.物理科学哲学",
+      "definition": "沿整个吸引子平均的轨道分离速率"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（12 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9275）",
+    "render_check": "up_to_date（entries=9275）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0",
+    "check_junk": "0 hits"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b3.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

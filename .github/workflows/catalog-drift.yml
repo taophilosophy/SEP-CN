@@ -1,0 +1,208 @@
+name: SEP 上游目录漂移巡检
+
+# 每日三次抓取 plato.stanford.edu/contents.html，与本地三账（baseline/catalog.json、
+# SUMMARY.md、mu-lu-s.md）四方对比，并做 B3.2 装配核验（specs/054）。
+#
+# issue 口径（2026-11-22 用户裁定）：issue 只报目录漂移——有漂移时开/更新，目录
+# 四方全等（changed=false 显式成立）时关闭打开中的同名 issue。上游正文变更队列
+# 只落运行工件，不在 issue 报告，也不作为开关 issue 的依据。
+#
+# 原则（specs/054 §3 单向波纹）：本工作流只读、只报告。
+#   不写 baseline、不改 SUMMARY/mu-lu-s、不提交任何内容文件；落地由人工或本地会话做。
+# 时间：UTC 01/09/17 点 = 北京时间 09:00 / 17:00 / 次日 01:00。
+#
+# 日志纪律：各 step 的 stdout 只打一行人话摘要；机器可读 JSON 一律落
+# $RUNNER_TEMP 文件进 artifact，不直接刷进 Actions 日志。
+# 注意：issue 组装 step 的 echo 一律不用反引号包命令——bash 双引号内反引号
+# 是命令替换，会把工具真跑一遍并把 JSON 拼进 issue 正文（2026-11-21 修复）。
+#
+# 顺序门（2026-11-22 用户裁定）：每日三班（b1/b2/b3＝UTC 01/09/17）一律先做目录
+# 差异比较（四方漂移＋装配核验），且仅当目录干净（changed=false 显式成立）才继续
+# 上游正文比较（detect_updates：new.html＋archinfo 版次核对）；目录有漂移或抓取/
+# 结论不可得时正文比较跳过（fail-closed），下轮恢复。正文比较结果只进工件。
+# 理由：目录未同步时正文比较的增删改名基线失真，结果不可采。
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 1,9,17 * * *"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: catalog-drift
+  cancel-in-progress: false
+
+jobs:
+  drift-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建 sep（巡检全 Rust 执行）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 抓取上游 contents.html（只落快照，不动 baseline）
+        id: fetch
+        run: |
+          set -o pipefail
+          ./sep-core/target/release/sep --json fetch catalog --snapshot-only > "$RUNNER_TEMP/fetch.json"
+          jq -r '"上游快照 \(.data.snapshot)：主条目 \(.data.entries)／别名行 \(.data.alias_rows)／簇母行 \(.data.cluster_mothers)"' "$RUNNER_TEMP/fetch.json"
+          SNAP=$(jq -r '.data.snapshot' "$RUNNER_TEMP/fetch.json")
+          echo "snapshot=$SNAP" >> "$GITHUB_OUTPUT"
+          cp "$RUNNER_TEMP/fetch.json" "$RUNNER_TEMP/snapshot-meta.json"
+
+      - name: 四方漂移＋装配核验（specs/054）
+        id: drift
+        if: always() && steps.fetch.outputs.snapshot != ''
+        run: |
+          set -o pipefail
+          ./sep-core/target/release/sep --quiet fetch drift --fetched "${{ steps.fetch.outputs.snapshot }}" --assembly \
+            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" || true
+          echo "changed=$(jq -r '.changed' "$RUNNER_TEMP/drift.json")" >> "$GITHUB_OUTPUT"
+          jq -r '"目录漂移：\(if .changed then "有" else "无" end)（新增 \(.catalog.added|length)／删除 \(.catalog.removed|length)／改名 \(.catalog.renamed|length)／作者 \(.catalog.authors_changed|length)／别名＋\(.catalog.alias_added|length)－\(.catalog.alias_removed|length)；SUMMARY 缺 \(.local.upstream_missing_in_summary|length) 多 \(.local.summary_only_upstream|length)；mu-lu-s 缺 \(.local.upstream_missing_in_mulu|length) 多 \(.local.mulu_only_upstream|length)；装配核验：\(if (.assembly.ok == true) then "全等" else "不等" end)）"' "$RUNNER_TEMP/drift.json"
+
+      - name: 目录网络五门（G1–G5，只读重放；不改账）
+        id: net
+        if: always() && steps.fetch.outputs.snapshot != ''
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          if ./sep-core/target/release/sep --json check catalog-network --gate > "$RUNNER_TEMP/net.json" 2>"$RUNNER_TEMP/net.err"; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          fi
+          jq -r '"目录五门：\(if .data.ok then "全绿" else "有红" end)（\(.data.gates|length) 门）"' "$RUNNER_TEMP/net.json" 2>/dev/null || echo "目录五门：输出不可解析（见工件）"
+
+      - name: 上游变更检测（new.html ＋ 版次核对；仅目录干净时执行，结果只落工件）
+        id: updates
+        if: always() && steps.drift.outputs.changed == 'false'
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          ./sep-core/target/release/sep --quiet detect-updates --archinfo --archinfo-max 40 --verify-web \
+            --out "$RUNNER_TEMP/queue.json" --md "$RUNNER_TEMP/queue.md" --quiet
+          if [ -f "$RUNNER_TEMP/queue.json" ]; then
+            jq -r '"上游正文变更检测完成（窗口 \(.window_months) 个月；结果仅落工件，不报告条数）"' "$RUNNER_TEMP/queue.json"
+          else
+            echo "上游正文变更检测中断，queue.json 未生成（见上方日志）"
+          fi
+
+      - name: 正文比较跳过标记（目录漂移未清或结论不可得）
+        id: updates-skip
+        if: always() && steps.drift.outputs.changed != 'false'
+        run: |
+          if [ "${{ steps.drift.outputs.changed }}" = "true" ]; then
+            echo "正文比较跳过：目录漂移未清，须先按巡检报告落地目录同步（specs/054 §3），下轮恢复"
+          else
+            echo "正文比较跳过：上游抓取失败或目录比较未得出结论，本轮不比较正文"
+          fi
+
+      - name: 归档报告
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: catalog-drift-report
+          path: |
+            ${{ runner.temp }}/drift.json
+            ${{ runner.temp }}/drift.md
+            ${{ runner.temp }}/queue.json
+            ${{ runner.temp }}/snapshot-meta.json
+            ${{ runner.temp }}/net.json
+          if-no-files-found: ignore
+
+      - name: 有目录漂移时创建或更新 Issue
+        if: always() && steps.drift.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游变化同步报告"
+          LABEL="sep-upstream-sync"
+          gh label create "$LABEL" --color 5319E6 \
+            --description "SEP 官方目录与本地账存在差异" --force >/dev/null 2>&1 || true
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" \
+                 --json number --jq '.[0].number' 2>/dev/null || true)
+          {
+            echo "运行：[${GITHUB_RUN_ID}](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})"
+            echo "巡检：contents.html 四方（catalog 账／SUMMARY／mu-lu-s）＋B3.2 装配核验"
+            echo "结果：目录漂移 有（详见下方巡检报告）"
+            echo
+            if [ -f "$RUNNER_TEMP/drift.md" ]; then cat "$RUNNER_TEMP/drift.md"; else echo "（无目录漂移报告）"; fi
+            echo
+            echo "---"
+            echo "**落地**：按上方处置路线在本地执行；本巡检只读不落地（specs/054 §3 单向波纹）。"
+            echo "**关闭**：下一班巡检若目录四方全等，本 issue 由工作流自动关闭。"
+          } > "$RUNNER_TEMP/issue-body.md"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body-file "$RUNNER_TEMP/issue-body.md"
+            gh issue edit "$NUM" --add-label "$LABEL"
+          else
+            gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue-body.md" --label "$LABEL"
+          fi
+
+      - name: 目录无漂移且五门全绿时关闭 Issue
+        if: always() && steps.drift.outputs.changed == 'false' && steps.net.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游变化同步报告"
+          NUMS=$(gh issue list --state open \
+                   --search "in:title \"$TITLE\"" --json number --jq '.[].number' 2>/dev/null || true)
+          if [ -z "$NUMS" ]; then
+            echo "目录四方全等：无打开中的同步 issue，无需关闭"
+          else
+            for NUM in $NUMS; do
+              gh issue close "$NUM" --reason completed \
+                --comment "本轮巡检（run ${GITHUB_RUN_ID}）目录四方全等，按 2026-11-22 裁定自动关闭。"
+              echo "目录四方全等：已关闭 issue #$NUM"
+            done
+          fi
+
+      - name: 目录无漂移但五门红时另开问题
+        if: always() && steps.drift.outputs.changed == 'false' && steps.net.outputs.ok == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游变化同步报告"
+          gh label create "sep-sync-broken" --color D93F0B \
+            --description "抓取或解析失败，脚本/护栏需人工处理" --force >/dev/null 2>&1 || true
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" \
+                 --json number --jq '.[0].number' 2>/dev/null || true)
+          MSG="目录四方无漂移，但 G1–G5 五门有红（run ${GITHUB_RUN_ID}）：账／规则／池派生链不一致，需人工定位。见运行工件 net.json。"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$MSG"
+            gh issue edit "$NUM" --add-label "sep-sync-broken" >/dev/null
+          else
+            gh issue create --title "$TITLE" --body "$MSG" --label "sep-sync-broken"
+          fi
+
+      - name: 抓取/解析失败时另开问题
+        if: failure() || steps.fetch.outputs.snapshot == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="SEP 上游变化同步报告"
+          gh label create "sep-sync-broken" --color D93F0B \
+            --description "抓取或解析失败，脚本/护栏需人工处理" --force >/dev/null 2>&1 || true
+          NUM=$(gh issue list --state open --search "in:title \"$TITLE\"" \
+                 --json number --jq '.[0].number' 2>/dev/null || true)
+          MSG="上游目录巡检在运行中失败（run ${GITHUB_RUN_ID}）。请查看 [Actions 日志](https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})。"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "$MSG"
+            gh issue edit "$NUM" --add-label "sep-sync-broken"
+          else
+            gh issue create --title "$TITLE" --body "$MSG" --label "sep-sync-broken"
+          fi

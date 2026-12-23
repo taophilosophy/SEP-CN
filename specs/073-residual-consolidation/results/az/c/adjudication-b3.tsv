@@ -1,0 +1,13 @@
+slug	key	type	freq	grade	translation	basis	exit
+chaos	lyapunov exponent	quoted	30	A_direct	李雅普诺夫指数	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos；复数变体 lyapunov exponents	registered
+chaos	chaotic dynamics	phrase	66	A_direct	混沌动力学	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	dynamical system	phrase	31	A_direct	动力系统	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos；复数变体 dynamical systems	registered
+chaos	classical chaos	phrase	32	A_direct	经典混沌	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	quantum chaology	quoted	32	A_direct	量子混沌学	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	ergodic hierarchy	phrase	16	A_direct	遍历层级	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	strong mixing	phrase	16	A_direct	强混合	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	faithful model	phrase	20	A_direct	忠实模型	学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	quantum system	phrase	55	A_direct	量子系统	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	chaotic behavior	phrase	46	A_direct	混沌行为	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	target system	phrase	34	A_direct	目标系统	学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	global lyapunov exponent	phrase	24	A_direct	全局李雅普诺夫指数	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered

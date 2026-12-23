@@ -1,0 +1,31 @@
+name: "SEP-CN CodeQL configuration"
+
+# 只分析仓库自身维护的代码，不扫原始网页与生成物。
+# 注意：script/ 是本机专用目录（不入库），CI checkout 中不存在，
+# 不能写进 paths，否则 Python autobuild 会因 os.listdir('script') 失败。
+# sep-core 为 Rust 内核（064 迁移轨）：必须列入，否则 rust 提取器
+# 扫完全仓却看不到任何 *.rs，finalize 报 "no source code seen"（2026-11-29 实测）。
+paths:
+  - .github/workflows
+  - sep-core
+  - tools
+  - specs
+
+paths-ignore:
+  # 原始 SEP 网页冻结区（ADR-0062）：含上游旧版 JS，
+  # html/lewis-metaphysics/local.js 第 6 行缺逗号（上游原样，不可改），
+  # 纳入分析会触发 "Unexpected token" 解析告警。
+  - html/**
+  # 生成物与依赖
+  - '**/node_modules/**'
+  - '**/dist/**'
+  - '**/coverage/**'
+  - '**/*.min.js'
+  # 规格目录中的运行结果与草稿
+  - specs/**/results/**
+  - .zcode/**
+  # Rust 构建产物（不入库，防御性排除）
+  - sep-core/target/**
+
+queries:
+  - uses: security-extended

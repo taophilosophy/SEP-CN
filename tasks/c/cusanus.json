@@ -1,0 +1,19 @@
+{
+  "slug": "cusanus",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:54Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 9, 2021",
+    "archive_edition": "Winter 2025",
+    "sha256": "5cda99fc9c7db223ecbb533aafdfcf7174d4ccb62ec85a3ea190c3b3d705cca0"
+  },
+  "zh_docs": [
+    "zh/c/cusanus.md"
+  ],
+  "scope_files": [
+    "en/c/cusanus.md"
+  ]
+}

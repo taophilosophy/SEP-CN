@@ -1,0 +1,139 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "U",
+ "session": "pc6-fork-uvwxyz-20261201",
+ "generated_at": "2026-12-01T12:45:18Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/U.json",
+ "entries": [
+  {
+   "slug": "umar-khayyam",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Khayyam Khayyam",
+     "ctx": "hilosophical Works and Thoughts of Umar Khayyam \n\n \nKhayyam wrote little, but his works—some fourte",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/umar-khayyam/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ion to explain the origin of essences [...] Khayyam replaces essence with existenc",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/umar-khayyam/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "y deviates from his teacher Ibn Sīnā. [...] It appears that Khayyam equates existe",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/umar-khayyam/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "understanding",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "axy058",
+     "ctx": "ience  71(4):1261–86. doi:\n10.1093/bjps/axy058. \n\n de Regt, Henk W., 2004, “Discussion",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "学术缩写或文献标识（DOI／著作编号），非正文 typo",
+     "evidence": "html/understanding/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "< https://plato.stanford.edu/archives/sum2020/entries/episteme-techne/ >. \n \n Pasnau,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/understanding/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Effect Effect",
+     "ctx": "rstanding: Extending the Epistemic\nSide-Effect Effect”,  Synthese , 197(6): 2565–2592.\n  \n\n W",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／表格／公式布局造成的相邻重复，非正文重复词",
+     "evidence": "html/understanding/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": ", New York: Cambridge University Press, pp.184–203. \n\n Baehr, Jason, 2014, “Sophia:",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺半角空格（纯排版格式层；en-errata 先例）",
+     "evidence": "html/understanding/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "universals-medieval",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2014",
+     "ctx": "=\n< https://plato.stanford.edu/archives/sum2014/entries/medieval-haecceity/ >. \n\n Graci",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/universals-medieval/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win1999",
+     "ctx": "=\n< https://plato.stanford.edu/archives/win1999/entries/olivi/ > \n \n –––, 1999b,\n“ Divi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/universals-medieval/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2015",
+     "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/medieval-terms/ > \n \n Schmidt,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/universals-medieval/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "utilitarianism-history",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  }
+ ],
+ "totals": {
+  "entries": 4,
+  "candidates": 10,
+  "true_defect": 1,
+  "false_positive": 9,
+  "pending": 0,
+  "by_kind": {
+   "doubled_word": 2,
+   "pp_no_space": 1,
+   "punct_run": 2,
+   "word_digit_eq": 5
+  }
+ }
+}

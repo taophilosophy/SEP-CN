@@ -1,0 +1,25 @@
+{
+  "slug": "intuitionism-ethics",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:57Z",
+  "version_pin": {
+    "pubinfo_date": "Jul 27, 2026",
+    "archive_edition": "Fall 2026",
+    "sha256": "f356ccd1c99a604fb4680790d9b30869aa552f57a60528379f54a24f7182e7cf"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/i/intuitionism-ethics.md"
+  ],
+  "scope_files": [
+    "en/i/intuitionism-ethics.md"
+  ]
+}

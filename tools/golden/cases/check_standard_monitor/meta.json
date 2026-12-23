@@ -1,0 +1,12 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "check_standard_monitor",
+ "sep_command": [
+  "check",
+  "standard-monitor"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "divine-freedom",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:10:00Z",
+  "version_pin": {
+    "pubinfo_date": "Apr 23, 2025",
+    "archive_edition": "Summer 2025",
+    "sha256": "3ac274cc9a96921aba6a35072b4080744215e5d446dee955bb7d29b374b39b16"
+  },
+  "zh_docs": [
+    "zh/d/divine-freedom.md"
+  ],
+  "scope_files": [
+    "en/d/divine-freedom.md"
+  ]
+}

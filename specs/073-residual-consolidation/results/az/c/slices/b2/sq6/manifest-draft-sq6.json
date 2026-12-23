@@ -1,0 +1,373 @@
+[
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "compatibilism",
+  "new_terms": [
+   "morally responsible",
+   "first-order desire",
+   "reactive attitude"
+  ],
+  "merges": [],
+  "basis": "学界通行（行动哲学／道德责任研究）；rules/03 语境分流；未标审定",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "consciousness-intentionality",
+  "new_terms": [
+   "state self-consciousness",
+   "subject self-consciousness",
+   "reductive intentionalist"
+  ],
+  "merges": [],
+  "basis": "学界通行（心灵哲学 state／subject 自我意识二分）；直译；未标审定",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "causal-models",
+  "new_terms": [
+   "causal model",
+   "markov equivalence",
+   "structural counterfactuals"
+  ],
+  "merges": [],
+  "basis": "学界通行（因果模型与结构方程文献）；仅取主名，例示变量（flame、gas knob 等）判为非术语",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "causation-law",
+  "new_terms": [
+   "proximate causation",
+   "counterfactual test",
+   "substantial factor"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（江苏法院网、中国法学网、国际经济法网侵权因果论文）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "chinese-room",
+  "new_terms": [
+   "systems reply",
+   "robot reply",
+   "virtual mind"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（中文维基百科“中文房间”、DAMO 开发者矩阵译文、墨天轮文）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cohen",
+  "new_terms": [
+   "transcendental method",
+   "pure thinking",
+   "marburg school"
+  ],
+  "merges": [],
+  "basis": "学界通行（新康德主义／马堡学派研究）；候选池多人名误标已纠偏",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "continuum-hypothesis",
+  "new_terms": [
+   "large cardinal",
+   "woodin cardinals",
+   "cardinal axioms"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（百度百科“大基数”、玻尔科学百科、《数学大辞典》第二版“武丁基数”）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "chinese-epistemology",
+  "new_terms": [
+   "correct names",
+   "human heart-mind"
+  ],
+  "merges": [],
+  "basis": "原文含“correct naming（ming）”“heart-mind”显式配对；篇名转工作行；单字音译（shi／zhi／ming）判为非术语",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "climate-science",
+  "new_terms": [
+   "climate system",
+   "internal variability",
+   "climate model"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（中国气象局科普文：内部变率／外强迫；IPCC 中文文献：气候模式）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "confirmation",
+  "new_terms": [
+   "hempelian confirmation",
+   "bayesian confirmation",
+   "auxiliary hypotheses"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（百度百科“亨贝尔悖论”、抖音百科“亨普耳悖论”）；其余学界通行",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "critical-theory",
+  "new_terms": [
+   "critical theorists",
+   "communicative turn",
+   "third generation"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（中国高校人文社科信息网、中国社会科学网、王凤才文）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cellular-automata",
+  "new_terms": [
+   "cell state",
+   "transition rule",
+   "universal computation"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（百度百科“元胞自动机法”、Wikiwand“细胞自动机”、今日头条科普文）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "culture",
+  "new_terms": [
+   "cultural group",
+   "cultural preservation",
+   "cultural defense"
+  ],
+  "merges": [],
+  "basis": "学界通行（多元文化主义政治哲学、法哲学）；未标审定",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "chinese-phil-medicine",
+  "new_terms": [
+   "nurturing life",
+   "wuxing"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（潮新闻《〈黄帝内经〉核心术语精讲》、学习时报）；原文“wuxing 五行”显式配对",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "conservatism",
+  "new_terms": [
+   "jacobinism",
+   "rational conservatism",
+   "modern conservatism"
+  ],
+  "merges": [],
+  "basis": "学界通行（政治思想史）；ancien régime 已登记，未重复入册",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "chinese-translate-interpret",
+  "new_terms": [
+   "theory laden",
+   "chinese characters",
+   "propositional truth"
+  ],
+  "merges": [],
+  "basis": "学界通行（科学哲学 theory-ladenness、汉学研究）；Analects 已有条目，未重复入册",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "computing-history",
+  "new_terms": [
+   "analytical engine",
+   "difference engine",
+   "vacuum tubes"
+  ],
+  "merges": [],
+  "basis": "学界通行（计算史：分析机、差分机）；候选池误标 person 已纠偏",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "comparative-cognition",
+  "new_terms": [
+   "comparative cognition",
+   "morgan’s canon",
+   "cognitive traits"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（百度百科“摩根法则”）；其余学界通行",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cugoano",
+  "new_terms": [
+   "atlantic slavery",
+   "ius gentium",
+   "penal slavery"
+  ],
+  "merges": [],
+  "basis": "学界通行（大西洋史、罗马法）；未标审定",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cusanus",
+  "new_terms": [
+   "learned ignorance",
+   "absolute maximum",
+   "enfolding unfolding"
+  ],
+  "merges": [],
+  "basis": "WebSearch 核证 2026-12-10（商务印书馆《论有学识的无知》译本、TJU 哲学家辞典、柯瓦雷中译）",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "consequentialism",
+  "new_terms": [
+   "classic utilitarianism",
+   "maximize utility",
+   "experience machine"
+  ],
+  "merges": [],
+  "basis": "学界通行（功利主义与后果论）；未标审定",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "consciousness-17th",
+  "new_terms": [
+   "reflective act",
+   "representational theory"
+  ],
+  "merges": [],
+  "basis": "学界通行（心灵哲学史）；conscientia 多义未决，转 findings",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cognition-animal",
+  "new_terms": [
+   "animal cognition",
+   "msr test",
+   "intentional communication"
+  ],
+  "merges": [],
+  "basis": "学界通行（比较认知／认知科学哲学）；comparative cognition 已在 comparative-cognition 件登记，未重复",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "creation-conservation",
+  "new_terms": [
+   "continuous creation theory",
+   "sole-source thesis",
+   "same-action thesis"
+  ],
+  "merges": [],
+  "basis": "学界通行（宗教哲学 continuous creation）；专名义直译，未标审定",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "computability",
+  "new_terms": [
+   "primitive recursion",
+   "incompleteness theorem",
+   "computational complexity"
+  ],
+  "merges": [],
+  "basis": "学界通行（可计算性理论、数理逻辑）；候选池误标 person 已纠偏",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cosmology-30s",
+  "new_terms": [
+   "steady state",
+   "milne’s methods",
+   "modern aristotelianism"
+  ],
+  "merges": [],
+  "basis": "学界通行（宇宙学史）；Milne 通行译“米尔恩”",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ },
+ {
+  "wave": "I-c-b2",
+  "slice": "b2/slice-6",
+  "slug": "cudworth",
+  "new_terms": [],
+  "merges": [],
+  "basis": "原文第 15 行明示 TISU／TEIM 为书名缩写；碎片不登记，仅书名转工作行",
+  "date": "2026-12-10",
+  "owner": "sq6"
+ }
+]

@@ -1,0 +1,25 @@
+{
+  "slug": "henricus-regius",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:36:45Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 3, 2026",
+    "archive_edition": "Spring 2026",
+    "sha256": "67d3749855c9210cbd86f1602d6464865379a866ba0cceeedf486b453ba7c270"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/h/henricus-regius.md"
+  ],
+  "scope_files": [
+    "en/h/henricus-regius.md"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "schema": "sep-cn-t011-qe-sample/1",
+ "frozen_at": "2026-12-01",
+ "status": "blocked_no_environment",
+ "models_planned": [
+  "CometKiwi",
+  "XCOMET"
+ ],
+ "entries": [
+  {
+   "slug": "action",
+   "words": 29318,
+   "human_score": 99.83,
+   "human_issues": 1
+  },
+  {
+   "slug": "axiom-choice",
+   "words": 9342,
+   "human_score": 100.0,
+   "human_issues": 0
+  },
+  {
+   "slug": "digital-art",
+   "words": 18965,
+   "human_score": 100.0,
+   "human_issues": 0
+  },
+  {
+   "slug": "environmental-aesthetics",
+   "words": 14986,
+   "human_score": 97.0,
+   "human_issues": 9
+  },
+  {
+   "slug": "habermas",
+   "words": 38142,
+   "human_score": 98.56,
+   "human_issues": 11
+  },
+  {
+   "slug": "imprecise-probabilities",
+   "words": 18406,
+   "human_score": 99.46,
+   "human_issues": 2
+  },
+  {
+   "slug": "japanese-aesthetics",
+   "words": 13643,
+   "human_score": 97.8,
+   "human_issues": 6
+  },
+  {
+   "slug": "kokugaku-school",
+   "words": 12453,
+   "human_score": 98.39,
+   "human_issues": 4
+  },
+  {
+   "slug": "logic-dynamic",
+   "words": 9679,
+   "human_score": 98.45,
+   "human_issues": 3
+  },
+  {
+   "slug": "logic-preference",
+   "words": 13353,
+   "human_score": 96.63,
+   "human_issues": 9
+  },
+  {
+   "slug": "newton-principia",
+   "words": 35853,
+   "human_score": 100.0,
+   "human_issues": 0
+  }
+ ],
+ "totals": {
+  "entries": 11,
+  "words": 214140,
+  "human_issues": 45
+ }
+}

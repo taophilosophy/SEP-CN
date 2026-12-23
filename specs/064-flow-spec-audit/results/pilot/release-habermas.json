@@ -1,0 +1,13 @@
+{
+ "slug": "habermas",
+ "date": "2026-11-30",
+ "boundary": "internal",
+ "kind": "release-rehearsal",
+ "signoff": {
+  "actor": "user",
+  "mandate": "2026-11-30 用户批准授权：pilot 11 件 P3 修正后重签（会话原话：继续，批准授权）",
+  "at": "2026-11-30"
+ },
+ "check_all": "24/24",
+ "conclusion": "pass_rehearsal"
+}

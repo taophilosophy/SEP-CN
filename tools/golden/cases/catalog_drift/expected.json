@@ -1,0 +1,30 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "generated_at": "2026-12-21T11:52:04Z",
+  "upstream": {
+   "items": 1877,
+   "alias_rows": 653,
+   "cluster_mothers": 187
+  },
+  "catalog": {
+   "added": [],
+   "removed": [],
+   "renamed": [],
+   "authors_changed": [],
+   "alias_added": [],
+   "alias_removed": []
+  },
+  "local": {
+   "upstream_missing_in_summary": [],
+   "summary_only_upstream": [],
+   "upstream_missing_in_mulu": [],
+   "mulu_only_upstream": []
+  },
+  "suspended": [],
+  "assembly": null,
+  "changed": false,
+  "snapshot": "20261221T091620Z-contents.html"
+ }
+}

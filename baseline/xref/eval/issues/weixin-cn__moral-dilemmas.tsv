@@ -1,0 +1,8 @@
+p_id	type	finding	evidence	suggestion	status
+moral-dilemmas#d.p01	structure	首段正文前残留「（中国人民大学2023级逻辑学硕士研究生）」译者身份括注，前置段未剥净	通读单 d.p01	待移入 front-matter	open
+moral-dilemmas#d.p05	structure	「2. 道德困境的概念」小节标题内嵌在段末（同一段前半是应用伦理学例子）	通读单 d.p05	已拆（8 处段末标题一并拆出）	closed
+moral-dilemmas#d.p08	structure	「3. 问题」标题内嵌段末	通读单 d.p08	拆为独立标题	open
+moral-dilemmas#d.p13	structure	「4. 困境和一致性」标题内嵌段末	通读单 d.p13	拆为独立标题	open
+moral-dilemmas#formal	align	道义逻辑公式段（OA／OB／~C(A&B)／□ 等）与英文表格（HTML table、markdown 行）不同构，DP 逐行错配（ratio 0.012–8.923 集中于此）	对齐表 d.p20–d.p47	已引入 role=formula（本条命中 10 行），剩余公式与正文合段者待细分	open
+moral-dilemmas#edition	meta	所据版次标 edition_unknown	catalog	待按 Q8 推断	open
+moral-dilemmas#whole	merit	术语（道义一致性 PC／道义逻辑 PD 等）保留英文缩写并首见释义，公式编号与原文一致	全文	评价「译注与学术规范」加分	closed

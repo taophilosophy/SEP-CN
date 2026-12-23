@@ -1,0 +1,38 @@
+{
+  "_note": "人工深审发现（静态规则表达不了的语义判断）。由 audit.py 合并进 findings.json，字段与规则发现同构；line 为 1 基。2026-12-21 复核：已移除随源码修复／删除而失效的 MANUAL-CI-UNPINNED-BUNX、MANUAL-FETCH-HTTP-SCHEME（Rust http.rs 已改 https-only）、MANUAL-GOLDEN-CMD-FROM-JSON（Rust 黄金回放改为进程内）。",
+  "findings": [
+    {
+      "rule_id": "MANUAL-CI-UNTRUSTED-ARGS",
+      "cwe": "CWE-78",
+      "severity": "low",
+      "file": ".github/workflows/sonar.yml",
+      "line": 44,
+      "snippet": "${{ ... format('-Dsonar.pullrequest.branch={0}', env.PR_BRANCH) ... }}",
+      "rationale": "PR 分支名经 step env 中转后传入钉版 SonarSource/sonarqube-scan-action v8.5.1 的 args；v6 起该 Action 以 JavaScript + string-argv + @actions/exec 传参，GHSA-5xq9（<6.0.0）与 GHSA-f79p（<5.3.1）均已修复，且 Git ref 规则限制分支名不含空格与元字符。保留为监控项：升级时须复核修复不回退。",
+      "disposition": "ACCEPTED_RISK",
+      "layer": "M"
+    },
+    {
+      "rule_id": "MANUAL-LOCAL-PROXY-HARDCODED",
+      "cwe": "CWE-15",
+      "severity": "info",
+      "file": "specs/058-term-full-reextraction/bin/backfill_auto.py",
+      "line": 36,
+      "snippet": "urllib.request.ProxyHandler({'http': 'http://127.0.0.1:7890', ...})",
+      "rationale": "一次性脚本硬编码本机代理；非凭证、非外部输入。代理不可用时显式失败，不静默降级。信息性。",
+      "disposition": "ACCEPTED_RISK",
+      "layer": "M"
+    },
+    {
+      "rule_id": "MANUAL-HISTORY-JWT",
+      "cwe": "CWE-798",
+      "severity": "medium",
+      "file": "specs/008-terminology-campaign/results/queries/termonline-all/belief.json",
+      "line": 1,
+      "snippet": "git 历史 3faedddf8..5f49e58c5（当前树已脱敏为 token=[REDACTED]）",
+      "rationale": "历史提交的 401 原始响应含一枚 JWT（服务端已判 token 非法无效）。当前树无该值；重写历史须协调全部克隆且项目禁 force push（066 §5.2 已裁定不重写）。作为已泄露凭证按残余风险登记：须确保该会话在服务端保持失效，后续不得复活。",
+      "disposition": "ACCEPTED_RISK",
+      "layer": "M"
+    }
+  ]
+}

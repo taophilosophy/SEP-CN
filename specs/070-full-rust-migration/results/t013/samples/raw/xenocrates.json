@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-01T09:15:48Z",
+  "reports": [
+    {
+      "slug": "xenocrates",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2021",
+          "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/xenocrates/ >. \n \n De Cesaris,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 12
+      },
+      "checked_at": "2026-12-01T09:15:48Z"
+    }
+  ]
+}

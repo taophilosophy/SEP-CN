@@ -1,0 +1,25 @@
+{
+  "slug": "doxography-ancient",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:57Z",
+  "version_pin": {
+    "pubinfo_date": "Jun 10, 2024",
+    "archive_edition": "Summer 2024",
+    "sha256": "6fde122f57edf5de80ffba36365d05fbbd9217c38f813590d14cd9f2edb9ee6b"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/doxography-ancient.md"
+  ],
+  "scope_files": [
+    "en/d/doxography-ancient.md"
+  ]
+}

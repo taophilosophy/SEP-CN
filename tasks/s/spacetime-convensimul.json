@@ -1,0 +1,27 @@
+{
+  "slug": "spacetime-convensimul",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-06T15:23:03Z",
+  "version_pin": {
+    "pubinfo_date": "Jul 21, 2018",
+    "archive_edition": "Fall 2018",
+    "sha256": "92221768570ce0fa3dac611c3ddd4927a97c3122d049dfe80dcaa2665f19cc04"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/s/spacetime-convensimul.md"
+  ],
+  "scope_files": [
+    "en/s/spacetime-convensimul.md",
+    "en/s/spacetime-convensimul.further-discussion.md",
+    "en/s/spacetime-convensimul.transport-clocks.md"
+  ]
+}

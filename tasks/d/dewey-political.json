@@ -1,0 +1,25 @@
+{
+  "slug": "dewey-political",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:47Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 9, 2023",
+    "archive_edition": "Spring 2023",
+    "sha256": "490e3f497a62353de0a52290db80d036adcc7c9911e062156a07b1dae3464115"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/dewey-political.md"
+  ],
+  "scope_files": [
+    "en/d/dewey-political.md"
+  ]
+}

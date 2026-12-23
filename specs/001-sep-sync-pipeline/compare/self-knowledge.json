@@ -1,0 +1,27 @@
+{
+ "slug": "self-knowledge",
+ "changed": true,
+ "compared_at": "2026-11-16T10:43:32Z",
+ "new_snapshot": "script\\tmp\\compare-self-knowledge.html",
+ "sections_changed": 1,
+ "changes": [
+  {
+   "type": "removed",
+   "anchor": "Bib",
+   "title": "Bibliography",
+   "excerpt": "Works Cited Andreotta, A. and Winokur B, (eds.), 2025, New Perspectives on Transparency and Self-Knowledge , New York: Routledge. Anscombe, G.E.M., 1981, &ldquo",
+   "zh_doc": "s/self-knowledge.md",
+   "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+   "zh_line": null
+  },
+  {
+   "type": "added",
+   "anchor": "Bib",
+   "title": "Bibliography",
+   "excerpt": "Works Cited Andreotta, A. and Winokur B, (eds.), 2025, New Perspectives on Transparency and Self-Knowledge , New York: Routledge. Anscombe, G.E.M., 1981, &ldquo",
+   "zh_doc": "s/self-knowledge.md",
+   "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+   "zh_line": null
+  }
+ ]
+}

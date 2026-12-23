@@ -1,0 +1,73 @@
+{
+  "audited": 1873,
+  "ran_at": "2026-11-25T04:54:38Z",
+  "clean": 1871,
+  "with_hard_issues": 2,
+  "hard_findings": 3,
+  "errors": [],
+  "mathjax_entries": 455,
+  "math_inline_entries": 863,
+  "math_asset_entries": 2,
+  "default_absent_total": 0,
+  "site_ref_segments": {
+    "support": 24832,
+    "css": 18624,
+    "js": 15520,
+    "info.html": 12423,
+    "cgi-bin": 11341,
+    "symbols": 10597,
+    "archives": 7482,
+    "contents.html": 6210,
+    "new.html": 6208,
+    "published.html": 6208,
+    "about.html": 6208,
+    "board.html": 6208,
+    "cite.html": 6208,
+    "special-characters.html": 6208,
+    "tools": 6208,
+    "contact.html": 6208,
+    "index.html": 5208,
+    "fundraising": 3104,
+    "accessibility.html": 3104,
+    "": 3104
+  },
+  "external_ref_domains": {
+    "leibniz.stanford.edu": 6850,
+    "philpapers.org": 3962,
+    "mally.stanford.edu": 3143,
+    "fonts.googleapis.com": 3104,
+    "www.inphoproject.org": 1879,
+    "arxiv.org": 399,
+    "archive.org": 280,
+    "hdl.handle.net": 232,
+    "www.iep.utm.edu": 177,
+    "web.archive.org": 173,
+    "sites.google.com": 156,
+    "ctext.org": 115,
+    "doi.org": 105,
+    "gallica.bnf.fr": 95,
+    "iep.utm.edu": 86
+  },
+  "problems": [
+    {
+      "slug": "aristotle-psychology",
+      "missing_assets": [
+        "index..html"
+      ],
+      "unregistered_orphans": [
+        "suppl1.html"
+      ],
+      "fetched_not_registered": [
+        "suppl2.html",
+        "suppl3.html",
+        "suppl4.html"
+      ]
+    },
+    {
+      "slug": "saadya",
+      "unregistered_orphans": [
+        "notes.html"
+      ]
+    }
+  ]
+}

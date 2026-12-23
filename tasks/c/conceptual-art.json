@@ -1,0 +1,25 @@
+{
+  "slug": "conceptual-art",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:08:27Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 23, 2022",
+    "archive_edition": "Fall 2022",
+    "sha256": "eae1dc63fe62b22ede2db5952f307fe59ad18eff2a1378664317ba5c50dced75"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/c/conceptual-art.md"
+  ],
+  "scope_files": [
+    "en/c/conceptual-art.md"
+  ]
+}

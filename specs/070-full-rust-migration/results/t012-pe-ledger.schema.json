@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sep-cn-t012-pe-ledger/1",
+  "title": "SEP-CN PE 工时台账",
+  "description": "译后编辑与审校工时逐段记录；编辑距离只作辅助，不作为省力结论。",
+  "type": "object",
+  "required": ["schema", "records"],
+  "properties": {
+    "schema": {"const": "sep-cn-t012-pe-ledger/1"},
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entry_slug", "direction", "phase", "error_category", "severity",
+          "segment_id", "started_at", "ended_at", "minutes", "actor", "action",
+          "evidence"
+        ],
+        "properties": {
+          "entry_slug": {"type": "string", "description": "词条 slug"},
+          "direction": {"enum": ["en→zh"], "description": "翻译方向；本项目固定 en→zh"},
+          "phase": {
+            "enum": ["tr-02", "tr-03", "tr-04", "rv-01", "rv-02", "rv-09", "q1", "q2", "q3", "q4", "q5", "q6", "sg-01", "sg-02", "sg-03"],
+            "description": "发生工时的节点"
+          },
+          "error_category": {
+            "enum": ["terminology", "accuracy", "linguistic", "style", "locale", "audience", "design"],
+            "description": "错误类型×方向中的错误类型，取评分卡七类"
+          },
+          "severity": {"enum": ["Critical", "Major", "Minor"]},
+          "segment_id": {"type": "string", "description": "段号或 H2 抽样段标识"},
+          "started_at": {"type": "string", "format": "date-time"},
+          "ended_at": {"type": "string", "format": "date-time"},
+          "minutes": {"type": "number", "minimum": 0, "description": "实际分钟数；由起止时间计算或手工计时"},
+          "actor": {"type": "string", "description": "计时对象（会话名／人名）"},
+          "action": {
+            "enum": ["translate", "post-edit", "review", "rework"],
+            "description": "动作类型：初译／译后编辑／审校／返工"
+          },
+          "evidence": {"type": "string", "description": "任务 evidence、journal 或计时表路径"},
+          "note": {"type": "string", "description": "可选说明；不得用编辑距离替代工时"}
+        }
+      }
+    }
+  }
+}

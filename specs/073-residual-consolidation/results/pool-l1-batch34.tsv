@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+antagonisms	ism	12	7	1	B_check	term_shape	A_direct	对抗
+experientialism	ism	12	3	1	B_check	term_shape	A_direct	体验主义
+factualism	ism	12	3	1	B_check	term_shape	A_direct	事实主义
+favoritism	ism	12	11	1	B_check	term_shape	A_direct	偏私主义
+inclusivism	ism	12	5	1	B_check	term_shape	A_direct	包容主义
+inflationism	ism	12	3	1	B_check	term_shape	A_direct	膨胀主义
+materialisms	ism	12	7	1	B_check	term_shape	R_registered	
+micropsychism	ism	12	1	1	B_check	term_shape	A_direct	微观心灵论
+sensualism	ism	12	7	1	B_check	term_shape	A_direct	感觉主义
+Augustinianism	ism	11	9	1	B_check	term_shape	A_direct	奥古斯丁主义
+Heracliteanism	ism	11	1	1	B_check	term_shape	A_direct	赫拉克利特主义
+Interpretationism	ism	11	4	1	B_check	term_shape	A_direct	解释主义
+Jacobinism	ism	11	3	1	B_check	term_shape	R_registered	
+Non-Evidentialism	ism	11	1	1	B_check	term_shape	A_direct	非证据主义
+Sententialism	ism	11	4	1	B_check	term_shape	A_direct	语句主义
+abolitionism	ism	11	8	1	B_check	term_shape	A_direct	废除主义
+anti-natalism	ism	11	4	1	B_check	term_shape	A_direct	反出生主义
+libertinism	ism	11	7	1	B_check	term_shape	A_direct	放荡主义
+neo-Russellianism	ism	11	2	1	B_check	term_shape	A_direct	新罗素主义
+panqualityism	ism	11	4	1	B_check	term_shape	A_direct	泛质主义
+progressivism	ism	11	9	1	B_check	term_shape	A_direct	进步主义
+provincialism	ism	11	7	1	B_check	term_shape	A_direct	地方主义
+annihilationism	ism	10	5	1	B_check	term_shape	A_direct	灵魂毁灭论
+anti-skepticism	ism	10	6	1	B_check	term_shape	A_direct	反怀疑论
+escapism	ism	10	8	1	B_check	term_shape	A_direct	逃避主义
+factionalism	ism	10	7	1	B_check	term_shape	A_direct	派系主义
+preferentialism	ism	10	2	1	B_check	term_shape	A_direct	偏好主义
+Neo-Aristotelianism	ism	9	4	1	B_check	term_shape	A_direct	新亚里士多德主义
+Pan-Africanism	ism	9	2	1	B_check	term_shape	A_direct	泛非主义
+Racialism	ism	9	3	1	B_check	term_shape	A_direct	种族论
+Simulationism	ism	9	3	1	B_check	term_shape	A_direct	模拟主义
+amoralism	ism	9	5	1	B_check	term_shape	A_direct	非道德主义
+anti-Aristotelianism	ism	9	4	1	B_check	term_shape	A_direct	反亚里士多德主义
+anti-Communism	ism	9	4	1	B_check	term_shape	A_direct	反共主义
+anti-paternalism	ism	9	5	1	B_check	term_shape	A_direct	反家长主义
+anti-racism	ism	9	8	1	B_check	term_shape	A_direct	反种族主义
+autoparallelism	ism	9	1	1	B_check	term_shape	A_direct	自平行主义
+brutalism	ism	9	4	1	B_check	term_shape	A_direct	粗野主义
+expansionism	ism	9	7	1	B_check	term_shape	A_direct	扩张主义
+finalism	ism	9	3	1	B_check	term_shape	A_direct	终因论
+humanitarianism	ism	9	6	1	B_check	term_shape	A_direct	人道主义
+lesbianism	ism	9	5	1	B_check	term_shape	A_direct	女同性恋主义
+monarchism	ism	9	3	1	B_check	term_shape	A_direct	君主主义
+moral-sentimentalism	ism	9	4	1	B_check	term_shape	R_registered	
+mutualisms	ism	9	1	1	B_check	term_shape	R_registered	
+narrativism	ism	9	3	1	B_check	term_shape	A_direct	叙事主义
+nominalisms	ism	9	4	1	B_check	term_shape	R_registered	
+nonfactualism	ism	9	2	1	B_check	term_shape	A_direct	非事实主义
+panexperientialism	ism	9	5	1	B_check	term_shape	A_direct	泛经验主义
+pluralisms	ism	9	7	1	B_check	term_shape	R_registered	
+post-modernism	ism	9	6	1	B_check	term_shape	R_registered	
+self-knowledge-externalism	ism	9	5	1	B_check	term_shape	A_direct	自我知识外在主义
+structuralisms	ism	9	3	1	B_check	term_shape	R_registered	
+tribalism	ism	9	5	1	B_check	term_shape	A_direct	部落主义
+Conceptual Matters	topic	8	7	2	B_check	term_shape	C_deferred	
+Hellenism	ism	8	7	1	B_check	term_shape	A_direct	希腊主义
+Malapropisms	ism	8	2	1	B_check	term_shape	R_registered	
+Mendelism	ism	8	3	1	B_check	term_shape	A_direct	孟德尔主义
+Quakerism	ism	8	6	1	B_check	term_shape	A_direct	贵格会
+Transmissivism	ism	8	1	1	B_check	term_shape	A_direct	传递主义
+agentialism	ism	8	1	1	B_check	term_shape	A_direct	能动主义
+anti-naturalism	ism	8	8	1	B_check	term_shape	A_direct	反自然主义
+decisionism	ism	8	6	1	B_check	term_shape	A_direct	决断主义
+distinctivism	ism	8	1	1	B_check	term_shape	A_direct	区分主义
+embolism	ism	8	2	1	B_check	term_shape	C_deferred	
+epistemicism	ism	8	3	1	B_check	term_shape	A_direct	知识论主义
+kant-transcendental-idealism	ism	8	5	1	B_check	term_shape	A_direct	康德先验唯心主义
+neo-Thomism	ism	8	5	1	B_check	term_shape	A_direct	新托马斯主义
+principlism	ism	8	3	1	B_check	term_shape	A_direct	原则主义
+realism-antirealism	ism	8	5	1	B_check	term_shape	A_direct	实在论与反实在论
+skepticisms	ism	8	5	1	B_check	term_shape	R_registered	
+specificationism	ism	8	3	1	B_check	term_shape	A_direct	具体化主义
+subordinationism	ism	8	3	1	B_check	term_shape	A_direct	从属论
+Anglicanism	ism	7	6	1	B_check	term_shape	A_direct	圣公会
+Arianism	ism	7	4	1	B_check	term_shape	A_direct	阿里乌主义
+Final remarks	topic	7	7	2	B_check	term_shape	C_deferred	
+K-Reliabilism	ism	7	1	1	B_check	term_shape	A_direct	K-可靠主义
+Nondualism	ism	7	4	1	B_check	term_shape	A_direct	非二元论
+Puritanism	ism	7	6	1	B_check	term_shape	A_direct	清教主义
+Supererogationism	ism	7	2	1	B_check	term_shape	A_direct	超义务主义
+Unificationism	ism	7	3	1	B_check	term_shape	A_direct	统一主义
+anti-descriptivism	ism	7	2	1	B_check	term_shape	A_direct	反描述主义
+antipsychologism	ism	7	1	1	B_check	term_shape	A_direct	反心理主义
+binarism	ism	7	5	1	B_check	term_shape	A_direct	二元主义
+continuism	ism	7	2	1	B_check	term_shape	A_direct	连续主义
+likelihoodism	ism	7	4	1	B_check	term_shape	A_direct	似然主义
+monadism	ism	7	3	1	B_check	term_shape	A_direct	单子论
+neo-liberalism	ism	7	4	1	B_check	term_shape	R_registered	
+non-conformism	ism	7	2	1	B_check	term_shape	A_direct	非国教主义
+optimalism	ism	7	1	1	B_check	term_shape	A_direct	最优主义
+panentheisms	ism	7	1	1	B_check	term_shape	R_registered	
+rule-utilitarianism	ism	7	7	1	B_check	term_shape	R_registered	
+symbolisms	ism	7	4	1	B_check	term_shape	R_registered	
+syntacticism	ism	7	4	1	B_check	term_shape	A_direct	句法主义
+uniessentialism	ism	7	1	1	B_check	term_shape	A_direct	单一本质主义
+veganism	ism	7	2	1	B_check	term_shape	A_direct	纯素主义
+wontianism	ism	7	1	1	B_check	term_shape	C_deferred	
+Critical Reactions	topic	6	6	2	B_check	term_shape	C_deferred	
+Descartes’ Law Thesis	topic	6	5	3	B_check	term_shape	A_direct	笛卡尔定律论题
+General Assessment	topic	6	6	2	B_check	term_shape	C_deferred	

@@ -1,0 +1,53 @@
+{
+ "exit_code": 1,
+ "stderr_text": "",
+ "stdout_json": {
+  "fails": 3,
+  "files": 5,
+  "issues": [
+   {
+    "code": "C8",
+    "line": 103,
+    "message": "公式内英文连接语：\\text{ if and only if }",
+    "path": "en/a/abstract-objects.md"
+   },
+   {
+    "code": "C8",
+    "line": 447,
+    "message": "公式内英文连接语：\\text{ if and only if }",
+    "path": "en/a/arrows-theorem.md"
+   },
+   {
+    "code": "C10",
+    "line": 169,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/artificial-intelligence.md"
+   },
+   {
+    "code": "C10",
+    "line": 23,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C10",
+    "line": 23,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/artificial-intelligence.watson.md"
+   },
+   {
+    "code": "C10",
+    "line": 170,
+    "message": "孤立希腊字母公式（ADR-0049：应转文字）",
+    "path": "en/a/axiom-choice.md"
+   },
+   {
+    "code": "C8",
+    "line": 264,
+    "message": "公式内英文连接语：\\mbox{ and }",
+    "path": "en/a/axiom-choice.md"
+   }
+  ],
+  "total": 7
+ }
+}

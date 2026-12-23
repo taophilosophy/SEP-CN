@@ -1,0 +1,25 @@
+{
+  "slug": "anscombe",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:51Z",
+  "version_pin": {
+    "pubinfo_date": "May 30, 2022",
+    "archive_edition": "Spring 2026",
+    "sha256": "49e68ba6323d032ddef8840b3dd6c220cea8fdc8ce36d2ca89c2c184fdf0c7a1"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:39Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/a/anscombe.md"
+  ],
+  "scope_files": [
+    "en/a/anscombe.md"
+  ]
+}

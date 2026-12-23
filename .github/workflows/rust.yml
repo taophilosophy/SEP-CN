@@ -1,0 +1,208 @@
+name: Rust 内核（sep-core）
+
+# 064 R2 T042：两平台构建与测试；ubuntu 另跑 cargo-deny。迁移未完成前不接主门禁矩阵。
+permissions:
+  contents: read
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 禁止二进制与构建产物入库
+        shell: bash
+        run: |
+          bad=$(git ls-files 'sep-core/target/*' '*.exe' '*.pdb' '*.dll' '*.rlib' '*.rmeta' '*.dSYM/*')
+          if [ -n "$bad" ]; then
+            echo "以下二进制/构建产物已入库（应清理并补 .gitignore）："
+            echo "$bad"
+            exit 1
+          fi
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy
+
+      - name: 读取 Rust 版本
+        id: rustver
+        shell: bash
+        run: echo "version=$(rustc -V | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+
+      # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
+      # T066：键含 OS＋rustc 版本＋Cargo.lock＋profile（release）。
+      - name: 缓存 cargo registry 与必要 target 子目录
+        id: cargo-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            ~/.cargo/git/db
+            sep-core/target/debug/.fingerprint
+            sep-core/target/debug/build
+            sep-core/target/release/.fingerprint
+            sep-core/target/release/build
+          key: ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-${{ hashFiles('Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-release-${{ steps.rustver.outputs.version }}-
+
+      - name: 缓存摘要
+        shell: bash
+        run: |
+          {
+            echo "### Cargo cache"
+            echo "- cache-hit: ${{ steps.cargo-cache.outputs.cache-hit }}"
+            echo "- rustc: $(rustc -V)"
+            echo "- lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
+            echo "- target: $(du -sh sep-core/target | cut -f1)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 格式检查
+        working-directory: sep-core
+        run: cargo fmt --all -- --check
+
+      - name: 构建（release）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 测试
+        working-directory: sep-core
+        run: cargo test --locked
+
+      # 1.1 目录链：五门冒烟（ADR-0107 先补后删；与 Python 版五门对账后的 CI 实跑面）
+      - name: 目录五门（1.1）
+        working-directory: sep-core
+        run: cargo run --release --locked -- --root .. check catalog-network --gate
+
+      - name: Clippy（含禁 unsafe）
+        working-directory: sep-core
+        run: cargo clippy --all-targets --locked -- -D warnings -D unsafe_code
+
+      - name: Rustdoc（严格）
+        working-directory: sep-core
+        env:
+          RUSTDOCFLAGS: -D warnings
+        run: cargo doc --no-deps
+
+      - name: 归档二进制
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: sep-${{ matrix.os }}-${{ github.run_id }}
+          path: |
+            sep-core/target/release/sep
+            sep-core/target/release/sep.exe
+          if-no-files-found: ignore
+          retention-days: 14
+
+  deny:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      # T069 R7.3：不再用 cargo-deny-action 封装，install-action 仅作二进制安装器，
+      # 判据由 `cargo deny check` 直跑（版本与本地一致）。
+      - name: 安装 cargo-deny
+        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02  # v2.91.1
+        with:
+          tool: cargo-deny@0.22.2
+
+      - name: cargo deny（直跑）
+        working-directory: sep-core
+        run: cargo deny --config ../deny.toml check
+
+  # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 60%（specs/080 终级目标；
+  # 2026-12-16 由 56% 连续两次 CI 绿后上调）。
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable（含 llvm-tools）
+        uses: dtolnay/rust-toolchain@e3de266d830a87de7ef0d2a8fd0427848d6e58f1  # stable
+        with:
+          toolchain: stable
+          components: llvm-tools-preview
+
+      - name: 安装 cargo-llvm-cov
+        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02  # v2.91.1
+        with:
+          tool: cargo-llvm-cov
+
+      - name: 覆盖率（生成 lcov）
+        working-directory: sep-core
+        run: cargo llvm-cov --locked --lcov --output-path ../coverage.lcov
+
+      - name: 覆盖率（行覆盖门 60%，打印汇总）
+        working-directory: sep-core
+        run: cargo llvm-cov report --summary-only --fail-under-lines 60
+
+      - name: 上传覆盖率报告
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7
+        with:
+          name: coverage-lcov
+          path: coverage.lcov
+          retention-days: 14
+
+  # 069 T047（073-B3）：登记表 TBX 作业。TBX 未入库时整组显式 skip 并打印原因。
+  termbase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建（release）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: TBX 是否入库
+        id: tbx
+        run: |
+          if [ -f baseline/termbase/terms.tbx ] && [ -f baseline/termbase/persons.tbx ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "显式 skip：baseline/termbase/terms.tbx 或 persons.tbx 未入库（069 T047）"
+          fi
+
+      - name: TBX 结构与幂等
+        if: steps.tbx.outputs.present == 'true'
+        run: |
+          ./sep-core/target/release/sep termbase check --kind terms --idempotent
+          ./sep-core/target/release/sep termbase check --kind persons --idempotent
+
+      - name: 两 MD parity
+        if: steps.tbx.outputs.present == 'true'
+        run: |
+          ./sep-core/target/release/sep termbase check-md --kind terms
+          ./sep-core/target/release/sep termbase check-md --kind persons
+
+      # G10／G11／G13：目录四方、logic-classical、补丁池＋勘误账（069 §7.4）
+      - name: 三件试金石直接比对
+        if: steps.tbx.outputs.present == 'true'
+        run: |
+          ./sep-core/target/release/sep check catalog-network --gate
+          ./sep-core/target/release/sep check fidelity --slug logic-classical --gate
+          ./sep-core/target/release/sep check en-patches --strict

@@ -1,0 +1,25 @@
+{
+  "slug": "abner-burgos",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:31Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 28, 2025",
+    "archive_edition": "Spring 2025",
+    "sha256": "aa394a71d2e24f021ebc60a258b8962dcfa89e5903c60388a0bb8b0973d1ff78"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:39Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/a/abner-burgos.md"
+  ],
+  "scope_files": [
+    "en/a/abner-burgos.md"
+  ]
+}

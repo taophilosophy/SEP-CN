@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b18",
+  "scope": {
+    "slugs": [
+      "consciousness-temporal"
+    ],
+    "note": "I-c B18 批：时间意识 10 条"
+  },
+  "terms": [
+    {
+      "key": "temporal experience",
+      "target": "时间经验",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "对时间性特征（延续、变化、先后）的经验"
+    },
+    {
+      "key": "cinematic model",
+      "target": "电影模型",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal；候选池误标 person，按模型名登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "以逐帧影像类比时间经验的模型"
+    },
+    {
+      "key": "extensional model",
+      "target": "延展模型",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal；候选池误标 person，按模型名登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为时间经验本身在时间上延展的模型"
+    },
+    {
+      "key": "temporal passage",
+      "target": "时间流逝",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "时间由过去向未来流动的现象"
+    },
+    {
+      "key": "immediate experience",
+      "target": "直接经验",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "未经中介、直接呈现的经验"
+    },
+    {
+      "key": "temporal properties",
+      "target": "时间性质",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "事物所具有的延续、先后等时间特征"
+    },
+    {
+      "key": "phenomenal duration",
+      "target": "现象持续时间",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "经验中呈现的持续时间"
+    },
+    {
+      "key": "retentional model",
+      "target": "滞留模型",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal；retention 依胡塞尔中译“滞留”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "以滞留与期待说明时间经验的模型"
+    },
+    {
+      "key": "temporal extension",
+      "target": "时间延展",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "经验或对象在时间上的延展"
+    },
+    {
+      "key": "phenomenal unity",
+      "target": "现象统一性",
+      "source_ref": "学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "consciousness-temporal",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "意识经验在现象上的统一性"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9414）",
+    "render_check": "up_to_date（entries=9414）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b18.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

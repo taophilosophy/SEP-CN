@@ -1,0 +1,290 @@
+序号	中文形	形态	键集合	键详情（键|原文|译法|表行）	结论	理由	动作
+1	Wilkinson	主形	Wilkinson, Martin；Wilkinson, Stephen；Wilkinson, T.M.	Wilkinson, Martin|—|Wilkinson（无通行汉名，保留英文原名）|人名L4862；Wilkinson, Stephen|—|Wilkinson（无通行汉名，保留英文原名）|人名L4863；Wilkinson, T.M.|—|Wilkinson（无通行汉名，保留英文原名）|人名L4864	误报	非术语形／英文原名保留，不属译法变体撞形	无（只报告）
+2	《中论》	主形	Mūlamadhyamakakārikā；Zhonglun	Mūlamadhyamakakārikā|—|《中论》|术语L5771；Zhonglun|中論|《中论》（徐干）|术语L10147	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；《中论》（龙树）与徐干《中论》同名异书	无（只报告）
+3	《光学》	主形	Book of Optics；La Dioptrique	Book of Optics|—|《光学》（伊本·海赛姆）|术语L1025；La Dioptrique|—|《光学》（笛卡尔）|术语L4859	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；伊本·海赛姆《光学》与笛卡尔《屈光学》同名异书	无（只报告）
+4	《宗义摩尼鬘》	主形	Nyāyasiddhāntamañjarī；Siddhānta-muktāvalī	Nyāyasiddhāntamañjarī|न्यायसिद्धान्तमञ्जरी|《宗义摩尼鬘》|术语L6195；Siddhānta-muktāvalī|सिद्धान्तमुक्तावली|《宗义摩尼鬘》|术语L8320	改定候选	同概念而主形不一致，改定候选；交译法变更流程，本任务不写库；两名指不同梵典（Nyāyasiddhāntamañjarī／Siddhānta-muktavālī），疑一方标题误置，改定候选	交译法变更流程（不写库）
+5	《数学原理》	主形	Principia Mathematica；Principles of Mathematics	Principia Mathematica|—|《数学原理》（罗素、怀特海著）|术语L7073；Principles of Mathematics|—|《数学原理》（罗素 1903 单卷；与 Principia Mathematica《数学原理》（怀特海、罗素合著）分立）|术语L7092	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Principia Mathematica 与 Principles of Mathematics 同名异书	无（只报告）
+6	《易经》	主形＋亦作	Book of Changes；Yijing / I Ching	Book of Changes|—|《易经》|术语L1022；Yijing / I Ching|易經|《周易》（亦作“《易经》”）|术语L10111	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+7	《论第一哲学》	主形	De prima philosophia / On First Philosophy；On First Philosophy (al-Kindi)	De prima philosophia / On First Philosophy|—|《论第一哲学》（“第一哲学”通名，非专书）|术语L2176；On First Philosophy (al-Kindi)|—|《论第一哲学》（肯迪著作）|术语L6300	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；“第一哲学”通名与肯迪专书同名	无（只报告）
+8	一阶欲望	主形	first-order desire；first-order desires	first-order desires|first-order desires|一阶欲望|术语L3525；first-order desire|first-order desire|一阶欲望|术语L3534	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+9	万民法	主形	ius gentium；law of nations	ius gentium|ius gentium|万民法|术语L4599；law of nations|—|万民法|术语L4906	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+10	三段论	主形	qiyāsāt；syllogism	qiyāsāt|قیاسات|三段论（syllogisms 复数；与 qiyās 类比推理行按语境区分）|术语L7405；syllogism|—|三段论|术语L8890	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+11	专家知识	主形＋亦作	expert knowledge；expertise	expert knowledge|—|专家知识|术语L3109；expertise|—|专长（亦作“专家知识”）|术语L3110	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义：expert knowledge（命题性／陈述性专家知识）与 expertise（含技能、判断与社会角色的专长；其别名“专家知识”与前者同形）为相关但不同的概念，按条目语境区分，不合并（2026-12-20 复核，据 Hetmański 2018／2020、Fileva 2022 及中文科技哲学用法）	无（只报告）
+12	世界	主形	loka；world (modal logic)	world (modal logic)|—|世界|术语L115；loka|लोक|世界|术语L5126	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+13	严格条件句	主形	strict conditional；strict conditionals	strict conditionals|—|严格条件句|术语L8696；strict conditional|strict conditional|严格条件句|术语L9003	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+14	主动理智	主形＋亦作	active intellect；agent intellect	active intellect|—|主动理智|术语L226；agent intellect|—|能动理智|术语L335	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+15	义	主形	artha；yi	artha|अर्थ|义|术语L626；yi|义|义（appropriateness 义；宜）|术语L10108	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+16	义务	主形	obligation；taklīf	obligation|—|义务|术语L6252；taklīf|تکلیف|义务（taklīf 诫命义）|术语L9051	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+17	事件	主形	Ereignis；event	Ereignis|Ereignis|事件（伽达默尔语境；“居有事件”）|术语L2910；event|—|事件|术语L3003	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+18	事情本身	主形	Sache selbst；nafs al-ʾamr	nafs al-ʾamr|نفس الأمر|事情本身（字面义；技术义指事物自在之所是；与 die Sache selbst 行同形异源，勿混）|术语L5895；Sache selbst|Sache selbst|事情本身（die Sache selbst；亦作“事情自身”）|术语L7934	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+19	五行	主形	five agents；wuxing；wuxing / wu xing	five agents|five agents|五行|术语L3543；wuxing / wu xing|五行|五行（five phases 五行；不取“五元素”）|术语L10056；wuxing|wuxing|五行|术语L10061	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+20	仁爱	主形	Wohlwollen；benevolence；caritas	benevolence|—|仁爱（爱德华兹：对存在之善意爱；与“悦慕”对举）|术语L922；caritas|caritas|仁爱（亦作“博爱”）|术语L1143；Wohlwollen|—|仁爱|术语L10017	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+21	以太	主形	ether；fifth element / aether	ether|—|以太|术语L2963；fifth element / aether|αἰθήρ|第五元素／以太（首现括注）|术语L3322	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+22	伴随项	主形	concomitant；lawāzim	concomitant|—|伴随项|术语L1575；lawāzim|لوازم|伴随项（必然非本质谓项）|术语L4910	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+23	体	主形	Aspect；ti	Aspect|—|体（体貌）|术语L652；ti|ti|体|术语L9579	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（语言学 Aspect 体貌／中国哲学 ti 体），按条目语境区分，不合并	无（只报告）
+24	体验	主形	Erlebnis；Experience；lived experience	Erlebnis|Erlebnis|体验（狄尔泰/伽达默尔语境；亦作“亲历体验”）|术语L2917；Experience|—|经验；体验|术语L3094；lived experience|Erlebnis|体验（亦作“生命体验”）|术语L5046	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+25	保留原文	主形	apretado；nepantla；relajiento；relajo；tarka；zozobra	apretado|—|保留原文（复数 apretados）|术语L584；nepantla|—|保留原文（纳瓦特尔语“之间”）|术语L6010；relajiento|—|保留原文（复数 relajientos）|术语L7676；relajo|—|保留原文（严肃性之悬置）|术语L7677；tarka|तर्क|保留原文（直观辨相）|术语L9068；zozobra|—|保留原文（忧悬）|术语L10166	误报	非术语形／英文原名保留，不属译法变体撞形	无（只报告）
+26	倾向属性	主形	dispositional property；saṃskāra	dispositional property|—|倾向属性|术语L2482；saṃskāra|संस्कार|倾向属性|术语L7986	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+27	偶性	主形	accidents；aʿrāḍ	accidents|—|偶性|术语L198；aʿrāḍ|اعراض|偶性（亚里士多德-阿维森纳 accident）|术语L773	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+28	全知	主形	kevala；omniscience	kevala|केवल|全知（kevala）|术语L4755；omniscience|—|全知（神学）|术语L6294	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+29	公理	主形	al-uṣūl al-mutaʿārafa；axiom	al-uṣūl al-mutaʿārafa|—|共同概念／公理（common notions/axioms；欧几里得传统对译）|术语L373；axiom|—|公理|术语L756	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+30	六艺	主形	Liu yi / Liu jing；Six Arts	Liu yi / Liu jing|六藝/六經|六艺/六经|术语L5043；Six Arts|六藝|六艺|术语L8387	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+31	共同原因	主形	common cause；common causes	common causes|—|共同原因|术语L1448；common cause|common cause|共同原因|术语L2012	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+32	共同感	主形	sensus communis；ḥiss mushtarak	ḥiss mushtarak|الحس المشترك|共同感（阿维森纳内感官；与 Sensus Communis 行同译异源）|术语L3924；sensus communis|Sensus Communis|共同感（亦作“通感”）|术语L8222	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+33	共同概念	主形	al-uṣūl al-mutaʿārafa；common notions	al-uṣūl al-mutaʿārafa|—|共同概念／公理（common notions/axioms；欧几里得传统对译）|术语L373；common notions|—|共同概念|术语L1455	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+34	共相	主形	general characteristic；universal / universals	general characteristic|—|共相|术语L3593；universal / universals|—|共相（中世纪-黑格尔传统）|术语L9663	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+35	养生	主形	nurturing life；yang sheng	nurturing life|nurturing life|养生|术语L6217；yang sheng|養生|养生|术语L10099	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+36	兼爱	主形	impartial care；jian ai	impartial care|—|兼爱|术语L4174；jian ai|jian ai|兼爱|术语L4697	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+37	内感觉	主形	inner sensation；inner sense	inner sensation|—|内感觉|术语L4366；inner sense|inner sense|内感觉|术语L4584	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（早期近代 inner sensation 意识义／当代 inner sense 内省义），按条目语境区分，不合并	无（只报告）
+38	内涵	主形	Gehalt；connotation；intension	connotation|—|内涵|术语L1626；Gehalt|Gehalt|内涵|术语L3575；intension|—|内涵|术语L4424	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+39	再体验	主形	nacherleben；re-experiencing	nacherleben|nacherleben|再体验（nacherleben；狄尔泰）|术语L5894；re-experiencing|—|再体验|术语L7550	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+40	冲力	主形	impetus；vega	impetus|—|冲力|术语L4187；vega|वेग|冲力|术语L9800	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+41	准确性	主形	PAPA (privacy, accuracy, property, accessibility)；accuracy/adroitness/aptness	accuracy/adroitness/aptness|—|准确性／灵巧性／恰当性|术语L205；PAPA (privacy, accuracy, property, accessibility)|—|隐私、准确性、财产、可及性|术语L6484	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+42	出离	主形	ex-stasis；renunciation	ex-stasis|—|出离（ex-stasis）|术语L3039；renunciation|—|出离（印度宗教）|术语L7726	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+43	判定问题	主形	decision problem；entscheidungsproblem	decision problem|—|判定问题|术语L2207；entscheidungsproblem|entscheidungsproblem|判定问题|术语L3197	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+44	利他的	主形	altruistic；tuistic / non-tuistic	altruistic|—|利他的|术语L412；tuistic / non-tuistic|tuism|利他的／非利他的|术语L9515	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+45	动力因	主形	efficient cause；efficient/final cause	efficient cause|—|动力因（亚氏四因之一；亦作“致动因”）|术语L2685；efficient/final cause|—|动力因／目的因|术语L2686	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+46	动物精气	主形	animal spirits；spiritus naturalis / vitalis / animalis	animal spirits|—|动物精气|术语L485；spiritus naturalis / vitalis / animalis|—|自然精气／活力精气／动物精气|术语L8592	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+47	卓越	主形＋亦作	aretê；excellency	aretê|ἀρετή|德性（亦作“卓越”）|术语L601；excellency|—|卓越（性）|术语L3043	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+48	占卜	主形	divination；necromancy / geomancy / divination	divination|—|占卜|术语L2506；necromancy / geomancy / divination|—|死灵术／地占术／占卜|术语L5975	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+49	卡尔·门格尔	主形	Menger, Carl；Menger, Karl	Menger, Carl|—|卡尔·门格尔|人名L3101；Menger, Karl|—|卡尔·门格尔|人名L3102	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Carl Menger 与 Karl Menger 同名异人	无（只报告）
+50	历史主义	主形	historicism；historism	historicism|—|历史主义|术语L3934；historism|—|历史主义|术语L3941	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+51	历史化	主形	Vergeschichtlichung；historicization	historicization|Vergeschichtlichung|历史化|术语L3936；Vergeschichtlichung|Vergeschichtlichung|历史化|术语L9811	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+52	历史性	主形	Geschichtlichkeit；historicity	Geschichtlichkeit|Geschichtlichkeit|历史性|术语L3662；historicity|Geschichtlichkeit|历史性|术语L3935	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+53	原始递归	主形	primitive recursion；primitive recursive	primitive recursive|—|原始递归|术语L7067；primitive recursion|primitive recursion|原始递归|术语L7368	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+54	原子	主形＋亦作	atom；atom (of a Boolean algebra)；urelemente	atom|—|原子|术语L691；atom (of a Boolean algebra)|—|原子（布尔代数的原子）|术语L692；urelemente|—|本元|术语L9719	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+55	反应性态度	主形	reactive attitude；reactive attitudes	reactive attitudes|—|反应性态度|术语L7552；reactive attitude|reactive attitude|反应性态度|术语L7900	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+56	反犹主义	主形	anti-Semitism / Antisemitism；antisemitism	anti-Semitism / Antisemitism|—|反犹主义|术语L517；antisemitism|antisemitism|反犹主义|术语L783	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+57	可及性	主形	PAPA (privacy, accuracy, property, accessibility)；accessibility	accessibility|—|可及性|术语L190；PAPA (privacy, accuracy, property, accessibility)|—|隐私、准确性、财产、可及性|术语L6484	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+58	可解释性	主形	explainability；interpretability	explainability|—|可解释性（AI 伦理）|术语L3111；interpretability|—|可解释性（模型内部）|术语L4478	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+59	可靠认知	主形	reliable cognition；reliable cognition(tshad ma)	reliable cognition|—|可靠认知（一般认识论）|术语L7709；reliable cognition(tshad ma)|ཚད་མ་|可靠认知（即“量”；藏文 tshad ma 本词条通译作“量”）|术语L7710	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+60	合法性	主形	legality；legitimacy (Habermas)	legality|—|合法性|术语L4950；legitimacy (Habermas)|—|合法性|术语L4953	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+61	同化	主形	assimilation；tashbīh	assimilation|—|同化|术语L662；tashbīh|تشبيه|同化|术语L9074	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+62	后果主义	亦作	consequentialism；non-consequentialist theory	consequentialism|—|后果论（亦作“后果主义”）|术语L1644；non-consequentialist theory|non-consequentialist theory|非后果论理论|术语L6211	误报	非术语形／英文原名保留，不属译法变体撞形；解析误报：non-consequentialist theory 依据列引用库里 consequentialism＝后果论（亦作“后果主义”）被误读为本行亦作形；该行译法为“非后果论理论”	无（只报告）
+63	善意	主形＋亦作	Wohlwollen；kindness	kindness|—|善意|术语L4768；Wohlwollen|—|仁爱|术语L10017	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+64	四句	主形	catuṣ-koṭi；tetralemma	catuṣ-koṭi|चतुष्कोटि|四句|术语L1169；tetralemma|—|四句|术语L9162	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+65	回忆	主形	anamnesis；commemorari	anamnesis|—|回忆（anamnesis）|术语L453；commemorari|—|回忆|术语L1435	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+66	回返	主形	epistrophe；monē / proodos / epistrophē；reversion	epistrophe|ἐπιστροφή|回返|术语L2888；monē / proodos / epistrophē|μονή / πρόοδος / ἐπιστροφή|静驻／流出／回返|术语L5635；reversion|—|回返|术语L7807	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+67	因果主张	主形	causal claim；causal claims	causal claims|—|因果主张|术语L1176；causal claim|causal claim|因果主张|术语L2013	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+68	因果关系	主形	Causation；causal relation	causal relation|—|因果关系（关系义）|术语L1196；Causation|—|因果关系（主题义；亦作“因果”）|术语L1208	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+69	因果模型	主形	causal model；causal models	causal models|causal models|因果模型|术语L2010；causal model|causal model|因果模型|术语L2031	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+70	图式	主形＋亦作	schema；scheme；schêma (Kant)	schema|—|图式|术语L8037；schêma (Kant)|σχῆμα|图型（康德；亦作“图式”）|术语L8038；scheme|—|图式（英文 scheme，与 schema 同指；正文保留原词括注）|术语L8042	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+71	图灵机	主形	Turing machines；turing machine	Turing machines|—|图灵机|术语L9523；turing machine|turing machine|图灵机|术语L9560	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+72	地占术	主形	geomancy；necromancy / geomancy / divination	geomancy|—|地占术|术语L3652；necromancy / geomancy / divination|—|死灵术／地占术／占卜|术语L5975	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+73	基数	主形	cardinal；cardinal number	cardinal|—|基数|术语L1134；cardinal number|—|基数|术语L1135	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+74	墨西哥性	主形	Mexicanness；lo mexicano	lo mexicano|—|墨西哥性（墨西哥的东西）|术语L5057；Mexicanness|—|墨西哥性|术语L5494	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+75	复合表达式	主形	complex expression；complex expressions	complex expressions|complex expressions|复合表达式|术语L2062；complex expression|complex expression|复合表达式|术语L2070	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+76	外延	主形＋亦作	denotation；extension；extension (semantics)	extension (semantics)|—|外延（语义学）|术语L61；denotation|—|外延|术语L2297；extension|—|广延（亦作“外延”）|术语L3153	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+77	大基数	主形	large cardinal；large cardinal / Large Cardinals	large cardinal / Large Cardinals|—|大基数|术语L4880；large cardinal|large cardinal|大基数|术语L5177	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+78	天命	主形＋亦作	mandate of heaven；providence	mandate of heaven|—|天命|术语L5238；providence|—|神意（亦作“神意”）|术语L7250	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+79	存在	主形	being；bhāva；existence	being|—|存在（分析传统通行；亦作“是者”“有”）|术语L892；bhāva|भाव|存在（有）|术语L941；existence|—|存在|术语L3061	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+80	宗	主形	pakṣa；sādhya	pakṣa|पक्ष|宗（所立）|术语L6468；sādhya|साध्य|宗（所立）|术语L7937	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+81	宗派	主形	hairesis；sectarian (philosophy)	hairesis|αἵρεσις|宗派（古代学派组织）|术语L3813；sectarian (philosophy)|secta|宗派（宗派哲学）|术语L8107	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+82	定义	主形	definition；lakṣaṇa；taʿārīf；ḥadd	definition|—|定义|术语L2255；ḥadd|حد|定义|术语L3805；lakṣaṇa|लक्षण|定义（相）|术语L4863；taʿārīf|تعاریف|定义（definitions；与 ḥudūd 界定同义连用）|术语L9096	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+83	实	主形	shi (actuality)；vastu	shi (actuality)|實|实（名实论）|术语L8284；vastu|वस्तु|实（事物）|术语L9791	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+84	实体	主形	dravya；entity；jawhar；substance	dravya|द्रव्य|实体|术语L2578；entity|—|实体|术语L2813；jawhar|جوهر|实体（凯拉姆原子实体）|术语L4636；substance|—|实体（黑格尔/伽达默尔语境）|术语L8772	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+85	实践哲学	主形	philosophy of praxis；practical philosophy	philosophy of praxis|—|实践哲学|术语L6721；practical philosophy|—|实践哲学|术语L6936	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+86	实践智慧	主形	phronêsis；practical wisdom	phronêsis|φρόνησις|实践智慧（亦作“明智”）|术语L6735；practical wisdom|—|实践智慧|术语L6941	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+87	宽内容	主形	broad content；wide content	broad content|broad content|宽内容|术语L1089；wide content|—|宽内容|术语L10002	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+88	宽容原则	主形＋亦作	principle of charity；principle of tolerance	principle of charity|—|慈善原则（亦作“宽容原则”）|术语L7077；principle of tolerance|principle of tolerance|宽容原则|术语L7341	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（principle of charity 慈善原则亦作“宽容原则”／principle of tolerance 宽容原则），按条目语境区分，不合并	无（只报告）
+89	属性	主形	Attributes；property；ṣifāt	Attributes|—|属性|术语L705；property|—|属性；性质|术语L7209；ṣifāt|صفات|属性|术语L8324	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+90	工具理性	主形	instrumental rationality；instrumental reason	instrumental reason|—|工具理性|术语L4392；instrumental rationality|instrumental rationality|工具理性|术语L4591	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+91	布里奇曼	主形	Bruce Bridgeman；Percy Bridgman	Bruce Bridgeman|—|布里奇曼（首现括注 Bruce Bridgeman；心理学家，与物理学家珀西·布里奇曼 Percy Bridgman 同姓异人）|人名L656；Percy Bridgman|—|布里奇曼（Percy Bridgman；物理学家，与心理学家布鲁斯·布里奇曼 Bruce Bridgeman 同姓异人）|人名L3552	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Bruce Bridgeman 与 Percy Bridgman 异人同译	无（只报告）
+92	平等	主形	equality；isonomia	equality|—|平等|术语L2895；isonomia|ἰσονομία|平等（政治隐喻中指各种力量的均等）|术语L4562	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+93	幸福	主形	Happiness；eudaimonia	eudaimonia|εὐδαιμονία|幸福（亦作“繁盛”）|术语L2987；Happiness|—|幸福|术语L3834	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+94	建构主义	主形＋亦作	constructionism；constructive；constructivism	constructionism|—|建构论（亦作“建构主义”）|术语L1688；constructive|—|构造性的|术语L1689；constructivism|—|构造主义；建构主义|术语L1696	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+95	弹性	主形	resiliency；sthitisthāpaka	resiliency|—|弹性|术语L7777；sthitisthāpaka|स्थितिस्थापक|弹性（复性力）|术语L8674	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+96	强度	主形	intensio / remissio；intensity	intensio / remissio|—|强度／减弱|术语L4423；intensity|—|强度|术语L4429	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+97	形式化方法	主形＋亦作	formal methods；logistic method	formal methods|—|形式化方法|术语L3417；logistic method|logistic method|逻辑方法|术语L5170	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（formal methods 计算机科学／logistic method 逻辑方法亦作“形式化方法”），按条目语境区分，不合并	无（只报告）
+98	形式说话方式	主形＋亦作	formal mode；formal mode of speech	formal mode of speech|—|形式说话方式|术语L3418；formal mode|formal mode|形式方式|术语L3526	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+99	影像	主形	Indalmoi；eidôla；idola；phantasmata；simulacra	eidôla|εἴδωλα|影像（亦作“偶象”）|术语L2695；idola|idola|影像|术语L4132；Indalmoi|—|影像|术语L4237；phantasmata|φαντάσματα|影像|术语L6660；simulacra|—|影像|术语L8351	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+100	德性	主形	aretê；virtue；virtù	aretê|ἀρετή|德性（亦作“卓越”）|术语L601；virtù|virtù|德性（马基雅维利 virtù；与 aretê 德性按原文分列）|术语L9848；virtue|—|德性（古希腊伦理学传统；亦作“美德”）|术语L9851	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+101	心	主形	citta；kokoro；qalb；xin	citta|—|心|术语L1305；kokoro|心|心|术语L4818；qalb|قلب|心|术语L7397；xin|xin|心（heart-mind）|术语L10087	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+102	心理表征	主形	mental representation；mental representations	mental representations|—|心理表征|术语L5421；mental representation|mental representation|心理表征|术语L5843	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+103	必然存在者	主形	Necessary Existent / Necessary Existence；necessary being；wājib al-wujūd	necessary being|—|必然存在者|术语L5966；Necessary Existent / Necessary Existence|—|必然存在者／必然存在|术语L5969；wājib al-wujūd|واجب الوجود|必然存在者|术语L9943	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+104	怀疑论假设	主形	skeptical hypotheses；skeptical hypothesis	skeptical hypothesis|—|怀疑论假设|术语L8386；skeptical hypotheses|skeptical hypotheses|怀疑论假设|术语L9006	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+105	思维灵魂	主形	anima vegetativa / sensitiva / cogitativa；cogitative soul	anima vegetativa / sensitiva / cogitativa|—|植物灵魂／感觉灵魂／思维灵魂|术语L474；cogitative soul|—|思维灵魂|术语L1378	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+106	性质	主形	guṇa；property；quality	guṇa|गुण|性质（德）|术语L3774；property|—|属性；性质|术语L7209；quality|—|性质|术语L7417	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+107	恒常	主形	niyata；permanence	niyata|नियत|恒常（恒常伴随）|术语L6053；permanence|—|恒常|术语L6614	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+108	恰当性	主形	accuracy/adroitness/aptness；appropriateness	accuracy/adroitness/aptness|—|准确性／灵巧性／恰当性|术语L205；appropriateness|—|恰当性|术语L576	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+109	恶魔	主形	demon (daemon)；evil genius	demon (daemon)|—|恶魔（daemon 义）|术语L2287；evil genius|—|恶魔（笛卡尔 evil genius；与 demon 恶魔按原文分列）|术语L3024	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+110	悬置判断	主形	suspend judgment；suspension of judgment	suspension of judgment|—|悬置判断|术语L8877；suspend judgment|suspend judgment|悬置判断|术语L8972	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+111	情感	主形	Gefühl；affectus sive affectiones；emotion；sentiment	affectus sive affectiones|affectus sive affectiones|情感（维韦斯 affectiones）|术语L310；emotion|—|情感|术语L2735；Gefühl|Gefühl|情感|术语L3573；sentiment|—|情感|术语L8230	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+112	情感主义	主形	emotivism；sentimentalism	emotivism|—|情感主义（伦理学）|术语L2740；sentimentalism|—|情感主义（道德情感主义传统；与 emotivism 元伦理学情感主义分列）|术语L8232	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+113	想象	主形	Imagination；phantasia(经院内感官语境)；takhayyul / takhayyula	Imagination|—|想象|术语L4151；phantasia(经院内感官语境)|phantasia|想象（能力）|术语L6658；takhayyul / takhayyula|تخیل|想象官能／想象（伊本·海赛姆作 takhayyula）|术语L9049	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+114	意义	主形	Bedeutung；maʿnā	Bedeutung|Bedeutung|意义（弗雷格语境；亦作“意谓”）|术语L887；maʿnā|معنى|意义|术语L5349	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+115	意志薄弱	主形	akrasia；weakness of will	akrasia|—|意志薄弱（akrasia；亦作“不能自制”）|术语L362；weakness of will|—|意志薄弱|术语L9969	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+116	意愿	主形	Wollen；velle / nolle / non-velle	velle / nolle / non-velle|velle / nolle / non-velle|意愿/不意愿/不愿|术语L9806；Wollen|Wollen|意愿|术语L10019	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+117	意识	主形	consciousness；manovijñāna	consciousness|—|意识|术语L1635；manovijñāna|मनोविज्ञान|意识|术语L5249	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+118	意识状态	主形	conscious state；conscious states	conscious states|—|意识状态|术语L1634；conscious state|conscious state|意识状态|术语L1975	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+119	意谓	主形＋亦作	Bedeutung；significatio / signification	Bedeutung|Bedeutung|意义（弗雷格语境；亦作“意谓”）|术语L887；significatio / signification|significatio|意谓（亦作“意涵”）|术语L8328	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+120	感觉	主形＋亦作	Empfindung；Sensation；aisthêseis；aisthêsis	aisthêseis|αἰσθήσεις|感觉|术语L353；aisthêsis|αἴσθησις|感知（希腊；亦作“感觉”）|术语L354；Empfindung|Empfindung|感觉|术语L2742；Sensation|—|感觉|术语L8196	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+121	感觉灵魂	主形	anima vegetativa / sensitiva / cogitativa；sensitive soul	anima vegetativa / sensitiva / cogitativa|—|植物灵魂／感觉灵魂／思维灵魂|术语L474；sensitive soul|—|感觉灵魂|术语L8214	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+122	感觉经验	主形	sense experience；sensory experience	sense experience|—|感觉经验|术语L8201；sensory experience|sensory experience|感觉经验|术语L8960	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+123	或然论	主形	probabilism；syādvāda	probabilism|—|或然论（伦理学/学园派通行；概率义随词条语境）|术语L7128；syādvāda|स्याद्वाद|或然论（耆那）|术语L8888	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+124	戴维森	主形	Davidson, Donald；Davidson, Maria	Davidson, Donald|—|戴维森|人名L1108；Davidson, Maria|—|戴维森（Maria Davidson；本词条引用文献作者，与语言哲学家 Donald Davidson 同姓异人）|人名L1109	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Donald Davidson 与 Maria Davidson 异人同姓	无（只报告）
+125	所指	主形	designatum；significatum / res significata / suppositum；signified	designatum|designatum|所指|术语L2620；significatum / res significata / suppositum|—|意谓对象／所意指之物／所指|术语L8329；signified|—|所指|术语L8332	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+126	承认	主形	acknowledgement (Anerkennung)；recognition (Ricoeur)	acknowledgement (Anerkennung)|Anerkennung|承认|术语L208；recognition (Ricoeur)|—|承认|术语L7594	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+127	承诺	主形＋亦作	Bindung；promises	Bindung|—|约束（亦作“承诺”）|术语L961；promises|—|承诺|术语L7185	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+128	拉丁原文保留	主形	causa secundum esse；cives；civitas；esse；ignoratio elenchi；jus；lex；respublica；sine qua non；societas；universitas	causa secundum esse|causa secundum esse|拉丁原文保留（就存在而言的原因）|术语L1172；cives|cives|拉丁原文保留（公民）|术语L1309；civitas|civitas|拉丁原文保留（国家）|术语L1322；esse|—|拉丁原文保留（存在）|术语L2934；ignoratio elenchi|ignoratio elenchi|拉丁原文保留（不相干谬误）|术语L4137；jus|jus|拉丁原文保留（法律的正当性）|术语L4681；lex|lex|拉丁原文保留（法律）|术语L4975；respublica|respublica|拉丁原文保留（公共关切/共同善）|术语L7787；sine qua non|—|拉丁原文保留（缺之不然的原因）|术语L8357；societas|societas|拉丁原文保留|术语L8482；universitas|universitas|拉丁原文保留|术语L9694	误报	非术语形／英文原名保留，不属译法变体撞形	无（只报告）
+129	指数	主形	exponential；index number	exponential|—|指数|术语L3132；index number|—|指数|术语L4249	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+130	排他性 CP 定律	主形	exclusive cp-law；exclusive cp-laws	exclusive cp-laws|exclusive cp-laws|排他性 CP 定律|术语L3193；exclusive cp-law|exclusive cp-law|排他性 CP 定律|术语L3220	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+131	探究	主形	historiê；skeptosunê	historiê|ἱστορίη|探究|术语L3938；skeptosunê|—|探究|术语L8390	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+132	政治共同体	主形	political community；polity	political community|—|政治共同体|术语L6832；polity|—|政治共同体|术语L6846	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+133	数	主形	aʿdād；saṃkhyā(数目)；shu (number)	aʿdād|اعداد|数（算术对象；与 maqādīr 量相对）|术语L772；saṃkhyā(数目)|संख्या|数|术语L7980；shu (number)|数|数（number/probability/ratio 数）|术语L8309	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+134	数论	主形	Sāṃkhya；number theory	number theory|—|数论（数学）|术语L6180；Sāṃkhya|सांख्य|数论（印度哲学派；与 number theory 数论（数学义）按域分用）|术语L7979	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+135	斯蒂芬·戴维斯	主形	Davies, Stephen；Davis, Stephen T.	Davies, Stephen|Stephen Davies|斯蒂芬·戴维斯|人名L1111；Davis, Stephen T.|—|斯蒂芬·戴维斯|人名L1112	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Davies, Stephen 与 Davis, Stephen T. 异人	无（只报告）
+136	无分别	主形	nirvikalpaka；niṣprakāraka	nirvikalpaka|निर्विकल्पक|无分别（现量）|术语L6051；niṣprakāraka|निष्प्रकारक|无分别（同义）|术语L6052	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+137	无常	主形	anitya；impermanence；mujō	anitya|अनित्य|无常|术语L490；impermanence|—|无常|术语L4186；mujō|無常|无常（無常）|术语L5770	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+138	无我	主形	anātman；nairātmya	anātman|अनात्मन्|无我|术语L461；nairātmya|नैरात्म्य|无我|术语L5897	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+139	无穷倒退	主形	anavasthā；infinite regress	anavasthā|अनवस्था|无穷倒退|术语L462；infinite regress|—|无穷倒退（亦作“无限倒退”“无限回溯”）|术语L4318	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+140	时	主形	kāla；shi (timeliness)	kāla|काल|时（时间）|术语L4711；shi (timeliness)|時|时|术语L8285	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+141	时间性	主形	temporal / non-temporal Gestalt qualities；temporality	temporal / non-temporal Gestalt qualities|—|时间性／非时间性格式塔质|术语L9119；temporality|—|时间性|术语L9129	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+142	明智	主形＋亦作	phronêsis；prudence (Hobbes)	phronêsis|φρόνησις|实践智慧（亦作“明智”）|术语L6735；prudence (Hobbes)|—|明智|术语L7257	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+143	明证性	主形	evidence (Evidenz)；evidentness	evidence (Evidenz)|Evidenz|明证性（亦作“自明性”）|术语L3009；evidentness|Evidenz|明证性|术语L3022	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+144	昔勒尼学派	主形	The Cyrenaics；cyrenaic school	cyrenaic school|cyrenaic school|昔勒尼学派|术语L2072；The Cyrenaics|—|昔勒尼学派（亦作“昔兰尼派”）|术语L9182	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+145	显现	主形	apparentia；manifestation；to phainomenon	apparentia|apparentia|显现（事物呈现自身的方式）|术语L559；manifestation|—|显现|术语L5243；to phainomenon|—|显现|术语L9353	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+146	智慧	主形	Wisdom；Ḥikmah	Ḥikmah|حكمة|智慧（另译希克玛）|术语L3918；Wisdom|—|智慧|术语L10010	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+147	智者	主形＋亦作	Sophist；sophists	Sophist|—|《智者篇》（亦作“智者”）|术语L8511；sophists|—|智者|术语L8513	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+148	期望值	主形	expectation value；expected value	expectation value|—|期望值（物理）|术语L3088；expected value|—|期望值（决策论；亦作“期望价值”）|术语L3093	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+149	本义行动	主形	action proper；praxis	action proper|—|本义行动（praxis 语境；一般语境作“严格意义上的行动”）|术语L219；praxis|—|本义行动|术语L6979	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+150	本体论	主形	ontology；ontology (Leśniewski)	ontology|—|本体论（通行；亦作“存在论”）|术语L6334；ontology (Leśniewski)|—|本体论|术语L6335	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+151	本原	主形	arché；mabādiʾ	arché|ἀρχή|本原（亦作“始基”）|术语L597；mabādiʾ|مبادئ|本原（mabdaʾ 复数；principles）|术语L5189	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+152	本心	主形	benxin；fundamental mind	benxin|本心|本心|术语L926；fundamental mind|fundamental mind|本心|术语L3540	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+153	本质	主形	essence；quiddity	essence|—|本质|术语L2941；quiddity|—|本质（quiddity，阿拉伯语 māhiyya）|术语L7469	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+154	来世	主形＋亦作	afterlife；world to come	afterlife|—|死后生命（亦作“来世”）|术语L321；world to come|—|来世|术语L10041	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+155	极大原理	主形	maximal principle；maximal principles	maximal principle|—|极大原理|术语L5339；maximal principles|—|极大原理|术语L5340	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+156	构造	主形＋亦作	Constitution；construction	Constitution|—|构成；构造；宪法（按语境：康德构成、胡塞尔 Konstitution 构造、政治宪法）|术语L1670；construction|—|构式（亦作“构造”）|术语L1686	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+157	样态	主形	condicio (condiciones)；mode；paryāya	condicio (condiciones)|condicio|样态（condicio）|术语L1585；mode|—|样态|术语L5580；paryāya|पर्याय|样态|术语L6551	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+158	植物灵魂	主形	anima vegetativa / sensitiva / cogitativa；vegetative soul	anima vegetativa / sensitiva / cogitativa|—|植物灵魂／感觉灵魂／思维灵魂|术语L474；vegetative soul|—|植物灵魂|术语L9802	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+159	概念化	主形	Conceptualization；taṣawwur	Conceptualization|—|概念化|术语L1563；taṣawwur|تصور|概念化|术语L9072	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+160	模仿	主形	imitation；mimesis	imitation|—|模仿|术语L4156；mimesis|μίμησις|模仿（亦作“摹仿”）|术语L5518	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+161	次级原因	主形	sabab；secondary causes	sabab|سبب|次级原因|术语L7924；secondary causes|—|次级原因|术语L8101	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+162	正世俗	主形	correct / incorrect conventional；tathyasaṃvṛti	correct / incorrect conventional|yang dag pa’i kun rdzob / log pa’i kun rdzob|正世俗／倒世俗|术语L1801；tathyasaṃvṛti|—|正世俗（对倒世俗 mithyāsaṃvṛti）|术语L9079	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+163	正名	主形	correct names；rectifying names	correct names|correct names|正名|术语L2034；rectifying names|—|正名|术语L7602	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+164	正当性	主形	legitimacy；rightness	legitimacy|—|正当性（政治哲学；与 legality 合法性分列）|术语L4952；rightness|—|正当性（行为正当）|术语L7827	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+165	殊例	主形	Token / type；token	token|—|殊例|术语L9356；Token / type|—|殊例／类型（type-token 即“类型—殊例”之分；勿用“个体”，避免与 individual 碰撞）|术语L9357	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+166	殊相	主形	particular；singularia	particular|—|殊相；特殊|术语L6543；singularia|singularia|殊相（保留拉丁，首现括注）|术语L8370	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+167	法哲学	主形	philosophy of law；philosophy of right	philosophy of law|—|法哲学|术语L6713；philosophy of right|—|法哲学（黑格尔 Rechtsphilosophie）|术语L6724	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+168	注意	主形	animadversio；attention	animadversio|animadversio|注意|术语L475；attention|—|注意|术语L699	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+169	泼墨	主形	haboku；hatsuboku	haboku|破墨|泼墨（破墨）|术语L3803；hatsuboku|泼墨|泼墨|术语L3850	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+170	活力精气	主形	spiritus naturalis / vitalis / animalis；vital spirit	spiritus naturalis / vitalis / animalis|—|自然精气／活力精气／动物精气|术语L8592；vital spirit|—|活力精气|术语L9887	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+171	流入	主形	influx (celestial)；āsrava	āsrava|आस्रव|流入（亦作“漏入”）|术语L654；influx (celestial)|influxus|流入（天体）|术语L4324	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+172	流溢	主形	emanation；fayd；prohodos	emanation|—|流溢|术语L2727；fayd|—|流溢|术语L3281；prohodos|πρόοδος|流溢（进程）|术语L7170	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+173	测试	主形	test (dynamic semantics)；test (program)	test (dynamic semantics)|—|测试|术语L9154；test (program)|—|测试|术语L9155	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+174	海伦	主形	Helen of Troy；Helene	Helen of Troy|—|海伦|人名L1950；Helene|—|海伦|人名L1952	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Helen of Troy 与 Helene 异指	无（只报告）
+175	潜无限	主形	potential infinite；potential infinity	potential infinity|—|潜无限（亦作“潜无穷”）|术语L6917；potential infinite|potential infinite|潜无限|术语L7355	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+176	灵魂	主形	psuchê (ψυχή)；soul	psuchê (ψυχή)|ψυχή|灵魂（保留希腊原词括注）|术语L7268；soul|—|灵魂|术语L8522	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+177	烦恼	主形	kaṣāya；kleśa	kaṣāya|कषाय|烦恼（耆那）|术语L4742；kleśa|क्लेश|烦恼（佛教）|术语L4788	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+178	物化	主形＋亦作	objectification；reification	objectification|—|对象化|术语L6235；reification|—|物化|术语L7670	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+179	特殊	主形	asādhāraṇa；particular	asādhāraṇa|असाधारण|特殊（非共）|术语L642；particular|—|殊相；特殊|术语L6543	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+180	状态	主形	state (PDL)；state (action ontology)	state (PDL)|—|状态|术语L105；state (action ontology)|—|状态|术语L8641	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+181	独一性	主形	singularity (art)；unicity	singularity (art)|—|独一性（艺术本体论）|术语L104；unicity|—|独一性|术语L9640	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+182	现实主义	主形＋亦作	Actualism；realism (film)	realism (film)|—|写实主义|术语L94；Actualism|—|现实主义（模态形而上学；亦作“现实论”；伦理学语境词条定名作“现实主义”）|术语L237	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+183	现实论	主形＋亦作	Actualism；actualism (population ethics)	Actualism|—|现实主义（模态形而上学；亦作“现实论”；伦理学语境词条定名作“现实主义”）|术语L237；actualism (population ethics)|—|现实论|术语L238	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+184	理	主形	li；ri / chi (mandalic)	li|理|理（pattern/patterning；条理）|术语L4980；ri / chi (mandalic)|理・智|理/智|术语L7818	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+185	理想命题	主形	ideal proposition；mental proposition / ideal proposition	ideal proposition|—|理想命题|术语L4106；mental proposition / ideal proposition|—|心理命题／理想命题|术语L5420	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+186	理智	主形＋亦作	nous；understanding (faculty)	nous|νοῦς|努斯（亦作“理智”“智性”）|术语L6166；understanding (faculty)|—|理智|术语L9634	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+187	理论负载	主形	theory laden；theory-ladenness	theory-ladenness|—|理论负载|术语L9290；theory laden|theory laden|理论负载|术语L9573	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+188	疑	主形	doubt(the tshom)；saṃśaya	doubt(the tshom)|ཐེ་ཚོམ་|疑（the tshom）|术语L2564；saṃśaya|संशय|疑|术语L7985	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+189	目的因	主形	efficient/final cause；final cause	efficient/final cause|—|动力因／目的因|术语L2686；final cause|—|目的因|术语L3331	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+190	直接经验	主形	anubhava；immediate experience	anubhava|—|直接经验|术语L534；immediate experience|immediate experience|直接经验|术语L4586	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+191	直观	主形	Anschauung；intuition	Anschauung|Anschauung|直观|术语L498；intuition|—|直观（康德传统；审定库作“直觉”，自然辩证法·科学哲学；日常语境亦作“直觉”）|术语L4511	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+192	直觉	主形＋亦作	intuition；intuition (ethical)；ḥads	ḥads|حدس|直觉|术语L3807；intuition|—|直观（康德传统；审定库作“直觉”，自然辩证法·科学哲学；日常语境亦作“直觉”）|术语L4511；intuition (ethical)|—|直觉（伦理学语境；与康德传统的“直观”分列）|术语L4512	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+193	相称性	主形	proportionality (double effect)；proportionality (of blame)	proportionality (double effect)|—|相称性（好效果对坏效果的补偿权衡）|术语L7215；proportionality (of blame)|—|相称性|术语L7216	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+194	真值	主形	truth value / truth values；truth values	truth value / truth values|—|真值（亦作“真假值”）|术语L9501；truth values|truth values|真值|术语L9565	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+195	真理	主形	Truth；ḥaqq	ḥaqq|حق|真理（阿拉伯哲学；与 Truth 真理按原文分列）|术语L3836；Truth|—|真理（truth 通义）|术语L9489	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+196	知觉	主形	perception；pratyakṣa(感官知觉义)	perception|—|知觉|术语L6592；pratyakṣa(感官知觉义)|प्रत्यक्ष|知觉（现量）|术语L6976	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+197	知识	主形	epistêmê；scientia	epistêmê|ἐπιστήμη|知识（与 doxa 意见相对）|术语L2835；scientia|scientia|知识（经院拉丁术语）|术语L8056	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+198	知道如何	主形	know-how；knowing how	know-how|—|知道如何|术语L4794；knowing how|—|知道如何（knowledge how）|术语L4796	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+199	确认	主形	ascertainment；corroboration	ascertainment|—|确认|术语L645；corroboration|—|确认（亦作“验证”；degree of corroboration＝确认度）|术语L1810	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+200	社会契约论	主形	social contract；social contract theory	social contract|—|社会契约论（亦作“社会契约”）|术语L8421；social contract theory|social contract theory|社会契约论|术语L9008	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+201	社会建构论	主形	social constructionism；social constructivism	social constructionism|—|社会建构论|术语L8418；social constructivism|—|社会建构论|术语L8419	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+202	神性	主形	divine nature；ulūhiyya / ilāhiyya	divine nature|—|神性（基督教通用语）|术语L2519；ulūhiyya / ilāhiyya|ألوهية / إلهية|神性|术语L9607	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+203	神经元图	主形	neuron diagram；neuron diagrams	neuron diagram|neuron diagram|神经元图|术语L6212；neuron diagrams|neuron diagrams|神经元图|术语L6218	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+204	神经网络	主形	neural network；neural networks	neural networks|—|神经网络|术语L6016；neural network|neural network|神经网络|术语L6205	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+205	空性	主形＋亦作	emptiness；śūnyatā	emptiness|—|空性|术语L2766；śūnyatā|शून्यता|空（佛教；亦作“空性”）|术语L8822	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+206	符合论	主形	conformality theory；correspondence theory / correspondence theory of truth	conformality theory|—|符合论（与相似论 resemblance theory 相对）|术语L1610；correspondence theory / correspondence theory of truth|—|符合论（亦作“真理符合论”；词条题名依 SUMMARY 作“真理符合论”）|术语L1809	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+207	第一意向	主形	first intention；primary/secondary intention	first intention|—|第一意向|术语L3347；primary/secondary intention|—|第一意向／第二意向|术语L7058	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+208	第二意向	主形	primary/secondary intention；second intention	primary/secondary intention|—|第一意向／第二意向|术语L7058；second intention|—|第二意向（亦作“第二意图”）|术语L8090	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+209	等势	主形＋亦作	equinumerous；equipollence	equinumerous|—|等势|术语L2899；equipollence|—|等数（亦作“等势”）|术语L2900	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+210	策略组合	主形	strategy combination；strategy profile	strategy profile|—|策略组合|术语L8687；strategy combination|strategy combination|策略组合|术语L8943	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+211	类型	主形	Token / type；type	Token / type|—|殊例／类型（type-token 即“类型—殊例”之分；勿用“个体”，避免与 individual 碰撞）|术语L9357；type|—|类型|术语L9539	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+212	类比推理	主形＋亦作	analogical reasoning；qiyās	analogical reasoning|—|类比推理（亦作“类比推理”）|术语L438；qiyās|قياس|类比推理（基亚斯）|术语L7404	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+213	精气	主形	spirits；spiritus	spirits|—|精气|术语L8584；spiritus|—|精气|术语L8590	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+214	精神	主形	Geist；jingshen	Geist|—|精神|术语L3579；jingshen|精神|精神|术语L4647	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+215	索引集族	主形	indexed collection；indexed family	indexed collection|—|索引集族|术语L4251；indexed family|—|索引集族|术语L4252	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+216	约定	主形	nomos；saṅketa	nomos|νόμος|约定（亦作“习俗”）|术语L6082；saṅketa|संकेत|约定|术语L8002	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+217	约翰·弗里德里希	主形	Johann Friedrich；Johann-Friedrich of Pfalz-Hilpoltstein	Johann Friedrich|—|约翰·弗里德里希（汉诺威公爵）|人名L2318；Johann-Friedrich of Pfalz-Hilpoltstein|—|约翰·弗里德里希（普法尔茨-希尔波尔特施泰因伯爵）|人名L2323	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Johann Friedrich 与 Johann-Friedrich of Pfalz-Hilpoltstein 异人	无（只报告）
+218	约翰·柯林斯	主形	Collins, John；Collins, John (philosophy of language)	Collins, John|—|约翰·柯林斯|人名L958；Collins, John (philosophy of language)|—|约翰·柯林斯|人名L959	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；Collins, John 两行疑同一人重复登记，须回源核（不改动）；2026-11-24 复核已定性异人合法并存（17 世纪数学通信枢纽 vs 当代语言哲学家 Columbia；people-dup-triage-2026-11-24.md），旧“疑同人重复”留项关闭	无（只报告；留项关闭）
+219	组合	主形＋亦作	compositio；tarkīb	compositio|—|组合（ordo compositivus 组合秩序；compositive method 组合法）|术语L1513；tarkīb|ترکیب|综合（synthesis；图像构造语境亦作“组合”）|术语L9071	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+220	终极实在	主形	ultimate reality；ḥaqīqa	ḥaqīqa|حقيقة|终极实在|术语L3835；ultimate reality|—|终极实在|术语L9600	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+221	经验	主形	Erfahrung；Experience	Erfahrung|Erfahrung|经验（伽达默尔语境；与 Erlebnis 体验相区分）|术语L2911；Experience|—|经验；体验|术语L3094	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+222	经验等价	亦作	empirical equivalence；empirically equivalent	empirical equivalence|—|经验等价性（亦作“经验等价”）|术语L2752；empirically equivalent|—|经验等价的（亦作“经验等价”；审定名词作“经验等价的理论”）|术语L2763	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+223	经验美学	主形	Erfahrung-Ästhetik；empirical aesthetics	empirical aesthetics|—|经验美学|术语L2746；Erfahrung-Ästhetik|Erfahrung-Ästhetik|经验美学|术语L2912	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+224	结合	主形	copulation (copulatio)；sunkrisis	copulation (copulatio)|—|结合|术语L1782；sunkrisis|σύγκρισις|结合|术语L8820	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+225	统治部分	主形＋亦作	hegemonikon；pars principans	hegemonikon|ἡγεμονικόν|灵魂的主导部分（斯多葛）|术语L3867；pars principans|pars principans|统治部分（政府）|术语L6525	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+226	综合	主形	synthesis；tarkīb	synthesis|—|综合|术语L8929；tarkīb|ترکیب|综合（synthesis；图像构造语境亦作“组合”）|术语L9071	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+227	美德论	亦作	virtue ethics；virtue theory	virtue ethics|—|德性伦理学（亦作“美德论”）|术语L9853；virtue theory|—|德性论（亦作“美德论”）|术语L9856	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+228	能别	主形	prakāra；viśeṣaṇa	prakāra|प्रकार|能别（特征）|术语L6958；viśeṣaṇa|विशेषण|能别（限定）|术语L9867	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+229	自上而下的论证	主形	argument from above / from below；top-down argument	argument from above / from below|—|自上而下的论证／自下而上的论证|术语L603；top-down argument|—|自上而下的论证|术语L9372	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+230	自下而上的论证	主形	argument from above / from below；bottom-up argument	argument from above / from below|—|自上而下的论证／自下而上的论证|术语L603；bottom-up argument|—|自下而上的论证|术语L1038	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+231	自性	主形	prakṛti；svabhāva	prakṛti|प्रकृति|自性（prakṛti）|术语L6959；svabhāva|स्वभाव|自性（佛教）|术语L8881	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+232	自我	主形	jīva；ātman	ātman|आत्मन्|自我（我）|术语L687；jīva|जीव|自我（命我）|术语L4653	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+233	自我保存	主形	conservatio sui；self-preservation	conservatio sui|—|自我保存|术语L1645；self-preservation|—|自我保存|术语L8165	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+234	自我认识	主形	autognosis；self-knowledge	autognosis|—|自我认识|术语L722；self-knowledge|—|自我认识（亦作“自我知识”）|术语L8158	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+235	自明性	主形＋亦作	evidence (Evidenz)；self-evidence	evidence (Evidenz)|Evidenz|明证性（亦作“自明性”）|术语L3009；self-evidence|—|自明性|术语L8153	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+236	自然	主形	phusis；ziran	phusis|φύσις|自然|术语L6736；ziran|自然|自然（self-so）|术语L10156	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+237	自立	主形	self-reliance；standing-in-itself	self-reliance|—|自立（亦作“自助”）|术语L8168；standing-in-itself|—|自立（standing-in-itself；亦作“自身站立”）|术语L8633	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+238	自证	主形	reflexive awareness；svasaṃvedana	reflexive awareness|—|自证|术语L7641；svasaṃvedana|स्वसंवेदन|自证|术语L8883	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+239	至善	主形	highest good；summum bonum	highest good|—|至善（英语通名）|术语L3916；summum bonum|—|至善（summum bonum）|术语L8816	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+240	艺学院	主形	arts faculty；faculty of arts	arts faculty|arts faculty|艺学院|术语L818；faculty of arts|—|艺学院|术语L3246	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+241	范式	主形	normal form；paradigm	normal form|normal form|范式|术语L6210；paradigm|—|范式|术语L6492	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（normal form 逻辑范式／paradigm 科学哲学范式），按条目语境区分，不合并	无（只报告）
+242	范畴	主形	category；tattva	category|—|范畴|术语L1163；tattva|तत्त्व|范畴（谛）|术语L9081	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+243	范畴词	主形	categorematic / autosemantic；categorematic word	categorematic / autosemantic|—|范畴词／自立语义词|术语L1153；categorematic word|—|范畴词|术语L1154	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+244	茶道	主形	chadō / sadō；tea ceremony	chadō / sadō|茶道|茶道|术语L1231；tea ceremony|—|茶道（日本文化通名；亦作“茶道仪式”）|术语L9098	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+245	蕴涵	主形	entailment；implication	entailment|—|蕴涵|术语L2802；implication|—|蕴涵|术语L4189	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+246	虚空	主形	void；ākāśa	ākāśa|आकाश|虚空|术语L359；void|—|虚空|术语L9890	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+247	行动者因果性	主形	agent causality；agent causation (philosophy of action)	agent causality|—|行动者因果性|术语L332；agent causation (philosophy of action)|—|行动者因果性|术语L333	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+248	补特伽罗	主形	pudgala(佛教补特伽罗义)；pudgala(耆那教物质义)	pudgala(佛教补特伽罗义)|पुद्गल|补特伽罗（人我）|术语L7297；pudgala(耆那教物质义)|पुद्गल|补特伽罗（耆那教物质）|术语L7298	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+249	表象	主形	Vorstellung；phantasia	phantasia|—|表象|术语L6657；Vorstellung|Vorstellung|表象（康德/叔本华）|术语L9905	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+250	视角	主形	naya；perspective (RQM)	naya|नय|视角（耆那 naya）|术语L5960；perspective (RQM)|—|视角（罗韦利关系量子力学）|术语L6643	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+251	解释	主形	Account；interpretation；tafsīr	Account|—|解释；说明；原理|术语L201；interpretation|—|解释|术语L4480；tafsīr|تفسير|解释（经注）|术语L9035	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+252	认知	主形	buddhi；cognitio；cognition；cognizing (Erkennen)；jñāna	buddhi|बुद्धि|认知|术语L1058；cognitio|cognitio|认知（经院拉丁术语）|术语L1381；cognition|—|认知|术语L1382；cognizing (Erkennen)|—|认知|术语L1397；jñāna|ज्ञान|认知|术语L4654	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+253	认知价值	主形＋亦作	cognitive value；epistemic value	cognitive value|cognitive value|认知价值|术语L2077；epistemic value|—|认知价值|术语L2875	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（美学 cognitive value／认识论 epistemic value），按条目语境区分，不合并	无（只报告）
+254	论辩问题	主形	dialectical question；disputed questions	dialectical question|—|论辩问题（问答式论辩）|术语L2380；disputed questions|quaestiones disputatae|论辩问题（中世纪论辩集；与 dialectical question 论辩问题分列）|术语L2488	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+255	设定	主形＋亦作	imposition；positing (Setzung)；positio	imposition|—|命名（词项施加；亦作“设定”）|术语L4196；positing (Setzung)|Setzung|设定|术语L6870；positio|—|设定（保留拉丁原词）|术语L6871	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+256	证明	主形	burhān；proof	burhān|برهان|证明（阿拉伯逻辑；演绎论证）|术语L1063；proof|—|证明（逻辑与数学义；与 burhān 证明按原文分列）|术语L7188	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+257	证言	主形	testimony；śabda	śabda|शब्द|证言（亦作“声量/圣言量”）|术语L7928；testimony|—|证言（亦作“证词”）|术语L9161	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+258	词	主形	kalima；pada	kalima|—|词（逻各斯）|术语L4713；pada|पद|词|术语L6463	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+259	语言学转向	主形＋亦作	communicative turn；linguistic turn	communicative turn|communicative turn|交往转向|术语L2038；linguistic turn|—|语言学转向|术语L5036	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（communicative turn 交往转向亦作“语言学转向”／linguistic turn 语言学转向），按条目语境区分，不合并	无（只报告）
+260	说明	主形	Account；explanation	Account|—|解释；说明；原理|术语L201；explanation|Erklären|说明|术语L3114	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+261	请求权	主形	claim (promissory)；claim rights	claim (promissory)|—|请求权（允诺 claim；亦作“要求权”）|术语L1324；claim rights|—|请求权（霍菲尔德权利束；与 claim (promissory) 请求权分列）|术语L1325	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+262	质点	主形	point-mass；sefirot	point-mass|—|质点（物理）|术语L6820；sefirot|ספירות|质点（卡巴拉流溢层；与 point-mass 质点（物理）分列）|术语L8121	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+263	赋值	主形＋亦作	assignment；valuation	assignment|—|指派|术语L661；valuation|—|赋值|术语L9773	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+264	身体意识	主形＋亦作	awareness；bodily awareness	awareness|—|觉知；觉察|术语L751；bodily awareness|—|身体意识|术语L1003	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+265	运动	主形	karma(胜论句义)；kinêsis	karma(胜论句义)|कर्म|运动（业）|术语L4733；kinêsis|κίνησις|运动（希腊语境）|术语L4771	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+266	近因	主形	proximate causation；proximate cause	proximate cause|—|近因|术语L7254；proximate causation|proximate causation|近因|术语L7364	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+267	还原语句	主形	reduction sentence；reduction sentences	reduction sentences|—|还原语句|术语L7623；reduction sentence|reduction sentence|还原语句|术语L7888	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+268	选择理论	主形	choice theory；selection theory	choice theory|—|选择理论（决策论）|术语L1276；selection theory|—|选择理论（进化论）|术语L8130	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+269	选择集	主形＋亦作	choice set；transversal	choice set|—|选择集|术语L1275；transversal|—|横截集（亦作“选择集”）|术语L9455	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+270	逼真性	主形＋亦作	Truthlikeness；verisimilitude	Truthlikeness|—|似真性|术语L9510；verisimilitude|—|逼真性|术语L9814	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+271	道	主形	Dao；michi	Dao|道|道|术语L2117；michi|道|道（古道）|术语L5496	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+272	道德	主形	moral/conventional distinction；morality	moral/conventional distinction|—|道德/习俗区分|术语L5739；morality|—|道德|术语L5741	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+273	道德价值	主形	moral values；moral worth	moral values|—|道德价值（价值观义）|术语L5734；moral worth|—|道德价值（康德语境）|术语L5737	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+274	道德属性	主形	moral attributes；moral property	moral property|—|道德属性|术语L5712；moral attributes|moral attributes|道德属性|术语L5879	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（元伦理学 moral property／宗教哲学 divine moral attributes），按条目语境区分，不合并	无（只报告）
+275	道德行动者	主形	moral agent；moral agents	moral agents|—|道德行动者|术语L5656；moral agent|moral agent|道德行动者|术语L5854	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+276	遮诠	主形＋亦作	anyāpoha(gzhan sel)；apoha	anyāpoha(gzhan sel)|གཞན་སེལ་|遣他（亦作“遮诠”）|术语L545；apoha|अपोह|遮诠（apoha，字面义“排除”）|术语L554	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+277	邪见	主形	mithyādarśana；mithyātva	mithyādarśana|मिथ्यादर्शन|邪见（错误见）|术语L5553；mithyātva|मिथ्यात्व|邪见（虚妄性）|术语L5554	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+278	量	主形	maqādīr；pramāṇa；quantity	maqādīr|مقادیر|量（几何对象；与 aʿdād 数相对）|术语L5257；pramāṇa|प्रमाण|量（认识手段）|术语L6961；quantity|—|量|术语L7428	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+279	量子贝叶斯主义	主形＋亦作	Quantum-Bayesian；quantum Bayesianism	quantum Bayesianism|—|量子贝叶斯主义|术语L7433；Quantum-Bayesian|—|量子贝叶斯模型|术语L7457	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+280	错觉	主形	Täuschung；illusion	illusion|—|错觉|术语L4150；Täuschung|Täuschung|错觉|术语L9087	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+281	阿毗达磨	主形	Abhidhamma；Abhidharma	Abhidhamma|अभिधम्म|阿毗达磨（巴利语拼形，与梵语 Abhidharma 同指；古译传统作“阿毗昙”）|术语L135；Abhidharma|अभिधर्म|阿毗达磨|术语L136	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+282	隐私	主形	PAPA (privacy, accuracy, property, accessibility)；privacy	PAPA (privacy, accuracy, property, accessibility)|—|隐私、准确性、财产、可及性|术语L6484；privacy|—|隐私|术语L7115	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+283	集体义务	主形	collective obligation；collective obligations	collective obligation|collective obligation|集体义务|术语L2006；collective obligations|collective obligations|集体义务|术语L2065	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+284	非存在	主形	abhāva(胜论句义)；al-lays	abhāva(胜论句义)|अभाव|非存在（无）|术语L133；al-lays|—|非存在|术语L367	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）
+285	非确定性	主形	indeterminacy；non-determinism	indeterminacy|—|非确定性|术语L4243；non-determinism|—|非确定性|术语L6097	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并	无（只报告）
+286	非范畴词	主形	syncategorematic word / syncategorema；syncategorematica / synsemantica	syncategorematic word / syncategorema|—|非范畴词（亦作“助范畴词”）|术语L8913；syncategorematica / synsemantica|syncategorematica / synsemantica|非范畴词／伴语义词（保留拉丁，首现括注）|术语L8914	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+287	顿悟	主形	insight；sudden enlightenment	insight|insight|顿悟|术语L4603；sudden enlightenment|顿悟|顿悟|术语L8798	处置	同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（心理学 insight／佛教 sudden enlightenment），按条目语境区分，不合并	无（只报告）
+288	验证	主形＋亦作	Validation；corroboration	corroboration|—|确认（亦作“验证”；degree of corroboration＝确认度）|术语L1810；Validation|—|验证|术语L9771	豁免	同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	无（只报告）
+289	鬼神	主形	gui-shen；kishin	gui-shen|鬼神|鬼神（ghosts and spirits 鬼神）|术语L3767；kishin|鬼神|鬼神（平田学派：有意志与力量的灵）|术语L4778	既有组	既有 D3 组，已按撞形判例表裁定	无（只报告）

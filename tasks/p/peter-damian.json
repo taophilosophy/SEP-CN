@@ -1,0 +1,26 @@
+{
+  "slug": "peter-damian",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-09T13:48:13Z",
+  "version_pin": {
+    "pubinfo_date": "Oct 7, 2024",
+    "archive_edition": "Winter 2024",
+    "sha256": "674f91c59e87bacbe90dec78b8522a29720f605523c98c628c6335236ad4d33b"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/p/peter-damian.md"
+  ],
+  "scope_files": [
+    "en/p/peter-damian.md",
+    "en/p/peter-damian.supplement.md"
+  ]
+}

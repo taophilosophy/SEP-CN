@@ -1,0 +1,26 @@
+{
+  "slug": "logic-fuzzy",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-09T09:55:43Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 11, 2021",
+    "archive_edition": "Summer 2023",
+    "sha256": "dda00ba425fc31648f9553e88d53845383c496edd740d9e38f39952213c041c7"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/l/logic-fuzzy.md"
+  ],
+  "scope_files": [
+    "en/l/logic-fuzzy.md",
+    "en/l/logic-fuzzy.readings-by-topic.md"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "timon-phlius",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-06T19:26:25Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 24, 2022",
+    "archive_edition": "Winter 2022",
+    "sha256": "9556873b5b6d3b753f1b30762d10fea8a718f2b5744db903b40536f276158bb4"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/t/timon-phlius.md"
+  ],
+  "scope_files": [
+    "en/t/timon-phlius.md"
+  ]
+}

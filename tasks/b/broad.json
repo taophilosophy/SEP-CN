@@ -1,0 +1,19 @@
+{
+  "slug": "broad",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:00:56Z",
+  "version_pin": {
+    "pubinfo_date": "Aug 9, 2021",
+    "archive_edition": null,
+    "sha256": "314c5583e93e67ddf7ec1d82acbfa5458bc076c531e86b55d0172495c72dd9b3"
+  },
+  "zh_docs": [
+    "zh/b/broad.md"
+  ],
+  "scope_files": [
+    "en/b/broad.md"
+  ]
+}

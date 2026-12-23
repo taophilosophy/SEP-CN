@@ -1,0 +1,740 @@
+[
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "chaos",
+    "new_terms": [
+      {
+        "key": "unique evolution",
+        "type": "phrase",
+        "translation": "唯一演化",
+        "grade": "A_direct"
+      },
+      {
+        "key": "chaos explanations",
+        "type": "phrase",
+        "translation": "混沌解释",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 2 条（唯一演化、混沌解释）；en/c/chaos.md 语境核 2 处；TBX 键比对 7 条",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "common-knowledge",
+    "new_terms": [
+      {
+        "key": "backwards induction solution",
+        "type": "phrase",
+        "translation": "逆向归纳解",
+        "grade": "A_direct"
+      },
+      {
+        "key": "e-mail game",
+        "type": "phrase",
+        "translation": "电子邮件博弈",
+        "grade": "A_direct"
+      },
+      {
+        "key": "hierarchical account",
+        "type": "phrase",
+        "translation": "层级式说明",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条（逆向归纳解、电子邮件博弈、层级式说明）；en/c 语境核 4 处；TBX 键比对 1 条",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "color",
+    "new_terms": [
+      {
+        "key": "standard viewing conditions",
+        "type": "phrase",
+        "translation": "标准观察条件",
+        "grade": "A_direct"
+      },
+      {
+        "key": "normal perceivers",
+        "type": "phrase",
+        "translation": "正常感知者",
+        "grade": "A_direct"
+      },
+      {
+        "key": "color adverbialism",
+        "type": "phrase",
+        "translation": "颜色副词论",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条（标准观察条件、正常感知者、颜色副词论）；en/c/color.md 语境核 4 处；TBX 键比对 1 条",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "causation-mani",
+    "new_terms": [
+      {
+        "key": "manipulability theory",
+        "type": "phrase",
+        "translation": "可操纵性理论",
+        "grade": "A_direct"
+      },
+      {
+        "key": "interventionist account",
+        "type": "phrase",
+        "translation": "干预主义说明",
+        "grade": "A_direct"
+      },
+      {
+        "key": "causal modeling",
+        "type": "phrase",
+        "translation": "因果建模",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（causal models、interventionism）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "category-theory",
+    "new_terms": [
+      {
+        "key": "adjoint functors",
+        "type": "phrase",
+        "translation": "伴随函子",
+        "grade": "A_direct"
+      },
+      {
+        "key": "natural transformations",
+        "type": "phrase",
+        "translation": "自然变换",
+        "grade": "A_direct"
+      },
+      {
+        "key": "categorical logic",
+        "type": "phrase",
+        "translation": "范畴逻辑",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 4 条（Category Theory、topos）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "consciousness-animal",
+    "new_terms": [
+      {
+        "key": "animal consciousness",
+        "type": "phrase",
+        "translation": "动物意识",
+        "grade": "A_direct"
+      },
+      {
+        "key": "distribution question",
+        "type": "phrase",
+        "translation": "分布问题",
+        "grade": "A_direct"
+      },
+      {
+        "key": "unlimited associative learning",
+        "type": "phrase",
+        "translation": "无限制联想学习",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（Sentience、associative learning）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "connectives-logic",
+    "new_terms": [
+      {
+        "key": "generalized consequence relation",
+        "type": "phrase",
+        "translation": "广义后承关系",
+        "grade": "A_direct"
+      },
+      {
+        "key": "conservative extension",
+        "type": "phrase",
+        "translation": "保守扩充",
+        "grade": "A_direct"
+      },
+      {
+        "key": "unique characterization",
+        "type": "phrase",
+        "translation": "唯一刻画",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（consequence relation、proof theory）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "curry-paradox",
+    "new_terms": [
+      {
+        "key": "curry sentence",
+        "type": "italic",
+        "translation": "柯里语句",
+        "grade": "A_direct"
+      },
+      {
+        "key": "structural contraction",
+        "type": "quoted",
+        "translation": "结构收缩",
+        "grade": "A_direct"
+      },
+      {
+        "key": "property abstraction",
+        "type": "phrase",
+        "translation": "属性抽象",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 3 条（Curry’s paradox、contraction axiom、substitution）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "consciousness-higher",
+    "new_terms": [
+      {
+        "key": "higher-order thought theory",
+        "type": "phrase",
+        "translation": "高阶思想理论",
+        "grade": "A_direct"
+      },
+      {
+        "key": "inner-sense theory",
+        "type": "italic",
+        "translation": "内感觉理论",
+        "grade": "A_direct"
+      },
+      {
+        "key": "self-representational theory",
+        "type": "italic",
+        "translation": "自我表征理论",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（higher-order theories、inner sense）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "content-teleological",
+    "new_terms": [
+      {
+        "key": "teleosemantic theories",
+        "type": "phrase",
+        "translation": "目的论语义学理论",
+        "grade": "A_direct"
+      },
+      {
+        "key": "distal content",
+        "type": "phrase",
+        "translation": "远端内容",
+        "grade": "A_direct"
+      },
+      {
+        "key": "content ascriptions",
+        "type": "phrase",
+        "translation": "内容归赋",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 1 条（teleosemantics）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "christiantheology-philosophy",
+    "new_terms": [
+      {
+        "key": "analytic theology",
+        "type": "phrase",
+        "translation": "分析神学",
+        "grade": "A_direct"
+      },
+      {
+        "key": "penal substitution",
+        "type": "phrase",
+        "translation": "刑罚代赎论",
+        "grade": "A_direct"
+      },
+      {
+        "key": "divine persons",
+        "type": "phrase",
+        "translation": "神圣位格",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 1 条（Trinity）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "connectionism",
+    "new_terms": [
+      {
+        "key": "hidden units",
+        "type": "phrase",
+        "translation": "隐藏单元",
+        "grade": "A_direct"
+      },
+      {
+        "key": "distributed representations",
+        "type": "phrase",
+        "translation": "分布式表征",
+        "grade": "A_direct"
+      },
+      {
+        "key": "predictive coding",
+        "type": "phrase",
+        "translation": "预测编码",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（connectionism、systematicity）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "content-causal",
+    "new_terms": [
+      {
+        "key": "disjunction problem",
+        "type": "phrase",
+        "translation": "析取问题",
+        "grade": "A_direct"
+      },
+      {
+        "key": "asymmetric dependency",
+        "type": "phrase",
+        "translation": "非对称依赖",
+        "grade": "A_direct"
+      },
+      {
+        "key": "content-determining causes",
+        "type": "phrase",
+        "translation": "内容决定原因",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（misrepresentation、teleosemantics）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "civic-education",
+    "new_terms": [
+      {
+        "key": "civic education",
+        "type": "quoted",
+        "translation": "公民教育",
+        "grade": "A_direct"
+      },
+      {
+        "key": "civic virtue",
+        "type": "phrase",
+        "translation": "公民德性",
+        "grade": "A_direct"
+      },
+      {
+        "key": "character education",
+        "type": "phrase",
+        "translation": "品格教育",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 3 条（citizenship、civic humanism、deliberative democracy）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "content-nonconceptual",
+    "new_terms": [
+      {
+        "key": "nonconceptual content",
+        "type": "phrase",
+        "translation": "非概念性内容",
+        "grade": "A_direct"
+      },
+      {
+        "key": "demonstrative concepts",
+        "type": "phrase",
+        "translation": "指示性概念",
+        "grade": "A_direct"
+      },
+      {
+        "key": "generality constraint",
+        "type": "phrase",
+        "translation": "普遍性约束",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 3 条（conceptual content、perceptual experience、nonconceptualism）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "consequence-medieval",
+    "new_terms": [
+      {
+        "key": "necessary truth-preservation",
+        "type": "phrase",
+        "translation": "必然保真",
+        "grade": "A_direct"
+      },
+      {
+        "key": "valid consequence",
+        "type": "phrase",
+        "translation": "有效后承",
+        "grade": "A_direct"
+      },
+      {
+        "key": "extrinsic middles",
+        "type": "phrase",
+        "translation": "外在中项",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（consequence relation、antecedent/consequent）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "computational-philosophy",
+    "new_terms": [
+      {
+        "key": "agent-based modeling",
+        "type": "phrase",
+        "translation": "基于主体的建模",
+        "grade": "A_direct"
+      },
+      {
+        "key": "epistemic landscape",
+        "type": "italic",
+        "translation": "认知景观",
+        "grade": "A_direct"
+      },
+      {
+        "key": "opinion polarization",
+        "type": "phrase",
+        "translation": "意见极化",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（simulation、social epistemology）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "contextualism-epistemology",
+    "new_terms": [
+      {
+        "key": "epistemic position",
+        "type": "phrase",
+        "translation": "认知立场",
+        "grade": "A_direct"
+      },
+      {
+        "key": "knowledge attributions",
+        "type": "phrase",
+        "translation": "知识归赋",
+        "grade": "A_direct"
+      },
+      {
+        "key": "subject sensitive",
+        "type": "person",
+        "translation": "主体敏感的",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（contextualism、epistemic luck）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "cardano",
+    "new_terms": [
+      {
+        "key": "celestial heat",
+        "type": "phrase",
+        "translation": "天体热",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 1 条（天体热）；TBX 键比对 2 条（sublunar world / sublunary world）；书名通行译法 1 条",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "constructive-empiricism",
+    "new_terms": [
+      {
+        "key": "empirically adequate",
+        "type": "phrase",
+        "translation": "经验适当",
+        "grade": "A_direct"
+      },
+      {
+        "key": "observable phenomena",
+        "type": "phrase",
+        "translation": "可观察现象",
+        "grade": "A_direct"
+      },
+      {
+        "key": "scientific image",
+        "type": "phrase",
+        "translation": "科学形象",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（constructive empiricism、observable）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "concept-emotion-india",
+    "new_terms": [
+      {
+        "key": "final liberation",
+        "type": "phrase",
+        "translation": "最终解脱",
+        "grade": "A_direct"
+      },
+      {
+        "key": "pure consciousness",
+        "type": "phrase",
+        "translation": "纯粹意识",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 2 条（最终解脱、纯粹意识）；TBX 变音折叠比对 2 条（puruṣa、vijñāna）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "creationism",
+    "new_terms": [
+      {
+        "key": "creation science",
+        "type": "person",
+        "translation": "神创科学",
+        "grade": "A_direct"
+      },
+      {
+        "key": "explanatory filter",
+        "type": "person",
+        "translation": "解释过滤器",
+        "grade": "A_direct"
+      },
+      {
+        "key": "literalism",
+        "type": "ism",
+        "translation": "字面主义",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（intelligent design、evolution）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "cassirer",
+    "new_terms": [
+      {
+        "key": "marburg school",
+        "type": "person",
+        "translation": "马堡学派",
+        "grade": "A_direct"
+      },
+      {
+        "key": "cultural sciences",
+        "type": "person",
+        "translation": "文化科学",
+        "grade": "A_direct"
+      },
+      {
+        "key": "mythical thought",
+        "type": "person",
+        "translation": "神话思维",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（neo-Kantianism、symbolic form）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "conscience-medieval",
+    "new_terms": [
+      {
+        "key": "deontic proposition",
+        "type": "quoted",
+        "translation": "道义命题",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 1 条（道义命题）；TBX 键比对 1 条（natural law）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "colonialism",
+    "new_terms": [
+      {
+        "key": "indigenous peoples",
+        "type": "person",
+        "translation": "土著人民",
+        "grade": "A_direct"
+      },
+      {
+        "key": "economic exploitation",
+        "type": "phrase",
+        "translation": "经济剥削",
+        "grade": "A_direct"
+      },
+      {
+        "key": "oriental despotism",
+        "type": "quoted",
+        "translation": "东方专制主义",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 3 条（colonialism、exploitation、imperialism）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "catharine-macaulay",
+    "new_terms": [],
+    "merges": [],
+    "basis": "persons.tbx 比对 3 名（均无键）；书名 2 条按通行译法；本件 0 入册",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "conscience",
+    "new_terms": [
+      {
+        "key": "moral authority",
+        "type": "phrase",
+        "translation": "道德权威",
+        "grade": "A_direct"
+      },
+      {
+        "key": "moral standard",
+        "type": "phrase",
+        "translation": "道德标准",
+        "grade": "A_direct"
+      },
+      {
+        "key": "motivational force",
+        "type": "phrase",
+        "translation": "动机力量",
+        "grade": "A_direct"
+      }
+    ],
+    "merges": [],
+    "basis": "直译 3 条；TBX 键比对 2 条（conscience、moral motivation）",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "sq2",
+    "slug": "crathorn",
+    "new_terms": [],
+    "merges": [],
+    "basis": "persons.tbx 比对 2 名（均已收录）；本件 0 入册",
+    "date": "2026-12-10",
+    "owner": "sq2"
+  }
+]

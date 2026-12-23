@@ -1,0 +1,122 @@
+# 撞形残余队列（2026-11-21 复算）
+
+口径：主译（去括注、去分号后段）规范化后同形的不同键；“保留原文／拉丁原文保留”为不译占位，非主译，不计撞形；依据列已记“撞形豁免”的组不再列。
+
+## 残余 0 组（0 键）
+
+## 已豁免 115 组
+- 《中论》 ← Mūlamadhyamakakārikā；Zhonglun
+- 《宗义摩尼鬘》 ← Nyāyasiddhāntamañjarī；Siddhānta-muktāvalī
+- 三段论 ← qiyāsāt；syllogism
+- 义 ← artha；yi
+- 义务 ← obligation；taklīf
+- 事情本身 ← nafs al-ʾamr；Sache selbst
+- 仁爱 ← benevolence；caritas；Wohlwollen
+- 伴随项 ← concomitant；lawāzim
+- 体验 ← Erlebnis；lived experience
+- 倾向属性 ← dispositional property；saṃskāra
+- 偶性 ← accidents；aʿrāḍ
+- 共同感 ← ḥiss mushtarak；sensus communis
+- 共相 ← general characteristic；universal / universals
+- 内涵 ← connotation；Gehalt；intension
+- 再体验 ← nacherleben；re-experiencing
+- 冲力 ← impetus；vega
+- 历史主义 ← historicism；historism
+- 历史化 ← historicization；Vergeschichtlichung
+- 历史性 ← Geschichtlichkeit；historicity
+- 同化 ← assimilation；tashbīh
+- 四句 ← catuṣ-koṭi；tetralemma
+- 回忆 ← anamnesis；commemorari
+- 回返 ← epistrophe；reversion
+- 图式 ← schema；scheme
+- 墨西哥性 ← lo mexicano；Mexicanness
+- 存在 ← being；bhāva；existence
+- 宗 ← pakṣa；sādhya
+- 定义 ← definition；ḥadd；lakṣaṇa；taʿārīf
+- 实体 ← dravya；entity；jawhar；substance
+- 实践哲学 ← philosophy of praxis；practical philosophy
+- 实践智慧 ← phronêsis；practical wisdom
+- 属性 ← Attributes；property；ṣifāt
+- 平等 ← equality；isonomia
+- 幸福 ← eudaimonia；Happiness
+- 弹性 ← resiliency；sthitisthāpaka
+- 影像 ← eidôla；idola；Indalmoi；phantasmata；simulacra
+- 德性 ← aretê；virtue
+- 心 ← citta；qalb
+- 必然存在者 ← necessary being；wājib al-wujūd
+- 性质 ← guṇa；quality
+- 恒常 ← niyata；permanence
+- 情感 ← emotion；Gefühl；sentiment
+- 想象 ← Imagination；phantasia(经院内感官语境)
+- 意义 ← Bedeutung；maʿnā
+- 意志薄弱 ← akrasia；weakness of will
+- 意识 ← consciousness；manovijñāna
+- 感觉 ← aisthêseis；Empfindung；Sensation
+- 承认 ← acknowledgement (Anerkennung)；recognition (Ricoeur)
+- 指数 ← exponential；index number
+- 探究 ← historiê；skeptosunê
+- 数 ← aʿdād；saṃkhyā(数目)；shu (number)
+- 无分别 ← nirvikalpaka；niṣprakāraka
+- 无常 ← anitya；impermanence；mujō
+- 无我 ← anātman；nairātmya
+- 无穷倒退 ← anavasthā；infinite regress
+- 时 ← kāla；shi (timeliness)
+- 明证性 ← evidence (Evidenz)；evidentness
+- 显现 ← apparentia；manifestation；to phainomenon
+- 智慧 ← Ḥikmah；Wisdom
+- 本体论 ← ontology；ontology (Leśniewski)
+- 本原 ← arché；mabādiʾ
+- 本质 ← essence；quiddity
+- 样态 ← condicio (condiciones)；mode；paryāya
+- 概念化 ← Conceptualization；taṣawwur
+- 模仿 ← imitation；mimesis
+- 次级原因 ← sabab；secondary causes
+- 殊相 ← particular；singularia
+- 注意 ← animadversio；attention
+- 泼墨 ← haboku；hatsuboku
+- 流入 ← āsrava；influx (celestial)
+- 流溢 ← emanation；fayd；prohodos
+- 测试 ← test (dynamic semantics)；test (program)
+- 灵魂 ← psuchê (ψυχή)；soul
+- 疑 ← doubt(the tshom)；saṃśaya
+- 直观 ← Anschauung；intuition
+- 直觉 ← ḥads；intuition (ethical)
+- 相称性 ← proportionality (double effect)；proportionality (of blame)
+- 知觉 ← perception；pratyakṣa(感官知觉义)
+- 知识 ← epistêmê；scientia
+- 确认 ← ascertainment；corroboration
+- 社会建构论 ← social constructionism；social constructivism
+- 类比推理 ← analogical reasoning；qiyās
+- 精气 ← spirits；spiritus
+- 精神 ← Geist；jingshen
+- 约定 ← nomos；saṅketa
+- 终极实在 ← ḥaqīqa；ultimate reality
+- 经验 ← Erfahrung；Experience
+- 经验美学 ← empirical aesthetics；Erfahrung-Ästhetik
+- 结合 ← copulation (copulatio)；sunkrisis
+- 综合 ← synthesis；tarkīb
+- 能别 ← prakāra；viśeṣaṇa
+- 自我 ← ātman；jīva
+- 自我保存 ← conservatio sui；self-preservation
+- 自我认识 ← autognosis；self-knowledge
+- 自然 ← phusis；ziran
+- 自立 ← self-reliance；standing-in-itself
+- 自证 ← reflexive awareness；svasaṃvedana
+- 范畴 ← category；tattva
+- 茶道 ← chadō；sadō
+- 蕴涵 ← entailment；implication
+- 虚空 ← ākāśa；void
+- 补特伽罗 ← pudgala(佛教补特伽罗义)；pudgala(耆那教物质义)
+- 表象 ← phantasia；Vorstellung
+- 解释 ← Account；interpretation；tafsīr
+- 认知 ← buddhi；cognitio；cognition；cognizing (Erkennen)；jñāna
+- 设定 ← positing (Setzung)；positio
+- 证言 ← śabda；testimony
+- 词 ← kalima；pada
+- 运动 ← karma(胜论句义)；kinêsis
+- 量 ← maqādīr；pramāṇa；quantity
+- 错觉 ← illusion；Täuschung
+- 阿毗达磨 ← Abhidhamma；Abhidharma
+- 非存在 ← abhāva(胜论句义)；al-lays
+- 非确定性 ← indeterminacy；non-determinism
+- 鬼神 ← gui-shen；kishin

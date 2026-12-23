@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Anglican church	phrase	39	12	2	B_check	term_shape	A_direct	圣公会
+Aristotle uses	phrase	39	27	2	B_check	term_shape	C_deferred	
+Aristotle’s doctrine	phrase	39	32	2	B_check	term_shape	C_deferred	
+Aristotle’s syllogistic	phrase	39	21	2	B_check	term_shape	A_direct	亚里士多德的三段论
+Black Man	phrase	39	21	2	B_check	term_shape	C_deferred	
+Carnap sentence	phrase	39	5	2	B_check	term_shape	R_registered	
+Cartesian view	phrase	39	27	2	B_check	term_shape	C_deferred	
+Cheryl’s Birthday	phrase	39	2	2	B_check	term_shape	C_deferred	
+Chinese tradition	phrase	39	17	2	B_check	term_shape	C_deferred	
+Confucian texts	phrase	39	12	2	B_check	term_shape	C_deferred	
+Continental tradition	phrase	39	20	2	B_check	term_shape	C_deferred	
+Deduction Systems	phrase	39	19	2	B_check	term_shape	C_deferred	
+English-speaking world	phrase	39	34	2	B_check	term_shape	C_deferred	
+God without	phrase	39	38	2	B_check	term_shape	C_deferred	
+Hegel’s view	phrase	39	10	2	B_check	term_shape	C_deferred	
+Husserl’s phenomenology	phrase	39	27	2	B_check	term_shape	A_direct	胡塞尔现象学
+It’s worth noting	phrase	39	29	3	B_check	term_shape	C_deferred	
+Kant’s notion	phrase	39	25	2	B_check	term_shape	C_deferred	
+Large Language Models	phrase	39	26	3	B_check	term_shape	R_registered	
+Martini Bonadeo	phrase	39	7	2	B_check	term_shape	I_person	
+Propositional Attitude Reports	phrase	39	22	3	B_check	term_shape	A_direct	命题态度报告
+isomorphisms	ism	39	26	1	B_check	term_shape	R_registered	
+Alternative approaches	phrase	38	35	2	B_check	term_shape	C_deferred	
+Barcan Marcus	phrase	38	15	2	B_check	term_shape	I_person	
+Black Skin White	phrase	38	7	3	B_check	term_shape	W_work	
+Borel sets	phrase	38	8	2	B_check	term_shape	A_direct	博雷尔集
+Egalitarian-liberal feminists	phrase	38	1	2	B_check	term_shape	C_deferred	
+Hume’s view	phrase	38	25	2	B_check	term_shape	C_deferred	
+Modal fictionalists	phrase	38	4	2	B_check	term_shape	A_direct	模态虚构主义者
+Plato’s Parmenides	phrase	38	21	2	B_check	term_shape	W_work	
+Public Announcement Logic	phrase	38	9	3	B_check	term_shape	A_direct	公开宣告逻辑
+Suzy’s throw	phrase	38	5	2	B_check	term_shape	C_deferred	
+Wilhelm Leibniz	phrase	38	27	2	B_check	term_shape	I_person	
+extra-mental reality	phrase	38	17	2	B_check	term_shape	A_direct	心外实在
+individual well-being	phrase	38	23	2	B_check	term_shape	A_direct	个体福祉
+mathematical Platonism	phrase	38	14	2	B_check	term_shape	A_direct	数学柏拉图主义
+mitigated skepticism	phrase	38	4	2	B_check	term_shape	A_direct	温和怀疑论
+model-theoretic semantics	phrase	38	17	2	B_check	term_shape	A_direct	模型论语义学
+modern terminology	phrase	38	32	2	B_check	term_shape	C_deferred	
+moral anti-realism	phrase	38	11	2	B_check	term_shape	A_direct	道德反实在论
+natural teleology	phrase	38	15	2	B_check	term_shape	A_direct	自然目的论
+perceptual consciousness	phrase	38	17	2	B_check	term_shape	A_direct	知觉意识
+prereflective self-consciousness	phrase	38	1	2	B_check	term_shape	A_direct	前反思自我意识
+three-dimensional space	phrase	38	24	2	B_check	term_shape	A_direct	三维空间
+American women	phrase	37	15	2	B_check	term_shape	C_deferred	
+Ann believes	phrase	37	5	2	B_check	term_shape	C_deferred	
+Aristotle Metaphysics	phrase	37	26	2	B_check	term_shape	W_work	
+Cauchy surface	phrase	37	3	2	B_check	term_shape	A_direct	柯西面
+Christian theologians	phrase	37	25	2	B_check	term_shape	C_deferred	
+God’s eternal	phrase	37	16	2	B_check	term_shape	C_deferred	
+God’s permission	phrase	37	2	2	B_check	term_shape	C_deferred	
+God’s transcendence	phrase	37	10	2	B_check	term_shape	A_direct	上帝的超越性
+Greek tradition	phrase	37	26	2	B_check	term_shape	C_deferred	
+Green thinks	phrase	37	2	2	B_check	term_shape	C_deferred	
+Islamic philosophers	phrase	37	24	2	B_check	term_shape	C_deferred	
+Kant’s categorical	phrase	37	32	2	B_check	term_shape	C_deferred	
+Locke claims	phrase	37	13	2	B_check	term_shape	C_deferred	
+Lockean thesis	phrase	37	9	2	B_check	term_shape	A_direct	洛克式论题
+Mind Brain	phrase	37	22	2	B_check	term_shape	C_deferred	
+Recent attempts	phrase	37	35	2	B_check	term_shape	C_deferred	
+Russell’s view	phrase	37	29	2	B_check	term_shape	C_deferred	
+Something analogous	phrase	37	29	2	B_check	term_shape	C_deferred	
+White men	phrase	37	18	2	B_check	term_shape	C_deferred	
+behaviourism	ism	37	13	1	B_check	term_shape	R_registered	
+monadic second-order	phrase	37	9	2	B_check	term_shape	C_deferred	
+non-ideal theory	phrase	37	20	2	B_check	term_shape	A_direct	非理想理论
+sea-battle tomorrow	phrase	37	8	2	B_check	term_shape	C_deferred	
+Ancient Greek Geometry	phrase	36	10	3	B_check	term_shape	A_direct	古希腊几何学
+Austrian school	phrase	36	10	2	B_check	term_shape	A_direct	奥地利学派
+Book Arguments	phrase	36	11	2	B_check	term_shape	C_deferred	
+Buddhist philosophical	phrase	36	20	2	B_check	term_shape	C_deferred	
+Cartesian physics	phrase	36	17	2	B_check	term_shape	A_direct	笛卡尔物理学
+Chinese philosophical	phrase	36	20	2	B_check	term_shape	C_deferred	
+Confucian thought	phrase	36	17	2	B_check	term_shape	A_direct	儒家思想
+Darwinian evolution	phrase	36	21	2	B_check	term_shape	A_direct	达尔文进化
+Debates surrounding	phrase	36	32	2	B_check	term_shape	C_deferred	
+God’s relation	phrase	36	20	2	B_check	term_shape	C_deferred	
+Historical evidence	phrase	36	31	2	B_check	term_shape	C_deferred	
+Impossibility results	phrase	36	7	2	B_check	term_shape	A_direct	不可能性结果
+John believes	phrase	36	16	2	B_check	term_shape	C_deferred	
+Kant’s categorical imperative	phrase	36	31	3	B_check	term_shape	A_direct	康德的定言命令
+Maxwell’s theory	phrase	36	14	2	B_check	term_shape	A_direct	麦克斯韦理论
+Mill thinks	phrase	36	3	2	B_check	term_shape	C_deferred	
+Particular theories	phrase	36	29	2	B_check	term_shape	C_deferred	
+Platonic tradition	phrase	36	24	2	B_check	term_shape	C_deferred	
+Possibilism-Actualism	ism	36	15	1	B_check	term_shape	C_deferred	
+Song dynasty	phrase	36	17	2	B_check	term_shape	A_direct	宋朝
+Theorem holds	phrase	36	29	2	B_check	term_shape	C_deferred	
+Zermelo set	phrase	36	9	2	B_check	term_shape	C_deferred	
+Zermelo set theory	phrase	36	9	3	B_check	term_shape	A_direct	策梅洛集合论
+act-consequentialist counterpart	phrase	36	1	2	B_check	term_shape	C_deferred	
+early twentieth-century	phrase	36	33	2	B_check	term_shape	C_deferred	
+linguistic nativism	phrase	36	5	2	B_check	term_shape	A_direct	语言先天论
+non-human animal	phrase	36	24	2	B_check	term_shape	A_direct	非人动物
+non-natural properties	phrase	36	8	2	B_check	term_shape	A_direct	非自然属性
+political autonomy	phrase	36	16	2	B_check	term_shape	A_direct	政治自主性
+self-evident proposition	phrase	36	6	2	B_check	term_shape	A_direct	自明命题
+special relationships	phrase	36	13	2	B_check	term_shape	A_direct	特殊关系
+traditional epistemology	phrase	36	24	2	B_check	term_shape	A_direct	传统认识论
+two-place relation	phrase	36	28	2	B_check	term_shape	A_direct	二元关系

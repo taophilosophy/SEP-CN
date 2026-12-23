@@ -1,0 +1,25 @@
+{
+  "slug": "blame",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T04:14:59Z",
+  "version_pin": {
+    "pubinfo_date": "Aug 30, 2024",
+    "archive_edition": "Fall 2025",
+    "sha256": "72948a8185228a62021105140876e3cf5dafdaa1f8e6235e21e04d353a082844"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/b/blame.md"
+  ],
+  "scope_files": [
+    "en/b/blame.md"
+  ]
+}

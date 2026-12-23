@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b11",
+  "scope": {
+    "slugs": [
+      "carnap"
+    ],
+    "note": "I-c B11 批：卡尔纳普 10 条"
+  },
+  "terms": [
+    {
+      "key": "constitution system",
+      "target": "构造系统",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；《世界的逻辑构造》构造系统",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "卡尔纳普《世界的逻辑构造》中以基本经验为起点逐层构造概念的系统"
+    },
+    {
+      "key": "logical foundations",
+      "target": "逻辑基础",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以逻辑构造为科学知识提供基础的主张"
+    },
+    {
+      "key": "analytic-synthetic distinction",
+      "target": "分析—综合区分",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "分析命题与综合命题之间的划分"
+    },
+    {
+      "key": "logical syntax of language",
+      "target": "语言的逻辑句法",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以形式化方式刻画语言表达式句法结构的理论"
+    },
+    {
+      "key": "theoretical concepts",
+      "target": "理论概念",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "科学理论中不直接指涉可观察对象的理论词项所表达的概念"
+    },
+    {
+      "key": "phenomenalist constitution",
+      "target": "现象主义构造",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "把一切概念还原构造为直接经验要素的进路"
+    },
+    {
+      "key": "ramsey sentence",
+      "target": "拉姆齐语句",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以存在量化消去理论词项、保留观察后承的语句"
+    },
+    {
+      "key": "intensional semantics",
+      "target": "内涵语义学",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以内涵或可能世界刻画表达式意义的语义学"
+    },
+    {
+      "key": "linguistic framework",
+      "target": "语言框架",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "规定对象域与话语规则的记号系统"
+    },
+    {
+      "key": "elementary experiences",
+      "target": "基本经验",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "构造系统中作为原初要素的个体瞬间经验"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9346）",
+    "render_check": "up_to_date（entries=9346）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b11.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

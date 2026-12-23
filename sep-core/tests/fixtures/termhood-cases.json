@@ -1,0 +1,1405 @@
+{
+ "source": "tools/term_harvest.py termhood_ok",
+ "cases": [
+  {
+   "en": "b. For",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "b. The",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Yahyà ibn Yusuf Ibn Tashfin",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Abū al-Walīd Muḥammad ibn Aḥmad Ibn Rushd",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Abu Nasr al-Fath Ibn Muhammad Ibn Khaqan",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Ali Ibn Yusuf Ibn Tashfin",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "ibn Yusuf Ibn Tashfin",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Thābit b. Qurra",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Hasan ʿAlī b. Hārūn al-Zanjānī",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Zayd b. Rifāʿa",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Ali b. Abi Talib",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Gershom b. Solomon",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Ibn Tibbon",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Ken Binmore",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Ibn Mattawayh",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Ibn Hawshab",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Ibn Khaqan-Q",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "al-Maṭālib al-ʿĀliyah",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Abdallāh Zunuzī",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Ibn Jabirul",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Binswanger Clinic",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Zaki al-Din al-Birzali",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "al-Kindī RAKAF",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Like al-Naẓẓām",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Imām al-Ḥaramayn al-Juwaynī",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Joseph Ibn Aqnin",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "Kitab al-Hadiqa",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "是非",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "知",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "利",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "有",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "成",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "五行",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "為",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "一",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "而",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "自然從於觀行、相似以入分證",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "一二三",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "於",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "有若",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "是而然",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "所以然之故",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "理",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "推",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "噬嗑",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "經方",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "形貌",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "為諸經之王",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "周易本義",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "勢",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "保精",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "國",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "子夏",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "天主",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "芸道",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "靜坐存心",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "份",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "глотать",
+   "type": "cyrillic",
+   "ok": true
+  },
+  {
+   "en": "лгать",
+   "type": "cyrillic",
+   "ok": true
+  },
+  {
+   "en": "मानसार",
+   "type": "devanagari",
+   "ok": true
+  },
+  {
+   "en": "über die",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Śāntarakṣita argues",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "logic Väänänen väänänen-",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "distinction biàn",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Begründung der",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "kalām view",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "conceptual consideration iʿtibār",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "gödel- Gödel",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "example Poincaré",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Gödel originally",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Böckenförde böckenförde-",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "itself Leśniewski",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "arising pratītyasamutpāda",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "intelligence noēsis",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Jñānagarbha explains",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Dao",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Ṛgveda",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "vichār",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "technitês",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Gemüthsbewegungen",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Gegenständlichkeit",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Śrīgupta’s Introduction",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "way young",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "genê tôn katêgoriôn",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Geometrie und Erfahrung",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Forderung",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Ausbildung",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Yang Väänänen",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Beltrán Vergara Silva",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "pièces d’occasion",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "κ,λ",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "ᾅδης",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "δημιουργὸς",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "ἀδοξάστως",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "φρονησις",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "τὰ πρός τι",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "σμος",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "δάπτοντες",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "Ἀπορίαι καὶ λύσεις",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "συμπτώματα",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "πήληξ",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "γενεθλιαλογία",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "λέγων",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "μεταξύ",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "ιδέα",
+   "type": "greek",
+   "ok": true
+  },
+  {
+   "en": "אלפכר",
+   "type": "hebrew",
+   "ok": true
+  },
+  {
+   "en": "יהוה",
+   "type": "hebrew",
+   "ok": true
+  },
+  {
+   "en": "determinism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "retributivism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "antagonism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "cynicism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "naturalisms",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "libertinism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "non-determinism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "anti-representationalism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "mechanicism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "anti-dogmatism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "specialism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "memory-scepticism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "synchronisms",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "universalisms",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "inclinationism",
+   "type": "ism",
+   "ok": true
+  },
+  {
+   "en": "right",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "whole",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "identical",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "partial computable function",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "partly",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "Quaest Top",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "Human All Too Human",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "for-",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "kind iff any",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "Reject PLC-",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "Caretta caretta",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "Reed Reed",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "implies not-",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "partial predicate",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "l’art pour l’art",
+   "type": "italic",
+   "ok": false
+  },
+  {
+   "en": "priori",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Descent of Man",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "LH",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "episodic",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "modus significandi",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Book of Poetry",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "independence model",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Fisherian gradualism",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "attributor theory",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "causal quantum theories",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Blur",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Kepler's Geometrical Cosmology",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "rule-based",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "wirkliche Wesen",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Athenaeumsfragment",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "Possible Worlds",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Pope John",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Scottish Philosophy",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Evolutionary Synthesis",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Unextended Complexes",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Jorge Millas",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Van Kerkhove",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Ordinal Independence",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Wightman QFT",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Digital Services",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Christopher Wren",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Johnson King",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Chance Trust",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "García Deister",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "Expert Consensus",
+   "type": "person",
+   "ok": true
+  },
+  {
+   "en": "cdot cdot",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "psi rightarrow",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "now widely",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "amp neg amp",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "Chang chang-",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "Sider sider-",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "O’Neill o’neill-",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "fully explained",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "nature note-",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "many generations",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "Tadros tadros-",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "many languages",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "partial information",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "neg textrm",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "merely theoretical",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "human beings",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "unmoved mover",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "abstract ideas",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "positive liberty",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "Jewish people",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "per cent",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "world beyond",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "concrete reality",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "best account",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "related phenomena",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "alternative conceptions",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "analogical inference",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "within human",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "morally relevant features",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "negative emotional",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "rule",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "universal",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "word",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "Socrates is wise",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "Zayd’s declarative is true",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "click click click",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "top down",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "Everything is false",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "negation of the negation",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "Tweety is bird",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "Socrates is white",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "White horses are horses",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "books are paperbacks",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "ket",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "Pegasus doesn’t exist",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "mental properties",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "universal love",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "sympathy",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "relativist",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "ideal explanatory text",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "good sense",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "constructional systems",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "absolute loves",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "Giorgione",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "civic hope",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "practical bearings",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "shallow explanations",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "shaping",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "sufficientness postulate",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "existence-entailing properties",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "Life and Works",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Ammonius as Aristotelian Commentator",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Background and Scientific Context",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Syntax and parsing",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Knowledge of First Principles",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Characteristics of Chinese Ethics",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Game Theory and Contractarianism",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Necessary and Determinate Identities",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Trajectories in Kierkegaard Scholarship",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Quantifiers in Modal Logic",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Models and Theory",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Semeiotic and Logic",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "psychopathology supplement",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "paradoxes supplement",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Objections to Stevenson’s Emotivism",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "biodiversity",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Atheism Materialism",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Consequentializing",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Flavors of Adaptationism",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Dispute with Kant",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Common Knowledge Attainable",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Motivations for Dialetheism",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Feyerabend’s Early Life",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Word on Method",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "lambert-auxerre",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Opinion Conviction Belief",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Constructing the Problem",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Classical Near-side Pragmatics",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Relevance of Newman",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Principles of Sociology",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "good",
+   "type": "quoted",
+   "ok": false
+  },
+  {
+   "en": "supervenience",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "Ṣadrā",
+   "type": "quoted",
+   "ok": true
+  },
+  {
+   "en": "Nō",
+   "type": "italic",
+   "ok": true
+  },
+  {
+   "en": "natural kind",
+   "type": "phrase",
+   "ok": true
+  },
+  {
+   "en": "good true",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "theory Instead",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "\\langle x \\rangle",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "the argument is valid",
+   "type": "phrase",
+   "ok": false
+  },
+  {
+   "en": "之",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "之乎者也",
+   "type": "cjk",
+   "ok": false
+  },
+  {
+   "en": "仁",
+   "type": "cjk",
+   "ok": true
+  },
+  {
+   "en": "Introduction",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "Descartes and Ethics",
+   "type": "topic",
+   "ok": false
+  },
+  {
+   "en": "problem of evil",
+   "type": "topic",
+   "ok": true
+  },
+  {
+   "en": "Künne chap",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "Gödel’s inner model",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "disciple Kamalaśīla",
+   "type": "foreign",
+   "ok": false
+  },
+  {
+   "en": "b. For",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "Leiden: Brill",
+   "type": "arabic",
+   "ok": false
+  },
+  {
+   "en": "al-Fārābī",
+   "type": "arabic",
+   "ok": true
+  },
+  {
+   "en": "dasein",
+   "type": "foreign",
+   "ok": true
+  },
+  {
+   "en": "Being and Time",
+   "type": "phrase",
+   "ok": true
+  }
+ ]
+}

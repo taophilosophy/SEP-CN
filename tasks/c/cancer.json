@@ -1,0 +1,25 @@
+{
+  "slug": "cancer",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:08:30Z",
+  "version_pin": {
+    "pubinfo_date": "Oct 23, 2023",
+    "archive_edition": "Winter 2025",
+    "sha256": "59639a4007a05507faaeb98c3331ee9158bf14eaebdb094b71770c0d4350c196"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/c/cancer.md"
+  ],
+  "scope_files": [
+    "en/c/cancer.md"
+  ]
+}

@@ -1,0 +1,1108 @@
+{
+  "checked_at": "2026-12-01T12:49:01Z",
+  "reports": [
+    {
+      "slug": "jaina-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:48:50Z"
+    },
+    {
+      "slug": "james",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2017",
+          "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/quantum-bayesian/ >. \n\n Jackman",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "y repeated, tends to perpetuate itself ...” (PP 116).\nHabits are useful in diminis",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:48:50Z"
+    },
+    {
+      "slug": "james-mill",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:48:51Z"
+    },
+    {
+      "slug": "james-viterbo",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "n Côté,\nA., & Pickavé, M. (eds.), 2018, pp.127–167. \n\n Ruello, F., 1970, “L’analogie",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "in\nitself cannot love God in this way (...). For if it could, it would\nnot need to",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:48:51Z"
+    },
+    {
+      "slug": "james-ward",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:48:51Z"
+    },
+    {
+      "slug": "japanese-aesthetics",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 1,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:48:51Z"
+    },
+    {
+      "slug": "japanese-confucian",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:48:51Z"
+    },
+    {
+      "slug": "japanese-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Allocation \n\n \nAllocation",
+          "ctx": "inance in the Japanese milieu. \n\n 2.3.1 Allocation \n\n \nAllocation is the most compromising form of philos",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Relegation \n\n \nRelegation",
+          "ctx": "ation (see Section 4.1\nbelow.) \n\n 2.3.2 Relegation \n\n \nRelegation assimilates an opposing view by concedi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Hybridization \n\n \nHybridization",
+          "ctx": "Buddhist metaphysical truths. \n\n 2.3.3 Hybridization \n\n \nHybridization is a third form of assimilation that le",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Confucianism \n\n \nConfucianism",
+          "ctx": "fucianism, however. \n\n 4.3.1 Edo-period Confucianism \n\n \nConfucianism had been part of Japan’s intellectual t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Philosophy Philosophy",
+          "ctx": "sophies  \n\n Comparative and Continental Philosophy Philosophy East and\nWest  \n\n  Tetsugaku. Internati",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 30,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 57
+      },
+      "checked_at": "2026-12-01T12:48:52Z"
+    },
+    {
+      "slug": "japanese-pure-land",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:48:52Z"
+    },
+    {
+      "slug": "japanese-zen",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.4",
+          "ctx": "volved in meditation. (See Yuasa, 1993, pp.47–60.) \n\n 3.3 The Adjustment of the Mind",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:48:52Z"
+    },
+    {
+      "slug": "jaspers",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T12:48:52Z"
+    },
+    {
+      "slug": "jayaraasi",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and and",
+          "ctx": "ings and omniscience; rejects ritualism and and the\npurposefulness of religious cult, r",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 4,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T12:48:53Z"
+    },
+    {
+      "slug": "jefferson",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2012",
+          "ctx": "< https://plato.stanford.edu/archives/win2012/entries/race/ >. \n \n Jordan, W., 1969,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 29,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:48:53Z"
+    },
+    {
+      "slug": "joane-petrizi",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 2,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:48:53Z"
+    },
+    {
+      "slug": "johann-fichte",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:48:54Z"
+    },
+    {
+      "slug": "johann-herbart",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "will\nwill",
+          "ctx": ", the fact that under like stimuli, the will\nwill will like actions (SW II: 91–2). In thi",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 14,
+        "math_inline": 133,
+        "math_display": 11,
+        "tables": 1,
+        "headings": 66
+      },
+      "checked_at": "2026-12-01T12:48:54Z"
+    },
+    {
+      "slug": "johann-sturm",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:48:54Z"
+    },
+    {
+      "slug": "john-italos",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:48:54Z"
+    },
+    {
+      "slug": "john-norris",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ideas of body, we understand that \n\n \n...one and the same Substance, may have dif",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:48:55Z"
+    },
+    {
+      "slug": "john-salisbury",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:48:55Z"
+    },
+    {
+      "slug": "jury-theorems",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2020",
+          "ctx": "https://plato.stanford.edu/archives/spr2020/entries/physics-Rpcc/  . \n \n Hong, Lu a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2013",
+          "ctx": "https://plato.stanford.edu/archives/win2013/entries/social-choice / . \n \n List, Chr",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/belief-merging/ >. \n \n Pivato,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 10,
+        "math_inline": 280,
+        "math_display": 4,
+        "tables": 2,
+        "headings": 43
+      },
+      "checked_at": "2026-12-01T12:48:55Z"
+    },
+    {
+      "slug": "justep-coherence",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 10,
+        "math_inline": 219,
+        "math_display": 9,
+        "tables": 4,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T12:48:56Z"
+    },
+    {
+      "slug": "justep-foundational",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T12:48:56Z"
+    },
+    {
+      "slug": "justep-intext",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sup1",
+          "ctx": ",\n Canadian Journal of Philosophy , 39 (sup1): 149–87.\n  \n\n Hinton, J. M., 1973,  Ex",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2025",
+          "ctx": "< https://plato.stanford.edu/archives/fall2025/entries/justep-intext/ >.\n [This was th",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T12:48:56Z"
+    },
+    {
+      "slug": "justice",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Justice \n\n \nJustice",
+          "ctx": "2.4 Comparative versus Non-Comparative Justice \n\n \nJustice takes a comparative form when to determ",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Gauthier \n\n \nGauthier",
+          "ctx": "of Gauthier, Rawls and Scanlon. \n\n 5.1 Gauthier \n\n \nGauthier (1986) presents the social contract as",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Scanlon \n\n \nScanlon",
+          "ctx": "ch. 9 for a\ncritical appraisal). \n\n 5.3 Scanlon \n\n \nScanlon (1998) does not attempt to deliver a th",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 34,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T12:48:56Z"
+    },
+    {
+      "slug": "justice-bad-luck",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2019",
+          "ctx": "< https://plato.stanford.edu/archives/win2019/entries/moral-responsibility/ >. \n\n Tan",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Luck \n\n \nLuck",
+          "ctx": "1. Different Kinds of Luck \n\n \nLuck is a pervasive feature of human life (W",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Low \n   Low",
+          "ctx": "istribution of rewards   \n \n   Adam \n   Low \n   Low \n   10 \n   17.5   \n \n   Beatrice \n   Hi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "High \n   High",
+          "ctx": "ow \n   10 \n   17.5   \n \n   Beatrice \n   High \n   High \n   30 \n   22.5   \n \n   Claude \n   Low",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Low \n   Low",
+          "ctx": "i-\n \nbution of rewards   \n \n   Adam \n   Low \n   Low \n   High \n   High \n   10 \n   ?",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "High \n   High",
+          "ctx": "ewards   \n \n   Adam \n   Low \n   Low \n   High \n   High \n   10 \n   ?   \n \n   Beatrice \n   High",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "High \n   High",
+          "ctx": "High \n   10 \n   ?   \n \n   Beatrice \n   High \n   High \n   Low \n   Low \n   30 \n   ?   \n \n   Cl",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Low \n   Low",
+          "ctx": "Beatrice \n   High \n   High \n   Low \n   Low \n   30 \n   ?   \n \n   Claude \n   Low",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "High \n   High",
+          "ctx": "30 \n   ?   \n \n   Claude \n   Low \n   High \n   High \n   High \n   20 \n   ?   \n \n   Dorothy",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Low \n   Low",
+          "ctx": "20 \n   ?   \n \n   Dorothy \n   High \n   Low \n   Low \n   Low \n   20 \n   ?   \n \n\n \nIt no long",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "an point of view (Lippert-Rasmussen 2015a,b;\nLippert-Rasmussen 2018). If so, luck e",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "timacy—“the property something has when... no\none has a just grievance against it”",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:48:57Z"
+    },
+    {
+      "slug": "justice-climate",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:48:57Z"
+    },
+    {
+      "slug": "justice-distributive",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "details of\nthese principles see Nozick, pp.149–182.) The principle of\njustice in tra",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "nd in their work activity (Sadurski 1985a,b, Milne 1986).  \n\n Compensation: People",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "nd spill\nit in the sea so its molecules... mingle evenly throughout the sea, do\nI",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "situations\nand injustices done in them... and information about the actual course",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ormation about what would have occurred...\nif the injustice had not taken place. I",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T12:48:57Z"
+    },
+    {
+      "slug": "justice-global",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2013",
+          "ctx": "=\n<https://plato.stanford.edu/archives/win2013/entries/international-justice/>. \n\n Blo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2013",
+          "ctx": "=\n<https://plato.stanford.edu/archives/fall2013/entries/cosmopolitanism/>. \n\n Knight, C",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2012",
+          "ctx": "=\n<https://plato.stanford.edu/archives/fall2012/entries/world-government/>. \n\n –––, 201",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2021",
+          "ctx": "=\n<https://plato.stanford.edu/archives/sum2021/entries/justice-intergenerational/>.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2010",
+          "ctx": "=\n<https://plato.stanford.edu/archives/sum2010/entries/nationalism/>. \n\n Moellendorf,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2014",
+          "ctx": "=\n<https://plato.stanford.edu/archives/spr2014/entries/rights-human/>. \n\n Nine, C., 20",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2008",
+          "ctx": "=\n<https://plato.stanford.edu/archives/fall2008/entries/war/>. \n\n Owen, D., 2020,  What",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2018",
+          "ctx": "=\n<https://plato.stanford.edu/archives/spr2018/entries/feminism-globalization/>. \n\n Pa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "=\n<https://plato.stanford.edu/archives/sum2018/entries/climate-science/>. \n\n Persad, G",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 70,
+        "external_links": 22,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T12:48:57Z"
+    },
+    {
+      "slug": "justice-healthcareaccess",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "any any",
+          "ctx": "rization a positive ideal—for example,\n“any any two persons of comparable health status",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T12:48:58Z"
+    },
+    {
+      "slug": "justice-inequality-health",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "eaay0214",
+          "ctx": "and\nMechanisms”,  Science , 370(6522): eaay0214.\n  \n\n Sangiovanni, Andrea, 2007, “Globa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:48:58Z"
+    },
+    {
+      "slug": "justice-intergenerational",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "mqaf023",
+          "ctx": "ce , 23(2): 291-307.\n doi: 10.1093/jicj/mqaf023  \n \n Oberdiek, John, 2012, “The Moral S",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "Philosophy, 1(1): 72-104. doi:\n10.16995/pp.15252 \n\n Casal, Paula and Andrew Williams",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 13,
+        "math_inline": 13,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:48:59Z"
+    },
+    {
+      "slug": "justice-moral-psych",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2014",
+          "ctx": "L=< https://plato.stanford.edu/archives/fall2014/entries/justice-distributive/ >. \n \n Le",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 11,
+        "math_inline": 5,
+        "math_display": 0,
+        "tables": 7,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T12:48:59Z"
+    },
+    {
+      "slug": "justice-retributive",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2013",
+          "ctx": "< https://plato.stanford.edu/archives/sum2013/entries/legal-punishment/ >. \n \n –––, 2",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2024",
+          "ctx": "< https://plato.stanford.edu/archives/spr2024/entries/legal-punishment/ > \n \n Husak,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Retributivism \n\n \nRetributivism",
+          "ctx": "of\nconsequentialism. \n\n 3. Varieties of Retributivism \n\n \nRetributivism offers a positive justification of a pr",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Desert \n\n \nDesert",
+          "ctx": "families (see Duff 2018:\n80–91). \n\n 4. Desert \n\n \nDesert has been analyzed as a three-way relati",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Proportionality \n\n \nProportionality",
+          "ctx": "ure on this, see B. Ewing 2018.) \n\n 4.5 Proportionality \n\n \nProportionality is intrinsic to retributivism. The dese",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T12:48:59Z"
+    },
+    {
+      "slug": "justice-transitional",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Lustration  \n\n Lustration",
+          "ctx": "ter detail below. \n\n  4.2 Criticisms of Lustration  \n\n Lustration policies are often bogged down by the p",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "n,t",
+          "ctx": "e”, etc.) The\nfirst dilemma of lustration,then, concerns its scope: how does one\nlu",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 41,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T12:49:00Z"
+    },
+    {
+      "slug": "justice-virtue",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2023",
+          "ctx": "=\n<https://plato.stanford.edu/archives/fall2023/entries/ethics-virtue/>. \n\n Jagannathan",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "requires\nforbearing from harming others.. Smith calls justice a “negative\nvirtue”",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "een norm-prior and virtue-prior\noutlooks.. To some extent this effect is an upshot",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "which a virtue may or may not\ncorrespond.. Moreover, the doctrine of justice itsel",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T12:49:00Z"
+    },
+    {
+      "slug": "justification-public",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Shareability \n\n \nShareability",
+          "ctx": "o all members of the public. \n \n\n 2.3.3 Shareability \n\n \nShareability is the strongest of the three requireme",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Discursive \n\n \nDiscursive",
+          "ctx": "avid Gauthier and Gerald Gaus. \n\n 2.6.1 Discursive \n\n \nDiscursive theories understand public justificatio",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Universalizing \n\n \nUniversalizing",
+          "ctx": "eds, see Habermas 1999, 65–6.) \n\n 2.6.2 Universalizing \n\n \nUniversalizing views try to identify a regime that fai",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Bargaining \n\n \nBargaining",
+          "ctx": "choice situation select\nthem. \n\n 2.6.3 Bargaining \n\n \nBargaining views call a regime legitimate for an i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Evolutionary \n\n \nEvolutionary",
+          "ctx": "ghest level of sophistication. \n\n 2.6.4 Evolutionary \n\n \nEvolutionary views are, again, the newest approach.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Stability  \n\n \nStability",
+          "ctx": "reatments until Kogelmann 2022. \n\n  5.2 Stability  \n\n \nStability is the other sister concept to public j",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 10,
+        "math_inline": 95,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 54
+      },
+      "checked_at": "2026-12-01T12:49:00Z"
+    },
+    {
+      "slug": "justus-lipsius",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "n,h",
+          "ctx": "ke Seneca’s\n sapiens , Lipsius’s wise man,having control over\nhimself, chooses exte",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 1,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T12:49:01Z"
+    }
+  ]
+}

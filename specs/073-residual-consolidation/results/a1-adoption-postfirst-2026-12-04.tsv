@@ -1,0 +1,653 @@
+order	key	target	basis	verdict	hit
+113	abductive reasoning	溯因推理	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	溯因推理｜abductive reasoning｜计算机科学技术名词｜08.0098｜audit
+146	absolutism	绝对主义	审定名词库（termonline-all·自然辩证法名词 03.139，2024）作“绝对主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b1-2026-11-24.tsv）	pair	绝对主义｜absolutism｜社会学名词｜3.13.4.12｜audit
+163	academic freedom	学术自由	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	学术自由｜academic freedom｜教育学名词｜08.258｜audit
+186	accumulation	积累	条目语境研判（认识论通行积累（知识积累）；审定“蓄积作用”为毒理学义）	pair	蓄积［作用］｜accumulation｜兽医学名词｜11.061｜audit
+187	accuracy/adroitness/aptness	准确性／灵巧性／恰当性	（2026-11-24 复核）审定库“accuracy＝准确度”属农学、兽医、地球物理异域同形	pair	准确度｜accuracy｜地理信息系统名词｜01.788｜audit
+198	action at a distance	超距作用	审定名词库（termonline-all·自然辩证法名词 03.399，2024，物理学哲学）作“超距作用”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b1-2026-11-24.tsv）	pair	超距作用｜action at a distance｜自然辩证法名词｜03.399｜audit
+219	Actualism	现实主义（模态形而上学；亦作“现实论”；伦理学语境词条定名作“现实主义”）	学界惯例（模态形而上学通行；审定“现实论”为地质学域同名不采）	pair	现实论｜actualism｜地质学名词｜01.00.153｜audit
+222	actuality	现实性	条目语境研判（哲学通行现实性（亚里士多德 energeia/virtus 潜能对偶）；审定“现实”义近；abrabanel/adorno 等语境）	pair	现实｜actuality｜自然辩证法名词｜02.048｜audit
+235	Additivity	可加性	条目语境研判（概率理论固定词（可数可加性 countable additivity）；审定“加和性”为药物化学义）	pair	加和性｜additivity｜药学名词｜03.293｜audit
+325	agitation	鼓动	条目语境研判（政治史通行鼓动（anti-slavery agitation）；审定“激越”为精神医学义）	pair	激越｜agitation｜行为医学名词｜16.115｜audit
+367	algebraic geometry	代数几何	审定名词库（termonline-all·数学·代数学·代数几何学·代数几何学，2026-11-18 JWT 直连凭证，审定作“代数几何学”）	pair	代数几何[学]｜algebraic geometry｜数学名词｜04.1016｜audit
+369	algebraic semantics	代数语义	审定名词库（termonline-all·计算机科学技术名词 02.0875，2018，程序理论）作“代数语义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b1-2026-11-24.tsv）	pair	代数语义｜algebraic semantics｜计算机科学技术名词｜02.0875｜audit
+388	alternating Turing machine	交替图灵机	审定名词库（termonline-all·计算机科学技术名词 02.0332，2018，可计算性与计算复杂性）作“交替图灵机”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b1-2026-11-24.tsv）	pair	交替图灵机｜alternating Turing machine｜计算机科学技术名词｜02.0332｜audit
+434	analyticity	分析性	条目语境研判（分析哲学核心词（与 analytic=分析的 词族一致）；审定“解析性”为数学义）	pair	解析性｜analyticity｜物理学名词｜01.0461｜audit
+437	anaphora	回指	审定名词库（termonline-all·语言学名词 01.147，2011，理论语言学核心术语）作“回指”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b1-2026-11-24.tsv）	pair	回指｜anaphora｜语言学名词｜01.147｜audit
+463	animal liberation	动物解放	条目语境研判（辛格运动固定名（-ism 才加“论”）；审定“动物解放论”冗缀）	pair	动物解放论｜animal liberation｜自然辩证法名词｜04.241｜audit
+479	anorexia nervosa	神经性厌食	审定名词库（termonline-all·行为医学名词 16.192，2022；消化病学名词 1.08，2022）作“神经性厌食”，亦作“神经性厌食[症]”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b1-2026-11-24.tsv）	pair	神经性厌食[症]｜anorexia nervosa｜内分泌代谢病学名词｜09.084｜audit
+483	antecedent/consequent	前件／后件	（2026-11-24 复核）审定库数学名词作“前项／后项”（04.0072／04.0073，1993），属代数几何异义	en-only	后项｜consequent｜数学名词｜04.0073｜audit
+499	anti-Semitism / Antisemitism	反犹主义	审定作“反犹主义”（Anti-Semitism，世界历史名词；2026-11-26 界面精确匹配复核）	pair	反犹主义｜Anti-Semitism｜世界历史名词｜04.0427｜audit
+539	apoptosis	细胞凋亡	审定名词库（termonline-all·生物物理学名词 03.296，2018）作“细胞凋亡”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	细胞凋亡｜apoptosis｜生物化学与分子生物学名词｜1.0261｜audit
+558	appropriateness	恰当性	条目语境研判（哲学/语用学通行恰当性；审定“得体性”为社会语言学义）	pair	得体性｜appropriateness｜语言学名词｜12.096｜audit
+579	arché	本原（亦作“始基”）	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“本原”（arche，自然辩证法名词））	pair	本原｜arche｜自然辩证法名词｜02.031｜audit
+581	archimedean property	阿基米德性质	审定名词库无“阿基米德性质”条目（仅有阿基米德公理、阿基米德序域、阿基米德绝对值等，2026-11-25 界面精确匹配复核；旧记“审定名词库数学通行译名”系模糊匹配所得，已改正）	none	—
+634	Aspect	体（体貌）	FLAG 裁定 2026-11-21：审定名词库作“体”（语言学·语法学·句法篇章），维持	pair	体｜aspect｜语言学名词｜04.244｜audit
+644	assimilation	同化	条目语境研判（哲学/社会学通行同化（文化同化、思想吸收）；审定“同化混染作用”为地质义）	pair	同化混染作用｜assimilation｜地质学名词｜04.01.056｜audit
+650	associative law	结合律	审定名词库（termonline-all·数学名词 04.1268，1993）作“结合律”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	结合律｜associative law｜数学名词｜04.1268｜audit
+653	assurance	保证性	条目语境研判（认识论通行保证（epistemic assurance 传统）；审定“保证性”为质量管理义）	pair	保证性｜assurance｜管理科学技术名词｜05.0572｜audit
+656	astrology	占星术	审定名词库（termonline-all·自然辩证法名词 02.090，2024）作“占星术”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	占星术｜astrology｜自然辩证法名词｜02.090｜audit
+672	atmospheric refraction	大气折射	审定名词库（termonline-all·地球物理学名词 05.0010，2022）作“大气折射”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	大气折射｜atmospheric refraction｜地球物理学名词｜05.0010｜audit
+677	atomism	原子论	审定库一致（termonline-all 凭证 2026-11-13）	pair	原子论｜atomism｜自然辩证法名词｜02.106｜audit
+679	attachment	依恋	条目语境研判（心理学依恋/佛教执著两义并存；审定“嵌植”为兽医义）	pair	依恋｜attachment｜社会学名词｜4.1.13.3｜audit
+687	Attributes	属性	审定库一致（termonline-all 凭证 2026-11-13）	pair	属性｜attribute｜计算机科学技术名词｜07.0121｜audit
+702	authorship	作者身份	条目语境研判（语境为作者身份/著作权归属；审定“主体感”为神经科学义（sense of agency））	pair	主体感｜authorship｜生物物理学名词｜04.209｜audit
+708	automorphism	自同构	审定名词库（termonline-all·物理学名词 08.2474，2019）作“自同构”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	自同构｜automorphism｜物理学名词｜08.2474｜audit
+711	autonomy	自主性	审定名词库（termonline-all·新闻学与传播学名词 12.229，2022）作“自主性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	自主性｜autonomy｜新闻学与传播学名词｜12.229｜audit
+743	Axiom of Reducibility	还原公理（亦作“可还原性公理”）	2026-11-24 审定改定：审定名词库（termonline-all·自然辩证法名词 03.273，2024）作“还原公理”，旧形降为亦作（凭证 termonline-b2-2026-11-24.tsv）	pair	还原公理｜axiom of reducibility｜自然辩证法名词｜03.273｜audit
+749	axiomatization	公理化	审定名词库（termonline-all·自然辩证法名词 03.251，2024）作“公理化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	公理化｜axiomatization｜自然辩证法名词｜03.251｜audit
+750	Axis of Evil	邪恶轴心	审定名词库（termonline-all·天文学名词 07.360，2024）作“邪恶轴心”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	邪恶轴心｜axis of evil｜天文学名词｜07.360｜audit
+774	Baire space	贝尔空间	审定名词库（termonline-all·数学名词 07.0045，1993）作“贝尔空间”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	贝尔空间｜Baire space｜数学名词｜07.0045｜audit
+812	Batesian mimicry	贝氏拟态	审定名词库（termonline-all·生态学名词 03.159，2006）作“贝氏拟态”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	贝氏拟态｜Batesian mimicry｜生态学名词｜03.159｜audit
+819	Bayes’ Theorem	贝叶斯定理	审定库一致（termonline-all 凭证 2026-11-13）	pair	贝叶斯定理｜Bayes theorem｜自然辩证法名词｜03.097｜audit
+821	beauty	美	审定库一致（termonline-all 凭证 2026-11-13）	pair	美｜beauty｜民族学与文化学名词｜1.0253｜audit
+823	Bedeutung	意义（弗雷格语境；亦作“意谓”）	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“意义”（meaning，新闻学与传播学名词、语言学名词））	cn-only	意义｜meaning｜新闻学与传播学名词｜6.05｜audit
+826	behaviorism / behaviourism	行为主义	审定库一致（termonline-all 凭证 2026-11-13）	pair	行为主义｜behaviourism｜语言学名词｜01.182｜audit
+844	belief function	信念函数（亦作“信度函数”）	2026-11-15 联网复核补亦作（证据理论文献“信念函数/信度函数”并存；审定“可信度函数”多指 plausibility function 似真函数，分义注记）	tw-only	可信度函数｜belief function｜海峡两岸信息科学技术名词｜｜tw
+849	belief revision	信念修正	审定名词库（termonline-all·计算机科学技术名词 08.0025，2018）作“信念修正”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	信念修正｜belief revision｜计算机科学技术名词｜08.0025｜audit
+852	Bell inequalities	贝尔不等式	审定作“贝尔不等式”（Bell inequality，物理学名词；2026-11-26 界面精确匹配复核改判）	pair	贝尔不等式｜Bell inequality｜物理学名词｜06.0769｜audit
+871	betweenness	之间性	条目语境研判（布伯关系哲学专名（das Zwischen 传统）；审定“介数”为网络科学义）	pair	介数｜betweenness｜生物物理学名词｜06.156｜audit
+885	Big Data	大数据	审定库一致（termonline-all 凭证 2026-11-13）	pair	大数据｜big data｜自然辩证法名词｜03.603｜audit
+891	Bildung	教化（伽达默尔语境）	审定“教化”（教育学名词 2013，中国教育史：儒家政教主张）系汉字同形异概念，不采（2026-11-26 界面复核）	cn-only	教化｜cultivation｜社会学名词｜1.1.1.18｜audit
+893	binary operation	二元运算	条目语境研判（条目语境（代数/逻辑）通行二元运算；审定“二进制操作”为计算机硬件义不采）	pair	二进制操作｜binary operation｜计算机科学技术名词｜03.0290｜audit
+903	biological evolution	生物进化	审定名词库（termonline-all·心理学，2026-11-18 JWT 直连凭证，审定作“生物进化论”）	pair	生物进化论｜biological evolution｜民族学与文化学名词｜1.0065｜audit
+919	Black Holes	黑洞	审定库一致（termonline-all 凭证 2026-11-13）	pair	黑洞｜black hole｜天文学名词｜04.242｜audit
+922	Blackness	黑人性	条目语境研判（批判种族理论固定词（种族美学语境）；审定“黑度”为电力义）	pair	黑度｜blackness｜电力名词｜01.659｜audit
+943	body	身体	审定“身体”（body，奥运体育项目名词；2026-11-26 复核：体育分册同形，非同域凭证，仅记形同）	pair	身体｜body｜奥运体育项目名词｜｜audit
+963	Boolean algebra	布尔代数	审定名词库（termonline-all·计算机科学技术名词 02.0132，2018）作“布尔代数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	布尔代数｜Boolean algebra｜计算机科学技术名词｜02.0132｜audit
+975	boundary	边界	审定库一致（termonline-all 凭证 2026-11-13）	pair	边界｜boundary｜电力名词｜01.432｜audit
+983	bradyon	慢子	审定名词库（termonline-all·物理学名词 09.1172，2019）作“慢子”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	慢子｜bradyon｜物理学名词｜09.1172｜audit
+1018	Cameralism	官房学	条目语境研判（经济思想史固定词（官房学 Cameralism 通行）；审定“官房经济学”冗缀）	pair	官房经济学｜cameralism｜经济学名词｜14.040｜audit
+1022	canon	咏礼司铎（教会职衔；人文语境作“正典”）	审定“卡农”系音乐义不采	en-only	火铳｜huo chong;firearms;canon｜中国古代史名词｜7.354｜audit
+1039	cardinal	基数	审定名词库（termonline-all·数学名词 01.0125，1993）作“基数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	en-only	基数词｜cardinal｜语言学名词｜04.075｜audit
+1091	causal inference	因果推断	条目语境研判（条目语境（causal-models/algorithmic-fairness 统计／AI）通行因果推断；审定“因果推论”留亦作）	pair	因果推论｜causal inference｜心理学名词｜03.203｜audit
+1117	celestial mechanics	天体力学	审定名词库（termonline-all·天文学名词 03.001，2024）作“天体力学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	天体力学｜celestial mechanics｜物理学名词｜11.0004｜audit
+1121	cell lineage	细胞谱系	审定名词库（termonline-all·医学遗传学名词 2.004，2021）作“细胞谱系”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	细胞谱系｜cell lineage｜医学遗传学名词｜2.004｜audit
+1129	centrifugal force	离心力	审定名词库（termonline-all·机械工程名词 第一分册 01.0302，2021）作“离心力”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	离心力｜centrifugal force｜机械工程名词 第一分册｜01.0302｜audit
+1130	centripetal force	向心力	审定名词库（termonline-all·机械工程名词 第一分册 01.0303，2021）作“向心力”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	向心力｜centripetal force｜机械工程名词 第一分册｜01.0303｜audit
+1142	Chancellor	校长（大学）	审定作“大学校长”（president, chancellor, rector，教育学名词 08.109；与 chancellor 的大学主管义对口，2026-11-26 复核）	pair	大学校长｜president,chancellor,rector｜教育学名词｜08.109｜audit
+1149	characteristic function	特征函数	审定名词库（termonline-all·计算机科学技术名词 02.0118，2018）作“特征函数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	特征函数｜characteristic function｜计算机科学技术名词｜02.0118｜audit
+1176	choice function	选择函数	审定名词库（termonline-all·数学名词 02.0160，1993）作“选择函数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	选择函数｜choice function｜数学名词｜02.0160｜audit
+1201	circularity	循环性	条目语境研判（逻辑/认识论通行循环性（premise-circularity 前提循环）；审定“圆形度”为化工义）	pair	圆形度｜circularity｜化工名词(三)化学工程基础｜03.1021｜audit
+1233	clarity	清晰性	条目语境研判（笛卡尔清晰分明传统（clarity and distinctness）；审定“明晰度”为建筑声学义）	pair	明晰度｜clarity｜建筑学名词｜10.0252｜audit
+1265	closeness	接近性	条目语境研判（科学实在论逼真性语境（closeness to the truth）；审定“紧密度”为生物信息义）	pair	紧密度｜closeness｜生物物理学名词｜06.157｜audit
+1278	codon	密码子	审定名词库（termonline-all·农学名词 15.018，2025）作“密码子”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	密码子｜codon｜植物学名词｜10.0009｜audit
+1281	cofinality	共尾性	审定名词库（termonline-all·数学名词 02.0200，1993）作“共尾性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	共尾性｜cofinality｜数学名词｜02.0200｜audit
+1301	cognitivism	认知主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	认知主义｜cognitivism｜自然辩证法名词｜03.537｜audit
+1333	colonization	殖民化	条目语境研判（政治哲学通行殖民化；审定“定殖”为微生物组义）	pair	定殖｜colonization｜农学名词｜15.268｜audit
+1350	commodity fetishism	商品拜物教	审定作“商品拜物教”（commodity fetishism，经济学名词；2026-11-26 界面精确匹配复核）	pair	商品拜物教｜commodity fetishism｜经济学名词｜14.071｜audit
+1378	compactness	紧致性	条目语境研判（逻辑语境通行紧致性（与 Barwise 紧致性定理 同族）；审定“紧凑化”为冶金义不采）	pair	紧凑化｜compactness｜冶金学名词｜05.1634｜audit
+1384	compassion	悲悯	条目语境研判（伦理学通行悲悯（compassion；sympathy=同情 分义）；审定“恻隐”为孟子专名义）	pair	恻隐｜compassion｜医学伦理学名词｜1.088｜audit
+1404	completion	完备化	审定名词库（termonline-all·数学名词 07.0016，1993）作“完备化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	完备化｜completion｜数学名词｜07.0016｜audit
+1424	comprador bourgeoisie	买办资产阶级	审定名词库（termonline-all·马克思主义 03.0373，2025）作“买办资产阶级”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	买办资产阶级｜comprador bourgeoisie｜马克思主义｜03.0373｜audit
+1426	comprehension principle	概括原则	审定“概括公理”（comprehension axiom，数学名词）已列 comprehension axiom 行	cn-only	概括公理｜comprehension axiom｜数学名词｜02.0165｜audit
+1441	computer virus	计算机病毒	审定名词库（termonline-all·计算机科学技术名词 10.0272，2018）作“计算机病毒”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）	pair	计算机病毒｜computer virus｜计算机科学技术名词｜10.0272｜audit
+1512	confirmation bias	确认偏误	条目语境研判（心理学/哲学通行确认偏误；审定“证真偏差”非通行形）	pair	证真偏差｜confirmation bias｜管理科学技术名词｜07.0156｜audit
+1514	confirmation theory	确证理论	审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29）	none	—
+1526	conjunction	合取	条目语境研判（逻辑固定词（abelard/connectives 语境）；审定“合”为天文学义不采）	pair	合｜conjunction｜天文学名词｜03.103｜audit
+1530	connectionism	联结主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	联结主义｜connectionism｜自然辩证法名词｜03.519｜audit
+1534	conscience	良心	审定库一致（termonline-all 凭证 2026-11-09）	pair	良心｜conscience｜医学伦理学名词｜1.105｜audit
+1538	conscious experience	意识经验	审定“意识性体验”（英文列作 conscious experience，睡眠医学名词 2022）中文形异、义域为睡眠医学，不采（2026-11-26 界面复核）	pair	意识性体验｜conscious experience｜睡眠医学名词｜4.053｜audit
+1555	Conservativeness	保守性	条目语境研判（证明论固定词（保守扩张保守性）；审定“守恒性”为 Petri 网义）	pair	守恒性｜conservativeness｜计算机科学技术名词｜02.0697｜audit
+1601	constructivism	构造主义；建构主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	构造主义｜constructivism｜自然辩证法名词｜03.272｜audit
+1609	Content Externalism	内容外在论（亦作“内容外在主义”）	亦作记审定作“内容外在论”	pair	内容外在论｜content externalism｜自然辩证法名词｜03.525｜audit
+1620	contextual definition	语境定义	条目语境研判（definitions 词条语境通行语境定义；审定“语境释义法”为辞书义）	pair	语境释义法｜contextual definition｜语言学名词｜06.315｜audit
+1628	continuity	连续性	条目语境研判（形上学/数学哲学通行连续性；审定“地层连续”为地质义不采）	pair	地层连续｜continuity｜地质学名词｜07.01.054｜audit
+1634	Continuum Hypothesis	连续统假设	审定名词库（termonline-all·数学名词 02.0163，1993）作“连续统假设”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	连续统假设｜continuum hypothesis｜数学名词｜02.0163｜audit
+1675	convexity	凸性	审定名词库（termonline-all·数学名词 05.0741，1993）作“凸性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	凸性｜convexity｜管理科学技术名词｜07.0401｜audit
+1709	correlation	相关性	条目语境研判（统计固定词（与 positive correlation=正相关 同族）；审定“关联”为化工数据处理义）	pair	关联｜correlation｜化工名词(三)化学工程基础｜05.0005｜audit
+1722	cosmology	宇宙论（沃尔夫形而上学分科）	审定名词库（termonline-all·自然辩证法名词 02.082，2024）作“宇宙论”，与本行核心译名一致	pair	宇宙论｜cosmology｜自然辩证法名词｜02.082｜audit
+1727	cosmopolitanism	世界主义	审定名词库（termonline-all·世界历史名词 02.0389，2012）作“世界主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	世界主义｜Cosmopolitanism｜世界历史名词｜02.0389｜audit
+1742	counterexample	反例	审定名词库（termonline-all·社会学名词 3.10.5.6，2025）作“反例”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	反例｜counter example｜数学名词｜01.0053｜audit
+1743	counterfactual conditional	反事实条件句	审定名词库（termonline-all·自然辩证法名词 03.079，2024）作“反事实条件句”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	反事实条件句｜counterfactual conditionals｜自然辩证法名词｜03.079｜audit
+1777	criminal responsibility	刑事责任	审定名词库（termonline-all·医学·精神病学，2026-11-18 JWT 直连凭证，审定作“刑事责任能力”）	pair	刑事责任能力｜criminal responsibility｜医学名词 第四分册｜08.017｜audit
+1790	critical thinking	批判性思维	审定名词库（termonline-all·全科医学与社区卫生名词 04.048，2014）作“批判性思维”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	批判性思维｜critical thinking｜全科医学与社区卫生名词｜04.048｜audit
+1793	Critique of Practical Reason	《实践理性批判》	权威译本（康德著作通行汉译（邓晓芒、韦卓民译本）；审定库命中“实践理性”，概念而非书名；审定库无对口条目，2026-11-23）	cn-only	实践理性｜practical reason｜自然辩证法名词｜03.815｜audit
+1808	cultural diversity	文化多样性	条目语境研判（通行文化多样性；审定“文化多元”为传播学义）	pair	文化多元｜cultural diversity｜新闻学与传播学名词｜8.039｜audit
+1811	cultural landscape	文化景观	审定名词库（termonline-all·风景园林名词 01.0065，2025）作“文化景观”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	文化景观｜cultural landscape｜城乡规划学名词｜06.067｜audit
+1816	culture industry	文化工业	审定作“文化工业”（cultural industry，新闻学与传播学名词；2026-11-26 界面精确匹配复核）	pair	文化工业｜culture industry｜社会学名词｜3.8.3.8｜audit
+1822	curiosity	好奇心	条目语境研判（哲学/心理学通行好奇心；审定“好奇号火星巡视器”为 NASA 专名）	pair	好奇号火星巡视器｜Curiosity｜天文学名词｜06.580｜audit
+1865	data reduction	数据约化	条目语境研判（科学哲学通行数据约化（models-science 语境）；审定“数据缩减”为 GIS 义）	pair	数据缩减｜data reduction｜地理信息系统名词｜02.450｜audit
+1934	decidability	可判定性	审定名词库（termonline-all·数学名词 02.0144，1993）作“可判定性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	可判定性｜decidability｜计算机科学技术名词｜02.0886｜audit
+1936	decision problem	判定问题	审定名词库（termonline-all·数学名词 02.0146，1993）作“判定问题”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	判定问题｜decision problem｜计算机科学技术名词｜02.0319｜audit
+1937	decision procedure	判定程序	条目语境研判（可判定性语境通行判定程序（church-turing/algebra-logic 语境）；审定“决策程序”为管理义不采）	pair	决策程序｜decision procedure｜管理科学技术名词｜01.0050｜audit
+1945	declarative sentence	陈述句	审定名词库（termonline-all·语言学名词 04.155，2011）作“陈述句”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	陈述句｜declarative sentence｜语言学名词｜04.155｜audit
+1954	deduction	演绎	条目语境研判（逻辑核心词（abduction 三分语境）；审定“扣除”为核医学义不采）	pair	扣除｜deduction｜核医学名词｜03.0602｜audit
+1984	definition	定义	条目语境研判（definitions 词条核心词；审定“清晰度”为影像义不采）	pair	定义｜definition｜物理学名词｜01.0115｜audit
+1997	Delegation	委托	条目语境研判（技术伦理通行委托（technological delegation）；审定“代表团”为奥运义）	pair	代表团｜delegation｜奥运体育项目名词｜｜audit
+2000	deliberative democracy	审议民主（亦作“协商民主”）	亦作记审定·政治学作“协商民主/协商式民主”，正文 12:2 通行“审议民主”（裁定 2026-11-13 保留现译）	pair	协商民主｜deliberative democracy;discursive democracy｜新闻学与传播学名词｜12.19｜audit
+2012	democratic governance	民主治理	条目语境研判（政治哲学通行民主治理；审定“民主执政”为中国化马克思主义学科义）	pair	民主执政｜democratic governance｜马克思主义｜03.0676｜audit
+2027	denotational semantics	指称语义	审定名词库（termonline-all·计算机科学技术名词 02.0887，2018）作“指称语义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	指称语义｜denotational semantics｜计算机科学技术名词｜02.0887｜audit
+2031	denumerably infinite	可数无穷	审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29）	cn-only	可数无穷[的]｜countable infinite｜数学名词｜01.0130｜audit
+2032	deontic logic	道义逻辑	审定名词库（termonline-all·计算机科学技术名词 08.0034，2018）作“道义逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	道义逻辑｜deontic logic｜计算机科学技术名词｜08.0034｜audit
+2071	detachability	可分离性	条目语境研判（语用学固定词（Grice nondetachability 不可分离性检验）；审定“脱渣性”为焊接义）	pair	脱渣性｜detachability｜机械工程名词 第二分册｜04.187｜audit
+2078	deterritorialization	解辖域化	FLAG 裁定 2026-11-21：审定名词库作“解辖域化和再辖域化”（deterritorialization and reterritorialization）	cn-only	解辖域化和再辖域化｜deterritorialization and reterritorialization｜马克思主义｜05.0092｜audit
+2087	deviation	偏离	条目语境研判（科学哲学通行偏离（deviation from fitness optimum）；审定“尺寸偏差”为机械制图义）	pair	偏离｜deviation｜放射卫生学｜5.6.9｜audit
+2105	Dialectic of Enlightenment	《启蒙辩证法》	条目语境研判（通行书名形（上海人民社译本传统）；审定“启蒙的辩证法”留亦作）	pair	启蒙的辩证法｜dialectic of enlightenment｜马克思主义｜05.0026｜audit
+2126	diffeomorphism	微分同胚	审定名词库（termonline-all·数学名词 08.0887，1993）作“微分同胚”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	微分同胚｜diffeomorphism｜数学名词｜08.0887｜audit
+2133	differential geometry	微分几何	审定名词库（termonline-all·数学·几何学·拓扑学·微分几何学，2026-11-18 JWT 直连凭证，审定作“微分几何学”）	pair	微分几何[学]｜differential geometry｜数学名词｜08.0939｜audit
+2134	differential treatment	差别对待	条目语境研判（伦理学/公平语境通行差别对待；审定“差别待遇”为经贸义）	cn-only	差别待遇｜disparate treatment｜管理科学技术名词｜04.0364｜audit
+2136	digital art	数字艺术	审定名词库（termonline-all·自然辩证法名词 03.657，2024）作“数字艺术”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	数字艺术｜digital art｜自然辩证法名词｜03.657｜audit
+2142	dimension	维数	审定“维度”（dimension，核医学名词）为同一英文的异构形，数学语境通行“维数”未见收录（2026-11-26 界面精确匹配复核）	pair	维[度]｜dimension｜物理学名词｜01.0314｜audit
+2145	diminishing marginal utility	边际效用递减	条目语境研判（通行边际效用递减；审定“边际效应递减规律”读法误置（效应≠效用））	pair	边际效应递减规律｜diminishing marginal utility｜资源科学技术名词｜02.061｜audit
+2150	Dirac equation	狄拉克方程	审定名词库（termonline-all·数学名词 06.0438，1993）作“狄拉克方程”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	狄拉克方程｜Dirac equation｜物理学名词｜06.0685｜audit
+2173	discontinuity	非连续性	条目语境研判（哲学/数学通行非连续性；审定“地层不连续”为地质义）	pair	地层不连续｜discontinuity｜地质学名词｜07.01.055｜audit
+2186	Discovery	发现	审定库一致（termonline-all 凭证 2026-11-13）	pair	发现｜discovery｜管理科学技术名词｜10.0076｜audit
+2202	disjunctive normal form	析取范式	审定名词库（termonline-all·数学名词 02.0038，1993）作“析取范式”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	析取范式｜disjunctive normal form｜计算机科学技术名词｜02.0138｜audit
+2222	distinctiveness	独特性	条目语境研判（哲学/社会科学通行独特性；审定“特异性”为心理学测量义）	pair	特异性｜distinctiveness｜心理学名词｜07.038｜audit
+2227	distributive justice	分配正义（亦作“分配公平”）	审定“分配公平”（心理学域）作亦作（凭证 2026-10-31）	pair	分配公平｜distributive justice｜心理学名词｜12.042｜audit
+2229	distributive law	分配律	审定名词库（termonline-all·数学名词 04.1273，1993）作“分配律”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	分配律｜distributive law｜数学名词｜04.1273｜audit
+2235	divination	占卜	审定名词库（termonline-all·社会学名词 4.2.9.34，2025）作“占卜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	占卜｜divination｜社会学名词｜4.2.9.34｜audit
+2269	domain ontology	领域本体论	审定名词库作“领域本体”（图书馆/计算机，2026-11-11 凭证），体例保留	pair	领域本体｜domain ontology｜图书馆·情报与文献学名词｜04.112｜audit
+2270	domain specificity	领域特殊性（亦作“领域特定性”）	2026-11-25 缓存重放：审定“domain specificity＝领域特定性”（海峡两岸心理学名词·心理学 2016），台湾形，大陆认知科学文献通行“领域特殊性”，主形维持	tw-only	领域特定性｜domain specificity｜海峡两岸心理学名词｜｜tw
+2323	duration	绵延	审定名词库（termonline-all·咽喉-头颈外科·咽喉–头颈症状与检查，2026-11-18 JWT 直连凭证，审定作“音长”）	pair	音长｜duration｜耳鼻咽喉头颈外科学名词｜3.3.48.4｜audit
+2337	dynamic semantics	动态语义	审定名词库（termonline-all·计算机科学技术名词 02.0889，2018）作“动态语义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）	pair	动态语义｜dynamic semantics｜计算机科学技术名词｜02.0889｜audit
+2342	E-language	E-语言（亦作“外化语言”）	亦作记审定·语言学名词（理论语言学核心术语）作“外化语言”，正文 12:0 沿字母体例（裁定 2026-11-12）	pair	外化语言｜externalized language,E language｜语言学名词｜01.122｜audit
+2349	echolocation	回声定位	审定名词库（termonline-all·动物学名词 7.0228，2021）作“回声定位”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	回声定位｜echolocation｜动物学名词｜7.0228｜audit
+2356	ecological integrity	生态完整性	条目语境研判（环境哲学通行生态完整性（IUCN 定义）；审定“生态整合”非通行形）	pair	生态整合｜ecological integrity｜生态学名词｜17.024｜audit
+2360	econometrics	计量经济学	审定名词库（termonline-all·社会学名词 1.2.5.150，2025）作“计量经济学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	计量经济学｜econometrics｜经济学名词｜10.045｜audit
+2365	ecotype	生态型	审定名词库（termonline-all·农学名词 06.034，2025）作“生态型”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	生态型｜ecotype｜林学名词｜03.039｜audit
+2381	egoism	利己主义	审定名词库（termonline-all·马克思主义 04.0293，2025）作“利己主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	利己主义｜egoism｜马克思主义｜04.0293｜audit
+2397	electric shock	电击	审定名词库（termonline-all·电力名词 26.070，2020）作“电击”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	电击｜electric shock｜电力名词｜26.070｜audit
+2400	electrophoresis	电泳	审定名词库（termonline-all·物理学名词 03.1128，2019）作“电泳”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	电泳｜electrophoresis｜药学名词｜06.316｜audit
+2424	emergent evolution	突现进化	条目语境研判（突现论固定词（亚历山大/摩根；突现进化论亦通行）；审定“突生进化”留亦作）	pair	突生进化｜emergent evolution｜生态学名词｜04.012｜audit
+2449	empirical psychology	经验心理学	审定名词库（termonline-all·心理学名词 04.051，2014）作“经验心理学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	经验心理学｜empirical psychology｜心理学名词｜04.051｜audit
+2463	emulation	效仿	条目语境研判（认知科学/心灵哲学固定词（emulation vs imitation 效仿与模仿之分）；审定“仿真”为档案数字化义）	pair	仿真｜emulation｜档案学名词｜06.02.006｜audit
+2469	Encyclopédie	《百科全书》（狄德罗主编）	审定“百科全书”（encyclopedia，编辑与出版学、图书馆·情报与文献学、语言学名词共 3 条）为书类通名，非本条专名（2026-11-26 界面复核）	cn-only	百科全书｜encyclopaedia;encyclopedia｜编辑与出版学名词｜07.02.081｜audit
+2472	endemism	特有性	条目语境研判（生物多样性通行特有性（endemism 特有分布）；审定“特有现象”冗缀）	pair	特有现象｜endemism｜动物学名词｜2.0365｜audit
+2477	endurance	持存	条目语境研判（形上学持存理论固定词（endurance/perdurance 持存/持续 对偶）；审定“续航时间”为航空义）	pair	续航时间｜endurance｜航空科学技术名词｜03.296｜audit
+2484	Enlightenment	启蒙（时代名，视语境亦作“启蒙运动”）	审定名词库（世界历史名词 03.0451，2012）作“启蒙运动”，与本行“启蒙”＋括注一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	启蒙运动｜Enlightenment｜世界历史名词｜03.0451｜audit
+2510	environmental ethics	环境伦理学	审定名词库（风景园林名词 13.0011，2025；生态学名词 13.004，2006）作“环境伦理”，本行为学科名“环境伦理学”，保留（2026-11-24 复核，凭证 termonline-b4-2026-11-24.tsv）	pair	环境伦理｜environmental ethics｜生态学名词｜13.004｜audit
+2511	environmentalism	环保主义	条目语境研判（语境为环境保育运动（conservation-biology/ethics-environmental）；审定“环境决定论”系 environmental determinism 误置）	pair	环境决定论｜environmentalism｜心理学名词｜04.034｜audit
+2517	epidemiology	流行病学	审定名词库（termonline-all·社会学名词 3.11.1.2，2025）作“流行病学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	流行病学｜epidemiology｜感染病学名词｜01.0278｜audit
+2526	epistêmê	知识（与 doxa 意见相对）	审定“知识”（knowledge，图书馆·情报与文献学、计算机科学技术、管理科学技术名词等 4 条）佐证译形，英文对 knowledge（2026-11-26 界面复核）	cn-only	知识｜knowledge｜图书馆·情报与文献学名词｜01.019｜audit
+2586	equality	平等	条目语境研判（政治哲学核心词（equality 词条）；审定“等式”为数学义不采）	pair	等式｜equality｜数学名词｜01.0043｜audit
+2592	equity	公平	审定名词库（termonline-all·管理科学技术·一般管理理论·管理思想史，2026-11-18 JWT 直连凭证，审定作“公平”）	pair	公平｜equity｜管理科学技术名词｜01.0351｜audit
+2594	equivalence class	等价类	审定名词库（termonline-all·数学名词 01.0120，1993）作“等价类”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	等价类｜equivalence class｜数学名词｜01.0120｜audit
+2595	equivalence relation	等价关系	审定名词库（termonline-all·数学名词 01.0119，1993）作“等价关系”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	等价关系｜equivalence relation｜管理科学技术名词｜02.0466｜audit
+2661	ethical naturalism	伦理自然主义	条目语境研判（元伦理学通行伦理自然主义（moore 语境）；审定“自然主义伦理学”留亦作）	pair	自然主义伦理学｜ethical naturalism｜医学伦理学名词｜1.148｜audit
+2673	Ethology	性格学（现代义动物行为学）	FLAG 裁定 2026-11-21：审定名词库 ethology＝动物行为学（动物学）	pair	动物行为学｜ethology｜动物学名词｜1.0016｜audit
+2675	etiological (aspect of explanation)	发生学的（溯源解释）	FLAG 裁定 2026-11-21：审定“病因学”系医学义	cn-only	病因学｜etiology｜昆虫学名词｜10.004｜audit
+2677	Euclidean geometry	欧几里得几何	审定名词库（termonline-all·数学·几何学·拓扑学·欧几里得几何学，2026-11-18 JWT 直连凭证，审定作“欧几里得几何学”）	pair	欧几里得几何[学]｜Euclidean geometry｜数学名词｜08.0002｜audit
+2678	eudaimonia	幸福（亦作“繁盛”）	审定“幸福”（happiness，医学伦理学名词）佐证译形，英文对 happiness 非 eudaimonia（2026-11-26 界面复核）	cn-only	幸福｜happiness｜医学伦理学名词｜1.107｜audit
+2765	existential quantifier	存在量词	审定名词库（termonline-all·数学名词 02.0056，1993）作“存在量词”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	存在量词｜existential quantifier｜数学名词｜02.0056｜audit
+2784	expected value	期望值（决策论；亦作“期望价值”）	2026-11-24 审定改定：审定名词库（termonline-all·经济学名词 10.012，2020）作“期望值”，旧形降为亦作（凭证 termonline-b4-2026-11-24.tsv）	pair	期望值｜expected value｜经济学名词｜10.012｜audit
+2804	explanans	解释项	审定名词库（自然辩证法名词 03.101，2024）作“说明项”，中文科学哲学通行“解释项”并与“被解释项”成对，保留现行（2026-11-24 复核，凭证 termonline-b4-2026-11-24.tsv）	pair	说明项｜explanans｜自然辩证法名词｜03.101｜audit
+2805	explanation	说明	FLAG 裁定 2026-11-21：审定名词库作“说明”（自然辩证法·一般科学哲学·说明），与 Erklären／Verstehen 二分之“说明”一致（维持现译）	pair	说明｜explanation｜自然辩证法名词｜03.100｜audit
+2812	explanatory power	说明能力	FLAG 裁定 2026-11-21：审定名词库 explanatory power＝说明能力（自然辩证法·一般科学哲学·说明）	pair	说明能力｜explanatory power｜自然辩证法名词｜03.103｜audit
+2819	explicit definition	显定义（亦作“显式定义”）	2026-11-24 审定改定：审定名词库（termonline-all·自然辩证法名词 03.039，2024）作“显定义”，旧形降为亦作（凭证 termonline-b4-2026-11-24.tsv）	pair	显定义｜explicit definition｜自然辩证法名词｜03.039｜audit
+2820	exploitation	剥削	审定名词库（termonline-all·马克思主义 03.0035，2025）作“剥削”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	剥削｜exploitation｜经济学名词｜02.057｜audit
+2844	extension	广延（亦作“外延”）	FLAG 裁定 2026-11-21：审定名词库 extension＝广延（自然辩证法·自然哲学）	pair	广延｜extension｜自然辩证法名词｜02.058｜audit
+2848	extensionality	外延性	审定名词库（termonline-all·数学名词 02.0155，1993）作“外延性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	外延性｜extensionality｜数学名词｜02.0155｜audit
+2856	external validity	外部效度	审定名词库（termonline-all·心理学名词 03.226，2014）作“外部效度”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	外部效度｜external validity｜管理科学技术名词｜04.0516｜audit
+2861	externality	外在性	条目语境研判（黑格尔/斯宾诺莎哲学通行外在性；审定“外部性”为经济学义）	pair	外部性｜externality｜城乡规划学名词｜01.153｜audit
+2863	extinction	灭绝	条目语境研判（生物学哲学通行灭绝（灭绝事件语境）；审定“消光”为结晶学义）	pair	消光｜extinction｜地质学名词｜02.00.238｜audit
+2867	extrapolation	外推	审定名词库（termonline-all·物理学名词 01.0196，2019）作“外推”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	外推｜extrapolation｜物理学名词｜01.0196｜audit
+2868	extraversion	外向性	审定名词库（心理学名词 02.759，2014）作“外向”，大五人格通行“外向性”，保留现行（2026-11-24 复核，凭证 termonline-b4-2026-11-24.tsv）	pair	外向｜extraversion｜心理学名词｜02.759｜audit
+2870	Extrinsic	外在	审定库一致（termonline-all 凭证 2026-11-13）	pair	外在｜extrinsic｜马克思主义｜01.0069｜audit
+2881	factorization	因式分解	审定名词库（termonline-all·数学名词 04.0531，1993）作“因式分解”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	因式分解｜factorization｜数学名词｜04.0531｜audit
+2885	faculty psychology	官能心理学	审定名词库（termonline-all·心理学名词 04.099，2014）作“官能心理学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	官能心理学｜faculty psychology｜心理学名词｜04.099｜audit
+2900	fallibilism	可错论	审定名词库（termonline-all·自然辩证法名词 03.151，2025）作“可错论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	可错论｜fallibilism｜自然辩证法名词｜03.151｜audit
+2907	falsification	证伪	条目语境研判（科学哲学核心词（波普尔证伪主义）；审定“错构”为老年精神病学义）	pair	错构｜falsification｜急救医学名词｜03.938｜audit
+2923	federation	联邦	条目语境研判（政治哲学通行联邦（international federation 国际联邦）；审定“联合会”为奥运组织义）	pair	联合会｜federation｜奥运体育项目名词｜｜audit
+2930	femininity	女性气质	条目语境研判（性别哲学通行女性气质（波伏娃语境）；审定“女性化”为性医学义）	pair	女性化｜femininity｜行为医学名词｜12.026｜audit
+2938	feminist theory	女性主义理论	条目语境研判（与既有女性主义词族一致；审定“女权主义理论”与库内译名惯例冲突）	pair	女权主义理论｜feminist theory｜社会学名词｜4.4.7.21｜audit
+2940	fermentation	发酵	审定名词库（termonline-all·食品卫生学名词 4.4.61，2025）作“发酵”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b4-2026-11-24.tsv）	pair	发酵｜fermentation｜食品卫生学名词｜4.4.61｜audit
+2943	fetishism	拜物教	条目语境研判（语境为马克思商品拜物教（adorno/critical-theory）；审定“恋物症”为性医学义不采）	pair	拜物教｜fetishism｜马克思主义｜04.0007｜audit
+2948	fictionalism	虚构主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	虚构主义｜fictionalism｜自然辩证法名词｜03.310｜audit
+2953	fidelity	忠实	条目语境研判（美学/伦理学通行忠实（fidelity to aesthetic experience）；审定“保真度”为物理义）	pair	保真度｜fidelity｜物理学名词｜01.0275｜audit
+2970	finality	终极性	条目语境研判（康德目的论通行合目的性（finality of nature）；审定“目的论”为地理学义）	cn-only	目的论｜teleology｜心理学名词｜04.154｜audit
+3000	fission	分裂	条目语境研判（生物学哲学通行分裂（fission/fusion 分裂与融合）；审定“裂变”为核物理义）	pair	裂变｜fission｜物理学名词｜09.0629｜audit
+3013	fixed point theorem	不动点定理	审定名词库（termonline-all·数学名词 07.0361，1993）作“不动点定理”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	不动点定理｜fixed point theorem｜数学名词｜07.0361｜audit
+3017	flexibility	灵活性	条目语境研判（哲学通行灵活性；审定“柔性”为化工义）	pair	柔性｜flexibility｜化工名词（十）化工系统工程和化工信息化名词｜10.082｜audit
+3026	foliation	叶状结构（亦作“叶状剖分”）	2026-11-24 审定改定：审定名词库（termonline-all·数学名词 08.0927，1993）作“叶状结构”，旧形降为亦作（凭证 termonline-b5-2026-11-24.tsv）	pair	叶状结构｜foliation｜数学名词｜08.0927｜audit
+3028	folk psychology	民间心理学	审定名词库（心理学名词 04.091，2014）作“民族心理学”，为 folk＝民族义，非本行“民间心理学”（凭证 termonline-b5-2026-11-24.tsv）	pair	民族心理学｜folk psychology｜心理学名词｜04.091｜audit
+3053	formal language	形式语言	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	形式语言｜formal language｜自然辩证法名词｜06.024｜audit
+3062	formalism	形式主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	形式主义｜formalism｜自然辩证法名词｜03.243｜audit
+3064	formalization	形式化	审定名词库（termonline-all·语言学名词 01.135，2011）作“形式化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	形式化｜formalization｜语言学名词｜01.135｜audit
+3074	Foundations of Geometry	《几何基础》	权威译本（希尔伯特著作，江泽涵、朱鼎勋译（北京大学出版社，2009）；审定库命中“几何[学]”，无对口条目；审定库无对口条目，2026-11-23）	cn-only	几何[学]｜geometry｜数学名词｜08.0001｜audit
+3085	fragmentation	碎片化	条目语境研判（批判理论通行碎片化（席勒异化诊断）；审定“断落”为真菌学义）	pair	碎片化｜fragmentation｜社会学名词｜2.6.6.20｜audit
+3088	frame of reference	参照系	审定名词库作“参照框架”（心理学）、“参考坐标”（化工），物理学通行“参照系”，保留（凭证 termonline-b5-2026-11-24.tsv）	pair	参照框架｜frame of reference｜心理学名词｜12.110｜audit
+3091	free algebra	自由代数	审定名词库（termonline-all·数学名词 04.1446，1993）作“自由代数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	自由代数｜free algebra｜数学名词｜04.1446｜audit
+3097	free speech	言论自由	审定作“言论自由”（freedom of speech，新闻学与传播学名词 17.054；英文与 free speech 异形，2026-11-26 索引复核）	cn-only	言论自由｜freedom of speech｜新闻学与传播学名词｜17.054｜audit
+3098	free trade	自由贸易	审定名词库（termonline-all·马克思主义 02.0176，2025）作“自由贸易”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	自由贸易｜free trade｜马克思主义｜02.0176｜audit
+3099	free variables	自由变元	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	自由变元｜free variable｜数学名词｜02.0053｜audit
+3125	fullness	充实性	条目语境研判（哲学通行充实/完满；审定“饱胀”为消化病学义）	pair	饱胀｜fullness｜消化病学名词｜1.087｜audit
+3138	functional specification	功能刻画	条目语境研判（心灵哲学功能主义语境（functional specification theories）；审定“功能规约”为软件工程义）	pair	功能规约｜functional specification｜计算机科学技术名词｜06.0134｜audit
+3139	functionalism	功能主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	功能主义｜functionalism｜自然辩证法名词｜03.819｜audit
+3150	fundamentalism	基要主义	名词库（社会学名词 3.9.1.15，2025）作“原教旨主义”，宗教学通行“基要主义”，保留并注	pair	原教旨主义｜fundamentalism｜社会学名词｜3.9.1.15｜audit
+3159	fuzzy logic	模糊逻辑	审定名词库（termonline-all·化工名词（十）化工系统工程和化工信息化名词 09.080，2024）作“模糊逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	模糊逻辑｜fuzzy logic｜化工名词（十）化工系统工程和化工信息化名词｜09.080｜audit
+3164	galvanism	伽伐尼电	条目语境研判（物理学史通行伽伐尼电（Maxwell 电学定律语境）；审定“直流电疗法”为显微外科治疗义）	pair	直流电疗法｜galvanism｜显微外科学名词｜05.260｜audit
+3184	gauge transformation	规范变换	审定名词库（termonline-all·物理学名词 03.0710，2019）作“规范变换”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	规范变换｜gauge transformation｜物理学名词｜03.0710｜audit
+3203	genealogy	谱系	条目语境研判（哲学语境谱系（尼采/福柯谱系学）；审定“家谱”为文献学义不采）	pair	家谱｜genealogy｜图书馆·情报与文献学名词｜03.255｜audit
+3210	general covariance	广义协变性	审定名词库（termonline-all·自然辩证法名词 03.358，2024）作“广义协变性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	广义协变性｜general covariance｜自然辩证法名词｜03.358｜audit
+3225	generalization	概括	条目语境研判（认识论通行概括（empirical generalizations 经验概括）；审定“泛化”为行为主义义）	pair	α泛化｜alpha generalization,α generalization｜神经病学名词｜05.332｜audit
+3241	genetic code	遗传密码	审定名词库（termonline-all·物理学名词 11.0359，2019）作“遗传密码”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	遗传密码｜genetic code｜生物化学与分子生物学名词｜5.0332｜audit
+3254	genome sequencing	基因组测序	审定名词库（termonline-all·植物学名词 16.0316，2019）作“基因组测序”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	基因组测序｜genome sequencing｜植物学名词｜16.0316｜audit
+3258	Gentzen sequent	根岑矢列式	FLAG 裁定 2026-11-21：审定名词库 sequent＝矢列式	cn-only	矢列式｜sequent｜数学名词｜02.0014｜audit
+3273	german philosophy	德国哲学	审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29）	none	—
+3276	Gesellschaft	社会	条目语境研判（滕尼斯固定对译（与 Gemeinschaft=共同体 对偶）；审定“社会体”非通行形）	pair	社会体｜Gesellschaft｜社会学名词｜3.13.4.23｜audit
+3308	Gödel number	哥德尔数（亦作“哥德尔编号”）	审定“哥德尔配数”（Gödel numbering，计算机科学技术名词 2018）为编码方式，与本条“数”系同一构念的相邻形（2026-11-26 界面复核）	cn-only	数｜number｜数学名词｜01.0004｜audit
+3313	golden rule	金规则	审定名词库命中“黄金定则”（物理学）、“人体黄金律”（医学），伦理学“金规则”非其义，保留（凭证 termonline-b5-2026-11-24.tsv）	pair	黄金定则｜golden rule｜物理学名词｜09.0214｜audit
+3325	governmentality	治理术	审定名词库（termonline-all·社会学名词 3.13.4.32，2025）作“治理术”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	治理术｜governmentality｜社会学名词｜3.13.4.32｜audit
+3353	Gresham's Law	格雷欣法则	审定名词库（termonline-all·教育学名词 08.281，2013）作“格雷欣法则”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	格雷欣法则｜gresham's law｜教育学名词｜08.281｜audit
+3369	group membership	群体成员身份	审定名词库（termonline-all·社会学名词·跨学科社会学·社会心理学·社会心态，2026-11-18 JWT 直连凭证，审定作“成员身份”）	pair	成员身份｜group membership｜社会学名词｜4.1.20.5｜audit
+3427	haplodiploidy	单倍二倍体（亦作“单倍二倍性”）	亦作记审定·生态学（行为生态学）作“单倍二倍性”	pair	单倍二倍性｜haplodiploidy｜生态学名词｜03.118｜audit
+3436	hard problem of consciousness	意识难题	条目语境研判（中文哲学界通行意识难题（Chalmers）；审定“意识的难问题”留亦作）	pair	意识的难问题｜hard problem of consciousness｜自然辩证法名词｜03.571｜audit
+3440	harmonic series	调和级数	审定名词库（termonline-all·数学名词 05.0245，1993）作“调和级数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	调和级数｜harmonic series｜数学名词｜05.0245｜audit
+3460	Hegelianism	黑格尔主义	条目语境研判（与 Aristotelianism=亚里士多德主义 同族；审定“黑格尔哲学”留亦作）	pair	黑格尔哲学｜Hegelianism｜马克思主义｜01.0112｜audit
+3475	hermaphroditism	雌雄同体	条目语境研判（生物学/性别理论通行雌雄同体；审定“两性畸形”为畜牧繁殖疾病义）	pair	两性畸形｜hermaphroditism｜畜牧学名词｜05.214｜audit
+3476	hermeneutic circle	诠释学循环	审定名词库（termonline-all·自然辩证法名词 03.799，2024）作“诠释学循环”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	诠释学循环｜hermeneutic circle｜自然辩证法名词｜03.799｜audit
+3483	hermeneutics	诠释学（亦作“解释学”）	审定作“诠释学”（hermeneutics，自然辩证法名词）	pair	诠释学｜hermeneutics｜自然辩证法名词｜03.798｜audit
+3486	hesitation	犹豫	条目语境研判（哲学/文化理论通行犹豫；审定“停顿”为蹦床义）	pair	停顿｜hesitation｜奥运体育项目名词｜｜audit
+3491	heterozygosity	杂合度	审定名词库（termonline-all·畜牧学名词 04.312，2020）作“杂合度”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	杂合度｜heterozygosity｜畜牧学名词｜04.312｜audit
+3499	hidden variables	隐变量	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	隐变量｜hidden variable｜自然辩证法名词｜03.380｜audit
+3535	historism	历史主义	审定名词库（termonline-all·自然辩证法·科学哲学·一般科学哲学·科学哲学的社会·历史转向，2026-11-18 JWT 直连凭证，审定作“历史主义”）	pair	历史主义｜historism｜自然辩证法名词｜03.175｜audit
+3560	homomorphism	同态	审定名词库（termonline-all·数学名词 01.0117，1993）作“同态”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	同态｜homomorphism｜数学名词｜01.0117｜audit
+3572	horizon	视域	审定名词库作“视界”（天文学）、“层位”（地质学）、“地平圈”，哲学“视域”非其义，保留（凭证 termonline-b5-2026-11-24.tsv）	pair	视界｜horizon,scope｜物理学名词｜04.0470｜audit
+3576	horoscope	天宫图（亦作“占星命盘”）	2026-11-24 审定改定：审定名词库（termonline-all·天文学名词 05.217，2024）作“天宫图”，旧形降为亦作（凭证 termonline-b5-2026-11-24.tsv）	pair	天宫图｜horoscope｜天文学名词｜05.217｜audit
+3577	hospice care	临终关怀	审定名词库（termonline-all·自然辩证法名词 08.148，2024）作“临终关怀”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	临终关怀｜hospice care｜行为医学名词｜20.113｜audit
+3607	Human Genome Project	人类基因组计划	审定名词库（termonline-all·生物化学与分子生物学名词 1.0077，2024）作“人类基因组计划”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	人类基因组计划｜human genome project｜管理科学技术名词｜10.0030｜audit
+3614	human rationality	人类理性	条目语境研判（语境为人类理性（bounded-rationality/al-ghazali）；审定“人文理性”误读）	pair	人文理性｜human rationality｜自然辩证法名词｜07.299｜audit
+3644	hylozoism	物活论	审定名词库（termonline-all·自然辩证法名词 02.092，2024）作“物活论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	物活论｜hylozoism｜自然辩证法名词｜02.092｜audit
+3663	hypothetico-deductivism	假设演绎主义	FLAG 裁定 2026-11-21：与 hypothetico-deductive 假设演绎（审定“假设─演绎”）同族统一	tw-only	假设─演绎｜hypothetico-deductive｜海峡两岸地理学名词｜｜tw
+3664	hysteria	癔症	审定名词库（termonline-all·心理学名词 10.104，2014）作“癔症”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b5-2026-11-24.tsv）	pair	癔症｜hysteria｜全科医学与社区卫生名词｜02.299｜audit
+3666	I-language	I-语言（亦作“内化语言”）	亦作记审定·语言学名词（理论语言学核心术语）作“内化语言”，正文 22:0 沿字母体例（裁定 2026-11-12）	pair	内化语言｜internalized language,I language｜语言学名词｜01.123｜audit
+3693	Identity	同一性	审定库一致（termonline-all 凭证 2026-11-13）	pair	同一性｜identity｜马克思主义｜01.0079｜audit
+3699	identity relation	同一关系	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定“等同关系”（equivalence relation，图书馆·情报与文献学名词 2019）以“同一关系”为又称，系索引词语义关系义，非逻辑同一性义，不采）	cn-only	等同关系｜equivalence relation｜图书馆·情报与文献学名词｜04.278｜audit
+3708	idolatry	偶像崇拜	审定名词库（termonline-all·社会学名词 3.9.1.19，2025）作“偶像崇拜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	偶像崇拜｜idolatry｜社会学名词｜3.9.1.19｜audit
+3743	Immunity	免疫	条目语境研判（认识论/生物学通行免疫（immunity to error through misidentification 免于误认）；审定“免蚀态”为腐蚀学义）	pair	免蚀态｜immunity｜机械工程名词 第一分册｜05.0473｜audit
+3751	impartiality	公正性	条目语境研判（伦理语境通行公正性（altruism/bioethics 主导）；审定“无偏性”为形式认识论义留亦作）	pair	无偏性｜impartiality｜自然辩证法名词｜03.225｜audit
+3786	inaccessible cardinal	不可达基数	审定名词库（termonline-all·数学名词 02.0212，1993）作“不可达基数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	不可达基数｜inaccessible cardinal｜数学名词｜02.0212｜audit
+3790	inclination	倾向性	条目语境研判（哲学通行倾向（康德性好义亦见）；审定“倾斜度”为机械制图义）	pair	倾斜度｜inclination｜机械工程名词 第一分册｜03.0309｜audit
+3792	inclusion criteria	纳入标准	条目语境研判（研究伦理/方法论通行纳入标准；审定“入选标准”为临床研究义）	pair	入选标准｜inclusion criteria｜肠外肠内营养学名词｜05.081｜audit
+3793	inclusive fitness	包容适合度（亦作“广义适合度”）	亦作记审定·生态学（进化生态学）/植物学作“广义适合度”	pair	广义适合度｜inclusive fitness｜植物学名词｜02.0318｜audit
+3815	independence	独立性	审定库一致（termonline-all 凭证 2026-11-13）	pair	独立性｜independence｜数学名词｜02.0142｜audit
+3831	indicator function	指示函数	审定名词库（termonline-all·数学名词 05.0812，1993）作“指示函数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	指示函数｜indicator function｜数学名词｜05.0812｜audit
+3835	indispensability argument	不可或缺性论证	审定名词库（termonline-all·自然辩证法名词 03.260，2024）作“不可或缺性论证”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	不可或缺性论证｜indispensability argument｜自然辩证法名词｜03.260｜audit
+3836	individual differences	个体差异	条目语境研判（心理学通行个体差异；审定“个人差异”非通行形）	pair	个人差异｜individual differences｜新闻学与传播学名词｜8.04｜audit
+3865	inductivism	归纳主义	审定名词库（termonline-all·自然辩证法名词 03.087，2024）作“归纳主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	归纳主义｜inductivism｜自然辩证法名词｜03.087｜audit
+3867	Inequality	不平等	条目语境研判（政治哲学核心词（inequality 词条）；审定“不等式”为数学义）	pair	不等式｜inequality｜数学名词｜01.0048｜audit
+3870	inertia	惯性	审定名词库（termonline-all·物理学名词 02.0098，2019）作“惯性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	惯性｜inertia｜动物学名词｜7.0578｜audit
+3888	infinitary logic	无穷逻辑	审定名词库（termonline-all·数学名词 02.0073，1993）作“无穷逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	无穷逻辑｜infinitary logic｜数学名词｜02.0073｜audit
+3902	information	信息	审定名词库（termonline-all·计算机科学技术名词 11.0029，2018）作“信息”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	信息｜information｜新闻学与传播学名词｜6.09｜audit
+3919	informed consent form	知情同意书	审定名词库（termonline-all·生殖医学名词 12.01，2022）作“知情同意书”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	知情同意书｜informed consent form｜生殖医学名词｜12.01｜audit
+3923	inherent stability	内在稳定性	条目语境研判（罗尔斯内在稳定性（inherent stability）通行；审定“固有稳定性”为控制论义）	pair	固有稳定性｜inherent stability｜自动化名词｜02.116｜audit
+3928	initial segment	初始片段（亦作“初始段”）	亦作记审定·数学（集合论）作“初始段”（裁定 2026-11-12）	pair	初始段｜initial segment｜数学名词｜02.0184｜audit
+3933	innateness	天赋性	撞形改定 2026-11-21：审定作“天赋说”（innateness hypothesis，语言学名词 01.056；2026-11-26 界面精确匹配复核，“天赋假说／天赋假设”未审定）	cn-only	天赋说｜innateness hypothesis｜语言学名词｜01.056｜audit
+3942	inner speech	内部言语	审定库一致（termonline-all 凭证 2026-11-13）	pair	内部言语｜inner speech｜心理学名词｜06.079｜audit
+3952	instance	实例	审定名词库（termonline-all·计算机科学技术名词 06.0302，2018）作“实例”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	实例｜instance｜计算机科学技术名词｜06.0302｜audit
+3967	instrumental reason	工具理性	审定作“工具理性”（instrumental rationality; instrumental reason，自然辩证法名词；2026-11-26 界面精确匹配复核）	pair	工具理性｜instrumental rationality;instrumental reason｜自然辩证法名词｜04.012｜audit
+3973	integrated information	整合信息	条目语境研判（IIT 通行整合信息（整合信息论）；审定“信息集成”为化工义不采）	pair	信息集成｜integrated information｜化工名词（十）化工系统工程和化工信息化名词｜06.271｜audit
+4004	intensity	强度	条目语境研判（哲学/美学通行强度；审定“集约度”为农业经济义）	pair	集约度｜intensity｜农学名词｜19.214｜audit
+4023	intentionalism	意向主义	条目语境研判（与 -ism 词族一致（美学/行动哲学通行）；审定“意向论”留亦作）	pair	意向论｜intentionalism｜心理学名词｜04.078｜audit
+4024	intentionality	意向性	审定名词库（termonline-all·自然辩证法名词 03.573，2024）作“意向性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	意向性｜intentionality｜自然辩证法名词｜03.573｜audit
+4027	interaction theory	交互理论	条目语境研判（他心问题通行交互理论（Gallagher）；审定“共同作用理论”为岩石力学义）	pair	共同作用理论｜interaction theory｜冶金学名词｜02.0303｜audit
+4030	interactor	交互者（亦作“互动子”）	亦作记审定·自然辩证法（生物学哲学）作“互动子”，与 replicator 行对举体例（裁定 2026-11-12）	pair	互动子｜interactor｜自然辩证法名词｜03.438｜audit
+4070	Intrinsic	内在	审定库一致（termonline-all 凭证 2026-11-13）	pair	内在｜intrinsic｜马克思主义｜01.0073｜audit
+4093	intuitionistic logic	直觉主义逻辑	审定作“直觉主义逻辑”（intuitionist logic，数学名词 02.0123；海峡两岸信息科学技术名词另收 intuitionistic logic 形；2026-11-26 界面精确匹配复核）	cn-only	直觉主义逻辑｜intuitionist logic｜数学名词｜02.0123｜audit
+4106	inverse-square law	反平方定律（亦作“平方反比定律”）	亦作记审定·物理学作“平方反比律/平方反比定律”，本词条体例（H1 与脚注）沿“反平方”（裁定 2026-11-12）	pair	平方反比定律｜inverse square law｜放射医学与防护名词｜04.366｜audit
+4134	isomerism	同分异构	条目语境研判（化学哲学通行同分异构；审定“异构”过简）	pair	异构｜isomerism｜生物化学与分子生物学名词｜1.0193｜audit
+4193	join semi-lattice	并半格	审定名词库（termonline-all·数学名词 03.0240，1993）作“并半格”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b6-2026-11-24.tsv）	pair	并半格｜join semi-lattice｜数学名词｜03.0240｜audit
+4251	karesansui	枯山水	审定名词库（termonline-all·风景园林名词 02.0127，2025）作“枯山水庭园”，本行“枯山水”为其核心词（凭证 termonline-b6-2026-11-24.tsv）	pair	枯山水庭园｜karesansui;dry landscape garden｜风景园林名词｜02.0127｜audit
+4280	key distribution	密钥分发	审定名词库（termonline-all·计算机科学技术名词 10.0036，2018）作“密钥分发中心”，本行“密钥分发”为其核心词（凭证 termonline-b6-2026-11-24.tsv）	cn-only	密钥分发中心｜key distribution center｜计算机科学技术名词｜10.0036｜audit
+4291	kinêsis	运动（希腊语境）	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“运动”（motion，自然辩证法名词））	en-only	动态｜kinesis｜昆虫学名词｜07.018｜audit
+4292	kinetic energy	动能	审定名词库（termonline-all·物理学名词 02.0278，2019）作“动能”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	动能｜kinetic energy｜奥运体育项目名词｜｜audit
+4324	knowledge graph	知识图谱	审定名词库（termonline-all·计算机科学技术名词 08.0688，2018）作“知识图谱”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	知识图谱｜knowledge graph｜计算机科学技术名词｜08.0688｜audit
+4357	Kripke structure	克里普克结构	审定名词库（termonline-all·计算机科学技术名词 08.0018，2018）作“克里普克结构”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	克里普克结构｜Kripke structure｜计算机科学技术名词｜08.0018｜audit
+4373	Lamarckism	拉马克主义	条目语境研判（与 darwinism=达尔文主义 词族一致；审定“拉马克学说”留亦作）	pair	拉马克学说｜Lamarckism｜医学遗传学名词｜1.053｜audit
+4379	landscape model	景观模式	审定名词库（termonline-all·生态学名词 08.060，2006）作“景观模型”，指生态学模型	pair	景观模型｜landscape model｜生态学名词｜08.060｜audit
+4424	laws of nature	自然律	审定作“自然律”（law of nature，自然辩证法名词；2026-11-26 界面精确匹配复核，科学哲学语境并行）	cn-only	自然律｜law of nature｜自然辩证法名词｜03.058｜audit
+4445	legal authority	法律权威	条目语境研判（语境为法律权威（aquinas/causation-law）；审定“法理型权威”系韦伯 legal-rational authority 义）	pair	法理型权威｜legal authority｜管理科学技术名词｜01.0362｜audit
+4459	legality	合法性	条目语境研判（法哲学通行合法性（legality/legitimacy 对偶）；审定“合法律性”非通行形）	pair	合法律性｜legality｜社会学名词｜3.7.2｜audit
+4464	Lehrfreiheit	教学自由	审定库复核查无（termonline-all 浏览器通道 2026-10-29；2026-11-26 界面复核改判：审定作“教学自由”（freedom of teaching，教育学名词））	none	—
+4473	Lernfreiheit	学习自由（亦作“学的自由”）	审定库复核查无（termonline-all 浏览器通道 2026-10-29；2026-11-26 界面复核改判：审定作“学习自由”（freedom of learning，教育学名词））	none	—
+4492	liability	法律责任	条目语境研判（法哲学通行责任（tort liability 侵权责任）；审定“负债”为化工经济义）	pair	负债｜liabilities｜编辑与出版学名词｜05.05.074｜audit
+4502	liberation	解放	条目语境研判（语境为解放（妇女解放/宗教解脱义留词条特判）；审定“解离”为选矿义不采）	pair	解离｜liberation｜冶金学名词｜03.0055｜audit
+4511	Life of Plotinus	《普罗提诺传》	权威译本（波菲利撰，学界又译《普罗提诺生平》；审定库命中“期望寿命”，无对口条目；审定库无对口条目，2026-11-23）	cn-only	期望寿命｜life expectancy,LE｜药学名词｜10.090｜audit
+4515	light cone	光锥	审定名词库（termonline-all·天文学名词 04.364，2024）作“光锥”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	光锥｜light cone｜物理学名词｜06.0073｜audit
+4520	likelihood principle	似然原则（亦作“似然原理”）	2026-11-25 缓存重放：审定“likelihood principle＝似然原理”（海峡两岸心理学名词·心理学 2016），台湾形，两形并存故俱收	tw-only	似然原理｜likelihood principle｜海峡两岸心理学名词｜｜tw
+4535	linear resolution	线性归结	条目语境研判（自动推理固定词（Loveland/Luckham）；审定“线分辨率”为光学义）	pair	线分辨率｜linear resolution｜物理学名词｜04.1015｜audit
+4545	linguistic turn	语言学转向	审定名词库（termonline-all·社会学名词 3.13.2.18，2025）作“语言学转向”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	语言学转向｜linguistic turn｜社会学名词｜3.13.2.18｜audit
+4548	literal interpretation	字面解释	条目语境研判（诠释学语境中性方法论词（bonaventure/ammonius）；审定“望文生训”为贬义训诂禁忌语不采）	pair	望文生训｜literal interpretation｜语言学名词｜10.074｜audit
+4552	Liu yi / Liu jing	六艺/六经	审定名词库（termonline-all·中国古代史名词 2.366，2022）作“六艺”，与本行前半一致	pair	六艺｜liu yi;six noble arts｜中国古代史名词｜2.366｜audit
+4573	local reduction	局部还原	条目语境研判（科学哲学固定词（Kim 局部还原）；审定“局部减压”为铁道牵引义）	pair	局部减压｜local reduction｜铁道科学技术名词｜04.0149｜audit
+4575	local time	地方时	审定名词库（termonline-all·地球物理学名词 01.2398，2022）作“地方时”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	地方时｜local time｜天文学名词｜02.164｜audit
+4576	localism	局部主义	条目语境研判（语义学 globalism/localism 对偶通行局部主义；审定“地方主义”为地理义）	pair	地方主义｜localism｜地理学名词｜17.052｜audit
+4579	locative media	定位媒介（亦作“定位媒体”）	2026-11-24 审定改定：审定名词库（termonline-all·新闻学与传播学名词 6.077，2022）作“定位媒介”，旧形降为亦作（凭证 termonline-b7-2026-11-24.tsv）	pair	定位媒介｜locative media｜新闻学与传播学名词｜6.077｜audit
+4593	logical atomism	逻辑原子主义（亦作“逻辑原子论”）	亦作记审定作“逻辑原子论”	pair	逻辑原子论｜logical atomism｜自然辩证法名词｜03.080｜audit
+4624	logical truth	逻辑真理	审定名词库（termonline-all·自然辩证法名词 03.284，2024）作“逻辑真理”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	逻辑真理｜logical truth｜自然辩证法名词｜03.284｜audit
+4648	Löwenheim-Skolem theorem / Löwenheim–Skolem theorem	勒文海姆–斯科伦定理（亦作“L-S定理”）	审定库缩略形“降L-S定理”在案（凭证 2026-10-30）	cn-only	降L-S定理｜downward Loewenheim-Skolem theorem｜数学名词｜02.0088｜audit
+4663	Lvov-Warsaw School	利沃夫—华沙学派（亦作“华沙学派”）	审定作“华沙学派”（The Lvov-Warsaw School; LWS，自然辩证法名词；2026-11-26 界面精确匹配复核）	cn-only	华沙学派｜The Lvov-Warsaw School; LWS｜自然辩证法名词｜03.026｜audit
+4664	Lyceum	吕克昂	审定名词库（termonline-all·教育学名词 04.038，2013）作“吕克昂”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	吕克昂｜lyceum｜教育学名词｜04.038｜audit
+4701	majority decision	多数决	条目语境研判（社会选择理论通行多数决；审定“多数裁判员判定”为柔道义）	pair	多数裁判员判定｜majority decision｜奥运体育项目名词｜｜audit
+4717	mandala	曼荼罗	审定名词库（termonline-all·心理学名词 08.066，2014）作“曼荼罗”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	曼荼罗｜Mandala｜心理学名词｜08.066｜audit
+4723	manifestation	显现	条目语境研判（倾向/功能哲学通行显现（disposition manifestation）；审定“载体表现”为书目义）	pair	载体表现｜manifestation｜图书馆·情报与文献学名词｜04.363｜audit
+4724	manifold	流形	审定名词库（termonline-all·数学名词 08.0603，1993）作“流形”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	流形｜manifold｜数学名词｜08.0603｜audit
+4728	manipulation	操纵	条目语境研判（批判理论/行动哲学语境操纵（阿多诺文化工业、操纵论证）；审定“手法”为中医骨伤义不采）	pair	手法｜manipulation｜中医药学名词（2013）｜06.128｜audit
+4733	many-worlds interpretation	多世界诠释	审定名词库（termonline-all·物理学名词 06.0415，2019）作“多世界诠释”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	多世界诠释｜many-worlds interpretation｜物理学名词｜06.0415｜audit
+4755	masculinity	男性气质	条目语境研判（性别哲学通行男性气质（与女性气质对偶）；审定“男性化”为性医学义）	pair	男性化｜masculinity｜行为医学名词｜12.025｜audit
+4816	maximal act-set	极大行动集	学界惯例（行动哲学（A批正文定案）；审定“极大集”（maximal set，数学名词；2026-11-26 界面精确匹配复核）为数学域佐证）	cn-only	极大集｜maximal set｜数学名词｜02.0280｜audit
+4832	mean	均值	审定名词库（termonline-all·数学名词 09.0115，1993）作“均值”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	均值｜mean｜数学名词｜09.0115｜audit
+4842	measurable cardinal	可测基数	审定名词库（termonline-all·数学名词 02.0215，1993）作“可测基数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	可测基数｜measurable cardinal｜数学名词｜02.0215｜audit
+4852	measuring instrument	测量仪器	条目语境研判（科学哲学通行测量仪器；审定“计量仪器”为计量学义）	pair	计量仪器｜measuring instrument｜机械工程名词 第二分册｜10.085｜audit
+4855	mechanism	机械论	审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29）	en-only	机构｜mechanism｜机械工程名词 第一分册｜01.0004｜audit
+4857	mechanism model	机制模型	条目语境研判（科学哲学机制解释固定词；审定“机理性模型”冗缀）	pair	机理［性］模型｜mechanism model｜农学名词｜16.169｜audit
+4862	mediation	中介	条目语境研判（辩证法/传播哲学通行中介（阿多诺中介概念）；审定“中介化”为传播学义）	pair	中介化｜mediation｜新闻学与传播学名词｜6.076｜audit
+4864	medical ethics	医学伦理学（亦作“医学伦理”）	原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“医学伦理学”（medical ethics，自然辩证法名词）	pair	医学伦理学｜medical ethics｜医学伦理学名词｜1.005｜audit
+4871	Meditations on First Philosophy	《沉思集》（亦作“第一哲学沉思集”）	权威译本（笛卡尔著作通行汉译，又译《第一哲学沉思录》；审定库仅命中“冥想”，无对口条目；审定库无对口条目，2026-11-23）	cn-only	冥想｜meditation｜睡眠医学名词｜5.007｜audit
+4880	mendicant orders / mendicant	托钵修会／托钵修士	审定名词库（termonline-all·教育学名词 04.063，2013）作“托钵修会”，世界历史名词 02.0537 作“托钵僧团”，本行主形与前者一致（凭证 termonline-b7-2026-11-24.tsv）	pair	托钵僧团｜Mendicant Orders｜世界历史名词｜02.0537｜audit
+4891	mental illness	精神疾病	审定名词库（termonline-all·心理学·医学心理学，2026-11-18 JWT 直连凭证，审定作“心理疾病”）	pair	心理疾病｜mental illness｜心理学名词｜10.081｜audit
+4905	mentalism	心灵主义	审定名词库（termonline-all·心理学·理论心理学与心理学史，2026-11-18 JWT 直连凭证，审定作“心理主义”）	pair	心理主义｜mentalism｜心理学名词｜04.153｜audit
+4917	meritocracy	贤能政治	条目语境研判（儒家政治哲学语境（Confucian meritocracy 贤能政治）；审定“能力主义”与 ableism=能力主义 撞车）	pair	能力主义｜meritocracy｜社会学名词｜2.6.4.12｜audit
+4937	metamerism	同色异谱	条目语境研判（颜色科学/知觉哲学通行同色异谱；审定“条件等色”为涂料义）	pair	条件等色｜metamerism｜精细化工名词｜05.0359｜audit
+4961	method of least squares	最小二乘法	审定名词库（termonline-all·数学名词 010.0143，1993）作“最小二乘法”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	最小二乘法｜method of least squares｜冶金学名词｜04.0677｜audit
+4970	Methods	方法	审定库一致（termonline-all 凭证 2026-11-13）	pair	方法｜method｜自然辩证法名词｜06.004｜audit
+4971	metric	度规	审定名词库（termonline-all·自然辩证法名词 03.352，2024）作“度规”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	度规｜metric｜自然辩证法名词｜03.352｜audit
+4972	metric field	度规场	审定名词库（termonline-all·物理学名词 06.0216，2019）作“度规场”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	度规场｜metric field｜物理学名词｜06.0216｜audit
+4980	microcephaly	小头畸形	审定名词库（termonline-all·整形外科名词 12.044，2026）作“小头畸形”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	小头畸形｜microcephaly｜整形外科名词｜12.044｜audit
+4981	microcosm	小宇宙	审定名词库（termonline-all·自然辩证法名词 02.084，2024）作“小宇宙”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b7-2026-11-24.tsv）	pair	小宇宙｜microcosm｜自然辩证法名词｜02.084｜audit
+4984	microworld	微世界	审定名词库（termonline-all·物理学名词 09.1087，2019）作“微观世界”，本行为 AI／认知科学“微世界”，异义保留（凭证 termonline-b7-2026-11-24.tsv）	pair	微观世界｜microworld｜物理学名词｜09.1087｜audit
+5068	model surrogate	替代模型（亦作“代理模型”）	审定作“代理模型”（surrogate model，化工名词（十）化工系统工程和化工信息化名词；2026-11-26 界面精确匹配复核，机器学习语境并行）	cn-only	代理模型｜surrogate model｜化工名词（十）化工系统工程和化工信息化名词｜05.178｜audit
+5078	modern synthesis	现代综合（亦作“现代综合论”）	亦作记审定·自然辩证法（生物学哲学）/古生物学作“现代综合论”，全库多处带引号短语沿短形（裁定 2026-11-12）	pair	现代综合论｜Modern Synthesis｜古生物学名词｜01.0033｜audit
+5089	modularity	模块性	条目语境研判（心灵哲学固定词（心智模块性；代数模性格）；审定“构件性”为克隆植物生态学义）	pair	构件性｜modularity｜植物学名词｜13.0062｜audit
+5098	Mohism	墨家	审定名词库（termonline-all·管理科学技术名词 01.0247，2016）作“墨家”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	墨家｜Mohism｜管理科学技术名词｜01.0247｜audit
+5110	momentum	动量	审定名词库（termonline-all·物理学名词 02.0258，2019）作“动量”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	动量｜momentum｜物理学名词｜02.0258｜audit
+5113	monadology	单子论	审定名词库（termonline-all·自然辩证法名词 02.108，2024）作“单子论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	单子论｜monadology｜自然辩证法名词｜02.108｜audit
+5115	monasticism	修道制度	条目语境研判（宗教史通行修道制度/修道主义；审定“修行”过宽）	pair	修行｜monasticism｜教育学名词｜04.015｜audit
+5118	monetization	货币化	审定名词库（termonline-all·食品卫生学名词 3.7.14.8，2025）作“货币化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	货币化｜monetization｜食品卫生学名词｜3.7.14.8｜audit
+5144	moral cognition	道德认知	条目语境研判（道德心理学通行道德认知；审定“道德认识”为教育学义）	pair	道德认识｜moral cognition｜教育学名词｜01.212｜audit
+5163	moral experience	道德经验	条目语境研判（与经验哲学词族一致（杜威 experience=经验）；审定“道德体验”留亦作）	pair	道德体验｜moral experience｜教育学名词｜01.216｜audit
+5189	moral philosophy	道德哲学	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	道德哲学｜moral philosophy｜医学伦理学名词｜1.0070000000000001｜audit
+5199	moral responsibility	道德责任	审定名词库（termonline-all·医学伦理学名词 1.04，2025）作“道德责任”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	道德责任｜moral responsibility｜医学伦理学名词｜1.04｜audit
+5204	moral sense	道德感	审定名词库（termonline-all·教育学名词 01.219，2013）作“道德感”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	道德感｜moral sense｜教育学名词｜01.219｜audit
+5218	moral worth	道德价值（康德语境）	审定“道德价值”（moral value，医学伦理学名词）英文对 moral value，非 moral worth（2026-11-26 界面复核）	cn-only	道德价值｜moral value｜医学伦理学名词｜1.024｜audit
+5235	mortality	有死性	审定名词库（termonline-all·兽医学·动物传染病学，2026-11-18 JWT 直连凭证，审定作“死亡率”）	pair	死亡率｜mortality;death rate｜动物学名词｜7.0372｜audit
+5257	multiculturalism	多元文化主义	审定名词库（termonline-all·社会学名词 3.8.3.13，2025）作“多元文化主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	多元文化主义｜multiculturalism｜地理学名词｜24.058｜audit
+5271	multiplicity	多重性	条目语境研判（新柏拉图/中世纪“一与多”通行杂多；审定“多重数”为粒子物理义）	pair	多重数｜multiplicity｜物理学名词｜09.1261｜audit
+5288	musical work	音乐作品	审定名词库（termonline-all·编辑与出版学名词 08.02.004，2022）作“音乐作品”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	音乐作品｜musical work｜编辑与出版学名词｜08.02.004｜audit
+5299	mutual information	互信息	审定名词库（termonline-all·数学名词 012.0008，1993）作“互信息”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	互信息｜mutual information｜语言学名词｜11.140｜audit
+5323	naive set theory	朴素集合论	审定名词库（termonline-all·数学名词 02.0150，1993）作“朴素集合论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	朴素集合论｜naive set theory｜数学名词｜02.0150｜audit
+5338	national identity	国家认同	条目语境研判（公民哲学通行国家认同（民族认同义随文）；审定“国族认同”为台湾学界形）	pair	国族认同｜national identity｜民族学与文化学名词｜2.0027｜audit
+5346	natural beauty	自然美	原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“自然美”（beauty of nature，自然辩证法名词）	cn-only	自然美｜beauty of nature｜自然辩证法名词｜04.229｜audit
+5355	natural language	自然语言	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	自然语言｜natural language｜自然辩证法名词｜06.023｜audit
+5356	natural law / natural law theory	自然法	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	自然法｜natural law｜社会学名词｜2.8.6.1｜audit
+5371	natural theology	自然神学	审定名词库（termonline-all·自然辩证法名词 02.095，2024）作“自然神论”，指 deism，与本行“自然神学”异义，保留（凭证 termonline-b8-2026-11-24.tsv）	pair	自然神论｜natural theology｜自然辩证法名词｜02.095｜audit
+5400	Negation	否定	审定名词库（termonline-all·数学·数理逻辑·数学基础·模型论，2026-11-18 JWT 直连凭证，审定作“否定词”）	pair	否定｜negation｜马克思主义｜01.0089｜audit
+5403	negative dialectics	否定的辩证法	审定作“否定的辩证法”（negative dialectics，马克思主义；2026-11-26 界面精确匹配复核）	pair	否定的辩证法｜negative dialectics｜马克思主义｜05.0027｜audit
+5407	Negative Magnitudes	负量（康德《负量概念试论》）	学界惯例（学界惯例（康德前批判期著作）；审定“负片”异域不采）	cn-only	负片｜negative｜测绘学名词｜03.060｜audit
+5412	negativism	否定论	条目语境研判（哲学通行否定论（阿多诺 negativism）；审定“违拗症”为精神医学义）	pair	违拗症｜negativism｜行为医学名词｜16.098｜audit
+5420	neo-Darwinism	新达尔文主义	条目语境研判（与 darwinism 词族一致；审定“新达尔文学说”留亦作）	pair	新达尔文学说｜neo-Darwinism｜生态学名词｜04.036｜audit
+5422	neo-Kantianism	新康德主义	审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面复核改判：审定作“新康德主义”（NeoKantianism，马克思主义））	pair	新康德主义｜NeoKantianism｜马克思主义｜01.0219｜audit
+5433	nepotism	任人唯亲	条目语境研判（应用伦理学通行任人唯亲；审定“任人唯亲作风”冗缀）	pair	任人唯亲作风｜nepotism｜管理科学技术名词｜01.0887｜audit
+5447	neutralism	中立主义	条目语境研判（形上学中立主义（price 语境）；审定“无关共栖”为微生物生态义）	pair	无关共栖｜neutralism｜微生物学名词｜07.112｜audit
+5451	Newspeak	新话	审定名词库（termonline-all·新闻学与传播学名词 12.037，2022）作“新话”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	新话｜newspeak｜新闻学与传播学名词｜12.037｜audit
+5457	niche	生态位（亦作“龛”）	FLAG 裁定 2026-11-21：审定名词库生态位（自然辩证法·环境哲学等）	pair	生态位｜ecological niche,niche｜昆虫学名词｜06.034｜audit
+5485	no-go theorem	不可行定理（亦作“止步定理”）	亦作记审定·物理学（粒子物理）作“止步定理”（裁定 2026-11-12 保留现译）	pair	止步定理｜no-go theorem｜物理学名词｜09.1450｜audit
+5500	nominalization	名物化（亦作“名词化”）	2026-11-24 审定改定：审定名词库（termonline-all·语言学名词 04.102，2011）作“名物化”，旧形降为亦作（凭证 termonline-b8-2026-11-24.tsv）	pair	名物化｜nominalization｜语言学名词｜04.102｜audit
+5519	non-determinism	非确定性	条目语境研判（哲学/计算通行非决定论；审定“不确定性”与 uncertainty 撞车）	pair	不确定性｜non-determinism｜计算机科学技术名词｜02.0935｜audit
+5525	non-Euclidean geometry	非欧几何	审定名词库（termonline-all·数学·几何学·拓扑学·射影几何学·仿射几何学   ，2026-11-18 JWT 直连凭证，审定作“非欧几何学”）	pair	非欧几何[学]｜non-Euclidean geometry｜数学名词｜08.0420｜audit
+5565	normal function	正常功能	条目语境研判（布尔斯健康哲学核心词（biomedicine 语境内orthy 定义）；审定“正规函数”为复分析义不采）	pair	正规函数｜normal function｜数学名词｜05.0507｜audit
+5612	nutation	章动	审定名词库（termonline-all·物理学名词 02.0505，2019）作“章动”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	章动｜nutation｜测绘学名词｜02.217｜audit
+5639	objectivity	客观性	审定名词库（termonline-all·马克思主义 01.0165，2025）作“客观性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	客观性｜objectivity｜马克思主义｜01.0165｜audit
+5646	obscenity	淫秽	审定名词库（termonline-all·新闻学与传播学名词 17.073／17.075，2022）作“淫秽内容”“猥亵内容”，本行“淫秽”为其核心词（凭证 termonline-b8-2026-11-24.tsv）	pair	淫秽内容｜obscenity｜新闻学与传播学名词｜17.073｜audit
+5648	observable	可观测量	审定名词库（termonline-all·物理学名词 06.0543，2019）作“可观测量”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	可观测量｜observable｜物理学名词｜06.0543｜audit
+5649	observation	观察	审定库一致（termonline-all 凭证 2026-11-13）	pair	观察｜observation｜自然辩证法名词｜03.051｜audit
+5652	observer	观察者	审定名词库（termonline-all·自然辩证法名词 06.052，2024）作“观察者”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b8-2026-11-24.tsv）	pair	观察者｜observer｜自然辩证法名词｜06.052｜audit
+5653	obsession	执念	条目语境研判（哲学/文化批评通行执念；审定“强迫观念”为精神医学义）	cn-only	强迫观念｜obsessive idea｜放射医学与防护名词｜10.112｜audit
+5713	ontological	存在论的	审定名词库（自然辩证法名词）收“本体论承诺”“本体论节俭”等，为分析哲学本体论义	cn-only	本体论节俭｜ontological parsimony｜自然辩证法名词｜03.259｜audit
+5730	opacity	不透明性	条目语境研判（语言哲学通行不透明性（指称不透明）；审定“不透明度”为天体物理义）	pair	不透明度｜opacity｜天文学名词｜04.131｜audit
+5746	operational definition	操作定义	审定名词库（termonline-all·自然辩证法名词 03.041，2024）作“操作定义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	操作定义｜operational definition｜自然辩证法名词｜03.041｜audit
+5762	optogenetics	光遗传学	审定名词库（生物物理学名词 05.045，2018）作“光控遗传修饰技术”，学界通行“光遗传学”，保留（凭证 termonline-b9-2026-11-24.tsv）	pair	光控遗传修饰技术｜optogenetics｜生物物理学名词｜05.045｜audit
+5769	ordinal	序数	审定名词库（termonline-all·数学名词 02.0176，1993）作“序数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	序数｜ordinal｜数学名词｜02.0176｜audit
+5775	ordinal sum	序和	审定名词库（数学名词 02.0177，1993）作“序数和”	pair	序数和｜ordinal sum｜数学名词｜02.0177｜audit
+5786	organ sale	器官买卖	原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定“器官买卖”（organ trafficking，医学伦理学名词）	cn-only	器官买卖｜organ trafficking｜医学伦理学名词｜9.058｜audit
+5812	otherness	他性	条目语境研判（哲学通行他性/他者性；审定“他者化”为传播学义（othering））	pair	他者化｜otherness｜新闻学与传播学名词｜10.031｜audit
+5820	outside option	外部选项	审定名词库（管理科学技术名词 01.1004，2016）作“外部选择权”，博弈论文献通行“外部选项”，保留（凭证 termonline-b9-2026-11-24.tsv）	pair	外部选择权｜outside option｜管理科学技术名词｜01.1004｜audit
+5833	ω-consistency	ω-一致性（亦作“ω-相容性”）	数理逻辑通行（复旦大学出版社《数理逻辑·证明及其限度》§9.4.2 与科学出版社《哥德尔不完全性定理》第 5 章均用“ω-一致性”；审定库数学名词作“ω相容性”，降为亦作；2026-11-14 权威译本联网复核）	pair	一致性｜consistency｜食品卫生学名词｜1.3.30｜audit
+5846	palliative care	姑息治疗	审定名词库（自然辩证法名词 08.119，2024；急救医学 03.917，2025）作“缓和照顾”，大陆临床通行“姑息治疗”，保留（凭证 termonline-b9-2026-11-24.tsv）	pair	缓和照顾｜palliative care｜急救医学名词｜03.917｜audit
+5850	panhellenism	泛希腊主义	审定名词库（termonline-all·世界历史名词 02.0359，2012）作“泛希腊主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	泛希腊主义｜Panhellenism｜世界历史名词｜02.0359｜audit
+5901	part-whole relation	部分—整体关系（亦作“整体—部分关系”）	审定作“整体与部分”（whole and part，自然辩证法名词；2026-11-26 界面精确匹配复核，语序两形并行，连接号从 ADR-0041 一字线）	cn-only	整体与部分｜whole and the part｜马克思主义｜01.0043｜audit
+5903	partial correctness	部分正确性	审定名词库（termonline-all·计算机科学技术名词 02.0964，2018）作“部分正确性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	部分正确性｜partial correctness｜计算机科学技术名词｜02.0964｜audit
+5912	partialism	偏私主义	条目语境研判（伦理学通行偏私主义（与 impartialism 对偶）；审定“部分体恋症”为性医学义）	pair	部分体恋症｜partialism｜精神医学名词｜03.351｜audit
+5939	pathology	病理	审定名词库（termonline-all·新冠肺炎疫情相关词汇中英对照，2020）作“病理”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	病理｜pathology｜新冠肺炎疫情相关词汇中英对照｜｜audit
+5946	pattern recognition	模式识别	审定名词库（termonline-all·计算机科学技术名词 08.0366，2018）作“模式识别”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	模式识别｜pattern recognition｜兽医学名词｜14.265｜audit
+5968	perceptual cognition	知觉认知	条目语境研判（印度认识论语境（pratyakṣa 传统）；审定“感性认识”为马克思主义义）	pair	感性认识｜perceptual cognition｜马克思主义｜01.0240｜audit
+5988	permanence	恒常	条目语境研判（佛学/形上学通行恒常（与 impermanence 无常对偶）；审定“耐久性”为石油化工义）	pair	耐久性｜permanence｜石油名词｜07.0371｜audit
+5990	permutation	置换	审定名词库（termonline-all·数学名词 04.1826，1993）作“置换”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	置换｜permutation｜数学名词｜04.1826｜audit
+5995	perpetual motion	永动机	审定名词库（termonline-all·自然辩证法名词 03.402，2024）作“永动机”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	cn-only	永动机｜perpetual motion machine｜自然辩证法名词｜03.402｜audit
+5998	persistence	持续存在	审定名词库（termonline-all·动物学·动物生态学·生态系统生态学，2026-11-18 JWT 直连凭证，审定作“持久性”）	pair	持久性｜persistence｜草学名词｜2.0026｜audit
+6008	personal responsibility	个人责任	条目语境研判（与 collective responsibility 对偶；审定“公共部门个人职责”为公共管理义不采）	pair	[公共部门]个人职责｜personal responsibility｜管理科学技术名词｜11.0026｜audit
+6018	perspective taking	观点采择	审定名词库（termonline-all·教育学名词 06.105，2013）作“观点采择”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	观点采择｜perspective taking｜教育学名词｜06.105｜audit
+6021	perturbation	摄动	审定名词库（termonline-all·天文学名词 03.003，2024）作“摄动”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	摄动｜perturbation,disturbance｜物理学名词｜02.0351｜audit
+6053	phenomenology	现象学	审定库无相关命中（凭证 2026-11-01；2026-11-26 界面复核改判：审定作“现象学”（phenomenology，心理学名词））	pair	现象学｜phenomenology｜心理学名词｜04.081｜audit
+6062	philology	语文学	审定名词库（termonline-all·语言学名词 01.014，2011）作“语文学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	语文学｜philology｜语言学名词｜01.014｜audit
+6103	Philosophy of Technology	技术哲学	审定库一致（termonline-all 凭证 2026-11-13）	pair	技术哲学｜philosophy of technology｜自然辩证法名词｜04.187｜audit
+6108	phosphene	光幻视	审定名词库（termonline-all·生物物理学名词 04.149，2018）作“光幻视”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	光幻视｜phosphene｜神经病学名词｜12.051｜audit
+6149	placebo effect	安慰剂效应	审定名词库（termonline-all·心理学名词 10.203，2014）作“安慰剂效应”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	安慰剂效应｜placebo effect｜核医学名词｜06.0286｜audit
+6153	Plague	《鼠疫》	审定库一致（termonline-all 凭证 2026-11-13）	pair	鼠疫｜plague｜兽医学名词｜02.125｜audit
+6165	play	游戏（伽达默尔/美学语境；Spiel）	审定名词库（教育学名词 06.108，2013）作“游戏”，与本行伽达默尔 Spiel 译名一致（凭证 termonline-b9-2026-11-24.tsv）	pair	游戏｜play｜教育学名词｜06.108｜audit
+6177	pluralism	多元主义	审定库一致（termonline-all 凭证 2026-11-13）	pair	多元主义｜pluralism｜管理科学技术名词｜11.0587｜audit
+6180	pluralist theories	多元论	审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面复核改判：审定作“多元论”（pluralism，地理学名词））	cn-only	多元论｜pluralism｜地理学名词｜17.054｜audit
+6200	polarity	两极（亦作“极性”）	条目语境研判（辩证法/美学通行两极（polarities 对偶）；审定“极性”为档案复制义）	pair	极性｜polarity｜组织学与胚胎学名词｜03.030｜audit
+6212	political philosophy	政治哲学	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	政治哲学｜political philosophy｜自然辩证法名词｜03.813｜audit
+6231	polytheism	多神论	条目语境研判（与一神教对偶通行；审定“多神论”留亦作）	pair	多神论｜polytheism｜民族学与文化学名词｜1.0308｜audit
+6240	pornography	色情	审定名词库（新闻学与传播学名词 17.074，2022）作“色情内容”，本行“色情”为核心词（凭证 termonline-b9-2026-11-24.tsv）	pair	色情内容｜pornography｜新闻学与传播学名词｜17.074｜audit
+6281	postnational	后民族	审定名词库（马克思主义 05.0043，2025）作“后民族民主”，本行“后民族”为核心词（凭证 termonline-b9-2026-11-24.tsv）	cn-only	后民族民主｜postnational democracy｜马克思主义｜05.0043｜audit
+6291	potential infinity	潜无限（亦作“潜无穷”）	亦作记审定·自然辩证法（数学哲学）/数学（数学基础）作“潜无穷”，正文通行“潜无限”（裁定 2026-11-12 保留现译）	pair	潜无穷｜potential infinity｜自然辩证法名词｜03.290｜audit
+6297	power set	幂集	审定名词库（termonline-all·数学名词 01.0091，1993）作“幂集”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	幂集｜power set｜管理科学技术名词｜02.0456｜audit
+6310	practical philosophy	实践哲学	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	实践哲学｜practical philosophy｜马克思主义｜05.0009｜audit
+6311	practical rationality	实践合理性	条目语境研判（当代行动哲学通行实践合理性（实践理性留亦作）；审定“实用理性”系李泽厚专名义不采）	pair	实用理性｜practical rationality｜自然辩证法名词｜07.300｜audit
+6331	prajñapti	假名（施设）	2026-11-26 界面精确匹配复核：审定“假名”对应 pseudonymity／Kana（新闻学与传播学／世界历史名词），非佛典义，审定库无 prajñapti 对口	cn-only	假名｜Kana｜世界历史名词｜02.1095｜audit
+6370	predestination	预定	亦作记审定·宗教社会学作“预定论”，本词条正文 19:0 通行“预定”（裁定 2026-11-12 保留现译）	pair	预定论｜predestination｜社会学名词｜3.9.1.13｜audit
+6373	predicate letter	谓词字母	审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29）	none	—
+6374	predicate logic	谓词逻辑	审定名词库（termonline-all·自动化名词 05.034，1990）作“谓词逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	谓词逻辑｜predicate logic｜自动化名词｜05.034｜audit
+6379	predicative	直谓的	审定名词库（termonline-all·数学名词 02.0307，1993）作“直谓[的]”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	直谓[的]｜predicative｜数学名词｜02.0307｜audit
+6388	preemption	抢先	条目语境研判（因果形而上学固定词（causal preemption 因果抢先）；审定“中断”为运筹学义）	pair	中断｜preemption｜管理科学技术名词｜02.0152｜audit
+6389	preference	偏好	审定名词库（termonline-all·管理科学技术名词 02.0086，2016）作“偏好”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	偏好｜preference｜管理科学技术名词｜02.0086｜audit
+6393	preference ordering	偏好排序	条目语境研判（社会选择理论通行偏好排序；审定“偏爱序”非通行形）	pair	偏爱序｜preference ordering｜数学名词｜011.0283｜audit
+6400	prejudice	偏见	审定名词库（termonline-all·医学美学与美容医学名词 02.032，2015）作“偏见”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv）	pair	偏见｜prejudice｜新闻学与传播学名词｜16.035｜audit
+6410	preservation	保存	条目语境研判（哲学通行保存（灵魂状态保存在来世）；审定“修缮”为遗产保护义）	pair	保存｜preservation｜草学名词｜4.066｜audit
+6441	primitive recursive	原始递归	审定名词库（计算机科学技术名词 02.0117／02.0119，2018）作“原始递归函数／集合”，本行“原始递归”为核心词（凭证 termonline-b9-2026-11-24.tsv）	cn-only	原始递归｜primitive recursion｜计算机科学技术名词｜02.0116｜audit
+6450	principle of causality	因果性原理	条目语境研判（形而上学通行因果性原理；审定“因果关系判定原则”为放射卫生义）	pair	因果关系判定原则｜principle of causality｜放射卫生学｜4.3.3.8｜audit
+6461	principle of least action	最小作用量原理	审定名词库（termonline-all·物理学名词 02.0156，2019）作“最小作用[量]原理”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	最小作用[量]原理｜principle of least action｜物理学名词｜02.0156｜audit
+6489	privacy	隐私	审定名词库（termonline-all·医学伦理学名词 3.008，2025）作“隐私”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	隐私｜privacy｜新闻学与传播学名词｜17.099｜audit
+6492	private information	私人信息	条目语境研判（博弈论通行私人信息；审定“私有信息”为电力市场义）	pair	私有信息｜private information｜电力名词｜06.421｜audit
+6502	probabilism	或然论（伦理学/学园派通行；概率义随词条语境）	审定库仅模糊噪声命中（凭证 2026-10-31）	none	—
+6535	productivity theory	多产论	条目语境研判（Sawyer 创造力多产论（productivity theory）；审定“生产力学说”为植物生态学义）	pair	生产力学说｜productivity theory｜植物学名词｜13.0354｜audit
+6541	Progress	进步	审定库一致（termonline-all 凭证 2026-11-13）	pair	进步｜progress｜社会学名词｜3.13.4.2｜audit
+6547	projectile motion	抛体运动	审定名词库（termonline-all·物理学名词 02.0319，2019）作“抛体运动”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	抛体运动｜projectile motion｜物理学名词｜02.0319｜audit
+6548	projection	投射	条目语境研判（心灵/美学语境投射（阿多诺虚假投射、表达投射说）；审定“预测”为传媒预测义不采）	pair	投射｜project,projection｜数学名词｜08.0339｜audit
+6553	projective geometry	射影几何	审定名词库（termonline-all·测绘学名词 03.198，2020）作“射影几何”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	射影几何｜projective geometry｜测绘学名词｜03.198｜audit
+6554	projective sets	射影集合	审定库复核在案（同名噪声/辅助档差异，保留现译 2026-10-29）	none	—
+6583	property	属性；性质	审定库一致（termonline-all 凭证 2026-11-13）	pair	属性｜property｜自然辩证法名词｜02.066｜audit
+6591	proposition	命题	审定名词库（termonline-all·数学名词 01.0014，1993）作“命题”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	命题｜proposition｜数学名词｜01.0014｜audit
+6597	propositional function	命题函项（亦作“命题函数”）	亦作记审定·数学（模型论）作“命题函数”（裁定 2026-11-12 保留现译）	pair	命题函数｜propositional function｜数学名词｜02.0025｜audit
+6607	prosocial behavior	亲社会行为	审定名词库（termonline-all·社会学名词 4.1.16.9，2025）作“亲社会行为”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	亲社会行为｜prosocial behavior｜社会学名词｜4.1.16.9｜audit
+6639	Pseudo-Science	伪科学	审定库一致（termonline-all 凭证 2026-11-13）	pair	伪科学｜pseudo-science｜自然辩证法名词｜01.052｜audit
+6640	pseudoforce	赝力（亦作“伪力”）	审定名词库（termonline-all·物理学名词 02.0136，2019）作“赝力”，与本行主形一致（凭证 termonline-b10-2026-11-24.tsv）	pair	赝力｜pseudoforce｜物理学名词｜02.0136｜audit
+6641	pseudogene	假基因	审定名词库（termonline-all·生物化学与分子生物学名词 5.0035，2024）作“假基因”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	假基因｜pseudogene｜生物化学与分子生物学名词｜5.0035｜audit
+6663	public power	公共权力	审定名词库（termonline-all·社会学名词 3.6.2.5，2025）作“公共权力”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	公共权力｜public power｜社会学名词｜3.6.2.5｜audit
+6699	Pythagorean	毕达哥拉斯派的	审定名词库（termonline-all·自然辩证法名词 02.140，2024）作“毕达哥拉斯学派”，本行为形容词用法“毕达哥拉斯派的”（凭证 termonline-b10-2026-11-24.tsv）	cn-only	毕达哥拉斯学派｜Pythagorean School｜自然辩证法名词｜02.140｜audit
+6745	quantum entanglement	量子纠缠	审定名词库（termonline-all·自然辩证法名词 03.370，2024）作“量子纠缠”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	量子纠缠｜quantum entanglement｜自然辩证法名词｜03.370｜audit
+6747	Quantum Field Theory	量子场论	审定库一致（termonline-all 凭证 2026-11-13）	pair	量子场论｜quantum field theory,QFT｜物理学名词｜09.1552｜audit
+6755	quantum mechanics	量子力学	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	量子力学｜quantum mechanics｜物理学名词｜06.0363｜audit
+6762	quantum theory	量子理论	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	量子理论｜quantum theory｜物理学名词｜06.0362｜audit
+6766	quasi-empiricism	准经验主义（亦作“数学拟经验论”）	审定作“数学拟经验论”（quasi-empiricism in mathematics，自然辩证法名词 03.247；2026-11-26 界面精确匹配复核，拟经验/准经验并行）	cn-only	数学拟经验论｜quasi-empiricism in mathematics｜自然辩证法名词｜03.247｜audit
+6811	random element	随机因素	条目语境研判（哲学通行随机因素；审定“随机元”为概率论义）	pair	随机元｜random element｜数学名词｜09.0054｜audit
+6829	rational psychology	理性心理学	审定名词库（termonline-all·心理学名词 04.050，2014）作“理性心理学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	理性心理学｜rational psychology｜心理学名词｜04.050｜audit
+6854	real numbers	实数	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	实数｜real number｜数学名词｜04.0114｜audit
+6866	realization	实现（亦作“翻译”）	审定名词库（termonline-all·管理科学技术名词 03.0236，2016；数学名词 012.0476，1993）作“实现”，与本行主形一致（凭证 termonline-b10-2026-11-24.tsv）	pair	实现｜realization｜管理科学技术名词｜03.0236｜audit
+6878	Receptivity	接受性	条目语境研判（康德哲学固定词（接受性/自发性对偶）；审定“感受能力”为神经生理学义）	pair	感受能力｜receptivity｜生理学名词｜03.205｜audit
+6886	recognition	再认识（Wiedererkennung；亦作“认出”）	审定名词库（termonline-all·行为医学名词 4.034，2022）作“再认”，与本行“再认识／认出”同族（凭证 termonline-b10-2026-11-24.tsv）	pair	再认｜recognition｜行为医学名词｜4.034｜audit
+6892	reconciliation	调和	条目语境研判（哲学通行调和（faith and reason 调和）；审定“对账”为出版发行义）	pair	对账｜reconciliation｜编辑与出版学名词｜05.05.052｜audit
+6893	reconstruction	重构	条目语境研判（哲学通行重构（rational reconstruction 合理重构）；审定“再造”为地质义）	pair	再造｜reconstruction｜地质学名词｜09.01.036｜audit
+6896	recurrence time	回归时间	条目语境研判（统计物理通行回归时间（庞加莱回归）；审定“复发时间”为地震学义）	pair	复发时间｜recurrence time｜地球物理学名词｜01.1774｜audit
+6905	recursively axiomatizable	递归可公理化	审定名词库（termonline-all·数学名词 02.0295，1993）作“递归可公理化”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	递归可公理化｜recursively axiomatizable｜数学名词｜02.0295｜audit
+6912	redness	红色	条目语境研判（性质/共相讨论通行红色（redness 作为性质名）；审定“红度”为肉品质义）	pair	红度｜redness｜畜牧学名词｜06.040｜audit
+6918	reductionism	还原论	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	还原论｜reductionism｜自然辩证法名词｜03.046｜audit
+6926	reflecting telescope	反射望远镜	审定名词库（termonline-all·物理学名词 04.0639，2019）作“反射望远镜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	反射望远镜｜reflecting telescope｜光学名词｜20.063｜audit
+6949	Regionalism	地域主义	条目语境研判（建筑/文学/逻辑传统通行地域主义；审定“区域主义”为区域规划义）	pair	区域主义｜regionalism｜建筑学名词｜07.0064｜audit
+6964	reinforcement	强化	条目语境研判（学习理论固定词（reinforcement learning 强化学习）；审定“纸张加固”为档案修复义）	pair	纸张加固｜reinforcement｜档案学名词｜05.03.021｜audit
+7000	reliability	可靠度	条目语境研判（可靠主义词族（epistemic reliability 认知可靠性）；审定“信度”为心理测量义不采）	pair	信度｜reliability｜行为医学名词｜19.01｜audit
+7001	reliability index	可靠性指数	条目语境研判（不确定概率理论固定词（Sahlin）；审定“可靠指标”为结构力学义）	pair	可靠指标｜reliability index｜建筑学名词｜13.0084｜audit
+7023	repetition	重复	条目语境研判（通行重复（文献公式化重复语境）；审定“复述”为言语康复义）	pair	复述｜repetition｜物理医学与康复名词｜02.172｜audit
+7028	replicator	复制者（亦作“复制因子”）	亦作记审定·遗传学/生化作“复制因子”，本词条与 interactor“交互者”对举体例（裁定 2026-11-12）	pair	复制因子｜replicator｜畜牧学名词｜04.104｜audit
+7044	reproducibility	可重复性	条目语境研判（科学哲学通行可重复性；审定“再现性”为农安监测义）	pair	再现性｜reproducibility｜农学名词｜18.087｜audit
+7053	repulsion	排斥	审定名词库（termonline-all·物理学·力学，2026-11-18 JWT 直连凭证，审定作“排斥”）	pair	排斥｜repulsion｜物理学名词｜02.0409｜audit
+7056	Research	研究	审定库一致（termonline-all 凭证 2026-11-13）	pair	研究｜research｜管理科学技术名词｜10.0073｜audit
+7057	research ethics	研究伦理	原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“研究伦理”（research ethics，自然辩证法名词）	pair	研究伦理｜research ethics｜自然辩证法名词｜08.006｜audit
+7090	retinal image	视网膜像	学界惯例（视觉科学通行；审定“视网膜成像”复合佐证）	none	—
+7100	reversion	回返	条目语境研判（新柏拉图流溢-回返（procession/reversion）固定对译；审定“回归”为热处理义）	pair	回归｜reversion｜材料科学技术名词｜01.1439｜audit
+7104	Revolutions	革命	审定库一致（termonline-all 凭证 2026-11-13）	pair	革命｜revolution｜马克思主义｜03.0026｜audit
+7106	rewilding	再野化（亦作“野化”）	审定名词库（termonline-all·风景园林名词 12.0187，2025）作“再野化”，与本行主形一致（凭证 termonline-b10-2026-11-24.tsv）	pair	再野化｜rewilding｜风景园林名词｜12.0187｜audit
+7115	Riemannian geometry	黎曼几何	审定名词库（termonline-all·数学·几何学·拓扑学·微分几何学，2026-11-18 JWT 直连凭证，审定作“黎曼几何学”）	pair	黎曼几何[学]｜Riemannian geometry｜数学名词｜08.0940｜audit
+7117	right inverse	右逆	审定名词库（termonline-all·数学名词 04.1289，1993）作“右逆元”，本行“右逆”为简称（凭证 termonline-b10-2026-11-24.tsv）	none	—
+7139	risk perception	风险感知（亦作“风险认知”）	亦作记审定·心理学三库作“风险认知”（裁定 2026-11-12 保留现译）	pair	风险认知｜risk perception｜食品卫生学名词｜1.3.19｜audit
+7160	Rule Consequentialism / rule-consequentialism	规则后果论（亦作“规则后果主义”）	佐证本册已登记“后果论”与审定库（凭证 2026-10-31）	cn-only	后果论｜consequentialism｜自然辩证法名词｜08.088｜audit
+7168	rule utilitarianism	规则功利主义	条目语境研判（与功利主义词族一致；审定“规则功利论”留亦作）	pair	规则功利论｜rule utilitarianism｜医学伦理学名词｜2.009｜audit
+7174	Russell’s Paradox	罗素悖论	学界通行（教科书级标准术语，specs/058 A 档直裁；审定作“罗素悖论”（Russell’s paradox，自然辩证法名词；2026-11-26 界面精确匹配复核改判）；凭证 2026-11-22）	pair	罗素悖论｜Russell’s paradox｜自然辩证法名词｜03.088｜audit
+7212	salience	凸显性	条目语境研判（认知/语言哲学通行凸显性；审定“突出性”为精神医学义）	pair	突出性｜salience｜精神医学名词｜03.094｜audit
+7235	sampling	采样	审定名词库（termonline-all·计算机科学技术名词 11.0952，2018）作“采样”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	采样｜sampling｜兽医学名词｜03.075｜audit
+7274	saturation	饱和	条目语境研判（语言哲学谓词饱和（predicational saturation）通行；审定“饱和度”为水文地质义）	pair	饱和度｜saturation｜地质学名词｜16.01.058｜audit
+7285	scale transformation	标度变换	审定名词库（termonline-all·物理学名词 05.1089，2019）作“标度变换”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b10-2026-11-24.tsv）	pair	标度变换｜scale transformation｜物理学名词｜05.1089｜audit
+7302	Science	科学	审定库一致（termonline-all 凭证 2026-11-13）	pair	科学｜science｜自然辩证法名词｜01.028｜audit
+7322	scientific knowledge	科学知识	审定库一致（termonline-all 凭证 2026-11-13）	pair	科学知识｜scientific knowledge｜自然辩证法名词｜07.291｜audit
+7324	Scientific Method	科学方法	审定库一致（termonline-all 凭证 2026-11-13）	pair	科学方法｜scientific method｜自然辩证法名词｜06.006｜audit
+7325	scientific methodology	科学方法论	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	科学方法论｜scientific methodology｜自然辩证法名词｜06.007｜audit
+7329	scientific realism	科学实在论	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	科学实在论｜scientific realism｜自然辩证法名词｜03.003｜audit
+7332	Scientific Theory	科学理论	审定库一致（termonline-all 凭证 2026-11-13）	pair	科学理论｜scientific theory｜自然辩证法名词｜06.193｜audit
+7334	scientism	科学主义	审定名词库（termonline-all·自然辩证法名词 01.054，2024）作“科学主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	科学主义｜scientism｜社会学名词｜3.10.5.7｜audit
+7344	second intention	第二意向（亦作“第二意图”）	2026-11-26 复核：审定“第二意图”系击剑义（second intention，奥运体育项目名词），非经院逻辑义，不采	pair	第二意图｜second intention｜奥运体育项目名词｜｜audit
+7347	Second Sex	《第二性》	审定库一致（termonline-all 凭证 2026-11-13）	pair	第二性｜second sex｜社会学名词｜3.2.2.16｜audit
+7384	selection theory	选择理论（进化论）	条目语境研判（与 theory=理论 词族一致（kin selection 亲属选择理论）；审定“选择学说”留亦作）	cn-only	选择学说｜selective theory｜医学名词 第三分册｜02.019｜audit
+7392	self-assessment	自我评价	审定名词库（termonline-all·行为医学名词 4.118，2022）作“自我评价”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	自我评价｜self-assessment｜行为医学名词｜4.118｜audit
+7399	self-control	自我控制	审定名词库（termonline-all·心理学名词 15.096，2014）作“自我控制”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	自我控制｜self-control｜行为医学名词｜20.094｜audit
+7415	self-organization	自我组织（亦作“自组织”）	亦作记审定·自然辩证法（复杂系统科学哲学）作“自组织”，本词条康德 Selbstorganisation 语境沿“自我组织”（裁定 2026-11-12）	pair	自组织｜self-organization｜社会学名词｜2.5.12.3｜audit
+7421	Self-Reference	自我指涉（亦作“自我参照”）	亦作记审定作“自我参照/自引用”	tw-only	自我参照｜self reference｜海峡两岸心理学名词｜｜tw
+7443	Semantics	语义	审定库一致（termonline-all 凭证 2026-11-13）	pair	语义｜semantics｜计算机科学技术名词｜05.0005｜audit
+7451	sensationalism	感觉主义	审定名词库（termonline-all·心理学名词 04.135，2014）作“感觉主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	感觉主义｜sensationalism｜心理学名词｜04.135｜audit
+7464	sensibility	感性	条目语境研判（康德/美学固定词（感性/知性对偶）；审定“灵敏度”为化学分析义）	pair	感性｜sensibility｜马克思主义｜01.0177｜audit
+7482	Sentience	感受性	条目语境研判（动物伦理/心灵哲学通行感受性；审定“感知觉能力”冗缀）	pair	感知觉能力｜sentience｜生物物理学名词｜04.152｜audit
+7484	sentiment	情感	审定名词库（termonline-all·医学伦理学·伦理学与医学伦理学的学科界定·伦理学范畴，2026-11-18 JWT 直连凭证，审定作“情操”）	pair	情操｜sentiment｜医学伦理学名词｜1.099｜audit
+7491	Separation Axiom	分离公理	条目语境研判（集合论通行分离公理（Aussonderung）；审定“分离性公理”为拓扑义形）	pair	分离性公理｜separation axiom｜数学名词｜08.0510｜audit
+7493	Separation theorem	分离定理	条目语境研判（逻辑固定定理名（IFL 分离定理）；审定“分离原理”为计算机控制义）	pair	分离原理｜separation theorem｜计算机科学技术名词｜11.0950｜audit
+7505	Set Theory	集合论	审定库一致（termonline-all 凭证 2026-11-13）	pair	集合论｜set theory｜数学名词｜02.0148｜audit
+7571	Siddham / shittan	悉昙	审定名词库（termonline-all·语言学名词 09.114，2011）作“悉昙”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	悉昙｜siddham｜语言学名词｜09.114｜audit
+7572	siddhānta	宗义	条目语境研判（印度哲学通行宗义（藏文 grub mtha' 宗义书传统；定说义）；审定“悉檀多历算书”为天文学史义）	pair	悉檀多历算书｜siddhānta｜天文学名词｜05.201｜audit
+7577	sidereal time	恒星时	审定名词库（termonline-all·物理学名词 11.0251，2019）作“恒星时”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	恒星时｜sidereal time,ST｜航海科技名词｜03.0088｜audit
+7586	signified	所指	审定名词库（termonline-all·心理学名词 04.183，2014）作“所指”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	所指｜signified｜心理学名词｜04.183｜audit
+7587	signifier	能指	审定名词库（termonline-all·心理学名词 04.182，2014）作“能指”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	能指｜signifier｜心理学名词｜04.182｜audit
+7608	simultaneity	同时性	审定名词库（termonline-all·物理学名词 06.0053，2019）作“同时性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	同时性｜simultaneity｜物理学名词｜06.0053｜audit
+7630	Sittlichkeit	伦理（黑格尔语境；亦作“伦理生活”）	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“伦理”（ethics，阿尔茨海默病名词））	cn-only	伦理｜ethics｜社会学名词｜2.8.2.5｜audit
+7633	situatedness	处境性	条目语境研判（哲学通行处境性（历史处境性/知识处境性）；审定“情境化”为性别研究义）	pair	情境化｜situatedness｜社会学名词｜3.2.3.14｜audit
+7635	situation calculus	情景演算	FLAG 裁定 2026-11-21：审定名词库作“情景演算”（与 situation＝情境 按条例外）（维持现译）	pair	情景演算｜situation calculus｜计算机科学技术名词｜08.0056｜audit
+7646	skilled action	熟练行动	审定名词库（termonline-all·教育学名词 11.074，2013）作“熟练动作”，与本行“熟练行动”同族（凭证 termonline-b11-2026-11-24.tsv）	pair	熟练动作｜skilled action｜教育学名词｜11.074｜audit
+7648	Skolem function	斯科伦函数	审定名词库（termonline-all·数学名词 02.0085，1993）作“斯科伦函数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	斯科伦函数｜Skolem function｜数学名词｜02.0085｜audit
+7659	smoothness	平滑性	条目语境研判（数学/哲学通行平滑性；审定“平滑度”为影像技术义）	pair	平滑度｜smoothness｜医学影像技术学名词｜05.277｜audit
+7672	social construction	社会建构	审定库一致（termonline-all 凭证 2026-11-13）	pair	社会建构｜social construction｜社会学名词｜2.1.8.2｜audit
+7687	social facts	社会事实（涂尔干）	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“社会事实”（social fact，社会学名词、民族学与文化学名词））	pair	社会事实｜social fact｜社会学名词｜2.1.3.3｜audit
+7700	social media	社交媒体	审定名词库（termonline-all·计算机科学技术名词 11.1259，2018）作“社交媒体”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	社交媒体｜social media｜民族学与文化学名词｜1.0323｜audit
+7707	Social Norms	社会规范	审定库一致（termonline-all 凭证 2026-11-13）	pair	社会规范｜social norms｜心理学名词｜07.008｜audit
+7732	social value	社会价值	审定名词库（termonline-all·马克思主义 02.0127，2025）作“社会价值”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	社会价值｜social value｜城乡规划学名词｜06.150｜audit
+7735	Socialism	社会主义	审定库一致（termonline-all 凭证 2026-11-13）	pair	社会主义｜socialism｜马克思主义｜03.0170｜audit
+7739	sociolinguistics	社会语言学	审定名词库（termonline-all·语言学名词 12.001，2011）作“社会语言学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	社会语言学｜sociolinguistics｜语言学名词｜12.001｜audit
+7753	Solidity	坚固性	条目语境研判（洛克第一性质固定译（坚固性）；审定“固体性”为凝聚态物理义）	pair	固体性｜solidity｜物理学名词｜08.0712｜audit
+7779	soundness	可靠性	审定名词库（termonline-all·数学名词 02.0114，1993）作“可靠性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	可靠性｜soundness｜计算机科学技术名词｜02.0422｜audit
+7780	Sounds	声音	审定库一致（termonline-all 凭证 2026-11-13）	pair	声音｜sound｜耳鼻咽喉头颈外科学名词｜1.2.2｜audit
+7793	spacelike / lightlike	类空／类光	审定名词库（物理学名词 06.0100，2019；数学名词 06.0350，1993）作“类空”，与本行前半一致	pair	类空｜spacelike｜物理学名词｜06.0100｜audit
+7794	spacelike separation	类空间隔	审定库复核查无（termonline-all 浏览器通道 2026-10-29；2026-11-26 界面复核改判：审定作“类空间隔”（spacelike interval，物理学名词））	cn-only	类空间隔｜spacelike interval｜物理学名词｜06.0104｜audit
+7819	specific gravity	比重	审定名词库（termonline-all·药学名词 06.138，2014）作“比重”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	比重｜specific gravity｜药学名词｜06.138｜audit
+7835	spinor	旋量	审定名词库（termonline-all·物理学名词 06.0657，2019）作“旋量”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	旋量｜spinor｜物理学名词｜06.0657｜audit
+7857	spyware	间谍软件	审定名词库（termonline-all·图书馆·情报与文献学名词 06.124，2019）作“间谍软件”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	间谍软件｜spyware｜图书馆·情报与文献学名词｜06.124｜audit
+7912	statistical learning	统计学习	审定名词库（termonline-all·计算机科学技术名词 08.0233，2018）作“统计学习理论”，本行“统计学习”为其核心词（凭证 termonline-b11-2026-11-24.tsv）	cn-only	统计学习理论｜statistical learning theory｜计算机科学技术名词｜08.0233｜audit
+7930	stipulative	规定性的	审定名词库（termonline-all·语言学名词 06.305，2011）作“规定性释义”（stipulative definition），本行“规定性的”为形容词形（凭证 termonline-b11-2026-11-24.tsv）	cn-only	规定性释义｜stipulative definition｜语言学名词｜06.305｜audit
+7931	stipulative definition	规定性定义	条目语境研判（definitions 词条通行规定性定义；审定“规定性释义”为辞书义）	pair	规定性释义｜stipulative definition｜语言学名词｜06.305｜audit
+7944	stratification	分层	审定名词库（termonline-all·数学名词 02.0223，1993）作“分层”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	分层｜stratification｜肠外肠内营养学名词｜05.121｜audit
+7954	strict preference	严格偏好	条目语境研判（偏好词族统一（与个体偏好/偏好排序一致）；审定“严格偏爱”同义）	pair	严格偏爱｜strict preference｜数学名词｜011.0281｜audit
+7956	string	字符串	审定名词库（termonline-all·地理信息系统名词 01.794，2012）作“字符串”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	字符串｜string｜地理信息系统名词｜01.794｜audit
+7979	structural realism	结构实在论（“结构现实主义”是国际关系理论译名，勿混）	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	结构实在论｜structural realism｜自然辩证法名词｜03.009｜audit
+7983	structuralism	结构主义	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	结构主义｜structuralism｜社会学名词｜4.2.8.9｜audit
+7985	Structure	结构	审定库一致（termonline-all 凭证 2026-11-13）	pair	结构｜structure｜档案学名词｜06.01.016｜audit
+7993	subalgebra	子代数	审定名词库（termonline-all·数学名词 04.1395，1993）作“子代数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	子代数｜subalgebra｜数学名词｜04.1395｜audit
+7997	subdirect product	次直积	审定名词库（termonline-all·数学名词 04.1334，1993）作“次直积”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b11-2026-11-24.tsv）	pair	次直积｜subdirect product｜数学名词｜04.1334｜audit
+8007	subjective probability	主观概率	审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案）	pair	主观概率｜subjective probability｜管理科学技术名词｜02.0190｜audit
+8045	substructural logic	子结构逻辑	审定名词库（termonline-all·计算机科学技术名词 08.0044，2018）作“亚结构逻辑”，逻辑学文献通行“子结构逻辑”，保留（凭证 termonline-b12-2026-11-24.tsv）	pair	亚结构逻辑｜substructural logic｜计算机科学技术名词｜08.0044｜audit
+8048	subvariety	子簇	审定名词库（termonline-all·数学名词 04.1034，1993）作“子簇”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	子簇｜subvariety｜数学名词｜04.1034｜audit
+8086	superimposition	增益	审定名词库（物理学名词 04.0236，2019）作“叠置”，本行为佛学 samāropa“增益”，异义保留（凭证 termonline-b12-2026-11-24.tsv）	pair	叠置｜superimposition｜物理学名词｜04.0236｜audit
+8096	superstition	迷信	审定名词库（termonline-all·自然辩证法名词 07.315，2024）作“迷信”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	迷信｜superstition｜自然辩证法名词｜07.315｜audit
+8116	surface gravity	表面重力	审定名词库（termonline-all·天文学名词 04.498，2024）作“表面重力”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	表面重力｜surface gravity｜天文学名词｜04.498｜audit
+8136	svabhāva	自性（佛教）	审定“自性”（prakrti，自然辩证法名词）系数论概念，与佛教 svabhāva 非同概念，不采（2026-11-26 界面复核）	cn-only	自性｜prakrti｜自然辩证法名词｜02.112｜audit
+8148	symbol	象征	审定名词库（termonline-all·数学名词 06.0488，1993）作“象征”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	象征｜symbol｜数学名词｜06.0488｜audit
+8163	symmetry group	对称群	条目语境研判（数学通行对称群；审定“对称性群”冗缀）	pair	对称[性]群｜symmetry group｜物理学名词｜01.0484｜audit
+8174	synchrony / synchronization	同步	审定名词库（termonline-all·计算机科学技术名词 03.0323，2018）作“同步”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	同步｜synchronism,synchronization｜电子学名词｜03.274｜audit
+8203	tachyon	快子	审定名词库（termonline-all·物理学名词 09.1040，2019）作“快子”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	快子｜tachyon｜物理学名词｜09.1040｜audit
+8243	taṣdīq	断定（阿拉伯逻辑学；与 taṣawwur 概念相对）	审定库仅模糊噪声命中（凭证 2026-10-31）	none	—
+8268	tea ceremony	茶道（日本文化通名；亦作“茶道仪式”）	审定名词库（民族学与文化学名词 4.011，2025）作“茶道”，本行主形“茶道仪式”已含之并注（凭证 termonline-b12-2026-11-24.tsv）	pair	茶道｜tea ceremony｜民族学与文化学名词｜4.011｜audit
+8271	technê	技艺	审定“技艺”（technique，自然辩证法名词）英文对 technique，与 τέχνη 义近（2026-11-26 界面复核）	cn-only	技艺｜technique｜自然辩证法名词｜04.023｜audit
+8272	technical object	技术物	审定名词库作“技术客体”（自然辩证法名词，2026-11-11 凭证），对举体例保留现译	pair	技术客体｜technical object｜自然辩证法名词｜04.113｜audit
+8293	temporal logic	时态逻辑	审定名词库（termonline-all·计算机科学技术名词 08.0037，2018）作“时态逻辑”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	时态逻辑｜temporal logic｜计算机科学技术名词｜08.0037｜audit
+8302	Ten Wings	十翼	学界惯例（学界惯例（易经 Commentary 通行）；审定“十问”异域不采）	cn-only	十问｜ten questions｜中医药学名词｜04.259｜audit
+8368	The Logical Syntax of Language	《语言的逻辑句法》	权威译本（卡尔纳普著作，商务印书馆“分析哲学名著译丛”；审定库命中“逻辑程序设计语言”，无对口条目；审定库无对口条目，2026-11-23）	cn-only	逻辑程序设计语言｜logic programming language｜计算机科学技术名词｜05.0051｜audit
+8374	the nonidentical / non-identity	非同一性（亦作“非同一之物”）	审定作“非同一性”（nonidentity，马克思主义；2026-11-26 界面精确匹配复核）	pair	非同一性｜nonidentity｜马克思主义｜05.0028｜audit
+8422	theodicy	神义论	审定名词库（termonline-all·社会学名词 3.9.2.18，2025）作“神义论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	神义论｜theodicy｜社会学名词｜3.9.2.18｜audit
+8435	theorem	定理	审定名词库（termonline-all·数学名词 01.0013，1993）作“定理”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	定理｜theorem｜物理学名词｜01.0141｜audit
+8440	Theoretical Terms	理论术语	审定库一致（termonline-all 凭证 2026-11-13）	pair	理论术语｜theoretical term｜自然辩证法名词｜03.060｜audit
+8446	Theory	理论	审定库一致（termonline-all 凭证 2026-11-13）	pair	理论｜theory｜马克思主义｜01.0119｜audit
+8507	Time	时间	审定库一致（termonline-all 凭证 2026-11-13）	pair	时间｜time｜马克思主义｜01.0027｜audit
+8536	toleration	宽容	条目语境研判（政治哲学通行宽容（宗教宽容 toleration）；审定“耐受性”为污染生态学义）	pair	宽容｜toleration｜医学伦理学名词｜1.095｜audit
+8550	total correctness	完全正确性	审定名词库（termonline-all·计算机科学技术名词 02.0963，2018）作“完全正确性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	完全正确性｜total correctness｜计算机科学技术名词｜02.0963｜audit
+8556	totality	总体性	条目语境研判（批判理论/辩证法通行总体性（阿多诺）；审定“整体性”留亦作）	pair	总体性｜totality｜马克思主义｜05.0003｜audit
+8566	Tractatus Logico-Philosophicus / Tractatus	《逻辑哲学论》	权威译本（维特根斯坦著作通行汉译（商务印书馆）；审定库命中“螺旋CT”，无对口条目；审定库无对口条目，2026-11-23）	cn-only	螺旋CT｜spiral computed tomography｜医学影像技术学名词｜04.041｜audit
+8593	transcendental element	先验要素	条目语境研判（康德哲学通行先验要素；审定“超越元”为代数义）	pair	超越元｜transcendental element｜数学名词｜04.0400｜audit
+8606	transfinite induction	超限归纳（亦作“超穷归纳法”）	亦作记审定·数学（集合论）作“超穷归纳法”，正文 4:0 通行“超限归纳”（裁定 2026-11-12）	pair	超穷归纳法｜transfinite induction｜数学名词｜02.0193｜audit
+8615	transitive set	传递集	审定名词库（termonline-all·数学名词 04.1833，1993）作“传递集”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b12-2026-11-24.tsv）	pair	传递集｜transitive set｜数学名词｜04.1833｜audit
+8617	Transmission	传递	审定库一致（termonline-all 凭证 2026-11-13）	pair	传递｜transmission｜新闻学与传播学名词｜6.005｜audit
+8621	transnationalism	跨国主义	条目语境研判（政治哲学通行跨国主义；审定“超国家主义”为城市社会学义）	pair	超国家主义｜transnationalism｜社会学名词｜3.4.7.6｜audit
+8624	Transsexualism	易性	条目语境研判（trans 研究通行易性（易性症/跨性别认同）；审定“易性症”为整形外科义）	pair	易性症｜transsexualism｜整形外科名词｜20.064｜audit
+8666	truth function	真值函数	条目语境研判（逻辑通行真值函数；审定“真假值函数”非通行形）	pair	真假值函数｜truth function｜数学名词｜02.0044｜audit
+8693	Turing machines	图灵机	审定库一致（termonline-all 凭证 2026-11-13）	pair	图灵机｜Turing machine｜计算机科学技术名词｜02.0564｜audit
+8695	Turing test	图灵测试	审定库一致（termonline-all 凭证 2026-11-13）	pair	图灵测试｜Turing test｜自然辩证法名词｜03.665｜audit
+8715	Type Theory	类型论	审定名词库（termonline-all·计算机科学技术名词 02.0959，2018）作“类型论”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	类型论｜type theory｜计算机科学技术名词｜02.0959｜audit
+8739	ultrafilter	超滤子	审定名词库（termonline-all·数学名词 03.0231，1993）作“超滤子”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	超滤子｜ultrafilter｜数学名词｜03.0231｜audit
+8750	uncertainty relation	不确定性关系	条目语境研判（物理学通行不确定性关系（测不准关系留亦作）；审定“不确定度关系”为计量义）	pair	不确定[度]关系｜uncertainty relation｜物理学名词｜06.0448｜audit
+8775	unification	统一	条目语境研判（哲学通行统一（与神合一/理论统一）；审定“合一”为计算语言学义）	pair	合一｜unification｜计算机科学技术名词｜08.0472｜audit
+8781	Uniformity	齐一性	条目语境研判（归纳哲学通行齐一性（Uniformity Principle 齐一性原理）；审定“均匀性”为核医学质控义）	pair	均匀性｜uniformity｜核医学名词｜03.0439｜audit
+8785	Uniqueness	唯一性	条目语境研判（限定摹状词语境唯一性（Lewis 语境）；审定“独创性”为著作权义不采）	pair	独创性｜uniqueness｜编辑与出版学名词｜08.01.017｜audit
+8795	Unity of Science	统一科学（亦作“科学的统一性”）	亦作记审定作“科学的统一性”	pair	科学的统一性｜unity of science｜自然辩证法名词｜03.235｜audit
+8811	Universal Natural History	《宇宙发展史概论》	权威译本（全增嘏译、王福山校（商务印书馆）；审定库命中“博物学传统”，无对口条目；审定库无对口条目，2026-11-23）	cn-only	博物学传统｜natural history tradition｜自然辩证法名词｜01.049｜audit
+8815	universal quantifier	全称量词	审定名词库（termonline-all·数学名词 02.0057，1993）作“全称量词”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	全称量词｜universal quantifier｜数学名词｜02.0057｜audit
+8816	universal relation	普适关系	审定名词库（termonline-all·计算机科学技术名词 07.0045，2018）作“泛关系”，为数据库义	pair	泛关系｜universal relation｜计算机科学技术名词｜07.0045｜audit
+8823	universalism	普遍主义	条目语境研判（伦理学/美学通行普遍主义（与相对主义对偶）；审定“普适主义”留亦作）	pair	普适主义｜universalism｜心理学名词｜04.058｜audit
+8824	universality	普遍性	条目语境研判（形上学/美学通行普遍性（阿贝尔ARD 语义普遍性语境）；审定“普适性”为统计物理义）	pair	普适性｜universality｜物理学名词｜05.1104｜audit
+8851	urbanism	城市主义	条目语境研判（建筑/城市理论通行城市主义；审定“城市语特征”为社会语言学义）	pair	城市语特征｜urbanism｜语言学名词｜12.026｜audit
+8858	utilitarianism	功利主义	审定名词库（termonline-all·经济学名词 14.003，2020）作“功利主义”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	功利主义｜utilitarianism｜经济学名词｜14.003｜audit
+8883	Validation	验证	条目语境研判（模拟哲学固定词（verification/validation 验证/确证对偶）；审定“验证”为食品管理义）	pair	验证｜validation｜食品科学技术名词｜04.0368｜audit
+8884	validity	有效性	审定名词库（termonline-all·物理学名词 01.0157，2019）作“有效性”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	有效性｜validity｜地理信息系统名词｜01.746｜audit
+8885	valuation	赋值	审定名词库（termonline-all·数学名词 02.0040，1993）作“赋值”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	赋值｜valuation｜数学名词｜02.0040｜audit
+8887	value	价值	审定库一致（termonline-all 凭证 2026-11-13）	pair	价值｜value｜医学伦理学名词｜1.1159999999999999｜audit
+8891	value theory	价值论	审定库一致（termonline-all 凭证 2026-11-13）	pair	价值论｜value theory｜数学名词｜011.0595｜audit
+8899	variation	变异	条目语境研判（生物学/哲学通行变异；审定“二均差”为天体力学义）	pair	二均差｜variation｜天文学名词｜03.162｜audit
+8924	verification	证实	条目语境研判（科学哲学固定词（证实原则 verification principle）；审定“检定”为农安监测义）	pair	检定｜verification｜农学名词｜18.084｜audit
+8932	vertical transmission	垂直传递	条目语境研判（生物学哲学通行垂直传递（遗传通道语境）；审定“垂直传播”为传染病学义）	pair	垂直传播｜vertical transmission｜兽医学名词｜02.043｜audit
+8943	Vienna Circle	维也纳学派	审定名词库（termonline-all·自然辩证法名词 03.024，2024）作“维也纳学派”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	维也纳学派｜Vienna Circle｜自然辩证法名词｜03.024｜audit
+8952	violation	违反	条目语境研判（哲学通行违反（规范违反语境）；审定“违章行为”为交通法规义）	pair	违章行为｜violation｜公路交通科技名词｜06.411｜audit
+8953	violence	暴力	条目语境研判（政治哲学通行暴力；审定“暴力内容”为传媒法规义）	pair	暴力内容｜violence｜新闻学与传播学名词｜17.076｜audit
+8965	virtue ethics	德性伦理学（亦作“美德论”）	审定名词库作“美德论”（自然辩证法名词，2026-11-11 凭证），通行形为主	pair	美德论｜virtue ethics｜自然辩证法名词｜08.105｜audit
+8968	virtue theory	德性论（亦作“美德论”）	审定名词库作“美德论”（医学伦理学名词，2026-11-11 凭证），通行形为主	pair	美德论｜virtue theory｜医学伦理学名词｜2.001｜audit
+9004	volatilization	挥发	审定名词库（termonline-all·冶金学名词 06.0034，2019）作“挥发”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	挥发｜volatilization｜冶金学名词｜06.0034｜audit
+9009	voltage clamp	电压钳	审定名词库（termonline-all·生理学名词 02.395，2020）作“电压钳”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	电压钳｜voltage clamp｜生理学名词｜02.395｜audit
+9017	Vorstellung	表象（康德/叔本华）	审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“表象”（representation，物理学名词 2019，又称“表示”；mental image，心理学名词、行为医学名词））	cn-only	表象｜representation｜物理学名词｜06.0427｜audit
+9018	vortex	涡旋	审定名词库（termonline-all·物理学名词 02.0803，2019）作“涡旋”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	涡旋｜vortex｜化工名词(三)化学工程基础｜03.0094｜audit
+9022	voyeurism	窥视	条目语境研判（美学/文学理论通行窥视（窥视论）；审定“窥阴症”为性医学义）	pair	窥阴症｜voyeurism｜男科及性医学名词｜19.011｜audit
+9043	War	战争	审定库一致（termonline-all 凭证 2026-11-13）	pair	战争｜war｜马克思主义｜04.0061｜audit
+9073	welfare economics	福利经济学	审定名词库（termonline-all·经济学名词 03.198，2020）作“福利经济学”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	福利经济学｜welfare economics｜经济学名词｜03.198｜audit
+9080	well-founded	良基	审定名词库（termonline-all·计算机科学技术名词 08.0061，2018）作“良基语义”，本行“良基”为其核心词（凭证 termonline-b13-2026-11-24.tsv）	cn-only	良基语义｜well-founded semantics｜计算机科学技术名词｜08.0061｜audit
+9096	whiteness	白人性	条目语境研判（批判种族理论固定词（与 Blackness=黑人性 对偶）；审定“白度”为色度学义）	pair	白度｜whiteness｜光学名词｜05.077｜audit
+9107	Wisdom	智慧	审定库一致（termonline-all 凭证 2026-11-13）	pair	智慧｜wisdom｜医学伦理学名词｜1.082｜audit
+9112	witchcraft	巫术	审定名词库（termonline-all·民族学与文化学名词 4.0298，2025）作“巫术崇拜”，本行“巫术”为核心词（凭证 termonline-b13-2026-11-24.tsv）	cn-only	巫术崇拜｜witchcraft worship｜民族学与文化学名词｜4.0298｜audit
+9126	working memory	工作记忆	审定名词库（termonline-all·生物物理学名词 04.256，2018）作“工作记忆”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	工作记忆｜working memory｜行为医学名词｜3.122｜audit
+9132	world community	世界共同体	审定名词库（世界历史名词 01.0829，2012）作“国际社会”，本行“世界共同体”为字面译，保留（凭证 termonline-b13-2026-11-24.tsv）	pair	国际社会｜World Community｜世界历史名词｜01.0829｜audit
+9193	yin-yang	阴阳	审定名词库（termonline-all·中医药学名词 03.009，2004）作“阴阳”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	阴阳｜yin yang｜兽医学名词｜19.038｜audit
+9214	Zeno’s paradox	芝诺悖论	原记无对口命中（2026-11-25，缓存通道），2026-11-26 界面精确匹配复核改判：审定作“芝诺悖论”（Zeno’s paradox，自然辩证法名词）	pair	芝诺悖论｜Zeno’s paradox｜自然辩证法名词｜02.134｜audit
+9224	Zika virus	寨卡病毒	审定名词库（termonline-all·感染病学名词 03.0080，2019）作“寨卡病毒”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b13-2026-11-24.tsv）	pair	寨卡病毒｜Zika virus｜感染病学名词｜03.0080｜audit

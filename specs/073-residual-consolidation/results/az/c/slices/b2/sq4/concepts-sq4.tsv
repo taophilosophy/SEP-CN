@@ -1,0 +1,60 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+deterministic chance	在规律与初始条件已全然固定的世界图景中仍可赋予结果、并据以引导置信的客观机遇	形而上学与认识论.形而上学	上位：objective chance；关联：determinism	D2	chance-randomness
+undermining futures	其一旦实现便会使当下所赋予的机遇数值不再成立的那类可能未来进程	形而上学与认识论.形而上学	关联：objective chance；关联：determinism	D2	chance-randomness
+random sampling	使总体中每一成员以相同机会入选、据以推断总体的抽取程序	科学、逻辑与数学.一般科学哲学		D1	chance-randomness
+yin line	六画之卦中画线中断的那个位，象征柔顺、处下与被支配的一侧	哲学传统.中国哲学	上位：yin-yang	D1	chinese-change
+yang line	六画之卦中画线连续的那个位，象征刚健、居尊与主导的一侧	哲学传统.中国哲学	上位：yin-yang	D1	chinese-change
+hexagram lines	构成一卦的六条画线，自下而上依次称初、二、三、四、五、上	哲学传统.中国哲学	上位：Yijing / I Ching	D1	chinese-change
+necessary propositions	在一切可能世界皆为真、其否定无从成立的那类命题	形而上学与认识论.形而上学	关联：logical necessity	D1	cosmological-argument
+contingent proposition	真值取决于世界实际情形、本可依其他方式为真或为假的那类命题	形而上学与认识论.形而上学	关联：contingent facts	D1	cosmological-argument
+initial singularity	宇宙演化解中密度与曲率趋于无穷、通常被当作时间开端的时空边界	科学、逻辑与数学.物理科学哲学	关联：Big Bang	D1	cosmological-argument
+homogeneity principle	由某类性质只能产生同类性质、整体不得具有其部分所无性质的限制	西方哲学史.近代哲学	上位：homogeneity	D1	collins
+emergent properties	复合对象的组织方式所产生、其构成部分单独并不具备的性质	形而上学与认识论.形而上学	关联：emergent evolution	D1	collins
+supervised learning	依据已标注的输入输出样本调整模型参数、以求泛化的学习方式	科学、逻辑与数学.计算与信息哲学		D1	computational-linguistics
+logical semantics	以逻辑形式刻画语句真值与推理有效性的语义研究纲领	科学、逻辑与数学.逻辑学与逻辑哲学		D1	computational-linguistics
+text corpora	为语言研究而汇集、按统一标准标注的成规模书面文本集合	科学、逻辑与数学.计算与信息哲学	关联：computational linguistics	D1	computational-linguistics
+clinical equipoise	专家共同体对试验各组疗法优劣尚无确定结论、因而允许随机分配的状态	价值理论.应用伦理学	上位：research ethics	D2	clinical-research
+non-therapeutic research	不求给受试者本人带来医疗好处、仅为获取普遍知识的试验安排	价值理论.应用伦理学	关联：research ethics	D1	clinical-research
+pediatric research	以儿童为受试对象、须另行处理代理同意与发育差异的医学探究	价值理论.应用伦理学	关联：informed consent	D1	clinical-research
+abstract machine	由状态、转移规则与输入输出关系界定、不含物理细节的计算模型	科学、逻辑与数学.计算与信息哲学	上位：computational model	D1	computer-science
+formal verification	以形式化规格与证明手段判定系统是否满足其规范的程序	科学、逻辑与数学.计算与信息哲学	关联：algorithm	D1	computer-science
+computational problem	可由有限步骤的机械程序判定或求解的一类输入输出对应关系	科学、逻辑与数学.计算与信息哲学	关联：computation	D1	computer-science
+infinitesimal quantities	绝对值小于任何给定正数、在标准实数系内并不存在的量	科学、逻辑与数学.数学哲学	关联：smooth infinitesimal analysis	D1	continuity
+constructive real	以可计算的逼近序列连同收敛模给出、不经排中律断言的实数	科学、逻辑与数学.数学哲学	上位：real numbers	D1	continuity
+constructive analysis	只在可构造对象上展开、拒绝非构造性存在证明的数学分析分支	科学、逻辑与数学.数学哲学		D1	continuity
+mens rea	行为人实施被禁止行为之际的心理状态，通常含故意、明知与轻率	价值理论.法哲学	关联：criminal responsibility	D2	criminal-law
+actus reus	构成犯罪的客观外部举动或结果，包括被禁止的作为与不作为	价值理论.法哲学	关联：criminal responsibility	D1	criminal-law
+global consequentialism	把行为、规则、动机与制裁的实施一并交由后果加以评价的立场	价值理论.规范伦理学	上位：consequentialism	D2	consequentialism-rule
+moral wrongness	行为因违反正确道德标准而具有的、可据以责备的属性	价值理论.规范伦理学	关联：consequentialism	D1	consequentialism-rule
+truth-functional conditional	真值完全由前后件真值决定、相当于材料蕴含的复合语句	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional	D2	conditionals
+context set	会话各方共同接受、用以限定可能世界范围的那组命题	形而上学与认识论.语言哲学	上位：common ground	D2	conditionals
+constitutional interpretation	确定宪法条文含义、据以判断政府行为界限的活动	价值理论.法哲学	上位：Constitution	D1	constitutionalism
+originalism	主张依制宪时的原初公共含义或制宪者意图理解宪法条文的立场	价值理论.法哲学	上位：Constitutionalism	D2	constitutionalism
+constitutional review	由法院或专门机关审查立法与行政行为是否符合宪法的制度	价值理论.法哲学	上位：Constitutionalism	D2	constitutionalism
+elemental composition	物质中各元素原子按种类计的数量配比关系	科学、逻辑与数学.物理科学哲学	关联：chemical composition	D1	chemistry
+molecular species	具有确定原子排列与键合方式的同类分子所构成的类	科学、逻辑与数学.物理科学哲学	上位：substance	D1	chemistry
+conversion factors	把资源或商品转化为实际可行之事的个人、社会与环境条件	价值理论.政治与社会哲学	上位：capability approach	D2	capability-approach
+resourcism	仅以资源与基本善的持有量衡量分配正义的立场	价值理论.政治与社会哲学	关联：capability approach	D1	capability-approach
+interpersonal comparison	在不同人之间对福利或能力水平作可通约衡量的操作	价值理论.政治与社会哲学	关联：well-being	D1	capability-approach
+absolute presuppositions	一定时期被不加质疑地接受、构成提问前提而不论真假的命题	西方哲学史.现代哲学	上位：presupposition	D1	collingwood
+presuppositional analysis	通过揭示各时期提问所依赖的前提来把握思想变迁的方法	西方哲学史.现代哲学	关联：presupposition	D1	collingwood
+explanatory pluralism	主张各学科各有不可相互还原的解释形式的立场	科学、逻辑与数学.一般科学哲学	关联：explanation	D1	collingwood
+non-causal explanation	不援引原因、而诉诸数学结构、对称性或均衡条件的科学说明	科学、逻辑与数学.一般科学哲学	上位：scientific explanation	D1	causal-explanation-science
+explanatory depth	一项说明在刻画相关依赖关系上相对竞争说明的精细与充分程度	科学、逻辑与数学.一般科学哲学	上位：scientific explanation	D1	causal-explanation-science
+interventionist accounts	以干预之下的反事实变化界定因果相关性的说明框架	科学、逻辑与数学.一般科学哲学	上位：causal explanation	D1	causal-explanation-science
+transcendental self	新儒家指不受经验条件限定、作为道德创造根源的主体	哲学传统.中国哲学	关联：Confucianism	D2	confucianism-modern
+empirical self	受气质、欲望与社会条件限定的现实人格层面	哲学传统.中国哲学	关联：Confucianism	D1	confucianism-modern
+fundamental mind	人人本具、能自发产生道德行为的心体	哲学传统.中国哲学	上位：Confucianism	D2	confucianism-modern
+quantum cosmology	把量子理论施于整个宇宙、用以说明其起源的宇宙论分支	科学、逻辑与数学.物理科学哲学	上位：cosmology	D1	cosmology-theology
+cosmological models	以度规与物质分布刻画宇宙整体结构及其演化的理论方案	科学、逻辑与数学.物理科学哲学	上位：cosmology	D1	cosmology-theology
+natural signs	与所指事件有天然联系、无需约定便会引起联想的感官标记	西方哲学史.近代哲学	关联：Sensation	D1	condillac
+instituted signs	经社会约定而与观念相联、可由主体随意支配的记号	西方哲学史.近代哲学		D1	condillac
+racial identities	个人或群体据以自我理解并被他人归类的种族归属形态	价值理论.性别、种族与性哲学	关联：racism	D1	critical-phil-race
+anti-black racism	以黑人为目标、贯穿制度与日常实践的系统性贬抑	价值理论.性别、种族与性哲学	上位：racism	D1	critical-phil-race
+doxastic logic	以模态算子刻画信念并借助可能世界语义加以解释的推理系统	科学、逻辑与数学.逻辑学与逻辑哲学	关联：dynamic doxastic logic	D1	common-ground-pragmatics
+philosophical inquiry	以共同提问、相互质疑与建构论证为形式的群体思维活动	价值理论.应用伦理学	上位：philosophy for children	D1	children
+fa	法家主张公开颁行、以赏罚为保证的客观行为规范	哲学传统.中国哲学		D1	chinese-social-political
+efficient causality	由施动者引起变化、而非提供目的或形式的因果类型	西方哲学史.中世纪哲学	上位：Causation；关联：efficient cause	D1	causation-medieval
+mutual advantage	各方合作后所得均优于各自独处境况的情形	价值理论.政治与社会哲学	上位：contractarianism	D1	contractarianism
+initial situation	契约论为订约各方设定的假想起始条件与处境	价值理论.政治与社会哲学	上位：contractarianism	D1	contractarianism
+contradictory negation	使肯定与否定恰相排斥、二者必有一假的那种否定形式	科学、逻辑与数学.逻辑学与逻辑哲学	关联：contradiction	D1	contradiction

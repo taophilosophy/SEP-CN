@@ -1,0 +1,26 @@
+{
+  "slug": "abduction",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-27T08:30:25Z",
+  "version_pin": {
+    "pubinfo_date": "Jun 18, 2025",
+    "archive_edition": "Winter 2025",
+    "sha256": "f15cabf1118658053a76f5b7813f0638e8acb88c370a1150b3c13283786ff8e6"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:39Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/a/abduction.md"
+  ],
+  "scope_files": [
+    "en/a/abduction.md",
+    "en/a/abduction.peirce.md"
+  ]
+}

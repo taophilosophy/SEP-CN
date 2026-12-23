@@ -1,0 +1,36 @@
+{
+ "schema": "sep-cn-tbx-profile/1",
+ "date": "2026-11-29",
+ "note": "064 T177（EP-02）TBX-Core 项目剖面：标准对齐、字段、数据质量维度与候选流程。两表（shu-yu-biao.md／ren-ming-biao.md）仍是事实源；TBX 样本是由两表生成的交换视图，不反向改写。",
+ "standards": [
+  "ISO 30042:2019（TBX）",
+  "ISO 26162-1:2019／-2:2019／-4:2019（术语库设计／计算机应用／质量管理）",
+  "GB/T 13725-2019（建立术语数据库的一般原则与方法）",
+  "ISO 8000-2:2022（数据质量词汇；PRF 8000-2 在研，监测 M05）",
+  "ISO/IEC 25012:2008（数据质量模型）"
+ ],
+ "fields": {
+  "required": ["id", "term", "status", "source", "date", "owner"],
+  "conditional": {"definition": "status=current 且登记日期 ≥ 2026-12-01 时必填"},
+  "optional": ["subjectField", "relatedConcept", "context", "grammar", "crossReference", "view", "section", "firstOccurrence"]
+ },
+ "quality_dimensions": {
+  "completeness": ["id", "term", "status", "source", "date", "owner"],
+  "uniqueness": ["id 唯一", "中文主形不重复（同形不同义须拆条并注域）"],
+  "consistency": ["status ∈ {current, deprecated, candidate}", "date 形如 YYYY-MM-DD", "语种标签 zh-Hans／en"],
+  "provenance": ["source 非空；凭证日期不晚于登记日期"],
+  "currentness": ["status=current 的 2026-12-01 后新登记须有 definition"]
+ },
+ "workflow": [
+  "candidate：抽取（人读／语料／LLM 辅助）只产候选",
+  "review：人工按 rules/03 定性（A 权威译本／B 学界惯例／C 自定），LLM 不得自审",
+  "register：写入两表；TBX 由 migrate 生成",
+  "use：正文首现按登记主形",
+  "change：废弃不删行，另起一行注「已废弃，见新行」；TBX 同步 status=deprecated"
+ ],
+ "research_notes": [
+  "ACM 2026《Recent Advances in Automatic Term Extraction》与 SAGE 2025 工具综述的结论：抽取质量依赖语料与人工审定，LLM 抽取只作候选（与 rules/03 一致）",
+  "数据质量维度按 ISO 8000-2／25012 的完整性、一致性、来源可溯三面落地；不新增数值 KPI"
+ ],
+ "boundary": "不迁移到 SKOS／LMF／TMF（T178 观察线）；不建第二术语事实源；TBX 校验只读。"
+}

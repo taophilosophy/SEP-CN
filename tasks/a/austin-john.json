@@ -1,0 +1,25 @@
+{
+  "slug": "austin-john",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:37:05Z",
+  "version_pin": {
+    "pubinfo_date": "Jan 12, 2026",
+    "archive_edition": "Spring 2026",
+    "sha256": "74ab38addf0f1d407f1a536540582dc38d271aa352e7c263fe8afd68c4d5bb71"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/a/austin-john.md"
+  ],
+  "scope_files": [
+    "en/a/austin-john.md"
+  ]
+}

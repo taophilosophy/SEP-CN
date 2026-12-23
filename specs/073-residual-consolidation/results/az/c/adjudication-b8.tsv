@@ -1,0 +1,11 @@
+slug	key	type	freq	grade	translation	basis	exit
+chance-randomness	symbol shift	phrase	11	A_direct	符号移位	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	basic set	phrase	15	A_direct	基本集	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体 basic sets	registered
+chance-randomness	admissible place selection	phrase	9	A_direct	容许位置选择	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选见 admissible place selections	registered
+chance-randomness	universal test	phrase	9	A_direct	通用检验	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	effectively computable	phrase	10	A_direct	有效可计算	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chaos	logistic map	phrase	14	A_direct	逻辑斯谛映射	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	sensitive dependence	phrase	12	A_direct	敏感依赖	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	periodic orbit	phrase	11	A_direct	周期轨道	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos	registered
+chaos	bohmian mechanics	phrase	12	A_direct	玻姆力学	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos；候选池误标 person，按理论名登记	registered
+chaos	chaotic system	phrase	22	A_direct	混沌系统	学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos；候选为复数变体 chaotic systems	registered

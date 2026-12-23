@@ -1,0 +1,133 @@
+target_slug	match	candidate	evidence_texts
+Darwin	none		darwin
+abu-lbarakat	none		abū l barakāt
+aesthetics-adorno-frankfurt	none		aesthetics adorno frankfurt
+aesthetics-art	none		aesthetics and the philosophy of art
+africa-ethnophilosophy	none		african philosophy ethnophilosophy
+africana-philosophy	unique	africana[title:africana philosophy]	africana philosophy
+afro-caribbean	none		afro caribbean philosophy
+aging-and-end-of-life	none		end of life aging and
+al-haytham	none		ibn al haytham
+al-razi	none		al razi
+anaximander	none		anaximander
+anaximenes	none		anaximenes
+ancient-cosmology	none		cosmology ancient
+antirealism	none		anti realism
+arabic-islamic-epistemology	none		arabic and islamic philosophy disciplines in epistemology and philosophy of science
+arabic-islamic-eternity	none		arabic and islamic philosophy special topics in eternity and time
+arabic-islamic-intentions	none		arabic and islamic philosophy special topics in intentions and intentionality
+arabic-islamic-kalam	none		arabic islamic kalam
+asanga	none		asa ga
+autocracy	none		autocracy
+averroes	unique	ibn-rushd[alias_text:averroes]	averroes
+avicenna	unique	ibn-sina[alias_text:avicenna]	avicenna
+bahya-paquda	none		ibn paquda bahya
+bhartrhari	none		bhart hari
+biocomplexity	none		biocomplexity
+book-causes	none		book of causes liber de causis
+bradwardine	none		bradwardine thomas
+cantor	none		cantor georg
+categories-ancient	none		categories ancient
+chinese-han-confucianism	none		chinese han confucianism
+chrysippus	none		chrysippus
+church-logic	none		church alonzo logic contributions to
+collective-self-determination	none		collective self determination
+conceptualism	none		conceptualism
+confucianism	unique	korean-confucianism[title:confucianism]	confucianism
+consensus	none		consensus
+content-mental	none		mental content
+contextualism-epistemic	ambiguous	contextualism-epistemology[alias_text:contextualism epistemic];contextualism-epistemology[title:contextualism epistemic]	contextualism epistemic
+cratylus	unique	plato-cratylus[title:cratylus]	cratylus
+critical theory	ambiguous	critical-theory[alias_text:critical theory];critical-theory[title:critical theory]	critical theory
+croce-aesthetics	none		croce benedetto aesthetics
+cynics-ancient	none		cynics in ancient greek philosophy
+damascius	none		damascius
+deconstruction	none		deconstruction
+deism	none		deism
+demorgan	none		de morgan augustus
+diogenes-apollonia	none		diogenes of apollonia
+diogenes-sinope	none		diogenes of sinope
+einstein-bohr	none		einstein albert einstein bohr debates
+epicureanism	none		epicureanism
+epistemology-spacetime-geometry	none		space and time epistemology of spacetime geometry
+eudoxus	none		eudoxus
+evidence-scientific	none		evidence scientific
+fairness	none		fairness
+feminism-black	none		feminist philosophy approaches black feminist philosophy
+feminist-history-of-philosophy	none		feminist history of philosophy
+finitism	none		finitism
+frankfurt-school	unique	critical-theory[alias_text:frankfurt school]	frankfurt school
+freud	none		freud sigmund
+function	none		function
+game-semantics-pragmatics	none		game theoretic semantics and pragmatics
+gorgias	none		gorgias
+hanfeizi	none		hanfeizi
+health	ambiguous	health-disease[alias_text:health];health-disease[title:health]	health
+hegel-aesethetics	none		hegel aesethetics
+hermeneutics-tibetan	none		tibetan hermeneutics
+hermetism	none		hermetism
+hermitism	none		hermitism
+hilbert	none		hilbert david
+hoelderlin	none		hölderlin johann christian friedrich
+humanism-renaissance	none		humanism in the renaissance
+ibn-khaldun	none		ibn khaldun
+ibn-matta	none		ibn matta
+idealism-british	none		idealism british
+ideas	none		ideas
+individuals	none		individuals and individuation
+intentionality-medieval	none		intentionality medieval theories of
+justice-international	none		justice international
+justice-scarceresources	none		ethics biomedical justice and allocation of scarce resources
+laplace	none		laplace pierre simon
+latin-averroism	none		latin averroism
+legal-phil	none		legal philosophy
+legal-realism	none		nature of law legal realism
+legalpunishment	none		legalpunishment
+logical-positivism	none		logical positivism
+ludwig-boltzmann	none		boltzmann ludwig
+mackie-jl	none		mackie john leslie
+marxism	none		marxism
+marxism-after-marx	none		marxism after marx
+medieval-freechoice	none		free choice medieval theories of liberum arbitrium
+medieval-nominalism	none		nominalism medieval versions of
+medieval-virtue	none		virtue medieval theories of
+megaric-school	none		megaric school
+melissus	none		melissus
+mind-consciousness-india	none		indian philosophy classical mental causation and consciousness
+motivation	none		motivation
+muhammad-iqbal	none		muhammad iqbal
+narboni	none		narboni moses
+neoplatonism-renaissance	none		neoplatonism in the renaissance
+normative-concepts	none		concepts normative
+ontology	none		ontology
+ordinary-language	none		ordinary language
+pan-africanism	none		pan africanism
+peano	none		peano
+perception-olfactory	none		perception olfactory
+philosophy-literature	none		literature philosophy and
+plato-academy	none		academy plato s
+pluralism	unique	value-pluralism[title:pluralism]	pluralism
+predication	none		predication
+proudhon	none		proudhon pierre
+race-black-identity	none		race black identity | race and black identity
+rationality	none		rationality
+reduction	none		reduction
+rhetoric	unique	aristotle-rhetoric[title:rhetoric]	rhetoric
+richard-hooker	none		hooker richard
+rudolf-agricola	none		agricola rudolf
+scientific discovery	unique	scientific-discovery[title:scientific discovery]	scientific discovery
+scientific-explanation	none		scientific explanation
+self-knowledge-india	none		indian philosophy classical self knowledge
+siger-brabant	none		siger of brabant
+social-democracy	none		social democracy
+social-epistemology	ambiguous	epistemology-social[alias_text:social epistemology];feminist-social-epistemology[title:social epistemology]	social epistemology
+socratic-dialogues	none		socratic dialogues
+spatial-perception	none		spatial perception
+thales	none		thales
+themistius	none		themistius
+thucydides	none		thucydides
+utopia	none		utopia utopianism
+wisdom	none		wisdom
+xenophon	none		xenophon
+yoruba-ethics-aesthetics	none		yoruba philosophy ethics and aesthetics
+zeno-citium	none		zeno of citium

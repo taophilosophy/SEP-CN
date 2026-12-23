@@ -1,0 +1,197 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Jewish philosophers	phrase	79	23	2	B_check	term_shape	C_deferred	
+Zhu Xi’s	phrase	79	13	2	B_check	term_shape	I_person	
+along similar	phrase	79	71	2	B_check	unclear	C_deferred	
+brute luck	phrase	79	16	2	B_check	unclear	A_direct	原生运气
+certain sense	phrase	79	67	2	C_deferred	generic	C_deferred	
+concrete entities	phrase	79	24	2	B_check	unclear	B_check	
+contemporary political	phrase	79	59	2	B_check	unclear	C_deferred	
+critical reflection	phrase	79	49	2	B_check	unclear	C_deferred	
+distinctive kind	phrase	79	60	2	B_check	unclear	C_deferred	
+dominant view	phrase	79	67	2	B_check	unclear	C_deferred	
+elimination rule	phrase	79	19	2	B_check	unclear	A_direct	消去规则
+entire universe	phrase	79	53	2	B_check	unclear	C_deferred	
+everyday experience	phrase	79	66	2	B_check	unclear	C_deferred	
+formal properties	phrase	79	51	2	B_check	unclear	A_direct	形式属性
+general features	phrase	79	59	2	B_check	unclear	C_deferred	
+human development	phrase	79	47	2	B_check	unclear	C_deferred	
+human social	phrase	79	51	2	B_check	unclear	C_deferred	
+inclusive care	phrase	79	6	2	B_check	unclear	C_deferred	
+innocent people	phrase	79	25	2	B_check	unclear	C_deferred	
+logical laws	phrase	79	41	2	B_check	unclear	A_direct	逻辑规律
+main arguments	phrase	79	71	2	B_check	unclear	C_deferred	
+main reason	phrase	79	72	2	C_deferred	generic	C_deferred	
+normative judgments	phrase	79	36	2	B_check	unclear	A_direct	规范判断
+one’s experience	phrase	79	41	2	B_check	unclear	C_deferred	
+organized around	phrase	79	65	2	B_check	unclear	C_deferred	
+people think	phrase	79	63	2	B_check	unclear	C_deferred	
+personal information	phrase	79	12	2	B_check	unclear	C_deferred	
+presents itself	phrase	79	68	2	C_deferred	verbal	C_deferred	
+primary goods	phrase	79	27	2	B_check	unclear	A_direct	基本善
+prime numbers	phrase	79	35	2	B_check	unclear	A_direct	素数
+question concerning	phrase	79	67	2	B_check	unclear	C_deferred	
+rival theories	phrase	79	39	2	B_check	unclear	C_deferred	
+science itself	phrase	79	56	2	C_deferred	fragment	C_deferred	
+scientific understanding	phrase	79	56	2	B_check	unclear	B_check	
+social factors	phrase	79	44	2	B_check	unclear	C_deferred	
+supervenience thesis	phrase	79	15	2	B_check	unclear	A_direct	随附论题
+trivially true	phrase	79	48	2	B_check	unclear	C_deferred	
+true self	phrase	79	31	2	B_check	unclear	C_deferred	
+universal laws	phrase	79	39	2	B_check	unclear	A_direct	普遍规律
+von Mises	phrase	79	23	2	B_check	unclear	I_person	
+welfare function	phrase	79	6	2	B_check	unclear	B_check	
+Essay Concerning Human	phrase	78	47	3	work_like	work_like	W_work	
+Islamic world	phrase	78	33	2	B_check	term_shape	C_deferred	
+Kant’s Moral	phrase	78	43	2	B_check	term_shape	C_deferred	
+absolutely necessary	phrase	78	40	2	B_check	unclear	B_check	
+central concern	phrase	78	69	2	B_check	unclear	C_deferred	
+civitate dei	phrase	78	12	2	B_check	unclear	W_work	
+created substances	phrase	78	17	2	B_check	unclear	B_check	
+directly aware	phrase	78	24	2	B_check	unclear	C_deferred	
+distinct perception	phrase	78	21	2	B_check	unclear	B_check	
+external reasons	phrase	78	11	2	B_check	unclear	A_direct	外在理由
+field equations	phrase	78	22	2	B_check	unclear	B_check	
+finite time	phrase	78	40	2	B_check	unclear	C_deferred	
+four main	phrase	78	71	2	B_check	unclear	C_deferred	
+four types	phrase	78	68	2	B_check	unclear	C_deferred	
+growing interest	phrase	78	65	2	B_check	unclear	C_deferred	
+human needs	phrase	78	49	2	B_check	unclear	C_deferred	
+intended interpretation	phrase	78	43	2	B_check	unclear	B_check	
+intrinsic reality	phrase	78	5	2	B_check	unclear	B_check	
+issue concerns	phrase	78	60	2	B_check	unclear	C_deferred	
+life itself	phrase	78	58	2	C_deferred	fragment	C_deferred	
+mathematical knowledge	phrase	78	40	2	B_check	unclear	B_check	
+medieval thinkers	phrase	78	42	2	B_check	unclear	C_deferred	
+metaphysical views	phrase	78	61	2	B_check	unclear	C_deferred	
+natural resources	phrase	78	44	2	B_check	unclear	C_deferred	
+realist view	phrase	78	56	2	B_check	unclear	C_deferred	
+representational theory	phrase	78	23	2	B_check	unclear	A_direct	表征理论
+specific form	phrase	78	67	2	C_deferred	generic	C_deferred	
+technical terms	phrase	78	64	2	B_check	unclear	C_deferred	
+third party	phrase	78	47	2	B_check	unclear	C_deferred	
+widely known	phrase	78	70	2	B_check	unclear	C_deferred	
+without regard	phrase	78	70	2	C_deferred	fragment	C_deferred	
+Another view	phrase	77	61	2	C_deferred	fragment	C_deferred	
+Morning Star	phrase	77	26	2	B_check	term_shape	B_check	
+Simpson’s paradox	phrase	77	6	2	B_check	term_shape	A_direct	辛普森悖论
+active role	phrase	77	60	2	B_check	unclear	C_deferred	
+affective states	phrase	77	43	2	B_check	unclear	A_direct	情感状态
+certain amount	phrase	77	61	2	B_check	unclear	C_deferred	
+cognitive value	phrase	77	24	2	B_check	unclear	B_check	
+color vision	phrase	77	17	2	B_check	unclear	C_deferred	
+commonly accepted	phrase	77	71	2	B_check	unclear	C_deferred	
+computational systems	phrase	77	16	2	B_check	unclear	B_check	
+contemporary debate	phrase	77	58	2	B_check	unclear	C_deferred	
+epistemic position	phrase	77	40	2	B_check	unclear	B_check	
+experimental work	phrase	77	54	2	B_check	unclear	C_deferred	
+extended discussion	phrase	77	67	2	B_check	unclear	C_deferred	
+extensive form	phrase	77	11	2	B_check	unclear	B_check	
+following principle	phrase	77	57	2	B_check	unclear	C_deferred	
+important source	phrase	77	73	2	B_check	unclear	C_deferred	
+it’s hard	phrase	77	56	2	B_check	unclear	C_deferred	
+literal meaning	phrase	77	48	2	B_check	unclear	B_check	
+morning hours	phrase	77	4	2	B_check	unclear	C_deferred	
+natural processes	phrase	77	49	2	B_check	unclear	C_deferred	
+next generation	phrase	77	52	2	B_check	unclear	C_deferred	
+objectively valid	phrase	77	19	2	B_check	unclear	B_check	
+paradigm cases	phrase	77	53	2	B_check	unclear	B_check	
+pioneering work	phrase	77	65	2	B_check	unclear	C_deferred	
+political theorists	phrase	77	51	2	B_check	unclear	C_deferred	
+political values	phrase	77	39	2	B_check	unclear	B_check	
+previous sections	phrase	77	66	2	B_check	unclear	C_deferred	
+rational agency	phrase	77	33	2	B_check	unclear	A_direct	理性能动性
+religious experiences	phrase	77	24	2	B_check	unclear	A_direct	宗教经验
+research questions	phrase	77	35	2	B_check	unclear	C_deferred	
+sensory experiences	phrase	77	38	2	B_check	unclear	A_direct	感官经验
+sentence meaning	phrase	77	21	2	B_check	unclear	A_direct	语句意义
+social contract theory	phrase	77	31	3	C_deferred	generic	B_check	
+textual evidence	phrase	77	57	2	B_check	unclear	C_deferred	
+type token	phrase	77	6	2	B_check	unclear	B_check	
+universal Turing	phrase	77	16	2	B_check	unclear	B_check	
+visual system	phrase	77	37	2	B_check	unclear	C_deferred	
+Gifford lectures	phrase	76	19	2	B_check	term_shape	W_work	
+Others including	phrase	76	68	2	B_check	term_shape	C_deferred	
+along similar lines	phrase	76	68	3	B_check	unclear	C_deferred	
+another type	phrase	76	71	2	C_deferred	fragment	C_deferred	
+background theory	phrase	76	26	2	B_check	unclear	B_check	
+basic level	phrase	76	63	2	B_check	unclear	B_check	
+causal reasoning	phrase	76	32	2	B_check	unclear	A_direct	因果推理
+cause principle	phrase	76	13	2	B_check	unclear	B_check	
+certain actions	phrase	76	58	2	B_check	unclear	C_deferred	
+certain mental	phrase	76	51	2	B_check	unclear	C_deferred	
+direct control	phrase	76	25	2	B_check	unclear	C_deferred	
+external reality	phrase	76	58	2	B_check	unclear	B_check	
+facie duty	phrase	76	16	2	B_check	unclear	B_check	
+final analysis	phrase	76	53	2	B_check	unclear	C_deferred	
+functional roles	phrase	76	38	2	B_check	unclear	A_direct	功能角色
+high level	phrase	76	65	2	B_check	unclear	C_deferred	
+important features	phrase	76	71	2	B_check	unclear	C_deferred	
+intellectual life	phrase	76	68	2	B_check	unclear	C_deferred	
+internal relations	phrase	76	24	2	B_check	unclear	A_direct	内在关系
+kinetic theory	phrase	76	16	2	B_check	unclear	B_check	
+least four	phrase	76	71	2	B_check	unclear	C_deferred	
+left behind	phrase	76	67	2	B_check	unclear	C_deferred	
+less plausible	phrase	76	63	2	C_deferred	fragment	C_deferred	
+logically independent	phrase	76	57	2	B_check	unclear	B_check	
+main focus	phrase	76	70	2	B_check	unclear	C_deferred	
+mathematical truth	phrase	76	37	2	B_check	unclear	B_check	
+natural philosopher	phrase	76	46	2	B_check	unclear	B_check	
+next step	phrase	76	71	2	B_check	unclear	C_deferred	
+ordinary English	phrase	76	31	2	B_check	unclear	C_deferred	
+ordinary experience	phrase	76	54	2	C_deferred	generic	C_deferred	
+philosophical concepts	phrase	76	56	2	B_check	unclear	B_check	
+philosophical point	phrase	76	62	2	B_check	unclear	C_deferred	
+physical entities	phrase	76	50	2	B_check	unclear	B_check	
+possible without	phrase	76	71	2	B_check	unclear	C_deferred	
+purely descriptive	phrase	76	50	2	B_check	unclear	B_check	
+qualitative properties	phrase	76	25	2	B_check	unclear	A_direct	质性属性
+real entities	phrase	76	41	2	B_check	unclear	B_check	
+relative frequencies	phrase	76	20	2	B_check	unclear	B_check	
+small part	phrase	76	65	2	B_check	unclear	C_deferred	
+social goods	phrase	76	34	2	B_check	unclear	B_check	
+standard interpretation	phrase	76	54	2	B_check	unclear	B_check	
+states like	phrase	76	56	2	B_check	unclear	C_deferred	
+various philosophical	phrase	76	67	2	B_check	unclear	C_deferred	
+whole universe	phrase	76	57	2	B_check	unclear	C_deferred	
+Bell’s Theorem	phrase	75	18	2	B_check	term_shape	A_direct	贝尔定理
+Greek philosophers	phrase	75	46	2	B_check	term_shape	C_deferred	
+Ibn Rushd’s	phrase	75	8	2	person_like	person_like	I_person	
+It’s worth	phrase	75	54	2	B_check	term_shape	C_deferred	
+Learning Theory	phrase	75	23	2	B_check	term_shape	B_check	
+auxiliary hypotheses	phrase	75	22	2	B_check	unclear	A_direct	辅助假说
+brain states	phrase	75	37	2	B_check	unclear	B_check	
+bridge principles	phrase	75	19	2	B_check	unclear	A_direct	桥接原则
+center stage	phrase	75	66	2	B_check	unclear	C_deferred	
+component parts	phrase	75	62	2	B_check	unclear	B_check	
+correlated equilibrium	phrase	75	7	2	B_check	unclear	A_direct	相关均衡
+descriptive psychology	phrase	75	23	2	B_check	term_shape	A_direct	描述心理学
+early stage	phrase	75	58	2	B_check	unclear	C_deferred	
+empirical study	phrase	75	54	2	B_check	unclear	C_deferred	
+evil actions	phrase	75	10	2	B_check	unclear	C_deferred	
+false proposition	phrase	75	47	2	B_check	unclear	B_check	
+famous example	phrase	75	70	2	B_check	unclear	C_deferred	
+following definition	phrase	75	68	2	B_check	unclear	C_deferred	
+game theoretic	phrase	75	18	2	B_check	unclear	B_check	
+greater detail	phrase	75	67	2	B_check	unclear	C_deferred	
+human capacities	phrase	75	54	2	B_check	unclear	C_deferred	
+individual agents	phrase	75	43	2	B_check	unclear	B_check	
+individual objects	phrase	75	39	2	B_check	unclear	B_check	
+liberal democracies	phrase	75	31	2	B_check	unclear	C_deferred	
+linguistic expression	phrase	75	55	2	B_check	unclear	B_check	
+logically true	phrase	75	29	2	B_check	unclear	B_check	
+main difference	phrase	75	70	2	B_check	unclear	C_deferred	
+metaphysical issues	phrase	75	66	2	B_check	unclear	C_deferred	
+modern scholars	phrase	75	55	2	B_check	unclear	C_deferred	
+null hypothesis	phrase	75	15	2	B_check	unclear	A_direct	零假设
+ontological questions	phrase	75	42	2	B_check	unclear	C_deferred	
+phenomenally conscious	phrase	75	17	2	B_check	unclear	B_check	
+pointed Kripke	phrase	75	8	2	B_check	unclear	B_check	
+precise nature	phrase	75	60	2	B_check	unclear	C_deferred	
+semantic rules	phrase	75	31	2	B_check	unclear	A_direct	语义规则
+single individual	phrase	75	61	2	B_check	unclear	C_deferred	
+something wrong	phrase	75	54	2	B_check	unclear	C_deferred	
+special status	phrase	75	62	2	B_check	unclear	C_deferred	
+state power	phrase	75	37	2	B_check	unclear	C_deferred	
+straightforward way	phrase	75	66	2	B_check	unclear	C_deferred	
+sufficient evidence	phrase	75	39	2	B_check	unclear	C_deferred	
+theory provides	phrase	75	64	2	B_check	unclear	C_deferred	

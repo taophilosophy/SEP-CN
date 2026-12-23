@@ -1,0 +1,25 @@
+{
+  "slug": "duhem",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:59Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 13, 2026",
+    "archive_edition": "Spring 2026",
+    "sha256": "e34574d8d9088084392acc3b433ce8b680ab811b936b8c71e7525c2c5c1041ea"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/duhem.md"
+  ],
+  "scope_files": [
+    "en/d/duhem.md"
+  ]
+}

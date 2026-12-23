@@ -1,0 +1,20 @@
+{
+  "slug": "herder",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:36:25Z",
+  "version_pin": {
+    "pubinfo_date": "May 19, 2022",
+    "archive_edition": "Winter 2023",
+    "sha256": "6589053ff4fcba4c83d64bfca9820cbd5a4b6d1d3bb6f57a4030dc8ec970b712"
+  },
+  "zh_docs": [
+    "zh/h/herder.md"
+  ],
+  "scope_files": [
+    "en/h/herder.md",
+    "en/h/herder.supplement.md"
+  ]
+}

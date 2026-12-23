@@ -1,0 +1,25 @@
+{
+  "slug": "descartes-ideas",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:44Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 18, 2025",
+    "archive_edition": "Fall 2025",
+    "sha256": "1258be679c98f59c13bda01e81a623745fba42d128627260c0c2c23393f9317b"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/descartes-ideas.md"
+  ],
+  "scope_files": [
+    "en/d/descartes-ideas.md"
+  ]
+}

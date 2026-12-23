@@ -1,0 +1,23 @@
+{
+ "schema": "sep-cn-b32-page/2",
+ "generated_by": "specs/053 bin/page_assemble.py",
+ "mode": "build-pool",
+ "total": 1,
+ "counts": {
+  "rule": 0,
+  "pool": 1,
+  "gap": 0,
+  "stale": 0
+ },
+ "page_bytes": 116109,
+ "pool_bytes": 80971,
+ "entries": [
+  {
+   "slug": "wilhelm-wundt",
+   "status": "pool",
+   "n_patches": 240,
+   "page_len": 116109,
+   "pool_bytes": 80971
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "legrand",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-02T17:51:53Z",
+  "version_pin": {
+    "pubinfo_date": "Jul 26, 2023",
+    "archive_edition": "Fall 2023",
+    "sha256": "daac126f65e80fffacbd0c96c507443386a5716675bd29cf104fdeb0aa2cd5b1"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/l/legrand.md"
+  ],
+  "scope_files": [
+    "en/l/legrand.md"
+  ]
+}

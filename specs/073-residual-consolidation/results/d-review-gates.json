@@ -1,0 +1,239 @@
+{
+  "tool": "sep",
+  "command": "check all",
+  "ok": false,
+  "exit_code": 1,
+  "warnings": [],
+  "errors": [
+    {
+      "level": "error",
+      "code": "E_CHECK_FAILED",
+      "message": "2 项判据未通过：catalog-net、unittest"
+    }
+  ],
+  "data": {
+    "checks": [
+      {
+        "name": "summary",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 1707,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "layout",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 64,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "doc-shape",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 27,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "stages",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 12025,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "mulu",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 650,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "docsize",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 6691,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "junk",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 1361,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "clean",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 38048,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "images",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 49156,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "terms",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 20136,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "quotes",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 754,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "academic",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 14874,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "mathzh",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 883,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "divergence",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 18711,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "fidelity",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 24459,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "en-integrity",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 105761,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "en-patches",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 3857,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "style",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 112998,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "ledger",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 4866,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "catalog-net",
+        "ok": false,
+        "exit_code": 1,
+        "duration_ms": 2797,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "standards",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 41,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "standards-table",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 4,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "v2-checks",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 61,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "term-concepts",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 248,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "term-anchor",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 1203,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "citation-overlap",
+        "ok": true,
+        "exit_code": 0,
+        "duration_ms": 2408,
+        "warnings": [],
+        "errors": []
+      },
+      {
+        "name": "unittest",
+        "ok": false,
+        "exit_code": 1,
+        "duration_ms": 207471,
+        "warnings": [],
+        "errors": []
+      }
+    ],
+    "total": 27,
+    "passed": 25,
+    "failed": 2,
+    "elapsed_ms": 213243,
+    "parallel": "rayon"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "article_top_sections": [
+    {
+      "a": 73,
+      "b": 14,
+      "key": "principia-mathematica"
+    },
+    {
+      "a": 65,
+      "b": 29,
+      "key": "rationalism-early-modern"
+    },
+    {
+      "a": 64,
+      "b": 50,
+      "key": "church-turing"
+    },
+    {
+      "a": 61,
+      "b": 3,
+      "key": "johann-herbart"
+    },
+    {
+      "a": 60,
+      "b": 0,
+      "key": "aquinas-moral-political"
+    },
+    {
+      "a": 60,
+      "b": 92,
+      "key": "logics-for-games"
+    },
+    {
+      "a": 59,
+      "b": 28,
+      "key": "memory"
+    },
+    {
+      "a": 58,
+      "b": 43,
+      "key": "logic-many-sorted"
+    },
+    {
+      "a": 58,
+      "b": 121,
+      "key": "social-ontology"
+    },
+    {
+      "a": 55,
+      "b": 11,
+      "key": "kant-religion"
+    }
+  ],
+  "assembly_top_patches": [
+    {
+      "count": 936,
+      "key": "logic-manyvalued"
+    },
+    {
+      "count": 859,
+      "key": "logic-dialogical"
+    },
+    {
+      "count": 681,
+      "key": "logic-conditionals"
+    },
+    {
+      "count": 634,
+      "key": "weyl"
+    },
+    {
+      "count": 615,
+      "key": "logic-nonmonotonic"
+    },
+    {
+      "count": 614,
+      "key": "truth-revision"
+    },
+    {
+      "count": 584,
+      "key": "reasoning-automated"
+    },
+    {
+      "count": 581,
+      "key": "selection-units"
+    },
+    {
+      "count": 577,
+      "key": "phil-science-latin-america"
+    },
+    {
+      "count": 563,
+      "key": "game-theory"
+    }
+  ],
+  "catalog_alias_items": 0,
+  "catalog_items_with_children": 141,
+  "done_tasks": 12,
+  "done_tasks_with_journal": 11,
+  "entries_with_all_mandatory": 11,
+  "journal_top_entries": [
+    {
+      "count": 28,
+      "key": "habermas"
+    },
+    {
+      "count": 18,
+      "key": "japanese-aesthetics"
+    },
+    {
+      "count": 18,
+      "key": "logic-dynamic"
+    },
+    {
+      "count": 18,
+      "key": "kokugaku-school"
+    },
+    {
+      "count": 18,
+      "key": "axiom-choice"
+    },
+    {
+      "count": 18,
+      "key": "logic-preference"
+    },
+    {
+      "count": 18,
+      "key": "environmental-aesthetics"
+    },
+    {
+      "count": 18,
+      "key": "action"
+    },
+    {
+      "count": 18,
+      "key": "digital-art"
+    },
+    {
+      "count": 18,
+      "key": "newton-principia"
+    }
+  ],
+  "term_query_empty_by_provider": [
+    {
+      "count": 1738,
+      "key": "termonline-all"
+    },
+    {
+      "count": 590,
+      "key": "termonline-standard"
+    },
+    {
+      "count": 130,
+      "key": "youdao-aux"
+    },
+    {
+      "count": 0,
+      "key": "web-authority"
+    }
+  ],
+  "term_query_top_hits": [
+    {
+      "count": 91,
+      "key": "Peter of Spain",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 86,
+      "key": "Hu Shih",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "default position",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "bare demonstratives",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "Ding an sich",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "argument along",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "basis vector",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "abstract entity",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "Aphorisms on Inquiry",
+      "sub": "termonline-all"
+    },
+    {
+      "count": 80,
+      "key": "baseline treatment",
+      "sub": "termonline-all"
+    }
+  ]
+}

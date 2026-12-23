@@ -1,0 +1,507 @@
+[
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "chance-randomness",
+    "new_terms": [
+      "deterministic chance",
+      "undermining futures",
+      "random sampling"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 256，未裁定余量 253",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "chinese-change",
+    "new_terms": [
+      "yin line",
+      "yang line",
+      "hexagram lines"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 82，未裁定余量 79",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "cosmological-argument",
+    "new_terms": [
+      "necessary propositions",
+      "contingent proposition",
+      "initial singularity"
+    ],
+    "merges": [],
+    "basis": "3 条注册；2 条待回源；0 条驳回或暂挂；队列 70，未裁定余量 65",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "collins",
+    "new_terms": [
+      "homogeneity principle",
+      "emergent properties"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 58，未裁定余量 56",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "computational-linguistics",
+    "new_terms": [
+      "supervised learning",
+      "logical semantics",
+      "text corpora"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 52，未裁定余量 49",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "clinical-research",
+    "new_terms": [
+      "clinical equipoise",
+      "non-therapeutic research",
+      "pediatric research"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 47，未裁定余量 44",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "computer-science",
+    "new_terms": [
+      "abstract machine",
+      "formal verification",
+      "computational problem"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 43，未裁定余量 40",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "continuity",
+    "new_terms": [
+      "infinitesimal quantities",
+      "constructive real",
+      "constructive analysis"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 40，未裁定余量 37",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "criminal-law",
+    "new_terms": [
+      "mens rea",
+      "actus reus"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 36，未裁定余量 34",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "consequentialism-rule",
+    "new_terms": [
+      "global consequentialism",
+      "moral wrongness"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 33，未裁定余量 31",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "conditionals",
+    "new_terms": [
+      "truth-functional conditional",
+      "context set"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 30，未裁定余量 28",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "constitutionalism",
+    "new_terms": [
+      "constitutional interpretation",
+      "originalism",
+      "constitutional review"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 28，未裁定余量 25",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "chemistry",
+    "new_terms": [
+      "elemental composition",
+      "molecular species"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 25，未裁定余量 23",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "capability-approach",
+    "new_terms": [
+      "conversion factors",
+      "resourcism",
+      "interpersonal comparison"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 23，未裁定余量 20",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "collingwood",
+    "new_terms": [
+      "absolute presuppositions",
+      "presuppositional analysis",
+      "explanatory pluralism"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 22，未裁定余量 19",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "causal-explanation-science",
+    "new_terms": [
+      "non-causal explanation",
+      "explanatory depth",
+      "interventionist accounts"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 20，未裁定余量 17",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "confucianism-modern",
+    "new_terms": [
+      "transcendental self",
+      "empirical self",
+      "fundamental mind"
+    ],
+    "merges": [],
+    "basis": "3 条注册；0 条待回源；0 条驳回或暂挂；队列 20，未裁定余量 17",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "cosmology-theology",
+    "new_terms": [
+      "quantum cosmology",
+      "cosmological models"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 19，未裁定余量 17",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "condillac",
+    "new_terms": [
+      "natural signs",
+      "instituted signs"
+    ],
+    "merges": [],
+    "basis": "2 条注册；0 条待回源；0 条驳回或暂挂；队列 17，未裁定余量 15",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "critical-phil-race",
+    "new_terms": [
+      "racial identities",
+      "anti-black racism"
+    ],
+    "merges": [],
+    "basis": "2 条注册；1 条待回源；0 条驳回或暂挂；队列 16，未裁定余量 13",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "common-ground-pragmatics",
+    "new_terms": [
+      "doxastic logic"
+    ],
+    "merges": [],
+    "basis": "1 条注册；1 条待回源；0 条驳回或暂挂；队列 14，未裁定余量 12",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "children",
+    "new_terms": [
+      "philosophical inquiry"
+    ],
+    "merges": [],
+    "basis": "1 条注册；0 条待回源；0 条驳回或暂挂；队列 13，未裁定余量 11",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "chinese-social-political",
+    "new_terms": [
+      "fa"
+    ],
+    "merges": [],
+    "basis": "1 条注册；0 条待回源；0 条驳回或暂挂；队列 11，未裁定余量 9",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "consciousness",
+    "new_terms": [],
+    "merges": [],
+    "basis": "0 条注册；0 条待回源；4 条驳回或暂挂；队列 10，未裁定余量 6",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "causation-medieval",
+    "new_terms": [
+      "efficient causality"
+    ],
+    "merges": [],
+    "basis": "1 条注册；0 条待回源；0 条驳回或暂挂；队列 8，未裁定余量 5",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "contractarianism",
+    "new_terms": [
+      "mutual advantage",
+      "initial situation"
+    ],
+    "merges": [],
+    "basis": "2 条注册；1 条待回源；0 条驳回或暂挂；队列 7，未裁定余量 4",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "contradiction",
+    "new_terms": [
+      "contradictory negation"
+    ],
+    "merges": [],
+    "basis": "1 条注册；1 条待回源；0 条驳回或暂挂；队列 5，未裁定余量 3",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  },
+  {
+    "wave": "I-c-b2",
+    "slice": "slice-4",
+    "slug": "cordemoy",
+    "new_terms": [],
+    "merges": [],
+    "basis": "0 条注册；0 条待回源；2 条驳回或暂挂；队列 2，未裁定余量 0",
+    "date": "2026-12-10",
+    "owner": "sq4",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/adjudication-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/concepts-sq4.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/b2/sq4/counts-sq4.tsv"
+    ]
+  }
+]

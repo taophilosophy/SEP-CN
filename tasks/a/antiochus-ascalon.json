@@ -1,0 +1,25 @@
+{
+  "slug": "antiochus-ascalon",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:51Z",
+  "version_pin": {
+    "pubinfo_date": "Aug 6, 2020",
+    "archive_edition": "Fall 2020",
+    "sha256": "0100fd61a338516a0e16fcf913b9902994c1956401be3a8a61390d7bba10f3cb"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:39Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/a/antiochus-ascalon.md"
+  ],
+  "scope_files": [
+    "en/a/antiochus-ascalon.md"
+  ]
+}

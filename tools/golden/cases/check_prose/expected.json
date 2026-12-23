@@ -1,0 +1,63 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "files": 1,
+  "issues": [
+   {
+    "path": "zh/a/action.md",
+    "line": 27,
+    "rule": "weak-verb",
+    "detail": "弱动词（进行/作出/加以/予以+名词）：因此，Melden 说：“给出一个动机［会］对行动作出更充分的刻画"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 27,
+    "rule": "long-sentence",
+    "detail": "单句 78 汉字（阈值 70）：按戴维森的说法，在意向解释或“合理化”中，“行动者被展示在‘理性动物’这一角色中"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 69,
+    "rule": "de-chain",
+    "detail": "“的”连用或密度过高：当然，起初只关注近乎瞬间、已经完成的行动，并不必然意味着该理论无法容纳需要复杂计"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 87,
+    "rule": "long-sentence",
+    "detail": "单句 100 汉字（阈值 70）：> 当（a）对某事件的描述属于在形式上可描述为已执行意图之描述的类型，（b）该事"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 87,
+    "rule": "de-chain",
+    "detail": "“的”连用或密度过高：> 当（a）对某事件的描述属于在形式上可描述为已执行意图之描述的类型，（b）该事"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 121,
+    "rule": "long-sentence",
+    "detail": "单句 94 汉字（阈值 70）：换言之，意图为法尔维（2000）[^falvey-2000] 所谓的“进行体的开"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 121,
+    "rule": "weak-verb",
+    "detail": "弱动词（进行/作出/加以/予以+名词）：换言之，意图为法尔维（2000）[^falvey-2000] 所谓的“进行体的开"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 145,
+    "rule": "weak-verb",
+    "detail": "弱动词（进行/作出/加以/予以+名词）：理由是：**如果** 他因尽力按压而制作出十份复写副本，那会太像是其施行的偶然结"
+   },
+   {
+    "path": "zh/a/action.md",
+    "line": 335,
+    "rule": "weak-verb",
+    "detail": "弱动词（进行/作出/加以/予以+名词）：此外，Ford（2017; 2018）[^ford-2017][^ford-20"
+   }
+  ]
+ }
+}

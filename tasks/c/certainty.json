@@ -1,0 +1,25 @@
+{
+  "slug": "certainty",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:08:42Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 21, 2022",
+    "archive_edition": "Spring 2022",
+    "sha256": "aee3c7a26bd05e830167a70fa546e990493718af670573c9abd593509564eda9"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/c/certainty.md"
+  ],
+  "scope_files": [
+    "en/c/certainty.md"
+  ]
+}

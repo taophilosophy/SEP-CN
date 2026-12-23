@@ -1,0 +1,85 @@
+{
+  "checked_at": "2026-12-01T12:14:06Z",
+  "reports": [
+    {
+      "slug": "xenocrates",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2021",
+          "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/xenocrates/ >. \n \n De Cesaris,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 12
+      },
+      "checked_at": "2026-12-01T12:14:05Z"
+    },
+    {
+      "slug": "xenophanes",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are are",
+          "ctx": "osed and black;\n \nThracians that theirs are are blue-eyed and red-haired. (B16)\n \n\n \nB1",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "st  242d) and Aristotle’s remark\nthat “...with regard to the whole universe, he sa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T12:14:05Z"
+    },
+    {
+      "slug": "xunzi",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2018",
+          "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/xunzi/ >.\n [This was the previo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:14:06Z"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "tarski-truth",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-08T13:35:12Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 21, 2022",
+    "archive_edition": "Winter 2022",
+    "sha256": "62f20ef7268642d68b26203a72fdb7e4a556f62472923411bdafc07bea920a54"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "drafted",
+    "to": "tr-02_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/t/tarski-truth.md"
+  ],
+  "scope_files": [
+    "en/t/tarski-truth.md"
+  ]
+}

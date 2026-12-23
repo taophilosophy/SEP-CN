@@ -1,0 +1,44 @@
+[graph]
+targets = [
+  { triple = "x86_64-unknown-linux-gnu" },
+  { triple = "x86_64-pc-windows-msvc" },
+]
+
+[advisories]
+db-urls = ["https://github.com/rustsec/advisory-db"]
+yanked = "deny"
+ignore = []
+
+[licenses]
+# 允许集（不是要求集）：依赖树随升级会减少某些许可证的实际出现，
+# 不应因此报“未遇到”警告（cargo-deny L006）。
+unused-allowed-license = "allow"
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "Apache-2.0 WITH LLVM-exception",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "ISC",
+  "Unicode-3.0",
+  "Zlib",
+  "MPL-2.0",
+  "CDLA-Permissive-2.0",
+]
+confidence-threshold = 0.9
+
+[bans]
+multiple-versions = "deny"
+wildcards = "deny"
+deny = []
+# 传递依赖的精确豁免：只豁免旧版，新版（0.101）仍受重复检查。
+# 成因（2026-12-14）：anstream 1.0.1 → windows-sys 0.101，而 tokio/tempfile → 0.61；
+# 上游依赖图尚未统一，非本仓库可控。上游统一后删除本表并复跑 cargo deny。
+skip = [
+  { name = "windows-link", version = "=0.2.1" },
+  { name = "windows-sys", version = "=0.61.2" },
+]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

@@ -1,0 +1,25 @@
+{
+  "slug": "al-din-al-razi",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:43Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 5, 2023",
+    "archive_edition": "Spring 2026",
+    "sha256": "745529daf68eec84bef818abb9434630241147e12dac7ea05e1e604f90cfbccd"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:39Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/a/al-din-al-razi.md"
+  ],
+  "scope_files": [
+    "en/a/al-din-al-razi.md"
+  ]
+}

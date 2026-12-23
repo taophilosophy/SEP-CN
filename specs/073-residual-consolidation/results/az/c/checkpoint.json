@@ -1,0 +1,602 @@
+{
+  "section": "c",
+  "status": "b2-complete",
+  "at": "2026-12-10",
+  "baseline": {
+    "head": "1ca9f66c9",
+    "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
+    "terms_sha256": "7e3df81e316310f43e441c7848da02e445057b4457ccfeda19769242a0d859e1",
+    "persons_sha256": "fa8821714e7d4b2e833f725c1c106de0b935e5127908182a49f31e3990fd70c1",
+    "pool_sha256": "0fa2aac03e0a20aebfe24703acd4a9ff1b5812d164b74f9a2e659abf5e589007"
+  },
+  "slugs": [
+    "callicles-thrasymachus",
+    "cambridge-platonists",
+    "campanella",
+    "camus",
+    "cancer"
+  ],
+  "candidates": 10224,
+  "states": {
+    "new": 8932,
+    "pool_unjudged": 960,
+    "registered": 236,
+    "pool_rejected": 50,
+    "registered_variant": 46
+  },
+  "freq_ge_5_new_unjudged": 44,
+  "adjudication": {
+    "file": "results/az/c/adjudication.tsv",
+    "grades": {
+      "A_direct": 15,
+      "B_check": 3,
+      "C_deferred": 13,
+      "I_person": 7,
+      "W_work": 6
+    },
+    "exits": {
+      "registered": 15,
+      "verify": 3,
+      "deferred": 8,
+      "reject_fragment": 4,
+      "person_line": 7,
+      "work_line": 6,
+      "reject_trunc": 1
+    }
+  },
+  "registered": [
+    "cancer cells",
+    "breast cancer",
+    "immune system",
+    "conventional justice",
+    "immoralism",
+    "cancer risk",
+    "cancer genome",
+    "cancer progression",
+    "cancer types",
+    "cancer classification",
+    "disease classification",
+    "cell death",
+    "life history",
+    "mutation theory",
+    "tissue organization",
+    "measure zero",
+    "lebesgue measure",
+    "cantor space",
+    "fair coin",
+    "binary sequence",
+    "infinite sequence",
+    "lyapunov exponent",
+    "chaotic dynamics",
+    "dynamical system",
+    "classical chaos",
+    "quantum chaology",
+    "ergodic hierarchy",
+    "strong mixing",
+    "faithful model",
+    "quantum system",
+    "chaotic behavior",
+    "target system",
+    "global lyapunov exponent",
+    "schnorr randomness",
+    "kolmogorov randomness",
+    "ml-random sequence",
+    "effective measure",
+    "outcome sequence",
+    "biased sequence",
+    "correlated equilibrium",
+    "perfect information",
+    "bayesian rationality",
+    "pure strategy",
+    "equilibrium concept",
+    "knowledge hierarchy",
+    "endogenous correlated equilibrium",
+    "aumann correlated equilibrium",
+    "coordination equilibrium",
+    "possibility set",
+    "strategy combination",
+    "information partition",
+    "extensive form",
+    "strategic form",
+    "public event",
+    "principal principle",
+    "commonplace thesis",
+    "place selection",
+    "single-case chance",
+    "stable trial principle",
+    "limit frequency",
+    "property of large numbers",
+    "effective measure zero",
+    "borel normality",
+    "prefix-free kolmogorov complexity",
+    "symbol shift",
+    "basic set",
+    "admissible place selection",
+    "universal test",
+    "effectively computable",
+    "logistic map",
+    "sensitive dependence",
+    "periodic orbit",
+    "bohmian mechanics",
+    "chaotic system",
+    "periodic table",
+    "molecular structure",
+    "structural conception",
+    "atomic number",
+    "constant proportions",
+    "electron density",
+    "chemical bond",
+    "chemical properties",
+    "molecular shape",
+    "reaction mechanism",
+    "exclusive cp-laws",
+    "comparative cp-laws",
+    "disturbing factors",
+    "counterfactual suppositions",
+    "normal conditions",
+    "strict completion",
+    "best system",
+    "normic laws",
+    "special science laws",
+    "stability theory",
+    "constitution system",
+    "logical foundations",
+    "analytic-synthetic distinction",
+    "logical syntax of language",
+    "theoretical concepts",
+    "phenomenalist constitution",
+    "ramsey sentence",
+    "intensional semantics",
+    "linguistic framework",
+    "elementary experiences",
+    "consequence argument",
+    "manipulation cases",
+    "alternative possibilities",
+    "manipulation argument",
+    "source incompatibilist argument",
+    "classical compatibilist",
+    "responsible agency",
+    "ultimate source",
+    "first-order desires",
+    "second-order desires",
+    "semantic rules",
+    "carnap sentence",
+    "formal mode",
+    "external questions",
+    "observation language",
+    "protocol sentences",
+    "material mode",
+    "internal questions",
+    "principle of tolerance",
+    "reduction sentence",
+    "critical theory",
+    "frankfurt school",
+    "discourse theory",
+    "human interests",
+    "social struggles",
+    "normative foundations",
+    "disclosive critique",
+    "genealogical critique",
+    "antisemitism",
+    "national socialism",
+    "color vision",
+    "color eliminativism",
+    "color constancy",
+    "color science",
+    "color fictionalism",
+    "color experiences",
+    "color terms",
+    "normal observers",
+    "color realism",
+    "viewing conditions",
+    "color primitivism",
+    "color physicalism",
+    "color relationalism",
+    "subjective qualities",
+    "color irrealism",
+    "color objectivism",
+    "color subjectivism",
+    "color dispositionalism",
+    "unique hues",
+    "color perception",
+    "conscious state",
+    "reductive intentionalism",
+    "sensory states",
+    "inner sense",
+    "mental representation",
+    "subjective character",
+    "intentional object",
+    "sensory experience",
+    "subjective experience",
+    "cognitive phenomenology",
+    "temporal experience",
+    "cinematic model",
+    "extensional model",
+    "temporal passage",
+    "immediate experience",
+    "temporal properties",
+    "phenomenal duration",
+    "retentional model",
+    "temporal extension",
+    "phenomenal unity",
+    "turing machine",
+    "neural network",
+    "computational model",
+    "machine functionalism",
+    "intentional description",
+    "representational properties",
+    "central processor",
+    "mental computation",
+    "scientific psychology",
+    "classical computationalism",
+    "computational description",
+    "formal syntactic description",
+    "syntactic description",
+    "memory locations",
+    "causal topology",
+    "content-involving computationalism",
+    "perceptual psychology",
+    "structuralist computationalism",
+    "representational theory of mind",
+    "intentional realism",
+    "global workspace",
+    "cartesian theater",
+    "higher-order theories",
+    "meta-mental consciousness",
+    "property dualism",
+    "qualitative consciousness",
+    "cerebral celebrity",
+    "conscious awareness",
+    "multiple drafts",
+    "phenomenal structure",
+    "(本批明细见 writeplan-2026-12-10.tsv)",
+    "(本批明细见 writeplan-2026-12-10.tsv)"
+  ],
+  "concept_rows": 791,
+  "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
+  "findings": [
+    "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
+    "池状态 published@ 视为已登记；research program 因此移出 new",
+    "person 类型有误判：conventional justice、cancer genome、tissue organization 是术语，enchiridion ethicum 是著作；按语义分流",
+    "termbase add 只写 TBX，不写 baseline/term-concepts.md；概念层须另写行，term-concepts 校验读渲染后的 zh/shu-yu-biao.md",
+    "首批 3 条标准医学术语已写入：TBX 9,242→9,245，概念行 3 条，四跑绿",
+    "第二批写入 conventional justice→习俗正义、immoralism→非道德主义；TBX 9,245→9,247，概念行 5 条",
+    "第三批写入 10 条医学／生物学术语；TBX 9,247→9,257，概念行 15 条；仅剩 B_check 3（superior man／real ruler／absurd reasoning）",
+    "B4 写入算法随机性 6 条；TBX 9,275→9,281，概念行 39 条；Kolmogorov 沿用 TBX 既译“柯尔莫哥洛夫”",
+    "B5 写入博弈论 5 条（common-knowledge）；TBX 9,281→9,286，概念行 44 条；TBX sha256 8ee588bf…；render 后 zh/shu-yu-biao.md 同步 9,286",
+    "B6 写入共同知识认识论与博弈论 10 条（common-knowledge）；TBX 9,286→9,296，概念行 54 条；TBX sha256 7c140afb…；extensive form→扩展式、strategic form→战略式经 Tavily 中文用例核证",
+    "B7 写入概率论基础与算法随机性 10 条（chance-randomness）；TBX 9,296→9,306，概念行 64 条；principal principle／commonplace thesis／single-case chance 学界未见固定中译，凭证记“通行直译”；place selection 参考中文维基“适当选取子数列”",
+    "B8 写入算法随机性余项与混沌基础 10 条（chance-randomness 5＋chaos 5）；TBX 9,306→9,316，概念行 74 条；bohmian mechanics 池标 person 按理论名登记",
+    "B9 写入化学哲学 10 条（chemistry）；TBX 9,316→9,326，概念行 84 条；跨日批次日期改记 2026-12-10；化学哲学在 mu-lu-s 为物理科学哲学下 ### 分区，学科域按二级分区记“科学、逻辑与数学.物理科学哲学”",
+    "B10 写入其他条件不变律 10 条（ceteris-paribus）；TBX 9,326→9,336，概念行 94 条；cp-laws 的 CP 保留缩写并在依据注明；normal conditions／counterfactual suppositions／normic laws 池标 person 按短语登记",
+    "B11 写入卡尔纳普 10 条（carnap）；TBX 9,336→9,346，概念行 104 条；constitution system 从 zh 既译“逻辑构造系统”取“构造系统”；分析—综合区分用一字线",
+    "B12 写入相容论与自由意志 10 条（compatibilism）；TBX 9,346→9,356，概念行 114 条；source incompatibilist 取“来源不相容论”，ultimate source 取“终极来源”；二阶欲望 freq 5 因与一阶成对而登记",
+    "B13 写入卡尔纳普余项 10 条（carnap）；TBX 9,356→9,366，概念行 124 条；内部／外部问题、观察语言有中国社会科学网与中文教材用例；记录语句／宽容原则／还原语句为通行直译",
+    "B14 写入批判理论 10 条（critical-theory）；TBX 9,366→9,374（并键减 2），概念行 134 条；critical theory／frankfurt school 与 specs/058 大写键重复，merge 后旧凭证移入存续行；check terms 重复行硬红暴露并修复",
+    "B15 写入颜色哲学 10 条（color）；TBX 9,374→9,384，概念行 144 条；颜色恒常性／颜色实在论／色觉有中文用例；color eliminativism／fictionalism／realism 池标 person 按短语登记",
+    "B16 写入颜色本体论立场 10 条（color）；TBX 9,384→9,394，概念行 154 条；颜色原始主义有中文用例；关系主义／倾向主义／非实在论为通行直译",
+    "B17 写入意识与意向性 10 条（consciousness-intentionality）；TBX 9,394→9,404，概念行 164 条；内感觉（亦译内在感觉）、认知现象学（通行直译）等已核证",
+    "B18 写入时间意识 10 条（consciousness-temporal）；TBX 9,404→9,414，概念行 174 条；滞留模型依胡塞尔 retention 中译“滞留”；电影模型／延展模型池标 person 按模型名登记",
+    "B19 写入心灵计算理论 10 条（computational-mind）；TBX 9,414→9,424，概念行 184 条；图灵机／神经网络／机器功能主义／古典计算主义均有中文用例；学科域取 mu-lu-s“计算与信息哲学”分区",
+    "B20 写入心灵计算理论余项 10 条（computational-mind）；TBX 9,424→9,433（并键减 1），概念行 194 条；intentional realism 与 specs/058 大写键重名，set 承证后 merge；representational theory of mind 由缩写 cctm rtm 归并登记",
+    "B21 写入意识 10 条（consciousness）；TBX 9,433→9,443，概念行 204 条；全局工作空间／多重草稿模型有中文用例；cerebral celebrity 未见固定中译，通行直译"
+  ],
+  "next": "consciousness 余项（creature consciousness／state consciousness／transitive consciousness 等）与 computational-linguistics 为下批主料；critical-theory／carnap／compatibilism／color 余项可续；B_check 3 待回源；I-c 余 156 件",
+  "full_c": {
+    "slugs": 171,
+    "candidates": 443635,
+    "states": {
+      "registered": 9320,
+      "new": 384355,
+      "pool_unjudged": 46102,
+      "pool_rejected": 1986,
+      "registered_variant": 1872
+    },
+    "freq_ge_5_new_unjudged": 5180,
+    "freq_ge_10_new_unjudged": 1423,
+    "freq_ge_20_new_unjudged": 312,
+    "summary": "results/az/c/candidates-summary.tsv",
+    "raw": "state/az-c-all-candidates-v2.tsv（本地，不入库；含连字符/空格与 backwards 变体规则）"
+  },
+  "b2": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "terms": 6,
+    "grades": {
+      "A_direct": 6
+    },
+    "concept_rows": 6,
+    "manifest": "tasks/manifests/2026-12-09-azc-b2.json",
+    "adjudication": "results/az/c/adjudication-b2.tsv"
+  },
+  "b3": {
+    "slugs": [
+      "chaos"
+    ],
+    "terms": 12,
+    "grades": {
+      "A_direct": 12
+    },
+    "concept_rows": 12,
+    "manifest": "tasks/manifests/2026-12-09-azc-b3.json",
+    "adjudication": "results/az/c/adjudication-b3.tsv"
+  },
+  "b4": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "terms": 6,
+    "grades": {
+      "A_direct": 6
+    },
+    "concept_rows": 6,
+    "manifest": "tasks/manifests/2026-12-09-azc-b4.json",
+    "adjudication": "results/az/c/adjudication-b4.tsv"
+  },
+  "b5": {
+    "slugs": [
+      "common-knowledge"
+    ],
+    "terms": 5,
+    "grades": {
+      "A_direct": 5
+    },
+    "concept_rows": 5,
+    "manifest": "tasks/manifests/2026-12-09-azc-b5.json",
+    "adjudication": "results/az/c/adjudication-b5.tsv"
+  },
+  "b6": {
+    "slugs": [
+      "common-knowledge"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-09-azc-b6.json",
+    "adjudication": "results/az/c/adjudication-b6.tsv"
+  },
+  "b7": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-09-azc-b7.json",
+    "adjudication": "results/az/c/adjudication-b7.tsv"
+  },
+  "b8": {
+    "slugs": [
+      "chance-randomness",
+      "chaos"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-09-azc-b8.json",
+    "adjudication": "results/az/c/adjudication-b8.tsv"
+  },
+  "b9": {
+    "slugs": [
+      "chemistry"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b9.json",
+    "adjudication": "results/az/c/adjudication-b9.tsv"
+  },
+  "b10": {
+    "slugs": [
+      "ceteris-paribus"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b10.json",
+    "adjudication": "results/az/c/adjudication-b10.tsv"
+  },
+  "b11": {
+    "slugs": [
+      "carnap"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b11.json",
+    "adjudication": "results/az/c/adjudication-b11.tsv"
+  },
+  "b12": {
+    "slugs": [
+      "compatibilism"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b12.json",
+    "adjudication": "results/az/c/adjudication-b12.tsv"
+  },
+  "b13": {
+    "slugs": [
+      "carnap"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b13.json",
+    "adjudication": "results/az/c/adjudication-b13.tsv"
+  },
+  "b14": {
+    "slugs": [
+      "critical-theory"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "merges": [
+      "Critical Theory→critical theory",
+      "Frankfurt School→frankfurt school"
+    ],
+    "manifest": "tasks/manifests/2026-12-10-azc-b14.json",
+    "adjudication": "results/az/c/adjudication-b14.tsv"
+  },
+  "b15": {
+    "slugs": [
+      "color"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b15.json",
+    "adjudication": "results/az/c/adjudication-b15.tsv"
+  },
+  "b16": {
+    "slugs": [
+      "color"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b16.json",
+    "adjudication": "results/az/c/adjudication-b16.tsv"
+  },
+  "b17": {
+    "slugs": [
+      "consciousness-intentionality"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b17.json",
+    "adjudication": "results/az/c/adjudication-b17.tsv"
+  },
+  "b18": {
+    "slugs": [
+      "consciousness-temporal"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b18.json",
+    "adjudication": "results/az/c/adjudication-b18.tsv"
+  },
+  "b19": {
+    "slugs": [
+      "computational-mind"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b19.json",
+    "adjudication": "results/az/c/adjudication-b19.tsv"
+  },
+  "b20": {
+    "slugs": [
+      "computational-mind"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "merges": [
+      "Intentional realism→intentional realism"
+    ],
+    "manifest": "tasks/manifests/2026-12-10-azc-b20.json",
+    "adjudication": "results/az/c/adjudication-b20.tsv"
+  },
+  "b21": {
+    "slugs": [
+      "consciousness"
+    ],
+    "terms": 10,
+    "grades": {
+      "A_direct": 10
+    },
+    "concept_rows": 10,
+    "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
+    "adjudication": "results/az/c/adjudication-b21.tsv"
+  },
+  "registered_total": 791,
+  "sq_batches": {
+    "sq1": {
+      "slugs": [
+        "carnap",
+        "chaos",
+        "chance-randomness",
+        "compatibilism",
+        "consciousness-temporal",
+        "common-knowledge"
+      ],
+      "terms": 25
+    },
+    "sq2": {
+      "slugs": [
+        "color",
+        "consciousness-intentionality",
+        "computational-mind",
+        "ceteris-paribus",
+        "critical-theory",
+        "chemistry",
+        "consciousness",
+        "cancer",
+        "cambridge-platonists",
+        "camus",
+        "callicles-thrasymachus",
+        "campanella"
+      ],
+      "terms": 34
+    },
+    "sq3": {
+      "slugs": [
+        "church",
+        "critical-thinking",
+        "counterfactuals",
+        "chinese-change",
+        "church-turing",
+        "consequentializing"
+      ],
+      "terms": 55
+    },
+    "sq4": {
+      "slugs": [
+        "computation-physicalsystems",
+        "collective-responsibility",
+        "cosmological-argument",
+        "causal-models",
+        "causation-metaphysics",
+        "computational-linguistics"
+      ],
+      "terms": 54
+    }
+  }
+}

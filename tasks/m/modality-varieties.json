@@ -1,0 +1,25 @@
+{
+  "slug": "modality-varieties",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-20T23:52:43Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 20, 2026",
+    "archive_edition": null,
+    "sha256": "557ef0da98937a116853da9b90c9e9a2fefb930147fea5982a975bf6db229b21"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s0_source_checked",
+    "to": "ex-04_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/m/modality-varieties.md"
+  ],
+  "scope_files": [
+    "en/m/modality-varieties.md"
+  ]
+}

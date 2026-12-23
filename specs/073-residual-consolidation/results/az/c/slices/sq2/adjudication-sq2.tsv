@@ -1,0 +1,135 @@
+slug	key	type	freq	grade	translation	basis	exit
+color	color concepts	phrase	6	A_direct	颜色概念	学界通行直译（颜色哲学／语言哲学，维特根斯坦“颜色概念的逻辑”用法）；首见 color	registered
+color	surface colors	phrase	5	A_direct	表面色	学界通行直译（颜色科学：表面色对孔径色）；首见 color.color-science-complexities，main 亦见	registered
+color	light sources	phrase	9	A_direct	光源	学界通行直译（颜色科学：光源色与物体色并列）；首见 color.color-science-complexities	registered
+color	visual system	phrase	6	A_direct	视觉系统	学界通行直译（视觉科学／计算神经科学）；首见 color.color-special-topics	registered
+color	canary yellow	phrase	13	C_deferred		色名样例（Byrne & Hilbert 用例），非理论术语；首见 color	deferred
+color	color experience	phrase	8	C_deferred		单数变体，疑与已登记 color experiences 并键；首见 color	deferred
+color	irrealism	ism	6	C_deferred		截断（color irrealism 已登记）；首见 color	reject_trunc
+color	naive realist	person	9	C_deferred		立场持有者泛称，非术语（color realism 已登记）；首见 color	deferred
+color	realist primitivism	person	9	C_deferred		与已登记 color primitivism 同义的变体写法；首见 color	deferred
+color	primitivist realism	person	7	C_deferred		同上词序变体；首见 color	deferred
+color	standard conditions	phrase	5	C_deferred		与已登记 viewing conditions／normal conditions 语义重叠，三者分工须先理清；首见 color	deferred
+color	color physicalist	person	7	C_deferred		立场持有者泛称（color physicalism 已登记）；首见 color	deferred
+color	blue	quoted	5	C_deferred		单词色名，片段；首见 color	reject_fragment
+color	boghossian velleman	phrase	5	C_deferred		两人名并列，抽取伪键；首见 color	reject_fragment
+color	certain properties	phrase	5	C_deferred		限定词组片段；首见 color	reject_fragment
+consciousness-intentionality	qualitative character	quoted	5	A_direct	质性特征	学界通行直译（心灵哲学，与 qualia 同义域）；首见 consciousness-intentionality	registered
+consciousness-intentionality	noematic sense	quoted	5	B_check	意向相关项意义	多译：诺耶玛意义／意向相关项意义；中文维基“诺耶玛”、倪梁康《胡塞尔现象学概念通释》以“意向相关项”为主形；Tavily 核证 2026-12-10；首见 consciousness-intentionality	registered
+consciousness-intentionality	higher-order perception	phrase	4	A_direct	高阶知觉	学界通行直译（高阶理论族，与“内感觉”同系）；files=2 入队；首见 consciousness-intentionality.consciousness-self	registered
+consciousness-intentionality	visual consciousness	phrase	5	A_direct	视觉意识	学界通行直译（知觉哲学）；首见 consciousness-intentionality	registered
+consciousness-intentionality	logical investigation	person	6	C_deferred		书名截断（应为 Logical Investigations），建议主代理按正名入工作行《逻辑研究》；首见 consciousness-intentionality	reject_trunc
+consciousness-intentionality	it’s like	phrase	21	C_deferred		片段（what it is like 的残片）；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	basic forms	phrase	18	C_deferred		泛词组片段；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	conscious	quoted	11	C_deferred		形容词，非条目形；首见 consciousness-intentionality	deferred
+consciousness-intentionality	one’s experience	phrase	8	C_deferred		领属片段；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	something it’s like	italic	8	C_deferred		片段（what it is like 的残片）；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	reductive intentionalist	phrase	7	C_deferred		单数施动变体（reductive intentionalism 已登记）；首见 consciousness-intentionality	deferred
+consciousness-intentionality	barack obama	person	7	C_deferred		例证人名，非哲学人名；首见 consciousness-intentionality	deferred
+consciousness-intentionality	phenomenal	quoted	6	C_deferred		形容词片段；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	consciousness-intentionality relationship	phrase	6	C_deferred		论题式串接，非术语；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	something it’s	phrase	6	C_deferred		片段；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	phenomenological tradition	phrase	6	C_deferred		学派泛称，未达术语门槛；首见 consciousness-intentionality	deferred
+consciousness-intentionality	conscious beings	phrase	5	C_deferred		泛称；首见 consciousness-intentionality	deferred
+computational-mind	deep neural networks	italic	7	A_direct	深度神经网络	学界通行直译（机器学习／认知科学）；首见 computational-mind	registered
+computational-mind	logic gates	italic	8	A_direct	逻辑门	学界通行直译（McCulloch–Pitts 传统）；首见 computational-mind	registered
+computational-mind	neurophysiological description	italic	8	A_direct	神经生理学描述	学界通行直译（与 computational／intentional description 并列的描述层次）；首见 computational-mind	registered
+computational-mind	turing-style computation	quoted	13	A_direct	图灵式计算	学界通行直译（计算主义）；首见 computational-mind	registered
+computational-mind	machine states	italic	7	A_direct	机器状态	学界通行直译（自动机理论，与中央处理器配套）；首见 computational-mind	registered
+computational-mind	formal syntactic	phrase	33	C_deferred		截断（formal syntactic description 已登记）；首见 computational-mind	reject_trunc
+computational-mind	cctm rtm	phrase	20	C_deferred		两组缩写并置的伪键（古典计算理论／表征理论）；首见 computational-mind	reject_trunc
+computational-mind	computational models	phrase	18	C_deferred		复数变体（computational model 已登记）；首见 computational-mind	deferred
+computational-mind	biologically plausible	quoted	10	C_deferred		形容词短语，非术语；首见 computational-mind	deferred
+computational-mind	classical computationalists	phrase	9	C_deferred		立场持有者泛称；首见 computational-mind	deferred
+computational-mind	read write memory	phrase	9	C_deferred		截断（read/write memory locations 一类表述）；首见 computational-mind	reject_trunc
+computational-mind	twin visua	person	9	C_deferred		截断（Twin Visual…）；首见 computational-mind	reject_trunc
+computational-mind	emmanuel macron	person	8	C_deferred		例证人名，非哲学人名；首见 computational-mind	deferred
+computational-mind	john loves	person	8	C_deferred		例句主语残片；首见 computational-mind	reject_fragment
+computational-mind	computing system	quoted	7	C_deferred		泛称；首见 computational-mind	deferred
+computational-mind	memory location	phrase	7	C_deferred		单数变体（memory locations 已登记）；首见 computational-mind	deferred
+ceteris-paribus	indefinite exclusive cp-laws	phrase	7	A_direct	不定排他性 CP 定律	与已登记 exclusive cp-laws 同族（Schurz／Earman 分类）；CP 保留缩写；首见 ceteris-paribus	registered
+ceteris-paribus	strict laws	phrase	7	A_direct	严格定律	学界通行直译（与 cp-laws 相对）；首见 ceteris-paribus	registered
+ceteris-paribus	universal laws	phrase	8	A_direct	普遍定律	学界通行直译；首见 ceteris-paribus	registered
+ceteris-paribus	background conditions	italic	6	A_direct	背景条件	学界通行直译（与 disturbing factors 相对）；首见 ceteris-paribus	registered
+ceteris-paribus	normality conditions	quoted	7	A_direct	常态条件	学界通行直译（Spohn／Schurz 的 normality 语义）；首见 ceteris-paribus	registered
+ceteris-paribus	exclusive cp-law	italic	15	C_deferred		单数变体（exclusive cp-laws 已登记）；首见 ceteris-paribus	deferred
+ceteris-paribus	ceteris paribus laws	quoted	14	C_deferred		复数短语，主形 ceteris paribus 应作单一术语处理；首见 ceteris-paribus	deferred
+ceteris-paribus	possible values	phrase	12	C_deferred		变量域泛词组，片段；首见 ceteris-paribus	reject_fragment
+ceteris-paribus	paribus laws	phrase	11	C_deferred		截断；首见 ceteris-paribus	reject_trunc
+ceteris-paribus	independent variables	phrase	10	C_deferred		原文为 X-independent variables（对 X 独立的变量），非统计“自变量”，须另拟键；首见 ceteris-paribus	deferred
+ceteris-paribus	science laws	phrase	9	C_deferred		泛称且片段（special science laws 已登记）；首见 ceteris-paribus	deferred
+ceteris-paribus	better best system	quoted	7	C_deferred		Lewis 理论内部措辞片段；首见 ceteris-paribus	reject_fragment
+ceteris-paribus	caeteris paribus	italic	6	C_deferred		拉丁拼写变体；首见 ceteris-paribus	deferred
+ceteris-paribus	better best	phrase	6	C_deferred		片段；首见 ceteris-paribus	reject_fragment
+ceteris-paribus	counterfactual supposition	phrase	6	C_deferred		单数变体（counterfactual suppositions 已登记）；首见 ceteris-paribus	deferred
+ceteris-paribus	lange’s stability theory	phrase	6	C_deferred		带人名的变体（stability theory 已登记）；首见 ceteris-paribus	deferred
+critical-theory	great refusal	person	6	B_check	大拒绝	马尔库塞专门用语；百度百科“大拒绝”、人民论坛网、中国社会科学院马克思主义研究院文均用之；Tavily 核证 2026-12-10；首见 critical-theory；候选池误标 person	registered
+critical-theory	psychoanalytic theory	phrase	6	A_direct	精神分析理论	学界通行直译（批判理论吸收弗洛伊德的环节）；首见 critical-theory	registered
+critical-theory	instrumental rationality	phrase	5	A_direct	工具理性	学界通行直译（韦伯—法兰克福学派；原文亦作 means-end reasoning）；首见 critical-theory	registered
+critical-theory	communicative reason	phrase	5	B_check	交往理性	多译：交往理性／沟通理性；中国社会科学网多篇以“交往理性”为主形；Tavily 核证 2026-12-10；首见 critical-theory	registered
+critical-theory	knowledge and human interests	italic	5	W_work	《知识与人类旨趣》	书名（Habermas 1968），斜体标目；工作行；首见 critical-theory	work_line
+critical-theory	critical theorists	phrase	59	C_deferred		学派成员泛称，非术语；首见 critical-theory	deferred
+critical-theory	frankfurt school theorists	phrase	18	C_deferred		同上，且与已登记 frankfurt school 重复；首见 critical-theory	deferred
+critical-theory	school critical theory	phrase	14	C_deferred		片段（critical theory 已登记）；首见 critical-theory	reject_fragment
+critical-theory	social research	person	10	C_deferred		刊物名《社会研究》，非术语条目；首见 critical-theory	deferred
+critical-theory	normative achievements	phrase	5	C_deferred		泛词组，未达术语门槛；首见 critical-theory	deferred
+critical-theory	critical practices	phrase	6	C_deferred		泛称；首见 critical-theory	deferred
+critical-theory	existing social	phrase	6	C_deferred		片段；首见 critical-theory	reject_fragment
+critical-theory	dynamic unity	quoted	5	C_deferred		语境性措辞，非术语；首见 critical-theory	deferred
+critical-theory	feminist critical	phrase	5	C_deferred		片段；首见 critical-theory	reject_fragment
+critical-theory	status quo	phrase	5	C_deferred		日常拉丁借词，非术语；首见 critical-theory	deferred
+chemistry	atomic weight	phrase	6	A_direct	原子量	学界通行直译（与已登记 atomic number 成对）；首见 chemistry	registered
+chemistry	compositional formula	italic	6	B_check	组成式	只表元素组成比的化学式；科普中国“化学式”条目作“化学组成式”；Tavily 核证 2026-12-10；首见 chemistry	registered
+chemistry	pure substances	phrase	6	A_direct	纯净物	学界通行直译（亚里士多德同质部分讨论的核心对象）；首见 chemistry	registered
+chemistry	quantum chemistry	phrase	6	A_direct	量子化学	学界通行直译（化学分支）；首见 chemistry	registered
+chemistry	structural formulas	italic	6	A_direct	结构式	学界通行直译（与组成式相对）；首见 chemistry	registered
+chemistry	quantum mechanical	phrase	20	C_deferred		形容词片段；首见 chemistry	reject_fragment
+chemistry	chemical phenomena	phrase	10	C_deferred		泛称；首见 chemistry	deferred
+chemistry	dg	italic	8	C_deferred		符号（ΔG）残片；首见 chemistry	reject_trunc
+chemistry	dimethyl ether	phrase	6	C_deferred		具体物质名（二甲醚），例证而非术语；首见 chemistry	deferred
+chemistry	figure	italic	6	C_deferred		图号残片；首见 chemistry	reject_trunc
+chemistry	chemical substances	phrase	6	C_deferred		泛称（与已登记 pure substances 分层不清）；首见 chemistry	deferred
+chemistry	elemental composition	phrase	6	C_deferred		泛称；首见 chemistry	deferred
+chemistry	building blocks	phrase	5	C_deferred		比喻性泛称；首见 chemistry	deferred
+chemistry	chemical reaction	phrase	5	C_deferred		泛称，与复数变体重复；首见 chemistry	deferred
+chemistry	carbon atom	phrase	5	C_deferred		元素原子泛称；首见 chemistry	deferred
+consciousness	conscious mental states	phrase	10	A_direct	意识心理状态	学界通行直译；首见 consciousness	registered
+consciousness	conscious self	phrase	6	A_direct	意识自我	学界通行直译（自我意识讨论）；首见 consciousness	registered
+consciousness	narrative consciousness	italic	5	A_direct	叙事意识	学界通行直译（叙事自我／意识流对照）；首见 consciousness	registered
+consciousness	conscious mental state	phrase	6	C_deferred		单数变体（复数已登记）；首见 consciousness	deferred
+consciousness	van gulick	person	30	I_person	罗伯特·范·古利克	原文著者；persons.tbx 已有 Van Gulick, Robert／罗伯特·范·古利克；首见 consciousness	person_line
+consciousness	thomas nagel	person	5	I_person	托马斯·内格尔	persons.tbx 已有 Nagel, Thomas／托马斯·内格尔；首见 consciousness	person_line
+consciousness	giulio tononi	person	5	C_deferred		仅见本件，未达稳定身份门槛；首见 consciousness	deferred
+consciousness	conscious	italic	10	C_deferred		形容词，非条目形；首见 consciousness	deferred
+consciousness	priori	italic	9	C_deferred		片段（a priori）；首见 consciousness	reject_trunc
+consciousness	depend upon	phrase	8	C_deferred		动词词组片段；首见 consciousness	reject_fragment
+consciousness	relevant sort	phrase	8	C_deferred		片段（the relevant sort of…）；首见 consciousness	reject_fragment
+cancer	cancer research	phrase	14	C_deferred		泛搭配；首见 cancer	deferred
+cancer	cancer stem	phrase	14	C_deferred		截断（cancer stem cell）；首见 cancer	reject_trunc
+cancer	evolutionary history	phrase	9	C_deferred		泛搭配；首见 cancer	deferred
+cancer	important role	phrase	7	C_deferred		泛搭配；首见 cancer	deferred
+cancer	cancer researchers	phrase	5	C_deferred		泛称；首见 cancer	deferred
+cancer	challenges facing	phrase	5	C_deferred		片段；首见 cancer	reject_fragment
+cancer	evolutionary perspective	phrase	5	C_deferred		泛搭配；首见 cancer	deferred
+cancer	like cancer	phrase	5	C_deferred		片段；首见 cancer	reject_fragment
+cancer	spatial scales	phrase	5	C_deferred		泛搭配；首见 cancer	deferred
+cambridge-platonists	henry more	person	7	I_person	亨利·莫尔	persons.tbx 已有 More, Henry／亨利·莫尔（1614–1687）；百度百科“剑桥柏拉图派”与《西方哲学史》译本核对；Tavily 核证 2026-12-10；首见 cambridge-platonists	person_line
+cambridge-platonists	ralph cudworth	person	7	I_person	拉尔夫·库德沃斯	persons.tbx 已有 Cudworth, Ralph／拉尔夫·库德沃斯（1617–1688）；首见 cambridge-platonists	person_line
+cambridge-platonists	john smith	person	6	I_person	约翰·史密斯	同名歧义，须限定为剑桥的 John Smith（1616–1652）；persons.tbx 无此键；首见 cambridge-platonists	person_line
+cambridge-platonists	benjamin whichcote	person	5	I_person	本杰明·惠科特	persons.tbx 已有 Whichcote, Benjamin／本杰明·惠科特（1609–1683）；首见 cambridge-platonists	person_line
+cambridge-platonists	enchiridion ethicum	person	5	W_work	《伦理学手册》	书名（Whichcote 1660 拉丁文伦理学著作）；工作行；首见 cambridge-platonists	work_line
+cambridge-platonists	nathaniel culverwell	person	5	I_person	纳撒尼尔·卡弗韦尔	persons.tbx 已有 Culverwell, Nathaniel／纳撒尼尔·卡弗韦尔（1619–1651）；首见 cambridge-platonists	person_line
+cambridge-platonists	peter sterry	person	5	I_person	彼得·斯特里	persons.tbx 已有 Sterry, Peter／彼得·斯特里（1613–1672）；首见 cambridge-platonists	person_line
+camus	absurd reasoning	quoted	5	B_check	荒诞推理	加缪《西西弗神话》自述用语，原文加引号反复出现；汉译多作“荒诞推理”；Tavily 核证 2026-12-10；首见 camus	registered
+camus	ms	italic	37	W_work	《西西弗神话》（缩写 MS）	原文引注缩写，正名 Le Mythe de Sisyphe；工作行，建议按正名登记；首见 camus	work_line
+camus	rebel camus	phrase	9	C_deferred		跨词拼接伪键（rebel＋Camus），非书名《反抗者》；首见 camus	reject_fragment
+camus	sanitary squads	quoted	8	C_deferred		《鼠疫》情节中的组织名，非哲学术语；首见 camus	deferred
+camus	worth living	phrase	5	C_deferred		句子片段（whether life is worth living）；首见 camus	reject_fragment
+callicles-thrasymachus	superior man	phrase	6	B_check	强者	ho kreittōn／beltiōn；中译多用“强者”，罗素《西方哲学史》译本作“优秀者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus	registered
+callicles-thrasymachus	real ruler	phrase	5	B_check	真正的统治者	Thrasymachus 的 ho ontōs archōn；中译作“严格意义上的统治者”，取“真正的统治者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus	registered
+callicles-thrasymachus	immoralist challenge	phrase	5	A_direct	非道德主义挑战	与已登记 immoralism（非道德主义）同族的固定论题名（为何要正义）；首见 callicles-thrasymachus	registered
+callicles-thrasymachus	real ruler’	phrase	5	C_deferred		尾随引号截断，与 real ruler 并键处理；首见 callicles-thrasymachus	reject_trunc
+campanella	atheismus triumphatus	italic	8	W_work	《无神论被战胜》	书名（Campanella, Atheismus triumphatus）；工作行；首见 campanella	work_line
+campanella	philosophia sensibus demonstrata	italic	8	W_work	《感官所显示的哲学》	书名（1591）；工作行；首见 campanella	work_line
+campanella	philosophia realis	italic	6	W_work	《实在哲学》	书名；工作行；首见 campanella	work_line
+campanella	tommaso campanella	person	5	I_person	托马索·康帕内拉	persons.tbx 已有 Campanella, Tommaso／托马索·康帕内拉（1568–1639）；首见 campanella	person_line

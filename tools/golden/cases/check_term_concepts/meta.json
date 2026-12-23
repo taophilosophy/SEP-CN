@@ -1,0 +1,18 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "check_term_concepts",
+ "sep_command": [
+  "check",
+  "term-concepts",
+  "--registry",
+  "zh/shu-yu-biao.md",
+  "--concepts",
+  "baseline/term-concepts.md",
+  "--since",
+  "2026-12-01"
+ ]
+}

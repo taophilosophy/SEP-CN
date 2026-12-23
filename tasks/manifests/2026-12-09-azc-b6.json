@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "batch-b6",
+  "scope": {
+    "slugs": [
+      "common-knowledge"
+    ],
+    "note": "I-c B6 批：共同知识认识论与博弈论 10 条"
+  },
+  "terms": [
+    {
+      "key": "knowledge hierarchy",
+      "target": "知识层级",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "由“i 知道 j 知道……知道 A”构成的无穷层级"
+    },
+    {
+      "key": "endogenous correlated equilibrium",
+      "target": "内生相关均衡",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "由博弈内部状态决定信号的相关均衡"
+    },
+    {
+      "key": "aumann correlated equilibrium",
+      "target": "奥曼相关均衡",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "奥曼提出的以共同先验与共同知识刻画的相关均衡"
+    },
+    {
+      "key": "coordination equilibrium",
+      "target": "协调均衡",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "在协调博弈中无人愿意单方面偏离的行动组合"
+    },
+    {
+      "key": "possibility set",
+      "target": "可能性集合",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "给定状态下主体认为可能的所有世界构成的最小集合"
+    },
+    {
+      "key": "strategy combination",
+      "target": "策略组合",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "博弈中各参与者各选一个策略所组成的组合"
+    },
+    {
+      "key": "information partition",
+      "target": "信息划分",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "主体在不同状态间区分信息所用的可能性集合划分"
+    },
+    {
+      "key": "extensive form",
+      "target": "扩展式",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge；Tavily 见“扩展式表述”",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "以博弈树按行动先后描述博弈的形式"
+    },
+    {
+      "key": "strategic form",
+      "target": "战略式",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge；Tavily 见“战略式表述”",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "以策略与收益矩阵描述博弈的形式"
+    },
+    {
+      "key": "public event",
+      "target": "公共事件",
+      "source_ref": "学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "common-knowledge",
+      "subject_field": "科学、逻辑与数学.社会科学哲学",
+      "definition": "被所有主体知道且被知道为被知道的事件"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9296）",
+    "render_check": "up_to_date（entries=9296）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b6.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

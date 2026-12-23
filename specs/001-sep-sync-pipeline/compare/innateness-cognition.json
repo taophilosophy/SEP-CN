@@ -1,0 +1,29 @@
+{
+  "slug": "innateness-cognition",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:16Z",
+  "new_snapshot": "script/tmp/compare-innateness-cognition.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Innateness and Contemporary Theories of Cognition First published Wed Jul 22, 2026 [ Editor&rsquo;s Note: The following new entry by Mark Cain replaces the form",
+      "zh_doc": "zh/i/innateness-cognition.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Innateness and Contemporary Theories of Cognition First published Wed Jul 22, 2026 [ Editor&rsquo;s Note: The following new entry by Mark Cain replaces the form",
+      "zh_doc": "zh/i/innateness-cognition.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

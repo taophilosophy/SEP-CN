@@ -1,0 +1,25 @@
+{
+  "version": "2026-12-01",
+  "roles": {
+    "evaluator": {
+      "required": ["qualification", "experience", "domain", "training"],
+      "independence": "not-required（ADR-0103；单审须披露同人/同源）",
+      "calibration": "single（双评可选）"
+    },
+    "arbiter": {
+      "required": ["qualification", "experience", "domain", "training"],
+      "independence": "optional（ADR-0103）",
+      "calibration": "optional"
+    }
+  },
+  "calibration": {
+    "method": "single",
+    "optional_methods": ["double"],
+    "agreement_metric": "optional_percent_agreement",
+    "threshold": null,
+    "threshold_status": "pending_data",
+    "record_fields": ["slug", "scorecard_version", "evaluator", "method", "sample",
+                      "scores", "limitations", "disclosure", "conclusion", "date",
+                      "arbiter"]
+  }
+}

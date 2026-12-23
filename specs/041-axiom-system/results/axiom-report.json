@@ -1,0 +1,49 @@
+{
+ "schema": "sep-cn-axiom-audit/1",
+ "at": "2026-11-17T23:00:22Z",
+ "axioms": 14,
+ "forward_norms": 33,
+ "phi_goals": 8,
+ "s1_anchor_miss": [],
+ "s1_anchor_count": {
+  "正文锚": 40,
+  "索引": 11
+ },
+ "s1_index_only_axioms": [],
+ "s2_carrier_miss": [],
+ "t5_nonredundant": true,
+ "s3_reverse": {
+  "gates": 14,
+  "hooks": [
+   "independence",
+   "r3_mandate",
+   "s24_gates",
+   "s0_gates",
+   "s25_gates",
+   "s3r3_gates"
+  ],
+  "uncovered_axioms": [
+   "A10"
+  ]
+ },
+ "s4_forward": {
+  "norms": 33,
+  "bad": []
+ },
+ "s5_phi": {
+  "goals": 8,
+  "bad": []
+ },
+ "t4_consistency": {
+  "specs040_G": 0,
+  "specs040_A_viol": 0,
+  "ok": true
+ },
+ "s6_layering": {
+  "agents_self_index": true,
+  "bad": []
+ },
+ "fails": [
+  "S3 反向接地 3 处失败：['门禁 layout 无公理映射', '门禁 stages 无公理映射', '门禁 style 无公理映射']"
+ ]
+}

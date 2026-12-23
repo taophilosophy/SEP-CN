@@ -1,0 +1,7 @@
+slug	key	type	freq	grade	translation	basis	exit
+chance-randomness	schnorr randomness	phrase	19	A_direct	Schnorr 随机性	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	kolmogorov randomness	phrase	13	A_direct	柯尔莫哥洛夫随机性	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	ml-random sequence	phrase	13	A_direct	Martin-Löf 随机序列	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体	registered
+chance-randomness	effective measure	phrase	20	A_direct	有效测度	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	outcome sequence	phrase	16	A_direct	结果序列	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness	registered
+chance-randomness	biased sequence	phrase	16	A_direct	有偏序列	学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体	registered

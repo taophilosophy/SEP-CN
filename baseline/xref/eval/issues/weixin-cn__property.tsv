@@ -1,0 +1,10 @@
+﻿p_id	type	finding	evidence	suggestion	status
+property#sx.p01	structure	首段把「作者／译者／原文链接／译者说明四条」与导言正文并成一段	旧通读单 sx.p01（ratio 1.169）	已在「导言」处拆开，正文独立	closed
+property#s5.p01	structure	「证成：自由与后果」小节标题内嵌正文首句（ratio 0.03）	通读单 s5.p01	拆为独立标题段	open
+property#s1.p01	align	中文首段极长（ratio 4.707），覆盖英文 §1 多数段；中译按句成段、英文按段成段，53 行覆盖 185 段	对齐表	属正常合段而非漏译，按「行」通读即可	closed
+property#en-baseline	en-defect	英文底本 en/p/property.md 首节标题是整句「There are three principal reasons…」而非标题，节配对因此错位	p1 对照	先修 en 底本标题（另案），再重跑本条对齐	open
+property#s2.p02	term	同段内「亚里士多德」与「亚里斯多德」两种写法	中文原文	统一「亚里士多德」	open
+property#s5.p09	typo	「是正义的的一个关于应得（desert）的论证」衍字「的」	中文原文	删一个「的」	open
+property#s4.p08	typo	「康德（1991 [1797）」缺右括号	中文原文	补右括号	open
+property#s5.p14	structure	正文尾部并入「原作者与译者注释」5 条与参考文献长表（ratio 10.207）	中文原文	判为注释／文献附录，正文止于「固有的伤害」	closed
+property#whole	merit	译者说明四条（property/ownership 分译、genealogy→起源学、libertarian 处理）＋5 条译注，Fall 2023 版次明示	中文原文	评价「译注与学术规范」加分	closed

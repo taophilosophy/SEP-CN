@@ -1,0 +1,129 @@
+item_id	slug	lang	p_id	type	defect	basis	handling	disposition	handoff	status	date
+weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#d.p07	align	目录块被当正文，DP 自第 1 节起累计偏移（d.p37↔utility、d.p43↔diminishing marginal utility）	对齐表	已重跑；dp-1:1 90／118，残留 1 段级偏移待核	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#term	term	utility／utilitarianism 通篇译「效用主义」，TBX 与通行作「功利主义」	中文原文多处	交 073 裁定，统一词条内用法	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#d.p07	typo	音译不一：澳斯汀（Austin）应为「奥斯汀」；「拉美洲人」应为「拉美人」	中文原文	统一音译并改笔误	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#s6.1.p03	typo	「密尔作为后果主的义创始人之一」错序成「后果主的义」	中文原文	改「后果主义创始人之一」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#s6.3.p24	typo	「它就会受到不融贯的指被控」衍字／错序（应为「指控」）	中文原文	改「不融贯的指控」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__consequentialism-rule	consequentialism-rule	zh-Hans	consequentialism-rule#term2	term	compliance 同篇译「遵守」与「遵从」两种，`compliance` 与 `acceptance` 对照处混用	中文原文	统一为「遵守」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p03	typo	「他们之间的差异」指代认知成功，应为「它们」	同句主语为「认知成功多种多样」	改「它们」；交 073 记录	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p03	term	同篇「心理片段」（心理片段）与「心理片断」并用	1.1 节两处	统一「心理片段」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p27	typo	「次优性性」叠字	1.2 节	改「次优性」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p34	typo	「为真」前衍字「是」	1.3 节 MP-窄 说明段	删「是」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p42	term	同段「契约主义」与「契约论者」并用（contractualism）	1.5 节	统一「契约主义／契约主义者」并交 073 裁定	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p44	wording	「对导致对…」双「对」不成句	1.5 节末	改写「进而导致对…的不同理解」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p55	term	赖尔 The Concept of Mind 通译《心的概念》	2.2 节	改《心的概念》并交 073 记录	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p58	wording	「不过是出偶然」漏「于」	2.3 节	补正	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p59	wording	语序错乱，应为「信念为真具有高客观概率」	2.3 节末	改写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p62	typo	引文内「to konw」拼写误（know）	2.3 节末	改 know	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p84	punctuation	脚注标记后接逗号，句读断裂	3.3 节	删逗号或改句号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p84	wording	「所以（见…）」悬空，因果句未完	3.3 节	补正并调整引证位置	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p91	wording	「你总都能」衍字（总／都）	3.3 透明性条	改「总能」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p93	punctuation	脚注标记后接逗号，句读断裂	3.3 必然性条	删逗号或改句号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p113	typo	脚注前残留数字「41」	4.1 节	删「41」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p113	wording	「看着」误用（应为「看作」），且句子成分残缺	4.1 节	改「看作」并重写句子	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p121	wording	「看着」误用（应为「看作」）	4.1 节	改「看作」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p123	punctuation	半角冒号＋空格	4.1 节	改全角冒号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p133	wording	「除此之外」被截成「，之外」	4.2 节	补「除此」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p133	punctuation	ASCII 连字符代替破折号	4.2 节	改中文破折号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p144	wording	「其他信念 p1，p2…」把被辩护信念 p1 又列为其他信念	4.2 依赖性融贯主义条	改为 p2，…pn	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p149	punctuation	「才能」与「为」之间多余空格	4.3 节	删空格	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p162	typo	「杯种」应为「杯中」	5.1 节	改「杯中」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p162	wording	「当你看来」不成句	5.1 节	改「当在你看来」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p164	wording	「他们」指知识，应为「它们」；「感觉予料」非通行译名	5.1 节	改「它们」；「sense data」统一「感觉材料」交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p173	wording	句子成分残缺，「及其」后无谓语	5.3 节	重写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p190	punctuation	破折号中间夹空格	6.1 节	改标准破折号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p190	translation	误译：原文「is motivated by reasoning from some apparently conflicting features」＝由所论认知成功看似冲突的特征推出，非「明显是矛盾」	src Spring 2020 body.p165	重译该句	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p205	wording	「…的事，来说，而不会是」插入语残缺	6.1 节 BKCA 评述	重写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p225	typo	「必」应为「比」	6.1 节末	改「比」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p251	person	Rogers Albritton 误作「荣格」（荣格＝Carl Jung）	6.5 节；src bib Albritton, Rogers	改「罗杰斯·奥尔布里顿」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p251	typo	「设象」应为「设想」	6.5 节	改「设想」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p252	wording	疑问句缺「是否」，语义不完整	6.5 节	改「…是否能做到这一点？」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p90	term	正文作「透明性」，注释 [34]/[37] 作「明见性」，同一术语两译	3.3 节 vs 注 34/37	统一并交 073 裁定	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p301	person	Huemer 误作「休谟」（Hume）	注 42；src note-42	改「胡默」并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p302	person	Van Cleve 前文作「范·克里夫」，此处省作「克里夫」	注 42	统一「范·克里夫」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p324	typo	「否者」应为「否则」	注 63	改「否则」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p251	person	Trump 通译「特朗普」	6.5 节	统一「特朗普」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p258	typo	「按点或还是」衍字「或」	注 5	改「按点还是按区间」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p271	term	同篇「假谷仓案例」与「谷仓立面案例」并用（fake barn／barn facade）	2.3 节 vs 注 18	统一「假谷仓」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p287	residue	英文「(Emphasis added)」未译且与「（重点补充）」重复	注 32	删英文括注	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p01	structure	译者说明 3 段仍留在正文（front-matter 仅剥 1 段），致段序与对齐起点偏移	正文首 3 段	移入 front-matter 并重跑对齐	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p261	structure	注 [8] 与注 [9] 合并在同一段	注释节	拆分为两条	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p266	structure	注 [14] 被拆成两段（「见 Radford」／「1966, McGinn…」）	注释节	合并	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p278	structure	注 [24] 被拆成两段（「…可能」／「是与之相关的一切」）	注释节	合并	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p309	structure	注 [49] 在「如／何」处被拆断	注释节	合并	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p86	structure	定义标签「E1」重复成独立段	3.3 节；d.p85 为 E1 全文，d.p86 仅「E1」	删重复标签段	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p88	structure	定义标签「E2」重复成独立段	3.3 节；d.p87 为 E2 全文，d.p88 仅「E2」	删重复标签段	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__epistemology	epistemology	zh-Hans	epistemology#d.p193	structure	怀疑主义假说列表各条目后多出空项目符号「·」	6.1 节；d.p193/195/197/199 均为单独「·」（全篇 4 处）	删空项目符号	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	justice#s1.2.p02	term	「正义与任意（arbitrariness）相对立」缺「性」，应为「任意性」	中文段原文；TBX property/arbitrariness 记「任意性」	改「任意性」，并入 073 写队列裁定	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	justice#s1.3.p02	typo	「正义必须涉牵涉到某个行动者」衍字「涉」	中文段原文	删「涉」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	justice#s1.p02	citation	引文书名「An Enquiry Concerning the Principle of Morals」应为「Principles of Morals」	Hume 书名通行为 Principles（复数）	改书名，属译者勘误	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	multiple	term	「效益主义」与 TBX「功利主义」并存	lex-tbx conflict-high（utilitarianism）	由 073 统一，勿单方改	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	whole	align	通读单 en_line 与中文段错位，对齐表不可直接用于逐句核	align.jsonl 抽样比对	修 align_section 锚点/节匹配后重跑	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	justice#s2.3-s4.1	structure	节标题与正文内容错位：s2.3（程序正义）节内出现 §1.1「正义与个人要求」段落，s3.4（效益主义）节内出现「2.4」，s4.2（契约论）节内出现「关系型的正义」标题	通读单 s2.3.p02、s3.4.p01、s4.2.p01 等行；中文段与英文节不一致	按英文节序重排中文正文或标注错位区间	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	justice#s5.1.p01	translation	"「对（在其他情况下）处境最差的人最有利的安排」语义含混，原文为 ""the arrangement most advantageous to the worst off"""	Cohen 段落；中文括号插入破坏句子	改为「对处境最差者最有利的安排」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__justice	justice	zh-Hans	justice#s6.3.p02	citation	「不合理的（notreasonable）」拼写粘连，应为 not reasonable	Rawls 1971, p.150 引文段	规范为 not reasonable	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p01	typo	「消极的的意义」叠字	首段	改「消极的意义」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p24	wording	「没别人逼你…还是…」不成句，应为「没有人逼你左转或右转」	1 节开头	重写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p34	typo	前句已作「就有这种臭名昭著的例子，就有过…」，重复「就有」	2 节	删一处「就有」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p29	citation	前文引 Day（1971），2 节引作 Day, 1970，年份不一致	1 节末 vs 2 节	核原文统一年份	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p37	typo	「提供来了」应为「提供了一个」	2 节末	改「提供了一个」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p37	person	人名未译（Humboldt／Mill）；同篇前文亦作 Wilhelm von Humboldt、J.S. Mill	2 节末	统一「洪堡」「密尔」并交 073	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p42	typo	「交点」应为「焦点」	3.1 节	改「焦点」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p42	wording	「她并不积极自由」缺谓语，应为「她并不（是）积极自由的」	3.1 节	补正	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p42	translation	原文 since freedom is concerned with how desires are formed rather than with their content；「自由的形成方式」应为「欲求的形成方式」	3.1 节；src Summer 2022 body.p041 一带	重译该句	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p45	typo	「那」为衍字	3.1 节	删「那」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p45	residue	引文括注内英文「for discussion see」未译	3.1 节末	译「参见」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p47	term	arbitrary use of power＝专断地行使权力；「使用权利」误（right／power）	3.2 节；src body.p034	改「行使权力」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p52	typo	「不同种的」叠「种」	3.2 节	改「多少种不同的行动组合」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p54	wording	「可以面临」语病，应为「会面临」	3.2 节	改「会面临」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p59	punctuation	引号方向错（”自由”）	4 节开头	改「自由」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p59	typo	「本质性质」叠词	4 节开头	改「本质」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p63	typo	「新行动主体」衍字「新」	4 节	删「新」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p64	citation	书名未译、缩写「parags.」不规范	4 节	译《政府论》并规范段次	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p70	typo	「这中」应为「这种」	5 节	改「这种」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p73	typo	「所做」应为「算作」	5 节	改「算作」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p79	typo	「仅仅只」叠词	6 节	改「仅仅」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p81	translation	原文 These problems have been addressed, with differing degrees of optimism；address≠解决，「他们」应作「它们」	6 节；src body.p060	重译该句	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p82	wording	「被伯林化归」生造被动，应为「伯林会归入」	6 节	改写	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p01	structure	作者／译者／校对名单、授权邮件与译者导言仍在正文（front-matter 仅 6 行）	正文前 20 余段	移入 front-matter 并重跑对齐	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p01	structure	校对名单 7 段仍在正文（front-matter 只截走标签，名单未截）	正文前 7 段	并入 front-matter 并重跑对齐	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p01	structure	译者导言 3 段仍在正文（含致谢、邮箱）	正文前	移入 front-matter	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__liberty-positive-negative	liberty-positive-negative	zh-Hans	liberty-positive-negative#d.p18	structure	图片说明「▲ …」共 7 处留在正文且无图	1/2/3.2/4/5/6 节	标为 caption 或剥离	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#d.p01	structure	首段正文前残留「（中国人民大学2023级逻辑学硕士研究生）」译者身份括注，前置段未剥净	通读单 d.p01	待移入 front-matter	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#d.p08	structure	「3. 问题」标题内嵌段末	通读单 d.p08	拆为独立标题	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#d.p13	structure	「4. 困境和一致性」标题内嵌段末	通读单 d.p13	拆为独立标题	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#formal	align	道义逻辑公式段（OA／OB／~C(A&B)／□ 等）与英文表格（HTML table、markdown 行）不同构，DP 逐行错配（ratio 0.012–8.923 集中于此）	对齐表 d.p20–d.p47	已引入 role=formula（本条命中 10 行），剩余公式与正文合段者待细分	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__moral-dilemmas	moral-dilemmas	zh-Hans	moral-dilemmas#edition	meta	所据版次标 edition_unknown	catalog	待按 Q8 推断	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__property	property	zh-Hans	property#s5.p01	structure	「证成：自由与后果」小节标题内嵌正文首句（ratio 0.03）	通读单 s5.p01	拆为独立标题段	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__property	property	zh-Hans	property#en-baseline	en-defect	英文底本 en/p/property.md 首节标题是整句「There are three principal reasons…」而非标题，节配对因此错位	p1 对照	先修 en 底本标题（另案），再重跑本条对齐	register-upstream	en-errata	open	2026-12-23
+weixin-cn__property	property	zh-Hans	property#s2.p02	term	同段内「亚里士多德」与「亚里斯多德」两种写法	中文原文	统一「亚里士多德」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__property	property	zh-Hans	property#s5.p09	typo	「是正义的的一个关于应得（desert）的论证」衍字「的」	中文原文	删一个「的」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__property	property	zh-Hans	property#s4.p08	typo	「康德（1991 [1797）」缺右括号	中文原文	补右括号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s1.p16	mistranslation	「所以最好的方案是，带时态的命题形式有一个暂时的真值」误译：英文 so it has, at best, a temporary truth value 意为「它充其量只有暂时的真值」	中英对照 s1.p16；at best=充其量	改「它充其量只有暂时的真值」（译文勘误）	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s1.p13	residue	括注内保留未译英文整句「（This strategy for rejecting fatalism is sometimes referred to as the “Open Future” response. ）」，与紧接的中译重复	中段原文	删英文残留句	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s1.p11	wording	「（4）骇人听闻（的程度）(shockingness)还取决于…」英文词硬嵌中文，句义不明	中英对照 s1.p11	改「（4）之所以令人震惊，还取决于…」；术语随 073 定	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s1.p17	structure	中文 p17 与英文段序错位：前半是 p16「无时态命题」例子的续文，末尾增「无时态命题总是真的」一句（英文无）	中英对照 s1.p16–p17	p16/p17 重切并核增句来源	repair-then-read	083-repair	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s4.p02	punctuation	「…来排序，。」双标点	中文原文	删多余逗号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s6.p06	punctuation	「生长宇宙理论(the growing universe theory）当下主义…」全半角括号不配对、句末缺句号	中文原文	统一全角括号并断句	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s7.p05	punctuation	「（注：标准的四维观点还有一种变体…（the worm view）」。…）」多层括号不闭合	中文原文	重排括号	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s2.p05	term	同段并用「空间实体主义者(substantivalist about space)」「时间实体主义(substantivalism)」「时间绝对主义」，与 TBX「实体论／绝对主义」不统一	lex-tbx conflict-low（substantivalism）	交 073 统一	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s2.p03	term	「时间的关系论(relationism with respect to time)」与 §3 用「关系主义」并存	中文原文	统一为「关系论」	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s1.p10	term	「二值原理(the Principle of Bivalence)」，TBX 与通行作「二值原则」	lex-tbx	交 073 裁定	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s11.p01	term	「时间之矢」与同节「时间箭头」（arrow of time）并存	中文原文	统一	avoid-or-flag	073-errata	open	2026-12-23
+weixin-cn__time	time	zh-Hans	time#s8.p02	structure	「时间静态论：」小标题并入正文段尾未单列；六个论点未分列	中英对照	核是否漏排小标题（影响可读性，不影响语义）	repair-then-read	083-repair	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s2.1.p03	term	同篇「至善论」与「完善论」并用（perfectionism）：标题与本词条统一用「至善论」，本节及 s2.1.p07、s3.1.p01 出现「完善论／完善论者」	中文原文多处	全篇统一为「至善论」；交 073 记录	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s3.2.p09	term	reasonable 译作「合情合理」，「合情合理的多元论」宜作「合理多元论」；同篇他处作「合理的」	中文原文	统一为「合理」「合理多元论」，与 TBX 核对	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s3.2.p13	typo	「要求国家国家尊重其公民」重复「国家」	中文原文	删一个「国家」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s3.1.p10	typo	「促进某些某些可被允许的善观念」重复「某些」	中文原文	删一个「某些」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s3.2.p17	typo	「尊敬（2）」应为「尊重（2）」，与前文术语不一致	中文原文	改「尊重」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s3.6.p01	typo	「这类简介论证」应为「间接论证」（形近误植）	中文原文	改「间接论证」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s2.2.p06	style	「精装修大house」夹杂英文口语，与学术语体不合	中文原文	改「精装修的大房子」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__perfectionism-moral	perfectionism-moral	zh-Hans	perfectionism-moral#s2.2.p12	style	用「她」统称主体，与同篇「他或她」混用	中文原文	统一为「他或她」或「人」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s3	structure	§3 起中文节标题错位：3.1「正当性：自由主义正当性原则」标题被并进正文巨段，3.2 起全部前移一节，导致按位置配对整条错位	旧通读单 s3.1.p01「理性公民」对英文 3.1「political power」	已改为按节号配对（EN 3.3↔ZH 3.3 已验证）；3.1 标题仍需从正文拆出	repair-then-read	083-repair	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s3.p03	structure	中文把 §3 导言、3.1 标题、「自由主义正当性原则」引文并成一段（ratio=1.835），英文为多段	p1 长 1,900+ 字	suggestion：按「3.1 正当性：…」处切分，恢复小节结构	repair-then-read	083-repair	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s1.p02	order	中文段序与英文相反：中文先「成年生活／两次战争」后「被讨论最多的作品」，英文先作品后生平	p1 对照	suggestion：核译者是否调整段序；若为原文顺序差异，记 edition 差异	repair-then-read	083-repair	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#term	term	译者说明所定术语与 TBX 不一致：original position→「原初地位」（TBX「原初状态」）；justify→「证成」（TBX「辩护」）；legitimacy→「正当性」；liberal→「开明的」；conception→「观念」	译者说明 1–6 条	属译者明示选择，不作错译；交 073 术语队列裁定是否采纳别名	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s5.p01	structure	首句自带小标题「万民法：自由外交政策」，未单列	中英对照 s5.p01	拆出为节标题	repair-then-read	083-repair	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s5.4.p05	structure	「5.5 非理想理论：非法国家与重负社会」标题内嵌段尾，未拆（按字符串匹配未命中，疑全角冒号）	中文原文	按实际字符串再拆一次	repair-then-read	083-repair	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s5.2.p12	term	同一段内 Kazanistan 译作「卡赞尼斯坦」与「卡桑尼斯坦」两种	中文原文	统一为「卡赞尼斯坦」	avoid-or-flag	073-errata	open	2026-12-23
+zzzx__rawls	rawls	zh-Hans	rawls#s5.4.p09	align	5.5 未单列导致 §5.4 尾部段落与英文 5.4/5.5 混排（ratio 0.272、1.33）	通读单	suggestion：拆 5.5 后重跑对齐	repair-then-read	083-repair	open	2026-12-23

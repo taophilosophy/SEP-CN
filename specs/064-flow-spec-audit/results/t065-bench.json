@@ -1,0 +1,43 @@
+{
+  "task": "T065",
+  "platform": "nt-win32",
+  "head": "3929dcffb4d01c60c164b0ead0eea4e85dffa948",
+  "runs": 9,
+  "warmup": 1,
+  "gate_set": [
+    "doc-size",
+    "junk",
+    "quotes",
+    "stages",
+    "catalog",
+    "pairs",
+    "summary",
+    "taskfile"
+  ],
+  "python_merge": "ThreadPoolExecutor(max_workers=4)，同 check_all.py",
+  "rust": {
+    "wall_ms": {
+      "p50": 8111.9,
+      "p95": 9758.0,
+      "min": 7059.7,
+      "max": 9808.8,
+      "mean": 8252.2
+    },
+    "peak_mb": 234.24
+  },
+  "python": {
+    "wall_ms": {
+      "p50": 16463.6,
+      "p95": 18910.3,
+      "min": 12160.9,
+      "max": 19809.8,
+      "mean": 15881.9
+    },
+    "peak_mb": 350.3
+  },
+  "ratio": {
+    "wall_p50": 2.03,
+    "wall_p95": 1.94,
+    "peak_mb": 1.5
+  }
+}

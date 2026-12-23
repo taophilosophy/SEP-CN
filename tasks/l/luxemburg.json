@@ -1,0 +1,25 @@
+{
+  "slug": "luxemburg",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-02T20:26:43Z",
+  "version_pin": {
+    "pubinfo_date": "Apr 13, 2022",
+    "archive_edition": "Summer 2025",
+    "sha256": "0158645955826c6ad525f5017cd42a70730fb58b729e404a88cca846f6e07dcf"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/l/luxemburg.md"
+  ],
+  "scope_files": [
+    "en/l/luxemburg.md"
+  ]
+}

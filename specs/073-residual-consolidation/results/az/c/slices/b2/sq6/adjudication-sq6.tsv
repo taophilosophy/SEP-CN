@@ -1,0 +1,82 @@
+slug	key	type	freq	grade	translation	basis	exit
+compatibilism	morally responsible	phrase	64	A_direct	负有道德责任	学界通行（行动哲学／道德责任研究）；首见 compatibilism；本篇与 free will 并论，指可归责状态，直译；未标审定	registered
+compatibilism	first-order desire	phrase	11	A_direct	一阶欲望	学界通行（法兰克福式欲望层级理论）；首见 compatibilism；与 higher-order desire 对举；未标审定	registered
+compatibilism	reactive attitude	phrase	6	A_direct	反应性态度	学界通行（斯特劳森《自由与怨恨》一系）；首见 compatibilism；指怨恨、义愤、感激一类人际情感回应；未标审定	registered
+consciousness-intentionality	state self-consciousness	quoted	8	A_direct	状态自我意识	学界通行（心灵哲学，state 与 subject self-consciousness 二分）；首见 consciousness-intentionality；直译；未标审定	registered
+consciousness-intentionality	subject self-consciousness	quoted	5	A_direct	主体自我意识	学界通行（心灵哲学，与状态一侧对举）；首见 consciousness-intentionality；直译；未标审定	registered
+consciousness-intentionality	reductive intentionalist	phrase	7	A_direct	还原论意向论者	学界通行（意识研究中的意向论立场）；首见 consciousness-intentionality；reductive 取“还原论的”；未标审定	registered
+causal-models	causal model	phrase	19	A_direct	因果模型	学界通行（因果推断与结构方程文献）；首见 causal-models；本篇指以变量与有向图表示依赖结构的模型；未标审定	registered
+causal-models	markov equivalence	phrase	11	A_direct	马尔可夫等价	学界通行（贝叶斯网络与因果图理论）；首见 causal-models；指两图蕴含同一组条件独立关系；未标审定	registered
+causal-models	structural counterfactuals	phrase	10	A_direct	结构反事实	学界通行（结构因果模型）；首见 causal-models；直译，勿与一般反事实条件句混；未标审定	registered
+causation-law	proximate causation	quoted	22	B_check	近因	英美侵权法两分法中的法律因果关系；WebSearch 核证 2026-12-10（江苏法院网《论我国侵权行为法上因果关系制度之构建》、中国法学网《论证券民事赔偿中因果关系的推定》均作“近因／法律上的原因”）；亦作“法律上的原因”，取“近因”短式	registered
+causation-law	counterfactual test	phrase	24	A_direct	反事实检验	学界通行（侵权法因果关系判定）；首见 causation-law；指以若无被告行为损害是否仍发生作检验；未标审定	registered
+causation-law	substantial factor	quoted	14	B_check	实质因素	美国侵权法重述所用标准；WebSearch 核证 2026-12-10（国际经济法网龙海涛《侵权法上因果关系的比较研究》作“实质性要素／substantial factor”，江苏法院网作“实质要素规则”“实质性因素”）；多形择一，取“实质因素”	registered
+chinese-room	systems reply	person	26	B_check	系统回应	中文房间论证主要反驳之一；WebSearch 核证 2026-12-10（中文维基百科“中文房间”条作“系统回应”；DAMO 开发者矩阵《中文房间论证》译文作“系统回应／System Response”）；候选池误标 person	registered
+chinese-room	robot reply	person	21	B_check	机器人回应	中文房间论证反驳之一；WebSearch 核证 2026-12-10（DAMO 开发者矩阵译文作“机器人回应”；墨天轮《中文房间之争》作“机器人回复”）；多形择一，取“回应”；候选池误标 person	registered
+chinese-room	virtual mind	person	26	B_check	虚拟心智	明斯基提出、科尔等申说的反驳变体；WebSearch 核证 2026-12-10（中文维基百科作“虚拟心灵回应”；DAMO 开发者矩阵译作“虚拟心智回应”）；亦作“虚拟心灵”，取“虚拟心智”；候选池误标 person	registered
+cohen	transcendental method	quoted	27	A_direct	先验方法	学界通行（新康德主义研究，柯亨）；首见 cohen；指由经验之可能性条件回溯其前提的论证方式；未标审定	registered
+cohen	pure thinking	quoted	26	A_direct	纯粹思维	学界通行（柯亨《纯粹认识的逻辑》一系用语）；首见 cohen；与 pure feeling、pure will 并列；未标审定	registered
+cohen	marburg school	person	10	A_direct	马堡学派	学界通行（新康德主义流派名）；首见 cohen；候选池误标 person，按术语登记；指以柯亨为核心的马堡大学学派；未标审定	registered
+continuum-hypothesis	large cardinal	phrase	55	B_check	大基数	集合论标准译名；WebSearch 核证 2026-12-10（百度百科“大基数”条：不可达、可测、超紧等基数；玻尔科学百科“大基数公理”）	registered
+continuum-hypothesis	woodin cardinals	phrase	35	B_check	武丁基数	集合论标准译名；WebSearch 核证 2026-12-10（《数学大辞典》第二版“武丁基数［Woodin cardinal］”，冯琦执笔）；亦见“伍丁基数”，取辞典形	registered
+continuum-hypothesis	cardinal axioms	phrase	44	A_direct	基数公理	学界通行（公理集合论）；首见 continuum-hypothesis；指断言某类大基数存在的公理；未标审定	registered
+chinese-epistemology	correct names	person	11	A_direct	正名	学界通行（先秦名实之辨）；首见 chinese-epistemology；候选池误标 person，按术语登记；原文“correct naming（ming）”；未标审定	registered
+chinese-epistemology	human heart-mind	phrase	6	A_direct	人心	汉学界通行译法（heart-mind）；首见 chinese-epistemology；本篇与 sense organ 对举，取“人心”以免与器官义混；未标审定	registered
+chinese-epistemology	qiwu lun	phrase	10	W_work	《齐物论》	《庄子》篇名，原文“Qiwu lun”；首见 chinese-epistemology；篇名转工作行，不作术语登记	work_line
+climate-science	climate system	italic	36	A_direct	气候系统	学界通行（气候学）；首见 climate-science；与内部变率、外强迫同域；未标审定	registered
+climate-science	internal variability	italic	18	B_check	内部变率	气候学标准译名；WebSearch 核证 2026-12-10（中国气象局科普文《先减后增：南亚夏季风降水因何改变？》释“内部变率”为气候系统内部振荡、与人类活动无关）；亦作“内部变化”，取“内部变率”	registered
+climate-science	climate model	phrase	18	A_direct	气候模式	学界通行（IPCC 中文文献）；首见 climate-science；亦作“气候模型”，气候学界通行“模式”；未标审定	registered
+confirmation	hempelian confirmation	italic	15	B_check	亨佩尔式确证	亨佩尔确证理论；WebSearch 核证 2026-12-10（百度百科“亨贝尔悖论”、抖音百科“亨普耳悖论”、360 百科“亨普耳悖论”）；人名三形（亨佩尔／亨普尔／亨贝尔）择定“亨佩尔”	registered
+confirmation	bayesian confirmation	phrase	5	A_direct	贝叶斯确证	学界通行（科学哲学，贝叶斯确证理论）；首见 confirmation；与亨佩尔式确证并论；未标审定	registered
+confirmation	auxiliary hypotheses	phrase	7	A_direct	辅助假说	学界通行（科学哲学，迪昂-奎因论题）；首见 confirmation；未标审定	registered
+critical-theory	critical theorists	phrase	59	A_direct	批判理论家	学界通行（法兰克福学派研究）；首见 critical-theory；指以社会批判与解放为纲领的研究者群体；未标审定	registered
+critical-theory	communicative turn	quoted	5	B_check	交往转向	哈贝马斯 1970 年代的理论转向；WebSearch 核证 2026-12-10（中国高校人文社会科学信息网《新法兰克福学派研究之再出发》作“哈贝马斯的‘交往转向’”）；亦作“语言学转向”，所指略异，取前者	registered
+critical-theory	third generation	phrase	5	B_check	第三代批判理论	学派分期用语；WebSearch 核证 2026-12-10（中国社会科学网《法兰克福学派的历史演变及其在中国的发展》、王凤才《从批判理论到后批判理论》均作“第三代批判理论家”“批判理论第三期”）；取“第三代批判理论”	registered
+cellular-automata	cell state	phrase	10	B_check	元胞状态	元胞自动机四元组的基本成分；WebSearch 核证 2026-12-10（百度百科“元胞自动机法”作“元胞状态”；Wikiwand“细胞自动机”条同）；亦作“细胞状态”，取“元胞状态”	registered
+cellular-automata	transition rule	phrase	10	B_check	转移规则	元胞自动机局部映射；WebSearch 核证 2026-12-10（今日头条《生命与规则的结合》作“转移规则”；百度百科“元胞自动机法”作“转移函数／规则”）；取“转移规则”	registered
+cellular-automata	universal computation	phrase	7	A_direct	通用计算	学界通行（可计算性理论）；首见 cellular-automata；指单一规则系统可模拟任一计算过程；未标审定	registered
+culture	cultural group	phrase	20	A_direct	文化群体	学界通行（政治哲学，多元文化主义）；首见 culture；与 minority groups 并论；未标审定	registered
+culture	cultural preservation	phrase	18	A_direct	文化保存	学界通行（文化政策与少数群体权利研究）；首见 culture；本篇指维系语言习俗遗产的措施；未标审定	registered
+culture	cultural defense	phrase	5	A_direct	文化抗辩	学界通行（法哲学／法人类学，cultural defense）；首见 culture；指以文化规范为由请求减轻责任的辩护；未标审定	registered
+chinese-phil-medicine	nurturing life	person	29	B_check	养生	中医核心范畴；WebSearch 核证 2026-12-10（潮新闻《〈黄帝内经〉核心术语精讲》作“养生”；学习时报《〈黄帝内经〉的生命智慧》作“预防养生”）；亦作“养性”，取“养生”；候选池误标 person	registered
+chinese-phil-medicine	wuxing	italic	10	A_direct	五行	中医与先秦宇宙论核心范畴；首见 chinese-phil-medicine；原文“wuxing 五行”显式配对；未标审定	registered
+chinese-phil-medicine	huang di neijing	italic	9	W_work	《黄帝内经》	中医经典书名，原文“Huang Di neijing”；首见 chinese-phil-medicine；书名转工作行，不作术语登记	work_line
+conservatism	jacobinism	ism	9	A_direct	雅各宾主义	学界通行（法国大革命研究）；首见 conservatism；与保守主义对举；未标审定	registered
+conservatism	rational conservatism	quoted	8	A_direct	理性保守主义	学界通行（奥克肖特式保守主义研究）；首见 conservatism；与传统主义式保守主义对举；未标审定	registered
+conservatism	modern conservatism	quoted	5	A_direct	现代保守主义	学界通行（政治思想史）；首见 conservatism；候选池作“modern Conservatism”；未标审定	registered
+chinese-translate-interpret	theory laden	italic	5	A_direct	理论负载	学界通行（科学哲学，theory-ladenness 之译）；首见 chinese-translate-interpret；本篇指汉籍解读必以理论为前提；未标审定	registered
+chinese-translate-interpret	chinese characters	quoted	8	A_direct	汉字	学界通行（汉学与语言学）；首见 chinese-translate-interpret；与 spoken languages 对举；未标审定	registered
+chinese-translate-interpret	propositional truth	phrase	7	A_direct	命题真值	学界通行（逻辑学／语言哲学）；首见 chinese-translate-interpret；与汉籍“非命题性”解读对举；未标审定	registered
+computing-history	analytical engine	person	14	A_direct	分析机	巴贝奇机械计算机通行译名；首见 computing-history；候选池误标 person，按术语登记；未标审定	registered
+computing-history	difference engine	person	11	A_direct	差分机	巴贝奇制表机械通行译名；首见 computing-history；候选池误标 person；未标审定	registered
+computing-history	vacuum tubes	phrase	11	A_direct	真空管	电子工程通行译名；首见 computing-history；本篇指早期计算机所用电子元件；未标审定	registered
+comparative-cognition	comparative cognition	phrase	47	A_direct	比较认知	学界通行（比较心理学／认知科学）；首见 comparative-cognition；未标审定	registered
+comparative-cognition	morgan’s canon	phrase	7	B_check	摩根法则	比较心理学解释原则；WebSearch 核证 2026-12-10（百度百科“摩根法则”条；亦见“摩庚氏标准”“摩尔根法则”）；多形择一，取“摩根法则”	registered
+comparative-cognition	cognitive traits	phrase	6	A_direct	认知特质	学界通行（比较认知方法学）；首见 comparative-cognition；指可跨情境稳定比较的心理特征；未标审定	registered
+cugoano	atlantic slavery	phrase	61	A_direct	大西洋奴隶制	学界通行（大西洋史／非洲裔哲学）；首见 cugoano；亦作“大西洋奴隶贸易制度”，取短式；未标审定	registered
+cugoano	ius gentium	italic	12	A_direct	万民法	罗马法通行译名；首见 cugoano；本篇与自然法并论；未标审定	registered
+cugoano	penal slavery	phrase	12	A_direct	惩罚性奴役	学界通行（奴隶制史与法哲学）；首见 cugoano；指以刑罚为名的强制劳动制度；未标审定	registered
+cusanus	learned ignorance	person	30	B_check	有学识的无知	库萨核心命题；WebSearch 核证 2026-12-10（商务印书馆《论有学识的无知》尹大贻、朱新民译本；百度百科同名条；TJU 哲学家辞典“库萨的尼古拉”）；候选池误标 person	registered
+cusanus	absolute maximum	phrase	5	B_check	绝对极大	库萨用以称上帝的用语；WebSearch 核证 2026-12-10（商务印书馆译本目录“论上帝是绝对的极大”；柯瓦雷《从封闭世界到无限宇宙》中译同）；亦作“绝对的极大”，取短式	registered
+cusanus	enfolding unfolding	phrase	9	B_check	折叠与展开	库萨宇宙论机制（complicatio／explicatio）；WebSearch 核证 2026-12-10（柯瓦雷《从封闭世界到无限宇宙》中译作“折卷起来／展开”；TJU 哲学家辞典作“折叠”到“展开”）；取“折叠与展开”	registered
+consequentialism	classic utilitarianism	phrase	22	A_direct	古典功利主义	学界通行（边沁、密尔）；首见 consequentialism；与规则后果论等对举；未标审定	registered
+consequentialism	maximize utility	phrase	19	A_direct	最大化效用	学界通行（功利主义与实践理性）；首见 consequentialism；直译；未标审定	registered
+consequentialism	experience machine	phrase	6	A_direct	体验机	诺齐克思想实验通行译名；首见 consequentialism；亦作“经验机器”，取“体验机”；未标审定	registered
+consciousness-17th	reflective act	phrase	7	A_direct	反思行为	学界通行（十七世纪意识理论，reflexive act）；首见 consciousness-17th；指心灵转向自身先前思想的活动；未标审定	registered
+consciousness-17th	representational theory	phrase	5	A_direct	表象理论	学界通行（心灵哲学史）；首见 consciousness-17th；指以表征内容解释意识性质的立场；未标审定	registered
+consciousness-17th	conscientia	italic	10	C_deferred		拉丁文兼指良知与意识二义，原文第 11 行明言其歧义；本篇未给出可分辨的单一译法，三证不足，暂不登记，候并键审定	deferred
+cognition-animal	animal cognition	person	38	A_direct	动物认知	学界通行（认知科学哲学）；首见 cognition-animal；候选池误标 person，按术语登记；未标审定	registered
+cognition-animal	msr test	phrase	9	A_direct	镜像自我识别测验	比较心理学通行译法（mirror self-recognition test）；首见 cognition-animal；未标审定	registered
+cognition-animal	intentional communication	phrase	5	A_direct	意向性交流	学界通行（比较认知／语言演化）；首见 cognition-animal；指有意识地以信号影响他者心理状态；未标审定	registered
+creation-conservation	continuous creation theory	phrase	15	A_direct	持续创造论	学界通行（宗教哲学，continuous creation）；首见 creation-conservation；指上帝每一时刻维系受造物；未标审定	registered
+creation-conservation	sole-source thesis	phrase	12	A_direct	唯一来源论题	本篇专名义（Vander Laan）；首见 creation-conservation；指受造物存在与持续皆仅出自上帝一因；未标审定	registered
+creation-conservation	same-action thesis	phrase	8	A_direct	同一行动论题	本篇专名义；首见 creation-conservation；指创造与保全在上帝一侧并非两个行动；未标审定	registered
+computability	primitive recursion	person	12	A_direct	原始递归	可计算性理论通行译名；首见 computability；候选池误标 person，按术语登记；未标审定	registered
+computability	incompleteness theorem	person	8	A_direct	不完全性定理	数理逻辑通行译名（哥德尔）；首见 computability；候选池误标 person；未标审定	registered
+computability	computational complexity	person	7	A_direct	计算复杂性	通行译名（计算理论）；首见 computability；候选池误标 person，按术语登记；未标审定	registered
+cosmology-30s	steady state	person	8	A_direct	稳恒态	宇宙学通行译名（steady state theory）；首见 cosmology-30s；候选池误标 person，按术语登记；未标审定	registered
+cosmology-30s	milne’s methods	phrase	7	A_direct	米尔恩方法	本篇专名义（米尔恩运动学相对论宇宙学做法）；首见 cosmology-30s；Milne 通行译“米尔恩”；未标审定	registered
+cosmology-30s	modern aristotelianism	person	7	A_direct	现代亚里士多德主义	学界通行（二十世纪亚里士多德主义复兴）；首见 cosmology-30s；候选池误标 person，按术语登记；未标审定	registered
+cudworth	intellectual system	person	6	W_work	《理智体系》	书名简称，原文“The True Intellectual System of the Universe (1678)”；首见 cudworth；书名转工作行，不作术语登记	work_line
+cudworth	tisu	italic	27	C_deferred		原文第 15 行明示为 The True Intellectual System of the Universe 之缩写，书名缩写碎片，非术语；不登记	reject_fragment
+cudworth	teim	italic	12	C_deferred		原文第 15 行明示为 A Treatise Concerning Eternal and Immutable Morality 之缩写，书名缩写碎片，非术语；不登记	reject_fragment

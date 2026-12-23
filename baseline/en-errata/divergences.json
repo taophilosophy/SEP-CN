@@ -1,0 +1,1968 @@
+{
+  "schema": "sep-cn-divergences/1",
+  "updated_at": "2026-11-16T07:24:23Z",
+  "divergences": [],
+  "tombstones": [
+    {
+      "slug": "social-procedures",
+      "path": "en/social-procedures/index.html",
+      "upstream_sha256": "b0a2311b4426396323f371a258899eaee203bbd104e053befbd0c3fb15d815a7",
+      "local_sha256": "7e9ebcfd2b3ba6cf174514a6849fcbb1972daf4af4e98e68a5188fa9ee8fde77",
+      "bytes": {
+        "upstream": 67666,
+        "local": 67672
+      },
+      "commit": "df7183505",
+      "subject": "015 偿还 social-procedures：偏好表、键标错配与书目分组（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "en 同改（他会勘误批，提交见 git log；ADR-0038 四类）",
+      "registered_at": "2026-11-14T19:42:00Z",
+      "unregistered_at": "2026-11-14T20:15:31Z",
+      "unregister_reason": "本地字节随 2e8b94641 再勘误变更（Meijering 2014 闭引号）；旧登记 local_sha256 7e9ebcfd 已过期，按现字节重登记"
+    },
+    {
+      "slug": "albo-joseph",
+      "path": "en/albo-joseph/index.html",
+      "upstream_sha256": "9a09b6620b636136da0e11923006104dca5578c06edea734b72d454110dee1df",
+      "local_sha256": "f36e436f814e0600ed9ff88fa18f72328567fa7710a41bc134272c4b7e781da0",
+      "bytes": {
+        "upstream": 66736,
+        "local": 66734
+      },
+      "commit": "b36b19d87ed57017e1b914e7e3cc6920a3ba0003",
+      "subject": "015 偿还 albo-joseph：书目拼写与标点勘误",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目拼写与标点勘误（en 同改，ADR-0038 ①）",
+      "registered_at": "2026-11-14T18:10:01Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "antonio-rosmini",
+      "path": "en/antonio-rosmini/index.html",
+      "upstream_sha256": "843bc06d2272cc1f79ca687d3f3b2955ec3618841b321fdd5539296bf07f7663",
+      "local_sha256": "91c266c77ab9e2e9a4e2212725a02e0def316cea1876cec166f7a4ca39993e3e",
+      "bytes": {
+        "upstream": 74790,
+        "local": 74796
+      },
+      "commit": "877763ac7cbe1746d4157e77c44c115b42ead41a",
+      "subject": "015 偿还 antonio-rosmini：书目区重建、缩写表与正文语病（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目区重建、缩写表与正文语病（en 同改）",
+      "registered_at": "2026-11-14T18:10:02Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "arabic-islamic-mysticism",
+      "path": "en/arabic-islamic-mysticism/index.html",
+      "upstream_sha256": "7e7571a174d51c9644fb08c689b45dce5d750966b71b7108b9afa6e56cb7e588",
+      "local_sha256": "dbe33dc5520f41fd2c4f6a309410109033e944a6c553f51334ed04bc4808775c",
+      "bytes": {
+        "upstream": 71793,
+        "local": 71786
+      },
+      "commit": "17c8b5a3045a7b08370ea7758ec040a558ea56e8",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "年份勘误：Sabziwarī 卒年 1797→1873（1797 为生年，同页自相矛盾 ②）",
+      "registered_at": "2026-11-14T18:10:03Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "blame",
+      "path": "en/blame/index.html",
+      "upstream_sha256": "72948a8185228a62021105140876e3cf5dafdaa1f8e6235e21e04d353a082844",
+      "local_sha256": "b64a08ec21f3fb0ce570159a4e19497a9b348bd952f3907c665ca09914f97e67",
+      "bytes": {
+        "upstream": 105364,
+        "local": 105354
+      },
+      "commit": "361cdc4541297fb43f13957e6d8926666a75b3e0",
+      "subject": "015 偿还 blame：列表标记、致谢层级、书目标点与斜体",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：列表标记、致谢层级、书目标点与斜体",
+      "registered_at": "2026-11-14T18:10:03Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bohr-correspondence",
+      "path": "en/bohr-correspondence/index.html",
+      "upstream_sha256": "310c74ea24d63c6663cceff2854455010f82b1f89450c9c2ee091cd24010ae58",
+      "local_sha256": "407b2221822456cef6f4720deadc2a090a3836ed707979c45f7822e49f2395a4",
+      "bytes": {
+        "upstream": 100749,
+        "local": 100750
+      },
+      "commit": "19e4cf84b72c867c821d528d08d2c4ff82d1cd7d",
+      "subject": "……",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "quantentheoretische 拼写与书目标点（ADR-0038 ①；en-errata.md 本轮补登）",
+      "registered_at": "2026-11-14T18:10:04Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "egoism",
+      "path": "en/egoism/index.html",
+      "upstream_sha256": "4c2fe573c1206065afe39661162b7430da6de43304bed8cce6d7e1ba983145b5",
+      "local_sha256": "aa50eb19b27249461100fc2e4d6a6f3543e9c1963bc56dd7d8f01fa76442c004",
+      "bytes": {
+        "upstream": 78491,
+        "local": 78492
+      },
+      "commit": "6ede3c9a267c0eb81a452b66d14713460ccf8bf5",
+      "subject": "egoism：en 同步 Korsgaard 缩写与双标点",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "en 同步 Korsgaard 缩写与双标点",
+      "registered_at": "2026-11-14T18:10:05Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "emerson",
+      "path": "en/emerson/index.html",
+      "upstream_sha256": "1f50f123c975c90768b811cf9f26c85dad34a6799cc46c8c4c6466d37fbe2d68",
+      "local_sha256": "c18acb3b350a5581c4e5cb4d7007ca006c2a8b208bd3ffe6a76ef25001e87771",
+      "bytes": {
+        "upstream": 73380,
+        "local": 73371
+      },
+      "commit": "f1371f48c1828146dfa10e21ee99282d26a646ab",
+      "subject": "……",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "书目标点与斜体跨度、(ed.) 复数（ADR-0038 ①）",
+      "registered_at": "2026-11-14T18:10:05Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "emilie-du-chatelet",
+      "path": "en/emilie-du-chatelet/index.html",
+      "upstream_sha256": "43362ec9760ba126776a4f9394575fd53dc56e5c87cec76e990126abe35563c3",
+      "local_sha256": "2ff7e155cf4f1ee1a7e5e359d508e9aacfa696cf25d1267c8dabdd223963d84a",
+      "bytes": {
+        "upstream": 112255,
+        "local": 112266
+      },
+      "commit": "b5aa3826273e0998b4347668ef47a38fa502bdd5",
+      "subject": "015 偿还 emilie-du-chatelet：书目拼写、编者标记与年份（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目拼写、编者标记与年份（en 同改）",
+      "registered_at": "2026-11-14T18:10:06Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "emotion-Christian-tradition",
+      "path": "en/emotion-Christian-tradition/index.html",
+      "upstream_sha256": "0a945aed13565ccdf12d00100ca08be28657b101abf87777c30c3b7d68d5e4bd",
+      "local_sha256": "5798e63cd55eef8f88de32cf7c92ab9a77b32b90a60aeab24759f8278827d6e7",
+      "bytes": {
+        "upstream": 94396,
+        "local": 94141
+      },
+      "commit": "dfe3c7d9c91aef35643d36e476a741dad3c30dc5",
+      "subject": "015 偿还 emotion-Christian-tradition：引称年份、书目体例与术语拼写（en 同改）",
+      "reason": "015 偿还：引称年份、书目体例与术语拼写（en 同改）",
+      "registered_at": "2026-11-14T18:10:06Z",
+      "base_snapshot": "specs/001-sep-sync-pipeline/results/upstream-snapshots/emotion-Christian-tradition-20261114T214324Z.html",
+      "history": [
+        {
+          "event": "carry",
+          "at": "2026-11-14T21:43:25Z",
+          "from_upstream_sha256": "9dee7a3d14ed8a004d3588d5d1a074ae597973ff7186a1c3d6532b938d291457",
+          "to_upstream_sha256": "0a945aed13565ccdf12d00100ca08be28657b101abf87777c30c3b7d68d5e4bd",
+          "conflicts": 0,
+          "merged": "manual"
+        }
+      ],
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "epictetus",
+      "path": "en/epictetus/index.html",
+      "upstream_sha256": "ecd01d482e1aeac1e1c49fc9555cb406aae08fe3479426e044fc45e60cc0f183",
+      "local_sha256": "f4df328efac6d0629076ae6c2db95606c0414602288698901d51de24ede5d0b7",
+      "bytes": {
+        "upstream": 62629,
+        "local": 62522
+      },
+      "commit": "0114f1724020d63f53debda2ff16a8c41eaeb51e",
+      "subject": "015 偿还 epictetus：重复条目、实体拼写、斜体与空格",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：重复条目、实体拼写、斜体与空格",
+      "registered_at": "2026-11-14T18:10:07Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "epistemology-language-tibetan",
+      "path": "en/epistemology-language-tibetan/index.html",
+      "upstream_sha256": "f78949d3bd2f5ef35473515292acccef75ccf37b4882b4b45e8750f19beb6863",
+      "local_sha256": "98dede67d72f9956b3f0ba6369d92714df4728a68ba5481e8c36349a6b66d4bf",
+      "bytes": {
+        "upstream": 101102,
+        "local": 101109
+      },
+      "commit": "cdbab77ebd907855e4d2217621bc9e1d479d282f",
+      "subject": "1",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "拼写与期刊名重音（Studi/Études/Blackwell，ADR-0038 ①）",
+      "registered_at": "2026-11-14T18:10:09Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "equal-ed-opportunity",
+      "path": "en/equal-ed-opportunity/index.html",
+      "upstream_sha256": "ef401f34d03ac3df82bdf86c6617b47d83eccba526b3c27726627c1a223b06be",
+      "local_sha256": "68628e5c545f8c7af9c403d8e1790d9492b897eee063a0421267060a1fb7d2dc",
+      "bytes": {
+        "upstream": 110903,
+        "local": 110914
+      },
+      "commit": "d1bde664e42038fa1093d58eb87dfc51871755d2",
+      "subject": "……",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "页码区间 1137–1176、机构名、Epigenetics 拼写（ADR-0038 ①②）",
+      "registered_at": "2026-11-14T18:10:10Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "erasmus",
+      "path": "en/erasmus/index.html",
+      "upstream_sha256": "0544c32a33cbd159c91238b8a191b0e0a2676745964403a63c918ce62bcb3aae",
+      "local_sha256": "dea392caadc0ecdf60e5e8b62e71871e04791d77bed7d988d8ce87ee19881249",
+      "bytes": {
+        "upstream": 94058,
+        "local": 94058
+      },
+      "commit": "561562a3898deec2cffb9ff92f4492d8595f8f55",
+      "subject": "015 偿还 erasmus：三条说明脚注译出、haecceities 等勘误",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：三条说明脚注译出、haecceities 等勘误",
+      "registered_at": "2026-11-14T18:10:11Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "ethics-deontological",
+      "path": "en/ethics-deontological/index.html",
+      "upstream_sha256": "396508a5334e186580c287d9d5a6cf83de3959761f19f1e1ef9446b883d7ba82",
+      "local_sha256": "22e79a7b5c5d6e26cbbbb1f9ec5370b1cefae8a5ef87e97a2c0fa0139d715390",
+      "bytes": {
+        "upstream": 112361,
+        "local": 112357
+      },
+      "commit": "fe1e45e8656e4ba8cb6240975942dbe8e683b425",
+      "subject": "015 偿还 ethics-deontological：作者拼写与键名、致谢层级、虚词",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：作者拼写与键名、致谢层级、虚词",
+      "registered_at": "2026-11-14T18:10:12Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "film",
+      "path": "en/film/index.html",
+      "upstream_sha256": "958f84b3e3d157b05f0306b21bd31d1c5aa2b20b6e38500506e2f9d810f25587",
+      "local_sha256": "d980f20e5ba4cae5fc0c7a8fc9f989a7b4eca659fd2a53a05ebed4f26fba54d7",
+      "bytes": {
+        "upstream": 64249,
+        "local": 64257
+      },
+      "commit": "051b736539130fe0a4ca2577ee5485426d87060a",
+      "subject": "015 偿还 film：书目人名拼写、键标与书名（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目人名拼写、键标与书名（en 同改）",
+      "registered_at": "2026-11-14T18:10:12Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "gelukpa",
+      "path": "en/gelukpa/index.html",
+      "upstream_sha256": "2012bf0844a3dca9d11c6021d8397a119f15792f476088df433d9038544fcfe9",
+      "local_sha256": "0c10a79fadc49e330cfcf72e74b9691bf8e6ccbfaf4738632581f9c52f6a35ea",
+      "bytes": {
+        "upstream": 53491,
+        "local": 53475
+      },
+      "commit": "52ab831f08616786065a45323001c883fd7e0beb",
+      "subject": "？",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "书名 Stages of the Path、转写 lam gtso rnam gsum、斜体合并（ADR-0038 ①）",
+      "registered_at": "2026-11-14T18:10:13Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "oakeshott",
+      "path": "en/oakeshott/index.html",
+      "upstream_sha256": "65696e41506d41b56cc56e8229d4e170c006489b6bf8ca85637461a10205cddf",
+      "local_sha256": "0031079bff13b9abb3d71c20a0cc58edeaa13d8774ed7b5c24b978d9224dd15d",
+      "bytes": {
+        "upstream": 88871,
+        "local": 88870
+      },
+      "commit": "31d849255c9548f6e682e0e234f3264b8231d4e3",
+      "subject": "015 偿还 oakeshott：小标题、Nicomachean 拼写、条末句点",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：小标题、Nicomachean 拼写、条末句点",
+      "registered_at": "2026-11-14T18:10:14Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "object",
+      "path": "en/object/index.html",
+      "upstream_sha256": "8000607b8cf52a0c1423c7fc11c5121f88f3410b6d3868443213ee4247745acc",
+      "local_sha256": "10e33345e93a26092545283aa5fca5d038bb0822f5893c3bfde8280d0439eb46",
+      "bytes": {
+        "upstream": 132498,
+        "local": 132492
+      },
+      "commit": "fe85469ce52f8e019dba8ac8ecd877ed4047eb71",
+      "subject": "015 偿还 object：末级小节标题、页码勘误、出版社与斜体",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：末级小节标题、页码勘误、出版社与斜体",
+      "registered_at": "2026-11-14T18:10:15Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "object",
+      "path": "en/object/notes.html",
+      "upstream_sha256": "c2855e875f1fbaa4128b176c8d1ca3226bc58c7032fe08bae983229d940ef761",
+      "local_sha256": "de7f2f55a1a54aa19d9d02f72dd18f61cc28bb4d69e96eae386ba3d33244eb6e",
+      "bytes": {
+        "upstream": 25585,
+        "local": 25584
+      },
+      "commit": "fe85469ce52f8e019dba8ac8ecd877ed4047eb71",
+      "subject": "015 偿还 object：末级小节标题、页码勘误、出版社与斜体",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：末级小节标题、页码勘误、出版社与斜体（notes 同批）",
+      "registered_at": "2026-11-14T18:10:16Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "occasionalism",
+      "path": "en/occasionalism/index.html",
+      "upstream_sha256": "125ea37f6d47781a423cc74eaffc9528b95d5179e700ff7fc642b0ed951b6ce7",
+      "local_sha256": "703cf7938296b48cbc6e1a7cf7786adfa2478cfb39b5673c40fe626948481aa9",
+      "bytes": {
+        "upstream": 138285,
+        "local": 138284
+      },
+      "commit": "f854c648b70eba08ffeb87c61150824067edd33d",
+      "subject": "015 偿还 occasionalism：译名统一、斜体残留、书目勘误",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：译名统一、斜体残留、书目勘误",
+      "registered_at": "2026-11-14T18:10:18Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "sovereignty",
+      "path": "en/sovereignty/index.html",
+      "upstream_sha256": "cfa8350dcd20bfcebe10874862fb1513060498fd8d229f14bdd03a2f45fca0a4",
+      "local_sha256": "855d991c503e45da40279a1ad270b8e79bcdd806fb362cca0f67a87e65cca703",
+      "bytes": {
+        "upstream": 65459,
+        "local": 65439
+      },
+      "commit": "94ef8f75d94adf5199c530a2aa9d339d46f8af40",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：强标签包裹页码、年份 1999→1998 同页矛盾（②）",
+      "registered_at": "2026-11-14T18:10:19Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "auriol",
+      "path": "en/auriol/index.html",
+      "upstream_sha256": "1f773a25e3330244e00df27d52acf4fce91d7fb16dd9bb0a039c01578a1be1ff",
+      "local_sha256": "9672d28c9d3ecf20b82aafb72ca15943bda1eaac0fcbc0fb41fa95d4b4a95496",
+      "bytes": {
+        "upstream": 83815,
+        "local": 83820
+      },
+      "commit": "a086d580f1451009eb68ec02b4003a95a21b97e3",
+      "subject": "……",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "auriol 勘误（en 同改，登记册见 en-errata.md；他会 028 试点批）",
+      "registered_at": "2026-11-14T18:17:56Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "moral-responsibility-empirical",
+      "path": "en/moral-responsibility-empirical/index.html",
+      "upstream_sha256": "0ce4af459a73ff1dc06e521be401069a04cb37b652082f36bae2c339b4b8efd8",
+      "local_sha256": "205f06cb5d760f40417605ff4df29e069d713a483c4ebd5f55b43630adb62082",
+      "bytes": {
+        "upstream": 91821,
+        "local": 91819
+      },
+      "commit": "efa86f494",
+      "subject": "015 偿还 moral-responsibility-empirical：括号体例、章节编号与键标（en 同改）",
+      "base_commit": "e7c40854ea9507260e30330087be868e07bdffd2",
+      "reason": "015 偿还：§3 章节编号 3.1→3.2/3.3、hofmann-2012 页码 OCR、sinnott-2013 标点（ADR-0038 ②①）",
+      "registered_at": "2026-11-14T18:25:22Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bodily-awareness",
+      "path": "en/bodily-awareness/index.html",
+      "upstream_sha256": "cef80871a70d2a7a349c5d4265235f5a4961776b65a84327852102f0b70978bb",
+      "local_sha256": "1a62421ca0cf8eabb36ae7691891f86baafe9378cba9e9b913354947f3392c92",
+      "bytes": {
+        "upstream": 123754,
+        "local": 123755
+      },
+      "commit": "555699caa",
+      "subject": "015 偿还 bodily-awareness：漏字反义、照录区十八处讹误与键标（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：照录区十八处拼写/标点与人名勘误、Matthen 题名、vignemont forthcoming→2021（ADR-0038 ①②）；书目体例勘误：多行 li 并行、句末句点、期刊名 Communications、引号（他会/网页直改批，提交 9a7a30b69）",
+      "registered_at": "2026-11-14T19:16:55Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "academic-freedom",
+      "path": "en/academic-freedom/index.html",
+      "upstream_sha256": "02bc1b992c938168dbc935fe9967aad8ce308ccf7548f9d075a6eaa05d63e416",
+      "local_sha256": "f535d1af6df3038adb5387f3071817682c64589f735a8d10b6837edae5073a3a",
+      "bytes": {
+        "upstream": 136897,
+        "local": 136897
+      },
+      "commit": "1d927d559dd7ee0f3f71928897e4ce68b28d2166",
+      "subject": "023 首条审校：academic-freedom 双轴逐行走查（en 勘误 3 处三层落位、镜像零缺陷、译文轴零缺陷），台账起记",
+      "reason": "test",
+      "registered_at": "2026-11-14T19:37:47Z",
+      "base_snapshot": "specs/001-sep-sync-pipeline/results/upstream-snapshots/academic-freedom-20261114T213701Z.html",
+      "history": [
+        {
+          "event": "carry",
+          "at": "2026-11-14T21:37:01Z",
+          "from_upstream_sha256": "f347d921b34cfa33f0d420a358bf818e901f5c56eb8217e4ba33bde05b57d635",
+          "to_upstream_sha256": "02bc1b992c938168dbc935fe9967aad8ce308ccf7548f9d075a6eaa05d63e416",
+          "conflicts": 0,
+          "merged": "auto"
+        }
+      ],
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "action",
+      "path": "en/action/index.html",
+      "upstream_sha256": "81716c8b58e514fc0eb5597aafb6cde6523474a221695c22d79f64fe5b532189",
+      "local_sha256": "a838b51ee49cf89aa2a44e8282a55286d2e7565ed9b53ff5a1401e1af1427d6e",
+      "bytes": {
+        "upstream": 201320,
+        "local": 201321
+      },
+      "commit": "873203f2ba6c8fd6c53dad850d428d9d5a0d5ac9",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:48Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "aesthetics-18th-british",
+      "path": "en/aesthetics-18th-british/index.html",
+      "upstream_sha256": "92494fd6d18417b6a07284ed13866ecf732e90a9581e3f3d271178d829095e02",
+      "local_sha256": "7f8916c9e9a1317b410e1952191f7767cd2a195c4774f69f6369c0fc5b2d8af4",
+      "bytes": {
+        "upstream": 91645,
+        "local": 91643
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:49Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "agrippa-nettesheim",
+      "path": "en/agrippa-nettesheim/index.html",
+      "upstream_sha256": "d5e7b06f000d8acd89cee8cb909fd72e3e462b08d68944e3fdec6dba7536fe7f",
+      "local_sha256": "9da0c2be7871bf8333342a34eb848b68c42b37e5eb47c5cc184e53408c65c8ca",
+      "bytes": {
+        "upstream": 98292,
+        "local": 98291
+      },
+      "commit": "2169f11a8aab618f74f2b8099395ae8a9f1bd408",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:49Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "al-qudat",
+      "path": "en/al-qudat/index.html",
+      "upstream_sha256": "689547054babc4c4f4b5b138fa0a34c40aeb161de4c853719bc11c961103f1d9",
+      "local_sha256": "dad1d348e1070273a6818ac4aa4cfa0b53fa2a8a14bf4d7e38c3b29a7094cbac",
+      "bytes": {
+        "upstream": 99901,
+        "local": 99901
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:50Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "alcmaeon",
+      "path": "en/alcmaeon/index.html",
+      "upstream_sha256": "4ec54e0bfbd670359cca829743ccb0f7bf637c492e559f5ca3b1d2e4df330d75",
+      "local_sha256": "f4354639daf5405d24c2bc1611202059eed0494af08ac30434d8cf04e2b677a2",
+      "bytes": {
+        "upstream": 77982,
+        "local": 77981
+      },
+      "commit": "a2b29aea572a89fcc07436c75fca80b12200a634",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:51Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "alexander-crummell",
+      "path": "en/alexander-crummell/index.html",
+      "upstream_sha256": "f2e7ad63be7b0a16816e1c22a0b9c5d6030963000158fe4c3481d32965b10a0a",
+      "local_sha256": "89b244332d3e696b473a1bdbfeef750d06968709bef6673273d2d24bfa80ed26",
+      "bytes": {
+        "upstream": 94475,
+        "local": 94474
+      },
+      "commit": "cc6ba367fdb63e8fa234e3a7c95400fe69446405",
+      "subject": "015 偿还 lawphil-theory／alexander-crummell：文白句、节标题、拼写",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:51Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "biology-philosophy",
+      "path": "en/biology-philosophy/index.html",
+      "upstream_sha256": "d0cb854a374db7230d7ccfef0c01ec46feb7de7c58d13c985814a52204966210",
+      "local_sha256": "23794dd35d73a81264951a16bdddc4ccbab5d553fe32ed7168dcf7ffc404d982",
+      "bytes": {
+        "upstream": 100644,
+        "local": 100637
+      },
+      "commit": "0e7bce3c725238db47e143e699331d65260a093e",
+      "subject": "015 偿还 biology-philosophy：坏引号、英文导览译出、残件与拼写",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:52Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bloch",
+      "path": "en/bloch/index.html",
+      "upstream_sha256": "903ca345a7e3e4499ab83a7f40434ceb84fa7c40de44646e6a3a988328a17efa",
+      "local_sha256": "d7ae0b0157ae3898bb8cda6ede4d092627548122af89b2b472fdb01acad02c3c",
+      "bytes": {
+        "upstream": 92555,
+        "local": 92556
+      },
+      "commit": "ee5029df780e8c9568d222e9383a7d19c4e66988",
+      "subject": "015 偿还 leibniz-modal／leibniz-logic-influence／scholz／bloch：源头勘误＋中文同步",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:52Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "boolalg-math",
+      "path": "en/boolalg-math/index.html",
+      "upstream_sha256": "28c221d1ed3aaa2ed849ebbfa95ead2c145a715fb89df5c803ef162ed2b886f3",
+      "local_sha256": "c901fe3d301ef64bd8afc044cb5b52a66f4c89dfb43933734d1e1feec931ad7c",
+      "bytes": {
+        "upstream": 31701,
+        "local": 31702
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:53Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "cockburn",
+      "path": "en/cockburn/index.html",
+      "upstream_sha256": "e89537aaf99731d6b8ee129fa205da6e30f25d7bbbe60a7c44703eb9baa16287",
+      "local_sha256": "e03ab5d739919d5ad4232c6921ebee75cb8aaecf7d66f4afeb75d33a42b24a09",
+      "bytes": {
+        "upstream": 38068,
+        "local": 38068
+      },
+      "commit": "2c812f765e32e6048bdd04735275bb6d51b39a57",
+      "subject": "015 偿还 cockburn：拼写勘误、其他网络资源译出、脚注表述与空格",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:53Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "conway",
+      "path": "en/conway/index.html",
+      "upstream_sha256": "9b951314efe94a48e4395499df242728483de3974aca6f9a1c87255d9ae6a890",
+      "local_sha256": "d2819dc224aa90d16f339fa32e2d37db616d54d06df9e3b042463e19c0d37b9f",
+      "bytes": {
+        "upstream": 44792,
+        "local": 44800
+      },
+      "commit": "0744087337e3cd46fb44db58968bc9d5ddf64a16",
+      "subject": "015 偿还 conway：书名两种写法统一、apokatastasis 拼写、断句与刊名标点",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:54Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "duhem",
+      "path": "en/duhem/index.html",
+      "upstream_sha256": "e34574d8d9088084392acc3b433ce8b680ab811b936b8c71e7525c2c5c1041ea",
+      "local_sha256": "8b8dfd0ad6a3d8189138bbe7e55cb6db26adf7d3da69b31187fae8093a7fbacd",
+      "bytes": {
+        "upstream": 95319,
+        "local": 95318
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:54Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "economic-democracy",
+      "path": "en/economic-democracy/index.html",
+      "upstream_sha256": "186c2c8fc73a707d0905c59f4ff861375e188da0bd2889765b56a106caf47947",
+      "local_sha256": "34b5c3db88c210c02b1738eba820fc29bc9f2f0d291484ef6dc47204384db2eb",
+      "bytes": {
+        "upstream": 111571,
+        "local": 111574
+      },
+      "commit": "7c7c386f8515a8d2cdcf0619f82a5d1f0fd43222",
+      "subject": "015 偿还 economic-democracy／alyngton：拼写与页码改正、超长段分节",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:55Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "elisabeth-bohemia",
+      "path": "en/elisabeth-bohemia/index.html",
+      "upstream_sha256": "2debccb99b155f6ab4fdac6287f0f04b831adcf8fc37df2360b5314c6252c842",
+      "local_sha256": "9ad9188234d6174df2be222bc374d4d29b4bf2539ff0f3d0942f18e12543dae3",
+      "bytes": {
+        "upstream": 56908,
+        "local": 56902
+      },
+      "commit": "99ad7a4e4a3f69967017adb12b4998dee7fbd08b",
+      "subject": "015 偿还四条：elisabeth-bohemia／lambert-auxerre／landmann-kalischer／law-ideology（en 同改重转）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:55Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "epistemology-evolutionary",
+      "path": "en/epistemology-evolutionary/index.html",
+      "upstream_sha256": "757c9aca4fed3b41edd2d80421df4f5cc67bb79ab21a4730841ea0faaee3cf08",
+      "local_sha256": "37d0124fc904bd71a0d6b0f7b34708a91c040e2ce0584bd5bd0f100ed58d5cae",
+      "bytes": {
+        "upstream": 68812,
+        "local": 68799
+      },
+      "commit": "bea8d849a37b1947f1496cf788cdb8f2ed87a6b7",
+      "subject": "？",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:56Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "erfurt",
+      "path": "en/erfurt/index.html",
+      "upstream_sha256": "d0c75fb8e334ae8fa11c76ef9a45838fa948d2f3431e6859b6c70c58ce3aa36c",
+      "local_sha256": "5e61dad8ce506052d6d5fafcae083a3f40918298e939cd344914764ce795739c",
+      "bytes": {
+        "upstream": 51655,
+        "local": 51655
+      },
+      "commit": "3b0483ecc3a51efd7327e2ebbddae5d77584f492",
+      "subject": "015 偿还批量：86 个词条统一参考文献标题与 SEP 学会之友链接（附清单）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:56Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "ibn-ezra",
+      "path": "en/ibn-ezra/index.html",
+      "upstream_sha256": "2b614598587b6654796bd9688f0ee83560f1fbeb65ef8405321cd39445c76269",
+      "local_sha256": "6e57449f46e0d61a197b2380d21be042fec19424e33c13079560fe80f68fc7cb",
+      "bytes": {
+        "upstream": 88310,
+        "local": 88310
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:57Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "incommensurability",
+      "path": "en/incommensurability/index.html",
+      "upstream_sha256": "224483f03341eb98f46be701e27a2eedbd4cad43f8706fe60d4edd071a49e442",
+      "local_sha256": "29d2faa53696c48ec97659e6cc0e2beed7bc7f0a47f32e773a46957312f2ba76",
+      "bytes": {
+        "upstream": 119155,
+        "local": 119156
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:57Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "incompatibilism-theories",
+      "path": "en/incompatibilism-theories/index.html",
+      "upstream_sha256": "a91596128c56287e0756addf2ccc75d7f3efe1eef13f38ad1d7e8fb45dd4105f",
+      "local_sha256": "d6c62ed7dd62bb37185bb07cd82325ecf69df790ea7ec785b7653d5f2cdb2da7",
+      "bytes": {
+        "upstream": 101092,
+        "local": 101092
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:58Z",
+      "base_snapshot": "specs/001-sep-sync-pipeline/results/upstream-snapshots/incompatibilism-theories-20261114T213705Z.html",
+      "history": [
+        {
+          "event": "carry",
+          "at": "2026-11-14T21:37:05Z",
+          "from_upstream_sha256": "31ad3bcb209cd1d40965b803b8319a88f1b4fdb340420bef8a4edfa36b268782",
+          "to_upstream_sha256": "a91596128c56287e0756addf2ccc75d7f3efe1eef13f38ad1d7e8fb45dd4105f",
+          "conflicts": 0,
+          "merged": "auto"
+        }
+      ],
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "intellectual-property",
+      "path": "en/intellectual-property/index.html",
+      "upstream_sha256": "4ca035b45531a9c07a6d004f85fb463ee08f8ac1d357738119abf49180fd7e86",
+      "local_sha256": "b571ba106d9c3ba437d4191a5dabcabee84fdeba4fd4143fa5d761ef5bf39adc",
+      "bytes": {
+        "upstream": 97731,
+        "local": 97736
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:58Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "lady-masham",
+      "path": "en/lady-masham/index.html",
+      "upstream_sha256": "845ed4c205795f14c78fc6d9f7f5ec580585e38a6dbb436813b56135eaa058a5",
+      "local_sha256": "33b46bf1c610dfa1349d425935ba7f7c1ec93a64cfe4a009862eef714d72065c",
+      "bytes": {
+        "upstream": 39817,
+        "local": 39800
+      },
+      "commit": "3b0483ecc3a51efd7327e2ebbddae5d77584f492",
+      "subject": "015 偿还批量：86 个词条统一参考文献标题与 SEP 学会之友链接（附清单）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:59Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "lakatos",
+      "path": "en/lakatos/index.html",
+      "upstream_sha256": "ed7d067a2c0b7d973f9a59babcee96c74a935a5e4c8a44cf9ea7da1ba9bce8fb",
+      "local_sha256": "8fc5c60bb13187a521e700e7279f4a0c4614c98194e3f704a7b1216d63c42a48",
+      "bytes": {
+        "upstream": 154441,
+        "local": 154442
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:59Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "lambert-auxerre",
+      "path": "en/lambert-auxerre/index.html",
+      "upstream_sha256": "893dbd180508d0fd4ab2405e98780fed6c3f56098cc17ce52b0f0e1bc50fdea8",
+      "local_sha256": "f3f077f5729fbb7b87fcdeaaa767065938a54ebd53bef513057516128f557087",
+      "bytes": {
+        "upstream": 50057,
+        "local": 50059
+      },
+      "commit": "99ad7a4e4a3f69967017adb12b4998dee7fbd08b",
+      "subject": "015 偿还四条：elisabeth-bohemia／lambert-auxerre／landmann-kalischer／law-ideology（en 同改重转）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:39:59Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "landmann-kalischer",
+      "path": "en/landmann-kalischer/index.html",
+      "upstream_sha256": "e169e894ef0fca45499b132a280f11f3940550cbfe83eca33c40ddeae267119d",
+      "local_sha256": "88d784bf4e9e2f3b59c0c1ec0e754463004903a0b374702dce8f491680dc026f",
+      "bytes": {
+        "upstream": 103557,
+        "local": 103551
+      },
+      "commit": "99ad7a4e4a3f69967017adb12b4998dee7fbd08b",
+      "subject": "015 偿还四条：elisabeth-bohemia／lambert-auxerre／landmann-kalischer／law-ideology（en 同改重转）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:00Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "law-ideology",
+      "path": "en/law-ideology/index.html",
+      "upstream_sha256": "24aec92fc4d75ad03ed71aa52c3d5e5266a1c911a0a54386828cdfa8b0fbff74",
+      "local_sha256": "47e4c7c1db2141bea66b5c6d0272ea33a43174ede30791efdfed3951a04252c7",
+      "bytes": {
+        "upstream": 55705,
+        "local": 55715
+      },
+      "commit": "99ad7a4e4a3f69967017adb12b4998dee7fbd08b",
+      "subject": "015 偿还四条：elisabeth-bohemia／lambert-auxerre／landmann-kalischer／law-ideology（en 同改重转）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:00Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "leibniz-ethics",
+      "path": "en/leibniz-ethics/index.html",
+      "upstream_sha256": "55288647b321381a4b1649154cf716a4b5887fefcf1a86aa406be22c6508e6d7",
+      "local_sha256": "516a4c77c6f975456a81d1955b1afadb63b3db987faafbcfc39ca472ba443c3d",
+      "bytes": {
+        "upstream": 87693,
+        "local": 87693
+      },
+      "commit": "2139df4de3797bf4cd4e979a34bb4be41bed1f38",
+      "subject": "转换器修正五：跳过缩写表裸姓名条目；015 偿还 leibniz-ethics",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:01Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "leibniz-evil",
+      "path": "en/leibniz-evil/index.html",
+      "upstream_sha256": "b64225d120de656b0f8ee2ec7b733421582a061b813aead42b4064a8421e11b7",
+      "local_sha256": "c90c6a9e62cd46dec0c14401bd465e528ed19ce8257ca4703a750b5225530b6c",
+      "bytes": {
+        "upstream": 103698,
+        "local": 103699
+      },
+      "commit": "02aed01e762b7c92aa696ca2be17e35241505cbc",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:02Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "leibniz-logic-influence",
+      "path": "en/leibniz-logic-influence/index.html",
+      "upstream_sha256": "8056fb17071a827cbe06db95037458c7b7f05dafc806dcb78989dc0f639f7b96",
+      "local_sha256": "7ba4f6c678fee590a3843d73ebfec6fb90229552834189b76e09031dbfa73c93",
+      "bytes": {
+        "upstream": 61727,
+        "local": 61731
+      },
+      "commit": "ee5029df780e8c9568d222e9383a7d19c4e66988",
+      "subject": "015 偿还 leibniz-modal／leibniz-logic-influence／scholz／bloch：源头勘误＋中文同步",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:03Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "leibniz-mind",
+      "path": "en/leibniz-mind/index.html",
+      "upstream_sha256": "63d15c9157494b6c43a7c92342610e2b5566e551cac898b9f952477a42e5381f",
+      "local_sha256": "b96b7ffb45afc3b007ad51d2292f7605c1d358b2624416c964803312002ec67e",
+      "bytes": {
+        "upstream": 68295,
+        "local": 68295
+      },
+      "commit": "358eb3b98ca70c18df8f8d2e6e79cbd3baf212ff",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:03Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "leibniz-modal",
+      "path": "en/leibniz-modal/index.html",
+      "upstream_sha256": "242ea95888f7d6e8c3d88abd4098045b1a652ca9fd0a58b830d520aeba198760",
+      "local_sha256": "1f731e6a55b2567411e83f44c9c754b8e6b7fd9f096b1533d6be39b3911efbd0",
+      "bytes": {
+        "upstream": 78133,
+        "local": 78134
+      },
+      "commit": "ee5029df780e8c9568d222e9383a7d19c4e66988",
+      "subject": "015 偿还 leibniz-modal／leibniz-logic-influence／scholz／bloch：源头勘误＋中文同步",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:04Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "leucippus",
+      "path": "en/leucippus/index.html",
+      "upstream_sha256": "a35765e3d545787be7cb397f8dc85947f97fa84f38cdd807e26af88bf546c2b8",
+      "local_sha256": "f2645cbc4e1fce210c60fbe66dd45d97f5c86ecb607a349c50a68945a12f10ca",
+      "bytes": {
+        "upstream": 24908,
+        "local": 24909
+      },
+      "commit": "3df45e890328e74247944aff3db04cf53138e6bf",
+      "subject": "015 偿还 leucippus：小标题译出、衍字、照录区句点与卷期体例",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:04Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "locke-on-medicine",
+      "path": "en/locke-on-medicine/index.html",
+      "upstream_sha256": "186d294e7d01629926b7e845926987db9db0b427d86ecab2a0a45efc2e7fe447",
+      "local_sha256": "c747527891398036d2bafb628d6359462e3f7d97202151893ef22008dc8e4743",
+      "bytes": {
+        "upstream": 103561,
+        "local": 103560
+      },
+      "commit": "4c3b9fc9ba1fe29b78edacdfc10732479d22518e",
+      "subject": "015 偿还 locke-on-medicine：小标题、拼写勘误、引文断句合并",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:05Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "logic-preference",
+      "path": "en/logic-preference/index.html",
+      "upstream_sha256": "dae6ec00990b57f16a1b254a09225e1d29918df59220165adfc892f6859b922b",
+      "local_sha256": "93eb5af83393791d87c8d01c39ce4483a2fa7c569b971f3c96eb89c556e00dc0",
+      "bytes": {
+        "upstream": 119258,
+        "local": 119259
+      },
+      "commit": "eea82aacc915609cdd8e019ade90d69350e61e11",
+      "subject": "015 偿还 logic-preference 等九条：图注重复行清理、V2 传递式、照录区勘误",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:06Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "logic-provability",
+      "path": "en/logic-provability/index.html",
+      "upstream_sha256": "7fb4661215d94936e2c978dcf45799d821941cd8976d8c4b5fc53e05d7ec3801",
+      "local_sha256": "8cfde687cf4bfe53ddd5b8829b8724b1d732976affe9d863bd1322ee4ac05122",
+      "bytes": {
+        "upstream": 115458,
+        "local": 115458
+      },
+      "commit": "a2b29aea572a89fcc07436c75fca80b12200a634",
+      "subject": "！",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:06Z",
+      "base_snapshot": "specs/001-sep-sync-pipeline/results/upstream-snapshots/logic-provability-20261114T213708Z.html",
+      "history": [
+        {
+          "event": "carry",
+          "at": "2026-11-14T21:37:08Z",
+          "from_upstream_sha256": "31ac09d95f06bd5c5b498c64f8da0825effc6f4ef2a442b050b730b00f838e37",
+          "to_upstream_sha256": "7fb4661215d94936e2c978dcf45799d821941cd8976d8c4b5fc53e05d7ec3801",
+          "conflicts": 0,
+          "merged": "auto"
+        }
+      ],
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "lorenzo-valla",
+      "path": "en/lorenzo-valla/index.html",
+      "upstream_sha256": "66bf0ca22e915c6122c99a9f8a4dcc191fc93724a0d56f4b9968cd558a180476",
+      "local_sha256": "bb3e8dd51020e4908ce076c03354725d5e4a81a93eaab56fffd9cb085387dfd9",
+      "bytes": {
+        "upstream": 89295,
+        "local": 89297
+      },
+      "commit": "203f650b2351dcbfac956170d6be7bd0ac56f9cc",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:07Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "marsilius-inghen",
+      "path": "en/marsilius-inghen/index.html",
+      "upstream_sha256": "56d8e6fdfff56ee097f66f5de9eb0834b5f7ecc8136a4183cd957aa90be11e86",
+      "local_sha256": "59f93b6a51fbf8158c2cb74f88f9946b1cd2475e74d12355b0f06583db86c6a2",
+      "bytes": {
+        "upstream": 58288,
+        "local": 58269
+      },
+      "commit": "4cea8de488719f88df3b711fb067986f84b37557",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:07Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "mathematics-inconsistent",
+      "path": "en/mathematics-inconsistent/index.html",
+      "upstream_sha256": "e7ac610a1d9f42bdae596448ade1dea2ebdb8a002d9026899ebf87b3ee1303ad",
+      "local_sha256": "17fb26bb109319ef59bbeda2d279476089d05edf8f8c694a6b95da174a1b951e",
+      "bytes": {
+        "upstream": 52448,
+        "local": 52452
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:08Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "modesty-humility",
+      "path": "en/modesty-humility/index.html",
+      "upstream_sha256": "445724ae9b47a22a1bfc02fa819b8e7be9ac6079d0d8faf69965c68a6fcadce8",
+      "local_sha256": "b55744ffdf5f405c332ca846f2442643375575790708f0d3cd3fa4c62b698686",
+      "bytes": {
+        "upstream": 66149,
+        "local": 66170
+      },
+      "commit": "143f843c49e75437484946e52c020236f8ccc131",
+      "subject": "015 偿还 modesty-humility：书目逗号、Aidōs 转写、引号方向与斜体",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:09Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "molyneux-problem",
+      "path": "en/molyneux-problem/index.html",
+      "upstream_sha256": "fca86a12704f01961be0424e8d1574353e1af2e17978c878debea1715e4d3d04",
+      "local_sha256": "f8603368d59d27130566307199769948785ae0179e3ace08cb15e392169d3916",
+      "bytes": {
+        "upstream": 49242,
+        "local": 49242
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:10Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "montesquieu",
+      "path": "en/montesquieu/index.html",
+      "upstream_sha256": "8fd26789d2b1f5463c69a611e24cbeea7dead57a768ad91dc60b45fe28509684",
+      "local_sha256": "b1feb3fd97a08a41b4f4a9e1eeff959e0da3b28ff828db330da7fbb70859307b",
+      "bytes": {
+        "upstream": 67779,
+        "local": 67783
+      },
+      "commit": "12c7ea4bb9b981f7fa9e43a80a902129f5c8e7b2",
+      "subject": "015 偿还 montesquieu：标题姓名体例、法文书名译出、照录区拼写与卷期",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:10Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "obligationes",
+      "path": "en/obligationes/index.html",
+      "upstream_sha256": "8662d1e902b2543beb8942afaa0c5f6901a2f9be1349b88002af2b25fad1a20f",
+      "local_sha256": "ec08889405905af3d78df0c47c1a6559cfccd0e5944d9ad042c94e59f82ee0af",
+      "bytes": {
+        "upstream": 71677,
+        "local": 71681
+      },
+      "commit": "02aed01e762b7c92aa696ca2be17e35241505cbc",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:11Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "organ-donation",
+      "path": "en/organ-donation/index.html",
+      "upstream_sha256": "9a11c8307c7a7253fd1900c397a6949ff0e566e90d1fca2f248b4f6e5e63fdda",
+      "local_sha256": "c29cade4482c9bfc7bc399da82e1e5fc970825b1c2ae5ea1e59e2d0b587baa82",
+      "bytes": {
+        "upstream": 102056,
+        "local": 102005
+      },
+      "commit": "5f094de0d880be2634f98277adda77285e7da180",
+      "subject": "015 偿还 organ-donation：作者名倒置、人名拼写、重复条目、卷号与刊名（en 同改重转）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:11Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "origin-descent",
+      "path": "en/origin-descent/index.html",
+      "upstream_sha256": "be6b7db99eb45aef834b9ffb312779bf1774cef7d691b784ff5b85e36b2238f8",
+      "local_sha256": "7968809a0d24174b2f41a66f1d3022225892e9e99ffaf3e60babc4d3637337b9",
+      "bytes": {
+        "upstream": 152062,
+        "local": 152064
+      },
+      "commit": "ce7e9e09abe156ed450d71085f4c0a5a06cdce42",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:12Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "redistribution",
+      "path": "en/redistribution/index.html",
+      "upstream_sha256": "26cabfd26b309d969dcb8370a5ecd4fba630a3f034f45c96f092b4a52e9f9af7",
+      "local_sha256": "0affe0d9241d2d69109a7fab26afc96c8fdc797246b16aec142a6dbdef60a791",
+      "bytes": {
+        "upstream": 71517,
+        "local": 71520
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:12Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "religious-experience",
+      "path": "en/religious-experience/index.html",
+      "upstream_sha256": "0ce3558fed85e12391f21991c87fa4ae6676de9575ec892ec5e4465f795692f3",
+      "local_sha256": "45b1902ff22e30eafd79b9000621332e4e365b66d79e530f7c406860cb4279ac",
+      "bytes": {
+        "upstream": 58103,
+        "local": 58103
+      },
+      "commit": "49e1f869cdce845b9d7179ee4c31c6ba61edab24",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:13Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "schlegel",
+      "path": "en/schlegel/index.html",
+      "upstream_sha256": "e1f70b3132d703d8adabfb6bc35a011e1b2b2c2436b7f686bf37208efe6653fb",
+      "local_sha256": "1e19eb368b18f330b69510b932835d7b877fb201a2415d20a6a2199673e8bf99",
+      "bytes": {
+        "upstream": 60641,
+        "local": 60647
+      },
+      "commit": "64feb5e535ab8587beed0884741c6739b76fe5db",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:13Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "scholz",
+      "path": "en/scholz/index.html",
+      "upstream_sha256": "61fbec3e10e3d43a2b62626da19ec209e63b692834ccdb5b8421be6fea113f9d",
+      "local_sha256": "a720b4c00659ccf196128afe8c038c121bec20bd8cf5f008eeaa13d5f1aa94a8",
+      "bytes": {
+        "upstream": 46042,
+        "local": 46021
+      },
+      "commit": "ee5029df780e8c9568d222e9383a7d19c4e66988",
+      "subject": "015 偿还 leibniz-modal／leibniz-logic-influence／scholz／bloch：源头勘误＋中文同步",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:14Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "sophismata",
+      "path": "en/sophismata/index.html",
+      "upstream_sha256": "ed295c5c0a1bdab4de55d2d00394be67abfb1ff4cd80bad8ee90b992481525ca",
+      "local_sha256": "9a8cc3a928a691b507f594c17a7ff2d688a1937122b961031bd8a028c1ba1706",
+      "bytes": {
+        "upstream": 56057,
+        "local": 56049
+      },
+      "commit": "a3722f4a2b81cfbc8782b119ab31d892236a8070",
+      "subject": "015 偿还 sophismata：源头勘误＋小标题与三条说明脚注译出",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:14Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "spacetime-convensimul",
+      "path": "en/spacetime-convensimul/index.html",
+      "upstream_sha256": "92221768570ce0fa3dac611c3ddd4927a97c3122d049dfe80dcaa2665f19cc04",
+      "local_sha256": "4623e05503d26fa69765dd105f59d55a6c1a75f1cce037e4840ffe18d9bdb454",
+      "bytes": {
+        "upstream": 40197,
+        "local": 40197
+      },
+      "commit": "721e7e7520ed7d13c7435caaf28b028541612553",
+      "subject": "015 偿还 schema／spacetime-convensimul：叠字、英文括注、拼写",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015/勘误期 en 同改（历史钉被重算污染，2026-11-15 依 ADR-0045 冻结语义回修钉并补登记）",
+      "registered_at": "2026-11-14T19:40:15Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "social-procedures",
+      "path": "en/social-procedures/index.html",
+      "upstream_sha256": "b0a2311b4426396323f371a258899eaee203bbd104e053befbd0c3fb15d815a7",
+      "local_sha256": "b10810ccb42ed225c6708c2ce4f2d6c9cf38fdbed4d4e61c5febafa7e707864d",
+      "bytes": {
+        "upstream": 67666,
+        "local": 67672
+      },
+      "commit": "2e8b94641",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "en 同改（819234eeb 六处排印/引号 + 2e8b94641 闭引号；ADR-0038 类①，en-errata.md §四）",
+      "registered_at": "2026-11-14T20:15:32Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bradley-moral",
+      "path": "en/bradley-moral/index.html",
+      "upstream_sha256": "de8109094ef2aa30a7fba6c1f0adb18c968cf707ade43b57dc573b5ab974e66e",
+      "local_sha256": "beef89919d5297e91a3f55d1c5c56ce9ad5eca3f31dcc50c43e85f4e8d94de36",
+      "bytes": {
+        "upstream": 101155,
+        "local": 101157
+      },
+      "commit": "3bc79848c",
+      "subject": "015 偿还 bradley-moral：编者注、书目分组与九处讹误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Goebbardt→Goebhardt、Cambridge::、Santayana 姓名、fFirst、括号不配对、ana/Volume11、缺句点（ADR-0038 ①）",
+      "registered_at": "2026-11-14T20:47:40Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "arabic-islamic-phil-math",
+      "path": "en/arabic-islamic-phil-math/index.html",
+      "upstream_sha256": "d60b8c3d7ccacf15b02e040c2197aa2d82c9b1fff068f575178fa45eb154c46a",
+      "local_sha256": "c08ed68a132b0826ef3a5a2417412315efcbda5b0fcc1ccaa831480d046a54fa",
+      "bytes": {
+        "upstream": 118874,
+        "local": 118880
+      },
+      "commit": "e549807ba812219670e43a1da122c205afc3213b",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "en 同改（他会勘误批 2026-11-15，ADR-0038 四类；提交见 git log）",
+      "registered_at": "2026-11-14T21:17:41Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "hutcheson",
+      "path": "en/hutcheson/index.html",
+      "upstream_sha256": "8ff3c4102abd9fcaf2de5a809d408c1798bb5f67edf251ce1b48ea9c156fe3f1",
+      "local_sha256": "c8752fb32b989de7d4d56928d83b4bb519b71e8e4cb82400c339a5d3462a9afb",
+      "bytes": {
+        "upstream": 98716,
+        "local": 98726
+      },
+      "commit": "3a16b7c10",
+      "subject": "015 偿还 hutcheson：卒年、taste 误译、引号体例与书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还 hutcheson：1725 逗号、”:, ×2、Interpretated、Kail 逗号、Co..、Clarke 引号空格、Schmitter 句点、writes 冒号、单引号改双引号并补收束、Smart 19743／1974→1973、death in 1755→卒年 1746（ADR-0038 ①②）",
+      "registered_at": "2026-11-14T21:38:59Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "ockham",
+      "path": "en/ockham/index.html",
+      "upstream_sha256": "c20cc0b201d3a584a2cf57a8a332b2c8026a5420f93ba557c1c1ee36657ad701",
+      "local_sha256": "91e684b02c7b43c7e89bd6936577ca388f954134dfc1468ce49a47a47875c6b0",
+      "bytes": {
+        "upstream": 126786,
+        "local": 126787
+      },
+      "commit": "659f6359c",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还 ockham：Opera Theologica 18→10 卷、Reportio、Epistola 条多余括号、De election(e)、Keele 逗号、Maurer 题名冒号、Spade Ockhams’（ADR-0038 ①②）",
+      "registered_at": "2026-11-14T22:17:41Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "kant-hume-morality",
+      "path": "en/kant-hume-morality/index.html",
+      "upstream_sha256": "aa72c027142cd70c946543308a24cd55e5b6cec59bf69d94d6149cf754d4ae80",
+      "local_sha256": "3ff66b6bf9f2bf50b03acd8c074eac69e735f408447e51c7778addf1c496b4e6",
+      "bytes": {
+        "upstream": 135803,
+        "local": 135794
+      },
+      "commit": "d168241de",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：doi 0.1093、Bricke 题名窜名、Benthem、Föster→Förster、radcliffe 斜体跨引号、robinson 年份重出与 Surprenant、H 段括注（ADR-0038 ①）",
+      "registered_at": "2026-11-14T22:30:27Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "kant-reason",
+      "path": "en/kant-reason/index.html",
+      "upstream_sha256": "7acafcd15a4a24f271c0cbbb2fcb8b4650dea2eb8d1f36b2534bc642658b9105",
+      "local_sha256": "3c4cb35b7ba30d818f6a2694f49286f8a47f116176e2fbbcaa7514addad5967c",
+      "bytes": {
+        "upstream": 125839,
+        "local": 125830
+      },
+      "commit": "17e83d126",
+      "subject": "015 偿还 kant-reason：键名、题名斜体、体例与问号占位（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：møller 斜体提前收束、rescher 题名拆斜体（ADR-0038 ①）",
+      "registered_at": "2026-11-14T22:59:03Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "kant-reason",
+      "path": "en/kant-reason/notes.html",
+      "upstream_sha256": "94e45360f8385de210b402fb486780ecc311a3a0ba09416e803ca6e7a555ab25",
+      "local_sha256": "80066e3169661c9ff280562cfe38f7be394e5cd785fbfcd365d7c242d6a8aff2",
+      "bytes": {
+        "upstream": 30739,
+        "local": 30735
+      },
+      "commit": "17e83d126",
+      "subject": "015 偿还 kant-reason：键名、题名斜体、体例与问号占位（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：注 35 作者遗留 (?) 占位（ADR-0038 ①）",
+      "registered_at": "2026-11-14T22:59:04Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "kant-social-political",
+      "path": "en/kant-social-political/index.html",
+      "upstream_sha256": "c7f154eedad8910c0d9afe887ca69a728921e4a3901543337a1d7b9fcecd7215",
+      "local_sha256": "de6677b516448cecc4c62c9c2f44a4d35a97fac5a5345488e903a73341f42a6e",
+      "bytes": {
+        "upstream": 109301,
+        "local": 109309
+      },
+      "commit": "1b433498e",
+      "subject": "015 偿还 kant-social-political：引称挂键、括号句号与书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：O’Neill/Waldron 逗号、Yovel 姓名重、Stone 双冒号脱 the、Willaschek-1997 期刊斜体、Fleischacker 句点、Korsgaard/Wilson In→in、Doyle 页码 and（ADR-0038 ①）",
+      "registered_at": "2026-11-14T23:18:56Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "knowledge-analysis",
+      "path": "en/knowledge-analysis/index.html",
+      "upstream_sha256": "0157e33c1698bec237e8b6a6897fb266ae8efa6d5f09a75b07fb4fa7745cec65",
+      "local_sha256": "a3d5af35220ce14424993026b700349e1fde986e68152870eb4a5506f37967ee",
+      "bytes": {
+        "upstream": 125107,
+        "local": 125141
+      },
+      "commit": "edac1133e",
+      "subject": "！",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Antognazza 年份重、Hirvelä 冒号空格与 doi、Cohen 逗号、Ichikawa 引号未闭与 2017-a、Gibbons/2024 出版地、Pappas 年份、Worsnip 连接号（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T00:10:37Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "knowledge-value",
+      "path": "en/knowledge-value/index.html",
+      "upstream_sha256": "cf4572a059a39f6c248fdbbd9ba536fae3bf1e1acccfba4bf25f52e93f12f172",
+      "local_sha256": "e846cbcc23d2c6f61b880051efd8b20b1c3611814158a7de7f304436c359eb02",
+      "bytes": {
+        "upstream": 141047,
+        "local": 140986
+      },
+      "commit": "bd54cad9c",
+      "subject": "015 偿还 knowledge-value：英文残留、73 处挂键、结构小节与书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Carter 引号空格与逗号、Jarczewski 期刊斜体、Goldman 标点、DeRose 空格、Pritchard 连字符与句点、Turri 句点与 URL（ADR-0038 ①）",
+      "registered_at": "2026-11-15T00:35:55Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "aristotle-causality",
+      "path": "en/aristotle-causality/index.html",
+      "upstream_sha256": "04b7a191a38c6d25582a9caaa8eb3daf9b536160f142147b8dfd8cdf7d6c569a",
+      "local_sha256": "31eb9480ef9bbc52f0b8bcc42f5857222d9f1e5e003731a347aea8f66f2698b8",
+      "bytes": {
+        "upstream": 71363,
+        "local": 71385
+      },
+      "commit": "5a56f7dcc",
+      "subject": "015 偿还 aristotle-causality：英文括注、术语表去重与书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：PRactice/Cambrdige/Phyiscs/Houskeeper、Bradie 姓名年份、4th Symposium、101: 791、Aristotle’s Biology×2、逗号空格×3、引号空格×2、Stein 2021 句点、Judson 双标点、Furley ’s（ADR-0038 ①）",
+      "registered_at": "2026-11-15T00:49:27Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "binarium",
+      "path": "en/binarium/index.html",
+      "upstream_sha256": "c0494a7ba7c25f8e00253afee0db1d802dea16a49eb2cb4c64605b807506505d",
+      "local_sha256": "a62760302505993cd7fe68dc282859cf01d7e964ef7c56780442b459b37d6476",
+      "bytes": {
+        "upstream": 41362,
+        "local": 41361
+      },
+      "commit": "b2f15dbf4",
+      "subject": "015 偿还 binarium：proporitionem、Institut supérieur 与条末逗号（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Institut supérieure→supérieur（ADR-0038 ①）",
+      "registered_at": "2026-11-15T01:16:55Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "binarium",
+      "path": "en/binarium/notes.html",
+      "upstream_sha256": "8592f548b5b72eff6e9bcc113ffa5f6911c101eaf988bbb59197215f92b27f50",
+      "local_sha256": "2abe9d9612fa7882f9b4927af1945475fca4a1de46d2aa3d7af7207bd9c1fb41",
+      "bytes": {
+        "upstream": 22844,
+        "local": 22843
+      },
+      "commit": "b2f15dbf4",
+      "subject": "015 偿还 binarium：proporitionem、Institut supérieur 与条末逗号（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Baur 拉丁文 proporitionem→proportionem（ADR-0038 ①）",
+      "registered_at": "2026-11-15T01:16:56Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "timon-phlius",
+      "path": "en/timon-phlius/index.html",
+      "upstream_sha256": "9556873b5b6d3b753f1b30762d10fea8a718f2b5744db903b40536f276158bb4",
+      "local_sha256": "c9e90ef68d77c3f6ed8ec2264c9a53a0c13ed9417a34a755945254c551f2894f",
+      "bytes": {
+        "upstream": 47682,
+        "local": 47682
+      },
+      "commit": "8817b564b",
+      "subject": "015 偿还 timon-phlius：结构小节、英文说明与拼写（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Declava→Decleva（ADR-0038 ①）",
+      "registered_at": "2026-11-15T01:23:27Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "truth-coherence",
+      "path": "en/truth-coherence/index.html",
+      "upstream_sha256": "3a485692aab7043aafd04074032f3f76fcf8b36e704dfb4cac50a36dbcd764cd",
+      "local_sha256": "4c7dfb058db98bdf9d5ac935ffe2eb93dae93c0a52145f5dc3cf251bcf085173",
+      "bytes": {
+        "upstream": 47439,
+        "local": 47439
+      },
+      "commit": "HEAD",
+      "subject": "015 偿还 truth-coherence：Candlish 年份与加工行（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Candlish 2006→2021（ADR-0038 ②）",
+      "registered_at": "2026-11-15T01:26:58Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bergson",
+      "path": "en/bergson/index.html",
+      "upstream_sha256": "bd58aa97987ed673e1b6ab0d0fb444e3d9d25dcb2f3e0df8eee15265a218af5c",
+      "local_sha256": "0adcfdca7581fc21f36814e31077b28ba5c54725d3eb90d960227964e6f25db4",
+      "bytes": {
+        "upstream": 96734,
+        "local": 96738
+      },
+      "commit": "HEAD",
+      "subject": "015 偿还 bergson：双挂键、Soulez et Worms 与法文重音（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Soulez & → et、septième édition（ADR-0038 ②①）",
+      "registered_at": "2026-11-15T01:52:35Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "olympiodorus",
+      "path": "en/olympiodorus/index.html",
+      "upstream_sha256": "779fd79c2c7e83e6eaae55d1a94ed1bf4427f3e1e0410e8f803ead5de211f680",
+      "local_sha256": "02082733f74def6758b059c225c6052e11f330f1e0cd7737a55f56a4015d92da",
+      "bytes": {
+        "upstream": 49856,
+        "local": 49857
+      },
+      "commit": "HEAD",
+      "subject": "015 偿还 olympiodorus：Opsomer 年份、拼写与译名统一（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Opsomer 2011→2010、Olymiodorus、Twi New→Two New（ADR-0038 ②①）",
+      "registered_at": "2026-11-15T02:01:45Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "peirce-benjamin",
+      "path": "en/peirce-benjamin/index.html",
+      "upstream_sha256": "1037ec7d3518e01cef78495524c7c22360ef7e08efc293881f5d0a9a5c33a900",
+      "local_sha256": "48a641853461cec18cb9a49a1647b496828d6e0f6ce64f47ed0b0d6a14e98fcb",
+      "bytes": {
+        "upstream": 28705,
+        "local": 28726
+      },
+      "commit": "HEAD",
+      "subject": "015 偿还 peirce-benjamin：三子脱姓补 Peirce（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Benjamin Peirce 三子补姓氏 Peirce（ADR-0038 ②）",
+      "registered_at": "2026-11-15T02:04:16Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "scholem",
+      "path": "en/scholem/index.html",
+      "upstream_sha256": "09918371bd58aaed65d8e2da76c2f37ca205e1ec913ccde5100f11e2b657a850",
+      "local_sha256": "b05846f878bc9be44a8694087303db5dd97072f58141993e7489cd2497670fc3",
+      "bytes": {
+        "upstream": 67625,
+        "local": 67633
+      },
+      "commit": "dd498d7ac",
+      "subject": "015 偿还 scholem：§6 二十余处挂键、Wohlfarth 与 ms 年份、Stanford 书名（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Wohlfarth 姓氏、ms 出版年、zadoff 标点（ADR-0038 ①）",
+      "registered_at": "2026-11-15T02:30:47Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "environmental-aesthetics",
+      "path": "en/environmental-aesthetics/index.html",
+      "upstream_sha256": "cf76e1762767929905cfd650fbe9ca539b635e7719d062a127243d302be8257e",
+      "local_sha256": "b266d76f484b22517a638ba6e8490388240bfb40d76b4cc5d0a4fc6b570dc8e1",
+      "bytes": {
+        "upstream": 173890,
+        "local": 173865
+      },
+      "commit": "9b53c08ea",
+      "subject": "015 偿还 environmental-aesthetics：英文夹注改序、13 组挂键、书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目拼写标点、Hill/Hanich 年份（ADR-0038 ①②④）",
+      "registered_at": "2026-11-15T02:42:15Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bayes-theorem",
+      "path": "en/bayes-theorem/index.html",
+      "upstream_sha256": "97f4b4e84ee2e7e1ecaa5b53acc0cb11c1c3b848a11bc79a8f49bb8a29724328",
+      "local_sha256": "a5aa863cf50da66f706c66ee51a881118ee9ee311dd59bef133443a25e7a5d44",
+      "bytes": {
+        "upstream": 93510,
+        "local": 93505
+      },
+      "commit": "e8085c764",
+      "subject": "015 偿还 bayes-theorem：Birnbaum／Spohn／Mortimer 正名、注文挂键、书目引号体例（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Birnbaum/Spohn/Mortimer 正名与拼写（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T02:50:53Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "bayes-theorem",
+      "path": "en/bayes-theorem/notes.html",
+      "upstream_sha256": "7ead0ed112a9ef238a198658086429ab8f3bc0172f5b12359a5accc8675e45e2",
+      "local_sha256": "4ca138389686c2809fa5e262ed1b54dea8dbc2ba86002381e77cc73fffcb274f",
+      "bytes": {
+        "upstream": 22501,
+        "local": 22504
+      },
+      "commit": "e8085c764",
+      "subject": "015 偿还 bayes-theorem：Birnbaum／Spohn／Mortimer 正名、注文挂键、书目引号体例（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：Birnbaum/Spohn/Mortimer 正名与拼写（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T02:50:54Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "imprecise-probabilities",
+      "path": "en/imprecise-probabilities/index.html",
+      "upstream_sha256": "ae9016a1bdc7ec3ef2a2023a75a7e3ceaba3b7c2f08e0c0deab1638eb3cc0767",
+      "local_sha256": "6e5d92b343a3424e43aa8056e77989d7bcd56a2257e30b5f475f4d742cb30808",
+      "bytes": {
+        "upstream": 144320,
+        "local": 144270
+      },
+      "commit": "ab6e12d42",
+      "subject": "015 偿还 imprecise-probabilities：缺字与 LaTeX 残件、29 处术语夹注改序、书目卷期拼写（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目卷期页冒号、拼写、出版地体例（ADR-0038 ①）",
+      "registered_at": "2026-11-15T03:04:05Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "buridan",
+      "path": "en/buridan/index.html",
+      "upstream_sha256": "cb367d65a64cb0f0bf75b4960c5f7595d39a4b93c369f534575f03e35bc40eb6",
+      "local_sha256": "aaf60e1d2fec718edacf419f6d84cc9e6ea5eda4e7a0138f0fc9726dda80fdb9",
+      "bytes": {
+        "upstream": 115224,
+        "local": 114916
+      },
+      "commit": "2976abdfe",
+      "subject": "015 偿还 buridan：脚注区四十余处挂键、书目四分节归位与勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目拼写、编者结构、出版者、重复条目（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T03:21:34Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "xenocrates",
+      "path": "en/xenocrates/index.html",
+      "upstream_sha256": "55c476502fa10412f85b5fb498ff93c61006477f6626b38b139cb970f567cc87",
+      "local_sha256": "a6e97652dbc7ee8787f872e81dc9d52afb3b921db59f46b3ed5f1864eff17e85",
+      "bytes": {
+        "upstream": 61932,
+        "local": 61537
+      },
+      "commit": "19d4f05265dab5b6f8c3f8e0786ef4bfb76e888a",
+      "subject": "en 勘误：xenocrates 正文 Fleisher→Fleischer（②类）；此前两轮：Calchi 2020→2023（②类）、研究文献节重复著录删一（③类）；015 轮书目斜体拼写标点（①②）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "累计四轮：015 偿还书目斜体拼写标点（①②）；回炉删研究文献节整条重复著录（③类）；回炉补正文 Calchi 2020→2023（②类）；回炉补正文 Fleisher→Fleischer（②类）",
+      "registered_at": "2026-11-15T03:36:26Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "holkot",
+      "path": "en/holkot/index.html",
+      "upstream_sha256": "432c1ab9b451c25e2b426299aba5dd5a46d5de7defdb3798a3cbfa075453a04d",
+      "local_sha256": "535d78f3c1d97602ddbd6a62618aafb845c774f2319e1f185ec11a3379751582",
+      "bytes": {
+        "upstream": 69878,
+        "local": 69874
+      },
+      "commit": "b86224b6e",
+      "subject": "015 偿还 holkot：13 处双挂键去重、书目三分节归位与勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：缩写统一、书目拼写与年份（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T03:51:40Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "representation-medieval",
+      "path": "en/representation-medieval/index.html",
+      "upstream_sha256": "f3e58eecbbb9c84379fa90a00746bfe67a5e71bf0e5213a1f263b59c8c117219",
+      "local_sha256": "04bcee56b49eaa73cd9e526f15d9c4f80b76cbde2967d28aa9c0eefc901fc11f",
+      "bytes": {
+        "upstream": 46293,
+        "local": 46321
+      },
+      "commit": "a91e0e09a",
+      "subject": "015 偿还 representation-medieval：五六节互换归位、奥利维定名、书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目页码、变音符、出版者与标点（ADR-0038 ①）",
+      "registered_at": "2026-11-15T03:59:30Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "necessary-sufficient",
+      "path": "en/necessary-sufficient/index.html",
+      "upstream_sha256": "31d2896a034b08d7cc4be397b3e728d8d54a55b150bb902d4dc8684dea4d9356",
+      "local_sha256": "35b35179ac4e815a7a92df30d02c58724e80532bcb2a8948018525aaffd7ff39",
+      "bytes": {
+        "upstream": 62587,
+        "local": 62588
+      },
+      "commit": "6b76da032",
+      "subject": "015 偿还 necessary-sufficient：13 处列表改显式编号、年份勘正与挂键、书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：年份矛盾、书目标点体例（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T04:07:13Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "cordemoy",
+      "path": "en/cordemoy/index.html",
+      "upstream_sha256": "628995ab0a150cf0c69ff3a235df1968c72b7d72ca5b2604d984e06ab7747960",
+      "local_sha256": "eac04fbeea729228ec6e4a2daac9141d676b0d1f70db9b99ea5f2d859514675a",
+      "bytes": {
+        "upstream": 47951,
+        "local": 47952
+      },
+      "commit": "a5dd23b4a",
+      "subject": "015 偿还 cordemoy：法文重音、引号体例、三处挂键与书目勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：法文重音、拼写与书目标点（ADR-0038 ①）",
+      "registered_at": "2026-11-15T04:17:03Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "simon-faversham",
+      "path": "en/simon-faversham/index.html",
+      "upstream_sha256": "25bdd783b68a30347d639c4437b6a44a7d24ff95e6c7f47a1cecae873a35d846",
+      "local_sha256": "87d4dc7ee0040a4be04fc7714162d878656c879654dbb0c3f1e2bcbe65f3cb55",
+      "bytes": {
+        "upstream": 67638,
+        "local": 67601
+      },
+      "commit": "24b50faa7",
+      "subject": "015 偿还 simon-faversham：尾注九处挂键、布里托定名、书目二分节与勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目拼写、斜体与体例（ADR-0038 ①）",
+      "registered_at": "2026-11-15T04:26:18Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "paradox-suspense",
+      "path": "en/paradox-suspense/index.html",
+      "upstream_sha256": "b15b17c1178c82bccdc2e72f8c084dd8f671558582748f11022c9b978a355f68",
+      "local_sha256": "bc10906e0ff402c6b860c3284ea5bd1b3e2ab66e487d5e7eb05138b74e2bd8d3",
+      "bytes": {
+        "upstream": 45030,
+        "local": 45032
+      },
+      "commit": "60c0c369d",
+      "subject": "015 偿还 paradox-suspense：两处挂键、影片年月史实勘正、书目标点（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：影片年份史实勘正与书目标点（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T04:33:35Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "gersonides",
+      "path": "en/gersonides/index.html",
+      "upstream_sha256": "8bf6d3593b31fb372cf47923bf5205aa87978f686bab1f92f2eafcfee9d472a3",
+      "local_sha256": "73d66feb97aea73f89fba90aec7fee92b45a108b84b9c0ae009a9ffc5e1f0fcb",
+      "bytes": {
+        "upstream": 69423,
+        "local": 69451
+      },
+      "commit": "bb65a5ac1",
+      "subject": "015 偿还 gersonides：英文残留与六处挂键、书目三分节归位与勘误（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目拼写重音体例、North 年份（ADR-0038 ①②）",
+      "registered_at": "2026-11-15T04:45:20Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "logic-fuzzy",
+      "path": "en/logic-fuzzy/index.html",
+      "upstream_sha256": "dda00ba425fc31648f9553e88d53845383c496edd740d9e38f39952213c041c7",
+      "local_sha256": "da4040bed3fcd6e0cfab2d9fcb84a27334781573fee651e968f96b5e34f624a8",
+      "bytes": {
+        "upstream": 83177,
+        "local": 83226
+      },
+      "commit": "e307d1321",
+      "subject": "015 偿还 logic-fuzzy：23 组引称挂键、书目勘误与节首残句（en 同改）",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "015 偿还：书目编者拼写、体例与期刊名（ADR-0038 ①）",
+      "registered_at": "2026-11-15T04:57:15Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "zombies",
+      "path": "en/zombies/index.html",
+      "upstream_sha256": "b7bc58d6397fd971e6c9350931cdc6d36327005a1f5d91340e91aaef051e7ac8",
+      "local_sha256": "9b428e3c538095765fa0fd4a3f797d43138d25a0b043011747f61e6d4f3b70ec",
+      "bytes": {
+        "upstream": 79870,
+        "local": 79868
+      },
+      "commit": "383ac7e665cd8ec684c2b3ca6510acbf6d9a7f2a",
+      "subject": "en 勘误：zombies 正文 compare Latham 2000, 72f.）后孤立右括号剥除（段内括号 5 开 6 闭，编辑残迹，ADR-0038 ①类已核实）；en-errata 第五节登记；yuanwen 定点重转差量恰为一处、基线哈希随转重算",
+      "base_commit": "4ff526e9152ccf67bcdfa4d54463c461148bc27a",
+      "reason": "ADR-0038 ①类已核实：正文句末孤立右括号（compare Latham 2000, 72f.)，段内括号 5 开 6 闭，编辑残迹）剥除；en-errata 第五节；yuanwen 定点重转 OTHER=0",
+      "registered_at": "2026-11-15T12:53:49Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "xenophanes",
+      "path": "en/xenophanes/index.html",
+      "upstream_sha256": "52eb46c10200b6310729e25d54a2a27b237f54e8a9548eaa53e3075edb902402",
+      "local_sha256": "1d7ac0b5aacbe7a759d1a5edd87c1d8a1dbbcd4da4aaf058c3f7769f548fb6c2",
+      "bytes": {
+        "upstream": 56600,
+        "local": 56595
+      },
+      "commit": "eae858d2bbe832de1e2622898b715c618049c0dc",
+      "subject": "en 勘误：xenophanes 正文 B16 引文双写 are 衍字剥除＋B14 clothers→clothes（句法同构与非词拼写，ADR-0038 ①类已核实，drift_scan unchanged 证明上游原文如此）；en-errata 第六节登记；yuanwen 定点重转差量恰为两处、基线哈希随转重算",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "ADR-0038 ①类已核实：B16 引文双写 are 衍字（句法只需一个 are，Ethiopians 分句同构）＋B14 clothers 拼写（非英语词，通行译文 clothes）；回炉 s0 补课发现，en-errata 第六节；yuanwen 定点重转 OTHER=0",
+      "registered_at": "2026-11-15T13:22:08Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "zhu-xi",
+      "path": "en/zhu-xi/index.html",
+      "upstream_sha256": "8c729abccaa3a2b2cbcee7ca63e4b3389b2e9a54c43e42feac29463db453f374",
+      "local_sha256": "fb797fddf05b96f043110d83485f2a14f68143a6e9c618829dba26dc7dfa96d7",
+      "bytes": {
+        "upstream": 140052,
+        "local": 140048
+      },
+      "commit": "2f8c540a02085bf1bfee4c1331a50f16ca32c2cf",
+      "subject": "en 勘误：zhu-xi 正文 the Mean of the the nature 重复冠词剥一（句式平行结构非法双 the，ADR-0038 ①类已核实）；en-errata 第六节登记；yuanwen 定点重转差量恰一处",
+      "base_commit": "4ff526e9152ccf67bcdfa4d54463c461148bc27a",
+      "reason": "ADR-0038 ①类已核实：正文重复冠词（of the the nature），句式平行结构非法双 the 剥一；en-errata 第六节",
+      "registered_at": "2026-11-15T15:09:59Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    },
+    {
+      "slug": "yorck",
+      "path": "en/yorck/index.html",
+      "upstream_sha256": "1f8447761e01ce2676e006c51009b7096b4a3a51cd5ab28fee17599a7b2d27e5",
+      "local_sha256": "a520bd79e5e91708e33305fe1da6e21014ea197a1f8cc3e82f50466d68a99244",
+      "bytes": {
+        "upstream": 76743,
+        "local": 76744
+      },
+      "commit": "377f0530346e9e6a09c8430c848d3c2eb7fe6613",
+      "subject": "en 勘误：yorck 书目 pp.23–69 缺空格补一（同页 15 处 pp. N 惯例对照，ADR-0038 ①类已核实）；en-errata 第六节登记；yuanwen 定点重转差量恰为一处、基线哈希随转重算；zh 照录侧同步",
+      "base_commit": "d0294236f92adbea0ed40372f5f4e0b7ede6ac1b",
+      "reason": "ADR-0038 ①类已核实：书目 pp. 后缺半角空格（同页 15 处 pp. N 惯例对照）；回炉 s0 补课发现，en-errata 第六节；yuanwen 定点重转差量恰为一处，zh 照录侧同步",
+      "registered_at": "2026-11-15T17:13:36Z",
+      "unregistered_at": "2026-11-16T07:24:23Z",
+      "unregister_reason": "ADR-0062 en/ 绝对冻结：恢复原始钉字节，文字缺陷改由全局勘误表（§九回退补录）＋中文译注承载；格式层改入 baseline/en-patches.json 补丁池"
+    }
+  ]
+}

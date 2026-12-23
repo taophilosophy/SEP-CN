@@ -1,0 +1,791 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "batch": "b2",
+  "slice": "sq3",
+  "date": "2026-12-10",
+  "owner": "sq3",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 74,
+  "slugs": {
+    "church": {
+      "new_terms": [
+        {
+          "key": "intuitively computable",
+          "translation": "直观可计算",
+          "definition": "凭直觉即可按部就班求得函数值、尚未诉诸形式刻画的性质。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：computable function；关联：algorithm",
+          "anchor": "church",
+          "basis": "学界通行（可计算性理论；intuitively computable 与形式刻画对举）；首见 church；未标审定"
+        },
+        {
+          "key": "formalized language",
+          "translation": "形式化语言",
+          "definition": "符号表与构成规则均经明确规定、可机械检验的语言。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：formalization；关联：first-order logic",
+          "anchor": "church",
+          "basis": "学界通行（数理逻辑）；首见 church；指符号与构成规则均经明确规定的语言；未标审定"
+        },
+        {
+          "key": "complex expressions",
+          "translation": "复合表达式",
+          "definition": "由更简单的语言单位依句法规则组合而成、尚可再作语法分析的单位。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：expression；关联：compositionality",
+          "anchor": "church",
+          "basis": "学界通行（语言哲学）；首见 church；本篇指由更简单单位按句法组合者；未标审定"
+        }
+      ]
+    },
+    "counterfactuals": {
+      "new_terms": [
+        {
+          "key": "strict conditional",
+          "translation": "严格条件句",
+          "definition": "后件须在前件为真的所有可能世界中成立的条件句，与变严格解读对举。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：conditional；关联：modal logic",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（条件句逻辑）；首见 counterfactuals；与变严格（variably strict）解读对举"
+        },
+        {
+          "key": "closest worlds",
+          "translation": "最接近世界",
+          "definition": "相似度排序中与前件所设情形最为相似、据以检验后件的可能情形。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：possible world；关联：modal logic",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（Lewis 1973 相似度语义 closest worlds）；首见 counterfactuals"
+        },
+        {
+          "key": "counterfactual thinking",
+          "translation": "反事实思维",
+          "definition": "设想与事实相反的情形并据以推断结果与责任的认知活动。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：counterfactual conditional；关联：Imagination",
+          "anchor": "counterfactuals",
+          "basis": "学界通行（认知科学；counterfactual thinking 与 counterfactual reasoning 并用）；首见 counterfactuals"
+        }
+      ]
+    },
+    "collective-responsibility": {
+      "new_terms": [
+        {
+          "key": "group intentions",
+          "translation": "群体意向",
+          "definition": "由若干个体共同持有、不可还原为各人意向简单相加的意向状态。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：collective intentionality",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行（行动哲学；与库内 collective intentionality 同域分列）；首见 collective-responsibility"
+        },
+        {
+          "key": "collective obligations",
+          "translation": "集体义务",
+          "definition": "归属于群体而非其任一成员、须通过共同行动履行的义务。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：obligation；关联：collective responsibility",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行（规范伦理学；collective obligations 与 collective responsibility 并论）；首见 collective-responsibility"
+        },
+        {
+          "key": "backward looking",
+          "translation": "回溯性",
+          "definition": "着眼于群体或个体过往行为、据以追究责任的考察方向。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：responsibility；关联：moral responsibility",
+          "anchor": "collective-responsibility",
+          "basis": "学界通行（责任理论；backward-looking 与 forward-looking 对举，本篇反复使用）；首见 collective-responsibility；构词直译"
+        }
+      ]
+    },
+    "causation-metaphysics": {
+      "new_terms": [
+        {
+          "key": "token variables",
+          "translation": "个例变量",
+          "definition": "取值对应具体事件发生与否、用以刻画单称因果的变量。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：token；关联：Causation",
+          "anchor": "causation-metaphysics",
+          "basis": "学界通行（因果模型文献；token／type 二分通作“个例／类型”）；首见 causation-metaphysics；构词直译"
+        },
+        {
+          "key": "neuron diagrams",
+          "translation": "神经元图",
+          "definition": "以节点表示事件、以连线表示促进或抑制关系的示意图。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation；关联：mechanism",
+          "anchor": "causation-metaphysics.figdesc",
+          "basis": "原文自释（en/c/causation-metaphysics.figdesc.md 节点连线示意）；首见 causation-metaphysics.figdesc；构词直译"
+        }
+      ]
+    },
+    "consciousness-neuroscience": {
+      "new_terms": [
+        {
+          "key": "binocular rivalry",
+          "translation": "双眼竞争",
+          "definition": "两眼分别接受不同图像时，知觉在两套内容之间交替更迭的现象。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：consciousness；关联：perception",
+          "anchor": "consciousness-neuroscience",
+          "basis": "学界通行（视觉科学）；首见 consciousness-neuroscience"
+        },
+        {
+          "key": "global neuronal workspace",
+          "translation": "全局神经元工作空间",
+          "definition": "主张意识内容取决于信息能否进入全脑广播式网络的理论模型。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：consciousness；关联：attention",
+          "anchor": "consciousness-neuroscience",
+          "basis": "学界通行（意识科学；global neuronal workspace 为 Baars／Dehaene 模型名）；首见 consciousness-neuroscience"
+        },
+        {
+          "key": "recurrent processing",
+          "translation": "递归加工",
+          "definition": "感觉信息经皮层反馈回路反复处理、被视为意识前提之一的过程。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：consciousness；关联：awareness",
+          "anchor": "consciousness-neuroscience",
+          "basis": "学界通行（意识科学；recurrent processing 与 feedforward 对举）；首见 consciousness-neuroscience"
+        }
+      ]
+    },
+    "corruption": {
+      "new_terms": [
+        {
+          "key": "institutional corruption",
+          "translation": "制度性腐败",
+          "definition": "借制度赋予的角色或程序谋取私利、并侵蚀制度本身目的的行为。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "上位：institution；关联：integrity",
+          "anchor": "corruption",
+          "basis": "学界通行（应用伦理学；中译本《什么可以打败美国》作“机构腐败”，学界另通行“制度性腐败”）；首见 corruption"
+        },
+        {
+          "key": "dependence corruption",
+          "translation": "依赖性腐败",
+          "definition": "因资助者与决策者形成持续依赖、致制度产出被系统性扭曲的结构性腐败。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：institution；关联：trust",
+          "anchor": "corruption",
+          "basis": "B_check：莱西格（Lessig 2011）用语；中译本《什么可以打败美国》（余丽娜译，文汇出版社 2018）作“依赖性腐败”，WebSearch 核证 2026-12-10；多译法择一（亦作“依赖型腐败”）"
+        },
+        {
+          "key": "political corruption",
+          "translation": "政治腐败",
+          "definition": "政治领域中受托掌权者滥用职权以谋私利或回报支持者的行为。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：legitimacy；关联：authority",
+          "anchor": "corruption",
+          "basis": "学界通行（政治伦理；political corruption）；首见 corruption"
+        }
+      ]
+    },
+    "ceteris-paribus": {
+      "new_terms": [
+        {
+          "key": "exclusive cp-law",
+          "translation": "排他性 CP 定律",
+          "definition": "仅在排除特定干扰因素后、才断言前件与后件相联系的定律。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "上位：ceteris paribus",
+          "anchor": "ceteris-paribus",
+          "basis": "学界通行（科学哲学；Schurz 2002 分 comparative 与 exclusive 两类）；首见 ceteris-paribus；cp-law 保留 CP 缩写"
+        }
+      ]
+    },
+    "causation-counterfactual": {
+      "new_terms": [
+        {
+          "key": "counterfactual dependence",
+          "translation": "反事实依赖",
+          "definition": "若前者不发生则后者亦不会发生的模态关系，为反事实因果理论的核心。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：counterfactual conditional；关联：Causation",
+          "anchor": "causation-counterfactual",
+          "basis": "学界通行（因果理论；counterfactual dependence）；首见 causation-counterfactual"
+        },
+        {
+          "key": "structural equations framework",
+          "translation": "结构方程框架",
+          "definition": "以变量与方程刻画反事实依赖、并据以定义因果的建模方式。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation；关联：determinism",
+          "anchor": "causation-counterfactual",
+          "basis": "学界通行（因果模型；structural equations framework，Pearl／Hitchcock）；首见 causation-counterfactual"
+        },
+        {
+          "key": "chancy causation",
+          "translation": "概率因果",
+          "definition": "原因仅提高而非确保结果出现的那一类因果关系。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：Causation；关联：determinism",
+          "anchor": "causation-counterfactual",
+          "basis": "学界通行（概率因果研究；chancy causation 与确定性因果对举）；首见 causation-counterfactual"
+        }
+      ]
+    },
+    "coercion": {
+      "new_terms": [
+        {
+          "key": "state coercion",
+          "translation": "国家强制",
+          "definition": "国家以法律或武力为后盾迫使臣民服从的行为。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：coercion；关联：authority",
+          "anchor": "coercion",
+          "basis": "学界通行（政治哲学；state coercion）；首见 coercion"
+        },
+        {
+          "key": "coercive threats",
+          "translation": "强制性威胁",
+          "definition": "以若不服则施加损害为条件、足以取消对方选择空间的威胁。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：coercion；关联：autonomy",
+          "anchor": "coercion",
+          "basis": "学界通行（强制理论；coercive threats 与 coercive offers 对举）；首见 coercion"
+        },
+        {
+          "key": "coercive power",
+          "translation": "强制力",
+          "definition": "一方据以取消另一方选择、迫其就范的能力。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：coercion；关联：autonomy",
+          "anchor": "coercion",
+          "basis": "学界通行（强制理论；coercive power）；首见 coercion；构词直译"
+        }
+      ]
+    },
+    "closure-epistemic": {
+      "new_terms": [
+        {
+          "key": "transmission failure",
+          "translation": "传递失败",
+          "definition": "前提所具的认知地位未能随推论传至结论、致闭合推理失效的情形。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "关联：epistemic justification；关联：skepticism",
+          "anchor": "closure-epistemic",
+          "basis": "学界通行（认识论；transmission failure 与闭合之争相连，Wright 起）；首见 closure-epistemic"
+        },
+        {
+          "key": "skeptical hypotheses",
+          "translation": "怀疑论假设",
+          "definition": "与常识信念不相容、若成立则日常知识尽归落空的假设情境。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "关联：skepticism；关联：epistemic justification",
+          "anchor": "closure-epistemic",
+          "basis": "学界通行（认识论；分 wholesale 与 piecemeal 两类）；首见 closure-epistemic"
+        },
+        {
+          "key": "knowledge closure",
+          "translation": "知识闭合",
+          "definition": "已知一命题并知该命题蕴含另一命题，即可知后者的原则。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "关联：skepticism；关联：epistemic justification",
+          "anchor": "closure-epistemic",
+          "basis": "学界通行（认识论；knowledge closure／closure principle）；首见 closure-epistemic"
+        }
+      ]
+    },
+    "compositionality": {
+      "new_terms": [
+        {
+          "key": "complex expression",
+          "translation": "复合表达式",
+          "definition": "由词汇单位依句法规则组合、其意义由各部分意义决定的结构。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "上位：expression；关联：compositionality",
+          "anchor": "compositionality",
+          "basis": "学界通行（语言哲学；complex expression 与 basic expression 对举）；首见 compositionality"
+        },
+        {
+          "key": "reverse compositionality",
+          "translation": "反向组合性",
+          "definition": "复合单位的整体意义完全决定其各部分意义的原则。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：compositionality；关联：Semantics",
+          "anchor": "compositionality",
+          "basis": "学界通行（语言哲学；reverse compositionality，Szabó 2000 起通行）；首见 compositionality"
+        },
+        {
+          "key": "direct compositionality",
+          "translation": "直接组合性",
+          "definition": "句法与语义规则逐层对应、无需移位或隐层句法结构的分析纲领。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：compositionality；关联：grammar",
+          "anchor": "compositionality",
+          "basis": "学界通行（形式语义学；direct compositionality，Barker／Jacobson 2007 起通行）；首见 compositionality"
+        }
+      ]
+    },
+    "conservation-biology": {
+      "new_terms": [
+        {
+          "key": "conservation biology",
+          "translation": "保护生物学",
+          "definition": "以物种与生境保育为对象、兼含价值判断的危机应对性学科。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "关联：biodiversity；关联：ecology",
+          "anchor": "conservation-biology",
+          "basis": "学界通行（生物哲学；conservation biology 通作“保护生物学”）；首见 conservation-biology；候选池误标 person，按术语登记"
+        },
+        {
+          "key": "invasive species",
+          "translation": "入侵物种",
+          "definition": "经人为引入而在新地域扩散、损害本地生态与本土物种的外来种。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "关联：species；关联：ecology",
+          "anchor": "conservation-biology",
+          "basis": "学界通行（生态学；invasive species）；首见 conservation-biology"
+        },
+        {
+          "key": "place prioritization",
+          "translation": "地点优先排序",
+          "definition": "依替代指标为候选区域排序、以确定优先保护地点的规划程序。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "关联：biodiversity；关联：ecology",
+          "anchor": "conservation-biology",
+          "basis": "B_check：未见中文学界定译；WebSearch 2026-12-10 检得 Sarkar 等 2002 “Place prioritization for biodiversity content”题名仍为英文（知网／ResearchGate 收录），按构词取“优先排序”，待权威译本复核"
+        }
+      ]
+    },
+    "cyrenaics": {
+      "new_terms": [
+        {
+          "key": "presentist hedonism",
+          "translation": "当下主义快乐论",
+          "definition": "只以此刻可感的快乐为善、不计过去与将来的伦理主张。",
+          "subject_field": "西方哲学史.古代哲学",
+          "relation": "上位：hedonism；关联：eudaimonia",
+          "anchor": "cyrenaics",
+          "basis": "学界通行（古代哲学；昔勒尼派只认当下快乐为善，学界称 presentist hedonism）；首见 cyrenaics"
+        },
+        {
+          "key": "cyrenaic school",
+          "translation": "昔勒尼学派",
+          "definition": "以阿里斯提普斯为宗、主张当下快乐即善的希腊哲学流派。",
+          "subject_field": "西方哲学史.古代哲学",
+          "relation": "关联：hedonism；关联：eudaimonia",
+          "anchor": "cyrenaics",
+          "basis": "学界通行（古代哲学；Cyrenaic school）；首见 cyrenaics"
+        }
+      ]
+    },
+    "contractualism": {
+      "new_terms": [
+        {
+          "key": "reasonably reject",
+          "translation": "合理拒绝",
+          "definition": "以无人能合理反对为原则正当性之检验的论证方式。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：contractualism；关联：impartiality",
+          "anchor": "contractualism",
+          "basis": "学界通行（契约论；reasonably reject 为斯坎伦式检验）；首见 contractualism"
+        },
+        {
+          "key": "convergence argument",
+          "translation": "趋同论证",
+          "definition": "用以表明后果论可重述目标学说、从而给出同一组道义判断的论证。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：consequentialism；关联：Deontology",
+          "anchor": "contractualism",
+          "basis": "学界通行（规范伦理学；convergence argument 指后果论化论证）；首见 contractualism"
+        },
+        {
+          "key": "individualist restriction",
+          "translation": "个体主义限制",
+          "definition": "只许援引个体理由、排除群体或物种主张的论证约束。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：contractualism；关联：impartiality",
+          "anchor": "contractualism",
+          "basis": "学界通行（契约论；individualist restriction）；首见 contractualism；候选池误标 person，按术语登记"
+        }
+      ]
+    },
+    "category-mistakes": {
+      "new_terms": [
+        {
+          "key": "meaninglessness view",
+          "translation": "无意义观",
+          "definition": "主张范畴错误句因违背语法范畴而根本不合语法、不表达命题的立场。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "上位：category mistake；关联：many-valued logic",
+          "anchor": "category-mistakes",
+          "basis": "学界通行（语言哲学；meaninglessness view 与 truthvaluelessness view 对举）；首见 category-mistakes"
+        },
+        {
+          "key": "truthvaluelessness view",
+          "translation": "无真值观",
+          "definition": "主张范畴错误句语法合格、内部一致，却缺乏真值的立场。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "上位：category mistake；关联：many-valued logic",
+          "anchor": "category-mistakes",
+          "basis": "学界通行（语言哲学；truthvaluelessness view）；首见 category-mistakes"
+        },
+        {
+          "key": "presupposition failure",
+          "translation": "预设失败",
+          "definition": "语句所含的存在或范畴预设不成立、致其无法正常断言的情形。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：presupposition",
+          "anchor": "category-mistakes",
+          "basis": "学界通行（语言哲学；presupposition failure）；首见 category-mistakes"
+        }
+      ]
+    },
+    "constructivism-political": {
+      "new_terms": [
+        {
+          "key": "political constructivism",
+          "translation": "政治建构主义",
+          "definition": "主张政治原则由实践理性依特定程序建构而得、非独立于心的事实。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：constructivism；关联：political liberalism",
+          "anchor": "constructivism-political",
+          "basis": "学界通行（政治哲学；political constructivism 为罗尔斯用语）；首见 constructivism-political；候选池误标 person，按术语登记"
+        },
+        {
+          "key": "rational intuitionism",
+          "translation": "理性直觉主义",
+          "definition": "认为道德与政治原则可由理性直观把握的元伦理立场。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：intuitionism；关联：moral realism",
+          "anchor": "constructivism-political",
+          "basis": "学界通行（元伦理学；rational intuitionism 为罗尔斯所批立场）；首见 constructivism-political"
+        },
+        {
+          "key": "constructive procedure",
+          "translation": "建构程序",
+          "definition": "把原则表述为在设定条件下依理性选择所得结果的推理程序。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：constructivism；关联：original position",
+          "anchor": "constructivism-political",
+          "basis": "学界通行（政治哲学；constructive procedure）；首见 constructivism-political"
+        }
+      ]
+    },
+    "concepts": {
+      "new_terms": [
+        {
+          "key": "classical theory",
+          "translation": "古典理论",
+          "definition": "主张概念由表达充要条件的更简单概念组合而成的学说。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：concept；关联：definition",
+          "anchor": "concepts",
+          "basis": "学界通行（心灵哲学；classical theory of concepts）；首见 concepts"
+        },
+        {
+          "key": "prototype theory",
+          "translation": "原型理论",
+          "definition": "主张归属取决于是否满足足够多典型特征、而非充要条件的学说。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：concept；关联：cognition",
+          "anchor": "concepts",
+          "basis": "学界通行（心灵哲学；prototype theory，Rosch 起）；首见 concepts"
+        },
+        {
+          "key": "conceptual atomism",
+          "translation": "概念原子论",
+          "definition": "主张多数概念并无结构、其内容由外部因果链条决定的理论。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：concept；关联：atomism",
+          "anchor": "concepts",
+          "basis": "学界通行（心灵哲学；conceptual atomism 与 holism 对举）；首见 concepts"
+        }
+      ]
+    },
+    "contract-law": {
+      "new_terms": [
+        {
+          "key": "specific performance",
+          "translation": "实际履行",
+          "definition": "法院判令违约方按约完成给付本身、而非仅赔偿损失的救济。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：obligation",
+          "anchor": "contract-law",
+          "basis": "学界通行（合同法；specific performance 通作“实际履行”“强制履行”）；首见 contract-law"
+        },
+        {
+          "key": "efficient breach",
+          "translation": "效率违约",
+          "definition": "违约所得收益高于守约所得、故违约更有效率的主张。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：obligation；关联：rationality",
+          "anchor": "contract-law",
+          "basis": "学界通行（法经济学；efficient breach，波斯纳起）；首见 contract-law"
+        },
+        {
+          "key": "expectation damages",
+          "translation": "期待损害赔偿",
+          "definition": "使受害人处于合同若获履行时所处地位的赔偿标准。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：obligation",
+          "anchor": "contract-law",
+          "basis": "学界通行（合同法；expectation damages／expectation interest，期待利益）；首见 contract-law；亦作“预期损害赔偿”"
+        }
+      ]
+    },
+    "clarke": {
+      "new_terms": [
+        {
+          "key": "divine freedom",
+          "translation": "神圣自由",
+          "definition": "上帝依其本性必然择善而行、却不受外物强迫的自由。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "上位：free will；关联：divine attributes",
+          "anchor": "clarke",
+          "basis": "学界通行（宗教哲学；divine freedom）；首见 clarke"
+        },
+        {
+          "key": "moral attributes",
+          "translation": "道德属性",
+          "definition": "归诸上帝的公正、善与信实等品格特征，与形而上学属性对举。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：divine attributes；关联：Deism",
+          "anchor": "clarke",
+          "basis": "学界通行（宗教哲学；moral attributes 与 metaphysical attributes 对举）；首见 clarke"
+        }
+      ]
+    },
+    "contractarianism-contemporary": {
+      "new_terms": [
+        {
+          "key": "justificatory problem",
+          "translation": "证成问题",
+          "definition": "追问何种理由使社会规则对自由平等者具有正当性的问题。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：social contract；关联：legitimacy",
+          "anchor": "contractarianism-contemporary",
+          "basis": "学界通行（政治哲学；justificatory problem 与 political problem 对举）；首见 contractarianism-contemporary"
+        },
+        {
+          "key": "social contract theory",
+          "translation": "社会契约论",
+          "definition": "以假想协议说明政治权威与政治义务之根据的理论。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：social contract；关联：legitimacy",
+          "anchor": "contractarianism-contemporary",
+          "basis": "学界通行（政治哲学；social contract theory）；首见 contractarianism-contemporary"
+        },
+        {
+          "key": "stag hunt",
+          "translation": "猎鹿博弈",
+          "definition": "合作可得大利、单方背叛可得小利的协调困境，用以喻示社会合作。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：Cooperation；关联：rationality",
+          "anchor": "contractarianism-contemporary",
+          "basis": "学界通行（博弈论；stag hunt，卢梭用语）；首见 contractarianism-contemporary；候选池误标 person，按术语登记"
+        }
+      ]
+    },
+    "chinese-metaphysics": {
+      "new_terms": [
+        {
+          "key": "ti",
+          "translation": "体",
+          "definition": "指事物未发动的本原与结构，与所发之功效相对。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：substance；关联：Dao",
+          "anchor": "chinese-metaphysics",
+          "basis": "原文具见 en/c/chinese-metaphysics.md（ti 与 yong 对举）；首见 chinese-metaphysics"
+        },
+        {
+          "key": "yong",
+          "translation": "用",
+          "definition": "指本原所发的功效与外在表现，与未发之结构相对。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：substance；关联：qi",
+          "anchor": "chinese-metaphysics",
+          "basis": "原文具见同篇（yong 与 ti 对举）；首见 chinese-metaphysics"
+        }
+      ]
+    },
+    "categories": {
+      "new_terms": [
+        {
+          "key": "sortal terms",
+          "translation": "类别词",
+          "definition": "自带同一性标准、可据以计数个体的普通名词。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Identity；关联：particular",
+          "anchor": "categories",
+          "basis": "学界通行（形而上学；sortal term 通作“类别词”）；首见 categories"
+        },
+        {
+          "key": "summum genus",
+          "translation": "最高属",
+          "definition": "范畴分类树中统摄其余一切种类的顶端类。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：category",
+          "anchor": "categories",
+          "basis": "学界通行（形而上学；summum genus 通作“最高属”）；首见 categories"
+        },
+        {
+          "key": "primary substances",
+          "translation": "第一实体",
+          "definition": "亚里士多德意义上个别的具体事物，其余范畴皆依述于它。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：substance；关联：particular",
+          "anchor": "categories",
+          "basis": "学界通行（亚里士多德研究；primary substance 通作“第一实体”）；首见 categories"
+        }
+      ]
+    },
+    "content-externalism": {
+      "new_terms": [
+        {
+          "key": "individuation dependence",
+          "translation": "个体化依赖",
+          "definition": "事物的内容或身份须参照外部环境方能确定的关系。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：individuation；关联：externalism",
+          "anchor": "content-externalism",
+          "basis": "学界通行（心灵哲学；individuation dependence，Burge 起）；首见 content-externalism"
+        },
+        {
+          "key": "information-bearing structures",
+          "translation": "承载信息的结构",
+          "definition": "环境或身体中可携带内容、据以说明认知的物理构造。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：Representation；关联：mental content",
+          "anchor": "content-externalism",
+          "basis": "学界通行（延展心灵论；information-bearing structures）；首见 content-externalism；构词直译"
+        },
+        {
+          "key": "state-oriented extended mind",
+          "translation": "状态导向的延展心灵",
+          "definition": "只把环境中的持存状态、而不把外部加工过程算作认知组成部分的主张。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：extended mind；关联：externalism",
+          "anchor": "content-externalism",
+          "basis": "学界通行（延展心灵论；state-oriented 与 process-oriented 对举）；首见 content-externalism；构词直译"
+        }
+      ]
+    },
+    "crescas": {
+      "new_terms": [
+        {
+          "key": "aristotelian science",
+          "translation": "亚里士多德科学",
+          "definition": "以亚里士多德自然哲学与逻辑为框架、用以解释自然现象的知识体系。",
+          "subject_field": "哲学传统.犹太哲学",
+          "relation": "关联：substance；关联：explanation",
+          "anchor": "crescas",
+          "basis": "学界通行（中世纪哲学；Aristotelian science 指以亚里士多德自然哲学与逻辑为框架的知识体系）；原文具见 en/c/crescas.md §4“Critiques of Aristotelian science”；首见 crescas"
+        }
+      ]
+    },
+    "conceptual-art": {
+      "new_terms": [
+        {
+          "key": "cognitive value",
+          "translation": "认知价值",
+          "definition": "作品借以增进理解或知识、而非仅提供愉悦的价值。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：aesthetic value；关联：value",
+          "anchor": "conceptual-art",
+          "basis": "学界通行（美学；cognitive value 与 aesthetic value 对举；中文 SEP 译稿亦作“认知价值”）；首见 conceptual-art"
+        },
+        {
+          "key": "vehicular medium",
+          "translation": "载体媒介",
+          "definition": "承载作品内容、可供反复实例化的物质载体。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：medium；关联：artworld",
+          "anchor": "conceptual-art",
+          "basis": "B_check：戴维斯（Davies 2004）用语；中文 SEP 译稿《概念艺术》与《分析美学的“艺术本体论”》均作“载体媒介”，WebSearch 核证 2026-12-10"
+        },
+        {
+          "key": "artistic media",
+          "translation": "艺术媒介",
+          "definition": "各门艺术赖以表现的材质与手段，如颜料、声音与语词。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：medium；关联：craft",
+          "anchor": "conceptual-art",
+          "basis": "学界通行（美学；artistic media／artistic medium）；首见 conceptual-art"
+        }
+      ]
+    },
+    "change": {
+      "new_terms": [
+        {
+          "key": "cinematic view",
+          "translation": "电影式观点",
+          "definition": "主张运动不过是物体在不同时刻占据不同位置、如胶片定格的说法。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Time；关联：contradiction",
+          "anchor": "change",
+          "basis": "原文自释（en/c/change.md 引 Priest《In Contradiction》“a succession of stills in a film”）；首见 change；构词直译"
+        },
+        {
+          "key": "continuous change",
+          "translation": "连续变化",
+          "definition": "状态在一区间内由否定逐步过渡到肯定、两端彼此稠密的过程。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Time",
+          "anchor": "change",
+          "basis": "原文自释（von Wright 区间本体论，en/c/change.md §6）；首见 change"
+        },
+        {
+          "key": "temporal change",
+          "translation": "时间性变化",
+          "definition": "物体属性随时刻推移而不同的变化，与空间位移相区别。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Time",
+          "anchor": "change",
+          "basis": "学界通行（形而上学；temporal change 与空间位移对举）；首见 change"
+        }
+      ]
+    },
+    "carneades": {
+      "new_terms": [
+        {
+          "key": "cognitive impressions",
+          "translation": "认知印象",
+          "definition": "自身清楚明白、被斯多亚派奉为真理标准的知觉把握。",
+          "subject_field": "西方哲学史.古代哲学",
+          "relation": "关联：perception；关联：dogmatism",
+          "anchor": "carneades",
+          "basis": "学界通行（古代哲学；cognitive impression 为斯多亚派真理标准）；首见 carneades"
+        },
+        {
+          "key": "probable impressions",
+          "translation": "可信印象",
+          "definition": "经检验虽不确定、却足以指导行动与探究的印象。",
+          "subject_field": "西方哲学史.古代哲学",
+          "relation": "关联：perception；关联：dogmatism",
+          "anchor": "carneades",
+          "basis": "学界通行（古代哲学；probable impression 为卡尔涅阿德斯用语）；首见 carneades"
+        }
+      ]
+    },
+    "collingwood-aesthetics": {
+      "new_terms": [
+        {
+          "key": "art proper",
+          "translation": "真正的艺术",
+          "definition": "柯林武德用以指情感的表现、与技艺及娱乐相区别的活动。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：emotion；关联：craft",
+          "anchor": "collingwood-aesthetics",
+          "basis": "原文自释（en/c/collingwood-aesthetics.md：art proper 与 craft／magic／amusement 对举）；首见 collingwood-aesthetics"
+        },
+        {
+          "key": "raw material",
+          "translation": "素材",
+          "definition": "艺术家加工之前既有的感觉与材料，须经表现方成作品。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：expression；关联：craft",
+          "anchor": "collingwood-aesthetics",
+          "basis": "原文自释（同篇“the words as the raw material”）；首见 collingwood-aesthetics"
+        }
+      ]
+    }
+  },
+  "note": "new_terms 以实际写入 TBX 为准（键存在于库内且该片标 registered）。"
+}

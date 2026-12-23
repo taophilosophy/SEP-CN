@@ -1,0 +1,1480 @@
+[
+ {
+  "url": "https://taophilosophy.github.io/r/russell/",
+  "key": "b972375f657f",
+  "status": 200,
+  "ms": 6731,
+  "nav": {
+   "ttfb": 3571,
+   "dcl": 4747,
+   "load": 5458,
+   "transfer": 8983,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 4532
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 4532
+    }
+   ]
+  },
+  "dom": {
+   "title": "伯特兰·罗素 Bertrand Russell — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "伯特兰·罗素 Bertrand Russell",
+   "math": 0,
+   "nodes": 613
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/n/nietzsche-aesthetics/",
+  "key": "16f3f4aafb78",
+  "status": 200,
+  "ms": 2241,
+  "nav": {
+   "ttfb": 299,
+   "dcl": 691,
+   "load": 975,
+   "transfer": 55277,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 624
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 624
+    }
+   ]
+  },
+  "dom": {
+   "title": "Nietzsche’s Aesthetics — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Nietzsche’s Aesthetics",
+   "math": 0,
+   "nodes": 2459
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/m/mead/",
+  "key": "c8ba07e92b83",
+  "status": 200,
+  "ms": 2143,
+  "nav": {
+   "ttfb": 279,
+   "dcl": 646,
+   "load": 881,
+   "transfer": 10203,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 584
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 584
+    }
+   ]
+  },
+  "dom": {
+   "title": "乔治·赫伯特·米德 George Herbert Mead — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "乔治·赫伯特·米德 George Herbert Mead",
+   "math": 0,
+   "nodes": 668
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/l/logic-information-supplement/",
+  "key": "08a16f3465b7",
+  "status": 200,
+  "ms": 1830,
+  "nav": {
+   "ttfb": 289,
+   "dcl": 567,
+   "load": 573,
+   "transfer": 7837,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 548
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 548
+    }
+   ]
+  },
+  "dom": {
+   "title": "logic-information — supplement（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "logic-information — supplement（补充材料）",
+   "math": 0,
+   "nodes": 564
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/k/kilvington/",
+  "key": "3d4452171828",
+  "status": 200,
+  "ms": 2687,
+  "nav": {
+   "ttfb": 346,
+   "dcl": 670,
+   "load": 1354,
+   "transfer": 34518,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 628
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 628
+    }
+   ]
+  },
+  "dom": {
+   "title": "Richard Kilvington — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Richard Kilvington",
+   "math": 2,
+   "nodes": 1427
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "MathJax: Invalid option \"safe\" (no default value).",
+    "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+    "line": 0
+   }
+  ],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/c/color-color-science-complexities/",
+  "key": "9a23ac7f53a6",
+  "status": 200,
+  "ms": 2252,
+  "nav": {
+   "ttfb": 276,
+   "dcl": 649,
+   "load": 983,
+   "transfer": 12005,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 636
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 636
+    }
+   ]
+  },
+  "dom": {
+   "title": "color — color-science-complexities (Supplement) — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "color — color-science-complexities (Supplement)",
+   "math": 7,
+   "nodes": 832
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "MathJax: Invalid option \"safe\" (no default value).",
+    "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+    "line": 0
+   }
+  ],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/g/god-necessary-being/",
+  "key": "a2f5e6cb7585",
+  "status": 200,
+  "ms": 1778,
+  "nav": {
+   "ttfb": 280,
+   "dcl": 521,
+   "load": 526,
+   "transfer": 7426,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 512
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 512
+    }
+   ]
+  },
+  "dom": {
+   "title": "上帝和其他必然存在 God and Other Necessary Beings — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "上帝和其他必然存在 God and Other Necessary Beings",
+   "math": 0,
+   "nodes": 450
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/p/peirce-self-contextualization/",
+  "key": "761a877ca15c",
+  "status": 200,
+  "ms": 1817,
+  "nav": {
+   "ttfb": 292,
+   "dcl": 546,
+   "load": 548,
+   "transfer": 12047,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 540
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 540
+    }
+   ]
+  },
+  "dom": {
+   "title": "peirce — self-contextualization (Supplement) — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "peirce — self-contextualization (Supplement)",
+   "math": 0,
+   "nodes": 581
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/m/metaphysics-massexpress-challenges-mereological-essentialism/",
+  "key": "869d78f9be56",
+  "status": 200,
+  "ms": 2900,
+  "nav": {
+   "ttfb": 363,
+   "dcl": 819,
+   "load": 1408,
+   "transfer": 10434,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 816
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 816
+    }
+   ]
+  },
+  "dom": {
+   "title": "metaphysics-massexpress — challenges-mereological-essentialism (Supplement) — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "metaphysics-massexpress — challenges-mereological-essentialism (Supplement)",
+   "math": 19,
+   "nodes": 684
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "MathJax: Invalid option \"safe\" (no default value).",
+    "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+    "line": 0
+   }
+  ],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/a/anaxagoras/",
+  "key": "3084142c19f5",
+  "status": 200,
+  "ms": 2407,
+  "nav": {
+   "ttfb": 283,
+   "dcl": 897,
+   "load": 1002,
+   "transfer": 52426,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 800
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 800
+    }
+   ]
+  },
+  "dom": {
+   "title": "Anaxagoras — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Anaxagoras",
+   "math": 0,
+   "nodes": 3144
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/s/sign-language-semantics-dynamic-loci/",
+  "key": "7f5906a19bc9",
+  "status": 200,
+  "ms": 1972,
+  "nav": {
+   "ttfb": 280,
+   "dcl": 586,
+   "load": 589,
+   "transfer": 9724,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 580
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 580
+    }
+   ]
+  },
+  "dom": {
+   "title": "sign-language-semantics — dynamic-loci (Supplement) — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "sign-language-semantics — dynamic-loci (Supplement)",
+   "math": 0,
+   "nodes": 538
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/r/rationality-instrumental/",
+  "key": "9e497edaab92",
+  "status": 200,
+  "ms": 1891,
+  "nav": {
+   "ttfb": 348,
+   "dcl": 601,
+   "load": 603,
+   "transfer": 7406,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 584
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 584
+    }
+   ]
+  },
+  "dom": {
+   "title": "工具理性 Instrumental Rationality — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "工具理性 Instrumental Rationality",
+   "math": 0,
+   "nodes": 467
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/b/bosanquet/",
+  "key": "2ba71b0efbdc",
+  "status": 200,
+  "ms": 2261,
+  "nav": {
+   "ttfb": 299,
+   "dcl": 854,
+   "load": 918,
+   "transfer": 49091,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 740
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 740
+    }
+   ]
+  },
+  "dom": {
+   "title": "Bernard Bosanquet — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Bernard Bosanquet",
+   "math": 0,
+   "nodes": 2056
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/d/deductivism-mathematics/",
+  "key": "340756c0c156",
+  "status": 200,
+  "ms": 3564,
+  "nav": {
+   "ttfb": 274,
+   "dcl": 705,
+   "load": 2110,
+   "transfer": 40138,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 652
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 652
+    }
+   ]
+  },
+  "dom": {
+   "title": "Deductivism in the Philosophy of Mathematics — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Deductivism in the Philosophy of Mathematics",
+   "math": 167,
+   "nodes": 3988
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "MathJax: Invalid option \"safe\" (no default value).",
+    "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+    "line": 0
+   }
+  ],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/k/kant-judgment/",
+  "key": "10604878f0c4",
+  "status": 200,
+  "ms": 1864,
+  "nav": {
+   "ttfb": 302,
+   "dcl": 597,
+   "load": 601,
+   "transfer": 7863,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 592
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 592
+    }
+   ]
+  },
+  "dom": {
+   "title": "康德的判断理论 Kant’s Theory of Judgment — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "康德的判断理论 Kant’s Theory of Judgment",
+   "math": 0,
+   "nodes": 481
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/r/recursive-functions-ackermann-peter/",
+  "key": "a50bbacb2653",
+  "status": 200,
+  "ms": 1732,
+  "nav": {
+   "ttfb": 281,
+   "dcl": 481,
+   "load": 484,
+   "transfer": 7033,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 476
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 476
+    }
+   ]
+  },
+  "dom": {
+   "title": "recursive-functions — ackermann-peter（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "recursive-functions — ackermann-peter（补充材料）",
+   "math": 0,
+   "nodes": 404
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/s/states-of-affairs-history/",
+  "key": "4ae267f61347",
+  "status": 200,
+  "ms": 2038,
+  "nav": {
+   "ttfb": 463,
+   "dcl": 747,
+   "load": 755,
+   "transfer": 7690,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 752
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 752
+    }
+   ]
+  },
+  "dom": {
+   "title": "states-of-affairs — history（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "states-of-affairs — history（补充材料）",
+   "math": 0,
+   "nodes": 496
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/c/consciousness-intentionality-consciousness-self/",
+  "key": "30758af1ef4e",
+  "status": 200,
+  "ms": 1746,
+  "nav": {
+   "ttfb": 286,
+   "dcl": 502,
+   "load": 507,
+   "transfer": 7920,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 500
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 500
+    }
+   ]
+  },
+  "dom": {
+   "title": "consciousness-intentionality — consciousness-self（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "consciousness-intentionality — consciousness-self（补充材料）",
+   "math": 0,
+   "nodes": 600
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/n/neuroscience-figure3/",
+  "key": "c31379ec331a",
+  "status": 200,
+  "ms": 1753,
+  "nav": {
+   "ttfb": 303,
+   "dcl": 512,
+   "load": 519,
+   "transfer": 6996,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 504
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 504
+    }
+   ]
+  },
+  "dom": {
+   "title": "neuroscience — figure3（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "neuroscience — figure3（补充材料）",
+   "math": 0,
+   "nodes": 388
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/s/sartre/",
+  "key": "eeaf73dfdae3",
+  "status": 200,
+  "ms": 2283,
+  "nav": {
+   "ttfb": 330,
+   "dcl": 629,
+   "load": 1037,
+   "transfer": 11465,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 588
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 588
+    }
+   ]
+  },
+  "dom": {
+   "title": "让-保罗·萨特 Jean-Paul Sartre — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "让-保罗·萨特 Jean-Paul Sartre",
+   "math": 0,
+   "nodes": 797
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/c/cosmological-argument-argument-strong/",
+  "key": "238679d79488",
+  "status": 200,
+  "ms": 1814,
+  "nav": {
+   "ttfb": 343,
+   "dcl": 585,
+   "load": 587,
+   "transfer": 7914,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 560
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 560
+    }
+   ]
+  },
+  "dom": {
+   "title": "cosmological-argument — argument-strong（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "cosmological-argument — argument-strong（补充材料）",
+   "math": 0,
+   "nodes": 600
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/k/kant-judgment-supplement4/",
+  "key": "cd6ee2cc93ed",
+  "status": 200,
+  "ms": 1776,
+  "nav": {
+   "ttfb": 292,
+   "dcl": 515,
+   "load": 519,
+   "transfer": 11897,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 520
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 520
+    }
+   ]
+  },
+  "dom": {
+   "title": "kant-judgment — supplement4 (Supplement) — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "kant-judgment — supplement4 (Supplement)",
+   "math": 0,
+   "nodes": 435
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/l/logic-connexive-supplement/",
+  "key": "0818501a281c",
+  "status": 200,
+  "ms": 1752,
+  "nav": {
+   "ttfb": 286,
+   "dcl": 520,
+   "load": 526,
+   "transfer": 7840,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 504
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 504
+    }
+   ]
+  },
+  "dom": {
+   "title": "logic-connexive — supplement（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "logic-connexive — supplement（补充材料）",
+   "math": 0,
+   "nodes": 564
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/a/altruism/",
+  "key": "9e7ff9415510",
+  "status": 200,
+  "ms": 1910,
+  "nav": {
+   "ttfb": 305,
+   "dcl": 625,
+   "load": 660,
+   "transfer": 47571,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 584
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 584
+    }
+   ]
+  },
+  "dom": {
+   "title": "Altruism — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Altruism",
+   "math": 0,
+   "nodes": 1827
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/q/questions/",
+  "key": "373f751a4e5d",
+  "status": 200,
+  "ms": 3154,
+  "nav": {
+   "ttfb": 354,
+   "dcl": 728,
+   "load": 1850,
+   "transfer": 47896,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 676
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 676
+    }
+   ]
+  },
+  "dom": {
+   "title": "Questions — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 6,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Questions",
+   "math": 356,
+   "nodes": 6596
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "MathJax: Invalid option \"safe\" (no default value).",
+    "url": "https://taophilosophy.github.io/mathjax/tex-svg.js?h=23c036deccc0f2374834",
+    "line": 0
+   }
+  ],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/t/turing-test/",
+  "key": "6ac0dc151b6e",
+  "status": 200,
+  "ms": 1946,
+  "nav": {
+   "ttfb": 305,
+   "dcl": 662,
+   "load": 706,
+   "transfer": 53410,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 604
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 604
+    }
+   ]
+  },
+  "dom": {
+   "title": "The Turing Test — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "The Turing Test",
+   "math": 0,
+   "nodes": 1970
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/l/logical-constants/",
+  "key": "dcb2a7e677b4",
+  "status": 200,
+  "ms": 2035,
+  "nav": {
+   "ttfb": 289,
+   "dcl": 565,
+   "load": 799,
+   "transfer": 10110,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 540
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 540
+    }
+   ]
+  },
+  "dom": {
+   "title": "逻辑常项 Logical Constants — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "逻辑常项 Logical Constants",
+   "math": 0,
+   "nodes": 758
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/a/al-farabi-metaphysics-word-being/",
+  "key": "613a0dbfeb72",
+  "status": 200,
+  "ms": 2327,
+  "nav": {
+   "ttfb": 880,
+   "dcl": 1089,
+   "load": 1093,
+   "transfer": 7830,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 1084
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 1084
+    }
+   ]
+  },
+  "dom": {
+   "title": "al-farabi-metaphysics — word-being（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "al-farabi-metaphysics — word-being（补充材料）",
+   "math": 0,
+   "nodes": 576
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/v/",
+  "key": "a9fd05cc115a",
+  "status": 200,
+  "ms": 1706,
+  "nav": {
+   "ttfb": 284,
+   "dcl": 471,
+   "load": 477,
+   "transfer": 9516,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 476
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 476
+    }
+   ]
+  },
+  "dom": {
+   "title": "V — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "V",
+   "math": 0,
+   "nodes": 973
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/s/simulations-science/",
+  "key": "2c8adb340296",
+  "status": 200,
+  "ms": 1857,
+  "nav": {
+   "ttfb": 280,
+   "dcl": 623,
+   "load": 626,
+   "transfer": 11386,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 548
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 548
+    }
+   ]
+  },
+  "dom": {
+   "title": "科学中的计算机模拟 Computer Simulations in Science — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "科学中的计算机模拟 Computer Simulations in Science",
+   "math": 0,
+   "nodes": 791
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/t/twotruths-india/",
+  "key": "f34816c4d1b0",
+  "status": 200,
+  "ms": 2210,
+  "nav": {
+   "ttfb": 297,
+   "dcl": 708,
+   "load": 936,
+   "transfer": 56629,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 624
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 624
+    }
+   ]
+  },
+  "dom": {
+   "title": "The Theory of Two Truths in India — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "The Theory of Two Truths in India",
+   "math": 0,
+   "nodes": 2091
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/p/pornography-censorship/",
+  "key": "48e72c572153",
+  "status": 200,
+  "ms": 2047,
+  "nav": {
+   "ttfb": 325,
+   "dcl": 718,
+   "load": 804,
+   "transfer": 55257,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 664
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 664
+    }
+   ]
+  },
+  "dom": {
+   "title": "Pornography and Censorship — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Pornography and Censorship",
+   "math": 0,
+   "nodes": 2581
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/i/ibn-ezra/",
+  "key": "9204a1446bfb",
+  "status": 200,
+  "ms": 2301,
+  "nav": {
+   "ttfb": 338,
+   "dcl": 735,
+   "load": 1045,
+   "transfer": 9102,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 684
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 684
+    }
+   ]
+  },
+  "dom": {
+   "title": "亚伯拉罕·伊本·以斯拉 Abraham Ibn Ezra — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "亚伯拉罕·伊本·以斯拉 Abraham Ibn Ezra",
+   "math": 0,
+   "nodes": 609
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/m/marcuse/",
+  "key": "25cd8935c034",
+  "status": 200,
+  "ms": 1933,
+  "nav": {
+   "ttfb": 286,
+   "dcl": 646,
+   "load": 683,
+   "transfer": 41759,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 592
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 592
+    }
+   ]
+  },
+  "dom": {
+   "title": "Herbert Marcuse — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 5,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "Herbert Marcuse",
+   "math": 0,
+   "nodes": 1463
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/g/gametes-donation-sale/",
+  "key": "5f29c97be682",
+  "status": 200,
+  "ms": 1771,
+  "nav": {
+   "ttfb": 282,
+   "dcl": 516,
+   "load": 525,
+   "transfer": 7447,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 508
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 508
+    }
+   ]
+  },
+  "dom": {
+   "title": "人类卵子和精子的捐献与买卖 The Donation and Sale of Human Eggs and Sperm — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "人类卵子和精子的捐献与买卖 The Donation and Sale of Human Eggs and Sperm",
+   "math": 0,
+   "nodes": 448
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/en/p/possible-worlds-semantics-extensionality/",
+  "key": "956e2000b1fc",
+  "status": 200,
+  "ms": 1837,
+  "nav": {
+   "ttfb": 287,
+   "dcl": 562,
+   "load": 564,
+   "transfer": 8535,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 544
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 544
+    }
+   ]
+  },
+  "dom": {
+   "title": "possible-worlds — semantics-extensionality (Supplement) — Stanford Encyclopedia of Philosophy — English Source",
+   "lang": "en",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "possible-worlds — semantics-extensionality (Supplement)",
+   "math": 0,
+   "nodes": 611
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/s/strauss-leo/",
+  "key": "1f1a3009450f",
+  "status": 200,
+  "ms": 2406,
+  "nav": {
+   "ttfb": 340,
+   "dcl": 1114,
+   "load": 1122,
+   "transfer": 11453,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 988
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 988
+    }
+   ]
+  },
+  "dom": {
+   "title": "列奥·施特劳斯 Leo Strauss — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "列奥·施特劳斯 Leo Strauss",
+   "math": 0,
+   "nodes": 796
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/f/fictionalism-modal-supplement1/",
+  "key": "9aeb30f0d3e8",
+  "status": 200,
+  "ms": 1889,
+  "nav": {
+   "ttfb": 374,
+   "dcl": 631,
+   "load": 635,
+   "transfer": 7291,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 620
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 620
+    }
+   ]
+  },
+  "dom": {
+   "title": "fictionalism-modal — supplement1（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "fictionalism-modal — supplement1（补充材料）",
+   "math": 0,
+   "nodes": 480
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ },
+ {
+  "url": "https://taophilosophy.github.io/b/branching-time-figdesc/",
+  "key": "2967aebc22bb",
+  "status": 200,
+  "ms": 1803,
+  "nav": {
+   "ttfb": 285,
+   "dcl": 543,
+   "load": 547,
+   "transfer": 6949,
+   "paints": [
+    {
+     "name": "first-paint",
+     "start": 532
+    },
+    {
+     "name": "first-contentful-paint",
+     "start": 532
+    }
+   ]
+  },
+  "dom": {
+   "title": "branching-time — figdesc（补充材料） — 斯坦福哲学百科全书",
+   "lang": "zh",
+   "overflow": 0,
+   "images": 1,
+   "brokenImages": 0,
+   "main": true,
+   "h1": "branching-time — figdesc（补充材料）",
+   "math": 0,
+   "nodes": 380
+  },
+  "console": [],
+  "errors": [],
+  "failed": [],
+  "bad": []
+ }
+]

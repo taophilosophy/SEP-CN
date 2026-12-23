@@ -1,0 +1,70 @@
+{
+ "summary": {
+  "schema": "sep-cn-b0-scan/1",
+  "total": 1872,
+  "b0_pass": 1863,
+  "b0_fail": 9,
+  "no_snapshot": 0,
+  "predicate_fail_count": {
+   "math_brace": 3,
+   "math_delim": 6
+  }
+ },
+ "failed": [
+  {
+   "slug": "common-knowledge",
+   "failed": [
+    "math_delim"
+   ]
+  },
+  {
+   "slug": "discourse-representation-theory",
+   "failed": [
+    "math_delim"
+   ]
+  },
+  {
+   "slug": "epistemic-game",
+   "failed": [
+    "math_brace"
+   ]
+  },
+  {
+   "slug": "goedel",
+   "failed": [
+    "math_brace"
+   ]
+  },
+  {
+   "slug": "logic-propositional",
+   "failed": [
+    "math_brace"
+   ]
+  },
+  {
+   "slug": "phil-bio-latin-america",
+   "failed": [
+    "math_delim"
+   ]
+  },
+  {
+   "slug": "questions",
+   "failed": [
+    "math_delim"
+   ]
+  },
+  {
+   "slug": "ramsey",
+   "failed": [
+    "math_delim"
+   ]
+  },
+  {
+   "slug": "typelogical-grammar",
+   "failed": [
+    "math_delim"
+   ]
+  }
+ ],
+ "no_snapshot": []
+}

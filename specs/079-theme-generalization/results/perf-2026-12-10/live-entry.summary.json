@@ -1,0 +1,73 @@
+{
+ "url": "https://taophilosophy.github.io/h/habermas/",
+ "mode": "idle",
+ "samples": 13036,
+ "totalMs": 8249.9,
+ "nav": {
+  "ttfbMs": 1416,
+  "dclMs": 2824,
+  "loadMs": 3664
+ },
+ "nodes": 1755,
+ "resources": {
+  "js": 24594,
+  "css": 68495,
+  "img": 69848,
+  "font": 1488916,
+  "other": 60333
+ },
+ "metrics": {
+  "TaskDuration": 1.72,
+  "LayoutDuration": 1.42,
+  "LayoutCount": 7,
+  "RecalcStyleDuration": 0.03,
+  "ScriptDuration": 0.02,
+  "JSHeapUsedSize": 1
+ },
+ "topSelf": [
+  {
+   "label": "(idle)",
+   "selfPct": 79.4
+  },
+  {
+   "label": "(program)",
+   "selfPct": 20.21
+  },
+  {
+   "label": "(garbage collector)",
+   "selfPct": 0.11
+  },
+  {
+   "label": "(anonymous)",
+   "selfPct": 0.09
+  },
+  {
+   "label": "(anonymous) @ nav.js:1",
+   "selfPct": 0.07
+  },
+  {
+   "label": "(anonymous) @ toc.js:1",
+   "selfPct": 0.06
+  },
+  {
+   "label": "(anonymous) @ theme-init.js:3",
+   "selfPct": 0.03
+  },
+  {
+   "label": "canonicalPath @ nav.js:192",
+   "selfPct": 0.02
+  },
+  {
+   "label": "(anonymous) @ medium-zoom.min.js:2",
+   "selfPct": 0.01
+  },
+  {
+   "label": "(anonymous) @ zoom.js:1",
+   "selfPct": 0.01
+  },
+  {
+   "label": "(anonymous) @ math.js:1",
+   "selfPct": 0.01
+  }
+ ]
+}

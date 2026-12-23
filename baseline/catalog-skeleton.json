@@ -1,0 +1,3892 @@
+{
+  "source_snapshot": "20261221T091620Z-contents.html",
+  "fixed_rows": [
+    [
+      19,
+      "<!DOCTYPE html>"
+    ],
+    [
+      19,
+      "<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->"
+    ],
+    [
+      19,
+      "<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->"
+    ],
+    [
+      19,
+      "<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->"
+    ],
+    [
+      19,
+      "<!--[if IE 9]>    <html class=\"ie9 ie\"> <![endif]-->"
+    ],
+    [
+      19,
+      "<!--[if !IE]> --> <html lang=\"en\"> <!-- <![endif]-->"
+    ],
+    [
+      19,
+      "<head>"
+    ],
+    [
+      19,
+      "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />"
+    ],
+    [
+      19,
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />"
+    ],
+    [
+      19,
+      "<title>Table of Contents (Stanford Encyclopedia of Philosophy)</title>"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "<!-- NOTE: Import webfonts using this link: -->"
+    ],
+    [
+      19,
+      "<link href=\"https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,600,200&amp;subset=latin,latin-ext\" rel=\"stylesheet\" type=\"text/css\" />"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"css/bootstrap.min.css\" />"
+    ],
+    [
+      19,
+      "<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"css/bootstrap-responsive.min.css\" />"
+    ],
+    [
+      19,
+      "<link rel=\"stylesheet\" type=\"text/css\" href=\"css/font-awesome.min.css\" />"
+    ],
+    [
+      19,
+      "<!--[if IE 7]> <link rel=\"stylesheet\" type=\"text/css\" href=\"css/font-awesome-ie7.min.css\"> <![endif]-->"
+    ],
+    [
+      19,
+      "<link rel=\"stylesheet\" type=\"text/css\" media=\"screen\" href=\"css/style.css\" />"
+    ],
+    [
+      19,
+      "<link rel=\"stylesheet\" type=\"text/css\" media=\"print\" href=\"css/print.css\" />"
+    ],
+    [
+      19,
+      "<link rel=\"stylesheet\" type=\"text/css\" href=\"css/entry.css\" />"
+    ],
+    [
+      19,
+      "<!--[if IE]> <link rel=\"stylesheet\" type=\"text/css\" href=\"css/ie.css\" /> <![endif]-->"
+    ],
+    [
+      19,
+      "<script type=\"text/javascript\" src=\"js/jquery-1.9.1.min.js\"></script>"
+    ],
+    [
+      19,
+      "<script type=\"text/javascript\" src=\"js/bootstrap.min.js\"></script>"
+    ],
+    [
+      19,
+      "<script type=\"text/javascript\" src=\"js/sep.js\"></script>"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "<!-- NOTE: Javascript for sticky behavior needed on article and ToC pages -->"
+    ],
+    [
+      19,
+      "<script type=\"text/javascript\" src=\"js/jquery.sticky.js\"></script>"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "<!-- SEP custom script -->"
+    ],
+    [
+      19,
+      "<script type=\"text/javascript\" src=\"js/sep.js\"></script>"
+    ],
+    [
+      19,
+      "</head>"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      " <!-- NOTE: The nojs class is removed from the page if javascript is enabled. Otherwise, it drives the display when there is no javascript. -->"
+    ],
+    [
+      19,
+      "<body class=\"nojs toc\" id=\"pagetopright\">"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "  <div id=\"container\">"
+    ],
+    [
+      19,
+      "    "
+    ],
+    [
+      19,
+      "    <div id=\"header-wrapper\">"
+    ],
+    [
+      19,
+      "      <div id=\"header\">"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "        <div id=\"branding\">"
+    ],
+    [
+      19,
+      "          <div id=\"site-logo\"><img src=\"symbols/sep-man-red.png\" alt=\"\" /></div>"
+    ],
+    [
+      19,
+      "          <div id=\"site-title\"><a href=\"index.html\">Stanford Encyclopedia of Philosophy</a></div>"
+    ],
+    [
+      19,
+      "        </div>"
+    ],
+    [
+      19,
+      "        "
+    ],
+    [
+      19,
+      "        <div id=\"navigation\">"
+    ],
+    [
+      19,
+      "          <div class=\"navbar\">"
+    ],
+    [
+      19,
+      "            <div class=\"navbar-inner\">"
+    ],
+    [
+      19,
+      "              <div class=\"container\">"
+    ],
+    [
+      19,
+      "                <button class=\"btn btn-navbar collapsed\" data-target=\".nav-collapse\" data-toggle=\"collapse\" type=\"button\">"
+    ],
+    [
+      19,
+      "                  <i class=\"icon-reorder\"></i> Menu"
+    ],
+    [
+      19,
+      "                </button>"
+    ],
+    [
+      19,
+      "                <div class=\"nav-collapse in collapse\">"
+    ],
+    [
+      19,
+      "                  <ul class=\"nav\">"
+    ],
+    [
+      19,
+      "                    <li class=\"dropdown open\"><a id=\"drop1\" href=\"#\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" role=\"button\"><i class=\"icon-book\"></i> Browse</a>"
+    ],
+    [
+      19,
+      "                      <ul class=\"dropdown-menu\" role=\"menu\" aria-labelledby=\"drop1\">"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"contents.html\">Table of Contents</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"new.html\">What's New</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"https://plato.stanford.edu/cgi-bin/encyclopedia/random\">Random Entry</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"published.html\">Chronological</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"archives/\">Archives</a></li>"
+    ],
+    [
+      19,
+      "                      </ul>"
+    ],
+    [
+      19,
+      "                    </li>"
+    ],
+    [
+      19,
+      "                    <li class=\"dropdown open\"><a id=\"drop2\" href=\"#\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" role=\"button\"><i class=\"icon-info-sign\"></i> About</a>"
+    ],
+    [
+      19,
+      "                      <ul class=\"dropdown-menu\" role=\"menu\" aria-labelledby=\"drop2\">"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"info.html\">Editorial Information</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"about.html\">About the SEP</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"board.html\">Editorial Board</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"cite.html\">How to Cite the SEP</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"special-characters.html\">Special Characters</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"tools/\">Advanced Tools</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"contact.html\">Contact</a></li>"
+    ],
+    [
+      19,
+      "                      </ul>"
+    ],
+    [
+      19,
+      "                    </li>"
+    ],
+    [
+      19,
+      "                    <li class=\"dropdown open\"><a id=\"drop3\" href=\"#\" class=\"dropdown-toggle\" data-toggle=\"dropdown\" role=\"button\"><i class=\"icon-leaf\"></i> Support SEP</a>"
+    ],
+    [
+      19,
+      "                      <ul class=\"dropdown-menu\" role=\"menu\" aria-labelledby=\"drop3\">"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"support/\">Support the SEP</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"support/friends.html\">PDFs for SEP Friends</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"support/donate.html\">Make a Donation</a></li>"
+    ],
+    [
+      19,
+      "                        <li role=\"menuitem\"><a href=\"support/sepia.html\">SEPIA for Libraries</a></li>"
+    ],
+    [
+      19,
+      "                      </ul>"
+    ],
+    [
+      19,
+      "                    </li>"
+    ],
+    [
+      19,
+      "                  </ul>"
+    ],
+    [
+      19,
+      "                </div>"
+    ],
+    [
+      19,
+      "              </div>"
+    ],
+    [
+      19,
+      "            </div>"
+    ],
+    [
+      19,
+      "          </div>"
+    ],
+    [
+      19,
+      "        </div> <!-- End navigation -->"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "        <div id=\"search\">"
+    ],
+    [
+      19,
+      "          <form id=\"search-form\" method=\"get\" action=\"search/searcher.py\">"
+    ],
+    [
+      19,
+      "            <input type=\"search\" name=\"query\" placeholder=\"Search SEP\" />"
+    ],
+    [
+      19,
+      "            <div class=\"search-btn-wrapper\"><button class=\"btn search-btn\" type=\"submit\" aria-label=\"search\"><i class=\"icon-search\"></i></button></div>"
+    ],
+    [
+      19,
+      "          </form>"
+    ],
+    [
+      19,
+      "          <!-- <a class=\"advanced-search\" href=\"search/searcher.py\">Advanced Search</a> -->"
+    ],
+    [
+      19,
+      "        </div> <!-- End search -->"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "      </div> <!-- End header -->"
+    ],
+    [
+      19,
+      "    </div><!-- End header wrapper -->"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "    <div id=\"toc-wrapper\">"
+    ],
+    [
+      19,
+      "      <h1>Table of Contents</h1>"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "          <div class=\"sticky\">"
+    ],
+    [
+      19,
+      "      <div id=\"toc-nav\">"
+    ],
+    [
+      19,
+      "        <p>"
+    ],
+    [
+      19,
+      "          <a href=\"#a\" class=\"btn\">A</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#b\" class=\"btn\">B</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#c\" class=\"btn\">C</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#d\" class=\"btn\">D</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#e\" class=\"btn\">E</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#f\" class=\"btn\">F</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#g\" class=\"btn\">G</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#h\" class=\"btn\">H</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#i\" class=\"btn\">I</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#j\" class=\"btn\">J</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#k\" class=\"btn\">K</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#l\" class=\"btn\">L</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#m\" class=\"btn\">M</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#n\" class=\"btn\">N</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#o\" class=\"btn\">O</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#p\" class=\"btn\">P</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#q\" class=\"btn\">Q</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#r\" class=\"btn\">R</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#s\" class=\"btn\">S</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#t\" class=\"btn\">T</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#u\" class=\"btn\">U</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#v\" class=\"btn\">V</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#w\" class=\"btn\">W</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#x\" class=\"btn\">X</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#y\" class=\"btn\">Y</a>"
+    ],
+    [
+      19,
+      "          <a href=\"#z\" class=\"btn\">Z</a>"
+    ],
+    [
+      19,
+      "        </p>"
+    ],
+    [
+      19,
+      "      </div>"
+    ],
+    [
+      19,
+      "          </div>"
+    ],
+    [
+      19,
+      "    </div> <!-- End Toc Wrapper -->"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "    <div id=\"content\">"
+    ],
+    [
+      19,
+      "<a id=\"a\"></a>"
+    ],
+    [
+      19,
+      "<h2>A</h2>"
+    ],
+    [
+      19,
+      ""
+    ],
+    [
+      19,
+      "<ul>"
+    ],
+    [
+      30,
+      "   <ul>"
+    ],
+    [
+      36,
+      "   </ul></li>"
+    ],
+    [
+      48,
+      "   <ul>"
+    ],
+    [
+      75,
+      "   </ul></li>"
+    ],
+    [
+      80,
+      "   <ul>"
+    ],
+    [
+      81,
+      "   </ul></li>"
+    ],
+    [
+      82,
+      "   <ul>"
+    ],
+    [
+      85,
+      "   </ul></li>"
+    ],
+    [
+      87,
+      "   <ul>"
+    ],
+    [
+      88,
+      "   </ul></li>"
+    ],
+    [
+      94,
+      "   <ul>"
+    ],
+    [
+      95,
+      "   </ul></li>"
+    ],
+    [
+      98,
+      "   <ul>"
+    ],
+    [
+      102,
+      "   </ul></li>"
+    ],
+    [
+      122,
+      "   <ul>"
+    ],
+    [
+      124,
+      "   </ul></li>"
+    ],
+    [
+      129,
+      "   <ul>"
+    ],
+    [
+      130,
+      "   </ul></li>"
+    ],
+    [
+      140,
+      "   <ul>"
+    ],
+    [
+      145,
+      "   </ul></li>"
+    ],
+    [
+      147,
+      "   <ul>"
+    ],
+    [
+      148,
+      "   </ul></li>"
+    ],
+    [
+      156,
+      "   <ul>"
+    ],
+    [
+      158,
+      "   </ul></li>"
+    ],
+    [
+      160,
+      "   <ul>"
+    ],
+    [
+      161,
+      "   </ul></li>"
+    ],
+    [
+      162,
+      "   <ul>"
+    ],
+    [
+      168,
+      "   </ul></li>"
+    ],
+    [
+      169,
+      "   <ul>"
+    ],
+    [
+      172,
+      "   </ul></li>"
+    ],
+    [
+      173,
+      "   <ul>"
+    ],
+    [
+      177,
+      "   </ul></li>"
+    ],
+    [
+      184,
+      "   <ul>"
+    ],
+    [
+      185,
+      "   </ul></li>"
+    ],
+    [
+      187,
+      "   <ul>"
+    ],
+    [
+      189,
+      "   </ul></li>"
+    ],
+    [
+      190,
+      "   <ul>"
+    ],
+    [
+      191,
+      "   </ul></li>"
+    ],
+    [
+      192,
+      "   <ul>"
+    ],
+    [
+      199,
+      "   </ul></li>"
+    ],
+    [
+      200,
+      "   <ul>"
+    ],
+    [
+      209,
+      "   </ul></li>"
+    ],
+    [
+      210,
+      "   <ul>"
+    ],
+    [
+      215,
+      "   </ul></li>"
+    ],
+    [
+      219,
+      "   <ul>"
+    ],
+    [
+      220,
+      "   </ul></li>"
+    ],
+    [
+      223,
+      "   <ul>"
+    ],
+    [
+      224,
+      "   </ul></li>"
+    ],
+    [
+      227,
+      "   <ul>"
+    ],
+    [
+      237,
+      "   </ul></li>"
+    ],
+    [
+      243,
+      "   <ul>"
+    ],
+    [
+      245,
+      "   </ul></li>"
+    ],
+    [
+      255,
+      "   <ul>"
+    ],
+    [
+      256,
+      "   </ul></li>"
+    ],
+    [
+      258,
+      "   <ul>"
+    ],
+    [
+      261,
+      "   </ul></li>"
+    ],
+    [
+      262,
+      "   <ul>"
+    ],
+    [
+      263,
+      "   </ul></li>"
+    ],
+    [
+      265,
+      "   <ul>"
+    ],
+    [
+      268,
+      "   </ul></li>"
+    ],
+    [
+      270,
+      "</ul>"
+    ],
+    [
+      270,
+      "<a id=\"b\"></a>"
+    ],
+    [
+      270,
+      "<hr />"
+    ],
+    [
+      270,
+      "<h2>B <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      270,
+      "<ul>"
+    ],
+    [
+      279,
+      "   <ul>"
+    ],
+    [
+      280,
+      "   </ul></li>"
+    ],
+    [
+      286,
+      "   <ul>"
+    ],
+    [
+      287,
+      "   </ul></li>"
+    ],
+    [
+      288,
+      "   <ul>"
+    ],
+    [
+      289,
+      "   </ul></li>"
+    ],
+    [
+      304,
+      "   <ul>"
+    ],
+    [
+      306,
+      "   </ul></li>"
+    ],
+    [
+      307,
+      "   <ul>"
+    ],
+    [
+      308,
+      "   </ul></li>"
+    ],
+    [
+      311,
+      "   <ul>"
+    ],
+    [
+      318,
+      "   </ul></li>"
+    ],
+    [
+      319,
+      "   <ul>"
+    ],
+    [
+      320,
+      "   </ul></li>"
+    ],
+    [
+      330,
+      "   <ul>"
+    ],
+    [
+      331,
+      "   </ul></li>"
+    ],
+    [
+      332,
+      "   <ul>"
+    ],
+    [
+      333,
+      "   </ul></li>"
+    ],
+    [
+      336,
+      "   <ul>"
+    ],
+    [
+      337,
+      "   </ul></li>"
+    ],
+    [
+      342,
+      "   <ul>"
+    ],
+    [
+      344,
+      "   </ul></li>"
+    ],
+    [
+      348,
+      "   <ul>"
+    ],
+    [
+      349,
+      "   </ul></li>"
+    ],
+    [
+      356,
+      "   <ul>"
+    ],
+    [
+      362,
+      "   </ul></li>"
+    ],
+    [
+      369,
+      "   <ul>"
+    ],
+    [
+      370,
+      "   </ul></li>"
+    ],
+    [
+      371,
+      "</ul>"
+    ],
+    [
+      371,
+      "<a id=\"c\"></a>"
+    ],
+    [
+      371,
+      "<hr />"
+    ],
+    [
+      371,
+      "<h2>C <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      371,
+      "<ul>"
+    ],
+    [
+      387,
+      "   <ul>"
+    ],
+    [
+      388,
+      "   </ul></li>"
+    ],
+    [
+      393,
+      "   <ul>"
+    ],
+    [
+      405,
+      "   </ul></li>"
+    ],
+    [
+      412,
+      "   <ul>"
+    ],
+    [
+      413,
+      "   </ul></li>"
+    ],
+    [
+      414,
+      "   <ul>"
+    ],
+    [
+      415,
+      "   </ul></li>"
+    ],
+    [
+      418,
+      "   <ul>"
+    ],
+    [
+      419,
+      "   </ul></li>"
+    ],
+    [
+      425,
+      "   <ul>"
+    ],
+    [
+      426,
+      "   </ul></li>"
+    ],
+    [
+      428,
+      "   <ul>"
+    ],
+    [
+      429,
+      "   </ul></li>"
+    ],
+    [
+      431,
+      "   <ul>"
+    ],
+    [
+      463,
+      "   </ul></li>"
+    ],
+    [
+      488,
+      "   <ul>"
+    ],
+    [
+      490,
+      "   </ul></li>"
+    ],
+    [
+      495,
+      "   <ul>"
+    ],
+    [
+      496,
+      "   </ul></li>"
+    ],
+    [
+      504,
+      "   <ul>"
+    ],
+    [
+      505,
+      "   </ul></li>"
+    ],
+    [
+      508,
+      "   <ul>"
+    ],
+    [
+      509,
+      "   </ul></li>"
+    ],
+    [
+      512,
+      "   <ul>"
+    ],
+    [
+      514,
+      "   </ul></li>"
+    ],
+    [
+      518,
+      "   <ul>"
+    ],
+    [
+      519,
+      "   </ul></li>"
+    ],
+    [
+      525,
+      "   <ul>"
+    ],
+    [
+      527,
+      "   </ul></li>"
+    ],
+    [
+      532,
+      "   <ul>"
+    ],
+    [
+      534,
+      "   </ul></li>"
+    ],
+    [
+      535,
+      "   <ul>"
+    ],
+    [
+      536,
+      "   </ul></li>"
+    ],
+    [
+      538,
+      "   <ul>"
+    ],
+    [
+      547,
+      "   </ul></li>"
+    ],
+    [
+      550,
+      "   <ul>"
+    ],
+    [
+      551,
+      "   </ul></li>"
+    ],
+    [
+      552,
+      "   <ul>"
+    ],
+    [
+      553,
+      "   </ul></li>"
+    ],
+    [
+      554,
+      "   <ul>"
+    ],
+    [
+      562,
+      "   </ul></li>"
+    ],
+    [
+      564,
+      "   <ul>"
+    ],
+    [
+      565,
+      "   </ul></li>"
+    ],
+    [
+      571,
+      "   <ul>"
+    ],
+    [
+      573,
+      "   </ul></li>"
+    ],
+    [
+      582,
+      "   <ul>"
+    ],
+    [
+      583,
+      "   </ul></li>"
+    ],
+    [
+      590,
+      "   <ul>"
+    ],
+    [
+      592,
+      "   </ul></li>"
+    ],
+    [
+      605,
+      "   <ul>"
+    ],
+    [
+      606,
+      "   </ul></li>"
+    ],
+    [
+      614,
+      "   <ul>"
+    ],
+    [
+      615,
+      "   </ul></li>"
+    ],
+    [
+      618,
+      "</ul>"
+    ],
+    [
+      618,
+      "<a id=\"d\"></a>"
+    ],
+    [
+      618,
+      "<hr />"
+    ],
+    [
+      618,
+      "<h2>D <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      618,
+      "<ul>"
+    ],
+    [
+      623,
+      "   <ul>"
+    ],
+    [
+      627,
+      "   </ul></li>"
+    ],
+    [
+      628,
+      "   <ul>"
+    ],
+    [
+      629,
+      "   </ul></li>"
+    ],
+    [
+      635,
+      "   <ul>"
+    ],
+    [
+      636,
+      "   </ul></li>"
+    ],
+    [
+      638,
+      "   <ul>"
+    ],
+    [
+      640,
+      "   </ul></li>"
+    ],
+    [
+      642,
+      "   <ul>"
+    ],
+    [
+      646,
+      "   </ul></li>"
+    ],
+    [
+      647,
+      "   <ul>"
+    ],
+    [
+      648,
+      "   </ul></li>"
+    ],
+    [
+      657,
+      "   <ul>"
+    ],
+    [
+      659,
+      "   </ul></li>"
+    ],
+    [
+      661,
+      "   <ul>"
+    ],
+    [
+      663,
+      "   </ul></li>"
+    ],
+    [
+      670,
+      "   <ul>"
+    ],
+    [
+      680,
+      "   </ul></li>"
+    ],
+    [
+      687,
+      "   <ul>"
+    ],
+    [
+      689,
+      "   </ul></li>"
+    ],
+    [
+      690,
+      "   <ul>"
+    ],
+    [
+      692,
+      "   </ul></li>"
+    ],
+    [
+      693,
+      "   <ul>"
+    ],
+    [
+      696,
+      "   </ul></li>"
+    ],
+    [
+      698,
+      "   <ul>"
+    ],
+    [
+      700,
+      "   </ul></li>"
+    ],
+    [
+      713,
+      "   <ul>"
+    ],
+    [
+      719,
+      "   </ul></li>"
+    ],
+    [
+      720,
+      "   <ul>"
+    ],
+    [
+      721,
+      "   </ul></li>"
+    ],
+    [
+      728,
+      "   <ul>"
+    ],
+    [
+      730,
+      "   </ul></li>"
+    ],
+    [
+      731,
+      "   <ul>"
+    ],
+    [
+      732,
+      "   </ul></li>"
+    ],
+    [
+      733,
+      "   <ul>"
+    ],
+    [
+      741,
+      "   </ul></li>"
+    ],
+    [
+      761,
+      "</ul>"
+    ],
+    [
+      761,
+      "<a id=\"e\"></a>"
+    ],
+    [
+      761,
+      "<hr />"
+    ],
+    [
+      761,
+      "<h2>E <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      761,
+      "<ul>"
+    ],
+    [
+      765,
+      "   <ul>"
+    ],
+    [
+      767,
+      "   </ul></li>"
+    ],
+    [
+      769,
+      "   <ul>"
+    ],
+    [
+      772,
+      "   </ul></li>"
+    ],
+    [
+      779,
+      "   <ul>"
+    ],
+    [
+      781,
+      "   </ul></li>"
+    ],
+    [
+      786,
+      "   <ul>"
+    ],
+    [
+      791,
+      "   </ul></li>"
+    ],
+    [
+      794,
+      "   <ul>"
+    ],
+    [
+      798,
+      "   </ul></li>"
+    ],
+    [
+      799,
+      "   <ul>"
+    ],
+    [
+      802,
+      "   </ul></li>"
+    ],
+    [
+      806,
+      "   <ul>"
+    ],
+    [
+      807,
+      "   </ul></li>"
+    ],
+    [
+      818,
+      "   <ul>"
+    ],
+    [
+      832,
+      "   </ul></li>"
+    ],
+    [
+      835,
+      "   <ul>"
+    ],
+    [
+      837,
+      "   </ul></li>"
+    ],
+    [
+      846,
+      "   <ul>"
+    ],
+    [
+      863,
+      "   </ul></li>"
+    ],
+    [
+      865,
+      "   <ul>"
+    ],
+    [
+      866,
+      "   </ul></li>"
+    ],
+    [
+      867,
+      "   <ul>"
+    ],
+    [
+      886,
+      "   </ul></li>"
+    ],
+    [
+      889,
+      "   <ul>"
+    ],
+    [
+      890,
+      "   </ul></li>"
+    ],
+    [
+      892,
+      "   <ul>"
+    ],
+    [
+      893,
+      "   </ul></li>"
+    ],
+    [
+      895,
+      "   <ul>"
+    ],
+    [
+      898,
+      "   </ul></li>"
+    ],
+    [
+      899,
+      "   <ul>"
+    ],
+    [
+      902,
+      "   </ul></li>"
+    ],
+    [
+      908,
+      "   <ul>"
+    ],
+    [
+      910,
+      "   </ul></li>"
+    ],
+    [
+      916,
+      "   <ul>"
+    ],
+    [
+      918,
+      "   </ul></li>"
+    ],
+    [
+      919,
+      "   <ul>"
+    ],
+    [
+      923,
+      "   </ul></li>"
+    ],
+    [
+      925,
+      "   <ul>"
+    ],
+    [
+      926,
+      "   </ul></li>"
+    ],
+    [
+      929,
+      "</ul>"
+    ],
+    [
+      929,
+      "<a id=\"f\"></a>"
+    ],
+    [
+      929,
+      "<hr />"
+    ],
+    [
+      929,
+      "<h2>F <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      929,
+      "<ul>"
+    ],
+    [
+      931,
+      "   <ul>"
+    ],
+    [
+      932,
+      "   </ul></li>"
+    ],
+    [
+      943,
+      "   <ul>"
+    ],
+    [
+      950,
+      "   </ul></li>"
+    ],
+    [
+      951,
+      "   <ul>"
+    ],
+    [
+      966,
+      "   </ul></li>"
+    ],
+    [
+      967,
+      "   <ul>"
+    ],
+    [
+      982,
+      "   </ul></li>"
+    ],
+    [
+      989,
+      "   <ul>"
+    ],
+    [
+      991,
+      "   </ul></li>"
+    ],
+    [
+      992,
+      "   <ul>"
+    ],
+    [
+      994,
+      "   </ul></li>"
+    ],
+    [
+      1005,
+      "   <ul>"
+    ],
+    [
+      1007,
+      "   </ul></li>"
+    ],
+    [
+      1012,
+      "   <ul>"
+    ],
+    [
+      1013,
+      "   </ul></li>"
+    ],
+    [
+      1022,
+      "   <ul>"
+    ],
+    [
+      1028,
+      "   </ul></li>"
+    ],
+    [
+      1030,
+      "   <ul>"
+    ],
+    [
+      1032,
+      "   </ul></li>"
+    ],
+    [
+      1033,
+      "   <ul>"
+    ],
+    [
+      1036,
+      "   </ul></li>"
+    ],
+    [
+      1039,
+      "   <ul>"
+    ],
+    [
+      1042,
+      "   </ul></li>"
+    ],
+    [
+      1045,
+      "   <ul>"
+    ],
+    [
+      1046,
+      "   </ul></li>"
+    ],
+    [
+      1046,
+      "</ul>"
+    ],
+    [
+      1046,
+      "<a id=\"g\"></a>"
+    ],
+    [
+      1046,
+      "<hr />"
+    ],
+    [
+      1046,
+      "<h2>G <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1046,
+      "<ul>"
+    ],
+    [
+      1047,
+      "   <ul>"
+    ],
+    [
+      1048,
+      "   </ul></li>"
+    ],
+    [
+      1051,
+      "   <ul>"
+    ],
+    [
+      1054,
+      "   </ul></li>"
+    ],
+    [
+      1055,
+      "   <ul>"
+    ],
+    [
+      1058,
+      "   </ul></li>"
+    ],
+    [
+      1065,
+      "   <ul>"
+    ],
+    [
+      1066,
+      "   </ul></li>"
+    ],
+    [
+      1069,
+      "   <ul>"
+    ],
+    [
+      1073,
+      "   </ul></li>"
+    ],
+    [
+      1075,
+      "   <ul>"
+    ],
+    [
+      1078,
+      "   </ul></li>"
+    ],
+    [
+      1081,
+      "   <ul>"
+    ],
+    [
+      1082,
+      "   </ul></li>"
+    ],
+    [
+      1089,
+      "   <ul>"
+    ],
+    [
+      1091,
+      "   </ul></li>"
+    ],
+    [
+      1092,
+      "   <ul>"
+    ],
+    [
+      1093,
+      "   </ul></li>"
+    ],
+    [
+      1094,
+      "   <ul>"
+    ],
+    [
+      1099,
+      "   </ul></li>"
+    ],
+    [
+      1102,
+      "   <ul>"
+    ],
+    [
+      1103,
+      "   </ul></li>"
+    ],
+    [
+      1104,
+      "   <ul>"
+    ],
+    [
+      1105,
+      "   </ul></li>"
+    ],
+    [
+      1109,
+      "   <ul>"
+    ],
+    [
+      1111,
+      "   </ul></li>"
+    ],
+    [
+      1120,
+      "</ul>"
+    ],
+    [
+      1120,
+      "<a id=\"h\"></a>"
+    ],
+    [
+      1120,
+      "<hr />"
+    ],
+    [
+      1120,
+      "<h2>H <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1120,
+      "<ul>"
+    ],
+    [
+      1123,
+      "   <ul>"
+    ],
+    [
+      1124,
+      "   </ul></li>"
+    ],
+    [
+      1139,
+      "   <ul>"
+    ],
+    [
+      1142,
+      "   </ul></li>"
+    ],
+    [
+      1143,
+      "   <ul>"
+    ],
+    [
+      1144,
+      "   </ul></li>"
+    ],
+    [
+      1153,
+      "   <ul>"
+    ],
+    [
+      1154,
+      "   </ul></li>"
+    ],
+    [
+      1158,
+      "   <ul>"
+    ],
+    [
+      1160,
+      "   </ul></li>"
+    ],
+    [
+      1163,
+      "   <ul>"
+    ],
+    [
+      1166,
+      "   </ul></li>"
+    ],
+    [
+      1177,
+      "   <ul>"
+    ],
+    [
+      1178,
+      "   </ul></li>"
+    ],
+    [
+      1184,
+      "   <ul>"
+    ],
+    [
+      1192,
+      "   </ul></li>"
+    ],
+    [
+      1197,
+      "   <ul>"
+    ],
+    [
+      1198,
+      "   </ul></li>"
+    ],
+    [
+      1200,
+      "</ul>"
+    ],
+    [
+      1200,
+      "<a id=\"i\"></a>"
+    ],
+    [
+      1200,
+      "<hr />"
+    ],
+    [
+      1200,
+      "<h2>I <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1200,
+      "<ul>"
+    ],
+    [
+      1210,
+      "   <ul>"
+    ],
+    [
+      1211,
+      "   </ul></li>"
+    ],
+    [
+      1212,
+      "   <ul>"
+    ],
+    [
+      1215,
+      "   </ul></li>"
+    ],
+    [
+      1219,
+      "   <ul>"
+    ],
+    [
+      1224,
+      "   </ul></li>"
+    ],
+    [
+      1240,
+      "   <ul>"
+    ],
+    [
+      1241,
+      "   </ul></li>"
+    ],
+    [
+      1244,
+      "   <ul>"
+    ],
+    [
+      1246,
+      "   </ul></li>"
+    ],
+    [
+      1248,
+      "   <ul>"
+    ],
+    [
+      1250,
+      "   </ul></li>"
+    ],
+    [
+      1252,
+      "   <ul>"
+    ],
+    [
+      1260,
+      "   </ul></li>"
+    ],
+    [
+      1263,
+      "   <ul>"
+    ],
+    [
+      1264,
+      "   </ul></li>"
+    ],
+    [
+      1273,
+      "   <ul>"
+    ],
+    [
+      1277,
+      "   </ul></li>"
+    ],
+    [
+      1278,
+      "   <ul>"
+    ],
+    [
+      1279,
+      "   </ul></li>"
+    ],
+    [
+      1280,
+      "   <ul>"
+    ],
+    [
+      1283,
+      "   </ul></li>"
+    ],
+    [
+      1289,
+      "   <ul>"
+    ],
+    [
+      1292,
+      "   </ul></li>"
+    ],
+    [
+      1301,
+      "   <ul>"
+    ],
+    [
+      1305,
+      "   </ul></li>"
+    ],
+    [
+      1312,
+      "   <ul>"
+    ],
+    [
+      1314,
+      "   </ul></li>"
+    ],
+    [
+      1315,
+      "   <ul>"
+    ],
+    [
+      1316,
+      "   </ul></li>"
+    ],
+    [
+      1320,
+      "</ul>"
+    ],
+    [
+      1320,
+      "<a id=\"j\"></a>"
+    ],
+    [
+      1320,
+      "<hr />"
+    ],
+    [
+      1320,
+      "<h2>J <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1320,
+      "<ul>"
+    ],
+    [
+      1325,
+      "   <ul>"
+    ],
+    [
+      1334,
+      "   </ul></li>"
+    ],
+    [
+      1342,
+      "   <ul>"
+    ],
+    [
+      1343,
+      "   </ul></li>"
+    ],
+    [
+      1347,
+      "   <ul>"
+    ],
+    [
+      1362,
+      "   </ul></li>"
+    ],
+    [
+      1363,
+      "   <ul>"
+    ],
+    [
+      1369,
+      "   </ul></li>"
+    ],
+    [
+      1370,
+      "   <ul>"
+    ],
+    [
+      1371,
+      "   </ul></li>"
+    ],
+    [
+      1371,
+      "</ul>"
+    ],
+    [
+      1371,
+      "<a id=\"k\"></a>"
+    ],
+    [
+      1371,
+      "<hr />"
+    ],
+    [
+      1371,
+      "<h2>K <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1371,
+      "<ul>"
+    ],
+    [
+      1372,
+      "   <ul>"
+    ],
+    [
+      1390,
+      "   </ul></li>"
+    ],
+    [
+      1397,
+      "   <ul>"
+    ],
+    [
+      1401,
+      "   </ul></li>"
+    ],
+    [
+      1406,
+      "   <ul>"
+    ],
+    [
+      1408,
+      "   </ul></li>"
+    ],
+    [
+      1411,
+      "</ul>"
+    ],
+    [
+      1411,
+      "<a id=\"l\"></a>"
+    ],
+    [
+      1411,
+      "<hr />"
+    ],
+    [
+      1411,
+      "<h2>L <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1411,
+      "<ul>"
+    ],
+    [
+      1423,
+      "   <ul>"
+    ],
+    [
+      1432,
+      "   </ul></li>"
+    ],
+    [
+      1434,
+      "   <ul>"
+    ],
+    [
+      1439,
+      "   </ul></li>"
+    ],
+    [
+      1440,
+      "   <ul>"
+    ],
+    [
+      1441,
+      "   </ul></li>"
+    ],
+    [
+      1448,
+      "   <ul>"
+    ],
+    [
+      1449,
+      "   </ul></li>"
+    ],
+    [
+      1453,
+      "   <ul>"
+    ],
+    [
+      1455,
+      "   </ul></li>"
+    ],
+    [
+      1459,
+      "   <ul>"
+    ],
+    [
+      1467,
+      "   </ul></li>"
+    ],
+    [
+      1475,
+      "   <ul>"
+    ],
+    [
+      1476,
+      "   </ul></li>"
+    ],
+    [
+      1477,
+      "   <ul>"
+    ],
+    [
+      1478,
+      "   </ul></li>"
+    ],
+    [
+      1480,
+      "   <ul>"
+    ],
+    [
+      1481,
+      "   </ul></li>"
+    ],
+    [
+      1484,
+      "   <ul>"
+    ],
+    [
+      1485,
+      "   </ul></li>"
+    ],
+    [
+      1486,
+      "   <ul>"
+    ],
+    [
+      1487,
+      "   </ul></li>"
+    ],
+    [
+      1491,
+      "   <ul>"
+    ],
+    [
+      1493,
+      "   </ul></li>"
+    ],
+    [
+      1499,
+      "   <ul>"
+    ],
+    [
+      1506,
+      "   </ul></li>"
+    ],
+    [
+      1507,
+      "   <ul>"
+    ],
+    [
+      1557,
+      "   </ul></li>"
+    ],
+    [
+      1558,
+      "   <ul>"
+    ],
+    [
+      1563,
+      "   </ul></li>"
+    ],
+    [
+      1564,
+      "   <ul>"
+    ],
+    [
+      1566,
+      "   </ul></li>"
+    ],
+    [
+      1567,
+      "   <ul>"
+    ],
+    [
+      1568,
+      "   </ul></li>"
+    ],
+    [
+      1579,
+      "   <ul>"
+    ],
+    [
+      1581,
+      "   </ul></li>"
+    ],
+    [
+      1585,
+      "   <ul>"
+    ],
+    [
+      1586,
+      "   </ul></li>"
+    ],
+    [
+      1589,
+      "   <ul>"
+    ],
+    [
+      1590,
+      "   </ul></li>"
+    ],
+    [
+      1591,
+      "</ul>"
+    ],
+    [
+      1591,
+      "<a id=\"m\"></a>"
+    ],
+    [
+      1591,
+      "<hr />"
+    ],
+    [
+      1591,
+      "<h2>M <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1591,
+      "<ul>"
+    ],
+    [
+      1598,
+      "   <ul>"
+    ],
+    [
+      1599,
+      "   </ul></li>"
+    ],
+    [
+      1600,
+      "   <ul>"
+    ],
+    [
+      1602,
+      "   </ul></li>"
+    ],
+    [
+      1603,
+      "   <ul>"
+    ],
+    [
+      1604,
+      "   </ul></li>"
+    ],
+    [
+      1623,
+      "   <ul>"
+    ],
+    [
+      1625,
+      "   </ul></li>"
+    ],
+    [
+      1627,
+      "   <ul>"
+    ],
+    [
+      1628,
+      "   </ul></li>"
+    ],
+    [
+      1629,
+      "   <ul>"
+    ],
+    [
+      1631,
+      "   </ul></li>"
+    ],
+    [
+      1633,
+      "   <ul>"
+    ],
+    [
+      1636,
+      "   </ul></li>"
+    ],
+    [
+      1637,
+      "   <ul>"
+    ],
+    [
+      1639,
+      "   </ul></li>"
+    ],
+    [
+      1640,
+      "   <ul>"
+    ],
+    [
+      1650,
+      "   </ul></li>"
+    ],
+    [
+      1653,
+      "   <ul>"
+    ],
+    [
+      1655,
+      "   </ul></li>"
+    ],
+    [
+      1659,
+      "   <ul>"
+    ],
+    [
+      1660,
+      "   </ul></li>"
+    ],
+    [
+      1664,
+      "   <ul>"
+    ],
+    [
+      1666,
+      "   </ul></li>"
+    ],
+    [
+      1667,
+      "   <ul>"
+    ],
+    [
+      1685,
+      "   </ul></li>"
+    ],
+    [
+      1688,
+      "   <ul>"
+    ],
+    [
+      1689,
+      "   </ul></li>"
+    ],
+    [
+      1693,
+      "   <ul>"
+    ],
+    [
+      1698,
+      "   </ul></li>"
+    ],
+    [
+      1702,
+      "   <ul>"
+    ],
+    [
+      1703,
+      "   </ul></li>"
+    ],
+    [
+      1704,
+      "   <ul>"
+    ],
+    [
+      1706,
+      "   </ul></li>"
+    ],
+    [
+      1715,
+      "   <ul>"
+    ],
+    [
+      1716,
+      "   </ul></li>"
+    ],
+    [
+      1717,
+      "   <ul>"
+    ],
+    [
+      1718,
+      "   </ul></li>"
+    ],
+    [
+      1721,
+      "   <ul>"
+    ],
+    [
+      1722,
+      "   </ul></li>"
+    ],
+    [
+      1726,
+      "   <ul>"
+    ],
+    [
+      1727,
+      "   </ul></li>"
+    ],
+    [
+      1728,
+      "   <ul>"
+    ],
+    [
+      1732,
+      "   </ul></li>"
+    ],
+    [
+      1736,
+      "   <ul>"
+    ],
+    [
+      1747,
+      "   </ul></li>"
+    ],
+    [
+      1748,
+      "   <ul>"
+    ],
+    [
+      1750,
+      "   </ul></li>"
+    ],
+    [
+      1754,
+      "   <ul>"
+    ],
+    [
+      1755,
+      "   </ul></li>"
+    ],
+    [
+      1762,
+      "   <ul>"
+    ],
+    [
+      1765,
+      "   </ul></li>"
+    ],
+    [
+      1770,
+      "   <ul>"
+    ],
+    [
+      1771,
+      "   </ul></li>"
+    ],
+    [
+      1781,
+      "   <ul>"
+    ],
+    [
+      1782,
+      "   </ul></li>"
+    ],
+    [
+      1785,
+      "   <ul>"
+    ],
+    [
+      1786,
+      "   </ul></li>"
+    ],
+    [
+      1793,
+      "   <ul>"
+    ],
+    [
+      1794,
+      "   </ul></li>"
+    ],
+    [
+      1796,
+      "   <ul>"
+    ],
+    [
+      1797,
+      "   </ul></li>"
+    ],
+    [
+      1801,
+      "   <ul>"
+    ],
+    [
+      1804,
+      "   </ul></li>"
+    ],
+    [
+      1807,
+      "   <ul>"
+    ],
+    [
+      1808,
+      "   </ul></li>"
+    ],
+    [
+      1813,
+      "   <ul>"
+    ],
+    [
+      1814,
+      "   </ul></li>"
+    ],
+    [
+      1820,
+      "   <ul>"
+    ],
+    [
+      1823,
+      "   </ul></li>"
+    ],
+    [
+      1825,
+      "</ul>"
+    ],
+    [
+      1825,
+      "<a id=\"n\"></a>"
+    ],
+    [
+      1825,
+      "<hr />"
+    ],
+    [
+      1825,
+      "<h2>N <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1825,
+      "<ul>"
+    ],
+    [
+      1832,
+      "   <ul>"
+    ],
+    [
+      1836,
+      "   </ul></li>"
+    ],
+    [
+      1839,
+      "   <ul>"
+    ],
+    [
+      1840,
+      "   </ul></li>"
+    ],
+    [
+      1841,
+      "   <ul>"
+    ],
+    [
+      1842,
+      "   </ul></li>"
+    ],
+    [
+      1843,
+      "   <ul>"
+    ],
+    [
+      1844,
+      "   </ul></li>"
+    ],
+    [
+      1845,
+      "   <ul>"
+    ],
+    [
+      1849,
+      "   </ul></li>"
+    ],
+    [
+      1852,
+      "   <ul>"
+    ],
+    [
+      1853,
+      "   </ul></li>"
+    ],
+    [
+      1865,
+      "   <ul>"
+    ],
+    [
+      1868,
+      "   </ul></li>"
+    ],
+    [
+      1871,
+      "   <ul>"
+    ],
+    [
+      1874,
+      "   </ul></li>"
+    ],
+    [
+      1877,
+      "   <ul>"
+    ],
+    [
+      1879,
+      "   </ul></li>"
+    ],
+    [
+      1884,
+      "   <ul>"
+    ],
+    [
+      1885,
+      "   </ul></li>"
+    ],
+    [
+      1887,
+      "   <ul>"
+    ],
+    [
+      1891,
+      "   </ul></li>"
+    ],
+    [
+      1896,
+      "   <ul>"
+    ],
+    [
+      1897,
+      "   </ul></li>"
+    ],
+    [
+      1898,
+      "</ul>"
+    ],
+    [
+      1898,
+      "<a id=\"o\"></a>"
+    ],
+    [
+      1898,
+      "<hr />"
+    ],
+    [
+      1898,
+      "<h2>O <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1898,
+      "<ul>"
+    ],
+    [
+      1901,
+      "   <ul>"
+    ],
+    [
+      1902,
+      "   </ul></li>"
+    ],
+    [
+      1903,
+      "   <ul>"
+    ],
+    [
+      1904,
+      "   </ul></li>"
+    ],
+    [
+      1906,
+      "   <ul>"
+    ],
+    [
+      1907,
+      "   </ul></li>"
+    ],
+    [
+      1919,
+      "   <ul>"
+    ],
+    [
+      1921,
+      "   </ul></li>"
+    ],
+    [
+      1931,
+      "</ul>"
+    ],
+    [
+      1931,
+      "<a id=\"p\"></a>"
+    ],
+    [
+      1931,
+      "<hr />"
+    ],
+    [
+      1931,
+      "<h2>P <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      1931,
+      "<ul>"
+    ],
+    [
+      1938,
+      "   <ul>"
+    ],
+    [
+      1949,
+      "   </ul></li>"
+    ],
+    [
+      1961,
+      "   <ul>"
+    ],
+    [
+      1963,
+      "   </ul></li>"
+    ],
+    [
+      1965,
+      "   <ul>"
+    ],
+    [
+      1972,
+      "   </ul></li>"
+    ],
+    [
+      1977,
+      "   <ul>"
+    ],
+    [
+      1978,
+      "   </ul></li>"
+    ],
+    [
+      1981,
+      "   <ul>"
+    ],
+    [
+      1982,
+      "   </ul></li>"
+    ],
+    [
+      1988,
+      "   <ul>"
+    ],
+    [
+      1990,
+      "   </ul></li>"
+    ],
+    [
+      1998,
+      "   <ul>"
+    ],
+    [
+      1999,
+      "   </ul></li>"
+    ],
+    [
+      2000,
+      "   <ul>"
+    ],
+    [
+      2001,
+      "   </ul></li>"
+    ],
+    [
+      2005,
+      "   <ul>"
+    ],
+    [
+      2011,
+      "   </ul></li>"
+    ],
+    [
+      2015,
+      "   <ul>"
+    ],
+    [
+      2030,
+      "   </ul></li>"
+    ],
+    [
+      2031,
+      "   <ul>"
+    ],
+    [
+      2033,
+      "   </ul></li>"
+    ],
+    [
+      2036,
+      "   <ul>"
+    ],
+    [
+      2037,
+      "   </ul></li>"
+    ],
+    [
+      2044,
+      "   <ul>"
+    ],
+    [
+      2046,
+      "   </ul></li>"
+    ],
+    [
+      2047,
+      "   <ul>"
+    ],
+    [
+      2048,
+      "   </ul></li>"
+    ],
+    [
+      2054,
+      "   <ul>"
+    ],
+    [
+      2055,
+      "   </ul></li>"
+    ],
+    [
+      2065,
+      "   <ul>"
+    ],
+    [
+      2067,
+      "   </ul></li>"
+    ],
+    [
+      2069,
+      "   <ul>"
+    ],
+    [
+      2070,
+      "   </ul></li>"
+    ],
+    [
+      2072,
+      "   <ul>"
+    ],
+    [
+      2073,
+      "   </ul></li>"
+    ],
+    [
+      2077,
+      "   <ul>"
+    ],
+    [
+      2078,
+      "   </ul></li>"
+    ],
+    [
+      2088,
+      "   <ul>"
+    ],
+    [
+      2089,
+      "   </ul></li>"
+    ],
+    [
+      2094,
+      "   <ul>"
+    ],
+    [
+      2096,
+      "   </ul></li>"
+    ],
+    [
+      2111,
+      "   <ul>"
+    ],
+    [
+      2112,
+      "   </ul></li>"
+    ],
+    [
+      2113,
+      "   <ul>"
+    ],
+    [
+      2116,
+      "   </ul></li>"
+    ],
+    [
+      2117,
+      "   <ul>"
+    ],
+    [
+      2118,
+      "   </ul></li>"
+    ],
+    [
+      2124,
+      "   <ul>"
+    ],
+    [
+      2126,
+      "   </ul></li>"
+    ],
+    [
+      2135,
+      "   <ul>"
+    ],
+    [
+      2136,
+      "   </ul></li>"
+    ],
+    [
+      2139,
+      "   <ul>"
+    ],
+    [
+      2140,
+      "   </ul></li>"
+    ],
+    [
+      2148,
+      "</ul>"
+    ],
+    [
+      2148,
+      "<a id=\"q\"></a>"
+    ],
+    [
+      2148,
+      "<hr />"
+    ],
+    [
+      2148,
+      "<h2>Q <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2148,
+      "<ul>"
+    ],
+    [
+      2150,
+      "   <ul>"
+    ],
+    [
+      2152,
+      "   </ul></li>"
+    ],
+    [
+      2154,
+      "   <ul>"
+    ],
+    [
+      2166,
+      "   </ul></li>"
+    ],
+    [
+      2167,
+      "   <ul>"
+    ],
+    [
+      2180,
+      "   </ul></li>"
+    ],
+    [
+      2182,
+      "   <ul>"
+    ],
+    [
+      2184,
+      "   </ul></li>"
+    ],
+    [
+      2185,
+      "</ul>"
+    ],
+    [
+      2185,
+      "<a id=\"r\"></a>"
+    ],
+    [
+      2185,
+      "<hr />"
+    ],
+    [
+      2185,
+      "<h2>R <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2185,
+      "<ul>"
+    ],
+    [
+      2186,
+      "   <ul>"
+    ],
+    [
+      2188,
+      "   </ul></li>"
+    ],
+    [
+      2190,
+      "   <ul>"
+    ],
+    [
+      2191,
+      "   </ul></li>"
+    ],
+    [
+      2194,
+      "   <ul>"
+    ],
+    [
+      2195,
+      "   </ul></li>"
+    ],
+    [
+      2196,
+      "   <ul>"
+    ],
+    [
+      2198,
+      "   </ul></li>"
+    ],
+    [
+      2201,
+      "   <ul>"
+    ],
+    [
+      2207,
+      "   </ul></li>"
+    ],
+    [
+      2210,
+      "   <ul>"
+    ],
+    [
+      2216,
+      "   </ul></li>"
+    ],
+    [
+      2218,
+      "   <ul>"
+    ],
+    [
+      2222,
+      "   </ul></li>"
+    ],
+    [
+      2223,
+      "   <ul>"
+    ],
+    [
+      2226,
+      "   </ul></li>"
+    ],
+    [
+      2231,
+      "   <ul>"
+    ],
+    [
+      2233,
+      "   </ul></li>"
+    ],
+    [
+      2238,
+      "   <ul>"
+    ],
+    [
+      2239,
+      "   </ul></li>"
+    ],
+    [
+      2240,
+      "   <ul>"
+    ],
+    [
+      2242,
+      "   </ul></li>"
+    ],
+    [
+      2246,
+      "   <ul>"
+    ],
+    [
+      2247,
+      "   </ul></li>"
+    ],
+    [
+      2248,
+      "   <ul>"
+    ],
+    [
+      2249,
+      "   </ul></li>"
+    ],
+    [
+      2251,
+      "   <ul>"
+    ],
+    [
+      2262,
+      "   </ul></li>"
+    ],
+    [
+      2276,
+      "   <ul>"
+    ],
+    [
+      2277,
+      "   </ul></li>"
+    ],
+    [
+      2285,
+      "   <ul>"
+    ],
+    [
+      2291,
+      "   </ul></li>"
+    ],
+    [
+      2294,
+      "   <ul>"
+    ],
+    [
+      2295,
+      "   </ul></li>"
+    ],
+    [
+      2296,
+      "   <ul>"
+    ],
+    [
+      2297,
+      "   </ul></li>"
+    ],
+    [
+      2311,
+      "   <ul>"
+    ],
+    [
+      2313,
+      "   </ul></li>"
+    ],
+    [
+      2315,
+      "</ul>"
+    ],
+    [
+      2315,
+      "<a id=\"s\"></a>"
+    ],
+    [
+      2315,
+      "<hr />"
+    ],
+    [
+      2315,
+      "<h2>S <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2315,
+      "<ul>"
+    ],
+    [
+      2341,
+      "   <ul>"
+    ],
+    [
+      2342,
+      "   </ul></li>"
+    ],
+    [
+      2344,
+      "   <ul>"
+    ],
+    [
+      2348,
+      "   </ul></li>"
+    ],
+    [
+      2350,
+      "   <ul>"
+    ],
+    [
+      2352,
+      "   </ul></li>"
+    ],
+    [
+      2353,
+      "   <ul>"
+    ],
+    [
+      2354,
+      "   </ul></li>"
+    ],
+    [
+      2359,
+      "   <ul>"
+    ],
+    [
+      2360,
+      "   </ul></li>"
+    ],
+    [
+      2364,
+      "   <ul>"
+    ],
+    [
+      2367,
+      "   </ul></li>"
+    ],
+    [
+      2368,
+      "   <ul>"
+    ],
+    [
+      2370,
+      "   </ul></li>"
+    ],
+    [
+      2378,
+      "   <ul>"
+    ],
+    [
+      2380,
+      "   </ul></li>"
+    ],
+    [
+      2381,
+      "   <ul>"
+    ],
+    [
+      2382,
+      "   </ul></li>"
+    ],
+    [
+      2386,
+      "   <ul>"
+    ],
+    [
+      2387,
+      "   </ul></li>"
+    ],
+    [
+      2393,
+      "   <ul>"
+    ],
+    [
+      2399,
+      "   </ul></li>"
+    ],
+    [
+      2400,
+      "   <ul>"
+    ],
+    [
+      2401,
+      "   </ul></li>"
+    ],
+    [
+      2406,
+      "   <ul>"
+    ],
+    [
+      2414,
+      "   </ul></li>"
+    ],
+    [
+      2417,
+      "   <ul>"
+    ],
+    [
+      2418,
+      "   </ul></li>"
+    ],
+    [
+      2425,
+      "   <ul>"
+    ],
+    [
+      2426,
+      "   </ul></li>"
+    ],
+    [
+      2431,
+      "   <ul>"
+    ],
+    [
+      2432,
+      "   </ul></li>"
+    ],
+    [
+      2433,
+      "   <ul>"
+    ],
+    [
+      2434,
+      "   </ul></li>"
+    ],
+    [
+      2436,
+      "   <ul>"
+    ],
+    [
+      2442,
+      "   </ul></li>"
+    ],
+    [
+      2444,
+      "   <ul>"
+    ],
+    [
+      2445,
+      "   </ul></li>"
+    ],
+    [
+      2447,
+      "   <ul>"
+    ],
+    [
+      2448,
+      "   </ul></li>"
+    ],
+    [
+      2449,
+      "   <ul>"
+    ],
+    [
+      2450,
+      "   </ul></li>"
+    ],
+    [
+      2451,
+      "   <ul>"
+    ],
+    [
+      2452,
+      "   </ul></li>"
+    ],
+    [
+      2472,
+      "   <ul>"
+    ],
+    [
+      2480,
+      "   </ul></li>"
+    ],
+    [
+      2482,
+      "   <ul>"
+    ],
+    [
+      2483,
+      "   </ul></li>"
+    ],
+    [
+      2487,
+      "   <ul>"
+    ],
+    [
+      2494,
+      "   </ul></li>"
+    ],
+    [
+      2501,
+      "   <ul>"
+    ],
+    [
+      2503,
+      "   </ul></li>"
+    ],
+    [
+      2514,
+      "   <ul>"
+    ],
+    [
+      2516,
+      "   </ul></li>"
+    ],
+    [
+      2520,
+      "   <ul>"
+    ],
+    [
+      2521,
+      "   </ul></li>"
+    ],
+    [
+      2528,
+      "   <ul>"
+    ],
+    [
+      2529,
+      "   </ul></li>"
+    ],
+    [
+      2533,
+      "   <ul>"
+    ],
+    [
+      2534,
+      "   </ul></li>"
+    ],
+    [
+      2539,
+      "</ul>"
+    ],
+    [
+      2539,
+      "<a id=\"t\"></a>"
+    ],
+    [
+      2539,
+      "<hr />"
+    ],
+    [
+      2539,
+      "<h2>T <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2539,
+      "<ul>"
+    ],
+    [
+      2541,
+      "   <ul>"
+    ],
+    [
+      2542,
+      "   </ul></li>"
+    ],
+    [
+      2547,
+      "   <ul>"
+    ],
+    [
+      2550,
+      "   </ul></li>"
+    ],
+    [
+      2555,
+      "   <ul>"
+    ],
+    [
+      2556,
+      "   </ul></li>"
+    ],
+    [
+      2559,
+      "   <ul>"
+    ],
+    [
+      2560,
+      "   </ul></li>"
+    ],
+    [
+      2563,
+      "   <ul>"
+    ],
+    [
+      2569,
+      "   </ul></li>"
+    ],
+    [
+      2583,
+      "   <ul>"
+    ],
+    [
+      2586,
+      "   </ul></li>"
+    ],
+    [
+      2588,
+      "   <ul>"
+    ],
+    [
+      2589,
+      "   </ul></li>"
+    ],
+    [
+      2596,
+      "   <ul>"
+    ],
+    [
+      2597,
+      "   </ul></li>"
+    ],
+    [
+      2609,
+      "   <ul>"
+    ],
+    [
+      2619,
+      "   </ul></li>"
+    ],
+    [
+      2632,
+      "   <ul>"
+    ],
+    [
+      2635,
+      "   </ul></li>"
+    ],
+    [
+      2635,
+      "</ul>"
+    ],
+    [
+      2635,
+      "<a id=\"u\"></a>"
+    ],
+    [
+      2635,
+      "<hr />"
+    ],
+    [
+      2635,
+      "<h2>U <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2635,
+      "<ul>"
+    ],
+    [
+      2636,
+      "   <ul>"
+    ],
+    [
+      2637,
+      "   </ul></li>"
+    ],
+    [
+      2645,
+      "   <ul>"
+    ],
+    [
+      2646,
+      "   </ul></li>"
+    ],
+    [
+      2647,
+      "   <ul>"
+    ],
+    [
+      2649,
+      "   </ul></li>"
+    ],
+    [
+      2649,
+      "</ul>"
+    ],
+    [
+      2649,
+      "<a id=\"v\"></a>"
+    ],
+    [
+      2649,
+      "<hr />"
+    ],
+    [
+      2649,
+      "<h2>V <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2649,
+      "<ul>"
+    ],
+    [
+      2655,
+      "   <ul>"
+    ],
+    [
+      2659,
+      "   </ul></li>"
+    ],
+    [
+      2668,
+      "   <ul>"
+    ],
+    [
+      2669,
+      "   </ul></li>"
+    ],
+    [
+      2671,
+      "   <ul>"
+    ],
+    [
+      2672,
+      "   </ul></li>"
+    ],
+    [
+      2679,
+      "   <ul>"
+    ],
+    [
+      2680,
+      "   </ul></li>"
+    ],
+    [
+      2680,
+      "</ul>"
+    ],
+    [
+      2680,
+      "<a id=\"w\"></a>"
+    ],
+    [
+      2680,
+      "<hr />"
+    ],
+    [
+      2680,
+      "<h2>W <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2680,
+      "<ul>"
+    ],
+    [
+      2690,
+      "   <ul>"
+    ],
+    [
+      2691,
+      "   </ul></li>"
+    ],
+    [
+      2692,
+      "   <ul>"
+    ],
+    [
+      2693,
+      "   </ul></li>"
+    ],
+    [
+      2706,
+      "   <ul>"
+    ],
+    [
+      2707,
+      "   </ul></li>"
+    ],
+    [
+      2708,
+      "   <ul>"
+    ],
+    [
+      2711,
+      "   </ul></li>"
+    ],
+    [
+      2718,
+      "   <ul>"
+    ],
+    [
+      2720,
+      "   </ul></li>"
+    ],
+    [
+      2723,
+      "</ul>"
+    ],
+    [
+      2723,
+      "<a id=\"x\"></a>"
+    ],
+    [
+      2723,
+      "<hr />"
+    ],
+    [
+      2723,
+      "<h2>X <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2723,
+      "<ul>"
+    ],
+    [
+      2726,
+      "</ul>"
+    ],
+    [
+      2726,
+      "<a id=\"y\"></a>"
+    ],
+    [
+      2726,
+      "<hr />"
+    ],
+    [
+      2726,
+      "<h2>Y <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2726,
+      "<ul>"
+    ],
+    [
+      2728,
+      "</ul>"
+    ],
+    [
+      2728,
+      "<a id=\"z\"></a>"
+    ],
+    [
+      2728,
+      "<hr />"
+    ],
+    [
+      2728,
+      "<h2>Z <a href=\"#pagetopright\" style=\"font-size: 10px; margin: 0px;\">[jump to top]</a></h2>"
+    ],
+    [
+      2728,
+      "<ul>"
+    ],
+    [
+      2730,
+      "   <ul>"
+    ],
+    [
+      2731,
+      "   </ul></li>"
+    ],
+    [
+      2732,
+      "   <ul>"
+    ],
+    [
+      2733,
+      "   </ul></li>"
+    ]
+  ],
+  "tail": [
+    "</ul>",
+    "<hr /><h3><a href=\"projected-contents.html\">Projected Table of Contents</a></h3>",
+    "    </div> <!-- End content --><!--DO NOT MODIFY THIS LINE AND BELOW-->",
+    "",
+    "    <div id=\"footer\" class=\"scroll-block\">",
+    "",
+    "      <div id=\"footer-menu\">",
+    "        <div class=\"menu-block\">",
+    "          <span class=\"listheader\"><i class=\"icon-book\"></i> Browse</span>",
+    "          <ul role=\"menu\">",
+    "            <li role=\"menuitem\"><a href=\"contents.html\">Table of Contents</a></li>",
+    "            <li role=\"menuitem\"><a href=\"new.html\">What's New</a></li>",
+    "            <li role=\"menuitem\"><a href=\"https://plato.stanford.edu/cgi-bin/encyclopedia/random\">Random Entry</a></li>",
+    "            <li role=\"menuitem\"><a href=\"published.html\">Chronological</a></li>",
+    "            <li role=\"menuitem\"><a href=\"archives/\">Archives</a></li>",
+    "          </ul>",
+    "        </div>",
+    "        <div class=\"menu-block\">",
+    "          <span class=\"listheader\"><i class=\"icon-info-sign\"></i> About</span>",
+    "          <ul role=\"menu\">",
+    "            <li role=\"menuitem\"><a href=\"info.html\">Editorial Information</a></li>",
+    "            <li role=\"menuitem\"><a href=\"about.html\">About the SEP</a></li>",
+    "            <li role=\"menuitem\"><a href=\"board.html\">Editorial Board</a></li>",
+    "            <li role=\"menuitem\"><a href=\"cite.html\">How to Cite the SEP</a></li>",
+    "            <li role=\"menuitem\"><a href=\"special-characters.html\">Special Characters</a></li>",
+    "            <li role=\"menuitem\"><a href=\"tools/\">Advanced Tools</a></li>",
+    "            <li role=\"menuitem\"><a href=\"accessibility.html\">Accessibility</a></li>",
+    "            <li role=\"menuitem\"><a href=\"contact.html\">Contact</a></li>",
+    "          </ul>",
+    "        </div>",
+    "        <div class=\"menu-block\">",
+    "          <span class=\"listheader\"><i class=\"icon-leaf\"></i> Support SEP</span>",
+    "          <ul role=\"menu\">",
+    "            <li role=\"menuitem\"><a href=\"support/\">Support the SEP</a></li>",
+    "            <li role=\"menuitem\"><a href=\"support/friends.html\">PDFs for SEP Friends</a></li>",
+    "            <li role=\"menuitem\"><a href=\"support/donate.html\">Make a Donation</a></li>",
+    "            <li role=\"menuitem\"><a href=\"support/sepia.html\">SEPIA for Libraries</a></li>",
+    "          </ul>",
+    "        </div>",
+    "      </div> <!-- End footer menu -->",
+    "",
+    "      <div id=\"mirrors\">",
+    "        <div id=\"mirror-info\">",
+    "          <span class=\"listheader\"><i class=\"icon-globe\"></i> Mirror Sites</span>",
+    "          <p>View this site from another server:</p>",
+    "        </div>",
+    "        <div class=\"btn-group open\">",
+    "          <a class=\"btn dropdown-toggle\" data-toggle=\"dropdown\" href=\"https://plato.stanford.edu/\">",
+    "            <span class=\"flag flag-usa\"></span> USA (Main Site) <span class=\"caret\"></span>",
+    "            <span class=\"mirror-source\">Philosophy, Stanford University</span>",
+    "          </a>",
+    "          <ul class=\"dropdown-menu\">",
+    "\t    <li><a href=\"mirrors.html\">Info about mirror sites</a></li>",
+    "          </ul>",
+    "        </div>",
+    "      </div> <!-- End mirrors -->",
+    "      ",
+    "      <div id=\"site-credits\">",
+    "        <p>The Stanford Encyclopedia of Philosophy is <a href=\"info.html#c\">copyright &copy; 2026</a> by <a href=\"https://mally.stanford.edu/\">The Metaphysics Research Lab</a>, Department of Philosophy, Stanford University</p>",
+    "        <p>Library of Congress Catalog Data: ISSN 1095-5054</p>",
+    "      </div> <!-- End site credits -->",
+    "",
+    "    </div> <!-- End footer -->",
+    "",
+    "  </div> <!-- End container -->",
+    "",
+    "   <!-- NOTE: Script required for drop-down button to work (mirrors). Sticky script required for ToC page. -->",
+    "  <script>",
+    "    $('.dropdown-toggle').dropdown();",
+    "      $(document).ready(function(){",
+    "      $(\".sticky\").sticky({topSpacing:0});",
+    "      });",
+    "  </script>",
+    "",
+    "</body>",
+    "</html>",
+    ""
+  ]
+}

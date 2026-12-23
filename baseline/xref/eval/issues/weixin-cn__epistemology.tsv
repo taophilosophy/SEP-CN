@@ -1,0 +1,50 @@
+p_id	type	finding	evidence	suggestion	status
+epistemology#d.p03	typo	「他们之间的差异」指代认知成功，应为「它们」	同句主语为「认知成功多种多样」	改「它们」；交 073 记录	open
+epistemology#d.p03	term	同篇「心理片段」（心理片段）与「心理片断」并用	1.1 节两处	统一「心理片段」	open
+epistemology#d.p27	typo	「次优性性」叠字	1.2 节	改「次优性」	open
+epistemology#d.p34	typo	「为真」前衍字「是」	1.3 节 MP-窄 说明段	删「是」	open
+epistemology#d.p42	term	同段「契约主义」与「契约论者」并用（contractualism）	1.5 节	统一「契约主义／契约主义者」并交 073 裁定	open
+epistemology#d.p44	wording	「对导致对…」双「对」不成句	1.5 节末	改写「进而导致对…的不同理解」	open
+epistemology#d.p55	term	赖尔 The Concept of Mind 通译《心的概念》	2.2 节	改《心的概念》并交 073 记录	open
+epistemology#d.p58	wording	「不过是出偶然」漏「于」	2.3 节	补正	open
+epistemology#d.p59	wording	语序错乱，应为「信念为真具有高客观概率」	2.3 节末	改写	open
+epistemology#d.p62	typo	引文内「to konw」拼写误（know）	2.3 节末	改 know	open
+epistemology#d.p84	punctuation	脚注标记后接逗号，句读断裂	3.3 节	删逗号或改句号	open
+epistemology#d.p84	wording	「所以（见…）」悬空，因果句未完	3.3 节	补正并调整引证位置	open
+epistemology#d.p91	wording	「你总都能」衍字（总／都）	3.3 透明性条	改「总能」	open
+epistemology#d.p93	punctuation	脚注标记后接逗号，句读断裂	3.3 必然性条	删逗号或改句号	open
+epistemology#d.p113	typo	脚注前残留数字「41」	4.1 节	删「41」	open
+epistemology#d.p113	wording	「看着」误用（应为「看作」），且句子成分残缺	4.1 节	改「看作」并重写句子	open
+epistemology#d.p121	wording	「看着」误用（应为「看作」）	4.1 节	改「看作」	open
+epistemology#d.p123	punctuation	半角冒号＋空格	4.1 节	改全角冒号	open
+epistemology#d.p133	wording	「除此之外」被截成「，之外」	4.2 节	补「除此」	open
+epistemology#d.p133	punctuation	ASCII 连字符代替破折号	4.2 节	改中文破折号	open
+epistemology#d.p144	wording	「其他信念 p1，p2…」把被辩护信念 p1 又列为其他信念	4.2 依赖性融贯主义条	改为 p2，…pn	open
+epistemology#d.p149	punctuation	「才能」与「为」之间多余空格	4.3 节	删空格	open
+epistemology#d.p162	typo	「杯种」应为「杯中」	5.1 节	改「杯中」	open
+epistemology#d.p162	wording	「当你看来」不成句	5.1 节	改「当在你看来」	open
+epistemology#d.p164	wording	「他们」指知识，应为「它们」；「感觉予料」非通行译名	5.1 节	改「它们」；「sense data」统一「感觉材料」交 073	open
+epistemology#d.p173	wording	句子成分残缺，「及其」后无谓语	5.3 节	重写	open
+epistemology#d.p190	punctuation	破折号中间夹空格	6.1 节	改标准破折号	open
+epistemology#d.p190	translation	误译：原文「is motivated by reasoning from some apparently conflicting features」＝由所论认知成功看似冲突的特征推出，非「明显是矛盾」	src Spring 2020 body.p165	重译该句	open
+epistemology#d.p205	wording	「…的事，来说，而不会是」插入语残缺	6.1 节 BKCA 评述	重写	open
+epistemology#d.p225	typo	「必」应为「比」	6.1 节末	改「比」	open
+epistemology#d.p251	person	Rogers Albritton 误作「荣格」（荣格＝Carl Jung）	6.5 节；src bib Albritton, Rogers	改「罗杰斯·奥尔布里顿」	open
+epistemology#d.p251	typo	「设象」应为「设想」	6.5 节	改「设想」	open
+epistemology#d.p252	wording	疑问句缺「是否」，语义不完整	6.5 节	改「…是否能做到这一点？」	open
+epistemology#d.p90	term	正文作「透明性」，注释 [34]/[37] 作「明见性」，同一术语两译	3.3 节 vs 注 34/37	统一并交 073 裁定	open
+epistemology#d.p301	person	Huemer 误作「休谟」（Hume）	注 42；src note-42	改「胡默」并交 073	open
+epistemology#d.p302	person	Van Cleve 前文作「范·克里夫」，此处省作「克里夫」	注 42	统一「范·克里夫」	open
+epistemology#d.p324	typo	「否者」应为「否则」	注 63	改「否则」	open
+epistemology#d.p251	person	Trump 通译「特朗普」	6.5 节	统一「特朗普」	open
+epistemology#d.p258	typo	「按点或还是」衍字「或」	注 5	改「按点还是按区间」	open
+epistemology#d.p271	term	同篇「假谷仓案例」与「谷仓立面案例」并用（fake barn／barn facade）	2.3 节 vs 注 18	统一「假谷仓」	open
+epistemology#d.p287	residue	英文「(Emphasis added)」未译且与「（重点补充）」重复	注 32	删英文括注	open
+epistemology#d.p01	structure	译者说明 3 段仍留在正文（front-matter 仅剥 1 段），致段序与对齐起点偏移	正文首 3 段	移入 front-matter 并重跑对齐	open
+epistemology#d.p261	structure	注 [8] 与注 [9] 合并在同一段	注释节	拆分为两条	open
+epistemology#d.p266	structure	注 [14] 被拆成两段（「见 Radford」／「1966, McGinn…」）	注释节	合并	open
+epistemology#d.p278	structure	注 [24] 被拆成两段（「…可能」／「是与之相关的一切」）	注释节	合并	open
+epistemology#d.p309	structure	注 [49] 在「如／何」处被拆断	注释节	合并	open
+epistemology#d.p86	structure	定义标签「E1」重复成独立段	3.3 节；d.p85 为 E1 全文，d.p86 仅「E1」	删重复标签段	open
+epistemology#d.p88	structure	定义标签「E2」重复成独立段	3.3 节；d.p87 为 E2 全文，d.p88 仅「E2」	删重复标签段	open
+epistemology#d.p193	structure	怀疑主义假说列表各条目后多出空项目符号「·」	6.1 节；d.p193/195/197/199 均为单独「·」（全篇 4 处）	删空项目符号	open

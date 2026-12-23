@@ -1,0 +1,213 @@
+{
+  "url": "https://taophilosophy.github.io/h/habermas/",
+  "wallMs": 17641,
+  "navError": null,
+  "mode": "scroll",
+  "totalSamples": 19563,
+  "sampleIntervalUs": 200,
+  "perf": {
+    "ttfb": 3437.400000035763,
+    "domContentLoaded": 8630.900000035763,
+    "load": 8636.400000035763,
+    "resources": 45,
+    "transferKB": 1665,
+    "byType": {
+      "script": {
+        "count": 10,
+        "transfer": 18458,
+        "duration": 20698.399999916553
+      },
+      "link": {
+        "count": 8,
+        "transfer": 67365,
+        "duration": 6761.100000023842
+      },
+      "img": {
+        "count": 1,
+        "transfer": 69848,
+        "duration": 1900.6000000238419
+      },
+      "css": {
+        "count": 25,
+        "transfer": 1488916,
+        "duration": 71107.19999992847
+      },
+      "other": {
+        "count": 1,
+        "transfer": 60333,
+        "duration": 762.5
+      }
+    }
+  },
+  "perfMetrics": {
+    "Timestamp": 525575.228871,
+    "AudioHandlers": 0,
+    "AudioWorkletProcessors": 0,
+    "Documents": 3,
+    "Frames": 3,
+    "JSEventListeners": 71,
+    "LayoutObjects": 2956,
+    "MediaKeySessions": 0,
+    "MediaKeys": 0,
+    "Nodes": 3360,
+    "Resources": 136,
+    "ContextLifecycleStateObservers": 10,
+    "V8PerContextDatas": 3,
+    "WorkerGlobalScopes": 0,
+    "UACSSResources": 0,
+    "RTCPeerConnections": 0,
+    "ResourceFetchers": 3,
+    "AdSubframes": 0,
+    "DetachedScriptStates": 0,
+    "ArrayBufferContents": 0,
+    "LayoutCount": 67,
+    "RecalcStyleCount": 268,
+    "LayoutDuration": 2.356558,
+    "RecalcStyleDuration": 0.126071,
+    "DevToolsCommandDuration": 0.002772,
+    "ScriptDuration": 0.14752,
+    "V8CompileDuration": 0.001668,
+    "TaskDuration": 4.302822,
+    "TaskOtherDuration": 1.668233,
+    "ThreadTime": 3.51848,
+    "ProcessTime": 6.401567,
+    "JSHeapUsedSize": 1337420,
+    "JSHeapTotalSize": 2621440,
+    "FirstMeaningfulPaint": 525563.127347,
+    "DomContentLoaded": 525566.258979,
+    "NavigationStart": 525557.628407
+  },
+  "events": {
+    "console": [],
+    "pageerror": [],
+    "requestfailed": [],
+    "badResponse": []
+  },
+  "topSelf": [
+    {
+      "fn": "(idle)",
+      "samples": 13348,
+      "pct": 68.2
+    },
+    {
+      "fn": "(program)",
+      "samples": 4665,
+      "pct": 23.8
+    },
+    {
+      "fn": "scrollTo",
+      "samples": 1191,
+      "pct": 6.1
+    },
+    {
+      "fn": "activate @ /js/toc.js:35",
+      "samples": 169,
+      "pct": 0.9
+    },
+    {
+      "fn": "updateTopState @ /js/theme.js:54",
+      "samples": 36,
+      "pct": 0.2
+    },
+    {
+      "fn": "absoluteTop @ /js/toc.js:30",
+      "samples": 36,
+      "pct": 0.2
+    },
+    {
+      "fn": "(anonymous) @ /js/toc.js:56",
+      "samples": 33,
+      "pct": 0.2
+    },
+    {
+      "fn": "update @ /js/toc.js:51",
+      "samples": 28,
+      "pct": 0.1
+    },
+    {
+      "fn": "(anonymous)",
+      "samples": 9,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/theme-init.js:3",
+      "samples": 6,
+      "pct": 0
+    },
+    {
+      "fn": "requestAnimationFrame",
+      "samples": 6,
+      "pct": 0
+    },
+    {
+      "fn": "getComputedStyle",
+      "samples": 6,
+      "pct": 0
+    },
+    {
+      "fn": "setTimeout",
+      "samples": 5,
+      "pct": 0
+    },
+    {
+      "fn": "(garbage collector)",
+      "samples": 4,
+      "pct": 0
+    },
+    {
+      "fn": "isProbablyReaderable",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "querySelectorAll",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "window.addEventListener.passive @ /js/theme.js:59",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "initialize",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/nav.js:1",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "markCurrent @ /js/nav.js:197",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "scrollActiveIntoView @ /js/nav.js:225",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "setMode @ /js/catalog.js:14",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "safeDecode @ /js/toc.js:9",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/toc.js:25",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/medium-zoom.min.js:2",
+      "samples": 1,
+      "pct": 0
+    }
+  ]
+}

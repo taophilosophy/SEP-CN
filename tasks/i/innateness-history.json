@@ -1,0 +1,25 @@
+{
+  "slug": "innateness-history",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:46Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 27, 2019",
+    "archive_edition": "Summer 2024",
+    "sha256": "aeb6f6ce0334178c9f43bd486e9cdc9e990210a731545c5b7f2f07d79f9bae78"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/i/innateness-history.md"
+  ],
+  "scope_files": [
+    "en/i/innateness-history.md"
+  ]
+}

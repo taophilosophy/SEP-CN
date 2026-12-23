@@ -1,0 +1,706 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "batch": "b2",
+  "slice": "sq5",
+  "date": "2026-12-10",
+  "owner": "sq5",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 65,
+  "slugs": {
+    "critical-thinking": {
+      "new_terms": [
+        {
+          "key": "anchored instruction",
+          "translation": "抛锚式教学",
+          "definition": "以录像故事为宏观背景、让学生在真实情境中界定并解决复杂问题的教学方式（CTGV 提出）。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：critical thinking",
+          "anchor": "critical-thinking",
+          "basis": "学界通译“抛锚式教学”（亦作“锚定教学”）；WebSearch 核证 2026-12-10（百度百科／科普中国审核条目“锚定教学”、中国侨网《多媒体网络技术与情境教学》）；CTGV 与布朗斯福特所倡，原文见 critical-thinking 主文第 206 行"
+        }
+      ]
+    },
+    "church-turing": {
+      "new_terms": [
+        {
+          "key": "deutsch-wolfram thesis",
+          "translation": "多伊奇-沃尔弗拉姆论题",
+          "definition": "有限可实现的物理系统皆可被遵循有限手段的通用计算机完美模拟这一主张（多伊奇、沃尔弗拉姆 1985）。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：Church-Turing thesis；关联：physical Church-Turing thesis",
+          "anchor": "church-turing",
+          "basis": "本篇 6.4.1 节专名；WebSearch 核证 2026-12-10（李建会、夏永红《宇宙是一个计算机吗？》，《世界哲学》2018(2)：Deutsch 作“多伊奇”、Wolfram 作“沃夫拉姆”）；该论题未见定译，按人名合称定形"
+        },
+        {
+          "key": "equivalence argument",
+          "translation": "等价性论证",
+          "definition": "论证可计算性的诸种形式刻画彼此等价、因而共同支持丘奇论题的一类推理。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：Church's thesis；关联：computable function",
+          "anchor": "church-turing",
+          "basis": "本篇径称 Church’s equivalence argument，甘迪称之为“合流论证”；直译，义域明确；首见 church-turing"
+        }
+      ]
+    },
+    "computation-physicalsystems": {
+      "new_terms": [
+        {
+          "key": "modest physical ctt",
+          "translation": "温和的物理丘奇-图灵论题",
+          "definition": "凡物理计算系统所能计算的函数，皆可由图灵机计算这一有限制的主张（皮西尼尼）。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：physical Church-Turing thesis；关联：computability theory",
+          "anchor": "computation-physicalsystems",
+          "basis": "皮西尼尼 2011 用语；WebSearch 核证 2026-12-10（李建会、夏永红《世界哲学》2018(2) 作“温和的（物理）丘奇-图灵论题”）"
+        },
+        {
+          "key": "bold physical ctt",
+          "translation": "极端的物理丘奇-图灵论题",
+          "definition": "任何物理过程皆为图灵可计算的极强主张，皮西尼尼据实数多不可计算而否定之。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：physical Church-Turing thesis；关联：pancomputationalism",
+          "anchor": "computation-physicalsystems",
+          "basis": "皮西尼尼 2011 用语；WebSearch 核证 2026-12-10（同上文作“极端的物理丘奇-图灵论题”，不取“激进”）"
+        },
+        {
+          "key": "mapping account",
+          "translation": "映射解释",
+          "definition": "以物理状态与计算状态之间存在对应、且状态转变相互映现来界定一个系统执行何种计算的说明方式。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：pancomputationalism；关联：computation",
+          "anchor": "computation-physicalsystems",
+          "basis": "戈弗雷-史密斯 2009 命名；WebSearch 核证 2026-12-10（同上文译 simple mapping account 为“简单映射解释”），取“映射解释”"
+        }
+      ]
+    },
+    "computational-mind": {
+      "new_terms": [
+        {
+          "key": "multiply realizable",
+          "translation": "多重可实现",
+          "definition": "同一心理状态或功能角色可由多种不同的物理状态或神经基质实现的性质。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：functionalism；关联：computationalism",
+          "anchor": "computational-mind",
+          "basis": "心灵哲学通行（普特南、福多）；本篇指同一心理状态可由不同物理状态实现；候选池标 italic，按术语登记"
+        },
+        {
+          "key": "computational level",
+          "translation": "计算层次",
+          "definition": "马尔三层次分析中最抽象的一层，仅刻画从输入到输出的映射而不涉算法与实现。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：computationalism；关联：algorithm",
+          "anchor": "computational-mind",
+          "basis": "马尔三层次分析用语；原文“Marr’s ‘computational level’”；直译"
+        },
+        {
+          "key": "neural network models",
+          "translation": "神经网络模型",
+          "definition": "以大量简单单元的加权连接与并行激活来刻画认知过程的计算模型。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：connectionism；关联：computational model",
+          "anchor": "computational-mind",
+          "basis": "认知科学通行；本篇与 Turing-style models 对举"
+        }
+      ]
+    },
+    "concept-evil": {
+      "new_terms": [
+        {
+          "key": "evil-making properties",
+          "translation": "致恶属性",
+          "definition": "使行为或品格成为恶的那些特征，如造成重大伤害的动机、感受与漠视。",
+          "subject_field": "价值理论.元伦理学",
+          "relation": "上位：moral evil；关联：character",
+          "anchor": "concept-evil",
+          "basis": "按构词直译（evil-making＝使…成恶）；本篇与 evil feelings、evil character 并列使用；直译无歧义"
+        },
+        {
+          "key": "evil personhood",
+          "translation": "恶人格",
+          "definition": "一个人因稳定的恶劣品质或倾向而成为恶人的那种身份，与行为的恶相区别。",
+          "subject_field": "价值理论.元伦理学",
+          "relation": "上位：moral personhood；关联：character",
+          "anchor": "concept-evil",
+          "basis": "本篇以之为恶的根源概念的诸说之一；直译，与库内 moral personhood 同族"
+        },
+        {
+          "key": "intolerable harm",
+          "translation": "不可容忍的伤害",
+          "definition": "卡德用以界定恶的核心要素：可预见且严重到使人无法合理承受的生命损害。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：moral evil",
+          "anchor": "concept-evil",
+          "basis": "卡德《暴行范式》用语（可预见且不可容忍的伤害）；直译"
+        }
+      ]
+    },
+    "causation-regularity": {
+      "new_terms": [
+        {
+          "key": "causal field",
+          "translation": "因果场",
+          "definition": "麦基用语：使某因素成其为原因的背景条件总体。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：Causation；关联：causal relevance",
+          "anchor": "causation-regularity",
+          "basis": "麦基用语（“a background against which…”）；本篇多处界定；直译"
+        },
+        {
+          "key": "ranking function",
+          "translation": "排序函数",
+          "definition": "施波恩用以表示信念状态的函数，为每个可能世界指派非负整数以标示其意外程度。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation；关联：causal inference",
+          "anchor": "causation-regularity",
+          "basis": "施波恩用语（κ 函数，篇中即 ranking function）；直译"
+        },
+        {
+          "key": "regularity theory",
+          "translation": "规律性理论",
+          "definition": "把因果关联化归为事件类型之间恒定相继的立场，休谟为其经典来源。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：Causation",
+          "anchor": "causation-regularity",
+          "basis": "本篇题名语（regularity theories of causation）；候选池误标 person，按术语登记"
+        }
+      ]
+    },
+    "confucian-gender": {
+      "new_terms": [
+        {
+          "key": "nei-wai",
+          "translation": "内外",
+          "definition": "儒家礼制中以家室与公务为两端、并据以分派男女职责的空间—礼制界线。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：yin-yang；关联：patriarchy",
+          "anchor": "confucian-gender",
+          "basis": "原文“*nei* 內／*wai* 外”，并释为空间—礼制边界；繁体原文转简体主形"
+        },
+        {
+          "key": "shehui xingbie",
+          "translation": "社会性别",
+          "definition": "以社会制度与文化期待而非生理差异解释男女角色分工的范畴，二十世纪八十年代后汉语学界引入。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：gender identity；关联：patriarchy",
+          "anchor": "confucian-gender",
+          "basis": "原文“*shehui xingbie* 社會性别（societally constructed natural differences）”；繁体转简体，回译汉语原词"
+        },
+        {
+          "key": "confucian feminism",
+          "translation": "儒家女性主义",
+          "definition": "以儒家经典与礼制为资源、主张在两性关系中重建伦理秩序的当代理论取向。",
+          "subject_field": "价值理论.性别、种族与性哲学",
+          "relation": "上位：Confucianism",
+          "anchor": "confucian-gender",
+          "basis": "本篇标举以儒学资源重构两性伦理的立场；直译，学界通用"
+        }
+      ]
+    },
+    "convention": {
+      "new_terms": [
+        {
+          "key": "coordination problem",
+          "translation": "协调问题",
+          "definition": "若干行为者须就同一行动方案达成一致、且各方偏好彼此呼应的情境（刘易斯）。",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "上位：game theory；关联：Nash equilibrium",
+          "anchor": "convention",
+          "basis": "刘易斯用语，原文“a *coordination problem*, i.e., a situation…”；直译"
+        },
+        {
+          "key": "payoff matrix",
+          "translation": "收益矩阵",
+          "definition": "以行列表格列出各行为者在每一行动组合下所得结果的博弈表示法。",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "上位：game theory；关联：payoff function",
+          "anchor": "convention",
+          "basis": "篇中“The following payoff matrix represents a coordination problem”；直译；候选池误标 person"
+        },
+        {
+          "key": "coarse correlated equilibrium",
+          "translation": "粗相关均衡",
+          "definition": "允许行为者依据粗糙的公共信号选择行动、从而较纳什均衡更易达成的均衡形式。",
+          "subject_field": "科学、逻辑与数学.社会科学哲学",
+          "relation": "上位：correlated equilibrium；关联：Nash equilibrium",
+          "anchor": "convention",
+          "basis": "博弈论通行；WebSearch 核证 2026-12-10（北京大学前沿计算研究中心 ICML 2023 论文解读、CMU 计算博弈课程中文讲义均作“粗相关均衡”）"
+        }
+      ]
+    },
+    "chinese-logic-language": {
+      "new_terms": [
+        {
+          "key": "bian",
+          "translation": "辩",
+          "definition": "后期墨家所从事的论说与驳难活动，被视为判定是非、确立标准的首要能力。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：chinese philosophy；关联：argumentation",
+          "anchor": "chinese-logic-language",
+          "basis": "本篇术语 *bian*，释为 disputation、论辩；原文用字即“辩”，直取汉语原字"
+        }
+      ]
+    },
+    "cognitive-disability": {
+      "new_terms": [
+        {
+          "key": "cognitive disability",
+          "translation": "认知障碍",
+          "definition": "智力功能与适应能力显著低于常态、并影响日常生活的状态。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "上位：disability；关联：moral status / moral standing",
+          "anchor": "cognitive-disability",
+          "basis": "本篇核心语，与 cognitive impairment 并用；直译"
+        },
+        {
+          "key": "radical cognitive disability",
+          "translation": "重度认知障碍",
+          "definition": "智力功能严重受损、以致难以审慎推理与自主决策的状态。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "上位：disability；关联：impairment",
+          "anchor": "cognitive-disability",
+          "basis": "本篇定义语（“disabilities in intellectual function and ca…”）；radical 取“重度”，与 severe 泛用相别"
+        },
+        {
+          "key": "species membership",
+          "translation": "物种成员资格",
+          "definition": "个体因属于某一生物物种而获得的身份，常被用作赋予道德地位的依据。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：human species；关联：moral status / moral standing",
+          "anchor": "cognitive-disability",
+          "basis": "篇中“the fact of species membership”；直译"
+        }
+      ]
+    },
+    "cosmology": {
+      "new_terms": [
+        {
+          "key": "flrw models",
+          "translation": "FLRW 模型",
+          "definition": "假定宇宙在大尺度上均匀且各向同性的相对论宇宙模型，为膨胀宇宙的标准背景。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：relativistic cosmology；关联：Big Bang",
+          "anchor": "cosmology",
+          "basis": "篇中“in the FLRW models”；Friedmann–Lemaître–Robertson–Walker 缩合，学界通行"
+        },
+        {
+          "key": "cosmological constant",
+          "translation": "宇宙学常数",
+          "definition": "爱因斯坦场方程中代表真空能量密度的项，可驱动宇宙加速膨胀。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：relativistic cosmology；关联：Big Bang",
+          "anchor": "cosmology",
+          "basis": "篇中“a positive cosmological constant”；学界通行"
+        },
+        {
+          "key": "physics horizon",
+          "translation": "物理学视界",
+          "definition": "斯米克与埃利斯用语：物理学理论不再能据以作出可独立检验之预言的那条边界。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：cosmology；关联：universe",
+          "anchor": "cosmology",
+          "basis": "篇中“on the far side of a ‘physics horizon’”；直译"
+        }
+      ]
+    },
+    "capitalism": {
+      "new_terms": [
+        {
+          "key": "welfare-state capitalism",
+          "translation": "福利国家资本主义",
+          "definition": "以累进税与再分配制度矫正市场结果、同时保留私有产权与市场的经济体制（罗尔斯晚期所论）。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：market economy；关联：distributive justice",
+          "anchor": "capitalism",
+          "basis": "篇中“criticized welfare-state capitalism for redistributing income after the fact”；直译"
+        },
+        {
+          "key": "labor power",
+          "translation": "劳动力",
+          "definition": "劳动者在雇佣关系中出卖的、创造价值的能力与体能总和（马克思）。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：Marxism；关联：market economy",
+          "anchor": "capitalism",
+          "basis": "马克思用语，篇中“their ‘labor power’”；学界通行"
+        },
+        {
+          "key": "wage labor",
+          "translation": "雇佣劳动",
+          "definition": "以出卖劳动换取工资、且劳动过程受雇主支配的就业形式。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：Marxism；关联：market economy",
+          "anchor": "capitalism",
+          "basis": "篇中“defined by wage labor”；学界通行"
+        }
+      ]
+    },
+    "collective-intentionality": {
+      "new_terms": [
+        {
+          "key": "joint commitment",
+          "translation": "共同承诺",
+          "definition": "吉尔伯特用语：各方各自表达意愿并由此共同形成、彼此相待的联合意愿状态。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：collective intentionality；关联：collective commitment",
+          "anchor": "collective-intentionality",
+          "basis": "吉尔伯特用语；WebSearch 核证 2026-12-10（《哲学分析》2024(2) 罗志达文作“共同承诺”；中国人民大学哲学院田洁文作“联合承诺”），多译择一取“共同承诺”"
+        },
+        {
+          "key": "shared intention",
+          "translation": "共享意向",
+          "definition": "布拉特曼用语：多人各自持有并相互呼应、从而得以共同行动的态度结构。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：collective intentionality；关联：joint intention",
+          "anchor": "collective-intentionality",
+          "basis": "布拉特曼用语，原文“*Shared intention*”；学界通行（亦作“共有意向”）"
+        },
+        {
+          "key": "collective acceptance",
+          "translation": "集体接受",
+          "definition": "群体成员共同把某命题当作推理与行动的前提，而不必各自相信其为真。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：collective intentionality；关联：joint intention",
+          "anchor": "collective-intentionality",
+          "basis": "塞尔式社会本体论用语；WebSearch 核证 2026-12-10（中国社会科学网 2023-01-10《从社会科学哲学视角理解制度》作“集体接受”）"
+        }
+      ]
+    },
+    "causation-backwards": {
+      "new_terms": [
+        {
+          "key": "backward causation",
+          "translation": "逆向因果",
+          "definition": "主张原因在时间上晚于其结果、因果作用沿时间反方向运行的假说。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation；关联：Retrocausality",
+          "anchor": "causation-backwards",
+          "basis": "篇中“The notion of backward causation”；WebSearch 核证 2026-12-10（中国人民大学佛教与宗教学理论研究所刊文《一种古典的逆向因果关系理论》作“逆向因果关系”）"
+        },
+        {
+          "key": "bilking argument",
+          "translation": "挫败论证",
+          "definition": "布莱克与弗卢提出的反驳：若在结果出现后可介入阻止所谓原因，该关系便非回溯运行。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：Causation；关联：Retrocausality",
+          "anchor": "causation-backwards",
+          "basis": "布莱克 1956 提出；WebSearch 核证 2026-12-10（同上刊文作“挫败论据”，腾讯新闻科普译文作“欺骗论证”），取“挫败论证”"
+        },
+        {
+          "key": "advanced waves",
+          "translation": "超前波",
+          "definition": "波动方程的回溯解所对应的、沿时间反向传播的波，常被引为回溯因果的物理例证。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：Retrocausality",
+          "anchor": "causation-backwards",
+          "basis": "篇中“advanced waves”；物理学通行"
+        }
+      ]
+    },
+    "comparphil-chiwes": {
+      "new_terms": [
+        {
+          "key": "radical incommensurability",
+          "translation": "根本不可通约性",
+          "definition": "不同传统之间缺乏共同尺度、以致无法在不失真的前提下互译或互评的主张。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "上位：incommensurability",
+          "anchor": "comparphil-chiwes",
+          "basis": "篇中“radical incommensurability”；与库内 incommensurability 同族"
+        }
+      ]
+    },
+    "cell-biology": {
+      "new_terms": [
+        {
+          "key": "endoplasmic reticulum",
+          "translation": "内质网",
+          "definition": "细胞质中由膜围成的管道与囊泡网络，参与蛋白质的合成、修饰与运输。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "",
+          "anchor": "cell-biology",
+          "basis": "篇中“the *endoplasmic reticulum*”；生物学通行"
+        },
+        {
+          "key": "golgi apparatus",
+          "translation": "高尔基体",
+          "definition": "由扁平膜囊堆叠而成、对蛋白质进行加工分类与包装的细胞器。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "",
+          "anchor": "cell-biology",
+          "basis": "篇中“the Golgi apparatus (Golgi 1898)”；生物学通行"
+        },
+        {
+          "key": "cell fractionation",
+          "translation": "细胞分级分离",
+          "definition": "用离心把破碎后的细胞按组分密度与大小逐级分开、以便分别研究其功能的方法。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "",
+          "anchor": "cell-biology",
+          "basis": "篇中“Cell fractionation employs the ultracentrifuge”；直译"
+        }
+      ]
+    },
+    "chinese-phil-science": {
+      "new_terms": [
+        {
+          "key": "five agents",
+          "translation": "五行",
+          "definition": "木火土金水五类基本力量及其相生相克关系，用以解释自然与人事的变化。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：yin-yang；关联：chinese philosophy",
+          "anchor": "chinese-phil-science",
+          "basis": "原文“the Five Agents (*wu xing* 五行)”，已具汉语对应；候选池误标 person"
+        },
+        {
+          "key": "jixia academy",
+          "translation": "稷下学宫",
+          "definition": "战国齐都临淄城下的官办学术机构，诸子在此讲学论辩、著书立说。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：chinese philosophy",
+          "anchor": "chinese-phil-science",
+          "basis": "原文“Jixia Academy”，汉语专名回译"
+        }
+      ]
+    },
+    "civil-disobedience": {
+      "new_terms": [
+        {
+          "key": "uncivil disobedience",
+          "translation": "非文明的不服从",
+          "definition": "违反法律且不遵循公开、非暴力、愿受罚等规范的政治抗议行动。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：civil disobedience",
+          "anchor": "civil-disobedience",
+          "basis": "篇中与 conscientious refusal、militant protest 并列；直译，以别于库内 civil disobedience＝公民不服从"
+        },
+        {
+          "key": "principled disobedience",
+          "translation": "有原则的不服从",
+          "definition": "出于坚定的道德或政治信念而故意违法、无论是否合乎公民不服从全部标准的行动。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：civil disobedience",
+          "anchor": "civil-disobedience",
+          "basis": "篇中“principled disobedience is distinct from garden-variety criminal acts”；直译"
+        },
+        {
+          "key": "last resort",
+          "translation": "最后手段",
+          "definition": "在合法渠道均已用尽之后才可采取的非常行动这一正当性条件。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：civil disobedience",
+          "anchor": "civil-disobedience",
+          "basis": "篇中作为公民不服从的限定条件；直译；候选池误标 person"
+        }
+      ]
+    },
+    "consciousness-representational": {
+      "new_terms": [
+        {
+          "key": "mental paint",
+          "translation": "心灵颜料",
+          "definition": "布洛克用语：经验中承载现象性质、本身却不表征外物的内在特征。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：representationalism；关联：qualia",
+          "anchor": "consciousness-representational",
+          "basis": "布洛克用语；WebSearch 核证 2026-12-10（《自然辩证法通讯》2020 年第 42 卷第 7 期专文译 mental paint 为“心灵颜料”）"
+        },
+        {
+          "key": "strong representationalism",
+          "translation": "强表征主义",
+          "definition": "主张现象特征完全由表征内容穷尽、不承认任何非表征现象残余的立场。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：representationalism",
+          "anchor": "consciousness-representational",
+          "basis": "篇中“a version of strong representationalism”；直译，与库内 representationalism 同族"
+        },
+        {
+          "key": "inverted earth",
+          "translation": "颠倒地球",
+          "definition": "布洛克设想的思想实验：地球颜色词与感受质互换而行为不变，以检验表征主义。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：representationalism；关联：qualia",
+          "anchor": "consciousness-representational",
+          "basis": "布洛克思想实验名；直译；候选池误标 person"
+        }
+      ]
+    },
+    "culture-cogsci": {
+      "new_terms": [
+        {
+          "key": "cultural evolution",
+          "translation": "文化演化",
+          "definition": "文化特征通过变异、选择与传递而在群体间随时间变化的过程。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cultural adaptation；关联：evolutionary psychology",
+          "anchor": "culture-cogsci",
+          "basis": "篇中“central to the field of cultural evolution”；学界通行"
+        },
+        {
+          "key": "dual inheritance",
+          "translation": "双重继承",
+          "definition": "人类文化特征的传递与基因演化并行、且两者相互作用的理论框架。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cultural adaptation；关联：evolutionary psychology",
+          "anchor": "culture-cogsci",
+          "basis": "篇中“dual inheritance theory”；直译（亦作“双继承”）"
+        },
+        {
+          "key": "social learning",
+          "translation": "社会学习",
+          "definition": "通过观察他人行为及其后果而获得技能与信念的学习方式。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：imitation；关联：cultural adaptation",
+          "anchor": "culture-cogsci",
+          "basis": "篇中与 individual learning 对举；学界通行"
+        }
+      ]
+    },
+    "condemnation": {
+      "new_terms": [
+        {
+          "key": "arts faculty",
+          "translation": "艺学院",
+          "definition": "中世纪巴黎大学中讲授七艺、并为神学与法学预备生的基础学部。",
+          "subject_field": "西方哲学史.中世纪哲学",
+          "relation": "关联：medieval philosophy",
+          "anchor": "condemnation",
+          "basis": "篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名"
+        },
+        {
+          "key": "censured propositions",
+          "translation": "受谴责命题",
+          "definition": "1277 年巴黎主教坦皮尔所列、被判定为异端或危险的 219 条论题。",
+          "subject_field": "西方哲学史.中世纪哲学",
+          "relation": "关联：medieval philosophy",
+          "anchor": "condemnation",
+          "basis": "篇中“the list of censured propositions”；直译"
+        },
+        {
+          "key": "parisian articles",
+          "translation": "巴黎条目",
+          "definition": "上述 219 条论题的汇编称名，原题《在英格兰与巴黎所谴责之错误集》。",
+          "subject_field": "西方哲学史.中世纪哲学",
+          "relation": "关联：medieval philosophy",
+          "anchor": "condemnation",
+          "basis": "篇中“Parisian Articles or also *Collectio errorum*”；候选池误标 person"
+        }
+      ]
+    },
+    "chinese-legalism": {
+      "new_terms": [
+        {
+          "key": "shi",
+          "translation": "位势",
+          "definition": "君主凭其职位而拥有的号令臣民之权，与刑赏规则、驭臣之术并列为治术三要素。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Legalism；关联：chinese philosophy",
+          "anchor": "chinese-legalism",
+          "basis": "篇中“positional power (*shi* 勢)”；繁体转简体，取“位势”以别于泛用之“势”"
+        }
+      ]
+    },
+    "cloning": {
+      "new_terms": [
+        {
+          "key": "cloned embryos",
+          "translation": "克隆胚胎",
+          "definition": "经体细胞核移植或胚胎分裂产生、尚处早期发育阶段的胚胎。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "关联：reproductive cloning；关联：stem cell",
+          "anchor": "cloning",
+          "basis": "篇中“the cloned embryo to the uterus”；直译"
+        },
+        {
+          "key": "somatic cell",
+          "translation": "体细胞",
+          "definition": "除生殖系以外的身体各类细胞，其核可移入去核卵以复制个体。",
+          "subject_field": "科学、逻辑与数学.生物哲学",
+          "relation": "关联：somatic cell nuclear transfer (SCNT)",
+          "anchor": "cloning",
+          "basis": "篇中“the patient’s somatic cell as a donor cell”；生物学通行"
+        }
+      ]
+    },
+    "copernicus": {
+      "new_terms": [
+        {
+          "key": "uniform circular motion",
+          "translation": "匀速圆周运动",
+          "definition": "天体沿圆形轨道以恒定角速度运行的运动，为古代天文学的基本预设。",
+          "subject_field": "西方哲学史.文艺复兴与宗教改革",
+          "relation": "关联：Copernicanism",
+          "anchor": "copernicus",
+          "basis": "篇中“the uniform circular motion of all celestial bodies”；天文学通行"
+        }
+      ]
+    },
+    "certainty": {
+      "new_terms": [
+        {
+          "key": "psychological certainty",
+          "translation": "心理确定性",
+          "definition": "主体对命题毫无怀疑、无法设想其为假的感受状态，与命题确有保证相区别。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "上位：certainty；关联：epistemic certainty",
+          "anchor": "certainty",
+          "basis": "篇中“psychological certainty is not the same thing as incorrigibility”；以别于 epistemic certainty"
+        },
+        {
+          "key": "non-deceiving god",
+          "translation": "不欺骗的上帝",
+          "definition": "笛卡尔用以担保清楚分明知觉之真理性、且非骗子的神。",
+          "subject_field": "形而上学与认识论.认识论",
+          "relation": "关联：certainty；关联：Cartesian Skeptical Argument",
+          "anchor": "certainty",
+          "basis": "篇中“a non-deceiving God”；直译"
+        }
+      ]
+    },
+    "conway": {
+      "new_terms": [
+        {
+          "key": "middle nature",
+          "translation": "中间本性",
+          "definition": "康威体系中处于神与受造自然之间、传递生命与作用的中介存在（她以基督当之）。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：Neoplatonism；关联：substance",
+          "anchor": "conway",
+          "basis": "篇中“Christ, or ‘Middle Nature’”；候选池误标 person"
+        },
+        {
+          "key": "third species",
+          "translation": "第三类实体",
+          "definition": "康威三分序列中最低的一层，其所谓受造自然，兼具精神性与可变性。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：substance；关联：emanation",
+          "anchor": "conway",
+          "basis": "篇中“the third species, called ‘Creature’”；直译"
+        },
+        {
+          "key": "created substance",
+          "translation": "被造实体",
+          "definition": "康威体系中由神流溢而出、与神同具精神性却可变的万物。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：substance；关联：emanation",
+          "anchor": "conway",
+          "basis": "篇中“Created substance, like God, consists of spirit”；直译"
+        }
+      ]
+    },
+    "cicero": {
+      "new_terms": [
+        {
+          "key": "dialogue form",
+          "translation": "对话体",
+          "definition": "以人物交谈推进论证的写作形式，西塞罗借以引介希腊哲学于拉丁文。",
+          "subject_field": "西方哲学史.古代哲学",
+          "relation": "",
+          "anchor": "cicero",
+          "basis": "篇中“written in dialogue form”；直译"
+        }
+      ]
+    }
+  },
+  "note": "new_terms 以实际写入 TBX 为准（键存在于库内且该片标 registered）。"
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "logic-dynamic",
+ "e2e_task": "tasks\\l\\logic-dynamic.json",
+ "state": "done",
+ "boundary": "internal",
+ "P0": {
+  "status": "pass",
+  "fields": 16,
+  "missing": []
+ },
+ "P1": {
+  "status": "pass",
+  "ex04": true,
+  "tbx": "baseline/termbase-sample.tbx（概念条目待补）"
+ },
+ "P2": {
+  "status": "pass",
+  "translation_mode": "llm-pe",
+  "pe": {
+   "level": "full",
+   "system": "DeepSeek-V4.1-Flash",
+   "disclosure": "任务 evidence 与词条译后编辑记录"
+  },
+  "model_id": "deepseek-v4.1-flash",
+  "pe_evidence": true
+ },
+ "P3": {
+  "status": "pass",
+  "actors": {
+   "tr-02": "trae-main",
+   "sg-01": "glm-main",
+   "sg-02": "deepseek-sg02",
+   "sg-03": "user"
+  },
+  "competences": [
+   "deepseek-sg02",
+   "glm-main",
+   "user"
+  ],
+  "reason": "sg-03 修正后重签完成（用户 2026-11-30 授权）；sg-01／sg-02 双轮全量已完成，四审名义分离；同源风险已披露。",
+  "sg-01": {
+   "status": "pass",
+   "actor": "glm-main",
+   "model": "GLM-5.3-Flash",
+   "date": "2026-11-28",
+   "scope": "full",
+   "evidence": "全量初审通过（四维＋Minor 清单＋移交项）：specs/064-flow-spec-audit/results/pilot/sg01-logic-dynamic.md"
+  },
+  "sg-02": {
+   "status": "pass",
+   "actor": "deepseek-sg02",
+   "model": "DeepSeek-V4.1-Flash",
+   "date": "2026-11-28",
+   "scope": "full",
+   "note": "与初译 tr-02 同底层模型；名义 actor 独立满足 ADR-0093，同源风险已披露",
+   "evidence": "全量复审通过（四维＋移交项复判）：specs/064-flow-spec-audit/results/pilot/sg02-logic-dynamic.md"
+  },
+  "sg-03": {
+   "status": "pass",
+   "actor": "user",
+   "date": "2026-11-30",
+   "scope": "full",
+   "mandate": "2026-11-30 用户批准授权：pilot 11 件 P3 修正后重签（会话原话：继续，批准授权）",
+   "evidence": "specs/064-flow-spec-audit/results/pilot/sg03-resign-2026-11-30.md"
+  }
+ },
+ "P4": {
+  "status": "scored_first_pass",
+  "sample_plan": "specs/064-flow-spec-audit/results/pilot/samples/logic-dynamic.json",
+  "scorecard": "specs/064-flow-spec-audit/results/pilot/score-logic-dynamic.json",
+  "score": 98.45,
+  "critical": 0,
+  "pass_publication": true,
+  "note": "按 sg-01／sg-02 问题单首算；评估者与初译同底层模型，同源风险披露"
+ },
+ "P5": {
+  "status": "pass",
+  "report": "specs/064-flow-spec-audit/results/pilot/editing-logic-dynamic.json",
+  "scope": "internal",
+  "queries": [],
+  "note": "八项编校：copyedit/figures/notes/references/pubinfo/attribution 通过；proofs/index n/a（内部 pilot 无排版校样/索引）"
+ },
+ "P6": {
+  "status": "pass",
+  "report": "specs/064-flow-spec-audit/results/pilot/release-logic-dynamic.json",
+  "archive": "specs/064-flow-spec-audit/results/pilot/archive-logic-dynamic.json",
+  "boundary": "internal",
+  "note": "发布预演：release sign-off＋八类归档 manifest；check_all 24/24"
+ }
+}

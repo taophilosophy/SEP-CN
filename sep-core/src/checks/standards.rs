@@ -1,0 +1,317 @@
+//! 规范对齐公理化判定器（自 `specs/046-standards-compliance/bin/verify_standards.py` 迁移）。
+//!
+//! 三性质＋V5：充分性（owner+tool）、一致性（id 唯一）、完备性（五类覆盖）、
+//! 规则正文标准号可解析到登记册（cited.std_key／not_adopted.std）。
+
+use crate::{EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use regex::Regex;
+use serde_json::{Value, json};
+use std::collections::BTreeSet;
+use std::path::Path;
+use std::sync::LazyLock;
+
+static STD_RE: LazyLock<Regex> = LazyLock::new(|| {
+    Regex::new(
+        r"(?:^|[^A-Za-z0-9])((?:GB/T|GB|CY/T|DA/T|ISO/IEC/IEEE|ISO/IEC|ISO|ASTM|SAE)\s*\d+(?:\.\d+)?(?:[.\-]\d+)?)",
+    )
+    .unwrap()
+});
+static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)[-:](\d{4})$").unwrap());
+static DOT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)\.\d+(-\d+)?$").unwrap());
+static DASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(.*?)-\d+$").unwrap());
+
+const FLOW_STAGES: [&str; 5] = ["翻译质量", "校对", "参考文献", "工具链安全", "合规"];
+
+fn variants(tok: &str) -> BTreeSet<String> {
+    let mut t = tok.trim().to_string();
+    let mut out = BTreeSet::new();
+    out.insert(t.clone());
+    if let Some(c) = YEAR_RE.captures(&t) {
+        let g = c.get(1).map_or("", |x| x.as_str()).to_string();
+        out.insert(g.clone());
+        t = g;
+    }
+    if let Some(c) = DOT_RE.captures(&t) {
+        out.insert(c.get(1).map_or("", |x| x.as_str()).to_string());
+    }
+    if let Some(c) = DASH_RE.captures(&t) {
+        out.insert(c.get(1).map_or("", |x| x.as_str()).to_string());
+    }
+    out.into_iter().map(|x| x.replace(' ', "")).collect()
+}
+
+fn rules_texts(root: &Path) -> Vec<(String, String)> {
+    let base = root.join("rules");
+    let mut out = Vec::new();
+    walk(&base, &base, &mut out);
+    out
+}
+
+fn walk(base: &Path, dir: &Path, out: &mut Vec<(String, String)>) {
+    let Ok(rd) = std::fs::read_dir(dir) else {
+        return;
+    };
+    let mut entries: Vec<_> = rd.filter_map(|e| e.ok()).map(|e| e.path()).collect();
+    entries.sort();
+    for p in entries {
+        if p.is_dir() {
+            let name = p.file_name().unwrap_or_default().to_string_lossy();
+            if name == "adr" || name == "reference" {
+                continue;
+            }
+            walk(base, &p, out);
+        } else if p.extension().is_some_and(|x| x == "md")
+            && let Ok(text) = std::fs::read_to_string(&p)
+        {
+            let rel = p.strip_prefix(base).unwrap_or(&p).to_string_lossy().replace('\\', "/");
+            out.push((rel, text));
+        }
+    }
+}
+
+fn citation_resolution(cited: &[Value], not_adopted: &[Value], texts: &[(String, String)]) -> Vec<String> {
+    let mut keys: BTreeSet<String> = BTreeSet::new();
+    for c in cited {
+        for k in c["std_key"].as_array().into_iter().flatten() {
+            if let Some(s) = k.as_str() {
+                keys.insert(s.replace(' ', ""));
+            }
+        }
+    }
+    for n in not_adopted {
+        let std = n["std"].as_str().unwrap_or("");
+        let first = std.split('（').next().unwrap_or(std);
+        keys.extend(variants(first));
+    }
+    let mut unresolved: BTreeSet<String> = BTreeSet::new();
+    for (name, text) in texts {
+        for c in STD_RE.captures_iter(text) {
+            let tok = c.get(1).map_or("", |x| x.as_str());
+            let vs = variants(tok);
+            if vs.is_disjoint(&keys) {
+                unresolved.insert(format!("{name}:{tok}"));
+            }
+        }
+    }
+    unresolved.into_iter().collect()
+}
+
+pub fn run(root: &Path) -> Envelope {
+    let p = root.join("rules").join("standards.json");
+    let text = match std::fs::read_to_string(&p) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.standards", EXIT_INPUT_MISSING).with_errors(vec![crate::Diagnostic::error(
+                "E_STANDARDS",
+                format!("读 {} 失败: {err}", p.display()),
+            )]);
+        }
+    };
+    let d: Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.standards", EXIT_INPUT_MISSING).with_errors(vec![crate::Diagnostic::error(
+                "E_STANDARDS",
+                format!("{} 非法 JSON: {err}", p.display()),
+            )]);
+        }
+    };
+    let adopted: Vec<Value> = d["adopted"].as_array().cloned().unwrap_or_default();
+    let categories: Value = d["categories"].clone();
+
+    let bad_suff: Vec<String> = adopted
+        .iter()
+        .filter(|a| {
+            a["owner"].as_str().map(|x| x.is_empty()).unwrap_or(true)
+                || a["tool"].as_str().map(|x| x.is_empty()).unwrap_or(true)
+        })
+        .map(|a| a["id"].as_str().unwrap_or("").to_string())
+        .collect();
+    let mut ids: Vec<String> = adopted
+        .iter()
+        .map(|a| a["id"].as_str().unwrap_or("").to_string())
+        .collect();
+    ids.sort();
+    let dup: Vec<String> = ids.windows(2).filter(|w| w[0] == w[1]).map(|w| w[0].clone()).collect();
+    let cats = categories.as_object().cloned().unwrap_or_default();
+    let empty: Vec<String> = cats
+        .iter()
+        .filter(|(_, v)| v.as_array().map(|a| a.is_empty()).unwrap_or(true))
+        .map(|(k, _)| k.clone())
+        .collect();
+    let missing_stage: Vec<String> = FLOW_STAGES
+        .iter()
+        .filter(|k| !cats.contains_key(**k))
+        .map(|k| k.to_string())
+        .collect();
+    let texts = rules_texts(root);
+    let unresolved = citation_resolution(
+        d["cited"].as_array().map(|x| x.as_slice()).unwrap_or(&[]),
+        d["not_adopted"].as_array().map(|x| x.as_slice()).unwrap_or(&[]),
+        &texts,
+    );
+
+    let mut rows = Vec::new();
+    rows.push(json!({
+        "prop": "充分性", "name": "每条采纳项有 owner+tool 承接",
+        "ok": bad_suff.is_empty(),
+        "detail": if bad_suff.is_empty() { "缺承接=无".to_string() } else { format!("缺承接={bad_suff:?}") },
+    }));
+    rows.push(json!({
+        "prop": "一致性", "name": "登记 id 唯一（单射）",
+        "ok": dup.is_empty(),
+        "detail": if dup.is_empty() { "重复=无".to_string() } else { format!("重复={dup:?}") },
+    }));
+    rows.push(json!({
+        "prop": "完备性", "name": "五类规范覆盖流程环节",
+        "ok": empty.is_empty() && missing_stage.is_empty(),
+        "detail": json!({"empty": empty, "missing_stage": missing_stage}).to_string(),
+    }));
+    rows.push(json!({
+        "prop": "V5", "name": "规则正文标准号可解析到登记册",
+        "ok": unresolved.is_empty(),
+        "detail": if unresolved.is_empty() {
+            "未解析=无".to_string()
+        } else {
+            format!("未解析={:?}", unresolved.iter().take(8).collect::<Vec<_>>())
+        },
+    }));
+    let failed = rows.iter().filter(|r| !r["ok"].as_bool().unwrap_or(false)).count();
+    let code = if failed == 0 { EXIT_OK } else { EXIT_VIOLATION };
+    Envelope::new("check.standards", code).with_data(json!({
+        "total": rows.len(),
+        "passed": rows.len() - failed,
+        "failed": failed,
+        "adopted": adopted.len(),
+        "results": rows,
+    }))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::fs;
+
+    fn unique(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-std-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        root
+    }
+
+    #[test]
+    fn variants_strip_year_dot_and_dash() {
+        let v = variants("ISO 30300:2025");
+        assert!(v.contains("ISO30300:2025"));
+        assert!(v.contains("ISO30300"));
+        let v = variants("GB/T 1234-2020");
+        assert!(v.contains("GB/T1234-2020"));
+        assert!(v.contains("GB/T1234"));
+        let v = variants("GB/T 15834.1-2011");
+        assert!(v.contains("GB/T15834.1-2011"));
+        assert!(v.contains("GB/T15834.1"));
+        assert!(v.contains("GB/T15834"));
+    }
+
+    #[test]
+    fn citation_resolution_flags_unknown_standard() {
+        let cited = vec![json!({"std_key": ["GB/T 15834-2011"]})];
+        let not_adopted = Vec::new();
+        let texts = vec![(
+            "01.md".to_string(),
+            "适用 GB/T 15834-2011 与 ISO 99999:2025。".to_string(),
+        )];
+        let un = citation_resolution(&cited, &not_adopted, &texts);
+        assert_eq!(un.len(), 1);
+        assert!(un[0].contains("ISO 99999"), "{un:?}");
+    }
+
+    #[test]
+    fn citation_resolution_resolves_not_adopted_and_variants() {
+        let cited = Vec::new();
+        let not_adopted = vec![json!({"std": "ISO 860:2007（待核）"})];
+        let texts = vec![(
+            "02.md".to_string(),
+            "参考 ISO 860-2007 与 GB/T 15834-2011。".to_string(),
+        )];
+        let un = citation_resolution(&cited, &not_adopted, &texts);
+        // ISO 860 命中 not_adopted；GB/T 15834 未登记 → 未解析
+        assert!(un.iter().any(|x| x.contains("GB/T 15834-2011")));
+        assert!(!un.iter().any(|x| x.contains("ISO 860")));
+    }
+
+    fn fixture(tag: &str, standards_json: &str, rules_md: &str) -> std::path::PathBuf {
+        let root = unique(tag);
+        fs::create_dir_all(root.join("rules")).expect("rules dir");
+        fs::write(root.join("rules/standards.json"), standards_json).expect("standards.json");
+        fs::write(root.join("rules/example.md"), rules_md).expect("rules md");
+        root
+    }
+
+    fn valid_json() -> String {
+        json!({
+            "adopted": [
+                {"id": "A1", "owner": "rules/04", "tool": "sep"},
+                {"id": "A2", "owner": "rules/03", "tool": "sep termbase"}
+            ],
+            "categories": {
+                "翻译质量": ["A1"],
+                "校对": ["A1"],
+                "参考文献": ["A2"],
+                "工具链安全": ["A2"],
+                "合规": ["A1"]
+            },
+            "cited": [{"std_key": ["GB/T 15834-2011"]}],
+            "not_adopted": [{"std": "ISO 860:2007"}]
+        })
+        .to_string()
+    }
+
+    #[test]
+    fn run_passes_on_well_formed_fixture() {
+        let root = fixture("ok", &valid_json(), "本规则引用 GB/T 15834-2011。\n");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["failed"], 0);
+        assert_eq!(env.data["total"], 4);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_fails_on_missing_owner_and_duplicate_id() {
+        let mut v: Value = serde_json::from_str(&valid_json()).expect("json");
+        v["adopted"][0]["owner"] = json!("");
+        v["adopted"][1]["id"] = json!("A1");
+        let root = fixture("bad", &v.to_string(), "GB/T 15834-2011\n");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["failed"], 2, "{:?}", env.data);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_fails_on_missing_category_and_unresolved_citation() {
+        let mut v: Value = serde_json::from_str(&valid_json()).expect("json");
+        v["categories"].as_object_mut().expect("obj").remove("合规");
+        let root = fixture("miss", &v.to_string(), "引用 ISO 99999-2025。\n");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(env.data["failed"].as_u64().expect("failed") >= 2);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_missing_and_invalid_standards_json() {
+        let root = unique("missing");
+        fs::create_dir_all(root.join("rules")).expect("rules dir");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::write(root.join("rules/standards.json"), "not json").expect("bad json");
+        let env2 = run(&root);
+        assert_eq!(env2.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+}

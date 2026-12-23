@@ -1,0 +1,25 @@
+{
+  "slug": "montessori-maria",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T05:38:09Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 23, 2025",
+    "archive_edition": "Spring 2025",
+    "sha256": "bd47d35a1cd00a6ffa30dbe61fe5066cd8238411f2802be2d5ffbd1b69dccf89"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/m/montessori-maria.md"
+  ],
+  "scope_files": [
+    "en/m/montessori-maria.md"
+  ]
+}

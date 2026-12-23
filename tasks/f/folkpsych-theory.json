@@ -1,0 +1,19 @@
+{
+  "slug": "folkpsych-theory",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-02T16:25:16Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 6, 2025",
+    "archive_edition": "Winter 2025",
+    "sha256": "0e6fff77c0160cea80243992a5e920044fa3c6bd589df91bfc09ef8bff9ab914"
+  },
+  "zh_docs": [
+    "zh/f/folkpsych-theory.md"
+  ],
+  "scope_files": [
+    "en/f/folkpsych-theory.md"
+  ]
+}

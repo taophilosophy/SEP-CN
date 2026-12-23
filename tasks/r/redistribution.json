@@ -1,0 +1,25 @@
+{
+  "slug": "redistribution",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-05T16:39:38Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 7, 2018",
+    "archive_edition": "Spring 2018",
+    "sha256": "26cabfd26b309d969dcb8370a5ecd4fba630a3f034f45c96f092b4a52e9f9af7"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/r/redistribution.md"
+  ],
+  "scope_files": [
+    "en/r/redistribution.md"
+  ]
+}

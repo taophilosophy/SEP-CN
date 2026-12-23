@@ -1,0 +1,76 @@
+name: Release
+
+# T065：tag 发布链。SBOM 用 Syft v1.18+ 的 SPDX 3.0.1 输出；provenance 用
+# GitHub attest-build-provenance；checksums 用 SHA-256。首跑须验证 Syft 的
+# `spdx-json@3.0.1` 输出；若生成器不支持，失败即停，不静默降级到 SPDX 2.3。
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable
+        run: rustup toolchain install stable --profile minimal
+
+      - name: 构建（release）
+        working-directory: sep-core
+        run: cargo build --release --locked
+
+      - name: 安装 Syft
+        uses: anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56  # v0.24.4
+        with:
+          syft-version: v1.57.2
+
+      - name: 生成 SPDX 3.0.1 SBOM
+        run: |
+          syft version
+          # syft ≥ v1.46.0 才支持 SPDX 3（格式版本标识为 spdx-json@3.0），
+          # 其编码器（tools-golang v3_0）输出 SPDX 3.0.1（specVersion 3.0.1）。
+          syft scan dir:. -o spdx-json@3.0 > sep-core.spdx.json
+          test -s sep-core.spdx.json
+          jq -e '."@context" | contains("3.0.1")' sep-core.spdx.json >/dev/null
+          jq -e '[."@graph"[] | select(.type == "CreationInfo") | .specVersion] | index("3.0.1") != null' sep-core.spdx.json >/dev/null
+
+      - name: 生成 SHA-256 校验和
+        run: |
+          sha256sum sep-core/target/release/sep sep-core.spdx.json > SHA256SUMS
+          cat SHA256SUMS
+
+      - name: 构建出处 attestation
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8  # v4.2.2
+        with:
+          subject-path: |
+            sep-core/target/release/sep
+            sep-core.spdx.json
+            SHA256SUMS
+
+      - name: 发布 GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "rustc: $(rustc -V)"
+            echo "cargo: $(cargo -V)"
+            echo "lock: $(sha256sum Cargo.lock | cut -d' ' -f1)"
+            echo "SBOM: sep-core.spdx.json（SPDX 3.0.1）"
+          } > release-notes.txt
+          gh release create "${GITHUB_REF_NAME}" \
+            sep-core/target/release/sep \
+            sep-core.spdx.json \
+            SHA256SUMS \
+            --title "${GITHUB_REF_NAME}" \
+            --notes-file release-notes.txt

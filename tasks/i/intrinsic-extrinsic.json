@@ -1,0 +1,28 @@
+{
+  "slug": "intrinsic-extrinsic",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:53Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 18, 2023",
+    "archive_edition": "Fall 2023",
+    "sha256": "869f5aae19fbb71cfcc47de2d785c518987633ddf216c08a3cf33629a3d2fa4e"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "drafted",
+    "to": "tr-02_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/i/intrinsic-extrinsic.md"
+  ],
+  "scope_files": [
+    "en/i/intrinsic-extrinsic.md",
+    "en/i/intrinsic-extrinsic.grounding-theories.md",
+    "en/i/intrinsic-extrinsic.non-disjunctive.md",
+    "en/i/intrinsic-extrinsic.relational-theory.md"
+  ]
+}

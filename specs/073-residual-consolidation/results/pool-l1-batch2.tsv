@@ -1,0 +1,57 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+widely accepted	phrase	299	232	2	B_check	unclear	C_deferred	
+moral obligations	phrase	265	113	2	B_check	unclear	A_direct	道德义务
+crucial role	phrase	264	218	2	B_check	unclear	C_deferred	
+modal logics	phrase	262	66	2	B_check	unclear	A_direct	模态逻辑
+every possible	phrase	256	135	2	C_deferred	fragment	C_deferred	
+natural languages	phrase	256	116	2	B_check	unclear	A_direct	自然语言
+legal system	phrase	255	77	2	B_check	unclear	A_direct	法律体系
+detailed discussion	phrase	254	192	2	B_check	unclear	C_deferred	
+human experience	phrase	253	164	2	C_deferred	generic	C_deferred	
+contemporary philosophers	phrase	250	184	2	B_check	unclear	C_deferred	
+one’s life	phrase	248	131	2	B_check	unclear	C_deferred	
+finite number	phrase	245	133	2	B_check	unclear	C_deferred	
+proper parts	phrase	244	59	2	B_check	unclear	A_direct	真部分
+philosophical discussions	phrase	240	167	2	B_check	unclear	C_deferred	
+social relations	phrase	237	122	2	B_check	unclear	C_deferred	
+God knows	phrase	236	65	2	B_check	term_shape	C_deferred	
+attitude toward	phrase	235	171	2	B_check	unclear	C_deferred	
+perceptual experiences	phrase	235	61	2	B_check	unclear	A_direct	知觉经验
+philosophical problems	phrase	235	159	2	B_check	unclear	C_deferred	
+philosophical interest	phrase	234	191	2	B_check	unclear	C_deferred	
+thirteenth century	phrase	233	87	2	B_check	unclear	C_deferred	
+initial conditions	phrase	231	81	2	B_check	unclear	A_direct	初始条件
+philosophical discussion	phrase	231	173	2	C_deferred	generic	C_deferred	
+higher order	phrase	230	103	2	B_check	unclear	A_direct	高阶
+traced back	phrase	230	180	2	B_check	unclear	C_deferred	
+leaves open	phrase	228	184	2	C_deferred	verbal	C_deferred	
+set aside	phrase	228	162	2	B_check	unclear	C_deferred	
+Fakhr al-Din	phrase	227	21	2	B_check	term_shape	I_person	
+general principles	phrase	227	155	2	B_check	unclear	C_deferred	
+modern period	phrase	227	136	2	B_check	unclear	C_deferred	
+now turn	phrase	227	173	2	B_check	unclear	C_deferred	
+moral norms	phrase	226	97	2	B_check	unclear	A_direct	道德规范
+real number	phrase	226	77	2	B_check	unclear	A_direct	实数
+led him	phrase	225	166	2	C_deferred	fragment	C_deferred	
+feminist philosophers	phrase	224	57	2	B_check	unclear	C_deferred	
+essential properties	phrase	222	90	2	B_check	unclear	A_direct	本质属性
+questions concerning	phrase	222	160	2	B_check	unclear	C_deferred	
+logical truths	phrase	221	66	2	B_check	unclear	A_direct	逻辑真理
+philosophical works	phrase	216	128	2	B_check	unclear	C_deferred	
+face value	phrase	215	134	2	B_check	unclear	C_deferred	
+religious beliefs	phrase	215	81	2	B_check	unclear	C_deferred	
+dependent upon	phrase	214	146	2	B_check	unclear	C_deferred	
+less clear	phrase	213	186	2	C_deferred	fragment	C_deferred	
+normal form	phrase	212	47	2	C_deferred	generic	A_direct	范式
+true propositions	phrase	212	99	2	B_check	unclear	A_direct	真命题
+following way	phrase	210	158	2	B_check	unclear	C_deferred	
+philosophical writings	phrase	210	91	2	B_check	unclear	C_deferred	
+relevant sense	phrase	210	141	2	B_check	unclear	C_deferred	
+van der	phrase	210	97	2	B_check	unclear	C_deferred	
+incompleteness theorem	phrase	209	56	2	B_check	unclear	A_direct	不完备性定理
+inter alia	phrase	208	93	2	B_check	unclear	C_deferred	
+exist without	phrase	206	118	2	B_check	unclear	C_deferred	
+propositional functions	phrase	206	38	2	B_check	unclear	A_direct	命题函项
+morally relevant	phrase	203	92	2	B_check	unclear	C_deferred	
+widely discussed	phrase	202	164	2	B_check	unclear	C_deferred	
+fixed point	phrase	200	52	2	B_check	unclear	A_direct	不动点

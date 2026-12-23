@@ -1,0 +1,25 @@
+{
+  "slug": "type-theory",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-20T23:53:12Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 20, 2026",
+    "archive_edition": null,
+    "sha256": "f289038b214af59b0cc930f3f7bdd540784ec8915d20203a8aac933627684347"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s0_source_checked",
+    "to": "ex-04_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/t/type-theory.md"
+  ],
+  "scope_files": [
+    "en/t/type-theory.md"
+  ]
+}

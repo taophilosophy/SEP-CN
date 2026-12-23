@@ -1,0 +1,25 @@
+{
+  "slug": "reasoning-analogy",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-03T21:09:47Z",
+  "version_pin": {
+    "pubinfo_date": "Jan 25, 2019",
+    "archive_edition": "Fall 2024",
+    "sha256": "e700aae9472744685be28869e9493052262501e558ef49a44bb4610f4aa3529f"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/r/reasoning-analogy.md"
+  ],
+  "scope_files": [
+    "en/r/reasoning-analogy.md"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b10",
+  "scope": {
+    "slugs": [
+      "ceteris-paribus"
+    ],
+    "note": "I-c B10 批：其他条件不变律 10 条"
+  },
+  "terms": [
+    {
+      "key": "exclusive cp-laws",
+      "target": "排他性 CP 定律",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，CP 保留缩写",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "要求定律前件未提及的因素均不出现的其他条件不变定律"
+    },
+    {
+      "key": "disturbing factors",
+      "target": "干扰因素",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "影响定律适用、须排除或控制的外在因素"
+    },
+    {
+      "key": "normal conditions",
+      "target": "正常条件",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "使定律得以正常适用的默认环境条件"
+    },
+    {
+      "key": "counterfactual suppositions",
+      "target": "反事实假设",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "用于检验定律稳定性或不变性的反事实情境"
+    },
+    {
+      "key": "comparative cp-laws",
+      "target": "比较性 CP 定律",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，CP 保留缩写",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "要求前件未提及的变量保持不变的其他条件不变定律"
+    },
+    {
+      "key": "stability theory",
+      "target": "稳定性理论",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "以规律在反事实假设下的稳定性来区分定律的进路"
+    },
+    {
+      "key": "strict completion",
+      "target": "严格补全",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "把全部排除性条件明确写尽的补全形式"
+    },
+    {
+      "key": "normic laws",
+      "target": "常态定律",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；候选池误标 person，按短语登记；学界未见固定中译，通行直译",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "表达“多数情况下如何”而非严格全称的规律"
+    },
+    {
+      "key": "special science laws",
+      "target": "特殊科学定律",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "特殊科学（非基础物理）中的规律"
+    },
+    {
+      "key": "best system",
+      "target": "最佳系统",
+      "source_ref": "学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；休谟主义“最佳系统分析”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "ceteris-paribus",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "以简单性与强度最优的系统化来刻画定律的进路"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9336）",
+    "render_check": "up_to_date（entries=9336）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b10.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

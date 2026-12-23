@@ -1,0 +1,19 @@
+{
+  "slug": "religious-pluralism",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-08T18:26:44Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 21, 2025",
+    "archive_edition": "Summer 2025",
+    "sha256": "04ca26b75a455168c9c468c950cacfe0b9028f69dee3e956dd39f41dffcd994b"
+  },
+  "zh_docs": [
+    "zh/r/religious-pluralism.md"
+  ],
+  "scope_files": [
+    "en/r/religious-pluralism.md"
+  ]
+}

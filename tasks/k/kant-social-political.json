@@ -1,0 +1,25 @@
+{
+  "slug": "kant-social-political",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T17:41:04Z",
+  "version_pin": {
+    "pubinfo_date": "Jun 8, 2026",
+    "archive_edition": "Summer 2026",
+    "sha256": "c7f154eedad8910c0d9afe887ca69a728921e4a3901543337a1d7b9fcecd7215"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/k/kant-social-political.md"
+  ],
+  "scope_files": [
+    "en/k/kant-social-political.md"
+  ]
+}

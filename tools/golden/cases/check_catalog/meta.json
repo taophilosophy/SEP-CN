@@ -1,0 +1,27 @@
+{
+ "artifacts": [],
+ "command": [],
+ "commit": "273f25195e4e8f17399e1bd1e9f7568639eec9db",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [
+  "gates.[].detail"
+ ],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "check_catalog",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-11T15:28:08+08:00",
+ "result_schema": {
+  "required": [
+   "ok",
+   "gates"
+  ],
+  "type": "object"
+ },
+ "sep_command": [
+  "check",
+  "catalog"
+ ],
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

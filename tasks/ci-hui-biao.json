@@ -1,0 +1,119 @@
+{
+  "slug": "ci-hui-biao",
+  "kind": "glossary-maintenance",
+  "zh_doc": "zh/shu-yu-biao.md",
+  "state": "done",
+  "steps": [
+    {
+      "step": "review-2026-10-27",
+      "status": "ok",
+      "actor": "zcode-词汇表复核",
+      "at": "2026-10-27T02:10:00+08:00",
+      "evidence": "真实性/有效性复核：46 处修正（误译 22、坏行 8、冲突归并 11、备注补源 15），24 项联网核查；lint 0 问题。已随 d4f13ed4 入库"
+    },
+    {
+      "step": "commit-mining-traversal",
+      "status": "ok",
+      "actor": "zcode-词汇表复核",
+      "at": "2026-10-27T02:40:00+08:00",
+      "evidence": "逐条遍历全部 3184 条提交信息（2024 旧译 3160 + 2026 重译 24）：主题行命中 20 条、全文型 14 条、正文裁定短语命中 6 条。脚本 script/tmp/scan_commits.py"
+    },
+    {
+      "step": "augment-from-commit-messages",
+      "status": "ok",
+      "actor": "zcode-词汇表复核",
+      "at": "2026-10-27T02:45:00+08:00",
+      "evidence": "从裁定短语提交增补 5 条：Chancellor→总务长（bbeff276）、Philip the Chancellor→总务长菲利普（fd678a4e）、Constitution→构成（b27b33bd）、Nominalism→唯名论（36fd04fd）、anomalous monism→变异一元论（48adaba4）"
+    },
+    {
+      "step": "term-harvest-2026-10-27",
+      "status": "ok",
+      "actor": "zcode-词汇表复核",
+      "at": "2026-10-27T04:00:00+08:00",
+      "evidence": "script/extract_terms.py 对 14 件本地语料（11 个 yuanwen 镜像 + 2 个 en/txt）五路提取（引语术语/斜体/句中人名/-ism 词族/高频概念短语），与已登记 592 条求差；55 条候选带建议译法固化入 tasks/term-candidates.json，待裁定"
+    },
+    {
+      "step": "batch1-adjudication-2026-10-27",
+      "status": "ok",
+      "actor": "zcode-词汇表复核",
+      "at": "2026-10-27T05:30:00+08:00",
+      "evidence": "标准 v1.0 首次实跑：55 条候选分档裁定（A 档直裁 32、B 档联网核查 5、挂起/驳回 18），经 script/publish_terms.py 定位插入双表 37 条（登记簿+发布表），发布表至 631 行，glossary_lint 全绿"
+    },
+    {
+      "step": "rounds-2-4-2026-10-27",
+      "status": "ok",
+      "actor": "zcode-词汇表复核",
+      "at": "2026-10-27T06:30:00+08:00",
+      "evidence": "第二轮：候选库深挖发布 23 条（物理主义/直觉主义/经典逻辑/学术自由/贝尔定理裸变体等，c8357dae）；第三轮：academic-freedom 定向取词 5 条（Lernfreiheit/Lehrfreiheit/Libertas philosophandi 等，afc5dd60）；第四轮：manifest 入库 tasks/manifests/（3 件）、extract_terms 补数学记号停用词、度量更新。发布表 594→659 行（三批 65 条），全程 lint/check_all 全绿"
+    },
+    {
+      "step": "bing-wang-2026-11-13",
+      "status": "ok",
+      "actor": "zcode-词汇表并网",
+      "at": "2026-11-13T00:00:00+08:00",
+      "evidence": "ADR-0036 并网收官：发布表 1384 键行分流两登记册（两册均无 410 行逐行审阅：术语/书名 229、人名 27、归并 7、废弃 149；精确同键 975 行校对废弃）；登记册改名 shu-yu-biao.md；check_terms 两表化；词汇表文件删除。决策账 specs/008/results/bing-wang-2026-11-13.json；执行记录 execution-log/ci-hui-bing-wang-shou-guan.md"
+    },
+    {
+      "step": "zh-doc-repoint",
+      "status": "ok",
+      "actor": "reconcile-2026-11-19",
+      "at": "2026-11-18T17:27:01Z",
+      "evidence": "原指 qian-yan/ci-hui-biao.md 已于 5b8ab13b7（2026-11-13）并入 shu-yu-biao.md（ADR-0036 并网原发布词汇表），指针随并网更新；specs/052 §2"
+    },
+    {
+      "step": "archive-2026-11-26",
+      "status": "ok",
+      "actor": "zcode-四表复核",
+      "at": "2026-11-26T00:00:00+08:00",
+      "evidence": "维护账归档：todo 4 个 pending 子项全部标 superseded（承接方：候选池 tasks/term-pool.json、历史 manifest tasks/manifests/、现行登记册 shu-yu-biao.md 与 ren-ming-biao.md）；删去已删文件路径引用（原发布表、原登记簿、原复核报告）"
+    }
+  ],
+  "todo": [
+    {
+      "item": "从 git 提交信息增补修订词汇表（总任务，持续）",
+      "status": "superseded",
+      "superseded_at": "2026-11-26",
+      "superseded_reason": "词汇表已于 2026-11-13 并网删除（ADR-0036），本账仅作历史留档；后续增补走两登记册与候选池，不再由本任务推进",
+      "subtasks": [
+        {
+          "item": "找回标准化合并中可能丢失的行：将 2024 年 13 条“词汇表”提交（d9d2942f、570a25a0、6acb4b7d、f0064f0c、78138117、2551e56d、a46dd663、745fee67、bd21366c、e77fb6f3、c5c752fc、ed047338、54c24bcf）逐一 git show 提取增删行，与 bb2793a0 合并版比对，缺者补录",
+          "status": "ok",
+          "evidence": "2026-10-27 script/recover_lost_rows.py：13 条提交的全部新增行经折叠键比对均存在于当前表（706 行），零丢失，债清"
+        },
+        {
+          "item": "14 条全文型提交（信息即整篇旧译文）按词条重译时回收其中的术语译名",
+          "status": "superseded",
+          "superseded_at": "2026-11-26",
+          "superseded_by": "specs/058 全库术语提取（候选池 tasks/term-pool.json 承接，语料回收行由该线入册）",
+          "mined_commits": "701ecbfd 二谛、9ae16e8a/c6b0567e 空间与运动、39e1aac7、ccab7bfc 亚里士多德著作、a0c1bfb5 论证、1463bf6c 拉姆齐、876add05、afb955fe 形而上学解释、12bd2336、fd416c8b 富勒、ce8599fe 欧陆女性主义、bdccafe6 情绪、2dd3b749 残疾与健康",
+          "evidence": "2026-11-26 复核：058 已对全库语料做术语提取并分批复核入册（published 约 2.7k），本子项目标已由该线覆盖"
+        },
+        {
+          "item": "登记-发布双向同步：词条翻译任务的裁定行在任务收尾时反向合并进发布表，防止两表漂移",
+          "status": "superseded",
+          "superseded_at": "2026-11-26",
+          "superseded_by": "两表合一（ADR-0036）；正文用词与登记册一致性由 tools/check_terms.py --docs 定点核销承担",
+          "evidence": "2026-11-26 复核：发布表已删除，不存在两表漂移；反向合并机制随之作废"
+        },
+        {
+          "item": "裁定沿革留痕：Token 一词 2024-05-11 裁“个体”，2026-10-27 复核改裁“殊例”（消除与 Individuals 的中文碰撞）",
+          "status": "superseded",
+          "superseded_at": "2026-11-26",
+          "superseded_by": "shu-yu-biao.md 该行依据列的裁定记录；原复核报告文件已随并网删除",
+          "evidence": "2026-11-26 复核：沿革信息已落在登记册行内（依据列），不再单设报告文件"
+        },
+        {
+          "item": "裁定 tasks/term-candidates.json 中的候选（首批 55 条，suggest 列为建议译法，标待核者需联网复核）；通过者登记后并表；语料扩充后重跑提取器增量提取",
+          "status": "superseded",
+          "superseded_at": "2026-11-26",
+          "superseded_by": "tasks/term-pool.json（现行候选池）与 tasks/manifests/（历史 manifest）",
+          "evidence": "2026-11-26 复核：term-candidates.json 保留 58 条历史候选（含首批 published 记录），现行候选池 71913 条、由 check_term_pool 管不变量；首批 55 条已按批裁定完毕（37 published、held 后续结算、rejected 有理由）"
+        }
+      ]
+    }
+  ],
+  "blockers": [],
+  "created_at": "2026-10-27T02:40:00+08:00",
+  "archived_at": "2026-11-26",
+  "notes": "2026-11-13 随 ADR-0036 并网收官：发布词汇表已删除，本任务账留档不再推进。2026-11-26 归档：全部 pending 子项标 superseded 并写明承接方；遗留送审 5 条人名译法冲突见执行记录第四节（随两册复核处置）。本账不参与状态机调度，不在 tasks/<letter>/ 下，不进门禁账实核对。"
+}

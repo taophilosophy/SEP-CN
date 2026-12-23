@@ -1,0 +1,19 @@
+{
+  "slug": "berlin",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:00:48Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 12, 2022",
+    "archive_edition": "Winter 2023",
+    "sha256": "4ca8b1843f14fbfd90fd74579c636b3dc7255a192660ddab232e22ea11ff2f2d"
+  },
+  "zh_docs": [
+    "zh/b/berlin.md"
+  ],
+  "scope_files": [
+    "en/b/berlin.md"
+  ]
+}

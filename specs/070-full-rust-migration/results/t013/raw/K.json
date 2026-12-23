@@ -1,0 +1,1005 @@
+{
+  "checked_at": "2026-12-01T13:08:09Z",
+  "reports": [
+    {
+      "slug": "kant",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 24,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T13:08:04Z"
+    },
+    {
+      "slug": "kant-aesthetics",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Feelings1",
+          "ctx": "2020, “A Kantian Account of Emotions\nas Feelings1”,  Mind , 129(514): 429–460.\n  \n\n Cohen",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2018",
+          "ctx": "< https://plato.stanford.edu/archives/win2018/entries/kant-judgment/ >. \n \n Harbin, R",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "stimulated\nby Buchdahl, who argues (1969a,b) that the principle of causality in\nthe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ces of Kant’s theory, including\nStoicism.. \n\n 2.8 Aesthetics and Morality \n\n \nThe",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Nature” in\nGuyer 2003a: 121–142 (ch. 6)..\n  \n\n Butts, Robert E., 1990, “Teleology",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 43
+      },
+      "checked_at": "2026-12-01T13:08:04Z"
+    },
+    {
+      "slug": "kant-conceptualism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "< https://plato.stanford.edu/archives/win2021/entries/kant-spacetime/ >. \n \n Jankowia",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Idealismus=International",
+          "ctx": "Internationales Jahrbuch Des\nDeutschen Idealismus=International Yearbook of German Idealism ,\n5: 157–17",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2014",
+          "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/propositions/ > \n \n McLear, Col",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2019",
+          "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/kant-transcendental/ > \n \n Pipp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2013",
+          "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/kant-mathematics/ >. \n \n –––, 2",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2010",
+          "ctx": "< https://plato.stanford.edu/archives/fall2010/entries/perception-contents/ > \n \n –––,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2016",
+          "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/kant-transcendental-idealism >.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "§2;\nFisher 2017; Land 2018; Leland 2018a,b;; Callanan 2020). Thus it\nremains conte",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "tion regarding animal minds (Leland 2018a,b). \n\n \nIf it is correct to read Kant as",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ";;",
+          "ctx": ";\nFisher 2017; Land 2018; Leland 2018a,b;; Callanan 2020). Thus it\nremains contest",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ds.),\nBerlin: Walter de Gruyter, 267–278.. \n\n –––, 2009,  Blinde Anschauung , Fran",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ng (eds.), Berlin: De Gruyter, 1269–1276.. \n\n Landy, David, 2015,  Kant’s Inferent",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 19,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T13:08:04Z"
+    },
+    {
+      "slug": "kant-development",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "day day",
+          "ctx": "Arnsberg estate until about 1753, a two-day day\nride from Königsberg. Finally he worked",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T13:08:04Z"
+    },
+    {
+      "slug": "kant-hume-causality",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T13:08:04Z"
+    },
+    {
+      "slug": "kant-hume-morality",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "om necessitation” or “immunity from all...\ndetermination.” Unlike Bramhall, Kant s",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T13:08:04Z"
+    },
+    {
+      "slug": "kant-judgment",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2015",
+          "ctx": "< https://plato.stanford.edu/archives/fall2015/entries/content-nonconceptual/ >. \n \n B",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Frege Frege",
+          "ctx": ". \n\n –––, 1979, “Logic (1897),”, inn G.\nFrege Frege: Posthumous Writings , trans. P. Long e",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "e,e",
+          "ctx": "of each of the\nbasic dual capacities (see,e.g., A115–119 and\nA139–142/B178–181)—whi",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 19,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-leibniz",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2015",
+          "ctx": "< https://plato.stanford.edu/archives/sum2015/entries/18thGerman-preKant/ >. \n \n Scho",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "e,i",
+          "ctx": "termed them, monads:\nqualitatively unique,indestructible and indivisible units that",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "o,t",
+          "ctx": "or expresses more distinctly\nthan they do,the subordinate monads composing my body.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "pting\nyet in some ways deplorable option.. As befit a celebrated optimist,\nLeibniz",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-mathematics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-metaphysics",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "of the senses are given as conditioned....etc.). Problems stem\nfrom the applicatio",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-mind",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2001",
+          "ctx": "=\n< https://plato.stanford.edu/archives/sum2001/entries/consciousness-unity/ >. \n\n Broo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Understanding Understanding",
+          "ctx": "–––, 2005.  Kant and the Empiricists:\nUnderstanding Understanding , New York: Oxford University\nPress.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.5",
+          "ctx": "tatement applies to it [Shoemaker 1968,\npp.558]. \n\n \n\nA standard argument for (2), t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ner sense, we “know even ourselves only\n.. as appearance …” (A278). \n\n Inner … sen",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 23,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-moral",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-reason",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 48,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-religion",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "periment is to “disprove the hypothesis... [that] there\nare parts of revealed Chri",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "began to explore what he saw as a “gap...\nin the critical philosophy” (Kant to Ga",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 18,
+        "external_links": 13,
+        "math_inline": 3,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 60
+      },
+      "checked_at": "2026-12-01T13:08:05Z"
+    },
+    {
+      "slug": "kant-science",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "a World in\nAccordance with Mere Fantasy...? The Origins of Kant’s Critical\nTheory",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kant-social-political",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kant-spacetime",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kant-transcendental",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kant-transcendental-idealism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Id3",
+          "ctx": "and conceived through\nitself” ( Ethics  Id3) because it conflates two notions:\n(i)",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Phenomenalism \n\n \nPhenomenalism",
+          "ctx": "ome\n merit. [ 9 ]  \n \n 2.2 Varieties of Phenomenalism \n\n \nPhenomenalism can mean many things, and later we will",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Identity  \n    Identity",
+          "ctx": "ally\nappreciated: \n\n \n\n \n \n    \n    Non-Identity  \n    Identity    \n \n    Epistemic   \n    Metaphysical",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Identity   \n    Identity",
+          "ctx": "er Identity nor Non-Identity \n \n    Non-Identity   \n    Identity     \n \n    Epistemic   \n    Metaphysica",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 4,
+        "headings": 56
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "karl-reinhold",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "f\nconsciousness  determined a priori  [...] can by no means be\ntraced to the  mere",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "–––, 1999. “Karl Leonhard Reinhold:\n‘... Endeavoring to keep up the pace  mit un",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kaspi-joseph",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kepler",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Realism  \n\n \nRealism",
+          "ctx": "his—own particular—empiricism. \n\n  4.1 Realism  \n\n \nRealism is a constant and integral part of Kepl",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "nting the periodic times of two\nplanets and   and   the length of their semi-major axes.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 13,
+        "math_inline": 8,
+        "math_display": 1,
+        "tables": 1,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T13:08:06Z"
+    },
+    {
+      "slug": "kierkegaard",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2023",
+          "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/kierkegaard/ >.\n [This was the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Faith \n\n \nFaith",
+          "ctx": "is view of the religious\nlife. \n\n 3.3.1 Faith \n\n \nFaith is a major theme across Kierkegaard’s a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "kilvington",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "knowledge-acquaindescrip",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "e Speckled Hen  \n\n \nRecently, Sosa (2003a,b), Poston (2007) and Markie (2009) have",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "knowledge-analysis",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2021",
+          "ctx": "=\n<https://plato.stanford.edu/archives/win2021/entries/sriharsa/>. \n\n –––, 2021b,\n“Gaṅ",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2021",
+          "ctx": "= <https://plato.stanford.edu/archives/sum2021/entries/reliabilism/>. \n\n Goldman, Alvi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2023",
+          "ctx": "=\n<https://plato.stanford.edu/archives/spr2023/entries/justep-intext/>. \n\n Phillips, S",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2023",
+          "ctx": "=\n<https://plato.stanford.edu/archives/win2023/entries/contextualism-epistemology/>.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "knowledge-how",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2021",
+          "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/knowledge-how/ >.\n [This was th",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "y,a",
+          "ctx": "on-based ways of thinking”, Israel, Perry,and Tutiya\n(1993: 534) of “executable ide",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "f Φ-ing.  \n\n \nCarter and Pritchard (2015a,b,c) develop an alternative view which\ndo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 16,
+        "math_inline": 12,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 42
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "knowledge-value",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Understanding Understanding",
+          "ctx": "): 255–269.\n  \n\n Janvid, Mikael, 2014, “Understanding Understanding: An\nEpistemological Investigation”,  Ph",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "kochen-specker",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "80s",
+          "ctx": "iscussion of this question in the early 80s — explicitly about\nwhether the Sum Rule",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 28,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T13:08:07Z"
+    },
+    {
+      "slug": "kokugaku-school",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2018",
+          "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/ >.\n  [This was",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 7,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    },
+    {
+      "slug": "korean-buddhism",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "idxno=335",
+          "ctx": "www.budreview.com/news/articleView.html?idxno=335] \n\n Ch’oe Namsŏn, 1918, “Chosŏn Pulgyo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Karma \n\n \nKarma",
+          "ctx": "spiritual systems. \n\n 1.1 The Theory of Karma \n\n \nKarma, one of the most well-known Buddhist co",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "s), Seoul: Dongguk Taehakkyo Ch’ulp’anbu.. \n\n Pŏpsŏng, 1989, “Minjung Pulgyo ŭi in",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 39
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    },
+    {
+      "slug": "korean-confucianism",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 19,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    },
+    {
+      "slug": "korean-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "outh Korean philosophy in the 1950s and 60s leaned toward German Idealism and Exist",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "eded interpenetration of all phenomena ..., are never separate from the pure enlig",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    },
+    {
+      "slug": "kukai",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "820s",
+          "ctx": "he Meaning of the Syllable\nHūṃ ) in the 820s. And towards the end of his life he\ncom",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    },
+    {
+      "slug": "kumaarila",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    },
+    {
+      "slug": "kyoto-school",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 14,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T13:08:08Z"
+    }
+  ]
+}

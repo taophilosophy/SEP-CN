@@ -1,0 +1,25 @@
+{
+  "slug": "cudworth",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:51Z",
+  "version_pin": {
+    "pubinfo_date": "Aug 15, 2025",
+    "archive_edition": "Fall 2025",
+    "sha256": "0d2eca66a7cdc805ace0dab0205ffbc1f39b945cf25149ec7604d05835b1a405"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/c/cudworth.md"
+  ],
+  "scope_files": [
+    "en/c/cudworth.md"
+  ]
+}

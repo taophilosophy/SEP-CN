@@ -1,0 +1,19 @@
+{
+  "slug": "justep-intext",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:34:17Z",
+  "version_pin": {
+    "pubinfo_date": "Dec 4, 2025",
+    "archive_edition": "Winter 2025",
+    "sha256": "d3f1b28b5998995f29ff8402ee6d571e530b11516823a00463fc4dfca31a7387"
+  },
+  "zh_docs": [
+    "zh/j/justep-intext.md"
+  ],
+  "scope_files": [
+    "en/j/justep-intext.md"
+  ]
+}

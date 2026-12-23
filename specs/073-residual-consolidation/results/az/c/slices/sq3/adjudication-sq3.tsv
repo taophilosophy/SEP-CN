@@ -1,0 +1,61 @@
+slug	key	type	freq	grade	translation	basis	exit
+church	truth values	phrase	27	A_direct	真值	学界通行（逻辑学／语言哲学）；首见 church；本篇与 sense and reference 同一语义层用语，未标审定	registered
+church	normal form	italic	23	A_direct	范式	学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记	registered
+church	logistic method	phrase	19	B_check	逻辑方法	学界通行（逻辑学）；SEP/SEOP“Alonzo Church”条释 logistic method 为建立形式化语言之方法，WebSearch 核证 2026-12-10；亦作“形式化方法”，多译法择一，取前形	registered
+church	intuitive logic	quoted	16	B_check	直观逻辑	本篇指未形式化的日常推理，与形式化演算对举，非“直觉主义逻辑”；WebSearch 核证 2026-12-10（SEOP Church 条 2.2 节语境）；直译，防与 intuitionistic logic（直觉主义逻辑）混	registered
+church	designatum	italic	11	B_check	所指	弗雷格语义学用语，与 sense 对举；SEP“Church”supplement E 明言 sense 决定 designatum，WebSearch 核证 2026-12-10；亦作“指称物”	registered
+church	grelling’s paradox	phrase	10	B_check	格雷林悖论	语义悖论通行译名；WebSearch 核证 2026-12-10（MathWorld 中文版“格雷林悖论”；另见“格雷林-纳尔逊悖论”）；亦作“格瑞林悖论”	registered
+church	heterological	quoted	8	B_check	异谓的	与“自谓的”对举的语义悖论用语；WebSearch 核证 2026-12-10（MathWorld 中文版“异谓悖论”）；亦作“它谓的”	registered
+church	semantical paradoxes	phrase	8	A_direct	语义悖论	学界通行（逻辑学／语言哲学）；首见 church；本篇与“antinomy”分列，含格雷林悖论一类	registered
+church	church’s thesis	phrase	11	A_direct	丘奇论题	库内已有同指条目 Church's thesis＝丘奇论题，仅撇号形差异（直撇号／弯撇号）；申请并键、本片不重复入册	verify
+church	church’s theorem	quoted	8	A_direct	丘奇定理	库内已有同指条目 Church's theorem＝丘奇定理（2026-11-23 登记），仅撇号形差异；申请并键、本片不重复入册	verify
+critical-thinking	critical thinking dispositions	phrase	24	A_direct	批判性思维倾向	学界通行（批判性思维研究，dispositions／abilities 二分）；首见 critical-thinking；与库内 critical thinking＝批判性思维 同族	registered
+critical-thinking	critical thinking abilities	phrase	23	A_direct	批判性思维能力	学界通行；首见 critical-thinking；本篇与 dispositions 对举，指可经训练获得的能力	registered
+critical-thinking	critical thinking skills	phrase	15	A_direct	批判性思维技能	学界通行；首见 critical-thinking；本篇与 ability 通用，取“技能”分流操作层面	registered
+critical-thinking	critical thinker	phrase	13	A_direct	批判性思维者	学界通行；首见 critical-thinking；本篇界定为在适当场合倾向并能够审慎推理的人	registered
+critical-thinking	reflective thinking	phrase	10	A_direct	反思性思维	学界通行（教育学；杜威用语）；首见 critical-thinking；依 rules/03 语境分流 reflection→反思，勿作“反映”	registered
+critical-thinking	standardized tests	phrase	11	A_direct	标准化测验	学界通行（教育测量）；首见 critical-thinking；本篇指测量倾向与能力的常模测验	registered
+critical-thinking	observation statements	phrase	9	A_direct	观察陈述	学界通行（科学哲学；与理论陈述对举）；首见 critical-thinking，主文亦见	registered
+critical-thinking	problem solving	phrase	8	A_direct	问题解决	学界通行（认知心理学）；首见 critical-thinking；本篇与 critical thinking 分列，勿混	registered
+critical-thinking	bloom’s taxonomy	phrase	8	A_direct	布卢姆分类学	学界通行（教育学；Bloom 通行作“布卢姆”，亦作“布鲁姆”）；首见 critical-thinking；指认知目标层级分类	registered
+critical-thinking	suspend judgment	phrase	8	A_direct	悬置判断	学界通行（认识论，suspension of judgment）；首见 critical-thinking；亦作“搁置判断”	registered
+counterfactuals	variably strict	phrase	31	B_check	变严格	学界通行（条件句语义）；WebSearch 核证 2026-12-10（北京大学逻辑学论文《反事实条件句与Sobel序列》作“变严格蕴含分析”）；本篇作定语用	registered
+counterfactuals	antecedent strengthening	person	22	A_direct	前件强化	学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇谓其在反事实语境下通常无效	registered
+counterfactuals	ordering semantics	phrase	19	A_direct	排序语义学	学界通行（模态与条件句语义，以相似度或优先序为基本结构）；首见 counterfactuals	registered
+counterfactuals	strict analysis	phrase	19	B_check	严格分析	与“变严格分析”对举；WebSearch 核证 2026-12-10（同上论文“常严格蕴含分析／变严格蕴含分析”）；取短式，亦作“严格蕴含分析”	registered
+counterfactuals	accessible world	phrase	15	A_direct	可及世界	学界通行（模态逻辑，accessibility）；首见 counterfactuals；本篇指相对给定世界可考察的其他可能情形	registered
+counterfactuals	limit assumption	phrase	14	B_check	极限假设	刘易斯 1973 用语；WebSearch 核证 2026-12-10（Semantics and Pragmatics 10:18“The Limit Assumption”条释义）；亦作“极限假定”	registered
+counterfactuals	disjunctive antecedents	person	8	A_direct	析取前件	学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇讨论其可否分解	registered
+counterfactuals	sobel sequences	italic	8	B_check	Sobel 序列	反例序列专名；WebSearch 核证 2026-12-10（北京大学上述论文作“Sobel序列”）；专名保留拉丁形，不音译	registered
+counterfactuals	indicative conditionals	italic	7	A_direct	直陈条件句	学界通行（语言学／逻辑学）；首见 counterfactuals；与 subjunctive conditional＝虚拟条件句对举	registered
+counterfactuals	counterfactual reasoning	phrase	7	A_direct	反事实推理	学界通行（逻辑学／认知科学）；首见 counterfactuals；与库内 counterfactual conditional＝反事实条件句 同域而分列	registered
+chinese-change	qian	italic	20	A_direct	乾	卦名，原文具见 en/c/chinese-change.md:61“Qian 乾（䷀ The Creative, #1）”；首见 chinese-change	registered
+chinese-change	kun	italic	10	A_direct	坤	卦名，原文具见同篇“Kun ䷁[2]”（第 177 行）；首见 chinese-change	registered
+chinese-change	ge	italic	12	A_direct	革	卦名，原文具见 en/c/chinese-change.appendix.md:81“Ge 革（Radical Change）”；首见 chinese-change.appendix	registered
+chinese-change	ding	italic	11	A_direct	鼎	卦名，原文具见 en/c/chinese-change.appendix.md:82“Ding 鼎（The Cauldron）”；首见 chinese-change.appendix	registered
+chinese-change	jiji	italic	10	A_direct	既济	卦名，原文具见同篇“Jiji 既濟（Ferrying Complete, #63）”；首见 chinese-change；繁体原文，主形取简体	registered
+chinese-change	weiji	italic	11	A_direct	未济	卦名，原文具见同篇“Weiji 未濟（Ferrying Incomplete, #64）”；首见 chinese-change；繁体原文，主形取简体	registered
+chinese-change	line statements	phrase	10	A_direct	爻辞	系于每卦六爻之下的占断文字；原文“hexagram and line statements”；首见 chinese-change；与卦辞分列	registered
+chinese-change	yarrow stalks	phrase	8	A_direct	蓍草	揲蓍起卦所用蓍茎；原文见同篇揲蓍段“fifty yarrow stalks”；首见 chinese-change	registered
+chinese-change	xici	italic	35	W_work	《系辞》	十翼之一，篇名；原文“Xici 繋辭（The Attached Statements）”；首见 chinese-change；转工作行，不作术语登记	work_line
+chinese-change	tuan zhuan	person	9	W_work	《彖传》	十翼之一，篇名；原文“Tuan zhuan 彖傳（Commentary on the Decision）”；候选池误标 person；转工作行，不作术语登记	work_line
+church-turing	turing machine	italic	79	A_direct	图灵机	学界通行（可计算性理论）；首见 church-turing；指无限纸带＋读写头＋有限状态表的抽象计算装置	registered
+church-turing	entscheidungsproblem	italic	65	A_direct	判定问题	德文原词，学界通行译“判定问题”；与库内 decision problem＝判定问题 一致；首见 church-turing，指希尔伯特所提判定性问题	registered
+church-turing	functional calculus	phrase	29	A_direct	函项演算	学界通行（数理逻辑）；首见 church-turing；本篇指丘奇的一阶函项演算	registered
+church-turing	effective method	quoted	29	A_direct	能行方法	学界通行（可计算性）；WebSearch 核证 2026-12-10（科普中国《判定问题》“能行的方法”）；亦作“有效方法”，取前者以免与 everyday 义混	registered
+church-turing	effectively calculable	quoted	23	A_direct	能行可计算	学界通行；WebSearch 核证 2026-12-10（科普中国《能行性和一般递归》“能行可计算函数”）；丘奇本篇旧译“有效可算”，取现行形	registered
+church-turing	universal turing machine	quoted	18	A_direct	通用图灵机	学界通行；首见 church-turing；以编码程序为输入而模拟任一图灵机	registered
+church-turing	decision method	phrase	17	A_direct	判定方法	学界通行；首见 church-turing；与 decision problem（问题）分列，指判定该类问题的机械程序	registered
+church-turing	turing’s thesis	phrase	23	A_direct	图灵论题	学界通行；首见 church-turing；与库内 Church's thesis＝丘奇论题并称，不并键（两侧论证不同）	registered
+church-turing	propositional calculus	phrase	9	A_direct	命题演算	学界通行（逻辑学）；首见 church-turing；与库内 first-order logic＝一阶逻辑 同域分列	registered
+church-turing	church’s thesis	quoted	26	A_direct	丘奇论题	库内已有同指条目 Church's thesis＝丘奇论题，仅撇号形差异；申请并键、本片不重复入册（与本片 church 件同一申请）	verify
+consequentializing	non-consequentialist theory	phrase	52	A_direct	非后果论理论	学界通行（规范伦理学）；词干依库内 consequentialism＝后果论（亦作“后果主义”）；首见 consequentializing	registered
+consequentializing	deontic verdicts	phrase	47	A_direct	道义判断	学界通行（规范伦理学 deontic）；首见 consequentializing；与评价性判断（好／更好）对举	registered
+consequentializing	act-consequentialist counterpart theory	phrase	23	B_check	行为后果论对应理论	本篇专名义（Portmore）：与目标学说在每一可能世界给出同一组道义判断的后果论理论；WebSearch 核证 2026-12-10（Portmore 2007 摘要“same set of deontic verdicts”）；取“对应理论”以免与刘易斯 counterpart theory 混	registered
+consequentializing	footian procedure	person	22	B_check	富特式程序	Foot 通行译“富特”（菲利帕·富特），-footian 构词作“富特式”；WebSearch 2026-12-10 检索知网 Portmore 论文中译仅见机译（“以施动者为中心的后果性限制”），不可采；存疑后定，待复核；候选池误标 person	registered
+consequentializing	hedonic utility	italic	16	B_check	快乐效用	边沁式功利主义的计量对象；WebSearch 核证 2026-12-10（边沁《道德与立法原理》中文材料：快乐与痛苦的数量核算）；亦作“享乐效用”，多译法择一	registered
+consequentializing	right-making feature	phrase	13	B_check	正当性特征	元伦理学 right-making 通作“使……正当”；WebSearch 2026-12-10（《哲学动态》2023(6) 张会永文、Portmore 2007 摘要）未见该词定译，取“正当性特征”短式，存疑后定	registered
+consequentializing	ultimate right-making feature	phrase	13	A_direct	终极正当性特征	同上词族加“终极”限定；篇中定义为其余正当性理由皆可归约于其上的那一项；首见 consequentializing	registered
+consequentializing	agent-centered restrictions	italic	7	B_check	以行为者为中心的约束	学界通行；WebSearch 核证 2026-12-10（《哲学动态》2023 年第 6 期张会永文作“以行为者为中心的约束”）；亦作“以行动者为中心的限制”	registered
+consequentializing	act-consequentialist theory	phrase	9	A_direct	行为后果论理论	学界通行；act-consequentialism 依库内 consequentialism＝后果论 定“行为后果论”；首见 consequentializing	registered
+consequentializing	best outcome	person	27	A_direct	最佳后果	学界通行（后果论）；outcome 在本篇作“后果”；首见 consequentializing；候选池误标 person，按术语登记	registered

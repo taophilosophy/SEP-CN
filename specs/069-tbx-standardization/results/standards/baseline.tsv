@@ -1,0 +1,25 @@
+# 069 标准基线（T081）— v2（2026-12-19 复核整改）
+# 依据：069 spec §3.1、rules/standards.json；2026-12-19 经检索代理复核 iso.org／openstd.samr.gov.cn 官方页（iso.org 直连 403，未声称直连成功）
+# 列：id	std	title	status	published	checked	url	evidence	clause_level	source
+# 证据级：A＝官方页范围与状态已核（本版 19/19）；E＝仅登记未核验（本版 0/19）
+# 说明：clause_level 仍全部为“未取得”（未采购正文）；published 为官方 60.60／发布日期（YYYY-MM-DD）
+id	std	title	status	published	checked	url	evidence	clause_level	source
+S01	ISO 30042:2019	术语资源管理——TBX（TermBase eXchange）	现行（90.92 待修订）；第 3 版在研：ISO/CD 30042 30.99（CD 通过转 DIS，2026-09-09；/standard/90295.html）	2019-04-01	2026-12-19	https://www.iso.org/standard/62510.html	A	未取得	rules/standards.json C12；069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S02	GB/T 44227-2024	术语资源管理 术语数据库交换（TBX）	现行；2024-07-24 发布，2025-02-01 实施；MOD 采 ISO 30042:2019	2024-07-24	2026-12-19	https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=149AD94EA1C6DAB4CF478C5799C67B67	A	未取得	rules/standards.json C13；2026-12-19 openstd.samr.gov.cn 官方页复核
+S03	ISO 12620-1:2022	数据类目 第 1 部分：规范	现行（90.92，2025-07-22）；ISO/DIS 12620-1 第 2 版 40.20（DIS 投票 2026-11-27 启动；/standard/92577.html）	2022-07-08	2026-12-19	https://www.iso.org/standard/79078.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S04	ISO 12620-2:2022	数据类目 第 2 部分：登记库（Repositories）	现行（90.92，2025-11-17）；ISO/DIS 12620-2 第 2 版 40.20（DIS 投票 2026-11-27 启动；/standard/93356.html）	2022-07-08	2026-12-19	https://www.iso.org/standard/79018.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S05	ISO 16642:2025	术语标记框架（TMF）	现行；第 3 版（60.60，2025-12-10）	2025-12-10	2026-12-19	https://www.iso.org/standard/87351.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S06	ISO 26162-1:2019	术语数据库 第 1 部分：设计	现行；90.93 确认（2025-07-22）	2019-11-12	2026-12-19	https://www.iso.org/standard/71941.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S07	ISO 26162-2:2019	术语数据库 第 2 部分：软件	现行；90.93 确认（2025-07-22）	2019-11-12	2026-12-19	https://www.iso.org/standard/71942.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S08	ISO 26162-3:2023	术语数据库 第 3 部分：内容	现行；60.60（2023-01-09）	2023-01-09	2026-12-19	https://www.iso.org/standard/80464.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S09	ISO/TS 24634:2024	TBX 中概念关系与学科域表示	现行；第 2 版（60.60，2024-10-31）	2024-10-31	2026-12-19	https://www.iso.org/standard/87352.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S10	ISO/TR 24633-1:2026	TBX 配套 第 1 部分：总则	现行（60.60，2026-05-28）	2026-05-28	2026-12-19	https://www.iso.org/standard/85521.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S11	ISO 704:2022	术语工作——原则与方法	现行；第 4 版（60.60，2022-07-05）	2022-07-05	2026-12-19	https://www.iso.org/standard/79077.html	A	未取得	rules/standards.json C07；2026-12-19 官方页经检索/代理复核（非直连）
+S12	ISO 1087:2019	术语工作词汇	现行；90.93 确认（2025-07-14）	2019-09-24	2026-12-19	https://www.iso.org/standard/62330.html	A	未取得	rules/standards.json C08；2026-12-19 官方页经检索/代理复核（非直连）
+S13	ISO 10241-1:2011	标准中的术语条目 第 1 部分	现行；90.93 确认（2022-03-16）	2011-04-20	2026-12-19	https://www.iso.org/standard/40362.html	A	未取得	rules/standards.json C09；2026-12-19 官方页经检索/代理复核（非直连）
+S14	ISO 860:2007	概念与术语协调	现行；90.93 确认（2021-11-16）	2007-11-06	2026-12-19	https://www.iso.org/standard/40130.html	A	未取得	rules/standards.json C10；2026-12-19 官方页经检索/代理复核（非直连）
+S15	ISO 15489-1:2016	记录管理——概念与原则	现行（90.92，2026-11-06）；GB/T 26162-2021 IDT	2016-04-07	2026-12-19	https://www.iso.org/standard/62542.html	A	未取得	rules/standards.json C39；C40；2026-12-19 官方页经检索/代理复核（非直连）
+S16	ISO 13008:2022	数字记录转换与迁移过程	现行；第 2 版（60.60，2022-10-05）	2022-10-05	2026-12-19	https://www.iso.org/standard/75569.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S17	ISO/IEC 25010:2023	产品质量模型	现行；第 2 版，9 特性（60.60，2023-11-15）	2023-11-15	2026-12-19	https://www.iso.org/standard/78176.html	A	未取得	rules/standards.json C70；2026-12-19 官方页经检索/代理复核（非直连）
+S18	ISO/IEC 25012:2008	数据质量模型	现行；90.93 确认（2025-01-03）；15 特性	2008-12-03	2026-12-19	https://www.iso.org/standard/35736.html	A	未取得	069 spec §3.1；2026-12-19 官方页经检索/代理复核（非直连）
+S19	ISO/IEC/IEEE 29148:2018	需求工程	现行（90.92，2026-02-16）；ISO/IEC/IEEE DIS 29148 第 3 版 40.60（投票结束 2026-12-08；/standard/94091.html）	2018-11-28	2026-12-19	https://www.iso.org/standard/72089.html	A	未取得	rules/standards.json C50；2026-12-19 官方页经检索/代理复核（非直连）

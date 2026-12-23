@@ -1,0 +1,802 @@
+# 术语概念层
+
+> 与 `shu-yu-biao.md` 分工（ADR-0084 D5=B；ISO 704／1087／10241-1；TBX 见 GB/T 44227-2024）：
+> `shu-yu-biao.md` 管**指称层**（键—原文—译法—首现—依据—裁定日期）；本文件管**概念层**（定义、学科域、概念关系）。
+> 2026-12-01 起**新登记术语**必须同时有概念行；存量术语随全库重译逐条补齐，不一次性回填。
+> 校验：`sep check term-concepts`（告警级；`--strict` 时新行缺概念即退出 1）。
+
+| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| Ethical Life | 黑格尔法哲学中自由意志在家庭、市民社会与国家制度中实现出来的实体形态 | 西方哲学史.近代哲学 |  | 073-D3 并键后存续行补概念行；黑格尔《法哲学原理》通行义 | 2026-12-05 |
+| Mīmāṃsā / Pūrva Mīmāṃsā | 以祭祀礼仪与正法解释为核心论题、与吠檀多相对立的印度正统哲学派别 | 哲学传统.印度哲学 |  | 073-D3 并键后存续行补概念行；印度哲学史学界通行 | 2026-12-05 |
+| cancer cells | 由正常组织细胞恶性转化而来、具有持续增殖与侵袭能力的细胞群体 | 科学、逻辑与数学.医学哲学 |  | 学界通行（肿瘤生物学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| breast cancer | 发生于乳腺上皮组织的恶性肿瘤 | 科学、逻辑与数学.医学哲学 |  | 学界通行（临床医学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| immune system | 由免疫器官、免疫细胞与免疫活性物质构成、识别并清除异己的防御体系 | 科学、逻辑与数学.生物哲学 |  | 学界通行（免疫学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| conventional justice | 认为正义仅由习俗、法律或约定确立、而非出于自然的主张 | 西方哲学史.古代哲学 |  | 学界通行（柏拉图研究，与自然正义相对）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
+| immoralism | 否认道德具有普遍约束力、主张人可不受既有道德规范约束而生活的立场 | 价值理论.元伦理学 |  | 学界通行（尼采研究常用“非道德主义”）；Tavily 核证 2026-12-09；首见 callicles-thrasymachus | 2026-12-09 |
+| cancer risk | 个体或群体发生恶性病变的概率 | 科学、逻辑与数学.医学哲学 |  | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer genome | 恶性细胞中全部遗传物质的总和 | 科学、逻辑与数学.医学哲学 |  | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer progression | 恶性病变由局部发生向侵袭与转移演进的过程 | 科学、逻辑与数学.医学哲学 |  | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer types | 按组织来源、分子特征等对恶性病变所作的分型 | 科学、逻辑与数学.医学哲学 |  | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cancer classification | 依据组织来源、分期或分子特征对恶性病变所作的系统分组 | 科学、逻辑与数学.医学哲学 |  | 学界通行（肿瘤生物学／医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| disease classification | 依据病因、病理或表现对疾病所作的系统分组 | 科学、逻辑与数学.医学哲学 |  | 学界通行（医学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| cell death | 细胞停止生命活动并最终被清除的过程 | 科学、逻辑与数学.生物哲学 |  | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| life history | 生物从出生到繁殖与死亡的生命事件序列 | 科学、逻辑与数学.生物哲学 |  | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| mutation theory | 以遗传物质突变解释生物变异与演化的理论 | 科学、逻辑与数学.生物哲学 |  | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| tissue organization | 细胞与细胞外基质按特定空间关系构成组织的方式 | 科学、逻辑与数学.生物哲学 |  | 学界通行（生物学／生物学哲学）；Tavily 核证 2026-12-09；首见 cancer | 2026-12-09 |
+| measure zero | 在给定测度下测度为零的集合 | 科学、逻辑与数学.数学哲学 |  | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| lebesgue measure | 欧氏空间上由区间长度推广而来的完备测度 | 科学、逻辑与数学.数学哲学 |  | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| cantor space | 由无限二进制序列构成的紧致度量空间 | 科学、逻辑与数学.数学哲学 |  | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| fair coin | 正反两面出现概率相等的理想硬币 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| binary sequence | 由 0 与 1 组成的序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体 binary sequences | 2026-12-09 |
+| infinite sequence | 没有末项的序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率论／数学哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| lyapunov exponent | 刻画动力系统中相邻轨道指数分离速率的量 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| chaotic dynamics | 对初始条件高度敏感、轨道长期不可预测的动力系统行为 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| dynamical system | 由状态空间与演化规则构成的数学对象 | 科学、逻辑与数学.数学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| classical chaos | 经典力学框架内出现的对初始条件敏感的运动 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| quantum chaology | 研究量子系统在经典对应混沌极限下行为的领域 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| ergodic hierarchy | 按混合强度递增排列的遍历性层级 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| strong mixing | 任意两个可测集在长时间演化后趋于独立的性质 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| faithful model | 在相关方面与目标系统保持结构对应的模型 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| quantum system | 用量子态与算符描述其状态的物理系统 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| chaotic behavior | 初始条件微小差异随时间指数放大的运动模式 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| target system | 被建模或被解释的现实对象或过程 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学建模）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| global lyapunov exponent | 沿整个吸引子平均的轨道分离速率 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| schnorr randomness | 由 Schnorr 检验刻画的可计算随机性 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| kolmogorov randomness | 以柯尔莫哥洛夫复杂度刻画的无规律序列性质 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| ml-random sequence | 通过所有 Martin-Löf 检验的无限序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| effective measure | 可由可计算过程逼近的测度 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| outcome sequence | 一次随机试验所得结果按次序排成的序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| biased sequence | 各位取值概率不相等的随机序列 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| correlated equilibrium | 由相关装置给出的信号协调参与者策略、使无人偏离的均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| perfect information | 每个决策节点上参与者都知晓此前全部行动的信息结构 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| bayesian rationality | 在不确定下按先验与贝叶斯更新选择最优行动的性质 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| pure strategy | 在每种信息状态下确定选择一个行动的方案 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| equilibrium concept | 用于判定策略组合是否稳定的形式化标准 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| possibility set | 给定状态下主体认为可能的所有世界构成的最小集合 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| information partition | 主体在不同状态间区分信息所用的可能性集合划分 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| strategy combination | 博弈中各参与者各选一个策略所组成的组合 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| extensive form | 以博弈树按行动先后描述博弈的形式 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| strategic form | 以策略与收益矩阵描述博弈的形式 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| public event | 被所有主体知道且被知道为被知道的事件 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| coordination equilibrium | 在协调博弈中无人愿意单方面偏离的行动组合 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| knowledge hierarchy | 由“i 知道 j 知道……知道 A”构成的无穷层级 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| endogenous correlated equilibrium | 由博弈内部状态决定信号的相关均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| aumann correlated equilibrium | 奥曼提出的以共同先验与共同知识刻画的相关均衡 | 科学、逻辑与数学.社会科学哲学 |  | 学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge | 2026-12-09 |
+| principal principle | 联结可信度与客观机会、要求按已知机会调整信念的规范原则（刘易斯） | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译 | 2026-12-09 |
+| commonplace thesis | 随机性即机会性、随机序列即由机会产生的序列这一日常论题 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译 | 2026-12-09 |
+| place selection | 从序列中按规则挑出子序列的选取方式（冯·米泽斯随机性定义） | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；参见中文维基“随机数列”适当选取子数列 | 2026-12-09 |
+| single-case chance | 单个事件或单一试验所具有的客观机会 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译 | 2026-12-09 |
+| stable trial principle | 重复同类试验应赋予相同机会的原则 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| limit frequency | 序列中某数字出现频率所趋向的极限 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| property of large numbers | 序列中数字出现频率趋于其期望值的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| effective measure zero | 在可计算意义下测度为零的集合类 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| borel normality | 每个等长有限数字串以相等频率出现的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；Borel 从 TBX 既译“博莱尔”（Heine-Borel property） | 2026-12-09 |
+| prefix-free kolmogorov complexity | 以无前缀程序刻画的最短描述长度 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；Kolmogorov 从 TBX 既译“柯尔莫哥洛夫” | 2026-12-09 |
+| symbol shift | 在符号序列空间上把每位符号左移一位的映射 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| basic set | 符号序列空间中由有限前缀确定的柱集 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| admissible place selection | 冯·米泽斯意义上容许用于抽取子序列的选取方式 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| universal test | 能捕获所有可计算检验所捕获的零测度集合的单一检验 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| effectively computable | 可由有限步骤的算法机械计算的性质 | 科学、逻辑与数学.数学哲学 |  | 学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness | 2026-12-09 |
+| logistic map | 描述种群增长的非线性二次迭代映射 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| sensitive dependence | 初始条件的微小差异导致轨道显著分离的性质 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| periodic orbit | 经过若干步演化后回到原状态的轨道 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| bohmian mechanics | 以确定粒子轨迹补充量子力学的理论 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| chaotic system | 对初始条件敏感且行为非周期的确定性非线性系统 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（混沌理论／动力系统）；Tavily 核证 2026-12-09；首见 chaos | 2026-12-09 |
+| periodic table | 按原子序数排列元素并体现周期性规律的表 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| molecular structure | 分子中原子及其化学键的空间排列方式 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| structural conception | 把化学键视为分子内部物质组成部分的观念 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| atomic number | 原子核中质子数所决定的元素序数 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| constant proportions | 同一化合物中各元素质量比恒定的定律 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| electron density | 空间中电子出现概率的分布密度 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| chemical bond | 使原子结合成分子的相互作用 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| chemical properties | 物质在化学反应中表现出的性质 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| molecular shape | 分子中原子核的空间几何构型 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| reaction mechanism | 化学反应由反应物到产物所经历的步骤序列 | 科学、逻辑与数学.物理科学哲学 |  | 学界通行（化学哲学）；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| exclusive cp-laws | 要求定律前件未提及的因素均不出现的其他条件不变定律 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，CP 保留缩写 | 2026-12-10 |
+| comparative cp-laws | 要求前件未提及的变量保持不变的其他条件不变定律 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，CP 保留缩写 | 2026-12-10 |
+| disturbing factors | 影响定律适用、须排除或控制的外在因素 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| counterfactual suppositions | 用于检验定律稳定性或不变性的反事实情境 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| normal conditions | 使定律得以正常适用的默认环境条件 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| strict completion | 把全部排除性条件明确写尽的补全形式 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| best system | 以简单性与强度最优的系统化来刻画定律的进路 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；休谟主义“最佳系统分析” | 2026-12-10 |
+| normic laws | 表达“多数情况下如何”而非严格全称的规律 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；学界未见固定中译，通行直译 | 2026-12-10 |
+| special science laws | 特殊科学（非基础物理）中的规律 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| stability theory | 以规律在反事实假设下的稳定性来区分定律的进路 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus | 2026-12-10 |
+| constitution system | 卡尔纳普《世界的逻辑构造》中以基本经验为起点逐层构造概念的系统 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| analytic-synthetic distinction | 分析命题与综合命题之间的划分 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| logical syntax of language | 以形式化方式刻画语言表达式句法结构的理论 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| theoretical concepts | 科学理论中不直接指涉可观察对象的理论词项所表达的概念 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| phenomenalist constitution | 把一切概念还原构造为直接经验要素的进路 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| ramsey sentence | 以存在量化消去理论词项、保留观察后承的语句 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| intensional semantics | 以内涵或可能世界刻画表达式意义的语义学 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| linguistic framework | 规定对象域与话语规则的记号系统 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| elementary experiences | 构造系统中作为原初要素的个体瞬间经验 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| logical foundations | 以逻辑构造为科学知识提供基础的主张 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| consequence argument | 由过去与自然律的固定性推出人无其他可能行动的论证 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| alternative possibilities | 行动者本可做出其他选择的可能性 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| source incompatibilist argument | 以行动不出自行动者自身为终极来源论证自由与决定论不相容 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| classical compatibilist | 主张自由即按意愿行动不受阻碍的古典相容论者 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| responsible agency | 能够承担道德责任的行为主体性 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| ultimate source | 行动的决定根据最终起源于行动者自身 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| first-order desires | 以行动或对象为对象的欲望 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| second-order desires | 以拥有某种一阶欲望为对象的欲望 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism | 2026-12-10 |
+| manipulation argument | 以操纵情境中行动者缺乏自由论证相容论失败的论证 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |
+| manipulation cases | 操纵论证所用的思想实验情境 | 形而上学与认识论.行动哲学 |  | 学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement） | 2026-12-10 |
+| semantic rules | 规定语言表达式意义与真值条件的规则 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| carnap sentence | 以理论公设的存在量化刻画理论内容的语句 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| formal mode | 以句法方式谈论语言表达式的说话方式 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；亦译“形式说话方式” | 2026-12-10 |
+| external questions | 关于语言框架本身是否采纳的问题 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例 | 2026-12-10 |
+| observation language | 由观察词项构成、直接描述可观察事实的语言 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| protocol sentences | 记录直接观察经验、作为科学确证基础的语句 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；学界未见固定中译，通行直译 | 2026-12-10 |
+| material mode | 以对象语言方式谈论语言表达式的说话方式 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；亦译“实质说话方式” | 2026-12-10 |
+| internal questions | 在既定语言框架内部提出并可回答的问题 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例 | 2026-12-10 |
+| principle of tolerance | 允许自由选择语言框架、不以唯一逻辑为限的原则 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；亦译“容忍原则” | 2026-12-10 |
+| reduction sentence | 以条件句把理论词项还原为观察词项的语句 | 西方哲学史.现代哲学 |  | 学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap | 2026-12-10 |
+| critical theory | 以揭示社会压迫并推动解放为旨趣的社会哲学传统 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| frankfurt school | 以社会研究所为核心、发展批判理论的学术传统 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| discourse theory | 以商谈的理想化预设刻画规范有效性的理论 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；亦译“商谈理论” | 2026-12-10 |
+| human interests | 哈贝马斯所说构成知识类型的深层人类关切 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；《知识与人类旨趣》 | 2026-12-10 |
+| social struggles | 围绕承认与权力展开的集体冲突 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| normative foundations | 批判理论赖以评价社会的规范性根据 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| disclosive critique | 通过揭示熟悉世界之病理来展开的批判 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；学界未见固定中译，通行直译 | 2026-12-10 |
+| genealogical critique | 追溯概念与制度谱系以瓦解其自明性的批判方式 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| antisemitism | 针对犹太人的敌意、歧视与迫害 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| national socialism | 纳粹德国的极权主义意识形态与政体 | 西方哲学史.现代哲学 |  | 学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| color vision | 对光波长差异产生颜色知觉的视觉能力 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color constancy | 照明变化时物体表面颜色知觉保持相对不变的现象 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color science | 研究颜色知觉、测量与再现的跨学科领域 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color experiences | 主体对颜色属性的现象经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color terms | 语言中表达颜色范畴的词项 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| normal observers | 在标准条件下视觉功能正常的观察者 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| viewing conditions | 影响颜色知觉的照明与背景等观察环境 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color realism | 认为颜色是对象客观具有的属性的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color eliminativism | 认为日常颜色属性不存在、应被取消的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color fictionalism | 认为颜色话语有用但不指称真实属性的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color primitivism | 把颜色视为不可还原的独特属性的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color physicalism | 认为颜色可还原为物理属性的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color relationalism | 认为颜色是对象、观察者与环境之间关系的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color irrealism | 否认颜色具有客观实在性的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color objectivism | 认为颜色独立于观察者而客观存在的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color subjectivism | 认为颜色依赖于观察者经验的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color dispositionalism | 认为颜色是对象在观察条件下引发特定经验的倾向的立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| unique hues | 不能由其他色相混合而成的四种基本色相 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| subjective qualities | 经验中呈现的、不可进一步分析的性质 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| color perception | 对物体表面颜色的知觉 | 形而上学与认识论.心灵哲学 |  | 学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color | 2026-12-10 |
+| conscious state | 主体处于某种现象意识中的心理状态 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| reductive intentionalism | 以意向性解释意识现象特征的还原论立场 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| sensory states | 由感官通道产生的感觉状态 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| inner sense | 内省地知觉自身心理状态的能力 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；亦译“内在感觉” | 2026-12-10 |
+| mental representation | 心灵中表征对象或事态的内容载体 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| subjective character | 经验对主体而言“像是什么”的特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| intentional object | 意向状态所指向的对象 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| sensory experience | 经由感官获得的感觉经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| subjective experience | 主体第一人称地经历的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| cognitive phenomenology | 思维等认知活动所具有的现象特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-intentionality；学界未见固定中译，通行直译 | 2026-12-10 |
+| temporal experience | 对时间性特征（延续、变化、先后）的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| cinematic model | 以逐帧影像类比时间经验的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| extensional model | 认为时间经验本身在时间上延展的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| temporal passage | 时间由过去向未来流动的现象 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| immediate experience | 未经中介、直接呈现的经验 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| temporal properties | 事物所具有的延续、先后等时间特征 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| phenomenal duration | 经验中呈现的持续时间 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| retentional model | 以滞留与期待说明时间经验的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal；retention 从胡塞尔中译“滞留” | 2026-12-10 |
+| temporal extension | 经验或对象在时间上的延展 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| phenomenal unity | 意识经验在现象上的统一性 | 形而上学与认识论.心灵哲学 |  | 学界通行（时间哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness-temporal | 2026-12-10 |
+| turing machine | 按纸带、状态与转移规则进行符号操作的抽象计算装置 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| neural network | 由大量简单单元连接而成、可学习权重的计算系统 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| computational model | 用计算过程刻画认知机制的模型 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| machine functionalism | 以图灵机状态刻画心理状态的功能主义 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| intentional description | 按命题态度与语义内容刻画心理状态的描述方式 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| representational properties | 心理状态所具有的关于对象的内容特征 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| central processor | 认知系统中执行统一调度的核心处理部件 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| mental computation | 心灵所进行的符号操作或信息加工 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| scientific psychology | 以实验方法研究心理现象的科学学科 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| classical computationalism | 认为认知是经典符号计算的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| syntactic description | 仅按符号的句法形式刻画心理过程的描述 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| formal syntactic description | 以形式化句法规则刻画心理过程的描述 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| computational description | 按计算过程与算法刻画认知的描述 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| structuralist computationalism | 认为计算在于抽象因果结构的实现、与物理实现无关的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| content-involving computationalism | 认为计算过程可涉及语义内容的计算主义立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| causal topology | 计算模型所刻画的抽象因果结构 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| memory locations | 图灵机纸带上存储符号的单元 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| perceptual psychology | 研究知觉过程的心理学分支 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| representational theory of mind | 以心理表征解释命题态度的理论 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| intentional realism | 认为意向状态真实存在且具有因果作用的立场 | 科学、逻辑与数学.计算与信息哲学 |  | 学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind | 2026-12-10 |
+| global workspace | 把意识解释为信息进入全局广播工作空间的理论模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| cartesian theater | 丹尼特用以批判“脑内屏幕”式意识观的隐喻 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| higher-order theories | 以高阶心理状态解释意识的理论族 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| meta-mental consciousness | 以对心理状态的心理状态为特征的意识 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| property dualism | 认为心理属性不可还原为物理属性的二元论 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| qualitative consciousness | 具有现象性质（qualia）的意识 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| cerebral celebrity | 丹尼特用语：在多重草稿竞争中胜出而进入意识的内容 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness；学界未见固定中译，通行直译 | 2026-12-10 |
+| conscious awareness | 对自身心理状态的觉知 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| multiple drafts | 丹尼特关于意识内容并行编辑、无中心舞台的模型 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| phenomenal structure | 经验内容的现象组织方式 | 形而上学与认识论.心灵哲学 |  | 学界通行（心灵哲学／意识研究）；Tavily 核证 2026-12-10；首见 consciousness | 2026-12-10 |
+| confirmation measures | 把证据对假说的支持程度表示为 0 到 1 之间数值的函数 | 西方哲学史.现代哲学 | 关联：ramsey sentence | 多译形择一（确证度／确证测度），取“确证测度”；来源：《概率确证测度的评估与选择》（中山大学逻辑与认知研究所 studiesinlogic，2026-12-10 检索）；首见 carnap.inductive-logic | 2026-12-10 |
+| theoretical language | 由理论词项构成、不能完全还原为观察语句的科学语言层次 | 西方哲学史.现代哲学 | 关联：observation language | 学界通行（分析哲学／科学哲学：观察语言—理论语言对举）；既有 zh 译可指（在册“观察语言”“理论概念”）；首见 carnap | 2026-12-10 |
+| observation terms | 直接由观察谓词界定、不依赖科学理论的科学语言基本词项 | 西方哲学史.现代哲学 | 关联：observation language | 学界通行（科学哲学：观察词项／理论词项对举）；既有 zh 译可指（在册“观察语言”近族）；首见 carnap | 2026-12-10 |
+| faithful model assumption | 断定模型状态空间与目标系统真实可能状态密切对应的方法论预设 | 科学、逻辑与数学.一般科学哲学 | 关联：faithful model；关联：target system | 直译合成，成分在册（“忠实模型”忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos | 2026-12-10 |
+| time series | 按相继时刻依次记录某量观测值所形成的有序数据列 | 科学、逻辑与数学.一般科学哲学 | 关联：state space | 统计学通行直译（时间序列分析）；首见 chaos | 2026-12-10 |
+| planck’s constant | 联系辐射量子能量与频率、标定经典描述失效界限的基本物理常量 | 科学、逻辑与数学.物理科学哲学 | 关联：quantum chaology | 物理学通行直译（《物理学名词》体系；大陆通作“普朗克常数”）；首见 chaos | 2026-12-10 |
+| infinite binary sequences | 由 0 与 1 组成、没有末项的符号串，是随机性判定的对象 | 科学、逻辑与数学.一般科学哲学 | 关联：binary sequence；关联：infinite sequence | 合成直译，二成分均在册（“二进制序列”“无限序列”）；首见 chance-randomness | 2026-12-10 |
+| chance process | 结果取决于客观机遇、可反复产生不确定结局的物理过程 | 科学、逻辑与数学.一般科学哲学 | 关联：fair coin；关联：single-case chance | 多译形择一（机会过程／机遇过程），取“机会过程”；来源：有道词典 chance process 词条（2026-12-10 检索）；首见 chance-randomness | 2026-12-10 |
+| open set | 由基本集取任意并集得出的点集，是测度可加性适用的一般对象 | 科学、逻辑与数学.数学哲学 | 关联：basic set | 数学通行直译（拓扑学“开集”；正文以基本集之并集定义）；既有 zh 译可指（在册“基本集”基本集）；首见 chance-randomness.algorithmic-randomness | 2026-12-10 |
+| morally responsible agency | 行动者足以承受道德褒贬的能动状态与能力 | 形而上学与认识论.行动哲学 | 关联：responsible agency | 在册“责任能动性”责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| morally reactive attitudes | 以怨恨、感激等情感回应为内容、构成责任实践基础的人际态度 | 形而上学与认识论.行动哲学 | 关联：reactive attitudes | 在册“反应性态度”反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| reasons-responsive mechanism | 驱动行动、并对相关理由保持适度敏感的心理运作方式 | 形而上学与认识论.行动哲学 | 关联：guidance control；关联：regulative control | 多译形择一（理由回应性／理由响应／对理由敏感），取“理由响应”；来源：费希尔与拉维扎《责任与控制》中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| willing addict | 既有吸毒的一阶欲望、又认同该欲望而不图摆脱的成瘾者 | 形而上学与认识论.行动哲学 | 关联：first-order desires；关联：second-order desires | 多译形择一，取“心甘情愿的瘾君子”（与“不情愿的瘾君子”对举）；来源：法兰克福《意志的自由与个人的概念》中文评述（2026-12-10 检索）；首见 compatibilism | 2026-12-10 |
+| classical incompatibilist argument | 以无可避免为由推出自由与决定论不相容的推理形式 | 形而上学与认识论.行动哲学 | 关联：consequence argument；关联：source incompatibilist argument | 仿在册“古典相容论者”（古典相容论者）定名；学界通行；首见 compatibilism | 2026-12-10 |
+| autonomous agency | 行动者依其反思认可的信念与价值自行决定行动的能力 | 形而上学与认识论.行动哲学 | 关联：self-control | 多译形择一（自主性／自主能动性），取与在册“责任能动性”同族之形；来源：Mele 自主性论述中文评述（2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
+| classical compatibilism | 以霍布斯、休谟为代表、把自由理解为不受外部阻碍的立场 | 形而上学与认识论.行动哲学 | 关联：classical compatibilist | 仿在册“古典相容论者”定名；学界通行；首见 compatibilism | 2026-12-10 |
+| real self | 经反思认同而真正代表行动者本人的欲望层级结构 | 形而上学与认识论.行动哲学 | 关联：second-order desires | 多译形择一（真我／真实自我），取“真实自我”；来源：法兰克福层级理论中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism.supplement | 2026-12-10 |
+| temporal structure | 经验或事件序列中各时刻之间的先后、间隔与并存关系 | 形而上学与认识论.心灵哲学 | 关联：temporal experience | 学界通行直译（时间结构／时间经验在册）；首见 consciousness-temporal | 2026-12-10 |
+| objective duration | 被经验对象在公共时间中实际占有的间隔，与主观感受相对 | 形而上学与认识论.心灵哲学 | 关联：phenomenal duration | 仿在册“现象持续时间”定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc | 2026-12-10 |
+| retentionalism | 把时间经验解释为当下时刻包含对刚逝内容之保持的理论 | 形而上学与认识论.心灵哲学 | 关联：retentional model | 胡塞尔 retention（滞留）通行中译＋“论”后缀；来源：孟强《第三滞留的现象学起源》（中国社会科学院哲学研究所，2026-12-10 检索）；首见 consciousness-temporal | 2026-12-10 |
+| pure coordination | 各参与者收益一致、只要选择同一选项便能互利的博弈情境 | 科学、逻辑与数学.社会科学哲学 | 关联：coordination equilibrium | 博弈论通行直译（纯协调博弈；与在册“协调均衡”同族）；首见 common-knowledge | 2026-12-10 |
+| symmetric reasoners | 彼此之间一方由某命题推得另一命题、各方皆然的认知主体 | 科学、逻辑与数学.社会科学哲学 | 关联：common knowledge | 正文形式定义（A*-symmetric reasoners），直译；来源：Vanderschraaf & Sillari 原文术语（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| payoff structure | 博弈中各策略组合所对应结果被赋予数值的分布格局 | 科学、逻辑与数学.社会科学哲学 | 关联：strategic form | 多译形择一（payoff 有收益／支付两译，取“收益”）；来源：博弈论术语表（payoff 收益，2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| best response | 在他人策略既定下使自身收益最大化的策略选择 | 科学、逻辑与数学.社会科学哲学 | 关联：pure strategy | 博弈论通行直译；来源：CORE Econ 中文版 §4.3“最优反应”（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| common prior | 各方在信念更新前共享同一概率分布的建模设定 | 科学、逻辑与数学.社会科学哲学 | 关联：aumann correlated equilibrium；关联：bayesian rationality | 多译形择一（共同先验／共同先验假设），取“共同先验”；来源：知经“共同先验”词条、Edgepedia“相关均衡”（2026-12-10 检索）；首见 common-knowledge | 2026-12-10 |
+| color concepts | 用语言或知觉归类颜色的心智表征，争论其是否独立于语词 | 形而上学与认识论.心灵哲学 | 关联：color terms；关联：color perception | 学界通行直译（颜色哲学／语言哲学，维特根斯坦“颜色概念的逻辑”用法）；首见 color | 2026-12-10 |
+| surface colors | 物体表面反射或散射光线形成的颜色，与光源色相对 | 形而上学与认识论.心灵哲学 | 关联：color constancy；关联：color vision | 学界通行直译（颜色科学：表面色对孔径色）；首见 color.color-science-complexities，main 亦见 | 2026-12-10 |
+| light sources | 自身发出可见辐射、充当颜色知觉刺激物的物体 | 形而上学与认识论.心灵哲学 | 关联：viewing conditions；关联：color vision | 学界通行直译（颜色科学：光源色与物体色并列）；首见 color.color-science-complexities | 2026-12-10 |
+| visual system | 自视网膜至视觉皮层、承担光信号转导与整合的神经通路 | 形而上学与认识论.心灵哲学 | 关联：color vision | 学界通行直译（视觉科学／计算神经科学）；首见 color.color-special-topics | 2026-12-10 |
+| qualitative character | 经验中被直接感受到、难以语词穷尽的性质维度 | 形而上学与认识论.心灵哲学 | 关联：subjective character；关联：qualitative consciousness | 学界通行直译（心灵哲学，与 qualia 同义域）；首见 consciousness-intentionality | 2026-12-10 |
+| noematic sense | 现象学中意向活动所意指内容的意义成分，与意向作用相对 | 形而上学与认识论.心灵哲学 | 关联：intentional object；关联：cognitive phenomenology | 多译：诺耶玛意义／意向相关项意义；中文维基“诺耶玛”、倪梁康《胡塞尔现象学概念通释》以“意向相关项”为主形；Tavily 核证 2026-12-10；首见 consciousness-intentionality | 2026-12-10 |
+| higher-order perception | 以内感觉把一阶心理状态当作对象把握的主张 | 形而上学与认识论.心灵哲学 | 下位：higher-order theories；关联：inner sense | 学界通行直译（高阶理论族，与“内感觉”同系）；files=2 入队；首见 consciousness-intentionality.consciousness-self | 2026-12-10 |
+| visual consciousness | 以视觉经验为内容的意识状态，呈现空间与颜色属性 | 形而上学与认识论.心灵哲学 | 关联：sensory experience；关联：conscious state | 学界通行直译（知觉哲学）；首见 consciousness-intentionality | 2026-12-10 |
+| deep neural networks | 多层非线性单元堆叠、经数据训练自动提取特征的连接主义模型 | 科学、逻辑与数学.计算与信息哲学 | 上位：neural network；关联：classical computationalism | 学界通行直译（机器学习／认知科学）；首见 computational-mind | 2026-12-10 |
+| logic gates | 实现基本布尔运算、可级联成计算电路的元件 | 科学、逻辑与数学.计算与信息哲学 | 关联：turing machine | 学界通行直译（McCulloch–Pitts 传统）；首见 computational-mind | 2026-12-10 |
+| neurophysiological description | 以神经结构与电化学过程为词汇刻画认知活动的说明层次 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational description；关联：intentional description | 学界通行直译（与 computational／intentional description 并列的描述层次）；首见 computational-mind | 2026-12-10 |
+| turing-style computation | 按有限状态与读写规则逐步操作符号的计算形式 | 科学、逻辑与数学.计算与信息哲学 | 关联：turing machine；关联：computational model | 学界通行直译（计算主义）；首见 computational-mind | 2026-12-10 |
+| machine states | 自动机在某一时刻的内部配置，由当前符号与内部状态确定 | 科学、逻辑与数学.计算与信息哲学 | 关联：turing machine | 学界通行直译（自动机理论，与中央处理器配套）；首见 computational-mind | 2026-12-10 |
+| indefinite exclusive cp-laws | 只排除若干未具体指明的干扰因素的排他性定律形式 | 科学、逻辑与数学.一般科学哲学 | 上位：exclusive cp-laws | 与已登记 exclusive cp-laws 同族（Schurz／Earman 分类）；CP 保留缩写；首见 ceteris-paribus | 2026-12-10 |
+| strict laws | 无例外适用、不含模糊限制词的定律 | 科学、逻辑与数学.一般科学哲学 | 关联：normic laws；关联：special science laws | 学界通行直译（与 cp-laws 相对）；首见 ceteris-paribus | 2026-12-10 |
+| universal laws | 对某类对象全体成员均成立、不限于特定时空的规律陈述 | 科学、逻辑与数学.一般科学哲学 | 关联：normic laws；关联：special science laws | 学界通行直译；首见 ceteris-paribus | 2026-12-10 |
+| background conditions | 定律生效时默认成立、通常不写入前件的环境性前提 | 科学、逻辑与数学.一般科学哲学 | 关联：disturbing factors；关联：normal conditions | 学界通行直译（与 disturbing factors 相对）；首见 ceteris-paribus | 2026-12-10 |
+| normality conditions | 以信念度或排序函数刻画、判定何谓正常情形的语义前提 | 科学、逻辑与数学.一般科学哲学 | 关联：normal conditions；关联：disturbing factors | 学界通行直译（Spohn／Schurz 的 normality 语义）；首见 ceteris-paribus | 2026-12-10 |
+| great refusal | 马尔库塞主张对发达工业社会一切统治形式作总体否定的立场 | 西方哲学史.现代哲学 | 关联：critical theory；关联：frankfurt school | 马尔库塞专门用语；百度百科“大拒绝”、人民论坛网、中国社会科学院马克思主义研究院文均用之；Tavily 核证 2026-12-10；首见 critical-theory；候选池误标 person | 2026-12-10 |
+| psychoanalytic theory | 以无意识冲突与压抑解释心理病理及社会现象的理论体系 | 西方哲学史.现代哲学 | 关联：critical theory | 学界通行直译（批判理论吸收弗洛伊德的环节）；首见 critical-theory | 2026-12-10 |
+| instrumental rationality | 以手段对目的的有效性为尺度、被批判理论视为支配形式的理性 | 西方哲学史.现代哲学 | 关联：critical theory；关联：frankfurt school | 学界通行直译（韦伯—法兰克福学派；原文亦作 means-end reasoning）；首见 critical-theory | 2026-12-10 |
+| communicative reason | 以语言交往中相互理解与共识为根据的理性形式 | 西方哲学史.现代哲学 | 关联：discourse theory；关联：critical theory | 多译：交往理性／沟通理性；中国社会科学网多篇以“交往理性”为主形；Tavily 核证 2026-12-10；首见 critical-theory | 2026-12-10 |
+| atomic weight | 按同位素丰度加权、以碳十二为基准的元素原子平均质量 | 科学、逻辑与数学.物理科学哲学 | 关联：atomic number | 学界通行直译（与已登记 atomic number 成对）；首见 chemistry | 2026-12-10 |
+| compositional formula | 仅表明分子中各元素原子数目比例、不表连接方式的化学式 | 科学、逻辑与数学.物理科学哲学 | 关联：molecular structure | 只表元素组成比的化学式；科普中国“化学式”条目作“化学组成式”；Tavily 核证 2026-12-10；首见 chemistry | 2026-12-10 |
+| pure substances | 由单一化学物种构成、组成固定且各部分均一的物质 | 科学、逻辑与数学.物理科学哲学 | 关联：molecular structure | 学界通行直译（亚里士多德同质部分讨论的核心对象）；首见 chemistry | 2026-12-10 |
+| quantum chemistry | 用量子力学计算电子结构与成键的化学分支 | 科学、逻辑与数学.物理科学哲学 | 关联：electron density；关联：chemical bond | 学界通行直译（化学分支）；首见 chemistry | 2026-12-10 |
+| structural formulas | 用元素符号与短线标出原子排列及成键方式的化学式 | 科学、逻辑与数学.物理科学哲学 | 关联：molecular structure；关联：structural conception | 学界通行直译（与组成式相对）；首见 chemistry | 2026-12-10 |
+| conscious mental states | 主体当下亲身感受到、可作内省报告的心理状态 | 形而上学与认识论.心灵哲学 | 关联：conscious state；关联：conscious awareness | 学界通行直译；首见 consciousness | 2026-12-10 |
+| conscious self | 在经验中被认作当下拥有其心理生活的那一个自我 | 形而上学与认识论.心灵哲学 | 关联：conscious awareness | 学界通行直译（自我意识讨论）；首见 consciousness | 2026-12-10 |
+| narrative consciousness | 由自传式叙述与自我解释组织起来的意识形式 | 形而上学与认识论.心灵哲学 |  | 学界通行直译（叙事自我／意识流对照）；首见 consciousness | 2026-12-10 |
+| absurd reasoning | 加缪由荒诞感受推出反抗姿态的论证方式 | 西方哲学史.现代哲学 |  | 加缪《西西弗神话》自述用语，原文加引号反复出现；汉译多作“荒诞推理”；Tavily 核证 2026-12-10；首见 camus | 2026-12-10 |
+| superior man | 卡利克勒斯指自然禀赋与能力超出常人、理应统治他人者 | 西方哲学史.古代哲学 | 关联：conventional justice；关联：immoralism | ho kreittōn／beltiōn；中译多用“强者”，罗素《西方哲学史》译本作“优秀者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus | 2026-12-10 |
+| real ruler | 塞拉西马柯指严格按技艺行事、不犯错误的统治者 | 西方哲学史.古代哲学 | 关联：conventional justice | Thrasymachus 的 ho ontōs archōn；中译作“严格意义上的统治者”，取“真正的统治者”；Tavily 核证 2026-12-10；首见 callicles-thrasymachus | 2026-12-10 |
+| immoralist challenge | 以“为何要正义”诘问道德、要求为其提供辩护的论题 | 西方哲学史.古代哲学 | 关联：immoralism；关联：conventional justice | 与已登记 immoralism（非道德主义）同族的固定论题名（为何要正义）；首见 callicles-thrasymachus | 2026-12-10 |
+| truth values | 命题所具有的、决定其真假归属的语义值，通常分真与假两类。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：sense and reference | 学界通行（逻辑学／语言哲学）；首见 church；本篇与 sense and reference 同一语义层用语，未标审定 | 2026-12-10 |
+| normal form | 公式经有穷次等价变换后达到的、具有固定句法结构的标准形式，便于比较与判定。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：first-order logic | 学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记 | 2026-12-10 |
+| logistic method | 以符号逻辑的形式语言与演绎规则整理哲学论证的研究进路，强调形式化与可检验性。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：formalization；关联：calculus | 学界通行（逻辑学）；SEP/SEOP“Alonzo Church”条释 logistic method 为建立形式化语言之方法，WebSearch 核证 2026-12-10；亦作“形式化方法”，多译法择一，取前形 | 2026-12-10 |
+| intuitive logic | 未加形式化、依循日常推理直觉进行的思维活动，与形式化演算相对。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：formalization | 本篇指未形式化的日常推理，与形式化演算对举，非“直觉主义逻辑”；WebSearch 核证 2026-12-10（SEOP Church 条 2.2 节语境）；直译，防与 intuitionistic logic（直觉主义逻辑）混 | 2026-12-10 |
+| designatum | 语词在语义解释下所标识的对象或外延，与语词的意义相对。 | 形而上学与认识论.语言哲学 | 关联：denotation；关联：sense and reference | 弗雷格语义学用语，与 sense 对举；SEP“Church”supplement E 明言 sense 决定 designatum，WebSearch 核证 2026-12-10；亦作“指称物” | 2026-12-10 |
+| grelling’s paradox | 由“异谓的”一词的自指应用引出的语义矛盾：该词适用于自身当且仅当它不适用于自身。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：paradox | 语义悖论通行译名；WebSearch 核证 2026-12-10（MathWorld 中文版“格雷林悖论”；另见“格雷林-纳尔逊悖论”）；亦作“格瑞林悖论” | 2026-12-10 |
+| heterological | 形容词的一种自指属性：该词所表达的性质不适用于该词自身，如“德语”一词本身并非德语。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：paradox | 与“自谓的”对举的语义悖论用语；WebSearch 核证 2026-12-10（MathWorld 中文版“异谓悖论”）；亦作“它谓的” | 2026-12-10 |
+| semantical paradoxes | 因语言表达式指称自身而产生的矛盾，如说谎者悖论与理查德悖论等。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：paradox | 学界通行（逻辑学／语言哲学）；首见 church；本篇与“antinomy”分列，含格雷林悖论一类 | 2026-12-10 |
+| critical thinking dispositions | 个体在适宜时机自发从事审慎推理的稳定心理习性，含开放、求真与存疑等成分。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：critical thinking | 学界通行（批判性思维研究，dispositions／abilities 二分）；首见 critical-thinking；与库内 critical thinking＝批判性思维 同族 | 2026-12-10 |
+| critical thinking abilities | 完成解释、分析、评估与推论等审慎思维任务所需的、可经训练获得的本领。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：critical thinking | 学界通行；首见 critical-thinking；本篇与 dispositions 对举，指可经训练获得的能力 | 2026-12-10 |
+| critical thinking skills | 在识别论证结构、评估证据与推断结论等环节中经练习形成的操作本领。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：critical thinking | 学界通行；首见 critical-thinking；本篇与 ability 通用，取“技能”分流操作层面 | 2026-12-10 |
+| critical thinker | 在适当场合倾向于并且能够进行审慎推理以达成判断的人。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：critical thinking | 学界通行；首见 critical-thinking；本篇界定为在适当场合倾向并能够审慎推理的人 | 2026-12-10 |
+| reflective thinking | 对信念的根据及其引致结论作主动、持续而细致考察的思维活动（杜威用语）。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：critical thinking | 学界通行（教育学；杜威用语）；首见 critical-thinking；依 rules/03 语境分流 reflection→反思，勿作“反映” | 2026-12-10 |
+| standardized tests | 施测程序、题目与评分均经统一规定、可与常模比较的测量工具。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：cognitive development | 学界通行（教育测量）；首见 critical-thinking；本篇指测量倾向与能力的常模测验 | 2026-12-10 |
+| observation statements | 记录可直接感知之观察结果的单称命题，在科学哲学中充当检验理论的基底。 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（科学哲学；与理论陈述对举）；首见 critical-thinking，主文亦见 | 2026-12-10 |
+| problem solving | 面对障碍时搜寻并实施达成目标之步骤的认知过程。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：critical thinking | 学界通行（认知心理学）；首见 critical-thinking；本篇与 critical thinking 分列，勿混 | 2026-12-10 |
+| bloom’s taxonomy | 对认知领域教育目标按记忆、理解、应用等层级排列的分类体系。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：cognitive development | 学界通行（教育学；Bloom 通行作“布卢姆”，亦作“布鲁姆”）；首见 critical-thinking；指认知目标层级分类 | 2026-12-10 |
+| suspend judgment | 在证据不足时暂不作出肯定或否定断定、保持悬疑的认知状态。 | 形而上学与认识论.认识论 | 关联：critical thinking | 学界通行（认识论，suspension of judgment）；首见 critical-thinking；亦作“搁置判断” | 2026-12-10 |
+| variably strict | 条件句语义分析的一类做法：后件须在前件为真的最接近世界中成立，而世界的相似度排序随前件不同而改变。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional；关联：modal logic | 学界通行（条件句语义）；WebSearch 核证 2026-12-10（北京大学逻辑学论文《反事实条件句与Sobel序列》作“变严格蕴含分析”）；本篇作定语用 | 2026-12-10 |
+| antecedent strengthening | 由“若 A 则 B”推出“若 A 且 C 则 B”的推理模式，在反事实语境中通常无效。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional | 学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇谓其在反事实语境下通常无效 | 2026-12-10 |
+| ordering semantics | 以可能世界之间的相似度或优先次序为基本结构来解释条件句真值的理论。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：modal logic；关联：similarity | 学界通行（模态与条件句语义，以相似度或优先序为基本结构）；首见 counterfactuals | 2026-12-10 |
+| strict analysis | 把条件句化归为严格蕴含的一类语义方案：后件须在所有前件成立的世界中为真。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：strict implication；关联：counterfactual conditional | 与“变严格分析”对举；WebSearch 核证 2026-12-10（同上论文“常严格蕴含分析／变严格蕴含分析”）；取短式，亦作“严格蕴含分析” | 2026-12-10 |
+| accessible world | 相对于给定世界而言，模态算子所能考察的其他可能情形。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：possible world；关联：modal logic | 学界通行（模态逻辑，accessibility）；首见 counterfactuals；本篇指相对给定世界可考察的其他可能情形 | 2026-12-10 |
+| limit assumption | 任一可满足的前件都存在最接近的现实化世界这一预设，用以简化条件句的真值条件。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：possible world；关联：similarity | 刘易斯 1973 用语；WebSearch 核证 2026-12-10（Semantics and Pragmatics 10:18“The Limit Assumption”条释义）；亦作“极限假定” | 2026-12-10 |
+| disjunctive antecedents | 以“或”连接的复合前件；其反事实解读可否分解为各析取支，学界有争议。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional | 学界通行（条件句逻辑）；首见 counterfactuals；候选池误标 person，按术语登记；本篇讨论其可否分解 | 2026-12-10 |
+| sobel sequences | 用以反驳前件强化的反事实条件句序列，由索贝尔提出并经刘易斯转述。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional | 反例序列专名；WebSearch 核证 2026-12-10（北京大学上述论文作“Sobel序列”）；专名保留拉丁形，不音译 | 2026-12-10 |
+| indicative conditionals | 以陈述语气表达的条件句，通常不假定前件为假，与虚拟语气相对。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：subjunctive conditional；关联：counterfactual conditional | 学界通行（语言学／逻辑学）；首见 counterfactuals；与 subjunctive conditional＝虚拟条件句对举 | 2026-12-10 |
+| counterfactual reasoning | 以与事实相反的前提设想后果并据以推断的思维过程。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional | 学界通行（逻辑学／认知科学）；首见 counterfactuals；与库内 counterfactual conditional＝反事实条件句 同域而分列 | 2026-12-10 |
+| qian | 六十四卦之首，由六条阳爻组成，象天，象征刚健创生之力。 | 哲学传统.中国哲学 | 上位：Book of Changes；关联：yang | 卦名，原文具见 en/c/chinese-change.md:61“Qian 乾（䷀ The Creative, #1）”；首见 chinese-change | 2026-12-10 |
+| kun | 六十四卦之二，由六条阴爻组成，象地，象征柔顺承载之德。 | 哲学传统.中国哲学 | 上位：Book of Changes；关联：yin | 卦名，原文具见同篇“Kun ䷁[2]”（第 177 行）；首见 chinese-change | 2026-12-10 |
+| ge | 六十四卦之一，卦象为泽上火下，喻时应除旧更新而后取信于人。 | 哲学传统.中国哲学 | 上位：Book of Changes | 卦名，原文具见 en/c/chinese-change.appendix.md:81“Ge 革（Radical Change）”；首见 chinese-change.appendix | 2026-12-10 |
+| ding | 六十四卦之一，卦象为火上木下，喻养贤与确立新秩序。 | 哲学传统.中国哲学 | 上位：Book of Changes | 卦名，原文具见 en/c/chinese-change.appendix.md:82“Ding 鼎（The Cauldron）”；首见 chinese-change.appendix | 2026-12-10 |
+| jiji | 六十四卦之一，六爻俱得其位，象征事已成就而须守成。 | 哲学传统.中国哲学 | 上位：Book of Changes | 卦名，原文具见同篇“Jiji 既濟（Ferrying Complete, #63）”；首见 chinese-change；繁体原文，主形取简体 | 2026-12-10 |
+| weiji | 六十四卦之末，六爻皆不得位，象征事未竟而尚可图。 | 哲学传统.中国哲学 | 上位：Book of Changes | 卦名，原文具见同篇“Weiji 未濟（Ferrying Incomplete, #64）”；首见 chinese-change；繁体原文，主形取简体 | 2026-12-10 |
+| line statements | 系于每卦六爻之下、说明各爻吉凶的简短占断文字。 | 哲学传统.中国哲学 | 上位：Book of Changes；关联：divination | 系于每卦六爻之下的占断文字；原文“hexagram and line statements”；首见 chinese-change；与卦辞分列 | 2026-12-10 |
+| yarrow stalks | 用于起卦的多年生草本茎秆，经分合揲算以定爻。 | 哲学传统.中国哲学 | 关联：divination | 揲蓍起卦所用蓍茎；原文见同篇揲蓍段“fifty yarrow stalks”；首见 chinese-change | 2026-12-10 |
+| entscheidungsproblem | 希尔伯特提出：是否存在能行程序判定一阶逻辑任一公式的有效性。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：decision problem；关联：first-order logic | 德文原词，学界通行译“判定问题”；与库内 decision problem＝判定问题 一致；首见 church-turing，指希尔伯特所提判定性问题 | 2026-12-10 |
+| functional calculus | 以函项与自变项为基本单位、刻画命题间推导关系的符号系统。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：first-order logic；关联：lambda calculus | 学界通行（数理逻辑）；首见 church-turing；本篇指丘奇的一阶函项演算 | 2026-12-10 |
+| effective method | 依有限条精确指令、无需洞见而在有穷步内给出结果的程序。 | 科学、逻辑与数学.计算与信息哲学 | 上位：computability theory；关联：algorithm | 学界通行（可计算性）；WebSearch 核证 2026-12-10（科普中国《判定问题》“能行的方法”）；亦作“有效方法”，取前者以免与 everyday 义混 | 2026-12-10 |
+| effectively calculable | 可凭遵循机械规则的步骤在有穷时间内求出函数值的性质。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：computable function；关联：recursive function | 学界通行；WebSearch 核证 2026-12-10（科普中国《能行性和一般递归》“能行可计算函数”）；丘奇本篇旧译“有效可算”，取现行形 | 2026-12-10 |
+| universal turing machine | 能模拟任何其他图灵机运行的单一图灵机，以编码程序为输入。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computability theory；关联：algorithm | 学界通行；首见 church-turing；以编码程序为输入而模拟任一图灵机 | 2026-12-10 |
+| decision method | 对某类问题的一切实例都能在有穷步内给出是或否答案的机械程序。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：decision problem；关联：decidability | 学界通行；首见 church-turing；与 decision problem（问题）分列，指判定该类问题的机械程序 | 2026-12-10 |
+| propositional calculus | 以命题变项与真值联结词构成、研究复合命题推理的形式系统。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：first-order logic；关联：axiom | 学界通行（逻辑学）；首见 church-turing；与库内 first-order logic＝一阶逻辑 同域分列 | 2026-12-10 |
+| non-consequentialist theory | 把行为正当性的最终依据置于规则、德性或动机等非结果因素的道义学说。 | 价值理论.规范伦理学 | 关联：consequentialism | 学界通行（规范伦理学）；词干依库内 consequentialism＝后果论（亦作“后果主义”）；首见 consequentializing | 2026-12-10 |
+| deontic verdicts | 关于行为是否正当、义务性或可允许的规范性结论，与评价性判断相区别。 | 价值理论.规范伦理学 | 关联：obligation；关联：supererogation | 学界通行（规范伦理学 deontic）；首见 consequentializing；与评价性判断（好／更好）对举 | 2026-12-10 |
+| act-consequentialist counterpart theory | 以行为后果论框架重述目标学说，使其在每一可能世界给出相同道义判断的理论。 | 价值理论.规范伦理学 | 关联：consequentialism | 本篇专名义（Portmore）：与目标学说在每一可能世界给出同一组道义判断的后果论理论；WebSearch 核证 2026-12-10（Portmore 2007 摘要“same set of deontic verdicts”）；取“对应理论”以免与刘易斯 counterpart theory 混 | 2026-12-10 |
+| footian procedure | 据以判定两种行为何者更佳的假想比较程序，为后果论化所借用。 | 价值理论.规范伦理学 |  | Foot 通行译“富特”（菲利帕·富特），-footian 构词作“富特式”；WebSearch 2026-12-10 检索知网 Portmore 论文中译仅见机译（“以施动者为中心的后果性限制”），不可采；存疑后定，待复核；候选池误标 person | 2026-12-10 |
+| hedonic utility | 某一后果所含快乐总量减去痛苦总量所得的净余额。 | 价值理论.规范伦理学 | 上位：utilitarianism；关联：well-being | 边沁式功利主义的计量对象；WebSearch 核证 2026-12-10（边沁《道德与立法原理》中文材料：快乐与痛苦的数量核算）；亦作“享乐效用”，多译法择一 | 2026-12-10 |
+| right-making feature | 使一个行为成为正当的根据或理由所指向的方面。 | 价值理论.规范伦理学 | 关联：obligation | 元伦理学 right-making 通作“使……正当”；WebSearch 2026-12-10（《哲学动态》2023(6) 张会永文、Portmore 2007 摘要）未见该词定译，取“正当性特征”短式，存疑后定 | 2026-12-10 |
+| ultimate right-making feature | 诸正当性根据中最为根本、其余理由皆可归约于其上的那一项。 | 价值理论.规范伦理学 | 关联：obligation | 同上词族加“终极”限定；篇中定义为其余正当性理由皆可归约于其上的那一项；首见 consequentializing | 2026-12-10 |
+| agent-centered restrictions | 禁止行动者为促成更大总体善而违背某些道德要求的原则。 | 价值理论.规范伦理学 | 关联：obligation | 学界通行；WebSearch 核证 2026-12-10（《哲学动态》2023 年第 6 期张会永文作“以行为者为中心的约束”）；亦作“以行动者为中心的限制” | 2026-12-10 |
+| act-consequentialist theory | 仅按行为后果的评价优劣判定行为正当性的目的论伦理学说。 | 价值理论.规范伦理学 | 上位：consequentialism | 学界通行；act-consequentialism 依库内 consequentialism＝后果论 定“行为后果论”；首见 consequentializing | 2026-12-10 |
+| best outcome | 在可选方案对应的诸后果中评价排序最高的那一个。 | 价值理论.规范伦理学 | 关联：consequentialism；关联：value | 学界通行（后果论）；outcome 在本篇作“后果”；首见 consequentializing；候选池误标 person，按术语登记 | 2026-12-10 |
+| physical computation | 由具体物理系统的部件及其组织所实现、可由计算描述刻画的过程 | 科学、逻辑与数学.计算与信息哲学 | 上位：computation | 学界通行直译（计算与信息哲学）；首见 computation-physicalsystems | 2026-12-10 |
+| computational states | 计算描述为系统设定、系统在运算进程中依次占据的离散取值 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational description | 学界通行直译（计算与信息哲学）；首见 computation-physicalsystems；单数 computational state 同指，别名放行 | 2026-12-10 |
+| concrete computation | 由特定时空中的物理系统实际执行的计算过程 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation | 与抽象计算对举的学界通行直译（计算哲学）；首见 computation-physicalsystems | 2026-12-10 |
+| mechanistic account | 以功能机制的组织与部件功能说明系统何以具备计算能力的学说 | 科学、逻辑与数学.计算与信息哲学 | 关联：mechanism | 学界多译（机制论／机械论），取机制论以与库内 mechanism=机械论 区分；WebSearch 核证 2026-12-10（《机器意识的计算实现及其约束》机制论计算实现理论）；首见 computation-physicalsystems | 2026-12-10 |
+| semantic account | 要求被实现的状态必须具有表征内容才算作计算的学说 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational description | 学界多译（语义论／语义解释）；WebSearch 核证 2026-12-10（李建会《计算主义：一种新的世界观》相关文章“计算的语义解释”）；首见 computation-physicalsystems | 2026-12-10 |
+| unlimited pancomputationalism | 主张每个物理系统都执行一切计算、或至少大量互不等价计算的立场 | 科学、逻辑与数学.计算与信息哲学 | 上位：pancomputationalism | 承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（李建会；Müller《Pancomputationalism: Theory or Metaphor?》评述）；首见 computation-physicalsystems | 2026-12-10 |
+| limited pancomputationalism | 主张每个物理系统至少执行某些计算、但并非执行一切计算的立场 | 科学、逻辑与数学.计算与信息哲学 | 上位：pancomputationalism | 承库内 pancomputationalism=泛计算论 构词；WebSearch 核证 2026-12-10（同上，词条 3.1 节强弱版本对举）；首见 computation-physicalsystems | 2026-12-10 |
+| ontic pancomputationalism | 认为宇宙在最基本层次上本身即为计算装置的物理学主张 | 科学、逻辑与数学.计算与信息哲学 | 上位：pancomputationalism | ontic=本体论＋泛计算论构词；WebSearch 核证 2026-12-10（同上，祖泽／弗雷德金“宇宙即计算机”）；首见 computation-physicalsystems | 2026-12-10 |
+| analog computation | 以连续取值的物理量直接表示并变换数值的计算方式 | 科学、逻辑与数学.计算与信息哲学 | 上位：computation | 学界通行直译（与数字计算对举）；首见 computation-physicalsystems | 2026-12-10 |
+| collective moral responsibility | 以群体为归属单位、依道德标准加以评价并追究的责任 | 价值理论.规范伦理学 | 上位：collective responsibility | 承库内 collective responsibility=集体责任 与 moral responsibility=道德责任 合成；首见 collective-responsibility | 2026-12-10 |
+| moral blameworthiness | 行为者因其行为或疏忽而合乎情理地应受谴责的属性 | 价值理论.规范伦理学 | 关联：blameworthiness | 承库内 blameworthiness=应受责备性；学界通行；首见 collective-responsibility | 2026-12-10 |
+| forward-looking responsibility | 朝向未来、着眼于补救损害与预防其再发生的责任形态 | 价值理论.规范伦理学 | 关联：collective responsibility | 学界通行（约纳斯责任伦理，与回溯性责任对举）；WebSearch 核证 2026-12-10（中国社会科学网／光明日报“前瞻性责任”）；首见 collective-responsibility | 2026-12-10 |
+| remedial responsibility | 以消除已发生损害并防止其重演为内容的应答性义务 | 价值理论.规范伦理学 | 关联：responsibility | 学界通行直译（责任伦理，remedy=补救）；首见 collective-responsibility；词条内与前瞻性责任互训，仍保留独立行 | 2026-12-10 |
+| causal responsibility | 因自身行为或事态在因果上促成了某结果而承担的归属 | 价值理论.规范伦理学 | 关联：causality | 学界通行直译（与道德责任对举）；首见 collective-responsibility | 2026-12-10 |
+| collective obligation | 落在群体而非其个别成员身上、要求其作为或不作为的约束 | 价值理论.规范伦理学 | 关联：obligation | 学界通行直译；首见 collective-responsibility | 2026-12-10 |
+| moral agent | 能依道德理由行动并因此可被归责的行为主体 | 价值理论.规范伦理学 | 关联：moral agency | 依 rules/03 正反误用手册 agent=行动者；首见 collective-responsibility | 2026-12-10 |
+| collective entities | 由多个个体按一定结构构成、可承载属性与行动的总体 | 形而上学与认识论.形而上学 | 关联：social ontology | 学界通行直译（社会本体论）；首见 collective-responsibility | 2026-12-10 |
+| group solidarity | 成员彼此把对方利益当作自身利益加以关切而形成的联结 | 价值理论.政治与社会哲学 | 关联：solidarity | 承库内 solidarity=团结；首见 collective-responsibility | 2026-12-10 |
+| logical necessity | 在一切可能世界均成立、不依赖任何经验条件的模态属性 | 形而上学与认识论.形而上学 | 关联：necessary being | 学界通行直译（模态形而上学，与偶然性对举）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| causal principle | 凡开始存在之物皆有其存在原因的形而上学命题 | 形而上学与认识论.形而上学 | 上位：principle of sufficient reason | 学界通行直译（宗教哲学／形而上学）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| actual infinite | 作为确定整体已然完成的无限集合或无限多成员 | 形而上学与认识论.形而上学 | 关联：infinity | 数学哲学通行（与潜无限对举）；WebSearch 核证 2026-12-10（Why Believe 中文、辅仁 PDF“真实／实无限”）；首见 cosmological-argument | 2026-12-10 |
+| potential infinite | 只能不断增长、永不作为一个整体完成的无限序列 | 形而上学与认识论.形而上学 | 关联：infinite | 数学哲学通行（与实无限对举）；WebSearch 核证 2026-12-10（同上“潛無限大”）；首见 cosmological-argument | 2026-12-10 |
+| successive addition | 由一个接一个地增添单位而形成集合或序列的方式 | 形而上学与认识论.形而上学 | 关联：infinite | 学界多译（逐次添加／递次增加）；WebSearch 核证 2026-12-10（Edgepedia 中文“逐次添加论证”；辅仁 PDF“遞增（successive addition）”）；首见 cosmological-argument | 2026-12-10 |
+| brute fact | 既无原因亦无法则解释、只能径直接受其为真的实情 | 形而上学与认识论.形而上学 | 关联：principle of sufficient reason | 多译择一（赤裸事实／无情性事实／蛮事实），取分析形而上学通行“赤裸事实”；WebSearch 核证 2026-12-10（揆机译评“brute fact 译赤裸事实”）；首见 cosmological-argument | 2026-12-10 |
+| personal explanation | 以理性行动者的意向性行动说明某事件何以发生的解释类型 | 形而上学与认识论.宗教哲学 | 关联：Causation | 多译（人格化解释／位格解释）；WebSearch 核证 2026-12-10（辅仁 PDF“人格化解釋”；Reasonable Faith 中文“位格解释”）；首见 cosmological-argument | 2026-12-10 |
+| contingent facts | 在现实世界为真、但本可不真的诸事态 | 形而上学与认识论.形而上学 | 关联：contingency | 学界通行直译（模态形而上学）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| causal models | 用变量与函数关系刻画系统中因果结构的数学框架 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation | 学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册 | 2026-12-10 |
+| causal graph | 以带箭头的节点连线表示变量间直接因果作用的图形 | 科学、逻辑与数学.一般科学哲学 | 关联：directed acyclic graph | 学界通行直译；首见 causal-models | 2026-12-10 |
+| markov condition | 要求每个变量在给定其父节点后与其余非后代变量独立的概率约束 | 科学、逻辑与数学.一般科学哲学 | 关联：conditional independence | 学界通行（因果马尔可夫条件／马尔可夫假设）；WebSearch 核证 2026-12-10（集智读书会“因果马尔可夫假设”）；首见 causal-models；候选池误标 person，按术语登记 | 2026-12-10 |
+| markov equivalence class | 蕴含同一组条件独立关系的全部有向无环图所成的集合 | 科学、逻辑与数学.一般科学哲学 | 关联：independence | 学界通行直译（因果发现）；首见 causal-models | 2026-12-10 |
+| exogenous variables | 其取值由模型之外因素决定、不受模型内其他变量影响的变量 | 科学、逻辑与数学.一般科学哲学 |  | 计量与因果推断通行译名；首见 causal-models | 2026-12-10 |
+| endogenous variables | 其取值由模型内其他变量共同决定的变量 | 科学、逻辑与数学.一般科学哲学 |  | 计量与因果推断通行译名；首见 causal-models | 2026-12-10 |
+| minimality condition | 要求不存在同样满足马尔可夫条件的真子图的约束 | 科学、逻辑与数学.一般科学哲学 | 关联：independence | 多译（极小性／最小性）；WebSearch 核证 2026-12-10（李海峰“极小性假设”；《推断因果关系理论》“极小性（minimality）”）；首见 causal-models；候选池误标 person | 2026-12-10 |
+| common cause | 使两个变量因同一上游因素而产生相关性的因果结构 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation | 学界通行直译（赖兴巴赫共同原因结构）；首见 causal-models | 2026-12-10 |
+| latent common causes | 未被纳入变量集合、以双箭头表示的上游共有因素 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation | 多译（潜在／隐藏共同原因）；WebSearch 核证 2026-12-10（AI Wiki“潜在的共同原因”；腾讯云“隐藏共同原因”）；首见 causal-models | 2026-12-10 |
+| early preemption | 备选原因在结果发生前即被实际原因取代的因果情形 | 形而上学与认识论.形而上学 | 上位：preemption | 承库内 preemption=抢先，早期／晚期抢先为学界通行对举；WebSearch 核证 2026-12-10（爱思想吴小安“前期先发制人（Early Preemption）”）；首见 causation-metaphysics | 2026-12-10 |
+| preemptive prevention | 潜在阻止者被另一阻止者提前取代、致结果仍不发生的情形 | 形而上学与认识论.形而上学 | 关联：preemption | preemption=抢先（库内）＋prevention=阻止（学界）组合定译；WebSearch 核证 2026-12-10（中研院“原因阻断（preemption）…阻止（prevention）”）；首见 causation-metaphysics | 2026-12-10 |
+| neuron diagram | 以圆点与箭头模拟神经元兴奋和抑制、用以检验因果判断的示意图 | 形而上学与认识论.形而上学 | 关联：preemption | 学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics | 2026-12-10 |
+| token cause | 特定时空中的单个事件或事实对另一单个结果的致成作用 | 形而上学与认识论.形而上学 | 关联：Causation | 依 rules/03 正反误用手册 token=殊例；与类型因果对举；首见 causation-metaphysics | 2026-12-10 |
+| token influence | 某变量取值对另一变量取值在具体情形中所产生的差异 | 形而上学与认识论.形而上学 | 关联：Causation | 依 rules/03 手册 token=殊例；首见 causation-metaphysics | 2026-12-10 |
+| causal claim | 断定某项目致成另一项目的陈述 | 形而上学与认识论.形而上学 | 关联：Causation | 学界通行直译；首见 causation-metaphysics | 2026-12-10 |
+| causal differences | 同一结果在不同精细程度描述下所显现的原因之别 | 形而上学与认识论.形而上学 | 关联：Causation | 学界通行直译（精细度与因果差异）；首见 causation-metaphysics | 2026-12-10 |
+| variable values | 变量所取的具体状态，常被视为因果关系的两端 | 形而上学与认识论.形而上学 | 关联：structural equation | 学界通行（因果模型以变量取值为相关项）；WebSearch 核证 2026-12-10（北大《实际因果的公理化》“变量及其取值”）；首见 causation-metaphysics | 2026-12-10 |
+| circle-headed line | 神经元图中表示抑制性联结、使下游不再兴奋的记号 | 形而上学与认识论.形而上学 |  | 依学界描述“带圆形箭头的边”（抑制性联结）定译；WebSearch 核证 2026-12-10（新浪《实际因果的反事实定义》）；首见 causation-metaphysics.figdesc | 2026-12-10 |
+| computational linguistics | 以计算模型处理与生成自然语言的学科 | 科学、逻辑与数学.计算与信息哲学 | 关联：natural language | 学科通行译名；首见 computational-linguistics；候选池误标 person | 2026-12-10 |
+| phrase structure | 句子由层层嵌套的短语按句法规则组合而成的组织方式 | 科学、逻辑与数学.认知科学哲学 | 关联：grammar | 语言学通行译名；首见 computational-linguistics；候选池误标 person | 2026-12-10 |
+| semantic representation | 把语句意义编码为可供机器推理的形式结构 | 科学、逻辑与数学.认知科学哲学 | 关联：Semantics | NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“结构化的语义表示”）；首见 computational-linguistics | 2026-12-10 |
+| question answering | 系统依据所存知识直接回应自然语言提问的任务 | 科学、逻辑与数学.计算与信息哲学 | 关联：knowledge representation | NLP 通行译名（问答系统）；首见 computational-linguistics | 2026-12-10 |
+| speech recognition | 把连续语音信号转写为文字序列的技术 | 科学、逻辑与数学.计算与信息哲学 |  | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| thematic roles | 谓词所指事件中参与者所承担的施事、受事等功能身份 | 科学、逻辑与数学.认知科学哲学 | 关联：Semantics | 多译（题元角色／语义角色／论旨角色），取题元角色；WebSearch 核证 2026-12-10（网易伏羲“题元理论”；CKIP 报告 thematic roles）；首见 computational-linguistics | 2026-12-10 |
+| sense disambiguation | 依据上下文确定多义词在具体用例中所取义项的任务 | 科学、逻辑与数学.计算与信息哲学 | 关联：Semantics | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| POS tagging | 为文本中每个词赋予其语法类别标签的处理 | 科学、逻辑与数学.计算与信息哲学 | 关联：grammar | NLP 通行译名；WebSearch 核证 2026-12-10（网易伏羲“与词性标注联合训练”）；首见 computational-linguistics | 2026-12-10 |
+| sequence labeling | 对输入序列逐单元赋予类别标签的建模任务 | 科学、逻辑与数学.计算与信息哲学 |  | NLP 通行译名；WebSearch 核证 2026-12-10（同上“视为序列标注”）；首见 computational-linguistics | 2026-12-10 |
+| dialogue systems | 与人以自然语言多轮交互、维持会话目标的程序 | 科学、逻辑与数学.计算与信息哲学 | 关联：natural language | NLP 通行译名；首见 computational-linguistics | 2026-12-10 |
+| unique evolution | 系统自给定初态出发只沿单一路径演化、不出现分叉的性征 | 科学、逻辑与数学.物理科学哲学 | 上位：determinism；关联：chaos theory；关联：classical chaos | 混沌哲学用语：系统自有初态起只有单一路径、不出现非确定性分叉；en/c/chaos.md 第294、408行语境核；首见 chaos | 2026-12-10 |
+| chaos explanations | 借助对初始条件的敏感依赖与非周期性说明系统宏观行为的解释类型 | 科学、逻辑与数学.物理科学哲学 | 关联：chaos theory；关联：initial condition | 以对初始条件的敏感依赖与非周期性说明系统宏观行为的解释类型；首见 chaos | 2026-12-10 |
+| backwards induction solution | 完全信息博弈中依逆向归纳求得、且为唯一纳什均衡的解 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Nash equilibrium；关联：common knowledge；关联：game theory | 博弈论通行直译（逆向归纳＋解概念）；en/c/common-knowledge.md 第608行语境核；首见 common-knowledge | 2026-12-10 |
+| e-mail game | 以信息传递次数逐层递推、刻画共同知识难以达成的协调博弈 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：common knowledge；关联：epistemic logic | Rubinstein 1989 的协调博案例证，已为博弈论通用名；en/c 第710、754行语境核；首见 common-knowledge | 2026-12-10 |
+| hierarchical account | 把共同知识展开为无穷层级“甲知乙知甲知……”的阐释方式 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：common knowledge；关联：epistemic logic | 把共同知识展开为“甲知乙知甲知……”无穷层级的定义方式（account 取“说明”）；en/c 第225、325行语境核；首见 common-knowledge | 2026-12-10 |
+| standard viewing conditions | 判定物体真实颜色时所默认的照明与观察环境设定 | 形而上学与认识论.心灵哲学 | 上位：viewing conditions；关联：color relationalism | 颜色哲学通行译法，与“正常观察者”成对使用；en/c/color.md 第186、361行语境核；首见 color | 2026-12-10 |
+| normal perceivers | 视觉机能正常、被用作颜色判断参照标准的人类观察者 | 形而上学与认识论.心灵哲学 | 关联：viewing conditions；关联：color experiences | 同上；en/c 第375行 disposition to appear…to normal perceivers 语境核；首见 color | 2026-12-10 |
+| color adverbialism | 认为颜色属于知觉过程、而非对象或心灵之属性的关系论变体 | 形而上学与认识论.心灵哲学 | 上位：color relationalism；关联：Adverbialism | Chirimuuta 的关系论立场名，adverbialism 通译“副词论”；en/c 第399–403行语境核；首见 color | 2026-12-10 |
+| manipulability theory | 以“若操纵 X 则 Y 随之改变”界定因果联系的理论 | 形而上学与认识论.形而上学 | 关联：interventionism；关联：causal models | 因果哲学通行直译，Woodward 干预主义的核心主张；首见 causation-mani | 2026-12-10 |
+| interventionist account | 用理想化干预下变量间的响应关系刻画因果主张的进路 | 形而上学与认识论.形而上学 | 关联：causal models；关联：intervention variable | 同上（interventionist 通译“干预主义”）；首见 causation-mani | 2026-12-10 |
+| causal modeling | 以有向图与结构方程表示变量间因果依赖的建模方法 | 形而上学与认识论.形而上学 | 上位：causal models；关联：intervention variable | 与已登记 causal models 同族，指以图与结构方程刻画因果依赖的做法；首见 causation-mani | 2026-12-10 |
+| adjoint functors | 一对方向相反、其复合与恒等态射自然对应的函子 | 科学、逻辑与数学.数学哲学 | 关联：Category Theory；关联：topos | 范畴论通行直译；首见 category-theory | 2026-12-10 |
+| natural transformations | 在两个函子之间逐对象给出态射、并使相应方块交换的映射族 | 科学、逻辑与数学.数学哲学 | 关联：Category Theory；关联：topos | 范畴论通行直译；首见 category-theory | 2026-12-10 |
+| categorical logic | 以范畴与态射结构刻画逻辑系统及其模型的研究纲领 | 科学、逻辑与数学.数学哲学 | 关联：Category Theory；关联：topos | 逻辑学／数学哲学通行直译；首见 category-theory | 2026-12-10 |
+| animal consciousness | 非人动物所具有的主观体验，以及它是否及如何存在的问题 | 形而上学与认识论.心灵哲学 | 关联：phenomenal consciousness；关联：Sentience | 心灵哲学通行直译，本论题主术语；首见 consciousness-animal | 2026-12-10 |
+| distribution question | 探究体验在动物各分类群中如何分布、界限何在的问题 | 形而上学与认识论.心灵哲学 | 关联：phenomenal consciousness；关联：Sentience | Birch 等用语，问意识体验在动物各分类群中如何分布；首见 consciousness-animal | 2026-12-10 |
+| unlimited associative learning | 把任意刺激与任意强化物建立联系的能力，被视为意识的标志 | 形而上学与认识论.心灵哲学 | 关联：associative learning；关联：Sentience | Birch 提出的 UAL 假说名，字面对译；首见 consciousness-animal | 2026-12-10 |
+| generalized consequence relation | 允许多个前提与多个结论的结构化推论关系 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：consequence relation；关联：sequent calculus | 证明论通行直译，允许多前提多结论的后承结构；首见 connectives-logic | 2026-12-10 |
+| conservative extension | 扩充系统不新证得原系统语言内任何新定理的逻辑性质 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：consequence relation；关联：proof theory | 逻辑学通行直译；首见 connectives-logic | 2026-12-10 |
+| unique characterization | 推理规则唯一确定一个联结词之意义、排除其他解释的性质 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：proof theory；关联：consequence relation | 证明论通行直译，Belknap 传统的 central 概念；首见 connectives-logic | 2026-12-10 |
+| curry sentence | 由“若本句为真则 A”构成、可据以推出任意命题的自指句 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Curry's paradox；关联：contraction axiom | 悖论研究通行直译，指“若本句真则 A”型自指句；首见 curry-paradox | 2026-12-10 |
+| structural contraction | 允许同一前提在推论中被重复使用的结构规则 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：contraction axiom；关联：Curry's paradox | 结构证明论通行直译；首见 curry-paradox | 2026-12-10 |
+| property abstraction | 由任一开语句构造相应属性或类的原理 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：Curry's paradox；关联：substitution | 语义学通行直译（property abstraction principle）；首见 curry-paradox | 2026-12-10 |
+| higher-order thought theory | 一心理状态有意识，当且仅当主体对它持有高阶思想 | 形而上学与认识论.心灵哲学 | 上位：higher-order theories；关联：higher-order thought | 高阶理论族通行直译（HOT theory）；首见 consciousness-higher | 2026-12-10 |
+| inner-sense theory | 以内部知觉官能对一阶状态的内感觉解释意识的学说 | 形而上学与认识论.心灵哲学 | 上位：higher-order theories；关联：inner sense | 同上（inner sense 通译“内感觉”）；首见 consciousness-higher | 2026-12-10 |
+| self-representational theory | 有意识状态同时表征自身、从而对自身在场的观点 | 形而上学与认识论.心灵哲学 | 上位：higher-order theories；关联：inner sense | 同上；首见 consciousness-higher | 2026-12-10 |
+| teleosemantic theories | 以表征系统的演化功能或目的解释心理内容的理论群 | 形而上学与认识论.心灵哲学 | 关联：teleosemantics；关联：misrepresentation | teleosemantics 通译“目的论语义学”，此为复数理论群称；首见 content-teleological | 2026-12-10 |
+| distal content | 表征所指向的外部对象或事态，与近端刺激相区别 | 形而上学与认识论.心灵哲学 | 关联：teleosemantics；关联：mental representations | 与 proximal 相对，表征哲学通行译法；首见 content-teleological | 2026-12-10 |
+| content ascriptions | 把某状态描述为具有特定内容的话语实践 | 形而上学与认识论.心灵哲学 | 关联：misrepresentation；关联：mental representations | ascription 通译“归赋”，指把某状态描述为具特定内容；首见 content-teleological | 2026-12-10 |
+| analytic theology | 以分析哲学的概念工具与论证方式处理神学命题的进路 | 形而上学与认识论.宗教哲学 | 关联：analytic philosophy；关联：Trinity | 宗教哲学通行直译；首见 christiantheology-philosophy | 2026-12-10 |
+| penal substitution | 基督在十字架上承担人类罪罚、以代受刑罚完成救赎的学说 | 形而上学与认识论.宗教哲学 | 关联：substitution；关联：Trinity | 救赎论通行译法，华语神学界多用“代赎”；异译“刑罚代替论”；首见 christiantheology-philosophy | 2026-12-10 |
+| divine persons | 三一上帝中彼此有别而同一本质的三个位格 | 形而上学与认识论.宗教哲学 | 上位：Trinity；关联：substitution | 三一论通行译法（person 通译“位格”）；首见 christiantheology-philosophy | 2026-12-10 |
+| hidden units | 位于输入与输出之间、不能由外部直接观测的人工神经单元 | 科学、逻辑与数学.认知科学哲学 | 上位：connectionism；关联：systematicity | 联结主义／神经网络通行直译；首见 connectionism | 2026-12-10 |
+| distributed representations | 由大量单元的活动模式共同承载、与单元无一一对应的信息编码 | 科学、逻辑与数学.认知科学哲学 | 上位：connectionism；关联：systematicity | 同上；首见 connectionism | 2026-12-10 |
+| predictive coding | 以自上而下的预测与预测误差最小化解释知觉加工的框架 | 科学、逻辑与数学.认知科学哲学 | 关联：connectionism；关联：mental representations | 认知科学通行直译；首见 connectionism | 2026-12-10 |
+| disjunction problem | 因果信息论难以说明表征何以不析取地指向错误对象的难题 | 形而上学与认识论.心灵哲学 | 关联：misrepresentation；关联：teleosemantics | 因果内容理论核心难题的通行译名；首见 content-causal | 2026-12-10 |
+| asymmetric dependency | 表征由与对象的依赖关系确定、而反向依赖不成立的情形 | 形而上学与认识论.心灵哲学 | 关联：misrepresentation；关联：teleosemantics | Fodor 理论名，通译“非对称依赖”；首见 content-causal | 2026-12-10 |
+| content-determining causes | 使表征获得特定内容、而非仅引发其发生的那些原因 | 形而上学与认识论.心灵哲学 | 关联：misrepresentation；关联：mental representations | 字面对译，指使表征获得特定内容的原因；首见 content-causal | 2026-12-10 |
+| civic education | 培养公民德性、政治参与能力与公共理性的学校教育 | 价值理论.政治与社会哲学 | 关联：citizenship；关联：deliberative democracy | 教育学／政治哲学通行直译，本论题主术语；首见 civic-education | 2026-12-10 |
+| civic virtue | 公民参与公共事务、维护共同善所需的品格与习惯 | 价值理论.政治与社会哲学 | 关联：citizenship；关联：civic humanism | 共和主义传统通行译法；异译“公民美德”；首见 civic-education | 2026-12-10 |
+| character education | 以培养道德品格与行为习惯为目标的学校教育方式 | 价值理论.政治与社会哲学 | 关联：citizenship；关联：moral judgment | 教育学通行直译；首见 civic-education | 2026-12-10 |
+| nonconceptual content | 主体无需具备相应概念即可拥有的知觉表征内容 | 形而上学与认识论.心灵哲学 | 上位：conceptual content；关联：perceptual experience | 心灵哲学通行直译，本论题主术语；首见 content-nonconceptual | 2026-12-10 |
+| demonstrative concepts | 借“这”“那”等指示词确定对象、用以把握细粒度内容的概念 | 形而上学与认识论.心灵哲学 | 关联：demonstrative reference；关联：nonconceptualism | 同上（demonstrative 通译“指示性”）；首见 content-nonconceptual | 2026-12-10 |
+| generality constraint | 思想若由概念构成，则须能任意重组以构成新思想的要求 | 形而上学与认识论.心灵哲学 | 关联：conceptual content；关联：perceptual experience | Evans 用语，中译多作“普遍性约束”；首见 content-nonconceptual | 2026-12-10 |
+| necessary truth-preservation | 前提真则结论必真、不容许前提真而结论假的推论性质 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：consequence relation；关联：antecedent/consequent | 逻辑史通行直译；首见 consequence-medieval | 2026-12-10 |
+| valid consequence | 中世纪逻辑中依形式规则从前件推出后件的推论关系 | 西方哲学史.中世纪哲学 | 关联：consequence relation；关联：antecedent/consequent | 中世纪逻辑通行译法（consequentia 译“后承”）；首见 consequence-medieval | 2026-12-10 |
+| extrinsic middles | 中世纪论题学中借外部证据连接前件与后件的中项 | 西方哲学史.中世纪哲学 | 关联：consequence relation；关联：antecedent/consequent | 中世纪论题学用语，与 intrinsic middles 相对；首见 consequence-medieval | 2026-12-10 |
+| agent-based modeling | 由大量遵循简单规则的主体互动模拟宏观社会现象的建模方式 | 科学、逻辑与数学.计算与信息哲学 | 关联：simulation；关联：social epistemology | 计算社会科学通行直译；异译“主体建模”；首见 computational-philosophy | 2026-12-10 |
+| epistemic landscape | 以适切度地形表示认知策略分布与演化路径的模型 | 科学、逻辑与数学.计算与信息哲学 | 关联：simulation；关联：social epistemology | Grim 等用语，以地形喻认知策略分布；首见 computational-philosophy | 2026-12-10 |
+| opinion polarization | 群体成员在互动后立场趋于两端的现象 | 科学、逻辑与数学.计算与信息哲学 | 关联：group polarization；关联：social epistemology | 计算社会学通行直译；首见 computational-philosophy | 2026-12-10 |
+| epistemic position | 主体在特定语境中所处的、决定其知识归属是否为真的位置 | 形而上学与认识论.认识论 | 上位：contextualism；关联：epistemic luck | 认识论通行直译（DeRose 的 position 用法）；首见 contextualism-epistemology | 2026-12-10 |
+| knowledge attributions | 把知识归于某人时所作的评价性断言 | 形而上学与认识论.认识论 | 关联：contextualism；关联：epistemic luck | 同上，attribution 通译“归赋”；首见 contextualism-epistemology | 2026-12-10 |
+| subject sensitive | 知识归属的真值随主体所处情境特征而变的立场 | 形而上学与认识论.认识论 | 关联：contextualism；关联：epistemic luck | subject-sensitive invariantism 的简称，取形容词义；首见 contextualism-epistemology | 2026-12-10 |
+| celestial heat | 文艺复兴自然哲学中由天体发出、赋予万物生命与运动的热力 | 西方哲学史.文艺复兴与宗教改革 | 关联：sublunary beings；关联：celestial spheres | 文艺复兴自然哲学通行译法，指天体注入的热力；首见 cardano | 2026-12-10 |
+| empirically adequate | 理论关于可观察对象的断言与观察结果相符的性质 | 科学、逻辑与数学.一般科学哲学 | 上位：constructive empiricism；关联：observable | van Fraassen 术语，中译多作“经验适当”；首见 constructive-empiricism | 2026-12-10 |
+| observable phenomena | 原则上可由人类感官直接感知的现象，与理论实体相对 | 科学、逻辑与数学.一般科学哲学 | 上位：observable；关联：constructive empiricism | 同上，与理论实体相对；首见 constructive-empiricism | 2026-12-10 |
+| scientific image | 科学理论所描述的、由微观实体构成的世界的整体图景 | 科学、逻辑与数学.一般科学哲学 | 上位：constructive empiricism；关联：scientific realism | 同上，与显现形象相对；首见 constructive-empiricism | 2026-12-10 |
+| final liberation | 印度哲学中脱离轮回系缚、达至究竟自在的目标状态 | 哲学传统.印度哲学 | 关联：yoga；关联：ātman | 印度哲学通行译法；首见 concept-emotion-india | 2026-12-10 |
+| pure consciousness | 瑜伽派中离于对象与心念活动、自性独存的觉知 | 哲学传统.印度哲学 | 关联：puruṣa；关联：ātman | 数论—瑜伽系通行译法；首见 concept-emotion-india | 2026-12-10 |
+| creation science | 以圣经创世记述为前提、自称科学的反进化论研究纲领 | 科学、逻辑与数学.生物哲学 | 关联：evolution；关联：natural selection | 反进化论研究纲领的通译；异译“创造科学”；首见 creationism | 2026-12-10 |
+| explanatory filter | 按偶然、设计、必然三支依次排除以判定设计存在的程序 | 科学、逻辑与数学.生物哲学 | 上位：intelligent design；关联：evolution | Dembski 用语，中译多作“解释过滤器”；首见 creationism | 2026-12-10 |
+| literalism | 主张按字面义解经、视创世记述为史实的释经立场 | 科学、逻辑与数学.生物哲学 | 关联：intelligent design；关联：evolution | 释经学通行译法；首见 creationism | 2026-12-10 |
+| marburg school | 以先验方法重释康德、强调科学事实之逻辑构造的新康德学派 | 西方哲学史.现代哲学 | 上位：neo-Kantianism；关联：symbolic form | 哲学史通行译法；首见 cassirer | 2026-12-10 |
+| cultural sciences | 研究语言、神话、艺术等文化形式之建构的科学群 | 西方哲学史.现代哲学 | 关联：symbolic form；关联：neo-Kantianism | 新康德主义通行译法（Kulturwissenschaften）；首见 cassirer | 2026-12-10 |
+| mythical thought | 以形象与情感的直接同一把握世界的原初思维形式 | 西方哲学史.现代哲学 | 关联：symbolic form；关联：neo-Kantianism | 卡西尔符号形式哲学通行译法；首见 cassirer | 2026-12-10 |
+| deontic proposition | 表达某行为应当或允许被做的规范命题 | 西方哲学史.中世纪哲学 | 关联：deontic logic；关联：moral judgment | 中世纪义务逻辑通行译法；首见 conscience-medieval | 2026-12-10 |
+| indigenous peoples | 先于殖民者定居、保有自身文化与社会组织的族群 | 价值理论.政治与社会哲学 | 关联：colonialism；关联：imperialism | 政治哲学／人类学通行译法；首见 colonialism | 2026-12-10 |
+| economic exploitation | 一方无偿占有他方劳动成果的不对等经济关系 | 价值理论.政治与社会哲学 | 上位：exploitation；关联：colonialism | 同上；首见 colonialism | 2026-12-10 |
+| oriental despotism | 魏特夫用以描述治水社会权力高度集中之政体的概念 | 价值理论.政治与社会哲学 | 关联：imperialism；关联：Orientalism | 魏特夫《东方专制主义》通行译名；首见 colonialism | 2026-12-10 |
+| moral authority | 使某要求具有约束力、可正当地要求服从的地位或力量 | 价值理论.规范伦理学 | 关联：conscience；关联：practical reason | 伦理学通行译法；首见 conscience | 2026-12-10 |
+| moral standard | 评判行为对错所依据的规范尺度 | 价值理论.规范伦理学 | 关联：conscience；关联：moral judgment | 同上；首见 conscience | 2026-12-10 |
+| motivational force | 道德判断驱动主体实际去行动的力量 | 价值理论.规范伦理学 | 关联：moral motivation；关联：conscience | 同上（moral motivation 语境）；首见 conscience | 2026-12-10 |
+| morally responsible | 在规范意义上可被归责、可正当受到褒贬与制裁的情形。 | 形而上学与认识论.行动哲学 | 关联：moral responsibility；关联：free will | 学界通行（行动哲学／道德责任研究）；首见 compatibilism；本篇与 free will 并论，指可归责状态，直译；未标审定 | 2026-12-10 |
+| first-order desire | 直接指向对象或事态、不以其他欲求为对象的欲求状态。 | 形而上学与认识论.行动哲学 | 关联：agency；关联：moral responsibility | 学界通行（法兰克福式欲望层级理论）；首见 compatibilism；与 higher-order desire 对举；未标审定 | 2026-12-10 |
+| reactive attitude | 因他人行为而生的怨恨、义愤、感激与宽恕等情感回应。 | 形而上学与认识论.行动哲学 | 关联：moral responsibility；关联：blame | 学界通行（斯特劳森《自由与怨恨》一系）；首见 compatibilism；指怨恨、义愤、感激一类人际情感回应；未标审定 | 2026-12-10 |
+| state self-consciousness | 主体对其当下心理状态之为自身状态的觉知。 | 形而上学与认识论.心灵哲学 | 关联：self-consciousness；关联：consciousness | 学界通行（心灵哲学，state 与 subject self-consciousness 二分）；首见 consciousness-intentionality；直译；未标审定 | 2026-12-10 |
+| subject self-consciousness | 主体把自身作为持续存在之主体、而非仅其状态来觉知。 | 形而上学与认识论.心灵哲学 | 上位：self-consciousness；关联：consciousness | 学界通行（心灵哲学，与状态一侧对举）；首见 consciousness-intentionality；直译；未标审定 | 2026-12-10 |
+| reductive intentionalist | 主张意识的现象特征可化归为表征性内容的立场。 | 形而上学与认识论.心灵哲学 | 关联：intentionality；关联：consciousness | 学界通行（意识研究中的意向论立场）；首见 consciousness-intentionality；reductive 取“还原论的”；未标审定 | 2026-12-10 |
+| causal model | 以变量与有向图刻画诸因素之间依赖结构的数学表达。 | 科学、逻辑与数学.一般科学哲学 | 上位：scientific model；关联：simulation | 学界通行（因果推断与结构方程文献）；首见 causal-models；本篇指以变量与有向图表示依赖结构的模型；未标审定 | 2026-12-10 |
+| markov equivalence | 有向无环图中指两图蕴含同一组条件独立关系的性质。 | 科学、逻辑与数学.一般科学哲学 |  | 学界通行（贝叶斯网络与因果图理论）；首见 causal-models；指两图蕴含同一组条件独立关系；未标审定 | 2026-12-10 |
+| structural counterfactuals | 在结构方程模型中固定外生变量后求得的结果值设想。 | 科学、逻辑与数学.一般科学哲学 | 关联：counterfactual conditional | 学界通行（结构因果模型）；首见 causal-models；直译，勿与一般反事实条件句混；未标审定 | 2026-12-10 |
+| proximate causation | 法律上据以限定责任范围的因果判断，与事实原因分列。 | 价值理论.法哲学 | 关联：liability；关联：culpability | 英美侵权法两分法中的法律因果关系；WebSearch 核证 2026-12-10（江苏法院网《论我国侵权行为法上因果关系制度之构建》、中国法学网《论证券民事赔偿中因果关系的推定》均作“近因／法律上的原因”）；亦作“法律上的原因”，取“近因”短式 | 2026-12-10 |
+| counterfactual test | 以若无被告行为损害是否仍发生来判断因果的方法。 | 价值理论.法哲学 | 关联：liability | 学界通行（侵权法因果关系判定）；首见 causation-law；指以若无被告行为损害是否仍发生作检验；未标审定 | 2026-12-10 |
+| substantial factor | 被告行为对损害有重要促成作用即认定因果的标准。 | 价值理论.法哲学 | 关联：liability | 美国侵权法重述所用标准；WebSearch 核证 2026-12-10（国际经济法网龙海涛《侵权法上因果关系的比较研究》作“实质性要素／substantial factor”，江苏法院网作“实质要素规则”“实质性因素”）；多形择一，取“实质因素” | 2026-12-10 |
+| systems reply | 认为理解中文的是房中人连同规则与纸笔构成的整体之说。 | 形而上学与认识论.心灵哲学 | 关联：artificial intelligence；关联：intentionality | 中文房间论证主要反驳之一；WebSearch 核证 2026-12-10（中文维基百科“中文房间”条作“系统回应”；DAMO 开发者矩阵《中文房间论证》译文作“系统回应／System Response”）；候选池误标 person | 2026-12-10 |
+| robot reply | 主张把系统装入可感知世界的机器人方能获得语义之说。 | 形而上学与认识论.心灵哲学 | 关联：artificial intelligence；关联：cognition | 中文房间论证反驳之一；WebSearch 核证 2026-12-10（DAMO 开发者矩阵译文作“机器人回应”；墨天轮《中文房间之争》作“机器人回复”）；多形择一，取“回应”；候选池误标 person | 2026-12-10 |
+| virtual mind | 由程序运行所生成、可与系统其他部分并存的心智假说。 | 形而上学与认识论.心灵哲学 | 关联：artificial intelligence；关联：functionalism | 明斯基提出、科尔等申说的反驳变体；WebSearch 核证 2026-12-10（中文维基百科作“虚拟心灵回应”；DAMO 开发者矩阵译作“虚拟心智回应”）；亦作“虚拟心灵”，取“虚拟心智”；候选池误标 person | 2026-12-10 |
+| transcendental method | 由经验之可能性条件出发回溯其必然前提的论证方式。 | 西方哲学史.近代哲学 | 关联：Kantianism；关联：a priori | 学界通行（新康德主义研究，柯亨）；首见 cohen；指由经验之可能性条件回溯其前提的论证方式；未标审定 | 2026-12-10 |
+| pure thinking | 不掺感性质料、仅依自身法则构成对象的形式性思维活动。 | 西方哲学史.近代哲学 | 关联：Kantianism | 学界通行（柯亨《纯粹认识的逻辑》一系用语）；首见 cohen；与 pure feeling、pure will 并列；未标审定 | 2026-12-10 |
+| large cardinal | 强度超出策梅洛-弗兰克尔系统可证范围的一类不可数基数。 | 科学、逻辑与数学.数学哲学 | 关联：cardinal number；关联：axiom | 集合论标准译名；WebSearch 核证 2026-12-10（百度百科“大基数”条：不可达、可测、超紧等基数；玻尔科学百科“大基数公理”） | 2026-12-10 |
+| woodin cardinals | 一种强基数，其存在可导出射影集合的确定性等正则性质。 | 科学、逻辑与数学.数学哲学 | 上位：cardinal number | 集合论标准译名；WebSearch 核证 2026-12-10（《数学大辞典》第二版“武丁基数［Woodin cardinal］”，冯琦执笔）；亦见“伍丁基数”，取辞典形 | 2026-12-10 |
+| cardinal axioms | 断言某类极大基数存在的集合论公理，独立于标准公理系统。 | 科学、逻辑与数学.数学哲学 | 关联：axiom；关联：cardinal number | 学界通行（公理集合论）；首见 continuum-hypothesis；指断言某类大基数存在的公理；未标审定 | 2026-12-10 |
+| correct names | 儒家主张名分与实相符、以厘正秩序的政治伦理要求。 | 哲学传统.中国哲学 | 关联：Confucianism | 学界通行（先秦名实之辨）；首见 chinese-epistemology；候选池误标 person，按术语登记；原文“correct naming（ming）”；未标审定 | 2026-12-10 |
+| human heart-mind | 中国哲学中兼具认知、情感与道德判断能力的意识中枢。 | 哲学传统.中国哲学 | 关联：Confucianism；关联：cognition | 汉学界通行译法（heart-mind）；首见 chinese-epistemology；本篇与 sense organ 对举，取“人心”以免与器官义混；未标审定 | 2026-12-10 |
+| climate system | 由大气、海洋、冰雪、陆面与生物圈耦合而成的整体。 | 科学、逻辑与数学.物理科学哲学 | 关联：scientific model | 学界通行（气候学）；首见 climate-science；与内部变率、外强迫同域；未标审定 | 2026-12-10 |
+| internal variability | 气候系统内部过程引起的、与外部强迫无关的自然波动。 | 科学、逻辑与数学.物理科学哲学 |  | 气候学标准译名；WebSearch 核证 2026-12-10（中国气象局科普文《先减后增：南亚夏季风降水因何改变？》释“内部变率”为气候系统内部振荡、与人类活动无关）；亦作“内部变化”，取“内部变率” | 2026-12-10 |
+| climate model | 以数理方程近似刻画气候系统各圈层过程的数值工具。 | 科学、逻辑与数学.物理科学哲学 | 上位：scientific model；关联：simulation | 学界通行（IPCC 中文文献）；首见 climate-science；亦作“气候模型”，气候学界通行“模式”；未标审定 | 2026-12-10 |
+| hempelian confirmation | 依尼柯德标准与等值条件界定的假说与证据间支持关系。 | 科学、逻辑与数学.一般科学哲学 | 关联：evidence；关联：hypothesis | 亨佩尔确证理论；WebSearch 核证 2026-12-10（百度百科“亨贝尔悖论”、抖音百科“亨普耳悖论”、360 百科“亨普耳悖论”）；人名三形（亨佩尔／亨普尔／亨贝尔）择定“亨佩尔” | 2026-12-10 |
+| bayesian confirmation | 以先验概率与似然之比刻画证据对假说支持程度的进路。 | 科学、逻辑与数学.一般科学哲学 | 关联：evidence；关联：induction | 学界通行（科学哲学，贝叶斯确证理论）；首见 confirmation；与亨佩尔式确证并论；未标审定 | 2026-12-10 |
+| auxiliary hypotheses | 与待检验假说一并导出可观察推断的其他假定。 | 科学、逻辑与数学.一般科学哲学 | 关联：hypothesis；关联：verification | 学界通行（科学哲学，迪昂-奎因论题）；首见 confirmation；未标审定 | 2026-12-10 |
+| critical theorists | 以揭示社会支配并指向解放为纲领从事理论工作的人。 | 价值理论.政治与社会哲学 | 上位：critical theory | 学界通行（法兰克福学派研究）；首见 critical-theory；指以社会批判与解放为纲领的研究者群体；未标审定 | 2026-12-10 |
+| communicative turn | 批判理论由主体哲学转向以语言交往重建规范基础的转变。 | 价值理论.政治与社会哲学 | 上位：critical theory | 哈贝马斯 1970 年代的理论转向；WebSearch 核证 2026-12-10（中国高校人文社会科学信息网《新法兰克福学派研究之再出发》作“哈贝马斯的‘交往转向’”）；亦作“语言学转向”，所指略异，取前者 | 2026-12-10 |
+| third generation | 二十世纪八十年代中期以来以霍耐特等人为代表的发展阶段。 | 价值理论.政治与社会哲学 | 上位：critical theory | 学派分期用语；WebSearch 核证 2026-12-10（中国社会科学网《法兰克福学派的历史演变及其在中国的发展》、王凤才《从批判理论到后批判理论》均作“第三代批判理论家”“批判理论第三期”）；取“第三代批判理论” | 2026-12-10 |
+| cell state | 某一时刻单个格点所取的有穷离散取值之一。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation | 元胞自动机四元组的基本成分；WebSearch 核证 2026-12-10（百度百科“元胞自动机法”作“元胞状态”；Wikiwand“细胞自动机”条同）；亦作“细胞状态”，取“元胞状态” | 2026-12-10 |
+| transition rule | 依邻域当前取值确定格点下一时刻取值的局部映射。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation；关联：algorithm | 元胞自动机局部映射；WebSearch 核证 2026-12-10（今日头条《生命与规则的结合》作“转移规则”；百度百科“元胞自动机法”作“转移函数／规则”）；取“转移规则” | 2026-12-10 |
+| universal computation | 单一规则系统可模拟任意其他计算过程的能力。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation；关联：algorithm | 学界通行（可计算性理论）；首见 cellular-automata；指单一规则系统可模拟任一计算过程；未标审定 | 2026-12-10 |
+| cultural group | 共享语言、习俗与历史记忆并以此自我认同的共同体。 | 价值理论.政治与社会哲学 | 关联：recognition；关联：nationalism | 学界通行（政治哲学，多元文化主义）；首见 culture；与 minority groups 并论；未标审定 | 2026-12-10 |
+| cultural preservation | 维系弱势群体语言、习俗与遗产免于消亡的公共措施。 | 价值理论.政治与社会哲学 | 关联：human rights | 学界通行（文化政策与少数群体权利研究）；首见 culture；本篇指维系语言习俗遗产的措施；未标审定 | 2026-12-10 |
+| cultural defense | 被告以行为合乎其文化规范为由请求减轻责任的辩护。 | 价值理论.法哲学 | 关联：culpability；关联：liability | 学界通行（法哲学／法人类学，cultural defense）；首见 culture；指以文化规范为由请求减轻责任的辩护；未标审定 | 2026-12-10 |
+| nurturing life | 依阴阳五行与四时法则调摄身心以却病延年的实践。 | 哲学传统.中国哲学 | 关联：Chinese medicine；关联：yin-yang | 中医核心范畴；WebSearch 核证 2026-12-10（潮新闻《〈黄帝内经〉核心术语精讲》作“养生”；学习时报《〈黄帝内经〉的生命智慧》作“预防养生”）；亦作“养性”，取“养生”；候选池误标 person | 2026-12-10 |
+| wuxing | 木火土金水五种功能属性相生相克的分类图式。 | 哲学传统.中国哲学 | 关联：yin-yang；关联：qi | 中医与先秦宇宙论核心范畴；首见 chinese-phil-medicine；原文“wuxing 五行”显式配对；未标审定 | 2026-12-10 |
+| jacobinism | 法国大革命中崇尚集权与恐怖的激进派主张。 | 价值理论.政治与社会哲学 | 关联：conservatism；关联：sovereignty | 学界通行（法国大革命研究）；首见 conservatism；与保守主义对举；未标审定 | 2026-12-10 |
+| rational conservatism | 奥克肖特式主张以理性反思节制而尊重既有传统的主张。 | 价值理论.政治与社会哲学 | 上位：conservatism | 学界通行（奥克肖特式保守主义研究）；首见 conservatism；与传统主义式保守主义对举；未标审定 | 2026-12-10 |
+| modern conservatism | 十九世纪以来重视秩序与渐进改良的政治思潮。 | 价值理论.政治与社会哲学 | 上位：conservatism | 学界通行（政治思想史）；首见 conservatism；候选池作“modern Conservatism”；未标审定 | 2026-12-10 |
+| theory laden | 观察与实验数据必以既有理论概念为前提方能成立。 | 科学、逻辑与数学.一般科学哲学 | 关联：observation；关联：paradigm | 学界通行（科学哲学，theory-ladenness 之译）；首见 chinese-translate-interpret；本篇指汉籍解读必以理论为前提；未标审定 | 2026-12-10 |
+| chinese characters | 表意兼表音、可跨方言与时代通用的书写符号系统。 | 哲学传统.中国哲学 |  | 学界通行（汉学与语言学）；首见 chinese-translate-interpret；与 spoken languages 对举；未标审定 | 2026-12-10 |
+| propositional truth | 语句所述内容与事实相符时所具有的属性。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：proposition | 学界通行（逻辑学／语言哲学）；首见 chinese-translate-interpret；与汉籍“非命题性”解读对举；未标审定 | 2026-12-10 |
+| analytical engine | 巴贝奇设计的、具条件分支与存储能力的机械计算装置。 | 科学、逻辑与数学.计算与信息哲学 | 关联：algorithm | 巴贝奇机械计算机通行译名；首见 computing-history；候选池误标 person，按术语登记；未标审定 | 2026-12-10 |
+| difference engine | 巴贝奇以有限差分法自动制表的机械装置。 | 科学、逻辑与数学.计算与信息哲学 | 关联：algorithm | 巴贝奇制表机械通行译名；首见 computing-history；候选池误标 person；未标审定 | 2026-12-10 |
+| vacuum tubes | 早期电子计算机用作开关与放大的电子元件。 | 科学、逻辑与数学.计算与信息哲学 |  | 电子工程通行译名；首见 computing-history；本篇指早期计算机所用电子元件；未标审定 | 2026-12-10 |
+| comparative cognition | 跨物种比较心智能力与过程的交叉研究领域。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition；关联：evolution | 学界通行（比较心理学／认知科学）；首见 comparative-cognition；未标审定 | 2026-12-10 |
+| morgan’s canon | 解释动物行为时须优先采用较低心理能力的取舍原则。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition；关联：adaptation | 比较心理学解释原则；WebSearch 核证 2026-12-10（百度百科“摩根法则”条；亦见“摩庚氏标准”“摩尔根法则”）；多形择一，取“摩根法则” | 2026-12-10 |
+| cognitive traits | 可跨情境稳定表现、用于比较物种差异的心理特征。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition；关联：evolution | 学界通行（比较认知方法学）；首见 comparative-cognition；指可跨情境稳定比较的心理特征；未标审定 | 2026-12-10 |
+| atlantic slavery | 十六至十九世纪跨大西洋贩运非洲人的强制劳动制度。 | 价值理论.政治与社会哲学 | 关联：colonialism | 学界通行（大西洋史／非洲裔哲学）；首见 cugoano；亦作“大西洋奴隶贸易制度”，取短式；未标审定 | 2026-12-10 |
+| ius gentium | 罗马法中适用于一切民族、由自然理性衍生的规则体系。 | 价值理论.法哲学 | 关联：sovereignty | 罗马法通行译名；首见 cugoano；本篇与自然法并论；未标审定 | 2026-12-10 |
+| penal slavery | 以刑罚为名将罪犯置于强制劳动与人身支配之下的制度。 | 价值理论.法哲学 | 关联：culpability | 学界通行（奴隶制史与法哲学）；首见 cugoano；指以刑罚为名的强制劳动制度；未标审定 | 2026-12-10 |
+| learned ignorance | 自知理性不能把握无限者、由此转向否定神学的认知态度。 | 西方哲学史.文艺复兴与宗教改革 | 关联：Neoplatonism | 库萨核心命题；WebSearch 核证 2026-12-10（商务印书馆《论有学识的无知》尹大贻、朱新民译本；百度百科同名条；TJU 哲学家辞典“库萨的尼古拉”）；候选池误标 person | 2026-12-10 |
+| absolute maximum | 库萨用以称上帝、谓其超越一切比较而无以复加的概念。 | 西方哲学史.文艺复兴与宗教改革 | 关联：infinite；关联：Neoplatonism | 库萨用以称上帝的用语；WebSearch 核证 2026-12-10（商务印书馆译本目录“论上帝是绝对的极大”；柯瓦雷《从封闭世界到无限宇宙》中译同）；亦作“绝对的极大”，取短式 | 2026-12-10 |
+| enfolding unfolding | 万物在神中潜存并向外显现为杂多的双向运动。 | 西方哲学史.文艺复兴与宗教改革 | 关联：Neoplatonism | 库萨宇宙论机制（complicatio／explicatio）；WebSearch 核证 2026-12-10（柯瓦雷《从封闭世界到无限宇宙》中译作“折卷起来／展开”；TJU 哲学家辞典作“折叠”到“展开”）；取“折叠与展开” | 2026-12-10 |
+| classic utilitarianism | 边沁与密尔所立、以行为后果的快乐总量为评价标准的学说。 | 价值理论.规范伦理学 | 上位：utilitarianism；关联：well-being | 学界通行（边沁、密尔）；首见 consequentialism；与规则后果论等对举；未标审定 | 2026-12-10 |
+| maximize utility | 在可选行为中择取总体福利最大者的实践要求。 | 价值理论.规范伦理学 | 关联：utilitarianism；关联：consequentialism | 学界通行（功利主义与实践理性）；首见 consequentialism；直译；未标审定 | 2026-12-10 |
+| experience machine | 诺齐克设想、可模拟任何愉悦经历以检验价值是否仅系于体验的装置。 | 价值理论.价值论 | 关联：well-being；关联：utilitarianism | 诺齐克思想实验通行译名；首见 consequentialism；亦作“经验机器”，取“体验机”；未标审定 | 2026-12-10 |
+| reflective act | 心灵转向自身先前知觉或思想并加以把握的活动。 | 形而上学与认识论.心灵哲学 | 关联：consciousness；关联：self-consciousness | 学界通行（十七世纪意识理论，reflexive act）；首见 consciousness-17th；指心灵转向自身先前思想的活动；未标审定 | 2026-12-10 |
+| representational theory | 以心理状态具有表征内容来解释意识性质的立场。 | 形而上学与认识论.心灵哲学 | 关联：intentionality；关联：consciousness | 学界通行（心灵哲学史）；首见 consciousness-17th；指以表征内容解释意识性质的立场；未标审定 | 2026-12-10 |
+| animal cognition | 对非人动物的知觉、记忆、推理与交流能力的研究。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition；关联：evolution | 学界通行（认知科学哲学）；首见 cognition-animal；候选池误标 person，按术语登记；未标审定 | 2026-12-10 |
+| msr test | 观察个体是否对镜中自身影像作出自我指向反应的方法。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition | 比较心理学通行译法（mirror self-recognition test）；首见 cognition-animal；未标审定 | 2026-12-10 |
+| intentional communication | 发送者有意识地以信号影响接收者心理状态的传递行为。 | 科学、逻辑与数学.认知科学哲学 | 关联：intentionality；关联：cognition | 学界通行（比较认知／语言演化）；首见 cognition-animal；指有意识地以信号影响他者心理状态；未标审定 | 2026-12-10 |
+| continuous creation theory | 主张上帝每一时刻都在维系并产生受造物的神学论题。 | 形而上学与认识论.宗教哲学 | 关联：providence；关联：efficient cause | 学界通行（宗教哲学，continuous creation）；首见 creation-conservation；指上帝每一时刻维系受造物；未标审定 | 2026-12-10 |
+| sole-source thesis | 谓受造物的存在与持续皆仅出自上帝一因的主张。 | 形而上学与认识论.宗教哲学 | 关联：providence；关联：efficient cause | 本篇专名义（Vander Laan）；首见 creation-conservation；指受造物存在与持续皆仅出自上帝一因；未标审定 | 2026-12-10 |
+| same-action thesis | 谓创造与保全在上帝一侧并非两个不同行动的论题。 | 形而上学与认识论.宗教哲学 | 关联：providence | 本篇专名义；首见 creation-conservation；指创造与保全在上帝一侧并非两个行动；未标审定 | 2026-12-10 |
+| primitive recursion | 由零函数与后继函数经代入、递归生成函数的方式。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：recursive function；关联：computability theory | 可计算性理论通行译名；首见 computability；候选池误标 person，按术语登记；未标审定 | 2026-12-10 |
+| incompleteness theorem | 哥德尔证明足够强的形式系统存在不可证命题的结果。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：proof theory；关联：axiom | 数理逻辑通行译名（哥德尔）；首见 computability；候选池误标 person；未标审定 | 2026-12-10 |
+| computational complexity | 以所需时间与空间资源度量问题求解难度的理论。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation；关联：algorithm | 通行译名（计算理论）；首见 computability；候选池误标 person，按术语登记；未标审定 | 2026-12-10 |
+| steady state | 宇宙密度与平均性质不随时间改变的宇宙模型。 | 科学、逻辑与数学.物理科学哲学 | 上位：cosmology | 宇宙学通行译名（steady state theory）；首见 cosmology-30s；候选池误标 person，按术语登记；未标审定 | 2026-12-10 |
+| milne’s methods | 米尔恩以运动学相对性另立宇宙学推演程序的诸种做法。 | 科学、逻辑与数学.物理科学哲学 | 上位：cosmology | 本篇专名义（米尔恩运动学相对论宇宙学做法）；首见 cosmology-30s；Milne 通行译“米尔恩”；未标审定 | 2026-12-10 |
+| modern aristotelianism | 二十世纪以亚里士多德式实体与目的概念重建哲学的努力。 | 西方哲学史.现代哲学 | 关联：substance；关联：potentiality | 学界通行（二十世纪亚里士多德主义复兴）；首见 cosmology-30s；候选池误标 person，按术语登记；未标审定 | 2026-12-10 |
+| individual constants | 形式语言中用来指称论域特定对象的初始符号，与谓词和变项分列。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：first-order logic；关联：quantifier | 学界通行（数理逻辑）；首见 carnap.inductive-logic（$L_N$ 以一列个体常项为基础）；与谓词、变项分列 | 2026-12-10 |
+| similarity circles | 准分析所得、由彼此相似且极大化的基本经验构成的类，为构造性质概念的起点。 | 科学、逻辑与数学.一般科学哲学 | 关联：similarity；关联：phenomenalist constitution | 《世界的逻辑构造》中译通行语（Ähnlichkeitskreise，准分析所得极大相似类）；原文见 carnap.methodology:71 | 2026-12-10 |
+| epsilon terms | 由希尔伯特 ε 算子作用于公式所得的指称词项，可在理论中替代存在量化。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：epsilon calculus；关联：existential quantifier | 学界通行（希尔伯特 ε 算子；库内已有 ε 演算、ε 公理）；原文见 carnap.reconstruct-sci-theories:232 | 2026-12-10 |
+| apparent motion | 静止画面快速连续呈现而被知觉为位移运动的现象，为电影模型所援引。 | 形而上学与认识论.心灵哲学 | 关联：temporal experience；关联：cinematic model | 心理学通行（格式塔运动知觉研究，“似动现象”）；原文见 consciousness-temporal:807 脚注 | 2026-12-10 |
+| visible persistence | 刺激撤除后视知觉痕迹在短时间内存留的现象，约持续数十至数百毫秒。 | 形而上学与认识论.心灵哲学 | 关联：temporal experience；关联：cinematic model | 汉语文献多作“图像持久性／视觉暂留”，本篇取“持存”以与滞留（retention）族分流；WebSearch 核证 2026-12-10（hci.top《人机交互手册》A1.30.1、百度百科“视觉暂留”）；多译法择一 | 2026-12-10 |
+| static snapshots | 电影模型所设想的彼此独立、不含内部变化的瞬间经验片段。 | 形而上学与认识论.心灵哲学 | 上位：cinematic model；关联：temporal experience | 学界通行（电影模型论战用语）；原文见 consciousness-temporal:225；与 specious present 对立 | 2026-12-10 |
+| unnaturalness argument | 以造物跨越物种界限为不自然、故属不当为由的反对理由。 | 价值理论.应用伦理学 | 关联：chimera；关联：species | 学界通行（生物伦理学）；原文见 chimeras:25（专节）；候选池误标 person，按术语登记 | 2026-12-10 |
+| dignity-grounding capacities | 被视为赋予个体以人的尊严的那些认知与情感能力。 | 价值理论.应用伦理学 | 上位：human dignity；关联：chimera | 直译；篇中界定人的尊严源于某些认知与情感能力（chimeras:131）；首见 chimeras | 2026-12-10 |
+| moral confusion argument | 以造物会搅乱人兽界限的社会理解、故应禁止为由的论证。 | 价值理论.应用伦理学 | 关联：chimera；关联：species | 学界通行（Robert／Baylis 用语）；原文见 chimeras:63（专节） | 2026-12-10 |
+| polynomial hierarchy | 多项式时间图灵机交替使用存在与全称量词所定义的复杂性类的层级。 | 科学、逻辑与数学.计算与信息哲学 | 上位：complexity；关联：polynomial time | 学界通行（计算复杂性，PH）；原文见 computational-complexity:319；候选池误标 person | 2026-12-10 |
+| space complexity | 计算过程中图灵机纸带格子数随输入规模增长的函数度量。 | 科学、逻辑与数学.计算与信息哲学 | 上位：complexity；关联：polynomial time | 学界通行；原文见 computational-complexity:61；与 time complexity 对举 | 2026-12-10 |
+| cobham-edmonds thesis | 断言可有效计算的函数恰为多项式时间可计算函数的论题。 | 科学、逻辑与数学.计算与信息哲学 | 关联：polynomial time；关联：computability theory | 多译法择一；WebSearch 核证 2026-12-10（Edgepedia 中文“艾伦·科巴姆”“杰克·埃德蒙兹”条与 jovanaeducation 术语页均作“科巴姆—埃德蒙兹论题”，亦作“库汉姆—爱德蒙茨论题”） | 2026-12-10 |
+| common interests | 社群成员彼此共享、须由共同安排加以满足的那些利益。 | 价值理论.政治与社会哲学 | 上位：common good | 学界通行（政治哲学）；原文见 common-good:7（共同善所满足的共享利益） | 2026-12-10 |
+| sectional interests | 特定群体或派系特有、未必与全体成员共享的利益。 | 价值理论.政治与社会哲学 | 关联：common good | 学界通行（政治哲学，与 common interests 对举）；原文见 common-good:111 | 2026-12-10 |
+| least advantaged | 罗尔斯式分配视角下处境最差的社会成员群体。 | 价值理论.政治与社会哲学 | 关联：common good；关联：equality | 罗尔斯学说通行汉译；原文见 common-good:119（差别原则语境） | 2026-12-10 |
+| causal asymmetry | 因果关联在时间方向与解释顺序上表现出的单向特征。 | 科学、逻辑与数学.物理科学哲学 | 关联：causal relation；关联：temporal passage | 学界通行（物理哲学）；原文见 causation-physics:172；与时间反演对称性对举 | 2026-12-10 |
+| green’s functions | 线性微分算子的逆核，用以由源项叠加出系统的响应。 | 科学、逻辑与数学.物理科学哲学 | 关联：causal relation | 数学物理通行汉译；原文见 causation-physics:166（专节 2.5.2）；指系统对源项的响应核 | 2026-12-10 |
+| dominant cause | 诸多共同起作用的条件中对结果贡献最大、可用于解释结果的那一项。 | 科学、逻辑与数学.物理科学哲学 | 关联：causal relation | 学界通行（Frisch 用语）；原文见 causation-physics:52 | 2026-12-10 |
+| equal protection | 宪法要求法律对处于类似处境者给予同等对待的原则。 | 价值理论.法哲学 | 上位：equality；关联：civil rights | 美国宪法学通行汉译（第十四修正案平等保护条款）；原文见 civil-rights:11；候选池误标 person | 2026-12-10 |
+| antidiscrimination rights | 免受基于特定身份特征的差别对待的法定请求权。 | 价值理论.法哲学 | 关联：discrimination；关联：civil rights | 学界通行（美国民权法研究）；原文见 civil-rights:7；与库内 Antidiscrimination Principle＝反歧视原则 分列 | 2026-12-10 |
+| black codes | 美国内战後南部各州限制黑人自由、迁徙与缔约的成文法规。 | 价值理论.法哲学 | 关联：civil rights | 美国史通行汉译；原文见 civil-rights:31；内战后南部各州限制黑人自由之立法 | 2026-12-10 |
+| faithfulness condition | 要求因果图蕴含的独立性关系与概率分布完全对应的预设。 | 科学、逻辑与数学.一般科学哲学 | 关联：causal relation；关联：algorithm | 学界通行（Spirtes／Pearl 因果图理论）；原文见 causation-probabilistic:301；候选池误标 person | 2026-12-10 |
+| background context | 评估某因素是否提高结果概率时被固定下来的其余条件。 | 科学、逻辑与数学.一般科学哲学 | 关联：causal relation | 学界通行（概率因果论，辛普森悖论语境）；原文见 causation-probabilistic:188（专节 2.4） | 2026-12-10 |
+| causal relata | 因果陈述中充任原因与结果位置的事件或事实。 | 形而上学与认识论.形而上学 | 关联：causal relation | 学界通行（因果形而上学）；原文见 causation-probabilistic:82（the relata of the causal claim） | 2026-12-10 |
+| unity thesis | 断言同一主体在某一时刻的全部现象意识状态必然相互贯通的命题。 | 形而上学与认识论.心灵哲学 | 关联：phenomenal unity；关联：unity of consciousness | 学界通行（意识统一性研究）；原文见 consciousness-unity:23；候选池误标 person | 2026-12-10 |
+| phenomenal disunity | 同一主体在某一时刻的意识状态缺乏整体贯通的情形。 | 形而上学与认识论.心灵哲学 | 关联：phenomenal unity；关联：unity of consciousness | 学界通行（与 phenomenal unity 对举）；原文见 consciousness-unity:194 | 2026-12-10 |
+| access unity | 若干意识状态的内容可为同一套消费系统共同取用的性质。 | 形而上学与认识论.心灵哲学 | 关联：unity of consciousness；关联：attention | 学界通行（Block 现象／通达二分）；原文见 consciousness-unity:38；与 access disunity 对举 | 2026-12-10 |
+| broad content | 依赖主体所处环境的对象、因而不随内部状态改变的心理内容。 | 形而上学与认识论.语言哲学 | 关联：narrow content；关联：Twin Earth | 学界通行（与库内 narrow content＝窄内容 对举）；原文见 content-narrow:21 | 2026-12-10 |
+| conceptual role semantics | 以表达式在推理与知觉中的角色来判定其意义的理论。 | 形而上学与认识论.语言哲学 | 关联：narrow content；关联：intentionality | 学界通行（Block／Harman）；原文见 content-narrow:119 | 2026-12-10 |
+| content assignment | 按规则为每一心理状态系统性地配定其所表征内容的做法。 | 形而上学与认识论.语言哲学 | 关联：narrow content；关联：Twin Earth | 直译（YVH 系统性内容配定）；原文见 content-narrow:225 | 2026-12-10 |
+| cursive script | 汉代以来形成的笔画连绵省简、便于疾书的字体。 | 价值理论.美学 | 关联：aesthetics；关联：aesthetic value | 书学通行（张怀瓘《书断》列草书一体）；原文见 chinese-painting-calligraphy:77 | 2026-12-10 |
+| brush stroke | 书写或绘画中一笔落下所形成的、可见运行力度的痕迹。 | 价值理论.美学 | 关联：aesthetics | 画学通行；原文见 chinese-painting-calligraphy:35 | 2026-12-10 |
+| xin | 古典中国思想中兼摄知觉、情感与思虑的心之官能。 | 哲学传统.中国哲学 | 上位：mind；关联：xing | 原文以 *xin* 与 heart-mind 对举（chinese-mind:7、386）；库内 benxin＝本心、xinxue＝心学 同族，单字键未登记；首见 chinese-mind | 2026-12-10 |
+| jian ai | 墨家主张无差等地爱一切人的伦理原则。 | 哲学传统.中国哲学 | 关联：ren | 墨家通行汉译；原文见 chinese-mind:107（*jian ai*）；与儒家 ren＝仁 分列 | 2026-12-10 |
+| shi fei | 区分正当与不当、可作与不可作的规范判断能力。 | 哲学传统.中国哲学 | 关联：ren | 原文作 *shi/fei*（chinese-mind:161、195），孟学通行语；首见 chinese-mind | 2026-12-10 |
+| mereological essentialism | 认为一个整体的每一部分对该整体而言都是本质构成的学说。 | 形而上学与认识论.形而上学 | 上位：mereology | 学界通行（Chisholm 1973）；原文见 chisholm:137 | 2026-12-10 |
+| brentano’s thesis | 一切心理现象皆指向某个对象的论断，为意向性学说之滥觞。 | 形而上学与认识论.心灵哲学 | 关联：intentionality | 学界通行（意向性学说）；原文见 chisholm:240（专节 8） | 2026-12-10 |
+| ens per alio | 齐硕姆本体论中须依赖他物方能存在的那类实体。 | 形而上学与认识论.形而上学 | 上位：being；关联：substance | 经院本体论通行汉译（与 ens per se 自存对举）；原文见 chisholm:123 | 2026-12-10 |
+| democratic citizenship | 在民主政体中成员享有的、参与集体自治的平等身份。 | 价值理论.政治与社会哲学 | 上位：citizenship；关联：democracy | 学界通行（政治哲学）；原文见 citizenship:95 | 2026-12-10 |
+| differentiated citizenship | 按群体差异配置不同权利与承认的成员资格安排。 | 价值理论.政治与社会哲学 | 上位：citizenship；关联：equality | 学界通行（Young／Kymlicka 讨论）；原文见 citizenship:69 | 2026-12-10 |
+| social rights | 获得基本生活保障与公共服务的成员资格性请求权。 | 价值理论.政治与社会哲学 | 上位：citizenship；关联：equality | 学界通行（马歇尔公民权三维之一）；原文见 citizenship:17 | 2026-12-10 |
+| filial piety | 子女对父母应尽的敬养与顺从之德。 | 哲学传统.中国哲学 | 关联：Confucian；关联：junzi | 学界通行；原文见 confucius:39；库内 Xiaojing＝《孝经》 为典籍另指，不冲突；候选池误标 person | 2026-12-10 |
+| ritual propriety | 依礼制节文而行、使情感与身份各得其分的举止规范。 | 哲学传统.中国哲学 | 关联：Confucian；关联：ren | 学界通行；原文见 confucius:67；与库内 ren＝仁、junzi＝君子 同域分列 | 2026-12-10 |
+| liberal universalism | 主张自由主义价值适用于一切社会的立场。 | 价值理论.政治与社会哲学 | 关联：communitarianism；关联：nationalism | 学界通行（社群主义论战用语）；原文见 communitarianism:21 | 2026-12-10 |
+| asian values | 1990 年代东亚政要与学者用以抗衡西方公民自由的话语。 | 价值理论.政治与社会哲学 | 关联：communitarianism | 学界通行（1990 年代东亚论述）；原文见 communitarianism:27（带引号，标 quoted） | 2026-12-10 |
+| communal life | 以共同实践与共享理解为基础的群体生活方式。 | 价值理论.政治与社会哲学 | 关联：communitarianism；关联：solidarity | 学界通行；原文见 communitarianism:85 | 2026-12-10 |
+| meaningful human control | 要求致命或重大决策的关键环节始终处于人类理解与否决能力之内的原则。 | 价值理论.应用伦理学 | 关联：responsibility；关联：autonomy | WebSearch 核证 2026-12-10（新浪新闻 2026-12-09 转载 CCW 谈判报道、光明网 2026-11-16 文均用“有意义的人类控制”）；亦作“有意义的人为控制” | 2026-12-10 |
+| technological artifacts | 由人类设计制造、承载特定功能与用途的人造对象。 | 科学、逻辑与数学.计算与信息哲学 | 关联：responsibility；关联：agency | 学界通行（技术哲学）；原文见 computing-responsibility:7 | 2026-12-10 |
+| ethical agents | 能依据伦理规范作出判断并据以行动的实体，分隐性、显性与完全三类。 | 科学、逻辑与数学.计算与信息哲学 | 关联：agency；关联：responsibility | 学界通行（Moor 2006 三分：隐性／显性／完全伦理能动者）；原文见 computing-responsibility:93 | 2026-12-10 |
+| conceptual space | 由既有概念及其组合规则所界定的、可供探索的可能思想区域。 | 价值理论.美学 | 上位：creativity | 学界通行（Boden 创造力理论）；原文见 creativity:65 | 2026-12-10 |
+| divergent thinking | 由一个起点向多个方向生成多种候选答案的思维样式。 | 价值理论.美学 | 关联：creativity | 心理学通行（Guilford）；原文见 creativity:353；与 convergent thinking 对举 | 2026-12-10 |
+| insight | 问题解决中突然出现、因表征重组而得的领会。 | 价值理论.美学 | 关联：creativity | 心理学通行（格式塔问题解决研究）；原文见 creativity:39；与 genius＝天才 分列 | 2026-12-10 |
+| polythetic approach | 以若干特征的部分具备而非单一本质来划定类别的做法。 | 形而上学与认识论.宗教哲学 | 上位：concept | WebSearch 2026-12-10 未见汉语宗教学通行定形（四川大学道教与宗教文化研究所讲座记录等未用语），取 poly-／mono- 对举直译，存疑后定 | 2026-12-10 |
+| monothetic definition | 以一组必要且充分条件划定类别界限的界定方式。 | 形而上学与认识论.宗教哲学 | 上位：concept | 同上检索 2026-12-10；指以必要且充分条件界定类别，与多征进路对举；存疑后定 | 2026-12-10 |
+| social genus | 由社会互动与制度实践构成、可容纳多种形态的类别。 | 形而上学与认识论.宗教哲学 | 关联：institution | WebSearch 2026-12-10 未见定译（Schilbrack 用语），取与 biological species concept＝生物学物种概念 一致的“类属”直译；存疑后定 | 2026-12-10 |
+| ens reale | 克劳伯格本体论中最狭义的存有，专指实体而非其样态。 | 西方哲学史.近代哲学 | 上位：being；关联：substance | 经院本体论通行汉译；原文见 clauberg:94（最狭义的存有，专指实体）；与 ens realissimum＝最实在的存在者 分列 | 2026-12-10 |
+| esse objectivum | 观念在心灵中被把握时所具的存在方式，与心外实存相对。 | 西方哲学史.近代哲学 | 关联：being；关联：intentionality | 经院／笛卡尔学派通行汉译（观念在心灵中的存在方式）；原文见 clauberg:90 | 2026-12-10 |
+| corporeal substance | 广延的、由部分构成的物质性实体，为笛卡尔物理学争议之焦点。 | 西方哲学史.近代哲学 | 上位：substance；关联：dualism | 学界通行（笛卡尔物理学）；原文见 clauberg:120；与 incorporeal substance 对举 | 2026-12-10 |
+| kantian constructivism | 以实践理性的自我立法程序生成道德与政治规范的立场。 | 价值理论.元伦理学 | 上位：constructivism；关联：categorical imperative | 学界通行（Rawls 1980 杜威讲座）；原文见 constructivism-metaethics:17；候选池误标 person | 2026-12-10 |
+| humean constructivism | 认为规范出自行动者既有欲望经实践推理所作的整合。 | 价值理论.元伦理学 | 上位：constructivism；关联：normativity | 学界通行（Street）；原文见 constructivism-metaethics:101（专节 3） | 2026-12-10 |
+| constitutive norms | 使某类活动成为其所是的规则，违之则不成其为该活动。 | 价值理论.元伦理学 | 关联：normativity；关联：agency | 学界通行（构成性规范 vs 调节性规范）；原文见 constructivism-metaethics:105 | 2026-12-10 |
+| pure concepts | 克罗齐美学中兼具表达性、普遍性与具体性并由先天综合起作用的概念。 | 价值理论.美学 | 关联：idealism；关联：aesthetics | 学界通行（克罗齐《美学》）；原文见 croce:49 | 2026-12-10 |
+| pseudo concepts | 克罗齐用以指称仅具抽象普遍性或实用性的表象，与纯粹概念对举。 | 价值理论.美学 | 关联：aesthetics | 学界通行（克罗齐）；原文见 croce:47；与纯粹概念对举 | 2026-12-10 |
+| historical materialism | 以生产方式变迁解释社会结构与意识形态更替的学说。 | 西方哲学史.现代哲学 | 关联：idealism；关联：sociology | 学界通行；原文见 croce:33；候选池误标 person，按术语登记 | 2026-12-10 |
+| positive philosophy | 孔德主张以观察与实验确立的规律取代神学与形而上学思辨的体系。 | 西方哲学史.现代哲学 | 上位：positivism；关联：sociology | 学界通行（《实证哲学教程》）；原文见 comte:9；候选池误标 person | 2026-12-10 |
+| spiritual power | 孔德设想由学者与教士行使、用以引导舆论与教育的非强制权威。 | 西方哲学史.现代哲学 | 关联：positivism；关联：sociology | 学界通行（孔德承圣西门）；原文见 comte:49；指学者与教士引导舆论的非强制权威 | 2026-12-10 |
+| positive spirit | 以观察、实验与规律探求为取向的理智态度。 | 西方哲学史.现代哲学 | 关联：positivism | 学界通行；原文见 comte:31 | 2026-12-10 |
+| fitness theory | 以道德要求是否契合人的理性本性来奠定其约束力的学说。 | 西方哲学史.近代哲学 | 关联：obligation；关联：moral obligation | 直译（Clarkean moral fitness；与生物学 fitness＝适合度 分流）；原文见 cockburn:7 | 2026-12-10 |
+| moral fitness | 行为或规则与理性存在者本性相契合的性质。 | 西方哲学史.近代哲学 | 关联：obligation | 直译；原文见 cockburn:7 | 2026-12-10 |
+| moral cosmopolitanism | 主张每个人对一切人均负有同等基本道德义务的立场。 | 价值理论.政治与社会哲学 | 上位：cosmopolitanism | 学界通行（道德／政治／经济三分）；原文见 cosmopolitanism:55 | 2026-12-10 |
+| economic cosmopolitanism | 以全球市场与自由贸易推进人类联合的主张。 | 价值理论.政治与社会哲学 | 上位：cosmopolitanism | 学界通行；原文见 cosmopolitanism:73 | 2026-12-10 |
+| cosmopolitan ideal | 视全人类为一道德共同体并据此安排制度与忠诚的构想。 | 价值理论.政治与社会哲学 | 上位：cosmopolitanism | 直译；原文见 cosmopolitanism:21 | 2026-12-10 |
+| explanatory schema | 认知科学中贯通计算、表征与神经实现诸层次的一般解释框架。 | 科学、逻辑与数学.认知科学哲学 | 上位：cognitive science | 学界通行；原文见 cognitive-science:85 | 2026-12-10 |
+| theoretical neuroscience | 以数学模型刻画神经系统计算与表征的交叉研究领域。 | 科学、逻辑与数学.认知科学哲学 | 关联：neuroscience；关联：cognitive science | 学界通行；原文见 cognitive-science:160 | 2026-12-10 |
+| computational procedures | 按规则对符号逐步实施变换、可机械执行的操作序列。 | 科学、逻辑与数学.认知科学哲学 | 关联：algorithm；关联：cognitive science | 学界通行；原文见 cognitive-science:7 | 2026-12-10 |
+| stage theory | 把发展描述为若干年龄相关且结构不同的相继时期的学说。 | 价值理论.应用伦理学 | 关联：development | 发展心理学通行；原文见 childhood:19；与库内 multistage theory＝多阶段理论 分列 | 2026-12-10 |
+| aristotelian conception | 以四因与潜能—现实说明儿童成长在数上连续的看法。 | 西方哲学史.古代哲学 | 关联：development；关联：Aristotelianism | 直译；原文见 childhood:13 | 2026-12-10 |
+| intuitively computable | 凭直觉即可按部就班求得函数值、尚未诉诸形式刻画的性质。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：computable function；关联：algorithm | 学界通行（可计算性理论；intuitively computable 与形式刻画对举）；首见 church；未标审定 | 2026-12-10 |
+| formalized language | 符号表与构成规则均经明确规定、可机械检验的语言。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：formalization；关联：first-order logic | 学界通行（数理逻辑）；首见 church；指符号与构成规则均经明确规定的语言；未标审定 | 2026-12-10 |
+| complex expressions | 由更简单的语言单位依句法规则组合而成、尚可再作语法分析的单位。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：expression；关联：compositionality | 学界通行（语言哲学）；首见 church；本篇指由更简单单位按句法组合者；未标审定 | 2026-12-10 |
+| strict conditional | 后件须在前件为真的所有可能世界中成立的条件句，与变严格解读对举。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：conditional；关联：modal logic | 学界通行（条件句逻辑）；首见 counterfactuals；与变严格（variably strict）解读对举 | 2026-12-10 |
+| closest worlds | 相似度排序中与前件所设情形最为相似、据以检验后件的可能情形。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：possible world；关联：modal logic | 学界通行（Lewis 1973 相似度语义 closest worlds）；首见 counterfactuals | 2026-12-10 |
+| counterfactual thinking | 设想与事实相反的情形并据以推断结果与责任的认知活动。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional；关联：Imagination | 学界通行（认知科学；counterfactual thinking 与 counterfactual reasoning 并用）；首见 counterfactuals | 2026-12-10 |
+| group intentions | 由若干个体共同持有、不可还原为各人意向简单相加的意向状态。 | 价值理论.规范伦理学 | 关联：collective intentionality | 学界通行（行动哲学；与库内 collective intentionality 同域分列）；首见 collective-responsibility | 2026-12-10 |
+| collective obligations | 归属于群体而非其任一成员、须通过共同行动履行的义务。 | 价值理论.规范伦理学 | 上位：obligation；关联：collective responsibility | 学界通行（规范伦理学；collective obligations 与 collective responsibility 并论）；首见 collective-responsibility | 2026-12-10 |
+| backward looking | 着眼于群体或个体过往行为、据以追究责任的考察方向。 | 价值理论.规范伦理学 | 关联：responsibility；关联：moral responsibility | 学界通行（责任理论；backward-looking 与 forward-looking 对举，本篇反复使用）；首见 collective-responsibility；构词直译 | 2026-12-10 |
+| token variables | 取值对应具体事件发生与否、用以刻画单称因果的变量。 | 形而上学与认识论.形而上学 | 关联：token；关联：Causation | 学界通行（因果模型文献；token／type 二分通作“个例／类型”）；首见 causation-metaphysics；构词直译 | 2026-12-10 |
+| neuron diagrams | 以节点表示事件、以连线表示促进或抑制关系的示意图。 | 形而上学与认识论.形而上学 | 关联：Causation；关联：mechanism | 原文自释（en/c/causation-metaphysics.figdesc.md 节点连线示意）；首见 causation-metaphysics.figdesc；构词直译 | 2026-12-10 |
+| binocular rivalry | 两眼分别接受不同图像时，知觉在两套内容之间交替更迭的现象。 | 科学、逻辑与数学.认知科学哲学 | 关联：consciousness；关联：perception | 学界通行（视觉科学）；首见 consciousness-neuroscience | 2026-12-10 |
+| global neuronal workspace | 主张意识内容取决于信息能否进入全脑广播式网络的理论模型。 | 科学、逻辑与数学.认知科学哲学 | 关联：consciousness；关联：attention | 学界通行（意识科学；global neuronal workspace 为 Baars／Dehaene 模型名）；首见 consciousness-neuroscience | 2026-12-10 |
+| recurrent processing | 感觉信息经皮层反馈回路反复处理、被视为意识前提之一的过程。 | 科学、逻辑与数学.认知科学哲学 | 关联：consciousness；关联：awareness | 学界通行（意识科学；recurrent processing 与 feedforward 对举）；首见 consciousness-neuroscience | 2026-12-10 |
+| institutional corruption | 借制度赋予的角色或程序谋取私利、并侵蚀制度本身目的的行为。 | 价值理论.应用伦理学 | 上位：institution；关联：integrity | 学界通行（应用伦理学；中译本《什么可以打败美国》作“机构腐败”，学界另通行“制度性腐败”）；首见 corruption | 2026-12-10 |
+| dependence corruption | 因资助者与决策者形成持续依赖、致制度产出被系统性扭曲的结构性腐败。 | 价值理论.应用伦理学 | 关联：institution；关联：trust | B_check：莱西格（Lessig 2011）用语；中译本《什么可以打败美国》（余丽娜译，文汇出版社 2018）作“依赖性腐败”，WebSearch 核证 2026-12-10；多译法择一（亦作“依赖型腐败”） | 2026-12-10 |
+| political corruption | 政治领域中受托掌权者滥用职权以谋私利或回报支持者的行为。 | 价值理论.应用伦理学 | 关联：legitimacy；关联：authority | 学界通行（政治伦理；political corruption）；首见 corruption | 2026-12-10 |
+| exclusive cp-law | 仅在排除特定干扰因素后、才断言前件与后件相联系的定律。 | 科学、逻辑与数学.一般科学哲学 | 上位：ceteris paribus | 学界通行（科学哲学；Schurz 2002 分 comparative 与 exclusive 两类）；首见 ceteris-paribus；cp-law 保留 CP 缩写 | 2026-12-10 |
+| counterfactual dependence | 若前者不发生则后者亦不会发生的模态关系，为反事实因果理论的核心。 | 形而上学与认识论.形而上学 | 关联：counterfactual conditional；关联：Causation | 学界通行（因果理论；counterfactual dependence）；首见 causation-counterfactual | 2026-12-10 |
+| structural equations framework | 以变量与方程刻画反事实依赖、并据以定义因果的建模方式。 | 形而上学与认识论.形而上学 | 关联：Causation；关联：determinism | 学界通行（因果模型；structural equations framework，Pearl／Hitchcock）；首见 causation-counterfactual | 2026-12-10 |
+| chancy causation | 原因仅提高而非确保结果出现的那一类因果关系。 | 形而上学与认识论.形而上学 | 上位：Causation；关联：determinism | 学界通行（概率因果研究；chancy causation 与确定性因果对举）；首见 causation-counterfactual | 2026-12-10 |
+| state coercion | 国家以法律或武力为后盾迫使臣民服从的行为。 | 价值理论.政治与社会哲学 | 上位：coercion；关联：authority | 学界通行（政治哲学；state coercion）；首见 coercion | 2026-12-10 |
+| coercive threats | 以若不服则施加损害为条件、足以取消对方选择空间的威胁。 | 价值理论.政治与社会哲学 | 上位：coercion；关联：autonomy | 学界通行（强制理论；coercive threats 与 coercive offers 对举）；首见 coercion | 2026-12-10 |
+| coercive power | 一方据以取消另一方选择、迫其就范的能力。 | 价值理论.政治与社会哲学 | 上位：coercion；关联：autonomy | 学界通行（强制理论；coercive power）；首见 coercion；构词直译 | 2026-12-10 |
+| transmission failure | 前提所具的认知地位未能随推论传至结论、致闭合推理失效的情形。 | 形而上学与认识论.认识论 | 关联：epistemic justification；关联：skepticism | 学界通行（认识论；transmission failure 与闭合之争相连，Wright 起）；首见 closure-epistemic | 2026-12-10 |
+| skeptical hypotheses | 与常识信念不相容、若成立则日常知识尽归落空的假设情境。 | 形而上学与认识论.认识论 | 关联：skepticism；关联：epistemic justification | 学界通行（认识论；分 wholesale 与 piecemeal 两类）；首见 closure-epistemic | 2026-12-10 |
+| knowledge closure | 已知一命题并知该命题蕴含另一命题，即可知后者的原则。 | 形而上学与认识论.认识论 | 关联：skepticism；关联：epistemic justification | 学界通行（认识论；knowledge closure／closure principle）；首见 closure-epistemic | 2026-12-10 |
+| complex expression | 由词汇单位依句法规则组合、其意义由各部分意义决定的结构。 | 形而上学与认识论.语言哲学 | 上位：expression；关联：compositionality | 学界通行（语言哲学；complex expression 与 basic expression 对举）；首见 compositionality | 2026-12-10 |
+| reverse compositionality | 复合单位的整体意义完全决定其各部分意义的原则。 | 形而上学与认识论.语言哲学 | 关联：compositionality；关联：Semantics | 学界通行（语言哲学；reverse compositionality，Szabó 2000 起通行）；首见 compositionality | 2026-12-10 |
+| direct compositionality | 句法与语义规则逐层对应、无需移位或隐层句法结构的分析纲领。 | 形而上学与认识论.语言哲学 | 关联：compositionality；关联：grammar | 学界通行（形式语义学；direct compositionality，Barker／Jacobson 2007 起通行）；首见 compositionality | 2026-12-10 |
+| conservation biology | 以物种与生境保育为对象、兼含价值判断的危机应对性学科。 | 科学、逻辑与数学.生物哲学 | 关联：biodiversity；关联：ecology | 学界通行（生物哲学；conservation biology 通作“保护生物学”）；首见 conservation-biology；候选池误标 person，按术语登记 | 2026-12-10 |
+| invasive species | 经人为引入而在新地域扩散、损害本地生态与本土物种的外来种。 | 科学、逻辑与数学.生物哲学 | 关联：species；关联：ecology | 学界通行（生态学；invasive species）；首见 conservation-biology | 2026-12-10 |
+| place prioritization | 依替代指标为候选区域排序、以确定优先保护地点的规划程序。 | 科学、逻辑与数学.生物哲学 | 关联：biodiversity；关联：ecology | B_check：未见中文学界定译；WebSearch 2026-12-10 检得 Sarkar 等 2002 “Place prioritization for biodiversity content”题名仍为英文（知网／ResearchGate 收录），按构词取“优先排序”，待权威译本复核 | 2026-12-10 |
+| presentist hedonism | 只以此刻可感的快乐为善、不计过去与将来的伦理主张。 | 西方哲学史.古代哲学 | 上位：hedonism；关联：eudaimonia | 学界通行（古代哲学；昔勒尼派只认当下快乐为善，学界称 presentist hedonism）；首见 cyrenaics | 2026-12-10 |
+| cyrenaic school | 以阿里斯提普斯为宗、主张当下快乐即善的希腊哲学流派。 | 西方哲学史.古代哲学 | 关联：hedonism；关联：eudaimonia | 学界通行（古代哲学；Cyrenaic school）；首见 cyrenaics | 2026-12-10 |
+| reasonably reject | 以无人能合理反对为原则正当性之检验的论证方式。 | 价值理论.规范伦理学 | 上位：contractualism；关联：impartiality | 学界通行（契约论；reasonably reject 为斯坎伦式检验）；首见 contractualism | 2026-12-10 |
+| convergence argument | 用以表明后果论可重述目标学说、从而给出同一组道义判断的论证。 | 价值理论.规范伦理学 | 关联：consequentialism；关联：Deontology | 学界通行（规范伦理学；convergence argument 指后果论化论证）；首见 contractualism | 2026-12-10 |
+| individualist restriction | 只许援引个体理由、排除群体或物种主张的论证约束。 | 价值理论.规范伦理学 | 上位：contractualism；关联：impartiality | 学界通行（契约论；individualist restriction）；首见 contractualism；候选池误标 person，按术语登记 | 2026-12-10 |
+| meaninglessness view | 主张范畴错误句因违背语法范畴而根本不合语法、不表达命题的立场。 | 形而上学与认识论.语言哲学 | 上位：category mistake；关联：many-valued logic | 学界通行（语言哲学；meaninglessness view 与 truthvaluelessness view 对举）；首见 category-mistakes | 2026-12-10 |
+| truthvaluelessness view | 主张范畴错误句语法合格、内部一致，却缺乏真值的立场。 | 形而上学与认识论.语言哲学 | 上位：category mistake；关联：many-valued logic | 学界通行（语言哲学；truthvaluelessness view）；首见 category-mistakes | 2026-12-10 |
+| presupposition failure | 语句所含的存在或范畴预设不成立、致其无法正常断言的情形。 | 形而上学与认识论.语言哲学 | 关联：presupposition | 学界通行（语言哲学；presupposition failure）；首见 category-mistakes | 2026-12-10 |
+| political constructivism | 主张政治原则由实践理性依特定程序建构而得、非独立于心的事实。 | 价值理论.政治与社会哲学 | 关联：constructivism；关联：political liberalism | 学界通行（政治哲学；political constructivism 为罗尔斯用语）；首见 constructivism-political；候选池误标 person，按术语登记 | 2026-12-10 |
+| rational intuitionism | 认为道德与政治原则可由理性直观把握的元伦理立场。 | 价值理论.政治与社会哲学 | 关联：intuitionism；关联：moral realism | 学界通行（元伦理学；rational intuitionism 为罗尔斯所批立场）；首见 constructivism-political | 2026-12-10 |
+| constructive procedure | 把原则表述为在设定条件下依理性选择所得结果的推理程序。 | 价值理论.政治与社会哲学 | 关联：constructivism；关联：original position | 学界通行（政治哲学；constructive procedure）；首见 constructivism-political | 2026-12-10 |
+| classical theory | 主张概念由表达充要条件的更简单概念组合而成的学说。 | 形而上学与认识论.心灵哲学 | 上位：concept；关联：definition | 学界通行（心灵哲学；classical theory of concepts）；首见 concepts | 2026-12-10 |
+| prototype theory | 主张归属取决于是否满足足够多典型特征、而非充要条件的学说。 | 形而上学与认识论.心灵哲学 | 上位：concept；关联：cognition | 学界通行（心灵哲学；prototype theory，Rosch 起）；首见 concepts | 2026-12-10 |
+| conceptual atomism | 主张多数概念并无结构、其内容由外部因果链条决定的理论。 | 形而上学与认识论.心灵哲学 | 上位：concept；关联：atomism | 学界通行（心灵哲学；conceptual atomism 与 holism 对举）；首见 concepts | 2026-12-10 |
+| specific performance | 法院判令违约方按约完成给付本身、而非仅赔偿损失的救济。 | 价值理论.法哲学 | 关联：obligation | 学界通行（合同法；specific performance 通作“实际履行”“强制履行”）；首见 contract-law | 2026-12-10 |
+| efficient breach | 违约所得收益高于守约所得、故违约更有效率的主张。 | 价值理论.法哲学 | 关联：obligation；关联：rationality | 学界通行（法经济学；efficient breach，波斯纳起）；首见 contract-law | 2026-12-10 |
+| expectation damages | 使受害人处于合同若获履行时所处地位的赔偿标准。 | 价值理论.法哲学 | 关联：obligation | 学界通行（合同法；expectation damages／expectation interest，期待利益）；首见 contract-law；亦作“预期损害赔偿” | 2026-12-10 |
+| divine freedom | 上帝依其本性必然择善而行、却不受外物强迫的自由。 | 西方哲学史.近代哲学 | 上位：free will；关联：divine attributes | 学界通行（宗教哲学；divine freedom）；首见 clarke | 2026-12-10 |
+| moral attributes | 归诸上帝的公正、善与信实等品格特征，与形而上学属性对举。 | 西方哲学史.近代哲学 | 关联：divine attributes；关联：Deism | 学界通行（宗教哲学；moral attributes 与 metaphysical attributes 对举）；首见 clarke | 2026-12-10 |
+| justificatory problem | 追问何种理由使社会规则对自由平等者具有正当性的问题。 | 价值理论.政治与社会哲学 | 关联：social contract；关联：legitimacy | 学界通行（政治哲学；justificatory problem 与 political problem 对举）；首见 contractarianism-contemporary | 2026-12-10 |
+| social contract theory | 以假想协议说明政治权威与政治义务之根据的理论。 | 价值理论.政治与社会哲学 | 关联：social contract；关联：legitimacy | 学界通行（政治哲学；social contract theory）；首见 contractarianism-contemporary | 2026-12-10 |
+| stag hunt | 合作可得大利、单方背叛可得小利的协调困境，用以喻示社会合作。 | 价值理论.政治与社会哲学 | 关联：Cooperation；关联：rationality | 学界通行（博弈论；stag hunt，卢梭用语）；首见 contractarianism-contemporary；候选池误标 person，按术语登记 | 2026-12-10 |
+| ti | 指事物未发动的本原与结构，与所发之功效相对。 | 哲学传统.中国哲学 | 关联：substance；关联：Dao | 原文具见 en/c/chinese-metaphysics.md（ti 与 yong 对举）；首见 chinese-metaphysics | 2026-12-10 |
+| yong | 指本原所发的功效与外在表现，与未发之结构相对。 | 哲学传统.中国哲学 | 关联：substance；关联：qi | 原文具见同篇（yong 与 ti 对举）；首见 chinese-metaphysics | 2026-12-10 |
+| sortal terms | 自带同一性标准、可据以计数个体的普通名词。 | 形而上学与认识论.形而上学 | 关联：Identity；关联：particular | 学界通行（形而上学；sortal term 通作“类别词”）；首见 categories | 2026-12-10 |
+| summum genus | 范畴分类树中统摄其余一切种类的顶端类。 | 形而上学与认识论.形而上学 | 上位：category | 学界通行（形而上学；summum genus 通作“最高属”）；首见 categories | 2026-12-10 |
+| primary substances | 亚里士多德意义上个别的具体事物，其余范畴皆依述于它。 | 形而上学与认识论.形而上学 | 上位：substance；关联：particular | 学界通行（亚里士多德研究；primary substance 通作“第一实体”）；首见 categories | 2026-12-10 |
+| individuation dependence | 事物的内容或身份须参照外部环境方能确定的关系。 | 形而上学与认识论.心灵哲学 | 关联：individuation；关联：externalism | 学界通行（心灵哲学；individuation dependence，Burge 起）；首见 content-externalism | 2026-12-10 |
+| information-bearing structures | 环境或身体中可携带内容、据以说明认知的物理构造。 | 形而上学与认识论.心灵哲学 | 关联：Representation；关联：mental content | 学界通行（延展心灵论；information-bearing structures）；首见 content-externalism；构词直译 | 2026-12-10 |
+| state-oriented extended mind | 只把环境中的持存状态、而不把外部加工过程算作认知组成部分的主张。 | 形而上学与认识论.心灵哲学 | 关联：extended mind；关联：externalism | 学界通行（延展心灵论；state-oriented 与 process-oriented 对举）；首见 content-externalism；构词直译 | 2026-12-10 |
+| aristotelian science | 以亚里士多德自然哲学与逻辑为框架、用以解释自然现象的知识体系。 | 哲学传统.犹太哲学 | 关联：substance；关联：explanation | 学界通行（中世纪哲学；Aristotelian science 指以亚里士多德自然哲学与逻辑为框架的知识体系）；原文具见 en/c/crescas.md §4“Critiques of Aristotelian science”；首见 crescas | 2026-12-10 |
+| cognitive value | 作品借以增进理解或知识、而非仅提供愉悦的价值。 | 价值理论.美学 | 关联：aesthetic value；关联：value | 学界通行（美学；cognitive value 与 aesthetic value 对举；中文 SEP 译稿亦作“认知价值”）；首见 conceptual-art | 2026-12-10 |
+| vehicular medium | 承载作品内容、可供反复实例化的物质载体。 | 价值理论.美学 | 关联：medium；关联：artworld | B_check：戴维斯（Davies 2004）用语；中文 SEP 译稿《概念艺术》与《分析美学的“艺术本体论”》均作“载体媒介”，WebSearch 核证 2026-12-10 | 2026-12-10 |
+| artistic media | 各门艺术赖以表现的材质与手段，如颜料、声音与语词。 | 价值理论.美学 | 关联：medium；关联：craft | 学界通行（美学；artistic media／artistic medium）；首见 conceptual-art | 2026-12-10 |
+| cinematic view | 主张运动不过是物体在不同时刻占据不同位置、如胶片定格的说法。 | 形而上学与认识论.形而上学 | 关联：Time；关联：contradiction | 原文自释（en/c/change.md 引 Priest《In Contradiction》“a succession of stills in a film”）；首见 change；构词直译 | 2026-12-10 |
+| continuous change | 状态在一区间内由否定逐步过渡到肯定、两端彼此稠密的过程。 | 形而上学与认识论.形而上学 | 关联：Time | 原文自释（von Wright 区间本体论，en/c/change.md §6）；首见 change | 2026-12-10 |
+| temporal change | 物体属性随时刻推移而不同的变化，与空间位移相区别。 | 形而上学与认识论.形而上学 | 关联：Time | 学界通行（形而上学；temporal change 与空间位移对举）；首见 change | 2026-12-10 |
+| cognitive impressions | 自身清楚明白、被斯多亚派奉为真理标准的知觉把握。 | 西方哲学史.古代哲学 | 关联：perception；关联：dogmatism | 学界通行（古代哲学；cognitive impression 为斯多亚派真理标准）；首见 carneades | 2026-12-10 |
+| probable impressions | 经检验虽不确定、却足以指导行动与探究的印象。 | 西方哲学史.古代哲学 | 关联：perception；关联：dogmatism | 学界通行（古代哲学；probable impression 为卡尔涅阿德斯用语）；首见 carneades | 2026-12-10 |
+| art proper | 柯林武德用以指情感的表现、与技艺及娱乐相区别的活动。 | 价值理论.美学 | 关联：emotion；关联：craft | 原文自释（en/c/collingwood-aesthetics.md：art proper 与 craft／magic／amusement 对举）；首见 collingwood-aesthetics | 2026-12-10 |
+| raw material | 艺术家加工之前既有的感觉与材料，须经表现方成作品。 | 价值理论.美学 | 关联：expression；关联：craft | 原文自释（同篇“the words as the raw material”）；首见 collingwood-aesthetics | 2026-12-10 |
+| deterministic chance | 在规律与初始条件已全然固定的世界图景中仍可赋予结果、并据以引导置信的客观机遇 | 形而上学与认识论.形而上学 | 上位：objective chance；关联：determinism | 承库内 objective chance=客观机遇；多译择一，WebSearch 核证 2026-12-10（CNKI 译介 Gallow《A subjectivist’s guide to deterministic chance》作“确定性机会”，本片取与决定论对举的“决定论式机遇”）；首见 chance-randomness | 2026-12-10 |
+| undermining futures | 其一旦实现便会使当下所赋予的机遇数值不再成立的那类可能未来进程 | 形而上学与认识论.形而上学 | 关联：objective chance；关联：determinism | Lewis 1994 术语；WebSearch 核证 2026-12-10（aiwiki《戴维·刘易斯》译“自我消解的未来”，为异形；本片按 undermining 字面取“侵蚀性未来”）；首见 chance-randomness.basic-chance | 2026-12-10 |
+| random sampling | 使总体中每一成员以相同机会入选、据以推断总体的抽取程序 | 科学、逻辑与数学.一般科学哲学 |  | 统计学通行直译（与随机试验、目的性抽样对举）；首见 chance-randomness | 2026-12-10 |
+| yin line | 六画之卦中画线中断的那个位，象征柔顺、处下与被支配的一侧 | 哲学传统.中国哲学 | 上位：yin-yang | 《周易》经传通行（阴画之位，与阳并称）；承库内 yin-yang=阴阳；首见 chinese-change | 2026-12-10 |
+| yang line | 六画之卦中画线连续的那个位，象征刚健、居尊与主导的一侧 | 哲学传统.中国哲学 | 上位：yin-yang | 《周易》经传通行（阳画之位，与阴并称）；承库内 yin-yang=阴阳；首见 chinese-change | 2026-12-10 |
+| hexagram lines | 构成一卦的六条画线，自下而上依次称初、二、三、四、五、上 | 哲学传统.中国哲学 | 上位：Yijing / I Ching | 《周易》筮法通行（一卦六画）；上位为库内 yijing / i ching；首见 chinese-change | 2026-12-10 |
+| necessary propositions | 在一切可能世界皆为真、其否定无从成立的那类命题 | 形而上学与认识论.形而上学 | 关联：logical necessity | 模态形而上学通行直译（与偶然命题对举）；首见 cosmological-argument（主文与 supplement 并见） | 2026-12-10 |
+| contingent proposition | 真值取决于世界实际情形、本可依其他方式为真或为假的那类命题 | 形而上学与认识论.形而上学 | 关联：contingent facts | 模态形而上学通行直译（与必然命题对举）；首见 cosmological-argument | 2026-12-10 |
+| initial singularity | 宇宙演化解中密度与曲率趋于无穷、通常被当作时间开端的时空边界 | 科学、逻辑与数学.物理科学哲学 | 关联：Big Bang | 宇宙学通行直译（大爆炸模型的时间开端边界）；首见 cosmological-argument | 2026-12-10 |
+| homogeneity principle | 由某类性质只能产生同类性质、整体不得具有其部分所无性质的限制 | 西方哲学史.近代哲学 | 上位：homogeneity | Clarke 论证中的命名（同类性质只生同类性质）；承库内 homogeneity=同质性；首见 collins | 2026-12-10 |
+| emergent properties | 复合对象的组织方式所产生、其构成部分单独并不具备的性质 | 形而上学与认识论.形而上学 | 关联：emergent evolution | 形而上学与心灵哲学通行直译；首见 collins | 2026-12-10 |
+| supervised learning | 依据已标注的输入输出样本调整模型参数、以求泛化的学习方式 | 科学、逻辑与数学.计算与信息哲学 |  | 机器学习通行直译（与无监督、强化学习对举）；首见 computational-linguistics | 2026-12-10 |
+| logical semantics | 以逻辑形式刻画语句真值与推理有效性的语义研究纲领 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | 语言哲学与计算语言学通行直译；首见 computational-linguistics | 2026-12-10 |
+| text corpora | 为语言研究而汇集、按统一标准标注的成规模书面文本集合 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational linguistics | 语料库语言学通行直译；首见 computational-linguistics | 2026-12-10 |
+| clinical equipoise | 专家共同体对试验各组疗法优劣尚无确定结论、因而允许随机分配的状态 | 价值理论.应用伦理学 | 上位：research ethics | 多译择一（临床均势／临床均衡／临床平衡），WebSearch 核证 2026-12-10（科普中国《因效果过于明显，这款新药提前终止了试验》；“中国胸心血管外科临床杂志”AHA 声明解读均作“临床均势”）；首见 clinical-research | 2026-12-10 |
+| non-therapeutic research | 不求给受试者本人带来医疗好处、仅为获取普遍知识的试验安排 | 价值理论.应用伦理学 | 关联：research ethics | 生命伦理通行直译（与治疗性研究对举）；首见 clinical-research | 2026-12-10 |
+| pediatric research | 以儿童为受试对象、须另行处理代理同意与发育差异的医学探究 | 价值理论.应用伦理学 | 关联：informed consent | 医学伦理通行直译；首见 clinical-research | 2026-12-10 |
+| abstract machine | 由状态、转移规则与输入输出关系界定、不含物理细节的计算模型 | 科学、逻辑与数学.计算与信息哲学 | 上位：computational model | 计算哲学通行直译（与物理机器对举）；首见 computer-science | 2026-12-10 |
+| formal verification | 以形式化规格与证明手段判定系统是否满足其规范的程序 | 科学、逻辑与数学.计算与信息哲学 | 关联：algorithm | 软件工程与计算哲学通行直译；首见 computer-science | 2026-12-10 |
+| computational problem | 可由有限步骤的机械程序判定或求解的一类输入输出对应关系 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation | 可计算性理论通行直译；首见 computer-science | 2026-12-10 |
+| infinitesimal quantities | 绝对值小于任何给定正数、在标准实数系内并不存在的量 | 科学、逻辑与数学.数学哲学 | 关联：smooth infinitesimal analysis | 数学分析通行直译；首见 continuity | 2026-12-10 |
+| constructive real | 以可计算的逼近序列连同收敛模给出、不经排中律断言的实数 | 科学、逻辑与数学.数学哲学 | 上位：real numbers | 构造主义数学通行直译（与标准实数对举）；首见 continuity | 2026-12-10 |
+| constructive analysis | 只在可构造对象上展开、拒绝非构造性存在证明的数学分析分支 | 科学、逻辑与数学.数学哲学 |  | 构造主义数学通行直译（Bishop 传统）；首见 continuity | 2026-12-10 |
+| mens rea | 行为人实施被禁止行为之际的心理状态，通常含故意、明知与轻率 | 价值理论.法哲学 | 关联：criminal responsibility | 多译择一（犯意／犯罪意图／犯罪心理），WebSearch 核证 2026-12-10（百度百科“犯意”条：对应拉丁 mens rea；维基“犯罪意識”条简称犯意）；首见 criminal-law | 2026-12-10 |
+| actus reus | 构成犯罪的客观外部举动或结果，包括被禁止的作为与不作为 | 价值理论.法哲学 | 关联：criminal responsibility | 英美刑法通行直译（与犯意对举）；首见 criminal-law | 2026-12-10 |
+| global consequentialism | 把行为、规则、动机与制裁的实施一并交由后果加以评价的立场 | 价值理论.规范伦理学 | 上位：consequentialism | 多译择一（全域／全局／整体后果主义），WebSearch 核证 2026-12-10（SEP《规则后果主义》中译作“全域(global)后果主义”）；首见 consequentialism-rule | 2026-12-10 |
+| moral wrongness | 行为因违反正确道德标准而具有的、可据以责备的属性 | 价值理论.规范伦理学 | 关联：consequentialism | 规范伦理学通行直译（与道德正确性对举）；首见 consequentialism-rule | 2026-12-10 |
+| truth-functional conditional | 真值完全由前后件真值决定、相当于材料蕴含的复合语句 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：conditional | 多译择一（真值函项／真值函数），WebSearch 核证 2026-12-10（台大哲学系《指示條件句》作“真值函數語句連接詞”）；首见 conditionals | 2026-12-10 |
+| context set | 会话各方共同接受、用以限定可能世界范围的那组命题 | 形而上学与认识论.语言哲学 | 上位：common ground | 多译择一（语境集合／脉络集合），WebSearch 核证 2026-12-10（HyRead《指示條件句、脈絡與爭論》述 Stalnaker 之 context set）；首见 conditionals | 2026-12-10 |
+| constitutional interpretation | 确定宪法条文含义、据以判断政府行为界限的活动 | 价值理论.法哲学 | 上位：Constitution | 宪法学通行直译；WebSearch 核证 2026-12-10（中国法学网《域外宪法文本解释方法的历史演进》）；首见 constitutionalism | 2026-12-10 |
+| originalism | 主张依制宪时的原初公共含义或制宪者意图理解宪法条文的立场 | 价值理论.法哲学 | 上位：Constitutionalism | 多译择一（原旨主义／原意主义），WebSearch 核证 2026-12-10（恩施州中院《美国宪法解释机制的运行模式》、成都法院网均作“原旨主义”）；首见 constitutionalism | 2026-12-10 |
+| constitutional review | 由法院或专门机关审查立法与行政行为是否符合宪法的制度 | 价值理论.法哲学 | 上位：Constitutionalism | 多译择一（违宪审查／合宪性审查），WebSearch 核证 2026-12-10（中国法学网同文“合宪性审查”与“违宪审查”并见）；首见 constitutionalism | 2026-12-10 |
+| elemental composition | 物质中各元素原子按种类计的数量配比关系 | 科学、逻辑与数学.物理科学哲学 | 关联：chemical composition | 化学哲学通行直译（与分子结构对举）；首见 chemistry | 2026-12-10 |
+| molecular species | 具有确定原子排列与键合方式的同类分子所构成的类 | 科学、逻辑与数学.物理科学哲学 | 上位：substance | 化学哲学通行直译（同类分子的类）；首见 chemistry | 2026-12-10 |
+| conversion factors | 把资源或商品转化为实际可行之事的个人、社会与环境条件 | 价值理论.政治与社会哲学 | 上位：capability approach | 多译择一（转换因素／转化系数），WebSearch 核证 2026-12-10（Edgepedia《能力方法》、gklibrary《可行能力方法》均作“转换因素”）；首见 capability-approach | 2026-12-10 |
+| resourcism | 仅以资源与基本善的持有量衡量分配正义的立场 | 价值理论.政治与社会哲学 | 关联：capability approach | 承 -ism 构词；WebSearch 核证 2026-12-10（Edgepedia《能力方法》作“资源主义”并与能力方法对举）；首见 capability-approach | 2026-12-10 |
+| interpersonal comparison | 在不同人之间对福利或能力水平作可通约衡量的操作 | 价值理论.政治与社会哲学 | 关联：well-being | 福利经济学通行直译（人际可比性议题）；首见 capability-approach | 2026-12-10 |
+| absolute presuppositions | 一定时期被不加质疑地接受、构成提问前提而不论真假的命题 | 西方哲学史.现代哲学 | 上位：presupposition | 柯林武德《形而上学论》核心术语通行直译；首见 collingwood | 2026-12-10 |
+| presuppositional analysis | 通过揭示各时期提问所依赖的前提来把握思想变迁的方法 | 西方哲学史.现代哲学 | 关联：presupposition | 承库内 presupposition=预设；柯林武德方法之通行称法；首见 collingwood | 2026-12-10 |
+| explanatory pluralism | 主张各学科各有不可相互还原的解释形式的立场 | 科学、逻辑与数学.一般科学哲学 | 关联：explanation | 科学哲学通行直译；首见 collingwood | 2026-12-10 |
+| non-causal explanation | 不援引原因、而诉诸数学结构、对称性或均衡条件的科学说明 | 科学、逻辑与数学.一般科学哲学 | 上位：scientific explanation | 科学哲学通行直译（与因果解释对举）；首见 causal-explanation-science | 2026-12-10 |
+| explanatory depth | 一项说明在刻画相关依赖关系上相对竞争说明的精细与充分程度 | 科学、逻辑与数学.一般科学哲学 | 上位：scientific explanation | 科学解释文献通行直译；首见 causal-explanation-science | 2026-12-10 |
+| interventionist accounts | 以干预之下的反事实变化界定因果相关性的说明框架 | 科学、逻辑与数学.一般科学哲学 | 上位：causal explanation | Woodward 干预主义之通行译法（accounts 作“解释”）；首见 causal-explanation-science | 2026-12-10 |
+| transcendental self | 新儒家指不受经验条件限定、作为道德创造根源的主体 | 哲学传统.中国哲学 | 关联：Confucianism | 多译择一（超越的自我／先验自我），WebSearch 核证 2026-12-10（《超越、内在超越与超越生死》述牟宗三“超越的根据”与“本心”用法）；首见 confucianism-modern | 2026-12-10 |
+| empirical self | 受气质、欲望与社会条件限定的现实人格层面 | 哲学传统.中国哲学 | 关联：Confucianism | 康德哲学通行直译（与超越自我对举）；首见 confucianism-modern | 2026-12-10 |
+| fundamental mind | 人人本具、能自发产生道德行为的心体 | 哲学传统.中国哲学 | 上位：Confucianism | 牟宗三术语，WebSearch 核证 2026-12-10（Springer《The Problem with Autonomy: Mou Zongsan and Free Will》以 fundamental mind 释本心；HyRead《牟宗三哲學中的具體的普遍》作“本心”）；首见 confucianism-modern | 2026-12-10 |
+| quantum cosmology | 把量子理论施于整个宇宙、用以说明其起源的宇宙论分支 | 科学、逻辑与数学.物理科学哲学 | 上位：cosmology | 物理宇宙学通行直译；首见 cosmology-theology | 2026-12-10 |
+| cosmological models | 以度规与物质分布刻画宇宙整体结构及其演化的理论方案 | 科学、逻辑与数学.物理科学哲学 | 上位：cosmology | 物理宇宙学通行直译；首见 cosmology-theology | 2026-12-10 |
+| natural signs | 与所指事件有天然联系、无需约定便会引起联想的感官标记 | 西方哲学史.近代哲学 | 关联：Sensation | 孔狄亚克《论感觉》术语通行直译（与人为符号对举）；首见 condillac | 2026-12-10 |
+| instituted signs | 经社会约定而与观念相联、可由主体随意支配的记号 | 西方哲学史.近代哲学 |  | 孔狄亚克术语通行直译（signes d’institution）；首见 condillac | 2026-12-10 |
+| racial identities | 个人或群体据以自我理解并被他人归类的种族归属形态 | 价值理论.性别、种族与性哲学 | 关联：racism | 批判种族哲学通行直译；首见 critical-phil-race | 2026-12-10 |
+| anti-black racism | 以黑人为目标、贯穿制度与日常实践的系统性贬抑 | 价值理论.性别、种族与性哲学 | 上位：racism | 批判种族哲学通行直译；首见 critical-phil-race | 2026-12-10 |
+| doxastic logic | 以模态算子刻画信念并借助可能世界语义加以解释的推理系统 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：dynamic doxastic logic | 哲学逻辑通行直译；承库内 dynamic doxastic logic=动态信念逻辑；首见 common-ground-pragmatics | 2026-12-10 |
+| philosophical inquiry | 以共同提问、相互质疑与建构论证为形式的群体思维活动 | 价值理论.应用伦理学 | 上位：philosophy for children | 李普曼儿童哲学文献通行直译（探究共同体之活动）；首见 children | 2026-12-10 |
+| fa | 法家主张公开颁行、以赏罚为保证的客观行为规范 | 哲学传统.中国哲学 |  | 法家术语通行直译（法家之 fa，与礼、刑对举）；首见 chinese-social-political | 2026-12-10 |
+| efficient causality | 由施动者引起变化、而非提供目的或形式的因果类型 | 西方哲学史.中世纪哲学 | 上位：Causation；关联：efficient cause | 亚里士多德四因之通行译法（动力因的因果样态）；首见 causation-medieval | 2026-12-10 |
+| mutual advantage | 各方合作后所得均优于各自独处境况的情形 | 价值理论.政治与社会哲学 | 上位：contractarianism | 契约论通行直译（与相互不利对举）；首见 contractarianism | 2026-12-10 |
+| initial situation | 契约论为订约各方设定的假想起始条件与处境 | 价值理论.政治与社会哲学 | 上位：contractarianism | 契约论通行直译（含自然状态、原初状态诸形）；首见 contractarianism | 2026-12-10 |
+| contradictory negation | 使肯定与否定恰相排斥、二者必有一假的那种否定形式 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：contradiction | 语言学与逻辑学通行直译（与反对否定对举）；首见 contradiction | 2026-12-10 |
+| anchored instruction | 以录像故事为宏观背景、让学生在真实情境中界定并解决复杂问题的教学方式（CTGV 提出）。 | 科学、逻辑与数学.认知科学哲学 | 关联：critical thinking | 学界通译“抛锚式教学”（亦作“锚定教学”）；WebSearch 核证 2026-12-10（百度百科／科普中国审核条目“锚定教学”、中国侨网《多媒体网络技术与情境教学》）；CTGV 与布朗斯福特所倡，原文见 critical-thinking 主文第 206 行 | 2026-12-10 |
+| deutsch-wolfram thesis | 有限可实现的物理系统皆可被遵循有限手段的通用计算机完美模拟这一主张（多伊奇、沃尔弗拉姆 1985）。 | 科学、逻辑与数学.计算与信息哲学 | 关联：Church-Turing thesis；关联：physical Church-Turing thesis | 本篇 6.4.1 节专名；WebSearch 核证 2026-12-10（李建会、夏永红《宇宙是一个计算机吗？》，《世界哲学》2018(2)：Deutsch 作“多伊奇”、Wolfram 作“沃夫拉姆”）；该论题未见定译，按人名合称定形 | 2026-12-10 |
+| equivalence argument | 论证可计算性的诸种形式刻画彼此等价、因而共同支持丘奇论题的一类推理。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：Church's thesis；关联：computable function | 本篇径称 Church’s equivalence argument，甘迪称之为“合流论证”；直译，义域明确；首见 church-turing | 2026-12-10 |
+| modest physical ctt | 凡物理计算系统所能计算的函数，皆可由图灵机计算这一有限制的主张（皮西尼尼）。 | 科学、逻辑与数学.计算与信息哲学 | 关联：physical Church-Turing thesis；关联：computability theory | 皮西尼尼 2011 用语；WebSearch 核证 2026-12-10（李建会、夏永红《世界哲学》2018(2) 作“温和的（物理）丘奇-图灵论题”） | 2026-12-10 |
+| bold physical ctt | 任何物理过程皆为图灵可计算的极强主张，皮西尼尼据实数多不可计算而否定之。 | 科学、逻辑与数学.计算与信息哲学 | 关联：physical Church-Turing thesis；关联：pancomputationalism | 皮西尼尼 2011 用语；WebSearch 核证 2026-12-10（同上文作“极端的物理丘奇-图灵论题”，不取“激进”） | 2026-12-10 |
+| mapping account | 以物理状态与计算状态之间存在对应、且状态转变相互映现来界定一个系统执行何种计算的说明方式。 | 科学、逻辑与数学.计算与信息哲学 | 关联：pancomputationalism；关联：computation | 戈弗雷-史密斯 2009 命名；WebSearch 核证 2026-12-10（同上文译 simple mapping account 为“简单映射解释”），取“映射解释” | 2026-12-10 |
+| multiply realizable | 同一心理状态或功能角色可由多种不同的物理状态或神经基质实现的性质。 | 形而上学与认识论.心灵哲学 | 关联：functionalism；关联：computationalism | 心灵哲学通行（普特南、福多）；本篇指同一心理状态可由不同物理状态实现；候选池标 italic，按术语登记 | 2026-12-10 |
+| computational level | 马尔三层次分析中最抽象的一层，仅刻画从输入到输出的映射而不涉算法与实现。 | 科学、逻辑与数学.认知科学哲学 | 关联：computationalism；关联：algorithm | 马尔三层次分析用语；原文“Marr’s ‘computational level’”；直译 | 2026-12-10 |
+| neural network models | 以大量简单单元的加权连接与并行激活来刻画认知过程的计算模型。 | 科学、逻辑与数学.认知科学哲学 | 关联：connectionism；关联：computational model | 认知科学通行；本篇与 Turing-style models 对举 | 2026-12-10 |
+| evil-making properties | 使行为或品格成为恶的那些特征，如造成重大伤害的动机、感受与漠视。 | 价值理论.元伦理学 | 上位：moral evil；关联：character | 按构词直译（evil-making＝使…成恶）；本篇与 evil feelings、evil character 并列使用；直译无歧义 | 2026-12-10 |
+| evil personhood | 一个人因稳定的恶劣品质或倾向而成为恶人的那种身份，与行为的恶相区别。 | 价值理论.元伦理学 | 上位：moral personhood；关联：character | 本篇以之为恶的根源概念的诸说之一；直译，与库内 moral personhood 同族 | 2026-12-10 |
+| intolerable harm | 卡德用以界定恶的核心要素：可预见且严重到使人无法合理承受的生命损害。 | 价值理论.规范伦理学 | 关联：moral evil | 卡德《暴行范式》用语（可预见且不可容忍的伤害）；直译 | 2026-12-10 |
+| causal field | 麦基用语：使某因素成其为原因的背景条件总体。 | 形而上学与认识论.形而上学 | 上位：Causation；关联：causal relevance | 麦基用语（“a background against which…”）；本篇多处界定；直译 | 2026-12-10 |
+| ranking function | 施波恩用以表示信念状态的函数，为每个可能世界指派非负整数以标示其意外程度。 | 形而上学与认识论.形而上学 | 关联：Causation；关联：causal inference | 施波恩用语（κ 函数，篇中即 ranking function）；直译 | 2026-12-10 |
+| regularity theory | 把因果关联化归为事件类型之间恒定相继的立场，休谟为其经典来源。 | 形而上学与认识论.形而上学 | 上位：Causation | 本篇题名语（regularity theories of causation）；候选池误标 person，按术语登记 | 2026-12-10 |
+| nei-wai | 儒家礼制中以家室与公务为两端、并据以分派男女职责的空间—礼制界线。 | 哲学传统.中国哲学 | 关联：yin-yang；关联：patriarchy | 原文“*nei* 內／*wai* 外”，并释为空间—礼制边界；繁体原文转简体主形 | 2026-12-10 |
+| shehui xingbie | 以社会制度与文化期待而非生理差异解释男女角色分工的范畴，二十世纪八十年代后汉语学界引入。 | 哲学传统.中国哲学 | 关联：gender identity；关联：patriarchy | 原文“*shehui xingbie* 社會性别（societally constructed natural differences）”；繁体转简体，回译汉语原词 | 2026-12-10 |
+| confucian feminism | 以儒家经典与礼制为资源、主张在两性关系中重建伦理秩序的当代理论取向。 | 价值理论.性别、种族与性哲学 | 上位：Confucianism | 本篇标举以儒学资源重构两性伦理的立场；直译，学界通用 | 2026-12-10 |
+| coordination problem | 若干行为者须就同一行动方案达成一致、且各方偏好彼此呼应的情境（刘易斯）。 | 科学、逻辑与数学.社会科学哲学 | 上位：game theory；关联：Nash equilibrium | 刘易斯用语，原文“a *coordination problem*, i.e., a situation…”；直译 | 2026-12-10 |
+| payoff matrix | 以行列表格列出各行为者在每一行动组合下所得结果的博弈表示法。 | 科学、逻辑与数学.社会科学哲学 | 上位：game theory；关联：payoff function | 篇中“The following payoff matrix represents a coordination problem”；直译；候选池误标 person | 2026-12-10 |
+| coarse correlated equilibrium | 允许行为者依据粗糙的公共信号选择行动、从而较纳什均衡更易达成的均衡形式。 | 科学、逻辑与数学.社会科学哲学 | 上位：correlated equilibrium；关联：Nash equilibrium | 博弈论通行；WebSearch 核证 2026-12-10（北京大学前沿计算研究中心 ICML 2023 论文解读、CMU 计算博弈课程中文讲义均作“粗相关均衡”） | 2026-12-10 |
+| bian | 后期墨家所从事的论说与驳难活动，被视为判定是非、确立标准的首要能力。 | 哲学传统.中国哲学 | 关联：chinese philosophy；关联：argumentation | 本篇术语 *bian*，释为 disputation、论辩；原文用字即“辩”，直取汉语原字 | 2026-12-10 |
+| cognitive disability | 智力功能与适应能力显著低于常态、并影响日常生活的状态。 | 价值理论.应用伦理学 | 上位：disability；关联：moral status / moral standing | 本篇核心语，与 cognitive impairment 并用；直译 | 2026-12-10 |
+| radical cognitive disability | 智力功能严重受损、以致难以审慎推理与自主决策的状态。 | 价值理论.应用伦理学 | 上位：disability；关联：impairment | 本篇定义语（“disabilities in intellectual function and ca…”）；radical 取“重度”，与 severe 泛用相别 | 2026-12-10 |
+| species membership | 个体因属于某一生物物种而获得的身份，常被用作赋予道德地位的依据。 | 价值理论.应用伦理学 | 关联：human species；关联：moral status / moral standing | 篇中“the fact of species membership”；直译 | 2026-12-10 |
+| flrw models | 假定宇宙在大尺度上均匀且各向同性的相对论宇宙模型，为膨胀宇宙的标准背景。 | 科学、逻辑与数学.物理科学哲学 | 上位：relativistic cosmology；关联：Big Bang | 篇中“in the FLRW models”；Friedmann–Lemaître–Robertson–Walker 缩合，学界通行 | 2026-12-10 |
+| cosmological constant | 爱因斯坦场方程中代表真空能量密度的项，可驱动宇宙加速膨胀。 | 科学、逻辑与数学.物理科学哲学 | 关联：relativistic cosmology；关联：Big Bang | 篇中“a positive cosmological constant”；学界通行 | 2026-12-10 |
+| physics horizon | 斯米克与埃利斯用语：物理学理论不再能据以作出可独立检验之预言的那条边界。 | 科学、逻辑与数学.物理科学哲学 | 关联：cosmology；关联：universe | 篇中“on the far side of a ‘physics horizon’”；直译 | 2026-12-10 |
+| welfare-state capitalism | 以累进税与再分配制度矫正市场结果、同时保留私有产权与市场的经济体制（罗尔斯晚期所论）。 | 价值理论.政治与社会哲学 | 关联：market economy；关联：distributive justice | 篇中“criticized welfare-state capitalism for redistributing income after the fact”；直译 | 2026-12-10 |
+| labor power | 劳动者在雇佣关系中出卖的、创造价值的能力与体能总和（马克思）。 | 价值理论.政治与社会哲学 | 关联：Marxism；关联：market economy | 马克思用语，篇中“their ‘labor power’”；学界通行 | 2026-12-10 |
+| wage labor | 以出卖劳动换取工资、且劳动过程受雇主支配的就业形式。 | 价值理论.政治与社会哲学 | 关联：Marxism；关联：market economy | 篇中“defined by wage labor”；学界通行 | 2026-12-10 |
+| joint commitment | 吉尔伯特用语：各方各自表达意愿并由此共同形成、彼此相待的联合意愿状态。 | 形而上学与认识论.心灵哲学 | 上位：collective intentionality；关联：collective commitment | 吉尔伯特用语；WebSearch 核证 2026-12-10（《哲学分析》2024(2) 罗志达文作“共同承诺”；中国人民大学哲学院田洁文作“联合承诺”），多译择一取“共同承诺” | 2026-12-10 |
+| shared intention | 布拉特曼用语：多人各自持有并相互呼应、从而得以共同行动的态度结构。 | 形而上学与认识论.心灵哲学 | 上位：collective intentionality；关联：joint intention | 布拉特曼用语，原文“*Shared intention*”；学界通行（亦作“共有意向”） | 2026-12-10 |
+| collective acceptance | 群体成员共同把某命题当作推理与行动的前提，而不必各自相信其为真。 | 形而上学与认识论.心灵哲学 | 上位：collective intentionality；关联：joint intention | 塞尔式社会本体论用语；WebSearch 核证 2026-12-10（中国社会科学网 2023-01-10《从社会科学哲学视角理解制度》作“集体接受”） | 2026-12-10 |
+| backward causation | 主张原因在时间上晚于其结果、因果作用沿时间反方向运行的假说。 | 形而上学与认识论.形而上学 | 关联：Causation；关联：Retrocausality | 篇中“The notion of backward causation”；WebSearch 核证 2026-12-10（中国人民大学佛教与宗教学理论研究所刊文《一种古典的逆向因果关系理论》作“逆向因果关系”） | 2026-12-10 |
+| bilking argument | 布莱克与弗卢提出的反驳：若在结果出现后可介入阻止所谓原因，该关系便非回溯运行。 | 形而上学与认识论.形而上学 | 关联：Causation；关联：Retrocausality | 布莱克 1956 提出；WebSearch 核证 2026-12-10（同上刊文作“挫败论据”，腾讯新闻科普译文作“欺骗论证”），取“挫败论证” | 2026-12-10 |
+| advanced waves | 波动方程的回溯解所对应的、沿时间反向传播的波，常被引为回溯因果的物理例证。 | 科学、逻辑与数学.物理科学哲学 | 关联：Retrocausality | 篇中“advanced waves”；物理学通行 | 2026-12-10 |
+| radical incommensurability | 不同传统之间缺乏共同尺度、以致无法在不失真的前提下互译或互评的主张。 | 形而上学与认识论.认识论 | 上位：incommensurability | 篇中“radical incommensurability”；与库内 incommensurability 同族 | 2026-12-10 |
+| endoplasmic reticulum | 细胞质中由膜围成的管道与囊泡网络，参与蛋白质的合成、修饰与运输。 | 科学、逻辑与数学.生物哲学 |  | 篇中“the *endoplasmic reticulum*”；生物学通行 | 2026-12-10 |
+| golgi apparatus | 由扁平膜囊堆叠而成、对蛋白质进行加工分类与包装的细胞器。 | 科学、逻辑与数学.生物哲学 |  | 篇中“the Golgi apparatus (Golgi 1898)”；生物学通行 | 2026-12-10 |
+| cell fractionation | 用离心把破碎后的细胞按组分密度与大小逐级分开、以便分别研究其功能的方法。 | 科学、逻辑与数学.生物哲学 |  | 篇中“Cell fractionation employs the ultracentrifuge”；直译 | 2026-12-10 |
+| five agents | 木火土金水五类基本力量及其相生相克关系，用以解释自然与人事的变化。 | 哲学传统.中国哲学 | 关联：yin-yang；关联：chinese philosophy | 原文“the Five Agents (*wu xing* 五行)”，已具汉语对应；候选池误标 person | 2026-12-10 |
+| jixia academy | 战国齐都临淄城下的官办学术机构，诸子在此讲学论辩、著书立说。 | 哲学传统.中国哲学 | 关联：chinese philosophy | 原文“Jixia Academy”，汉语专名回译 | 2026-12-10 |
+| uncivil disobedience | 违反法律且不遵循公开、非暴力、愿受罚等规范的政治抗议行动。 | 价值理论.政治与社会哲学 | 上位：civil disobedience | 篇中与 conscientious refusal、militant protest 并列；直译，以别于库内 civil disobedience＝公民不服从 | 2026-12-10 |
+| principled disobedience | 出于坚定的道德或政治信念而故意违法、无论是否合乎公民不服从全部标准的行动。 | 价值理论.政治与社会哲学 | 上位：civil disobedience | 篇中“principled disobedience is distinct from garden-variety criminal acts”；直译 | 2026-12-10 |
+| last resort | 在合法渠道均已用尽之后才可采取的非常行动这一正当性条件。 | 价值理论.政治与社会哲学 | 关联：civil disobedience | 篇中作为公民不服从的限定条件；直译；候选池误标 person | 2026-12-10 |
+| mental paint | 布洛克用语：经验中承载现象性质、本身却不表征外物的内在特征。 | 形而上学与认识论.心灵哲学 | 关联：representationalism；关联：qualia | 布洛克用语；WebSearch 核证 2026-12-10（《自然辩证法通讯》2020 年第 42 卷第 7 期专文译 mental paint 为“心灵颜料”） | 2026-12-10 |
+| strong representationalism | 主张现象特征完全由表征内容穷尽、不承认任何非表征现象残余的立场。 | 形而上学与认识论.心灵哲学 | 上位：representationalism | 篇中“a version of strong representationalism”；直译，与库内 representationalism 同族 | 2026-12-10 |
+| inverted earth | 布洛克设想的思想实验：地球颜色词与感受质互换而行为不变，以检验表征主义。 | 形而上学与认识论.心灵哲学 | 关联：representationalism；关联：qualia | 布洛克思想实验名；直译；候选池误标 person | 2026-12-10 |
+| cultural evolution | 文化特征通过变异、选择与传递而在群体间随时间变化的过程。 | 科学、逻辑与数学.认知科学哲学 | 关联：cultural adaptation；关联：evolutionary psychology | 篇中“central to the field of cultural evolution”；学界通行 | 2026-12-10 |
+| dual inheritance | 人类文化特征的传递与基因演化并行、且两者相互作用的理论框架。 | 科学、逻辑与数学.认知科学哲学 | 关联：cultural adaptation；关联：evolutionary psychology | 篇中“dual inheritance theory”；直译（亦作“双继承”） | 2026-12-10 |
+| social learning | 通过观察他人行为及其后果而获得技能与信念的学习方式。 | 科学、逻辑与数学.认知科学哲学 | 关联：imitation；关联：cultural adaptation | 篇中与 individual learning 对举；学界通行 | 2026-12-10 |
+| arts faculty | 中世纪巴黎大学中讲授七艺、并为神学与法学预备生的基础学部。 | 西方哲学史.中世纪哲学 | 关联：medieval philosophy | 篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名 | 2026-12-10 |
+| censured propositions | 1277 年巴黎主教坦皮尔所列、被判定为异端或危险的 219 条论题。 | 西方哲学史.中世纪哲学 | 关联：medieval philosophy | 篇中“the list of censured propositions”；直译 | 2026-12-10 |
+| parisian articles | 上述 219 条论题的汇编称名，原题《在英格兰与巴黎所谴责之错误集》。 | 西方哲学史.中世纪哲学 | 关联：medieval philosophy | 篇中“Parisian Articles or also *Collectio errorum*”；候选池误标 person | 2026-12-10 |
+| shi | 君主凭其职位而拥有的号令臣民之权，与刑赏规则、驭臣之术并列为治术三要素。 | 哲学传统.中国哲学 | 关联：Legalism；关联：chinese philosophy | 篇中“positional power (*shi* 勢)”；繁体转简体，取“位势”以别于泛用之“势” | 2026-12-10 |
+| cloned embryos | 经体细胞核移植或胚胎分裂产生、尚处早期发育阶段的胚胎。 | 科学、逻辑与数学.生物哲学 | 关联：reproductive cloning；关联：stem cell | 篇中“the cloned embryo to the uterus”；直译 | 2026-12-10 |
+| somatic cell | 除生殖系以外的身体各类细胞，其核可移入去核卵以复制个体。 | 科学、逻辑与数学.生物哲学 | 关联：somatic cell nuclear transfer (SCNT) | 篇中“the patient’s somatic cell as a donor cell”；生物学通行 | 2026-12-10 |
+| uniform circular motion | 天体沿圆形轨道以恒定角速度运行的运动，为古代天文学的基本预设。 | 西方哲学史.文艺复兴与宗教改革 | 关联：Copernicanism | 篇中“the uniform circular motion of all celestial bodies”；天文学通行 | 2026-12-10 |
+| psychological certainty | 主体对命题毫无怀疑、无法设想其为假的感受状态，与命题确有保证相区别。 | 形而上学与认识论.认识论 | 上位：certainty；关联：epistemic certainty | 篇中“psychological certainty is not the same thing as incorrigibility”；以别于 epistemic certainty | 2026-12-10 |
+| non-deceiving god | 笛卡尔用以担保清楚分明知觉之真理性、且非骗子的神。 | 形而上学与认识论.认识论 | 关联：certainty；关联：Cartesian Skeptical Argument | 篇中“a non-deceiving God”；直译 | 2026-12-10 |
+| middle nature | 康威体系中处于神与受造自然之间、传递生命与作用的中介存在（她以基督当之）。 | 西方哲学史.近代哲学 | 关联：Neoplatonism；关联：substance | 篇中“Christ, or ‘Middle Nature’”；候选池误标 person | 2026-12-10 |
+| third species | 康威三分序列中最低的一层，其所谓受造自然，兼具精神性与可变性。 | 西方哲学史.近代哲学 | 关联：substance；关联：emanation | 篇中“the third species, called ‘Creature’”；直译 | 2026-12-10 |
+| created substance | 康威体系中由神流溢而出、与神同具精神性却可变的万物。 | 西方哲学史.近代哲学 | 关联：substance；关联：emanation | 篇中“Created substance, like God, consists of spirit”；直译 | 2026-12-10 |
+| dialogue form | 以人物交谈推进论证的写作形式，西塞罗借以引介希腊哲学于拉丁文。 | 西方哲学史.古代哲学 |  | 篇中“written in dialogue form”；直译 | 2026-12-10 |

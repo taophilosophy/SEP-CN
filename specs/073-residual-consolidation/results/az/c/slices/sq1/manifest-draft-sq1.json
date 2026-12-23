@@ -1,0 +1,223 @@
+[
+ {
+  "wave": "I-c",
+  "slice": "sq1",
+  "slug": "carnap",
+  "new_terms": [
+   {
+    "key": "confirmation measures",
+    "translation": "确证测度",
+    "grade": "B_check"
+   },
+   {
+    "key": "theoretical language",
+    "translation": "理论语言",
+    "grade": "A_direct"
+   },
+   {
+    "key": "observation terms",
+    "translation": "观察词项",
+    "grade": "A_direct"
+   }
+  ],
+  "merges": [],
+  "basis": "A 档 2 条（观察词项／理论语言，观察语言—理论语言对举为既有 zh 译）＋B 档 1 条（确证测度，来源《概率确证测度的评估与选择》2026-12-10）；余 37 行：12 行折叠同键已在册、18 行碎片或泛称驳回、1 行工作行（Tractatus）、1 行人名、5 行变体/复合形转并键",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "outputs": [
+   "results/az/c/slices/sq1/adjudication-sq1.tsv",
+   "results/az/c/slices/sq1/concepts-sq1.tsv",
+   "results/az/c/slices/sq1/counts-sq1.tsv"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": "sq1",
+  "slug": "chaos",
+  "new_terms": [
+   {
+    "key": "faithful model assumption",
+    "translation": "忠实模型假设",
+    "grade": "A_direct"
+   },
+   {
+    "key": "time series",
+    "translation": "时间序列",
+    "grade": "A_direct"
+   },
+   {
+    "key": "planck’s constant",
+    "translation": "普朗克常数",
+    "grade": "A_direct"
+   }
+  ],
+  "merges": [],
+  "basis": "A 档 3 条（忠实模型假设／时间序列／普朗克常数，成分均在册）；余 37 行：9 行折叠同键已在册、9 行碎片驳回、8 行泛称、1 行片段改键建议（random matrices→random matrix theory），首见 chaos",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "outputs": [
+   "results/az/c/slices/sq1/adjudication-sq1.tsv",
+   "results/az/c/slices/sq1/concepts-sq1.tsv",
+   "results/az/c/slices/sq1/counts-sq1.tsv"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": "sq1",
+  "slug": "chance-randomness",
+  "new_terms": [
+   {
+    "key": "infinite binary sequences",
+    "translation": "无限二进制序列",
+    "grade": "A_direct"
+   },
+   {
+    "key": "chance process",
+    "translation": "机会过程",
+    "grade": "B_check"
+   },
+   {
+    "key": "open set",
+    "translation": "开集",
+    "grade": "A_direct"
+   }
+  ],
+  "merges": [],
+  "basis": "A 档 2 条（无限二进制序列／开集）＋B 档 1 条（机会过程，有道词典 chance process 2026-12-10）；余 37 行：19 行折叠同键已在册、9 行变体、7 行碎片、1 行人名（von Mises 已在人名表）",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "outputs": [
+   "results/az/c/slices/sq1/adjudication-sq1.tsv",
+   "results/az/c/slices/sq1/concepts-sq1.tsv",
+   "results/az/c/slices/sq1/counts-sq1.tsv"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": "sq1",
+  "slug": "compatibilism",
+  "new_terms": [
+   {
+    "key": "morally responsible agency",
+    "translation": "道德责任能动性",
+    "grade": "B_check"
+   },
+   {
+    "key": "morally reactive attitudes",
+    "translation": "道德反应态度",
+    "grade": "B_check"
+   },
+   {
+    "key": "reasons-responsive mechanism",
+    "translation": "理由响应机制",
+    "grade": "B_check"
+   },
+   {
+    "key": "willing addict",
+    "translation": "心甘情愿的瘾君子",
+    "grade": "B_check"
+   },
+   {
+    "key": "classical incompatibilist argument",
+    "translation": "古典不相容论论证",
+    "grade": "A_direct"
+   },
+   {
+    "key": "autonomous agency",
+    "translation": "自主能动性",
+    "grade": "B_check"
+   },
+   {
+    "key": "classical compatibilism",
+    "translation": "古典相容论",
+    "grade": "A_direct"
+   },
+   {
+    "key": "real self",
+    "translation": "真实自我",
+    "grade": "B_check"
+   }
+  ],
+  "merges": [],
+  "basis": "A 档 2 条（古典不相容论论证／古典相容论，仿在册「古典相容论者」定名）＋B 档 6 条（道德反应态度／理由响应机制／自主能动性／真实自我／心甘情愿的瘾君子／道德责任能动性，Tavily 2026-12-10）；余 32 行：9 行折叠同键、11 行碎片、8 行泛称、1 行人名片段",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "outputs": [
+   "results/az/c/slices/sq1/adjudication-sq1.tsv",
+   "results/az/c/slices/sq1/concepts-sq1.tsv",
+   "results/az/c/slices/sq1/counts-sq1.tsv"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": "sq1",
+  "slug": "consciousness-temporal",
+  "new_terms": [
+   {
+    "key": "temporal structure",
+    "translation": "时间结构",
+    "grade": "A_direct"
+   },
+   {
+    "key": "objective duration",
+    "translation": "客观持续时间",
+    "grade": "A_direct"
+   },
+   {
+    "key": "retentionalism",
+    "translation": "滞留论",
+    "grade": "B_check"
+   }
+  ],
+  "merges": [],
+  "basis": "A 档 2 条（客观持续时间／时间结构，仿在册「现象持续时间」）＋B 档 1 条（滞留论，孟强文 2026-12-10）；余 37 行：10 行折叠同键、13 行碎片、6 行泛称、2 行工作行、1 行疑似撞形（apparent motion）",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "outputs": [
+   "results/az/c/slices/sq1/adjudication-sq1.tsv",
+   "results/az/c/slices/sq1/concepts-sq1.tsv",
+   "results/az/c/slices/sq1/counts-sq1.tsv"
+  ]
+ },
+ {
+  "wave": "I-c",
+  "slice": "sq1",
+  "slug": "common-knowledge",
+  "new_terms": [
+   {
+    "key": "pure coordination",
+    "translation": "纯协调",
+    "grade": "A_direct"
+   },
+   {
+    "key": "symmetric reasoners",
+    "translation": "对称推理者",
+    "grade": "B_check"
+   },
+   {
+    "key": "payoff structure",
+    "translation": "收益结构",
+    "grade": "B_check"
+   },
+   {
+    "key": "best response",
+    "translation": "最优反应",
+    "grade": "A_direct"
+   },
+   {
+    "key": "common prior",
+    "translation": "共同先验",
+    "grade": "B_check"
+   }
+  ],
+  "merges": [],
+  "basis": "A 档 2 条（纯协调／最优反应，CORE Econ 中文版 2026-12-10）＋B 档 3 条（共同先验／收益结构／对称推理者）；余 35 行：15 行折叠同键、11 行碎片、5 行变体、2 行泛称",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "outputs": [
+   "results/az/c/slices/sq1/adjudication-sq1.tsv",
+   "results/az/c/slices/sq1/concepts-sq1.tsv",
+   "results/az/c/slices/sq1/counts-sq1.tsv"
+  ]
+ }
+]

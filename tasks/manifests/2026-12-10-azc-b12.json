@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b12",
+  "scope": {
+    "slugs": [
+      "compatibilism"
+    ],
+    "note": "I-c B12 批：相容论与自由意志 10 条"
+  },
+  "terms": [
+    {
+      "key": "consequence argument",
+      "target": "后果论证",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "由过去与自然律的固定性推出人无其他可能行动的论证"
+    },
+    {
+      "key": "manipulation cases",
+      "target": "操纵案例",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement）",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "操纵论证所用的思想实验情境"
+    },
+    {
+      "key": "alternative possibilities",
+      "target": "可供取舍的可能性",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "行动者本可做出其他选择的可能性"
+    },
+    {
+      "key": "manipulation argument",
+      "target": "操纵论证",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism（supplement）；候选池误标 person，按短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "以操纵情境中行动者缺乏自由论证相容论失败的论证"
+    },
+    {
+      "key": "source incompatibilist argument",
+      "target": "来源不相容论论证",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；候选为 source incompatibilist",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "以行动不出自行动者自身为终极来源论证自由与决定论不相容"
+    },
+    {
+      "key": "classical compatibilist",
+      "target": "古典相容论者",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "主张自由即按意愿行动不受阻碍的古典相容论者"
+    },
+    {
+      "key": "responsible agency",
+      "target": "责任能动性",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "能够承担道德责任的行为主体性"
+    },
+    {
+      "key": "ultimate source",
+      "target": "终极来源",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "行动的决定根据最终起源于行动者自身"
+    },
+    {
+      "key": "first-order desires",
+      "target": "一阶欲望",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "以行动或对象为对象的欲望"
+    },
+    {
+      "key": "second-order desires",
+      "target": "二阶欲望",
+      "source_ref": "学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；freq 5 低于批阈，因与一阶欲望成对登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "compatibilism",
+      "subject_field": "形而上学与认识论.行动哲学",
+      "definition": "以拥有某种一阶欲望为对象的欲望"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9356）",
+    "render_check": "up_to_date（entries=9356）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b12.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

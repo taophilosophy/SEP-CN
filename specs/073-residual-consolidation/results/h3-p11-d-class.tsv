@@ -1,0 +1,123 @@
+line	zh_index	zh_target	left	right	old_class	new_class	L	R	decision	reason
+45	埃奈西德谟	怀疑论：古代怀疑论	Aenesidemus	Ancient Skepticism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+51	门罗·C.比厄斯利的美学	门罗·C.比厄斯利：比厄斯利的美学	Beardsley	Beardsley’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+55	柯林武德	罗宾·乔治·柯林武德：柯林武德的美学	Collingwood	Collingwood’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+56	克罗齐	贝内德托·克罗齐：克罗齐的美学	Croce	Croce’s Aesthetics	D_variant	D_variant	ok	ok	retain	本地短写索引词（条目正题 Croce, Benedetto）；右段为主题路径英文；变体登记
+59	杜威	约翰·杜威：杜威的美学	Dewey	Dewey’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+64	伽达默尔	汉斯-格奥尔格·伽达默尔：伽达默尔的美学	Gadamer	Gadamer’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+66	古德曼	纳尔逊·古德曼：古德曼的美学	Goodman	Goodman’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+67	黑格尔	格奥尔格·威廉·弗里德里希·黑格尔：黑格尔的美学	Hegel	Hegel’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+68	海德格尔	马丁·海德格尔：海德格尔的美学	Heidegger	Heidegger’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+69	休谟	大卫·休谟：休谟的美学	Hume	Hume’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+71	日本	日本哲学：日本美学	Japanese	Japanese Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+72	尼采	尼采的美学	Nietzsche	Nietzsche’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+75	叔本华	阿图尔·叔本华：叔本华的美学	Schopenhauer	Schopenhauer’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+76	维特根斯坦	路德维希·维特根斯坦：维特根斯坦的美学	Wittgenstein	Wittgenstein’s Aesthetics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+91	阿格里帕	怀疑论：古代怀疑论	Agrippa	Ancient Skepticism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+95	不自制	意志薄弱	akrasia	weakness of will	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+127	阿摩尼阿斯·萨卡斯	普罗提诺	Ammonius Saccas	Plotinus	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+136	阿那克萨库	皮浪	Anaxarchus	Pyrrho	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+138	罗得岛的安德罗尼柯	亚里士多德的评注者	Andronicus of Rhodes	Commentators on Aristotle	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+152	后验知识	先验证成与先验知识	a posteriori knowledge	a priori justification and knowledge	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+179	德性	伦理学：古代伦理学	arete	Ancient Ethical Theory	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+183	阿里斯提普斯	昔勒尼学派	Aristippus	The Cyrenaics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+214	弗朗索瓦-马里·阿鲁埃	伏尔泰	Arouet, François-Marie	Voltaire	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+271	亚历山大·贝恩	苏格兰哲学：19 世纪苏格兰哲学	Bain, Alexander	Scottish Philosophy in the 19th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+279	詹姆斯·比蒂	苏格兰哲学：18 世纪苏格兰哲学	Beattie, James	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+284	存在与变化	时间	being and becoming	time	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+320	休·布莱尔	苏格兰哲学：18 世纪苏格兰哲学	Blair, Hugh	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+350	托马斯·布朗	苏格兰哲学：19 世纪苏格兰哲学	Brown, Thomas	Scottish Philosophy in the 19th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+355	禅宗（Chan）	中国哲学：禅宗	Chan	Chan Buddhism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+357	韩国	韩国佛教	Korean	Korean Buddhism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+359	天台宗	中国哲学：天台宗	Tiantai	Tiantai Buddhism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+360	禅宗（Zen）	日本哲学：日本禅宗哲学	Zen	Japanese Zen Buddhist Philosophy	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+361	华严宗	中国哲学：华严宗	Buddhism: Huayan	Huayan Buddhism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+366	詹姆斯·伯内特（蒙博多勋爵）	18 世纪苏格兰哲学	Burnett, James [Lord Monboddo]	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+373	爱德华·凯尔德	苏格兰哲学：19 世纪苏格兰哲学	Caird, Edward	Scottish Philosophy in the 19th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+374	卡利克勒斯	柏拉图：卡利克勒斯和塞拉西马柯	Callicles	Callicles and Thrasymachus	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+377	乔治·坎贝尔	苏格兰哲学：18 世纪苏格兰哲学	Campbell, George	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+383	格肖姆·卡迈克尔	苏格兰哲学：18 世纪苏格兰哲学	Carmichael, Gershom	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+412	其他条件不变律	自然法则：其他条件不变律	ceteris paribus laws	laws of nature: ceteris paribus	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+431	中国哲学中的伦理学	中国哲学：中国伦理学	Chinese ethics	Chinese Philosophy: ethics	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+436	与西方哲学相比	比较哲学：中西哲学	Compared to Western Philosophy	comparative philosophy: Chinese and Western	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+473	邱奇论题	邱奇-图灵论题	Church’s Thesis	The Church-Turing Thesis	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+482	亚历山大的克莱门特	古代哲学学述	Clement of Alexandria	doxography of ancient philosophy	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+541	日本	日本哲学：日本儒学	Japanese	Japanese Confucian Philosophy	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+542	韩国	韩国哲学：韩国儒学	Korean	Korean Confucianism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+544	宋明	中国哲学：宋明理学	Song-Ming	Song-Ming Confucianism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+627	此在	马丁·海德格尔	Dasein	Martin Heidegger	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+633	西蒙·德·波伏娃	西蒙娜·德·波伏娃	de Beauvoir, Simone	Simone de Beauvoir	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+680	设计论证	目的论：上帝存在的目的论论证	design, argument from	teleology: teleological arguments for God’s existence	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+696	黑格尔的辩证法	格奥尔格·威廉·弗里德里希·黑格尔的辩证法	dialectics, Hegel’s	Hegel’s Dialectics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+704	第欧根尼·拉尔修	古代哲学学述	Diogenes Laertius	doxography of ancient philosophy	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+705	亚略巴古的狄奥尼修斯	伪狄奥尼修斯	Dionysius the Areopagite	Pseudo-Dionysius the Areopagite	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+721	双重论证	智者	Dissoi Logoi	The Sophists	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+722	分配正义	正义：分配正义	distributive justice	justice: distributive	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+731	隐藏	神的隐藏	hiddenness	hiddenness of God	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+751	詹姆斯·邓巴	苏格兰哲学：18 世纪苏格兰哲学	Dunbar, James	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+769	拉姆齐与代际福利经济学	弗兰克·拉姆齐：拉姆齐与代际福利经济学	Ramsey and intergenerational welfare economics	Ramsey, Frank: and intergenerational welfare economics	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+796	经验主义	理性主义与经验主义	empiricism	rationalism vs. empiricism	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+848	中国	中国哲学：中国哲学中的伦理学	Chinese	Chinese Ethics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+861	非洲伦理学	非洲哲学：非洲伦理学	ethics, African	African Ethics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+884	幸福	伦理学：古代伦理学	eudaimonia	Ancient Ethical Theory	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+891	科学	确证	scientific	confirmation	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+984	亚当·弗格森	苏格兰哲学：18 世纪苏格兰哲学	Ferguson, Adam	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+985	詹姆斯·弗雷德里克·费里尔	苏格兰哲学：19 世纪苏格兰哲学	Ferrier, James	Scottish Philosophy: in the 19th century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1015	形式（柏拉图）	柏拉图：柏拉图的中期形而上学和认识论	Forms [Platonic]	Plato’s Middle Period Metaphysics and Epistemology	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1021	法兰克福学派	批判理论	Frankfurt School	Critical Theory (Frankfurt School)	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1083	亚历山大·杰拉德	苏格兰哲学：18 世纪苏格兰哲学	Gerard, Alexander	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1095	实用主义	实用主义论证与上帝信仰	pragmatic	pragmatic arguments and belief in God	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1098	笛卡尔的本体论	勒内·笛卡尔：笛卡尔的本体论论证	Descartes’ ontological	Descartes’ Ontological Argument	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1128	此性	实体	haecceity	substance	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1132	威廉·哈密顿爵士	苏格兰哲学：19 世纪苏格兰哲学	Hamilton, William	Scottish Philosophy in the 19th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1141	中国哲学的心	中国哲学：中国哲学中的心	heart-mind, in Chinese Philosophy	Mind (Heart-Mind) in Chinese Philosophy	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1150	基督教思想中的地狱与天堂	基督教思想中的天堂与地狱	hell and heaven in Christian thought	heaven and hell in Christian thought	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1164	与弗雷格的争议	戈特洛布·弗雷格：弗雷格-希尔伯特争论	controversy with Frege	The Frege-Hilbert Controversy	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1166	希庇亚斯	智者	Hippias	The Sophists	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1175	亨利·霍姆	苏格兰哲学：18 世纪苏格兰哲学	Home, Henry [Lord Kames]	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1201	弗兰西斯·哈奇森	苏格兰哲学：18 世纪苏格兰哲学	Hutcheson, Francis	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1224	撒母耳·伊本·提波安	撒母耳·伊本·提本	Ibn Tibbon, Samuel	Samuel Ibn Tibbon	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1321	直觉主义逻辑	逻辑学：直觉主义逻辑	intuitionistic logic	logic: intuitionistic	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1373	先验	先验论证与知识	a priori	a priori justification and knowledge	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1416	日本国学	日本哲学：日本国学	Kokugaku (Native Japan Studies) School	The Kokugaku (Native Japan Studies) School	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1483	莱昂·埃布里奥	犹大·莱昂·阿布拉瓦内尔	Leone Ebreo	Judah Abrabanel	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1580	维特根斯坦	路德维希·维特根斯坦：维特根斯坦的逻辑原子主义	Wittgenstein’s	Wittgenstein’s Logical Atomism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1644	唯物主义	物理主义	materialism	physicalism	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1656	希尔伯特纲领	大卫·希尔伯特：希尔伯特纲领	Hilbert’s program	Hilbert, David: program in the foundations of mathematics	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1662	康德	伊曼努尔·康德：康德的数学哲学	Kant	Kant’s Philosophy of Mathematics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1667	维特根斯坦	路德维希·维特根斯坦：维特根斯坦的数学哲学	Wittgenstein	Wittgenstein’s Philosophy of Mathematics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1680	中国中医哲学	中国哲学：中国哲学与中医	medicine: Chinese philosophy	Chinese Philosophy and Chinese Medicine	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1696	义务	中世纪的义务理论	obligationes	Medieval Theories of Obligationes	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1765	模态逻辑	逻辑学：模态逻辑	modal logic	logic: modal	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1845	柏拉图的秘所思	柏拉图：柏拉图的秘所思	myths, Plato’s	Plato’s Myths	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1852	日本国学	日本哲学：日本国学	Native Japan Studies (Kokugaku) School	The Kokugaku (Native Japan Studies) School	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1873	新正理派	早期现代印度的分析哲学	Navya-Nyāya	Analytic Philosophy in Early Modern India	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1899	意向对象	埃德蒙德·胡塞尔	noema	Edmund Husserl	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+1968	柯里	柯里悖论	Curry’s	Curry’s paradox	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+1976	芝诺悖论	爱利亚的芝诺：芝诺悖论	Zeno’s paradoxes	Zeno of Elea: Zeno’s paradoxes	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2031	辩证学家斐洛	辩证学派	Philo the Dialectician	Dialectical School	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2041	自然与习俗	智者	physis and nomos	The Sophists	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2067	形式的多样性	最著名的一对	plurality of forms	binarium famosissimum	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2125	医学	生物医学伦理学：隐私与医疗	Privacy and Medicine	ethics, biomedical: privacy and medicine	D_variant	D_variant	ok	ok	retain	本地主题索引词；右段为主题路径英文（中文目标“生物医学伦理学：隐私与医疗”）；变体登记
+2136	普罗狄科	智者	Prodicus	The Sophists	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2159	灵魂	古代灵魂理论	psyche	Ancient Theories of Soul	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2173	皮浪主义	怀疑论：古代怀疑论	Pyrrhonism	Ancient Skepticism	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2179	清代哲学	中国哲学：清代哲学	Qing philosophy	Chinese Philosophy: Qing philosophy	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2235	贝叶斯主义	认识论：贝叶斯认识论	Bayesian	Bayesian Epistemology	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2338	理查德·鲁弗斯	诡辩家理查德	Rufus, Richard	Richard the Sophister	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2409	雷蒙·塞邦	米歇尔·德·蒙田	Sebond, Raymond	Michel de Montaigne	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2476	斯科伦悖论	悖论：斯科伦悖论	Skolem’s paradox	paradox: Skolem’s	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2477	亚当·斯密	苏格兰哲学：18 世纪苏格兰哲学	Smith, Adam	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2484	社会契约论	自利契约论	social contract	contractarianism	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2541	杜格尔·斯图尔特	苏格兰哲学：18 世纪苏格兰哲学	Stewart, Dugald	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2579	技术	科学和技术	techne	episteme and techne	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2614	塞拉西马柯	柏拉图：卡利克勒斯和塞拉西马柯	Thrasymachus	Callicles and Thrasymachus	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2631	康德	伊曼努尔·康德：康德的先验论证	Kant	Kant’s Transcendental Arguments	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2653	塔尔斯基的真之定义	阿尔弗莱德·塔尔斯基：塔尔斯基的真之定义	Tarski’s theory of truth	Tarski’s Truth Definitions	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2661	乔治·特恩布尔	苏格兰哲学：18 世纪苏格兰哲学	Turnbull, George	Scottish Philosophy in the 18th Century	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2681	普遍的形质论	最著名的一对	universal hylomorphism	binarium famosissimum	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2682	普遍性	属性	universals	properties	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2684	功利主义	后果主义	utilitarianism	consequentialism	D_variant	A_upstream	ok	ok	retain	与上游 contents 索引对逐字对应（A 类）；H0 分诊 norm 大小写缺陷误分
+2733	福利经济学	规范经济学与经济正义	welfare economics	Normative Economics and Economic Justice	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2734	拉姆齐与代际	弗兰克·拉姆齐：拉姆齐的代际福利经济学	intergenerational, and Ramsey	Ramsey and Intergenerational Welfare Economics	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分
+2739	本杰明·惠科特	剑桥柏拉图学派	Whichcote, Benjamin	The Cambridge Platonists	D_variant	B_index_title	ok	ok	retain	左段上游索引项、右段 baseline 标题（B 类）；H0 分诊 norm 大小写缺陷误分

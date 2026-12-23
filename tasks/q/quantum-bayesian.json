@@ -1,0 +1,25 @@
+{
+  "slug": "quantum-bayesian",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-08T18:26:20Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 8, 2026",
+    "archive_edition": "Fall 2026",
+    "sha256": "998d26434fdfbf035af9240414756d887b18c5a98e90d5349e7f204f6cc5d739"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/q/quantum-bayesian.md"
+  ],
+  "scope_files": [
+    "en/q/quantum-bayesian.md"
+  ]
+}

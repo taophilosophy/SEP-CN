@@ -1,0 +1,13 @@
+slug	title	source_words	candidates	queue	adjudicated	new_registered	deferred	missing_concept	from_supplement	status	evidence
+color	颜色 Color (Barry Maund)	19308	2742	97	15	4	82	0	是（3 条）	部分	Tavily 核证 0 条（本件为直译）；supplement 语境核 3 条；TBX 键比对 5 条
+consciousness-intentionality	意识与意向性 Consciousness and Intentionality (Charles Siewert)	29576	5690	91	17	4	74	0	否	部分	Tavily 核证 1 条（诺耶玛）；TBX 键比对 5 条
+computational-mind	心灵计算理论 The Computational Theory of Mind (Michael Rescorla)	21888	5499	81	16	5	65	0	否	部分	直译；en/c 语境核 5 条；TBX 键比对 5 条
+ceteris-paribus	其他条件不变律 Ceteris Paribus Laws (Reutlinger 等)	24370	2862	58	16	5	42	0	否	部分	直译；en/c 语境核 5 条；TBX 键比对 5 条
+critical-theory	批判理论（法兰克福学派） Critical Theory (Frankfurt School) (Celikates、Flynn)	31182	5346	42	15	4	27	0	否	部分	Tavily 核证 2 条（大拒绝、交往理性）；TBX 键比对 4 条
+chemistry	化学哲学 Philosophy of Chemistry (Weisberg、Needham、Hendry)	22989	3878	40	15	5	25	0	否	部分	Tavily 核证 1 条（组成式）；en/c 语境核 5 条
+consciousness	意识 Consciousness (Robert Van Gulick)	23283	4219	24	11	3	13	0	否	部分	直译；en/c 语境核 3 条；TBX 键比对 3 条
+cancer	癌症 Cancer (Anya Plutynski、Lucie Laplane)	17871	2915	9	9	0	0	0	否	完成	前批已全判为 C_deferred，本片复核维持；TBX 键比对 0 条
+cambridge-platonists	剑桥柏拉图学派 The Cambridge Platonists (Sarah Hutton)	5754	993	7	7	0	0	0	否	完成	Tavily 核证 1 组（百度百科“剑桥柏拉图派”）；persons.tbx 比对 6 名
+camus	阿尔贝·加缪 Albert Camus (Ronald Aronson)	13066	2391	5	5	1	0	0	否	完成	Tavily 核证 1 条（荒诞推理）；en/c 引注语境核 3 条
+callicles-thrasymachus	卡利克勒斯和塞拉西马柯 Callicles and Thrasymachus (Rachel Barney)	11718	1678	4	4	3	0	0	否	完成	Tavily 核证 2 条（强者、真正的统治者）；en/c 语境核 2 条
+campanella	托马斯·康帕内拉 Tommaso Campanella (Ernst、De Lucca)	13131	2247	4	4	0	0	0	否	完成	书名通行直译；persons.tbx 比对 1 名

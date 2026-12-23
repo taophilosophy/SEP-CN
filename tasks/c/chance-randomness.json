@@ -1,0 +1,23 @@
+{
+  "slug": "chance-randomness",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:08:43Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 8, 2018",
+    "archive_edition": "Spring 2021",
+    "sha256": "00429a68249391df384739e3fbcc7d995416d496ace77e3bb3d2ced59c4bada5"
+  },
+  "zh_docs": [
+    "zh/c/chance-randomness.md"
+  ],
+  "scope_files": [
+    "en/c/chance-randomness.md",
+    "en/c/chance-randomness.algorithmic-randomness.md",
+    "en/c/chance-randomness.basic-chance.md",
+    "en/c/chance-randomness.initial-conditions.md",
+    "en/c/chance-randomness.proofs.md"
+  ]
+}

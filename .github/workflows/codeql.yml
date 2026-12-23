@@ -1,0 +1,84 @@
+# 仓库内唯一的 CodeQL 配置（advanced setup）。
+# Actions 列表中的 dynamic/github-code-scanning/codeql 是 GitHub 托管的
+# Default setup 工作流：本仓库 default setup 已关闭（API state=not-configured），
+# 该条目只剩历史记录、不再产生分析；GitHub 托管工作流没有删除端点，停用请求
+# 返回 422，只能由仓库管理员在 Settings → Code security 切换（启用 Default 再
+# 切回 Advanced）尝试清理。
+# 语言、路径与查询套件只在本文件与 .github/codeql/codeql-config.yml 维护。
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # 语言自检：固定分析 actions / javascript-typescript；
+  # 仓库出现 *.rs 时自动追加 rust（CodeQL Rust 已 GA，build-mode: none）。
+  # Python 语言已于 2026-12-17 A3.4／ADR-0126 Python 面清零后移除。
+  detect:
+    name: Detect languages
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set.outputs.matrix }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: Build language matrix
+        id: set
+        shell: bash
+        run: |
+          # 不用 `git ls-files '*.rs' | grep -q .`：`-o pipefail` 下 grep -q 命中首行即退出并关闭
+          # 管道，git 若尚未写完会收到 SIGPIPE（141），整条管道判失败，rust 就静默进不了矩阵。
+          # 用 $(...) 全量捕获再判空，同时把计数打进日志留证（2026-12-22 修：此前近 60 次运行均无 rust 作业）。
+          rs_count=$(git ls-files -- '*.rs' | wc -l | tr -d '[:space:]')
+          echo "rust source files: $rs_count"
+          matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"}]}'
+          if [ "$rs_count" -gt 0 ]; then
+            matrix='{"include":[{"language":"actions"},{"language":"javascript-typescript"},{"language":"rust"}]}'
+          fi
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
+
+  analyze:
+    name: Analyze (${{ matrix.language }})
+    needs: detect
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    permissions:
+      contents: read
+      actions: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.detect.outputs.matrix) }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c  # v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+          config-file: ./.github/codeql/codeql-config.yml
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c  # v4.39.7
+        with:
+          category: "/language:${{ matrix.language }}"

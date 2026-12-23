@@ -1,0 +1,25 @@
+{
+  "slug": "kant-religion",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T17:41:03Z",
+  "version_pin": {
+    "pubinfo_date": "Oct 13, 2025",
+    "archive_edition": "Winter 2025",
+    "sha256": "e7d6a7471697368641b9a0c8e0c3fb815e5977cb803c7a31f80f23843e080db7"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/k/kant-religion.md"
+  ],
+  "scope_files": [
+    "en/k/kant-religion.md"
+  ]
+}

@@ -1,0 +1,11 @@
+slug	key	type	freq	grade	translation	basis	exit
+common-knowledge	knowledge hierarchy	phrase	12	A_direct	知识层级	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	endogenous correlated equilibrium	phrase	18	A_direct	内生相关均衡	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	aumann correlated equilibrium	phrase	16	A_direct	奥曼相关均衡	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	coordination equilibrium	phrase	9	A_direct	协调均衡	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	possibility set	phrase	9	A_direct	可能性集合	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	strategy combination	phrase	9	A_direct	策略组合	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	information partition	phrase	8	A_direct	信息划分	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered
+common-knowledge	extensive form	phrase	7	A_direct	扩展式	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge；Tavily 见“扩展式表述”	registered
+common-knowledge	strategic form	phrase	8	A_direct	战略式	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge；Tavily 见“战略式表述”	registered
+common-knowledge	public event	phrase	8	A_direct	公共事件	学界通行（博弈论／社会科学哲学）；Tavily 核证 2026-12-09；首见 common-knowledge	registered

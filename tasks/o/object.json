@@ -1,0 +1,25 @@
+{
+  "slug": "object",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-07T00:01:55Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 3, 2023",
+    "archive_edition": "Spring 2026",
+    "sha256": "8000607b8cf52a0c1423c7fc11c5121f88f3410b6d3868443213ee4247745acc"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:41Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/o/object.md"
+  ],
+  "scope_files": [
+    "en/o/object.md"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "joane-petrizi",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:34:08Z",
+  "version_pin": {
+    "pubinfo_date": "Dec 27, 2025",
+    "archive_edition": "Spring 2026",
+    "sha256": "9f9d4e178e11f4d1daf17ac8afabb427f51f6566aa632f773c0c2e5525d7ce96"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/j/joane-petrizi.md"
+  ],
+  "scope_files": [
+    "en/j/joane-petrizi.md"
+  ]
+}

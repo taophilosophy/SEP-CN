@@ -1,0 +1,16 @@
+{
+  "slug": "phylogenetic-inference",
+  "changed": true,
+  "changed_kind": "supplement",
+  "main_unchanged": true,
+  "compared_at": "2026-12-09T03:08:37Z",
+  "supplement_changes": [
+    {
+      "path": "html/phylogenetic-inference/figdesc.html",
+      "kind": "supplement",
+      "status": "changed",
+      "old_sha256": "e0d8108b3ece65df5058b54961764350b67acc9339155b31400b5a37c79d0506",
+      "new_sha256": "460119a433821920cc7fd934fa9a573a0b2bc04b4609c6b9090865c5fffbd8d0"
+    }
+  ]
+}

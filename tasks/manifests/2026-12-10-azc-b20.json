@@ -1,0 +1,135 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b20",
+  "scope": {
+    "slugs": [
+      "computational-mind"
+    ],
+    "note": "I-c B20 批：心灵计算理论余项 10 条；含 1 处与 specs/058 大写键并键"
+  },
+  "merges": [
+    {
+      "from": "Intentional realism",
+      "to": "intentional realism",
+      "date": "2026-12-10",
+      "reason": "073 I-c B20：与 specs/058 语料回收大写键重复，并键存续；旧凭证移入存续行 source_ref"
+    }
+  ],
+  "terms": [
+    {
+      "key": "computational description",
+      "target": "计算描述",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "按计算过程与算法刻画认知的描述"
+    },
+    {
+      "key": "formal syntactic description",
+      "target": "形式句法描述",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "以形式化句法规则刻画心理过程的描述"
+    },
+    {
+      "key": "syntactic description",
+      "target": "句法描述",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "仅按符号的句法形式刻画心理过程的描述"
+    },
+    {
+      "key": "memory locations",
+      "target": "记忆位置",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "图灵机纸带上存储符号的单元"
+    },
+    {
+      "key": "causal topology",
+      "target": "因果拓扑",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "计算模型所刻画的抽象因果结构"
+    },
+    {
+      "key": "content-involving computationalism",
+      "target": "内容涉入计算主义",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "认为计算过程可涉及语义内容的计算主义立场"
+    },
+    {
+      "key": "perceptual psychology",
+      "target": "知觉心理学",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "研究知觉过程的心理学分支"
+    },
+    {
+      "key": "structuralist computationalism",
+      "target": "结构主义计算主义",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "认为计算在于抽象因果结构的实现、与物理实现无关的立场"
+    },
+    {
+      "key": "representational theory of mind",
+      "target": "心灵表征理论",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind；候选见缩写 cctm rtm",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "以心理表征解释命题态度的理论"
+    },
+    {
+      "key": "intentional realism",
+      "target": "意向实在论",
+      "source_ref": "学界通行（计算与信息哲学／认知科学）；Tavily 核证 2026-12-10；首见 computational-mind；承 specs/058 语料回收大写键 Intentional realism 的凭证（学界通行译名，审定库无对口命中，2026-11-23）",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "computational-mind",
+      "subject_field": "科学、逻辑与数学.计算与信息哲学",
+      "definition": "认为意向状态真实存在且具有因果作用的立场"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9433）",
+    "render_check": "up_to_date（entries=9433）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0（并键后无重复行）",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b20.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

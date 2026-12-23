@@ -1,0 +1,25 @@
+{
+  "slug": "natphil-ren",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-10T03:21:56Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 18, 2023",
+    "archive_edition": "Fall 2023",
+    "sha256": "bf59fafc732d90f923958546caaa290675ffecac709f1781ed63b868a2912b79"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/n/natphil-ren.md"
+  ],
+  "scope_files": [
+    "en/n/natphil-ren.md"
+  ]
+}

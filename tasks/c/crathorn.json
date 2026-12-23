@@ -1,0 +1,25 @@
+{
+  "slug": "crathorn",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:45Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 24, 2022",
+    "archive_edition": "Spring 2022",
+    "sha256": "b49d1264c12e9fd275edf3cdba1e0c42d84bbd1019f0e3ecacb0ed4166019e91"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/c/crathorn.md"
+  ],
+  "scope_files": [
+    "en/c/crathorn.md"
+  ]
+}

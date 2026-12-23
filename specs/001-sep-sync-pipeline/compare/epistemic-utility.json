@@ -1,0 +1,25 @@
+{
+  "slug": "epistemic-utility",
+  "changed": true,
+  "changed_kind": "supplement",
+  "compared_at": "2026-12-08T21:58:16Z",
+  "new_snapshot": "script/tmp/compare-epistemic-utility.html",
+  "sections_changed": 0,
+  "changes": [],
+  "supplement_changes": [
+    {
+      "path": "html/epistemic-utility/char-ep-ut-cred.html",
+      "kind": "supplement",
+      "status": "changed",
+      "old_sha256": "a775e652d0bb901607b55f4985f43350d83987bb53ebaaa6c17fb1f86693566c",
+      "new_sha256": "d85af84e7219182ad84e5ae6aa9a97fbaacbe2de75080ff96c70f37be4338673"
+    },
+    {
+      "path": "html/epistemic-utility/maths-inacc.html",
+      "kind": "supplement",
+      "status": "changed",
+      "old_sha256": "06754b949e98ccea6c6f5f57889f34b70f68f498c5b1f70fd6f122de809dab0a",
+      "new_sha256": "fc8a652f40a0dfd675b1e7a28acdb634791defe343f571800651c3ba9000bd4f"
+    }
+  ]
+}

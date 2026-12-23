@@ -1,0 +1,22 @@
+{
+ "name": "en_lint_md060",
+ "command": [
+  "sep",
+  "check",
+  "en-lint",
+  "tools/golden/fixtures/en-lint/md060.md"
+ ],
+ "sep_command": [
+  "check",
+  "en-lint",
+  "tools/golden/fixtures/en-lint/md060.md"
+ ],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 1,
+ "timeout": 120,
+ "fixture": "tools/golden/fixtures/en-lint/md060.md",
+ "recorded_at": "2026-12-12",
+ "artifacts": [],
+ "float_tolerance": 0
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "davidson",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:33Z",
+  "version_pin": {
+    "pubinfo_date": "Apr 28, 2023",
+    "archive_edition": "Fall 2024",
+    "sha256": "2e7c591cc73d6fa38364cfdbf86079e94423bf5ca4db79c4de70d88698d62bf0"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/davidson.md"
+  ],
+  "scope_files": [
+    "en/d/davidson.md"
+  ]
+}

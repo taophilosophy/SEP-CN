@@ -1,0 +1,25 @@
+{
+  "slug": "ingarden",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:44Z",
+  "version_pin": {
+    "pubinfo_date": "Jun 11, 2026",
+    "archive_edition": "Summer 2026",
+    "sha256": "3a889c3e07b7064647e2330ebb3a2106e6a8111a36bd0107870f3319cd23c850"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/i/ingarden.md"
+  ],
+  "scope_files": [
+    "en/i/ingarden.md"
+  ]
+}

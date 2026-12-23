@@ -1,0 +1,28 @@
+{
+ "artifacts": [],
+ "command": [],
+ "commit": "273f25195e4e8f17399e1bd1e9f7568639eec9db",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 1,
+ "float_tolerance": 0,
+ "name": "check_math_zh_en",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-11T15:28:26+08:00",
+ "result_schema": {
+  "required": [
+   "files",
+   "total",
+   "fails",
+   "issues"
+  ],
+  "type": "object"
+ },
+ "sep_command": [
+  "check",
+  "math-zh",
+  "en/a"
+ ],
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

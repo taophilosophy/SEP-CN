@@ -1,0 +1,16 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "name": "qa_sample",
+ "sep_command": [
+  "qa-sample",
+  "zh/a/action.md",
+  "--min-ratio",
+  "0.1",
+  "--min-segments",
+  "20"
+ ]
+}

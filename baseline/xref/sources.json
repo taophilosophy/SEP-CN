@@ -1,0 +1,195 @@
+{
+  "schema": "sep-cn-xref-sources/1",
+  "updated_at": "2026-12-22",
+  "sources": [
+    {
+      "id": "pt-sif-ufpel",
+      "lang": "pt",
+      "name": "Série Investigação Filosófica (SIF) — NEPFil/UFPel",
+      "kind": "book_series",
+      "url": "https://wp.ufpel.edu.br/nepfil/serie-investigacao-filosofica/",
+      "host_institution": "Universidade Federal de Pelotas (UFPel), Departamento de Filosofia / NEPFil; Universidade Federal do Amapá (UNIFAP), Grupo de Pesquisa Investigação Filosófica",
+      "editors": [
+        {
+          "name": "Eros Moreira de Carvalho",
+          "affiliation": "UFRGS",
+          "role": "organizador (vol. 12)"
+        },
+        {
+          "name": "Juliano do Carmo",
+          "affiliation": "UFPel",
+          "role": "editor-chefe"
+        },
+        {
+          "name": "Rodrigo Cid",
+          "affiliation": "UNIFAP",
+          "role": "editor"
+        }
+      ],
+      "translators_scope": "逐篇署名于篇首：Tradução: Nome (单位)；Revisão: Nome (单位)",
+      "sep_permission": {
+        "status": "granted",
+        "evidence_url": "https://zenodo.org/records/15522401",
+        "quote": "A autorização para a tradução dos verbetes da Stanford Encyclopedia of Philosophy neste volume foi obtida pelo Grupo de Pesquisa Investigação Filosófica. (40/42 册；Teologia II/III 未检得)"
+      },
+      "license_note": "CC BY 4.0（Zenodo record 15522401，metadata.license.id=cc-by-4.0）",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/pt-sif-ufpel/credit-and-license.md",
+        "baseline/xref/evidence/pt-sif-ufpel/all-volumes-2026-12-22.md"
+      ],
+      "notes": "全量 42 册（Zenodo gpif2025；2026-12-22 核验）：42 册均 CC BY 4.0；共 230 条 SIF 译文记录（本来源 pt 227 条＝224 admitted＋3 pending；第 38 册中文 3 条另立 zh-sif-ufpel-17203290）。书内 SEP 授权 40/42 册；Teologia II（15616889）与 Teologia III（15616939）未检得授权声明（已逐条 rights_note）。3 条 pending（无院校单位）：Xunzi（Leandro Ferrari）、Ação Afirmativa（Peri Alexander da Silveira）、Discurso de Ódio（Lucas Melchior）。非 SEP 条目：《Encarnação》（第 25 册，David Werther，译自 IEP）未入库。第 30 册 11 个正文/补篇合并为 6 条。"
+    },
+    {
+      "id": "ja-waseda-2024",
+      "lang": "ja",
+      "name": "早稲田法学 翻訳“道徳的責任”（Matthew Talbert, SEP 2022年秋）",
+      "kind": "journal",
+      "url": "https://waseda.repo.nii.ac.jp/records/2000639",
+      "host_institution": "早稲田大学法学会（The Waseda University Law Association）／早稲田大学リポジトリ",
+      "editors": [
+        {
+          "name": "十河隼人",
+          "affiliation": "広島修道大学法学部 准教授",
+          "role": "訳者"
+        }
+      ],
+      "translators_scope": "回次タイトル下に“十河隼人 訳”と明記；所属は researchmap で外部照合（論文本体に所属記載なし）",
+      "sep_permission": {
+        "status": "not_stated",
+        "evidence_url": "",
+        "quote": ""
+      },
+      "license_note": "早稲田大学リポジトリ open access（item_access_right=open access）；版权归早稲田大学法学会",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/ja-waseda-2024/credit-and-source.md"
+      ],
+      "notes": "3 回掲載：99(1) pp.85–110 (2023-11-20)、99(4) pp.69–79 (2024-07-15)、100(1) pp.263–279 (2024-12-20)；SEP 许可声明未见，按学术期刊译文收录（Q4 公开裁定）。"
+    },
+    {
+      "id": "zh-thepaper-2024",
+      "lang": "zh-Hans",
+      "name": "澎湃新闻·澎湃号·湃客《斯坦福哲学百科全书词条：洛克论人格同一性》（转自“法哲学与政治哲学论坛”）",
+      "kind": "article",
+      "url": "https://thepaper.cn/newsDetail_forward_28906665",
+      "host_institution": "澎湃新闻·澎湃号·湃客（原载微信公众号“法哲学与政治哲学论坛”）",
+      "editors": [
+        {
+          "name": "周飞童",
+          "affiliation": "中国社会科学院大学哲学院 外国哲学专业博士研究生",
+          "role": "译者"
+        }
+      ],
+      "translators_scope": "正文开头署“译者：周飞童，中国社会科学院大学哲学院外国哲学专业博士研究生”；另有译者说明与术语对照",
+      "sep_permission": {
+        "status": "not_stated",
+        "evidence_url": "",
+        "quote": ""
+      },
+      "license_note": "媒体公开转载；版权归原作者／译者／原发媒体；按用户 Q4 裁定全文公开，权利人异议即撤回",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/zh-thepaper-2024/credit-and-source.md"
+      ],
+      "notes": "中文他译单列 zh-Hans 层；与本项目 zh/ 隔离；页面未标所据 SEP 版次，仅标首版 2019-02-11。"
+    },
+    {
+      "id": "ru-philosophy-ru",
+      "lang": "ru",
+      "name": "Стэнфордская философская энциклопедия: переводы избранных статей (philosophy.ru)",
+      "kind": "project",
+      "url": "https://www.philosophy.ru/",
+      "host_institution": "Moscow Center for Consciousness Studies（MSU 哲学系），联合 SPbSU、HSE、IF RAN；Templeton grant 57610（2015–2018）",
+      "editors": [
+        {
+          "name": "В. В. Волков",
+          "affiliation": "Moscow Center for Consciousness Studies (MSU)",
+          "role": "editor"
+        },
+        {
+          "name": "В. В. Васильев",
+          "affiliation": "MSU / RAS（待逐人核）",
+          "role": "editor"
+        },
+        {
+          "name": "М. О. Кедрова",
+          "affiliation": "MSU（待逐人核）",
+          "role": "editor"
+        }
+      ],
+      "translators_scope": "页面引用区块仅署“под ред. Д.Б. Волкова, В.В. Васильева, М.О. Кедровой”，未见逐篇译者署名；不满足 Q2“单篇译者单位可核”→ pending",
+      "sep_permission": {
+        "status": "granted",
+        "evidence_url": "https://philosophy.ru/en/fk/fk-19/",
+        "quote": "The translations are published with a permission of the Stanford Encyclopedia of Philosophy."
+      },
+      "license_note": "页面声明经 SEP 许可；全文未入库（待逐篇译者署名核实）",
+      "admission": "pending",
+      "reason_code": "no_author",
+      "evidence": [
+        "baseline/xref/evidence/ru-philosophy-ru/credit-and-permission.md"
+      ],
+      "notes": "本轮经 Wayback Machine 读取 index 与 /ru/free_will/：目录约 54 条；条目引用页无译者姓名。按 Q2 裁定不入参照集，留来源账待补证。"
+    },
+    {
+      "id": "zh-sif-ufpel-17203290",
+      "lang": "zh-Hans",
+      "name": "Série Investigação Filosófica 第 38 册《Filosofia Chinesa V》中文译文（Mohism、Mohist Canons、School of Names）",
+      "kind": "book_series_part",
+      "url": "https://zenodo.org/records/17203290",
+      "host_institution": "Universidade Federal de Pelotas (UFPel), Departamento de Filosofia / NEPFil; Universidade Federal do Amapá (UNIFAP), Grupo de Pesquisa Investigação Filosófica",
+      "editors": [
+        {
+          "name": "Pedro Regis Cabral",
+          "affiliation": "Universidade de Macau（博士）",
+          "role": "organizador"
+        },
+        {
+          "name": "Matheus Oliva da Costa",
+          "affiliation": "UNIFESP/USP（博士后）",
+          "role": "organizador"
+        }
+      ],
+      "translators_scope": "中文半逐篇署「作者／翻译／校对」；译者单位见书末中葡双语简介",
+      "sep_permission": {
+        "status": "granted",
+        "evidence_url": "https://zenodo.org/records/17203290",
+        "quote": "We’d like to thank the Editors of the Stanford Encyclopedia of Philosophy, mainly Prof. Dr. Edward Zalta, for granting permission to translate and to publish this entry."
+      },
+      "license_note": "CC BY 4.0（Zenodo record 17203290）",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/zh-sif-ufpel-17203290/credit-and-license.md"
+      ],
+      "notes": "第 38 册葡中双语；中文 3 条（zh-Hans）与本来源对应，葡文 3 条在 pt-sif-ufpel。"
+    },
+    {
+      "id": "weixin-cn",
+      "lang": "zh-Hans",
+      "name": "微信公众号 SEP 词条中译（多号）",
+      "kind": "article",
+      "url": "weixin://公众号/<号名>",
+      "host_institution": "各译者所在高校或研究机构（逐条见 translator.affiliation；来源为多公众号容器，单条逐条按 Q2 判定）",
+      "editors": [],
+      "translators_scope": "逐篇署名；单位见正文或公众号编者按",
+      "sep_permission": {
+        "status": "not_stated",
+        "evidence_url": "",
+        "quote": ""
+      },
+      "license_note": "公开推送；版权归原作者、译者、公众号；按 Q4 裁定全文公开，权利人异议即撤回；已归档条目见 catalog 与 evidence/weixin-cn/p4-2026-12-23.md。",
+      "admission": "admitted",
+      "reason_code": "",
+      "evidence": [
+        "baseline/xref/evidence/weixin-cn/survey-2026-12-23.md",
+        "baseline/xref/evidence/weixin-cn/p4-2026-12-23.md"
+      ],
+      "notes": "2026-12-23 P3 普查（多号、pending）后，P4 以直抓 mp.weixin.qq.com 原文补全 8 条人证齐全条目并升 admitted（全文入 texts/zh-Hans/）；其余逐条记 pending/rejected，正文快照存 evidence/weixin-cn/snapshots/。来源级 admitted 仅表示容器可入库，单条仍按 Q2 逐条判定。"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "exit_code": 1,
+ "stdout_json": {
+  "files": 1,
+  "issues": [
+   {
+    "path": "tools/golden/fixtures/en-lint/md022.md",
+    "line": 1,
+    "rule": "MD022",
+    "detail": "标题下方缺空行"
+   }
+  ],
+  "missing": [],
+  "known_missing": [],
+  "new_missing": [],
+  "anchors_unverified": 0,
+  "anchors_missing": [],
+  "strict": false,
+  "pass": false
+ }
+}

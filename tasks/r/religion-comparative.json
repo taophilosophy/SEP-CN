@@ -1,0 +1,19 @@
+{
+  "slug": "religion-comparative",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-08T18:26:42Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 19, 2025",
+    "archive_edition": "Spring 2025",
+    "sha256": "ca3330b7a5ab6110ff2882a3e0916eaa876ab389227f33477b26368c38279e53"
+  },
+  "zh_docs": [
+    "zh/r/religion-comparative.md"
+  ],
+  "scope_files": [
+    "en/r/religion-comparative.md"
+  ]
+}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ page.extra.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} — SEP-CN</title>
+</head>
+<body>
+  <header>
+    <a href="/">SEP-CN</a>
+    {% if page.extra.pair %}
+    <a href="{{ get_url(path='@/' ~ page.extra.pair) }}">中英对照</a>
+    {% endif %}
+  </header>
+  <main>
+    {{ page.content | safe }}
+  </main>
+  <footer>
+    <code>{{ page.extra.source }}</code>
+  </footer>
+</body>
+</html>

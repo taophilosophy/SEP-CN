@@ -1,0 +1,12 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 1,
+ "name": "check_math",
+ "sep_command": [
+  "check",
+  "math"
+ ]
+}

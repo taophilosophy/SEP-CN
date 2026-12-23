@@ -1,0 +1,25 @@
+{
+  "slug": "bodily-awareness",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:00:49Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 20, 2024",
+    "archive_edition": "Summer 2026",
+    "sha256": "cef80871a70d2a7a349c5d4265235f5a4961776b65a84327852102f0b70978bb"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/b/bodily-awareness.md"
+  ],
+  "scope_files": [
+    "en/b/bodily-awareness.md"
+  ]
+}

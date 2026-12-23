@@ -1,0 +1,19 @@
+{
+  "slug": "anarchism",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:49Z",
+  "version_pin": {
+    "pubinfo_date": "Dec 4, 2025",
+    "archive_edition": "Winter 2025",
+    "sha256": "7223d880be61fef38034aba08eeb6801e1e2938dcacfe20614b45974122b5609"
+  },
+  "zh_docs": [
+    "zh/a/anarchism.md"
+  ],
+  "scope_files": [
+    "en/a/anarchism.md"
+  ]
+}

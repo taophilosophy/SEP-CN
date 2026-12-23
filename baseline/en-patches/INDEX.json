@@ -1,0 +1,52 @@
+{
+  "schema": "sep-cn-en-patches-dir/1",
+  "generated_at": "2026-12-17T02:02:32Z",
+  "note": "生成物，禁手改；正本为同目录 *.patch（ADR-0063 补丁池目录化）。",
+  "count": 4,
+  "patches": [
+    {
+      "id": "P-001",
+      "slug": "incommensurability",
+      "file": "html/incommensurability/index.html",
+      "category": "格式层（空格）",
+      "source": "en-errata.md §九 格式层",
+      "origin": "upstream-typo",
+      "expect": 1,
+      "patch": "baseline/en-patches/P-001.patch",
+      "sha256": "d4152329ab05c673b67741ec0363bef897b2d863524e430edd419cb185aaabb3"
+    },
+    {
+      "id": "P-002",
+      "slug": "lakatos",
+      "file": "html/lakatos/index.html",
+      "category": "格式层（空格）",
+      "source": "en-errata.md §九 格式层",
+      "origin": "upstream-typo",
+      "expect": 1,
+      "patch": "baseline/en-patches/P-002.patch",
+      "sha256": "b59221579719967e857be7dba743b12b4b4c0cd818e5f7954fde81a42167e5d8"
+    },
+    {
+      "id": "P-003",
+      "slug": "yorck",
+      "file": "html/yorck/index.html",
+      "category": "格式层（空格）",
+      "source": "en-errata.md §九 格式层",
+      "origin": "upstream-typo",
+      "expect": 1,
+      "patch": "baseline/en-patches/P-003.patch",
+      "sha256": "570e8a9ff122414240b15594fc536e3f1e6b423ab198b45981af8f83e381a02a"
+    },
+    {
+      "id": "P-005",
+      "slug": "augustine",
+      "file": "html/augustine/index.html",
+      "category": "格式层（结构错位）",
+      "source": "en-errata.md §十二 格式层",
+      "origin": "upstream-typo",
+      "expect": 1,
+      "patch": "baseline/en-patches/P-005.patch",
+      "sha256": "ced6a4bfb9559bef5a1678bb6fa590d94d496f832404e01cb505eca96e5f0a36"
+    }
+  ]
+}

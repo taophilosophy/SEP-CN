@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Aristotle distinguishes	phrase	35	22	2	B_check	term_shape	C_deferred	
+Aristotle’s Nicomachean	phrase	35	27	2	B_check	term_shape	W_work	
+Aristotle’s Topics	phrase	35	24	2	B_check	term_shape	W_work	
+Bas van	phrase	35	30	2	B_check	term_shape	C_deferred	
+Bohr’s Correspondence Principle	phrase	35	3	3	B_check	term_shape	A_direct	玻尔对应原理
+Causal modeling	phrase	35	11	2	B_check	term_shape	R_registered	
+Chinese culture	phrase	35	11	2	B_check	term_shape	C_deferred	
+Christian philosopher	phrase	35	20	2	B_check	term_shape	C_deferred	
+Diogenes Laertius VIII	phrase	35	5	3	B_check	term_shape	W_work	
+German Ideology	phrase	35	8	2	B_check	term_shape	W_work	
+German idealist	phrase	35	17	2	B_check	term_shape	C_deferred	
+God’s actions	phrase	35	21	2	B_check	term_shape	A_direct	上帝的行动
+Hermann von	phrase	35	26	2	B_check	term_shape	C_deferred	
+Hume’s views	phrase	35	12	2	B_check	term_shape	C_deferred	
+Immanuel Kant’s	phrase	35	34	2	B_check	term_shape	C_deferred	
+Jewish tradition	phrase	35	21	2	B_check	term_shape	C_deferred	
+Laertius VIII	phrase	35	5	2	B_check	term_shape	C_deferred	
+Mendelian genetics	phrase	35	17	2	B_check	term_shape	A_direct	孟德尔遗传学
+Monte Carlo	phrase	35	10	2	B_check	term_shape	A_direct	蒙特卡洛
+Now since	phrase	35	33	2	B_check	term_shape	C_deferred	
+Philosophical Association	phrase	35	26	2	B_check	term_shape	C_deferred	
+PoS arguments	phrase	35	3	2	B_check	term_shape	C_deferred	
+Related views	phrase	35	30	2	B_check	term_shape	C_deferred	
+Stoic logic	phrase	35	20	2	B_check	term_shape	A_direct	斯多葛逻辑
+Turing’s thesis	phrase	35	5	2	B_check	term_shape	R_registered	
+centralism	ism	35	6	1	B_check	term_shape	A_direct	中央集权主义
+exclusive cp-laws	phrase	35	1	2	B_check	term_shape	R_registered	
+first-order quantifiers	phrase	35	19	2	B_check	term_shape	A_direct	一阶量词
+intimate relationships	phrase	35	23	2	B_check	term_shape	A_direct	亲密关系
+non-inferential justification	phrase	35	11	2	B_check	term_shape	A_direct	非推论证成
+part-whole relations	phrase	35	19	2	B_check	term_shape	R_registered	
+second-order quantifiers	phrase	35	16	2	B_check	term_shape	A_direct	二阶量词
+American Feminism	phrase	34	10	2	B_check	term_shape	A_direct	美国女性主义
+Aristotle’s Nicomachean Ethics	phrase	34	26	3	B_check	term_shape	W_work	
+Functionalist theories	phrase	34	13	2	B_check	term_shape	C_deferred	
+God’s freedom	phrase	34	19	2	B_check	term_shape	A_direct	上帝的自由
+God’s grace	phrase	34	24	2	B_check	term_shape	A_direct	上帝的恩典
+Han period	phrase	34	7	2	B_check	term_shape	A_direct	汉代
+Radical feminists	phrase	34	17	2	B_check	term_shape	C_deferred	
+Romantic poetry	phrase	34	5	2	B_check	term_shape	A_direct	浪漫主义诗歌
+S-naturalism	ism	34	1	1	B_check	term_shape	A_direct	S-自然主义
+Significant changes	phrase	34	32	2	B_check	term_shape	C_deferred	
+Theorem Woodin	phrase	34	2	2	B_check	term_shape	C_deferred	
+Thesis according	phrase	34	34	2	B_check	term_shape	C_deferred	
+Vienna Circle’s	phrase	34	9	2	B_check	term_shape	C_deferred	
+Weak emergence	phrase	34	6	2	B_check	term_shape	A_direct	弱涌现
+Wilhelm von	phrase	34	22	2	B_check	term_shape	C_deferred	
+causal mechanism	phrase	34	25	2	B_check	term_shape	A_direct	因果机制
+ethical hedonism	phrase	34	5	2	B_check	term_shape	A_direct	伦理享乐主义
+general happiness	phrase	34	14	2	B_check	term_shape	A_direct	普遍幸福
+individual consciousness	phrase	34	22	2	B_check	term_shape	A_direct	个体意识
+moral consciousness	phrase	34	16	2	B_check	term_shape	A_direct	道德意识
+non-evaluative description	phrase	34	3	2	B_check	term_shape	A_direct	非评价性描述
+polymorphisms	ism	34	8	1	B_check	term_shape	R_registered	
+second-order property	phrase	34	14	2	B_check	term_shape	A_direct	二阶属性
+self-evident propositions	phrase	34	8	2	B_check	term_shape	A_direct	自明命题
+self-locating belief	phrase	34	2	2	B_check	term_shape	R_registered	
+sense-datum theory	phrase	34	15	2	B_check	term_shape	A_direct	感觉材料理论
+Aristotelian sense	phrase	33	30	2	B_check	term_shape	C_deferred	
+Aristotelian syllogistic	phrase	33	22	2	B_check	term_shape	A_direct	亚里士多德式三段论
+Aristotle discusses	phrase	33	25	2	B_check	term_shape	C_deferred	
+Aristotle’s writings	phrase	33	25	2	B_check	term_shape	W_work	
+Avicenna’s Metaphysics	phrase	33	10	2	B_check	term_shape	W_work	
+Avicenna’s theory	phrase	33	8	2	B_check	term_shape	C_deferred	
+Bohr’s Correspondence	phrase	33	3	2	B_check	term_shape	C_deferred	
+Buddhist view	phrase	33	16	2	B_check	term_shape	C_deferred	
+Christian belief	phrase	33	22	2	B_check	term_shape	A_direct	基督教信仰
+Draw conclusions	phrase	33	29	2	B_check	term_shape	C_deferred	
+God causes	phrase	33	14	2	B_check	term_shape	C_deferred	
+God necessarily	phrase	33	21	2	B_check	term_shape	C_deferred	
+Hermann von Helmholtz	phrase	33	25	3	B_check	term_shape	I_person	
+Hilbert spaces	phrase	33	15	2	B_check	term_shape	R_registered	
+Hume’s Treatise	phrase	33	26	2	B_check	term_shape	W_work	
+Hume’s problem	phrase	33	14	2	B_check	term_shape	A_direct	休谟问题
+Jewish thinkers	phrase	33	19	2	B_check	term_shape	C_deferred	
+John Rawls’s	phrase	33	29	2	B_check	term_shape	C_deferred	
+Kantian moral	phrase	33	23	2	B_check	term_shape	C_deferred	
+Kant’s distinction	phrase	33	26	2	B_check	term_shape	C_deferred	
+Medieval philosophical	phrase	33	18	2	B_check	term_shape	C_deferred	
+Moral Conventional Distinction	phrase	33	7	3	B_check	term_shape	A_direct	道德／习俗区分
+Pairwise majority	phrase	33	3	2	B_check	term_shape	A_direct	两两多数
+Pareto criterion	phrase	33	3	2	B_check	term_shape	A_direct	帕累托标准
+Player link	phrase	33	1	2	B_check	term_shape	C_deferred	
+Religion within	phrase	33	18	2	B_check	term_shape	W_work	
+Rights Act	phrase	33	10	2	B_check	term_shape	C_deferred	
+Royal Logic	phrase	33	23	2	B_check	term_shape	W_work	
+Similar points	phrase	33	33	2	B_check	term_shape	C_deferred	
+Spinoza’s account	phrase	33	11	2	B_check	term_shape	C_deferred	
+Stoic ethics	phrase	33	14	2	B_check	term_shape	A_direct	斯多葛伦理学
+Western philosophical tradition	phrase	33	26	3	B_check	term_shape	C_deferred	
+agent-based modeling	phrase	33	5	2	B_check	term_shape	R_registered	
+first-order theory	phrase	33	27	2	B_check	term_shape	A_direct	一阶理论
+mereological essentialism	phrase	33	7	2	B_check	term_shape	R_registered	
+mind-body interaction	phrase	33	18	2	B_check	term_shape	A_direct	心身相互作用
+neo-Platonism	ism	33	26	1	B_check	term_shape	R_registered	
+post-structuralism	ism	33	21	1	B_check	term_shape	A_direct	后结构主义
+second-order sentence	phrase	33	5	2	B_check	term_shape	A_direct	二阶语句
+species membership	phrase	33	17	2	B_check	term_shape	R_registered	
+truth-functional connectives	phrase	33	20	2	B_check	term_shape	A_direct	真值函项联结词
+Adam Smith’s	phrase	32	24	2	B_check	term_shape	C_deferred	

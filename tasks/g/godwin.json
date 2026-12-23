@@ -1,0 +1,25 @@
+{
+  "slug": "godwin",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:31:32Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 24, 2025",
+    "archive_edition": "Summer 2025",
+    "sha256": "a4253bc73d1e52cdbaa5038c1510b23da3ff04d7542388cacc7ba01b293ca3de"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/g/godwin.md"
+  ],
+  "scope_files": [
+    "en/g/godwin.md"
+  ]
+}

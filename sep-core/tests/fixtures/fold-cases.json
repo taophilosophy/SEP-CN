@@ -1,0 +1,1565 @@
+{
+ "schema": "sep-cn-fold-cases/1",
+ "cases": [
+  {
+   "input": "Ikhwān al-Ṣafāʾ",
+   "norm_key_quote": "ikhwan al-safa'",
+   "norm_key": "ikhwan al-safaʾ",
+   "fold_nfd": "ikhwan al-safaʾ"
+  },
+  {
+   "input": "Ikhwān al-Ṣafā’",
+   "norm_key_quote": "ikhwan al-safa'",
+   "norm_key": "ikhwan al-safa’",
+   "fold_nfd": "ikhwan al-safa’"
+  },
+  {
+   "input": "Rāzī",
+   "norm_key_quote": "razi",
+   "norm_key": "razi",
+   "fold_nfd": "razi"
+  },
+  {
+   "input": "Rāzī’s",
+   "norm_key_quote": "razi's",
+   "norm_key": "razi’s",
+   "fold_nfd": "razi’s"
+  },
+  {
+   "input": "*Being* and Time",
+   "norm_key_quote": "being and time",
+   "norm_key": "being and time",
+   "fold_nfd": "*being* and time"
+  },
+  {
+   "input": "  a\t\tb\n c ",
+   "norm_key_quote": "a b c",
+   "norm_key": "a b c",
+   "fold_nfd": "a b c"
+  },
+  {
+   "input": "a　b",
+   "norm_key_quote": "a b",
+   "norm_key": "a b",
+   "fold_nfd": "a b"
+  },
+  {
+   "input": "Straße",
+   "norm_key_quote": "strasse",
+   "norm_key": "strasse",
+   "fold_nfd": "strasse"
+  },
+  {
+   "input": "STRASSE",
+   "norm_key_quote": "strasse",
+   "norm_key": "strasse",
+   "fold_nfd": "strasse"
+  },
+  {
+   "input": "İstanbul",
+   "norm_key_quote": "istanbul",
+   "norm_key": "istanbul",
+   "fold_nfd": "istanbul"
+  },
+  {
+   "input": "ﬁne",
+   "norm_key_quote": "fine",
+   "norm_key": "fine",
+   "fold_nfd": "fine"
+  },
+  {
+   "input": "ＡＢＣ",
+   "norm_key_quote": "ａｂｃ",
+   "norm_key": "ａｂｃ",
+   "fold_nfd": "ａｂｃ"
+  },
+  {
+   "input": "ǅungla",
+   "norm_key_quote": "ǆungla",
+   "norm_key": "ǆungla",
+   "fold_nfd": "ǆungla"
+  },
+  {
+   "input": "Σίσυφος",
+   "norm_key_quote": "σισυφοσ",
+   "norm_key": "σισυφοσ",
+   "fold_nfd": "σισυφοσ"
+  },
+  {
+   "input": "σίσυφος",
+   "norm_key_quote": "σισυφοσ",
+   "norm_key": "σισυφοσ",
+   "fold_nfd": "σισυφοσ"
+  },
+  {
+   "input": "阿闍梨",
+   "norm_key_quote": "阿闍梨",
+   "norm_key": "阿闍梨",
+   "fold_nfd": "阿闍梨"
+  },
+  {
+   "input": "阿字観",
+   "norm_key_quote": "阿字観",
+   "norm_key": "阿字観",
+   "fold_nfd": "阿字観"
+  },
+  {
+   "input": "אלוהים",
+   "norm_key_quote": "אלוהים",
+   "norm_key": "אלוהים",
+   "fold_nfd": "אלוהים"
+  },
+  {
+   "input": "Москва",
+   "norm_key_quote": "москва",
+   "norm_key": "москва",
+   "fold_nfd": "москва"
+  },
+  {
+   "input": "سقراط",
+   "norm_key_quote": "سقراط",
+   "norm_key": "سقراط",
+   "fold_nfd": "سقراط"
+  },
+  {
+   "input": "शब्द",
+   "norm_key_quote": "शबद",
+   "norm_key": "शबद",
+   "fold_nfd": "शबद"
+  },
+  {
+   "input": "A.J. Ayer",
+   "norm_key_quote": "a.j. ayer",
+   "norm_key": "a.j. ayer",
+   "fold_nfd": "a.j. ayer"
+  },
+  {
+   "input": "A.J.-Ayer",
+   "norm_key_quote": "a.j.-ayer",
+   "norm_key": "a.j.-ayer",
+   "fold_nfd": "a.j.-ayer"
+  },
+  {
+   "input": "a/b",
+   "norm_key_quote": "a/b",
+   "norm_key": "a/b",
+   "fold_nfd": "a/b"
+  },
+  {
+   "input": "a b",
+   "norm_key_quote": "a b",
+   "norm_key": "a b",
+   "fold_nfd": "a b"
+  },
+  {
+   "input": "a—b",
+   "norm_key_quote": "a—b",
+   "norm_key": "a—b",
+   "fold_nfd": "a—b"
+  },
+  {
+   "input": "a–b",
+   "norm_key_quote": "a–b",
+   "norm_key": "a–b",
+   "fold_nfd": "a–b"
+  },
+  {
+   "input": "a`b",
+   "norm_key_quote": "a'b",
+   "norm_key": "a`b",
+   "fold_nfd": "a`b"
+  },
+  {
+   "input": "aʾb",
+   "norm_key_quote": "a'b",
+   "norm_key": "aʾb",
+   "fold_nfd": "aʾb"
+  },
+  {
+   "input": "aʿb",
+   "norm_key_quote": "a'b",
+   "norm_key": "aʿb",
+   "fold_nfd": "aʿb"
+  },
+  {
+   "input": "aʼb",
+   "norm_key_quote": "a'b",
+   "norm_key": "aʼb",
+   "fold_nfd": "aʼb"
+  },
+  {
+   "input": "a′b",
+   "norm_key_quote": "a'b",
+   "norm_key": "a′b",
+   "fold_nfd": "a′b"
+  },
+  {
+   "input": "AI art",
+   "norm_key_quote": "ai art",
+   "norm_key": "ai art",
+   "fold_nfd": "ai art"
+  },
+  {
+   "input": "Ajari",
+   "norm_key_quote": "ajari",
+   "norm_key": "ajari",
+   "fold_nfd": "ajari"
+  },
+  {
+   "input": "Amaterasu",
+   "norm_key_quote": "amaterasu",
+   "norm_key": "amaterasu",
+   "fold_nfd": "amaterasu"
+  },
+  {
+   "input": "Ame-no-Minakanushi",
+   "norm_key_quote": "ame-no-minakanushi",
+   "norm_key": "ame-no-minakanushi",
+   "fold_nfd": "ame-no-minakanushi"
+  },
+  {
+   "input": "arahaniyo",
+   "norm_key_quote": "arahaniyo",
+   "norm_key": "arahaniyo",
+   "fold_nfd": "arahaniyo"
+  },
+  {
+   "input": "artbot",
+   "norm_key_quote": "artbot",
+   "norm_key": "artbot",
+   "fold_nfd": "artbot"
+  },
+  {
+   "input": "ASCII art",
+   "norm_key_quote": "ascii art",
+   "norm_key": "ascii art",
+   "fold_nfd": "ascii art"
+  },
+  {
+   "input": "Ashihara no nakatsu kuni",
+   "norm_key_quote": "ashihara no nakatsu kuni",
+   "norm_key": "ashihara no nakatsu kuni",
+   "fold_nfd": "ashihara no nakatsu kuni"
+  },
+  {
+   "input": "aspect ratio",
+   "norm_key_quote": "aspect ratio",
+   "norm_key": "aspect ratio",
+   "fold_nfd": "aspect ratio"
+  },
+  {
+   "input": "binary code",
+   "norm_key_quote": "binary code",
+   "norm_key": "binary code",
+   "fold_nfd": "binary code"
+  },
+  {
+   "input": "binary digit",
+   "norm_key_quote": "binary digit",
+   "norm_key": "binary digit",
+   "fold_nfd": "binary digit"
+  },
+  {
+   "input": "bisimilar",
+   "norm_key_quote": "bisimilar",
+   "norm_key": "bisimilar",
+   "fold_nfd": "bisimilar"
+  },
+  {
+   "input": "bit",
+   "norm_key_quote": "bit",
+   "norm_key": "bit",
+   "fold_nfd": "bit"
+  },
+  {
+   "input": "browser art",
+   "norm_key_quote": "browser art",
+   "norm_key": "browser art",
+   "fold_nfd": "browser art"
+  },
+  {
+   "input": "chatbot fiction",
+   "norm_key_quote": "chatbot fiction",
+   "norm_key": "chatbot fiction",
+   "fold_nfd": "chatbot fiction"
+  },
+  {
+   "input": "compliance class",
+   "norm_key_quote": "compliance class",
+   "norm_key": "compliance class",
+   "fold_nfd": "compliance class"
+  },
+  {
+   "input": "composition",
+   "norm_key_quote": "composition",
+   "norm_key": "composition",
+   "fold_nfd": "composition"
+  },
+  {
+   "input": "computational process",
+   "norm_key_quote": "computational process",
+   "norm_key": "computational process",
+   "fold_nfd": "computational process"
+  },
+  {
+   "input": "computer art",
+   "norm_key_quote": "computer art",
+   "norm_key": "computer art",
+   "fold_nfd": "computer art"
+  },
+  {
+   "input": "converse (program)",
+   "norm_key_quote": "converse (program)",
+   "norm_key": "converse (program)",
+   "fold_nfd": "converse (program)"
+  },
+  {
+   "input": "copyability / replicability",
+   "norm_key_quote": "copyability / replicability",
+   "norm_key": "copyability / replicability",
+   "fold_nfd": "copyability / replicability"
+  },
+  {
+   "input": "creative agency",
+   "norm_key_quote": "creative agency",
+   "norm_key": "creative agency",
+   "fold_nfd": "creative agency"
+  },
+  {
+   "input": "creative attribution",
+   "norm_key_quote": "creative attribution",
+   "norm_key": "creative attribution",
+   "fold_nfd": "creative attribution"
+  },
+  {
+   "input": "creative control",
+   "norm_key_quote": "creative control",
+   "norm_key": "creative control",
+   "fold_nfd": "creative control"
+  },
+  {
+   "input": "data-output",
+   "norm_key_quote": "data-output",
+   "norm_key": "data-output",
+   "fold_nfd": "data-output"
+  },
+  {
+   "input": "dataset",
+   "norm_key_quote": "dataset",
+   "norm_key": "dataset",
+   "fold_nfd": "dataset"
+  },
+  {
+   "input": "dense",
+   "norm_key_quote": "dense",
+   "norm_key": "dense",
+   "fold_nfd": "dense"
+  },
+  {
+   "input": "deterministic",
+   "norm_key_quote": "deterministic",
+   "norm_key": "deterministic",
+   "fold_nfd": "deterministic"
+  },
+  {
+   "input": "differentiated",
+   "norm_key_quote": "differentiated",
+   "norm_key": "differentiated",
+   "fold_nfd": "differentiated"
+  },
+  {
+   "input": "digital cinema",
+   "norm_key_quote": "digital cinema",
+   "norm_key": "digital cinema",
+   "fold_nfd": "digital cinema"
+  },
+  {
+   "input": "digital condition",
+   "norm_key_quote": "digital condition",
+   "norm_key": "digital condition",
+   "fold_nfd": "digital condition"
+  },
+  {
+   "input": "digital encoding",
+   "norm_key_quote": "digital encoding",
+   "norm_key": "digital encoding",
+   "fold_nfd": "digital encoding"
+  },
+  {
+   "input": "digital image",
+   "norm_key_quote": "digital image",
+   "norm_key": "digital image",
+   "fold_nfd": "digital image"
+  },
+  {
+   "input": "digital imaging",
+   "norm_key_quote": "digital imaging",
+   "norm_key": "digital imaging",
+   "fold_nfd": "digital imaging"
+  },
+  {
+   "input": "digital media",
+   "norm_key_quote": "digital media",
+   "norm_key": "digital media",
+   "fold_nfd": "digital media"
+  },
+  {
+   "input": "digital painting",
+   "norm_key_quote": "digital painting",
+   "norm_key": "digital painting",
+   "fold_nfd": "digital painting"
+  },
+  {
+   "input": "digital photography",
+   "norm_key_quote": "digital photography",
+   "norm_key": "digital photography",
+   "fold_nfd": "digital photography"
+  },
+  {
+   "input": "digital projection",
+   "norm_key_quote": "digital projection",
+   "norm_key": "digital projection",
+   "fold_nfd": "digital projection"
+  },
+  {
+   "input": "display",
+   "norm_key_quote": "display",
+   "norm_key": "display",
+   "fold_nfd": "display"
+  },
+  {
+   "input": "display instance",
+   "norm_key_quote": "display instance",
+   "norm_key": "display instance",
+   "fold_nfd": "display instance"
+  },
+  {
+   "input": "display state",
+   "norm_key_quote": "display state",
+   "norm_key": "display state",
+   "fold_nfd": "display state"
+  },
+  {
+   "input": "display variability",
+   "norm_key_quote": "display variability",
+   "norm_key": "display variability",
+   "fold_nfd": "display variability"
+  },
+  {
+   "input": "electronic music",
+   "norm_key_quote": "electronic music",
+   "norm_key": "electronic music",
+   "fold_nfd": "electronic music"
+  },
+  {
+   "input": "extension (semantics)",
+   "norm_key_quote": "extension (semantics)",
+   "norm_key": "extension (semantics)",
+   "fold_nfd": "extension (semantics)"
+  },
+  {
+   "input": "finite automaton",
+   "norm_key_quote": "finite automaton",
+   "norm_key": "finite automaton",
+   "fold_nfd": "finite automaton"
+  },
+  {
+   "input": "formula",
+   "norm_key_quote": "formula",
+   "norm_key": "formula",
+   "fold_nfd": "formula"
+  },
+  {
+   "input": "generative algorithm",
+   "norm_key_quote": "generative algorithm",
+   "norm_key": "generative algorithm",
+   "fold_nfd": "generative algorithm"
+  },
+  {
+   "input": "Hoare calculus",
+   "norm_key_quote": "hoare calculus",
+   "norm_key": "hoare calculus",
+   "fold_nfd": "hoare calculus"
+  },
+  {
+   "input": "immersion",
+   "norm_key_quote": "immersion",
+   "norm_key": "immersion",
+   "fold_nfd": "immersion"
+  },
+  {
+   "input": "input-output system",
+   "norm_key_quote": "input-output system",
+   "norm_key": "input-output system",
+   "fold_nfd": "input-output system"
+  },
+  {
+   "input": "installation",
+   "norm_key_quote": "installation",
+   "norm_key": "installation",
+   "fold_nfd": "installation"
+  },
+  {
+   "input": "interactive",
+   "norm_key_quote": "interactive",
+   "norm_key": "interactive",
+   "fold_nfd": "interactive"
+  },
+  {
+   "input": "interactive art",
+   "norm_key_quote": "interactive art",
+   "norm_key": "interactive art",
+   "fold_nfd": "interactive art"
+  },
+  {
+   "input": "interactive work",
+   "norm_key_quote": "interactive work",
+   "norm_key": "interactive work",
+   "fold_nfd": "interactive work"
+  },
+  {
+   "input": "intersection (program)",
+   "norm_key_quote": "intersection (program)",
+   "norm_key": "intersection (program)",
+   "fold_nfd": "intersection (program)"
+  },
+  {
+   "input": "isomorphic transcription",
+   "norm_key_quote": "isomorphic transcription",
+   "norm_key": "isomorphic transcription",
+   "fold_nfd": "isomorphic transcription"
+  },
+  {
+   "input": "iteration",
+   "norm_key_quote": "iteration",
+   "norm_key": "iteration",
+   "fold_nfd": "iteration"
+  },
+  {
+   "input": "Kripke frame",
+   "norm_key_quote": "kripke frame",
+   "norm_key": "kripke frame",
+   "fold_nfd": "kripke frame"
+  },
+  {
+   "input": "locative project",
+   "norm_key_quote": "locative project",
+   "norm_key": "locative project",
+   "fold_nfd": "locative project"
+  },
+  {
+   "input": "medium",
+   "norm_key_quote": "medium",
+   "norm_key": "medium",
+   "fold_nfd": "medium"
+  },
+  {
+   "input": "medium-based appreciation",
+   "norm_key_quote": "medium-based appreciation",
+   "norm_key": "medium-based appreciation",
+   "fold_nfd": "medium-based appreciation"
+  },
+  {
+   "input": "medium-free art",
+   "norm_key_quote": "medium-free art",
+   "norm_key": "medium-free art",
+   "fold_nfd": "medium-free art"
+  },
+  {
+   "input": "mixed reality",
+   "norm_key_quote": "mixed reality",
+   "norm_key": "mixed reality",
+   "fold_nfd": "mixed reality"
+  },
+  {
+   "input": "multiple",
+   "norm_key_quote": "multiple",
+   "norm_key": "multiple",
+   "fold_nfd": "multiple"
+  },
+  {
+   "input": "musical notation",
+   "norm_key_quote": "musical notation",
+   "norm_key": "musical notation",
+   "fold_nfd": "musical notation"
+  },
+  {
+   "input": "navigation system",
+   "norm_key_quote": "navigation system",
+   "norm_key": "navigation system",
+   "fold_nfd": "navigation system"
+  },
+  {
+   "input": "nested media",
+   "norm_key_quote": "nested media",
+   "norm_key": "nested media",
+   "fold_nfd": "nested media"
+  },
+  {
+   "input": "NFT art",
+   "norm_key_quote": "nft art",
+   "norm_key": "nft art",
+   "fold_nfd": "nft art"
+  },
+  {
+   "input": "non-deterministic",
+   "norm_key_quote": "non-deterministic",
+   "norm_key": "non-deterministic",
+   "fold_nfd": "non-deterministic"
+  },
+  {
+   "input": "object-based",
+   "norm_key_quote": "object-based",
+   "norm_key": "object-based",
+   "fold_nfd": "object-based"
+  },
+  {
+   "input": "ontological pluralism",
+   "norm_key_quote": "ontological pluralism",
+   "norm_key": "ontological pluralism",
+   "fold_nfd": "ontological pluralism"
+  },
+  {
+   "input": "playability",
+   "norm_key_quote": "playability",
+   "norm_key": "playability",
+   "fold_nfd": "playability"
+  },
+  {
+   "input": "playable",
+   "norm_key_quote": "playable",
+   "norm_key": "playable",
+   "fold_nfd": "playable"
+  },
+  {
+   "input": "process-based",
+   "norm_key_quote": "process-based",
+   "norm_key": "process-based",
+   "fold_nfd": "process-based"
+  },
+  {
+   "input": "program",
+   "norm_key_quote": "program",
+   "norm_key": "program",
+   "fold_nfd": "program"
+  },
+  {
+   "input": "program construct",
+   "norm_key_quote": "program construct",
+   "norm_key": "program construct",
+   "fold_nfd": "program construct"
+  },
+  {
+   "input": "realism (film)",
+   "norm_key_quote": "realism (film)",
+   "norm_key": "realism (film)",
+   "fold_nfd": "realism (film)"
+  },
+  {
+   "input": "regular expression",
+   "norm_key_quote": "regular expression",
+   "norm_key": "regular expression",
+   "fold_nfd": "regular expression"
+  },
+  {
+   "input": "regular program",
+   "norm_key_quote": "regular program",
+   "norm_key": "regular program",
+   "fold_nfd": "regular program"
+  },
+  {
+   "input": "representational art",
+   "norm_key_quote": "representational art",
+   "norm_key": "representational art",
+   "fold_nfd": "representational art"
+  },
+  {
+   "input": "resolution (image)",
+   "norm_key_quote": "resolution (image)",
+   "norm_key": "resolution (image)",
+   "fold_nfd": "resolution (image)"
+  },
+  {
+   "input": "satisfiable",
+   "norm_key_quote": "satisfiable",
+   "norm_key": "satisfiable",
+   "fold_nfd": "satisfiable"
+  },
+  {
+   "input": "semantic differentiation",
+   "norm_key_quote": "semantic differentiation",
+   "norm_key": "semantic differentiation",
+   "fold_nfd": "semantic differentiation"
+  },
+  {
+   "input": "sequence (program)",
+   "norm_key_quote": "sequence (program)",
+   "norm_key": "sequence (program)",
+   "fold_nfd": "sequence (program)"
+  },
+  {
+   "input": "sequencer",
+   "norm_key_quote": "sequencer",
+   "norm_key": "sequencer",
+   "fold_nfd": "sequencer"
+  },
+  {
+   "input": "singular",
+   "norm_key_quote": "singular",
+   "norm_key": "singular",
+   "fold_nfd": "singular"
+  },
+  {
+   "input": "singularity (art)",
+   "norm_key_quote": "singularity (art)",
+   "norm_key": "singularity (art)",
+   "fold_nfd": "singularity (art)"
+  },
+  {
+   "input": "state (PDL)",
+   "norm_key_quote": "state (pdl)",
+   "norm_key": "state (pdl)",
+   "fold_nfd": "state (pdl)"
+  },
+  {
+   "input": "sub-media",
+   "norm_key_quote": "sub-media",
+   "norm_key": "sub-media",
+   "fold_nfd": "sub-media"
+  },
+  {
+   "input": "subphenomenal",
+   "norm_key_quote": "subphenomenal",
+   "norm_key": "subphenomenal",
+   "fold_nfd": "subphenomenal"
+  },
+  {
+   "input": "syntactic differentiation",
+   "norm_key_quote": "syntactic differentiation",
+   "norm_key": "syntactic differentiation",
+   "fold_nfd": "syntactic differentiation"
+  },
+  {
+   "input": "tabletop role-playing game",
+   "norm_key_quote": "tabletop role-playing game",
+   "norm_key": "tabletop role-playing game",
+   "fold_nfd": "tabletop role-playing game"
+  },
+  {
+   "input": "transition",
+   "norm_key_quote": "transition",
+   "norm_key": "transition",
+   "fold_nfd": "transition"
+  },
+  {
+   "input": "translatability",
+   "norm_key_quote": "translatability",
+   "norm_key": "translatability",
+   "fold_nfd": "translatability"
+  },
+  {
+   "input": "ultrasubjective",
+   "norm_key_quote": "ultrasubjective",
+   "norm_key": "ultrasubjective",
+   "fold_nfd": "ultrasubjective"
+  },
+  {
+   "input": "video game",
+   "norm_key_quote": "video game",
+   "norm_key": "video game",
+   "fold_nfd": "video game"
+  },
+  {
+   "input": "virtual player",
+   "norm_key_quote": "virtual player",
+   "norm_key": "virtual player",
+   "fold_nfd": "virtual player"
+  },
+  {
+   "input": "world (modal logic)",
+   "norm_key_quote": "world (modal logic)",
+   "norm_key": "world (modal logic)",
+   "fold_nfd": "world (modal logic)"
+  },
+  {
+   "input": "A Discourse Concerning the Love of God",
+   "norm_key_quote": "a discourse concerning the love of god",
+   "norm_key": "a discourse concerning the love of god",
+   "fold_nfd": "a discourse concerning the love of god"
+  },
+  {
+   "input": "a fortiori argument",
+   "norm_key_quote": "a fortiori argument",
+   "norm_key": "a fortiori argument",
+   "fold_nfd": "a fortiori argument"
+  },
+  {
+   "input": "A Modern Elementary Logic",
+   "norm_key_quote": "a modern elementary logic",
+   "norm_key": "a modern elementary logic",
+   "fold_nfd": "a modern elementary logic"
+  },
+  {
+   "input": "A Modern Introduction to Logic",
+   "norm_key_quote": "a modern introduction to logic",
+   "norm_key": "a modern introduction to logic",
+   "fold_nfd": "a modern introduction to logic"
+  },
+  {
+   "input": "A New Elucidation of the First Principles of Metaphysical Cognition",
+   "norm_key_quote": "a new elucidation of the first principles of metaphysical cognition",
+   "norm_key": "a new elucidation of the first principles of metaphysical cognition",
+   "fold_nfd": "a new elucidation of the first principles of metaphysical cognition"
+  },
+  {
+   "input": "a posteriori",
+   "norm_key_quote": "a posteriori",
+   "norm_key": "a posteriori",
+   "fold_nfd": "a posteriori"
+  },
+  {
+   "input": "a posteriori necessity",
+   "norm_key_quote": "a posteriori necessity",
+   "norm_key": "a posteriori necessity",
+   "fold_nfd": "a posteriori necessity"
+  },
+  {
+   "input": "a priori",
+   "norm_key_quote": "a priori",
+   "norm_key": "a priori",
+   "fold_nfd": "a priori"
+  },
+  {
+   "input": "a priori knowledge",
+   "norm_key_quote": "a priori knowledge",
+   "norm_key": "a priori knowledge",
+   "fold_nfd": "a priori knowledge"
+  },
+  {
+   "input": "A Very Easy Death",
+   "norm_key_quote": "a very easy death",
+   "norm_key": "a very easy death",
+   "fold_nfd": "a very easy death"
+  },
+  {
+   "input": "A Vindication of the Rights of Woman",
+   "norm_key_quote": "a vindication of the rights of woman",
+   "norm_key": "a vindication of the rights of woman",
+   "fold_nfd": "a vindication of the rights of woman"
+  },
+  {
+   "input": "A Week on the Concord and Merrimack Rivers",
+   "norm_key_quote": "a week on the concord and merrimack rivers",
+   "norm_key": "a week on the concord and merrimack rivers",
+   "fold_nfd": "a week on the concord and merrimack rivers"
+  },
+  {
+   "input": "a-ji / a-ji kan",
+   "norm_key_quote": "a-ji / a-ji kan",
+   "norm_key": "a-ji / a-ji kan",
+   "fold_nfd": "a-ji / a-ji kan"
+  },
+  {
+   "input": "a-samavāyi-kāraṇa",
+   "norm_key_quote": "a-samavayi-karana",
+   "norm_key": "a-samavayi-karana",
+   "fold_nfd": "a-samavayi-karana"
+  },
+  {
+   "input": "Abduction",
+   "norm_key_quote": "abduction",
+   "norm_key": "abduction",
+   "fold_nfd": "abduction"
+  },
+  {
+   "input": "abductive reasoning",
+   "norm_key_quote": "abductive reasoning",
+   "norm_key": "abductive reasoning",
+   "fold_nfd": "abductive reasoning"
+  },
+  {
+   "input": "abhāva",
+   "norm_key_quote": "abhava",
+   "norm_key": "abhava",
+   "fold_nfd": "abhava"
+  },
+  {
+   "input": "abhāva(胜论句义)",
+   "norm_key_quote": "abhava(胜论句义)",
+   "norm_key": "abhava(胜论句义)",
+   "fold_nfd": "abhava(胜论句义)"
+  },
+  {
+   "input": "abhāva-kūṭa",
+   "norm_key_quote": "abhava-kuta",
+   "norm_key": "abhava-kuta",
+   "fold_nfd": "abhava-kuta"
+  },
+  {
+   "input": "Abhidhamma",
+   "norm_key_quote": "abhidhamma",
+   "norm_key": "abhidhamma",
+   "fold_nfd": "abhidhamma"
+  },
+  {
+   "input": "Abhidharma",
+   "norm_key_quote": "abhidharma",
+   "norm_key": "abhidharma",
+   "fold_nfd": "abhidharma"
+  },
+  {
+   "input": "Abhidharmakośa",
+   "norm_key_quote": "abhidharmakosa",
+   "norm_key": "abhidharmakosa",
+   "fold_nfd": "abhidharmakosa"
+  },
+  {
+   "input": "Abhidharmakośabhāṣya",
+   "norm_key_quote": "abhidharmakosabhasya",
+   "norm_key": "abhidharmakosabhasya",
+   "fold_nfd": "abhidharmakosabhasya"
+  },
+  {
+   "input": "Abhidharmamahāvibhāṣā",
+   "norm_key_quote": "abhidharmamahavibhasa",
+   "norm_key": "abhidharmamahavibhasa",
+   "fold_nfd": "abhidharmamahavibhasa"
+  },
+  {
+   "input": "Abhidharmasamuccaya",
+   "norm_key_quote": "abhidharmasamuccaya",
+   "norm_key": "abhidharmasamuccaya",
+   "fold_nfd": "abhidharmasamuccaya"
+  },
+  {
+   "input": "Abhisamayālaṃkāra",
+   "norm_key_quote": "abhisamayalamkara",
+   "norm_key": "abhisamayalamkara",
+   "fold_nfd": "abhisamayalamkara"
+  },
+  {
+   "input": "Abhisamayālaṃkārālokā",
+   "norm_key_quote": "abhisamayalamkaraloka",
+   "norm_key": "abhisamayalamkaraloka",
+   "fold_nfd": "abhisamayalamkaraloka"
+  },
+  {
+   "input": "abhivyāpya",
+   "norm_key_quote": "abhivyapya",
+   "norm_key": "abhivyapya",
+   "fold_nfd": "abhivyapya"
+  },
+  {
+   "input": "abhūtaparikalpa",
+   "norm_key_quote": "abhutaparikalpa",
+   "norm_key": "abhutaparikalpa",
+   "fold_nfd": "abhutaparikalpa"
+  },
+  {
+   "input": "ability hypothesis",
+   "norm_key_quote": "ability hypothesis",
+   "norm_key": "ability hypothesis",
+   "fold_nfd": "ability hypothesis"
+  },
+  {
+   "input": "ableism",
+   "norm_key_quote": "ableism",
+   "norm_key": "ableism",
+   "fold_nfd": "ableism"
+  },
+  {
+   "input": "abnormality",
+   "norm_key_quote": "abnormality",
+   "norm_key": "abnormality",
+   "fold_nfd": "abnormality"
+  },
+  {
+   "input": "abortion",
+   "norm_key_quote": "abortion",
+   "norm_key": "abortion",
+   "fold_nfd": "abortion"
+  },
+  {
+   "input": "absence theory (of evil)",
+   "norm_key_quote": "absence theory (of evil)",
+   "norm_key": "absence theory (of evil)",
+   "fold_nfd": "absence theory (of evil)"
+  },
+  {
+   "input": "absent qualia",
+   "norm_key_quote": "absent qualia",
+   "norm_key": "absent qualia",
+   "fold_nfd": "absent qualia"
+  },
+  {
+   "input": "absenteeism",
+   "norm_key_quote": "absenteeism",
+   "norm_key": "absenteeism",
+   "fold_nfd": "absenteeism"
+  },
+  {
+   "input": "absolute acceleration",
+   "norm_key_quote": "absolute acceleration",
+   "norm_key": "absolute acceleration",
+   "fold_nfd": "absolute acceleration"
+  },
+  {
+   "input": "absolute adjectives",
+   "norm_key_quote": "absolute adjectives",
+   "norm_key": "absolute adjectives",
+   "fold_nfd": "absolute adjectives"
+  },
+  {
+   "input": "absolute conception",
+   "norm_key_quote": "absolute conception",
+   "norm_key": "absolute conception",
+   "fold_nfd": "absolute conception"
+  },
+  {
+   "input": "absolute geometry",
+   "norm_key_quote": "absolute geometry",
+   "norm_key": "absolute geometry",
+   "fold_nfd": "absolute geometry"
+  },
+  {
+   "input": "absolute idealism",
+   "norm_key_quote": "absolute idealism",
+   "norm_key": "absolute idealism",
+   "fold_nfd": "absolute idealism"
+  },
+  {
+   "input": "absolute motion",
+   "norm_key_quote": "absolute motion",
+   "norm_key": "absolute motion",
+   "fold_nfd": "absolute motion"
+  },
+  {
+   "input": "absolute music",
+   "norm_key_quote": "absolute music",
+   "norm_key": "absolute music",
+   "fold_nfd": "absolute music"
+  },
+  {
+   "input": "absolute power (of God)",
+   "norm_key_quote": "absolute power (of god)",
+   "norm_key": "absolute power (of god)",
+   "fold_nfd": "absolute power (of god)"
+  },
+  {
+   "input": "absolute space",
+   "norm_key_quote": "absolute space",
+   "norm_key": "absolute space",
+   "fold_nfd": "absolute space"
+  },
+  {
+   "input": "absolute term",
+   "norm_key_quote": "absolute term",
+   "norm_key": "absolute term",
+   "fold_nfd": "absolute term"
+  },
+  {
+   "input": "absolute time",
+   "norm_key_quote": "absolute time",
+   "norm_key": "absolute time",
+   "fold_nfd": "absolute time"
+  },
+  {
+   "input": "absoluteness",
+   "norm_key_quote": "absoluteness",
+   "norm_key": "absoluteness",
+   "fold_nfd": "absoluteness"
+  },
+  {
+   "input": "absolutism",
+   "norm_key_quote": "absolutism",
+   "norm_key": "absolutism",
+   "fold_nfd": "absolutism"
+  },
+  {
+   "input": "absolutism(space and time)",
+   "norm_key_quote": "absolutism(space and time)",
+   "norm_key": "absolutism(space and time)",
+   "fold_nfd": "absolutism(space and time)"
+  },
+  {
+   "input": "abstract artifact",
+   "norm_key_quote": "abstract artifact",
+   "norm_key": "abstract artifact",
+   "fold_nfd": "abstract artifact"
+  },
+  {
+   "input": "abstract discourse",
+   "norm_key_quote": "abstract discourse",
+   "norm_key": "abstract discourse",
+   "fold_nfd": "abstract discourse"
+  },
+  {
+   "input": "abstract entities",
+   "norm_key_quote": "abstract entities",
+   "norm_key": "abstract entities",
+   "fold_nfd": "abstract entities"
+  },
+  {
+   "input": "abstract individualism",
+   "norm_key_quote": "abstract individualism",
+   "norm_key": "abstract individualism",
+   "fold_nfd": "abstract individualism"
+  },
+  {
+   "input": "abstract objects",
+   "norm_key_quote": "abstract objects",
+   "norm_key": "abstract objects",
+   "fold_nfd": "abstract objects"
+  },
+  {
+   "input": "Abstract Right",
+   "norm_key_quote": "abstract right",
+   "norm_key": "abstract right",
+   "fold_nfd": "abstract right"
+  },
+  {
+   "input": "abstract structures",
+   "norm_key_quote": "abstract structures",
+   "norm_key": "abstract structures",
+   "fold_nfd": "abstract structures"
+  },
+  {
+   "input": "abstract term",
+   "norm_key_quote": "abstract term",
+   "norm_key": "abstract term",
+   "fold_nfd": "abstract term"
+  },
+  {
+   "input": "abstract utopia",
+   "norm_key_quote": "abstract utopia",
+   "norm_key": "abstract utopia",
+   "fold_nfd": "abstract utopia"
+  },
+  {
+   "input": "abstraction principles",
+   "norm_key_quote": "abstraction principles",
+   "norm_key": "abstraction principles",
+   "fold_nfd": "abstraction principles"
+  },
+  {
+   "input": "abstraction theory",
+   "norm_key_quote": "abstraction theory",
+   "norm_key": "abstraction theory",
+   "fold_nfd": "abstraction theory"
+  },
+  {
+   "input": "abstractionism",
+   "norm_key_quote": "abstractionism",
+   "norm_key": "abstractionism",
+   "fold_nfd": "abstractionism"
+  },
+  {
+   "input": "abstractive cognition",
+   "norm_key_quote": "abstractive cognition",
+   "norm_key": "abstractive cognition",
+   "fold_nfd": "abstractive cognition"
+  },
+  {
+   "input": "abstractum / abstracta",
+   "norm_key_quote": "abstractum / abstracta",
+   "norm_key": "abstractum / abstracta",
+   "fold_nfd": "abstractum / abstracta"
+  },
+  {
+   "input": "absurd conclusion",
+   "norm_key_quote": "absurd conclusion",
+   "norm_key": "absurd conclusion",
+   "fold_nfd": "absurd conclusion"
+  },
+  {
+   "input": "academic freedom",
+   "norm_key_quote": "academic freedom",
+   "norm_key": "academic freedom",
+   "fold_nfd": "academic freedom"
+  },
+  {
+   "input": "Academic Skepticism",
+   "norm_key_quote": "academic skepticism",
+   "norm_key": "academic skepticism",
+   "fold_nfd": "academic skepticism"
+  },
+  {
+   "input": "Academy(Plato's)",
+   "norm_key_quote": "academy(plato's)",
+   "norm_key": "academy(plato's)",
+   "fold_nfd": "academy(plato's)"
+  },
+  {
+   "input": "Ācārāṅgasūtra",
+   "norm_key_quote": "acarangasutra",
+   "norm_key": "acarangasutra",
+   "fold_nfd": "acarangasutra"
+  },
+  {
+   "input": "accelerated approval",
+   "norm_key_quote": "accelerated approval",
+   "norm_key": "accelerated approval",
+   "fold_nfd": "accelerated approval"
+  },
+  {
+   "input": "accelerative quantity",
+   "norm_key_quote": "accelerative quantity",
+   "norm_key": "accelerative quantity",
+   "fold_nfd": "accelerative quantity"
+  },
+  {
+   "input": "acceptance system",
+   "norm_key_quote": "acceptance system",
+   "norm_key": "acceptance system",
+   "fold_nfd": "acceptance system"
+  },
+  {
+   "input": "access consciousness",
+   "norm_key_quote": "access consciousness",
+   "norm_key": "access consciousness",
+   "fold_nfd": "access consciousness"
+  },
+  {
+   "input": "access internalism",
+   "norm_key_quote": "access internalism",
+   "norm_key": "access internalism",
+   "fold_nfd": "access internalism"
+  },
+  {
+   "input": "accessibility",
+   "norm_key_quote": "accessibility",
+   "norm_key": "accessibility",
+   "fold_nfd": "accessibility"
+  },
+  {
+   "input": "accessibility relation",
+   "norm_key_quote": "accessibility relation",
+   "norm_key": "accessibility relation",
+   "fold_nfd": "accessibility relation"
+  },
+  {
+   "input": "accessible information",
+   "norm_key_quote": "accessible information",
+   "norm_key": "accessible information",
+   "fold_nfd": "accessible information"
+  },
+  {
+   "input": "accessible pointed graph",
+   "norm_key_quote": "accessible pointed graph",
+   "norm_key": "accessible pointed graph",
+   "fold_nfd": "accessible pointed graph"
+  },
+  {
+   "input": "accidental form",
+   "norm_key_quote": "accidental form",
+   "norm_key": "accidental form",
+   "fold_nfd": "accidental form"
+  },
+  {
+   "input": "accidental generalization",
+   "norm_key_quote": "accidental generalization",
+   "norm_key": "accidental generalization",
+   "fold_nfd": "accidental generalization"
+  },
+  {
+   "input": "accidental necessity",
+   "norm_key_quote": "accidental necessity",
+   "norm_key": "accidental necessity",
+   "fold_nfd": "accidental necessity"
+  },
+  {
+   "input": "accidentality",
+   "norm_key_quote": "accidentality",
+   "norm_key": "accidentality",
+   "fold_nfd": "accidentality"
+  },
+  {
+   "input": "accidents",
+   "norm_key_quote": "accidents",
+   "norm_key": "accidents",
+   "fold_nfd": "accidents"
+  },
+  {
+   "input": "accommodation",
+   "norm_key_quote": "accommodation",
+   "norm_key": "accommodation",
+   "fold_nfd": "accommodation"
+  },
+  {
+   "input": "accordion effect",
+   "norm_key_quote": "accordion effect",
+   "norm_key": "accordion effect",
+   "fold_nfd": "accordion effect"
+  },
+  {
+   "input": "Account",
+   "norm_key_quote": "account",
+   "norm_key": "account",
+   "fold_nfd": "account"
+  },
+  {
+   "input": "accountability",
+   "norm_key_quote": "accountability",
+   "norm_key": "accountability",
+   "fold_nfd": "accountability"
+  },
+  {
+   "input": "accounting price",
+   "norm_key_quote": "accounting price",
+   "norm_key": "accounting price",
+   "fold_nfd": "accounting price"
+  },
+  {
+   "input": "accumulation",
+   "norm_key_quote": "accumulation",
+   "norm_key": "accumulation",
+   "fold_nfd": "accumulation"
+  },
+  {
+   "input": "accuracy/adroitness/aptness",
+   "norm_key_quote": "accuracy/adroitness/aptness",
+   "norm_key": "accuracy/adroitness/aptness",
+   "fold_nfd": "accuracy/adroitness/aptness"
+  },
+  {
+   "input": "acedia",
+   "norm_key_quote": "acedia",
+   "norm_key": "acedia",
+   "fold_nfd": "acedia"
+  },
+  {
+   "input": "Ackermann function",
+   "norm_key_quote": "ackermann function",
+   "norm_key": "ackermann function",
+   "fold_nfd": "ackermann function"
+  },
+  {
+   "input": "acknowledgement (Anerkennung)",
+   "norm_key_quote": "acknowledgement (anerkennung)",
+   "norm_key": "acknowledgement (anerkennung)",
+   "fold_nfd": "acknowledgement (anerkennung)"
+  },
+  {
+   "input": "acquaintance",
+   "norm_key_quote": "acquaintance",
+   "norm_key": "acquaintance",
+   "fold_nfd": "acquaintance"
+  },
+  {
+   "input": "acquired intellect",
+   "norm_key_quote": "acquired intellect",
+   "norm_key": "acquired intellect",
+   "fold_nfd": "acquired intellect"
+  },
+  {
+   "input": "acquired psychic nexus",
+   "norm_key_quote": "acquired psychic nexus",
+   "norm_key": "acquired psychic nexus",
+   "fold_nfd": "acquired psychic nexus"
+  },
+  {
+   "input": "act of assertion (Behauptung)",
+   "norm_key_quote": "act of assertion (behauptung)",
+   "norm_key": "act of assertion (behauptung)",
+   "fold_nfd": "act of assertion (behauptung)"
+  },
+  {
+   "input": "act-consequentialism",
+   "norm_key_quote": "act-consequentialism",
+   "norm_key": "act-consequentialism",
+   "fold_nfd": "act-consequentialism"
+  },
+  {
+   "input": "act-utilitarianism / act utilitarianism",
+   "norm_key_quote": "act-utilitarianism / act utilitarianism",
+   "norm_key": "act-utilitarianism / act utilitarianism",
+   "fold_nfd": "act-utilitarianism / act utilitarianism"
+  },
+  {
+   "input": "action",
+   "norm_key_quote": "action",
+   "norm_key": "action",
+   "fold_nfd": "action"
+  },
+  {
+   "input": "action at a distance",
+   "norm_key_quote": "action at a distance",
+   "norm_key": "action at a distance",
+   "fold_nfd": "action at a distance"
+  },
+  {
+   "input": "action individuation",
+   "norm_key_quote": "action individuation",
+   "norm_key": "action individuation",
+   "fold_nfd": "action individuation"
+  },
+  {
+   "input": "action model",
+   "norm_key_quote": "action model",
+   "norm_key": "action model",
+   "fold_nfd": "action model"
+  },
+  {
+   "input": "action proper",
+   "norm_key_quote": "action proper",
+   "norm_key": "action proper",
+   "fold_nfd": "action proper"
+  },
+  {
+   "input": "action quantum",
+   "norm_key_quote": "action quantum",
+   "norm_key": "action quantum",
+   "fold_nfd": "action quantum"
+  },
+  {
+   "input": "action theory",
+   "norm_key_quote": "action theory",
+   "norm_key": "action theory",
+   "fold_nfd": "action theory"
+  },
+  {
+   "input": "action-centred commitment",
+   "norm_key_quote": "action-centred commitment",
+   "norm_key": "action-centred commitment",
+   "fold_nfd": "action-centred commitment"
+  },
+  {
+   "input": "actionability",
+   "norm_key_quote": "actionability",
+   "norm_key": "actionability",
+   "fold_nfd": "actionability"
+  },
+  {
+   "input": "activation function",
+   "norm_key_quote": "activation function",
+   "norm_key": "activation function",
+   "fold_nfd": "activation function"
+  },
+  {
+   "input": "active disposition",
+   "norm_key_quote": "active disposition",
+   "norm_key": "active disposition",
+   "fold_nfd": "active disposition"
+  },
+  {
+   "input": "active intellect",
+   "norm_key_quote": "active intellect",
+   "norm_key": "active intellect",
+   "fold_nfd": "active intellect"
+  },
+  {
+   "input": "active perception",
+   "norm_key_quote": "active perception",
+   "norm_key": "active perception",
+   "fold_nfd": "active perception"
+  },
+  {
+   "input": "active powers",
+   "norm_key_quote": "active powers",
+   "norm_key": "active powers",
+   "fold_nfd": "active powers"
+  },
+  {
+   "input": "active principle",
+   "norm_key_quote": "active principle",
+   "norm_key": "active principle",
+   "fold_nfd": "active principle"
+  },
+  {
+   "input": "active/passive euthanasia",
+   "norm_key_quote": "active/passive euthanasia",
+   "norm_key": "active/passive euthanasia",
+   "fold_nfd": "active/passive euthanasia"
+  },
+  {
+   "input": "activism",
+   "norm_key_quote": "activism",
+   "norm_key": "activism",
+   "fold_nfd": "activism"
+  },
+  {
+   "input": "activity",
+   "norm_key_quote": "activity",
+   "norm_key": "activity",
+   "fold_nfd": "activity"
+  },
+  {
+   "input": "actual causation",
+   "norm_key_quote": "actual causation",
+   "norm_key": "actual causation",
+   "fold_nfd": "actual causation"
+  },
+  {
+   "input": "actual infinite / potential infinite",
+   "norm_key_quote": "actual infinite / potential infinite",
+   "norm_key": "actual infinite / potential infinite",
+   "fold_nfd": "actual infinite / potential infinite"
+  },
+  {
+   "input": "actual infinity",
+   "norm_key_quote": "actual infinity",
+   "norm_key": "actual infinity",
+   "fold_nfd": "actual infinity"
+  },
+  {
+   "input": "actual world",
+   "norm_key_quote": "actual world",
+   "norm_key": "actual world",
+   "fold_nfd": "actual world"
+  },
+  {
+   "input": "Actualism",
+   "norm_key_quote": "actualism",
+   "norm_key": "actualism",
+   "fold_nfd": "actualism"
+  },
+  {
+   "input": "actualism (population ethics)",
+   "norm_key_quote": "actualism (population ethics)",
+   "norm_key": "actualism (population ethics)",
+   "fold_nfd": "actualism (population ethics)"
+  },
+  {
+   "input": "actualist",
+   "norm_key_quote": "actualist",
+   "norm_key": "actualist",
+   "fold_nfd": "actualist"
+  },
+  {
+   "input": "actuality",
+   "norm_key_quote": "actuality",
+   "norm_key": "actuality",
+   "fold_nfd": "actuality"
+  },
+  {
+   "input": "actualization",
+   "norm_key_quote": "actualization",
+   "norm_key": "actualization",
+   "fold_nfd": "actualization"
+  },
+  {
+   "input": "ad hoc",
+   "norm_key_quote": "ad hoc",
+   "norm_key": "ad hoc",
+   "fold_nfd": "ad hoc"
+  },
+  {
+   "input": "ad hominem",
+   "norm_key_quote": "ad hominem",
+   "norm_key": "ad hominem",
+   "fold_nfd": "ad hominem"
+  },
+  {
+   "input": "ad infinitum",
+   "norm_key_quote": "ad infinitum",
+   "norm_key": "ad infinitum",
+   "fold_nfd": "ad infinitum"
+  },
+  {
+   "input": "adaptation",
+   "norm_key_quote": "adaptation",
+   "norm_key": "adaptation",
+   "fold_nfd": "adaptation"
+  }
+ ]
+}

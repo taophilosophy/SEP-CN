@@ -1,0 +1,41 @@
+{
+ "slug": "digital-art",
+ "date": "2026-11-30",
+ "boundary": "internal",
+ "items": {
+  "copyedit": {
+   "status": "pass",
+   "evidence": "45 项修正关闭；无新 queries"
+  },
+  "proofs": {
+   "status": "n/a",
+   "reason": "内部 pilot 无排版校样；以 check_pairs 结构门禁替代"
+  },
+  "index": {
+   "status": "n/a",
+   "reason": "词条无索引"
+  },
+  "figures": {
+   "status": "pass",
+   "evidence": "check_images --gate 0 硬错误；newton 3 图 alt 已补"
+  },
+  "notes": {
+   "status": "pass",
+   "evidence": "check_pairs 脚注键闭合"
+  },
+  "references": {
+   "status": "pass",
+   "evidence": "check_academic --strict 0"
+  },
+  "pubinfo": {
+   "status": "pass",
+   "evidence": "check_pairs pubinfo-form 0"
+  },
+  "attribution": {
+   "status": "pass",
+   "evidence": "H1 作者括号与 SUMMARY 一致"
+  }
+ },
+ "queries": [],
+ "conclusion": "pass"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "hope",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:36:33Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 21, 2022",
+    "archive_edition": "Summer 2022",
+    "sha256": "dd936e8a42333d21e75fd4bc01883654437416ab45befee77ccfc856c0c040d3"
+  },
+  "zh_docs": [
+    "zh/h/hope.md"
+  ],
+  "scope_files": [
+    "en/h/hope.md"
+  ]
+}

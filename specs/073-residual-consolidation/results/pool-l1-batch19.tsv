@@ -1,0 +1,166 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Boltzmann entropy	phrase	49	6	2	B_check	term_shape	A_direct	玻尔兹曼熵
+Emergentism	ism	49	17	1	B_check	term_shape	A_direct	突现论
+English speakers	phrase	49	28	2	B_check	term_shape	C_deferred	
+Fixed points	phrase	49	28	2	B_check	term_shape	A_direct	不动点
+Meyers Diana	phrase	49	2	2	B_check	term_shape	I_person	
+Ockham’s Razor	phrase	49	30	2	B_check	term_shape	A_direct	奥卡姆剃刀
+Pico della	phrase	49	27	2	B_check	term_shape	I_person	
+Theodor Adorno	topic	49	21	2	B_check	term_shape	I_person	
+homomorphisms	ism	49	15	1	B_check	term_shape	A_direct	同态
+Aquinas Summa	phrase	48	30	2	B_check	term_shape	W_work	
+Aristotle thinks	phrase	48	27	2	B_check	term_shape	C_deferred	
+Aristotle’s Rhetoric	phrase	48	24	2	B_check	term_shape	W_work	
+Bayesian statistics	phrase	48	6	2	B_check	term_shape	B_check	
+English translations	phrase	48	40	2	B_check	term_shape	C_deferred	
+Pythagorean tradition	phrase	48	12	2	B_check	term_shape	C_deferred	
+Sanders Peirce	phrase	48	35	2	B_check	term_shape	I_person	
+World Health	phrase	48	16	2	B_check	term_shape	C_deferred	
+first-order arithmetic	phrase	48	13	2	B_check	term_shape	A_direct	一阶算术
+moral blameworthiness	phrase	48	6	2	B_check	term_shape	A_direct	道德可责备性
+moral wrongness	phrase	48	23	2	B_check	term_shape	A_direct	道德错误性
+perceptual awareness	phrase	48	23	2	B_check	term_shape	A_direct	知觉意识
+Aristotle’s work	phrase	47	24	2	B_check	term_shape	C_deferred	
+Christian philosophers	phrase	47	30	2	B_check	term_shape	C_deferred	
+Civic virtue	phrase	47	14	2	B_check	term_shape	A_direct	公民德性
+Donald Trump	phrase	47	18	2	B_check	term_shape	I_person	
+German philosopher	phrase	47	33	2	B_check	term_shape	C_deferred	
+Hard treatment	phrase	47	7	2	B_check	term_shape	C_deferred	
+Kant describes	phrase	47	21	2	B_check	term_shape	C_deferred	
+Locke’s Essay	phrase	47	30	2	B_check	term_shape	W_work	
+Reasonable people	phrase	47	27	2	B_check	term_shape	C_deferred	
+Representation Theory	phrase	47	21	2	B_check	term_shape	B_check	
+Various approaches	phrase	47	43	2	B_check	term_shape	C_deferred	
+Written language	phrase	47	25	2	B_check	term_shape	C_deferred	
+al-Din al-Razi	phrase	47	19	2	B_check	term_shape	I_person	
+behavioral ecology	phrase	47	7	2	B_check	term_shape	B_check	
+left-hand side	phrase	47	28	2	B_check	term_shape	C_deferred	
+split-brain subjects	phrase	47	1	2	B_check	term_shape	B_check	
+Aristotle’s Politics	phrase	46	22	2	B_check	term_shape	W_work	
+Confucian tradition	phrase	46	25	2	B_check	term_shape	C_deferred	
+Del Medigo’s	phrase	46	1	2	B_check	term_shape	I_person	
+Fregean senses	phrase	46	23	2	B_check	term_shape	A_direct	弗雷格涵义
+Hume’s theory	phrase	46	18	2	B_check	term_shape	C_deferred	
+Inquiry concerning	phrase	46	22	2	B_check	term_shape	W_work	
+Necessary Beings	phrase	46	12	2	B_check	term_shape	B_check	
+Western culture	phrase	46	27	2	B_check	term_shape	C_deferred	
+mind-body dualism	phrase	46	32	2	B_check	term_shape	A_direct	心身二元论
+modern scholarship	phrase	46	32	2	B_check	term_shape	C_deferred	
+Aristotle claims	phrase	45	27	2	B_check	term_shape	C_deferred	
+Buddhist schools	phrase	45	20	2	B_check	term_shape	C_deferred	
+Descartes holds	phrase	45	9	2	B_check	term_shape	C_deferred	
+Evil Genius Doubt	phrase	45	2	3	B_check	term_shape	B_check	
+God’s love	phrase	45	22	2	B_check	term_shape	C_deferred	
+Greek mathematics	phrase	45	17	2	B_check	term_shape	B_check	
+Jewish people	phrase	45	21	2	B_check	term_shape	C_deferred	
+Natural Law Tradition	phrase	45	30	3	B_check	term_shape	B_check	
+Semantic memory	phrase	45	8	2	B_check	term_shape	B_check	
+Similar remarks	phrase	45	32	2	B_check	term_shape	C_deferred	
+Van der Hoek	phrase	45	18	3	B_check	term_shape	I_person	
+Zeno’s paradoxes	phrase	45	20	2	B_check	term_shape	A_direct	芝诺悖论
+truth-value gaps	phrase	45	20	2	B_check	term_shape	A_direct	真值间隙
+Aristotelian natural	phrase	44	32	2	B_check	term_shape	B_check	
+Borda count	phrase	44	3	2	B_check	term_shape	A_direct	博尔达计数
+Four Journeys	phrase	44	3	2	B_check	term_shape	W_work	
+Frege’s system	phrase	44	13	2	B_check	term_shape	C_deferred	
+God’s omnipotence	phrase	44	31	2	B_check	term_shape	C_deferred	
+Greek philosophical	phrase	44	34	2	B_check	term_shape	C_deferred	
+Humean theory	phrase	44	9	2	B_check	term_shape	C_deferred	
+Jewish community	phrase	44	21	2	B_check	term_shape	C_deferred	
+Jewish thought	phrase	44	22	2	B_check	term_shape	C_deferred	
+Kant’s Aesthetics	phrase	44	18	2	B_check	term_shape	C_deferred	
+Kant’s Transcendental Idealism	phrase	44	26	3	B_check	term_shape	A_direct	康德先验观念论
+Limit Assumption	phrase	44	6	2	B_check	term_shape	A_direct	极限假设
+Narrow contents	phrase	44	10	2	B_check	term_shape	A_direct	窄内容
+Rawls’s Theory	phrase	44	27	2	B_check	term_shape	C_deferred	
+Similar claims	phrase	44	41	2	B_check	term_shape	C_deferred	
+Western philosophers	phrase	44	32	2	B_check	term_shape	C_deferred	
+agent-relative reasons	phrase	44	10	2	B_check	term_shape	A_direct	行动者相对理由
+moral rightness	phrase	44	24	2	B_check	term_shape	A_direct	道德正确性
+unified consciousness	phrase	44	8	2	B_check	term_shape	B_check	
+American countries	phrase	43	15	2	B_check	term_shape	C_deferred	
+American philosopher	phrase	43	37	2	B_check	term_shape	C_deferred	
+Announcement Logic	phrase	43	9	2	B_check	term_shape	A_direct	公告逻辑
+Argument begins	phrase	43	39	2	B_check	term_shape	C_deferred	
+Buddhist teachings	phrase	43	15	2	B_check	term_shape	C_deferred	
+Civil government	phrase	43	12	2	B_check	term_shape	C_deferred	
+God’s wisdom	phrase	43	22	2	B_check	term_shape	C_deferred	
+Greek Geometry	phrase	43	11	2	B_check	term_shape	B_check	
+Holmes stories	phrase	43	8	2	B_check	term_shape	B_check	
+Implicit attitudes	phrase	43	4	2	B_check	term_shape	A_direct	内隐态度
+John Stuart Mill’s	phrase	43	38	3	B_check	term_shape	I_person	
+John loves Mary	phrase	43	10	3	B_check	term_shape	C_deferred	
+Khazar king	phrase	43	1	2	B_check	term_shape	C_deferred	
+Non-Euclidean geometries	phrase	43	26	2	B_check	term_shape	A_direct	非欧几何
+Now imagine	phrase	43	37	2	B_check	term_shape	C_deferred	
+Peter van Inwagen	phrase	43	33	3	B_check	term_shape	I_person	
+Philosophers writing	phrase	43	39	2	B_check	term_shape	C_deferred	
+Russellian propositions	phrase	43	13	2	B_check	term_shape	A_direct	罗素式命题
+States period	phrase	43	14	2	B_check	term_shape	C_deferred	
+Stoic view	phrase	43	26	2	B_check	term_shape	C_deferred	
+Stuart Mill’s	phrase	43	38	2	B_check	term_shape	I_person	
+Warring States period	phrase	43	14	3	B_check	term_shape	C_deferred	
+composite-object question	phrase	43	1	2	B_check	term_shape	B_check	
+feminist empiricism	phrase	43	9	2	B_check	term_shape	A_direct	女性主义经验论
+interpersonal relationships	phrase	43	26	2	B_check	term_shape	B_check	
+mind-independent world	phrase	43	23	2	B_check	term_shape	A_direct	心灵独立世界
+Aristotelian theory	phrase	42	36	2	B_check	term_shape	C_deferred	
+Aristotle’s Views	phrase	42	32	2	B_check	term_shape	C_deferred	
+Bertrand Russell’s	phrase	42	39	2	B_check	term_shape	I_person	
+British idealists	phrase	42	20	2	B_check	term_shape	C_deferred	
+Complete Works	phrase	42	25	2	B_check	term_shape	W_work	
+Early Development	phrase	42	36	2	B_check	term_shape	C_deferred	
+Enlightenment thinkers	phrase	42	16	2	B_check	term_shape	C_deferred	
+Frege Russell	phrase	42	36	2	B_check	term_shape	I_person	
+Frege’s Logic	phrase	42	16	2	B_check	term_shape	C_deferred	
+God’s mind	phrase	42	26	2	B_check	term_shape	C_deferred	
+Islamic philosophical	phrase	42	11	2	B_check	term_shape	C_deferred	
+Luck egalitarians	phrase	42	11	2	B_check	term_shape	B_check	
+Philosophers use	phrase	42	38	2	B_check	term_shape	C_deferred	
+Roman law	phrase	42	25	2	B_check	term_shape	B_check	
+Stoic theory	phrase	42	16	2	B_check	term_shape	C_deferred	
+World Wars	phrase	42	24	2	B_check	term_shape	C_deferred	
+Aristotelian physics	phrase	41	31	2	B_check	term_shape	B_check	
+Book chapter	phrase	41	30	2	B_check	term_shape	C_deferred	
+British Journal	phrase	41	12	2	B_check	term_shape	C_deferred	
+Chinese thinkers	phrase	41	17	2	B_check	term_shape	C_deferred	
+Christian doctrines	phrase	41	19	2	B_check	term_shape	C_deferred	
+Condorcet winner	phrase	41	3	2	B_check	term_shape	A_direct	孔多塞赢家
+Developmental processes	phrase	41	19	2	B_check	term_shape	B_check	
+HOT theory	phrase	41	2	2	B_check	term_shape	A_direct	高阶思想理论
+Hill Collins	phrase	41	18	2	B_check	term_shape	I_person	
+Kant’s argument	phrase	41	25	2	B_check	term_shape	C_deferred	
+Latin tradition	phrase	41	24	2	B_check	term_shape	C_deferred	
+Law Theories	phrase	41	14	2	B_check	term_shape	B_check	
+Locke thinks	phrase	41	16	2	B_check	term_shape	C_deferred	
+Modern Concept	phrase	41	29	2	B_check	term_shape	C_deferred	
+Natural Law Theories	phrase	41	13	3	B_check	term_shape	A_direct	自然法理论
+Niels’ system	phrase	41	1	2	B_check	term_shape	C_deferred	
+North Whitehead	phrase	41	29	2	B_check	term_shape	I_person	
+Peano axioms	phrase	41	18	2	B_check	term_shape	A_direct	皮亚诺公理
+Pico della Mirandola	phrase	41	24	3	B_check	term_shape	I_person	
+Readers interested	phrase	41	31	2	B_check	term_shape	C_deferred	
+Skin White	phrase	41	7	2	B_check	term_shape	B_check	
+Wave functions	phrase	41	11	2	B_check	term_shape	A_direct	波函数
+Arabic tradition	phrase	40	19	2	B_check	term_shape	C_deferred	
+Aristotelian doctrine	phrase	40	33	2	B_check	term_shape	C_deferred	
+Aristotle’s texts	phrase	40	29	2	B_check	term_shape	C_deferred	
+Cartesian skepticism	phrase	40	10	2	B_check	term_shape	A_direct	笛卡尔怀疑论
+DNA sequences	phrase	40	14	2	B_check	term_shape	C_deferred	
+Euclidean space	phrase	40	29	2	B_check	term_shape	A_direct	欧几里得空间
+Feminists argue	phrase	40	17	2	B_check	term_shape	C_deferred	
+French philosopher	phrase	40	35	2	B_check	term_shape	C_deferred	
+Greek term	phrase	40	36	2	B_check	term_shape	C_deferred	
+Hellenistic period	phrase	40	23	2	B_check	term_shape	C_deferred	
+Higher-Order Theories	phrase	40	15	2	B_check	term_shape	A_direct	高阶理论
+Kant thinks	phrase	40	23	2	B_check	term_shape	C_deferred	
+Latin American countries	phrase	40	12	3	B_check	term_shape	C_deferred	
+Muslim theologians	phrase	40	9	2	B_check	term_shape	C_deferred	
+Pain experiences	phrase	40	3	2	B_check	term_shape	B_check	
+Skin White Masks	phrase	40	7	3	B_check	term_shape	W_work	
+York City	phrase	40	33	2	B_check	term_shape	C_deferred	
+antagonism	ism	40	31	1	B_check	term_shape	B_check	
+mind-independent reality	phrase	40	28	2	B_check	term_shape	B_check	
+model-theoretic validity	phrase	40	2	2	B_check	term_shape	A_direct	模型论有效性
+moral autonomy	phrase	40	29	2	B_check	term_shape	A_direct	道德自主
+second-order quantification	phrase	40	14	2	B_check	term_shape	A_direct	二阶量化

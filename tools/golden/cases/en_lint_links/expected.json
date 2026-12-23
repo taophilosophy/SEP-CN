@@ -1,0 +1,36 @@
+{
+ "exit_code": 0,
+ "stdout_json": {
+  "files": 1,
+  "issues": [],
+  "missing": [
+   {
+    "source": "tools/golden/fixtures/en-lint/links.md",
+    "target": "a/x",
+    "link": "](../a/x.md)"
+   },
+   {
+    "source": "tools/golden/fixtures/en-lint/links.md",
+    "target": "d/zz-nope",
+    "link": "](../d/zz-nope.md)"
+   }
+  ],
+  "known_missing": [],
+  "new_missing": [
+   {
+    "source": "tools/golden/fixtures/en-lint/links.md",
+    "target": "a/x",
+    "link": "](../a/x.md)"
+   },
+   {
+    "source": "tools/golden/fixtures/en-lint/links.md",
+    "target": "d/zz-nope",
+    "link": "](../d/zz-nope.md)"
+   }
+  ],
+  "anchors_unverified": 0,
+  "anchors_missing": [],
+  "strict": false,
+  "pass": true
+ }
+}

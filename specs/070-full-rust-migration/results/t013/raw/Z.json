@@ -1,0 +1,229 @@
+{
+  "checked_at": "2026-12-01T12:14:10Z",
+  "reports": [
+    {
+      "slug": "zabarella",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T12:14:08Z"
+    },
+    {
+      "slug": "zeno-elea",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are\nare",
+          "ctx": "mean by this, Zeno? ‘If the things that are\nare many, that then they must be both like",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are\nare",
+          "ctx": "there are many things, the things that are\nare unlimited; for there are always others",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "are are",
+          "ctx": "between those. And thus the things that are are\nunlimited” (Zeno fr. 3 DK, i.e., Simp.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "moves moves",
+          "ctx": ", “Zeno abolishes motion, saying, ‘What\nmoves moves neither in the place it is nor in a pla",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [
+        {
+          "cls": "nested_table",
+          "msg": "嵌套 table（核对转换透传）"
+        }
+      ],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T12:14:08Z"
+    },
+    {
+      "slug": "zermelo-set-theory",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-10",
+            "note-11",
+            "note-12",
+            "note-13",
+            "note-14",
+            "note-15",
+            "note-16",
+            "note-17",
+            "note-18",
+            "note-19",
+            "note-2",
+            "note-20",
+            "note-21",
+            "note-22",
+            "note-23",
+            "note-24",
+            "note-25",
+            "note-26",
+            "note-27",
+            "note-28",
+            "note-29",
+            "note-3",
+            "note-30",
+            "note-31",
+            "note-32",
+            "note-33",
+            "note-34",
+            "note-35",
+            "note-36",
+            "note-37",
+            "note-38",
+            "note-4",
+            "note-5",
+            "note-6",
+            "note-7",
+            "note-8",
+            "note-9"
+          ]
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "d also\nthe papers of Poincaré 1905, 1906a,b) makes it clear that one\nhas to be care",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ed in 1917\nand 1921 (see Mirimanoff 1917a,b, 1921), though he doesn't take the\nfina",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T12:14:08Z"
+    },
+    {
+      "slug": "zhu-xi",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "the the",
+          "ctx": "one’s nature (7A.1), and the  Mean  of the the nature\nendowed in humans by heaven (ch.",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T12:14:09Z"
+    },
+    {
+      "slug": "zhuangzi",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Wai Wai",
+          "ctx": "he fish are happy.]   \n\n Lai, Karyn and Wai Wai Chiu (eds), 2019,  Skill and Mastery:\nP",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Wai Wai",
+          "ctx": "zi\nJinzhushi \n《莊子今註今譯》北京：中華書局. \n\n Chiu, Wai Wai. 2015. “Goblet Words and Indeterminacy:",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Wai Wai",
+          "ctx": "61–682 (ch. 28).\n  \n\n Lai, Karyn L. and Wai Wai Chiu, 2014, “ Ming  in the\n Zhuangzi Ne",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 19,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T12:14:09Z"
+    },
+    {
+      "slug": "zombies",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 18,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T12:14:09Z"
+    }
+  ]
+}

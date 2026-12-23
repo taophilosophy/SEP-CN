@@ -1,0 +1,19 @@
+{
+  "slug": "afterlife",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:40Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 27, 2023",
+    "archive_edition": "Spring 2023",
+    "sha256": "496f62806e0cacad9c9e6e1f1b9ecfd336492450eb9e9591bfe973cc811a88d5"
+  },
+  "zh_docs": [
+    "zh/a/afterlife.md"
+  ],
+  "scope_files": [
+    "en/a/afterlife.md"
+  ]
+}

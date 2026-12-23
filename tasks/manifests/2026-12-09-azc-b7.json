@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-09",
+  "kind": "batch-b7",
+  "scope": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "note": "I-c B7 批：概率论基础与算法随机性 10 条"
+  },
+  "terms": [
+    {
+      "key": "principal principle",
+      "target": "主要原则",
+      "source_ref": "学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "联结可信度与客观机会、要求按已知机会调整信念的规范原则（刘易斯）"
+    },
+    {
+      "key": "commonplace thesis",
+      "target": "常识论题",
+      "source_ref": "学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "随机性即机会性、随机序列即由机会产生的序列这一日常论题"
+    },
+    {
+      "key": "place selection",
+      "target": "位置选择",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为复数变体 place selections",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "从序列中按规则挑出子序列的选取方式（冯·米泽斯随机性定义）"
+    },
+    {
+      "key": "single-case chance",
+      "target": "单例机会",
+      "source_ref": "学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；学界未见固定中译，通行直译",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "单个事件或单一试验所具有的客观机会"
+    },
+    {
+      "key": "stable trial principle",
+      "target": "稳定试验原则",
+      "source_ref": "学界通行（概率哲学）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 stable trial",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.一般科学哲学",
+      "definition": "重复同类试验应赋予相同机会的原则"
+    },
+    {
+      "key": "limit frequency",
+      "target": "极限频率",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "序列中某数字出现频率所趋向的极限"
+    },
+    {
+      "key": "property of large numbers",
+      "target": "大数性质",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 large numbers",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "序列中数字出现频率趋于其期望值的性质"
+    },
+    {
+      "key": "effective measure zero",
+      "target": "有效零测度",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "在可计算意义下测度为零的集合类"
+    },
+    {
+      "key": "borel normality",
+      "target": "博莱尔正规性",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 borel normal；Borel 从 TBX 既译“博莱尔”",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "每个等长有限数字串以相等频率出现的性质"
+    },
+    {
+      "key": "prefix-free kolmogorov complexity",
+      "target": "无前缀柯尔莫哥洛夫复杂度",
+      "source_ref": "学界通行（算法随机性／概率论）；Tavily 核证 2026-12-09；首见 chance-randomness；候选为截断形式 prefix-free kolmogorov",
+      "date": "2026-12-09",
+      "owner": "术语员",
+      "first": "chance-randomness",
+      "subject_field": "科学、逻辑与数学.数学哲学",
+      "definition": "以无前缀程序刻画的最短描述长度"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-09）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9306）",
+    "render_check": "up_to_date（entries=9306）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b7.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

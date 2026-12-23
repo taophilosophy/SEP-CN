@@ -1,0 +1,908 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "K",
+ "session": "pc6-t013ijk-20261201",
+ "generated_at": "2026-12-01T13:11:43Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/K.json",
+ "entries": [
+  {
+   "slug": "kant",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "kant-aesthetics",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Feelings1",
+     "ctx": "2020, “A Kantian Account of Emotions\nas Feelings1”,  Mind , 129(514): 429–460.\n  \n\n Cohen",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献标识、编号或专名，非正文 typo",
+     "evidence": "html/kant-aesthetics/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "< https://plato.stanford.edu/archives/win2018/entries/kant-judgment/ >. \n \n Harbin, R",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-aesthetics/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "stimulated\nby Buchdahl, who argues (1969a,b) that the principle of causality in\nthe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/kant-aesthetics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ces of Kant’s theory, including\nStoicism.. \n\n 2.8 Aesthetics and Morality \n\n \nThe",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/kant-aesthetics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Nature” in\nGuyer 2003a: 121–142 (ch. 6)..\n  \n\n Butts, Robert E., 1990, “Teleology",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/kant-aesthetics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-conceptualism",
+   "candidate_count": 12,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2021",
+     "ctx": "< https://plato.stanford.edu/archives/win2021/entries/kant-spacetime/ >. \n \n Jankowia",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Idealismus=International",
+     "ctx": "Internationales Jahrbuch Des\nDeutschen Idealismus=International Yearbook of German Idealism ,\n5: 157–17",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献标识、编号或专名，非正文 typo",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/propositions/ > \n \n McLear, Col",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/kant-transcendental/ > \n \n Pipp",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2013",
+     "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/kant-mathematics/ >. \n \n –––, 2",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2010",
+     "ctx": "< https://plato.stanford.edu/archives/fall2010/entries/perception-contents/ > \n \n –––,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2016",
+     "ctx": "< https://plato.stanford.edu/archives/spr2016/entries/kant-transcendental-idealism >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "§2;\nFisher 2017; Land 2018; Leland 2018a,b;; Callanan 2020). Thus it\nremains conte",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "tion regarding animal minds (Leland 2018a,b). \n\n \nIf it is correct to read Kant as",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ";;",
+     "ctx": ";\nFisher 2017; Land 2018; Leland 2018a,b;; Callanan 2020). Thus it\nremains contest",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "连续分号，标点重复",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ds.),\nBerlin: Walter de Gruyter, 267–278.. \n\n –––, 2009,  Blinde Anschauung , Fran",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/kant-conceptualism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ng (eds.), Berlin: De Gruyter, 1269–1276.. \n\n Landy, David, 2015,  Kant’s Inferent",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/kant-conceptualism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-development",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "day day",
+     "ctx": "Arnsberg estate until about 1753, a two-day day\nride from Königsberg. Finally he worked",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "同词连续重复，判为原文重复",
+     "evidence": "html/kant-development/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-hume-causality",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "kant-hume-morality",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "om necessitation” or “immunity from all...\ndetermination.” Unlike Bramhall, Kant s",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/kant-hume-morality/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-judgment",
+   "candidate_count": 3,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2015",
+     "ctx": "< https://plato.stanford.edu/archives/fall2015/entries/content-nonconceptual/ >. \n \n B",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-judgment/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Frege Frege",
+     "ctx": ". \n\n –––, 1979, “Logic (1897),”, inn G.\nFrege Frege: Posthumous Writings , trans. P. Long e",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "同词连续重复，判为原文重复",
+     "evidence": "html/kant-judgment/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "e,e",
+     "ctx": "of each of the\nbasic dual capacities (see,e.g., A115–119 and\nA139–142/B178–181)—whi",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，格式层缺陷",
+     "evidence": "html/kant-judgment/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-leibniz",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2015",
+     "ctx": "< https://plato.stanford.edu/archives/sum2015/entries/18thGerman-preKant/ >. \n \n Scho",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-leibniz/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "e,i",
+     "ctx": "termed them, monads:\nqualitatively unique,indestructible and indivisible units that",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，格式层缺陷",
+     "evidence": "html/kant-leibniz/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "o,t",
+     "ctx": "or expresses more distinctly\nthan they do,the subordinate monads composing my body.",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，格式层缺陷",
+     "evidence": "html/kant-leibniz/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "pting\nyet in some ways deplorable option.. As befit a celebrated optimist,\nLeibniz",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/kant-leibniz/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-mathematics",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "kant-metaphysics",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "of the senses are given as conditioned....etc.). Problems stem\nfrom the applicatio",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/kant-metaphysics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-mind",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2001",
+     "ctx": "=\n< https://plato.stanford.edu/archives/sum2001/entries/consciousness-unity/ >. \n\n Broo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kant-mind/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Understanding Understanding",
+     "ctx": "–––, 2005.  Kant and the Empiricists:\nUnderstanding Understanding , New York: Oxford University\nPress.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "专名/术语/有意重复，非 typo",
+     "evidence": "html/kant-mind/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.5",
+     "ctx": "tatement applies to it [Shoemaker 1968,\npp.558]. \n\n \n\nA standard argument for (2), t",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 后缺空格，格式层缺陷",
+     "evidence": "html/kant-mind/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ner sense, we “know even ourselves only\n.. as appearance …” (A278). \n\n Inner … sen",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "空格分隔的省略号写法，非多余句点",
+     "evidence": "html/kant-mind/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-moral",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "kant-reason",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "kant-religion",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "periment is to “disprove the hypothesis... [that] there\nare parts of revealed Chri",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/kant-religion/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "began to explore what he saw as a “gap...\nin the critical philosophy” (Kant to Ga",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/kant-religion/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-science",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "a World in\nAccordance with Mere Fantasy...? The Origins of Kant’s Critical\nTheory",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/kant-science/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kant-social-political",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "kant-spacetime",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "kant-transcendental",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "kant-transcendental-idealism",
+   "candidate_count": 4,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Id3",
+     "ctx": "and conceived through\nitself” ( Ethics  Id3) because it conflates two notions:\n(i)",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "文献标识、编号或专名，非正文 typo",
+     "evidence": "html/kant-transcendental-idealism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Phenomenalism \n\n \nPhenomenalism",
+     "ctx": "ome\n merit. [ 9 ]  \n \n 2.2 Varieties of Phenomenalism \n\n \nPhenomenalism can mean many things, and later we will",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/kant-transcendental-idealism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Identity  \n    Identity",
+     "ctx": "ally\nappreciated: \n\n \n\n \n \n    \n    Non-Identity  \n    Identity    \n \n    Epistemic   \n    Metaphysical",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/kant-transcendental-idealism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Identity   \n    Identity",
+     "ctx": "er Identity nor Non-Identity \n \n    Non-Identity   \n    Identity     \n \n    Epistemic   \n    Metaphysica",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/kant-transcendental-idealism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "karl-reinhold",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "f\nconsciousness  determined a priori  [...] can by no means be\ntraced to the  mere",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/karl-reinhold/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "–––, 1999. “Karl Leonhard Reinhold:\n‘... Endeavoring to keep up the pace  mit un",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/karl-reinhold/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kaspi-joseph",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "kepler",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Realism  \n\n \nRealism",
+     "ctx": "his—own particular—empiricism. \n\n  4.1 Realism  \n\n \nRealism is a constant and integral part of Kepl",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/kepler/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "nting the periodic times of two\nplanets and   and   the length of their semi-major axes.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/kepler/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kierkegaard",
+   "candidate_count": 2,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2023",
+     "ctx": "< https://plato.stanford.edu/archives/spr2023/entries/kierkegaard/ >.\n [This was the",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kierkegaard/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Faith \n\n \nFaith",
+     "ctx": "is view of the religious\nlife. \n\n 3.3.1 Faith \n\n \nFaith is a major theme across Kierkegaard’s a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/kierkegaard/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kilvington",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "knowledge-acquaindescrip",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "e Speckled Hen  \n\n \nRecently, Sosa (2003a,b), Poston (2007) and Markie (2009) have",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/knowledge-acquaindescrip/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "knowledge-analysis",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2021",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2021/entries/sriharsa/>. \n\n –––, 2021b,\n“Gaṅ",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/knowledge-analysis/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "= <https://plato.stanford.edu/archives/sum2021/entries/reliabilism/>. \n\n Goldman, Alvi",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/knowledge-analysis/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2023",
+     "ctx": "=\n<https://plato.stanford.edu/archives/spr2023/entries/justep-intext/>. \n\n Phillips, S",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/knowledge-analysis/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2023",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2023/entries/contextualism-epistemology/>.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/knowledge-analysis/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "knowledge-how",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/knowledge-how/ >.\n [This was th",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/knowledge-how/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "y,a",
+     "ctx": "on-based ways of thinking”, Israel, Perry,and Tutiya\n(1993: 534) of “executable ide",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格，格式层缺陷",
+     "evidence": "html/knowledge-how/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "f Φ-ing.  \n\n \nCarter and Pritchard (2015a,b,c) develop an alternative view which\ndo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者—年份后缀（1964a,b），非缺空格",
+     "evidence": "html/knowledge-how/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "knowledge-value",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Understanding Understanding",
+     "ctx": "): 255–269.\n  \n\n Janvid, Mikael, 2014, “Understanding Understanding: An\nEpistemological Investigation”,  Ph",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "专名/术语/有意重复，非 typo",
+     "evidence": "html/knowledge-value/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kochen-specker",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "80s",
+     "ctx": "iscussion of this question in the early 80s — explicitly about\nwhether the Sum Rule",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、世纪或数词复数，规范用法",
+     "evidence": "html/kochen-specker/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kokugaku-school",
+   "candidate_count": 1,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/ >.\n  [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/kokugaku-school/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "korean-buddhism",
+   "candidate_count": 3,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "idxno=335",
+     "ctx": "www.budreview.com/news/articleView.html?idxno=335] \n\n Ch’oe Namsŏn, 1918, “Chosŏn Pulgyo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档/URL 片段，非正文文字",
+     "evidence": "html/korean-buddhism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Karma \n\n \nKarma",
+     "ctx": "spiritual systems. \n\n 1.1 The Theory of Karma \n\n \nKarma, one of the most well-known Buddhist co",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题接正文或数学变量占位，按 C 类误报",
+     "evidence": "html/korean-buddhism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "s), Seoul: Dongguk Taehakkyo Ch’ulp’anbu.. \n\n Pŏpsŏng, 1989, “Minjung Pulgyo ŭi in",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "多余句点（双句号）",
+     "evidence": "html/korean-buddhism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "korean-confucianism",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "korean-philosophy",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "outh Korean philosophy in the 1950s and 60s leaned toward German Idealism and Exist",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、世纪或数词复数，规范用法",
+     "evidence": "html/korean-philosophy/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "eded interpenetration of all phenomena ..., are never separate from the pure enlig",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号的一部分，非多余句点",
+     "evidence": "html/korean-philosophy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kukai",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "820s",
+     "ctx": "he Meaning of the Syllable\nHūṃ ) in the 820s. And towards the end of his life he\ncom",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、世纪或数词复数，规范用法",
+     "evidence": "html/kukai/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "kumaarila",
+   "candidate_count": 0,
+   "hard": [
+    {
+     "cls": "heading_skip",
+     "msg": "标题层级跳档 h2→h4",
+     "disposition": "escalate"
+    }
+   ],
+   "candidates": []
+  },
+  {
+   "slug": "kyoto-school",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  }
+ ],
+ "totals": {
+  "entries": 36,
+  "candidates": 61,
+  "true_defect": 14,
+  "false_positive": 47,
+  "pending": 0,
+  "by_kind": {
+   "comma_no_space": 9,
+   "digit_for_letter": 3,
+   "doubled_word": 11,
+   "pp_no_space": 1,
+   "punct_run": 16,
+   "word_digit_eq": 21
+  }
+ }
+}

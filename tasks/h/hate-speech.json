@@ -1,0 +1,19 @@
+{
+  "slug": "hate-speech",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:36:18Z",
+  "version_pin": {
+    "pubinfo_date": "Jan 25, 2022",
+    "archive_edition": "Summer 2025",
+    "sha256": "68c41a0fca7f399d00ae88c72090b02c1b39401222f28b552c1b538a0a876ab2"
+  },
+  "zh_docs": [
+    "zh/h/hate-speech.md"
+  ],
+  "scope_files": [
+    "en/h/hate-speech.md"
+  ]
+}

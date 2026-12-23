@@ -1,0 +1,20 @@
+{
+  "slug": "biology-individual",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:00:48Z",
+  "version_pin": {
+    "pubinfo_date": "Jan 17, 2024",
+    "archive_edition": "Spring 2024",
+    "sha256": "ca3ba9a1c307c69656914fe521f84ab415def50fc19e082f936faa66e720d1bb"
+  },
+  "zh_docs": [
+    "zh/b/biology-individual.md"
+  ],
+  "scope_files": [
+    "en/b/biology-individual.md",
+    "en/b/biology-individual.figdesc.md"
+  ]
+}

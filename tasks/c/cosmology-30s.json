@@ -1,0 +1,25 @@
+{
+  "slug": "cosmology-30s",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:42Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 7, 2023",
+    "archive_edition": "Fall 2023",
+    "sha256": "f131e2d09a66362fdc909ca8aa48eb9ed3dd785ee4bf2afe5c1ac37007d166af"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/c/cosmology-30s.md"
+  ],
+  "scope_files": [
+    "en/c/cosmology-30s.md"
+  ]
+}

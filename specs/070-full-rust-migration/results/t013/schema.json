@@ -1,0 +1,68 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "sep-cn-t013/1",
+ "title": "T013 源审计候选定性台账",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["schema", "group", "session", "generated_at", "source_audit", "entries", "totals"],
+ "properties": {
+  "schema": {"const": "sep-cn-t013/1"},
+  "group": {"type": "string", "pattern": "^[A-Z]$"},
+  "session": {"type": "string", "minLength": 3},
+  "generated_at": {"type": "string", "minLength": 10},
+  "source_audit": {"type": "string", "minLength": 1},
+  "entries": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["slug", "candidate_count", "hard", "candidates"],
+    "properties": {
+     "slug": {"type": "string", "minLength": 1},
+     "candidate_count": {"type": "integer", "minimum": 0},
+     "hard": {"type": "array"},
+     "candidates": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": ["kind", "token", "ctx", "verdict", "exempt_class", "reason", "evidence"],
+       "properties": {
+        "kind": {"type": "string", "minLength": 1},
+        "token": {"type": "string"},
+        "ctx": {"type": "string"},
+        "verdict": {"enum": ["true_defect", "false_positive", "pending"]},
+        "exempt_class": {"enum": ["A", "B", "C", "D", "E", null]},
+        "reason": {"type": "string", "minLength": 1},
+        "evidence": {"type": "string"}
+       },
+       "allOf": [
+        {
+         "if": {"properties": {"verdict": {"const": "false_positive"}}},
+         "then": {"properties": {"exempt_class": {"enum": ["A", "B", "C", "D", "E"]}}}
+        }
+       ]
+      }
+     }
+    }
+   }
+  },
+  "totals": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": ["entries", "candidates", "true_defect", "false_positive", "pending", "by_kind"],
+   "properties": {
+    "entries": {"type": "integer", "minimum": 1},
+    "candidates": {"type": "integer", "minimum": 0},
+    "true_defect": {"type": "integer", "minimum": 0},
+    "false_positive": {"type": "integer", "minimum": 0},
+    "pending": {"type": "integer", "minimum": 0},
+    "by_kind": {
+     "type": "object",
+     "additionalProperties": {"type": "integer", "minimum": 0}
+    }
+   }
+  }
+ }
+}

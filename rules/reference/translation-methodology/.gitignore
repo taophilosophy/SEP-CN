@@ -1,0 +1,47 @@
+# 临时工作区：一切中间产物不入库
+# 规则正文见 00-guide/04-workspace-and-cleanup.md
+# 只允许跟踪本方法论文档与 output/ 中的最终交付物。
+
+# 临时工作区
+.work/
+.cache/
+.tmp/
+tmp/
+
+# 源文件与派生提取物（默认不入库）
+source/
+extract/
+segments/
+drafts/
+reviews/
+qa/
+
+# 日志与工具输出
+*.log
+*.out
+*.err
+*.trace
+*.prof
+
+# 备份、交换与临时文件
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.part
+*.crdownload
+
+# Python / Node / 编辑器缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.venv/
+.DS_Store
+Thumbs.db

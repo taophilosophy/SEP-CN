@@ -1,0 +1,25 @@
+{
+  "slug": "basing-epistemic",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T04:14:53Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 16, 2026",
+    "archive_edition": "Spring 2026",
+    "sha256": "568a8aadbd574312637b9413e9fc1a7b8c29dbee6f4945f97085f55fd63a7682"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/b/basing-epistemic.md"
+  ],
+  "scope_files": [
+    "en/b/basing-epistemic.md"
+  ]
+}

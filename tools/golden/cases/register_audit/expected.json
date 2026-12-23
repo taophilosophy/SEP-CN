@@ -1,0 +1,228 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "schema": "register-audit/v1",
+  "files": [
+   {
+    "path": "zh/a/action.md",
+    "slug": "action",
+    "sections": 8,
+    "issues": 6,
+    "samples": [
+     {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
+      "detail": "用戴维森的例子：如果我扳动开关，我也打开了灯，并惊动了窃贼。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
+      "detail": "按戴维森的观点，“扳动开关”“打开灯”与“惊动窃贼”都是对同一行动的描述。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
+      "detail": "如果我扳动开关导致了灯亮并使窃贼警觉，那么我也打开了灯并惊动了窃贼。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-e",
+      "line": 33,
+      "label": "口语/网络词：贼",
+      "detail": "惊动窃贼之所以是行动，是因为这些相同的身体运动在另一种描述下属于意向行动（扳动开关）。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-d",
+      "line": 57,
+      "label": "“……者，……也”",
+      "detail": "或者，如果他意识到绳子上有安全扣系在腰间，他也不会改变行为）。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-e",
+      "line": 187,
+      "label": "口语/网络词：贼",
+      "detail": "行动直接卷入因果关系：对戴维森的例子（第 4–5 页）略作改动——窃贼进入我家，可能使我打开灯，而开灯又可能使他受惊。",
+      "verdict": "pending"
+     }
+    ]
+   },
+   {
+    "path": "zh/a/axiom-choice.md",
+    "slug": "axiom-choice",
+    "sections": 5,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/d/digital-art.md",
+    "slug": "digital-art",
+    "sections": 5,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/e/environmental-aesthetics.md",
+    "slug": "environmental-aesthetics",
+    "sections": 4,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/h/habermas.md",
+    "slug": "habermas",
+    "sections": 7,
+    "issues": 2,
+    "samples": [
+     {
+      "rule": "R-d",
+      "line": 345,
+      "label": "“……者，……也”",
+      "detail": "在 *Moral Consciousness and Communicative Action* 中，他把商谈伦理呈现为一种认知主义道德说明，用来驳斥道德怀疑论者，其依据是连怀疑论…",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-d",
+      "line": 451,
+      "label": "“……者，……也”",
+      "detail": "在这个意义上，正如商谈伦理把道德规范的验证交给话语参与者，法与民主的话语理论也必须尽可能把确立权利体系的政治过程留给公民自己。",
+      "verdict": "pending"
+     }
+    ]
+   },
+   {
+    "path": "zh/i/imprecise-probabilities.md",
+    "slug": "imprecise-probabilities",
+    "sections": 4,
+    "issues": 1,
+    "samples": [
+     {
+      "rule": "R-d",
+      "line": 127,
+      "label": "“……者，……也”",
+      "detail": "非精确概率论者则认为，即便在这种意义上理想的行动者，在不处于理想 **证据** 位置时，也可能（甚至 **应当**）无法持有精确概率信念。",
+      "verdict": "pending"
+     }
+    ]
+   },
+   {
+    "path": "zh/j/japanese-aesthetics.md",
+    "slug": "japanese-aesthetics",
+    "sections": 10,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/k/kokugaku-school.md",
+    "slug": "kokugaku-school",
+    "sections": 6,
+    "issues": 2,
+    "samples": [
+     {
+      "rule": "R-e",
+      "line": 177,
+      "label": "口语/网络词：蛮",
+      "detail": "贞雄断言，皇国日本将因自身财富的增长而在世界上无敌，并征服蛮夷诸国。",
+      "verdict": "pending"
+     },
+     {
+      "rule": "R-e",
+      "line": 202,
+      "label": "口语/网络词：蛮",
+      "detail": "在另一些和歌中，她哀叹把生丝卖给外国，抱怨自己宁愿拒绝对外贸易的眼前之利，也不愿把生丝卖给“蛮夷”。",
+      "verdict": "pending"
+     }
+    ]
+   },
+   {
+    "path": "zh/l/logic-dynamic.md",
+    "slug": "logic-dynamic",
+    "sections": 5,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/l/logic-preference.md",
+    "slug": "logic-preference",
+    "sections": 8,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/n/newton-principia.md",
+    "slug": "newton-principia",
+    "sections": 10,
+    "issues": 1,
+    "samples": [
+     {
+      "rule": "R-d",
+      "line": 241,
+      "label": "“……者，……也”",
+      "detail": "对这三者，牛顿都从圆轨道出发，因此它们也涉及对理想化的偏离。",
+      "verdict": "pending"
+     }
+    ]
+   }
+  ],
+  "problems": [],
+  "false_positive_list": {
+   "version": 3,
+   "updated": "2026-12-17",
+   "path": "tools/data/inspection-false-positives.json",
+   "entries": 6,
+   "rules": [
+    {
+     "detector": "logic",
+     "rule": "L-3/4/5/6",
+     "scope": "detail",
+     "date": "2026-12-05",
+     "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）；按 op 字段精确匹配，不扫 en／zh 文本"
+    },
+    {
+     "detector": "register",
+     "rule": "R-d",
+     "scope": "detail",
+     "date": "2026-12-05",
+     "reason": "“是＋以……”为现代汉语常见结构，非文言判据命中（064 G31；t188-review I2）"
+    },
+    {
+     "detector": "measure",
+     "rule": "M-6",
+     "scope": "line",
+     "date": "2026-12-05",
+     "reason": "跨纪元／跨域数值范围连接号混用属正常语境（064 G31；t189-review M-6）"
+    },
+    {
+     "detector": "punct",
+     "rule": "P-13",
+     "scope": "line",
+     "date": "2026-12-05",
+     "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）"
+    },
+    {
+     "detector": "measure",
+     "rule": "M-2",
+     "scope": "line",
+     "date": "2026-12-17",
+     "reason": "古典文献 Stepanus／Bekker 页码引注（如 467c–8d）中的字母附号不是量单位（trial G5；action:369 判例）"
+    },
+    {
+     "detector": "punct",
+     "rule": "P-13",
+     "scope": "line",
+     "date": "2026-12-17",
+     "reason": "ISBN／书号内部连字符属编号分段，非数值范围连接号（trial G6）"
+    }
+   ],
+   "suppressed": 19,
+   "errors": []
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "frantz-fanon",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:41:55Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 14, 2019",
+    "archive_edition": "Spring 2019",
+    "sha256": "e1bf598d1cdd5323ab683e44126a8ef6a6e8af1ae2f0d33e6a0d3e2b5a1b987d"
+  },
+  "zh_docs": [
+    "zh/f/frantz-fanon.md"
+  ],
+  "scope_files": [
+    "en/f/frantz-fanon.md"
+  ]
+}

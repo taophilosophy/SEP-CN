@@ -1,0 +1,25 @@
+{
+  "slug": "ibn-ezra",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:17Z",
+  "version_pin": {
+    "pubinfo_date": "Oct 22, 2018",
+    "archive_edition": "Fall 2021",
+    "sha256": "2b614598587b6654796bd9688f0ee83560f1fbeb65ef8405321cd39445c76269"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/i/ibn-ezra.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-ezra.md"
+  ]
+}

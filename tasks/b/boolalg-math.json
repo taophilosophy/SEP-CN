@@ -1,0 +1,25 @@
+{
+  "slug": "boolalg-math",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:06:52Z",
+  "version_pin": {
+    "pubinfo_date": "Jul 11, 2018",
+    "archive_edition": "Spring 2022",
+    "sha256": "28c221d1ed3aaa2ed849ebbfa95ead2c145a715fb89df5c803ef162ed2b886f3"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/b/boolalg-math.md"
+  ],
+  "scope_files": [
+    "en/b/boolalg-math.md"
+  ]
+}

@@ -1,0 +1,49 @@
+id	source	lang	words	same_form_files	decision	quote_or_reason
+c-aesthetics-18th-german-001	q_layer	german	10	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-bessarion-001	q_layer	latin	9	1	exclude_other	圣经句（约 21:22），非概念单位
+c-bessarion-002	q_layer	latin	9	1	exclude_other	圣经句异读，非概念单位
+c-buber-001	q_layer	german	10	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-burley-001	q_layer	latin	10	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-clauberg-001	q_layer	german	10	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-double-consciousness-001	q_layer	german	8	1	exclude_other	自传引语
+c-facts-001	q_layer	german	6	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-feyerabend-002	q_layer	german	12	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-ficino-001	q_layer	latin	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-francis-marchia.primum-001	q_layer	latin	12	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-francis-marchia.primum-003	q_layer	latin	7	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-francis-marchia.primum-005	q_layer	latin	8	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-frantz-fanon-001	q_layer	french	11	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-gomez-pereira-001	q_layer	latin	11	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-grice-001	q_layer	german	8	1	exclude_other	诗句（歌德）
+c-henry-ghent-003	q_layer	latin	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-henry-ghent-011	q_layer	latin	8	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-hermann-lotze-002	q_layer	german	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-hope-001	q_layer	german	12	1	exclude_other	诗句（尼采）
+c-ikhwan-al-safa-003	q_layer	german	6	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-ikhwan-al-safa-006	q_layer	french	9	1	exclude_other	单件，未达 ≥2 件
+c-kyoto-school-001	q_layer	german	11	1	exclude_other	单件哲学命题，未达 ≥2 件
+c-meinong-002	q_layer	german	7	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-meinong-004	q_layer	german	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-negation-001	q_layer	latin	10	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-negritude-001	q_layer	french	7	1	exclude_other	名言，单件，未达 ≥2 件
+c-personalism-001	q_layer	latin	6	1	defer	1 件正文引用＋1 件书目标题（rationabilis 异拼），不构成 2 件同形
+c-principia-mathematica-001	q_layer	latin	10	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-richard-sophister-001	q_layer	latin	6	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-robert-kilwardby-001	q_layer	latin	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-scottus-eriugena-001	q_layer	latin	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-simplicius-001	q_layer	latin	8	1	exclude_other	谚语，单件，未达 ≥2 件
+c-simplicius-002	q_layer	german	9	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+c-truth-correspondence-001	q_layer	latin	6	1	include	与 adaequatio rei et intellectus 同族，合并入册
+c-wilhelm-humboldt-001	q_layer	german	8	1	exclude_threshold	<2 件同形，且无权威工具书独立条目主张
+-	pool:italic	latin	2	14	exclude_t	quod est
+-	pool:italic	latin	3	3	exclude_t	esse est percipi
+-	pool:italic	latin	2	6	exclude_t	quid est
+-	pool:italic	latin	3	4	exclude_nonprop	Sic et non
+-	pool:italic	latin	3	2	exclude_t	minimum quod non
+-	pool:italic	latin	2	3	exclude_nonprop	ita est
+-	pool:italic	latin	3	2	exclude_t	maximum quod non
+-	pool:italic	latin	3	3	exclude_t	id quod est
+-	pool:italic	latin	2	2	exclude_t	Non ens
+-	pool:italic	unclassified-latin	3	1	defer	credo quia absurdum
+-	pool:italic	latin	3	2	exclude_t	esse ad aliud
+-	pool:italic	latin	4	2	exclude_t	id quod verum est

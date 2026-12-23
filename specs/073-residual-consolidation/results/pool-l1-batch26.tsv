@@ -1,0 +1,101 @@
+key	type	freq	docs	word_count	suggest	reason	final	translation
+Ramified Type Theory	phrase	28	19	3	B_check	term_shape	A_direct	分支类型论
+Regress Arguments	phrase	28	6	2	B_check	term_shape	R_registered	
+Russell’s Logical	phrase	28	17	2	B_check	term_shape	C_deferred	
+Skolem functions	phrase	28	8	2	B_check	term_shape	R_registered	
+Traditional theories	phrase	28	25	2	B_check	term_shape	C_deferred	
+Vander Laan	phrase	28	5	2	B_check	term_shape	I_person	
+Wang Bi’s	phrase	28	5	2	B_check	term_shape	C_deferred	
+democratic citizenship	phrase	28	14	2	B_check	term_shape	R_registered	
+dignity-grounding capacities	phrase	28	1	2	B_check	term_shape	R_registered	
+empathy-altruism	ism	28	2	1	B_check	term_shape	A_direct	共情—利他
+first-order modal	phrase	28	12	2	B_check	term_shape	C_deferred	
+first-order properties	phrase	28	11	2	B_check	term_shape	A_direct	一阶属性
+higher-order theory	phrase	28	9	2	B_check	term_shape	A_direct	高阶理论
+human organism	phrase	28	19	2	B_check	term_shape	A_direct	人类有机体
+individual organism	phrase	28	16	2	B_check	term_shape	A_direct	个体有机体
+lower-level physical	phrase	28	7	2	B_check	term_shape	C_deferred	
+metaphysical idealism	phrase	28	15	2	B_check	term_shape	A_direct	形而上学唯心主义
+moral objectivism	phrase	28	7	2	B_check	term_shape	A_direct	道德客观主义
+mpiwg-berlin mpg	phrase	28	1	2	B_check	term_shape	C_deferred	
+mystical theology	phrase	28	8	2	B_check	term_shape	A_direct	神秘神学
+neither-one-nor-many argument	phrase	28	4	2	B_check	term_shape	A_direct	非一非多论证
+non-factualism	ism	28	5	1	B_check	term_shape	A_direct	非事实主义
+normative realism	phrase	28	4	2	B_check	term_shape	A_direct	规范实在论
+one-place predicate	phrase	28	18	2	B_check	term_shape	A_direct	一元谓词
+snow-covered churchyard	phrase	28	1	2	B_check	term_shape	C_deferred	
+vlp mpiwg-berlin	phrase	28	1	2	B_check	term_shape	C_deferred	
+vlp mpiwg-berlin mpg	phrase	28	1	3	B_check	term_shape	C_deferred	
+Aesthetic Dimension	phrase	27	16	2	B_check	term_shape	W_work	
+Aquinas Summa Theologiae	phrase	27	18	3	B_check	term_shape	W_work	
+Arabic philosophical	phrase	27	15	2	B_check	term_shape	C_deferred	
+Aristotelian works	phrase	27	21	2	B_check	term_shape	W_work	
+British philosopher	phrase	27	24	2	B_check	term_shape	C_deferred	
+British philosophers	phrase	27	18	2	B_check	term_shape	C_deferred	
+Buddhist practice	phrase	27	14	2	B_check	term_shape	C_deferred	
+CAPS model	phrase	27	2	2	B_check	term_shape	A_direct	CAPS 模型
+Civic republicans	phrase	27	5	2	B_check	term_shape	C_deferred	
+Critical questions	phrase	27	17	2	B_check	term_shape	C_deferred	
+Critics claim	phrase	27	21	2	B_check	term_shape	C_deferred	
+Desertism	ism	27	1	1	B_check	term_shape	A_direct	应得主义
+Dewey’s Aesthetics	phrase	27	7	2	B_check	term_shape	C_deferred	
+English Dictionary	phrase	27	17	2	B_check	term_shape	C_deferred	
+German word	phrase	27	25	2	B_check	term_shape	C_deferred	
+Hegelian dialectic	phrase	27	12	2	B_check	term_shape	A_direct	黑格尔辩证法
+Hegel’s account	phrase	27	14	2	B_check	term_shape	C_deferred	
+Hume’s discussion	phrase	27	14	2	B_check	term_shape	C_deferred	
+Husserlian phenomenology	phrase	27	24	2	B_check	term_shape	A_direct	胡塞尔现象学
+Important discussions	phrase	27	25	2	B_check	term_shape	C_deferred	
+Indirect evidence	phrase	27	14	2	B_check	term_shape	C_deferred	
+Jablonka Lamb	phrase	27	7	2	B_check	term_shape	I_person	
+Kant’s discussion	phrase	27	21	2	B_check	term_shape	C_deferred	
+Kant’s ethics	phrase	27	20	2	B_check	term_shape	A_direct	康德伦理学
+Kant’s idea	phrase	27	25	2	B_check	term_shape	C_deferred	
+Kant’s sense	phrase	27	17	2	B_check	term_shape	C_deferred	
+Larry Laudan	phrase	27	12	2	B_check	term_shape	I_person	
+Latina feminist	phrase	27	8	2	B_check	term_shape	C_deferred	
+Let’s turn	phrase	27	22	2	B_check	term_shape	C_deferred	
+Locke holds	phrase	27	9	2	B_check	term_shape	C_deferred	
+Neopythagoreanism	ism	27	3	1	B_check	term_shape	A_direct	新毕达哥拉斯主义
+Newtonian natural	phrase	27	9	2	B_check	term_shape	C_deferred	
+Peripatetic tradition	phrase	27	14	2	B_check	term_shape	C_deferred	
+Philosophers especially	phrase	27	26	2	B_check	term_shape	C_deferred	
+Planck’s constant	phrase	27	14	2	B_check	term_shape	R_registered	
+Sextus VII	phrase	27	2	2	B_check	term_shape	W_work	
+Socrates Plato	phrase	27	20	2	B_check	term_shape	I_person	
+Time Heidegger	phrase	27	10	2	B_check	term_shape	C_deferred	
+Turing machine model	phrase	27	6	3	B_check	term_shape	A_direct	图灵机模型
+We’ll return	phrase	27	23	2	B_check	term_shape	C_deferred	
+anti-foundationalism	ism	27	19	1	B_check	term_shape	A_direct	反基础主义
+assets sign-language-semantics	phrase	27	1	2	B_check	term_shape	C_deferred	
+collective decision-making	phrase	27	15	2	B_check	term_shape	A_direct	集体决策
+complex relationship	phrase	27	24	2	B_check	term_shape	C_deferred	
+first-order sentences	phrase	27	12	2	B_check	term_shape	A_direct	一阶语句
+harms-based approach	phrase	27	1	2	B_check	term_shape	A_direct	基于伤害的进路
+in-depth discussion	phrase	27	19	2	B_check	term_shape	C_deferred	
+mathematical formalism	phrase	27	18	2	B_check	term_shape	A_direct	数学形式主义
+microorganisms	ism	27	10	1	B_check	term_shape	R_registered	
+modern skepticism	phrase	27	5	2	B_check	term_shape	A_direct	现代怀疑论
+no-go theorems	phrase	27	12	2	B_check	term_shape	R_registered	
+non-classical logic	phrase	27	19	2	B_check	term_shape	R_registered	
+non-conceptual perception	phrase	27	1	2	B_check	term_shape	A_direct	非概念知觉
+non-qualitative properties	phrase	27	6	2	B_check	term_shape	A_direct	非定性属性
+person’s well-being	phrase	27	12	2	B_check	term_shape	A_direct	个人福祉
+poststructuralism	ism	27	15	1	B_check	term_shape	A_direct	后结构主义
+psychological altruism	phrase	27	6	2	B_check	term_shape	A_direct	心理利他主义
+scientific naturalism	phrase	27	10	2	B_check	term_shape	A_direct	科学自然主义
+set-theoretic notions	phrase	27	7	2	B_check	term_shape	A_direct	集合论概念
+target non-consequentialist	phrase	27	1	2	B_check	term_shape	C_deferred	
+Albert’s system	phrase	26	1	2	B_check	term_shape	C_deferred	
+Aquinas thinks	phrase	26	7	2	B_check	term_shape	C_deferred	
+Aristotelian ideas	phrase	26	21	2	B_check	term_shape	C_deferred	
+Bayes’ rule	phrase	26	10	2	B_check	term_shape	R_registered	
+Beaney Michael	phrase	26	8	2	B_check	term_shape	I_person	
+Black person	phrase	26	12	2	B_check	term_shape	C_deferred	
+Boole’s algebra	phrase	26	3	2	B_check	term_shape	R_registered	
+Carnap’s view	phrase	26	14	2	B_check	term_shape	C_deferred	
+Carnap’s work	phrase	26	13	2	B_check	term_shape	C_deferred	
+Categoricalism	ism	26	3	1	B_check	term_shape	A_direct	范畴主义
+Causal loops	phrase	26	6	2	B_check	term_shape	A_direct	因果回路
+Christian theological	phrase	26	19	2	B_check	term_shape	C_deferred	
+Condorcet’s jury theorem	phrase	26	9	3	B_check	term_shape	R_registered	

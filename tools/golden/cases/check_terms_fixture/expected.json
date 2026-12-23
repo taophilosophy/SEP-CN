@@ -1,0 +1,46 @@
+{
+ "exit_code": 1,
+ "stderr_text": "",
+ "stdout_json": {
+  "registry_rows": 7,
+  "person_rows": 0,
+  "parse_warnings": [
+   "登记册 缺依据列（告警）：qux（第 7 行）"
+  ],
+  "hard": [
+   "登记册 重复行：foo|甲 第 3 行与第 4 行重复",
+   "登记册 废弃链断裂：bar 仅剩废弃行（第 5 行），无有效新行",
+   "登记册 译法列混入词条 slug：tail（第 9 行）「丁；foo-bar」——slug 属词条列"
+  ],
+  "warnings": [
+   "登记册 缺裁定日期（告警）：café（第 6 行）",
+   "登记册 同键异译分立（告警）：qux 有 2 行不同主形（乙、丙），建议合并为亦作体例",
+   "非英语术语缺原文（提醒）: 登记册 café（行 6）"
+  ],
+  "orig_missing": [
+   {
+    "table": "登记册",
+    "term": "café",
+    "line": 6
+   }
+  ],
+  "dangling": [
+   {
+    "term": "foo",
+    "ref": "foo",
+    "line": 3
+   },
+   {
+    "term": "foo",
+    "ref": "foo",
+    "line": 4
+   },
+   {
+    "term": "café",
+    "ref": "baz",
+    "line": 6
+   }
+  ],
+  "exit": 1
+ }
+}

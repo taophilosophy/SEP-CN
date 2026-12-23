@@ -1,0 +1,28 @@
+{
+ "artifacts": [],
+ "command": [],
+ "commit": "58edf0bb316f60d1f340a59a503240b5852143be",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "check_fidelity",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-11T08:14:08+08:00",
+ "result_schema": {
+  "required": [
+   "checked",
+   "deep_checked",
+   "math_asymmetric",
+   "issues",
+   "issue_total"
+  ],
+  "type": "object"
+ },
+ "sep_command": [
+  "check",
+  "fidelity"
+ ],
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

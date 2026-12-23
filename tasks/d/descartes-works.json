@@ -1,0 +1,29 @@
+{
+  "slug": "descartes-works",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:41Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 1, 2023",
+    "archive_edition": "Spring 2023",
+    "sha256": "935a1c6b5a44a7b076c1dcd0d1458a940beaba4022e6cb0f435724c254ecfdfe"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/descartes-works.md"
+  ],
+  "scope_files": [
+    "en/d/descartes-works.md",
+    "en/d/descartes-works.history.md",
+    "en/d/descartes-works.originalaw.md",
+    "en/d/descartes-works.tenglish.md",
+    "en/d/descartes-works.tlatin.md"
+  ]
+}

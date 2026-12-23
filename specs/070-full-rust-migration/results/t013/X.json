@@ -1,0 +1,78 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "X",
+ "session": "pc6-fork-uvwxyz-20261201",
+ "generated_at": "2026-12-01T12:45:18Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/X.json",
+ "entries": [
+  {
+   "slug": "xenocrates",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2021",
+     "ctx": "< https://plato.stanford.edu/archives/sum2021/entries/xenocrates/ >. \n \n De Cesaris,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/xenocrates/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "xenophanes",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "are are",
+     "ctx": "osed and black;\n \nThracians that theirs are are blue-eyed and red-haired. (B16)\n \n\n \nB1",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复词：theirs are are blue-eyed（引文排印缺陷）",
+     "evidence": "html/xenophanes/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "st  242d) and Aristotle’s remark\nthat “...with regard to the whole universe, he sa",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "三点省略号被截取为 ..，非缺陷",
+     "evidence": "html/xenophanes/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "xunzi",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/xunzi/ >.\n [This was the previo",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 片段，非正文文字（rules/11 §5.3 A）",
+     "evidence": "html/xunzi/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 3,
+  "candidates": 4,
+  "true_defect": 1,
+  "false_positive": 3,
+  "pending": 0,
+  "by_kind": {
+   "doubled_word": 1,
+   "punct_run": 1,
+   "word_digit_eq": 2
+  }
+ }
+}

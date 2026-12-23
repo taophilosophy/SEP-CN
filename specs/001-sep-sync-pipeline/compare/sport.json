@@ -1,0 +1,29 @@
+{
+  "slug": "sport",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:19Z",
+  "new_snapshot": "script/tmp/compare-sport.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Philosophy of Sport First published Tue Feb 4, 2020 While sport has been practised since pre-historic times, it is a relatively new subject of systematic philos",
+      "zh_doc": "zh/s/sport.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Philosophy of Sport First published Tue Feb 4, 2020; substantive revision Fri Dec 4, 2026 Sport is a recent subject of systematic philosophical inquiry. Indeed,",
+      "zh_doc": "zh/s/sport.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

@@ -1,0 +1,109 @@
+{
+ "url": "https://taophilosophy.github.io/h/habermas/",
+ "mode": "scroll",
+ "samples": 24747,
+ "totalMs": 16293.2,
+ "nav": {
+  "ttfbMs": 1247,
+  "dclMs": 2537,
+  "loadMs": 3678
+ },
+ "nodes": 1755,
+ "resources": {
+  "js": 24594,
+  "css": 68495,
+  "img": 69848,
+  "font": 1488916,
+  "other": 60333
+ },
+ "metrics": {
+  "TaskDuration": 2.47,
+  "LayoutDuration": 1.56,
+  "LayoutCount": 15,
+  "RecalcStyleDuration": 0.07,
+  "ScriptDuration": 0.17,
+  "JSHeapUsedSize": 1
+ },
+ "topSelf": [
+  {
+   "label": "(idle)",
+   "selfPct": 85.09
+  },
+  {
+   "label": "(program)",
+   "selfPct": 13.53
+  },
+  {
+   "label": "absoluteTop @ toc.js:30",
+   "selfPct": 0.32
+  },
+  {
+   "label": "(anonymous) @ toc.js:56",
+   "selfPct": 0.27
+  },
+  {
+   "label": "updateTopState @ theme.js:54",
+   "selfPct": 0.23
+  },
+  {
+   "label": "activate @ toc.js:35",
+   "selfPct": 0.18
+  },
+  {
+   "label": "update @ toc.js:51",
+   "selfPct": 0.1
+  },
+  {
+   "label": "(garbage collector)",
+   "selfPct": 0.07
+  },
+  {
+   "label": "getComputedStyle",
+   "selfPct": 0.04
+  },
+  {
+   "label": "(anonymous) @ theme-init.js:3",
+   "selfPct": 0.03
+  },
+  {
+   "label": "(anonymous) @ toc.js:83",
+   "selfPct": 0.02
+  },
+  {
+   "label": "innerSerialize",
+   "selfPct": 0.02
+  },
+  {
+   "label": "requestAnimationFrame",
+   "selfPct": 0.02
+  },
+  {
+   "label": "(anonymous)",
+   "selfPct": 0.02
+  },
+  {
+   "label": "(anonymous) @ nav.js:1",
+   "selfPct": 0.01
+  },
+  {
+   "label": "(anonymous) @ theme.js:1",
+   "selfPct": 0.01
+  },
+  {
+   "label": "window.addEventListener.passive @ theme.js:59",
+   "selfPct": 0.01
+  },
+  {
+   "label": "evaluate",
+   "selfPct": 0.01
+  },
+  {
+   "label": "matchMedia",
+   "selfPct": 0.01
+  },
+  {
+   "label": "(anonymous) @ catalog.js:1",
+   "selfPct": 0.01
+  }
+ ]
+}

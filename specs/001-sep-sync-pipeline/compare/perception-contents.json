@@ -1,0 +1,37 @@
+{
+  "slug": "perception-contents",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:18Z",
+  "new_snapshot": "script/tmp/compare-perception-contents.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "The Contents of Perception First published Fri Mar 18, 2005; substantive revision Mon Aug 30, 2021 In contemporary philosophy, the phrase &lsquo;the contents of",
+      "zh_doc": "zh/p/perception-contents.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "The Contents of Perception First published Fri Mar 18, 2005; substantive revision Thu Nov 26, 2026 In contemporary philosophy, the phrase &lsquo;the contents of",
+      "zh_doc": "zh/p/perception-contents.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": [
+    {
+      "path": "html/perception-contents/supplement.html",
+      "kind": "supplement",
+      "status": "added",
+      "old_sha256": "",
+      "new_sha256": "74379bd8f54924e92a8808dfc87231893f28cf37ddcbf47718e350918f4307b1"
+    }
+  ]
+}

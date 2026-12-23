@@ -1,0 +1,207 @@
+# 073-I-c gates — 2026-12-09 起（只读三源＋204 条术语写入：pilot 15＋B2 6＋B3 12＋B4 6＋B5 5＋B6 10＋B7 10＋B8 10＋B9 10＋B10 10＋B11 10＋B12 10＋B13 10＋B14 10＋B15 10＋B16 10＋B17 10＋B18 10＋B19 10＋B20 10＋B21 10）
+
+## sep check terms
+exit 0 hard [] dangling 0
+
+## sep check term-concepts --strict
+exit 0 missing_count 0
+
+## sep termbase relations --all
+exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}
+
+## sep termbase coverage
+exit 0 docs_checked 14 gaps 677
+
+## post-write（3 条：cancer cells／breast cancer／immune system）
+### termbase check --idempotent
+exit 0 entries 9245 idempotent True
+### termbase render --check
+exit 0 up_to_date True entries 9245
+### check term-concepts --strict
+exit 0 missing_count 0
+### check terms
+exit 0 hard [] dangling 0
+### termbase check-md
+exit 0
+### termbase relations --all
+exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}
+
+## post-write 第二批（conventional justice／immoralism；TBX 9,247）
+check --idempotent exit 0 entries 9247 idempotent True
+render --check exit 0 up_to_date True entries 9247
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+check-md exit 0
+relations --all exit 0 {'docs': 2420, 'collisions': 25, 'aliases': 510, 'polysemy': 50}
+
+## post-write 第三批（10 条医学/生物学术语；TBX 9,257）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9257
+check --idempotent exit 0 entries 9257 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B2（chance-randomness 6 条；TBX 9,263）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9263
+check --idempotent exit 0 entries 9263 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B3（chaos 12 条；TBX 9,275）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9275
+check --idempotent exit 0 entries 9275 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B4（算法随机性 6 条；TBX 9,281）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9281
+check --idempotent exit 0 entries 9281 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B5（博弈论 5 条；TBX 9,286）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9286
+check --idempotent exit 0 entries 9286 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B6（共同知识认识论与博弈论 10 条；TBX 9,296）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9296
+check --idempotent exit 0 entries 9296 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B7（概率论基础与算法随机性 10 条；TBX 9,306）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9306
+check --idempotent exit 0 entries 9306 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B8（算法随机性余项与混沌基础 10 条；TBX 9,316）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9316
+check --idempotent exit 0 entries 9316 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B9（化学哲学 10 条；TBX 9,326；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9326
+check --idempotent exit 0 entries 9326 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B10（其他条件不变律 10 条；TBX 9,336；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9336
+check --idempotent exit 0 entries 9336 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B11（卡尔纳普 10 条；TBX 9,346；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9346
+check --idempotent exit 0 entries 9346 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B12（相容论与自由意志 10 条；TBX 9,356；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9356
+check --idempotent exit 0 entries 9356 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B13（卡尔纳普余项 10 条；TBX 9,366；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9366
+check --idempotent exit 0 entries 9366 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B14（批判理论 10 条；TBX 9,374＝9,376 并键减 2；2026-12-10）
+### 初检：check terms 硬红（大写键 Critical Theory／Frankfurt School 重复）
+### 处置：termbase set 补承旧凭证 → merge 两个大写键 → 重渲染
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9374
+check --idempotent exit 0 entries 9374 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B15（颜色哲学 10 条；TBX 9,384；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9384
+check --idempotent exit 0 entries 9384 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B16（颜色本体论立场 10 条；TBX 9,394；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9394
+check --idempotent exit 0 entries 9394 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B17（意识与意向性 10 条；TBX 9,404；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9404
+check --idempotent exit 0 entries 9404 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B18（时间意识 10 条；TBX 9,414；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9414
+check --idempotent exit 0 entries 9414 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B19（心灵计算理论 10 条；TBX 9,424；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9424
+check --idempotent exit 0 entries 9424 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B20（心灵计算理论余项 10 条；TBX 9,433＝9,434 并键减 1；2026-12-10）
+### 初检：check terms 硬红（大写键 Intentional realism 重复）
+### 处置：termbase set 补承旧凭证 → merge 大写键 → 重渲染
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9433
+check --idempotent exit 0 entries 9433 idempotent True
+check-md exit 0
+check junk exit 0 hits 0
+
+## post-write B21（意识 10 条；TBX 9,443；2026-12-10）
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 9443
+check --idempotent exit 0 entries 9443 idempotent True
+check-md exit 0
+check junk exit 0 hits 0

@@ -1,0 +1,25 @@
+{
+  "slug": "humanism-civic",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:36:12Z",
+  "version_pin": {
+    "pubinfo_date": "Jan 2, 2024",
+    "archive_edition": "Spring 2026",
+    "sha256": "3a228765b0cb86651ae62516ba17610b3125997b7065fae703e6f257a4f81c69"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/h/humanism-civic.md"
+  ],
+  "scope_files": [
+    "en/h/humanism-civic.md"
+  ]
+}

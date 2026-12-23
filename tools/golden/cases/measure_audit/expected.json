@@ -1,0 +1,139 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "schema": "measure-audit/v1",
+  "files": [
+   {
+    "path": "zh/a/action.md",
+    "slug": "action",
+    "measures": 1,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/a/axiom-choice.md",
+    "slug": "axiom-choice",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/d/digital-art.md",
+    "slug": "digital-art",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/e/environmental-aesthetics.md",
+    "slug": "environmental-aesthetics",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/h/habermas.md",
+    "slug": "habermas",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/i/imprecise-probabilities.md",
+    "slug": "imprecise-probabilities",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/j/japanese-aesthetics.md",
+    "slug": "japanese-aesthetics",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/k/kokugaku-school.md",
+    "slug": "kokugaku-school",
+    "measures": 2,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/l/logic-dynamic.md",
+    "slug": "logic-dynamic",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/l/logic-preference.md",
+    "slug": "logic-preference",
+    "measures": 0,
+    "issues": 0,
+    "samples": []
+   },
+   {
+    "path": "zh/n/newton-principia.md",
+    "slug": "newton-principia",
+    "measures": 5,
+    "issues": 0,
+    "samples": []
+   }
+  ],
+  "problems": [],
+  "false_positive_list": {
+   "version": 3,
+   "updated": "2026-12-17",
+   "path": "tools/data/inspection-false-positives.json",
+   "entries": 6,
+   "rules": [
+    {
+     "detector": "logic",
+     "rule": "L-3/4/5/6",
+     "scope": "detail",
+     "date": "2026-12-05",
+     "reason": "each／all／some 作普通英文限定词而非逻辑算子（064 G31；t186-review §G2 的 28／30 误报）；按 op 字段精确匹配，不扫 en／zh 文本"
+    },
+    {
+     "detector": "register",
+     "rule": "R-d",
+     "scope": "detail",
+     "date": "2026-12-05",
+     "reason": "“是＋以……”为现代汉语常见结构，非文言判据命中（064 G31；t188-review I2）"
+    },
+    {
+     "detector": "measure",
+     "rule": "M-6",
+     "scope": "line",
+     "date": "2026-12-05",
+     "reason": "跨纪元／跨域数值范围连接号混用属正常语境（064 G31；t189-review M-6）"
+    },
+    {
+     "detector": "punct",
+     "rule": "P-13",
+     "scope": "line",
+     "date": "2026-12-05",
+     "reason": "页码范围用 en dash 属排版惯例，非数值范围（064 G31；t190-review P-13）"
+    },
+    {
+     "detector": "measure",
+     "rule": "M-2",
+     "scope": "line",
+     "date": "2026-12-17",
+     "reason": "古典文献 Stepanus／Bekker 页码引注（如 467c–8d）中的字母附号不是量单位（trial G5；action:369 判例）"
+    },
+    {
+     "detector": "punct",
+     "rule": "P-13",
+     "scope": "line",
+     "date": "2026-12-17",
+     "reason": "ISBN／书号内部连字符属编号分段，非数值范围连接号（trial G6）"
+    }
+   ],
+   "suppressed": 1,
+   "errors": []
+  }
+ }
+}

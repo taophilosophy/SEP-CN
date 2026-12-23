@@ -1,0 +1,25 @@
+{
+  "slug": "erfurt",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T11:02:54Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 11, 2023",
+    "archive_edition": "Fall 2023",
+    "sha256": "d0c75fb8e334ae8fa11c76ef9a45838fa948d2f3431e6859b6c70c58ce3aa36c"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/e/erfurt.md"
+  ],
+  "scope_files": [
+    "en/e/erfurt.md"
+  ]
+}

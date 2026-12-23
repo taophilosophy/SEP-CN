@@ -1,0 +1,25 @@
+{
+  "slug": "james-ward",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:34:01Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 2, 2021",
+    "archive_edition": "Winter 2024",
+    "sha256": "9a6eb691fb5277536cab3a87e75f869f12f0853b9f5c0e8699d16ab1f147c6cc"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/j/james-ward.md"
+  ],
+  "scope_files": [
+    "en/j/james-ward.md"
+  ]
+}

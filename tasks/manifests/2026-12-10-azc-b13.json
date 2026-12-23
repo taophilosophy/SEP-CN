@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b13",
+  "scope": {
+    "slugs": [
+      "carnap"
+    ],
+    "note": "I-c B13 批：卡尔纳普余项 10 条"
+  },
+  "terms": [
+    {
+      "key": "semantic rules",
+      "target": "语义规则",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "规定语言表达式意义与真值条件的规则"
+    },
+    {
+      "key": "carnap sentence",
+      "target": "卡尔纳普语句",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以理论公设的存在量化刻画理论内容的语句"
+    },
+    {
+      "key": "formal mode",
+      "target": "形式方式",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“形式说话方式”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以句法方式谈论语言表达式的说话方式"
+    },
+    {
+      "key": "external questions",
+      "target": "外部问题",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "关于语言框架本身是否采纳的问题"
+    },
+    {
+      "key": "observation language",
+      "target": "观察语言",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "由观察词项构成、直接描述可观察事实的语言"
+    },
+    {
+      "key": "protocol sentences",
+      "target": "记录语句",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；学界未见固定中译，通行直译",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "记录直接观察经验、作为科学确证基础的语句"
+    },
+    {
+      "key": "material mode",
+      "target": "实质方式",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；Carnap 用语，亦译“实质说话方式”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以对象语言方式谈论语言表达式的说话方式"
+    },
+    {
+      "key": "internal questions",
+      "target": "内部问题",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；中国社会科学网用例",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "在既定语言框架内部提出并可回答的问题"
+    },
+    {
+      "key": "principle of tolerance",
+      "target": "宽容原则",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap；亦译“容忍原则”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "允许自由选择语言框架、不以唯一逻辑为限的原则"
+    },
+    {
+      "key": "reduction sentence",
+      "target": "还原语句",
+      "source_ref": "学界通行（分析哲学／科学哲学）；Tavily 核证 2026-12-10；首见 carnap",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "carnap",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以条件句把理论词项还原为观察词项的语句"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9366）",
+    "render_check": "up_to_date（entries=9366）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b13.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "url": "http://127.0.0.1:8137/h/habermas/",
+  "wallMs": 7518,
+  "navError": null,
+  "totalSamples": 11893,
+  "sampleIntervalUs": 200,
+  "perf": {
+    "ttfb": 5.600000023841858,
+    "domContentLoaded": 1030.5,
+    "load": 1467.300000011921,
+    "resources": 47,
+    "transferKB": 1868,
+    "byType": {
+      "script": {
+        "count": 12,
+        "transfer": 54233,
+        "duration": 1272.9000000357628
+      },
+      "link": {
+        "count": 8,
+        "transfer": 216764,
+        "duration": 497.00000005960464
+      },
+      "img": {
+        "count": 1,
+        "transfer": 92274,
+        "duration": 145.19999998807907
+      },
+      "css": {
+        "count": 25,
+        "transfer": 1488916,
+        "duration": 21933.700000047684
+      },
+      "other": {
+        "count": 1,
+        "transfer": 60295,
+        "duration": 10.800000011920929
+      }
+    }
+  },
+  "events": {
+    "console": [],
+    "pageerror": [],
+    "requestfailed": [],
+    "badResponse": []
+  },
+  "topSelf": [
+    {
+      "fn": "(idle)",
+      "samples": 9606,
+      "pct": 80.8
+    },
+    {
+      "fn": "(program)",
+      "samples": 2270,
+      "pct": 19.1
+    },
+    {
+      "fn": "(garbage collector)",
+      "samples": 7,
+      "pct": 0.1
+    },
+    {
+      "fn": "(anonymous) @ /js/theme-init.js:3",
+      "samples": 4,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/nav.js:1",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous)",
+      "samples": 2,
+      "pct": 0
+    },
+    {
+      "fn": "markCurrent @ /js/nav.js:197",
+      "samples": 1,
+      "pct": 0
+    },
+    {
+      "fn": "(anonymous) @ /js/medium-zoom.min.js:2",
+      "samples": 1,
+      "pct": 0
+    }
+  ]
+}

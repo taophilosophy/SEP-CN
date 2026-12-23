@@ -1,0 +1,19 @@
+{
+  "slug": "realism-intl-relations",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-08T18:26:28Z",
+  "version_pin": {
+    "pubinfo_date": "Jul 29, 2026",
+    "archive_edition": "Fall 2026",
+    "sha256": "47f88a94beb621aba73acf83ca47b3ecf88d24f1c28845c681bbecc2a868878b"
+  },
+  "zh_docs": [
+    "zh/r/realism-intl-relations.md"
+  ],
+  "scope_files": [
+    "en/r/realism-intl-relations.md"
+  ]
+}

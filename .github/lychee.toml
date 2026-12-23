@@ -1,0 +1,261 @@
+#############################  Display  #############################
+
+# Verbose program output
+# Accepts log level: "error", "warn", "info", "debug", "trace"
+# 2026-11-16：trace 会把每条已检链接都写进日志与 job summary（实测 1740 KB，
+# 超过 GitHub 1 MB 上限导致 summary 上传报错），降到 warn 只留问题链接。
+verbose = "warn"
+
+# Don't show interactive progress bar while checking links.
+no_progress = true
+
+# Path to summary output file.
+#output = "./lychee2/out.md"
+
+#############################  Cache  ###############################
+
+# Enable link caching. This can be helpful to avoid checking the same links on
+# multiple runs.
+#cache = true
+
+# Discard all cached requests older than this duration.
+#max_cache_age = "2d"
+
+#############################  Runtime  #############################
+
+# Number of threads to utilize.
+# Defaults to number of cores available to the system if omitted.
+threads = 6
+
+# Maximum number of allowed redirects.
+max_redirects = 10
+
+# Maximum number of allowed retries before a link is declared dead.
+max_retries = 3
+
+# Maximum number of concurrent link checks.
+max_concurrency = 30
+
+#############################  Requests  ############################
+
+# User agent to send with each request.
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
+
+# Website timeout from connect to response finished.
+timeout = 30
+
+# Minimum wait time in seconds between retries of failed requests.
+retry_wait_time = 3
+
+# Comma-separated list of accepted status codes for valid links.
+# 2026-12-21 安全与质量复核：只接受 200 与 429（限流按暂时不可达重试报告）；
+# 403／418／402 不再计入成功（此前无依据放水）。已知站点若需豁免，
+# 用带理由的 exclude 逐条留痕，禁止全局放宽。
+accept = ["200", "429"]
+
+# Only test links with the given schemes (e.g. https).
+# Omit to check links with any other scheme.
+# At the moment, we support http, https, file, and mailto.
+#scheme = ["https"]
+
+# When links are available using HTTPS, treat HTTP links as errors.
+#require_https = false
+
+# Request method
+method = "get"
+
+# Custom request headers
+# headers = []
+
+# Remap URI matching pattern to different URI.
+# remap = ["https://example.com http://example.invalid"]
+
+# Base URL or website root directory to check relative URLs.
+# base = "https://example.com"
+
+# HTTP basic auth support. This will be the username and password passed to the
+# authorization HTTP header. See
+# <https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization>
+#basic_auth = ["example.com user:pwd"]
+
+#############################  Exclusions  ##########################
+
+# Skip missing input files (default is to error if they don't exist).
+skip_missing = false
+
+# Check links inside `<code>` and `<pre>` blocks as well as Markdown code
+# blocks.
+# 2026-12-21：置 false——行内代码与围栏块里是示例 URL（如 `http://…/a/abduction`、
+# `<https://…>`、`http://ip/.*`），不是可点击链接，检查只会报 URL 解析噪声。
+include_verbatim = false
+
+# Ignore case of paths when matching glob patterns.
+glob_ignore_case = false
+
+# Exclude URLs and mail addresses from checking (supports regex).
+# 2026-11-16 适配：删除上一位宿主（FreeBSD 书）遗留的 ftp.freebsd.org / http://ip/ 项。
+# 2026-12-21 已知死链逐条豁免（带理由；实测不可达，正文保留原文）：
+#   * angelfire ActionTheory：上游 action 词条 Other Internet Resources 原样链接，镜像冻结不改；
+#   * pdaniell.org：SEP 旧搜索引擎开发者个人站域名已失效，about 页译文保留人名链接。
+exclude = [
+  '.*ip:.*',
+  '.*localhost.*',
+  '.*\$.*',
+  '.*0\.0\.0\.0.*',
+  '^https?://www\.angelfire\.com/ab3/freewill/ActionTheory\.html$',
+  '^https?://pdaniell\.org/?$',
+  # -- 403 抗爬或拒绝自动化请求（站仍在；2026-12-22 实测） --
+  '^http://hdl\.handle\.net/2027/spo\.3521354\.0019\.019$',  # zh/a/action.md
+  '^http://philosophy\.columbia\.edu/directories/faculty/axel\-honneth$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.columbia\.edu/directories/faculty/christia\-mercer$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.jhu\.edu/bios/hilary\-bok/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.unc\.edu/people/faculty/alan\-nelson/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philpapers\.org/$',  # zh/k/kokugaku-school.md
+  '^http://philpapers\.org/sep/axiom\-choice/$',  # zh/a/axiom-choice.md
+  '^http://philpapers\.org/sep/kokugaku\-school/$',  # zh/k/kokugaku-school.md
+  '^http://philpapers\.org/sep/newton\-principia/$',  # zh/n/newton-principia.md
+  '^http://research\.ucc\.ie/profiles/A026/kcawley$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://rhizome\.org/artbase/$',  # zh/d/digital-art.md
+  '^http://scholar\.princeton\.edu/astilz/home$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://validator\.w3\.org/$',  # zh/guan-yu/te-shu-zi-fu.md
+  '^http://www\-personal\.umich\.edu/\~jjoyce/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\-personal\.umich\.edu/\~sdarwall/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.as\.miami\.edu/personal/obueno/Site/Otavio_Bueno\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.columbia\.edu/\~av72/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.oxfordbibliographies\.com/view/document/obo\-9780195396577/obo\-9780195396577\-0071\.xml$',  # zh/d/digital-art.md
+  '^https://aaas\.fas\.harvard\.edu/people/tommie\-shelby$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://anthology\.rhizome\.org/transborder\-immigrant\-tool$',  # zh/d/digital-art.md
+  '^https://cacm\.acm\.org/research/how\-amazon\-web\-services\-uses\-formal\-methods/$',  # specs/065-lean-formalization/spec.md
+  '^https://dl\.acm\.org/doi/10\.1145/3815784$',  # specs/065-lean-formalization/spec.md
+  '^https://docs\.lib\.purdue\.edu/cgi/viewcontent\.cgi\?article=4919\&context=atg$',  # zh/guan-yu/guan-yu-sep.md
+  '^https://french\.columbia\.edu/content/souleymane\-bachir\-diagne$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://history\.jhu\.edu/directory/christopher\-s\-celenza/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://lsa\.umich\.edu/philosophy/people/faculty/kldotson\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.arizona\.edu/person/hannah\-kim/$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^https://philosophy\.fas\.harvard\.edu/people/jeffrey\-mcdonough$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.fas\.harvard\.edu/people/susanna\-siegel$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.la\.psu\.edu/people/lul19$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.la\.psu\.edu/people/nicolas\-de\-warren/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.princeton\.edu/people/benjamin\-morison$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philpapers\.org/$',  # zh/d/digital-art.md
+  '^https://philpapers\.org/sep/action/$',  # zh/a/action.md
+  '^https://philpapers\.org/sep/digital\-art/$',  # zh/d/digital-art.md
+  '^https://philpapers\.org/sep/environmental\-aesthetics/$',  # zh/e/environmental-aesthetics.md
+  '^https://philpapers\.org/sep/habermas/$',  # zh/h/habermas.md
+  '^https://philpapers\.org/sep/imprecise\-probabilities/$',  # zh/i/imprecise-probabilities.md
+  '^https://philpapers\.org/sep/japanese\-aesthetics/$',  # zh/j/japanese-aesthetics.md
+  '^https://philpapers\.org/sep/logic\-dynamic/$',  # zh/l/logic-dynamic.md
+  '^https://philpapers\.org/sep/logic\-preference/$',  # zh/l/logic-preference.md
+  '^https://researchers\.anu\.edu\.au/researchers/barry\-ch$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://scholar\.harvard\.edu/sberker/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.academia\.edu/27802061/Is_Causation_Extensional$',  # zh/a/action.md
+  '^https://www\.academia\.edu/7329800/Visual_media_in_environmental_aesthetics$',  # zh/e/environmental-aesthetics.md
+  '^https://www\.american\.edu/cas/faculty/jypark\.cfm$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.cmich\.edu/colleges/chsbs/PHLREL/philosophy/faculty/Pages/stecker\.aspx$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.oxfordbibliographies\.com/display/document/obo\-9780195396577/obo\-9780195396577\-0428\.xml$',  # zh/e/environmental-aesthetics.md
+  # -- 404 已失效（2026-12-22 实测） --
+  '^http://cogs\.indiana\.edu/people/profile\.php\?u=reberle$',  # zh/guan-yu/guan-yu-sep.md
+  '^http://eis\.bris\.ac\.uk/\~rp3959/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://hss\.divisions\.caltech\.edu/people/christopher\-r\-hitchcock$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://mycroftproject\.com/search\-engines\.html\?author=Simon\+Ives$',  # zh/guan-yu/gao-ji-gong-ju.md
+  '^http://philosophy\.anu\.edu\.au/profile/alan\-hajek/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.cass\.anu\.edu\.au/people/daniel\-stoljar$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.emory\.edu/home/people/faculty/mcafee\-noelle\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.ku\.edu/ben\-caplan$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.rutgers\.edu/for\-faculty/385\-schaffer\-jonathan$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.rutgers\.edu/people/faculty/629\-smith\-holly$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://philosophy\.stanford\.edu/profile/R\+Anderson/$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^http://philosophy\.ucr\.edu/luca\-ferrero/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://sites\.duke\.edu/wsa/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://sophos\.berkeley\.edu/kolodny$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.albany\.edu/history/john_monfasani\.php$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.brown\.edu/Departments/Philosophy/people\-facultymember\.php\?key=16$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.koenigproject\.nl/indexe\.htm$',  # zh/d/digital-art.md
+  '^http://www\.lse\.ac\.uk/CPNSS/research/currentResearchProjects/ChoiceGroup/PDF_files/bradleyS\-ImpreciseChoice\.pdf$',  # zh/i/imprecise-probabilities.md
+  '^http://www\.luc\.edu/roman\-emperors/zalta\.htm$',  # zh/guan-yu/guan-yu-sep.md
+  '^http://www\.mittag\-leffler\.se/sites/default/files/IML\-0001\-40\.pdf$',  # zh/a/axiom-choice.md
+  '^http://www\.philosophy\.northwestern\.edu/people/faculty/lackey\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.philosophy\.su\.se/english/research/our\-researchers/faculty/dag\-westerst%C3%A5hl\-1\.165620$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.philosophy\.umd\.edu/people/faculty/manekin_charles/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.philosophy\.umd\.edu/people/pacuit$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.politics\.ox\.ac\.uk/index\.php/profile/zofia\-stemplowska\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.psychopen\.eu/fileadmin/user/upload/documents/guidelines/publication/ethics/and/publication/malpractice/statement\.pdf$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^http://www\.psychopen\.eu/fileadmin/user/upload/documents/guidelines/publication/ethics/and/publication/malpractice/statement\.pdf%EF%BC%89%E3%80%82$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^http://www\.rochester\.edu/College/phl/people/faculty/conee_earl/index\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.smith\.edu/philosophy/jgarfield\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://as\.tufts\.edu/philosophy/people/faculty/mcPherson$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://cjishields\.com/about\-us/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://classics\.northwestern\.edu/people/faculty/emeritus\-faculty/richard\-kraut\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://classics\.yale\.edu/people/brad\-inwood$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://mally\.stanford\.edu/alama\-cv\.html$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^https://philosophy\.northwestern\.edu/people/continuing\-faculty/zuckert\-cv\-for\-phil\-dept\-website\-2021\.pdf$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.rutgers\.edu/people/faculty/details/182\-faculty1/faculty\-profiles/736\-camp\-elisabeth$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.rutgers\.edu/people/faculty/details/182\-faculty1/faculty\-profiles/952\-bennett\-karen$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://philosophy\.virginia\.edu/faculty/profile/al4h$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://socsc\.smu\.edu\.sg/faculty/profile/156466/TAN\-Sor\-Hoon$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://swsblog\.stanford\.edu/about\-stanford\-web\-services$',  # zh/guan-yu/guan-yu-sep.md
+  '^https://www\-csli\.stanford\.edu/people/barker\-plummer\-dave$',  # zh/guan-yu/guan-yu-sep.md
+  '^https://www\-csli\.stanford\.edu/people/pease\-emma$',  # zh/guan-yu/bian-ji-xin-xi.md
+  '^https://www\.jyu\.fi/hytk/fi/laitokset/yfi/en/staff/heinamaa\-sara/2022heinamaacv2017\.pdf$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.philosophie\.uzh\.ch/en/seminar/people/research/theory_glock/glock\.html$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.philosophy\.pitt\.edu/person/sara\-magrin$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.st\-andrews\.ac\.uk/philosophy/dept/staffprofiles/\?staffid=94$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.umsl\.edu/\~philo/People/Faculty/index\.html$',  # zh/guan-yu/bian-wei-hui.md
+  # -- 超时不可达（2026-12-22 实测） --
+  '^http://philosophy\.usf\.edu/faculty/djesseph/$',  # zh/shu-yu-biao.md
+  '^http://timmons\.faculty\.arizona\.edu/$',  # zh/shu-yu-biao.md
+  '^http://www\.cs\.cmu\.edu/\~qbayes/Tutorial/$',  # zh/shu-yu-biao.md
+  '^http://www\.cs\.man\.ac\.uk/\~petera/gambino\-aczel\.ps\.gz$',  # zh/shu-yu-biao.md
+  '^http://www\.newtonproject\.sussex\.ac\.uk/$',  # zh/shu-yu-biao.md
+  # -- TLS／连接错误（2026-12-22 实测） --
+  '^http://helendecruz\.net/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.cherylmisak\.com/$',  # zh/guan-yu/bian-wei-hui.md
+  '^https://www\.essex\.ac\.uk/people/TURNE84707/Ray\-Turner$',  # zh/guan-yu/bian-wei-hui.md
+  # -- 重定向异常 300（2026-12-22 实测） --
+  '^https://www\.ualberta\.ca/arts/about/people\-collection/jack\-zupko$',  # zh/guan-yu/bian-wei-hui.md
+  # -- 5xx 站点故障（2026-12-22 实测） --
+  '^http://artsfaculty\.auckland\.ac\.nz/staff/\?UPI=fkro002$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.krismcdaniel\.com/$',  # zh/guan-yu/bian-wei-hui.md
+  '^http://www\.sipta\.org/$',  # zh/i/imprecise-probabilities.md
+  '^http://www\.sipta\.org/isipta15/data/paper/9\.pdf$',  # zh/i/imprecise-probabilities.md
+  '^https://www\.law\.upenn\.edu/cf/faculty/kferzan/$',  # zh/guan-yu/bian-wei-hui.md
+]
+
+# Exclude these filesystem paths from getting checked.
+# 只查站点内容与治理文档：原文镜像（yuanwen/，逐字符照录的英文侧）、抓取原始物（en/）、
+# 本地草稿（script/）、运行态（state/）、历史运行结果（specs/*/results/，含旧 preview 件）、
+# 构建产物与测试夹具（tools/tests/fixtures/、tools/golden/fixtures/）一律不进链接检查。
+exclude_path = [
+  "^en/",
+  "^yuanwen/",
+  "^script/",
+  "^state/",
+  "^\\.zcode/",
+  "^\\.specify/",
+  "^node_modules/",
+  "^tools/tests/fixtures/",
+  "^tools/golden/fixtures/",
+  "^specs/.*/results/",
+  "^\\.github/",
+  "^SUMMARY\\.md$",
+]
+
+# URLs to check (supports regex). Has preference over all excludes.
+#include = ['gist\.github\.com.*']
+
+# Exclude all private IPs from checking.
+# Equivalent to setting `exclude_private`, `exclude_link_local`, and
+# `exclude_loopback` to true.
+exclude_all_private = true
+
+# Exclude private IP address ranges from checking.
+exclude_private = true
+
+# Exclude link-local IP address range from checking.
+exclude_link_local = true
+
+# Exclude loopback IP address range and localhost from checking.
+exclude_loopback = true
+
+# Check mail addresses
+# include_mail = true

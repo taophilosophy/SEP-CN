@@ -1,0 +1,14 @@
+slug	missing_letters	sample_diff	initial_judgment	disposal
+artificial-intelligence.aixi	2	缺脚注标记 A1、A2；源侧 [A1]/[A2] 保留字母，md 侧 [^...] marker 被剔除，Notes 定义体仍在	脚注/Notes 归位误判（marker 剥离不对称）	判据修复：扩展 marker 正则以覆盖字母数字标签；不重转
+artificial-intelligence.bayesian-nets	2	缺脚注标记 B1、B2；同上	脚注/Notes 归位误判（marker 剥离不对称）	判据修复：扩展 marker 正则以覆盖字母数字标签；不重转
+critical-thinking.assessment	63	缺 URL 词元 https/com/territorium/heighten/www/insightassessment/products；源为裸 URL，md 侧链接目标被剔除	非真缺文（引用地址剥离不对称）	判据修复：源侧裸 URL 与 md 链接目标对称剔除
+genomics.encode-project	2	缺脚注标记 S1、S2；源侧 [S1]/[S2] 保留字母，md 侧 marker 被剔除	脚注/Notes 归位误判（marker 剥离不对称）	判据修复：扩展 marker 正则以覆盖字母数字标签；不重转
+heidegger.other-beginning	777	缺 note-107 定义体（Malpas asks: Yet what is the home...），md 仅留 [^note-107] marker	真缺文（转换器漏追加脚注定义；marker 后紧跟冒号被 need 正则排除）	转换器修复 + 回炉重转
+heinrich-rickert.math	4546	缺 References 书目（Zijderveld 2006 等），md 的 References 节为空	真缺文（书目未转换）	转换器修复 + 回炉重转
+identity-transworld.properties	871	缺 References 书目（Black 2000、Curtis 2016 等），md 的 References 节为空	真缺文（书目未转换）	转换器修复 + 回炉重转
+justice-distributive.bib	3	缺 I×3；源为实体编码 <I>...</D> 斜体标签字母，md 侧已剔除	非真缺文（实体标签剥离不对称）	判据修复：源侧 unescape 后再剥 <I>/<D> 一类伪标签
+levinas.supplements	728	缺 note-12 定义体（The proposed jury included...）；源为 [note 12](notes.html#note-12) 链接，md 无 [^note-12] marker	脚注/Notes 归位误判（判据侧对非 marker 链接也并入定义）	判据修复：仅对已转换的 [^note-...] marker 并入定义
+logic-normative.bridge-principles	3	缺脚注标记 S1、S2、S3；源侧 [S1]/[S2]/[S3] 保留字母，md 侧 marker 被剔除	脚注/Notes 归位误判（marker 剥离不对称）	判据修复：扩展 marker 正则以覆盖字母数字标签；不重转
+mohism.social	41	缺 References 条目 Graham 1989《Disputers of the Tao, LaSalle: Open Court》；md 的 References 节仅剩转换说明	真缺文（书目未转换）	转换器修复 + 回炉重转
+mohism.texts	39	缺 References 条目（Lau 1963、Graham 1989、Geaney 1999、Brooks 1996、Fraser 2010 等）	真缺文（书目未转换）	转换器修复 + 回炉重转
+mohism.triads	45	缺 References 条目（Graham 1985/1989、Brooks 1996a、Fraser 2010b/c、Durrant 1977、Maeder 1992 等）	真缺文（书目未转换）	转换器修复 + 回炉重转

@@ -1,0 +1,783 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "batch": "b2",
+  "slice": "sq6",
+  "date": "2026-12-10",
+  "owner": "sq6",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 74,
+  "slugs": {
+    "compatibilism": {
+      "new_terms": [
+        {
+          "key": "morally responsible",
+          "translation": "负有道德责任",
+          "definition": "在规范意义上可被归责、可正当受到褒贬与制裁的情形。",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：moral responsibility；关联：free will",
+          "anchor": "compatibilism",
+          "basis": "学界通行（行动哲学／道德责任研究）；首见 compatibilism；本篇与 free will 并论，指可归责状态，直译；未标审定"
+        },
+        {
+          "key": "first-order desire",
+          "translation": "一阶欲望",
+          "definition": "直接指向对象或事态、不以其他欲求为对象的欲求状态。",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：agency；关联：moral responsibility",
+          "anchor": "compatibilism",
+          "basis": "学界通行（法兰克福式欲望层级理论）；首见 compatibilism；与 higher-order desire 对举；未标审定"
+        },
+        {
+          "key": "reactive attitude",
+          "translation": "反应性态度",
+          "definition": "因他人行为而生的怨恨、义愤、感激与宽恕等情感回应。",
+          "subject_field": "形而上学与认识论.行动哲学",
+          "relation": "关联：moral responsibility；关联：blame",
+          "anchor": "compatibilism",
+          "basis": "学界通行（斯特劳森《自由与怨恨》一系）；首见 compatibilism；指怨恨、义愤、感激一类人际情感回应；未标审定"
+        }
+      ]
+    },
+    "consciousness-intentionality": {
+      "new_terms": [
+        {
+          "key": "state self-consciousness",
+          "translation": "状态自我意识",
+          "definition": "主体对其当下心理状态之为自身状态的觉知。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：self-consciousness；关联：consciousness",
+          "anchor": "consciousness-intentionality",
+          "basis": "学界通行（心灵哲学，state 与 subject self-consciousness 二分）；首见 consciousness-intentionality；直译；未标审定"
+        },
+        {
+          "key": "subject self-consciousness",
+          "translation": "主体自我意识",
+          "definition": "主体把自身作为持续存在之主体、而非仅其状态来觉知。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：self-consciousness；关联：consciousness",
+          "anchor": "consciousness-intentionality",
+          "basis": "学界通行（心灵哲学，与状态一侧对举）；首见 consciousness-intentionality；直译；未标审定"
+        },
+        {
+          "key": "reductive intentionalist",
+          "translation": "还原论意向论者",
+          "definition": "主张意识的现象特征可化归为表征性内容的立场。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：intentionality；关联：consciousness",
+          "anchor": "consciousness-intentionality",
+          "basis": "学界通行（意识研究中的意向论立场）；首见 consciousness-intentionality；reductive 取“还原论的”；未标审定"
+        }
+      ]
+    },
+    "causal-models": {
+      "new_terms": [
+        {
+          "key": "causal model",
+          "translation": "因果模型",
+          "definition": "以变量与有向图刻画诸因素之间依赖结构的数学表达。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "上位：scientific model；关联：simulation",
+          "anchor": "causal-models",
+          "basis": "学界通行（因果推断与结构方程文献）；首见 causal-models；本篇指以变量与有向图表示依赖结构的模型；未标审定"
+        },
+        {
+          "key": "markov equivalence",
+          "translation": "马尔可夫等价",
+          "definition": "有向无环图中指两图蕴含同一组条件独立关系的性质。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "",
+          "anchor": "causal-models",
+          "basis": "学界通行（贝叶斯网络与因果图理论）；首见 causal-models；指两图蕴含同一组条件独立关系；未标审定"
+        },
+        {
+          "key": "structural counterfactuals",
+          "translation": "结构反事实",
+          "definition": "在结构方程模型中固定外生变量后求得的结果值设想。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：counterfactual conditional",
+          "anchor": "causal-models",
+          "basis": "学界通行（结构因果模型）；首见 causal-models；直译，勿与一般反事实条件句混；未标审定"
+        }
+      ]
+    },
+    "causation-law": {
+      "new_terms": [
+        {
+          "key": "proximate causation",
+          "translation": "近因",
+          "definition": "法律上据以限定责任范围的因果判断，与事实原因分列。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：liability；关联：culpability",
+          "anchor": "causation-law",
+          "basis": "英美侵权法两分法中的法律因果关系；WebSearch 核证 2026-12-10（江苏法院网《论我国侵权行为法上因果关系制度之构建》、中国法学网《论证券民事赔偿中因果关系的推定》均作“近因／法律上的原因”）；亦作“法律上的原因”，取“近因”短式"
+        },
+        {
+          "key": "counterfactual test",
+          "translation": "反事实检验",
+          "definition": "以若无被告行为损害是否仍发生来判断因果的方法。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：liability",
+          "anchor": "causation-law",
+          "basis": "学界通行（侵权法因果关系判定）；首见 causation-law；指以若无被告行为损害是否仍发生作检验；未标审定"
+        },
+        {
+          "key": "substantial factor",
+          "translation": "实质因素",
+          "definition": "被告行为对损害有重要促成作用即认定因果的标准。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：liability",
+          "anchor": "causation-law",
+          "basis": "美国侵权法重述所用标准；WebSearch 核证 2026-12-10（国际经济法网龙海涛《侵权法上因果关系的比较研究》作“实质性要素／substantial factor”，江苏法院网作“实质要素规则”“实质性因素”）；多形择一，取“实质因素”"
+        }
+      ]
+    },
+    "chinese-room": {
+      "new_terms": [
+        {
+          "key": "systems reply",
+          "translation": "系统回应",
+          "definition": "认为理解中文的是房中人连同规则与纸笔构成的整体之说。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：artificial intelligence；关联：intentionality",
+          "anchor": "chinese-room",
+          "basis": "中文房间论证主要反驳之一；WebSearch 核证 2026-12-10（中文维基百科“中文房间”条作“系统回应”；DAMO 开发者矩阵《中文房间论证》译文作“系统回应／System Response”）；候选池误标 person"
+        },
+        {
+          "key": "robot reply",
+          "translation": "机器人回应",
+          "definition": "主张把系统装入可感知世界的机器人方能获得语义之说。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：artificial intelligence；关联：cognition",
+          "anchor": "chinese-room",
+          "basis": "中文房间论证反驳之一；WebSearch 核证 2026-12-10（DAMO 开发者矩阵译文作“机器人回应”；墨天轮《中文房间之争》作“机器人回复”）；多形择一，取“回应”；候选池误标 person"
+        },
+        {
+          "key": "virtual mind",
+          "translation": "虚拟心智",
+          "definition": "由程序运行所生成、可与系统其他部分并存的心智假说。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：artificial intelligence；关联：functionalism",
+          "anchor": "chinese-room",
+          "basis": "明斯基提出、科尔等申说的反驳变体；WebSearch 核证 2026-12-10（中文维基百科作“虚拟心灵回应”；DAMO 开发者矩阵译作“虚拟心智回应”）；亦作“虚拟心灵”，取“虚拟心智”；候选池误标 person"
+        }
+      ]
+    },
+    "cohen": {
+      "new_terms": [
+        {
+          "key": "transcendental method",
+          "translation": "先验方法",
+          "definition": "由经验之可能性条件出发回溯其必然前提的论证方式。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：Kantianism；关联：a priori",
+          "anchor": "cohen",
+          "basis": "学界通行（新康德主义研究，柯亨）；首见 cohen；指由经验之可能性条件回溯其前提的论证方式；未标审定"
+        },
+        {
+          "key": "pure thinking",
+          "translation": "纯粹思维",
+          "definition": "不掺感性质料、仅依自身法则构成对象的形式性思维活动。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：Kantianism",
+          "anchor": "cohen",
+          "basis": "学界通行（柯亨《纯粹认识的逻辑》一系用语）；首见 cohen；与 pure feeling、pure will 并列；未标审定"
+        }
+      ]
+    },
+    "continuum-hypothesis": {
+      "new_terms": [
+        {
+          "key": "large cardinal",
+          "translation": "大基数",
+          "definition": "强度超出策梅洛-弗兰克尔系统可证范围的一类不可数基数。",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "关联：cardinal number；关联：axiom",
+          "anchor": "continuum-hypothesis",
+          "basis": "集合论标准译名；WebSearch 核证 2026-12-10（百度百科“大基数”条：不可达、可测、超紧等基数；玻尔科学百科“大基数公理”）"
+        },
+        {
+          "key": "woodin cardinals",
+          "translation": "武丁基数",
+          "definition": "一种强基数，其存在可导出射影集合的确定性等正则性质。",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "上位：cardinal number",
+          "anchor": "continuum-hypothesis",
+          "basis": "集合论标准译名；WebSearch 核证 2026-12-10（《数学大辞典》第二版“武丁基数［Woodin cardinal］”，冯琦执笔）；亦见“伍丁基数”，取辞典形"
+        },
+        {
+          "key": "cardinal axioms",
+          "translation": "基数公理",
+          "definition": "断言某类极大基数存在的集合论公理，独立于标准公理系统。",
+          "subject_field": "科学、逻辑与数学.数学哲学",
+          "relation": "关联：axiom；关联：cardinal number",
+          "anchor": "continuum-hypothesis",
+          "basis": "学界通行（公理集合论）；首见 continuum-hypothesis；指断言某类大基数存在的公理；未标审定"
+        }
+      ]
+    },
+    "chinese-epistemology": {
+      "new_terms": [
+        {
+          "key": "correct names",
+          "translation": "正名",
+          "definition": "儒家主张名分与实相符、以厘正秩序的政治伦理要求。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Confucianism",
+          "anchor": "chinese-epistemology",
+          "basis": "学界通行（先秦名实之辨）；首见 chinese-epistemology；候选池误标 person，按术语登记；原文“correct naming（ming）”；未标审定"
+        },
+        {
+          "key": "human heart-mind",
+          "translation": "人心",
+          "definition": "中国哲学中兼具认知、情感与道德判断能力的意识中枢。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Confucianism；关联：cognition",
+          "anchor": "chinese-epistemology",
+          "basis": "汉学界通行译法（heart-mind）；首见 chinese-epistemology；本篇与 sense organ 对举，取“人心”以免与器官义混；未标审定"
+        }
+      ]
+    },
+    "climate-science": {
+      "new_terms": [
+        {
+          "key": "climate system",
+          "translation": "气候系统",
+          "definition": "由大气、海洋、冰雪、陆面与生物圈耦合而成的整体。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：scientific model",
+          "anchor": "climate-science",
+          "basis": "学界通行（气候学）；首见 climate-science；与内部变率、外强迫同域；未标审定"
+        },
+        {
+          "key": "internal variability",
+          "translation": "内部变率",
+          "definition": "气候系统内部过程引起的、与外部强迫无关的自然波动。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "",
+          "anchor": "climate-science",
+          "basis": "气候学标准译名；WebSearch 核证 2026-12-10（中国气象局科普文《先减后增：南亚夏季风降水因何改变？》释“内部变率”为气候系统内部振荡、与人类活动无关）；亦作“内部变化”，取“内部变率”"
+        },
+        {
+          "key": "climate model",
+          "translation": "气候模式",
+          "definition": "以数理方程近似刻画气候系统各圈层过程的数值工具。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：scientific model；关联：simulation",
+          "anchor": "climate-science",
+          "basis": "学界通行（IPCC 中文文献）；首见 climate-science；亦作“气候模型”，气候学界通行“模式”；未标审定"
+        }
+      ]
+    },
+    "confirmation": {
+      "new_terms": [
+        {
+          "key": "hempelian confirmation",
+          "translation": "亨佩尔式确证",
+          "definition": "依尼柯德标准与等值条件界定的假说与证据间支持关系。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：evidence；关联：hypothesis",
+          "anchor": "confirmation",
+          "basis": "亨佩尔确证理论；WebSearch 核证 2026-12-10（百度百科“亨贝尔悖论”、抖音百科“亨普耳悖论”、360 百科“亨普耳悖论”）；人名三形（亨佩尔／亨普尔／亨贝尔）择定“亨佩尔”"
+        },
+        {
+          "key": "bayesian confirmation",
+          "translation": "贝叶斯确证",
+          "definition": "以先验概率与似然之比刻画证据对假说支持程度的进路。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：evidence；关联：induction",
+          "anchor": "confirmation",
+          "basis": "学界通行（科学哲学，贝叶斯确证理论）；首见 confirmation；与亨佩尔式确证并论；未标审定"
+        },
+        {
+          "key": "auxiliary hypotheses",
+          "translation": "辅助假说",
+          "definition": "与待检验假说一并导出可观察推断的其他假定。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：hypothesis；关联：verification",
+          "anchor": "confirmation",
+          "basis": "学界通行（科学哲学，迪昂-奎因论题）；首见 confirmation；未标审定"
+        }
+      ]
+    },
+    "critical-theory": {
+      "new_terms": [
+        {
+          "key": "critical theorists",
+          "translation": "批判理论家",
+          "definition": "以揭示社会支配并指向解放为纲领从事理论工作的人。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：critical theory",
+          "anchor": "critical-theory",
+          "basis": "学界通行（法兰克福学派研究）；首见 critical-theory；指以社会批判与解放为纲领的研究者群体；未标审定"
+        },
+        {
+          "key": "communicative turn",
+          "translation": "交往转向",
+          "definition": "批判理论由主体哲学转向以语言交往重建规范基础的转变。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：critical theory",
+          "anchor": "critical-theory",
+          "basis": "哈贝马斯 1970 年代的理论转向；WebSearch 核证 2026-12-10（中国高校人文社会科学信息网《新法兰克福学派研究之再出发》作“哈贝马斯的‘交往转向’”）；亦作“语言学转向”，所指略异，取前者"
+        },
+        {
+          "key": "third generation",
+          "translation": "第三代批判理论",
+          "definition": "二十世纪八十年代中期以来以霍耐特等人为代表的发展阶段。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：critical theory",
+          "anchor": "critical-theory",
+          "basis": "学派分期用语；WebSearch 核证 2026-12-10（中国社会科学网《法兰克福学派的历史演变及其在中国的发展》、王凤才《从批判理论到后批判理论》均作“第三代批判理论家”“批判理论第三期”）；取“第三代批判理论”"
+        }
+      ]
+    },
+    "cellular-automata": {
+      "new_terms": [
+        {
+          "key": "cell state",
+          "translation": "元胞状态",
+          "definition": "某一时刻单个格点所取的有穷离散取值之一。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computation",
+          "anchor": "cellular-automata",
+          "basis": "元胞自动机四元组的基本成分；WebSearch 核证 2026-12-10（百度百科“元胞自动机法”作“元胞状态”；Wikiwand“细胞自动机”条同）；亦作“细胞状态”，取“元胞状态”"
+        },
+        {
+          "key": "transition rule",
+          "translation": "转移规则",
+          "definition": "依邻域当前取值确定格点下一时刻取值的局部映射。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computation；关联：algorithm",
+          "anchor": "cellular-automata",
+          "basis": "元胞自动机局部映射；WebSearch 核证 2026-12-10（今日头条《生命与规则的结合》作“转移规则”；百度百科“元胞自动机法”作“转移函数／规则”）；取“转移规则”"
+        },
+        {
+          "key": "universal computation",
+          "translation": "通用计算",
+          "definition": "单一规则系统可模拟任意其他计算过程的能力。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computation；关联：algorithm",
+          "anchor": "cellular-automata",
+          "basis": "学界通行（可计算性理论）；首见 cellular-automata；指单一规则系统可模拟任一计算过程；未标审定"
+        }
+      ]
+    },
+    "culture": {
+      "new_terms": [
+        {
+          "key": "cultural group",
+          "translation": "文化群体",
+          "definition": "共享语言、习俗与历史记忆并以此自我认同的共同体。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：recognition；关联：nationalism",
+          "anchor": "culture",
+          "basis": "学界通行（政治哲学，多元文化主义）；首见 culture；与 minority groups 并论；未标审定"
+        },
+        {
+          "key": "cultural preservation",
+          "translation": "文化保存",
+          "definition": "维系弱势群体语言、习俗与遗产免于消亡的公共措施。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：human rights",
+          "anchor": "culture",
+          "basis": "学界通行（文化政策与少数群体权利研究）；首见 culture；本篇指维系语言习俗遗产的措施；未标审定"
+        },
+        {
+          "key": "cultural defense",
+          "translation": "文化抗辩",
+          "definition": "被告以行为合乎其文化规范为由请求减轻责任的辩护。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：culpability；关联：liability",
+          "anchor": "culture",
+          "basis": "学界通行（法哲学／法人类学，cultural defense）；首见 culture；指以文化规范为由请求减轻责任的辩护；未标审定"
+        }
+      ]
+    },
+    "chinese-phil-medicine": {
+      "new_terms": [
+        {
+          "key": "nurturing life",
+          "translation": "养生",
+          "definition": "依阴阳五行与四时法则调摄身心以却病延年的实践。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Chinese medicine；关联：yin-yang",
+          "anchor": "chinese-phil-medicine",
+          "basis": "中医核心范畴；WebSearch 核证 2026-12-10（潮新闻《〈黄帝内经〉核心术语精讲》作“养生”；学习时报《〈黄帝内经〉的生命智慧》作“预防养生”）；亦作“养性”，取“养生”；候选池误标 person"
+        },
+        {
+          "key": "wuxing",
+          "translation": "五行",
+          "definition": "木火土金水五种功能属性相生相克的分类图式。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：yin-yang；关联：qi",
+          "anchor": "chinese-phil-medicine",
+          "basis": "中医与先秦宇宙论核心范畴；首见 chinese-phil-medicine；原文“wuxing 五行”显式配对；未标审定"
+        }
+      ]
+    },
+    "conservatism": {
+      "new_terms": [
+        {
+          "key": "jacobinism",
+          "translation": "雅各宾主义",
+          "definition": "法国大革命中崇尚集权与恐怖的激进派主张。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：conservatism；关联：sovereignty",
+          "anchor": "conservatism",
+          "basis": "学界通行（法国大革命研究）；首见 conservatism；与保守主义对举；未标审定"
+        },
+        {
+          "key": "rational conservatism",
+          "translation": "理性保守主义",
+          "definition": "奥克肖特式主张以理性反思节制而尊重既有传统的主张。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：conservatism",
+          "anchor": "conservatism",
+          "basis": "学界通行（奥克肖特式保守主义研究）；首见 conservatism；与传统主义式保守主义对举；未标审定"
+        },
+        {
+          "key": "modern conservatism",
+          "translation": "现代保守主义",
+          "definition": "十九世纪以来重视秩序与渐进改良的政治思潮。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：conservatism",
+          "anchor": "conservatism",
+          "basis": "学界通行（政治思想史）；首见 conservatism；候选池作“modern Conservatism”；未标审定"
+        }
+      ]
+    },
+    "chinese-translate-interpret": {
+      "new_terms": [
+        {
+          "key": "theory laden",
+          "translation": "理论负载",
+          "definition": "观察与实验数据必以既有理论概念为前提方能成立。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：observation；关联：paradigm",
+          "anchor": "chinese-translate-interpret",
+          "basis": "学界通行（科学哲学，theory-ladenness 之译）；首见 chinese-translate-interpret；本篇指汉籍解读必以理论为前提；未标审定"
+        },
+        {
+          "key": "chinese characters",
+          "translation": "汉字",
+          "definition": "表意兼表音、可跨方言与时代通用的书写符号系统。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "",
+          "anchor": "chinese-translate-interpret",
+          "basis": "学界通行（汉学与语言学）；首见 chinese-translate-interpret；与 spoken languages 对举；未标审定"
+        },
+        {
+          "key": "propositional truth",
+          "translation": "命题真值",
+          "definition": "语句所述内容与事实相符时所具有的属性。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：proposition",
+          "anchor": "chinese-translate-interpret",
+          "basis": "学界通行（逻辑学／语言哲学）；首见 chinese-translate-interpret；与汉籍“非命题性”解读对举；未标审定"
+        }
+      ]
+    },
+    "computing-history": {
+      "new_terms": [
+        {
+          "key": "analytical engine",
+          "translation": "分析机",
+          "definition": "巴贝奇设计的、具条件分支与存储能力的机械计算装置。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：algorithm",
+          "anchor": "computing-history",
+          "basis": "巴贝奇机械计算机通行译名；首见 computing-history；候选池误标 person，按术语登记；未标审定"
+        },
+        {
+          "key": "difference engine",
+          "translation": "差分机",
+          "definition": "巴贝奇以有限差分法自动制表的机械装置。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：algorithm",
+          "anchor": "computing-history",
+          "basis": "巴贝奇制表机械通行译名；首见 computing-history；候选池误标 person；未标审定"
+        },
+        {
+          "key": "vacuum tubes",
+          "translation": "真空管",
+          "definition": "早期电子计算机用作开关与放大的电子元件。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "",
+          "anchor": "computing-history",
+          "basis": "电子工程通行译名；首见 computing-history；本篇指早期计算机所用电子元件；未标审定"
+        }
+      ]
+    },
+    "comparative-cognition": {
+      "new_terms": [
+        {
+          "key": "comparative cognition",
+          "translation": "比较认知",
+          "definition": "跨物种比较心智能力与过程的交叉研究领域。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cognition；关联：evolution",
+          "anchor": "comparative-cognition",
+          "basis": "学界通行（比较心理学／认知科学）；首见 comparative-cognition；未标审定"
+        },
+        {
+          "key": "morgan’s canon",
+          "translation": "摩根法则",
+          "definition": "解释动物行为时须优先采用较低心理能力的取舍原则。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cognition；关联：adaptation",
+          "anchor": "comparative-cognition",
+          "basis": "比较心理学解释原则；WebSearch 核证 2026-12-10（百度百科“摩根法则”条；亦见“摩庚氏标准”“摩尔根法则”）；多形择一，取“摩根法则”"
+        },
+        {
+          "key": "cognitive traits",
+          "translation": "认知特质",
+          "definition": "可跨情境稳定表现、用于比较物种差异的心理特征。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cognition；关联：evolution",
+          "anchor": "comparative-cognition",
+          "basis": "学界通行（比较认知方法学）；首见 comparative-cognition；指可跨情境稳定比较的心理特征；未标审定"
+        }
+      ]
+    },
+    "cugoano": {
+      "new_terms": [
+        {
+          "key": "atlantic slavery",
+          "translation": "大西洋奴隶制",
+          "definition": "十六至十九世纪跨大西洋贩运非洲人的强制劳动制度。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：colonialism",
+          "anchor": "cugoano",
+          "basis": "学界通行（大西洋史／非洲裔哲学）；首见 cugoano；亦作“大西洋奴隶贸易制度”，取短式；未标审定"
+        },
+        {
+          "key": "ius gentium",
+          "translation": "万民法",
+          "definition": "罗马法中适用于一切民族、由自然理性衍生的规则体系。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：sovereignty",
+          "anchor": "cugoano",
+          "basis": "罗马法通行译名；首见 cugoano；本篇与自然法并论；未标审定"
+        },
+        {
+          "key": "penal slavery",
+          "translation": "惩罚性奴役",
+          "definition": "以刑罚为名将罪犯置于强制劳动与人身支配之下的制度。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：culpability",
+          "anchor": "cugoano",
+          "basis": "学界通行（奴隶制史与法哲学）；首见 cugoano；指以刑罚为名的强制劳动制度；未标审定"
+        }
+      ]
+    },
+    "cusanus": {
+      "new_terms": [
+        {
+          "key": "learned ignorance",
+          "translation": "有学识的无知",
+          "definition": "自知理性不能把握无限者、由此转向否定神学的认知态度。",
+          "subject_field": "西方哲学史.文艺复兴与宗教改革",
+          "relation": "关联：Neoplatonism",
+          "anchor": "cusanus",
+          "basis": "库萨核心命题；WebSearch 核证 2026-12-10（商务印书馆《论有学识的无知》尹大贻、朱新民译本；百度百科同名条；TJU 哲学家辞典“库萨的尼古拉”）；候选池误标 person"
+        },
+        {
+          "key": "absolute maximum",
+          "translation": "绝对极大",
+          "definition": "库萨用以称上帝、谓其超越一切比较而无以复加的概念。",
+          "subject_field": "西方哲学史.文艺复兴与宗教改革",
+          "relation": "关联：infinite；关联：Neoplatonism",
+          "anchor": "cusanus",
+          "basis": "库萨用以称上帝的用语；WebSearch 核证 2026-12-10（商务印书馆译本目录“论上帝是绝对的极大”；柯瓦雷《从封闭世界到无限宇宙》中译同）；亦作“绝对的极大”，取短式"
+        },
+        {
+          "key": "enfolding unfolding",
+          "translation": "折叠与展开",
+          "definition": "万物在神中潜存并向外显现为杂多的双向运动。",
+          "subject_field": "西方哲学史.文艺复兴与宗教改革",
+          "relation": "关联：Neoplatonism",
+          "anchor": "cusanus",
+          "basis": "库萨宇宙论机制（complicatio／explicatio）；WebSearch 核证 2026-12-10（柯瓦雷《从封闭世界到无限宇宙》中译作“折卷起来／展开”；TJU 哲学家辞典作“折叠”到“展开”）；取“折叠与展开”"
+        }
+      ]
+    },
+    "consequentialism": {
+      "new_terms": [
+        {
+          "key": "classic utilitarianism",
+          "translation": "古典功利主义",
+          "definition": "边沁与密尔所立、以行为后果的快乐总量为评价标准的学说。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "上位：utilitarianism；关联：well-being",
+          "anchor": "consequentialism",
+          "basis": "学界通行（边沁、密尔）；首见 consequentialism；与规则后果论等对举；未标审定"
+        },
+        {
+          "key": "maximize utility",
+          "translation": "最大化效用",
+          "definition": "在可选行为中择取总体福利最大者的实践要求。",
+          "subject_field": "价值理论.规范伦理学",
+          "relation": "关联：utilitarianism；关联：consequentialism",
+          "anchor": "consequentialism",
+          "basis": "学界通行（功利主义与实践理性）；首见 consequentialism；直译；未标审定"
+        },
+        {
+          "key": "experience machine",
+          "translation": "体验机",
+          "definition": "诺齐克设想、可模拟任何愉悦经历以检验价值是否仅系于体验的装置。",
+          "subject_field": "价值理论.价值论",
+          "relation": "关联：well-being；关联：utilitarianism",
+          "anchor": "consequentialism",
+          "basis": "诺齐克思想实验通行译名；首见 consequentialism；亦作“经验机器”，取“体验机”；未标审定"
+        }
+      ]
+    },
+    "consciousness-17th": {
+      "new_terms": [
+        {
+          "key": "reflective act",
+          "translation": "反思行为",
+          "definition": "心灵转向自身先前知觉或思想并加以把握的活动。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：consciousness；关联：self-consciousness",
+          "anchor": "consciousness-17th",
+          "basis": "学界通行（十七世纪意识理论，reflexive act）；首见 consciousness-17th；指心灵转向自身先前思想的活动；未标审定"
+        },
+        {
+          "key": "representational theory",
+          "translation": "表象理论",
+          "definition": "以心理状态具有表征内容来解释意识性质的立场。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：intentionality；关联：consciousness",
+          "anchor": "consciousness-17th",
+          "basis": "学界通行（心灵哲学史）；首见 consciousness-17th；指以表征内容解释意识性质的立场；未标审定"
+        }
+      ]
+    },
+    "cognition-animal": {
+      "new_terms": [
+        {
+          "key": "animal cognition",
+          "translation": "动物认知",
+          "definition": "对非人动物的知觉、记忆、推理与交流能力的研究。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cognition；关联：evolution",
+          "anchor": "cognition-animal",
+          "basis": "学界通行（认知科学哲学）；首见 cognition-animal；候选池误标 person，按术语登记；未标审定"
+        },
+        {
+          "key": "msr test",
+          "translation": "镜像自我识别测验",
+          "definition": "观察个体是否对镜中自身影像作出自我指向反应的方法。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：cognition",
+          "anchor": "cognition-animal",
+          "basis": "比较心理学通行译法（mirror self-recognition test）；首见 cognition-animal；未标审定"
+        },
+        {
+          "key": "intentional communication",
+          "translation": "意向性交流",
+          "definition": "发送者有意识地以信号影响接收者心理状态的传递行为。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：intentionality；关联：cognition",
+          "anchor": "cognition-animal",
+          "basis": "学界通行（比较认知／语言演化）；首见 cognition-animal；指有意识地以信号影响他者心理状态；未标审定"
+        }
+      ]
+    },
+    "creation-conservation": {
+      "new_terms": [
+        {
+          "key": "continuous creation theory",
+          "translation": "持续创造论",
+          "definition": "主张上帝每一时刻都在维系并产生受造物的神学论题。",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "关联：providence；关联：efficient cause",
+          "anchor": "creation-conservation",
+          "basis": "学界通行（宗教哲学，continuous creation）；首见 creation-conservation；指上帝每一时刻维系受造物；未标审定"
+        },
+        {
+          "key": "sole-source thesis",
+          "translation": "唯一来源论题",
+          "definition": "谓受造物的存在与持续皆仅出自上帝一因的主张。",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "关联：providence；关联：efficient cause",
+          "anchor": "creation-conservation",
+          "basis": "本篇专名义（Vander Laan）；首见 creation-conservation；指受造物存在与持续皆仅出自上帝一因；未标审定"
+        },
+        {
+          "key": "same-action thesis",
+          "translation": "同一行动论题",
+          "definition": "谓创造与保全在上帝一侧并非两个不同行动的论题。",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "关联：providence",
+          "anchor": "creation-conservation",
+          "basis": "本篇专名义；首见 creation-conservation；指创造与保全在上帝一侧并非两个行动；未标审定"
+        }
+      ]
+    },
+    "computability": {
+      "new_terms": [
+        {
+          "key": "primitive recursion",
+          "translation": "原始递归",
+          "definition": "由零函数与后继函数经代入、递归生成函数的方式。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：recursive function；关联：computability theory",
+          "anchor": "computability",
+          "basis": "可计算性理论通行译名；首见 computability；候选池误标 person，按术语登记；未标审定"
+        },
+        {
+          "key": "incompleteness theorem",
+          "translation": "不完全性定理",
+          "definition": "哥德尔证明足够强的形式系统存在不可证命题的结果。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：proof theory；关联：axiom",
+          "anchor": "computability",
+          "basis": "数理逻辑通行译名（哥德尔）；首见 computability；候选池误标 person；未标审定"
+        },
+        {
+          "key": "computational complexity",
+          "translation": "计算复杂性",
+          "definition": "以所需时间与空间资源度量问题求解难度的理论。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：computation；关联：algorithm",
+          "anchor": "computability",
+          "basis": "通行译名（计算理论）；首见 computability；候选池误标 person，按术语登记；未标审定"
+        }
+      ]
+    },
+    "cosmology-30s": {
+      "new_terms": [
+        {
+          "key": "steady state",
+          "translation": "稳恒态",
+          "definition": "宇宙密度与平均性质不随时间改变的宇宙模型。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：cosmology",
+          "anchor": "cosmology-30s",
+          "basis": "宇宙学通行译名（steady state theory）；首见 cosmology-30s；候选池误标 person，按术语登记；未标审定"
+        },
+        {
+          "key": "milne’s methods",
+          "translation": "米尔恩方法",
+          "definition": "米尔恩以运动学相对性另立宇宙学推演程序的诸种做法。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "上位：cosmology",
+          "anchor": "cosmology-30s",
+          "basis": "本篇专名义（米尔恩运动学相对论宇宙学做法）；首见 cosmology-30s；Milne 通行译“米尔恩”；未标审定"
+        },
+        {
+          "key": "modern aristotelianism",
+          "translation": "现代亚里士多德主义",
+          "definition": "二十世纪以亚里士多德式实体与目的概念重建哲学的努力。",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：substance；关联：potentiality",
+          "anchor": "cosmology-30s",
+          "basis": "学界通行（二十世纪亚里士多德主义复兴）；首见 cosmology-30s；候选池误标 person，按术语登记；未标审定"
+        }
+      ]
+    }
+  },
+  "note": "new_terms 以实际写入 TBX 为准（键存在于库内且该片标 registered）。"
+}

@@ -1,0 +1,16 @@
+== T084 并发一致性 2026-12-05T15:00:05Z cores=4
+\08d5a77607af9ede11bbeafd265ad687 *C:\\Users\\ykla\\AppData\\Local/Temp/b4-check-1.json
+\08d5a77607af9ede11bbeafd265ad687 *C:\\Users\\ykla\\AppData\\Local/Temp/b4-check-4.json
+\08d5a77607af9ede11bbeafd265ad687 *C:\\Users\\ykla\\AppData\\Local/Temp/b4-check-8.json
+\05f78504ed5bd0885fe84cdf376d89c6 *C:\\Users\\ykla\\AppData\\Local/Temp/b4-render-1.json
+\05f78504ed5bd0885fe84cdf376d89c6 *C:\\Users\\ykla\\AppData\\Local/Temp/b4-render-4.json
+\05f78504ed5bd0885fe84cdf376d89c6 *C:\\Users\\ykla\\AppData\\Local/Temp/b4-render-8.json
+-- check outputs:
+{
+  "tool": "sep",
+  "command": "termbase check",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+jobs=1 ms=1173
+jobs=4 ms=1420

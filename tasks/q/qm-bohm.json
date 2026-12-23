@@ -1,0 +1,19 @@
+{
+  "slug": "qm-bohm",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-08T18:26:08Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 20, 2025",
+    "archive_edition": "Fall 2025",
+    "sha256": "f1465138a4fc510d93667132d5e58db8a06491ccd3b2fbcb9435a8ff43adb0a4"
+  },
+  "zh_docs": [
+    "zh/q/qm-bohm.md"
+  ],
+  "scope_files": [
+    "en/q/qm-bohm.md"
+  ]
+}

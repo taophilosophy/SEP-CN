@@ -1,0 +1,27 @@
+{
+ "artifacts": [],
+ "command": [],
+ "commit": "a2dba106811beddddf5b1164fae22debbc63c829",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "measure_audit",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-02T10:03:33+08:00",
+ "result_schema": {
+  "required": [
+   "schema",
+   "files",
+   "problems"
+  ],
+  "type": "object"
+ },
+ "sep_command": [
+  "audit",
+  "measure",
+  "--all"
+ ],
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

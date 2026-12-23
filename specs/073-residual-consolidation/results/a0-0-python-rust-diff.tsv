@@ -1,0 +1,196 @@
+path	class	batch	changed_since_parity	postport_commits	current_parity	consumers_note	disposition	deletion	date
+tools/__init__.py	退役豁免	T041	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/axis_lib.py	已替换未删	T039	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/baseline_audit.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/bench_check_all.py	退役豁免	T038	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/biblio_audit.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/build_term_pair_index.py	已替换未删	T036	no		sep registry pair-index：records/by_key/en/cn＋std 四部深等（167947/22365/171337/124796；std 3911）		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/campaign.py	已替换未删	T038	yes	3545242b4	status：27 批/1875/done 11/pct 0.6 一致（T068 19 步基线）	安全写路径加固（非语义）	已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/catalog_drift.py	已替换未删	T031	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_academic.py	已替换未删	T035	yes	c9783ea4c,3f1f8cae5	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_all.py	部分替换	T035	yes	846b81955,046d5c6fd	27 门键集合与 sep check --list-gates 逐键相等；test_check_all 已迁 Rust 源 4/4 绿		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/check_catalog_network.py	已替换未删	T031	no		G2 口径差已修（Rust G2 改 gen_en_summary）；五门复验全绿与 Python 同		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/check_citation_overlap.py	台账外		?		q_layer 75/hits 0/details 0 同；TBX 计数口径差（items 29932 vs entries 14966）登记		台账外补录→删除	2026-12-11 已删	2026-12-11
+tools/check_doc_shape.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_doc_size.py	已替换未删	T035	no	3f1f8cae5	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_en_patches.py	已替换未删	T033	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_format_closure.py	已替换未删	T035	yes	241cebeb6	12-11 判据已迁 Rust；全库 2424 件双端 0/0（待本轮 release 复跑）		Rust 跟随修正完成；删除待 A3.1	A3.1	2026-12-11
+tools/check_governance.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_images.py	已替换未删	T035	yes	3545242b4,1b86a8ee3,f548ae029,8b8ee160f,08a87335d	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/check_junk.py	已替换未删	T035	yes	a84688346,d3f9f3eb8	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_layout.py	已替换未删	T035	yes	461d39f5f	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/check_math.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_math_zh.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_model_registry.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_mulu_s.py	已替换未删	T035	no		sep check mulu：broken/not_in_summary/title_diff/duplicates/empty/hard 全 0		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/check_pairs.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_prose.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_qa_scorecard.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_quotes.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_render_artifacts.py	已替换未删	T033	no		双端 pages 0/artifacts 0（当前无 dist）		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/check_risk_matrix.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_stages.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_standard_monitor.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_style.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_summary.py	已替换未删	T035	yes	3545242b4	golden check_summary 绿；Rust 无 --sync-headers（H1 同步工作流）	安全写路径加固（非语义）	缓删（能力缺口）	待 Rust --sync-headers 或工作流退役	2026-12-11
+tools/check_t175.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_tables_images.py	已替换未删	T035	yes	141bf9089,08a87335d	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/check_taskfile_invariant.py	已替换未删	T034	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_term_anchor.py	台账外		?		total 10030/zero_hit 76/threshold 2.0/ok true 同；rate 精度与字段名差异登记		台账外补录→删除	2026-12-11 已删	2026-12-11
+tools/check_term_concepts.py	已替换未删	T036	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_term_pool.py	已替换未删	T036	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_terms.py	已替换未删	T036	yes	732b448b0,100e2fa03	golden 重录后 dangling 0 vs 15、warnings 143 vs 132（真实缺口）	安全写路径加固（非语义）	Rust 跟随修正未完成	修复后删（I 组硬门用 Rust，不影响 I）	2026-12-11
+tools/check_v2.py	已替换未删	T035	no	4a51732e7	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/check_yuanwen_fidelity.py	已替换未删	T032	no		golden check_fidelity/check_fidelity_deep 绿；test_yuanwen_fidelity 消费		删除待 A3.1	A3.1	2026-12-11
+tools/cite_audit.py	已替换未删	T035	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/clean.py	已替换未删	T038	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/cnki_query.py	退役豁免	T037	yes		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/common.py	已替换未删	T039	yes	681b91302,461d39f5f,100e2fa03	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/compare.py	已替换未删	T034	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/compose_from_ledger.py	退役豁免	T034	yes		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/detect_updates.py	已替换未删	T034	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/divergence.py	已替换未删	T033	yes	86d50aeb3,44c242c48	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/drift_scan.py	已替换未删	T033	no		--limit 3 双端 total 3/unchanged 2/changed 1（2026-12-11 联网）		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/en_integrity.py	已替换未删	T033	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/en_patch_lib.py	已替换未删	T033	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/en_source_audit.py	已替换未删	T033	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/extract_text.py	已替换未删	T032	no		随 yuanwen 链；test_common 消费		删除待 A3.1	A3.1	2026-12-11
+tools/fetch.py	部分替换	T031	yes	3545242b4	报告称 parity 已过（A2.2/A2.5/A2.7）；对件删除待消费者	安全写路径加固（非语义）	部分替换	A3.1	2026-12-11
+tools/fetch_all.py	部分替换	T031	no		报告称 parity 已过（A2.2/A2.5/A2.7）；对件删除待消费者		部分替换	A3.1	2026-12-11
+tools/fetch_audit.py	已替换未删	T031	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/fetch_catalog.py	已替换未删	T031	no		golden fetch_catalog_parse 通过（parse-only）；--snapshot-only 由 sep fetch catalog 承接		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/fetch_entry.py	已替换未删	T031	yes	100e2fa03	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/gen_en_summary.py	已替换未删	T033	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/golden/fixtures/fake_tool.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/golden/run_golden.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/grammar_audit.py	已替换未删	T035	yes	3545242b4,461d39f5f	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/indep_review.py	退役豁免	T035	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/journal_lib.py	已替换未删	T034	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/journal_migrate.py	已替换未删	T034	yes	3545242b4,141bf9089	dry-run 双端 tasks 1875/events 3751/done 11/synthetic 1875	安全写路径加固（非语义）	已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/journal_view.py	已替换未删	T034	no		total 1875/core_done 11/mandatory 11/saturate 0；node_count 16 项一致		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/logic_audit.py	已替换未删	T035	yes	3545242b4	golden 重录后 Rust candidates 42 vs Python 54（真实缺口）	安全写路径加固（非语义）	Rust 跟随修正未完成	修复后删（A3.1 前）	2026-12-11
+tools/mandatory_backfill.py	已替换未删	T038	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/measure_audit.py	已替换未删	T035	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/mech_audit.py	已替换未删	T038	yes	461d39f5f	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/migrate_exec.py	退役豁免	T034	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/migrate_state_names.py	退役豁免	T034	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/naming_lib.py	已替换未删	T039	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/net_guard.py	已替换未删	T039	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/parser.py	已替换未删	T032	no		随 yuanwen 链；当前 Python 输出为 oracle，Rust 已覆盖块切分		删除待 A3.1	A3.1	2026-12-11
+tools/patch_pack.py	退役豁免	T033	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/progress.py	已替换未删	T034	yes	3545242b4	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/punct_audit.py	已替换未删	T035	yes	3545242b4	golden 重录后 P-13 13 vs 17、issues 15 vs 19（真实缺口）	安全写路径加固（非语义）	Rust 跟随修正未完成	修复后删（A3.1 前）	2026-12-11
+tools/qa_sample.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/qchain.py	已替换未删	T035	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/rebuild_catalog.py	已替换未删	T031	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/rebuild_dir.py	退役豁免	T033	yes		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/regex_audit.py	退役豁免	T035	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/register_audit.py	已替换未删	T035	yes	3545242b4	golden 重录后 issues 6 vs 10（真实缺口）	安全写路径加固（非语义）	Rust 跟随修正未完成	修复后删（A3.1 前）	2026-12-11
+tools/register_lib.py	已替换未删	T039	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/registry_azsort.py	已替换未删	T036	yes	461d39f5f	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/repair_loop.py	退役豁免	T034	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/replay_state.py	已替换未删	T034	no		classes 2：done-not-evented 11/no-journal-evidence 1864		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/roundtrip_drift.py	已替换未删	T033	no		同 fresh/baseline 产物，JSON 逐字段全等（changed false）		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/spec_index.py	已替换未删	T031	yes	3545242b4	双端 --check 均 exit 1（同一不一致）	安全写路径加固（非语义）	已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/stage_of.py	已替换未删	T034	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/standards_table.py	已替换未删	T038	yes	3545242b4	双端 --check exit 0（matches true/cited 90）	安全写路径加固（非语义）	已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/summary_sync.py	已替换未删	T031	yes	732b448b0	report：add 0/remove 0/mapped 1875/verdict 路径一致	安全写路径加固（非语义）	已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/sync_guard.py	已替换未删	T038	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/sync_official_snapshot.py	已替换未删	T031	no		双端 changed false/written false		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/task_ops.py	部分替换	T034	no		报告称 parity 已过（A2.2/A2.5/A2.7）；对件删除待消费者		部分替换	A3.1	2026-12-11
+tools/term_audit.py	已替换未删	T036	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/term_coverage.py	已替换未删	T036	no		Python 根级路径失效扫 0 件（无效 oracle）；Rust 有效 14 词条/15007 行/698 缺口		Python 改动无效→删除	2026-12-11 已删	2026-12-11
+tools/term_flow.py	已替换未删	T036	yes	3545242b4,d9a0a5b4a	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/term_grade.py	已替换未删	T036	yes	100e2fa03	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/term_harvest.py	部分替换	T036	yes	100e2fa03	报告称 parity 已过（A2.2/A2.5/A2.7）；对件删除待消费者	安全写路径加固（非语义）	部分替换	A3.1	2026-12-11
+tools/term_pairing.py	已替换未删	T036	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/term_prescreen.py	已替换未删	T036	yes	100e2fa03	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）	安全写路径加固（非语义）	已替换未删	待 A3.1	2026-12-11
+tools/term_relations.py	已替换未删	T036	yes	f0596aaea,3cf2d7c11,ee6e08794	双端报告 416142 字节逐字节相等（sha256 c6f43b68…）		已替换未删→删除	2026-12-11 已删	2026-12-11
+tools/termonline_token.py	无替换件	T037	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/__init__.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/contained_io.py	台账外		?		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/tests/test_adr0063.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_axis_gap_cases.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_biblio_audit.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_catalog_drift.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_academic.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_all.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_doc_size.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_images.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_junk.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_layout.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_math.py	已替换未删	T040	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/tests/test_check_math_zh.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_pairs_rules.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_prose.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_quotes.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_stages.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_style.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_summary_counts.py	台账外		?		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/tests/test_check_summary_headers.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_summary_nav.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_tables_images.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_taskfile_invariant.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_terms.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_terms_person_terminal.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_check_v2.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_cite_audit.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_clean.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_cnki_query.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_common.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_compare.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_divergence.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_doc_shape.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_en_integrity.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_en_patch_pool.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_en_patch_reverse.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_en_patches_dir.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_en_source_audit.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_fetch_all.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_fetch_audit.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_fetch_entry.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_format_closure.py	已替换未删	T040	yes	241cebeb6	parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/tests/test_gen_en_summary.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_golden.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_governance.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_greek_style.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_logic_scope.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_mandatory_backfill.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_measure_audit.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_mech_audit.py	已替换未删	T040	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/tests/test_model_registry.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_naming.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_patch_codec.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_progress.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_punct_audit.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_qa_sample.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_qa_scorecard.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_rebuild_catalog.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_register_audit.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_register_lib.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_registry_azsort.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_risk_matrix.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_rust_parity.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_security_hardening.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_six_axis.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_stage_of.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_standard_monitor.py	已替换未删	T040	no		parity 于批次报告留档；本会话未单列复跑（文件自 parity 未变）		已替换未删	待 A3.1	2026-12-11
+tools/tests/test_sync_guard.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_t175.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_task_ops.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_audit.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_concepts.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_flow_quotes.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_grade.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_harvest.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_pairing.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_term_prescreen.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_yuanwen.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_yuanwen_backslash.py	无替换件	T040	no		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tests/test_yuanwen_fidelity.py	无替换件	T040	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tl_browser_batch.py	无替换件	T037	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tl_crawler.py	无替换件	T037	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/tl_jwt_crawl.py	无替换件	T037	yes		无 Rust 替换件（测试/golden/术语在线四件）		留 A3.1／A3.2／A2.8	—	2026-12-11
+tools/wipe_history.py	退役豁免	T034	no		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/wipe_translations.py	退役豁免	T034	yes		retire（ADR 既有裁定）		留 A3.2	—	2026-12-11
+tools/yuanwen.py	已替换未删	T032	yes	caef09b6e,faa7a68e0,afa3def66,a41241162,3545242b4,3757bd8eb	12-10/12-11 宏展开＋prooftree＋平衡公式已补 Rust；en 树混合归一态，--normalize 917/1875 全等；括号转义 Rust 按 rules/01 更严		Rust 跟随修正完成；删除待 A3.1	A3.1 测试迁移＋全量归一决策	2026-12-11

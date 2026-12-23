@@ -1,0 +1,31 @@
+{
+ "artifacts": [],
+ "command": [],
+ "commit": "273f25195e4e8f17399e1bd1e9f7568639eec9db",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [
+  "generated_at"
+ ],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "catalog_drift",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-11T15:37:17+08:00",
+ "result_schema": {
+  "required": [
+   "generated_at",
+   "upstream",
+   "catalog",
+   "local",
+   "changed"
+  ],
+  "type": "object"
+ },
+ "sep_command": [
+  "fetch",
+  "drift",
+  "--latest"
+ ],
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

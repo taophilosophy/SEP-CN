@@ -1,0 +1,27 @@
+{
+ "exit_code": 1,
+ "stdout_json": {
+  "files": 1,
+  "issues": [
+   {
+    "path": "tools/golden/fixtures/en-lint/md004.md",
+    "line": 3,
+    "rule": "MD004",
+    "detail": "无序列表应用星号 `*`"
+   },
+   {
+    "path": "tools/golden/fixtures/en-lint/md004.md",
+    "line": 5,
+    "rule": "MD004",
+    "detail": "无序列表应用星号 `*`"
+   }
+  ],
+  "missing": [],
+  "known_missing": [],
+  "new_missing": [],
+  "anchors_unverified": 0,
+  "anchors_missing": [],
+  "strict": false,
+  "pass": false
+ }
+}

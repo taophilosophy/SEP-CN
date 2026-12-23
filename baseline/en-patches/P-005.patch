@@ -1,0 +1,21 @@
+# SEP-CN 格式层补丁正本（ADR-0062/0063）——一补丁一文件，本目录即事实源。
+# 行锚定：find/replace 取整行并带上下文；命中计数必须等于 expect，失配即该件转换硬失败。
+# id: P-005
+# slug: augustine
+# file: html/augustine/index.html
+# expect: 1
+# category: 格式层（结构错位）
+# origin: upstream-typo
+# source: en-errata.md §十二 格式层
+# created: 2026-11-26
+--- a/html/augustine/index.html
++++ b/html/augustine/index.html
+@@ -2789,7 +2789,7 @@ Trap&eacute; et al. (eds.), Roma: Citt&agrave; Nuova Editrice,
+ 
+ <li>
+ 
+-<h4>Spanish</h4> </li>
++</ul> <h4>Spanish</h4> <ul class="hanging">
+ 
+ <li>[<em>BAC</em>] <em>Obras completas de San Agust&iacute;n.
+ Edici&oacute;n biling&uuml;e (Biblioteca de Autores Cristianos)</em>,

@@ -1,0 +1,33 @@
+{
+ "artifacts": [],
+ "command": [],
+ "commit": "6a3f1f27c79e2bc4e2c721764eebeac93f2569b5",
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [],
+ "exit_code": 0,
+ "float_tolerance": 0,
+ "name": "check_fidelity_deep",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "recorded_at": "2026-12-07T19:24:12+08:00",
+ "result_schema": {
+  "required": [
+   "checked",
+   "deep_checked",
+   "math_asymmetric",
+   "issues",
+   "issue_total"
+  ],
+  "type": "object"
+ },
+ "sep_command": [
+  "check",
+  "fidelity",
+  "--deep",
+  "--letter",
+  "a",
+  "--limit",
+  "10"
+ ],
+ "timeout": 300,
+ "tool_version": "3.15.2"
+}

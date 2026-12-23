@@ -1,0 +1,25 @@
+# 在 GitHub 页面正确显示统计信息
+*.md linguist-vendored=false
+*.md linguist-generated=false
+*.md linguist-documentation=false
+*.md linguist-detectable=true
+# 默认启用文本自动规范化并统一 LF（Windows CI 检出不得转 CRLF）
+* text=auto eol=lf
+# 明确指定 Markdown / 文本使用 LF
+*.md  text eol=lf
+*.txt text eol=lf
+*.py  text eol=lf
+*.sh  text eol=lf
+*.yml text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+.gitignore text eol=lf
+.textlintrc text eol=lf
+.autocorrectrc text eol=lf
+LICENSE text eol=lf
+.yamllint text eol=lf
+# 上游原始 SVG 逐字节冻结（含 CRLF）：禁止 text=auto 归一化在后续 add/renormalize 时改写字节
+# （会破坏 baseline 原始钉；两文件副本逐字节相同，2026-12-21 审计复核）。
+html/biology-developmental/Figure5.svg -text
+en/assets/biology-developmental/Figure5.svg -text

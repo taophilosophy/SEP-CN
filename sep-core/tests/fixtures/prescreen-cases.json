@@ -1,0 +1,1685 @@
+{
+ "source": "tools/term_prescreen.py classify",
+ "cases": [
+  {
+   "en": "b. For",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "b. The",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Yahyà ibn Yusuf Ibn Tashfin",
+   "type": "arabic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "Abū al-Walīd Muḥammad ibn Aḥmad Ibn Rushd",
+   "type": "arabic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "Abu Nasr al-Fath Ibn Muhammad Ibn Khaqan",
+   "type": "arabic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "Ali Ibn Yusuf Ibn Tashfin",
+   "type": "arabic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "ibn Yusuf Ibn Tashfin",
+   "type": "arabic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "Thābit b. Qurra",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Hasan ʿAlī b. Hārūn al-Zanjānī",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Zayd b. Rifāʿa",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Ali b. Abi Talib",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Gershom b. Solomon",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Ibn Tibbon",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ken Binmore",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ibn Mattawayh",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ibn Hawshab",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ibn Khaqan-Q",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "al-Maṭālib al-ʿĀliyah",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Abdallāh Zunuzī",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ibn Jabirul",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Binswanger Clinic",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Zaki al-Din al-Birzali",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "al-Kindī RAKAF",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Like al-Naẓẓām",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Imām al-Ḥaramayn al-Juwaynī",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Joseph Ibn Aqnin",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Kitab al-Hadiqa",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "是非",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "知",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "利",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "有",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "成",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "五行",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "為",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "一",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "而",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "自然從於觀行、相似以入分證",
+   "type": "cjk",
+   "cat": "残渣:句子级",
+   "reason": "汉字串 >8 字（句子级）"
+  },
+  {
+   "en": "一二三",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "於",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "有若",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "是而然",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "所以然之故",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "理",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "推",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "噬嗑",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "經方",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "形貌",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "為諸經之王",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "周易本義",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "勢",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "保精",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "國",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "子夏",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "天主",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "芸道",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "靜坐存心",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "份",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "глотать",
+   "type": "cyrillic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "лгать",
+   "type": "cyrillic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "मानसार",
+   "type": "devanagari",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "über die",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Śāntarakṣita argues",
+   "type": "foreign",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "logic Väänänen väänänen-",
+   "type": "foreign",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "distinction biàn",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Begründung der",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "kalām view",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "conceptual consideration iʿtibār",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "gödel- Gödel",
+   "type": "foreign",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "example Poincaré",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Gödel originally",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Böckenförde böckenförde-",
+   "type": "foreign",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "itself Leśniewski",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "arising pratītyasamutpāda",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "intelligence noēsis",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Jñānagarbha explains",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Dao",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ṛgveda",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "vichār",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "technitês",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Gemüthsbewegungen",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Gegenständlichkeit",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Śrīgupta’s Introduction",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "way young",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "genê tôn katêgoriôn",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Geometrie und Erfahrung",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Forderung",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ausbildung",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Yang Väänänen",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Beltrán Vergara Silva",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "pièces d’occasion",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "κ,λ",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "ᾅδης",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "δημιουργὸς",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "ἀδοξάστως",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "φρονησις",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "τὰ πρός τι",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "σμος",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "δάπτοντες",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ἀπορίαι καὶ λύσεις",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "συμπτώματα",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "πήληξ",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "γενεθλιαλογία",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "λέγων",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "μεταξύ",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "ιδέα",
+   "type": "greek",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "אלפכר",
+   "type": "hebrew",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "יהוה",
+   "type": "hebrew",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "determinism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "retributivism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "antagonism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "cynicism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "naturalisms",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "libertinism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "non-determinism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "anti-representationalism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "mechanicism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "anti-dogmatism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "specialism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "memory-scepticism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "synchronisms",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "universalisms",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "inclinationism",
+   "type": "ism",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "right",
+   "type": "italic",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "whole",
+   "type": "italic",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "identical",
+   "type": "italic",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "partial computable function",
+   "type": "italic",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "partly",
+   "type": "italic",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "Quaest Top",
+   "type": "italic",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "Human All Too Human",
+   "type": "italic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "for-",
+   "type": "italic",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "kind iff any",
+   "type": "italic",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "Reject PLC-",
+   "type": "italic",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "Caretta caretta",
+   "type": "italic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "Reed Reed",
+   "type": "italic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "implies not-",
+   "type": "italic",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "partial predicate",
+   "type": "italic",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "l’art pour l’art",
+   "type": "italic",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "priori",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Descent of Man",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "LH",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "episodic",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "modus significandi",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Book of Poetry",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "independence model",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Fisherian gradualism",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "attributor theory",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "causal quantum theories",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Blur",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Kepler's Geometrical Cosmology",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "rule-based",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "wirkliche Wesen",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Athenaeumsfragment",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Possible Worlds",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Pope John",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Scottish Philosophy",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Evolutionary Synthesis",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Unextended Complexes",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Jorge Millas",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Van Kerkhove",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ordinal Independence",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Wightman QFT",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Digital Services",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Christopher Wren",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Johnson King",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Chance Trust",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "García Deister",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Expert Consensus",
+   "type": "person",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "cdot cdot",
+   "type": "phrase",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "psi rightarrow",
+   "type": "phrase",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "now widely",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "amp neg amp",
+   "type": "phrase",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "Chang chang-",
+   "type": "phrase",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "Sider sider-",
+   "type": "phrase",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "O’Neill o’neill-",
+   "type": "phrase",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "fully explained",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "nature note-",
+   "type": "phrase",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "many generations",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "Tadros tadros-",
+   "type": "phrase",
+   "cat": "残渣:连字符",
+   "reason": "连字符截断残片"
+  },
+  {
+   "en": "many languages",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "partial information",
+   "type": "phrase",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "neg textrm",
+   "type": "phrase",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "merely theoretical",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "human beings",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "unmoved mover",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "abstract ideas",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "positive liberty",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Jewish people",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "per cent",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "world beyond",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "concrete reality",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "best account",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "related phenomena",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "alternative conceptions",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "analogical inference",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "within human",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "morally relevant features",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "negative emotional",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "rule",
+   "type": "quoted",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "universal",
+   "type": "quoted",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "word",
+   "type": "quoted",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "Socrates is wise",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "Zayd’s declarative is true",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "click click click",
+   "type": "quoted",
+   "cat": "残渣:重复",
+   "reason": "同一词元重复 ≥3 次（解析残片）"
+  },
+  {
+   "en": "top down",
+   "type": "quoted",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "Everything is false",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "negation of the negation",
+   "type": "quoted",
+   "cat": "残渣:重复",
+   "reason": "词干重复残片"
+  },
+  {
+   "en": "Tweety is bird",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "Socrates is white",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "White horses are horses",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "books are paperbacks",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "ket",
+   "type": "quoted",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "Pegasus doesn’t exist",
+   "type": "quoted",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "mental properties",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "universal love",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "sympathy",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "relativist",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "ideal explanatory text",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "good sense",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "constructional systems",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "absolute loves",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Giorgione",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "civic hope",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "practical bearings",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "shallow explanations",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "shaping",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "sufficientness postulate",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "existence-entailing properties",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Life and Works",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Ammonius as Aristotelian Commentator",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Background and Scientific Context",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Syntax and parsing",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Knowledge of First Principles",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Characteristics of Chinese Ethics",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Game Theory and Contractarianism",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Necessary and Determinate Identities",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Trajectories in Kierkegaard Scholarship",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Quantifiers in Modal Logic",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Models and Theory",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Semeiotic and Logic",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "psychopathology supplement",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "paradoxes supplement",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "Objections to Stevenson’s Emotivism",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "biodiversity",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Atheism Materialism",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Consequentializing",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Flavors of Adaptationism",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Dispute with Kant",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Common Knowledge Attainable",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Motivations for Dialetheism",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Feyerabend’s Early Life",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Word on Method",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "lambert-auxerre",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Opinion Conviction Belief",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Constructing the Problem",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Classical Near-side Pragmatics",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Relevance of Newman",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Principles of Sociology",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "good",
+   "type": "quoted",
+   "cat": "泛词:单字",
+   "reason": "单字普通英语词"
+  },
+  {
+   "en": "supervenience",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Ṣadrā",
+   "type": "quoted",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Nō",
+   "type": "italic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "natural kind",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "good true",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "theory Instead",
+   "type": "phrase",
+   "cat": "泛词:搭配",
+   "reason": "通用搭配/全普通词"
+  },
+  {
+   "en": "\\langle x \\rangle",
+   "type": "phrase",
+   "cat": "残渣:latex",
+   "reason": "数学/LaTeX 命令残留"
+  },
+  {
+   "en": "the argument is valid",
+   "type": "phrase",
+   "cat": "泛词:子句片段",
+   "reason": "含系动词/助动词/报道动词（句子片段）"
+  },
+  {
+   "en": "之",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "单字古汉语虚词"
+  },
+  {
+   "en": "之乎者也",
+   "type": "cjk",
+   "cat": "残渣:cjk虚词",
+   "reason": "纯虚词/常用字串"
+  },
+  {
+   "en": "仁",
+   "type": "cjk",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Introduction",
+   "type": "topic",
+   "cat": "残渣:结构标题",
+   "reason": "结构标题（Introduction/Appendix 等）"
+  },
+  {
+   "en": "Descartes and Ethics",
+   "type": "topic",
+   "cat": "泛词:标题",
+   "reason": "标题/节名（结构词/连词/超长/supplement）"
+  },
+  {
+   "en": "problem of evil",
+   "type": "topic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Künne chap",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "Gödel’s inner model",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "disciple Kamalaśīla",
+   "type": "foreign",
+   "cat": "残渣:外语残片",
+   "reason": "英语普通词 + 原文混排（解析残片）"
+  },
+  {
+   "en": "b. For",
+   "type": "arabic",
+   "cat": "残渣:书目",
+   "reason": "书目缩写（b./p./ed. 等）"
+  },
+  {
+   "en": "Leiden: Brill",
+   "type": "arabic",
+   "cat": "残渣:出版社",
+   "reason": "含出版社/城市名（书目残片）"
+  },
+  {
+   "en": "al-Fārābī",
+   "type": "arabic",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "dasein",
+   "type": "foreign",
+   "cat": null,
+   "reason": ""
+  },
+  {
+   "en": "Being and Time",
+   "type": "phrase",
+   "cat": null,
+   "reason": ""
+  }
+ ]
+}

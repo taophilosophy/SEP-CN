@@ -1,0 +1,20 @@
+{
+  "slug": "buddhism-tiantai",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:00:59Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 13, 2022",
+    "archive_edition": "Summer 2026",
+    "sha256": "546a1a23ebfcda2990e2b75a06fcf416c4c9b4256adba5482bca11a6fcc9fcce"
+  },
+  "zh_docs": [
+    "zh/b/buddhism-tiantai.md"
+  ],
+  "scope_files": [
+    "en/b/buddhism-tiantai.md",
+    "en/b/buddhism-tiantai.four-teachings.md"
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "wave": "I-c",
+  "section": "c",
+  "batch": "b2",
+  "slice": "sq1",
+  "date": "2026-12-10",
+  "owner": "sq1",
+  "kind": "并行只读裁定 → 主代理串行写库",
+  "new_terms_total": 77,
+  "slugs": {
+    "carnap": {
+      "new_terms": [
+        {
+          "key": "individual constants",
+          "translation": "个体常项",
+          "definition": "形式语言中用来指称论域特定对象的初始符号，与谓词和变项分列。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "关联：first-order logic；关联：quantifier",
+          "anchor": "carnap.inductive-logic",
+          "basis": "学界通行（数理逻辑）；首见 carnap.inductive-logic（$L_N$ 以一列个体常项为基础）；与谓词、变项分列"
+        },
+        {
+          "key": "similarity circles",
+          "translation": "相似圈",
+          "definition": "准分析所得、由彼此相似且极大化的基本经验构成的类，为构造性质概念的起点。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：similarity；关联：phenomenalist constitution",
+          "anchor": "carnap.aufbau",
+          "basis": "《世界的逻辑构造》中译通行语（Ähnlichkeitskreise，准分析所得极大相似类）；原文见 carnap.methodology:71"
+        },
+        {
+          "key": "epsilon terms",
+          "translation": "ε 项",
+          "definition": "由希尔伯特 ε 算子作用于公式所得的指称词项，可在理论中替代存在量化。",
+          "subject_field": "科学、逻辑与数学.逻辑学与逻辑哲学",
+          "relation": "上位：epsilon calculus；关联：existential quantifier",
+          "anchor": "carnap.reconstruct-sci-theories",
+          "basis": "学界通行（希尔伯特 ε 算子；库内已有 ε 演算、ε 公理）；原文见 carnap.reconstruct-sci-theories:232"
+        }
+      ]
+    },
+    "consciousness-temporal": {
+      "new_terms": [
+        {
+          "key": "apparent motion",
+          "translation": "似动",
+          "definition": "静止画面快速连续呈现而被知觉为位移运动的现象，为电影模型所援引。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：temporal experience；关联：cinematic model",
+          "anchor": "consciousness-temporal",
+          "basis": "心理学通行（格式塔运动知觉研究，“似动现象”）；原文见 consciousness-temporal:807 脚注"
+        },
+        {
+          "key": "visible persistence",
+          "translation": "视觉持存",
+          "definition": "刺激撤除后视知觉痕迹在短时间内存留的现象，约持续数十至数百毫秒。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：temporal experience；关联：cinematic model",
+          "anchor": "consciousness-temporal.specious-present",
+          "basis": "汉语文献多作“图像持久性／视觉暂留”，本篇取“持存”以与滞留（retention）族分流；WebSearch 核证 2026-12-10（hci.top《人机交互手册》A1.30.1、百度百科“视觉暂留”）；多译法择一"
+        },
+        {
+          "key": "static snapshots",
+          "translation": "静态快照",
+          "definition": "电影模型所设想的彼此独立、不含内部变化的瞬间经验片段。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "上位：cinematic model；关联：temporal experience",
+          "anchor": "consciousness-temporal",
+          "basis": "学界通行（电影模型论战用语）；原文见 consciousness-temporal:225；与 specious present 对立"
+        }
+      ]
+    },
+    "chimeras": {
+      "new_terms": [
+        {
+          "key": "unnaturalness argument",
+          "translation": "不自然性论证",
+          "definition": "以造物跨越物种界限为不自然、故属不当为由的反对理由。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：chimera；关联：species",
+          "anchor": "chimeras",
+          "basis": "学界通行（生物伦理学）；原文见 chimeras:25（专节）；候选池误标 person，按术语登记"
+        },
+        {
+          "key": "dignity-grounding capacities",
+          "translation": "奠定尊严的能力",
+          "definition": "被视为赋予个体以人的尊严的那些认知与情感能力。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "上位：human dignity；关联：chimera",
+          "anchor": "chimeras",
+          "basis": "直译；篇中界定人的尊严源于某些认知与情感能力（chimeras:131）；首见 chimeras"
+        },
+        {
+          "key": "moral confusion argument",
+          "translation": "道德混乱论证",
+          "definition": "以造物会搅乱人兽界限的社会理解、故应禁止为由的论证。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：chimera；关联：species",
+          "anchor": "chimeras",
+          "basis": "学界通行（Robert／Baylis 用语）；原文见 chimeras:63（专节）"
+        }
+      ]
+    },
+    "computational-complexity": {
+      "new_terms": [
+        {
+          "key": "polynomial hierarchy",
+          "translation": "多项式层级",
+          "definition": "多项式时间图灵机交替使用存在与全称量词所定义的复杂性类的层级。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：complexity；关联：polynomial time",
+          "anchor": "computational-complexity",
+          "basis": "学界通行（计算复杂性，PH）；原文见 computational-complexity:319；候选池误标 person"
+        },
+        {
+          "key": "space complexity",
+          "translation": "空间复杂度",
+          "definition": "计算过程中图灵机纸带格子数随输入规模增长的函数度量。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "上位：complexity；关联：polynomial time",
+          "anchor": "computational-complexity",
+          "basis": "学界通行；原文见 computational-complexity:61；与 time complexity 对举"
+        },
+        {
+          "key": "cobham-edmonds thesis",
+          "translation": "科巴姆-埃德蒙兹论题",
+          "definition": "断言可有效计算的函数恰为多项式时间可计算函数的论题。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：polynomial time；关联：computability theory",
+          "anchor": "computational-complexity",
+          "basis": "多译法择一；WebSearch 核证 2026-12-10（Edgepedia 中文“艾伦·科巴姆”“杰克·埃德蒙兹”条与 jovanaeducation 术语页均作“科巴姆—埃德蒙兹论题”，亦作“库汉姆—爱德蒙茨论题”）"
+        }
+      ]
+    },
+    "common-good": {
+      "new_terms": [
+        {
+          "key": "common interests",
+          "translation": "共同利益",
+          "definition": "社群成员彼此共享、须由共同安排加以满足的那些利益。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：common good",
+          "anchor": "common-good",
+          "basis": "学界通行（政治哲学）；原文见 common-good:7（共同善所满足的共享利益）"
+        },
+        {
+          "key": "sectional interests",
+          "translation": "局部利益",
+          "definition": "特定群体或派系特有、未必与全体成员共享的利益。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：common good",
+          "anchor": "common-good",
+          "basis": "学界通行（政治哲学，与 common interests 对举）；原文见 common-good:111"
+        },
+        {
+          "key": "least advantaged",
+          "translation": "最不利者",
+          "definition": "罗尔斯式分配视角下处境最差的社会成员群体。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：common good；关联：equality",
+          "anchor": "common-good",
+          "basis": "罗尔斯学说通行汉译；原文见 common-good:119（差别原则语境）"
+        }
+      ]
+    },
+    "causation-physics": {
+      "new_terms": [
+        {
+          "key": "causal asymmetry",
+          "translation": "因果不对称性",
+          "definition": "因果关联在时间方向与解释顺序上表现出的单向特征。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：causal relation；关联：temporal passage",
+          "anchor": "causation-physics",
+          "basis": "学界通行（物理哲学）；原文见 causation-physics:172；与时间反演对称性对举"
+        },
+        {
+          "key": "green’s functions",
+          "translation": "格林函数",
+          "definition": "线性微分算子的逆核，用以由源项叠加出系统的响应。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：causal relation",
+          "anchor": "causation-physics",
+          "basis": "数学物理通行汉译；原文见 causation-physics:166（专节 2.5.2）；指系统对源项的响应核"
+        },
+        {
+          "key": "dominant cause",
+          "translation": "主导原因",
+          "definition": "诸多共同起作用的条件中对结果贡献最大、可用于解释结果的那一项。",
+          "subject_field": "科学、逻辑与数学.物理科学哲学",
+          "relation": "关联：causal relation",
+          "anchor": "causation-physics",
+          "basis": "学界通行（Frisch 用语）；原文见 causation-physics:52"
+        }
+      ]
+    },
+    "civil-rights": {
+      "new_terms": [
+        {
+          "key": "equal protection",
+          "translation": "平等保护",
+          "definition": "宪法要求法律对处于类似处境者给予同等对待的原则。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "上位：equality；关联：civil rights",
+          "anchor": "civil-rights",
+          "basis": "美国宪法学通行汉译（第十四修正案平等保护条款）；原文见 civil-rights:11；候选池误标 person"
+        },
+        {
+          "key": "antidiscrimination rights",
+          "translation": "反歧视权利",
+          "definition": "免受基于特定身份特征的差别对待的法定请求权。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：discrimination；关联：civil rights",
+          "anchor": "civil-rights",
+          "basis": "学界通行（美国民权法研究）；原文见 civil-rights:7；与库内 Antidiscrimination Principle＝反歧视原则 分列"
+        },
+        {
+          "key": "black codes",
+          "translation": "黑人法典",
+          "definition": "美国内战後南部各州限制黑人自由、迁徙与缔约的成文法规。",
+          "subject_field": "价值理论.法哲学",
+          "relation": "关联：civil rights",
+          "anchor": "civil-rights",
+          "basis": "美国史通行汉译；原文见 civil-rights:31；内战后南部各州限制黑人自由之立法"
+        }
+      ]
+    },
+    "causation-probabilistic": {
+      "new_terms": [
+        {
+          "key": "faithfulness condition",
+          "translation": "忠实性条件",
+          "definition": "要求因果图蕴含的独立性关系与概率分布完全对应的预设。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：causal relation；关联：algorithm",
+          "anchor": "causation-probabilistic",
+          "basis": "学界通行（Spirtes／Pearl 因果图理论）；原文见 causation-probabilistic:301；候选池误标 person"
+        },
+        {
+          "key": "background context",
+          "translation": "背景语境",
+          "definition": "评估某因素是否提高结果概率时被固定下来的其余条件。",
+          "subject_field": "科学、逻辑与数学.一般科学哲学",
+          "relation": "关联：causal relation",
+          "anchor": "causation-probabilistic",
+          "basis": "学界通行（概率因果论，辛普森悖论语境）；原文见 causation-probabilistic:188（专节 2.4）"
+        },
+        {
+          "key": "causal relata",
+          "translation": "因果相关项",
+          "definition": "因果陈述中充任原因与结果位置的事件或事实。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "关联：causal relation",
+          "anchor": "causation-probabilistic",
+          "basis": "学界通行（因果形而上学）；原文见 causation-probabilistic:82（the relata of the causal claim）"
+        }
+      ]
+    },
+    "consciousness-unity": {
+      "new_terms": [
+        {
+          "key": "unity thesis",
+          "translation": "统一性论题",
+          "definition": "断言同一主体在某一时刻的全部现象意识状态必然相互贯通的命题。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：phenomenal unity；关联：unity of consciousness",
+          "anchor": "consciousness-unity",
+          "basis": "学界通行（意识统一性研究）；原文见 consciousness-unity:23；候选池误标 person"
+        },
+        {
+          "key": "phenomenal disunity",
+          "translation": "现象的不统一",
+          "definition": "同一主体在某一时刻的意识状态缺乏整体贯通的情形。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：phenomenal unity；关联：unity of consciousness",
+          "anchor": "consciousness-unity",
+          "basis": "学界通行（与 phenomenal unity 对举）；原文见 consciousness-unity:194"
+        },
+        {
+          "key": "access unity",
+          "translation": "通达统一",
+          "definition": "若干意识状态的内容可为同一套消费系统共同取用的性质。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：unity of consciousness；关联：attention",
+          "anchor": "consciousness-unity",
+          "basis": "学界通行（Block 现象／通达二分）；原文见 consciousness-unity:38；与 access disunity 对举"
+        }
+      ]
+    },
+    "content-narrow": {
+      "new_terms": [
+        {
+          "key": "broad content",
+          "translation": "宽内容",
+          "definition": "依赖主体所处环境的对象、因而不随内部状态改变的心理内容。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：narrow content；关联：Twin Earth",
+          "anchor": "content-narrow",
+          "basis": "学界通行（与库内 narrow content＝窄内容 对举）；原文见 content-narrow:21"
+        },
+        {
+          "key": "conceptual role semantics",
+          "translation": "概念角色语义学",
+          "definition": "以表达式在推理与知觉中的角色来判定其意义的理论。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：narrow content；关联：intentionality",
+          "anchor": "content-narrow",
+          "basis": "学界通行（Block／Harman）；原文见 content-narrow:119"
+        },
+        {
+          "key": "content assignment",
+          "translation": "内容指派",
+          "definition": "按规则为每一心理状态系统性地配定其所表征内容的做法。",
+          "subject_field": "形而上学与认识论.语言哲学",
+          "relation": "关联：narrow content；关联：Twin Earth",
+          "anchor": "content-narrow",
+          "basis": "直译（YVH 系统性内容配定）；原文见 content-narrow:225"
+        }
+      ]
+    },
+    "chinese-painting-calligraphy": {
+      "new_terms": [
+        {
+          "key": "cursive script",
+          "translation": "草书",
+          "definition": "汉代以来形成的笔画连绵省简、便于疾书的字体。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：aesthetics；关联：aesthetic value",
+          "anchor": "chinese-painting-calligraphy",
+          "basis": "书学通行（张怀瓘《书断》列草书一体）；原文见 chinese-painting-calligraphy:77"
+        },
+        {
+          "key": "brush stroke",
+          "translation": "笔触",
+          "definition": "书写或绘画中一笔落下所形成的、可见运行力度的痕迹。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：aesthetics",
+          "anchor": "chinese-painting-calligraphy",
+          "basis": "画学通行；原文见 chinese-painting-calligraphy:35"
+        }
+      ]
+    },
+    "chinese-mind": {
+      "new_terms": [
+        {
+          "key": "xin",
+          "translation": "心（heart-mind）",
+          "definition": "古典中国思想中兼摄知觉、情感与思虑的心之官能。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "上位：mind；关联：xing",
+          "anchor": "chinese-mind",
+          "basis": "原文以 *xin* 与 heart-mind 对举（chinese-mind:7、386）；库内 benxin＝本心、xinxue＝心学 同族，单字键未登记；首见 chinese-mind"
+        },
+        {
+          "key": "jian ai",
+          "translation": "兼爱",
+          "definition": "墨家主张无差等地爱一切人的伦理原则。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：ren",
+          "anchor": "chinese-mind",
+          "basis": "墨家通行汉译；原文见 chinese-mind:107（*jian ai*）；与儒家 ren＝仁 分列"
+        },
+        {
+          "key": "shi fei",
+          "translation": "是非",
+          "definition": "区分正当与不当、可作与不可作的规范判断能力。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：ren",
+          "anchor": "chinese-mind",
+          "basis": "原文作 *shi/fei*（chinese-mind:161、195），孟学通行语；首见 chinese-mind"
+        }
+      ]
+    },
+    "chisholm": {
+      "new_terms": [
+        {
+          "key": "mereological essentialism",
+          "translation": "部分论本质主义",
+          "definition": "认为一个整体的每一部分对该整体而言都是本质构成的学说。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：mereology",
+          "anchor": "chisholm",
+          "basis": "学界通行（Chisholm 1973）；原文见 chisholm:137"
+        },
+        {
+          "key": "brentano’s thesis",
+          "translation": "布伦塔诺论题",
+          "definition": "一切心理现象皆指向某个对象的论断，为意向性学说之滥觞。",
+          "subject_field": "形而上学与认识论.心灵哲学",
+          "relation": "关联：intentionality",
+          "anchor": "chisholm",
+          "basis": "学界通行（意向性学说）；原文见 chisholm:240（专节 8）"
+        },
+        {
+          "key": "ens per alio",
+          "translation": "依存存在者",
+          "definition": "齐硕姆本体论中须依赖他物方能存在的那类实体。",
+          "subject_field": "形而上学与认识论.形而上学",
+          "relation": "上位：being；关联：substance",
+          "anchor": "chisholm",
+          "basis": "经院本体论通行汉译（与 ens per se 自存对举）；原文见 chisholm:123"
+        }
+      ]
+    },
+    "citizenship": {
+      "new_terms": [
+        {
+          "key": "democratic citizenship",
+          "translation": "民主公民身份",
+          "definition": "在民主政体中成员享有的、参与集体自治的平等身份。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：citizenship；关联：democracy",
+          "anchor": "citizenship",
+          "basis": "学界通行（政治哲学）；原文见 citizenship:95"
+        },
+        {
+          "key": "differentiated citizenship",
+          "translation": "差异化公民身份",
+          "definition": "按群体差异配置不同权利与承认的成员资格安排。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：citizenship；关联：equality",
+          "anchor": "citizenship",
+          "basis": "学界通行（Young／Kymlicka 讨论）；原文见 citizenship:69"
+        },
+        {
+          "key": "social rights",
+          "translation": "社会权利",
+          "definition": "获得基本生活保障与公共服务的成员资格性请求权。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：citizenship；关联：equality",
+          "anchor": "citizenship",
+          "basis": "学界通行（马歇尔公民权三维之一）；原文见 citizenship:17"
+        }
+      ]
+    },
+    "confucius": {
+      "new_terms": [
+        {
+          "key": "filial piety",
+          "translation": "孝道",
+          "definition": "子女对父母应尽的敬养与顺从之德。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Confucian；关联：junzi",
+          "anchor": "confucius",
+          "basis": "学界通行；原文见 confucius:39；库内 Xiaojing＝《孝经》 为典籍另指，不冲突；候选池误标 person"
+        },
+        {
+          "key": "ritual propriety",
+          "translation": "礼（li）",
+          "definition": "依礼制节文而行、使情感与身份各得其分的举止规范。",
+          "subject_field": "哲学传统.中国哲学",
+          "relation": "关联：Confucian；关联：ren",
+          "anchor": "confucius",
+          "basis": "学界通行；原文见 confucius:67；与库内 ren＝仁、junzi＝君子 同域分列"
+        }
+      ]
+    },
+    "communitarianism": {
+      "new_terms": [
+        {
+          "key": "liberal universalism",
+          "translation": "自由主义普遍主义",
+          "definition": "主张自由主义价值适用于一切社会的立场。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：communitarianism；关联：nationalism",
+          "anchor": "communitarianism",
+          "basis": "学界通行（社群主义论战用语）；原文见 communitarianism:21"
+        },
+        {
+          "key": "asian values",
+          "translation": "亚洲价值观",
+          "definition": "1990 年代东亚政要与学者用以抗衡西方公民自由的话语。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：communitarianism",
+          "anchor": "communitarianism",
+          "basis": "学界通行（1990 年代东亚论述）；原文见 communitarianism:27（带引号，标 quoted）"
+        },
+        {
+          "key": "communal life",
+          "translation": "社群生活",
+          "definition": "以共同实践与共享理解为基础的群体生活方式。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "关联：communitarianism；关联：solidarity",
+          "anchor": "communitarianism",
+          "basis": "学界通行；原文见 communitarianism:85"
+        }
+      ]
+    },
+    "computing-responsibility": {
+      "new_terms": [
+        {
+          "key": "meaningful human control",
+          "translation": "有意义的人类控制",
+          "definition": "要求致命或重大决策的关键环节始终处于人类理解与否决能力之内的原则。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：responsibility；关联：autonomy",
+          "anchor": "computing-responsibility",
+          "basis": "WebSearch 核证 2026-12-10（新浪新闻 2026-12-09 转载 CCW 谈判报道、光明网 2026-11-16 文均用“有意义的人类控制”）；亦作“有意义的人为控制”"
+        },
+        {
+          "key": "technological artifacts",
+          "translation": "技术人工物",
+          "definition": "由人类设计制造、承载特定功能与用途的人造对象。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：responsibility；关联：agency",
+          "anchor": "computing-responsibility",
+          "basis": "学界通行（技术哲学）；原文见 computing-responsibility:7"
+        },
+        {
+          "key": "ethical agents",
+          "translation": "伦理能动者",
+          "definition": "能依据伦理规范作出判断并据以行动的实体，分隐性、显性与完全三类。",
+          "subject_field": "科学、逻辑与数学.计算与信息哲学",
+          "relation": "关联：agency；关联：responsibility",
+          "anchor": "computing-responsibility",
+          "basis": "学界通行（Moor 2006 三分：隐性／显性／完全伦理能动者）；原文见 computing-responsibility:93"
+        }
+      ]
+    },
+    "creativity": {
+      "new_terms": [
+        {
+          "key": "conceptual space",
+          "translation": "概念空间",
+          "definition": "由既有概念及其组合规则所界定的、可供探索的可能思想区域。",
+          "subject_field": "价值理论.美学",
+          "relation": "上位：creativity",
+          "anchor": "creativity",
+          "basis": "学界通行（Boden 创造力理论）；原文见 creativity:65"
+        },
+        {
+          "key": "divergent thinking",
+          "translation": "发散性思维",
+          "definition": "由一个起点向多个方向生成多种候选答案的思维样式。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：creativity",
+          "anchor": "creativity",
+          "basis": "心理学通行（Guilford）；原文见 creativity:353；与 convergent thinking 对举"
+        },
+        {
+          "key": "insight",
+          "translation": "顿悟",
+          "definition": "问题解决中突然出现、因表征重组而得的领会。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：creativity",
+          "anchor": "creativity",
+          "basis": "心理学通行（格式塔问题解决研究）；原文见 creativity:39；与 genius＝天才 分列"
+        }
+      ]
+    },
+    "concept-religion": {
+      "new_terms": [
+        {
+          "key": "polythetic approach",
+          "translation": "多征进路",
+          "definition": "以若干特征的部分具备而非单一本质来划定类别的做法。",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "上位：concept",
+          "anchor": "concept-religion",
+          "basis": "WebSearch 2026-12-10 未见汉语宗教学通行定形（四川大学道教与宗教文化研究所讲座记录等未用语），取 poly-／mono- 对举直译，存疑后定"
+        },
+        {
+          "key": "monothetic definition",
+          "translation": "单征定义",
+          "definition": "以一组必要且充分条件划定类别界限的界定方式。",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "上位：concept",
+          "anchor": "concept-religion",
+          "basis": "同上检索 2026-12-10；指以必要且充分条件界定类别，与多征进路对举；存疑后定"
+        },
+        {
+          "key": "social genus",
+          "translation": "社会类属",
+          "definition": "由社会互动与制度实践构成、可容纳多种形态的类别。",
+          "subject_field": "形而上学与认识论.宗教哲学",
+          "relation": "关联：institution",
+          "anchor": "concept-religion",
+          "basis": "WebSearch 2026-12-10 未见定译（Schilbrack 用语），取与 biological species concept＝生物学物种概念 一致的“类属”直译；存疑后定"
+        }
+      ]
+    },
+    "clauberg": {
+      "new_terms": [
+        {
+          "key": "ens reale",
+          "translation": "实在存在者",
+          "definition": "克劳伯格本体论中最狭义的存有，专指实体而非其样态。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "上位：being；关联：substance",
+          "anchor": "clauberg",
+          "basis": "经院本体论通行汉译；原文见 clauberg:94（最狭义的存有，专指实体）；与 ens realissimum＝最实在的存在者 分列"
+        },
+        {
+          "key": "esse objectivum",
+          "translation": "客观存在",
+          "definition": "观念在心灵中被把握时所具的存在方式，与心外实存相对。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：being；关联：intentionality",
+          "anchor": "clauberg",
+          "basis": "经院／笛卡尔学派通行汉译（观念在心灵中的存在方式）；原文见 clauberg:90"
+        },
+        {
+          "key": "corporeal substance",
+          "translation": "物体实体",
+          "definition": "广延的、由部分构成的物质性实体，为笛卡尔物理学争议之焦点。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "上位：substance；关联：dualism",
+          "anchor": "clauberg",
+          "basis": "学界通行（笛卡尔物理学）；原文见 clauberg:120；与 incorporeal substance 对举"
+        }
+      ]
+    },
+    "constructivism-metaethics": {
+      "new_terms": [
+        {
+          "key": "kantian constructivism",
+          "translation": "康德式建构主义",
+          "definition": "以实践理性的自我立法程序生成道德与政治规范的立场。",
+          "subject_field": "价值理论.元伦理学",
+          "relation": "上位：constructivism；关联：categorical imperative",
+          "anchor": "constructivism-metaethics",
+          "basis": "学界通行（Rawls 1980 杜威讲座）；原文见 constructivism-metaethics:17；候选池误标 person"
+        },
+        {
+          "key": "humean constructivism",
+          "translation": "休谟式建构主义",
+          "definition": "认为规范出自行动者既有欲望经实践推理所作的整合。",
+          "subject_field": "价值理论.元伦理学",
+          "relation": "上位：constructivism；关联：normativity",
+          "anchor": "constructivism-metaethics",
+          "basis": "学界通行（Street）；原文见 constructivism-metaethics:101（专节 3）"
+        },
+        {
+          "key": "constitutive norms",
+          "translation": "构成性规范",
+          "definition": "使某类活动成为其所是的规则，违之则不成其为该活动。",
+          "subject_field": "价值理论.元伦理学",
+          "relation": "关联：normativity；关联：agency",
+          "anchor": "constructivism-metaethics",
+          "basis": "学界通行（构成性规范 vs 调节性规范）；原文见 constructivism-metaethics:105"
+        }
+      ]
+    },
+    "croce": {
+      "new_terms": [
+        {
+          "key": "pure concepts",
+          "translation": "纯粹概念",
+          "definition": "克罗齐美学中兼具表达性、普遍性与具体性并由先天综合起作用的概念。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：idealism；关联：aesthetics",
+          "anchor": "croce",
+          "basis": "学界通行（克罗齐《美学》）；原文见 croce:49"
+        },
+        {
+          "key": "pseudo concepts",
+          "translation": "伪概念",
+          "definition": "克罗齐用以指称仅具抽象普遍性或实用性的表象，与纯粹概念对举。",
+          "subject_field": "价值理论.美学",
+          "relation": "关联：aesthetics",
+          "anchor": "croce",
+          "basis": "学界通行（克罗齐）；原文见 croce:47；与纯粹概念对举"
+        },
+        {
+          "key": "historical materialism",
+          "translation": "历史唯物主义",
+          "definition": "以生产方式变迁解释社会结构与意识形态更替的学说。",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：idealism；关联：sociology",
+          "anchor": "croce",
+          "basis": "学界通行；原文见 croce:33；候选池误标 person，按术语登记"
+        }
+      ]
+    },
+    "comte": {
+      "new_terms": [
+        {
+          "key": "positive philosophy",
+          "translation": "实证哲学",
+          "definition": "孔德主张以观察与实验确立的规律取代神学与形而上学思辨的体系。",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "上位：positivism；关联：sociology",
+          "anchor": "comte",
+          "basis": "学界通行（《实证哲学教程》）；原文见 comte:9；候选池误标 person"
+        },
+        {
+          "key": "spiritual power",
+          "translation": "精神权力",
+          "definition": "孔德设想由学者与教士行使、用以引导舆论与教育的非强制权威。",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：positivism；关联：sociology",
+          "anchor": "comte",
+          "basis": "学界通行（孔德承圣西门）；原文见 comte:49；指学者与教士引导舆论的非强制权威"
+        },
+        {
+          "key": "positive spirit",
+          "translation": "实证精神",
+          "definition": "以观察、实验与规律探求为取向的理智态度。",
+          "subject_field": "西方哲学史.现代哲学",
+          "relation": "关联：positivism",
+          "anchor": "comte",
+          "basis": "学界通行；原文见 comte:31"
+        }
+      ]
+    },
+    "cockburn": {
+      "new_terms": [
+        {
+          "key": "fitness theory",
+          "translation": "适合性理论",
+          "definition": "以道德要求是否契合人的理性本性来奠定其约束力的学说。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：obligation；关联：moral obligation",
+          "anchor": "cockburn",
+          "basis": "直译（Clarkean moral fitness；与生物学 fitness＝适合度 分流）；原文见 cockburn:7"
+        },
+        {
+          "key": "moral fitness",
+          "translation": "道德适合性",
+          "definition": "行为或规则与理性存在者本性相契合的性质。",
+          "subject_field": "西方哲学史.近代哲学",
+          "relation": "关联：obligation",
+          "anchor": "cockburn",
+          "basis": "直译；原文见 cockburn:7"
+        }
+      ]
+    },
+    "cosmopolitanism": {
+      "new_terms": [
+        {
+          "key": "moral cosmopolitanism",
+          "translation": "道德世界主义",
+          "definition": "主张每个人对一切人均负有同等基本道德义务的立场。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：cosmopolitanism",
+          "anchor": "cosmopolitanism",
+          "basis": "学界通行（道德／政治／经济三分）；原文见 cosmopolitanism:55"
+        },
+        {
+          "key": "economic cosmopolitanism",
+          "translation": "经济世界主义",
+          "definition": "以全球市场与自由贸易推进人类联合的主张。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：cosmopolitanism",
+          "anchor": "cosmopolitanism",
+          "basis": "学界通行；原文见 cosmopolitanism:73"
+        },
+        {
+          "key": "cosmopolitan ideal",
+          "translation": "世界主义理想",
+          "definition": "视全人类为一道德共同体并据此安排制度与忠诚的构想。",
+          "subject_field": "价值理论.政治与社会哲学",
+          "relation": "上位：cosmopolitanism",
+          "anchor": "cosmopolitanism",
+          "basis": "直译；原文见 cosmopolitanism:21"
+        }
+      ]
+    },
+    "cognitive-science": {
+      "new_terms": [
+        {
+          "key": "explanatory schema",
+          "translation": "解释图式",
+          "definition": "认知科学中贯通计算、表征与神经实现诸层次的一般解释框架。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "上位：cognitive science",
+          "anchor": "cognitive-science",
+          "basis": "学界通行；原文见 cognitive-science:85"
+        },
+        {
+          "key": "theoretical neuroscience",
+          "translation": "理论神经科学",
+          "definition": "以数学模型刻画神经系统计算与表征的交叉研究领域。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：neuroscience；关联：cognitive science",
+          "anchor": "cognitive-science",
+          "basis": "学界通行；原文见 cognitive-science:160"
+        },
+        {
+          "key": "computational procedures",
+          "translation": "计算程序",
+          "definition": "按规则对符号逐步实施变换、可机械执行的操作序列。",
+          "subject_field": "科学、逻辑与数学.认知科学哲学",
+          "relation": "关联：algorithm；关联：cognitive science",
+          "anchor": "cognitive-science",
+          "basis": "学界通行；原文见 cognitive-science:7"
+        }
+      ]
+    },
+    "childhood": {
+      "new_terms": [
+        {
+          "key": "stage theory",
+          "translation": "阶段理论",
+          "definition": "把发展描述为若干年龄相关且结构不同的相继时期的学说。",
+          "subject_field": "价值理论.应用伦理学",
+          "relation": "关联：development",
+          "anchor": "childhood",
+          "basis": "发展心理学通行；原文见 childhood:19；与库内 multistage theory＝多阶段理论 分列"
+        },
+        {
+          "key": "aristotelian conception",
+          "translation": "亚里士多德式构想",
+          "definition": "以四因与潜能—现实说明儿童成长在数上连续的看法。",
+          "subject_field": "西方哲学史.古代哲学",
+          "relation": "关联：development；关联：Aristotelianism",
+          "anchor": "childhood",
+          "basis": "直译；原文见 childhood:13"
+        }
+      ]
+    }
+  },
+  "note": "new_terms 以实际写入 TBX 为准（键存在于库内且该片标 registered）。"
+}

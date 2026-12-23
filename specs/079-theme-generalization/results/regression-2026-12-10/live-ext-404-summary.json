@@ -1,0 +1,9 @@
+{
+  "pages": 784,
+  "pagesWithMathjax404": 0,
+  "extension404": {},
+  "affected": {},
+  "elapsedSec": 1366,
+  "scope": "线上 784 个含 .sep-math 页面，load＋3 秒等待，收集 /mathjax/ 下 4xx",
+  "note": "首轮 DCL＋1.5 秒窗口漏报延迟扩展请求；以本轮 load＋3 秒为准"
+}

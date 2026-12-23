@@ -1,0 +1,17 @@
+{
+ "artifacts": [],
+ "command": [],
+ "compare_mode": "canonical-json",
+ "dynamic_fields": [
+  "report",
+  "report_written",
+  "md_files"
+ ],
+ "exit_code": 0,
+ "name": "check_images",
+ "sep_command": [
+  "check",
+  "images",
+  "--gate"
+ ]
+}

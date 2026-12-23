@@ -1,0 +1,807 @@
+{
+  "exit_code": 0,
+  "stderr_text": "",
+  "stdout_json": {
+    "registry_rows": 10029,
+    "person_rows": 4978,
+    "parse_warnings": [],
+    "hard": [],
+    "warnings": [
+      "非英语术语缺原文（提醒）: 登记册 Abhidharmakośabhāṣya（行 138）",
+      "非英语术语缺原文（提醒）: 登记册 Abhidharmamahāvibhāṣā（行 139）",
+      "非英语术语缺原文（提醒）: 登记册 Abhisamayālaṃkārālokā（行 142）",
+      "非英语术语缺原文（提醒）: 登记册 abhūtaparikalpa（行 144）",
+      "非英语术语缺原文（提醒）: 登记册 Ācārāṅgasūtra（行 184）",
+      "非英语术语缺原文（提醒）: 登记册 al-Fawz al-Asghar (Shorter Healing)（行 364）",
+      "非英语术语缺原文（提醒）: 登记册 al-fiʿl al-maḥḍ（行 365）",
+      "非英语术语缺原文（提醒）: 登记册 al-Jadīd fī ʾl-ḥikma（行 366）",
+      "非英语术语缺原文（提醒）: 登记册 al-lays（行 367）",
+      "非英语术语缺原文（提醒）: 登记册 al-Mabāḥith al-mashriqiyya（行 368）",
+      "非英语术语缺原文（提醒）: 登记册 al-Maṭālib al-ʿāliya（行 370）",
+      "非英语术语缺原文（提醒）: 登记册 al-uṣūl al-mawḍūʿa（行 372）",
+      "非英语术语缺原文（提醒）: 登记册 al-uṣūl al-mutaʿārafa（行 373）",
+      "非英语术语缺原文（提醒）: 登记册 Alīkākāravāda（行 395）",
+      "非英语术语缺原文（提醒）: 登记册 Anekāntajayapatākā (Haribhadra)（行 467）",
+      "非英语术语缺原文（提醒）: 登记册 apprehended object / grasped object(gzung yul)（行 574）",
+      "非英语术语缺原文（提醒）: 登记册 Āptamīmāṃsā (Samantabhadra)（行 588）",
+      "非英语术语缺原文（提醒）: 登记册 ascertainment(nges pa)（行 646）",
+      "非英语术语缺原文（提醒）: 登记册 ātmadṛṣṭi（行 685）",
+      "非英语术语缺原文（提醒）: 登记册 ātmamoha（行 686）",
+      "非英语术语缺原文（提醒）: 登记册 ātmasneha（行 688）",
+      "非英语术语缺原文（提醒）: 登记册 Beḥinat ha-Dat（行 891）",
+      "非英语术语缺原文（提醒）: 登记册 burhān al-musāmita（行 1064）",
+      "非英语术语缺原文（提醒）: 登记册 burhān al-sullam（行 1065）",
+      "非英语术语缺原文（提醒）: 登记册 burhān al-taṭābuq / al-taṭbīq（行 1066）",
+      "非英语术语缺原文（提醒）: 登记册 Deʿot ha-Filosofim（行 2361）",
+      "非英语术语缺原文（提醒）: 登记册 Dharmadharmatāvibhāga（行 2365）",
+      "非英语术语缺原文（提醒）: 登记册 direct / indirect realization(dngos rtogs / shugs rtogs)（行 2422）",
+      "非英语术语缺原文（提醒）: 登记册 engaged object('jug yul)（行 2789）",
+      "非英语术语缺原文（提醒）: 登记册 Gommaṭasāra (Nemicandra)（行 3701）",
+      "非英语术语缺原文（提醒）: 登记册 grāhaka-grāhya（行 3719）",
+      "非英语术语缺原文（提醒）: 登记册 haecceity；ecceitas(司各脱拉丁异形)（行 3811）",
+      "非英语术语缺原文（提醒）: 登记册 hosshin seppō（行 3984）",
+      "非英语术语缺原文（提醒）: 登记册 ʿilm al-ḥuḍurī（行 4574）",
+      "非英语术语缺原文（提醒）: 登记册 Jainatarkabhāṣā (Yaśovijaya)（行 4626）",
+      "非英语术语缺原文（提醒）: 登记册 Jambūdvīpasaṃgrahaṇī (Haribhadra)（行 4629）",
+      "非英语术语缺原文（提醒）: 登记册 jāti-viśiṣṭa-vyakti（行 4635）",
+      "非英语术语缺原文（提醒）: 登记册 jñāna-lakṣaṇā-pratyāsatti（行 4656）",
+      "非英语术语缺原文（提醒）: 登记册 Jñānasārasamuccaya（行 4657）",
+      "非英语术语缺原文（提醒）: 登记册 Karmasiddhiprakaraṇa（行 4735）",
+      "非英语术语缺原文（提醒）: 登记册 Karrāmite（行 4738）",
+      "非英语术语缺原文（提醒）: 登记册 Kashf al-Asrār（行 4743）",
+      "非英语术语缺原文（提醒）: 登记册 Khwārazm-Shāh（行 4764）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-burhān（行 4780）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-Ḥudūd（行 4781）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-Shifāʾ（行 4783）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-siyāsa al-madaniyya（行 4784）",
+      "非英语术语缺原文（提醒）: 登记册 kliṣṭamanas（行 4789）",
+      "非英语术语缺原文（提醒）: 登记册 Laṅkāvatāra Sūtra（行 4878）",
+      "非英语术语缺原文（提醒）: 登记册 lokottaramārga（行 5127）",
+      "非英语术语缺原文（提醒）: 登记册 Mabādiʾ ārāʾ ahl al-madīna al-fāḍila（行 5190）",
+      "非英语术语缺原文（提醒）: 登记册 Madhyamakāvatāra（行 5201）",
+      "非英语术语缺原文（提醒）: 登记册 Madhyāntavibhāga（行 5202）",
+      "非英语术语缺原文（提醒）: 登记册 Mahāvairocana Sūtra（行 5212）",
+      "非英语术语缺原文（提醒）: 登记册 Mahāyānasūtrālaṃkāra（行 5216）",
+      "非英语术语缺原文（提醒）: 登记册 makoto no shintō（行 5228）",
+      "非英语术语缺原文（提醒）: 登记册 Mantrayāna（行 5250）",
+      "非英语术语缺原文（提醒）: 登记册 Manyōshū（行 5254）",
+      "非英语术语缺原文（提醒）: 登记册 Maqāṣid al-Falāsifah（行 5259）",
+      "非英语术语缺原文（提醒）: 登记册 Marmakaumudī（行 5272）",
+      "非英语术语缺原文（提醒）: 登记册 mental episodes(blo)（行 5408）",
+      "非英语术语缺原文（提醒）: 登记册 mikunigokoro（行 5511）",
+      "非英语术语缺原文（提醒）: 登记册 Mūlamadhyamakakārikā（行 5771）",
+      "非英语术语缺原文（提醒）: 登记册 Munimatālaṃkāra（行 5798）",
+      "非英语术语缺原文（提醒）: 登记册 muqaddamāt fiṭrīyāt al-qiyās（行 5799）",
+      "非英语术语缺原文（提醒）: 登记册 niḥsvabhāvatā（行 6041）",
+      "非英语术语缺原文（提醒）: 登记册 non-ascertaining perception(snang la ma nges pa)（行 6086）",
+      "非英语术语缺原文（提醒）: 登记册 non-understanding(ma rtogs)（行 6124）",
+      "非英语术语缺原文（提醒）: 登记册 Nyāyasūtrabhāṣya (Vātsyāyana)（行 6196）",
+      "非英语术语缺原文（提醒）: 登记册 Nyāyāvatāra (Siddhasena)（行 6197）",
+      "非英语术语缺原文（提醒）: 登记册 Nyāyāvatāravivṛtti (Siddharṣigaṇi)（行 6198）",
+      "非英语术语缺原文（提醒）: 登记册 one nature and distinct exclusions(ngo bo gcig la ldog pa tha dad)（行 6315）",
+      "非英语术语缺原文（提醒）: 登记册 paratantra-svabhāva（行 6513）",
+      "非英语术语缺原文（提醒）: 登记册 parikalpita-svabhāva（行 6517）",
+      "非英语术语缺原文（提醒）: 登记册 pariniṣpanna-svabhāva（行 6519）",
+      "非英语术语缺原文（提醒）: 登记册 poíêsis（行 6817）",
+      "非英语术语缺原文（提醒）: 登记册 Pramāṇanayatattvālokālaṃkāra (Vādi Devasūri)（行 6963）",
+      "非英语术语缺原文（提醒）: 登记册 pramāṇavāda（行 6965）",
+      "非英语术语缺原文（提醒）: 登记册 Pramāṇavārttikālaṃkāra（行 6967）",
+      "非英语术语缺原文（提醒）: 登记册 Prameyakāmalamārtaṇḍa (Prabhācandra)（行 6970）",
+      "非英语术语缺原文（提醒）: 登记册 pratiyogitāvacchedaka（行 6974）",
+      "非英语术语缺原文（提醒）: 登记册 Pulssi chappyŏn（行 7300）",
+      "非英语术语缺原文（提醒）: 登记册 Rājavārttika (Akalaṅka)（行 7512）",
+      "非英语术语缺原文（提醒）: 登记册 Ratnagotravibhāga（行 7548）",
+      "非英语术语缺原文（提醒）: 登记册 Ratnakaraṇḍaśrāvakācāra (Samantabhadra)（行 7549）",
+      "非英语术语缺原文（提醒）: 登记册 Risālah fī al-ʿaql（行 7836）",
+      "非英语术语缺原文（提醒）: 登记册 Rubā‘iyyāt（行 7864）",
+      "非英语术语缺原文（提醒）: 登记册 sādhyābhāvavad-avṛttitvam（行 7938）",
+      "非英语术语缺原文（提醒）: 登记册 Sākārasaṃgrahasūtra（行 7951）",
+      "非英语术语缺原文（提醒）: 登记册 Sākārasiddhiśāstra（行 7952）",
+      "非英语术语缺原文（提醒）: 登记册 Samayasāra (Kundakunda)（行 7973）",
+      "非英语术语缺原文（提醒）: 登记册 Sambandhaparīkṣā（行 7974）",
+      "非英语术语缺原文（提醒）: 登记册 sambhāva（行 7975）",
+      "非英语术语缺原文（提醒）: 登记册 Saṃtānāntarasiddhi（行 7988）",
+      "非英语术语缺原文（提醒）: 登记册 Santānāntaradūṣaṇa（行 8006）",
+      "非英语术语缺原文（提醒）: 登记册 Sarvārthasiddhi (Pūjyapāda)（行 8009）",
+      "非英语术语缺原文（提醒）: 登记册 sattvānumāna（行 8019）",
+      "非英语术语缺原文（提醒）: 登记册 Satyadvayavibhaṅga（行 8021）",
+      "非英语术语缺原文（提醒）: 登记册 Satyākāravāda（行 8023）",
+      "非英语术语缺原文（提醒）: 登记册 Satyaśāsanaparīkṣā (Vidyānandin)（行 8024）",
+      "非英语术语缺原文（提醒）: 登记册 seed-syllable (bīja)（行 8112）",
+      "非英语术语缺原文（提醒）: 登记册 Sefer ha-ʿIqqarim（行 8117）",
+      "非英语术语缺原文（提醒）: 登记册 Sefer Tiqqun ha deʿot（行 8119）",
+      "非英语术语缺原文（提醒）: 登记册 Shōji jissōgi（行 8303）",
+      "非英语术语缺原文（提醒）: 登记册 skeptosunê（行 8390）",
+      "非英语术语缺原文（提醒）: 登记册 Ślokavārttika（行 8399）",
+      "非英语术语缺原文（提醒）: 登记册 Sthānāṅgasūtra（行 8673）",
+      "非英语术语缺原文（提醒）: 登记册 Sugatamatavibhaṅgakārikā（行 8806）",
+      "非英语术语缺原文（提醒）: 登记册 Summaries of epistemology(tshad ma'i bsdus pa)（行 8814）",
+      "非英语术语缺原文（提醒）: 登记册 Tamhīdāt（行 9057）",
+      "非英语术语缺原文（提醒）: 登记册 Tantravārttika（行 9062）",
+      "非英语术语缺原文（提醒）: 登记册 tathyasaṃvṛti（行 9079）",
+      "非英语术语缺原文（提醒）: 登记册 Tattvārthasūtra (Umāsvāmin)（行 9083）",
+      "非英语术语缺原文（提醒）: 登记册 Tattvārthasūtrabhāṣya (Umāsvāti)（行 9084）",
+      "非英语术语缺原文（提醒）: 登记册 Tattvôpaplava-siṁha（行 9086）",
+      "非英语术语缺原文（提醒）: 登记册 Treasure of Reasoning(Tshad ma rigs gter)（行 9459）",
+      "非英语术语缺原文（提醒）: 登记册 trisvabhāva（行 9474）",
+      "非英语术语缺原文（提醒）: 登记册 Trisvabhāvanirdeśa（行 9475）",
+      "非英语术语缺原文（提醒）: 登记册 unfused union (asynchytos henōsis)（行 9639）",
+      "非英语术语缺原文（提醒）: 登记册 Uttarādhyayana（行 9736）",
+      "非英语术语缺原文（提醒）: 登记册 Vādanyāya（行 9759）",
+      "非英语术语缺原文（提醒）: 登记册 Viṃśikā（行 9838）",
+      "非英语术语缺原文（提醒）: 登记册 vyāsajya-vṛtti-dharma（行 9919）",
+      "非英语术语缺原文（提醒）: 登记册 waḥdat al-shuhūd（行 9939）",
+      "非英语术语缺原文（提醒）: 登记册 what expresses / what is expressed(rjod byed / brjod bya)（行 9993）",
+      "非英语术语缺原文（提醒）: 登记册 wilāyah（行 10005）",
+      "非英语术语缺原文（提醒）: 登记册 yathārtha-yogyatā-jñāna（行 10103）",
+      "非英语术语缺原文（提醒）: 登记册 yathārthavaktā（行 10104）",
+      "非英语术语缺原文（提醒）: 登记册 Yogaśāstra (Hemacandra)（行 10118）",
+      "非英语术语缺原文（提醒）: 登记册 Zubdat al-ḥaqāʾiq（行 10167）",
+      "审定引用无配对（告警）: analytical engine「分析机」档 none（行 800）",
+      "审定引用无配对（告警）: atlantic slavery「大西洋奴隶制」档 none（行 801）",
+      "审定引用无配对（告警）: animal cognition「动物认知」档 none（行 803）",
+      "审定引用无配对（告警）: bayesian confirmation「贝叶斯确证」档 none（行 1086）",
+      "审定引用无配对（告警）: counterfactual test「反事实检验」档 none（行 2032）",
+      "审定引用无配对（告警）: cardinal axioms「基数公理」档 none（行 2033）",
+      "审定引用无配对（告警）: correct names「正名」档 tw-only（行 2034）",
+      "审定引用无配对（告警）: climate system「气候系统」档 none（行 2035）",
+      "审定引用无配对（告警）: climate model「气候模式」档 cn-only（行 2036）",
+      "审定引用无配对（告警）: critical theorists「批判理论家」档 none（行 2037）",
+      "…（其余 44 条见清单）"
+    ],
+    "orig_missing": [
+      {
+        "table": "登记册",
+        "term": "Abhidharmakośabhāṣya",
+        "line": 138
+      },
+      {
+        "table": "登记册",
+        "term": "Abhidharmamahāvibhāṣā",
+        "line": 139
+      },
+      {
+        "table": "登记册",
+        "term": "Abhisamayālaṃkārālokā",
+        "line": 142
+      },
+      {
+        "table": "登记册",
+        "term": "abhūtaparikalpa",
+        "line": 144
+      },
+      {
+        "table": "登记册",
+        "term": "Ācārāṅgasūtra",
+        "line": 184
+      },
+      {
+        "table": "登记册",
+        "term": "al-Fawz al-Asghar (Shorter Healing)",
+        "line": 364
+      },
+      {
+        "table": "登记册",
+        "term": "al-fiʿl al-maḥḍ",
+        "line": 365
+      },
+      {
+        "table": "登记册",
+        "term": "al-Jadīd fī ʾl-ḥikma",
+        "line": 366
+      },
+      {
+        "table": "登记册",
+        "term": "al-lays",
+        "line": 367
+      },
+      {
+        "table": "登记册",
+        "term": "al-Mabāḥith al-mashriqiyya",
+        "line": 368
+      },
+      {
+        "table": "登记册",
+        "term": "al-Maṭālib al-ʿāliya",
+        "line": 370
+      },
+      {
+        "table": "登记册",
+        "term": "al-uṣūl al-mawḍūʿa",
+        "line": 372
+      },
+      {
+        "table": "登记册",
+        "term": "al-uṣūl al-mutaʿārafa",
+        "line": 373
+      },
+      {
+        "table": "登记册",
+        "term": "Alīkākāravāda",
+        "line": 395
+      },
+      {
+        "table": "登记册",
+        "term": "Anekāntajayapatākā (Haribhadra)",
+        "line": 467
+      },
+      {
+        "table": "登记册",
+        "term": "apprehended object / grasped object(gzung yul)",
+        "line": 574
+      },
+      {
+        "table": "登记册",
+        "term": "Āptamīmāṃsā (Samantabhadra)",
+        "line": 588
+      },
+      {
+        "table": "登记册",
+        "term": "ascertainment(nges pa)",
+        "line": 646
+      },
+      {
+        "table": "登记册",
+        "term": "ātmadṛṣṭi",
+        "line": 685
+      },
+      {
+        "table": "登记册",
+        "term": "ātmamoha",
+        "line": 686
+      },
+      {
+        "table": "登记册",
+        "term": "ātmasneha",
+        "line": 688
+      },
+      {
+        "table": "登记册",
+        "term": "Beḥinat ha-Dat",
+        "line": 891
+      },
+      {
+        "table": "登记册",
+        "term": "burhān al-musāmita",
+        "line": 1064
+      },
+      {
+        "table": "登记册",
+        "term": "burhān al-sullam",
+        "line": 1065
+      },
+      {
+        "table": "登记册",
+        "term": "burhān al-taṭābuq / al-taṭbīq",
+        "line": 1066
+      },
+      {
+        "table": "登记册",
+        "term": "Deʿot ha-Filosofim",
+        "line": 2361
+      },
+      {
+        "table": "登记册",
+        "term": "Dharmadharmatāvibhāga",
+        "line": 2365
+      },
+      {
+        "table": "登记册",
+        "term": "direct / indirect realization(dngos rtogs / shugs rtogs)",
+        "line": 2422
+      },
+      {
+        "table": "登记册",
+        "term": "engaged object('jug yul)",
+        "line": 2789
+      },
+      {
+        "table": "登记册",
+        "term": "Gommaṭasāra (Nemicandra)",
+        "line": 3701
+      },
+      {
+        "table": "登记册",
+        "term": "grāhaka-grāhya",
+        "line": 3719
+      },
+      {
+        "table": "登记册",
+        "term": "haecceity；ecceitas(司各脱拉丁异形)",
+        "line": 3811
+      },
+      {
+        "table": "登记册",
+        "term": "hosshin seppō",
+        "line": 3984
+      },
+      {
+        "table": "登记册",
+        "term": "ʿilm al-ḥuḍurī",
+        "line": 4574
+      },
+      {
+        "table": "登记册",
+        "term": "Jainatarkabhāṣā (Yaśovijaya)",
+        "line": 4626
+      },
+      {
+        "table": "登记册",
+        "term": "Jambūdvīpasaṃgrahaṇī (Haribhadra)",
+        "line": 4629
+      },
+      {
+        "table": "登记册",
+        "term": "jāti-viśiṣṭa-vyakti",
+        "line": 4635
+      },
+      {
+        "table": "登记册",
+        "term": "jñāna-lakṣaṇā-pratyāsatti",
+        "line": 4656
+      },
+      {
+        "table": "登记册",
+        "term": "Jñānasārasamuccaya",
+        "line": 4657
+      },
+      {
+        "table": "登记册",
+        "term": "Karmasiddhiprakaraṇa",
+        "line": 4735
+      },
+      {
+        "table": "登记册",
+        "term": "Karrāmite",
+        "line": 4738
+      },
+      {
+        "table": "登记册",
+        "term": "Kashf al-Asrār",
+        "line": 4743
+      },
+      {
+        "table": "登记册",
+        "term": "Khwārazm-Shāh",
+        "line": 4764
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-burhān",
+        "line": 4780
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-Ḥudūd",
+        "line": 4781
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-Shifāʾ",
+        "line": 4783
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-siyāsa al-madaniyya",
+        "line": 4784
+      },
+      {
+        "table": "登记册",
+        "term": "kliṣṭamanas",
+        "line": 4789
+      },
+      {
+        "table": "登记册",
+        "term": "Laṅkāvatāra Sūtra",
+        "line": 4878
+      },
+      {
+        "table": "登记册",
+        "term": "lokottaramārga",
+        "line": 5127
+      },
+      {
+        "table": "登记册",
+        "term": "Mabādiʾ ārāʾ ahl al-madīna al-fāḍila",
+        "line": 5190
+      },
+      {
+        "table": "登记册",
+        "term": "Madhyamakāvatāra",
+        "line": 5201
+      },
+      {
+        "table": "登记册",
+        "term": "Madhyāntavibhāga",
+        "line": 5202
+      },
+      {
+        "table": "登记册",
+        "term": "Mahāvairocana Sūtra",
+        "line": 5212
+      },
+      {
+        "table": "登记册",
+        "term": "Mahāyānasūtrālaṃkāra",
+        "line": 5216
+      },
+      {
+        "table": "登记册",
+        "term": "makoto no shintō",
+        "line": 5228
+      },
+      {
+        "table": "登记册",
+        "term": "Mantrayāna",
+        "line": 5250
+      },
+      {
+        "table": "登记册",
+        "term": "Manyōshū",
+        "line": 5254
+      },
+      {
+        "table": "登记册",
+        "term": "Maqāṣid al-Falāsifah",
+        "line": 5259
+      },
+      {
+        "table": "登记册",
+        "term": "Marmakaumudī",
+        "line": 5272
+      },
+      {
+        "table": "登记册",
+        "term": "mental episodes(blo)",
+        "line": 5408
+      },
+      {
+        "table": "登记册",
+        "term": "mikunigokoro",
+        "line": 5511
+      },
+      {
+        "table": "登记册",
+        "term": "Mūlamadhyamakakārikā",
+        "line": 5771
+      },
+      {
+        "table": "登记册",
+        "term": "Munimatālaṃkāra",
+        "line": 5798
+      },
+      {
+        "table": "登记册",
+        "term": "muqaddamāt fiṭrīyāt al-qiyās",
+        "line": 5799
+      },
+      {
+        "table": "登记册",
+        "term": "niḥsvabhāvatā",
+        "line": 6041
+      },
+      {
+        "table": "登记册",
+        "term": "non-ascertaining perception(snang la ma nges pa)",
+        "line": 6086
+      },
+      {
+        "table": "登记册",
+        "term": "non-understanding(ma rtogs)",
+        "line": 6124
+      },
+      {
+        "table": "登记册",
+        "term": "Nyāyasūtrabhāṣya (Vātsyāyana)",
+        "line": 6196
+      },
+      {
+        "table": "登记册",
+        "term": "Nyāyāvatāra (Siddhasena)",
+        "line": 6197
+      },
+      {
+        "table": "登记册",
+        "term": "Nyāyāvatāravivṛtti (Siddharṣigaṇi)",
+        "line": 6198
+      },
+      {
+        "table": "登记册",
+        "term": "one nature and distinct exclusions(ngo bo gcig la ldog pa tha dad)",
+        "line": 6315
+      },
+      {
+        "table": "登记册",
+        "term": "paratantra-svabhāva",
+        "line": 6513
+      },
+      {
+        "table": "登记册",
+        "term": "parikalpita-svabhāva",
+        "line": 6517
+      },
+      {
+        "table": "登记册",
+        "term": "pariniṣpanna-svabhāva",
+        "line": 6519
+      },
+      {
+        "table": "登记册",
+        "term": "poíêsis",
+        "line": 6817
+      },
+      {
+        "table": "登记册",
+        "term": "Pramāṇanayatattvālokālaṃkāra (Vādi Devasūri)",
+        "line": 6963
+      },
+      {
+        "table": "登记册",
+        "term": "pramāṇavāda",
+        "line": 6965
+      },
+      {
+        "table": "登记册",
+        "term": "Pramāṇavārttikālaṃkāra",
+        "line": 6967
+      },
+      {
+        "table": "登记册",
+        "term": "Prameyakāmalamārtaṇḍa (Prabhācandra)",
+        "line": 6970
+      },
+      {
+        "table": "登记册",
+        "term": "pratiyogitāvacchedaka",
+        "line": 6974
+      },
+      {
+        "table": "登记册",
+        "term": "Pulssi chappyŏn",
+        "line": 7300
+      },
+      {
+        "table": "登记册",
+        "term": "Rājavārttika (Akalaṅka)",
+        "line": 7512
+      },
+      {
+        "table": "登记册",
+        "term": "Ratnagotravibhāga",
+        "line": 7548
+      },
+      {
+        "table": "登记册",
+        "term": "Ratnakaraṇḍaśrāvakācāra (Samantabhadra)",
+        "line": 7549
+      },
+      {
+        "table": "登记册",
+        "term": "Risālah fī al-ʿaql",
+        "line": 7836
+      },
+      {
+        "table": "登记册",
+        "term": "Rubā‘iyyāt",
+        "line": 7864
+      },
+      {
+        "table": "登记册",
+        "term": "sādhyābhāvavad-avṛttitvam",
+        "line": 7938
+      },
+      {
+        "table": "登记册",
+        "term": "Sākārasaṃgrahasūtra",
+        "line": 7951
+      },
+      {
+        "table": "登记册",
+        "term": "Sākārasiddhiśāstra",
+        "line": 7952
+      },
+      {
+        "table": "登记册",
+        "term": "Samayasāra (Kundakunda)",
+        "line": 7973
+      },
+      {
+        "table": "登记册",
+        "term": "Sambandhaparīkṣā",
+        "line": 7974
+      },
+      {
+        "table": "登记册",
+        "term": "sambhāva",
+        "line": 7975
+      },
+      {
+        "table": "登记册",
+        "term": "Saṃtānāntarasiddhi",
+        "line": 7988
+      },
+      {
+        "table": "登记册",
+        "term": "Santānāntaradūṣaṇa",
+        "line": 8006
+      },
+      {
+        "table": "登记册",
+        "term": "Sarvārthasiddhi (Pūjyapāda)",
+        "line": 8009
+      },
+      {
+        "table": "登记册",
+        "term": "sattvānumāna",
+        "line": 8019
+      },
+      {
+        "table": "登记册",
+        "term": "Satyadvayavibhaṅga",
+        "line": 8021
+      },
+      {
+        "table": "登记册",
+        "term": "Satyākāravāda",
+        "line": 8023
+      },
+      {
+        "table": "登记册",
+        "term": "Satyaśāsanaparīkṣā (Vidyānandin)",
+        "line": 8024
+      },
+      {
+        "table": "登记册",
+        "term": "seed-syllable (bīja)",
+        "line": 8112
+      },
+      {
+        "table": "登记册",
+        "term": "Sefer ha-ʿIqqarim",
+        "line": 8117
+      },
+      {
+        "table": "登记册",
+        "term": "Sefer Tiqqun ha deʿot",
+        "line": 8119
+      },
+      {
+        "table": "登记册",
+        "term": "Shōji jissōgi",
+        "line": 8303
+      },
+      {
+        "table": "登记册",
+        "term": "skeptosunê",
+        "line": 8390
+      },
+      {
+        "table": "登记册",
+        "term": "Ślokavārttika",
+        "line": 8399
+      },
+      {
+        "table": "登记册",
+        "term": "Sthānāṅgasūtra",
+        "line": 8673
+      },
+      {
+        "table": "登记册",
+        "term": "Sugatamatavibhaṅgakārikā",
+        "line": 8806
+      },
+      {
+        "table": "登记册",
+        "term": "Summaries of epistemology(tshad ma'i bsdus pa)",
+        "line": 8814
+      },
+      {
+        "table": "登记册",
+        "term": "Tamhīdāt",
+        "line": 9057
+      },
+      {
+        "table": "登记册",
+        "term": "Tantravārttika",
+        "line": 9062
+      },
+      {
+        "table": "登记册",
+        "term": "tathyasaṃvṛti",
+        "line": 9079
+      },
+      {
+        "table": "登记册",
+        "term": "Tattvārthasūtra (Umāsvāmin)",
+        "line": 9083
+      },
+      {
+        "table": "登记册",
+        "term": "Tattvārthasūtrabhāṣya (Umāsvāti)",
+        "line": 9084
+      },
+      {
+        "table": "登记册",
+        "term": "Tattvôpaplava-siṁha",
+        "line": 9086
+      },
+      {
+        "table": "登记册",
+        "term": "Treasure of Reasoning(Tshad ma rigs gter)",
+        "line": 9459
+      },
+      {
+        "table": "登记册",
+        "term": "trisvabhāva",
+        "line": 9474
+      },
+      {
+        "table": "登记册",
+        "term": "Trisvabhāvanirdeśa",
+        "line": 9475
+      },
+      {
+        "table": "登记册",
+        "term": "unfused union (asynchytos henōsis)",
+        "line": 9639
+      },
+      {
+        "table": "登记册",
+        "term": "Uttarādhyayana",
+        "line": 9736
+      },
+      {
+        "table": "登记册",
+        "term": "Vādanyāya",
+        "line": 9759
+      },
+      {
+        "table": "登记册",
+        "term": "Viṃśikā",
+        "line": 9838
+      },
+      {
+        "table": "登记册",
+        "term": "vyāsajya-vṛtti-dharma",
+        "line": 9919
+      },
+      {
+        "table": "登记册",
+        "term": "waḥdat al-shuhūd",
+        "line": 9939
+      },
+      {
+        "table": "登记册",
+        "term": "what expresses / what is expressed(rjod byed / brjod bya)",
+        "line": 9993
+      },
+      {
+        "table": "登记册",
+        "term": "wilāyah",
+        "line": 10005
+      },
+      {
+        "table": "登记册",
+        "term": "yathārtha-yogyatā-jñāna",
+        "line": 10103
+      },
+      {
+        "table": "登记册",
+        "term": "yathārthavaktā",
+        "line": 10104
+      },
+      {
+        "table": "登记册",
+        "term": "Yogaśāstra (Hemacandra)",
+        "line": 10118
+      },
+      {
+        "table": "登记册",
+        "term": "Zubdat al-ḥaqāʾiq",
+        "line": 10167
+      }
+    ],
+    "dangling": [],
+    "exit": 0
+  }
+}

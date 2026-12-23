@@ -1,0 +1,103 @@
+[
+  {
+    "wave": "I-c",
+    "slice": 3,
+    "slug": "church",
+    "new_terms": 8,
+    "merges": [
+      { "from": "church’s thesis", "to": "Church's thesis" },
+      { "from": "church’s theorem", "to": "Church's theorem" }
+    ],
+    "basis": "学界通行直译＋WebSearch 核证 2026-12-10（SEP/SEOP“Church”条、MathWorld 中文版）；两条弯撇号候选与库内直撇号条目同指，申请并键（formerId 由主代理执行）",
+    "date": "2026-12-10",
+    "owner": "sq3",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/adjudication-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/concepts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/counts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/findings-sq3.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": 3,
+    "slug": "critical-thinking",
+    "new_terms": 10,
+    "merges": [],
+    "basis": "学界通行（批判性思维研究、教育测量、科学哲学）；rules/03 语境分流 reflection→反思；未标审定",
+    "date": "2026-12-10",
+    "owner": "sq3",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/adjudication-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/concepts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/counts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/findings-sq3.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": 3,
+    "slug": "counterfactuals",
+    "new_terms": 10,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（北京大学逻辑学论文《反事实条件句与Sobel序列》“变严格蕴含分析”；Semantics and Pragmatics 10:18“The Limit Assumption”）",
+    "date": "2026-12-10",
+    "owner": "sq3",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/adjudication-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/concepts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/counts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/findings-sq3.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": 3,
+    "slug": "chinese-change",
+    "new_terms": 8,
+    "merges": [],
+    "basis": "卦名与术语音义配对具见 en/c/chinese-change.md:61 与 chinese-change.appendix.md:81–82（“Qian 乾”“Ge 革”“Ding 鼎”等显式配对）；繁体原文转简体主形；2 条篇名转工作行（work_line），不计入 new_terms",
+    "date": "2026-12-10",
+    "owner": "sq3",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/adjudication-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/concepts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/counts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/findings-sq3.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": 3,
+    "slug": "church-turing",
+    "new_terms": 9,
+    "merges": [
+      { "from": "church’s thesis", "to": "Church's thesis" }
+    ],
+    "basis": "WebSearch 核证 2026-12-10（科普中国《判定问题》《能行性和一般递归》“能行的方法”“能行可计算函数”）；题名“邱奇”与库内“丘奇”不一致，见 findings；弯撇号候选与库内同指条目并键",
+    "date": "2026-12-10",
+    "owner": "sq3",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/adjudication-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/concepts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/counts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/findings-sq3.md"
+    ]
+  },
+  {
+    "wave": "I-c",
+    "slice": 3,
+    "slug": "consequentializing",
+    "new_terms": 10,
+    "merges": [],
+    "basis": "WebSearch 核证 2026-12-10（《哲学动态》2023(6) 张会永文“以行为者为中心的约束”；Portmore 2007 摘要“same set of deontic verdicts”；边沁快乐／痛苦计量中文材料）；counterpart theory 疑似撞形未登记",
+    "date": "2026-12-10",
+    "owner": "sq3",
+    "outputs": [
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/adjudication-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/concepts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/counts-sq3.tsv",
+      "specs/073-residual-consolidation/results/az/c/slices/sq3/findings-sq3.md"
+    ]
+  }
+]

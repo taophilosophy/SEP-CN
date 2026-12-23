@@ -1,0 +1,19 @@
+{
+  "slug": "civic-education",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:08:57Z",
+  "version_pin": {
+    "pubinfo_date": "Aug 31, 2018",
+    "archive_edition": "Summer 2024",
+    "sha256": "8db189f1e65743ae895e79d4766edacacff7f0e2597e87268373022ec755603a"
+  },
+  "zh_docs": [
+    "zh/c/civic-education.md"
+  ],
+  "scope_files": [
+    "en/c/civic-education.md"
+  ]
+}

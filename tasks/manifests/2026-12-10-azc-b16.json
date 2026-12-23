@@ -1,0 +1,127 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b16",
+  "scope": {
+    "slugs": [
+      "color"
+    ],
+    "note": "I-c B16 批：颜色本体论立场 10 条"
+  },
+  "terms": [
+    {
+      "key": "color primitivism",
+      "target": "颜色原始主义",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "把颜色视为不可还原的独特属性的立场"
+    },
+    {
+      "key": "color physicalism",
+      "target": "颜色物理主义",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色可还原为物理属性的立场"
+    },
+    {
+      "key": "color relationalism",
+      "target": "颜色关系主义",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色是对象、观察者与环境之间关系的立场"
+    },
+    {
+      "key": "subjective qualities",
+      "target": "主观性质",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "经验中呈现的、不可进一步分析的性质"
+    },
+    {
+      "key": "color irrealism",
+      "target": "颜色非实在论",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "否认颜色具有客观实在性的立场"
+    },
+    {
+      "key": "color objectivism",
+      "target": "颜色客观主义",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色独立于观察者而客观存在的立场"
+    },
+    {
+      "key": "color subjectivism",
+      "target": "颜色主观主义",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色依赖于观察者经验的立场"
+    },
+    {
+      "key": "color dispositionalism",
+      "target": "颜色倾向主义",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color；候选池误标 person，按立场短语登记",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "认为颜色是对象在观察条件下引发特定经验的倾向的立场"
+    },
+    {
+      "key": "unique hues",
+      "target": "独特色相",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "不能由其他色相混合而成的四种基本色相"
+    },
+    {
+      "key": "color perception",
+      "target": "颜色知觉",
+      "source_ref": "学界通行（颜色哲学／知觉哲学）；Tavily 核证 2026-12-10；首见 color",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "color",
+      "subject_field": "形而上学与认识论.心灵哲学",
+      "definition": "对物体表面颜色的知觉"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9394）",
+    "render_check": "up_to_date（entries=9394）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b16.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80"><rect width="100%" height="100%" fill="#1b1b1f"/><g><rect x="0.00" y="0" width="1200.00" height="15" fill="hsl(23 55% 45%)"><title>(root)
+self 0.00% · subtree 100.00%</title></rect></g><g><rect x="0.00" y="16" width="242.54" height="15" fill="hsl(61 55% 53%)"><title>(program)
+self 20.21% · subtree 20.21%</title></rect></g><g><rect x="242.54" y="16" width="952.80" height="15" fill="hsl(165 55% 53%)"><title>(idle)
+self 79.40% · subtree 79.40%</title></rect></g><g><rect x="1195.34" y="16" width="0.30" height="15" fill="hsl(286 55% 53%)"><title>(anonymous) @ theme-init.js:1
+self 0.00% · subtree 0.03%</title></rect></g><g><rect x="1195.34" y="32" width="0.30" height="15" fill="hsl(288 55% 61%)"><title>(anonymous) @ theme-init.js:3
+self 0.03% · subtree 0.03%</title></rect></g><g><rect x="1195.64" y="16" width="1.03" height="15" fill="hsl(199 55% 53%)"><title>(anonymous) @ nav.js:1
+self 0.07% · subtree 0.09%</title></rect></g><g><rect x="1195.64" y="32" width="0.30" height="15" fill="hsl(5 55% 61%)"><title>markCurrent @ nav.js:197
+self 0.00% · subtree 0.02%</title></rect></g><g><rect x="1195.64" y="48" width="0.30" height="15" fill="hsl(107 55% 45%)"><title>canonicalPath @ nav.js:192
+self 0.02% · subtree 0.02%</title></rect></g><g><rect x="1196.67" y="16" width="1.05" height="15" fill="hsl(92 55% 53%)"><title>(anonymous)
+self 0.00% · subtree 0.09%</title></rect></g><g><rect x="1196.67" y="32" width="1.05" height="15" fill="hsl(92 55% 61%)"><title>(anonymous)
+self 0.00% · subtree 0.09%</title></rect></g><g><rect x="1196.67" y="48" width="1.05" height="15" fill="hsl(306 55% 45%)"><title>isProbablyReaderable
+self 0.00% · subtree 0.09%</title></rect></g><g><rect x="1196.67" y="64" width="1.05" height="15" fill="hsl(92 55% 53%)"><title>(anonymous)
+self 0.09% · subtree 0.09%</title></rect></g><g><rect x="1197.72" y="16" width="0.74" height="15" fill="hsl(50 55% 53%)"><title>(anonymous) @ toc.js:1
+self 0.06% · subtree 0.06%</title></rect></g><g><rect x="1198.47" y="16" width="0.30" height="15" fill="hsl(330 55% 53%)"><title>(anonymous) @ math.js:1
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1198.54" y="16" width="0.30" height="15" fill="hsl(3 55% 53%)"><title>(anonymous) @ medium-zoom.min.js:1
+self 0.00% · subtree 0.01%</title></rect></g><g><rect x="1198.54" y="32" width="0.30" height="15" fill="hsl(4 55% 61%)"><title>(anonymous) @ medium-zoom.min.js:2
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1198.64" y="16" width="0.30" height="15" fill="hsl(327 55% 53%)"><title>(anonymous) @ zoom.js:1
+self 0.01% · subtree 0.01%</title></rect></g><g><rect x="1198.73" y="16" width="1.27" height="15" fill="hsl(263 55% 53%)"><title>(garbage collector)
+self 0.11% · subtree 0.11%</title></rect></g></svg>

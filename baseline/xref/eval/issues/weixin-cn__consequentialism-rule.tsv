@@ -1,0 +1,13 @@
+﻿p_id	type	finding	evidence	suggestion	status
+consequentialism-rule#d.p01	structure	首段把「以下是…2015年11月版本」「译者分工」「新年献译系列第一次推送」与原文链接、首版／修订日期并入正文，且「本次推送…共有四次」一句重复两次	通读单 d.p01	已删重复句并拆出前置段（front-matter）	closed
+consequentialism-rule#d.p07	structure	正文段内嵌整套目录（中文 1–9 节及 6.1–6.3，紧接又列英文 Actual versus Expected Good…Related Entries），未单列	通读单 d.p07（ratio 2.042）	已剥离中英目录块，对齐行 134→118、未配对 0	closed
+consequentialism-rule#d.p07	align	目录块被当正文，DP 自第 1 节起累计偏移（d.p37↔utility、d.p43↔diminishing marginal utility）	对齐表	已重跑；dp-1:1 90／118，残留 1 段级偏移待核	open
+consequentialism-rule#d.p39	structure	「3.其他需要促进的善」标题被并入正文段	通读单 d.p39／d.p40	该段本已独立成段，判为误报	closed
+consequentialism-rule#term	term	utility／utilitarianism 通篇译「效用主义」，TBX 与通行作「功利主义」	中文原文多处	交 073 裁定，统一词条内用法	open
+consequentialism-rule#d.p07	typo	音译不一：澳斯汀（Austin）应为「奥斯汀」；「拉美洲人」应为「拉美人」	中文原文	统一音译并改笔误	open
+consequentialism-rule#s6.3.p07	structure	§7「支持规则后果主义的三种论证方法」标题内嵌在 6.3 节末段末尾，未单列（按字符串拆行未命中，疑全角标点）	通读单 s6.3.p07 末句	经查该标题本已独立成段（非内嵌），判为误报	closed
+consequentialism-rule#s6.3.p19	structure	§8「规则后果主义必定会蜕变、不融贯或者规则崇拜吗？」标题同样内嵌段尾	通读单 s6.3.p19	同上，已独立成段；未标为 heading 属判据阈值问题	closed
+consequentialism-rule#s6.1.p03	typo	「密尔作为后果主的义创始人之一」错序成「后果主的义」	中文原文	改「后果主义创始人之一」	open
+consequentialism-rule#s6.3.p24	typo	「它就会受到不融贯的指被控」衍字／错序（应为「指控」）	中文原文	改「不融贯的指控」	open
+consequentialism-rule#term2	term	compliance 同篇译「遵守」与「遵从」两种，`compliance` 与 `acceptance` 对照处混用	中文原文	统一为「遵守」	open
+consequentialism-rule#whole	merit	九节结构完整、引用页码（ch/para）与英文一一对应、术语表（预期 vs 实际、全域 vs 部分）清楚	全文	评价「译注与学术规范」加分	closed

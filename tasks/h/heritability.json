@@ -1,0 +1,25 @@
+{
+  "slug": "heritability",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:36:26Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 27, 2024",
+    "archive_edition": "Summer 2025",
+    "sha256": "8c6b98b2b57ed76d86ca2b2caa59e9884105b4705bcd21e9e1c4d57a80a6c770"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "drafted",
+    "to": "tr-02_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/h/heritability.md"
+  ],
+  "scope_files": [
+    "en/h/heritability.md"
+  ]
+}

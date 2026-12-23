@@ -1,0 +1,56 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+truth values	命题所具有的、决定其真假归属的语义值，通常分真与假两类。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：sense and reference	D1	church
+normal form	公式经有穷次等价变换后达到的、具有固定句法结构的标准形式，便于比较与判定。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：first-order logic	D1	church
+logistic method	以符号逻辑的形式语言与演绎规则整理哲学论证的研究进路，强调形式化与可检验性。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：formalization；关联：calculus	D1	church
+intuitive logic	未加形式化、依循日常推理直觉进行的思维活动，与形式化演算相对。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：formalization	D2	church
+designatum	语词在语义解释下所标识的对象或外延，与语词的意义相对。	形而上学与认识论.语言哲学	关联：denotation；关联：sense and reference	D1	church
+grelling’s paradox	由“异谓的”一词的自指应用引出的语义矛盾：该词适用于自身当且仅当它不适用于自身。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：paradox	D1	church
+heterological	形容词的一种自指属性：该词所表达的性质不适用于该词自身，如“德语”一词本身并非德语。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：paradox	D2	church
+semantical paradoxes	因语言表达式指称自身而产生的矛盾，如说谎者悖论与理查德悖论等。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：paradox	D1	church
+critical thinking dispositions	个体在适宜时机自发从事审慎推理的稳定心理习性，含开放、求真与存疑等成分。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：critical thinking	D1	critical-thinking
+critical thinking abilities	完成解释、分析、评估与推论等审慎思维任务所需的、可经训练获得的本领。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：critical thinking	D1	critical-thinking
+critical thinking skills	在识别论证结构、评估证据与推断结论等环节中经练习形成的操作本领。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：critical thinking	D1	critical-thinking
+critical thinker	在适当场合倾向于并且能够进行审慎推理以达成判断的人。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：critical thinking	D1	critical-thinking
+reflective thinking	对信念的根据及其引致结论作主动、持续而细致考察的思维活动（杜威用语）。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：critical thinking	D1	critical-thinking
+standardized tests	施测程序、题目与评分均经统一规定、可与常模比较的测量工具。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：cognitive development	D1	critical-thinking
+observation statements	记录可直接感知之观察结果的单称命题，在科学哲学中充当检验理论的基底。	科学、逻辑与数学.一般科学哲学		D1	critical-thinking
+problem solving	面对障碍时搜寻并实施达成目标之步骤的认知过程。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：critical thinking	D1	critical-thinking
+bloom’s taxonomy	对认知领域教育目标按记忆、理解、应用等层级排列的分类体系。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：cognitive development	D1	critical-thinking
+suspend judgment	在证据不足时暂不作出肯定或否定断定、保持悬疑的认知状态。	形而上学与认识论.认识论	关联：critical thinking	D1	critical-thinking
+variably strict	条件句语义分析的一类做法：后件须在前件为真的最接近世界中成立，而世界的相似度排序随前件不同而改变。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional；关联：modal logic	D1	counterfactuals
+antecedent strengthening	由“若 A 则 B”推出“若 A 且 C 则 B”的推理模式，在反事实语境中通常无效。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional	D1	counterfactuals
+ordering semantics	以可能世界之间的相似度或优先次序为基本结构来解释条件句真值的理论。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：modal logic；关联：similarity	D1	counterfactuals
+strict analysis	把条件句化归为严格蕴含的一类语义方案：后件须在所有前件成立的世界中为真。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：strict implication；关联：counterfactual conditional	D1	counterfactuals
+accessible world	相对于给定世界而言，模态算子所能考察的其他可能情形。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：possible world；关联：modal logic	D1	counterfactuals
+limit assumption	任一可满足的前件都存在最接近的现实化世界这一预设，用以简化条件句的真值条件。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：possible world；关联：similarity	D1	counterfactuals
+disjunctive antecedents	以“或”连接的复合前件；其反事实解读可否分解为各析取支，学界有争议。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional	D1	counterfactuals
+sobel sequences	用以反驳前件强化的反事实条件句序列，由索贝尔提出并经刘易斯转述。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional	D2	counterfactuals
+indicative conditionals	以陈述语气表达的条件句，通常不假定前件为假，与虚拟语气相对。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：subjunctive conditional；关联：counterfactual conditional	D1	counterfactuals
+counterfactual reasoning	以与事实相反的前提设想后果并据以推断的思维过程。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional	D1	counterfactuals
+qian	六十四卦之首，由六条阳爻组成，象天，象征刚健创生之力。	哲学传统.中国哲学	上位：Book of Changes；关联：yang	D1	chinese-change
+kun	六十四卦之二，由六条阴爻组成，象地，象征柔顺承载之德。	哲学传统.中国哲学	上位：Book of Changes；关联：yin	D1	chinese-change
+ge	六十四卦之一，卦象为泽上火下，喻时应除旧更新而后取信于人。	哲学传统.中国哲学	上位：Book of Changes	D1	chinese-change.appendix
+ding	六十四卦之一，卦象为火上木下，喻养贤与确立新秩序。	哲学传统.中国哲学	上位：Book of Changes	D1	chinese-change.appendix
+jiji	六十四卦之一，六爻俱得其位，象征事已成就而须守成。	哲学传统.中国哲学	上位：Book of Changes	D1	chinese-change
+weiji	六十四卦之末，六爻皆不得位，象征事未竟而尚可图。	哲学传统.中国哲学	上位：Book of Changes	D1	chinese-change
+line statements	系于每卦六爻之下、说明各爻吉凶的简短占断文字。	哲学传统.中国哲学	上位：Book of Changes；关联：divination	D1	chinese-change
+yarrow stalks	用于起卦的多年生草本茎秆，经分合揲算以定爻。	哲学传统.中国哲学	关联：divination	D1	chinese-change
+turing machine	由无限长纸带、读写头与有限状态表构成的抽象计算装置。	科学、逻辑与数学.计算与信息哲学	上位：computability theory；关联：algorithm	D1	church-turing
+entscheidungsproblem	希尔伯特提出：是否存在能行程序判定一阶逻辑任一公式的有效性。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：decision problem；关联：first-order logic	D1	church-turing
+functional calculus	以函项与自变项为基本单位、刻画命题间推导关系的符号系统。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：first-order logic；关联：lambda calculus	D1	church-turing
+effective method	依有限条精确指令、无需洞见而在有穷步内给出结果的程序。	科学、逻辑与数学.计算与信息哲学	上位：computability theory；关联：algorithm	D1	church-turing
+effectively calculable	可凭遵循机械规则的步骤在有穷时间内求出函数值的性质。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：computable function；关联：recursive function	D1	church-turing
+universal turing machine	能模拟任何其他图灵机运行的单一图灵机，以编码程序为输入。	科学、逻辑与数学.计算与信息哲学	关联：computability theory；关联：algorithm	D1	church-turing
+decision method	对某类问题的一切实例都能在有穷步内给出是或否答案的机械程序。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：decision problem；关联：decidability	D1	church-turing
+turing’s thesis	凡可凭机械步骤计算的函数，皆可由图灵机计算的断言。	科学、逻辑与数学.计算与信息哲学	关联：Church's thesis；关联：recursive function	D1	church-turing
+propositional calculus	以命题变项与真值联结词构成、研究复合命题推理的形式系统。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：first-order logic；关联：axiom	D1	church-turing
+non-consequentialist theory	把行为正当性的最终依据置于规则、德性或动机等非结果因素的道义学说。	价值理论.规范伦理学	关联：consequentialism	D1	consequentializing
+deontic verdicts	关于行为是否正当、义务性或可允许的规范性结论，与评价性判断相区别。	价值理论.规范伦理学	关联：obligation；关联：supererogation	D1	consequentializing
+act-consequentialist counterpart theory	以行为后果论框架重述目标学说，使其在每一可能世界给出相同道义判断的理论。	价值理论.规范伦理学	关联：consequentialism	D1	consequentializing
+footian procedure	据以判定两种行为何者更佳的假想比较程序，为后果论化所借用。	价值理论.规范伦理学		D2	consequentializing
+hedonic utility	某一后果所含快乐总量减去痛苦总量所得的净余额。	价值理论.规范伦理学	上位：utilitarianism；关联：well-being	D2	consequentializing
+right-making feature	使一个行为成为正当的根据或理由所指向的方面。	价值理论.规范伦理学	关联：obligation	D2	consequentializing
+ultimate right-making feature	诸正当性根据中最为根本、其余理由皆可归约于其上的那一项。	价值理论.规范伦理学	关联：obligation	D1	consequentializing
+agent-centered restrictions	禁止行动者为促成更大总体善而违背某些道德要求的原则。	价值理论.规范伦理学	关联：obligation	D1	consequentializing
+act-consequentialist theory	仅按行为后果的评价优劣判定行为正当性的目的论伦理学说。	价值理论.规范伦理学	上位：consequentialism	D1	consequentializing
+best outcome	在可选方案对应的诸后果中评价排序最高的那一个。	价值理论.规范伦理学	关联：consequentialism；关联：value	D1	consequentializing

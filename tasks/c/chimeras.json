@@ -1,0 +1,19 @@
+{
+  "slug": "chimeras",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:09:56Z",
+  "version_pin": {
+    "pubinfo_date": "Apr 5, 2019",
+    "archive_edition": "Summer 2019",
+    "sha256": "3833c48e2792dfed2491671ed0059bd07d417488b2f560bd33d5a345e1c77402"
+  },
+  "zh_docs": [
+    "zh/c/chimeras.md"
+  ],
+  "scope_files": [
+    "en/c/chimeras.md"
+  ]
+}

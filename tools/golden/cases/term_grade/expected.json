@@ -1,0 +1,15 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "total_new": 57099,
+  "counts": {
+   "B": 33326,
+   "C": 3891,
+   "A": 11557,
+   "P": 8325
+  },
+  "out_json": null,
+  "out_md": null
+ }
+}

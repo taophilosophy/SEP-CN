@@ -1,0 +1,1140 @@
+{
+ "summary": [
+  {
+   "line_no": 36,
+   "title": "\\*美学 aesthetics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 77,
+   "title": "\\*阿坎哲学 Akan Philosophy",
+   "path": "korean-philosophy/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 108,
+   "title": "\\*类比 analogy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 119,
+   "title": "\\*动物 animal",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 130,
+   "title": "\\*表象与实在 appearance vs. reality",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 136,
+   "title": "\\*阿拉伯和伊斯兰哲学相关 Arabic and Islamic Philosophy, disciplines in",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 143,
+   "title": "\\*阿拉伯和伊斯兰哲学中的历史和方法论相关 Arabic and Islamic Philosophy, historical and methodological topics in",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 147,
+   "title": "\\*阿拉伯和伊斯兰哲学中的特色主题 Arabic and Islamic Philosophy, special topics in",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 159,
+   "title": "\\*亚里士多德主义 Aristotelianism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 161,
+   "title": "文艺复兴时期的亚里士多德主义 in the Renaissance (Heinrich Kuhn)",
+   "path": "in-the-renaissance/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug in-the-renaissance，待人工核对"
+  },
+  {
+   "line_no": 171,
+   "title": "\\*关于亚里士多德的一般性主题 Aristotle, General Topics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 181,
+   "title": "\\*亚里士多德的特色主题 Aristotle, Special Topics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 189,
+   "title": "\\*艺术 art",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 209,
+   "title": "\\*原子论 atomism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 223,
+   "title": "\\*自主权 autonomy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 244,
+   "title": "\\*门罗·C.比厄斯利 Beardsley, Monroe C",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 290,
+   "title": "\\*尼尔斯·玻尔 Bohr, Niels",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 296,
+   "title": "\\*逻辑代数 Boolean algebra",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 327,
+   "title": "\\*约瑟夫·巴特勒 Butler, Joseph",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 350,
+   "title": "\\*因果关系 causation",
+   "path": "leibniz-causation/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 369,
+   "title": "\\*概率 chance",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 371,
+   "title": "\\*变化 change",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 382,
+   "title": "\\*智利 Chile",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 385,
+   "title": "\\*中国儒学 Chinese Confucianism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 388,
+   "title": "\\*中国哲学 Chinese Philosophy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 458,
+   "title": "\\*比较哲学 comparative philosophy",
+   "path": "religion-comparative/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 462,
+   "title": "\\*复杂度 complexity",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 468,
+   "title": "\\*计算 computation",
+   "path": "computational-linguistics/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 475,
+   "title": "\\*计算机 computing",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 485,
+   "title": "\\*马里·让·安托万·尼古拉·德·卡里塔，孔多塞侯爵 Condorcet, Marie-Jean-Antoine-Nicolas de Caritat, Marquis de",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 488,
+   "title": "\\*Confucianism 儒学",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 496,
+   "title": "\\*连接词 connectives",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 518,
+   "title": "\\*建构主义 constructivism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 522,
+   "title": "大陆理性主义 Continental Rationalism (Shannon Dea, Julie Walsh, and Thomas M. Lennon)",
+   "path": "continental-rationalism/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug continental-rationalism，待人工核对"
+  },
+  {
+   "line_no": 537,
+   "title": "\\*宇宙学 cosmology",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 554,
+   "title": "\\*贝内德托·克罗齐 Croce, Benedetto",
+   "path": "README.md",
+   "reason": "无法解析（无作者且无子词条）"
+  },
+  {
+   "line_no": 568,
+   "title": "\\*查尔斯·达尔文 Darwin, Charles",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 578,
+   "title": "\\*欺骗 deception",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 587,
+   "title": "\\*理查德·戴德金 Dedekind, Richard",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 599,
+   "title": "\\*演绎 demonstration",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 610,
+   "title": "笛卡尔的伦理学 ethics (Donald Rutherford)",
+   "path": "ethics/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug ethics，待人工核对"
+  },
+  {
+   "line_no": 617,
+   "title": "笛卡尔与松果体 and the pineal gland (Gert-Jan Lokhorst)",
+   "path": "and-the-pineal-gland/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-the-pineal-gland，待人工核对"
+  },
+  {
+   "line_no": 626,
+   "title": "\\*决定论 determinism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 637,
+   "title": "图表 diagrams (Sun-Joo Shin, Oliver Lemon, and John Mumma)",
+   "path": "diagrams/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug diagrams，待人工核对"
+  },
+  {
+   "line_no": 651,
+   "title": "\\*残疾 disability",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 655,
+   "title": "残疾：健康、幸福和个人关系 health, well-being, personal relationships (David Wasserman, Adrienne Asch, Jeffrey Blustein, and Daniel Putnam)",
+   "path": "health-well-being-personal-relationships/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug health-well-being-personal-relationships，待人工核对"
+  },
+  {
+   "line_no": 669,
+   "title": "\\*多样性 diversity",
+   "path": "biodiversity/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 671,
+   "title": "\\*神 divine",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 704,
+   "title": "\\*经济学 economics",
+   "path": "economic-democracy/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 714,
+   "title": "\\*阿尔伯特·爱因斯坦 Einstein, Albert",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 729,
+   "title": "\\*经验主义研究 empirical approaches",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 739,
+   "title": "\\*熵 entropy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 777,
+   "title": "\\*伦理学 ethics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 796,
+   "title": "\\*应用伦理学 ethics, applied",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 798,
+   "title": "\\*生物医学伦理学 ethics, biomedical",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 820,
+   "title": "\\*安乐死 euthanasia",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 827,
+   "title": "\\*恶 evil",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 851,
+   "title": "\\*外在主义 externalism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 867,
+   "title": "\\*女性主义哲学方法 feminist philosophy, approaches",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 875,
+   "title": "\\*女性主义哲学介入 feminist philosophy, interventions",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 887,
+   "title": "女性主义宗教哲学 philosophy of religion (Nancy Frankenberry)",
+   "path": "philosophy-of-religion/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug philosophy-of-religion，待人工核对"
+  },
+  {
+   "line_no": 890,
+   "title": "\\*女性主义哲学主题 feminist philosophy, topics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 927,
+   "title": "\\*民间心理学 folk psychology",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 944,
+   "title": "\\*自由 freedom",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 947,
+   "title": "神的自由 divine (William Rowe)",
+   "path": "divine/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug divine，待人工核对"
+  },
+  {
+   "line_no": 960,
+   "title": "\\*函项 function",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 971,
+   "title": "\\*游戏 games",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 984,
+   "title": "\\*广义相对论 general relativity",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 994,
+   "title": "\\*几何学 geometry",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 999,
+   "title": "\\*德国哲学 German Philosophy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1007,
+   "title": "\\*上帝 God",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1010,
+   "title": "\\*上帝存在的信仰论证 God, arguments for belief in",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1012,
+   "title": "\\*上帝存在的论证 God, arguments for the existence of",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1027,
+   "title": "\\*语法 grammar",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1076,
+   "title": "\\*大卫·希尔伯特 Hilbert, David",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1095,
+   "title": "\\*人文主义 humanism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1158,
+   "title": "\\*不可通约性 incommensurability",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1165,
+   "title": "\\*印度哲学 Indian Philosophy (Classical)",
+   "path": "indian-philosophy/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug indian-philosophy，待人工核对"
+  },
+  {
+   "line_no": 1176,
+   "title": "\\*归纳 induction",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1187,
+   "title": "生物信息 biological (Peter Godfrey-Smith and Kim Sterelny)",
+   "path": "biological/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug biological，待人工核对"
+  },
+  {
+   "line_no": 1191,
+   "title": "\\*信息处理 information processing",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1193,
+   "title": "\\*信息技术 information technology",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1202,
+   "title": "\\*先天 innateness",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1205,
+   "title": "先天与语言 and language (Fiona Cowie)",
+   "path": "and-language/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-language，待人工核对"
+  },
+  {
+   "line_no": 1252,
+   "title": "\\*判断 judgment",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1272,
+   "title": "\\*知识证成 justification, epistemic",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1279,
+   "title": "\\*政治正当性 justification, political",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1306,
+   "title": "\\*知识 knowledge",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1337,
+   "title": "\\*法律 law",
+   "path": "plato-laws/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1350,
+   "title": "\\*法哲学 legal philosophy",
+   "path": "lawphil-naturalism/index.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1355,
+   "title": "\\*法律推理 legal reasoning",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1384,
+   "title": "\\*自由 liberty",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1391,
+   "title": "\\*语言学 linguistics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1405,
+   "title": "\\*逻辑学 logic",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1475,
+   "title": "\\*运气 luck",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1485,
+   "title": "\\*谎言与欺骗 lying and deception",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1516,
+   "title": "\\*物质名词 mass expressions",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1523,
+   "title": "\\*数学 mathematics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1527,
+   "title": "\\*数学基础 mathematics, foundations of",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1534,
+   "title": "数学哲学中的自然主义 naturalism (Alexander Paseau)",
+   "path": "naturalism/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug naturalism，待人工核对"
+  },
+  {
+   "line_no": 1541,
+   "title": "\\*意义 meaning",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1547,
+   "title": "\\*测量 measurement",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1555,
+   "title": "\\*中世纪理论 medieval theories of",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1581,
+   "title": "\\*心理内容 mental content",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1604,
+   "title": "\\*16 世纪的形而上学 metaphysics in the 16th century",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1607,
+   "title": "\\*墨西哥 Mexico",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1614,
+   "title": "\\*心灵 mind",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1622,
+   "title": "\\*模态 modality",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1667,
+   "title": "\\*道德 morality",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1691,
+   "title": "\\*动机 motivation",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1698,
+   "title": "\\*音乐 music",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1714,
+   "title": "\\*自然法 natural law",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1716,
+   "title": "\\*自然哲学 natural philosophy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1750,
+   "title": "形而上学中的唯名论 in metaphysics (Gonzalo Rodriguez-Pereyra)",
+   "path": "in-metaphysics/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug in-metaphysics，待人工核对"
+  },
+  {
+   "line_no": 1766,
+   "title": "\\*罗伯特·诺齐克 Nozick, Robert",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1771,
+   "title": "\\*客观性 objectivity",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1773,
+   "title": "\\*义务 obligation",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1776,
+   "title": "\\*义务 obligations",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1789,
+   "title": "\\*本体论 ontology",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1807,
+   "title": "\\*悖论 paradox",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1833,
+   "title": "\\*知觉 perception",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1846,
+   "title": "人格同一性与伦理学 and ethics (David Shoemaker)",
+   "path": "and-ethics/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-ethics，待人工核对"
+  },
+  {
+   "line_no": 1865,
+   "title": "\\*科学哲学 philosophy of science",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1889,
+   "title": "柏拉图的乌托邦 on utopia (Chris Bobonich and Katherine Meadows)",
+   "path": "on-utopia/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug on-utopia，待人工核对"
+  },
+  {
+   "line_no": 1906,
+   "title": "\\*政治哲学 political philosophy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1908,
+   "title": "中世纪政治哲学 medieval (John Kilcullen and Jonathan Robinson)",
+   "path": "medieval/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug medieval，待人工核对"
+  },
+  {
+   "line_no": 1909,
+   "title": "\\*政治现实主义 political realism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1916,
+   "title": "\\*色情 pornography",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1934,
+   "title": "\\*祷告 prayer",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1977,
+   "title": "\\*产权 property",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 1996,
+   "title": "\\*公共卫生 public health",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2001,
+   "title": "普芬道夫的伦理学和政治哲学 moral and political philosophy (Michael Seidler)",
+   "path": "moral-and-political-philosophy/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug moral-and-political-philosophy，待人工核对"
+  },
+  {
+   "line_no": 2013,
+   "title": "量子力学中的超距作用 action at a distance in (Joseph Berkovitz)",
+   "path": "action-at-a-distance-in/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug action-at-a-distance-in，待人工核对"
+  },
+  {
+   "line_no": 2026,
+   "title": "\\*量子理论 quantum theory",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2052,
+   "title": "\\*随机性 randomness",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2054,
+   "title": "\\*理性选择的规范理论 rational choice, normative",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2058,
+   "title": "\\*理性 rationality",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2073,
+   "title": "\\*推理 reasoning",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2078,
+   "title": "\\*行动的理由 reasons for action",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2106,
+   "title": "\\*宗教 religion",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2110,
+   "title": "西方哲学中的宗教与道德 and morality (John Hare and Jennifer Herdt)",
+   "path": "and-morality/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-morality，待人工核对"
+  },
+  {
+   "line_no": 2128,
+   "title": "\\*责任 responsibility",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2145,
+   "title": "\\*机器人学 robotics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2196,
+   "title": "科学解释 scientific explanation (James Woodward and Lauren Ross)",
+   "path": "scientific-explanation/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug scientific-explanation，待人工核对"
+  },
+  {
+   "line_no": 2198,
+   "title": "\\*科学知识 scientific knowledge",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2212,
+   "title": "\\*苏格兰哲学 Scottish Philosophy",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2222,
+   "title": "\\*自我 self",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2237,
+   "title": "\\*语义 semantics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2243,
+   "title": "\\*符号学 semiotics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2272,
+   "title": "\\*单称词项 singular terms",
+   "path": "README.md",
+   "reason": "无法解析（无作者且无子词条）"
+  },
+  {
+   "line_no": 2273,
+   "title": "\\*情境 situations",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2317,
+   "title": "\\*speech 言语",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2322,
+   "title": "\\*斯宾诺莎 Spinoza",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2336,
+   "title": "\\*统计物理学 statistical physics",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2354,
+   "title": "\\*风格 style",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2367,
+   "title": "\\*三段论 syllogism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2380,
+   "title": "\\*目的论 teleology",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2388,
+   "title": "\\*词项属性 terms, properties of",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2392,
+   "title": "\\*证言 testimony",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2396,
+   "title": "\\*有神论 theism",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2416,
+   "title": "对时间的体验和知觉 the experience and perception of (Robin Le Poidevin)",
+   "path": "the-experience-and-perception-of/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug the-experience-and-perception-of，待人工核对"
+  },
+  {
+   "line_no": 2464,
+   "title": "\\*终极存在 ultimates",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2482,
+   "title": "\\*价值 value",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2494,
+   "title": "\\*德性 virtue",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2528,
+   "title": "智慧 wisdom (Sharon Ryan)",
+   "path": "wisdom/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug wisdom，待人工核对"
+  },
+  {
+   "line_no": 2538,
+   "title": "\\*世界 worlds",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  },
+  {
+   "line_no": 2544,
+   "title": "约翰·威克里夫的政治哲学 political Philosophy (Stephen Lahey)",
+   "path": "political-philosophy/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug political-philosophy，待人工核对"
+  },
+  {
+   "line_no": 2552,
+   "title": "\\*恩斯特·策梅洛 Zermelo, Ernst",
+   "path": "README.md",
+   "reason": "纯导航节点（无作者、快照无对应条目页），链到 README"
+  }
+ ],
+ "mu-lu-s": [
+  {
+   "line_no": 44,
+   "title": "柏拉图的乌托邦 on utopia (Chris Bobonich and Katherine Meadows)",
+   "path": "on-utopia/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug on-utopia，待人工核对"
+  },
+  {
+   "line_no": 158,
+   "title": "约翰·威克里夫的政治哲学 political Philosophy (Stephen Lahey)",
+   "path": "political-philosophy/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug political-philosophy，待人工核对"
+  },
+  {
+   "line_no": 182,
+   "title": "文艺复兴时期的亚里士多德主义 in the Renaissance (Heinrich Kuhn)",
+   "path": "in-the-renaissance/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug in-the-renaissance，待人工核对"
+  },
+  {
+   "line_no": 204,
+   "title": "笛卡尔的伦理学 ethics (Donald Rutherford)",
+   "path": "ethics/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug ethics，待人工核对"
+  },
+  {
+   "line_no": 211,
+   "title": "笛卡尔与松果体 and the pineal gland (Gert-Jan Lokhorst)",
+   "path": "and-the-pineal-gland/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-the-pineal-gland，待人工核对"
+  },
+  {
+   "line_no": 243,
+   "title": "大陆理性主义 Continental Rationalism (Shannon Dea, Julie Walsh, and Thomas M. Lennon)",
+   "path": "continental-rationalism/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug continental-rationalism，待人工核对"
+  },
+  {
+   "line_no": 721,
+   "title": "普芬道夫的伦理学和政治哲学 moral and political philosophy (Michael Seidler)",
+   "path": "moral-and-political-philosophy/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug moral-and-political-philosophy，待人工核对"
+  },
+  {
+   "line_no": 789,
+   "title": "形而上学中的唯名论 in metaphysics (Gonzalo Rodriguez-Pereyra)",
+   "path": "in-metaphysics/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug in-metaphysics，待人工核对"
+  },
+  {
+   "line_no": 848,
+   "title": "人格同一性与伦理学 and ethics (David Shoemaker)",
+   "path": "and-ethics/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-ethics，待人工核对"
+  },
+  {
+   "line_no": 862,
+   "title": "对时间的体验和知觉 the experience and perception of (Robin Le Poidevin)",
+   "path": "the-experience-and-perception-of/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug the-experience-and-perception-of，待人工核对"
+  },
+  {
+   "line_no": 956,
+   "title": "先天与语言 and language (Fiona Cowie)",
+   "path": "and-language/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-language，待人工核对"
+  },
+  {
+   "line_no": 1019,
+   "title": "图表 diagrams (Sun-Joo Shin, Oliver Lemon, and John Mumma)",
+   "path": "diagrams/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug diagrams，待人工核对"
+  },
+  {
+   "line_no": 1042,
+   "title": "科学解释 scientific explanation (James Woodward and Lauren Ross)",
+   "path": "scientific-explanation/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug scientific-explanation，待人工核对"
+  },
+  {
+   "line_no": 1120,
+   "title": "量子力学中的超距作用 action at a distance in (Joseph Berkovitz)",
+   "path": "action-at-a-distance-in/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug action-at-a-distance-in，待人工核对"
+  },
+  {
+   "line_no": 1193,
+   "title": "生物信息 biological (Peter Godfrey-Smith and Kim Sterelny)",
+   "path": "biological/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug biological，待人工核对"
+  },
+  {
+   "line_no": 1263,
+   "title": "神的自由 divine (William Rowe)",
+   "path": "divine/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug divine，待人工核对"
+  },
+  {
+   "line_no": 1312,
+   "title": "西方哲学中的宗教与道德 and morality (John Hare and Jennifer Herdt)",
+   "path": "and-morality/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug and-morality，待人工核对"
+  },
+  {
+   "line_no": 1529,
+   "title": "智慧 wisdom (Sharon Ryan)",
+   "path": "wisdom/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug wisdom，待人工核对"
+  },
+  {
+   "line_no": 1577,
+   "title": "残疾：健康、幸福和个人关系 health, well-being, personal relationships (David Wasserman, Adrienne Asch, Jeffrey Blustein, and Daniel Putnam)",
+   "path": "health-well-being-personal-relationships/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug health-well-being-personal-relationships，待人工核对"
+  },
+  {
+   "line_no": 1653,
+   "title": "女性主义宗教哲学 philosophy of religion (Nancy Frankenberry)",
+   "path": "philosophy-of-religion/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug philosophy-of-religion，待人工核对"
+  },
+  {
+   "line_no": 1732,
+   "title": "中世纪政治哲学 medieval (John Kilcullen and Jonathan Robinson)",
+   "path": "medieval/index.md",
+   "reason": "英文标题与快照不匹配，已用派生 slug medieval，待人工核对"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "bayes-theorem",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T04:14:57Z",
+  "version_pin": {
+    "pubinfo_date": "Sep 30, 2003",
+    "archive_edition": "Fall 2021",
+    "sha256": "97f4b4e84ee2e7e1ecaa5b53acc0cb11c1c3b848a11bc79a8f49bb8a29724328"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/b/bayes-theorem.md"
+  ],
+  "scope_files": [
+    "en/b/bayes-theorem.md",
+    "en/b/bayes-theorem.supplement.md"
+  ]
+}

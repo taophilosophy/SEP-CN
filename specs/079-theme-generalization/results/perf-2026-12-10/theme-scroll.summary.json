@@ -1,0 +1,109 @@
+{
+ "url": "http://127.0.0.1:4173/demo/entry/",
+ "mode": "scroll",
+ "samples": 17375,
+ "totalMs": 10549.4,
+ "nav": {
+  "ttfbMs": 5,
+  "dclMs": 319,
+  "loadMs": 471
+ },
+ "nodes": 371,
+ "resources": {
+  "js": 63282,
+  "css": 218557,
+  "img": 706,
+  "font": 970288,
+  "other": 3368
+ },
+ "metrics": {
+  "TaskDuration": 0.54,
+  "LayoutDuration": 0.26,
+  "LayoutCount": 15,
+  "RecalcStyleDuration": 0.04,
+  "ScriptDuration": 0.04,
+  "JSHeapUsedSize": 2
+ },
+ "topSelf": [
+  {
+   "label": "(idle)",
+   "selfPct": 95.13
+  },
+  {
+   "label": "(program)",
+   "selfPct": 4.12
+  },
+  {
+   "label": "updateTopState @ theme.js:54",
+   "selfPct": 0.17
+  },
+  {
+   "label": "update @ toc.js:51",
+   "selfPct": 0.09
+  },
+  {
+   "label": "activate @ toc.js:35",
+   "selfPct": 0.09
+  },
+  {
+   "label": "(anonymous) @ a11y.js:1",
+   "selfPct": 0.07
+  },
+  {
+   "label": "(anonymous) @ toc.js:1",
+   "selfPct": 0.05
+  },
+  {
+   "label": "(garbage collector)",
+   "selfPct": 0.04
+  },
+  {
+   "label": "(anonymous) @ theme-init.js:3",
+   "selfPct": 0.03
+  },
+  {
+   "label": "querySelectorAll",
+   "selfPct": 0.03
+  },
+  {
+   "label": "absoluteTop @ toc.js:30",
+   "selfPct": 0.02
+  },
+  {
+   "label": "(anonymous) @ toc.js:56",
+   "selfPct": 0.02
+  },
+  {
+   "label": "T @ littlefoot.js:1",
+   "selfPct": 0.02
+  },
+  {
+   "label": "(anonymous)",
+   "selfPct": 0.02
+  },
+  {
+   "label": "(anonymous) @ toc.js:83",
+   "selfPct": 0.01
+  },
+  {
+   "label": "innerSerialize",
+   "selfPct": 0.01
+  },
+  {
+   "label": "evaluate",
+   "selfPct": 0.01
+  },
+  {
+   "label": "(anonymous) @ littlefoot.js:1",
+   "selfPct": 0.01
+  },
+  {
+   "label": "markCurrent @ nav.js:197",
+   "selfPct": 0.01
+  },
+  {
+   "label": "setDetailed @ search.js:44",
+   "selfPct": 0.01
+  }
+ ]
+}

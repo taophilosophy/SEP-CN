@@ -1,0 +1,28 @@
+p_id	type	finding	evidence	suggestion	status
+liberty-positive-negative#d.p01	typo	「消极的的意义」叠字	首段	改「消极的意义」	open
+liberty-positive-negative#d.p24	wording	「没别人逼你…还是…」不成句，应为「没有人逼你左转或右转」	1 节开头	重写	open
+liberty-positive-negative#d.p34	typo	前句已作「就有这种臭名昭著的例子，就有过…」，重复「就有」	2 节	删一处「就有」	open
+liberty-positive-negative#d.p29	citation	前文引 Day（1971），2 节引作 Day, 1970，年份不一致	1 节末 vs 2 节	核原文统一年份	open
+liberty-positive-negative#d.p37	typo	「提供来了」应为「提供了一个」	2 节末	改「提供了一个」	open
+liberty-positive-negative#d.p37	person	人名未译（Humboldt／Mill）；同篇前文亦作 Wilhelm von Humboldt、J.S. Mill	2 节末	统一「洪堡」「密尔」并交 073	open
+liberty-positive-negative#d.p42	typo	「交点」应为「焦点」	3.1 节	改「焦点」	open
+liberty-positive-negative#d.p42	wording	「她并不积极自由」缺谓语，应为「她并不（是）积极自由的」	3.1 节	补正	open
+liberty-positive-negative#d.p42	translation	原文 since freedom is concerned with how desires are formed rather than with their content；「自由的形成方式」应为「欲求的形成方式」	3.1 节；src Summer 2022 body.p041 一带	重译该句	open
+liberty-positive-negative#d.p45	typo	「那」为衍字	3.1 节	删「那」	open
+liberty-positive-negative#d.p45	residue	引文括注内英文「for discussion see」未译	3.1 节末	译「参见」	open
+liberty-positive-negative#d.p47	term	arbitrary use of power＝专断地行使权力；「使用权利」误（right／power）	3.2 节；src body.p034	改「行使权力」	open
+liberty-positive-negative#d.p52	typo	「不同种的」叠「种」	3.2 节	改「多少种不同的行动组合」	open
+liberty-positive-negative#d.p54	wording	「可以面临」语病，应为「会面临」	3.2 节	改「会面临」	open
+liberty-positive-negative#d.p59	punctuation	引号方向错（”自由”）	4 节开头	改「自由」	open
+liberty-positive-negative#d.p59	typo	「本质性质」叠词	4 节开头	改「本质」	open
+liberty-positive-negative#d.p63	typo	「新行动主体」衍字「新」	4 节	删「新」	open
+liberty-positive-negative#d.p64	citation	书名未译、缩写「parags.」不规范	4 节	译《政府论》并规范段次	open
+liberty-positive-negative#d.p70	typo	「这中」应为「这种」	5 节	改「这种」	open
+liberty-positive-negative#d.p73	typo	「所做」应为「算作」	5 节	改「算作」	open
+liberty-positive-negative#d.p79	typo	「仅仅只」叠词	6 节	改「仅仅」	open
+liberty-positive-negative#d.p81	translation	原文 These problems have been addressed, with differing degrees of optimism；address≠解决，「他们」应作「它们」	6 节；src body.p060	重译该句	open
+liberty-positive-negative#d.p82	wording	「被伯林化归」生造被动，应为「伯林会归入」	6 节	改写	open
+liberty-positive-negative#d.p01	structure	作者／译者／校对名单、授权邮件与译者导言仍在正文（front-matter 仅 6 行）	正文前 20 余段	移入 front-matter 并重跑对齐	open
+liberty-positive-negative#d.p01	structure	校对名单 7 段仍在正文（front-matter 只截走标签，名单未截）	正文前 7 段	并入 front-matter 并重跑对齐	open
+liberty-positive-negative#d.p01	structure	译者导言 3 段仍在正文（含致谢、邮箱）	正文前	移入 front-matter	open
+liberty-positive-negative#d.p18	structure	图片说明「▲ …」共 7 处留在正文且无图	1/2/3.2/4/5/6 节	标为 caption 或剥离	open

@@ -1,0 +1,16 @@
+== repair 实跑（删 TBX 后）
+{
+  "action": "repair",
+  "file": "baseline/termbase/terms.tbx",
+  "dry_run": false,
+  "git_ok": true,
+  "check_ok": true,
+  "check": {
+    "kind": "terms",
+    "entries": 9242,
+    "header": {
+      "entries": 9242,
+      "keys_unique": 9242,
+== rebuild 实跑
+rebuild_exit=0
+\0729ff58754662b061a4afa3047f7865a888d2054e813ab03591686c9a1d0de5 *C:\\Users\\ykla\\AppData\\Local/Temp/t089-330026/zh/shu-yu-biao.md

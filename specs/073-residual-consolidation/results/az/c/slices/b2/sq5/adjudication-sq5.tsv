@@ -1,0 +1,73 @@
+slug	key	type	freq	grade	translation	basis	exit
+critical-thinking	anchored instruction	phrase	7	B_check	抛锚式教学	学界通译“抛锚式教学”（亦作“锚定教学”）；WebSearch 核证 2026-12-10（百度百科／科普中国审核条目“锚定教学”、中国侨网《多媒体网络技术与情境教学》）；CTGV 与布朗斯福特所倡，原文见 critical-thinking 主文第 206 行	registered
+church-turing	church’s thesis	quoted	26	A_direct	丘奇论题	库内已有同指条目 Church's thesis＝丘奇论题，仅撇号形（弯／直）差异；申请并键、本片不重复入册	verify
+church-turing	deutsch-wolfram thesis	phrase	10	B_check	多伊奇-沃尔弗拉姆论题	本篇 6.4.1 节专名；WebSearch 核证 2026-12-10（李建会、夏永红《宇宙是一个计算机吗？》，《世界哲学》2018(2)：Deutsch 作“多伊奇”、Wolfram 作“沃夫拉姆”）；该论题未见定译，按人名合称定形	registered
+church-turing	equivalence argument	phrase	9	A_direct	等价性论证	本篇径称 Church’s equivalence argument，甘迪称之为“合流论证”；直译，义域明确；首见 church-turing	registered
+computation-physicalsystems	modest physical ctt	phrase	20	B_check	温和的物理丘奇-图灵论题	皮西尼尼 2011 用语；WebSearch 核证 2026-12-10（李建会、夏永红《世界哲学》2018(2) 作“温和的（物理）丘奇-图灵论题”）	registered
+computation-physicalsystems	bold physical ctt	phrase	19	B_check	极端的物理丘奇-图灵论题	皮西尼尼 2011 用语；WebSearch 核证 2026-12-10（同上文作“极端的物理丘奇-图灵论题”，不取“激进”）	registered
+computation-physicalsystems	mapping account	phrase	13	B_check	映射解释	戈弗雷-史密斯 2009 命名；WebSearch 核证 2026-12-10（同上文译 simple mapping account 为“简单映射解释”），取“映射解释”	registered
+computational-mind	multiply realizable	italic	7	A_direct	多重可实现	心灵哲学通行（普特南、福多）；本篇指同一心理状态可由不同物理状态实现；候选池标 italic，按术语登记	registered
+computational-mind	computational level	quoted	6	A_direct	计算层次	马尔三层次分析用语；原文“Marr’s ‘computational level’”；直译	registered
+computational-mind	neural network models	phrase	6	A_direct	神经网络模型	认知科学通行；本篇与 Turing-style models 对举	registered
+concept-evil	evil-making properties	phrase	18	A_direct	致恶属性	按构词直译（evil-making＝使…成恶）；本篇与 evil feelings、evil character 并列使用；直译无歧义	registered
+concept-evil	evil personhood	phrase	12	A_direct	恶人格	本篇以之为恶的根源概念的诸说之一；直译，与库内 moral personhood 同族	registered
+concept-evil	intolerable harm	phrase	7	A_direct	不可容忍的伤害	卡德《暴行范式》用语（可预见且不可容忍的伤害）；直译	registered
+causation-regularity	causal field	italic	11	A_direct	因果场	麦基用语（“a background against which…”）；本篇多处界定；直译	registered
+causation-regularity	ranking function	phrase	11	A_direct	排序函数	施波恩用语（κ 函数，篇中即 ranking function）；直译	registered
+causation-regularity	regularity theory	phrase	28	A_direct	规律性理论	本篇题名语（regularity theories of causation）；候选池误标 person，按术语登记	registered
+confucian-gender	nei-wai	italic	12	A_direct	内外	原文“*nei* 內／*wai* 外”，并释为空间—礼制边界；繁体原文转简体主形	registered
+confucian-gender	shehui xingbie	italic	6	A_direct	社会性别	原文“*shehui xingbie* 社會性别（societally constructed natural differences）”；繁体转简体，回译汉语原词	registered
+confucian-gender	confucian feminism	phrase	9	A_direct	儒家女性主义	本篇标举以儒学资源重构两性伦理的立场；直译，学界通用	registered
+convention	coordination problem	italic	13	A_direct	协调问题	刘易斯用语，原文“a *coordination problem*, i.e., a situation…”；直译	registered
+convention	payoff matrix	phrase	15	A_direct	收益矩阵	篇中“The following payoff matrix represents a coordination problem”；直译；候选池误标 person	registered
+convention	coarse correlated equilibrium	italic	6	B_check	粗相关均衡	博弈论通行；WebSearch 核证 2026-12-10（北京大学前沿计算研究中心 ICML 2023 论文解读、CMU 计算博弈课程中文讲义均作“粗相关均衡”）	registered
+chinese-logic-language	bian	italic	9	A_direct	辩	本篇术语 *bian*，释为 disputation、论辩；原文用字即“辩”，直取汉语原字	registered
+chinese-logic-language	mohist canons	person	10	W_work	《墨经》	书名，原文“the *Mohist Canons*”；候选池误标 person；转工作行，不作术语登记	work_line
+chinese-logic-language	xiao qu	italic	7	W_work	《小取》	墨经篇名，原文“the *Xiao Qu* (*Lesser Selection*)”；转工作行，不作术语登记	work_line
+cognitive-disability	cognitive disability	phrase	5	A_direct	认知障碍	本篇核心语，与 cognitive impairment 并用；直译	registered
+cognitive-disability	radical cognitive disability	quoted	14	A_direct	重度认知障碍	本篇定义语（“disabilities in intellectual function and ca…”）；radical 取“重度”，与 severe 泛用相别	registered
+cognitive-disability	species membership	phrase	7	A_direct	物种成员资格	篇中“the fact of species membership”；直译	registered
+cosmology	flrw models	phrase	21	A_direct	FLRW 模型	篇中“in the FLRW models”；Friedmann–Lemaître–Robertson–Walker 缩合，学界通行	registered
+cosmology	cosmological constant	phrase	10	A_direct	宇宙学常数	篇中“a positive cosmological constant”；学界通行	registered
+cosmology	physics horizon	quoted	8	A_direct	物理学视界	篇中“on the far side of a ‘physics horizon’”；直译	registered
+capitalism	welfare-state capitalism	phrase	8	A_direct	福利国家资本主义	篇中“criticized welfare-state capitalism for redistributing income after the fact”；直译	registered
+capitalism	labor power	quoted	9	A_direct	劳动力	马克思用语，篇中“their ‘labor power’”；学界通行	registered
+capitalism	wage labor	phrase	5	A_direct	雇佣劳动	篇中“defined by wage labor”；学界通行	registered
+collective-intentionality	joint commitment	phrase	16	B_check	共同承诺	吉尔伯特用语；WebSearch 核证 2026-12-10（《哲学分析》2024(2) 罗志达文作“共同承诺”；中国人民大学哲学院田洁文作“联合承诺”），多译择一取“共同承诺”	registered
+collective-intentionality	shared intention	italic	15	A_direct	共享意向	布拉特曼用语，原文“*Shared intention*”；学界通行（亦作“共有意向”）	registered
+collective-intentionality	collective acceptance	italic	10	B_check	集体接受	塞尔式社会本体论用语；WebSearch 核证 2026-12-10（中国社会科学网 2023-01-10《从社会科学哲学视角理解制度》作“集体接受”）	registered
+causation-backwards	backward causation	phrase	85	A_direct	逆向因果	篇中“The notion of backward causation”；WebSearch 核证 2026-12-10（中国人民大学佛教与宗教学理论研究所刊文《一种古典的逆向因果关系理论》作“逆向因果关系”）	registered
+causation-backwards	bilking argument	phrase	9	B_check	挫败论证	布莱克 1956 提出；WebSearch 核证 2026-12-10（同上刊文作“挫败论据”，腾讯新闻科普译文作“欺骗论证”），取“挫败论证”	registered
+causation-backwards	advanced waves	phrase	7	A_direct	超前波	篇中“advanced waves”；物理学通行	registered
+comparphil-chiwes	filial piety	phrase	7	A_direct	孝	本篇核心语，直取汉语原词；与库内 Confucianism 同域	registered
+comparphil-chiwes	radical incommensurability	phrase	7	A_direct	根本不可通约性	篇中“radical incommensurability”；与库内 incommensurability 同族	registered
+cell-biology	endoplasmic reticulum	italic	5	A_direct	内质网	篇中“the *endoplasmic reticulum*”；生物学通行	registered
+cell-biology	golgi apparatus	phrase	5	A_direct	高尔基体	篇中“the Golgi apparatus (Golgi 1898)”；生物学通行	registered
+cell-biology	cell fractionation	phrase	7	A_direct	细胞分级分离	篇中“Cell fractionation employs the ultracentrifuge”；直译	registered
+chinese-phil-science	five agents	person	26	A_direct	五行	原文“the Five Agents (*wu xing* 五行)”，已具汉语对应；候选池误标 person	registered
+chinese-phil-science	jixia academy	person	5	A_direct	稷下学宫	原文“Jixia Academy”，汉语专名回译	registered
+civil-disobedience	uncivil disobedience	italic	8	A_direct	非文明的不服从	篇中与 conscientious refusal、militant protest 并列；直译，以别于库内 civil disobedience＝公民不服从	registered
+civil-disobedience	principled disobedience	phrase	8	A_direct	有原则的不服从	篇中“principled disobedience is distinct from garden-variety criminal acts”；直译	registered
+civil-disobedience	last resort	person	8	A_direct	最后手段	篇中作为公民不服从的限定条件；直译；候选池误标 person	registered
+consciousness-representational	mental paint	quoted	7	B_check	心灵颜料	布洛克用语；WebSearch 核证 2026-12-10（《自然辩证法通讯》2020 年第 42 卷第 7 期专文译 mental paint 为“心灵颜料”）	registered
+consciousness-representational	strong representationalism	phrase	6	A_direct	强表征主义	篇中“a version of strong representationalism”；直译，与库内 representationalism 同族	registered
+consciousness-representational	inverted earth	person	19	A_direct	颠倒地球	布洛克思想实验名；直译；候选池误标 person	registered
+culture-cogsci	cultural evolution	phrase	8	A_direct	文化演化	篇中“central to the field of cultural evolution”；学界通行	registered
+culture-cogsci	dual inheritance	phrase	6	A_direct	双重继承	篇中“dual inheritance theory”；直译（亦作“双继承”）	registered
+culture-cogsci	social learning	phrase	33	A_direct	社会学习	篇中与 individual learning 对举；学界通行	registered
+condemnation	arts faculty	phrase	9	A_direct	艺学院	篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名	registered
+condemnation	censured propositions	phrase	7	A_direct	受谴责命题	篇中“the list of censured propositions”；直译	registered
+condemnation	parisian articles	person	8	A_direct	巴黎条目	篇中“Parisian Articles or also *Collectio errorum*”；候选池误标 person	registered
+chinese-legalism	fa	italic	97	A_direct	法	篇中 *fa* tradition 自注兼指标准、准则而“不必然等于 law”；取汉语原字为译名，存其多义	registered
+chinese-legalism	shi	italic	5	A_direct	位势	篇中“positional power (*shi* 勢)”；繁体转简体，取“位势”以别于泛用之“势”	registered
+chinese-legalism	fajia	italic	16	A_direct	法家	篇中“in Chinese *fajia* 法家”；与库内 Legalism＝法家 同指，申请并键、本片不重复入册	verify
+cloning	cloned embryos	phrase	12	A_direct	克隆胚胎	篇中“the cloned embryo to the uterus”；直译	registered
+cloning	somatic cell	phrase	5	A_direct	体细胞	篇中“the patient’s somatic cell as a donor cell”；生物学通行	registered
+copernicus	uniform circular motion	phrase	5	A_direct	匀速圆周运动	篇中“the uniform circular motion of all celestial bodies”；天文学通行	registered
+copernicus	commentariolus	italic	9	W_work	《要释》	哥白尼早期手稿篇名，原文“*Commentariolus*”；转工作行，不作术语登记	work_line
+certainty	psychological certainty	phrase	6	A_direct	心理确定性	篇中“psychological certainty is not the same thing as incorrigibility”；以别于 epistemic certainty	registered
+certainty	non-deceiving god	phrase	5	A_direct	不欺骗的上帝	篇中“a non-deceiving God”；直译	registered
+conway	middle nature	person	13	A_direct	中间本性	篇中“Christ, or ‘Middle Nature’”；候选池误标 person	registered
+conway	third species	phrase	6	A_direct	第三类实体	篇中“the third species, called ‘Creature’”；直译	registered
+conway	created substance	phrase	6	A_direct	被造实体	篇中“Created substance, like God, consists of spirit”；直译	registered
+cicero	dialogue form	phrase	5	A_direct	对话体	篇中“written in dialogue form”；直译	registered

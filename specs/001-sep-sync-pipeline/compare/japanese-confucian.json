@@ -1,0 +1,29 @@
+{
+  "slug": "japanese-confucian",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:17Z",
+  "new_snapshot": "script/tmp/compare-japanese-confucian.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Japanese Confucian Philosophy First published Tue May 20, 2008; substantive revision Mon Oct 3, 2022 In Japan, Confucianism stands, along with Buddhism, as a ma",
+      "zh_doc": "zh/j/japanese-confucian.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Japanese Confucian Philosophy First published Tue May 20, 2008; substantive revision Thu Nov 26, 2026 In Japan, Confucianism stands, along with Buddhism, as a m",
+      "zh_doc": "zh/j/japanese-confucian.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "chinese-painting-calligraphy",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T05:38:01Z",
+  "version_pin": {
+    "pubinfo_date": "Feb 25, 2026",
+    "archive_edition": "Spring 2026",
+    "sha256": "bf1223964219a440c498d0829bde480c5b919e1b7a76468bab656eda4bb0f492"
+  },
+  "zh_docs": [
+    "zh/c/chinese-painting-calligraphy.md"
+  ],
+  "scope_files": [
+    "en/c/chinese-painting-calligraphy.md"
+  ]
+}

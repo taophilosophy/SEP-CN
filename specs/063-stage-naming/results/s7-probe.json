@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-29",
+ "task": "T101 / specs/063 §3 第 3 项：ST1–ST14 反例试金石（≥3）",
+ "command": "python -m unittest tools.tests.test_check_stages（13 tests OK）；probe 逐条复算见下",
+ "probes": [
+  {
+   "id": "a",
+   "mutation": "ex-04 归属由 1.3.3 改到 1.2.4",
+   "expected": "ST4 必红",
+   "observed": ["ST4 ex 寄居表逐条一致", "ST9 判据恰属一个阶段且与 owner 一致", "ST11 gate_owner 判据有可解析承载体"],
+   "detail": "ST4: 不符=['ex-04 不在 1.3.3']；ex-04 误入 1.2=['1.2.4']",
+   "pass": true
+  },
+  {
+   "id": "b",
+   "mutation": "tr-03 子节由 2.3 改到 2.4（与 tr-04 撞号）",
+   "expected": "ST3 必红",
+   "observed": ["ST3 大段 2–4 子节号＝节点号", "ST6 非节点子节不游离", "ST9 判据恰属一个阶段且与 owner 一致", "ST11 gate_owner 判据有可解析承载体"],
+   "detail": "ST3: 不符=['2.3：非预留须恰一节点', '2.4：非预留须恰一节点']",
+   "pass": true
+  },
+  {
+   "id": "c",
+   "mutation": "tasks 结构字段 state 植入阶段号 1.2.3",
+   "expected": "ST8 写入禁令必红",
+   "observed": ["ST8 tasks／journal 无阶段号写入"],
+   "detail": "命中=['tasks:…/t.json=1.2.3']（临时目录复算，等价于真实 tasks 注入）",
+   "pass": true
+  }
+ ],
+ "restore": "三例均在内存副本或临时目录中注入，未改真实 naming.json／tasks；还原复跑 check_stages 48 项全绿。",
+ "unit_tests": "tools/tests/test_check_stages.py: 13 tests OK（含 ST1–ST14 正例与 a／b／c 三反例）"
+}

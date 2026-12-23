@@ -1,0 +1,24 @@
+{
+ "slug": "action",
+ "basis": "sg-01 全量初审 Minor 1＋sg-02 全量复审新增 Minor 0；按问题单首算，未另做抽样",
+ "evaluator": "deepseek-sg02",
+ "disclosure": "评估者与初译同为 DeepSeek-V4.1-Flash；同源风险披露，仅作首算",
+ "scorecard_version": "2026-11-28",
+ "words": 29318,
+ "items": [
+  {
+   "category": "linguistic",
+   "severity": "Minor",
+   "count": 1
+  }
+ ],
+ "result": {
+  "words": 29318,
+  "penalty": 5,
+  "score": 99.83,
+  "critical": 0,
+  "pass_publication": true,
+  "pass_service": true,
+  "scorecard_version": "2026-11-28"
+ }
+}

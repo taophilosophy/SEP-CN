@@ -1,0 +1,25 @@
+{
+  "slug": "dynamic-semantics",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-31T22:10:03Z",
+  "version_pin": {
+    "pubinfo_date": "Jul 12, 2016",
+    "archive_edition": "Fall 2022",
+    "sha256": "2106f67576a59f7544e21953bf6c0dc43473c36c04dcb9e04affcfa1b6ade3af"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "drafted",
+    "to": "tr-02_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/d/dynamic-semantics.md"
+  ],
+  "scope_files": [
+    "en/d/dynamic-semantics.md"
+  ]
+}

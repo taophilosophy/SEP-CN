@@ -1,0 +1,128 @@
+{
+ "total": 24,
+ "counts": {
+  "bib-keys": 24
+ },
+ "items": [
+  {
+   "slug": "addams-jane",
+   "fam": "bib-keys",
+   "why": "67 键名不同"
+  },
+  {
+   "slug": "alain-locke",
+   "fam": "bib-keys",
+   "why": "32 键名不同"
+  },
+  {
+   "slug": "contract-law",
+   "fam": "bib-keys",
+   "why": "174 键名不同"
+  },
+  {
+   "slug": "goodman",
+   "fam": "bib-keys",
+   "why": "81 键名不同"
+  },
+  {
+   "slug": "heidegger",
+   "fam": "bib-keys",
+   "why": "200 键名不同"
+  },
+  {
+   "slug": "ibn-bajja",
+   "fam": "bib-keys",
+   "why": "9 键名不同"
+  },
+  {
+   "slug": "ibn-rushd",
+   "fam": "bib-keys",
+   "why": "122 键名不同"
+  },
+  {
+   "slug": "ibn-sina-natural",
+   "fam": "bib-keys",
+   "why": "49 键名不同"
+  },
+  {
+   "slug": "japanese-philosophy",
+   "fam": "bib-keys",
+   "why": "91 键名不同"
+  },
+  {
+   "slug": "kant-hume-morality",
+   "fam": "bib-keys",
+   "why": "106 键名不同"
+  },
+  {
+   "slug": "leibniz-evil",
+   "fam": "bib-keys",
+   "why": "39 键名不同"
+  },
+  {
+   "slug": "leibniz-exoteric",
+   "fam": "bib-keys",
+   "why": "26 键名不同"
+  },
+  {
+   "slug": "luxemburg",
+   "fam": "bib-keys",
+   "why": "28 键名不同"
+  },
+  {
+   "slug": "meister-eckhart",
+   "fam": "bib-keys",
+   "why": "67 键名不同"
+  },
+  {
+   "slug": "nietzsche-aesthetics",
+   "fam": "bib-keys",
+   "why": "92 键名不同"
+  },
+  {
+   "slug": "ratnakirti",
+   "fam": "bib-keys",
+   "why": "65 键名不同"
+  },
+  {
+   "slug": "reid-ethics",
+   "fam": "bib-keys",
+   "why": "67 键名不同"
+  },
+  {
+   "slug": "rorty",
+   "fam": "bib-keys",
+   "why": "83 键名不同"
+  },
+  {
+   "slug": "scholem",
+   "fam": "bib-keys",
+   "why": "25 键名不同"
+  },
+  {
+   "slug": "srigupta",
+   "fam": "bib-keys",
+   "why": "84 键名不同"
+  },
+  {
+   "slug": "vasubandhu",
+   "fam": "bib-keys",
+   "why": "68 键名不同"
+  },
+  {
+   "slug": "watsuji-tetsuro",
+   "fam": "bib-keys",
+   "why": "7 键名不同"
+  },
+  {
+   "slug": "wilhelm-humboldt",
+   "fam": "bib-keys",
+   "why": "142 键名不同"
+  },
+  {
+   "slug": "wilhelm-wundt",
+   "fam": "bib-keys",
+   "why": "114 键名不同"
+  }
+ ]
+}

@@ -1,0 +1,2105 @@
+{
+  "checked_at": "2026-12-01T10:42:38Z",
+  "reports": [
+    {
+      "slug": "basing-epistemic",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T10:42:23Z"
+    },
+    {
+      "slug": "baudrillard",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "nist Party did not support the radical ‘60s movements and he\nalso distrusted the of",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 14
+      },
+      "checked_at": "2026-12-01T10:42:23Z"
+    },
+    {
+      "slug": "bauer",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:24Z"
+    },
+    {
+      "slug": "bayes-theorem",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-1",
+            "note-10",
+            "note-11",
+            "note-12",
+            "note-13",
+            "note-14",
+            "note-15",
+            "note-16",
+            "note-2",
+            "note-3",
+            "note-4",
+            "note-5",
+            "note-6",
+            "note-7",
+            "note-8",
+            "note-9"
+          ]
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2003",
+          "ctx": "< https://plato.stanford.edu/archives/sum2003/entries/probability-interpret/ > \n\n Ham",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2001",
+          "ctx": "< https://plato.stanford.edu/archives/fall2001/entries/epistemology-bayesian/ > \n\n Tel",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "tribution over  H \nand its alternatives... The law of changing probability is of l",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 2,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 25,
+        "headings": 9
+      },
+      "checked_at": "2026-12-01T10:42:24Z"
+    },
+    {
+      "slug": "bayle",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "maizeaux\n(trans.), London: Knapton et al..\n\n \n[A reliable and complete translation",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T10:42:24Z"
+    },
+    {
+      "slug": "beardsley-aesthetics",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "are are",
+          "ctx": "rature,\nor music on objects. What there are are loose collections of people of\nvarious",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T10:42:24Z"
+    },
+    {
+      "slug": "beauty",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "ey, who declared that “the issue of the 90s will be\nbeauty” (see Hickey 1993), as w",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:24Z"
+    },
+    {
+      "slug": "beauvoir",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "writes, “the face of the\nother’s misery... I am the facticity of their situation”",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 20,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T10:42:24Z"
+    },
+    {
+      "slug": "behaviorism",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Behaviorism \n\n \nBehaviorism",
+          "ctx": "ogical behaviorism. \n\n 4. Popularity of Behaviorism \n\n \nBehaviorism of one sort or another was an immensely",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "t,c",
+          "ctx": "a person by\ndescribing how they represent,conceptualize or think about their\nsituat",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T10:42:25Z"
+    },
+    {
+      "slug": "belief",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Interpretationism \n\n \nInterpretationism",
+          "ctx": "e seen as an important drawback. \n\n 1.3 Interpretationism \n\n \nInterpretationism shares with dispositionalism the emphas",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "stored stored",
+          "ctx": "ychologically implicit\nknowledge may be stored stored “explicitly” in the sense\nof the previo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 60,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T10:42:25Z"
+    },
+    {
+      "slug": "belief-merging",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2010",
+          "ctx": "< https://plato.stanford.edu/archives/sum2010/entries/epistemology-social/ >. \n \n Gré",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2011",
+          "ctx": "< https://plato.stanford.edu/archives/fall2011/entries/logic-belief-revision/ >. \n \n H",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2013",
+          "ctx": "< https://plato.stanford.edu/archives/win2013/entries/social-choice/ >. \n \n List, C.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2014",
+          "ctx": "< https://plato.stanford.edu/archives/win2014/entries/arrows-theorem/ >. \n \n Pauly, M",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2011",
+          "ctx": "< https://plato.stanford.edu/archives/spr2011/entries/shared-agency >. \n \n Sen, A.K.,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "True  \n   True",
+          "ctx": "dant liable ( r )    \n \n   Judge 1  \n   True  \n   True  \n   True    \n \n   Judge 2  \n   True",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "False  \n   False",
+          "ctx": "True    \n \n   Judge 2  \n   True  \n   False  \n   False    \n \n   Judge 3  \n   False  \n   True",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "True  \n    True",
+          "ctx": "True  \n   False    \n \n   Majority  \n   True  \n    True  \n   False    \n \n\n \n Table 1:  The doct",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and\n  and",
+          "ctx": "ofiles   and   are logically equivalent and\n  and   are also equivalent, then merging the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and\n  and",
+          "ctx": "take the sum of the Hamming distances, and\n  and\n  when we take the\nlexicographic order",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "65s",
+          "ctx": "ectively, B, C, D) is effective in\nover-65s”. If two experts agree that vaccines A",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "65s",
+          "ctx": "vaccines A and B are\neffective in over-65s, one expert esteems that vaccine D (but",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "65s",
+          "ctx": "ive and that, if B is effective in\nover-65s, so is vaccine C too, we can represent",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 11,
+        "math_inline": 250,
+        "math_display": 2,
+        "tables": 3,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:25Z"
+    },
+    {
+      "slug": "bell-theorem",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "duel1istes",
+          "ctx": "hysics , 6: 539–559. \n\n –––, 1977, “Les duel1istes Bell et\nClauser-Horne-Shimony (‘C.H.S.’",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and\n  and",
+          "ctx": "y 1 between two possible orientations   and\n  and the polarizer entered by 2 between two",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "inequality inequality",
+          "ctx": "s away from the upper limit\nof the CHSH inequality inequality (8). Aspect, who designed the first\nexp",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "common\ncommon",
+          "ctx": "9. \n\n –––, 2002, “Common-causes are not common\ncommon-causes,”  Philosophy of Science , 69:\n6",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "f his writings (Shimony 1978, 1983, 1984a,b,\n1986, 1988, 1989, 1990, 1991) spoke of",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "1/2 particles, this is “the hypothesis ... that if\nthe two measurements are made a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "eved in the\nexperiment of Tittel  et al .. The two stations to which the\nphoton pa",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "he overlap\nof the backward light cones ... .(1977, 79; 1985b, 103; 1987b and\n2004,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Everett’s interpretation,” in Placzek, T.. and\nButterfield, J. (eds.),  Non-locali",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 15,
+        "external_links": 15,
+        "math_inline": 230,
+        "math_display": 31,
+        "tables": 1,
+        "headings": 30
+      },
+      "checked_at": "2026-12-01T10:42:25Z"
+    },
+    {
+      "slug": "benjamin",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "mysticism mysticism",
+          "ctx": "response in his\n Workbook : “it is all mysticism mysticism, in a posture\nopposed to mysticism. … i",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Review Review",
+          "ctx": "e’, trans. Dana\nHollander,  Cardozo Law Review Review , 13: 1132–1157,\nreprinted in Benjamin,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [
+        {
+          "cls": "nested_table",
+          "msg": "嵌套 table（核对转换透传）"
+        }
+      ],
+      "counts": {
+        "entry_links": 25,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 4,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T10:42:26Z"
+    },
+    {
+      "slug": "bentham",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 36
+      },
+      "checked_at": "2026-12-01T10:42:26Z"
+    },
+    {
+      "slug": "bergson",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "d,w",
+          "ctx": ", necessitated by their need to find food,whereas plants\nsurvive and grow through p",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T10:42:26Z"
+    },
+    {
+      "slug": "berkeley",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 8,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 46
+      },
+      "checked_at": "2026-12-01T10:42:26Z"
+    },
+    {
+      "slug": "berlin",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Berlin \n\n \nBerlin",
+          "ctx": "(1994b)\n \n\n 4.2 Value Pluralism before Berlin \n\n \nBerlin provided his own (inconsistent and some",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "when when",
+          "ctx": "with the year of first publication or\n(when when the item was initially unpublished) cre",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "the\n  The",
+          "ctx": "able in\n  Isaiah Berlin Online \n and in the\n  The Isaiah Berlin Virtual Library . \n \n \nPa",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 42,
+        "external_links": 52,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 32
+      },
+      "checked_at": "2026-12-01T10:42:27Z"
+    },
+    {
+      "slug": "bessarion",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 13
+      },
+      "checked_at": "2026-12-01T10:42:27Z"
+    },
+    {
+      "slug": "binarium",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "cls": "orphan_note",
+          "msg": "无引用的 note/fn 定义",
+          "ids": [
+            "note-AquinasAgainstPlurality",
+            "note-AquinasForPlurality",
+            "note-AquinasOnGenus",
+            "note-AquinasSimplicity",
+            "note-BaurQuote",
+            "note-Bonaventure",
+            "note-DeEnte",
+            "note-DeWulfList",
+            "note-GabirolAsSource",
+            "note-God",
+            "note-GodfreyScotus",
+            "note-Gundissalinus",
+            "note-HymanWalsh",
+            "note-Martin",
+            "note-Ockham",
+            "note-Others",
+            "note-PeckhamMediavilla",
+            "note-SPAgain",
+            "note-Simplicity",
+            "note-SpiritualMatter",
+            "note-SummaPhilosophiae",
+            "note-WarpWoof",
+            "note-WeisheiplAnotherSense",
+            "note-WeisheiplScotus",
+            "note-York",
+            "note-Zavalloni",
+            "note-ZavalloniSurvey",
+            "note-complex"
+          ]
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T10:42:27Z"
+    },
+    {
+      "slug": "biodiversity",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/ethics-environmental/ >. \n \n Bu",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "art40",
+          "ctx": "ervices”,\n Ecology and Society , 23(2): art40.\n  \n\n –––, 2019, “Defending Biodiversit",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "sup1",
+          "ctx": "Journal\nof Social Science Research , 31(sup1): S38–S60.\n  \n\n Josephson, Julian, 1982",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2019",
+          "ctx": "< https://plato.stanford.edu/archives/fall2019/entries/conservation-biology/ >. \n \n Ok",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "art39",
+          "ctx": "rvices’”,  Ecology and Society ,\n23(1): art39.   \n\n Reid, Walter V. and Kenton R. Mil",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "available available",
+          "ctx": "diversity , United\nNations.\n [ CBD 1992 available available online ] \n \n Daily, Gretchen C. (ed.),",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "b,c",
+          "ctx": "ional and global assessments (IPBES 2018b,c, 2019)\nadvanced this wider conceptual f",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T10:42:27Z"
+    },
+    {
+      "slug": "bioethics-latin-america",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Cabrera Cabrera",
+          "ctx": "in health care and\nbiomedical research (Cabrera Cabrera et al. 2024). This period has\nbeen char",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Cabrera Cabrera",
+          "ctx": "a: Universidad Nacional de La Plata. \n\n Cabrera Cabrera, Antonio, Alejandro Sánchez Guerrero, D",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "70s",
+          "ctx": "d this domination. During\nthe 1960s and 70s, second wave feminism embraced the stru",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "90s",
+          "ctx": "C) is useless on this\nbasis. And in the 90s there were debates in the region regard",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 27,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 35
+      },
+      "checked_at": "2026-12-01T10:42:27Z"
+    },
+    {
+      "slug": "bioethics-moral-reasoning",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "phab027",
+          "ctx": "Ethics , 15(1): 1–10.\n doi: 10.1093/phe/phab027  \n \n Mackenzie, C. and N. Stoljar (eds.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "fall2020",
+          "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/theory-bioethics/ >.\n [This was",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T10:42:28Z"
+    },
+    {
+      "slug": "biology-developmental",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "img_no_alt",
+          "msg": "img 缺 alt",
+          "src": "Figure3.png"
+        },
+        {
+          "cls": "img_no_alt",
+          "msg": "img 缺 alt",
+          "src": "Fiddler_crab_3.jpg"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Nkx2",
+          "ctx": "on the expression of the homeobox gene\n Nkx2-5 / tinman  (Gajewski and Schulz 2002),",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "dev196519",
+          "ctx": "ventricular valve”,\n Development , 148: dev196519. \n\n Bechtel, W, and R. Richardson, 1993",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "dev175448",
+          "ctx": "mental biology”,  Development , 146(7):\ndev175448.   \n\n Horder, T.J., J.A. Witkowski, and",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "dev204605",
+          "ctx": "mental biology”,\n Development , 152(2): dev204605.   \n\n Palmquist, K.H., C.S. Ko, A.E. Sh",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "id=10",
+          "ctx": "ttp://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005506 \n OR\n  http:/",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "aka Aka",
+          "ctx": "anogaster —side (aka)” by\nAndré Karwath aka Aka – Own work. Licensed under Creative\nCom",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 53,
+        "external_links": 25,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T10:42:28Z"
+    },
+    {
+      "slug": "biology-experiment",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "40s",
+          "ctx": "Evolutionary\nSynthesis of the 1930s and 40s (Mayr 1982; Provine 1971). \n\n \nA tradit",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 21,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T10:42:28Z"
+    },
+    {
+      "slug": "biology-individual",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "developmental, functional, genetic, etc.. Although\nsimply equating biological ind",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 21,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T10:42:29Z"
+    },
+    {
+      "slug": "biology-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Online  \n  \n\n   Online",
+          "ctx": "The Complete Works of Charles Darwin Online  \n  \n\n   Online resources for Scott Gilbert’s  Developm",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 44,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T10:42:29Z"
+    },
+    {
+      "slug": "biomedicine",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "win2025",
+          "ctx": "L\n=<https://plato.stanford.edu/archives/win2025/entries/medicine/>. \n\n Ritunnano, Rosa,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "biomedicine \n\n \nBiomedicine",
+          "ctx": "ntation entirely. \n\n 1.2 The history of biomedicine \n\n \nBiomedicine as a global institution coevolved with",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Biomedicine \n\n \nBiomedicine",
+          "ctx": "logical and Metaphysical Commitments in Biomedicine \n\n \nBiomedicine is built around a conception of disease",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "biomedicine \n\n \nBiomedicine",
+          "ctx": "rtise and experimental clinical data in biomedicine \n\n \nBiomedicine is in a state of tension, between",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.1",
+          "ctx": "sophy of Medicine , New York: Springer, pp.1-14. \n\n –––, 2008, “Patient as Body or\nP",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ses: major political economic\nshifts; [...] the technoscientization of biomedicine",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "lth Care and Philosophy , 27(3):\n455–477.. \n\n de Melo-Martín, Immaculada, 2022, “V",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "7):\n2420–2425. \n\n Fee, E. and Krieger, N,, 1993, “Understanding AIDS: Historical\nI",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "rrative\nSelf,”  Public , 30(60): 166–174.. \n\n Lakatos, Imre, 1968, “Criticism and",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 25,
+        "external_links": 17,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 27
+      },
+      "checked_at": "2026-12-01T10:42:29Z"
+    },
+    {
+      "slug": "black-reparations",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "who would then be deported from the U.S.. Indeed, at one time he\nappeared to be r",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": ".S. black communities\nthroughout the U.S.. \n\n \nHowever, in order to respect the so",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "iliation between said blacks and the U.S.. In order to effect\nthis, a Committee on",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "persons,\nattorneys, medical experts, etc.. Said committee would alone decide\nwhat",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "sements\nfor rent, mortgage payments, etc..  \n\n \nBut also owed to U.S. blacks are n",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T10:42:29Z"
+    },
+    {
+      "slug": "blame",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 16,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 29
+      },
+      "checked_at": "2026-12-01T10:42:29Z"
+    },
+    {
+      "slug": "bloch",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T10:42:30Z"
+    },
+    {
+      "slug": "bodily-awareness",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 24
+      },
+      "checked_at": "2026-12-01T10:42:30Z"
+    },
+    {
+      "slug": "bodin",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "1530–1596) sur la distinction « vitale »,,\noubliée, entre despotisme et tyrannie”,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 3,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T10:42:30Z"
+    },
+    {
+      "slug": "boethius",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T10:42:30Z"
+    },
+    {
+      "slug": "boethius-dacia",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 10,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 34
+      },
+      "checked_at": "2026-12-01T10:42:31Z"
+    },
+    {
+      "slug": "bohr-correspondence",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 14,
+        "math_inline": 114,
+        "math_display": 7,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T10:42:31Z"
+    },
+    {
+      "slug": "bolzano",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "has\n  has",
+          "ctx": "form is therefore best displayed as [  has\n  has non-truth] (WL II 62–64). \n\n  Subjuncti",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Judgments  \n\n \nJudgments",
+          "ctx": "igation. \n\n  4.4 Immediate and Mediated Judgments  \n\n \nJudgments are psychical phenomena and they belong",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 12,
+        "math_inline": 659,
+        "math_display": 0,
+        "tables": 4,
+        "headings": 44
+      },
+      "checked_at": "2026-12-01T10:42:31Z"
+    },
+    {
+      "slug": "bolzano-logic",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 11,
+        "math_inline": 275,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T10:42:31Z"
+    },
+    {
+      "slug": "bonaventure",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T10:42:32Z"
+    },
+    {
+      "slug": "boolalg-math",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "set   together with binary\noperations + and   and a unary operation  , and elements\n0, 1",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 165,
+        "math_display": 7,
+        "tables": 2,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T10:42:32Z"
+    },
+    {
+      "slug": "boole",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "0s",
+          "ctx": "where   range over all sequences of 0s and 1s of\nlength  , and where the   are",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "1s",
+          "ctx": "re   range over all sequences of 0s and 1s of\nlength  , and where the   are define",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "0s",
+          "ctx": "s   where\n  range over all sequences of 0s and 1s for\nwhich:  \n \n \n \n\n \nplus",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "1s",
+          "ctx": "re\n  range over all sequences of 0s and 1s for\nwhich:  \n \n \n \n\n \nplus \n\n \n\n \n\n \nth",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.6",
+          "ctx": "All   is   \n     \n   p.26 \n     \n   pp.64,152   \n \n   No   is",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "x,y",
+          "ctx": "Note that all of the polynomials  ( x,y ) in the above\ntable, except for additi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "does not appear in the coefficients  a,b,c,d . The\nresult of eliminating   in or",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "c,d",
+          "ctx": "oes not appear in the coefficients  a,b,c,d . The\nresult of eliminating   in ordina",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "f   is valid in\nBoole’s algebra. \n\n  , ... ,   is valid in\npropositional logic iff",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 3,
+        "external_links": 20,
+        "math_inline": 524,
+        "math_display": 52,
+        "tables": 8,
+        "headings": 33
+      },
+      "checked_at": "2026-12-01T10:42:32Z"
+    },
+    {
+      "slug": "bosanquet",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "til the early 1910s, when he was in his 60s,\nthat he published his comprehensive st",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "al Greek model (with its idea that\n“art... is symbolic”), through the middle ages,",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "t]he three main\naspects of punishment [...] are really inseparable” (1899 [1923;\nS",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "an Philosophy , New York: The Century Co.. \n\n den Otter, Sandra, 1996,  British Id",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "angendreer: Heinrich Poppinghaus o.\nH.-G.. (Bosanquet is discussed on pp. 61–116.)",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Gegenwart , Helsinki: Suomal.\nTiedeakat.. \n\n Sell, Alan P.F., 1995,  Philosophica",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:32Z"
+    },
+    {
+      "slug": "boundary",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "the The",
+          "ctx": "the Instant of\nChange’,  Proceedings of the The Aristotelian Society \n(Supplementary Vo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "trang 1974,\nSorabji 1976, Kretzmann 1976a,b, Mortensen 1985, Bostock 1991, Rosen\n20",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ck\nphysical bulk altogether (Stroll 1986a,b; McNeill 2016). Likewise, we\noften spea",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ail by Gruszczyński & Pietruszczak\n(2018a,b, 2019, 2023). (Point-free topologies we",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 40,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 19
+      },
+      "checked_at": "2026-12-01T10:42:33Z"
+    },
+    {
+      "slug": "bounded-rationality",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2014",
+          "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/social-norms/ > \n \n Birnbaum, M",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "ab0850",
+          "ctx": "al , 52: 193001. doi: 10.1088/1751-8121/ab0850. \n\n Wong, Stanley, 2006,  Foundations o",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Satisficing \n\n \nSatisficing",
+          "ctx": "decisions are\nmade in practice. \n\n 2.2 Satisficing \n\n \nSatisficing is the strategy of considering the opti",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Heuristics \n\n \nHeuristics",
+          "ctx": "nergy constraints. \n\n 5. Two Schools of Heuristics \n\n \nHeuristics are simple rules of thumb for rendering",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 12,
+        "external_links": 15,
+        "math_inline": 101,
+        "math_display": 3,
+        "tables": 2,
+        "headings": 43
+      },
+      "checked_at": "2026-12-01T10:42:33Z"
+    },
+    {
+      "slug": "boyle",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "e summarized as  where   is a\nconstant, and   and   are pressure and volume\nrespectively.",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Miracles \n\n \nMiracles",
+          "ctx": "y\natheistic ancient counterpart. \n\n 5.5 Miracles \n\n \nMiracles play an important epistemic role in Boy",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "I., 1672, “A letter of Mr Isaac Newton ...\ncontaining this New Theory about light,",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 27,
+        "external_links": 12,
+        "math_inline": 4,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 53
+      },
+      "checked_at": "2026-12-01T10:42:33Z"
+    },
+    {
+      "slug": "bradley",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "‘the act\nwhich refers an ideal content ... to a reality beyond the act’,\nso that t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "‘the act which refers an ideal\ncontent... to a reality beyond the act’ ( Principl",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "tained (as I understand) by Mr. Russell... But for myself,\nI am unable to find tha",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "So ‘the Absolute is one system, and ... its contents are nothing\nbut sentient e",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:34Z"
+    },
+    {
+      "slug": "bradley-moral",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "Volume11",
+          "ctx": "“Essays on Truth and Reality” (1914)\n \nVolume11: “Collected Essays”, vol. 1(1935)\n \nVol",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "moral moral",
+          "ctx": "arian or\notherwise, that imply that the moral moral self is the most satisfied\nself and tha",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 17,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T10:42:34Z"
+    },
+    {
+      "slug": "bradley-regress",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "spr2017",
+          "ctx": "< https://plato.stanford.edu/archives/spr2017/entries/bradley/ > \n \n Collins, J. 2011",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "win2016",
+          "ctx": "< https://plato.stanford.edu/archives/win2016/entries/relations > \n \n Mugnai, M., 201",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": ",,",
+          "ctx": "dia of\nPhilosophy  (Spring 2017 Edition),, Edward N. Zalta (ed.), URL =\n < https:/",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 9,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 28
+      },
+      "checked_at": "2026-12-01T10:42:34Z"
+    },
+    {
+      "slug": "branching-time",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "triple   in which   is a non-empty\nset and   and   are binary relations on   with the\nfo",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "and   and",
+          "ctx": "truth conditions of\nformulae of form   and   and can\nbe written as: \n\n \n   \n \n\n \n  is (O",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ed it during the 1960s (1960,\n1962, 1966a,b, 1967a,b, 1968a,b). He saw BT frames as",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "ing the 1960s (1960,\n1962, 1966a,b, 1967a,b, 1968a,b). He saw BT frames as a useful",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "a,b",
+          "ctx": "960s (1960,\n1962, 1966a,b, 1967a,b, 1968a,b). He saw BT frames as a useful tool in",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 23,
+        "external_links": 14,
+        "math_inline": 549,
+        "math_display": 1,
+        "tables": 2,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T10:42:34Z"
+    },
+    {
+      "slug": "brentano",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "like like",
+          "ctx": "not\nhave temporal extension (very much like like mathematical points on a\nline). The que",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Brentano  \n\n \nBrentano",
+          "ctx": "7.2 Recent Reception: Rediscovering Brentano  \n\n \nBrentano’s impact in a larger philosophical audi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ral science, thus, requires in no way [...] that we should\nproceed everywhere in t",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "issenschaft verlangt also keineswegs, [...]\ndaß wir überall gleichmäßig und so, wi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ludes something as object\nwithin itself...” (Brentano  PES , 68)\n \n[“ Jedes psychi",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ing concepts of descriptive psychology ... it is without\nprecedence in the history",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "Beautiful , the\n True , and the  Good  ... [is] related to the three\naspects of ou",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 31,
+        "external_links": 36,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T10:42:34Z"
+    },
+    {
+      "slug": "brentano-judgement",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "sum2017",
+          "ctx": "< https://plato.stanford.edu/archives/sum2017/entries/square/ >. \n \n Pietroski, Paul",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "mental mental",
+          "ctx": "on one that concerns the content of the mental mental\nphenomena under consideration? Accordin",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:35Z"
+    },
+    {
+      "slug": "broad",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 11,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 23
+      },
+      "checked_at": "2026-12-01T10:42:35Z"
+    },
+    {
+      "slug": "brouwer",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "Brouwer \n\n Brouwer",
+          "ctx": ": De\nArbeiderspers. \n \n\n Cited texts by Brouwer \n\n Brouwer’s writings are referred to according to",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.3",
+          "ctx": "Stigt, who provides an introduction on pp.381–387. \n\n \n\n \n\nThe Berlin lectures of 1",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "pp_no_space",
+          "token": "pp.4",
+          "ctx": "4. English\ntranslation in Mancosu 1998, pp.45–53. \n\n 1930A,  Die Struktur des Kontin",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "nity” to a concern with\nwhat is “built ... out of the structural elements of our\nt",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 15,
+        "math_inline": 6,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 18
+      },
+      "checked_at": "2026-12-01T10:42:35Z"
+    },
+    {
+      "slug": "bruno",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "word_digit_eq",
+          "token": "rAw8thcZsgU",
+          "ctx": "ty at\n  https://www.youtube.com/watch?v=rAw8thcZsgU \n  \n \n\n 10. Religion \n\n \nMarsilio Ficin",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Mind \n   Mind",
+          "ctx": "ly      \n \n \n   Mind, also called First Mind \n   Mind, causing all existence, i.e. the Being",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "about about",
+          "ctx": "great scholastic\nand Renaissance debate about about which of the two was primary in the\nsou",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "ivisible, that\nis, the atom and point, ... nothing truly exists” (BOL I.3, 23).\nTh",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 32,
+        "external_links": 29,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 31
+      },
+      "checked_at": "2026-12-01T10:42:35Z"
+    },
+    {
+      "slug": "buber",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "ctvbj7kb3",
+          "ctx": "online at\nhttp://www.jstor.org/stable/j.ctvbj7kb3.4, accessed 1 Jan. 2026]. \n\n Jamal, Ama",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "emains in print today. In the 1950s and 60s, when Buber first\nlectured across Europ",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "60s",
+          "ctx": "rope and the US, in\nthe 1950s and early 60s, the age of a new counter culture. Bube",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 15,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 22
+      },
+      "checked_at": "2026-12-01T10:42:35Z"
+    },
+    {
+      "slug": "buddha",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 13,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 12
+      },
+      "checked_at": "2026-12-01T10:42:36Z"
+    },
+    {
+      "slug": "buddhism-chan",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Chan  \n\n \nChan",
+          "ctx": "the Nature of Knowledge and Language in Chan  \n\n \nChan’s identification of ultimate reality or",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 17
+      },
+      "checked_at": "2026-12-01T10:42:36Z"
+    },
+    {
+      "slug": "buddhism-huayan",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Huayan \n\n \nHuayan",
+          "ctx": "f\nhuman wrongdoing. \n\n 8.2 Contemporary Huayan \n\n \nHuayan Buddhism has largely died out as a dist",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "640s",
+          "ctx": "ty. He returned to Chang’an in the late\n640s, whereupon he attracted many disciples—",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 29,
+        "external_links": 13,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 26
+      },
+      "checked_at": "2026-12-01T10:42:36Z"
+    },
+    {
+      "slug": "buddhism-tiantai",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "word_digit_eq",
+          "token": "Worlds=3000",
+          "ctx": "ms  × \n    Ten Suchnesses  × \n    Three Worlds=3000    \n \n   Buddhahood \n   Buddhahood",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "facts facts",
+          "ctx": "and other facts by any fact.\nTime makes facts facts, and unmakes facts by making more facts",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Buddhahood \n   Buddhahood",
+          "ctx": "sses  × \n    Three Worlds=3000    \n \n   Buddhahood \n   Buddhahood \n   Appearance \n   Five Aggregates",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Bodhisattva \n   Bodhisattva",
+          "ctx": "Appearance \n   Five Aggregates   \n \n   Bodhisattva \n   Bodhisattva \n   Nature \n      \n \n   Pratyekabuddha",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Gods \n   Gods",
+          "ctx": "Sravaka \n   Capability \n      \n \n   Gods \n   Gods \n   Action \n   Sentient Beings",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Humans \n   Humans",
+          "ctx": "Action \n   Sentient Beings   \n \n   Humans \n   Humans \n   Causes \n      \n \n \n  Asuras [ 3 ]",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Animals \n   Animals",
+          "ctx": "Asuras \n   Conditions \n      \n \n   Animals \n   Animals \n   Effects \n      \n \n   Hungry Ghosts",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "Purgatories \n   Purgatories",
+          "ctx": "nsequences \n   Environment \n      \n \n   Purgatories \n   Purgatories \n   Ultimate Equality and Equal Ultimac",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "e,g",
+          "ctx": "ntensity leads to its self-undermining (e,g., it keeps getting\ncolder until it gets",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "comma_no_space",
+          "token": "i,e",
+          "ctx": "ings described by the Four Noble Truths—i,e., all conditional\nexperiences of suffer",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 5,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 4,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T10:42:36Z"
+    },
+    {
+      "slug": "buridan",
+      "hard": [],
+      "warn": [
+        {
+          "kind": "doubled_word",
+          "token": "not not",
+          "ctx": "r, which Buridan insists should be read not not as opposed to\nAristotelian ethics but a",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "doubled_word",
+          "token": "showing\nshowing",
+          "ctx": "ection will have the more modest aim of showing\nshowing how Buridan practiced the dialectical a",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 11,
+        "external_links": 14,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 16
+      },
+      "checked_at": "2026-12-01T10:42:37Z"
+    },
+    {
+      "slug": "burke",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 4,
+        "external_links": 12,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 2,
+        "headings": 25
+      },
+      "checked_at": "2026-12-01T10:42:37Z"
+    },
+    {
+      "slug": "burley",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 7,
+        "external_links": 10,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 21
+      },
+      "checked_at": "2026-12-01T10:42:37Z"
+    },
+    {
+      "slug": "butler-moral",
+      "hard": [],
+      "warn": [],
+      "info": [],
+      "counts": {
+        "entry_links": 6,
+        "external_links": 9,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 20
+      },
+      "checked_at": "2026-12-01T10:42:37Z"
+    },
+    {
+      "slug": "byzantine-philosophy",
+      "hard": [],
+      "warn": [
+        {
+          "cls": "heading_skip",
+          "msg": "标题层级跳档 h2→h4"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "850s",
+          "ctx": "nd of literary salon in\nhis home in the 850s or 860s, and similar gatherings,\nso-cal",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "digit_for_letter",
+          "token": "860s",
+          "ctx": "terary salon in\nhis home in the 850s or 860s, and similar gatherings,\nso-called  the",
+          "cls": "typo_candidate"
+        },
+        {
+          "kind": "punct_run",
+          "token": "..",
+          "ctx": "cholarii pro Aristotele\nobiectiones , ed.. Leipzig: Teubner. \n\n \n\n Scholarios, Geo",
+          "cls": "typo_candidate"
+        }
+      ],
+      "info": [],
+      "counts": {
+        "entry_links": 16,
+        "external_links": 8,
+        "math_inline": 0,
+        "math_display": 0,
+        "tables": 1,
+        "headings": 52
+      },
+      "checked_at": "2026-12-01T10:42:38Z"
+    }
+  ]
+}

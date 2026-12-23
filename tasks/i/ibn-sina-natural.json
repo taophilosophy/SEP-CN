@@ -1,0 +1,19 @@
+{
+  "slug": "ibn-sina-natural",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:22Z",
+  "version_pin": {
+    "pubinfo_date": "Mar 20, 2025",
+    "archive_edition": "Spring 2025",
+    "sha256": "7916571afdecd49516967ec2858a06e43b3b4eab51b68d13e22372140be633ae"
+  },
+  "zh_docs": [
+    "zh/i/ibn-sina-natural.md"
+  ],
+  "scope_files": [
+    "en/i/ibn-sina-natural.md"
+  ]
+}

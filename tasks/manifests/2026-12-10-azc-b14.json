@@ -1,0 +1,141 @@
+{
+  "schema": "sep-cn-az-manifest/1",
+  "section": "c",
+  "date": "2026-12-10",
+  "kind": "batch-b14",
+  "scope": {
+    "slugs": [
+      "critical-theory"
+    ],
+    "note": "I-c B14 批：批判理论（法兰克福学派）10 条；含两处与 specs/058 大写键并键"
+  },
+  "merges": [
+    {
+      "from": "Critical Theory",
+      "to": "critical theory",
+      "date": "2026-12-10",
+      "reason": "073 I-c B14：与 specs/058 语料回收大写键重复，并键存续；旧凭证移入存续行 source_ref"
+    },
+    {
+      "from": "Frankfurt School",
+      "to": "frankfurt school",
+      "date": "2026-12-10",
+      "reason": "073 I-c B14：与 specs/058 语料回收大写键重复，并键存续；旧凭证移入存续行 source_ref"
+    }
+  ],
+  "terms": [
+    {
+      "key": "frankfurt school",
+      "target": "法兰克福学派",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Frankfurt School 的审定名词库凭证（termonline-all·新闻学与传播学，2026-10-31 浏览器通道）",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以社会研究所为核心、发展批判理论的学术传统"
+    },
+    {
+      "key": "critical theory",
+      "target": "批判理论",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；承 specs/058 语料回收大写键 Critical Theory 的审定名词库凭证（termonline-all·自然辩证法·科学哲学，2026-10-31 浏览器通道）",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以揭示社会压迫并推动解放为旨趣的社会哲学传统"
+    },
+    {
+      "key": "human interests",
+      "target": "人类旨趣",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；《知识与人类旨趣》",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "哈贝马斯所说构成知识类型的深层人类关切"
+    },
+    {
+      "key": "social struggles",
+      "target": "社会斗争",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "围绕承认与权力展开的集体冲突"
+    },
+    {
+      "key": "discourse theory",
+      "target": "话语理论",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；亦译“商谈理论”",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "以商谈的理想化预设刻画规范有效性的理论"
+    },
+    {
+      "key": "antisemitism",
+      "target": "反犹主义",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "针对犹太人的敌意、歧视与迫害"
+    },
+    {
+      "key": "national socialism",
+      "target": "国家社会主义",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "纳粹德国的极权主义意识形态与政体"
+    },
+    {
+      "key": "normative foundations",
+      "target": "规范基础",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "批判理论赖以评价社会的规范性根据"
+    },
+    {
+      "key": "genealogical critique",
+      "target": "谱系学批判",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "追溯概念与制度谱系以瓦解其自明性的批判方式"
+    },
+    {
+      "key": "disclosive critique",
+      "target": "揭示性批判",
+      "source_ref": "学界通行（批判理论／社会哲学）；Tavily 核证 2026-12-10；首见 critical-theory；学界未见固定中译，通行直译",
+      "date": "2026-12-10",
+      "owner": "术语员",
+      "first": "critical-theory",
+      "subject_field": "西方哲学史.现代哲学",
+      "definition": "通过揭示熟悉世界之病理来展开的批判"
+    }
+  ],
+  "concept_rows": "baseline/term-concepts.md（10 行，2026-12-10）",
+  "checks": {
+    "termbase_check_idempotent": "true（entries=9374）",
+    "render_check": "up_to_date（entries=9374）",
+    "check_term_concepts_strict": "missing_count=0",
+    "check_terms": "hard=0 dangling=0（并键后无重复行）",
+    "check_md": "exit 0"
+  },
+  "evidence": {
+    "adjudication": "specs/073-residual-consolidation/results/az/c/adjudication-b14.tsv",
+    "checkpoint": "specs/073-residual-consolidation/results/az/c/checkpoint.json",
+    "gates": "specs/073-residual-consolidation/results/az/c/gates.log"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "arabic-islamic-language",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-10-28T16:36:53Z",
+  "version_pin": {
+    "pubinfo_date": "Nov 11, 2013",
+    "archive_edition": "Spring 2021",
+    "sha256": "c7cd866ed7be0708009ef35265923fd67f77884b1f6351ecf35a8764e3a1e9b7"
+  },
+  "zh_docs": [
+    "zh/a/arabic-islamic-language.md"
+  ],
+  "scope_files": [
+    "en/a/arabic-islamic-language.md"
+  ]
+}

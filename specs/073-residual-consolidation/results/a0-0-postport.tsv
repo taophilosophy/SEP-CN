@@ -1,0 +1,66 @@
+path	commit	time	subject
+tools/axis_lib.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/campaign.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/check_academic.py	c9783ea4c	2026-12-06 11:51:39 +0800	同步上游目录（issue #67）：接入艺术与伦理价值与税收两件，1873→1875，五门全绿
+tools/check_academic.py	3f1f8cae5	2026-12-05 12:07:14 +0800	建议书归档：zh/jian-yi-shu 注销，10 件拆入 042/043/056/059/064 results（ADR-0114）
+tools/check_all.py	846b81955	2026-12-06 01:41:08 +0800	073-F 组：Q 层台账 314 条定性、Q-T profile v2 与 citation-overlap 门
+tools/check_all.py	046d5c6fd	2026-12-05 22:38:17 +0800	073-B3 TBX 切换 ADR、三次 parity、回退与红项演练、CI termbase 作业（WP-05）
+tools/check_doc_size.py	3f1f8cae5	2026-12-05 12:07:14 +0800	建议书归档：zh/jian-yi-shu 注销，10 件拆入 042/043/056/059/064 results（ADR-0114）
+tools/check_format_closure.py	241cebeb6	2026-12-11 08:21:11 +0800	格式闭合：en 全库复扫 0 issue，检查器修正误判
+tools/check_images.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/check_images.py	1b86a8ee3	2026-12-05 17:00:26 +0800	加固 check_images：--out 钳制仓库根并补反例
+tools/check_images.py	f548ae029	2026-12-05 16:05:06 +0800	修复 Sonar S8707：check_images 以常量仓库根钳制路径
+tools/check_images.py	8b8ee160f	2026-12-05 15:33:58 +0800	修复 Sonar S8707 路径穿越与 cargo fmt（图片对账）
+tools/check_images.py	08a87335d	2026-12-05 13:05:03 +0800	图片两套制：根 assets 注销，中文引用改指 en/assets，镜像对账入检查器（ADR-0115，specs/077）
+tools/check_junk.py	a84688346	2026-12-09 14:58:25 +0800	门禁：check_junk 文档补 az gates.log 窄例外
+tools/check_junk.py	d3f9f3eb8	2026-12-09 14:17:35 +0800	门禁：results/az/**/gates.log 免日志规则（Rust/Python 同口径）
+tools/check_layout.py	461d39f5f	2026-12-08 06:29:37 +0800	安全：核心工具路径边界与安全告警整改
+tools/check_summary.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/check_tables_images.py	141bf9089	2026-12-08 03:58:12 +0800	安全：表格图片报告与 journal 迁移写入补容器校验（Mimosa 第七批）
+tools/check_tables_images.py	08a87335d	2026-12-05 13:05:03 +0800	图片两套制：根 assets 注销，中文引用改指 en/assets，镜像对账入检查器（ADR-0115，specs/077）
+tools/check_terms.py	732b448b0	2026-12-09 02:45:18 +0800	安全：路径入口改受控读写（compose/check_terms/summary_sync/revert）
+tools/check_terms.py	100e2fa03	2026-12-08 03:58:12 +0800	安全：核心工具读写路径边界；登记 1018 条路径穿越 triage 待办
+tools/check_v2.py	4a51732e7	2026-12-05 20:15:49 +0800	073-B1 删除 Python TBX 工具并同步规则依赖（T028）
+tools/cite_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/common.py	681b91302	2026-12-09 03:27:31 +0800	安全：common 读写助手统一为 Path 形态，Mimosa 可判
+tools/common.py	461d39f5f	2026-12-08 06:29:37 +0800	安全：核心工具路径边界与安全告警整改
+tools/common.py	100e2fa03	2026-12-08 03:58:12 +0800	安全：核心工具读写路径边界；登记 1018 条路径穿越 triage 待办
+tools/compare.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/divergence.py	86d50aeb3	2026-12-07 10:08:45 +0800	Mimosa 路径告警收口：state 写入改 Path 并约束快照读取
+tools/divergence.py	44c242c48	2026-12-07 09:45:17 +0800	修复 trial/divergence 路径穿越告警：slug 白名单与 contained_path
+tools/en_source_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/fetch.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/fetch_entry.py	100e2fa03	2026-12-08 03:58:12 +0800	安全：核心工具读写路径边界；登记 1018 条路径穿越 triage 待办
+tools/gen_en_summary.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/grammar_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/grammar_audit.py	461d39f5f	2026-12-08 06:29:37 +0800	安全：核心工具路径边界与安全告警整改
+tools/journal_migrate.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/journal_migrate.py	141bf9089	2026-12-08 03:58:12 +0800	安全：表格图片报告与 journal 迁移写入补容器校验（Mimosa 第七批）
+tools/logic_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/measure_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/mech_audit.py	461d39f5f	2026-12-08 06:29:37 +0800	安全：核心工具路径边界与安全告警整改
+tools/progress.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/punct_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/register_audit.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/registry_azsort.py	461d39f5f	2026-12-08 06:29:37 +0800	安全：核心工具路径边界与安全告警整改
+tools/spec_index.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/standards_table.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/summary_sync.py	732b448b0	2026-12-09 02:45:18 +0800	安全：路径入口改受控读写（compose/check_terms/summary_sync/revert）
+tools/term_flow.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/term_flow.py	d9a0a5b4a	2026-12-05 21:03:00 +0800	073-B2 写入器清零与读取器回归，term_flow 归档只读（WP-04）
+tools/term_grade.py	100e2fa03	2026-12-08 03:58:12 +0800	安全：核心工具读写路径边界；登记 1018 条路径穿越 triage 待办
+tools/term_harvest.py	100e2fa03	2026-12-08 03:58:12 +0800	安全：核心工具读写路径边界；登记 1018 条路径穿越 triage 待办
+tools/term_prescreen.py	100e2fa03	2026-12-08 03:58:12 +0800	安全：核心工具读写路径边界；登记 1018 条路径穿越 triage 待办
+tools/term_relations.py	f0596aaea	2026-12-06 14:35:32 +0800	073-D 第二轮全量复核：修代码围栏示例污染，D1 50／D3 组22 12,205，出复核纪要
+tools/term_relations.py	3cf2d7c11	2026-12-06 01:12:39 +0800	073-D5/D6/D7：译法变体候选 251 与别名判定 336，W3 收口并修 term 键误杀
+tools/term_relations.py	ee6e08794	2026-12-05 20:02:31 +0800	073-D4 修 Python 关系审计表头污染与词条路径，① 28→27
+tools/tests/test_format_closure.py	241cebeb6	2026-12-11 08:21:11 +0800	格式闭合：en 全库复扫 0 issue，检查器修正误判
+tools/yuanwen.py	caef09b6e	2026-12-11 00:48:08 +0800	转换器：批量展开 local.js 宏（255 主件＋107 补充件）
+tools/yuanwen.py	faa7a68e0	2026-12-10 23:04:45 +0800	转换器：展开 local.js 宏（logic-propositional）
+tools/yuanwen.py	afa3def66	2026-12-10 20:39:33 +0800	转换器：规范化 prooftree 命令为带 C 形态
+tools/yuanwen.py	a41241162	2026-12-10 19:04:05 +0800	转换器：平衡匹配嵌套行内公式，修复 prooftree 切分
+tools/yuanwen.py	3545242b4	2026-12-09 01:36:32 +0800	安全：tools 写盘点收口到仓库边界，Mimosa 复扫清零
+tools/yuanwen.py	3757bd8eb	2026-12-08 15:14:25 +0800	质量：Related Entries 正则分支分组（S5850 复修）
+tools/yuanwen.py	92cb2e1fb	2026-12-08 14:57:46 +0800	质量：Related Entries 正则分组显式化（S5850）
+tools/yuanwen.py	6f4eaad75	2026-12-08 11:36:24 +0800	转换：Rust 正式流程同步链接归一与锚点保留
+tools/yuanwen.py	0e2f4a26a	2026-12-08 10:46:09 +0800	转换：修正 SEP 相对条目链接、Related 大小写与 notes 脚注锚点

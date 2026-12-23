@@ -1,0 +1,19 @@
+{
+  "slug": "gangesa",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:31:19Z",
+  "version_pin": {
+    "pubinfo_date": "Jun 4, 2024",
+    "archive_edition": "Summer 2024",
+    "sha256": "101ded280bc54223b3c17f20fa411551988c3361cf0707344cf6249f20e97004"
+  },
+  "zh_docs": [
+    "zh/g/gangesa.md"
+  ],
+  "scope_files": [
+    "en/g/gangesa.md"
+  ]
+}

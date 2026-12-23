@@ -1,0 +1,241 @@
+slug	key	type	freq	grade	translation	basis	exit
+carnap	th	italic	72	C_deferred	—	非术语：序数／冠词截断残片，termhood 不足；不登记；首见 carnap	reject_fragment
+carnap	logical foundations	person	70	C_deferred	逻辑基础	已登记（逻辑基础）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	constitution system	phrase	62	C_deferred	构造系统	已登记（构造系统）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	er	italic	36	C_deferred	—	非术语：截断残片，termhood 不足；不登记；首见 carnap	reject_fragment
+carnap	carnap himself	phrase	34	C_deferred	—	非术语：泛称（作者自身），非概念名；不登记；首见 carnap	reject_fragment
+carnap	analytic-synthetic distinction	phrase	34	C_deferred	分析—综合区分	已登记（分析—综合区分）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	logical syntax of language	italic	29	C_deferred	语言的逻辑句法	已登记（语言的逻辑句法）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	theoretical concepts	person	28	C_deferred	理论概念	已登记（理论概念）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	phenomenalist constitution	phrase	27	C_deferred	现象主义构造	已登记（现象主义构造）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	ramsey sentence	phrase	27	C_deferred	拉姆齐语句	已登记（拉姆齐语句）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	phenomenalist constitution system	phrase	26	C_deferred	现象主义构造系统	复合形＝在册「现象主义构造」＋「构造系统」；疑同指，不自行并键，交主代理并键裁定；首见 carnap	deferred
+carnap	intensional semantics	person	26	C_deferred	内涵语义学	已登记（内涵语义学）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	language carnap	phrase	25	C_deferred	—	非术语：错序拼合残片；不登记；首见 carnap	reject_fragment
+carnap	linguistic framework	phrase	25	C_deferred	语言框架	已登记（语言框架）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	linguistic frameworks	italic	25	C_deferred	语言框架	单复数变体，与在册 linguistic framework 同指，不另立；首见 carnap	deferred
+carnap	tolerance metaphysics	phrase	24	C_deferred	—	非术语：节题拼合残片（tolerance + metaphysics）；不登记；首见 carnap	reject_fragment
+carnap	elementary experiences	phrase	24	C_deferred	基本经验	已登记（基本经验）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	semantic rules	phrase	23	C_deferred	语义规则	已登记（语义规则）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	syntax	italic	23	C_deferred	—	非术语：单字泛词（该义由在册「语言的逻辑句法」承载）；不登记；首见 carnap	reject_fragment
+carnap	carnap syntax	phrase	22	C_deferred	—	非术语：拼合残片；不登记；首见 carnap	reject_fragment
+carnap	carnap sentence	italic	22	C_deferred	卡尔纳普语句	已登记（卡尔纳普语句）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	semantics carnap	phrase	21	C_deferred	—	非术语：错序拼合残片；不登记；首见 carnap	reject_fragment
+carnap	aufbau carnap	phrase	21	C_deferred	—	非术语：拼合残片（Aufbau 为书名，已在册「构造系统」承载）；不登记；首见 carnap	reject_fragment
+carnap	language carnap syntax	phrase	21	C_deferred	—	非术语：多词错序残片；不登记；首见 carnap	reject_fragment
+carnap	inductive logic carnap	phrase	21	C_deferred	—	非术语：拼合残片；不登记；首见 carnap	reject_fragment
+carnap	logic carnap	phrase	21	C_deferred	—	非术语：拼合残片；不登记；首见 carnap	reject_fragment
+carnap	observational terms	phrase	21	C_deferred	观察词项	与在册 observation terms 同指之形容词变体（正文多作形容词搭配），按变体并入，不另立；首见 carnap	deferred
+carnap	confirmation measures	phrase	21	B_check	确证测度	多译形择一（确证度／确证测度），取「确证测度」；来源：《概率确证测度的评估与选择》（中山大学逻辑与认知研究所 studiesinlogic，2026-12-10 检索）；首见 carnap.inductive-logic	registered
+carnap	theoretical language	person	21	A_direct	理论语言	学界通行（分析哲学／科学哲学：观察语言—理论语言对举）；既有 zh 译可指（在册「观察语言」「理论概念」）；首见 carnap	registered
+carnap	carnap’s work	phrase	20	C_deferred	—	非术语：泛称（作者著作），非概念名；不登记；首见 carnap	reject_fragment
+carnap	carnap inductive-logic	phrase	20	C_deferred	—	非术语：拼合残片；不登记；首见 carnap	reject_fragment
+carnap	logic carnap inductive-logic	phrase	20	C_deferred	—	非术语：多词错序残片；不登记；首见 carnap	reject_fragment
+carnap	observation terms	person	20	A_direct	观察词项	学界通行（科学哲学：观察词项／理论词项对举）；既有 zh 译可指（在册「观察语言」近族）；首见 carnap	registered
+carnap	formal mode	phrase	19	C_deferred	形式方式	已登记（形式方式）；折叠同键，按并键／别名处置，不重复登记；首见 carnap	deferred
+carnap	carnap semantics	phrase	18	C_deferred	—	非术语：拼合残片；不登记；首见 carnap	reject_fragment
+carnap	david lewis	person	17	I_person	大卫·刘易斯	人名；persons.tbx 已收（David Lewis／大卫·刘易斯），不重复登记；首见 carnap	person_line
+carnap	logically true	phrase	17	C_deferred	逻辑真	谓词形；正文术语为 logical truth（逻辑真），键为形容词形态，暂不立键；首见 carnap	deferred
+carnap	carnap’s reconstruction	phrase	17	C_deferred	—	非术语：泛称短语，非概念名；不登记；首见 carnap	reject_fragment
+carnap	tractatus	italic	16	W_work	《逻辑哲学论》	书名（维特根斯坦 Tractatus Logico-Philosophicus），按工作行处置，不入术语表；首见 carnap	work_line
+carnap	constitution systems	phrase	16	C_deferred	构造系统	单复数变体，与在册 constitution system 同指，不另立；首见 carnap	deferred
+chaos	lyapunov exponents	quoted	68	C_deferred	李雅普诺夫指数	单复数变体，与在册 lyapunov exponent 同指，不另立；首见 chaos	deferred
+chaos	chaotic dynamics	phrase	66	C_deferred	混沌动力学	已登记（混沌动力学）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	global lyapunov	phrase	64	C_deferred	—	非术语：截断片段（缺 exponent）；不登记；首见 chaos	reject_fragment
+chaos	quantum systems	phrase	55	C_deferred	量子系统	单复数变体，与在册 quantum system 同指，不另立；首见 chaos	deferred
+chaos	chaotic behavior	phrase	46	C_deferred	混沌行为	已登记（混沌行为）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	global lyapunov exponents	phrase	36	C_deferred	全局李雅普诺夫指数	单复数变体，与在册 global lyapunov exponent 同指，不另立；首见 chaos	deferred
+chaos	target system	phrase	34	C_deferred	目标系统	已登记（目标系统）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	classical chaos	phrase	32	C_deferred	经典混沌	已登记（经典混沌）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	quantum chaology	quoted	32	C_deferred	量子混沌学	已登记（量子混沌学）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	dynamical system	phrase	31	C_deferred	动力系统	已登记（动力系统）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	dynamical systems	phrase	30	C_deferred	动力系统	单复数变体，与在册 dynamical system 同指，不另立；首见 chaos	deferred
+chaos	lyapunov exponent	quoted	30	C_deferred	李雅普诺夫指数	已登记（李雅普诺夫指数）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	exponential growth	phrase	29	C_deferred	—	泛称（指数增长），非本篇固定术语；不登记；首见 chaos	reject_fragment
+chaos	classical chaotic	phrase	26	C_deferred	—	非术语：截断片段；不登记；首见 chaos	reject_fragment
+chaos	global lyapunov exponent	phrase	24	C_deferred	全局李雅普诺夫指数	已登记（全局李雅普诺夫指数）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	chaotic systems	phrase	22	C_deferred	混沌系统	单复数变体，与在册 chaotic system 同指，不另立；首见 chaos	deferred
+chaos	target systems	phrase	21	C_deferred	目标系统	单复数变体，与在册 target system 同指，不另立；首见 chaos	deferred
+chaos	faithful model	phrase	20	C_deferred	忠实模型	已登记（忠实模型）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	faithful model assumption	phrase	19	A_direct	忠实模型假设	直译合成，成分在册（「忠实模型」忠实模型）；学界通行（混沌建模争论，Werndl 一系）；首见 chaos	registered
+chaos	model assumption	phrase	19	C_deferred	—	泛称（模型假设），术语义由「忠实模型假设」承载；不登记；首见 chaos	reject_fragment
+chaos	actual-world systems	phrase	19	C_deferred	—	泛称短语，术语义由「目标系统」承载；不登记；首见 chaos	reject_fragment
+chaos	parameter values	phrase	17	C_deferred	—	泛称（参数取值）；不登记；首见 chaos	reject_fragment
+chaos	chaos explanations	phrase	17	C_deferred	—	泛称短语；不登记；首见 chaos	reject_fragment
+chaos	strong mixing	phrase	16	C_deferred	强混合	已登记（强混合）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	ergodic hierarchy	phrase	16	C_deferred	遍历层级	已登记（遍历层级）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	positive global	phrase	15	C_deferred	—	非术语：截断片段；不登记；首见 chaos	reject_fragment
+chaos	classical systems	phrase	15	C_deferred	—	泛称（经典系统）；不登记；首见 chaos	reject_fragment
+chaos	positive global lyapunov	phrase	14	C_deferred	—	非术语：截断片段；不登记；首见 chaos	reject_fragment
+chaos	time series	phrase	14	A_direct	时间序列	统计学通行直译（时间序列分析）；首见 chaos	registered
+chaos	logistic map	phrase	14	C_deferred	逻辑斯谛映射	已登记（逻辑斯谛映射）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	chaotic models	phrase	13	C_deferred	—	泛称短语；不登记；首见 chaos	reject_fragment
+chaos	nonlinear models	phrase	13	C_deferred	—	泛称短语；不登记；首见 chaos	reject_fragment
+chaos	initial state	phrase	12	C_deferred	—	泛称（初态），本篇无独立术语界；不登记；首见 chaos	reject_fragment
+chaos	bohmian mechanics	person	12	C_deferred	玻姆力学	已登记（玻姆力学）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	energy spectra	phrase	12	C_deferred	—	泛称（能谱）；不登记；首见 chaos	reject_fragment
+chaos	sensitive dependence	phrase	12	C_deferred	敏感依赖	已登记（敏感依赖）；折叠同键，按并键／别名处置，不重复登记；首见 chaos	deferred
+chaos	chaos models	phrase	12	C_deferred	—	泛称短语；不登记；首见 chaos	reject_fragment
+chaos	random matrices	phrase	12	C_deferred	随机矩阵	正文术语为 random matrix theory／random matrix model，键为截断片段；建议改键 random matrix theory（随机矩阵理论），交主代理复审；首见 chaos.quantum-chaos	deferred
+chaos	periodic orbits	phrase	11	C_deferred	周期轨道	单复数变体，与在册 periodic orbit 同指，不另立；首见 chaos	deferred
+chaos	planck’s constant	phrase	11	A_direct	普朗克常数	物理学通行直译（《物理学名词》体系；大陆通作「普朗克常数」）；首见 chaos	registered
+chance-randomness	principal principle	person	44	C_deferred	主要原则	已登记（主要原则）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	von mises	phrase	29	I_person	理查德·冯·米塞斯	人名；persons.tbx 已收（Richard von Mises／理查德·冯·米塞斯），不重复登记；首见 chance-randomness	person_line
+chance-randomness	commonplace thesis	person	28	C_deferred	常识论题	已登记（常识论题）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	measure zero	phrase	24	C_deferred	零测度	已登记（零测度）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	large numbers	phrase	21	C_deferred	大数性质	片段；在册 property of large numbers（大数性质）为本形，不另立；首见 chance-randomness	deferred
+chance-randomness	effective measure	phrase	20	C_deferred	有效测度	已登记（有效测度）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	place selections	phrase	19	C_deferred	位置选择	单复数变体，与在册 place selection 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	schnorr randomness	person	19	C_deferred	Schnorr 随机性	已登记（Schnorr 随机性）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	fair coin	phrase	18	C_deferred	公平硬币	已登记（公平硬币）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	binary sequences	phrase	17	C_deferred	二进制序列	单复数变体，与在册 binary sequence 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	lebesgue measure	phrase	17	C_deferred	勒贝格测度	已登记（勒贝格测度）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	infinite sequence	phrase	17	C_deferred	无限序列	已登记（无限序列）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	biased sequences	phrase	16	C_deferred	有偏序列	单复数变体，与在册 biased sequence 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	outcome sequence	phrase	16	C_deferred	结果序列	已登记（结果序列）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	cantor space	phrase	15	C_deferred	康托尔空间	已登记（康托尔空间）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	infinite binary	phrase	15	C_deferred	—	非术语：截断片段；不登记；首见 chance-randomness	reject_fragment
+chance-randomness	basic sets	italic	15	C_deferred	基本集	单复数变体，与在册 basic set 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	admissible place	phrase	13	C_deferred	—	非术语：截断片段；不登记；首见 chance-randomness	reject_fragment
+chance-randomness	ml-random sequences	phrase	13	C_deferred	Martin-Löf 随机序列	单复数变体，与在册 ml-random sequence 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	place selection	phrase	13	C_deferred	位置选择	已登记（位置选择）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	kolmogorov randomness	phrase	13	C_deferred	柯尔莫哥洛夫随机性	已登记（柯尔莫哥洛夫随机性）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	effective measure zero	phrase	12	C_deferred	有效零测度	已登记（有效零测度）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	infinite binary sequences	phrase	12	A_direct	无限二进制序列	合成直译，二成分均在册（「二进制序列」「无限序列」）；首见 chance-randomness	registered
+chance-randomness	outcome sequences	phrase	12	C_deferred	结果序列	单复数变体，与在册 outcome sequence 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	prefix-free kolmogorov	phrase	12	C_deferred	—	非术语：截断片段（完整术语 prefix-free kolmogorov complexity 已在册）；不登记；首见 chance-randomness	reject_fragment
+chance-randomness	von mises’	phrase	12	C_deferred	—	非术语：属格残片（人名）；不登记；首见 chance-randomness	reject_fragment
+chance-randomness	borel normal	phrase	11	C_deferred	博莱尔正规性	形容词形态变体，名词术语形 borel normality 已在册（博莱尔正规性），不另立；首见 chance-randomness	deferred
+chance-randomness	kolmogorov random	phrase	11	C_deferred	柯尔莫哥洛夫随机性	形容词形态变体，名词术语形 kolmogorov randomness 已在册，不另立；首见 chance-randomness	deferred
+chance-randomness	symbol shift	italic	11	C_deferred	符号移位	已登记（符号移位）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	effectively computable	phrase	10	C_deferred	有效可计算	已登记（有效可计算）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	chance process	phrase	10	B_check	机会过程	多译形择一（机会过程／机遇过程），取「机会过程」；来源：有道词典 chance process 词条（2026-12-10 检索）；首见 chance-randomness	registered
+chance-randomness	effective open	phrase	10	C_deferred	—	非术语：截断片段（effectively open set）；不登记；首见 chance-randomness	reject_fragment
+chance-randomness	infinite sequences	phrase	10	C_deferred	无限序列	单复数变体，与在册 infinite sequence 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	limit frequency	phrase	10	C_deferred	极限频率	已登记（极限频率）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	stable trial	person	10	C_deferred	稳定试验原则	已登记（稳定试验原则）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	single-case chance	phrase	10	C_deferred	单例机会	已登记（单例机会）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	admissible place selections	phrase	9	C_deferred	容许位置选择	单复数变体，与在册 admissible place selection 同指，不另立；首见 chance-randomness	deferred
+chance-randomness	universal test	phrase	9	C_deferred	通用检验	已登记（通用检验）；折叠同键，按并键／别名处置，不重复登记；首见 chance-randomness	deferred
+chance-randomness	coin toss	phrase	9	C_deferred	抛硬币	通行动作描述，非术语；正文以「公平硬币」术语承载；不登记；首见 chance-randomness	deferred
+chance-randomness	open set	italic	9	A_direct	开集	数学通行直译（拓扑学「开集」；正文以基本集之并集定义）；既有 zh 译可指（在册「基本集」基本集）；首见 chance-randomness.algorithmic-randomness	registered
+compatibilism	morally responsible	phrase	64	C_deferred	—	谓词形；名词术语形 moral responsibility 已在册（道德责任）；不另立；首见 compatibilism	deferred
+compatibilism	consequence argument	person	43	C_deferred	后果论证	已登记（后果论证）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	incompatibilist argument	phrase	22	C_deferred	—	泛称上位类名，具体论证已在册（后果论证／来源不相容论论证）；不登记；首见 compatibilism	deferred
+compatibilism	manipulation cases	phrase	20	C_deferred	操纵案例	已登记（操纵案例）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	alternative possibilities	phrase	19	C_deferred	可供取舍的可能性	已登记（可供取舍的可能性）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	manipulation argument	person	19	C_deferred	操纵论证	已登记（操纵论证）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	source incompatibilist	phrase	18	C_deferred	—	片段；完整术语 source incompatibilist argument 已在册，不另立；首见 compatibilism	deferred
+compatibilism	classical compatibilist	phrase	17	C_deferred	古典相容论者	已登记（古典相容论者）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	freely willed	italic	17	C_deferred	—	谓词形短语，术语义由在册 free will（自由意志）承载；不登记；首见 compatibilism	reject_fragment
+compatibilism	responsible agency	phrase	17	C_deferred	责任能动性	已登记（责任能动性）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	morally responsible agency	phrase	16	B_check	道德责任能动性	在册「责任能动性」责任能动性之道德限定形；来源：费希尔一系中文评述（2026-12-10 检索）；首见 compatibilism	registered
+compatibilism	ultimate source	phrase	16	C_deferred	终极来源	已登记（终极来源）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	classical incompatibilist	person	15	C_deferred	—	全篇无独立名词用法，仅为 Classical Incompatibilist Argument 之截断；驳回；首见 compatibilism	reject_fragment
+compatibilism	morally reactive	phrase	13	C_deferred	—	形容词形态；名词术语形为 morally reactive attitudes（本轮入册）；不另立；首见 compatibilism	deferred
+compatibilism	first-order desires	phrase	12	C_deferred	一阶欲望	已登记（一阶欲望）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	first-order desire	phrase	11	C_deferred	一阶欲望	单数变体，与在册 first-order desires 同指，不另立；首见 compatibilism	deferred
+compatibilism	morally reactive attitudes	phrase	11	B_check	道德反应态度	在册「反应性态度」反应性态度之道德限定形，直译合成；来源：斯特劳森《自由与怨恨》中译通行语境（episteme-self 2026-12-10 检索）；首见 compatibilism	registered
+compatibilism	source incompatibilist argument	phrase	10	C_deferred	来源不相容论论证	已登记（来源不相容论论证）；折叠同键，按并键／别名处置，不重复登记；首见 compatibilism	deferred
+compatibilism	reasons-responsive mechanism	phrase	10	B_check	理由响应机制	多译形择一（理由回应性／理由响应／对理由敏感），取「理由响应」；来源：费希尔与拉维扎《责任与控制》中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism	registered
+compatibilism	agent acts	phrase	9	C_deferred	—	非术语：主谓片段；不登记；首见 compatibilism	reject_fragment
+compatibilism	freely willed action	phrase	9	C_deferred	自由意志行动	泛称短语，核心术语 free will／自由意志已在册，不另立；首见 compatibilism	deferred
+compatibilism	willed action	phrase	9	C_deferred	—	泛称短语，无稳定术语界；不登记；首见 compatibilism	deferred
+compatibilism	willing addict	phrase	9	B_check	心甘情愿的瘾君子	多译形择一，取「心甘情愿的瘾君子」（与「不情愿的瘾君子」对举）；来源：法兰克福《意志的自由与个人的概念》中文评述（2026-12-10 检索）；首见 compatibilism	registered
+compatibilism	classical incompatibilist argument	italic	9	A_direct	古典不相容论论证	仿在册「古典相容论者」（古典相容论者）定名；学界通行；首见 compatibilism	registered
+compatibilism	agential abilities	phrase	8	C_deferred	—	泛称；术语义由「能动性」族承载；不登记；首见 compatibilism	deferred
+compatibilism	classical compatibilists	phrase	8	C_deferred	古典相容论者	单复数变体，与在册 classical compatibilist 同指，不另立；首见 compatibilism	deferred
+compatibilism	john martin	person	8	C_deferred	约翰·马丁·费希尔	人名片段，实指 John Martin Fischer（persons.tbx 已收），不另立；首见 compatibilism	deferred
+compatibilism	ravizza’s view	phrase	8	C_deferred	—	非术语：属格片段（人名＋泛称）；不登记；首见 compatibilism	reject_fragment
+compatibilism	autonomous agency	person	8	B_check	自主能动性	多译形择一（自主性／自主能动性），取与在册「责任能动性」同族之形；来源：Mele 自主性论述中文评述（2026-12-10 检索）；首见 compatibilism.supplement	registered
+compatibilism	shoot smith	phrase	8	C_deferred	—	非术语：思想实验情节短语；不登记；首见 compatibilism	reject_fragment
+compatibilism	act otherwise	phrase	7	C_deferred	—	片段（could have acted otherwise），非独立术语；不登记；首见 compatibilism	deferred
+compatibilism	alternative courses	phrase	7	C_deferred	—	非术语：截断片段；不登记；首见 compatibilism	reject_fragment
+compatibilism	classical compatibilism	phrase	7	A_direct	古典相容论	仿在册「古典相容论者」定名；学界通行；首见 compatibilism	registered
+compatibilism	freely willing	phrase	7	C_deferred	—	非术语：动词片段；不登记；首见 compatibilism	reject_fragment
+compatibilism	mele’s view	phrase	7	C_deferred	—	非术语：属格片段（人名＋泛称）；不登记；首见 compatibilism	reject_fragment
+compatibilism	real self	quoted	7	B_check	真实自我	多译形择一（真我／真实自我），取「真实自我」；来源：法兰克福层级理论中文评述（episteme-self 2026-12-10 检索）；首见 compatibilism.supplement	registered
+compatibilism	act upon	phrase	6	C_deferred	—	非术语：动词片段；不登记；首见 compatibilism	reject_fragment
+compatibilism	causal history	phrase	6	C_deferred	—	泛称（因果历史），在本篇非固定术语；不登记；首见 compatibilism	deferred
+compatibilism	classical compatibilists’	phrase	6	C_deferred	—	非术语：属格复数残片；不登记；首见 compatibilism	reject_fragment
+compatibilism	determined world	phrase	6	C_deferred	—	泛称（被决定的世界），术语义由「决定论」承载；不登记；首见 compatibilism	deferred
+consciousness-temporal	temporal experience	phrase	46	C_deferred	时间经验	已登记（时间经验）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	temporally extended	phrase	25	C_deferred	—	形容词形态；名词术语形 temporal extension 已在册（时间延展），不另立；首见 consciousness-temporal	deferred
+consciousness-temporal	cinematic model	person	13	C_deferred	电影模型	已登记（电影模型）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	extensional model	person	13	C_deferred	延展模型	已登记（延展模型）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	temporal passage	phrase	13	C_deferred	时间流逝	已登记（时间流逝）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	temporal properties	phrase	12	C_deferred	时间性质	已登记（时间性质）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	immediate experience	phrase	12	C_deferred	直接经验	已登记（直接经验）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	phenomenal duration	phrase	11	C_deferred	现象持续时间	已登记（现象持续时间）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	re	italic	11	C_deferred	—	非术语：截断残片；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	extended description	phrase	10	C_deferred	—	泛称短语（延展描述），术语义由「延展模型」承载；不登记；首见 consciousness-temporal	deferred
+consciousness-temporal	figure	italic	10	C_deferred	—	非术语：图注标签；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	retentional model	person	10	C_deferred	滞留模型	已登记（滞留模型）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	experienced together	italic	10	C_deferred	—	非术语：动词片段；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	dynamism	ism	9	C_deferred	动态论	正文以 dynamic／dynamic theory 表述，ism 形无稳定术语界，证据不足；不登记；首见 consciousness-temporal	deferred
+consciousness-temporal	temporal extension	phrase	9	C_deferred	时间延展	已登记（时间延展）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	good deal	phrase	8	C_deferred	—	非术语：泛称；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	neural processes	phrase	8	C_deferred	—	泛称（神经过程）；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	phenomenal unity	phrase	8	C_deferred	现象统一性	已登记（现象统一性）；折叠同键，按并键／别名处置，不重复登记；首见 consciousness-temporal	deferred
+consciousness-temporal	apparent motion	quoted	7	C_deferred	表观运动	心理学通行译形「似动现象」已被在册 phi phenomenon（phi phenomenon）占用；疑似同指撞形，标疑似交 D 组，不自行并键；首见 consciousness-temporal	verify
+consciousness-temporal	directly aware	phrase	7	C_deferred	—	非术语：副词片段；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	principles	italic	7	C_deferred	—	非术语：单字泛词；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	long horizontal	phrase	7	C_deferred	—	非术语：图注片段；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	temporal structure	phrase	7	A_direct	时间结构	学界通行直译（时间结构／时间经验在册）；首见 consciousness-temporal	registered
+consciousness-temporal	objective duration	phrase	6	A_direct	客观持续时间	仿在册「现象持续时间」定名（现象持续时间），直译合成；首见 consciousness-temporal.figdesc	registered
+consciousness-temporal	physical world	phrase	6	C_deferred	—	泛称（物理世界）；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	retentional approach	phrase	6	C_deferred	—	与在册 retentional model（滞留模型）同指之表述变体，不另立；首见 consciousness-temporal	deferred
+consciousness-temporal	arrow pointing	phrase	6	C_deferred	—	非术语：图注片段；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	cinematic theorist	phrase	6	C_deferred	—	由在册「电影模型」派生的角色称名，非独立术语；不登记；首见 consciousness-temporal	deferred
+consciousness-temporal	extended phenomena	phrase	6	C_deferred	—	正文恒作 temporally extended phenomena，键为截断片段；不登记；首见 consciousness-temporal	deferred
+consciousness-temporal	me	italic	6	C_deferred	—	非术语：代词残片；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	perpendicular line	phrase	6	C_deferred	—	非术语：图注片段；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	pluralistic universe	person	6	W_work	《多元宇宙》	书名（James, A Pluralistic Universe），按工作行处置，不入术语表；首见 consciousness-temporal	work_line
+consciousness-temporal	scientific thought	person	6	W_work	《科学思想》	书名（Broad, Scientific Thought），按工作行处置，不入术语表；首见 consciousness-temporal	work_line
+consciousness-temporal	simultaneous awareness	person	6	C_deferred	同时觉知	正文术语为 Principle of Simultaneous Awareness（PSA），键为截断片段；建议改键 principle of simultaneous awareness（同时觉知原则）；首见 consciousness-temporal	deferred
+consciousness-temporal	static snapshots	phrase	6	C_deferred	—	泛称短语；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	temporally extended phenomena	phrase	6	C_deferred	—	单复数变体／片段；不另立；首见 consciousness-temporal	deferred
+consciousness-temporal	visible persistence	italic	6	C_deferred	—	仅见于图注页，术语界未定，证据不足；不登记；首见 consciousness-temporal.figdesc	deferred
+consciousness-temporal	cinema screen	phrase	5	C_deferred	—	泛称（银幕）；不登记；首见 consciousness-temporal	reject_fragment
+consciousness-temporal	retentionalism	ism	5	B_check	滞留论	胡塞尔 retention（滞留）通行中译＋「论」后缀；来源：孟强《第三滞留的现象学起源》（中国社会科学院哲学研究所，2026-12-10 检索）；首见 consciousness-temporal	registered
+consciousness-temporal	consciousness consists	phrase	5	C_deferred	—	非术语：主谓片段；不登记；首见 consciousness-temporal	reject_fragment
+common-knowledge	correlated equilibrium	phrase	44	C_deferred	相关均衡	已登记（相关均衡）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	backwards induction solution	phrase	24	C_deferred	逆向归纳解	核心术语 backward induction（逆向归纳）已在册；复合形不另立；首见 common-knowledge	deferred
+common-knowledge	induction solution	phrase	24	C_deferred	—	非术语：截断片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	endogenous correlated equilibrium	phrase	18	C_deferred	内生相关均衡	已登记（内生相关均衡）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	agent knows	phrase	17	C_deferred	—	非术语：主谓片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	endogenous correlated	phrase	17	C_deferred	—	非术语：截断片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	perfect information	phrase	17	C_deferred	完美信息	已登记（完美信息）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	figure	italic	17	C_deferred	—	非术语：图注标签；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	bayesian rationality	phrase	16	C_deferred	贝叶斯理性	已登记（贝叶斯理性）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	aumann correlated equilibrium	phrase	16	C_deferred	奥曼相关均衡	已登记（奥曼相关均衡）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	aumann correlated	phrase	15	C_deferred	—	非术语：截断片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	common-knowledge proof	phrase	14	C_deferred	—	正文为对某证明的称谓（the common-knowledge proof），非术语类名；不登记；首见 common-knowledge	deferred
+common-knowledge	equilibrium concept	phrase	13	C_deferred	均衡概念	已登记（均衡概念）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	proof common-knowledge	phrase	13	C_deferred	—	非术语：错序残片；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	pure strategy	phrase	13	C_deferred	纯策略	已登记（纯策略）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	knowledge hierarchy	phrase	12	C_deferred	知识层级	已登记（知识层级）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	proof of proposition	topic	11	C_deferred	—	非术语：证明编号标签（files=11 为交叉引用）；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	common knowledge hierarchy	phrase	11	C_deferred	—	与在册 knowledge hierarchy（知识层级）同指之冗长变体，不另立；首见 common-knowledge	deferred
+common-knowledge	sufficiently high	phrase	11	C_deferred	—	非术语：副词片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	possibility set	phrase	9	C_deferred	可能性集合	已登记（可能性集合）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	coordination equilibrium	phrase	9	C_deferred	协调均衡	已登记（协调均衡）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	correlated equilibrium concept	phrase	9	C_deferred	—	与在册 equilibrium concept／correlated equilibrium 叠合之冗长形，不另立；首见 common-knowledge	deferred
+common-knowledge	figure game	phrase	9	C_deferred	—	非术语：图注片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	strategy combination	phrase	9	C_deferred	策略组合	已登记（策略组合）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	finite set	phrase	8	C_deferred	—	数学泛称，非本篇术语；不登记；首见 common-knowledge	deferred
+common-knowledge	information partition	phrase	8	C_deferred	信息划分	已登记（信息划分）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	classical argument	italic	8	C_deferred	—	非术语：泛称；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	public event	italic	8	C_deferred	公共事件	已登记（公共事件）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	pure coordination	italic	8	A_direct	纯协调	博弈论通行直译（纯协调博弈；与在册「协调均衡」同族）；首见 common-knowledge	registered
+common-knowledge	strategic form	person	8	C_deferred	战略式	已登记（战略式）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	bayesian rational	phrase	7	C_deferred	—	谓词形；名词术语形 bayesian rationality 已在册（贝叶斯理性）；不另立；首见 common-knowledge	deferred
+common-knowledge	agents follow	phrase	7	C_deferred	—	非术语：主谓片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	extensive form	phrase	7	C_deferred	扩展式	已登记（扩展式）；折叠同键，按并键／别名处置，不重复登记；首见 common-knowledge	deferred
+common-knowledge	lizzi knows	phrase	7	C_deferred	—	非术语：示例句片段；不登记；首见 common-knowledge	reject_fragment
+common-knowledge	symmetric reasoners	phrase	7	B_check	对称推理者	正文形式定义（A*-symmetric reasoners），直译；来源：Vanderschraaf & Sillari 原文术语（2026-12-10 检索）；首见 common-knowledge	registered
+common-knowledge	payoff structure	phrase	7	B_check	收益结构	多译形择一（payoff 有收益／支付两译，取「收益」）；来源：博弈论术语表（payoff 收益，2026-12-10 检索）；首见 common-knowledge	registered
+common-knowledge	possibility sets	phrase	7	C_deferred	可能性集合	单复数变体，与在册 possibility set 同指，不另立；首见 common-knowledge	deferred
+common-knowledge	agents’ partitions	phrase	6	C_deferred	—	属格复数变体，核心术语 information partition 已在册，不另立；首见 common-knowledge	deferred
+common-knowledge	best response	phrase	6	A_direct	最优反应	博弈论通行直译；来源：CORE Econ 中文版 §4.3「最优反应」（2026-12-10 检索）；首见 common-knowledge	registered
+common-knowledge	common prior	phrase	6	B_check	共同先验	多译形择一（共同先验／共同先验假设），取「共同先验」；来源：知经「共同先验」词条、Edgepedia「相关均衡」（2026-12-10 检索）；首见 common-knowledge	registered

@@ -1,0 +1,29 @@
+{
+ "files": 15,
+ "issues": [
+  {
+   "path": "e/epsilon-calculus.md",
+   "line": 3,
+   "rule": "pubinfo-form",
+   "detail": "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：**首次发表于 2002 年 5 月 3 日；2024 年 7 月 18 日实质修订。*"
+  },
+  {
+   "path": "a/august-rehberg.md",
+   "line": 3,
+   "rule": "pubinfo-form",
+   "detail": "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：**首次发表于 2007 年 1 月 11 日。**"
+  },
+  {
+   "path": "b/bayle.md",
+   "line": 3,
+   "rule": "pubinfo-form",
+   "detail": "出版信息行非斜体正典形（应 `*…*` 或 `> *…*`）：**首次发表于 2003 年 2 月 7 日；2023 年 1 月 12 日实质修订。*"
+  },
+  {
+   "path": "r/redistribution.md",
+   "line": 11,
+   "rule": "cite-authoryear",
+   "detail": "文内引注（Narveson 2002）在 en 书目有对应条目而 zh 书目缺失：再分配概念在国内外语境的分配正义讨论中被广泛援引。事实上，晚近流行的几条分配正义"
+  }
+ ]
+}

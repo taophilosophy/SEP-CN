@@ -1,0 +1,29 @@
+{
+  "slug": "nietzsche-aesthetics",
+  "changed": true,
+  "changed_kind": "main",
+  "compared_at": "2026-12-08T21:58:18Z",
+  "new_snapshot": "script/tmp/compare-nietzsche-aesthetics.html",
+  "sections_changed": 1,
+  "changes": [
+    {
+      "type": "removed",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Nietzsche&rsquo;s Aesthetics First published Fri Feb 14, 2025 Nietzsche&rsquo;s first book was entitled The Birth of Tragedy out of the Spirit of Music (1872), ",
+      "zh_doc": "zh/n/nietzsche-aesthetics.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    },
+    {
+      "type": "added",
+      "anchor": "(intro)",
+      "title": "导言",
+      "excerpt": "Nietzsche&rsquo;s Aesthetics First published Fri Feb 14, 2025 Nietzsche&rsquo;s first book was entitled The Birth of Tragedy out of the Spirit of Music (1872), ",
+      "zh_doc": "zh/n/nietzsche-aesthetics.md",
+      "zh_section": "译文存根（未翻译），翻译后按节插入该变更",
+      "zh_line": null
+    }
+  ],
+  "supplement_changes": []
+}

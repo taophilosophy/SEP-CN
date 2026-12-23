@@ -1,0 +1,23 @@
+key	decision	note
+Ducks lay eggs	q_layer	人工复核：整句例句（主谓宾齐全）
+Descartes thinks	q_layer	人工复核：整句例句
+Human beings exist	q_layer	人工复核：整句例句
+John seeks unicorn	q_layer	人工复核：语言学例句
+Green’ means green	q_layer	人工复核：语言哲学例句
+Unicorns exist	q_layer	人工复核：整句例句
+Evidence justifies belief	q_layer	人工复核：整句例句
+Hob thinks	q_layer	人工复核：整句例句
+Cups exist	q_layer	人工复核：整句例句
+God knows something	q_layer	人工复核：整句例句
+Michelle believes	q_layer	人工复核：整句例句
+Peter lives	q_layer	人工复核：整句例句
+Water’ refers to water	q_layer	人工复核：语言哲学例句
+John ran	q_layer	人工复核：整句例句
+John speaks French	q_layer	人工复核：整句例句
+Statues exist	q_layer	人工复核：整句例句
+ticks carry Lyme disease	q_layer	人工复核新增：机检漏判（carry 不在强动词表），实为整句
+Hobbes squared the circle	q_layer	人工复核新增：机检漏判（squared 不在强动词表），实为整句
+Smoking causes lung cancer	q_layer	人工复核新增：机检漏判（causes 被兼类名词规则排除），实为整句
+truth supervenes upon being	q_layer	人工复核新增：机检漏判（supervenes 不在词表），实为整句
+John shaved that morning	q_layer	人工复核新增：机检漏判（shaved 不在词表），实为整句
+truth supervenes on being	q_layer	人工复核新增：机检漏判（supervenes 不在词表），实为整句

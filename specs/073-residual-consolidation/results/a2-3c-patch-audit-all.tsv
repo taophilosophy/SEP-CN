@@ -1,0 +1,10 @@
+kind	slug	html_side	en_side	verdict
+P-001	incommensurability	HTML find=1(expect 1)	en repl存在=True, find残留=False	通过
+P-002	lakatos	HTML find=1(expect 1)	en repl存在=True, find残留=False	通过
+P-003	yorck	HTML find=1(expect 1)	en repl存在=True, find残留=False	通过
+P-005	augustine	HTML find=1(expect 1)	en #### Spanish 独立成节	通过
+notes-summary	-	本件 notes 链接 11532 条	{'脚注引用': 11470, '残留链接': 62}	汇总
+list	ibn-rushd-natural	HTML <ol> 已转换	en 递增编号行 0	通过
+list	truthmakers	HTML <ol> 已转换	en 递增编号行 0	通过
+list	kant-religion	HTML <ol> 已转换	en 递增编号行 0	通过
+list	heytesbury	HTML <ol> 已转换	en 递增编号行 0	通过

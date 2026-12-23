@@ -1,0 +1,28 @@
+# 同形异义盯防清单（specs/058 批 41–48 界面复核实证，2026-11-26）
+
+用途：重译四检定点核对。审定库对这些英文键收的是**另一学科义项**的同形中文，
+正文不得拿审定义顶替哲学义；译法一律按登记册主形。
+
+| 键 | 本行译法 | 审定形 | 审定学科义 | 处置 |
+| ---- | ---- | ---- | ---- | ---- |
+| argumentation | 论辩 | 论证 | 物理学_通类_物理（01.0133） | 分域：论证归 Argument 键 |
+| golden rule | 金规则 | 黄金定则 | 物理学_原子核物理 | 义别，保留 |
+| recognition | 再认识（亦作“认出”） | 再认 | 行为医学／心理学（Wiedererkennung 美学义不同） | 义别，保留 |
+| natural theology | 自然神学 | 自然神论 | 自然辩证法（＝deism） | 义别，保留 |
+| folk psychology | 民间心理学 | 民族心理学 | 心理学（folk＝民族义） | 义别，保留 |
+| microworld | 微世界 | 微观世界 | 物理学_粒子物理 | 义别（AI／认知科学语境） |
+| world community | 世界共同体 | 国际社会 | 世界历史（01.0829） | 字面译，保留 |
+| selection function | 选取函数 | 选择函数 | 天文学_星系和宇宙学（07.296） | 分词：选择函数（选择公理）另键 |
+| Chancellor | 校长（大学） | 大学校长 | 教育学_高等学校管理 | **对口命中**（president, chancellor, rector），无风险，仅盯防学科误引 |
+| second intention | 第二意向 | 第二意图 | 奥运体育项目名词（击剑 second intention） | 义别，亦作仅存学界并行形（批 64） |
+| body | 身体 | 身体 | 奥运体育项目名词（体育分册同形） | 形同非同域凭证，已写实（批 64） |
+#
+# 横向复查（2026-11-26，批 60）：九键逐条对账登记册与索引，处置全部成立，无撞用。
+#   · 论证：审定另有 argument（自然辩证法名词 06.155）、reasoning（新闻学与传播学 4.278）
+#     等条，本表 Argument 行取“论证”无误；argumentation 行只保留分域注记。
+#   · 选择函数：数学名词 02.0160 同号挂 choice function 与 selection of multifunction，
+#     selection function 在天文学 07.296；本表 choice function／selection function 两行分立正确。
+#   · Chancellor：行内旧句“审定库复核在案（同名噪声…）”与同行 FLAG 裁定矛盾，已改为
+#     “审定作‘大学校长’（president, chancellor, rector，教育学名词 08.109）”（批 60）。
+#   · 证据通道：本轮用缓存索引逐条对分册与条文号；界面页签本轮不可用，界面凭证沿用
+#     批 41–48 实测记录。

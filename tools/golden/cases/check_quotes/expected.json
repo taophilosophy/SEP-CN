@@ -1,0 +1,11 @@
+{
+ "exit_code": 0,
+ "stderr_text": "",
+ "stdout_json": {
+  "allowed": 2,
+  "files": 5350,
+  "hits": [],
+  "ok": true,
+  "violations": 0
+ }
+}

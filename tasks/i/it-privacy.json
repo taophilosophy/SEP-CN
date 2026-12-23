@@ -1,0 +1,25 @@
+{
+  "slug": "it-privacy",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:29:43Z",
+  "version_pin": {
+    "pubinfo_date": "Oct 4, 2024",
+    "archive_edition": "Winter 2024",
+    "sha256": "e5d8ec1064cd5139c10bbf1da205bd08fb77f481d863ebf4abf48b38873e4e9d"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/i/it-privacy.md"
+  ],
+  "scope_files": [
+    "en/i/it-privacy.md"
+  ]
+}

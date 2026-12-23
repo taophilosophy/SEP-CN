@@ -1,0 +1,22 @@
+{
+ "verdicts": {
+  "BR": 0,
+  "SPACE-STAR": 0,
+  "OTHER": 1
+ },
+ "unchanged": 2420,
+ "added": [],
+ "removed": [],
+ "other_details": [
+  {
+   "file": "e/epistemology-evolutionary.md",
+   "old": [
+    "ncymultipliedbythefitnessanddividedbythemeanfitnessofthepopulation“$\\overline{w}$”.$$p'_i=p_i\\cdotw_i\\frasl\\overline{w}$$Divisionby$\\overline{w}$hastheeffectof“normalizing”thefrequ"
+   ],
+   "new": [
+    "ncymultipliedbythefitnessanddividedbythemeanfitnessofthepopulation“$\\overline{w}$”.$$p'_i=\\frac{p_i\\cdotw_i}{\\overline{w}}$$Divisionby$\\overline{w}$hastheeffectof“normalizing”thefr"
+   ]
+  }
+ ],
+ "total_files": 2421
+}

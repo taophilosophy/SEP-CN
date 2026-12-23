@@ -1,0 +1,1623 @@
+version: 1
+slug: kokugaku-school
+params:
+  model: "DeepSeek-V4.1-Flash（Trae 主会话；T252–T256 全量）"
+  temperature: 0.2
+  batch_segments: all
+  rate_limit_s: 0
+  timeout_s: 60
+segments:
+  - id: 1
+    kind: body
+    source: |-
+      In its broadest sense, *kokugaku* has been used to refer to scholarship that takes Japan as its focus instead of China. In the eighteenth and nineteenth centuries, however, it came to refer more narrowly to the effort to discern a native Way distinct from Buddhism and Confucianism within Japan’s most ancient writings, and to the attendant effort to resurrect that Way in the present. Most scholars agree on the major leaders of these studies during the Tokugawa period, with Motoori Norinaga (1730–1801) thought to be its greatest intellectual and Hirata Atsutane (1776–1843) its most effective popularizer.
+    step1: |-
+      国学（kokugaku）在最宽泛的意义上，曾指以日本而非中国为关注对象的学问。然而在 18、19 世纪，它转为较窄的含义，指一种努力：从日本最古老的文献中辨识出一种有别于佛教与儒教的本土之道，并随之努力在当下复兴此道。多数学者就德川时期这些研究的主要领袖意见一致，认为本居宣长（1730—1801）是其最伟大的思想家，平田笃胤（1776—1843）则是最有成效的普及者。
+    step2: |-
+      国学（kokugaku）在最宽泛的意义上，曾指以日本而非中国为关注对象的学问。然而在 18、19 世纪，它转为较窄的含义，指一种努力：从日本最古老的文献中辨识出一种有别于佛教与儒教的本土之道，并随之努力在当下复兴此道。多数学者就德川时期这些研究的主要领袖意见一致，认为本居宣长（1730—1801）是其最伟大的思想家，平田笃胤（1776—1843）则是最有成效的普及者。
+  - id: 2
+    kind: body
+    source: |-
+      Motoori Norinaga saw the roots of the discipline in Keichū’s (1640–1701) use of historical linguistics to analyze the eighth-century collection of poems called *Man’yōshū*, whereas Atsutane found it in the Japanese-studies academic efforts of Kada no Azumamaro (1669–1736). Both included Kamo no Mabuchi (1697–1769) in their list of founders. In any case, after Hirata Atsutane, the lineage of Kokugaku’s leaders became more complex as the new Meiji state used Kokugaku notions of racial identity and cultural superiority to mobilize support for Japan’s nationalist ideology and purported international destiny. After 1945 such notions of racial identity and cultural superiority were briefly considered taboo and replaced by less toxic arguments regarding Japanese uniqueness, though these too have morphed yet again into the broad category of *Nihonjinron*, “theories of Japaneseness” which is a major strain within contemporary Japanese popular culture.
+    step1: |-
+      本居宣长把这一学科的根源追溯到契冲（1640—1701）运用历史语言学分析 8 世纪诗集《万叶集》（Man’yōshū）的工作；平田笃胤则把它追溯到荷田春满（1669—1736）的日本研究学术努力。两人都把贺茂真渊（1697—1769）列入奠基者名单。无论如何，平田笃胤之后，国学领袖的谱系变得更为复杂。新兴的明治国家利用国学的种族认同与文化优越观念，为日本民族主义意识形态及其所谓的国际使命争取支持。1945 年之后，此类种族认同与文化优越观念一度被视为禁忌，取而代之的是关于日本独特性的较温和论说；不过这些论说也再度演变为宽泛的“日本人论”（Nihonjinron）范畴，即“日本性理论”，它是当代日本流行文化中的一大支脉。
+    step2: |-
+      本居宣长把这一学科的根源追溯到契冲（1640—1701）运用历史语言学分析 8 世纪诗集《万叶集》（Man’yōshū）的工作；平田笃胤则把它追溯到荷田春满（1669—1736）的日本研究学术努力。两人都把贺茂真渊（1697—1769）列入奠基者名单。无论如何，平田笃胤之后，国学领袖的谱系变得更为复杂。新兴的明治国家利用国学的种族认同与文化优越观念，为日本民族主义意识形态及其所谓的国际使命争取支持。1945 年之后，此类种族认同与文化优越观念一度被视为禁忌，取而代之的是关于日本独特性的较温和论说；不过这些论说也再度演变为宽泛的“日本人论”（Nihonjinron）范畴，即“日本性理论”，它是当代日本流行文化中的一大支脉。
+  - id: 3
+    kind: heading
+    source: |-
+      ## 1. Matters of Definition
+    step1: |-
+      ## 1. 定义问题
+    step2: |-
+      ## 1. 定义问题
+  - id: 4
+    kind: body
+    source: |-
+      The Japanese word *kokugaku* has been variously translated into English and this makes simple definition difficult. English terms like ‘Japan Studies’, ‘National Learning/Studies’, ‘nativism’ and ‘essentialism’ all have their advocates. One approach is to think of *kokugaku* as having broad and narrow meanings. Scholarship of all sorts expanded dramatically in Japan during the seventeenth century spurred on by relative tranquility, and increasing levels of prosperity and literacy. Alongside the more traditional studies of China, there arose new historical studies of things Japanese—history, literature, philology, poetics, customs, mythology, the tradition of *kami* worship and so on. Collectively those forms of Japanese studies can be thought of as *kokugaku* in the broad sense.
+    step1: |-
+      日语词“国学”（kokugaku）在英语中有过多种译法，这使简单定义变得困难。“Japan Studies”“National Learning/Studies”“nativism”“essentialism”等英语术语各有拥护者。一种思路是把国学视为具有广、狭二义。17 世纪的日本，在相对太平以及日益繁荣和识字率提高的推动下，各种学问急剧扩展。在较为传统的中国研究之外，出现了关于日本事物的新历史研究——历史、文学、文献学、诗学、风俗、神话、神（kami）崇拜传统等等。这些日本研究形态可合称为广义的国学。
+    step2: |-
+      日语词“国学”（kokugaku）在英语中有过多种译法，这使简单定义变得困难。“Japan Studies”“National Learning/Studies”“nativism”“essentialism”等英语术语各有拥护者。一种思路是把国学视为具有广、狭二义。17 世纪的日本，在相对太平以及日益繁荣和识字率提高的推动下，各种学问急剧扩展。在较为传统的中国研究之外，出现了关于日本事物的新历史研究——历史、文学、文献学、诗学、风俗、神话、神（kami）崇拜传统等等。这些日本研究形态可合称为广义的国学。
+  - id: 5
+    kind: body
+    source: |-
+      More narrowly, some of these studies in the eighteenth century came to focus on Japanese distinctiveness principally vis a vis China, which was now posited as an Other whose historical influence on Japan was construed as harmful. In the nineteenth century the frame of reference expanded to include Europe and the world as a whole. This nativist essentialism was also sometimes called *kokugaku*, and it came to be the crucible in which Japanese identity was forged. One interpretation was that to be Japanese was to partake in an intuitive conformity with the rhythms of nature, and to possess an untutored heart-mind that fostered the ancient arcadia. Yet another interpretation was that the Japanese people were descended from and as varied as the innumerable *kami*, some good and some bad, but unmistakably blessed when taken as a whole.
+    step1: |-
+      就狭义而言，其中一些研究在 18 世纪转而主要相对于中国来关注日本的独特性；此时中国被设定为一个“他者”，人们把其历史上对日本的影响解释为有害。到 19 世纪，参照系扩展到包括欧洲乃至整个世界。这种本土主义式的本质主义有时也被称为国学，它逐渐成为锻造日本认同的坩埚。一种解释是：身为日本人，就是凭直觉顺应自然的节律，并拥有一颗未受教化、滋养了古代田园乐土的心（heart-mind）。另一种解释是：日本民族是无数神（kami）的后裔，并且像这些神一样多种多样，有些善、有些恶，但作为整体则显然蒙受祝福。
+    step2: |-
+      就狭义而言，其中一些研究在 18 世纪转而主要相对于中国来关注日本的独特性；此时中国被设定为一个“他者”，人们把其历史上对日本的影响解释为有害。到 19 世纪，参照系扩展到包括欧洲乃至整个世界。这种本土主义式的本质主义有时也被称为国学，它逐渐成为锻造日本认同的坩埚。一种解释是：身为日本人，就是凭直觉顺应自然的节律，并拥有一颗未受教化、滋养了古代田园乐土的心（heart-mind）。另一种解释是：日本民族是无数神（kami）的后裔，并且像这些神一样多种多样，有些善、有些恶，但作为整体则显然蒙受祝福。
+  - id: 6
+    kind: body
+    source: |-
+      Strictly speaking, Kokugaku during the Tokugawa period (1600–1868) was neither a movement nor a school but rather a succession of schools—private academies—that had their own distinctive orientations and specialties, and in the analysis that follows we will begin by following the lead of Japanese scholarship by seeing the essence of Kokugaku in the writings of its Tokugawa-era paragons: Keichū, Azumamaro, Mabuchi, Norinaga, and Atsutane.
+    step1: |-
+      严格说来，德川时期（1600—1868）的国学既不是一场运动，也不是一个学派，而是一系列相继出现的学派——私立学堂——各有其独特取向与专长。在接下来的分析中，我们将首先依循日本学界的做法，从其德川时代典范人物——契冲、荷田春满、贺茂真渊、本居宣长与平田笃胤——的著作中把握国学的本质。
+    step2: |-
+      严格说来，德川时期（1600—1868）的国学既不是一场运动，也不是一个学派，而是一系列相继出现的学派——私立学堂——各有其独特取向与专长。在接下来的分析中，我们将首先依循日本学界的做法，从其德川时代典范人物——契冲、荷田春满、贺茂真渊、本居宣长与平田笃胤——的著作中把握国学的本质。
+  - id: 7
+    kind: body
+    source: |-
+      After the Meiji Restoration of 1868 Kokugaku became an ideologically charged academic field that was harnessed to create empire and imperial subjects at home and abroad. It also spawned related enquiries into folklore and ethnography. Following Japan’s military defeat and during the Allied Occupation 1945–52, aside from a handful of places such as Kokugaku-in University, Kokugaku was stripped of its imperial and spiritual coloring, leaving behind sterilized notions of what was asserted to be uniquely Japanese about Japan and its people. From roughly the 1980s these came to be grouped under the rubric *Nihonjinron* or theories of Japaneseness, reintroducing a spiritual component that can be seen in the animism characteristic of much *anime* and “soft power” diplomacy. As a result, the word *kokugaku* is no longer used in contemporary discourse to refer to present-day nativist or essentialist scholarship.
+    step1: |-
+      1868 年明治维新之后，国学成为一个带有意识形态色彩的学术领域，被用来在国内外塑造帝国与帝国臣民。它还催生了有关民俗学与民族志的相关研究。日本战败后，在 1945—1952 年盟军占领期间，除国学院大学等少数机构外，国学失去了帝国与精神色彩，只留下被消毒化的观念，即关于日本及日本民族何以独特的种种主张。大约从 1980 年代起，这些观念被归入“日本人论”（Nihonjinron）或日本性理论的范畴，并重新引入一种精神成分；这种成分可见于许多动画（anime）特有的万物有灵论以及“软实力”外交之中。结果是，在当代话语中，“国学”一词不再用来指称当下的本土主义或本质主义学术。
+    step2: |-
+      1868 年明治维新之后，国学成为一个带有意识形态色彩的学术领域，被用来在国内外塑造帝国与帝国臣民。它还催生了有关民俗学与民族志的相关研究。日本战败后，在 1945—1952 年盟军占领期间，除国学院大学等少数机构外，国学失去了帝国与精神色彩，只留下被消毒化的观念，即关于日本及日本民族何以独特的种种主张。大约从 1980 年代起，这些观念被归入“日本人论”（Nihonjinron）或日本性理论的范畴，并重新引入一种精神成分；这种成分可见于许多动画（anime）特有的万物有灵论以及“软实力”外交之中。结果是，在当代话语中，“国学”一词不再用来指称当下的本土主义或本质主义学术。
+  - id: 8
+    kind: heading
+    source: |-
+      ## 2. The Emergence of Kokugaku
+    step1: |-
+      ## 2. 国学的兴起
+    step2: |-
+      ## 2. 国学的兴起
+  - id: 9
+    kind: heading
+    source: |-
+      ### 2.1 Keichū (1640–1701)
+    step1: |-
+      ### 2.1 契冲（1640—1701）
+    step2: |-
+      ### 2.1 契冲（1640—1701）
+  - id: 10
+    kind: body
+    source: |-
+      Because the preeminent Motoori Norinaga located a genesis for his own studies in the scholarship of Keichū, most students of Kokugaku today accept Keichū as at least its forerunner. Keichū had a solidly samurai pedigree, though his father and grandfather fared poorly after 1600 under the new Tokugawa regime. He had a rigorous early education supervised by his mother, and at the age of 12 to fulfill a parental vow began the ten-year path to ordination in the Shingon Buddhist priesthood, becoming a high priest (*Ajari*) in 1663.
+    step1: |-
+      本居宣长成就卓著，他把自身学问的起源定位于契冲的学术；今天大多数国学研究者至少把契冲视为其先驱。契冲有纯正的武士家世，尽管其父与祖父在 1600 年后德川新政权下境遇不佳。他幼年受母亲督导，接受了严格教育；12 岁时，为还父母之愿，他开始走上历时十年的真言宗（Shingon）佛教僧侣受戒之路，并于 1663 年成为高僧（阿阇梨，Ajari）。
+    step2: |-
+      本居宣长成就卓著，他把自身学问的起源定位于契冲的学术；今天大多数国学研究者至少把契冲视为其先驱。契冲有纯正的武士家世，尽管其父与祖父在 1600 年后德川新政权下境遇不佳。他幼年受母亲督导，接受了严格教育；12 岁时，为还父母之愿，他开始走上历时十年的真言宗（Shingon）佛教僧侣受戒之路，并于 1663 年成为高僧（阿阇梨，Ajari）。
+  - id: 11
+    kind: body
+    source: |-
+      Keichū developed an interest in traditional *waka*, (31-syllable) Japanese verse, including the verses in Japan’s most ancient extant poetry anthology, the eighth-century *Man’yōshū*. One feature of seventeenth-century Japanese poetics was an awakening interest in the anthology, but only about 10% of its 4400 poems were accessible to Keichū’s contemporaries owing to the arcane method of its original transcription. To remedy this lacuna the Daimyo of Mito commissioned a commentary, the responsibility for which, in a roundabout fashion, devolved upon Keichū. It was for that philological work that he remains best known.
+    step1: |-
+      契冲对传统和歌（waka）——一种每首 31 音节的日本诗歌——产生了兴趣，其中包括日本现存最古老的诗集、8 世纪《万叶集》中的作品。17 世纪日本诗学的一个特征是，人们开始对这部诗集产生兴趣；但由于其原始书写方式古奥难解，契冲的同时代人只能读到其中 4,400 首诗的大约 10%。为弥补这一缺憾，水户藩的大名（Daimyo）委托编纂一部注释书，这项责任几经周折落到了契冲身上。他正是因这项文献学工作而最为后世所知。
+    step2: |-
+      契冲对传统和歌（waka）——一种每首 31 音节的日本诗歌——产生了兴趣，其中包括日本现存最古老的诗集、8 世纪《万叶集》中的作品。17 世纪日本诗学的一个特征是，人们开始对这部诗集产生兴趣；但由于其原始书写方式古奥难解，契冲的同时代人只能读到其中 4,400 首诗的大约 10%。为弥补这一缺憾，水户藩的大名（Daimyo）委托编纂一部注释书，这项责任几经周折落到了契冲身上。他正是因这项文献学工作而最为后世所知。
+  - id: 12
+    kind: body
+    source: |-
+      In terms of the Kokugaku tradition, three factors stand out in terms of why later *Kokugakusha* (native studies scholars) came to see him as a pioneer of their own work. First was Keichū’s near-mystical reverence for *waka*. By tradition *waka* were thought to be an invention of the *kami* rendering them ultimately beyond human ken, and Keichū felt this numinous quality intensely. Second was the relative sophistication of Keichū’s philology, which balanced historical linguistic analysis with an intuitive sense of the meaning behind the text. Later scholars attributed this to Keichū’s earlier study of Sanskrit as part of his study for the Shingon Buddhist priesthood. And third was his representation of the ancient pre-Buddhist and pre-Confucian past as the “land of the *kami*” (*shinkoku*) characterized by a simple self-sufficiency rooted in the native Way.
+    step1: |-
+      就国学传统而言，有三项因素使后来的国学者（Kokugakusha）把他视为自身工作的先驱。第一是契冲对和歌近乎神秘的崇敬。按传统，和歌被认为是神的发明，因而最终超出人的理解；契冲深切感受到这种神圣性。第二是契冲文献学的相对精深，它在历史语言分析与对文本背后意义的直觉把握之间取得平衡。后来的学者把这一点归因于契冲早年为真言宗佛教僧职而学习梵语的经历。第三是他把佛教以前、儒教以前的古代描绘为“神国”（shinkoku），其特征是一种植根于本土之道的质朴自足。
+    step2: |-
+      就国学传统而言，有三项因素使后来的国学者（Kokugakusha）把他视为自身工作的先驱。第一是契冲对和歌近乎神秘的崇敬。按传统，和歌被认为是神的发明，因而最终超出人的理解；契冲深切感受到这种神圣性。第二是契冲文献学的相对精深，它在历史语言分析与对文本背后意义的直觉把握之间取得平衡。后来的学者把这一点归因于契冲早年为真言宗佛教僧职而学习梵语的经历。第三是他把佛教以前、儒教以前的古代描绘为“神国”（shinkoku），其特征是一种植根于本土之道的质朴自足。
+  - id: 13
+    kind: body
+    source: |-
+      As Keichū wrote in his commentary on the *Man’yōshū*:
+    step1: |-
+      契冲在《万叶集》注释中写道：
+    step2: |-
+      契冲在《万叶集》注释中写道：
+  - id: 14
+    kind: quote
+    source: |-
+      > Japan is the land of the *kami*. Therefore in both our histories and our government administration, we have always given priority to the *kami* and always placed humans second. In high antiquity, our rulers governed this land exclusively by means of Shinto…, and there was no philosophizing of the sort one finds in Confucian classics and Buddhist writings. (c. 1690, *Man’yō daishōki: zassetsu*, adapted from SJTa: 395)
+    step1: |-
+      > 日本是神之国。因此，在我们的史书与政务管理中，我们始终以神为先，始终把人置于其次。在上古，我们的统治者完全以神道（Shinto）治理此土……，并无儒典与佛书中所见的那种哲理化。（约 1690 年，《万叶代匠记·杂说》，据 SJTa: 395 改译）
+    step2: |-
+      > 日本是神之国。因此，在我们的史书与政务管理中，我们始终以神为先，始终把人置于其次。在上古，我们的统治者完全以神道（Shinto）治理此土……，并无儒典与佛书中所见的那种哲理化。（约 1690 年，《万叶代匠记·杂说》，据 SJTa: 395 改译）
+  - id: 15
+    kind: body
+    source: |-
+      Additionally in his later retirement from active priesthood Keichū produced a number of studies of Japan’s other major poetry anthologies, treatises on ancient Japanese language, and studies of the emergent canon of literary and historical prose works, all of which resonated with the topics taught in later Kokugaku academies.
+    step1: |-
+      此外，契冲晚年退出僧职后，还撰写了若干研究，涉及日本其他重要诗集、古代日语，以及正在形成的文学与历史散文正典；这些都与后来国学学堂所授课题相呼应。
+    step2: |-
+      此外，契冲晚年退出僧职后，还撰写了若干研究，涉及日本其他重要诗集、古代日语，以及正在形成的文学与历史散文正典；这些都与后来国学学堂所授课题相呼应。
+  - id: 16
+    kind: heading
+    source: |-
+      ### 2.2 Kada no Azumamaro (1666–1736)
+    step1: |-
+      ### 2.2 荷田春满（1669—1736）①
+    step2: |-
+      ### 2.2 荷田春满（1669—1736）①
+  - id: 17
+    kind: body
+    source: |-
+      Raised in the environment of the Inari Shinto Shrine in Fushimi just south of Kyoto, Azumamaro moved to Edo in 1700 lecturing on Shinto topics to a small school of mostly priests, and establishing a reputation as an authority on antiquarian matters. Perhaps inspired by Itō Jinsai’s success during the 1680s in establishing a Confucian private academy in Kyoto, and also perhaps by the Hayashi family’s success in garnering Bakufu support for a Confucian academy in Edo, Azumamaro also sought potential sponsors for his dream of founding a school dedicated to Japanese studies.
+    step1: |-
+      荷田春满在京都以南伏见稻荷神宫的环境中长大，1700 年迁往江户，向一所主要由神职人员组成的小学堂讲授神道题目，并确立了古物研究权威的声誉。伊藤仁斋于 1680 年代在京都成功创办一所儒家私立学堂，林家也成功争取幕府（Bakufu）支持在江户设立儒家学堂；春满或许受此启发，也为创办一所专治日本研究的学堂之梦寻找潜在赞助人。
+    step2: |-
+      荷田春满在京都以南伏见稻荷神宫的环境中长大，1700 年迁往江户，向一所主要由神职人员组成的小学堂讲授神道题目，并确立了古物研究权威的声誉。伊藤仁斋于 1680 年代在京都成功创办一所儒家私立学堂，林家也成功争取幕府（Bakufu）支持在江户设立儒家学堂；春满或许受此启发，也为创办一所专治日本研究的学堂之梦寻找潜在赞助人。
+  - id: 18
+    kind: body
+    source: |-
+      Returning to Fushimi and the Shrine in 1713, Azumamaro’s later writings spanned the entire range of what would become the Kokugaku curriculum: commentaries on prose and poetry classics, studies of ancient histories (especially the 720 CE *Nihon shoki*), historical linguistics, and antiquarian matters generally. The core of his scholarship, however, was Shinto and Shinto-related topics. Azumamaro’s focus was on the most ancient texts, seeking to disentangle the Shinto of his day from centuries of Buddhist syncretism and, less successfully, more recent decades of Confucianized Shinto. Nonetheless, he did champion Shinto and its ancient links with the monarchy as the native Japanese Way, the essence of Japaneseness, and the principal factor behind the historical stability of the Japanese polity.
+    step1: |-
+      1713 年，春满回到伏见与神宫。他后来的著作涵盖后来国学课程的全部范围：注释散文与诗歌经典，研究古代史（尤其是公元 720 年的《日本书纪》，Nihon shoki），钻研历史语言学，并涉猎一般古物研究。然而，其学术核心是神道及与之相关的题目。春满关注最古老的文本，力图把他那个时代的神道从数百年佛教混合主义中剥离出来，也力图（但不太成功）摆脱近数十年儒家化的神道。尽管如此，他确实把神道及其与王权的古老联系标举为日本本土之道与日本性之本质，并视为日本政体历史稳定的首要因素。
+    step2: |-
+      1713 年，春满回到伏见与神宫。他后来的著作涵盖后来国学课程的全部范围：注释散文与诗歌经典，研究古代史（尤其是公元 720 年的《日本书纪》，Nihon shoki），钻研历史语言学，并涉猎一般古物研究。然而，其学术核心是神道及与之相关的题目。春满关注最古老的文本，力图把他那个时代的神道从数百年佛教混合主义中剥离出来，也力图（但不太成功）摆脱近数十年儒家化的神道。尽管如此，他确实把神道及其与王权的古老联系标举为日本本土之道与日本性之本质，并视为日本政体历史稳定的首要因素。
+  - id: 19
+    kind: body
+    source: |-
+      Azumamaro’s contributions to later Kokugaku lie in the Shinto tone he set, the methodology of historical linguistics he championed, the binary opposition with Chinese studies he established, the institutional development of the nativist private academy, and the accomplishments of his students.
+    step1: |-
+      春满对后来国学有多方面贡献：奠定神道基调，倡导历史语言学方法，建立与中国研究的二元对立，推动本土主义私立学堂的制度发展，并成就了一批学生。
+    step2: |-
+      春满对后来国学有多方面贡献：奠定神道基调，倡导历史语言学方法，建立与中国研究的二元对立，推动本土主义私立学堂的制度发展，并成就了一批学生。
+  - id: 20
+    kind: body
+    source: |-
+      Many scholars credit Azumamaro with petitioning the Bakufu in 1728 to found a school of Kokugaku. Though nothing came of it, the Petition represents a succinct statement of Kokugaku’s aims and the Kada School’s vigorous rationale for it:
+    step1: |-
+      许多学者把 1728 年向幕府请愿创办国学学堂归功于春满。尽管请愿未果，它仍简明陈述了国学的目标以及荷田学派为其提出的有力理由：
+    step2: |-
+      许多学者把 1728 年向幕府请愿创办国学学堂归功于春满。尽管请愿未果，它仍简明陈述了国学的目标以及荷田学派为其提出的有力理由：
+  - id: 21
+    kind: quote
+    source: |-
+      > Alas, how ignorant the Confucian scholars were of the past, not knowing a single thing about the imperial Japanese learning…. False doctrines are rampant, taking advantage of our weakness…. If the old words are not understood, the old meanings will not be clear. If the old meanings are not clear, the old learning will not revive. The Way of the former kings is disappearing; the ideas of the wise men of antiquity have almost been abandoned. The loss will not be a slight one if we fail now to teach philology. (SJTa: 401–402)
+    step1: |-
+      > 唉，儒者对于过去何其无知，对日本皇学一无所知……。邪说横行，乘我之弱……。若不通古语，古义便不明；若古义不明，古学便不复兴。先王之道正在消亡，古圣贤的思想几乎被弃置。倘若我们如今再不讲授文献学，损失将非同小可。（SJTa: 401–402）
+    step2: |-
+      > 唉，儒者对于过去何其无知，对日本皇学一无所知……。邪说横行，乘我之弱……。若不通古语，古义便不明；若古义不明，古学便不复兴。先王之道正在消亡，古圣贤的思想几乎被弃置。倘若我们如今再不讲授文献学，损失将非同小可。（SJTa: 401–402）
+  - id: 22
+    kind: body
+    source: |-
+      After Azumamaro’s death in 1736, the center of native studies shifted from Kyoto to Edo, where Azumamaro’s scholarship was already represented by his adopted son Arimaro (1706–51). Arimaro was then joined in Edo by another of his father’s students, Kamo no Mabuchi, whose *magnum opus* would be a comprehensive study of *Man’yōshū* and the effort to glean from it an authentic ancient native Way believed to be encoded within its verses.
+    step1: |-
+      1736 年春满去世后，本土研究的中心从京都转移到江户；在江户，春满的学问已由其养子荷田在满（1706—1751）承接。随后，春满的另一位学生贺茂真渊也来到江户与在满会合；真渊的代表作将是对《万叶集》的全面研究，以及力图从中发掘出一种被认为编码于其诗行之中的纯正古代本土之道。
+    step2: |-
+      1736 年春满去世后，本土研究的中心从京都转移到江户；在江户，春满的学问已由其养子荷田在满（1706—1751）承接。随后，春满的另一位学生贺茂真渊也来到江户与在满会合；真渊的代表作将是对《万叶集》的全面研究，以及力图从中发掘出一种被认为编码于其诗行之中的纯正古代本土之道。
+  - id: 23
+    kind: heading
+    source: |-
+      ## 3. Philological Kokugaku
+    step1: |-
+      ## 3. 文献学国学
+    step2: |-
+      ## 3. 文献学国学
+  - id: 24
+    kind: heading
+    source: |-
+      ### 3.1 Kamo no Mabuchi 1697–1769
+    step1: |-
+      ### 3.1 贺茂真渊（1697—1769）
+    step2: |-
+      ### 3.1 贺茂真渊（1697—1769）
+  - id: 25
+    kind: body
+    source: |-
+      Mabuchi was raised in Hamamatsu along the roadway linking Kyoto and Edo. Taught to read by Kada no Azumamaro’s niece, he developed an early interest in Shinto and *waka*, which would become for him an escapist passion. In 1728 he registered in Azumamaro’s school and moved there for full time study in 1733, which is where he received his introduction to the *Man’yōshū* including Keichū’s commentary and the full range of Kokugaku topics taught there.
+    step1: |-
+      真渊在滨松长大，此地坐落在连接京都与江户的驿道上。荷田春满的侄女教他读书，他由此早年即对神道与和歌产生兴趣，这种兴趣后来成为他逃避现实的热情所在。1728 年，他入春满的学堂就读，1733 年迁往该处专心研习；正是在那里，他初次接触到《万叶集》，包括契冲的注释以及学堂所授的全套国学题目。
+    step2: |-
+      真渊在滨松长大，此地坐落在连接京都与江户的驿道上。荷田春满的侄女教他读书，他由此早年即对神道与和歌产生兴趣，这种兴趣后来成为他逃避现实的热情所在。1728 年，他入春满的学堂就读，1733 年迁往该处专心研习；正是在那里，他初次接触到《万叶集》，包括契冲的注释以及学堂所授的全套国学题目。
+  - id: 26
+    kind: body
+    source: |-
+      Mabuchi moved to Edo in 1737 and in 1746 replaced Kada Arimaro as the authority on Japanese studies in service to Tayasu Munetake, the younger brother of the feeble regnant shogun, a position Mabuchi retained until 1760. Mabuchi produced essays on a range of topics, but the focus of his study during these years was a philological analysis of the *Man’yōshū* through which he believed one could learn the words and spirit (*kokoro*) of Japan before these were Sinified and thereby corrupted during the Nara period of the eighth century. Mabuchi depicted the Japan of the *Man’yōshū* as a natural arcadia ruled by the descendants of the *kami* who governed in accordance with a Way (*michi*) that conformed to the natural rhythms and dictates of nature (literally, “heaven and earth”) itself:
+    step1: |-
+      1737 年，真渊迁往江户；1746 年，他接替荷田在满，成为侍奉田安宗武的日本研究权威。田安宗武是体弱多病的在位将军之弟。真渊担任此职直至 1760 年。真渊就一系列题目撰写文章，但这些年的研究重点是对《万叶集》的文献学分析；他相信，通过这种分析，人们可以了解日本在被汉化、并因而在 8 世纪奈良时期腐化之前的语言与精神（kokoro）。真渊把《万叶集》中的日本描绘为一个自然乐园，由神（kami）的后裔统治；这些后裔依照一种道（michi）来治理，而此道顺应自然（字面意为“天地”）的节律与指令：
+    step2: |-
+      1737 年，真渊迁往江户；1746 年，他接替荷田在满，成为侍奉田安宗武的日本研究权威。田安宗武是体弱多病的在位将军之弟。真渊担任此职直至 1760 年。真渊就一系列题目撰写文章，但这些年的研究重点是对《万叶集》的文献学分析；他相信，通过这种分析，人们可以了解日本在被汉化、并因而在 8 世纪奈良时期腐化之前的语言与精神（kokoro）。真渊把《万叶集》中的日本描绘为一个自然乐园，由神（kami）的后裔统治；这些后裔依照一种道（michi）来治理，而此道顺应自然（字面意为“天地”）的节律与指令：
+  - id: 27
+    kind: quote
+    source: |-
+      > From the time when the imperial court was at Ōtsu in Ōmi through the period of the Fujiwara court at Yamato, grand august government filled the heavens and reached to every nook and cranny of the earth; and thanks to this glorious tranquility, literary expression was blessed with beauty and elegance. (*Engishiki norito kai jo*, KKMZ:SH 1: 446 author translation)
+    step1: |-
+      > 自朝廷设于近江大津之时起，历经大和藤原氏朝廷时期，宏大的皇政充塞天地，遍及大地每一个角落；仰赖这光辉的太平，文章表达蒙受美与雅的恩泽。（《延喜式祝词解叙》，KKMZ:SH 1: 446，作者英译）
+    step2: |-
+      > 自朝廷设于近江大津之时起，历经大和藤原氏朝廷时期，宏大的皇政充塞天地，遍及大地每一个角落；仰赖这光辉的太平，文章表达蒙受美与雅的恩泽。（《延喜式祝词解叙》，KKMZ:SH 1: 446，作者英译）
+  - id: 28
+    kind: body
+    source: |-
+      Retirement from service to Munetake in 1760 made Mabuchi less prone to the charge of *lèse majesté*, and he was free to give rein to the implications of his earlier study. He began to describe his current age as one that had declined since ancient times because the old natural virtues had been crushed and catastrophically replaced by the artificial morals of China:
+    step1: |-
+      1760 年从宗武处退职后，真渊较不易被控大不敬，得以自由阐发先前研究的意涵。他开始把自己所处的时代描述为一个自古代以来已经衰败的时代，因为中国的人为道德灾难性地粉碎了古老的自然德性，并将其取代：
+    step2: |-
+      1760 年从宗武处退职后，真渊较不易被控大不敬，得以自由阐发先前研究的意涵。他开始把自己所处的时代描述为一个自古代以来已经衰败的时代，因为中国的人为道德灾难性地粉碎了古老的自然德性，并将其取代：
+  - id: 29
+    kind: quote
+    source: |-
+      > Ancient Japan was governed well in accordance with the spirit of heaven and earth, and there was none of this petty sophistry; but then suddenly when these convincing theories were imported from China, ancient men in their straightforward fashion took these theories as truth, and the theories spread far and wide…. [and no sooner were these theories introduced … than tremendous chaos erupted. (*Kokui kō*, SJTa: 406)
+    step1: |-
+      > 古代日本依循天地之精神而治理良好，并无这种琐碎的诡辩；然而后来，这些貌似有说服力的理论突然从中国输入，古人心思直率，便把这些理论当作真理，理论于是广为传播……。而这些理论一经引入……便爆发了巨大的混乱。（《国意考》，SJTa: 406）
+    step2: |-
+      > 古代日本依循天地之精神而治理良好，并无这种琐碎的诡辩；然而后来，这些貌似有说服力的理论突然从中国输入，古人心思直率，便把这些理论当作真理，理论于是广为传播……。而这些理论一经引入……便爆发了巨大的混乱。（《国意考》，SJTa: 406）
+  - id: 30
+    kind: body
+    source: |-
+      He taught that if one will advance to the stage of being able to recite the most ancient *Man’yōshū* verses aloud, one will be affected to the point where only one’s body remains mired in the here-and-now, as one’s language and heart (*kokoro*) are transported back to the ancient past. In the process one will spontaneously acquire the virtues of that past—truthfulness, directness, manliness, vitality, and native elegance—which were the antithesis of the notoriously corrupt political culture of his times. He also became virulently anti-Chinese, insisting that the absence of native Japanese words for the classic Confucian virtues was evidence that such teachings were unnecessary in ancient Japan when life enjoyed a morally and ethically untutored order rooted in its conformity to the natural rhythms of heaven and earth.
+    step1: |-
+      他教导说，人若能进到能够高声背诵《万叶集》最古老诗卷的阶段，就会受到影响：只有身体仍陷在此时此地，而语言与心（kokoro）则被带回古代。在此过程中，人会自发获得那个时代的德性——诚实、直率、刚健、活力与本土的优雅——这些德性与他那个时代声名狼藉的腐败政治文化恰成对照。他还采取激烈的反中国立场。他坚持认为，日语中缺乏表示儒家经典德性的本土词汇，这证明此类教说在古代日本并不必要；当时的生活享有植根于顺应天地自然节律、在道德与伦理上未经教化的秩序。
+    step2: |-
+      他教导说，人若能进到能够高声背诵《万叶集》最古老诗卷的阶段，就会受到影响：只有身体仍陷在此时此地，而语言与心（kokoro）则被带回古代。在此过程中，人会自发获得那个时代的德性——诚实、直率、刚健、活力与本土的优雅——这些德性与他那个时代声名狼藉的腐败政治文化恰成对照。他还采取激烈的反中国立场。他坚持认为，日语中缺乏表示儒家经典德性的本土词汇，这证明此类教说在古代日本并不必要；当时的生活享有植根于顺应天地自然节律、在道德与伦理上未经教化的秩序。
+  - id: 31
+    kind: body
+    source: |-
+      Mabuchi began lecturing to hundreds of students, many of whom would gather by the veranda of his home on the fringes of Edo. His was the first successful Kokugaku private academy—others would follow—and he was also a notorious antiquarian eccentric; years after his death in 1769, Mabuchi’s biography was the opening entry in Ban Kōkei’s celebrated 1790 study of contemporary eccentrics. Of his roughly three hundred students, none would achieve greater renown as a scholar of Kokugaku than Motoori Norinaga, who only met Mabuchi on one fateful evening in 1763 when Mabuchi stayed the night in Matsusaka on a tour of Japan.
+    step1: |-
+      真渊开始向数百名学生讲学，其中许多人聚集在江户边缘他家宅邸的檐廊旁。他的学堂是第一所成功的国学私立学堂——后来者继起——他本人也是声名在外的好古怪人；1769 年他去世多年后，伴蒿蹊 1790 年那部著名的当代畸人研究，开篇条目便是真渊的传记。在他约三百名学生中，后来作为国学者声名最盛者莫过于本居宣长；宣长只在 1763 年的一个命运攸关的夜晚见过真渊，当时真渊游历日本，在松阪过夜。
+    step2: |-
+      真渊开始向数百名学生讲学，其中许多人聚集在江户边缘他家宅邸的檐廊旁。他的学堂是第一所成功的国学私立学堂——后来者继起——他本人也是声名在外的好古怪人；1769 年他去世多年后，伴蒿蹊 1790 年那部著名的当代畸人研究，开篇条目便是真渊的传记。在他约三百名学生中，后来作为国学者声名最盛者莫过于本居宣长；宣长只在 1763 年的一个命运攸关的夜晚见过真渊，当时真渊游历日本，在松阪过夜。
+  - id: 32
+    kind: heading
+    source: |-
+      ### 3.2 Motoori Norinaga 1730–1801
+    step1: |-
+      ### 3.2 本居宣长（1730—1801）
+    step2: |-
+      ### 3.2 本居宣长（1730—1801）
+  - id: 33
+    kind: body
+    source: |-
+      Motoori Norinaga made pioneering and lasting contributions in all aspects of Kokugaku: he elevated literary criticism on *The Tale of Genji* to new heights, with an impact that endures into the present; his *magnum opus* was a philological analysis of and complete commentary on the 712 CE *Kojiki*, which was the last of Japan’s most ancient classics to be linguistically deciphered; and he used that analysis to construct a new form of Shinto, the *kami no michi* or Way of the *kami* (deities) that he claimed to be the original. Furthermore, his scholarship was known to Kyoto courtiers, and his counsel sought by daimyo. Remarkably Norinaga accomplished all this while spending almost his entire life in Matsusaka in the virtual shadow of the Ise Shrines.
+    step1: |-
+      本居宣长在国学各个方面都有开创性而持久的建树：他把《源氏物语》的文学批评提升到新高度，其影响延续至今；他的代表作是对公元 712 年《古事记》的文献学分析与完整注释，而《古事记》是日本最古老经典中最后一部在语言上得到解读的；他利用这一分析建构了一种新形式的神道，即“神之道”（kami no michi），或称诸神之道，并声称这才是原初之道。此外，他的学术为京都廷臣所知，大名也向他求教。值得注意的是，宣长几乎一生都在松阪度过，那里实际上处于伊势神宫的阴影之下，而他竟完成了这一切。
+    step2: |-
+      本居宣长在国学各个方面都有开创性而持久的建树：他把《源氏物语》的文学批评提升到新高度，其影响延续至今；他的代表作是对公元 712 年《古事记》的文献学分析与完整注释，而《古事记》是日本最古老经典中最后一部在语言上得到解读的；他利用这一分析建构了一种新形式的神道，即“神之道”（kami no michi），或称诸神之道，并声称这才是原初之道。此外，他的学术为京都廷臣所知，大名也向他求教。值得注意的是，宣长几乎一生都在松阪度过，那里实际上处于伊势神宫的阴影之下，而他竟完成了这一切。
+  - id: 34
+    kind: body
+    source: |-
+      Norinaga applied the concept of *mono no aware* (the sadness/pity of things) to *The Tale of Genji* as well as to the *waka* of the *Shin Kokinshū* poetry anthology, works that his teacher Mabuchi eschewed because of their alleged femininity and artifice in contrast to the *Man’yōshū*’s natural masculinity. Norinaga, by contrast, argued that *The Tale of Genji* realistically depicts how emotions profoundly infuse life’s major events, and how this contributed to the novel’s uncanny ability to inspire its readers to suspend didactic or moralistic interpretation and instead to enter emotionally into the tenth-century world that was its setting. From this perspective, when a character in *Genji* acts or emotes in a certain way, the reader is invited not to enquire into the Confucian moral or ethical propriety of the events depicted, but rather into whether the reader has ever shared the experience. This also overturned centuries of didactic Buddhist criticism of the novel on the grounds that it failed to praise good and condemn evil, and to show evil’s consequences. So Norinaga’s approach opened the door to a more modern literary criticism. In his words:
+    step1: |-
+      宣长把“物哀”（mono no aware，事物的哀愁／哀怜）概念应用于《源氏物语》，也应用于《新古今和歌集》中的和歌；这些作品曾为其师真渊所排斥，因为据称它们柔弱而矫饰，与《万叶集》自然的阳刚之气相对。与之相反，宣长主张，《源氏物语》真实地描绘了情感如何深刻地渗透人生重大事件。这造就了这部小说那种不可思议的能力：它引导读者悬置说教式或道德化的解释，转而从情感上进入小说所设定的 10 世纪世界。由此看来，当《源氏物语》中的人物以某种方式行动或动情时，读者受邀追问的，不是所描绘事件在儒家道德或伦理上是否得当，而是读者自己是否也曾有过同样的体验。这也推翻了数百年来佛教对该小说的说教式批评——此类批评指责它不褒善、不贬恶，也不展示恶的后果。于是，宣长的进路为一种更为现代的文学批评打开了大门。用他的话说：
+    step2: |-
+      宣长把“物哀”（mono no aware，事物的哀愁／哀怜）概念应用于《源氏物语》，也应用于《新古今和歌集》中的和歌；这些作品曾为其师真渊所排斥，因为据称它们柔弱而矫饰，与《万叶集》自然的阳刚之气相对。与之相反，宣长主张，《源氏物语》真实地描绘了情感如何深刻地渗透人生重大事件。这造就了这部小说那种不可思议的能力：它引导读者悬置说教式或道德化的解释，转而从情感上进入小说所设定的 10 世纪世界。由此看来，当《源氏物语》中的人物以某种方式行动或动情时，读者受邀追问的，不是所描绘事件在儒家道德或伦理上是否得当，而是读者自己是否也曾有过同样的体验。这也推翻了数百年来佛教对该小说的说教式批评——此类批评指责它不褒善、不贬恶，也不展示恶的后果。于是，宣长的进路为一种更为现代的文学批评打开了大门。用他的话说：
+  - id: 35
+    kind: quote
+    source: |-
+      > The novel is neither like the Buddhist Way… nor like the Confucian Way…. It is simply a tale of human life that leaves aside and does not profess to take up at all the questions of good and bad and that dwells only on the goodness of those who are aware of the sorrow of human existence. (*Tama no ogushi*, SJTa: 421)
+    step1: |-
+      > 这部小说既不像佛道……也不像儒道……。它只是一部关于人生的故事，搁置善恶问题，根本不声称要处理这些问题，只关注那些觉察人生悲哀者的善。（《源氏物语玉之小栉》，SJTa: 421）
+    step2: |-
+      > 这部小说既不像佛道……也不像儒道……。它只是一部关于人生的故事，搁置善恶问题，根本不声称要处理这些问题，只关注那些觉察人生悲哀者的善。（《源氏物语玉之小栉》，SJTa: 421）
+  - id: 36
+    kind: body
+    source: |-
+      In an analogous manner, Norinaga extolled the elegance and refinement (*miyabiyaka*) of the verses of *Shin Kokinshū*. This, he explained, was the consequence of its many poets’ ability to detach sufficiently from their individual circumstances so that through their artistry (*waza*) they could capture the essence of *mono no aware* in just thirty-one syllables. This appreciation of poetic sophistication also desanctified *waka* from the cosmological significance that Mabuchi had attached to the oldest Japanese verses.
+    step1: |-
+      与此类似，宣长盛赞《新古今和歌集》诗篇的优雅与洗练（miyabiyaka）。他解释说，这缘于其中众多诗人能够充分超脱个人境遇，从而通过其技艺（waza），在短短三十一个音节中捕捉物哀的精髓。这种对诗歌精妙的欣赏，也使和歌不再具有真渊赋予最古老日本诗篇的那种宇宙论意义。
+    step2: |-
+      与此类似，宣长盛赞《新古今和歌集》诗篇的优雅与洗练（miyabiyaka）。他解释说，这缘于其中众多诗人能够充分超脱个人境遇，从而通过其技艺（waza），在短短三十一个音节中捕捉物哀的精髓。这种对诗歌精妙的欣赏，也使和歌不再具有真渊赋予最古老日本诗篇的那种宇宙论意义。
+  - id: 37
+    kind: body
+    source: |-
+      Norinaga’s work on *Kojiki* formed the basis for his understanding of Japan’s Way of the *kami* (*kami no michi*, or in its Sino-Japanese reading *Shintō*). With his fundamentalist confidence in the text as a True Book (*makoto no fumi*) Norinaga argued that, as described in *Kojiki*, the native Way of Japan was a Way created not by humans like the imported Chinese Ways, but by the native *kami* who are ultimately responsible for all human action and activity. And, because of the centrality of *kami* to Norinaga’s thoughts on a native Japanese Way, Kokugaku has at times been referred to as a Shinto Revival.
+    step1: |-
+      宣长对《古事记》的研究，构成了他理解日本神之道（kami no michi，汉字读作“神道”，即 Shintō）的基础。他怀着对该文本作为“真书”（makoto no fumi）的原教旨式信心，主张如《古事记》所述，日本的本土之道并非像输入的中国诸道那样由人创造，而是由本土的神（kami）创造；这些神最终对一切人类行动与活动负责。由于神在宣长关于日本本土之道的思想中居于中心地位，国学有时被称为神道复兴。
+    step2: |-
+      宣长对《古事记》的研究，构成了他理解日本神之道（kami no michi，汉字读作“神道”，即 Shintō）的基础。他怀着对该文本作为“真书”（makoto no fumi）的原教旨式信心，主张如《古事记》所述，日本的本土之道并非像输入的中国诸道那样由人创造，而是由本土的神（kami）创造；这些神最终对一切人类行动与活动负责。由于神在宣长关于日本本土之道的思想中居于中心地位，国学有时被称为神道复兴。
+  - id: 38
+    kind: body
+    source: |-
+      Norinaga’s definition of the notoriously difficult term *kami* was more comprehensive than that of any of his predecessors in Kokugaku and has stood the test of time:
+    step1: |-
+      “神”（kami）这一术语公认难解；宣长所下的定义比国学中任何前辈都更全面，并且经受住了时间的考验：
+    step2: |-
+      “神”（kami）这一术语公认难解；宣长所下的定义比国学中任何前辈都更全面，并且经受住了时间的考验：
+  - id: 39
+    kind: quote
+    source: |-
+      > …the word *kami* signifies first the deities of heaven and earth who appear in the ancient records and the spirits of the shrines where they are worshiped. It is unnecessary to add that it includes birds and beasts, trees and plants, seas and mountains, and so forth. In ancient usage, anything whatsoever which was outside the ordinary, which possessed superior power or was awe-inspiriting was called *kami*…. Evil and mysterious things, if they are extraordinary and dreadful, are also called *kami*, and among human beings who are called *kami*, the successive generations of divine emperors are all included. (*Kojiki-den* adapted from Holtom, 1938, quoted in SJT, 2001, 18.)
+    step1: |-
+      > ……“神”一词，首先指古代记载中出现的天地之神，以及供奉这些神的神社之灵。不言而喻，它也包括鸟兽、草木、山海等等。在古代用法中，凡是超出寻常、拥有优越力量或令人敬畏者，都称为神……。邪恶而神秘之物，若非凡而可怖，也称为神；在被称为神的人当中，历代神皇都包括在内。（《古事记传》，据 Holtom 1938 改编，转引自 SJT, 2001, 18）
+    step2: |-
+      > ……“神”一词，首先指古代记载中出现的天地之神，以及供奉这些神的神社之灵。不言而喻，它也包括鸟兽、草木、山海等等。在古代用法中，凡是超出寻常、拥有优越力量或令人敬畏者，都称为神……。邪恶而神秘之物，若非凡而可怖，也称为神；在被称为神的人当中，历代神皇都包括在内。（《古事记传》，据 Holtom 1938 改编，转引自 SJT, 2001, 18）
+  - id: 40
+    kind: body
+    source: |-
+      In this *kami*-determined world, people are as varied as the “eight million” *kami*, who are themselves some good and some wicked:
+    step1: |-
+      在这个由神决定的世界里，人就像“八百万”神一样多种多样，而这些神本身也有的善、有的恶：
+    step2: |-
+      在这个由神决定的世界里，人就像“八百万”神一样多种多样，而这些神本身也有的善、有的恶：
+  - id: 41
+    kind: quote
+    source: |-
+      > The true heart (*magokoro*) is that heart with which one is born by virtue of the Musubi (creating) *kami*, and among true hearts some are wise and some clumsy, some are good and some bad…. Thus even the *kami* of the divine age were some good and some bad, for they all behaved in accordance with their individual true hearts. (*Kuzubana* {1968–1975: 8: 147]
+    step1: |-
+      > 真心（magokoro）是人凭借产灵（Musubi，创造）之神而与生俱来的心；真心之中，有的聪慧，有的愚钝，有的善，有的恶……。因此，就连神代的神也有的善、有的恶，因为他们都依照各自的真心行事。（《葛花》，1968—1975：8：147）
+    step2: |-
+      > 真心（magokoro）是人凭借产灵（Musubi，创造）之神而与生俱来的心；真心之中，有的聪慧，有的愚钝，有的善，有的恶……。因此，就连神代的神也有的善、有的恶，因为他们都依照各自的真心行事。（《葛花》，1968—1975：8：147）
+  - id: 42
+    kind: body
+    source: |-
+      This allowed for an acceptance of individual difference, but it also inhibited any doctrine of personal, moral and ethical responsibility.
+    step1: |-
+      这使人能够接受个体差异，但也妨碍了任何关于个人道德与伦理责任的理论。
+    step2: |-
+      这使人能够接受个体差异，但也妨碍了任何关于个人道德与伦理责任的理论。
+  - id: 43
+    kind: body
+    source: |-
+      Because of the all-pervasive influence of *kami* and the fact that the operations of the *kami* are beyond human ken, the world always retains a wondrous quality and is never fully knowable:
+    step1: |-
+      神无处不在，其运作又超出人的理解；因此，世界始终保有奇妙品质，永远无法被完全认知：
+    step2: |-
+      神无处不在，其运作又超出人的理解；因此，世界始终保有奇妙品质，永远无法被完全认知：
+  - id: 44
+    kind: quote
+    source: |-
+      > Consider the human body: It has eyes to see, ears to hear, a mouth to speak, feet to walk, and hands to do a thousand things. Are they not truly wonderful? Birds and insects fly in the sky, plants and trees bloom and bear fruit—they are all wonderful…. Thus the universe and all things therein are without a single exception strange and wondrous when examined carefully…. [And] one must acknowledge that human intelligence is puny while the acts of the *kami* are illimitable and wondrous. (*Kuzubana* {1968–1975: 8: 160]
+    step1: |-
+      > 试看人的身体：它有眼能看，有耳能听，有口能言，有足能行，有手能做千百件事。这难道不确实奇妙吗？鸟与昆虫在空中飞翔，草木开花结果——它们都奇妙……。因此，宇宙及其中万物，细加考察，无一例外不是奇异而奇妙的……。人必须承认，人的智力微薄，而神的行为无限而奇妙。（《葛花》，1968—1975：8：160）
+    step2: |-
+      > 试看人的身体：它有眼能看，有耳能听，有口能言，有足能行，有手能做千百件事。这难道不确实奇妙吗？鸟与昆虫在空中飞翔，草木开花结果——它们都奇妙……。因此，宇宙及其中万物，细加考察，无一例外不是奇异而奇妙的……。人必须承认，人的智力微薄，而神的行为无限而奇妙。（《葛花》，1968—1975：8：160）
+  - id: 45
+    kind: body
+    source: |-
+      All one can know with certainty, according to Norinaga, is what is recorded in the Divine Age chapters of *Kojiki*, and this text rendered the Divine Age proximate and no longer remote as it was for Mabuchi. One’s human responsibility is to act *kannagara*, i.e., in conformity to the wishes of the *kami*, and Norinaga cast the monarch (*tennō*) in Kyoto as the physical link in a metaphysical chain that connected the Japanese people with the solar deity Amaterasu. For Norinaga, Amaterasu was both sun goddess and the sun itself, and so the world as a whole owed a daily debt of gratitude to this quintessential Japanese deity for the very gift of solar warmth and light. Beyond this Norinaga claimed that on the basis of Japanese mythology, Japan was the primal source of all the world’s countries compounding the world’s obligation to Japan.
+    step1: |-
+      在宣长看来，人能够确知的一切，就是《古事记》神代卷所记载的内容；这一文本使神代变得切近，不再像真渊那里那样遥远。人的责任是“随神而行”（kannagara），即顺应神的意愿；宣长把京都的君主（天皇，tennō）设想为一条形而上学链条中的有形环节，这条链条把日本民族与太阳神天照大神（Amaterasu）连接起来。对宣长而言，天照大神既是太阳女神，也是太阳本身；因此整个世界每天都亏欠这位最典型的日本神祇一份感激，感谢她赐予太阳的温暖与光明。除此之外，宣长还主张，根据日本神话，日本是世界各国的最初源头，这又加重了世界对日本的亏欠。
+    step2: |-
+      在宣长看来，人能够确知的一切，就是《古事记》神代卷所记载的内容；这一文本使神代变得切近，不再像真渊那里那样遥远。人的责任是“随神而行”（kannagara），即顺应神的意愿；宣长把京都的君主（天皇，tennō）设想为一条形而上学链条中的有形环节，这条链条把日本民族与太阳神天照大神（Amaterasu）连接起来。对宣长而言，天照大神既是太阳女神，也是太阳本身；因此整个世界每天都亏欠这位最典型的日本神祇一份感激，感谢她赐予太阳的温暖与光明。除此之外，宣长还主张，根据日本神话，日本是世界各国的最初源头，这又加重了世界对日本的亏欠。
+  - id: 46
+    kind: body
+    source: |-
+      For Norinaga, the native Japanese Heart (*mikunigokoro*) is damaged in every generation by contaminating exposure to Chinese moralism as represented especially by Confucianism; in its place an inferior Chinese Heart takes shape with the same deleterious effects in Japan as what Norinaga claimed one could observe in Chinese history. As he expressed this in verse:
+    step1: |-
+      在宣长看来，日本本土之心（御国心，mikunigokoro）在每一代都因接触中国道德主义（尤其以儒教为代表）的污染而受损；取而代之形成一种劣等的“汉心”，它在日本造成的恶劣后果，正如宣长所称在中国历史中所能观察到的那样。他以和歌表达此意：
+    step2: |-
+      在宣长看来，日本本土之心（御国心，mikunigokoro）在每一代都因接触中国道德主义（尤其以儒教为代表）的污染而受损；取而代之形成一种劣等的“汉心”，它在日本造成的恶劣后果，正如宣长所称在中国历史中所能观察到的那样。他以和歌表达此意：
+  - id: 47
+    kind: table
+    source: |-
+      | Though he may think himself | Karagokoro |
+      | --- | --- |
+      | Rid of the Chinese heart | nashi to omoedo |
+      | The heart of a man | fumira yomu |
+      | Who reads Chinese | hito no kokoro wa |
+      | Is still Chinese | nao zo Kara naru. |
+      | (adapted from Muraoka 1964: 148) |   |
+    step1: |-
+      表 1
+      
+      | 尽管他自以为 | Karagokoro |
+      | --- | --- |
+      | 已摆脱汉意 | nashi to omoedo |
+      | 读汉籍之人 | fumira yomu |
+      | 其心 | hito no kokoro wa |
+      | 仍然是汉意 | nao zo Kara naru. |
+      | （据 Muraoka 1964: 148 改译） |   |
+    step2: |-
+      表 1
+      
+      | 尽管他自以为 | Karagokoro |
+      | --- | --- |
+      | 已摆脱汉意 | nashi to omoedo |
+      | 读汉籍之人 | fumira yomu |
+      | 其心 | hito no kokoro wa |
+      | 仍然是汉意 | nao zo Kara naru. |
+      | （据 Muraoka 1964: 148 改译） |   |
+  - id: 48
+    kind: body
+    source: |-
+      The way to purify and reanimate one’s Japanese Heart was not through the medium of an ancient text like *Man’yōshū*, but rather through exorcising Chinese contamination through the mediation of the *kami*.
+    step1: |-
+      净化并重新激活日本之心的方法，不是借助《万叶集》这类古代文本，而是通过神的中介驱除中国的污染。
+    step2: |-
+      净化并重新激活日本之心的方法，不是借助《万叶集》这类古代文本，而是通过神的中介驱除中国的污染。
+  - id: 49
+    kind: body
+    source: |-
+      Toward the end of his life Norinaga composed a liturgy for personal morning worship, which was his way of elevating his thoughts on Japan’s native ancient Way into something approaching a contemporary religion. If Norinaga was constrained in this regard, however, it was by *Kojiki* itself, which depicted life after death as an uninviting eternity in the depraved and polluted nether world called Yomi. As he expressed this in verse:
+    step1: |-
+      宣长晚年为个人晨间礼拜撰写了一部仪轨，以此把他关于日本本土古代之道的思考提升为某种接近当代宗教的东西。然而，如果说宣长在这方面受到限制，那限制来自《古事记》本身：它把死后生命描绘为在称为黄泉（Yomi）的堕落而污秽的下界中令人生厌的永恒。他以和歌表达此意：
+    step2: |-
+      宣长晚年为个人晨间礼拜撰写了一部仪轨，以此把他关于日本本土古代之道的思考提升为某种接近当代宗教的东西。然而，如果说宣长在这方面受到限制，那限制来自《古事记》本身：它把死后生命描绘为在称为黄泉（Yomi）的堕落而污秽的下界中令人生厌的永恒。他以和歌表达此意：
+  - id: 50
+    kind: table
+    source: |-
+      | Polluted Yomi | Kitanakuni |
+      | --- | --- |
+      | Bourne of darkness— | yomi no kunibe |
+      | How dirty and disgusting! | inashikome |
+      | I want to stay in this world | chi yo toko to wa ni |
+      | A thousand ages evermore! | kono yonomogamo. |
+      | (adapted from Muraoka 1964: 151) |   |
+    step1: |-
+      表 2
+      
+      | 污秽的黄泉 | Kitanakuni |
+      | --- | --- |
+      | 黑暗之境—— | yomi no kunibe |
+      | 多么肮脏可厌！ | inashikome |
+      | 我愿留在此世 | chi yo toko to wa ni |
+      | 千秋万代，直至永远！ | kono yonomogamo. |
+      | （据 Muraoka 1964: 151 改译） |   |
+    step2: |-
+      表 2
+      
+      | 污秽的黄泉 | Kitanakuni |
+      | --- | --- |
+      | 黑暗之境—— | yomi no kunibe |
+      | 多么肮脏可厌！ | inashikome |
+      | 我愿留在此世 | chi yo toko to wa ni |
+      | 千秋万代，直至永远！ | kono yonomogamo. |
+      | （据 Muraoka 1964: 151 改译） |   |
+  - id: 51
+    kind: body
+    source: |-
+      It is perhaps unsurprising that after Norinaga’s death the orientation of his school inclined toward the literary. There were no major texts from Japan’s ancient past that required deciphering, and the linguistic challenges to such enquiries were prohibitively difficult for Kokugaku to reach a broader audience. The mantle to the more religious side of his Kokugaku was, in turn, claimed by a student whom Norinaga never met.
+    step1: |-
+      宣长去世后，其学派取向转向文学，这或许并不令人意外。日本古代已无重大文本需要解读，而此类研究在语言上的艰难险阻，也使国学难以触及更广泛的受众。至于其国学中较为宗教的一面，则由一位宣长从未谋面的学生继承。
+    step2: |-
+      宣长去世后，其学派取向转向文学，这或许并不令人意外。日本古代已无重大文本需要解读，而此类研究在语言上的艰难险阻，也使国学难以触及更广泛的受众。至于其国学中较为宗教的一面，则由一位宣长从未谋面的学生继承。
+  - id: 52
+    kind: heading
+    source: |-
+      ## 4. Popular and Grassroots Kokugaku 1800–1868
+    step1: |-
+      ## 4. 通俗与草根的国学（1800—1868）
+    step2: |-
+      ## 4. 通俗与草根的国学（1800—1868）
+  - id: 53
+    kind: heading
+    source: |-
+      ### 4.1 Hirata Atsutane (1776–1843)
+    step1: |-
+      ### 4.1 平田笃胤（1776—1843）
+    step2: |-
+      ### 4.1 平田笃胤（1776—1843）
+  - id: 54
+    kind: body
+    source: |-
+      Hirata Atsutane hailed from Japan’s northeast and moved to Edo in 1795 at age 19. He had not even heard of Motoori Norinaga until two years after his death, but his introduction to Norinaga’s thought so moved him that two years after that he was admitted to Norinaga’s school, which was being run by Norinaga’s son Haruniwa. Throughout his future career Atsutane distinguished himself from his more philologically oriented forebears in Kokugaku by seeking verification for his views in the broadest range of places, including Confucian and even Christian sources, which he disguised by making them appear Shinto-based. Atsutane even sought the testimony of those who claimed astral travel, reincarnation, and supernatural pedigree in support of his understandings. This can be understood as his effort to universalize Shinto, which he styled True Shinto (*makoto no shintō*) by representing it as the fountainhead from which derivative and inferior foreign doctrines later emerged. This xenophobia together with his vast array of subjects of inquiry ranging from spiritual matters and kami worship to folklore likely contributed to the popularity of his teachings which he intended “to touch a person’s heart” (from *Kodō taii*, HAZ: vol. 1, ch.1, 15).
+    step1: |-
+      平田笃胤出身于日本东北，1795 年 19 岁时迁往江户。他直到本居宣长去世两年后才听说宣长之名，但初识宣长思想便深受感动，再过两年便获准入宣长的学堂——当时学堂由宣长之子本居春庭主持。在此后的生涯中，笃胤与国学中较偏文献学的前辈不同：他为自身观点在最广泛的来源中寻求印证，包括儒家乃至基督教文献，并把这些文献伪装成神道依据。笃胤甚至寻求那些自称有过星体旅行、转世与超自然家世者的证词，以支持自己的理解。这可以理解为他把神道普遍化的努力：他把自己所标举的“真神道”（makoto no shintō）说成是源头，后来的派生性、劣等的外来教说皆由此流出。这种排外心理，加上他从灵性事务、神崇拜到民俗的广泛探究题材，很可能促成了其教说的流行；他本意是要“打动人心”（《古道大意》，HAZ: 第 1 卷，第 1 章，15）。
+    step2: |-
+      平田笃胤出身于日本东北，1795 年 19 岁时迁往江户。他直到本居宣长去世两年后才听说宣长之名，但初识宣长思想便深受感动，再过两年便获准入宣长的学堂——当时学堂由宣长之子本居春庭主持。在此后的生涯中，笃胤与国学中较偏文献学的前辈不同：他为自身观点在最广泛的来源中寻求印证，包括儒家乃至基督教文献，并把这些文献伪装成神道依据。笃胤甚至寻求那些自称有过星体旅行、转世与超自然家世者的证词，以支持自己的理解。这可以理解为他把神道普遍化的努力：他把自己所标举的“真神道”（makoto no shintō）说成是源头，后来的派生性、劣等的外来教说皆由此流出。这种排外心理，加上他从灵性事务、神崇拜到民俗的广泛探究题材，很可能促成了其教说的流行；他本意是要“打动人心”（《古道大意》，HAZ: 第 1 卷，第 1 章，15）。
+  - id: 55
+    kind: body
+    source: |-
+      Atsutane championed the pleasures of the here-and-now—good food and wine, love and sexual passion—even querying why some long for the afterlife when the present is so blissful. Like Kamo no Mabuchi and Motoori Norinaga, Atsutane’s Kokugaku included the belief that persons in Japan are endowed as a birthright with True Hearts (*magokoro*) that make possible spontaneous conformity to the Way of the *kami* and restoration of an ancient social perfection in the present. Through prayer to specific deities, one could “learn from the kami” (*kaminarai*) in a manner that did not even require literacy.
+    step1: |-
+      笃胤推崇此时此地的快乐——美食美酒、爱情与性激情——甚至质问：既然当下如此幸福，为何有人还渴望来世。与贺茂真渊、本居宣长一样，笃胤的国学也包含这样的信念：日本人与生俱来就被赋予“真心”（magokoro），这使人能够自发顺应神之道，并在当下恢复古代的社会完善。通过向特定的神祈祷，人甚至可以“向神学习”（kaminarai），这种方式根本不要求识字。
+    step2: |-
+      笃胤推崇此时此地的快乐——美食美酒、爱情与性激情——甚至质问：既然当下如此幸福，为何有人还渴望来世。与贺茂真渊、本居宣长一样，笃胤的国学也包含这样的信念：日本人与生俱来就被赋予“真心”（magokoro），这使人能够自发顺应神之道，并在当下恢复古代的社会完善。通过向特定的神祈祷，人甚至可以“向神学习”（kaminarai），这种方式根本不要求识字。
+  - id: 56
+    kind: body
+    source: |-
+      Regarding the ancient past, Atsutane made a number of claims that went well beyond the near-paradisiac constructions of Kamo no Mabuchi and Motoori Norinaga, including perfect health (and ironic invention of the presumably unneeded Way of Medicine); an ancient native script prior to the incorporation of Chinese characters; population in ancient times by a race of Japanese giants; and the argument that the rest of the world was fashioned from inferior materials leftover after the pristine creation of Japan. At their worst these expressions of superiority became unsavory racialized critiques of Others who now included Europeans.
+    step1: |-
+      关于古代，笃胤提出了一系列远远超出贺茂真渊与本居宣长近乎天堂式构想的说法，包括：完美的健康（以及颇具讽刺意味地发明了想必并不需要的“医道”）；在引入汉字之前的一种古代本土文字；古代居住着一个日本巨人种族；以及这样一种论证：世界其余部分是用日本原初创造后剩下的劣等材料造成的。这些优越感表达在最坏的情况下，变成了对“他者”（此时已包括欧洲人）的令人反感的种族化批评。
+    step2: |-
+      关于古代，笃胤提出了一系列远远超出贺茂真渊与本居宣长近乎天堂式构想的说法，包括：完美的健康（以及颇具讽刺意味地发明了想必并不需要的“医道”）；在引入汉字之前的一种古代本土文字；古代居住着一个日本巨人种族；以及这样一种论证：世界其余部分是用日本原初创造后剩下的劣等材料造成的。这些优越感表达在最坏的情况下，变成了对“他者”（此时已包括欧洲人）的令人反感的种族化批评。
+  - id: 57
+    kind: body
+    source: |-
+      Atsutane endeavored to recast Motoori Norinaga’s gloomy assessment of what befalls humans when their earthly bodies perish. Where Norinaga followed *Kojiki* in presuming Yomi as the soul’s final resting spot, Atsutane taught that humans all become *kami* who proceed to a concealed world that in its essential aspects resembles the revealed world of the living. Atsutane took this eschatology a step further by extrapolating implications for the polity.
+    step1: |-
+      笃胤努力改写本居宣长关于人死后肉身消亡所遭遇命运的阴郁评估。宣长依循《古事记》，推定黄泉为灵魂最终的安息之处；笃胤则教导说，人死后都会成为神（kami），前往一个隐蔽世界，而这个世界在本质方面类似生者的显明世界。笃胤进一步推演这种末世论对政体的含义。
+    step2: |-
+      笃胤努力改写本居宣长关于人死后肉身消亡所遭遇命运的阴郁评估。宣长依循《古事记》，推定黄泉为灵魂最终的安息之处；笃胤则教导说，人死后都会成为神（kami），前往一个隐蔽世界，而这个世界在本质方面类似生者的显明世界。笃胤进一步推演这种末世论对政体的含义。
+  - id: 58
+    kind: body
+    source: |-
+      Atsutane repeatedly insisted upon Japan’s and the Japanese people’s superiority to other countries and peoples:
+    step1: |-
+      笃胤反复强调日本与日本民族优越于其他国家与民族：
+    step2: |-
+      笃胤反复强调日本与日本民族优越于其他国家与民族：
+  - id: 59
+    kind: quote
+    source: |-
+      > Since Japan has no match among other countries, and since both materially and in terms of human affairs it is superior to all other countries, the people of this land, because it is a divine land, have been automatically endowed with true hearts which since ancient times have been known as the “Japanese heart” (*Yamato gokoro*) or “Japanese spirit” (*Yamato damashii*; from *Kodō taii*, HAZ: vol. 1, ch.1, 3).
+    step1: |-
+      > 既然日本在其他国家中无与伦比，且无论在物质方面还是人事方面都优越于所有其他国家，那么此土之民，因为此土是神国，便自动被赋予真心；这种真心自古以来就被称为“大和心”（Yamato gokoro）或“大和魂”（Yamato damashii）。（《古道大意》，HAZ: 第 1 卷，第 1 章，3）
+    step2: |-
+      > 既然日本在其他国家中无与伦比，且无论在物质方面还是人事方面都优越于所有其他国家，那么此土之民，因为此土是神国，便自动被赋予真心；这种真心自古以来就被称为“大和心”（Yamato gokoro）或“大和魂”（Yamato damashii）。（《古道大意》，HAZ: 第 1 卷，第 1 章，3）
+  - id: 60
+    kind: body
+    source: |-
+      To Atsutane this in turn had implications for Japan’s destiny in the world: because Japan is
+    step1: |-
+      在笃胤看来，这又对日本在世界中的命运具有含义：因为日本是
+    step2: |-
+      在笃胤看来，这又对日本在世界中的命运具有含义：因为日本是
+  - id: 61
+    kind: quote
+    source: |-
+      > the ancestral country of the ten thousand countries… our great ruler is the great ruler of the ten thousand countries…, and the nature of the peace of mind that this provides is likewise superior to the peace of mind provided by other lands. (from *Tama no mihashira*, HAZ: vol. 2, ch.1, 89)
+    step1: |-
+      > 万国之宗国……我们的伟大统治者是万国的伟大统治者……，由此带来的安心，其性质也优越于其他土地所提供的安心。（《灵能真柱》，HAZ: 第 2 卷，第 1 章，89）
+    step2: |-
+      > 万国之宗国……我们的伟大统治者是万国的伟大统治者……，由此带来的安心，其性质也优越于其他土地所提供的安心。（《灵能真柱》，HAZ: 第 2 卷，第 1 章，89）
+  - id: 62
+    kind: body
+    source: |-
+      Before Atsutane, Shinto theologians and Kokugaku scholars said relatively little about the afterlife for human beings. Norinaga had concluded that after death everyone was destined to go to the filthy and unpleasant land of Yomi beneath the earth. In his seminal work, *August Pillar of the Soul* (*Tama no mihashira*) which he completed in 1812, however, Atsutane asserts the importance of knowing the destination of human souls after death and, thereby, made eschatology central to Kokugaku scholarship. Atsutane criticized his teacher Norinaga for having overlooked the evidence on the matter. After death human souls go neither to heaven nor the Yomi underworld, according to Atsutane, but rather it is certain concerning the souls of the Japanese,
+    step1: |-
+      在笃胤之前，神道神学家与国学者对人类来世的论述相对较少。宣长曾断定，人死后都注定前往地下污秽而不快的黄泉之国。然而，笃胤在 1812 年完成的代表作《灵能真柱》（Tama no mihashira）中，强调认识人死后灵魂归宿的重要性，从而使末世论成为国学研究的中心。笃胤批评其师宣长忽略了此事的证据。按笃胤之说，人死后灵魂既不上天堂，也不去黄泉地下；就日本人的灵魂而言，可以确定的是：
+    step2: |-
+      在笃胤之前，神道神学家与国学者对人类来世的论述相对较少。宣长曾断定，人死后都注定前往地下污秽而不快的黄泉之国。然而，笃胤在 1812 年完成的代表作《灵能真柱》（Tama no mihashira）中，强调认识人死后灵魂归宿的重要性，从而使末世论成为国学研究的中心。笃胤批评其师宣长忽略了此事的证据。按笃胤之说，人死后灵魂既不上天堂，也不去黄泉地下；就日本人的灵魂而言，可以确定的是：
+  - id: 63
+    kind: quote
+    source: |-
+      > from the purport of ancient legends and from modern examples that they remain eternally in Japan and serve in the realm of the dead governed by Ōkuninushi-no-kami. (*Tama no mihashira* in SJT: 45)
+    step1: |-
+      > 从古代传说的意旨与现代事例来看，他们永远留在日本，在由大国主神（Ōkuninushi-no-kami）统治的死者领域中侍奉。（《灵能真柱》，SJT: 45）
+    step2: |-
+      > 从古代传说的意旨与现代事例来看，他们永远留在日本，在由大国主神（Ōkuninushi-no-kami）统治的死者领域中侍奉。（《灵能真柱》，SJT: 45）
+  - id: 64
+    kind: body
+    source: |-
+      This, in turn, had implications for the polity, since in the revealed world one is subject to the emperor, but in the concealed world one becomes a ghostly spirit, and one’s loyalty transfers to Ōkuninushi-no-kami. Traditionally, this deity had been worshiped as an “earthly god” (*kunitsu kami*) and ruler over the Central Land of Reed Plains (*Ashihara no nakatsu kuni*), and yet Atsutane identified Ōkuninushi as lord of the *kakuriyo* realm whom souls of the dead were expected to serve faithfully. Atsutane describes the spiritual realm of *yūmeikai* or *kakuriyo* (幽冥界／幽冥) as dark and, therefore, invisible to those inhabiting the world of the living, though those in the spiritual realm could freely see the realm of the living. Because the invisible *kakuriyo* and visible realm of the living occupied common space, it was believed that souls of the dead dwelt near graves or shrines from where they watched over and offered protection to their surviving descendants.
+    step1: |-
+      这又对政体具有含义：在显明世界中，人臣属于天皇；但在隐蔽世界中，人成为幽灵，忠诚转移到大国主神。传统上，这位神被尊为“国津神”（kunitsu kami），是苇原中国（Ashihara no nakatsu kuni）的统治者；然而笃胤把大国主神认定为“隐世”（kakuriyo）领域之主，死者的灵魂应虔诚侍奉他。笃胤把“幽冥界”（yūmeikai）或“隐世”（kakuriyo，原文并作“幽冥界／幽冥”）描述为黑暗的，因此对生活在生者世界中的人不可见；不过灵界中的存在可以自由看见生者世界。由于不可见的隐世与可见的生者世界占据共同空间，人们相信死者的灵魂居住在坟墓或神社附近，从那里守望并保护在世的子孙。
+    step2: |-
+      这又对政体具有含义：在显明世界中，人臣属于天皇；但在隐蔽世界中，人成为幽灵，忠诚转移到大国主神。传统上，这位神被尊为“国津神”（kunitsu kami），是苇原中国（Ashihara no nakatsu kuni）的统治者；然而笃胤把大国主神认定为“隐世”（kakuriyo）领域之主，死者的灵魂应虔诚侍奉他。笃胤把“幽冥界”（yūmeikai）或“隐世”（kakuriyo，原文并作“幽冥界／幽冥”）描述为黑暗的，因此对生活在生者世界中的人不可见；不过灵界中的存在可以自由看见生者世界。由于不可见的隐世与可见的生者世界占据共同空间，人们相信死者的灵魂居住在坟墓或神社附近，从那里守望并保护在世的子孙。
+  - id: 65
+    kind: body
+    source: |-
+      In his concern with eschatology, fertility, the affective realm, the supernatural and cosmology, Atsutane moved Kokugaku in distinctively religious directions, and by jettisoning the arduous philological exegesis of forebears like Kamo no Mabuchi and Motoori Norinaga, Atsutane made the nativist spirituality of Kokugaku immeasurably more accessible, with a special appeal directed toward the farmers who comprised some 80% of the population during his lifetime.
+    step1: |-
+      笃胤关注末世论、生育、情感领域、超自然与宇宙论，把国学引向具有鲜明宗教性的方向；他又抛弃贺茂真渊、本居宣长等前辈艰深的文献学释义，使国学的本土主义灵性变得无比平易近人，尤其吸引了他那个时代占人口约 80% 的农民。
+    step2: |-
+      笃胤关注末世论、生育、情感领域、超自然与宇宙论，把国学引向具有鲜明宗教性的方向；他又抛弃贺茂真渊、本居宣长等前辈艰深的文献学释义，使国学的本土主义灵性变得无比平易近人，尤其吸引了他那个时代占人口约 80% 的农民。
+  - id: 66
+    kind: heading
+    source: |-
+      ### 4.2 *Kokugaku* in the *Kuni* (Provinces)
+    step1: |-
+      ### 4.2 诸国（地方）中的国学
+    step2: |-
+      ### 4.2 诸国（地方）中的国学
+  - id: 67
+    kind: heading
+    source: |-
+      #### Miyahiro Sadao (1797–1858)
+    step1: |-
+      #### 宫贞雄（1797—1858）
+    step2: |-
+      #### 宫贞雄（1797—1858）
+  - id: 68
+    kind: body
+    source: |-
+      The Hirata academy had attracted over 500 disciples during Atsutane’s lifetime and over 4,200 total disciples by the early years of the Meiji period including posthumous disciples who had joined after the master’s death in 1843. One of the major centers of Hirata disciples was in Shimōsa province of today’s northern Chiba and Ibaraki prefectures, whose registrants numbered over 200 by the time of the Meiji Restoration. Members of the Hirata family visited Shimōsa—Atsutane gave lectures, while adopted son and administrator of the academy, Hirata Kanetane (1799–1880), raised funds for publishing.
+    step1: |-
+      平田学堂在笃胤生前吸引了 500 多名门人，到明治初年，包括 1843 年笃胤去世后加入的门人在内，门人总数超过 4,200 人。平田门人的一个主要中心位于下总国，即今日千叶县北部与茨城县一带；到明治维新时，该地注册门人已超过 200 人。平田家族成员曾访问下总——笃胤亲自讲学，其养子兼学堂管理者平田铉胤（1799—1880）则筹集出版资金。
+    step2: |-
+      平田学堂在笃胤生前吸引了 500 多名门人，到明治初年，包括 1843 年笃胤去世后加入的门人在内，门人总数超过 4,200 人。平田门人的一个主要中心位于下总国，即今日千叶县北部与茨城县一带；到明治维新时，该地注册门人已超过 200 人。平田家族成员曾访问下总——笃胤亲自讲学，其养子兼学堂管理者平田铉胤（1799—1880）则筹集出版资金。
+  - id: 69
+    kind: body
+    source: |-
+      The result was the recruitment of many disciples, including Miyahiro Sadao (1797–1858) who himself registered with the academy in 1826. Sadao had overcome excessive drinking and corruption and transformed himself into a hardworking and respected village headman (*nanushi*) of Matsuzawa village. A self-proclaimed “potato-digging headman”, Sadao reclaimed agricultural land, repaired roads, and grew medicinal herbs. Later that same year of 1826, the Hirata family began to publish several agricultural manuals beginning with Sadao’s *Essentials on Agriculture* or *Nōgyō yōshū*, which offers instruction to farmers on the practice and profitability of planting. The Hirata academy facilitated the publishing of hundreds of copies of such farming manuals to meet a growing demand in agricultural communities, while Sadao and other disciples contributed capital. *Records of Plant Seed Selection* or *Sōmoku tane erami*, also authored by Sadao, explains plant gender and argues that planting female seeds would lead to a large harvest.
+    step1: |-
+      结果，学堂招募到许多门人，其中包括 1826 年亲自注册入学的宫贞雄（1797—1858）。贞雄曾克服酗酒与堕落，把自己改造成松泽村一位勤勉而受人尊敬的村长（nanushi）。他自称“挖薯村长”，开垦农田、修路并种植药草。就在同年稍后，平田家族开始出版若干农业手册，第一部便是贞雄的《农业要集》（Nōgyō yōshū），教导农民种植的实践与收益。平田学堂推动这类农书印行数百册，以满足农业社区日益增长的需求，贞雄与其他门人则出资襄助。贞雄还撰有《草木种选》（Sōmoku tane erami），解释植物的性别，并主张播下雌性种子会带来丰收。
+    step2: |-
+      结果，学堂招募到许多门人，其中包括 1826 年亲自注册入学的宫贞雄（1797—1858）。贞雄曾克服酗酒与堕落，把自己改造成松泽村一位勤勉而受人尊敬的村长（nanushi）。他自称“挖薯村长”，开垦农田、修路并种植药草。就在同年稍后，平田家族开始出版若干农业手册，第一部便是贞雄的《农业要集》（Nōgyō yōshū），教导农民种植的实践与收益。平田学堂推动这类农书印行数百册，以满足农业社区日益增长的需求，贞雄与其他门人则出资襄助。贞雄还撰有《草木种选》（Sōmoku tane erami），解释植物的性别，并主张播下雌性种子会带来丰收。
+  - id: 70
+    kind: body
+    source: |-
+      In 1832, Sadao completed *Thesis on National Profit* or *Kokueki honron*. For the sake of the national economy, Sadao uses Atsutane’s teachings as a call to revere and worship *the kishin* spirits, who have the will and power to create prosperity but, when angered, will become wrathful and bring about misfortune (KH: 292). He writes:
+    step1: |-
+      1832 年，贞雄完成《国益本论》（Kokueki honron）。为了国民经济，贞雄借助笃胤的教说，号召敬奉鬼神（kishin）；这些鬼神有意志与力量创造繁荣，但一旦被激怒，就会发怒并带来灾祸（KH: 292）。他写道：
+    step2: |-
+      1832 年，贞雄完成《国益本论》（Kokueki honron）。为了国民经济，贞雄借助笃胤的教说，号召敬奉鬼神（kishin）；这些鬼神有意志与力量创造繁荣，但一旦被激怒，就会发怒并带来灾祸（KH: 292）。他写道：
+  - id: 71
+    kind: quote
+    source: |-
+      > First, a country’s decline is the result of people’s being unjust in mind and carrying out crooked behavior, as well as staining their minds, staining their bodies, and staining their households. It is a result of them turning their backs on the hearts of *kishin* spirits of heaven and earth and, thereby, escaping their grace. Moreover, in years of bad harvest and famine, or encountering calamities such as fires and epidemic, people dwindle and their fortunes shrink. A country’s decline all results from such rebuke from the *kishin* spirits. (KH: 292)
+    step1: |-
+      > 首先，一国的衰败，源于人心不义、行为不正，以及心受污、身受污、家受污。这也源于人们背弃天地鬼神之心，从而逃离其恩典。再者，在歉收与饥荒之年，或遭遇火灾、瘟疫等灾祸时，人口减少，财富萎缩。一国的衰败都源于鬼神的这种责罚。（KH: 292）
+    step2: |-
+      > 首先，一国的衰败，源于人心不义、行为不正，以及心受污、身受污、家受污。这也源于人们背弃天地鬼神之心，从而逃离其恩典。再者，在歉收与饥荒之年，或遭遇火灾、瘟疫等灾祸时，人口减少，财富萎缩。一国的衰败都源于鬼神的这种责罚。（KH: 292）
+  - id: 72
+    kind: body
+    source: |-
+      Atsutane is credited for popularizing Kokugaku among agriculturalists across rural Japan by linking their mundane farm work with the Ancient Way, valuing their labor as service to the gods. In Matsuzawa, Sadao was one Hirata follower whose writings and leadership equated agriculturalist labor of the peasant masses with sacred service to the gods.
+    step1: |-
+      笃胤把农人日常的农活与“古道”联系起来，把他们的劳动珍视为对神的侍奉，因而被认为在日本各地农村的农业者中普及了国学。在松泽，贞雄正是这样一位平田信徒：他以著作与领导，把农民大众的农业劳动等同于对神的神圣侍奉。
+    step2: |-
+      笃胤把农人日常的农活与“古道”联系起来，把他们的劳动珍视为对神的侍奉，因而被认为在日本各地农村的农业者中普及了国学。在松泽，贞雄正是这样一位平田信徒：他以著作与领导，把农民大众的农业劳动等同于对神的神圣侍奉。
+  - id: 73
+    kind: body
+    source: |-
+      According to Sadao, another key to achieving the goal of national prosperity was to educate peasants. He laments the state and availability of agricultural education:
+    step1: |-
+      在贞雄看来，实现国家繁荣目标的另一关键在教育农民。他哀叹农业教育的状况与可得性：
+    step2: |-
+      在贞雄看来，实现国家繁荣目标的另一关键在教育农民。他哀叹农业教育的状况与可得性：
+  - id: 74
+    kind: quote
+    source: |-
+      > Furthermore, knowledge or ignorance in agriculture, or the skill or lack of skill greatly affects a country’s profit and loss. Therefore, I say, “agriculture is the foundation of the country”, because it is an industry which cannot be neglected. Yet, the general tendency is that there are few skilled agriculturalists and many unskilled farmers. This is precisely because there are no expert agricultural teachers. If those lords (*ryōshu*) issued orders, and selected agriculturalists knowledgeable about horticulture and appointed them as agricultural teachers who educated those unskilled farmers, this would surely contribute to that national profit. (KH: 292)
+    step1: |-
+      > 再者，农业上的有知或无知，以及技术的有无，极大地影响一国的盈亏。因此我说，“农业是国家的根基”，因为它是一门不可忽视的产业。然而，普遍的趋势是熟练的农业者少，不熟练的农夫多。这恰恰是因为没有专业的农业教师。如果那些领主（ryōshu）下令，选拔通晓园艺的农业者，任命他们为农业教师，去教育那些不熟练的农夫，这无疑会有助于国家利益。（KH: 292）
+    step2: |-
+      > 再者，农业上的有知或无知，以及技术的有无，极大地影响一国的盈亏。因此我说，“农业是国家的根基”，因为它是一门不可忽视的产业。然而，普遍的趋势是熟练的农业者少，不熟练的农夫多。这恰恰是因为没有专业的农业教师。如果那些领主（ryōshu）下令，选拔通晓园艺的农业者，任命他们为农业教师，去教育那些不熟练的农夫，这无疑会有助于国家利益。（KH: 292）
+  - id: 75
+    kind: body
+    source: |-
+      As an experienced farmer himself, Sadao asserts the need for proper training, and the farming manuals he wrote and helped to publish were meant to contribute to this purpose.
+    step1: |-
+      贞雄本人是经验丰富的农夫，他主张需要适当训练；他所撰写并协助出版的农书，正是为此目的。
+    step2: |-
+      贞雄本人是经验丰富的农夫，他主张需要适当训练；他所撰写并协助出版的农书，正是为此目的。
+  - id: 76
+    kind: body
+    source: |-
+      The influence of Hirata Atsutane’s theories on the invisible *kakuriyo* realm of spirits as articulated in the *August Pillar of the Spirit* (*Tama no mihashira*) and *New Treatise on Spirits* (*Kishin shinron*) surfaces in Sadao’s writings. Sadao reaffirms the theories asserted by Atsutane that divine spirits which dwell and act in the *kakuriyo* realm also intervene in the lives of the people living in this visible world (*arahaniyo*). Sadao observes that the kami look upon human beings and see their good and bad, unjust and just, and even perceive the thoughts within their minds. He points to the ancient accounts of the divine age which state that good things are born out of pure and bright matter, while bad things result from filth. When the state is stained and the people are also stained, the *kishin* spirits are angered, and calamities result in the world.
+    step1: |-
+      平田笃胤关于不可见的隐世灵界的理论，见于《灵能真柱》（Tama no mihashira）与《新鬼神论》（Kishin shinron），其影响在贞雄的著作中显现。贞雄重申笃胤的主张：居住在隐世并在其中行动的神灵，也会干预生活在可见世界（显世，arahaniyo）中的人。贞雄观察到，神俯视人类，看见他们的善恶、不义与正义，甚至察知他们心中的念头。他援引神代的古代记载，指出善物生于清净明亮之物，恶物则源于污秽。当国家受污、人民也受污时，鬼神发怒，世间便产生灾祸。
+    step2: |-
+      平田笃胤关于不可见的隐世灵界的理论，见于《灵能真柱》（Tama no mihashira）与《新鬼神论》（Kishin shinron），其影响在贞雄的著作中显现。贞雄重申笃胤的主张：居住在隐世并在其中行动的神灵，也会干预生活在可见世界（显世，arahaniyo）中的人。贞雄观察到，神俯视人类，看见他们的善恶、不义与正义，甚至察知他们心中的念头。他援引神代的古代记载，指出善物生于清净明亮之物，恶物则源于污秽。当国家受污、人民也受污时，鬼神发怒，世间便产生灾祸。
+  - id: 77
+    kind: body
+    source: |-
+      Sadao asserts his thesis,
+    step1: |-
+      贞雄陈述其论点：
+    step2: |-
+      贞雄陈述其论点：
+  - id: 78
+    kind: quote
+    source: |-
+      > Thus, when the actions of these people are rectified and are pleasing to the hearts of the gods so they avoid calamities, all things see no decline, and the people and fortunes are abundant throughout the country. This, therefore, is the national profit. (KH: 307)
+    step1: |-
+      > 因此，当这些人的行为得到矫正，令神心喜悦，从而避免灾祸时，万物都不衰败，全国人口与财富丰盈。这，就是国家利益。（KH: 307）
+    step2: |-
+      > 因此，当这些人的行为得到矫正，令神心喜悦，从而避免灾祸时，万物都不衰败，全国人口与财富丰盈。这，就是国家利益。（KH: 307）
+  - id: 79
+    kind: body
+    source: |-
+      He advocates appointing people attuned to the Way and virtue as teachers to instruct local lords (*myōshu*) and terakoya school teachers on proper education, so they can then instruct the people—men and women, young and old. Thus, he hoped that many would return to the “simplicity” of the ancient peoples as described by Atsutane, live by the Way, and respond to the heavenly and earthly *kishin* spirits. This would then result in stability of the state, no calamity, population growth, increase in riches, development of lands, and robust security. This would result in Japan being a prosperous imperial country. Sadao asserts that Imperial Japan would be invincible in the world and subjugate barbarian nations, as it added to its own riches.
+    step1: |-
+      他主张任命通达道与德的人为师，向地方名主（myōshu）与寺子屋教师讲授何为适当教育，以便他们再去教导民众——无论男女老少。于是，他希望许多人回归笃胤所描述的古代人的“质朴”，依道而生活，并回应天地鬼神。这将带来国家稳定、无灾祸、人口增长、财富增加、土地开发与稳固的安全。这将使日本成为一个繁荣的皇国。贞雄断言，皇国日本将因自身财富的增长而在世界上无敌，并征服蛮夷诸国。
+    step2: |-
+      他主张任命通达道与德的人为师，向地方名主（myōshu）与寺子屋教师讲授何为适当教育，以便他们再去教导民众——无论男女老少。于是，他希望许多人回归笃胤所描述的古代人的“质朴”，依道而生活，并回应天地鬼神。这将带来国家稳定、无灾祸、人口增长、财富增加、土地开发与稳固的安全。这将使日本成为一个繁荣的皇国。贞雄断言，皇国日本将因自身财富的增长而在世界上无敌，并征服蛮夷诸国。
+  - id: 80
+    kind: heading
+    source: |-
+      ### 4.3 Female *Kokugakusha*
+    step1: |-
+      ### 4.3 女性国学者
+    step2: |-
+      ### 4.3 女性国学者
+  - id: 81
+    kind: heading
+    source: |-
+      #### Matsuo Taseko (1811–1894)
+    step1: |-
+      #### 松尾多势子（1811—1894）
+    step2: |-
+      #### 松尾多势子（1811—1894）
+  - id: 82
+    kind: body
+    source: |-
+      Shinano province of present-day Nagano prefecture was home to another major agricultural community of Hirata disciples which totaled over 630 members. This group featured one of only twenty-nine female disciples who registered with the national academy. Matsuo Taseko (1811–1894) was a peasant woman of the Ina Valley who worked in farming and sericulture. She was remarkably well educated in the Japanese classics and poetic tradition and composed *waka* poetry. Through her travels and interactions with important political men, Taseko participated in significant events of the late Tokugawa period and Meiji Restoration. Following the arrival of U.S. Commodore Matthew C. Perry’s “Black Ships” and the “opening” of Japan’s ports to Western vessels, Taseko travelled to Edo in 1855 where she interacted with the Daimyo of the Takasu domain, Matsudaira Yoshitatsu (1824–83), with whom she probably discussed poetry and politics. While in Kyoto for six months from 1862 to 1863, Taseko conversed with prolific Tsuwano domain nativist Fukuba Bisei (1831–1907) and Hirata Kanetane, and even played a part in delivering a copy of Atsutane’s *Lectures on Ancient History* (*Koshiden*) to Lord Sanjō. In her second visit to Kyoto in 1868, Taseko used her connections and influence to help *samurai* establish credentials as imperial loyal subjects, and she eventually gained a position in the household of court noble and Meiji leader, Lord Iwakura Tomomi (1825–83).
+    step1: |-
+      信浓国，即今日长野县，是平田门人的另一大农业社区所在地，成员总数超过 630 人。这个群体中有一位女门人，她是全国学堂注册的仅二十九名女门人之一。松尾多势子（1811—1894）是伊那谷的一位农妇，从事农耕与养蚕。她在日本古典与诗歌传统方面受过极好的教育，并能创作和歌。通过旅行以及与重要政治人物的交往，多势子参与了德川末期与明治维新的重大事件。美国海军准将马修·佩里（Matthew C. Perry）的“黑船”到来、日本港口对西方船只“开港”之后，多势子于 1855 年前往江户，与高须藩的大名松平义建（1800—1862）②交往；她与松平大概讨论过诗歌与政治。1862 至 1863 年在京都逗留六个月期间，多势子与著作宏富的津和野藩本土主义者福羽美静（1831—1907）及平田铉胤交谈，甚至参与把笃胤《古史传》（Koshiden）的一部送到三条卿（Sanjō）手中。1868 年第二次访问京都时，多势子利用自己的人脉与影响，帮助武士确立作为皇室忠臣的资格，最终在朝廷贵族、明治领袖岩仓具视（1825—1883）家中获得职位。
+    step2: |-
+      信浓国，即今日长野县，是平田门人的另一大农业社区所在地，成员总数超过 630 人。这个群体中有一位女门人，她是全国学堂注册的仅二十九名女门人之一。松尾多势子（1811—1894）是伊那谷的一位农妇，从事农耕与养蚕。她在日本古典与诗歌传统方面受过极好的教育，并能创作和歌。通过旅行以及与重要政治人物的交往，多势子参与了德川末期与明治维新的重大事件。美国海军准将马修·佩里（Matthew C. Perry）的“黑船”到来、日本港口对西方船只“开港”之后，多势子于 1855 年前往江户，与高须藩的大名松平义建（1800—1862）②交往；她与松平大概讨论过诗歌与政治。1862 至 1863 年在京都逗留六个月期间，多势子与著作宏富的津和野藩本土主义者福羽美静（1831—1907）及平田铉胤交谈，甚至参与把笃胤《古史传》（Koshiden）的一部送到三条卿（Sanjō）手中。1868 年第二次访问京都时，多势子利用自己的人脉与影响，帮助武士确立作为皇室忠臣的资格，最终在朝廷贵族、明治领袖岩仓具视（1825—1883）家中获得职位。
+  - id: 83
+    kind: body
+    source: |-
+      It was through her *waka* poetry that Taseko voiced her loyalty to the imperial court and the cause of the Imperial Restoration. She expressed her ardent patriotism in verses like the following:
+    step1: |-
+      多势子正是通过和歌表达她对朝廷的忠诚与皇权复兴事业的拥护。她在如下和歌中表达了炽热的爱国心：
+    step2: |-
+      多势子正是通过和歌表达她对朝廷的忠诚与皇权复兴事业的拥护。她在如下和歌中表达了炽热的爱国心：
+  - id: 84
+    kind: table
+    source: |-
+      | Even though I am not worthy to be counted | Sono michi ni |
+      | --- | --- |
+      | among the mighty warriors | idete tsukauru |
+      | who go out to serve | mononofu no |
+      | on that way | kasunarazu tomo |
+      | graced with | o-nakata no |
+      | the departed souls | kami no mitama wo |
+      | of the imperial ancestors | tamawarite |
+      | I shout bravely | Yamato kokoro wo |
+      | to enflame | furi okoshi |
+      | true Japanese hearts. | isami takebite |
+      | (quoted in Walthall 1998: 229)[^walthall-1998] |   |
+    step1: |-
+      表 3
+      
+      | 纵然我不配 | Sono michi ni |
+      | --- | --- |
+      | 列入威武武士 | idete tsukauru |
+      | 之列——他们走上 | mononofu no |
+      | 那条路去侍奉 | kasunarazu tomo |
+      | 蒙受 | o-nakata no |
+      | 逝去之灵 | kami no mitama wo |
+      | 皇祖的恩泽 | tamawarite |
+      | 我也要勇敢呐喊 | Yamato kokoro wo |
+      | 燃起 | furi okoshi |
+      | 真正的日本之心。 | isami takebite |
+      | （转引自 Walthall 1998: 229）[^walthall-1998] |   |
+    step2: |-
+      表 3
+      
+      | 纵然我不配 | Sono michi ni |
+      | --- | --- |
+      | 列入威武武士 | idete tsukauru |
+      | 之列——他们走上 | mononofu no |
+      | 那条路去侍奉 | kasunarazu tomo |
+      | 蒙受 | o-nakata no |
+      | 逝去之灵 | kami no mitama wo |
+      | 皇祖的恩泽 | tamawarite |
+      | 我也要勇敢呐喊 | Yamato kokoro wo |
+      | 燃起 | furi okoshi |
+      | 真正的日本之心。 | isami takebite |
+      | （转引自 Walthall 1998: 229）[^walthall-1998] |   |
+  - id: 85
+    kind: body
+    source: |-
+      Like many of Taseko’s verses, this poem expresses her reverence for soldiers who served the imperial court, even to the point of death. She evokes the memory of such figures like the samurai general Kusunoki Masashige (1294–1336) who in loyal support of Emperor Go-Daigo led his outnumbered army against the forces of Ashikaga Takauji at the Battle of Minatogawa in 1336. There Masashige faced defeat and committed ritual suicide. Taseko joined a growing number of imperial loyalists in the late-Tokugawa years including fellow Hirata disciples. In other verses, she lamented the sale of silk to foreign countries, complaining that she would rather reject quick profits from foreign trade than sell silk to “barbarians”.
+    step1: |-
+      像多势子的许多和歌一样，这首诗歌表达了她对侍奉朝廷、乃至赴死之武士的崇敬。她追念武士将军楠木正成（1294—1336）之类的人物：1336 年，正成忠诚支持后醍醐天皇，率领寡不敌众的军队在凑川之战中对抗足利尊氏的军队。正成在那里面临失败，切腹自尽。多势子加入了德川末期日益壮大的勤王派，其中包括平田同门。在另一些和歌中，她哀叹把生丝卖给外国，抱怨自己宁愿拒绝对外贸易的眼前之利，也不愿把生丝卖给“蛮夷”。
+    step2: |-
+      像多势子的许多和歌一样，这首诗歌表达了她对侍奉朝廷、乃至赴死之武士的崇敬。她追念武士将军楠木正成（1294—1336）之类的人物：1336 年，正成忠诚支持后醍醐天皇，率领寡不敌众的军队在凑川之战中对抗足利尊氏的军队。正成在那里面临失败，切腹自尽。多势子加入了德川末期日益壮大的勤王派，其中包括平田同门。在另一些和歌中，她哀叹把生丝卖给外国，抱怨自己宁愿拒绝对外贸易的眼前之利，也不愿把生丝卖给“蛮夷”。
+  - id: 86
+    kind: body
+    source: |-
+      As a poet who was well travelled and interacted with important daimyo leaders and courtiers, Taseko expressed her admiration for men who devoted themselves to the cause of imperial loyalism, while lamenting that she was held back because she was a woman:
+    step1: |-
+      作为一名游历广泛、与重要大名及廷臣交往的诗人，多势子表达了对献身勤王事业的男子的钦佩，同时哀叹自己身为女子而受到限制：
+    step2: |-
+      作为一名游历广泛、与重要大名及廷臣交往的诗人，多势子表达了对献身勤王事业的男子的钦佩，同时哀叹自己身为女子而受到限制：
+  - id: 87
+    kind: table
+    source: |-
+      | How awful | Masurao no |
+      | --- | --- |
+      | to have the ardent heart | kokorobayare to |
+      | of a manly man | taoyame no |
+      | and the useless body | kai naki mi koso |
+      | of a weak woman. | kanashi kari keri |
+      | (quoted in Walthall 1998: 231)[^walthall-1998] |   |
+    step1: |-
+      表 4
+      
+      | 多么可悲 | Masurao no |
+      | --- | --- |
+      | 怀有炽热之心 | kokorobayare to |
+      | 身为男子汉 | taoyame no |
+      | 却拖着无用之身 | kai naki mi koso |
+      | 一个柔弱女子。 | kanashi kari keri |
+      | （转引自 Walthall 1998: 231）[^walthall-1998] |   |
+    step2: |-
+      表 4
+      
+      | 多么可悲 | Masurao no |
+      | --- | --- |
+      | 怀有炽热之心 | kokorobayare to |
+      | 身为男子汉 | taoyame no |
+      | 却拖着无用之身 | kai naki mi koso |
+      | 一个柔弱女子。 | kanashi kari keri |
+      | （转引自 Walthall 1998: 231）[^walthall-1998] |   |
+  - id: 88
+    kind: body
+    source: |-
+      The Hirata academy was not known for recruiting women or actively welcoming them into the school, and their percentage of female followers was significantly less than in the schools of Kamo no Mabuchi and Motoori Norinaga. Regardless, Taseko’s actions demonstrate her role in the events of the Restoration, as well as highlight the opportunities which the Hirata academy provided her to interact with notable political figures and to have her voice heard by them and her fellow Kokugaku students.
+    step1: |-
+      平田学堂并不以招收女性或积极欢迎女性入学著称，其女性追随者的比例也显著低于贺茂真渊与本居宣长的学堂。多势子的行动显示了她在维新事件中的角色，也凸显了平田学堂为她提供的机会：与显要政治人物交往，并让这些人物与平田学堂的同学听到她的声音。
+    step2: |-
+      平田学堂并不以招收女性或积极欢迎女性入学著称，其女性追随者的比例也显著低于贺茂真渊与本居宣长的学堂。多势子的行动显示了她在维新事件中的角色，也凸显了平田学堂为她提供的机会：与显要政治人物交往，并让这些人物与平田学堂的同学听到她的声音。
+  - id: 89
+    kind: heading
+    source: |-
+      ### 4.4 Hirata Disciples in the Northeast
+    step1: |-
+      ### 4.4 东北的平田门人
+    step2: |-
+      ### 4.4 东北的平田门人
+  - id: 90
+    kind: heading
+    source: |-
+      #### Hirao Rosen (1808–1880) and Tsuruya Ariyo (1808–1871)
+    step1: |-
+      #### 平尾鲁仙（1808—1880）与鹤屋有猷（1808—1871）
+    step2: |-
+      #### 平尾鲁仙（1808—1880）与鹤屋有猷（1808—1871）
+  - id: 91
+    kind: body
+    source: |-
+      Situated at the northern edge of Honshū were the Tsugaru group of Hirata disciples living in Hirosaki castle town of Hirosaki (or Tsugaru) domain. They were among the enthusiastic followers of Atsutane’s teachings on spirits and the spirit world of *kakuriyo* or *yūmeikai*. Of the eighteen students who registered with the academy from Hirosaki, group leader and merchant-class poet Tsuruya Ariyo (1808–71), along with classmate and friend Hirao Rosen (1808–80), a merchant-class painter and scholar, were especially interested in the realm of spirits that affect the visible world of human beings.
+    step1: |-
+      在本州北端，居住着平田门人的津轻群体，他们生活在弘前（或津轻）藩的城下町弘前。他们热切追随笃胤关于神灵以及隐世（kakuriyo）或幽冥界（yūmeikai）灵界的教说。在从弘前注册入学堂的十八名学生中，群体领袖、町人出身的诗人鹤屋有猷（1808—1871），与同窗好友、町人出身的画家兼学者平尾鲁仙（1808—1880），尤其关注影响人类可见世界的神灵领域。
+    step2: |-
+      在本州北端，居住着平田门人的津轻群体，他们生活在弘前（或津轻）藩的城下町弘前。他们热切追随笃胤关于神灵以及隐世（kakuriyo）或幽冥界（yūmeikai）灵界的教说。在从弘前注册入学堂的十八名学生中，群体领袖、町人出身的诗人鹤屋有猷（1808—1871），与同窗好友、町人出身的画家兼学者平尾鲁仙（1808—1880），尤其关注影响人类可见世界的神灵领域。
+  - id: 92
+    kind: body
+    source: |-
+      Rosen’s most important scholarly writings are devoted to introducing the strange and mysterious phenomena witnessed in his castle town and neighboring villages and landscape. His *New Treatise on the Spirit Realm* (*Yūfu shinron*) completed in 1865 cites the teachings of Atsutane on the invisible *kakuriyo* spirit realm and utilizes these to explain previously inexplicable events in his community. Rosen asserts such objectives of his most seminal work:
+    step1: |-
+      鲁仙最重要的学术著作，致力于介绍他在城下町及邻近村落与山川中所见的奇异神秘现象。他于 1865 年完成的《幽府新论》（Yūfu shinron），援引笃胤关于不可见隐世灵界的教说，并用这些教说解释其社区中先前无法解释的事件。鲁仙如此陈述其代表作的目标：
+    step2: |-
+      鲁仙最重要的学术著作，致力于介绍他在城下町及邻近村落与山川中所见的奇异神秘现象。他于 1865 年完成的《幽府新论》（Yūfu shinron），援引笃胤关于不可见隐世灵界的教说，并用这些教说解释其社区中先前无法解释的事件。鲁仙如此陈述其代表作的目标：
+  - id: 93
+    kind: quote
+    source: |-
+      > I write all that I have collected from here and there over the years regarding matters of spirits (*kishin*), and wish to show it to my friends, people who are unaware of gods (*kami*), and reveal to them the notable evidence of their great spiritual power, which must be feared and respected … (from *Yūfu shinron*, quoted in Fujiwara 2021: 145)[^fujiwara-2021]
+    step1: |-
+      > 我写下多年来从各处搜集到的关于鬼神（kishin）之事的全部材料，希望把它展示给友人，展示给那些不知神（kami）的人，向他们揭示鬼神伟大灵力的显著证据——鬼神必须受到敬畏……（《幽府新论》，转引自 Fujiwara 2021: 145）[^fujiwara-2021]
+    step2: |-
+      > 我写下多年来从各处搜集到的关于鬼神（kishin）之事的全部材料，希望把它展示给友人，展示给那些不知神（kami）的人，向他们揭示鬼神伟大灵力的显著证据——鬼神必须受到敬畏……（《幽府新论》，转引自 Fujiwara 2021: 145）[^fujiwara-2021]
+  - id: 94
+    kind: body
+    source: |-
+      In *New Treatise on the Spirit Realm*, Rosen attributes sightings of the deceased to the actions of the souls of these dead. Moreover, he reasons that thunder and lightning are the work of deities.
+    step1: |-
+      在《幽府新论》中，鲁仙把见到死者的现象归因于死者灵魂的作用。此外，他推断雷电是神灵的作为。
+    step2: |-
+      在《幽府新论》中，鲁仙把见到死者的现象归因于死者灵魂的作用。此外，他推断雷电是神灵的作为。
+  - id: 95
+    kind: body
+    source: |-
+      Likewise, Ariyo relies on Atsutane’s theories of the invisible other world to explain how human lives and the local land are governed by spirits. Ariyo’s *waka* poems express reverence for the deities of the Japanese tradition who protect and rule over Mount Iwaki and the surrounding terrain. He asserts the reality of their spirit realm in the following verses:
+    step1: |-
+      同样，有猷借助笃胤关于不可见他界的理论，解释人类生活与乡土如何受神灵支配。有猷的和歌表达了对日本传统中保护并统治岩木山及周边地形的神灵的崇敬。他在下列和歌中肯定其灵界的真实：
+    step2: |-
+      同样，有猷借助笃胤关于不可见他界的理论，解释人类生活与乡土如何受神灵支配。有猷的和歌表达了对日本传统中保护并统治岩木山及周边地形的神灵的崇敬。他在下列和歌中肯定其灵界的真实：
+  - id: 96
+    kind: table
+    source: |-
+      | Though invisible | Tadabito no |
+      | --- | --- |
+      | to the eye of common people, | me ni wa mienedo |
+      | how can one doubt | Iwaki ne no |
+      | the spirit realm of gods | kami no yūfu wo |
+      | of the Iwaki peaks? | utagau beshi ya |
+      | (from *Iwaki san sanbyaku shu*, quoted in Fujiwara 2021: 159)[^fujiwara-2021] |   |
+    step1: |-
+      表 5
+      
+      | 虽然肉眼 | Tadabito no |
+      | --- | --- |
+      | 看不见 | me ni wa mienedo |
+      | 但怎能怀疑 | Iwaki ne no |
+      | 岩木山巅 | kami no yūfu wo |
+      | 神灵之界？ | utagau beshi ya |
+      | （《岩木山三百首》，转引自 Fujiwara 2021: 159）[^fujiwara-2021] |   |
+    step2: |-
+      表 5
+      
+      | 虽然肉眼 | Tadabito no |
+      | --- | --- |
+      | 看不见 | me ni wa mienedo |
+      | 但怎能怀疑 | Iwaki ne no |
+      | 岩木山巅 | kami no yūfu wo |
+      | 神灵之界？ | utagau beshi ya |
+      | （《岩木山三百首》，转引自 Fujiwara 2021: 159）[^fujiwara-2021] |   |
+  - id: 97
+    kind: body
+    source: |-
+      In his seminal treatise, *Enjoyment Visible and Invisible* or *Ken’yū rakuron*, completed in 1867, Ariyo argues that these deities should be revered, worshiped, and served not only during one’s lifetime, but even after death when people become spirits dwelling in the otherworld. Ariyo encourages people to live life with a positive outlook and to embrace enjoyment both while on earth and also in the afterlife.
+    step1: |-
+      有猷在 1867 年完成的代表作《显幽乐论》（Ken’yū rakuron，英文题 *Enjoyment Visible and Invisible*）中主张，这些神灵不仅应在生前受到崇敬、礼拜与侍奉，而且在死后、人成为居于他界的灵时也应如此。有猷鼓励人们以积极的态度生活，并在尘世与来世都拥抱欢乐。
+    step2: |-
+      有猷在 1867 年完成的代表作《显幽乐论》（Ken’yū rakuron，英文题 *Enjoyment Visible and Invisible*）中主张，这些神灵不仅应在生前受到崇敬、礼拜与侍奉，而且在死后、人成为居于他界的灵时也应如此。有猷鼓励人们以积极的态度生活，并在尘世与来世都拥抱欢乐。
+  - id: 98
+    kind: body
+    source: |-
+      As Rosen and Ariyo continued their inquiry into spirits and the spirit realm, the Meiji Restoration was proclaimed. As a result, their domain of Hirosaki faced political turmoil and was forced to take a stance in the Boshin War of 1868 to 1869. A fellow Hirata disciple and domainal samurai fought and died for the emperor’s army. Shinto priests of their circle conducted a funerary ritual to “call back” and venerate the spirits of these fallen soldiers. In the early years of the Meiji period, members of the Tsugaru Group variously celebrated the Restoration of Imperial rule, carried out religious reforms of the state, continued *kokugaku* studies, and struggled with the rapid changes of a modern society.
+    step1: |-
+      鲁仙与有猷继续探究神灵与灵界之际，明治维新宣告成立。结果，他们的弘前藩陷入政治动荡，被迫在 1868 至 1869 年的戊辰战争中选边站。一位同门平田信徒兼藩士为天皇军队作战并阵亡。他们圈子中的神道祭司举行葬礼仪式，“召回”并崇敬这些阵亡士兵的灵魂。明治初年，津轻群体成员或庆祝皇权复古，或推行国家宗教改革，或继续国学研究，也有人在近代社会的急剧变化中挣扎。
+    step2: |-
+      鲁仙与有猷继续探究神灵与灵界之际，明治维新宣告成立。结果，他们的弘前藩陷入政治动荡，被迫在 1868 至 1869 年的戊辰战争中选边站。一位同门平田信徒兼藩士为天皇军队作战并阵亡。他们圈子中的神道祭司举行葬礼仪式，“召回”并崇敬这些阵亡士兵的灵魂。明治初年，津轻群体成员或庆祝皇权复古，或推行国家宗教改革，或继续国学研究，也有人在近代社会的急剧变化中挣扎。
+  - id: 99
+    kind: heading
+    source: |-
+      ### 4.5 Kokugaku and the Meiji Restoration
+    step1: |-
+      ### 4.5 国学与明治维新
+    step2: |-
+      ### 4.5 国学与明治维新
+  - id: 100
+    kind: heading
+    source: |-
+      #### Yano Gendō or Harumichi (1823–1887)
+    step1: |-
+      #### 矢野玄道（1823—1887）
+    step2: |-
+      #### 矢野玄道（1823—1887）
+  - id: 101
+    kind: body
+    source: |-
+      The Meiji Restoration’s reinstatement of imperial rule inspired many of Atsutane’s disciples who dreamed of a new “dawn” in the early years of the Meiji period. One such individual was Yano Harumichi or Gendō (1823–1887) who worked with like-minded Kokugaku scholars, Shinto priests, and educators in reviving ancient institutions and rites as an essential part of modern society. Harumichi was a retainer of Ōzu domain. After moving to Edo, he studied at Shōheikō academy and enrolled as a posthumous disciple of Hirata Atsutane. He served as an instructor to the Shirakawa family from 1863 and became the academic head of the Yoshida Shinto school in 1867. During the Restoration and the revival of imperial rule, Harumichi worked with Iwakura Tomomi, Tamamatsu Misao, and others in government planning and issuing memoranda. During the Meiji years he served in the Council of Divinity (*Jingikan*) to research genealogies at the Imperial Household Ministry.
+    step1: |-
+      明治维新恢复皇权，激励了笃胤的许多门人，他们在明治初年梦想一个全新的“黎明”。矢野玄道（1823—1887）便是其中一位；他与志同道合的国学者、神道祭司与教育家合作，复兴古代制度与礼仪，使之成为现代社会的必要组成部分。玄道是大洲藩的藩士。迁往江户后，他在昌平黌（Shōheikō）学习，并注册为平田笃胤的死后门人。他从 1863 年起担任白川家的教师，1867 年成为吉田神道学派的学术首领。在维新与皇权复兴期间，玄道与岩仓具视、玉松操等人合作，参与政府规划并发布备忘录。明治年间，他在神祇官（Jingikan）任职，在宫内省研究系谱。
+    step2: |-
+      明治维新恢复皇权，激励了笃胤的许多门人，他们在明治初年梦想一个全新的“黎明”。矢野玄道（1823—1887）便是其中一位；他与志同道合的国学者、神道祭司与教育家合作，复兴古代制度与礼仪，使之成为现代社会的必要组成部分。玄道是大洲藩的藩士。迁往江户后，他在昌平黌（Shōheikō）学习，并注册为平田笃胤的死后门人。他从 1863 年起担任白川家的教师，1867 年成为吉田神道学派的学术首领。在维新与皇权复兴期间，玄道与岩仓具视、玉松操等人合作，参与政府规划并发布备忘录。明治年间，他在神祇官（Jingikan）任职，在宫内省研究系谱。
+  - id: 102
+    kind: body
+    source: |-
+      In the twelfth month of 1867 (Keio 3), Harumichi issued his *Humble Petition of a Fool* (*Kenkin sengo*) just after the imperial court declared the “Restoration of Imperial Rule” (*Ōsei fukko*). This seminal treatise is a comprehensive Kokugaku prospectus on the politics of restoring imperial politics, calling for a revival of ancient government practices. Harumichi begins by declaring the Tokugawa regime’s return of political authority to the imperial court to be the grandest event in over 600 years since the establishment of the first samurai government in the Kamakura shogunate of the late twelfth century. He then asserts three principles for imperial governance: the “rites” (*saishi*) to worship gods and ancestors as did the ancient sage kings of China; the “benevolent government” (*jinsei*) that cares for the people like foremost “treasures” as practiced from ancient times according to the decree of the Imperial Ancestral Gods; and the “authority” (*ibu*) to protect loyal subjects and to quell those who dare to resist.
+    step1: |-
+      1867 年（庆应三年）十二月，就在朝廷宣布“王政复古”（Ōsei fukko）之后，玄道发表了《献芹詹语》（Kenkin sengo）。这部重要论著是一份全面的国学政治纲领，主张恢复古代政治，呼吁复兴古代行政实践。玄道开篇宣称，德川政权把政治权力交还朝廷，是自 12 世纪末镰仓幕府建立首个武家政权以来六百多年间最重大的事件。随后，他提出皇权治理的三项原则：一是“祭祀”（saishi），像中国古圣王那样崇拜神与祖先；二是“仁政”（jinsei）：依照皇祖神旨意，如自古以来所实践的那样，把人民视为首要的“宝物”而珍爱；三是“威武”（ibu），保护忠良臣民，镇压胆敢反抗者。
+    step2: |-
+      1867 年（庆应三年）十二月，就在朝廷宣布“王政复古”（Ōsei fukko）之后，玄道发表了《献芹詹语》（Kenkin sengo）。这部重要论著是一份全面的国学政治纲领，主张恢复古代政治，呼吁复兴古代行政实践。玄道开篇宣称，德川政权把政治权力交还朝廷，是自 12 世纪末镰仓幕府建立首个武家政权以来六百多年间最重大的事件。随后，他提出皇权治理的三项原则：一是“祭祀”（saishi），像中国古圣王那样崇拜神与祖先；二是“仁政”（jinsei）：依照皇祖神旨意，如自古以来所实践的那样，把人民视为首要的“宝物”而珍爱；三是“威武”（ibu），保护忠良臣民，镇压胆敢反抗者。
+  - id: 103
+    kind: body
+    source: |-
+      Harumichi presents various proposals for the new Meiji government including the creation of a university or *daigakkō* in the palace in Kyoto. In terms of rites, he asserts the primary importance of restoring the Daijōsai, the inaugural Great New Food Festival ceremony to offer the first crops of rice to the ancestral gods in the eleventh month following the new emperor’s ascension to the throne. For his textual authorities, Harumichi cites his readings of the classical works of Japan beginning with *The Record of Ancient Matters* (*Kojiki*), *The Chronicles of Japan* (*Nihon shoki* and *Jingishiki*), and Kokugaku writings such as Motoori Norinaga’s *Commentaries on the Record of Ancient Matters* (*Kojikiden*) and Hirata Atsutane’s *Lectures on Ancient History* (*Koshiden*). He also cites Chinese classics beginning with the *Analects*, the *Book of Filial Piety*, and Six Classics, as well as writings of Western learning, astronomy, and geography.
+    step1: |-
+      玄道为新明治政府提出多项建议，包括在京都宫中设立大学（daigakkō）。在礼仪方面，他强调恢复大尝祭（Daijōsai）的首要性；大尝祭是新天皇登基后十一月向皇祖神献上新稻的首次大新尝祭典。至于文本权威，玄道援引他对日本古典的解读，首先是《古事记》（Kojiki）、《日本书纪》（Nihon shoki）与《神祇志》（Jingishiki），以及本居宣长《古事记传》（Kojikiden）、平田笃胤《古史传》（Koshiden）等国学著作。他还援引中国经典，首先是《论语》《孝经》与六经，以及西方学问、天文学与地理学著作。
+    step2: |-
+      玄道为新明治政府提出多项建议，包括在京都宫中设立大学（daigakkō）。在礼仪方面，他强调恢复大尝祭（Daijōsai）的首要性；大尝祭是新天皇登基后十一月向皇祖神献上新稻的首次大新尝祭典。至于文本权威，玄道援引他对日本古典的解读，首先是《古事记》（Kojiki）、《日本书纪》（Nihon shoki）与《神祇志》（Jingishiki），以及本居宣长《古事记传》（Kojikiden）、平田笃胤《古史传》（Koshiden）等国学著作。他还援引中国经典，首先是《论语》《孝经》与六经，以及西方学问、天文学与地理学著作。
+  - id: 104
+    kind: body
+    source: |-
+      Although Harumichi asserted lofty ideals for the Restoration at the outset, by the early years of Meiji, the state leaders increasingly adopted Western ideas and institutions. Furthermore, the efforts of radical members of the Hirata faction were suppressed and after a few years the National University was closed. In disappointment, Harumichi composed the following poem:
+    step1: |-
+      尽管玄道起初为维新标举崇高理想，但到明治初年，国家领袖日益采纳西方观念与制度。此外，平田派激进成员的努力遭到压制，几年后国立大学也被关闭。失望之余，玄道写下如下和歌：
+    step2: |-
+      尽管玄道起初为维新标举崇高理想，但到明治初年，国家领袖日益采纳西方观念与制度。此外，平田派激进成员的努力遭到压制，几年后国立大学也被关闭。失望之余，玄道写下如下和歌：
+  - id: 105
+    kind: table
+    source: |-
+      | My assumption | Kashiwara no |
+      | --- | --- |
+      | that we were returning | miyo ni kaeru to |
+      | to the divine age of Kashiwara | omoishi wa |
+      | has become nothing more than | aranu yume nite |
+      | the impossible dream. | arikeru mono wo |
+      | (quoted in Walthall 1998: 301)[^walthall-1998] |   |
+    step1: |-
+      表 6
+      
+      | 我曾以为 | Kashiwara no |
+      | --- | --- |
+      | 我们正在回归 | miyo ni kaeru to |
+      | 柏原的神代 | omoishi wa |
+      | 如今却不过是一场 | aranu yume nite |
+      | 无法实现的梦。 | arikeru mono wo |
+      | （转引自 Walthall 1998: 301）[^walthall-1998] |   |
+    step2: |-
+      表 6
+      
+      | 我曾以为 | Kashiwara no |
+      | --- | --- |
+      | 我们正在回归 | miyo ni kaeru to |
+      | 柏原的神代 | omoishi wa |
+      | 如今却不过是一场 | aranu yume nite |
+      | 无法实现的梦。 | arikeru mono wo |
+      | （转引自 Walthall 1998: 301）[^walthall-1998] |   |
+  - id: 106
+    kind: body
+    source: |-
+      Harumichi lamented that the dream of resurrecting the ideal ancient society of the seventh century shaped exclusively by Shinto and Kokugaku doctrine would not be realized. Harumichi’s sentiment was shared by many others in the Hirata school.
+    step1: |-
+      玄道哀叹，复兴一个完全由神道与国学教义塑造的 7 世纪理想古代社会之梦，终将无法实现。平田学派中许多人也怀有同样的感慨。
+    step2: |-
+      玄道哀叹，复兴一个完全由神道与国学教义塑造的 7 世纪理想古代社会之梦，终将无法实现。平田学派中许多人也怀有同样的感慨。
+  - id: 107
+    kind: heading
+    source: |-
+      ## 5. Meiji Period (1868–1912) Kokugaku
+    step1: |-
+      ## 5. 明治时期（1868—1912）的国学
+    step2: |-
+      ## 5. 明治时期（1868—1912）的国学
+  - id: 108
+    kind: heading
+    source: |-
+      ### Ōkuni Takamasa (1792–1871) and Fukuba Bisei (1831–1907)
+    step1: |-
+      ### 大国隆正（1792—1871）与福羽美静（1831—1907）
+    step2: |-
+      ### 大国隆正（1792—1871）与福羽美静（1831—1907）
+  - id: 109
+    kind: body
+    source: |-
+      Ōkuni Takamasa (1792–1871) and Fukuba Bisei (1831–1907) were samurai of Tsuwano domain, and both studied at the domanial school Yōrōkan. Takamasa learned Kokugaku from Hirata Atsutane and Murata Harukado, and studied for a time at Shōheikō Academy in Edo. In 1853, U.S. Commodore Perry led a fleet of four “Black Ships” to the bay of Edo, which led to the Tokugawa bakufu signing treaties which opened Japanese ports to Western powers. Facing the challenges of domestic politics and encroaching Western powers, Takamasa noted that the Kokugaku of the Motoori school which focused on “ancient matters” and literary texts, and that of Atsutane which concerned itself with the spirit realm of “*yumei*” or “*kakuriyo*” were insufficient to respond to foreigners. Takamasa renamed his version of Kokugaku “*hongaku*” or “*mototsu manabi*”, the “essential learning”, based on “*honkyō*” or the “essential teachings” which he quoted from the *Kojiki*. In his *Hongaku kyoyō*, completed in 1855, Takamasa outlines the goal of his “*hongaku*” scholarship:
+    step1: |-
+      大国隆正（1792—1871）与福羽美静（1831—1907）都是津和野藩的藩士，二人均在藩校养老馆（Yōrōkan）学习。隆正向平田笃胤与村田春门学习国学，并一度在江户昌平黌求学。1853 年，美国海军准将佩里率四艘“黑船”驶入江户湾，导致德川幕府签订条约，向西方列强开放日本港口。面对国内政治与西方列强步步进逼的挑战，隆正指出，本居学派专注于“古代事物”与文学文本的国学，以及笃胤关注“幽冥”（yumei）或“隐世”（kakuriyo）灵界的国学，都不足以应对洋人。隆正把自己版本的国学改名为“本学”（hongaku，又作 mototsu manabi），即“根本之学”，其依据是他从《古事记》中引用的“本教”（honkyō），即“根本教说”。在 1855 年完成的《本学举要》（Hongaku kyoyō）中，隆正概述其“本学”学术的目标：
+    step2: |-
+      大国隆正（1792—1871）与福羽美静（1831—1907）都是津和野藩的藩士，二人均在藩校养老馆（Yōrōkan）学习。隆正向平田笃胤与村田春门学习国学，并一度在江户昌平黌求学。1853 年，美国海军准将佩里率四艘“黑船”驶入江户湾，导致德川幕府签订条约，向西方列强开放日本港口。面对国内政治与西方列强步步进逼的挑战，隆正指出，本居学派专注于“古代事物”与文学文本的国学，以及笃胤关注“幽冥”（yumei）或“隐世”（kakuriyo）灵界的国学，都不足以应对洋人。隆正把自己版本的国学改名为“本学”（hongaku，又作 mototsu manabi），即“根本之学”，其依据是他从《古事记》中引用的“本教”（honkyō），即“根本教说”。在 1855 年完成的《本学举要》（Hongaku kyoyō）中，隆正概述其“本学”学术的目标：
+  - id: 110
+    kind: quote
+    source: |-
+      > Honkyō refers to the genealogy of our emperor and the ancient matters (*furukoto*) of the divine age which convey the truth of when heaven and earth were formed. When viewing the ancient matters, on the surface it appears shallow, but underneath lies a deep will. People of the world perceive shallowness of their surface and dismiss, or insult and ridicule it, and believe it is inferior to Confucian and Buddhist writings. Something I, Takamasa, remember from my youth, is that I lamented this. Wondering how I could draw out this deep will, I sincerely prayed to the Great Goddess Amaterasu and the God Omoikane, that I may discern that divine providence, to draw out that hidden will. Thus I became one who teaches people broadly about this. (1855 [1971: 404])
+    step1: |-
+      > 本教指我皇统的系谱，以及神代古事（furukoto），它们传达天地形成时的真相。观看古事时，表面显得浅薄，但其下藏着深意。世人只看到表面的浅薄，便轻视、侮辱与嘲笑它，认为它不如儒佛之书。我隆正自年少时便记得，我曾为此悲叹。我想如何才能引出这深意，便诚心向天照大神与思兼神（Omoikane）祈祷，愿我能辨识那神意，引出那隐藏的意旨。于是我成为向众人广泛讲授此事的人。（1855 [1971: 404]）
+    step2: |-
+      > 本教指我皇统的系谱，以及神代古事（furukoto），它们传达天地形成时的真相。观看古事时，表面显得浅薄，但其下藏着深意。世人只看到表面的浅薄，便轻视、侮辱与嘲笑它，认为它不如儒佛之书。我隆正自年少时便记得，我曾为此悲叹。我想如何才能引出这深意，便诚心向天照大神与思兼神（Omoikane）祈祷，愿我能辨识那神意，引出那隐藏的意旨。于是我成为向众人广泛讲授此事的人。（1855 [1971: 404]）
+  - id: 111
+    kind: body
+    source: |-
+      Takamasa characterizes Japan as a nation whose emperor is enthroned by the Heavenly Decree and whose state is governed by the shogun. The shogun encourages its people to uphold and preserve the virtues of duty, filial piety, and chastity, while the daimyo protect their domains. The people work industriously in their various occupations. Takamasa asserts Japan’s emperor is superior among the monarchs of the world because Japan’s imperial lineage, unlike the others, is uninterrupted from ancient times. He cites this as evidence for the greatness and superiority of Japan among nations of the world. To make the Japanese aware of such things including their need to continuously uphold the virtues of duty, filial piety, and chastity is the focal point of his “*Hongaku*” form of Kokugaku teachings. He goes as far as to say that such teachings should even be taught to foreigners.
+    step1: |-
+      隆正把日本描述为一个天皇受天命登基、国家由将军治理的国度。将军鼓励人民维护并保持义务、孝道与贞节之德，大名则保护各自的领地。人民在各行各业勤勉工作。隆正断言，日本天皇优越于世界各国的君主，因为日本皇统与别国不同，自古至今一脉未断。他以此作为日本在世界上伟大而优越的证据。使日本人认识此类事情，包括认识他们需要持续保持义务、孝道与贞节之德，正是其“本学”形态的国学教说的焦点。他甚至说，此类教说应当教给外国人。
+    step2: |-
+      隆正把日本描述为一个天皇受天命登基、国家由将军治理的国度。将军鼓励人民维护并保持义务、孝道与贞节之德，大名则保护各自的领地。人民在各行各业勤勉工作。隆正断言，日本天皇优越于世界各国的君主，因为日本皇统与别国不同，自古至今一脉未断。他以此作为日本在世界上伟大而优越的证据。使日本人认识此类事情，包括认识他们需要持续保持义务、孝道与贞节之德，正是其“本学”形态的国学教说的焦点。他甚至说，此类教说应当教给外国人。
+  - id: 112
+    kind: body
+    source: |-
+      While asserting the “revere emperor, expel barbarians” ideology of late-Tokugawa, Takamasa acquiesced to the opening of the country as a necessary initial response, but proposed to eventually expel foreigners over time. He wrote in *Hongaku kyoyō*,
+    step1: |-
+      隆正一方面主张德川末期的“尊王攘夷”意识形态，一方面又默许开国，视之为必要的初步应对，但提议最终随时间推移驱逐外国人。他在《本学举要》中写道：
+    step2: |-
+      隆正一方面主张德川末期的“尊王攘夷”意识形态，一方面又默许开国，视之为必要的初步应对，但提议最终随时间推移驱逐外国人。他在《本学举要》中写道：
+  - id: 113
+    kind: quote
+    source: |-
+      > Now foreign countries frequently send warships to seek commercial relations. Although commercial relations are a good thing which are mutually beneficial, warships are weapons for conquering a nation. Utilizing these to start a war is to be a bandit. For the sake of the nation, it is necessary to expel and remove them. (1855 [1971: 428])
+    step1: |-
+      > 如今外国频频派遣军舰来寻求通商关系。通商关系虽是互利的善事，但军舰是征服一个国家的武器。利用军舰发动战争，就是盗贼行径。为了国家，必须驱逐并清除他们。（1855 [1971: 428]）
+    step2: |-
+      > 如今外国频频派遣军舰来寻求通商关系。通商关系虽是互利的善事，但军舰是征服一个国家的武器。利用军舰发动战争，就是盗贼行径。为了国家，必须驱逐并清除他们。（1855 [1971: 428]）
+  - id: 114
+    kind: body
+    source: |-
+      After studying at the domanial school, Fukuba Bisei later became a disciple of Takamasa and Hirata Kanetane. From 1863 Bisei became active politically in support of the imperial court against the Tokugawa shogunate. In the late-Tokugawa years, Bisei took his orders from the daimyo Kamei Koremi, working in support of political reforms. In 1867, Bisei directed the Separation of *Kami* and Buddhas movement in Tsuwano, then worked with Takamasa to draft the Separation edicts issued across Japan in 1868. Those edicts forcibly removed Buddhist elements from shrines to re-establish them as exclusively Shinto institutions. That same year, the Council of Divinity (*Jingikan*) was established as the highest office of government, even above the Council of State (*Dajōkan*), to carry out religious rituals of the imperial court and state. Bisei served as a magistrate in this Council as well as a tutor to the imperial court. Working with Takamasa, Bisei formulated a Shinto theology which asserted that all shrines would be used to perform rites of the state.
+    step1: |-
+      福羽美静在藩校学习之后，成为隆正与平田铉胤的门人。从 1863 年起，美静积极从事政治活动，支持朝廷对抗德川幕府。德川末期，美静接受大名龟井兹监的命令，致力于政治改革。1867 年，美静在津和野领导“神佛分离”运动，随后与隆正合作，起草 1868 年在全国颁布的神佛分离令。这些法令强行从神社中清除佛教元素，把神社重新确立为纯粹的神道机构。同年，神祇官（Jingikan）被设立为最高政府机关，甚至高于太政官（Dajōkan），以执行朝廷与国家的宗教仪式。美静在该官署担任判官，并担任朝廷的侍讲。美静与隆正合作，制定了一套神道神学，主张所有神社都将用于举行国家仪式。
+    step2: |-
+      福羽美静在藩校学习之后，成为隆正与平田铉胤的门人。从 1863 年起，美静积极从事政治活动，支持朝廷对抗德川幕府。德川末期，美静接受大名龟井兹监的命令，致力于政治改革。1867 年，美静在津和野领导“神佛分离”运动，随后与隆正合作，起草 1868 年在全国颁布的神佛分离令。这些法令强行从神社中清除佛教元素，把神社重新确立为纯粹的神道机构。同年，神祇官（Jingikan）被设立为最高政府机关，甚至高于太政官（Dajōkan），以执行朝廷与国家的宗教仪式。美静在该官署担任判官，并担任朝廷的侍讲。美静与隆正合作，制定了一套神道神学，主张所有神社都将用于举行国家仪式。
+  - id: 115
+    kind: body
+    source: |-
+      The Hirata school had placed primacy on the *kami* Ōkuninushi, lord of the underworld, and Ame-no-Minakanushi, one of the three creator deities. By contrast, that view was eclipsed by the Shinto promoted by Takamasa and Bisei, who placed Amaterasu at the center of the pantheon, following the teachings of Motoori Norinaga and Aizawa Seishisai (1782–1863). Bisei worked as a high administrator of Shinto affairs for the Meiji state and served as the main administrator of the Great Promulgation Campaign (*Taikyō senpu undō*). From 1870 through 1884, this campaign aimed to develop a popular awareness and understanding of “Shinto”, and Bisei trained priests as national evangelists to proselytize a national doctrine. As a part of these efforts to develop Shinto as a state religion, Bisei contributed to the Unity of Religion and Politics (*saisei itchi*, lit. Unity of Rites and Political Rule) policy which presented the emperor as a sacred ruler who performed rituals as part of governance. Rather than articulate his ideas through writings, Bisei applied Kokugaku knowledge through renewed rites and policies of the court and state.
+    step1: |-
+      平田学派曾把地下之主大国主神与三创造神之一天之御中主神（Ame-no-Minakanushi）置于首要地位。与之相对，这一观点被隆正与美静所提倡的神道所取代；他们遵循本居宣长与会泽正志斋（1782—1863）的教说，把天照大神置于神谱的中心。美静担任明治国家神道事务的高级官员，并出任大教宣布运动（Taikyō senpu undō）的主要负责人。从 1870 年到 1884 年，这场运动旨在培养民众对“神道”的意识与理解，美静则训练祭司作为国家传教士，宣传国家教义。作为把神道发展为国教之努力的一部分，美静促成了“祭政一致”（saisei itchi，字面意为祭祀与政治统治的统一）政策；该政策把天皇呈现为神圣统治者，在治理中举行仪式。美静不是通过著作阐述思想，而是通过更新朝廷与国家的仪式和政策来应用国学知识。
+    step2: |-
+      平田学派曾把地下之主大国主神与三创造神之一天之御中主神（Ame-no-Minakanushi）置于首要地位。与之相对，这一观点被隆正与美静所提倡的神道所取代；他们遵循本居宣长与会泽正志斋（1782—1863）的教说，把天照大神置于神谱的中心。美静担任明治国家神道事务的高级官员，并出任大教宣布运动（Taikyō senpu undō）的主要负责人。从 1870 年到 1884 年，这场运动旨在培养民众对“神道”的意识与理解，美静则训练祭司作为国家传教士，宣传国家教义。作为把神道发展为国教之努力的一部分，美静促成了“祭政一致”（saisei itchi，字面意为祭祀与政治统治的统一）政策；该政策把天皇呈现为神圣统治者，在治理中举行仪式。美静不是通过著作阐述思想，而是通过更新朝廷与国家的仪式和政策来应用国学知识。
+  - id: 116
+    kind: heading
+    source: |-
+      ## 6. Kokugaku after Meiji
+    step1: |-
+      ## 6. 明治之后的国学
+    step2: |-
+      ## 6. 明治之后的国学
+  - id: 117
+    kind: body
+    source: |-
+      Looking beyond the scope of the current entry, during the early decades of the twentieth century one observes the fragmentation of Kokugaku into numerous fields analogous to the broader sense of Japanese studies that informed Kada no Azumamaro’s Kokugaku two centuries earlier: folklore and ethnographic studies that built on the pioneering work of Yanagida Kunio and Orikuchi Shinobu; rationales for the kind of organic imperial theocracy such as was memorialized in the 1890 Imperial Rescript on Education; the effort to historicize the essentialist concept of Kokutai or unique National Polity; and so on.
+    step1: |-
+      超出本词条的范围来看，在 20 世纪最初几十年，可以观察到国学分化为众多领域。这些领域类似于两个世纪前塑造荷田春满国学的广义日本研究：在柳田国男与折口信夫开创性工作基础上发展起来的民俗学与民族志研究；为某种有机的皇权神政提供理据——1890 年《教育敕语》便铭记了这种神政；以及把本质主义的“国体”（Kokutai）概念、即独特国家政体历史化的努力；等等。
+    step2: |-
+      超出本词条的范围来看，在 20 世纪最初几十年，可以观察到国学分化为众多领域。这些领域类似于两个世纪前塑造荷田春满国学的广义日本研究：在柳田国男与折口信夫开创性工作基础上发展起来的民俗学与民族志研究；为某种有机的皇权神政提供理据——1890 年《教育敕语》便铭记了这种神政；以及把本质主义的“国体”（Kokutai）概念、即独特国家政体历史化的努力；等等。
+  - id: 118
+    kind: body
+    source: |-
+      In the immediate years following Japan’s surrender in 1945, Kokugaku was virtually a taboo topic in Japan’s academic circles outside a handful of Shinto seminaries like Kokugakuin Daigaku in Tokyo. Specialized studies of Japanese history, literature and religions were of course permitted and even encouraged, but efforts to historicize Japanese essentialism were off-limits. Further, expressions of Japanese racial or cultural superiority such as those that had fueled the international excesses of the Asia-Pacific War years were replaced in popular discourse by alternative claims of Japanese uniqueness: that Japanese people were naturally or intrinsically inclined toward harmonious behavior, and are characterized by diligence, frugality, honesty, and sensitivity to seasonal change; that these qualities explain Japan’s success in economic development and social stability, and that those traditional qualities are uniquely configured in contemporary Japanese society. This began to change from the mid-1970s when scholarly studies of Kokugaku’s political and social thought—the so-called native ancient Way—resumed in Japan, as did academic appointments for scholars with these specialties at Japan’s leading universities.
+    step1: |-
+      1945 年日本投降后的最初几年，除东京国学院大学等少数神道研修机构外，国学在日本学术界几乎成为禁忌话题。对日本历史、文学与宗教的专门研究当然被允许甚至受到鼓励，但把日本本质主义历史化的努力则属禁区。此外，日本种族或文化优越论曾助长亚太战争年代的国际暴行；在流行话语中，这种论说被另一种日本独特性主张取代：日本人天生或本质上倾向于和谐行为，以勤勉、节俭、诚实与对季节变化的敏感为特征；这些品质解释了日本在经济发展与社会稳定方面的成功，而这些传统品质在当代日本社会中有着独特的配置。这种情况从 1970 年代中期开始改变：国学政治与社会思想——所谓本土古道——的学术研究在日本恢复，日本顶尖大学也开始聘任具有这些专长的学者。
+    step2: |-
+      1945 年日本投降后的最初几年，除东京国学院大学等少数神道研修机构外，国学在日本学术界几乎成为禁忌话题。对日本历史、文学与宗教的专门研究当然被允许甚至受到鼓励，但把日本本质主义历史化的努力则属禁区。此外，日本种族或文化优越论曾助长亚太战争年代的国际暴行；在流行话语中，这种论说被另一种日本独特性主张取代：日本人天生或本质上倾向于和谐行为，以勤勉、节俭、诚实与对季节变化的敏感为特征；这些品质解释了日本在经济发展与社会稳定方面的成功，而这些传统品质在当代日本社会中有着独特的配置。这种情况从 1970 年代中期开始改变：国学政治与社会思想——所谓本土古道——的学术研究在日本恢复，日本顶尖大学也开始聘任具有这些专长的学者。
+  - id: 119
+    kind: body
+    source: |-
+      Theories of Japaneseness, collectively referred to as *Nihonjinron*, have figured prominently in Japanese popular culture since the 1970s. Notions of Japan as an animistic spirit-infused realm in which humans can commune with animals and other objects and forces of nature are ubiquitous in Japan, coursing through popular *manga* and *anime*. These enjoy not just enormous popular appeal in Japan and worldwide, but also government support as forms of “soft power” fundamental to the representation of Japanese society outside Japan.
+    step1: |-
+      自 1970 年代以来，统称为“日本人论”（Nihonjinron）的日本性理论在日本流行文化中占据显著位置。日本被想象为一个万物有灵、充满灵性的领域，人在其中可以与动物、其他物体及自然力量交流；这种观念在日本无处不在，贯穿于流行漫画（manga）与动画（anime）。这些作品不仅在日本及全世界拥有巨大的流行吸引力，还作为“软实力”形式获得政府支持，而软实力对于对外呈现日本社会至关重要。
+    step2: |-
+      自 1970 年代以来，统称为“日本人论”（Nihonjinron）的日本性理论在日本流行文化中占据显著位置。日本被想象为一个万物有灵、充满灵性的领域，人在其中可以与动物、其他物体及自然力量交流；这种观念在日本无处不在，贯穿于流行漫画（manga）与动画（anime）。这些作品不仅在日本及全世界拥有巨大的流行吸引力，还作为“软实力”形式获得政府支持，而软实力对于对外呈现日本社会至关重要。
+  - id: 120
+    kind: heading
+    source: |-
+      ## References（引用注释）
+    step1: |-
+      ## 参考文献
+    step2: |-
+      ## 参考文献
+  - id: 121
+    kind: quote
+    source: |-
+      > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
+    step1: |-
+      > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
+    step2: |-
+      > 原文参考文献已转为脚注引用：文内“作者-年份”引用组后附 [^key] 标记，完整条目见本文末脚注定义。
+  - id: 122
+    kind: body
+    source: |-
+      All the above-mentioned works are cited in the following bibliography, along with the ever-expanding scholarship on Kokugaku in the form of monographs, book chapters, and journal articles. These secondary works provide socio-political, intellectual, and literary contexts for the aforementioned primary sources, while also quoting the work of these Kokugaku scholars. To delve further into Kokugaku scholarship, one can access the many translated primary sources that these scholars read and wrote commentaries on. These classical works include the eighth-century mytho-histories of the *Kojiki*, the *Record of Ancient Matters*, and *Nihon shoki*, the *Chronicles of Japan*, and Waka anthology *Man’yōshū*, *Collection of Ten Thousand Leaves*, as well as the *Tale of Genji* (1008), *Shin Kokinshu* (1205), and tenth-century *Engishiki*.
+    step1: |-
+      上述所有著作都在下列书目中引用，此外还有以专著、书籍章节与期刊论文形式不断扩展的国学研究成果。这些二手著作为此前提到的原始资料提供了社会政治、思想与文学语境，同时也引用了这些国学学者的著作。若要进一步深入国学研究，可以查阅这些学者阅读并加以评论的许多原始资料译本。这些古典著作包括 8 世纪的神话史书《古事记》（Kojiki）与《日本书纪》（Nihon shoki），和歌集《万叶集》（Man’yōshū），以及《源氏物语》（1008）、《新古今和歌集》（1205）与 10 世纪的《延喜式》（Engishiki）。
+    step2: |-
+      上述所有著作都在下列书目中引用，此外还有以专著、书籍章节与期刊论文形式不断扩展的国学研究成果。这些二手著作为此前提到的原始资料提供了社会政治、思想与文学语境，同时也引用了这些国学学者的著作。若要进一步深入国学研究，可以查阅这些学者阅读并加以评论的许多原始资料译本。这些古典著作包括 8 世纪的神话史书《古事记》（Kojiki）与《日本书纪》（Nihon shoki），和歌集《万叶集》（Man’yōshū），以及《源氏物语》（1008）、《新古今和歌集》（1205）与 10 世纪的《延喜式》（Engishiki）。
+  - id: 123
+    kind: heading
+    source: |-
+      ### Primary
+    step1: |-
+      ### 原始文献
+    step2: |-
+      ### 原始文献
+  - id: 124
+    kind: heading
+    source: |-
+      ### Secondary
+    step1: |-
+      ### 二手文献
+    step2: |-
+      ### 二手文献
+  - id: 125
+    kind: heading
+    source: |-
+      ## Academic Tools
+    step1: |-
+      ## 学术工具
+    step2: |-
+      ## 学术工具
+  - id: 126
+    kind: quote
+    source: |-
+      > |   | [How to cite this entry](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school). |
+      > | --- | --- |
+      > |   | [Preview the PDF version of this entry](https://leibniz.stanford.edu/friends/preview/kokugaku-school/) at the [Friends of the SEP Society](https://leibniz.stanford.edu/friends/). |
+      > |   | [Look up topics and thinkers related to this entry](https://www.inphoproject.org/entity?sep=kokugaku-school&redirect=True) at the Internet Philosophy Ontology Project (InPhO). |
+      > |   | [Enhanced bibliography for this entry](http://philpapers.org/sep/kokugaku-school/) at [PhilPapers](http://philpapers.org/), with links to its database. |
+    step1: |-
+      * [如何引用本词条](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school)。
+      * [预览本词条的 PDF 版本](https://leibniz.stanford.edu/friends/preview/kokugaku-school/)，见 [SEP 学会之友](https://leibniz.stanford.edu/friends/)。
+      * 在 [InPhO](https://www.inphoproject.org/entity?sep=kokugaku-school&redirect=True) 查找与本词条相关的话题与思想家。
+      * 在 [PhilPapers](http://philpapers.org) 查看本词条的增强文献目录（[直达条目](http://philpapers.org/sep/kokugaku-school/)）及其数据库链接。
+    step2: |-
+      * [如何引用本词条](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school)。
+      * [预览本词条的 PDF 版本](https://leibniz.stanford.edu/friends/preview/kokugaku-school/)，见 [SEP 学会之友](https://leibniz.stanford.edu/friends/)。
+      * 在 [InPhO](https://www.inphoproject.org/entity?sep=kokugaku-school&redirect=True) 查找与本词条相关的话题与思想家。
+      * 在 [PhilPapers](http://philpapers.org) 查看本词条的增强文献目录（[直达条目](http://philpapers.org/sep/kokugaku-school/)）及其数据库链接。
+  - id: 127
+    kind: heading
+    source: |-
+      ## Other Internet Resources
+    step1: |-
+      ## 其他网络资源
+    step2: |-
+      ## 其他网络资源
+  - id: 128
+    kind: body
+    source: |-
+      - [Encyclopedia of Shinto](http://eos.kokugakuin.ac.jp/modules/xwords/), old version of the site (the new site isn’t yet available in English)
+      - [Kokugaku](http://eos.kokugakuin.ac.jp/modules/xwords/entry.php?entryID=1172), entry in the Encyclopedia of Shinto, by Mori Mizue, 13 March 2007.
+      - [Early Modern Kokugaku (National Studies) And New Kokugaku: Their Growth And Significance](https://www2.kokugakuin.ac.jp/ijcc/wp/cimac/uchino.html), by Uchino Goro (1914–1985), Professor of Kokugakuin University.
+      - Burns, Susan, “The Kokugaku (Native Studies) School,” *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/](https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/)>. [This was the previous entry on this topic in the *Stanford Encyclopedia of Philosophy* — see the [version history](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school).]
+    step1: |-
+      * [神道百科全书](http://eos.kokugakuin.ac.jp/modules/xwords/)，该网站旧版（新版尚无英文版）。
+      * [国学](http://eos.kokugakuin.ac.jp/modules/xwords/entry.php?entryID=1172)，《神道百科全书》条目，森瑞枝（Mori Mizue）撰，2007 年 3 月 13 日。
+      * [Early Modern Kokugaku (National Studies) And New Kokugaku: Their Growth And Significance](https://www2.kokugakuin.ac.jp/ijcc/wp/cimac/uchino.html)，内野吾郎（Uchino Goro，1914—1985）撰，国学院大学教授。
+      * Burns, Susan, “The Kokugaku (Native Studies) School,” *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/](https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/)>. [这是本主题此前在《斯坦福哲学百科全书》中的词条——见[版本历史](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school)。]
+    step2: |-
+      * [神道百科全书](http://eos.kokugakuin.ac.jp/modules/xwords/)，该网站旧版（新版尚无英文版）。
+      * [国学](http://eos.kokugakuin.ac.jp/modules/xwords/entry.php?entryID=1172)，《神道百科全书》条目，森瑞枝（Mori Mizue）撰，2007 年 3 月 13 日。
+      * [Early Modern Kokugaku (National Studies) And New Kokugaku: Their Growth And Significance](https://www2.kokugakuin.ac.jp/ijcc/wp/cimac/uchino.html)，内野吾郎（Uchino Goro，1914—1985）撰，国学院大学教授。
+      * Burns, Susan, “The Kokugaku (Native Studies) School,” *Stanford Encyclopedia of Philosophy* (Fall 2018 Edition), Edward N. Zalta (ed.), URL = <[https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/](https://plato.stanford.edu/archives/fall2018/entries/kokugaku-school/)>. [这是本主题此前在《斯坦福哲学百科全书》中的词条——见[版本历史](https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=kokugaku-school)。]
+  - id: 129
+    kind: heading
+    source: |-
+      ## Related Entries
+    step1: |-
+      ## 相关词条
+    step2: |-
+      ## 相关词条
+  - id: 130
+    kind: body
+    source: |-
+      Japanese Philosophy | Japanese Philosophy: aesthetics | Japanese Philosophy: Confucian | Japanese Philosophy: Kūkai | Japanese Philosophy: Pure Land | Japanese Philosophy: Zen Buddhism | Watsuji Tetsurō
+    step1: |-
+      日本哲学 | 日本美学 | 日本儒学 | 空海 | 日本哲学：净土 | 日本禅宗哲学 | 和辻哲郎
+    step2: |-
+      日本哲学 | 日本美学 | 日本儒学 | 空海 | 日本哲学：净土 | 日本禅宗哲学 | 和辻哲郎
+  - id: 131
+    kind: footnote
+    source: |-
+      [^kokugaku-1690]: A wealth of primary and secondary readings on Kokugaku are accessible in English owing to the growing scholarship on this important intellectual tradition. John R. Bentley’s *An Anthology of Kokugaku Scholars 1690–1868* introduces 13 key Kokugaku scholars ranging from Keichū to Suzuki Masayuki, and provides their various writings in translation under the categories of poetry, literature, scholarship, and “Japan/Religion.” Published over six decades since 1958, *Sources of Japanese Tradition* offers selected excerpts from representative works by major Kokugaku scholars including Kada no Azumamaro, Kamo no Mabuchi, and Hirata Atsutane. *Japanese Philosophy: A Sourcebook* devotes a section titled “Shinto and Native Studies” to key scholars of the Kokugaku and Shinto traditions. The above primary sources are accompanied by introductions to the authors and their writings. While the above collections demonstrate variety and breadth within the Kokugaku school, several annotated translations of Motoori Norinaga’s major texts allow for further in-depth study on the school’s single-most influential intellectual. These are the book-length *Kojikiden* Book 1 by Ann Wehmeyer and *Tamakatsuma* (*Basket of Jewels*) by Bentley, as well as article-length translations of “Naobi no mitama” (Rectifying Spirit) and “Uiyambumi” (First Steps Into the Mountains) by Sey Nishimura.
+    step1: |-
+      [^kokugaku-1690]: 由于这一重要思想传统的研究日益增长，大量关于国学的原始与二手读物已有英译本可读。John R. Bentley 的 *An Anthology of Kokugaku Scholars 1690–1868* 介绍了从契冲到铃木雅之的 13 位国学大家，并按诗歌、文学、学术与“日本／宗教”分类提供其多种著作的译文。自 1958 年以来六十余年间出版的 *Sources of Japanese Tradition* 收录了包括荷田春满、贺茂真渊与平田笃胤在内的国学大家的代表性作品选段。*Japanese Philosophy: A Sourcebook* 以“神道与本土研究”为题，设专节介绍国学与神道传统的重要学者。上述原始资料均附有作者及其著作的导论。这些文集展示了国学内部的多样性与广度；此外，本居宣长主要文本的若干笺注译本，使对这位学派最具影响力思想家的进一步深入研究成为可能。这些译本包括 Ann Wehmeyer 的整本 *Kojikiden* 第一册，以及 Bentley 的 *Tamakatsuma*（《玉胜间》），还有 Sey Nishimura 翻译的篇幅如论文的“Naobi no mitama”（《直毗灵》）与“Uiyamabumi”（《初山踏》）。
+    step2: |-
+      [^kokugaku-1690]: 由于这一重要思想传统的研究日益增长，大量关于国学的原始与二手读物已有英译本可读。John R. Bentley 的 *An Anthology of Kokugaku Scholars 1690–1868* 介绍了从契冲到铃木雅之的 13 位国学大家，并按诗歌、文学、学术与“日本／宗教”分类提供其多种著作的译文。自 1958 年以来六十余年间出版的 *Sources of Japanese Tradition* 收录了包括荷田春满、贺茂真渊与平田笃胤在内的国学大家的代表性作品选段。*Japanese Philosophy: A Sourcebook* 以“神道与本土研究”为题，设专节介绍国学与神道传统的重要学者。上述原始资料均附有作者及其著作的导论。这些文集展示了国学内部的多样性与广度；此外，本居宣长主要文本的若干笺注译本，使对这位学派最具影响力思想家的进一步深入研究成为可能。这些译本包括 Ann Wehmeyer 的整本 *Kojikiden* 第一册，以及 Bentley 的 *Tamakatsuma*（《玉胜间》），还有 Sey Nishimura 翻译的篇幅如论文的“Naobi no mitama”（《直毗灵》）与“Uiyamabumi”（《初山踏》）。
+  - id: 132
+    kind: footnote
+    source: |-
+      [^de-2006]: [SJTa] De Bary, Wm Theodore, Carol Gluck, Arthur E. Tiedemann, W. J. J. Boot, and William M. Bodiford (eds.), 2006, *Volume Two Sources of Japanese Tradition: 1600 to 2000: Part One: 1600 to 1868*, second edition, abridged, (Introduction to Asian Civilizations), New York: Columbia University Press.
+    step1: |-
+      [^de-2006]: [SJTa] De Bary, Wm Theodore, Carol Gluck, Arthur E. Tiedemann, W. J. J. Boot, and William M. Bodiford (eds.), 2006, *Volume Two Sources of Japanese Tradition: 1600 to 2000: Part One: 1600 to 1868*, second edition, abridged, (Introduction to Asian Civilizations), New York: Columbia University Press.
+    step2: |-
+      [^de-2006]: [SJTa] De Bary, Wm Theodore, Carol Gluck, Arthur E. Tiedemann, W. J. J. Boot, and William M. Bodiford (eds.), 2006, *Volume Two Sources of Japanese Tradition: 1600 to 2000: Part One: 1600 to 1868*, second edition, abridged, (Introduction to Asian Civilizations), New York: Columbia University Press.
+  - id: 133
+    kind: footnote
+    source: |-
+      [^tsunoda-1964]: [SJT] Tsunoda, Ryūsaku, Wm. Theodore de Bary, and Donald Keene (eds.), 1964, *Sources of Japanese Tradition*, volume two, first edition, New York: Columbia University Press.
+    step1: |-
+      [^tsunoda-1964]: [SJT] Tsunoda, Ryūsaku, Wm. Theodore de Bary, and Donald Keene (eds.), 1964, *Sources of Japanese Tradition*, volume two, first edition, New York: Columbia University Press.
+    step2: |-
+      [^tsunoda-1964]: [SJT] Tsunoda, Ryūsaku, Wm. Theodore de Bary, and Donald Keene (eds.), 1964, *Sources of Japanese Tradition*, volume two, first edition, New York: Columbia University Press.
+  - id: 134
+    kind: footnote
+    source: |-
+      [^haga-1971]: [H&M] Haga Noboru and Matsumoto Sannosuke (eds), 1971 *Kokugaku undō no shisō*, (Nihon Shisō Taikei, vol. 51), Tokyo: Iwanami shoten.
+    step1: |-
+      [^haga-1971]: [H&M] Haga Noboru and Matsumoto Sannosuke (eds), 1971 *Kokugaku undō no shisō*, (Nihon Shisō Taikei, vol. 51), Tokyo: Iwanami shoten.
+    step2: |-
+      [^haga-1971]: [H&M] Haga Noboru and Matsumoto Sannosuke (eds), 1971 *Kokugaku undō no shisō*, (Nihon Shisō Taikei, vol. 51), Tokyo: Iwanami shoten.
+  - id: 135
+    kind: footnote
+    source: |-
+      [^heisig-2011]: [JPS] Heisig, James W., Thomas P. Kasulis, and John C. Maraldo (eds.), 2011, *Japanese Philosophy: A Sourcebook*, Honolulu: University of Hawai‘i Press.
+    step1: |-
+      [^heisig-2011]: [JPS] Heisig, James W., Thomas P. Kasulis, and John C. Maraldo (eds.), 2011, *Japanese Philosophy: A Sourcebook*, Honolulu: University of Hawai‘i Press.
+    step2: |-
+      [^heisig-2011]: [JPS] Heisig, James W., Thomas P. Kasulis, and John C. Maraldo (eds.), 2011, *Japanese Philosophy: A Sourcebook*, Honolulu: University of Hawai‘i Press.
+  - id: 136
+    kind: footnote
+    source: |-
+      [^hirata-1911]: [HAZ] Hirata Atsutane, 1911–1918, *Hirata Atsutane zenshū*, Muromatsu Iwao (comp.), Tokyo: Itchidō Shoten.
+    step1: |-
+      [^hirata-1911]: [HAZ] Hirata Atsutane, 1911–1918, *Hirata Atsutane zenshū*, Muromatsu Iwao (comp.), Tokyo: Itchidō Shoten.
+    step2: |-
+      [^hirata-1911]: [HAZ] Hirata Atsutane, 1911–1918, *Hirata Atsutane zenshū*, Muromatsu Iwao (comp.), Tokyo: Itchidō Shoten.
+  - id: 137
+    kind: footnote
+    source: |-
+      [^kamo-1942]: [KKMZ:SH] Kamo no Mabuchi, 1942, *Kōhon Kamo no Mabuchi zenshū: shisō hen*, Yamamoto Yutaka (comp.), Tokyo: Kōbundō.
+    step1: |-
+      [^kamo-1942]: [KKMZ:SH] Kamo no Mabuchi, 1942, *Kōhon Kamo no Mabuchi zenshū: shisō hen*, Yamamoto Yutaka (comp.), Tokyo: Kōbundō.
+    step2: |-
+      [^kamo-1942]: [KKMZ:SH] Kamo no Mabuchi, 1942, *Kōhon Kamo no Mabuchi zenshū: shisō hen*, Yamamoto Yutaka (comp.), Tokyo: Kōbundō.
+  - id: 138
+    kind: footnote
+    source: |-
+      [^kamo-1765]: –––, 1765, *Kokui kō* (Inquiry into the Idea of the Nation), adapted from SJT: 404–408.
+    step1: |-
+      [^kamo-1765]: –––, 1765, *Kokui kō* (Inquiry into the Idea of the Nation), adapted from SJT: 404–408.
+    step2: |-
+      [^kamo-1765]: –––, 1765, *Kokui kō* (Inquiry into the Idea of the Nation), adapted from SJT: 404–408.
+  - id: 139
+    kind: footnote
+    source: |-
+      [^keichū-1690]: Keichū, c. 1690, *Man’yō daishōki: zassetsu* in SJT: 395.
+    step1: |-
+      [^keichū-1690]: Keichū, c. 1690, *Man’yō daishōki: zassetsu* in SJT: 395.
+    step2: |-
+      [^keichū-1690]: Keichū, c. 1690, *Man’yō daishōki: zassetsu* in SJT: 395.
+  - id: 140
+    kind: footnote
+    source: |-
+      [^miyahiro-nd]: [KH] Miyahiro Sadao, *Kokueki honron*, in H&M.
+    step1: |-
+      [^miyahiro-nd]: [KH] Miyahiro Sadao, *Kokueki honron*, in H&M.
+    step2: |-
+      [^miyahiro-nd]: [KH] Miyahiro Sadao, *Kokueki honron*, in H&M.
+  - id: 141
+    kind: footnote
+    source: |-
+      [^motoori-1790]: Motoori Norinaga, 1790 [1991], “The Way of the Gods: Motoori Norinaga’s *Naobi no mitama*”, Nishimura Sey (trans.), *Monumenta Nipponica*, 46(1): 21–41. doi:10.2307/2385145
+    step1: |-
+      [^motoori-1790]: Motoori Norinaga, 1790 [1991], “The Way of the Gods: Motoori Norinaga’s *Naobi no mitama*”, Nishimura Sey (trans.), *Monumenta Nipponica*, 46(1): 21–41. doi:10.2307/2385145
+    step2: |-
+      [^motoori-1790]: Motoori Norinaga, 1790 [1991], “The Way of the Gods: Motoori Norinaga’s *Naobi no mitama*”, Nishimura Sey (trans.), *Monumenta Nipponica*, 46(1): 21–41. doi:10.2307/2385145
+  - id: 142
+    kind: footnote
+    source: |-
+      [^motoori-1798]: –––, 1798 [1987], “First Steps into the Mountains: Motoori Norinaga’s *Uiyamabumi*”, Nishimura Sey (trans.), *Monumenta Nipponica*, 42(4): 449–493. doi:10.2307/2384988 (intro) doi:10.2307/2384989 (translation)
+    step1: |-
+      [^motoori-1798]: –––, 1798 [1987], “First Steps into the Mountains: Motoori Norinaga’s *Uiyamabumi*”, Nishimura Sey (trans.), *Monumenta Nipponica*, 42(4): 449–493. doi:10.2307/2384988 (intro) doi:10.2307/2384989 (translation)
+    step2: |-
+      [^motoori-1798]: –––, 1798 [1987], “First Steps into the Mountains: Motoori Norinaga’s *Uiyamabumi*”, Nishimura Sey (trans.), *Monumenta Nipponica*, 42(4): 449–493. doi:10.2307/2384988 (intro) doi:10.2307/2384989 (translation)
+  - id: 143
+    kind: footnote
+    source: |-
+      [^motoori-1799]: –––, 1799, *Tama no ogushi* (The Exquisite Comb), extracts in SJT: 420–421.
+    step1: |-
+      [^motoori-1799]: –––, 1799, *Tama no ogushi* (The Exquisite Comb), extracts in SJT: 420–421.
+    step2: |-
+      [^motoori-1799]: –––, 1799, *Tama no ogushi* (The Exquisite Comb), extracts in SJT: 420–421.
+  - id: 144
+    kind: footnote
+    source: |-
+      [^motoori-1798-2]: –––, 1798, *Kojiki-den*, translation adapted from Holtom, Daniel Clarence, 1938, *The National Faith of Japan: A Study of Modern Shinto*, pp. 23–24, quoted in de Bary, et al., *Sources of Japanese Tradition*, second edition, Vol. 1 (Columbia University Press 2001), 18.
+    step1: |-
+      [^motoori-1798-2]: –––, 1798, *Kojiki-den*, translation adapted from Holtom, Daniel Clarence, 1938, *The National Faith of Japan: A Study of Modern Shinto*, pp. 23–24, quoted in de Bary, et al., *Sources of Japanese Tradition*, second edition, Vol. 1 (Columbia University Press 2001), 18.
+    step2: |-
+      [^motoori-1798-2]: –––, 1798, *Kojiki-den*, translation adapted from Holtom, Daniel Clarence, 1938, *The National Faith of Japan: A Study of Modern Shinto*, pp. 23–24, quoted in de Bary, et al., *Sources of Japanese Tradition*, second edition, Vol. 1 (Columbia University Press 2001), 18.
+  - id: 145
+    kind: footnote
+    source: |-
+      [^motoori-2013]: –––, 2013, *Tamakatsuma*, Introduced and Translated by John R. Bentley. Ithaca, NY: Cornell University East Asia Program.
+    step1: |-
+      [^motoori-2013]: –––, 2013, *Tamakatsuma*, Introduced and Translated by John R. Bentley. Ithaca, NY: Cornell University East Asia Program.
+    step2: |-
+      [^motoori-2013]: –––, 2013, *Tamakatsuma*, Introduced and Translated by John R. Bentley. Ithaca, NY: Cornell University East Asia Program.
+  - id: 146
+    kind: footnote
+    source: |-
+      [^motoori-1780]: –––, 1780, *Kuzubana* in Ōno Susumu and Ōkubo Tadashi (comps), *Motoori Norinaga zenshū*, Chikuma Shobo 1968–75, Vol. 8, 123–181.
+    step1: |-
+      [^motoori-1780]: –––, 1780, *Kuzubana* in Ōno Susumu and Ōkubo Tadashi (comps), *Motoori Norinaga zenshū*, Chikuma Shobo 1968–75, Vol. 8, 123–181.
+    step2: |-
+      [^motoori-1780]: –––, 1780, *Kuzubana* in Ōno Susumu and Ōkubo Tadashi (comps), *Motoori Norinaga zenshū*, Chikuma Shobo 1968–75, Vol. 8, 123–181.
+  - id: 147
+    kind: footnote
+    source: |-
+      [^muraoka-1946]: Muraoka Tsunetsugu [d. 1946], 1964, *Studies in Shinto Thought*, Delmer M. Brown and James T. Araki (trans.), Tokyo: Japanese National Commission for UNESCO. From his *Nihon shisō shi kenkyū*.
+    step1: |-
+      [^muraoka-1946]: Muraoka Tsunetsugu [d. 1946], 1964, *Studies in Shinto Thought*, Delmer M. Brown and James T. Araki (trans.), Tokyo: Japanese National Commission for UNESCO. From his *Nihon shisō shi kenkyū*.
+    step2: |-
+      [^muraoka-1946]: Muraoka Tsunetsugu [d. 1946], 1964, *Studies in Shinto Thought*, Delmer M. Brown and James T. Araki (trans.), Tokyo: Japanese National Commission for UNESCO. From his *Nihon shisō shi kenkyū*.
+  - id: 148
+    kind: footnote
+    source: |-
+      [^takamasa-1855]: Ōkuni Takamasa, 1855 [1971], *Hongaku kyoyō*, Vol. 1, in *Hirata Atsutane, Ban Nobutomo, Ōkuni Takamasa*, (Nihon Shisō Taikei, vol. 50), Tahara Tsuguo, Seki Akira, Saeki Arikiyo, and Haga Noboru (eds), Tokyo: Iwanami shoten.
+    step1: |-
+      [^takamasa-1855]: Ōkuni Takamasa, 1855 [1971], *Hongaku kyoyō*, Vol. 1, in *Hirata Atsutane, Ban Nobutomo, Ōkuni Takamasa*, (Nihon Shisō Taikei, vol. 50), Tahara Tsuguo, Seki Akira, Saeki Arikiyo, and Haga Noboru (eds), Tokyo: Iwanami shoten.
+    step2: |-
+      [^takamasa-1855]: Ōkuni Takamasa, 1855 [1971], *Hongaku kyoyō*, Vol. 1, in *Hirata Atsutane, Ban Nobutomo, Ōkuni Takamasa*, (Nihon Shisō Taikei, vol. 50), Tahara Tsuguo, Seki Akira, Saeki Arikiyo, and Haga Noboru (eds), Tokyo: Iwanami shoten.
+  - id: 149
+    kind: footnote
+    source: |-
+      [^yano-1867]: Yano Gendō, 1867, *Kenkin Sengo* in H&M: 547–585.
+    step1: |-
+      [^yano-1867]: Yano Gendō, 1867, *Kenkin Sengo* in H&M: 547–585.
+    step2: |-
+      [^yano-1867]: Yano Gendō, 1867, *Kenkin Sengo* in H&M: 547–585.
+  - id: 150
+    kind: footnote
+    source: |-
+      [^bentley-2017]: Bentley, John R. (ed.), 2017, *An Anthology of Kokugaku Scholars 1690–1868*, Ithaca, NY: Cornell University East Asia Program.
+    step1: |-
+      [^bentley-2017]: Bentley, John R. (ed.), 2017, *An Anthology of Kokugaku Scholars 1690–1868*, Ithaca, NY: Cornell University East Asia Program.
+    step2: |-
+      [^bentley-2017]: Bentley, John R. (ed.), 2017, *An Anthology of Kokugaku Scholars 1690–1868*, Ithaca, NY: Cornell University East Asia Program.
+  - id: 151
+    kind: footnote
+    source: |-
+      [^bowring-2017]: Bowring, Richard, 2017, *In Search of the Way: Thought and Religion in Early-Modern Japan, 1582–1860*, Oxford: Oxford University Press.
+    step1: |-
+      [^bowring-2017]: Bowring, Richard, 2017, *In Search of the Way: Thought and Religion in Early-Modern Japan, 1582–1860*, Oxford: Oxford University Press.
+    step2: |-
+      [^bowring-2017]: Bowring, Richard, 2017, *In Search of the Way: Thought and Religion in Early-Modern Japan, 1582–1860*, Oxford: Oxford University Press.
+  - id: 152
+    kind: footnote
+    source: |-
+      [^brownlee-1997]: Brownlee, John S., 1997, *Japanese Historians and the National Myths, 1600–1945: The Age of the Gods and Emperor Jimmu*, Vancouver: University of British Columbia Press.
+    step1: |-
+      [^brownlee-1997]: Brownlee, John S., 1997, *Japanese Historians and the National Myths, 1600–1945: The Age of the Gods and Emperor Jimmu*, Vancouver: University of British Columbia Press.
+    step2: |-
+      [^brownlee-1997]: Brownlee, John S., 1997, *Japanese Historians and the National Myths, 1600–1945: The Age of the Gods and Emperor Jimmu*, Vancouver: University of British Columbia Press.
+  - id: 153
+    kind: footnote
+    source: |-
+      [^burns-2003]: Burns, Susan L., 2003, *Before the Nation: Kokugaku and the Imagining of Community in Modern Japan*, Durham, NC: Duke University Press.
+    step1: |-
+      [^burns-2003]: Burns, Susan L., 2003, *Before the Nation: Kokugaku and the Imagining of Community in Modern Japan*, Durham, NC: Duke University Press.
+    step2: |-
+      [^burns-2003]: Burns, Susan L., 2003, *Before the Nation: Kokugaku and the Imagining of Community in Modern Japan*, Durham, NC: Duke University Press.
+  - id: 154
+    kind: footnote
+    source: |-
+      [^flueckiger-2008]: Flueckiger, Peter, 2008, “Reflections on the Meaning of Our Country: Kamo No Mabuchi’s ‘Kokuikō’”, *Monumenta Nipponica*, 63(2): 211–263.
+    step1: |-
+      [^flueckiger-2008]: Flueckiger, Peter, 2008, “Reflections on the Meaning of Our Country: Kamo No Mabuchi’s ‘Kokuikō’”, *Monumenta Nipponica*, 63(2): 211–263.
+    step2: |-
+      [^flueckiger-2008]: Flueckiger, Peter, 2008, “Reflections on the Meaning of Our Country: Kamo No Mabuchi’s ‘Kokuikō’”, *Monumenta Nipponica*, 63(2): 211–263.
+  - id: 155
+    kind: footnote
+    source: |-
+      [^flueckiger-2011]: –––, 2011, *Imagining Harmony: Poetry, Empathy, and Community in Mid-Tokugawa Confucianism and Nativism*, Stanford: Stanford University Press.
+    step1: |-
+      [^flueckiger-2011]: –––, 2011, *Imagining Harmony: Poetry, Empathy, and Community in Mid-Tokugawa Confucianism and Nativism*, Stanford: Stanford University Press.
+    step2: |-
+      [^flueckiger-2011]: –––, 2011, *Imagining Harmony: Poetry, Empathy, and Community in Mid-Tokugawa Confucianism and Nativism*, Stanford: Stanford University Press.
+  - id: 156
+    kind: footnote
+    source: |-
+      [^flueckiger-2014]: –––, 2014, “National Learning”, *The Oxford Handbook of Japanese Philosophy*, Oxford: Oxford University Press.
+    step1: |-
+      [^flueckiger-2014]: –––, 2014, “National Learning”, *The Oxford Handbook of Japanese Philosophy*, Oxford: Oxford University Press.
+    step2: |-
+      [^flueckiger-2014]: –––, 2014, “National Learning”, *The Oxford Handbook of Japanese Philosophy*, Oxford: Oxford University Press.
+  - id: 157
+    kind: footnote
+    source: |-
+      [^fujiwara-2021]: Fujiwara, Gideon, 2021, *From Country to Nation*: *Ethnographic Studies*, Kokugaku, *and Spirits in Nineteenth-Century Japan*, Ithaca, NY: Cornell East Asia Series of Cornell University Press.
+    step1: |-
+      [^fujiwara-2021]: Fujiwara, Gideon, 2021, *From Country to Nation*: *Ethnographic Studies*, Kokugaku, *and Spirits in Nineteenth-Century Japan*, Ithaca, NY: Cornell East Asia Series of Cornell University Press.
+    step2: |-
+      [^fujiwara-2021]: Fujiwara, Gideon, 2021, *From Country to Nation*: *Ethnographic Studies*, Kokugaku, *and Spirits in Nineteenth-Century Japan*, Ithaca, NY: Cornell East Asia Series of Cornell University Press.
+  - id: 158
+    kind: footnote
+    source: |-
+      [^fujiwara-2015]: –––, 2015, “Rebirth of a Hirata School Nativist: Tsuruya Ariyo and His *Kaganabe* Journal”, Nosco, Ketelaar, and Kojima 2015: 134–158.
+    step1: |-
+      [^fujiwara-2015]: –––, 2015, “Rebirth of a Hirata School Nativist: Tsuruya Ariyo and His *Kaganabe* Journal”, Nosco, Ketelaar, and Kojima 2015: 134–158.
+    step2: |-
+      [^fujiwara-2015]: –––, 2015, “Rebirth of a Hirata School Nativist: Tsuruya Ariyo and His *Kaganabe* Journal”, Nosco, Ketelaar, and Kojima 2015: 134–158.
+  - id: 159
+    kind: footnote
+    source: |-
+      [^hansen-2008]: Hansen, Wilburn, 2008, *When Tengu Talk: Hirata Atsutane’s Ethnography of the Other World*, Honolulu: University of Hawai‘i Press.
+    step1: |-
+      [^hansen-2008]: Hansen, Wilburn, 2008, *When Tengu Talk: Hirata Atsutane’s Ethnography of the Other World*, Honolulu: University of Hawai‘i Press.
+    step2: |-
+      [^hansen-2008]: Hansen, Wilburn, 2008, *When Tengu Talk: Hirata Atsutane’s Ethnography of the Other World*, Honolulu: University of Hawai‘i Press.
+  - id: 160
+    kind: footnote
+    source: |-
+      [^hardacre-2017]: Hardacre, Helen, 2017, *Shinto: A History*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780190621711.001.0001
+    step1: |-
+      [^hardacre-2017]: Hardacre, Helen, 2017, *Shinto: A History*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780190621711.001.0001
+    step2: |-
+      [^hardacre-2017]: Hardacre, Helen, 2017, *Shinto: A History*, New York: Oxford University Press. doi:10.1093/acprof:oso/9780190621711.001.0001
+  - id: 161
+    kind: footnote
+    source: |-
+      [^hardacre-1989]: –––, 1989, *Shinto and the State, 1868–1988*, Princeton: Princeton University Press.
+    step1: |-
+      [^hardacre-1989]: –––, 1989, *Shinto and the State, 1868–1988*, Princeton: Princeton University Press.
+    step2: |-
+      [^hardacre-1989]: –––, 1989, *Shinto and the State, 1868–1988*, Princeton: Princeton University Press.
+  - id: 162
+    kind: footnote
+    source: |-
+      [^harootunian-1988]: Harootunian, Harry D., 1988, *Things Seen and Unseen: Discourse and Ideology in Tokugawa Nativism*, Chicago: University of Chicago Press.
+    step1: |-
+      [^harootunian-1988]: Harootunian, Harry D., 1988, *Things Seen and Unseen: Discourse and Ideology in Tokugawa Nativism*, Chicago: University of Chicago Press.
+    step2: |-
+      [^harootunian-1988]: Harootunian, Harry D., 1988, *Things Seen and Unseen: Discourse and Ideology in Tokugawa Nativism*, Chicago: University of Chicago Press.
+  - id: 163
+    kind: footnote
+    source: |-
+      [^itō-1982]: Itō Tasaburō, 1982, *Sōmō no Kokugaku*, Tokyo: Meicho shuppan.
+    step1: |-
+      [^itō-1982]: Itō Tasaburō, 1982, *Sōmō no Kokugaku*, Tokyo: Meicho shuppan.
+    step2: |-
+      [^itō-1982]: Itō Tasaburō, 1982, *Sōmō no Kokugaku*, Tokyo: Meicho shuppan.
+  - id: 164
+    kind: footnote
+    source: |-
+      [^kasulis-2017]: Kasulis, Thomas P., 2017, *Engaging Japanese Philosophy: A Short History*, Honolulu: University of Hawai‘i Press.
+    step1: |-
+      [^kasulis-2017]: Kasulis, Thomas P., 2017, *Engaging Japanese Philosophy: A Short History*, Honolulu: University of Hawai‘i Press.
+    step2: |-
+      [^kasulis-2017]: Kasulis, Thomas P., 2017, *Engaging Japanese Philosophy: A Short History*, Honolulu: University of Hawai‘i Press.
+  - id: 165
+    kind: footnote
+    source: |-
+      [^katsurajima-2005]: Katsurajima, Nobuhiro, 2005, *Bakumatsu minshū shisō no kenkyū: bakumatsu Kokugaku to minshū shūkyō*, Kyōto-shi : Bunrikaku.
+    step1: |-
+      [^katsurajima-2005]: Katsurajima, Nobuhiro, 2005, *Bakumatsu minshū shisō no kenkyū: bakumatsu Kokugaku to minshū shūkyō*, Kyōto-shi : Bunrikaku.
+    step2: |-
+      [^katsurajima-2005]: Katsurajima, Nobuhiro, 2005, *Bakumatsu minshū shisō no kenkyū: bakumatsu Kokugaku to minshū shūkyō*, Kyōto-shi : Bunrikaku.
+  - id: 166
+    kind: footnote
+    source: |-
+      [^marra-1998]: Marra, Michael, 1998, “Nativist Hermeneutics: The Interpretive Strategies of Motoori Norinaga and Fujitani Mitsue”, *Japan Review*, 10: 17–52.
+    step1: |-
+      [^marra-1998]: Marra, Michael, 1998, “Nativist Hermeneutics: The Interpretive Strategies of Motoori Norinaga and Fujitani Mitsue”, *Japan Review*, 10: 17–52.
+    step2: |-
+      [^marra-1998]: Marra, Michael, 1998, “Nativist Hermeneutics: The Interpretive Strategies of Motoori Norinaga and Fujitani Mitsue”, *Japan Review*, 10: 17–52.
+  - id: 167
+    kind: footnote
+    source: |-
+      [^marra-2007]: –––, 2007, *The Poetics of Motoori Norinaga*, Honolulu: University of Hawai‘i Press.
+    step1: |-
+      [^marra-2007]: –––, 2007, *The Poetics of Motoori Norinaga*, Honolulu: University of Hawai‘i Press.
+    step2: |-
+      [^marra-2007]: –––, 2007, *The Poetics of Motoori Norinaga*, Honolulu: University of Hawai‘i Press.
+  - id: 168
+    kind: footnote
+    source: |-
+      [^matsumoto-1970]: Matsumoto, Shigeru, 1970, *Motoori Norinaga, 1730–1801*, Cambridge, MA: Harvard University Press.
+    step1: |-
+      [^matsumoto-1970]: Matsumoto, Shigeru, 1970, *Motoori Norinaga, 1730–1801*, Cambridge, MA: Harvard University Press.
+    step2: |-
+      [^matsumoto-1970]: Matsumoto, Shigeru, 1970, *Motoori Norinaga, 1730–1801*, Cambridge, MA: Harvard University Press.
+  - id: 169
+    kind: footnote
+    source: |-
+      [^mcnally-2005]: McNally, Mark, 2005, *Proving The Way: Conflict and Practice in the History of Japanese Nativism*, (Harvard East Asian monographs, 245), Cambridge, MA: Harvard University Asia Center.
+    step1: |-
+      [^mcnally-2005]: McNally, Mark, 2005, *Proving The Way: Conflict and Practice in the History of Japanese Nativism*, (Harvard East Asian monographs, 245), Cambridge, MA: Harvard University Asia Center.
+    step2: |-
+      [^mcnally-2005]: McNally, Mark, 2005, *Proving The Way: Conflict and Practice in the History of Japanese Nativism*, (Harvard East Asian monographs, 245), Cambridge, MA: Harvard University Asia Center.
+  - id: 170
+    kind: footnote
+    source: |-
+      [^mcnally-2015]: –––, 2015, *Like No Other: Exceptionalism and Nativism in Early Modern Japan*, Honolulu: University of Hawai‘i Press.
+    step1: |-
+      [^mcnally-2015]: –––, 2015, *Like No Other: Exceptionalism and Nativism in Early Modern Japan*, Honolulu: University of Hawai‘i Press.
+    step2: |-
+      [^mcnally-2015]: –––, 2015, *Like No Other: Exceptionalism and Nativism in Early Modern Japan*, Honolulu: University of Hawai‘i Press.
+  - id: 171
+    kind: footnote
+    source: |-
+      [^najita-1991]: Najita, Tetsuo, 1991, “History and Nature in Eighteenth-Century Tokugawa Thought”, in *The Cambridge History of Japan, Volume 4: Early Modern Japan*, edited by John Whitney Hall. Cambridge: Cambridge University Press, 596–659. doi:10.1017/CHOL9780521223553.013
+    step1: |-
+      [^najita-1991]: Najita, Tetsuo, 1991, “History and Nature in Eighteenth-Century Tokugawa Thought”, in *The Cambridge History of Japan, Volume 4: Early Modern Japan*, edited by John Whitney Hall. Cambridge: Cambridge University Press, 596–659. doi:10.1017/CHOL9780521223553.013
+    step2: |-
+      [^najita-1991]: Najita, Tetsuo, 1991, “History and Nature in Eighteenth-Century Tokugawa Thought”, in *The Cambridge History of Japan, Volume 4: Early Modern Japan*, edited by John Whitney Hall. Cambridge: Cambridge University Press, 596–659. doi:10.1017/CHOL9780521223553.013
+  - id: 172
+    kind: footnote
+    source: |-
+      [^nosco-1981]: Nosco, Peter, 1981, “Nature, Invention, and National Learning: The *Kokka hachiron* Controversy, 1742–46”, *Harvard Journal of Asiatic Studies*, 41(1): 75–91. doi:10.2307/2719001
+    step1: |-
+      [^nosco-1981]: Nosco, Peter, 1981, “Nature, Invention, and National Learning: The *Kokka hachiron* Controversy, 1742–46”, *Harvard Journal of Asiatic Studies*, 41(1): 75–91. doi:10.2307/2719001
+    step2: |-
+      [^nosco-1981]: Nosco, Peter, 1981, “Nature, Invention, and National Learning: The *Kokka hachiron* Controversy, 1742–46”, *Harvard Journal of Asiatic Studies*, 41(1): 75–91. doi:10.2307/2719001
+  - id: 173
+    kind: footnote
+    source: |-
+      [^nosco-1990]: –––, 1990, *Remembering Paradise: Nativism and Nostalgia in Eighteenth-Century Japan*, Cambridge, MA: Harvard University Press.
+    step1: |-
+      [^nosco-1990]: –––, 1990, *Remembering Paradise: Nativism and Nostalgia in Eighteenth-Century Japan*, Cambridge, MA: Harvard University Press.
+    step2: |-
+      [^nosco-1990]: –––, 1990, *Remembering Paradise: Nativism and Nostalgia in Eighteenth-Century Japan*, Cambridge, MA: Harvard University Press.
+  - id: 174
+    kind: footnote
+    source: |-
+      [^nosco-2018]: –––, 2018, *Individuality in Early Modern Japan: Thinking for Oneself*, New York: Routledge.
+    step1: |-
+      [^nosco-2018]: –––, 2018, *Individuality in Early Modern Japan: Thinking for Oneself*, New York: Routledge.
+    step2: |-
+      [^nosco-2018]: –––, 2018, *Individuality in Early Modern Japan: Thinking for Oneself*, New York: Routledge.
+  - id: 175
+    kind: footnote
+    source: |-
+      [^nosco-2015]: Nosco, Peter, James Edward Ketelaar, and Yasunori Kojima (eds.), 2015, *Values, Identity, and Equality in Eighteenth- and Nineteenth-Century Japan*, (Brill’s Japanese Studies Library, volume 52), Leiden: Brill.
+    step1: |-
+      [^nosco-2015]: Nosco, Peter, James Edward Ketelaar, and Yasunori Kojima (eds.), 2015, *Values, Identity, and Equality in Eighteenth- and Nineteenth-Century Japan*, (Brill’s Japanese Studies Library, volume 52), Leiden: Brill.
+    step2: |-
+      [^nosco-2015]: Nosco, Peter, James Edward Ketelaar, and Yasunori Kojima (eds.), 2015, *Values, Identity, and Equality in Eighteenth- and Nineteenth-Century Japan*, (Brill’s Japanese Studies Library, volume 52), Leiden: Brill.
+  - id: 176
+    kind: footnote
+    source: |-
+      [^sakai-1991]: Sakai, Naoki, 1991, *Voices of the Past: The Status of Language in Eighteenth-Century Japanese Discourse*, Ithaca, NY: Cornell University Press.
+    step1: |-
+      [^sakai-1991]: Sakai, Naoki, 1991, *Voices of the Past: The Status of Language in Eighteenth-Century Japanese Discourse*, Ithaca, NY: Cornell University Press.
+    step2: |-
+      [^sakai-1991]: Sakai, Naoki, 1991, *Voices of the Past: The Status of Language in Eighteenth-Century Japanese Discourse*, Ithaca, NY: Cornell University Press.
+  - id: 177
+    kind: footnote
+    source: |-
+      [^teeuwen-2006]: Teeuwen, Mark, 2006, “Kokugaku vs. Nativism”, *Monumenta Nipponica*, 61(2): 227–242.
+    step1: |-
+      [^teeuwen-2006]: Teeuwen, Mark, 2006, “Kokugaku vs. Nativism”, *Monumenta Nipponica*, 61(2): 227–242.
+    step2: |-
+      [^teeuwen-2006]: Teeuwen, Mark, 2006, “Kokugaku vs. Nativism”, *Monumenta Nipponica*, 61(2): 227–242.
+  - id: 178
+    kind: footnote
+    source: |-
+      [^wachutka-2013]: Wachutka, Michael, 2013, *Kokugaku in Meiji-Period Japan: The Modern Transformation of “National Learning” and the Formation of Scholarly Societies*, Boston & Leiden: Brill.
+    step1: |-
+      [^wachutka-2013]: Wachutka, Michael, 2013, *Kokugaku in Meiji-Period Japan: The Modern Transformation of “National Learning” and the Formation of Scholarly Societies*, Boston & Leiden: Brill.
+    step2: |-
+      [^wachutka-2013]: Wachutka, Michael, 2013, *Kokugaku in Meiji-Period Japan: The Modern Transformation of “National Learning” and the Formation of Scholarly Societies*, Boston & Leiden: Brill.
+  - id: 179
+    kind: footnote
+    source: |-
+      [^walthall-1998]: Walthall, Anne, 1998, *The Weak Body of a Useless Woman: Matsuo Taseko and the Meiji Restoration*, Chicago: University of Chicago Press.
+    step1: |-
+      [^walthall-1998]: Walthall, Anne, 1998, *The Weak Body of a Useless Woman: Matsuo Taseko and the Meiji Restoration*, Chicago: University of Chicago Press.
+    step2: |-
+      [^walthall-1998]: Walthall, Anne, 1998, *The Weak Body of a Useless Woman: Matsuo Taseko and the Meiji Restoration*, Chicago: University of Chicago Press.
+  - id: 180
+    kind: footnote
+    source: |-
+      [^wehmeyer-1997]: Wehmeyer, Ann, 1997, *Motoori: Kojiki-den, Book 1*, Ithaca, NY: Cornell East Asia Series.
+    step1: |-
+      [^wehmeyer-1997]: Wehmeyer, Ann, 1997, *Motoori: Kojiki-den, Book 1*, Ithaca, NY: Cornell East Asia Series.
+    step2: |-
+      [^wehmeyer-1997]: Wehmeyer, Ann, 1997, *Motoori: Kojiki-den, Book 1*, Ithaca, NY: Cornell East Asia Series.
+  - id: 181
+    kind: footnote
+    source: |-
+      [^yoshikawa-1983]: Yoshikawa, Kojiro, 1983, *Jinsai, Sorai, Norinaga*, Tokyo: Toho Gakkai.
+    step1: |-
+      [^yoshikawa-1983]: Yoshikawa, Kojiro, 1983, *Jinsai, Sorai, Norinaga*, Tokyo: Toho Gakkai.
+    step2: |-
+      [^yoshikawa-1983]: Yoshikawa, Kojiro, 1983, *Jinsai, Sorai, Norinaga*, Tokyo: Toho Gakkai.

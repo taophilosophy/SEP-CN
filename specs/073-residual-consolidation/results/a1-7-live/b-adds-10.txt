@@ -1,0 +1,111 @@
+=== add a1gate-01 (西方哲学史.古代哲学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-01",
+  "id": "t-a17bf6d52311012a",
+  "check": {
+    "entries": 9245,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-02 (西方哲学史.中世纪哲学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-02",
+  "id": "t-0d011ea922ea901f",
+  "check": {
+    "entries": 9246,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-03 (哲学传统.中国哲学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-03",
+  "id": "t-a0bf4ba81c69c839",
+  "check": {
+    "entries": 9247,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-04 (形而上学与认识论.形而上学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-04",
+  "id": "t-36bc27eed74cb364",
+  "check": {
+    "entries": 9248,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-05 (形而上学与认识论.认识论) ===
+{
+  "kind": "terms",
+  "key": "a1gate-05",
+  "id": "t-a0788255edc49d92",
+  "check": {
+    "entries": 9249,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-06 (价值理论.规范伦理学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-06",
+  "id": "t-18a51696dfd032ec",
+  "check": {
+    "entries": 9250,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-07 (价值理论.美学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-07",
+  "id": "t-73a0fb50a2e5f8d4",
+  "check": {
+    "entries": 9251,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-08 (科学、逻辑与数学.逻辑学与逻辑哲学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-08",
+  "id": "t-8cbd077e488335b9",
+  "check": {
+    "entries": 9252,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-09 (科学、逻辑与数学.一般科学哲学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-09",
+  "id": "t-3552edd5ec9ead11",
+  "check": {
+    "entries": 9253,
+    "counts_match": true
+  }
+}
+EXIT=0
+=== add a1gate-10 (科学、逻辑与数学.社会科学哲学) ===
+{
+  "kind": "terms",
+  "key": "a1gate-10",
+  "id": "t-e3fa989e86a98d6c",
+  "check": {
+    "entries": 9254,
+    "counts_match": true
+  }
+}
+EXIT=0
+ADD_FAILURES=0

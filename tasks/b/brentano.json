@@ -1,0 +1,25 @@
+{
+  "slug": "brentano",
+  "kind": "retranslate",
+  "state": "cleared",
+  "steps": [],
+  "blockers": [],
+  "created_at": "2026-11-01T10:00:55Z",
+  "version_pin": {
+    "pubinfo_date": "Jan 30, 2019",
+    "archive_edition": "Spring 2019",
+    "sha256": "7b5066f431d73e1652bc1cba933b9ffd010b861a96e6728324ea488571225c0b"
+  },
+  "state_migrated": {
+    "at": "2026-11-25T00:31:40Z",
+    "from": "s2.4_termchecked",
+    "to": "rv-01_checked",
+    "by": "ADR-0080"
+  },
+  "zh_docs": [
+    "zh/b/brentano.md"
+  ],
+  "scope_files": [
+    "en/b/brentano.md"
+  ]
+}

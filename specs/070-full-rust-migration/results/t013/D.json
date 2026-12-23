@@ -1,0 +1,2758 @@
+{
+ "schema": "sep-cn-t013/1",
+ "group": "D",
+ "session": "pc6-fork-t013d-20261201",
+ "generated_at": "2026-12-01T11:08:51Z",
+ "source_audit": "specs/070-full-rust-migration/results/t013/raw/D.json",
+ "entries": [
+  {
+   "slug": "dai-zhen",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dance",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "e , Binstead,\nHampshire: Dance Books Ltd.. \n\n –––, 2021a, “Dance, Normativity, and",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/dance/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dante",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "daoism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2025",
+     "ctx": "< https://plato.stanford.edu/archives/spr2025/entries/daoism/ >.\n [This was the previ",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/daoism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "daoism-religion",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/laozi/ >. \n \n Che, Philippe, 19",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/daoism-religion/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "< https://plato.stanford.edu/archives/win2014/entries/zhuangzi/ >. \n \n Roth, Harold a",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/daoism-religion/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Zhuangzi \n\n \nZhuangzi",
+     "ctx": "hem as\nprinciples of government. \n\n 1.2 Zhuangzi \n\n \nZhuangzi—whose name was Zhuang Zhou—probably liv",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/daoism-religion/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Kong Kong",
+     "ctx": "China: A Religious State ,\nHong Kong: Kong Kong University Press. \n\n Le Blanc, Charles",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "Hong Kong 误作 Kong Kong",
+     "evidence": "html/daoism-religion/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "darwinism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "70s",
+     "ctx": "population geneticists in the 1960s and 70s took these ideas and ran\nwith them, dev",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/darwinism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "david",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "david-lewis",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2009",
+     "ctx": "L   https://plato.stanford.edu/archives/spr2009/entries/epistemic-paradoxes/  . \n\n Stal",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/david-lewis/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "me that it is false, I wouldn’t grieve ... What I want to fight are  philosophical",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/david-lewis/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "davidson",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Press\nPress",
+     "ctx": "derstanding , Cambridge, Mass.: The MIT Press\nPress. \n\n Mou, Bo (ed.), 2006,  Davidson’s Ph",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "The MIT Press 后多一个 Press",
+     "evidence": "html/davidson/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.8",
+     "ctx": "alpas (ed.).  Dialogues with Davidson ,\npp.87–112. \n\n Preyer, Gerhard, Frank Siebelt",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/davidson/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "death",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "bcl2",
+     "ctx": "med Cell Death, and Failure to Suppress bcl2 is\nInvolved,”  Cancer Research , 55: 22",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "基因符号 bcl2，规范写法",
+     "evidence": "html/death/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "death-definition",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "90s",
+     "ctx": "philosophical defenses in the\n1980s and 90s (Academy of Royal Colleges 1976, 1979;",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/death-definition/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "decision-capacity",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Choice \n\n \nChoice",
+     "ctx": "me to be understood in\npractice. \n\n 4.1 Choice \n\n \nChoice is short for “the ability to express or",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Emotions \n\n \nEmotions",
+     "ctx": "1 Challenging the Four Abilities Model: Emotions \n\n \nEmotions obviously play an important role in dec",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "asis for\nmaking decisions (Charland 1998a,b). \n\n \nStill, the difficulty of focusing",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s for themselves (Mackenzie & Watts\n2011a,b). \n\n 6.2 Challenging the Four Abilities",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "rexia nervosa (Tan, Hope, & Stewart 2003a,b; Tan, Stewart,\nFitzpatrick, & Hope 2006",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "; Tan, Stewart,\nFitzpatrick, & Hope 2006a,b; Tan, Stewart, & Hope 2009). Ten\nyoung",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "an and others (Tan, Hope, &\nStewart 2003a,b; Tan, Stewart, et al. 2006a) suggest th",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-capacity/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "orists such as Laura Weiss Roberts\n(2002a,b) have explored a wider range of factors",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-capacity/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "decision-causal",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "decision-theory",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ies that both\nyour preference between   and   and your preference\nbetween   and   should",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "rain \n   rain",
+     "ctx": "es and outcomes. \n\n \n\n \n \n \n     \n   no rain \n   rain   \n \n   stroll without umbrella \n   ver",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "stroll   \n \n   stroll",
+     "ctx": "ry comfortable stroll \n   miserable wet stroll   \n \n   stroll with umbrella \n   comfortable stroll",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "of  ).\nSuppose   and   are two outcomes and   and   two acts,\nwith the following properti",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "at is\nmutually incompatible with both   and   and is such that\n , then   for  every \nsuch",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "nalisation (see Hammond 1976, 1977, 1988b,c). It is assumed,\nas before, that the ag",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "consistency arguments. Seidenfeld (1988a,b, 1994, 2000a,b) rather\nrejects Hammond’",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "guments. Seidenfeld (1988a,b, 1994, 2000a,b) rather\nrejects Hammond’s notion of dyn",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "decision-theory-descriptive",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "ce of notation: For any two lotteries   and\n  and  , one can define a third simple lotter",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "s: \n\n \n\n \n Independence  For all acts   and   and all\n :   iff  . \n \n\n \nThe proof is then",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "f   and  ,   one of   and\n ,   one of   and   and   one of  \nand  . This is probably best",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ts connecting   and  , on the one hand, and   and   on the other are parallel, so that an",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "ly: \n\n \n\n \n Betweenness  For all acts   and   and\n : if  , then  . \n \n\n \nThis is notably",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "Ordinal Independence  For all acts   and\n  and subsets   of  : If  ,\nand \n\n \n\n for all",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "between   and   below, on the one hand, and   and\n , on the other:",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "early 1960s by the likes of Allais (1953a,b)\nand Ellsberg (1961) and further invest",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/decision-theory-descriptive/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dedekind-foundations",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2016",
+     "ctx": "< https://plato.stanford.edu/archives/fall2016/entries/settheory-early/ >. \n \n –––, 20",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dedekind-foundations/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2025",
+     "ctx": "= < https://plato.stanford.edu/archives/spr2025/entries/structuralism-mathematics/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dedekind-foundations/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "the\nthe",
+     "ctx": "not identical with them. Likewise, for the\nthe natural numbers it is standard to const",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复冠词 the",
+     "evidence": "html/dedekind-foundations/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "deductivism-mathematics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Russell \n\n \nRussell",
+     "ctx": "uctivist, will also\nbe relevant. \n\n 3.1 Russell \n\n \nRussell’s  The Principles of Mathematics  was p",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/deductivism-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "defaults-semantics-pragmatics",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "slp3",
+     "ctx": "ease\nhttps://web.stanford.edu/~jurafsky/slp3/ (2nd edition 2009, London:\nPearson Edu",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/defaults-semantics-pragmatics/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "g,u",
+     "ctx": "defaults\n(SCWD). \n\n \nThe primary meaning,understood here as the main meaning inten",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/defaults-semantics-pragmatics/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "inguistic hedging (‘I am not racist but...’), but their\nhedging role is superficia",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/defaults-semantics-pragmatics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "definitions",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dehumanization",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Games1",
+     "ctx": "rrell, Lynne, 2012, “Genocidal Language Games1”, in\n Speech and Harm: Controversies Ov",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "书目章节标题末尾多出脚注编号 1（上游 HTML 未见上标标记）",
+     "evidence": "html/dehumanization/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "deleuze",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "ratara ratara",
+     "ctx": "of the body (Artaud’s  cris-souffles :\n“ratara ratara ratara Atara tatara rana Otara otara\nka",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/deleuze/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Otara otara",
+     "ctx": "“ratara ratara ratara Atara tatara rana Otara otara\nkatara”). \n\n \nDeleuze will develop his",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/deleuze/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "feel myself to be a pure\nmetaphysician.... Bergson says that modern science hasn’t",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/deleuze/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "della-porta",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Physiognomonics \n\n \nPhysiognomonics",
+     "ctx": "mon 1980;\nVédrine 1986). \n\n 3. Works on Physiognomonics \n\n \nPhysiognomonics, a proto- or pseudo-science on the rise",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/della-porta/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Distillation \n\n \nDistillation",
+     "ctx": "2004 Lazardzig 2008 Eming, 2020). \n\n 9. Distillation \n\n \nDistillation was a key artisanal model for Porta, be",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/della-porta/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "and Practice ,\nLeiden: Brill pp. 117–146.. \n\n –––, 2019, “Giovan Battista della\nPo",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/della-porta/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "delmedigo",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2018",
+     "ctx": "< https://plato.stanford.edu/archives/win2018/entries/delmedigo/ >.\n [This was the pr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/delmedigo/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "delusion",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "democracy",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "< https://plato.stanford.edu/archives/win2013/entries/social-choice/ > \n \n List, Chri",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/democracy/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "Mansbridge2003",
+     "ctx": "liberative\nDemocracy”, in Parkinson and Mansbridge2003: 1–26.\n  \n\n Markovits, Daniel, 2005, “D",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "作者-年份引用缺空格（应为 Mansbridge 2003）",
+     "evidence": "html/democracy/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Representation \n\n \nRepresentation",
+     "ctx": "freedom and\nequality. \n\n 5. Democratic Representation \n\n \nRepresentation is an essential part of the division of",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/democracy/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ent of relational equality (Kolodny 2014a,b). One line of\nKolodny’s argument holds",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/democracy/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "democritus",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "demonstration-medieval",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "ugustus Borgnet. Vivès: 1890–9, Vol.\n2, pp.1-232. \n\n Aristotle.  Analytica posterior",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/demonstration-medieval/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "s,i",
+     "ctx": "3) knowledge of first principles,\nthat is,indemonstrable truths proper to the scien",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/demonstration-medieval/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "um interpretum lincolniensem\nburleumque...  Venice: 1514. Reprint: Frankfurt/Mainz",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/demonstration-medieval/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dependence-ontological",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2010",
+     "ctx": "< https://plato.stanford.edu/archives/spr2010/entries/dependence-ontological/ > \n \n –",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dependence-ontological/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "depiction",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "ayy031",
+     "ctx": "s , 58(4):\n435–447. doi: 10.1093/aesthj/ayy031 \n\n Kieran, Matthew (ed.), 2005,  Contem",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/depiction/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ehow combined\n(Wollheim 1987, 1998, 2003a,b; Wollheim does not attempt to define a",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/depiction/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "s\nproposed by Kendall Walton (1990, 2008a,b, 2011) in the context of a\nwider theory",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/depiction/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "b,c",
+     "ctx": "s\nreplies to objections, see Walton 2008b,c. For alternative accounts of\npictorial",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/depiction/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "derrida",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "60s",
+     "ctx": "ich will never fully heal. In the early 60s, Derrida reads Heidegger\nand Levinas ca",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/derrida/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.4",
+     "ctx": "Positions , pp. 41–42,\n Dissemination , pp.4–6). At this stage of his career\nDerrida",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/derrida/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": ", if and when it happens, and to whom. ...\nThe dream of deconstruction, a convulsi",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/derrida/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2022",
+     "ctx": "< https://plato.stanford.edu/archives/fall2022/entries/descartes-mathematics/ >. \n \n D",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "< https://plato.stanford.edu/archives/spr2020/entries/consciousness-17th/ >. \n \n Lee,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2020",
+     "ctx": "< https://plato.stanford.edu/archives/fall2020/entries/occasionalism/ >. \n \n Leech, Da",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2019",
+     "ctx": "< https://plato.stanford.edu/archives/spr2019/entries/descartes-epistemology/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/descartes-ontological/ >. \n \n O",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2021",
+     "ctx": "< https://plato.stanford.edu/archives/win2021/entries/descartes-ethics/ >. \n \n Sabra,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-epistemology",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "AT8a",
+     "ctx": "phizes in an orderly way” ( Prin . 1:7, AT8a:7,\nCSM 1:195). \n\n \nIs the great certain",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "标准版本缩写（AT／Ep／LW），非 typo",
+     "evidence": "html/descartes-epistemology/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/descartes-ideas/ />. \n \n Sorell",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes-epistemology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Meditations    \n \n    Meditations",
+     "ctx": "Synopsis \n    =  \n   Synopsis of the  Meditations    \n \n    Meditations  \n    =  \n    Meditations on First Phil",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/descartes-epistemology/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Fallacy\nFallacy",
+     "ctx": "ckless, Samuel C., 2005. “The Cartesian Fallacy\nFallacy,”  Noûs , 39: 309–336. \n\n Rodis-Lewis,",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/descartes-epistemology/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-ethics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2026",
+     "ctx": "< https://plato.stanford.edu/archives/spr2026/entries/descartes-ethics/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes-ethics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-ideas",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2008",
+     "ctx": "< https://plato.stanford.edu/archives/fall2008/entries/descartes-ideas/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes-ideas/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Middle\nAges,” in Lagerlund 2005, 83–102.. \n\n Lagerlund, Henrik (ed.), 2005.  Repr",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/descartes-ideas/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-mathematics",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "does), we can solve for the variables\n  and   and establish that   and   have the followi",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/descartes-mathematics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and\n  and",
+     "ctx": "points C in terms of the two unknowns   and\n  and the known quantity   (where   designate",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/descartes-mathematics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-method",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "btv1b86069594",
+     "ctx": "s livres rares,\nRESM-R-76,\n  ark:/12148/btv1b86069594  \n  \n\n \nOther primary sources include:",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/descartes-method/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "these rays\nproduce “certain colors”, i.e.., these colors in this\nparticular order",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/descartes-method/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-modal",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "exist exist",
+     "ctx": "ceiver, for all she knows God might not exist exist or\nmight be a deceiver. She concludes t",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复动词 exist",
+     "evidence": "html/descartes-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "might might",
+     "ctx": "which seems so very obvious, and so we might might be mistaken\nabout anything else that is",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复情态词 might",
+     "evidence": "html/descartes-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "happens happens",
+     "ctx": "ossibility, but instead everything that happens happens\nnecessarily. Descartes subscribes to a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/descartes-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "happens\nhappens",
+     "ctx": "the final analysis that everything that happens\nhappens necessarily, it is easy to see how he c",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/descartes-modal/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Fallacy Fallacy",
+     "ctx": ". \n\n Rickless, S., 2005, “The Cartesian Fallacy Fallacy,”\n Noûs , 39: 309–336. \n\n Rozemond, M.,",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/descartes-modal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "descartes-ontological",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "descartes-physics",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "descartes-works",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "descriptions",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "desert",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "< https://plato.stanford.edu/archives/win2013/entries/desert/ >. \n \n Mill, John Stuar",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/desert/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "desgabets",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "escribes this foundational principle:\n“... that every idea has a real object; that",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/desgabets/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "nd development of this great principle ...” (OPD5.\n178). If such a principle could",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/desgabets/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "of the fire (body). The fire we feel “... is\nthe object of simple conception only",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/desgabets/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "desire",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ress. \n\n Ashwell, L., 2013. “Deep, dark...or transparent? Knowing our\ndesires,”  P",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/desire/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "determinate-determinables",
+   "candidate_count": 11,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Ep36",
+     "ctx": "and the most\nfundamental entity” (e.g. Ep36; IV/185/29). \n\n \nA further question con",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "标准版本缩写（AT／Ep／LW），非 typo",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2005",
+     "ctx": "< https://plato.stanford.edu/archives/fall2005/entries/supervenience/ >. \n \n Meinertse",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2020",
+     "ctx": "< https://plato.stanford.edu/archives/win2020/entries/essential-accidental/ >. \n \n Ro",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "< https://plato.stanford.edu/archives/win2014/entries/determinate-determinables/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/determinate-determinables/ >.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "hysics of\nproperties (in, e.g., his 1978a,b, 1989, 1997, and 2010) are notable,\nfir",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "is unclear; see,\ne.g., Schaffer’s (2016a,b) suggestion that determination can be\nm",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "for his truthmaker semantics (Fine\n2012a,b)—most notably, in providing a non-simil",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "hat “Aristotle clearly maintains that [...] the genus\ndoes not exist apart from it",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "rs either {i} in kind or {ii} in form [...]. (1054b22–31\ncf. 1018a9–15; translatio",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/determinate-determinables/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "at in Newton’s law, “the\ndeterminables ... are second order universals” which exis",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/determinate-determinables/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "determinism-causal",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "state state",
+     "ctx": "space-time that can be considered “the state state of the world\nat time  E ”), and cutting",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复名词 state",
+     "evidence": "html/determinism-causal/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "of space-time,\nevent or set of events, ...) has a special, privileged determining",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/determinism-causal/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dewey",
+   "candidate_count": 11,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "LW9ff",
+     "ctx": "evidence for the supernatural. ( ACF , LW9ff.) He also found\nthat religious experien",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "标准版本缩写（AT／Ep／LW），非 typo",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/art-definition/ >. \n \n Alexande",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2018",
+     "ctx": "< https://plato.stanford.edu/archives/sum2018/entries/wittgenstein/ > \n \n Boisvert, R",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "< https://plato.stanford.edu/archives/win2014/entries/peirce/ > \n \n Burke, F. Thomas,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "< https://plato.stanford.edu/archives/fall2014/entries/private-language/ > \n \n Caspary",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2016",
+     "ctx": "< https://plato.stanford.edu/archives/win2016/entries/sellars/ > \n \n Dykhuizen, Georg",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "< https://plato.stanford.edu/archives/spr2014/entries/dewey-political/ > \n \n Fischer,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2015",
+     "ctx": "< https://plato.stanford.edu/archives/win2015/entries/whitehead/ > \n \n Jackson, Phili",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2017",
+     "ctx": "< https://plato.stanford.edu/archives/fall2017/entries/rationalism-empiricism/ > \n \n M",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2013",
+     "ctx": "< https://plato.stanford.edu/archives/fall2013/entries/education-philosophy/ > \n \n Rog",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Dewey \n\n \nDewey",
+     "ctx": "5.2 Traditionalists, Romantics, and Dewey \n\n \nDewey’s educational philosophy emerged amidst",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/dewey/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dewey-aesthetics",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2017",
+     "ctx": "< https://plato.stanford.edu/archives/win2017/entries/aesthetic-concept/ > \n \n Shuste",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dewey-aesthetics/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dewey-moral",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dewey-political",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dharmakiirti",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": ", etc. [Studia Philologica Buddhica\nXXIXa,b]), Tokyo: The International Institute f",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dharmakiirti/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": ",,",
+     "ctx": "states this particular\n[position], i.e.,, that the external object is experienced",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "i.e. 后多一个逗号",
+     "evidence": "html/dharmakiirti/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "diagrams",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dialectical-school",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ialektiker und\nStoiker , K. Döring and T.. Ebert (eds), Stuttgart: Franz\nSteiner.",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/dialectical-school/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dialetheism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Dialetheism  \n\t\t  Dialetheism",
+     "ctx": "ons for Dialetheism  \n\t\t  Objections to Dialetheism  \n\t\t  Dialetheism and Rationality  \n\t\t  Themes for Furthe",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/dialetheism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "diderot",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "rbjh20",
+     "ctx": "24(5). https://www.tandfonline.com/toc/rbjh20/24/5 \n\n Stalnaker, Joanna, 2010,  The U",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/diderot/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "40s",
+     "ctx": "maturation amidst struggle in the 1730s–40s as\nthe impoverished young Diderot sough",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/diderot/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "monde moral , first edition 1770, 2 vols.. Reprinted Josiane\nBoulad-Ayoub (ed), (C",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/diderot/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dietrich-freiberg",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Metaphysics \n\n \nMetaphysics",
+     "ctx": "tter understanding\nwhat precedes. \n\n 5. Metaphysics \n\n \nMetaphysics, for its part, is defined by Dietrich a",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/dietrich-freiberg/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "digital-art",
+   "candidate_count": 7,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "digit_for_letter",
+     "token": "1s",
+     "ctx": "le, as are their compliance classes, of 1s and 0s. The\nubiquity of binary code in",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/digital-art/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "are their compliance classes, of 1s and 0s. The\nubiquity of binary code in compute",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/digital-art/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "1s",
+     "ctx": "-off switches. A particular sequence of 1s and 0s realized at a\nparticular time in",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/digital-art/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "itches. A particular sequence of 1s and 0s realized at a\nparticular time in virtue",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/digital-art/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "1s",
+     "ctx": "ed to the\ndifference in the ordering of 1s and 0s. In other words,\nGoodman’s condi",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/digital-art/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "0s",
+     "ctx": "he\ndifference in the ordering of 1s and 0s. In other words,\nGoodman’s condition of",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/digital-art/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.7",
+     "ctx": "Medien-und Kulturwissenschaften,\n16(1), pp.7-23. \n\n Atencia-Linares, Paloma and Marc",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/digital-art/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dignity",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2010",
+     "ctx": "< https://plato.stanford.edu/archives/fall2010/entries/moral-animal/ >. \n \n Hanley, Ry",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dignity/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dilthey",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Germans are “placing the\nhighest value ... not in the serene world-view of the Gre",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/dilthey/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "diodorus-cronus",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2024",
+     "ctx": "< https://plato.stanford.edu/archives/spr2024/entries/diodorus-cronus/ >.\n [This was",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/diodorus-cronus/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "not  not",
+     "ctx": "alking. But, on the other hand, Dio is  not  not\nwalking at  , for   is the first moment",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/diodorus-cronus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "310s",
+     "ctx": "Diodorus was teaching in Athens\nin the 310s BCE, where we know he taught Zeno of Ci",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/diodorus-cronus/index.html"
+    },
+    {
+     "kind": "digit_for_letter",
+     "token": "280s",
+     "ctx": "erest, dating Diodorus death to the\nmid-280s makes it extremely unlikely that Aristo",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "年代、二进制或数量等规范数字用法",
+     "evidence": "html/diodorus-cronus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dirty-hands",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "disability",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "disability-care-rationing",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "disability-critical",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "r,a",
+     "ctx": "a, 2014, “An Introduction to Race,\nGender,and Disability: Intersectionality, Disabi",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/disability-critical/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "disability-justice",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "y-related disadvantage (e.g., Wolff 2009a,b). In contrast,\nthe social model has bee",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/disability-justice/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "1; Samaha 2007;\nBarclay 2018, Wolff 2009a,b). Thus, there is no simple correlation",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/disability-justice/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "t-Rasmussen 2004; Nagel 1997; Pogge\n2004a,b; Aas and Wasserman 2016). It may be tem",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/disability-justice/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "t of just entitlements (Bodenheimer\n1997a,b). \n\n \nFinally, capability theories asse",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/disability-justice/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "; Terzi 2008; Wasserman 2006; Wolff 2009a,b; Wolff\nand de-Shalit 2007). \n\n \nNussbau",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/disability-justice/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "on\n2016, 2020; Carel and Kidd 2014, 2017a,b; Dohmen 2016; Marsh 2020;\nScully 2018;",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/disability-justice/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "disability-well-being",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "lsaa066",
+     "ctx": "rnal of Law\nand the Biosciences , 7(1): lsaa066. \n\n Wasserman, David, and Adrienne Asch",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disability-well-being/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "lsaa044",
+     "ctx": "rnal\nof Law and the Biosciences , 7(1): lsaa044. \n\n Weigel, Chris, 2024, “Dementia and",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disability-well-being/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "disagreement",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2022",
+     "ctx": "=\n<https://plato.stanford.edu/archives/fall2022/entries/higher-order-evidence/>. \n\n Hue",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Defeat \n\n \n Defeat",
+     "ctx": "st primarily) rejects. \n\n 5.2.1 Denying Defeat \n\n \n Defeat  has been rejected by defenders of the",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/disagreement/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Evidence Evidence",
+     "ctx": "d John Biro, 2017, “What is Evidence of\nEvidence Evidence of?”  Logos and Episteme  2:\n195–206.",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/disagreement/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "disagreement-moral",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2020",
+     "ctx": "< https://plato.stanford.edu/archives/spr2020/entries/moral-realism/ >. \n \n Dreier, J",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement-moral/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2021",
+     "ctx": "< https://plato.stanford.edu/archives/spr2021/entries/morality-biology/ >. \n \n Francé",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement-moral/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2019",
+     "ctx": "< https://plato.stanford.edu/archives/win2019/entries/disagreement/ >. \n \n Fraser, Be",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement-moral/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2018",
+     "ctx": "< https://plato.stanford.edu/archives/spr2018/entries/public-reason/ >. \n \n Risberg,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement-moral/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2018",
+     "ctx": "< https://plato.stanford.edu/archives/fall2018/entries/moral-cognitivism/ >. \n \n Rowla",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement-moral/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2015",
+     "ctx": "< https://plato.stanford.edu/archives/spr2015/entries/moral-realism/ >. \n \n Schafer,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/disagreement-moral/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "discourse-representation-theory",
+   "candidate_count": 7,
+   "hard": [
+    {
+     "class": "math_delim",
+     "msg": "\\( 310 处与 \\) 311 处不配对"
+    }
+   ],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "common common",
+     "ctx": "Stokhof\n(1990, 1991). However, the more common common label for the extended\nDRT family is “d",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复形容词 common",
+     "evidence": "html/discourse-representation-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "DRS contains two discourse referents,\n  and   and its condition set is\n  \n\n \nA DRS like t",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/discourse-representation-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Accessibility \n\n \nAccessibility",
+     "ctx": "ve any theoretical significance. \n\n 4.2 Accessibility \n\n \nAccessibility is a relation between DRSs that is tran",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/discourse-representation-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and   and",
+     "ctx": "iduals. Given two embedding functions\n  and   and a DRS  , we say that   extends   with\nr",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/discourse-representation-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "verifies   \n\n   verifies",
+     "ctx": "s   iff there is no   such that\n  and   verifies   \n\n   verifies   iff there is a   such that\n  and   ve",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/discourse-representation-theory/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "verifies   \n\n   verifies",
+     "ctx": "fies  , there is an   such that  \nand   verifies   \n\n   verifies   iff, for all individuals\n  and for al",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/discourse-representation-theory/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "a] .\n Hence, the neuter pronouns in\n  [7a,b] \n cannot be construed as bound variabl",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/discourse-representation-theory/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "discrimination",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2026",
+     "ctx": "< https://plato.stanford.edu/archives/spr2026/entries/discrimination/ >.\n [This was t",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/discrimination/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "disjunction",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and  and",
+     "ctx": "eem to have explicit coordinators like\n and  and  or . For example, Maricopa (a Yuman la",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/disjunction/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "may       may",
+     "ctx": "to the\nmodal: \n\n \n (41) \n    may   or   may       may\n  and   may   \n \n\n \nBy analyzing disjun",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/disjunction/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "implication\n[1905–06]. In Russell 2014, pp.14–61. \n\n –––, 1994,  Foundations of Logi",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/disjunction/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dispositions",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "divine-freedom",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2025",
+     "ctx": "< https://plato.stanford.edu/archives/spr2025/entries/divine-freedom/ >.\n [This was t",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/divine-freedom/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "divine-hiddenness",
+   "candidate_count": 3,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "URL=https",
+     "ctx": "(Spring 2014 Edition), E.N.\nZalta (ed.)\nURL=https://plato.stanford.edu/archives/spr2014/e",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "参考文献 URL 写法缺空格与尖括号（URL=https://…）",
+     "evidence": "html/divine-hiddenness/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "URL=https://plato.stanford.edu/archives/spr2014/entries/skeptical-theism/ \n\n  Dougherty",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/divine-hiddenness/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "phc3",
+     "ctx": "Philosophy\nCompass , 12: DOI: 10.1111/phc3.12355. \n\n  –––, 2017c, “Divine Hiddenne",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/divine-hiddenness/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "divine-revelation",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Revelation \n\n \nRevelation",
+     "ctx": "1. Conceptions of Divine Revelation \n\n \nRevelation, as commonly understood, has to do with",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/divine-revelation/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "divine-simplicity",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "good good",
+     "ctx": "id the bad because it is bad, or is the good good and the bad\nbad because God commands/fo",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/divine-simplicity/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "bad\nbad",
+     "ctx": "it is bad, or is the good good and the bad\nbad because God commands/forbids it? If the",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/divine-simplicity/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "doing-allowing",
+   "candidate_count": 5,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2002",
+     "ctx": "< https://plato.stanford.edu/archives/sum2002/entries/doing-allowing > \n \n Isaacs, Tr",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/doing-allowing/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Oxford Oxford",
+     "ctx": "1996,  Morality, Mortality , Volume II,\nOxford Oxford University Press. \n\n –––, 2007,  Intric",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "Oxford University Press 前多一个 Oxford",
+     "evidence": "html/doing-allowing/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "er than some alternative distinction: “...there are other\nways to divide up rights",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/doing-allowing/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "a barrier counts as doing or allowing\n“...whether the person who terminates the ai",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/doing-allowing/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "–277. \n\n –––, 2013, “If this is My Body...: a\nDefence of the Doctrine of Doing and",
+     "verdict": "false_positive",
+     "exempt_class": "D",
+     "reason": "省略号 … 的正常连点，非重复标点",
+     "evidence": "html/doing-allowing/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "domination",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "pqae140",
+     "ctx": "ophical Quarterly , 140.\ndoi/10.1093/pq/pqae140. \n\n Mayer, Seth, 2015, “Republicanism,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/domination/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "double-consciousness",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "race \n\n  race",
+     "ctx": "Du Bois, W.E.B.  |\n  Fanon, Frantz  |\n  race \n\n  race: and Black identity  \n \n\n \n\n Acknowledg",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/double-consciousness/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "double-effect",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Effect Effect",
+     "ctx": "roblem of Closeness  \n     4.3 The Side Effect Effect  \n     4.4 Direct and Indirect Agency",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/double-effect/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Effect Effect",
+     "ctx": "Samuel Rickless\n2015). \n\n 4.3 The Side Effect Effect \n\n \nAre we more inclined to call a harm",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/double-effect/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Effect Effect",
+     "ctx": "d to as “The Knobe Effect” or “The Side\nEffect Effect”. Suppose that an agent decided to swer",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/double-effect/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Effect Effect",
+     "ctx": "then your judgments exemplify the Side Effect Effect. If you believe\nthat it is permissible",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/double-effect/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "doxastic-voluntarism",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "Compatibilism \n\n \nCompatibilism",
+     "ctx": "does Weatherson 2008). \n\n 4.2 Doxastic Compatibilism \n\n \nCompatibilism is the thesis that free will is compati",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/doxastic-voluntarism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "doxography-ancient",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "from\nfrom",
+     "ctx": "of natural philosophy ultimately derive from\nfrom the  Physikôn Doxai  (as he called the",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复介词 from",
+     "evidence": "html/doxography-ancient/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dreams-dreaming",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2021",
+     "ctx": "=\n< https://plato.stanford.edu/archives/fall2021/entries/perception-problem/ >. \n\n Cresp",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2024",
+     "ctx": "=\n< https://plato.stanford.edu/archives/sum2024/entries/descartes/ >. \n\n Hartmann, E.,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2020",
+     "ctx": "=\n< https://plato.stanford.edu/archives/sum2020/entries/imagination/ >. \n\n Limosani, I.",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2023",
+     "ctx": "=\n< https://plato.stanford.edu/archives/win2023/entries/descartes-epistemology/ >. \n\n N",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "nix001",
+     "ctx": "y”,  Neuroscience of Consciousness , 1:\nnix001;   \n\n Nielsen, T.A. and J. Lara-Carrasc",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "er of dimensions\n(e.g. McGinn 2004, 2005a,b; Thomas 2014). This issue is further\nco",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "ontext of mental agency, Metzinger (2013a,b, 2015) describes\ndreams and waking mind",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dreams-dreaming/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "d\nhealthy subjects (Limosani et al. 2011a,b). There have also been\nattempts to comp",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dreams-dreaming/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "du-bos",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dualism",
+   "candidate_count": 8,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "Jones2",
+     "ctx": "rged\nfrom the slightly modified sperm, ‘Jones2’. Is the overlap\nsuggestion that, just",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "正文有意使用的编号标签 Jones2",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "the the",
+     "ctx": "bstance as a persisting\nentity predates the the technical distinction between endurance",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复冠词 the",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Interactionism  \n\n \nInteractionism",
+     "ctx": "alism in favour of materialism. \n\n  3.3 Interactionism  \n\n \nInteractionism is the view that mind and body – or men",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Epiphenomenalism  \n\n \nEpiphenomenalism",
+     "ctx": "rld (Hodgson 1988; Stapp\n1993). \n\n  3.4 Epiphenomenalism  \n\n \nEpiphenomenalism is the theory that mental events are ca",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "was  was",
+     "ctx": "hether that difference affected  who he\nwas  was not obvious to intuition. What would co",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "what  what",
+     "ctx": "or she meant  and are concentrating on\nwhat  what you intend to say  means. It seems as b",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "e,l",
+     "ctx": "or other, of heat or\ncold, light or shade,love or hatred, pain or pleasure. I can n",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "逗号后缺空格",
+     "evidence": "html/dualism/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "Readings , London: Routledge,\npp. 65–78.. \n\n Kitzler, P., 2015, ‘Tertullian’s con",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/dualism/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dubois",
+   "candidate_count": 6,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "=\n<https://plato.stanford.edu/archives/win2014/entries/social-construction-naturalisti",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dubois/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2016",
+     "ctx": "=\n<https://plato.stanford.edu/archives/sum2016/entries/double-consciousness/>. \n\n Powe",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dubois/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2011",
+     "ctx": "=\n<https://plato.stanford.edu/archives/sum2011/entries/alexander-crummell/>. \n\n Thread",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dubois/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.9",
+     "ctx": "and its use by\nMarxism” (Spivak, 2014, pp.9, 13; Du Bois, 1935, chapter 4);\nAllison",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/dubois/index.html"
+    },
+    {
+     "kind": "pp_no_space",
+     "token": "pp.1",
+     "ctx": "re of the Race , New\nYork: Knopf, 1996, pp.159–177.     \n \n\n Secondary literature",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "pp. 与页码之间缺空格（格式层）",
+     "evidence": "html/dubois/index.html"
+    },
+    {
+     "kind": "punct_run",
+     "token": "..",
+     "ctx": "ks’\nand ‘niggers’” (Du Bois, 1915, pp.....) \n\n \nDu Bois’s theory of democratic des",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "缩写句点或页码范围后多一个句点",
+     "evidence": "html/dubois/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "duhem",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "duns-scotus",
+   "candidate_count": 1,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "metaphysics  \n\n \nMetaphysics",
+     "ctx": "aphysics  \n\n  3.1 The subject matter of metaphysics  \n\n \nMetaphysics, according to Scotus, is a “real theore",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "标题／小标题与正文首词相邻，非重复词",
+     "evidence": "html/duns-scotus/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dutch-book",
+   "candidate_count": 2,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "win2019",
+     "ctx": "=\n< https://plato.stanford.edu/archives/win2019/entries/epistemic-utility/ >. \n\n –––, 2",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dutch-book/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "xposure to a sure loss (Hájek 2005; 2008a,b). Here, the\nConverse Dutch Book theorem",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dutch-book/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dynamic-choice",
+   "candidate_count": 0,
+   "hard": [],
+   "candidates": []
+  },
+  {
+   "slug": "dynamic-epistemic",
+   "candidate_count": 16,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2012",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2012/entries/logic-justification/ > \n \n Auch",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2014",
+     "ctx": "L=< https://plato.stanford.edu/archives/win2014/entries/logic-modal-origins/ > \n \n Balt",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "win2013",
+     "ctx": "L=< https://plato.stanford.edu/archives/win2013/entries/fitch-paradox/ > \n \n Bucheli, S",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2014",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2014/entries/logic-probability/ > \n \n Fagin,",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "sum2014",
+     "ctx": "L=< https://plato.stanford.edu/archives/sum2014/entries/logic-modal/ > \n \n Gerbrandy, J",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "fall2015",
+     "ctx": "L=< https://plato.stanford.edu/archives/fall2015/entries/logic-epistemic/ > \n \n Hintikka",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "word_digit_eq",
+     "token": "spr2014",
+     "ctx": "L=< https://plato.stanford.edu/archives/spr2014/entries/epistemic-paradoxes/ > \n \n Spoh",
+     "verdict": "false_positive",
+     "exempt_class": "A",
+     "reason": "存档 URL 季号或 DOI／文献编号片段，非正文文字",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Dynamic Dynamic",
+     "ctx": "els with “factual\nchange”.  \n\n  General Dynamic Dynamic Logic.  Girard, Seligman,\nand Liu (2012",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "Dynamic Dynamic",
+     "ctx": "eligman,\nand Liu (2012) propose General Dynamic Dynamic Logic  , a\nPropositional Dynamic Logic-",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "can can",
+     "ctx": "strictions.\nFirst, belief change in DEL can can involve higher-order beliefs (and\nnot j",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复情态词 can",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "because because",
+     "ctx": "ture:\n\n \n \n  This picture is disallowed because because it violates local\nconnectivity for  : w",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复连词 because",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "for   for",
+     "ctx": ".  \n\n \n\n  The   axiom schemes and rules for   for each\n   \n\n  The   axiom schemes and rul",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复介词 for",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "for   for",
+     "ctx": "ch\n   \n\n  The   axiom schemes and rules for   for\neach    \n\n  \n \n“If  F  follows from  a",
+     "verdict": "true_defect",
+     "exempt_class": null,
+     "reason": "重复介词 for",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "dynamic\ndynamic",
+     "ctx": "J. Seligman, and F. Liu, 2012, “General dynamic\ndynamic logic”, in Bolander et al. 2012: Vol. 8",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "术语、标题、引文或语法结构中的有意重复",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "proposed by van Benthem and Pacuit (2011a,b) and studied further in\nvan Benthem, Fe",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dynamic-epistemic/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "and Liu (2007), Liu (2008), Yamada (2007a,b,\n2008), van Eijck (2008), van Eijck and",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dynamic-epistemic/index.html"
+    }
+   ]
+  },
+  {
+   "slug": "dynamic-semantics",
+   "candidate_count": 4,
+   "hard": [],
+   "candidates": [
+    {
+     "kind": "doubled_word",
+     "token": "and  \nand",
+     "ctx": "sly a dependency between the pronouns   and  \nand the indefinites  a farmer  and  a donke",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/dynamic-semantics/index.html"
+    },
+    {
+     "kind": "doubled_word",
+     "token": "and  and",
+     "ctx": "ions (for\ninstance, coordinations with  and  and simple sequences of\ndeclarative sentenc",
+     "verdict": "false_positive",
+     "exempt_class": "C",
+     "reason": "公式变量、表格单元格或示例在文本抽取后相邻，非重复词",
+     "evidence": "html/dynamic-semantics/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "dition, see\nGroenendijk and Stokhof 1991a,b; Muskens 1991; Dekker 1993; Vermeulen\n1",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dynamic-semantics/index.html"
+    },
+    {
+     "kind": "comma_no_space",
+     "token": "a,b",
+     "ctx": "lassical Montague grammar (Montague 1974a,b, 1973; compare the entry\non\n  logical f",
+     "verdict": "false_positive",
+     "exempt_class": "B",
+     "reason": "作者-年份后缀（如 1988a,b）或丛书卷次后缀的规范写法",
+     "evidence": "html/dynamic-semantics/index.html"
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "entries": 92,
+  "candidates": 234,
+  "true_defect": 37,
+  "false_positive": 197,
+  "pending": 0,
+  "by_kind": {
+   "punct_run": 26,
+   "word_digit_eq": 78,
+   "doubled_word": 74,
+   "digit_for_letter": 12,
+   "pp_no_space": 7,
+   "comma_no_space": 37
+  }
+ }
+}
