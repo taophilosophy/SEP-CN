@@ -1,8 +1,8 @@
 # 变异测试验证（specs/078）
 
-变异体 39，杀死 39，变异分数 100.00%。
+变异体 41，杀死 41，变异分数 100.00%。
 
-**规则覆盖率**：审计器实际产出 16 条可检验规则（另有 6 条人工发现不适用变异样本），其中 16 条有样本覆盖，覆盖率 100.00%。
+**规则覆盖率**：审计器实际产出 13 条可检验规则（另有 3 条人工发现不适用变异样本），其中 13 条有样本覆盖，覆盖率 100.00%。
 
 | 用例 | 层 | 期望规则 | active 命中 | inactive 命中 | 判定 |
 | ---- | -- | ---- | ---- | ---- | ---- |
@@ -45,3 +45,5 @@
 | L2-slug-guard-comment | L2 | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN | RS-TASK-SLUG-JOIN-GUARDED | KILLED |
 | L2-path-guard-comment | L2 | RS-ZH-ABS-WRITE | RS-ZH-ABS-WRITE | — | KILLED |
 | L1-slug-guard-comment | L1 | PY-TASK-SLUG-JOIN | PY-TASK-SLUG-JOIN | PY-TASK-SLUG-JOIN-GUARDED | KILLED |
+| L2-task-slug-valid-guard | L2 | RS-TASK-SLUG-JOIN-GUARDED | RS-TASK-SLUG-JOIN-GUARDED | — | KILLED |
+| L2-zh-abs-write-valid-guard | L2 | RS-ZH-ABS-WRITE-GUARDED | RS-ZH-ABS-WRITE-GUARDED | — | KILLED |

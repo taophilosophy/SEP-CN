@@ -1,17 +1,14 @@
 {
- "total": 39,
- "killed": 39,
+ "total": 41,
+ "killed": 41,
  "mutation_score": 1.0,
- "live_rules": 22,
- "checkable_rules": 16,
- "covered_rules": 16,
+ "live_rules": 16,
+ "checkable_rules": 13,
+ "covered_rules": 13,
  "rule_coverage": 1.0,
  "uncovered_rules": [],
  "manual_findings_excluded": [
-  "MANUAL-CI-UNPINNED-BUNX",
   "MANUAL-CI-UNTRUSTED-ARGS",
-  "MANUAL-FETCH-HTTP-SCHEME",
-  "MANUAL-GOLDEN-CMD-FROM-JSON",
   "MANUAL-HISTORY-JWT",
   "MANUAL-LOCAL-PROXY-HARDCODED"
  ],
@@ -19,14 +16,14 @@
   {
    "check": "engine_hash_matches_disk",
    "ok": true,
-   "manifest": "5b5ab58f",
-   "disk": "5b5ab58f"
+   "manifest": "795c24c7",
+   "disk": "795c24c7"
   },
   {
    "check": "finding_count_matches_disk",
    "ok": true,
-   "manifest": 1715,
-   "disk": 1715
+   "manifest": 3034,
+   "disk": 3034
   }
  ],
  "failures": [],
@@ -584,6 +581,34 @@
    "inactive_hits": [
     "PY-TASK-SLUG-JOIN-GUARDED"
    ],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-task-slug-valid-guard",
+   "layer": "L2",
+   "expect": [
+    "RS-TASK-SLUG-JOIN-GUARDED"
+   ],
+   "active_hits": [
+    "RS-TASK-SLUG-JOIN-GUARDED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
+   "unexpected": [],
+   "killed": true
+  },
+  {
+   "id": "L2-zh-abs-write-valid-guard",
+   "layer": "L2",
+   "expect": [
+    "RS-ZH-ABS-WRITE-GUARDED"
+   ],
+   "active_hits": [
+    "RS-ZH-ABS-WRITE-GUARDED"
+   ],
+   "missing": [],
+   "inactive_hits": [],
    "unexpected": [],
    "killed": true
   }

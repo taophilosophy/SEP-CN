@@ -101,6 +101,7 @@
 - `results/findings.json` / `disposition.csv`（逐条）
 - `results/validation.md`（变异测试命中率）
 - `results/report.md`（结论 + 聚合 + 残余风险 + 建议）
+- `results/recheck-2026-12-24.md`（2026-12-24 复核档：钉定提交重跑命令、产物计数、处置与残余风险）
 
 ## 5 复核补遗与整改授权（2026-12-24）
 

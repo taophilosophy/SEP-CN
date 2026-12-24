@@ -449,7 +449,7 @@
       "layer": "L2",
       "ext": ".rs",
       "active": "fn is_safe_slug(slug: &str) -> bool { crate::slug::is_valid(slug) }\nfn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
-      "inactive": "fn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
+      "inactive": "fn noop_slug(slug: &str) -> String {\n    slug.to_string()\n}\n",
       "expect": [
         "RS-TASK-SLUG-JOIN-GUARDED"
       ],

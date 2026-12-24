@@ -460,5 +460,5 @@ specs/073-residual-consolidation/bin/md_purity_audit.py	5ef428fae851fcb7ca18ed91
 specs/073-residual-consolidation/bin/p11_h23_evidence.py	fcafe839bb040b35850bef29c135bed285a8c3e3148f07df645c00983c74d67f	073-residual-consolidation	H2／H3 证据生成器（073-H，只读、可复跑）。	2026-12-24	history
 specs/073-residual-consolidation/bin/p11_reclass.py	8d53dbed65571e70b66950934c0550869c4719632b109f8b40d59e2271678396	073-residual-consolidation	P11 分诊修正版（073-H1 证据，只读、可复跑）。	2026-12-24	history
 specs/073-residual-consolidation/bin/p11_triage.py	b73975455c70b930ce069db7f4ac7f1726e97553fff8ac6f0c067a26b574016d	073-residual-consolidation	P11 别名行分诊器（specs/073 H 组，只读、可复跑）。	2026-12-24	history
-specs/078-independent-security-audit/bin/audit.py	f386795db3850b9658f468f00db9d2d3e510fda8462c05f749179e92a37c2289	078-independent-security-audit	独立全量安全审计器（specs/078）。	2026-12-24	history
+specs/078-independent-security-audit/bin/audit.py	795c24c73aa3995e70a9f36d7c29760fe57e81f038dcd176c5cfe0eb62de6aad	078-independent-security-audit	独立全量安全审计器（specs/078）。	2026-12-24	history
 specs/078-independent-security-audit/bin/validate.py	a9615e040caaad3bdb7c61ccf6575f827424701a43a20b5faf4c9f9de10cc070	078-independent-security-audit	变异测试验证器（specs/078）。	2026-12-24	history

@@ -1,5 +1,7 @@
 # 独立全量安全审计报告（2026-12-08）
 
+> **2026-12-24 复核档**：本报告保留 2026-12-08 首版记录（旧数字为历史快照）。钉定提交 `baf7c79c9e994ad8255d3b40814c945541dff3da` 的重跑命令、计数与处置更新见 `recheck-2026-12-24.md`。
+
 本报告是 `specs/078-independent-security-audit` 的分析面：方法学、覆盖凭证、变异验证、findings 处置与残余风险。审计器为 `bin/audit.py`（纯标准库，`bin/signatures.json` + `bin/manual_findings.json` 为规则与人工发现数据），不复用 Mimosa / semgrep / Sonar / CodeQL。逐条见 `findings.json` / `disposition.csv`。
 
 ## 0 结论摘要
