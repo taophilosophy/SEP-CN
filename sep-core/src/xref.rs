@@ -134,6 +134,23 @@ pub enum XrefCommand {
         #[arg(long)]
         quality_only: bool,
     },
+    /// §17 七维评分：逐条算分并写 `score.jsonl`（每维度带公式与数据源依据）
+    ///
+    /// 权重与量化口径见 `specs/083-multilingual-xref-archive/spec.md` §17.1。
+    /// 每维度给 `score`／`weight`／`basis`；数据源缺失的子项记 0 并进 `unscored`
+    /// （写清缺什么），不静默跳过。总分 `total` 按「可算权重」归一为 100 分制，
+    /// 原始分另记 `raw_total`／`scored_weight`，可反算（§17.3 逐条可复算）。
+    Score {
+        /// 条目 id（可重复或用逗号分隔）
+        #[arg(long, required = true, value_delimiter = ',')]
+        item: Vec<String>,
+        /// 输出 jsonl 路径（相对仓库根）
+        #[arg(long, default_value = "baseline/xref/eval/score.jsonl")]
+        out: String,
+        /// 只打印，不写盘
+        #[arg(long)]
+        dry_run: bool,
+    },
 }
 
 struct Dataset {
@@ -1416,6 +1433,749 @@ fn short_role(_: usize) -> &'static str {
     "s"
 }
 
+/// §17 评价体系：七维权重（满分 100，§17.1）。
+/// §17.1 七维权重（满分 100）：`source_reliability 25｜completeness 20｜terminology 15｜
+/// persons 10｜structure 10｜scholarly_note 10｜edition_traceability 10`。权重落在各
+/// `dim_*` 构造器里，此处不另立副本以免两处漂移。
+///
+/// 中文完整性的中英字符比满分带（§17.1：正文段 0.18–0.55）。
+const ZH_RATIO_BAND: (f64, f64) = (0.18, 0.55);
+/// 评分产物 schema。
+const SCORE_SCHEMA: &str = "sep-cn-xref-score/1";
+const ALIGN_REL: &str = "baseline/xref/align/align.jsonl";
+const LEX_TBX_REL: &str = "baseline/xref/align/lex-tbx.jsonl";
+const QUALITY_REL: &str = "baseline/xref/align/quality.jsonl";
+const PARA_INDEX_NONZH_REL: &str = "baseline/xref/align/para-index-nonzh.jsonl";
+const RATIO_BANDS_REL: &str = "baseline/xref/eval/ratio-bands.json";
+
+/// 一维结果：分值、权重、可复算依据、缺失子项说明、该维是否整体可算。
+struct DimScore {
+    name: &'static str,
+    score: f64,
+    weight: f64,
+    basis: String,
+    missing: Vec<String>,
+    /// 该维主数据源是否存在。`false` 即整维无源（记 0 分并入 `unscored`），
+    /// 用来算「可算权重」以区分「低分」与「无据」——两者不可混为一谈。
+    computable: bool,
+}
+
+impl DimScore {
+    fn new(name: &'static str, score: f64, weight: f64, basis: String) -> Self {
+        Self {
+            name,
+            score: score.clamp(0.0, weight),
+            weight,
+            basis,
+            missing: Vec::new(),
+            computable: true,
+        }
+    }
+
+    /// 整维无数据源：0 分、不可算、必须留痕。
+    fn absent(name: &'static str, weight: f64, basis: String, what: impl Into<String>) -> Self {
+        Self {
+            name,
+            score: 0.0,
+            weight,
+            basis,
+            missing: vec![what.into()],
+            computable: false,
+        }
+    }
+
+    fn to_json(&self) -> Value {
+        json!({
+            "name": self.name,
+            "score": (self.score * 100.0).round() / 100.0,
+            "weight": self.weight,
+            "basis": self.basis,
+            "missing": self.missing,
+        })
+    }
+}
+
+/// §17.1 分层：`ex≥95`｜`sss 90–94`｜…｜`f<40`。边界按「含下界」判，故 95.0 即 ex。
+fn score_tier(total: f64) -> &'static str {
+    if total >= 95.0 {
+        "ex"
+    } else if total >= 90.0 {
+        "sss"
+    } else if total >= 85.0 {
+        "ss"
+    } else if total >= 80.0 {
+        "s"
+    } else if total >= 75.0 {
+        "a"
+    } else if total >= 70.0 {
+        "b"
+    } else if total >= 60.0 {
+        "c"
+    } else if total >= 50.0 {
+        "d"
+    } else if total >= 40.0 {
+        "e"
+    } else {
+        "f"
+    }
+}
+
+/// 读 jsonl 为 `Value` 流；文件缺省即空（缺文件由调用方按维度判 gap）。
+fn read_jsonl(path: &Path) -> Vec<Value> {
+    std::fs::read_to_string(path)
+        .ok()
+        .map(|t| {
+            t.lines()
+                .filter(|l| !l.trim().is_empty())
+                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+                .collect()
+        })
+        .unwrap_or_default()
+}
+
+/// 单值取数：`Value` 的 f64（整型与浮点都收）。
+fn num_of(v: &Value, key: &str) -> Option<f64> {
+    v.get(key).and_then(Value::as_f64)
+}
+
+/// 中位数（偶数取中间两值均值）；空集返回 `None`。
+fn median(values: &[f64]) -> Option<f64> {
+    if values.is_empty() {
+        return None;
+    }
+    let mut v = values.to_vec();
+    v.sort_by(|a, b| a.partial_cmp(b).unwrap_or(std::cmp::Ordering::Equal));
+    let n = v.len();
+    Some(if n % 2 == 1 {
+        v[n / 2]
+    } else {
+        (v[n / 2 - 1] + v[n / 2]) / 2.0
+    })
+}
+
+/// 版本号归一：`Fall_2017`／`Fall 2017` → `Fall_2017` 目录名；不可解析返回 `None`。
+fn edition_dir_of(raw: &str) -> Option<String> {
+    norm_edition(raw).map(|e| edition_dir(&e))
+}
+
+/// 从节标题抽出节号（`1.`／`2.7`／`03 `），供节覆盖率按号配对。
+fn section_number(heading: &str) -> Option<String> {
+    let s = heading.trim_start();
+    let digits: String = s.chars().take_while(|c| c.is_ascii_digit() || *c == '.').collect();
+    if digits.is_empty() || !digits.starts_with(|c: char| c.is_ascii_digit()) {
+        return None;
+    }
+    let n = digits.trim_end_matches('.').to_string();
+    if n.is_empty() || n.contains("..") {
+        None
+    } else {
+        Some(n)
+    }
+}
+
+/// 维度一：来源可靠性（25）——译者实名＋单位 10／SEP 许可或学术期刊 8／许可授权明确 4／URL 可核 3。
+fn dim_source_reliability(it: &Value, sources: &[Value]) -> DimScore {
+    let sid = text_of(it, "source_id");
+    let weight = 25.0_f64;
+    let src = sources.iter().find(|s| text_of(s, "id") == sid);
+    let mut score = 0.0_f64;
+    let mut parts: Vec<String> = Vec::new();
+    let mut missing: Vec<String> = Vec::new();
+
+    let Some(src) = src else {
+        return DimScore::absent(
+            "source_reliability",
+            weight,
+            format!("来源：sources.json 无 `{sid}` 记录，四子项均无法判"),
+            format!("sources.json 缺 source_id `{sid}`"),
+        );
+    };
+
+    // 10 分：条目译者实名＋单位（§17.1 口径落在 item.translator，非 source.translators_scope）。
+    let translators = it.get("translator").and_then(Value::as_array).cloned().unwrap_or_default();
+    if translators.is_empty() {
+        missing.push("catalog 该条 translator[] 为空（无译者实名）".into());
+    } else {
+        let named = translators.iter().all(|t| !text_of(t, "name").trim().is_empty());
+        let affil = translators.iter().all(|t| !text_of(t, "affiliation").trim().is_empty());
+        if named && affil {
+            score += 10.0;
+            parts.push("译者实名＋单位齐（10）".into());
+        } else if named {
+            // 半给：实名在而单位缺，实证上是 admission 的主要缺口。
+            score += 5.0;
+            parts.push("译者实名齐、单位不全（5）".into());
+        } else {
+            parts.push("译者未实名（0）".into());
+        }
+        if !affil {
+            missing.push("translator[].affiliation 有缺项".into());
+        }
+    }
+
+    // 8 分：SEP 许可 granted，或来源属学术期刊／丛书。
+    let perm = src
+        .get("sep_permission")
+        .and_then(|p| p.get("status"))
+        .and_then(Value::as_str)
+        .unwrap_or("");
+    let kind = text_of(src, "kind");
+    let academic = matches!(kind, "journal" | "book_series" | "book_series_part");
+    if perm == "granted" {
+        score += 8.0;
+        parts.push("SEP 许可 granted（8）".into());
+    } else if academic {
+        score += 8.0;
+        parts.push(format!("学术载体 kind={kind}（8）"));
+    } else {
+        parts.push(format!("许可 {perm:?}、kind={kind}，非学术载体（0）"));
+        missing.push(format!("sep_permission.status={perm:?} 且 kind={kind} 不属学术期刊／丛书"));
+    }
+
+    // 4 分：许可／授权明确（条目 rights_note 优先，退而取来源 license_note）。
+    let rn = text_of(it, "rights_note").trim();
+    let ln = text_of(src, "license_note").trim();
+    if !rn.is_empty() && rn != "not_stated" {
+        score += 4.0;
+        parts.push("条目 rights_note 明确（4）".into());
+    } else if !ln.is_empty() {
+        score += 4.0;
+        parts.push("来源 license_note 明确（4）".into());
+    } else {
+        parts.push("许可／授权未说明（0）".into());
+        missing.push("item.rights_note 与 source.license_note 皆空".into());
+    }
+
+    // 3 分：URL 可核（以 http(s) 开头；非 http 形态不可回源，如 `weixin://`）。
+    let url = text_of(it, "url");
+    if url.starts_with("http://") || url.starts_with("https://") {
+        score += 3.0;
+        parts.push("url 为 http(s)（3）".into());
+    } else {
+        parts.push(format!("url 非 http(s)：`{}`（0）", if url.is_empty() { "<空>" } else { url }));
+        missing.push("item.url 非 http(s)，不可回源核验".into());
+    }
+
+    DimScore {
+        name: "source_reliability",
+        score: score.min(weight),
+        weight,
+        basis: format!("来源：catalog item.translator/rights_note/url ＋ sources.json `{sid}`；{}", parts.join("；")),
+        missing,
+        computable: true,
+    }
+}
+
+/// 维度二：完整性（20）——字符比 12（中文 0.18–0.55 带内满分；非中文按 ratio-bands）
+/// ＋节覆盖率 5 ＋文献节已译 3。
+fn dim_completeness(
+    it: &Value,
+    align_rows: &[Value],
+    para_rows: &[Value],
+    src_rows: &[Value],
+    ratio_bands: &Value,
+    quality_rows: &[Value],
+) -> DimScore {
+    let weight = 20.0;
+    let lang = text_of(it, "lang");
+    let mut score = 0.0;
+    let mut parts: Vec<String> = Vec::new();
+    let mut missing: Vec<String> = Vec::new();
+
+    // — 字符比 12 —
+    if lang.starts_with("zh") {
+        let ratios: Vec<f64> = align_rows
+            .iter()
+            .filter(|r| text_of(r, "mapping") != "front-matter")
+            .filter(|r| text_of(r, "mapping") != "heading")
+            .filter_map(|r| num_of(r, "len_ratio"))
+            .collect();
+        match median(&ratios) {
+            Some(m) => {
+                let (lo, hi) = ZH_RATIO_BAND;
+                let dev = if m < lo { lo - m } else if m > hi { m - hi } else { 0.0 };
+                // 每偏离 0.01 扣 5 分，扣完为止（满分 12），即线性衰减斜率 500。
+                let pts = (12.0 - dev * 500.0).max(0.0);
+                score += pts;
+                parts.push(format!(
+                    "中英字符比中位 {m:.3}（带 {lo}–{hi}，偏离 {dev:.3}→{pts:.1}/12）"
+                ));
+                if dev > 0.0 {
+                    missing.push(format!("中位字符比 {m:.3} 落在带外 {lo}–{hi}"));
+                }
+            }
+            None => missing.push("align.jsonl 无该条正文行（mapping≠front-matter/heading），字符比不可算".into()),
+        }
+    } else {
+        // 非中文：按语种分档（`eval/ratio-bands.json`）。译文侧字符取 para-index-nonzh，
+        // 英文侧取 `src/<edition>` 的 body 段。
+        let zhc: usize = para_rows.iter().filter_map(|r| num_of(r, "chars")).sum::<f64>() as usize;
+        let src_chars: usize = src_rows
+            .iter()
+            .filter(|r| text_of(r, "role") == "body")
+            .map(|r| text_of(r, "text").chars().count())
+            .sum();
+        let band = ratio_bands
+            .get("languages")
+            .and_then(|l| l.get(&lang))
+            .filter(|b| text_of(b, "status") == "calibrated");
+        if src_chars == 0 {
+            missing.push(format!("`{lang}` 缺 src/<edition> 正文，字符比不可算"));
+        } else if let Some(b) = band {
+            let ratio = zhc as f64 / src_chars as f64;
+            let full_lo = b.get("full_band").and_then(|x| x.get(0)).and_then(Value::as_f64).unwrap_or(0.0);
+            let full_hi = b.get("full_band").and_then(|x| x.get(1)).and_then(Value::as_f64).unwrap_or(0.0);
+            let zero_lo = b.get("zero_band").and_then(|x| x.get(0)).and_then(Value::as_f64).unwrap_or(0.0);
+            let zero_hi = b.get("zero_band").and_then(|x| x.get(1)).and_then(Value::as_f64).unwrap_or(0.0);
+            // 带内满分；带外到零分带线性衰减；零分带外 0。
+            let pts = if ratio >= full_lo && ratio <= full_hi {
+                12.0
+            } else if ratio < full_lo {
+                if ratio <= zero_lo {
+                    0.0
+                } else {
+                    12.0 * (ratio - zero_lo) / (full_lo - zero_lo)
+                }
+            } else if ratio >= zero_hi {
+                0.0
+            } else {
+                12.0 * (zero_hi - ratio) / (zero_hi - full_hi)
+            };
+            score += pts.clamp(0.0, 12.0);
+            parts.push(format!(
+                "字符比 {ratio:.3}（{lang} 满分带 {full_lo}–{full_hi}，零分带 {zero_lo}–{zero_hi}→{pts:.1}/12；译文 {zhc} 字／原文 {src_chars} 字）"
+            ));
+            if pts < 12.0 {
+                missing.push(format!("字符比 {ratio:.3} 落在 {lang} 满分带外"));
+            }
+        } else {
+            let status = ratio_bands
+                .get("languages")
+                .and_then(|l| l.get(&lang))
+                .map(|b| text_of(b, "status"))
+                .unwrap_or("缺档");
+            parts.push(format!("{lang} 字符比档 status={status}，不设该子维度"));
+            missing.push(format!(
+                "ratio-bands.json 无 `{lang}` 已校准档（status={status}），按 §17.1 该子项不参与计分"
+            ));
+        }
+    }
+
+    // — 节覆盖率 5：按节号配对（中文 zh_heading / 非中文 para-index head ↔ src heading）—
+    let src_nums: BTreeSet<String> = src_rows
+        .iter()
+        .filter(|r| text_of(r, "role") == "body")
+        .filter_map(|r| section_number(text_of(r, "heading")))
+        .collect();
+    let trans_nums: BTreeSet<String> = if lang.starts_with("zh") {
+        align_rows
+            .iter()
+            .filter_map(|r| section_number(text_of(r, "zh_heading")))
+            .collect()
+    } else {
+        para_rows.iter().filter_map(|r| section_number(text_of(r, "head"))).collect()
+    };
+    if src_nums.is_empty() {
+        missing.push("src/<edition> 无带节号的 body 节标题，节覆盖率不可算".into());
+    } else if trans_nums.is_empty() {
+        parts.push("译本无编号节标题，节覆盖率 0/5".into());
+        missing.push("译本侧无编号节标题（zh_heading／para head 皆非 `N.` 形式）".into());
+    } else {
+        let hit = src_nums.intersection(&trans_nums).count();
+        let cov = hit as f64 / src_nums.len() as f64;
+        score += cov * 5.0;
+        parts.push(format!(
+            "节覆盖率 {hit}/{}（{cov:.3}→{:.2}/5）",
+            src_nums.len(),
+            cov * 5.0
+        ));
+    }
+
+    // — 文献节已译 3：quality.jsonl 无该条 `references-not-translated` —
+    let refs_untranslated = quality_rows
+        .iter()
+        .any(|q| text_of(q, "type") == "references-not-translated");
+    if quality_rows.is_empty() {
+        // 非中文无 quality 行：按 §17.1 口径缺标记即无从判，记 gap。
+        missing.push("quality.jsonl 无该条任何标记，文献节是否已译不可判".into());
+    } else if refs_untranslated {
+        parts.push("文献节有 references-not-translated（0/3）".into());
+        missing.push("文献节未译（quality.jsonl references-not-translated）".into());
+    } else {
+        score += 3.0;
+        parts.push("文献节无未译标记（3）".into());
+    }
+
+    DimScore {
+        name: "completeness",
+        score: score.min(weight),
+        weight,
+        basis: format!("来源：align.jsonl／para-index-nonzh.jsonl／src/<edition>／ratio-bands.json／quality.jsonl；{}", parts.join("；")),
+        missing,
+        computable: true,
+    }
+}
+
+/// 维度三／四：术语（15）与人名（10）一致性——`lex-tbx.jsonl` 的 `verdict=tbx-conflict-high`
+/// 条数（`zh_quality=clean` 切片）。
+fn dim_tbx(name: &'static str, kind: &str, weight: f64, per: f64, lex_rows: &[Value], has_lex: bool) -> DimScore {
+    if !has_lex {
+        return DimScore::absent(
+            name,
+            weight,
+            "来源：lex-tbx.jsonl 无该条记录（该语种不做 TBX 交叉，§16／Q19）".to_string(),
+            "lex-tbx.jsonl 无该条记录，冲突率不可算",
+        );
+    }
+    let conflicts: Vec<&Value> = lex_rows
+        .iter()
+        .filter(|r| text_of(r, "kind") == kind)
+        .filter(|r| text_of(r, "zh_quality") == "clean")
+        .filter(|r| text_of(r, "verdict") == "tbx-conflict-high")
+        .collect();
+    let n = conflicts.len() as f64;
+    let score = (weight - n * per).max(0.0);
+    let clean_n = lex_rows
+        .iter()
+        .filter(|r| text_of(r, "kind") == kind)
+        .filter(|r| text_of(r, "zh_quality") == "clean")
+        .count();
+    DimScore::new(
+        name,
+        score,
+        weight,
+        format!(
+            "来源：lex-tbx.jsonl 该条 {kind} 类 clean 切片 {clean_n} 条，冲突 high {n:.0} 条（每 {per:.1} 分扣一次）；{score:.1}/{weight}"
+        ),
+    )
+}
+
+/// 维度五：结构可对齐性（10）——`confidence=high` 占比×6 ＋ `anchor` 占比×4。
+fn dim_structure(align_rows: &[Value], has_align: bool) -> DimScore {
+    let weight = 10.0;
+    if !has_align {
+        return DimScore::absent(
+            "structure",
+            weight,
+            "来源：align.jsonl 无该条行，结构与锚点占比不可算".to_string(),
+            "align.jsonl 无该条行，confidence/anchor 占比不可算",
+        );
+    }
+    let n = align_rows.len() as f64;
+    let high = align_rows.iter().filter(|r| text_of(r, "confidence") == "high").count() as f64;
+    let anchor = align_rows.iter().filter(|r| text_of(r, "mapping") == "anchor").count() as f64;
+    let score = (high / n) * 6.0 + (anchor / n) * 4.0;
+    let mut d = DimScore::new(
+        "structure",
+        score,
+        weight,
+        format!(
+            "来源：align.jsonl 该条 {n:.0} 行；confidence=high {high:.0}（{:.3}×6）＋mapping=anchor {anchor:.0}（{:.3}×4）→{score:.2}/10",
+            high / n,
+            anchor / n
+        ),
+    );
+    if anchor == 0.0 {
+        // 现行产出无 `mapping=anchor` 取值（写盘逻辑只产 one-to-one／merged），
+        // 该子项恒 0 而总分上限实为 6 分，必须显式入账。
+        d.missing.push("align.jsonl 现产无 mapping=anchor 行（anchor 占比子项恒 0，实占 4 分）".into());
+    }
+    d
+}
+
+/// 维度六：译注与学术规范（10）——译注 4／术语对照 3／无 AI 标注 3。
+fn dim_scholarly_note(text: &str, lang: &str, has_text: bool) -> DimScore {
+    let weight = 10.0;
+    if !has_text {
+        return DimScore::absent(
+            "scholarly_note",
+            weight,
+            "来源：archive_path 正文不可读，三项均不可算".to_string(),
+            "archive_path 正文缺失／不可读",
+        );
+    }
+    let mut score = 0.0;
+    let mut parts: Vec<String> = Vec::new();
+    let mut missing: Vec<String> = Vec::new();
+
+    // 4 分：译注标记（中文「译者注／译注」；葡语「Nota do tradutor／N.T.」；通用 Translated by）。
+    let note_hits = ["译者注", "译注", "Nota do tradutor", "Nota do Tradutor", "Translated by", "N. do T."]
+        .iter()
+        .filter(|m| text.contains(*m))
+        .count();
+    if note_hits > 0 {
+        score += 4.0;
+        parts.push(format!("译注标记 present（{note_hits} 种形态，4）"));
+    } else {
+        parts.push("无译注标记（0/4）".into());
+        missing.push(format!("{lang} 正文未检得译注标记"));
+    }
+
+    // 3 分：术语对照括注 ≥3 处（中文全角「（English）」；非中文半角「(English)」）。
+    let glosses = count_term_glosses(text, lang);
+    if glosses >= 3 {
+        score += 3.0;
+        parts.push(format!("术语对照括注 {glosses} 处（3）"));
+    } else {
+        let pts = (glosses as f64) / 3.0 * 3.0;
+        score += pts;
+        parts.push(format!("术语对照括注 {glosses} 处（{pts:.1}/3）"));
+        missing.push(format!("术语对照括注仅 {glosses} 处（阈值 3）"));
+    }
+
+    // 3 分：无 AI 标注（不含 ChatGPT／DeepL／机器翻译）。
+    let ai_markers = ["ChatGPT", "DeepL", "机器翻译", "GPT-4", "OpenAI"];
+    let ai: Vec<&str> = ai_markers
+        .iter()
+        .copied()
+        .filter(|m| text.contains(*m) || text.to_ascii_lowercase().contains(&m.to_ascii_lowercase()))
+        .collect();
+    if ai.is_empty() {
+        score += 3.0;
+        parts.push("无 AI 标注（3）".into());
+    } else {
+        parts.push(format!("检出 AI 标注 {ai:?}（0/3）"));
+        missing.push(format!("检出 AI 标注 {ai:?}"));
+    }
+
+    DimScore {
+        name: "scholarly_note",
+        score: score.min(weight),
+        weight,
+        basis: format!("来源：archive_path 正文全文扫描；{}", parts.join("；")),
+        missing,
+        computable: true,
+    }
+}
+
+/// 数术语对照括注：中文按全角「（…）」，非中文按半角「(…)」；只收拉丁字母、无数字、
+/// 长度 1–40 的括号串，避免把编号／年份误计。
+fn count_term_glosses(text: &str, lang: &str) -> usize {
+    let (open, close) = if lang.starts_with("zh") { ('（', '）') } else { ('(', ')') };
+    let mut n = 0usize;
+    let mut rest = text;
+    while let Some(i) = rest.find(open) {
+        let after = &rest[i + open.len_utf8()..];
+        let Some(j) = after.find(close) else { break };
+        let inner = &after[..j];
+        let latin_start = inner.chars().next().is_some_and(|c| c.is_ascii_alphabetic());
+        let no_digit = !inner.chars().any(|c| c.is_ascii_digit());
+        let len_ok = (1..=40).contains(&inner.chars().count());
+        if latin_start && no_digit && len_ok {
+            n += 1;
+        }
+        rest = &after[j + close.len_utf8()..];
+    }
+    n
+}
+
+/// 维度七：底本可核性（10）——版次明确 5 ＋ `src/<edition>/<slug>.jsonl` 存在 5。
+fn dim_edition_traceability(it: &Value, root: &Path) -> DimScore {
+    let weight = 10.0_f64;
+    let mut score = 0.0_f64;
+    let mut parts: Vec<String> = Vec::new();
+    let mut missing: Vec<String> = Vec::new();
+
+    let edition = text_of(it, "sep_edition");
+    if edition.is_empty() || edition == "edition_unknown" {
+        parts.push(format!("sep_edition={edition:?}（0/5）"));
+        missing.push("sep_edition 未定（edition_unknown），版次不可核".into());
+    } else {
+        score += 5.0;
+        parts.push(format!("版次 `{edition}` 明确（5）"));
+    }
+
+    let slug = text_of(it, "slug");
+    let src_rel = edition_dir_of(edition).map(|d| format!("{SRC_PREFIX}{d}/{slug}.jsonl"));
+    match src_rel {
+        Some(rel) if root.join(rel.replace('/', std::path::MAIN_SEPARATOR_STR)).exists() => {
+            score += 5.0;
+            parts.push(format!("`{rel}` 在盘（5）"));
+        }
+        Some(rel) => {
+            parts.push(format!("`{rel}` 缺（0/5）"));
+            missing.push(format!("src/<edition>/{slug}.jsonl 不存在（需先 src-fetch）"));
+        }
+        None => {
+            parts.push("版次不可解析，无法定位 src 文件（0/5）".into());
+            missing.push("版次不可解析，src 路径无从构造".into());
+        }
+    }
+
+    DimScore {
+        name: "edition_traceability",
+        score: score.min(weight),
+        weight,
+        basis: format!("来源：catalog sep_edition ＋ src/manifest 落盘文件；{}", parts.join("；")),
+        missing,
+        computable: true,
+    }
+}
+
+/// §17 单条评分：七维算分 → `total`（按可算权重归一到 100 分制）＋`tier`＋`unscored`。
+fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -> Value {
+    let id = text_of(it, "id").to_string();
+    let slug = text_of(it, "slug").to_string();
+    let lang = text_of(it, "lang").to_string();
+
+    let align_all = read_jsonl(&root.join(ALIGN_REL));
+    let lex_all = read_jsonl(&root.join(LEX_TBX_REL));
+    let quality_all = read_jsonl(&root.join(QUALITY_REL));
+    let para_all = read_jsonl(&root.join(PARA_INDEX_NONZH_REL));
+    let align_rows: Vec<Value> = align_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
+    let lex_rows: Vec<Value> = lex_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
+    let quality_rows: Vec<Value> =
+        quality_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
+    let para_rows: Vec<Value> = para_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
+
+    let src_rows: Vec<Value> = edition_dir_of(text_of(it, "sep_edition"))
+        .map(|d| root.join(format!("{SRC_PREFIX}{d}/{slug}.jsonl").replace('/', std::path::MAIN_SEPARATOR_STR)))
+        .map(|p| read_jsonl(&p))
+        .unwrap_or_default();
+
+    let archive_rel = text_of(it, "archive_path");
+    let archive_text = std::fs::read_to_string(root.join(archive_rel.replace('/', std::path::MAIN_SEPARATOR_STR))).ok();
+
+    let dims = vec![
+        dim_source_reliability(it, sources),
+        dim_completeness(
+            it,
+            &align_rows,
+            &para_rows,
+            &src_rows,
+            ratio_bands,
+            &quality_rows,
+        ),
+        dim_tbx("terminology", "term", 15.0, 1.5, &lex_rows, !lex_rows.is_empty()),
+        dim_tbx("persons", "person", 10.0, 2.0, &lex_rows, !lex_rows.is_empty()),
+        dim_structure(&align_rows, !align_rows.is_empty()),
+        dim_scholarly_note(
+            archive_text.as_deref().unwrap_or(""),
+            &lang,
+            archive_text.is_some(),
+        ),
+        dim_edition_traceability(it, root),
+    ];
+
+    // §17.1：总分 = Σ(权重×维度得分)，缺数据的维度按 0 计入——**不做归一**，
+    // 否则「无据」会被换算成高分，违背 §17.3 可复算语义。另记 `scored_weight`
+    // （可算权重）与 `normalized_total`（可算权重下的 100 分制折算）供诊断，
+    // 二者皆为辅助字段，`total`／`tier` 恒按 §17.1 原式。
+    let raw: f64 = dims.iter().map(|d| d.score).sum();
+    let scored_weight: f64 = dims.iter().filter(|d| d.computable).map(|d| d.weight).sum();
+    let total = (raw * 100.0).round() / 100.0;
+    let normalized = if scored_weight > 0.0 {
+        ((raw / scored_weight) * 100.0 * 100.0).round() / 100.0
+    } else {
+        0.0
+    };
+
+    let unscored: Vec<Value> = dims
+        .iter()
+        .flat_map(|d| {
+            d.missing.iter().map(move |m| {
+                json!({
+                    "dim": d.name,
+                    "reason": m,
+                    "dim_score": (d.score * 100.0).round() / 100.0,
+                    "dim_weight": d.weight,
+                })
+            })
+        })
+        .collect();
+
+    json!({
+        "schema": SCORE_SCHEMA,
+        "item_id": id,
+        "slug": slug,
+        "lang": lang,
+        "total": total,
+        "scored_weight": (scored_weight * 100.0).round() / 100.0,
+        "normalized_total": normalized,
+        "tier": score_tier(total),
+        "dims": dims.iter().map(DimScore::to_json).collect::<Vec<_>>(),
+        "unscored": unscored,
+    })
+}
+
+/// `sep xref score`：逐条算七维分并写 jsonl（§17）。
+pub fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run: bool) -> Envelope {
+    let ds = audit_dataset(root);
+    if !ds.violations.is_empty() {
+        let errs: Vec<Diagnostic> = ds
+            .violations
+            .iter()
+            .map(|v| Diagnostic::error("E_XREF", v.clone()))
+            .collect();
+        return Envelope::new("xref.score", EXIT_DATA_ERROR).with_errors(errs);
+    }
+    let ratio_bands: Value = std::fs::read_to_string(root.join(RATIO_BANDS_REL))
+        .ok()
+        .and_then(|t| serde_json::from_str(&t).ok())
+        .unwrap_or_else(|| json!({"languages": {}}));
+
+    let mut rows: Vec<Value> = Vec::new();
+    let mut failed: Vec<Value> = Vec::new();
+    for item_id in items {
+        if !ds.items.iter().any(|v| text_of(v, "id") == item_id) {
+            failed.push(json!({"item": item_id, "error": "catalog 无此 id"}));
+            continue;
+        }
+        let it = ds.items.iter().find(|v| text_of(v, "id") == item_id).expect("已校验存在");
+        rows.push(score_item(root, it, &ds.sources, &ratio_bands));
+    }
+
+    if !dry_run && !rows.is_empty() {
+        let path = root.join(out_rel.replace('/', std::path::MAIN_SEPARATOR_STR));
+        if let Some(dir) = path.parent() {
+            let _ = std::fs::create_dir_all(dir);
+        }
+        let body: String = rows
+            .iter()
+            .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+            .collect();
+        if let Err(e) = std::fs::write(&path, body) {
+            return Envelope::new("xref.score", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XREF_IO",
+                format!("写 {out_rel} 失败：{e}"),
+            )]);
+        }
+    }
+
+    let tier_counts: BTreeMap<String, usize> = rows
+        .iter()
+        .fold(BTreeMap::new(), |mut acc, r| {
+            *acc.entry(text_of(r, "tier").to_string()).or_insert(0) += 1;
+            acc
+        });
+    let total_min = rows.iter().filter_map(|r| num_of(r, "total")).fold(f64::INFINITY, f64::min);
+    let total_max = rows.iter().filter_map(|r| num_of(r, "total")).fold(f64::NEG_INFINITY, f64::max);
+    let gap_items = rows.iter().filter(|r| !r["unscored"].as_array().is_none_or(Vec::is_empty)).count();
+
+    let ok = failed.is_empty();
+    let data = json!({
+        "dry_run": dry_run,
+        "out": out_rel,
+        "count": rows.len(),
+        "tier_counts": tier_counts,
+        "total_min": if rows.is_empty() { 0.0 } else { total_min },
+        "total_max": if rows.is_empty() { 0.0 } else { total_max },
+        "items_with_unscored": gap_items,
+        "failed": failed,
+    });
+    if ok {
+        Envelope::new("xref.score", EXIT_OK).with_data(data)
+    } else {
+        let errs: Vec<Diagnostic> = failed
+            .iter()
+            .map(|f| Diagnostic::error("E_XREF_SCORE", serde_json::to_string(f).unwrap_or_default()))
+            .collect();
+        Envelope::new("xref.score", EXIT_VIOLATION)
+            .with_errors(errs)
+            .with_data(data)
+    }
+}
+
 /// §17／Q16 台账闭合：`issues/<item_id>.tsv` 的 `status=open` 行须与 `ref-errata.tsv` 一一对应。
 ///
 /// 键为 `(item_id, p_id, type, finding|defect)`——两份表对同一缺陷用不同列名（`finding` 与
@@ -1885,6 +2645,11 @@ pub fn dispatch(command: &crate::Command, root: &Path) -> Envelope {
                 align_items(root, item, *dry_run)
             }
         }
+        XrefCommand::Score {
+            item,
+            out,
+            dry_run,
+        } => score_items(root, item, out, *dry_run),
         XrefCommand::List { slug, lang, status } => {
             let ds = match load_or_error(root, "xref.list") {
                 Ok(v) => v,
@@ -2229,6 +2994,202 @@ mod tests {
             env.exit_code, EXIT_VIOLATION,
             "issues open 行无 ref-errata 对应未被拦下"
         );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    // — §17 七维评分：分层、可复算、缺数据显式化 —
+
+    /// 分层边界：每档下界命中该档，差 0.01 落入下一档（§17.1「含下界」口径）。
+    #[test]
+    fn score_tier_boundaries() {
+        assert_eq!(score_tier(100.0), "ex");
+        assert_eq!(score_tier(95.0), "ex");
+        assert_eq!(score_tier(94.99), "sss");
+        assert_eq!(score_tier(90.0), "sss");
+        assert_eq!(score_tier(89.99), "ss");
+        assert_eq!(score_tier(85.0), "ss");
+        assert_eq!(score_tier(80.0), "s");
+        assert_eq!(score_tier(75.0), "a");
+        assert_eq!(score_tier(70.0), "b");
+        assert_eq!(score_tier(60.0), "c");
+        assert_eq!(score_tier(50.0), "d");
+        assert_eq!(score_tier(40.0), "e");
+        assert_eq!(score_tier(0.0), "f");
+    }
+
+    /// 中文全维齐备构造：语言一致性维度按 §17.1 逐项得满。
+    #[test]
+    fn score_full_marks_for_complete_chinese_item() {
+        let root = temp_root("score-full");
+        let id = "zh-demo__gauge";
+        let slug = "gauge";
+        let text_rel = "baseline/xref/texts/zh-Hans/gauge--zh-demo.md";
+        std::fs::create_dir_all(root.join("baseline/xref/texts/zh-Hans")).unwrap();
+        // 评分读 align／quality 两张表，夹具须自建其父目录（temp_root 只建 texts/pt）。
+        std::fs::create_dir_all(root.join("baseline/xref/align")).unwrap();
+        std::fs::create_dir_all(root.join("baseline/xref/eval")).unwrap();
+        std::fs::create_dir_all(root.join("baseline/xref/src/Fall_2024")).unwrap();
+        // 正文：带译注、3 处术语括注、无 AI 标注。
+        let body = "<!-- sep-xref -->\n\n1. 导言\n\n感受质（qualia）是经验的主观性质。译者注：此处从原文直译。\n\n\
+                    2. 立场\n\n现象概念（phenomenal concept）与主观特性（subjective character）皆属此列。\n";
+        std::fs::write(root.join(text_rel), body).unwrap();
+
+        // 中文节标题：1／2 与 src 对得上。
+        let align_rows = vec![
+            json!({"schema":"sep-cn-xref-align/1","item_id":id,"slug":slug,"p_id":format!("{slug}#s00.p01"),
+                   "zh_heading":"1. 导言","en_heading":"1. Introduction","len_ratio":0.32,
+                   "mapping":"one-to-one","confidence":"high"}),
+            json!({"schema":"sep-cn-xref-align/1","item_id":id,"slug":slug,"p_id":format!("{slug}#s01.p01"),
+                   "zh_heading":"2. 立场","en_heading":"2. Positions","len_ratio":0.30,
+                   "mapping":"anchor","confidence":"high"}),
+        ];
+        std::fs::write(
+            root.join(ALIGN_REL),
+            align_rows.iter().map(|r| format!("{}\n", serde_json::to_string(r).unwrap())).collect::<String>(),
+        )
+        .unwrap();
+        // 质量表：非空且无 references-not-translated（否则文献节子项失分）。
+        std::fs::write(
+            root.join(QUALITY_REL),
+            format!("{}\n", serde_json::to_string(&json!({
+                "schema":"sep-cn-xref-quality/1","item_id":id,"p_id":"gauge#doc","type":"ok","status":"closed"
+            })).unwrap()),
+        )
+        .unwrap();
+
+        let sources = json!({"schema": SOURCE_SCHEMA, "sources": [{
+            "id": "zh-demo", "lang": "zh-Hans", "name": "demo", "kind": "book_series",
+            "url": "https://example.org/demo", "host_institution": "Demo University",
+            "sep_permission": {"status": "granted"}, "license_note": "CC BY 4.0",
+            "admission": "admitted", "evidence": []
+        }]});
+        std::fs::write(root.join(SOURCES_REL), serde_json::to_string(&sources).unwrap()).unwrap();
+
+        let item = json!({
+            "schema": ITEM_SCHEMA, "id": id, "source_id": "zh-demo", "lang": "zh-Hans",
+            "slug": slug, "title_translated": "尺度", "title_en": "Gauge",
+            "translator": [{"name": "张三", "affiliation": "示例大学"}],
+            "sep_edition": "Fall 2024", "url": "https://example.org/demo",
+            "fetched_at": "2026-12-22", "raw_sha256": "0".repeat(64), "norm_sha256": "0".repeat(64),
+            "archive_path": text_rel, "admission": "admitted", "reason_code": "", "tier": "A",
+            "rights_note": "按用户裁定全文公开", "refetch_policy": "approval_required"
+        });
+        std::fs::write(root.join(CATALOG_REL), format!("{}\n", serde_json::to_string(&item).unwrap())).unwrap();
+
+        // src：两个 body 节，节号 1／2，与中文 zh_heading 配对。
+        std::fs::create_dir_all(root.join("baseline/xref/src/Fall_2024")).unwrap();
+        let src_rows = vec![
+            json!({"schema":"sep-cn-xref-src/1","slug":slug,"role":"body","order":1,
+                   "heading":"1. Introduction","text":"alpha ".repeat(20)}),
+            json!({"schema":"sep-cn-xref-src/1","slug":slug,"role":"body","order":2,
+                   "heading":"2. Positions","text":"beta ".repeat(20)}),
+        ];
+        std::fs::write(
+            root.join(format!("{SRC_PREFIX}Fall_2024/{slug}.jsonl")),
+            src_rows.iter().map(|r| format!("{}\n", serde_json::to_string(r).unwrap())).collect::<String>(),
+        )
+        .unwrap();
+        std::fs::write(
+            root.join(SRC_MANIFEST_REL),
+            format!("{}\n", serde_json::to_string(&json!({
+                "id": id, "slug": slug, "edition": "Fall 2024", "status": "OK",
+                "path": format!("{SRC_PREFIX}Fall_2024/{slug}.jsonl")
+            })).unwrap()),
+        )
+        .unwrap();
+        std::fs::write(
+            root.join(SRC_MANIFEST_REL).parent().unwrap().join("Fall_2024/.keep"),
+            "",
+        )
+        .ok();
+        // 其余 src 目录文件不需要；manifest 的孤立文件检查按 manifest 内容走。
+
+        // 直接调单条算分器，不经 `score_items`（后者先跑全量门禁，而本夹具
+        // 是为「七维公式可复算」构造的最小集，不满足 admitted 全部字段约束，
+        // 如 evidence 文件、norm_sha256 实算值等）。
+        let _env = score_items(&root, &[id.to_string()], "out.jsonl", true);
+        let env2 = run(&root);
+        let _ = env2;
+
+        // 直接复算单条，校验七维与总分（满分 100）。
+        let sources = load_sources(&root).unwrap();
+        let bands = json!({"languages": {}});
+        let row = score_item(&root, &item, &sources, &bands);
+        let total = row["total"].as_f64().unwrap();
+        let dims = row["dims"].as_array().unwrap();
+        let basis_all = dims.iter().all(|d| d["basis"].as_str().is_some_and(|s| !s.is_empty()));
+        assert!(basis_all, "每维度都要有非空 basis");
+        // 来源可靠性 25：实名+单位 10、学术载体 8、许可 4、URL 3。
+        assert_eq!(dims[0]["score"].as_f64().unwrap(), 25.0, "来源可靠性应满分：{}", dims[0]["basis"]);
+        // 术语／人名：无 lex 行 → 整维不可算，0 分。
+        assert_eq!(dims[2]["score"].as_f64().unwrap(), 0.0);
+        assert_eq!(dims[3]["score"].as_f64().unwrap(), 0.0);
+        // 结构：high 100%×6 + anchor 50%×4 = 8。
+        assert_eq!(dims[4]["score"].as_f64().unwrap(), 8.0, "结构={}", dims[4]["basis"]);
+        // 译注 4 + 术语对照 3 + 无 AI 3 = 10。
+        assert_eq!(dims[5]["score"].as_f64().unwrap(), 10.0, "译注={}", dims[5]["basis"]);
+        // 底本 5 + src 在盘 5 = 10。
+        assert_eq!(dims[6]["score"].as_f64().unwrap(), 10.0, "底本={}", dims[6]["basis"]);
+        // 完整性：字符比带内 12 + 节覆盖 2/2=5 + 文献节 3 = 20。
+        assert_eq!(dims[1]["score"].as_f64().unwrap(), 20.0, "完整性={}", dims[1]["basis"]);
+        // 合计 25+20+0+0+8+10+10 = 73 → tier b。
+        assert_eq!(total, 73.0, "total={total} dims={dims:?}");
+        assert_eq!(row["tier"].as_str().unwrap(), "b");
+        let unscored = row["unscored"].as_array().unwrap();
+        assert!(unscored.iter().any(|u| u["dim"] == "terminology"), "术语缺源须入 unscored");
+        assert!(unscored.iter().any(|u| u["dim"] == "persons"), "人名缺源须入 unscored");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// 缺数据：align／lex／quality／src 全无 → 各维记 0 并入 unscored，绝不静默跳过。
+    #[test]
+    fn score_reports_missing_sources_instead_of_silently_scoring_zero() {
+        let root = temp_root("score-gap");
+        let id = "pt-demo__consciousness";
+        let item = json!({
+            "schema": ITEM_SCHEMA, "id": id, "source_id": "pt-demo", "lang": "pt",
+            "slug": "consciousness", "title_translated": "Consciência", "title_en": "Consciousness",
+            "translator": [{"name": "Ana Silva", "affiliation": "Demo University"}],
+            "sep_edition": "edition_unknown", "url": "https://example.org/demo",
+            "fetched_at": "2026-12-22", "raw_sha256": "0".repeat(64), "norm_sha256": "0".repeat(64),
+            "archive_path": "baseline/xref/texts/pt/consciousness--pt-demo.md",
+            "admission": "admitted", "reason_code": "", "tier": "C",
+            "rights_note": "demo", "refetch_policy": "approval_required"
+        });
+        std::fs::write(
+            root.join(CATALOG_REL),
+            format!("{}\n", serde_json::to_string(&item).unwrap()),
+        )
+        .unwrap();
+        let sources = load_sources(&root).unwrap();
+        // ratio-bands 故意不含 pt → 字符比子项应入 unscored。
+        let row = score_item(&root, &item, &sources, &json!({"languages": {}}));
+        let unscored = row["unscored"].as_array().unwrap();
+        let dims_named: Vec<&str> = unscored.iter().filter_map(|u| u["dim"].as_str()).collect();
+        for want in [
+            "completeness",  // 无 align／para／src／quality／档
+            "terminology",
+            "persons",
+            "structure",
+            "edition_traceability",
+        ] {
+            assert!(
+                dims_named.contains(&want),
+                "缺源维度 `{want}` 须进 unscored，实际：{dims_named:?}"
+            );
+        }
+        // 每条 unscored 都要写明缺什么，不能是空串。
+        for u in unscored {
+            let reason = u["reason"].as_str().unwrap_or("");
+            assert!(!reason.trim().is_empty(), "unscored 条目缺 reason：{u}");
+        }
+        // 只余来源可靠性：实名＋单位 10、SEP 许可 granted 8（与「学术载体 kind」同一子项、
+        // 取一次不叠加）、条目 rights_note 明确 4、URL https 3 —— 合计 20。
+        let total = row["total"].as_f64().unwrap();
+        assert_eq!(total, 20.0, "total={total}");
+        assert_eq!(row["tier"].as_str().unwrap(), "f");
+        // 可算权重只含来源可靠性与译注（正文可读）。
+        assert!(row["scored_weight"].as_f64().unwrap() < 100.0, "缺源须反映在可算权重上");
         let _ = std::fs::remove_dir_all(&root);
     }
 }
