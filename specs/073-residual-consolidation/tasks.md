@@ -10,7 +10,7 @@
 > 2026-12-10 rev 7（用户裁定，任务书 rev 3 同步）：Python 删除改为 **A0.0 复核＋替换确认即删**——对件 Rust 替换先经 A0.0 以**当前** Python 重跑差异复核（禁引用移植时旧 parity），再通过本件验收（parity 全等／测试等价／CI 同面实跑绿）后当场 `git rm`，不再归 A3.2；A3.2 收窄为 13 retire＋6 Tier C＋uv 链路与终验。A2.2／A2.3／A2.4 原“删 Python 归 A3.2”注记与 A3.1 旧迁移口径作废，改为 A0.0 复核＋验收全等即删（rev 7）；新增 A0.0 单列计数，合计 114／50／64（A2.2／A2.3／A2.4 因删除未执行重开）。
 > 2026-12-11 rev 8：A0.0 首轮完成，计数 114／51／63（A 组 25／39）；删除 20 件、缓删 1 件、修 Rust 3 组老化、登记 4 件真实缺口。证据 `results/a0-0-report.md`。
 > 2026-12-15 rev 16（用户签认 2026-12-15）：用户裁定**目标面＝仓内可执行面清零**（tools＋tests＋golden＋活跃 specs 脚本＋CI＋文档命令；约 446 件历史 specs 脚本冻结登记、不迁 Rust）。补遗新增 A0.0b（单列）与 A3.5／A3.6／A3.7／A3.8（A 组 39→43）；**计数口径修正**：A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数；A2.8 留项、A3.0 伞任务计入剩余。实测 A 组 27 完成／16 剩余；合计 119／54／65（入册时）。
-> 2026-12-19 当前计数（rev 53）：合计 **119** 单元——已完成 **65**、剩余 **54**；分组见文末“计数”表与 rev 53 记录（A 42／43＋单列 4／4，B 4／5，C 3／3，D 5／7，E 0／5，F 2／3，G 1／2，H 3／4，I 1／35，Z 0／8）。
+> 2026-12-19 时点计数（rev 53；已被 rev 78–81 取代，现行见文末“计数”表）：合计 **119** 单元——已完成 **65**、剩余 **54**；分组见文末“计数”表与 rev 53 记录（A 42／43＋单列 4／4，B 4／5，C 3／3，D 5／7，E 0／5，F 2／3，G 1／2，H 3／4，I 1／35，Z 0／8）。
 > 2026-12-19 rev 54（B3 收口）：T048 本地 optional parity＋T050 真实 CI 红→绿演练＋T091 现行表复跑完成；B 组 5／0，合计 **119** 单元——已完成 **66**、剩余 **53**（剩余＝A4.3 1＋D5／D7 2＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 5／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/b-group-audit-2026-12-19.md` §7、`069 results/m7/wp05.md`、`069 results/m8/t091-rng-report.md`。
 > 2026-12-20 rev 55（D5／D7 收口）：D5 解析器修“删亦作”否定语境，现行 **289** 形 0 未判（豁免 166／处置 106／既有 12／改定 1／误报 4；`专家知识` 回源 R→C）；D1 49、D6 334、D3 27 判例与现行 25 组；`d7_closure` 常数 49／289／334，现行三清单 0 未判。D 组 7／7，合计 **119** 单元——已完成 **68**、剩余 **51**（剩余＝A4.3 1＋E 5＋F1 1＋G2 1＋H1 1＋I 34＋Z 8；分组 A 42／43＋单列 4／4、B 5／5、C 3／3、D 7／7、E 0／5、F 2／3、G 1／2、H 3／4、I 1／35、Z 0／8）。证据 `results/d-group-audit-2026-12-19.md` §3、`results/d5-report.md` §6、`results/w3-summary.md`。
 > 2026-12-20 rev 57（I32 收口）：I32 T050 人名占位串治理按已裁 B 关闭（`tbx-person-profile.md` 固定 `subjectField=人名`／`definition=人名条目`，4,935 条全符合、无 `relatedConcept`；`termbase check --kind persons --idempotent` 绿）；I 组 2／35，合计 **119** 单元——已完成 **70**、剩余 **49**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 33＋Z 8）。证据 `results/d-residuals-2026-12-20.md` §4。
@@ -37,6 +37,7 @@
 > 2026-12-21 rev 78（E1／E5 收口）：E5 写池完成（`tasks/term-pool.json` SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；57,099 条闭合；triage deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22）；E1 人工复核完成并随 E5 写池收口（final 4,637；B_check 0）；E1／E5 完成，E 组 3／5，合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8）；`e1_l1`、`e5_pool` 测试通过。证据 `results/e1-term-shape-report.md`、`results/w5-summary.md`。
 > 2026-12-21 rev 79（E4 补列与复核补遗）：68 条 `add_original` 已写 `terms.tbx`（source／source_lang 68/68，MD 重渲染；`sep termbase set --field source_lang` 开放）；扩展变体匹配复核 20 条 `new_candidate` 归 `registered`（`erôs`／`kleśas`／`Upaniṣads`／`禮記`／`春秋` 等，填 tbx_id／key／src_lang）；`pool-l5.tsv` new_candidate 2,748／registered 184；E4 仍部分完成待 2,748 条新登记；计数不变 **119／75／44**。证据 `results/e4-l5-report.md`。
 > 2026-12-23 rev 80（A2.3e 英文页源文定界符补遗，用户指令新增；不计入 119 计数）：修复 Rust 转换器两处根因——`link_citations` 数学跨度感知（不向 `$…$`／`$$…$$` 内注入 `[^key]`；引用组止于数学跨度内时把标记移到跨度之后，整组落在数学内时跳过）与行内 `$…$` 首尾空白归一（保留 TeX 控制空格 `\ `，防尾随反斜杠转义闭合 `$`；table／跨块同口径）；重生成受影响 en 镜像（`html/`、`zh/` 零改动，`baseline/entries.json` 随转），补回归测试并跑门禁；证据 `results/a2-3e-report.md`。
+> 2026-12-24 rev 81（补遗校正）：计数表更新为 E 组 3／2（E1／E5 已收口，见 rev 78）与合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8），与 rev 78–79 正文一致；I-c 注记按 `results/az/c/checkpoint.json` 校正为 `b2-complete`、已登记 791 条／概念行 791，`results/az/c.tsv` 171 件＝23 完成／16 待补／132 部分（原注“已写 204 条”为 pilot–B21 期快照）。不改任务定义与验收判据。
 > 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，原待核项清零（22 条仍为 editorial，按 q1-cite C-4 保留 `to_verify` 标记）；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=7084a5ce2efa32f5`（2026-12-20 复核补正），镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
@@ -155,7 +156,7 @@
 > 前置硬门：A0；A0 的硬条件＝A1.1–A1.10＋A2.7＋A5.2–A5.4＋A5.7。A5.7 依赖 A5.2→A5.3 与 A5.2→A5.4。A5.1／A5.5／A5.6／A3 不是 I 组硬前置。
 
 - [x] I0 前置核验（A0 七条＋重钉基准＋样本试读＋写队列；`results/az/p0-preflight.md`；2026-12-09 重钉 `results/az/p0-preflight-2026-12-09.md`）
-- [ ] I-c（171，第 1；进行中：已写 204 条＝pilot 15＋B2–B21 189，callicles-thrasymachus／cancer／chance-randomness／chaos／common-knowledge／chemistry／ceteris-paribus／carnap／compatibilism／critical-theory／color／consciousness-intentionality／consciousness-temporal／computational-mind／consciousness 十五件已部分，证据 `results/az/c/checkpoint.json`）
+- [ ] I-c（171，第 1；进行中：`b2-complete`，已登记 791 条／概念行 791；`results/az/c.tsv` 171 件＝23 完成／16 待补／132 部分，证据 `results/az/c/checkpoint.json`、`results/az/c.tsv`）
 - [ ] I-p（164，第 2）
 - [ ] I-a（161，第 3）
 - [ ] I-s（160，第 4）
@@ -213,13 +214,15 @@
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
-| E | 5 | 1 | 4 |
+| E | 5 | 3 | 2 |
 | F | 3 | 3 | 0 |
 | G | 2 | 1 | 1 |
 | H | 4 | 3 | 1 |
 | I | 35 | 4 | 31 |
 | Z | 8 | 0 | 8 |
-| 合计 | 119 | 73 | 46 |
+| 合计 | 119 | 75 | 44 |
+
+> 2026-12-24 rev 81 当前口径：剩余 44＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8；E1／E5 收口见 rev 78，E4 补列见 rev 79。下表历史注记（rev 10–16 等）保留原时点计数。
 
 > 2026-12-15 rev 16 计数口径（草案）：A 组 43＝原 39＋A3.5–A3.8；A0.0 与 A2.3c 不属 A 组 39 单元，不计入 A 组完成数（原表“29”含此二项，属混口径）；A2.8 留项与 A3.0 伞任务计入剩余、暂不单列完成；合计 119＝114＋A3.5–A3.8 四单元＋A0.0b 单列。
 
