@@ -53,3 +53,12 @@
 ### 0.8 适用规范基线（沿用 078 §0.8，2026-12-24 复核）
 
 CWE Top 25 (2024)、NIST SSDF v1.1、OWASP ASVS 5.0.0、OWASP WSTG v4.2、GitHub Actions Security Hardening、RustSec Advisory DB、Mutation/自验证方法。上述为本项目已登记安全审计域基线；本轮不引入新标准，不宣称“符合”未核证条款。
+
+## 9 修复与回归授权（2026-12-24）
+
+> 用户 2026-12-24 指令：“全部批准。有问题问我，批准多个子代理，同时进行回归测试”。
+
+- **批准范围**：修复 084 报告 §7 的 7 项 `CONFIRMED_DEFECT`（SEC-084-01…07）；在主题仓另落 `SECURITY-AUDIT-2026-12-24.md` 汇总首档；不实施 2 项 `ACCEPTED_RISK` 的行为变更。
+- **子代理授权（ADR-0034 当轮例外）**：用户明确批准多个子代理并行，仅限本轮 084 修复与回归测试；按互不重叠文件面分派（A：01/05/07；B：04/06；C：02/03），不得再扇出，不得提交/推送，不得改主仓 `baseline/`/`zh/`/`en/`/`html/`/`tasks/`/`journal/`；主代理统一审查、整合、提交推送。
+- **验收判据**：7 项 finding 各有代码修复与回归测试；`cargo fmt --all --check`、`cargo clippy --locked --all-targets -- -D warnings -D unsafe_code`、`cargo test --workspace --locked`、`sepctl gates --verify` 通过；新增回归测试能复现/防回归；`SECURITY-AUDIT-2026-12-24.md` 记录基线、修复提交、测试结果与残余风险。
+- **作废条件**：仅改测试不改代码、修复未覆盖原 finding 路径、回归测试不能在修前失败/修后通过（除平台专属说明外）、或改坏现有门禁/CI 安全边界，则该项不合格。
