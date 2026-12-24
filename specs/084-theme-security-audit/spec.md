@@ -1,6 +1,6 @@
 # 084 — 主题仓完整安全审计（2026-12-24）
 
-* 编号：`specs/084-theme-security-audit`；立项日期：2026-12-24；**状态**：执行完成（2026-12-24；审计基线 `zola-sep@95ac726`，产物 `results/`：424 文件／9 findings（7 CONFIRMED_DEFECT、2 ACCEPTED_RISK）；R4 clippy 门禁在主题仓提交 `14a7f67`）
+* 编号：`specs/084-theme-security-audit`；立项日期：2026-12-24；**状态**：执行完成（2026-12-24；审计基线 `zola-sep@95ac726`，产物 `results/`：424 文件／9 findings（7 CONFIRMED_DEFECT、2 ACCEPTED_RISK）；R4 clippy 门禁在主题仓提交 `14a7f67`；7 项确认缺陷已修复于 `01fee60`，首档 `d724a82`，见 `results/remediation-2026-12-24.md`）
 * 承办：主会话＋经用户当轮批准的子代理（限制见 `specs/078-independent-security-audit/spec.md` §5.3）
 * 上位：项目宪法、`rules/`、ADR-0034（当轮子代理例外）、ADR-0079、ADR-0131
 * 审计对象：`taophilosophy/zola-sep`，基线钉提交 **`95ac726`**（主题仓 424 个跟踪文件）；壳仓仅作部署边界参照，不纳入本次代码审计对象
