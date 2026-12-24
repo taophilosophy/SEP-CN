@@ -1,0 +1,56 @@
+p_id	type	finding	evidence	suggestion	status
+disagreement#pt.p004	typo	「para alguém pense」缺个人不定式，应为「para alguém pensar」	「O reconhecimento de um desacordo parece… fornecer uma razão poderosa para alguém pense estar em posse de uma crença」；EN p002「a powerful reason to think that one's belief is false」	改「para alguém pensar」	open
+disagreement#pt.p006	translation	译本说明把本篇称作「entry on Social Epistemology」，本篇实为 Disagreement	「The following is the translation of the entry on Social Epistemology by Bryan Frances and Jonathn Matheson」	改为 entry on Disagreement	open
+disagreement#pt.p006	typo	作者名拼写错误：Jonathn	同句「…by Bryan Frances and Jonathn Matheson」；p002 正常拼作 Jonathan	改 Jonathan	open
+disagreement#pt.p006	structure	译本说明块插在正文主句之间，割裂 p004–p007	「…em posse de uma crença」（p004）→ 脚注（p005）→ 英文说明（p006）→「falsa. Ao saber…」（p007）	说明移至 p005 脚注之后或文末，正文两半合并	open
+disagreement#pt.p008	typo	主谓一致：as nossas divergências tem	「Em muitos casos, porém, as nossas divergências tem bastante peso」	改 têm	open
+disagreement#pt.p017	typo	medicações 误作 mediações	「outros dizem que ela deve continuar com as mediações e ver o que acontece」	改 medicações	open
+disagreement#pt.p025	typo	contanto 缺 que	「contanto a confiança deles fosse maior que a sua」	改 contanto que a confiança	open
+disagreement#pt.p033	typo	a partir as evidências 缺缩合	「seu preconceito arruinasse totalmente seu pensamento apropriado a partir as evidências」	改 a partir das evidências	open
+disagreement#pt.p036	typo	apoio 误拼 apóio	「apesar de o vídeo conferir algum apóio a J」	改 apoio	open
+disagreement#pt.p045	typo	比较连词 quanto 误作 quando	「sua memória é tão confiável quando a dela」；EN p049「about as reliable as hers」	改 quanto a dela	open
+disagreement#pt.p046	punctuation	括号失衡：只有右括号	「Confira, também, a seção 5, mais abaixo).」	补左括号或删右括号	open
+disagreement#pt.p048	typo	五个并列项「responder a pergunta/questão」缺 à	「Habilidade cognitiva ao responder a pergunta… Evidências mobilizadas ao responder a questão… Tempo dedicado ao responder a questão…」	改 à pergunta / à questão	open
+disagreement#pt.p054	typo	dado 与阴性 confiança 不合	「dado a minha confiança em B」	改 dada a minha confiança	open
+disagreement#pt.p058	typo	se, e somente, se 缺第二个 se	「meu par condicional quanto a B se, e somente, se…」	改 se, e somente se	open
+disagreement#pt.p060	typo	「discordam a sobre B」多字、介词破碎	「as pessoas que discordam a sobre B」；EN p071「disagree with B」	改 discordam de B	open
+disagreement#pt.p065	typo	主语 as partes 复数，动词 tem	「casos em que as partes simplesmente não tem boas razões」	改 não têm	open
+disagreement#pt.p067	wording	「avaliações em credenciais」介词误	「incluindo avaliações em credenciais formais obtidas por especialistas」	改 avaliações de credenciais	open
+disagreement#pt.p073	term	Perspectiva 名称冠词、介词不统一	「Perspectiva de Peso Equivalente」（p073、p143、p153）与「Perspectiva do Peso Equivalente」混用；p160「Perspectiva de Evidência Total」	统一为「Perspectiva do Peso Equivalente / da Evidência Total」	open
+disagreement#pt.p077	wording	「saímos em cinco」为 the five of us 的硬译	「Suponha que saímos em cinco para jantar」；EN「Suppose the five of us are out to dinner」	改「Suponha que nós cinco saímos para jantar」	open
+disagreement#pt.p078	typo	「em que e nenhuma」多出 e	「em que e nenhuma das partes tem razão para acreditar」	删 e	open
+disagreement#pt.p080	typo	a evidências 单复数误	「se um par tiver… esgotam a evidências sobre o assunto」	改 as evidências	open
+disagreement#pt.p087	typo	缺系词 é	「A Perspectiva do Peso Equivalente não a única disponível」	改 não é a única	open
+disagreement#pt.p092	typo	devido as / Dada as 缺重音与数配合	「devido as suas diferenças evidenciais」「Dada as nossas limitações」	改 devido às / Dadas as	open
+disagreement#pt.p098	typo	epistemico 缺重音；de acordo como 误	「algum risco epistemico é inevitável」「acreditar de acordo como as coisas se parecem」	改 epistêmico / de acordo com o que	open
+disagreement#pt.p101	translation	人称错位：a ele 应为 a você	「Ainda que sua crença original continue parecendo verdadeira a ele」；EN p105「continues to seem true to you」	改 a você	open
+disagreement#pt.p107	typo	Quanto a 缺 crase	「Quanto a dupla contagem」	改 Quanto à dupla contagem	open
+disagreement#pt.p114	typo	Wedgwood 误作 Wedwood	「Similarmente, Wedwood diz que é racional…」	改 Wedgwood	open
+disagreement#pt.p120	typo	间接引语缺 de que，句子不成立	「evidência que a evidência de primeira ordem apoia suas respectivas atitudes」；EN p123「evidence that the first-order evidence supports…」	改 evidência de que a evidência… apoia	open
+disagreement#pt.p125	typo	缺系词 é	「aquilo no qual estou justificado em acreditar em t e justificado em acreditar em t'」	改 em t é justificado	open
+disagreement#pt.p129	typo	desacordo 误拼 descordo	「casos paradigmáticos de descordo entre pares」	改 desacordo	open
+disagreement#pt.p135	typo	Aplicado 与阴性 Perspectiva 不合	「Aplicado ao nosso enquadramento, a Perspectiva Justificacionista nega…」	改 Aplicada	open
+disagreement#pt.p138	typo	Dada as 数配合	「Dada as probabilidades, estou altamente justificado…」	改 Dadas as probabilidades	open
+disagreement#pt.p143	typo	缺系词 é	「uma tese adicional… e central a tal perspectiva」；EN p142「central to the view is an additional claim」	改 é central	open
+disagreement#pt.p145	typo	dada as 数配合	「dada as nossas evidências, o único grau de crença…」	改 dadas as	open
+disagreement#pt.p150	typo	cometido 误拼 comedido	「muito embora tenha comedido um erro sutil」；EN p148「has made a subtle error」	改 tenha cometido	open
+disagreement#pt.p164	en-defect	照搬源文拼写缺陷：Jelhe、Lasonen-Arnio	「Fitelson e Jelhe (2009)」「Lasonen-Arnio (2013)」；EN p158 同拼写，但参考文献 p272/p297 作 JEHLE / LASONEN-AARNIO	改 Jehle / Lasonen-Aarnio（并回报源文）	open
+disagreement#pt.p164	wording	satisfazer 误代 make a difference	「a ordem da aquisição de evidências não deve satisfazer tal diferença」；EN p158「should not make such a difference」	改 não deve fazer tal diferença	open
+disagreement#pt.p167	typo	英文括注 chauvinism 拼错	「um “chauvinismo efetivista” [actual world chauvinsim]」	改 chauvinism	open
+disagreement#pt.p169	typo	假设句动词用陈述式	「suponha que… você cria um argumento」「suponha que você racionalmente conclui」	改 crie / conclua	open
+disagreement#pt.p170	typo	Mogensen 误作 Morgensen	「Ballantyne (2013b), Bogardus (2016), e Morgensen (2016)」；参考文献 p317 作 MOGENSEN	改 Mogensen	open
+disagreement#pt.p172	typo	缺系词 são	「Afinal, quais as probabilidades de alguém estar…」	改 quais são as probabilidades	open
+disagreement#pt.p177	typo	que tem 数不一致	「eles são os únicos que tem uma opinião sobre a questão」	改 que têm	open
+disagreement#pt.p179	typo	dever 应为 deve	「Você dever ter alguma opinião sobre um assunto controverso」	改 Você deve ter	open
+disagreement#pt.p182	typo	favorecem 与单数主语不合；diminuí 多 accent	「o peso das opiniões favorecem a nossa própria opinião」「a efetividade de tal apelo diminuí radicalmente」	改 favorece / diminui	open
+disagreement#pt.p186	typo	controvérsia 误作 controversa	「sabemos da existência de muita controversa sobre tais crenças」	改 muita controvérsia	open
+disagreement#pt.p193	typo	缺 que：「mais do está dizendo」	「você deveria saber mais do está dizendo」；EN p181「know better than to say that」	改 mais do que está dizendo	open
+disagreement#pt.p195	typo	deixarem 应为 deixar	「questões… podem também em algum momento deixarem de satisfazer」	改 deixar de satisfazer	open
+disagreement#pt.p195	translation	否定脱漏，语义反转	「o histórico persistente de desacordos filosóficos indica fortemente que tão cedo eles cessarão」；EN p183「they aren't going anywhere anytime soon」	改「que não cessarão tão cedo」	open
+disagreement#pt.p218	punctuation	引号失衡：p218 缺左引号，p272 缺右引号	「How Skeptical is the Equal Weight View?”」「What is the “Equal Weight View?」	补齐引号	open
+disagreement#pt.p229	typo	COMESAÑA 缺 ñ	「COMESANA, J. Conciliation and Peer-Demotion…」	改 COMESAÑA	open
+disagreement#pt.p233	typo	Philosophers 缺 P	「An Empirical Study Among Academic hilosophers」	改 Philosophers	open
+disagreement#pt.p301	typo	页码、年份粘连	「p. 1-20,3 2015.3」	改 p. 1-20, 2015	open
+disagreement#pt.p302	typo	年份插入题名	「On 2017Merely Modal Epistemic Peers」	改 On Merely Modal Epistemic Peers (2013)	open
+disagreement#pt.p349	typo	press 小写；页码后缺点号	「Oxford University press, 2015, p. 253-294 VAN INWAGEN」	改 Press；补句点	open
+disagreement#pt.p350	typo	Lanham 误作 Hanham	「Hanham: Rowman and Littlefield」	改 Lanham	open

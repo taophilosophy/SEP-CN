@@ -1,0 +1,14 @@
+p_id	type	finding	evidence	suggestion	status
+modularity-mind#pt.p016	term	utilities 误作 funções utilitárias（Fodor 语境指效用/目标，非效用函数）；全篇 4 处	「paradigmaticamente na forma de crenças e funções utilitárias」；p024「insensitividade do sistema às funções utilitárias do organismo」	改「utilidades」（或「interesses」）	open
+modularity-mind#pt.p022	typo	缺连接词 se，句子失搭	「um processo cognitivo conta como rápido para Fodor ele demora meio segundo, ou menos, para ocorrer」	改「para Fodor se ele demora」	open
+modularity-mind#pt.p026	translation	alexia 的释义把 loss of object words 译作「esquecimento de substantivos」，既失「丧失」义，也误 object words 为 nouns	「alexia (esquecimento de substantivos)」	改「alexia (perda de palavras-objeto)」	open
+modularity-mind#pt.p042	typo	「se decorra」反身误用	「poderia ser que o efeito se decorra da utilização pelos ouvintes」	改「decorra」	open
+modularity-mind#pt.p043	person	McCauley 误拼为 McCawley	「McCawley e Henrich (2006) interpretam esses achados」	改「McCauley」	open
+modularity-mind#pt.p048	typo	专名 área de Broca 未大写	「a área de broca, que se considerava dedicada à produção da fala」	改「área de Broca」	open
+modularity-mind#pt.p059	punctuation	页码 P. 大写，与全篇 p. 不一致（p080、p089 同）	「(FODOR, 1983, P. 105)」；「(CARRUTHERS, 2006, P. 62)」	改「p. 105」等	open
+modularity-mind#pt.p064	translation	upshot 误作 mote（箴言），原文意为「结论/结果」	「À luz de Fodor, o mote desse argumento」	改「o resultado/conclusão desse argumento」	open
+modularity-mind#pt.p098	typo	缺前置词 ao	「se ele puder ser especificado o nível algorítmico」	改「especificado ao nível algorítmico」	open
+modularity-mind#pt.p107	typo	modules 误作 modos	「nem todos os proponentes da modularidade massiva insistem que modos são especificados de maneira inata」	改「módulos」	open
+modularity-mind#pt.p109	translation	subserved by 误作 subordinam（从属），语义相反	「habilidades cognitivas de alto nível subordinam mecanismos de domínio geral」	改「são servidas/sustentadas por mecanismos de domínio geral」	open
+modularity-mind#pt.p109	term	positive manifold 误作 arcabouço positivo	「um fenômeno conhecido como o ‘arcabouço positivo’」	改「variedade positiva」或「manifold positivo」	open
+modularity-mind#pt.p119	citation	2010 年条目承前省略了合著者 Dunning	「BALCETIS, E. Wishful seeing: More desired objects are seen as closer」	补「DUNNING, D.」	open

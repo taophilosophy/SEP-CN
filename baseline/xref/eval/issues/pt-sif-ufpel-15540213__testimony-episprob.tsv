@@ -1,0 +1,41 @@
+p_id	type	finding	evidence	suggestion	status
+testimony-episprob#pt.p005	meta	英文授权说明指向错条目	「the translation of the entry on Social Epistemology by Jonathan Adler」（本条目为 Epistemological Problems of Testimony）；同句「…episprob/.This translated version」	改「Epistemological Problems of Testimony」；补空格	open
+testimony-episprob#pt.p011	structure	脚注文本按页底插入正文，切断句子并与标记错位	p010 末「…responsabilidade com」→p011 注59→p012「a implicatura…」；注60/61 切句；注62/63/64 与标记（p063/p138/p196）错位	脚注移至页脚或文末，恢复被切断的句子	open
+testimony-episprob#pt.p008	punctuation	脚注标记与标点间距失范	「PAGIN 2016)59 .」「DAVIS, 2019)60 veja」「Sorensen (2020)61 ,」	脚注号改上标，统一标点	open
+testimony-episprob#pt.p010	typo	缺介词	「Se começo arrumar a minha mala em sua frente」	改「Se começo a arrumar」	open
+testimony-episprob#pt.p013	typo	拼写缺重音	「ao invés de retorica, lúdica, figurativa」	改「retórica」	open
+testimony-episprob#pt.p017	typo	缺连接词	「Isso é necessário para foquemos na justificação」	改「para que nos foquemos」	open
+testimony-episprob#pt.p017	structure	核心案例六条条件与背景证据 1–6 挤入单段，列表结构丢失	「● O testemunho … ● Há um único falante …」六条同段；p027–p035 的 1–6 也与正文同段	恢复分条列表	open
+testimony-episprob#pt.p021	typo	主谓数不一致	「o nosso conhecimento … não são adquiridas por observação」	改「não é adquirido」	open
+testimony-episprob#pt.p027	typo	代词数不一致	「estamos em condições de notar as falhas de modo que seríamos receptivos a ela」	改「a elas」	open
+testimony-episprob#pt.p029	person	人名拼写（p059 同）	「WILLIANS 2002」；p059「GREEN; WILLIANS, 2007」	改「Williams」	open
+testimony-episprob#pt.p038	citation	把「the entry on implicature」替换为 2019 年文献，与 Winter 2017 版不符	「(GRICE, 1989; NEALE, 1992; DAVIS, 2019)60 veja …」	恢复「verbete sobre implicatura」，删 2019 增补或注明	open
+testimony-episprob#pt.p038	punctuation	括号不平衡	「(GRICE, 1989; NEALE, 1992; DAVIS, 2019)60 veja … SCHIFFER, 1972).」	统一括号与脚注号	open
+testimony-episprob#pt.p048	typo	多出字符	「aceitar (acreditar) (n)a asserção de S」	删「n」，改「a asserção」	open
+testimony-episprob#pt.p052	person	人名拼写	「SUTTUON, 2007」（p073 作 SUTTON）	改「Sutton」	open
+testimony-episprob#pt.p053	typo	动词数不一致	「Algumas línguas, contudo, contém evidenciais」	改「contêm」	open
+testimony-episprob#pt.p067	typo	词形错误	「não é aceito por default pelo jure」	改「júri」	open
+testimony-episprob#pt.p076	typo	双介词	「ela mora em na Rua Guaicurus」	改「mora na Rua」	open
+testimony-episprob#pt.p077	typo	副词形式错误	「Independente da norma-K」	改「Independentemente」	open
+testimony-episprob#pt.p085	typo	拼写与缺词（一组）	「emobora o conneisseur saiba … O connoisseiur … que vem Bordeaux」	改「embora」「connoisseur」「vem de Bordeaux」	open
+testimony-episprob#pt.p105	typo	代词式动词	「trate-se da estrutura de crenças」	改「trata-se」	open
+testimony-episprob#pt.p109	typo	双动词	「Outra suposta dificuldade ao humiano é diz respeito à sua negação」	改「diz respeito」	open
+testimony-episprob#pt.p114	punctuation	缺句点	「(COADY, 1992) Para críticas, consulte Graham (2000b).」	改「(COADY, 1992). Para críticas」	open
+testimony-episprob#pt.p120	typo	介词错误	「Elas constituem a nós uma vasta fonte de evidência」	改「constituem para nós」	open
+testimony-episprob#pt.p124	typo	数不一致	「Em uma revisão dos dados atual」	改「dos dados atuais」	open
+testimony-episprob#pt.p131	person	人名拼写	「abordagens contextualistas como as de Jones (1999) ou Kush (2002)」	改「Kusch」	open
+testimony-episprob#pt.p133	term	likelihood 生造译名	「uma função da expectabilidade [likelihood] de que a testemunha…」	改「verossimilhança」并全篇统一	open
+testimony-episprob#pt.p138	typo	英文拼写	「inferência a favor da hipótese preferida [loviest]」	改「loveliest」	open
+testimony-episprob#pt.p150	translation	施受倒置	「o ouvinte não começa … ao tratar o ato de asserção do ouvinte」（EN: the speaker's act of assertion）	改「do falante」	open
+testimony-episprob#pt.p151	person	人名拼写	「resposta a Cristensen e Kornblith」	改「Christensen」	open
+testimony-episprob#pt.p153	person	人名拼写	「uma crítica estendida a Burgue」「contrário a defesa de Burgue」	改「Burge」	open
+testimony-episprob#pt.p170	typo	缺不定冠词/介词	「passo acreditar no que foi dito」	改「passo a acreditar」	open
+testimony-episprob#pt.p174	typo	缺冠词	「não pode reclamar se asserção do falante for falsa」	改「se a asserção」	open
+testimony-episprob#pt.p194	typo	语序破碎	「sem o próprio julgamento autônomo ouvinte de sua verdade」	改「sem o próprio julgamento autônomo do ouvinte」	open
+testimony-episprob#pt.p196	citation	译者增补引用与版本不符且名姓颠倒	「Gelfert (2006, 2010b) e Goldman e Cailin (2019)64」	改「Goldman e O'Connor (2019)」；注明增补并核对 Winter 2017 版	open
+testimony-episprob#pt.p196	person	人名拼写	「SCHMIT, 1987, 1994a」（文献表 p339 作 SCHMITT）	改「Schmitt」	open
+testimony-episprob#pt.p203	translation	high-minded 误译	「o ouvinte é mais epistemicamente altivo do que o falante casual」（EN: more epistemically high-minded）	改「mais elevado de espírito」	open
+testimony-episprob#pt.p209	citation	多出字符	「The Collected Philosophical Papers …, volume 1z」	改「volume 1」	open
+testimony-episprob#pt.p230	citation	年份/文献字母混乱	「COADY, C. A. J. Speaking of Ghosts. 1994. In: … 1994b, p. 75-92.」	规范为 1994a/1994b 并统一	open
+testimony-episprob#pt.p297	citation	条目格式混乱	「The Politics of Credibility. In: L. Antony and C. Witt 2002: 154–177. 2002,」	按全篇格式重排，补出版信息	open
+testimony-episprob#pt.p197	meta	脚注整条未译	"「64 GOLDMAN, Alvin and Cailin O'CONNOR (2019), ""Social Epistemology"", …」"	译成葡文并与正文引用统一	open

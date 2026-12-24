@@ -1,0 +1,35 @@
+﻿p_id	type	finding	evidence	suggestion	status
+emotion#pt.p001	meta	标题行“(VI) Emoção*”把卷内序号“(VI)”、书名“Emoção”与脚注星号“*”黏连，且与归档首行标题“# Emoção”重复	md 第6行；src 第3、5行	序号、标题、脚注星号分离，删除重复标题	open
+emotion#pt.p002	structure	英文授权声明(p004)与脚注1(p003)插在 p002/p005 之间，把正文首段切成两段：p002 止于“alergia comportamentalista”，p005 以“a estados mentais internos”续句	md 第9–18行；src 第11–17行	合并 p002+p005，脚注与授权声明移出正文流	open
+emotion#pt.p009	structure	PDF 分页把正文段落普遍切成句中断段，全篇79段为上一段续句（p009“experimentais de intuições”、p018、p037、p133、p230、p244、p260 等）	md 第30–31行及全篇	按句末标点合并跨页段落	open
+emotion#pt.p034	structure	脚注37与脚注38合并进同一正文段（“37 N.T.… 38 N.T.…”）	md 第105–106行	拆为两条脚注并移出正文	open
+emotion#pt.p106	structure	脚注39插在 p105/p107 句间，把“sentimentos direcionados a, que não são apenas / sensações corporais…”截成两段	md 第321–325行	脚注移出，合并 p105+p107	open
+emotion#pt.p178	structure	脚注40（enações）与41（sense-making）合并进同一正文段	md 第537–538行	拆为两条脚注	open
+emotion#pt.p203	structure	脚注42插在 p202/p204 句间，把“o fato de que / as emoções têm bases cognitivas”截断	md 第612–616行	脚注移出、合并 p202+p204	open
+emotion#pt.p240	structure	第11节共识清单编号错乱：第5条（“Emoções tipicamente incluem experiências conscientes…”）缺编号“5”，前后为“4”(p238) 与“6”(p242)	md 第723、730行	补“5”	open
+emotion#pt.p255	structure	参考文献区 p255–p517 共263段，几乎是文献条数的1.5倍：每条被 PDF 分页切成 2–3 段，例 p255–p256“Andrew…Psychological / Review”、p269–p270、p301–p302	md 第768–1555行	按条目合并文献段	open
+emotion#pt.p004	residue	整段英文授权声明（“The following is the translation of the entry on Emotion…”）未译，以英文留在正文	md 第15–16行	译成葡文或移入前置元信息	open
+emotion#pt.p164	omission	第9节缺 9.1 小节标题：英文本有“9.1 Attitudinal and Motivational Theories: Emotions as Attitudes and Motive States”，葡文本从节标题直接到 p164 正文，随后跳到 p176“9.2”	md 第495、531行；src 第333–359行	补译 9.1 标题	open
+emotion#pt.p002	typo	“tornam avida digna”缺空格，应为“tornam a vida digna”	md 第9行	“a vida”	open
+emotion#pt.p096	typo	冠词、性数与动词变位错误成串：p005“na ciências afetivas”、p050“Essa é abordagem”、p096“uma marcador”、p098“interpretações baseados”、p102“ajudaria a explicaria”、p103“muitos críticas”、p107“não pode ser reduzida”、p133“regula nossa corpo”、p159“entendendo os últimas”、p162“psicológicos (AVERILL, 1980)”、p192“um teoria”、p217“nos tornamos um músico”	md 第18、153、291、297、309、312、324、402、480、489、579、654行	通篇校对冠词、性数与变位	open
+emotion#pt.p135	typo	人名拼写不一致：p010“FEHR; RUSSEL”、p056“Errold Bedford”、p135“EKMAN; CORDERO”、p145“CORDARDO”（p133/p316 均作 CORDARO）、p184“HUFUNDIEK”、p191“Schargel”（通篇作 Shargel）、p199“D'Arm”（应 D'Arms）	md 第33、171、408、438、555、576、600行	统一人名拼写	open
+emotion#pt.p209	typo	并列序号误作“(i)…(iii)”，按英文原文应为“(i)…(ii)”	md 第630行	改“(ii)”	open
+emotion#pt.p251	typo	共识清单第10条编号被拆成“1 0”	md 第756行	“10”	open
+emotion#pt.p015	typo	删除连字符后遗留空格17处：p015“transformando- as”、p040“CLARK- POLNER”、p087“não- conceituais”、p164“não- fenomenológica”、p180“WILSON- MENDENHALL”、p192“não- representacional”、p193“mover- se”、p221“motivando- nos”、p311“FERNÁNDEZ- DOLS”等	md 第48、123、264、495、543、579、582、666、936行	去除“连字符+空格”	open
+emotion#pt.p012	punctuation	脚注号上标处理混乱：p012“schadenfreude36 )”、p032“feelings37 ]”、p176“enações”40、p198“romanos42 :”	md 第39、99、531、597行	脚注号改为上标并去多余空格	open
+emotion#pt.p044	wording	“sobredade” [aboutness] 为生造词，非葡语惯用；同句“direcionalidade a objetos”已表意	md 第135行	改为“sobreidade”/“acerca-de”或保留 aboutness	open
+emotion#pt.p031	translation	“propriocepções (como sentir dor nas contas)”误译英文“sensing a pain in one's lower back”；“contas”=账单/念珠，与腰痛无关	md 第96行	“sentir dor nas costas/coluna”	open
+emotion#pt.p070	translation	“a pesquisa sobre as emoções havia recusado explicar”误译“emotion research had neglected to explain”（neglected=忽视/未予），非“拒绝”	md 第213行	“tinha negligenciado/deixado de explicar”	open
+emotion#pt.p129	translation	Tomkins 九种基本情感中“contempt”误作“satisfação”（第8项应为“desprezo”）；同段引用后缺句点	md 第390行	改为“desprezo”，补句点	open
+emotion#pt.p137	translation	“observadores de uma dúzia de países”误译“observers from dozens of countries”（dozens=几十/数十）	md 第414行	“dezenas de países”	open
+emotion#pt.p153	translation	“as emoções surgem com o andar da carruagem”误译“emotions are put together on the fly”（on the fly=即时/临时拼合）；葡语习语意为“事态发展过程中”	md 第462行	“as emoções são montadas na hora”	open
+emotion#pt.p164	translation	“o aspecto fundamental de uma ação é o modo pelo qual ela motiva o emocionado a agir”把“fundamental aspect of an emotion”误作“de uma ação”	md 第495–496行	“de uma emoção”	open
+emotion#pt.p217	translation	“ficarmos alijados pelo medo de palco”误译“be crippled by stage fright”；alijados=被抛弃/逐出，非“瘫痪/受困”	md 第654行	“paralisados pelo medo de palco”	open
+emotion#pt.p014	citation	文内引用年代错：ZACHAR, 206（文献表及英文原文为 2006）、BARRET, 2005（应 Barrett 2006）、CHARLAND, 2003（文献表及原文为 2002）	md 第45行	校正年代	open
+emotion#pt.p032	citation	“JAMES, 1980, p. 449”年代误作 1980，文献表（p370）作 1890（《心理学原理》）	md 第99行	“JAMES, 1890”	open
+emotion#pt.p060	citation	“D'ARMS; JACOBS, 2003”第二作者应为 JACOBSON（文献表 p295 作 D'ARMS; JACOBSON）	md 第183行	“JACOBSON”	open
+emotion#pt.p255	citation	参考文献首条“ANDREW, O.; TURNER, T. J.”把名 Andrew 误作姓并截断 Ortony，应“ORTONY, A.; TURNER, T. J.”；提问号后又多一句点	md 第768–771行	校正作者与标点	open
+emotion#pt.p255	citation	Allport 条目“Boston: Social Psychology, 1924”把出版者误作书名，应“Boston: Houghton Mifflin”	md 第768行	校正出版项	open
+emotion#pt.p377	citation	参考文献人名系统性倒置/截断：p377“KLEEF, V.; A, G.”（应 Van Kleef, G. A.）、p378“LANCEY, C. D.”（应 De Lancey, C.）、p425“PAOLO, D.; EZEQUIEL; THOMPSON, E.”（应 Di Paolo, E.; Thompson, E.）、p512“LISA FELDMAN BARRETT, W. S.”（应 Barrett, L. F.; Simmons, W. K.）	md 第1134、1137、1278、1539行	逐条校正作者姓名	open
+emotion#pt.p494	citation	De Sousa 三条文献姓名全错：“SOUSA. Education and Time”、“SOUSA. Emotional Truth”、“SOUSA; RONALD. The Rationality of Emotion”，应“DE SOUSA, R.”	md 第1485行	校正作者	open
+emotion#pt.p504	citation	Elfenbein et al. (2007)“Toward a Dialect Theory…”条目丢失作者头，且被粘在 TOOBY/COSMIDES (2008) 条目之后，字母序错位（应在 ELGIN 与 ELLSWORTH 之间）	md 第1513–1516行	补作者并按字母序归位	open

@@ -1,0 +1,39 @@
+﻿p_id	type	finding	evidence	suggestion	status
+computational-mind#pt.p001	meta	标题行把分部序号“(II)”、标题与脚注星号“*”黏连，且整行作为正文段参与对齐	md 第7行“(II) A Teoria Computacional da Mente*”	标题、序号、星号分离	open
+computational-mind#pt.p002	structure	脚注1（连同英文授权声明）插在正文句中，把“Mais recentemente,”与“tem sido pressionada por vários paradigmas rivais.”切成两段	p002 末“Mais recentemente,”／p003 脚注与声明／p004 开头“tem sido pressionada”	脚注移出正文流，恢复整句	open
+computational-mind#pt.p003	residue	英文授权声明整段未译（“The following is the translation of the entry on The Computational Theory of Mind…”），与脚注1同段	md 第13行	译出或移入前置元信息	open
+computational-mind#pt.p009	structure	6条项目符号列表塌缩为一段，● 内嵌行文，Turing 机描述不可分项	md 第31行“● Há locais de memória infinitos…● Uma tabela de máquina…”	按项分段	open
+computational-mind#pt.p013	punctuation	段末引文“(MACLENNAN, 2012; PICCINI; BAHAR, 2013)”后缺句点；PICCINI 疑为 PICCININI	md 第43行	补句点；核改 PICCININI	open
+computational-mind#pt.p014	typo	“proved inúmeros resultados matemáticos seminais as envolvendo”衍字“as”，句子不合语法	md 第46行	改“seminais envolvendo”	open
+computational-mind#pt.p019	punctuation	引文括号未闭合：“(NEWELL; SIMON, 1956, o qual provou…”	md 第61行	改“(NEWELL; SIMON, 1956), o qual…”	open
+computational-mind#pt.p024	omission	“Veja o verbete da SEP, , para uma discussão da objeção de Block”词条名空缺（原文 the Turing test）	md 第76行；src §2 末句	补“o teste de Turing”并整理逗号	open
+computational-mind#pt.p025	omission	“Mais sobre IA pode ser encontrado no verbete , na SEP.”词条名空缺（原文 logic and artificial intelligence）	md 第79行；src §2	补词条名	open
+computational-mind#pt.p027	punctuation	脚注号与句点间多空格：“bem definida6 .”	md 第85行	改上标“…definida⁶.”	open
+computational-mind#pt.p033	typo	“Esse slogan é também um tanto enganosa”性数不一致（slogan 为阳性）	md 第103行	改“enganoso”	open
+computational-mind#pt.p054	typo	“Se em tenho essa capacidade”代词误作“em”	md 第166行	改“Se eu tenho”	open
+computational-mind#pt.p077	typo	“mutualmente excludentes”非标准副词	md 第235行	改“mutuamente”	open
+computational-mind#pt.p092	punctuation	“MAASS ,2011”逗号前有空格、逗号后缺空格	md 第280行	改“MAASS, 2011”	open
+computational-mind#pt.p096	wording	“Veja o verbete da SEP, sobre connectionism, para uma visão geral”逗号误置、词条名未译	md 第292行	改“Veja o verbete connectionism para uma visão geral”	open
+computational-mind#pt.p108	translation	hopeless 误作“desanimador”：“o modelo de laço reverberatório é desanimador enquanto uma teoria acerca da memória de longo prazo”（原文 hopeless as a theory）	md 第328行；src §4.3 p114	改“inviável/sem esperança”	open
+computational-mind#pt.p122	typo	主谓不一致：“a dialética … acerca da sistematicidade e da produtividade surgem de forma parecida”	md 第370行	改“surge”	open
+computational-mind#pt.p149	typo	“há padrões estáveis envolvendo as sobras do carro”应为“sombras”（下文即作 sombra）	md 第451行；src §5.1	改“sombras”	open
+computational-mind#pt.p151	typo	“por considerá- la uma especulação”连字符后多空格	md 第457行	改“considerá-la”	open
+computational-mind#pt.p163	typo	英文词条名残留且误拼：“Veja o verbete da SEP, narrow mental contente”	md 第493行；src §5.2	改“narrow mental content”	open
+computational-mind#pt.p163	translation	with the same contents 误作“como os mesmos conteúdos”	“Oscar e Oscar Gêmeo entretêm estados mentais como os mesmos conteúdos”	改“com os mesmos conteúdos”	open
+computational-mind#pt.p170	typo	缩写误作“TSM+CSF”（应为 TCM+CSF）	md 第514行“combinar a TSM+CSF com a psicologia intencional externalista”	改“TCM+CSF”	open
+computational-mind#pt.p181	typo	“por meio de se conteúdo exíguo”代词误作“se”	md 第547行	改“por meio de seu conteúdo exíguo”	open
+computational-mind#pt.p183	typo	“À princípio”误加重音（应为“A princípio”）	md 第553行	改“A princípio”	open
+computational-mind#pt.p206	residue	术语夹用英文且语序误：“[functional programming paradigma]”	md 第622行	改“[paradigma de programação funcional]”	open
+computational-mind#pt.p209	punctuation	“(CSA)] –, que engloba”破折号与逗号残留	md 第631行	删“–,”	open
+computational-mind#pt.p231	typo	主谓不一致：“a maioria dos computacionalistas concordam”	md 第697行	改“concorda”	open
+computational-mind#pt.p236	typo	标题“7.2 Teorema da incompletude do Gödel”介词误（应为 de Gödel）	md 第709行	改“de Gödel”	open
+computational-mind#pt.p120	term	缩写体系不一致：p027 定义“TCCM”，正文至少11处（p120/135/149/150/174/186/210/228/246/251/252）作“TCM”	p027“abreviaremos como TCCM”／p149“A TCM+CSF está sob ataque”等	统一为 TCCM	open
+computational-mind#pt.p245	term	Neural Engineering Framework 译名不一：p117/p120“Enquadramento da Engenharia Neural”，p245“Estruturação da Engenharia Neural”	p245“sua Estruturação da Engenharia Neural”	统一译名	open
+computational-mind#pt.p266	citation	编者姓名被书名误替：“In: THINKING, E.; OSHERSON, B. (Eds.)”（原文 Thinking, E. Smith and B. Osherson eds）	md 第802行；src bib Block 1995	改“SMITH, E.; OSHERSON, B.”	open
+computational-mind#pt.p422	citation	书名“Meaning in Mind: Fodor and His Critics”被拆成编者：“In: FODOR; HIS CRITICS, B.; REY, G. (Eds.)”	md 第1270行；src bib Fodor & Pylyshyn 1991	改“LOEWER, B.; REY, G.”	open
+computational-mind#pt.p441	citation	编者与丛刊信息丢失：“What Computers (Still, Still) Can't Do. New Essays in Philosophy of Language and Mind, v. 30…” 缺 Stainton/Ezcurdia/Viger 与 supplement 30	md 第1327行；src bib Wilson 2005	补齐编者与丛刊信息	open
+computational-mind#pt.p006	typo	分号被 PDF 抽取系统性替换为希腊问号（U+037E），全篇 260 处，引文并列分隔符均受影响	“(NEWELL; SIMON, 1956)”式	批量替换为“;”	open
+computational-mind#pt.p040	typo	连字符后误插空格，全篇 18 处（“segue- se”“re- utilizados”“envolvedoras- de-conteúdo”“high- dimensional”等）	md 第124、472、526行等	批量修复“字母- 空格+字母”	open
+computational-mind#pt.p011	structure	PDF 分页/脚注造成正文 28 处跨段断句：p011/012、015/016、020/022、034/035、040/041、057/058、066/067、070/071、080/082、085/086、090/091、093/095、097/098、114/115、125/126、138/139、149/150、153/155、165/166、171/172、179/180、190/192、194/196、204/205、213/214、218/219、222/223、247/248	“…ele argumenta”／“que qualquer algoritmo…”（p011/012）等	交 073/extraction 合并跨页断句	open
+computational-mind#pt.p189	punctuation	脚注24与25并入同一段，且脚注号黏连：“A Mathematical Theory of Communication24 ,”	md 第571行；p191“Uma Teoria Matemática da Comunicação. 25 Como discutido…”	拆为两条脚注并上标	open
+computational-mind#pt.p254	structure	参考文献 190 段（p254–p443）逐行断裂，条目在行中断开（如 AITCHISON 条断在“Inference/with Excitatory-Inhibitory”）	md 第766–1333行；src bib 248 条	按条目重排，恢复整条	open

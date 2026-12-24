@@ -1,0 +1,41 @@
+p_id	type	finding	evidence	suggestion	status
+content-teleological#pt.p008	structure	脚注编号未作上标而直接粘入词尾，全篇 8 处	「a acerca-de28（ou intencionalidade）」；p011「vero-valorável29」、p013「deturpação30」、p020「conteúdo restrito31」、p024「psicologia popular32」、p043「traço-instância33」、p062「Informação34」、p093「adaptabilidade35」	改为上标并与词干分隔（如 acerca-de²⁸）	open
+content-teleological#pt.p023	typo	复数主语与动词不一致：teorias … não tem	「teorias teleológicas do conteúdo mental usualmente não tem a intenção de ser teorias…」	改「têm」（p115、p189、p196 同）	open
+content-teleological#pt.p045	typo	关系代词性数不一致：linhagem 为阴性	「a linhagem de traços ao qual X pertence」	改「à qual X pertence」	open
+content-teleological#pt.p047	wording	「à ideia que」缺前置词 de；「dão a」搭配不当	「não possuem objeções à ideia que biólogos dão a análises funcionais de sistemas」	改「à ideia de que os biólogos fazem análises funcionais」	open
+content-teleological#pt.p053	typo	拉丁语 ceteris paribus 误拼 ceterus；carácter 与全篇 caráter 不统一	「o carácter ceterus paribus das leis」	改「ceteris paribus」，并统一为「caráter」	open
+content-teleological#pt.p054	typo	crase 误用：à 后接复数 funções	「Um apelo à funções teleológicas também pode ser combinado」	改「a funções」	open
+content-teleological#pt.p057	typo	缺系动词 é，比较从句不成立	「porque não somente em casos de erro que representações mentais são causadas…」	改「porque não é somente em casos de erro que…」	open
+content-teleological#pt.p063	person	Dretske 误拼为 Drestke（p149 同）	「Drestke (1981) provê a mais cuidadosa análise da relação de indicação」	改「Dretske」	open
+content-teleological#pt.p066	typo	缺系动词 é，句子失搭	「Ele também nos diz que o que não é necessário uma lei tal que se R então C」	改「que o que não é necessário é uma lei tal que…」	open
+content-teleological#pt.p073	typo	que 从句误用直陈式	「permitir que magnetossomos em bactérias anaeróbicas não representam e nem deturpam」	改「não representem nem deturpem」	open
+content-teleological#pt.p076	typo	Talvez 引导虚拟式，误作直陈 pode	「Talvez o apelo de Dretske a condições viáveis pode ajudá-lo」	改「possa ajudá-lo」	open
+content-teleological#pt.p081	typo	「de ser usa」应为「de se usar」；括号前误加句点	「a possibilidade de ser usa uma noção alternativa de informação natural, como a causal. (como discutido na seção 3.5).」	改「de se usar… a causal (como discutido na seção 3.5)」	open
+content-teleological#pt.p092	typo	两处性数不一致	「Comida é incluído no conteúdo…」；「itens proximais … são excluídas」	改「incluída」；「excluídos」	open
+content-teleological#pt.p094	residue	英文 beneficial 未译	「Enquanto gravidade é beneficial, ser conectado à Terra pela gravidade…」	改「benéfica」	open
+content-teleological#pt.p096	typo	substância 与 nutricionais 数不一致	「A ingestão de substância nutricionais, em contrapartida」	改「substâncias nutricionais」	open
+content-teleological#pt.p099	typo	snorf 误拼为 snof	「kimus contemporâneos possam nunca ter visto um snof」	改「snorf」	open
+content-teleological#pt.p100	person	Pietroski 误拼为 Pietrosky（p139 同）	「Pietrosky sugere que isso pode ser um problema para todas as teorias teleológicas」	改「Pietroski」	open
+content-teleological#pt.p105	punctuation	括号错位且未闭合：前括号被移到引文后，段末多右括号	「não é muito desenvolvido (ver SHEA, 2012) para uma discussão do papel do isomorfismo em sua teoria).」	改「não é muito desenvolvido (ver SHEA, 2012, para uma discussão do papel do isomorfismo em sua teoria)」	open
+content-teleological#pt.p108	typo	às vezes 缺重音	「Em seus primeiros escritos, Millikan as vezes parece」	改「às vezes」	open
+content-teleological#pt.p114	term	adaptatividade 与全篇 adaptabilidade（13 处）不统一	「o que é benéfico à adaptatividade」	统一为「adaptabilidade」	open
+content-teleological#pt.p124	term	morphemes 误作 morfonemas（morphoneme 为另一术语）	「conceitos expressos por morfonemas lexicais」	改「morfemas lexicais」	open
+content-teleological#pt.p128	typo	analitico-sintético 缺重音	「a distinção analitico-sintético」	改「analítico-sintético」	open
+content-teleological#pt.p136	structure	条件编号缺括号，形成「e 2 Se」连读	「1 S foi selecionado…；e 2 Se S foi selecionado…」	改为「(1)…；(2)…」	open
+content-teleological#pt.p141	typo	插入「portanto」致残句，原文为 not carrying an infectious disease	「o sapo não representa o estímulo como não portanto uma doença infecciosa」	改「como não portador de uma doença infecciosa」	open
+content-teleological#pt.p144	typo	「essa não seja ou objeção a proposta」残句，原文 this is not an objection to this proposal per se	「o que faz com que essa não seja ou objeção a proposta per se」	改「essa não é uma objeção à proposta per se」	open
+content-teleological#pt.p146	wording	overview 误作 sobrevoo（飞越）	「O sobrevoo precedente em torno das teorias teleológicas」	改「A visão geral precedente」	open
+content-teleological#pt.p152	typo	「para ao possuir」语法不通，原文 selected for in virtue of	「Um traço é selecionado para ao possuir uma certa propriedade」	改「é selecionado para em virtude de possuir」	open
+content-teleological#pt.p164	typo	a ele 应为 ela（回指 teoria）	「averiguar se a ele isola conteúdos suficientemente determinados」	改「se ela isola」	open
+content-teleological#pt.p165	wording	「o ofertado pelo magnetossomos」结构与数均误	「os mecanismos QUE USAM o ofertado pelo magnetossomos」	改「o que os magnetossomos oferecem」	open
+content-teleological#pt.p165	citation	引文页码 163 漏作 63	「(MILLIKAN, 1991, 63, maiúsculas no original)」	改「163」	open
+content-teleological#pt.p172	typo	两处拼写错误	「Homem do Pântamo…」；「conteúdo em sentido retrito」	改「Pântano」；「restrito」	open
+content-teleological#pt.p181	typo	assim com 应为 assim como	「assim com favorecem XYZ ser água」	改「assim como」	open
+content-teleological#pt.p183	person	Braddon-Mitchell 误拼为 Branddon-Mitchell	「Branddon-Mitchell e Jackson (1997) argumentaram…」	改「Braddon-Mitchell」	open
+content-teleological#pt.p184	typo	devem pertencem 动词形式误	「devem pertencem ao mesmo tipo científico」	改「devem pertencer」	open
+content-teleological#pt.p197	typo	podem terem sido 多余词尾	「outros podem terem sido selecionados para reconhecer animais…」	改「podem ter sido」	open
+content-teleological#pt.p204	citation	Ayala 误拼 Ayla（p036 正文同误）	「AYLA, F. Teleological Explanations in Evolutionary Biology」	改「AYALA」	open
+content-teleological#pt.p224	citation	年份 1981 漏字作 981	「Cambridge, MA: Cambridge University Press, 981.」	改「1981」	open
+content-teleological#pt.p229	citation	Vancouver 误拼 Vancounver	「Vancounver: University of British Columbia Press」	改「Vancouver」	open
+content-teleological#pt.p269	citation	把编者 Gunderson 列为共同作者	「PUTNAM, H.；GUNDERSON, K. The Meaning of “Meaning”」	改「PUTNAM, H. In: GUNDERSON, K. (ed.)」	open
+content-teleological#pt.p270	citation	Minnesota 误拼 Minessota	「Language, Mind and Knowledge, Minessota」	改「Minnesota」	open

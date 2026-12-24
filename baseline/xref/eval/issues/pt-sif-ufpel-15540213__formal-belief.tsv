@@ -1,0 +1,37 @@
+p_id	type	finding	evidence	suggestion	status
+formal-belief#pt.p004	typo	授权说明作者名误拼	「the translation of the entry on Formal Representations of Belief by Frazn Huber」	改「Franz Huber」	open
+formal-belief#pt.p004	citation	授权说明 URL 被断行空格污染	「entries/formal- belief/」；p045 另有「entries/probability- interpret/」	去空格为「formal-belief/」「probability-interpret/」	open
+formal-belief#pt.p008	typo	「reponde-las」应为「respondê-las」（代词式动词连字符后保留重音）	「seria logicamente impossível formulá-las ou reponde-las formalmente」	改「respondê-las」	open
+formal-belief#pt.p019	punctuation	脚注编号与标点间距失范（多处）	「proposições estruturadas110 .」「probabilidade.111」「probabilismo112 ).」「epistemologia113 )」「vagueza114 ;」	脚注号改上标，编号紧贴词、标点归位	open
+formal-belief#pt.p022	structure	脚注文本按页底插入正文，切断句子并与标记错位	p003 末「…representações formais de」→p004 注→p005「crença qualitativa…」；注114 文本在 p121，与标记 p116 隔 5 段；同类 8 处（p021/p023、p044/p046、p065/p067、p073/p075、p152/p154、p214/p216、p245/p247）	脚注移至页脚或文末，恢复被切断的句子	open
+formal-belief#pt.p034	typo	阴阳性误配并缺连接词	「oferece realmente um definição diferente」「é um σ−espaço de probabilidade um espaço de probabilidade aditivamente contável」	改「uma definição」；补「ou um espaço」	open
+formal-belief#pt.p039	translation	赌注句语义破碎	「Sophia considera justo apostar b para a que A.」（EN: to bet you b to a that A）	改「Sophia considera justo apostar-lhe b contra a que A」	open
+formal-belief#pt.p054	typo	人名拼写	「Peittigrew (2013)」	改「Pettigrew (2013)」	open
+formal-belief#pt.p075	typo	缺介词	「proposições paras as quais atribuísse a probabilidade subjetiva 1」	改「para as quais」	open
+formal-belief#pt.p076	typo	小数用点号，与全篇逗号不一致	「Pr(W ∖ Ai) = .99 > 1 − 0,02」	改「0,99」	open
+formal-belief#pt.p080	typo	拼写	「rastreie a condicionalização e safistaça os axiomas AGM」	改「satisfaça」	open
+formal-belief#pt.p096	typo	公式条件重复	「Bel(A) = ∑B ⊆ A, B ⊆ A m(B)」	改「Bel(A) = ∑B⊆A m(B)」	open
+formal-belief#pt.p107	typo	名词与形容词误配（p139、p141 同）	「a função de grau de crença de uma gente doxástico ideal」	改「um agente doxástico ideal」	open
+formal-belief#pt.p110	typo	标题拼写	「3.2. Teoria da Possiblidade」	改「Teoria da Possibilidade」	open
+formal-belief#pt.p122	punctuation	省略号重复	「½, ¾, ⅞,...,,...」	改「½, ¾, ⅞, …」	open
+formal-belief#pt.p134	typo	大小写错误＋公式缺定义域	「H = A altura de Sophia」「πH → [0, 1]」	改「H = a altura de Sophia」「πH : WH → [0, 1]」	open
+formal-belief#pt.p143	typo	连词误写	「de todo que, para todo A, B em A」	改「de modo que」	open
+formal-belief#pt.p156	typo	关系代词误写	「teoria do ranqueamento …, de dá um passo além」	改「que dá um passo além」	open
+formal-belief#pt.p168	typo	拼写	「σ−espaço de ranquamento」	改「ranqueamento」	open
+formal-belief#pt.p177	translation	max 误译为「maior do que」，句末另多右括号	「é maior do que o grau de surpresa potencial de A e o grau … de B dado A」（EN: is the greater of …）；句末「condicional).」	改「é o maior dos graus…」；删多余右括号	open
+formal-belief#pt.p187	translation	缺「de」致语义破碎	「para cada proposição A em A, para pelo menos um A, W \ A deve ser atribuído ranque 0」（EN: at least one of A, W∖A）	改「ao menos um de A e W \ A deve receber ranque 0」	open
+formal-belief#pt.p203	typo	重复乱码，原文义丢失	「caracterizar a evidência enquanto tterizar a evidência enquanto qual」	改「caracterizar a evidência como tal, independentemente do estado doxástico prévio」	open
+formal-belief#pt.p207	typo	拼写	「se as fontes forem independentes e minimamente confináveis」	改「confiáveis」	open
+formal-belief#pt.p213	typo	比较结构破碎	「os graus de crença são mais básicos do as que crenças」	改「mais básicos do que as crenças」	open
+formal-belief#pt.p236	typo	数/性误配	「introduzir um nível doxásticos adicional」	改「um nível doxástico adicional」	open
+formal-belief#pt.p219	typo	AGM/KLM 公式中 α/β/γ/φ/ψ 全被抽成「ᵯ」，公式不可判读	「(÷1) Se B = Cn(B), então B ÷ ᵯ = Cn(B ÷ ᵯ)」；同型见 p219–p220、p226–p227、p229、p231、p252、p254–p258	回 PDF 重抽并恢复 α/β/γ/φ/ψ	open
+formal-belief#pt.p160	typo	排秩函数 ϱ 抽成「ᵱ」，p183 又作「ᵰ」	「função de ranqueamento ᵱ: A → N ∪ {∞}」；p183「ᵰ(⋅ ∣ ⋅)」	统一为「ϱ」	open
+formal-belief#pt.p172	residue	集合差符号写成组合字符「W ⃥ A」	「N((W ⃥ A) ∩ (W ⃥ B))」；p189、p191、p193 同	统一为「W \ A」或「W∖A」	open
+formal-belief#pt.p258	typo	∈/⊆ 误用＋拼写	「seja α ⊆ L uma sentença」「relação de consequência não-montônica」	改「α ∈ L」「não-monotônica」	open
+formal-belief#pt.p268	person	文献作者名姓倒置	「BRÖSSEL, P.; ANNA-MARIA, E.; FRANZ, H.」	改「EDER, A.-M.；HUBER, F.」	open
+formal-belief#pt.p295	person	文献作者名姓倒置	「GIANG, P. H.; PRAKASH P. S.」	改「SHENOY, P. P.」	open
+formal-belief#pt.p299	person	文献作者名姓倒置	「HAENNI, R.; NORBERT, L.」	改「LEHMANN, N.」	open
+formal-belief#pt.p261	structure	参考文献按行/跨页断裂成 113 段碎片	「ALCHOURRÓN … On the Logic of Theory」/p262「Change: …」；p268/p269、p355/p356 同类	合并为完整条目，一段一条	open
+formal-belief#pt.p373	omission	文献表止于 ROTT 2009a，英文后续约 26 条全缺	末段「ROTT, H. … 2009a.」；EN 续有 Rott 2009b–Zadeh（Smets、Spohn、Stalnaker、Teller、Walley、Weatherson、Weisberg、Williamson、Zadeh 等）	补全 R–Z 文献或回 PDF 核对缺页	open
+formal-belief#pt.p270	citation	文献条末多余右括号、标点混乱	「81–92. 2009b)」；p296「1980)」；p361「2013)」	删多余括号，统一「年份.」格式	open
+formal-belief#pt.p302	citation	文献条末缺句点/空格	「2008 HALPERN」（p302）、「1955 RAFFMAN」（p368）、「v. 6,285–335」（p371）	补句点与空格	open

@@ -1,0 +1,13 @@
+p_id	type	finding	evidence	suggestion	status
+cognitive-science#pt.p002	punctuation	脚注编号未作上标而直接粘入词尾	「A ciência cognitiva1 é o estudo interdisciplinar…」；p010「Amazon Mechanical Turk2 .」多空格、p048「aprendizagem hebbiana3」	改为上标（如 ciência cognitiva¹）并删多余空格	open
+cognitive-science#pt.p003	person	译注作者名缩写误作 T.，Paul Thagard 应为 P.	「THAGARD, T. Cognitive Science. In: ZALTA, E. N. (ed.)…」	改「THAGARD, P.」	open
+cognitive-science#pt.p007	person	Wilhelm Wundt 误拼为 Wilhem	「Wilhem Wundt e seus estudantes inauguraram métodos de laboratório」	改「Wilhelm」	open
+cognitive-science#pt.p012	citation	译注网址末尾「Acesso em: 05 out.」缺年份	「https:// www.mturk.com/. Acesso em: 05 out.」	补年份（如 2021）并合并断行	open
+cognitive-science#pt.p018	typo	subjazer 需与前置词 a 缩合为 à	「questões fundamentais que subjazem a abordagem experimental e computacional」	改「subjazem à abordagem」	open
+cognitive-science#pt.p023	term	ciência da cognição 与全篇 ciência cognitiva（23 处）不统一	「A ciência da cognição trabalha, pois, com uma analogia complexa de três vias」	统一为「ciência cognitiva」	open
+cognitive-science#pt.p029	structure	原书分条项目（Objetivo/Padrão explicativo 下的 ● 列表）被压平成一行	「Objetivo da explicação: ● Por que… Padrão explicativo: ● … ● … ● …」	恢复分行项目（p033、p037、p041、p045、p049、p055、p060、p064、p072 同）	open
+cognitive-science#pt.p063	translation	learning from examples 误作「aprendizagem, por exemplo」，语义不通	「a combinação da aprendizagem, por exemplo, e a aprendizagem por reforço」	改「a combinação da aprendizagem por exemplos com a aprendizagem por reforço」	open
+cognitive-science#pt.p066	typo	关系从句主语 aspects 为复数，动词误作 inclui	「aspectos do pensamento humano que inclui imagens, emoções e analogia」	改「que incluem」	open
+cognitive-science#pt.p083	residue	英文缩写 e.g. 未换葡语	「em várias modalidades (e.g. visual e motora)」	改「p.ex.」	open
+cognitive-science#pt.p105	citation	Goodfellow 条目漏 Courville 名首字母	「GOODFELLOW, I.；BENGIO, Y.；COURVILLE, Deep Learning」	改「COURVILLE, A.」	open
+cognitive-science#pt.p132	typo	THAGARD, P 后缺句点	「THAGARD, P The Brain and the Meaning of Life」	改「THAGARD, P.」	open

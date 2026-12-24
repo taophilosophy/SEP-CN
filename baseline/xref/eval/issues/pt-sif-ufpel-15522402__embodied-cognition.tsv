@@ -1,0 +1,42 @@
+﻿p_id	type	finding	evidence	suggestion	status
+embodied-cognition#pt.p001	meta	标题行把分部序号“(V)”、标题与脚注星号“*”黏连，且整行作为正文段参与对齐	md 第7行“(V) Cognição Corporificada*”	标题、序号、星号分离	open
+embodied-cognition#pt.p005	residue	英文授权声明整段未译（“The following is the translation of the entry on Embodied Cognition…”），且夹在正文之间	md 第19行	译出或移入前置元信息	open
+embodied-cognition#pt.p003	structure	脚注1（p004）与英文授权声明（p005）插在正文句中，把“...explorar”与“as mecânicas do processamento cognitivo.”切成两段	md 第13–22行；p003 末“explorar”／p006 开头“as mecânicas”	脚注与声明移出正文流，恢复整句	open
+embodied-cognition#pt.p013	typo	主谓不一致：“apelar a esses fenômenos ... exigem mais argumentos filosóficos”（主语为不定式从句，应单数）	md 第43行	改“exige”	open
+embodied-cognition#pt.p021	typo	“não era apenas um fenômeno que a ser estudado no domínio da cognição”多出“que a”	md 第67行	改“um fenômeno a ser estudado”	open
+embodied-cognition#pt.p022	typo	主谓不一致：“essa linguagem não-literal ... mas refletem alguma coisa profunda”（主语为单数 linguagem）	md 第70行	改“reflete”	open
+embodied-cognition#pt.p030	typo	主谓不一致：“Suas ênfases ... constitui o núcleo de seu programa”	md 第94行	改“constituem”	open
+embodied-cognition#pt.p032	person	引文作者误拼：“(DEGENAAR; O’REAN, 2017)”（同段前文作 O’REGAN）	md 第100行	改“O’REGAN”	open
+embodied-cognition#pt.p040	translation	full-blown 误作“desenvolvido”；“a qual inclui Rock...”把 including those of 译成“包括”（应“与……相同/共享”）	“reconstruir um mundo desenvolvido e tridimensional”；“a qual inclui Rock (1983, 1997), Richard Gregory (1966) e Marr (1982)”	改“um mundo pleno, tridimensional”；“compartilhada por Rock…”	open
+embodied-cognition#pt.p044	person	人名误拼：“Edmmund Husserl”	md 第136行	改“Edmund Husserl”	open
+embodied-cognition#pt.p051	typo	“qual particular papel causal significado”形容词误（应 significativo）	md 第157行	改“significativo”	open
+embodied-cognition#pt.p069	term	Embodiment Thesis 译名前后不一：全文作“Tese da Corporificação”，此处作“Tese da Cognição Corporificada”；“Put more positively”误作“Para colocar de modo mais categórico”	md 第211行	统一“Tese da Corporificação”；改“Para colocar de forma mais positiva”	open
+embodied-cognition#pt.p072	typo	“a cognição sobrevém as propriedades intrínsecas”缺 crase	md 第220行	改“sobrevém às propriedades”	open
+embodied-cognition#pt.p087	typo	“encontra- se”连字符后多空格；“não apenas ... mas seu significado”缺“também”	md 第265行	改“encontra-se”；“mas também seu significado”	open
+embodied-cognition#pt.p089	punctuation	“HUTTO; MYIN ,2013”逗号前有空格、逗号后缺空格	md 第271行	改“HUTTO; MYIN, 2013”	open
+embodied-cognition#pt.p091	wording	Domains 误作“campos”：“Os campos que levantam um problema de fome de representação”	md 第277行	改“Os domínios”	open
+embodied-cognition#pt.p094	typo	主谓不一致：“a estrutura simbólica ... dependem do mesmo sistema neural”	md 第286行	改“depende”	open
+embodied-cognition#pt.p095	translation	句子结构断裂：“Enquanto ... argumentam que há pouca evidência ..., pela adoção do modelo ..., que suas próprias posições são empiricamente plausíveis…”（原文 and that…）	md 第289行；src §5.2	补“e que”；理顺“pela adoção…”从句	open
+embodied-cognition#pt.p102	wording	“oferece uma conexão da cognição corporificada à situada dentro da ciência cognitiva situada”语义重复、关系词缺失	md 第310行	改“oferece uma conexão entre a cognição corporificada e a cognição situada…”	open
+embodied-cognition#pt.p113	person	引文作者误拼：“HOESTETTER; ALIBABI, 2008”（书目作 HOSTETTER、ALIBALI）	md 第343行	改“HOSTETTER; ALIBALI”	open
+embodied-cognition#pt.p120	person	Noë/O’Regan 拼写不统一：“NOE, 2004”（p032）、“O´REGAN”（p120）、“NÖE”（p360）	md 第364行等	统一为“Noë”“O’Regan”	open
+embodied-cognition#pt.p122	term	change blindness 词序误作“mudança à cegueira”（标准为“cegueira à mudança”）	“o primeiro deles, mudança à cegueira (LEVINS; SIMONS, 1997)”	改“cegueira à mudança”	open
+embodied-cognition#pt.p133	wording	“A princípio”误用（应“Em princípio”，原文 in principle）	“A princípio, a concepção ... deveria ser descartada”	改“Em princípio”	open
+embodied-cognition#pt.p140	typo	连字符后误插空格，全篇 9 处：“re- utilizados”“high- dimensional”“follow-…”等	md 第424行等	批量修复“字母- 空格+字母”	open
+embodied-cognition#pt.p159	translation	‘moral harshness’ 误作“aspereza moral”；reliance on prejudice 误作“confiança em preconceitos”	“efeitos de uma ‘aspereza moral’”；“aumentar a confiança em preconceitos”	改“efeitos de severidade moral”；“maior dependência de preconceitos”	open
+embodied-cognition#pt.p160	person	引文作者误拼：“DE LA VEJA et al., 2012”（书目作 DE LA VEGA）	md 第484行	改“DE LA VEGA”	open
+embodied-cognition#pt.p162	translation	skin conductance 误作“condução da pele”；avoids 误作“exclui”	“resposta antecipatória de condução da pele”；“tal re-enação exclui consequências deletérias”	改“condutância da pele”；“evita consequências deletérias”	open
+embodied-cognition#pt.p172	translation	the extent to which ... either challenges or requires 误作“o modo pelo qual ... desafia ... e exige”，且 either…or 变并列	md 第520行	改“até que ponto ... quer desafia ... quer exige”	open
+embodied-cognition#pt.p174	translation	“This is more so in the evaluation…”误作“Isso é maior na avaliação desse tipo de desafio”	md 第526行	改“Isso é ainda mais verdadeiro ao se avaliar…”	open
+embodied-cognition#pt.p185	person	人名误拼：“Alva Nöe (2004)”（应 Noë）	md 第559行	改“Alva Noë”	open
+embodied-cognition#pt.p198	typo	“Referência bibligráfica”误拼	md 第598行	改“Referência bibliográfica”	open
+embodied-cognition#pt.p320	citation	期号页码残缺“p. 23-7”；正文引 2009、书目作 2012，前后不一	“Emotion, v. 12, n. 1, p. 23-7, 2012”／正文“(INBAR et al., 2009)”	补“23-27”并统一年份	open
+embodied-cognition#pt.p371	citation	作者姓名误拆：“PAOLO, D.; EZEQUIEL; THOMPSON, E.”（原文 Di Paolo, Ezequiel & Thompson, E.）	md 第1117行；src bib 2014	改“DI PAOLO, E.; THOMPSON, E.”	open
+embodied-cognition#pt.p382	citation	同一作者两处误拼：“AYDELE”(p382)、“AYDENE”(p394)，正文与书目他处均作 AYDEDE	md 第1150、1186行	改“AYDEDE”	open
+embodied-cognition#pt.p447	citation	出版信息被书名挤掉：“Understanding Computers; Cognition, 1986”（原文 Norwood, NJ: Ablex Publishing Group）	md 第1345行；src bib Winograd & Flores 1986	恢复出版社信息	open
+embodied-cognition#pt.p451	omission	英文本末尾 Acknowledgments（EN body p471）整段未收，译本以参考文献结束	译本 p451“v. 15…2011”后即止；src body p471	补译致谢段	open
+embodied-cognition#pt.p006	typo	分号被 PDF 抽取系统性替换为希腊问号（U+037E），全篇 423 处，引文并列分隔符均受影响	“(DONALD, 1991)”“(LAKOFF; JOHNSON, 1999)”式	批量替换为“;”	open
+embodied-cognition#pt.p016	structure	PDF 分页造成正文 31 处跨段断句：p016/017、023/024、028/029、032/033、045/046、051/052、065/066、078/079、083/084、092/093、095/096、100/101、106/107、109/110、118/119、120/121、125/126、130/131、135/136、138/139、144/145、148/149、150/151、156/157、160/161、163/164、178/179、182/183、186/187、192/193、195/196	“…depende profundamente do ambiente natural e social.”（p016/017）等	交 073/extraction 合并跨页断句	open
+embodied-cognition#pt.p199	structure	参考文献 253 段（p199–p451）逐行断裂，条目在行中断开（如 ACREDOLO 条断在“Child/Development”）	md 第601–1357行；src bib 285 条	按条目重排，恢复整条	open
+embodied-cognition#pt.p057	structure	4段项目符号列表塌缩为段内行文（共10个●）：p057、p061、p067、p088	md 第175、187、205、268行	按项分段	open
+embodied-cognition#pt.p124	structure	两条论证以“a”“b”直接黏连在一段：“a Visão não é… b O processo visual…”	md 第376行	分列为 (a)(b) 两条并分段	open

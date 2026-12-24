@@ -15,3 +15,7 @@ pt-sif-ufpel-17203290__school-names	版次冲突：译注据 Winter 2020，catal
 pt-sif-ufpel-17203290__school-names	抽取层字符损坏：重音字母后插入伪空格（nã o／ç ã o 等约 1,880 处，sólido→só lido 4 处）	p047/p077/p133/p175 等	字面义被改变	回 PDF 重抽并重算哈希
 pt-sif-ufpel-15717680__liberty-positive-negative	PDF 断词连字符残留约 226 处（indiví- duos／liber- dade），p073 末尾混入下一章 CAPÍTULO V	全篇；p073	词形断裂、串章	清理连字符并切除串章
 pt-sif-ufpel-15539871__aesthetic-judgment	第二、三部分导语重复，并漏译“二十世纪思想家提出的问题”整句	p006；src body.p001	内容重复＋漏译	去重并补译
+pt-sif-ufpel-15540213__formal-belief	公式符号 α/β/γ/φ/ψ 被抽成「ᵯ」，公式不可判读	p219–p258	形式化内容不可核	回 PDF 重抽公式层
+pt-sif-ufpel-15522402__computational-mind	分号为 U+037E 共 260 处	全篇	字符层污染	统一 U+003B
+pt-sif-ufpel-15522402__embodied-cognition	分号为 U+037E 共 423 处	全篇	字符层污染	统一 U+003B
+pt-sif-ufpel-15540213__disagreement	译本说明指错词条 Social Epistemology（应为 Disagreement），插入正文割裂主句	p004–p007	首段断裂＋元信息错误	修说明并合段

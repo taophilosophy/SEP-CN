@@ -1,0 +1,26 @@
+p_id	type	finding	evidence	suggestion	status
+p006	residue	英文授权/译本说明整段未译，仍以英文附在葡文脚注*之后	p006 “The following is the translation of the entry on The Ethics of Belief by Andrew Chignell… We’d like to thank the Editors of the Stanford Encyclopedia of Philosophy…”	移入版权页或译成葡文	open
+p004	structure	正文跨页与脚注插入造成句中截断共 20 处：p004 止于“Existem”，p005 为脚注*，p007 才续“maneiras em si mesmas imorais…”；p080→p082、p094→p096、p122→p124、p153→p155、p166→p168 均被脚注隔断	p004 “…disponíveis em favor de uma crença? Existem”；p007 “maneiras em si mesmas imorais…”；p080 “…tal proposição,”／p082 “que é diferente…”	按句合并，脚注独立成段	open
+p179	structure	参考文献按 PDF 页切断，单条文献跨 2–3 段（p179–p305 共 127 段）；如 ADAMS 条目断在“…and other”／“essays…”	p179 “ADAMS, R. M. The virtue of faith. In: ADAMS, R. M. The virtue of faith and other”；p180 “essays in philosophical theology. New York: Oxford, 1987, p. 9-27.”	按条目合并段落	open
+p012	translation	Clifford《The Ethics of Belief》发表年份误作 1872；SEP Spring 2018 原文为 1877，且同篇 p016 引“(1877, 70)”自相矛盾	p012 “A Ética da Crença foi publicado em 1872…”；p016 “(1877, 70)”	改为 1877	open
+p013	typo	篇名拼写错误：“A Vondade de Acreditar”（应为 Vontade）	p013 “como A Vondade de Acreditar”	改为 A Vontade de Acreditar	open
+p041	citation	年份合并错误：“Adler e Shah (2006)”把 Adler 2002 与 Shah 2006 并成一个 2006；原文作 “Adler 2002 and Shah 2006”	p041 “para argumentos contrários, confira Adler e Shah (2006)”	改为“Adler (2002) 与 Shah (2006)”	open
+p085	typo	访问日期重复粘连：“Acesso em: 15 out. 2021.em: 15 out. 2021.”	p085 “…language-thought/. Acesso em: 15 out. 2021.em: 15 out. 2021.”	删去重复片段	open
+p106	typo	人名缩写错误：“VAGENR, no prelo”应为 WAGNER（文献表 p291 作 WAGNER, V.）	p106 “(VAGENR, no prelo)”	改为 WAGNER	open
+p106	punctuation	括号不成对/未闭合：p106 “(vide STEUP, 2000; RYAN (2003).”；p148 “(que inclui…fideísmo.”缺右括号；p160 “(HARMAN, 1986; OWENS (2000).”	p106、p148、p160 三段引文	逐处补正括号	open
+p144	typo	“defensa”为西班牙语拼法，应为“defesa”	p144 “Outro tipo de defensa do evidencialismo epistêmico”	改为 defesa	open
+p153	typo	“suspenção”拼写错误（p059、p153 两处；应为 suspensão）	p059 “normas de manutenção, suspenção e abandono de crenças”；p153 “a suspenção da crença…”	改为 suspensão	open
+p156	typo	“Blaise Pacal”漏 n，应为 Pascal	p156 “Blaise Pacal argumentou, celebremente nas Pensées”	改为 Pascal	open
+p161	typo	数的一致错误：“crenças presente”应为“presentes”	p161 “o conservadorismo sobre crenças presente nas fundações da nossa estrutura de conhecimento”	改为 presentes	open
+p166	translation	主句丢失 Kierkegaard：原文 “Tertullian… (Sider 1980), and Kierkegaard (1846) in the modern (…Evans 1998)”；译文把 KIERKEGAARD, 1846 塞进 Sider 括注，只剩“no período moderno”无主语	p166 “como Tertuliano no período antigo, talvez injustamente (SIDER, 1980; KIERKEGAARD, 1846), no período moderno, talvez também injustamente (EVANS, 1998)”	改为“以及近代的克尔凯郭尔（1846）……”	open
+p087	wording	句法/分工丢失：原文 Chan (2013) 供 general discussion，Côté-Bouchard 供 critique；译文把两者并列为“para uma crítica do percurso”	p087 “confira os ensaios de Chan (2013) e Côté-bouchard (no prelo) para uma crítica do percurso…”	拆分综述与批评	open
+p182	typo	文献作者姓氏拼错：AIKEN 应为 AIKIN（正文 p061 作 AIKIN）；篇名漏撇号 James'	p182 “AIKEN, S. F. Evidentialism and James argument from friendship.”	改为 AIKIN；James' argument	open
+p225	person	姓名断错：SZABO GENDER, T. 应为 SZABÓ GENDLER, T.（p225 与 p237–p238 两处）	p225 “HAWTHORNE, J.; SZABO GENDER, T. (ed.)…”；p237–p238 “SZABO / GENDER, T. (ed.)”	改为 SZABÓ GENDLER	open
+p226	citation	文献年份错：HEIL “Believing what one ought” 2005，原文为 1983（Journal of Philosophy 80: 752–65）	p226 “HEIL, J. Believing what one ought. Journal of Philosophy, v. 80, p. 752-765, 2005.”	改为 1983	open
+p228	typo	刊名脱字：“Philosophy and Phenomenal Research”应为 Philosophy and Phenomenological Research	p228 “HUEMER, M. Compassionate Phenomenal Conservatism. Philosophy and Phenomenal Research, v. 74”	补全刊名	open
+p245	citation	文献年份错：MAHER “Acceptance without belief” 1999，原文与正文 p173 均作 1990	p245 “MAHER, P. Acceptance without belief…1999.”；p173 “(MAHER, 1990)”	改为 1990	open
+p266	citation	文献年份错：RADFORD 1999，原文与正文 p173 均作 1990	p266 “RADFORD, C. Belief, acceptance, and knowledge…1999.”；p173 “(RADFORD, 1990)”	改为 1990	open
+p276	citation	文献年份与页码错：SIMION/KELP/GHIJSEN 2006 应为 2016；“375=392”应为 375–392	p276 “SIMION, M.; KELP, C.; GHIJSEN, H. Norms of belief. Philosophical Issues, v. 26, p. 375=392, 2006.”	改为 2016、375–392	open
+p205	typo	页码范围错误：“p. 3181-198”应为 3181–3198	p205 “CÔTÉ-BOUCHARD, C. … Philosophical Studies, v. 173, p. 3181-198, 2016.”	改为 3181–3198	open
+p290	typo	姓氏拼错：VAN FRAASEN 应为 VAN FRAASSEN	p290 “VAN FRAASEN, B. Belief and the will…”	改为 VAN FRAASSEN	open
+p307	typo	网络资源条目残缺：只剩“. Internet Encyclopedia of Philosophy…”，作者 BENTON 与标题“Knowledge Norms”丢失	p307 “. Internet Encyclopedia of Philosophy. Disponível em: https://iep.utm.edu/kn-norms/.”；p103 “confira Benton (Outros Recursos Virtuais)”	补为“BENTON, M. Knowledge Norms. Internet Encyclopedia of Philosophy…”	open

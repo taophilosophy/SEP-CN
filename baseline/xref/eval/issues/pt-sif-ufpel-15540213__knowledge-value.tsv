@@ -1,0 +1,24 @@
+p_id	type	finding	evidence	suggestion	status
+p002	structure	章题下仅列作者，未见译者署名；同卷 ethics-belief p002 有“Tradução: Aluízio Couto / Revisão: L. H. Marques Segundo”，catalog 亦记译者 Aluízio Couto	p001 “(I) O Valor do Conhecimento*”；p002 “Duncan Pritchard, John Turri e J. Adam Carter”	补译者署名	open
+p004	citation	脚注作者引用错误：“Pritchard, J. T.; CARTER, J. A.”漏 Turri 且 Pritchard 名字缩写错；应为 PRITCHARD, D.; TURRI, J.; CARTER, J. A.	p004 “* Pritchard, J. T.; CARTER, J. A. The Value of Knowledge…”；p002 “Duncan Pritchard, John Turri e J. Adam Carter”	改为三位作者规范署名	open
+p005	residue	英文授权/译本说明整段未译，且篇名拼错“Knowldge”	p005 “The following is the translation of the entry on The Value of Knowldge by Duncan Pritchard…”	移入版权页或译成葡文，并改 Knowldge→Knowledge	open
+p006	typo	标题拼写错误：“Problemas acerda do valor”应为“acerca”	p006 “1. Problemas acerda do valor”	改为 acerca	open
+p008	typo	“de que”重复：“uma crença verdadeira de que de que este é o caminho”	p008 “uma crença verdadeira de que de que este é o caminho para Larissa”	删去一个 de que	open
+p012	typo	页码标点错：“(PRITCHARD, 2009, p, 14)”	p012 “(PRITCHARD, 2009, p, 14)”	改为 p. 14	open
+p016	typo	介词/拼写小错群：p016“incapaz oferecer”缺 de；p025“se deve à alguma peculiaridade”误用缩合、同段“é ela excluir”赘余；p039“valorizar a verdade forma meramente passiva”缺 de	p016 “o confiabilismo seria incapaz oferecer uma resposta”；p025 “se deve à alguma peculiaridade”；p039 “valorizar a verdade forma meramente passiva”	逐处修正	open
+p047	typo	porque/por que 混用：“não é de todo claro porque a condição anti-Gettier…”应为 por que	p047 “não é de todo claro porque a condição anti-Gettier sobre o conhecimento fracassa”	改为 por que	open
+p088	typo	引文与语法错误群：“Fantil”应为 Fantl、“Mcgrath”未大写、主语并列却用单数“argumentou”、括注“Stanley, (2005)”逗号错位	p088 “John Hawthorne (2004), além de Stanley, (2005), Fantil e Mcgrath (2002) argumentou que…”	逐处修正	open
+p089	typo	缺冠词与分词错：“quão forte é grau”应为“é o grau”；“acompanhando”应为“acompanhado”	p089 “não importa quão forte é grau de justificação…”；“mesmo quando acompanhando de uma justificação”	修正	open
+p114	wording	“somos familiares ao fato”搭配不当，应为“estamos familiarizados com o fato”	p114 “Afinal, somos familiares ao fato de que algo pode ser…”	改写	open
+p111	translation	条件句缺谓语，语义悬空：“se isso significar que as crenças verdadeiras que tenham relação com questões realmente importantes”没有主句谓语；原文 if this meant that the true beliefs that one had concerned matters of real consequence	p111 “Talvez seja melhor…ter menos crenças verdadeiras…se isso significar que as crenças verdadeiras que tenham relação com questões realmente importantes.”	改为“……se isso significar que as crenças verdadeiras que temos dizem respeito a questões realmente importantes”	open
+p117	typo	“Por outro ladro”应为 lado	p117 “Por outro ladro, pode-se argumentar que a verdade é o objetivo fundamental”	改为 lado	open
+p119	translation	Ahlstrom-Vij/Grimm 一句结构崩坏：“a afirmação de DePaul de que a tese implica se a crença verdadeira é valiosa como um fim em si, isso implica que…”；另“de que de que”重复、“DaPaul”拼错	p119 全段	按原文重译“批评了 DePaul 的这一主张：若真信念具有目的价值，则……”	open
+p123	typo	缺连词/数错误群：p123“pode-se pensar o que o conhecimento”应为“pensar que”；p124“e a casos envolvendo”应为“e os casos”	p123 “Inicialmente, pode-se pensar o que o conhecimento adquirido…”；p124 “confira Carter… e a casos envolvendo”	逐处修正	open
+p126	typo	专名与拼写错误群：p126“PUTNAN”应为 PUTNAM；p127“percebe que que”重复；p130“Grego e Sosa”应为 Greco；p132“BOSTRON”应为 BOSTROM；p133“vamos chama-la”应为 chamá-la	p126 “(PUTNAN, 1975; BURGE, 1986)”；p127 “percebe que que sua memória”；p130 “como Grego e Sosa”；p132 “BOSTRON; SANDBERG, 2009”；p133 “vamos chama-la de neuromídia”	逐处修正	open
+p135	typo	“desse experimental mental”应为“desse experimento mental”	p135 “Uma conclusão que Lynch extraiu desse experimental mental”	修正	open
+p191	typo	文献标点/书名小错群：p191“v. 58m”应为 v. 58；p215“p. 33-–352”应为 339–352；p230“v, 16”应为 v. 16；p248“The Concept of Min.”应为 Mind；p290“n, 6”应为 n. 6	p191、p215、p230、p248、p290 各条	逐处修正	open
+p011	typo	正文引文姓氏与文献表不一致：p011 PAXON 应为 PAXSON；p022 DAVIES 应为 DAVIS、JAGER 应为 JÄGER、HOVARTH 应为 HORVATH	p011 “(LEHRER; PAXON, 1969)”；p022 “DAVIES; JAGER, 2012; HOVARTH, 2009”	统一为 PAXSON/DAVIS/JÄGER/HORVATH	open
+p010	structure	正文跨页句中截断共 24 处（p010、p015、p020、p023、p027、p031、p035、p040、p044、p048、p055、p059、p062、p065、p071、p077、p092、p103、p104、p109、p117、p125、p128、p133）：如 p010 止于“justificada não”／p011“anulada”；p065“crença verdadeira”／p066“por causa de…”	p010→p011、p015→p016、p020→p021、p065→p066 等	按句合并	open
+p138	structure	参考文献按 PDF 页切断，单条跨 2–3 段（p138–p312 约 175 段）；如“AHLSTROM-VIJ… Philosophical Studies, v. 166”（p139）／“n. 2, p. 329-347”（p140）	p139–p140 等	按条目合并	open
+p097	term	“justificativa”与全篇“justificação”不一致（仅 p097 用 justificativa）	p097 “somos convidados a pensar na justificativa como algo medido…”	统一为 justificação	open
+p080	punctuation	破折号未闭合：“– conhecida como anti-intelectualismo, estiver correta”缺后破折号	p080 “Se essa perspectiva – conhecida como anti-intelectualismo, estiver correta, o valor do saber-como não precisa…”	补后破折号	open

@@ -1,0 +1,62 @@
+p_id	type	finding	evidence	suggestion	status
+contextualism-epistemology#pt.p003	translation	「a sua atribuição de verdade」误译 whether the attribution is true	「Devido a tal elocução ser dependente do contexto, a sua atribuição de verdade também será」；EN p001「so too is whether the attribution is true」	改「o mesmo vale para a verdade da atribuição / o seu valor de verdade」	open
+contextualism-epistemology#pt.p007	wording	「em realce a」误译 In addition to marking	「em realce a um importante afastamento das suposições epistemológicas tradicionais」；EN p002「In addition to marking an important departure…」	改「além de marcar」	open
+contextualism-epistemology#pt.p010	typo	possibilidade 误拼 possiblidade	「Uma dessas posições considerava a possiblidade do pluralismo」	改 possibilidade	open
+contextualism-epistemology#pt.p013	typo	「se exclua as alternativas」数不一致	「saber que p requer que se exclua as alternativas não-p relevantes」	改 se excluam	open
+contextualism-epistemology#pt.p015	typo	essenciais 误拼 essências	「parâmetros contextuais essências à justificação」	改 essenciais	open
+contextualism-epistemology#pt.p016	typo	surgiram 与单数主语 a relevância 不合	「a relevância potencial dos fatores sociais a questões epistemológicas também surgiram」	改 surgiu	open
+contextualism-epistemology#pt.p028	typo	Cappelen 误拼 Capellen（p162 同）	「Capellen e Lepore (2005a, 2005b)」「Herman Capellen e Ernie Lepore (2003)」	改 Cappelen	open
+contextualism-epistemology#pt.p034	typo	pare 应为 para	「tal abordagem, pare ser convincente, tem de ser defendida」	改 para ser convincente	open
+contextualism-epistemology#pt.p044	typo	rejeita 应为 rejeitar	「iii. Podemos rejeita P1.」	改 rejeitar	open
+contextualism-epistemology#pt.p047	typo	「por um frase」性数不合	「a proposição expressa por um frase de “conhecimento”」	改 uma frase	open
+contextualism-epistemology#pt.p048	typo	脚注句破碎：contextualistas esses；centas	「Embora os contextualistas esses em geral alinhados…」「adotar centas “conjunções abomináveis”」	改「os contextualistas estejam em geral alinhados」「certas」	open
+contextualism-epistemology#pt.p054	typo	as explicações 复数，diferirá 单数	「as explicações… diferirá quanto aos detalhes」	改 diferirão	open
+contextualism-epistemology#pt.p055	en-defect	源文重出「p, p」，译文照抄	「somente se S acredita que p, p e a posição epistêmica…」；EN p060 同样重出 “p, p”	删重复的 p（并回报源文）	open
+contextualism-epistemology#pt.p058	typo	「tornar saliente certas possibilidades」数不一致	「tornar saliente certas possibilidades não-p extraordinárias」	改 salientes	open
+contextualism-epistemology#pt.p061	typo	「se um uma dada possibilidade」重复冠词；regas 误拼	「se um uma dada possibilidade deve ser apropriadamente ignorada」「diversas regas」	改「se uma dada possibilidade」「regras」	open
+contextualism-epistemology#pt.p063	typo	Examine- o 断字；logo de esvai 误	「Examine- o e ele logo de esvai.」	改「Examine-o e ele logo se esvai」	open
+contextualism-epistemology#pt.p068	typo	Blotme-Tillman 拼错；se fizer 缺 o	「Blotme-Tillman considera…」「…não precisa fazer diferença…, se fizer, dependerá…」	改 Blome-Tillmann；「se o fizer」	open
+contextualism-epistemology#pt.p073	typo	explicar 应为 explica	「o fato de que p explicar por que S acredita que P」	改 explica	open
+contextualism-epistemology#pt.p080	term	AC 缩写误作 CA（p080、p082）；p038 定义「AC」	「argumentos como CA」「puzzles céticos como CA」	统一为 AC	open
+contextualism-epistemology#pt.p083	wording	「padrões variantes ao conhecimento」介词误	「o apelo do contextualista aos padrões variantes ao conhecimento」；EN「varying standards for knowledge」	改「padrões variantes de/para o conhecimento」	open
+contextualism-epistemology#pt.p090	punctuation	「(e (e」重复	「e (e em alguns casos77 ) as proposições que expressam…」	删重复的「(e」	open
+contextualism-epistemology#pt.p092	typo	DeRose 单数，têm 复数	「DeRose têm enfatizado que somente no tipo correto de cenário…」	改 tem	open
+contextualism-epistemology#pt.p093	wording	propícios 误代 apt	「das quais somos propícios a afirmar」；EN「which we are apt to assert」	改 propensos	open
+contextualism-epistemology#pt.p099	punctuation	右括号无对应左括号	「veja Ichikawa e Steup, 2018, seção 3).」	补「(」或删「)」	open
+contextualism-epistemology#pt.p106	typo	「algo verdadeira」性数不合	「permite que o cético diga algo verdadeira ao proferir…」	改 verdadeiro	open
+contextualism-epistemology#pt.p117	typo	levanta(s) 与 esvaí 拼写误	「certas possibilidades céticas são levantas」「o conhecimento se esvaí」	改 levantadas / esvai	open
+contextualism-epistemology#pt.p120	typo	「o objeção」性数不合	「continua o objeção」	改 a objeção	open
+contextualism-epistemology#pt.p127	typo	Em reposta 拼错；quem 应为 que	「Em reposta, o contextualista poderia negar…」「ainda insistam quem o CE fornece」	改 resposta / que	open
+contextualism-epistemology#pt.p133	typo	fossemos 应为 fôssemos	「é implausível que fossemos “tapeados pelas nossas próprias palavras”」	改 fôssemos	open
+contextualism-epistemology#pt.p135	typo	「ao um grupo」应为 a um	「se você apresenta o AC ao um grupo de pessoas」	改 a um grupo	open
+contextualism-epistemology#pt.p138	typo	com dito 应为 como dito	「Mas, com dito por Bach (2005, p. 67, n. 23)」	改 como dito	open
+contextualism-epistemology#pt.p144	typo	torna-la 缺重音	「eles não resistem ativamente em torna-la explícita」	改 torná-la	open
+contextualism-epistemology#pt.p147	typo	「A nossa aparente resistência… deveriam ser medidas」数不一致	「A nossa aparente resistência a tais tentativas… deveriam ser medidas」	改 deveria ser medida	open
+contextualism-epistemology#pt.p151	typo	falante 误作 faltante	「do faltante que profere tais frases」	改 falante	open
+contextualism-epistemology#pt.p163	typo	Barbara 误拼 Barbar	「Barbar Partee (2004), em comentário a Stanley」	改 Barbara	open
+contextualism-epistemology#pt.p164	punctuation	右括号无对应左括号	「no artigo de Charles Travis de 2005).」	补「(」或删「)」	open
+contextualism-epistemology#pt.p169	typo	o quer que、como essas、rejeita 三处误	「o quer que façamos como essas questões… para rejeita o CE」	改「o que quer que façamos com essas questões… para rejeitar」	open
+contextualism-epistemology#pt.p171	typo	pelo mens 应为 pelo menos	「Dentre as críticas ao CE, pelo mens três dessas explicações emergiram」	改 pelo menos	open
+contextualism-epistemology#pt.p173	typo	nenhumas 应为 nenhuma	「muito embora nenhumas daquelas características… tenham mudado」	改 nenhuma	open
+contextualism-epistemology#pt.p175	typo	representa-lo 缺重音	「envolve representa-lo como tendo permissão à sua crença」	改 representá-lo	open
+contextualism-epistemology#pt.p180	typo	Numa 应为 Num	「Numa espírito similar, Adler (2006) sugere…」	改 Num	open
+contextualism-epistemology#pt.p185	wording	句子破碎、重复：têm (应 tem)、produzem、darem	「uma abordagem plausível… têm como consequência a incapacidade de tais exemplos, e as reações intuitivas produzidas por eles produzem, darem apoio ao CE」	改「tem como consequência que tais exemplos, e as reações que produzem, não dão apoio ao CE」	open
+contextualism-epistemology#pt.p187	typo	BROWN 误作 BROW	「(BROW 2006 e RYSIEW 2001, 2005, 2007, 2017 respondem)」	改 BROWN	open
+contextualism-epistemology#pt.p193	typo	soam estranho 性数不合	「as ACCs não apenas soam estranho」	改 estranhas	open
+contextualism-epistemology#pt.p195	typo	pretendam-se 语序误；quanto aquilo 缺 crase	「Embora pretendam-se neutros quanto aquilo que ela inclui」	改「se pretendam neutros quanto àquilo que ela inclui」	open
+contextualism-epistemology#pt.p198	typo	Dougherty 误拼 Dougherthy	「Dougherthy e Rysiew (2011)」	改 Dougherty	open
+contextualism-epistemology#pt.p199	structure	小节标题与正文黏连：p199 (5.2)、p207 (5.3)	「5.2. Conhecimento e asserção Diversos filósofos têm achado…」；「5.3. O papel social das atribuições de conhecimento Muito do debate…」	标题独立成段	open
+contextualism-epistemology#pt.p199	typo	「à essa ideia」误加 crase	「Eis uma rota, bastante breve, à essa ideia」	改 a essa ideia	open
+contextualism-epistemology#pt.p202	typo	capítulo 缺重音	「Timothy Williamson (2000, capitulo 11)」	改 capítulo	open
+contextualism-epistemology#pt.p209	typo	「essa único papel」性数不合	「podem servir para muito mais do que essa único papel」	改 esse único papel	open
+contextualism-epistemology#pt.p210	citation	页码 199-122 失序；源文作 119-122	「Greco (2008, p. 432-435, 2010, p. 199-122)」；EN p175「2010, 119-122」	改 2010, p. 119-122	open
+contextualism-epistemology#pt.p215	typo	quanto 误作 quando	「o portador de certos dados… é tão controverso quando consideramos…」；EN「just as controversial when… as when」	改 quanto	open
+contextualism-epistemology#pt.p218	typo	Schaffer 误拼 Schafer	「Jonathan Schafer (2004)」；同篇 p220 作 Schaffer	改 Schaffer	open
+contextualism-epistemology#pt.p219	typo	MacFarlane 误拼 MacFrarlane	「John MacFrarlane (2005, 2014, capítulo 8)」	改 MacFarlane	open
+contextualism-epistemology#pt.p251	punctuation	参考文献引号失衡群	p251「Contextualism Defended and “Contextualism Defended Some More.」；p265「Bamboozled by Our Own Words’」；p310「“What’s the Point? In:」；p334「Knowledge’ Ascriptions」；p343「Stanley’s ‘On the Linguistic Basis for / Contextualism.」；p360「Elusive ‘Knowledge.」；p362「Knowledge’ and Pragmatics」；p369「‘S knows that p.」；p372「‘Knows.」	逐条补齐引号	open
+contextualism-epistemology#pt.p255	citation	COMESAÑA/KLEIN 年份 2010 与 URL win2019、源文 2019 不符	「…Winter Edition… 2010. Disponível em: https://plato.stanford.edu/archives/win2019/entries/skepticism/」；源文 bib.p223 作 2019	改 2019	open
+contextualism-epistemology#pt.p297	citation	访问日期 2011 应为 2021	「Acesso em: 10 nov. 2011」	改 2021	open
+contextualism-epistemology#pt.p312	typo	Dordrecht 误拼 Dortrechtn	「Dortrechtn: Kluwer, 1999」	改 Dordrecht	open
+contextualism-epistemology#pt.p330	typo	「p. p. 11-50」重复 p.	「Oxford: Clarendon Press, 2005, p. p. 11-50」	删重复的 p.	open
+contextualism-epistemology#pt.p341	citation	页码 397-311 失序；源文作 397–11（应 397-411）	「Philosophy and Phenomenological Research, v. 67, n. 2, p. 397-311, 2003a」	改 397-411	open
+contextualism-epistemology#pt.p372	citation	年份重复：2004, p. 275-325, 2004	「Cambridge: Blackwell, 2004, p. 275-325, 2004.」	删后一个 2004	open
