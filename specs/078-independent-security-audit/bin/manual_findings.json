@@ -8,7 +8,7 @@
       "file": ".github/workflows/sonar.yml",
       "line": 44,
       "snippet": "${{ ... format('-Dsonar.pullrequest.branch={0}', env.PR_BRANCH) ... }}",
-      "rationale": "PR 分支名经 step env 中转后传入钉版 SonarSource/sonarqube-scan-action v8.5.1 的 args；v6 起该 Action 以 JavaScript + string-argv + @actions/exec 传参，GHSA-5xq9（<6.0.0）与 GHSA-f79p（<5.3.1）均已修复，且 Git ref 规则限制分支名不含空格与元字符。保留为监控项：升级时须复核修复不回退。",
+      "rationale": "PR 分支名经 step env 中转后传入钉版 SonarSource/sonarqube-scan-action v9.0.0 的 args（2026-12-24 复核）；v6 起该 Action 以 JavaScript + string-argv + @actions/exec 传参，GHSA-5xq9（<6.0.0）与 GHSA-f79p（<5.3.1）均已修复，且 Git ref 规则限制分支名不含空格与元字符。保留为监控项：升级时须复核修复不回退。",
       "disposition": "ACCEPTED_RISK",
       "layer": "M"
     },

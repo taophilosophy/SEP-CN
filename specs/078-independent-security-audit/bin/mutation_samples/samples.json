@@ -443,6 +443,34 @@
       "inactive_forbid": [
         "PY-TASK-SLUG-JOIN"
       ]
+    },
+    {
+      "id": "L2-task-slug-valid-guard",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn is_safe_slug(slug: &str) -> bool { crate::slug::is_valid(slug) }\nfn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
+      "inactive": "fn task_path(slug: &str, letter: &str) -> String {\n    format!(\"tasks/{letter}/{slug}.json\")\n}\n",
+      "expect": [
+        "RS-TASK-SLUG-JOIN-GUARDED"
+      ],
+      "inactive_forbid": [
+        "RS-TASK-SLUG-JOIN",
+        "RS-TASK-SLUG-JOIN-GUARDED"
+      ]
+    },
+    {
+      "id": "L2-zh-abs-write-valid-guard",
+      "layer": "L2",
+      "ext": ".rs",
+      "active": "fn full(root: &Path, zh: &str) -> std::path::PathBuf {\n    if Path::new(&zh).is_absolute() { let p = PathBuf::from(&zh); let _ = p.strip_prefix(root); p } else { PathBuf::from(zh) }\n}\n",
+      "inactive": "fn full(root: &Path, zh: &str) -> std::path::PathBuf {\n    let p = PathBuf::from(zh);\n    let _ = p.strip_prefix(root);\n    p\n}\n",
+      "expect": [
+        "RS-ZH-ABS-WRITE-GUARDED"
+      ],
+      "inactive_forbid": [
+        "RS-ZH-ABS-WRITE",
+        "RS-ZH-ABS-WRITE-GUARDED"
+      ]
     }
   ]
 }

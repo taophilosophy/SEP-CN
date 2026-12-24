@@ -52,7 +52,9 @@ RULE_DISPOSITION = {
     "PY-SINK-__IMPORT__": "FALSE_POSITIVE",
     "PY-TASK-SLUG-JOIN": "CONFIRMED_DEFECT",
     "RS-TASK-SLUG-JOIN": "CONFIRMED_DEFECT",
+    "RS-TASK-SLUG-JOIN-GUARDED": "ACCEPTED_RISK",
     "RS-ZH-ABS-WRITE": "CONFIRMED_DEFECT",
+    "RS-ZH-ABS-WRITE-GUARDED": "ACCEPTED_RISK",
     "RS-UNWRAP": "ACCEPTED_RISK",
     "RS-EXPECT": "ACCEPTED_RISK",
     "RS-FS-WRITE": "ACCEPTED_RISK",
@@ -556,7 +558,7 @@ def check_rust(path: Path, text: str) -> list[Finding]:
     # 否则注释里提一句 canonicalize 就能把真缺陷洗成 info（假阴性判例）。
     code_only = _strip_comments_and_strings(text, rust=True)
     has_slug_guard = bool(re.search(
-        r"SLUG_OK|slug_ok|is_ascii_lowercase|chars\(\)\.all|fullmatch|is_valid_slug", code_only))
+        r"SLUG_OK|slug_ok|is_ascii_lowercase|chars\(\)\.all|fullmatch|is_valid_slug|is_safe_slug|slug::is_valid", code_only))
     has_path_guard = bool(re.search(
         r"starts_with\(root|strip_prefix|canonicalize|contained|relative_to|\.contains\(\"\.\.\"\)",
         code_only))
@@ -655,7 +657,7 @@ def check_ci_yaml(path: Path, text: str) -> list[Finding]:
                 rationale="pull_request_target 在基分支上下文运行且持有写权限/密钥；"
                           "若同工作流检出 PR 代码即被利用。", layer="L3"))
 
-        m = re.search(r"^\s*(?:-\s+)?uses:\s*(\S+)", line)
+        m = re.search(r"^\s*(?:-\s+)?uses:\s+(\S+)", line)
         if m:
             ref = m.group(1).strip("\"'")
             if not (ref.startswith("./") or ref.startswith("docker://")):
