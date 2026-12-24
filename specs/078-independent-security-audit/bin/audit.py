@@ -38,7 +38,7 @@ SEVERITY_ORDER = {"high": 0, "medium": 1, "low": 2, "info": 3}
 SELF_FIXTURE_PATHS = {
     "specs/078-independent-security-audit/bin/mutation_samples/samples.json",
     "specs/078-independent-security-audit/results/report.md",
-    "specs/078-independent-security-audit/results/recheck-2026-12-21.md",
+    "specs/078-independent-security-audit/results/recheck-2026-12-24.md",
 }
 
 # 规则级默认处置：人工已复核各类命中（见 results/report.md §4）。

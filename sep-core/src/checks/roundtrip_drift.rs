@@ -163,7 +163,7 @@ pub fn run(
 
     let mut report = Map::new();
     report.insert("schema".into(), json!("sep-cn-roundtrip-drift/2"));
-    report.insert("generated_by".into(), json!("tools/roundtrip_drift.py"));
+    report.insert("generated_by".into(), json!("sep check roundtrip-drift"));
     report.insert("changed".into(), json!(changed));
     report.insert("en_pin_drift".into(), json!(div_failures.len()));
     report.insert("i2_failed".into(), json!(i2_failed));

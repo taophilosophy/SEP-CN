@@ -47,7 +47,9 @@ jobs:
           repository: FreeBSD-Ask/gitbook-pdf-export
           # 供应链钉版：外部仓库代码在 CI 中执行（python mdconv.py），必须钉提交；
           # 升级时先联网复核该提交内容与差异，再改此 SHA。
-          ref: eafd03835caa221f0e01f38d1b3b285bb5ecc15f
+          # 2026-12-24 复核：升级到 57b9e18d（相对 eafd0383 仅 constraints.txt 的
+          # pypdf 7.4.0→7.4.1，含 ASCII85 内存上限与 XObject/XMP 流内存保留两项安全修复）。
+          ref: 57b9e18d2ddddfee3fdf7893467640c4375e15c5
           path: pdf-generator
           persist-credentials: false
 

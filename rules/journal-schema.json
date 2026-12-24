@@ -6,7 +6,7 @@
  "revision": "2026-11-25 增 q1–q6 六节点引用（ADR-0079）；节点集仍由 pipeline.json 唯一定义，本文件只同步计数",
  "principles": {
   "J4": "日志只追加：任何事件不得修改或删除",
-  "J5": "视图禁回写：progress.py 不写任何文件",
+  "J5": "视图禁回写：sep progress 不写任何文件",
   "J7": "事件六类封闭：新增语义须改 pipeline，不得新造事件类型"
  },
  "event_types": {
