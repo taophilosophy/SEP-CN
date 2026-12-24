@@ -109,6 +109,8 @@
 
 - EN 互转漂移 issue #69（2026-12-24）：`assembly::reassemble` 修复五族回归——自动链接还原为文字 URL（含 `](` 跨度让位链接规则、链接文字内同律）、删除 `decode_md_entities` 不预解码实体、单希腊行内数学还原补边界空白（`\( \phi \)`）、`collapse_math_spans` 仅限带账（`macro_uses` 非空）、`<sup>`／`<sub>` 内全部映射键字符实体化；B3.1 全库 **1,877／1,877（0 失败）**；全量重建 B3.2 补集池并更新 `page-scan-all.json` 基线（pool **1,733**／gap 140／stale 0）；新增 `issue69_roundtrip_families` 回归用例；记录 `specs/053-en-template-audit/execution-log/2026-12-24.md`。
 
+- 门禁与冻结清单收口（2026-12-24）：`sep audit py-manifest --write` 重生成 463 行（仓库重整压平历史后 `last_ref_date` 不可复算，全列更新为 2026-12-24）；`sep check doc-size` 改按 `git ls-files` 已跟踪 Markdown 扫描（未跟踪暂存目录不再令本地门禁与 golden 变红，与 `checks.yml` 干净检出同域；新增 `tracked_scope_ignores_untracked_md` 测试）；`sep check --all` **29/29** 全绿、`sep golden check_doc_size` 转绿、`cargo test --locked` **1248 passed／1**（仅余既有 `reassemble_matches_python_fixtures` 旧夹具差异）。
+
 ## [0.1.0] - 2026-12-01
 
 ### Added

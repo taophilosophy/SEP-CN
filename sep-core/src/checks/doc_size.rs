@@ -5,6 +5,8 @@ use serde_json::json;
 use std::fs;
 use std::path::{Path, PathBuf};
 
+use std::process::Command;
+
 const LIMIT_LINES: usize = 1000;
 const LIMIT_BYTES: usize = 100 * 1024;
 const RULE_LIMIT_LINES: usize = 300;
@@ -104,7 +106,45 @@ fn walk_md(dir: &Path, out: &mut Vec<PathBuf>) {
     }
 }
 
+/// 受管范围：根级 md 与 `SCAN_DIRS` 下任意深度的 md（与 [`collect_docs`] 的文件系统
+/// 口径一致；仅用于过滤 `git ls-files` 的候选集）。
+fn in_scan_scope(rel: &str) -> bool {
+    match rel.split_once('/') {
+        Some((top, _)) => SCAN_DIRS.contains(&top),
+        None => true,
+    }
+}
+
+/// 仓库受管 Markdown 以 **已跟踪文件** 为准：本地未跟踪的草稿／他会话暂存包不属于
+/// 仓库文档，不应令门禁变红（与 `checks.yml` 的干净检出同域；未跟踪杂物由 `junk`／
+/// `clean` 门另行处置）。取不到 git（临时目录测试、非仓库根）时退回文件系统遍历。
+fn tracked_docs(root: &Path) -> Option<Vec<PathBuf>> {
+    let out = Command::new("git")
+        .arg("-C")
+        .arg(root)
+        .args(["ls-files", "-z", "--", "*.md"])
+        .output()
+        .ok()?;
+    if !out.status.success() {
+        return None;
+    }
+    let mut docs: Vec<PathBuf> = out
+        .stdout
+        .split(|b| *b == 0)
+        .filter(|p| !p.is_empty())
+        .filter_map(|p| String::from_utf8(p.to_vec()).ok())
+        .filter(|rel| in_scan_scope(rel))
+        .map(|rel| root.join(rel))
+        .filter(|p| p.is_file())
+        .collect();
+    docs.sort();
+    Some(docs)
+}
+
 fn collect_docs(root: &Path) -> Vec<PathBuf> {
+    if let Some(docs) = tracked_docs(root) {
+        return docs;
+    }
     let mut docs = Vec::new();
     if let Ok(entries) = fs::read_dir(root) {
         let mut root_md: Vec<PathBuf> = entries
@@ -276,6 +316,37 @@ mod tests {
             (RULE_LIMIT_LINES, RULE_LIMIT_BYTES)
         );
         assert_eq!(limits_for("rules/adr/0005-目录重建.md"), (LIMIT_LINES, LIMIT_BYTES));
+    }
+
+    #[test]
+    fn tracked_scope_ignores_untracked_md() {
+        // 门禁只审计已跟踪文档：他会话的未跟踪暂存包不应令 doc-size／golden 变红。
+        let root = std::env::temp_dir().join(format!("sep-doc-size-git-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("rules")).expect("建临时目录失败");
+        fs::write(root.join("rules/tracked.md"), "x\n").expect("写 tracked 失败");
+        assert!(
+            Command::new("git")
+                .arg("-C")
+                .arg(&root)
+                .args(["init", "-q"])
+                .status()
+                .expect("git init")
+                .success()
+        );
+        assert!(
+            Command::new("git")
+                .arg("-C")
+                .arg(&root)
+                .args(["add", "rules/tracked.md"])
+                .status()
+                .expect("git add")
+                .success()
+        );
+        fs::write(root.join("rules/untracked.md"), "x\n").expect("写 untracked 失败");
+        let rows = scan(&root).expect("扫描失败");
+        assert_eq!(rows, vec![("rules/tracked.md".to_string(), 1, 2)]);
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 
     #[test]
