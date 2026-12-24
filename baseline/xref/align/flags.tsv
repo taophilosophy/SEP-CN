@@ -10,3 +10,8 @@ weixin-cn__locke-political	archive 头 edition_unknown，catalog 记 Winter 2023
 zh-thepaper-2024__locke-personal-identity	archive 头 edition unknown，catalog 记 Fall 2024	正文仅记 2019-02-11 首版	版次推定	统一头标
 weixin-cn__political-obligation	正文 d.p23 混入 aesthetic-judgment §1.4 整段（约 920 字）	与同仓库 aesthetic-judgment 文本逐字一致	串稿，非本词条内容	需重抓/切除并重算哈希
 zh-sif-ufpel-17203290__mohism	首段被整段当作 front-matter 剥离；授权声明插入正文句中	通读单 d 段与 src 对照	正文缺首段、句子断裂	需修切分并重跑对齐
+pt-sif-ufpel-15547183__wang-yangming	版次冲突：译文脚注标 Spring 2020 Edition，catalog 记 Summer 2023（edition_inferred=true）	p004 脚注“Spring 2020 Edition”；catalog edition_inferred=true, low	按 Summer 2023 对齐的映射与判据全部偏晚	改标 Spring 2020 并重跑该条对齐
+pt-sif-ufpel-17203290__school-names	版次冲突：译注据 Winter 2020，catalog 记 Summer 2025	p003 译注明言 Winter 2020；Summer 2025 新增四条文献译本全缺	新增文献缺失、版次判定错误	改标 Winter 2020
+pt-sif-ufpel-17203290__school-names	抽取层字符损坏：重音字母后插入伪空格（nã o／ç ã o 等约 1,880 处，sólido→só lido 4 处）	p047/p077/p133/p175 等	字面义被改变	回 PDF 重抽并重算哈希
+pt-sif-ufpel-15717680__liberty-positive-negative	PDF 断词连字符残留约 226 处（indiví- duos／liber- dade），p073 末尾混入下一章 CAPÍTULO V	全篇；p073	词形断裂、串章	清理连字符并切除串章
+pt-sif-ufpel-15539871__aesthetic-judgment	第二、三部分导语重复，并漏译“二十世纪思想家提出的问题”整句	p006；src body.p001	内容重复＋漏译	去重并补译

@@ -1,0 +1,27 @@
+﻿p_id	type	finding	evidence	suggestion	status
+mohist-canons#pt.p001	meta	标题行“(III) Câ nones Moístas23”把分部序号“(III)”与脚注号“23”黏在标题上，标题作为正文段对齐	md 第7行	标题、分部序号、脚注号分离	open
+mohist-canons#pt.p002	typo	全篇变音符被PDF抽取拆开（221/266 段，83%）：“Câ nones”“sã o”“ç õ es”“tó picos”“sé culo”“filó sofo”“bià n 辯”“zhò ng 中”“lè i 類”“mà o 貌”	md p002 起全篇	批量修复“字母＋空格＋变音符”黏连	open
+mohist-canons#pt.p003	residue	脚注23（翻译出处）与脚注24（“Cânones”释义）合成一段，且整段英文授权声明（“The following is the translation of the entry on Mohist Canons…”）未译	md 第13行	拆分脚注并译出授权声明	open
+mohist-canons#pt.p003	meta	译文自述所据版本为“Winter 2020 Edition”，与 catalog 记“Summer 2025”（edition_inferred、confidence low）不符	catalog；md 第13行	版次更正为 Winter 2020	open
+mohist-canons#pt.p002	structure	正文句被脚注块p003切断：p002“…Os moístas posteriores també m estã o”＋p004“associados à ‘Escola dos Nomes’”	md 第10–16行；src p001–p002	脚注移出，复原句子	open
+mohist-canons#pt.p006	structure	节标题普遍黏段末：“…1. Histórico e Visão Geral”“3.1 Céu”“4. Filosofia da Linguagem”“6. ‘Igual’ e ‘Diferente’”“7. Argumentação e Lógica”“Suplemento 1”等20余处	md 第22、76、163、316、397、655行等	节标题独立成行	open
+mohist-canons#pt.p006	omission	删去原文括注“(For a rough guide to the pronunciation…see the supplementary document Pronunciation Guide.)”	src p003	补译或注明删略	open
+mohist-canons#pt.p014	wording	“a presente discussão nã o aceite seu rearranjo dos textos”动词形式错误（应为 aceita）	nota 25；md 第46行	改“não aceita”	open
+mohist-canons#pt.p014	citation	页码格式缺空格：“(2003,p. 245)”，p220“(2003,p. 64-70)”同	md 第46、664行	改“(2003, p. 245)”	open
+mohist-canons#pt.p016	structure	脚注插入句中断句：p016“…A natureza fragmentá ria e”＋p017（注27/28）＋p018“assistemática dos textos…”；同类p021/p023、p047/p049、p158/p159	md 第52–58行；src p016–p018	脚注独立，恢复句子	open
+mohist-canons#pt.p068	typo	“uma Teoria Idé ia de significado”应为“Teoria da Ideia”，且“Idé ia”音节断裂	src p065；md 第208行	改“Teoria da Ideia”	open
+mohist-canons#pt.p074	wording	“antes de abordá-los”指“questões”（阴性），应为 abordá-las	src p067	改“abordá-las”	open
+mohist-canons#pt.p107	typo	“Esse tipo de igualde contrasta” — 应为 igualdade	src p091；md 第325行	改“igualdade”	open
+mohist-canons#pt.p126	wording	“Essa taxonomia é inútil…, no entanto, as várias posições…”漏译连接词 as，逗号粘连	src p102	补“uma vez que”	open
+mohist-canons#pt.p144	term	同一 bǐ 彼 先译“‘Isso’ (bǐ 彼)”，后文又译“aquilo (bǐ)”	nota 48；md 第436行	统一为“aquilo”	open
+mohist-canons#pt.p156	wording	句首脱“Do”：“…do outro. o ponto de vista da filosofia comparada, esta afirmação…”	src p118；md 第472行	补“Do ponto de vista…”	open
+mohist-canons#pt.p173	wording	“ver o ponta de um fio de cabelo”阴性名词误作阳性；“os benefícios… nã o chegar ao seu povo”应为 chegam	src p131	改“a ponta”“não chegam”	open
+mohist-canons#pt.p198	term	五种句式名称混乱：“isto e aquilo”“isto, mas não aquilo”“não isso, mas isso”，与他处“isto e assim/isto, mas não assim”不一致；原文 this and so / this but not so / not this but so	src p151	统一为“isto e assim／isto, mas não assim／não isto, mas assim”	open
+mohist-canons#pt.p206	punctuation	引号未闭合：“‘matar pessoas’ é “nã o é assim. Matar pessoas é assassinato…”	src p160；md 第622行	补后引号	open
+mohist-canons#pt.p209	wording	“a morte de criminosos… sancionado pela comunidade”性与“morte”不一致	src p161	改“sancionada”	open
+mohist-canons#pt.p213	translation	“um nome ‘composto’ (como ‘morte moral’)”误译“moral killing”（义杀）	src p163	改“matança moral”	open
+mohist-canons#pt.p214	term	“textos como Analectos, Xunzi e Os Anais de Lü Buwei chamam de ‘nomes retificadores’ (zhè ng míng 正名)” — 应为“retificar nomes/正名”	src p164	改“retificação de nomes”	open
+mohist-canons#pt.p217	typo	“período Han porterior” — 应为 posterior	md 第655行	改“posterior”	open
+mohist-canons#pt.p217	translation	“as perguntas multifacetadas dos moístas chegaram ao fim”误译 multifaceted inquiries	src p165	改“as investigações multifacetadas”	open
+mohist-canons#pt.p217	omission	英文本 Related Entries（6段）与 Acknowledgments（1段，src p213–219）整块未收	src p213–219	补收或注明删略	open
+mohist-canons#pt.p236	structure	参考文献条目被合并成段：p236（Fraser 2012+2013）、p242（Graham 1989+2003）、p245（Hansen 1992+Harbsmeier 1980）、p249（Johnston+Lau）、p254（Makeham 1989+1994+Paul）、p257（Robins 2010+2012）等7处	md 第712–775行	一条一段	open

@@ -1,0 +1,39 @@
+p_id	type	finding	evidence	suggestion	status
+epistemology-virtue#pt.p002	typo	「doravante denominado “VE”」性数不一致：修饰语应随「a epistemologia」	「A epistemologia das virtudes contemporânea, doravante denominado “VE”」	改「denominada」	open
+epistemology-virtue#pt.p002	term	缩写前后不一：p002 定义「VE」，正文其余 51 处均作「EV」，定义项成孤例	全文统计 VE=1、EV=51；p002「doravante denominado “VE”」	统一为「EV」并同步改定义，交 073 记录	open
+epistemology-virtue#pt.p013	typo	「para o EV」冠词性别误：全文 15 处「a EV」、14 处「da EV」，仅此处用阳性「o」	「…e, para o EV, traços intelectuais」	改「para a EV」	open
+epistemology-virtue#pt.p021	wording	以「chamam estas de」充当宾语代词，不合葡语；p022 同	「…chamam estas de “faculdades-virtudes”」	改「chamam-nas de」	open
+epistemology-virtue#pt.p023	typo	「Traços-virtudes poderiam ser exigidas」性数不一致（traço 为阳性）	「Traços-virtudes poderiam ser exigidas…」	改「exigidos」	open
+epistemology-virtue#pt.p039	translation	preclude 译作「invalidar」偏离原义（应为排除/阻止）	「Mas por que o conhecimento invalida a sorte desta forma?」（原文 why does knowledge preclude luck）	改「exclui/impede a sorte」	open
+epistemology-virtue#pt.p043	person	Gettier 案例人名前后不一：首句「Maria」，下文均「Mary」；英文原文全作 Mary	「Maria entra na casa… Mas Mary identificou mal o homem na cadeira」	统一为「Mary」	open
+epistemology-virtue#pt.p044	typo	「os sujeitos … não tem」复数主谓不一致	「os sujeitos de Gettier … portanto não tem conhecimento」	改「não têm」	open
+epistemology-virtue#pt.p044	citation	页码残缺「p. 285-」	「(ZAGZEBSKI, 1996, p. 285-; GRECO, 2003…)」	补为「p. 285 ss.」	open
+epistemology-virtue#pt.p050	citation	合著引文作者分隔符错置，读作三人分号并列	「(COLAÇO, BUCKWALTER; STICH; MACHERY, 2014…)」	改「COLAÇO; BUCKWALTER; STICH; MACHERY, 2014」	open
+epistemology-virtue#pt.p057	punctuation	脚注号「7」与句点间多空格，且紧贴右括号	「(Ética a Nicômaco 1098a 15-16)7 .」	改上标「…15–16).⁷」并删空格	open
+epistemology-virtue#pt.p066	punctuation	页码「p.95」缺空格，与全篇「p. 95」不一致	「Sosa (2007, p.95)」	改「p. 95」	open
+epistemology-virtue#pt.p075	term	truth conditions 直译为「condições verdadeiras」，标准术语为「condições de verdade」	「as condições verdadeiras para atribuições de conhecimento」	改「condições de verdade」	open
+epistemology-virtue#pt.p076	typo	「uma versão de contextualismo」缺冠词	「Greco (2004, 2008) defende uma versão de contextualismo」	改「uma versão do contextualismo」	open
+epistemology-virtue#pt.p080	wording	「são nunca ou raramente encarnadas」语序不合葡语	「se as disposições … são nunca ou raramente encarnadas」	改「nunca são, ou raramente são, encarnadas」	open
+epistemology-virtue#pt.p081	translation	「enquanto de bom humor」残句：缺「estiver」与「makes the cut」；原文 open-mindedness towards friends while in a good mood makes the cut	「…a de ser mente aberta em relação aos amigos, enquanto de bom humor?」	补全「…com os amigos quando se está de bom humor」	open
+epistemology-virtue#pt.p083	translation	mood elevators 误作「alterações de humor」（后者意为 mood swings）	「Estes fatores incluem alterações de humor, depressores de humor…」	改「elevadores de humor」	open
+epistemology-virtue#pt.p087	translation	onto the environment 误作「no ambiente」，方向相反	「…parte da agência cognitiva … exigida do indivíduo no ambiente material, social ou político」	改「para o ambiente」	open
+epistemology-virtue#pt.p089	punctuation	插入语破折号未闭合：只有前破折号，后接「não faz」直接成句	「o conceito comum de conhecimento - que é o conceito … interessados, não faz…」	在「interessados」后补破折号	open
+epistemology-virtue#pt.p092	typo	节标题「comunidades epistêmica」性数不一致	「10.1. As virtudes intelectuais nas comunidades epistêmica」	改「epistêmicas」	open
+epistemology-virtue#pt.p097	typo	「Outra área … são」主谓不一致	「Outra “área de crescimento” para EV são os perfis de virtudes…」	改「é」	open
+epistemology-virtue#pt.p099	person	人名 Sor Juana Inés de la Cruz 缺重音	「…como Sor Juana Ines de la Cruz…」	改「Inés」	open
+epistemology-virtue#pt.p105	term	同一 facet 前后译名不一：p105「o eu curioso」，p106「O eu inquisitivo」；原文 inquisitive self	「…o eu sensível, o eu discreto e o eu curioso…」／p106「O eu inquisitivo…」	统一为「o eu inquisitivo」	open
+epistemology-virtue#pt.p105	typo	「análise psicolexical」误拼，应为 psicoléxica	「…empregam uma análise psicolexical…」	改「psicoléxica」	open
+epistemology-virtue#pt.p107	wording	「em sua capacidade de (potencial) conhecedor」介词误（原文 in their capacity as a (potential) knower）	「A injustiça epistêmica prejudica alguém em sua capacidade de (potencial) conhecedor…」	改「como (potencial) conhecedor」	open
+epistemology-virtue#pt.p111	translation	原文 Following Sherman, Alfano (2015) 被误作合著「Sherman e Alfano (2015)」	「Sherman e Alfano (2015), mas veja também…」	改「Seguindo Sherman, Alfano (2015)」	open
+epistemology-virtue#pt.p111	translation	going out of your way 误作「se mexer」	「…e se mexer para fazer o mesmo quando você testemunhar uma injustiça」	改「e fazer o mesmo esforço」	open
+epistemology-virtue#pt.p112	typo	「Meyer, de Alfano, e de Bruin」多一「de」	「…trabalho empírico de Meyer, de Alfano, e de Bruin (2021)…」	改「Meyer, Alfano e de Bruin」	open
+epistemology-virtue#pt.p114	typo	「o compreensão mais valioso」冠词与形容词性数皆误	「…e se algo torna o compreensão mais valioso do que o conhecimento?」	改「a compreensão mais valiosa」	open
+epistemology-virtue#pt.p115	translation	either…or 误作 both：「tanto … quanto」	「…concentrar nas propriedades tanto do conteúdo quanto do conhecedor」（原文 either of the content or of the cognizer）	改「quer do conteúdo quer do conhecedor」	open
+epistemology-virtue#pt.p119	translation	ripe for the picking 误作「caindo de maduras」（过熟掉落），喻义丢失	「Estas virtudes estão “caindo de maduras” [ripe for the picking]」	改「maduras para a colheita」	open
+epistemology-virtue#pt.p210	citation	两处引文格式残缺：卷期「6((2)」、衍字「o」且缺「p.」	「2004, 6((2), p. 397-410」；「2014, 11(4), o, 369-389」	改「69(2)」「11(4), p. 369-389」	open
+epistemology-virtue#pt.p218	person	编者姓名倒置：以名「BOUDEWIJN」充姓；应为 DE BRUIN, B.	「MEYER, M.; ALFANO, M.; BOUDEWIJN, B.」	改「DE BRUIN, B.」	open
+epistemology-virtue#pt.p254	typo	出版社「Bobbs-Merill」误拼	「Indianapolis: Bobbs-Merill, 1975」	改「Bobbs-Merrill」	open
+epistemology-virtue#pt.p286	person	编者姓名倒置：COLIN、JEROEN 为名被当姓	「ALFANO, M.; COLIN, K.; JEROEN D. R.」	改「KLEIN, C.; DE RIDDER, J.」	open
+epistemology-virtue#pt.p325	typo	「A Lesson form Descartes」误拼	「SOSA, E. How to Resolve the Pyrrhonian Problematic: A Lesson form Descartes」	改「from」	open
+epistemology-virtue#pt.p249	citation	URL 断行残留空格且路径大小写误	「https://plato.stanford.edu/ archives/win2014/entries/Wisdom/」	改「https://plato.stanford.edu/archives/win2014/entries/wisdom/」	open
+epistemology-virtue#pt.p002	structure	PDF 分页造成跨段断句：p002 末尾「… e」接 p005「expandir…」，同类见 p010/011、030/031、044/045、048/049、057/059、071/072、080/081、087/088、097/098、101/102、109/110	「…grapple with novel challenges, and」／「expandir os horizontes da epistemologia」	交 073/extraction 合并跨页断句	open

@@ -1,0 +1,37 @@
+p_id	type	finding	evidence	suggestion	status
+moral-responsibility#pt.p005	meta	译文说明指错词条且整段未译：写作 “the entry on Scientific Method”，应为 Moral Responsibility；说明仍为英文	“The following is the translation of the entry on Scientific Method…”	改为 “the entry on Moral Responsibility”，并按体例译为葡文或删除说明	open
+moral-responsibility#pt.p007	citation	Zimmerman 引注标点误：年份后用句点再接页码	“M. Zimmerman (1988. 61-62)”	改为 “(1988, p. 61-62)”	open
+moral-responsibility#pt.p023	typo	Schlick 两处误拼为 Schilick（p023、p025）	“Schilick expressou o insight compatibilista”｜“especificado por Schilick”	统一改作 “Schlick”	open
+moral-responsibility#pt.p026	typo	maneira 误拼为 meneira	“agir da meneira que escolhem”	改为 “maneira”	open
+moral-responsibility#pt.p031	typo	intervindo 误作 intervido	“ele poderia e teria intervido”	改为 “teria intervindo”	open
+moral-responsibility#pt.p046	translation	反事实条件译反：原文 “if he had been provided with a motive to do so（从而避免该行为）”，译文作 “motivo para executá-lo”，变成“有动机去实施”	“ela teria evitado um comportamento se ela tivesse tido um motivo para executá-lo”｜src body.p049 “he would have omitted the behavior if he had been provided with a motive to do so”	改为 “motivo para evitá-lo / para assim agir”	open
+moral-responsibility#pt.p050	typo	McGeer 误拼为 MacGeer	“Jefferson (2019) e MacGeer (2015)”	改为 “McGeer”（参书目 MCGEER, 2015）	open
+moral-responsibility#pt.p054	typo	Moritz 误拼为 Mortiz，且 Schlick 后括注为空括号	“Mortiz Schlick ()”	改为 “Moritz Schlick (1966)”	open
+moral-responsibility#pt.p059	citation	Watson 1987[2004] 引注破碎为 “Watson, de 1987. (2004)”	“deve-se a Watson, de 1987. (2004).”	改为 “deve-se a Watson (1987 [2004])”	open
+moral-responsibility#pt.p064	translation	“was quite simply ignorant of causing it” 译成 “simplesmente ignora tê-la causado”；ignora 为现在时“无视”，非“不知道”	“que qualquer ser humano que causasse uma injúria ou simplesmente ignora tê-la causado…”｜src body.p064 “anyone who caused an injury either was quite simply ignorant of causing it…”	改为 “desconhecia tê-la causado”	open
+moral-responsibility#pt.p080	term	regulatory control 译名同段混用：先 “controle regulador”，后 “controle regulativo”	“o controle de direcionamento” e não o controle regulativo”	统一为 “controle regulador”	open
+moral-responsibility#pt.p081	translation	“placing historical conditions on responsibility” 误译为 “realoca…sob”（重新定位），原意为“对责任施加历史条件”	“essa exigência realoca as condições históricas sob a responsabilidade”｜src body.p074 “this requires placing historical conditions on responsibility”	改为 “essa exigência impõe condições históricas à responsabilidade”	open
+moral-responsibility#pt.p087	residue	英文连词残留：Fischer and Ravizza	“Fischer and Ravizza decidem pela sensibilidade moderada a razões”	改为 “Fischer e Ravizza”	open
+moral-responsibility#pt.p093	typo	raiz 误写为 raíz	“tem raíz no debate entre Susan Wolf e Gary Watson”	改为 “raiz”	open
+moral-responsibility#pt.p112	typo	缺介词：acerca responsabilização → acerca da responsabilização	“céticos acerca responsabilização moral”	改为 “acerca da responsabilização moral”	open
+moral-responsibility#pt.p123	translation	McKenna 对话阶段术语误译：moral address→“consideração moral”、moral account→“teoria moral”（account 在此为应答/交代）	“a ‘consideração moral’ da culpa…；a ‘teoria moral’, na qual o primeiro colaborador responde…”｜src body.p102 “the ‘moral address’…the ‘moral account’…”	改为 “interpelação/alocução moral” 与 “resposta/prestação de contas moral”；同段 Mckenna 统一作 McKenna	open
+moral-responsibility#pt.p137	punctuation	括号不配对：Khoury, 2018) 缺左括号	“confira Khoury, 2018) e Enoch e Marmor (2007)”	改为 “confira Khoury (2018) e Enoch e Marmor (2007)”	open
+moral-responsibility#pt.p138	wording	句子断裂：“mas as críticas de seus esforços…, veja os estudos” 缺主句结构	“mas as críticas de seus esforços para rejeitar a sorte moral, veja os estudos de Hanna (2014) e Hartman (2017)”	改写为 “mas, para críticas a seus esforços para rejeitar a sorte moral, veja Hanna (2014) e Hartman (2017)”	open
+moral-responsibility#pt.p138	typo	contra-intuitiva 不符合葡语正字法（应为 contraintuitiva），两处	“conclusões contra-intuitivas…；consequência contra-intuitiva”	改为 “contraintuitivas / contraintuitiva”	open
+moral-responsibility#pt.p146	citation	以拉丁书名 Ethica Nichomachea 代替原文 Nicomachean Ethics，且 Nichomachea 拼错	“([Arist.] Ethica Nichomachea)”｜src bib.p149 “Aristotle, Nicomachean Ethics”	改为 “Aristóteles, Ética a Nicômaco”	open
+moral-responsibility#pt.p150	typo	主谓不一致：As escolhas … é interessante	“As escolhas formadoras potenciais do caráter … é particularmente interessante”	改为 “são particularmente interessantes”	open
+moral-responsibility#pt.p151	typo	Balaguer 误拼为 BALANGUER（书目 p195 作 BALAGUER）	“(BALANGUER, 2010; EKSTROM, 2000; FRANKLIN, 2018)”	改为 “BALAGUER”	open
+moral-responsibility#pt.p157	typo	têm 误作 tem	“os desejos de ordem superior dos viciados tem autoridade”	改为 “têm autoridade”	open
+moral-responsibility#pt.p163	typo	Alfred Mele 误拼为 Alfred Melle	“criado por Alfred Melle (1995, 2006b)”	改为 “Alfred Mele”	open
+moral-responsibility#pt.p167	translation	radio-like technology 译作 “tecnologia à rádio”，语义走偏	“o manipulam diretamente por meio do uso de tecnologia à rádio”｜src body.p131 “radio-like technology”	改为 “tecnologia semelhante à radiofonia / de tipo rádio”	open
+moral-responsibility#pt.p169	typo	característico 误作 característica（与 determinismo 搭配）	“o determinismo causal é característica desse caso”	改为 “é característico desse caso”	open
+moral-responsibility#pt.p170	punctuation	多右括号：vide SHABO, 2010)	“vide SHABO, 2010).”	改为 “(vide SHABO, 2010)”	open
+moral-responsibility#pt.p177	typo	requereria 误作 requeriria	“o que requeriria que a cirurgiã soubesse”	改为 “requereria”	open
+moral-responsibility#pt.p183	typo	fazer surgir 应为 fazem surgir	“Essas reflexões fazer surgir duas formas de ceticismo”	改为 “fazem surgir”	open
+moral-responsibility#pt.p184	typo	deixar de serem responsáveis 应为 deixar de ser	“podem deixar de serem responsáveis por seu comportamento”	改为 “podem deixar de ser responsáveis”	open
+moral-responsibility#pt.p186	typo	2017B 应为 2017b	“(NELKIN; RICKLESS, 2017B)”	改为 “2017b”	open
+moral-responsibility#pt.p191	citation	Adams 条缺年份 1985，且下段起首 DOI 与年份粘连为 21847131985	“p. 3-31. DOI: 10.2307/21847131985”	补 “1985”，拆作 “DOI: 10.2307/2184713, 1985”	open
+moral-responsibility#pt.p192	typo	ARISTOTELE 应为 ARISTÓTELES	“ARISTOTELE. Nicomachean Ethics.”	改为 “ARISTÓTELES”	open
+moral-responsibility#pt.p278	citation	页码 1357-138 缺末位，原文为 1357–1381	“p. 1357-138, 2018”｜src bib.p225 “1357–1381”	改为 “1357-1381”	open
+moral-responsibility#pt.p377	citation	页码与年份粘连为 5711983	“5711983. DOI: 10.2307/2184880”｜src bib.p313 “543–571, 1983”	改为 “p. 543-571, 1983”	open
+moral-responsibility#pt.p404	typo	Responsibility 误作 Responsibilit	“Against Moral Responsibilit.”	改为 “Against Moral Responsibility”	open

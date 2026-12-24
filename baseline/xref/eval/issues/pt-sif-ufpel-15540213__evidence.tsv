@@ -1,0 +1,35 @@
+p_id	type	finding	evidence	suggestion	status
+evidence#pt.p009	typo	参考文献条目标题拼写错误：Evidende	通读单 p009「KELLY, T. Evidende. In: ZALTA…」；正文条目标题为 Evidence	改 Evidence	open
+evidence#pt.p012	typo	etiqueta-la 应为 etiquetá-la（代词式动词连字符后保留重音）	「…colocar num saco plástico e etiqueta-la como “Amostra A”」	改 etiquetá-la	open
+evidence#pt.p031	term	bearing 译名不统一：p031「relação」、p083「consequências」、p155「portador」、p161「relação」，仅 p167 作「apoio」；bearing 指证据的证明力/相关性	p031「o que é relevante nesse caso é a sua relação com a evidência total」；EN: the bearing of one's total evidence	统一为「peso/incidência (probatória)」，全篇回改	open
+evidence#pt.p033	typo	「uma anulador enfraquecedor」阴阳性误配	「…uma anulador enfraquecedor é a evidência que mina a conexão evidencial…」	改 um anulador	open
+evidence#pt.p041	wording	主语「uma especificação completa」与谓语「farão」数不一致	「uma especificação completa da evidência…farão referência ao conjunto de hipóteses」；EN: will make reference	改 fará referência	open
+evidence#pt.p044	translation	testament 误作 testamento（遗嘱/圣约），此处意为「证明/明证」	「…é talvez um testamento da resiliência da ideia…」；EN: is perhaps a testament to the resilience	改「prova/testemunho」	open
+evidence#pt.p057	typo	Hume 书名 Understandig 拼写错误	「David Hume, An Enquiry Concerning Human Understandig」	改 Understanding	open
+evidence#pt.p061	typo	关系代词误用：em quem 应为 em que	「Haverá algum mundo possível em quem tais casos sejam a norma?」	改 em que	open
+evidence#pt.p071	translation	obtains（成立/适用）误作「foi obtida」（被获得），且代词性与 condição 不合	「não há condição não-trivial…que o sujeito sempre esteja em posição de saber que ele foi obtida」；EN: know that it obtains	改「que ela se obtém/vale」	open
+evidence#pt.p082	translation	content and bearing 误作「conteúdo e o significado」（bearing 非“意义”）	「evidência sobre o conteúdo e o significado dos dados meteorológicos E」；EN: evidence about the content and bearing of the meteorological data E	改「conteúdo e a incidência/relevância」	open
+evidence#pt.p108	wording	「uma relação que é obtida ou não」为 obtains 的硬译，关系用「vale/obtém-se」	「…entendida como uma relação que é obtida ou não independentemente…」	改「que vale ou não」	open
+evidence#pt.p113	typo	sinonímia 应为 sinônima	「de maneira mais ou menos sinonímia a “E é um indicador confiável de H”」	改 sinônima	open
+evidence#pt.p117	translation	「mais confiante que o paciente de sarampo」脱漏「tem」，句子不成立	「…se de fato ficasse mais confiante que o paciente de sarampo depois de aprender…」；EN: more confident that the patient has measles	补「tem (sarampo)」	open
+evidence#pt.p125	wording	关系代词错误：「soluções às quais foram vistas」	「antecipando soluções às quais foram vistas como itens de uma agenda para pesquisas futuras」；EN: the anticipated solutions to which were viewed as items	改「soluções que eram vistas」	open
+evidence#pt.p127	typo	「história subsequente de assunto」脱冠词	「boa parte da história subsequente de assunto envolveu a redução dessas ambições」	改「do assunto」	open
+evidence#pt.p131	punctuation	概率式「se e somente Prob(H|E) < Prob(H)」脱第二个「se」	p131 全句；对照 p128「se e somente se Prob(H|E) > Prob(H)」	改「se e somente se」	open
+evidence#pt.p134	term	Federal Rule of Evidence 401 译作「Lei Federal da Evidência 401」	脚注 37「a Lei Federal da Evidência 401, que define “evidência relevante”…」	改「Regra Federal de Evidência 401」	open
+evidence#pt.p150	punctuation	脚注号 40 与页码「13)」黏连且缺句点	「…ponto da investigação científica (1966, p. 13)40」	改「(1966, p. 13). 40」	open
+evidence#pt.p151	typo	「positivas lógicos」应为 positivistas lógicos	「…à concepção de ciência dos positivas lógicos」	改 positivistas lógicos	open
+evidence#pt.p154	wording	「o porquê tal e tal é o caso」脱「de」；「o ocorrência」阴阳性误配	「…que explicasse o porquê tal e tal é o caso…mesmo que o ocorrência desse tal e tal…」	改「o porquê de tal e tal ser o caso」「a ocorrência」	open
+evidence#pt.p155	translation	bearing 误作 portador（持有者/携带者），语义错；且「corte última」阴阳性不合	「o portador de determinada evidência de acordo com dada hipótese」；EN: the bearing of a given piece of evidence on a given hypothesis；「um tipo de corte última de apelo」	改「o peso de determinada evidência em relação a dada hipótese」「uma espécie de última instância de apelo」	open
+evidence#pt.p158	typo	ideai 应为 ideia	「a ideai de que a evidência é anterior à teoria pode ser facilmente impulsionada」	改 ideia	open
+evidence#pt.p159	punctuation	「ii)o」缺空格	「ii)o paciente tem sarampo.」	改 ii) o	open
+evidence#pt.p160	wording	「você…tratar (i)」应为陈述式 trata；「quanto sua resposta」脱「à」	「você, ao contrário de mim, tratar (i) como evidência…」「…quanto sua resposta à evidência」	改「trata (i)」「quanto à sua resposta」	open
+evidence#pt.p164	typo	「um gama」阴阳性误配	「um gama relativamente ampla de distribuições de probabilidade prévia」	改 uma gama	open
+evidence#pt.p173	typo	「Fodor (1984, p. 1988)」误加 p.，应为 (1984, 1988)	脚注 47「a troca entre Fodor (1984, p. 1988) e Churchland (1988)」	改 Fodor (1984, 1988)	open
+evidence#pt.p179	structure	脚注 49 插在 p178 与 p180 之间，割裂「as sentenças protocolares que servem de / “base de confirmação”」；注 49 标记实在 p176「ato coletivo49」	p178 末「…as sentenças protocolares que servem de」；p179「Sobre esse aspecto do pensamento de Boyle…」；p180 首「“base de confirmação”…」	脚注移至 p176 后，正文两半合并	open
+evidence#pt.p182	typo	「o fato de o eventos」数不一致	「o fato de o eventos descritos nessa linguagem serem em princípio observáveis…」	改 os eventos	open
+evidence#pt.p185	typo	「de acordo coma a primeira」与「positivistas lógicas」两处拼写误	「…de acordo coma a primeira…a perspectiva…adotada pelos positivistas lógicas」	改 com a；positivistas lógicos	open
+evidence#pt.p189	typo	「Aquela pilastras」应为 pilastra；嵌套引号层级不平衡	「…“Aquela pilastras parece mal feita” – com base em eu tê-la construído…」	改 pilastra；统一引号	open
+evidence#pt.p194	wording	「É característico ao behaviorismo」介词错误	「É característico ao behaviorismo desacreditar a ideia…」；EN: It is characteristic of behaviorism	改 do behaviorismo	open
+evidence#pt.p220	typo	页码「188198」缺连字符	「Philosophy of Science, v. 55, p. 188198, 1988」	改 188-198	open
+evidence#pt.p239	citation	「v. 67, v. 151-167」第二个 v. 应为 p.	「KRONZ, F. … Philosophical Studies, v. 67, v. 151-167, 1992」	改 p. 151-167	open
+evidence#pt.p255	typo	Columbia University Pres 缺 s	「New York: Columbia University Pres, 1968, p. 69-90」	改 Press	open

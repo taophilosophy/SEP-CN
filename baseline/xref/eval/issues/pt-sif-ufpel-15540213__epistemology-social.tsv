@@ -1,0 +1,51 @@
+p_id	type	finding	evidence	suggestion	status
+epistemology-social#pt.p009	person	Michel Foucault 误作「Michael Foucault」	「Os autores relevantes incluíam Thomas Kuhn, Michael Foucault…」	改「Michel」	open
+epistemology-social#pt.p012	translation	offered promissory notes 误作「apostou … nessa concepção」	「Alvin Goldman apostou (1978…) nessa concepção」	改「ofereceu notas promissórias / lançou as bases」	open
+epistemology-social#pt.p037	typo	「a favor confiabilidade geral」缺「da」	「…permitir a indução a favor confiabilidade geral do testemunho」	改「a favor da confiabilidade」	open
+epistemology-social#pt.p049	term	assurance 译名不一：p046「teoria da garantia [assurance]」，p049「teoria da confiança」	「Na teoria da confiança, suas respectivas crenças…」	统一「teoria da garantia」	open
+epistemology-social#pt.p049	typo	「Kate possuí」重音误	「Kate possuí uma razão epistêmica distintiva…」	改「possui」	open
+epistemology-social#pt.p068	wording	Suponha que 后误用直陈式：formam/compartilham/acredita 应作虚拟式	「Suponha que dois indivíduos formam crenças conflitantes…」	改 formem/compartilhem/acredite	open
+epistemology-social#pt.p069	typo	「As repostas」误拼	「As repostas para esse problema…」	改「respostas」	open
+epistemology-social#pt.p078	typo	「responde a acusação」缺 crase	「Elga (2007) responde a acusação…」	改「à acusação」	open
+epistemology-social#pt.p078	translation	factual matters 误作「factivos」	「assuntos normativos e factivos conectados」	改「factuais」	open
+epistemology-social#pt.p091	translation	statuses 误作「estados」	「crenças coletivas obtêm estados como conhecimento e justificação?」	改「status como…」	open
+epistemology-social#pt.p108	structure	正文引「tabela abaixo」，但归档缺英表（Judge 1/2/3/Group 投票矩阵），p109 直接「Como é visível」	「Suponha, como é mostrado na tabela abaixo…」／英文 body.p096 Obligation?Action?Liable? Judge 1 True True True…	据英文 p096 补入表格，交 073 处理	open
+epistemology-social#pt.p112	typo	「essas relações … se desenrola」主谓不一致	「…essas relações de crenças entre membros e o grupo se desenrola」	改「se desenrolam」	open
+epistemology-social#pt.p112	punctuation	脚注号与词粘连、句点前多空格（empreendimento55 .；同类 p124 (Goldman 1979)56 .、p141 proposta57 .）	「…do empreendimento55 .」	改上标并删空格	open
+epistemology-social#pt.p124	typo	「(à uma instância particular)」衍 crase	「idêntica (à uma instância particular)」	改「a uma」	open
+epistemology-social#pt.p124	wording	「fundadas, às crenças」介词误（原文 grounded in）	「…sobrevenham, ou sejam “fundadas”, às crenças de seus membros」	改「fundadas nas crenças」	open
+epistemology-social#pt.p128	typo	「um número suficiente … devem estar」主谓不一致	「um número suficiente de crenças de input … devem estar justificadas」	改「deve」	open
+epistemology-social#pt.p134	translation	floats freely from 误作「flutua livremente sobre」	「…um estado que “flutua livremente” sobre o estado epistêmico das crenças de seus membros」	改「descolado do estado epistêmico」	open
+epistemology-social#pt.p143	punctuation	编号格式错「1 .Um」「2 .O」	「1 .Um grupo, G…」「2 .O compartilhamento total…」	改「1. Um」「2. O」	open
+epistemology-social#pt.p143	wording	「crenças justificadas que P」缺「de」	「as bases de suas crenças justificadas que P」	改「crenças justificadas de que P」	open
+epistemology-social#pt.p145	typo	「individuas」应为 individuais	「…exigências epistêmicas normativas individuas e do grupo」	改「individuais」	open
+epistemology-social#pt.p155	citation	「FORMAM 1971」拼写误（Forman）	「…ver FORMAM 1971 e SHAPIN 1975」	改「FORMAN」	open
+epistemology-social#pt.p157	typo	「Existe, porém, vários problemas」主谓不一致	「Existe, porém, vários problemas com essa tese metafísica」	改「Existem」	open
+epistemology-social#pt.p158	wording	「Em contraste aos estudos」介词误	「Em contraste aos estudos sociais da ciência…」	改「Em contraste com」	open
+epistemology-social#pt.p159	typo	「mais chances … que」缺「do」	「o método I tem mais chances de sucesso que o método II」	改「do que」	open
+epistemology-social#pt.p161	translation	both better and closer 误作「é tanto melhor como também」	「Um outro sistema de recompensas é tanto melhor como também está mais perto da prática científica vigente」	改「é melhor e também está mais próximo」	open
+epistemology-social#pt.p167	wording	「suporte para o insight … é epistemicamente benéfica」缺「de que」	「…suporte para o insight de Kitcher sobre a divisão cognitiva de trabalho nas ciências é epistemicamente benéfica」	改「…de que a divisão … na ciência é epistemicamente benéfica」	open
+epistemology-social#pt.p170	typo	「risco que」缺「de」	「aumenta o risco que um consenso irá se formar」	改「risco de que」	open
+epistemology-social#pt.p176	en-defect	「Outros modos … é」主谓不一致（英文源文同样作 Other ways…is，照译致误）	「Outros modos de se expressar uma ideia central semelhante é falar…」	改「Outro modo … é」并交 073 记源文	open
+epistemology-social#pt.p178	typo	「garantia a priori que」缺「de」	「não há nenhuma garantia a priori que cada votante…」	改「garantia … de que」	open
+epistemology-social#pt.p183	typo	「Existe, porém, duas concepções」主谓不一致	「Existe, porém, duas concepções, ou argumentos…」	改「Existem」	open
+epistemology-social#pt.p184	wording	social scientific studies 误作「estudos sociais científicos」	「estudos sociais científicos revelam falhas…」	改「estudos científico-sociais」	open
+epistemology-social#pt.p186	typo	「o tipo … não são」主谓不一致	「o tipo de justificação … não parece ser puramente epistêmico e, portanto, não são propriamente…」	改「não é」	open
+epistemology-social#pt.p192	punctuation	主谓间误加逗号	「a Suprema Corte dos Estados Unidos, escreveu:」	删逗号	open
+epistemology-social#pt.p199	typo	「consumo de bem superiores」应为 bens	「levando a produção e consumo de bem superiores」	改「bens」	open
+epistemology-social#pt.p202	typo	「Broacasting」误拼	「Red Lion Broacasting Co. vs. FCC」	改「Broadcasting」	open
+epistemology-social#pt.p204	typo	「garantias que os escritores」缺「de」	「não existem garantias que os escritores … são especialistas」	改「garantias de que」	open
+epistemology-social#pt.p205	typo	「pelo fato que」缺「de」	「…aliviadas pelo fato que a Wikipédia tem várias ferramentas embutidas」	改「pelo fato de que」	open
+epistemology-social#pt.p209	typo	「incluí」应为 inclui	「O sistema judicial americano incluí um vasto…」	改「inclui」	open
+epistemology-social#pt.p210	wording	「a apresentar num julgamento」不定式误用	「…a de que a apresentar num julgamento pode levar o júri…」	改「apresentá-la num julgamento」	open
+epistemology-social#pt.p213	typo	「a reposta」误拼	「Para Buchanan, a reposta tem a ver…」	改「resposta」	open
+epistemology-social#pt.p213	punctuation	「quebra- cabeça」连字符后多空格	「…nos deixam com um quebra- cabeça」	改「quebra-cabeça」	open
+epistemology-social#pt.p216	translation	unaccountable power 误作「poder inexplicável」	「grupos sociais que exercem um poder inexplicável sobre outros grupos」	改「poder não sujeito a prestação de contas」	open
+epistemology-social#pt.p219	typo	书名「Mockinbird」误拼	「To Kill a Mockinbird [O Sol é Para todos]」	改「Mockingbird」	open
+epistemology-social#pt.p219	typo	「comportamento dos quais」单复数误	「…compreender o comportamento dos quais elas eram vítimas」	改「do qual」	open
+epistemology-social#pt.p220	wording	「injustiça feita … sobre sua capacidade」介词误（原文 in her capacity）	「a injustiça feita a alguém sobre sua capacidade como conhecedor」	改「em sua capacidade」	open
+epistemology-social#pt.p221	typo	「quanto tais vieses」应为 quando	「…aprenderá a desconfiar … quanto tais vieses estiverem em vigor」	改「quando」	open
+epistemology-social#pt.p239	typo	「Princeto:」误拼/截断	「…Democratic Authority: A Philosophical Framework. Princeto:」	改「Princeton:」	open
+epistemology-social#pt.p296	typo	「Areopagtica」误拼	「MILTON, J. Areopagtica, A Speech…」	改「Areopagitica」	open
+epistemology-social#pt.p301	citation	判例引证格式误：「V.」大写且逗号插入卷号	「RED LION BROADCASTING Co. V. FCC, 395, U.S. 387, 1969」	改「v. FCC, 395 U.S. 387」	open
+epistemology-social#pt.p004	structure	PDF 分页断句：p004 末尾「tais」接 p007「como tribunais…」；同类 p032/035、057/058、099/100、143/145、178/180	「…agentes doxásticos coletivos, tais」／「como tribunais e painéis científicos」	交 073/extraction 合并跨页断句	open

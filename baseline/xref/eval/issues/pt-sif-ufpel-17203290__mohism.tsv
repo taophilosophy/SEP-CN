@@ -1,0 +1,31 @@
+﻿p_id	type	finding	evidence	suggestion	status
+mohism#pt.p001	meta	标题行“(I) Moísmo1”把分部序号“(I)”与脚注号“1”黏连，且标题作为正文段参与对齐	md 第7行	标题、分部序号、脚注号分离	open
+mohism#pt.p002	typo	全篇变音符被PDF抽取拆开（282/362 段，78%）：“sã o”“ç õ es”“filosó fico”“sé culo”“tó picos”“nã o”“també m”“começ am”“bià n 辯	 md p002 起全篇	批量修复“字母＋空格＋变音符”黏连	open
+mohism#pt.p003	structure	脚注1被切成3段（p003–p005），随后p006整段英文授权声明插入，把正文p002“…papel fundamental na”与p007“articulação e formação…”拆成两段	md 第13–22行；src p001	脚注合并移出正文流，恢复p002+p007整句	open
+mohism#pt.p006	residue	英文授权声明整段未译，以英文留在正文（“The following is the translation of the entry on Mohism…”）	md 第22行	移入前置元信息或译出	open
+mohism#pt.p009	structure	节标题普遍黏在段末：“…1. Mozi e os moístas”“…2. As dez doutrinas moístas”“3. A busca…”“4. Epistemologia”等20余处	md 第31、70、97、202行等	节标题独立成行	open
+mohism#pt.p010	typo	“foi traduzido ao português, e costa tanto no volume 2” — “costa”应为“consta”	md 第34行	改“consta”	open
+mohism#pt.p012	punctuation	“o assim chamado pensamento ‘confuciano’ 4 ,”脚注号与逗号间夹空格	md 第40行；src p023	改“‘confuciano’⁴,”	open
+mohism#pt.p014	term	“o ‘benefício (li) de todo o mundo’”缺变音符，与p029“lì”及脚注6“’benefício‘ como lì”不一致	md 第46行；nota 6	统一作 lì	open
+mohism#pt.p019	translation	“Muitos dos moístas de maior idade”误译 later ages（后世墨者），非“年长者”	src p029	改“后世墨者”	open
+mohism#pt.p026	punctuation	引号不闭合：“exponha-se a “promoção dos valorosos e a “identificação com os superiores””	md 第82行；src p034	补“valorosos”后引号	open
+mohism#pt.p032	term	核心术语误译：li 作“propriedade ritual”、p033“código de propriedade tradicional”，原文 ritual propriety（礼仪之宜）	src p023、p043	改“decência/adequação ritual (li)”	open
+mohism#pt.p052	translation	“a afirmação moral em nós dos interesses dos demais”误译 the moral claim on us of others’ interests	src p057	改“他人利益对我们提出的道德要求”	open
+mohism#pt.p061	punctuation	“Portanto, tendo nosso mestre Mozi a intenção do Céu não é ele diferente…”缺逗号，绝对结构无法解析	src p065	“Céu, não é ele diferente…”	open
+mohism#pt.p084	wording	“A ‘raiz’ seria as evidências… A ‘fonte’ seria as bases…”主谓数不一致	src p082	改“seriam / consistiria em”	open
+mohism#pt.p094	omission	漏译2句：even when the statement that there are purportedly satisfies the three standards；the Mohists implicitly recognize that a claim…may yet be mistaken in the sense of falling short of the “facts” or “reality” (qing)；Arguably…utility vs semantic truth	src p088	补译（含 qing 情）	open
+mohism#pt.p096	wording	“os moístas em si pareciam observar a todos eles como maneiras distintas…” — regard 误作 observar	src p090	改“encará-los todos como”	open
+mohism#pt.p125	wording	“Para a terceira resposta temos que os moístas defendiam que…”直译 Third, the Mohists hold that，句子不通	src p110	改“Como terceira resposta, os moístas sustentam que…”	open
+mohism#pt.p136	typo	“um povoamento amploe ordem social”缺空格/连词	md 第412行；src p118	改“amplo e ordem social”	open
+mohism#pt.p169	typo	“lançar todas os problemas”性与“problemas”不一致	md 第511行	改“todos os problemas”	open
+mohism#pt.p172	structure	脚注文本插在正文句中：p172“...comunidade;”＋p173（注19续文“ambiguidade na palavra jian…”）＋p174“o auxílio de amigos…”；同类p002/p007、p113/p115、p141/p143	md 第520–526行	脚注独立，恢复句子连续	open
+mohism#pt.p176	wording	“persuadir todos na sociedade a o adotarem”代词错误；同段“concernindo a reforma”用非词“concernindo”（p052、p212同）	src p151	改“a adotá-la”“quanto à reforma”	open
+mohism#pt.p190	typo	“nosso Mestre Mo ao possuir a intenção do Céu”应为“Mestre Mozi, ao possuir”	src p161	补“zi,”	open
+mohism#pt.p212	wording	“mas se importando como eles ainda mais também”语义破碎；同段“requirindo vasto dispêndio”用非词	src p178	改“mas também nos importando mais com eles”“exigindo”	open
+mohism#pt.p234	structure	参考文献标题与前段黏连：“…obsoleta. Referências Trabalhos citados no artigo:”	md 第706行	标题独立	open
+mohism#pt.p246	typo	文献题名“Chinese Language, Chinese Philisophy, and ‘Truth’”拼写错误	md 第742行；src bib p209	改 Philosophy	open
+mohism#pt.p252	person	“Soles, Davis, 1999”作者名误作 Davis	md 第760行；src bib p216	改“Soles, David”	open
+mohism#pt.p292	omission	英文本 Other Internet Resources / Related Entries（src p269–273，5段）整块未收；“Suplemento 1”又与末条文献黏连	src p269–273	补收或注明删略，标题独立	open
+mohism#pt.p296	structure	目录/侧栏行被当正文：“Suplemento: Significado e Cronologias das Tríades Autoria Composição Individual dos Livros O Papel da Transmissão Oral Organização do Mozi”	md 第892行	删除或拆为小节标题	open
+mohism#pt.p299	punctuation	句末缺句号：“…final do século V AEC Os ensaios parecem…”“…século IV AEC Por conseguinte…”（p300同）	md 第901、904行；src p192–193	补句号	open
+mohism#pt.p332	structure	表“Estratificação das Tríades Moístas”被切成p332–p340九段，单元格拼接错位（“Estratos Grupo 1”“Grupo 14i 17i 20i (23) (29)”“Mediano Grupo”“Final Grupo…”）	md 第1000–1024行	重建表格或按行列还原	open

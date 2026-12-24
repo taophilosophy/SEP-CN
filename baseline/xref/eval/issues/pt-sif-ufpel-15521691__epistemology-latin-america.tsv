@@ -1,0 +1,22 @@
+p_id	type	finding	evidence	suggestion	status
+epistemology-latin-america#pt.p002	term	entry 译作 entrada（英语借形），同系列他篇用 verbete	“esta entrada abordará cinco tópicos…；deve-se observar… que esta entrada não pretende”	建议改 “verbete”（p017 同）	open
+epistemology-latin-america#pt.p003	citation	作者缩写误作 D. I.（全篇及书目作 D. E.）；版次年 2020 与 Fall 2018 不符；URL 中断为 “epistemology- latin-america”	“MACHUCA, D. I. … Fall 2018 Edition. … 2020. … entries/ epistemology-latin-america”	改 “D. E.”、2018，并修 URL	open
+epistemology-latin-america#pt.p004	meta	译文说明指错词条与作者：写作 “Analytic Philosophy in Latin America by Diana Ines Perez”，实为 Epistemology in Latin America（Diego Machuca）；整段英文未译	“The following is the translation of the entry Analytic Philosophy in Latin America by Diana Ines Perez…”	改为 “Epistemology in Latin America（Diego Machuca）”，并译成葡文	open
+epistemology-latin-america#pt.p005	wording	性数/时态错误：“países não latino-americanas”；“embora … nasceram”（应 tenham nascido）	“países não latino-americanas…；embora todos, exceto um dos que serão mencionados, nasceram nesse continente”	改为 “países não latino-americanos” 与 “tenham nascido”	open
+epistemology-latin-america#pt.p008	typo	副动词误作过去分词：seguido 应为 seguindo	“seguido assim a tradição da chamada Filosofia continental”	改为 “seguindo assim”	open
+epistemology-latin-america#pt.p012	typo	trata-se 缺 de：trata-se um fenômeno	“trata-se um fenômeno mais geral”	改为 “trata-se de um fenômeno”	open
+epistemology-latin-america#pt.p029	typo	interpretação 三处误拼 intepretação（p029、p036、p073）	“influente intepretação de Stroud…；uma intepretação condicional…；A intepretação de Smith”	统一改作 “interpretação”	open
+epistemology-latin-america#pt.p034	typo	Internacional 误拼 Intenacional	“Revista Intenacional de Estudo do Ceticismo”	改为 “Internacional”，并核刊名译法	open
+epistemology-latin-america#pt.p042	typo	haver 误作 ha	“a possibilidade de ha razões contrárias”	改为 “haver razões”	open
+epistemology-latin-america#pt.p044	typo	termos 误作 temos	“entendida em temos internalistas ou externalistas”	改为 “em termos”	open
+epistemology-latin-america#pt.p048	translation	译者注把 safety 双条件句误释为“相信且事实为真”，丢掉 “would believe only if p were true” 的反事实结构	“o que essa condição … afirma é que S … sabe que p … se e apenas se na condição de que S … acredita que (a rosa seja vermelha) e esse é o caso”	按原文重写：S 知道 p 当且仅当 S 只有在 p 为真时才会相信 p；或删除该注	open
+epistemology-latin-america#pt.p053	typo	forem verdade 与复数主语不一致	“se (1) e (2) forem verdade”	改为 “forem verdadeiras/verdadeiros”	open
+epistemology-latin-america#pt.p058	typo	Gärdenfors 误拼为 Gändenfors（同段书目又作 GÄNDENFORS）	“Peter Gändenfors e David Makinson”	改为 “Gärdenfors”	open
+epistemology-latin-america#pt.p058	punctuation	AGM 名称引号不配对，第二个名称后多右引号	““a teoria AGM da mudança de crenças”, a explicação AGM da lógica da mudança de crenças””	补左引号或删多余的右引号	open
+epistemology-latin-america#pt.p059	punctuation	括注缺左括号	“uma edição especial por ocasião dos 25 anos da teoria AGM)”	改为 “(uma edição especial … teoria AGM)”	open
+epistemology-latin-america#pt.p064	typo	2016, b 应为 2016b	“(CRESTO, 2015a, 2016, b, no prelo)”	改为 “2016b”	open
+epistemology-latin-america#pt.p066	typo	King´s 用错重音符号，应为撇号	“King´s College London”	改为 “King's College London”	open
+epistemology-latin-america#pt.p068	translation	Wittgensteinian 未译，形成 “as de Wittgensteinian” 混杂结构	“as abordagens “clássicas” e as de Wittgensteinian”	改为 “as wittgensteinianas”	open
+epistemology-latin-america#pt.p076	wording	句子成分错置：“relacionado ao testemunho do problema da confiabilidade da evidência testemunhal” 语义纠缠	“reducionismo e anti-reducionismo relacionado ao testemunho do problema da confiabilidade da evidência testemunhal”	改写为 “关于证言证据可靠性问题” 的表述	open
+epistemology-latin-america#pt.p077	translation	inference to the best explanation 误译为 interferência（干扰），应为 inferência	“um modelo particular da interferência para a melhor explicação”｜src body.p064 “the inference to the best explanation”	改为 “inferência para a melhor explicação”	open
+epistemology-latin-america#pt.p179	citation	Páez 2016 “La reputación en el derecho” 被错误归到 NUCCETELLI/SCHUTTE/BUENO 名下（原文书目以 “–––” 承前 Páez）	“NUCCETELLI, S.; SCHUTTE, O.; BUENO, O., 2016, “La reputación en el derecho…””｜src bib.p173 承前 Páez	作者改 “PÁEZ, A., 2016”	open
