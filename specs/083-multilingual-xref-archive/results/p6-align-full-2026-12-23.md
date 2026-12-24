@@ -122,3 +122,31 @@
 - `quality.jsonl` 依据 `align.jsonl` 的 `len_ratio`／`en_span`／`en_chars`／`zh_chars`，阈值：`ratio<0.08 且 en≥200 且 zh<25` 记 `ratio-low`；`ratio>1.15 且 en≥120` 记 `ratio-high`；
 - `quality-review.jsonl` 的 `verdict` 规则见文件内 `basis` 字段（逐条留依据）；
 - `lex-tbx.jsonl` 的 key 归一化：小写、去冠词、去括注；TBX 别名解析「亦作」「又作」「或译」与「；」多值。
+
+## 8 口径更正（2026-12-25，F1 收口）
+
+**本报告 §3 的「`quality.jsonl` 共 1,066 条」是笔误**，实际是两层不同的表：
+
+| 表 | 行数 | 含义 |
+| --- | ---: | --- |
+| `align/quality.jsonl` | **377** | 质量标记本体（🟡／⚪，六类） |
+| `align/quality-review.jsonl` | **1,066** | 上述标记的逐条复核结论（`mapping-merged`／`needs-human-*` 等） |
+
+两表是「标记 → 复核」的派生关系，不是同一批数据的两份副本。§3 的 1,066 应读作 review 层行数。
+
+### 8.1 为什么不重算 `quality.jsonl`
+
+2026-12-25 为把 `quality` 统一到当前阈值口径，新增 `sep xref align --quality-only`（Rust，已过单测），但**与原 377 条无法逐条等价**——旧生成脚本（`p6-align-full` 执行期的临时脚本，未入库）对三处细节未完整文档化：
+
+1. 中文译文常**一行一段**（非空行分段）；
+2. 中文节标题点号后**可无空格**（`1.心理享乐主义`）；
+3. 通篇无编号节标题的译本（`aesthetic-judgment`、`ancient-soul` 等纯段落译文）如何处理节级判定。
+
+9 轮反推仍未收敛（新产 394 条，`paragraph-count` 39 vs 原 4；`section-unmatched` 36 vs 原 19），故按用户 2026-12-25 裁定**停止重算**：
+
+- `quality.jsonl` 保持原 **377** 条为唯一现行口径（§17「结构可对齐性」维度据此）；
+- `quality-review.jsonl` 归档为 `quality-review-legacy-2026-12-24.jsonl`（1,066 行，保留为历史复核凭证）；
+- `align --quality-only` 保留为工具能力（代码与单测在库），**本轮不用于改写数据**。
+
+> 教训：质量标记的口径规则必须与生成脚本同批入库，否则重对齐后无法复算。
+> 本次反推 9 轮的根因即「口径只在临时脚本里」。
