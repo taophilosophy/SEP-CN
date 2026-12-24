@@ -1,28 +1,28 @@
 p_id	type	finding	evidence	suggestion	status
-mohism#front.p02	meta	正文首段与作者/译者/校对元信息整段黏连（“（II）墨家22作者：…校对：赵轩墨家是兴盛于…”），被清洗判为前置元信息剥离，对应 src p001 的首段未进入对齐与通读	md 第9行；src Winter 2020/mohism#body.p001	将“(II)/22/作者/翻译/校对”拆为元信息行，正文首段独立成段并参与对齐	open
-mohism#d.p01	structure	英文授权声明整块插入正文句中：“…同时涉”／授权声明／“及几何学…”	md 第11–15行；src p002	把授权声明移出正文，恢复“同时涉及几何学…”整句	open
-mohism#d.p01	residue	保留“~Mohism~”“见章节~墨经~”等 wiki/SEP 标记，未转为中文书名或链接	md 第11、13行	改为《墨家》《墨经》，删除“~”标记	open
-mohism#d.p05	translation	汉代断代把 CE 读作 BCE：“汉代（公元前206 年-公元前219 年）”	src p022 “Han dynasty (206 BCE–219 CE)”	改“公元前206年—公元219年”（通行断代宜作公元220年）	open
-mohism#d.p07	typo	“墨家希望通藉此来统一道德判断的标准”衍字“通”	md 第23行；src p023 “by which the Mohists hoped to unify…”	删“通”，作“希望藉此”	open
-mohism#d.p11	term	“《韩非子》（第50 册）”“《庄子》（第33 册）”以“册”译 Book	src p028 “Book 50…Book 33”	统一作“第50篇”“第33篇”	open
-mohism#d.p15	translation	“《墨子》的第四部分保留了这些关于民兵的文本”	src p031 “The last quarter of the Mozi preserves the texts of these militias”	改“《墨子》末四分之一（末四篇）保存了这些民兵文本”	open
-mohism#d.p18	punctuation	“最终将危害天，神灵和整个社会”并列成分误用逗号	md 第45行	改“危害天、神灵和整个社会”	open
-mohism#d.p33	citation	引《墨子·节葬下》作“此上以为政，不以为俗”	src p046 “superiors took as government policy and subordinates took as custom”；《墨子》原文“下以为俗”	改“此上以为政，下以为俗”	open
-mohism#d.p40	wording	“有“法”总比没有做的好”	src p051 “having models is better than not”	改“有‘法’总比没有好”	open
-mohism#d.p47	wording	“墨家伦理学过度地人们要求关注他人的需要”语序错乱	src p056 “by demanding excessive attention to the needs of others”	改“过度要求人们关注他人需要”	open
-mohism#d.p48	punctuation	“根本问题--这些问题”用双半角连字符	src p057	改破折号“——”	open
-mohism#d.p65	residue	译注“（4.representation 反映/presentation 表述）”混入正文	md 第139行	移入译注或删除	open
-mohism#d.p65	translation	“能够正确判断意味着能够提出命题：知道甲是乙就是知道甲属于乙所表示的事物”把“命题知识以区分种类的能力来解释”反转为“判断即提出命题”	src p069 “Propositional knowledge…is implicitly explained in terms of the ability to distinguish kinds properly”	重译：命题知识要以正确区分种类的能力来解释	open
-mohism#d.p69	translation	“其核心是真知”“并知道其如何相连”	src p068 “a form of recognition, or ‘knowledge-of’…interrelated with and dependent on a kind of practical knowing-how”	改“核心是‘对对象的知’（knowledge-of）”；“与实践性的知其然相互关联并依赖之”	open
-mohism#d.p75	structure	节标题“三表“法”与正当性”黏在段末	md 第159行	独立为节标题	open
-mohism#d.p89	typo	“2.指出某对象、事件或做法是非合“法””	md 第187行	改“是否合‘法’”	open
-mohism#d.p100	translation	“将世界划分为数个诸侯国”	src p101 “divide the world into myriad states”	改“众多诸侯国”	open
-mohism#d.p109	translation	“然而，天子是易变的”	src p106 “The Son of Heaven is still fallible”	改“天子仍可能出错/会犯错”	open
-mohism#d.p114	translation	“墨家政治理论的第三种(第13 卷)对此进行了解释”	src p110 “the third version of the political theory (Book 13)”	改“政治理论的第三个版本（第13篇）”，“卷”改“篇”	open
-mohism#d.p128	translation	“墨家伦理学的主要原则，“法（model, standard）”，是兼爱他人”把原文同位语“or as they think of it, fa”译成原则本身，且丢失原则名“兼爱（inclusive care）”，易读成“法即主要原则”	src p120 “The leading principle — or as they think of it, fa (model, standard) — of their ethics is…‘inclusive care’ (jian ai)”	改“墨家伦理学的主导原则（他们称之为‘法’）是兼爱”	open
-mohism#d.p152	typo	同段复写“他们可能认为，一个的存在是另一个的充分条件。然而，”	md 第313行	删重复句	open
-mohism#d.p163	structure	段落在“只要求我/们1.”处断行，词被拆到下一段	md 第333–335行	合并为一段	open
-mohism#d.p206	punctuation	“尊敬和感激.”“道德主体,”用半角标点	md 第421行	改全角	open
-mohism#d.p207	translation	“我们通常便宜地将“天”译为“Heaven””	src p187 “It is often convenient to translate Tian as ‘Heaven’”	改“通常为了方便”；另“不同于与犹太教”“或“天””有衍字/回译	open
-mohism#d.p215	translation	“这些文本很快被篡改作伪”	src p194 “quickly became corrupt”	改“很快讹误散乱”	open
-mohism#d.p216	translation	“墨家阐释了中国古典哲学话语的大部分观点”	src p195 “articulated much of the framework of classical Chinese philosophical discourse”	改“理论框架/基本语汇”，非“观点”	open
+mohism#front.p02	meta	正文首段与作者/译者/校对元信息整段黏连（“（II）墨家22作者：…校对：赵轩墨家是兴盛于…”），被清洗判为前置元信息剥离，对应 src p001 的首段未进入对齐与通读	md 第9行；src Winter 2020/mohism#body.p001	将“(II)/22/作者/翻译/校对”拆为元信息行，正文首段独立成段并参与对齐；已于 2026-12-24 修复并重算哈希	closed
+mohism#d.p01	structure	英文授权声明整块插入正文句中：“…同时涉”／授权声明／“及几何学…”	md 第11–15行；src p002	把授权声明移出正文，恢复“同时涉及几何学…”整句；已于 2026-12-24 修复并重算哈希	closed
+mohism#d.p01	residue	保留“~Mohism~”“见章节~墨经~”等 wiki/SEP 标记，未转为中文书名或链接	md 第11、13行	改为《墨家》《墨经》，删除“~”标记；所在段属插块/碎片，已随修复失效	closed
+mohism#d.p03	translation	汉代断代把 CE 读作 BCE：“汉代（公元前206 年-公元前219 年）”	src p022 “Han dynasty (206 BCE–219 CE)”	改“公元前206年—公元219年”（通行断代宜作公元220年） repaired-2026-12-24	closed
+mohism#d.p05	typo	“墨家希望通藉此来统一道德判断的标准”衍字“通”	md 第23行；src p023 “by which the Mohists hoped to unify…”	删“通”，作“希望藉此”	open
+mohism#d.p09	term	“《韩非子》（第50 册）”“《庄子》（第33 册）”以“册”译 Book	src p028 “Book 50…Book 33”	统一作“第50篇”“第33篇”	open
+mohism#d.p13	translation	“《墨子》的第四部分保留了这些关于民兵的文本”	src p031 “The last quarter of the Mozi preserves the texts of these militias”	改“《墨子》末四分之一（末四篇）保存了这些民兵文本”	open
+mohism#d.p16	punctuation	“最终将危害天，神灵和整个社会”并列成分误用逗号	md 第45行	改“危害天、神灵和整个社会”	open
+mohism#d.p31	citation	引《墨子·节葬下》作“此上以为政，不以为俗”	src p046 “superiors took as government policy and subordinates took as custom”；《墨子》原文“下以为俗”	改“此上以为政，下以为俗”	open
+mohism#d.p38	wording	“有“法”总比没有做的好”	src p051 “having models is better than not”	改“有‘法’总比没有好”	open
+mohism#d.p45	wording	“墨家伦理学过度地人们要求关注他人的需要”语序错乱	src p056 “by demanding excessive attention to the needs of others”	改“过度要求人们关注他人需要”	open
+mohism#d.p46	punctuation	“根本问题--这些问题”用双半角连字符	src p057	改破折号“——”	open
+mohism#d.p63	residue	译注“（4.representation 反映/presentation 表述）”混入正文	md 第139行	移入译注或删除	open
+mohism#d.p63	translation	“能够正确判断意味着能够提出命题：知道甲是乙就是知道甲属于乙所表示的事物”把“命题知识以区分种类的能力来解释”反转为“判断即提出命题”	src p069 “Propositional knowledge…is implicitly explained in terms of the ability to distinguish kinds properly”	重译：命题知识要以正确区分种类的能力来解释	open
+mohism#d.p67	translation	“其核心是真知”“并知道其如何相连”	src p068 “a form of recognition, or ‘knowledge-of’…interrelated with and dependent on a kind of practical knowing-how”	改“核心是‘对对象的知’（knowledge-of）”；“与实践性的知其然相互关联并依赖之”	open
+mohism#d.p73	structure	节标题“三表“法”与正当性”黏在段末	md 第159行	独立为节标题	open
+mohism#d.p87	typo	“2.指出某对象、事件或做法是非合“法””	md 第187行	改“是否合‘法’”	open
+mohism#d.p98	translation	“将世界划分为数个诸侯国”	src p101 “divide the world into myriad states”	改“众多诸侯国”	open
+mohism#d.p107	translation	“然而，天子是易变的”	src p106 “The Son of Heaven is still fallible”	改“天子仍可能出错/会犯错”	open
+mohism#d.p112	translation	“墨家政治理论的第三种(第13 卷)对此进行了解释”	src p110 “the third version of the political theory (Book 13)”	改“政治理论的第三个版本（第13篇）”，“卷”改“篇”	open
+mohism#d.p126	translation	“墨家伦理学的主要原则，“法（model, standard）”，是兼爱他人”把原文同位语“or as they think of it, fa”译成原则本身，且丢失原则名“兼爱（inclusive care）”，易读成“法即主要原则”	src p120 “The leading principle — or as they think of it, fa (model, standard) — of their ethics is…‘inclusive care’ (jian ai)”	改“墨家伦理学的主导原则（他们称之为‘法’）是兼爱”	open
+mohism#d.p150	typo	同段复写“他们可能认为，一个的存在是另一个的充分条件。然而，”	md 第313行	删重复句	open
+mohism#d.p161	structure	段落在“只要求我/们1.”处断行，词被拆到下一段	md 第333–335行	合并为一段	open
+mohism#d.p204	punctuation	“尊敬和感激.”“道德主体,”用半角标点	md 第421行	改全角	open
+mohism#d.p205	translation	“我们通常便宜地将“天”译为“Heaven””	src p187 “It is often convenient to translate Tian as ‘Heaven’”	改“通常为了方便”；另“不同于与犹太教”“或“天””有衍字/回译	open
+mohism#d.p213	translation	“这些文本很快被篡改作伪”	src p194 “quickly became corrupt”	改“很快讹误散乱”	open
+mohism#d.p214	translation	“墨家阐释了中国古典哲学话语的大部分观点”	src p195 “articulated much of the framework of classical Chinese philosophical discourse”	改“理论框架/基本语汇”，非“观点”	open

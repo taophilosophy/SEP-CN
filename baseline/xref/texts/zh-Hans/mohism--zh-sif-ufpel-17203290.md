@@ -6,13 +6,11 @@
 
 (II) 墨家22作者：方克涛（Chris Fraser）翻译：傅瑜、胡一乐
 
-校对：赵轩墨家是兴盛于中国战国时代（前479-前221）的一场影响深远的哲学、社会、宗教运动。墨家发端于墨子（姓墨名翟，子是尊称，盛期约在前430 年）的教义，由墨子而得名。墨子及其后学展开了中国最早的哲学论证和论辩。虽然有时存在推理简化、预设可疑的问题，但他们论证时步步相连，和苏格拉底一样对道德的客观标准作清楚明白的反思。墨家提出了中国第一个明晰的伦理、政治理论，并基于构成百姓之利的内在利益的多寡提出了世界上最早的后果论。墨家使用朴实的知识和语言，发展出一套粗略的类比推理学说。他们还参与提出、构成许多中国古典哲学的核心概念、预设、议题。
+校对：赵轩
 
-墨学的一个后分支（见章节~墨经~）曾提出深邃的语义论、认识论、后果主义伦理学、类比推理学说、分体本体论（mereological ontology），同时涉
+墨家是兴盛于中国战国时代（前479-前221）的一场影响深远的哲学、社会、宗教运动。墨家发端于墨子（姓墨名翟，子是尊称，盛期约在前430 年）的教义，由墨子而得名。墨子及其后学展开了中国最早的哲学论证和论辩。虽然有时存在推理简化、预设可疑的问题，但他们论证时步步相连，和苏格拉底一样对道德的客观标准作清楚明白的反思。墨家提出了中国第一个明晰的伦理、政治理论，并基于构成百姓之利的内在利益的多寡提出了世界上最早的后果论。墨家使用朴实的知识和语言，发展出一套粗略的类比推理学说。他们还参与提出、构成许多中国古典哲学的核心概念、预设、议题。
 
-22 斯坦福哲学百科全书中的~Mohism~条目的翻译, 首次发表于2002 年10 月21 日；年月日做大量修订, 作者：Chris Fraser; URL = https://plato.stanford.edu/archives/win2020/entries/mohism. The following is the translation of the entry on Mohism, by Chris Fraser, in the Stanford Encyclopedia of Philosophy. The translation follows the version of the entry in the SEP’s archives at <https://plato.stanford.edu/cgi-bin/encyclopedia/archinfo.cgi?entry=mohism>. This translated version may differ from the current version of the entry, which may have been updated since the time of this translation. We’d like to thank the Editors of the Stanford Encyclopedia of Philosophy, mainly Prof. Dr. Edward Zalta, for granting permission to translate and to publish this entry.
-
-及几何学、力学、光学、经济学等诸多领域，也回应了其语义学和后果主义伦理学所引发的专业问题。墨家以一系列简短而缜密的论证发展墨学，辩护主张，反驳批评。
+墨学的一个后分支（见章节~墨经~）曾提出深邃的语义论、认识论、后果主义伦理学、类比推理学说、分体本体论（mereological ontology），同时涉及几何学、力学、光学、经济学等诸多领域，也回应了其语义学和后果主义伦理学所引发的专业问题。墨家以一系列简短而缜密的论证发展墨学，辩护主张，反驳批评。
 
 墨家的核心思想包括：1.基于兼爱众生的后果主义伦理观而倡导统一的伦理和政治秩序。2.反对、制止攻伐或伤害他人。3.崇尚实用和节俭，谴责奢侈与浪费。4. 倡导成立仁君圣主领导的、按贤能高低聘任官级的中央集权政体。5.敬天顺天，崇拜民间宗教中的鬼神。墨家伦理学和认识论致力于寻求公正可靠的客观准则来指导认识与实践，兴其利、正其义。墨家认为想做正确的事是人的天性，只待善加引导，人们便会趋向正确的伦理规范。他们坚信论说的力量可以解决伦理问题，推动实践。他们相信道德和政治问题存在标准答案，可知可证。 1. 墨子和墨家
 
