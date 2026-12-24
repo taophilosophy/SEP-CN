@@ -1,7 +1,7 @@
 item_id	p_id	mapping	zh_chars	len_ratio	en_heading	review
 weixin-cn__impartiality	impartiality#d.p195	dp-1:1	20675	24.352	(no-zh-headings)	ok
 zzzx__public-reason	public-reason#s8.5.p04	dp-1:1	15557	21.637	8.5 Gender Justice	ok
-weixin-cn__political-obligation	political-obligation#d.p107	dp-1:1	15458	21.263	(no-zh-headings)	ok
+weixin-cn__political-obligation	political-obligation#s5.p03	dp-1:1	15458	21.263	5. Conclusion: A Plurality of Principles?	ok
 weixin-cn__qualia-philontier	qualia#d.p110	dp-1:1	12382	7.643	(no-zh-headings)	ok
 weixin-cn__school-salamanca	school-salamanca#d.p117	dp-1:1	11678	45.796	(no-zh-headings)	ok
 weixin-cn__property	property#s5.p14	dp-1:1	10472	10.207	5. Property and Distributive Justice	ok

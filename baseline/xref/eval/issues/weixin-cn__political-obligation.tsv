@@ -1,31 +1,31 @@
 p_id	type	finding	evidence	suggestion	status
-political-obligation#d.p01	structure	译者姓名「郑易通」独立成段未归 front-matter，仍作正文对齐（ratio=0.003）	通读单 d.p01；正文 md 第 5 段「郑易通」	并入 front-matter 译者信息	open
-political-obligation#d.p02	structure	译者单位段未归 front-matter（ratio=0.039）	「（澳门科技大学法学院 法学理论 2022级博士研究生）」	并入 front-matter	open
-political-obligation#d.p03	structure	目录末条「文献目录」残留，正文首段、篇目导读与「1.政治义务的历史脉络」标题并成一段（ratio=1.05）	通读单 d.p03 末尾「文献目录 1.政治义务的历史脉络」	删除目录残留，拆出节标题	open
-political-obligation#d.p03	translation	「国家或者政府（state）」把 state 译作「政府」；原文为 obey the law of one’s country or state	EN: a moral duty to obey the law of one’s country or state	改「国家（country or state）」	open
-political-obligation#d.p23	residue	混入《美学判断》词条 §1.4「规范性和愉悦」整段（约 920 字，含 Scruton 引文），与 weixin-cn__aesthetic-judgment 文本相同；其后才是「1.4 功利和义务」	通读单 d.p23 中段；「1.4 规范性和愉悦」至 Scruton 1979 引文	整段删除（保留「1.4 功利和义务」及其正文）	open
-political-obligation#d.p19	typo	Second Treatise of Govement 拼写错误	「《政府论第二篇》（Second Treatise of Govement）」	改 Government	open
-political-obligation#d.p20	typo	sovereginty／soverginty 拼写错误	「制度主权（sovereginty by institution）」「获得权威（soverginty by acquisition）」	统一作 sovereignty	open
-political-obligation#d.p22	wording	「拓展了太远了」句式	「他把默示同意的观念拓展了太远了」	改「拓展得太远了」	open
-political-obligation#d.p30	typo	「义务就看起来就毫无作用」衍「就」	「那么义务就看起来就毫无作用」	删一个「就」	open
-political-obligation#d.p31	person	Rolf Sartorious 拼写有误，且 chap.5and 6 粘连	「罗尔夫·萨托里乌斯（Rolf Sartorious)(1975,chap.5and 6）」	改 Sartorius、「chap. 5 and 6」	open
-political-obligation#d.p41	wording	「即使一个人她没有…」衍「她」	「即使一个人她没有服从政府法律的政治义务」	删「她」	open
-political-obligation#d.p42	typo	「该包括积极的义务」应为「还包括」	「该包括积极的义务」	改「还包括」	open
-political-obligation#d.p46	translation	owing 译作「承诺」；应为「欠负／对…负有」	「第二种含义则是“承诺（owing)”于某人」	改「欠负于某人」并统一全段	open
-political-obligation#d.p50	typo	delibreation 拼写错误（两处）	「人的深思熟虑（delibreation）」「思考（delibreation）」	改 deliberation	open
-political-obligation#d.p51	translation	末句结构残缺、语义不明	「无论是在谁有服从特定法律的道德义务方面，还是在特定的法体系中，大量的法律所具有对他人施予权威的方面。」	按 EN 重写：法律的权威是零散的，既体现于…也体现于…	open
-political-obligation#d.p65	typo	「哲学政府主义者」缺「无」	「哲学政府主义者是否接受这个结果」	改「哲学无政府主义者」	open
-political-obligation#d.p65	translation	引文「认为…的想法是错误的」与「这种想法是错误的」重复；「组织该想法的方法」误译 find a way to stop short of it	「认为…这种想法是错误的…这种想法是错误的」；EN: find a way to stop short of it	删重复，改「止步于此的方法」	open
-political-obligation#d.p66	wording	句子缺谓语	「故而，正如下文将要展示的依然饱受争议的几种理论。」	补足「下文将展示几种依然饱受争议的理论」	open
-political-obligation#d.p73	person	「avid Estlund」缺首字母；Estlund 译名「埃斯特伦德／艾斯特伦德」不统一	「阿维德·埃斯特伦德（avid Estlund）」；d.p97「大卫·艾斯特伦德」	改 David Estlund，统一译名	open
-political-obligation#d.p73	translation	对称性论证首句误译：应说「不表示同意同样无效」，非「同意成为他人奴隶不产生义务」	「也应认为同意成为他人奴隶不会产生义务。这种不同意不具有效力」；EN: Such failures are void	改「不表示同意同样无效（不具效力）」	open
-political-obligation#d.p78	typo	「受到这些产品」应为「得到」；「企业负担」应为「事业负担」	「每个人都能够受到这些产品」「没有公平义务承担企业负担」	改「得到」「事业负担」	open
-political-obligation#d.p80	person	Klosko 译名「克罗斯科／克洛斯科」不统一	d.p80、d.p81「克罗斯科」；d.p79、d.p106「克洛斯科」	统一为「克洛斯科」	open
-political-obligation#d.p84	wording	语序混乱	「为政治义务的进行团体性辩护解释的论点」	改「为政治义务提供团体性解释的论点」	open
-political-obligation#d.p85	translation	双重否定误译，原意为「人并非无约束的个体」	「人类的本质并非不是没有约束的个体」	改「人类的本质并非无约束的个体」	open
-political-obligation#d.p94	typo	「做Ø」应为「做φ」，与同篇 φ 用法不一致	「一个人有义务做Ø」	改「做φ」	open
-political-obligation#d.p100	translation	freedom of conscience 译作「自由心证」；应为「良心自由」	「对自由心证的否认」；EN: the denial of freedom of conscience	改「对良心自由的否认」	open
-political-obligation#d.p102	typo	「例外一些人强调」应为「另外」	「例外一些人强调」	改「另外一些人强调」	open
-political-obligation#d.p103	residue	英文方括号注未译	「[see the entry on territorial rights and territorial justice]」	译为「参见“领地权与领地正义”词条」	open
-political-obligation#d.p106	person	Dudley Knowles 译作「达特利·诺里斯」，音译有误	「达特利·诺里斯（Dudley Knowles，2010）」	改「达德利·诺尔斯」	open
-political-obligation#d.p107	structure	末段与「文献目录」及全部参考文献并成一段（ratio=21.263）	通读单 d.p107 尾部「文献目录 Adams, N. P., 2017…」	拆出文献目录与书目	open
+political-obligation#sx.p01	structure	译者姓名「郑易通」独立成段未归 front-matter，仍作正文对齐（ratio=0.003）	通读单 d.p01；正文 md 第 5 段「郑易通」	并入 front-matter 译者信息	open
+political-obligation#sx.p02	structure	译者单位段未归 front-matter（ratio=0.039）	「（澳门科技大学法学院 法学理论 2022级博士研究生）」	并入 front-matter	open
+political-obligation#h07	structure	目录末条「文献目录」残留，正文首段、篇目导读与「1.政治义务的历史脉络」标题并成一段（ratio=1.05）	通读单 d.p03 末尾「文献目录 1.政治义务的历史脉络」	删除目录残留，拆出节标题	open
+political-obligation#sx.p03	translation	「国家或者政府（state）」把 state 译作「政府」；原文为 obey the law of one’s country or state	EN: a moral duty to obey the law of one’s country or state	改「国家（country or state）」	open
+political-obligation#h24	residue	混入《美学判断》词条 §1.4「规范性和愉悦」整段（约 920 字，含 Scruton 引文），与 weixin-cn__aesthetic-judgment 文本相同；其后才是「1.4 功利和义务」	通读单 d.p23 中段；「1.4 规范性和愉悦」至 Scruton 1979 引文	整段删除（保留「1.4 功利和义务」及其正文）；已于 2026-12-24 切除并重算哈希	closed
+political-obligation#s1.3.p01	typo	Second Treatise of Govement 拼写错误	「《政府论第二篇》（Second Treatise of Govement）」	改 Government	open
+political-obligation#s1.3.p02	typo	sovereginty／soverginty 拼写错误	「制度主权（sovereginty by institution）」「获得权威（soverginty by acquisition）」	统一作 sovereignty	open
+political-obligation#s1.3.p04	wording	「拓展了太远了」句式	「他把默示同意的观念拓展了太远了」	改「拓展得太远了」	open
+political-obligation#s1.4.p01	typo	「义务就看起来就毫无作用」衍「就」	「那么义务就看起来就毫无作用」	删一个「就」	open
+political-obligation#s1.4.p02	person	Rolf Sartorious 拼写有误，且 chap.5and 6 粘连	「罗尔夫·萨托里乌斯（Rolf Sartorious)(1975,chap.5and 6）」	改 Sartorius、「chap. 5 and 6」	open
+political-obligation#s2.2.p01	wording	「即使一个人她没有…」衍「她」	「即使一个人她没有服从政府法律的政治义务」	删「她」	open
+political-obligation#s2.2.p02	typo	「该包括积极的义务」应为「还包括」	「该包括积极的义务」	改「还包括」	open
+political-obligation#s1.1.p01	translation	owing 译作「承诺」；应为「欠负／对…负有」	「第二种含义则是“承诺（owing)”于某人」	改「欠负于某人」并统一全段	open
+political-obligation#s2.3.p06	typo	delibreation 拼写错误（两处）	「人的深思熟虑（delibreation）」「思考（delibreation）」	改 deliberation	open
+political-obligation#s2.3.p07	translation	末句结构残缺、语义不明	「无论是在谁有服从特定法律的道德义务方面，还是在特定的法体系中，大量的法律所具有对他人施予权威的方面。」	按 EN 重写：法律的权威是零散的，既体现于…也体现于…	open
+political-obligation#s3.2.p04	typo	「哲学政府主义者」缺「无」	「哲学政府主义者是否接受这个结果」	改「哲学无政府主义者」	open
+political-obligation#s3.2.p04	translation	引文「认为…的想法是错误的」与「这种想法是错误的」重复；「组织该想法的方法」误译 find a way to stop short of it	「认为…这种想法是错误的…这种想法是错误的」；EN: find a way to stop short of it	删重复，改「止步于此的方法」	open
+political-obligation#s3.2.p05	wording	句子缺谓语	「故而，正如下文将要展示的依然饱受争议的几种理论。」	补足「下文将展示几种依然饱受争议的理论」	open
+political-obligation#s4.1.p04	person	「avid Estlund」缺首字母；Estlund 译名「埃斯特伦德／艾斯特伦德」不统一	「阿维德·埃斯特伦德（avid Estlund）」；d.p97「大卫·艾斯特伦德」	改 David Estlund，统一译名	open
+political-obligation#s4.1.p04	translation	对称性论证首句误译：应说「不表示同意同样无效」，非「同意成为他人奴隶不产生义务」	「也应认为同意成为他人奴隶不会产生义务。这种不同意不具有效力」；EN: Such failures are void	改「不表示同意同样无效（不具效力）」	open
+political-obligation#s4.2.p04	typo	「受到这些产品」应为「得到」；「企业负担」应为「事业负担」	「每个人都能够受到这些产品」「没有公平义务承担企业负担」	改「得到」「事业负担」	open
+political-obligation#s4.2.p06	person	Klosko 译名「克罗斯科／克洛斯科」不统一	d.p80、d.p81「克罗斯科」；d.p79、d.p106「克洛斯科」	统一为「克洛斯科」	open
+political-obligation#s4.3.p01	wording	语序混乱	「为政治义务的进行团体性辩护解释的论点」	改「为政治义务提供团体性解释的论点」	open
+political-obligation#s4.3.p02	translation	双重否定误译，原意为「人并非无约束的个体」	「人类的本质并非不是没有约束的个体」	改「人类的本质并非无约束的个体」	open
+political-obligation#s4.3.p11	typo	「做Ø」应为「做φ」，与同篇 φ 用法不一致	「一个人有义务做Ø」	改「做φ」	open
+political-obligation#s4.4.p04	translation	freedom of conscience 译作「自由心证」；应为「良心自由」	「对自由心证的否认」；EN: the denial of freedom of conscience	改「对良心自由的否认」	open
+political-obligation#s4.4.p06	typo	「例外一些人强调」应为「另外」	「例外一些人强调」	改「另外一些人强调」	open
+political-obligation#s4.4.p07	residue	英文方括号注未译	「[see the entry on territorial rights and territorial justice]」	译为「参见“领地权与领地正义”词条」	open
+political-obligation#s5.p02	person	Dudley Knowles 译作「达特利·诺里斯」，音译有误	「达特利·诺里斯（Dudley Knowles，2010）」	改「达德利·诺尔斯」	open
+political-obligation#sx.p03	structure	末段与「文献目录」及全部参考文献并成一段（ratio=21.263）	通读单 d.p107 尾部「文献目录 Adams, N. P., 2017…」	拆出文献目录与书目	open
