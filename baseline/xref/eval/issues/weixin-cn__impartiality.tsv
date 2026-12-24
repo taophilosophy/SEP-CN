@@ -1,47 +1,51 @@
 p_id	type	finding	evidence	suggestion	status
-impartiality#d.p01	structure	首段混入译者、校对、首发日期等元信息，标题“不偏不倚性”重复且被拆成“不”“偏不倚性”两段	归档文首第7–19行；front.p01 仅剥离“译者：邴铄”，其余未剥离	将译者、校对、日期移入 front-matter，只保留一个标题“不偏不倚性”，合并被拆断的标题	open
-impartiality#d.p08	structure	整份中英双语目录嵌入正文，含“Contents”“Academic Tools”“Other Internet Resources”“Related Entries”等英文残留	通读单 d.p08（zh_span=63）；归档第27–149行，中文目录与英文目录并列	从正文删除目录块及英文目录，仅保留正文节标题	open
-impartiality#d.p08	typo	中文目录末尾“参考文献”前多出孤立数字“3”	“7 认知偏倚性和不偏不倚性 3 参考文献”	删去“3”	open
-impartiality#d.p76	structure	§2 标题重复：“2 道德与不偏不倚性 2 道德与不偏不倚性 2.1 不偏不倚的观点”	归档第163–169行；通读单 d.p76	删去重复的一行标题，保留“2 道德与不偏不倚性”与“2.1 不偏不倚的观点”	open
-impartiality#d.p88	meta	正文夹有三处图片说明：“图片来源：探秘志(www.tanmizhi.com)”（p88）、“图片来源：https://xphi.xmu.edu.cn/info/1003/1059.htm”（p115）、“图源：知乎”（p161）	归档第189、243、335行	将图片说明移入图注元数据或删除，不进入正文	open
-impartiality#d.p195	structure	英文“Bibliography”及“Academic Tools/Other Internet Resources”整块并入正文（该段 ratio=24.352）	通读单 d.p195；归档第403–805行	将文献目录独立为文末章节或按体例省略，不与正文合并	open
-impartiality#d.p398	meta	文末残留英文“Related Entries”列表、版权行与“项目总说明”等元信息	通读单 d.p398；“animals, moral status of | … Copyright © 2021 by the author Troy Jollimore 项目总说明……”	剥离相关词条、版权、项目说明至元数据，正文止于§7	open
-impartiality#d.p01	align	对齐使用的英文底本为 en/i/impartiality.md（题注“substantive revision Thu Sep 17, 2026”），与译文所据 Fall 2021 不符，通读单“英”行多处错位	align.jsonl 的 d.p01 en_path=en/i/impartiality.md、en_line=7，而该行为“2.3 Moral impartiality and equality”；Fall 2021 源 p001 作“This is misleading, since impartiality in its broadest sense…”	改用 baseline/xref/src/Fall_2021/impartiality.jsonl 重新对齐并复核 en_line	open
-impartiality#d.p84	punctuation	引文“会为道德规则的评价……容许相当程度的偏倚性”缺右引号，后文“并且，他把契约论……”被误包进引文	Fall 2021 源 order 34：“…selects rules that allow considerable scope for partiality,” seeing both contractualism…”	在“偏倚性”后补一个右引号（”）	open
-impartiality#d.p88	punctuation	“既是无偏向的(disinterested)”（在……强意义上）”，又是“冷淡的(dispassionate)”，因为他根本没能力体验任何情绪”。 引号位置错乱、不成对	Fall 2021 源 order 37：both ‘disinterested,’ … and ‘dispassionate,’ …	统一为“既是‘无偏向的’（disinterested，……），又是‘冷淡的’（dispassionate，……）”	open
-impartiality#d.p95	punctuation	句末多出右引号：“……要求更多道德上的关注或更好的对待”。”	归档第201行；Fall 2021 源 order 42 无引号	删去句末多余的右引号	open
-impartiality#d.p100	typo	“纯正无暇的正义”中“无暇”应为“无瑕”	Fall 2021 源 order 47：“justice – pure, unadulterated justice”	改“纯正无瑕的正义”	open
-impartiality#d.p101	residue	括注内保留英文连词：“(也可见 Unger 1996 and Singer 2009.)”	归档第213行	改为“(也可见 Unger 1996、Singer 2009.)”	open
-impartiality#d.p103	typo	“约翰·陶雷克（JohnTaurek）”人名缺空格	归档第217行；通读单 d.p103	改“John Taurek”	open
-impartiality#d.p103	wording	“（陶雷克否认不同个体利益可以相加，可以被视作加强版的罗尔斯式观点……”主语悬空，“可以被视作”缺“对……的否认”	Fall 2021 源 order 50：“Taurek’s denial that one can aggregate various individual goods can be regarded as a strong version of the Rawlsian claim…”	改“陶雷克对‘不同个体利益可以相加’的否认，可以被视作……”	open
-impartiality#d.p107	punctuation	句末多出右引号：“……不能直接影响人们利益之增减”。”	归档第227行；通读单 d.p107	删去句末多余的右引号	open
-impartiality#d.p109	typo	“在非常强的意义保持严格的不偏不倚性”缺“上”	Fall 2021 源 order 54：“in a very rigorous sense”	改“在非常强的意义上”	open
-impartiality#d.p109	typo	“牺牲自己的配偶、父母或孩子做能拯救更多的生命”中“做能”不成词	Fall 2021 源 order 54：“if, by doing so, she would save more lives”	改“就能拯救更多的生命”	open
-impartiality#d.p109	punctuation	巴利引文“它实际上将……扩展到了一切行为。(Barry 1995, p. 23)”缺右引号	归档第229行；通读单 d.p109	在“一切行为”后补一个右引号（”）	open
-impartiality#d.p112	typo	“看得好象有特殊重要性似的”中“好象”应为“好像”	归档第235行	改“好像”	open
-impartiality#d.p112	typo	“过上慎审意义上的好生活”中“慎审”应为“审慎”	Fall 2021 源 order 109：“a good life in the prudential sense”	改“审慎意义上的好生活”	open
-impartiality#d.p115	typo	“标度(salar)效用主义”英文拼写错误，应为“scalar”	Fall 2021 源 order 59：“scalar utilitarianism”	改“标度（scalar）效用主义”	open
-impartiality#d.p118	typo	“并且在只有在这些例外的情况下”叠用“在”	归档第247行	改“并且只有在这些例外的情况下”	open
-impartiality#d.p118	translation	“那些对其无偏向（disinterested）的特征持有正义看法的人”误译“just idea”（正确理解），且“我们不能总是指控说”误置主语	Fall 2021 源 order 61：“those among them who entertain anything like a just idea of its disinterested character”	改“不能总是指责效用主义的反对者把效用主义描绘得不光彩；其中对其无偏向特征有大致正确理解的人……”	open
-impartiality#d.p123	person	“苏珊·沃尔芙（Susan Wolff）”人名错误，且与后文“沃尔夫（Wolf，1992）”不一致	Fall 2021 源 order 66：“As Susan Wolf writes”	改“苏珊·沃尔夫（Susan Wolf）”	open
-impartiality#d.p143	term	“我们对他人负有不完全责任”中“不完全责任”应为“不完全义务”，与 p146“不完全义务”不一致	Fall 2021 源 order 49：“imperfect duties to provide benefits to others”	改“不完全义务”	open
-impartiality#d.p146	typo	“可普遍化化公式”叠字“化”	归档第303行；Fall 2021 源 order 84 “The Universalizability Formulation”	删去一个“化”	open
-impartiality#d.p146	typo	“一个人不能采纳这样准则和实施相应的行动”缺“的”	归档第303行	改“这样的准则”	open
-impartiality#d.p147	citation	“(2011, I, 321)”误置于“康德本人认为可普遍化公式更好，虽然有不同意见”之后，原文该页码紧随“帕菲特如此表述”	Fall 2021 源 order 85：“…in Derek Parfit’s formulation (2011, I, 321). Kant himself argued…”	将“(2011, I, 321)”移至“帕菲特如此表述”之后	open
-impartiality#d.p150	typo	“契约至上论（Contratarianism）”英文拼写错误，应为“Contractarianism”	Fall 2021 源 order 87：“contractarianism”	改“Contractarianism”；“契约至上论”宜统一为“契约主义”	open
-impartiality#d.p158	typo	“这种观观念”叠字“观”	归档第327行	改“这种观念”	open
-impartiality#d.p158	citation	“(Waker 1991, 765)”人名拼写错误，应为“Walker”；同一括注混用“).）”	Fall 2021 源 order 93：“Walker 1991, 765”	改“（Walker 1991, 765）”，统一括号	open
-impartiality#d.p161	wording	“不偏不倚性的大多数，如果不是所有的，程序性论说都将其混淆为……”语序破碎，主语与“大多数”错配	Fall 2021 源 order 95：“most if not all procedural accounts of impartiality confuse it with disinterest or impersonality…”	改“大多数（如果不是全部）程序性论说不偏不倚性论说都把它与无偏向、非个人化、最终与冷漠相混淆”	open
-impartiality#d.p164	punctuation	“如果一个视角是有定的（situated，它就无法从中脱离并理解所有视角”缺右括号	Fall 2021 源 order 97	在“situated，”后补“）”	open
-impartiality#d.p174	typo	“认同一种正义的观点并不没有主张其为真”双重否定误植	Fall 2021 源 order 106：“to endorse a view of justice is not to claim that it is true”	改“并没有主张其为真”	open
+impartiality#s00.p01	structure	首段混入译者、校对、首发日期等元信息，标题“不偏不倚性”重复且被拆成“不”“偏不倚性”两段	归档文首第7–19行；front.p01 仅剥离“译者：邴铄”，其余未剥离	将译者、校对、日期移入 front-matter，只保留一个标题“不偏不倚性”，合并被拆断的标题	open
+impartiality#s00.p03	structure	整份中英双语目录嵌入正文，含“Contents”“Academic Tools”“Other Internet Resources”“Related Entries”等英文残留	通读单 d.p08（zh_span=63）；归档第27–149行，中文目录与英文目录并列	从正文删除目录块及英文目录，仅保留正文节标题	open
+impartiality#s00.p03	typo	中文目录末尾“参考文献”前多出孤立数字“3”	“7 认知偏倚性和不偏不倚性 3 参考文献”	删去“3”	open
+impartiality#s03.p01	structure	§2 标题重复：“2 道德与不偏不倚性 2 道德与不偏不倚性 2.1 不偏不倚的观点”	归档第163–169行；通读单 d.p76	删去重复的一行标题，保留“2 道德与不偏不倚性”与“2.1 不偏不倚的观点”	open
+impartiality#s03.p05	meta	正文夹有三处图片说明：“图片来源：探秘志(www.tanmizhi.com)”（p88）、“图片来源：https://xphi.xmu.edu.cn/info/1003/1059.htm”（p115）、“图源：知乎”（p161）	归档第189、243、335行	将图片说明移入图注元数据或删除，不进入正文	open
+impartiality#s07.p04	structure	英文“Bibliography”及“Academic Tools/Other Internet Resources”整块并入正文（该段 ratio=24.352）	通读单 d.p195；归档第403–805行	将文献目录独立为文末章节或按体例省略，不与正文合并	open
+impartiality#s16.p02	meta	文末残留英文“Related Entries”列表、版权行与“项目总说明”等元信息	通读单 d.p398；“animals, moral status of | … Copyright © 2021 by the author Troy Jollimore 项目总说明……”	剥离相关词条、版权、项目说明至元数据，正文止于§7	open
+impartiality#s00.p01	align	对齐使用的英文底本为 en/i/impartiality.md（题注“substantive revision Thu Sep 17, 2026”），与译文所据 Fall 2021 不符，通读单“英”行多处错位	align.jsonl 的 d.p01 en_path=en/i/impartiality.md、en_line=7，而该行为“2.3 Moral impartiality and equality”；Fall 2021 源 p001 作“This is misleading, since impartiality in its broadest sense…”	改用 baseline/xref/src/Fall_2021/impartiality.jsonl 重新对齐并复核 en_line	open
+impartiality#s03.p03	punctuation	引文“会为道德规则的评价……容许相当程度的偏倚性”缺右引号，后文“并且，他把契约论……”被误包进引文	Fall 2021 源 order 34：“…selects rules that allow considerable scope for partiality,” seeing both contractualism…”	在“偏倚性”后补一个右引号（”）	open
+impartiality#s03.p05	punctuation	“既是无偏向的(disinterested)”（在……强意义上）”，又是“冷淡的(dispassionate)”，因为他根本没能力体验任何情绪”。 引号位置错乱、不成对	Fall 2021 源 order 37：both ‘disinterested,’ … and ‘dispassionate,’ …	统一为“既是‘无偏向的’（disinterested，……），又是‘冷淡的’（dispassionate，……）”	open
+impartiality#s03.p08	punctuation	句末多出右引号：“……要求更多道德上的关注或更好的对待”。”	归档第201行；Fall 2021 源 order 42 无引号	删去句末多余的右引号	open
+impartiality#s03.p10	typo	“纯正无暇的正义”中“无暇”应为“无瑕”	Fall 2021 源 order 47：“justice – pure, unadulterated justice”	改“纯正无瑕的正义”	open
+impartiality#s03.p10	residue	括注内保留英文连词：“(也可见 Unger 1996 and Singer 2009.)”	归档第213行	改为“(也可见 Unger 1996、Singer 2009.)”	open
+impartiality#s04.p01	typo	“约翰·陶雷克（JohnTaurek）”人名缺空格	归档第217行；通读单 d.p103	改“John Taurek”	open
+impartiality#s04.p01	wording	“（陶雷克否认不同个体利益可以相加，可以被视作加强版的罗尔斯式观点……”主语悬空，“可以被视作”缺“对……的否认”	Fall 2021 源 order 50：“Taurek’s denial that one can aggregate various individual goods can be regarded as a strong version of the Rawlsian claim…”	改“陶雷克对‘不同个体利益可以相加’的否认，可以被视作……”	open
+impartiality#s04.p02	punctuation	句末多出右引号：“……不能直接影响人们利益之增减”。”	归档第227行；通读单 d.p107	删去句末多余的右引号	open
+impartiality#s04.p02	typo	“在非常强的意义保持严格的不偏不倚性”缺“上”	Fall 2021 源 order 54：“in a very rigorous sense”	改“在非常强的意义上”	open
+impartiality#s04.p02	typo	“牺牲自己的配偶、父母或孩子做能拯救更多的生命”中“做能”不成词	Fall 2021 源 order 54：“if, by doing so, she would save more lives”	改“就能拯救更多的生命”	open
+impartiality#s04.p02	punctuation	巴利引文“它实际上将……扩展到了一切行为。(Barry 1995, p. 23)”缺右引号	归档第229行；通读单 d.p109	在“一切行为”后补一个右引号（”）	open
+impartiality#s04.p02	typo	“看得好象有特殊重要性似的”中“好象”应为“好像”	归档第235行	改“好像”	open
+impartiality#s04.p02	typo	“过上慎审意义上的好生活”中“慎审”应为“审慎”	Fall 2021 源 order 109：“a good life in the prudential sense”	改“审慎意义上的好生活”	open
+impartiality#s04.p03	typo	“标度(salar)效用主义”英文拼写错误，应为“scalar”	Fall 2021 源 order 59：“scalar utilitarianism”	改“标度（scalar）效用主义”	open
+impartiality#s04.p03	typo	“并且在只有在这些例外的情况下”叠用“在”	归档第247行	改“并且只有在这些例外的情况下”	open
+impartiality#s04.p03	translation	“那些对其无偏向（disinterested）的特征持有正义看法的人”误译“just idea”（正确理解），且“我们不能总是指控说”误置主语	Fall 2021 源 order 61：“those among them who entertain anything like a just idea of its disinterested character”	改“不能总是指责效用主义的反对者把效用主义描绘得不光彩；其中对其无偏向特征有大致正确理解的人……”	open
+impartiality#s04.p04	person	“苏珊·沃尔芙（Susan Wolff）”人名错误，且与后文“沃尔夫（Wolf，1992）”不一致	Fall 2021 源 order 66：“As Susan Wolf writes”	改“苏珊·沃尔夫（Susan Wolf）”	open
+impartiality#s05.p09	term	“我们对他人负有不完全责任”中“不完全责任”应为“不完全义务”，与 p146“不完全义务”不一致	Fall 2021 源 order 49：“imperfect duties to provide benefits to others”	改“不完全义务”	open
+impartiality#s05.p10	typo	“可普遍化化公式”叠字“化”	归档第303行；Fall 2021 源 order 84 “The Universalizability Formulation”	删去一个“化”	open
+impartiality#s05.p10	typo	“一个人不能采纳这样准则和实施相应的行动”缺“的”	归档第303行	改“这样的准则”	open
+impartiality#s05.p11	citation	“(2011, I, 321)”误置于“康德本人认为可普遍化公式更好，虽然有不同意见”之后，原文该页码紧随“帕菲特如此表述”	Fall 2021 源 order 85：“…in Derek Parfit’s formulation (2011, I, 321). Kant himself argued…”	将“(2011, I, 321)”移至“帕菲特如此表述”之后	open
+impartiality#s05.p12	typo	“契约至上论（Contratarianism）”英文拼写错误，应为“Contractarianism”	Fall 2021 源 order 87：“contractarianism”	改“Contractarianism”；“契约至上论”宜统一为“契约主义”	open
+impartiality#s06.p01	typo	“这种观观念”叠字“观”	归档第327行	改“这种观念”	open
+impartiality#s06.p01	citation	“(Waker 1991, 765)”人名拼写错误，应为“Walker”；同一括注混用“).）”	Fall 2021 源 order 93：“Walker 1991, 765”	改“（Walker 1991, 765）”，统一括号	open
+impartiality#s06.p02	wording	“不偏不倚性的大多数，如果不是所有的，程序性论说都将其混淆为……”语序破碎，主语与“大多数”错配	Fall 2021 源 order 95：“most if not all procedural accounts of impartiality confuse it with disinterest or impersonality…”	改“大多数（如果不是全部）程序性论说不偏不倚性论说都把它与无偏向、非个人化、最终与冷漠相混淆”	open
+impartiality#s06.p02	punctuation	“如果一个视角是有定的（situated，它就无法从中脱离并理解所有视角”缺右括号	Fall 2021 源 order 97	在“situated，”后补“）”	open
+impartiality#s06.p03	typo	“认同一种正义的观点并不没有主张其为真”双重否定误植	Fall 2021 源 order 106：“to endorse a view of justice is not to claim that it is true”	改“并没有主张其为真”	open
 impartiality#d.p183	typo	“Willaims, 2008”拼写错误	Fall 2021 源 order 113：“Williams 2008, 142”	改“Williams”	open
-impartiality#d.p186	typo	“他们充其量指向了一个连续谱的两端”指代“偏倚主义”“不偏不倚主义”两个术语，应用“它们”	归档第383行	改“它们”	open
-impartiality#d.p186	typo	“基于错误且和混淆”中“且和”不成词	Fall 2021 源 order 115：“rest on mistakes and confusions”	改“基于错误和混淆”	open
-impartiality#d.p192	typo	“正这是使其成为好朋友的一部分”缺“是”	Fall 2021 源 order 120：“this is part of what makes them good friends”	改“正是这使其成为好朋友的一部分”	open
-impartiality#d.p106	term	“它……促进了利益吗？”将“the good”译作“利益”，与“interests”混淆；“非个人化的利益”同此，宜作“善”	Fall 2021 源 order 51：“promote the good?”、“the impersonal good”	统一改“促进善”“非个人性的善”，并全篇核查“总体利益”等	open
-impartiality#d.p111	translation	“基于一种可行的流行假设”误译“plausible and popular assumption”，“可行”非“plausible”	Fall 2021 源 order 55：“On the plausible and popular assumption”	改“基于一种可信且流行的假设”	open
-impartiality#d.p95	term	“冈布雷教区的大主教费奈隆”中“冈布雷”非 Cambrai 通译，通译作“康布雷”	Fall 2021 源 order 42：“Fenelon, the archbishop of Cambrai”	改“康布雷教区的大主教费奈隆”	open
-impartiality#d.p189	citation	“康诺尔德（Cannold, et. 1995 年）”中“et.”应为“et al.”，且“年”冗余	Fall 2021 源 order 118：“Cannold, et al (1995)”	改“（Cannold et al. 1995）”	open
-impartiality#d.p75	typo	“作为对于道德的不偏不倚的刻划”缺“性”，应为“道德的不偏不倚性”	Fall 2021 源 order 22：“a characterization of moral impartiality”	补“性”	open
-impartiality#d.p141	translation	“第一种是诉诸反事实性主张：如果A确实身处各个视角，那么A会做什么的判断。”误译“would endorse”（会赞同何种判断），且缺“关于”	Fall 2021 源 order 80：“counterfactual claims about what the agent would endorse if he actually did occupy various perspectives”	改“第一种是诉诸反事实主张，即关于如果A确实身处各个视角、她会赞同何种判断”	open
+impartiality#s07.p01	typo	“他们充其量指向了一个连续谱的两端”指代“偏倚主义”“不偏不倚主义”两个术语，应用“它们”	归档第383行	改“它们”	open
+impartiality#s07.p01	typo	“基于错误且和混淆”中“且和”不成词	Fall 2021 源 order 115：“rest on mistakes and confusions”	改“基于错误和混淆”	open
+impartiality#s07.p03	typo	“正这是使其成为好朋友的一部分”缺“是”	Fall 2021 源 order 120：“this is part of what makes them good friends”	改“正是这使其成为好朋友的一部分”	open
+impartiality#s04.p01	term	“它……促进了利益吗？”将“the good”译作“利益”，与“interests”混淆；“非个人化的利益”同此，宜作“善”	Fall 2021 源 order 51：“promote the good?”、“the impersonal good”	统一改“促进善”“非个人性的善”，并全篇核查“总体利益”等	open
+impartiality#s04.p02	translation	“基于一种可行的流行假设”误译“plausible and popular assumption”，“可行”非“plausible”	Fall 2021 源 order 55：“On the plausible and popular assumption”	改“基于一种可信且流行的假设”	open
+impartiality#s03.p08	term	“冈布雷教区的大主教费奈隆”中“冈布雷”非 Cambrai 通译，通译作“康布雷”	Fall 2021 源 order 42：“Fenelon, the archbishop of Cambrai”	改“康布雷教区的大主教费奈隆”	open
+impartiality#s07.p02	citation	“康诺尔德（Cannold, et. 1995 年）”中“et.”应为“et al.”，且“年”冗余	Fall 2021 源 order 118：“Cannold, et al (1995)”	改“（Cannold et al. 1995）”	open
+impartiality#s02.p05	typo	“作为对于道德的不偏不倚的刻划”缺“性”，应为“道德的不偏不倚性”	Fall 2021 源 order 22：“a characterization of moral impartiality”	补“性”	open
+impartiality#s05.p08	translation	“第一种是诉诸反事实性主张：如果A确实身处各个视角，那么A会做什么的判断。”误译“would endorse”（会赞同何种判断），且缺“关于”	Fall 2021 源 order 80：“counterfactual claims about what the agent would endorse if he actually did occupy various perspectives”	改“第一种是诉诸反事实主张，即关于如果A确实身处各个视角、她会赞同何种判断”	open
 impartiality#d.p182	translation	“所以这具人类身体拥有内在的属性，使其有特殊道德地位”误把“it（有机体）”译成“这具人类身体”，主语偏移	Fall 2021 源 order 112：“to see the fact that a given organism belonged to the human species as indicating that it possessed intrinsic properties…”	改“该有机体拥有某些内在属性，从而具有特殊道德地位”	open
+impartiality#d.p167	align	按 src 版次重建对齐后，该段（旧 zh_first=166）未被新对齐覆盖，issues 定位失效	Q26（Q21-B）重建：新 align 的 zh_first 覆盖集不含此段落	复核该段是否属目录/标题而被剥离；若属正文则补入 src 对齐	open
+impartiality#d.p168	align	按 src 版次重建对齐后，该段（旧 zh_first=167）未被新对齐覆盖，issues 定位失效	Q26（Q21-B）重建：新 align 的 zh_first 覆盖集不含此段落	复核该段是否属目录/标题而被剥离；若属正文则补入 src 对齐	open
+impartiality#d.p182	align	按 src 版次重建对齐后，该段（旧 zh_first=181）未被新对齐覆盖，issues 定位失效	Q26（Q21-B）重建：新 align 的 zh_first 覆盖集不含此段落	复核该段是否属目录/标题而被剥离；若属正文则补入 src 对齐	open
+impartiality#d.p183	align	按 src 版次重建对齐后，该段（旧 zh_first=182）未被新对齐覆盖，issues 定位失效	Q26（Q21-B）重建：新 align 的 zh_first 覆盖集不含此段落	复核该段是否属目录/标题而被剥离；若属正文则补入 src 对齐	open
