@@ -101,3 +101,41 @@
 - `results/findings.json` / `disposition.csv`（逐条）
 - `results/validation.md`（变异测试命中率）
 - `results/report.md`（结论 + 聚合 + 残余风险 + 建议）
+
+## 5 复核补遗与整改授权（2026-12-24）
+
+> 用户 2026-12-24 指令：“全部批准。先补遗后开工。有问题问我，批准多个子代理”；并确认 R4 主题仓本轮同时执行完整同口径审计。
+
+### 5.1 复核结论（基线 `80020fd21` → `63b7d098`，2026-12-22／24 只读复核）
+- 原 15 项复核：11 项已闭环（1–8、10、11、13），2 项部分闭环（9、12），1 项迁移消解（14），1 项未闭环（15）。
+- 现有门禁实测（2026-12-24）：`sep check --all` **29/29 绿**；`sep check python-zero` `ok: true`／`manifest_ok: true`（463 件冻结清单）；CodeQL 开启告警 0。
+
+### 5.2 本轮整改范围（用户全部批准）
+1. **R1（078 产物刷新）**：在完成 R2／R3 后的最终提交上以 `--rev` 重跑 `bin/audit.py`，刷新 `results/`（基线扫描）与 `results-full/`（`--secrets-all --include-content` 全文本扫描）；运行 `bin/validate.py` 使引擎哈希／finding 计数／变异覆盖一致；新增复核档 `results/recheck-2026-12-24.md`（与审计器自测样本豁免路径同步），并在 `results/report.md` 顶部注明复核档入口；旧 12-08 快照由 git 历史保留。
+2. **R2（供应链钉版）**：主仓 `rust.yml` 两处 `taiki-e/install-action` 由 v2.91.1 升 v2.91.6；`create-pdf.yml` 外部工具 `gitbook-pdf-export` 由 `eafd0383…` 升 `57b9e18d…`（仅 pypdf 7.4.0→7.4.1，安全修复）；`sonar.yml` 已由并行会话升至 v9.0.0；同步 `rules/05/ci-workflows.md`。主题仓 `install-action` 如顺手统一至 v2.91.6 单列。
+3. **R3（残留文案）**：`sep-core/src/checks/roundtrip_drift.rs` 的 `generated_by` 改 `sep check roundtrip-drift`；`rules/journal-schema.json` J5 文案 `progress.py` 改 `sep progress`。
+4. **R4（主题仓）**：主题仓 `zola-sep` 增加 clippy CI 门禁（workspace 已设 `unsafe_code = "forbid"`）；另开独立主题仓同口径安全审计，基线钉 `zola-sep@95ac726`，产出规格 `specs/084-theme-security-audit/`。
+
+### 5.3 子代理授权（ADR-0034 当轮例外，用户 2026-12-24 明确批准多个子代理）
+- 授权范围仅限本轮 R1–R4：主题仓 CI clippy 实现／验证；主题仓 `zola-sep@95ac726` 完整同口径安全审计（按层分派，只读核验）；主仓 078 产物刷新与核验辅助。
+- 边界：子代理不得再扇出；不得改主仓 `baseline/`、`zh/`、`en/`、`html/`、`tasks/`、`journal/`；不得写库；不得自行提交或推送；主题仓仅限审计输出与已批准的 clippy CI 改动；主代理复核全部产出后统一提交推送。
+- 换会话／超出 R1–R4 即失效，批准不继承。
+
+### 5.4 验收判据（本轮）
+1. 补遗先行落盘并提交；R2／R3 变更通过 `cargo fmt --check`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、相关 `cargo test`；门禁无新增红。
+2. R1：`bin/validate.py` 全绿（engine_hash、finding_count 一致，变异/规则覆盖无未解释失败）；`results/`、`results-full/` 的 `run-manifest.json` 记最终钉提交与 v1.2.0；复核档记录命令、计数、残余风险。
+3. R2：所有改动钉版与上游 tag／SHA 复核一致，`pins.yml` 同口径核验通过；`rules/05/ci-workflows.md` 同步。
+4. R3：两处残留文案清零（`rg` 复核）。
+5. R4：主题仓 CI 含 clippy 且本地验证通过；主题仓审计产出 inventory／findings／报告，明确基线钉、范围、处置与残余风险。
+6. 收工：相关文件单独提交（中文一行信息）、推送；`git log origin/main..main` 为空。
+
+### 5.5 作废条件
+- 未以钉定提交运行审计（读工作区）或 `validate.py` 一致性失败 → R1 结论作废。
+- 擅自改动并行会话未跟踪文件、将非本轮文件卷入提交 → 本轮提交作废并返工。
+- 主题仓审计未钉基线或把既有审计报告直接冒充新审计 → R4 审计作废。
+- 任一改动导致门禁新增红且未定位 → 不得宣称完成。
+
+### 5.6 约束与代价
+- 并行会话仍在写入 `baseline/xref/` 等；工作区仅取本轮相关文件，禁止 `git clean`／`git reset --hard`／清理并行文件。
+- 审计器为 073-A3.6 历史冻结脚本；本轮仅刷新产物与白名单路径，不改判定规则（除经批准的复核档路径同步）。
+- 不上传 secrets、不重写历史、不 force push；负面后果由本轮整改承担。
