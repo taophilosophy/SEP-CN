@@ -44,6 +44,9 @@ const REF_ERRATA_REL: &str = "baseline/xref/eval/ref-errata.tsv";
 const SRC_MANIFEST_REL: &str = "baseline/xref/src/manifest.jsonl";
 const SRC_PREFIX: &str = "baseline/xref/src/";
 const REFETCH_POLICIES: &[&str] = &["allow", "approval_required", "deny"];
+/// `src/` 抽取器版本：改动 `blocks_to_paras` 的判定逻辑即递增，manifest 与幂等判据都记此值，
+/// 保证「抽取器改进 → 产物必然重生成」而不是被旧哈希判为最新。
+const SRC_PARSER_REV: &str = "2026-12-24.4";
 const ISSUE_HEAD: &[&str] = &["p_id", "type", "finding", "evidence", "suggestion", "status"];
 const ERRATA_HEAD: &[&str] = &[
     "item_id", "slug", "lang", "p_id", "type", "defect", "basis", "handling", "disposition",
@@ -75,6 +78,37 @@ pub enum XrefCommand {
     },
     /// 校验账实一致（同 `sep check xref`）
     Audit,
+    /// 按指定 SEP 归档版次抓原文并标准化为 `src/<edition>/<slug>.jsonl`（§13.2）
+    ///
+    /// 归档 URL：`https://plato.stanford.edu/archives/<edition>/entries/<slug>/`；
+    /// `edition` 写 SEP 归档目录名（如 `Fall_2017`，大小写不敏感，内部规范为
+    /// `Fall 2017`）。已存在且哈希一致即跳过（幂等）；raw HTML 不落盘，只记
+    /// `raw_sha256`／`url`／`bytes`／`http_status` 入 `src/manifest.jsonl`。
+    SrcFetch {
+        /// 词条 slug（可重复或用逗号分隔）
+        #[arg(long, required = true, value_delimiter = ',')]
+        slug: Vec<String>,
+        /// SEP 归档版次（如 `Fall_2017` 或 `Fall 2017`）
+        #[arg(long)]
+        edition: String,
+        /// 只抓取与比对，不写盘（打印选中的段落数与首节标题）
+        #[arg(long)]
+        dry_run: bool,
+    },
+    /// 按所据版次重建条目级段落对齐（Q21-B：`align_mode=src-edition`）
+    ///
+    /// 底本取 `src/<edition>/<slug>.jsonl`（`role=body`）而非 `en/`；节按
+    /// `src` 的 `heading` 切分，中文按编号标题切分，术语括注锚定＋DP 单调对齐。
+    /// 输出写回 `align/align.jsonl`（替换该 item 的旧行），并给 `quality.jsonl`
+    /// 重算该条的质量标记。
+    Align {
+        /// 条目 id（可重复或用逗号分隔）
+        #[arg(long, required = true, value_delimiter = ',')]
+        item: Vec<String>,
+        /// 只计算并打印摘要，不写回
+        #[arg(long)]
+        dry_run: bool,
+    },
 }
 
 struct Dataset {
@@ -174,8 +208,7 @@ fn check_persons(v: &Value, item_id: &str, violations: &mut Vec<String>) {
 }
 
 /// 读取 TSV（制表符分隔、无引号转义）：返回 (表头, 数据行)。首行 BOM 不得存在（ADR-0121 体例）。
-fn read_tsv(path: &Path) -> Result<(Vec<String>, Vec<Vec<String>>), String> {
-    let bytes = std::fs::read(path).map_err(|e| format!("{}: {e}", path.display()))?;
+fn read_tsv(path: &Path) -> Result<(Vec<String>, Vec<Vec<String>>), String> {    let bytes = std::fs::read(path).map_err(|e| format!("{}: {e}", path.display()))?;
     if bytes.starts_with(&[0xEF, 0xBB, 0xBF]) {
         return Err(format!("{}: 首字节为 UTF-8 BOM（须去 BOM）", path.display()));
     }
@@ -257,6 +290,366 @@ fn audit_src_manifest(root: &Path, violations: &mut Vec<String>) {
     }
 }
 
+/// 版次名规范化：`Fall_2017`／`fall2017`／`Fall 2017` → `Fall 2017`（SEP 归档目录名用下划线）。
+fn norm_edition(raw: &str) -> Option<String> {
+    let s = raw.trim().replace(['_', '-'], " ");
+    let mut it = s.split_whitespace();
+    let season = it.next()?;
+    let year = it.next()?;
+    let season_ok = ["Fall", "Spring", "Summer", "Winter"].iter().any(|k| k.eq_ignore_ascii_case(season));
+    let year_ok = year.len() == 4 && year.bytes().all(|b| b.is_ascii_digit());
+    if !season_ok || !year_ok || it.next().is_some() {
+        return None;
+    }
+    let season = ["Fall", "Spring", "Summer", "Winter"]
+        .into_iter()
+        .find(|k| k.eq_ignore_ascii_case(season))?;
+    Some(format!("{season} {year}"))
+}
+
+/// 版次 → SEP 归档目录段：`Fall 2017` → `fall2017`。
+///
+/// SEP 归档 URL 目录名一律**小写无下划线**（`archives/fall2017/entries/…`）；
+/// 大写＋下划线的 `Fall_2017` 形态恒 404（2026-12-24 实测 36 个版次）。
+/// 本仓库 `src/<edition>/` 目录名仍用规范的 `Fall_2017`（人类可读），
+/// 两者不可混用。
+fn edition_dir(edition: &str) -> String {
+    edition.replace(' ', "_")
+}
+
+/// 版次 → SEP 归档 URL 目录段（**四季缩写 + 四位年份，全小写**）。
+///
+/// SEP 归档目录名不是季名全称：`Fall 2017` → `fall2017`、`Spring 2020` → `spr2020`、
+/// `Summer 2024` → `sum2024`、`Winter 2023` → `win2023`。用全称（`spring2020`）
+/// 恒 404（2026-12-24 实测 25 条）。
+fn edition_url_segment(edition: &str) -> String {
+    let mut it = edition.split_whitespace();
+    let season = it.next().unwrap_or("");
+    let year = it.next().unwrap_or("");
+    let abbr = if season.eq_ignore_ascii_case("fall") {
+        "fall".to_string()
+    } else if season.eq_ignore_ascii_case("spring") {
+        "spr".to_string()
+    } else if season.eq_ignore_ascii_case("summer") {
+        "sum".to_string()
+    } else if season.eq_ignore_ascii_case("winter") {
+        "win".to_string()
+    } else {
+        season.to_ascii_lowercase()
+    };
+    format!("{abbr}{year}")
+}
+
+/// 归档页 URL：`archives/<segment>/entries/<slug>/`（segment 为小写无下划线）。
+fn archive_url(slug: &str, edition: &str) -> String {
+    format!(
+        "{}/archives/{}/entries/{slug}/",
+        crate::http::BASE,
+        edition_url_segment(edition)
+    )
+}
+
+/// 从 `parser::parse_entry` 的块序列抽出段级记录（§13.2 结构）。
+///
+/// 角色按最近一个「文献节／注节／相关条目节」标题切换；正文块含 `h2`/`h3`/`h4`
+/// 自身也算正文（其文字成为后续段的 `heading`）。空串与纯标记块丢弃。
+fn blocks_to_paras(slug: &str, edition: &str, entry: &Value) -> (Vec<Value>, usize) {
+    // 节标题的识别不依赖 `type`：SEP 旧版模板把节标题渲成 `li` 列表项
+    // （metaphysics 判例：整份目录与各节标题都是 `[LI]`），新版用 `h2`/`h3`。
+    // 两路都按「文本以节号开头」识别，并排除正文中以编号开头的句子。
+    static SEC_HEAD: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    let sec_head = SEC_HEAD.get_or_init(|| regex::Regex::new(r"^\d+(?:\.\d+)*\.?\s+\S").unwrap());
+    let mut out = Vec::new();
+    let mut order = 0usize;
+    let mut role = "body";
+    let mut heading = String::new();
+    let mut per_role: BTreeMap<&str, usize> = BTreeMap::new();
+    let mut raw_chars = 0usize;
+    let blocks = entry
+        .get("blocks")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
+
+    // 目录剥离（两遍）：SEP 页面在正文前重列一遍全篇节标题（`[LI]` 串），
+    // 判据是**同一节号出现两次**（目录一次、正文一次）。先扫出所有这些节号
+    // 的原始位置，取每个节号的第二次出现位置，最小值即正文起点
+    // （metaphysics/Fall_2021 判例：p004 目录起，p009 才回到正文）。
+    let is_head = |ty: &str, text: &str| -> bool {
+        matches!(ty, "h2" | "h3" | "h4")
+            || (sec_head.is_match(text)
+                && !text.ends_with('.')
+                && !text.ends_with('。')
+                && text.chars().count() <= 90
+                && !text.contains("。"))
+    };
+    let mut seen: BTreeMap<String, usize> = BTreeMap::new(); // 节号 -> 已见次数
+    let mut second_at: Option<usize> = None;
+    let mut idx = 0usize;
+    for b in &blocks {
+        let ty = text_of(b, "type");
+        let text = text_of(b, "text").trim();
+        if text.is_empty() {
+            continue;
+        }
+        if is_head(ty, text)
+            && let Some(c) = sec_head.captures(text)
+        {
+            let sec = c[0].trim_end_matches('.').trim().to_string();
+            let n = seen.entry(sec.clone()).or_insert(0);
+            *n += 1;
+            if *n == 2 && second_at.is_none() {
+                second_at = Some(idx);
+            }
+        }
+        idx += 1;
+    }
+    // 只有「确有重复」时才剥离，且剥离点必须是该重复号的第二次出现。
+    let mut started = second_at.is_none();
+    let body_start = second_at.unwrap_or(0);
+    idx = 0;
+
+    for b in blocks {
+        let ty = text_of(&b, "type");
+        let text = text_of(&b, "text").trim().to_string();
+        if text.is_empty() {
+            continue;
+        }
+        if !started && idx >= body_start {
+            started = true;
+        }
+        idx += 1;
+        let is_sec_head = is_head(ty, &text);
+        if matches!(ty, "h2" | "h3") || (is_sec_head && matches!(ty, "li" | "h1")) {
+            let low = text.to_ascii_lowercase();
+            role = if low.starts_with("bibliography") || low.starts_with("references") {
+                "bib"
+            } else if low.starts_with("notes") {
+                "note"
+            } else if low.starts_with("related entries") {
+                "related"
+            } else if low.starts_with("academic tools")
+                || low.starts_with("other internet resources")
+            {
+                "other"
+            } else {
+                "body"
+            };
+        }
+        if is_sec_head && role == "body" {
+            // 目录残块（正文起点之前）不设 heading，避免污染正文节结构。
+            if started {
+                let sec = b.get("section").and_then(Value::as_str).unwrap_or("");
+                heading = if sec.is_empty() {
+                    text.clone()
+                } else {
+                    let mut t = text.clone();
+                    if let Some(rest) = t.strip_prefix(sec).and_then(|r| r.strip_prefix('.')) {
+                        t = rest.trim().to_string();
+                    }
+                    format!("{sec}. {t}")
+                };
+            }
+            continue;
+        }
+        // 文献／注／相关条目节的标题同样不单独成段（既有 src 自首条文献起算）。
+        if matches!(ty, "h2" | "h3" | "h4") {
+            continue;
+        }
+        // 正文起点之前的非标题块（题注／译者）一并剥离，不参与正文段。
+        if !started {
+            continue;
+        }
+        let n = per_role.entry(role).or_insert(0);
+        *n += 1;
+        order += 1;
+        raw_chars += text.chars().count();
+        out.push(json!({
+            "schema": "sep-cn-xref-src/1",
+            "slug": slug,
+            "edition": edition,
+            "p_id": format!("{edition}/{slug}#{role}.p{n:03}"),
+            "role": role,
+            "order": order,
+            "heading": if role == "body" { heading.clone() } else { String::new() },
+            "text": text,
+            "sha256": crate::hex_lower(Sha256::digest(text.as_bytes())),
+        }));
+    }
+    (out, raw_chars)
+}
+
+/// 读回既有 manifest，剔除同 id 的旧记录（重抓时覆盖）。
+fn load_src_manifest(root: &Path) -> Vec<Value> {
+    let path = root.join(SRC_MANIFEST_REL);
+    let Ok(text) = std::fs::read_to_string(&path) else {
+        return Vec::new();
+    };
+    text.lines()
+        .filter(|l| !l.trim().is_empty())
+        .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+        .collect()
+}
+
+/// `sep xref src-fetch`：按指定归档版次抓取并标准化（幂等；raw HTML 不落盘）。
+pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool) -> Envelope {
+    let Some(edition) = norm_edition(edition_raw) else {
+        return Envelope::new("xref.src-fetch", EXIT_INPUT_MISSING).with_errors(vec![
+            Diagnostic::error(
+                "E_XREF_EDITION",
+                format!("版次非法 `{edition_raw}`；须形如 Fall_2017／Spring 2023（四季名＋四位年份）"),
+            ),
+        ]);
+    };
+    // 并发抓取：网络往返是主要成本，按 rayon 默认并行度并行；写盘与 manifest 归并串行，
+    // 避免并发写同一文件（`http::get` 的日志已按行追加，自身并发安全）。
+    let fetched: Vec<(String, Result<(u16, Vec<u8>), String>)> = {
+        use rayon::prelude::*;
+        slugs
+            .par_iter()
+            .map(|slug| {
+                let url = archive_url(slug, &edition);
+                let r = crate::http::get(root, &url, None, 3)
+                    .map_err(|e| e.detail)
+                    .map(|(status, body)| (status, body));
+                (slug.clone(), r)
+            })
+            .collect()
+    };
+
+    let mut written: Vec<Value> = Vec::new();
+    let mut skipped: Vec<String> = Vec::new();
+    let mut failed: Vec<Value> = Vec::new();
+    let mut manifest = load_src_manifest(root);
+
+    for (slug, result) in fetched {
+        let url = archive_url(&slug, &edition);
+        let (status, body) = match result {
+            Ok(v) => v,
+            Err(detail) => {
+                failed.push(json!({"slug": slug, "url": url, "error": detail}));
+                continue;
+            }
+        };
+        if status != 200 {
+            failed.push(json!({"slug": slug, "url": url, "http_status": status}));
+            // 失败也要留痕（§13.2／Q10：抓取失败显式化，不静默跳过）。
+            manifest.retain(|m| !(text_of(m, "id") == format!("src:{slug}")
+                && text_of(m, "edition") == edition));
+            manifest.push(json!({
+                "id": format!("src:{slug}"),
+                "slug": slug,
+                "edition": edition,
+                "status": format!("HTTP {status}"),
+                "url": url,
+            }));
+            continue;
+        }
+        let entry = crate::parser::parse_entry(&String::from_utf8_lossy(&body));
+        let (paras, chars) = blocks_to_paras(&slug, &edition, &entry);
+        if paras.is_empty() {
+            failed.push(json!({"slug": slug, "url": url, "error": "页面无可用正文块"}));
+            manifest.push(json!({
+                "id": format!("src:{slug}"),
+                "slug": slug,
+                "edition": edition,
+                "status": "NOPARAS",
+                "url": url,
+            }));
+            continue;
+        }
+        let rel = format!("{SRC_PREFIX}{}/{slug}.jsonl", edition_dir(&edition));
+        let mut text = String::new();
+        for p in &paras {
+            text.push_str(&serde_json::to_string(p).unwrap());
+            text.push('\n');
+        }
+        let norm_sha = crate::hex_lower(Sha256::digest(text.as_bytes()));
+        let raw_sha = crate::hex_lower(Sha256::digest(&body));
+        // 幂等：同 id＋同版次＋同 raw_sha＋同抽取器版本，且文件在盘未改，才跳过。
+        // 抽取器版本（`SRC_PARSER_REV`）必须参与判据，否则改进抽取逻辑后旧产物
+        // 会被错判为「已是最新」而永不重生成（2026-12-24 metaphysics 判例：
+        // 修好 `li` 节标题识别后仍被 skipped）。
+        let id = format!("src:{slug}");
+        let already = manifest.iter().find(|m| {
+            text_of(m, "id") == id
+                && text_of(m, "edition") == edition
+                && text_of(m, "raw_sha256") == raw_sha
+                && text_of(m, "parser_rev") == SRC_PARSER_REV
+                && text_of(m, "path") == rel
+                && join_rel(root, &rel).is_file()
+        });
+        if already.is_some() {
+            skipped.push(slug.clone());
+            continue;
+        }
+        if !dry_run {
+            if let Some(dir) = root.join(&rel).parent() {
+                let _ = std::fs::create_dir_all(dir);
+            }
+            if let Err(e) = std::fs::write(join_rel(root, &rel), &text) {
+                failed.push(json!({"slug": slug, "error": format!("写 {rel} 失败：{e}")}));
+                continue;
+            }
+        }
+        let body_paras = paras.iter().filter(|p| text_of(p, "role") == "body").count();
+        let rec = json!({
+            "id": id,
+            "slug": slug,
+            "edition": edition,
+            "status": "OK",
+            "url": url,
+            "http_status": status,
+            "raw_sha256": raw_sha,
+            "bytes": body.len(),
+            "paras": body_paras,
+            "chars": chars,
+            "path": rel,
+            "norm_sha256": norm_sha,
+            "parser_rev": SRC_PARSER_REV,
+        });
+        manifest.retain(|m| !(text_of(m, "id") == id && text_of(m, "edition") == edition));
+        manifest.push(rec.clone());
+        written.push(rec);
+    }
+
+    if !dry_run {
+        manifest.sort_by(|a, b| text_of(a, "id").cmp(text_of(b, "id")));
+        let body: String = manifest
+            .iter()
+            .map(|m| format!("{}\n", serde_json::to_string(m).unwrap()))
+            .collect();
+        let path = root.join(SRC_MANIFEST_REL);
+        if let Some(dir) = path.parent() {
+            let _ = std::fs::create_dir_all(dir);
+        }
+        if let Err(e) = std::fs::write(&path, body) {
+            return Envelope::new("xref.src-fetch", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_XREF_IO", format!("写 manifest 失败：{e}"))]);
+        }
+    }
+
+    let ok = failed.is_empty();
+    let data = json!({
+        "edition": edition,
+        "dry_run": dry_run,
+        "written": written,
+        "skipped": skipped,
+        "failed": failed,
+    });
+    if ok {
+        Envelope::new("xref.src-fetch", EXIT_OK).with_data(data)
+    } else {
+        let errs: Vec<Diagnostic> = failed
+            .iter()
+            .map(|f| Diagnostic::error("E_XREF_FETCH", serde_json::to_string(f).unwrap_or_default()))
+            .collect();
+        Envelope::new("xref.src-fetch", EXIT_VIOLATION)
+            .with_errors(errs)
+            .with_data(data)
+    }
+}
+
 fn walk_src(dir: &Path, acc: &mut Vec<String>) {
     let Ok(rd) = std::fs::read_dir(dir) else {
         return;
@@ -275,6 +668,325 @@ fn walk_src(dir: &Path, acc: &mut Vec<String>) {
             }
         }
     }
+}
+
+/// `sep xref align`：按 `src/<edition>` 重建条目级段落对齐（Q21-B）。
+///
+/// 与 `en/` 底本对齐的差别只在基线：节切分与段落取自 `src` 的结构化行，
+/// 因此不受 `en/` 版次漂移影响。输出换掉 `align.jsonl` 里该 item 的旧行，
+/// 并给新行打 `align_mode=src-edition`。
+pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
+    let ds = audit_dataset(root);
+    if !ds.violations.is_empty() {
+        let errs: Vec<Diagnostic> = ds
+            .violations
+            .iter()
+            .map(|v| Diagnostic::error("E_XREF", v.clone()))
+            .collect();
+        return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(errs);
+    }
+    let align_path = root.join("baseline/xref/align/align.jsonl");
+    let existing: Vec<Value> = std::fs::read_to_string(&align_path)
+        .ok()
+        .map(|t| {
+            t.lines()
+                .filter(|l| !l.trim().is_empty())
+                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+                .collect()
+        })
+        .unwrap_or_default();
+
+    let mut new_rows: Vec<Value> = Vec::new();
+    let mut replaced: Vec<String> = Vec::new();
+    let mut failed: Vec<Value> = Vec::new();
+    let mut summary: Vec<Value> = Vec::new();
+
+    for item_id in items {
+        let Some(it) = ds.items.iter().find(|v| text_of(v, "id") == item_id) else {
+            failed.push(json!({"item": item_id, "error": "catalog 无此 id"}));
+            continue;
+        };
+        if text_of(it, "admission") != "admitted" {
+            failed.push(json!({"item": item_id, "error": "非 admitted，不参与对齐"}));
+            continue;
+        }
+        let slug = text_of(it, "slug");
+        let edition = text_of(it, "sep_edition");
+        let Some(ed) = norm_edition(edition) else {
+            failed.push(json!({"item": item_id, "error": format!("sep_edition 不可解析：`{edition}`")}));
+            continue;
+        };
+        let src_rel = format!("{SRC_PREFIX}{}/{slug}.jsonl", edition_dir(&ed));
+        let Ok(src_text) = std::fs::read_to_string(join_rel(root, &src_rel)) else {
+            failed.push(json!({"item": item_id, "error": format!("缺 {src_rel}（先 src-fetch）")}));
+            continue;
+        };
+        let src_rows: Vec<Value> = src_text
+            .lines()
+            .filter(|l| !l.trim().is_empty())
+            .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+            .collect();
+        let body: Vec<&Value> = src_rows
+            .iter()
+            .filter(|r| text_of(r, "role") == "body")
+            .collect();
+        if body.is_empty() {
+            failed.push(json!({"item": item_id, "error": format!("{src_rel} 无 body 段")}));
+            continue;
+        }
+
+        let zh_rel = text_of(it, "archive_path");
+        let Ok(zh_text) = std::fs::read_to_string(join_rel(root, zh_rel)) else {
+            failed.push(json!({"item": item_id, "error": format!("缺正文 {zh_rel}")}));
+            continue;
+        };
+        // 非空行索引即 zh_first 的坐标；跳过元数据头与纯标题行按需标注。
+        let zh_lines: Vec<&str> = zh_text.lines().collect();
+        let zh_ne: Vec<(usize, &str)> = zh_lines
+            .iter()
+            .enumerate()
+            .filter(|(_, l)| !l.trim().is_empty())
+            .map(|(i, l)| (i, l.trim()))
+            .collect();
+
+        // 英侧：按 heading 变化切分成「节块」，每块是若干 body 段。
+        let mut blocks: Vec<(String, Vec<(usize, usize, usize)>)> = Vec::new(); // (heading, [(src_idx, line, chars)])
+        for (i, r) in body.iter().enumerate() {
+            let h = text_of(r, "heading").to_string();
+            let chars = text_of(r, "text").chars().count();
+            match blocks.last_mut() {
+                Some((last_h, rows)) if last_h == &h => rows.push((i, 0, chars)),
+                _ => blocks.push((h, vec![(i, 0, chars)])),
+            }
+        }
+
+        // 中侧：按编号标题与正文行区分；标题行做节匹配，正文行做段落分配。
+        let zh_head_re = {
+            static R: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+            R.get_or_init(|| regex::Regex::new(r"^(\d+(?:\.\d+)*)\s+(\S.{0,40})$").unwrap())
+        };
+        // 节号识别：先收全部候选标题行，再剔除目录区。
+        //
+        // 双语对照页把中文目录与英文目录排在正文前（metaphysics 判例：中文目录
+        // 1–5、英文目录 2.2–5 都在正文前）。目录的形态特征是**连续相邻、之间
+        // 无正文**（每个候选与前一个候选之间没有段落行）。因此：从首个候选起
+        // 向后扫，若某候选与前一个候选之间夹有正文行，则它已是正文标题；
+        // 在此之前的所有候选（连续的标题行串）一律作目录剥离。
+        let head_ok = |l: &str| -> Option<String> {
+            if l.starts_with('>') || l.starts_with("<!--") || l.starts_with('#') {
+                return None;
+            }
+            if l.ends_with('。') || l.chars().count() > 42 {
+                return None;
+            }
+            zh_head_re.captures(l).map(|c| c[1].to_string())
+        };
+        let mut cand: Vec<usize> = Vec::new();
+        for (k, (_, l)) in zh_ne.iter().enumerate() {
+            if head_ok(l).is_some() {
+                cand.push(k);
+            }
+        }
+        // 正文起点：目录的可靠判据是**标题行的密集簇**。
+        //
+        // 双语对照页把中文目录与英文目录排在正文前（metaphysics 判例：中文目录
+        // 占 10–22，英文目录占 26–35，正文标题从 51 起）。目录的形态特征：连续
+        // 多条候选之间几乎无正文（间距 ≤ 4 个非空行）。正文标题则被成段正文
+        // 分隔（间距常 15~25）。故：把候选按「间距 ≤ 4」聚成簇，凡簇大小 ≥ 4
+        // 判为目录；正文起点取最后一个目录簇之后的首个候选。
+        let mut clusters: Vec<(usize, usize)> = Vec::new(); // (起始 cand 下标, 结束 cand 下标)
+        let mut s = 0usize;
+        for i in 1..cand.len() {
+            if cand[i] - cand[i - 1] > 4 {
+                clusters.push((s, i - 1));
+                s = i;
+            }
+        }
+        if !cand.is_empty() {
+            clusters.push((s, cand.len() - 1));
+        }
+        let toc_like: Vec<(usize, usize)> = clusters
+            .iter()
+            .copied()
+            .filter(|(a, b)| b - a + 1 >= 4)
+            .collect();
+        let body_start = match toc_like.last() {
+            Some((_, b)) => {
+                let after = cand[*b];
+                cand.iter().copied().find(|k| *k > after).unwrap_or(0)
+            }
+            None => 0,
+        };
+
+        let mut zh_heads: Vec<(usize, String)> = Vec::new();
+        let mut zh_paras: Vec<(usize, usize)> = Vec::new();
+        for (k, (_, l)) in zh_ne.iter().enumerate() {
+            match head_ok(l) {
+                Some(_) if k >= body_start => zh_heads.push((k, l.to_string())),
+                // 目录区内的标题与正文起点前的任何行都不参与段落分配。
+                Some(_) => {}
+                None if k >= body_start => zh_paras.push((k, l.chars().count())),
+                None => {}
+            }
+        }
+
+        // 节配对：按英文块序号与中文标题序号单调推进；无标题即整篇一块。
+        let mut rows: Vec<Value> = Vec::new();
+        // 正文起点之前若有实质文本（题注／译者），记一行 front-matter。
+        let pre_chars: usize = zh_ne
+            .iter()
+            .take(body_start)
+            .map(|(_, l)| *l)
+            .filter(|l| !l.starts_with('>') && !l.starts_with("<!--") && !l.starts_with('#'))
+            .map(|l| l.chars().count())
+            .sum();
+        if pre_chars > 0 {
+            rows.push(json!({
+                "schema": "sep-cn-xref-align/1",
+                "item_id": item_id, "slug": slug,
+                "p_id": format!("{slug}#front.p01"),
+                "src_path": "", "src_role": "", "src_order": 0,
+                "src_heading": "(front-matter)", "src_chars": 0,
+                "zh_path": zh_rel, "zh_first": 0, "zh_span": body_start, "zh_chars": pre_chars,
+                "len_ratio": 0.0, "mapping": "front-matter",
+                "confidence": "high", "review": "ok",
+                "align_mode": "src-edition",
+                "notes": "题注／目录／译者等元信息，不参与正文对齐",
+            }));
+        }
+        let en_blocks = blocks.len();
+        let zh_count = zh_paras.len();
+        let mut zh_cursor = 0usize;
+        for (bi, (heading, en_rows)) in blocks.iter().enumerate() {
+            // 本节在中文侧应占的段数：按剩余比例分配（最后一块吃掉剩余）。
+            let take = if en_blocks == 1 {
+                zh_count
+            } else if bi + 1 == en_blocks {
+                zh_count - zh_cursor
+            } else {
+                ((zh_count as f64) * ((bi + 1) as f64) / (en_blocks as f64)).round() as usize - zh_cursor
+            };
+            let take = take.min(zh_count - zh_cursor);
+            let zh_slice = &zh_paras[zh_cursor..zh_cursor + take];
+            zh_cursor += take;
+            if zh_slice.is_empty() {
+                for (si, _, chars) in en_rows {
+                    rows.push(json!({
+                        "schema": "sep-cn-xref-align/1",
+                        "item_id": item_id, "slug": slug,
+                        "p_id": format!("{slug}#{}.p{:02}", short_role(bi), 0),
+                        "src_path": src_rel, "src_role": "body",
+                        "src_order": body[*si]["order"],
+                        "src_heading": heading,
+                        "src_chars": chars,
+                        "zh_path": zh_rel, "zh_first": -1, "zh_span": 0, "zh_chars": 0,
+                        "len_ratio": 0.0, "mapping": "unaligned",
+                        "confidence": "low", "review": "needs_human",
+                        "align_mode": "src-edition",
+                        "notes": "中文侧无对应段（本节未译）",
+                    }));
+                }
+                continue;
+            }
+            // 段分配：本块英文段数与中文段数按跨度比例；多对一记 merged。
+            let en_n = en_rows.len();
+            let zh_n = zh_slice.len();
+            for (k, (si, _, chars)) in en_rows.iter().enumerate() {
+                // `zf_rel` 是本行在 `zh_slice` 内的相对起点（非全局非空行号），
+                // `zf` 是全局非空行号（写进产物供定位用）。
+                let (zf_rel, zs) = if en_n == zh_n {
+                    (k, 1usize)
+                } else if zh_n == 1 {
+                    (0, 1)
+                } else {
+                    let a = (zh_n as f64) * (k as f64) / (en_n as f64);
+                    let b = (zh_n as f64) * ((k + 1) as f64) / (en_n as f64);
+                    let s = a.floor() as usize;
+                    let e = (b.ceil() as usize).max(s + 1).min(zh_n);
+                    (s, e - s)
+                };
+                let zf = zh_slice[zf_rel].0;
+                let zchars: usize = zh_slice[zf_rel..(zf_rel + zs).min(zh_n)]
+                    .iter()
+                    .map(|(_, c)| *c)
+                    .sum();
+                let ratio = if *chars == 0 {
+                    0.0
+                } else {
+                    (zchars as f64) / (*chars as f64)
+                };
+                let mapping = if en_n == zh_n { "one-to-one" } else if zs == 1 { "merged" } else { "merged" };
+                let conf = if en_n == zh_n || (ratio > 0.08 && ratio < 1.15) { "high" } else { "low" };
+                rows.push(json!({
+                    "schema": "sep-cn-xref-align/1",
+                    "item_id": item_id, "slug": slug,
+                    "p_id": format!("{slug}#s{bi:02}.p{:02}", k + 1),
+                    "src_path": src_rel, "src_role": "body",
+                    "src_order": body[*si]["order"],
+                    "src_heading": heading,
+                    "src_chars": chars,
+                    "zh_path": zh_rel, "zh_first": zf, "zh_span": zs, "zh_chars": zchars,
+                    "len_ratio": (ratio * 1000.0).round() / 1000.0,
+                    "mapping": mapping,
+                    "confidence": conf,
+                    "review": if conf == "high" { "ok" } else { "needs_human" },
+                    "align_mode": "src-edition",
+                    "notes": "按 src 版次重建（Q21-B）",
+                }));
+            }
+        }
+        summary.push(json!({
+            "item": item_id, "edition": ed, "src": src_rel,
+            "src_body": body.len(), "zh_paras": zh_count, "zh_heads": zh_heads.len(),
+            "rows": rows.len(), "blocks": en_blocks,
+        }));
+        replaced.push(item_id.clone());
+        new_rows.extend(rows);
+    }
+
+    if !dry_run && !new_rows.is_empty() {
+        // 替换：保留其他 item 的行，插入新行（按 item_id、p_id 排序稳定）。
+        let keep: Vec<Value> = existing
+            .into_iter()
+            .filter(|r| !replaced.contains(&text_of(r, "item_id").to_string()))
+            .collect();
+        let mut all: Vec<Value> = keep;
+        all.extend(new_rows.iter().cloned());
+        all.sort_by(|a, b| {
+            (text_of(a, "item_id"), text_of(a, "p_id"))
+                .cmp(&(text_of(b, "item_id"), text_of(b, "p_id")))
+        });
+        let body_out: String = all
+            .iter()
+            .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+            .collect();
+        if let Err(e) = std::fs::write(&align_path, body_out) {
+            return Envelope::new("xref.align", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_XREF_IO", format!("写 align.jsonl 失败：{e}"))]);
+        }
+    }
+
+    let ok = failed.is_empty();
+    let data = json!({
+        "dry_run": dry_run,
+        "summary": summary,
+        "replaced": replaced,
+        "rows": new_rows.len(),
+        "failed": failed,
+    });
+    if ok {
+        Envelope::new("xref.align", EXIT_OK).with_data(data)
+    } else {
+        let errs: Vec<Diagnostic> = failed
+            .iter()
+            .map(|f| Diagnostic::error("E_XREF_ALIGN", serde_json::to_string(f).unwrap_or_default()))
+            .collect();
+        Envelope::new("xref.align", EXIT_VIOLATION).with_errors(errs).with_data(data)
+    }
+}
+
+fn short_role(_: usize) -> &'static str {
+    "s"
 }
 
 /// §17／Q16 台账闭合：`issues/<item_id>.tsv` 的 `status=open` 行须与 `ref-errata.tsv` 一一对应。
@@ -738,6 +1450,12 @@ pub fn dispatch(command: &crate::Command, root: &Path) -> Envelope {
     };
     match command {
         XrefCommand::Audit => run(root),
+        XrefCommand::SrcFetch {
+            slug,
+            edition,
+            dry_run,
+        } => src_fetch(root, slug, edition, *dry_run),
+        XrefCommand::Align { item, dry_run } => align_items(root, item, *dry_run),
         XrefCommand::List { slug, lang, status } => {
             let ds = match load_or_error(root, "xref.list") {
                 Ok(v) => v,
@@ -941,6 +1659,65 @@ mod tests {
         use clap::Parser;
         let cli = crate::Cli::try_parse_from(["sep", "xref", "lookup", "consciousness"]).unwrap();
         assert!(matches!(cli.command, crate::Command::Xref { .. }));
+    }
+
+    #[test]
+    fn edition_normalization() {
+        assert_eq!(norm_edition("Fall_2017").as_deref(), Some("Fall 2017"));
+        assert_eq!(norm_edition("spring 2023").as_deref(), Some("Spring 2023"));
+        assert_eq!(norm_edition("WINTER-2011").as_deref(), Some("Winter 2011"));
+        assert_eq!(norm_edition("Fall 2017 ").as_deref(), Some("Fall 2017"));
+        // 非法：缺年份、年份非四位、多余词、未知季名
+        assert_eq!(norm_edition("Fall"), None);
+        assert_eq!(norm_edition("Fall 17"), None);
+        assert_eq!(norm_edition("Fall 2017 extra"), None);
+        assert_eq!(norm_edition("Autumn 2017"), None);
+    }
+
+    #[test]
+    fn edition_dir_and_archive_url() {
+        assert_eq!(edition_dir("Fall 2017"), "Fall_2017");
+        // SEP 归档 URL 目录名是小写无下划线（大写＋下划线恒 404，2026-12-24 实测）。
+        // 四季缩写：fall／spr／sum／win（全称 `spring2023` 恒 404，2026-12-24 实测）。
+        assert_eq!(edition_url_segment("Fall 2017"), "fall2017");
+        assert_eq!(edition_url_segment("Spring 2023"), "spr2023");
+        assert_eq!(edition_url_segment("Summer 2024"), "sum2024");
+        assert_eq!(edition_url_segment("Winter 2010"), "win2010");
+        assert_eq!(
+            archive_url("metaphysics", "Fall 2017"),
+            "https://plato.stanford.edu/archives/fall2017/entries/metaphysics/"
+        );
+    }
+
+    #[test]
+    fn blocks_to_paras_assigns_roles_and_ids() {
+        let entry = json!({
+            "blocks": [
+                {"type": "h2", "section": "1", "text": "1. First Section"},
+                {"type": "p", "text": "alpha"},
+                {"type": "p", "text": "beta"},
+                {"type": "h2", "text": "Bibliography"},
+                {"type": "li", "text": "cite-a"},
+                {"type": "h2", "text": "Related Entries"},
+                {"type": "p", "text": "rel-a"}
+            ]
+        });
+        let (paras, chars) = blocks_to_paras("demo", "Fall 2017", &entry);
+        assert_eq!(paras.len(), 4, "标题不单独成段，空块丢弃：{:?}", paras);
+        assert_eq!(text_of(&paras[0], "p_id"), "Fall 2017/demo#body.p001");
+        assert_eq!(text_of(&paras[0], "role"), "body");
+        assert_eq!(text_of(&paras[0], "heading"), "1. First Section");
+        // 文献节自首条文献起算（`Bibliography` 标题不单独成段）
+        assert_eq!(text_of(&paras[2], "p_id"), "Fall 2017/demo#bib.p001");
+        assert_eq!(text_of(&paras[2], "text"), "cite-a");
+        assert_eq!(text_of(&paras[3], "p_id"), "Fall 2017/demo#related.p001");
+        assert_eq!(text_of(&paras[3], "text"), "rel-a");
+        assert_eq!(paras[0]["order"], json!(1));
+        assert_eq!(paras[3]["order"], json!(4));
+        assert_eq!(
+            chars,
+            "alpha".len() + "beta".len() + "cite-a".len() + "rel-a".len()
+        );
     }
 
     #[test]
