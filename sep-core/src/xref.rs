@@ -2057,10 +2057,11 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
         dim_edition_traceability(it, root),
     ];
 
-    // §17.1：总分 = Σ(权重×维度得分)，缺数据的维度按 0 计入——**不做归一**，
-    // 否则「无据」会被换算成高分，违背 §17.3 可复算语义。另记 `scored_weight`
-    // （可算权重）与 `normalized_total`（可算权重下的 100 分制折算）供诊断，
-    // 二者皆为辅助字段，`total`／`tier` 恒按 §17.1 原式。
+    // §17.1：`total` = Σ(维度得分)，缺数据的维度按 0 计入（原始分，不归一）；
+    // `raw_total` 与 `total` 同值，保留旧字段名便于反算对照。
+    // §17.4（Q23 裁定 2026-12-25）：非中文按可算权重归一 —— `normalized_total`
+    // = total / scored_weight × 100，**`tier` 用 normalized_total 分层**；中文 35 条
+    // 可算权重为 100，两值相等，分层结果不变。
     let raw: f64 = dims.iter().map(|d| d.score).sum();
     let scored_weight: f64 = dims.iter().filter(|d| d.computable).map(|d| d.weight).sum();
     let total = (raw * 100.0).round() / 100.0;
@@ -2091,8 +2092,9 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
         "lang": lang,
         "total": total,
         "scored_weight": (scored_weight * 100.0).round() / 100.0,
+        "raw_total": total,
         "normalized_total": normalized,
-        "tier": score_tier(total),
+        "tier": score_tier(normalized),
         "dims": dims.iter().map(DimScore::to_json).collect::<Vec<_>>(),
         "unscored": unscored,
     })
@@ -3132,9 +3134,14 @@ mod tests {
         assert_eq!(dims[6]["score"].as_f64().unwrap(), 10.0, "底本={}", dims[6]["basis"]);
         // 完整性：字符比带内 12 + 节覆盖 2/2=5 + 文献节 3 = 20。
         assert_eq!(dims[1]["score"].as_f64().unwrap(), 20.0, "完整性={}", dims[1]["basis"]);
-        // 合计 25+20+0+0+8+10+10 = 73 → tier b。
+        // 合计 25+20+0+0+8+10+10 = 73（原始分）；该夹具术语／人名两维无源（可算权重 75），
+        // 依 §17.4 按可算权重归一：73/75×100 = 97.33 → tier ex。
         assert_eq!(total, 73.0, "total={total} dims={dims:?}");
-        assert_eq!(row["tier"].as_str().unwrap(), "b");
+        let normalized = row["normalized_total"].as_f64().unwrap();
+        assert_eq!(normalized, 97.33, "normalized={normalized}");
+        assert_eq!(row["scored_weight"].as_f64().unwrap(), 75.0);
+        // §17.4：`tier` 按 normalized_total 分层（73 原始分归一后进 ex 段）。
+        assert_eq!(row["tier"].as_str().unwrap(), "ex");
         let unscored = row["unscored"].as_array().unwrap();
         assert!(unscored.iter().any(|u| u["dim"] == "terminology"), "术语缺源须入 unscored");
         assert!(unscored.iter().any(|u| u["dim"] == "persons"), "人名缺源须入 unscored");

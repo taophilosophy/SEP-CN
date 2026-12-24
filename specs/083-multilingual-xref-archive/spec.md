@@ -507,6 +507,26 @@ baseline/xref/
 
 - 逐条可复算（每维度给公式与数据源）；分层名单与 `score.jsonl` 一致；PDF 与 HTML 母版同源同版。
 
+### 17.4 非中文条目的可算权重归一（Q23 裁定，2026-12-25）
+
+§16 划定非中文不参与术语／人名／目录三表交叉，故七维中有**三维对非中文结构性不可算**：
+
+| 维度 | 权重 | 非中文为何不可算 |
+| --- | ---: | --- |
+| 结构可对齐性 | 10 | `align.jsonl` 仅中文 35 条有段落对齐（非中文只做 `para-index-nonzh` 索引） |
+| 术语一致性 | 15 | §16 不做 TBX 交叉 |
+| 人名一致性 | 10 | 同上 |
+
+因此非中文条目**按可算权重归一**（葡文当前可算 65 分权重）：
+
+- `score.jsonl` 每行同时给 `total`（原始分，未归一）、`scored_weight`（该条可算权重之和）与 `normalized_total = total / scored_weight × 100`；
+- **分层（十级）用 `normalized_total`**，`total` 保留供反算与跨语种对照；
+- 中文 35 条可算权重为 100，`normalized_total == total`，不受此条影响；
+- 日文样本仅 1 条（`moral-responsibility`），完整性按 §18 Q15 只计「节覆盖率＋文献节」，字符比维度不设；
+- 每个不可算维度记 `score=0` 并进 `unscored`，`missing` 字段必须写明「为何不可算」（如「§16 边界：非中文不做 TBX 交叉」），**禁止静默记 0**（§17.3 逐条可复算）。
+
+> 实测依据：2026-12-25 对已通读 60 条试算，`structure` 缺 60/60、`terminology`／`persons` 各缺 25/25（葡文部分），`scored_weight` 恒 65；60 条 `total` 46.0–84.52，分层见 `baseline/xref/eval/score.jsonl`。
+
 ## 18 裁定记录（Q8–Q11，2026-12-23 用户答复）
 
 - **Q8 版次未知**：按**译文发布时间＋文内信息**推断（题注 `archives/…` URL ＞ 译者说明所引版次 ＞ 文内「首版／修订」日期 ＞ 发布时点对应的最近归档版次），推定结果标 `edition_inferred=true` 与 `edition_basis`；不得简单套用「最新版」。
