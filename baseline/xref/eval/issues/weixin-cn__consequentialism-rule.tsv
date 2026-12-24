@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 consequentialism-rule#d.p01	structure	首段把「以下是…2015年11月版本」「译者分工」「新年献译系列第一次推送」与原文链接、首版／修订日期并入正文，且「本次推送…共有四次」一句重复两次	通读单 d.p01	已删重复句并拆出前置段（front-matter）	closed
 consequentialism-rule#d.p07	structure	正文段内嵌整套目录（中文 1–9 节及 6.1–6.3，紧接又列英文 Actual versus Expected Good…Related Entries），未单列	通读单 d.p07（ratio 2.042）	已剥离中英目录块，对齐行 134→118、未配对 0	closed
 consequentialism-rule#d.p07	align	目录块被当正文，DP 自第 1 节起累计偏移（d.p37↔utility、d.p43↔diminishing marginal utility）	对齐表	已重跑；dp-1:1 90／118，残留 1 段级偏移待核	open

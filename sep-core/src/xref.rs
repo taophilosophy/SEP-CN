@@ -36,6 +36,19 @@ const REASONS: &[&str] = &[
     "other",
 ];
 const SELF_MARKERS: &[&str] = &["taophilosophy/sep-cn", "rivensa/sep-cn", "taophilosophy.github.io"];
+/// 逐段问题台账（每条 admitted 一份，可选；有则须与其 `ref-errata` 行闭合）。
+const ISSUES_PREFIX: &str = "baseline/xref/eval/issues/";
+/// 跨条勘误交接表（Q16）；`status=open` 行须与 issues 台账一一对应。
+const REF_ERRATA_REL: &str = "baseline/xref/eval/ref-errata.tsv";
+/// 版次原文标准化索引（§13.2／Q10）：`status=OK` 的 `path` 须存在，盘上不得有未登记文件。
+const SRC_MANIFEST_REL: &str = "baseline/xref/src/manifest.jsonl";
+const SRC_PREFIX: &str = "baseline/xref/src/";
+const REFETCH_POLICIES: &[&str] = &["allow", "approval_required", "deny"];
+const ISSUE_HEAD: &[&str] = &["p_id", "type", "finding", "evidence", "suggestion", "status"];
+const ERRATA_HEAD: &[&str] = &[
+    "item_id", "slug", "lang", "p_id", "type", "defect", "basis", "handling", "disposition",
+    "handoff", "status", "date",
+];
 
 #[derive(Debug, Subcommand)]
 pub enum XrefCommand {
@@ -157,6 +170,224 @@ fn check_persons(v: &Value, item_id: &str, violations: &mut Vec<String>) {
         if text_of(p, "affiliation").trim().is_empty() {
             violations.push(format!("{item_id}: translator[{i}] 缺 affiliation（Q2 口径）"));
         }
+    }
+}
+
+/// 读取 TSV（制表符分隔、无引号转义）：返回 (表头, 数据行)。首行 BOM 不得存在（ADR-0121 体例）。
+fn read_tsv(path: &Path) -> Result<(Vec<String>, Vec<Vec<String>>), String> {
+    let bytes = std::fs::read(path).map_err(|e| format!("{}: {e}", path.display()))?;
+    if bytes.starts_with(&[0xEF, 0xBB, 0xBF]) {
+        return Err(format!("{}: 首字节为 UTF-8 BOM（须去 BOM）", path.display()));
+    }
+    let text = String::from_utf8(bytes).map_err(|e| format!("{}: 非 UTF-8：{e}", path.display()))?;
+    let mut lines = text.lines().filter(|l| !l.trim().is_empty());
+    let head = match lines.next() {
+        Some(h) => h.split('\t').map(|s| s.to_string()).collect(),
+        None => return Ok((Vec::new(), Vec::new())),
+    };
+    let rows = lines.map(|l| l.split('\t').map(|s| s.to_string()).collect()).collect();
+    Ok((head, rows))
+}
+
+fn field<'a>(head: &[String], row: &'a [String], name: &str) -> &'a str {
+    head.iter()
+        .position(|h| h == name)
+        .and_then(|i| row.get(i))
+        .map(String::as_str)
+        .unwrap_or("")
+}
+
+/// §13.4／Q10：`src/manifest.jsonl` 与实际 `src/**/*.jsonl` 双向闭合。
+fn audit_src_manifest(root: &Path, violations: &mut Vec<String>) {
+    let manifest = root.join(SRC_MANIFEST_REL);
+    if !manifest.is_file() {
+        violations.push(format!("缺 {SRC_MANIFEST_REL}（§13.2 版次原文索引）"));
+        return;
+    }
+    let Ok(text) = std::fs::read_to_string(&manifest) else {
+        violations.push(format!("读 {SRC_MANIFEST_REL} 失败"));
+        return;
+    };
+    let mut listed: BTreeMap<String, String> = BTreeMap::new();
+    for (i, line) in text.lines().filter(|l| !l.trim().is_empty()).enumerate() {
+        let v: Value = match serde_json::from_str(line) {
+            Ok(v) => v,
+            Err(e) => {
+                violations.push(format!("{SRC_MANIFEST_REL}:{i}: 非法 JSON：{e}"));
+                continue;
+            }
+        };
+        let id = text_of(&v, "id");
+        let status = text_of(&v, "status");
+        let rel = text_of(&v, "path");
+        let tag = if id.is_empty() {
+            format!("{SRC_MANIFEST_REL}:{i}")
+        } else {
+            format!("src-manifest:{id}")
+        };
+        if id.is_empty() {
+            violations.push(format!("{tag}: 缺 id"));
+        }
+        if text_of(&v, "edition").trim().is_empty() {
+            violations.push(format!("{tag}: 缺 edition"));
+        }
+        // 仅 `status=OK` 须有可读文件；其余（HTTP 404／NOPARAS）是显式登记的缺口。
+        if status == "OK" {
+            if rel.is_empty() {
+                violations.push(format!("{tag}: status=OK 须有 path"));
+            } else if !rel.starts_with(SRC_PREFIX) {
+                violations.push(format!("{tag}: path 须在 {SRC_PREFIX} 下（现 `{rel}`）"));
+            } else if !join_rel(root, rel).is_file() {
+                violations.push(format!("{tag}: path 指向的文件不存在 `{rel}`"));
+            } else {
+                listed.insert(rel.to_string(), id.to_string());
+            }
+        } else if !rel.is_empty() {
+            violations.push(format!("{tag}: status={status} 不应有 path（现 `{rel}`）"));
+        }
+    }
+    // 反向：盘上不得有 manifest 未登记的 src 分片（manifest.jsonl 自身除外）。
+    let mut files = Vec::new();
+    walk_src(&root.join(SRC_PREFIX), &mut files);
+    files.sort();
+    for f in files {
+        if !listed.contains_key(&f) {
+            violations.push(format!("孤立 src 分片（manifest 无对应 status=OK 条目）：{f}"));
+        }
+    }
+}
+
+fn walk_src(dir: &Path, acc: &mut Vec<String>) {
+    let Ok(rd) = std::fs::read_dir(dir) else {
+        return;
+    };
+    for entry in rd.flatten() {
+        let p = entry.path();
+        if p.is_dir() {
+            walk_src(&p, acc);
+        } else if p.is_file() {
+            let s = p.to_string_lossy().replace('\\', "/");
+            if let Some(pos) = s.find(SRC_PREFIX)
+                && s.ends_with(".jsonl")
+                && !s.ends_with("manifest.jsonl")
+            {
+                acc.push(s[pos..].to_string());
+            }
+        }
+    }
+}
+
+/// §17／Q16 台账闭合：`issues/<item_id>.tsv` 的 `status=open` 行须与 `ref-errata.tsv` 一一对应。
+///
+/// 键为 `(item_id, p_id, type, finding|defect)`——两份表对同一缺陷用不同列名（`finding` 与
+/// `defect`），逐字相等是 Q16「缺陷只登记、不改归档」的可复算证据。
+fn audit_errata_pairing(root: &Path, violations: &mut Vec<String>) {
+    let issues_dir = root.join(ISSUES_PREFIX);
+    let Ok(rd) = std::fs::read_dir(&issues_dir) else {
+        return;
+    };
+    let mut open_issues: BTreeSet<(String, String, String, String)> = BTreeSet::new();
+    let mut open_files = 0usize;
+    let mut paths: Vec<PathBuf> = rd.flatten().map(|e| e.path()).collect();
+    paths.sort();
+    for path in paths {
+        if path.extension().and_then(|e| e.to_str()) != Some("tsv") {
+            continue;
+        }
+        let item = path
+            .file_stem()
+            .and_then(|s| s.to_str())
+            .unwrap_or("")
+            .to_string();
+        open_files += 1;
+        let (head, rows) = match read_tsv(&path) {
+            Ok(v) => v,
+            Err(e) => {
+                violations.push(e);
+                continue;
+            }
+        };
+        if head != ISSUE_HEAD {
+            violations.push(format!(
+                "{item}: 表头须为 {}（现 `{}`）",
+                ISSUE_HEAD.join("／"),
+                head.join("／")
+            ));
+            continue;
+        }
+        for (i, row) in rows.iter().enumerate() {
+            if field(&head, row, "status") == "open" {
+                open_issues.insert((
+                    item.clone(),
+                    field(&head, row, "p_id").to_string(),
+                    field(&head, row, "type").to_string(),
+                    field(&head, row, "finding").to_string(),
+                ));
+            } else if row.len() != head.len() {
+                violations.push(format!("{item}: 第 {} 行字段数不符", i + 2));
+            }
+        }
+    }
+    let errata = root.join(REF_ERRATA_REL);
+    if !errata.is_file() {
+        if open_files > 0 {
+            violations.push(format!("缺 {REF_ERRATA_REL}（有 {open_files} 份 issues 台账）"));
+        }
+        return;
+    }
+    let (head, rows) = match read_tsv(&errata) {
+        Ok(v) => v,
+        Err(e) => {
+            violations.push(e);
+            return;
+        }
+    };
+    if head != ERRATA_HEAD {
+        violations.push(format!(
+            "{REF_ERRATA_REL}: 表头须为 {}（现 `{}`）",
+            ERRATA_HEAD.join("／"),
+            head.join("／")
+        ));
+        return;
+    }
+    let mut open_errata: BTreeSet<(String, String, String, String)> = BTreeSet::new();
+    let mut all_errata: BTreeSet<(String, String, String, String)> = BTreeSet::new();
+    for (i, row) in rows.iter().enumerate() {
+        if row.len() != head.len() {
+            violations.push(format!("{REF_ERRATA_REL}: 第 {} 行字段数不符", i + 2));
+            continue;
+        }
+        let key = (
+            field(&head, row, "item_id").to_string(),
+            field(&head, row, "p_id").to_string(),
+            field(&head, row, "type").to_string(),
+            field(&head, row, "defect").to_string(),
+        );
+        all_errata.insert(key.clone());
+        if field(&head, row, "status") == "open" {
+            open_errata.insert(key);
+        }
+    }
+    // 方向一：issues 的 `open`（本条未修）必须在 ref-errata 有对应行，不论其交接状态——
+    // `forwarded` 是交接领先于修复的合法态（如已写入 en-errata 而译本侧仍待改）。
+    for k in open_issues.difference(&all_errata) {
+        violations.push(format!(
+            "issues 台账 open 行未进 ref-errata：{} {} {}（{}）",
+            k.0,
+            k.1,
+            k.2,
+            k.3.chars().take(40).collect::<String>()
+        ));
+    }
+    // 方向二：ref-errata 仍标 `open` 的行不得在 issues 台账消失（防静默删项）。
+    for k in open_errata.difference(&open_issues) {
+        violations.push(format!(
+            "ref-errata open 行在 issues 台账无对应：{} {} {}（{}）",
+            k.0,
+            k.1,
+            k.2,
+            k.3.chars().take(40).collect::<String>()
+        ));
     }
 }
 
@@ -308,6 +539,13 @@ fn audit_dataset(root: &Path) -> Dataset {
         if adm == "rejected" && !REASONS.contains(&text_of(it, "reason_code")) {
             violations.push(format!("{tag}: rejected 须有合法 reason_code"));
         }
+        // §14 防复发：重抓策略对每一状态都须显式（admitted 亦须可判「能否自动重抓」）。
+        let policy = text_of(it, "refetch_policy");
+        if !REFETCH_POLICIES.contains(&policy) {
+            violations.push(format!(
+                "{tag}: refetch_policy 须为 allow／approval_required／deny（现 `{policy}`）"
+            ));
+        }
         let self_blob = format!(
             "{} {} {} {} {}",
             id,
@@ -384,6 +622,34 @@ fn audit_dataset(root: &Path) -> Dataset {
             violations.push(format!("孤立正文文件（catalog 无对应 admitted 条目）：{f}"));
         }
     }
+
+    // §12.4：同 slug ＋ 同译者集合不得有两条 admitted（同译者同一译文的重复收录）。
+    let mut dup_key: BTreeMap<(String, Vec<String>), String> = BTreeMap::new();
+    for it in &items {
+        if text_of(it, "admission") != "admitted" {
+            continue;
+        }
+        let mut names: Vec<String> = it
+            .get("translator")
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+            .map(|p| text_of(p, "name").trim().to_string())
+            .collect();
+        names.sort();
+        let key = (text_of(it, "slug").to_string(), names);
+        if let Some(prev) = dup_key.insert(key.clone(), text_of(it, "id").to_string()) {
+            violations.push(format!(
+                "duplicate：同 slug＋同译者集合出现两条 admitted（{} 与 {}）",
+                prev,
+                text_of(it, "id")
+            ));
+            let _ = key;
+        }
+    }
+
+    audit_src_manifest(root, &mut violations);
+    audit_errata_pairing(root, &mut violations);
 
     Dataset {
         sources,
@@ -619,11 +885,33 @@ mod tests {
             "admission": "admitted",
             "reason_code": "",
             "tier": "C",
-            "rights_note": "demo"
+            "rights_note": "demo",
+            "refetch_policy": "approval_required"
         });
         std::fs::write(
             dir.join(CATALOG_REL),
             format!("{}\n", serde_json::to_string(&item).unwrap()),
+        )
+        .unwrap();
+        std::fs::create_dir_all(dir.join("baseline/xref/src/Winter_2019")).unwrap();
+        std::fs::write(
+            dir.join("baseline/xref/src/Winter_2019/consciousness.jsonl"),
+            "{\"schema\":\"sep-cn-xref-src/1\"}\n",
+        )
+        .unwrap();
+        std::fs::write(
+            dir.join(SRC_MANIFEST_REL),
+            format!(
+                "{}\n",
+                serde_json::to_string(&json!({
+                    "id": "pt-demo__consciousness",
+                    "slug": "consciousness",
+                    "edition": "Winter 2019",
+                    "status": "OK",
+                    "path": "baseline/xref/src/Winter_2019/consciousness.jsonl"
+                }))
+                .unwrap()
+            ),
         )
         .unwrap();
         dir
@@ -653,5 +941,90 @@ mod tests {
         use clap::Parser;
         let cli = crate::Cli::try_parse_from(["sep", "xref", "lookup", "consciousness"]).unwrap();
         assert!(matches!(cli.command, crate::Command::Xref { .. }));
+    }
+
+    #[test]
+    fn audit_flags_duplicate_admitted() {
+        let root = temp_root("dup");
+        let p = root.join(CATALOG_REL);
+        let line = std::fs::read_to_string(&p).unwrap();
+        let mut second: Value = serde_json::from_str(line.trim()).unwrap();
+        second["id"] = json!("pt-demo__consciousness-2");
+        second["url"] = json!("https://example.org/demo2");
+        // 同一成年人 slug＋同译者集合的第二条 admitted 须判重。
+        second["slug"] = json!("consciousness");
+        let text_rel = "baseline/xref/texts/pt/consciousness--pt-demo-2.md";
+        let body = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness-2\"} -->\n\n# Consciência\n";
+        std::fs::write(root.join(text_rel), body).unwrap();
+        second["archive_path"] = json!(text_rel);
+        second["norm_sha256"] = json!(crate::hex_lower(Sha256::digest(body.as_bytes())));
+        let all = format!("{}{}\n", line, serde_json::to_string(&second).unwrap());
+        std::fs::write(&p, all).unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "重复 admitted 未被拦下");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn audit_flags_missing_refetch_policy() {
+        let root = temp_root("policy");
+        let p = root.join(CATALOG_REL);
+        let s = std::fs::read_to_string(&p).unwrap().replace(",\"refetch_policy\":\"approval_required\"", "");
+        std::fs::write(&p, s).unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "admitted 缺 refetch_policy 未被拦下");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn audit_flags_src_manifest_orphan() {
+        let root = temp_root("src");
+        std::fs::create_dir_all(root.join("baseline/xref/src/Winter_2019")).unwrap();
+        std::fs::write(
+            root.join("baseline/xref/src/Winter_2019/concepts.jsonl"),
+            "{\"schema\":\"sep-cn-xref-src/1\"}\n",
+        )
+        .unwrap();
+        std::fs::write(
+            root.join(SRC_MANIFEST_REL),
+            format!(
+                "{}\n",
+                serde_json::to_string(&json!({
+                    "id": "pt-demo__consciousness",
+                    "slug": "consciousness",
+                    "edition": "Winter 2019",
+                    "status": "OK",
+                    "path": "baseline/xref/src/Winter_2019/consciousness.jsonl"
+                }))
+                .unwrap()
+            ),
+        )
+        .unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "manifest 指向缺失文件、盘上孤立文件未被拦下");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn audit_flags_issues_errata_mismatch() {
+        let root = temp_root("errata");
+        std::fs::create_dir_all(root.join("baseline/xref/eval/issues")).unwrap();
+        std::fs::write(
+            root.join("baseline/xref/eval/issues/pt-demo__consciousness.tsv"),
+            "p_id\ttype\tfinding\tevidence\tsuggestion\tstatus\n\
+             consciousness#pt.p001\ttypo\t误字\t-\t-\topen\n",
+        )
+        .unwrap();
+        std::fs::write(
+            root.join(REF_ERRATA_REL),
+            format!(
+                "{}\n",
+                ERRATA_HEAD.join("\t")
+            ),
+        )
+        .unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "issues open 行无 ref-errata 对应未被拦下");
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

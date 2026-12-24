@@ -848,3 +848,13 @@
 | r/reduction-biology | b/biology-developmental/ | `#NorStaPhePla` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/biology-developmental/index.html` 无 `NorStaPhePla`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
 | r/reduction-biology | s/scientific-reduction/ | `#ModSciRedMin` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/scientific-reduction/index.html` 无 `ModSciRedMin`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
 | t/two-dimensional-semantics-objections-2d | e/experimental-philosophy/ | `#ArguDive` | ③锚点目标缺失（上游自身死锚） | 不猜改；`en/` 忠实照录 | 链接形态，无需译注 | `html/experimental-philosophy/index.html` 无 `ArguDive`；2026-12-18 现网仍无；壳仓 ignore 已登记 |
+
+## 二十八、2026-12-24 083 译本对照新发现（disagreement 同页人名拼写矛盾）
+
+> 来源：083 多语种译本对照通读（`specs/083-multilingual-xref-archive`，葡文第一批 12 条，`results/p15-pt-wave2-2026-12-24.md`）。葡文 SIF 译本 `disagreement#pt.p164` 照录源文拼写 `Jelhe`／`Lasonen-Arnio`；回源核证：`en/d/disagreement.md` L309 正文作 `Jelhe`（应为 `Jehle`）、`Lasonen-Arnio`（应为 `Lasonen-Aarnio`），而同文 L644 脚注 `[^jehle-2009]` 文献条作 `Jehle, David and Brandon Fitelson`——**同页自相矛盾**，属旧口径四类之②；`html/disagreement/index.html` 原始钉同形（`Fitelson and Jelhe`／`Lasonen-Arnio`），确认是上游缺陷而非转换层引入。
+
+| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| disagreement | 正文（`en/d/disagreement.md` L309；`html/disagreement/index.html` 同形） | `Fitelson and Jelhe 2009`；`Lasonen-Arnio (2013)` | ②同页自相矛盾（同文脚注 `[^jehle-2009]` 作 `Jehle, David and Brandon Fitelson`；`Lasonen-Aarnio` 为该学者通行拼法，同文 §「Disagreement and Evidential Attenuation」文献亦作 `Lasonen-Aarnio`） | `Jehle`／`Lasonen-Aarnio` | 待 `zh/d/disagreement.md` 译该段时按参考读法呈现并加译注（上游原文如此，系拼写之误） | 页内对照（L309 正文 ↔ L644 脚注）＋`html/` 原始钉同形，2026-12-24 |
+
+**处置**：`html/` 冻结（ADR-0062）、`en/` 忠实照录，故两处人名不改；本表仅登记缺陷与参考读法。083 侧对应 `baseline/xref/eval/ref-errata.tsv` 第 359 行 `handoff=en-errata` 已由本次登记承接。

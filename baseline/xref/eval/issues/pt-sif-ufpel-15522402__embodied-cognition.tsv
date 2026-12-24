@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 embodied-cognition#pt.p001	meta	标题行把分部序号“(V)”、标题与脚注星号“*”黏连，且整行作为正文段参与对齐	md 第7行“(V) Cognição Corporificada*”	标题、序号、星号分离	open
 embodied-cognition#pt.p005	residue	英文授权声明整段未译（“The following is the translation of the entry on Embodied Cognition…”），且夹在正文之间	md 第19行	译出或移入前置元信息	open
 embodied-cognition#pt.p003	structure	脚注1（p004）与英文授权声明（p005）插在正文句中，把“...explorar”与“as mecânicas do processamento cognitivo.”切成两段	md 第13–22行；p003 末“explorar”／p006 开头“as mecânicas”	脚注与声明移出正文流，恢复整句	open

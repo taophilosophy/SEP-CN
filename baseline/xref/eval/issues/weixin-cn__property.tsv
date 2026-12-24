@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 property#sx.p01	structure	首段把「作者／译者／原文链接／译者说明四条」与导言正文并成一段	旧通读单 sx.p01（ratio 1.169）	已在「导言」处拆开，正文独立	closed
 property#s5.p01	structure	「证成：自由与后果」小节标题内嵌正文首句（ratio 0.03）	通读单 s5.p01	拆为独立标题段	open
 property#s1.p01	align	中文首段极长（ratio 4.707），覆盖英文 §1 多数段；中译按句成段、英文按段成段，53 行覆盖 185 段	对齐表	属正常合段而非漏译，按「行」通读即可	closed

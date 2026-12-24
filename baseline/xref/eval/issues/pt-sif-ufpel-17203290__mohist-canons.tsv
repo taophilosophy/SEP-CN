@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 mohist-canons#pt.p001	meta	标题行“(III) Câ nones Moístas23”把分部序号“(III)”与脚注号“23”黏在标题上，标题作为正文段对齐	md 第7行	标题、分部序号、脚注号分离	open
 mohist-canons#pt.p002	typo	全篇变音符被PDF抽取拆开（221/266 段，83%）：“Câ nones”“sã o”“ç õ es”“tó picos”“sé culo”“filó sofo”“bià n 辯”“zhò ng 中”“lè i 類”“mà o 貌”	md p002 起全篇	批量修复“字母＋空格＋变音符”黏连	open
 mohist-canons#pt.p003	residue	脚注23（翻译出处）与脚注24（“Cânones”释义）合成一段，且整段英文授权声明（“The following is the translation of the entry on Mohist Canons…”）未译	md 第13行	拆分脚注并译出授权声明	open

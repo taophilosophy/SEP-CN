@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 computational-mind#pt.p001	meta	标题行把分部序号“(II)”、标题与脚注星号“*”黏连，且整行作为正文段参与对齐	md 第7行“(II) A Teoria Computacional da Mente*”	标题、序号、星号分离	open
 computational-mind#pt.p002	structure	脚注1（连同英文授权声明）插在正文句中，把“Mais recentemente,”与“tem sido pressionada por vários paradigmas rivais.”切成两段	p002 末“Mais recentemente,”／p003 脚注与声明／p004 开头“tem sido pressionada”	脚注移出正文流，恢复整句	open
 computational-mind#pt.p003	residue	英文授权声明整段未译（“The following is the translation of the entry on The Computational Theory of Mind…”），与脚注1同段	md 第13行	译出或移入前置元信息	open

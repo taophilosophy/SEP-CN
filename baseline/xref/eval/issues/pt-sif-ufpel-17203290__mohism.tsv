@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 mohism#pt.p001	meta	标题行“(I) Moísmo1”把分部序号“(I)”与脚注号“1”黏连，且标题作为正文段参与对齐	md 第7行	标题、分部序号、脚注号分离	open
 mohism#pt.p002	typo	全篇变音符被PDF抽取拆开（282/362 段，78%）：“sã o”“ç õ es”“filosó fico”“sé culo”“tó picos”“nã o”“també m”“começ am”“bià n 辯	 md p002 起全篇	批量修复“字母＋空格＋变音符”黏连	open
 mohism#pt.p003	structure	脚注1被切成3段（p003–p005），随后p006整段英文授权声明插入，把正文p002“…papel fundamental na”与p007“articulação e formação…”拆成两段	md 第13–22行；src p001	脚注合并移出正文流，恢复p002+p007整句	open

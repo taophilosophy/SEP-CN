@@ -1,4 +1,4 @@
-﻿p_id	type	finding	evidence	suggestion	status
+p_id	type	finding	evidence	suggestion	status
 emotion#pt.p001	meta	标题行“(VI) Emoção*”把卷内序号“(VI)”、书名“Emoção”与脚注星号“*”黏连，且与归档首行标题“# Emoção”重复	md 第6行；src 第3、5行	序号、标题、脚注星号分离，删除重复标题	open
 emotion#pt.p002	structure	英文授权声明(p004)与脚注1(p003)插在 p002/p005 之间，把正文首段切成两段：p002 止于“alergia comportamentalista”，p005 以“a estados mentais internos”续句	md 第9–18行；src 第11–17行	合并 p002+p005，脚注与授权声明移出正文流	open
 emotion#pt.p009	structure	PDF 分页把正文段落普遍切成句中断段，全篇79段为上一段续句（p009“experimentais de intuições”、p018、p037、p133、p230、p244、p260 等）	md 第30–31行及全篇	按句末标点合并跨页段落	open

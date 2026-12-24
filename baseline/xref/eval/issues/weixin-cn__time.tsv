@@ -13,5 +13,5 @@ time#s2.p03	term	「时间的关系论(relationism with respect to time)」与 �
 time#s1.p10	term	「二值原理(the Principle of Bivalence)」，TBX 与通行作「二值原则」	lex-tbx	交 073 裁定	open
 time#s11.p01	term	「时间之矢」与同节「时间箭头」（arrow of time）并存	中文原文	统一	open
 time#s8.p02	structure	「时间静态论：」小标题并入正文段尾未单列；六个论点未分列	中英对照	核是否漏排小标题（影响可读性，不影响语义）	open
-time#s8	align	§8 六个论点曾因「编号紧贴汉字」被误判为节标题，导致 §8 之后整段错位（§9 标题显示为「2.任何在不同时间中的物理对象…」）	"本轮 v3.2 修复；现 s8.p05「2.任何…」↔ EN ""1. Any physical object…"""	已修，记录备查	closed
+time#s8	align	§8 六个论点曾因「编号紧贴汉字」被误判为节标题，导致 §8 之后整段错位（§9 标题显示为「2.任何在不同时间中的物理对象…」）	本轮 v3.2 修复；现 s8.p05「2.任何…」↔ EN "1. Any physical object…"	已修，记录备查	closed
 time#s13.1.p02	translation	译本末尾「*参考文献从略」，参考文献节未译	中文原文	属常见省略，评价「完整性」维度扣分，不改	closed
