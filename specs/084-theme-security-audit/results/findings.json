@@ -1,0 +1,110 @@
+[
+  {
+    "id": "SEC-084-01",
+    "rule_id": "paths/gitbook-backslash-containment",
+    "cwe": "CWE-22",
+    "severity": "medium",
+    "file": "tools/sepctl-site/src/gitbook.rs",
+    "line": 629,
+    "snippet": "write_file(&out_abs.join(&dest_rel), body.as_bytes())?;",
+    "rationale": "GitBook 暂存路径缺少与 SEP-CN 构建器同等的文件名/输出包含检查：walk_files（111-141）只拒绝符号链接和点目录，不拒绝文件名中的反斜杠或控制字符；stage_gitbook 在 558-562 把 rel 中的反斜杠替换成 `/` 且保留 `..`，staged_rel（167-184）保留这些路径段；markdown 分支在 622-629 直接 out_abs.join(dest_rel) 写入，只有资产分支（576）调用 safe_relative。在 Linux/macOS 上，内容树中普通文件或目录名 `a\\..\\..\\escaped/page.md` 会被转成 `a/../../escaped/page.md`，构建时可向 content/ 之外（甚至站点/工作区之外）创建或覆盖任意 `.md` 文件，写入内容为经过 rewrite_links 的 Markdown/front matter。兄弟构建器 tools/sepctl-site/src/main.rs:886-894 已明确拒绝含反斜杠/控制字符的文件名，tools/sepctl-site/tests/security.rs:163-180 有对应回归，证明该威胁在本项目威胁模型内；GitBook 分支漏掉该防线。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L1-rust"
+  },
+  {
+    "id": "SEC-084-02",
+    "rule_id": "ci/matrix-run-shell-injection",
+    "cwe": "CWE-78",
+    "severity": "medium",
+    "file": ".github/workflows/gates.yml",
+    "line": 148,
+    "snippet": "run: ${{ join(matrix.run, ' ') }}",
+    "rationale": "ci.yml:10 在 pull_request 上触发该工作流；gates.yml:81-83 在检出工作树中运行 `sepctl gates --leg ... --format json`，读取 PR 可控的 tools/gates.toml 并输出 run 数组；gates 作业用 fromJSON 展开 matrix，第 148 行把 matrix.run 用空格拼接后直接插值进 `run:` shell 脚本。tools/sepctl-core/src/gates.rs:205-217 的校验只检查 run[0] 是否在允许可执行文件集以及是否出现禁用词，不拒绝 `;`、`$()`、反引号、换行等 shell 元字符，因此 PR 在 tools/gates.toml 把一条 gate 改成 `run = [\"zola\", \"build; id\"]` 即可通过 `sepctl gates --verify` 并在 runner 上执行任意 shell 命令；tools/gates.toml:7-14 的“PR 本来就能改 workflow，动态 matrix 不构成新攻击面”假设不能替代对表达式插值的加固。影响受当前权限约束：pull_request 工作流顶层 contents: read、不传 secrets、runner 临时，故定为 medium；若今后增加写权限或 secrets 将升级为 high。建议不把 matrix 内容拼进 run，改为 env 传入后由固定分发逻辑执行，或 matrix 只传已校验的 gate id。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L3-ci"
+  },
+  {
+    "id": "SEC-084-03",
+    "rule_id": "supply-chain/windows-choco-unpinned",
+    "cwe": "CWE-1357",
+    "severity": "low",
+    "file": ".github/workflows/gates.yml",
+    "line": 108,
+    "snippet": "run: choco install unzip -y --no-progress",
+    "rationale": "Windows gate 每次构建都以 runner 权限执行 `choco install unzip -y --no-progress`，未固定 Chocolatey 包版本，也没有 checksum/来源校验；该安装步骤绕过本仓“外部依赖需要 SHA 钉版/锁文件”的供应链口径（其它 action 均有 40 位 SHA，Pagefind 有 SHA-256 校验）。上游社区包内容可变，安装脚本在 runner 上以高权限执行；当前作业仅 contents: read 且 runner 临时，风险边界有限，但没有记录或复核机制。建议改用 Windows 自带 `Expand-Archive`/预装工具，或固定包版本并校验校验和。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L3-ci"
+  },
+  {
+    "id": "SEC-084-04",
+    "rule_id": "paths/linkcheck-windows-root-escape",
+    "cwe": "CWE-22",
+    "severity": "low",
+    "file": "tools/sepctl-core/src/sitecheck.rs",
+    "line": 522,
+    "snippet": "let base_path = root.join(clean.trim_start_matches('/'));",
+    "rationale": "linkcheck 的 resolve 在 504 先对 joined.path() 做 percent decode，506-515 只按 `/` 分段归一 `..`，未拒绝 Windows 反斜杠、盘符前缀或 Component::Prefix。Windows 上 `%5c` 解码成反斜杠、`%3a` 解码成冒号后，路径段可在 root.join 后被解释为绝对/驱动器路径或含 `..` 的父目录；实测 `Path::new(\"ROOT/SUBDIR\").join(\"C:/foo\")` 返回 `C:/foo`，`ROOT/a\\..\\..\\x` 在解析时越过 root。此时 linkcheck 会探测 public/ 之外的宿主文件（is_file），若目标为 HTML 且带 fragment 还会读取该文件收集 id 并影响 broken 报告；只泄露存在性/锚点 ID 判定，不输出文件内容，且仅 Windows 本地/Windows 构建路径触发，列为 low。tools/sepctl-core/src/audit.rs:403 的 options.site_dir.join(path) 有同类未规范化拼接（仅 is_file 探测）。建议在解析前拒绝 Prefix/RootDir/反斜杠，并在 canonicalize 后强制验证路径前缀属于 site_dir。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L1-rust"
+  },
+  {
+    "id": "SEC-084-05",
+    "rule_id": "encoding/sep-alias-toml",
+    "cwe": "CWE-93",
+    "severity": "low",
+    "file": "tools/sepctl-site/src/main.rs",
+    "line": 996,
+    "snippet": "s.push_str(&format!(\"aliases = [\\\"/zh/{dir_rel}/\\\"]\\n\"));",
+    "rationale": "write_homepage/stage_lang 的 zh README 别名直接拼接原始目录路径 dir_rel 到 TOML 双引号字符串，没有使用同文件 toml_string；walk_dir（886-894）只拒绝反斜杠和控制字符，允许目录名包含 `\"`、`#`、`]` 等。因此内容目录名含 `\"` 时生成的 front matter 可能不是合法 TOML（构建失败，形成内容侧 DoS），使用 `#` 等构造还可能改变 alias 数组语义；同文件 write_sections 的 alias 使用 toml_string（并有 section_title_is_toml_escaped 单测），此处遗漏。仅内容目录名可控，列为 low 输出编码缺陷。建议对 dir_rel 先做路径/字符白名单校验并用 toml_string 输出。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L1-rust"
+  },
+  {
+    "id": "SEC-084-06",
+    "rule_id": "paths/browser-server-prefix-escape",
+    "cwe": "CWE-22",
+    "severity": "low",
+    "file": "tools/sepctl-browser/src/server.rs",
+    "line": 198,
+    "snippet": "let mut target = root.join(candidate);",
+    "rationale": "browser 本地静态服务器的 resolve（187-204）在 percent decode 后只拒绝 Component::ParentDir | Component::RootDir（192-197），未拒绝 Windows Component::Prefix。Windows 上请求目标 `/C:foo` 解码后 relative 为 `C:foo`，components 为 Prefix(\"C:\") + Normal(\"foo\")，通过检查；root.join(\"C:foo\") 返回驱动器相对路径 `C:foo`（会替换基准路径，实测 Rust 语义），服务器随后可对 public/ 之外、当前驱动器目录下的文件执行 is_file/read。`C:\\foo` 因含 RootDir 被拒，但 `C:foo` 无 RootDir 可绕过。服务器仅监听 127.0.0.1、服务于本地浏览器测试，需同机请求，故定为 low。建议同时拒绝 Component::Prefix 与任何非 Normal 组件，并在打开前 canonicalize 校验包含关系。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L1-rust"
+  },
+  {
+    "id": "SEC-084-07",
+    "rule_id": "output/merged-junit-xml-injection",
+    "cwe": "CWE-91",
+    "severity": "info",
+    "file": "tools/sepctl-core/src/report_merge.rs",
+    "line": 113,
+    "snippet": "\"  <testcase name=\\\"{id}\\\" time=\\\"{elapsed:.3}\\\">\\n    <failure message=\\\"{message}\\\">见合并报告 pages[]</failure>\\n  </testcase>\\n\"",
+    "rationale": "合并报告的 junit_xml 直接把页面 id 与 message 插入 XML 属性/文本，没有 XML 转义；同仓单份报告的 cmd/browser.rs::junit_xml 在构造同类输出时使用 xml_escape，两处口径不一致。页面 id 含路由，路由或错误文本可能含 `&`、`<`、引号，会让合并后的 JUnit XML 非法或注入额外 XML 内容，影响 CI 测试报告解析；不涉及代码执行或密钥泄露，列为 info。建议在合并报告中复用统一的 XML 转义函数。",
+    "disposition": "CONFIRMED_DEFECT",
+    "layer": "L1-rust"
+  },
+  {
+    "id": "SEC-084-08",
+    "rule_id": "accepted/ci-chrome-no-sandbox",
+    "cwe": "CWE-250",
+    "severity": "low",
+    "file": "tools/sepctl-browser/src/launch.rs",
+    "line": 198,
+    "snippet": "args.push(\"--no-sandbox\".to_string());",
+    "rationale": "CI 环境（检测到 CI 环境变量）启动 Chrome 时附加 --no-sandbox 与 --disable-dev-shm-usage，因为 GitHub 托管 runner 的 /dev/shm 约 64 MB 且命名空间受限；本地路径不加该参数，launch_args 单测也断言本地不出现 --no-sandbox。该选择降低浏览器渲染器沙箱强度，但 CI runner 临时、无写权限与 secrets，且浏览器只访问受测站点，故按已接受残余风险记录；若迁移到自托管 runner 应重新评估。",
+    "disposition": "ACCEPTED_RISK",
+    "layer": "L1-rust"
+  },
+  {
+    "id": "SEC-084-09",
+    "rule_id": "accepted/compat-unpinned-zola",
+    "cwe": "CWE-829",
+    "severity": "info",
+    "file": ".github/workflows/compat.yml",
+    "line": 35,
+    "snippet": "tool: zola",
+    "rationale": "每周 compat 作业刻意安装最新版 Zola（不钉版）并运行 `zola build && zola check --skip-external-links`；该 upstream 作业只有 contents: read，且写 issues 的 upstream-alert/live-sites 作业不执行上游二进制，见 23-24 行注释。周级兼容探测需要最新版，取消钉版才能发现上游回归；残余风险限定为只读权限的临时 runner，按设计接受。建议保持该权限隔离并避免在运行上游二进制的作业里加入 secrets 或写权限。",
+    "disposition": "ACCEPTED_RISK",
+    "layer": "L3-ci"
+  }
+]
