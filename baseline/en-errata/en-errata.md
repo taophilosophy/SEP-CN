@@ -855,6 +855,6 @@
 
 | slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| disagreement | 正文（`en/d/disagreement.md` L309；`html/disagreement/index.html` 同形） | `Fitelson and Jelhe 2009`；`Lasonen-Arnio (2013)` | ②同页自相矛盾（同文脚注 `[^jehle-2009]` 作 `Jehle, David and Brandon Fitelson`；`Lasonen-Aarnio` 为该学者通行拼法，同文 §「Disagreement and Evidential Attenuation」文献亦作 `Lasonen-Aarnio`） | `Jehle`／`Lasonen-Aarnio` | 待 `zh/d/disagreement.md` 译该段时按参考读法呈现并加译注（上游原文如此，系拼写之误） | 页内对照（L309 正文 ↔ L644 脚注）＋`html/` 原始钉同形，2026-12-24 |
+| disagreement | 正文（`en/d/disagreement.md` L309；`html/disagreement/index.html` 同形） | `Fitelson and Jelhe 2009`；`Lasonen-Arnio (2013)` | ②同页自相矛盾（同文脚注 `[^jehle-2009]` 作 `Jehle, David and Brandon Fitelson`；`Lasonen-Aarnio` 为该学者通行拼法，同文 §“Disagreement and Evidential Attenuation”文献亦作 `Lasonen-Aarnio`） | `Jehle`／`Lasonen-Aarnio` | 待 `zh/d/disagreement.md` 译该段时按参考读法呈现并加译注（上游原文如此，系拼写之误） | 页内对照（L309 正文 ↔ L644 脚注）＋`html/` 原始钉同形，2026-12-24 |
 
 **处置**：`html/` 冻结（ADR-0062）、`en/` 忠实照录，故两处人名不改；本表仅登记缺陷与参考读法。083 侧对应 `baseline/xref/eval/ref-errata.tsv` 第 359 行 `handoff=en-errata` 已由本次登记承接。

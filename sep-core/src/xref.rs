@@ -49,9 +49,24 @@ const REFETCH_POLICIES: &[&str] = &["allow", "approval_required", "deny"];
 const SRC_PARSER_REV: &str = "2026-12-24.4";
 const ISSUE_HEAD: &[&str] = &["p_id", "type", "finding", "evidence", "suggestion", "status"];
 const ERRATA_HEAD: &[&str] = &[
-    "item_id", "slug", "lang", "p_id", "type", "defect", "basis", "handling", "disposition",
-    "handoff", "status", "date",
+    "item_id",
+    "slug",
+    "lang",
+    "p_id",
+    "type",
+    "defect",
+    "basis",
+    "handling",
+    "disposition",
+    "handoff",
+    "status",
+    "date",
 ];
+
+/// `src-fetch` 单件抓取结果：`(slug, (HTTP 状态, 原始字节) 或错误详情)`。
+type FetchedSource = (String, Result<(u16, Vec<u8>), String>);
+/// 英侧节块：`(节标题, [(src 索引, 行号, 字符数)])`。
+type SectionBlock = (String, Vec<(usize, usize, usize)>);
 
 #[derive(Debug, Subcommand)]
 pub enum XrefCommand {
@@ -208,7 +223,8 @@ fn check_persons(v: &Value, item_id: &str, violations: &mut Vec<String>) {
 }
 
 /// 读取 TSV（制表符分隔、无引号转义）：返回 (表头, 数据行)。首行 BOM 不得存在（ADR-0121 体例）。
-fn read_tsv(path: &Path) -> Result<(Vec<String>, Vec<Vec<String>>), String> {    let bytes = std::fs::read(path).map_err(|e| format!("{}: {e}", path.display()))?;
+fn read_tsv(path: &Path) -> Result<(Vec<String>, Vec<Vec<String>>), String> {
+    let bytes = std::fs::read(path).map_err(|e| format!("{}: {e}", path.display()))?;
     if bytes.starts_with(&[0xEF, 0xBB, 0xBF]) {
         return Err(format!("{}: 首字节为 UTF-8 BOM（须去 BOM）", path.display()));
     }
@@ -296,7 +312,9 @@ fn norm_edition(raw: &str) -> Option<String> {
     let mut it = s.split_whitespace();
     let season = it.next()?;
     let year = it.next()?;
-    let season_ok = ["Fall", "Spring", "Summer", "Winter"].iter().any(|k| k.eq_ignore_ascii_case(season));
+    let season_ok = ["Fall", "Spring", "Summer", "Winter"]
+        .iter()
+        .any(|k| k.eq_ignore_ascii_case(season));
     let year_ok = year.len() == 4 && year.bytes().all(|b| b.is_ascii_digit());
     if !season_ok || !year_ok || it.next().is_some() {
         return None;
@@ -428,9 +446,7 @@ fn blocks_to_paras(slug: &str, edition: &str, entry: &Value) -> (Vec<Value>, usi
                 "note"
             } else if low.starts_with("related entries") {
                 "related"
-            } else if low.starts_with("academic tools")
-                || low.starts_with("other internet resources")
-            {
+            } else if low.starts_with("academic tools") || low.starts_with("other internet resources") {
                 "other"
             } else {
                 "body"
@@ -494,24 +510,20 @@ fn load_src_manifest(root: &Path) -> Vec<Value> {
 /// `sep xref src-fetch`：按指定归档版次抓取并标准化（幂等；raw HTML 不落盘）。
 pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool) -> Envelope {
     let Some(edition) = norm_edition(edition_raw) else {
-        return Envelope::new("xref.src-fetch", EXIT_INPUT_MISSING).with_errors(vec![
-            Diagnostic::error(
-                "E_XREF_EDITION",
-                format!("版次非法 `{edition_raw}`；须形如 Fall_2017／Spring 2023（四季名＋四位年份）"),
-            ),
-        ]);
+        return Envelope::new("xref.src-fetch", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_XREF_EDITION",
+            format!("版次非法 `{edition_raw}`；须形如 Fall_2017／Spring 2023（四季名＋四位年份）"),
+        )]);
     };
     // 并发抓取：网络往返是主要成本，按 rayon 默认并行度并行；写盘与 manifest 归并串行，
     // 避免并发写同一文件（`http::get` 的日志已按行追加，自身并发安全）。
-    let fetched: Vec<(String, Result<(u16, Vec<u8>), String>)> = {
+    let fetched: Vec<FetchedSource> = {
         use rayon::prelude::*;
         slugs
             .par_iter()
             .map(|slug| {
                 let url = archive_url(slug, &edition);
-                let r = crate::http::get(root, &url, None, 3)
-                    .map_err(|e| e.detail)
-                    .map(|(status, body)| (status, body));
+                let r = crate::http::get(root, &url, None, 3).map_err(|e| e.detail);
                 (slug.clone(), r)
             })
             .collect()
@@ -534,8 +546,7 @@ pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool
         if status != 200 {
             failed.push(json!({"slug": slug, "url": url, "http_status": status}));
             // 失败也要留痕（§13.2／Q10：抓取失败显式化，不静默跳过）。
-            manifest.retain(|m| !(text_of(m, "id") == format!("src:{slug}")
-                && text_of(m, "edition") == edition));
+            manifest.retain(|m| !(text_of(m, "id") == format!("src:{slug}") && text_of(m, "edition") == edition));
             manifest.push(json!({
                 "id": format!("src:{slug}"),
                 "slug": slug,
@@ -697,6 +708,7 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
         .unwrap_or_default();
 
     let mut new_rows: Vec<Value> = Vec::new();
+    let mut new_quality: Vec<Value> = Vec::new();
     let mut replaced: Vec<String> = Vec::new();
     let mut failed: Vec<Value> = Vec::new();
     let mut summary: Vec<Value> = Vec::new();
@@ -726,10 +738,7 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
             .filter(|l| !l.trim().is_empty())
             .filter_map(|l| serde_json::from_str::<Value>(l).ok())
             .collect();
-        let body: Vec<&Value> = src_rows
-            .iter()
-            .filter(|r| text_of(r, "role") == "body")
-            .collect();
+        let body: Vec<&Value> = src_rows.iter().filter(|r| text_of(r, "role") == "body").collect();
         if body.is_empty() {
             failed.push(json!({"item": item_id, "error": format!("{src_rel} 无 body 段")}));
             continue;
@@ -750,7 +759,7 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
             .collect();
 
         // 英侧：按 heading 变化切分成「节块」，每块是若干 body 段。
-        let mut blocks: Vec<(String, Vec<(usize, usize, usize)>)> = Vec::new(); // (heading, [(src_idx, line, chars)])
+        let mut blocks: Vec<SectionBlock> = Vec::new(); // (heading, [(src_idx, line, chars)])
         for (i, r) in body.iter().enumerate() {
             let h = text_of(r, "heading").to_string();
             let chars = text_of(r, "text").chars().count();
@@ -805,11 +814,7 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
         if !cand.is_empty() {
             clusters.push((s, cand.len() - 1));
         }
-        let toc_like: Vec<(usize, usize)> = clusters
-            .iter()
-            .copied()
-            .filter(|(a, b)| b - a + 1 >= 4)
-            .collect();
+        let toc_like: Vec<(usize, usize)> = clusters.iter().copied().filter(|(a, b)| b - a + 1 >= 4).collect();
         let body_start = match toc_like.last() {
             Some((_, b)) => {
                 let after = cand[*b];
@@ -906,17 +911,18 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
                     (s, e - s)
                 };
                 let zf = zh_slice[zf_rel].0;
-                let zchars: usize = zh_slice[zf_rel..(zf_rel + zs).min(zh_n)]
-                    .iter()
-                    .map(|(_, c)| *c)
-                    .sum();
+                let zchars: usize = zh_slice[zf_rel..(zf_rel + zs).min(zh_n)].iter().map(|(_, c)| *c).sum();
                 let ratio = if *chars == 0 {
                     0.0
                 } else {
                     (zchars as f64) / (*chars as f64)
                 };
-                let mapping = if en_n == zh_n { "one-to-one" } else if zs == 1 { "merged" } else { "merged" };
-                let conf = if en_n == zh_n || (ratio > 0.08 && ratio < 1.15) { "high" } else { "low" };
+                let mapping = if en_n == zh_n { "one-to-one" } else { "merged" };
+                let conf = if en_n == zh_n || (ratio > 0.08 && ratio < 1.15) {
+                    "high"
+                } else {
+                    "low"
+                };
                 rows.push(json!({
                     "schema": "sep-cn-xref-align/1",
                     "item_id": item_id, "slug": slug,
@@ -941,6 +947,65 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
             "rows": rows.len(), "blocks": en_blocks,
         }));
         replaced.push(item_id.clone());
+        // 质量标记随对齐重算（F1）：两表必须同源同派生，否则 `quality.jsonl`
+        // 与 `quality-review.jsonl` 会因重对齐而互相脱钩（2026-12-24 判例：
+        // 377 条 vs 1,066 条、880 条 review 在 quality 中无对应）。
+        let mut q: Vec<Value> = Vec::new();
+        for r in &rows {
+            let m = text_of(r, "mapping");
+            if m == "front-matter" || m == "unaligned" {
+                continue;
+            }
+            let ratio = r["len_ratio"].as_f64().unwrap_or(0.0);
+            let zh = r["zh_chars"].as_u64().unwrap_or(0) as usize;
+            let src = r["src_chars"].as_u64().unwrap_or(0) as usize;
+            let pid = text_of(r, "p_id").to_string();
+            if src >= 200 && zh < 25 && ratio < 0.08 {
+                q.push(json!({
+                    "schema": "sep-cn-xref-quality/1", "item_id": item_id, "p_id": pid,
+                    "severity": "🟡", "type": "ratio-low",
+                    "evidence": format!("zh/en={ratio:.3}"), "suggestion": "核是否漏译", "status": "open",
+                }));
+            }
+            if ratio > 1.15 && src >= 120 {
+                q.push(json!({
+                    "schema": "sep-cn-xref-quality/1", "item_id": item_id, "p_id": pid,
+                    "severity": "🟡", "type": "ratio-high",
+                    "evidence": format!("zh/en={ratio:.3}"), "suggestion": "核译注／衍文／合段", "status": "open",
+                }));
+            }
+        }
+        // 节级检查：英文有 heading 但中文无对应标题 → section-unmatched；
+        // 整体无中文节标题 → no-zh-headings；段数差异过大 → paragraph-count。
+        if zh_heads.is_empty() && en_blocks > 3 {
+            q.push(json!({
+                "schema": "sep-cn-xref-quality/1", "item_id": item_id,
+                "p_id": format!("{slug}#doc"), "severity": "🟡", "type": "no-zh-headings",
+                "evidence": format!("zh 段落 {zh_count}"), "suggestion": "核译本是否缺节标题／目录", "status": "open",
+            }));
+        }
+        for (bi, (heading, en_rows)) in blocks.iter().enumerate() {
+            if heading.is_empty() {
+                continue;
+            }
+            let zh_n = rows.iter().filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}"))).count();
+            let zh_c = rows.iter().filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}"))).map(|r| r["zh_span"].as_u64().unwrap_or(0)).sum::<u64>() as usize;
+            if zh_c == 0 {
+                q.push(json!({
+                    "schema": "sep-cn-xref-quality/1", "item_id": item_id,
+                    "p_id": format!("{slug}#s{bi:02}"), "severity": "🟡", "type": "section-unmatched",
+                    "evidence": heading, "suggestion": "英文节在中文无对应：核是否合节、略译或漏译", "status": "open",
+                }));
+            } else if en_rows.len() >= 3 && zh_n * 2 < en_rows.len() {
+                q.push(json!({
+                    "schema": "sep-cn-xref-quality/1", "item_id": item_id,
+                    "p_id": format!("{slug}#s{bi:02}"), "severity": "🟡", "type": "paragraph-count",
+                    "evidence": format!("en={} zh={}", en_rows.len(), zh_n),
+                    "suggestion": "中文段数显著少，核合并是否漏句", "status": "open",
+                }));
+            }
+        }
+        new_quality.extend(q);
         new_rows.extend(rows);
     }
 
@@ -953,16 +1018,49 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
         let mut all: Vec<Value> = keep;
         all.extend(new_rows.iter().cloned());
         all.sort_by(|a, b| {
-            (text_of(a, "item_id"), text_of(a, "p_id"))
-                .cmp(&(text_of(b, "item_id"), text_of(b, "p_id")))
+            (text_of(a, "item_id"), text_of(a, "p_id")).cmp(&(text_of(b, "item_id"), text_of(b, "p_id")))
         });
         let body_out: String = all
             .iter()
             .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
             .collect();
         if let Err(e) = std::fs::write(&align_path, body_out) {
-            return Envelope::new("xref.align", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_XREF_IO", format!("写 align.jsonl 失败：{e}"))]);
+            return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XREF_IO",
+                format!("写 align.jsonl 失败：{e}"),
+            )]);
+        }
+    }
+
+    // 质量标记写回：与 align 同步替换该 item 旧行（F1：两表同源同派生）。
+    if !dry_run && !new_quality.is_empty() {
+        let qpath = root.join("baseline/xref/align/quality.jsonl");
+        let qexisting: Vec<Value> = std::fs::read_to_string(&qpath)
+            .ok()
+            .map(|t| {
+                t.lines()
+                    .filter(|l| !l.trim().is_empty())
+                    .filter_map(|l| serde_json::from_str::<Value>(l).ok())
+                    .collect()
+            })
+            .unwrap_or_default();
+        let mut allq: Vec<Value> = qexisting
+            .into_iter()
+            .filter(|r| !replaced.contains(&text_of(r, "item_id").to_string()))
+            .collect();
+        allq.extend(new_quality.iter().cloned());
+        allq.sort_by(|a, b| {
+            (text_of(a, "item_id"), text_of(a, "p_id")).cmp(&(text_of(b, "item_id"), text_of(b, "p_id")))
+        });
+        let qbody: String = allq
+            .iter()
+            .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+            .collect();
+        if let Err(e) = std::fs::write(&qpath, qbody) {
+            return Envelope::new("xref.align", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_XREF_IO",
+                format!("写 quality.jsonl 失败：{e}"),
+            )]);
         }
     }
 
@@ -972,6 +1070,7 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
         "summary": summary,
         "replaced": replaced,
         "rows": new_rows.len(),
+        "quality_rows": new_quality.len(),
         "failed": failed,
     });
     if ok {
@@ -981,7 +1080,9 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
             .iter()
             .map(|f| Diagnostic::error("E_XREF_ALIGN", serde_json::to_string(f).unwrap_or_default()))
             .collect();
-        Envelope::new("xref.align", EXIT_VIOLATION).with_errors(errs).with_data(data)
+        Envelope::new("xref.align", EXIT_VIOLATION)
+            .with_errors(errs)
+            .with_data(data)
     }
 }
 
@@ -1006,11 +1107,7 @@ fn audit_errata_pairing(root: &Path, violations: &mut Vec<String>) {
         if path.extension().and_then(|e| e.to_str()) != Some("tsv") {
             continue;
         }
-        let item = path
-            .file_stem()
-            .and_then(|s| s.to_str())
-            .unwrap_or("")
-            .to_string();
+        let item = path.file_stem().and_then(|s| s.to_str()).unwrap_or("").to_string();
         open_files += 1;
         let (head, rows) = match read_tsv(&path) {
             Ok(v) => v,
@@ -1450,11 +1547,7 @@ pub fn dispatch(command: &crate::Command, root: &Path) -> Envelope {
     };
     match command {
         XrefCommand::Audit => run(root),
-        XrefCommand::SrcFetch {
-            slug,
-            edition,
-            dry_run,
-        } => src_fetch(root, slug, edition, *dry_run),
+        XrefCommand::SrcFetch { slug, edition, dry_run } => src_fetch(root, slug, edition, *dry_run),
         XrefCommand::Align { item, dry_run } => align_items(root, item, *dry_run),
         XrefCommand::List { slug, lang, status } => {
             let ds = match load_or_error(root, "xref.list") {
@@ -1714,10 +1807,7 @@ mod tests {
         assert_eq!(text_of(&paras[3], "text"), "rel-a");
         assert_eq!(paras[0]["order"], json!(1));
         assert_eq!(paras[3]["order"], json!(4));
-        assert_eq!(
-            chars,
-            "alpha".len() + "beta".len() + "cite-a".len() + "rel-a".len()
-        );
+        assert_eq!(chars, "alpha".len() + "beta".len() + "cite-a".len() + "rel-a".len());
     }
 
     #[test]
@@ -1746,7 +1836,9 @@ mod tests {
     fn audit_flags_missing_refetch_policy() {
         let root = temp_root("policy");
         let p = root.join(CATALOG_REL);
-        let s = std::fs::read_to_string(&p).unwrap().replace(",\"refetch_policy\":\"approval_required\"", "");
+        let s = std::fs::read_to_string(&p)
+            .unwrap()
+            .replace(",\"refetch_policy\":\"approval_required\"", "");
         std::fs::write(&p, s).unwrap();
         let env = run(&root);
         assert_eq!(env.exit_code, EXIT_VIOLATION, "admitted 缺 refetch_policy 未被拦下");
@@ -1778,7 +1870,10 @@ mod tests {
         )
         .unwrap();
         let env = run(&root);
-        assert_eq!(env.exit_code, EXIT_VIOLATION, "manifest 指向缺失文件、盘上孤立文件未被拦下");
+        assert_eq!(
+            env.exit_code, EXIT_VIOLATION,
+            "manifest 指向缺失文件、盘上孤立文件未被拦下"
+        );
         let _ = std::fs::remove_dir_all(&root);
     }
 
@@ -1792,16 +1887,12 @@ mod tests {
              consciousness#pt.p001\ttypo\t误字\t-\t-\topen\n",
         )
         .unwrap();
-        std::fs::write(
-            root.join(REF_ERRATA_REL),
-            format!(
-                "{}\n",
-                ERRATA_HEAD.join("\t")
-            ),
-        )
-        .unwrap();
+        std::fs::write(root.join(REF_ERRATA_REL), format!("{}\n", ERRATA_HEAD.join("\t"))).unwrap();
         let env = run(&root);
-        assert_eq!(env.exit_code, EXIT_VIOLATION, "issues open 行无 ref-errata 对应未被拦下");
+        assert_eq!(
+            env.exit_code, EXIT_VIOLATION,
+            "issues open 行无 ref-errata 对应未被拦下"
+        );
         let _ = std::fs::remove_dir_all(&root);
     }
 }
