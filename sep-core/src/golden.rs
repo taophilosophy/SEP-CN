@@ -43,6 +43,12 @@ struct Meta {
     timeout: Option<u64>,
     #[serde(default)]
     env: Option<BTreeMap<String, String>>,
+    /// 显式退役：案例录制的活数据／历史基线已不可复现，回放不再执行；
+    /// 退役须附理由（R4.3 逐项登记），由 `--all` 报告与 `--list` 显式列出。
+    #[serde(default)]
+    retired: bool,
+    #[serde(default)]
+    retire_reason: Option<String>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -63,8 +69,10 @@ struct CaseResult {
 #[derive(Debug, Serialize)]
 struct Report {
     cases: usize,
+    active: usize,
     passed: usize,
     failed: usize,
+    retired: Vec<Value>,
     results: Vec<CaseResult>,
 }
 
@@ -72,6 +80,7 @@ struct Report {
 struct ListEntry {
     case: String,
     mapped: bool,
+    retired: bool,
 }
 
 /// `sep golden` 入口：`--list`／`--check-map`／`--all`／单案例四选一。
@@ -84,21 +93,48 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
         }
     };
 
+    // 退役案例不进回放：显式列出理由，不计入 failed；单案例点名运行直接报退役，
+    // 不得静默成功（R4.3：`sep golden --all` 31 例，或逐项登记退役）。
+    let mut active: Vec<(String, PathBuf)> = Vec::new();
+    let mut retired: Vec<Value> = Vec::new();
+    for (name, dir) in &cases {
+        let meta = read_meta(dir);
+        if meta.as_ref().is_ok_and(|m| m.retired) {
+            let reason = meta
+                .ok()
+                .and_then(|m| m.retire_reason)
+                .filter(|r| !r.is_empty())
+                .unwrap_or_else(|| "未登记退役理由".to_string());
+            retired.push(json!({"case": name, "reason": reason}));
+        } else {
+            active.push((name.clone(), dir.clone()));
+        }
+    }
+
     if list {
         let entries: Vec<ListEntry> = cases
             .iter()
-            .map(|(name, dir)| ListEntry {
-                case: name.clone(),
-                mapped: read_meta(dir).ok().is_some_and(|m| has_mapping(&m)),
+            .map(|(name, dir)| {
+                let meta = read_meta(dir);
+                ListEntry {
+                    case: name.clone(),
+                    mapped: meta.as_ref().ok().is_some_and(has_mapping),
+                    retired: meta.as_ref().is_ok_and(|m| m.retired),
+                }
             })
             .collect();
-        let data = json!({"count": entries.len(), "cases": entries});
+        let data = json!({
+            "count": entries.len(),
+            "active": active.len(),
+            "retired": retired.len(),
+            "cases": entries,
+        });
         return Envelope::new("golden", EXIT_OK).with_data(data);
     }
 
     if check_map {
         let mut unmapped = Vec::new();
-        for (name, dir) in &cases {
+        for (name, dir) in &active {
             match read_meta(dir) {
                 Ok(meta) => {
                     if !has_mapping(&meta) {
@@ -111,8 +147,10 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
         let exit = if unmapped.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
         let data = json!({
             "cases": cases.len(),
-            "mapped": cases.len() - unmapped.len(),
+            "active": active.len(),
+            "mapped": active.len() - unmapped.len(),
             "unmapped": unmapped,
+            "retired": retired.len(),
         });
         return Envelope::new("golden", exit).with_data(data);
     }
@@ -122,7 +160,14 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
             return Envelope::new("golden", EXIT_INPUT_MISSING)
                 .with_errors(vec![Diagnostic::error("E_GOLDEN_NAME", format!("非法案例名：{name}"))]);
         }
-        match cases.iter().find(|(n, _)| n == name) {
+        if let Some(r) = retired.iter().find(|r| r["case"] == json!(name)) {
+            let reason = r["reason"].as_str().unwrap_or("");
+            return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_GOLDEN_RETIRED",
+                format!("案例已退役：{name}；{reason}"),
+            )]);
+        }
+        match active.iter().find(|(n, _)| n == name) {
             Some((n, dir)) => vec![(n.clone(), dir.clone())],
             None => {
                 return Envelope::new("golden", EXIT_INPUT_MISSING)
@@ -130,7 +175,7 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
             }
         }
     } else if all {
-        cases.clone()
+        active.clone()
     } else {
         return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
             "E_GOLDEN_ARG",
@@ -141,9 +186,11 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
     let results: Vec<CaseResult> = selected.iter().map(|(name, dir)| replay(root, name, dir)).collect();
     let failed = results.iter().filter(|r| !r.ok).count();
     let report = Report {
-        cases: results.len(),
+        cases: cases.len(),
+        active: active.len(),
         passed: results.len() - failed,
         failed,
+        retired,
         results,
     };
     let exit = if failed == 0 { EXIT_OK } else { EXIT_VIOLATION };
@@ -473,5 +520,59 @@ mod tests {
         assert!(!valid_case_name("../etc/passwd"));
         assert!(!valid_case_name(""));
         assert!(!valid_case_name("a/b"));
+    }
+
+    fn temp_root(label: &str) -> std::path::PathBuf {
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static SEQ: AtomicU64 = AtomicU64::new(0);
+        let seq = SEQ.fetch_add(1, Ordering::Relaxed);
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let dir = std::env::temp_dir().join(format!("sep-{label}-{}-{seq}-{nanos}", std::process::id()));
+        std::fs::create_dir_all(&dir).expect("建临时目录");
+        dir
+    }
+
+    struct TempDirGuard(std::path::PathBuf);
+
+    impl Drop for TempDirGuard {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
+        }
+    }
+
+    #[test]
+    fn retired_case_is_reported_not_replayed() {
+        // 退役案例：`--all` 不执行、不计 failed，但必须显式列出理由；
+        // 单案例点名运行直接报 E_GOLDEN_RETIRED，杜绝“静默成功”。
+        let guard = TempDirGuard(temp_root("golden-retired"));
+        let case_dir = guard.0.join("tools/golden/cases/gone");
+        std::fs::create_dir_all(&case_dir).expect("建案例目录");
+        let meta = json!({
+            "name": "gone",
+            "sep_command": ["check", "doc-size"],
+            "retired": true,
+            "retire_reason": "活数据基线不可复现（单测夹具）",
+        });
+        std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+
+        let all = run(&guard.0, None, true, false, false);
+        assert_eq!(all.exit_code, EXIT_OK, "退役不应计为失败：{all:?}");
+        assert_eq!(all.data["cases"], json!(1));
+        assert_eq!(all.data["active"], json!(0));
+        assert_eq!(all.data["passed"], json!(0));
+        assert_eq!(all.data["failed"], json!(0));
+        assert_eq!(all.data["retired"][0]["case"], json!("gone"));
+        assert!(
+            all.data["retired"][0]["reason"]
+                .as_str()
+                .is_some_and(|r| r.contains("不可复现"))
+        );
+
+        let one = run(&guard.0, Some("gone"), false, false, false);
+        assert_eq!(one.exit_code, EXIT_INPUT_MISSING);
+        assert!(one.errors.iter().any(|e| e.code == "E_GOLDEN_RETIRED"), "{one:?}");
     }
 }

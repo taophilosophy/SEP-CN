@@ -4,6 +4,8 @@
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
+ "retired": true,
+ "retire_reason": "依赖 git 历史修复提交的 diff；2026-12-23 仓库重整后历史仅 37 个提交，原录制基线不复存在（实测 pure/conn/susp 全 0）。分类逻辑由单测覆盖。",
  "name": "mech_audit",
  "sep_command": [
   "mech-audit",

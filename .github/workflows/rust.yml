@@ -15,6 +15,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
@@ -68,10 +69,6 @@ jobs:
             echo "- target: $(du -sh sep-core/target | cut -f1)"
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: 格式检查
-        working-directory: sep-core
-        run: cargo fmt --all -- --check
-
       - name: 构建（release）
         working-directory: sep-core
         run: cargo build --release --locked
@@ -79,6 +76,13 @@ jobs:
       - name: 测试
         working-directory: sep-core
         run: cargo test --locked
+
+      # 085：黄金回放纳入 CI（49 活档 + 4 显式退役；退役理由见
+      # specs/085-full-audit-quality-hardening/results/golden-retire.md）。
+      # 放于 clippy/doc 之前，避免任一后续步骤红掩盖回放结果。
+      - name: 黄金回放（--all）
+        working-directory: sep-core
+        run: cargo run --release --locked -- --root .. golden --all --json
 
       # 1.1 目录链：五门冒烟（ADR-0107 先补后删；与 Python 版五门对账后的 CI 实跑面）
       - name: 目录五门（1.1）
@@ -105,8 +109,27 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+  # 085（2026-12-25）：格式检查拆为独立 job。原置于 build 步首，fmt 一红即中断
+  # 同 job 的 test/clippy/doc，导致 clippy 与测试缺陷长期不在 CI 暴露（2026-12-25
+  # HEAD 实测：fmt 红掩盖 clippy 5 错 + 1 项失败测试）。拆出后各门并行、互不遮蔽。
+  fmt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+
+      - name: 安装 Rust stable（含 rustfmt）
+        run: rustup toolchain install stable --profile minimal --component rustfmt
+
+      - name: 格式检查
+        run: cargo fmt --all -- --check
+
   deny:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
@@ -124,10 +147,12 @@ jobs:
         working-directory: sep-core
         run: cargo deny --config ../deny.toml check
 
-  # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 60%（specs/080 终级目标；
-  # 2026-12-16 由 56% 连续两次 CI 绿后上调）。
+  # 测试覆盖率：报告（lcov 产物）＋行覆盖最低门 70%（085，2026-12-25；
+  # CI 连续三次实测 ≥75.28%，按 specs/080 §4“连续两次 CI 绿后再升”由 60 上调，
+  # 留 5 个百分点余量；080 终级目标 80% 待后续补测批次）。
   coverage:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
@@ -149,9 +174,9 @@ jobs:
         working-directory: sep-core
         run: cargo llvm-cov --locked --lcov --output-path ../coverage.lcov
 
-      - name: 覆盖率（行覆盖门 60%，打印汇总）
+      - name: 覆盖率（行覆盖门 70%，打印汇总）
         working-directory: sep-core
-        run: cargo llvm-cov report --summary-only --fail-under-lines 60
+        run: cargo llvm-cov report --summary-only --fail-under-lines 70
 
       - name: 上传覆盖率报告
         if: always()
@@ -164,6 +189,7 @@ jobs:
   # 069 T047（073-B3）：登记表 TBX 作业。TBX 未入库时整组显式 skip 并打印原因。
   termbase:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7

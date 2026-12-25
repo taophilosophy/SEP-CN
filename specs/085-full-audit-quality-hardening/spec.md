@@ -1,8 +1,8 @@
 # 085 — 全量工程审计、原生适配、测试密封化与覆盖率提升任务书（2026-12-25）
 
 * 编号：`specs/085-full-audit-quality-hardening`；立项日期：2026-12-25
-* 状态：执行中（用户 2026-12-25 批准子代理边界、仓库范围、ADR 授权与覆盖率目标）
-* 承办：主会话＋经用户当轮批准的多子代理（边界见 §0.9）
+* 状态：**已移交 073**（2026-12-25 用户指令“把085任务完全移交给073”）。原“执行中”状态终止；剩余工作（findings 清单、覆盖率升 ≥80%、剩余缺陷修复）由 `specs/073-residual-consolidation/` 承接记账。移交记录见 `specs/073-residual-consolidation/results/085-handover-2026-12-25.md`。已完成部分：CI 结构修复（fmt 拆独立 job）＋golden 回放纳入 CI＋golden `retired` 机制与 4 例显式退役（`sep golden --all` = 53 例／49 通过／0 失败／4 退役，exit 0）。
+* 承办：原主会话已终止；现由 073 会话承办
 * 上位：`.specify/memory/constitution.md`、AGENTS.md、`rules/08-intent-first.md`、`rules/06-governance.md`、`rules/05/rust-engineering.md`、`rules/05/judgment-rights.md`、`rules/05/ci-workflows.md`、ADR-0034、ADR-0062、ADR-0120、ADR-0126、ADR-0059
 * 关联：`specs/080-coverage-backfill/`（覆盖率门限承接与连续两次绿升门规则）、`specs/078-independent-security-audit/`（安全审计方法与威胁模型）、`specs/084-theme-security-audit/`（子代理分面先例）
 

@@ -4,6 +4,8 @@
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
+ "retired": true,
+ "retire_reason": "sep termbase audit --dry-run 依赖本机 state/ 术语在线缓存（providers=4）；CI 与新克隆无缓存（实测 providers=0、未查证 15007）。由 termbase audit 单测与 termbase check 覆盖。",
  "name": "term_audit",
  "sep_command": [
   "termbase",

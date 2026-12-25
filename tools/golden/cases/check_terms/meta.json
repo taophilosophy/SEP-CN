@@ -5,6 +5,8 @@
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
+ "retired": true,
+ "retire_reason": "录制时两登记册告警 130；登记册随翻译战役持续增长（2026-12-25 实测 141），活数据不可复现。由 sep check terms 门禁及其单测覆盖。",
  "float_tolerance": 0,
  "name": "check_terms",
  "platform": "Windows-11-10.0.26300-SP0",

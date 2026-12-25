@@ -4,6 +4,8 @@
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
+ "retired": true,
+ "retire_reason": "录制于 2026-11-18 活体 tasks/term-pool.json（71936 候选）与 prescreen 清单；清单结构已漂移（2026-12-25 实测 manifest_keys 由数字变 null），活数据不可复现。由 sep check term-pool 门禁与 termbase 单测覆盖。",
  "name": "check_term_pool",
  "sep_command": [
   "check",

@@ -83,16 +83,32 @@
     "!node_modules/**",
     "!.zcode/**",
     "!.specify/templates/**",
-    "!.github/sep-sync-report/**"
+    "!.github/sep-sync-report/**",
+    // ADR-0133（2026-12-25）冻结面：内容本身即被校验的数据／故意写坏的测试夹具，
+    // 一律不入 lint 作用面。2026-12-25 事故：全仓归一改写 baseline/xref/texts 253 件
+    // 致 sep check xref 602 违规，并改写 tools/golden/fixtures 4 件致 4 例 golden 红。
+    "!baseline/xref/texts/**",
+    "!baseline/en-patches/**",
+    "!baseline/en-errata/**",
+    "!tools/golden/fixtures/**",
+    "!tools/tests/fixtures/**",
+    "!html/**"
   ],
   // bun.lock 等非内容文件；SUMMARY.md 为 GitBook 目录（列表开篇/同级重名属结构设计，结构由 check_summary.py 管辖）；tools/tests/fixtures/** 为故意写坏的测试夹具。
   // en/SUMMARY.md 与 en/SUMMARY-en.md 为转换侧生成索引，同 SUMMARY 口径豁免 MD041（非词条正文）。
   // 键名必须为 ignores（markdownlint-cli2 官方 README；ignoreGlobs 是死键静默无效——2026-11-06 A/B 实测与 README 考据，登记 rules/05）
+  // ADR-0133：冻结面同时写入 globs 排除与 ignores（双保险；globs 管 markdownlint-cli2 默认发现，
+  // ignores 管 --fix 与显式传参路径）。
   "ignores": [
     "bun.lock",
     "SUMMARY.md",
     "en/SUMMARY.md",
     "en/SUMMARY-en.md",
-    "tools/tests/fixtures/**"
+    "tools/tests/fixtures/**",
+    "baseline/xref/texts/**",
+    "baseline/en-patches/**",
+    "baseline/en-errata/**",
+    "tools/golden/fixtures/**",
+    "html/**"
   ]
 }

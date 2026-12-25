@@ -417,7 +417,7 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
         format!("|阻塞（调度侧，journal 未迁移）|{}|", blocked.len()),
         String::new(),
         format!(
-            "> **分母口径**：完成／强制集／饱和／在途／未开工五项的分母是 **journal 词条 {} 件**，不是全库正式词条 {total_formal} 件。差额 {untracked} 件无 journal 记录（全部为仅标题骨架，`rules/01` 约定未翻译条目为仅含 H1 的骨架）；骨架合计 {} 件（账内 {} ＋ 账外 {}），这些页已随 SUMMARY 上站但对读者为空。要把账外件计入进度，须先建任务（`task_ops.py create`）。",
+            "> **分母口径**：完成／强制集／饱和／在途／未开工五项的分母是 **journal 词条 {} 件**，不是全库正式词条 {total_formal} 件。差额 {untracked} 件无 journal 记录（全部为仅标题骨架，`rules/01` 约定未翻译条目为仅含 H1 的骨架）；骨架合计 {} 件（账内 {} ＋ 账外 {}），这些页已随 SUMMARY 上站但对读者为空。要把账外件计入进度，须先建任务（`sep task create`）。",
             passed.len(),
             skeleton.skeleton,
             skeleton.skeleton_onledger,
