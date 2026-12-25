@@ -39,8 +39,13 @@ fn golden_cases_all_mapped() {
     let data = &value["data"];
     let cases = data["cases"].as_u64().expect("cases 应为数字");
     assert!(cases >= 31, "案例数少于 31：{cases}");
+    // 退役案例仍占 `cases`（目录数量），但不进 `active`/`mapped`：
+    // 映射完备性的判据是「每个 active 案例都已映射」，不是 mapped == cases。
+    let active = data["active"].as_u64().expect("active 应为数字");
+    let retired = data["retired"].as_u64().expect("retired 应为数字");
+    assert_eq!(active + retired, cases, "active + retired 应等于 cases");
     assert_eq!(data["unmapped"].as_array().map(Vec::len), Some(0));
-    assert_eq!(data["mapped"].as_u64(), Some(cases));
+    assert_eq!(data["mapped"].as_u64(), Some(active));
 }
 
 #[test]
