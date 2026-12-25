@@ -167,17 +167,22 @@ fn splitlines(text: &str) -> Vec<&str> {
 }
 
 fn norm_rel(path: &Path, root: &Path) -> String {
-    let abs = if path.is_absolute() {
-        path.to_path_buf()
-    } else {
-        root.join(path)
-    };
-    let abs = fs::canonicalize(&abs).unwrap_or(abs);
     let base = fs::canonicalize(root).unwrap_or_else(|_| {
         std::env::current_dir()
             .unwrap_or_else(|_| PathBuf::from("."))
             .join(root)
     });
+    // WalkDir 以**相对 root** 遍历时返回的 path 已经相对当前目录且带 root 前缀
+    // （如 cwd=sep-core、root=.. → `../sep-core/X.md`）；只有绝对路径或该相对
+    // 路径不存在时才按 `root.join` 解析。旧实现无条件 join 会重复拼 root 得到
+    // `../../sep-core/X.md`，canonicalize 失败后告警路径与 golden 录制不一致
+    // （CI 在 sep-core 下以 `--root ..` 跑 `golden --all` 时 check_academic 两例红）。
+    let candidate = if path.is_absolute() || path.exists() {
+        path.to_path_buf()
+    } else {
+        root.join(path)
+    };
+    let abs = fs::canonicalize(&candidate).unwrap_or(candidate);
     let rel = abs.strip_prefix(&base).map(|p| p.to_path_buf()).unwrap_or(abs);
     rel.to_string_lossy().replace('\\', "/")
 }
@@ -1079,6 +1084,16 @@ mod tests {
         let hard = strings(&env, "hard").join("\n");
         assert!(hard.contains("biblio-missing"), "{hard}");
         let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn norm_rel_handles_relative_root_walk_paths() {
+        // cargo test 的 cwd 是 sep-core，等价于 CI 的 `working-directory: sep-core`
+        // + `--root ..`：WalkDir 返回 `../sep-core/<file>`，不得再拼一次 `..`。
+        let got = norm_rel(Path::new("../sep-core/SUPPLY-CHAIN.md"), Path::new(".."));
+        assert_eq!(got, "sep-core/SUPPLY-CHAIN.md");
+        // 绝对 root 与 `.` 的常规形态保持原行为。
+        assert_eq!(norm_rel(Path::new("src/lib.rs"), Path::new(".")), "src/lib.rs");
     }
 
     #[test]
