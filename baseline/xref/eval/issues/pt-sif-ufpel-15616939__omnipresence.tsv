@@ -1,0 +1,22 @@
+p_id	type	finding	evidence	suggestion	status
+omnipresence#pt.p001	meta	题名行重复：“# Onipresença”下又单列一行“Onipresença”	“# Onipresença／Onipresença”	删除重复题名行，保留 H1	open
+omnipresence#pt.p003	punctuation	脚注号“3”黏在句号后且未上标	“aí te encontro.3 Filósofos e teólogos”	脚注号改上标或按体例移出正文	open
+omnipresence#pt.p005	typo	英语引文“presente”误作 presence	“Or where can I flee from your presente?”	改 presence	open
+omnipresence#pt.p005	citation	圣经译本名误作“New Revised Standard Edition”	“(New Revised Standard Edition)”	改“New Revised Standard Version (NRSV)”	open
+omnipresence#pt.p010	citation	源文 Ch. 7 误作 Capítulo 2（同段前引 Ch.2 正确）	“chegam em todos os lugares (Carta 187, Capítulo 2)”	核源文改 Capítulo 7	open
+omnipresence#pt.p010	punctuation	“a luz a força”缺逗号；“sustentando- o”连字符后多空格	“a luz a força e a sabedoria…sustentando- o sem esforço”	改“a luz, a força…”；“sustentando-o”	open
+omnipresence#pt.p010	structure	PDF 分页多处句中断段（p009→p010、p011→p012、p015→p016、p023→p024、p028→p029、p031→p032）	“é a natureza de／Deus que é o criador”（p009/p010）	按句末合并跨页断段	open
+omnipresence#pt.p013	person	“Connor”与同段 Christopher Conn 不一致，源文作 Conn	“como sugere Connor”	改 Conn	open
+omnipresence#pt.p013	typo	“espaço- tempo”连字符后多空格	“todo o espaço- tempo”	改 espaço-tempo	open
+omnipresence#pt.p014	translation	将“problem of omnipresence”误译作“problema da onipotência”	“Alguns tratamentos do problema da onipotência”	改 onipresença	open
+omnipresence#pt.p014	structure	六个节标题被并入前段末：p014“2.”、p018“3.”、p024“4.”、p025“5.”、p032“6.”、p033“Referências”	“fórmula tradicional. 2. O poder, o conhecimento e a essência”	拆为独立标题段	open
+omnipresence#pt.p017	typo	“Diz- se”连字符后多空格	“Diz- se de um rei, por exemplo”	改 Diz-se	open
+omnipresence#pt.p017	citation	“S. T. I, 8, 2 e 1”误译 ad 1	“(S. T. I, 8, 2 e 1)”	改“S.T. I, 8, 2, ad 1”	open
+omnipresence#pt.p018	typo	“a está abordagem”应为“a esta abordagem”	“lança uma objeção a está abordagem analógica”	改 esta	open
+omnipresence#pt.p018	punctuation	多处引号未闭合：p018 Anselm、p019 Hartshorne、p024 Swinburne、p030 Stump、p031 Gasser；p033 用直引号	“meramente estar em todos os lugares (Monologion, 23).”缺闭引号	补闭引号并统一弯引号	open
+omnipresence#pt.p024	translation	对照 Summer 2024 源文缺尾句“(2016, p. 113). Swinburne’s account is thus…Aquinas.”	“estimular os seus olhos. 4. O mundo como o corpo de Deus”	核版次补译（并补引号）	open
+omnipresence#pt.p028	translation	漏译 wholly located 定义句（no proper part of it is not located at r），entirely/wholly 术语混用	“Um objeto está inteiramente localizado numa região r apenas se…”	补译并区分 entirely/wholly	open
+omnipresence#pt.p028	typo	“ubiqua”应为“ubíqua”（p031 同）	“sob a forma de entensão ubiqua”	两处改 ubíqua	open
+omnipresence#pt.p030	typo	“a compreensão”缺 crase	“condições adicionais a compreensão tradicional”	改 à compreensão	open
+omnipresence#pt.p033	translation	漏译 even numbers/pure sets 中的 even、pure	“números e conjuntos seriam onipresentes”	补“números pares e conjuntos puros”	open
+omnipresence#pt.p042	structure	书目多条并段：p042 Everitt+Gasser、p048 Inman2021+Jedwab、p049 Leftow+Oakes、p057 Swinburne2016+Taliaferro、p059 Wierenga1988+2010	“Everitt, Nicholas, 2010… Gasser, Georg, 2019”	按条目拆段	open

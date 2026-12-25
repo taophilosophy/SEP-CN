@@ -1,0 +1,35 @@
+p_id	type	finding	evidence	suggestion	status
+necessary-sufficient#pt.p001	meta	章标题“(I) Condições Necessárias e Suficientes *”把卷内序号、标题与脚注星号黏连，且与 H1 重复；授权说明含整段英文未译	“(I) Condições Necessárias e Suficientes *”	拆分序号/星号、删重复题名，授权说明译出或移出正文	open
+necessary-sufficient#pt.p002	meta	译本自注“Edição do Inverno de 2011”，英文授权声明却称据 spring2012 归档；p002–p004 导言为 Winter_2011 源所无	“Edição do Inverno de 2011…archives/spr2012”	核定版次（宜改 Spring 2012 或重译）	open
+necessary-sufficient#pt.p004	structure	PDF 分页句中断段遍及全篇：p003→p004“dos／termos”、p010→p011、p014→p015、p019→p020“abri-／la”、p024→p025、p025→p026、p036→p037、p042→p043、p046→p047、p050→p051、p056→p057、p059→p060、p062→p063、p065→p066	“busca por uma definição dos／termos ‘necessário’ e ‘suficiente’”	合并跨页断段	open
+necessary-sufficient#pt.p005	structure	节标题并入正文：p005“1. Filosofia e Condições”、p007“2.”、p016“3.”、p035“4.”、p062“5. Conclusão”、p065“Referências”	“1. Filosofia e Condições Uma ambição da filosofia”	拆为独立标题段	open
+necessary-sufficient#pt.p006	term	INUS 条件误作“INNS”，缩合展开改 U→N	“condições INNS…Não- necessária embora Suficiente”	改 INUS 并保留原缩合说明	open
+necessary-sufficient#pt.p006	typo	“Não- necessária”“vice- versa”连字符后多空格	“em si Não- necessária…(e vice- versa)”	去空格	open
+necessary-sufficient#pt.p008	citation	“Hintikka e Backman”应为 Bachman（源文及书目 p066）	“Hintikka e Backman, 1991, p. 328”	改 Bachman	open
+necessary-sufficient#pt.p009	typo	“verdadeira(se”缺空格	“p também não pode ser verdadeira(se a condicional”	改“verdadeira (se”	open
+necessary-sufficient#pt.p010	typo	“Dada à teoria padrão”误加 crase	“Dada à teoria padrão, as condições…”	改“Dada a teoria”	open
+necessary-sufficient#pt.p014	typo	“têm sido feita”数不一致	“objeções à teoria padrão têm sido feita”	改 feitas	open
+necessary-sufficient#pt.p016	typo	“quadrupeidade”应为 quadrupedidade	“necessária para a quadrupeidade dos elefantes”	改 quadrupedidade	open
+necessary-sufficient#pt.p017	translation	“meaning containment”误译“restrição de significado”	“em termos da ideia de ‘restrição de significado’”	改“contenção de significado”	open
+necessary-sufficient#pt.p018	wording	“nenhuma dessas afirmações satisfaz ou a compreensão…”句法失衡	“nenhuma dessas afirmações satisfaz ou a compreensão mais natural”	改“não satisfaz nem a compreensão…nem o comportamento”	open
+necessary-sufficient#pt.p021	typo	“abrir a portar”应为 porta	“Enquanto que abrir a portar dependeu”	改 porta	open
+necessary-sufficient#pt.p025	typo	“as dependência”单复数错误	“tentar manter as dependência em ordem”	改 dependências	open
+necessary-sufficient#pt.p028	citation	正文“von Fintel, 1988”源文作 1998（书目作 1997）	“(veja, por exemplo, von Fintel, 1988)”	核改 1998/1997	open
+necessary-sufficient#pt.p029	punctuation	“–que”破折号后缺空格	“a mesma condição –que compro um violoncelo”	改“– que”	open
+necessary-sufficient#pt.p035	citation	“pp. 3634”应为 pp. 363–4	“(veja Wertheimer, 1968, pp. 3634)”	改 pp. 363–4	open
+necessary-sufficient#pt.p043	typo	“suponhas”应为 suponha/suponha-se	“Ora, suponhas que força é a medida”	改 suponha	open
+necessary-sufficient#pt.p044	translation	“capta algumas relações ambiguidade”语义破碎；源文“some inferential relations”	“esse operador capta algumas relações ambiguidade”	改“relações inferenciais”	open
+necessary-sufficient#pt.p046	typo	“o curso o seminário”重复；应作“o seminário”	“a razão pela qual o curso o seminário foi bom”	删重复	open
+necessary-sufficient#pt.p046	typo	“em qualquer curso que participa”缺“de”	“colaborador ativo em qualquer curso que participa”	改“de que participa”	open
+necessary-sufficient#pt.p049	translation	“reason why A has occurred”误作“razão para se pensar por que A ocorreu”	“B será às vezes uma razão para se pensar por que A ocorreu”	改“razão pela qual A ocorreu”	open
+necessary-sufficient#pt.p052	typo	“podem…serem”不定式误用；“bem sucedida”少连字符	“podem algumas condicionais serem entendidas…bem sucedida”	改“podem…ser entendidas”；“bem-sucedida”	open
+necessary-sufficient#pt.p052	translation	“converse entailment”误作“acarretamento da conversa”	“não há acarretamento da conversa”	改“acarretamento converso”	open
+necessary-sufficient#pt.p052	translation	“generous good humour”误作“forte bom humor”	“o seu forte bom humor”	改“generoso bom humor”	open
+necessary-sufficient#pt.p055	typo	“somem 360 graus”应为 somam	“os seus ângulos externos somem 360 graus”	改 somam	open
+necessary-sufficient#pt.p058	typo	“quaisquer uma”应为 qualquer uma	“Se quaisquer uma dessas condições for falsa”	改 qualquer	open
+necessary-sufficient#pt.p058	typo	“é uma razão pela qual tem quatro lados”缺主语	“uma figura que é um quadrado é uma razão pela qual tem quatro lados”	改“pela qual ela tem”	open
+necessary-sufficient#pt.p061	person	源文 Lys 误作 Lis（两处）	“Um amigo de Lis…Lis observa”	改 Lys	open
+necessary-sufficient#pt.p061	typo	“Critica da Razão Pura”首处缺重音	“‘Critica da Razão Pura de Platão’”	改 Crítica	open
+necessary-sufficient#pt.p062	typo	“poder-se- ia”连字符后多空格	“poder-se- ia dizer que”	改 poder-se-ia	open
+necessary-sufficient#pt.p063	typo	“esta sendo dito”缺重音	“do que esta sendo dito”	改 está	open
+necessary-sufficient#pt.p064	typo	“Com já notamos”应为 Como	“Com já notamos, mesmo o uso inferencial”	改 Como	open

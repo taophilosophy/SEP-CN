@@ -1,0 +1,22 @@
+p_id	type	finding	evidence	suggestion	status
+evolution#pt.p004	meta	译本说明指错词条：写作 “the entry on Biological Altruism by Roberta Millstein”，本条实为 Evolution（Biological Altruism 的作者是 Samir Okasha）	The following is the translation of the entry on Biological Altruism	将词条名改为 Evolution，并核对作者署名	open
+evolution#pt.p004	residue	整段英文译本与授权说明未译，且 URL 被空格截断为 “https:// plato.stanford.edu/…”	https:// plato.stanford.edu/entries/evolution/	译成葡文或移入前置说明，并修复被空格截断的 URL	open
+evolution#pt.p006	typo	全篇分号被写成希腊问号 U+037E，共 10 处：p006、p008、p013、p015、p016、p020、p021、p024、p035、p036	questões filosóficas correlatas; encerra com um sumário	全部替换为半角分号 “;”	open
+evolution#pt.p009	typo	书名拼写错误：“On the Origins of Species” 多出 s，应为 “On the Origin of Species”	na primeira edição de On the Origins of Species	改为 On the Origin of Species（并按体例作斜体）	open
+evolution#pt.p012	citation	Futuyma 引文页码作 “(2005, p. 5)”，所据 Winter 2021 原文作 “(2005: 2)”	e humanos. (2005, p. 5)	核对原书页码，若据原版应改回 p. 2	open
+evolution#pt.p017	wording	“têm tentando” 不合规范，应为 “têm tentado”	filósofos e biólogos têm tentando também estender	改为 “têm tentado”	open
+evolution#pt.p017	translation	“Figuring out how and whether” 只译成 “conceber uma maneira de”，漏译 “whether（是否）”	A tentativa de conceber uma maneira de estender a definição	改为 “弄清楚如何以及是否将进化定义扩展到这一领域”	open
+evolution#pt.p018	typo	脚注 9 访问日期写法 “Acesso em 20 jan. 2022.” 缺冒号，同篇其他注均作 “Acesso em:”	Acesso em 20 jan. 2022.	改为 “Acesso em: 20 jan. 2022.”	open
+evolution#pt.p019	structure	脚注插在句中导致整句被拆段：p017 “…é parte”＋p018 注 9＋p019 “do estudo da evolução cultural10 .”；同类 p028/p030、p032/p034、p036/p038	do estudo da evolução cultural10 .	脚注与正文分离，合并被截断的句子	open
+evolution#pt.p021	structure	节标题与正文黏连：“2 Os modos da evolução É essencial entender…”（p007、p027 的标题独立，体例不一致）	2 Os modos da evolução É essencial entender que os biólogos	将节标题 “2 Os modos da evolução” 独立成段	open
+evolution#pt.p024	term	“estaticistas” 误译 statisticalist，应与 causalistas 对举作 “estatisticistas”	entre causalistas e estaticistas	改为 “estatisticistas”	open
+evolution#pt.p026	translation	“as definições provindas da genética de populações e de outras áreas” 把 “other definitions of natural selection” 改成 “其他领域的定义”，丢失 “自然选择”	as definições provindas da genética de populações e de outras áreas	改为 “人口遗传学的定义以及其他关于自然选择的定义”	open
+evolution#pt.p028	translation	“publicamente nas aulas de ciências” 把 “in a public school science classroom（公立学校科学课堂）” 误作 “公开地”	não deveria ser ensinado publicamente nas aulas de ciências	改为 “不应在公立学校的科学课堂上教授”	open
+evolution#pt.p028	typo	表原因连接词两处误作 “por que”：“por que ele não cumpre…”“por que ele carece…”，应为 “porque”	o criacionismo por que ele não cumpre algum critério	两处均改为 “porque”	open
+evolution#pt.p031	punctuation	脚注号与标点间夹空格，且斜杠后多空格：如 “genótipo/ fenótipo26 ,”“Darwin3 ).”“SEP4 .”	distinção genótipo/ fenótipo26 , sendo	脚注号紧贴正文标点，删去多余空格；改为 “genótipo/fenótipo26,”	open
+evolution#pt.p032	typo	“ou pelos menos reprodução” 中 “pelos menos” 误，应为 “pelo menos”	ou pelos menos reprodução	改为 “ou pelo menos reprodução”	open
+evolution#pt.p034	translation	选择层次列举漏译 “the species”：原文 “gene, organism, group, species, or all of the above”，译文只列 gene、organismo、grupo	no nível do gene, do organismo, do grupo ou de todos eles?	补入 “da espécie”：“do gene, do organismo, do grupo, da espécie ou de todos eles”	open
+evolution#pt.p034	term	interactors 译法前后不一：同段先作 “interagentes”，括注又作 “interadores”；p035 亦作 “interadores”	veículos (ou interagentes)	统一为 “interagentes” 或 “interatores”，全篇一致	open
+evolution#pt.p035	wording	“Há ali, como em muitas outras áreas…” 把 “Here” 误作 “ali（那里）”，应为 “aqui”	Há ali, como em muitas outras áreas da filosofia	改为 “Aqui, como em muitas outras áreas…”	open
+evolution#pt.p040	structure	参考文献被 PDF 断行拆成 p040–p045 六个碎片段，条目跨段拼接（如 p041 尾接 DARWIN 1874，p042 尾接 DOBZHANSKY）	DARWIN, C. R. The Origin of Species by Means of Natural Selection, or the	按条目合并为完整段落，每条独立	open
+evolution#pt.p041	typo	两处 Darwin Online URL 中插入空格：“http://darwin-online.org.uk/ content/…”（p041、p042），链接失效	http://darwin-online.org.uk/ content/frameset?itemID=F373	删除空格恢复完整 URL	open

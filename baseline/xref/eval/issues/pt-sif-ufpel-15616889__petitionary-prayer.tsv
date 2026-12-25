@@ -1,0 +1,23 @@
+p_id	type	finding	evidence	suggestion	status
+petitionary-prayer#pt.p007	structure	PDF 分栏或脚注导致句中拆段：p006 末 “de modo que,” 与 p007 首 “se a oração não tivesse sido feita…”；同类 p011/p012、p015/p016、p018/p019、p023/p024	de modo que, / se a oração não tivesse sido feita	合并被拆开的句子并校正段落边界	open
+petitionary-prayer#pt.p007	structure	节标题与正文黏连：p007 末 “2. Imutabilidade e impassibilidade divina”、p013 首 “3. Onisciência divina Um outro enigma…”、p021 首 “4. Perfeição moral divina Tradicionalmente…”	cap. 3) 2. Imutabilidade e impassibilidade divina	将第 2、3、4 节标题独立成段	open
+petitionary-prayer#pt.p007	translation	“o solicitado poderia não ter ocorrido” 弱化原文 “would not have occurred”，条件句应作 “não teria ocorrido”	o solicitado poderia não ter ocorrido	改为 “o solicitado não teria ocorrido”	open
+petitionary-prayer#pt.p007	typo	“e, de fato, amanhã chover” 动词形式误，应为 “chove”（或 “chova”）	amanhã e, de fato, amanhã chover, isso por si só	改为 “e, de fato, amanhã chove”	open
+petitionary-prayer#pt.p007	translation	“oração por chuva foi atendida” 把 effective 误作 answered；本段正区分 answered 与 effective，下句已用 “eficaz”	dizermos que a oração por chuva foi atendida	改为 “que a oração por chuva foi eficaz”	open
+petitionary-prayer#pt.p007	typo	多处 “a” 缺重音（应作 à）：p007 “devido a oração”、p013 “relacionado a eficácia”、p021 “fornecer à Deus”（多 crase）、p011 “resposta à ela”	ao menos em parte, devido a oração	分别改为 “devido à oração”“relacionada à eficácia”“fornecer a Deus”“resposta a ela”	open
+petitionary-prayer#pt.p010	translation	省略 SEP 互见条目：原文 p010 “the entries on God and other ultimates and immutability”、p009 “God and other ultimates”、p014 “the entry on process theism” 均未译	(Para aprofundar o tema, consultar: Creel (1985)).	补译被省略的互见条目，或注明所据旧版次	open
+petitionary-prayer#pt.p013	translation	把 “either (…) or it isn’t” 译成 “ou é algo que ele sabe que não será realizado”，将 “不知其为真” 误作 “知其为假”	ou é algo que ele sabe que não será realizado	改为 “要么是上帝已经知道会发生的事，要么不是”	open
+petitionary-prayer#pt.p014	punctuation	括号未闭合：“(cf. Hasker (1989); Rissler (2006, [outros recursos da internet]).” 三个左括号仅两个右括号	Rissler (2006, [outros recursos da internet]).	在句号前补右括号 “))”	open
+petitionary-prayer#pt.p017	punctuation	主语与谓语间误加逗号：“Defensores da visão chamada “eternidade atemporal”, sustentam…”；p026 “Richard Swinburne, Daniel e Frances Howard-Snyder, sustentam” 同类	Defensores da visão chamada “eternidade atemporal”, sustentam	删去主语后的逗号	open
+petitionary-prayer#pt.p019	typo	“permite a ele responde-las” 代词前不定式缺扬抑符，应作 “respondê-las”	de um modo que permite a ele responde-las	改为 “respondê-las”	open
+petitionary-prayer#pt.p020	person	作者姓氏误拼 “Howard-Snider”（p020、p026），同篇 p026 前文及参考文献作 “Howard-Snyder”	Howard-Snider, (2011)	统一改为 “Howard-Snyder”	open
+petitionary-prayer#pt.p020	punctuation	作者与年份间多逗号：“Timpe, (2005)”“Smilansky, (2012)”“Murray e Meyers, (1994)”“Swinburne, (1998)”“Davison, (2017, cap. 7)”等	para aprofundar essa questão cf. Timpe, (2005)	删去作者后的逗号，作 “Timpe (2005)”	open
+petitionary-prayer#pt.p020	translation	“Tais orações serão eficazes” 把 “could be effective” 的或然语气强化为将来必然，应作 “poderão ser eficazes”	Tais orações serão eficazes, a depender da extensão	改为 “Tais orações poderão ser eficazes”	open
+petitionary-prayer#pt.p030	typo	“Embora alguns estudos anteriores sugeriram” 从句应用虚拟式 “sugerissem”；同段 “cf: Benson” 应为 “cf. Benson”	Embora alguns estudos anteriores sugeriram uma correlação	改为 “sugerissem”；“cf:” 改 “cf.”	open
+petitionary-prayer#pt.p033	typo	期刊卷期标点误：“Religious Studies ,19: 25-42” 逗号前多空格、后缺空格	Religious Studies ,19: 25-42, 1983	改为 “Religious Studies, 19: 25–42”	open
+petitionary-prayer#pt.p034	structure	参考文献多条并作一段：p034（Basinger 2004＋Benson 2006）、p042（Davison 2022＋Flint 1998）、p046、p048、p049、p050、p051、p052 同类	255– 264, 2004. BENSON, Herbert; Et Al.	每条参考文献独立成段	open
+petitionary-prayer#pt.p034	typo	页码与卷期空格错误：“255– 264” 破折号后多空格、“151(4):934–42” 冒号后缺空格	255– 264, 2004	改为 “255–264”“151(4): 934–42”	open
+petitionary-prayer#pt.p036	person	引用姓氏缺变音符：“BRUMMER, Vincent”及 p005 “BRUMMER, 2008”，同篇 p031 作 “Brümmer”，原文为 “Brümmer”	BRUMMER, Vincent. What Are We Doing When We Pray?	改为 “Brümmer”	open
+petitionary-prayer#pt.p040	typo	连字符后误插空格：“Response to Daniel and Frances Howard- Snyder”	Response to Daniel and Frances Howard- Snyder	改为 “Howard-Snyder”	open
+petitionary-prayer#pt.p049	typo	参考文献标点误：“In.: Michael L. Peterson (ed.): Contemporary Debates”，应为 “In: … (ed.),”	In.: Michael L. Peterson (ed.): Contemporary Debates	改为 “In: Michael L. Peterson (ed.), Contemporary Debates…”	open
+petitionary-prayer#pt.p052	citation	卷期格式误：“Religious Studies. 41.3: 305–322”，原文作 “Religious Studies, 41(3): 305–322”	Religious Studies. 41.3: 305–322, 2005	改为 “Religious Studies, 41(3): 305–322”	open
