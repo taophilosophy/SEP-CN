@@ -1,0 +1,59 @@
+p_id	type	finding	evidence	suggestion	status
+feminism-political#pt.p001	structure	词条标题前有卷次编号 “(IV)”，脚注序号 “8” 紧粘标题末	(IV) Filosofia Política Feminista8	清理为 “Filosofia Política Feminista”，脚注号与标题分离	open
+feminism-political#pt.p002	align	开篇段在 Summer 2023 源文无对应（疑据 Winter 2018 版）	A filosofia política feminista é uma área da filosofia que está	核对版次并说明该段来源，或在对照中剔除	open
+feminism-political#pt.p003	meta	译者说明整段仍为英文，且 “Disponível em” 后仅存锚文本，版本标 Winter 2018	The following is the translation of the entry on Feminist Political Philosophy	按体例译成葡文、补回 URL，并核对所据版次	open
+feminism-political#pt.p004	align	此段在 Summer 2023 源文无对应（承接译本开篇，疑据 Winter 2018 版）	Embora a filosofia feminista tenha sido instrumental na crítica e reconstrução	核对版次并说明该段来源	open
+feminism-political#pt.p007	typo	引注中 Millett 误拼为 Millet	(Millet, 1970)	改为 “(Millett, 1970)”	open
+feminism-political#pt.p009	translation	“fault lines” 误译为 “falhas”，应为 “linhas de fratura/clivagens”	Um grande conjunto de falhas no pensamento feminista desde a década de 1990	改为 “linhas de fratura” 或 “clivagens”	open
+feminism-political#pt.p010	structure	正文多处被 PDF 断栏切成半句段落（p009/p010、p015/p016、p021/p022 等 20 余处）	específica das mulheres da dos homens. O foco de Irigaray	按句合并被切断的段落，重排段落边界	open
+feminism-political#pt.p011	translation	“take their cue from” 误译为 “assumiriam sua sugestão”	que tanto assumiriam sua sugestão quanto emprestariam a linguagem	改为 “que se inspirariam nela e tomariam emprestada a linguagem”	open
+feminism-political#pt.p011	typo	主谓不一致：“os debates ... foi ainda mais desafiado”	pudesse fundamentar a política feminista foi ainda mais desafiado	改为 “foram ainda mais desafiados”	open
+feminism-political#pt.p013	translation	“following” 误译为 “posteridade”，此处指“跟随/沿袭”	Porém, nunca acrítica em sua posteridade.	改为 “Porém, isso nunca foi um seguimento acrítico”	open
+feminism-political#pt.p018	wording	介词误用：“Veja o verbete em História Feminista da Filosofia”	Veja o verbete em História Feminista da Filosofia.	改为 “Veja o verbete sobre História Feminista da Filosofia”	open
+feminism-political#pt.p019	structure	节标题编号错误：应为 “2.”，却作 “1.”，与 p005 的 “1.” 重号	1. Abordagens e debates contemporâneos	改为 “2. Abordagens e debates contemporâneos”	open
+feminism-political#pt.p021	typo	“naética” 缺空格	Por exemplo, naética global há um debate	改为 “Por exemplo, na ética global...”	open
+feminism-political#pt.p022	translation	“from standpoint philosophy to feminist phenomenology” 误合为 “da filosofia do ponto de vista da fenomenologia feminista”	da filosofia do ponto de vista da fenomenologia feminista	改为 “da filosofia do ponto de vista à fenomenologia feminista”	open
+feminism-political#pt.p022	punctuation	括号前多一逗号	sobre deficiência, (ver Perspectivas feministas sobre a deficiência)	删除 “deficiência,” 后的逗号	open
+feminism-political#pt.p025	typo	句中普通名词误大写：“o Feminismo liberal”	Das categorias de Jaggar, o Feminismo liberal continua sendo	改为 “o feminismo liberal”	open
+feminism-political#pt.p027	wording	“tornar ... como” 结构不当	tornando as relações de poder dentro do lar como “naturais”	改为 “tornando ... naturais”	open
+feminism-political#pt.p028	wording	“confundir ... como” 搭配不当，应为 “confundir ... com”	confundindo seus valores etnocentricamente derivados como universais	改为 “confundindo ... com universais”	open
+feminism-political#pt.p034	punctuation	引注逗号后缺空格	(MacKinnon, 1989,113)	改为 “(MacKinnon, 1989, 113)”	open
+feminism-political#pt.p036	translation	“hold women back” 误译为 “reter as mulheres”	como o poder e o privilégio continuam a reter as mulheres	改为 “impedir as mulheres de avançar”	open
+feminism-political#pt.p037	wording	标题数的一致：“Feminismos socialista e marxista” 应为复数形容词（p053 同类）	2.3 Feminismos socialista e marxista	改为 “Feminismos socialistas e marxistas”；p053 改 “Feminismos decoloniais e interseccionais”	open
+feminism-political#pt.p040	en-defect	源文如此：espcially 为拼写错误	This is espcially evident in new feminist work in critical theory	源文应为 “especially”；译文无需改	open
+feminism-political#pt.p042	en-defect	源文如此：developed from in 多一词	largely developed from in the Anglo-American context	源文应为 “developed in”；译文无需改	open
+feminism-political#pt.p044	translation	漏译 “care ethicists”，误作 “éticos de justiça e de cuidado”	entre liberais que defendiam ideais universais e éticos de justiça e de cuidado	改为 “entre liberais que defendiam ideais universais de justiça e eticistas do cuidado”	open
+feminism-political#pt.p044	wording	“têm procurado buscar” 语义重复	Alguns eticistas do cuidado têm procurado buscar as virtudes	改为 “têm procurado acolher/valorizar as virtudes”	open
+feminism-political#pt.p045	translation	漏译 “how”，且 “whether ... how women-as-care-givers have distinct virtues” 结构被扭曲	hipótese de haver virtudes distintas das mulheres-cuidadoras	改为 “levanta a questão de se, e em caso afirmativo como, as mulheres-cuidadoras têm virtudes distintas”	open
+feminism-political#pt.p045	term	术语不一致：p044 用 “eticistas do cuidado”，此处用 “éticos do cuidado”	A resposta dos éticos do cuidado a esse problema	统一为 “eticistas do cuidado”	open
+feminism-political#pt.p046	citation	Krause 年份脱漏，源文为 Krause 2008	Hall, 2005, Krause, e Nussbaum, 2015	改为 “Hall, 2005, Krause, 2008 e Nussbaum, 2015”	open
+feminism-political#pt.p047	translation	“making both life and the possibility ... untenable” 误译为 “assumindo a vida e a possibilidade como ação política”	assumindo a vida e a possibilidade como ação política	改为 “tornando tanto a vida quanto a possibilidade de ação política... cada vez mais insustentáveis”	open
+feminism-political#pt.p047	term	“willfulness” 译作 “vontade”，词义流失	como a “vontade” indisciplinada é desencorajada	改为 “obstinação” 或 “voluntariosidade”	open
+feminism-political#pt.p047	en-defect	源文如此：delf-discipline 多一字母	delf-discipline	源文应为 “self-discipline”；译文 “autodisciplina” 正确	open
+feminism-political#pt.p048	term	“agency” 译作 “relações (agency)” 不确（p065、p066 同），且 “sinônimos” 与 “relações” 性数不合	essas relações (agency) não precisam ser sinônimos de autonomia	“agency” 统一作 “agência”；改为 “a agência não precisa ser sinônimo de autonomia”	open
+feminism-political#pt.p052	translation	“women of color” 误译为 “negras”	não representava as necessidades das mulheres pobres e negras	改为 “mulheres pobres e mulheres de cor”	open
+feminism-political#pt.p052	typo	主谓不一致：“mulheres ... que ... não representava ... e acabou”	que, por causa de sua perspectiva estreita, não representava as necessidades	改为 “não representavam ... e acabaram”	open
+feminism-political#pt.p052	typo	“sob o categoria” 性误配	não inclui as mulheres sob o categoria da humanidade	改为 “sob a categoria”	open
+feminism-political#pt.p052	wording	“pretends to speak” 译作 “falseia o falar”，语气偏差	o movimento feminista falseia o falar em nome de todas as mulheres	改为 “pretende falar em nome de todas as mulheres”	open
+feminism-political#pt.p055	wording	“primary battle” 直译为 “batalha primária”	A batalha primária do Partido Democrata dos EUA em 2008	改为 “as primárias do Partido Democrata dos EUA em 2008”	open
+feminism-political#pt.p056	translation	漏译 “all need to be attended to in talking about political change”，误作 “mudaram”	as interseções de nossas múltiplas identidades (raça, gênero, orientação	补译为 “... todas precisam ser consideradas ao falar de mudança política”	open
+feminism-political#pt.p060	typo	“verbete” 误拼为 “verbdete”	no verbdete sobre Discriminação	改为 “no verbete sobre Discriminação”	open
+feminism-political#pt.p060	typo	英文篇名 “Demarginalizing” 误拼为 “Desmarginalizing”	como “Desmarginalizing the	改为 “Demarginalizing”	open
+feminism-political#pt.p060	en-defect	源文如此：Instersectionality 拼写错误；正文 Collins 1990 与文献 2000 不一致	Instersectionality, which is in part a theory of power	源文应为 “Intersectionality”，并统一 Collins 年份	open
+feminism-political#pt.p063	translation	“does not begin from the binary of gender” 误译为 “não seja nem binária e nem de gênero”	que não seja nem binária e nem de gênero	改为 “que não parta do binarismo de gênero”	open
+feminism-political#pt.p064	citation	正文夹注作者全大写，与体例不一（另见 p073 HONIG、p076 BENHABIB）	(DIETZ 2003, 419)	改为 “(Dietz 2003, 419)”	open
+feminism-political#pt.p067	typo	“soliciação” 误拼，应为 “solicitação”	a prática pública baseada em soliciação contingencial do acordo dos outros	改为 “solicitação”	open
+feminism-political#pt.p071	en-defect	源文如此：On this questions 数误	On this questions, theorists tend to diverge into two groups	源文应为 “On these questions” 或 “On this question”	open
+feminism-political#pt.p074	wording	并列结构不当：“muito inspirada por sua leitura ... e na obra”	muito inspirada por sua leitura não agonística de Arendt, e na obra	改为 “e pela obra do teórico crítico alemão”	open
+feminism-political#pt.p074	en-defect	源文如此：look for ways, amidst ..., it is possible 缺 whether	look for ways, amidst all the differences and questions about the lack	源文疑脱 “whether”；译文已按 “de chegar” 顺畅处理	open
+feminism-political#pt.p079	typo	主谓不一致：“Young, junto com Nancy Fraser ... temiam”	Young, junto com Nancy Fraser (Fraser 1989) e outros, temiam	改为 “temia” 或 “Young e Fraser ... temiam”	open
+feminism-political#pt.p079	residue	正文残留方括号编辑插入语 “[com o fato de]”	Young se preocupou [com o fato de] que a deliberação	并入正文：“Young se preocupou com o fato de que a deliberação”	open
+feminism-political#pt.p082	translation	引文脱漏整句 “Simply put, associational feminists scrutinize...”	as condições de exclusão para teorizar a emancipação	补译 “Em suma, as feministas associativas examinam as condições de exclusão...”	open
+feminism-political#pt.p084	structure	“Bibliografia” 与首条混排，191 条文献被 PDF 挤成 12 个长段	Bibliografia ABBEY, R. The Return of Feminist Liberalism. Durham, UK: Acumen	“Bibliografia” 独立成标题，每条文献单独成段	open
+feminism-political#pt.p086	citation	Brown, States of Injury 年份误作 1985，源文献为 1995	–––. States of Injury, Princeton: Princeton University Press, 1985	改为 “1995”	open
+feminism-political#pt.p086	citation	Butler “Contingent foundations” 条脱年份 1995	“Contingent foundations: feminism and the question of ‘postmodernism’,”	补 “1995.” 并统一页码体例	open
+feminism-political#pt.p086	typo	标点误作 “BUTLER, J; and J. W. SCOTT”	BUTLER, J; and J. W. SCOTT	改为 “BUTLER, J. and J. W. SCOTT”	open
+feminism-political#pt.p086	en-defect	源文如此：E. LaClau 误拼（应为 Laclau）	J. Butler, E. LaClau, S. Žižek (eds.)	源文应为 “E. Laclau”	open
+feminism-political#pt.p087	typo	合著者姓 Kittay 脱漏，仅存 “E. K.”	Carlson, L. and E. K. Cognitive Disability and Its challenge	改为 “Carlson, L. and E. Kittay”	open
+feminism-political#pt.p091	en-defect	源文如此：Engleweood Cliffs 误拼	Engleweood Cliffs, NJ: Prentice-Hall	源文应为 “Englewood Cliffs”	open
+feminism-political#pt.p092	en-defect	源文如此：Feminims、Nurayan 误拼	Third World Women and the Politics of Feminims	源文应为 “Feminisms”；同页 “Nurayan Uma” 应为 “Narayan Uma”	open

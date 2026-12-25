@@ -1,10 +1,10 @@
 # Z1 070 全量验证：2026-12-25 落账（如实分三类）
 
-- 来源：用户指令「复核073，补遗，推送，继续」＋本轮裁定「Z1 现在落账，如实分三类」。
-- 落账原则：**不宣称全绿**。逐项给命令原文、真实退出码、归属与去向；红项分「既有遗留」「新发现」「环境脏态」三类。
+- 来源：用户指令“复核073，补遗，推送，继续”＋本轮裁定“Z1 现在落账，如实分三类”。
+- 落账原则：**不宣称全绿**。逐项给命令原文、真实退出码、归属与去向；红项分“既有遗留”“新发现”“环境脏态”三类。
 - 环境：`main` 起点 `2d5a95d4`（073 复核补遗）→ 落账时 HEAD `4b6e1279`（并行 083／085 会话已提交）。
 - 工具链：`sep 0.1.0`；`rustc 1.100.1 (20ddd0171 2026-11-25)`。
-- **纪律**：所有退出码单独取得（`cmd > log 2>&1; echo "EXIT=$?"`）。本轮曾出现 `cmd | tail; echo $?` 吞码致「clippy exit 0」误报，已修正并全文重测。
+- **纪律**：所有退出码单独取得（`cmd > log 2>&1; echo "EXIT=$?"`）。本轮曾出现 `cmd | tail; echo $?` 吞码致“clippy exit 0”误报，已修正并全文重测。
 
 ## 1 三类划分口径
 
@@ -48,18 +48,18 @@
 
 此前 `2026-12-23.md` 记 golden 53／53 绿；`2026-12-24.md` 开工基线只跑 `check --all`、**未跑 golden**，故该 4 红静默两天未被发现。
 
-### 4.1 根因：`2fa8fe1b`（2026-12-24）「仓库重整」删除了 4 个**判据输入**
+### 4.1 根因：`2fa8fe1b`（2026-12-24）“仓库重整”删除了 4 个**判据输入**
 
 | golden 例 | 输入（被删） | 删除后果 |
 | ---- | ---- | ---- |
 | `check_term_pool` | `specs/008-terminology-campaign/results/prescreen-2026-11-18.json`（301,338 B） | `term-pool.rs:77-93` 用 `Option`＋`.ok()?` 读取，缺失即 `manifest_keys=null`、I2 孤儿检查整段跳过，**仍返回 ok=true**（门静默降级） |
 | `check_terms` | `specs/058-term-full-reextraction/results/term-pair-index.json.gz`（9,397,475 B）、`std-pair-index.json.gz`（222,657 B） | `terms.rs:806` 的 `if pair_path.is_file()` 在索引缺失时跳过整段 → 少 **11 条**审定配对告警（期望 141＝130 缺原文＋10 配对＋1 汇总行） |
-| `term_audit` | `specs/008-terminology-campaign/results/queries/`（25,754 个 json，4 provider，实测 395 MB） | `audit.rs:192` 以「四 provider 均无凭证记录」判 `未查证`；凭证缓存全消失 → `未查证` 1,900→15,007；`rows 15007`／`wiki 21` 仍精确相等，反证业务数据未动 |
+| `term_audit` | `specs/008-terminology-campaign/results/queries/`（25,754 个 json，4 provider，实测 395 MB） | `audit.rs:192` 以“四 provider 均无凭证记录”判 `未查证`；凭证缓存全消失 → `未查证` 1,900→15,007；`rows 15007`／`wiki 21` 仍精确相等，反证业务数据未动 |
 | `mech_audit` | `zh/a/action.md` 的**提交历史**（`2fa8fe1b` 将历史压平为无父 root，全仓仅 40 提交） | `mech_audit.rs:149-190` 数据源为 `git log -- <path>`＋`git show -U0`；压平后该路径只有 1 条纯新增提交，取不到 (old,new) 对 → `conn 90→0`／`pure 8→0`／`spots 106→0`／`susp 8→0` |
 
 **共同点**：4 例都不是业务数据变化，而是**判据输入被删**。批量 `--record` 重录会把 I2 孤儿门、ADR-0088 审定配对门、termbase 凭证查证门与机械替换回溯审计**同时降级为永久空壳**，故**禁止重录**。
 
-### 4.2 本轮已处置（用户 2026-12-25 裁定「从 37e9bd476 取回被删输入」）
+### 4.2 本轮已处置（用户 2026-12-25 裁定“从 37e9bd476 取回被删输入”）
 
 已从远端 blob 精确取回三件，**hash 与远端 blob SHA 逐字节相同**：
 
@@ -76,8 +76,8 @@
 | 例 | 现状 | 去向 |
 | ---- | ---- | ---- |
 | `check_terms` | 仍 exit 1；225 处差异（`orig_missing` 109＋`warnings` 116）**全部为行号漂移**（如 `891 vs 892`） | 红-C 变体：根因为工作树 `zh/shu-yu-biao.md` **10,202 行 vs HEAD 10,177 行**（+25，他人重排）。待重排收口后复测；**此刻绝不可 record** |
-| `term_audit` | 仍红：`queries/` 尚未恢复 | 用户裁定「全量入库 395 MB」，取回作业已启动（25,754 文件，后台运行）。完成后复测；JWT 按 `.github/SECURITY.md` 现状不再处理（服务端已判无效、HEAD 已脱敏、历史不重写） |
-| `mech_audit` | 仍红：历史压平不可逆 | 需恢复 `zh/a/action.md` 的 7 个历史提交可达性（`37e9bd476`…`eec2dbfa2` 对象在远端仍在），或该例登记 skip 并注明「历史压平」。**不得录 0** |
+| `term_audit` | 仍红：`queries/` 尚未恢复 | 用户裁定“全量入库 395 MB”，取回作业已启动（25,754 文件，后台运行）。完成后复测；JWT 按 `.github/SECURITY.md` 现状不再处理（服务端已判无效、HEAD 已脱敏、历史不重写） |
+| `mech_audit` | 仍红：历史压平不可逆 | 需恢复 `zh/a/action.md` 的 7 个历史提交可达性（`37e9bd476`…`eec2dbfa2` 对象在远端仍在），或该例登记 skip 并注明“历史压平”。**不得录 0** |
 
 ## 5 Z1 结论
 
@@ -88,7 +88,7 @@
 - 红-B 1 项：`golden` 4 例（本轮新发现；已修复 1 例，2 例等数据/历史，1 例等重排收口）。
 - 红-C 5 项：`check --all` 的 5 门（他人 1,289 文件在途重排所致）。
 
-Z1 原验收「全部退出 0」当前不成立。待清顺序：① 并行会话重排落定 → 复测 `check --all` 与 `check_terms`；② `queries` 取回完成 → 复测 `term_audit`；③ `mech_audit` 待用户裁定恢复历史或登记 skip；④ `cargo test` 1 fail 按既有遗留豁免或另立卡。
+Z1 原验收“全部退出 0”当前不成立。待清顺序：① 并行会话重排落定 → 复测 `check --all` 与 `check_terms`；② `queries` 取回完成 → 复测 `term_audit`；③ `mech_audit` 待用户裁定恢复历史或登记 skip；④ `cargo test` 1 fail 按既有遗留豁免或另立卡。
 
 ## 6 本轮副作用与止损记录（如实披露）
 

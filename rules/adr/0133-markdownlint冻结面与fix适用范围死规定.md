@@ -6,7 +6,7 @@
 
 ## 1 问题
 
-ADR-0121 确立了「中英共用同一规则面」，但对**规则的作用范围**只排除了 `en/`，未逐类列明其他**禁改面**。`.markdownlint-cli2.jsonc` 的 `globs: ["**/*.md", "!en/**", "!yuanwen/**", "!script/**", …]` 与 `ignores: [bun.lock, SUMMARY.md, en/SUMMARY*.md, tools/tests/fixtures/**]` 因此留下三个缺口：
+ADR-0121 确立了“中英共用同一规则面”，但对**规则的作用范围**只排除了 `en/`，未逐类列明其他**禁改面**。`.markdownlint-cli2.jsonc` 的 `globs: ["**/*.md", "!en/**", "!yuanwen/**", "!script/**", …]` 与 `ignores: [bun.lock, SUMMARY.md, en/SUMMARY*.md, tools/tests/fixtures/**]` 因此留下三个缺口：
 
 1. **归档/冻结数据目录**：`baseline/xref/texts/**`、`baseline/en-patches/**`、`baseline/en-errata/**` 是**逐字节保真的数据**，不是可自由排版的文档。归一化会直接改变其内容哈希，使 `norm_sha256` 校验全数失败。
 2. **故意写坏的测试夹具**：`tools/golden/fixtures/**`（注意与已排除的 `tools/tests/fixtures/**` 是**两个不同目录**）必须保持"错误形态"才能测出 lint 规则；一旦被 `--fix` 归一，测试即恒定通过或恒定失败，等于测试失效。
@@ -30,7 +30,7 @@ ADR-0121 确立了「中英共用同一规则面」，但对**规则的作用范
 | `tools/tests/fixtures/**` | 本 ADR | 同上 |
 | `state/**`、`script/**` | ADR-0023（本地运行态） | 无 |
 
-**判据**：一个目录若「内容本身即为被校验的数据」，或「故意写坏用于测出缺陷」，则不属 lint 作用面。反之，叙事文档（`rules/`、`specs/`、`zh/`、`README` 等）属作用面，应合规。
+**判据**：一个目录若“内容本身即为被校验的数据”，或“故意写坏用于测出缺陷”，则不属 lint 作用面。反之，叙事文档（`rules/`、`specs/`、`zh/`、`README` 等）属作用面，应合规。
 
 ### 2.2 `--fix` 的使用死规定
 
@@ -50,7 +50,7 @@ ADR-0121 确立了「中英共用同一规则面」，但对**规则的作用范
 
 **规则**：派生视图与结构事实源**手改即违规**。
 - 派生视图（`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`）只能由 `sep termbase render` 重生成；要改内容必须改 `baseline/termbase/*.tbx` 的源字段，再重渲染。
-- 若确需对派生视图做 lint 归一，**唯一合法路径**是：把归一规则下沉到 `termbase render` 的渲染器（使派生结果本身合规），而非手改产物。手改产物属 ADR-0062 意义上的「改派生」禁令范围。
+- 若确需对派生视图做 lint 归一，**唯一合法路径**是：把归一规则下沉到 `termbase render` 的渲染器（使派生结果本身合规），而非手改产物。手改产物属 ADR-0062 意义上的“改派生”禁令范围。
 - 结构事实源（`zh/SUMMARY.md`、`zh/mu-lu-s.md`）同理：只能由对应工具或人工按结构规则改，不得由格式化器批量改写。
 
 ### 2.3c 参考译文目录 `translations/`（2026-12-25 用户裁定）
@@ -67,8 +67,8 @@ ADR-0121 确立了「中英共用同一规则面」，但对**规则的作用范
 
 **准入与保真**：
 - 每条须有首行元数据头 `<!-- sep-xref: {...} -->`（沿用 ADR-0132 schema）。
-- `raw_sha256` 锁定**抓取时的原始字节**，永不改写——这是「未篡改」的铁证。
-- `norm_sha256` 改为**语义归一哈希**：先按 §2.2 合法归一（列表符统一、空行折叠、行尾空白剔除），再算 SHA-256。这样 lint 合规化不破哈希，且仍可证「文字未变」。
+- `raw_sha256` 锁定**抓取时的原始字节**，永不改写——这是“未篡改”的铁证。
+- `norm_sha256` 改为**语义归一哈希**：先按 §2.2 合法归一（列表符统一、空行折叠、行尾空白剔除），再算 SHA-256。这样 lint 合规化不破哈希，且仍可证“文字未变”。
 - 正文**允许**过 lint（这是本目录与 `baseline/xref/texts/` 的关键差别：后者是冻结证据，前者是可规范化语料）。
 
 **分语言规则面**：用 markdownlint-cli2 官方支持的**目录级嵌套配置**——每个 `translations/<lang>/` 各放 `.markdownlint-cli2.jsonc`，`combine: "replace"` 于父级之上叠加该语言专属规则（CJK 专属规则只对 zh／ja，ru／pt 关闭）。
@@ -77,7 +77,7 @@ ADR-0121 确立了「中英共用同一规则面」，但对**规则的作用范
 
 ### 2.4 违规即红的判据落点
 
-`sep check en-lint` 与 `sep check --all` 须能识别「冻结面被 lint 归一改写」。落地方式二选一（实施时择一并在实现记录中写明）：
+`sep check en-lint` 与 `sep check --all` 须能识别“冻结面被 lint 归一改写”。落地方式二选一（实施时择一并在实现记录中写明）：
 
 - **首选**：`en-lint` 增加 `frozen_paths_touched` 判据——对 §2.1 清单内路径比对 `git status`／`norm_sha256`，有任何改动即红并列出路径。
 - **次选**：在 `sep check xref` 已有 `norm_sha256` 校验基础上，为其余冻结面各建哈希账（`baseline/en-patches/manifest` 已有先例）。
@@ -106,4 +106,4 @@ ADR-0121 确立了「中英共用同一规则面」，但对**规则的作用范
 | 发现 | 2026-12-25 073 会话独立复核 `sep golden --all` 得 41／12 红、`sep check --all` 24／5 红；追根至全仓重排 |
 | 量化 | `baseline/xref/texts/` 253 件被改；`sep check xref` 602 违规／320 items；`tools/golden/fixtures/` 4 件被改致 4 例 golden 红；工作树 1,289 件未提交重排（mtime 集中于 13:14 与 16:16–16:39） |
 | 处置 | 冻结面全数 `git checkout` 还原至 HEAD；非冻结面按 MD004／MD012 体例归一后提交；`globs`／`ignores` 补齐 §2.1 清单 |
-| 交叉登记 | 085 会话待裁项第 1 条（golden 退役 vs 取回）经用户 2026-12-25 改裁为「接受退役，撤回取回」，本 ADR 不涉该分歧 |
+| 交叉登记 | 085 会话待裁项第 1 条（golden 退役 vs 取回）经用户 2026-12-25 改裁为“接受退役，撤回取回”，本 ADR 不涉该分歧 |

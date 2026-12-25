@@ -1,0 +1,63 @@
+p_id	type	finding	evidence	suggestion	status
+creation-conservation#pt.p001	meta	题名重复：“# Criação e Conservação”下又单列一行同名题名	Criação e Conservação	删除重复题名行，仅保留 H1	open
+creation-conservation#pt.p003	typo	Edwards 引文误用过去分词 sustentado（应为动名词 sustentando）	Deus, sustentado a substância criada ou causando	改“Deus, sustentando a substância criada”	open
+creation-conservation#pt.p005	structure	PDF 分页多处句中断段（p005→p006、p007→p008、p019→p020、p022→p023、p027→p028、p041→p042、p050→p051、p056→p057）	Os teóricos da criação contínua podem rejeitar uma distinção entre	按句末合并跨页断段	open
+creation-conservation#pt.p006	structure	节标题“1. Distinguindo…”与 EN p001–p006 及四条论题定义全部并进一段，论题清单未分行	1. Distinguindo teses sobre a conservação divina Será útil	拆出独立标题与四条论题段落	open
+creation-conservation#pt.p006	punctuation	古兰经引注“Al-Baqarah 2: 255”冒号后多空格	Al-Baqarah 2: 255	改“Al-Baqarah 2:255”	open
+creation-conservation#pt.p012	structure	节标题“1. Argumentos para a conservação…”编号误作 1（应为 2.）且与 2.1 标题并排同段	1. Argumentos para a conservação como criação contínua 2.1	改“2.”并拆为两行标题	open
+creation-conservation#pt.p016	structure	小节标题“2.2 Da redundância de uma distinção”并入前段末	argumentos adicionais. 2.2 Da redundância de uma distinção	拆为独立标题段	open
+creation-conservation#pt.p016	translation	replies 误译作 questões（应为 réplicas）；granting 误译作 garantem（应为 concedem）	defendem sua tese contra questões de dois tipos	改“contra réplicas de dois tipos…embora concedam a imutabilidade”	open
+creation-conservation#pt.p020	structure	EN p019 引文与 p020 评述并段，未在引文结束处分段	(Ibid., p. 122) Os argumentos de Tomás de Aquino	引文结束后另起一段合并断句	open
+creation-conservation#pt.p021	structure	小节标题“2.3 Da incapacidade…”并入段首；标题缺介词“de”（incapacidade das coisas criadas de sustentarem）	2.3 Da incapacidade das coisas criadas sustentarem a própria existência	拆标题并补“de sustentarem”	open
+creation-conservation#pt.p021	typo	auto 前缀拆写：“se auto preservarem”（p021）、“se auto conservar”（p023）	se auto preservarem	改“autopreservarem”“autoconservar”	open
+creation-conservation#pt.p022	structure	EN p022 引文与 p023 评述并段，未在引文后分段	(Princípios da Filosofia, p. 200) Se as coisas criadas fossem	引文后另起段	open
+creation-conservation#pt.p024	typo	em relação à Deus 误加 crase	em relação à Deus para a sua existência atual	改“em relação a Deus”	open
+creation-conservation#pt.p025	structure	EN p025 引文与 p026 续段并段	(1758, p. 400) Posteriormente, Edwards acrescenta	“(1758, p. 400)”后另起段	open
+creation-conservation#pt.p025	punctuation	“(ibid, p. 401)”ibid 后缺句点（同段前作 ibid.）	(ibid, p. 401)	改“(ibid., p. 401)”	open
+creation-conservation#pt.p025	wording	exert itself 误作 efetivar-se（宜 exercer-se/atuar）	nada pode efetivar-se, ou operar	改“nada pode exercer-se ou operar”	open
+creation-conservation#pt.p026	translation	he qualifies this 误译作 ele fundamenta isso（应为 ele qualifica isso）	No entanto, ele fundamenta isso afirmando	改“No entanto, ele qualifica isso afirmando”	open
+creation-conservation#pt.p029	typo	性数不一致：as leis preditores confiáveis（应为 preditoras）	o que tornaria as leis preditores confiáveis	改“as leis preditoras confiáveis”	open
+creation-conservation#pt.p030	typo	拼写错误 intepretações（应为 interpretações）	uma série de intepretações possíveis	改“interpretações”	open
+creation-conservation#pt.p030	typo	拼写错误 edwarsiano（应为 edwardsiano）	um argumento com sabor edwarsiano	改“edwardsiano”	open
+creation-conservation#pt.p031	structure	节标题“1. Argumentos para uma distinção…”编号误作 1（应为 3.）且与 3.1 标题并排同段	1. Argumentos para uma distinção entre criação e conservação 3.1	改“3.”并拆为两行标题	open
+creation-conservation#pt.p031	translation	漏译 EN p031 的“(See also Occasionalism.)”交叉引用段	（无对应；EN p031 “(See also Occasionalism.)”）	补译“（Veja também Ocasionalismo.）”独立成段	open
+creation-conservation#pt.p032	translation	Contrapositively 误译作 Em contraposição（表对比而非逆否）	Em contraposição, se as coisas criadas não podem	改“Pela contrapositiva/Contrapositivamente”	open
+creation-conservation#pt.p033	align	所据版次错位：本节作 Mutakallims/FAHRY/FEDDOSO，对应 Fall 2021 或更早；Summer 2024 已改作 Ash’arites/McGinnis 2006/Avicenna，且书目无 McGinnis 2006	Ele se refere aos Mutakallims	按 Summer 2024 重译 3.1 并补 McGinnis 2006 书目	open
+creation-conservation#pt.p033	person	人名拼错：FAHRY 应为 FAKHRY；FEDDOSO 应为 FREDDOSO（书目均正确）	(cf. FEDDOSO, 1988, p. 94-6)	改“FAKHRY”“FREDDOSO”	open
+creation-conservation#pt.p033	citation	页码 94-6 与所据 Fall 2021 版 95–6 不合（Summer 2024 已无此句）	p. 94-6	核对后改“95–6”	open
+creation-conservation#pt.p033	structure	脚注号“1”黏在引注括弧后，脚注正文又插入 p035 句中断开正文	(CRAIG, 1998, p. 183)1.	脚注号改上标并移至注区	open
+creation-conservation#pt.p035	structure	脚注 1 正文插入“O resultado”与“é uma imagem cooperativa”之间，截断句子	O resultado 1 Louis E. Loeb considera o ocasionalismo	移出脚注并复原“O resultado é uma imagem cooperativa…”	open
+creation-conservation#pt.p035	translation	脚注 continuous creation theory 误译作 teoria da ação continuada	uma consequência direta da teoria da ação continuada	改“teoria da criação contínua”	open
+creation-conservation#pt.p038	typo	“diferem dos primeiros”单复数不合（源 the first，指第一个时刻）	Tempos posteriores diferem dos primeiros	改“diferem do primeiro”	open
+creation-conservation#pt.p040	translation	succeeded in being 误译作 ocorrido no ser（应为 sucedido no ser）	não seria conservado no ser, mas antes ocorrido no ser	改“mas sim sucedido no ser”	open
+creation-conservation#pt.p040	punctuation	“objetos - e não apenas do poder criativo de Deus, é que”破折号不配对	desses objetos - e não apenas do poder criativo de Deus, é que	用成对破折号或删去破折号	open
+creation-conservation#pt.p043	structure	EN p041 引文与 p042 评述并段，未在“(VAN INWAGEN, 1995, p. 486)”后分段	(VAN INWAGEN, 1995, p. 486) A maioria dos fisicalistas	引文后另起段	open
+creation-conservation#pt.p045	typo	反事实条件用直陈式 cria（宜 criasse）	Se a cada t Deus cria ex nihilo	改“Se a cada t Deus criasse ex nihilo”	open
+creation-conservation#pt.p045	structure	EN p044 引文与 p045 评述并段	(CRAIG, 1998, p. 184). Uma maneira de defender	引文后另起段	open
+creation-conservation#pt.p047	translation	Vallicella 句三处偏差：漏 briefly；time is continuous 误作“um contínuo”；continuum-many 误作“um continuum de numerosas partes”	um continuum de numerosas partes temporais	改“diz brevemente…o tempo é contínuo…continuum-many partes temporais”	open
+creation-conservation#pt.p047	citation	段末漏引“(Vander Laan 2006, 164)”	mas uma pessoa sim.	补“（Vander Laan 2006, p. 164）”	open
+creation-conservation#pt.p048	translation	从句残损：por meio do qual 与 teoria 性数不合；漏动词 dê（fazer com que a criatura dê continuidade）；co-operative divine sufficiency theory 漏 divine	por meio do qual o ato de Deus deve fazer com que a criatura	改“suficiência divina cooperativa segundo a qual…fazer com que a criatura dê continuidade à sua existência”	open
+creation-conservation#pt.p048	term	术语不统一：replacement 同段前作 substituição 后作 reposição；causal requirement 全篇 requisito causal 与本段 exigência causal 混用	no caso da reposição	统一作“substituição”“requisito causal”	open
+creation-conservation#pt.p049	typo	拼写缺变音符 inercia（p049、p052 两处，同段前有 inércia）	“inercia temporal”	改“inércia temporal”	open
+creation-conservation#pt.p052	typo	拼写错误 reinvindicações（应为 reivindicações）	a essas reinvindicações é que o tempo pode ser real	改“reivindicações”	open
+creation-conservation#pt.p052	wording	o tempo deve passar ou mover：mover 缺反身（mover-se）	o tempo deve passar ou mover devido à sua própria disposição	改“mover-se ou passar”	open
+creation-conservation#pt.p054	typo	标题并列结构缺介词：e o tempo de ocorrência（应为 e no tempo）	paciente causal e o tempo de ocorrência	改“e no tempo de ocorrência”	open
+creation-conservation#pt.p056	punctuation	“p.186-7”p. 后缺空格（同篇他处作 p. 18x）	(CRAIG, 1998, p.186-7)	改“p. 186-7”	open
+creation-conservation#pt.p058	citation	Miller 页码误作 478-48（p060 同处作 478-483）	(2009, p. 478-48)	改“p. 478-483”	open
+creation-conservation#pt.p059	typo	“só existira”误作 pluperfect（条件句应为 existiria）	o objeto só existira naquele momento se já tivesse sido conservado	改“só existiria”	open
+creation-conservation#pt.p060	structure	脚注号“3”黏在“posterior”后；脚注正文插入 p060→p062 主句中间（sugerindo que a conservação / na teoria…）	Se por um intervalo posterior3	脚注号上标、正文移至注区，合并主句	open
+creation-conservation#pt.p061	punctuation	引文“inexistência, - algo”逗号加连字符混用	o último instante de inexistência, - algo que excede	改破折号“— algo”	open
+creation-conservation#pt.p063	citation	正文引 Vander Laan (2022)，但参考文献缺该条（书目止于 2006）	Vander Laan (2022) explora se a objeção de Miller	补 Vander Laan 2022 书目条目	open
+creation-conservation#pt.p066	align	AQUINAS 条目沿用 Fall 2021（newadvent.org, 29 Aug 2017），Summer 2024 作 second revised edition, available online	newadvent.org, 29, Aug 2017.	按 Summer 2024 更新或改标版次	open
+creation-conservation#pt.p068	structure	书目并段：CRAIG 1998 与 DESCARTES 1637 合为一段	177–88. DESCARTES, Rene, 1637. Discourse on the Method	按条拆段	open
+creation-conservation#pt.p068	citation	Descartes 1637 条目漏页码 pp. 111–51 及 Method 后逗号	Discourse on the Method in The Philosophical Writings	按源补“Method, in…”及“pp. 111–51”	open
+creation-conservation#pt.p068	en-defect	源文如此：Rene 缺变音符（应为 René）；PT 照录	DESCARTES, Rene, 1637	源文勘误；PT 可作“René”	open
+creation-conservation#pt.p069	punctuation	“_______.1644.”句点后缺空格（p077/p079/p085 同）	_______.1644. Principles of Philosophy	统一补空格或改编号体例	open
+creation-conservation#pt.p069	citation	1644 条目漏页码 pp. 177–291	Principles of Philosophy, in The Philosophical Writings	按源补“pp. 177–291”	open
+creation-conservation#pt.p070	punctuation	Original Sin 后缺逗号（源作 Original Sin, in）	Original Sin in The Works of Jonathan Edwards	补逗号	open
+creation-conservation#pt.p071	en-defect	源文如此：Islamic Occasionalism and it Critique（it 应为 its）；PT 照录	Islamic Occasionalism and it Critique by Averroes	源文勘误；PT 可作 its	open
+creation-conservation#pt.p074	structure	书目并段：KRETZMANN 1966 与 KVANVIG & McCANN 1988 合为一段	409–21. KVANVIG, Jonathan L. and McCann	按条拆段	open
+creation-conservation#pt.p075	structure	书目并段：KVANVIG & McCANN 1991 与 MALEBRANCHE 1688 合为一段	587–616. MALEBRANCHE, Nicholas, 1688	按条拆段	open
+creation-conservation#pt.p075	citation	Malebranche 条目省“Selections from”并漏页码 pp. 145–256	Dialogues on Metaphysics, Willis Doney (tr.)	按源补全篇名与页码范围	open
+creation-conservation#pt.p085	punctuation	“Four-Dimensionalism”后缺逗号（源有逗号）	Presentist Four-Dimensionalism” Religious Studies	补逗号	open
+creation-conservation#pt.p088	structure	书目并段：VANDER LAAN 2006 与 YANG 2009 合为一段	42: 159–76. YANG, Eric Timothy.	按条拆段	open

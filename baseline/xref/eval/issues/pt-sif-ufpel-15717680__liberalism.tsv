@@ -1,0 +1,116 @@
+p_id	type	finding	evidence	suggestion	status
+liberalism#pt.p001	meta	H1“# Liberalismo”下又重复全大写页眉题名“LIBERALISMO”，且作为正文段参与对齐	LIBERALISMO	删重复题名行，保留 H1	open
+liberalism#pt.p002	meta	catalog 的 author 字段为空，未著录正文署名作者 Gerald Gaus、Shane D. Courtland、David Schmidtz	Texto: Gerald Gaus; Shane D. Courtland; David Schmidtz	在 catalog 补 author（按 SEP 署名顺序）	open
+liberalism#pt.p003	align	英文 src jsonl 缺开篇引言段（body.p001 直接起于 By definition），葡文 p003 有完整对应引言	Liberalismo é mais do que uma única coisa	核对 Spring 2018 归档并在 src 补录引言段，或在索引注明该段无源行	open
+liberalism#pt.p003	residue	引言后夹整段英文授权声明（The following is the translation...）未译，仅前半段为葡文	The following is the translation of the entry on “Liberalism”	将英文许可声明译出，或整段移作前置版权说明并注明原文	open
+liberalism#pt.p003	citation	授权说明中 URL 被断行拆成“plato.stan- ford.edu”，链接失效	<https://plato.stan-> ford.edu/archives/spr2018/entries/liberalism/	去连字符合并为 https://plato.stanford.edu/archives/spr2018/entries/liberalism/	open
+liberalism#pt.p003	translation	In this entry 误作 Nesse sentido（在此意义上）	Nesse sentido, nós focamos nos debates dentro da tradição liberal	改为“Neste verbete, focamos os debates...”	open
+liberalism#pt.p004	structure	各级标题与正文首句黏连（p004 起各节，p035/p058/p073 标题夹在段中，p074 BIBLIOGRAFIA 同）	1. O DEBATE SOBRE LIBERDADE 1.1 A PRESSUPOSIÇÃO	标题独立成段（H2/H3），正文另起，优先修 p035/p058/p073/p074	open
+liberalism#pt.p004	term	presumption 误作 pressuposição（预设）；p006 正文同误	1.1 A PRESSUPOSIÇÃO A FAVOR DA LIBERDADE	改为 presunção（a presunção a favor da liberdade / a presunção de que...）	open
+liberalism#pt.p004	typo	Feinberg 误拼为 Feinber；同段 manifestadamente 应为 manifestamente	tais como Joel Feinber (1984: 9)	改为 Feinberg、manifestamente	open
+liberalism#pt.p004	citation	洛克年份误作 160 [1689]	John Locke (160 [1689])	改为 1960 [1689]	open
+liberalism#pt.p005	structure	(ii) 列表标记在译文中脱落	Isso para dizer, apesar de ninguém classificar Hobbes	补“(ii)”（如“(ii) Isto é, embora...”）	open
+liberalism#pt.p006	translation	eventually 误作“可能”（葡萄牙语 false friend）	A Magna Carta, eventualmente, determinou que o rei	改为“por fim/acabou por determinar”	open
+liberalism#pt.p006	term	rule of law 误作 regra da lei	o rei está limitado pela regra da lei	改为“império da lei”/“primado da lei”	open
+liberalism#pt.p006	typo	Schmidtz 误拼为 Schimdtz	Schimdtz and Brennan, 2010: chap. 2	改为 Schmidtz	open
+liberalism#pt.p007	translation	advocate（主张者）误作 advogado（律师）	advo- gado da monarquia ilimitada	改为“defensor da monarquia ilimitada”	open
+liberalism#pt.p011	term	Taylor 的 opportunity-concept / exercise-concept 误作 conceito-chave / conceito-prático（后者见 p014）	liberdade negativa é um conceito-chave	分别改作“conceito de oportunidade”与“conceito de exercício”	open
+liberalism#pt.p011	translation	degree（程度）三处误作 estágio（阶段）	Eu, normalmente, sou livre no estágio no qual	改为“no grau em que”等	open
+liberalism#pt.p013	structure	小节号错位：1.3 Positive 仍标 1.2，1.4 Republican 仍标 1.3	1.2 LIBERDADE POSITIVA｜1.3 LIBERDADE REPUBLICANA	依次改为 1.3 ...、1.4 ...	open
+liberalism#pt.p013	translation	bondsman（奴仆/受役者）误作 fiador（保证人），且漏译 carrying out	na condição de um fiador do que é desejo da vontade de outros	改为“na condição de um servo que cumpre a vontade de outro, não a própria”	open
+liberalism#pt.p013	translation	Green 引文错乱：every usage→uso comum，i.e.→por exemplo，anything but→qualquer coisa, mas	um uso comum do termo [por exemplo, ‘liber-	改为“todo uso do termo [isto é, ‘liberdade’] para expressar outra coisa que não...”	open
+liberalism#pt.p014	translation	dominant strain（主要脉络）误作 tensão dominante（紧张）	é uma tensão dominante no	改为“uma corrente/linhagem dominante”	open
+liberalism#pt.p018	translation	Pettit 引文语法混乱：sujeito da...vontade、potencialmente julgamento	sujeito da potencialmente caprichosa vontade	改为“sujeito à vontade potencialmente caprichosa ou ao julgamento potencialmente idiossincrático de outro”	open
+liberalism#pt.p019	typo	Cada pessoal 应为 Cada pessoa；同段 Petti 应为 Pettit	Cada pessoal tem poder de equilibrar	改为“Cada pessoa”与“Pettit”	open
+liberalism#pt.p020	term	modal claim（模态主张）误作 exigência formal	exigên- cia formal sobre a possiblidade de interferência	改为“uma afirmação modal sobre a possibilidade”	open
+liberalism#pt.p021	typo	Gerald Gaus 人名误拼为 Gauss（p021、p024、p037、p040），且 p037 漏引年份 (2004)	Gauss, 2003b	统一作 Gaus；p037 补“(2004)”	open
+liberalism#pt.p022	term	market order 误作 organização do mercado（p025 同误）	propriedade privada e da organização do mercado	改为“ordem de mercado”	open
+liberalism#pt.p022	translation	crucial fault line 误作 linha incompleta（不完整的线）	outra linha incompleta importante diz respeito	改为“outra linha de clivagem crucial”	open
+liberalism#pt.p022	translation	incomes（收入）误作 bens（财产）	guardar e investir seus bens como elas bem entenderem	改为“investir suas rendas”	open
+liberalism#pt.p023	typo	Hayek 误拼为 Heyek；引文年份 1979 应为 1978（与文献表一致）	Como F. A Heyek argumenta	改为“F. A. Hayek”；年份改 1978	open
+liberalism#pt.p024	translation	漏译光谱另一端“to those that attribute a significant role to the state”	desde os praticamente anarquistas que	补全“desde os quase anarquistas até os que atribuem papel significativo ao Estado”	open
+liberalism#pt.p024	translation	endorsed a variety of state policies 误作 corrobora ... estados políticos	corrobora uma variedade de estados políticos	改为“endossava uma variedade de políticas estatais”	open
+liberalism#pt.p024	typo	Mack 误作 Mark	ver Mark e Gauss, 2004	改为 Mack e Gaus	open
+liberalism#pt.p025	structure	小节号错位：2.2 仍标 2.1，2.3 仍标 2.2	2.1 O “NOVO LIBERALISMO”｜2.2 TEORIAS LIBERAIS DA JUSTIÇA SOCIAL	改为 2.2、2.3	open
+liberalism#pt.p025	translation	private property based market order 被倒置为“以市场组织为基础的私有财产”	uma propriedade privada embasada em uma	改为“uma ordem de mercado baseada na propriedade privada”	open
+liberalism#pt.p026	typo	两处拼写：incialmente→inicialmente、equilibro→equilíbrio	incialmente｜equilibro	分别订正	open
+liberalism#pt.p026	translation	attempts at economic planning 误作 um plano econômico parecido	na qual o governo tenta um plano econômico parecido e obtém sucesso	改为“em que as tentativas de planejamento econômico do governo pareceram bem-sucedidas”	open
+liberalism#pt.p027	translation	underlying the currency 误作 sublinhado na ocorrência	O terceiro fator sublinhado na ocorrência do novo liberalismo	改为“subjacente à difusão/circulação do novo liberalismo”	open
+liberalism#pt.p027	translation	entrench（巩固/固化）误作 escondem（隐藏）	Eles escondem uma mera igualdade formal	改为“consolidam/arraigam”	open
+liberalism#pt.p027	translation	by the people themselves 误作 e para o próprio povo	governo do povo e para o próprio povo	改为“governo do povo, pelo próprio povo”	open
+liberalism#pt.p028	translation	solid grounds 误作 solo fértil（fertile）	repousava em solo “igualmente fér- til”	改为“igualmente sólido”	open
+liberalism#pt.p029	translation	analyzed, and disputed 误作 enfatizado, e debatido	têm enfatizado, e debatido, seu famoso	改为“têm analisado e disputado”	open
+liberalism#pt.p029	translation	default（默认情形）误作 situação padrão	Para Rawls, a situação padrão é uma distribuição	改为“o padrão/default é uma distribuição”	open
+liberalism#pt.p029	translation	no social group advances at the cost of another 误作“任何群体的优势也以他者为代价”	as vantagens de nenhum grupo social sejam às custas de outro	改为“nenhum grupo social avance às custas de outro”	open
+liberalism#pt.p029	typo	Narveson 误拼为 Narverson	o ensaio de Jan Narverson	改为 Narveson	open
+liberalism#pt.p029	en-defect	源文句末多一右括号：“...difference).”	for historical reflections on the difference).	源文如此；宜勘误删多余括号	open
+liberalism#pt.p030	typo	regime（阳性）误作 mais justa；decentralizado 应为 descentralizado	é mais justa que um capitalismo de estado de bem-estar｜decentralizado	改为“mais justo”与“descentralizado”	open
+liberalism#pt.p031	term	Nozick 的 patterned 全篇误作 projetado（p031–p035：princípios projetados、projeto、fracamente projetado 等）	classificou o princípio da diferença de Rawls como projetado	统一改为“padronizado/estruturado”（pattern 作“padrão”）	open
+liberalism#pt.p032	translation	Before we know it（转眼间）误作 Antes, nós sabemos o seguinte	Antes, nós sabemos o seguinte	改为“Antes que percebamos”/“Num instante”	open
+liberalism#pt.p033	translation	entertainer（表演者）误作 malabarista（杂耍者）	dar uma moeda a um malabarista	改为“artista/animador”	open
+liberalism#pt.p033	translation	主被动倒置：no reason why liberty must upset an ongoing pattern...	possa ser perturbada por um padrão em andamento	改为“não há razão para que a liberdade deva perturbar um padrão contínuo de tratamento justo”	open
+liberalism#pt.p033	translation	time slices 误作 tempos definidos	se nós focarmos em tempos definidos	改为“fatias temporais/recortes no tempo”	open
+liberalism#pt.p033	typo	Brennan 误拼为 Brenna	Brenna (2010: cap. 6)	改为 Brennan	open
+liberalism#pt.p035	translation	every change 误作 tudo mude	exigir que tudo mude, considerada como uma transação particular	改为“exigir que cada mudança... seja justa em si mesma”	open
+liberalism#pt.p035	translation	let alone to the advantage of each member 误作 deixar isolada a vantagem	deixar isolada a vantagem de cada membro da classe	改为“muito menos à vantagem de cada membro da classe”	open
+liberalism#pt.p035	translation	pattern of equal status 误作 projeto de igualdade de condições	era um projeto de igualdade de condições	改为“um padrão de igualdade de status”	open
+liberalism#pt.p035	translation	that is, an overall theory of value 误作 que é, incluindo todas as teorias do valor	que é, incluindo todas as teorias do valor	改为“isto é, que inclui uma teoria geral do valor”	open
+liberalism#pt.p035	translation	enabled over time 误作 capazes em qualquer tempo	capazes em qualquer tempo de fazer contribuições	改为“habilitadas ao longo do tempo”	open
+liberalism#pt.p036	typo	políticas 误拼为 polícias	as teorias polícias liberais	改为 políticas	open
+liberalism#pt.p037	translation	漏译分类中段“to those that rely on a full theory of value and the good”	passando por aquelas que repousam sobre uma teoria do direito	补“aquelas que se apoiam numa teoria plena do valor e do bem”	open
+liberalism#pt.p038	translation	goodness 误作 benignidade；developing individuality 误作 desenvolvimento individual	a benignidade do desenvolvimento individual e cultivo	改为“a bondade de desenvolver a individualidade e cultivar as capacidades”	open
+liberalism#pt.p040	typo	do que que 重复；fundação 应为 fundamento（foundation）	do que que apro- xima os seres humanos	改为“do que o que aproxima”；fundação 改 fundamento	open
+liberalism#pt.p041	translation	presuppose 动词误作 pressupostos（名词/形容词）	pressupostos de alguma concepção particular de bem	改为“que não pressuponham eles mesmos qualquer concepção particular do bem”	open
+liberalism#pt.p041	translation	an account of the state 误作 uma perspectiva do estado	formar o contrato social de uma perspectiva do estado	改为“de uma teoria do Estado em...”	open
+liberalism#pt.p042	translation	not by the pursuit of gain 误作 não a perseguir seus interesses	não a perseguir seus interesses, mas a um comprometimento	改为“motivados não pela busca de vantagens, mas por um compromisso...”	open
+liberalism#pt.p043	translation	In contrast, distinctively Hobbesian 误作 Ao contrário...diferentemente	Ao contrário, o contratualismo hobbesiano, diferentemente, supõe	改为“Em contraste, o contratualismo distintamente hobbesiano supõe”	open
+liberalism#pt.p043	translation	advances the self-interest 误作 aconselha o auto interesse	uma moldura que aconselha o auto interesse de cada um	改为“um quadro comum que promove o autointeresse de cada um”	open
+liberalism#pt.p043	translation	in such a common framework 误作 em cada estrutura comum	da propriedade em cada estrutura comum	改为“nessa estrutura comum”	open
+liberalism#pt.p043	citation	Gauthier 页码误作 1960ss（原文 160ff）	Gauthier (1986: 1960ss)	改为 160ss/160ff	open
+liberalism#pt.p043	en-defect	源文 Gauither 误拼（应为 Gauthier），译文照录	Gauither, 1986; Hampton, 1986; Kavka, 1986	源文如此；宜作 Gauthier 并记勘误	open
+liberalism#pt.p046	translation	other ends will not be achieved 误作 outras vão ser evitadas（避免）	necessariamente implica que outras vão ser evitadas	改为“outros fins não serão alcançados”	open
+liberalism#pt.p046	translation	entails opportunity costs 误作 leva em conta（考虑）	a perseguição de um fim leva em conta custos de oportunidade	改为“acarreta custos de oportunidade”	open
+liberalism#pt.p048	translation	relish（口味/喜好）误作 experiência	A mente tem uma experiência diferente, assim como o Paladar	改为“A mente tem um gosto diferente, tal como o paladar”	open
+liberalism#pt.p049	citation	(1975 [1706]: 269) 误排为 (1975, 1706]: 269)	(1975, 1706]: 269)	改为“(1975 [1706]: 269)”	open
+liberalism#pt.p049	translation	concur（一致）误作 disputam（争执）	o subjetivista disputam sobre um ponto central	改为“coincidem/concordam num ponto central”	open
+liberalism#pt.p049	translation	stem from our desires or tastes 误作 sustentam-se por nossos desejos e gostos	por nossos de- sejos e gostos	改为“derivam de nossos desejos ou gostos”	open
+liberalism#pt.p049	translation	not full-fledged liberal ethics 误作 não são completamente detentoras da ética liberal	não são completamente detentoras da ética liberal	改为“não constituem plenamente uma ética liberal”	open
+liberalism#pt.p049	translation	right for all people 误作 direito de todas as pessoas fazer	uma escolha que é direito de todas as pessoas fazer	改为“uma escolha que seja correta para todas as pessoas”	open
+liberalism#pt.p049	translation	ultimately nihilistic 误作 o mais acabado niilismo	que liberalismo é o mais acabado niilismo	改为“em última análise niilista”	open
+liberalism#pt.p051	translation	sweeping（宽泛的）误作 arrebatadoras（令人陶醉的）	arrebata- doras	改为“amplas/abrangentes”	open
+liberalism#pt.p052	translation	have no properties but those derived 误作 ultrapassam as derivadas（超出）	não têm propriedades que ultrapassam as derivadas das leis	改为“não têm propriedades senão as que derivam das leis...”	open
+liberalism#pt.p052	translation	attributes of its component parts 误作 partes destes componentes（漏 attributes）	dependentes das partes destes componentes	改为“dos atributos de suas partes componentes”	open
+liberalism#pt.p052	translation	most of the first half 误作 mais da metade（漏 first half）	Durante mais da metade do século XX	改为“Ao longo da maior parte da primeira metade do século XX”	open
+liberalism#pt.p052	translation	held sway（占主导）误作 ajudaram a equilibrar（帮助平衡）	ajudaram a equilibrar a teoria liberal	改为“predominaram na teoria liberal”	open
+liberalism#pt.p052	en-defect	源文 D. G. Ritche 误拼（应为 Ritchie）	D. G. Ritche, criticando o liberalismo individualista	源文如此；宜作 Ritchie 并记勘误	open
+liberalism#pt.p054	translation	sustained critique 误作 crítica sustentável（可持续的）	apresentou uma crítica sustentável das teorias	改为“uma crítica sustentada/consistente”	open
+liberalism#pt.p054	translation	only real choosers 误作 apenas homens de escolhas reais	são apenas homens de escolhas reais e tomadores de decisão	改为“são os únicos verdadeiros escolhedores e tomadores de decisão”	open
+liberalism#pt.p054	translation	Hobbes's relentlessly individualistic account 误作 cálculo da sociedade individual implacável	O cálculo da sociedade individual implacável de Hobbes	改为“a concepção implacavelmente individualista de sociedade de Hobbes”	open
+liberalism#pt.p055	translation	premised on 误作 permissivo com（纵容）	é necessariamente permissivo com uma concepção abstrata	改为“está necessariamente baseado numa concepção abstrata”	open
+liberalism#pt.p055	translation	the pure autonomous chooser 误作 a autonomia pura do homem que escolhe	a autonomia pura	改为“o puro escolhedor autônomo”	open
+liberalism#pt.p057	translation	cultural membership 误作 na qualidade de membro cultural	que encontra espaço na qualidade de membro cultural	改为“que abre espaço para o pertencimento cultural”	open
+liberalism#pt.p057	translation	non-chosen attachments 误作 compromissos não especificados	não especificados	改为“compromissos não escolhidos”	open
+liberalism#pt.p058	translation	infused with the spirit of nineteenth-century imperialism 误置为 imperialismo do espírito	imersa no imperialismo do espírito do século XIX	改为“imbuída do espírito do imperialismo do século XIX”	open
+liberalism#pt.p058	typo	decent 误拼为 descente（非葡语词）	uma “sociedade hierárquica descente”	改为 decente	open
+liberalism#pt.p058	en-defect	源文 Inder Marawah 误拼（文献表作 MARWAH）	Inder Marawah (2011)	源文如此；宜作 Marwah 并记勘误	open
+liberalism#pt.p059	translation	cooperative 误作 comparativa；very idea 误作 ideia muito forte	uma estrutura social com- parativa	改为“estrutura social cooperativa”“a própria ideia”	open
+liberalism#pt.p060	term	state-centered 误作 estatizante（意为国家化的）	É UMA TEORIA COSMOPOLITA OU ESTATIZANTE?	改为“estadocêntrica/centrada no Estado”	open
+liberalism#pt.p060	translation	at least ideally 误作 menos idealisticamente（相反义）	ou se, menos idealisticamente, é uma teoria política cosmopolita	改为“ao menos idealmente”	open
+liberalism#pt.p060	translation	internally just constitutions 误作 constituições apenas internas	todos com constituições apenas internas	改为“constituições internamente justas”	open
+liberalism#pt.p061	typo	Lomasky 误拼为 Lomansky	(Lomansky, 2007)	改为 Lomasky	open
+liberalism#pt.p063	structure	小节号错位：4.3 仍标 4.2，4.4 仍标 4.3	4.2 INTERAÇÃO LIBERAL COM GRUPOS NÃO LIBERAIS: INTERNACIONAL	改为 4.3、4.4	open
+liberalism#pt.p064	translation	barbarians have no rights as a nation... 引文误译（direito a uma nação、como podendo... tornar-se uma）	os “bárbaros não têm direito a uma nação, exceto o direito a tal tratamento	改为“não têm direitos como nação, salvo o direito a um tratamento que possa, o quanto antes, capacitá-los a tornar-se uma”	open
+liberalism#pt.p064	translation	counted on to engage 误作 computados como engajados	computados como enga- jados em um comportamento recíproco	改为“com os quais não se pode contar para agir reciprocamente”	open
+liberalism#pt.p066	translation	collective self-determination 误作 autodeterminação coletivista	direitos a autodeterminação coletivista	改为“autodeterminação coletiva”	open
+liberalism#pt.p066	translation	liberals（无 extended）误作 liberais ampliados	liberais ampliados devem tolerar pessoas e culturas	删“ampliados”：os liberais	open
+liberalism#pt.p066	term	outlaw states（法外国家）误作 estados criminosos	estados “cri- minosos” e outros	改为“Estados párias/fora da lei”	open
+liberalism#pt.p069	typo	negar de fato de que 多一 de；de não apenas de providenciar 多一 de	alguém vai negar de fato de que｜de não apenas de providenciar	改为“negar de fato que”“de não apenas prover”	open
+liberalism#pt.p069	typo	Yoder 误拼为 Yorder；案号括号误作 [(406 U. S. 205 (1972)]	Wisconsin vs. Yorder: [(406 U. S. 205 (1972)]	改为“Wisconsin v. Yoder, 406 U.S. 205 (1972)”	open
+liberalism#pt.p070	typo	papéis 漏重音；引注 pp: 285s / pp. 582s 排式错	para seus futuros papeis como cidadãos	改为 papéis；引注作“pp. 285–286”“pp. 582–583”	open
+liberalism#pt.p070	translation	undermine the inculcation 误作 exterminar（灭绝）并漏 inculcation；后句 inculcation 又作 inserção	exterminar certos valores｜inserção de valores liberais	改为“minar a inculcação de certos valores”“a inculcação de valores liberais”	open
+liberalism#pt.p071	translation	objectionably “exclusionary” 误作 “exclusão” objetiva	argumentam que isso é “exclusão” objetiva	改为“censuravelmente ‘excludente’”	open
+liberalism#pt.p071	translation	hard-nosed attitude 误作 bela atitude de torcer o nariz	bela atitude de torcer o nariz	改为“adotam uma atitude bem intransigente/dura”	open
+liberalism#pt.p072	translation	漏译“against slavery and in favor of the United States civil rights movement, because ultimately...”	Assim Rawls permite a legitimidade de argumentos com base religiosa	补全反奴隶制/民权运动例证及原因从句	open
+liberalism#pt.p073	translation	at all 误作 como um todo；overriding 误作 perene；de lado 误作 de lados	falar de ‘liberalismo’ como um todo｜valor perene da igualdade	de lados改为 de lado；overriding 作“preponderante”	open
+liberalism#pt.p081	en-defect	源文文献表多处错（p074–p082）：SPENCER, William（应 Herbert）；BEITZ 1997（正文 1973）；BUCHANAN 1966（正文 1965）；Isiah Berlin；qof	SPENCER, William (1995 [1851])	源文如此；按 SEP 勘误表处理，不擅改源	open
+liberalism#pt.p083	meta	文末孤立下一章标记“CAPÍTULO IV”，不属本文	CAPÍTULO IV	删该行或移作书章节分隔	open
