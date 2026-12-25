@@ -920,33 +920,33 @@ pub fn quality_recompute(root: &Path, items: &[String], dry_run: bool) -> Envelo
         // 84 条 section-unmatched 中大半来自此类）。此时只由 `no-zh-headings`
         // 一条概括，不做节级判定。
         if zh_secs.len() >= 2 {
-        for (sec_no, title) in &en_secs {
-            let matched = zh_secs.iter().any(|(n, _)| n == sec_no);
-            if !matched {
-                let pid = format!("{slug}#m{}", &crate::hex_lower(Sha256::digest(title.as_bytes()))[..8]);
-                q.push(json!({
-                    "schema": "sep-cn-xref-quality/1", "item_id": item_id, "p_id": pid,
-                    "severity": "🟡", "type": "section-unmatched",
-                    "evidence": format!("{sec_no}. {title}"),
-                    "suggestion": "英文节在中文无对应：核是否合节、略译或漏译", "status": "open",
-                }));
-            } else {
-                // 节级段数比：只在中文侧确有本节段落（`zh_n > 0`）时才判「段数偏少」。
-                // `zh_n == 0` 属「该节无中文段」，已由 `section-unmatched` 覆盖，
-                // 不得重复记为 `paragraph-count`（2026-12-25 判例：`en=8 zh=0`
-                // 类假阳性会与 `section-unmatched` 双重计数）。
-                let en_n = count_paras_under(&en_text, &format!("{sec_no}."));
-                let zh_n = count_paras_under_zh(&zh_text, sec_no);
-                if zh_n > 0 && en_n >= 3 && zh_n * 2 < en_n {
+            for (sec_no, title) in &en_secs {
+                let matched = zh_secs.iter().any(|(n, _)| n == sec_no);
+                if !matched {
+                    let pid = format!("{slug}#m{}", &crate::hex_lower(Sha256::digest(title.as_bytes()))[..8]);
                     q.push(json!({
-                        "schema": "sep-cn-xref-quality/1", "item_id": item_id,
-                        "p_id": format!("{slug}#s{sec_no}"), "severity": "🟡", "type": "paragraph-count",
-                        "evidence": format!("en={en_n} zh={zh_n}"),
-                        "suggestion": "中文段数显著少，核合并是否漏句", "status": "open",
+                        "schema": "sep-cn-xref-quality/1", "item_id": item_id, "p_id": pid,
+                        "severity": "🟡", "type": "section-unmatched",
+                        "evidence": format!("{sec_no}. {title}"),
+                        "suggestion": "英文节在中文无对应：核是否合节、略译或漏译", "status": "open",
                     }));
+                } else {
+                    // 节级段数比：只在中文侧确有本节段落（`zh_n > 0`）时才判「段数偏少」。
+                    // `zh_n == 0` 属「该节无中文段」，已由 `section-unmatched` 覆盖，
+                    // 不得重复记为 `paragraph-count`（2026-12-25 判例：`en=8 zh=0`
+                    // 类假阳性会与 `section-unmatched` 双重计数）。
+                    let en_n = count_paras_under(&en_text, &format!("{sec_no}."));
+                    let zh_n = count_paras_under_zh(&zh_text, sec_no);
+                    if zh_n > 0 && en_n >= 3 && zh_n * 2 < en_n {
+                        q.push(json!({
+                            "schema": "sep-cn-xref-quality/1", "item_id": item_id,
+                            "p_id": format!("{slug}#s{sec_no}"), "severity": "🟡", "type": "paragraph-count",
+                            "evidence": format!("en={en_n} zh={zh_n}"),
+                            "suggestion": "中文段数显著少，核合并是否漏句", "status": "open",
+                        }));
+                    }
                 }
             }
-        }
         }
         // 文献与工具节未译（⚪ 级，非缺陷而是常见省略）：逐节检查中文正文是否
         // 出现该节的标题（中英任一写法），缺则记一条。这是 §17「完整性」维度
@@ -954,7 +954,10 @@ pub fn quality_recompute(root: &Path, items: &[String], dry_run: bool) -> Envelo
         const REF_SECS: &[(&str, &[&str])] = &[
             ("References（引用注释）", &["references", "参考文献", "引用注释"]),
             ("Academic Tools", &["academic tools", "学术工具"]),
-            ("Other Internet Resources", &["other internet resources", "其他互联网资源"]),
+            (
+                "Other Internet Resources",
+                &["other internet resources", "其他互联网资源"],
+            ),
             ("Related Entries", &["related entries", "相关条目"]),
             ("Acknowledgments", &["acknowledgments", "acknowledgements", "致谢"]),
         ];
@@ -1025,7 +1028,9 @@ pub fn quality_recompute(root: &Path, items: &[String], dry_run: bool) -> Envelo
             .iter()
             .map(|f| Diagnostic::error("E_XREF_ALIGN", serde_json::to_string(f).unwrap_or_default()))
             .collect();
-        Envelope::new("xref.align", EXIT_VIOLATION).with_errors(errs).with_data(data)
+        Envelope::new("xref.align", EXIT_VIOLATION)
+            .with_errors(errs)
+            .with_data(data)
     }
 }
 
@@ -1331,8 +1336,15 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
             if heading.is_empty() {
                 continue;
             }
-            let zh_n = rows.iter().filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}"))).count();
-            let zh_c = rows.iter().filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}"))).map(|r| r["zh_span"].as_u64().unwrap_or(0)).sum::<u64>() as usize;
+            let zh_n = rows
+                .iter()
+                .filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}")))
+                .count();
+            let zh_c = rows
+                .iter()
+                .filter(|r| text_of(r, "p_id").starts_with(&format!("{slug}#s{bi:02}")))
+                .map(|r| r["zh_span"].as_u64().unwrap_or(0))
+                .sum::<u64>() as usize;
             if zh_c == 0 {
                 q.push(json!({
                     "schema": "sep-cn-xref-quality/1", "item_id": item_id,
@@ -1592,7 +1604,11 @@ fn dim_source_reliability(it: &Value, sources: &[Value]) -> DimScore {
     };
 
     // 10 分：条目译者实名＋单位（§17.1 口径落在 item.translator，非 source.translators_scope）。
-    let translators = it.get("translator").and_then(Value::as_array).cloned().unwrap_or_default();
+    let translators = it
+        .get("translator")
+        .and_then(Value::as_array)
+        .cloned()
+        .unwrap_or_default();
     if translators.is_empty() {
         missing.push("catalog 该条 translator[] 为空（无译者实名）".into());
     } else {
@@ -1629,7 +1645,9 @@ fn dim_source_reliability(it: &Value, sources: &[Value]) -> DimScore {
         parts.push(format!("学术载体 kind={kind}（8）"));
     } else {
         parts.push(format!("许可 {perm:?}、kind={kind}，非学术载体（0）"));
-        missing.push(format!("sep_permission.status={perm:?} 且 kind={kind} 不属学术期刊／丛书"));
+        missing.push(format!(
+            "sep_permission.status={perm:?} 且 kind={kind} 不属学术期刊／丛书"
+        ));
     }
 
     // 4 分：许可／授权明确（条目 rights_note 优先，退而取来源 license_note）。
@@ -1652,7 +1670,10 @@ fn dim_source_reliability(it: &Value, sources: &[Value]) -> DimScore {
         score += 3.0;
         parts.push("url 为 http(s)（3）".into());
     } else {
-        parts.push(format!("url 非 http(s)：`{}`（0）", if url.is_empty() { "<空>" } else { url }));
+        parts.push(format!(
+            "url 非 http(s)：`{}`（0）",
+            if url.is_empty() { "<空>" } else { url }
+        ));
         missing.push("item.url 非 http(s)，不可回源核验".into());
     }
 
@@ -1660,7 +1681,10 @@ fn dim_source_reliability(it: &Value, sources: &[Value]) -> DimScore {
         name: "source_reliability",
         score: score.min(weight),
         weight,
-        basis: format!("来源：catalog item.translator/rights_note/url ＋ sources.json `{sid}`；{}", parts.join("；")),
+        basis: format!(
+            "来源：catalog item.translator/rights_note/url ＋ sources.json `{sid}`；{}",
+            parts.join("；")
+        ),
         missing,
         computable: true,
     }
@@ -1694,7 +1718,13 @@ fn dim_completeness(
         match median(&ratios) {
             Some(m) => {
                 let (lo, hi) = ZH_RATIO_BAND;
-                let dev = if m < lo { lo - m } else if m > hi { m - hi } else { 0.0 };
+                let dev = if m < lo {
+                    lo - m
+                } else if m > hi {
+                    m - hi
+                } else {
+                    0.0
+                };
                 // 每偏离 0.01 扣 5 分，扣完为止（满分 12），即线性衰减斜率 500。
                 let pts = (12.0 - dev * 500.0).max(0.0);
                 score += pts;
@@ -1718,16 +1748,32 @@ fn dim_completeness(
             .sum();
         let band = ratio_bands
             .get("languages")
-            .and_then(|l| l.get(&lang))
+            .and_then(|l| l.get(lang))
             .filter(|b| text_of(b, "status") == "calibrated");
         if src_chars == 0 {
             missing.push(format!("`{lang}` 缺 src/<edition> 正文，字符比不可算"));
         } else if let Some(b) = band {
             let ratio = zhc as f64 / src_chars as f64;
-            let full_lo = b.get("full_band").and_then(|x| x.get(0)).and_then(Value::as_f64).unwrap_or(0.0);
-            let full_hi = b.get("full_band").and_then(|x| x.get(1)).and_then(Value::as_f64).unwrap_or(0.0);
-            let zero_lo = b.get("zero_band").and_then(|x| x.get(0)).and_then(Value::as_f64).unwrap_or(0.0);
-            let zero_hi = b.get("zero_band").and_then(|x| x.get(1)).and_then(Value::as_f64).unwrap_or(0.0);
+            let full_lo = b
+                .get("full_band")
+                .and_then(|x| x.get(0))
+                .and_then(Value::as_f64)
+                .unwrap_or(0.0);
+            let full_hi = b
+                .get("full_band")
+                .and_then(|x| x.get(1))
+                .and_then(Value::as_f64)
+                .unwrap_or(0.0);
+            let zero_lo = b
+                .get("zero_band")
+                .and_then(|x| x.get(0))
+                .and_then(Value::as_f64)
+                .unwrap_or(0.0);
+            let zero_hi = b
+                .get("zero_band")
+                .and_then(|x| x.get(1))
+                .and_then(Value::as_f64)
+                .unwrap_or(0.0);
             // 带内满分；带外到零分带线性衰减；零分带外 0。
             let pts = if ratio >= full_lo && ratio <= full_hi {
                 12.0
@@ -1752,7 +1798,7 @@ fn dim_completeness(
         } else {
             let status = ratio_bands
                 .get("languages")
-                .and_then(|l| l.get(&lang))
+                .and_then(|l| l.get(lang))
                 .map(|b| text_of(b, "status"))
                 .unwrap_or("缺档");
             parts.push(format!("{lang} 字符比档 status={status}，不设该子维度"));
@@ -1774,7 +1820,10 @@ fn dim_completeness(
             .filter_map(|r| section_number(text_of(r, "zh_heading")))
             .collect()
     } else {
-        para_rows.iter().filter_map(|r| section_number(text_of(r, "head"))).collect()
+        para_rows
+            .iter()
+            .filter_map(|r| section_number(text_of(r, "head")))
+            .collect()
     };
     if src_nums.is_empty() {
         missing.push("src/<edition> 无带节号的 body 节标题，节覆盖率不可算".into());
@@ -1830,7 +1879,10 @@ fn dim_completeness(
         name: "completeness",
         score: score.min(weight),
         weight,
-        basis: format!("来源：align.jsonl／para-index-nonzh.jsonl／src/<edition>／ratio-bands.json／quality.jsonl；{}", parts.join("；")),
+        basis: format!(
+            "来源：align.jsonl／para-index-nonzh.jsonl／src/<edition>／ratio-bands.json／quality.jsonl；{}",
+            parts.join("；")
+        ),
         missing,
         computable: true,
     }
@@ -1898,7 +1950,8 @@ fn dim_structure(align_rows: &[Value], has_align: bool) -> DimScore {
     if anchor == 0.0 {
         // 现行产出无 `mapping=anchor` 取值（写盘逻辑只产 one-to-one／merged），
         // 该子项恒 0 而总分上限实为 6 分，必须显式入账。
-        d.missing.push("align.jsonl 现产无 mapping=anchor 行（anchor 占比子项恒 0，实占 4 分）".into());
+        d.missing
+            .push("align.jsonl 现产无 mapping=anchor 行（anchor 占比子项恒 0，实占 4 分）".into());
     }
     d
 }
@@ -1921,10 +1974,19 @@ fn dim_scholarly_note(text: &str, lang: &str, has_text: bool) -> DimScore {
     // 4 分：译注标记（中文「译者注／译注」；葡语「Nota do tradutor／N.T.／N. T.」；通用 Translated by）。
     // 「N.T.」是葡语 nota do tradutor 的通行缩写（2026-12-25 复核：22 条 pt 缺口里 9 条
     // 文本确有 `N.T.:` 形式的译注，因标记集未含它而整项失分）。
-    let note_hits = ["译者注", "译注", "Nota do tradutor", "Nota do Tradutor", "N.T.", "N. T.", "Translated by", "N. do T."]
-        .iter()
-        .filter(|m| text.contains(*m))
-        .count();
+    let note_hits = [
+        "译者注",
+        "译注",
+        "Nota do tradutor",
+        "Nota do Tradutor",
+        "N.T.",
+        "N. T.",
+        "Translated by",
+        "N. do T.",
+    ]
+    .iter()
+    .filter(|m| text.contains(*m))
+    .count();
     if note_hits > 0 {
         score += 4.0;
         parts.push(format!("译注标记 present（{note_hits} 种形态，4）"));
@@ -1973,7 +2035,11 @@ fn dim_scholarly_note(text: &str, lang: &str, has_text: bool) -> DimScore {
 /// 数术语对照括注：中文按全角「（…）」，非中文按半角「(…)」；只收拉丁字母、无数字、
 /// 长度 1–40 的括号串，避免把编号／年份误计。
 fn count_term_glosses(text: &str, lang: &str) -> usize {
-    let (open, close) = if lang.starts_with("zh") { ('（', '）') } else { ('(', ')') };
+    let (open, close) = if lang.starts_with("zh") {
+        ('（', '）')
+    } else {
+        ('(', ')')
+    };
     let mut n = 0usize;
     let mut rest = text;
     while let Some(i) = rest.find(open) {
@@ -2028,7 +2094,10 @@ fn dim_edition_traceability(it: &Value, root: &Path) -> DimScore {
         name: "edition_traceability",
         score: score.min(weight),
         weight,
-        basis: format!("来源：catalog sep_edition ＋ src/manifest 落盘文件；{}", parts.join("；")),
+        basis: format!(
+            "来源：catalog sep_edition ＋ src/manifest 落盘文件；{}",
+            parts.join("；")
+        ),
         missing,
         computable: true,
     }
@@ -2044,11 +2113,26 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
     let lex_all = read_jsonl(&root.join(LEX_TBX_REL));
     let quality_all = read_jsonl(&root.join(QUALITY_REL));
     let para_all = read_jsonl(&root.join(PARA_INDEX_NONZH_REL));
-    let align_rows: Vec<Value> = align_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
-    let lex_rows: Vec<Value> = lex_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
-    let quality_rows: Vec<Value> =
-        quality_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
-    let para_rows: Vec<Value> = para_all.iter().filter(|r| text_of(r, "item_id") == id).cloned().collect();
+    let align_rows: Vec<Value> = align_all
+        .iter()
+        .filter(|r| text_of(r, "item_id") == id)
+        .cloned()
+        .collect();
+    let lex_rows: Vec<Value> = lex_all
+        .iter()
+        .filter(|r| text_of(r, "item_id") == id)
+        .cloned()
+        .collect();
+    let quality_rows: Vec<Value> = quality_all
+        .iter()
+        .filter(|r| text_of(r, "item_id") == id)
+        .cloned()
+        .collect();
+    let para_rows: Vec<Value> = para_all
+        .iter()
+        .filter(|r| text_of(r, "item_id") == id)
+        .cloned()
+        .collect();
 
     let src_rows: Vec<Value> = edition_dir_of(text_of(it, "sep_edition"))
         .map(|d| root.join(format!("{SRC_PREFIX}{d}/{slug}.jsonl").replace('/', std::path::MAIN_SEPARATOR_STR)))
@@ -2058,7 +2142,7 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
     let archive_rel = text_of(it, "archive_path");
     let archive_text = std::fs::read_to_string(root.join(archive_rel.replace('/', std::path::MAIN_SEPARATOR_STR))).ok();
 
-    let dims = vec![
+    let dims = [
         dim_source_reliability(it, sources),
         dim_completeness(
             it,
@@ -2072,11 +2156,7 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
         dim_tbx("terminology", "term", 15.0, 1.5, &lex_rows, !lex_rows.is_empty()),
         dim_tbx("persons", "person", 10.0, 2.0, &lex_rows, !lex_rows.is_empty()),
         dim_structure(&align_rows, !align_rows.is_empty()),
-        dim_scholarly_note(
-            archive_text.as_deref().unwrap_or(""),
-            &lang,
-            archive_text.is_some(),
-        ),
+        dim_scholarly_note(archive_text.as_deref().unwrap_or(""), &lang, archive_text.is_some()),
         dim_edition_traceability(it, root),
     ];
 
@@ -2146,7 +2226,11 @@ pub fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run: bool) 
             failed.push(json!({"item": item_id, "error": "catalog 无此 id"}));
             continue;
         }
-        let it = ds.items.iter().find(|v| text_of(v, "id") == item_id).expect("已校验存在");
+        let it = ds
+            .items
+            .iter()
+            .find(|v| text_of(v, "id") == item_id)
+            .expect("已校验存在");
         rows.push(score_item(root, it, &ds.sources, &ratio_bands));
     }
 
@@ -2160,22 +2244,27 @@ pub fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run: bool) 
             .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
             .collect();
         if let Err(e) = std::fs::write(&path, body) {
-            return Envelope::new("xref.score", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-                "E_XREF_IO",
-                format!("写 {out_rel} 失败：{e}"),
-            )]);
+            return Envelope::new("xref.score", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_XREF_IO", format!("写 {out_rel} 失败：{e}"))]);
         }
     }
 
-    let tier_counts: BTreeMap<String, usize> = rows
+    let tier_counts: BTreeMap<String, usize> = rows.iter().fold(BTreeMap::new(), |mut acc, r| {
+        *acc.entry(text_of(r, "tier").to_string()).or_insert(0) += 1;
+        acc
+    });
+    let total_min = rows
         .iter()
-        .fold(BTreeMap::new(), |mut acc, r| {
-            *acc.entry(text_of(r, "tier").to_string()).or_insert(0) += 1;
-            acc
-        });
-    let total_min = rows.iter().filter_map(|r| num_of(r, "total")).fold(f64::INFINITY, f64::min);
-    let total_max = rows.iter().filter_map(|r| num_of(r, "total")).fold(f64::NEG_INFINITY, f64::max);
-    let gap_items = rows.iter().filter(|r| !r["unscored"].as_array().is_none_or(Vec::is_empty)).count();
+        .filter_map(|r| num_of(r, "total"))
+        .fold(f64::INFINITY, f64::min);
+    let total_max = rows
+        .iter()
+        .filter_map(|r| num_of(r, "total"))
+        .fold(f64::NEG_INFINITY, f64::max);
+    let gap_items = rows
+        .iter()
+        .filter(|r| !r["unscored"].as_array().is_none_or(Vec::is_empty))
+        .count();
 
     let ok = failed.is_empty();
     let data = json!({
@@ -2670,11 +2759,7 @@ pub fn dispatch(command: &crate::Command, root: &Path) -> Envelope {
                 align_items(root, item, *dry_run)
             }
         }
-        XrefCommand::Score {
-            item,
-            out,
-            dry_run,
-        } => score_items(root, item, out, *dry_run),
+        XrefCommand::Score { item, out, dry_run } => score_items(root, item, out, *dry_run),
         XrefCommand::List { slug, lang, status } => {
             let ds = match load_or_error(root, "xref.list") {
                 Ok(v) => v,
@@ -3038,7 +3123,8 @@ mod tests {
         let it = json!({"lang": "pt"});
         let para = vec![json!({"chars": 100, "head": "1. Intro"})];
         let src = vec![json!({"role": "body", "heading": "1. Intro"})];
-        let bands = json!({"languages": {"pt": {"status": "calibrated", "full_band": [0.9, 1.4], "zero_band": [0.7, 1.8]}}});
+        let bands =
+            json!({"languages": {"pt": {"status": "calibrated", "full_band": [0.9, 1.4], "zero_band": [0.7, 1.8]}}});
         let empty: Vec<Value> = vec![];
         let d = dim_completeness(&it, &[], &para, &src, &bands, &empty, Some("... Referências ..."));
         assert!(
@@ -3090,7 +3176,7 @@ mod tests {
         std::fs::write(root.join(text_rel), body).unwrap();
 
         // 中文节标题：1／2 与 src 对得上。
-        let align_rows = vec![
+        let align_rows = [
             json!({"schema":"sep-cn-xref-align/1","item_id":id,"slug":slug,"p_id":format!("{slug}#s00.p01"),
                    "zh_heading":"1. 导言","en_heading":"1. Introduction","len_ratio":0.32,
                    "mapping":"one-to-one","confidence":"high"}),
@@ -3100,15 +3186,22 @@ mod tests {
         ];
         std::fs::write(
             root.join(ALIGN_REL),
-            align_rows.iter().map(|r| format!("{}\n", serde_json::to_string(r).unwrap())).collect::<String>(),
+            align_rows
+                .iter()
+                .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+                .collect::<String>(),
         )
         .unwrap();
         // 质量表：非空且无 references-not-translated（否则文献节子项失分）。
         std::fs::write(
             root.join(QUALITY_REL),
-            format!("{}\n", serde_json::to_string(&json!({
-                "schema":"sep-cn-xref-quality/1","item_id":id,"p_id":"gauge#doc","type":"ok","status":"closed"
-            })).unwrap()),
+            format!(
+                "{}\n",
+                serde_json::to_string(&json!({
+                    "schema":"sep-cn-xref-quality/1","item_id":id,"p_id":"gauge#doc","type":"ok","status":"closed"
+                }))
+                .unwrap()
+            ),
         )
         .unwrap();
 
@@ -3129,11 +3222,15 @@ mod tests {
             "archive_path": text_rel, "admission": "admitted", "reason_code": "", "tier": "A",
             "rights_note": "按用户裁定全文公开", "refetch_policy": "approval_required"
         });
-        std::fs::write(root.join(CATALOG_REL), format!("{}\n", serde_json::to_string(&item).unwrap())).unwrap();
+        std::fs::write(
+            root.join(CATALOG_REL),
+            format!("{}\n", serde_json::to_string(&item).unwrap()),
+        )
+        .unwrap();
 
         // src：两个 body 节，节号 1／2，与中文 zh_heading 配对。
         std::fs::create_dir_all(root.join("baseline/xref/src/Fall_2024")).unwrap();
-        let src_rows = vec![
+        let src_rows = [
             json!({"schema":"sep-cn-xref-src/1","slug":slug,"role":"body","order":1,
                    "heading":"1. Introduction","text":"alpha ".repeat(20)}),
             json!({"schema":"sep-cn-xref-src/1","slug":slug,"role":"body","order":2,
@@ -3141,15 +3238,22 @@ mod tests {
         ];
         std::fs::write(
             root.join(format!("{SRC_PREFIX}Fall_2024/{slug}.jsonl")),
-            src_rows.iter().map(|r| format!("{}\n", serde_json::to_string(r).unwrap())).collect::<String>(),
+            src_rows
+                .iter()
+                .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+                .collect::<String>(),
         )
         .unwrap();
         std::fs::write(
             root.join(SRC_MANIFEST_REL),
-            format!("{}\n", serde_json::to_string(&json!({
-                "id": id, "slug": slug, "edition": "Fall 2024", "status": "OK",
-                "path": format!("{SRC_PREFIX}Fall_2024/{slug}.jsonl")
-            })).unwrap()),
+            format!(
+                "{}\n",
+                serde_json::to_string(&json!({
+                    "id": id, "slug": slug, "edition": "Fall 2024", "status": "OK",
+                    "path": format!("{SRC_PREFIX}Fall_2024/{slug}.jsonl")
+                }))
+                .unwrap()
+            ),
         )
         .unwrap();
         std::fs::write(
@@ -3175,7 +3279,12 @@ mod tests {
         let basis_all = dims.iter().all(|d| d["basis"].as_str().is_some_and(|s| !s.is_empty()));
         assert!(basis_all, "每维度都要有非空 basis");
         // 来源可靠性 25：实名+单位 10、学术载体 8、许可 4、URL 3。
-        assert_eq!(dims[0]["score"].as_f64().unwrap(), 25.0, "来源可靠性应满分：{}", dims[0]["basis"]);
+        assert_eq!(
+            dims[0]["score"].as_f64().unwrap(),
+            25.0,
+            "来源可靠性应满分：{}",
+            dims[0]["basis"]
+        );
         // 术语／人名：无 lex 行 → 整维不可算，0 分。
         assert_eq!(dims[2]["score"].as_f64().unwrap(), 0.0);
         assert_eq!(dims[3]["score"].as_f64().unwrap(), 0.0);
@@ -3196,7 +3305,10 @@ mod tests {
         // §17.4：`tier` 按 normalized_total 分层（73 原始分归一后进 ex 段）。
         assert_eq!(row["tier"].as_str().unwrap(), "ex");
         let unscored = row["unscored"].as_array().unwrap();
-        assert!(unscored.iter().any(|u| u["dim"] == "terminology"), "术语缺源须入 unscored");
+        assert!(
+            unscored.iter().any(|u| u["dim"] == "terminology"),
+            "术语缺源须入 unscored"
+        );
         assert!(unscored.iter().any(|u| u["dim"] == "persons"), "人名缺源须入 unscored");
         let _ = std::fs::remove_dir_all(&root);
     }
@@ -3227,7 +3339,7 @@ mod tests {
         let unscored = row["unscored"].as_array().unwrap();
         let dims_named: Vec<&str> = unscored.iter().filter_map(|u| u["dim"].as_str()).collect();
         for want in [
-            "completeness",  // 无 align／para／src／quality／档
+            "completeness", // 无 align／para／src／quality／档
             "terminology",
             "persons",
             "structure",
