@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 80）
+# 073 任务清单（勾选摘要，rev 82）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -38,6 +38,7 @@
 > 2026-12-21 rev 79（E4 补列与复核补遗）：68 条 `add_original` 已写 `terms.tbx`（source／source_lang 68/68，MD 重渲染；`sep termbase set --field source_lang` 开放）；扩展变体匹配复核 20 条 `new_candidate` 归 `registered`（`erôs`／`kleśas`／`Upaniṣads`／`禮記`／`春秋` 等，填 tbx_id／key／src_lang）；`pool-l5.tsv` new_candidate 2,748／registered 184；E4 仍部分完成待 2,748 条新登记；计数不变 **119／75／44**。证据 `results/e4-l5-report.md`。
 > 2026-12-23 rev 80（A2.3e 英文页源文定界符补遗，用户指令新增；不计入 119 计数）：修复 Rust 转换器两处根因——`link_citations` 数学跨度感知（不向 `$…$`／`$$…$$` 内注入 `[^key]`；引用组止于数学跨度内时把标记移到跨度之后，整组落在数学内时跳过）与行内 `$…$` 首尾空白归一（保留 TeX 控制空格 `\ `，防尾随反斜杠转义闭合 `$`；table／跨块同口径）；重生成受影响 en 镜像（`html/`、`zh/` 零改动，`baseline/entries.json` 随转），补回归测试并跑门禁；证据 `results/a2-3e-report.md`。
 > 2026-12-24 rev 81（补遗校正）：计数表更新为 E 组 3／2（E1／E5 已收口，见 rev 78）与合计 **119／75／44**（剩余＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋Z 8），与 rev 78–79 正文一致；I-c 注记按 `results/az/c/checkpoint.json` 校正为 `b2-complete`、已登记 791 条／概念行 791，`results/az/c.tsv` 171 件＝23 完成／16 待补／132 部分（原注“已写 204 条”为 pilot–B21 期快照）。不改任务定义与验收判据。
+> 2026-12-25 rev 82（复核补遗，用户指令“复核073，补遗，推送，继续”）：独立复算计数 119／75／44 与剩余构成一致（无变化）；基线钉零漂移（terms 10,030 键／SHA `07f39ab6…`、persons 4,935 键／SHA `fa882171…`、池 57,099／SHA `bbed9841…`）；`sep check --all` **29／29 绿**（现行门数以 `--list-gates` 为准，较 2026-12-19 的 28 门多 083 新增 `xref`）；I-c 恢复点复核 `b2-complete`（registered_total=791、concept_rows=791、c.tsv 171 件 23 完成／16 待补／132 部分；b2 六片队列 6,939 条／裁定 501 行／新登记实写 421（裁定 425，4 条经 `writeplan-rejects-b2a/b/c` 写库前去重剔除））；补 `gates.log` 缺 sq／b2 写后门禁（复跑并追加 TBX 10,030 条目）、修标题 rev 与 Z1 门数表述；不改任务定义与验收判据。证据 `results/073-review-2026-12-25.md`、`execution-log/2026-12-25.md`。
 > 2026-12-20 rev 56（F1 B3 收口）：24 条原 `editorial` 逐条核，原待核项清零（22 条仍为 editorial，按 q1-cite C-4 保留 `to_verify` 标记）；2 条改 `published`（`c-grice-001` Carlyle 1824、`c-personalism-001` Boethius Loeb 1918），2 条译文修订；Q 层 75 分布 sep-inline 41／sep-paraphrase 8／published 4／editorial 22；镜像 `ledger_sha=7084a5ce2efa32f5`（2026-12-20 复核补正），镜像与 check 绿。F 组 3／3，合计 **119** 单元——已完成 **69**、剩余 **50**（剩余＝A4.3 1＋E 5＋G2 1＋H1 1＋I 34＋Z 8）。证据 `results/f1-report.md` §7–8、`results/f-group-audit-2026-12-19.md` §7。
 
 ## 首个待办：壳站 CI 全绿（2026-12-08）
@@ -193,7 +194,7 @@
 
 ## Z 收尾（8）
 
-- [ ] Z1 070-T060 全量验证（cargo 四件＋28 门＋黄金 53/53）
+- [ ] Z1 070-T060 全量验证（cargo 四件＋门禁全量〔以 `sep check --list-gates` 为准；2026-12-25 实测 29 门〕＋黄金 53/53）
 - [ ] Z2 070-T061 文档同步（specs／README／rules／PROGRESS）
 - [ ] Z3 070-T062 070 收口（064／069／070 清零或标阻塞；074／075 无残留）
 - [ ] Z4 071-T059 全量回归（anchor／concept／relation／citation 四专项；等 I）

@@ -205,3 +205,16 @@ render --check exit 0 up_to_date True entries 9443
 check --idempotent exit 0 entries 9443 idempotent True
 check-md exit 0
 check junk exit 0 hits 0
+
+## post-write b2（I-c 第二批写库后；TBX 10,030；补记 2026-12-25）
+### 背景：2026-12-10 b2 三批写库（421 条，TBX 9,609→10,030）后应跑写后门禁，
+### 但本文件此前停在 B21（TBX 9,443），缺 b2 段。2026-12-25 复核补遗补跑并追加。
+### 复跑点：main @ 227950bdc9f12e57aa6567c82cd73bf08f50d57d；sep 0.1.0
+### 注：Rust 侧无 `check-md` 子命令，对应当前门为 `check render-artifacts` 与 md 门集合；
+###     旧 sq 段所记 `check-md exit 0` 为 2026-12-10 时点 Python 工具链口径，本次不伪造该行。
+term-concepts --strict exit 0 missing_count 0
+check terms exit 0 hard [] dangling 0
+render --check exit 0 up_to_date True entries 10030
+termbase check --idempotent exit 0 idempotent True entries 10030
+check render-artifacts exit 0 pages 0 pages_with_artifacts 0 kinds {}
+check junk exit 0 ok True tracked 24558 hits 0 root_hits 0
