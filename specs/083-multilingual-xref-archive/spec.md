@@ -1,6 +1,6 @@
 # 083 — 多语种 SEP 译本对照归档任务书（2026-12-22）
 
-* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；同日晚按用户 7 条指令扩展去重／原文标准化／元数据化／三表交叉／评价书；Q8–Q13 已裁定（Q13 改为机械全量＋全篇通读）；原文标准化全量 255 条落地；22:00 再裁定 Q14–Q20：非中文全篇通读、完整性分语种分档、缺陷只登记另建 `ref-errata.tsv`、评价书严格一版到位、非中文逐段判据、§16 口径更正、评价范围更正为 257 篇；22:40 收口 liberty（90 段／27 条）；23:00 重抓重建 aesthetic-judgment（128 段，body_defect 解除）；23:40 交付 sentence-diff（164,492 句对，254／257）与 scope（501 段排除）；23:55 差异表拆 245 片；2026-12-24 01:55 审美判断修目录重复并全篇通读（105 段／37 条）；02:10 洛克的道德哲学通读（129 段／17 条）；04:10 中文 35／35 通读收口；11:00 机械代理层 35 条；11:30 非中文索引与葡文分档；12:00 葡文第一批启动；14:00 完成 13 条；17:10 第二批 12 条／4,117 段／418 条（全 query）；rev 24）
+* 编号：`specs/083-multilingual-xref-archive`；立项日期：2026-12-22；**状态**：执行中（用户 2026-12-22 18:17 批准 Q1–Q7；Q4 裁定“所有的都公开”；2026-12-23 并入 073 子任务、段落级 0 信任对齐全量 35 条；同日晚按用户 7 条指令扩展去重／原文标准化／元数据化／三表交叉／评价书；Q8–Q13 已裁定（Q13 改为机械全量＋全篇通读）；原文标准化全量 255 条落地；22:00 再裁定 Q14–Q20：非中文全篇通读、完整性分语种分档、缺陷只登记另建 `ref-errata.tsv`、评价书严格一版到位、非中文逐段判据、§16 口径更正、评价范围更正为 257 篇；22:40 收口 liberty（90 段／27 条）；23:00 重抓重建 aesthetic-judgment（128 段，body_defect 解除）；23:40 交付 sentence-diff（164,492 句对，254／257）与 scope（501 段排除）；23:55 差异表拆 245 片；2026-12-24 01:55 审美判断修目录重复并全篇通读（105 段／37 条）；02:10 洛克的道德哲学通读（129 段／17 条）；04:10 中文 35／35 通读收口；11:00 机械代理层 35 条；11:30 非中文索引与葡文分档；12:00 葡文第一批启动；14:00 完成 13 条；17:10 第二批 12 条／4,117 段／418 条（全 query）；rev 25）
 * 交付物类型：研究结论＋方案＋待裁定问题（不含实施；实施须按批次另行批准）
 * 承办：主会话（ADR-0034 主代理单干；本轮未调用子代理）
 * 上位：项目宪法、`rules/08-intent-first.md`、`rules/04-translation-workflow.md`、`rules/03-terminology.md`、`rules/07-academic-norms.md`、ADR-0012、ADR-0034、ADR-0039、ADR-0042、ADR-0062、ADR-0126
@@ -244,6 +244,7 @@ baseline/xref/
 * rev 6（2026-12-23）：补证升级 `weixin-cn__justice`（范震亚单位：中国社会科学院哲学研究所）与 `weixin-cn__altruism`（王宝锋单位：中山大学哲学系博士后）为 admitted（`weixin-cn` 31 admitted／47 pending／10 rejected；全库 260 admitted／50 pending／10 rejected）；`qualia--weixin-cn__qualia-philontier`（哲学前沿philontier，林崧驰译）已确认在库；继续抓取剩余 pending：新增 freewechat 账号列表抓取（哲学前沿philontier、法哲学与政治哲学论坛、思考拉儿童哲学研究中心等）与站内/通用检索，未获新全文。
 * rev 5（2026-12-23）：补 P3 试金石验收记录 `results/p3-acceptance-2026-12-23.md`（三件试金石通过）；`sep check quotes` 豁免 `baseline/xref/`（保留外译本原文引号），`sep check --all` 恢复全绿；修正本文件与 `specs/README.md` 的 rev 标注；继续 `weixin-cn` 全文抓取。
 * rev 7–12（2026-12-23）：并入 073 子任务；段落级 0 信任对齐全量 35 条（v3–v3.3 迭代）；去重、原文标准化、元数据化、三表交叉、评价体系；过程见 `results/p6-*`、`p7-spec-revision-2026-12-23.md`、`p8-src-normalize-2026-12-23.md` 与 §11–§18。
+* rev 25（2026-12-25 11:00）：Q27 评分复核修正——译注标记补葡语 `N.T.`／`N. T.`（9 条 pt 可救）、非中文文献节改文本直检（14 条可判）；缺口 `completeness` 98→80、`scholarly_note` 45→36；60 条重算 tier `ex 8／sss 7／ss 5／s 12／a 19／b 7／c 2`。同批完成葡文第三批 C 组 2 条（libertarianism 77 段/56 条、feminist-bioethics 78 段/53 条，均 query），台账 62 条、`ref-errata` 1,709 行。证据 `results/p17-score-2026-12-25.md`。
 * rev 24（2026-12-24 21:50）：**Q26（Q21-B）收口**——新建 Rust `sep xref src-fetch`（按归档版次抓取／标准化／幂等／并发／失败显式登记）与 `sep xref align`（按 `src` 版次重建段落对齐／目录簇剥离／front-matter／`align_mode=src-edition`）；`metaphysics` 版次改判 `Fall 2021`（结构比对 Fall 2017–2022 一致且无 3.6，按 Q8 取 ≤发布时点最近归档），`Fall_2024` 起新增 3.6 Social Metaphysics；`src` 全量重抓 254/255 条（新抽取器 `2026-12-24.4`，修正目录剥离／`[LI]` 节标题／四季 URL 缩写），双向闭合 0 缺口 0 孤立、0 失败；四条按 `src` 重建（education-philosophy 52／impartiality 99／qualia 89／metaphysics 107 行），`len_ratio` 中位 0.513（与既有 `en/` 对齐 0.313 同量级）。实现期修正 10 处缺陷（归档 URL 大小写、季名未缩写、只认 `h2`、目录未剥离、幂等缺抽取器版本、计数被 `mem::take` 清空、串行抓取、目录簇判据两次失效、多进程写 manifest 冲突、`zh_chars` 整块累加）。证据 `results/p16-q26-2026-12-24.md`。
 * rev 23（2026-12-24 17:10）：葡文第二批 12 条完成（4,117 段／418 条，全 query）；台账 60 条、`ref-errata` 1,592 行；新增 flags 4 条（formal-belief 公式符号、computational／embodied U+037E、disagreement 错指词条）；报告 `results/p15-pt-wave2-2026-12-24.md`。
 * rev 22（2026-12-24 14:00）：葡文第一批 13 条完成（3,577 段／415 条，全 query）；新增 `flags.tsv` 5 条（wang/school-names 版次冲突、school-names 字符损坏、liberty 断词、aesthetic 重复导语）；报告 `results/p14-pt-wave1-2026-12-24.md`；`ref-errata` 1,174 行／48 条。
@@ -525,7 +526,9 @@ baseline/xref/
 - 日文样本仅 1 条（`moral-responsibility`），完整性按 §18 Q15 只计「节覆盖率＋文献节」，字符比维度不设；
 - 每个不可算维度记 `score=0` 并进 `unscored`，`missing` 字段必须写明「为何不可算」（如「§16 边界：非中文不做 TBX 交叉」），**禁止静默记 0**（§17.3 逐条可复算）。
 
-> 实测依据：2026-12-25 对已通读 60 条试算，`structure` 缺 60/60、`terminology`／`persons` 各缺 25/25（葡文部分），`scored_weight` 恒 65；60 条 `total` 46.0–84.52，分层见 `baseline/xref/eval/score.jsonl`。
+> 实测依据：2026-12-25 对已通读 60 条试算，`structure` 缺 60/60、`terminology`／`persons` 各缺 25/25（葡文部分），`scored_weight` 为 65（葡文）／100（中文）；60 条 `total` 49.0–84.52，分层 `ex 8／sss 7／ss 5／s 12／a 19／b 7／c 2`，见 `baseline/xref/eval/score.jsonl`。
+>
+> 同日复核修正两项实现缺口（Q27 复核）：① 译注标记集漏葡语通行缩写 `N.T.`／`N. T.`（22 条 pt 缺口里 9 条文本确有 `N.T.:` 译注）；② 非中文「文献节是否已译」原只查 `quality.jsonl`（仅中文 35 条有标记）而整项不可算，改由译文文本直检 `Referências`／`Bibliografia`／`References`（25 条里 14 条可判）。修正后缺口：`completeness` 98→80 条次、`scholarly_note` 45→36 条次。
 
 ## 18 裁定记录（Q8–Q11，2026-12-23 用户答复）
 

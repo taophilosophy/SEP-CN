@@ -1675,6 +1675,7 @@ fn dim_completeness(
     src_rows: &[Value],
     ratio_bands: &Value,
     quality_rows: &[Value],
+    archive_text: Option<&str>,
 ) -> DimScore {
     let weight = 20.0;
     let lang = text_of(it, "lang");
@@ -1796,8 +1797,27 @@ fn dim_completeness(
         .iter()
         .any(|q| text_of(q, "type") == "references-not-translated");
     if quality_rows.is_empty() {
-        // 非中文无 quality 行：按 §17.1 口径缺标记即无从判，记 gap。
-        missing.push("quality.jsonl 无该条任何标记，文献节是否已译不可判".into());
+        // 非中文无 quality 行（quality 仅中文 35 条）：改由译文文本直检文献节标题，
+        // 不再因缺标记而整项不可算（2026-12-25 复核：25 条 pt 里 14 条文本可检出）。
+        match archive_text {
+            Some(txt) => {
+                let low = txt.to_lowercase();
+                let has_refs = low.contains("referências")
+                    || low.contains("referencias")
+                    || low.contains("bibliografia")
+                    || low.contains("references")
+                    || low.contains("bibliography");
+                if has_refs {
+                    score += 3.0;
+                    parts.push("文献节已译（文本检出文献节标题，3）".into());
+                } else {
+                    missing.push("文本未检出文献节标题，文献节是否已译不可判".into());
+                }
+            }
+            None => {
+                missing.push("quality.jsonl 无该条任何标记且译文文本不可读，文献节是否已译不可判".into());
+            }
+        }
     } else if refs_untranslated {
         parts.push("文献节有 references-not-translated（0/3）".into());
         missing.push("文献节未译（quality.jsonl references-not-translated）".into());
@@ -1898,8 +1918,10 @@ fn dim_scholarly_note(text: &str, lang: &str, has_text: bool) -> DimScore {
     let mut parts: Vec<String> = Vec::new();
     let mut missing: Vec<String> = Vec::new();
 
-    // 4 分：译注标记（中文「译者注／译注」；葡语「Nota do tradutor／N.T.」；通用 Translated by）。
-    let note_hits = ["译者注", "译注", "Nota do tradutor", "Nota do Tradutor", "Translated by", "N. do T."]
+    // 4 分：译注标记（中文「译者注／译注」；葡语「Nota do tradutor／N.T.／N. T.」；通用 Translated by）。
+    // 「N.T.」是葡语 nota do tradutor 的通行缩写（2026-12-25 复核：22 条 pt 缺口里 9 条
+    // 文本确有 `N.T.:` 形式的译注，因标记集未含它而整项失分）。
+    let note_hits = ["译者注", "译注", "Nota do tradutor", "Nota do Tradutor", "N.T.", "N. T.", "Translated by", "N. do T."]
         .iter()
         .filter(|m| text.contains(*m))
         .count();
@@ -2045,6 +2067,7 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
             &src_rows,
             ratio_bands,
             &quality_rows,
+            archive_text.as_deref(),
         ),
         dim_tbx("terminology", "term", 15.0, 1.5, &lex_rows, !lex_rows.is_empty()),
         dim_tbx("persons", "person", 10.0, 2.0, &lex_rows, !lex_rows.is_empty()),
@@ -3000,6 +3023,36 @@ mod tests {
     }
 
     // — §17 七维评分：分层、可复算、缺数据显式化 —
+
+    /// 2026-12-25 复核实证：葡语译注通行缩写 `N.T.` 须计入译注标记（4 分）。
+    #[test]
+    fn scholarly_note_recognizes_pt_nt_marker() {
+        let d = dim_scholarly_note("... 12 N.T.: Confira Bennett (1980) ...", "pt", true);
+        assert!(d.score >= 4.0, "N.T. 译注标记应计 4 分，实际 {}", d.score);
+    }
+
+    /// 2026-12-25 复核实证：非中文无 quality 行时，文献节是否已译改由文本直检
+    /// （`Referências`／`Bibliografia`／`References`）判定，不再整项不可算。
+    #[test]
+    fn completeness_nonzh_refs_text_fallback() {
+        let it = json!({"lang": "pt"});
+        let para = vec![json!({"chars": 100, "head": "1. Intro"})];
+        let src = vec![json!({"role": "body", "heading": "1. Intro"})];
+        let bands = json!({"languages": {"pt": {"status": "calibrated", "full_band": [0.9, 1.4], "zero_band": [0.7, 1.8]}}});
+        let empty: Vec<Value> = vec![];
+        let d = dim_completeness(&it, &[], &para, &src, &bands, &empty, Some("... Referências ..."));
+        assert!(
+            d.basis.contains("文献节已译（文本检出"),
+            "文本含 Referências 应得文献节 3 分：{}",
+            d.basis
+        );
+        let d2 = dim_completeness(&it, &[], &para, &src, &bands, &empty, Some("sem secao"));
+        assert!(
+            d2.missing.iter().any(|m| m.contains("文本未检出文献节标题")),
+            "文本无文献节应记 gap：{:?}",
+            d2.missing
+        );
+    }
 
     /// 分层边界：每档下界命中该档，差 0.01 落入下一档（§17.1「含下界」口径）。
     #[test]
