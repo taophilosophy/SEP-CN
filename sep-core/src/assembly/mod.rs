@@ -23,7 +23,6 @@ mod parity_tests {
     use std::path::PathBuf;
 
     const TRIAL: [&str; 4] = ["leucippus", "david", "evolution", "incommensurability"];
-    const AB_EXTRA: [&str; 4] = ["feminist-science", "friedrich-lange", "plato-ethics", "realism"];
 
     fn repo_root() -> PathBuf {
         PathBuf::from(env!("CARGO_MANIFEST_DIR"))
@@ -73,41 +72,52 @@ mod parity_tests {
         assert!(!entries.is_empty());
     }
 
+    /// B3.2 页面级判定（ADR-0077／ADR-0127 生产同视图）：直接调用
+    /// `assemble page` 只读判官，读 git 跟踪的版式账、骨架、结构账与 `en/`／`html/`
+    /// 受控语料，结果只落临时目录；断言受控试金石 slug 的页面状态为
+    /// `rule`（装配即等）或 `pool`（补集池后逐字节等），不依赖不入库的
+    /// `state/t056-ab-fixtures`，也不存在缺失即静默 return 的假绿路径。
     #[test]
-    fn article_build_matches_python_fixtures() {
-        let dir = repo_root().join("state").join("t056-ab-fixtures");
-        if !dir.exists() {
-            eprintln!("跳过：无 state/t056-ab-fixtures（本地生成，不入库）");
-            return;
+    fn page_assembly_status_is_rule_or_pool_on_curated_slugs() {
+        let root = repo_root();
+        let guard = TempDirGuard(temp_root("b32"));
+        let out = guard.0.join("page.json");
+        let slugs: Vec<String> = TRIAL.into_iter().map(str::to_string).collect();
+        let env = super::cli::page(&root, &slugs, false, false, false, Some(&out));
+        assert_eq!(env.exit_code, crate::EXIT_OK, "B3.2 判官异常：{:?}", env.errors);
+        assert_eq!(env.data["total"], serde_json::json!(slugs.len()));
+        let payload: serde_json::Value =
+            serde_json::from_str(&std::fs::read_to_string(&out).expect("读页面判定结果")).expect("结果 JSON 非法");
+        for entry in payload["entries"].as_array().expect("entries 数组") {
+            let status = entry["status"].as_str().unwrap_or("");
+            assert!(
+                matches!(status, "rule" | "pool"),
+                "slug={} 状态 {status}：页面装配退化（非规则/池等值），{}",
+                entry["slug"],
+                entry
+            );
         }
-        for slug in TRIAL.into_iter().chain(AB_EXTRA) {
-            let flat = std::fs::read_to_string(dir.join(format!("{slug}.flat.html"))).expect("flat");
-            let ledger: serde_json::Value = serde_json::from_str(
-                &std::fs::read_to_string(dir.join(format!("{slug}.ledger.json"))).expect("ledger"),
-            )
-            .expect("ledger json");
-            let expected = std::fs::read_to_string(dir.join(format!("{slug}.expected.html"))).expect("expected");
-            let got = super::article::build(&flat, &ledger).expect("build");
-            if got != expected {
-                let a: Vec<char> = got.chars().collect();
-                let b: Vec<char> = expected.chars().collect();
-                let mut i = 0;
-                while i < a.len() && i < b.len() && a[i] == b[i] {
-                    i += 1;
-                }
-                let ctx = |v: &[char]| -> String {
-                    let s = i.saturating_sub(40);
-                    let e = (i + 80).min(v.len());
-                    v[s..e].iter().collect()
-                };
-                panic!(
-                    "{slug} 正文装配不等：len {} vs {}，首差 @{i}\nrust: {:?}\npython: {:?}",
-                    a.len(),
-                    b.len(),
-                    ctx(&a),
-                    ctx(&b)
-                );
-            }
+    }
+
+    /// 独立临时目录（测试专用）：pid＋原子序号＋纳秒命名，`Drop` 时整目录清理。
+    fn temp_root(label: &str) -> PathBuf {
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static SEQ: AtomicU64 = AtomicU64::new(0);
+        let seq = SEQ.fetch_add(1, Ordering::Relaxed);
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let dir = std::env::temp_dir().join(format!("sep-{label}-{}-{seq}-{nanos}", std::process::id()));
+        std::fs::create_dir_all(&dir).expect("建临时目录");
+        dir
+    }
+
+    struct TempDirGuard(PathBuf);
+
+    impl Drop for TempDirGuard {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
         }
     }
 }

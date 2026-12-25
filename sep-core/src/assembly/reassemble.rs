@@ -2951,126 +2951,26 @@ mod tests {
             .to_path_buf()
     }
 
-    fn read(p: &std::path::Path) -> String {
-        std::fs::read_to_string(p).unwrap_or_else(|e| panic!("读 {} 失败：{e}", p.display()))
+    /// 独立临时目录（测试专用）：pid＋原子序号＋纳秒命名，`Drop` 时整目录清理。
+    fn temp_root(label: &str) -> std::path::PathBuf {
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static SEQ: AtomicU64 = AtomicU64::new(0);
+        let seq = SEQ.fetch_add(1, Ordering::Relaxed);
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let dir = std::env::temp_dir().join(format!("sep-{label}-{}-{seq}-{nanos}", std::process::id()));
+        std::fs::create_dir_all(&dir).expect("建临时目录");
+        dir
     }
 
-    /// ADR-0122：Related Entries／条目交叉引用的目标串由转换链统一本地化，
-    /// reassemble 的 Python parity 只比链接文字与文档结构，不比链接目标。
-    fn strip_link_targets(s: &str) -> String {
-        regex::Regex::new(r"\[([^\[\]]*)\]\([^)]*\)")
-            .unwrap()
-            .replace_all(s, "$1")
-            .to_string()
-    }
+    struct TempDirGuard(std::path::PathBuf);
 
-    /// 073-A2.3c：把奇数个反斜杠后的 `<`／`>` 还原为裸字符（`\<`→`<`，`\\<` 不动）。
-    /// 用于把"字面尖括号转义"这一已批准表示层变更从 parity 判据中摘除。
-    fn unescape_literal_angles(s: &str) -> String {
-        let chars: Vec<char> = s.chars().collect();
-        let mut out = String::with_capacity(s.len());
-        let mut i = 0usize;
-        while i < chars.len() {
-            if chars[i] == '\\' {
-                let mut j = i;
-                while j < chars.len() && chars[j] == '\\' {
-                    j += 1;
-                }
-                let n = j - i;
-                if j < chars.len() && (chars[j] == '<' || chars[j] == '>') && n % 2 == 1 {
-                    out.extend(std::iter::repeat_n('\\', n - 1));
-                    out.push(chars[j]);
-                    i = j + 1;
-                    continue;
-                }
-                out.extend(std::iter::repeat_n('\\', n));
-                i = j;
-                continue;
-            }
-            out.push(chars[i]);
-            i += 1;
+    impl Drop for TempDirGuard {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
         }
-        out
-    }
-
-    /// 073-A2.3e：行内 `$…$` 边界空白归一（保留 TeX 控制空格 `\ `）。
-    /// 把已批准的转换器边界裁白规则从 Python 夹具 parity 中摘除；其余差异照判。
-    fn normalize_inline_math_ws(s: &str) -> String {
-        let mut out = String::with_capacity(s.len());
-        for line in s.split_inclusive('\n') {
-            let (body, nl) = match line.strip_suffix('\n') {
-                Some(b) => (b, "\n"),
-                None => (line, ""),
-            };
-            let b = body.as_bytes();
-            let mut i = 0usize;
-            let mut last = 0usize;
-            while i < b.len() {
-                if b[i] == b'\\' {
-                    i += 1;
-                    if i < b.len() {
-                        i += body[i..].chars().next().map_or(1, |c| c.len_utf8());
-                    }
-                    continue;
-                }
-                if b[i] == b'$' && !(i + 1 < b.len() && b[i + 1] == b'$') {
-                    let mut j = i + 1;
-                    let mut close = None;
-                    while j < b.len() {
-                        if b[j] == b'\\' {
-                            j += 1;
-                            if j < b.len() {
-                                j += body[j..].chars().next().map_or(1, |c| c.len_utf8());
-                            }
-                            continue;
-                        }
-                        if b[j] == b'$' {
-                            close = Some(j);
-                            break;
-                        }
-                        j += body[j..].chars().next().map_or(1, |c| c.len_utf8());
-                    }
-                    if let Some(c) = close {
-                        out.push_str(&body[last..i + 1]);
-                        out.push_str(crate::yuanwen::inline::trim_math_boundary_ws(&body[i + 1..c]));
-                        out.push('$');
-                        i = c + 1;
-                        last = i;
-                        continue;
-                    }
-                }
-                i += body[i..].chars().next().map_or(1, |c| c.len_utf8());
-            }
-            out.push_str(&body[last..]);
-            out.push_str(nl);
-        }
-        out
-    }
-
-    fn assert_same(label: &str, got: &str, want: &str) {
-        let got = strip_link_targets(got);
-        let want = strip_link_targets(want);
-        if got == want {
-            return;
-        }
-        let a = char_vec(&got);
-        let b = char_vec(&want);
-        let mut i = 0;
-        while i < a.len() && i < b.len() && a[i] == b[i] {
-            i += 1;
-        }
-        let ctx = |v: &[char]| -> String {
-            let s = i.saturating_sub(50);
-            let e = (i + 110).min(v.len());
-            v[s..e].iter().collect()
-        };
-        panic!(
-            "{label} 不等：len {} vs {}，首差 @{i}\nrust: {:?}\npython: {:?}",
-            a.len(),
-            b.len(),
-            ctx(&a),
-            ctx(&b)
-        );
     }
 
     #[test]
@@ -3205,69 +3105,35 @@ mod tests {
         assert!(md2.contains("<table class=\"smaller\">"), "md2={md2}");
     }
 
+    /// B3.1 往返不动点（ADR-0062／0063／0127 生产同视图）：直接调用
+    /// `assemble roundtrip` 生产判官，读 git 跟踪的 `en/`＋`html/` 受控语料，
+    /// 结果只落临时目录。unversioned 的 `state/t056-ra-fixtures` 及测试内
+    /// 遮差补丁（链接目标、字面尖括号、数学边界空白归一）一并退役：缺失即失败，
+    /// 不再静默 return 假装通过。
     #[test]
-    fn reassemble_matches_python_fixtures() {
-        let dir = repo_root().join("state").join("t056-ra-fixtures");
-        if !dir.exists() {
-            eprintln!("跳过：无 state/t056-ra-fixtures（本地生成，不入库）");
-            return;
-        }
-        for slug in [
-            "leucippus",
-            "david",
-            "evolution",
-            "incommensurability",
-            "algebra",
-            "anaphora",
-            "action",
-            "feminist-science",
-            "friedrich-lange",
-            "nonwellfounded-set-theory",
-            "plato-ethics",
-            "realism",
-        ] {
-            let md0 = read(&dir.join(format!("{slug}.md0")));
-            let meta: Value = serde_json::from_str(&read(&dir.join(format!("{slug}.meta.json")))).expect("meta");
-            let authors: Vec<String> = meta["authors"]
-                .as_array()
-                .map(|a| a.iter().filter_map(|x| x.as_str().map(String::from)).collect())
-                .unwrap_or_default();
-            let title = meta["title"].as_str().unwrap_or(slug);
-            let notes_path = dir.join(format!("{slug}.notes.html"));
-            let notes = if notes_path.exists() {
-                Some(read(&notes_path))
-            } else {
-                None
-            };
-            let ledger: Value = serde_json::from_str(&read(&dir.join(format!("{slug}.ledger.json")))).expect("ledger");
-
-            let got_plain = reassemble_article(&md0, &authors, None);
-            let want_plain = read(&dir.join(format!("{slug}.article.plain.html")));
-            assert_same(&format!("{slug} 无账正文"), &got_plain, &want_plain);
-            let got_md2 = convert_from_parts(slug, title, &authors, &got_plain, notes.as_deref());
-            // 073-A2.3c／A2.3e：夹具为 Python 历史输出（oracle 不可写，不重录）。本次规则
-            // 使字面尖括号以 `\<`/`\>` 表示、行内 `$…$` 边界空白归一，两侧归一后再严格比。
-            let want_md2 = normalize_inline_math_ws(&unescape_literal_angles(&read(
-                &dir.join(format!("{slug}.md2.plain.txt")),
-            )));
-            assert_same(
-                &format!("{slug} 无账 md2"),
-                &normalize_inline_math_ws(&unescape_literal_angles(&got_md2)),
-                &want_md2,
-            );
-
-            let got_led = reassemble_article(&md0, &authors, Some(&ledger));
-            let want_led = read(&dir.join(format!("{slug}.article.led.html")));
-            assert_same(&format!("{slug} 带账正文"), &got_led, &want_led);
-            let got_md2 = convert_from_parts(slug, title, &authors, &got_led, notes.as_deref());
-            let want_md2 = normalize_inline_math_ws(&unescape_literal_angles(&read(
-                &dir.join(format!("{slug}.md2.led.txt")),
-            )));
-            assert_same(
-                &format!("{slug} 带账 md2"),
-                &normalize_inline_math_ws(&unescape_literal_angles(&got_md2)),
-                &want_md2,
-            );
+    fn en_corpus_roundtrip_is_fixpoint_via_production_judge() {
+        let root = repo_root();
+        let guard = TempDirGuard(temp_root("b31"));
+        let out = guard.0.join("roundtrip.json");
+        let slugs: Vec<String> = ["leucippus", "david", "evolution", "incommensurability", "action"]
+            .into_iter()
+            .map(str::to_string)
+            .collect();
+        let env = crate::assembly::cli::roundtrip(&root, &slugs, false, false, Some(&out));
+        assert_eq!(env.exit_code, crate::EXIT_OK, "B3.1 判官异常：{:?}", env.errors);
+        assert_eq!(env.data["total"], serde_json::json!(slugs.len()));
+        assert_eq!(env.data["fail"], serde_json::json!(0), "B3.1 往返不等：{}", env.data);
+        assert_eq!(
+            env.data["skipped"],
+            serde_json::json!(0),
+            "B3.1 有件被跳过：{}",
+            env.data
+        );
+        let payload: Value =
+            serde_json::from_str(&std::fs::read_to_string(&out).expect("读往返结果")).expect("结果 JSON 非法");
+        for entry in payload["entries"].as_array().expect("entries 数组") {
+            assert_eq!(entry["ok"], serde_json::json!(true), "slug={}：{entry}", entry["slug"]);
+            assert!(entry["skipped"].is_null(), "slug={} 被静默跳过：{entry}", entry["slug"]);
         }
     }
 }

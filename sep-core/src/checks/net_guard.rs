@@ -211,4 +211,83 @@ mod tests {
             Err(FetchError::Blocked(_))
         ));
     }
+
+    #[test]
+    fn audit_nonstandard_ipv4_and_mapped_forms_blocked() {
+        // 仅放 IP 字面量（to_socket_addrs 纯本地解析、不触发 DNS 外查）。
+        // 十进制/十六进制/短写形式在 Windows 会落入 DNS 解析路径，本仓要求测试零外网交互，故只在报告登记核查结论。
+        for url in [
+            "http://127.0.1/",
+            "http://0/",
+            "http://0.0.0.0/",
+            "http://[::]/",
+            "http://[::ffff:127.0.0.1]/",
+            "http://[::ffff:10.0.0.1]/",
+            "http://[::ffff:192.168.1.1]/",
+            "http://[::ffff:169.254.169.254]/",
+            "http://100.64.0.1/",
+            "http://100.127.255.254/",
+            "http://198.18.0.1/",
+            "http://192.0.0.1/",
+        ] {
+            assert!(validate_public_url(url).is_err(), "应拒绝非公网/回环变体：{url}");
+        }
+    }
+
+    #[test]
+    fn audit_scheme_userinfo_and_redirect_edges() {
+        assert!(validate_public_url("HTTP://127.0.0.1/").is_err());
+        assert!(validate_public_url("http://evil.example@127.0.0.1/").is_err());
+        // RFC 3986 userinfo 不属于连接主机：`127.0.0.1@93.184.216.34` 实际连接公网 93.184.216.34
+        assert!(validate_public_url("http://127.0.0.1@93.184.216.34/").is_ok());
+        assert!(validate_public_url("gopher://127.0.0.1/").is_err());
+        assert!(validate_public_url("http:///path-only").is_err());
+        assert!(validate_public_url("http://[fe80::1%25lo0]/").is_err());
+        // 公网映射地址在两类方案下均放行；IPv6 全球单播字面量可离线解析
+        assert!(validate_public_url("http://93.184.216.34:80/a?b=c#d").is_ok());
+        assert!(validate_public_url("https://[2001:4860:4860::8888]/").is_ok());
+        // next_hop 解析 RFC 3986 相对与协议相对引用，并拒绝越界 scheme
+        assert_eq!(
+            next_hop("http://93.184.216.34/a/b?x=1", "?y=2").unwrap(),
+            "http://93.184.216.34/a/b?y=2"
+        );
+        assert_eq!(
+            next_hop("http://93.184.216.34/a/b", "//93.184.216.34/c").unwrap(),
+            "http://93.184.216.34/c"
+        );
+        assert!(matches!(
+            next_hop("https://93.184.216.34/", "gopher://93.184.216.34/"),
+            Err(FetchError::Blocked(_))
+        ));
+    }
+
+    #[test]
+    fn audit_run_envelope_and_fetch_dispatch_offline() {
+        let root = std::env::temp_dir();
+        let empty = run(&root, &[], false);
+        assert_eq!(empty.exit_code, EXIT_INPUT_MISSING);
+        assert!(empty.errors.iter().any(|d| d.code == "E_INPUT"));
+
+        let urls = vec![
+            "http://127.0.0.1/".to_string(),
+            "file:///etc/passwd".to_string(),
+            "https://93.184.216.34/".to_string(),
+        ];
+        let env = run(&root, &urls, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["checked"], 3);
+        assert_eq!(env.data["fetch"], false);
+        assert_eq!(env.data["ok"], false);
+        let results = env.data["results"].as_array().unwrap();
+        assert_eq!(results.len(), 3);
+        assert_eq!(results[0]["blocked"], true);
+        assert_eq!(results[2]["ok"], true);
+        assert_eq!(results[2]["status"], Value::Null);
+
+        // fetch=true 对私网地址在发起 socket 连接前即被护栏拦截
+        let fetch_env = run(&root, &["http://127.0.0.1:9/".to_string()], true);
+        assert_eq!(fetch_env.exit_code, EXIT_VIOLATION);
+        assert_eq!(fetch_env.data["results"][0]["blocked"], true);
+        assert_eq!(fetch_env.data["results"][0]["ok"], false);
+    }
 }
