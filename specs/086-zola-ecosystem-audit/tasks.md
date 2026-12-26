@@ -1,0 +1,92 @@
+# 任务清单：Zola 生态审计与主题/站点改进（specs/086）
+
+> 状态值：`done`／`in_progress`／`pending`／`blocked`。完成判据一律为可复算的验收（rules/08 §4）。
+> 本清单为**待排期任务书**：截至 2026-12-26 只完成 T-00（建议书＋裁定落纸），其余全部 `pending`，未动任何生产代码。
+> 任务编号 `T-nn` 与建议书 `R-nn` 一一对应；「裁定」列记录 2026-12-26 用户裁定的口径。
+
+## 0 裁定记录（2026-12-26，用户 8 项作答）
+
+| # | 决策 | 裁定 | 落点 |
+| --- | ---- | ---- | ---- |
+| 1 | R-10 配置 fail-fast | **立即 throw**（未知 `preset`／非法 `outline`／`csp_extra` 含双引号即构建失败；不设逃生阀） | T-14 |
+| 2 | R-06 原生 `hidden` | **立即双读**（`p.hidden or p.extra?.hidden`；构建器新写 `hidden = true`；`extra.hidden` 保留到 4.0） | T-10 |
+| 3 | R-09 Atom feed | **按卷＋全站限流**（卷首页 `generate_feeds = true`；目录／骨架页 `include_in_feeds = false`；全站 `atom.xml` 用 `feed_limit`） | T-13 |
+| 4 | R-22 作者页 | **立项，最小闭环**；因 SEP 上游为**单页** `authors.html`（List of Authors，按姓氏字母序、每作者下列其词条），改为**单页 `/authors/`**，不启 taxonomy、不做 per-author 页 | T-15 |
+| 5 | R-11 CSP 收紧 | **按建议分档**：提示块文案改 `:lang()` 静态 CSS 去内联 `<style>`；`math=false` 站点 `style-src` 只留 `'self'`，`math=true` 保留 `'unsafe-inline'` | T-16 |
+| 6 | R-16 Lighthouse／视觉回归 | **定时只报告**（不进 PR 门禁，不阻断） | T-18 |
+| 7 | R-23 响应式图片 | **直接全量做**（`image`／`figure` 组件上 `srcset`＋WebP，承担构建时长与磁盘） | T-22 |
+| 8 | 承接方式 | **只出任务清单**（本文件；本轮不改代码，执行另排） | 本文件 |
+
+## A 波次 W1：P0 五件（低风险、只增不改）
+
+| ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| T-01 | 壳仓启用 `error_on_missing_language`（R-01） | `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true` | 先试跑 `zola build` 统计触发项并清零；`sepctl site build` 绿；`sep check --all` 29／29 | 可能暴露既有错误语言标记，按错误清单改正 | pending |
+| T-02 | 站点图标与主题色（R-02） | `[extra.sep.site]` 新增 `favicon`／`icon_svg`／`apple_touch_icon`／`manifest`／`theme_color`（单值或 `{light,dark}`）；`partials/head-assets.html` 输出；`theme.toml` 声明新键；`docs/configuration.md` 补字段 | fixture 断言标签；linkcheck 无 404；`theme-contract` 键集闭合；缺省不输出任何标签 | 图标路径走 `get_url` 防子路径丢前缀 | pending |
+| T-03 | head 基础元数据（R-03） | `partials/head.html` 增 `meta name="generator"`（`Zola v{{ zola_version }}`）、`meta name="author"`、非 noindex 页显式 `robots index, follow` | 4 类页面（首页／词条／stub／404）head 快照断言；不加 `googlebot`／`bingbot` 专用 meta | — | pending |
+| T-04 | `rel="license"`（R-04） | `[extra.sep.site]` 新增 `license_url`；有 `license`＋`license_url` 时输出 `<link rel="license">` | fixture 断言；文档补字段；`rel="search"` 暂不输出（无独立搜索 URL） | — | pending |
+| T-05 | 代码块与官方属性对齐（R-05） | `static/js/copy-code.js` 认 `data-copy="false"` 跳过；CSS 为 `code[data-name]` 加文件名条；文档「正文约定」补 `copy`／`name`／`linenos`／`hl_lines` | fixture 三写法（默认／`copy=false`／`name=mod.rs`）＋浏览器断言按钮数与文件名 | **需实测** Zola 0.23.6 `copy` 属性取值形态 | pending |
+
+## B 波次 W2：门禁与本地开发一致性
+
+| ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| T-06 | `zola serve` 与 meta CSP（R-12） | `partials/csp.html` 在 `config.mode == "serve"` 时不输出 meta CSP；文档注明「本地 serve 不启用 CSP，浏览器测试以构建产物为准」 | 本地 `zola serve`＋`csp = true` 改文件热重载生效；构建产物 CSP 快照不变 | 不加内联脚本哈希（Zola 注入脚本随端口变化） | pending |
+| T-07 | `zola check` 进 PR 门禁（R-13） | `gates.yml` 新增 `check` 门（`zola check --skip-external-links`，构建前跑）；`--list-gates` 更新 | 门禁清单以 `--list-gates` 为唯一事实源；实测 4000+ 页耗时后再定 PR 或 nightly | 外链检查仍归 `sepctl linkcheck` | pending |
+| T-08 | 链接忽略表单一事实源（R-14） | 以 `zola.toml [link_checker]`（`skip_prefixes`／`skip_anchor_prefixes`）为准；`sepctl linkcheck` 读同一配置或生成 `tools/linkcheck-ignore.txt` 并 CI 断言一致 | 同一 fixture 在 `zola check` 与 `sepctl linkcheck` 忽略集合一致 | 精确 URL／正则类忽略项保留补充字段并文档说明 | pending |
+| T-09 | `min_version` 与安装版本断言（R-18） | `vendor-pins --check` 纳入 `theme.toml.min_version`（比对 `site-build/action.yml` 默认值、`gates.yml`、`deploy-pages.yml`、文档版本号） | 故意改一处即红；恢复即绿 | — | pending |
+
+## C 波次 W3：原生语义、内容功能、严格校验
+
+| ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| T-10 | 原生 `hidden` 双读（R-06） | `section.html` 改 `p.hidden or p.extra?.hidden`；构建器新写 `hidden = true`；`MIGRATION` 写明 `extra.hidden` 保留到 4.0 移除 | fixture 三类页（普通／`hidden`／`noindex`）在 section 列表、sitemap、search 的出现符合预期 | `stub` 页仍用 `noindex`（可访问但不索引），**不要**改 `hidden` | pending |
+| T-11 | backlinks 区块（R-07） | `[extra.sep].backlinks`（`false`／`true`／`"auto"`，默认 `false`，SEP 预设 `true`）；`page.html` 文末渲染；i18n 键 `backlinks`；上限可配（默认 50） | fixture 两页互链，A 页出现 B；a11y 无新增违例；体积预算不破 | **需实测** 页面模板期 `page.backlinks` 非空 | pending |
+| T-12 | 阅读时长（R-08） | `[extra.sep].reading_time`（默认 `false`，SEP 预设 `true`）；`presets/sep-cn/entry-meta.html` 加一项；i18n 模板串 `$NUMBER` 占位 | fixture 断言；`sepctl i18n` 通过 | 文案用「约」，不参与门禁 | pending |
+| T-13 | Atom feed 按卷＋全站限流（R-09） | 模板输出 feed `<link rel="alternate">`（`config.generate_feeds` 或 `section.generate_feeds` 时）；卷首页 `generate_feeds = true`；目录／骨架页 `include_in_feeds = false`；全站 `generate_feeds = true`＋`feed_limit`（如 50）；必要时自定义 `atom.xml`（绝对 URL） | XML 合法、条目数符合上限；`zola check` 无新错；全站 feed 体积记录 | **需实测** feed 内相对链接是否被改写 | pending |
+| T-14 | 配置 fail-fast（R-10） | `base.html` 顶层对未知 `preset`、非法 `outline`、`csp_extra` 含 `"`／换行 `throw(message=…)`；`MIGRATION`＋`CHANGELOG` 写明行为变更与版本号（建议 3.1.0） | 3 个负向 fixture 构建非零退出且错误信息含键名；既有演示站与壳仓构建仍绿 | **裁定：立即 throw，不设逃生阀** | pending |
+| T-15 | 作者单页 `/authors/`（R-22） | 构建器聚合 `authors.json`（数据源：词条 `extra.authors`＋`zh/ren-ming-biao.md` 归一）；主题 `templates/authors.html`＋内容页 `authors.md`；A–Z 字母锚点、每位作者列其词条（对齐 SEP `authors.html`）；head 导航入口可选 | `/authors/` 200 且字母锚点齐全；作者数／条目数与聚合源一致（复算脚本）；sitemap 含该页；不新增 per-author URL | **裁定：单页，不启 taxonomy，不做 per-author 页**；作者同名归并以人名表为准 | pending |
+
+## D 波次 W4：CSP 收紧、资产巡检、Lighthouse、契约机器化
+
+| ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| T-16 | CSP 分档与去内联样式（R-11） | 提示块文案改 `:lang()` 静态 CSS（`static/css/`，`lang(en)` 兜底），删 `head.html` 内联 `<style>`；`csp.html` 按 `math_on` 决定 `style-src`：无 MathJax 为 `'self'`，有 MathJax 保留 `'unsafe-inline'` | 浏览器矩阵（math 开／关 × csp 开／关）全绿；`unsafe-inline` 仅在 math 开时出现；新增语言回退英文 | **裁定：按建议分档** | pending |
+| T-17 | 第三方资产版本巡检（R-15） | 新增 `assets-pins.yml`（定时＋手动）：读 `THIRD-PARTY.lock` 的上游／当前版本，查最新 release，有新版开 issue（只通知）；`THIRD-PARTY.lock` 增「上游 URL＋检查方式」 | 手动触发输出「当前 vs 最新」表；issue 可创建；失败不影响部署 | — | pending |
+| T-18 | Lighthouse 预算＋视觉回归（R-16） | `lighthouserc.json`（3 页×3 次取中位，断言四类 ≥0.95）；3 页×2 主题截图对比；定时 workflow；结果写 `GITHUB_STEP_SUMMARY` | 工作流跑通并产出报告；失败只报告不阻断 | **裁定：定时只报告** | pending |
+| T-19 | 扩展契约机器化（R-17） | `sepctl theme-contract` 增 blocks／components 清单导出与比对；生成到 `docs/extension-contract.md`（或 `reference.md` 固定段落）；CI 断言文档与模板一致 | 报告新增两项；手改生成段落即红 | 正则限定 `{% block name %}`／`{% component name(` | pending |
+
+## E 波次 W5：中期项（均已有裁定或为可选）
+
+| ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| T-20 | 404 加搜索入口（R-20） | 404 页复用 `data-search-open` 按钮；路径走 `get_url` 绝对路径 | 本地构造不存在路径，点击可搜索 | 需实测子路径下 Pagefind 加载 | pending |
+| T-21 | 构建期数据迁 `static/`＋`ignored_static`（R-21） | 构建器把 `toc.*.json`／`sidebar*.json` 写站点 `static/`；`zola.toml` 改 `ignored_static`；`ignored_content` 留过渡条目；产物清洁断言保留 | 产物无 TOC JSON；`load_data` 命中；页面正常 | 需实测 `ignored_static` glob 语义；双写过渡 | pending |
+| T-22 | 响应式图片全量（R-23） | `image`／`figure` 组件加 `widths`（如 480／960／1440）与 `format="webp"`，输出 `srcset`／`<picture>`；`budgets.toml` 记录构建时长与磁盘预算；文档更新 | 代表性词条 `srcset` 生效；Lighthouse 图片项改善；构建时长／磁盘在预算内并记录 | **裁定：直接全量做** | pending |
+| T-23 | 版本兼容矩阵（R-24） | `COMPATIBILITY.md` 增「Zola 版本 ↔ 主题版本」表；与 `min_version`、`MIGRATION-*.md` 一致 | 表与三处一致（T-09 顺带校验） | 文档 | pending |
+| T-24 | 可复现构建声明与验证（R-25） | 文档写明可复现口径（固定 `SOURCE_DATE_EPOCH`、模板无 `now()`）；CI 可选对演示站二次构建比对 `public/` 哈希 | `grep -R "now()" templates/` 为空；文档段落 | 文档／CI | pending |
+| T-25 | sitemap 样式化（R-26） | `sitemap.xml` 加 `<?xml-stylesheet?>` 指向 `static/sitemap.xsl` | 浏览器打开 sitemap 显示表格；XML 校验通过 | 可选 | pending |
+
+## F 波次 W6：P3 工程化补充
+
+| ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| T-26 | Release notes 从 CHANGELOG 抽取（R-27） | `release.yml` 从 `CHANGELOG.md` 抽当前版本段落作 release body | Release body 与 CHANGELOG 一致 | 不引入 git-cliff | pending |
+| T-27 | 提交前检查子命令化（R-28） | 可选 `sepctl assets-sync`（静态产物与源同步检查）；不默认装 git hook | 子命令可跑；CI 可选调用 | 不绕过门禁 | pending |
+| T-28 | 每开关体积表（R-29） | 用 `site-metrics` 产出「开关 → JS/CSS 增量」表，生成进 `reference.md` | 表由工具生成，手写会红 | 文档 | pending |
+| T-29 | serve 用法文档（R-30） | `reference.md` 补 `zola serve --store-html`／`--watch` 用法 | 文档段落 | 文档 | pending |
+
+## G 已完成
+
+| ID | 任务 | 产出 | 验收 | 状态 |
+| ---- | ---- | ---- | ---- | ---- |
+| T-00 | 生态审计与建议书 | `spec.md`（§0–§9）、`tasks.md`（本文件）；8 项裁定落纸 | `sep check --all` 29／29；`sep specs index` 收录 | done（2026-12-26） |
+
+## H 已知限制与执行前必读
+
+1. **需实测清单**（执行时先验证再改模板）：T-05 `copy` 属性取值形态；T-11 页面模板期 `backlinks` 非空；T-13 feed 内相对链接与体积；T-16 MathJax 4 对 `style-src` 的最小需求；T-06 serve 热重载；T-07 `zola check` 在 4000+ 页耗时；T-21 `ignored_static` glob 语义；T-22 构建时长与磁盘。
+2. **破坏性边界**：T-14（立即 throw）与 T-10（原生 hidden）会改变现有输出／失败行为，均需 `MIGRATION`＋`CHANGELOG` 并升次版本号；其余任务为新增或内部改动。
+3. **不采清单**见 `spec.md` §7（第三方 CDN、评论系统、PWA、Nix／Node 打包、自动 OG 生成、`now()` 入产物等）；执行时不得顺手引入。
+4. **单一事实源**：每个新增主题键必须同时进 `theme.toml` 默认值、`docs/configuration.md`、`theme-contract` 三处，缺一即红。
+5. **门禁**：每个波次收工复跑主题仓 gates 与壳仓 `sep check --all`，提交即推（ADR-0059），`git log origin/main..main` 为空。
+6. **承接**：本清单不并入 073／085，避免双账；执行时按波次建任务卡或在主题仓／壳仓各自提交，回填本表状态列。

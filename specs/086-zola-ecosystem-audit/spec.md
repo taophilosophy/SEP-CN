@@ -657,17 +657,21 @@ zola-audit-20261226/
 3. duckquill 未取（xuan 为其二次开发，设计线已覆盖）。
 4. 需实测项：R-05（`copy` 属性取值形态）、R-07（模板期 `backlinks` 非空）、R-09（feed 内相对链接与体积）、R-11（MathJax 4 对 `style-src` 的最小需求）、R-12（serve 热重载）、R-13（`zola check` 在 4000+ 页的耗时）、R-21（`ignored_static` glob 语义）、R-23（构建时间与磁盘）。
 
-## 9 决策请求（待用户裁定）
+## 9 决策记录（2026-12-26 用户裁定）
 
-1. **R-10 fail-fast** 是否接受「旧站写错配置即构建失败」？接受则随 4.0 主版本；不接受则默认 `strict = false`，仅对演示站开。
-2. **R-06 原生 `hidden`** 的迁移窗口：立即双读（推荐）还是等主版本一次性切？
-3. **R-09 feed** 是否只按卷开（推荐），还是同时开全站 `feed_limit`？
-4. **R-22 作者 taxonomy** 是否立项？涉及新增 URL 与作者名归并（需内容仓人名表配合）。
-5. **R-11 CSP 收紧** 是否接受「无 MathJax 站点去掉 `unsafe-inline`」的分档策略？
-6. **R-16 Lighthouse／视觉回归** 是否纳入定时任务（不进 PR 门禁）？
-7. **R-23 响应式图片** 是否值得以构建时间换移动端流量？（建议先做 1 个代表页的实测再定）
-8. 本建议书是否升格为执行任务（新 spec 或并入 `073`／`085` 承接）？
+| # | 决策 | 裁定 | 任务 |
+| --- | ---- | ---- | ---- |
+| 1 | R-10 fail-fast | **立即 throw**（未知 `preset`／非法 `outline`／`csp_extra` 含双引号即构建失败；不设逃生阀） | T-14 |
+| 2 | R-06 原生 `hidden` | **立即双读**（模板 `p.hidden or p.extra?.hidden`；构建器新写 `hidden = true`；`extra.hidden` 保留到 4.0） | T-10 |
+| 3 | R-09 Atom feed | **按卷＋全站限流**（卷首页 `generate_feeds = true`；目录／骨架页 `include_in_feeds = false`；全站 `atom.xml` 用 `feed_limit`） | T-13 |
+| 4 | R-22 作者页 | **立项，最小闭环，单页 `/authors/`**。已核实 SEP 上游有 `https://plato.stanford.edu/authors.html`（List of Authors，557 KB，按姓氏字母 A–Z，每作者下列其词条链接，单页）；按上游对齐只做单页，**不启 taxonomy、不做 per-author 页** | T-15 |
+| 5 | R-11 CSP 收紧 | **按建议分档**：提示块文案改 `:lang()` 静态 CSS 去内联 `<style>`；`math=false` 站点 `style-src` 只留 `'self'`，`math=true` 保留 `'unsafe-inline'` | T-16 |
+| 6 | R-16 Lighthouse／视觉回归 | **定时只报告**（不进 PR 门禁、不阻断） | T-18 |
+| 7 | R-23 响应式图片 | **直接全量做**（`image`／`figure` 上 `srcset`＋WebP，承担构建时长与磁盘） | T-22 |
+| 8 | 承接方式 | **只出任务清单**（`tasks.md`；本轮不改代码，执行另排；不并入 073／085） | T-00 |
+
+> 裁定落纸于 `tasks.md` §0；任务拆分见同文件 W1–W6。
 
 ---
 
-*本建议书为只读审计结论；所有改造须经用户裁定后另立任务并按 `rules/04`／`rules/06` 留痕。*
+*本建议书为只读审计结论；任务清单见 [tasks.md](tasks.md)，执行须按 `rules/04`／`rules/06` 留痕。*
