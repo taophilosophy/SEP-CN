@@ -75,6 +75,7 @@
 
 ### Fixed
 
+- `sep check academic` 遍历排除表增 `translations`（2026-12-27）：`translations/` 迁移（ADR-0133 §2.3c）后 257 件外译本进入学术检查遍历面，`stats.nonentry` 由 0 变 257，黄金 `check_academic`／`check_academic_strict` 红、Rust 内核 CI 连红 8 个提交；补回归测试 `translations_dir_stays_outside_walk_scope`，黄金基准不重录。
 - 升级 `pin-project-lite` 0.2.18 → 0.2.19，修复 yanked 依赖导致的 CI `cargo deny` 红。
 - `specs/073-residual-consolidation/results/a-group-audit-2026-12-18.md` 复核整改：恢复 A5.1 `supplement-ledger-gap.tsv` 被 `926c2abfe` 覆写的 72／5 定性列（LF）并加测试；A5.2 重建 `catalog bundle`（`--write` 修复 3 件漂移，1,876 项与投影一致）；A1.5／A1.6 恢复被 `6c9a5153b` 覆盖的 `anchor-map.tsv`／`domain-draft.tsv`（9,168＋76＝9,244）；A2.8 口径按 ADR-0126 同步；A3.4 CI run 实测回填；A1.8 1,875 重钉注记。
 - `sep-core/src/yuanwen/inline.rs` 的 rustfmt 红项（超长行折行，无语义变化）。

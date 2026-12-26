@@ -49,7 +49,7 @@ static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}[a-z]?\b"
 static ND_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"-nd(-\d+)?$").unwrap());
 static OLD_YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"1[0-9]\d\?").unwrap());
 
-const EXCLUDE_DIRS: [&str; 19] = [
+const EXCLUDE_DIRS: [&str; 20] = [
     ".git",
     ".github",
     ".specify",
@@ -69,6 +69,8 @@ const EXCLUDE_DIRS: [&str; 19] = [
     "assets",
     "qian-yan",
     "fang-fa-lun",
+    // 外部参考译文（ADR-0133 §2.3c）：原在 `baseline/xref/texts/` 下即被排除，迁到根级后沿用。
+    "translations",
 ];
 const EXCLUDE_DIRS_EXTRA: [&str; 1] = ["guan-yu"];
 const EXCLUDE_FILES: [&str; 13] = [
@@ -1083,6 +1085,26 @@ mod tests {
         let env = run(&root, None, true);
         let hard = strings(&env, "hard").join("\n");
         assert!(hard.contains("biblio-missing"), "{hard}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn translations_dir_stays_outside_walk_scope() {
+        // 2026-12-26 `translations/` 迁移后回归：外译本原在 `baseline/xref/texts/` 下不可见，
+        // 迁到根级后被遍历，257 件计入 nonentry，黄金 check_academic 红。
+        let root = fixture("translations");
+        let docs_before = collect_docs(&root);
+        let nonentry_before = run(&root, None, false).data["stats"]["nonentry"].clone();
+        let ext = root.join("translations/pt");
+        fs::create_dir_all(&ext).unwrap();
+        fs::write(ext.join("x--1.md"), "外部参考译文\n").unwrap();
+        assert_eq!(collect_docs(&root), docs_before, "translations/ 不得进入遍历面");
+        assert_eq!(run(&root, None, false).data["stats"]["nonentry"], nonentry_before);
+        // 对照：未登记的根级目录仍被遍历，排除表不是无差别放宽。
+        let other = root.join("unregistered-dir");
+        fs::create_dir_all(&other).unwrap();
+        fs::write(other.join("y.md"), "# 标题\n\n正文\n").unwrap();
+        assert_eq!(collect_docs(&root).len(), docs_before.len() + 1);
         let _ = fs::remove_dir_all(&root);
     }
 
