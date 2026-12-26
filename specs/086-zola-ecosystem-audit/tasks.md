@@ -41,11 +41,11 @@
 
 | ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| T-10 | 原生 `hidden` 双读（R-06） | `section.html` 改 `p.hidden or p.extra?.hidden`；构建器新写 `hidden = true`；`MIGRATION` 写明 `extra.hidden` 保留到 4.0 移除 | fixture 三类页（普通／`hidden`／`noindex`）在 section 列表、sitemap、search 的出现符合预期 | `stub` 页仍用 `noindex`（可访问但不索引），**不要**改 `hidden` | pending |
-| T-11 | backlinks 区块（R-07） | `[extra.sep].backlinks`（`false`／`true`／`"auto"`，默认 `false`，SEP 预设 `true`）；`page.html` 文末渲染；i18n 键 `backlinks`；上限可配（默认 50） | fixture 两页互链，A 页出现 B；a11y 无新增违例；体积预算不破 | **需实测** 页面模板期 `page.backlinks` 非空 | pending |
-| T-12 | 阅读时长（R-08） | `[extra.sep].reading_time`（默认 `false`，SEP 预设 `true`）；`presets/sep-cn/entry-meta.html` 加一项；i18n 模板串 `$NUMBER` 占位 | fixture 断言；`sepctl i18n` 通过 | 文案用「约」，不参与门禁 | pending |
+| T-10 | 原生 `hidden` 双读（R-06） | `section.html` 改 `p.hidden or p.extra?.hidden`；构建器新写 `hidden = true`；`MIGRATION` 写明 `extra.hidden` 保留到 4.0 移除 | fixture 三类页（普通／`hidden`／`noindex`）在 section 列表、sitemap、search 的出现符合预期 | `stub` 页仍用 `noindex`（可访问但不索引），**不要**改 `hidden`；实现见主题 `bb7e93b`：`base.html` 归一 `is_hidden`、`section.html`（含子分区）与 `sidebar.html` 双读过滤、`sitemap.xml` 增排 `[extra].hidden`、隐藏与 noindex／stub 页统一 `noindex, follow` 且不送 Pagefind（无 `data-pagefind-body`，实测 Pagefind 认 noindex meta）；F21 17 断言 | done（主题 `bb7e93b`） |
+| T-11 | backlinks 区块（R-07） | `[extra.sep].backlinks`（`false`／`true`／`"auto"`，默认 `false`，SEP 预设 `true`）；`page.html` 文末渲染；i18n 键 `backlinks`；上限可配（默认 50） | fixture 两页互链，A 页出现 B；a11y 无新增违例；体积预算不破 | **已实测** 页面模板期 `page.backlinks` 非空（F20）。实现取值：`backlinks` 默认 `"auto"`＝跟随预设（`sep-cn` 开、通用站关），因 `theme.toml` 会与站点 `[extra]` 合并，无法区分「未写」与「显式 false」；上限键 `backlinks_limit`（默认 50），超出显示「其余 N 条略」（i18n `backlinks_more`）。F20 3 阶段／11 断言（auto 开、显式关、上限截断）；a11y 由 gates 浏览器矩阵覆盖（本轮未跑 browser 腿）；预算门禁绿 | done（主题 `bb7e93b`） |
+| T-12 | 阅读时长（R-08） | `[extra.sep].reading_time`（默认 `false`，SEP 预设 `true`）；`presets/sep-cn/entry-meta.html` 加一项；i18n 模板串 `$NUMBER` 占位 | fixture 断言；`sepctl i18n` 通过 | 文案用「约」，不参与门禁；实现落在 `page.html` 标题下（该选项对非 SEP 站点同样生效，`entry-meta.html` 外层只在 sep-cn 预设包含）；`reading_time` 默认 `"auto"`（跟随预设），i18n `约 $NUMBER 分钟`／`$NUMBER min read`（Tera 2 无 `as_str`，数字用 set 捕获转串）；`sepctl i18n` 通过（54 核心键＋10 预设键）；F20 断言开／关 | done（主题 `bb7e93b`） |
 | T-13 | Atom feed 按卷＋全站限流（R-09） | 模板输出 feed `<link rel="alternate">`（`config.generate_feeds` 或 `section.generate_feeds` 时）；卷首页 `generate_feeds = true`；目录／骨架页 `include_in_feeds = false`；全站 `generate_feeds = true`＋`feed_limit`（如 50）；必要时自定义 `atom.xml`（绝对 URL） | XML 合法、条目数符合上限；`zola check` 无新错；全站 feed 体积记录 | **需实测** feed 内相对链接是否被改写 | pending |
-| T-14 | 配置 fail-fast（R-10） | `base.html` 顶层对未知 `preset`、非法 `outline`、`csp_extra` 含 `"`／换行 `throw(message=…)`；`MIGRATION`＋`CHANGELOG` 写明行为变更与版本号（建议 3.1.0） | 3 个负向 fixture 构建非零退出且错误信息含键名；既有演示站与壳仓构建仍绿 | **裁定：立即 throw，不设逃生阀** | pending |
+| T-14 | 配置 fail-fast（R-10） | `base.html` 顶层对未知 `preset`、非法 `outline`、`csp_extra` 含 `"`／换行 `throw(message=…)`；`MIGRATION`＋`CHANGELOG` 写明行为变更与版本号（建议 3.1.0） | 3 个负向 fixture 构建非零退出且错误信息含键名；既有演示站与壳仓构建仍绿 | **裁定：立即 throw，不设逃生阀**；`3.1.0` 已发布，目标版本改 `3.2.0`，新增 `MIGRATION-3.2.md`＋CHANGELOG Unreleased；F19 三阶段分别断言 stderr 含 `unknown preset`／`invalid outline`／`csp_extra`（新增 `Assert::BuildFailsWith` 与构建 stderr 透传）；`outline` 在配置层无条件校验；演示站与 gates 16/16 绿 | done（主题 `bb7e93b`） |
 | T-15 | 作者单页 `/authors/`（R-22） | 构建器聚合 `authors.json`（数据源：词条 `extra.authors`＋`zh/ren-ming-biao.md` 归一）；主题 `templates/authors.html`＋内容页 `authors.md`；A–Z 字母锚点、每位作者列其词条（对齐 SEP `authors.html`）；head 导航入口可选 | `/authors/` 200 且字母锚点齐全；作者数／条目数与聚合源一致（复算脚本）；sitemap 含该页；不新增 per-author URL | **裁定：单页，不启 taxonomy，不做 per-author 页**；作者同名归并以人名表为准 | pending |
 
 ## D 波次 W4：CSP 收紧、资产巡检、Lighthouse、契约机器化
@@ -110,7 +110,7 @@
 
 ## H 已知限制与执行前必读
 
-1. **需实测清单**（执行时先验证再改模板）：T-01 已实测（§G-1，阻断）；T-05 `copy` 属性取值形态；T-11 页面模板期 `backlinks` 非空；T-13 feed 内相对链接与体积；T-16 MathJax 4 对 `style-src` 的最小需求；T-06 serve 热重载；T-07 `zola check` 在 4000+ 页耗时；T-21 `ignored_static` glob 语义；T-22 构建时长与磁盘。
+1. **需实测清单**（执行时先验证再改模板）：T-01 已实测（§G-1，阻断）；T-05 已实测（F18：`copy=false`→`data-copy="false"`、`name=mod.rs`→`data-name="mod.rs"`）；T-11 已实测（F20：模板期 `page.backlinks` 非空）；T-13 feed 内相对链接与体积；T-16 MathJax 4 对 `style-src` 的最小需求；T-06 serve 热重载；T-07 `zola check` 在 4000+ 页耗时；T-21 `ignored_static` glob 语义；T-22 构建时长与磁盘。
 2. **破坏性边界**：T-14（立即 throw）与 T-10（原生 hidden）会改变现有输出／失败行为，均需 `MIGRATION`＋`CHANGELOG` 并升次版本号；其余任务为新增或内部改动。
 3. **不采清单**见 `spec.md` §7（第三方 CDN、评论系统、PWA、Nix／Node 打包、自动 OG 生成、`now()` 入产物等）；执行时不得顺手引入。
 4. **单一事实源**：每个新增主题键必须同时进 `theme.toml` 默认值、`docs/configuration.md`、`theme-contract` 三处，缺一即红。
