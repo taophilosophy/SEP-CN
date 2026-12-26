@@ -68,12 +68,49 @@ ADR-0121 确立了“中英共用同一规则面”，但对**规则的作用范
 **准入与保真**：
 - 每条须有首行元数据头 `<!-- sep-xref: {...} -->`（沿用 ADR-0132 schema）。
 - `raw_sha256` 锁定**抓取时的原始字节**，永不改写——这是“未篡改”的铁证。
-- `norm_sha256` 改为**语义归一哈希**：先按 §2.2 合法归一（列表符统一、空行折叠、行尾空白剔除），再算 SHA-256。这样 lint 合规化不破哈希，且仍可证“文字未变”。
+- `norm_sha256` 改为**语义归一哈希**（§2.3d）：先归一格式层再 SHA-256。lint 合规化不破哈希，且仍可证“文字未变”。
 - 正文**允许**过 lint（这是本目录与 `baseline/xref/texts/` 的关键差别：后者是冻结证据，前者是可规范化语料）。
+- `<lang>` 取 ISO 639-1 短名（`zh`／`pt`／`ja`；2026-12-26 用户裁定）；`catalog.jsonl`／`sources.json` 的 `lang` 与 `archive_path` 同步改短名（`zh-Hans` → `zh`），`KNOWN_LANGS` 增 `zh`。
 
-**分语言规则面**：用 markdownlint-cli2 官方支持的**目录级嵌套配置**——每个 `translations/<lang>/` 各放 `.markdownlint-cli2.jsonc`，`combine: "replace"` 于父级之上叠加该语言专属规则（CJK 专属规则只对 zh／ja，ru／pt 关闭）。
+**分语言规则面**：用 markdownlint-cli2 官方支持的**目录级嵌套配置**——每个 `translations/<lang>/` 各放 `.markdownlint-cli2.jsonc`（当前为 `config: {}` 空覆盖＝全继承父级共同规则面，作语言差异扩展位；实测嵌套配置与父级合并）。**语言差异落在附加工具**（非 markdownlint）：`zh`／`ja` 另过 `md-padding`（CJK↔拉丁空格）＋`autocorrect`（根 `.autocorrectrc`）；`pt` 等拉丁语系不过 CJK 工具。
 
-**迁移**：`baseline/xref/texts/` 现有 257 件（ja 1／pt 221／zh-Hans 35）迁入 `translations/`；`baseline/xref/catalog.jsonl` 的 `archive_path` 同步改并重算 `norm_sha256`。迁移须一次性、可回溯，且同步改 `xref.rs` 的 `TEXT_PREFIX`。
+**迁移（2026-12-26 已执行）**：`baseline/xref/texts/` 257 件（ja 1／pt 221／zh-Hans 35）→ `translations/{ja,pt,zh}/`（`git mv` 保留历史）；`baseline/xref/catalog.jsonl` 257 条 `archive_path` 同步改；全 `baseline/xref` 数据 `zh-Hans`→`zh`（27,210 处＋35 份正文头）；`xref.rs` 的 `TEXT_PREFIX` → `"translations/"`、`walk_files` 同改、`KNOWN_LANGS` 增 `zh`；`quotes.rs` 的 `EXCLUDE_PREFIX` 增 `translations/`（原 `baseline/xref/` 保留给证据目录）；`rules/layout.json` 登记 `translations`（index `translations/README.md`）、`rules/01` 表同步行。**本 ADR 取代 ADR-0132 第 1 条与第 5 条中关于 `texts/` 路径表述**（归档位置改 `translations/<lang>/`，其余不变）。
+
+### 2.3d `norm_sha256` 语义归一链（宽组，2026-12-25 用户裁定）
+
+`sep-core` 的 `norm_text`（`xref.rs`）把格式层差异归到规范形，顺序固定、幂等：
+
+1. 换行 CRLF／CR → LF，Unicode NFC；
+2. 每行去行尾空白（MD009）；
+3. 围栏代码块（` ``` `／`~~~`）内只做第 2 步，其余规则不动；
+4. 无序列表符 `- `／`+ ` → `* `（MD004）；
+5. 强调／加粗的 `_` 定界 → `*`（MD049／MD050；词内下划线不动、成对才换、行内代码与 `$…$` 内不动）；
+6. 自动链接去角括号（MD034 的归一方向）：`<https://…>`／`<www.…>`／`<a@b.c>` → 内文（与 MD034 的裸 URL／email 识别对齐；其余 `<…>` 不动）；
+7. 表格行管道空白与分隔行归一（MD060）：`| a | b |`→`|a|b|`，分隔行→`:-`／`-:`／`:-:`／`-`；
+8. ATX 标题去闭尾 `#`（MD003 atx）并前后补空行（MD022）；
+9. 连续空行折一（MD012）；文末恰一个换行（MD047）。
+
+`sep check xref` 的校验由“文件字节 SHA == `norm_sha256`”改为“`norm_hash(file)` == `norm_sha256`”，257 条重算（2026-12-26）。
+
+### 2.3e 参考译文 lint 归零与规则豁免（2026-12-26 用户裁定）
+
+迁移后实测 translations/ 有 **2,909 个 markdownlint issue（254/257 文件）**——此前“0 issue”的测查是假结论（temp 目录＋绝对路径 `--no-globs` 未匹配）。用户裁定：**全部修译文内容去合规则**，并关闭三条与源文记号冲突的规则。
+
+**关闭（各 `translations/<lang>/.markdownlint-cli2.jsonc` 的 `config` 覆写；继承根共同规则面）**：
+
+| 规则 | 为什么关 |
+| ---- | ---- |
+| MD029 | 源文用“2. Explicando a abdução”“3. 逻辑学”作**节编号**，被当有序列表；fix 会把节号改回 1. 改坏内容 |
+| MD037 | 数学式乘号 `5 * Prob(...) + 20 * Prob(...)` 被当强调 |
+| MD011 | 数学括号记号 `(H)[PR(E, H) −1]` 被当反向链接 |
+| MD049 | 图灵机带记号 `_D_A_D_D_R_…`（`_` 表未标记方格） |
+| MD018 | 数学式起首 `#(‘0’) = #(‘=’)` 被当 ATX 标题 |
+| MD028 | 引块内空行（来源页转贴的自然分段） |
+| MD035 | 水平线 `***`（源文原样） |
+
+**修（`--fix` 一次，240 文件 1,153 处，均属 §2.3d 归一链覆盖的格式层）**：MD034 裸 URL→`<…>`（1,124）、MD004 列表符 `-`→`*`（31）、MD009 行尾空白（4）、MD012 空行折叠（1）。修后 translations/ **0 issue**；`sep check xref` 仍 0 违规（norm 不变）。`translations/README.md` 手修 MD040／MD060。
+
+**对 §2.2“禁止批量 --fix”的限定例外**：本次 `translations/**` 整目录 `--fix` 是用户 2026-12-26 裁定授权的**一次性迁移归一**（范围封闭、规则面已定、修后逐 hunk 复核＋门禁复跑）。此后对 translations/ 的日常改动仍按 §2.2 单文件纪律。
 
 ### 2.4 违规即红的判据落点
 

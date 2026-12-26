@@ -87,7 +87,8 @@
     // ADR-0133（2026-12-25）冻结面：内容本身即被校验的数据／故意写坏的测试夹具，
     // 一律不入 lint 作用面。2026-12-25 事故：全仓归一改写 baseline/xref/texts 253 件
     // 致 sep check xref 602 违规，并改写 tools/golden/fixtures 4 件致 4 例 golden 红。
-    "!baseline/xref/texts/**",
+    // 2026-12-26：外译本正文迁至 translations/<lang>/（ADR-0133 §2.3c），该目录**入** lint 面
+    // （每语言目录一份 .markdownlint-cli2.jsonc 作差异扩展位，共同规则面继承本文件）。
     "!baseline/en-patches/**",
     "!baseline/en-errata/**",
     "!tools/golden/fixtures/**",
@@ -105,7 +106,6 @@
     "en/SUMMARY.md",
     "en/SUMMARY-en.md",
     "tools/tests/fixtures/**",
-    "baseline/xref/texts/**",
     "baseline/en-patches/**",
     "baseline/en-errata/**",
     "tools/golden/fixtures/**",

@@ -6,8 +6,17 @@ use std::fs;
 use std::path::Path;
 use std::process::Command;
 
-// 083 Q4：baseline/xref/ 为外译本与证据归档，须保留原语种用字（含日文「」），不改写，故豁免本门禁。
-const EXCLUDE_PREFIX: [&str; 6] = ["en/", "html/", "specs/", ".zcode/", "node_modules/", "baseline/xref/"];
+// 083 Q4：外译本正文（`translations/`，2026-12-26 由 `baseline/xref/texts/` 迁入）与
+// `baseline/xref/` 证据归档须保留原语种用字（含日文「」），不改写，故豁免本门禁。
+const EXCLUDE_PREFIX: [&str; 7] = [
+    "en/",
+    "html/",
+    "specs/",
+    ".zcode/",
+    "node_modules/",
+    "baseline/xref/",
+    "translations/",
+];
 const ALLOW_FILES: [&str; 2] = ["j/japanese-aesthetics.md", "zh/j/japanese-aesthetics.md"];
 const MARKERS: [&str; 3] = ["<<<<<<< ", ">>>>>>> ", "||||||| "];
 
@@ -233,7 +242,7 @@ mod tests {
             "specs/s/exec.md",
             "en/a/page.md",
             "html/a/page.md",
-            "baseline/xref/texts/ja/x.md",
+            "translations/ja/x.md",
             "baseline/xref/evidence/x.md",
             "a/real.md",
         ];

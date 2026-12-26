@@ -21,6 +21,7 @@
 | `tasks/` | 文档任务状态记录（JSON，按 SEP slug 组织） | 是 |
 | `journal/` | 条目事件日志（NDJSON，按 `journal/<letter>/<slug>.ndjson` 组织；三存储之一的事实源，`state` 为其派生视图，ADR-0068） | 是 |
 | `baseline/` | 词条版本元数据清单（slug、版本日期、存档版名、SHA-256、抓取时间） | 是 |
+| `translations/` | 多语种**外部参考译文**正文：`translations/<lang>/<slug>--<source_id>.md`（`<lang>` 取语言短名：`zh`／`pt`／`ja`…；2026-12-26 由 `baseline/xref/texts/` 迁入，ADR-0133 §2.3c；保真由 `norm_sha256` 语义归一哈希钉住） | 是 |
 | `specs/`、`.specify/` | 工程规格与项目宪法（spec-kit 体系） | 是 |
 | `tools/` | 管线与治理脚本（Python，仅标准库） | 是 |
 | `.github/` | CI 工作流与 lint 配置 | 是 |
