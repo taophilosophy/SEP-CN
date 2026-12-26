@@ -112,9 +112,14 @@
 
 本轮不引入新第三方 Rust 依赖（不改 `Cargo.lock`）、不引入新 CI 白名单工具、不写 Python 脚本；测试与沙箱化复用现有 `std::fs` 临时目录（pid＋原子序号＋纳秒）、`serde_json` 与仓库既有 fixture 机制。若对 `golden` 回放机制做沙箱化改造（改变写盘隔离或基线读取方式），按 R10.2／rules/08 §10 先取 **≥3 个代表性案例**（含 1 个当前失败例如 `check_terms`、1 个含动态字段例、1 个无文件依赖纯函数例）做试金石验证，论证“为何此手段、替代方案（只删测试／只录新期望／沙箱重放）、替换条件”并写入 `results/touchstone-golden.md`。
 
-## 待裁项（2026-12-25，073 会话经用户转达登记；083 代记）
+## 待裁项（2026-12-25，073 会话经用户转达登记；083 代记）——**2026-12-26 全部已结，无遗留**
 
-1. **`check_term_pool` golden 退役路线与用户裁定冲突**：073 侧已从远端取回 `prescreen-2026-11-18.json`、`term-pair-index.json.gz`、`std-pair-index.json.gz`（hash 与远端 blob 逐字节一致），`check_term_pool` golden 恢复真绿。**用户 2026-12-25 裁定「坚持取回，请 085 改路线」**——不得直接提交四例 `retired: true` 的退役方案；工作树当前 `tools/golden/cases/{check_term_pool,check_terms,mech_audit,term_audit}/meta.json` 的未提交 `retired` 改动（16:16）须按新路线重审。
-2. **全局 Markdown 重排的归属与影响**：工作树 1,285 个 `.md`（mtime 13:14，`-`→`*`／删多余空行／裸 URL 包 `<>`）＋ 16:16–16:39 的 `sep-core/src/golden.rs`、`sep-core/src/progress.rs`、`tools/golden/cases/*/meta.json`、`.github/workflows/rust.yml` 未提交改动，083 会话确认**非其所为**（083 最后提交 `e4ceb512` 12:45，此后仅子代理写 4 个 issues TSV＋state JSON）。073 来函疑为 085 会话未提交遗留，**待 085 会话确认**；该脏态已致 `sep check --all` 24/29、golden 8 红，须由所属会话尽快收敛（提交或还原）。
-3. **重排波及 `baseline/xref/texts/` 253 件**：致 `sep check xref` 报 602 违规（`norm_sha256` 不符）。按 Q16「归档文本保持原样不改」（ADR-0132），重排必须排除 `baseline/xref/texts/` 或将其还原。
+> 本节三条原为 085 的待裁项，现均已落定，**保留原文备查、不再构成待裁**：
+>
+> - **原第 1 条（golden 退役 vs 取回）**：用户 2026-12-25 **改裁为“接受退役，撤回取回”**；四例 `retired: true` 连同 CI 改造已提交 `10d36e4f`，073 侧取回的三个输入文件已撤除。原条目按用户 2026-12-26 指令删除（避免与改裁并存误导）。
+> - **原第 2 条（全局重排归属）**：1,030 件 `.md` 重排已**全数 `git checkout` 还原**，冻结面 257 件与 3 个命令副作用文件一并还原（`10d36e4f`）；根因与防复发死规定见 `rules/adr/0133-markdownlint冻结面与fix适用范围死规定.md`。
+> - **原第 3 条（`baseline/xref/texts/` 253 件被改）**：已还原，`sep check xref` 由 602 违规→**0**（`d8bf0db1` 台账合并后实测）；ADR-0133 §2.1 已把该目录列入冻结面（globs＋ignores 双排除）。
+
+1. **全局 Markdown 重排的归属与影响**（已结，见上）：工作树 1,285 个 `.md`（mtime 13:14，`-`→`*`／删多余空行／裸 URL 包 `<>`）＋ 16:16–16:39 的 `sep-core/src/golden.rs`、`sep-core/src/progress.rs`、`tools/golden/cases/*/meta.json`、`.github/workflows/rust.yml` 未提交改动，083 会话确认**非其所为**（083 最后提交 `e4ceb512` 12:45，此后仅子代理写 4 个 issues TSV＋state JSON）。073 来函疑为 085 会话未提交遗留，**待 085 会话确认**；该脏态已致 `sep check --all` 24/29、golden 8 红，须由所属会话尽快收敛（提交或还原）。
+2. **重排波及 `baseline/xref/texts/` 253 件**（已结，见上）：致 `sep check xref` 报 602 违规（`norm_sha256` 不符）。按 Q16“归档文本保持原样不改”（ADR-0132），重排必须排除 `baseline/xref/texts/` 或将其还原。
 
