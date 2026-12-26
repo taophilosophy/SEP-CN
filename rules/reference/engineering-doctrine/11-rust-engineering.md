@@ -12,7 +12,8 @@
 ## 2 工具链与可复现
 
 - **滚动 stable** 把“追赶编译器”变成常态，降低长期钉版腐化；代价是跨版本不承诺字节一致。
-- 可复现构建的三要素：固定输入（锁文件、工具链、target triple）、固定路径（`--remap-path-prefix`）、固定时间（`SOURCE_DATE_EPOCH`）；Windows MSVC 另需 `/Brepro` 去掉 PE 时间戳。
+- **LLVM 原生**：Windows 用 `x86_64-pc-windows-gnullvm` + llvm-mingw（clang 驱动 + lld），淘汰 MSVC 工具链、不引入 GNU 工具；工具链收敛到 LLVM，减少一层 CRT／SDK 耦合（ADR-0134）。
+- 可复现构建的三要素：固定输入（锁文件、工具链、target triple）、固定路径（`--remap-path-prefix`）、固定时间（`SOURCE_DATE_EPOCH`）；Windows LLVM 原生（gnullvm）另需 `-Wl,/Brepro` 去掉 PE 时间戳。
 - 可复现不是“每次构建都一样”，而是“同一输入在同一工具链下可复算”；跨版本差异应登记，不应静默。
 
 ## 3 依赖与供应链

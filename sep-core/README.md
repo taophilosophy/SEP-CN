@@ -12,6 +12,8 @@ cargo deny check
 
 工具链由根 `rust-toolchain.toml` 声明为滚动 stable（Q5 裁 C；不承诺 MSRV，release 记录 `rustc -V`）；锁文件在根 `Cargo.lock`；**禁止 unsafe**：crate 级 `#![forbid(unsafe_code)]`＋根 `Cargo.toml [workspace.lints.rust] unsafe_code = "forbid"`＋CI `cargo clippy -- -D warnings -D unsafe_code`，任何 unsafe 即编译／CI 失败。
 
+**Windows 工具链（ADR-0134，2026-12-26）**：一律 **LLVM 原生**——目标 `x86_64-pc-windows-gnullvm`，rustup 默认 host `x86_64-pc-windows-gnullvm`（`rustup set default-host x86_64-pc-windows-gnullvm`），链接器与 C／C++ 编译用 [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) 的 `x86_64-w64-mingw32-clang`（clang 驱动 + lld），其 `bin` 需在 `PATH` 中。**不使用 MSVC 工具链，不引入 GNU 工具**（不装 gcc／binutils／MSYS2；llvm-mingw 的 gcc／ar 等名字均为 LLVM 工具别名）。`.cargo/config.toml` 已固定 linker、`-Wl,/Brepro` 与 `CC/CXX/AR_x86_64_pc_windows_gnullvm`；`deny.toml` targets 为 gnullvm。
+
 **并发默认（用户 2026-11-30 全局要求）**：能并发的并发、能多线程的多线程。独立工作单元（文件、词条、闸门、检查轴）用 rayon 索引并行并保持原序；网络 I/O 用 tokio multi-thread；固定正则与只读登记表用 `LazyLock` 预编译／预加载，热循环禁止 `Regex::new`。并行化不得改变输出集合与顺序（Python parity 为准）。性能数字见 `specs/064-flow-spec-audit/results/t065-bench.json`。
 
 ## 输出契约（T041）

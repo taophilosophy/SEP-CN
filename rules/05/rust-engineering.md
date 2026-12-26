@@ -18,9 +18,11 @@
 
 **R2.1** 工具链应滚动 latest stable；不应钉具体版本，不应承诺 MSRV。`rust-version` 不应作为兼容承诺。
 **R2.2** release note、SBOM 与 provenance 应记录 `rustc -V`、`cargo -V`、host triple。
-**R2.3** 可复现口径应限定为同一 `rustc` 版本内两次净构字节一致；跨版本不承诺。Windows MSVC 应使用 `/Brepro`；构建宜使用 `--remap-path-prefix` 与 `SOURCE_DATE_EPOCH`。
+**R2.3** 可复现口径应限定为同一 `rustc` 版本内两次净构字节一致；跨版本不承诺。Windows LLVM 原生（gnullvm）应使用 `-Wl,/Brepro` 去掉 PE 头时间戳；构建宜使用 `--remap-path-prefix` 与 `SOURCE_DATE_EPOCH`。
 **R2.4** stable 升级导致构建失败时，应按“工具链漂移”事件登记：升级前后 `rustc -V`、失败命令、最小复现、处置；不应静默回退。
-- owner：§2；判定器：`rustc -V`、两次净构 SHA-256、`results/t065-reproducibility.md`；偏离出口：漂移事件记录。
+**R2.5** Windows 构建一律使用 **LLVM 原生工具链**：目标 `x86_64-pc-windows-gnullvm`，rustup host `stable-x86_64-pc-windows-gnullvm`，链接器与 C／C++ 编译器用 llvm-mingw 的 `x86_64-w64-mingw32-clang`（clang 驱动 + lld）。**不应使用 MSVC 工具链**（不装／不依赖 MSVC BuildTools，不用 `x86_64-pc-windows-msvc` 目标）；**不应引入 GNU 工具**（不装 gcc／binutils／MSYS2；llvm-mingw 的 gcc／ar 等名字是 LLVM 工具别名）。本机 rustup 默认 host 应为 `x86_64-pc-windows-gnullvm`，仅保留滚动 `stable` 工具链（旧版与 msvc 工具链应卸载）；`llvm-mingw\bin` 应在 PATH 中。
+**R2.6** `.cargo/config.toml` 应固定 `[target.x86_64-pc-windows-gnullvm]` 的 `linker = "x86_64-w64-mingw32-clang"` 与 `-C link-arg=-Wl,/Brepro`，并在 `[env]` 固定 `CC_x86_64_pc_windows_gnullvm`／`CXX_...`／`AR_...`；`deny.toml` 的 targets 应列 `x86_64-pc-windows-gnullvm` 而非 msvc；CI 的 Windows 腿应先 `rustup set default-host x86_64-pc-windows-gnullvm` 再安装 stable，并安装钉版（含 SHA-256）的 llvm-mingw。本铁律经 ADR-0134 立，违反即红。
+- owner：§2；判定器：`rustc -V`、两次净构 SHA-256、`results/t065-reproducibility.md`、`rustup show`、`where cl`／`where link` 为空、`.cargo/config.toml` 与 `deny.toml` 的 gnullvm 配置；偏离出口：漂移事件记录或 ADR。
 
 ## 3 依赖与供应链
 

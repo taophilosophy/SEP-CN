@@ -166,3 +166,4 @@
 | [0131](0131-主题开箱即用与构建器下沉主题.md) | 主题开箱即用与构建器下沉主题（082：sepctl site build/init、GitBook 通用暂存、构建器下沉主题、配置统一到 zola.toml [extra.sep.site]、复合 action 与精简工作流、README 精简＋docs） | accepted |
 
 | [0132](0132-多语种译本对照归档与公开仓全文.md) | 多语种 SEP 译本对照归档（`baseline/xref/`；译者／编者实名＋单位准入，排除本项目／机翻／无单位；Q4 全文公开；`sep xref` CLI＋`sep check xref` 门禁） | accepted |
+| [0134](0134-LLVM原生工具链与MSVC淘汰.md) | LLVM 原生工具链与 MSVC 淘汰（Windows 目标 `x86_64-pc-windows-gnullvm`＋llvm-mingw clang／lld；禁 MSVC、禁 GNU 工具；铁律入 `rules/05/rust-engineering.md` R2.5／R2.6） | accepted |

@@ -1,6 +1,8 @@
 name: Rust 内核（sep-core）
 
 # 064 R2 T042：两平台构建与测试；ubuntu 另跑 cargo-deny。迁移未完成前不接主门禁矩阵。
+# 2026-12-26（ADR-0134）：Windows 腿改用 LLVM 原生 x86_64-pc-windows-gnullvm +
+# llvm-mingw（clang 驱动 + lld），淘汰 MSVC 工具链，不引入 GNU 工具。
 permissions:
   contents: read
 
@@ -32,13 +34,33 @@ jobs:
             exit 1
           fi
 
+      # LLVM 原生 Windows 工具链（ADR-0134）：x86_64-pc-windows-gnullvm +
+      # llvm-mingw（clang 驱动 + lld）。不使用 MSVC，也不引入 GNU 工具。
+      - name: 切换默认 host（Windows → gnullvm）
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: rustup set default-host x86_64-pc-windows-gnullvm
+
       - name: 安装 Rust stable
-        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy
+        run: rustup toolchain install stable --profile minimal --component rustfmt,clippy,llvm-tools,rust-src
+
+      - name: 安装 llvm-mingw（LLVM 原生）
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ver = '20261104'
+          $url = "https://github.com/mstorsjo/llvm-mingw/releases/download/$ver/llvm-mingw-$ver-ucrt-x86_64.zip"
+          $zip = Join-Path $env:RUNNER_TEMP 'llvm-mingw.zip'
+          curl.exe -fsSL --retry 3 -o $zip $url
+          $sha = (Get-FileHash -Algorithm SHA256 -LiteralPath $zip).Hash.ToLower()
+          if ($sha -ne '552191b5754c49a5a20723276a6fc56541ea1922c4c50b7b669022333fc1b40f') { throw "llvm-mingw SHA256 不符：$sha" }
+          Expand-Archive -LiteralPath $zip -DestinationPath $env:RUNNER_TEMP -Force
+          Add-Content -Path $env:GITHUB_PATH -Value (Join-Path $env:RUNNER_TEMP "llvm-mingw-$ver-ucrt-x86_64\bin")
 
       - name: 读取 Rust 版本
         id: rustver
         shell: bash
-        run: echo "version=$(rustc -V | cut -d' ' -f2)" >> "$GITHUB_OUTPUT"
+        run: echo "version=$(rustc -V | cut -d' ' -f2)-$(rustc -vV | sed -n 's/^host: //p')" >> "$GITHUB_OUTPUT"
 
       # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
       # T066：键含 OS＋rustc 版本＋Cargo.lock＋profile（release）。

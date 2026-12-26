@@ -1,7 +1,16 @@
 [build]
 target-dir = "sep-core/target"
 
-[target.x86_64-pc-windows-msvc]
-# MSVC 链接器 /Brepro：去掉 PE 头时间戳，配合 --remap-path-prefix 与
-# SOURCE_DATE_EPOCH 实现同一 rustc 版本内两次净构字节一致（T065）。
-rustflags = ["-C", "link-arg=/Brepro"]
+# LLVM 原生 Windows 工具链（ADR-0134）：x86_64-pc-windows-gnullvm +
+# llvm-mingw（clang 驱动 + lld）。不使用 MSVC 工具链，也不引入 GNU 工具
+# （gcc/binutils/MSYS2）；llvm-mingw 的 gcc/ar 等名字均为 LLVM 工具的别名。
+[target.x86_64-pc-windows-gnullvm]
+linker = "x86_64-w64-mingw32-clang"
+# /Brepro：去掉 PE 头时间戳，配合 --remap-path-prefix 与 SOURCE_DATE_EPOCH
+# 实现同一 rustc 版本内两次净构字节一致（T065）。
+rustflags = ["-C", "link-arg=-Wl,/Brepro"]
+
+[env]
+CC_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-clang"
+CXX_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-clang++"
+AR_x86_64_pc_windows_gnullvm = "x86_64-w64-mingw32-ar"
