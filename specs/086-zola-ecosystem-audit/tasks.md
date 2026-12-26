@@ -22,7 +22,7 @@
 
 | ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| T-01 | 壳仓启用 `error_on_missing_language`（R-01） | `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true` | 先试跑 `zola build` 统计触发项并清零；`sepctl site build` 绿；`sep check --all` 29／29 | **试跑已阻断（见 §G）**：启用后 `zola build` 在 `content/d/digital-art.md` 报 `grammar 'plaintext' not found`；前置：把 `zh/d/digital-art.md:19` 的 ```` ```plaintext ```` 改为 `text`（与 `en/d/digital-art.md:21` 的 ```` ```text ```` 对齐，且 giallo 支持），或加 `extra_grammars`；改后重跑全站构建确认无其它未知语言。改内容仓属另批 | blocked |
+| T-01 | 壳仓启用 `error_on_missing_language`（R-01） | `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true` | 先试跑 `zola build` 统计触发项并清零；`sepctl site build` 绿；`sep check --all` 29／29 | **2026-12-26 已解锁（见 §G-1 解锁行）**：`zh/d/digital-art.md:19` 的 ```` ```plaintext ```` 已改 `text`（与 en 对齐）；壳仓临时开 flag 试跑 `zola build` 通过（4864 页／110.6 s，无其它未知语言）；壳仓 `zola.toml` 启用本身待执行 | pending |
 | T-02 | 站点图标与主题色（R-02） | `[extra.sep.site]` 新增 `favicon`／`icon_svg`／`apple_touch_icon`／`manifest`／`theme_color`（单值或 `{light,dark}`）；`partials/head-assets.html` 输出；`theme.toml` 声明新键；`docs/configuration.md` 补字段 | fixture 断言标签；linkcheck 无 404；`theme-contract` 键集闭合；缺省不输出任何标签 | 图标路径走 `get_url` 防子路径丢前缀 | pending |
 | T-03 | head 基础元数据（R-03） | `partials/head.html` 增 `meta name="generator"`（`Zola v{{ zola_version }}`）、`meta name="author"`、非 noindex 页显式 `robots index, follow` | 4 类页面（首页／词条／stub／404）head 快照断言；不加 `googlebot`／`bingbot` 专用 meta | — | pending |
 | T-04 | `rel="license"`（R-04） | `[extra.sep.site]` 新增 `license_url`；有 `license`＋`license_url` 时输出 `<link rel="license">` | fixture 断言；文档补字段；`rel="search"` 暂不输出（无独立搜索 URL） | — | pending |
@@ -92,6 +92,7 @@
 | 定位 | 壳仓 `content/d/digital-art.md:38` 的代码围栏来自 `zh/d/digital-art.md:19` 的 ```` ```plaintext ````（ASCII 艺术示例）；`en/d/digital-art.md:21` 同一块用的是 ```` ```text ````；giallo 无 `plaintext` 语法 |
 | 处置 | 壳仓 `zola.toml` 已 `git checkout` 回滚（工作树干净，未提交）；本轮不实施 |
 | 结论 | T-01 置 `blocked`，前置＝把 `zh/d/digital-art.md:19` 的 `plaintext` 改为 `text`（与 en 对齐）或加 `extra_grammars`；属内容仓另批改动，改后重跑全站构建看是否还有其它未知语言 |
+| 解锁（2026-12-26，用户指令） | `zh/d/digital-art.md:19` ```` ```plaintext ```` → ```` ```text ````（仅此 1 行；与 `en/d/digital-art.md:21` 对齐）；`sep check --all` 29／29。复测：壳仓 `content/d/digital-art.md` 同步该行并临时开 `error_on_missing_language = true`，`zola build` 通过（4864 页／58 分区／110.6 s，无其它未知语言）；测试后壳仓 `zola.toml` 已回滚（工作树干净）。T-01 由 `blocked` 置回 `pending`，待执行「壳仓启用」本身 |
 
 ## G-2 第二轮完整审计与画廊合规（2026-12-26）
 
