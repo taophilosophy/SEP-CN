@@ -371,21 +371,6 @@
    "desc": "版本钉、分歧账、补丁池与目录快照"
   },
   {
-   "path": "translations",
-   "domain": "evidence",
-   "role": "record",
-   "naming": "fixed",
-   "lifecycle": "permanent",
-   "retention": "外部参考译文；文字保真由 `norm_sha256` 语义归一哈希钉住（ADR-0133 §2.3c）；lint 只动格式层",
-   "writer": "抓取会话／`sep xref`（归档）；格式化只经 lint 合法化",
-   "gate": [
-    "xref"
-   ],
-   "index": "translations/README.md",
-   "tracked": true,
-   "desc": "多语种外部参考译文正文：`translations/<lang>/<slug>--<source_id>.md`（2026-12-26 由 `baseline/xref/texts/` 迁入，ADR-0133 §2.3c）；`<lang>` 为 ISO 639-1 短名（zh／pt／ja…）"
-  },
-  {
    "path": "en",
    "domain": "evidence",
    "role": "derived",

@@ -14,12 +14,12 @@ use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLA
 
 const SOURCES_REL: &str = "baseline/xref/sources.json";
 const CATALOG_REL: &str = "baseline/xref/catalog.jsonl";
-const TEXT_PREFIX: &str = "translations/";
+const TEXT_PREFIX: &str = "baseline/xref/texts/";
 const SOURCE_SCHEMA: &str = "sep-cn-xref-sources/1";
 const ITEM_SCHEMA: &str = "sep-cn-xref-item/1";
 const TEXT_SCHEMA: &str = "sep-cn-xref-text/1";
 const KNOWN_LANGS: &[&str] = &[
-    "ru", "pt", "ja", "fa", "tr", "zh", "zh-Hans", "zh-Hant", "fr", "it", "es", "de", "ko", "ar", "pl",
+    "ru", "pt", "ja", "fa", "tr", "zh-Hans", "zh-Hant", "fr", "it", "es", "de", "ko", "ar", "pl",
 ];
 const REASONS: &[&str] = &[
     "self_project",
@@ -163,362 +163,9 @@ fn text_of<'a>(v: &'a Value, key: &str) -> &'a str {
     v.get(key).and_then(Value::as_str).unwrap_or("")
 }
 
-/// 语义归一（ADR-0133 §2.3c 宽组）：把译文正文的**格式层**差异归到规范形，
-/// 使 markdownlint 合法化（MD003／MD004／MD009／MD012／MD022／MD034／MD047／MD049／MD050／MD060）
-/// 不改变 `norm_sha256`；文字层面的改动仍会改变哈希。
-///
-/// 归一链（顺序固定，反复调用结果不变）：
-/// 1. 换行 CRLF／CR → LF，Unicode NFC；
-/// 2. 每行去行尾空白（MD009）；
-/// 3. 围栏代码块（``` ／ ~~~）内只做第 2 步，其余规则不动；
-/// 4. 无序列表符 `- `／`+ ` → `* `（MD004）；
-/// 5. 强调／加粗的 `_` 定界 → `*`（MD049／MD050；词内下划线不动，求成对）；
-/// 6. 自动链接 `<https://…>` → `https://…`（MD034 的归一方向）；
-/// 7. 表格行管道空白与分隔行归一（MD060）；
-/// 8. ATX 标题去闭尾 `#`（MD003 atx）并在前后补空行（MD022）；
-/// 9. 连续空行折为 1（MD012）；文末恰一个换行（MD047）。
-fn norm_text(text: &str) -> String {
-    use unicode_normalization::UnicodeNormalization;
-
-    let lf = text.replace("\r\n", "\n").replace('\r', "\n");
-    let nfc: String = lf.nfc().collect();
-
-    // (行文本, 是否围栏内, 是否标题)
-    let mut lines: Vec<(String, bool, bool)> = Vec::new();
-    let mut in_fence = false;
-    for raw in nfc.split('\n') {
-        let tr = raw.trim_end();
-        let t = tr.trim_start();
-        if t.starts_with("```") || t.starts_with("~~~") {
-            in_fence = !in_fence;
-            lines.push((tr.to_string(), true, false));
-            continue;
-        }
-        if in_fence {
-            lines.push((tr.to_string(), true, false));
-            continue;
-        }
-        let mut s = norm_list_marker(tr);
-        let mut heading = false;
-        if let Some(lvl) = heading_level(&s) {
-            s = norm_heading_line(&s, lvl);
-            heading = true;
-        }
-        s = norm_emphasis(&s);
-        s = norm_autolinks(&s);
-        if let Some(tbl) = norm_table_row(&s) {
-            s = tbl;
-        }
-        lines.push((s, false, heading));
-    }
-
-    // 标题前后补空行（MD022）、连续空行折一（MD012）。
-    let mut out: Vec<String> = Vec::new();
-    for i in 0..lines.len() {
-        let (s, _fence, heading) = &lines[i];
-        if s.is_empty() {
-            if out.is_empty() || out.last().map(|x| x.is_empty()).unwrap_or(false) {
-                continue;
-            }
-            out.push(String::new());
-            continue;
-        }
-        if *heading {
-            if !out.is_empty() && !out.last().unwrap().is_empty() {
-                out.push(String::new());
-            }
-            out.push(s.clone());
-            if i + 1 < lines.len() && !lines[i + 1].0.is_empty() {
-                out.push(String::new());
-            }
-            continue;
-        }
-        out.push(s.clone());
-    }
-    while out.last().map(|x| x.is_empty()).unwrap_or(false) {
-        out.pop();
-    }
-    let mut res = out.join("\n");
-    res.push('\n');
-    res
-}
-
-/// 归一文本的 SHA-256，写 `catalog.jsonl` 的 `norm_sha256`。
-fn norm_hash(text: &str) -> String {
-    crate::hex_lower(Sha256::digest(norm_text(text).as_bytes()))
-}
-
-/// 无序列表符 `- `／`+ ` → `* `（保留前导缩进；`---` 等非列表行不动）。
-/// 同行嵌套的列表符序列逐层处理（如 `- - -, 2007` → `* * -, 2007`），保证幂等。
-fn norm_list_marker(line: &str) -> String {
-    let mut out = String::new();
-    let mut rest = line;
-    loop {
-        let indent_len = rest.len() - rest.trim_start().len();
-        let body = &rest[indent_len..];
-        let mut chars = body.chars();
-        let Some(c) = chars.next() else { break };
-        if c != '-' && c != '+' {
-            break;
-        }
-        let after = chars.as_str();
-        if !(after.starts_with(' ') || after.starts_with('\t')) {
-            break;
-        }
-        out.push_str(&rest[..indent_len]);
-        out.push_str("* ");
-        rest = after.trim_start();
-    }
-    out.push_str(rest);
-    out
-}
-
-/// ATX 标题级别（1–6）；允许 ≤3 空格前导（CommonMark）。
-fn heading_level(line: &str) -> Option<usize> {
-    let t = line.trim_start();
-    let n = t.chars().take_while(|c| *c == '#').count();
-    if (1..=6).contains(&n) {
-        let rest = &t[n..];
-        if rest.starts_with(' ') || rest.starts_with('\t') {
-            return Some(n);
-        }
-    }
-    None
-}
-
-/// 标题行规范化：`#  标题 ##` → `# 标题`（去闭尾 `#`、折叠标记后空白）。
-fn norm_heading_line(line: &str, lvl: usize) -> String {
-    let t = line.trim_start();
-    let content = t[lvl..].trim();
-    let mut c = content.trim_end_matches('#').trim_end();
-    if c.is_empty() {
-        c = "";
-    }
-    format!("{} {}", "#".repeat(lvl), c)
-}
-
-/// 强调／加粗 `_` 定界符 → `*`；词内下划线不动（行内代码与 `$…$` 数学跨度内不动）。
-fn norm_emphasis(line: &str) -> String {
-    let cs: Vec<char> = line.chars().collect();
-    let n = cs.len();
-    let mut protected = vec![false; n];
-
-    // 行内代码跨度：成对反引号（跑长相等）。
-    let mut i = 0usize;
-    while i < n {
-        if cs[i] == '`' {
-            let mut j = i;
-            while j < n && cs[j] == '`' {
-                j += 1;
-            }
-            let k = j - i;
-            let mut m = j;
-            let mut close: Option<usize> = None;
-            while m < n {
-                if cs[m] == '`' {
-                    let mut e = m;
-                    while e < n && cs[e] == '`' {
-                        e += 1;
-                    }
-                    if e - m == k {
-                        close = Some(e);
-                        break;
-                    }
-                    m = e;
-                } else {
-                    m += 1;
-                }
-            }
-            if let Some(e) = close {
-                for p in &mut protected[i..e] {
-                    *p = true;
-                }
-                i = e;
-            } else {
-                i = j;
-            }
-        } else {
-            i += 1;
-        }
-    }
-    // 数学跨度 $…$（同行成对）。
-    let mut i = 0usize;
-    while i < n {
-        if cs[i] == '$' && !protected[i] {
-            let mut m = i + 1;
-            let mut close: Option<usize> = None;
-            while m < n {
-                if cs[m] == '$' && !protected[m] {
-                    close = Some(m);
-                    break;
-                }
-                m += 1;
-            }
-            if let Some(e) = close {
-                for p in &mut protected[i..=e] {
-                    *p = true;
-                }
-                i = e + 1;
-            } else {
-                i += 1;
-            }
-        } else {
-            i += 1;
-        }
-    }
-
-    let mut out = cs.clone();
-    let mut i = 0usize;
-    while i < n {
-        if cs[i] != '_' || protected[i] {
-            i += 1;
-            continue;
-        }
-        let mut j = i;
-        while j < n && cs[j] == '_' && !protected[j] {
-            j += 1;
-        }
-        let run = j - i;
-        if run > 3 {
-            i = j;
-            continue;
-        }
-        let prev = if i > 0 { Some(cs[i - 1]) } else { None };
-        let next = if j < n { Some(cs[j]) } else { None };
-        let prev_ws = prev.map(|c| c.is_whitespace()).unwrap_or(true);
-        let next_ws = next.map(|c| c.is_whitespace()).unwrap_or(true);
-        let prev_al = prev.map(|c| c.is_alphanumeric()).unwrap_or(false);
-        let next_al = next.map(|c| c.is_alphanumeric()).unwrap_or(false);
-        let intraword = prev_al && next_al;
-        let can_open = !next_ws && !intraword;
-        let can_close = !prev_ws && !intraword;
-
-        if can_open || can_close {
-            // 找同跑长的成对定界。
-            let mut k = j;
-            let mut found: Option<usize> = None;
-            while k < n {
-                if cs[k] == '_' && !protected[k] {
-                    let mut e = k;
-                    while e < n && cs[e] == '_' && !protected[e] {
-                        e += 1;
-                    }
-                    let rlen = e - k;
-                    if rlen == run {
-                        let p = cs[k - 1];
-                        let nx = if e < n { Some(cs[e]) } else { None };
-                        let p_ws = p.is_whitespace();
-                        let p_al = p.is_alphanumeric();
-                        let nx_al = nx.map(|c| c.is_alphanumeric()).unwrap_or(false);
-                        let close_ok = !p_ws && !(p_al && nx_al);
-                        // 和前一个跑合起来看：仅当这段能作 close 且前文有可开。
-                        if close_ok && k > i {
-                            found = Some(e);
-                            break;
-                        }
-                    }
-                    k = e;
-                } else {
-                    k += 1;
-                }
-            }
-            if let Some(e) = found {
-                for c in &mut out[i..j] {
-                    *c = '*';
-                }
-                let k = e - run;
-                for c in &mut out[k..e] {
-                    *c = '*';
-                }
-                i = e;
-                continue;
-            }
-        }
-        i = j;
-    }
-    out.into_iter().collect()
-}
-
-/// 自动链接 `<scheme:…>` → `scheme:…`（MD034 的归一方向；非 URL 的 `<…>` 不动）。
-fn norm_autolinks(line: &str) -> String {
-    let mut out = String::new();
-    let mut rest = line;
-    while let Some(p) = rest.find('<') {
-        out.push_str(&rest[..p]);
-        let after = &rest[p + 1..];
-        if let Some(q) = after.find('>') {
-            let inner = &after[..q];
-            let has_ws = inner.chars().any(|c| c.is_whitespace());
-            let has_lt = inner.contains('<');
-            // 与 MD034 的裸 URL／email 识别对齐：scheme、`www.` 开头、或含 `@` 的 email；
-            // 其余 `<…>`（如 `<que>`、`<M>`）不动。
-            let scheme_ok = inner.contains("://")
-                || inner.starts_with("mailto:")
-                || inner.starts_with("www.")
-                || (inner.contains('@') && inner.contains('.'));
-            if !inner.is_empty() && !has_ws && !has_lt && scheme_ok {
-                out.push_str(inner);
-                rest = &after[q + 1..];
-                continue;
-            }
-        }
-        out.push('<');
-        rest = &rest[p + 1..];
-    }
-    out.push_str(rest);
-    out
-}
-
-/// 表格行归一（MD060）：`| a | b |` → `|a|b|`；分隔行 → `:-`／`-:`／`:-:`／`-`。
-/// 仅当整行以 `|` 开头且以 `|` 结尾时处理（其余行返回 None）。
-fn norm_table_row(line: &str) -> Option<String> {
-    let t = line.trim();
-    if !t.starts_with('|') || !t.ends_with('|') || t.len() < 2 {
-        return None;
-    }
-    let inner = &t[1..t.len() - 1];
-    // 按未转义 `|` 分格（保留 `\|`、反斜杠）。
-    let mut cells: Vec<String> = Vec::new();
-    let mut cur = String::new();
-    let mut esc = false;
-    for c in inner.chars() {
-        if esc {
-            cur.push(c);
-            esc = false;
-        } else if c == '\\' {
-            cur.push(c);
-            esc = true;
-        } else if c == '|' {
-            cells.push(std::mem::take(&mut cur));
-        } else {
-            cur.push(c);
-        }
-    }
-    cells.push(cur);
-
-    let all_delim = cells.iter().all(|c| {
-        let s = c.trim();
-        !s.is_empty() && s.chars().all(|ch| ch == '-' || ch == ':') && s.contains('-')
-    });
-    let mut parts: Vec<String> = Vec::new();
-    if all_delim {
-        for c in &cells {
-            let s = c.trim();
-            let left = s.starts_with(':');
-            let right = s.ends_with(':');
-            parts.push(match (left, right) {
-                (true, true) => ":-:".to_string(),
-                (true, false) => ":-".to_string(),
-                (false, true) => "-:".to_string(),
-                (false, false) => "-".to_string(),
-            });
-        }
-    } else {
-        for c in &cells {
-            parts.push(c.trim().to_string());
-        }
-    }
-    Some(format!("|{}|", parts.join("|")))
+fn sha256_file(path: &Path) -> Result<String, String> {
+    let bytes = std::fs::read(path).map_err(|e| e.to_string())?;
+    Ok(crate::hex_lower(Sha256::digest(&bytes)))
 }
 
 fn is_sha256(s: &str) -> bool {
@@ -576,17 +223,8 @@ fn walk_files(dir: &Path, acc: &mut Vec<String>) {
             walk_files(&p, acc);
         } else if p.is_file() {
             let s = p.to_string_lossy().replace('\\', "/");
-            if let Some(pos) = s.find("translations/") {
-                let rel = &s[pos..];
-                // 只收译文正文 `<lang>/<slug>--<source_id>.md`；README 与各语言 lint 配置等非正文不算孤立。
-                let after = &rel["translations/".len()..];
-                let mut parts = after.split('/');
-                let _lang = parts.next();
-                let name = parts.next().unwrap_or("");
-                let deeper = parts.next().is_some();
-                if !deeper && name.ends_with(".md") && name != "README.md" {
-                    acc.push(rel.to_string());
-                }
+            if let Some(pos) = s.find("baseline/xref/texts/") {
+                acc.push(s[pos..].to_string());
             }
         }
     }
@@ -2957,29 +2595,27 @@ fn audit_dataset(root: &Path) -> Dataset {
                 if !abs.is_file() {
                     violations.push(format!("{tag}: 正文文件不存在 `{rel}`"));
                 } else {
-                    match std::fs::read_to_string(&abs) {
-                        Ok(text) => {
-                            let sha = norm_hash(&text);
-                            if sha != text_of(it, "norm_sha256") {
-                                violations.push(format!(
-                                    "{tag}: norm_sha256 不符（catalog {} / file {}）",
-                                    text_of(it, "norm_sha256"),
-                                    sha
-                                ));
-                            }
-                            let first = text.lines().next().unwrap_or("");
-                            let ok = first.starts_with("<!-- sep-xref: ")
-                                && first.ends_with(" -->")
-                                && serde_json::from_str::<Value>(
-                                    first.trim_start_matches("<!-- sep-xref: ").trim_end_matches(" -->"),
-                                )
-                                .map(|m| text_of(&m, "schema") == TEXT_SCHEMA && text_of(&m, "id") == id)
-                                .unwrap_or(false);
-                            if !ok {
-                                violations.push(format!("{tag}: 正文首行元数据头缺失、非法或 id 不符"));
-                            }
-                        }
+                    match sha256_file(&abs) {
+                        Ok(sha) if sha == text_of(it, "norm_sha256") => {}
+                        Ok(sha) => violations.push(format!(
+                            "{tag}: norm_sha256 不符（catalog {} / file {}）",
+                            text_of(it, "norm_sha256"),
+                            sha
+                        )),
                         Err(e) => violations.push(format!("{tag}: 读正文失败：{e}")),
+                    }
+                    if let Ok(text) = std::fs::read_to_string(&abs) {
+                        let first = text.lines().next().unwrap_or("");
+                        let ok = first.starts_with("<!-- sep-xref: ")
+                            && first.ends_with(" -->")
+                            && serde_json::from_str::<Value>(
+                                first.trim_start_matches("<!-- sep-xref: ").trim_end_matches(" -->"),
+                            )
+                            .map(|m| text_of(&m, "schema") == TEXT_SCHEMA && text_of(&m, "id") == id)
+                            .unwrap_or(false);
+                        if !ok {
+                            violations.push(format!("{tag}: 正文首行元数据头缺失、非法或 id 不符"));
+                        }
                     }
                 }
             }
@@ -3231,13 +2867,13 @@ mod tests {
             .map(|d| d.as_nanos())
             .unwrap_or(0);
         let dir = std::env::temp_dir().join(format!("sep-xref-{}-{tag}-{n}-{nanos}", std::process::id()));
-        std::fs::create_dir_all(dir.join("translations/pt")).unwrap();
+        std::fs::create_dir_all(dir.join("baseline/xref/texts/pt")).unwrap();
         std::fs::create_dir_all(dir.join("baseline/xref/evidence/pt-demo")).unwrap();
         std::fs::write(dir.join("baseline/xref/evidence/pt-demo/credit.md"), "evidence\n").unwrap();
-        let text_rel = "translations/pt/consciousness--pt-demo.md";
+        let text_rel = "baseline/xref/texts/pt/consciousness--pt-demo.md";
         let body = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness\"} -->\n\n# Consciência\n";
         std::fs::write(dir.join(text_rel), body).unwrap();
-        let norm = norm_hash(body);
+        let norm = crate::hex_lower(Sha256::digest(body.as_bytes()));
         let sources = json!({
             "schema": SOURCE_SCHEMA,
             "sources": [{
@@ -3395,11 +3031,11 @@ mod tests {
         second["url"] = json!("https://example.org/demo2");
         // 同一成年人 slug＋同译者集合的第二条 admitted 须判重。
         second["slug"] = json!("consciousness");
-        let text_rel = "translations/pt/consciousness--pt-demo-2.md";
+        let text_rel = "baseline/xref/texts/pt/consciousness--pt-demo-2.md";
         let body = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness-2\"} -->\n\n# Consciência\n";
         std::fs::write(root.join(text_rel), body).unwrap();
         second["archive_path"] = json!(text_rel);
-        second["norm_sha256"] = json!(norm_hash(body));
+        second["norm_sha256"] = json!(crate::hex_lower(Sha256::digest(body.as_bytes())));
         let all = format!("{}{}\n", line, serde_json::to_string(&second).unwrap());
         std::fs::write(&p, all).unwrap();
         let env = run(&root);
@@ -3528,8 +3164,8 @@ mod tests {
         let root = temp_root("score-full");
         let id = "zh-demo__gauge";
         let slug = "gauge";
-        let text_rel = "translations/zh/gauge--zh-demo.md";
-        std::fs::create_dir_all(root.join("translations/zh")).unwrap();
+        let text_rel = "baseline/xref/texts/zh-Hans/gauge--zh-demo.md";
+        std::fs::create_dir_all(root.join("baseline/xref/texts/zh-Hans")).unwrap();
         // 评分读 align／quality 两张表，夹具须自建其父目录（temp_root 只建 texts/pt）。
         std::fs::create_dir_all(root.join("baseline/xref/align")).unwrap();
         std::fs::create_dir_all(root.join("baseline/xref/eval")).unwrap();
@@ -3570,7 +3206,7 @@ mod tests {
         .unwrap();
 
         let sources = json!({"schema": SOURCE_SCHEMA, "sources": [{
-            "id": "zh-demo", "lang": "zh", "name": "demo", "kind": "book_series",
+            "id": "zh-demo", "lang": "zh-Hans", "name": "demo", "kind": "book_series",
             "url": "https://example.org/demo", "host_institution": "Demo University",
             "sep_permission": {"status": "granted"}, "license_note": "CC BY 4.0",
             "admission": "admitted", "evidence": []
@@ -3578,7 +3214,7 @@ mod tests {
         std::fs::write(root.join(SOURCES_REL), serde_json::to_string(&sources).unwrap()).unwrap();
 
         let item = json!({
-            "schema": ITEM_SCHEMA, "id": id, "source_id": "zh-demo", "lang": "zh",
+            "schema": ITEM_SCHEMA, "id": id, "source_id": "zh-demo", "lang": "zh-Hans",
             "slug": slug, "title_translated": "尺度", "title_en": "Gauge",
             "translator": [{"name": "张三", "affiliation": "示例大学"}],
             "sep_edition": "Fall 2024", "url": "https://example.org/demo",
@@ -3688,7 +3324,7 @@ mod tests {
             "translator": [{"name": "Ana Silva", "affiliation": "Demo University"}],
             "sep_edition": "edition_unknown", "url": "https://example.org/demo",
             "fetched_at": "2026-12-22", "raw_sha256": "0".repeat(64), "norm_sha256": "0".repeat(64),
-            "archive_path": "translations/pt/consciousness--pt-demo.md",
+            "archive_path": "baseline/xref/texts/pt/consciousness--pt-demo.md",
             "admission": "admitted", "reason_code": "", "tier": "C",
             "rights_note": "demo", "refetch_policy": "approval_required"
         });
@@ -3727,48 +3363,5 @@ mod tests {
         // 可算权重只含来源可靠性与译注（正文可读）。
         assert!(row["scored_weight"].as_f64().unwrap() < 100.0, "缺源须反映在可算权重上");
         let _ = std::fs::remove_dir_all(&root);
-    }
-
-    #[test]
-    fn norm_text_core_rules() {
-        // 空行折叠 + 行尾空白剔除 + 文末单换行
-        assert_eq!(norm_text("# T\n\n\n\nx  \n"), "# T\n\nx\n");
-        // 无序列表符统一（保留缩进；--- 横线不动；同行嵌套逐层处理）
-        assert_eq!(norm_text("- 甲\n  + 乙\n"), "* 甲\n  * 乙\n");
-        assert_eq!(norm_text("- - -, 2007\n"), "* * -, 2007\n");
-        assert_eq!(norm_text("---\n"), "---\n");
-        // ATX 标题去闭尾 # 并前后补空行
-        assert_eq!(norm_text("#\tT\n## H ##\nbody\n"), "# T\n\n## H\n\nbody\n");
-        // 强调 _ → *（词内下划线不动）
-        assert_eq!(norm_text("_x_ and __y__ snake_case\n"), "*x* and **y** snake_case\n");
-        // autolink 去角括号（scheme／www.／email；其余 <…> 不动）
-        assert_eq!(
-            norm_text("see <https://example.org/a>\n"),
-            "see https://example.org/a\n"
-        );
-        assert_eq!(norm_text("<www.example.org/x>\n"), "www.example.org/x\n");
-        assert_eq!(norm_text("<a@b.c>\n"), "a@b.c\n");
-        assert_eq!(norm_text("<que>\n"), "<que>\n");
-        // 表格管道空白与分隔行归一
-        assert_eq!(
-            norm_text("| a | b |\n|:--|--:|\n| 1 | 2 |\n"),
-            "|a|b|\n|:-|-:|\n|1|2|\n"
-        );
-        // 幂等
-        for t in ["# T\n\n- a\n", "_x_\n", "| a |\n|---|\n"] {
-            let n = norm_text(t);
-            assert_eq!(norm_text(&n), n, "norm_text 不幂等: {t:?}");
-        }
-    }
-
-    #[test]
-    fn norm_hash_invariant_under_lint_fix() {
-        let a = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"x\"} -->\n\n# T\n\n- a\n- b\n\nsee https://example.org/\n";
-        // b＝a 经 lint 合法化（列表符 *、autolink 包 <>、空行多一、行尾空白）
-        let b = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"x\"} -->\n\n# T\n\n\n* a\n* b\n\n\nsee <https://example.org/>  \n";
-        assert_eq!(norm_hash(a), norm_hash(b), "lint 合法化不应改变 norm_hash");
-        // 文字改动必须变哈希
-        let c = a.replace("- b", "- c");
-        assert_ne!(norm_hash(a), norm_hash(&c));
     }
 }
