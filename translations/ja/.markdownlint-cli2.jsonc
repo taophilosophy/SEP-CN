@@ -1,0 +1,23 @@
+{
+  // translations/ja —— 外部日文参考译文（ISO 639-1: ja；ADR-0133 §2.3c）。
+  // markdownlint 规则面：继承根 .markdownlint-cli2.jsonc 的共同规则面；本文件只**关闭与源文惯例冲突**的规则
+  // （ADR-0133 §2.3e，2026-12-26 用户裁定）：
+  //   MD029 节编号「2. …」被当有序列表（fix 会把节号改成 1.，改坏内容）
+  //   MD037 数学式乘号 `5 * Prob(...)`
+  //   MD011 数学括号记号 `(H)[PR(E,H)]`
+  //   MD049 强调符 `_…_`（图灵机带记号 `_D_A_…`）
+  //   MD018 数学式起首 `#(...)`（无空格# 被当 ATX 标题）
+  //   MD028 引块内空行（来源页转贴的自然分段）
+  //   MD035 水平线 `***`
+  // 其余规则照常（MD034 裸 URL、MD004 列表符、MD009、MD012 等已修）。
+  // CJK 附加工具（非 markdownlint，见 translations/README.md）：md-padding＋autocorrect。
+  "config": {
+    "MD011": false,
+    "MD018": false,
+    "MD028": false,
+    "MD029": false,
+    "MD035": false,
+    "MD037": false,
+    "MD049": false
+  }
+}

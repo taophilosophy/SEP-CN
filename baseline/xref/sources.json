@@ -71,7 +71,7 @@
     },
     {
       "id": "zh-thepaper-2024",
-      "lang": "zh-Hans",
+      "lang": "zh",
       "name": "澎湃新闻·澎湃号·湃客《斯坦福哲学百科全书词条：洛克论人格同一性》（转自“法哲学与政治哲学论坛”）",
       "kind": "article",
       "url": "https://thepaper.cn/newsDetail_forward_28906665",
@@ -95,7 +95,7 @@
       "evidence": [
         "baseline/xref/evidence/zh-thepaper-2024/credit-and-source.md"
       ],
-      "notes": "中文他译单列 zh-Hans 层；与本项目 zh/ 隔离；页面未标所据 SEP 版次，仅标首版 2019-02-11。"
+      "notes": "中文他译单列 zh 层；与本项目 zh/ 隔离；页面未标所据 SEP 版次，仅标首版 2019-02-11。"
     },
     {
       "id": "ru-philosophy-ru",
@@ -137,7 +137,7 @@
     },
     {
       "id": "zh-sif-ufpel-17203290",
-      "lang": "zh-Hans",
+      "lang": "zh",
       "name": "Série Investigação Filosófica 第 38 册《Filosofia Chinesa V》中文译文（Mohism、Mohist Canons、School of Names）",
       "kind": "book_series_part",
       "url": "https://zenodo.org/records/17203290",
@@ -166,11 +166,11 @@
       "evidence": [
         "baseline/xref/evidence/zh-sif-ufpel-17203290/credit-and-license.md"
       ],
-      "notes": "第 38 册葡中双语；中文 3 条（zh-Hans）与本来源对应，葡文 3 条在 pt-sif-ufpel。"
+      "notes": "第 38 册葡中双语；中文 3 条（zh）与本来源对应，葡文 3 条在 pt-sif-ufpel。"
     },
     {
       "id": "weixin-cn",
-      "lang": "zh-Hans",
+      "lang": "zh",
       "name": "微信公众号 SEP 词条中译（多号）",
       "kind": "article",
       "url": "weixin://公众号/<号名>",
@@ -189,7 +189,7 @@
         "baseline/xref/evidence/weixin-cn/survey-2026-12-23.md",
         "baseline/xref/evidence/weixin-cn/p4-2026-12-23.md"
       ],
-      "notes": "2026-12-23 P3 普查（多号、pending）后，P4 以直抓 mp.weixin.qq.com 原文补全 8 条人证齐全条目并升 admitted（全文入 texts/zh-Hans/）；其余逐条记 pending/rejected，正文快照存 evidence/weixin-cn/snapshots/。来源级 admitted 仅表示容器可入库，单条仍按 Q2 逐条判定。"
+      "notes": "2026-12-23 P3 普查（多号、pending）后，P4 以直抓 mp.weixin.qq.com 原文补全 8 条人证齐全条目并升 admitted（全文入 texts/zh/）；其余逐条记 pending/rejected，正文快照存 evidence/weixin-cn/snapshots/。来源级 admitted 仅表示容器可入库，单条仍按 Q2 逐条判定。"
     }
   ]
 }
