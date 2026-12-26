@@ -3,6 +3,7 @@
 > 状态值：`done`／`in_progress`／`pending`／`blocked`。完成判据一律为可复算的验收（rules/08 §4）。
 > 本清单为**待排期任务书**：截至 2026-12-26 只完成 T-00（建议书＋裁定落纸），其余全部 `pending`，未动任何生产代码。
 > 任务编号 `T-nn` 与建议书 `R-nn` 一一对应；「裁定」列记录 2026-12-26 用户裁定的口径。
+> **2026-12-26 后续裁定**：用户先批准全部建议与裁定并指示「开始实施」，随后改判「先记录下来到任务书，暂不实施」。本轮仅对 T-01 做了一次试跑（结论见 §G 试跑记录，壳仓改动已回滚），其余任务未动代码。
 
 ## 0 裁定记录（2026-12-26，用户 8 项作答）
 
@@ -21,7 +22,7 @@
 
 | ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| T-01 | 壳仓启用 `error_on_missing_language`（R-01） | `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true` | 先试跑 `zola build` 统计触发项并清零；`sepctl site build` 绿；`sep check --all` 29／29 | 可能暴露既有错误语言标记，按错误清单改正 | pending |
+| T-01 | 壳仓启用 `error_on_missing_language`（R-01） | `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true` | 先试跑 `zola build` 统计触发项并清零；`sepctl site build` 绿；`sep check --all` 29／29 | **试跑已阻断（见 §G）**：启用后 `zola build` 在 `content/d/digital-art.md` 报 `grammar 'plaintext' not found`；前置：把 `zh/d/digital-art.md:19` 的 ```` ```plaintext ```` 改为 `text`（与 `en/d/digital-art.md:21` 的 ```` ```text ```` 对齐，且 giallo 支持），或加 `extra_grammars`；改后重跑全站构建确认无其它未知语言。改内容仓属另批 | blocked |
 | T-02 | 站点图标与主题色（R-02） | `[extra.sep.site]` 新增 `favicon`／`icon_svg`／`apple_touch_icon`／`manifest`／`theme_color`（单值或 `{light,dark}`）；`partials/head-assets.html` 输出；`theme.toml` 声明新键；`docs/configuration.md` 补字段 | fixture 断言标签；linkcheck 无 404；`theme-contract` 键集闭合；缺省不输出任何标签 | 图标路径走 `get_url` 防子路径丢前缀 | pending |
 | T-03 | head 基础元数据（R-03） | `partials/head.html` 增 `meta name="generator"`（`Zola v{{ zola_version }}`）、`meta name="author"`、非 noindex 页显式 `robots index, follow` | 4 类页面（首页／词条／stub／404）head 快照断言；不加 `googlebot`／`bingbot` 专用 meta | — | pending |
 | T-04 | `rel="license"`（R-04） | `[extra.sep.site]` 新增 `license_url`；有 `license`＋`license_url` 时输出 `<link rel="license">` | fixture 断言；文档补字段；`rel="search"` 暂不输出（无独立搜索 URL） | — | pending |
@@ -82,9 +83,19 @@
 | ---- | ---- | ---- | ---- | ---- |
 | T-00 | 生态审计与建议书 | `spec.md`（§0–§9）、`tasks.md`（本文件）；8 项裁定落纸 | `sep check --all` 29／29；`sep specs index` 收录 | done（2026-12-26） |
 
+## G-1 试跑记录（2026-12-26，T-01）
+
+| 项 | 记录 |
+| ---- | ---- |
+| 试跑内容 | 在壳仓 `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true`，执行 `zola build`（zola 0.23.6） |
+| 结果 | **构建失败**：`Failed to render content of content\d\digital-art.md`；`Reason: grammar 'plaintext' not found` |
+| 定位 | 壳仓 `content/d/digital-art.md:38` 的代码围栏来自 `zh/d/digital-art.md:19` 的 ```` ```plaintext ````（ASCII 艺术示例）；`en/d/digital-art.md:21` 同一块用的是 ```` ```text ````；giallo 无 `plaintext` 语法 |
+| 处置 | 壳仓 `zola.toml` 已 `git checkout` 回滚（工作树干净，未提交）；本轮不实施 |
+| 结论 | T-01 置 `blocked`，前置＝把 `zh/d/digital-art.md:19` 的 `plaintext` 改为 `text`（与 en 对齐）或加 `extra_grammars`；属内容仓另批改动，改后重跑全站构建看是否还有其它未知语言 |
+
 ## H 已知限制与执行前必读
 
-1. **需实测清单**（执行时先验证再改模板）：T-05 `copy` 属性取值形态；T-11 页面模板期 `backlinks` 非空；T-13 feed 内相对链接与体积；T-16 MathJax 4 对 `style-src` 的最小需求；T-06 serve 热重载；T-07 `zola check` 在 4000+ 页耗时；T-21 `ignored_static` glob 语义；T-22 构建时长与磁盘。
+1. **需实测清单**（执行时先验证再改模板）：T-01 已实测（§G-1，阻断）；T-05 `copy` 属性取值形态；T-11 页面模板期 `backlinks` 非空；T-13 feed 内相对链接与体积；T-16 MathJax 4 对 `style-src` 的最小需求；T-06 serve 热重载；T-07 `zola check` 在 4000+ 页耗时；T-21 `ignored_static` glob 语义；T-22 构建时长与磁盘。
 2. **破坏性边界**：T-14（立即 throw）与 T-10（原生 hidden）会改变现有输出／失败行为，均需 `MIGRATION`＋`CHANGELOG` 并升次版本号；其余任务为新增或内部改动。
 3. **不采清单**见 `spec.md` §7（第三方 CDN、评论系统、PWA、Nix／Node 打包、自动 OG 生成、`now()` 入产物等）；执行时不得顺手引入。
 4. **单一事实源**：每个新增主题键必须同时进 `theme.toml` 默认值、`docs/configuration.md`、`theme-contract` 三处，缺一即红。
