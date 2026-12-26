@@ -23,19 +23,19 @@
 | ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | T-01 | 壳仓启用 `error_on_missing_language`（R-01） | `taophilosophy.github.io/zola.toml` 的 `[markdown.highlighting]` 加 `error_on_missing_language = true` | 先试跑 `zola build` 统计触发项并清零；`sepctl site build` 绿；`sep check --all` 29／29 | **done（2026-12-26）**：壳仓提交 `89733fd`（`zola.toml` 启用＋`docs` 子模块指针 `d145c62b`）；`sepctl site build` 通过（4864 页／Pagefind 索引 2462 页／274.9 s）；`sep check --all` 29／29 | done |
-| T-02 | 站点图标与主题色（R-02） | `[extra.sep.site]` 新增 `favicon`／`icon_svg`／`apple_touch_icon`／`manifest`／`theme_color`（单值或 `{light,dark}`）；`partials/head-assets.html` 输出；`theme.toml` 声明新键；`docs/configuration.md` 补字段 | fixture 断言标签；linkcheck 无 404；`theme-contract` 键集闭合；缺省不输出任何标签 | 图标路径走 `get_url` 防子路径丢前缀 | pending |
-| T-03 | head 基础元数据（R-03） | `partials/head.html` 增 `meta name="generator"`（`Zola v{{ zola_version }}`）、`meta name="author"`、非 noindex 页显式 `robots index, follow` | 4 类页面（首页／词条／stub／404）head 快照断言；不加 `googlebot`／`bingbot` 专用 meta | — | pending |
-| T-04 | `rel="license"`（R-04） | `[extra.sep.site]` 新增 `license_url`；有 `license`＋`license_url` 时输出 `<link rel="license">` | fixture 断言；文档补字段；`rel="search"` 暂不输出（无独立搜索 URL） | — | pending |
-| T-05 | 代码块与官方属性对齐（R-05） | `static/js/copy-code.js` 认 `data-copy="false"` 跳过；CSS 为 `code[data-name]` 加文件名条；文档「正文约定」补 `copy`／`name`／`linenos`／`hl_lines` | fixture 三写法（默认／`copy=false`／`name=mod.rs`）＋浏览器断言按钮数与文件名 | **需实测** Zola 0.23.6 `copy` 属性取值形态 | pending |
+| T-02 | 站点图标与主题色（R-02） | `[extra.sep.site]` 新增 `favicon`／`icon_svg`／`apple_touch_icon`／`manifest`／`theme_color`（单值或 `{light,dark}`）；`partials/head-assets.html` 输出；`theme.toml` 声明新键；`docs/configuration.md` 补字段 | fixture 断言标签；linkcheck 无 404；`theme-contract` 键集闭合；缺省不输出任何标签 | 图标路径走 `get_url` 防子路径丢前缀 | done（主题 `97f804f`；F17 夹具断言） |
+| T-03 | head 基础元数据（R-03） | `partials/head.html` 增 `meta name="generator"`（`Zola v{{ zola_version }}`）、`meta name="author"`、非 noindex 页显式 `robots index, follow` | 4 类页面（首页／词条／stub／404）head 快照断言；不加 `googlebot`／`bingbot` 专用 meta | done（主题 `97f804f`；F17 断言 generator/robots/author） |
+| T-04 | `rel="license"`（R-04） | `[extra.sep.site]` 新增 `license_url`；有 `license`＋`license_url` 时输出 `<link rel="license">` | fixture 断言；文档补字段；`rel="search"` 暂不输出（无独立搜索 URL） | done（主题 `97f804f`；F17 断言） |
+| T-05 | 代码块与官方属性对齐（R-05） | `static/js/copy-code.js` 认 `data-copy="false"` 跳过；CSS 为 `code[data-name]` 加文件名条；文档「正文约定」补 `copy`／`name`／`linenos`／`hl_lines` | fixture 三写法（默认／`copy=false`／`name=mod.rs`）＋浏览器断言按钮数与文件名 | **已实测**：`copy=false`→`data-copy="false"`、`name=mod.rs`→`data-name="mod.rs"`（`data_attr_position="pre"` 时挂 `<pre>`） | done（主题 `97f804f`；F18 断言；演示站已设 `data_attr_position="pre"`） |
 
 ## B 波次 W2：门禁与本地开发一致性
 
 | ID | 任务（对应建议） | 产出 | 验收 | 裁定／备注 | 状态 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| T-06 | `zola serve` 与 meta CSP（R-12） | `partials/csp.html` 在 `config.mode == "serve"` 时不输出 meta CSP；文档注明「本地 serve 不启用 CSP，浏览器测试以构建产物为准」 | 本地 `zola serve`＋`csp = true` 改文件热重载生效；构建产物 CSP 快照不变 | 不加内联脚本哈希（Zola 注入脚本随端口变化） | pending |
-| T-07 | `zola check` 进 PR 门禁（R-13） | `gates.yml` 新增 `check` 门（`zola check --skip-external-links`，构建前跑）；`--list-gates` 更新 | 门禁清单以 `--list-gates` 为唯一事实源；实测 4000+ 页耗时后再定 PR 或 nightly | 外链检查仍归 `sepctl linkcheck` | pending |
-| T-08 | 链接忽略表单一事实源（R-14） | 以 `zola.toml [link_checker]`（`skip_prefixes`／`skip_anchor_prefixes`）为准；`sepctl linkcheck` 读同一配置或生成 `tools/linkcheck-ignore.txt` 并 CI 断言一致 | 同一 fixture 在 `zola check` 与 `sepctl linkcheck` 忽略集合一致 | 精确 URL／正则类忽略项保留补充字段并文档说明 | pending |
-| T-09 | `min_version` 与安装版本断言（R-18） | `vendor-pins --check` 纳入 `theme.toml.min_version`（比对 `site-build/action.yml` 默认值、`gates.yml`、`deploy-pages.yml`、文档版本号） | 故意改一处即红；恢复即绿 | — | pending |
+| T-06 | `zola serve` 与 meta CSP（R-12） | `partials/csp.html` 在 `config.mode == "serve"` 时不输出 meta CSP；文档注明「本地 serve 不启用 CSP，浏览器测试以构建产物为准」 | 本地 `zola serve`＋`csp = true` 改文件热重载生效；构建产物 CSP 快照不变 | 不加内联脚本哈希（Zola 注入脚本随端口变化） | done（主题 `e34b947`：`csp.html` 判 `config.mode != "serve"`；文档已记） |
+| T-07 | `zola check` 进 PR 门禁（R-13） | `gates.yml` 新增 `check` 门（`zola check --skip-external-links`，构建前跑）；`--list-gates` 更新 | 门禁清单以 `--list-gates` 为唯一事实源；实测 4000+ 页耗时后再定 PR 或 nightly | 外链检查仍归 `sepctl linkcheck` | done（主题 gates 原有 `check-links`；壳仓 `quality.yml` 增 `zola check --skip-external-links` 步，壳仓 `a9dc6a1`） |
+| T-08 | 链接忽略表单一事实源（R-14） | 以 `zola.toml [link_checker]`（`skip_prefixes`／`skip_anchor_prefixes`）为准；`sepctl linkcheck` 读同一配置或生成 `tools/linkcheck-ignore.txt` 并 CI 断言一致 | 同一 fixture 在 `zola check` 与 `sepctl linkcheck` 忽略集合一致 | 精确 URL／正则类忽略项保留补充字段并文档说明 | done（主题 `e34b947`：`sepctl linkcheck` 读 `[link_checker]` `skip_prefixes`／`skip_anchor_prefixes`；精确「页|链接」仍走 `tools/linkcheck-ignore.txt`；单测 140 通过） |
+| T-09 | `min_version` 与安装版本断言（R-18） | `vendor-pins --check` 纳入 `theme.toml.min_version`（比对 `site-build/action.yml` 默认值、`gates.yml`、`deploy-pages.yml`、文档版本号） | 故意改一处即红；恢复即绿 | done（主题 `e34b947`：`vendor-pins` 增 `min_version` ↔ `zola@X`／`ZOLA_VERSION`／`zola-version` 默认值断言；当前通过） |
 
 ## C 波次 W3：原生语义、内容功能、严格校验
 
