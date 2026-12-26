@@ -25,7 +25,7 @@
 | P10 机械准确层 | 段覆盖、数字年份、术语/人名冲突、未译长串、比例异常 | 35 条中文逐条可复算 | `eval/accuracy-proxy.jsonl` 35 行 | **完成**（`p12`） |
 | P11 中文全篇通读 | 35/35 逐段全篇通读（`paras_read = paras_total`） | 60 份台账、1,621→1,738 条 issues 闭合 ref-errata | `eval/read-through.jsonl`、`eval/issues/*.tsv`、`ref-errata.tsv` | **完成**（中文 35/35，5,855 段） |
 | P12 非中文索引与分档 | `para-index-nonzh.jsonl`（222 条 61,948 段）、`ratio-bands.json` | 校准论证留档 | `align/para-index-nonzh.jsonl`、`eval/ratio-bands.json` | **完成**（`p13`） |
-| P13 葡文通读 | 按册分批逐段全篇通读（Q18 逐段判据） | 每批 `paras_read=paras_total`、issues 进 ref-errata | `p14`（13 条）、`p15`（12 条）、本轮 6 条（A/B/C 组） | **进行中 31/221**（余 190 条） |
+| P13 葡文通读 | 按册分批逐段全篇通读（Q18 逐段判据） | 每批 `paras_read=paras_total`、issues 进 ref-errata | `p14`（13 条）、`p15`（12 条）、第三批 6 条（A/B/C 组）、第四批 4 条（liberalism 等） | **进行中 35/221**（余 186 条） |
 | P14 Q21-B 四条按 src 重建对齐 | education-philosophy／impartiality／qualia／metaphysics 改用 `src` 版次 | 新 `align_mode=src-edition`；`len_ratio` 与 `en/` 同量级 | `sep xref src-fetch`／`align` 两子命令、`results/p16-q26-2026-12-24.md` | **完成**（`c5f6887e`／`72be4e30`） |
 | P15 Q27 评分器与 60 条试算 | §17 七维评分；先 60 条验证公式可复算 | 每维 `basis`＋`missing` 显式；分层用 `normalized_total`（§17.4） | `sep xref score`、`eval/score.jsonl`、`spec.md` §17.4、`results/p17-score-2026-12-25.md` | **完成**（60 条：ex 8／sss 7／ss 5／s 12／a 19／b 7／c 2） |
 | P16 质量口径收口（F1） | `quality.jsonl` 377 与 `quality-review.jsonl` 1,066 两层澄清 | 保持 377 为唯一现行口径；旧 review 归档 legacy | `p6-align-full` §8、`quality-review-legacy-2026-12-24.jsonl` | **完成**（`5d5a5ff1`） |
@@ -61,6 +61,6 @@ P0 裁定 → P1 探查 → P2/P3 试金石 → P4 批量归档 → P5 接口门
 | 句差 | 245 片／164,492 句对（254/257） |
 | scope 排除 | 501 段／31 条 |
 | 质量标记 | 377（六类）；review 1,066 归档 legacy |
-| 通读 | **66/257**（中文 35/35＋葡文 31/221；段 13,549→13,931） |
-| issues | 1,738 行；`ref-errata` 1,807 行（073-errata 1,601／083-repair 205／en-errata 1） |
+| 通读 | **70/257**（中文 35/35＋葡文 35/221；段 13,549→14,285） |
+| issues | 2,185 行；`ref-errata` 2,156 行（073-errata 1,888／083-repair 267／en-errata 1） |
 | score 试算 | 60 条（`normalized_total` 分层） |
