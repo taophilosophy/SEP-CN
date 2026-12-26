@@ -60,7 +60,9 @@ jobs:
       - name: 读取 Rust 版本
         id: rustver
         shell: bash
-        run: echo "version=$(rustc -V | cut -d' ' -f2)-$(rustc -vV | sed -n 's/^host: //p')" >> "$GITHUB_OUTPUT"
+        run: |
+          host=$(rustc -vV | sed -n 's/^host: //p')
+          echo "version=$(rustc -V | cut -d' ' -f2)-${host}" >> "$GITHUB_OUTPUT"
 
       # T053：只缓存 cargo registry 与指纹/构建脚本子目录；禁止缓存整仓 sep-core/target。
       # T066：键含 OS＋rustc 版本＋Cargo.lock＋profile（release）。
