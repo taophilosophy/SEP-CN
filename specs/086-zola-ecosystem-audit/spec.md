@@ -104,7 +104,7 @@
 | `aliases` 暴露给模板 | CHANGELOG 0.23 | 未用 |
 | `section.higher/lower` | CHANGELOG 0.23 | 未用（`page.lower/higher` 已用） |
 | `get_section(..., allow_missing=true)` | CHANGELOG 0.23 | 是 |
-| `text_direction()` | CHANGELOG 0.23.5 | 是 |
+| `text_direction()` | CHANGELOG 0.23（0.23.5 修接线） | 是 |
 | `@/` 内部链接解析 colocated 资产 | CHANGELOG 0.23 | 未用（用相对路径） |
 | `skip_content_templating` | CHANGELOG 0.23；`configuration.md` | 是（壳仓 `["**/*.md"]`） |
 | `markdown.highlighting.error_on_missing_language` | `configuration.md` | 演示站：是；**壳仓：否** |
@@ -151,7 +151,7 @@
 
 | 主题 | SEO/OG | JSON-LD | CSP | SRI | i18n | 搜索 | 数学 | 评论 | 工程化 | 部署 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| tabi | ✓ | △ | ✓ 配置驱动 | — | ✓ 30+ 语言 | ✓ elasticlunr | KaTeX | ✓ 4 种 | CI＋actions.lock＋pre-commit＋cliff | gh-pages |
+| tabi | ✓ | △ | ✓ 配置驱动 | — | ✓ 多语言词典 | ✓ elasticlunr | KaTeX | ✓ 4 种 | CI＋actions.lock＋pre-commit＋cliff | gh-pages |
 | abridge | ✓ 含分页感知 hreflang | △ | ✓ 手填字符串 | ✓ | ✓ | ✓ 4 后端 | KaTeX | — | Node 打包＋验证下载脚本 | Netlify／CF Pages |
 | apollo | ✓ | — | — | — | △ | ✓ elasticlunr | MathJax | ✓ giscus | Playwright 视觉回归＋Lighthouse CI＋Nix | GH Actions |
 | adidoks | ✓ | ✓ 4 类 | — | △ | ✓（fi） | ✓ elasticlunr | KaTeX/MathJax | — | 弱 | Netlify |
@@ -223,7 +223,7 @@
 - README 明确列出可覆盖的 Tera blocks（`title`／`description`／`extra_head`／`header`／`content`），把「怎么改主题」变成契约而不是读源码。
 - 页面级 `extra.in_header` 控制首页导航项；首页 20 篇最近文章＋按年归档。
 
-**even／book／hyde／zola.386（官方老主题）—— 可借小件与反模式**
+**even／book／hyde（官方老主题）与 zola.386 —— 可借小件与反模式**
 
 - even：`templates/shortcodes/katex.html`（0.23 后失效）、`templates/toc.html` 思路、slideout 移动导航；反模式：CDN 加载 KaTeX 0.10.0（旧版）与 cdnjs slideout（无 SRI），第三方 CDN 成为可用性单点。
 - book：mdbook 风格搜索摘要（`static/book.js` 的 `makeTeaser` 加权窗口）；侧栏折叠；反模式：搜索索引写死 `search_index.en.js`。
@@ -354,7 +354,7 @@
 **R-06 用原生 `hidden` 取代 `extra.hidden`（P0，含一个主版本兼容读）**
 
 - 问题：`section.html` 用 `p.extra?.hidden` 过滤列表；`sitemap.xml` 另行处理 `extra.stub/noindex`。自造字段不会自动把页面排除出 sitemap／search／feeds。
-- 依据：Zola `content/page.md`（`hidden = false`）；CHANGELOG 0.23（「Add `hidden` property to pages and section to avoid including them in sections/subsections」）；`templates/pages-sections.md` 注明 `hidden` 页面不进 sitemap／search／feeds。
+- 依据：Zola `content/page.md`（`hidden = false`，注释明示不进 section 列表／sitemap／search／feeds）；CHANGELOG 0.23（「Add `hidden` property to pages and section to avoid including them in sections/subsections」）。
 - 方案：模板条件改为 `p.hidden or p.extra?.hidden`（兼容旧内容）；构建器新写 `hidden = true`；保留 `extra.hidden` 读取到下一个主版本，`MIGRATION-4.0`（或下个主版本）声明移除；`sitemap.xml` 保留对 `stub/noindex` 的处理（原生不覆盖这两个语义）。
 - 兼容性：行为（新内容字段变化，旧内容仍生效）。
 - 风险：`hidden` 的「不进 sitemap」与 `noindex` 的「可访问但告知不索引」语义不同——`stub` 页要保留可访问，**不要**改成 `hidden`；只有「不该出现在列表里」的页才用 `hidden`。需在迁移说明写清两者边界。
