@@ -42,34 +42,53 @@
 | ---- | ---- |
 | 开工基点 | `c1003452`（`git log -1`，工作树干净） |
 | 临时审计目录 | `C:\Users\ykla\AppData\Local\Temp\zola-audit-20261226`（仓库外） |
-| 拉取方式 | `codeload.github.com` tarball（`curl`）；单文件走 `cdn.jsdelivr.net/gh`；`codeberg.org` 归档未取（见 §1.3） |
+| 拉取方式 | 第一轮：`codeload.github.com` tarball；单文件走 `cdn.jsdelivr.net/gh`。第二轮（§10）：`git ls-remote` 取分支与 SHA，`codeload`／`codeberg.org`／`gitlab.com` 归档＋jsdelivr 补件；官方画廊 `getzola/themes` 清单与 `generate_docs.py` |
 | 新手段 | 无（只读网络拉取 + 文档产出；不向仓库引入脚本／工具链，不需 §10 试金石） |
-| 工具链限制 | 本机网络出口约 14–20 KB/s 且有长连接停滞，大仓 tarball 有截断（见 §1.3） |
+| 工具链限制 | 本机网络出口约 14–20 KB/s 且有长连接停滞（第一轮 tarball 截断，第二轮用停滞检测＋重试＋单文件补取解决，见 §10.1） |
+| 版本 | 第一轮 2026-12-26；第二轮（§10 完整审计＋画廊合规）2026-12-26 |
 
 ## 1 审计样本与方法
 
-### 1.1 样本总表
+### 1.1 样本总表（第二轮完整版，2026-12-26）
 
-分支为拉取时的默认分支（`main` 或 `master`，见来源 URL 末段）；文件数为解包后实测；`min_version` 取自各主题 `theme.toml`。
+> 第一轮 14 款后，按用户指令补全 §1.3 全部缺口：**32 款主题**全部拉取完整源码、记录分支与 commit 哈希、并逐款执行 `zola build`（本机 zola 0.23.6）。样本全部来自官方画廊 `getzola/themes` 的 163 个子模块清单（`themes.csv`）与 Zola 官方组织仓库；「构建」列 `ok`＝`zola build -o <tmp> --force` 成功，`fail`＝失败（原因归类见 §10.2）。
 
-| # | 主题 | 仓库（官方目录条目所指） | 许可 | `min_version` | 文件数 | 拉取状态 |
-| --- | ---- | ---- | ---- | ---- | ---- | ---- |
-| 1 | tabi | `welpo/tabi` | MIT | 0.23.6 | 246（截断）＋13 个关键文件单独取 | 部分（文档、配置、CI、模板关键件齐） |
-| 2 | abridge | `Jieiku/abridge` | MIT | 0.23.6 | 320 | 完整 |
-| 3 | apollo | `not-matthias/apollo` | MIT | 0.14.0（元数据过期，见 §3.3） | 235 | 完整 |
-| 4 | adidoks | `aaranxu/adidoks` | MIT | 0.15.0 | 283 | 完整 |
-| 5 | linkita | `salif/linkita` | MIT | 0.23.6 | 195 | 完整 |
-| 6 | kita | `st1020/kita` | MIT | 0.23.6 | 80 | 完整 |
-| 7 | xuan | `jhq223/xuan` | MIT | 0.23.6 | 132 | 完整 |
-| 8 | hook | `InputUsername/zola-hook` | MIT | 0.23.0 | 25 | 完整 |
-| 9 | even | `getzola/even` | MIT | 0.17.0 | 45 | 完整 |
-| 10 | book | `getzola/book` | MIT | 0.17.0 | 29 | 完整 |
-| 11 | hyde | `getzola/hyde` | MIT | 0.11.0 | 16 | 完整 |
-| 12 | zola.386 | `lopes/zola.386` | MIT | 0.10.1 | 80 | 完整 |
-| 13 | after-dark | `getzola/after-dark` | 未取到（截断） | 未取到 | 10（仅 README、config、content） | 部分 |
-| 14 | duckquill | `codeberg.org/daudix/duckquill` | 未取 | 未取 | 0 | 未取（codeberg 归档未下载；xuan 是其二次开发，已覆盖其设计线） |
+| # | 主题 | 仓库 | 许可 | `min_version` | 文件数 | 分支@SHA | 构建 |
+| --- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 1 | tabi | `welpo/tabi` | MIT | 0.23.6 | 556 | main@095b4f36 | ok |
+| 2 | abridge | `Jieiku/abridge` | MIT | 0.23.6 | 320 | master@ef81556c | ok |
+| 3 | apollo | `not-matthias/apollo` | MIT | 0.14.0 | 237 | main@31e30e27 | ok |
+| 4 | adidoks | `aaranxu/adidoks` | MIT | 0.15.0 | 283 | main@5c698271 | fail |
+| 5 | linkita | `salif/linkita` | MIT | 0.23.6 | 195 | main@21bf5120 | ok |
+| 6 | kita | `st1020/kita` | MIT | 0.23.6 | 80 | main@46e497df | fail |
+| 7 | xuan | `jhq223/xuan` | MIT | 0.23.6 | 132 | main@e0a85313 | ok |
+| 8 | hook | `InputUsername/zola-hook` | MIT | 0.23.0 | 25 | main@0d318155 | ok |
+| 9 | even | `getzola/even` | MIT | 0.17.0 | 45 | master@994bfdb4 | fail |
+| 10 | book | `getzola/book` | MIT | 0.17.0 | 29 | master@4d4c44d8 | fail |
+| 11 | hyde | `getzola/hyde` | MIT | 0.11.0 | 16 | master@fe9cd5a2 | fail |
+| 12 | zola.386 | `lopes/zola.386` | MIT | 0.10.1 | 80 | master@0efe65d9 | fail |
+| 13 | after-dark | `getzola/after-dark` | MIT | 0.19.1 | 36 | master@92f883ac | fail |
+| 14 | duckquill | `codeberg.org/daudix/duckquill` | MIT | 0.23.0 | 158 | main@6b9fe6ae | fail |
+| 15 | serene | `isunjn/serene` | MIT | 0.23.4 | 57 | main@96cbbbf7 | ok |
+| 16 | still | `wjianbo/zola-theme-still` | MIT | 0.22.0 | 20 | main@8396636a | ok |
+| 17 | nivis | `Resorie/zola-theme-nivis` | MIT | 0.23.4 | 67 | master@e898dba5 | ok |
+| 18 | zolarwind | `thomasweitzel/zolarwind` | MIT | 0.23.5 | 180 | main@d6714f8d | ok |
+| 19 | archie-zola | `XXXMrG/archie-zola` | MIT | 0.23.4 | 59 | main@e9bfd022 | ok |
+| 20 | void | `1eedaegon/zola-theme-void` | MIT | 0.23.0 | 69 | main@8a2f0ec0 | ok |
+| 21 | docsascode | `codeandmedia/zola_docsascode_theme` | MIT | 0.10.0 | 76 | master@a968766e | fail |
+| 22 | just-the-docs | `jakeswenson/zola-just-the-docs` | MIT | 0.11.0 | 67 | master@652a6e82 | fail |
+| 23 | MATbook | `srliu3264/MATbook` | MIT | v1.0 | 52 | main@389ce0a3 | ok |
+| 24 | wiki-like | `aterenin/wiki-like` | MIT | 0.23.0 | 28 | main@0abbab1e | ok |
+| 25 | academic-paper | `aterenin/academic-paper` | MIT | 0.23.0 | 32 | main@f35795b3 | ok |
+| 26 | papermod_2 | `dawnandrew100/zola-theme-papermod-2` | MIT | 0.4.0 | 48 | master@22315046 | fail |
+| 27 | volks-typo | `gitlab.com/tisgoud/zola-volks-typo-theme` | MIT | 0.23.0 | 111 | main@6a748da2 | ok |
+| 28 | suckless | `enzv/zola-suckless-theme` | MIT | 0.22.0 | 49 | main@2bbe404e | fail |
+| 29 | jiaxiang | `iWangJiaxiang/zola-theme-jiaxiang.wang` | AGPL | 0.19.2 | 536 | main@8e911092 | fail |
+| 30 | DeepThought | `RatanShreshtha/DeepThought` | MIT | 0.23.0 | 144 | main@b1f5027a | ok |
+| 31 | anemone | `Speyll/anemone` | GPL-3.0 | 0.23.5 | 38 | main@23fd554d | ok |
+| 32 | hermit | `VersBinarii/hermit_zola` | MIT | 0.4.0 | 30 | master@94faef22 | fail |
 
-> 说明：样本选择以官方主题目录（`getzola/zola` 仓 `docs/content/themes/*/index.md` 的 `repository` 字段）为准，叠加 Zola 官方组织仓库（after-dark／book／even／hyde）。**完整审计 11 款**（#2–#12），**基本完整 1 款**（#1 tabi：文档、配置、CI、关键模板齐），部分 1 款（#13 after-dark），未取 1 款（#14 duckquill）；满足「≥10 款」要求。
+> 说明：文件数为解包后实测（含内容与静态资源）；`min_version` 为各主题 `theme.toml` 自述值，未必与 0.23.6 兼容（见 §10.2）；SHA 为 2026-12-26 查询的 HEAD。`abridge` 批量跑时曾出现一次瞬时失败，单跑复测通过（3.0 s），按 `ok` 计。构建合计 **18 ok / 14 fail**。
 
 ### 1.2 Zola 本体审计材料
 
@@ -77,18 +96,24 @@
 | ---- | ---- | ---- |
 | 变更日志（0.17→0.23.6） | `getzola/zola@master/CHANGELOG.md` | `zola-src/CHANGELOG.md` |
 | 文档 60 篇 | `docs/content/documentation/**/*.md` | `zola-src/docs/content/documentation/` |
+| 全量源码 188 文件（第二轮补齐） | `components/**`、`src/**`、`crates/**`（经 jsdelivr 单文件拉取，0 失败） | `zola-src/components/`、`zola-src/src/`、`zola-src/crates/` |
 | 内建模板 | `components/templates/src/builtins/*`（atom／rss／sitemap／robots／anchor-link 等） | `zola-src/components/templates/src/builtins/` |
 | 配置定义 | `components/config/src/config/{mod,markup,languages,link_checker,search}.rs` | 同上目录 |
 | 模板函数与过滤器 | `components/templates/src/{lib.rs,functions/*,filters/*}` | 同上目录 |
-| serve 注入逻辑 | `components/site/src/lib.rs` L646–654（live reload 注入） | `%TEMP%\zola_site_lib.rs` |
+| serve 注入逻辑 | `components/site/src/lib.rs` L646–654（live reload 注入） | `zola-src/components/site/src/lib.rs` |
 | 全仓文件清单 | GitHub Trees API（`zola-tree.json`，771 条） | 临时目录 |
+| 画廊清单与生成器 | `getzola/themes`：`.gitmodules`（163 条）、`generate_docs.py`、CI 工作流 | `gallery/`（`themes.csv`、`generate_docs.py`） |
 
-### 1.3 局限与未覆盖
+### 1.3 第一轮局限与第二轮完成情况
 
-1. **网络截断**：`getzola/zola`、`getzola/after-dark`、`welpo/tabi` 的完整 tarball 在 5–14 MB 处截断（`tar -tzf` 报 `Truncated input file`）。tabi 另取 13 个关键模板文件（`templates/base.html`、`partials/{header,content_security_policy,footer}.html`、`page.html`、`atom.xml`、`sitemap.xml`、`theme.toml` 等）补足；after-dark 仅到 README／`config.toml`／示例内容。Zola 本体以文档＋关键源码为准，未通读全部 Rust 源码。
-2. **未取样本**：duckquill（codeberg 归档未下载）；serene／still／nivis／zolarwind／archie-zola／void 等因仓库路径或分支探测失败未取（不影响 ≥10 款结论）。
-3. **未运行构建**：本次只读源码与文档，没有对各主题执行 `zola build`；涉及「行为」的结论以源码静态阅读与官方文档为准，建议实现时以 fixture 实测（文中标「需实测」）。
-4. **时间点**：所有结论对应 2026-12-26 拉取的分支头；tarball 不含 `.git`，未记录 commit 哈希，复现需以同日分支头为准。
+| 第一轮局限（原 §1.3） | 第二轮完成情况（2026-12-26） | 证据 |
+| ---- | ---- | ---- |
+| 1. 网络截断：`zola`／`after-dark`／`tabi` 的 tarball 在 5–14 MB 处截断 | **已解决**：Zola 全量源码 188 文件补齐；tabi 全量（`templates/` 95 文件、`i18n/`、`static/` 150 文件、`sass/` 39 文件、`content/` 补 27 个缺失文件），`zola build` 通过（79 页，2.7 s）；after-dark 全量 29 文件（templates／sass／static／theme.toml／config.toml），构建失败（`highlight_code` 旧键） | `zola-src/`、`ex/tabi/tabi-main/`、`ex/after-dark/after-dark-master/` |
+| 2. 未取样本：duckquill、serene、still、nivis、zolarwind、archie-zola、void 等 | **已解决**：新增 18 款全部取齐（含 codeberg 的 duckquill、gitlab 的 volks-typo、wiki-like、MATbook、academic-paper、DeepThought、anemone、hermit、docsascode、just-the-docs、papermod_2、suckless、jiaxiang），总计 32 款 | `ex2/` 各目录、`t2/*.tar.gz` |
+| 3. 未运行构建 | **已解决**：32 款逐款 `zola build -o <tmp> --force`（zola 0.23.6），18 ok／14 fail，失败原因归类见 §10.2 | `buildcheck2.csv` |
+| 4. 未记录 commit 哈希 | **已解决**：32 款均记录「分支@SHA」（`orig-sha.csv`、`fetch6/fetch7` 日志），已并入 §1.1 表 | `orig-sha.csv` |
+
+**残留局限（第二轮后）**：① 仅用 zola 0.23.6 一个版本构建，未逐版本复现旧主题的「当年可构建」；② 未对每款主题跑 `zola check`／链接检查（仅构建）；③ 未构建画廊站点本身（仅对我方主题跑了官方 `generate_docs.py`，见 §10.5）；④ 主题审计以源码与文档静态阅读为主，未逐款做浏览器实测。
 
 ## 2 Zola 0.23.6 官方能力盘点
 
@@ -650,12 +675,12 @@ zola-audit-20261226/
 | 我方 | `zola-sep/templates/partials/{csp,head,head-assets}.html`、`templates/base.html`、`templates/section.html`、`templates/presets/sep-cn/page-meta.html`、`static/js/copy-code.js`、`.github/actions/site-build/action.yml`、`.github/workflows/*.yml` | 现状与缺口 |
 | 我方 | `taophilosophy.github.io/zola.toml`、`.github/workflows/deploy.yml` | 生产站配置与部署链 |
 
-### 8.3 未覆盖／需实测清单
+### 8.3 未覆盖／需实测清单（第一轮记录，第二轮已补全，见 §10）
 
-1. tabi 的 `templates/partials/{header,footer}.html`、`templates/atom.xml` 已取；其余模板（`templates/shortcodes` 迁移后的组件全集）未取全。
-2. after-dark 完整模板未取到（截断），其特性仅据 README。
-3. duckquill 未取（xuan 为其二次开发，设计线已覆盖）。
-4. 需实测项：R-05（`copy` 属性取值形态）、R-07（模板期 `backlinks` 非空）、R-09（feed 内相对链接与体积）、R-11（MathJax 4 对 `style-src` 的最小需求）、R-12（serve 热重载）、R-13（`zola check` 在 4000+ 页的耗时）、R-21（`ignored_static` glob 语义）、R-23（构建时间与磁盘）。
+1. ~~tabi 模板未取全~~ → 第二轮已取全（templates 95 文件、static 150、sass 39、i18n、content 补齐）并构建通过（§10.1）。
+2. ~~after-dark 完整模板未取到~~ → 第二轮已取全（29 文件），构建失败（`highlight_code` 旧键，§10.2）。
+3. ~~duckquill 未取~~ → 第二轮已取（codeberg，158 文件），构建失败（`@/` 缺失译文链接，§10.2）。
+4. 仍需实测项：R-05（`copy` 属性取值形态）、R-07（模板期 `backlinks` 非空；void／duckquill／xuan 已在模板里用 `page.backlinks`，可作先例参考）、R-09（feed 内相对链接与体积）、R-11（MathJax 4 对 `style-src` 的最小需求）、R-12（serve 热重载）、R-13（`zola check` 在 4000+ 页的耗时）、R-21（`ignored_static` glob 语义）、R-23（构建时间与磁盘）。
 
 ## 9 决策记录（2026-12-26 用户裁定）
 
@@ -671,6 +696,102 @@ zola-audit-20261226/
 | 8 | 承接方式 | **只出任务清单**（`tasks.md`；本轮不改代码，执行另排；不并入 073／085） | T-00 |
 
 > 裁定落纸于 `tasks.md` §0；任务拆分见同文件 W1–W6。
+
+### 9.1 第二轮裁定（2026-12-26，用户 4 项作答）
+
+| # | 决策 | 裁定 |
+| --- | ---- | ---- |
+| 1 | 官方画廊提交 | **本地达标即可**（换 2000×1000 截图＋官方 `generate_docs.py` 本地跑通；不向 getzola/themes 提 PR） |
+| 2 | 截图方式 | **Chrome headless 自动截取**；实际截演示站 `/manual/chapter-one/` 文档页（首页内容过少、不具代表性，且旧截图同为文档页三栏） |
+| 3 | 样本规模 | **扩到约 30 款**：实取 32 款（原 14 ＋ 新 18） |
+| 4 | 修订方式 | **就地修订 086**（本节与 §10） |
+
+## 10 第二轮完整审计补遗（2026-12-26）
+
+### 10.1 范围与手段
+
+- 样本：32 款（§1.1），全部来自官方画廊 `getzola/themes` 的 163 条子模块清单（`themes.csv`）与 Zola 官方组织仓库；每款记录「分支@SHA」。
+- Zola 本体：源码 188 文件补齐（`components/**`、`src/**`、`crates/**`，经 jsdelivr 单文件拉取，0 失败）；文档 60 篇、CHANGELOG、Trees 清单 771 条。
+- 拉取：`git ls-remote --symref` 取默认分支与 SHA → `codeload`（GitHub）／`codeberg.org`／`gitlab.com` 归档 tarball（带停滞检测与重试）；大仓/缺件用 jsdelivr 按树补单文件（tabi 的 templates／i18n／static／sass／content 缺失件、after-dark、zola 源码）。
+- 构建：32 款逐款 `zola build -o <tmp> --force`（zola 0.23.6，Windows 本机）。
+- 残留局限见 §1.3 末尾。
+
+### 10.2 构建普查（32 款，zola 0.23.6）
+
+**结果：18 ok／14 fail（56% 可在最新 Zola 构建）**。失败原因归类：
+
+| 失败类别 | 主题 | zola 报错（摘） |
+| ---- | ---- | ---- |
+| 旧配置键 `generate_feed`（0.19 改名 `generate_feeds`，0.23 移除） | adidoks、even、hyde | `unknown field generate_feed` |
+| 旧配置键 `highlight_code`（0.22 移入 `[markdown.highlighting]`） | after-dark、docsascode、just-the-docs、papermod_2 | `unknown field highlight_code` |
+| 旧配置键 `generate_rss` | zola.386 | `unknown field generate_rss` |
+| 旧配置键 `extra_syntaxes`／`extra_syntaxes_and_themes`（0.22 改 `extra_grammars`／`extra_themes`） | hermit、jiaxiang | `unknown field extra_syntaxes` |
+| Tera 2 移除 `filter` 过滤器 | book | `error: Unknown filter filter` |
+| Tera 2 测试函数须命名参数 | suckless | `Found string but expected identifier`（`is starting_with("/")` 应写 `pat="/"`） |
+| `@/` 内部链接严格校验（缺失译文文件即报错） | duckquill | `could not resolve URL for link @/blog/_index.ar.md`（demo 只有默认语言内容） |
+| `load_data` 路径解析（组件内读同目录资产） | kita | `load_data: …Van_de_Graaf_canon_in_book_design.svg doesn't exist` |
+
+**结论与启示**
+
+1. **画廊收录 ≠ 可在最新 Zola 构建**：32 款中 14 款（44%）在 0.23.6 失败，主因是 0.22／0.23 的配置键改名与 Tera 2 迁移未跟进（不是主题坏，是未维护）。
+2. **`min_version` 自述值不可信**：papermod_2／hermit 写 0.4.0、docsascode 0.10.0、just-the-docs 0.11.0、adidoks 0.15.0、zola.386 0.10.1 均与 0.23 语法脱节；MATbook 写 `v1.0`（非 semver）。
+3. **我方相对优势**：`min_version = 0.23.6` 与实际一致；每次 PR 用钉版 Zola 构建（`gates.yml`）＋周巡检最新 Zola（`compat.yml`，失败自动开 issue）；T-09（R-18）再把 `min_version` 与安装版本做机器断言。
+4. **新增建议 R-34**：把本节 8 类失败整理为「0.23 迁移常见错」对照表写入主题文档，帮助从旧主题/旧站点迁移的用户。
+
+### 10.3 新增 18 款主题亮点（简表）
+
+| 主题 | 构建 | 可借鉴点（证据） |
+| ---- | ---- | ---- |
+| serene | ok | Tera 2 组件化（`_components/{seo,prose,collection}.html`）；`collection` 组件从 TOML 读数据渲染卡片/画廊；**注释点明正文内组件输出须 markdown-safe（无空行、无 4 空格缩进）**；`zola.toml.example`、`USAGE.md`、`CHANGELOG.md` |
+| still | ok | 极简 4 模板（base/index/page/section）；min 0.22；feed link 支持 |
+| nivis | ok | `_search_assets.html` 按 `build_search_index` 条件加载搜索脚本；`atom.xml`＋`feed.json`；MathJax；`shortcodes/{collapse,image}.html`；置顶帖 |
+| zolarwind | ok | **GDPR-clean by default**（零第三方请求、无 cookie）；Tailwind＋Node 构建；KaTeX／Mermaid；**MiniSearch 搜索页**（分页/窗口/无结果文案走 data-* 属性）；series 导航（`extra.series_order` 排序、缺失回退日期）；Artalk 自托管评论；JSON-LD `BlogPosting`；`sitemap.xml` 覆盖；`highlight-css.html` |
+| archie-zola | ok | 博客主题；README 含迁移、故障排查章节 |
+| void | ok | **「无脚本文件、无 web 字体」**；`see_also.html` 用 **`page.backlinks` ＋ 标签权重（1000/持有数）** 算「相关笔记」（显式 related 优先）；series；搜索页；JSON-LD；`sitemap.xml` 覆盖 |
+| duckquill | fail | 组件丰富（alert／crt／image／mastodon／translate／video／youtube／vimeo）；CSP 承 tabi；`favicon.html`；comments；多语言 i18n；`typos.toml` 拼写检查配置；`.editorconfig` |
+| docsascode | fail | docs-as-code 主题：`authors`／`tags` taxonomy、`search.html`、`macro.html`；min 0.10.0（旧） |
+| just-the-docs | fail | Jekyll Just-the-Docs 移植：`macros/{nav,toc,head,anchor_headings}.html`；min 0.11.0（旧） |
+| MATbook | ok | 数学教材主题；`min_version = "v1.0"`（非 semver） |
+| wiki-like | ok | 维基风格；0.23.0 |
+| academic-paper | ok | 学术论文版式；0.23.0 |
+| papermod_2 | fail | PaperMod 移植（fork；`homepage` 指回原仓）；min 0.4.0（旧） |
+| volks-typo | ok | 包豪斯／工业排版；`.gitlab-ci.yml`、`CHANGELOG.md`；0.23.0 |
+| suckless | fail | 极简；Tera 2 位置参数报错（`is starting_with("/")`） |
+| jiaxiang | fail | **AGPL 许可**（与 MIT 生态不同，复用需注意）；536 文件；min 0.19.2 |
+| DeepThought | ok | 文档主题；SRI 14 处；`zola_version` 输出 |
+| anemone | ok | **GPL-3.0**；0.23.5 |
+| hermit | fail | min 0.4.0（旧）；`extra_syntaxes` 旧键 |
+
+### 10.4 第二轮新增／强化建议
+
+| 编号 | 建议 | 优先级 | 依据与方案 |
+| ---- | ---- | ---- | ---- |
+| R-31 | 内容组件「markdown-safe」约束写入文档＋fixture | P1 | serene `_components/collection.html` 注释：正文内 Tera 组件先求值再进 markdown，输出不得含空行与 4 空格缩进；我方 `templates/components/content.html` 的 badge/image/figure 需在 `docs/reference.md`「正文约定」写明，并加「多行/缩进调用」fixture |
+| R-32 | R-07 增强：backlinks 加权「相关条目」 | P2 | void `partials/see_also.html`：显式 related ＞ `page.backlinks` ＞ 共享标签权重；SEP 可用「卷/分类」权重；R-07 先做纯 backlinks，再评估加权 |
+| R-33 | 画廊合规自检纳入发布流程 | P1（本轮已部分完成） | 官方 `generate_docs.py` 四项硬检查（README、screenshot、theme.toml 必需字段、`{zola,config}.toml`＋最新 Zola 构建）；本轮已本地跑通并换 2000×1000 截图（§10.5），建议在 release 检查清单固化 |
+| R-34 | 「Zola 0.23 迁移常见错」对照表 | P2 | §10.2 的 8 类失败：配置键改名 4 类、Tera 2 语法 2 类、`@/` 严格校验、`load_data` 路径；写进主题文档，帮助迁移者 |
+| R-35 | `get_url(path="@/…")` 字面量检查 | P2 | duckquill 因 `@/blog/_index.ar.md` 缺失在 0.23.6 直接失败；建议 `sepctl theme-contract` 增「模板中 `@/` 字面量必须存在」检查（我方当前 0 处硬编码，作防回归） |
+| R-36 | 演示站「配置语言必须有内容」断言 | P1 | duckquill 配置 7 种语言但 demo 只有默认语言内容导致构建失败；我方 zh/en 齐全，建议 `fixtures`/`install-check` 增「`config.languages` 每种语言至少 1 个页面」断言 |
+
+> 第二轮未发现需要推翻第一轮结论的证据；第一轮 30 条建议与 8 项裁定全部维持。新增 6 条（R-31～R-36）已同步登记到 `tasks.md`（T-30～T-35）。
+
+### 10.5 画廊合规（zola-sep 对 getzola/themes 全部要求）
+
+要求来源：`getzola/themes` 的 `generate_docs.py`（机器检查）、`.github/workflows/{ci,generate}.yml`（CI 以最新 Zola 跑生成器）、Zola 文档 `themes/creating-a-theme.md`（文档要求）。
+
+| 要求 | 来源 | 我方现状 | 状态 |
+| ---- | ---- | ---- | ---- |
+| `README.md`（不区分大小写） | generate_docs.py L179 | 有（10 KB，含安装／配置／特性／文档链接） | ✓ |
+| `screenshot.png`（不区分大小写，约 2000×1000） | L184；creating-a-theme.md | 有；本轮由 1600×1000 改为 **2000×1000**（演示站 `/manual/chapter-one/` 文档页，Chrome headless 截取，80,948 字节） | ✓ |
+| `theme.toml` 可解析且含 `name`／`description`／`min_version`／`license`／`author.name` | L67–73、L133–146、L195–200 | 全有（另有 `tags`／`homepage`／`demo`／`author.homepage`） | ✓ |
+| 根目录有 `zola.toml` 或 `config.toml`，默认站点可构建 | L202–211 | `zola.toml` ＋ `content/`（41 个受控文件），`zola build` 通过（1.1 s） | ✓ |
+| 用最新 Zola `zola build -o <tmp> --force` 成功 | L24–35、L207 | 本机 zola 0.23.6 通过 | ✓ |
+| 文档要求：README 详尽、质量可靠 | creating-a-theme.md | README ＋ `content/docs` 六篇 ＋ 演示站 | ✓ |
+| 作为子模块加入 `getzola/themes` 并发 PR | README；generate.yml | **按用户裁定：只做本地达标，不提 PR** | 未做（裁定） |
+
+本地验证：在临时目录用官方 `generate_docs.py`（Python 3.15＋`toml==0.10.2`）跑我方主题，输出 `Themes successfully processed: 1 / Themes with errors: 0 / Themes excluded: 0`，生成的 `index.md` front matter 字段齐全（`title`／`description`／`date`／`taxonomies.theme-tags`／`extra.{created,updated,repository,homepage,minimum_version,license,demo,author}`）。
+
+改动落点：`zola-sep` 提交 `0c60fac`（`screenshot.png` 换 2000×1000、`CHANGELOG.md` 记「画廊合规」）；主题仓 gates（windows 腿，除 browser）16／16 绿。
 
 ---
 

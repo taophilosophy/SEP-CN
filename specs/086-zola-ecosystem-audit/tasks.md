@@ -93,6 +93,19 @@
 | 处置 | 壳仓 `zola.toml` 已 `git checkout` 回滚（工作树干净，未提交）；本轮不实施 |
 | 结论 | T-01 置 `blocked`，前置＝把 `zh/d/digital-art.md:19` 的 `plaintext` 改为 `text`（与 en 对齐）或加 `extra_grammars`；属内容仓另批改动，改后重跑全站构建看是否还有其它未知语言 |
 
+## G-2 第二轮完整审计与画廊合规（2026-12-26）
+
+| ID | 任务 | 产出 | 验收 | 状态 |
+| ---- | ---- | ---- | ---- | ---- |
+| T-00b | §1.3 全部缺口补全＋建议书就地修订（§10） | 32 款主题完整源码＋分支@SHA＋逐款构建（18 ok／14 fail）；Zola 源码 188 文件补齐；`spec.md` §1.1／§1.2／§1.3／§8.3／§9.1／§10 | 表内 32 行齐全；失败归类 8 类可回源；`sep check --all` 29／29 | done（2026-12-26） |
+| T-00c | 画廊合规（本地达标） | `zola-sep` 提交 `0c60fac`：`screenshot.png` 1600×1000 → 2000×1000（演示站 `/manual/chapter-one/` Chrome headless 截取）、`CHANGELOG.md` 记「画廊合规」；官方 `generate_docs.py` 本地跑通（1 主题／0 错误／0 排除） | 主题仓 gates windows 腿（除 browser）16／16 绿；`git log origin/main..main` 为空 | done（2026-12-26） |
+| T-30 | 内容组件 markdown-safe 约束（R-31） | `docs/reference.md`「正文约定」补约束；fixture 加多行/缩进调用 | fixture 断言输出仍为合法 markdown 结构 | pending |
+| T-31 | backlinks 加权「相关条目」（R-32） | 并入 T-11 设计；先纯 backlinks，再评估标签/卷权重 | 同 T-11 | pending |
+| T-32 | 画廊合规自检纳入发布流程（R-33） | release 检查清单／可选 CI job：README、screenshot 2000×1000、theme.toml 必需字段、`{zola,config}.toml`、最新 Zola `zola build` | 检查可复跑；失败即红 | pending |
+| T-33 | 「0.23 迁移常见错」对照表（R-34） | 主题文档新增迁移对照表（§10.2 八类） | 文档段落；链接可回源 | pending |
+| T-34 | `@/` 字面量检查（R-35） | `sepctl theme-contract` 增「模板中 `@/` 字面量必须存在」检查 | 故意写缺失路径即红；当前 0 处硬编码不误报 | pending |
+| T-35 | 演示站语言内容完整性断言（R-36） | `fixtures`／`install-check` 增「`config.languages` 每种语言至少 1 个页面」 | 缺语言内容即红；演示站 zh/en 通过 | pending |
+
 ## H 已知限制与执行前必读
 
 1. **需实测清单**（执行时先验证再改模板）：T-01 已实测（§G-1，阻断）；T-05 `copy` 属性取值形态；T-11 页面模板期 `backlinks` 非空；T-13 feed 内相对链接与体积；T-16 MathJax 4 对 `style-src` 的最小需求；T-06 serve 热重载；T-07 `zola check` 在 4000+ 页耗时；T-21 `ignored_static` glob 语义；T-22 构建时长与磁盘。
