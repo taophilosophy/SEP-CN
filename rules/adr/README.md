@@ -169,3 +169,4 @@
 | [0134](0134-LLVM原生工具链与MSVC淘汰.md) | LLVM 原生工具链与 MSVC 淘汰（Windows 目标 `x86_64-pc-windows-gnullvm`＋llvm-mingw clang／lld；禁 MSVC、禁 GNU 工具；铁律入 `rules/05/rust-engineering.md` R2.5／R2.6） | accepted |
 | [0133](0133-markdownlint冻结面与fix适用范围死规定.md) | markdownlint 冻结面与 `--fix` 适用范围死规定（补充 ADR-0121／0062／0132／0120；冻结面不入 globs、禁批量 `--fix`、参考译文目录 `translations/`） | accepted |
 | [0135](0135-CI连红防线开工查CI与黄金回放入门禁.md) | CI 连红防线：开工查 main 的 CI 结论、红则先修红；`sep check golden` 入门禁矩阵（本地 `--all` 与 CI 同源，30 门）；回放标志线程局部与递归守卫 | accepted |
+| [0136](0136-I组并行只读裁定常设授权.md) | 073-I 组并行只读裁定的常设授权（修订 ADR-0034 适用边界：只读裁定可派子代理，写库仍主代理单线程并逐条核对，073 关闭即失效） | accepted |
