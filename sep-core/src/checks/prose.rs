@@ -227,11 +227,47 @@ pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
             continue;
         }
         if line.starts_with('|') {
+            if is_table_separator(line) {
+                continue;
+            }
+            for cell in table_cells(line) {
+                if !cell.trim().is_empty() {
+                    check_line(rel, lineno + 1, cell, &mut issues);
+                }
+            }
+            continue;
+        }
+        if let Some(body) = footnote_body(line) {
+            if !body.is_empty() {
+                check_line(rel, lineno + 1, body, &mut issues);
+            }
             continue;
         }
         check_line(rel, lineno + 1, line, &mut issues);
     }
     issues
+}
+
+fn table_cells(line: &str) -> Vec<&str> {
+    line.trim().trim_matches('|').split('|').map(str::trim).collect()
+}
+
+fn is_table_separator(line: &str) -> bool {
+    let cells = table_cells(line);
+    !cells.is_empty()
+        && cells
+            .iter()
+            .all(|c| c.is_empty() || c.chars().all(|ch| ch == '-' || ch == ':' || ch.is_whitespace()))
+        && cells.iter().any(|c| c.contains('-'))
+}
+
+fn footnote_body(line: &str) -> Option<&str> {
+    let t = line.trim_start();
+    if !t.starts_with("[^") {
+        return None;
+    }
+    let idx = t.find("]:")?;
+    Some(t[idx + 2..].trim())
 }
 
 #[cfg(test)]
@@ -277,5 +313,39 @@ mod tests {
         let env = run(Path::new("."), &["definitely/not/here.md".to_string()], false);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         assert!(!env.errors.is_empty());
+    }
+
+    fn file_rules(tag: &str, text: &str) -> Vec<&'static str> {
+        let root = std::env::temp_dir().join(format!("sep-prose-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        let p = root.join("sample.md");
+        std::fs::write(&p, text).unwrap();
+        let issues = check_file(&p, "sample.md");
+        let _ = std::fs::remove_dir_all(&root);
+        issues.into_iter().map(|i| i.rule).collect()
+    }
+
+    #[test]
+    fn table_cell_is_scanned() {
+        let mut row = String::from("| ");
+        for _ in 0..10 {
+            row.push_str("这是用于测试长句阈值的汉语片段");
+        }
+        row.push_str(" |");
+        let found = file_rules("table-cell", &format!("# 样本\n\n{row}\n"));
+        assert!(found.contains(&"long-sentence"), "{found:?}");
+    }
+
+    #[test]
+    fn footnote_definition_is_scanned() {
+        let found = file_rules("footnote", "# 样本\n\n[^note-1]: 存在着一个长期争论的问题。\n");
+        assert!(found.contains(&"exists-there"), "{found:?}");
+    }
+
+    #[test]
+    fn table_separator_is_not_scanned() {
+        let found = file_rules("table-sep", "# 样本\n\n| 表头 | 表头 |\n| --- | :---: |\n");
+        assert!(found.is_empty(), "{found:?}");
     }
 }

@@ -8,7 +8,8 @@ use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
-use std::collections::BTreeMap;
+use sha2::{Digest, Sha256};
+use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
@@ -180,17 +181,35 @@ fn scan(root: &Path, path: &Path, rel: &str) -> (String, Vec<Issue>) {
     (slug, issues)
 }
 
-fn save(root: &Path, slug: &str, issues: &[Issue]) {
+fn save(root: &Path, slug: &str, issues: &[Value], text_sha256: &str) {
     let dir = root.join("state").join("axis");
     let _ = fs::create_dir_all(&dir);
-    let data = json!({"schema": "grammar-report/v1", "slug": slug, "issues": issues});
+    let data = json!({
+        "schema": "grammar-report/v2",
+        "slug": slug,
+        "text_sha256": text_sha256,
+        "issues": issues
+    });
     let path = state_path(root, slug);
     if let Ok(text) = serde_json::to_string_pretty(&data) {
         let _ = fs::write(path, text + "\n");
     }
 }
 
-fn gate(root: &Path, slug: &str, issues: &[Issue]) -> Vec<String> {
+fn sha256_hex(bytes: &[u8]) -> String {
+    let mut hasher = Sha256::new();
+    hasher.update(bytes);
+    let digest = hasher.finalize();
+    let mut out = String::with_capacity(digest.len() * 2);
+    for b in digest.iter() {
+        out.push_str(&format!("{b:02x}"));
+    }
+    out
+}
+
+const VERDICT_VALUES: [&str; 5] = ["pass", "fixed", "waived", "false-positive", "not-applicable"];
+
+fn gate(root: &Path, slug: &str, issues: &[Issue], text_sha256: &str) -> Vec<String> {
     let path = state_path(root, slug);
     let Some(text) = axis::read_doc(&path) else {
         return vec!["报告缺失：先跑 --init".to_string()];
@@ -198,27 +217,50 @@ fn gate(root: &Path, slug: &str, issues: &[Issue]) -> Vec<String> {
     let Ok(saved) = serde_json::from_str::<Value>(&text) else {
         return vec!["报告缺失：先跑 --init".to_string()];
     };
+    let mut probs = Vec::new();
+    let saved_hash = saved.get("text_sha256").and_then(|v| v.as_str()).unwrap_or("");
+    if saved_hash.is_empty() {
+        probs.push("报告缺 text_sha256（schema v2）：重跑 --init".to_string());
+    } else if saved_hash != text_sha256 {
+        probs.push("报告过期：正文 text_sha256 已变化，重跑 --init 并复核".to_string());
+    }
     let saved_issues = saved
         .get("issues")
         .and_then(|v| v.as_array())
         .cloned()
         .unwrap_or_default();
-    let mut probs = Vec::new();
+    let mut saved_keys = BTreeSet::new();
     for it in &saved_issues {
+        let rule = it.get("rule").and_then(|v| v.as_str()).unwrap_or("");
+        let line = it.get("line").and_then(|v| v.as_u64()).unwrap_or(0) as usize;
+        let detail = it.get("detail").and_then(|v| v.as_str()).unwrap_or("");
+        saved_keys.insert((rule.to_string(), line, detail.to_string()));
         let verdict = it.get("verdict").and_then(|v| v.as_str()).unwrap_or("");
         if verdict.is_empty() || verdict == "pending" {
-            probs.push(format!(
-                "{}@{} 未处置",
-                it.get("rule").and_then(|v| v.as_str()).unwrap_or(""),
-                it.get("line").map(|v| v.to_string()).unwrap_or_default()
-            ));
+            probs.push(format!("{rule}@{line} 未处置"));
+            continue;
+        }
+        if !VERDICT_VALUES.contains(&verdict) {
+            probs.push(format!("{rule}@{line} verdict 非法：{verdict}"));
+            continue;
+        }
+        if matches!(verdict, "fixed" | "waived" | "false-positive") {
+            let reviewer = it.get("reviewer").and_then(|v| v.as_str()).unwrap_or("");
+            let evidence = it.get("evidence").and_then(|v| v.as_str()).unwrap_or("");
+            if reviewer.trim().is_empty() || evidence.trim().is_empty() {
+                probs.push(format!("{rule}@{line} 缺 reviewer／evidence（verdict={verdict}）"));
+            }
         }
     }
-    if issues.len() > saved_issues.len() {
+    let current_keys: BTreeSet<(String, usize, String)> = issues
+        .iter()
+        .map(|it| (it.rule.to_string(), it.line, it.detail.clone()))
+        .collect();
+    if saved_keys != current_keys {
         probs.push(format!(
-            "报告过期：现存 issue {} > 报告 {}，重跑 --init 合并",
-            issues.len(),
-            saved_issues.len()
+            "报告过期：issue 集合与重扫不一致（报告 {} 条／当前 {} 条）",
+            saved_keys.len(),
+            current_keys.len()
         ));
     }
     probs.truncate(80);
@@ -234,7 +276,7 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     if targets.is_empty() && paths.is_some() {
         return Envelope::new("audit.grammar", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
-    let scanned: Vec<(String, Vec<Issue>, String)> = targets
+    let scanned: Vec<(String, Vec<Issue>, String, String)> = targets
         .par_iter()
         .map(|p| {
             let rel = p
@@ -242,16 +284,17 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
                 .map(|x| x.to_string_lossy().replace('\\', "/"))
                 .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
             let (slug, issues) = scan(root, p, &rel);
-            (slug, issues, rel)
+            let hash = fs::read(p).map(|b| sha256_hex(&b)).unwrap_or_default();
+            (slug, issues, rel, hash)
         })
         .collect();
     let mut files = Vec::new();
     let mut problems = Vec::new();
-    for (slug, mut issues, rel) in scanned {
+    for (slug, issues, rel, text_sha256) in scanned {
         if init {
             let path = state_path(root, &slug);
             let old_text = axis::read_doc(&path);
-            let mut old: BTreeMap<(String, usize, String), String> = BTreeMap::new();
+            let mut old: BTreeMap<(String, usize, String), Value> = BTreeMap::new();
             if let Some(text) = old_text
                 && let Ok(v) = serde_json::from_str::<Value>(&text)
             {
@@ -261,23 +304,33 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
                         it.get("line").and_then(|x| x.as_u64()).unwrap_or(0) as usize,
                         it.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
                     );
-                    let verdict = it.get("verdict").and_then(|x| x.as_str()).unwrap_or("").to_string();
-                    old.insert(k, verdict);
+                    old.insert(k, it.clone());
                 }
             }
-            for it in &mut issues {
-                let k = (it.rule.to_string(), it.line, it.detail.clone());
-                if let Some(verdict) = old.get(&k)
-                    && !verdict.is_empty()
-                    && verdict != "pending"
+            let mut vals: Vec<Value> = issues
+                .iter()
+                .map(|it| serde_json::to_value(it).unwrap_or_else(|_| json!({})))
+                .collect();
+            for val in &mut vals {
+                let k = (
+                    val.get("rule").and_then(|x| x.as_str()).unwrap_or("").to_string(),
+                    val.get("line").and_then(|x| x.as_u64()).unwrap_or(0) as usize,
+                    val.get("detail").and_then(|x| x.as_str()).unwrap_or("").to_string(),
+                );
+                if let Some(oldv) = old.get(&k)
+                    && let Some(obj) = val.as_object_mut()
                 {
-                    it.verdict = verdict.clone();
+                    for field in ["verdict", "reviewer", "evidence"] {
+                        if let Some(v) = oldv.get(field) {
+                            obj.insert(field.to_string(), v.clone());
+                        }
+                    }
                 }
             }
-            save(root, &slug, &issues);
+            save(root, &slug, &vals, &text_sha256);
         }
         let probs = if gate_flag {
-            gate(root, &slug, &issues)
+            gate(root, &slug, &issues, &text_sha256)
         } else {
             Vec::new()
         };
@@ -358,5 +411,75 @@ mod tests {
     fn g5_false_positive_whitelist() {
         let found = rules("g5-fp", "# 样本\n\n正如他所说的一样，彻底根治并非易事。\n");
         assert!(!found.contains(&"G-5"), "{found:?}");
+    }
+
+    fn gate_root(tag: &str) -> (PathBuf, PathBuf) {
+        let root = std::env::temp_dir().join(format!("sep-grammar-gate-{}-{tag}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        let p = root.join("sample.md");
+        std::fs::write(&p, "# 样本\n\n他不但没有反对，反而全力支持。\n").unwrap();
+        (root, p)
+    }
+
+    fn pass_values(issues: &[Issue]) -> Vec<Value> {
+        issues
+            .iter()
+            .map(|it| {
+                let mut v = serde_json::to_value(it).unwrap();
+                v["verdict"] = json!("pass");
+                v
+            })
+            .collect()
+    }
+
+    #[test]
+    fn gate_accepts_valid_pass_report() {
+        let (root, p) = gate_root("valid");
+        let (slug, issues) = scan(&root, &p, "sample.md");
+        let hash = sha256_hex(&fs::read(&p).unwrap());
+        save(&root, &slug, &pass_values(&issues), &hash);
+        assert!(gate(&root, &slug, &issues, &hash).is_empty());
+    }
+
+    #[test]
+    fn gate_rejects_non_enum_verdict() {
+        let (root, p) = gate_root("bad-verdict");
+        let (slug, issues) = scan(&root, &p, "sample.md");
+        let hash = sha256_hex(&fs::read(&p).unwrap());
+        let mut vals = pass_values(&issues);
+        if let Some(v) = vals.first_mut() {
+            v["verdict"] = json!("ok");
+        }
+        save(&root, &slug, &vals, &hash);
+        let probs = gate(&root, &slug, &issues, &hash);
+        assert!(probs.iter().any(|p| p.contains("verdict 非法")), "{probs:?}");
+    }
+
+    #[test]
+    fn gate_rejects_fixed_without_evidence() {
+        let (root, p) = gate_root("missing-evidence");
+        let (slug, issues) = scan(&root, &p, "sample.md");
+        let hash = sha256_hex(&fs::read(&p).unwrap());
+        let mut vals = pass_values(&issues);
+        if let Some(v) = vals.first_mut() {
+            v["verdict"] = json!("fixed");
+        }
+        save(&root, &slug, &vals, &hash);
+        let probs = gate(&root, &slug, &issues, &hash);
+        assert!(probs.iter().any(|p| p.contains("缺 reviewer")), "{probs:?}");
+    }
+
+    #[test]
+    fn gate_rejects_hash_mismatch_and_stale_set() {
+        let (root, p) = gate_root("stale");
+        let (slug, issues) = scan(&root, &p, "sample.md");
+        let hash = sha256_hex(&fs::read(&p).unwrap());
+        save(&root, &slug, &pass_values(&issues), "deadbeef");
+        let probs = gate(&root, &slug, &issues, &hash);
+        assert!(probs.iter().any(|p| p.contains("text_sha256")), "{probs:?}");
+        save(&root, &slug, &[], &hash);
+        let probs = gate(&root, &slug, &issues, &hash);
+        assert!(probs.iter().any(|p| p.contains("issue 集合")), "{probs:?}");
     }
 }

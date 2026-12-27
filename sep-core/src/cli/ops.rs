@@ -46,6 +46,9 @@ pub enum TaskCommand {
         from_task: Option<String>,
         #[arg(long = "translation-mode", default_value = "human")]
         translation_mode: String,
+        /// 启用 JSONL 账本门禁（ADR-0140；LLM 初译新任务应启用）
+        #[arg(long)]
+        ledger: bool,
         #[arg(long = "pe-level", default_value = "full")]
         pe_level: String,
         #[arg(long = "pe-system", default_value = "")]
@@ -234,6 +237,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
             }
         }
         Command::Selftest => selftest(),
+        Command::Ledger { command } => crate::ledger::run(root, command),
         Command::Assemble { command } => match command {
             AssembleCommand::Roundtrip {
                 slugs,
@@ -281,6 +285,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     zh_doc,
                     from_task,
                     translation_mode,
+                    ledger,
                     pe_level,
                     pe_system,
                     pe_disclosure,
@@ -329,6 +334,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                         &pe_system,
                         &pe_disclosure,
                         &overrides,
+                        ledger,
                     )
                 }
                 TaskCommand::Clear { slug } => crate::task::clear(&ctx, &slug),

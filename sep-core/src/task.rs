@@ -885,6 +885,7 @@ pub fn advance(
     if step == "tr-02" {
         project_spec_gate(&task)?;
         pe_gate(&task, evidence)?;
+        crate::ledger::gate_task(&ctx.root, &task)?;
     }
     if step == "rv-02"
         && let Some(z) = &zh
@@ -1430,6 +1431,7 @@ pub fn create(
     pe_system: &str,
     pe_disclosure: &str,
     spec_overrides: &Map<String, Value>,
+    ledger_required: bool,
 ) -> TaskResult<Value> {
     if kind != "retranslate" {
         return Err(TaskError::usage(
@@ -1476,6 +1478,7 @@ pub fn create(
         "kind": kind,
         "state": "pending",
         "translation_mode": translation_mode,
+        "ledger_required": ledger_required,
         "project_spec": spec,
         "steps": [],
         "blockers": [],
@@ -2049,6 +2052,7 @@ mod tests {
             "test-engine 1.0",
             "",
             &Map::new(),
+            false,
         )
         .unwrap();
         clear(&ctx, "pe").unwrap();
@@ -2083,6 +2087,7 @@ mod tests {
             "test-engine 1.0",
             "",
             &Map::new(),
+            false,
         )
         .unwrap();
         clear(&ctx, "pe2").unwrap();
@@ -2115,7 +2120,8 @@ mod tests {
                 "full",
                 "test 1.0",
                 "",
-                &ov
+                &ov,
+                false,
             )
             .is_err()
         );
@@ -2133,7 +2139,19 @@ mod tests {
 
     fn new_task(ctx: &Ctx, root: &Path, slug: &str, zh: &str) -> Value {
         let _ = fs::remove_dir_all(root.join("tasks").join(slug));
-        create(ctx, slug, "retranslate", Some(zh), "human", "full", "", "", &Map::new()).unwrap()
+        create(
+            ctx,
+            slug,
+            "retranslate",
+            Some(zh),
+            "human",
+            "full",
+            "",
+            "",
+            &Map::new(),
+            false,
+        )
+        .unwrap()
     }
 
     #[test]
@@ -2183,6 +2201,7 @@ mod tests {
             "",
             "",
             &Map::new(),
+            false,
         )
         .unwrap_err();
         assert!(err.message.contains("retranslate"), "{err}");
@@ -2269,6 +2288,7 @@ mod tests {
             "",
             "",
             &ov,
+            false,
         )
         .unwrap();
         assert_eq!(t["project_spec"]["audience"], "测试受众");
@@ -2284,7 +2304,8 @@ mod tests {
                 "full",
                 "",
                 "",
-                &bad
+                &bad,
+                false,
             )
             .is_err()
         );
@@ -2300,7 +2321,8 @@ mod tests {
                 "full",
                 "",
                 "",
-                &blank
+                &blank,
+                false,
             )
             .is_err()
         );
@@ -2411,14 +2433,14 @@ mod tests {
         .unwrap();
         let ctx = Ctx::new(&root);
         let empty = Map::new();
-        let out = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty).unwrap();
+        let out = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty, false).unwrap();
         assert_eq!(out["state"], "pending");
         assert_eq!(out["zh_docs"][0], "zh/a/a.md");
         assert!(out.get("zh_doc").is_none());
         assert_eq!(out["project_spec"]["pe_level"], "n/a（人工翻译）");
         assert_eq!(out["version_pin"]["sha256"], "abc");
         assert_eq!(out["version_pin"]["archive_edition"], "e1");
-        let err = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty).unwrap_err();
+        let err = create(&ctx, "a", "retranslate", None, "human", "full", "", "", &empty, false).unwrap_err();
         assert!(err.message.contains("任务已存在"), "{err}");
         fs::remove_dir_all(&root).ok();
     }

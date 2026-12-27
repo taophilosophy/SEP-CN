@@ -17,6 +17,9 @@ const STUB_BODY_LINES: usize = 10;
 const PUBINFO_WINDOW: usize = 30;
 const DONE_MIN_STEPS: usize = 6;
 const STYLE_ATTEST_FROM: &str = "2026-11-10T15:00:00Z";
+/// ADR-0139：自 2026-12-27 起，语体留痕须含结构化前缀“语体：”与不少于 10 字的结论；
+/// 此前历史步骤沿用“含‘语体’二字”的旧口径，不追溯改写。
+const STRUCTURED_STYLE_FROM: &str = "2026-12-27T00:00:00Z";
 
 static WESTERN_PUB_RE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
@@ -734,14 +737,26 @@ fn check_tasks(
                     let step = st.get("step").and_then(|v| v.as_str()).unwrap_or("");
                     let evidence = st.get("evidence").and_then(|v| v.as_str()).unwrap_or("");
                     let matched = step_matches(step, &["tr-04", "sg-01"], aliases);
-                    if !matched || evidence.contains("语体") {
+                    if !matched {
                         continue;
                     }
-                    if st.get("at").and_then(|v| v.as_str()).unwrap_or("") < STYLE_ATTEST_FROM {
+                    let at = st.get("at").and_then(|v| v.as_str()).unwrap_or("");
+                    if at < STYLE_ATTEST_FROM {
+                        continue;
+                    }
+                    let ok = if at >= STRUCTURED_STYLE_FROM {
+                        evidence
+                            .split_once("语体：")
+                            .map(|(_, rest)| rest.trim().chars().count() >= 10)
+                            .unwrap_or(false)
+                    } else {
+                        evidence.contains("语体")
+                    };
+                    if ok {
                         continue;
                     }
                     hard.push(format!(
-                        "[task-style-attest] {rel} 步骤 {step} 缺语体核验结论（evidence 须含“语体：……”，rules/02）"
+                        "[task-style-attest] {rel} 步骤 {step} 缺结构化语体核验结论（evidence 须含“语体：”＋不少于 10 字结论，rules/02／ADR-0139）"
                     ));
                 }
             }
