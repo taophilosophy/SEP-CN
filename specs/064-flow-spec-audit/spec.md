@@ -1,6 +1,6 @@
 # 064 — 翻译全流程全要素审计、公理化、标准化与规范化任务书
 
-- 编号：specs/064-flow-spec-audit；立项日期：2026-11-26；状态：**S16 临时布局迁移已完成（2026-11-27，T202–T208）；E2E 11 件于 2026-11-30 P3 重签后全部 `done`；2026-12-01 复核残留已并入 `specs/070-full-rust-migration`；其余具体任务按排程待执行**
+- 编号：specs/064-flow-spec-audit；立项日期：2026-11-26；状态：**S16 临时布局迁移已完成（2026-11-27，T202–T208）；E2E 11 件于 2026-11-30 P3 重签后全部 `done`；2026-12-01 复核残留已并入 `specs/070-full-rust-migration`；其余具体任务按排程待执行**。2026-12-27 复核：`tasks.md` 余 28 个未勾项全有解释（25 个工作包容器按 TA7 不勾、子项 112/112 完成；6 项 S15 已拆子项完成；EP-04 并入 070-T010 完成；EP-05／EP-06 于 2026-12-04 注销），无未解释残留，见 `specs/073-residual-consolidation/results/064-unchecked-disposition-2026-12-27.md`。
 - 承办：主会话（ADR-0034 主代理单干）
 - 上位：项目宪法（`.specify/memory/constitution.md`）、`rules/` 与其 ADR；机读事实源为 `rules/pipeline.json`（节点与判据）、`rules/naming.json`（标识）、`rules/axioms.json`（P1–P33）、`rules/standards.json`（标准登记）。specs/060–063 是关联工程卡，不凌驾于这些规则事实源
 - 合并对象：rev 1 的“节点文档承载审计”＋specs/063 的候选公理化成果＋全量审计、标准化、规范化、格式化设计
