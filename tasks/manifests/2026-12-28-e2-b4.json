@@ -1,0 +1,330 @@
+{
+  "wave": "E2",
+  "batch": "b4",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b4）",
+  "adjudicated": 70,
+  "new_terms": [
+    {
+      "key": "Aesthetica",
+      "source": "Aesthetica",
+      "source_lang": "la",
+      "target": "《美学》",
+      "basis": "中译本（鲍姆加登《美学》，简明、王旭晓译，文化艺术出版社，1987；2026-12-28 检索凭证：《文艺研究》引文／华中师大学报引文）",
+      "first": "18thGerman-preKant",
+      "note": "鲍姆加登著作"
+    },
+    {
+      "key": "Nausea",
+      "source": "La Nausée",
+      "source_lang": "fr",
+      "target": "《恶心》",
+      "basis": "中译本（让-保尔·萨特《恶心》，桂裕芳译，人民文学出版社，2023；杜长有译，中国友谊出版公司，1999；2026-12-28 检索凭证：百度百科／豆瓣阅读）",
+      "first": "aesthetic-experience",
+      "note": "萨特小说"
+    },
+    {
+      "key": "Dialectics of Nature",
+      "source": "Dialektik der Natur",
+      "source_lang": "de",
+      "target": "《自然辩证法》",
+      "basis": "中译通行（恩格斯《自然辩证法》，中央编译局译《马克思恩格斯全集》中文第二版第 26 卷／人民出版社单行本；曹葆华等译本；2026-12-28 检索凭证：马克思主义研究网）",
+      "first": "engels",
+      "note": "恩格斯著作"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Eisagoge",
+      "tbx_keys": [
+        "Isagoge"
+      ],
+      "note": "波菲利《导论》"
+    },
+    {
+      "pool_key": "Hanfeizi",
+      "tbx_keys": [
+        "Han Feizi"
+      ],
+      "note": "《韩非子》"
+    },
+    {
+      "pool_key": "Meteorologica",
+      "tbx_keys": [
+        "Meteorology"
+      ],
+      "note": "亚里士多德《气象学》拉丁书名"
+    },
+    {
+      "pool_key": "Prince",
+      "tbx_keys": [
+        "The Prince"
+      ],
+      "note": "马基雅维利《君主论》简称"
+    },
+    {
+      "pool_key": "Tractatus Theologico-Politicus",
+      "tbx_keys": [
+        "Theological-Political Treatise"
+      ],
+      "note": "斯宾诺莎《神学政治论》拉丁书名"
+    },
+    {
+      "pool_key": "Cure",
+      "tbx_keys": [
+        "Kitāb al-Shifāʾ"
+      ],
+      "note": "伊本·西那《治疗论》（The Cure）简称"
+    },
+    {
+      "pool_key": "Healing",
+      "tbx_keys": [
+        "Kitāb al-Shifāʾ"
+      ],
+      "note": "伊本·西那《治疗论》（The Healing）简称"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Sensibilism",
+      "reason": "哲学术语／立场名（sensibilism），非书名"
+    },
+    {
+      "pool_key": "Sosein",
+      "reason": "迈农术语（对象性），非书名"
+    },
+    {
+      "pool_key": "Step",
+      "reason": "结构词 Step，非书名"
+    },
+    {
+      "pool_key": "Suggestions for Further Reading",
+      "reason": "节标题（延伸阅读），非书名"
+    },
+    {
+      "pool_key": "Supernatural",
+      "reason": "形容词／术语（超自然），非书名"
+    },
+    {
+      "pool_key": "Bold Physical CTT",
+      "reason": "论题短语（物理 CTT 强式），非书名"
+    },
+    {
+      "pool_key": "De Signis",
+      "reason": "菲洛德穆著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De iustitia et iure",
+      "reason": "索托著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Diff",
+      "reason": "范畴名 Diff（微分流形范畴），非书名"
+    },
+    {
+      "pool_key": "Dynamic Predicate Logic",
+      "reason": "理论名（DPL），非书名"
+    },
+    {
+      "pool_key": "Expected Utility Decisionmaking",
+      "reason": "原则名（EEDEP 组分），非书名"
+    },
+    {
+      "pool_key": "Fat",
+      "reason": "缩写（De fato 等），待全名"
+    },
+    {
+      "pool_key": "Grundlagen der Mathematik",
+      "reason": "希尔伯特与贝尔奈斯著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Grutter",
+      "reason": "判例名 Grutter，非书名"
+    },
+    {
+      "pool_key": "Jewel",
+      "reason": "迦那占婆《宝鬘》类简称；中译未核，留池"
+    },
+    {
+      "pool_key": "Kp",
+      "reason": "逻辑式 Kp，非书名"
+    },
+    {
+      "pool_key": "Metaphilosophy",
+      "reason": "期刊名 Metaphilosophy；无通行汉译"
+    },
+    {
+      "pool_key": "Papers",
+      "reason": "泛称（论文集），非单一书名"
+    },
+    {
+      "pool_key": "Social Philosophy and Policy",
+      "reason": "期刊名；无通行汉译"
+    },
+    {
+      "pool_key": "De def or",
+      "reason": "缩写（Plutarch De defectu oraculorum），待全名"
+    },
+    {
+      "pool_key": "De doctrina christiana",
+      "reason": "奥古斯丁著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Dissertation",
+      "reason": "泛称（Arnauld 等论文），待全名"
+    },
+    {
+      "pool_key": "Essay on Government",
+      "reason": "詹姆斯·密尔著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Magia",
+      "reason": "德拉·波塔《自然魔法》简称；中译未核"
+    },
+    {
+      "pool_key": "Methodus",
+      "reason": "博丹著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Petri Rami Vita",
+      "reason": "拉穆斯传记；中译未核，留池"
+    },
+    {
+      "pool_key": "Sangje",
+      "reason": "韩语“上帝”（Shangdi）读音，非书名"
+    },
+    {
+      "pool_key": "Sein",
+      "reason": "德语术语（存在），非书名"
+    },
+    {
+      "pool_key": "Summulae de Dialectica",
+      "reason": "布里丹著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Termination",
+      "reason": "论题／案例名（歧视语境），待全名"
+    },
+    {
+      "pool_key": "Thoughts and Sentiments",
+      "reason": "库戈阿诺著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Treatise of Animals",
+      "reason": "孔狄亚克著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Zhen",
+      "reason": "卦名“震”拼音，非书名"
+    },
+    {
+      "pool_key": "Apeiron",
+      "reason": "期刊名 Apeiron；无通行汉译"
+    },
+    {
+      "pool_key": "Ars Generalis Ultima",
+      "reason": "卢尔著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Conditional Jury Theorem",
+      "reason": "定理名，非书名"
+    },
+    {
+      "pool_key": "De homine",
+      "reason": "歧义（阿格里帕／霍布斯等）；中译待核"
+    },
+    {
+      "pool_key": "Def",
+      "reason": "缩写（定义 Def.），非书名"
+    },
+    {
+      "pool_key": "Enchiridion",
+      "reason": "爱比克泰德《手册》等；中译待核"
+    },
+    {
+      "pool_key": "Geometry",
+      "reason": "笛卡尔《几何》等；中译待核"
+    },
+    {
+      "pool_key": "Hwajaeng",
+      "reason": "韩语佛教术语（和诤），非书名"
+    },
+    {
+      "pool_key": "Kant’s Theory of Experience",
+      "reason": "科恩著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Manuductio",
+      "reason": "利普修斯著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Monadologie",
+      "reason": "莱布尼茨著作；TBX 仅概念条 monadology→单子论，未按书名另立"
+    },
+    {
+      "pool_key": "Objections",
+      "reason": "拜尔著作；待全名"
+    },
+    {
+      "pool_key": "Privatdozent",
+      "reason": "德语学术头衔，非书名"
+    },
+    {
+      "pool_key": "Sachverhalt",
+      "reason": "德语术语（事态），非书名"
+    },
+    {
+      "pool_key": "Sententiae",
+      "reason": "波菲利《章句》等；中译待核"
+    },
+    {
+      "pool_key": "Study of Qualities",
+      "reason": "古德曼著作；待核"
+    },
+    {
+      "pool_key": "Synthese",
+      "reason": "期刊名 Synthese；无通行汉译"
+    },
+    {
+      "pool_key": "Zend-Avesta",
+      "reason": "费希纳著作；无通行汉译"
+    },
+    {
+      "pool_key": "Addition",
+      "reason": "术语（加法），非书名"
+    },
+    {
+      "pool_key": "Anthology",
+      "reason": "斯托拜乌《文选》；中译未核，留池"
+    },
+    {
+      "pool_key": "Bakke",
+      "reason": "判例名 Bakke，非书名"
+    },
+    {
+      "pool_key": "Cicero",
+      "reason": "作者名（西塞罗），非书名"
+    },
+    {
+      "pool_key": "Ck",
+      "reason": "记号 Ck，非书名"
+    },
+    {
+      "pool_key": "De magistro",
+      "reason": "奥古斯丁著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Encyclopaedia",
+      "reason": "狄德罗《百科全书》等；中译待核"
+    },
+    {
+      "pool_key": "Examination",
+      "reason": "布拉德雷著作简称；待全名"
+    },
+    {
+      "pool_key": "Fin",
+      "reason": "缩写 Fin.（西塞罗 De Finibus），待全名"
+    }
+  ]
+}

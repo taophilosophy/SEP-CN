@@ -12,6 +12,7 @@
 | b1 | 第 1–60 条 | 60 | 12 | 15 | 33 | 已落盘 |
 | b2 | 第 61–130 条 | 70 | 10 | 13 | 47 | 已落盘 |
 | b3 | 第 131–200 条 | 70 | 6 | 9 | 55 | 已落盘 |
+| b4 | 第 201–270 条 | 70 | 3 | 7 | 60 | 已落盘 |
 
 ## b1（第 1–60 条）结果
 
@@ -83,13 +84,20 @@
 - **落盘**：TBX 10,052 → **10,058**（+6）；概念层 +6 行；`pool-l3.tsv` 计数 965／19,061／114；`term-pool.json` new 56,899（L3 19,940；queued 3,733）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；manifest `tasks/manifests/2026-12-28-e2-b3.json`。
 - 注：本批开工时并行会话提交 `bb2698d0`／`f5893f0f` 引入 CHANGELOG 直角引号（quotes 门红）且 `grammar_audit` 黄金与旧二进制不符；已修 CHANGELOG 引号并重建 release 二进制（`cargo build --release --locked` 30m04s）后复验绿。
 
+## b4（第 201–270 条）结果
+
+- **new 3**：`Aesthetica`（《美学》，鲍姆加登）、`Nausea`（《恶心》，萨特）、`Dialectics of Nature`（《自然辩证法》，恩格斯）。
+- **existing 7**：`Eisagoge`→Isagoge、`Hanfeizi`→Han Feizi、`Meteorologica`→Meteorology、`Prince`→The Prince、`Tractatus Theologico-Politicus`→Theological-Political Treatise、`Cure`→Kitāb al-Shifāʾ、`Healing`→Kitāb al-Shifāʾ。
+- **deferred 60**：非书名／术语／结构词 24、歧义简称 3、缩写 5、无通行汉译或中译待核 28；逐条理由见 `e2-adjudication.tsv`。
+- **落盘**：TBX 10,058 → **10,061**（+3）；概念层 +3 行；`pool-l3.tsv` 计数 895／19,121／124；`term-pool.json` new 56,829（L3 19,870；queued 3,663）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；manifest `tasks/manifests/2026-12-28-e2-b4.json`。
+
 ### 待续
 
-- 余 965 条按同一口径分批裁定；每批落 `e2-adjudication.tsv`＋manifest，更新池与测试计数，并复核门禁。
+- 余 895 条按同一口径分批裁定；每批落 `e2-adjudication.tsv`＋manifest，更新池与测试计数，并复核门禁。
 
 ## b1 门禁与复核
 
-- `cargo test --locked`：全量 1,312 passed／0 failed（含 `e2_l3`、`e4_l5`、`e5_pool`、`d7_closure`）；b2／b3 门禁另见执行日志（b3 后复跑）。
+- `cargo test --locked`：全量 1,312 passed／0 failed（含 `e2_l3`、`e4_l5`、`e5_pool`、`d7_closure`）；b2–b4 门禁另见执行日志（b4 后复跑）。
 - `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`：0 告警；`cargo fmt --check`：0；`cargo deny` 未变依赖（未新增 crate）。
 - `sep check --all`：**30／30**（含 `golden` 门 53 例全过；`term_grade` 期望计数与 `check_term_concepts` 概念行已随本次数据同步）；`sep termbase check --kind terms --idempotent` 与 `termbase render --check` 通过。
 - 生成物：`sep check terms` 刷新 `specs/008-terminology-campaign/results/orig-missing.txt` 行号；`baseline/termbase/audit.jsonl` 记 `termbase merge` 审计 1 行。

@@ -818,6 +818,7 @@
 | arts faculty | arts faculty | 艺学院 | condemnation | 篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名 | 2026-12-10 |
 | Academica | Academica | 《论学园派》 | antiochus-ascalon | 中译本（西塞罗《论学园派》，崔延强、张鹏举译，中国人民大学出版社，2022，西塞罗哲学文集；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 | Anti-Oedipus | L’Anti-Œdipe : Capitalisme et schizophrénie 1 | 《反俄狄浦斯：资本主义与精神分裂（卷一）》 | deleuze | 中译本（德勒兹、加塔利《反俄狄浦斯：资本主义与精神分裂（卷一）》，夏莹译，南京大学出版社；2026-12-28 检索凭证：中文维基百科／LexLib） | 2026-12-28 |
+| Aesthetica | Aesthetica | 《美学》 | 18thGerman-preKant | 中译本（鲍姆加登《美学》，简明、王旭晓译，文化艺术出版社，1987；2026-12-28 检索凭证：《文艺研究》引文／华中师大学报引文） | 2026-12-28 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2657,6 +2658,7 @@
 | De trinitate (Augustine) | De trinitate | 《论三位一体》 | augustine | 通行汉译（奥古斯丁著作；周伟驰译《论三位一体》，商务印书馆汉译世界学术名著丛书，2018；2026-12-28 检索凭证：cp.com.cn） | 2026-12-28 |
 | De Iside | De Iside et Osiride | 《论埃及神学与哲学：伊希斯与俄赛里斯》 | numenius | 中译本（普鲁塔克《论埃及神学与哲学：伊希斯与俄赛里斯》，段映虹译，华夏出版社，2009；2026-12-28 检索凭证：北京大学医学图书馆馆藏；亦题《论伊西斯与奥西里斯》） | 2026-12-28 |
 | Dialogues concerning Natural Religion | Dialogues concerning Natural Religion | 《自然宗教对话录》 | bayle | 中译本（大卫·休谟《自然宗教对话录》，陈修斋、曹棉之译，郑之骧校，商务印书馆汉译世界学术名著丛书，1962 初版；2026-12-28 检索凭证：cp.com.cn／对外经贸大学馆藏） | 2026-12-28 |
+| Dialectics of Nature | Dialektik der Natur | 《自然辩证法》 | engels | 中译通行（恩格斯《自然辩证法》，中央编译局译《马克思恩格斯全集》中文第二版第 26 卷／人民出版社单行本；曹葆华等译本；2026-12-28 检索凭证：马克思主义研究网） | 2026-12-28 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6245,6 +6247,7 @@
 | neural network models | neural network models | 神经网络模型 | computational-mind | 认知科学通行；本篇与 Turing-style models 对举 | 2026-12-10 |
 | nei-wai | nei-wai | 内外 | confucian-gender | 原文“*nei* 內／*wai* 外”，并释为空间—礼制边界；繁体原文转简体主形 | 2026-12-10 |
 | non-deceiving god | non-deceiving god | 不欺骗的上帝 | certainty | 篇中“a non-deceiving God”；直译 | 2026-12-10 |
+| Nausea | La Nausée | 《恶心》 | aesthetic-experience | 中译本（让-保尔·萨特《恶心》，桂裕芳译，人民文学出版社，2023；杜长有译，中国友谊出版公司，1999；2026-12-28 检索凭证：百度百科／豆瓣阅读） | 2026-12-28 |
 ## O
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

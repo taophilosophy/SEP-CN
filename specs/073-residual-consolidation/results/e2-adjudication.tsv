@@ -199,3 +199,73 @@ b3	Modest Physical CTT	20	title_case	deferred							论题短语（物理 CTT �
 b3	Physiologia	20	single_cap	deferred							德谢纳著作；中译未核，留池
 b3	Roe	20	single_cap	deferred							判例名 Roe（Roe v. Wade），非书名
 b3	Scriptum	20	single_cap	deferred							奥里奥尔《箴言书注》版本名，非独立书名
+b4	Sensibilism	20	single_cap	deferred							哲学术语／立场名（sensibilism），非书名
+b4	Sosein	20	single_cap	deferred							迈农术语（对象性），非书名
+b4	Step	20	single_cap	deferred							结构词 Step，非书名
+b4	Suggestions for Further Reading	20	title_case	deferred							节标题（延伸阅读），非书名
+b4	Supernatural	20	single_cap	deferred							形容词／术语（超自然），非书名
+b4	Bold Physical CTT	19	title_case	deferred							论题短语（物理 CTT 强式），非书名
+b4	De Signis	19	latin_work	deferred							菲洛德穆著作；中译未核，留池
+b4	De iustitia et iure	19	latin_work	deferred							索托著作；中译未核，留池
+b4	Diff	19	single_cap	deferred							范畴名 Diff（微分流形范畴），非书名
+b4	Dynamic Predicate Logic	19	title_case	deferred							理论名（DPL），非书名
+b4	Eisagoge	19	single_cap	existing	Isagoge						波菲利《导论》
+b4	Expected Utility Decisionmaking	19	title_case	deferred							原则名（EEDEP 组分），非书名
+b4	Fat	19	single_cap	deferred							缩写（De fato 等），待全名
+b4	Grundlagen der Mathematik	19	mixed_title	deferred							希尔伯特与贝尔奈斯著作；中译未核，留池
+b4	Grutter	19	single_cap	deferred							判例名 Grutter，非书名
+b4	Hanfeizi	19	single_cap	existing	Han Feizi						《韩非子》
+b4	Jewel	19	single_cap	deferred							迦那占婆《宝鬘》类简称；中译未核，留池
+b4	Kp	19	single_cap	deferred							逻辑式 Kp，非书名
+b4	Metaphilosophy	19	single_cap	deferred							期刊名 Metaphilosophy；无通行汉译
+b4	Meteorologica	19	single_cap	existing	Meteorology						亚里士多德《气象学》拉丁书名
+b4	Papers	19	single_cap	deferred							泛称（论文集），非单一书名
+b4	Prince	19	single_cap	existing	The Prince						马基雅维利《君主论》简称
+b4	Social Philosophy and Policy	19	title_case	deferred							期刊名；无通行汉译
+b4	Tractatus Theologico-Politicus	19	latin_work	existing	Theological-Political Treatise						斯宾诺莎《神学政治论》拉丁书名
+b4	De def or	18	latin_work	deferred							缩写（Plutarch De defectu oraculorum），待全名
+b4	De doctrina christiana	18	latin_work	deferred							奥古斯丁著作；中译未核，留池
+b4	Dissertation	18	single_cap	deferred							泛称（Arnauld 等论文），待全名
+b4	Essay on Government	18	latin_work	deferred							詹姆斯·密尔著作；中译未核，留池
+b4	Magia	18	single_cap	deferred							德拉·波塔《自然魔法》简称；中译未核
+b4	Methodus	18	single_cap	deferred							博丹著作；中译未核，留池
+b4	Petri Rami Vita	18	title_case	deferred							拉穆斯传记；中译未核，留池
+b4	Sangje	18	single_cap	deferred							韩语“上帝”（Shangdi）读音，非书名
+b4	Sein	18	single_cap	deferred							德语术语（存在），非书名
+b4	Summulae de Dialectica	18	mixed_title	deferred							布里丹著作；中译未核，留池
+b4	Termination	18	single_cap	deferred							论题／案例名（歧视语境），待全名
+b4	Thoughts and Sentiments	18	title_case	deferred							库戈阿诺著作；中译未核，留池
+b4	Treatise of Animals	18	latin_work	deferred							孔狄亚克著作；中译未核，留池
+b4	Zhen	18	single_cap	deferred							卦名“震”拼音，非书名
+b4	Aesthetica	17	single_cap	new	Aesthetica	Aesthetica	la	《美学》	中译本（鲍姆加登《美学》，简明、王旭晓译，文化艺术出版社，1987；2026-12-28 检索凭证：《文艺研究》引文／华中师大学报引文）	18thGerman-preKant	鲍姆加登著作
+b4	Apeiron	17	single_cap	deferred							期刊名 Apeiron；无通行汉译
+b4	Ars Generalis Ultima	17	title_case	deferred							卢尔著作；中译未核，留池
+b4	Conditional Jury Theorem	17	title_case	deferred							定理名，非书名
+b4	De homine	17	latin_work	deferred							歧义（阿格里帕／霍布斯等）；中译待核
+b4	Def	17	single_cap	deferred							缩写（定义 Def.），非书名
+b4	Enchiridion	17	single_cap	deferred							爱比克泰德《手册》等；中译待核
+b4	Geometry	17	single_cap	deferred							笛卡尔《几何》等；中译待核
+b4	Hwajaeng	17	single_cap	deferred							韩语佛教术语（和诤），非书名
+b4	Kant’s Theory of Experience	17	title_case	deferred							科恩著作；中译未核，留池
+b4	Manuductio	17	single_cap	deferred							利普修斯著作；中译未核，留池
+b4	Monadologie	17	single_cap	deferred							莱布尼茨著作；TBX 仅概念条 monadology→单子论，未按书名另立
+b4	Nausea	17	single_cap	new	Nausea	La Nausée	fr	《恶心》	中译本（让-保尔·萨特《恶心》，桂裕芳译，人民文学出版社，2023；杜长有译，中国友谊出版公司，1999；2026-12-28 检索凭证：百度百科／豆瓣阅读）	aesthetic-experience	萨特小说
+b4	Objections	17	single_cap	deferred							拜尔著作；待全名
+b4	Privatdozent	17	single_cap	deferred							德语学术头衔，非书名
+b4	Sachverhalt	17	single_cap	deferred							德语术语（事态），非书名
+b4	Sententiae	17	single_cap	deferred							波菲利《章句》等；中译待核
+b4	Study of Qualities	17	title_case	deferred							古德曼著作；待核
+b4	Synthese	17	single_cap	deferred							期刊名 Synthese；无通行汉译
+b4	Zend-Avesta	17	single_cap	deferred							费希纳著作；无通行汉译
+b4	Addition	16	single_cap	deferred							术语（加法），非书名
+b4	Anthology	16	single_cap	deferred							斯托拜乌《文选》；中译未核，留池
+b4	Bakke	16	single_cap	deferred							判例名 Bakke，非书名
+b4	Cicero	16	single_cap	deferred							作者名（西塞罗），非书名
+b4	Ck	16	single_cap	deferred							记号 Ck，非书名
+b4	Cure	16	single_cap	existing	Kitāb al-Shifāʾ						伊本·西那《治疗论》（The Cure）简称
+b4	De magistro	16	latin_work	deferred							奥古斯丁著作；中译未核，留池
+b4	Dialectics of Nature	16	title_case	new	Dialectics of Nature	Dialektik der Natur	de	《自然辩证法》	中译通行（恩格斯《自然辩证法》，中央编译局译《马克思恩格斯全集》中文第二版第 26 卷／人民出版社单行本；曹葆华等译本；2026-12-28 检索凭证：马克思主义研究网）	engels	恩格斯著作
+b4	Encyclopaedia	16	single_cap	deferred							狄德罗《百科全书》等；中译待核
+b4	Examination	16	single_cap	deferred							布拉德雷著作简称；待全名
+b4	Fin	16	single_cap	deferred							缩写 Fin.（西塞罗 De Finibus），待全名
+b4	Healing	16	single_cap	existing	Kitāb al-Shifāʾ						伊本·西那《治疗论》（The Healing）简称
