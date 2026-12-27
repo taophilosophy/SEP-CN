@@ -74,9 +74,9 @@
    {
     "path": "zh/a/axiom-choice.md",
     "slug": "axiom-choice",
-    "issues": 6,
+    "issues": 7,
     "by_rule": {
-     "G-11": 6
+     "G-11": 7
     },
     "samples": [
      {
@@ -112,6 +112,13 @@
       "layer": 2,
       "line": 111,
       "detail": "“的”连用或密度过高： 中的 **链** 指  的子集 ，使得对任意的 、，或者 ，或者 ",
+      "verdict": "pending"
+     },
+     {
+      "rule": "G-11",
+      "layer": 2,
+      "line": 134,
+      "detail": "单句 72 汉字（阈值 70）：Zorn 本人更多地把他的原理视为一条 **公理** 而非一条定理——他希望它能",
       "verdict": "pending"
      },
      {
@@ -478,9 +485,10 @@
    {
     "path": "zh/n/newton-principia.md",
     "slug": "newton-principia",
-    "issues": 155,
+    "issues": 160,
     "by_rule": {
-     "G-11": 152,
+     "G-10": 1,
+     "G-11": 156,
      "G-9": 3
     },
     "samples": [

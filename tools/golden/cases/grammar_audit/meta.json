@@ -1,14 +1,14 @@
 {
  "artifacts": [],
  "command": [],
- "commit": "6a3f1f27c79e2bc4e2c721764eebeac93f2569b5",
+ "commit": "8428aacdcdd5a50ac7821d1d307adb3180a0bc5f",
  "compare_mode": "canonical-json",
  "dynamic_fields": [],
  "exit_code": 0,
  "float_tolerance": 0,
  "name": "grammar_audit",
  "platform": "Windows-11-10.0.26300-SP0",
- "recorded_at": "2026-12-07T19:24:16+08:00",
+ "recorded_at": "2026-12-28T00:58:00+08:00",
  "result_schema": {
   "required": [
    "schema",
@@ -23,5 +23,5 @@
   "--all"
  ],
  "timeout": 300,
- "tool_version": "3.15.2"
+ "tool_version": "0.1.0"
 }
