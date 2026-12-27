@@ -759,4 +759,122 @@ mod tests {
         assert!(env.errors[0].message.contains("越界"), "{:?}", env.errors);
         std::fs::remove_dir_all(&root).ok();
     }
+
+    // ---- K2 覆盖率补测（2026-12-27） ----
+
+    fn k2_temp(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-rebuild-k2-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("html/_catalog")).unwrap();
+        root
+    }
+
+    fn k2_write_inputs(root: &Path) {
+        std::fs::write(root.join("html/_catalog").join(SNAP_NAME), FIXTURE).unwrap();
+        let account = account_from_fixture();
+        let lines: Vec<String> = FIXTURE.split('\n').map(str::to_string).collect();
+        let events = events_from_account(&account);
+        let (resid, skeleton, tail, unmatched) = align_events(&lines, &events);
+        assert!(unmatched.is_empty());
+        let skel_doc = json!({"source_snapshot": SNAP_NAME, "fixed_rows": skeleton, "tail": tail});
+        let resid_doc = json!({"source_snapshot": SNAP_NAME, "count": resid.len(), "entries": resid});
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(root.join("baseline/catalog.json"), account.to_string()).unwrap();
+        std::fs::write(root.join("baseline/catalog-skeleton.json"), skel_doc.to_string()).unwrap();
+        std::fs::write(root.join("baseline/catalog-residual.json"), resid_doc.to_string()).unwrap();
+    }
+
+    #[test]
+    fn k2_check_paths_roundtrip_and_mismatch() {
+        let root = k2_temp("check");
+        k2_write_inputs(&root);
+        let env = check_paths(&root, None, None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{env:?}");
+        assert_eq!(env.data["equal"], json!(true));
+        std::fs::write(root.join("html/_catalog").join(SNAP_NAME), format!("{FIXTURE}x")).unwrap();
+        let env = check_paths(&root, None, None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION);
+        assert_eq!(env.data["equal"], json!(false));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k2_check_paths_error_paths() {
+        let empty = std::env::temp_dir().join(format!("sep-rebuild-k2-empty-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&empty);
+        std::fs::create_dir_all(empty.join("html/_catalog")).unwrap();
+        let env = check_paths(&empty, None, None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.errors);
+
+        let root = k2_temp("noacct");
+        std::fs::write(root.join("html/_catalog").join(SNAP_NAME), FIXTURE).unwrap();
+        let env = check_paths(&root, None, None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        let account = account_from_fixture();
+        let mut acc = account.clone();
+        acc["source"] = json!("other-contents.html");
+        std::fs::write(root.join("baseline/catalog.json"), acc.to_string()).unwrap();
+        let env = check_paths(&root, None, None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_VIOLATION, "{env:?}");
+        assert_eq!(env.data["error"], json!("账与快照不同时点"));
+
+        std::fs::write(root.join("baseline/catalog.json"), account.to_string()).unwrap();
+        let env = check_paths(&root, None, None, None, None);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        let _ = std::fs::remove_dir_all(&root);
+        let _ = std::fs::remove_dir_all(&empty);
+    }
+
+    #[test]
+    fn k2_build_and_catalog_ledger() {
+        let root = k2_temp("build");
+        std::fs::write(root.join("html/_catalog").join(SNAP_NAME), FIXTURE).unwrap();
+        let skel_out = root.join("out/skel.json");
+        let resid_out = root.join("out/resid.json");
+        let env = build(
+            &root,
+            None,
+            Some(skel_out.to_str().unwrap()),
+            Some(resid_out.to_str().unwrap()),
+        );
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{env:?}");
+        assert!(skel_out.exists() && resid_out.exists());
+        assert!(env.data["residual_count"].as_u64().is_some());
+        let led_out = root.join("out/ledger.json");
+        let env = build_catalog_ledger(&root, None, Some(led_out.to_str().unwrap()));
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{env:?}");
+        assert!(led_out.exists());
+        assert_eq!(
+            build_catalog_ledger(&root, None, None).exit_code,
+            crate::EXIT_INPUT_MISSING
+        );
+        assert_eq!(
+            build(&root, Some("nope-contents.html"), None, None).exit_code,
+            crate::EXIT_INPUT_MISSING
+        );
+        assert_eq!(
+            build_catalog_ledger(&root, Some("nope-contents.html"), Some("x.json")).exit_code,
+            crate::EXIT_INPUT_MISSING
+        );
+        assert_eq!(
+            build(&root, Some("../../README.md"), None, None).exit_code,
+            crate::EXIT_INPUT_MISSING
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k2_enc_names_and_resolve() {
+        assert_eq!(enc("Á–ß‘€"), "&Aacute;&ndash;&szlig;&lsquo;&#8364;");
+        let root = Path::new("R");
+        assert_eq!(resolve(root, Some("C:/x"), "d"), PathBuf::from("C:/x"));
+        assert_eq!(resolve(root, Some("a/b"), "d"), root.join("a").join("b"));
+        assert_eq!(resolve(root, None, "def/x"), root.join("def").join("x"));
+    }
 }

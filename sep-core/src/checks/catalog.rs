@@ -894,4 +894,214 @@ mod tests {
             Some("q/quiet-match.md".to_string())
         );
     }
+
+    // ---- K2 覆盖率补测（2026-12-27）：G1–G5 合成夹具 + english_title/build_en_summary ----
+
+    #[test]
+    fn k2_parse_contents_and_unescape() {
+        let raw = "<ul>
+<li><a href=\"entries/abduction/\"><strong>Abduction</strong></a> (Douven)</li>
+<li><a href=\"entries/abelard/\">Abelard — see Peter Abelard</a></li>
+<li><a href=\"entries/x/\"><strong>X</strong></a> (A &amp; B)</li>
+<li><a href=\"entries/x/\"><strong>X</strong></a> (A &amp; B)</li>
+</ul>";
+        let (main, alias, dup) = parse_contents(raw.as_bytes());
+        assert_eq!(main.len(), 2);
+        assert_eq!(main["abduction"]["title"], "Abduction");
+        assert_eq!(main["abduction"]["authors"], "Douven");
+        assert_eq!(main["x"]["authors"], "A & B");
+        assert_eq!(alias.len(), 1);
+        assert_eq!(alias[0]["alias"], "Abelard");
+        assert_eq!(alias[0]["slug"], "abelard");
+        assert_eq!(dup, vec!["x".to_string()]);
+        assert_eq!(html_unescape("&amp; &#65; &#x42; &unknown;"), "& A B &unknown;");
+    }
+
+    #[test]
+    fn k2_english_title_forms() {
+        assert_eq!(
+            english_title("阿伯拉尔 Abelard (A. B)").as_deref(),
+            Some("Abelard (A. B)")
+        );
+        assert_eq!(english_title("Abduction 绑架").as_deref(), Some("Abduction"));
+        assert_eq!(english_title("纯中文"), None);
+        let star = english_title("*缩进 Abduction");
+        assert_eq!(star.as_deref(), Some("*Abduction"));
+    }
+
+    #[test]
+    fn k2_build_en_summary_and_g2() {
+        let root = unique("g2");
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "## A\n* [阿伯拉尔 Abelard (A. B)](a/abelard.md)\n* [纯中文](a/only-cn.md)\n",
+        );
+        write(&root, "en/a/abelard.md", "# Abelard\n");
+        let out = build_en_summary(&root).unwrap();
+        assert!(out.starts_with("# Table of contents\n"));
+        assert!(out.contains("## A"));
+        assert!(out.contains("* [Abelard (A. B)](a/abelard.md)"));
+        assert!(!out.contains("only-cn"));
+        write(&root, "en/SUMMARY-en.md", &out);
+        let v = g2(&root);
+        assert_eq!(v["ok"], json!(true), "{v}");
+        write(&root, "en/SUMMARY-en.md", "stale");
+        assert_eq!(g2(&root)["ok"], json!(false));
+        let empty = unique("g2-empty");
+        write(&empty, "zh/SUMMARY.md", "## A\n");
+        assert!(build_en_summary(&empty).is_err());
+        assert_eq!(g2(&empty)["ok"], json!(false));
+        let _ = fs::remove_dir_all(&root);
+        let _ = fs::remove_dir_all(&empty);
+    }
+
+    #[test]
+    fn k2_g4_mapping_and_extra() {
+        let root = unique("g4");
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"items": [{"slug": "abelard", "title": "Abelard"}]}).to_string(),
+        );
+        write(&root, "zh/SUMMARY.md", "* [阿伯拉尔 Abelard (A. B)](a/abelard.md)\n");
+        let v = g4(&root);
+        assert_eq!(v["ok"], json!(true), "{v}");
+        assert_eq!(v["unmapped_count"], json!(0));
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            "* [阿伯拉尔 Abelard (A. B)](a/abelard.md)\n* [额外 Extra](x/extra.md)\n",
+        );
+        let v = g4(&root);
+        assert_eq!(v["ok"], json!(false));
+        assert_eq!(v["extra_count"], json!(1));
+        write(&root, "zh/SUMMARY.md", "* [无链接](a/other.md)\n");
+        let v = g4(&root);
+        assert_eq!(v["unmapped_count"], json!(1));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k2_g3_rebuild_matches_and_diff() {
+        let root = unique("g3");
+        let map = json!({
+            "rows": [{"order": 1, "kind": "link", "path": "a/abelard.md", "text": "阿伯拉尔 Abelard (A. B)", "indent": 0}],
+            "skeleton": {"fixed_rows": [], "tail": []}
+        });
+        write(&root, "baseline/mulu-map.json", &map.to_string());
+        write(&root, "zh/SUMMARY.md", "* [阿伯拉尔 Abelard (A. B)](a/abelard.md)\n");
+        write(&root, "zh/mu-lu-s.md", "* [阿伯拉尔 Abelard (A. B)](a/abelard.md)");
+        let v = g3(&root);
+        assert_eq!(v["ok"], json!(true), "{v}");
+        write(&root, "zh/mu-lu-s.md", "* [错字](a/abelard.md)");
+        let v = g3(&root);
+        assert_eq!(v["ok"], json!(false));
+        assert!(v.get("first_diff_line").is_some());
+        let missing = unique("g3-missing");
+        assert_eq!(g3(&missing)["ok"], json!(false));
+        let _ = fs::remove_dir_all(&root);
+        let _ = fs::remove_dir_all(&missing);
+    }
+
+    #[test]
+    fn k2_g5_compares_baseline_and_account() {
+        let root = unique("g5");
+        write(
+            &root,
+            "html/_catalog/20261227T000000Z-contents.html",
+            "<ul>\n<li><a href=\"entries/abduction/\"><strong>Abduction</strong></a> (Douven)</li>\n</ul>",
+        );
+        write(
+            &root,
+            ".github/sep-baseline/official-snapshot.json",
+            &json!({"fetched_at": "2026-12-27", "main": {"abduction": {"title": "Abduction", "authors": "Douven"}}, "alias": []}).to_string(),
+        );
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"items": [{"slug": "abduction", "title": "Abduction", "authors": "Douven"}]}).to_string(),
+        );
+        let v = g5(&root);
+        assert_eq!(v["ok"], json!(true), "{v}");
+        write(
+            &root,
+            ".github/sep-baseline/official-snapshot.json",
+            &json!({"fetched_at": "2026-12-27", "main": {"abduction": {"title": "Other", "authors": "Douven"}}, "alias": []}).to_string(),
+        );
+        let v = g5(&root);
+        assert_eq!(v["ok"], json!(false));
+        assert_eq!(v["title_changed"], json!(["abduction"]));
+        let empty = unique("g5-empty");
+        write(&empty, "html/_catalog/keep.txt", "x");
+        assert_eq!(g5(&empty)["ok"], json!(false));
+        let _ = fs::remove_dir_all(&root);
+        let _ = fs::remove_dir_all(&empty);
+    }
+
+    #[test]
+    fn k2_g1_and_run_on_synthetic_root() {
+        let root = unique("g1");
+        // 旧快照链：OLD_SNAP + OLD_ACCOUNT/OLD_SKEL/OLD_RESID，rebuild=空串。
+        write(
+            &root,
+            "specs/054-catalog-network-replay/results/catalog-20261027.json",
+            "{\"items\": []}",
+        );
+        write(
+            &root,
+            "specs/054-catalog-network-replay/results/catalog-skeleton-20261027.json",
+            "{\"fixed_rows\": [], \"tail\": []}",
+        );
+        write(
+            &root,
+            "specs/054-catalog-network-replay/results/catalog-residual-20261027.json",
+            "{\"entries\": []}",
+        );
+        write(&root, "html/_catalog/20261027T171130Z-contents.html", "");
+        // 最新快照：account 一条 item，rebuild 出 render_event。
+        let account = json!({"items": [{"slug": "a", "title": "A", "authors": "X", "doc_order": 1}]});
+        write(&root, "baseline/catalog.json", &account.to_string());
+        write(
+            &root,
+            "baseline/catalog-skeleton.json",
+            "{\"fixed_rows\": [], \"tail\": []}",
+        );
+        write(&root, "baseline/catalog-residual.json", "{\"entries\": []}");
+        let rebuilt = rebuild(
+            &account,
+            &json!({"fixed_rows": [], "tail": []}),
+            &json!({"entries": []}),
+        );
+        write(&root, "html/_catalog/20261227T000000Z-contents.html", &rebuilt);
+        let v = g1(&root);
+        assert_eq!(v["ok"], json!(true), "{v}");
+        let env = run(&root);
+        assert_eq!(env.data["gates"].as_array().unwrap().len(), 5);
+        // 删除 latest → g1 应红
+        let _ = fs::remove_file(root.join("html/_catalog/20261227T000000Z-contents.html"));
+        let v = g1(&root);
+        assert_eq!(v["ok"], json!(false));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k2_summary_links_and_events() {
+        let root = unique("sl");
+        write(&root, "zh/SUMMARY.md", "* [A](a/a.md)\n* [A](a/a.md)\n");
+        let m = summary_links(&root.join("zh/SUMMARY.md")).unwrap();
+        assert_eq!(m["zh/a/a.md"], "A");
+        write(&root, "zh/SUMMARY.md", "* [A](a/a.md)\n* [B](a/a.md)\n");
+        assert!(summary_links(&root.join("zh/SUMMARY.md")).is_err());
+        let evs = events_from_account(&json!({
+            "items": [{"slug": "a", "doc_order": 2}],
+            "alias_rows": [{"slug": "b", "doc_order": 1}],
+            "cluster_mothers": [{"slug": "c", "doc_order": 3}]
+        }));
+        assert_eq!(
+            evs.iter().map(|e| e["slug"].as_str().unwrap()).collect::<Vec<_>>(),
+            vec!["b", "a", "c"]
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
 }

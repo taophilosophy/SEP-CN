@@ -48,7 +48,7 @@
 | ---- | ---- | ---- |
 | 知难行易 | 先明确方向与验收判据，再选手段；工具与文档篇幅都不是完成证据 | `rules/08-intent-first.md`、宪法 VII |
 | 零信任 | 既有中文译文不作底稿或修改依据；可疑处回 `en/`、`html/` 核对；成品可回溯到英文源版本钉（pubinfo、存档版名、SHA-256） | 宪法、ADR-0027 |
-| 主代理单干 | 禁止调用子代理（`Agent`、`Task` 及 workflow 扇出）；例外是用户当轮显式批准并写明范围；**常设例外仅限 073-I（AZ 遍历）只读裁定切片**（子代理只出裁定草稿，写库仍由主代理单线程并逐条核对；073 关闭即失效） | ADR-0034、ADR-0136 |
+| 主代理单干 | 禁止调用子代理（`Agent`、`Task` 及 workflow 扇出）；例外是用户当轮显式批准并写明范围；**常设例外两处**：073-I（AZ 遍历）只读裁定切片（ADR-0136）与 083 J 组（多语种译本对照）只读通读切片（ADR-0138）——子代理只出草稿，写库／并账仍由主代理单线程并逐条核对；073 关闭即失效 | ADR-0034、ADR-0136、ADR-0138 |
 | Rust 禁 unsafe | 一律禁止 `unsafe`；crate 级 `#![forbid(unsafe_code)]`＋根 `Cargo.toml [workspace.lints.rust]`＋CI `clippy -D unsafe_code`，违者即红 | 用户 2026-11-30 全局要求；`rules/05/rust-engineering.md` §4 |
 | LLVM 原生工具链 | Windows 一律 `x86_64-pc-windows-gnullvm`＋llvm-mingw（clang 驱动 + lld）；**禁 MSVC 工具链**（不装／不用 BuildTools，不用 msvc 目标）；**不引入 GNU 工具**（不装 gcc／binutils／MSYS2）；本机 rustup 默认 host 为 gnullvm、仅保留滚动 stable；CI Windows 腿装钉版 llvm-mingw | 用户 2026-12-26 铁律；ADR-0134、`rules/05/rust-engineering.md` R2.5／R2.6 |
 | Rust 工程治理 | Q1 A：Tier A＋B；Q2 B：CI 白名单仅格式／分析／PDF；Q3 A：标准条款级对标不认证；Q4 C：workspace＋lib＋bin；Q5 C：滚动 stable、不钉版本；Q6 B：SPDX 3.0.1＋attestation＋checksum；Q7 C：预算从宽档；Q8 A：第三方 Rust 辅助工具允许（钉版／理由／可替换，不进 CI 白名单）；缓存／产物／清理有预算；W6（T063–T070）自 2026-12-04 起并入 `specs/073-residual-consolidation/` 收尾，Python 面已清零（ADR-0126）；状态以 073 任务书为准 | `rules/05/rust-engineering.md`、073 任务书 |

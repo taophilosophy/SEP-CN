@@ -1199,4 +1199,215 @@ mod tests {
         }
         assert!(check_postpub(&d).is_empty(), "{:?}", check_postpub(&d));
     }
+
+    // ---- K2 覆盖率补测（2026-12-27） ----
+
+    fn k2_temp(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let dir = std::env::temp_dir().join(format!("sep-v2-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        dir
+    }
+
+    #[test]
+    fn k2_score_and_score_file() {
+        let card = repo_card();
+        assert!(score(&card, 0, &[]).is_err());
+        assert!(
+            score(
+                &card,
+                10,
+                &[json!({"category": "nope", "severity": "Minor", "count": 1})]
+            )
+            .is_err()
+        );
+        assert!(
+            score(
+                &card,
+                10,
+                &[json!({"category": "accuracy", "severity": "Fatal", "count": 1})]
+            )
+            .is_err()
+        );
+        assert!(
+            score(
+                &card,
+                10,
+                &[json!({"category": "accuracy", "severity": "Minor", "count": -1})]
+            )
+            .is_err()
+        );
+        let ok = score(
+            &card,
+            1000,
+            &[json!({"category": "accuracy", "severity": "Major", "count": 1})],
+        )
+        .unwrap();
+        assert!(ok["pass_publication"].is_boolean());
+        let ok0 = score(&card, 1000, &[]).unwrap();
+        assert_eq!(ok0["critical"], json!(0));
+        assert_eq!(ok0["score"], json!(100.0));
+        let mut plain = card.clone();
+        plain.as_object_mut().unwrap().remove("calibration");
+        let p = score(
+            &plain,
+            1000,
+            &[json!({"category": "accuracy", "severity": "Minor", "count": 1})],
+        )
+        .unwrap();
+        assert!(p["score"].as_f64().unwrap() < 100.0);
+
+        let root = k2_temp("score");
+        std::fs::create_dir_all(root.join("rules")).unwrap();
+        std::fs::write(
+            root.join("rules/qa-scorecard.json"),
+            serde_json::to_string(&card).unwrap(),
+        )
+        .unwrap();
+        std::fs::write(
+            root.join("rules/evaluator-registry.json"),
+            serde_json::to_string(&repo_evaluator()).unwrap(),
+        )
+        .unwrap();
+        std::fs::write(
+            root.join("f.json"),
+            serde_json::to_string(&json!({"words": 1000, "items": []})).unwrap(),
+        )
+        .unwrap();
+        let env = score_file(&root, "f.json");
+        assert_eq!(env.exit_code, EXIT_OK, "{env:?}");
+        std::fs::write(root.join("bad.json"), "{\"items\": []}").unwrap();
+        assert_eq!(score_file(&root, "bad.json").exit_code, crate::EXIT_INPUT_MISSING);
+        assert_eq!(score_file(&root, "missing.json").exit_code, crate::EXIT_INPUT_MISSING);
+        std::fs::remove_file(root.join("rules/qa-scorecard.json")).unwrap();
+        assert_eq!(score_file(&root, "f.json").exit_code, crate::EXIT_INPUT_MISSING);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k2_check_archive_rules() {
+        use sha2::{Digest, Sha256};
+        let root = k2_temp("archive");
+        std::fs::write(root.join("doc.md"), "hello").unwrap();
+        let sha: String = Sha256::digest(b"hello").iter().map(|b| format!("{b:02x}")).collect();
+        let schema = json!({
+            "required_types": ["spec"],
+            "item_fields": ["type", "path", "sha256", "date", "owner", "status"],
+            "status_values": ["present", "missing"]
+        });
+        let manifest = json!({"items": [{
+            "type": "spec", "path": "doc.md", "sha256": sha,
+            "date": "2026-12-27", "owner": "me", "status": "present"
+        }]});
+        assert!(
+            check_archive(&root, &schema, &manifest).is_empty(),
+            "{:?}",
+            check_archive(&root, &schema, &manifest)
+        );
+        let mut m = manifest.clone();
+        m["items"][0]["sha256"] = json!("0".repeat(64));
+        assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("不符")));
+        let mut m = manifest.clone();
+        m["items"][0]["status"] = json!("weird");
+        assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("非法")));
+        let mut m = manifest.clone();
+        m["items"][0]["status"] = json!("missing");
+        assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("缺归档项")));
+        let mut m = manifest.clone();
+        m["items"][0]["path"] = json!("nope.md");
+        assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("不存在")));
+        let mut m = manifest.clone();
+        m["items"][0]["date"] = json!("2026/12/27");
+        assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("date 非")));
+        let mut m = manifest.clone();
+        m["items"][0]["owner"] = json!("");
+        assert!(check_archive(&root, &schema, &m).iter().any(|e| e.contains("缺 owner")));
+        let mut m = manifest.clone();
+        m["items"][0].as_object_mut().unwrap().remove("path");
+        assert!(
+            check_archive(&root, &schema, &m)
+                .iter()
+                .any(|e| e.contains("缺字段 path"))
+        );
+        assert!(
+            check_archive(&root, &schema, &json!({"items": []}))
+                .iter()
+                .any(|e| e.contains("缺归档类型"))
+        );
+        let fallback = check_archive(&root, &json!({}), &manifest);
+        assert!(!fallback.is_empty());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k2_check_t175_docs() {
+        let root = k2_temp("t175");
+        let dir = root.join("specs/064-flow-spec-audit/results");
+        std::fs::create_dir_all(&dir).unwrap();
+        let mut sync = String::from("| 源 | a | b | 落点 | 优先级 |\n| --- | --- | --- | --- | --- |\n");
+        for s in T175_SOURCES {
+            sync.push_str(&format!("| {s} | d | x | 已同步 | P1 |\n"));
+        }
+        std::fs::write(dir.join("t175-rule-sync.md"), sync).unwrap();
+        let mut pilot = String::from(
+            "P0 P1 P2 P3 P4 P5 P6\n| slug | a | b | c | d | e | f | g | h |\n|---|---|---|---|---|---|---|---|---|\n",
+        );
+        for s in T175_SLUGS {
+            pilot.push_str(&format!("| {s} | a | b | c | d | e | f | g | h |\n"));
+        }
+        std::fs::write(dir.join("t175-pilot-plan.md"), pilot).unwrap();
+        std::fs::write(dir.join("t175-g5-checklist.md"), "T170–T175 11 件 差异表 G5 通过").unwrap();
+        std::fs::write(
+            dir.join("t175-closure.md"),
+            "不执行翻译 不改任务状态 不新增 T 号 不整体勾选",
+        )
+        .unwrap();
+        let v = check_t175(&root).unwrap();
+        for k in ["rule_sync", "pilot_plan", "g5", "closure"] {
+            assert!(v[k].as_array().unwrap().is_empty(), "{k}: {v}");
+        }
+        // 负例：缺源 + 悬空落点
+        let mut bad = String::from("| 源 | a | b | 落点 | 优先级 |\n| --- | --- | --- | --- | --- |\n");
+        bad.push_str("| rules/04 | d | x | — | P9 |\n");
+        std::fs::write(dir.join("t175-rule-sync.md"), bad).unwrap();
+        let v = check_t175(&root).unwrap();
+        assert!(!v["rule_sync"].as_array().unwrap().is_empty());
+        let empty = k2_temp("t175-empty");
+        assert!(check_t175(&empty).is_err());
+        let _ = std::fs::remove_dir_all(&root);
+        let _ = std::fs::remove_dir_all(&empty);
+    }
+
+    #[test]
+    fn k2_tbx_sample_and_run() {
+        let root = k2_temp("tbx");
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        let tbx = r#"<conceptEntry id="c1"><descrip type="status">current</descrip><descrip type="date">2026-12-27</descrip><descrip type="owner">me</descrip><descrip type="view">shu-yu</descrip><langSec xml:lang="en"><term>alpha</term></langSec><langSec xml:lang="zh"><term>甲</term></langSec></conceptEntry>
+<conceptEntry id="c1"><descrip type="status">bogus</descrip><descrip type="date">bad</descrip><descrip type="owner"></descrip><descrip type="view">xx</descrip></conceptEntry>"#;
+        std::fs::write(root.join("baseline/termbase-sample.tbx"), tbx).unwrap();
+        let errs = check_tbx_sample(&root);
+        assert!(errs.iter().any(|e| e.contains("重复 conceptEntry")), "{errs:?}");
+        assert!(errs.iter().any(|e| e.contains("状态非法")), "{errs:?}");
+        assert!(errs.iter().any(|e| e.contains("日期缺失")), "{errs:?}");
+        assert!(errs.iter().any(|e| e.contains("缺 owner")), "{errs:?}");
+        assert!(errs.iter().any(|e| e.contains("view 非法")), "{errs:?}");
+        assert!(errs.iter().any(|e| e.contains("缺 term")), "{errs:?}");
+
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert_eq!(env.data["ok"], json!(false));
+        assert!(env.data.get("tbx").is_some());
+        assert!(env.data.get("t175").is_some());
+        assert!(env.data.get("governance").is_some());
+
+        let empty = k2_temp("tbx-empty");
+        let errs = check_tbx_sample(&empty);
+        assert!(errs[0].contains("输入缺失"), "{errs:?}");
+        let _ = std::fs::remove_dir_all(&root);
+        let _ = std::fs::remove_dir_all(&empty);
+    }
 }

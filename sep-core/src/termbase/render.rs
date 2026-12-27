@@ -334,4 +334,108 @@ mod tests {
         let out = render_text(Kind::Terms, &[r], &tpl);
         assert_eq!(out, "| k | — | 译 | — | ADR | 2026-12-01 |\n");
     }
+
+    // ---- K2 覆盖率补测（2026-12-27） ----
+
+    fn k2_person(section: &str, order: usize, key: &str) -> Record {
+        let mut r = Record::base(Kind::Persons, key, "", "译名");
+        r.section = section.to_string();
+        r.order = order;
+        r.date = "2026-12-01".to_string();
+        r.source_ref = "ADR".to_string();
+        r.alias = "别名".to_string();
+        r.nationality = "英".to_string();
+        r.life = "1900-1980".to_string();
+        r
+    }
+
+    #[test]
+    fn k2_kind_helpers_and_misc() {
+        assert!(header_of(Kind::Terms).contains("terms.tbx"));
+        assert!(header_of(Kind::Persons).contains("persons.tbx"));
+        assert!(matches!(resolve_kind("terms").unwrap(), Kind::Terms));
+        assert!(matches!(resolve_kind("persons").unwrap(), Kind::Persons));
+        assert!(resolve_kind("bogus").is_err());
+        assert_eq!(dash(""), "—");
+        assert_eq!(dash("x"), "x");
+        assert_eq!(marker_id("@@ROW:abc@@"), Some("abc"));
+        assert_eq!(marker_id("plain"), None);
+        assert_eq!(first_diff("abc", "abd"), 2);
+        assert_eq!(first_diff("ab", "abcd"), 2);
+        assert_eq!(safe_slice("中文abc", 1, 4), "中文");
+        assert_eq!(safe_slice("abc", 0, 99), "abc");
+    }
+
+    #[test]
+    fn k2_render_text_persons_rows() {
+        let p = k2_person("P", 1, "p1");
+        let tpl = format!("## P\n\n@@ROW:{}@@\n", p.id);
+        let out = render_text(Kind::Persons, &[p], &tpl);
+        assert!(
+            out.contains("| p1 | 别名 | 译名 | 英 | 1900-1980 | — | ADR | 2026-12-01 |"),
+            "{out}"
+        );
+    }
+
+    #[test]
+    fn k2_render_and_check_md_flow() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-render-k2-{}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("baseline/termbase")).unwrap();
+        let recs = vec![rec("A", 1, "a"), rec("B", 2, "b")];
+        let counts = tbx::counts(&recs);
+        let tbx_text = tbx::serialize(Kind::Terms, &recs, &counts);
+        fs::write(root.join("baseline/termbase/terms.tbx"), tbx_text).unwrap();
+        let tpl = format!(
+            "{}\n## A\n\n@@ROW:{}@@\n\n## B\n\n@@ROW:{}@@\n",
+            header_of(Kind::Terms),
+            recs[0].id,
+            recs[1].id
+        );
+        fs::write(root.join("baseline/termbase/terms.tpl.md"), &tpl).unwrap();
+        let env = run(&root, "terms", false);
+        assert_eq!(env.exit_code, EXIT_OK, "{env:?}");
+        assert_eq!(env.data["written"], json!(true));
+        let env = run(&root, "terms", true);
+        assert_eq!(env.exit_code, EXIT_OK, "{env:?}");
+        assert_eq!(env.data["up_to_date"], json!(true));
+        let env = check_md(&root, "terms");
+        assert_eq!(env.exit_code, EXIT_OK, "{env:?}");
+        let md = root.join("zh/shu-yu-biao.md");
+        let mut cur = fs::read_to_string(&md).unwrap();
+        cur.push_str("extra");
+        fs::write(&md, &cur).unwrap();
+        let env = run(&root, "terms", true);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_NOT_UP_TO_DATE"),
+            "{:?}",
+            env.errors
+        );
+        let env = check_md(&root, "terms");
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let nohead = cur.replacen(&header_of(Kind::Terms), "", 1);
+        fs::write(&md, &nohead).unwrap();
+        let env = check_md(&root, "terms");
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("缺生成头")),
+            "{:?}",
+            env.errors
+        );
+        fs::remove_file(root.join("baseline/termbase/terms.tpl.md")).unwrap();
+        let env = check_md(&root, "terms");
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let env = run(&root, "terms", false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_file(&md).unwrap();
+        let env = check_md(&root, "terms");
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let env = run(&root, "bogus", true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let _ = fs::remove_dir_all(&root);
+    }
 }
