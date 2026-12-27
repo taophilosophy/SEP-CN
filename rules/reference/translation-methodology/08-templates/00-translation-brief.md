@@ -1,6 +1,6 @@
 # 翻译简报模板
 
-**说明**：本模板是项目级 L2 文件，承载任务书的内容参数。字段定义见 [02-project/00-project-specification.md](../02-project/00-project-specification.md)；质量等级与阈值见 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)。完整任务书执行版见 [07-task-book.md](07-task-book.md)。执行期间放 `.work/`，完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 清理或压缩。
+**说明**：本模板是项目级 L2 文件，承载任务书的内容参数。字段定义见 [02-project/00-project-specification.md](../../references/02-project/00-project-specification.md)；质量等级与阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。完整任务书执行版见 [07-task-book.md](07-task-book.md)。执行期间放 `.work/`，完成后按 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) 清理或压缩。
 
 ## 1. 基本信息
 
@@ -13,6 +13,19 @@
 | 创建日期 | |
 | 版本 | |
 
+### 1.1 询问记录（必填附件）
+
+简报的必填字段必须来自向委托方的询问与确认，不得代填默认值。询问记录写入 `.work/brief/inquiry.md`，至少含：
+
+| 字段 | 内容 |
+| ---- | ---- |
+| 询问日期 | |
+| 确认人／渠道 | |
+| 已问事项 | 读者、用途、范围、质量等级、语域、术语与专名、引文与译注、交付格式、审校配置、验收判据、许可、保密、AI、署名 |
+| 已答事项 | 逐项记录回答；不得只写“已确认” |
+| 未答事项 | 标 `[待确认]`；阻塞相关阶段 |
+| 委托方明确授权的默认值 | 写明授权人与范围 |
+
 ## 2. 内容参数
 
 | 字段 | 填写 | 备注 |
@@ -23,7 +36,7 @@
 | 用途 | 出版／教学／内部／快速理解 | |
 | 学科领域 | | |
 | 术语依据 | 项目术语库／领域通行译名／权威译本 | |
-| 语域 | R1 严格学术／R2 学术／R3 半通俗／R4 政策／R5 内部 | 见 [04-standards/00-register.md](../04-standards/00-register.md) |
+| 语域 | R1 严格学术／R2 学术／R3 半通俗／R4 政策／R5 内部 | 见 [04-standards/00-register.md](../../references/04-standards/00-register.md) |
 | 对应程度 | 全译／节译／摘译／编译 | 节译须列范围 |
 | 源格式 → 目标格式 | PDF／AsciiDoc／PO／DOCX → Markdown | |
 | 复杂度 | 多栏／公式／引文／表格／跨学科 | |
@@ -116,7 +129,7 @@
 * 最终交付：`output/<slug>.md`
 * 可选完成报告：`output/COMPLETION.md`
 * 完成判定：任务书＋四件套（源审计、术语风格、审校 QA、签收）
-* 清理：按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md)
+* 清理：按 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md)
 * 需长期保留的许可／合同／作者确认：存项目档案，不存 `.work/`
 
 ## 10. 批准

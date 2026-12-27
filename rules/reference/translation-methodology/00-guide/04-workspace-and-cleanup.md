@@ -19,7 +19,7 @@
 
 ## 2. 目录布局
 
-采用本方法论的项目，在本文件夹内按以下布局工作：
+采用本方法论的项目，**在项目自己的工作目录**（不是技能安装目录）按以下布局工作。技能安装目录默认只读，不在其中建立 `.work/` 或写交付物。
 
 ```text
 translation-methodology/
@@ -179,7 +179,7 @@ Thumbs.db
 
 四件套不是四份必须永久保存的文件，而是四个**必须曾经成立**的判据。完成后，证据可压缩为一页完成报告（见第 7 节），原始记录按第 6 节清理。
 
-四件套的填报表见 [08-templates/08-four-piece-set.md](../08-templates/08-four-piece-set.md)；可执行任务书见 [08-templates/07-task-book.md](../08-templates/07-task-book.md)。两表都放 `.work/`，不入 Git；完成后按本文件清理或压缩。
+四件套的填报表见 [assets/templates/08-four-piece-set.md](../08-templates/08-four-piece-set.md)；可执行任务书见 [assets/templates/07-task-book.md](../08-templates/07-task-book.md)。两表都放 `.work/`，不入 Git；完成后按本文件清理或压缩。
 
 若项目任务书对“四件套”另有定义，以任务书为准；任务书未定义时，按本节执行。
 
@@ -217,14 +217,14 @@ Thumbs.db
 
 保留：
 
-* 本方法论文档（`README.md`、`00-guide/` 至 `09-appendix/`）。
+* 本 skill 的文档（`SKILL.md`、`README.md`、`CHANGELOG.md`、`LICENSE`、`SECURITY.md`、`CONTRIBUTING.md`、`references/`、`assets/`、`scripts/`）。
 * `output/` 中的最终中文 Markdown。
 * 可选的一页完成报告 `output/COMPLETION.md`（仅当任务书要求审计留档）。
-* `.gitignore` 本身。
+* 项目自己的 `.gitignore`。
 
 ### 6.3 清理命令
 
-在**本文件夹根目录**执行，先干跑，再实删：
+在**项目工作目录的根目录**执行，先干跑，再实删。以下命令**不得在技能安装目录执行**（安装目录默认只读，且可能误删技能文件）；先运行查看行确认范围，再运行删除行。
 
 ```bash
 # 1. 看清将被删除的未跟踪/忽略文件

@@ -1,8 +1,8 @@
 # 任务书模板
 
-**定位**：本模板是项目的执行任务书。内容参数以 [00-translation-brief.md](00-translation-brief.md) 为详细底表；本模板补齐执行所需的范围、里程碑、角色、交付、验收、进度标记与变更控制。规则见 [02-project/00-project-specification.md](../02-project/00-project-specification.md) 与 [03-process/00-workflow.md](../03-process/00-workflow.md)。
+**定位**：本模板是项目的执行任务书。内容参数以 [00-translation-brief.md](00-translation-brief.md) 为详细底表；本模板补齐执行所需的范围、里程碑、角色、交付、验收、进度标记与变更控制。规则见 [02-project/00-project-specification.md](../../references/02-project/00-project-specification.md) 与 [03-process/00-workflow.md](../../references/03-process/00-workflow.md)。
 
-**使用方式**：复制到项目 `.work/` 下填写，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) 压缩为完成报告并删除。若项目已有自己的任务书模板，以其为准；本模板是可迁移基线。
+**使用方式**：复制到项目 `.work/` 下填写，**不入 Git**；完成后按 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) 压缩为完成报告并删除。若项目已有自己的任务书模板，以其为准；本模板是可迁移基线。
 
 ## 1. 基本信息
 
@@ -57,7 +57,7 @@
 | 目标读者 | 知识水平、语言变体、使用场景 |
 | 用途 | 出版／教学／内部／快速理解 |
 | 质量等级 | Q-A／Q-B／Q-C |
-| 语域 | R1／R2／R3／R4／R5，见 [04-standards/00-register.md](../04-standards/00-register.md) |
+| 语域 | R1／R2／R3／R4／R5，见 [04-standards/00-register.md](../../references/04-standards/00-register.md) |
 | 学科领域 | |
 | 术语依据 | 项目术语库／领域通行译名／权威译本 |
 
@@ -89,7 +89,7 @@
 
 | 阶段 | 负责人 | 计划日期 | 完成判据 | 实际完成 |
 | ---- | ------ | -------- | -------- | -------- |
-| P0 立项 | | | 任务书批准 | |
+| P0 立项 | | | 询问记录＋任务书批准；未答项为 0 或已标阻塞 | |
 | P1 源审计 | | | 五面结论＋缺陷处置 | |
 | P2 准备 | | | 术语、风格、分段、源映射 | |
 | P3 初译 | | | 全部单元有译文；标记守恒 | |
@@ -129,7 +129,7 @@
 | Markdown 检查 | 按指标表 | lint | |
 | 出版编校差错率 | 按指标表（出版项目） | 校对 | |
 
-阈值只在 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md) 定义；本表只写“按指标表”，不复制数字。
+阈值只在 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md) 定义；本表只写“按指标表”，不复制数字。
 
 ## 9. AI、数据与合规
 
@@ -165,7 +165,7 @@
 - [ ] 无中间产物入库
 ```
 
-状态取值与完成判定见 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) §4–§5。四件套填报表见 [08-four-piece-set.md](08-four-piece-set.md)。
+状态取值与完成判定见 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) §4–§5。四件套填报表见 [08-four-piece-set.md](08-four-piece-set.md)。
 
 ## 12. 变更控制
 
@@ -186,6 +186,7 @@
 ## 14. 检查
 
 * [ ] 源文题录、标识、哈希、获取日期齐全。
+* [ ] 已向委托方逐项询问；询问记录 `.work/brief/inquiry.md` 存在，未答项为 0 或已标阻塞。
 * [ ] 范围、不包含项、节译范围清楚。
 * [ ] 读者、用途、质量等级、语域一致。
 * [ ] 交付物与清理边界明确。

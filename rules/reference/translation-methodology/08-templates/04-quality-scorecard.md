@@ -1,6 +1,6 @@
 # 质量评分卡模板
 
-**说明**：用于按七维记录错误、计算加权密度并判定 pass／conditional／fail。错误分类见 [06-quality/01-error-typology.md](../06-quality/01-error-typology.md)；公式与阈值见 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)。执行期间放 `.work/qa/`，**不入 Git**；完成后清理或压缩。
+**说明**：用于按七维记录错误、计算加权密度并判定 pass／conditional／fail。错误分类见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md)；公式与阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。执行期间放 `.work/qa/`，**不入 Git**；完成后清理或压缩。
 
 ## 1. 基本信息
 
@@ -77,7 +77,7 @@ Critical 必须逐条列出；数量不为 0 时，结论直接 fail，不论 D 
 | Markdown 检查 | | 按指标表 | |
 | 出版编校差错率 | | 按指标表 | |
 
-默认阈值见 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md) §2；本表不复制数字，避免漂移。
+默认阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md) §2；本表不复制数字，避免漂移。
 
 ## 7. 结论
 

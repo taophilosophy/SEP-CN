@@ -1,6 +1,6 @@
 # 交付签收与完成报告模板
 
-**说明**：本模板用于 Q-A／Q-B 项目的放行签收，以及需要审计留档时的完成报告。规则见 [03-process/06-finalization-and-maintenance.md](../03-process/06-finalization-and-maintenance.md) 与 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md)。四件套合并填报表见 [08-four-piece-set.md](08-four-piece-set.md)；本模板可单独使用，也可作为该表 D 部分的详版。
+**说明**：本模板用于 Q-A／Q-B 项目的放行签收，以及需要审计留档时的完成报告。规则见 [03-process/06-finalization-and-maintenance.md](../../references/03-process/06-finalization-and-maintenance.md) 与 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md)。四件套合并填报表见 [08-four-piece-set.md](08-four-piece-set.md)；本模板可单独使用，也可作为该表 D 部分的详版。
 
 ## 1. 基本信息
 
@@ -58,7 +58,7 @@
 | Markdown 检查 | | 按指标表 | |
 | 出版编校差错率 | | 按指标表 | |
 
-默认阈值见 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md) §2；本表不复制数字，避免漂移。
+默认阈值见 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md) §2；本表不复制数字，避免漂移。
 
 ## 5. 残余风险与限制
 
@@ -69,6 +69,7 @@
 AI 使用：<工具、范围、PE 级别、披露>
 使用限制：<不得引用／不得出版／仅内部／其他>
 审校局限：<同人／抽样／未覆盖部分>
+质量等级声明：<产品指标是否达到 Q-A／Q-B／Q-C；过程独立性是否满足；如不满足，写明“不得对外声称 Q-X”>
 ```
 
 ## 6. 交付物清单

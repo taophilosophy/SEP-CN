@@ -1,6 +1,6 @@
 # 术语治理与概念一致性
 
-**定位**：本文件规定术语如何提取、查证、登记、使用、变更与检查。它是“同一概念同一译名”的唯一权威条款；术语表模板见 [08-templates/01-terminology-record.md](../08-templates/01-terminology-record.md)。
+**定位**：本文件规定术语如何提取、查证、登记、使用、变更与检查。它是“同一概念同一译名”的唯一权威条款；术语表模板见 [assets/templates/01-terminology-record.md](../08-templates/01-terminology-record.md)。
 
 ## 1. 一致性的对象是概念，不是拼写
 
@@ -153,6 +153,8 @@
 | economy | 经济 | 节约（economy of thought） |
 | desert | 沙漠 | 应得（moral desert） |
 | sortal | —— | 种类词 |
+
+`warrant` 在认识论中亦有“正当性／根据”等译法；若项目采用，须按义项分列登记，写清与“保证”的区别，不得在同一文本内混用。术语表的价值在于锁定本文用法，不是宣布唯一正确译名。
 
 处理：
 

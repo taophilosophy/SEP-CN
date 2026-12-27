@@ -109,7 +109,7 @@
 | 备注 | 同形异义、语境分流、易混词 |
 | 负责人／日期 | 谁在何时定稿 |
 
-术语条目的模板见 [08-templates/01-terminology-record.md](../08-templates/01-terminology-record.md)。治理规则见 [04-standards/02-terminology.md](../04-standards/02-terminology.md)。项目执行期间，术语候选、查证草稿与临时术语表放 `.work/terms/`，**不入 Git**；定稿术语若需长期复用，应复制到项目自己的术语库或受控档案，不留在临时区。
+术语条目的模板见 [assets/templates/01-terminology-record.md](../08-templates/01-terminology-record.md)。治理规则见 [04-standards/02-terminology.md](../04-standards/02-terminology.md)。项目执行期间，术语候选、查证草稿与临时术语表放 `.work/terms/`，**不入 Git**；定稿术语若需长期复用，应复制到项目自己的术语库或受控档案，不留在临时区。
 
 ### 2.5 先登记后使用
 

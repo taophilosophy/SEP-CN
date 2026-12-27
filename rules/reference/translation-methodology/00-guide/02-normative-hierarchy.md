@@ -10,10 +10,10 @@
 | ---- | ---- | ---- | ---- | -------------- |
 | L0 | 法律、强制性标准与伦理底线 | 版权、隐私、保密、学术诚信、强制性国家标准 | 著作权法、保密协议、出版合同 | 不可 |
 | L1 | 本方法论原则 | 翻译哲学、十二原则、伦理 | [01-principles/](../01-principles/) | 不可；只能按偏离登记 |
-| L2 | 项目规格 | 翻译简报、质量等级、角色、验收判据、偏离 | [08-templates/00-translation-brief.md](../08-templates/00-translation-brief.md) | 可被委托人变更，但须留记录 |
+| L2 | 项目规格 | 翻译简报、质量等级、角色、验收判据、偏离 | [assets/templates/00-translation-brief.md](../08-templates/00-translation-brief.md) | 可被委托人变更，但须留记录 |
 | L3 | 通用规范 | 语体、语法、术语、人名、引文、标点、Markdown、源格式、质量模型 | [04-standards/](../04-standards/)、[05-source-formats/](../05-source-formats/)、[06-quality/](../06-quality/) | 可；须在 L2 登记偏离 |
 | L4 | 流程与角色 | 端到端流程、阶段职责、工具使用 | [02-project/](../02-project/)、[03-process/](../03-process/)、[07-tooling/](../07-tooling/) | 可；须在 L2 登记裁剪或偏离 |
-| L5 | 模板与检查清单 | 表格、报告、清单 | [08-templates/](../08-templates/)、[09-appendix/01-checklists.md](../09-appendix/01-checklists.md) | 可；模板字段可增删，但证据不得缺 |
+| L5 | 模板与检查清单 | 表格、报告、清单 | [assets/templates/](../08-templates/)、[09-appendix/01-checklists.md](../09-appendix/01-checklists.md) | 可；模板字段可增删，但证据不得缺 |
 | L6 | 项目执行记录 | 审校报告、评分卡、缺陷日志、签收单 | 项目 `.work/` | 不具规范效力；是证据，不是规则 |
 
 **读法**：上位覆盖下位。L6 的记录不能改变 L3 的规则；它只能证明 L3 被执行，或证明某次偏离已被 L2 批准。
@@ -44,7 +44,7 @@
 
 ### 规则六：仍不能裁决时停手
 
-停止执行，写一条决策记录（[08-templates/02-style-decision.md](../08-templates/02-style-decision.md)），说明冲突条款、两种解释、各自后果、建议方案，交项目负责人或委托人裁定。不得“先用一个，以后再说”。以后再说通常等于永远不说。
+停止执行，写一条决策记录（[assets/templates/02-style-decision.md](../08-templates/02-style-decision.md)），说明冲突条款、两种解释、各自后果、建议方案，交项目负责人或委托人裁定。不得“先用一个，以后再说”。以后再说通常等于永远不说。
 
 ## 3. 同一文件内部的冲突
 
@@ -115,9 +115,9 @@
 
 ### 7.3 落地
 
-1. 写决策记录（可用 [08-templates/02-style-decision.md](../08-templates/02-style-decision.md)）。
+1. 写决策记录（可用 [assets/templates/02-style-decision.md](../08-templates/02-style-decision.md)）。
 2. 改正文；同一规则只改一处，其他文件改链接。
-3. 更新 [README](../README.md) 的版本表与文件索引（如新增文件）。
+3. 更新 [CHANGELOG](../CHANGELOG.md) 与 [README](../README.md) 的文件索引（如新增文件）。
 4. 跑链接检查与 Markdown 检查。
 5. 提交信息写明“方法论 vX.Y：一句话变更”。
 

@@ -18,7 +18,7 @@
 4. [02-project/00-project-specification.md](../02-project/00-project-specification.md)：翻译简报。
 5. [02-project/01-roles-and-risk.md](../02-project/01-roles-and-risk.md)：角色与风险。
 6. [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)：质量等级与放行线。
-7. [08-templates/00-translation-brief.md](../08-templates/00-translation-brief.md)、[08-templates/06-delivery-signoff.md](../08-templates/06-delivery-signoff.md)：两张必须填的表。
+7. [assets/templates/00-translation-brief.md](../08-templates/00-translation-brief.md)、[assets/templates/06-delivery-signoff.md](../08-templates/06-delivery-signoff.md)：两张必须填的表。
 
 ### 2.2 译者
 
@@ -38,7 +38,7 @@
 3. [03-process/04-review.md](../03-process/04-review.md)：修订、审阅、校对各自做什么。
 4. [03-process/05-quality-evaluation.md](../03-process/05-quality-evaluation.md)：评分与抽样。
 5. [04-standards/01-grammar-and-syntax.md](../04-standards/01-grammar-and-syntax.md)：语言问题的判定依据。
-6. [08-templates/03-review-report.md](../08-templates/03-review-report.md)、[08-templates/04-quality-scorecard.md](../08-templates/04-quality-scorecard.md)。
+6. [assets/templates/03-review-report.md](../08-templates/03-review-report.md)、[assets/templates/04-quality-scorecard.md](../08-templates/04-quality-scorecard.md)。
 
 ### 2.4 工具／工程人员
 
@@ -78,7 +78,7 @@
 
 * 读 [README](../README.md) 第 1、2、5 节。
 * 读 [03-quickstart.md](03-quickstart.md)。
-* 填一张最小翻译简报（[08-templates/00-translation-brief.md](../08-templates/00-translation-brief.md)）。
+* 填一张最小翻译简报（[assets/templates/00-translation-brief.md](../08-templates/00-translation-brief.md)）。
 * 读 [09-appendix/01-checklists.md](../09-appendix/01-checklists.md) 的“开工前”与“交付前”两节。
 
 ### 4.2 两小时：能独立完成一篇短文档

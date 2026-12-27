@@ -1,6 +1,6 @@
 # 四件套填报表
 
-**定位**：本文件是“四件套”的合并填报表，也是完成判定的证据包。四件套为：A 源审计与版本钉、B 术语与风格基线、C 审校与质量评估、D 交付签收。规则见 [00-guide/04-workspace-and-cleanup.md](../00-guide/04-workspace-and-cleanup.md) §5；错误分类与阈值见 [06-quality/01-error-typology.md](../06-quality/01-error-typology.md) 与 [06-quality/02-metrics-and-thresholds.md](../06-quality/02-metrics-and-thresholds.md)。
+**定位**：本文件是“四件套”的合并填报表，也是完成判定的证据包。四件套为：A 源审计与版本钉、B 术语与风格基线、C 审校与质量评估、D 交付签收。规则见 [00-guide/04-workspace-and-cleanup.md](../../references/00-guide/04-workspace-and-cleanup.md) §5；错误分类与阈值见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md) 与 [06-quality/02-metrics-and-thresholds.md](../../references/06-quality/02-metrics-and-thresholds.md)。
 
 **使用方式**：复制到 `.work/` 下填写，**不入 Git**。四部分全部成立后，方可对照任务书判定 `done`；随后把结论压缩为 `output/COMPLETION.md`（如任务书要求审计），删除 `.work/` 与一切非交付物。若任务书对四件套另有定义，以任务书为准。
 
@@ -137,7 +137,7 @@
 | 地区惯例 | | | | |
 | 合计 | | | | |
 
-类别与严重度按 [06-quality/01-error-typology.md](../06-quality/01-error-typology.md) 判定。
+类别与严重度按 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md) 判定。
 
 ### C.3 Critical 清单
 

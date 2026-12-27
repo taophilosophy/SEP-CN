@@ -51,8 +51,8 @@
 
 ### 5.1 登记位置
 
-* 项目级：翻译简报的“裁剪与偏离”表（[08-templates/00-translation-brief.md](../08-templates/00-translation-brief.md)）。
-* 批次级：批次记录或项目决策记录（[08-templates/02-style-decision.md](../08-templates/02-style-decision.md) 可兼作决策记录模板）。
+* 项目级：翻译简报的“裁剪与偏离”表（[assets/templates/00-translation-brief.md](../08-templates/00-translation-brief.md)）。
+* 批次级：批次记录或项目决策记录（[assets/templates/02-style-decision.md](../08-templates/02-style-decision.md) 可兼作决策记录模板）。
 * 单条级：审校报告或缺陷日志的备注栏。
 
 ### 5.2 偏离记录的最小字段

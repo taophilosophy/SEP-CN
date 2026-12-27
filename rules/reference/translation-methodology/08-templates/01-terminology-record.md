@@ -1,6 +1,6 @@
 # 术语条目模板
 
-**说明**：术语条目用于登记概念、译名、依据与状态。规则见 [04-standards/02-terminology.md](../04-standards/02-terminology.md)。执行期间放 `.work/terms/`，**不入 Git**；长期复用请迁入受控术语库。
+**说明**：术语条目用于登记概念、译名、依据与状态。规则见 [04-standards/02-terminology.md](../../references/04-standards/02-terminology.md)。执行期间放 `.work/terms/`，**不入 Git**；长期复用请迁入受控术语库。
 
 ## 1. 单条术语
 

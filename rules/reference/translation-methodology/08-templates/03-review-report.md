@@ -1,6 +1,6 @@
 # 审校报告模板
 
-**说明**：用于双语修订、单语审阅、领域审阅与校对的记录。规则见 [03-process/04-review.md](../03-process/04-review.md)；错误分类见 [06-quality/01-error-typology.md](../06-quality/01-error-typology.md)。执行期间放 `.work/reviews/`，**不入 Git**；完成后清理或压缩进完成报告。
+**说明**：用于双语修订、单语审阅、领域审阅与校对的记录。规则见 [03-process/04-review.md](../../references/03-process/04-review.md)；错误分类见 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md)。执行期间放 `.work/reviews/`，**不入 Git**；完成后清理或压缩进完成报告。
 
 ## 1. 基本信息
 
@@ -36,7 +36,7 @@
 | -- | ---- | ---- | ------ | ---- | ---- | -------- | ---- | ---- |
 | R-001 | | 术语／准确性／语言／风格／格式 | Critical／Major／Minor | | | | | 已改／待确认／不采纳 |
 
-类别与严重度按 [06-quality/01-error-typology.md](../06-quality/01-error-typology.md) 判定；一条问题只记一个主类。
+类别与严重度按 [06-quality/01-error-typology.md](../../references/06-quality/01-error-typology.md) 判定；一条问题只记一个主类。
 
 ## 4. 语体与可读性
 
