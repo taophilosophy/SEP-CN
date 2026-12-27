@@ -1,7 +1,7 @@
-# 083 任务清单（勾选摘要，rev 1）
+# 083 任务清单（勾选摘要，rev 2）
 
-> 083 是 073 的**子任务**，不计入 073 的 119 单元。本表是工作勾选摘要；权威状态与证据见 `spec.md`、`plan.md`、`execution-log/`、`results/`。
-> 计数快照：2026-12-25（`read-through.jsonl` 实测）。
+> 083 是 073 的**子任务**，不计入 073 的执行单元（现行 124；原 119）。本表是工作勾选摘要；权威状态与证据见 `spec.md`、`plan.md`、`execution-log/`、`results/`。
+> 计数快照：2026-12-27（`read-through.jsonl` 实测）。2026-12-26 收编时补读的 4 条葡文已补勾（全段通读、349 条 issues 已并入 `ref-errata.tsv`）；未完成由 195 校正为 **191**（葡文 186＋日文 1＋收口 4）。
 
 ## 1 已完成（勾选）
 
@@ -26,7 +26,7 @@
 - [x] P18 四件套：plan／tasks／execution-log（本批）
 - [x] D1 §12.2 措辞对齐实现；D2 refetch_policy；D6 specs index rev 25；D7 两处 state 过期登记（flags 23）
 
-## 2 未完成：葡文通读（190 条，按语义册分组）
+## 2 未完成：葡文通读（186 条，按语义册分组）
 
 > 状态以 `baseline/xref/eval/read-through.jsonl` 为准；每条完成须 `paras_read=paras_total`、写 issues TSV 并进 `ref-errata.tsv`。
 
@@ -121,10 +121,10 @@
 - [ ] `pt-sif-ufpel-15547043__zhuangzi`（243 段，Summer 2023）
 - [ ] `pt-sif-ufpel-15547043__laozi`（292 段，Winter 2018）
 
-### 册 15571579（6 条／662 段）
+### 册 15571579（余 4 条／479 段）
 
-- [ ] `pt-sif-ufpel-15571579__feminism-femhist`（88 段，Summer 2023）
-- [ ] `pt-sif-ufpel-15571579__feminism-political`（95 段，Summer 2023）
+- [x] `pt-sif-ufpel-15571579__feminism-femhist`（88 段，Summer 2023）——完成（2026-12-25 通读；114 条 issues 已并入 `ref-errata.tsv`）
+- [x] `pt-sif-ufpel-15571579__feminism-political`（95 段，Summer 2023）——完成（2026-12-25 通读；58 条 issues 已并入 `ref-errata.tsv`）
 - [ ] `pt-sif-ufpel-15571579__latinx`（107 段，Summer 2023）
 - [ ] `pt-sif-ufpel-15571579__feminist-philosophy`（112 段，Summer 2023）
 - [ ] `pt-sif-ufpel-15571579__feminism-environmental`（126 段，Summer 2023）
@@ -266,9 +266,9 @@
 - [ ] `pt-sif-ufpel-15701142__moral-character-empirical`（330 段，Spring 2021）
 - [ ] `pt-sif-ufpel-15701142__aristotle-ethics`（388 段，Summer 2018）
 
-### 册 15717680（4 条／571 段）
+### 册 15717680（余 3 条／488 段）
 
-- [ ] `pt-sif-ufpel-15717680__liberalism`（83 段，Spring 2018）
+- [x] `pt-sif-ufpel-15717680__liberalism`（83 段，Spring 2018）——完成（2026-12-25 通读；115 条 issues 已并入 `ref-errata.tsv`）
 - [ ] `pt-sif-ufpel-15717680__democracy`（102 段，Summer 2021）
 - [ ] `pt-sif-ufpel-15717680__ancient-political`（164 段，Winter 2018）
 - [ ] `pt-sif-ufpel-15717680__medieval-political`（222 段，Winter 2019）
@@ -312,9 +312,9 @@
 - [ ] `pt-sif-ufpel-15547312__buddhism-huayan`（289 段，Winter 2019）
 - [ ] `pt-sif-ufpel-15547312__buddhism-tiantai`（314 段，Summer 2022）
 
-### 册 15616889（3 条／599 段）
+### 册 15616889（余 2 条／511 段）
 
-- [ ] `pt-sif-ufpel-15616889__creation-conservation`（88 段，Summer 2024）
+- [x] `pt-sif-ufpel-15616889__creation-conservation`（88 段，Summer 2024）——完成（2026-12-25 通读；62 条 issues 已并入 `ref-errata.tsv`）
 - [ ] `pt-sif-ufpel-15616889__sin-christian`（249 段，Winter 2010）
 - [ ] `pt-sif-ufpel-15616889__free-will-foreknowledge`（262 段，Summer 2024）
 

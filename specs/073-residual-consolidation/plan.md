@@ -62,8 +62,9 @@ Z1 ─> Z2 ─> Z3 ─> Z4 ─> Z5 ─> Z6 ─> Z7 ─> Z8
 | P12-H | H1–H4 | P11 484 复算；新谓词 0 命中；075 无残留 |
 | P13-I | I0＋27 波＋I28＋I29–I33＋I34 | 27／27 波；1,873 行；9,244 覆盖；人名终态 ≥767 |
 | P14-Z | Z1–Z8 | 全量验证、文档、关闭、复算、提交 |
-| P15-J（挂靠；不计入 121） | J 组＝083 并入执行（195 项葡文通读＋日文 1＋P17 完整评价＋逐批合并 issues） | **权威清单在 083 侧**（`specs/083-multilingual-xref-archive/tasks.md`），本卡 `tasks.md` J 组只记指针；每条须 `paras_read=paras_total`、写 issues TSV 并进 `ref-errata.tsv`；只读抽取可按册并行，写 `ref-errata.tsv` 单线程 |
+| P15-J（挂靠；不计入执行单元） | J 组＝083 并入执行（未完成 191：葡文 186＋日文 1＋P17 完整评价＋逐批合并 issues＋其余 2） | **权威清单在 083 侧**（`specs/083-multilingual-xref-archive/tasks.md`），本卡 `tasks.md` J 组只记指针；每条须 `paras_read=paras_total`、写 issues TSV 并进 `ref-errata.tsv`；只读抽取可按册并行，写 `ref-errata.tsv` 单线程 |
 | P16-085（挂靠；已移交 073） | 085 剩余：findings 清单、覆盖率升 ≥80%、剩余缺陷修复 | 已完成：CI fmt 拆独立 job＋golden 回放入 CI＋4 例 `retired`（`sep golden --all` 53／49／0／4 退役 exit 0）；交接记录 `results/085-handover-2026-12-25.md` |
+| P17-K（085 承接；2026-12-27 入册，计入 124） | K1 审计 findings 清单→K3 缺陷修复；K2 覆盖率升 ≥80% 并升门（独立，可与 K1 并行） | K1 每条 finding 可回源到 `file:line` 并定性；K3 每处修复附修前红、修后绿回归；K2 本地与 CI 均 ≥80% 且连续两次 CI 绿后升门；任务书 §14 |
 
 - P1–P2 可并行读取；P3 依赖 A1／A2.7／A5；P4 依赖 A3.1；P6–P12 可在 A0 前后按各自前置启动；P13 等 A0；P14 等 P3–P13。A0.0 为删除前置，其结论先于任何对件 `git rm`。
 - 写库类（A5／B／D／E／I）不得同时写 TBX；按 manifest 队列串行。
