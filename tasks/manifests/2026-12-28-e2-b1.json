@@ -1,0 +1,363 @@
+{
+  "wave": "E2",
+  "batch": "b1",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（首批试金石）",
+  "adjudicated": 60,
+  "new_terms": [
+    {
+      "key": "Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze",
+      "source": "",
+      "source_lang": "",
+      "target": "《算术的基本规律》（亦作“算术的基本法则”）",
+      "basis": "学界通行汉译（弗雷格著作；王路译《算术基础》译者序与商务印书馆《弗雷格哲学论著选辑》作《算术的基本规律》／《算术的基本法则》；2026-12-28 检索凭证）",
+      "first": "analysis",
+      "note": "弗雷格著作；候选 112／527 同归此条"
+    },
+    {
+      "key": "Statesman",
+      "source": "Πολιτικός",
+      "source_lang": "el",
+      "target": "《政治家篇》（亦作“政治家”）",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《政治家篇》，溥林希汉对照本作《政治家》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）",
+      "first": "analysis",
+      "note": "柏拉图对话"
+    },
+    {
+      "key": "De Motu Animalium",
+      "source": "De motu animalium",
+      "source_lang": "la",
+      "target": "《论动物的运动》",
+      "basis": "中译本（亚里士多德《论动物的运动》，刘玮编译，北京大学出版社，2021；希腊文—中文对照，西方古典学研究第二辑；2026-12-28 检索凭证：北京大学图书馆馆藏）",
+      "first": "aristotle-de-motu",
+      "note": "缩写 Mot. An.；亚里士多德著作"
+    },
+    {
+      "key": "Euthyphro",
+      "source": "Εὐθύφρων",
+      "source_lang": "el",
+      "target": "《欧绪弗洛篇》（亦作“欧悌弗戎”）",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《欧绪弗洛篇》，溥林希汉对照本作《欧悌弗戎》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）",
+      "first": "analysis",
+      "note": "柏拉图对话"
+    },
+    {
+      "key": "Periphyseon",
+      "source": "Periphyseon",
+      "source_lang": "la",
+      "target": "《论自然的区分》",
+      "basis": "学界通行汉译（爱留根纳著作；张柯、张荣《同一与差异》（《复旦学报》2009 年第 3 期）作《论自然的区分》；拉丁别题 De divisione naturae；2026-12-28 检索凭证）",
+      "first": "analysis",
+      "note": "爱留根纳著作；亦题 De divisione naturae"
+    },
+    {
+      "key": "De trinitate (Augustine)",
+      "source": "De trinitate",
+      "source_lang": "la",
+      "target": "《论三位一体》",
+      "basis": "通行汉译（奥古斯丁著作；周伟驰译《论三位一体》，商务印书馆汉译世界学术名著丛书，2018；2026-12-28 检索凭证：cp.com.cn）",
+      "first": "augustine",
+      "note": "奥古斯丁著作；候选源含 William of Auvergne 等同名作，本行只立奥古斯丁条"
+    },
+    {
+      "key": "Convention",
+      "source": "Convention",
+      "source_lang": "en",
+      "target": "《约定论：一份哲学上的考量》",
+      "basis": "中译本（大卫·刘易斯《约定论：一份哲学上的考量》，吕捷译，生活·读书·新知三联书店，2009；另有方钦译《惯例：一项哲学层面的研究》，上海财经大学出版社，2021；2026-12-28 检索凭证：豆瓣读书／CiNii）",
+      "first": "animal-communication",
+      "note": "大卫·刘易斯著作；另有方钦译本《惯例》"
+    },
+    {
+      "key": "Policraticus",
+      "source": "Policraticus",
+      "source_lang": "la",
+      "target": "《论政府原理》（亦译《政治家书》）",
+      "basis": "学界通行汉译（索尔兹伯里的约翰著作；赵卓然《索尔兹伯里的约翰“诛杀暴君”理论探析》（《东岳论丛》2015）与中国政法大学出版社 2003 年影印本均作《论政府原理》；全称《论政府原理：朝臣的轻薄与哲学家的足迹》；2026-12-28 检索凭证）",
+      "first": "john-salisbury",
+      "note": "索尔兹伯里的约翰著作"
+    },
+    {
+      "key": "Ion",
+      "source": "Ἴων",
+      "source_lang": "el",
+      "target": "《伊安篇》",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《伊安篇》；2026-12-28 检索凭证）",
+      "first": "ancient-soul",
+      "note": "柏拉图对话；注意与欧里庇得斯悲剧 Ion 区分"
+    },
+    {
+      "key": "Convivio",
+      "source": "Convivio",
+      "source_lang": "it",
+      "target": "《飨宴》",
+      "basis": "通行汉译（但丁著作；吕同六译，1996；《中华读书报》文铮《但丁在中国》与中文维基百科“但丁”条作《飨宴》；2026-12-28 检索凭证）",
+      "first": "boethius",
+      "note": "但丁著作"
+    },
+    {
+      "key": "Instauratio magna",
+      "source": "Instauratio magna",
+      "source_lang": "la",
+      "target": "《伟大的复兴》",
+      "basis": "学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证）",
+      "first": "francis-bacon",
+      "note": "培根著作；亦译“学术的伟大复兴”"
+    },
+    {
+      "key": "Crito",
+      "source": "Κρίτων",
+      "source_lang": "el",
+      "target": "《克里托篇》（亦作“克里同”）",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《克里托篇》，溥林希汉对照本作《克里同》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）",
+      "first": "ancient-political",
+      "note": "柏拉图对话"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Principia",
+      "tbx_keys": [
+        "Principia (Newton)",
+        "Principia Mathematica",
+        "Principia Ethica"
+      ],
+      "note": "简称；依语境分别对应 TBX 三条既有条目（均已登记）"
+    },
+    {
+      "pool_key": "Essay",
+      "tbx_keys": [
+        "An Essay Concerning Human Understanding"
+      ],
+      "note": "语境为洛克著作；TBX 全名条已存在"
+    },
+    {
+      "pool_key": "Treatise",
+      "tbx_keys": [
+        "Treatise of Human Nature / A Treatise of Human Nature"
+      ],
+      "note": "语境为休谟著作；TBX 全名条已存在"
+    },
+    {
+      "pool_key": "Tractatus",
+      "tbx_keys": [
+        "Tractatus Logico-Philosophicus / Tractatus"
+      ],
+      "note": "维特根斯坦著作；TBX 全名条已存在"
+    },
+    {
+      "pool_key": "Critique",
+      "tbx_keys": [
+        "Critique of Pure Reason",
+        "Critique of Practical Reason",
+        "Critique of Judgment"
+      ],
+      "note": "康德三大批判简称，依语境分别对应 TBX 三条"
+    },
+    {
+      "pool_key": "De Interpretatione",
+      "tbx_keys": [
+        "On Interpretation"
+      ],
+      "note": "拉丁书名，对应 TBX 英文名条《解释篇》"
+    },
+    {
+      "pool_key": "Guide",
+      "tbx_keys": [
+        "Guide of the Perplexed / Guide for the Perplexed"
+      ],
+      "note": "迈蒙尼德著作"
+    },
+    {
+      "pool_key": "De Caelo",
+      "tbx_keys": [
+        "On the Heavens"
+      ],
+      "note": "亚里士多德《论天》"
+    },
+    {
+      "pool_key": "De civitate dei",
+      "tbx_keys": [
+        "City of God"
+      ],
+      "note": "奥古斯丁著作"
+    },
+    {
+      "pool_key": "Rhet",
+      "tbx_keys": [
+        "Rhetoric"
+      ],
+      "note": "缩写 Rhet.，亚里士多德《修辞学》"
+    },
+    {
+      "pool_key": "Confessiones",
+      "tbx_keys": [
+        "Confessions (Augustine)"
+      ],
+      "note": "奥古斯丁著作"
+    },
+    {
+      "pool_key": "Prior",
+      "tbx_keys": [
+        "Prior Analytics"
+      ],
+      "note": "缩写；亚里士多德《前分析篇》"
+    },
+    {
+      "pool_key": "Incoherence",
+      "tbx_keys": [
+        "Incoherence of the Philosophers"
+      ],
+      "note": "安萨里著作简称"
+    },
+    {
+      "pool_key": "Elementatio theologica",
+      "tbx_keys": [
+        "Elements of Theology"
+      ],
+      "note": "普罗克洛斯著作拉丁书名；对应 TBX《神学要素论》"
+    },
+    {
+      "pool_key": "Book of Letters",
+      "tbx_keys": [
+        "Kitāb al-ḥurūf"
+      ],
+      "note": "并键归入既有条；alias Book of Letters；target 补《问学录》"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Pr",
+      "reason": "非书名：概率算子 Pr 与文献缩写（如 Eth. Pr.）"
+    },
+    {
+      "pool_key": "Meditations",
+      "reason": "歧义简称：Meditations on First Philosophy、Cartesian Meditations 及同名他作"
+    },
+    {
+      "pool_key": "Pi",
+      "reason": "非书名：卦名“否”拼音 Pi／墨子“譬”"
+    },
+    {
+      "pool_key": "Quodlibet",
+      "reason": "歧义：阿奎那《Quodlibet》、奥卡姆 Quodlibets、伊塔洛斯 Quaestiones quodlibetales 等多部"
+    },
+    {
+      "pool_key": "Enquiry",
+      "reason": "歧义简称：休谟两部 Enquiry 及伯克《崇高与美》等"
+    },
+    {
+      "pool_key": "Essays",
+      "reason": "泛称／多作者文集"
+    },
+    {
+      "pool_key": "Entscheidungsproblem",
+      "reason": "德语术语（判定问题），非书名；属术语层"
+    },
+    {
+      "pool_key": "Letter",
+      "reason": "泛称，跨多作者多作品"
+    },
+    {
+      "pool_key": "Letters",
+      "reason": "泛称，跨多作者多作品（含法拉比 Book of Letters 等）"
+    },
+    {
+      "pool_key": "Dialogos",
+      "reason": "期刊名 Dialogos；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Quodl",
+      "reason": "缩写（Quodlibet），同条歧义"
+    },
+    {
+      "pool_key": "Th",
+      "reason": "非书名：卡尔纳普语句记号 Th[*Er*]"
+    },
+    {
+      "pool_key": "Brahman",
+      "reason": "术语概念（梵），非书名"
+    },
+    {
+      "pool_key": "Essential",
+      "reason": "普通形容词／强调词"
+    },
+    {
+      "pool_key": "Met",
+      "reason": "缩写 Met.；TBX 仅概念条 Metaphysics→形而上学，未按书名另立"
+    },
+    {
+      "pool_key": "Dialogues",
+      "reason": "歧义：休谟、贝克莱、柏拉图等多部 Dialogues"
+    },
+    {
+      "pool_key": "Tiqqun",
+      "reason": "无通行汉译（Sefer Tiqqun ha-Deʿot），留池"
+    },
+    {
+      "pool_key": "Obras",
+      "reason": "文集泛称（Ortega y Gasset《Obras completas》）"
+    },
+    {
+      "pool_key": "Dialectica",
+      "reason": "无通行汉译；阿伯拉尔著作（中文维基作《对话录》，未采）"
+    },
+    {
+      "pool_key": "Indirect",
+      "reason": "普通形容词／强调词"
+    },
+    {
+      "pool_key": "Bian",
+      "reason": "术语拼音“辩”，非书名"
+    },
+    {
+      "pool_key": "Yu",
+      "reason": "卦名“豫”拼音／概念“欲”，非书名"
+    },
+    {
+      "pool_key": "Discourses",
+      "reason": "歧义：爱比克泰德、马基雅维利、阿尔库塔斯等"
+    },
+    {
+      "pool_key": "Flame",
+      "reason": "变量名（因果模型）"
+    },
+    {
+      "pool_key": "PHerc",
+      "reason": "纸草编号缩写（PHerc.）"
+    },
+    {
+      "pool_key": "Gs",
+      "reason": "谓词变元 Gs"
+    },
+    {
+      "pool_key": "Assume",
+      "reason": "强调／论证用语"
+    },
+    {
+      "pool_key": "Erkenntnis",
+      "reason": "期刊名 Erkenntnis；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Everything",
+      "reason": "强调词／代词"
+    },
+    {
+      "pool_key": "Naturphilosophie",
+      "reason": "术语概念（德语），非书名"
+    },
+    {
+      "pool_key": "Logoi",
+      "reason": "希腊语“演说”，非书名"
+    },
+    {
+      "pool_key": "Acad",
+      "reason": "缩写（西塞罗 Academica）；暂留池"
+    },
+    {
+      "pool_key": "Logica",
+      "reason": "阿伯拉尔多部 Logica 统称，非单部书名"
+    }
+  ]
+}

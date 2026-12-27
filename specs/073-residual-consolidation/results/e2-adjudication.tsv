@@ -1,0 +1,61 @@
+batch	key	freq	shape	decision	tbx_key	source_orig	source_lang	target_zh	basis	first	note
+b1	Principia	379	single_cap	existing	Principia (Newton) ; Principia Mathematica ; Principia Ethica						简称；依语境分别对应 TBX 三条既有条目（均已登记）
+b1	Essay	355	single_cap	existing	An Essay Concerning Human Understanding						语境为洛克著作；TBX 全名条已存在
+b1	Treatise	351	single_cap	existing	Treatise of Human Nature / A Treatise of Human Nature						语境为休谟著作；TBX 全名条已存在
+b1	Tractatus	339	single_cap	existing	Tractatus Logico-Philosophicus / Tractatus						维特根斯坦著作；TBX 全名条已存在
+b1	Pr	249	single_cap	deferred							非书名：概率算子 Pr 与文献缩写（如 Eth. Pr.）
+b1	Critique	236	single_cap	existing	Critique of Pure Reason ; Critique of Practical Reason ; Critique of Judgment						康德三大批判简称，依语境分别对应 TBX 三条
+b1	Meditations	226	single_cap	deferred							歧义简称：Meditations on First Philosophy、Cartesian Meditations 及同名他作
+b1	Grundgesetze	193	single_cap	new	Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze			《算术的基本规律》（亦作“算术的基本法则”）	学界通行汉译（弗雷格著作；王路译《算术基础》译者序与商务印书馆《弗雷格哲学论著选辑》作《算术的基本规律》／《算术的基本法则》；2026-12-28 检索凭证）	analysis	弗雷格著作；候选 112／527 同归此条
+b1	Pi	144	single_cap	deferred							非书名：卦名“否”拼音 Pi／墨子“譬”
+b1	Statesman	144	single_cap	new	Statesman	Πολιτικός	el	《政治家篇》（亦作“政治家”）	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《政治家篇》，溥林希汉对照本作《政治家》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）	analysis	柏拉图对话
+b1	De Interpretatione	132	latin_work	existing	On Interpretation						拉丁书名，对应 TBX 英文名条《解释篇》
+b1	Quodlibet	126	single_cap	deferred							歧义：阿奎那《Quodlibet》、奥卡姆 Quodlibets、伊塔洛斯 Quaestiones quodlibetales 等多部
+b1	Enquiry	118	single_cap	deferred							歧义简称：休谟两部 Enquiry 及伯克《崇高与美》等
+b1	Essays	98	single_cap	deferred							泛称／多作者文集
+b1	Entscheidungsproblem	94	single_cap	deferred							德语术语（判定问题），非书名；属术语层
+b1	Letter	94	single_cap	deferred							泛称，跨多作者多作品
+b1	Guide	92	single_cap	existing	Guide of the Perplexed / Guide for the Perplexed						迈蒙尼德著作
+b1	Letters	91	single_cap	deferred							泛称，跨多作者多作品（含法拉比 Book of Letters 等）
+b1	Dialogos	90	single_cap	deferred							期刊名 Dialogos；无通行汉译，留池
+b1	Quodl	88	single_cap	deferred							缩写（Quodlibet），同条歧义
+b1	De Caelo	86	latin_work	existing	On the Heavens						亚里士多德《论天》
+b1	Mot An	80	title_case	new	De Motu Animalium	De motu animalium	la	《论动物的运动》	中译本（亚里士多德《论动物的运动》，刘玮编译，北京大学出版社，2021；希腊文—中文对照，西方古典学研究第二辑；2026-12-28 检索凭证：北京大学图书馆馆藏）	aristotle-de-motu	缩写 Mot. An.；亚里士多德著作
+b1	Th	78	single_cap	deferred							非书名：卡尔纳普语句记号 Th[*Er*]
+b1	Brahman	77	single_cap	deferred							术语概念（梵），非书名
+b1	Essential	74	single_cap	deferred							普通形容词／强调词
+b1	Euthyphro	74	single_cap	new	Euthyphro	Εὐθύφρων	el	《欧绪弗洛篇》（亦作“欧悌弗戎”）	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《欧绪弗洛篇》，溥林希汉对照本作《欧悌弗戎》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）	analysis	柏拉图对话
+b1	De civitate dei	73	latin_work	existing	City of God						奥古斯丁著作
+b1	Rhet	72	single_cap	existing	Rhetoric						缩写 Rhet.，亚里士多德《修辞学》
+b1	Met	70	single_cap	deferred							缩写 Met.；TBX 仅概念条 Metaphysics→形而上学，未按书名另立
+b1	Periphyseon	70	single_cap	new	Periphyseon	Periphyseon	la	《论自然的区分》	学界通行汉译（爱留根纳著作；张柯、张荣《同一与差异》（《复旦学报》2009 年第 3 期）作《论自然的区分》；拉丁别题 De divisione naturae；2026-12-28 检索凭证）	analysis	爱留根纳著作；亦题 De divisione naturae
+b1	Dialogues	67	single_cap	deferred							歧义：休谟、贝克莱、柏拉图等多部 Dialogues
+b1	Book of Letters	66	title_case	existing	Kitāb al-ḥurūf						既有 TBX：Kitāb al-ḥurūf（《字母之书》；别名 Book of Letters；target 补《问学录》）；误建重复条已并键（formerId t-52d2065eba8ccc24）
+b1	De trinitate	65	latin_work	new	De trinitate (Augustine)	De trinitate	la	《论三位一体》	通行汉译（奥古斯丁著作；周伟驰译《论三位一体》，商务印书馆汉译世界学术名著丛书，2018；2026-12-28 检索凭证：cp.com.cn）	augustine	奥古斯丁著作；候选源含 William of Auvergne 等同名作，本行只立奥古斯丁条
+b1	Tiqqun	65	single_cap	deferred							无通行汉译（Sefer Tiqqun ha-Deʿot），留池
+b1	Confessiones	64	single_cap	existing	Confessions (Augustine)						奥古斯丁著作
+b1	Obras	63	single_cap	deferred							文集泛称（Ortega y Gasset《Obras completas》）
+b1	Prior	63	single_cap	existing	Prior Analytics						缩写；亚里士多德《前分析篇》
+b1	Dialectica	62	single_cap	deferred							无通行汉译；阿伯拉尔著作（中文维基作《对话录》，未采）
+b1	Indirect	62	single_cap	deferred							普通形容词／强调词
+b1	Bian	59	single_cap	deferred							术语拼音“辩”，非书名
+b1	Incoherence	59	single_cap	existing	Incoherence of the Philosophers						安萨里著作简称
+b1	Yu	59	single_cap	deferred							卦名“豫”拼音／概念“欲”，非书名
+b1	Discourses	58	single_cap	deferred							歧义：爱比克泰德、马基雅维利、阿尔库塔斯等
+b1	Flame	57	single_cap	deferred							变量名（因果模型）
+b1	PHerc	57	single_cap	deferred							纸草编号缩写（PHerc.）
+b1	Gs	55	single_cap	deferred							谓词变元 Gs
+b1	Assume	54	single_cap	deferred							强调／论证用语
+b1	Elementatio theologica	54	latin_work	existing	Elements of Theology						普罗克洛斯著作拉丁书名；对应 TBX《神学要素论》
+b1	Erkenntnis	54	single_cap	deferred							期刊名 Erkenntnis；无通行汉译，留池
+b1	Everything	54	single_cap	deferred							强调词／代词
+b1	Naturphilosophie	54	single_cap	deferred							术语概念（德语），非书名
+b1	Convention	53	single_cap	new	Convention	Convention	en	《约定论：一份哲学上的考量》	中译本（大卫·刘易斯《约定论：一份哲学上的考量》，吕捷译，生活·读书·新知三联书店，2009；另有方钦译《惯例：一项哲学层面的研究》，上海财经大学出版社，2021；2026-12-28 检索凭证：豆瓣读书／CiNii）	animal-communication	大卫·刘易斯著作；另有方钦译本《惯例》
+b1	Logoi	53	single_cap	deferred							希腊语“演说”，非书名
+b1	Policraticus	53	single_cap	new	Policraticus	Policraticus	la	《论政府原理》（亦译《政治家书》）	学界通行汉译（索尔兹伯里的约翰著作；赵卓然《索尔兹伯里的约翰“诛杀暴君”理论探析》（《东岳论丛》2015）与中国政法大学出版社 2003 年影印本均作《论政府原理》；全称《论政府原理：朝臣的轻薄与哲学家的足迹》；2026-12-28 检索凭证）	john-salisbury	索尔兹伯里的约翰著作
+b1	Ion	52	single_cap	new	Ion	Ἴων	el	《伊安篇》	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《伊安篇》；2026-12-28 检索凭证）	ancient-soul	柏拉图对话；注意与欧里庇得斯悲剧 Ion 区分
+b1	Convivio	49	single_cap	new	Convivio	Convivio	it	《飨宴》	通行汉译（但丁著作；吕同六译，1996；《中华读书报》文铮《但丁在中国》与中文维基百科“但丁”条作《飨宴》；2026-12-28 检索凭证）	boethius	但丁著作
+b1	Acad	48	single_cap	deferred							缩写（西塞罗 Academica）；暂留池
+b1	Instauratio magna	48	latin_work	new	Instauratio magna	Instauratio magna	la	《伟大的复兴》	学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证）	francis-bacon	培根著作；亦译“学术的伟大复兴”
+b1	Crito	47	single_cap	new	Crito	Κρίτων	el	《克里托篇》（亦作“克里同”）	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《克里托篇》，溥林希汉对照本作《克里同》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）	ancient-political	柏拉图对话
+b1	Logica	47	single_cap	deferred							阿伯拉尔多部 Logica 统称，非单部书名

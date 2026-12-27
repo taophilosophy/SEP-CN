@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=10030; keys_unique=10030; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
+    <encodingDesc><p>entries=10042; keys_unique=10042; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -26070,6 +26070,45 @@
         <langSec xml:lang="en"><termSec><term>created substance</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>被造实体</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-14be4f1ac0961222">
+        <descrip type="key">Convention</descrip>
+        <descrip type="source">中译本（大卫·刘易斯《约定论：一份哲学上的考量》，吕捷译，生活·读书·新知三联书店，2009；另有方钦译《惯例：一项哲学层面的研究》，上海财经大学出版社，2021；2026-12-28 检索凭证：豆瓣读书／CiNii）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10042</descrip>
+        <descrip type="firstOccurrence">animal-communication</descrip>
+        <langSec xml:lang="en"><termSec><term>Convention</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《约定论：一份哲学上的考量》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5ad7ae1dc5b44703">
+        <descrip type="key">Convivio</descrip>
+        <descrip type="source">通行汉译（但丁著作；吕同六译，1996；《中华读书报》文铮《但丁在中国》与中文维基百科“但丁”条作《飨宴》；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10045</descrip>
+        <descrip type="firstOccurrence">boethius</descrip>
+        <langSec xml:lang="it"><termSec><term>Convivio</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《飨宴》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a540767a130bc39a">
+        <descrip type="key">Crito</descrip>
+        <descrip type="source">学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《克里托篇》，溥林希汉对照本作《克里同》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10047</descrip>
+        <descrip type="firstOccurrence">ancient-political</descrip>
+        <langSec xml:lang="el"><termSec><term>Κρίτων</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《克里托篇》（亦作“克里同”）</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -32702,6 +32741,32 @@
         <descrip type="firstOccurrence">cicero</descrip>
         <langSec xml:lang="en"><termSec><term>dialogue form</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>对话体</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-2eb81b28899dd888">
+        <descrip type="key">De Motu Animalium</descrip>
+        <descrip type="source">中译本（亚里士多德《论动物的运动》，刘玮编译，北京大学出版社，2021；希腊文—中文对照，西方古典学研究第二辑；2026-12-28 检索凭证：北京大学图书馆馆藏）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">10037</descrip>
+        <descrip type="firstOccurrence">aristotle-de-motu</descrip>
+        <langSec xml:lang="la"><termSec><term>De motu animalium</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论动物的运动》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-232e1d574234c5ed">
+        <descrip type="key">De trinitate (Augustine)</descrip>
+        <descrip type="source">通行汉译（奥古斯丁著作；周伟驰译《论三位一体》，商务印书馆汉译世界学术名著丛书，2018；2026-12-28 检索凭证：cp.com.cn）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">10041</descrip>
+        <descrip type="firstOccurrence">augustine</descrip>
+        <langSec xml:lang="la"><termSec><term>De trinitate</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论三位一体》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -39909,6 +39974,19 @@
         <langSec xml:lang="en"><termSec><term>endoplasmic reticulum</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>内质网</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-029facb2b68083df">
+        <descrip type="key">Euthyphro</descrip>
+        <descrip type="source">学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《欧绪弗洛篇》，溥林希汉对照本作《欧悌弗戎》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">10038</descrip>
+        <descrip type="firstOccurrence">analysis</descrip>
+        <langSec xml:lang="el"><termSec><term>Εὐθύφρων</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《欧绪弗洛篇》（亦作“欧悌弗戎”）</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
         <descrip type="source">审定名词库（termonline-all·马克思主义·其他部分·主要思想流派·马克思恩格斯时期，2026-11-18 JWT 直连凭证）</descrip>
@@ -46734,6 +46812,19 @@
         <descrip type="firstOccurrence">cell-biology</descrip>
         <langSec xml:lang="en"><termSec><term>golgi apparatus</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>高尔基体</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-42f7c3ce075af787">
+        <descrip type="key">Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze</descrip>
+        <descrip type="source">学界通行汉译（弗雷格著作；王路译《算术基础》译者序与商务印书馆《弗雷格哲学论著选辑》作《算术的基本规律》／《算术的基本法则》；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">10035</descrip>
+        <descrip type="firstOccurrence">analysis</descrip>
+        <langSec xml:lang="de"><termSec><term>Grundgesetze der Arithmetik</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《算术的基本规律》（亦作“算术的基本法则”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-825000433378aefc">
         <descrip type="key">ha-Emunah ha-Ramah</descrip>
@@ -56792,6 +56883,32 @@
         <langSec xml:lang="en"><termSec><term>inverted earth</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>颠倒地球</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-8ddad873b13d4a7c">
+        <descrip type="key">Ion</descrip>
+        <descrip type="source">学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《伊安篇》；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">10044</descrip>
+        <descrip type="firstOccurrence">ancient-soul</descrip>
+        <langSec xml:lang="el"><termSec><term>Ἴων</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《伊安篇》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-b025af8b55bc3fdd">
+        <descrip type="key">Instauratio magna</descrip>
+        <descrip type="source">学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">10046</descrip>
+        <descrip type="firstOccurrence">francis-bacon</descrip>
+        <langSec xml:lang="la"><termSec><term>Instauratio magna</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《伟大的复兴》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
         <descrip type="source">译名裁定（本条作者英译 predeterminism；伊斯兰教义学语境与“决定论”相区分）；2026-11-14 联网复核保留（教义学通行做法为音译“贾卜里耶”加注意译，前定/宿命论派义见《中国伊斯兰百科全书》、吴云贵《伊斯兰教义学》概念对举）</descrip>
@@ -58756,16 +58873,18 @@
       </conceptEntry>
       <conceptEntry id="t-5379c6e17234c4cd">
         <descrip type="key">Kitāb al-ḥurūf</descrip>
+        <descrip type="formerId">t-52d2065eba8ccc24</descrip>
         <descrip type="source">学界通行</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-10-28</descrip>
+        <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">K</descrip>
         <descrip type="order">4302</descrip>
         <descrip type="firstOccurrence">al-farabi 集群</descrip>
+        <descrip type="alias">Book of Letters</descrip>
         <langSec xml:lang="ar"><termSec><term>كتاب الحروف</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>《字母之书》（法拉比著；亦译《论字母》）</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《字母之书》（法拉比著；亦译《论字母》《问学录》）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-64a5e85da9ec8c08">
         <descrip type="key">Kitāb al-Shifāʾ</descrip>
@@ -90798,6 +90917,32 @@
         <langSec xml:lang="en"><termSec><term>psychological certainty</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>心理确定性</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-a0b895872159e523">
+        <descrip type="key">Periphyseon</descrip>
+        <descrip type="source">学界通行汉译（爱留根纳著作；张柯、张荣《同一与差异》（《复旦学报》2009 年第 3 期）作《论自然的区分》；拉丁别题 De divisione naturae；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">10039</descrip>
+        <descrip type="firstOccurrence">analysis</descrip>
+        <langSec xml:lang="la"><termSec><term>Periphyseon</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论自然的区分》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-7a2e9f7144452e04">
+        <descrip type="key">Policraticus</descrip>
+        <descrip type="source">学界通行汉译（索尔兹伯里的约翰著作；赵卓然《索尔兹伯里的约翰“诛杀暴君”理论探析》（《东岳论丛》2015）与中国政法大学出版社 2003 年影印本均作《论政府原理》；全称《论政府原理：朝臣的轻薄与哲学家的足迹》；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">10043</descrip>
+        <descrip type="firstOccurrence">john-salisbury</descrip>
+        <langSec xml:lang="la"><termSec><term>Policraticus</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论政府原理》（亦译《政治家书》）</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -110841,6 +110986,19 @@
         <descrip type="firstOccurrence">cloning</descrip>
         <langSec xml:lang="en"><termSec><term>somatic cell</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>体细胞</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-accb0d4581119b17">
+        <descrip type="key">Statesman</descrip>
+        <descrip type="source">学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《政治家篇》，溥林希汉对照本作《政治家》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">10036</descrip>
+        <descrip type="firstOccurrence">analysis</descrip>
+        <langSec xml:lang="el"><termSec><term>Πολιτικός</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《政治家篇》（亦作“政治家”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>

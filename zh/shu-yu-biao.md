@@ -2102,6 +2102,9 @@
 | censured propositions | censured propositions | 受谴责命题 | condemnation | 篇中“the list of censured propositions”；直译 | 2026-12-10 |
 | cloned embryos | cloned embryos | 克隆胚胎 | cloning | 篇中“the cloned embryo to the uterus”；直译 | 2026-12-10 |
 | created substance | created substance | 被造实体 | conway | 篇中“Created substance, like God, consists of spirit”；直译 | 2026-12-10 |
+| Convention | Convention | 《约定论：一份哲学上的考量》 | animal-communication | 中译本（大卫·刘易斯《约定论：一份哲学上的考量》，吕捷译，生活·读书·新知三联书店，2009；另有方钦译《惯例：一项哲学层面的研究》，上海财经大学出版社，2021；2026-12-28 检索凭证：豆瓣读书／CiNii） | 2026-12-28 |
+| Convivio | Convivio | 《飨宴》 | boethius | 通行汉译（但丁著作；吕同六译，1996；《中华读书报》文铮《但丁在中国》与中文维基百科“但丁”条作《飨宴》；2026-12-28 检索凭证） | 2026-12-28 |
+| Crito | Κρίτων | 《克里托篇》（亦作“克里同”） | ancient-political | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《克里托篇》，溥林希汉对照本作《克里同》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2644,6 +2647,8 @@
 | deutsch-wolfram thesis | deutsch-wolfram thesis | 多伊奇-沃尔弗拉姆论题 | church-turing | 本篇 6.4.1 节专名；WebSearch 核证 2026-12-10（李建会、夏永红《宇宙是一个计算机吗？》，《世界哲学》2018(2)：Deutsch 作“多伊奇”、Wolfram 作“沃夫拉姆”）；该论题未见定译，按人名合称定形 | 2026-12-10 |
 | dual inheritance | dual inheritance | 双重继承 | culture-cogsci | 篇中“dual inheritance theory”；直译（亦作“双继承”） | 2026-12-10 |
 | dialogue form | dialogue form | 对话体 | cicero | 篇中“written in dialogue form”；直译 | 2026-12-10 |
+| De Motu Animalium | De motu animalium | 《论动物的运动》 | aristotle-de-motu | 中译本（亚里士多德《论动物的运动》，刘玮编译，北京大学出版社，2021；希腊文—中文对照，西方古典学研究第二辑；2026-12-28 检索凭证：北京大学图书馆馆藏） | 2026-12-28 |
+| De trinitate (Augustine) | De trinitate | 《论三位一体》 | augustine | 通行汉译（奥古斯丁著作；周伟驰译《论三位一体》，商务印书馆汉译世界学术名著丛书，2018；2026-12-28 检索凭证：cp.com.cn） | 2026-12-28 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3230,6 +3235,7 @@
 | evil-making properties | evil-making properties | 致恶属性 | concept-evil | 按构词直译（evil-making＝使…成恶）；本篇与 evil feelings、evil character 并列使用；直译无歧义 | 2026-12-10 |
 | evil personhood | evil personhood | 恶人格 | concept-evil | 本篇以之为恶的根源概念的诸说之一；直译，与库内 moral personhood 同族 | 2026-12-10 |
 | endoplasmic reticulum | endoplasmic reticulum | 内质网 | cell-biology | 篇中“the *endoplasmic reticulum*”；生物学通行 | 2026-12-10 |
+| Euthyphro | Εὐθύφρων | 《欧绪弗洛篇》（亦作“欧悌弗戎”） | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《欧绪弗洛篇》，溥林希汉对照本作《欧悌弗戎》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3792,6 +3798,7 @@
 | global neuronal workspace | global neuronal workspace | 全局神经元工作空间 | consciousness-neuroscience | 学界通行（意识科学；global neuronal workspace 为 Baars／Dehaene 模型名）；首见 consciousness-neuroscience | 2026-12-10 |
 | global consequentialism | global consequentialism | 全域后果主义 | consequentialism-rule | 多译择一（全域／全局／整体后果主义），WebSearch 核证 2026-12-10（SEP《规则后果主义》中译作“全域(global)后果主义”）；首见 consequentialism-rule | 2026-12-10 |
 | golgi apparatus | golgi apparatus | 高尔基体 | cell-biology | 篇中“the Golgi apparatus (Golgi 1898)”；生物学通行 | 2026-12-10 |
+| Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze | Grundgesetze der Arithmetik | 《算术的基本规律》（亦作“算术的基本法则”） | analysis | 学界通行汉译（弗雷格著作；王路译《算术基础》译者序与商务印书馆《弗雷格哲学论著选辑》作《算术的基本规律》／《算术的基本法则》；2026-12-28 检索凭证） | 2026-12-28 |
 ## H
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4615,6 +4622,8 @@
 | initial situation | initial situation | 初始情境 | contractarianism | 契约论通行直译（含自然状态、原初状态诸形）；首见 contractarianism | 2026-12-10 |
 | intolerable harm | intolerable harm | 不可容忍的伤害 | concept-evil | 卡德《暴行范式》用语（可预见且不可容忍的伤害）；直译 | 2026-12-10 |
 | inverted earth | inverted earth | 颠倒地球 | consciousness-representational | 布洛克思想实验名；直译；候选池误标 person | 2026-12-10 |
+| Ion | Ἴων | 《伊安篇》 | ancient-soul | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《伊安篇》；2026-12-28 检索凭证） | 2026-12-28 |
+| Instauratio magna | Instauratio magna | 《伟大的复兴》 | francis-bacon | 学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证） | 2026-12-28 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4779,7 +4788,7 @@
 | Kishin shinron | 新鬼神論 | 《新鬼神论》 | kokugaku-school | 平田笃胤著作；书名汉字 | 2026-11-28 |
 | Kitāb al-burhān | — | 《证明书》 | 语料回收（specs/058 全库提取） | 本库译名（法拉比《证明书》；阿维森纳同名著作在 khunaji 条目作《证明之书》；语料《证明书》5 处、《证明之书》1 处；2026-11-24 核对，凭证 works-batch34-2026-11-24.md） | 2026-11-24 |
 | Kitāb al-Ḥudūd | — | 《定义书》 | 语料回收（specs/058 全库提取） | 本库译名（伊斯拉埃利著，约 10 世纪；语料 9 处一致）（2026-11-24 语料核对，凭证 works-batch28-2026-11-24.md） | 2026-11-24 |
-| Kitāb al-ḥurūf | كتاب الحروف | 《字母之书》（法拉比著；亦译《论字母》） | al-farabi 集群 | 学界通行 | 2026-10-28 |
+| Kitāb al-ḥurūf | كتاب الحروف | 《字母之书》（法拉比著；亦译《论字母》《问学录》） | al-farabi 集群 | 学界通行 | 2026-12-28 |
 | Kitāb al-Shifāʾ | — | 《治疗论》 | 语料回收（specs/058 全库提取） | 本库译名（伊本·西那百科全书，约 1027；语料 9 处一致）（2026-11-24 语料核对，凭证 works-batch28-2026-11-24.md） | 2026-11-24 |
 | Kitāb al-siyāsa al-madaniyya | — | 《政治体制》 | 语料回收（specs/058 全库提取） | 本库译名（法拉比著；亦名《存在物的原理》；语料 13 处一致）（2026-11-24 语料核对，凭证 works-batch24-2026-11-24.md） | 2026-11-24 |
 | KK principle | — | KK 原则 | epistemology-latin-america 首译 | 学界通行（保留缩写；知即知其知） | 2026-11-11 |
@@ -7389,6 +7398,8 @@
 | principled disobedience | principled disobedience | 有原则的不服从 | civil-disobedience | 篇中“principled disobedience is distinct from garden-variety criminal acts”；直译 | 2026-12-10 |
 | parisian articles | parisian articles | 巴黎条目 | condemnation | 篇中“Parisian Articles or also *Collectio errorum*”；候选池误标 person | 2026-12-10 |
 | psychological certainty | psychological certainty | 心理确定性 | certainty | 篇中“psychological certainty is not the same thing as incorrigibility”；以别于 epistemic certainty | 2026-12-10 |
+| Periphyseon | Periphyseon | 《论自然的区分》 | analysis | 学界通行汉译（爱留根纳著作；张柯、张荣《同一与差异》（《复旦学报》2009 年第 3 期）作《论自然的区分》；拉丁别题 De divisione naturae；2026-12-28 检索凭证） | 2026-12-28 |
+| Policraticus | Policraticus | 《论政府原理》（亦译《政治家书》） | john-salisbury | 学界通行汉译（索尔兹伯里的约翰著作；赵卓然《索尔兹伯里的约翰“诛杀暴君”理论探析》（《东岳论丛》2015）与中国政法大学出版社 2003 年影印本均作《论政府原理》；全称《论政府原理：朝臣的轻薄与哲学家的足迹》；2026-12-28 检索凭证） | 2026-12-28 |
 ## Q
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9018,6 +9029,7 @@
 | social learning | social learning | 社会学习 | culture-cogsci | 篇中与 individual learning 对举；学界通行 | 2026-12-10 |
 | shi | shi | 位势 | chinese-legalism | 篇中“positional power (*shi* 勢)”；繁体转简体，取“位势”以别于泛用之“势” | 2026-12-10 |
 | somatic cell | somatic cell | 体细胞 | cloning | 篇中“the patient’s somatic cell as a donor cell”；生物学通行 | 2026-12-10 |
+| Statesman | Πολιτικός | 《政治家篇》（亦作“政治家”） | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《政治家篇》，溥林希汉对照本作《政治家》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

@@ -800,3 +800,16 @@
 | third species | 康威三分序列中最低的一层，其所谓受造自然，兼具精神性与可变性。 | 西方哲学史.近代哲学 | 关联：substance；关联：emanation | 篇中“the third species, called ‘Creature’”；直译 | 2026-12-10 |
 | created substance | 康威体系中由神流溢而出、与神同具精神性却可变的万物。 | 西方哲学史.近代哲学 | 关联：substance；关联：emanation | 篇中“Created substance, like God, consists of spirit”；直译 | 2026-12-10 |
 | dialogue form | 以人物交谈推进论证的写作形式，西塞罗借以引介希腊哲学于拉丁文。 | 西方哲学史.古代哲学 |  | 篇中“written in dialogue form”；直译 | 2026-12-10 |
+| Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze | 弗雷格以逻辑主义纲领系统推导算术基本定律的两卷本著作，因基本定律 V 引发罗素悖论。 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | E2 b1 逐条裁定（2026-12-28）；弗雷格研究通行；首见 analysis | 2026-12-28 |
+| Statesman | 柏拉图后期对话录，以划分法界定政治家的统治技艺，探讨德性谐和与城邦治理。 | 西方哲学史.古代哲学 | 关联：Republic；关联：Sophist | E2 b1 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| De Motu Animalium | 亚里士多德动物学短篇论著，讨论动物位移运动的灵魂与身体机制。 | 西方哲学史.古代哲学 | 关联：Nicomachean Ethics | E2 b1 逐条裁定（2026-12-28）；首见 aristotle-de-motu | 2026-12-28 |
+| Euthyphro | 柏拉图早期对话录，围绕虔敬的定义展开，呈现虔敬与神爱之关系的两难。 | 西方哲学史.古代哲学 | 关联：Euthyphro dilemma | E2 b1 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Periphyseon | 爱留根纳的拉丁对话体著作，以自然四分为框架阐述神与受造界的一体关系。 | 西方哲学史.中世纪哲学 |  | E2 b1 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| De trinitate (Augustine) | 奥古斯丁系统阐述三位一体教义的十五卷神学著作，兼论语言、心灵与神学方法。 | 西方哲学史.中世纪哲学 | 关联：Trinity | E2 b1 逐条裁定（2026-12-28）；首见 augustine | 2026-12-28 |
+| Convention | 大卫·刘易斯以协调博弈分析社会习俗如何由共同知识与理性选择产生的专著。 | 价值理论.政治与社会哲学 | 关联：common knowledge | E2 b1 逐条裁定（2026-12-28）；首见 animal-communication | 2026-12-28 |
+| Policraticus | 索尔兹伯里的约翰的中世纪政治理论著作，论君权、法治与朝臣德性。 | 西方哲学史.中世纪哲学 |  | E2 b1 逐条裁定（2026-12-28）；首见 john-salisbury | 2026-12-28 |
+| Ion | 柏拉图对话录，以诵诗人伊安为对话者，讨论诗艺来自灵感而非技艺。 | 西方哲学史.古代哲学 |  | E2 b1 逐条裁定（2026-12-28）；首见 ancient-soul | 2026-12-28 |
+| Convivio | 但丁以俗语写成的哲学性诗文评注集，借诗篇阐释知识与德行问题。 | 西方哲学史.中世纪哲学 |  | E2 b1 逐条裁定（2026-12-28）；首见 boethius | 2026-12-28 |
+| Instauratio magna | 培根规划全面革新人类知识的未竟总纲性著作，以《新工具》为第二部分。 | 西方哲学史.文艺复兴与宗教改革 | 关联：Novum Organum | E2 b1 逐条裁定（2026-12-28）；首见 francis-bacon | 2026-12-28 |
+| Crito | 柏拉图对话录，记述苏格拉底在狱中与友人讨论守法义务与正义。 | 西方哲学史.古代哲学 | 关联：Apology | E2 b1 逐条裁定（2026-12-28）；首见 ancient-political | 2026-12-28 |
+| Kitāb al-ḥurūf | 法拉比论述语言、逻辑与哲学关系的阿拉伯文著作，以字母为线索讨论哲学术语的形成。 | 哲学传统.伊斯兰哲学 |  | E2 b1 并键归入与 target 补译（2026-12-28）；首见 al-farabi 集群 | 2026-12-28 |
