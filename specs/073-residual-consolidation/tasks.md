@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 86）
+# 073 任务清单（勾选摘要，rev 87）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -59,7 +59,7 @@
 - [x] A1.5 T005 锚点重建（3,593 反查＋1,828 剥壳；`results/anchor-map.tsv`／`anchor-none.tsv`；`a1-5-6-report.md`）
 - [x] A1.6 T006 域聚类（36 个二级分区；`results/domain-draft.tsv`；`a1-5-6-report.md`）
 - [x] A1.7 T007 强制门实战（10 条＋1 反例退出 1；`results/a1-7-gate-live.md`）
-- [x] A1.8 T008 波次台账骨架（27 个 TSV；完成时 1,873 行→2026-12-09 上游重钉 1,875 行（`de9616392`）；`results/a1-8-wave-ledger.md`）
+- [x] A1.8 T008 波次台账骨架（27 个 TSV；完成时 1,873 行→2026-12-09 上游重钉 1,875 行（`de9616392`）→2026-12-27 再次重钉 1,877 行（`pseudo-scotus`、`ibn-arabi-school` 两件 intake；`results/az/p0-preflight-2026-12-27.md`）；`results/a1-8-wave-ledger.md`）
 - [x] A1.9 T010a `term-anchor` 门接线（阈值 2.0%；`results/a1-9-report.md`）
 - [x] A1.10 `subjectField` 受控表（36 个二级分区；`tools/data/subject-fields.json`；`results/a1-10-subject-fields.md`）
 - [x] A2.1 T039 共享库四 partial（四库转 ported；仅测试 API 清单；`results/a2-1-report.md`）
@@ -299,6 +299,7 @@
 
 > 2026-12-27 rev 85（用户裁定记账三项）：① **K 组入册**——085 移交时未动的三块（K1 审计 findings 清单、K2 覆盖率升 ≥80% 并升门、K3 缺陷修复）计入执行单元，合计 **124 单元／77 完成／47 剩余**（剩余 47＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋K 3＋Z 8）；任务书 rev 39 增 §14。② **J 组计数校正**——4 条葡文已于 2026-12-25 完成（全段通读、349 条 issues 已并入 `ref-errata.tsv`）而清单未勾，未完成由 195 校正为 **191**，册分布改 41 册／187 条／53,518 段，083 `tasks.md` 同步补勾。③ 复核记录与执行记录落盘（`results/073-review-2026-12-26.md`、`execution-log/2026-12-27.md`）。
 > 2026-12-27 rev 86（A4.3 首份净构记录）：`results/netbuild-2026-12-27.md` 落盘（第 1 周／4：空 target 冷构建两次净构 SHA 一致、测试 1,309 passed、clippy／doc／deny 0、30 门复核 3 次全绿、CI 缓存两腿 hit）；A4.3 改记“进行中（1／4）”，不勾选；计数不变（124／77／47）。
+> 2026-12-27 rev 87（上游新增两件与重钉，ADR-0137）：`pseudo-scotus`（p）与 `ibn-arabi-school`（i）补入台账（p 164→165、i 76→77、合计 1,875→1,877）；重钉 `results/az/p0-preflight-2026-12-27.md`；`i-az-sweep.md` 新增 §11“上游变动后的 I 组调整”（A／B／C 三档、单 slug 重扫六步、TBX 只加注不撤回、留档追加版）；不涉计数（124／77／47 不变）。
 
 > 2026-12-26 归一化核定（rev 83）：计数 **121 单元／77 完成／44 剩余**（上一口径 rev 82 为 119／75／44）。**变更说明**：A 节实有 47 条勾选项，而原 §11 只承认 45 条（A 组 43＋单列 A0.0／A0.0b），差 2 条为 **A2.3c**（HTML 纯度 113 处修复）与 **A2.3e**（英文页源文定界符补遗）；二者均为实际完成的独立单元，故按事实入册：A 组 43→45、A2 12→14、合计 119→121、完成 75→77，**剩余 44 不变**。此项修正使“勾选数 77”与“完成数 77”一致（此前 77 vs 75 的差即源于此）。
 >

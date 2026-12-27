@@ -7,7 +7,7 @@
 
 ## 1 目标与边界
 
-- 27 波遍历 1,873 件目录主件；抽取源为词条原子全量（主文＋同目录 `<slug>.<base>.md` 次级页）。
+- 27 波遍历 1,877 件目录主件（2026-12-27 重钉；2026-12-09 为 1,875、原 1,873）；抽取源为词条原子全量（主文＋同目录 `<slug>.<base>.md` 次级页）。
 - 三源对账（候选／TBX／池）；逐条裁定；概念行随波生成；人名收口；每波 manifest＋四跑；最终回传。
 - 不做：翻译正文、改 `zh/`／`en/`／`html/`、迁工具、改 CI、删 Python、W3 关系、W5 L1／L3／L4／L5、W6 引文、W8 既有译件重评（这些属 073 B–H）。
 - 不把整句引文登记为术语；Q／Q-T 交 073-F。不重裁 DC-1／2／3、T050、shared 归属；未裁标阻塞。
@@ -31,7 +31,7 @@
 
 | 输入 | 路径 | 用法 |
 | ---- | ---- | ---- |
-| 目录主件 | `zh/<letter>/<slug>.md` | 遍历单位；只读；1,873 件 |
+| 目录主件 | `zh/<letter>/<slug>.md` | 遍历单位；只读；1,877 件 |
 | 英文主文 | `en/<letter>/<slug>.md` | 抽取主源；只读 |
 | 英文次级页 | `en/<letter>/<slug>.<base>.md` | 原子成员；`from_supplement`＝真 |
 | HTML 包 | `html/<slug>/` | 首现括注与结构对照；只读 |
@@ -47,7 +47,7 @@
 | 波 | 节 | 件数 | 顺序 | 波 | 节 | 件数 | 顺序 |
 | ---- | ---- | ----: | ----: | ---- | ---- | ----: | ----: |
 | 073-I-c | `c` | 171 | 1 | 073-I-n | `n` | 50 | 14 |
-| 073-I-p | `p` | 164 | 2 | 073-I-e | `e` | 99 | 15 |
+| 073-I-p | `p` | 165 | 2 | 073-I-e | `e` | 99 | 15 |
 | 073-I-a | `a` | 161 | 3 | 073-I-g | `g` | 49 | 16 |
 | 073-I-s | `s` | 160 | 4 | 073-I-j | `j` | 38 | 17 |
 | 073-I-l | `l` | 144 | 5 | 073-I-k | `k` | 36 | 18 |
@@ -55,14 +55,15 @@
 | 073-I-f | `f` | 96 | 7 | 073-I-q | `q` | 33 | 20 |
 | 073-I-d | `d` | 92 | 8 | 073-I-o | `o` | 21 | 21 |
 | 073-I-r | `r` | 85 | 9 | 073-I-v | `v` | 15 | 22 |
-| 073-I-i | `i` | 76 | 10 | 073-I-z | `z` | 6 | 23 |
+| 073-I-i | `i` | 77 | 10 | 073-I-z | `z` | 6 | 23 |
 | 073-I-t | `t` | 70 | 11 | 073-I-u | `u` | 4 | 24 |
 | 073-I-b | `b` | 63 | 12 | 073-I-x | `x` | 3 | 25 |
 | 073-I-h | `h` | 61 | 13 | 073-I-y | `y` | 2 | 26 |
 | — | — | — | — | 073-I-1 | `1` | 1 | 27 |
-| — | — | — | — | — | 合计 | 1,875 | — |
+| — | — | — | — | — | 合计 | 1,877 | — |
 
 > 2026-12-09 上游同步后重钉：`art-ethical-value`（a）与 `taxation`（t）两件 intake，总数 1,873→1,875；新基准与漂移见 `results/az/p0-preflight-2026-12-09.md`，其余 25 节件数不变，I-c 仍 171 件。
+> 2026-12-27 再次重钉：`pseudo-scotus`（p）与 `ibn-arabi-school`（i）两件新 intake，总数 1,875→1,877；见 `results/az/p0-preflight-2026-12-27.md`；i 76→77、p 164→165，其余 25 节不变。
 
 顺序依据 071 §5：`c`→`p`→`a`→`s`→`l`→`m`→`f`→`d`→`r`→`i`→`t`→`b`→`h`→`n`→其余；`e` 属“其余”段，按件数优先排第 15；`z`／`u`／`x`／`y`／`1` 并入相邻波收尾。
 
@@ -88,14 +89,14 @@
 
 | 产物 | 路径 | 必填 |
 | ---- | ---- | ---- |
-| 波次 TSV | `results/az/<节>.tsv` | slug／标题／源侧词数／候选数／新登记／缺概念／from_supplement／状态／凭证；1,873 行总 |
+| 波次 TSV | `results/az/<节>.tsv` | slug／标题／源侧词数／候选数／新登记／缺概念／from_supplement／状态／凭证；1,877 行总 |
 | 裁定 TSV | `results/az/<节>/adjudication.tsv` | key／type／freq／docs／档／译法／依据／出口 |
 | 概念 TSV | `results/az/<节>/concepts.tsv` | key／definition／subjectField／relatedConcept／D 级／锚点 |
 | 人名 TSV | `results/az/<节>/persons.tsv` | name／译法／籍属／生卒／依据／状态 |
 | manifest | `tasks/manifests/<日期>-az<节>.json` | 波次／节／slug／新增／改字段／formerId／依据／日期／owner／门禁 |
 | 门禁日志 | `results/az/<节>/gates.log` | 四跑命令、退出码、摘要 |
 | checkpoint | `results/az/<节>/checkpoint.json` | 波次／件数／候选／新增／缺概念／未决／门禁／日期／token |
-| 回传 | `results/az-handback.md` | 27 波计数／1,873 行／9,244 概念／5,484 锚点／545 原子／人名／未决／索引 |
+| 回传 | `results/az-handback.md` | 27 波计数／1,877 行／9,244 概念／5,484 锚点／545 原子／人名／未决／索引 |
 
 ## 8 Token 控制与停止条件
 
@@ -106,7 +107,7 @@
 
 ## 9 验收
 
-- 27／27 波；1,873／1,873 行；缺件列原因。
+- 27／27 波；1,877／1,877 行；缺件列原因。
 - 有锚点术语 100% D1／D2；无锚点入 `anchor-none`；D3／空壳 0。
 - 人名新增／拆键／归并完成；终态 ≥767；T050 有裁定或阻塞记录。
 - 545 件原子五类 0 未判；`from_supplement` 可分离；shared 2 件归属句。
@@ -135,3 +136,41 @@
 - `A_direct`：学界通行直译且依据可指既有 zh 译／权威辞书，无需联网核证。
 - `B_check`：需联网核证、多译法择一或存疑后定，依据须留检索日期与来源名。
 - 存量 204 条均记 `A_direct` 而依据含“Tavily 核证”，属档位口径不一致；**本批起按上表执行，存量重定归 Z7 复算，不追溯改写历史登记**。
+
+## 11 上游变动后的 I 组调整（2026-12-27 用户裁定；ADR-0137）
+
+> 触发：上游词条实质修订或新增／删除，导致已抽取的源文或基准钉变化。§8 停止条件“基准漂移”只管波内停手；本条定“已扫词条再变”的处置。
+
+### 11.1 变更分档（判据同 sync-2026-12-09 §2.1 与 `sep compare`）
+
+- **A 仅题注日期（pubinfo `substantive_revision` 日期）变、正文无 diff**：不重扫。重算该 slug 行 `source_words`（有变才改）；`evidence` 记“题注日期变、文未变（`compare/<slug>.json` 无段落 diff）”。
+- **B 主文／补充（`<slug>.<base>.md`）／notes 文字实质变**（`compare` 有段落级 diff、`entries.files[]` sha 变）：该 slug 进重扫队列，**单 slug 重扫**（11.3），不整波重跑。
+- **C 多件／全库漂移**（批量重抓、`en/` 再生成、新增／删除词条）：停手重钉（11.2），再续开工。
+
+### 11.2 重钉（C 档与定期核对）
+
+- 停手：当前波不继续写库；已有未提交的中间产物保留。
+- 重钉项：HEAD、`terms.tbx` SHA-256、`persons.tbx` SHA-256、`term-pool.json` SHA-256、`en/` 树对象（`git rev-parse HEAD:en`）、`html/` 树对象（`git rev-parse HEAD:html`）、词条数（`baseline/entries.json` 计）；另记 `rustc -V` 与日期。
+- 落 `results/az/p0-preflight-<日期>.md`：新钉 vs 上钉对照、漂移解释（哪些由上游变更、哪些由并行组写库、哪些由转换器重转）、27 波台账件数更新。
+- 新增词条：按 slug 插入对应 `<节>.tsv`（排序位置就近插入）；`source_words` 取现 `en/` 主文词数（空白分隔 token，同 `bin/a1_wave_ledger.py` 口径）；`status=待执行`，其余列 0；并更新本节 §4 表与 §9 行数。删除件：该行 `status` 记“缺件”与原因（§9 要求缺件列原因）。
+- 示例：12-09 重钉（`results/az/p0-preflight-2026-12-09.md`；2 件 intake 1,873→1,875）；12-27 重钉（`results/az/p0-preflight-2026-12-27.md`；2 件 intake 1,875→1,877）。
+
+### 11.3 B 档单 slug 重扫六步（复用 §5 六步，只做该件）
+
+1. 触发登记：`compare/<slug>.json` 在案＋该 slug `entries.files[]` sha 变；记 `evidence`（含 `compare/<slug>.json` 路径与日期）。
+2. 重抽：以新 `en/<letter>/<slug>.md` 与同目录 `<slug>.<base>.md` 重跑抽取（同口径，含 `from_supplement`）。
+3. 三源对账＋diff：新候选集与旧候选集比：新增／消失／`freq`·`docs` 变；四态（registered／pool_unjudged／pool_rejected／new）重新求和闭合。
+4. 差集裁定：仅对新增候选按入队阈值（`termhood_ok` 且 `freq≥5` 或跨件 `files≥2`）逐条 A／B／C；消失或降频的旧候选按 11.4 处置。
+5. 概念／锚点复核：`anchor-map.tsv`、`anchor-none.tsv` 该 slug 重算；该 slug 为据的 `definition` 回源复核（概念行变更写 `baseline/term-concepts.md` 后 `termbase render`，不改派生视图）。
+6. 写库＋门禁：单线程写差集（`sep termbase` 写命令＋池）；写后四跑（`termbase check --idempotent`、`render --check`、`check term-concepts --strict`、`check terms`）＋`check term-anchor --threshold 2.0`，追写 `gates.log`。
+
+### 11.4 已登记术语与旧记录（2026-12-27 用户裁定）
+
+- **只加注不撤回**：源文变动不自动 withdraw／deprecated 任何已登记 TBX 术语（含概念行）；即使该条唯一依据来自该 slug 且相应文字消失，也**保留登记**，只在依据栏加注“源文变动（`compare/<slug>.json`，日期）”并回源复核；是否另行处置由用户裁定。
+- **留档追加版**：旧 TSV 行、旧 `adjudication*.tsv`／`concepts*.tsv`／`persons.tsv`、旧 manifest 留档不改；新 manifest 名带 `-rescan`（`<日期>-az<节>-<slug>-rescan.json`）；TSV 行加版本标记（`rescan r1` 与日期）；`checkpoint.json` 记 rescan 事件；波状态不整波重开，该 slug 重扫后回到相应状态（四态求和仍须闭合，否则波不闭合）。
+- 同一 slug 多次重扫：`rescan rN` 递增，每次须有 `compare` 文件在案。
+
+### 11.5 停止条件补充
+
+- 重扫中发现三源差 >1% 无解释、概念 D3／空壳、人名终态下降等，按 §8 停止条件停手回 073-A 或请用户裁。
+- 重扫后 §9 波完成判据仍适用；未闭合不得宣称波完成。
