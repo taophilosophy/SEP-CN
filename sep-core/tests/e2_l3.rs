@@ -41,5 +41,5 @@ fn l3_pool_decisions_and_catalog_evidence() {
             other => panic!("未知 decision：{other}"),
         }
     }
-    assert_eq!((in_catalog, deferred, registered), (825, 19_178, 137));
+    assert_eq!((in_catalog, deferred, registered), (755, 19_235, 150));
 }

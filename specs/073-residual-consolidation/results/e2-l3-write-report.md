@@ -14,6 +14,7 @@
 | b3 | 第 131–200 条 | 70 | 6 | 9 | 55 | 已落盘 |
 | b4 | 第 201–270 条 | 70 | 3 | 7 | 60 | 已落盘 |
 | b5 | 第 271–340 条 | 70 | 7 | 6 | 57 | 已落盘 |
+| b6 | 第 341–410 条 | 70 | 3 | 10 | 57 | 已落盘 |
 
 ## b1（第 1–60 条）结果
 
@@ -99,13 +100,20 @@
 - **deferred 57**：非书名／术语／结构词 26、歧义简称 3、缩写 5、无通行汉译或中译待核 23；逐条理由见 `e2-adjudication.tsv`。
 - **落盘**：TBX 10,061 → **10,068**（+7）；概念层 +7 行；`pool-l3.tsv` 计数 825／19,178／137；`term-pool.json` new 56,759（L3 19,800；queued 3,593）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；manifest `tasks/manifests/2026-12-28-e2-b5.json`。
 
+## b6（第 341–410 条）结果
+
+- **new 3**：`De l’Esprit`（《论精神》，爱尔维修）、`War and Peace`（《战争与和平》，托尔斯泰）、`Muqaddimah`（《历史绪论》，伊本·赫勒敦）。
+- **existing 10**：`Soliloquies`→Soliloquia、`APr`→Prior Analytics、`Conv`→Convivio、`Med`→Meditations on First Philosophy、`Records of Ritual`→Liji、`Dao De Jing`→Daodejing / Tao Te Ching、`Flower Garland Sutra`→Avatamsaka Sutra、`I-Thou`→I and Thou、`Oratio`→Oration on the Dignity of Man / Oration、`Tusc`→Tusculan Disputations。
+- **deferred 57**：非书名／术语／结构词 30、歧义简称 3、缩写 9、无通行汉译或中译待核 15；逐条理由见 `e2-adjudication.tsv`。
+- **落盘**：TBX 10,068 → **10,071**（+3）；概念层 +3 行；`pool-l3.tsv` 计数 755／19,235／150；`term-pool.json` new 56,689（L3 19,730；queued 3,523）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；manifest `tasks/manifests/2026-12-28-e2-b6.json`。
+
 ### 待续
 
-- 余 825 条按同一口径分批裁定；每批落 `e2-adjudication.tsv`＋manifest，更新池与测试计数，并复核门禁。
+- 余 755 条按同一口径分批裁定；每批落 `e2-adjudication.tsv`＋manifest，更新池与测试计数，并复核门禁。
 
 ## b1 门禁与复核
 
-- `cargo test --locked`：全量 1,312 passed／0 failed（含 `e2_l3`、`e4_l5`、`e5_pool`、`d7_closure`）；b2–b5 门禁另见执行日志（b5 后复跑）。
+- `cargo test --locked`：全量 1,312 passed／0 failed（含 `e2_l3`、`e4_l5`、`e5_pool`、`d7_closure`）；b2–b6 门禁另见执行日志（b6 后复跑）。
 - `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`：0 告警；`cargo fmt --check`：0；`cargo deny` 未变依赖（未新增 crate）。
 - `sep check --all`：**30／30**（含 `golden` 门 53 例全过；`term_grade` 期望计数与 `check_term_concepts` 概念行已随本次数据同步）；`sep termbase check --kind terms --idempotent` 与 `termbase render --check` 通过。
 - 生成物：`sep check terms` 刷新 `specs/008-terminology-campaign/results/orig-missing.txt` 行号；`baseline/termbase/audit.jsonl` 记 `termbase merge` 审计 1 行。

@@ -2661,6 +2661,7 @@
 | De Iside | De Iside et Osiride | 《论埃及神学与哲学：伊希斯与俄赛里斯》 | numenius | 中译本（普鲁塔克《论埃及神学与哲学：伊希斯与俄赛里斯》，段映虹译，华夏出版社，2009；2026-12-28 检索凭证：北京大学医学图书馆馆藏；亦题《论伊西斯与奥西里斯》） | 2026-12-28 |
 | Dialogues concerning Natural Religion | Dialogues concerning Natural Religion | 《自然宗教对话录》 | bayle | 中译本（大卫·休谟《自然宗教对话录》，陈修斋、曹棉之译，郑之骧校，商务印书馆汉译世界学术名著丛书，1962 初版；2026-12-28 检索凭证：cp.com.cn／对外经贸大学馆藏） | 2026-12-28 |
 | Dialectics of Nature | Dialektik der Natur | 《自然辩证法》 | engels | 中译通行（恩格斯《自然辩证法》，中央编译局译《马克思恩格斯全集》中文第二版第 26 卷／人民出版社单行本；曹葆华等译本；2026-12-28 检索凭证：马克思主义研究网） | 2026-12-28 |
+| De l’Esprit | De l’esprit | 《论精神》 | diderot.bio | 中译本（爱尔维修《论精神》，杨伯恺译，上海人民出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏） | 2026-12-28 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5914,6 +5915,7 @@
 | middle nature | middle nature | 中间本性 | conway | 篇中“Christ, or ‘Middle Nature’”；候选池误标 person | 2026-12-10 |
 | Middlemarch | Middlemarch | 《米德尔马契》 | aesthetic-concept | 中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目） | 2026-12-28 |
 | Memorabilia | Ἀπομνημονεύματα | 《回忆苏格拉底》 | beauty | 中译本（色诺芬《回忆苏格拉底》，吴永泉译，商务印书馆汉译世界学术名著丛书，1984 初版；2026-12-28 检索凭证：cp.com.cn／北大医学图书馆馆藏） | 2026-12-28 |
+| Muqaddimah | مقدمة ابن خلدون | 《历史绪论》 | medieval-political | 中译本（伊本·赫勒敦《历史绪论》，李振中译，宁夏人民出版社，2015；亦译《历史概论》，陈克礼译，华文出版社，2017；2026-12-28 检索凭证：上外中东研究所书目／豆瓣读书） | 2026-12-28 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -10098,6 +10100,7 @@
 | wuxing | wuxing | 五行 | chinese-phil-medicine | 中医与先秦宇宙论核心范畴；首见 chinese-phil-medicine；原文“wuxing 五行”显式配对；未标审定 | 2026-12-10 |
 | welfare-state capitalism | welfare-state capitalism | 福利国家资本主义 | capitalism | 篇中“criticized welfare-state capitalism for redistributing income after the fact”；直译 | 2026-12-10 |
 | wage labor | wage labor | 雇佣劳动 | capitalism | 篇中“defined by wage labor”；学界通行 | 2026-12-10 |
+| War and Peace | Война и мир | 《战争与和平》 | category-mistakes | 通行汉译（列夫·托尔斯泰《战争与和平》，草婴译，上海文艺出版社，2004；刘辽逸译，人民文学出版社，1989；2026-12-28 检索凭证：《当代外语研究》托尔斯泰译本表） | 2026-12-28 |
 ## X
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

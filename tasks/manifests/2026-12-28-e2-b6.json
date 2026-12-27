@@ -1,0 +1,339 @@
+{
+  "wave": "E2",
+  "batch": "b6",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b6）",
+  "adjudicated": 70,
+  "new_terms": [
+    {
+      "key": "De l’Esprit",
+      "source": "De l’esprit",
+      "source_lang": "fr",
+      "target": "《论精神》",
+      "basis": "中译本（爱尔维修《论精神》，杨伯恺译，上海人民出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏）",
+      "first": "diderot.bio",
+      "note": "爱尔维修著作"
+    },
+    {
+      "key": "War and Peace",
+      "source": "Война и мир",
+      "source_lang": "ru",
+      "target": "《战争与和平》",
+      "basis": "通行汉译（列夫·托尔斯泰《战争与和平》，草婴译，上海文艺出版社，2004；刘辽逸译，人民文学出版社，1989；2026-12-28 检索凭证：《当代外语研究》托尔斯泰译本表）",
+      "first": "category-mistakes",
+      "note": "托尔斯泰小说"
+    },
+    {
+      "key": "Muqaddimah",
+      "source": "مقدمة ابن خلدون",
+      "source_lang": "ar",
+      "target": "《历史绪论》",
+      "basis": "中译本（伊本·赫勒敦《历史绪论》，李振中译，宁夏人民出版社，2015；亦译《历史概论》，陈克礼译，华文出版社，2017；2026-12-28 检索凭证：上外中东研究所书目／豆瓣读书）",
+      "first": "medieval-political",
+      "note": "伊本·赫勒敦著作"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Soliloquies",
+      "tbx_keys": [
+        "Soliloquia"
+      ],
+      "note": "奥古斯丁《独语录》复数形"
+    },
+    {
+      "pool_key": "APr",
+      "tbx_keys": [
+        "Prior Analytics"
+      ],
+      "note": "缩写 APr.；亚里士多德《前分析篇》"
+    },
+    {
+      "pool_key": "Conv",
+      "tbx_keys": [
+        "Convivio"
+      ],
+      "note": "缩写 Conv.；但丁《飨宴》"
+    },
+    {
+      "pool_key": "Med",
+      "tbx_keys": [
+        "Meditations on First Philosophy"
+      ],
+      "note": "缩写 Med.；笛卡尔《第一哲学沉思集》"
+    },
+    {
+      "pool_key": "Records of Ritual",
+      "tbx_keys": [
+        "Liji"
+      ],
+      "note": "《礼记》（Liji）"
+    },
+    {
+      "pool_key": "Dao De Jing",
+      "tbx_keys": [
+        "Daodejing / Tao Te Ching"
+      ],
+      "note": "《道德经》"
+    },
+    {
+      "pool_key": "Flower Garland Sutra",
+      "tbx_keys": [
+        "Avatamsaka Sutra"
+      ],
+      "note": "《华严经》"
+    },
+    {
+      "pool_key": "I-Thou",
+      "tbx_keys": [
+        "I and Thou"
+      ],
+      "note": "布伯《我与你》"
+    },
+    {
+      "pool_key": "Oratio",
+      "tbx_keys": [
+        "Oration on the Dignity of Man / Oration"
+      ],
+      "note": "皮科《论人的尊严》简称"
+    },
+    {
+      "pool_key": "Tusc",
+      "tbx_keys": [
+        "Tusculan Disputations"
+      ],
+      "note": "缩写 Tusc.；西塞罗《图斯库鲁姆论辩集》"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Rogues",
+      "reason": "德里达著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Sheng",
+      "reason": "卦名“升”拼音，非书名"
+    },
+    {
+      "pool_key": "Vorstellungen",
+      "reason": "德语术语（表象），非书名"
+    },
+    {
+      "pool_key": "Converses",
+      "reason": "关系原则名，非书名"
+    },
+    {
+      "pool_key": "De facie",
+      "reason": "普鲁塔克著作缩写；待全名"
+    },
+    {
+      "pool_key": "Defence",
+      "reason": "科伯恩著作简称；待全名"
+    },
+    {
+      "pool_key": "Enjoyment",
+      "reason": "普通名词（享受），非书名"
+    },
+    {
+      "pool_key": "Existence Precedes Essence",
+      "reason": "存在主义口号，非书名"
+    },
+    {
+      "pool_key": "Gestalten und Kreise",
+      "reason": "苏斯曼文集；中译未核，留池"
+    },
+    {
+      "pool_key": "Gu",
+      "reason": "卦名“蠱”拼音，非书名"
+    },
+    {
+      "pool_key": "Kalligone",
+      "reason": "赫尔德著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Kibble",
+      "reason": "虚构雕像名，非书名"
+    },
+    {
+      "pool_key": "Lambda",
+      "reason": "著作卷次字母（Λ），非书名"
+    },
+    {
+      "pool_key": "Odie",
+      "reason": "虚构雕像名，非书名"
+    },
+    {
+      "pool_key": "Opif",
+      "reason": "缩写（Opif.），待全名"
+    },
+    {
+      "pool_key": "Persons and Places",
+      "reason": "桑塔亚那自传；中译未核，留池"
+    },
+    {
+      "pool_key": "Poet",
+      "reason": "缩写 Poet.（亚里士多德《诗学》）；TBX 仅概念条 poetics"
+    },
+    {
+      "pool_key": "Poetry",
+      "reason": "法拉比《诗学》等；中译待核"
+    },
+    {
+      "pool_key": "Protrepticus",
+      "reason": "歧义（伽伦／扬布利柯等）；待全名"
+    },
+    {
+      "pool_key": "QsP",
+      "reason": "缩写（Radulphus Brito），待全名"
+    },
+    {
+      "pool_key": "Quaker",
+      "reason": "示例谓词 Quaker，非书名"
+    },
+    {
+      "pool_key": "Raum und Zeit",
+      "reason": "马蒂著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Rest",
+      "reason": "集合论术语（补集），非书名"
+    },
+    {
+      "pool_key": "Securitism",
+      "reason": "哲学立场名，非书名"
+    },
+    {
+      "pool_key": "Summa grammatica",
+      "reason": "达契亚的约翰著作；中译未核，留池"
+    },
+    {
+      "pool_key": "System of Philosophy",
+      "reason": "培尔著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Sz",
+      "reason": "戴震引书缩写（Sz），待全名"
+    },
+    {
+      "pool_key": "Architecture",
+      "reason": "术语／章节名（建筑术），非书名"
+    },
+    {
+      "pool_key": "Becomes",
+      "reason": "普通动词，非书名"
+    },
+    {
+      "pool_key": "Clifford",
+      "reason": "虚构雕像名，非书名"
+    },
+    {
+      "pool_key": "Comprehension Axiom Schema",
+      "reason": "公理模式名，非书名"
+    },
+    {
+      "pool_key": "De ordine",
+      "reason": "奥古斯丁著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Dictionary",
+      "reason": "培尔《历史与批判辞典》简称；中译未核"
+    },
+    {
+      "pool_key": "Direct Realist Character",
+      "reason": "哲学论题短语，非书名"
+    },
+    {
+      "pool_key": "Dobbs",
+      "reason": "判例名 Dobbs，非书名"
+    },
+    {
+      "pool_key": "Ethica",
+      "reason": "歧义（阿伯拉尔／阿尔伯特等）；待全名"
+    },
+    {
+      "pool_key": "Ge",
+      "reason": "卦名“革”拼音，非书名"
+    },
+    {
+      "pool_key": "Glaube",
+      "reason": "德语术语（信仰），非书名"
+    },
+    {
+      "pool_key": "Inhalt",
+      "reason": "德语术语（内容），非书名"
+    },
+    {
+      "pool_key": "Institutes",
+      "reason": "加尔文《基督教要义》简称；中译未核，留池"
+    },
+    {
+      "pool_key": "Introduction to Reality",
+      "reason": "斯里古普塔著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Introduction to Semantics",
+      "reason": "卡尔纳普著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Journal of Symbolic Logic",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Kashf",
+      "reason": "胡纳吉著作简称；中译未核，留池"
+    },
+    {
+      "pool_key": "Lectures",
+      "reason": "泛称（讲演录），非单一书名"
+    },
+    {
+      "pool_key": "Leg",
+      "reason": "缩写（Leg.），待全名"
+    },
+    {
+      "pool_key": "Mantissa",
+      "reason": "亚历山大著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Moore",
+      "reason": "邻域名（Moore neighborhood），非书名"
+    },
+    {
+      "pool_key": "Ontologia",
+      "reason": "沃尔夫著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Pluralist Pairwise Permissibility",
+      "reason": "论文短语，非书名"
+    },
+    {
+      "pool_key": "Postulates",
+      "reason": "结构词／公设，待全名"
+    },
+    {
+      "pool_key": "Purity",
+      "reason": "精诚兄弟社《书信集》简称；中译未核，留池"
+    },
+    {
+      "pool_key": "Theory and Practice",
+      "reason": "哈贝马斯著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Tractatus alphabeticus",
+      "reason": "沃德姆著作；中译未核，留池"
+    },
+    {
+      "pool_key": "African",
+      "reason": "形容词，非书名"
+    },
+    {
+      "pool_key": "Apologia",
+      "reason": "阿格里帕著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Book of Definitions",
+      "reason": "伊斯拉埃利著作；中译未核，留池"
+    }
+  ]
+}

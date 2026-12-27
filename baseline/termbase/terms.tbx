@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=10068; keys_unique=10068; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
+    <encodingDesc><p>entries=10071; keys_unique=10071; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -32923,6 +32923,19 @@
         <descrip type="firstOccurrence">engels</descrip>
         <langSec xml:lang="de"><termSec><term>Dialektik der Natur</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《自然辩证法》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ff0798ab5addf9fd">
+        <descrip type="key">De l’Esprit</descrip>
+        <descrip type="source">中译本（爱尔维修《论精神》，杨伯恺译，上海人民出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">10074</descrip>
+        <descrip type="firstOccurrence">diderot.bio</descrip>
+        <langSec xml:lang="fr"><termSec><term>De l’esprit</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论精神》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -72748,6 +72761,19 @@
         <descrip type="firstOccurrence">beauty</descrip>
         <langSec xml:lang="el"><termSec><term>Ἀπομνημονεύματα</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《回忆苏格拉底》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-b999cc883ab74a23">
+        <descrip type="key">Muqaddimah</descrip>
+        <descrip type="source">中译本（伊本·赫勒敦《历史绪论》，李振中译，宁夏人民出版社，2015；亦译《历史概论》，陈克礼译，华文出版社，2017；2026-12-28 检索凭证：上外中东研究所书目／豆瓣读书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">10076</descrip>
+        <descrip type="firstOccurrence">medieval-political</descrip>
+        <langSec xml:lang="ar"><termSec><term>مقدمة ابن خلدون</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《历史绪论》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
@@ -124037,6 +124063,19 @@
         <descrip type="firstOccurrence">capitalism</descrip>
         <langSec xml:lang="en"><termSec><term>wage labor</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>雇佣劳动</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-431e0a96d2a5ae9d">
+        <descrip type="key">War and Peace</descrip>
+        <descrip type="source">通行汉译（列夫·托尔斯泰《战争与和平》，草婴译，上海文艺出版社，2004；刘辽逸译，人民文学出版社，1989；2026-12-28 检索凭证：《当代外语研究》托尔斯泰译本表）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">W</descrip>
+        <descrip type="order">10075</descrip>
+        <descrip type="firstOccurrence">category-mistakes</descrip>
+        <langSec xml:lang="ru"><termSec><term>Война и мир</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《战争与和平》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-7a5142a5d47cb468">
         <descrip type="key">xenomelia</descrip>
