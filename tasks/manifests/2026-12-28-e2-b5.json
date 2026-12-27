@@ -1,0 +1,347 @@
+{
+  "wave": "E2",
+  "batch": "b5",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b5）",
+  "adjudicated": 70,
+  "new_terms": [
+    {
+      "key": "Memorabilia",
+      "source": "Ἀπομνημονεύματα",
+      "source_lang": "el",
+      "target": "《回忆苏格拉底》",
+      "basis": "中译本（色诺芬《回忆苏格拉底》，吴永泉译，商务印书馆汉译世界学术名著丛书，1984 初版；2026-12-28 检索凭证：cp.com.cn／北大医学图书馆馆藏）",
+      "first": "beauty",
+      "note": "色诺芬著作"
+    },
+    {
+      "key": "Concluding Unscientific Postscript",
+      "source": "Afsluttende uvidenskabelig Efterskrift",
+      "source_lang": "da",
+      "target": "《最后的、非科学性的附言》",
+      "basis": "中译本（克尔凯郭尔《最后的、非科学性的附言》，中国社会科学出版社《克尔凯郭尔文集》，2017；2026-12-28 检索凭证：中国社会科学文库）",
+      "first": "doxastic-voluntarism",
+      "note": "克尔凯郭尔著作"
+    },
+    {
+      "key": "Soliloquia",
+      "source": "Soliloquia",
+      "source_lang": "la",
+      "target": "《独语录》",
+      "basis": "中译本（奥古斯丁《独语录》，成官泯译，上海社会科学院出版社，1997；另收《论自由意志——奥古斯丁对话录二篇》，上海人民出版社，2010；2026-12-28 检索凭证：豆瓣读书）",
+      "first": "augustine",
+      "note": "奥古斯丁著作"
+    },
+    {
+      "key": "Toward Perpetual Peace",
+      "source": "Zum ewigen Frieden",
+      "source_lang": "de",
+      "target": "《永久和平论》",
+      "basis": "中译本（康德《永久和平论》，何兆武译，收入《历史理性批判文集》，商务印书馆汉译世界学术名著丛书；世纪人文系列《永久和平论》2005；李秋零《康德著作全集》第 8 卷；2026-12-28 检索凭证：商务印书馆书目／爱思想）",
+      "first": "cosmopolitanism",
+      "note": "康德著作"
+    },
+    {
+      "key": "Antigone",
+      "source": "Ἀντιγόνη",
+      "source_lang": "el",
+      "target": "《安提戈涅》",
+      "basis": "中译本（索福克勒斯《安提戈涅》，罗念生译，《索福克勒斯悲剧集》，上海人民出版社，2020；2026-12-28 检索凭证：对外经贸大学馆藏／豆瓣阅读）",
+      "first": "aristotle-aesthetics",
+      "note": "索福克勒斯悲剧"
+    },
+    {
+      "key": "Introduction to Logic",
+      "source": "Introduction to Logic",
+      "source_lang": "en",
+      "target": "《逻辑学导论》",
+      "basis": "中译本（柯匹、科恩《逻辑学导论》，张建军、潘天群等译，中国人民大学出版社，2007 第 11 版／2022 第 15 版；2026-12-28 检索凭证：人大社电子书）",
+      "first": "artificial-intelligence",
+      "note": "柯匹与科恩教科书"
+    },
+    {
+      "key": "Revival / Iḥyāʾ ʿulūm al-Dīn",
+      "source": "إحياء علوم الدين",
+      "source_lang": "ar",
+      "target": "《宗教学科的复兴》",
+      "basis": "中译节本（安萨里《圣学复苏精义》，张维真、马玉龙译，商务印书馆，2001；全名《宗教学科的复兴》（Iḥyāʾ ʿulūm al-Dīn）；2026-12-28 检索凭证：百度百科／北大医学图书馆馆藏）",
+      "first": "al-ghazali",
+      "note": "安萨里著作"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Anarchy State and Utopia",
+      "tbx_keys": [
+        "Anarchy, State, and Utopia"
+      ],
+      "note": "诺齐克《无政府、国家与乌托邦》"
+    },
+    {
+      "pool_key": "Annals",
+      "tbx_keys": [
+        "Chunqiu"
+      ],
+      "note": "《春秋》（Chunqiu）"
+    },
+    {
+      "pool_key": "Book of Causes",
+      "tbx_keys": [
+        "Book of Causes (Liber de Causis)"
+      ],
+      "note": "《原因之书》"
+    },
+    {
+      "pool_key": "ScG",
+      "tbx_keys": [
+        "Summa contra Gentiles"
+      ],
+      "note": "缩写 ScG；阿奎那《反异教大全》"
+    },
+    {
+      "pool_key": "Investigations",
+      "tbx_keys": [
+        "Philosophical Investigations"
+      ],
+      "note": "维特根斯坦《哲学研究》简称"
+    },
+    {
+      "pool_key": "Politeia",
+      "tbx_keys": [
+        "Republic"
+      ],
+      "note": "柏拉图《理想国》希腊文书名"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Instances",
+      "reason": "术语（原则名中的 Instances），非书名"
+    },
+    {
+      "pool_key": "Monist",
+      "reason": "期刊 The Monist；无通行汉译"
+    },
+    {
+      "pool_key": "Naturwissenschaften",
+      "reason": "期刊 Naturwissenschaften；无通行汉译"
+    },
+    {
+      "pool_key": "Space Time and Deity",
+      "reason": "亚历山大著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Sturm und Drang",
+      "reason": "文学运动名（狂飙突进），非书名"
+    },
+    {
+      "pool_key": "Summa de bono",
+      "reason": "菲利普总督著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Treasury",
+      "reason": "萨迦班智达著作；中译未核，留池"
+    },
+    {
+      "pool_key": "TsP",
+      "reason": "缩写（Burley），待全名"
+    },
+    {
+      "pool_key": "Variables",
+      "reason": "术语（变量），非书名"
+    },
+    {
+      "pool_key": "Aesth",
+      "reason": "缩写（Aesthetica 等），待全名"
+    },
+    {
+      "pool_key": "Australasian Journal of Philosophy",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "C-Trans",
+      "reason": "逻辑原则名，非书名"
+    },
+    {
+      "pool_key": "Corollary",
+      "reason": "结构词 Corollary，非书名"
+    },
+    {
+      "pool_key": "Critiques",
+      "reason": "康德三大批判合称（复数）；对应 TBX 三条"
+    },
+    {
+      "pool_key": "De Musica",
+      "reason": "奥古斯丁著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De civili dominio",
+      "reason": "威克利夫著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De puritate",
+      "reason": "伯利著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De sensu",
+      "reason": "亚里士多德／亚历山大著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De universalibus",
+      "reason": "歧义（彭比古尔／威克利夫等）；待全名"
+    },
+    {
+      "pool_key": "Defeat",
+      "reason": "认识论术语，非书名"
+    },
+    {
+      "pool_key": "Econometrica",
+      "reason": "期刊 Econometrica；无通行汉译"
+    },
+    {
+      "pool_key": "Economics",
+      "reason": "亚里士多德《家政学》等；中译待核"
+    },
+    {
+      "pool_key": "Guernica",
+      "reason": "毕加索画作，非书名"
+    },
+    {
+      "pool_key": "KPi",
+      "reason": "证明论记号，非书名"
+    },
+    {
+      "pool_key": "Loaded",
+      "reason": "谓词变元，非书名"
+    },
+    {
+      "pool_key": "Magister",
+      "reason": "学术头衔，非书名"
+    },
+    {
+      "pool_key": "Narrative",
+      "reason": "埃奎亚诺《自述》等；中译待核"
+    },
+    {
+      "pool_key": "Paradoxes",
+      "reason": "博丹著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Poss",
+      "reason": "模态算子，非书名"
+    },
+    {
+      "pool_key": "Px",
+      "reason": "谓词变元，非书名"
+    },
+    {
+      "pool_key": "Schein",
+      "reason": "德语术语（显现），非书名"
+    },
+    {
+      "pool_key": "Subsect",
+      "reason": "交叉引用缩写（Subsect.），非书名"
+    },
+    {
+      "pool_key": "Theol",
+      "reason": "缩写（Theol. Plat.），待全名"
+    },
+    {
+      "pool_key": "Theory of Science",
+      "reason": "博尔扎诺著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Time and Modality",
+      "reason": "普赖尔著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Utu",
+      "reason": "非洲伦理术语，非书名"
+    },
+    {
+      "pool_key": "Voice",
+      "reason": "库珀著作简称；中译待核"
+    },
+    {
+      "pool_key": "Commentary on the Physics",
+      "reason": "斐罗波诺斯等注疏；中译未核，留池"
+    },
+    {
+      "pool_key": "De Providentia",
+      "reason": "亚历山大著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De sera",
+      "reason": "普鲁塔克著作缩写；待全名"
+    },
+    {
+      "pool_key": "De vera religione",
+      "reason": "奥古斯丁著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Double-consciousness",
+      "reason": "术语（双重意识），非书名"
+    },
+    {
+      "pool_key": "Erkennen",
+      "reason": "德语术语（认识），非书名"
+    },
+    {
+      "pool_key": "Hauptsatz",
+      "reason": "根岑主定理名，非书名"
+    },
+    {
+      "pool_key": "Heads",
+      "reason": "概率事件名，非书名"
+    },
+    {
+      "pool_key": "Intentional Action Inference",
+      "reason": "论证名，非书名"
+    },
+    {
+      "pool_key": "Journal of Philosophy",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Kulliyyat",
+      "reason": "法拉比等全集泛称，非书名"
+    },
+    {
+      "pool_key": "Life of Isidore",
+      "reason": "达马斯基奥斯著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Logik",
+      "reason": "德语“逻辑”书名泛称，待全名"
+    },
+    {
+      "pool_key": "Men",
+      "reason": "普通词 Men，非书名"
+    },
+    {
+      "pool_key": "Notule libri Priorum",
+      "reason": "基尔沃德比著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Nu",
+      "reason": "亚里士多德《形而上学》卷次字母，非书名"
+    },
+    {
+      "pool_key": "Opera",
+      "reason": "文集泛称，非书名"
+    },
+    {
+      "pool_key": "Physica",
+      "reason": "阿尔伯特注疏／亚里士多德《物理学》；中译待核"
+    },
+    {
+      "pool_key": "QPm",
+      "reason": "缩写（Radulphus Brito），待全名"
+    },
+    {
+      "pool_key": "Representative",
+      "reason": "形容词，非书名"
+    }
+  ]
+}

@@ -819,6 +819,7 @@
 | Academica | Academica | 《论学园派》 | antiochus-ascalon | 中译本（西塞罗《论学园派》，崔延强、张鹏举译，中国人民大学出版社，2022，西塞罗哲学文集；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 | Anti-Oedipus | L’Anti-Œdipe : Capitalisme et schizophrénie 1 | 《反俄狄浦斯：资本主义与精神分裂（卷一）》 | deleuze | 中译本（德勒兹、加塔利《反俄狄浦斯：资本主义与精神分裂（卷一）》，夏莹译，南京大学出版社；2026-12-28 检索凭证：中文维基百科／LexLib） | 2026-12-28 |
 | Aesthetica | Aesthetica | 《美学》 | 18thGerman-preKant | 中译本（鲍姆加登《美学》，简明、王旭晓译，文化艺术出版社，1987；2026-12-28 检索凭证：《文艺研究》引文／华中师大学报引文） | 2026-12-28 |
+| Antigone | Ἀντιγόνη | 《安提戈涅》 | aristotle-aesthetics | 中译本（索福克勒斯《安提戈涅》，罗念生译，《索福克勒斯悲剧集》，上海人民出版社，2020；2026-12-28 检索凭证：对外经贸大学馆藏／豆瓣阅读） | 2026-12-28 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2112,6 +2113,7 @@
 | Charmides | Χαρμίδης | 《卡尔米德篇》 | action | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 | Cur Deus Homo | Cur Deus Homo | 《上帝何以化身为人》 | anselm | 中译本（安瑟伦《信仰寻求理解：安瑟伦著作选集》，溥林译，中国人民大学出版社，2005，收录《上帝何以化身为人》；2026-12-28 检索凭证：读书网／豆瓣书评） | 2026-12-28 |
 | Clouds | Νεφέλαι | 《云》 | diodorus-cronus | 中译本（阿里斯托芬《云》，罗念生译，收入《阿里斯托芬喜剧集》，上海人民出版社，2020；2026-12-28 检索凭证） | 2026-12-28 |
+| Concluding Unscientific Postscript | Afsluttende uvidenskabelig Efterskrift | 《最后的、非科学性的附言》 | doxastic-voluntarism | 中译本（克尔凯郭尔《最后的、非科学性的附言》，中国社会科学出版社《克尔凯郭尔文集》，2017；2026-12-28 检索凭证：中国社会科学文库） | 2026-12-28 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4635,6 +4637,7 @@
 | inverted earth | inverted earth | 颠倒地球 | consciousness-representational | 布洛克思想实验名；直译；候选池误标 person | 2026-12-10 |
 | Ion | Ἴων | 《伊安篇》 | ancient-soul | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《伊安篇》；2026-12-28 检索凭证） | 2026-12-28 |
 | Instauratio magna | Instauratio magna | 《伟大的复兴》 | francis-bacon | 学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证） | 2026-12-28 |
+| Introduction to Logic | Introduction to Logic | 《逻辑学导论》 | artificial-intelligence | 中译本（柯匹、科恩《逻辑学导论》，张建军、潘天群等译，中国人民大学出版社，2007 第 11 版／2022 第 15 版；2026-12-28 检索凭证：人大社电子书） | 2026-12-28 |
 ## J
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5910,6 +5913,7 @@
 | mental paint | mental paint | 心灵颜料 | consciousness-representational | 布洛克用语；WebSearch 核证 2026-12-10（《自然辩证法通讯》2020 年第 42 卷第 7 期专文译 mental paint 为“心灵颜料”） | 2026-12-10 |
 | middle nature | middle nature | 中间本性 | conway | 篇中“Christ, or ‘Middle Nature’”；候选池误标 person | 2026-12-10 |
 | Middlemarch | Middlemarch | 《米德尔马契》 | aesthetic-concept | 中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目） | 2026-12-28 |
+| Memorabilia | Ἀπομνημονεύματα | 《回忆苏格拉底》 | beauty | 中译本（色诺芬《回忆苏格拉底》，吴永泉译，商务印书馆汉译世界学术名著丛书，1984 初版；2026-12-28 检索凭证：cp.com.cn／北大医学图书馆馆藏） | 2026-12-28 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -7945,6 +7949,7 @@
 | regularity theory | regularity theory | 规律性理论 | causation-regularity | 本篇题名语（regularity theories of causation）；候选池误标 person，按术语登记 | 2026-12-10 |
 | radical cognitive disability | radical cognitive disability | 重度认知障碍 | cognitive-disability | 本篇定义语（“disabilities in intellectual function and ca…”）；radical 取“重度”，与 severe 泛用相别 | 2026-12-10 |
 | radical incommensurability | radical incommensurability | 根本不可通约性 | comparphil-chiwes | 篇中“radical incommensurability”；与库内 incommensurability 同族 | 2026-12-10 |
+| Revival / Iḥyāʾ ʿulūm al-Dīn | إحياء علوم الدين | 《宗教学科的复兴》 | al-ghazali | 中译节本（安萨里《圣学复苏精义》，张维真、马玉龙译，商务印书馆，2001；全名《宗教学科的复兴》（Iḥyāʾ ʿulūm al-Dīn）；2026-12-28 检索凭证：百度百科／北大医学图书馆馆藏） | 2026-12-28 |
 ## S
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9048,6 +9053,7 @@
 | shi | shi | 位势 | chinese-legalism | 篇中“positional power (*shi* 勢)”；繁体转简体，取“位势”以别于泛用之“势” | 2026-12-10 |
 | somatic cell | somatic cell | 体细胞 | cloning | 篇中“the patient’s somatic cell as a donor cell”；生物学通行 | 2026-12-10 |
 | Statesman | Πολιτικός | 《政治家篇》（亦作“政治家”） | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《政治家篇》，溥林希汉对照本作《政治家》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
+| Soliloquia | Soliloquia | 《独语录》 | augustine | 中译本（奥古斯丁《独语录》，成官泯译，上海社会科学院出版社，1997；另收《论自由意志——奥古斯丁对话录二篇》，上海人民出版社，2010；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 ## T
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -9612,6 +9618,7 @@
 | truth-functional conditional | truth-functional conditional | 真值函项条件句 | conditionals | 多译择一（真值函项／真值函数），WebSearch 核证 2026-12-10（台大哲学系《指示條件句》作“真值函數語句連接詞”）；首见 conditionals | 2026-12-10 |
 | transcendental self | transcendental self | 超越的自我 | confucianism-modern | 多译择一（超越的自我／先验自我），WebSearch 核证 2026-12-10（《超越、内在超越与超越生死》述牟宗三“超越的根据”与“本心”用法）；首见 confucianism-modern | 2026-12-10 |
 | third species | third species | 第三类实体 | conway | 篇中“the third species, called ‘Creature’”；直译 | 2026-12-10 |
+| Toward Perpetual Peace | Zum ewigen Frieden | 《永久和平论》 | cosmopolitanism | 中译本（康德《永久和平论》，何兆武译，收入《历史理性批判文集》，商务印书馆汉译世界学术名著丛书；世纪人文系列《永久和平论》2005；李秋零《康德著作全集》第 8 卷；2026-12-28 检索凭证：商务印书馆书目／爱思想） | 2026-12-28 |
 ## U
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

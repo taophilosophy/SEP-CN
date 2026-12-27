@@ -269,3 +269,73 @@ b4	Encyclopaedia	16	single_cap	deferred							狄德罗《百科全书》等；�
 b4	Examination	16	single_cap	deferred							布拉德雷著作简称；待全名
 b4	Fin	16	single_cap	deferred							缩写 Fin.（西塞罗 De Finibus），待全名
 b4	Healing	16	single_cap	existing	Kitāb al-Shifāʾ						伊本·西那《治疗论》（The Healing）简称
+b5	Instances	16	single_cap	deferred							术语（原则名中的 Instances），非书名
+b5	Memorabilia	16	single_cap	new	Memorabilia	Ἀπομνημονεύματα	el	《回忆苏格拉底》	中译本（色诺芬《回忆苏格拉底》，吴永泉译，商务印书馆汉译世界学术名著丛书，1984 初版；2026-12-28 检索凭证：cp.com.cn／北大医学图书馆馆藏）	beauty	色诺芬著作
+b5	Monist	16	single_cap	deferred							期刊 The Monist；无通行汉译
+b5	Naturwissenschaften	16	single_cap	deferred							期刊 Naturwissenschaften；无通行汉译
+b5	Space Time and Deity	16	title_case	deferred							亚历山大著作；中译未核，留池
+b5	Sturm und Drang	16	mixed_title	deferred							文学运动名（狂飙突进），非书名
+b5	Summa de bono	16	latin_work	deferred							菲利普总督著作；中译未核，留池
+b5	Treasury	16	single_cap	deferred							萨迦班智达著作；中译未核，留池
+b5	TsP	16	single_cap	deferred							缩写（Burley），待全名
+b5	Variables	16	single_cap	deferred							术语（变量），非书名
+b5	Aesth	15	single_cap	deferred							缩写（Aesthetica 等），待全名
+b5	Anarchy State and Utopia	15	title_case	existing	Anarchy, State, and Utopia						诺齐克《无政府、国家与乌托邦》
+b5	Annals	15	journal	existing	Chunqiu						《春秋》（Chunqiu）
+b5	Australasian Journal of Philosophy	15	journal	deferred							期刊；无通行汉译
+b5	Book of Causes	15	title_case	existing	Book of Causes (Liber de Causis)						《原因之书》
+b5	C-Trans	15	single_cap	deferred							逻辑原则名，非书名
+b5	Concluding Unscientific Postscript	15	title_case	new	Concluding Unscientific Postscript	Afsluttende uvidenskabelig Efterskrift	da	《最后的、非科学性的附言》	中译本（克尔凯郭尔《最后的、非科学性的附言》，中国社会科学出版社《克尔凯郭尔文集》，2017；2026-12-28 检索凭证：中国社会科学文库）	doxastic-voluntarism	克尔凯郭尔著作
+b5	Corollary	15	single_cap	deferred							结构词 Corollary，非书名
+b5	Critiques	15	single_cap	deferred							康德三大批判合称（复数）；对应 TBX 三条
+b5	De Musica	15	latin_work	deferred							奥古斯丁著作；中译未核，留池
+b5	De civili dominio	15	latin_work	deferred							威克利夫著作；中译未核，留池
+b5	De puritate	15	latin_work	deferred							伯利著作；中译未核，留池
+b5	De sensu	15	latin_work	deferred							亚里士多德／亚历山大著作；中译未核，留池
+b5	De universalibus	15	latin_work	deferred							歧义（彭比古尔／威克利夫等）；待全名
+b5	Defeat	15	single_cap	deferred							认识论术语，非书名
+b5	Econometrica	15	single_cap	deferred							期刊 Econometrica；无通行汉译
+b5	Economics	15	single_cap	deferred							亚里士多德《家政学》等；中译待核
+b5	Guernica	15	single_cap	deferred							毕加索画作，非书名
+b5	KPi	15	single_cap	deferred							证明论记号，非书名
+b5	Loaded	15	single_cap	deferred							谓词变元，非书名
+b5	Magister	15	single_cap	deferred							学术头衔，非书名
+b5	Narrative	15	single_cap	deferred							埃奎亚诺《自述》等；中译待核
+b5	Paradoxes	15	single_cap	deferred							博丹著作；中译未核，留池
+b5	Poss	15	single_cap	deferred							模态算子，非书名
+b5	Px	15	single_cap	deferred							谓词变元，非书名
+b5	ScG	15	single_cap	existing	Summa contra Gentiles						缩写 ScG；阿奎那《反异教大全》
+b5	Schein	15	single_cap	deferred							德语术语（显现），非书名
+b5	Soliloquia	15	single_cap	new	Soliloquia	Soliloquia	la	《独语录》	中译本（奥古斯丁《独语录》，成官泯译，上海社会科学院出版社，1997；另收《论自由意志——奥古斯丁对话录二篇》，上海人民出版社，2010；2026-12-28 检索凭证：豆瓣读书）	augustine	奥古斯丁著作
+b5	Subsect	15	single_cap	deferred							交叉引用缩写（Subsect.），非书名
+b5	Theol	15	single_cap	deferred							缩写（Theol. Plat.），待全名
+b5	Theory of Science	15	title_case	deferred							博尔扎诺著作；中译未核，留池
+b5	Time and Modality	15	title_case	deferred							普赖尔著作；中译未核，留池
+b5	Toward Perpetual Peace	15	title_case	new	Toward Perpetual Peace	Zum ewigen Frieden	de	《永久和平论》	中译本（康德《永久和平论》，何兆武译，收入《历史理性批判文集》，商务印书馆汉译世界学术名著丛书；世纪人文系列《永久和平论》2005；李秋零《康德著作全集》第 8 卷；2026-12-28 检索凭证：商务印书馆书目／爱思想）	cosmopolitanism	康德著作
+b5	Utu	15	single_cap	deferred							非洲伦理术语，非书名
+b5	Voice	15	single_cap	deferred							库珀著作简称；中译待核
+b5	Antigone	14	single_cap	new	Antigone	Ἀντιγόνη	el	《安提戈涅》	中译本（索福克勒斯《安提戈涅》，罗念生译，《索福克勒斯悲剧集》，上海人民出版社，2020；2026-12-28 检索凭证：对外经贸大学馆藏／豆瓣阅读）	aristotle-aesthetics	索福克勒斯悲剧
+b5	Commentary on the Physics	14	latin_work	deferred							斐罗波诺斯等注疏；中译未核，留池
+b5	De Providentia	14	latin_work	deferred							亚历山大著作；中译未核，留池
+b5	De sera	14	latin_work	deferred							普鲁塔克著作缩写；待全名
+b5	De vera religione	14	latin_work	deferred							奥古斯丁著作；中译未核，留池
+b5	Double-consciousness	14	single_cap	deferred							术语（双重意识），非书名
+b5	Erkennen	14	single_cap	deferred							德语术语（认识），非书名
+b5	Hauptsatz	14	single_cap	deferred							根岑主定理名，非书名
+b5	Heads	14	single_cap	deferred							概率事件名，非书名
+b5	Intentional Action Inference	14	title_case	deferred							论证名，非书名
+b5	Introduction to Logic	14	title_case	new	Introduction to Logic	Introduction to Logic	en	《逻辑学导论》	中译本（柯匹、科恩《逻辑学导论》，张建军、潘天群等译，中国人民大学出版社，2007 第 11 版／2022 第 15 版；2026-12-28 检索凭证：人大社电子书）	artificial-intelligence	柯匹与科恩教科书
+b5	Investigations	14	single_cap	existing	Philosophical Investigations						维特根斯坦《哲学研究》简称
+b5	Journal of Philosophy	14	journal	deferred							期刊；无通行汉译
+b5	Kulliyyat	14	single_cap	deferred							法拉比等全集泛称，非书名
+b5	Life of Isidore	14	title_case	deferred							达马斯基奥斯著作；中译未核，留池
+b5	Logik	14	single_cap	deferred							德语“逻辑”书名泛称，待全名
+b5	Men	14	single_cap	deferred							普通词 Men，非书名
+b5	Notule libri Priorum	14	mixed_title	deferred							基尔沃德比著作；中译未核，留池
+b5	Nu	14	single_cap	deferred							亚里士多德《形而上学》卷次字母，非书名
+b5	Opera	14	single_cap	deferred							文集泛称，非书名
+b5	Physica	14	single_cap	deferred							阿尔伯特注疏／亚里士多德《物理学》；中译待核
+b5	Politeia	14	single_cap	existing	Republic						柏拉图《理想国》希腊文书名
+b5	QPm	14	single_cap	deferred							缩写（Radulphus Brito），待全名
+b5	Representative	14	single_cap	deferred							形容词，非书名
+b5	Revival	14	single_cap	new	Revival / Iḥyāʾ ʿulūm al-Dīn	إحياء علوم الدين	ar	《宗教学科的复兴》	中译节本（安萨里《圣学复苏精义》，张维真、马玉龙译，商务印书馆，2001；全名《宗教学科的复兴》（Iḥyāʾ ʿulūm al-Dīn）；2026-12-28 检索凭证：百度百科／北大医学图书馆馆藏）	al-ghazali	安萨里著作

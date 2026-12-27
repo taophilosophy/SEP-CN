@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=10061; keys_unique=10061; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
+    <encodingDesc><p>entries=10068; keys_unique=10068; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9960,6 +9960,19 @@
         <descrip type="firstOccurrence">18thGerman-preKant</descrip>
         <langSec xml:lang="la"><termSec><term>Aesthetica</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《美学》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8470e6c6ac963927">
+        <descrip type="key">Antigone</descrip>
+        <descrip type="source">中译本（索福克勒斯《安提戈涅》，罗念生译，《索福克勒斯悲剧集》，上海人民出版社，2020；2026-12-28 检索凭证：对外经贸大学馆藏／豆瓣阅读）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">10071</descrip>
+        <descrip type="firstOccurrence">aristotle-aesthetics</descrip>
+        <langSec xml:lang="el"><termSec><term>Ἀντιγόνη</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《安提戈涅》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
@@ -26199,6 +26212,19 @@
         <descrip type="firstOccurrence">diodorus-cronus</descrip>
         <langSec xml:lang="el"><termSec><term>Νεφέλαι</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《云》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-021b40a3741c0835">
+        <descrip type="key">Concluding Unscientific Postscript</descrip>
+        <descrip type="source">中译本（克尔凯郭尔《最后的、非科学性的附言》，中国社会科学出版社《克尔凯郭尔文集》，2017；2026-12-28 检索凭证：中国社会科学文库）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10068</descrip>
+        <descrip type="firstOccurrence">doxastic-voluntarism</descrip>
+        <langSec xml:lang="da"><termSec><term>Afsluttende uvidenskabelig Efterskrift</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《最后的、非科学性的附言》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
@@ -57052,6 +57078,19 @@
         <langSec xml:lang="la"><termSec><term>Instauratio magna</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《伟大的复兴》</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-3b3164d41ea8350f">
+        <descrip type="key">Introduction to Logic</descrip>
+        <descrip type="source">中译本（柯匹、科恩《逻辑学导论》，张建军、潘天群等译，中国人民大学出版社，2007 第 11 版／2022 第 15 版；2026-12-28 检索凭证：人大社电子书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">10072</descrip>
+        <descrip type="firstOccurrence">artificial-intelligence</descrip>
+        <langSec xml:lang="en"><termSec><term>Introduction to Logic</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《逻辑学导论》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
         <descrip type="source">译名裁定（本条作者英译 predeterminism；伊斯兰教义学语境与“决定论”相区分）；2026-11-14 联网复核保留（教义学通行做法为音译“贾卜里耶”加注意译，前定/宿命论派义见《中国伊斯兰百科全书》、吴云贵《伊斯兰教义学》概念对举）</descrip>
@@ -72696,6 +72735,19 @@
         <descrip type="firstOccurrence">aesthetic-concept</descrip>
         <langSec xml:lang="en"><termSec><term>Middlemarch</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《米德尔马契》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-989270bc9d11a10e">
+        <descrip type="key">Memorabilia</descrip>
+        <descrip type="source">中译本（色诺芬《回忆苏格拉底》，吴永泉译，商务印书馆汉译世界学术名著丛书，1984 初版；2026-12-28 检索凭证：cp.com.cn／北大医学图书馆馆藏）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">10067</descrip>
+        <descrip type="firstOccurrence">beauty</descrip>
+        <langSec xml:lang="el"><termSec><term>Ἀπομνημονεύματα</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《回忆苏格拉底》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
@@ -97583,6 +97635,19 @@
         <langSec xml:lang="en"><termSec><term>radical incommensurability</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>根本不可通约性</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-119450ffe9c6c275">
+        <descrip type="key">Revival / Iḥyāʾ ʿulūm al-Dīn</descrip>
+        <descrip type="source">中译节本（安萨里《圣学复苏精义》，张维真、马玉龙译，商务印书馆，2001；全名《宗教学科的复兴》（Iḥyāʾ ʿulūm al-Dīn）；2026-12-28 检索凭证：百度百科／北大医学图书馆馆藏）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">10073</descrip>
+        <descrip type="firstOccurrence">al-ghazali</descrip>
+        <langSec xml:lang="ar"><termSec><term>إحياء علوم الدين</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《宗教学科的复兴》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
         <descrip type="source">正理认知论（intentional；指向对象）；凭证 2026-11-11</descrip>
@@ -111234,6 +111299,19 @@
         <langSec xml:lang="el"><termSec><term>Πολιτικός</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《政治家篇》（亦作“政治家”）</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-6ab5141b3487ea9d">
+        <descrip type="key">Soliloquia</descrip>
+        <descrip type="source">中译本（奥古斯丁《独语录》，成官泯译，上海社会科学院出版社，1997；另收《论自由意志——奥古斯丁对话录二篇》，上海人民出版社，2010；2026-12-28 检索凭证：豆瓣读书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">10069</descrip>
+        <descrip type="firstOccurrence">augustine</descrip>
+        <langSec xml:lang="la"><termSec><term>Soliloquia</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《独语录》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
         <descrip type="source">triangular norm 通行译法；凭证 2026-11-09</descrip>
@@ -118150,6 +118228,19 @@
         <descrip type="firstOccurrence">conway</descrip>
         <langSec xml:lang="en"><termSec><term>third species</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>第三类实体</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-559dd3aa727f5ef7">
+        <descrip type="key">Toward Perpetual Peace</descrip>
+        <descrip type="source">中译本（康德《永久和平论》，何兆武译，收入《历史理性批判文集》，商务印书馆汉译世界学术名著丛书；世纪人文系列《永久和平论》2005；李秋零《康德著作全集》第 8 卷；2026-12-28 检索凭证：商务印书馆书目／爱思想）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">10070</descrip>
+        <descrip type="firstOccurrence">cosmopolitanism</descrip>
+        <langSec xml:lang="de"><termSec><term>Zum ewigen Frieden</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《永久和平论》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-59feaa880a8f8f40">
         <descrip type="key">U.S. Coast Survey</descrip>
