@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 95）
+# 073 任务清单（勾选摘要，rev 96）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -309,6 +309,7 @@
 > 2026-12-28 rev 93（E2 b4）：按 freq 降序第 201–270 条共 70 条：new 3（Aesthetica、Nausea、Dialectics of Nature）、existing 7、deferred 60；TBX 10,058→10,061；概念层 +3 行；`pool-l3.tsv` 计数 895／19,121／124；池 new 56,899→56,829（L3 19,870；queued 3,663）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b4.json`；计数不变（124／78／46）。
 > 2026-12-28 rev 94（E2 b5）：按 freq 降序第 271–340 条共 70 条：new 7（Memorabilia、Concluding Unscientific Postscript、Soliloquia、Toward Perpetual Peace、Antigone、Introduction to Logic、Revival）、existing 6、deferred 57；TBX 10,061→10,068；概念层 +7 行；`pool-l3.tsv` 计数 825／19,178／137；池 new 56,829→56,759（L3 19,800；queued 3,593）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b5.json`；计数不变（124／78／46）。
 > 2026-12-28 rev 95（E2 b6）：按 freq 降序第 341–410 条共 70 条：new 3（De l’Esprit、War and Peace、Muqaddimah）、existing 10、deferred 57；TBX 10,068→10,071；概念层 +3 行；`pool-l3.tsv` 计数 755／19,235／150；池 new 56,759→56,689（L3 19,730；queued 3,523）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b6.json`；计数不变（124／78／46）。
+> 2026-12-28 rev 96（复核补遗）：`results/073-review-2026-12-28.md` 独立复算 K2 与 E2 b1–b6（410 行，new 41／existing 60／deferred 309；TBX 10,071；池 new 56,689，L3 19,730；pool-l3 755／19,235／150），补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口，并补记任务书 rev 41／`spec.md` rev 7／`e2-l3-report.md`／076 执行日志；计数不变（124／78／46）。
 
 > 2026-12-26 归一化核定（rev 83）：计数 **121 单元／77 完成／44 剩余**（上一口径 rev 82 为 119／75／44）。**变更说明**：A 节实有 47 条勾选项，而原 §11 只承认 45 条（A 组 43＋单列 A0.0／A0.0b），差 2 条为 **A2.3c**（HTML 纯度 113 处修复）与 **A2.3e**（英文页源文定界符补遗）；二者均为实际完成的独立单元，故按事实入册：A 组 43→45、A2 12→14、合计 119→121、完成 75→77，**剩余 44 不变**。此项修正使“勾选数 77”与“完成数 77”一致（此前 77 vs 75 的差即源于此）。
 >

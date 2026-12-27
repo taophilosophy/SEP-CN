@@ -26,3 +26,7 @@
 用户逐项裁定：DC-1 A（扩 profile）、DC-2 C（正本＋镜像）、DC-3 12 词、T050 B（记例外）、P11 A（新硬门＋旧影子）、shared A（归属包含包）、bundle C（catalog 正本＋bundles 投影）、任务账 A（兼容＋全量回填＋移除）、TBD-00 销项、EP-05／EP-06 注销。
 
 逐项理由见 `results/rulings-2026-12-04.md`；已同步 073 spec §6、任务书对应任务、tasks.md。
+
+## 2026-12-28 — 复核补遗
+
+用户指令“复核，补遗”。独立复算 073 当前计数（124／78／46；勾选 78／46 与计数表一致）、K2 升门（`--fail-under-lines 80`，CI run `52122954763` 80.48%）与 E2 b1–b6 写库（410 行：new 41／existing 60／deferred 309；TBX 10,071；pool-l3 755／19,235／150；term-pool new 56,689／L3 19,730／queued 3,523）；发现并补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口及任务书／spec／`e2-l3-report.md`／README 进度注记（任务书 rev 41、spec rev 7、tasks rev 96）。复核报告 `specs/073-residual-consolidation/results/073-review-2026-12-28.md`；不改任务定义、验收判据与计数。
