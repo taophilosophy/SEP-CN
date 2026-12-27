@@ -35,6 +35,7 @@
 
 ### Changed
 
+- 目录页分层（2026-12-28，用户裁定 2.8／2.9）：`zh/mu-lu-s.md` 顶部的「前言」「关于」两节移出分类目录（分类目录页只保留 A–Z 哲学分类树，正文与左 TOC 都不再出现这两个版式性标题），改列首页 `README.md` 新起的同名两节（`##` 级）。`baseline/mulu-map.json` 随源重建（`sep catalog build-mulu`，rows 1,887→1,877、fixed_rows 3,393→3,387，`order` 整体前移），`sep check catalog-network --gate` G1–G5 全绿（G3 逐行全等、G4 上游 1,877 条 0 未映射／0 多余）。
 - 073-Z4 D5／D7 现行复算（2026-12-20）：`d5_variants.py` 跳过依据列“删亦作”历史注记（13 个误报形退出），D5 现行 289 形 0 未判；D1 49／D6 334／D3 27 判例（现行 25 组）刷新，`d7_closure` 常数同步 49／289／334。
 - 073-F1 B3 收口（2026-12-20）：24 条 `editorial` 引文逐条核，原待核项清零；`c-grice-001`（Carlyle 1824）与 `c-personalism-001`（Boethius Loeb 1918）改 `published`，另修订 2 条英译；22 条 `editorial` 按 q1-cite C-4 保留 `to_verify` 标记；Q 层 75 分布 41／8／4／22，镜像 `7084a5ce2efa32f5` 与 check 绿。
 - 073 D 组留项复核与 I32 收口（2026-12-20）：`专家知识` 回源判为跨概念同形（D5 R→C，289 形分布处置 106／改定 1）；`stare decisis` 无现行 `subjectField`，`《宗义摩尼鬘》` 书名误置待批；I32 按 profile 例外关闭（4,935 条人名条目实查一致，`check --idempotent` 绿），计数 119／70／49。
