@@ -23,7 +23,7 @@
 
 1. 补测批次已推（`08affbda`）：CI（门 70）全绿，coverage 80.48%——**第 1 次连续绿**（run `52114625350`，coverage job `161145275097`）。
 2. 记录落盘提交（`e0feee24`）：再次触发 CI（门 70）全绿（run `52118648580`，所有 workflow success）——**第 2 次连续绿**。
-3. 升门提交（2026-12-27）：`.github/workflows/rust.yml` 的 `--fail-under-lines` 由 70 改为 **80**，同时更新步骤名与注释（记实测数字 80.48%、日期 2026-12-27、两次绿 run 号）；同批落盘：`tasks.md` rev 89（K2 勾选，计数 **124／78／46**）、任务书 rev 40、`spec.md` rev 6、`specs/080` 状态行、本记录、`execution-log/2026-12-27.md`。该提交 CI 绿即证门限 80 生效（run 见收工核对）。
+3. 升门提交（2026-12-27，`eee82495`）：`.github/workflows/rust.yml` 的 `--fail-under-lines` 由 70 改为 **80**，同时更新步骤名与注释（记实测数字 80.48%、日期 2026-12-27、两次绿 run 号）；同批落盘：`tasks.md` rev 89（K2 勾选，计数 **124／78／46**）、任务书 rev 40、`spec.md` rev 6、`specs/080` 状态行、本记录、`execution-log/2026-12-27.md`。CI 全绿（Rust 内核 run `52122954763`，coverage job success，门 80 下 TOTAL 行覆盖 80.48%；其余 workflow 均 success）——**门限 80 生效并验证通过**。
 
 ## 3 范围与边界
 
