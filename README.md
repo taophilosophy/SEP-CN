@@ -4,6 +4,22 @@
 
 [斯坦福哲学百科全书分类目录](zh/mu-lu-s.md)
 
+## 前言
+
+* [日志与编辑规划](zh/qian-yan/ri-zhi-yu-bian-ji-gui-hua.md)
+* [术语表](zh/shu-yu-biao.md)
+* [人名表](zh/ren-ming-biao.md)
+
+## 关于
+
+* [编辑信息](zh/guan-yu/bian-ji-xin-xi.md)
+* [关于 SEP](zh/guan-yu/guan-yu-sep.md)
+* [编委会](zh/guan-yu/bian-wei-hui.md)
+* [如何引用 SEP](zh/guan-yu/ru-he-yin-yong-sep.md)
+* [特殊字符](zh/guan-yu/te-shu-zi-fu.md)
+* [高级工具](zh/guan-yu/gao-ji-gong-ju.md)
+* [联系信息](zh/guan-yu/lian-xi-xin-xi.md)
+
 ## 词条说明
 
 * 凡是以 `*` 开头的且词条名中 **包含** `— see` 的词条都是指向其他词条的“别名词条”，例如 `*弗朗索瓦-马里‧阿鲁埃——见伏尔泰 Arouet, François-Marie — see Voltaire`，伏尔泰（Voltaire）是其笔名，“弗朗索瓦-马里‧阿鲁埃（François-Marie Arouet）”才是原名，但是实际上两个代表的是一个人。`*弗朗索瓦-马里‧阿鲁埃——见伏尔泰 Arouet, François-Marie — see Voltaire` 实际指向条目——`伏尔泰——Voltaire (J.B. Shank)`

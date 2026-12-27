@@ -1,22 +1,6 @@
 ---
 outline: [1, 6]
 ---
-# 前言
-
-* [日志与编辑规划](qian-yan/ri-zhi-yu-bian-ji-gui-hua.md)
-* [术语表](shu-yu-biao.md)
-* [人名表](ren-ming-biao.md)
-
-# 关于
-
-* [编辑信息](guan-yu/bian-ji-xin-xi.md)
-* [关于 SEP](guan-yu/guan-yu-sep.md)
-* [编委会](guan-yu/bian-wei-hui.md)
-* [如何引用 SEP](guan-yu/ru-he-yin-yong-sep.md)
-* [特殊字符](guan-yu/te-shu-zi-fu.md)
-* [高级工具](guan-yu/gao-ji-gong-ju.md)
-* [联系信息](guan-yu/lian-xi-xin-xi.md)
-
 # 西方哲学史
 
 ## 古代哲学
