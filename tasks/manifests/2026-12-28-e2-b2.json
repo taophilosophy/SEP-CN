@@ -1,0 +1,384 @@
+{
+  "wave": "E2",
+  "batch": "b2",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b2）",
+  "adjudicated": 70,
+  "new_terms": [
+    {
+      "key": "Academica",
+      "source": "Academica",
+      "source_lang": "la",
+      "target": "《论学园派》",
+      "basis": "中译本（西塞罗《论学园派》，崔延强、张鹏举译，中国人民大学出版社，2022，西塞罗哲学文集；2026-12-28 检索凭证：豆瓣读书）",
+      "first": "antiochus-ascalon",
+      "note": "西塞罗著作"
+    },
+    {
+      "key": "Opticks",
+      "source": "Opticks",
+      "source_lang": "en",
+      "target": "《光学》",
+      "basis": "中译本（牛顿《光学》，周岳明等译，北京大学出版社，2007；科学元典丛书；2026-12-28 检索凭证：孔夫子旧书网／读书网）",
+      "first": "analysis",
+      "note": "牛顿著作；注意与 Book of Optics（伊本·海赛姆）区分"
+    },
+    {
+      "key": "Middlemarch",
+      "source": "Middlemarch",
+      "source_lang": "en",
+      "target": "《米德尔马契》",
+      "basis": "中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目）",
+      "first": "aesthetic-concept",
+      "note": "乔治·艾略特小说"
+    },
+    {
+      "key": "De Iside",
+      "source": "De Iside et Osiride",
+      "source_lang": "la",
+      "target": "《论埃及神学与哲学：伊希斯与俄赛里斯》",
+      "basis": "中译本（普鲁塔克《论埃及神学与哲学：伊希斯与俄赛里斯》，段映虹译，华夏出版社，2009；2026-12-28 检索凭证：北京大学医学图书馆馆藏；亦题《论伊西斯与奥西里斯》）",
+      "first": "numenius",
+      "note": "普鲁塔克著作"
+    },
+    {
+      "key": "Xici / 繫辭",
+      "source": "繫辭",
+      "source_lang": "zh-Hant",
+      "target": "《系辞》",
+      "basis": "汉籍通行篇名（《周易·系辞》；ctext.org/book-of-changes/xi-ci-shang 可查，2026-12-28 检索）",
+      "first": "chinese-change",
+      "note": "《周易》十翼之一"
+    },
+    {
+      "key": "Laches",
+      "source": "Λάχης",
+      "source_lang": "el",
+      "target": "《拉凯斯篇》",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书）",
+      "first": "analysis",
+      "note": "柏拉图对话"
+    },
+    {
+      "key": "Charmides",
+      "source": "Χαρμίδης",
+      "source_lang": "el",
+      "target": "《卡尔米德篇》",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书）",
+      "first": "action",
+      "note": "柏拉图对话"
+    },
+    {
+      "key": "Cur Deus Homo",
+      "source": "Cur Deus Homo",
+      "source_lang": "la",
+      "target": "《上帝何以化身为人》",
+      "basis": "中译本（安瑟伦《信仰寻求理解：安瑟伦著作选集》，溥林译，中国人民大学出版社，2005，收录《上帝何以化身为人》；2026-12-28 检索凭证：读书网／豆瓣书评）",
+      "first": "anselm",
+      "note": "安瑟伦著作"
+    },
+    {
+      "key": "Emile",
+      "source": "Émile, ou De l’éducation",
+      "source_lang": "fr",
+      "target": "《爱弥儿，或论教育》",
+      "basis": "中译本（卢梭《爱弥儿，或论教育》，李平沤译，商务印书馆汉译世界学术名著丛书，1978 初版；《卢梭全集》第 6 卷，2012；2026-12-28 检索凭证：孔夫子旧书网／《全球教育展望》引文）",
+      "first": "childhood",
+      "note": "卢梭著作"
+    },
+    {
+      "key": "Clouds",
+      "source": "Νεφέλαι",
+      "source_lang": "el",
+      "target": "《云》",
+      "basis": "中译本（阿里斯托芬《云》，罗念生译，收入《阿里斯托芬喜剧集》，上海人民出版社，2020；2026-12-28 检索凭证）",
+      "first": "diodorus-cronus",
+      "note": "阿里斯托芬喜剧"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Defender",
+      "tbx_keys": [
+        "Defensor Pacis / Defender of Peace"
+      ],
+      "note": "简称 Defender；马西利乌斯著作"
+    },
+    {
+      "pool_key": "Princ",
+      "tbx_keys": [
+        "Principles of Philosophy"
+      ],
+      "note": "缩写 Princ.；笛卡尔《哲学原理》"
+    },
+    {
+      "pool_key": "Sent",
+      "tbx_keys": [
+        "Sentences"
+      ],
+      "note": "缩写 Sent.；彼得·隆巴德《箴言四书》"
+    },
+    {
+      "pool_key": "Analytics",
+      "tbx_keys": [
+        "Prior Analytics",
+        "Posterior Analytics"
+      ],
+      "note": "亚里士多德《前分析篇》《后分析篇》合称；依语境分属两条"
+    },
+    {
+      "pool_key": "Essay Concerning Human Understanding",
+      "tbx_keys": [
+        "An Essay Concerning Human Understanding"
+      ],
+      "note": "洛克著作全名条已存在"
+    },
+    {
+      "pool_key": "Pol",
+      "tbx_keys": [
+        "Politics"
+      ],
+      "note": "缩写 Pol.；亚里士多德《政治学》"
+    },
+    {
+      "pool_key": "APo",
+      "tbx_keys": [
+        "Posterior Analytics"
+      ],
+      "note": "缩写 APo.；亚里士多德《后分析篇》"
+    },
+    {
+      "pool_key": "Optics",
+      "tbx_keys": [
+        "Book of Optics"
+      ],
+      "note": "伊本·海赛姆《光学》"
+    },
+    {
+      "pool_key": "Appearance",
+      "tbx_keys": [
+        "Appearance and Reality"
+      ],
+      "note": "布拉德雷《现象与实在》简称"
+    },
+    {
+      "pool_key": "Confessions",
+      "tbx_keys": [
+        "Confessions (Augustine)"
+      ],
+      "note": "奥古斯丁《忏悔录》"
+    },
+    {
+      "pool_key": "Logical Syntax of Language",
+      "tbx_keys": [
+        "The Logical Syntax of Language"
+      ],
+      "note": "卡尔纳普《语言的逻辑句法》"
+    },
+    {
+      "pool_key": "Grundgesetze der Arithmetik",
+      "tbx_keys": [
+        "Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze"
+      ],
+      "note": "b1 新建条目"
+    },
+    {
+      "pool_key": "Grundlagen",
+      "tbx_keys": [
+        "Foundations of Arithmetic"
+      ],
+      "note": "弗雷格《算术基础》（Grundlagen der Arithmetik）"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Mal",
+      "reason": "缩写（阿奎那《De malo》）；无单行中译，留池"
+    },
+    {
+      "pool_key": "Objection",
+      "reason": "论证结构词 Objection，非书名"
+    },
+    {
+      "pool_key": "Journal",
+      "reason": "泛称（Beckman 等 Journal），非单一书名"
+    },
+    {
+      "pool_key": "Probability",
+      "reason": "普通词／概念，非书名"
+    },
+    {
+      "pool_key": "Lectura",
+      "reason": "邓斯·司各脱 Lectura（牛津讲演），无通行汉译"
+    },
+    {
+      "pool_key": "Fig",
+      "reason": "缩写 Figure／图，非书名"
+    },
+    {
+      "pool_key": "Gen",
+      "reason": "卦名“艮”拼音 Gen，非书名"
+    },
+    {
+      "pool_key": "Causal Markov Condition",
+      "reason": "技术原则名（CMC），非书名"
+    },
+    {
+      "pool_key": "De utilitate",
+      "reason": "卡达诺著作，无通行汉译"
+    },
+    {
+      "pool_key": "Rep",
+      "reason": "缩写（西塞罗 De re publica），待全名条另裁"
+    },
+    {
+      "pool_key": "Autobiography",
+      "reason": "歧义（密尔、柯林伍德等自传）"
+    },
+    {
+      "pool_key": "Nachlass",
+      "reason": "德语“遗稿”，非书名"
+    },
+    {
+      "pool_key": "Drosophila",
+      "reason": "果蝇属名，非书名"
+    },
+    {
+      "pool_key": "Psyche",
+      "reason": "期刊名 Psyche；无通行汉译"
+    },
+    {
+      "pool_key": "Repastinatio",
+      "reason": "瓦拉著作，无通行汉译"
+    },
+    {
+      "pool_key": "Summa II",
+      "reason": "著作卷次缩写，待全名"
+    },
+    {
+      "pool_key": "Qu",
+      "reason": "文献缩写（Qu.），待全名"
+    },
+    {
+      "pool_key": "Total",
+      "reason": "强调词（Total Turing Test 中 Total），非书名"
+    },
+    {
+      "pool_key": "Thinking",
+      "reason": "阿伦特《心智生命》分卷名，待全名／系列裁"
+    },
+    {
+      "pool_key": "Waverley",
+      "reason": "司各特小说，中译待核，留池"
+    },
+    {
+      "pool_key": "Plat",
+      "reason": "缩写（Proclus Theol. Plat.），非独立书名"
+    },
+    {
+      "pool_key": "Reply",
+      "reason": "结构词 Reply，非书名"
+    },
+    {
+      "pool_key": "Class",
+      "reason": "逻辑类目占位符 Class₁，非书名"
+    },
+    {
+      "pool_key": "De an procr",
+      "reason": "缩写（Plutarch De animae procreatione），待全名"
+    },
+    {
+      "pool_key": "Opera philosophica",
+      "reason": "泛称“哲学著作集”，非单一书名"
+    },
+    {
+      "pool_key": "Proofs",
+      "reason": "简称（Juwayni Proofs 等），歧义"
+    },
+    {
+      "pool_key": "Since",
+      "reason": "时态算子 S（Since），非书名"
+    },
+    {
+      "pool_key": "Syntax",
+      "reason": "术语概念（句法学），非书名"
+    },
+    {
+      "pool_key": "Notebooks",
+      "reason": "泛称（加缪 Notebooks 等），非单一书名"
+    },
+    {
+      "pool_key": "Metalogicon",
+      "reason": "索尔兹伯里的约翰著作，中译未核，留池"
+    },
+    {
+      "pool_key": "Feminist Social Thought",
+      "reason": "文集泛称／待核，留池"
+    },
+    {
+      "pool_key": "Insolubilia",
+      "reason": "中世纪论题名（不可解命题），非书名"
+    },
+    {
+      "pool_key": "Phenomenal",
+      "reason": "形容词（与 Projective 对举），非书名"
+    },
+    {
+      "pool_key": "Continuous",
+      "reason": "术语概念（连续），非书名"
+    },
+    {
+      "pool_key": "Reflection",
+      "reason": "洛克术语（反省），非书名"
+    },
+    {
+      "pool_key": "Collection",
+      "reason": "帕普斯《数学汇编》简称，中译待核，留池"
+    },
+    {
+      "pool_key": "De Motu",
+      "reason": "伯克利 De Motu，中译未核，留池"
+    },
+    {
+      "pool_key": "Evidential Decision Theory",
+      "reason": "决策理论名，非书名"
+    },
+    {
+      "pool_key": "Monist Pairwise Permissibility",
+      "reason": "论文短语，非书名"
+    },
+    {
+      "pool_key": "Expressions",
+      "reason": "法拉比著作，中译未核，留池"
+    },
+    {
+      "pool_key": "Nanna",
+      "reason": "费希纳著作，无通行汉译"
+    },
+    {
+      "pool_key": "Theonoston",
+      "reason": "卡达诺著作，无通行汉译"
+    },
+    {
+      "pool_key": "Wars",
+      "reason": "格索尼德斯《主的战争》简称，中译待核"
+    },
+    {
+      "pool_key": "Canons",
+      "reason": "法拉比著作，中译未核"
+    },
+    {
+      "pool_key": "Foundations",
+      "reason": "简称（Du Châtelet Institutions de physique），歧义"
+    },
+    {
+      "pool_key": "Summulae",
+      "reason": "布里丹著作，中译待核"
+    },
+    {
+      "pool_key": "Theory of Knowledge",
+      "reason": "罗素 1913 手稿；与教材同名歧义，留池"
+    }
+  ]
+}

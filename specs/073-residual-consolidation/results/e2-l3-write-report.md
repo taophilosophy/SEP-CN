@@ -10,6 +10,8 @@
 | 批次 | 范围（按 freq 降序） | 裁定数 | new（新写 TBX） | existing（归并既有） | deferred（留池） | 状态 |
 | ---- | ---- | ----: | ----: | ----: | ----: | ---- |
 | b1 | 第 1–60 条 | 60 | 12 | 15 | 33 | 已落盘 |
+| b2 | 第 61–130 条 | 70 | 10 | 13 | 47 | 已落盘 |
+| b3 | 第 131–200 条 | 70 | 6 | 9 | 55 | 已落盘 |
 
 ## b1（第 1–60 条）结果
 
@@ -66,13 +68,28 @@
 - 测试计数同步：`sep-core/tests/e2_l3.rs`（1,105／18,959／76）、`sep-core/tests/e5_pool.rs`（57,039／L3 20,080／queued 3,873）。
 - manifest：`tasks/manifests/2026-12-28-e2-b1.json`。
 
+## b2（第 61–130 条）结果
+
+- **new 10**：`Academica`（《论学园派》）、`Opticks`（《光学》，牛顿）、`Middlemarch`（《米德尔马契》）、`De Iside`（《论埃及神学与哲学：伊希斯与俄赛里斯》）、`Xici / 繫辭`（《系辞》）、`Laches`（《拉凯斯篇》）、`Charmides`（《卡尔米德篇》）、`Cur Deus Homo`（《上帝何以化身为人》）、`Emile`（《爱弥儿，或论教育》）、`Clouds`（《云》）。
+- **existing 13**：`Defender`→Defensor Pacis / Defender of Peace、`Princ`→Principles of Philosophy、`Sent`→Sentences、`Analytics`→Prior + Posterior Analytics、`Essay Concerning Human Understanding`→An Essay Concerning Human Understanding、`Pol`→Politics、`APo`→Posterior Analytics、`Optics`→Book of Optics、`Appearance`→Appearance and Reality、`Confessions`→Confessions (Augustine)、`Logical Syntax of Language`→The Logical Syntax of Language、`Grundgesetze der Arithmetik`→b1 新建条、`Grundlagen`→Foundations of Arithmetic。
+- **deferred 47**：非书名／结构词／变量 20、歧义简称 4、缩写 8、无通行汉译或中译待核 15；逐条理由见 `e2-adjudication.tsv`。
+- **落盘**：TBX 10,042 → **10,052**（+10）；概念层追加 10 行；`pool-l3.tsv` 计数 1,035／19,006／99；`term-pool.json` new 56,969（L3 20,010；queued 3,803）；`e2_l3`／`e5_pool` 测试与 `term_grade` 黄金期望同步；manifest `tasks/manifests/2026-12-28-e2-b2.json`。
+
+## b3（第 131–200 条）结果
+
+- **new 6**：`Dialogues concerning Natural Religion`（《自然宗教对话录》，休谟）、`Jerusalem (Mendelssohn)`（《耶路撒冷：论宗教权利与犹太教》）、`Oration on the Dignity of Man / Oration`（《论人的尊严》，皮科）、`Bergsonism`（《柏格森主义》，德勒兹）、`Letter concerning Toleration`（《论宗教宽容：致友人的一封信》，洛克）、`Anti-Oedipus`（《反俄狄浦斯：资本主义与精神分裂（卷一）》，德勒兹与加塔利）。
+- **existing 9**：`Grundlagen der Geometrie`→Foundations of Geometry、`PrA`→Prior Analytics、`De generatione et corruptione`→On Generation and Corruption、`Politica`→Politics、`Ennead`→Enneads、`Summa theol`→Summa theologiae、`Tim`→Timaeus、`Enn`→Enneads、`Fable`→The Fable of the Bees。
+- **deferred 55**：非书名／术语／结构词 21、歧义简称 4、缩写 6、无通行汉译或中译待核 24；逐条理由见 `e2-adjudication.tsv`。
+- **落盘**：TBX 10,052 → **10,058**（+6）；概念层 +6 行；`pool-l3.tsv` 计数 965／19,061／114；`term-pool.json` new 56,899（L3 19,940；queued 3,733）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；manifest `tasks/manifests/2026-12-28-e2-b3.json`。
+- 注：本批开工时并行会话提交 `bb2698d0`／`f5893f0f` 引入 CHANGELOG 直角引号（quotes 门红）且 `grammar_audit` 黄金与旧二进制不符；已修 CHANGELOG 引号并重建 release 二进制（`cargo build --release --locked` 30m04s）后复验绿。
+
 ### 待续
 
-- 余 1,105 条按同一口径分批裁定；每批落 `e2-adjudication.tsv`＋manifest，更新池与测试计数，并复核门禁。
+- 余 965 条按同一口径分批裁定；每批落 `e2-adjudication.tsv`＋manifest，更新池与测试计数，并复核门禁。
 
 ## b1 门禁与复核
 
-- `cargo test --locked`：全量 1,312 passed／0 failed（含 `e2_l3`、`e4_l5`、`e5_pool`、`d7_closure`）。
+- `cargo test --locked`：全量 1,312 passed／0 failed（含 `e2_l3`、`e4_l5`、`e5_pool`、`d7_closure`）；b2／b3 门禁另见执行日志（b3 后复跑）。
 - `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`：0 告警；`cargo fmt --check`：0；`cargo deny` 未变依赖（未新增 crate）。
 - `sep check --all`：**30／30**（含 `golden` 门 53 例全过；`term_grade` 期望计数与 `check_term_concepts` 概念行已随本次数据同步）；`sep termbase check --kind terms --idempotent` 与 `termbase render --check` 通过。
 - 生成物：`sep check terms` 刷新 `specs/008-terminology-campaign/results/orig-missing.txt` 行号；`baseline/termbase/audit.jsonl` 记 `termbase merge` 审计 1 行。

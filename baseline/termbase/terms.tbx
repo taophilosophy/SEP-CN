@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=10042; keys_unique=10042; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
+    <encodingDesc><p>entries=10058; keys_unique=10058; owner_missing=0; basis_missing=0; und_lang=38</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -9922,6 +9922,32 @@
         <langSec xml:lang="en"><termSec><term>arts faculty</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>艺学院</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-daaa07e67617fcf9">
+        <descrip type="key">Academica</descrip>
+        <descrip type="source">中译本（西塞罗《论学园派》，崔延强、张鹏举译，中国人民大学出版社，2022，西塞罗哲学文集；2026-12-28 检索凭证：豆瓣读书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">10048</descrip>
+        <descrip type="firstOccurrence">antiochus-ascalon</descrip>
+        <langSec xml:lang="la"><termSec><term>Academica</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论学园派》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-910c7e4b76881d64">
+        <descrip type="key">Anti-Oedipus</descrip>
+        <descrip type="source">中译本（德勒兹、加塔利《反俄狄浦斯：资本主义与精神分裂（卷一）》，夏莹译，南京大学出版社；2026-12-28 检索凭证：中文维基百科／LexLib）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">10063</descrip>
+        <descrip type="firstOccurrence">deleuze</descrip>
+        <langSec xml:lang="fr"><termSec><term>L’Anti-Œdipe : Capitalisme et schizophrénie 1</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《反俄狄浦斯：资本主义与精神分裂（卷一）》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
         <descrip type="source">学界惯例；犹太教经典通行（与既有 Talmud 塔木德行相承）；凭证 2026-11-09</descrip>
@@ -13349,6 +13375,19 @@
         <descrip type="firstOccurrence">causation-backwards</descrip>
         <langSec xml:lang="en"><termSec><term>bilking argument</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>挫败论证</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-1e3f895aa17c72ca">
+        <descrip type="key">Bergsonism</descrip>
+        <descrip type="source">中译本（吉尔·德勒兹《柏格森主义》，张宇凌、关群德译，社会科学文献出版社，2002，收入《康德与柏格森解读》下编；2026-12-28 检索凭证：读书网）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">10061</descrip>
+        <descrip type="firstOccurrence">bergson</descrip>
+        <langSec xml:lang="fr"><termSec><term>Le Bergsonisme</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《柏格森主义》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-320857f02ab5fdb0">
         <descrip type="key">cake cutting</descrip>
@@ -26109,6 +26148,45 @@
         <langSec xml:lang="el"><termSec><term>Κρίτων</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《克里托篇》（亦作“克里同”）</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-dc5c90c3efec059a">
+        <descrip type="key">Charmides</descrip>
+        <descrip type="source">学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10054</descrip>
+        <descrip type="firstOccurrence">action</descrip>
+        <langSec xml:lang="el"><termSec><term>Χαρμίδης</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《卡尔米德篇》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-18dc1da1079dcb2e">
+        <descrip type="key">Cur Deus Homo</descrip>
+        <descrip type="source">中译本（安瑟伦《信仰寻求理解：安瑟伦著作选集》，溥林译，中国人民大学出版社，2005，收录《上帝何以化身为人》；2026-12-28 检索凭证：读书网／豆瓣书评）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10055</descrip>
+        <descrip type="firstOccurrence">anselm</descrip>
+        <langSec xml:lang="la"><termSec><term>Cur Deus Homo</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《上帝何以化身为人》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e45347b019f0ac8f">
+        <descrip type="key">Clouds</descrip>
+        <descrip type="source">中译本（阿里斯托芬《云》，罗念生译，收入《阿里斯托芬喜剧集》，上海人民出版社，2020；2026-12-28 检索凭证）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">10057</descrip>
+        <descrip type="firstOccurrence">diodorus-cronus</descrip>
+        <langSec xml:lang="el"><termSec><term>Νεφέλαι</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《云》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -32767,6 +32845,32 @@
         <descrip type="firstOccurrence">augustine</descrip>
         <langSec xml:lang="la"><termSec><term>De trinitate</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《论三位一体》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-164ac42d923a9313">
+        <descrip type="key">De Iside</descrip>
+        <descrip type="source">中译本（普鲁塔克《论埃及神学与哲学：伊希斯与俄赛里斯》，段映虹译，华夏出版社，2009；2026-12-28 检索凭证：北京大学医学图书馆馆藏；亦题《论伊西斯与奥西里斯》）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">10051</descrip>
+        <descrip type="firstOccurrence">numenius</descrip>
+        <langSec xml:lang="la"><termSec><term>De Iside et Osiride</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论埃及神学与哲学：伊希斯与俄赛里斯》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-d061bb87601ffd92">
+        <descrip type="key">Dialogues concerning Natural Religion</descrip>
+        <descrip type="source">中译本（大卫·休谟《自然宗教对话录》，陈修斋、曹棉之译，郑之骧校，商务印书馆汉译世界学术名著丛书，1962 初版；2026-12-28 检索凭证：cp.com.cn／对外经贸大学馆藏）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">10058</descrip>
+        <descrip type="firstOccurrence">bayle</descrip>
+        <langSec xml:lang="en"><termSec><term>Dialogues concerning Natural Religion</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《自然宗教对话录》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e6670a7a41e60d76">
         <descrip type="key">E-language</descrip>
@@ -39986,6 +40090,19 @@
         <descrip type="firstOccurrence">analysis</descrip>
         <langSec xml:lang="el"><termSec><term>Εὐθύφρων</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>《欧绪弗洛篇》（亦作“欧悌弗戎”）</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-26a2e1bb1343e0b1">
+        <descrip type="key">Emile</descrip>
+        <descrip type="source">中译本（卢梭《爱弥儿，或论教育》，李平沤译，商务印书馆汉译世界学术名著丛书，1978 初版；《卢梭全集》第 6 卷，2012；2026-12-28 检索凭证：孔夫子旧书网／《全球教育展望》引文）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">10056</descrip>
+        <descrip type="firstOccurrence">childhood</descrip>
+        <langSec xml:lang="fr"><termSec><term>Émile, ou De l’éducation</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《爱弥儿，或论教育》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
@@ -57896,6 +58013,19 @@
         <langSec xml:lang="en"><termSec><term>jixia academy</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>稷下学宫</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-f64c4b30ab02c9bc">
+        <descrip type="key">Jerusalem (Mendelssohn)</descrip>
+        <descrip type="source">中译本（摩西·门德尔松《耶路撒冷：论宗教权利与犹太教》，刘新利译，山东大学出版社，2007，汉译犹太文化名著丛书；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">J</descrip>
+        <descrip type="order">10059</descrip>
+        <descrip type="firstOccurrence">aesthetics-18th-german</descrip>
+        <langSec xml:lang="de"><termSec><term>Jerusalem, oder über religiöse Macht und Judentum</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《耶路撒冷：论宗教权利与犹太教》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-a1d20eb3cc44c290">
         <descrip type="key">Kabbalah</descrip>
         <descrip type="source">学界通行（犹太神秘主义传统定译）；旧键“Kabbala”并入（2026-11-21 撞形处置；旧键首现：george-eliot 首译）；FLAG 裁定 2026-11-21：首轮撞形已并 Kabbala 行，本行为主行（维持现译）</descrip>
@@ -63811,6 +63941,32 @@
         <descrip type="firstOccurrence">civil-disobedience</descrip>
         <langSec xml:lang="en"><termSec><term>last resort</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>最后手段</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-dd0c23649580d4e0">
+        <descrip type="key">Laches</descrip>
+        <descrip type="source">学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">10053</descrip>
+        <descrip type="firstOccurrence">analysis</descrip>
+        <langSec xml:lang="el"><termSec><term>Λάχης</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《拉凯斯篇》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-dd0f1a7142a22304">
+        <descrip type="key">Letter concerning Toleration</descrip>
+        <descrip type="source">中译本（约翰·洛克《论宗教宽容：致友人的一封信》，吴云贵译，商务印书馆汉译世界学术名著丛书，1982 初版；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">10062</descrip>
+        <descrip type="firstOccurrence">burke</descrip>
+        <langSec xml:lang="en"><termSec><term>A Letter Concerning Toleration</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论宗教宽容：致友人的一封信》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
@@ -72502,6 +72658,19 @@
         <langSec xml:lang="en"><termSec><term>middle nature</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>中间本性</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-48020a629ef74272">
+        <descrip type="key">Middlemarch</descrip>
+        <descrip type="source">中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">10050</descrip>
+        <descrip type="firstOccurrence">aesthetic-concept</descrip>
+        <langSec xml:lang="en"><termSec><term>Middlemarch</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《米德尔马契》</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
         <descrip type="source">学界惯例（教法案例术语）</descrip>
@@ -79410,6 +79579,32 @@
         <descrip type="firstOccurrence">constitutionalism</descrip>
         <langSec xml:lang="en"><termSec><term>originalism</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>原旨主义</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-f94aa5b12ad61834">
+        <descrip type="key">Opticks</descrip>
+        <descrip type="source">中译本（牛顿《光学》，周岳明等译，北京大学出版社，2007；科学元典丛书；2026-12-28 检索凭证：孔夫子旧书网／读书网）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">O</descrip>
+        <descrip type="order">10049</descrip>
+        <descrip type="firstOccurrence">analysis</descrip>
+        <langSec xml:lang="en"><termSec><term>Opticks</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《光学》</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-505b41b10488e269">
+        <descrip type="key">Oration on the Dignity of Man / Oration</descrip>
+        <descrip type="source">中译本（皮科·米兰多拉《论人的尊严》，顾超逸等译，北京大学出版社，2010；2026-12-28 检索凭证：复旦大学通识课程书目）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">O</descrip>
+        <descrip type="order">10060</descrip>
+        <descrip type="firstOccurrence">agrippa-nettesheim</descrip>
+        <langSec xml:lang="la"><termSec><term>Oratio de hominis dignitate</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《论人的尊严》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-72505d7a0bdb381c">
         <descrip type="key">p-hacking</descrip>
@@ -123960,6 +124155,19 @@
         <descrip type="firstOccurrence">chinese-mind</descrip>
         <langSec xml:lang="en"><termSec><term>xin</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>心（heart-mind）</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e477c42c09aa9b51">
+        <descrip type="key">Xici / 繫辭</descrip>
+        <descrip type="source">汉籍通行篇名（《周易·系辞》；ctext.org/book-of-changes/xi-ci-shang 可查，2026-12-28 检索）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-28</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">X</descrip>
+        <descrip type="order">10052</descrip>
+        <descrip type="firstOccurrence">chinese-change</descrip>
+        <langSec xml:lang="zh-Hant"><termSec><term>繫辭</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>《系辞》</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-1997de6c3f0fa722">
         <descrip type="key">Yablo's paradox</descrip>

@@ -816,6 +816,8 @@
 | anchored instruction | anchored instruction | 抛锚式教学 | critical-thinking | 学界通译“抛锚式教学”（亦作“锚定教学”）；WebSearch 核证 2026-12-10（百度百科／科普中国审核条目“锚定教学”、中国侨网《多媒体网络技术与情境教学》）；CTGV 与布朗斯福特所倡，原文见 critical-thinking 主文第 206 行 | 2026-12-10 |
 | advanced waves | advanced waves | 超前波 | causation-backwards | 篇中“advanced waves”；物理学通行 | 2026-12-10 |
 | arts faculty | arts faculty | 艺学院 | condemnation | 篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名 | 2026-12-10 |
+| Academica | Academica | 《论学园派》 | antiochus-ascalon | 中译本（西塞罗《论学园派》，崔延强、张鹏举译，中国人民大学出版社，2022，西塞罗哲学文集；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
+| Anti-Oedipus | L’Anti-Œdipe : Capitalisme et schizophrénie 1 | 《反俄狄浦斯：资本主义与精神分裂（卷一）》 | deleuze | 中译本（德勒兹、加塔利《反俄狄浦斯：资本主义与精神分裂（卷一）》，夏莹译，南京大学出版社；2026-12-28 检索凭证：中文维基百科／LexLib） | 2026-12-28 |
 ## B
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -1095,6 +1097,7 @@
 | bian | bian | 辩 | chinese-logic-language | 本篇术语 *bian*，释为 disputation、论辩；原文用字即“辩”，直取汉语原字 | 2026-12-10 |
 | backward causation | backward causation | 逆向因果 | causation-backwards | 篇中“The notion of backward causation”；WebSearch 核证 2026-12-10（中国人民大学佛教与宗教学理论研究所刊文《一种古典的逆向因果关系理论》作“逆向因果关系”） | 2026-12-10 |
 | bilking argument | bilking argument | 挫败论证 | causation-backwards | 布莱克 1956 提出；WebSearch 核证 2026-12-10（同上刊文作“挫败论据”，腾讯新闻科普译文作“欺骗论证”），取“挫败论证” | 2026-12-10 |
+| Bergsonism | Le Bergsonisme | 《柏格森主义》 | bergson | 中译本（吉尔·德勒兹《柏格森主义》，张宇凌、关群德译，社会科学文献出版社，2002，收入《康德与柏格森解读》下编；2026-12-28 检索凭证：读书网） | 2026-12-28 |
 ## C
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2105,6 +2108,9 @@
 | Convention | Convention | 《约定论：一份哲学上的考量》 | animal-communication | 中译本（大卫·刘易斯《约定论：一份哲学上的考量》，吕捷译，生活·读书·新知三联书店，2009；另有方钦译《惯例：一项哲学层面的研究》，上海财经大学出版社，2021；2026-12-28 检索凭证：豆瓣读书／CiNii） | 2026-12-28 |
 | Convivio | Convivio | 《飨宴》 | boethius | 通行汉译（但丁著作；吕同六译，1996；《中华读书报》文铮《但丁在中国》与中文维基百科“但丁”条作《飨宴》；2026-12-28 检索凭证） | 2026-12-28 |
 | Crito | Κρίτων | 《克里托篇》（亦作“克里同”） | ancient-political | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《克里托篇》，溥林希汉对照本作《克里同》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
+| Charmides | Χαρμίδης | 《卡尔米德篇》 | action | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
+| Cur Deus Homo | Cur Deus Homo | 《上帝何以化身为人》 | anselm | 中译本（安瑟伦《信仰寻求理解：安瑟伦著作选集》，溥林译，中国人民大学出版社，2005，收录《上帝何以化身为人》；2026-12-28 检索凭证：读书网／豆瓣书评） | 2026-12-28 |
+| Clouds | Νεφέλαι | 《云》 | diodorus-cronus | 中译本（阿里斯托芬《云》，罗念生译，收入《阿里斯托芬喜剧集》，上海人民出版社，2020；2026-12-28 检索凭证） | 2026-12-28 |
 ## D
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2649,6 +2655,8 @@
 | dialogue form | dialogue form | 对话体 | cicero | 篇中“written in dialogue form”；直译 | 2026-12-10 |
 | De Motu Animalium | De motu animalium | 《论动物的运动》 | aristotle-de-motu | 中译本（亚里士多德《论动物的运动》，刘玮编译，北京大学出版社，2021；希腊文—中文对照，西方古典学研究第二辑；2026-12-28 检索凭证：北京大学图书馆馆藏） | 2026-12-28 |
 | De trinitate (Augustine) | De trinitate | 《论三位一体》 | augustine | 通行汉译（奥古斯丁著作；周伟驰译《论三位一体》，商务印书馆汉译世界学术名著丛书，2018；2026-12-28 检索凭证：cp.com.cn） | 2026-12-28 |
+| De Iside | De Iside et Osiride | 《论埃及神学与哲学：伊希斯与俄赛里斯》 | numenius | 中译本（普鲁塔克《论埃及神学与哲学：伊希斯与俄赛里斯》，段映虹译，华夏出版社，2009；2026-12-28 检索凭证：北京大学医学图书馆馆藏；亦题《论伊西斯与奥西里斯》） | 2026-12-28 |
+| Dialogues concerning Natural Religion | Dialogues concerning Natural Religion | 《自然宗教对话录》 | bayle | 中译本（大卫·休谟《自然宗教对话录》，陈修斋、曹棉之译，郑之骧校，商务印书馆汉译世界学术名著丛书，1962 初版；2026-12-28 检索凭证：cp.com.cn／对外经贸大学馆藏） | 2026-12-28 |
 ## E
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -3236,6 +3244,7 @@
 | evil personhood | evil personhood | 恶人格 | concept-evil | 本篇以之为恶的根源概念的诸说之一；直译，与库内 moral personhood 同族 | 2026-12-10 |
 | endoplasmic reticulum | endoplasmic reticulum | 内质网 | cell-biology | 篇中“the *endoplasmic reticulum*”；生物学通行 | 2026-12-10 |
 | Euthyphro | Εὐθύφρων | 《欧绪弗洛篇》（亦作“欧悌弗戎”） | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《欧绪弗洛篇》，溥林希汉对照本作《欧悌弗戎》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
+| Emile | Émile, ou De l’éducation | 《爱弥儿，或论教育》 | childhood | 中译本（卢梭《爱弥儿，或论教育》，李平沤译，商务印书馆汉译世界学术名著丛书，1978 初版；《卢梭全集》第 6 卷，2012；2026-12-28 检索凭证：孔夫子旧书网／《全球教育展望》引文） | 2026-12-28 |
 ## F
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4707,6 +4716,7 @@
 | justificatory problem | justificatory problem | 证成问题 | contractarianism-contemporary | 学界通行（政治哲学；justificatory problem 与 political problem 对举）；首见 contractarianism-contemporary | 2026-12-10 |
 | joint commitment | joint commitment | 共同承诺 | collective-intentionality | 吉尔伯特用语；WebSearch 核证 2026-12-10（《哲学分析》2024(2) 罗志达文作“共同承诺”；中国人民大学哲学院田洁文作“联合承诺”），多译择一取“共同承诺” | 2026-12-10 |
 | jixia academy | jixia academy | 稷下学宫 | chinese-phil-science | 原文“Jixia Academy”，汉语专名回译 | 2026-12-10 |
+| Jerusalem (Mendelssohn) | Jerusalem, oder über religiöse Macht und Judentum | 《耶路撒冷：论宗教权利与犹太教》 | aesthetics-18th-german | 中译本（摩西·门德尔松《耶路撒冷：论宗教权利与犹太教》，刘新利译，山东大学出版社，2007，汉译犹太文化名著丛书；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网） | 2026-12-28 |
 ## K
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5190,6 +5200,8 @@
 | logical semantics | logical semantics | 逻辑语义学 | computational-linguistics | 语言哲学与计算语言学通行直译；首见 computational-linguistics | 2026-12-10 |
 | labor power | labor power | 劳动力 | capitalism | 马克思用语，篇中“their ‘labor power’”；学界通行 | 2026-12-10 |
 | last resort | last resort | 最后手段 | civil-disobedience | 篇中作为公民不服从的限定条件；直译；候选池误标 person | 2026-12-10 |
+| Laches | Λάχης | 《拉凯斯篇》 | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
+| Letter concerning Toleration | A Letter Concerning Toleration | 《论宗教宽容：致友人的一封信》 | burke | 中译本（约翰·洛克《论宗教宽容：致友人的一封信》，吴云贵译，商务印书馆汉译世界学术名著丛书，1982 初版；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
 ## M
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -5895,6 +5907,7 @@
 | multiply realizable | multiply realizable | 多重可实现 | computational-mind | 心灵哲学通行（普特南、福多）；本篇指同一心理状态可由不同物理状态实现；候选池标 italic，按术语登记 | 2026-12-10 |
 | mental paint | mental paint | 心灵颜料 | consciousness-representational | 布洛克用语；WebSearch 核证 2026-12-10（《自然辩证法通讯》2020 年第 42 卷第 7 期专文译 mental paint 为“心灵颜料”） | 2026-12-10 |
 | middle nature | middle nature | 中间本性 | conway | 篇中“Christ, or ‘Middle Nature’”；候选池误标 person | 2026-12-10 |
+| Middlemarch | Middlemarch | 《米德尔马契》 | aesthetic-concept | 中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目） | 2026-12-28 |
 ## N
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -6463,6 +6476,8 @@
 | observable phenomena | observable phenomena | 可观察现象 | constructive-empiricism | 同上，与理论实体相对；首见 constructive-empiricism | 2026-12-10 |
 | oriental despotism | oriental despotism | 东方专制主义 | colonialism | 魏特夫《东方专制主义》通行译名；首见 colonialism | 2026-12-10 |
 | originalism | originalism | 原旨主义 | constitutionalism | 多译择一（原旨主义／原意主义），WebSearch 核证 2026-12-10（恩施州中院《美国宪法解释机制的运行模式》、成都法院网均作“原旨主义”）；首见 constitutionalism | 2026-12-10 |
+| Opticks | Opticks | 《光学》 | analysis | 中译本（牛顿《光学》，周岳明等译，北京大学出版社，2007；科学元典丛书；2026-12-28 检索凭证：孔夫子旧书网／读书网） | 2026-12-28 |
+| Oration on the Dignity of Man / Oration | Oratio de hominis dignitate | 《论人的尊严》 | agrippa-nettesheim | 中译本（皮科·米兰多拉《论人的尊严》，顾超逸等译，北京大学出版社，2010；2026-12-28 检索凭证：复旦大学通识课程书目） | 2026-12-28 |
 ## P
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -10097,6 +10112,7 @@
 | Xunzi | 荀子 | 《荀子》 | 术语会话种子（ADR-0011） | 学界通行学名 | 2026-10-28 |
 
 | xin | xin | 心（heart-mind） | chinese-mind | 原文以 *xin* 与 heart-mind 对举（chinese-mind:7、386）；库内 benxin＝本心、xinxue＝心学 同族，单字键未登记；首见 chinese-mind | 2026-12-10 |
+| Xici / 繫辭 | 繫辭 | 《系辞》 | chinese-change | 汉籍通行篇名（《周易·系辞》；ctext.org/book-of-changes/xi-ci-shang 可查，2026-12-28 检索） | 2026-12-28 |
 ## Y
 
 | 键 | 原文 | 译法 | 首现（slug 或书目） | 依据 | 裁定日期 |

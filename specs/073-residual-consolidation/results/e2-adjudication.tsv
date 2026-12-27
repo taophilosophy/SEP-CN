@@ -59,3 +59,143 @@ b1	Acad	48	single_cap	deferred							缩写（西塞罗 Academica）；暂留池
 b1	Instauratio magna	48	latin_work	new	Instauratio magna	Instauratio magna	la	《伟大的复兴》	学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证）	francis-bacon	培根著作；亦译“学术的伟大复兴”
 b1	Crito	47	single_cap	new	Crito	Κρίτων	el	《克里托篇》（亦作“克里同”）	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《克里托篇》，溥林希汉对照本作《克里同》；2026-12-28 检索凭证：商务印书馆 cp.com.cn）	ancient-political	柏拉图对话
 b1	Logica	47	single_cap	deferred							阿伯拉尔多部 Logica 统称，非单部书名
+b2	Mal	47	single_cap	deferred							缩写（阿奎那《De malo》）；无单行中译，留池
+b2	Objection	47	single_cap	deferred							论证结构词 Objection，非书名
+b2	Academica	46	single_cap	new	Academica	Academica	la	《论学园派》	中译本（西塞罗《论学园派》，崔延强、张鹏举译，中国人民大学出版社，2022，西塞罗哲学文集；2026-12-28 检索凭证：豆瓣读书）	antiochus-ascalon	西塞罗著作
+b2	Journal	46	journal	deferred							泛称（Beckman 等 Journal），非单一书名
+b2	Opticks	46	single_cap	new	Opticks	Opticks	en	《光学》	中译本（牛顿《光学》，周岳明等译，北京大学出版社，2007；科学元典丛书；2026-12-28 检索凭证：孔夫子旧书网／读书网）	analysis	牛顿著作；注意与 Book of Optics（伊本·海赛姆）区分
+b2	Probability	46	single_cap	deferred							普通词／概念，非书名
+b2	Lectura	45	single_cap	deferred							邓斯·司各脱 Lectura（牛津讲演），无通行汉译
+b2	Defender	44	single_cap	existing	Defensor Pacis / Defender of Peace						简称 Defender；马西利乌斯著作
+b2	Fig	44	single_cap	deferred							缩写 Figure／图，非书名
+b2	Gen	44	single_cap	deferred							卦名“艮”拼音 Gen，非书名
+b2	Middlemarch	44	single_cap	new	Middlemarch	Middlemarch	en	《米德尔马契》	中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目）	aesthetic-concept	乔治·艾略特小说
+b2	Causal Markov Condition	43	title_case	deferred							技术原则名（CMC），非书名
+b2	De utilitate	43	latin_work	deferred							卡达诺著作，无通行汉译
+b2	Princ	43	single_cap	existing	Principles of Philosophy						缩写 Princ.；笛卡尔《哲学原理》
+b2	Rep	43	single_cap	deferred							缩写（西塞罗 De re publica），待全名条另裁
+b2	Autobiography	42	single_cap	deferred							歧义（密尔、柯林伍德等自传）
+b2	De Iside	42	latin_work	new	De Iside	De Iside et Osiride	la	《论埃及神学与哲学：伊希斯与俄赛里斯》	中译本（普鲁塔克《论埃及神学与哲学：伊希斯与俄赛里斯》，段映虹译，华夏出版社，2009；2026-12-28 检索凭证：北京大学医学图书馆馆藏；亦题《论伊西斯与奥西里斯》）	numenius	普鲁塔克著作
+b2	Sent	42	single_cap	existing	Sentences						缩写 Sent.；彼得·隆巴德《箴言四书》
+b2	Analytics	41	single_cap	existing	Prior Analytics ; Posterior Analytics						亚里士多德《前分析篇》《后分析篇》合称；依语境分属两条
+b2	Essay Concerning Human Understanding	40	latin_work	existing	An Essay Concerning Human Understanding						洛克著作全名条已存在
+b2	Nachlass	40	single_cap	deferred							德语“遗稿”，非书名
+b2	Drosophila	39	single_cap	deferred							果蝇属名，非书名
+b2	Pol	39	single_cap	existing	Politics						缩写 Pol.；亚里士多德《政治学》
+b2	Psyche	39	single_cap	deferred							期刊名 Psyche；无通行汉译
+b2	Repastinatio	39	single_cap	deferred							瓦拉著作，无通行汉译
+b2	Summa II	39	latin_work	deferred							著作卷次缩写，待全名
+b2	Qu	38	single_cap	deferred							文献缩写（Qu.），待全名
+b2	Total	38	single_cap	deferred							强调词（Total Turing Test 中 Total），非书名
+b2	APo	37	single_cap	existing	Posterior Analytics						缩写 APo.；亚里士多德《后分析篇》
+b2	Optics	37	single_cap	existing	Book of Optics						伊本·海赛姆《光学》
+b2	Xici	37	single_cap	new	Xici / 繫辭	繫辭	zh-Hant	《系辞》	汉籍通行篇名（《周易·系辞》；ctext.org/book-of-changes/xi-ci-shang 可查，2026-12-28 检索）	chinese-change	《周易》十翼之一
+b2	Appearance	36	single_cap	existing	Appearance and Reality						布拉德雷《现象与实在》简称
+b2	Confessions	36	single_cap	existing	Confessions (Augustine)						奥古斯丁《忏悔录》
+b2	Thinking	36	single_cap	deferred							阿伦特《心智生命》分卷名，待全名／系列裁
+b2	Waverley	36	single_cap	deferred							司各特小说，中译待核，留池
+b2	Laches	35	single_cap	new	Laches	Λάχης	el	《拉凯斯篇》	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书）	analysis	柏拉图对话
+b2	Plat	35	single_cap	deferred							缩写（Proclus Theol. Plat.），非独立书名
+b2	Reply	35	single_cap	deferred							结构词 Reply，非书名
+b2	Charmides	34	single_cap	new	Charmides	Χαρμίδης	el	《卡尔米德篇》	学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书）	action	柏拉图对话
+b2	Class	34	single_cap	deferred							逻辑类目占位符 Class₁，非书名
+b2	Cur Deus Homo	34	title_case	new	Cur Deus Homo	Cur Deus Homo	la	《上帝何以化身为人》	中译本（安瑟伦《信仰寻求理解：安瑟伦著作选集》，溥林译，中国人民大学出版社，2005，收录《上帝何以化身为人》；2026-12-28 检索凭证：读书网／豆瓣书评）	anselm	安瑟伦著作
+b2	De an procr	34	latin_work	deferred							缩写（Plutarch De animae procreatione），待全名
+b2	Logical Syntax of Language	34	title_case	existing	The Logical Syntax of Language						卡尔纳普《语言的逻辑句法》
+b2	Opera philosophica	34	latin_work	deferred							泛称“哲学著作集”，非单一书名
+b2	Proofs	34	single_cap	deferred							简称（Juwayni Proofs 等），歧义
+b2	Since	34	single_cap	deferred							时态算子 S（Since），非书名
+b2	Syntax	34	single_cap	deferred							术语概念（句法学），非书名
+b2	Notebooks	33	single_cap	deferred							泛称（加缪 Notebooks 等），非单一书名
+b2	Emile	32	single_cap	new	Emile	Émile, ou De l’éducation	fr	《爱弥儿，或论教育》	中译本（卢梭《爱弥儿，或论教育》，李平沤译，商务印书馆汉译世界学术名著丛书，1978 初版；《卢梭全集》第 6 卷，2012；2026-12-28 检索凭证：孔夫子旧书网／《全球教育展望》引文）	childhood	卢梭著作
+b2	Metalogicon	32	single_cap	deferred							索尔兹伯里的约翰著作，中译未核，留池
+b2	Feminist Social Thought	31	title_case	deferred							文集泛称／待核，留池
+b2	Grundgesetze der Arithmetik	31	mixed_title	existing	Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze						b1 新建条目
+b2	Grundlagen	31	single_cap	existing	Foundations of Arithmetic						弗雷格《算术基础》（Grundlagen der Arithmetik）
+b2	Insolubilia	31	single_cap	deferred							中世纪论题名（不可解命题），非书名
+b2	Phenomenal	31	single_cap	deferred							形容词（与 Projective 对举），非书名
+b2	Continuous	30	single_cap	deferred							术语概念（连续），非书名
+b2	Reflection	30	single_cap	deferred							洛克术语（反省），非书名
+b2	Collection	29	single_cap	deferred							帕普斯《数学汇编》简称，中译待核，留池
+b2	De Motu	29	latin_work	deferred							伯克利 De Motu，中译未核，留池
+b2	Evidential Decision Theory	29	title_case	deferred							决策理论名，非书名
+b2	Monist Pairwise Permissibility	29	title_case	deferred							论文短语，非书名
+b2	Expressions	28	single_cap	deferred							法拉比著作，中译未核，留池
+b2	Nanna	28	single_cap	deferred							费希纳著作，无通行汉译
+b2	Theonoston	28	single_cap	deferred							卡达诺著作，无通行汉译
+b2	Wars	28	single_cap	deferred							格索尼德斯《主的战争》简称，中译待核
+b2	Canons	27	single_cap	deferred							法拉比著作，中译未核
+b2	Foundations	27	single_cap	deferred							简称（Du Châtelet Institutions de physique），歧义
+b2	Summulae	27	single_cap	deferred							布里丹著作，中译待核
+b2	Theory of Knowledge	27	title_case	deferred							罗素 1913 手稿；与教材同名歧义，留池
+b2	Clouds	26	single_cap	new	Clouds	Νεφέλαι	el	《云》	中译本（阿里斯托芬《云》，罗念生译，收入《阿里斯托芬喜剧集》，上海人民出版社，2020；2026-12-28 检索凭证）	diodorus-cronus	阿里斯托芬喜剧
+b3	Dusk of Dawn	26	title_case	deferred							杜波依斯著作；中译未核，留池
+b3	Grundlagen der Geometrie	26	mixed_title	existing	Foundations of Geometry						希尔伯特《几何基础》
+b3	Metaphysica	26	single_cap	deferred							鲍姆加登著作；与概念条 Metaphysics 异，中译未核
+b3	PrA	26	single_cap	existing	Prior Analytics						缩写 PrA；亚里士多德《前分析篇》
+b3	Specificity	26	single_cap	deferred							论证准则名（A1），非书名
+b3	Aes	25	single_cap	deferred							缩写（Aesthetica 等），待全名
+b3	Alciphron	25	single_cap	deferred							贝克莱著作；中译未核，留池
+b3	Dialogues concerning Natural Religion	25	title_case	new	Dialogues concerning Natural Religion	Dialogues concerning Natural Religion	en	《自然宗教对话录》	中译本（大卫·休谟《自然宗教对话录》，陈修斋、曹棉之译，郑之骧校，商务印书馆汉译世界学术名著丛书，1962 初版；2026-12-28 检索凭证：cp.com.cn／对外经贸大学馆藏）	bayle	休谟著作
+b3	Direct Realist Presentation	25	title_case	deferred							哲学论题短语，非书名
+b3	Jerusalem	25	single_cap	new	Jerusalem (Mendelssohn)	Jerusalem, oder über religiöse Macht und Judentum	de	《耶路撒冷：论宗教权利与犹太教》	中译本（摩西·门德尔松《耶路撒冷：论宗教权利与犹太教》，刘新利译，山东大学出版社，2007，汉译犹太文化名著丛书；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网）	aesthetics-18th-german	门德尔松著作；以作者括注与他义 Jerusalem 区分
+b3	Let	25	single_cap	deferred							数学论证用语 Let，非书名
+b3	Life of Pythagoras	25	title_case	deferred							波菲利著作；中译未核，留池
+b3	Ord	25	single_cap	deferred							操作名 Ord（去序），非书名
+b3	Pointers and Reminders	25	title_case	deferred							伊本·西那 al-Ishārāt wa-l-tanbīhāt；中译待核
+b3	Qian	25	single_cap	deferred							卦名“乾”拼音，非书名
+b3	Reflections	25	single_cap	deferred							歧义（柏克等 Reflections）
+b3	Sinn	25	single_cap	deferred							德语术语（意义），非书名
+b3	Vindication	25	single_cap	deferred							伯克《为自然社会辩护》等简称；中译待核
+b3	Ansichten der Natur	24	mixed_title	deferred							洪堡著作；中译未核，留池
+b3	Characteristicks	24	single_cap	deferred							沙夫茨伯里著作；中译未核，留池
+b3	Collective	24	single_cap	deferred							形容词（Collective agency），非书名
+b3	De generatione et corruptione	24	latin_work	existing	On Generation and Corruption						亚里士多德《论生成与毁灭》拉丁书名
+b3	Gestalten	24	single_cap	deferred							德语术语（形态），非书名
+b3	LongMeta	24	single_cap	deferred							伊本·鲁世德《形而上学长注》缩写，中译未核
+b3	Non-objectivism	24	single_cap	deferred							元伦理立场名，非书名
+b3	Politica	24	single_cap	existing	Politics						亚里士多德《政治学》拉丁书名
+b3	Remark	24	single_cap	deferred							结构词 Remark，非书名
+b3	Shared	24	single_cap	deferred							形容词（Shared agency），非书名
+b3	Black Feminist Thought	23	title_case	deferred							柯林斯著作；中译未核，留池
+b3	Ennead	23	single_cap	existing	Enneads						普罗提诺《九章集》单卷称法
+b3	Habilitationsschrift	23	single_cap	deferred							德语“教授资格论文”通称，非书名
+b3	Heptaplus	23	single_cap	deferred							皮科著作；中译未核，留池
+b3	Histories	23	single_cap	deferred							歧义（波利比乌斯《通史》、亚里士多德《动物志》等）
+b3	LongAnima	23	single_cap	deferred							伊本·鲁世德《论灵魂长注》缩写，中译未核
+b3	Oration	23	single_cap	new	Oration on the Dignity of Man / Oration	Oratio de hominis dignitate	la	《论人的尊严》	中译本（皮科·米兰多拉《论人的尊严》，顾超逸等译，北京大学出版社，2010；2026-12-28 检索凭证：复旦大学通识课程书目）	agrippa-nettesheim	皮科·米兰多拉《论人的尊严》简称
+b3	Per	23	single_cap	deferred							缩写，待全名
+b3	Purifications	23	single_cap	deferred							恩培多克勒著作；中译未核，留池
+b3	Summa theol	23	latin_work	existing	Summa theologiae						阿奎那《神学大全》缩写
+b3	Antoniana	22	single_cap	deferred							戈麦斯·佩雷拉《安东尼娅·玛格丽塔》简称，中译未核
+b3	Athenaeum	22	single_cap	deferred							期刊名 Athenaeum；无通行汉译
+b3	Content and Object	22	title_case	deferred							特瓦尔多夫斯基著作；中译未核，留池
+b3	De ente praedicamentali	22	latin_work	deferred							威克利夫著作；中译未核，留池
+b3	Algebra der Logik	21	mixed_title	deferred							施罗德著作；中译未核，留池
+b3	Bergsonism	21	single_cap	new	Bergsonism	Le Bergsonisme	fr	《柏格森主义》	中译本（吉尔·德勒兹《柏格森主义》，张宇凌、关群德译，社会科学文献出版社，2002，收入《康德与柏格森解读》下编；2026-12-28 检索凭证：读书网）	bergson	德勒兹著作
+b3	CommJohn	21	single_cap	deferred							奥利金《约翰福音注》缩写，中译未核
+b3	De Gravitatione	21	latin_work	deferred							牛顿著作；中译未核，留池
+b3	De virtute morali	21	latin_work	deferred							普鲁塔克《论道德德性》；中译未核，留池
+b3	Dialoghi	21	single_cap	deferred							阿布拉巴内尔《爱情对话》；中译未核，留池
+b3	Intimations	21	single_cap	deferred							苏赫拉瓦迪 al-Talwīḥāt；中译未核，留池
+b3	Jus In Bello	21	title_case	deferred							战争法原则名，非书名
+b3	Letter concerning Toleration	21	title_case	new	Letter concerning Toleration	A Letter Concerning Toleration	en	《论宗教宽容：致友人的一封信》	中译本（约翰·洛克《论宗教宽容：致友人的一封信》，吴云贵译，商务印书馆汉译世界学术名著丛书，1982 初版；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）	burke	洛克著作
+b3	Letters for the Advancement	21	title_case	deferred							赫尔德《促进人性书简》；中译未核，留池
+b3	Questions	21	single_cap	deferred							歧义（伊本·鲁世德等）；待全名
+b3	Tim	21	single_cap	existing	Timaeus						缩写 Tim.；柏拉图《蒂迈欧篇》
+b3	Abstractiones	20	single_cap	deferred							理查德·索菲斯特著作；中译未核，留池
+b3	Anti-Oedipus	20	single_cap	new	Anti-Oedipus	L’Anti-Œdipe : Capitalisme et schizophrénie 1	fr	《反俄狄浦斯：资本主义与精神分裂（卷一）》	中译本（德勒兹、加塔利《反俄狄浦斯：资本主义与精神分裂（卷一）》，夏莹译，南京大学出版社；2026-12-28 检索凭证：中文维基百科／LexLib）	deleuze	德勒兹与加塔利著作
+b3	Da-sein	20	single_cap	deferred							海德格尔术语（此在），非书名
+b3	De Finibus	20	latin_work	deferred							西塞罗《论目的》；中译未核，留池
+b3	Dhammas	20	single_cap	deferred							巴利语术语（法），非书名
+b3	Enn	20	single_cap	existing	Enneads						缩写 Enn.；普罗提诺《九章集》
+b3	EpiMeta	20	single_cap	deferred							伊本·鲁世德《形而上学撮要》缩写，中译未核
+b3	Fable	20	single_cap	existing	The Fable of the Bees						曼德维尔《蜜蜂的寓言》简称
+b3	Fu	20	single_cap	deferred							卦名“復”拼音，非书名
+b3	Habilitation	20	single_cap	deferred							德语“教授资格论文”通称，非书名
+b3	Journey	20	single_cap	deferred							波那文图拉《心灵朝向上帝的旅程》简称；中译待核
+b3	Ma’amar Yiqqawu ha-Mayim	20	mixed_title	deferred							蒂邦著作；中译未核，留池
+b3	Modest Physical CTT	20	title_case	deferred							论题短语（物理 CTT 弱式），非书名
+b3	Physiologia	20	single_cap	deferred							德谢纳著作；中译未核，留池
+b3	Roe	20	single_cap	deferred							判例名 Roe（Roe v. Wade），非书名
+b3	Scriptum	20	single_cap	deferred							奥里奥尔《箴言书注》版本名，非独立书名

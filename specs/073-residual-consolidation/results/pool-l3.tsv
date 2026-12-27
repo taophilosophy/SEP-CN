@@ -265,25 +265,25 @@ ing	48	12	1	lower_single	deferred	非书名形态（lower_single），留池	i\i
 seem	48	41	1	lower_single	deferred	非书名形态（lower_single），留池	a\alexander-humboldt		
 Crito	47	19	1	single_cap	registered	E2 2026-12-28 登记 TBX：Crito（《克里托篇》（亦作“克里同”））	a\ancient-political		
 Logica	47	17	1	single_cap	deferred	E2 2026-12-28 裁定：阿伯拉尔多部 Logica 统称，非单部书名（留池）	a\abelard		
-Mal	47	4	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aquinas-moral-political	术语员	2026-12-05
-Objection	47	12	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\anarchism	术语员	2026-12-05
+Mal	47	4	1	single_cap	deferred	E2 2026-12-28 裁定：缩写（阿奎那《De malo》）；无单行中译，留池（留池）	a\aquinas-moral-political		
+Objection	47	12	1	single_cap	deferred	E2 2026-12-28 裁定：论证结构词 Objection，非书名（留池）	a\anarchism		
 TLP	47	5	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib6		
 full	47	37	1	lower_single	deferred	非书名形态（lower_single），留池	a\apriori		
 passim	47	22	1	lower_single	deferred	非书名形态（lower_single），留池	a\ancient-political		
 quod est	47	14	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\albert-great		
 relevant	47	39	1	lower_single	deferred	非书名形态（lower_single），留池	a\aesthetic-concept		
 us	47	41	1	lower_single	deferred	非书名形态（lower_single），留池	a\authenticity		
-Academica	46	15	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\antiochus-ascalon	术语员	2026-12-05
-Journal	46	3	1	journal	in_catalog	书名形态（journal）且在本库复现	d\descartes-mathematics	术语员	2026-12-05
-Opticks	46	19	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib4	术语员	2026-12-05
-Probability	46	25	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\bayes-theorem	术语员	2026-12-05
+Academica	46	15	1	single_cap	registered	E2 2026-12-28 登记 TBX：Academica（《论学园派》）	a\antiochus-ascalon		
+Journal	46	3	1	journal	deferred	E2 2026-12-28 裁定：泛称（Beckman 等 Journal），非单一书名（留池）	d\descartes-mathematics		
+Opticks	46	19	1	single_cap	registered	E2 2026-12-28 登记 TBX：Opticks（《光学》）	a\analysis.bib4		
+Probability	46	25	1	single_cap	deferred	E2 2026-12-28 裁定：普通词／概念，非书名（留池）	b\bayes-theorem		
 backwards induction	46	5	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\common-knowledge		
 culture	46	25	1	lower_single	deferred	非书名形态（lower_single），留池	a\alexander-crummell		
 goodness	46	34	1	lower_single	deferred	非书名形态（lower_single），留池	a\abelard		
 persons	46	29	1	lower_single	deferred	非书名形态（lower_single），留池	a\akan-person		
 rights	46	23	1	lower_single	deferred	非书名形态（lower_single），留池	a\architecture		
 DRN	45	3	1	abbrev	deferred	非书名形态（abbrev），留池	d\democritus		
-Lectura	45	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	d\duns-scotus	术语员	2026-12-05
+Lectura	45	9	1	single_cap	deferred	E2 2026-12-28 裁定：邓斯·司各脱 Lectura（牛津讲演），无通行汉译（留池）	d\duns-scotus		
 corpus	45	17	1	lower_single	deferred	非书名形态（lower_single），留池	a\aquinas		
 correspondence	45	25	1	lower_single	deferred	非书名形态（lower_single），留池	a\austin-jl		
 free logics	45	9	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	l\logic-classical		
@@ -292,10 +292,10 @@ open	45	36	1	lower_single	deferred	非书名形态（lower_single），留池	a\
 relations	45	38	1	lower_single	deferred	非书名形态（lower_single），留池	a\alexander-humboldt		
 status	45	20	1	lower_single	deferred	非书名形态（lower_single），留池	a\animalism		
 ultimate	45	30	1	lower_single	deferred	非书名形态（lower_single），留池	a\alternative-possibilities		
-Defender	44	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	m\marsilius-padua	术语员	2026-12-05
-Fig	44	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\cellular-automata	术语员	2026-12-05
-Gen	44	8	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\chinese-change.appendix	术语员	2026-12-05
-Middlemarch	44	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aesthetic-concept	术语员	2026-12-05
+Defender	44	1	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Defensor Pacis / Defender of Peace	m\marsilius-padua		
+Fig	44	5	1	single_cap	deferred	E2 2026-12-28 裁定：缩写 Figure／图，非书名（留池）	c\cellular-automata		
+Gen	44	8	1	single_cap	deferred	E2 2026-12-28 裁定：卦名“艮”拼音 Gen，非书名（留池）	c\chinese-change.appendix		
+Middlemarch	44	5	1	single_cap	registered	E2 2026-12-28 登记 TBX：Middlemarch（《米德尔马契》）	a\aesthetic-concept		
 ability	44	26	1	lower_single	deferred	非书名形态（lower_single），留池	a\actualism-possibilism-ethics		
 actions	44	36	1	lower_single	deferred	非书名形态（lower_single），留池	a\abilities		
 caused	44	31	1	lower_single	deferred	非书名形态（lower_single），留池	a\anomalous-monism		
@@ -307,10 +307,10 @@ implies	44	28	1	lower_single	deferred	非书名形态（lower_single），留池
 logically entails	44	25	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	b\bayes-theorem		
 lower	44	25	1	lower_single	deferred	非书名形态（lower_single），留池	a\abduction		
 seems	44	39	1	lower_single	deferred	非书名形态（lower_single），留池	a\alternative-possibilities		
-Causal Markov Condition	43	9	3	title_case	in_catalog	书名形态（title_case）且在本库复现	c\causal-models	术语员	2026-12-05
-De utilitate	43	1	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	c\cardano	术语员	2026-12-05
-Princ	43	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	d\descartes	术语员	2026-12-05
-Rep	43	16	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\archytas	术语员	2026-12-05
+Causal Markov Condition	43	9	3	title_case	deferred	E2 2026-12-28 裁定：技术原则名（CMC），非书名（留池）	c\causal-models		
+De utilitate	43	1	2	latin_work	deferred	E2 2026-12-28 裁定：卡达诺著作，无通行汉译（留池）	c\cardano		
+Princ	43	2	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Principles of Philosophy	d\descartes		
+Rep	43	16	1	single_cap	deferred	E2 2026-12-28 裁定：缩写（西塞罗 De re publica），待全名条另裁（留池）	a\archytas		
 biological individual	43	7	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	b\biology-individual		
 climate system	43	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\climate-science		
 disjunctive template	43	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	t\transmission-justification-warrant		
@@ -325,16 +325,16 @@ significata	43	9	1	lower_single	deferred	非书名形态（lower_single），留
 source	43	37	1	lower_single	deferred	非书名形态（lower_single），留池	a\agency		
 spectrum inversion	43	2	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	p\perception-auditory		
 test functions	43	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	q\qt-nvd		
-Autobiography	42	22	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib6	术语员	2026-12-05
-De Iside	42	2	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	n\numenius	术语员	2026-12-05
+Autobiography	42	22	1	single_cap	deferred	E2 2026-12-28 裁定：歧义（密尔、柯林伍德等自传）（留池）	a\analysis.bib6		
+De Iside	42	2	2	latin_work	registered	E2 2026-12-28 登记 TBX：De Iside（《论埃及神学与哲学：伊希斯与俄赛里斯》）	n\numenius		
 Meat cooked	42	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\causal-models		
-Sent	42	13	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aquinas-moral-political	术语员	2026-12-05
+Sent	42	13	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Sentences	a\aquinas-moral-political		
 best explains	42	32	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\abduction		
 epistemic akrasia	42	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	e\epistemic-self-doubt		
 immediate	42	30	1	lower_single	deferred	非书名形态（lower_single），留池	a\africana		
 narrow	42	27	1	lower_single	deferred	非书名形态（lower_single），留池	a\abilities		
 thoughts	42	30	1	lower_single	deferred	非书名形态（lower_single），留池	a\abstract-objects		
-Analytics	41	20	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib2	术语员	2026-12-05
+Analytics	41	20	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Prior Analytics ; Posterior Analytics	a\analysis.bib2		
 BCA	41	3	1	abbrev	deferred	非书名形态（abbrev），留池	a\arrows-theorem		
 LS	41	2	1	abbrev	deferred	非书名形态（abbrev），留池	l\landmann-kalischer		
 LTL	41	2	1	abbrev	deferred	非书名形态（abbrev），留池	a\ayer		
@@ -348,8 +348,8 @@ metaphysically impossible	41	33	2	lower_phrase	deferred	非书名形态（lower_
 per impossibile	41	21	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\analysis.s1		
 potential	41	32	1	lower_single	deferred	非书名形态（lower_single），留池	a\abortion		
 rationes	41	12	1	lower_single	deferred	非书名形态（lower_single），留池	a\analogy-medieval		
-Essay Concerning Human Understanding	40	30	4	latin_work	in_catalog	书名形态（latin_work）且在本库复现	a\action-perception	术语员	2026-12-05
-Nachlass	40	17	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\art-ontology-history	术语员	2026-12-05
+Essay Concerning Human Understanding	40	30	4	latin_work	registered	E2 2026-12-28 归并既有 TBX：An Essay Concerning Human Understanding	a\action-perception		
+Nachlass	40	17	1	single_cap	deferred	E2 2026-12-28 裁定：德语“遗稿”，非书名（留池）	a\art-ontology-history		
 Newcomb’s problem	40	6	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\causal-models		
 Sefer ha-‘Ikkarim	40	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\albo-joseph		
 algebraic fibring	40	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	l\logic-combining		
@@ -360,15 +360,15 @@ explanatory	40	35	1	lower_single	deferred	非书名形态（lower_single），�
 minimal	40	34	1	lower_single	deferred	非书名形态（lower_single），留池	a\anaphora		
 replacement naturalism	40	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	e\epistemology-naturalized		
 warranted assertibility	40	9	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\assertion		
-Drosophila	39	13	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\biology-developmental	术语员	2026-12-05
+Drosophila	39	13	1	single_cap	deferred	E2 2026-12-28 裁定：果蝇属名，非书名（留池）	b\biology-developmental		
 EE	39	9	1	abbrev	deferred	非书名形态（abbrev），留池	a\action		
 GA	39	10	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib5		
 MS	39	3	1	abbrev	deferred	非书名形态（abbrev），留池	c\camus		
 Mach’s Principle	39	7	2	person_like	deferred	非书名形态（person_like），留池	c\cosmology		
-Pol	39	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aquinas-moral-political	术语员	2026-12-05
-Psyche	39	17	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib6	术语员	2026-12-05
-Repastinatio	39	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	l\lorenzo-valla	术语员	2026-12-05
-Summa II	39	1	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	o\olivi	术语员	2026-12-05
+Pol	39	9	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Politics	a\aquinas-moral-political		
+Psyche	39	17	1	single_cap	deferred	E2 2026-12-28 裁定：期刊名 Psyche；无通行汉译（留池）	a\analysis.bib6		
+Repastinatio	39	2	1	single_cap	deferred	E2 2026-12-28 裁定：瓦拉著作，无通行汉译（留池）	l\lorenzo-valla		
+Summa II	39	1	2	latin_work	deferred	E2 2026-12-28 裁定：著作卷次缩写，待全名（留池）	o\olivi		
 TST	39	1	1	abbrev	deferred	非书名形态（abbrev），留池	s\settheory-alternative		
 cognitive values	39	10	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\compositionality		
 conventional	39	27	1	lower_single	deferred	非书名形态（lower_single），留池	a\assertion		
@@ -387,8 +387,8 @@ AFA	38	2	1	abbrev	deferred	非书名形态（abbrev），留池	n\nonwellfounded
 AP	38	11	1	abbrev	deferred	非书名形态（abbrev），留池	a\aesthetic-testimony		
 DMR	38	1	1	abbrev	deferred	非书名形态（abbrev），留池	m\moral-relativism		
 NEC	38	4	1	abbrev	deferred	非书名形态（abbrev），留池	f\formal-epistemology		
-Qu	38	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\arabic-islamic-greek	术语员	2026-12-05
-Total	38	34	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\artificial-intelligence	术语员	2026-12-05
+Qu	38	7	1	single_cap	deferred	E2 2026-12-28 裁定：文献缩写（Qu.），待全名（留池）	a\arabic-islamic-greek		
+Total	38	34	1	single_cap	deferred	E2 2026-12-28 裁定：强调词（Total Turing Test 中 Total），非书名（留池）	a\artificial-intelligence		
 amour propre	38	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\alienation		
 doing	38	35	1	lower_single	deferred	非书名形态（lower_single），留池	a\abilities		
 dual aspect	38	12	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\consciousness		
@@ -400,13 +400,13 @@ parallel transport	38	3	2	lower_phrase	deferred	非书名形态（lower_phrase�
 random sample	38	14	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\chance-randomness		
 represent	38	31	1	lower_single	deferred	非书名形态（lower_single），留池	a\architecture		
 scientific discipline	38	27	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\architecture.perspective		
-APo	37	6	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\archytas	术语员	2026-12-05
+APo	37	6	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Posterior Analytics	a\archytas		
 Individualist explanations	37	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	h\holism-social		
-Optics	37	20	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\arabic-islamic-phil-math	术语员	2026-12-05
+Optics	37	20	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Book of Optics	a\arabic-islamic-phil-math		
 PW	37	7	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib4		
 SN	37	3	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib5		
 SR	37	5	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib2		
-Xici	37	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\chinese-change.appendix	术语员	2026-12-05
+Xici	37	3	1	single_cap	registered	E2 2026-12-28 登记 TBX：Xici / 繫辭（《系辞》）	c\chinese-change.appendix		
 best option	37	18	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\actualism-possibilism-ethics		
 collective identity	37	21	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\arendt		
 constituted	37	33	1	lower_single	deferred	非书名形态（lower_single），留池	a\analytic-synthetic		
@@ -418,14 +418,14 @@ relevance theory	37	8	2	lower_phrase	deferred	非书名形态（lower_phrase）�
 sentence	37	25	1	lower_single	deferred	非书名形态（lower_single），留池	a\abelard		
 technai	37	8	1	lower_single	deferred	非书名形态（lower_single），留池	a\aristotle-rhetoric		
 work	37	32	1	lower_single	deferred	非书名形态（lower_single），留池	a\action		
-Appearance	36	31	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\bradley	术语员	2026-12-05
-Confessions	36	27	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\authenticity	术语员	2026-12-05
+Appearance	36	31	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Appearance and Reality	b\bradley		
+Confessions	36	27	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Confessions (Augustine)	a\authenticity		
 Curry sentence	36	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\curry-paradox		
 GEM	36	1	1	abbrev	deferred	非书名形态（abbrev），留池	m\mereology		
 NF	36	2	1	abbrev	deferred	非书名形态（abbrev），留池	i\idealism		
-Thinking	36	27	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\arendt	术语员	2026-12-05
+Thinking	36	27	1	single_cap	deferred	E2 2026-12-28 裁定：阿伦特《心智生命》分卷名，待全名／系列裁（留池）	a\arendt		
 Time series	36	16	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\causal-models.topics		
-Waverley	36	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\church.supplementC	术语员	2026-12-05
+Waverley	36	7	1	single_cap	deferred	E2 2026-12-28 裁定：司各特小说，中译待核，留池（留池）	c\church.supplementC		
 epistemic privilege	36	15	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	e\epistemology		
 ex ante	36	20	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\common-knowledge		
 ex hypothesi	36	31	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\animalism		
@@ -438,10 +438,10 @@ requiring weight	36	1	2	lower_phrase	deferred	非书名形态（lower_phrase）�
 strong negation	36	10	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\connectives-logic		
 ID	35	6	1	abbrev	deferred	非书名形态（abbrev），留池	l\logic-conditionals		
 LW	35	3	1	abbrev	deferred	非书名形态（abbrev），留池	b\brentano		
-Laches	35	15	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib2	术语员	2026-12-05
-Plat	35	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	p\plutarch	术语员	2026-12-05
+Laches	35	15	1	single_cap	registered	E2 2026-12-28 登记 TBX：Laches（《拉凯斯篇》）	a\analysis.bib2		
+Plat	35	3	1	single_cap	deferred	E2 2026-12-28 裁定：缩写（Proclus Theol. Plat.），非独立书名（留池）	p\plutarch		
 Quod nihil scitur	35	4	3	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\analysis.bib3		
-Reply	35	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\anarchism	术语员	2026-12-05
+Reply	35	7	1	single_cap	deferred	E2 2026-12-28 裁定：结构词 Reply，非书名（留池）	a\anarchism		
 effective	35	26	1	lower_single	deferred	非书名形态（lower_single），留池	c\church-turing		
 experimental systems	35	9	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	b\biology-experiment		
 explicit	35	29	1	lower_single	deferred	非书名形态（lower_single），留池	a\al-ghazali		
@@ -451,17 +451,17 @@ number	35	26	1	lower_single	deferred	非书名形态（lower_single），留池	
 positum	35	2	1	lower_single	deferred	非书名形态（lower_single），留池	a\aquinas-moral-political		
 quam proxime	35	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	n\newton-principia		
 quantification theory	35	18	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\church-turing		
-Charmides	34	19	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\action	术语员	2026-12-05
-Class	34	24	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\cellular-automata	术语员	2026-12-05
-Cur Deus Homo	34	10	3	title_case	in_catalog	书名形态（title_case）且在本库复现	a\anselm	术语员	2026-12-05
-De an procr	34	1	3	latin_work	in_catalog	书名形态（latin_work）且在本库复现	p\plutarch	术语员	2026-12-05
+Charmides	34	19	1	single_cap	registered	E2 2026-12-28 登记 TBX：Charmides（《卡尔米德篇》）	a\action		
+Class	34	24	1	single_cap	deferred	E2 2026-12-28 裁定：逻辑类目占位符 Class₁，非书名（留池）	c\cellular-automata		
+Cur Deus Homo	34	10	3	title_case	registered	E2 2026-12-28 登记 TBX：Cur Deus Homo（《上帝何以化身为人》）	a\anselm		
+De an procr	34	1	3	latin_work	deferred	E2 2026-12-28 裁定：缩写（Plutarch De animae procreatione），待全名（留池）	p\plutarch		
 Deontic logics	34	12	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\artificial-intelligence		
 GP	34	1	1	abbrev	deferred	非书名形态（abbrev），留池	m\maimonides		
-Logical Syntax of Language	34	13	4	title_case	in_catalog	书名形态（title_case）且在本库复现	c\carnap.aufbau	术语员	2026-12-05
-Opera philosophica	34	9	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	a\alyngton	术语员	2026-12-05
-Proofs	34	21	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\arabic-islamic-religion	术语员	2026-12-05
-Since	34	24	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\arabic-islamic-religion	术语员	2026-12-05
-Syntax	34	13	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\animal-communication	术语员	2026-12-05
+Logical Syntax of Language	34	13	4	title_case	registered	E2 2026-12-28 归并既有 TBX：The Logical Syntax of Language	c\carnap.aufbau		
+Opera philosophica	34	9	2	latin_work	deferred	E2 2026-12-28 裁定：泛称“哲学著作集”，非单一书名（留池）	a\alyngton		
+Proofs	34	21	1	single_cap	deferred	E2 2026-12-28 裁定：简称（Juwayni Proofs 等），歧义（留池）	a\arabic-islamic-religion		
+Since	34	24	1	single_cap	deferred	E2 2026-12-28 裁定：时态算子 S（Since），非书名（留池）	a\arabic-islamic-religion		
+Syntax	34	13	1	single_cap	deferred	E2 2026-12-28 裁定：术语概念（句法学），非书名（留池）	a\animal-communication		
 activity	34	29	1	lower_single	registered	TBX 键已存在（activity）	a\aesthetics-18th-german		
 choice functions	34	11	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\axiom-choice		
 effectivity function	34	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	l\logic-power-games		
@@ -476,7 +476,7 @@ understand	34	27	1	lower_single	deferred	非书名形态（lower_single），留
 ʿEzer ha-dat	34	2	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\albalag		
 Apparent motion	33	18	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\action-perception		
 BGE	33	2	1	abbrev	deferred	非书名形态（abbrev），留池	n\nietzsche-aesthetics		
-Notebooks	33	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib6	术语员	2026-12-05
+Notebooks	33	9	1	single_cap	deferred	E2 2026-12-28 裁定：泛称（加缪 Notebooks 等），非单一书名（留池）	a\analysis.bib6		
 TC	33	4	1	abbrev	deferred	非书名形态（abbrev），留池	l\logical-empiricism		
 beyond	33	28	1	lower_single	deferred	非书名形态（lower_single），留池	b\berkeley		
 categorical	33	28	1	lower_single	deferred	非书名形态（lower_single），留池	a\alexander-crummell		
@@ -490,11 +490,11 @@ naturalistic	33	24	1	lower_single	deferred	非书名形态（lower_single），�
 necessitism	33	3	1	lower_single	deferred	非书名形态（lower_single），留池	p\possibilism-actualism		
 reasons internalism	33	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	m\moral-motivation		
 AIMA	32	2	1	abbrev	deferred	非书名形态（abbrev），留池	a\artificial-intelligence.bayesian-nets		
-Emile	32	17	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\childhood	术语员	2026-12-05
+Emile	32	17	1	single_cap	registered	E2 2026-12-28 登记 TBX：Emile（《爱弥儿，或论教育》）	c\childhood		
 Equity feminists	32	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	f\feminism-liberal		
 Ex Falso	32	3	2	person_like	deferred	非书名形态（person_like），留池	i\intuitionistic-logic-development		
 Garner Burr	32	1	2	person_like	deferred	非书名形态（person_like），留池	l\law-language		
-Metalogicon	32	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\alberic-paris	术语员	2026-12-05
+Metalogicon	32	7	1	single_cap	deferred	E2 2026-12-28 裁定：索尔兹伯里的约翰著作，中译未核，留池（留池）	a\alberic-paris		
 OA	32	1	1	abbrev	deferred	非书名形态（abbrev），留池	a\arnauld		
 SE	32	11	1	abbrev	deferred	非书名形态（abbrev），留池	a\aristotle-text		
 Social coordination	32	22	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\animal-normativity		
@@ -514,11 +514,11 @@ temporal passage	32	11	2	lower_phrase	deferred	非书名形态（lower_phrase）
 transitive	32	24	1	lower_single	deferred	非书名形态（lower_single），留池	a\arrows-theorem		
 via antiqua	32	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	l\luther		
 Default rules	31	8	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	b\bounded-rationality		
-Feminist Social Thought	31	1	3	title_case	in_catalog	书名形态（title_case）且在本库复现	f\feminism-self.bib	术语员	2026-12-05
-Grundgesetze der Arithmetik	31	10	3	mixed_title	in_catalog	书名形态（mixed_title）且在本库复现	a\analysis.bib6	术语员	2026-12-05
-Grundlagen	31	19	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib6	术语员	2026-12-05
-Insolubilia	31	12	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib3	术语员	2026-12-05
-Phenomenal	31	24	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\color.color-special-topics	术语员	2026-12-05
+Feminist Social Thought	31	1	3	title_case	deferred	E2 2026-12-28 裁定：文集泛称／待核，留池（留池）	f\feminism-self.bib		
+Grundgesetze der Arithmetik	31	10	3	mixed_title	registered	E2 2026-12-28 归并既有 TBX：Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze	a\analysis.bib6		
+Grundlagen	31	19	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Foundations of Arithmetic	a\analysis.bib6		
+Insolubilia	31	12	1	single_cap	deferred	E2 2026-12-28 裁定：中世纪论题名（不可解命题），非书名（留池）	a\analysis.bib3		
+Phenomenal	31	24	1	single_cap	deferred	E2 2026-12-28 裁定：形容词（与 Projective 对举），非书名（留池）	c\color.color-special-topics		
 abstraction	31	21	1	lower_single	deferred	非书名形态（lower_single），留池	a\abstract-objects		
 defined	31	26	1	lower_single	deferred	非书名形态（lower_single），留池	a\abstract-objects		
 empty	31	27	1	lower_single	deferred	非书名形态（lower_single），留池	a\analytic-synthetic		
@@ -534,14 +534,14 @@ processes	31	28	1	lower_single	deferred	非书名形态（lower_single），留�
 sullogismos	31	5	1	lower_single	deferred	非书名形态（lower_single），留池	a\aristotle-logic		
 syntactic	31	23	1	lower_single	deferred	非书名形态（lower_single），留池	a\analytic-synthetic.analyticity-chomsky		
 too	31	22	1	lower_single	deferred	非书名形态（lower_single），留池	a\african-ethics		
-Continuous	30	24	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\boundary	术语员	2026-12-05
+Continuous	30	24	1	single_cap	deferred	E2 2026-12-28 裁定：术语概念（连续），非书名（留池）	b\boundary		
 DIB	30	1	1	abbrev	deferred	非书名形态（abbrev），留池	g\grotius		
 Gibbs entropy	30	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	e\ergodic-hierarchy		
 KD	30	9	1	abbrev	deferred	非书名形态（abbrev），留池	a\ancient-political		
 Les temps modernes	30	4	3	lower_phrase	deferred	非书名形态（lower_phrase），留池	b\baudrillard		
 PC	30	9	1	abbrev	deferred	非书名形态（abbrev），留池	d\diderot		
 PCP	30	1	1	abbrev	deferred	非书名形态（abbrev），留池	s\spinoza-physics		
-Reflection	30	21	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.s1	术语员	2026-12-05
+Reflection	30	21	1	single_cap	deferred	E2 2026-12-28 裁定：洛克术语（反省），非书名（留池）	a\analysis.s1		
 TISU	30	2	1	abbrev	deferred	非书名形态（abbrev），留池	c\cambridge-platonists		
 WWR	30	5	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib5		
 ZF	30	5	1	abbrev	deferred	非书名形态（abbrev），留池	a\axiom-choice		
@@ -567,11 +567,11 @@ terms	30	25	1	lower_single	deferred	非书名形态（lower_single），留池	a
 test space	30	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	q\qt-quantlog		
 un	30	26	1	lower_single	deferred	非书名形态（lower_single），留池	a\alienation		
 want	30	24	1	lower_single	deferred	非书名形态（lower_single），留池	a\aesthetic-judgment		
-Collection	29	15	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\cambridge-platonists	术语员	2026-12-05
-De Motu	29	7	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	b\berkeley	术语员	2026-12-05
-Evidential Decision Theory	29	6	3	title_case	in_catalog	书名形态（title_case）且在本库复现	c\causal-models	术语员	2026-12-05
+Collection	29	15	1	single_cap	deferred	E2 2026-12-28 裁定：帕普斯《数学汇编》简称，中译待核，留池（留池）	c\cambridge-platonists		
+De Motu	29	7	2	latin_work	deferred	E2 2026-12-28 裁定：伯克利 De Motu，中译未核，留池（留池）	b\berkeley		
+Evidential Decision Theory	29	6	3	title_case	deferred	E2 2026-12-28 裁定：决策理论名，非书名（留池）	c\causal-models		
 GL	29	4	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib6		
-Monist Pairwise Permissibility	29	1	3	title_case	in_catalog	书名形态（title_case）且在本库复现	w\weighing-reasons	术语员	2026-12-05
+Monist Pairwise Permissibility	29	1	3	title_case	deferred	E2 2026-12-28 裁定：论文短语，非书名（留池）	w\weighing-reasons		
 ZA	29	1	1	abbrev	deferred	非书名形态（abbrev），留池	f\fechner		
 accept	29	16	1	lower_single	deferred	非书名形态（lower_single），留池	a\aristotle-rhetoric		
 acts	29	28	1	lower_single	deferred	非书名形态（lower_single），留池	a\action		
@@ -588,12 +588,12 @@ re	29	13	1	lower_single	deferred	非书名形态（lower_single），留池	a\an
 top-down	29	26	1	lower_single	deferred	非书名形态（lower_single），留池	a\artificial-intelligence		
 BF	28	1	1	abbrev	deferred	非书名形态（abbrev），留池	p\possibilism-actualism		
 EMP	28	1	1	abbrev	deferred	非书名形态（abbrev），留池	a\anderson-john		
-Expressions	28	10	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\al-farabi-logic	术语员	2026-12-05
+Expressions	28	10	1	single_cap	deferred	E2 2026-12-28 裁定：法拉比著作，中译未核，留池（留池）	a\al-farabi-logic		
 Meinongian objects	28	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	f\fictional-entities		
-Nanna	28	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	f\fechner	术语员	2026-12-05
+Nanna	28	1	1	single_cap	deferred	E2 2026-12-28 裁定：费希纳著作，无通行汉译（留池）	f\fechner		
 SW	28	10	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib2		
-Theonoston	28	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\cardano	术语员	2026-12-05
-Wars	28	4	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	g\gersonides	术语员	2026-12-05
+Theonoston	28	1	1	single_cap	deferred	E2 2026-12-28 裁定：卡达诺著作，无通行汉译（留池）	c\cardano		
+Wars	28	4	1	single_cap	deferred	E2 2026-12-28 裁定：格索尼德斯《主的战争》简称，中译待核（留池）	g\gersonides		
 aspects	28	21	1	lower_single	deferred	非书名形态（lower_single），留池	a\analysis		
 definitions	28	27	1	lower_single	deferred	非书名形态（lower_single），留池	a\abstract-objects		
 esse reale	28	5	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\clauberg		
@@ -611,12 +611,12 @@ unconditional probability	28	12	2	lower_phrase	deferred	非书名形态（lower_
 valuation system	28	2	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	t\truth-values		
 wide	28	23	1	lower_single	deferred	非书名形态（lower_single），留池	a\abilities		
 yong	28	12	1	lower_single	deferred	非书名形态（lower_single），留池	b\buddhism-chan		
-Canons	27	6	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\al-farabi-logic	术语员	2026-12-05
+Canons	27	6	1	single_cap	deferred	E2 2026-12-28 裁定：法拉比著作，中译未核（留池）	a\al-farabi-logic		
 DD	27	1	1	abbrev	deferred	非书名形态（abbrev），留池	l\lorenzo-valla		
-Foundations	27	11	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib6	术语员	2026-12-05
+Foundations	27	11	1	single_cap	deferred	E2 2026-12-28 裁定：简称（Du Châtelet Institutions de physique），歧义（留池）	a\analysis.bib6		
 SCA	27	1	1	abbrev	deferred	非书名形态（abbrev），留池	d\dispositions		
-Summulae	27	10	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\buridan	术语员	2026-12-05
-Theory of Knowledge	27	24	3	title_case	in_catalog	书名形态（title_case）且在本库复现	a\analysis.s6	术语员	2026-12-05
+Summulae	27	10	1	single_cap	deferred	E2 2026-12-28 裁定：布里丹著作，中译待核（留池）	b\buridan		
+Theory of Knowledge	27	24	3	title_case	deferred	E2 2026-12-28 裁定：罗素 1913 手稿；与教材同名歧义，留池（留池）	a\analysis.s6		
 WVC	27	3	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib6		
 algebraic structure	27	15	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\algebra		
 another	27	25	1	lower_single	deferred	非书名形态（lower_single），留池	a\arabic-islamic-liar		
@@ -642,16 +642,16 @@ single framework rule	27	1	3	lower_phrase	deferred	非书名形态（lower_phras
 small	27	23	1	lower_single	deferred	非书名形态（lower_single），留池	c\catharine-macaulay		
 sources	27	17	1	lower_single	deferred	非书名形态（lower_single），留池	d\domination		
 tshad ma	27	4	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	e\epistemology-language-tibetan		
-Clouds	26	11	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	d\diodorus-cronus	术语员	2026-12-05
+Clouds	26	11	1	single_cap	registered	E2 2026-12-28 登记 TBX：Clouds（《云》）	d\diodorus-cronus		
 Directed path	26	7	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\causal-models		
 Drosophila melanogaster	26	10	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	b\biology-developmental		
-Dusk of Dawn	26	2	3	title_case	in_catalog	书名形态（title_case）且在本库复现	d\double-consciousness	术语员	2026-12-05
-Grundlagen der Geometrie	26	11	3	mixed_title	in_catalog	书名形态（mixed_title）且在本库复现	a\algebra-logic-tradition	术语员	2026-12-05
-Metaphysica	26	12	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	1\18thGerman-preKant	术语员	2026-12-05
+Dusk of Dawn	26	2	3	title_case	deferred	E2 2026-12-28 裁定：杜波依斯著作；中译未核，留池（留池）	d\double-consciousness		
+Grundlagen der Geometrie	26	11	3	mixed_title	registered	E2 2026-12-28 归并既有 TBX：Foundations of Geometry	a\algebra-logic-tradition		
+Metaphysica	26	12	1	single_cap	deferred	E2 2026-12-28 裁定：鲍姆加登著作；与概念条 Metaphysics 异，中译未核（留池）	1\18thGerman-preKant		
 Opus maius	26	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	r\roger-bacon		
 PLA	26	5	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib6		
-PrA	26	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib2	术语员	2026-12-05
-Specificity	26	11	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\assertion	术语员	2026-12-05
+PrA	26	7	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Prior Analytics	a\analysis.bib2		
+Specificity	26	11	1	single_cap	deferred	E2 2026-12-28 裁定：论证准则名（A1），非书名（留池）	a\assertion		
 agape	26	10	1	lower_single	deferred	非书名形态（lower_single），留池	a\africana		
 computable	26	13	1	lower_single	deferred	非书名形态（lower_single），留池	c\chance-randomness.algorithmic-randomness		
 desires	26	19	1	lower_single	deferred	非书名形态（lower_single），留池	a\altruism-empirical		
@@ -667,26 +667,26 @@ quadrivium	26	10	1	lower_single	deferred	非书名形态（lower_single），留
 tall	26	13	1	lower_single	deferred	非书名形态（lower_single），留池	c\contradiction		
 technical artifacts	26	5	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\computer-science		
 unlimited pancomputationalism	26	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\computation-physicalsystems		
-Aes	25	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\croce-aesthetics	术语员	2026-12-05
-Alciphron	25	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\architecture	术语员	2026-12-05
+Aes	25	1	1	single_cap	deferred	E2 2026-12-28 裁定：缩写（Aesthetica 等），待全名（留池）	c\croce-aesthetics		
+Alciphron	25	9	1	single_cap	deferred	E2 2026-12-28 裁定：贝克莱著作；中译未核，留池（留池）	a\architecture		
 CM	25	3	1	abbrev	deferred	非书名形态（abbrev），留池	g\game-ethics		
 CPJ	25	1	1	abbrev	deferred	非书名形态（abbrev），留池	a\aesthetics-18th-german		
 CPR	25	6	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib4		
 Determinate incompatibility	25	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	d\determinate-determinables		
-Dialogues concerning Natural Religion	25	21	4	title_case	in_catalog	书名形态（title_case）且在本库复现	b\bayle	术语员	2026-12-05
-Direct Realist Presentation	25	1	3	title_case	in_catalog	书名形态（title_case）且在本库复现	p\perception-problem	术语员	2026-12-05
+Dialogues concerning Natural Religion	25	21	4	title_case	registered	E2 2026-12-28 登记 TBX：Dialogues concerning Natural Religion（《自然宗教对话录》）	b\bayle		
+Direct Realist Presentation	25	1	3	title_case	deferred	E2 2026-12-28 裁定：哲学论题短语，非书名（留池）	p\perception-problem		
 Evaluative self-respect	25	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	r\respect		
 FG	25	2	1	abbrev	deferred	非书名形态（abbrev），留池	d\diagrams		
-Jerusalem	25	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aesthetics-18th-german	术语员	2026-12-05
-Let	25	17	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\causation-probabilistic	术语员	2026-12-05
-Life of Pythagoras	25	6	3	title_case	in_catalog	书名形态（title_case）且在本库复现	n\numenius	术语员	2026-12-05
+Jerusalem	25	5	1	single_cap	registered	E2 2026-12-28 登记 TBX：Jerusalem (Mendelssohn)（《耶路撒冷：论宗教权利与犹太教》）	a\aesthetics-18th-german		
+Let	25	17	1	single_cap	deferred	E2 2026-12-28 裁定：数学论证用语 Let，非书名（留池）	c\causation-probabilistic		
+Life of Pythagoras	25	6	3	title_case	deferred	E2 2026-12-28 裁定：波菲利著作；中译未核，留池（留池）	n\numenius		
 Mysterium cosmographicum	25	5	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\copernicus		
-Ord	25	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\computer-science	术语员	2026-12-05
-Pointers and Reminders	25	11	3	title_case	in_catalog	书名形态（title_case）且在本库复现	a\al-din-al-razi	术语员	2026-12-05
-Qian	25	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\chinese-change.appendix	术语员	2026-12-05
-Reflections	25	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aesthetics-18th-french	术语员	2026-12-05
-Sinn	25	20	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\analysis.bib6	术语员	2026-12-05
-Vindication	25	6	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\burke	术语员	2026-12-05
+Ord	25	7	1	single_cap	deferred	E2 2026-12-28 裁定：操作名 Ord（去序），非书名（留池）	c\computer-science		
+Pointers and Reminders	25	11	3	title_case	deferred	E2 2026-12-28 裁定：伊本·西那 al-Ishārāt wa-l-tanbīhāt；中译待核（留池）	a\al-din-al-razi		
+Qian	25	3	1	single_cap	deferred	E2 2026-12-28 裁定：卦名“乾”拼音，非书名（留池）	c\chinese-change.appendix		
+Reflections	25	9	1	single_cap	deferred	E2 2026-12-28 裁定：歧义（柏克等 Reflections）（留池）	a\aesthetics-18th-french		
+Sinn	25	20	1	single_cap	deferred	E2 2026-12-28 裁定：德语术语（意义），非书名（留池）	a\analysis.bib6		
+Vindication	25	6	1	single_cap	deferred	E2 2026-12-28 裁定：伯克《为自然社会辩护》等简称；中译待核（留池）	b\burke		
 abstract artifacts	25	8	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\abstract-objects		
 acusmatici	25	3	1	lower_single	deferred	非书名形态（lower_single），留池	p\presocratics		
 apatheia	25	10	1	lower_single	deferred	非书名形态（lower_single），留池	e\emotions-17th18th.LD1Background		
@@ -710,20 +710,20 @@ states of affairs	25	19	3	lower_phrase	deferred	非书名形态（lower_phrase�
 symmetric linear connection	25	2	3	lower_phrase	deferred	非书名形态（lower_phrase），留池	w\weyl		
 words	25	22	1	lower_single	deferred	非书名形态（lower_single），留池	a\aesthetic-judgment		
 APW	24	1	1	abbrev	deferred	非书名形态（abbrev），留池	m\medieval-political		
-Ansichten der Natur	24	1	3	mixed_title	in_catalog	书名形态（mixed_title）且在本库复现	a\alexander-humboldt	术语员	2026-12-05
-Characteristicks	24	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aesthetics-18th-german	术语员	2026-12-05
-Collective	24	19	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\agency	术语员	2026-12-05
-De generatione et corruptione	24	16	4	latin_work	in_catalog	书名形态（latin_work）且在本库复现	a\albert-great	术语员	2026-12-05
-Gestalten	24	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aesthetics-18th-german	术语员	2026-12-05
+Ansichten der Natur	24	1	3	mixed_title	deferred	E2 2026-12-28 裁定：洪堡著作；中译未核，留池（留池）	a\alexander-humboldt		
+Characteristicks	24	2	1	single_cap	deferred	E2 2026-12-28 裁定：沙夫茨伯里著作；中译未核，留池（留池）	a\aesthetics-18th-german		
+Collective	24	19	1	single_cap	deferred	E2 2026-12-28 裁定：形容词（Collective agency），非书名（留池）	a\agency		
+De generatione et corruptione	24	16	4	latin_work	registered	E2 2026-12-28 归并既有 TBX：On Generation and Corruption	a\albert-great		
+Gestalten	24	5	1	single_cap	deferred	E2 2026-12-28 裁定：德语术语（形态），非书名（留池）	a\aesthetics-18th-german		
 Lectura secunda	24	2	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	m\medieval-emotions		
-LongMeta	24	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	i\ibn-rushd	术语员	2026-12-05
-Non-objectivism	24	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	m\moral-anti-realism	术语员	2026-12-05
+LongMeta	24	1	1	single_cap	deferred	E2 2026-12-28 裁定：伊本·鲁世德《形而上学长注》缩写，中译未核（留池）	i\ibn-rushd		
+Non-objectivism	24	1	1	single_cap	deferred	E2 2026-12-28 裁定：元伦理立场名，非书名（留池）	m\moral-anti-realism		
 PL	24	7	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib2		
 POM	24	5	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib6		
-Politica	24	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\al-farabi-soc-rel	术语员	2026-12-05
+Politica	24	3	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Politics	a\al-farabi-soc-rel		
 Recognition self-respect	24	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	r\respect		
-Remark	24	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	e\epistemic-game	术语员	2026-12-05
-Shared	24	17	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\agency	术语员	2026-12-05
+Remark	24	5	1	single_cap	deferred	E2 2026-12-28 裁定：结构词 Remark，非书名（留池）	e\epistemic-game		
+Shared	24	17	1	single_cap	deferred	E2 2026-12-28 裁定：形容词（Shared agency），非书名（留池）	a\agency		
 absence	24	21	1	lower_single	deferred	非书名形态（lower_single），留池	a\alternative-possibilities		
 actus reus	24	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\criminal-law		
 anything	24	24	1	lower_single	deferred	非书名形态（lower_single），留池	a\aesthetics-18th-german		
@@ -752,19 +752,19 @@ prove	24	19	1	lower_single	deferred	非书名形态（lower_single），留池	b
 them	24	23	1	lower_single	deferred	非书名形态（lower_single），留池	a\analytic-synthetic		
 truthmaker account	24	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	o\ontological-commitment		
 ASU	23	1	1	abbrev	deferred	非书名形态（abbrev），留池	n\nozick-political		
-Black Feminist Thought	23	10	3	title_case	in_catalog	书名形态（title_case）且在本库复现	a\africana-contemporary	术语员	2026-12-05
-Ennead	23	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\beauty	术语员	2026-12-05
-Habilitationsschrift	23	17	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	1\18thGerman-preKant	术语员	2026-12-05
-Heptaplus	23	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\agrippa-nettesheim	术语员	2026-12-05
-Histories	23	13	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\ancient-political	术语员	2026-12-05
+Black Feminist Thought	23	10	3	title_case	deferred	E2 2026-12-28 裁定：柯林斯著作；中译未核，留池（留池）	a\africana-contemporary		
+Ennead	23	9	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Enneads	b\beauty		
+Habilitationsschrift	23	17	1	single_cap	deferred	E2 2026-12-28 裁定：德语“教授资格论文”通称，非书名（留池）	1\18thGerman-preKant		
+Heptaplus	23	3	1	single_cap	deferred	E2 2026-12-28 裁定：皮科著作；中译未核，留池（留池）	a\agrippa-nettesheim		
+Histories	23	13	1	single_cap	deferred	E2 2026-12-28 裁定：歧义（波利比乌斯《通史》、亚里士多德《动物志》等）（留池）	a\ancient-political		
 III	23	20	1	abbrev	deferred	非书名形态（abbrev），留池	a\abner-burgos		
-LongAnima	23	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	i\ibn-rushd	术语员	2026-12-05
-Oration	23	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\agrippa-nettesheim	术语员	2026-12-05
-Per	23	9	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\anaxagoras	术语员	2026-12-05
+LongAnima	23	1	1	single_cap	deferred	E2 2026-12-28 裁定：伊本·鲁世德《论灵魂长注》缩写，中译未核（留池）	i\ibn-rushd		
+Oration	23	2	1	single_cap	registered	E2 2026-12-28 登记 TBX：Oration on the Dignity of Man / Oration（《论人的尊严》）	a\agrippa-nettesheim		
+Per	23	9	1	single_cap	deferred	E2 2026-12-28 裁定：缩写，待全名（留池）	a\anaxagoras		
 Plato’s Meno	23	12	2	person_like	deferred	非书名形态（person_like），留池	a\analysis.bib2		
-Purifications	23	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	e\empedocles	术语员	2026-12-05
+Purifications	23	2	1	single_cap	deferred	E2 2026-12-28 裁定：恩培多克勒著作；中译未核，留池（留池）	e\empedocles		
 SQML	23	1	1	abbrev	deferred	非书名形态（abbrev），留池	p\possibilism-actualism		
-Summa theol	23	4	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	a\arabic-islamic-influence	术语员	2026-12-05
+Summa theol	23	4	2	latin_work	registered	E2 2026-12-28 归并既有 TBX：Summa theologiae	a\arabic-islamic-influence		
 algebraic counterpart	23	3	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	l\logic-algebraic-propositional		
 ax	23	3	1	lower_single	deferred	非书名形态（lower_single），留池	a\analysis.s4		
 certain	23	21	1	lower_single	deferred	非书名形态（lower_single），留池	1\18thGerman-preKant		
@@ -792,11 +792,11 @@ subject-summing problem	23	3	2	lower_phrase	deferred	非书名形态（lower_phr
 tertium quid	23	8	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\aristotle		
 undefined	23	10	1	lower_single	deferred	非书名形态（lower_single），留池	d\disjunction		
 verbum	23	8	1	lower_single	deferred	非书名形态（lower_single），留池	c\crathorn		
-Antoniana	22	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	g\gomez-pereira	术语员	2026-12-05
-Athenaeum	22	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\aesthetics-19th-romantic	术语员	2026-12-05
+Antoniana	22	1	1	single_cap	deferred	E2 2026-12-28 裁定：戈麦斯·佩雷拉《安东尼娅·玛格丽塔》简称，中译未核（留池）	g\gomez-pereira		
+Athenaeum	22	5	1	single_cap	deferred	E2 2026-12-28 裁定：期刊名 Athenaeum；无通行汉译（留池）	a\aesthetics-19th-romantic		
 Conclusive reasons	22	12	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\artificial-intelligence.oscar		
-Content and Object	22	1	3	title_case	in_catalog	书名形态（title_case）且在本库复现	t\twardowski	术语员	2026-12-05
-De ente praedicamentali	22	2	3	latin_work	in_catalog	书名形态（latin_work）且在本库复现	a\alyngton	术语员	2026-12-05
+Content and Object	22	1	3	title_case	deferred	E2 2026-12-28 裁定：特瓦尔多夫斯基著作；中译未核，留池（留池）	t\twardowski		
+De ente praedicamentali	22	2	3	latin_work	deferred	E2 2026-12-28 裁定：威克利夫著作；中译未核，留池（留池）	a\alyngton		
 EH	22	3	1	abbrev	deferred	非书名形态（abbrev），留池	n\nietzsche-aesthetics		
 EM	22	3	1	abbrev	deferred	非书名形态（abbrev），留池	c\computational-linguistics		
 LFM	22	1	1	abbrev	deferred	非书名形态（abbrev），留池	w\wittgenstein-mathematics		
@@ -846,22 +846,22 @@ repetition rank	22	1	2	lower_phrase	deferred	非书名形态（lower_phrase）�
 restricted	22	21	1	lower_single	deferred	非书名形态（lower_single），留池	a\arrows-theorem		
 spiritual	22	19	1	lower_single	deferred	非书名形态（lower_single），留池	a\apriori		
 strictly prefers	22	6	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\arrows-theorem		
-Algebra der Logik	21	9	3	mixed_title	in_catalog	书名形态（mixed_title）且在本库复现	a\algebra-logic-tradition	术语员	2026-12-05
-Bergsonism	21	4	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\bergson	术语员	2026-12-05
-CommJohn	21	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	o\origen	术语员	2026-12-05
+Algebra der Logik	21	9	3	mixed_title	deferred	E2 2026-12-28 裁定：施罗德著作；中译未核，留池（留池）	a\algebra-logic-tradition		
+Bergsonism	21	4	1	single_cap	registered	E2 2026-12-28 登记 TBX：Bergsonism（《柏格森主义》）	b\bergson		
+CommJohn	21	1	1	single_cap	deferred	E2 2026-12-28 裁定：奥利金《约翰福音注》缩写，中译未核（留池）	o\origen		
 DI	21	9	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib3		
-De Gravitatione	21	5	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	d\descartes-works	术语员	2026-12-05
-De virtute morali	21	1	3	latin_work	in_catalog	书名形态（latin_work）且在本库复现	p\plutarch	术语员	2026-12-05
-Dialoghi	21	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\abrabanel	术语员	2026-12-05
+De Gravitatione	21	5	2	latin_work	deferred	E2 2026-12-28 裁定：牛顿著作；中译未核，留池（留池）	d\descartes-works		
+De virtute morali	21	1	3	latin_work	deferred	E2 2026-12-28 裁定：普鲁塔克《论道德德性》；中译未核，留池（留池）	p\plutarch		
+Dialoghi	21	1	1	single_cap	deferred	E2 2026-12-28 裁定：阿布拉巴内尔《爱情对话》；中译未核，留池（留池）	a\abrabanel		
 Examples	21	12	1	struct_cap	deferred	非书名形态（struct_cap），留池	a\algebra		
 Gas knob	21	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	c\causal-models		
-Intimations	21	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\al-baghdadi	术语员	2026-12-05
-Jus In Bello	21	4	3	title_case	in_catalog	书名形态（title_case）且在本库复现	j\justice-global	术语员	2026-12-05
-Letter concerning Toleration	21	5	3	title_case	in_catalog	书名形态（title_case）且在本库复现	b\burke	术语员	2026-12-05
-Letters for the Advancement	21	2	4	title_case	in_catalog	书名形态（title_case）且在本库复现	h\herder	术语员	2026-12-05
+Intimations	21	3	1	single_cap	deferred	E2 2026-12-28 裁定：苏赫拉瓦迪 al-Talwīḥāt；中译未核，留池（留池）	a\al-baghdadi		
+Jus In Bello	21	4	3	title_case	deferred	E2 2026-12-28 裁定：战争法原则名，非书名（留池）	j\justice-global		
+Letter concerning Toleration	21	5	3	title_case	registered	E2 2026-12-28 登记 TBX：Letter concerning Toleration（《论宗教宽容：致友人的一封信》）	b\burke		
+Letters for the Advancement	21	2	4	title_case	deferred	E2 2026-12-28 裁定：赫尔德《促进人性书简》；中译未核，留池（留池）	h\herder		
 MW	21	2	1	abbrev	deferred	非书名形态（abbrev），留池	c\copernicus		
-Questions	21	19	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\arabic-islamic-religion	术语员	2026-12-05
-Tim	21	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\ancient-soul	术语员	2026-12-05
+Questions	21	19	1	single_cap	deferred	E2 2026-12-28 裁定：歧义（伊本·鲁世德等）；待全名（留池）	a\arabic-islamic-religion		
+Tim	21	7	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Timaeus	a\ancient-soul		
 aitia	21	10	1	lower_single	deferred	非书名形态（lower_single），留池	a\action		
 alive	21	10	1	lower_single	deferred	非书名形态（lower_single），留池	a\analytic-synthetic		
 aporiai	21	10	1	lower_single	deferred	非书名形态（lower_single），留池	a\aristotle-commentators		
@@ -905,30 +905,30 @@ suppositio	21	10	1	lower_single	deferred	非书名形态（lower_single），留
 transitive verb	21	9	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\associationist-thought		
 unless	21	19	1	lower_single	deferred	非书名形态（lower_single），留池	a\alternative-possibilities		
 voluntary	21	16	1	lower_single	deferred	非书名形态（lower_single），留池	a\aesthetics-18th-german		
-Abstractiones	20	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	r\richard-sophister	术语员	2026-12-05
-Anti-Oedipus	20	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	d\deleuze	术语员	2026-12-05
+Abstractiones	20	2	1	single_cap	deferred	E2 2026-12-28 裁定：理查德·索菲斯特著作；中译未核，留池（留池）	r\richard-sophister		
+Anti-Oedipus	20	3	1	single_cap	registered	E2 2026-12-28 登记 TBX：Anti-Oedipus（《反俄狄浦斯：资本主义与精神分裂（卷一）》）	d\deleuze		
 CBF	20	1	1	abbrev	deferred	非书名形态（abbrev），留池	p\possibilism-actualism		
-Da-sein	20	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	g\gadamer-aesthetics	术语员	2026-12-05
-De Finibus	20	11	2	latin_work	in_catalog	书名形态（latin_work）且在本库复现	a\ancient-political	术语员	2026-12-05
-Dhammas	20	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\abhidharma	术语员	2026-12-05
-Enn	20	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	f\freedom-ancient	术语员	2026-12-05
-EpiMeta	20	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	i\ibn-rushd	术语员	2026-12-05
+Da-sein	20	3	1	single_cap	deferred	E2 2026-12-28 裁定：海德格尔术语（此在），非书名（留池）	g\gadamer-aesthetics		
+De Finibus	20	11	2	latin_work	deferred	E2 2026-12-28 裁定：西塞罗《论目的》；中译未核，留池（留池）	a\ancient-political		
+Dhammas	20	2	1	single_cap	deferred	E2 2026-12-28 裁定：巴利语术语（法），非书名（留池）	a\abhidharma		
+Enn	20	5	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：Enneads	f\freedom-ancient		
+EpiMeta	20	1	1	single_cap	deferred	E2 2026-12-28 裁定：伊本·鲁世德《形而上学撮要》缩写，中译未核（留池）	i\ibn-rushd		
 FO	20	2	1	abbrev	deferred	非书名形态（abbrev），留池	a\analysis.bib5		
-Fable	20	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	e\emotions-17th18th.LD6Shaftesbury	术语员	2026-12-05
-Fu	20	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\chinese-change.appendix	术语员	2026-12-05
-Habilitation	20	15	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\benjamin	术语员	2026-12-05
-Journey	20	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	b\bonaventure	术语员	2026-12-05
+Fable	20	2	1	single_cap	registered	E2 2026-12-28 归并既有 TBX：The Fable of the Bees	e\emotions-17th18th.LD6Shaftesbury		
+Fu	20	7	1	single_cap	deferred	E2 2026-12-28 裁定：卦名“復”拼音，非书名（留池）	c\chinese-change.appendix		
+Habilitation	20	15	1	single_cap	deferred	E2 2026-12-28 裁定：德语“教授资格论文”通称，非书名（留池）	b\benjamin		
+Journey	20	5	1	single_cap	deferred	E2 2026-12-28 裁定：波那文图拉《心灵朝向上帝的旅程》简称；中译待核（留池）	b\bonaventure		
 Leibniz congruence	20	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	l\logic-algebraic-propositional		
 Logica parva	20	6	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	a\aristotelianism-renaissance		
-Ma’amar Yiqqawu ha-Mayim	20	1	3	mixed_title	in_catalog	书名形态（mixed_title）且在本库复现	t\tibbon	术语员	2026-12-05
-Modest Physical CTT	20	1	3	title_case	in_catalog	书名形态（title_case）且在本库复现	c\computation-physicalsystems	术语员	2026-12-05
+Ma’amar Yiqqawu ha-Mayim	20	1	3	mixed_title	deferred	E2 2026-12-28 裁定：蒂邦著作；中译未核，留池（留池）	t\tibbon		
+Modest Physical CTT	20	1	3	title_case	deferred	E2 2026-12-28 裁定：论题短语（物理 CTT 弱式），非书名（留池）	c\computation-physicalsystems		
 One-Dimensional Man	20	4	2	person_like	deferred	非书名形态（person_like），留池	a\aesthetics-critical-theory		
-Physiologia	20	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\campanella	术语员	2026-12-05
+Physiologia	20	5	1	single_cap	deferred	E2 2026-12-28 裁定：德谢纳著作；中译未核，留池（留池）	c\campanella		
 Requisite determination	20	1	2	lower_phrase	deferred	非书名形态（lower_phrase），留池	d\determinate-determinables		
-Roe	20	2	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	c\constitutionalism	术语员	2026-12-05
+Roe	20	2	1	single_cap	deferred	E2 2026-12-28 裁定：判例名 Roe（Roe v. Wade），非书名（留池）	c\constitutionalism		
 Rule RB	20	2	2	person_like	deferred	非书名形态（person_like），留池	l\logic-inductive.appendix4		
 SH	20	3	1	abbrev	deferred	非书名形态（abbrev），留池	c\causation-counterfactual		
-Scriptum	20	5	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\auriol	术语员	2026-12-05
+Scriptum	20	5	1	single_cap	deferred	E2 2026-12-28 裁定：奥里奥尔《箴言书注》版本名，非独立书名（留池）	a\auriol		
 Sensibilism	20	1	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	k\kant-conceptualism	术语员	2026-12-05
 Sosein	20	3	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	f\fictional-entities	术语员	2026-12-05
 Step	20	7	1	single_cap	in_catalog	书名形态（single_cap）且在本库复现	a\atonement	术语员	2026-12-05
