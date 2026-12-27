@@ -61,6 +61,7 @@ fn jobs() -> Vec<Job> {
         ("python-zero", |root| crate::checks::python_zero::run(root)),
         ("toc-titles", |root| crate::checks::toc_titles::run(root)),
         ("xref", crate::xref::run),
+        ("golden", crate::golden::gate),
     ]
 }
 
@@ -139,6 +140,7 @@ pub fn gates() -> Vec<(&'static str, &'static str, &'static str)> {
         ),
         ("toc-titles", "目录标题与 P11 影子", "state/sep check toc-titles"),
         ("xref", "多语种译本对照归档", "state/sep check xref"),
+        ("golden", "黄金回放（--all）", "state/sep check golden"),
     ]
 }
 
@@ -232,9 +234,19 @@ mod tests {
         // 073-A2.6 验收：`--all` 作业表与 `--list-gates` 键集合一致。
         let job_keys = sorted_keys(jobs().iter().map(|(name, _)| *name));
         let gate_keys = sorted_keys(gates().iter().map(|(key, _, _)| *key));
-        assert_eq!(job_keys.len(), 29, "29 门方案");
-        assert_eq!(gate_keys.len(), 29, "29 门方案");
+        assert_eq!(job_keys.len(), 30, "30 门方案");
+        assert_eq!(gate_keys.len(), 30, "30 门方案");
         assert_eq!(job_keys, gate_keys);
+    }
+
+    #[test]
+    fn golden_gate_is_registered() {
+        // ADR-0135：黄金回放入门禁矩阵，本地 `--all` 与 CI 同源。
+        let env = list_gates();
+        let items = env.data["include"].as_array().expect("include 数组");
+        let gate = items.iter().find(|it| it["key"] == "golden").expect("含 golden 门");
+        assert_eq!(gate["name"], "黄金回放（--all）");
+        assert_eq!(gate["run"], "state/sep check golden");
     }
 
     #[test]

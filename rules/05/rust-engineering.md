@@ -37,7 +37,7 @@
 
 **R4.1** CI 应跑 `cargo fmt --all -- --check`、`cargo build --release --locked`、`cargo test --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、`cargo doc --no-deps`（`RUSTDOCFLAGS=-D warnings`）。
 **R4.2** `unsafe` 应一律禁止；crate 级 `#![forbid(unsafe_code)]`、`[workspace.lints.rust] unsafe_code = "forbid"` 与 CI 的 `-D unsafe_code` 应同时存在。
-**R4.3** 行为变更应先有黄金／差分／性质测试；`sep golden --all` 应为 31/31 或在变更说明中逐项登记。
+**R4.3** 行为变更应先有黄金／差分／性质测试；`sep golden --all` 应全绿（活档全过，退役逐项登记理由），自 2026-12-27 起并入门禁 `sep check golden`（`--list-gates` 第 30 项，ADR-0135）；新增根级目录或迁移冻结面时，应逐个核对检查器的遍历排除表。
 **R4.4** release 二进制应 ≤10 MB；超出应以 `cargo bloat` 报告并给出裁剪方案，不应静默放宽预算。
 - owner：§4；判定器：Rust CI、`sep golden --all`、`results/t065-bloat.md`；偏离出口：ADR。
 

@@ -271,6 +271,8 @@ pub enum CheckCommand {
     PythonZero,
     /// 目录标题层独立复算（073-A3.6：P1–P8／P11／P13／P14）
     TocTitles,
+    /// 黄金回放门禁（等价 `sep golden --all`；ADR-0135）
+    Golden,
     /// 本地可选 TBX parity（073-B3 T048；不在 --list-gates／CI 矩阵）
     TermbaseParity,
 }
@@ -622,6 +624,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::CatalogNetwork { gate } => crate::checks::catalog_network::run(root, gate),
                     CheckCommand::PythonZero => crate::checks::python_zero::run(root),
                     CheckCommand::TocTitles => crate::checks::toc_titles::run(root),
+                    CheckCommand::Golden => crate::golden::gate(root),
                     CheckCommand::Xref => crate::xref::run(root),
                     CheckCommand::TermbaseParity => crate::termbase::local_parity(root),
                 },

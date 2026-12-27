@@ -15,17 +15,40 @@ use crate::{Cli, Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelo
 use clap::Parser;
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
+use std::cell::Cell;
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::{Path, PathBuf};
-use std::sync::atomic::{AtomicBool, Ordering};
 use std::time::{Duration, Instant};
 
-/// 回放中标志：检查器据此跳过会污染工作树的清单写盘（只验 stdout 视图）。
-static REPLAYING: AtomicBool = AtomicBool::new(false);
+thread_local! {
+    /// 回放中标志：检查器据此跳过会污染工作树的清单写盘（只验 stdout 视图）。
+    /// 须线程局部：`check --all` 并行时，黄金作业不得让同进程其他线程上的门禁误判“回放中”。
+    static REPLAYING: Cell<bool> = const { Cell::new(false) };
+}
 
 pub(crate) fn replaying() -> bool {
-    REPLAYING.load(Ordering::Relaxed)
+    REPLAYING.with(|flag| flag.get())
+}
+
+/// `sep check golden`（门禁形态，ADR-0135）：等价 `golden --all`，并入 `check --all`
+/// 与 CI 矩阵，使本地门禁与 CI 同源。失败案例列成错误诊断，让 `--all` 的红灯条目
+/// 自解释；退役案例不计失败（见 [`run`]）。
+pub fn gate(root: &Path) -> Envelope {
+    let mut envelope = run(root, None, true, false, false);
+    envelope.command = "check.golden".to_string();
+    let failed: Vec<&str> = envelope.data["results"]
+        .as_array()
+        .into_iter()
+        .flatten()
+        .filter(|r| r["ok"] == json!(false))
+        .filter_map(|r| r["case"].as_str())
+        .collect();
+    if !failed.is_empty() {
+        let message = format!("{} 例黄金案例失败：{}", failed.len(), failed.join("、"));
+        envelope = envelope.with_errors(vec![Diagnostic::error("E_GOLDEN_FAILED", message)]);
+    }
+    envelope
 }
 
 #[derive(Debug, Deserialize)]
@@ -260,6 +283,13 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     if argv.first().is_some_and(|a| a == "golden") {
         return fail(name, true, vec!["sep_command 不得递归调用 golden".into()]);
     }
+    if argv.first().is_some_and(|a| a == "check") && argv.get(1).is_some_and(|a| a == "golden" || a == "--all") {
+        return fail(
+            name,
+            true,
+            vec!["sep_command 不得经 check 回调 golden 或 --all（递归）".into()],
+        );
+    }
     if meta.env.as_ref().is_some_and(|env| !env.is_empty()) {
         return fail(name, true, vec!["sep_command 带 env，进程内回放不支持".into()]);
     }
@@ -314,9 +344,9 @@ fn parse_and_run(root: &Path, argv: &[String]) -> Result<Envelope, String> {
     args.extend(argv.iter().cloned());
     args.push("--json".to_string());
     let cli = Cli::try_parse_from(&args).map_err(|e| format!("sep_command 解析失败：{e}"))?;
-    REPLAYING.store(true, Ordering::Relaxed);
+    REPLAYING.with(|flag| flag.set(true));
     let result = crate::run(cli.command, root);
-    REPLAYING.store(false, Ordering::Relaxed);
+    REPLAYING.with(|flag| flag.set(false));
     Ok(result)
 }
 
@@ -574,5 +604,68 @@ mod tests {
         let one = run(&guard.0, Some("gone"), false, false, false);
         assert_eq!(one.exit_code, EXIT_INPUT_MISSING);
         assert!(one.errors.iter().any(|e| e.code == "E_GOLDEN_RETIRED"), "{one:?}");
+    }
+
+    #[test]
+    fn replaying_flag_is_thread_local() {
+        // `check --all` 并行时，黄金作业置位的标志不得让其他线程上的门禁误判“回放中”
+        // （否则 `check terms` 会随调度时机漏写报表）。
+        REPLAYING.with(|flag| flag.set(true));
+        let other_thread = std::thread::spawn(replaying).join().unwrap();
+        assert!(replaying(), "本线程应读到已置位");
+        REPLAYING.with(|flag| flag.set(false));
+        assert!(!other_thread, "其他线程不应读到置位");
+        assert!(!replaying());
+    }
+
+    #[test]
+    fn gate_is_red_on_failed_case_and_green_when_retired() {
+        // 升门四件套的红→绿演练：未映射案例使门禁红；显式退役不计失败、门禁绿。
+        let guard = TempDirGuard(temp_root("golden-gate"));
+        let case_dir = guard.0.join("tools/golden/cases/unmapped");
+        std::fs::create_dir_all(&case_dir).expect("建案例目录");
+        let mut meta = json!({"name": "unmapped"});
+        std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+
+        let red = gate(&guard.0);
+        assert_eq!(red.exit_code, EXIT_VIOLATION, "{red:?}");
+        assert_eq!(red.command, "check.golden");
+        assert!(
+            red.errors
+                .iter()
+                .any(|e| e.code == "E_GOLDEN_FAILED" && e.message.contains("unmapped")),
+            "{red:?}"
+        );
+
+        meta["retired"] = json!(true);
+        meta["retire_reason"] = json!("单测夹具：未映射案例");
+        std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+        let green = gate(&guard.0);
+        assert_eq!(green.exit_code, EXIT_OK, "{green:?}");
+        assert!(green.errors.is_empty(), "{green:?}");
+    }
+
+    #[test]
+    fn replay_rejects_check_golden_and_check_all_recursion() {
+        // 黄金进门禁后，案例若回调 `check golden` 或 `check --all` 会无限递归；
+        // 回放器须显式失败，不得静默跳过。
+        let guard = TempDirGuard(temp_root("golden-recursion"));
+        for (name, argv) in [
+            ("via-gate", vec!["check", "golden"]),
+            ("via-all", vec!["check", "--all"]),
+        ] {
+            let case_dir = guard.0.join("tools/golden/cases").join(name);
+            std::fs::create_dir_all(&case_dir).expect("建案例目录");
+            let meta = json!({"name": name, "sep_command": argv});
+            std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+        }
+        let env = run(&guard.0, None, true, false, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{env:?}");
+        let results = env.data["results"].as_array().expect("results 数组");
+        assert_eq!(results.len(), 2);
+        for r in results {
+            assert_eq!(r["ok"], json!(false), "{r}");
+            assert!(r["failures"][0].as_str().unwrap().contains("递归"), "{r}");
+        }
     }
 }

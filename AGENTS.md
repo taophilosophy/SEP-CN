@@ -35,12 +35,12 @@
 开工（每会话按序做完）：
 
 0. **方向确认**：按 `rules/08-intent-first.md` 复述用户到底要什么，写清目标、非目标与验收判据；含糊先问不猜，禁止猜着做；动笔前按 `rules/08` §13 筛查适用标准文献（知难行易的重要体现，ADR-0042）；**若本轮采用新手段（新脚本／新工具链／新写回流程），先按 §10 列试金石件（≥3）并写入方向声明**。
-1. **基点核对**：`git log --oneline -5`、`git status`；开工先 `sep sync pull`（判弃自检实拦，ADR-0028；T068 已迁），落后不干活。双机克隆任一机可做全部工作（定岗取消，ADR-0066 收编 2026-11-16 裁定）。
+1. **基点核对**：`git log --oneline -5`、`git status`；开工先 `sep sync pull`（判弃自检实拦，ADR-0028；T068 已迁），落后不干活。双机克隆任一机可做全部工作（定岗取消，ADR-0066 收编 2026-11-16 裁定）。**查 CI**（ADR-0135）：`gh run list --branch main --limit 8` 看 main 最近一次“Rust 内核（sep-core）”与“仓库一致性门禁（矩阵）”的结论，main 红则先修红再做新工作；把红项归因为“非本次引入”时须同时登记承接人与复核点，不得只写“以 CI 为准”。
 2. **读规则地图**：`rules/README.md` 的规则地图与快速判例。
-3. **跑门禁**：`sep check --all`（门禁清单以 `--list-gates` 为准，应全绿；本文件不复制项数）。涉及 Rust 时另跑 `cd sep-core && cargo test --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、`cargo deny check`；`sep check --list-gates` 是 CI 矩阵唯一事实源。
+3. **跑门禁**：`sep check --all`（门禁清单以 `--list-gates` 为准，应全绿；本文件不复制项数）。涉及 Rust 时另跑 `cd sep-core && cargo test --locked`、`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`、`cargo deny check`；`sep check --list-gates` 是 CI 矩阵唯一事实源。改过 Rust 源码或新增门禁后须先重建二进制再跑（旧二进制看不见新门）；`--all` 含 `golden` 门（黄金回放，ADR-0135）。
 4. **看进度与任务**：`zh/PROGRESS.md`、`sep task show <slug>`。
 
-收工：复跑相关检查器；相关文件提交并推送（中文一行信息；提交即推，ADR-0059）；`git log origin/main..main` 为空；不留半成品。推送后站点更新走壳仓触发（ADR-0064，2026-12-26 按实际链路校正）：壳仓 `deploy.yml` 的定时档每 6 小时（UTC 00:17／06:17／12:17／18:17）开 320 分钟窗口、每 5 分钟轮询 `docs` 与 `themes/zola-sep` 子模块远端 `main`，有新指针才提交（`[skip ci]`）并先跑质量前置（`quality.yml`）再构建部署；手动两档 `gh workflow run -R taophilosophy/taophilosophy.github.io deploy.yml`（默认 `sync_docs=true`＝先拉取上游再构建；`-F sync_docs=false`＝不动指针按当前指针重建成站）；壳仓 `push main` 也会先过质量前置再部署触发提交（push 不再顺手拉上游）；`deploy_bump` 未恢复。
+收工：复跑相关检查器；相关文件提交并推送（中文一行信息；提交即推，ADR-0059）；`git log origin/main..main` 为空；不留半成品。**新增根级目录、迁移冻结面或改检查器遍历范围的提交，推送前必跑 `sep check --all`（含 `golden` 门），推送后核对远端 CI 结论**（ADR-0135）。推送后站点更新走壳仓触发（ADR-0064，2026-12-26 按实际链路校正）：壳仓 `deploy.yml` 的定时档每 6 小时（UTC 00:17／06:17／12:17／18:17）开 320 分钟窗口、每 5 分钟轮询 `docs` 与 `themes/zola-sep` 子模块远端 `main`，有新指针才提交（`[skip ci]`）并先跑质量前置（`quality.yml`）再构建部署；手动两档 `gh workflow run -R taophilosophy/taophilosophy.github.io deploy.yml`（默认 `sync_docs=true`＝先拉取上游再构建；`-F sync_docs=false`＝不动指针按当前指针重建成站）；壳仓 `push main` 也会先过质量前置再部署触发提交（push 不再顺手拉上游）；`deploy_bump` 未恢复。
 
 ## 硬约束速览
 

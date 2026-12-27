@@ -6,6 +6,8 @@
 
 ### Added
 
+- `sep check golden`（ADR-0135，2026-12-27）：黄金回放入门禁矩阵（`--list-gates` 30 项），本地 `sep check --all` 与 CI 同源；回放标志改线程局部（`--all` 并行时不影响其他门的报表写盘），案例回调 `check golden`／`check --all` 显式失败。
+- 规程（ADR-0135）：开工查 main 最近 CI 结论、红则先修红；新增根级目录、迁移冻结面或改检查器后推送前必跑 `sep check --all`（`AGENTS.md` 开工与收工、`rules/05/ci-workflows.md`、`rules/05/rust-engineering.md` R4.3）。
 - 070 W6：根 workspace、`sep-core` lib＋bin 结构、统一 profiles／lints／dependencies（ADR-0108）。
 - 070 W6：标准登记册新增软件工程与供应链安全域；登记 SPDX 3.0.1 与 ISO/IEC 5962:2021（C68／C69）。
 - 070 W6：结构、工具链、依赖与供应链、缓存与产物治理 4 份 ADR（0108–0111）。
