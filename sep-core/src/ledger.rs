@@ -197,12 +197,13 @@ fn placeholder_tokens(s: &str) -> Vec<String> {
     let bytes = s.as_bytes();
     let mut i = 0;
     while i + 1 < bytes.len() {
-        if bytes[i] == b'[' && bytes[i + 1] == b'[' {
-            if let Some(end) = s[i..].find("]]") {
-                out.push(s[i..i + end + 2].to_string());
-                i += end + 2;
-                continue;
-            }
+        if bytes[i] == b'['
+            && bytes[i + 1] == b'['
+            && let Some(end) = s[i..].find("]]")
+        {
+            out.push(s[i..i + end + 2].to_string());
+            i += end + 2;
+            continue;
         }
         i += 1;
     }
