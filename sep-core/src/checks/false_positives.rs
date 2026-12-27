@@ -147,7 +147,10 @@ mod tests {
     use std::fs;
 
     fn root_with(entries: &str) -> std::path::PathBuf {
-        let root = std::env::temp_dir().join(format!("sep-fp-{}-{}", std::process::id(), rand_suffix()));
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static SEQ: AtomicU64 = AtomicU64::new(0);
+        let seq = SEQ.fetch_add(1, Ordering::Relaxed);
+        let root = std::env::temp_dir().join(format!("sep-fp-{}-{}-{}", std::process::id(), seq, rand_suffix()));
         let _ = fs::remove_dir_all(&root);
         fs::create_dir_all(root.join("tools/data")).expect("dir");
         fs::write(
