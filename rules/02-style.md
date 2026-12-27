@@ -152,6 +152,10 @@
 * **前饰后饰与“最……之一”**：长修饰语后饰成开放句（“一个长得像你兄弟说话也像他的陌生男人”→“一个陌生男人，长得像你兄弟，说话也像他”）；“最伟大的……之一”“作为……之一的”多为蛇足（余光中判例 27/28 句），真枚举语境（竹林七贤之一）保留。
 * **被动字谱**：被动义不止“被”——受／遭／挨／给／教／让／任按语义取用（“受难→遇害→挨打→遭殃→为人所重”），不套一字公式。
 
+### 去欧化语义轴核对单（D-1…D-16，ADR-0139）
+
+用户 2026-12-27 裁定（Q5／Q7）：**不新增正则去欧化候选器**；语义类条款以“强提示词＋逐轴结构化核对单＋正文哈希绑定门禁”落地，语义终裁仍归人（ADR-0070），不得以关键词命中数直接判错或机械替换。轴表与判据全文见 `specs/060-six-axis-quality-gates/checklists/q3-grammar.md` §3.2；每轴须给出 `verdict ∈ {pass, fixed, waived, false-positive, not-applicable}`、`reviewer`、`evidence`，并与正文 `text_sha256` 绑定。`sep check prose` 既有模式只作初筛（覆盖表格译文与脚注译文；排除书目照录、代码、公式、直引）；`sep audit grammar --gate` 校字段与哈希。同类误报两次入 `tools/data/inspection-false-positives.json`（版本化）。
+
 ## 检查
 
 * 本地预检：`sep check style <路径>...`（规则：curly-quotes、quote-spacing、bold-spacing、cjk-spacing、no-html、no-text-fence、no-asciiart、italic-cjk；输出 JSON，退出码 0 为无问题）。
