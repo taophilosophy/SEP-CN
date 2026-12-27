@@ -508,6 +508,7 @@
 - 兼容性：新增。
 - 风险：行号 `<td>` 布局在窄屏溢出——已有宽表键盘滚动兜底，但需实测。
 - 验收：fixture `linenos` 代码块截图与滚动。
+- **实施结果（2026-12-27，补登为 T-36）**：本条是 086 里唯一未映射成任务的建议（原先只在建议书有）。**实测推翻本条第三节的假设**：Zola 0.23.6 的 giallo **已原生输出行号**（`<span aria-hidden="true" class="giallo-ln"> 98</span>`），且**自带前导空格按位数补齐**（`linenostart=98` → `" 98"`／`" 99"`／`"100"`，右缘天然对齐），并非"CSS 要从零造行号"；`hl_lines` 的 `.z-l-hl` 背景也由 giallo 提供。因此主题侧只补三件（`static/css/components.css` 的 `.giallo-ln` 规则）：`user-select: none`（复制代码不带走行号）、右侧一道 hairline、颜色取 `--sep-text-muted`。**两处反向实测**：再做 `text-align: right` 会与空格补齐互相打架；`display: block` 会让 `<pre>` 里 `.giallo-l` 之间的换行符各多占一行空行。`data_attr_position` 一项早由 T-05 完成（演示站 `"pre"`）。验收落地：F28 夹具 6 断言；`docs/reference.md` 补写法与两条注意（行号随行横向滚动、`hl_lines` 按块内序号数）。主题 `1b60b2f`。
 
 ### 5.3 P2（中期，需用户裁定）
 
