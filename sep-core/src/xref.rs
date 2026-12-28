@@ -678,6 +678,22 @@ fn audit_src_manifest(root: &Path, violations: &mut Vec<String>) {
             } else if !join_rel(root, rel).is_file() {
                 violations.push(format!("{tag}: path 指向的文件不存在 `{rel}`"));
             } else {
+                // 盘上文件被改／截断的检测：manifest 有 norm_sha256 即复算比对。
+                // 历史 255 行无 norm_sha256（旧抓取批次），暂无基准哈希可比，保留原样。
+                let expected = text_of(&v, "norm_sha256");
+                if !expected.is_empty() {
+                    match std::fs::read(join_rel(root, rel)) {
+                        Ok(bytes) => {
+                            let actual = crate::hex_lower(Sha256::digest(&bytes));
+                            if actual != expected {
+                                violations.push(format!(
+                                    "{tag}: 文件 SHA-256 与 manifest.norm_sha256 不符（盘上被改或截断）`{rel}`"
+                                ));
+                            }
+                        }
+                        Err(e) => violations.push(format!("{tag}: 读 `{rel}` 失败：{e}")),
+                    }
+                }
                 listed.insert(rel.to_string(), id.to_string());
             }
         } else if !rel.is_empty() {
@@ -898,6 +914,12 @@ fn load_src_manifest(root: &Path) -> Vec<Value> {
 
 /// `sep xref src-fetch`：按指定归档版次抓取并标准化（幂等；raw HTML 不落盘）。
 pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool) -> Envelope {
+    if let Some(bad) = slugs.iter().find(|s| !crate::slug::is_valid(s)) {
+        return Envelope::new("xref.src-fetch", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_XREF_SLUG",
+            format!("非法 slug: {bad:?}（仅 ASCII 字母数字、-、_，非空且不以 - 开头）"),
+        )]);
+    }
     let Some(edition) = norm_edition(edition_raw) else {
         return Envelope::new("xref.src-fetch", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
             "E_XREF_EDITION",
@@ -959,6 +981,11 @@ pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool
             continue;
         }
         let rel = format!("{SRC_PREFIX}{}/{slug}.jsonl", edition_dir(&edition));
+        let target = join_rel(root, &rel);
+        if !target.starts_with(root.join(SRC_PREFIX)) {
+            failed.push(json!({"slug": slug, "error": format!("路径越界（须在 {SRC_PREFIX} 下）：{rel}")}));
+            continue;
+        }
         let mut text = String::new();
         for p in &paras {
             text.push_str(&serde_json::to_string(p).unwrap());
@@ -970,6 +997,10 @@ pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool
         // 抽取器版本（`SRC_PARSER_REV`）必须参与判据，否则改进抽取逻辑后旧产物
         // 会被错判为「已是最新」而永不重生成（2026-12-24 metaphysics 判例：
         // 修好 `li` 节标题识别后仍被 skipped）。
+        // 盘上文件还须复算 SHA-256 等于 manifest.norm_sha256（防被改／截断后误跳）。
+        let disk_sha_ok = std::fs::read(&target)
+            .map(|b| crate::hex_lower(Sha256::digest(&b)) == norm_sha)
+            .unwrap_or(false);
         let id = format!("src:{slug}");
         let already = manifest.iter().find(|m| {
             text_of(m, "id") == id
@@ -977,17 +1008,28 @@ pub fn src_fetch(root: &Path, slugs: &[String], edition_raw: &str, dry_run: bool
                 && text_of(m, "raw_sha256") == raw_sha
                 && text_of(m, "parser_rev") == SRC_PARSER_REV
                 && text_of(m, "path") == rel
-                && join_rel(root, &rel).is_file()
+                && text_of(m, "norm_sha256") == norm_sha
+                && disk_sha_ok
         });
         if already.is_some() {
             skipped.push(slug.clone());
             continue;
         }
         if !dry_run {
-            if let Some(dir) = root.join(&rel).parent() {
-                let _ = std::fs::create_dir_all(dir);
+            if let Some(dir) = target.parent()
+                && let Err(e) = std::fs::create_dir_all(dir)
+            {
+                failed.push(json!({"slug": slug, "error": format!("建 {} 失败：{e}", dir.display())}));
+                continue;
             }
-            if let Err(e) = std::fs::write(join_rel(root, &rel), &text) {
+            if let Some(dir) = target.parent()
+                && let (Ok(root_canon), Ok(dir_canon)) = (root.canonicalize(), dir.canonicalize())
+                && !dir_canon.starts_with(&root_canon)
+            {
+                failed.push(json!({"slug": slug, "error": format!("路径越界（须在仓库根内）：{rel}")}));
+                continue;
+            }
+            if let Err(e) = std::fs::write(&target, &text) {
                 failed.push(json!({"slug": slug, "error": format!("写 {rel} 失败：{e}")}));
                 continue;
             }
@@ -1347,7 +1389,9 @@ pub fn quality_recompute(root: &Path, items: &[String], dry_run: bool) -> Envelo
         replaced.push(item_id.clone());
     }
 
-    if !dry_run && !new_quality.is_empty() {
+    // 守卫按 `replaced`（而非 `new_quality`）判：本次重算问题数为 0 时也要写回，
+    // 否则旧 quality 中该 item 的过时问题行会残留，两表脱钩。
+    if !dry_run && !replaced.is_empty() {
         let qpath = root.join("baseline/xref/align/quality.jsonl");
         let qexisting: Vec<Value> = std::fs::read_to_string(&qpath)
             .ok()
@@ -1750,7 +1794,8 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
     }
 
     // 质量标记写回：与 align 同步替换该 item 旧行（F1：两表同源同派生）。
-    if !dry_run && !new_quality.is_empty() {
+    // 即使本次重算问题数为 0，只要该 item 已替换（`replaced`），仍须写回以清旧行。
+    if !dry_run && !replaced.is_empty() {
         let qpath = root.join("baseline/xref/align/quality.jsonl");
         let qexisting: Vec<Value> = std::fs::read_to_string(&qpath)
             .ok()
@@ -2251,27 +2296,29 @@ fn dim_completeness(
 }
 
 /// 维度三／四：术语（15）与人名（10）一致性——`lex-tbx.jsonl` 的 `verdict=tbx-conflict-high`
-/// 条数（`zh_quality=clean` 切片）。
-fn dim_tbx(name: &'static str, kind: &str, weight: f64, per: f64, lex_rows: &[Value], has_lex: bool) -> DimScore {
-    if !has_lex {
+/// 条数（`zh_quality=clean` 切片）。按 `kind` 判该维是否有数据源：只有 person 行时
+/// terminology 仍须按不可算处理，不得拿空切片当“0 冲突=满分”。
+fn dim_tbx(name: &'static str, kind: &str, weight: f64, per: f64, lex_rows: &[Value]) -> DimScore {
+    let kind_rows: Vec<&Value> = lex_rows.iter().filter(|r| text_of(r, "kind") == kind).collect();
+    if kind_rows.is_empty() {
         return DimScore::absent(
             name,
             weight,
-            "来源：lex-tbx.jsonl 无该条记录（该语种不做 TBX 交叉，§16／Q19）".to_string(),
-            "lex-tbx.jsonl 无该条记录，冲突率不可算",
+            format!("来源：lex-tbx.jsonl 无该条 {kind} 记录（该语种不做 TBX 交叉，§16／Q19）"),
+            format!("lex-tbx.jsonl 无该条 {kind} 记录，冲突率不可算"),
         );
     }
-    let conflicts: Vec<&Value> = lex_rows
+    let conflicts = kind_rows
         .iter()
-        .filter(|r| text_of(r, "kind") == kind)
+        .copied()
         .filter(|r| text_of(r, "zh_quality") == "clean")
         .filter(|r| text_of(r, "verdict") == "tbx-conflict-high")
-        .collect();
-    let n = conflicts.len() as f64;
+        .count();
+    let n = conflicts as f64;
     let score = (weight - n * per).max(0.0);
-    let clean_n = lex_rows
+    let clean_n = kind_rows
         .iter()
-        .filter(|r| text_of(r, "kind") == kind)
+        .copied()
         .filter(|r| text_of(r, "zh_quality") == "clean")
         .count();
     DimScore::new(
@@ -2515,8 +2562,8 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
             &quality_rows,
             archive_text.as_deref(),
         ),
-        dim_tbx("terminology", "term", 15.0, 1.5, &lex_rows, !lex_rows.is_empty()),
-        dim_tbx("persons", "person", 10.0, 2.0, &lex_rows, !lex_rows.is_empty()),
+        dim_tbx("terminology", "term", 15.0, 1.5, &lex_rows),
+        dim_tbx("persons", "person", 10.0, 2.0, &lex_rows),
         dim_structure(&align_rows, !align_rows.is_empty()),
         dim_scholarly_note(archive_text.as_deref().unwrap_or(""), &lang, archive_text.is_some()),
         dim_edition_traceability(it, root),
@@ -3770,5 +3817,145 @@ mod tests {
         // 文字改动必须变哈希
         let c = a.replace("- b", "- c");
         assert_ne!(norm_hash(a), norm_hash(&c));
+    }
+
+    // — K3 第二批：路径越界／哈希幂等／quality 写回／dim_tbx 按 kind —
+
+    #[test]
+    fn k3_src_fetch_rejects_invalid_slug_before_fetch() {
+        let root = temp_root("srcslug");
+        for bad in ["../x", "a/b", "a\\b", "-lead", "", "a.b", "/tmp/x"] {
+            let env = src_fetch(&root, &[bad.to_string()], "Fall 2017", true);
+            assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "slug {bad:?}");
+            assert_eq!(env.errors[0].code, "E_XREF_SLUG", "slug {bad:?}");
+        }
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_audit_flags_tampered_src_hash() {
+        let root = temp_root("srctamper");
+        let file_rel = "baseline/xref/src/Winter_2019/consciousness.jsonl";
+        let content = std::fs::read(root.join(file_rel)).unwrap();
+        let hash = crate::hex_lower(Sha256::digest(&content));
+        let line = serde_json::to_string(&json!({
+            "id": "pt-demo__consciousness",
+            "slug": "consciousness",
+            "edition": "Winter 2019",
+            "status": "OK",
+            "path": file_rel,
+            "norm_sha256": hash,
+        }))
+        .unwrap();
+        std::fs::write(root.join(SRC_MANIFEST_REL), format!("{line}\n")).unwrap();
+        let ok_env = run(&root);
+        assert!(ok_env.is_ok(), "未篡改应通过：{:?}", ok_env.data["violations"]);
+        // 盘上文件被追加（等价截断／改写）→ 复算 SHA-256 与 manifest 不符
+        let mut tampered = content.clone();
+        tampered.extend_from_slice(b"{\"tampered\":true}\n");
+        std::fs::write(root.join(file_rel), tampered).unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "篡改后应报违规");
+        assert!(
+            env.data["violations"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|v| v.as_str().unwrap_or("").contains("SHA-256")),
+            "{:?}",
+            env.data["violations"]
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_quality_recompute_writes_empty_result_and_clears_stale_rows() {
+        let root = temp_root("qempty");
+        let id = "pt-demo__consciousness";
+        // 正文：包含全部 REF_SECS 关键词且无编号节标题 → 重算不会产出问题行。
+        let body = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness\"} -->\n\n\
+                    references academic tools other internet resources related entries acknowledgments\n";
+        std::fs::write(root.join("translations/pt/consciousness--pt-demo.md"), body).unwrap();
+        let item_line = std::fs::read_to_string(root.join(CATALOG_REL)).unwrap();
+        let mut item: Value = serde_json::from_str(item_line.trim()).unwrap();
+        item["norm_sha256"] = json!(norm_hash(body));
+        std::fs::write(
+            root.join(CATALOG_REL),
+            format!("{}\n", serde_json::to_string(&item).unwrap()),
+        )
+        .unwrap();
+        std::fs::create_dir_all(root.join("baseline/xref/align")).unwrap();
+        let align_row = json!({
+            "schema": "sep-cn-xref-align/1",
+            "item_id": id,
+            "slug": "consciousness",
+            "p_id": "consciousness#s00.p01",
+            "zh_heading": "1. 导言",
+            "en_heading": "1. Introduction",
+            "len_ratio": 0.4,
+            "zh_chars": 120,
+            "en_chars": 300,
+            "mapping": "heading",
+            "confidence": "high",
+        });
+        std::fs::write(
+            root.join(ALIGN_REL),
+            format!("{}\n", serde_json::to_string(&align_row).unwrap()),
+        )
+        .unwrap();
+        let qpath = root.join(QUALITY_REL);
+        std::fs::write(
+            &qpath,
+            format!(
+                "{}\n",
+                serde_json::to_string(&json!({
+                    "schema": "sep-cn-xref-quality/1",
+                    "item_id": id,
+                    "p_id": "stale",
+                    "type": "stale",
+                    "status": "open"
+                }))
+                .unwrap()
+            ),
+        )
+        .unwrap();
+        let env = quality_recompute(&root, &[id.to_string()], false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?} data={}", env.errors, env.data);
+        assert_eq!(env.data["quality_rows"], 0);
+        let after = std::fs::read_to_string(&qpath).unwrap();
+        assert!(!after.contains("stale"), "重算 0 条时旧 quality 行应被清除：{after}");
+        assert!(after.trim().is_empty(), "{after}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_dim_tbx_requires_rows_of_matching_kind() {
+        let person_only = vec![json!({
+            "kind": "person",
+            "zh_quality": "clean",
+            "verdict": "tbx-conflict-high"
+        })];
+        let t = dim_tbx("terminology", "term", 15.0, 1.5, &person_only);
+        assert!(!t.computable, "只有 person 行时 terminology 应不可算");
+        assert_eq!(t.score, 0.0);
+        assert!(!t.missing.is_empty());
+        let p = dim_tbx("persons", "person", 10.0, 2.0, &person_only);
+        assert!(p.computable);
+        assert_eq!(p.score, 8.0, "1 次冲突 high 扣 2 分：{}", p.basis);
+
+        let term_only = vec![json!({
+            "kind": "term",
+            "zh_quality": "clean",
+            "verdict": "ok"
+        })];
+        let t = dim_tbx("terminology", "term", 15.0, 1.5, &term_only);
+        assert!(t.computable);
+        assert_eq!(t.score, 15.0, "{}", t.basis);
+        let p = dim_tbx("persons", "person", 10.0, 2.0, &term_only);
+        assert!(!p.computable, "只有 term 行时 persons 应不可算");
+        assert_eq!(p.score, 0.0);
+
+        let none: Vec<Value> = vec![];
+        assert!(!dim_tbx("terminology", "term", 15.0, 1.5, &none).computable);
     }
 }

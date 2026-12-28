@@ -1,4 +1,4 @@
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use serde::Serialize;
 use serde_json::json;
@@ -58,29 +58,38 @@ fn body_cjk(text: &str) -> usize {
     out.chars().filter(|c| ('\u{4e00}'..='\u{9fff}').contains(c)).count()
 }
 
-fn iter_tasks(root: &Path) -> Vec<serde_json::Value> {
+fn iter_tasks(root: &Path) -> Result<Vec<serde_json::Value>, String> {
     let mut out = Vec::new();
-    fn walk(dir: &Path, out: &mut Vec<serde_json::Value>) {
-        let Ok(entries) = fs::read_dir(dir) else {
-            return;
-        };
-        let mut paths: Vec<PathBuf> = entries.flatten().map(|e| e.path()).collect();
+    fn walk(dir: &Path, out: &mut Vec<serde_json::Value>) -> Result<(), String> {
+        let entries = fs::read_dir(dir).map_err(|e| format!("读取目录 {} 失败：{e}", dir.display()))?;
+        let mut paths: Vec<PathBuf> = Vec::new();
+        for ent in entries {
+            paths.push(
+                ent.map_err(|e| format!("读取目录项 {} 失败：{e}", dir.display()))?
+                    .path(),
+            );
+        }
         paths.sort();
         for path in paths {
             if path.is_dir() {
-                walk(&path, out);
-            } else if path.extension().is_some_and(|ext| ext == "json")
-                && let Ok(text) = fs::read_to_string(&path)
-                && let Ok(value) = serde_json::from_str::<serde_json::Value>(&text)
-                && value.get("slug").and_then(|v| v.as_str()).is_some()
-                && value.get("state").and_then(|v| v.as_str()).is_some()
-            {
-                out.push(value);
+                walk(&path, out)?;
+            } else if path.extension().is_some_and(|ext| ext == "json") {
+                // 任务目录内还存放词表/清单等非任务 JSON（无 slug/state）：合法 JSON
+                // 按非任务文件跳过；读失败或非法 JSON 必须显式报错，不得静默漏检。
+                let text = fs::read_to_string(&path).map_err(|e| format!("读取 {} 失败：{e}", path.display()))?;
+                let value: serde_json::Value =
+                    serde_json::from_str(&text).map_err(|e| format!("解析 {} 失败：{e}", path.display()))?;
+                if value.get("slug").and_then(|v| v.as_str()).is_some()
+                    && value.get("state").and_then(|v| v.as_str()).is_some()
+                {
+                    out.push(value);
+                }
             }
         }
+        Ok(())
     }
-    walk(&root.join("tasks"), &mut out);
-    out
+    walk(&root.join("tasks"), &mut out)?;
+    Ok(out)
 }
 
 fn journal_passed(root: &Path, slug: &str) -> Option<Vec<String>> {
@@ -116,7 +125,14 @@ pub fn run(root: &Path, strict: bool) -> Envelope {
         return Envelope::new("check.taskfile", 2).with_errors(vec![Diagnostic::error("E_INPUT", "tasks/ 缺失")]);
     }
     // 每份任务账独立核验（只读），并行后按 slug/rule 统一排序。
-    let per_task: Vec<Vec<Violation>> = iter_tasks(root)
+    let tasks = match iter_tasks(root) {
+        Ok(t) => t,
+        Err(err) => {
+            return Envelope::new("check.taskfile", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_TASKS", err)]);
+        }
+    };
+    let per_task: Vec<Vec<Violation>> = tasks
         .par_iter()
         .map(|task| {
             let mut violations = Vec::new();
@@ -345,6 +361,26 @@ mod tests {
         mk(&root, "a-wip", "cleared", 500, &[], "retranslate", true);
         assert_eq!(run(&root, false).exit_code, EXIT_OK);
         assert_eq!(run(&root, true).exit_code, EXIT_VIOLATION);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn invalid_task_json_is_explicit_error() {
+        let root = temp("bad-json");
+        mk(&root, "a-ok", "done", 0, &[], "retranslate", true);
+        // 合法非任务 JSON（无 slug/state）仍按辅助文件跳过。
+        fs::write(root.join("tasks/aux.json"), r#"{"note":"aux"}"#).unwrap();
+        assert_eq!(run(&root, true).exit_code, EXIT_OK);
+        fs::write(root.join("tasks/a/broken.json"), "{not json").unwrap();
+        let env = run(&root, true);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_TASKS" && e.message.contains("解析")),
+            "{:?}",
+            env.errors
+        );
         let _ = fs::remove_dir_all(&root);
     }
 }

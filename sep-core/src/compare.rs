@@ -443,13 +443,21 @@ fn relpath(root: &Path, p: &Path) -> String {
 
 /// 变更文件落 `specs/001-sep-sync-pipeline/compare/<slug>.json`。
 /// 主文变更与 supplement-only 变更共用，避免后者只留在 envelope 里。
-fn write_change_file(root: &Path, slug: &str, result: &mut Value) {
+fn write_change_file(root: &Path, slug: &str, result: &mut Value) -> Result<(), String> {
     let outdir = root.join("specs").join("001-sep-sync-pipeline").join("compare");
-    let _ = std::fs::create_dir_all(&outdir);
+    std::fs::create_dir_all(&outdir).map_err(|e| format!("建 {} 失败：{e}", outdir.display()))?;
     let out_path = outdir.join(format!("{slug}.json"));
-    let text = serde_json::to_string_pretty(result).unwrap_or_default() + "\n";
-    let _ = std::fs::write(&out_path, text);
+    let text = serde_json::to_string_pretty(result).map_err(|e| format!("序列化变更文件失败：{e}"))? + "\n";
+    std::fs::write(&out_path, text).map_err(|e| format!("写 {} 失败：{e}", out_path.display()))?;
     result["changes_file"] = json!(relpath(root, &out_path));
+    Ok(())
+}
+
+fn write_change_error(slug: &str, err: &str) -> (Value, i32) {
+    (
+        json!({"slug": slug, "error": format!("E_WRITE: 写变更文件失败：{err}")}),
+        EXIT_DATA_ERROR,
+    )
 }
 
 /// 多包共享次级页的归属包（ADR-0112 裁定 A）：只由归属包建账，引用包不报。
@@ -609,7 +617,9 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
                 "compared_at": crate::summary_sync::utcnow_iso(),
                 "supplement_changes": supplement_changes,
             });
-            write_change_file(root, slug, &mut result);
+            if let Err(err) = write_change_file(root, slug, &mut result) {
+                return write_change_error(slug, &err);
+            }
             return (result, 1);
         }
         return (
@@ -653,8 +663,8 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
         "changes": changes,
         "supplement_changes": supplement_changes,
     });
-    if changed {
-        write_change_file(root, slug, &mut result);
+    if changed && let Err(err) = write_change_file(root, slug, &mut result) {
+        return write_change_error(slug, &err);
     }
     (result, if changed { 1 } else { 0 })
 }
@@ -697,7 +707,22 @@ pub fn run(
     }
     let env = Envelope::new("compare", code).with_data(data);
     if code == EXIT_DATA_ERROR {
-        env.with_errors(vec![Diagnostic::error("E_COMPARE", "比较失败")])
+        let mut errors: Vec<Diagnostic> = results
+            .iter()
+            .filter_map(|r| r["error"].as_str())
+            .map(|e| {
+                let code = if e.starts_with("E_WRITE") {
+                    "E_WRITE"
+                } else {
+                    "E_COMPARE"
+                };
+                Diagnostic::error(code, e.to_string())
+            })
+            .collect();
+        if errors.is_empty() {
+            errors.push(Diagnostic::error("E_COMPARE", "比较失败"));
+        }
+        env.with_errors(errors)
     } else {
         env
     }
@@ -1006,6 +1031,30 @@ mod tests {
         assert!(res["error"].as_str().unwrap_or("").contains("为空"), "{res}");
         assert!(res.get("changed").is_none(), "{res}");
         assert!(!root.join("specs").exists(), "不得写变更文件");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn compare_slug_change_file_write_failure_reports_e_write() {
+        let root = compare_fixture("write-fail");
+        let input = root.join("revised.html");
+        let modified = HTML_TWO_SECTIONS.replace("第二段。", "第二段（修订）。");
+        std::fs::write(&input, modified).unwrap();
+        // specs 是文件 → 变更文件目录无法创建
+        std::fs::write(root.join("specs"), "blocker").unwrap();
+        let (res, code) = compare_slug(&root, "alpha", Some(input.to_str().unwrap()), None);
+        assert_eq!(code, EXIT_DATA_ERROR, "{res}");
+        assert!(res["error"].as_str().unwrap_or("").starts_with("E_WRITE"), "{res}");
+        assert!(res.get("changes_file").is_none(), "写失败不得声称 changes_file：{res}");
+        let env = run(
+            &root,
+            &["alpha".to_string()],
+            Some(input.to_str().unwrap()),
+            None,
+            false,
+        );
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
         let _ = std::fs::remove_dir_all(&root);
     }
 }

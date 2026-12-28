@@ -20,6 +20,12 @@ pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
         }
     };
     let total = parsed.records.len();
+    if total == 0 {
+        return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "term-anchor",
+            "terms.tbx 解析出 0 条记录，拒绝空集假绿",
+        )]);
+    }
     let path = root.join(DEFAULT_NONE);
     let text = match std::fs::read_to_string(&path) {
         Ok(t) => t,
@@ -30,12 +36,22 @@ pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
             )]);
         }
     };
-    let zero = text.lines().skip(1).filter(|l| !l.trim().is_empty()).count();
-    let rate = if total == 0 {
-        0.0
-    } else {
-        zero as f64 * 100.0 / total as f64
-    };
+    let mut lines = text.lines();
+    let header = lines.next().unwrap_or("");
+    if header.trim().is_empty() {
+        return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "term-anchor",
+            "锚点表为空（缺表头），拒绝空集假绿",
+        )]);
+    }
+    let zero = lines.filter(|l| !l.trim().is_empty()).count();
+    if zero == 0 {
+        return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "term-anchor",
+            "锚点表无数据行（仅表头），拒绝空集假绿",
+        )]);
+    }
+    let rate = zero as f64 * 100.0 / total as f64;
     let threshold = if threshold_pct <= 0.0 { 2.0 } else { threshold_pct };
     let ok = rate <= threshold;
     let mut env = Envelope::new("check.term-anchor", if ok { EXIT_OK } else { EXIT_VIOLATION }).with_data(json!({
@@ -108,6 +124,28 @@ mod tests {
         terms_fixture(&root, 2);
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "缺锚点表应数据错误");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_rejects_zero_records_and_empty_anchor_table() {
+        let root = unique("empty");
+        terms_fixture(&root, 0);
+        write(&root, DEFAULT_NONE, "key\tslug\n锚\tdemo\n");
+        let env = run(&root, 2.0);
+        assert_eq!(
+            env.exit_code,
+            crate::EXIT_DATA_ERROR,
+            "零记录 tbx 不得假绿: {:?}",
+            env.data
+        );
+        terms_fixture(&root, 10);
+        write(&root, DEFAULT_NONE, "");
+        let env = run(&root, 2.0);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "空锚点表不得假绿");
+        write(&root, DEFAULT_NONE, "key\tslug\n");
+        let env = run(&root, 2.0);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "仅表头不得假绿");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 

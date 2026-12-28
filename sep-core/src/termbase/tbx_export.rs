@@ -589,18 +589,39 @@ fn render_view(items: &[Rec], view: &str) -> String {
     format!("{}\n", out.join("\n"))
 }
 
-fn write_sample(out_tbx: &Path, views_dir: &Path, n: usize, reg: &Path, con: &Path, name: &Path) -> Vec<Rec> {
+fn write_sample(
+    out_tbx: &Path,
+    views_dir: &Path,
+    n: usize,
+    reg: &Path,
+    con: &Path,
+    name: &Path,
+) -> Result<Vec<Rec>, String> {
     let items = migrate_items(&parse_rows(reg), &parse_rows(con), &parse_rows(name), n);
-    let _ = std::fs::write(out_tbx, render(&items));
-    let _ = std::fs::create_dir_all(views_dir);
-    for (view, fn_name) in [("shu-yu", "shu-yu-sample.md"), ("ren-ming", "ren-ming-sample.md")] {
-        let body = render_view(&items, view);
-        let title = format!(
-            "# TBX 迁移样本视图：{view}\n\n> 由 `baseline/termbase-sample.tbx` 生成，仅供往返验收；不替代正式两表。\n\n"
-        );
-        let _ = std::fs::write(views_dir.join(fn_name), format!("{title}{body}"));
+    let mut errors: Vec<String> = Vec::new();
+    if let Err(e) = std::fs::write(out_tbx, render(&items)) {
+        errors.push(format!("写 {} 失败：{e}", out_tbx.display()));
     }
-    items
+    match std::fs::create_dir_all(views_dir) {
+        Ok(()) => {
+            for (view, fn_name) in [("shu-yu", "shu-yu-sample.md"), ("ren-ming", "ren-ming-sample.md")] {
+                let body = render_view(&items, view);
+                let title = format!(
+                    "# TBX 迁移样本视图：{view}\n\n> 由 `baseline/termbase-sample.tbx` 生成，仅供往返验收；不替代正式两表。\n\n"
+                );
+                let out = views_dir.join(fn_name);
+                if let Err(e) = std::fs::write(&out, format!("{title}{body}")) {
+                    errors.push(format!("写 {} 失败：{e}", out.display()));
+                }
+            }
+        }
+        Err(e) => errors.push(format!("建 {} 失败：{e}", views_dir.display())),
+    }
+    if errors.is_empty() {
+        Ok(items)
+    } else {
+        Err(errors.join("；"))
+    }
 }
 
 fn rel_display(root: &Path, p: &Path) -> String {
@@ -666,7 +687,13 @@ pub fn run(
         }
         let sample_out_path = root.join(sample_out);
         let views_path = root.join(views);
-        let items = write_sample(&sample_out_path, &views_path, sample_n, &reg, &con, &name);
+        let items = match write_sample(&sample_out_path, &views_path, sample_n, &reg, &con, &name) {
+            Ok(v) => v,
+            Err(e) => {
+                return Envelope::new("termbase.tbx", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_WRITE", e)]);
+            }
+        };
         return Envelope::new("termbase.tbx", EXIT_OK).with_data(json!({
             "items": items.len(),
             "out": rel_display(root, &sample_out_path),
@@ -982,5 +1009,42 @@ mod tests {
         let env = run(&root, None, None, None, None, None, None, None, 0);
         assert_eq!(env.exit_code, EXIT_DATA_ERROR);
         std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn sample_write_failures_return_e_write() {
+        // 样本 TBX 的父目录不存在 → 写 out_tbx 失败必须显式报 E_WRITE，不得静默 EXIT_OK
+        let root = tbx_root("sample-write-fail");
+        let env = run(
+            &root,
+            None,
+            None,
+            None,
+            None,
+            None,
+            Some("missing-dir/sample.tbx"),
+            Some("views"),
+            1,
+        );
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        // 视图目录被普通文件占位 → create_dir_all 失败同样显式报 E_WRITE
+        let root2 = tbx_root("sample-views-fail");
+        tbx_write(&root2, "views", "not a directory");
+        let env = run(
+            &root2,
+            None,
+            None,
+            None,
+            None,
+            None,
+            Some("sample.tbx"),
+            Some("views"),
+            1,
+        );
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        std::fs::remove_dir_all(&root).ok();
+        std::fs::remove_dir_all(&root2).ok();
     }
 }

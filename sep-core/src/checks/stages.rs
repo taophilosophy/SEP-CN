@@ -29,17 +29,158 @@ const SIGNOFF: [&str; 3] = ["sg-01", "sg-02", "sg-03"];
 const STAGE_STATUS: [&str; 5] = ["accepted", "registered", "active", "reserved", "retired"];
 const CAMPAIGN_STATUS: [&str; 3] = ["registered", "active", "retired"];
 const MARK_STATUS: [&str; 2] = ["live", "retired"];
-const EX_LODGING: [(&str, &str); 5] = [
-    ("ex-01", "1.2.1"),
-    ("ex-02", "1.2.2"),
-    ("ex-03", "1.2.3"),
-    ("ex-04", "1.3.3"),
-    ("ex-05", "1.3.4"),
-];
-const RESERVED_IDS: [&str; 26] = [
-    "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "2.6", "2.7", "2.8", "2.9", "3.10", "3.11", "3.12", "3.13", "3.14",
-    "3.15", "3.16", "3.17", "3.18", "3.19", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9",
-];
+
+#[derive(Debug, PartialEq, Eq)]
+struct StageCounts {
+    stages: usize,
+    active: usize,
+    reserved: usize,
+    campaigns: usize,
+    marks: usize,
+    smap: usize,
+}
+
+/// 从登记册 `revision` 自描述文本解析阶段轨基数（单一事实源，不另手抄阈值）。
+fn self_described_counts(reg: &Value) -> Result<StageCounts, String> {
+    let rev = s(reg, "revision");
+    let stage_re =
+        Regex::new(r"stages\s+([0-9]+)\s*[（(]\s*([0-9]+)\s*实项\s*[＋+]\s*([0-9]+)\s*预留\s*[）)]").unwrap();
+    let cap = stage_re
+        .captures(&rev)
+        .ok_or_else(|| format!("登记册 revision 缺自描述阶段轨基数：{rev}"))?;
+    let num = |idx: usize| -> Result<usize, String> {
+        cap.get(idx)
+            .and_then(|m| m.as_str().parse::<usize>().ok())
+            .ok_or_else(|| format!("登记册 revision 自描述基数非法：{rev}"))
+    };
+    let stages = num(1)?;
+    let active = num(2)?;
+    let reserved = num(3)?;
+    let count = |name: &str| -> Result<usize, String> {
+        let re = Regex::new(&format!(r"\b{}\s+([0-9]+)", regex::escape(name))).unwrap();
+        re.captures(&rev)
+            .and_then(|c| c.get(1))
+            .and_then(|m| m.as_str().parse::<usize>().ok())
+            .ok_or_else(|| format!("登记册 revision 缺 {name} 自描述基数：{rev}"))
+    };
+    Ok(StageCounts {
+        stages,
+        active,
+        reserved,
+        campaigns: count("campaigns")?,
+        marks: count("marks")?,
+        smap: count("state_stage_map")?,
+    })
+}
+
+/// 阶段轨基数与登记册自描述是否一致；返回问题列表（空＝一致）。
+fn cardinality_problems(reg: &Value) -> Vec<String> {
+    let stages = arr(reg, "stages");
+    let campaigns = arr(reg, "campaigns");
+    let marks = arr(reg, "marks");
+    let smap = obj(reg, "state_stage_map");
+    let reserved = stages.iter().filter(|x| s(x, "status") == "reserved").count();
+    let active = stages.len().saturating_sub(reserved);
+    match self_described_counts(reg) {
+        Ok(d) => {
+            if stages.len() != d.stages
+                || active != d.active
+                || reserved != d.reserved
+                || campaigns.len() != d.campaigns
+                || marks.len() != d.marks
+                || smap.len() != d.smap
+            {
+                vec![format!(
+                    "阶段轨基数与自描述不符：实际 {}/{}/{}/{}（实项 {}/预留 {}），自描述 {}/{}/{}/{}（实项 {}/预留 {}）",
+                    stages.len(),
+                    campaigns.len(),
+                    marks.len(),
+                    smap.len(),
+                    active,
+                    reserved,
+                    d.stages,
+                    d.campaigns,
+                    d.marks,
+                    d.smap,
+                    d.active,
+                    d.reserved
+                )]
+            } else {
+                Vec::new()
+            }
+        }
+        Err(e) => vec![e],
+    }
+}
+
+/// 从 segments 的预留号段与现行顶层阶段号派生预留阶段号集合。
+fn expected_reserved_stage_ids(reg: &Value) -> Result<HashSet<String>, String> {
+    let stages = arr(reg, "stages");
+    let range_re = Regex::new(r"^(?:ex|tr|rv|sg)-([0-9]+)\s*至\s*(?:ex|tr|rv|sg)-([0-9]+)$").unwrap();
+    let mut out = HashSet::new();
+    for (idx, seg) in arr(reg, "segments").iter().enumerate() {
+        let major = idx + 1;
+        let reserved = s(seg, "reserved");
+        let cap = range_re
+            .captures(&reserved)
+            .ok_or_else(|| format!("segment {} 预留号段不可解析：{reserved}", s(seg, "abbr")))?;
+        let end: usize = cap[2]
+            .parse()
+            .map_err(|e| format!("segment {} 预留号段终点非法：{e}", s(seg, "abbr")))?;
+        let prefix = format!("{major}.");
+        let mut max_active = 0usize;
+        for st in stages {
+            if s(st, "status") == "reserved" {
+                continue;
+            }
+            let id = s(st, "id");
+            let Some(rest) = id.strip_prefix(&prefix) else {
+                continue;
+            };
+            if rest.contains('.') {
+                continue;
+            }
+            if let Ok(k) = rest.parse::<usize>()
+                && k > max_active
+            {
+                max_active = k;
+            }
+        }
+        for k in (max_active + 1)..=end {
+            out.insert(format!("{major}.{k}"));
+        }
+    }
+    Ok(out)
+}
+
+/// ex 节点寄居：阶段名与节点名同源（登记册单一事实源），核对逐条在对应阶段且不误入他阶段。
+fn ex_lodging_bad(reg: &Value) -> Vec<String> {
+    let stages = arr(reg, "stages");
+    let mut bad = Vec::new();
+    for n in arr(reg, "nodes") {
+        let nid = s(n, "identifier");
+        if !nid.starts_with("ex-") {
+            continue;
+        }
+        let nname = s(n, "name");
+        let targets: Vec<&Value> = stages.iter().filter(|st| s(st, "name") == nname).collect();
+        if targets.is_empty() {
+            bad.push(format!("{nid} 无同名阶段（{nname}）"));
+            continue;
+        }
+        for st in targets {
+            if !arr(st, "nodes").iter().any(|x| x.as_str() == Some(nid.as_str())) {
+                bad.push(format!("{nid} 不在 {}", s(st, "id")));
+            }
+        }
+        for st in stages {
+            if s(st, "name") != nname && arr(st, "nodes").iter().any(|x| x.as_str() == Some(nid.as_str())) {
+                bad.push(format!("{nid} 误入 {}", s(st, "id")));
+            }
+        }
+    }
+    bad
+}
 
 fn load_json(path: &Path) -> Result<Value, String> {
     let text = fs::read_to_string(path).map_err(|e| format!("{} 不可读：{e}", path.display()))?;
@@ -397,7 +538,24 @@ fn evaluate_structure(root: &Path, pipe: &Value) -> Vec<Hit> {
         class_bad.is_empty(),
         format!("不符={class_bad:?}"),
     );
-    rec("S6", "节点对象类未过载（提示，≤3）", true, "无".into());
+    let mut overload: Vec<String> = Vec::new();
+    for n in nodes {
+        let count = match n.get("object_class") {
+            Some(Value::String(x)) if !x.is_empty() => 1,
+            Some(Value::Array(a)) => a
+                .iter()
+                .filter_map(|x| x.as_str())
+                .filter(|x| !x.is_empty())
+                .collect::<HashSet<_>>()
+                .len(),
+            _ => 0,
+        };
+        if count > 3 {
+            overload.push(format!("{}={count}", s(n, "id")));
+        }
+    }
+    // 提示级：≤3 为期望，超限如实计数展示（不阻断，故 ok 恒真）。
+    rec("S6", "节点对象类未过载（提示，≤3）", true, format!("过载={overload:?}"));
 
     hits
 }
@@ -616,9 +774,7 @@ fn validate_naming(reg: &Value) -> Vec<String> {
     let campaigns = arr(reg, "campaigns");
     let marks = arr(reg, "marks");
     let smap = obj(reg, "state_stage_map");
-    if stages.len() != 60 || campaigns.len() != 6 || marks.len() != 8 || smap.len() != 19 {
-        errs.push("阶段轨基数不符".into());
-    }
+    errs.extend(cardinality_problems(reg));
     let pat_stage = Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$").unwrap();
     let mut sids = HashSet::new();
     for st in stages {
@@ -723,7 +879,8 @@ fn task_states(root: &Path) -> Vec<String> {
 /// ST5：marks 源文件零改写（工作树脏改即红；无 .git 时跳过）。
 fn mark_git_bad(root: &Path, marks: &[Value]) -> Vec<String> {
     let mut bad = Vec::new();
-    if !root.join(".git").is_dir() {
+    // worktree／submodule 的 .git 是文件而非目录；只看是否存在，交给 git 判定。
+    if !root.join(".git").exists() {
         return bad;
     }
     for m in marks {
@@ -736,14 +893,28 @@ fn mark_git_bad(root: &Path, marks: &[Value]) -> Vec<String> {
         if sources.is_empty() {
             continue;
         }
-        let Ok(out) = std::process::Command::new("git")
+        let out = match std::process::Command::new("git")
             .args(["status", "--porcelain", "--"])
             .args(&sources)
             .current_dir(root)
             .output()
-        else {
-            continue;
+        {
+            Ok(o) => o,
+            Err(e) => {
+                bad.push(format!("{} 源文件状态无法检查（git 启动失败：{e}）", s(m, "prefix")));
+                continue;
+            }
         };
+        if !out.status.success() {
+            let stderr = String::from_utf8_lossy(&out.stderr);
+            let reason = if stderr.trim().is_empty() {
+                out.status.to_string()
+            } else {
+                format!("{}：{}", out.status, stderr.trim())
+            };
+            bad.push(format!("{} 源文件状态检查失败（git {reason}）", s(m, "prefix")));
+            continue;
+        }
         if !String::from_utf8_lossy(&out.stdout).trim().is_empty() {
             bad.push(format!("{} 源文件有未提交改动", s(m, "prefix")));
         }
@@ -786,11 +957,23 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
         s(reg, "schema") == "sep-naming/v2",
         s(reg, "schema"),
     );
+    let card_problems = cardinality_problems(reg);
     rec(
         "ST1",
         "阶段轨基数 60／6／8／19",
-        stages.len() == 60 && campaigns.len() == 6 && marks.len() == 8 && smap.len() == 19,
-        format!("{}／{}／{}／{}", stages.len(), campaigns.len(), marks.len(), smap.len()),
+        card_problems.is_empty(),
+        if card_problems.is_empty() {
+            format!("{}／{}／{}／{}", stages.len(), campaigns.len(), marks.len(), smap.len())
+        } else {
+            format!(
+                "{}／{}／{}／{}；{}",
+                stages.len(),
+                campaigns.len(),
+                marks.len(),
+                smap.len(),
+                card_problems.join("；")
+            )
+        },
     );
     let mut dup = Vec::new();
     let mut seen = HashSet::new();
@@ -923,23 +1106,12 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     );
 
     // ST4
-    let mut ex_bad = Vec::new();
-    for (nid, sid) in EX_LODGING {
-        let st = stages.iter().find(|x| s(x, "id") == sid);
-        if !st.is_some_and(|x| arr(x, "nodes").iter().any(|n| n.as_str() == Some(nid))) {
-            ex_bad.push(format!("{nid} 不在 {sid}"));
-        }
-    }
-    let ex04_in_12: Vec<String> = stages
-        .iter()
-        .filter(|x| s(x, "id").starts_with("1.2") && arr(x, "nodes").iter().any(|n| n.as_str() == Some("ex-04")))
-        .map(|x| s(x, "id"))
-        .collect();
+    let ex_bad = ex_lodging_bad(reg);
     rec(
         "ST4",
         "ex 寄居表逐条一致",
-        ex_bad.is_empty() && ex04_in_12.is_empty(),
-        format!("不符={ex_bad:?}；ex-04 误入 1.2={ex04_in_12:?}"),
+        ex_bad.is_empty(),
+        format!("不符={ex_bad:?}"),
     );
 
     // ST5
@@ -1037,16 +1209,24 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
         .filter(|x| s(x, "status") != "reserved")
         .map(|x| s(x, "id"))
         .collect();
-    let expected: HashSet<String> = RESERVED_IDS.iter().map(|x| x.to_string()).collect();
+    let expected_res = expected_reserved_stage_ids(reg);
+    let expected: HashSet<String> = expected_res.clone().unwrap_or_default();
+    let (reserved_ok, reserved_detail) = match &expected_res {
+        Ok(_) => (
+            reserved == expected,
+            format!(
+                "缺={:?}；多={:?}",
+                expected.difference(&reserved).collect::<Vec<_>>(),
+                reserved.difference(&expected).collect::<Vec<_>>()
+            ),
+        ),
+        Err(e) => (false, e.clone()),
+    };
     rec(
         "ST7",
-        "预留 26 项在册",
-        reserved == expected,
-        format!(
-            "缺={:?}；多={:?}",
-            expected.difference(&reserved).collect::<Vec<_>>(),
-            reserved.difference(&expected).collect::<Vec<_>>()
-        ),
+        &format!("预留 {} 项在册", expected.len()),
+        reserved_ok,
+        reserved_detail,
     );
     rec(
         "ST7",
@@ -1641,5 +1821,80 @@ mod tests {
             errs.iter().any(|e| e.contains("预留") || e.contains("一一对应")),
             "{errs:?}"
         );
+    }
+
+    #[test]
+    fn s6_overload_count_is_computed() {
+        let pipe = repo_pipeline();
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        let hit = hits
+            .iter()
+            .find(|h| h.code == "S6" && h.name == "节点对象类未过载（提示，≤3）")
+            .expect("S6 过载项");
+        assert_eq!(hit.detail, "过载=[\"rv-02=4\"]", "{hit:?}");
+        assert!(hit.ok, "提示级检查不阻断：{hit:?}");
+    }
+
+    #[test]
+    fn st1_cardinality_follows_registry_self_description() {
+        let mut reg = real_registry();
+        reg["revision"] = json!(
+            reg["revision"]
+                .as_str()
+                .unwrap_or_default()
+                .replace("stages 60", "stages 59")
+        );
+        let pipe = repo_pipeline();
+        let mut hits = Vec::new();
+        stage_track(&repo_root(), &pipe, &reg, &mut hits);
+        assert!(has_fail(&hits, "ST1", "阶段轨基数 60／6／8／19"), "{hits:?}");
+        let errs = validate_naming(&reg);
+        assert!(errs.iter().any(|e| e.contains("阶段轨基数")), "{errs:?}");
+    }
+
+    #[test]
+    fn st4_lodging_derived_from_stage_and_node_names() {
+        let pipe = repo_pipeline();
+        let mut reg = real_registry();
+        for st in reg["stages"].as_array_mut().unwrap() {
+            if st["id"] == "1.3.3" {
+                st["name"] = json!("extract.renamed");
+            }
+        }
+        let mut hits = Vec::new();
+        stage_track(&repo_root(), &pipe, &reg, &mut hits);
+        assert!(has_fail(&hits, "ST4", "ex 寄居表逐条一致"), "{hits:?}");
+    }
+
+    #[test]
+    fn st7_reserved_set_derived_from_segments_and_active_stages() {
+        let mut reg = real_registry();
+        // 段登记把预留终点扩到 ex-10，而阶段表没有 1.10：派生集合须据此检出缺失。
+        reg["segments"][0]["reserved"] = json!("ex-06 至 ex-10");
+        let pipe = repo_pipeline();
+        let mut hits = Vec::new();
+        stage_track(&repo_root(), &pipe, &reg, &mut hits);
+        assert!(
+            hits.iter()
+                .any(|h| h.code == "ST7" && h.name.contains("项在册") && !h.ok),
+            "预留集合应由登记册派生并检出缺失：{hits:?}"
+        );
+    }
+
+    #[test]
+    fn st5_git_failure_in_dotgit_file_is_red_not_skipped() {
+        let d = tmp("git-file");
+        fs::create_dir_all(d.join("rules")).unwrap();
+        fs::write(d.join("rules/pipe.json"), "a").unwrap();
+        // worktree 的 .git 是文件；内容非法时 git 失败必须显式报错而非跳过。
+        fs::write(d.join(".git"), "gitdir: /nonexistent/definitely-not-a-repo\n").unwrap();
+        let marks = vec![json!({"prefix": "P", "sources": ["rules/pipe.json"]})];
+        let bad = mark_git_bad(&d, &marks);
+        assert!(!bad.is_empty(), "git 失败不得静默判绿");
+        assert!(
+            bad[0].contains("状态检查失败") || bad[0].contains("git 启动失败"),
+            "{bad:?}"
+        );
+        let _ = fs::remove_dir_all(&d);
     }
 }

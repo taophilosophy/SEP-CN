@@ -102,11 +102,19 @@ pub fn run(root: &Path) -> Envelope {
 }
 
 /// 扫描给定相对路径；排除前缀在此统一过滤，供 `run` 与单测共用。
-/// 073-A2.9：按件扫描（回补归属用），返回 (path, line) 命中。
+/// 073-A2.9：按件扫描（回补归属用），返回 (path, line) 命中；读取失败显式返回错误。
+pub(crate) fn scan_docs_checked(root: &Path, rels: &[String]) -> Result<Vec<(String, usize)>, (String, String)> {
+    let (hits, _) = scan_files(root, rels)?;
+    Ok(hits.into_iter().map(|h| (h.path, h.line)).collect())
+}
+
+/// 供回补归属检查调用的兼容包装：读取失败不得静默当作空命中（否则门禁假绿），
+/// 改为返回一条显式 `E_READ` 诊断命中，使调用方按失败处理。
+#[cfg(test)]
 pub(crate) fn scan_docs(root: &Path, rels: &[String]) -> Vec<(String, usize)> {
-    match scan_files(root, rels) {
-        Ok((hits, _)) => hits.into_iter().map(|h| (h.path, h.line)).collect(),
-        Err(_) => Vec::new(),
+    match scan_docs_checked(root, rels) {
+        Ok(hits) => hits,
+        Err((rel, err)) => vec![(format!("E_READ 读取失败：{rel}（{err}）"), 0)],
     }
 }
 
@@ -284,6 +292,21 @@ mod tests {
         write(&root, "a/heading.md", "标题\n=======\n");
         let (hits, _) = scan_files(&root, &["a/heading.md".to_string()]).expect("扫描失败");
         assert!(hits.is_empty());
+        fs::remove_dir_all(&root).expect("清理临时目录失败");
+    }
+
+    #[test]
+    fn scan_docs_reports_read_failure_instead_of_empty() {
+        let root = tmp_root("scan-docs-missing");
+        let rels = ["a/missing.md".to_string()];
+        let hits = scan_docs(&root, &rels);
+        assert_eq!(hits.len(), 1, "{hits:?}");
+        assert!(hits[0].0.contains("E_READ"), "{hits:?}");
+        assert!(hits[0].0.contains("a/missing.md"), "{hits:?}");
+        assert_eq!(hits[0].1, 0);
+        let (rel, err) = scan_docs_checked(&root, &rels).expect_err("读取失败应返回 Err");
+        assert_eq!(rel, "a/missing.md");
+        assert!(!err.is_empty());
         fs::remove_dir_all(&root).expect("清理临时目录失败");
     }
 }

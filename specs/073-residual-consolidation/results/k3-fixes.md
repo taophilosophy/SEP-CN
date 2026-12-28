@@ -1,7 +1,7 @@
 # 073-K3 缺陷修复报告（第一批，2026-12-28）
 
 - 任务：073-K3——K1 确认缺陷逐处“修前红、修后绿”修复并附回归测试（K1 基线 206 条 `CONFIRMED_DEFECT`）。
-- 本轮范围：用户 2026-12-28 批准至多 7 个子代理；按文件所有权切分 7 个互不重叠切片，共修复 **33 条**（high 19 全清、medium 11、low 3）。K3 尚未收口，余 **173 条** `CONFIRMED_DEFECT` 待后续批次；073 计数保持 **124 单元／81 完成／43 剩余**。
+- 批次一范围：用户 2026-12-28 批准至多 7 个子代理；按文件所有权切分 7 个互不重叠切片，共修复 **33 条**（high 19 全清、medium 11、low 3）。**第二批（medium 104 条）见 §6：修复 103 条、1 条 C-18 回退待裁；两批合计 FIXED 136／206，余 70 条（medium 1＝C-18／low 69）；073 计数保持 124 单元／81 完成／43 剩余。**
 - 方法：各子代理只改自己清单内的文件、写报告至 `state/k3/k3-1.md`–`k3-7.md`（工作区草稿，未入库）；主代理统一补齐跨文件接线（`cli/check.rs`、`cli/mod.rs` 帮助文本）、编译、`cargo fmt`、全量测试、clippy、deny、本地门禁复核并提交。
 - 产物：本文件；`results/k1-findings.tsv` 中 33 条状态转 `FIXED`；回归测试清单见 §3。
 
@@ -101,3 +101,38 @@
 4. **A-09 后续**：`clean --cache` 目前仍只覆盖根 `.mimosa` 与 `sep-core/.mimosa`；`specs/**/.mimosa` 等嵌套缓存未纳入清理候选（新增工作区观察，非本批 finding）。
 5. **B-72／B-73 语义变化**：`golden --all` 在空目录／全退役时改判输入缺失（exit 2）；`check render-artifacts` 现要求显式 `--dir`，无 `--dir` 返回 `EXIT_INPUT_MISSING`（CI 两处调用均已带 `--dir`）。
 6. **K3 尚未收口**：206 条 `CONFIRMED_DEFECT` 已修 33 条（high 19 全清），余 173 条（medium 104／low 69）待后续批次；`k1-findings.tsv` 状态分布：FIXED 33、CONFIRMED_DEFECT 173、ACCEPTED_RISK 8、FALSE_POSITIVE 5。
+
+## 6 K3 第二批（medium 104 条，7 个子代理切片，2026-12-28）
+
+- 范围：用户批准后按文件所有权切 7 片（每片 14–15 条、文件互不重叠；清单与报告归档于 `results/k3-b2/`，主代理整合记录 `results/k3-b2/MAIN-NOTES.md`）。
+- 结果：**103 条 fixed，1 条 blocked（C-18 回退）**；新增 **144 个回归测试**（子代理 139＋主代理跨文件与补充 5；库测试 1,380→1,524，总计 1,560 通过）。
+
+| 切片 | 分配 | fixed | blocked | 修改文件 | 新增测试 |
+| ---- | ----: | ----: | ---- | ---- | ----: |
+| k3b2-1 | 15 | 15（B-61 主代理接线） | 0 | checks/roundtrip_drift.rs、checks/stages.rs、checks/term_concepts.rs、http.rs、mech_audit.rs、registry_azsort.rs、term_pairing.rs、termbase/audit.rs、yuanwen/list.rs（＋checks/all.rs） | 21 |
+| k3b2-2 | 14 | 14 | 0 | checks/style.rs、checks/v2.rs、fetch.rs、fetch/entry.rs、journal_migrate.rs、termbase/harvest.rs、termbase/tbx.rs | 25 |
+| k3b2-3 | 15 | 15 | 0 | assembly/page_layout.rs、checks/pairs.rs、checks/render_artifacts.rs、checks/term_anchor.rs、cli/ops.rs、ledger.rs、parser.rs、task.rs、termbase/grade.rs | 20 |
+| k3b2-4 | 15 | 14 | 1（C-18） | .github/workflows/create-pdf.yml、assembly/article.rs、backfill.rs、checks/citations_ledger.rs、checks/cite.rs、checks/divergence.rs、checks/punct.rs、checks/taskfile.rs、termbase/write.rs（relations.rs 回退） | 19 |
+| k3b2-5 | 15 | 15（E-15 主代理补表） | 0 | .github/workflows/format.yml、checks/academic.rs、checks/doc_shape.rs、checks/math_zh.rs、checks/register.rs、checks/standards_table.rs、compare.rs、termbase/export.rs、yuanwen.rs（＋DEPENDENCIES.md、.markdownlint-cli2.jsonc） | 16 |
+| k3b2-6 | 15 | 15（E-14 主代理同步本地配置） | 0 | .github/workflows/sonar.yml（未改）、assembly/article_ledger_extract.rs、catalog_snapshot.rs、checks/math.rs、checks/standard_monitor.rs、checks/tables_images.rs、convert_extract.rs、termbase/tbx_export.rs、xref.rs | 15 |
+| k3b2-7 | 15 | 15 | 0 | assembly/ledger.rs、checks/{measure,python_zero,quotes,summary}.rs、summary_sync.rs、termbase/{inventory,render}.rs、yuanwen/patches.rs | 23 |
+| **合计** | **104** | **103** | **1** | — | **139＋5＝144** |
+
+- 主代理跨文件接线（3 条 blocked 收口＋关联遗留）：
+  - **B-61**：`checks/all.rs` 的 `term-concepts` 门禁改 `strict=true`（真实库 missing 0）；`term_concepts.rs` 非 strict 时补显式告警。
+  - **E-15**：`DEPENDENCIES.md` 更新 fancy-regex =0.22.0／tokio 1.55／roxmltree =0.21.3／sha2 0.11.3／ureq =3.6.0，补 base64 =0.23.1、sha1 =0.11.0 与 dev-dependency proptest。
+  - **E-14**：`state/sonar-project.properties` 按 `sonar.yml` 同步（仅 e1–e5，删 Python 遗留键与 .vitepress 排除、注释整理；该文件被 /state 忽略，不入 git）。
+  - **D-14**：`fetch/all.rs` 的 `flog`／`checkpoint` 改 `Result` 并传播 `E_LOG`，状态文件改原子写；新增 `flog_and_checkpoint_report_write_failures`。
+  - **E-19**：`assembly/article.rs::flat_li` 与 `article_ledger_extract.rs::tree_nodes` 加 100 层深度上限与扁平化（测试 `flat_li_depth_is_bounded_and_flattened`、`tree_nodes_depth_is_bounded`）。
+  - **B-16**：`backfill.rs` rv01 夹具改标准 7 列表头并断言命中真实 `上游错字`。
+  - **E-04**：`.markdownlint-cli2.jsonc` 的 globs 负项与 ignores 增 `zh/SUMMARY.md`、`zh/shu-yu-biao.md`、`zh/ren-ming-biao.md`。
+  - **E-12**：`yuanwen::check_all_with`＋CLI `convert check-all --allow-empty`；新增 `check_all_with_explicit_allow_empty_returns_ok`。
+  - **B-29**：`backfill.rs` 改调 `quotes::scan_docs_checked`。
+  - **A-09 后续**：`checks/clean.rs::run_cache` 枚举嵌套 `.mimosa`（受 `--include-mimosa` 控制，跳过冻结/语料/构建目录）；新增 `cache_nested_mimosa_requires_include_mimosa`。
+- 用户 2026-12-28 批准的遗留收口：
+  - **B-63**：回填 `specs/008-terminology-campaign/results/prescreen-2026-12-28.json`（11,267 条自动预筛键／13 类）；`sep check term-pool` 通过（i1 0／i2 0）；临时根用当前分类器复算 10,436 条、831 条历史分类器遗留已存档于 `prescreen-2026-12-28-rebuild.md`。
+  - **C-01**：历史 384 个含 errata_check 的 backfill pass 事件复算，`errata-apply` 0 条，无需重开；证据 `c01-historical-recheck.md`。
+  - **A-05**：`state/axis` 12 份 `.logic.jsonl` 迁移（5,717→5,729 句，1,254 条旧裁定保留，467 条因正文已变更置 pending，全部加 `text_sha256`；备份在临时目录）。
+- **C-18 回退待裁**：子代理按 K1 finding 将 `termbase/relations.rs` 的 `trans` 改取“译法”列后，①重名组 25→265，`d7_closure::real_repo_d7_closure` 失败（D3 27 组判例按**原文**列构建：Gehalt／import、θεωρία、अधर्म 等；`d3-cases.md` 第 22 组“—（无原文）”亦明证）。为守 D7 既有收口门禁已回退该文件改动，C-18 保持 `CONFIRMED_DEFECT`；待用户裁定：维持 D3/D7 原文主形口径并订正文档，或改为中文译法口径并重建 D3/D7 数据集（265 组）。
+- 验证：`cargo test --locked` **1,560 通过／0 失败**（lib 1,524＋集成 36）；`cargo fmt --check`／`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`／`cargo deny check` 通过；重编 release 后本地 `sep check --all` **27／30**，仅余环境物三红（`layout` 的嵌套 `.mimosa`／`results-full`、`junk` 与 `golden check_junk` 的根 `.screenshots`），`sep check term-pool` 通过（i1 0／i2 0）。
+- 总计（截至第二批）：`FIXED` **136／206**（high 19 全清／medium 114／low 3），余 `CONFIRMED_DEFECT` **70**（medium 1＝C-18／low 69）；K3 仍未收口，073 计数保持 **124 单元／81 完成／43 剩余**。

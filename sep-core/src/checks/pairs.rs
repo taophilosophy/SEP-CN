@@ -1,4 +1,4 @@
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
@@ -104,10 +104,10 @@ struct Gate {
     scope_states: Vec<&'static str>,
 }
 
-fn read_text(path: &Path) -> String {
-    let bytes = fs::read(path).unwrap_or_default();
+fn read_text(path: &Path) -> std::io::Result<String> {
+    let bytes = fs::read(path)?;
     let bytes = bytes.strip_prefix(&[0xef, 0xbb, 0xbf]).unwrap_or(&bytes);
-    String::from_utf8_lossy(bytes).to_string()
+    Ok(String::from_utf8_lossy(bytes).to_string())
 }
 
 fn circled_index(c: char) -> Option<usize> {
@@ -118,30 +118,82 @@ fn is_circled(c: char) -> bool {
     CIRCLED_MAP.contains_key(&c)
 }
 
-fn errata(root: &Path) -> HashMap<String, Vec<(String, String)>> {
+const ERRATA_HEADER: [&str; 7] = ["slug", "位置", "上游原文", "缺陷定性", "参考读法", "中文承载", "凭证"];
+
+fn is_errata_header(cells: &[&str]) -> bool {
+    cells.len() == ERRATA_HEADER.len() && cells.iter().zip(ERRATA_HEADER).all(|(a, b)| *a == b)
+}
+
+fn is_table_separator(cells: &[&str]) -> bool {
+    !cells.is_empty()
+        && cells
+            .iter()
+            .all(|c| !c.is_empty() && c.chars().all(|ch| ch == '-' || ch == ':' || ch == ' '))
+}
+
+fn errata(root: &Path) -> Result<HashMap<String, Vec<(String, String)>>, String> {
     let path = root.join("baseline").join("en-errata").join("en-errata.md");
-    let text = read_text(&path);
+    let text = read_text(&path).map_err(|e| format!("勘误表不可读 {}：{e}", path.display()))?;
     let mut out: HashMap<String, Vec<(String, String)>> = HashMap::new();
-    let Some(start) = text.find("## 八、") else {
-        return out;
-    };
-    for line in text[start..].lines() {
-        if !line.starts_with('|') {
-            continue;
+    let mut found_table = false;
+    let mut in_table = false;
+    let mut saw_separator = false;
+    for (idx, raw) in text.lines().enumerate() {
+        let lineno = idx + 1;
+        let line = raw.trim();
+        if in_table {
+            if !line.starts_with('|') {
+                if !saw_separator {
+                    return Err(format!("勘误表第 {lineno} 行：表头后缺分隔行"));
+                }
+                in_table = false;
+                continue;
+            }
+            let cells: Vec<&str> = line.trim_matches('|').split('|').map(str::trim).collect();
+            if !saw_separator {
+                if !is_table_separator(&cells) || cells.len() != ERRATA_HEADER.len() {
+                    return Err(format!("勘误表第 {lineno} 行：表头分隔行格式不符"));
+                }
+                saw_separator = true;
+                continue;
+            }
+            if cells.len() != ERRATA_HEADER.len() {
+                return Err(format!(
+                    "勘误表第 {lineno} 行列数 {} 与表头 {} 列不符",
+                    cells.len(),
+                    ERRATA_HEADER.len()
+                ));
+            }
+            if cells[0] == "slug" || cells[0].is_empty() || cells[0].chars().all(|c| c == '-' || c == ' ') {
+                continue;
+            }
+            out.entry(cells[0].to_string())
+                .or_default()
+                .push((cells[2].to_string(), cells[5].to_string()));
+        } else if line.starts_with('|') {
+            let cells: Vec<&str> = line.trim_matches('|').split('|').map(str::trim).collect();
+            if is_errata_header(&cells) {
+                in_table = true;
+                saw_separator = false;
+                found_table = true;
+            } else if cells.len() == ERRATA_HEADER.len() && cells[0] == "slug" {
+                return Err(format!(
+                    "勘误表第 {lineno} 行：表头列名与期望不符（应 {}）",
+                    ERRATA_HEADER.join("｜")
+                ));
+            }
         }
-        let cells: Vec<&str> = line.trim_matches('|').split('|').map(|x| x.trim()).collect();
-        if cells.len() != 7
-            || cells[0] == "slug"
-            || cells[0].is_empty()
-            || cells[0].chars().all(|c| c == '-' || c == ' ')
-        {
-            continue;
-        }
-        out.entry(cells[0].to_string())
-            .or_default()
-            .push((cells[2].to_string(), cells[5].to_string()));
     }
-    out
+    if in_table && !saw_separator {
+        return Err("勘误表表头后缺分隔行".into());
+    }
+    if !found_table {
+        return Err(format!("勘误表缺失：未找到表头（{}）", ERRATA_HEADER.join("｜")));
+    }
+    if out.is_empty() {
+        return Err("勘误表无数据行：入表格式表读不出任何条目".into());
+    }
+    Ok(out)
 }
 
 fn h2_titles(text: &str) -> Vec<String> {
@@ -764,21 +816,22 @@ fn check_counts(path: &str, zh_text: &str, en_text: Option<&str>, yw_text: Optio
     }
 }
 
-fn state_aliases(root: &Path) -> HashMap<String, String> {
-    let Ok(reg) = fs::read_to_string(root.join("rules").join("naming.json")) else {
-        return HashMap::new();
-    };
-    let Ok(reg) = serde_json::from_str::<Value>(&reg) else {
-        return HashMap::new();
-    };
-    reg.get("state_aliases")
+fn state_aliases(root: &Path) -> Result<HashMap<String, String>, String> {
+    let path = root.join("rules").join("naming.json");
+    let reg = fs::read_to_string(&path).map_err(|e| format!("读 {} 失败：{e}", path.display()))?;
+    let reg: Value = serde_json::from_str(&reg).map_err(|e| format!("解析 {} 失败：{e}", path.display()))?;
+    let map = reg
+        .get("state_aliases")
         .and_then(|x| x.as_object())
-        .map(|m| {
-            m.iter()
-                .filter_map(|(k, v)| v.as_str().map(|v| (k.clone(), v.to_string())))
-                .collect()
-        })
-        .unwrap_or_default()
+        .ok_or_else(|| format!("{} 缺 state_aliases 对象", path.display()))?;
+    let mut out = HashMap::new();
+    for (k, v) in map {
+        let s = v
+            .as_str()
+            .ok_or_else(|| format!("{} state_aliases.{k} 须为字符串", path.display()))?;
+        out.insert(k.clone(), s.to_string());
+    }
+    Ok(out)
 }
 
 fn task_state(root: &Path, path: &str, aliases: &HashMap<String, String>) -> Option<String> {
@@ -796,9 +849,14 @@ fn task_state(root: &Path, path: &str, aliases: &HashMap<String, String>) -> Opt
     Some(aliases.get(&state).cloned().unwrap_or(state))
 }
 
-fn check_file(root: &Path, path: &str, errata_map: &HashMap<String, Vec<(String, String)>>) -> Vec<Issue> {
+fn check_file(
+    root: &Path,
+    path: &str,
+    errata_map: &HashMap<String, Vec<(String, String)>>,
+) -> Result<Vec<Issue>, String> {
     let mut issues = Vec::new();
-    let text = read_text(&root.join(path));
+    let full = root.join(path);
+    let text = read_text(&full).map_err(|e| format!("{}: {e}", full.display()))?;
     let slug = Path::new(path)
         .file_stem()
         .unwrap_or_default()
@@ -811,9 +869,17 @@ fn check_file(root: &Path, path: &str, errata_map: &HashMap<String, Vec<(String,
         .map(|x| x.to_string_lossy().to_string())
         .unwrap_or_default();
     let en_p = root.join("html").join(&slug).join("index.html");
-    let en_text = if en_p.exists() { Some(read_text(&en_p)) } else { None };
+    let en_text = if en_p.exists() {
+        Some(read_text(&en_p).map_err(|e| format!("{}: {e}", en_p.display()))?)
+    } else {
+        None
+    };
     let yw_p = root.join("en").join(&letter).join(format!("{slug}.md"));
-    let yw_text = if yw_p.exists() { Some(read_text(&yw_p)) } else { None };
+    let yw_text = if yw_p.exists() {
+        Some(read_text(&yw_p).map_err(|e| format!("{}: {e}", yw_p.display()))?)
+    } else {
+        None
+    };
     let en_bib = en_text
         .as_deref()
         .and_then(|en| RE_EN_BIB.captures(en))
@@ -867,7 +933,7 @@ fn check_file(root: &Path, path: &str, errata_map: &HashMap<String, Vec<(String,
         check_errata(path, &slug, &text, errata_map, &mut issues);
         check_note_anchor(path, &text, &mut issues);
     }
-    issues
+    Ok(issues)
 }
 
 pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
@@ -896,14 +962,36 @@ pub fn run(root: &Path, all: bool, gate: bool, args: &[String]) -> Envelope {
         args.to_vec()
     };
     if paths.is_empty() {
-        return Envelope::new("check.pairs", 2).with_errors(vec![Diagnostic::error("E_INPUT", "无路径")]);
+        return Envelope::new("check.pairs", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "无路径")]);
     }
-    let errata_map = errata(root);
+    let errata_map = match errata(root) {
+        Ok(m) => m,
+        Err(e) => {
+            return Envelope::new("check.pairs", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_ERRATA", e)]);
+        }
+    };
     // 文件间无依赖：按路径索引并行、按原序收集，输出与 Python 逐条同序。
-    let per_file: Vec<Vec<Issue>> = paths.par_iter().map(|p| check_file(root, p, &errata_map)).collect();
-    let issues: Vec<Issue> = per_file.into_iter().flatten().collect();
+    let per_file: Vec<Result<Vec<Issue>, String>> =
+        paths.par_iter().map(|p| check_file(root, p, &errata_map)).collect();
+    let mut issues = Vec::new();
+    for item in per_file {
+        match item {
+            Ok(v) => issues.extend(v),
+            Err(e) => {
+                return Envelope::new("check.pairs", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_INPUT", e)]);
+            }
+        }
+    }
     let gate_info = if gate {
-        let aliases = state_aliases(root);
+        let aliases = match state_aliases(root) {
+            Ok(a) => a,
+            Err(e) => {
+                return Envelope::new("check.pairs", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_NAMING", e)]);
+            }
+        };
         let hard: Vec<&Issue> = issues.iter().filter(|i| HARD_RULES.contains(&i.rule)).collect();
         let mut in_scope = 0;
         let mut out_scope = 0;
@@ -1253,11 +1341,20 @@ mod tests {
         assert!(note_rules(&text).is_empty(), "{:?}", note_rules(&text));
     }
 
+    const VALID_ERRATA: &str = "## 八、测试\n\n| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| demo | 正文 | `x` | ① | y | 译注 | 凭证 |\n";
+
+    fn write_errata(root: &Path, body: &str) {
+        let p = root.join("baseline/en-errata/en-errata.md");
+        std::fs::create_dir_all(p.parent().unwrap()).unwrap();
+        std::fs::write(p, body).unwrap();
+    }
+
     fn gate_root(tag: &str, state: Option<&str>) -> std::path::PathBuf {
         let root = std::env::temp_dir().join(format!("sep-pairs-gate-{}-{tag}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(root.join("zh/x")).unwrap();
         std::fs::create_dir_all(root.join("rules")).unwrap();
+        write_errata(&root, VALID_ERRATA);
         let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
         let _ = std::fs::copy(repo.join("rules/naming.json"), root.join("rules/naming.json"));
         std::fs::write(
@@ -1317,5 +1414,73 @@ mod tests {
         let mut ok = Vec::new();
         check_counts("x.md", &zh_converted, None, Some(&yw), &mut ok);
         assert!(ok.is_empty(), "回改后：归一 25 对 25 不告警：{ok:?}");
+    }
+
+    #[test]
+    fn errata_located_by_header_and_rejects_malformed_tables() {
+        let root = std::env::temp_dir().join(format!("sep-pairs-errata-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        // 章节标题改名不影响定位：按表头找勘误表。
+        write_errata(
+            &root,
+            "## 八点五、改号\n\n| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |\n\
+             | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n\
+             | demo | 正文 | `x` | ① | y | 译注 | 凭证 |\n",
+        );
+        let map = errata(&root).expect("按表头应定位到勘误表");
+        assert_eq!(map.get("demo").map(Vec::len), Some(1), "{map:?}");
+        // 既无入表格式表头（仅 5 列其他表）→ 缺失报错。
+        write_errata(
+            &root,
+            "| slug | 位置 | 上游原文 | 疑问 | 处置 |\n| ---- | ---- | ---- | ---- | ---- |\n\
+             | demo | 正文 | `x` | 待考 | 保持 |\n",
+        );
+        assert!(errata(&root).is_err(), "缺勘误表头应报错");
+        // 行内列数不符 → 格式报错。
+        write_errata(
+            &root,
+            "| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |\n\
+             | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n\
+             | demo | 正文 | `x` | ① | y | 译注 |\n",
+        );
+        assert!(errata(&root).is_err(), "列数不符应报错");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn state_aliases_missing_or_invalid_naming_is_error() {
+        let root = std::env::temp_dir().join(format!("sep-pairs-naming-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh/x")).unwrap();
+        std::fs::create_dir_all(root.join("rules")).unwrap();
+        write_errata(&root, VALID_ERRATA);
+        std::fs::write(
+            root.join("zh/x/x.md"),
+            "# 测试条 (Author)\n\n## 1. 一\n\n## 参考文献\n\n## 学术工具\n",
+        )
+        .unwrap();
+        // naming.json 非法 JSON：gate 不得静默按空别名放行。
+        std::fs::write(root.join("rules/naming.json"), "{not-json").unwrap();
+        let env = run(&root, false, true, &["zh/x/x.md".to_string()]);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_NAMING"), "{:?}", env.errors);
+        // naming.json 缺失：同样报错。
+        std::fs::remove_file(root.join("rules/naming.json")).unwrap();
+        let env = run(&root, false, true, &["zh/x/x.md".to_string()]);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn run_reports_missing_explicit_path() {
+        let root = std::env::temp_dir().join(format!("sep-pairs-missing-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        write_errata(&root, VALID_ERRATA);
+        let env = run(&root, false, false, &["zh/x/missing.md".to_string()]);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_INPUT"), "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

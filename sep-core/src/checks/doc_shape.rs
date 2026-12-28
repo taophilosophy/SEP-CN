@@ -58,10 +58,19 @@ fn check_specs(root: &Path) -> Vec<Value> {
     issues
 }
 
+fn config_invalid(path: &Path, detail: impl Into<String>) -> Value {
+    json!({
+        "path": path.to_string_lossy(),
+        "rule": "config-invalid",
+        "detail": detail.into(),
+    })
+}
+
 fn check_rule_scope(root: &Path) -> Vec<Value> {
     let mut issues = Vec::new();
     let rules = root.join("rules");
     if !rules.is_dir() {
+        issues.push(config_invalid(&rules, "rules/ 目录缺失"));
         return issues;
     }
     for name in sorted_names(&rules) {
@@ -82,39 +91,64 @@ fn check_rule_scope(root: &Path) -> Vec<Value> {
         }
     }
     let pj = rules.join("pipeline.json");
-    if !pj.is_file() {
+    let text = match std::fs::read_to_string(&pj) {
+        Ok(v) => v,
+        Err(e) => {
+            issues.push(config_invalid(&pj, format!("读 pipeline.json 失败: {e}")));
+            return issues;
+        }
+    };
+    let pipe: Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(e) => {
+            issues.push(config_invalid(&pj, format!("pipeline.json 非法 JSON: {e}")));
+            return issues;
+        }
+    };
+    if !pipe.is_object() {
+        issues.push(config_invalid(&pj, "pipeline.json 顶层应为对象"));
         return issues;
     }
-    let Ok(text) = std::fs::read_to_string(&pj) else {
+    let Some(nodes) = pipe.get("nodes").and_then(|v| v.as_array()) else {
+        issues.push(config_invalid(&pj, "pipeline.json 缺 nodes 数组"));
         return issues;
     };
-    let Ok(pipe) = serde_json::from_str::<Value>(&text) else {
+    let Some(owner_map) = pipe.get("criteria_owner").and_then(|v| v.as_object()) else {
+        issues.push(config_invalid(&pj, "pipeline.json 缺 criteria_owner 对象"));
         return issues;
     };
-    let owner: BTreeMap<String, Value> = pipe["criteria_owner"]
-        .as_object()
-        .map(|m| m.iter().map(|(k, v)| (k.clone(), v.clone())).collect())
-        .unwrap_or_default();
-    let carrier: BTreeSet<String> = pipe["criteria_carrier"]
-        .as_object()
-        .map(|m| m.keys().cloned().collect())
-        .unwrap_or_default();
+    let Some(carrier_map) = pipe.get("criteria_carrier").and_then(|v| v.as_object()) else {
+        issues.push(config_invalid(&pj, "pipeline.json 缺 criteria_carrier 对象"));
+        return issues;
+    };
+    let owner: BTreeMap<String, Value> = owner_map.iter().map(|(k, v)| (k.clone(), v.clone())).collect();
+    let carrier: BTreeSet<String> = carrier_map.keys().cloned().collect();
     let mut used: BTreeSet<String> = BTreeSet::new();
-    for node in pipe["nodes"].as_array().into_iter().flatten() {
-        for c in node["criteria"].as_array().into_iter().flatten() {
-            if let Some(key) = c.as_str() {
-                used.insert(key.to_string());
-                if !owner.contains_key(key) {
-                    issues.push(json!({
-                        "path": pj.to_string_lossy(),
-                        "rule": "owner-missing",
-                        "detail": format!(
-                            "节点 {} 判据 {} 无 criteria_owner",
-                            node["id"].as_str().unwrap_or(""),
-                            key
-                        ),
-                    }));
-                }
+    for node in nodes {
+        let Some(node) = node.as_object() else {
+            issues.push(config_invalid(&pj, "nodes 元素应为对象"));
+            continue;
+        };
+        let Some(id) = node.get("id").and_then(|v| v.as_str()) else {
+            issues.push(config_invalid(&pj, "节点缺 id 字符串"));
+            continue;
+        };
+        let Some(criteria) = node.get("criteria").and_then(|v| v.as_array()) else {
+            issues.push(config_invalid(&pj, format!("节点 {id} 缺 criteria 数组")));
+            continue;
+        };
+        for c in criteria {
+            let Some(key) = c.as_str() else {
+                issues.push(config_invalid(&pj, format!("节点 {id} criteria 元素应为字符串")));
+                continue;
+            };
+            used.insert(key.to_string());
+            if !owner.contains_key(key) {
+                issues.push(json!({
+                    "path": pj.to_string_lossy(),
+                    "rule": "owner-missing",
+                    "detail": format!("节点 {id} 判据 {key} 无 criteria_owner"),
+                }));
             }
         }
     }
@@ -284,6 +318,29 @@ mod tests {
             "{}",
         );
         assert!(rules(&check_rule_scope(&root)).contains(&"orphan-owner".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn corrupt_or_missing_pipeline_is_config_invalid_not_silent_green() {
+        let root = scope_root("scope-missing", false, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        std::fs::remove_file(root.join("rules/pipeline.json")).unwrap();
+        assert!(rules(&check_rule_scope(&root)).contains(&"config-invalid".to_string()));
+        assert_eq!(run(&root).exit_code, EXIT_VIOLATION);
+        let _ = std::fs::remove_dir_all(&root);
+
+        let root = scope_root("scope-corrupt", false, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        std::fs::write(root.join("rules/pipeline.json"), "{truncated").unwrap();
+        assert!(rules(&check_rule_scope(&root)).contains(&"config-invalid".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+
+        let root = scope_root("scope-no-owner", false, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        std::fs::write(
+            root.join("rules/pipeline.json"),
+            r#"{"nodes":[{"id":"n1","criteria":["check_a"]}],"criteria_carrier":{}}"#,
+        )
+        .unwrap();
+        assert!(rules(&check_rule_scope(&root)).contains(&"config-invalid".to_string()));
         let _ = std::fs::remove_dir_all(&root);
     }
 }

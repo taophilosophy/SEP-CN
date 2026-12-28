@@ -2,7 +2,7 @@
 //! 机检做形态与白名单，人审判换算与语境；`--init` 写 `state/axis/<slug>.measure.json`。
 
 use crate::axis;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -394,6 +394,22 @@ fn report_path(root: &Path, slug: &str) -> PathBuf {
     root.join("state").join("axis").join(format!("{slug}.measure.json"))
 }
 
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("measure");
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    if let Err(e) = fs::write(&tmp, text) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("替换失败 {}：{e}", path.display()));
+    }
+    Ok(())
+}
+
 fn merge(root: &Path, fresh: &mut Manifest) {
     let Some(text) = axis::read_doc(&report_path(root, &fresh.slug)) else {
         return;
@@ -451,14 +467,30 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     let tables = load_tables(root);
     let fp_list = super::false_positives::List::load(root);
     let mut fp_suppressed = 0usize;
-    let mut files = Vec::new();
-    let mut problems = Vec::new();
+    let mut loaded: Vec<(PathBuf, String, String)> = Vec::with_capacity(targets.len());
+    let mut read_errors: Vec<String> = Vec::new();
     for p in targets {
         let rel = p
             .strip_prefix(root)
             .map(|x| x.to_string_lossy().replace('\\', "/"))
             .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
-        let text = axis::read_doc(&p).unwrap_or_default();
+        match axis::read_doc(&p) {
+            Some(text) => loaded.push((p, rel, text)),
+            None => read_errors.push(format!("读取失败：{rel}")),
+        }
+    }
+    if !read_errors.is_empty() {
+        return Envelope::new("audit.measure", EXIT_INPUT_MISSING).with_errors(
+            read_errors
+                .into_iter()
+                .map(|e| Diagnostic::error("E_READ", e))
+                .collect(),
+        );
+    }
+    let mut files = Vec::new();
+    let mut problems = Vec::new();
+    let mut init_errors: Vec<String> = Vec::new();
+    for (p, rel, text) in loaded {
         let slug = axis::slug_of(&p);
         let mut data = scan_text(&text, &slug, &tables);
         let lines: Vec<&str> = text.lines().collect();
@@ -471,12 +503,15 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
         fp_suppressed += suppressed_here;
         if init {
             merge(root, &mut data);
-            let dir = root.join("state").join("axis");
-            let _ = fs::create_dir_all(&dir);
             let mut payload = serde_json::to_value(&data).unwrap_or(json!({}));
             payload["false_positive_list"] = fp_list.summary(suppressed_here);
-            if let Ok(text) = serde_json::to_string_pretty(&payload) {
-                let _ = fs::write(report_path(root, &slug), text + "\n");
+            match serde_json::to_string_pretty(&payload) {
+                Ok(text) => {
+                    if let Err(err) = write_atomic(&report_path(root, &slug), &(text + "\n")) {
+                        init_errors.push(format!("{slug}: {err}"));
+                    }
+                }
+                Err(err) => init_errors.push(format!("{slug}: 序列化失败：{err}")),
             }
         }
         if gate_flag {
@@ -499,7 +534,8 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     };
     let fp_errors = fp_list.error_diagnostics();
     let gate_failed = gate_flag && !problems.is_empty();
-    let exit = if !fp_errors.is_empty() || gate_failed {
+    let init_failed = !init_errors.is_empty();
+    let exit = if !fp_errors.is_empty() || gate_failed || init_failed {
         EXIT_VIOLATION
     } else {
         EXIT_OK
@@ -515,6 +551,13 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     let mut diagnostics = fp_errors;
     if gate_failed {
         diagnostics.push(Diagnostic::error("E_MEASURE", format!("{} 项未处置", problems.len())));
+    }
+    if init_failed {
+        let detail = init_errors.iter().take(3).cloned().collect::<Vec<_>>().join("；");
+        diagnostics.push(Diagnostic::error(
+            "E_WRITE",
+            format!("{} 项 init 写入失败：{detail}", init_errors.len()),
+        ));
     }
     if !diagnostics.is_empty() {
         envelope = envelope.with_errors(diagnostics);
@@ -692,6 +735,112 @@ mod tests {
                 .as_array()
                 .is_some_and(|a| a.iter().any(|x| x.as_str().is_some_and(|s| s.contains("词表缺失"))))
         );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[cfg(windows)]
+    struct FileLock {
+        _file: fs::File,
+    }
+
+    #[cfg(windows)]
+    fn lock_read_denied(path: &Path) -> FileLock {
+        use std::os::windows::fs::OpenOptionsExt;
+        let file = fs::OpenOptions::new()
+            .read(true)
+            .share_mode(0)
+            .open(path)
+            .expect("锁定文件失败");
+        FileLock { _file: file }
+    }
+
+    #[cfg(unix)]
+    struct FileLock {
+        path: std::path::PathBuf,
+    }
+
+    #[cfg(unix)]
+    fn lock_read_denied(path: &Path) -> FileLock {
+        use std::os::unix::fs::PermissionsExt;
+        fs::set_permissions(path, fs::Permissions::from_mode(0o000)).expect("修改权限失败");
+        FileLock {
+            path: path.to_path_buf(),
+        }
+    }
+
+    #[cfg(unix)]
+    impl Drop for FileLock {
+        fn drop(&mut self) {
+            use std::os::unix::fs::PermissionsExt;
+            let _ = fs::set_permissions(&self.path, fs::Permissions::from_mode(0o644));
+        }
+    }
+
+    #[cfg(any(windows, unix))]
+    #[test]
+    fn measure_read_failure_is_explicit_error() {
+        let root = temp_root("unreadable");
+        fs::create_dir_all(root.join("zh/m")).expect("zh dir");
+        let file = root.join("zh/m/test.md");
+        fs::write(&file, "## 1. 节\n\n距离 5km。\n").expect("write zh");
+        write_list(&root, "");
+        let paths = ["zh/m/test.md".to_string()];
+        let lock = lock_read_denied(&file);
+        let env = run(&root, Some(&paths[..]), false, false, None);
+        drop(lock);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "读失败应显式报错：{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_READ" && e.message.contains("zh/m/test.md")),
+            "{:?}",
+            env.errors
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn measure_init_write_failure_is_reported() {
+        let root = temp_root("init-fail");
+        fs::create_dir_all(root.join("zh/m")).expect("zh dir");
+        fs::write(root.join("zh/m/test.md"), "## 1. 节\n\n距离 5km。\n").expect("write zh");
+        write_list(&root, "");
+        // state/axis 位置被普通文件占据 → create_dir_all 失败
+        fs::create_dir_all(root.join("state")).expect("state dir");
+        fs::write(root.join("state/axis"), "阻塞目录").expect("blocker");
+        let paths = ["zh/m/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), true, false, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "init 写入失败必须报错，不得假绿");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_WRITE" && e.message.contains("init")),
+            "{:?}",
+            env.errors
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn measure_init_write_is_atomic_and_leaves_no_tmp() {
+        let root = temp_root("init-atomic");
+        fs::create_dir_all(root.join("zh/m")).expect("zh dir");
+        fs::write(root.join("zh/m/test.md"), "## 1. 节\n\n距离 5km。\n").expect("write zh");
+        write_list(&root, "");
+        let paths = ["zh/m/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), true, false, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let report = root.join("state/axis/test.measure.json");
+        let text = fs::read_to_string(&report).expect("read report");
+        let value: Value = serde_json::from_str(&text).expect("report json");
+        assert_eq!(value["schema"], "measure-manifest/v1");
+        let leftovers: Vec<String> = fs::read_dir(root.join("state/axis"))
+            .expect("list state")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.contains(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
         let _ = fs::remove_dir_all(&root);
     }
 }

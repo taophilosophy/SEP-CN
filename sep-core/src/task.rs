@@ -414,6 +414,53 @@ fn sha256_file(path: &Path) -> Result<String, String> {
     Ok(crate::hex_lower(h.finalize()))
 }
 
+/// 准备同目录临时文件（写满＋fsync＋读回比对），尚未替换目标。
+fn prepare_atomic_write(path: &Path, text: &str) -> Result<PathBuf, String> {
+    let dir = path
+        .parent()
+        .ok_or_else(|| format!("路径无父目录: {}", path.display()))?;
+    let name = path
+        .file_name()
+        .map(|x| x.to_string_lossy().to_string())
+        .unwrap_or_default();
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    let written = (|| -> Result<(), String> {
+        let mut f = fs::File::create(&tmp).map_err(|e| format!("建临时文件失败 {}: {e}", tmp.display()))?;
+        f.write_all(text.as_bytes())
+            .map_err(|e| format!("写临时文件失败 {}: {e}", tmp.display()))?;
+        f.sync_all().map_err(|e| format!("fsync 失败 {}: {e}", tmp.display()))?;
+        Ok(())
+    })();
+    if let Err(e) = written {
+        let _ = fs::remove_file(&tmp);
+        return Err(e);
+    }
+    let back = fs::read(&tmp).map_err(|e| format!("读回临时文件失败 {}: {e}", tmp.display()))?;
+    if back != text.as_bytes() {
+        let _ = fs::remove_file(&tmp);
+        return Err("写入自校验失败：临时文件内容不符".into());
+    }
+    Ok(tmp)
+}
+
+fn commit_atomic_write(tmp: &Path, path: &Path) -> Result<(), String> {
+    fs::rename(tmp, path).map_err(|e| {
+        let _ = fs::remove_file(tmp);
+        format!("原子替换失败 {}: {e}", path.display())
+    })
+}
+
+/// 中文文档原子写：临时文件→fsync→读回→rename→读回。
+fn write_text_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let tmp = prepare_atomic_write(path, text)?;
+    commit_atomic_write(&tmp, path)?;
+    let back = fs::read(path).map_err(|e| format!("替换后读回失败 {}: {e}", path.display()))?;
+    if back != text.as_bytes() {
+        return Err("替换后自校验失败：文件内容不符".into());
+    }
+    Ok(())
+}
+
 // ---------- 命令 ----------
 
 pub fn show(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
@@ -472,7 +519,8 @@ pub fn clear(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
         )));
     }
     let new_text = format!("{}\n", first.trim_end());
-    fs::write(&full, new_text).map_err(|e| format!("写中文文档失败: {e}"))?;
+    let previous = task.clone();
+    let tmp = prepare_atomic_write(&full, &new_text)?;
 
     set_state(&mut task, "cleared");
     push_step(
@@ -480,7 +528,20 @@ pub fn clear(ctx: &Ctx, slug: &str) -> TaskResult<Value> {
         json!({"step": "clear", "status": "ok", "actor": "task_ops",
         "at": now_iso(), "evidence": "baseline gate: hash_ok"}),
     );
-    ctx.save_task(&task)?;
+    if let Err(e) = ctx.save_task(&task) {
+        let _ = fs::remove_file(&tmp);
+        return Err(e.into());
+    }
+    if let Err(e) = commit_atomic_write(&tmp, &full) {
+        let _ = ctx.save_task(&previous);
+        return Err(e.into());
+    }
+    let back = fs::read(&full).map_err(|e| format!("替换后读回失败: {e}"))?;
+    if back != new_text.as_bytes() {
+        let _ = ctx.save_task(&previous);
+        let _ = write_text_atomic(&full, &text);
+        return Err("替换后自校验失败：中文文档内容不符".into());
+    }
     Ok(task)
 }
 
@@ -520,6 +581,7 @@ pub fn reopen(ctx: &Ctx, slug: &str, reason: &str, actor: &str, upstream_sync: b
             Value::Array(b.clone())
         )));
     }
+    let previous = task.clone();
     set_state(&mut task, "pending");
     let mut step = json!({"step": "reopen", "status": "ok", "actor": actor,
         "at": now_iso(), "evidence": reason});
@@ -527,8 +589,7 @@ pub fn reopen(ctx: &Ctx, slug: &str, reason: &str, actor: &str, upstream_sync: b
         step["bypass"] = json!("upstream-sync（ADR-0051 R3：在途吸收上游同步）");
     }
     push_step(&mut task, step);
-    ctx.save_task(&task)?;
-    journal_append(ctx, &task, "reopen", reason, actor)?;
+    commit_task_with_journal(ctx, &previous, &task, "reopen", reason, actor)?;
     Ok(task)
 }
 
@@ -798,6 +859,47 @@ fn journal_append(ctx: &Ctx, task: &Value, step: &str, evidence: &str, actor: &s
     Ok(())
 }
 
+/// 预检 journal 事件可构造且目标文件可追加，避免任务状态已落盘而事件写不进去。
+fn journal_preflight(ctx: &Ctx, task: &Value, step: &str, evidence: &str, actor: &str) -> Result<(), String> {
+    let reg = ctx.registry()?;
+    if journal::step_to_event(&reg, step, evidence, &now_iso(), actor, "main").is_none() {
+        return Ok(());
+    }
+    let slug = task["slug"].as_str().ok_or("任务缺 slug")?;
+    if !Ctx::is_safe_slug(slug) {
+        return Err(format!("非法任务 slug: {slug:?}"));
+    }
+    let path = journal::journal_path(&ctx.root, slug);
+    if let Some(parent) = path.parent() {
+        fs::create_dir_all(parent).map_err(|e| format!("建 journal 目录失败 {}: {e}", parent.display()))?;
+    }
+    let f = fs::OpenOptions::new()
+        .create(true)
+        .append(true)
+        .open(&path)
+        .map_err(|e| format!("journal 不可写 {}: {e}", path.display()))?;
+    drop(f);
+    Ok(())
+}
+
+/// 两阶段提交：先预检 journal 可写，再落任务；journal 追加失败时回滚任务快照。
+fn commit_task_with_journal(
+    ctx: &Ctx,
+    previous: &Value,
+    task: &Value,
+    step: &str,
+    evidence: &str,
+    actor: &str,
+) -> Result<(), String> {
+    journal_preflight(ctx, task, step, evidence, actor)?;
+    ctx.save_task(task)?;
+    if let Err(e) = journal_append(ctx, task, step, evidence, actor) {
+        let _ = ctx.save_task(previous);
+        return Err(e);
+    }
+    Ok(())
+}
+
 /// 状态推进（step 门禁＋tasks 写回＋journal 只追加）。
 pub fn advance(
     ctx: &Ctx,
@@ -898,14 +1000,14 @@ pub fn advance(
         .get(&step)
         .cloned()
         .ok_or_else(|| TaskError::precondition(format!("step {step} 无目标状态")))?;
+    let previous = task.clone();
     set_state(&mut task, &target);
     let mut rec = json!({"step": step, "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence});
     if step == "sg-03" {
         rec["mandate"] = json!(mandate);
     }
     push_step(&mut task, rec);
-    ctx.save_task(&task)?;
-    journal_append(ctx, &task, &step, evidence, actor)?;
+    commit_task_with_journal(ctx, &previous, &task, &step, evidence, actor)?;
     Ok(task)
 }
 
@@ -979,13 +1081,13 @@ pub fn revert_state(ctx: &Ctx, slug: &str, to_state: &str, reason: &str, actor: 
         ));
     }
     let evidence = format!("回退到 {to_state}；依据：{reason}");
+    let previous = task.clone();
     push_step(
         &mut task,
         json!({"step": "revert-state", "status": "ok", "actor": actor, "at": now_iso(), "evidence": evidence}),
     );
     set_state(&mut task, &to_state);
-    ctx.save_task(&task)?;
-    journal_append(ctx, &task, "revert-state", &evidence, actor)?;
+    commit_task_with_journal(ctx, &previous, &task, "revert-state", &evidence, actor)?;
     Ok(task)
 }
 
@@ -1019,12 +1121,13 @@ pub fn source_audit(ctx: &Ctx, slug: &str, actor: &str, evidence: &str) -> TaskR
         ));
     }
     source_gate(ctx, slug)?;
+    let previous = task.clone();
     push_step(
         &mut task,
         json!({"step": "ex-04", "status": "ok", "actor": actor, "at": now_iso(), "evidence": format!("补课（ADR-0052，状态不迁移）：{evidence}")}),
     );
-    ctx.save_task(&task)?;
-    journal_append(ctx, &task, "ex-04", &format!("补课（ADR-0052）：{evidence}"), actor)?;
+    let journal_evidence = format!("补课（ADR-0052）：{evidence}");
+    commit_task_with_journal(ctx, &previous, &task, "ex-04", &journal_evidence, actor)?;
     Ok(task)
 }
 
@@ -2018,6 +2121,11 @@ mod tests {
         let _b = Bypass::new();
         real_gate("audit");
         let root = setup_full("dollar");
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
+        fs::create_dir_all(root.join("tools/data")).unwrap();
+        for name in ["sep-macro-names.json", "mathjax3-macros.json"] {
+            fs::copy(repo.join("tools/data").join(name), root.join("tools/data").join(name)).unwrap();
+        }
         let ctx = Ctx::new(&root);
         fs::write(root.join("zh/a/g.md"), "# 测试标题\n\n值 $x 未配对。\n").unwrap();
         new_task(&ctx, &root, "g1", "zh/a/g.md");
@@ -2249,6 +2357,84 @@ mod tests {
         clear(&ctx, "c").unwrap();
         assert_eq!(fs::read_to_string(root.join("zh/a/c.md")).unwrap(), "# 测试标题\n");
         assert_eq!(show(&ctx, "c").unwrap()["state"], "cleared");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn clear_keeps_zh_intact_when_task_save_fails() {
+        let _b = Bypass::new();
+        let root = setup_full("clear-atomic");
+        let ctx = Ctx::new(&root);
+        fs::write(root.join("zh/a/c.md"), "# 测试标题\n\n旧正文不可丢。\n").unwrap();
+        new_task(&ctx, &root, "c", "zh/a/c.md");
+        // 把任务 JSON 的 slug 改成非法值，使 save_task 在校验时失败。
+        let mut task = ctx.load_task("c").unwrap().unwrap();
+        task["slug"] = json!("../bad");
+        fs::write(
+            root.join("tasks/c/c.json"),
+            serde_json::to_string_pretty(&task).unwrap() + "\n",
+        )
+        .unwrap();
+        assert!(clear(&ctx, "c").is_err(), "任务写盘失败应报错");
+        assert_eq!(
+            fs::read_to_string(root.join("zh/a/c.md")).unwrap(),
+            "# 测试标题\n\n旧正文不可丢。\n",
+            "任务写盘失败时中文正文不得被截断"
+        );
+        let leftovers: Vec<_> = fs::read_dir(root.join("zh/a"))
+            .unwrap()
+            .flatten()
+            .filter(|e| e.file_name().to_string_lossy().ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "失败后不得残留临时文件: {leftovers:?}");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn journal_failure_leaves_task_state_unchanged() {
+        let _b = Bypass::new();
+        let root = setup_full("journal-fail");
+        let ctx = Ctx::new(&root);
+        new_task(&ctx, &root, "jf", "zh/a/a.md");
+        clear(&ctx, "jf").unwrap();
+        // 把 journal 目标堵成目录，使其不可追加。
+        fs::create_dir_all(root.join("journal/j/jf.ndjson")).unwrap();
+
+        let before = ctx.load_task("jf").unwrap().unwrap();
+        assert!(advance(&ctx, "jf", "s0", "t", "源审计记录", false, "").is_err());
+        let after = ctx.load_task("jf").unwrap().unwrap();
+        assert_eq!(after["state"], before["state"], "advance 失败不得改状态");
+        assert_eq!(after["steps"], before["steps"], "advance 失败不得追加 steps");
+
+        let mut t = after.clone();
+        t["state"] = json!("rv-02_checked");
+        t["steps"] = json!([]);
+        ctx.save_task(&t).unwrap();
+        assert!(source_audit(&ctx, "jf", "t", "补课凭证").is_err());
+        let after = ctx.load_task("jf").unwrap().unwrap();
+        assert_eq!(after["state"], "rv-02_checked");
+        assert!(after["steps"].as_array().is_some_and(|a| a.is_empty()));
+
+        let mut t = after.clone();
+        t["state"] = json!("done");
+        t["steps"] = json!([{"step":"done","status":"ok","actor":"t","at":"2026-01-01T00:00:00Z","evidence":"e"}]);
+        ctx.save_task(&t).unwrap();
+        assert!(reopen(&ctx, "jf", "返工", "t", false).is_err());
+        let after = ctx.load_task("jf").unwrap().unwrap();
+        assert_eq!(after["state"], "done");
+        assert_eq!(after["steps"].as_array().map(Vec::len), Some(1));
+
+        let mut t = after.clone();
+        t["state"] = json!("sg-02_checked");
+        t["steps"] = json!([
+            {"step":"tr-04","status":"ok","actor":"t","at":"2026-01-01T00:00:00Z","evidence":"e"},
+            {"step":"sg-02","status":"ok","actor":"t","at":"2026-01-01T00:00:00Z","evidence":"e"}
+        ]);
+        ctx.save_task(&t).unwrap();
+        assert!(revert_state(&ctx, "jf", "rv-01_checked", "回退依据", "t").is_err());
+        let after = ctx.load_task("jf").unwrap().unwrap();
+        assert_eq!(after["state"], "sg-02_checked");
+        assert_eq!(after["steps"].as_array().map(Vec::len), Some(2));
         fs::remove_dir_all(&root).ok();
     }
 

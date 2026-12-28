@@ -70,6 +70,9 @@ pub fn deslotify(text: &str, slug: &str) -> String {
 pub fn split_page(t: &str) -> Result<SplitPage, String> {
     let i1 = t.find(B1).ok_or("缺 BEGIN ARTICLE 标记")?;
     let i2 = t.find(E1).ok_or("缺 END ARTICLE 标记")?;
+    if i2 < i1 {
+        return Err("END ARTICLE 标记位于 BEGIN ARTICLE 之前".into());
+    }
     let pre_all = &t[..i1];
     let h = pre_all.find("</head>").ok_or("缺 </head>")? + "</head>".len();
     let head = &pre_all[..h];
@@ -106,6 +109,15 @@ pub fn split_page(t: &str) -> Result<SplitPage, String> {
         .max()
         .ok_or("缺 DCTERMS meta")?;
     let line_end = head[last..].find('\n').ok_or("meta 块无行尾")? + last;
+    if first < tm.end() {
+        return Err("citation meta 位于 <title> 之前".into());
+    }
+    if last < first {
+        return Err("DCTERMS meta 位于 citation meta 之前".into());
+    }
+    if line_end < first {
+        return Err("meta 块行尾位于 citation meta 之前".into());
+    }
     Ok(SplitPage {
         head_a: head[..tm.start()].to_string(),
         title: head[tm.start()..tm.end()].to_string(),
@@ -302,5 +314,39 @@ mod tests {
             sp.meta_block
         );
         assert_eq!(sp.head_a, "<html><head>\n");
+    }
+
+    fn head_with(head_inner: &str) -> String {
+        format!("<html><head>\n{head_inner}</head><body>PRE<!-- BEGIN ARTICLE HTML -->ART<!-- END ARTICLE HTML -->POST")
+    }
+
+    #[test]
+    fn split_page_rejects_end_marker_before_begin() {
+        let t = format!(
+            "<!-- END ARTICLE HTML -->{}<!-- BEGIN ARTICLE HTML -->ART<!-- END ARTICLE HTML -->",
+            head_with(
+                "<title>\nT\n</title>\n<meta name=\"citation_title\" content=\"T\" />\n<meta name=\"DCTERMS.issued\" content=\"2020\" />\n"
+            )
+        );
+        let err = split_page(&t).expect_err("END 在 BEGIN 之前应报错");
+        assert!(err.contains("END ARTICLE"), "{err}");
+    }
+
+    #[test]
+    fn split_page_rejects_citation_meta_before_title() {
+        let t = head_with(
+            "<meta name=\"citation_title\" content=\"T\" />\n<title>\nT\n</title>\n<meta name=\"DCTERMS.issued\" content=\"2020\" />\n",
+        );
+        let err = split_page(&t).expect_err("citation meta 在 title 之前应报错");
+        assert!(err.contains("title"), "{err}");
+    }
+
+    #[test]
+    fn split_page_rejects_dcterms_before_citation() {
+        let t = head_with(
+            "<title>\nT\n</title>\n<meta name=\"DCTERMS.issued\" content=\"2020\" />\n<meta name=\"citation_title\" content=\"T\" />\n",
+        );
+        let err = split_page(&t).expect_err("DCTERMS 在 citation meta 之前应报错");
+        assert!(err.contains("DCTERMS"), "{err}");
     }
 }

@@ -2,8 +2,9 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
-use std::io;
-use std::path::Path;
+use std::io::{self, Write};
+use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicU64, Ordering};
 
 use regex::Regex;
 use sha2::{Digest, Sha256};
@@ -185,6 +186,39 @@ pub fn escape(text: &str) -> String {
     text.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;")
 }
 
+/// C-04：XML 属性值转义（含换行/制表符字符引用，与 tbx_export 同口径）。
+fn quote_attr(s: &str) -> String {
+    let mut out = String::from("\"");
+    for c in s.chars() {
+        match c {
+            '&' => out.push_str("&amp;"),
+            '<' => out.push_str("&lt;"),
+            '>' => out.push_str("&gt;"),
+            '"' => out.push_str("&quot;"),
+            '\n' => out.push_str("&#10;"),
+            '\r' => out.push_str("&#13;"),
+            '\t' => out.push_str("&#9;"),
+            _ => out.push(c),
+        }
+    }
+    out.push('"');
+    out
+}
+
+fn valid_lang_tag(s: &str) -> bool {
+    if s.is_empty() || s.len() > 64 {
+        return false;
+    }
+    let mut parts = s.split('-');
+    let Some(primary) = parts.next() else {
+        return false;
+    };
+    if !(2..=8).contains(&primary.len()) || !primary.chars().all(|c| c.is_ascii_alphabetic()) {
+        return false;
+    }
+    parts.all(|p| (1..=8).contains(&p.len()) && p.chars().all(|c| c.is_ascii_alphanumeric()))
+}
+
 pub fn unescape(text: &str) -> String {
     text.replace("&lt;", "<")
         .replace("&gt;", ">")
@@ -330,11 +364,11 @@ pub fn serialize(kind: Kind, records: &[Record], counts: &HeaderCounts) -> Strin
     out.push_str("  </tbxHeader>\n");
     out.push_str("  <text>\n    <body>\n");
     for rec in sorted(records) {
-        out.push_str(&format!("      <conceptEntry id=\"{}\">\n", rec.id));
+        out.push_str(&format!("      <conceptEntry id={}>\n", quote_attr(&rec.id)));
         for (typ, value) in descrip_lines(rec) {
             out.push_str(&format!(
-                "        <descrip type=\"{}\">{}</descrip>\n",
-                typ,
+                "        <descrip type={}>{}</descrip>\n",
+                quote_attr(typ),
                 escape(&value)
             ));
         }
@@ -345,14 +379,15 @@ pub fn serialize(kind: Kind, records: &[Record], counts: &HeaderCounts) -> Strin
                 rec.source_lang.clone()
             };
             out.push_str(&format!(
-                "        <langSec xml:lang=\"{}\"><termSec><term>{}</term></termSec></langSec>\n",
-                lang,
+                "        <langSec xml:lang={}><termSec><term>{}</term></termSec></langSec>\n",
+                quote_attr(&lang),
                 escape(&rec.source)
             ));
         }
         if !rec.target.is_empty() {
             out.push_str(&format!(
-                "        <langSec xml:lang=\"zh-Hans\"><termSec><term>{}</term></termSec></langSec>\n",
+                "        <langSec xml:lang={}><termSec><term>{}</term></termSec></langSec>\n",
+                quote_attr("zh-Hans"),
                 escape(&rec.target)
             ));
         }
@@ -377,7 +412,7 @@ fn attr(line: &str, name: &str) -> Option<String> {
     let start = line.find(&needle)? + needle.len();
     let rest = &line[start..];
     let end = rest.find('"')?;
-    Some(rest[..end].to_string())
+    Some(unescape(&rest[..end]))
 }
 
 fn between(line: &str, open: &str, close: &str) -> Option<String> {
@@ -547,6 +582,9 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
         if rec.source.is_empty() && rec.target.is_empty() {
             errors.push(format!("{} 缺 term", rec.id));
         }
+        if !rec.source_lang.is_empty() && !valid_lang_tag(&rec.source_lang) {
+            errors.push(format!("{} source_lang 非法: {}", rec.id, rec.source_lang));
+        }
         if !matches!(rec.status.as_str(), "candidate" | "current" | "deprecated") {
             errors.push(format!("{} status 非法: {}", rec.id, rec.status));
         }
@@ -603,29 +641,82 @@ pub fn by_section(records: &[Record]) -> BTreeMap<String, usize> {
     m
 }
 
+static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
+
+fn temp_sibling(path: &Path, tag: &str) -> PathBuf {
+    let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("termbase.tbx");
+    let seq = TEMP_SEQ.fetch_add(1, Ordering::Relaxed);
+    let pid = std::process::id();
+    path.with_file_name(format!(".{file}.{tag}-{pid}-{seq}"))
+}
+
+fn fs_rename(from: &Path, to: &Path) -> io::Result<()> {
+    fs::rename(from, to)
+}
+
+/// C-05：替换前保留原文件备份；二次 rename 失败必须恢复原文件，不得先删正本。
+fn replace_file<R>(path: &Path, tmp: &Path, rename: &R) -> io::Result<()>
+where
+    R: Fn(&Path, &Path) -> io::Result<()>,
+{
+    match rename(tmp, path) {
+        Ok(()) => Ok(()),
+        Err(first) => {
+            if !path.exists() {
+                return Err(first);
+            }
+            let backup = temp_sibling(path, "bak");
+            rename(path, &backup)?;
+            match rename(tmp, path) {
+                Ok(()) => {
+                    let _ = fs::remove_file(&backup);
+                    Ok(())
+                }
+                Err(e) => {
+                    let _ = rename(&backup, path);
+                    Err(e)
+                }
+            }
+        }
+    }
+}
+
 pub fn write_atomic(path: &Path, content: &str) -> io::Result<()> {
+    if path.is_dir() {
+        return Err(io::Error::new(
+            io::ErrorKind::InvalidInput,
+            format!("目标路径是目录，拒绝覆盖：{}", path.display()),
+        ));
+    }
     if let Some(parent) = path.parent() {
         fs::create_dir_all(parent)?;
     }
-    let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("termbase.tbx");
-    let tmp = path.with_file_name(format!(".{}.tmp-{}", file, std::process::id()));
-    fs::write(&tmp, content.as_bytes())?;
-    if fs::rename(&tmp, path).is_ok() {
-        return Ok(());
+    let tmp = temp_sibling(path, "tmp");
+    {
+        let mut f = fs::File::create(&tmp)?;
+        f.write_all(content.as_bytes())?;
+        f.sync_all()?;
     }
-    if path.exists() {
-        fs::remove_file(path)?;
-        let r = fs::rename(&tmp, path);
-        if r.is_err() {
-            let _ = fs::remove_file(&tmp);
-        }
-        return r;
-    }
-    let r = fs::rename(&tmp, path);
-    if r.is_err() {
+    let back = fs::read(&tmp)?;
+    if back != content.as_bytes() {
         let _ = fs::remove_file(&tmp);
+        return Err(io::Error::new(
+            io::ErrorKind::InvalidData,
+            "写入自校验失败：临时文件内容不符",
+        ));
     }
-    r
+    if let Err(e) = replace_file(path, &tmp, &fs_rename) {
+        let _ = fs::remove_file(&tmp);
+        return Err(e);
+    }
+    let back = fs::read(path)?;
+    if back != content.as_bytes() {
+        return Err(io::Error::new(
+            io::ErrorKind::InvalidData,
+            "替换后自校验失败：文件内容不符",
+        ));
+    }
+    Ok(())
 }
 
 #[cfg(test)]
@@ -724,5 +815,111 @@ mod tests {
         assert_eq!(Kind::Terms.profile_version(), "1");
         assert_eq!(Kind::Persons.profile_version(), "1");
         assert_eq!(Kind::Quotations.profile_version(), "2");
+    }
+
+    fn tbx_tmp(tag: &str) -> PathBuf {
+        let dir = std::env::temp_dir().join(format!("sep-tbx-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(&dir).unwrap();
+        dir
+    }
+
+    /// C-04：source_lang 非法语言标签必须校验报错。
+    #[test]
+    fn validate_rejects_invalid_source_lang() {
+        let mut r = Record::base(Kind::Terms, "k", "src", "目标");
+        r.section = "A".to_string();
+        r.order = 0;
+        r.date = "2026-12-01".to_string();
+        r.source_ref = "ADR".to_string();
+        r.source_lang = "en\"><x".to_string();
+        let errs = validate(&[r], Kind::Terms);
+        assert!(errs.iter().any(|e| e.contains("source_lang 非法")), "{errs:?}");
+        for ok in ["en", "zh-Hant", "grc", "und", "pt-BR"] {
+            let mut r = Record::base(Kind::Terms, "k", "src", "目标");
+            r.section = "A".to_string();
+            r.order = 0;
+            r.date = "2026-12-01".to_string();
+            r.source_ref = "ADR".to_string();
+            r.source_lang = ok.to_string();
+            assert!(validate(&[r], Kind::Terms).is_empty(), "合法语言标签被拒：{ok}");
+        }
+    }
+
+    /// C-04：属性值必须转义，恶意 source_lang 不得写出非法 XML。
+    #[test]
+    fn serialize_escapes_attribute_values() {
+        let mut r = Record::base(Kind::Terms, "k", "src", "目标");
+        r.section = "A".to_string();
+        r.order = 0;
+        r.date = "2026-12-01".to_string();
+        r.source_ref = "ADR".to_string();
+        r.source_lang = "en\"><x".to_string();
+        let recs = vec![r];
+        let text = serialize(Kind::Terms, &recs, &counts(&recs));
+        assert!(!text.contains("xml:lang=\"en\"><x\""), "{text}");
+        assert!(text.contains("xml:lang=\"en&quot;&gt;&lt;x\""), "{text}");
+        let dir = tbx_tmp("attr-escape");
+        let p = dir.join("t.tbx");
+        fs::write(&p, &text).unwrap();
+        let parsed = parse(&p).expect("serialize 输出应可解析");
+        assert_eq!(parsed.records[0].source_lang, "en\"><x");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// C-05：目标被目录占据时不得遗留临时文件，且原目录完好。
+    #[test]
+    fn write_atomic_directory_target_leaves_no_tmp() {
+        let dir = tbx_tmp("write-dir");
+        let target = dir.join("terms.tbx");
+        fs::create_dir_all(&target).unwrap();
+        let err = write_atomic(&target, "content").unwrap_err();
+        assert!(err.to_string().contains("目录"), "{err}");
+        assert!(target.is_dir());
+        let leftovers: Vec<String> = fs::read_dir(&dir)
+            .unwrap()
+            .flatten()
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.contains(".tmp-") || n.contains(".bak-"))
+            .collect();
+        assert!(leftovers.is_empty(), "不得遗留临时件：{leftovers:?}");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// C-05：二次 rename 失败必须恢复原文件，不得先删正本导致丢失。
+    #[test]
+    fn replace_file_restores_original_when_swap_fails() {
+        let dir = tbx_tmp("replace-restore");
+        let path = dir.join("t.tbx");
+        let tmp = dir.join(".new.tmp");
+        fs::write(&path, "old").unwrap();
+        fs::write(&tmp, "new").unwrap();
+        let rename = |from: &Path, to: &Path| -> io::Result<()> {
+            if from == tmp.as_path() && to == path.as_path() {
+                return Err(io::Error::new(io::ErrorKind::PermissionDenied, "simulated"));
+            }
+            fs::rename(from, to)
+        };
+        assert!(replace_file(&path, &tmp, &rename).is_err());
+        assert_eq!(fs::read_to_string(&path).unwrap(), "old", "原文件必须恢复");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// C-05：成功路径写入并清理临时件与备份。
+    #[test]
+    fn write_atomic_replaces_existing_and_cleans_temp() {
+        let dir = tbx_tmp("write-ok");
+        let path = dir.join("t.tbx");
+        fs::write(&path, "old").unwrap();
+        write_atomic(&path, "new-content").unwrap();
+        assert_eq!(fs::read_to_string(&path).unwrap(), "new-content");
+        let leftovers: Vec<String> = fs::read_dir(&dir)
+            .unwrap()
+            .flatten()
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.contains(".tmp-") || n.contains(".bak-"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
+        let _ = fs::remove_dir_all(&dir);
     }
 }

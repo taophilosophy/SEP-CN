@@ -93,16 +93,22 @@
     "!baseline/en-errata/**",
     "!tools/golden/fixtures/**",
     "!tools/tests/fixtures/**",
+    "!zh/SUMMARY.md",
+    "!zh/shu-yu-biao.md",
+    "!zh/ren-ming-biao.md",
     "!html/**"
   ],
   // bun.lock 等非内容文件；SUMMARY.md 为 GitBook 目录（列表开篇/同级重名属结构设计，结构由 check_summary.py 管辖）；tools/tests/fixtures/** 为故意写坏的测试夹具。
-  // en/SUMMARY.md 与 en/SUMMARY-en.md 为转换侧生成索引，同 SUMMARY 口径豁免 MD041（非词条正文）。
+  // zh/SUMMARY.md、zh/shu-yu-biao.md、zh/ren-ming-biao.md 为生成/登记册禁改区（E-04）；en/SUMMARY.md 与 en/SUMMARY-en.md 为转换侧生成索引，同 SUMMARY 口径豁免 MD041（非词条正文）。
   // 键名必须为 ignores（markdownlint-cli2 官方 README；ignoreGlobs 是死键静默无效——2026-11-06 A/B 实测与 README 考据，登记 rules/05）
   // ADR-0133：冻结面同时写入 globs 排除与 ignores（双保险；globs 管 markdownlint-cli2 默认发现，
   // ignores 管 --fix 与显式传参路径）。
   "ignores": [
     "bun.lock",
     "SUMMARY.md",
+    "zh/SUMMARY.md",
+    "zh/shu-yu-biao.md",
+    "zh/ren-ming-biao.md",
     "en/SUMMARY.md",
     "en/SUMMARY-en.md",
     "tools/tests/fixtures/**",

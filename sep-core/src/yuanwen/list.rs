@@ -15,6 +15,10 @@ static SUBLIST_TAIL_RE: LazyLock<Regex> =
 // 外层括号显式限定 alternation 与 ^／$ 的作用域（Sonar S5850）；语义与原式一致。
 static SUBLIST_STRIP_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)(?:^(?:<(?:ul|ol)[^>]*>)|(?:</(?:ul|ol)>\s*$))").unwrap());
+static LIST_TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)</?(?:ul|ol|li)[^>]*>").unwrap());
+
+/// 列表嵌套深度上限；超限转扁平，避免上游恶意深层标签导致栈溢出。
+pub const MAX_LIST_DEPTH: usize = 100;
 
 fn strip_one_sublist_tag(s: &str) -> String {
     let Some(m) = SUBLIST_STRIP_RE.find(s) else {
@@ -25,6 +29,18 @@ fn strip_one_sublist_tag(s: &str) -> String {
 
 /// `<ul>`／`<ol>` 内容 → Markdown 列表。
 pub fn list_to_md(inner: &str, ordered: bool, slug: Option<&str>, indent: usize) -> String {
+    list_to_md_depth(inner, ordered, slug, indent, 0)
+}
+
+fn list_to_md_depth(inner: &str, ordered: bool, slug: Option<&str>, indent: usize, depth: usize) -> String {
+    if depth >= MAX_LIST_DEPTH {
+        let flat = LIST_TAG_RE.replace_all(inner, " ");
+        let flat = flat.split_whitespace().collect::<Vec<_>>().join(" ");
+        if flat.trim().is_empty() {
+            return String::new();
+        }
+        return format!("{}{}", " ".repeat(indent), inline_to_md(&flat, slug));
+    }
     let pad = " ".repeat(indent);
     let items: Vec<&str> = LI_SPLIT_RE.split(inner).skip(1).collect();
     let mut out: Vec<String> = Vec::new();
@@ -36,7 +52,7 @@ pub fn list_to_md(inner: &str, ordered: bool, slug: Option<&str>, indent: usize)
             it = it[..sm.start()].to_string();
             let sub_o = sub_html.to_lowercase().starts_with("<ol");
             let nested = strip_one_sublist_tag(&sub_html);
-            sub = format!("\n{}", list_to_md(&nested, sub_o, slug, indent + 2));
+            sub = format!("\n{}", list_to_md_depth(&nested, sub_o, slug, indent + 2, depth + 1));
         }
         let marker = if ordered {
             format!("{}. ", idx + 1)
@@ -97,5 +113,27 @@ mod tests {
         let out = list_to_md("<ul><li>x<table><tr><td>y</td></tr></table></li></ul>", false, None, 0);
         assert!(out.contains("- x"), "{out}");
         assert!(out.contains("  | y |"), "{out}");
+    }
+
+    #[test]
+    fn deep_nesting_is_bounded_and_flattened() {
+        let depth = 8000usize;
+        let mut html = String::new();
+        for _ in 0..depth {
+            html.push_str("<ul><li>");
+        }
+        html.push('x');
+        for _ in 0..depth {
+            html.push_str("</li></ul>");
+        }
+        // 旧实现无界递归：8000 层在 512 KiB 线程栈上会栈溢出导致进程 abort。
+        let out = std::thread::Builder::new()
+            .stack_size(512 * 1024)
+            .spawn(move || list_to_md(&html, false, None, 0))
+            .expect("spawn")
+            .join()
+            .expect("深层列表不得 panic 或栈溢出");
+        assert!(out.contains('x'), "内容不得丢失：{out}");
+        assert!(!out.contains("<ul>") && !out.contains("<li>"), "超限应转扁平：{out}");
     }
 }

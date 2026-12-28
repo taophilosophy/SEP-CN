@@ -196,6 +196,28 @@ fn load_divergences_doc(root: &Path) -> Value {
         .unwrap_or_else(|| json!({"schema": SCHEMA, "updated_at": null, "divergences": []}))
 }
 
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("entries");
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
+    }
+    let res = match std::fs::rename(&tmp, path) {
+        Ok(()) => Ok(()),
+        Err(_) if path.exists() => std::fs::remove_file(path)
+            .map_err(|e| format!("替换前删除旧文件失败 {}：{e}", path.display()))
+            .and_then(|()| std::fs::rename(&tmp, path).map_err(|e| format!("替换失败 {}：{e}", path.display()))),
+        Err(e) => Err(format!("替换失败 {}：{e}", path.display())),
+    };
+    if res.is_err() {
+        let _ = std::fs::remove_file(&tmp);
+    }
+    res
+}
+
 fn save_divergences(root: &Path, doc: &Value) -> Result<(), String> {
     let mut doc = doc.clone();
     doc["schema"] = json!(SCHEMA);
@@ -590,35 +612,77 @@ pub fn carry(root: &Path, path: &str, new_path: &str, merged_path: Option<&str>)
         let _ = std::fs::create_dir_all(dir);
     }
     if let Err(e) = std::fs::write(&snap_path, &theirs) {
+        let _ = std::fs::remove_file(&snap_path);
         return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
     }
     if let Err(e) = std::fs::write(&full, &merged) {
+        let _ = std::fs::remove_file(&snap_path);
         return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", e.to_string())]);
     }
-    // 基线钉前移
+    // 写回失败时的回滚：恢复本地原文件并删除本次快照。
+    let rollback = || {
+        let _ = std::fs::write(&full, &ours);
+        let _ = std::fs::remove_file(&snap_path);
+    };
+    // 基线钉前移：entries.json 必须可读可解析、含该登记项且原子写成功；
+    // 任一步失败都报错并回滚，禁止静默留下旧钉而继续推进 divergences.json。
     let epath = root.join("baseline").join("entries.json");
-    if let Ok(text) = std::fs::read_to_string(&epath)
-        && let Ok(mut base_all) = serde_json::from_str::<Value>(&text)
-    {
-        if let Some(rec) = base_all["entries"]
-            .as_array_mut()
-            .into_iter()
-            .flatten()
-            .find(|r| r["slug"].as_str() == Some(slug.as_str()))
-            && let Some(f) = rec["files"]
-                .as_array_mut()
-                .into_iter()
-                .flatten()
-                .find(|x| x["path"].as_str() == Some(p.as_str()))
-        {
-            f["sha256"] = json!(new_sha);
-            f["bytes"] = json!(theirs.len());
+    let entries_text = match std::fs::read_to_string(&epath) {
+        Ok(t) => t,
+        Err(e) => {
+            rollback();
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_ENTRIES",
+                format!("读 {} 失败：{e}", epath.display()),
+            )]);
         }
-        if let Ok(body) = serde_json::to_string_pretty(&base_all) {
-            let _ = std::fs::write(&epath, body);
+    };
+    let mut base_all: Value = match serde_json::from_str(&entries_text) {
+        Ok(v) => v,
+        Err(e) => {
+            rollback();
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_ENTRIES",
+                format!("解析 {} 失败：{e}", epath.display()),
+            )]);
         }
+    };
+    let located = base_all["entries"]
+        .as_array_mut()
+        .into_iter()
+        .flatten()
+        .find(|r| r["slug"].as_str() == Some(slug.as_str()))
+        .and_then(|rec| rec["files"].as_array_mut())
+        .into_iter()
+        .flatten()
+        .find(|x| x["path"].as_str() == Some(p.as_str()));
+    let Some(f) = located else {
+        rollback();
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_ENTRIES",
+            format!("baseline/entries.json 未登记 {slug}/{p}，无法前移台账钉"),
+        )]);
+    };
+    f["sha256"] = json!(new_sha);
+    f["bytes"] = json!(theirs.len());
+    let body = match serde_json::to_string_pretty(&base_all) {
+        Ok(b) => b,
+        Err(e) => {
+            rollback();
+            return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_ENTRIES",
+                format!("序列化 {} 失败：{e}", epath.display()),
+            )]);
+        }
+    };
+    if let Err(e) = write_atomic(&epath, &body) {
+        rollback();
+        return Envelope::new("check.divergence.carry", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_WRITE",
+            format!("更新 {} 失败：{e}", epath.display()),
+        )]);
     }
     let old_up = d["upstream_sha256"].clone();
     d["upstream_sha256"] = json!(new_sha);
@@ -1107,6 +1171,86 @@ mod tests {
         assert!(d["base_snapshot"].as_str().unwrap().ends_with(".html"));
         assert_eq!(d["history"][0]["event"], "carry");
         assert!(root.join(d["base_snapshot"].as_str().unwrap()).is_file());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    fn carry_fixture(tag: &str, entries: &str) -> (std::path::PathBuf, std::path::PathBuf) {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-divcarry-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline/en-errata")).unwrap();
+        std::fs::create_dir_all(root.join("en/x")).unwrap();
+        std::fs::create_dir_all(root.join("specs/snap")).unwrap();
+        let base = b"a\nb\nc\n";
+        let ours = b"A\nb\nc\n";
+        std::fs::write(root.join("specs/snap/base.html"), base).unwrap();
+        std::fs::write(root.join("en/x/index.html"), ours).unwrap();
+        std::fs::write(root.join("baseline/entries.json"), entries).unwrap();
+        std::fs::write(
+            root.join("baseline/en-errata/divergences.json"),
+            serde_json::to_string(&json!({
+                "schema": SCHEMA,
+                "divergences": [{
+                    "slug": "x",
+                    "path": "en/x/index.html",
+                    "upstream_sha256": sha256_hex(base),
+                    "local_sha256": sha256_hex(ours),
+                    "base_snapshot": "specs/snap/base.html"
+                }]
+            }))
+            .unwrap(),
+        )
+        .unwrap();
+        let new_path = root.join("new.html");
+        std::fs::write(&new_path, b"a\nb\nC\n").unwrap();
+        (root, new_path)
+    }
+
+    fn snapshots_dir(root: &Path) -> std::path::PathBuf {
+        root.join("specs/001-sep-sync-pipeline/results/upstream-snapshots")
+    }
+
+    #[test]
+    fn carry_fails_and_rolls_back_when_ledger_pin_cannot_advance() {
+        let (root, new_path) = carry_fixture("pin-missing", r#"{"entries":[{"slug":"x","files":[]}]}"#);
+        let env = carry(&root, "en/x/index.html", new_path.to_str().unwrap(), None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{env:?}");
+        assert!(env.errors.iter().any(|e| e.code == "E_ENTRIES"), "{:?}", env.errors);
+        // 本地文件回滚到搬运前，快照清理；分歧账保持原钉。
+        assert_eq!(std::fs::read(root.join("en/x/index.html")).unwrap(), b"A\nb\nc\n");
+        assert!(
+            !snapshots_dir(&root).exists()
+                || std::fs::read_dir(snapshots_dir(&root))
+                    .unwrap()
+                    .filter_map(Result::ok)
+                    .next()
+                    .is_none(),
+            "失败回滚后不应残留快照"
+        );
+        let doc: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap())
+                .unwrap();
+        assert_eq!(doc["divergences"][0]["upstream_sha256"], sha256_hex(b"a\nb\nc\n"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn carry_reports_unreadable_entries_instead_of_skipping_pin() {
+        let (root, new_path) = carry_fixture("pin-dir", "{}");
+        let epath = root.join("baseline/entries.json");
+        std::fs::remove_file(&epath).unwrap();
+        std::fs::create_dir_all(&epath).unwrap();
+        let env = carry(&root, "en/x/index.html", new_path.to_str().unwrap(), None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{env:?}");
+        assert!(env.errors.iter().any(|e| e.code == "E_ENTRIES"), "{:?}", env.errors);
+        assert_eq!(std::fs::read(root.join("en/x/index.html")).unwrap(), b"A\nb\nc\n");
+        let doc: Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("baseline/en-errata/divergences.json")).unwrap())
+                .unwrap();
+        assert_eq!(doc["divergences"][0]["upstream_sha256"], sha256_hex(b"a\nb\nc\n"));
         std::fs::remove_dir_all(&root).ok();
     }
 }

@@ -149,8 +149,9 @@ fn marker_id(line: &str) -> Option<&str> {
 ///
 /// 模板逐行冻结：数据行位置写作 `@@ROW:<id>@@`，按记录 id 回填；
 /// 模板未覆盖的新记录（新增／改名后新 id）按节追加到该节末尾。
-pub fn render_text(kind: Kind, records: &[Record], template: &str) -> String {
-    use std::collections::{HashMap, HashSet};
+/// 模板没有任何对应 `## <节名>` 的记录不得静默丢弃：返回错误供调用方报告。
+pub fn render_text(kind: Kind, records: &[Record], template: &str) -> Result<String, String> {
+    use std::collections::{BTreeMap, HashMap, HashSet};
 
     let by_id: HashMap<&str, &Record> = records.iter().map(|r| (r.id.as_str(), r)).collect();
     let mut used: HashSet<String> = HashSet::new();
@@ -179,7 +180,24 @@ pub fn render_text(kind: Kind, records: &[Record], template: &str) -> String {
     if !section.is_empty() {
         flush_section(kind, records, &section, &mut used, &mut out);
     }
-    out
+    let mut missing: BTreeMap<String, Vec<String>> = BTreeMap::new();
+    for r in records {
+        if !used.contains(&r.id) {
+            missing.entry(r.section.clone()).or_default().push(r.id.clone());
+        }
+    }
+    if !missing.is_empty() {
+        let detail = missing
+            .iter()
+            .map(|(sec, ids)| {
+                let sample: Vec<&str> = ids.iter().take(3).map(String::as_str).collect();
+                format!("## {sec}（{} 条，如 {}）", ids.len(), sample.join("、"))
+            })
+            .collect::<Vec<_>>()
+            .join("；");
+        return Err(format!("模板未覆盖以下节，拒绝静默丢弃记录：{detail}"));
+    }
+    Ok(out)
 }
 
 #[allow(
@@ -238,7 +256,13 @@ fn render_or_check(root: &Path, kind_name: &str, check: bool) -> Envelope {
             )]);
         }
     };
-    let text = render_text(kind, &parsed.records, &template);
+    let text = match render_text(kind, &parsed.records, &template) {
+        Ok(t) => t,
+        Err(e) => {
+            return Envelope::new("termbase render", EXIT_VIOLATION)
+                .with_errors(vec![Diagnostic::error("E_TPL_COVERAGE", e)]);
+        }
+    };
     let target = md_path(root, kind);
     let current = fs::read_to_string(&target).unwrap_or_default();
     if check {
@@ -306,10 +330,14 @@ pub fn check_md(root: &Path, kind_name: &str) -> Envelope {
     };
     let tpl = tpl_path(root, kind);
     if let Ok(template) = fs::read_to_string(&tpl) {
-        let rendered = render_text(kind, &parsed.records, &template);
-        if rendered != text {
-            let pos = first_diff(&rendered, &text);
-            errors.push(format!("文件与 TBX 渲染不一致 @{pos}"));
+        match render_text(kind, &parsed.records, &template) {
+            Ok(rendered) => {
+                if rendered != text {
+                    let pos = first_diff(&rendered, &text);
+                    errors.push(format!("文件与 TBX 渲染不一致 @{pos}"));
+                }
+            }
+            Err(e) => errors.push(e),
         }
     } else {
         errors.push(format!("模板缺失：{}", tpl.display()));
@@ -338,7 +366,7 @@ mod tests {
         let a = rec("A", 1, "a");
         let b = rec("B", 2, "b");
         let tpl = format!("## A\n\n@@ROW:{}@@\n\n## B\n\n@@ROW:{}@@\n", a.id, b.id);
-        let out = render_text(Kind::Terms, &[a.clone(), b.clone()], &tpl);
+        let out = render_text(Kind::Terms, &[a.clone(), b.clone()], &tpl).expect("render");
         assert!(out.contains(&term_row(&a)));
         assert!(out.contains(&term_row(&b)));
         assert!(!out.contains("@@ROW:"));
@@ -349,7 +377,7 @@ mod tests {
         let a = rec("A", 1, "a");
         let new = rec("A", 2, "z");
         let tpl = format!("## A\n\n@@ROW:{}@@\n\n## B\n", a.id);
-        let out = render_text(Kind::Terms, &[a.clone(), new.clone()], &tpl);
+        let out = render_text(Kind::Terms, &[a.clone(), new.clone()], &tpl).expect("render");
         let ia = out.find(&term_row(&a)).expect("a");
         let inew = out.find(&term_row(&new)).expect("new");
         let ib = out.find("## B").expect("b");
@@ -363,7 +391,7 @@ mod tests {
         let a = rec("A", 1, "a");
         let new = rec("A", 2, "z");
         let tpl = format!("## A\n\n@@ROW:{}@@\n\n## B\n", a.id);
-        let out = render_text(Kind::Terms, &[a.clone(), new.clone()], &tpl);
+        let out = render_text(Kind::Terms, &[a.clone(), new.clone()], &tpl).expect("render");
         let lines: Vec<&str> = out.lines().collect();
         let ia = lines.iter().position(|l| l.contains("| a |")).expect("a");
         assert_eq!(lines[ia + 1].trim(), term_row(&new), "{out}");
@@ -384,7 +412,7 @@ mod tests {
     fn empty_cells_become_dash() {
         let r = rec("", 0, "k");
         let tpl = format!("@@ROW:{}@@\n", r.id);
-        let out = render_text(Kind::Terms, &[r], &tpl);
+        let out = render_text(Kind::Terms, &[r], &tpl).expect("render");
         assert_eq!(out, "| k | — | 译 | — | ADR | 2026-12-01 |\n");
     }
 
@@ -423,7 +451,7 @@ mod tests {
     fn k2_render_text_persons_rows() {
         let p = k2_person("P", 1, "p1");
         let tpl = format!("## P\n\n@@ROW:{}@@\n", p.id);
-        let out = render_text(Kind::Persons, &[p], &tpl);
+        let out = render_text(Kind::Persons, &[p], &tpl).expect("render");
         assert!(
             out.contains("| p1 | 别名 | 译名 | 英 | 1900-1980 | — | ADR | 2026-12-01 |"),
             "{out}"
@@ -489,6 +517,57 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
         let env = run(&root, "bogus", true);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn render_text_rejects_uncovered_section_instead_of_dropping() {
+        let p = k2_person("#", 1, "z");
+        let err = render_text(Kind::Persons, std::slice::from_ref(&p), "## A\n\n").expect_err("未覆盖节必须报错");
+        assert!(
+            err.contains("未覆盖") && err.contains('#') && err.contains(&p.id),
+            "{err}"
+        );
+    }
+
+    #[test]
+    fn check_md_and_render_flag_uncovered_section() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-render-c24-{}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("baseline/termbase")).expect("termbase dir");
+        let p = k2_person("#", 1, "z");
+        let recs = vec![p];
+        let counts = tbx::counts(&recs);
+        fs::write(
+            root.join("baseline/termbase/persons.tbx"),
+            tbx::serialize(Kind::Persons, &recs, &counts),
+        )
+        .expect("write tbx");
+        let tpl_text = format!("{}\n## A\n\n", header_of(Kind::Persons));
+        fs::write(root.join("baseline/termbase/persons.tpl.md"), &tpl_text).expect("write tpl");
+        fs::create_dir_all(root.join("zh")).expect("zh dir");
+        // 目标文件恰为旧实现静默丢行后的渲染结果：旧 check-md 会假绿。
+        fs::write(root.join("zh/ren-ming-biao.md"), &tpl_text).expect("write md");
+        let env = check_md(&root, "persons");
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{env:?}");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_MD" && e.message.contains("未覆盖")),
+            "{:?}",
+            env.errors
+        );
+        let env = run(&root, "persons", false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{env:?}");
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_TPL_COVERAGE"),
+            "{:?}",
+            env.errors
+        );
         let _ = fs::remove_dir_all(&root);
     }
 }

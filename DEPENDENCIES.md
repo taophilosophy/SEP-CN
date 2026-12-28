@@ -5,19 +5,27 @@
 | crate | 版本 | 用途 | 许可证 | 替代方案 | 备注 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | `clap` | 4.6 | CLI 解析与子命令 | MIT OR Apache-2.0 | `argh`／手写解析 | 生态成熟；derive 减少样板 |
-| `fancy-regex` | =0.11.0 | 回溯／lookaround 正则兼容 | MIT | `regex`（不支持 lookaround） | 精确钉版；仅用于 Python 语义兼容 |
+| `base64` | =0.23.1 | Base64 编解码（JWT 载荷／编码工具） | MIT OR Apache-2.0 | `base64-simd`／手写 | 精确钉版；与 Python 标准库行为一致 |
+| `fancy-regex` | =0.22.0 | 回溯／lookaround 正则兼容 | MIT | `regex`（不支持 lookaround） | 精确钉版；仅用于 Python 语义兼容 |
 | `flate2` | 1.1 | gzip 读写（审定配对索引 `.json.gz`） | MIT OR Apache-2.0 | `zlib-rs` | 已在 `ureq` 传递树中（1.1.11），不新增 crate |
-| `tokio` | 1.54 | 异步运行时与并发 I/O | MIT | `async-std`／`smol` | 仅用 multi-thread、fs、process、time |
+| `tokio` | 1.55 | 异步运行时与并发 I/O | MIT | `async-std`／`smol` | 仅用 multi-thread、fs、process、time |
 | `rayon` | 1.12 | 数据并行 | MIT OR Apache-2.0 | 手写线程池 | 保持输出顺序 |
 | `regex` | 1.13 | 线性正则 | MIT OR Apache-2.0 | `fancy-regex` | 热路径优先 |
-| `roxmltree` | =0.21.2 | 只读 XML 解析（TBX 校验／往返） | MIT OR Apache-2.0 | 手写子集解析器／`quick-xml` | 精确钉版；无 unsafe、无传递依赖；仅 `termbase tbx` 使用 |
+| `roxmltree` | =0.21.3 | 只读 XML 解析（TBX 校验／往返） | MIT OR Apache-2.0 | 手写子集解析器／`quick-xml` | 精确钉版；无 unsafe、无传递依赖；仅 `termbase tbx` 使用 |
 | `serde` | 1.0 | 序列化 derive | MIT OR Apache-2.0 | 手写序列化 | 统一 JSON 输出 |
 | `serde_json` | 1.0 | JSON 读写 | MIT OR Apache-2.0 | `simd-json` | `preserve_order` 保证字段顺序 |
-| `sha2` | 0.10 | SHA-256 | MIT OR Apache-2.0 | `ring` | 证据与钉校验 |
+| `sha1` | =0.11.0 | SHA-1 内容指纹（B3 装配 parity；非安全用途） | MIT OR Apache-2.0 | `sha1_smol`／手写 | 精确钉版；仅作内容指纹，Sonar S4790 已按文件豁免 |
+| `sha2` | 0.11.3 | SHA-256 | MIT OR Apache-2.0 | `ring` | 证据与钉校验 |
 | `unicode-normalization` | 0.1 | Unicode 归一化 | MIT OR Apache-2.0 | 自研表 | 术语与文本比较 |
 | `unicode-casefold` | 0.2 | Unicode case folding | MIT OR Apache-2.0 | `unicode-normalization` | 术语大小写归一 |
-| `ureq` | =3.5.2 | 同步 HTTP 抓取 | MIT OR Apache-2.0 | `reqwest` | 精确钉版；rustls＋ring；CDLA 根证书见 ADR-0101 |
+| `ureq` | =3.6.0 | 同步 HTTP 抓取 | MIT OR Apache-2.0 | `reqwest` | 精确钉版；rustls＋ring；CDLA 根证书见 ADR-0101 |
 | `pyipaddress-rs` | =0.1.0 | IP 公网分类（SSRF 护栏） | MIT | 手写 IANA 特殊地址表／`ipnet` | CPython `ipaddress` 移植；`is_global` 与 Python 同表；仅 `net_guard` 使用 |
+
+开发依赖（dev-dependency，不进入发布二进制）：
+
+| crate | 版本 | 用途 | 许可证 | 替代方案 | 备注 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| `proptest` | 1 | 属性测试（Merkle／TBX 收敛与确定性） | MIT OR Apache-2.0 | `quickcheck` | 仅测试构建 |
 
 ## 审计工具（非运行时依赖）
 

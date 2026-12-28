@@ -131,6 +131,12 @@ fn scan(lines: &[String]) -> Result<Scan, String> {
     for (idx, line) in lines.iter().enumerate() {
         let s = line.trim_end_matches('\n');
         if s.trim_start().starts_with("```") {
+            if doc.is_none() && !rows.is_empty() {
+                return Err(format!(
+                    "未识别的代码围栏（表格区后无法定位）：{}",
+                    s.chars().take(80).collect::<String>()
+                ));
+            }
             fence = !fence;
             if let Some(d) = doc.as_mut() {
                 d.lines.push(line.clone());
@@ -142,6 +148,13 @@ fn scan(lines: &[String]) -> Result<Scan, String> {
         if fence {
             if let Some(d) = doc.as_mut() {
                 d.lines.push(line.clone());
+            } else if rows.is_empty() {
+                header.push(line.clone());
+            } else {
+                return Err(format!(
+                    "未识别的代码围栏内容（表格区后无法定位）：{}",
+                    s.chars().take(80).collect::<String>()
+                ));
             }
             continue;
         }
@@ -190,6 +203,13 @@ fn scan(lines: &[String]) -> Result<Scan, String> {
             // 旧字母节标题一律丢弃，由 render 统一重生成。
         } else if rows.is_empty() {
             header.push(line.clone());
+        } else if s.trim().is_empty() {
+            // 版式空行由 render 统一重排。
+        } else {
+            return Err(format!(
+                "未识别的正文行（位于表格区后，拒绝静默丢弃）：{}",
+                s.chars().take(80).collect::<String>()
+            ));
         }
     }
     if let Some(d) = doc {
@@ -258,7 +278,7 @@ fn git_clean(root: &Path, rel: &str) -> bool {
         .current_dir(root)
         .status()
         .map(|s| s.success())
-        .unwrap_or(true)
+        .unwrap_or(false)
 }
 
 fn rel_path(root: &Path, path: &Path) -> String {
@@ -517,5 +537,33 @@ mod tests {
         assert_eq!(files[0]["rows_before"], 2);
         assert_eq!(files[0]["rows_after"], 2);
         let _ = std::fs::remove_file(&path);
+    }
+
+    #[test]
+    fn git_clean_spawn_failure_is_fail_closed() {
+        let missing = std::env::temp_dir().join(format!("azsort-no-such-dir-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&missing);
+        assert!(
+            !git_clean(&missing, "zh/shu-yu-biao.md"),
+            "git 无法启动时必须 fail-closed，不得放行写回"
+        );
+    }
+
+    #[test]
+    fn unrecognized_line_after_rows_is_error_not_silently_dropped() {
+        let mut lines: Vec<String> = vec![TITLE.into(), "## A\n".into(), "\n".into()];
+        lines.extend(ROWS_A.iter().map(|s| s.to_string()));
+        lines.push("这是一行既非表格也非字母节的正文，必须报错而不是被丢弃。\n".into());
+        let err = scan(&lines).err().expect("未识别行应报错");
+        assert!(err.contains("未识别"), "{err}");
+    }
+
+    #[test]
+    fn fenced_block_after_rows_is_error_not_dropped() {
+        let mut lines: Vec<String> = vec![TITLE.into(), "## A\n".into(), "\n".into()];
+        lines.extend(ROWS_A.iter().map(|s| s.to_string()));
+        lines.extend(["```\n".into(), "说明\n".into(), "```\n".into()]);
+        let err = scan(&lines).err().expect("围栏内容应报错");
+        assert!(err.contains("未识别"), "{err}");
     }
 }

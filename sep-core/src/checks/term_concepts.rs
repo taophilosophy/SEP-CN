@@ -105,12 +105,23 @@ pub fn run(root: &Path, registry: Option<&str>, concepts: Option<&str>, since: &
     } else {
         EXIT_OK
     };
-    Envelope::new("check.term-concepts", code).with_data(json!({
+    let env = Envelope::new("check.term-concepts", code).with_data(json!({
         "since": since,
         "strict": strict,
         "missing": missing.iter().take(20).map(|(k, d)| json!([k, d])).collect::<Vec<_>>(),
         "missing_count": missing.len(),
-    }))
+    }));
+    if !strict && !missing.is_empty() {
+        env.with_warnings(vec![crate::Diagnostic::warn(
+            "W_TERM_CONCEPTS",
+            format!(
+                "{} 个新登记键缺概念定义或学科域（非 strict 仅告警；门禁须以 --strict 运行）",
+                missing.len()
+            ),
+        )])
+    } else {
+        env
+    }
 }
 
 fn err_env(msg: String) -> Envelope {
@@ -210,6 +221,33 @@ mod tests {
         assert_eq!(strict.exit_code, EXIT_VIOLATION);
         let missing = run(&root, Some("no/such.md"), None, "2026-06-01", true);
         assert_eq!(missing.exit_code, EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn non_strict_reports_missing_as_explicit_warning() {
+        let root = unique("warn");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 裁定日期 |\n| --- | --- |\n| 此在 | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 |\n| --- | --- | --- |\n",
+        );
+        let loose = run(&root, None, None, "2026-06-01", false);
+        assert_eq!(loose.exit_code, EXIT_OK);
+        assert_eq!(loose.data["missing_count"], 1);
+        assert!(
+            loose.warnings.iter().any(|w| w.code == "W_TERM_CONCEPTS"),
+            "非 strict 不得静默放过缺失项：{:?}",
+            loose.warnings
+        );
+        let strict = run(&root, None, None, "2026-06-01", true);
+        assert_eq!(strict.exit_code, EXIT_VIOLATION);
+        assert!(strict.warnings.is_empty(), "{:?}", strict.warnings);
         fs::remove_dir_all(&root).expect("cleanup");
     }
 }

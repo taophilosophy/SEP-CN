@@ -50,7 +50,7 @@ jobs:
           ALL_CHANGED_FILES: ${{ steps.changed.outputs.all_changed_files }}
         run: |
           files="$(printf '%s\n' "$ALL_CHANGED_FILES" | tr ',' '\n' \
-            | grep -Ev '^(en|yuanwen|script|state|\.zcode|\.specify|tools/tests/fixtures)/|^SUMMARY\.md$' || true)"
+            | grep -Ev '^(en|yuanwen|script|state|\.zcode|\.specify|tools/tests/fixtures)/|^(zh/)?(SUMMARY|shu-yu-biao|ren-ming-biao)\.md$' || true)"
           # 文件名不进 GITHUB_OUTPUT（固定 heredoc 定界符可能被含换行文件名伪造）；
           # 只落 runner 临时文件，输出一个常量布尔。
           : > "$RUNNER_TEMP/lint-files.txt"
@@ -121,15 +121,18 @@ jobs:
             ':(exclude).zcode/**' ':(exclude).specify/**' \
             ':(exclude)node_modules/**' \
             ':(exclude)tools/tests/fixtures/**' ':(exclude).github/sep-sync-report/**' \
+            ':(exclude)zh/SUMMARY.md' ':(exclude)zh/shu-yu-biao.md' ':(exclude)zh/ren-ming-biao.md' \
             ':(exclude)SUMMARY.md' ':(exclude)shu-yu-biao.md' ':(exclude)ren-ming-biao.md' \
             | tr '\0' '\n' > "$RUNNER_TEMP/files.txt"
           echo "count=$(wc -l < "$RUNNER_TEMP/files.txt")" >> "$GITHUB_OUTPUT"
           head -5 "$RUNNER_TEMP/files.txt"
 
-      # ---- markdownlint：按根配置的 globs/ignores 定范围（与本地命令同源） ----
+      # ---- markdownlint：显式文件清单（禁改区已在 files.txt 排除，禁回退到配置 globs） ----
       - name: markdownlint --fix
         if: matrix.tool == 'markdownlint'
-        run: bunx markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc --fix
+        run: |
+          if [ ! -s "$RUNNER_TEMP/files.txt" ]; then echo "限定范围内无 Markdown，跳过"; exit 0; fi
+          xargs -r -d '\n' bunx markdownlint-cli2@0.24.2 --config .markdownlint-cli2.jsonc --no-globs --fix < "$RUNNER_TEMP/files.txt"
 
       # ---- autocorrect：先 lint 看命中，再 fix；配置用根 .autocorrectrc ----
       - name: autocorrect（--no-save 不写 package.json/bun.lock）
@@ -163,6 +166,18 @@ jobs:
             --ignore-patterns='P\*hilosophy' \
             --ignore-patterns='Principia\*[:：]' \
             -f --read-files -i
+
+      - name: 路径断言（禁改区不得被工具改动）
+        if: always() && steps.scope.outcome == 'success'
+        run: |
+          changed="$( { git diff --name-only; git ls-files --others --exclude-standard; } | sort -u )"
+          forbidden="$(printf '%s\n' "$changed" \
+            | grep -E '^(en|yuanwen|script|state|\.zcode|\.specify|node_modules|tools/tests/fixtures|\.github/sep-sync-report)/|^(zh/)?(SUMMARY|shu-yu-biao|ren-ming-biao)\.md$' || true)"
+          if [ -n "$forbidden" ]; then
+            echo "禁改区被修改，拒绝开 PR：" >&2
+            printf '%s\n' "$forbidden" >&2
+            exit 1
+          fi
 
       - name: 开 PR（只含 Markdown，人工核 diff 再合并）
         uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03  # v8.1.4

@@ -3,7 +3,7 @@
 //! 逐行移植 `tools/check_style.py`。17 处 lookaround 按 T080 处置表保留原式，
 //! 由 `fancy-regex` 执行；逐文件 rayon 并行、按输入序收集，issue 顺序与 Python 一致。
 
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use fancy_regex::Regex;
 use rayon::prelude::*;
 use serde::Serialize;
@@ -14,6 +14,8 @@ use std::sync::LazyLock;
 
 const HAN: &str = r"\u4e00-\u9fff\u3400-\u4dbf";
 const AFTER_PUNCT: &str = "，。、；：？！）】》”’…—（《,.!?)]}";
+
+type CheckFileResult = Result<(Vec<Issue>, Vec<Issue>), String>;
 
 static HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"</?[a-zA-Z][^>]*>").unwrap());
 static ASCIIART_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b(?:xref|link):[^\s\[]*\[").unwrap());
@@ -98,10 +100,10 @@ struct Report {
     warnings: Option<Vec<Issue>>,
 }
 
-fn read_text(path: &Path) -> Option<String> {
-    let bytes = fs::read(path).ok()?;
+fn read_text(path: &Path) -> std::io::Result<String> {
+    let bytes = fs::read(path)?;
     let bytes = bytes.strip_prefix(&[0xef, 0xbb, 0xbf]).unwrap_or(&bytes);
-    Some(String::from_utf8_lossy(bytes).to_string())
+    Ok(String::from_utf8_lossy(bytes).to_string())
 }
 
 /// Python `str.splitlines()` 的切分面（\n、\r\n、\r、\v、\f、\x1c-\x1e、\x85、\u2028、\u2029）。
@@ -544,12 +546,10 @@ fn replace_if_space(re: &Regex, text: &str) -> String {
     out
 }
 
-fn check_file(path: &str, root: &Path, connector: bool) -> (Vec<Issue>, Vec<Issue>) {
+fn check_file(path: &str, root: &Path, connector: bool) -> Result<(Vec<Issue>, Vec<Issue>), String> {
     let mut issues = Vec::new();
     let mut warnings = Vec::new();
-    let Some(text) = read_text(&root.join(path)) else {
-        return (issues, warnings);
-    };
+    let text = read_text(&root.join(path)).map_err(|e| format!("读取 {path} 失败：{e}"))?;
     let mut fence_open = false;
     let mut in_bib = false;
     let mut bib_lvl = 0usize;
@@ -596,18 +596,21 @@ fn check_file(path: &str, root: &Path, connector: bool) -> (Vec<Issue>, Vec<Issu
         }
         check_line(path, lineno, line, &mut issues);
     }
-    (issues, warnings)
+    Ok((issues, warnings))
 }
 
-fn collect_md(path: &Path, out: &mut Vec<PathBuf>) {
+fn collect_md(path: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
     if path.is_dir() {
-        let mut entries: Vec<PathBuf> = fs::read_dir(path)
-            .map(|r| r.flatten().map(|e| e.path()).collect())
-            .unwrap_or_default();
+        let rd = fs::read_dir(path).map_err(|e| format!("读取目录 {} 失败：{e}", path.display()))?;
+        let mut entries: Vec<PathBuf> = Vec::new();
+        for entry in rd {
+            let entry = entry.map_err(|e| format!("读取目录项 {} 失败：{e}", path.display()))?;
+            entries.push(entry.path());
+        }
         entries.sort();
         for p in entries {
             if p.is_dir() {
-                collect_md(&p, out);
+                collect_md(&p, out)?;
             } else if p.extension().is_some_and(|e| e == "md") {
                 out.push(p);
             }
@@ -615,6 +618,7 @@ fn collect_md(path: &Path, out: &mut Vec<PathBuf>) {
     } else if path.exists() {
         out.push(path.to_path_buf());
     }
+    Ok(())
 }
 
 pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
@@ -623,15 +627,24 @@ pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
             .with_errors(vec![Diagnostic::error("E_INPUT", "用法: sep check style <路径>...")]);
     }
     let mut files: Vec<String> = Vec::new();
+    let mut missing: Vec<String> = Vec::new();
+    let mut collect_errors: Vec<String> = Vec::new();
     for raw in paths {
         let p = if Path::new(raw).is_absolute() {
             PathBuf::from(raw)
         } else {
             root.join(raw)
         };
+        if !p.exists() {
+            missing.push(raw.clone());
+            continue;
+        }
         let before = files.len();
         let mut collected = Vec::new();
-        collect_md(&p, &mut collected);
+        if let Err(e) = collect_md(&p, &mut collected) {
+            collect_errors.push(e);
+            continue;
+        }
         for f in collected {
             let rel = f
                 .strip_prefix(root)
@@ -639,16 +652,38 @@ pub fn run(root: &Path, paths: &[String], connector: bool) -> Envelope {
                 .unwrap_or_else(|_| f.to_string_lossy().replace('\\', "/"));
             files.push(rel);
         }
-        if files.len() == before && p.exists() && p.is_file() {
+        if files.len() == before && p.is_file() {
             files.push(raw.replace('\\', "/"));
         }
     }
-    let results: Vec<(Vec<Issue>, Vec<Issue>)> = files.par_iter().map(|f| check_file(f, root, connector)).collect();
+    if !missing.is_empty() || !collect_errors.is_empty() {
+        let mut errors: Vec<Diagnostic> = missing
+            .iter()
+            .map(|p| Diagnostic::error("E_INPUT_MISSING", format!("找不到文件：{p}")))
+            .collect();
+        errors.extend(collect_errors.into_iter().map(|e| Diagnostic::error("E_READ", e)));
+        return Envelope::new("check.style", EXIT_INPUT_MISSING).with_errors(errors);
+    }
+    let results: Vec<CheckFileResult> = files.par_iter().map(|f| check_file(f, root, connector)).collect();
     let mut issues = Vec::new();
     let mut warnings = Vec::new();
-    for (file_issues, file_warnings) in &results {
-        issues.extend(file_issues.clone());
-        warnings.extend(file_warnings.clone());
+    let mut read_errors = Vec::new();
+    for result in &results {
+        match result {
+            Ok((file_issues, file_warnings)) => {
+                issues.extend(file_issues.clone());
+                warnings.extend(file_warnings.clone());
+            }
+            Err(e) => read_errors.push(e.clone()),
+        }
+    }
+    if !read_errors.is_empty() {
+        return Envelope::new("check.style", EXIT_INPUT_MISSING).with_errors(
+            read_errors
+                .into_iter()
+                .map(|e| Diagnostic::error("E_READ", e))
+                .collect(),
+        );
     }
     let nfiles = files.len();
     let exit = if issues.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
@@ -728,7 +763,7 @@ mod tests {
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(&root).unwrap();
         std::fs::write(root.join("t.md"), text).unwrap();
-        let (issues, _warnings) = check_file("t.md", &root, false);
+        let (issues, _warnings) = check_file("t.md", &root, false).expect("check_file 应可读");
         let _ = std::fs::remove_dir_all(&root);
         issues.into_iter().map(|i| i.rule).collect()
     }
@@ -810,6 +845,41 @@ mod tests {
 
     #[test]
     fn real_unpaired_quote_still_flagged() {
-        assert!(file_issues("unpaired", "观点：有一种‘义务’……去做事情”。\n").contains(&"curly-quotes"));
+        assert!(file_issues("unpaired", "观点：有一种‘义务’……去做事情”。").contains(&"curly-quotes"));
+    }
+
+    /// B-49：显式路径不存在必须输入缺失，不得空集判净。
+    #[test]
+    fn missing_explicit_path_is_input_missing() {
+        let env = run(Path::new("."), &["definitely/not/here.md".to_string()], false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{env:?}");
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_INPUT_MISSING"),
+            "{:?}",
+            env.errors
+        );
+    }
+
+    /// B-49：显式存在的空目录仍是合法空集合，按既有契约退出 0。
+    #[test]
+    fn existing_empty_directory_is_ok() {
+        let root = std::env::temp_dir().join(format!("sep-style-empty-dir-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        let env = run(&root, &[".".to_string()], false);
+        assert_eq!(env.exit_code, EXIT_OK, "{env:?}");
+        assert_eq!(env.data["files"], 0);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// B-50：文件存在但读取失败（用目录占位触发 I/O 错误）必须显式报错，不得判净。
+    #[test]
+    fn unreadable_file_is_error_not_clean() {
+        let root = std::env::temp_dir().join(format!("sep-style-unreadable-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("not-a-file.md")).unwrap();
+        let err = check_file("not-a-file.md", &root, false).expect_err("读取目录应失败");
+        assert!(err.contains("读取"), "{err}");
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

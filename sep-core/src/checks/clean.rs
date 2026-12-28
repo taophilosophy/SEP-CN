@@ -320,6 +320,51 @@ fn prune_expired(root: &Path, rel: &str, retention: u32) -> Result<usize, String
     Ok(count)
 }
 
+/// 枚举根层白名单之外的嵌套 `.mimosa` 工具缓存目录（相对路径，`/` 分隔）。
+/// 不跟随符号链接，跳过巨型冻结/语料目录；`.mimosa` 自身不再向下递归。
+fn nested_mimosa_dirs(root: &Path) -> Vec<String> {
+    let skip = [
+        "target",
+        "node_modules",
+        ".git",
+        ".screenshots",
+        "html",
+        "en",
+        "zh",
+        "translations",
+    ];
+    let mut out = Vec::new();
+    let mut stack = vec![root.to_path_buf()];
+    while let Some(dir) = stack.pop() {
+        let Ok(entries) = fs::read_dir(&dir) else { continue };
+        for entry in entries.flatten() {
+            let path = entry.path();
+            let Ok(meta) = fs::symlink_metadata(&path) else {
+                continue;
+            };
+            if !meta.is_dir() {
+                continue;
+            }
+            let name = entry.file_name().to_string_lossy().to_string();
+            if name == ".mimosa" {
+                if let Ok(rel) = path.strip_prefix(root) {
+                    let rel = rel.to_string_lossy().replace('\\', "/");
+                    if rel != ".mimosa" && rel != "sep-core/.mimosa" {
+                        out.push(rel);
+                    }
+                }
+                continue;
+            }
+            if skip.contains(&name.as_str()) {
+                continue;
+            }
+            stack.push(path);
+        }
+    }
+    out.sort();
+    out
+}
+
 /// 缓存清理：只处理白名单缓存目录；默认干跑，`--go` 才删除。
 /// `include_target` 允许删除 Rust 构建目录与 sccache；
 /// `include_mimosa` 允许删除安全扫描插件缓存（约 90 万文件）；
@@ -361,6 +406,10 @@ pub fn run_cache(
                 candidates.push((format!(".vitepress/{name}"), "site-build", include_site));
             }
         }
+    }
+    // A-09 后续：嵌套 `.mimosa`（specs/**、tools/tests 等）同受 `--include-mimosa` 控制。
+    for rel in nested_mimosa_dirs(root) {
+        candidates.push((rel, "tool-cache", include_mimosa));
     }
     let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
     let scanned: Vec<Option<CacheTarget>> = candidates
@@ -847,6 +896,35 @@ mod tests {
         assert!(!root.join(".vitepress/dist").exists());
         assert!(!root.join(".vitepress/dist-part").exists());
         assert!(!root.join("public/mathjax").exists());
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_nested_mimosa_requires_include_mimosa() {
+        let root = cache_fixture("nested-mimosa");
+        fs::create_dir_all(root.join("specs/demo/.mimosa")).expect("nested mimosa");
+        fs::write(root.join("specs/demo/.mimosa/cache.bin"), b"junk").expect("nested cache");
+        backdate(&root.join("specs/demo/.mimosa/cache.bin"), 40);
+        let dry = run_cache(&root, false, false, false, false, false, false);
+        let targets = dry.data["targets"].as_array().expect("targets");
+        let nested = targets
+            .iter()
+            .find(|t| t["path"] == "specs/demo/.mimosa")
+            .unwrap_or_else(|| panic!("缺嵌套 mimosa 目标：{targets:?}"));
+        assert_eq!(nested["kind"], "tool-cache");
+        assert_eq!(nested["eligible"], false);
+        assert_eq!(nested["reason"], "flag-required");
+        let dry_with_flag = run_cache(&root, false, false, true, false, false, false);
+        let flagged = dry_with_flag.data["targets"].as_array().expect("targets");
+        let nested = flagged
+            .iter()
+            .find(|t| t["path"] == "specs/demo/.mimosa")
+            .expect("嵌套 mimosa 目标");
+        assert_eq!(nested["eligible"], true, "--include-mimosa 应放开嵌套目录");
+        let go = run_cache(&root, true, false, true, false, false, false);
+        assert_eq!(go.exit_code, EXIT_OK, "{:?}", go.errors);
+        assert!(!root.join("specs/demo/.mimosa").exists());
+        assert!(!root.join(".mimosa").exists());
         fs::remove_dir_all(root).expect("cleanup");
     }
 

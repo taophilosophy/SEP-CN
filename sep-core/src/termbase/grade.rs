@@ -3,7 +3,7 @@
 //! 机检为筛、人审为判（ADR-0070）：只给每条的建议档位与理由，不登记、不译名。
 
 use crate::term_hood::{COMMON_SINGLE, FOREIGN_LEXICON, GERMAN_SUFFIX_RE, NONASCII_LATIN_RE, TERM_SUFFIX_RE, WORD_RE};
-use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Map, Value, json};
@@ -108,33 +108,48 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
             format!("读 {} 失败", pool_path.display()),
         )]);
     };
-    let pool_json: Value = serde_json::from_str(&text).unwrap_or(Value::Null);
+    let pool_json: Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("termbase.grade", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_DATA",
+                format!("解析候选池失败 {}：{e}", pool_path.display()),
+            )]);
+        }
+    };
+    let cands = match pool_json.get("candidates").and_then(Value::as_array) {
+        Some(a) => a,
+        None => {
+            return Envelope::new("termbase.grade", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_DATA",
+                format!("候选池缺 candidates 数组：{}", pool_path.display()),
+            )]);
+        }
+    };
     let mut counts: Map<String, Value> = Map::new();
     let mut bytype: Map<String, Value> = Map::new();
     let mut buckets: HashMap<&'static str, Vec<Value>> = HashMap::new();
     let mut total = 0usize;
-    if let Some(cands) = pool_json.get("candidates").and_then(Value::as_array) {
-        for c in cands {
-            if !c.get("status").and_then(Value::as_str).unwrap_or("").starts_with("new") {
-                continue;
-            }
-            let (b, reason) = grade(c);
-            total += 1;
-            let n = counts.get(b).and_then(Value::as_u64).unwrap_or(0);
-            counts.insert(b.to_string(), json!(n + 1));
-            let typ = c.get("type").and_then(Value::as_str).unwrap_or("").to_string();
-            let tm = bytype.entry(b.to_string()).or_insert_with(|| json!({}));
-            if let Some(obj) = tm.as_object_mut() {
-                let n = obj.get(&typ).and_then(Value::as_u64).unwrap_or(0);
-                obj.insert(typ, json!(n + 1));
-            }
-            buckets.entry(b).or_default().push(json!({
-                "en": c.get("en").and_then(Value::as_str).unwrap_or(""),
-                "type": c.get("type").and_then(Value::as_str).unwrap_or(""),
-                "freq": freq_of(c),
-                "reason": reason,
-            }));
+    for c in cands {
+        if !c.get("status").and_then(Value::as_str).unwrap_or("").starts_with("new") {
+            continue;
         }
+        let (b, reason) = grade(c);
+        total += 1;
+        let n = counts.get(b).and_then(Value::as_u64).unwrap_or(0);
+        counts.insert(b.to_string(), json!(n + 1));
+        let typ = c.get("type").and_then(Value::as_str).unwrap_or("").to_string();
+        let tm = bytype.entry(b.to_string()).or_insert_with(|| json!({}));
+        if let Some(obj) = tm.as_object_mut() {
+            let n = obj.get(&typ).and_then(Value::as_u64).unwrap_or(0);
+            obj.insert(typ, json!(n + 1));
+        }
+        buckets.entry(b).or_default().push(json!({
+            "en": c.get("en").and_then(Value::as_str).unwrap_or(""),
+            "type": c.get("type").and_then(Value::as_str).unwrap_or(""),
+            "freq": freq_of(c),
+            "reason": reason,
+        }));
     }
     for v in buckets.values_mut() {
         v.sort_by_key(|x| std::cmp::Reverse(x["freq"].as_u64().unwrap_or(0)));
@@ -198,9 +213,24 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
     let mp = out_dir.join(format!("grade-{today}.md"));
     // dry-run：只报告不落盘（073-A3.1）；输出路径字段置 null 以保确定性
     if !dry_run {
-        let _ = std::fs::create_dir_all(&out_dir);
-        let _ = std::fs::write(&jp, to_indent1(&manifest));
-        let _ = std::fs::write(&mp, md);
+        if let Err(e) = std::fs::create_dir_all(&out_dir) {
+            return Envelope::new("termbase.grade", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("建输出目录失败 {}：{e}", out_dir.display()),
+            )]);
+        }
+        if let Err(e) = std::fs::write(&jp, to_indent1(&manifest)) {
+            return Envelope::new("termbase.grade", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("写 {} 失败：{e}", jp.display()),
+            )]);
+        }
+        if let Err(e) = std::fs::write(&mp, md) {
+            return Envelope::new("termbase.grade", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("写 {} 失败：{e}", mp.display()),
+            )]);
+        }
     }
     let (out_json, out_md) = if dry_run {
         (Value::Null, Value::Null)
@@ -248,6 +278,48 @@ mod tests {
             !root.join("specs/008-terminology-campaign/results").exists(),
             "dry-run 不得建目录或写报告"
         );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn invalid_pool_json_and_missing_candidates_are_data_errors() {
+        let root = std::env::temp_dir().join(format!("sep-grade-bad-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("tasks")).expect("dir");
+        std::fs::write(root.join("tasks/term-pool.json"), "{not-json").expect("pool");
+        let env = run(&root, None, None, true);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        std::fs::write(root.join("tasks/term-pool.json"), r#"{"other":[]}"#).expect("pool");
+        let env = run(&root, None, None, true);
+        assert_eq!(
+            env.exit_code, EXIT_DATA_ERROR,
+            "缺 candidates 应数据错误: {:?}",
+            env.errors
+        );
+        // 显式空集合合法：total_new=0 且退出 OK。
+        std::fs::write(root.join("tasks/term-pool.json"), r#"{"candidates":[]}"#).expect("pool");
+        let env = run(&root, None, None, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["total_new"], 0);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn write_failure_is_reported_not_silently_ok() {
+        let root = std::env::temp_dir().join(format!("sep-grade-write-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("tasks")).expect("dir");
+        std::fs::write(
+            root.join("tasks/term-pool.json"),
+            r#"{"candidates":[{"en":"realism","type":"ism","freq":5,"status":"new"}]}"#,
+        )
+        .expect("pool");
+        // out 指向一个普通文件，create_dir_all 必然失败。
+        std::fs::write(root.join("blocked"), "x").expect("blocker");
+        let env = run(&root, None, Some("blocked"), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.data);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        assert!(env.data["out_json"].is_null(), "失败不得报成功输出路径: {}", env.data);
         let _ = std::fs::remove_dir_all(&root);
     }
 }

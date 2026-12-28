@@ -3,8 +3,9 @@
 > 本文件由 `ren-wu-shu-073.md` 头部提取（2026-12-26 归一化）。任务书头部只留状态行与最近 3 条 rev；
 > 全部历史 rev 按编号降序存于此，原文不改，仅供追溯。
 > **注意**：历史 rev 内的计数（如 119／65／54、119／73／46）为**各时点口径**，不代表现行计数。
-> 现行计数以任务书 §11 与 `tasks.md` 计数表为准（2026-12-28 K3 第一批后仍为 **124／81／43**；E4 收口后：**124／81／43**；此前同日口径 124／80／44、124／79／45、124／78／46，2026-12-26 为 121／77／44）。
+> 现行计数以任务书 §11 与 `tasks.md` 计数表为准（2026-12-28 K3 第二批后仍为 **124／81／43**；E4 收口后：**124／81／43**；此前同日口径 124／80／44、124／79／45、124／78／46，2026-12-26 为 121／77／44）。
 
+- rev 46（2026-12-28 K3 第二批）：7 个文件所有权切片处理 medium 104 条→103 fixed＋1 blocked（C-18 因 D7 判例表口径冲突回退待裁），新增 144 个回归测试（两批 200；`cargo test --locked` 1,560 通过）；B-61／E-15／E-14 跨文件收口，D-14 fetch/all、E-19 递归、B-16 夹具、E-04 markdownlint、E-12 allow-empty、B-29 scan_docs_checked、A-09 嵌套 mimosa 同轮完成；用户批准项：B-63 manifest 回填 11,267 键（term-pool i1／i2 0；831 历史分类差异存档）、C-01 历史 384 事件复算（0 errata-apply，无需重开）、A-05 state/axis 迁移（12 份／5,729 句／1,254 判定保留／467 置 pending）；`results/k1-findings.tsv` FIXED 136／CONFIRMED_DEFECT 70（medium 1＝C-18／low 69）；K3 未收口，计数保持 **124／81／43**。
 - rev 45（2026-12-28 K3 第一批）：7 个文件所有权切片子代理修复 33／206 条 CONFIRMED_DEFECT（high 19 全清／medium 11／low 3），新增 56 个回归测试；`cargo test --locked` 1,416 通过，fmt／clippy／deny 通过，本地 `sep check --all` 27／30（仅环境物 `layout`／`junk`／`golden check_junk`）；`results/k1-findings.tsv` 33 条转 FIXED，`results/k3-fixes.md` 落盘；K3 未收口（余 173 条），计数保持 **124／81／43**。
 - rev 44（2026-12-28 E4 收口）：E4 L5 `new_candidate` 2,748 条经 12 个只读切片子代理初判、主代理归一／去重（7 组重复作品归并）与写库——new 376／existing 340／person 516／work 398／pool 234／reject 884；TBX 10,217→10,593（概念层 +376 行）；`pool-l5.tsv` registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` status=new 53,166（L5 2,526；queued 0）；E4 完成，E 组 5／5、合计 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；证据 `results/e4-l5-write-report.md`、`results/e4-l5-report.md`。
 - rev 43（2026-12-28 K1 收口）：多子代理只读切片审计 `sep-core` 全部源码、CI 工作流与供应链／规则配置；产出 `results/k1-findings.tsv`（219 条：high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）与 `results/k1-report.md`；K1 完成、K 组 2／3、合计 **124 单元／80 完成／44 剩余**（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；K3 待执行。

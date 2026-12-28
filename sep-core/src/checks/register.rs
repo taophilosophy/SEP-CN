@@ -2,7 +2,7 @@
 //! 语义判断归人审，机检只产候选；`--init` 写 `state/axis/<slug>.register.json`。
 
 use crate::axis;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
@@ -240,6 +240,59 @@ fn gate(root: &Path, slug: &str) -> Vec<String> {
     probs
 }
 
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    fs::create_dir_all(dir).map_err(|e| format!("建目录 {} 失败：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("register");
+    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = dir.join(format!(".{name}.{}.{seq}.tmp", std::process::id()));
+    if let Err(e) = fs::write(&tmp, text) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写临时文件 {} 失败：{e}", tmp.display()));
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("替换 {} 失败：{e}", path.display()));
+    }
+    Ok(())
+}
+
+fn scan_target(
+    root: &Path,
+    p: &Path,
+    lex: &Lexicon,
+    fp_list: &super::false_positives::List,
+    init: bool,
+) -> Result<(String, String, Value, usize), String> {
+    let rel = p
+        .strip_prefix(root)
+        .map(|x| x.to_string_lossy().replace('\\', "/"))
+        .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
+    let text = axis::read_doc(p).ok_or_else(|| format!("读 {rel} 失败：{}", p.display()))?;
+    let slug = axis::slug_of(p);
+    let (sections, mut issues) = scan_text(&text, &slug, lex);
+    let lines: Vec<&str> = text.lines().collect();
+    let before = issues.len();
+    issues.retain(|it| {
+        let rule = it.get("rule").and_then(Value::as_str).unwrap_or("");
+        let detail = it.get("detail").and_then(Value::as_str).unwrap_or("");
+        let line = it.get("line").and_then(Value::as_u64).unwrap_or(0) as usize;
+        let line_text = line.checked_sub(1).and_then(|i| lines.get(i)).copied().unwrap_or("");
+        !fp_list.suppress("register", rule, detail, line_text)
+    });
+    let suppressed = before - issues.len();
+    let mut data = json!({"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues});
+    data["false_positive_list"] = fp_list.summary(suppressed);
+    if init {
+        merge(root, &slug, &mut data);
+        let text = serde_json::to_string_pretty(&data).map_err(|e| format!("序列化 {slug} 报告失败：{e}"))?;
+        let path = report_path(root, &slug);
+        write_atomic(&path, &(text + "\n")).map_err(|e| format!("写 {} 失败：{e}", path.display()))?;
+    }
+    Ok((slug, rel, data, suppressed))
+}
+
 pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
@@ -247,46 +300,27 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     }
     let lex = load_lexicon(root);
     let fp_list = super::false_positives::List::load(root);
-    let scanned: Vec<(String, String, Vec<Value>, usize)> = targets
+    let scanned: Vec<Result<(String, String, Value, usize), String>> = targets
         .par_iter()
-        .map(|p| {
-            let rel = p
-                .strip_prefix(root)
-                .map(|x| x.to_string_lossy().replace('\\', "/"))
-                .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
-            let text = axis::read_doc(p).unwrap_or_default();
-            let slug = axis::slug_of(p);
-            let (sections, mut issues) = scan_text(&text, &slug, &lex);
-            let lines: Vec<&str> = text.lines().collect();
-            let before = issues.len();
-            issues.retain(|it| {
-                let rule = it.get("rule").and_then(Value::as_str).unwrap_or("");
-                let detail = it.get("detail").and_then(Value::as_str).unwrap_or("");
-                let line = it.get("line").and_then(Value::as_u64).unwrap_or(0) as usize;
-                let line_text = line.checked_sub(1).and_then(|i| lines.get(i)).copied().unwrap_or("");
-                !fp_list.suppress("register", rule, detail, line_text)
-            });
-            let suppressed = before - issues.len();
-            let mut data =
-                json!({"schema": "register-report/v1", "slug": slug, "sections": sections, "issues": issues});
-            data["false_positive_list"] = fp_list.summary(suppressed);
-            if init {
-                merge(root, &slug, &mut data);
-                let dir = root.join("state").join("axis");
-                let _ = fs::create_dir_all(&dir);
-                if let Ok(text) = serde_json::to_string_pretty(&data) {
-                    let _ = fs::write(report_path(root, &slug), text + "\n");
-                }
-            }
-            (slug, rel, vec![data], suppressed)
-        })
+        .map(|p| scan_target(root, p, &lex, &fp_list, init))
         .collect();
+    let mut io_errors = Vec::new();
+    let mut scanned_ok = Vec::new();
+    for item in scanned {
+        match item {
+            Ok(v) => scanned_ok.push(v),
+            Err(err) => io_errors.push(err),
+        }
+    }
+    if !io_errors.is_empty() {
+        return Envelope::new("audit.register", EXIT_DATA_ERROR)
+            .with_errors(io_errors.into_iter().map(|m| Diagnostic::error("E_DATA", m)).collect());
+    }
     let mut files = Vec::new();
     let mut problems = Vec::new();
     let mut fp_suppressed = 0usize;
-    for (slug, rel, datas, suppressed) in scanned {
+    for (slug, rel, data, suppressed) in scanned_ok {
         fp_suppressed += suppressed;
-        let data = &datas[0];
         if gate_flag {
             for x in gate(root, &slug) {
                 problems.push(format!("{slug}: {x}"));
@@ -445,6 +479,57 @@ mod tests {
                 .as_array()
                 .is_some_and(|a| a.iter().any(|x| x.as_str().is_some_and(|s| s.contains("词表缺失"))))
         );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn unreadable_target_is_explicit_error() {
+        let root = temp_root("unreadable");
+        let lex = load_lexicon(&root);
+        let fp_list = crate::checks::false_positives::List::load(&root);
+        let res = scan_target(&root, &root.join("zh/r/gone.md"), &lex, &fp_list, false);
+        assert!(res.is_err(), "读失败不得按空文本扫描：{res:?}");
+        assert!(res.unwrap_err().contains("读"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn init_report_write_failure_is_propagated() {
+        let root = temp_root("init-write-fail");
+        fs::create_dir_all(root.join("zh/r")).expect("zh dir");
+        fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n本文认为此说可行。\n").expect("write zh");
+        write_list(&root, "");
+        // 让 state/axis 无法作为目录创建
+        fs::create_dir_all(root.join("state")).expect("state dir");
+        fs::write(root.join("state/axis"), "blocker").expect("blocker file");
+        let paths = ["zh/r/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), true, false, None);
+        assert_eq!(
+            env.exit_code, EXIT_DATA_ERROR,
+            "写报告失败不得静默通过：{:?}",
+            env.errors
+        );
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA"), "{:?}", env.errors);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn init_report_is_written_atomically_without_temp_residue() {
+        let root = temp_root("init-ok");
+        fs::create_dir_all(root.join("zh/r")).expect("zh dir");
+        fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n本文认为此说可行。\n").expect("write zh");
+        write_list(&root, "");
+        let paths = ["zh/r/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), true, false, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let report = root.join("state/axis/test.register.json");
+        assert!(report.is_file());
+        let leftovers: Vec<_> = fs::read_dir(root.join("state/axis"))
+            .unwrap()
+            .filter_map(|e| e.ok())
+            .filter(|e| e.file_name().to_string_lossy().contains(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "不得残留临时文件：{leftovers:?}");
         let _ = fs::remove_dir_all(&root);
     }
 }

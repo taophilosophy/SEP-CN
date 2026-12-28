@@ -8,7 +8,7 @@ use crate::parser;
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
-use std::collections::BTreeSet;
+use std::collections::{BTreeSet, HashSet};
 use std::fs;
 use std::path::Path;
 use std::sync::LazyLock;
@@ -717,13 +717,112 @@ fn referenced_assets(root: &Path, slug: &str) -> BTreeSet<String> {
     refs
 }
 
-pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> Envelope {
-    if !no_fix {
-        return Envelope::new("fetch.audit", 3).with_errors(vec![Diagnostic::error(
-            "E_NOT_MIGRATED",
-            "联网补抓尚未迁移；先支持 --no-fix（离线缺件清单）",
-        )]);
+const MAX_AUDIT_ROUNDS: usize = 64;
+
+fn audit_slug<F>(root: &Path, slug: &str, d: &Path, no_fix: bool, fetch: &F) -> (Value, i32)
+where
+    F: Fn(&str) -> Result<(u16, Vec<u8>), String>,
+{
+    let refs = referenced_assets(root, slug);
+    let initial_missing: Vec<String> = refs.iter().filter(|r| !d.join(r.as_str()).is_file()).cloned().collect();
+    if no_fix {
+        let fetchable: Vec<Value> = initial_missing
+            .iter()
+            .map(|r| json!({"asset": r, "http": Value::Null}))
+            .collect();
+        let rc = if fetchable.is_empty() { 0 } else { 1 };
+        return (
+            json!({
+                "slug": slug,
+                "assets": refs.len(),
+                "fixed": [],
+                "missing_default": [],
+                "missing_fetchable": fetchable,
+            }),
+            rc,
+        );
     }
+    let base = crate::fetch::entry::entry_base(slug, None);
+    let mut fixed: Vec<String> = Vec::new();
+    let mut missing_default: Vec<String> = Vec::new();
+    let mut missing_fetchable: Vec<Value> = Vec::new();
+    let mut attempted: HashSet<String> = HashSet::new();
+    let mut converged = false;
+    for _ in 0..MAX_AUDIT_ROUNDS {
+        let pending: Vec<String> = referenced_assets(root, slug)
+            .into_iter()
+            .filter(|r| !d.join(r.as_str()).is_file())
+            .filter(|r| attempted.insert(r.clone()))
+            .collect();
+        if pending.is_empty() {
+            converged = true;
+            break;
+        }
+        for asset in pending {
+            let Some(path) = crate::fetch::entry::safe_join(d, &asset) else {
+                missing_fetchable.push(json!({"asset": asset, "http": Value::Null, "error": "非法资产名"}));
+                continue;
+            };
+            match fetch(&format!("{base}{asset}")) {
+                Ok((200, body)) => match crate::fetch::entry::write_atomic_bytes(&path, &body) {
+                    Ok(()) => fixed.push(asset),
+                    Err(e) => {
+                        let result = json!({
+                            "slug": slug,
+                            "assets": referenced_assets(root, slug).len(),
+                            "fixed": fixed,
+                            "missing_default": missing_default,
+                            "missing_fetchable": missing_fetchable,
+                            "error": format!("写 {asset} 失败：{e}"),
+                        });
+                        return (result, 2);
+                    }
+                },
+                Ok((404, _)) => missing_default.push(asset),
+                Ok((status, _)) => missing_fetchable.push(json!({"asset": asset, "http": status})),
+                Err(e) => missing_fetchable.push(json!({"asset": asset, "http": Value::Null, "error": e})),
+            }
+        }
+    }
+    let leftover: Vec<String> = if converged {
+        Vec::new()
+    } else {
+        referenced_assets(root, slug)
+            .into_iter()
+            .filter(|r| !d.join(r.as_str()).is_file() && !attempted.contains(r))
+            .collect()
+    };
+    let mut result = json!({
+        "slug": slug,
+        "assets": referenced_assets(root, slug).len(),
+        "fixed": fixed,
+        "missing_default": missing_default,
+        "missing_fetchable": missing_fetchable,
+    });
+    let mut rc = if result["missing_fetchable"].as_array().is_some_and(|a| !a.is_empty()) {
+        1
+    } else {
+        0
+    };
+    if !leftover.is_empty() {
+        result["error"] = json!(format!(
+            "闭包补抓超过迭代上限 {MAX_AUDIT_ROUNDS} 轮，仍有缺件：{}",
+            leftover.join(", ")
+        ));
+        rc = 2;
+    }
+    (result, rc)
+}
+
+pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> Envelope {
+    let fetch = |url: &str| crate::http::get(root, url, None, 3).map_err(|e| e.to_string());
+    fetch_audit_with(root, slugs, all, no_fix, &fetch)
+}
+
+fn fetch_audit_with<F>(root: &Path, slugs: &[String], all: bool, no_fix: bool, fetch: &F) -> Envelope
+where
+    F: Fn(&str) -> Result<(u16, Vec<u8>), String>,
+{
     let mut targets: Vec<String> = if !slugs.is_empty() {
         slugs.to_vec()
     } else if all {
@@ -758,21 +857,9 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
             code = code.max(2);
             continue;
         }
-        let refs = referenced_assets(root, &slug);
-        let missing: Vec<String> = refs.iter().filter(|r| !d.join(r.as_str()).is_file()).cloned().collect();
-        let fetchable: Vec<Value> = missing
-            .iter()
-            .map(|r| json!({"asset": r, "http": Value::Null}))
-            .collect();
-        let rc = if fetchable.is_empty() { 0 } else { 1 };
+        let (result, rc) = audit_slug(root, &slug, &d, no_fix, fetch);
         code = code.max(rc);
-        results.push(json!({
-            "slug": slug,
-            "assets": refs.len(),
-            "fixed": [],
-            "missing_default": [],
-            "missing_fetchable": fetchable,
-        }));
+        results.push(result);
     }
     let complete = results
         .iter()
@@ -784,24 +871,20 @@ pub fn fetch_audit(root: &Path, slugs: &[String], all: bool, no_fix: bool) -> En
                     .is_some_and(|a| a.is_empty())
         })
         .count();
-    let missing_fetchable_total: usize = results
-        .iter()
-        .map(|r| {
-            r.get("missing_fetchable")
-                .and_then(|x| x.as_array())
-                .map(|a| a.len())
-                .unwrap_or(0)
-        })
-        .sum();
-    let errors: Vec<Value> = results.iter().filter(|r| r.get("error").is_some()).cloned().collect();
+    let count_total = |key: &str| -> usize {
+        results
+            .iter()
+            .map(|r| r.get(key).and_then(|x| x.as_array()).map(|a| a.len()).unwrap_or(0))
+            .sum()
+    };
     let summary = json!({
         "audited": results.len(),
         "ran_at": crate::checks::en_source::utc_now_iso(),
         "complete": complete,
-        "missing_default_total": 0,
-        "missing_fetchable_total": missing_fetchable_total,
-        "fixed_total": 0,
-        "errors": errors,
+        "missing_default_total": count_total("missing_default"),
+        "missing_fetchable_total": count_total("missing_fetchable"),
+        "fixed_total": count_total("fixed"),
+        "errors": results.iter().filter(|r| r.get("error").is_some()).cloned().collect::<Vec<_>>(),
         "results": results,
     });
     Envelope::new("fetch.audit", code).with_data(summary)
@@ -1118,6 +1201,110 @@ mod tests {
         let err = write_catalog_baseline(&path, r#"{"items":[]}"#, &json!({"items": [{"slug": "new"}]})).unwrap_err();
         assert!(err.contains("替换"), "{err}");
         assert!(!path.with_extension("json.tmp").exists(), "失败须清理临时文件");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// D-16：联网补抓闭包抓回全部缺件（含次级页新引用与 404 缺省件），迭代至不动点。
+    #[test]
+    fn fetch_audit_fix_closure_reaches_fixed_point() {
+        let dir = tmp_dir("audit-fix");
+        let pkg = dir.join("html/pkg");
+        fs::create_dir_all(&pkg).unwrap();
+        fs::write(
+            pkg.join("index.html"),
+            r#"<html><body><a href="a.html">a</a><img src="pic.png"><img src="gone.png"></body></html>"#,
+        )
+        .unwrap();
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            let tail = url.rsplit('/').next().unwrap_or("");
+            match tail {
+                "a.html" => Ok((
+                    200,
+                    br#"<html><body><a href="b.html">b</a><img src="deep.png"></body></html>"#.to_vec(),
+                )),
+                "b.html" => Ok((200, br#"<html><body><img src="last.png"></body></html>"#.to_vec())),
+                "pic.png" => Ok((200, b"PIC".to_vec())),
+                "deep.png" => Ok((200, b"DEEP".to_vec())),
+                "last.png" => Ok((200, b"LAST".to_vec())),
+                "gone.png" => Ok((404, Vec::new())),
+                _ => Ok((404, Vec::new())),
+            }
+        };
+        let env = fetch_audit_with(&dir, &["pkg".to_string()], false, false, &serve);
+        assert_eq!(env.exit_code, 0, "{env:?}");
+        let r = &env.data["results"][0];
+        let fixed: Vec<&str> = r["fixed"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter_map(Value::as_str)
+            .collect();
+        for asset in ["a.html", "b.html", "pic.png", "deep.png", "last.png"] {
+            assert!(fixed.contains(&asset), "fixed 缺 {asset}: {fixed:?}");
+            assert!(pkg.join(asset).is_file(), "应落盘 {asset}");
+        }
+        assert_eq!(r["missing_default"], json!(["gone.png"]));
+        assert!(r["missing_fetchable"].as_array().unwrap().is_empty());
+        assert!(r.get("error").is_none());
+        assert_eq!(env.data["fixed_total"], 5);
+        assert_eq!(env.data["missing_default_total"], 1);
+        assert_eq!(env.data["missing_fetchable_total"], 0);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// D-16：--no-fix 保持离线只读，不发起任何补抓请求。
+    #[test]
+    fn fetch_audit_no_fix_is_offline() {
+        let dir = tmp_dir("audit-no-fix");
+        let pkg = dir.join("html/pkg");
+        fs::create_dir_all(&pkg).unwrap();
+        fs::write(pkg.join("index.html"), r#"<html><body><img src="x.png"></body></html>"#).unwrap();
+        let calls = std::cell::Cell::new(0usize);
+        let serve = |_url: &str| -> Result<(u16, Vec<u8>), String> {
+            calls.set(calls.get() + 1);
+            Ok((200, Vec::new()))
+        };
+        let env = fetch_audit_with(&dir, &["pkg".to_string()], false, true, &serve);
+        assert_eq!(calls.get(), 0, "--no-fix 不得联网");
+        assert_eq!(env.exit_code, 1);
+        assert_eq!(
+            env.data["results"][0]["missing_fetchable"],
+            json!([{"asset": "x.png", "http": null}])
+        );
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// D-16：闭包深度超限必须显式报错，不得静默停止。
+    #[test]
+    fn fetch_audit_fix_closure_cap_is_error() {
+        let dir = tmp_dir("audit-cap");
+        let pkg = dir.join("html/chain");
+        fs::create_dir_all(&pkg).unwrap();
+        fs::write(
+            pkg.join("index.html"),
+            r#"<html><body><a href="a0.html">a</a></body></html>"#,
+        )
+        .unwrap();
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            let tail = url.rsplit('/').next().unwrap_or("");
+            if let Some(n) = tail
+                .strip_prefix('a')
+                .and_then(|s| s.strip_suffix(".html"))
+                .and_then(|s| s.parse::<usize>().ok())
+                && n < 70
+            {
+                return Ok((
+                    200,
+                    format!(r#"<html><body><a href="a{}.html">a</a></body></html>"#, n + 1).into_bytes(),
+                ));
+            }
+            Ok((404, Vec::new()))
+        };
+        let env = fetch_audit_with(&dir, &["chain".to_string()], false, false, &serve);
+        assert_eq!(env.exit_code, 2, "{env:?}");
+        let err = env.data["results"][0]["error"].as_str().unwrap_or("");
+        assert!(err.contains("迭代上限"), "{env:?}");
+        assert!(!env.data["errors"].as_array().unwrap().is_empty());
         let _ = fs::remove_dir_all(&dir);
     }
 }

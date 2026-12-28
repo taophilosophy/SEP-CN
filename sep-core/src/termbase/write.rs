@@ -62,6 +62,62 @@ fn load(root: &Path, kind: Kind) -> Result<ParsedTbx, Envelope> {
         .map_err(|e| Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error("E_PARSE", e)]))
 }
 
+/// 单写者锁租约（秒）：锁文件记录 `pid` 与 `started`（Unix 秒）；
+/// 持有进程已退出或超过租约即视为残留锁回收。
+const LOCK_LEASE_SECS: u64 = 300;
+
+fn lock_field(content: &str, key: &str) -> Option<String> {
+    content.lines().find_map(|ln| {
+        let (k, v) = ln.split_once('=')?;
+        if k.trim() == key {
+            Some(v.trim().to_string())
+        } else {
+            None
+        }
+    })
+}
+
+fn file_mtime_secs(path: &Path) -> Option<u64> {
+    let modified = fs::metadata(path).ok()?.modified().ok()?;
+    modified.duration_since(std::time::UNIX_EPOCH).ok().map(|d| d.as_secs())
+}
+
+#[cfg(unix)]
+fn pid_alive(pid: u32) -> Option<bool> {
+    if Path::new("/proc").is_dir() {
+        return Some(Path::new("/proc").join(pid.to_string()).exists());
+    }
+    let out = std::process::Command::new("kill")
+        .args(["-0", &pid.to_string()])
+        .output()
+        .ok()?;
+    Some(out.status.success())
+}
+
+#[cfg(windows)]
+fn pid_alive(pid: u32) -> Option<bool> {
+    // 不引入 unsafe WinAPI：用 tasklist 过滤 PID；输出无匹配行即进程已退出。
+    let out = std::process::Command::new("tasklist")
+        .args(["/FI", &format!("PID eq {pid}"), "/NH", "/FO", "CSV"])
+        .output()
+        .ok()?;
+    if !out.status.success() {
+        return None;
+    }
+    let text = String::from_utf8_lossy(&out.stdout);
+    let want = pid.to_string();
+    Some(text.lines().any(|line| {
+        line.split(',')
+            .nth(1)
+            .is_some_and(|col| col.trim().trim_matches('"') == want.as_str())
+    }))
+}
+
+#[cfg(not(any(unix, windows)))]
+fn pid_alive(_pid: u32) -> Option<bool> {
+    None
+}
+
 /// 单写者锁：`<file>.lock` 以 create_new 建立；退出时删除。
 struct Lock {
     path: PathBuf,
@@ -74,28 +130,67 @@ impl Lock {
     )]
     fn acquire(root: &Path, kind: Kind) -> Result<Self, Envelope> {
         let path = file_of(root, kind).with_extension(format!("{}.lock", kind.file_name()));
-        match fs::OpenOptions::new().write(true).create_new(true).open(&path) {
-            Ok(mut f) => {
-                use std::io::Write;
-                let _ = writeln!(f, "pid={}", std::process::id());
-                Ok(Self { path })
+        for attempt in 0..2 {
+            match fs::OpenOptions::new().write(true).create_new(true).open(&path) {
+                Ok(mut f) => {
+                    use std::io::Write;
+                    let body = format!("pid={}\nstarted={}\n", std::process::id(), now_unix());
+                    if let Err(e) = f.write_all(body.as_bytes()).and_then(|()| f.sync_all()) {
+                        drop(f);
+                        let _ = fs::remove_file(&path);
+                        return Err(
+                            Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                                "E_LOCK",
+                                format!("写锁失败 {}: {e}", path.display()),
+                            )]),
+                        );
+                    }
+                    return Ok(Self { path });
+                }
+                Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {
+                    let content = fs::read_to_string(&path).unwrap_or_default();
+                    let holder = content.trim().to_string();
+                    let holder_pid = lock_field(&content, "pid").and_then(|v| v.parse::<u32>().ok());
+                    let started = lock_field(&content, "started")
+                        .and_then(|v| v.parse::<u64>().ok())
+                        .or_else(|| file_mtime_secs(&path));
+                    let age = started.map(|s| now_unix().saturating_sub(s)).unwrap_or(0);
+                    let dead = holder_pid.and_then(pid_alive) == Some(false);
+                    let expired = started.is_some_and(|s| now_unix().saturating_sub(s) >= LOCK_LEASE_SECS);
+                    if attempt == 0 && (dead || expired) {
+                        // 回收崩溃／超时残留锁，随后重试一次 create_new（并发回收仅一方成功）。
+                        let _ = fs::remove_file(&path);
+                        continue;
+                    }
+                    return Err(
+                        Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                            "E_LOCKED",
+                            format!(
+                                "写库锁已被占用（{}；已持有 {} 秒，租约 {} 秒）：{}；若确认无进程持有，可待租约过期后重试或手动删除锁文件",
+                                if holder.is_empty() { "无内容" } else { holder.as_str() },
+                                age,
+                                LOCK_LEASE_SECS,
+                                path.display()
+                            ),
+                        )]),
+                    );
+                }
+                Err(e) => {
+                    return Err(
+                        Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                            "E_LOCK",
+                            format!("建锁失败 {}: {e}", path.display()),
+                        )]),
+                    );
+                }
             }
-            Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {
-                let holder = fs::read_to_string(&path).unwrap_or_default();
-                Err(
-                    Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
-                        "E_LOCKED",
-                        format!("写库锁已被占用（{}）：{}", holder.trim(), path.display()),
-                    )]),
-                )
-            }
-            Err(e) => Err(
-                Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
-                    "E_LOCK",
-                    format!("建锁失败 {}: {e}", path.display()),
-                )]),
-            ),
         }
+        Err(
+            Envelope::new("termbase", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_LOCK",
+                format!("建锁重试失败 {}", path.display()),
+            )]),
+        )
     }
 }
 
@@ -109,8 +204,33 @@ impl Drop for Lock {
     clippy::result_large_err,
     reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
 )]
-fn save(root: &Path, kind: Kind, records: &mut [Record]) -> Result<ParsedTbx, Envelope> {
-    let _lock = Lock::acquire(root, kind)?;
+fn save(root: &Path, kind: Kind, records: &mut [Record], snapshot_raw: &str) -> Result<ParsedTbx, Envelope> {
+    let path = file_of(root, kind);
+    // 快照校验：持锁期间文件也不得与载入时不同（防旁路写／失效锁下的丢更新）。
+    match fs::read_to_string(&path) {
+        Ok(cur) if cur == snapshot_raw => {}
+        Ok(_) => {
+            return Err(
+                Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                    "E_STALE",
+                    format!("{} 在载入后被改动（文件快照不符），拒绝覆盖；请重试", path.display()),
+                )]),
+            );
+        }
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound && snapshot_raw.is_empty() => {}
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => {
+            return Err(
+                Envelope::new("termbase", EXIT_VIOLATION).with_errors(vec![Diagnostic::error(
+                    "E_STALE",
+                    format!("{} 在载入后被删除，拒绝写回", path.display()),
+                )]),
+            );
+        }
+        Err(e) => {
+            return Err(Envelope::new("termbase", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_READ", format!("{}: {e}", path.display()))]));
+        }
+    }
     // 重算 order（缺省 0 时按现有次第补）与计数。
     records.sort_by(|a, b| {
         a.section
@@ -130,7 +250,6 @@ fn save(root: &Path, kind: Kind, records: &mut [Record]) -> Result<ParsedTbx, En
     }
     let counts = tbx::counts(records);
     let text = tbx::serialize(kind, records, &counts);
-    let path = file_of(root, kind);
     tbx::write_atomic(&path, &text).map_err(|e| {
         Envelope::new("termbase", EXIT_DATA_ERROR)
             .with_errors(vec![Diagnostic::error("E_WRITE", format!("{}: {e}", path.display()))])
@@ -183,28 +302,29 @@ fn ok(name: &str, data: Value) -> Envelope {
     Envelope::new(name, EXIT_OK).with_data(data)
 }
 
+/// 写后校验复用独立 `termbase check`（extract::run_check）：五项计数摘要、
+/// kind/profileVersion 与字段校验同一实现，避免写后门与独立门判据漂移。
 #[allow(
     clippy::result_large_err,
     reason = "CLI 错误路径统一返回 Envelope（与顶层命令契约一致）；非热路径"
 )]
 fn check_after(root: &Path, kind: Kind) -> Result<Value, Envelope> {
-    let parsed = load(root, kind)?;
-    let mut errors = tbx::validate(&parsed.records, kind);
-    if parsed.version != kind.profile_version() {
-        errors.push(format!(
-            "profileVersion 声明 {} 与 profile 规则 {} 不符",
-            parsed.version,
-            kind.profile_version()
+    let kind_name = match kind {
+        Kind::Terms => "terms",
+        Kind::Persons => "persons",
+        Kind::Quotations => "quotations",
+    };
+    let env = super::extract::run_check(root, kind_name, false);
+    if env.exit_code != EXIT_OK {
+        let code = env.exit_code;
+        return Err(Envelope::new("termbase check", code).with_errors(
+            env.errors
+                .into_iter()
+                .map(|d| Diagnostic::error("E_CHECK", d.message))
+                .collect(),
         ));
     }
-    let recomputed = tbx::counts(&parsed.records);
-    let counts_match =
-        recomputed.entries == parsed.header.entries && recomputed.keys_unique == parsed.header.keys_unique;
-    if !errors.is_empty() || !counts_match {
-        return Err(Envelope::new("termbase check", EXIT_VIOLATION)
-            .with_errors(errors.iter().map(|e| Diagnostic::error("E_CHECK", e.clone())).collect()));
-    }
-    Ok(json!({"entries": parsed.records.len(), "counts_match": counts_match}))
+    Ok(json!({"entries": env.data["entries"].clone(), "counts_match": true}))
 }
 
 pub struct AddArgs<'a> {
@@ -264,6 +384,10 @@ pub fn add(root: &Path, a: &AddArgs<'_>) -> Envelope {
     if !errs.is_empty() {
         return reject("termbase add", errs);
     }
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -282,6 +406,9 @@ pub fn add(root: &Path, a: &AddArgs<'_>) -> Envelope {
     };
     rec.order = parsed.records.iter().map(|r| r.order).max().unwrap_or(0) + 1;
     rec.first = a.first.unwrap_or("").to_string();
+    // source_lang 依赖 first（japanese-aesthetics／kokugaku-school 汉字源判 ja），
+    // Record::base 用空 first 预置后须在 first 赋值后重算。
+    rec.source_lang = tbx::source_lang(&rec.source, &rec.first);
     rec.definition = a.definition.unwrap_or("").to_string();
     rec.field = a.field.unwrap_or("").to_string();
     rec.relation = a.relation.unwrap_or("").to_string();
@@ -296,7 +423,8 @@ pub fn add(root: &Path, a: &AddArgs<'_>) -> Envelope {
         rec.source_lang = lang.to_string();
     }
     parsed.records.push(rec);
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => ok(
                 "termbase add",
@@ -324,11 +452,16 @@ pub fn rewrite(root: &Path, kind_name: &str) -> Envelope {
         Ok(k) => k,
         Err(e) => return e,
     };
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
     };
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => ok("termbase rewrite", json!({"kind": kind_name, "check": chk})),
             Err(e) => e,
@@ -384,6 +517,10 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
     {
         return reject("termbase set", vec![format!("date 须 YYYY-MM-DD：{d}")]);
     }
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -418,7 +555,10 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
             }
             rec.section = a.value.to_string();
         }
-        "first" => rec.first = a.value.to_string(),
+        "first" => {
+            rec.first = a.value.to_string();
+            rec.source_lang = tbx::source_lang(&rec.source, &rec.first);
+        }
         "definition" => rec.definition = a.value.to_string(),
         "field" => rec.field = a.value.to_string(),
         "relation" => rec.relation = a.value.to_string(),
@@ -433,7 +573,8 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
     if rec.status != was_status && a.date.is_some() {
         rec.date = a.date.unwrap_or(&rec.date).to_string();
     }
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => ok(
                 "termbase set",
@@ -454,6 +595,10 @@ pub fn deprecate(root: &Path, kind_name: &str, key: &str, date: &str) -> Envelop
     if !date_ok(date) {
         return reject("termbase deprecate", vec![format!("date 须 YYYY-MM-DD：{date}")]);
     }
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -463,7 +608,8 @@ pub fn deprecate(root: &Path, kind_name: &str, key: &str, date: &str) -> Envelop
     };
     parsed.records[idx].status = "deprecated".to_string();
     parsed.records[idx].date = date.to_string();
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => ok(
                 "termbase deprecate",
@@ -487,6 +633,10 @@ pub fn rename(root: &Path, kind_name: &str, old_key: &str, new_key: &str, date: 
     if !date_ok(date) {
         return reject("termbase rename", vec![format!("date 须 YYYY-MM-DD：{date}")]);
     }
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -509,7 +659,8 @@ pub fn rename(root: &Path, kind_name: &str, old_key: &str, new_key: &str, date: 
     parsed.records[idx].key = new_key.to_string();
     parsed.records[idx].id = tbx::id_for(kind, new_key);
     parsed.records[idx].date = date.to_string();
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => ok(
                 "termbase rename",
@@ -576,6 +727,10 @@ pub fn withdraw(root: &Path, kind_name: &str, keys: &[String], date: &str, reaso
     if reason.trim().is_empty() {
         return reject("termbase withdraw", vec!["撤回须 --reason".to_string()]);
     }
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -612,7 +767,8 @@ pub fn withdraw(root: &Path, kind_name: &str, keys: &[String], date: &str, reaso
             json!({"kind": kind_name, "dry_run": true, "changed": changed, "skipped": skipped, "message": "干跑，未写 TBX 与审计"}),
         );
     }
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => {
                 let mut audit_errors = Vec::new();
@@ -732,6 +888,10 @@ pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, rea
     if reason.trim().is_empty() {
         return reject("termbase merge", vec!["并键须 --reason".to_string()]);
     }
+    let _lock = match Lock::acquire(root, kind) {
+        Ok(l) => l,
+        Err(e) => return e,
+    };
     let mut parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -770,7 +930,8 @@ pub fn merge(root: &Path, kind_name: &str, from: &str, to: &str, date: &str, rea
         let remove_idx = find_index(&parsed.records, from).expect("from 仍在");
         parsed.records.remove(remove_idx);
     }
-    match save(root, kind, &mut parsed.records) {
+    let snapshot = parsed.raw.clone();
+    match save(root, kind, &mut parsed.records, &snapshot) {
         Ok(_) => match check_after(root, kind) {
             Ok(chk) => {
                 let entry = json!({
@@ -1291,9 +1452,167 @@ mod tests {
     #[test]
     fn lock_blocks_second_writer() {
         let root = setup("lock");
-        fs::write(file_of(&root, Kind::Terms).with_extension("terms.tbx.lock"), "pid=1").expect("lock");
+        fs::write(
+            file_of(&root, Kind::Terms).with_extension("terms.tbx.lock"),
+            format!("pid={}\nstarted={}\n", std::process::id(), now_unix()),
+        )
+        .expect("lock");
         let e = add(&root, &base_args("terms", "存在"));
         assert_ne!(e.exit_code, EXIT_OK);
         assert!(failed(&e).contains("E_LOCKED"));
+    }
+
+    #[test]
+    fn add_acquires_lock_before_loading_input() {
+        let root = std::env::temp_dir().join(format!("sep-tb-w-{}-lock-before-load", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("baseline/termbase")).unwrap();
+        let lp = file_of(&root, Kind::Terms).with_extension("terms.tbx.lock");
+        fs::write(&lp, format!("pid={}\nstarted={}\n", std::process::id(), now_unix())).unwrap();
+        // terms.tbx 缺失：旧实现先 load 报 E_INPUT_MISSING；新实现入口持锁先报 E_LOCKED。
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_VIOLATION, "{}", failed(&e));
+        assert!(failed(&e).contains("E_LOCKED"), "{}", failed(&e));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn stale_lock_is_reclaimed() {
+        let root = setup("lock-stale");
+        let lp = file_of(&root, Kind::Terms).with_extension("terms.tbx.lock");
+        fs::write(&lp, "pid=999999\nstarted=0\n").unwrap();
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        assert!(!lp.exists(), "退出后应释放锁");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn dead_pid_lock_is_reclaimed_within_lease() {
+        let root = setup("lock-dead");
+        let lp = file_of(&root, Kind::Terms).with_extension("terms.tbx.lock");
+        fs::write(&lp, format!("pid=999999\nstarted={}\n", now_unix())).unwrap();
+        let e = add(&root, &base_args("terms", "存在"));
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn add_recomputes_source_lang_with_first() {
+        let root = setup("add-lang-first");
+        let mut a = base_args("terms", "和辻哲郎");
+        a.source = "和辻哲郎";
+        a.first = Some("japanese-aesthetics");
+        let e = add(&root, &a);
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        let rec = p.records.iter().find(|r| r.key == "和辻哲郎").expect("added");
+        assert_eq!(rec.source_lang, "ja");
+        // 显式 --source-lang 仍覆盖自动判定。
+        let mut b = base_args("terms", "西田幾多郎");
+        b.source = "西田幾多郎";
+        b.first = Some("japanese-aesthetics");
+        b.source_lang = Some("zh-Hant");
+        let e = add(&root, &b);
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        let rec = p.records.iter().find(|r| r.key == "西田幾多郎").expect("added2");
+        assert_eq!(rec.source_lang, "zh-Hant");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn set_first_recomputes_source_lang() {
+        let root = setup("set-first-lang");
+        let e = set(
+            &root,
+            &SetArgs {
+                kind: "terms",
+                key: "此在",
+                field: "source",
+                value: "此在",
+                date: None,
+                reason: None,
+            },
+        );
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let e = set(
+            &root,
+            &SetArgs {
+                kind: "terms",
+                key: "此在",
+                field: "first",
+                value: "kokugaku-school",
+                date: None,
+                reason: None,
+            },
+        );
+        assert_eq!(e.exit_code, EXIT_OK, "{}", failed(&e));
+        let p = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        assert_eq!(p.records[0].source_lang, "ja");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn check_after_detects_tampered_header_counts_and_kind() {
+        let root = setup("check-counts");
+        let parsed = tbx::parse(&root.join("baseline/termbase/terms.tbx")).expect("parse");
+        let path = root.join("baseline/termbase/terms.tbx");
+        for tamper in ["owner_missing", "basis_missing", "und_lang"] {
+            let mut counts = tbx::counts(&parsed.records);
+            match tamper {
+                "owner_missing" => counts.owner_missing += 1,
+                "basis_missing" => counts.basis_missing += 1,
+                _ => counts.und_lang += 1,
+            }
+            fs::write(&path, tbx::serialize(Kind::Terms, &parsed.records, &counts)).unwrap();
+            let err = check_after(&root, Kind::Terms).expect_err(tamper);
+            assert!(failed(&err).contains("计数摘要"), "{}: {}", tamper, failed(&err));
+        }
+        // kind 与文件 profile 不符：旧 check_after 不比 parsed.kind。
+        let root2 = setup("check-kind");
+        let mut rec = Record::base(Kind::Persons, "B", "B", "乙");
+        rec.section = "B".to_string();
+        rec.order = 0;
+        rec.date = "2026-12-01".to_string();
+        rec.source_ref = "ADR".to_string();
+        let recs = vec![rec];
+        let counts = tbx::counts(&recs);
+        fs::write(
+            root2.join("baseline/termbase/persons.tbx"),
+            tbx::serialize(Kind::Terms, &recs, &counts),
+        )
+        .unwrap();
+        let err = check_after(&root2, Kind::Persons).expect_err("kind mismatch must fail");
+        assert!(failed(&err).contains("profile"), "{}", failed(&err));
+        let _ = fs::remove_dir_all(&root);
+        let _ = fs::remove_dir_all(&root2);
+    }
+
+    #[test]
+    fn save_rejects_stale_snapshot_instead_of_overwriting() {
+        let root = setup("save-stale");
+        let parsed = load(&root, Kind::Terms).expect("load");
+        let snapshot = parsed.raw.clone();
+        let mut records = parsed.records.clone();
+        let mut rec = Record::base(Kind::Terms, "存在", "Sein", "存在");
+        rec.section = "C".to_string();
+        rec.order = 1;
+        rec.date = "2026-12-02".to_string();
+        rec.source_ref = "ADR".to_string();
+        records.push(rec);
+        // 模拟另一写者在载入后落盘（旁路写／失效锁）。
+        let path = root.join("baseline/termbase/terms.tbx");
+        let mut other = tbx::parse(&path).expect("parse");
+        other.records[0].target = "在".to_string();
+        let counts = tbx::counts(&other.records);
+        fs::write(&path, tbx::serialize(Kind::Terms, &other.records, &counts)).unwrap();
+        let foreign = fs::read_to_string(&path).unwrap();
+        let _lock = Lock::acquire(&root, Kind::Terms).expect("lock");
+        let err = save(&root, Kind::Terms, &mut records, &snapshot).expect_err("stale snapshot must fail");
+        assert_eq!(err.exit_code, EXIT_VIOLATION);
+        assert!(failed(&err).contains("E_STALE"), "{}", failed(&err));
+        assert_eq!(fs::read_to_string(&path).unwrap(), foreign, "不得覆盖他人改动");
+        let _ = fs::remove_dir_all(&root);
     }
 }

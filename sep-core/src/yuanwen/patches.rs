@@ -174,11 +174,11 @@ pub fn apply(
         }
         for ctx in &p.context {
             if !ctx.is_empty() && !html.contains(ctx) {
+                let snippet: String = ctx.chars().take(40).collect();
+                let ellipsis = if ctx.chars().count() > 40 { "…" } else { "" };
                 return Err(format!(
-                    "{slug} 补丁 {} 上下文失配（{}；上游漂移？先核对 html/ 与 {}）",
-                    p.id,
-                    &ctx[..ctx.len().min(40)],
-                    p.patch_file
+                    "{slug} 补丁 {} 上下文失配（{snippet}{ellipsis}；上游漂移？先核对 html/ 与 {}）",
+                    p.id, p.patch_file
                 ));
             }
         }
@@ -808,5 +808,30 @@ mod tests {
             Some("Einstein1949b".to_string())
         );
         assert_eq!(probe_key("x <div>", "x </div>"), None);
+    }
+
+    #[test]
+    fn apply_context_mismatch_with_multibyte_context_returns_err() {
+        let ctx = "中文上下文".repeat(10) + "αβγδεζηθικ";
+        let mut map = HashMap::new();
+        map.insert(
+            "x".to_string(),
+            vec![Patch {
+                id: "P-1".into(),
+                slug: "x".into(),
+                file: "html/x/index.html".into(),
+                origin: "upstream-typo".into(),
+                expect: 1,
+                find: "old".into(),
+                replace: "new".into(),
+                context: vec![ctx.clone()],
+                patch_file: "p.patch".into(),
+            }],
+        );
+        let err = apply(&map, "x", "old html".into(), "index.html").expect_err("上下文失配应返回 Err");
+        assert!(err.contains("上下文失配"), "{err}");
+        let expected: String = ctx.chars().take(40).collect();
+        assert!(err.contains(&expected), "{err}");
+        assert!(err.contains('…'), "超长上下文应带省略号：{err}");
     }
 }

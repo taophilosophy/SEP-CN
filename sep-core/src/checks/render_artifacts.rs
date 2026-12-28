@@ -19,13 +19,13 @@ static SCRIPT_STYLE_RE: LazyLock<Regex> =
 static MATH_RE: LazyLock<FancyRegex> = LazyLock::new(|| FancyRegex::new(r"(?s)\$\$.*?\$\$|\$[^$\n]+\$").unwrap());
 static TAG_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"<[^>]+>").unwrap());
 
-fn text_of(path: &Path) -> String {
-    let raw = std::fs::read_to_string(path).unwrap_or_default();
+fn text_of(path: &Path) -> Result<String, String> {
+    let raw = std::fs::read_to_string(path).map_err(|e| format!("HTML 不可读 {}：{e}", path.display()))?;
     let t = CODE_PRE_RE.replace_all(&raw, " ").to_string();
     let t = SCRIPT_STYLE_RE.replace_all(&t, " ").to_string();
     let t = MATH_RE.replace_all(&t, " ").to_string();
     let t = TAG_RE.replace_all(&t, " ");
-    crate::html_entities::unescape(&t)
+    Ok(crate::html_entities::unescape(&t))
 }
 
 fn is_excluded(rel: &str, excludes: &[String]) -> bool {
@@ -35,20 +35,22 @@ fn is_excluded(rel: &str, excludes: &[String]) -> bool {
     })
 }
 
-fn walk_html(dir: &Path, dist: &Path, excludes: &[String], out: &mut Vec<PathBuf>) {
-    let Ok(rd) = std::fs::read_dir(dir) else { return };
-    for e in rd.filter_map(|x| x.ok()) {
+fn walk_html(dir: &Path, dist: &Path, excludes: &[String], out: &mut Vec<PathBuf>) -> Result<(), String> {
+    let rd = std::fs::read_dir(dir).map_err(|e| format!("目录不可遍历 {}：{e}", dir.display()))?;
+    for e in rd {
+        let e = e.map_err(|e| format!("目录项不可读 {}：{e}", dir.display()))?;
         let p = e.path();
         let rel = p.strip_prefix(dist).unwrap_or(&p).to_string_lossy().replace('\\', "/");
         if is_excluded(&rel, excludes) {
             continue;
         }
         if p.is_dir() {
-            walk_html(&p, dist, excludes, out);
+            walk_html(&p, dist, excludes, out)?;
         } else if p.extension().is_some_and(|x| x == "html") {
             out.push(p);
         }
     }
+    Ok(())
 }
 
 /// 扫描 dist 目录；返回 (summary, 是否有残留)。
@@ -83,7 +85,9 @@ pub fn scan_with_excludes(root: &Path, dir: Option<&str>, excludes: &[String]) -
         return scan_error("E_INPUT_MISSING", format!("产物目录不存在: {}", dist.display()));
     }
     let mut files = Vec::new();
-    walk_html(&dist, &dist, excludes, &mut files);
+    if let Err(e) = walk_html(&dist, &dist, excludes, &mut files) {
+        return scan_error("E_WALK", e);
+    }
     files.sort();
     if files.is_empty() {
         return scan_error(
@@ -93,7 +97,10 @@ pub fn scan_with_excludes(root: &Path, dir: Option<&str>, excludes: &[String]) -
     }
     let mut by_kind: std::collections::BTreeMap<&str, Vec<(String, usize)>> = std::collections::BTreeMap::new();
     for p in &files {
-        let s = text_of(p);
+        let s = match text_of(p) {
+            Ok(s) => s,
+            Err(e) => return scan_error("E_READ", e),
+        };
         let rel = p.strip_prefix(&dist).unwrap_or(p).to_string_lossy().replace('\\', "/");
         for (k, pat) in [
             ("literal**", "**"),
@@ -242,6 +249,26 @@ mod tests {
         assert!(has, "{v}");
         assert_eq!(v["error"]["code"], "E_INPUT_EMPTY");
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn unreadable_html_is_error_not_empty_pass() {
+        let dir = temp_dir("unreadable");
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(dir.join("bad.html"), [0xff_u8, 0xfe, 0xfd]).unwrap();
+        let (v, has) = scan_with_excludes(&dir, Some(dir.to_str().unwrap()), &[]);
+        assert!(has, "不可读 HTML 不得按空文本放行: {v}");
+        assert_eq!(v["error"]["code"], "E_READ", "{v}");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn walk_html_reports_directory_read_errors() {
+        let dir = temp_dir("walkerr");
+        let missing = dir.join("no-such-subdir");
+        let mut out = Vec::new();
+        let err = walk_html(&missing, &dir, &[], &mut out).expect_err("目录不可遍历须报错");
+        assert!(err.contains("目录不可遍历"), "{err}");
     }
 
     #[test]

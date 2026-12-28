@@ -1,15 +1,17 @@
 # 073 任务书：070 剩余与 071 合并收口
 
 - 出单：2026-12-04（用户指令）
-- 状态：**任务书 rev 45（2026-12-28 K3 第一批：7 个文件所有权切片子代理修复 33／206 条 CONFIRMED_DEFECT〔high 19 全清＋medium 11＋low 3〕，新增 56 个回归测试，K3 仍未收口、计数保持 124／81／43；rev 44 同日 E4 L5 收口：2,748 条 new_candidate 全部判定并落库〔new 376／existing 340／person 516／work 398／pool 234／reject→池 884〕，TBX 10,217→10,593；rev 43 同日 K1 完成；rev 41 复核补遗）；首版 rev 3 2026-12-10**；原 074 并入 I 组、原 075 并入 H 组，两号销号。**执行面**：085 已完全移交 073（`results/085-handover-2026-12-25.md`）；083 并入 073 执行（`tasks.md` J 组为指针，不计入 124 单元）。写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
-以下只留最近 3 条（rev 45／44／43）：
+- 状态：**任务书 rev 46（2026-12-28 K3 第二批：7 个文件所有权切片处理 medium 104 条→修复 103 条，C-18 因与 D7 判例表口径冲突回退待裁；两批累计 FIXED 136／206〔high 19 全清＋medium 114＋low 3〕、新增 200 个回归测试（56＋144）、总计 1,560 测试通过，K3 仍未收口、计数保持 124／81／43；rev 45 同日第一批修复 33 条；rev 44 同日 E4 L5 收口：2,748 条 new_candidate 全部判定并落库〔new 376／existing 340／person 516／work 398／pool 234／reject→池 884〕，TBX 10,217→10,593；rev 43 同日 K1 完成；rev 41 复核补遗）；首版 rev 3 2026-12-10**；原 074 并入 I 组、原 075 并入 H 组，两号销号。**执行面**：085 已完全移交 073（`results/085-handover-2026-12-25.md`）；083 并入 073 执行（`tasks.md` J 组为指针，不计入 124 单元）。写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
+以下只留最近 3 条（rev 46／45／44）：
+
+- rev 46（2026-12-28 K3 第二批）：7 个文件所有权切片处理 medium 104 条，修复 103 条（B-61／E-15／E-14 三条 blocked 由主代理跨文件收口），C-18 因与 D7 判例表 27 组（原文列口径）冲突、改译法列会使重名组 25→265 并使 `d7_closure` 失败，已回退待裁；新增 144 个回归测试（两批累计 200；`cargo test --locked` 1,560 通过），fmt／clippy／deny 通过；同轮完成用户批准的 B-63 manifest 回填（`prescreen-2026-12-28.json` 11,267 键，`sep check term-pool` i1／i2 均 0，831 历史分类差异存档）、C-01 历史 384 事件复算（errata-apply 0，无需重开）、A-05 `state/axis` 迁移（12 份 5,729 句、1,254 判定保留、467 陈旧置 pending）、A-09 嵌套 `.mimosa` 候选；`results/k1-findings.tsv` 状态 FIXED 136／CONFIRMED_DEFECT 70（medium 1＝C-18／low 69），`results/k3-fixes.md` §6 与 `results/k3-b2/` 归档；K3 未收口，计数保持 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）。
+
 
 - rev 45（2026-12-28 K3 第一批）：用户批准至多 7 个子代理，按文件所有权互不重叠切片修复 K1 findings 33 条（high 19 全清／medium 11／low 3）；`cargo test --locked` 1,416 通过（lib 1,380＋集成 36），fmt／clippy／deny 通过，本地 `sep check --all` 27／30 仅余环境物三红；`results/k1-findings.tsv` 33 条状态转 FIXED，`results/k3-fixes.md` 记修复与 56 个回归测试；K3 未收口（余 173 条 CONFIRMED_DEFECT），计数保持 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）。
 
 
 - rev 44（2026-12-28 E4 收口）：E4 L5 `new_candidate` 2,748 条经 12 个只读切片子代理初判、主代理归一／去重（7 组重复作品归并）、概念行补全与串行写库——new 376（新写 TBX）／existing 340（归并既有或同批新建）／person 516（交 I 组）／work 398（交 E2）／pool 234／reject 884（非术语留池）；TBX 10,217→10,593（概念层 +376 行）；`pool-l5.tsv` 五态：registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` status=new 53,166（L5 2,526；queued 0）；E4 完成，E 组 5／5、合计 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；证据 `results/e4-l5-write-report.md`、`results/e4-l5-report.md`。
 
-- rev 43（2026-12-28 K1 收口）：多子代理只读切片审计 `sep-core` 全部源码、`.github/workflows/*.yml` 与 `Cargo.toml`／`deny.toml`／规则机器事实源；主代理合并校验 file:line 与状态，产出 `results/k1-findings.tsv`（219 条：high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）与 `results/k1-report.md`；K1 完成，K 组 2／3、合计 **124 单元／80 完成／44 剩余**（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；K3 待执行。
 
 
 
@@ -664,10 +666,10 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | H | 4 | 3 | 1 | H1–H4（H0 已完成，不计）；余 H1（影子观察期未满） |
 | I | 35 | 4 | 31 | I0＋27 波＋I28＋I29–I33＋I34（I31／I32／I33 完成） |
 | Z | 8 | 0 | 8 | Z1–Z8 |
-| K | 3 | 2 | 1 | K1–K3（085 全量审计加固承接；2026-12-27 用户裁定入册，见 §14；K1／K2 完成，K3 进行中〔第一批 33／206 条已修〕） |
+| K | 3 | 2 | 1 | K1–K3（085 全量审计加固承接；2026-12-27 用户裁定入册，见 §14；K1／K2 完成，K3 进行中〔两批 136／206 条已修，余 70：C-18 1＋low 69〕） |
 | **合计** | **124** | **81** | **43** | 116＋A3.5–A3.8 四单元＋A0.0b 单列＋A2.3c／A2.3e 两单元＋K 三单元；T068 为伞任务，与 A2／A3 重叠计数；剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8；J 组（083）不计入，实余 191 |
 
-- 当前计数（2026-12-28 rev 45；K3 第一批不改变计数；上一口径 rev 44；上一口径 rev 43 为 124／80／44）：**124 单元／81 完成／43 剩余**。**变更说明**：E4 L5 `new_candidate` 2,748 条全部判定并落库（new 376／existing 340／person 516／work 398／pool 234／reject 884；TBX 10,217→10,593；`pool-l5.tsv` registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` new 53,166，L5 2,526，queued 0），E4 完成、E 组 4→5／5、完成 80→81、剩余 44→43（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）。rev 43 口径（124／80／44，K1 完成：219 条 findings）；rev 42 口径（124／79／45，E2 L3 收口：1,165 条 new 187／existing 147／deferred 831，TBX 10,217）；rev 40／41 口径（124／78／46，K2 升门完成；rev 41 复核补遗）；rev 39 口径（124／77／47，K 组入册）。
+- 当前计数（2026-12-28 rev 46；K3 第二批不改变计数；上一口径 rev 45；上一口径 rev 43 为 124／80／44）：**124 单元／81 完成／43 剩余**。**变更说明**：E4 L5 `new_candidate` 2,748 条全部判定并落库（new 376／existing 340／person 516／work 398／pool 234／reject 884；TBX 10,217→10,593；`pool-l5.tsv` registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` new 53,166，L5 2,526，queued 0），E4 完成、E 组 4→5／5、完成 80→81、剩余 44→43（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）。rev 43 口径（124／80／44，K1 完成：219 条 findings）；rev 42 口径（124／79／45，E2 L3 收口：1,165 条 new 187／existing 147／deferred 831，TBX 10,217）；rev 40／41 口径（124／78／46，K2 升门完成；rev 41 复核补遗）；rev 39 口径（124／77／47，K 组入册）。
 - 上一口径（2026-12-26 归一化核定；再上一口径 2026-12-24 rev 35 为 119／75／44）：**121 单元／77 完成／44 剩余**。**变更说明**：2026-12-26 归一化发现 `tasks.md` 的 A 节实有 47 条勾选项，而 §11 原按“A 组 43＋单列 A0.0／A0.0b”只承认 45 条，差 2 条为 **A2.3c**（HTML 纯度 113 处修复，2026-12-13 用户裁定后完成）与 **A2.3e**（英文页源文定界符补遗，2026-12-23 用户指令完成）；两条均为实际完成的工作，故按事实入册：A 组 43→45、A2 12→14、合计 119→121、完成 75→77，**剩余 44 不变**（两项本已完成，不影响剩余构成）。分组见上表；证据见 `results/a-group-audit-2026-12-18.md`、`b-group-audit-2026-12-19.md`、`c-group-audit-2026-12-19.md`、`d-group-audit-2026-12-19.md`、`f-group-audit-2026-12-19.md`、`h-group-audit-2026-12-19.md`、`h1-status-2026-12-19.md`、`pool-l2-report.md`、`i31-alias-review.md`、`e3-l4-report.md`、`e2-l3-report.md`、`e4-l5-report.md`、`e1-term-shape-report.md`、`w5-summary.md`、`non-i-full-review-2026-12-20.md`、`results/073-review-2026-12-25.md`。
 - 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108；再计入 A0.0／A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门，合计 114（T068 伞任务只计一次）。rev 4 草案（2026-12-15）再增 A0.0b 与 A3.5–A3.8，合计 119；A0.0／A0.0b 单列，A 组为 43。**2026-12-26 归一化**追加 A2.3c／A2.3e 两单元（原漏计），合计 119→**121**，A 组 43→**45**（A2 12→14）；A0.0／A0.0b 仍单列不计入 A 组。
 - 批次：A 组按 A0.0→A1→A2→A5→A3→A4 分 6 批（A0.0 为删除前置）；B 组 5 批；C／D／E／F／G／H 各按任务分批；I 组按 8 批（P0＋6 大节＋8 中节＋8 小节＋W2＋W4＋回传）；Z 组 1 批＋Z7 复算 1 批。具体批次在 `plan.md`。A3.2 只作残项收口与终验，不再承担批量删除。
@@ -729,4 +731,4 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 - **依赖**：K3 依赖 K1；K2 独立，可与 K1 并行；K2 的升门受 CI 连续两次绿约束。
 - **回退**：新增测试与修复按单批提交回退；覆盖率门只升不降，升门后连续两次红按 `specs/080` §4 回退一级并登记。
 - **完成记录（2026-12-27）**：K2 已完成并勾选——本地行覆盖 80.67%（71,202 行／未覆盖 13,760）、CI 80.48%（`08affbda` run `52114625350`、`e0feee24` run `52118648580`，两次连续绿），`--fail-under-lines` 由 70 上调为 80；证据 `results/k2-coverage.md`。
-- **完成记录（2026-12-28）**：K1 已完成并勾选——全量审计 findings 219 条（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5），覆盖 `sep-core/src/**`、CI 工作流与供应链／规则配置，逐条 file:line；证据 `results/k1-findings.tsv`、`results/k1-report.md`。K3 进行中：2026-12-28 第一批修复 33／206 条（high 19 全清／medium 11／low 3；新增 56 个回归测试；`results/k3-fixes.md`），余 173 条待后续批次；计数保持 124／81／43。
+- **完成记录（2026-12-28）**：K1 已完成并勾选——全量审计 findings 219 条（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5），覆盖 `sep-core/src/**`、CI 工作流与供应链／规则配置，逐条 file:line；证据 `results/k1-findings.tsv`、`results/k1-report.md`。K3 进行中：2026-12-28 两批修复 136／206 条（high 19 全清／medium 114／low 3；新增 200 个回归测试；`results/k3-fixes.md`、`results/k3-b2/`），余 70 条（medium 1＝C-18 待裁／low 69）待后续批次；计数保持 124／81／43。

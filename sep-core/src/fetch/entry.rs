@@ -9,9 +9,11 @@ use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeSet, HashSet, VecDeque};
 use std::fs;
+use std::io::Write;
 use std::path::{Component, Path, PathBuf};
 use std::sync::LazyLock;
 use std::sync::Mutex;
+use std::sync::atomic::{AtomicU64, Ordering};
 
 static SOFT404_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?i)<title>\s*(?:Document Not Found|Update Your Link)").unwrap());
@@ -23,6 +25,90 @@ pub fn is_soft404(head_html: &str) -> bool {
 static SCRIPT_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?:src|href)="([A-Za-z0-9][A-Za-z0-9._-]*\.(?:js|css))""#).unwrap());
 static LOG_LOCK: Mutex<()> = Mutex::new(());
+static TEMP_SEQ: AtomicU64 = AtomicU64::new(0);
+
+fn temp_sibling(path: &Path, tag: &str) -> PathBuf {
+    let name = path.file_name().and_then(|s| s.to_str()).unwrap_or("file");
+    let seq = TEMP_SEQ.fetch_add(1, Ordering::Relaxed);
+    let pid = std::process::id();
+    path.with_file_name(format!(".{name}.{tag}-{pid}-{seq}"))
+}
+
+fn write_file_synced(path: &Path, data: &[u8]) -> Result<(), String> {
+    let mut f = fs::File::create(path).map_err(|e| format!("建文件失败 {}: {e}", path.display()))?;
+    f.write_all(data)
+        .map_err(|e| format!("写文件失败 {}: {e}", path.display()))?;
+    f.sync_all()
+        .map_err(|e| format!("fsync 失败 {}: {e}", path.display()))?;
+    Ok(())
+}
+
+fn fs_rename(from: &Path, to: &Path) -> std::io::Result<()> {
+    fs::rename(from, to)
+}
+
+/// 原子替换：先尝试直接 rename；目标存在且失败时改名原文件作备份，失败则回滚，
+/// 不得先删正本（D-05）。成功路径由调用方做读回校验。
+fn replace_file<R>(path: &Path, tmp: &Path, rename: &R) -> Result<(), String>
+where
+    R: Fn(&Path, &Path) -> std::io::Result<()>,
+{
+    match rename(tmp, path) {
+        Ok(()) => Ok(()),
+        Err(first) => {
+            if !path.exists() {
+                return Err(format!("原子替换失败 {}: {first}", path.display()));
+            }
+            let backup = temp_sibling(path, "bak");
+            if let Err(e) = rename(path, &backup) {
+                return Err(format!(
+                    "原子替换失败（原文件保留） {}: {first}; 备份原文件失败: {e}",
+                    path.display()
+                ));
+            }
+            match rename(tmp, path) {
+                Ok(()) => {
+                    let _ = fs::remove_file(&backup);
+                    Ok(())
+                }
+                Err(e) => match rename(&backup, path) {
+                    Ok(()) => Err(format!("原子替换失败（已恢复原文件） {}: {e}", path.display())),
+                    Err(re) => Err(format!(
+                        "原子替换失败且恢复原文件失败 {}: {e}; 恢复: {re}",
+                        path.display()
+                    )),
+                },
+            }
+        }
+    }
+}
+
+/// 同目录临时文件→fsync→读回→原子替换→再读回（D-05/D-12）。
+pub(super) fn write_atomic_bytes(path: &Path, data: &[u8]) -> Result<(), String> {
+    if path.is_dir() {
+        return Err(format!("目标路径是目录，拒绝覆盖：{}", path.display()));
+    }
+    let parent = path
+        .parent()
+        .ok_or_else(|| format!("路径无父目录：{}", path.display()))?;
+    fs::create_dir_all(parent).map_err(|e| format!("建目录失败 {}: {e}", parent.display()))?;
+    let tmp = temp_sibling(path, "tmp");
+    write_file_synced(&tmp, data)?;
+    let back = fs::read(&tmp).map_err(|e| format!("读回临时文件失败 {}: {e}", tmp.display()))?;
+    if back != data {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写入自校验失败：{} 临时文件内容不符", path.display()));
+    }
+    if let Err(e) = replace_file(path, &tmp, &fs_rename) {
+        let _ = fs::remove_file(&tmp);
+        return Err(e);
+    }
+    let back = fs::read(path).map_err(|e| format!("替换后读回失败 {}: {e}", path.display()))?;
+    if back != data {
+        return Err(format!("替换后自校验失败：{} 内容不符", path.display()));
+    }
+    Ok(())
+}
 
 pub struct BaselineState {
     pub doc: Value,
@@ -131,12 +217,20 @@ impl BaselineState {
         entries.retain(|e| e.get("slug").and_then(|s| s.as_str()) != Some(slug.as_str()));
         entries.push(rec.clone());
         entries.sort_by_key(|e| e.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
-        self.doc["entries"] = json!(entries);
-        self.doc["updated_at"] = json!(crate::checks::en_source::utc_now_iso());
+        let mut new_doc = self.doc.clone();
+        new_doc["entries"] = json!(entries);
+        new_doc["updated_at"] = json!(crate::checks::en_source::utc_now_iso());
         let path = root.join("baseline").join("entries.json");
-        let text = serde_json::to_string_pretty(&self.doc).map_err(|e| e.to_string())?;
-        fs::write(&path, text).map_err(|e| e.to_string())?;
-        let _ = journal_lock(root, &slug, old_main.as_deref(), new_main.as_deref(), &rec);
+        let old_bytes = fs::read(&path).map_err(|e| format!("读取旧账本失败 {}: {e}", path.display()))?;
+        let text = serde_json::to_string_pretty(&new_doc).map_err(|e| e.to_string())?;
+        write_atomic_bytes(&path, text.as_bytes())?;
+        if let Err(jerr) = journal_lock(root, &slug, old_main.as_deref(), new_main.as_deref(), &rec) {
+            return Err(match write_atomic_bytes(&path, &old_bytes) {
+                Ok(()) => format!("journal lock 写入失败，已回滚 baseline/entries.json：{jerr}"),
+                Err(re) => format!("journal lock 写入失败（{jerr}），且回滚 baseline/entries.json 失败：{re}"),
+            });
+        }
+        self.doc = new_doc;
         Ok(())
     }
 }
@@ -181,20 +275,25 @@ fn journal_lock(
     let Some(new_sha) = new_sha else {
         return Ok(());
     };
-    let letter = slug.chars().next().unwrap_or('0');
-    let path = root
-        .join("journal")
-        .join(letter.to_string())
-        .join(format!("{slug}.ndjson"));
+    let path = crate::journal::journal_path(root, slug);
     if let Some(parent) = path.parent() {
-        let _ = fs::create_dir_all(parent);
+        fs::create_dir_all(parent).map_err(|e| format!("建 journal 目录失败 {}: {e}", parent.display()))?;
     }
-    let existing = fs::read_to_string(&path).unwrap_or_default();
+    let _guard = LOG_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+    let existing = match fs::read_to_string(&path) {
+        Ok(text) => text,
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => String::new(),
+        Err(e) => return Err(format!("读取 journal {} 失败：{e}", path.display())),
+    };
     let mut max_seq = 0u64;
-    for line in existing.lines() {
-        if let Ok(v) = serde_json::from_str::<Value>(line)
-            && let Some(seq) = v.get("seq").and_then(|x| x.as_u64())
-        {
+    for (i, line) in existing.lines().enumerate() {
+        let line = line.trim();
+        if line.is_empty() {
+            continue;
+        }
+        let v: Value = serde_json::from_str(line)
+            .map_err(|e| format!("解析 journal {} 第 {} 行失败：{e}", path.display(), i + 1))?;
+        if let Some(seq) = v.get("seq").and_then(|x| x.as_u64()) {
             max_seq = max_seq.max(seq);
         }
     }
@@ -207,9 +306,7 @@ fn journal_lock(
         "source_url": rec.get("source_url"),
         "seq": max_seq + 1,
     });
-    let line = format!("{}\n", serde_json::to_string(&event).unwrap_or_default());
-    let _guard = LOG_LOCK.lock().unwrap_or_else(|e| e.into_inner());
-    fs::write(&path, format!("{existing}{line}")).map_err(|e| e.to_string())
+    crate::journal::append_event(root, slug, event).map(|_| ())
 }
 
 fn sha256_hex(data: &[u8]) -> String {
@@ -222,7 +319,7 @@ fn sha256_file(path: &Path) -> Option<String> {
     fs::read(path).ok().map(|d| sha256_hex(&d))
 }
 
-fn safe_join(base: &Path, rel: &str) -> Option<PathBuf> {
+pub(super) fn safe_join(base: &Path, rel: &str) -> Option<PathBuf> {
     let p = Path::new(rel);
     if p.is_absolute() {
         return None;
@@ -241,26 +338,53 @@ fn safe_join(base: &Path, rel: &str) -> Option<PathBuf> {
 pub struct Ctx {
     pub divergent: std::collections::HashSet<String>,
     pub summary_lines: Vec<String>,
+    load_error: Option<String>,
 }
 
-pub fn load_ctx(root: &Path) -> Ctx {
-    let mut divergent = std::collections::HashSet::new();
-    let path = root.join("baseline").join("en-errata").join("divergences.json");
-    if let Ok(t) = fs::read_to_string(path)
-        && let Ok(v) = serde_json::from_str::<Value>(&t)
-    {
-        for d in v.get("divergences").and_then(|x| x.as_array()).into_iter().flatten() {
-            if let Some(s) = d.get("slug").and_then(|x| x.as_str()) {
-                divergent.insert(s.to_string());
-            }
+impl Ctx {
+    fn ensure_loaded(&self) -> Result<(), String> {
+        match &self.load_error {
+            Some(e) => Err(e.clone()),
+            None => Ok(()),
         }
     }
-    let summary_lines = fs::read_to_string(root.join("zh").join("SUMMARY.md"))
-        .map(|t| t.lines().map(|l| l.to_string()).collect())
-        .unwrap_or_default();
-    Ctx {
+}
+
+fn load_ctx_checked(root: &Path) -> Result<Ctx, String> {
+    let path = root.join("baseline").join("en-errata").join("divergences.json");
+    let text = fs::read_to_string(&path).map_err(|e| format!("baseline/en-errata/divergences.json 不可读：{e}"))?;
+    let v: Value =
+        serde_json::from_str(&text).map_err(|e| format!("baseline/en-errata/divergences.json 不可解析：{e}"))?;
+    let rows = v
+        .get("divergences")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| "baseline/en-errata/divergences.json 缺少 divergences 数组".to_string())?;
+    let mut divergent = std::collections::HashSet::new();
+    for d in rows {
+        if let Some(s) = d.get("slug").and_then(|x| x.as_str()) {
+            divergent.insert(s.to_string());
+        }
+    }
+    let summary_path = root.join("zh").join("SUMMARY.md");
+    let summary_text = fs::read_to_string(&summary_path).map_err(|e| format!("zh/SUMMARY.md 不可读：{e}"))?;
+    let summary_lines = summary_text.lines().map(|l| l.to_string()).collect();
+    Ok(Ctx {
         divergent,
         summary_lines,
+        load_error: None,
+    })
+}
+
+/// 兼容 `fetch/all` 的旧入口（D-13）：载入失败时置毒，`fetch_one` 会显式报错，
+/// `fetch_slugs` 则直接以 E_INPUT 中止。
+pub fn load_ctx(root: &Path) -> Ctx {
+    match load_ctx_checked(root) {
+        Ok(ctx) => ctx,
+        Err(e) => Ctx {
+            divergent: std::collections::HashSet::new(),
+            summary_lines: Vec::new(),
+            load_error: Some(e),
+        },
     }
 }
 
@@ -377,6 +501,10 @@ pub fn discover_package(root: &Path, slug: &str) -> PackageDiscovery {
     }
 }
 
+type FetchFn<'a> = dyn Fn(&str) -> Result<(u16, Vec<u8>), String> + 'a;
+
+const MAX_CLOSURE_ROUNDS: usize = 64;
+
 pub fn fetch_one(
     root: &Path,
     state: &Mutex<BaselineState>,
@@ -384,6 +512,19 @@ pub fn fetch_one(
     slug: &str,
     force: bool,
     archive_edition: Option<&str>,
+) -> Value {
+    let fetch = |url: &str| http::get(root, url, None, 3).map_err(|e| e.to_string());
+    fetch_one_with(root, state, ctx, slug, force, archive_edition, &fetch)
+}
+
+fn fetch_one_with(
+    root: &Path,
+    state: &Mutex<BaselineState>,
+    ctx: &Ctx,
+    slug: &str,
+    force: bool,
+    archive_edition: Option<&str>,
+    fetch: &FetchFn<'_>,
 ) -> Value {
     if !crate::slug::is_valid(slug) {
         return json!({"slug": slug, "error": format!("非法 slug: {slug:?}")});
@@ -395,6 +536,9 @@ pub fn fetch_one(
     if let Err(e) = load_check {
         return json!({"slug": slug, "error": format!("baseline/entries.json 不可用，已中止抓取：{e}")});
     }
+    if let Err(e) = ctx.ensure_loaded() {
+        return json!({"slug": slug, "error": format!("上下文载入失败，已中止抓取：{e}")});
+    }
     let base = entry_base(slug, archive_edition);
     let mut rec = json!({
         "slug": slug,
@@ -402,13 +546,15 @@ pub fn fetch_one(
         "source_url": base,
     });
     let edir = root.join("html").join(slug);
-    let _ = fs::create_dir_all(&edir);
+    if let Err(e) = fs::create_dir_all(&edir) {
+        return json!({"slug": slug, "error": format!("建目录 {} 失败：{e}", edir.display())});
+    }
     let mut files: Vec<Value> = Vec::new();
     let mut missing: Vec<Value> = Vec::new();
 
-    let (status, data) = match http::get(root, &base, None, 3) {
+    let (status, data) = match fetch(&base) {
         Ok(x) => x,
-        Err(e) => return json!({"slug": slug, "error": e.to_string()}),
+        Err(e) => return json!({"slug": slug, "error": e}),
     };
     if status != 200 {
         return json!({"slug": slug, "error": format!("index.html HTTP {status}")});
@@ -427,10 +573,16 @@ pub fn fetch_one(
     if old_main_sha.is_some() && !index_same && !force && ctx.divergent.contains(slug) {
         return json!({"slug": slug, "error": "上游已变且该词条存在未搬运分歧（baseline/en-errata/divergences.json）：先 `sep compare` 差异裁定、`sep check divergence carry <path> --new <快照>` 随迁，再重抓"});
     }
-    if force || !idx_path.exists() || !index_same {
-        let _ = fs::write(&idx_path, &data);
+    if (force || !idx_path.exists() || !index_same)
+        && let Err(e) = write_atomic_bytes(&idx_path, &data)
+    {
+        return json!({"slug": slug, "error": format!("写 index.html 失败：{e}")});
     }
-    let html_text = String::from_utf8_lossy(&fs::read(&idx_path).unwrap_or_default()).to_string();
+    let index_bytes = match fs::read(&idx_path) {
+        Ok(b) => b,
+        Err(e) => return json!({"slug": slug, "error": format!("读 index.html 失败：{e}")}),
+    };
+    let html_text = String::from_utf8_lossy(&index_bytes).to_string();
     let entry = parser::parse_entry(&html_text);
     let pubinfo = entry.get("blocks").and_then(|b| b.as_array()).and_then(|a| {
         a.iter()
@@ -450,28 +602,30 @@ pub fn fetch_one(
         None => Value::Null,
     };
 
-    let save = |relpath: &str, payload: &[u8], kind: &str| -> Option<Value> {
-        let path = safe_join(&edir, relpath)?;
-        let same = path.exists() && sha256_file(&path).as_deref() == Some(sha256_hex(payload).as_str());
+    let save = |relpath: &str, payload: &[u8], kind: &str| -> Result<Value, String> {
+        let path = safe_join(&edir, relpath).ok_or_else(|| format!("非法资产名：{relpath:?}"))?;
+        let payload_sha = sha256_hex(payload);
+        let same = path.exists() && sha256_file(&path).as_deref() == Some(payload_sha.as_str());
         if force || !same {
-            if let Some(parent) = path.parent() {
-                let _ = fs::create_dir_all(parent);
-            }
-            let _ = fs::write(&path, payload);
+            write_atomic_bytes(&path, payload)?;
         }
-        let sha = sha256_file(&path)?;
-        Some(json!({
+        let bytes = fs::read(&path).map_err(|e| format!("读回 {relpath} 失败：{e}"))?;
+        let sha = sha256_hex(&bytes);
+        if sha != payload_sha {
+            return Err(format!("{relpath} 写入后 SHA-256 不一致"));
+        }
+        Ok(json!({
             "path": format!("html/{slug}/{relpath}"),
             "sha256": sha,
-            "bytes": fs::metadata(&path).map(|m| m.len()).unwrap_or(0),
+            "bytes": bytes.len(),
             "kind": kind,
         }))
     };
 
     files.push(json!({
         "path": format!("html/{slug}/index.html"),
-        "sha256": sha256_file(&idx_path),
-        "bytes": fs::metadata(&idx_path).map(|m| m.len()).unwrap_or(0),
+        "sha256": sha256_hex(&index_bytes),
+        "bytes": index_bytes.len(),
         "kind": "main",
     }));
 
@@ -481,10 +635,11 @@ pub fn fetch_one(
         .cloned()
         .unwrap_or_default();
     if !refs.is_empty() {
-        let (st, notes) = http::get(root, &format!("{base}notes.html"), None, 3).unwrap_or((0, Vec::new()));
+        let (st, notes) = fetch(&format!("{base}notes.html")).unwrap_or((0, Vec::new()));
         if st == 200 {
-            if let Some(f) = save("notes.html", &notes, "notes") {
-                files.push(f);
+            match save("notes.html", &notes, "notes") {
+                Ok(f) => files.push(f),
+                Err(e) => return json!({"slug": slug, "error": format!("保存 notes.html 失败：{e}")}),
             }
         } else {
             missing.push(json!({"expected": "notes.html", "http_status": st}));
@@ -493,7 +648,7 @@ pub fn fetch_one(
     // 抓取清单＝index 直链 ∪ notes 引用 ∪ 包内已有 ∪ 闭包（ADR-0112 决策 4）。
     // 直链照旧无条件抓（`--force` 语义不变）；notes/闭包引用的缺件在直链抓完后
     // 逐轮发现并补抓，直到不动点，抓回件一并落 `files[]`（kind=supplement），
-    // 消除“闭包补抓不回登”。
+    // 消除“闭包补抓不回登”。闭包覆盖全部文件类型（D-06），超出轮次上限显式报错。
     let direct_supplements: Vec<String> = entry
         .get("supplements")
         .and_then(|x| x.as_array())
@@ -504,36 +659,7 @@ pub fn fetch_one(
         .collect();
     let mut attempted: HashSet<String> = direct_supplements.iter().cloned().collect();
     attempted.insert("notes.html".to_string());
-    for name in direct_supplements {
-        let (st, body) = http::get(root, &format!("{base}{name}"), None, 3).unwrap_or((0, Vec::new()));
-        if st == 200 {
-            if let Some(f) = save(&name, &body, "supplement") {
-                files.push(f);
-            }
-        } else {
-            missing.push(json!({"expected": name, "http_status": st}));
-        }
-    }
-    for _ in 0..64 {
-        let pending: Vec<String> = discover_package(root, slug)
-            .missing
-            .into_iter()
-            .filter(|name| name.ends_with(".html") && attempted.insert(name.clone()))
-            .collect();
-        if pending.is_empty() {
-            break;
-        }
-        for name in pending {
-            let (st, body) = http::get(root, &format!("{base}{name}"), None, 3).unwrap_or((0, Vec::new()));
-            if st == 200 {
-                if let Some(f) = save(&name, &body, "supplement") {
-                    files.push(f);
-                }
-            } else {
-                missing.push(json!({"expected": name, "http_status": st}));
-            }
-        }
-    }
+    // 显式图片/脚本由下方专门循环抓取（保留 kind），闭包循环不得重复抓。
     for img in entry
         .get("images")
         .and_then(|x| x.as_array())
@@ -542,16 +668,70 @@ pub fn fetch_one(
     {
         let src = img.get("src").and_then(|s| s.as_str()).unwrap_or("");
         let rel = src.split('?').next().unwrap_or("");
-        if rel.starts_with("../") || rel.starts_with("http:") || rel.starts_with("https:") || rel.starts_with('/') {
+        if rel.is_empty()
+            || rel.starts_with("../")
+            || rel.starts_with("http:")
+            || rel.starts_with("https:")
+            || rel.starts_with('/')
+        {
             continue;
         }
-        let (st, body) = http::get(root, &format!("{base}{rel}"), None, 3).unwrap_or((0, Vec::new()));
+        attempted.insert(rel.to_string());
+    }
+    for c in SCRIPT_RE.captures_iter(&html_text) {
+        attempted.insert(c[1].to_string());
+    }
+    for name in direct_supplements {
+        let (st, body) = fetch(&format!("{base}{name}")).unwrap_or((0, Vec::new()));
         if st == 200 {
-            if let Some(f) = save(rel, &body, "image") {
-                files.push(f);
+            match save(&name, &body, "supplement") {
+                Ok(f) => files.push(f),
+                Err(e) => return json!({"slug": slug, "error": format!("保存 {name} 失败：{e}")}),
             }
         } else {
-            missing.push(json!({"expected": rel, "http_status": st}));
+            missing.push(json!({"expected": name, "http_status": st}));
+        }
+    }
+    let mut converged = false;
+    for _ in 0..MAX_CLOSURE_ROUNDS {
+        let pending: Vec<String> = discover_package(root, slug)
+            .missing
+            .into_iter()
+            .filter(|name| attempted.insert(name.clone()))
+            .collect();
+        if pending.is_empty() {
+            converged = true;
+            break;
+        }
+        for name in pending {
+            if safe_join(&edir, &name).is_none() {
+                return json!({"slug": slug, "error": format!("拒绝不安全的包内资产名：{name:?}")});
+            }
+            let (st, body) = fetch(&format!("{base}{name}")).unwrap_or((0, Vec::new()));
+            if st == 200 {
+                match save(&name, &body, "supplement") {
+                    Ok(f) => files.push(f),
+                    Err(e) => return json!({"slug": slug, "error": format!("保存 {name} 失败：{e}")}),
+                }
+            } else {
+                missing.push(json!({"expected": name, "http_status": st}));
+            }
+        }
+    }
+    if !converged {
+        let leftover: Vec<String> = discover_package(root, slug)
+            .missing
+            .into_iter()
+            .filter(|name| !attempted.contains(name))
+            .collect();
+        if !leftover.is_empty() {
+            return json!({
+                "slug": slug,
+                "error": format!(
+                    "包内闭包补抓超过迭代上限 {MAX_CLOSURE_ROUNDS} 轮，仍有缺件：{}",
+                    leftover.join(", ")
+                ),
+            });
         }
     }
     let mut have: std::collections::HashSet<String> = files
@@ -562,27 +742,58 @@ pub fn fetch_one(
                 .map(|p| p.rsplit('/').next().unwrap_or("").to_string())
         })
         .collect();
-    for c in SCRIPT_RE.captures_iter(&html_text) {
-        let rel = c[1].to_string();
-        if have.contains(&rel) {
+    for img in entry
+        .get("images")
+        .and_then(|x| x.as_array())
+        .cloned()
+        .unwrap_or_default()
+    {
+        let src = img.get("src").and_then(|s| s.as_str()).unwrap_or("");
+        let rel = src.split('?').next().unwrap_or("");
+        if rel.is_empty()
+            || rel.starts_with("../")
+            || rel.starts_with("http:")
+            || rel.starts_with("https:")
+            || rel.starts_with('/')
+            || have.contains(rel)
+        {
             continue;
         }
-        let (st, body) = http::get(root, &format!("{base}{rel}"), None, 3).unwrap_or((0, Vec::new()));
+        let (st, body) = fetch(&format!("{base}{rel}")).unwrap_or((0, Vec::new()));
         if st == 200 {
-            if let Some(f) = save(&rel, &body, "script") {
-                files.push(f);
-                have.insert(rel);
+            match save(rel, &body, "image") {
+                Ok(f) => {
+                    have.insert(rel.to_string());
+                    files.push(f);
+                }
+                Err(e) => return json!({"slug": slug, "error": format!("保存 {rel} 失败：{e}")}),
             }
         } else {
             missing.push(json!({"expected": rel, "http_status": st}));
         }
     }
-    let (st, ai) = http::get(
-        root,
-        &format!("{}/cgi-bin/encyclopedia/archinfo.cgi?entry={slug}", http::BASE),
-        None,
-        3,
-    )
+    for c in SCRIPT_RE.captures_iter(&html_text) {
+        let rel = c[1].to_string();
+        if have.contains(&rel) {
+            continue;
+        }
+        let (st, body) = fetch(&format!("{base}{rel}")).unwrap_or((0, Vec::new()));
+        if st == 200 {
+            match save(&rel, &body, "script") {
+                Ok(f) => {
+                    files.push(f);
+                    have.insert(rel);
+                }
+                Err(e) => return json!({"slug": slug, "error": format!("保存 {rel} 失败：{e}")}),
+            }
+        } else {
+            missing.push(json!({"expected": rel, "http_status": st}));
+        }
+    }
+    let (st, ai) = fetch(&format!(
+        "{}/cgi-bin/encyclopedia/archinfo.cgi?entry={slug}",
+        http::BASE
+    ))
     .unwrap_or((0, Vec::new()));
     rec["archinfo"] = if st == 200 {
         parser::parse_archinfo(&String::from_utf8_lossy(&ai))
@@ -621,6 +832,28 @@ pub fn fetch_one(
 }
 
 pub fn fetch_slugs(root: &Path, slugs: &[String], force: bool, archive_edition: Option<&str>) -> Envelope {
+    let fetch = |url: &str| http::get(root, url, None, 3).map_err(|e| e.to_string());
+    fetch_slugs_with(root, slugs, force, archive_edition, &fetch)
+}
+
+fn commit_upsert(root: &Path, state: &Mutex<BaselineState>, slug: &str, rec: &Value) -> Result<Value, String> {
+    let mut s = state.lock().unwrap_or_else(|e| e.into_inner());
+    s.upsert(root, rec.clone())?;
+    Ok(json!({
+        "slug": slug,
+        "files": rec.get("files").and_then(|f| f.as_array()).map(|a| a.len()).unwrap_or(0),
+        "missing": rec.get("missing"),
+        "archive_edition": rec.get("archive_edition"),
+    }))
+}
+
+fn fetch_slugs_with(
+    root: &Path,
+    slugs: &[String],
+    force: bool,
+    archive_edition: Option<&str>,
+    fetch: &FetchFn<'_>,
+) -> Envelope {
     let state = match BaselineState::try_load(root) {
         Ok(state) => Mutex::new(state),
         Err(e) => {
@@ -630,26 +863,27 @@ pub fn fetch_slugs(root: &Path, slugs: &[String], force: bool, archive_edition: 
             )]);
         }
     };
-    let ctx = load_ctx(root);
+    let ctx = match load_ctx_checked(root) {
+        Ok(ctx) => ctx,
+        Err(e) => {
+            return Envelope::new("fetch", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT",
+                format!("上下文载入失败，已中止抓取：{e}"),
+            )]);
+        }
+    };
     let mut fetched = Vec::new();
     let mut failures = Vec::new();
     for slug in slugs {
-        match fetch_one(root, &state, &ctx, slug, force, archive_edition) {
+        match fetch_one_with(root, &state, &ctx, slug, force, archive_edition, fetch) {
             rec if rec.get("error").is_some() => failures.push(rec),
             rec if rec.get("result").and_then(|x| x.as_str()) == Some("unchanged") => {
                 fetched.push(json!({"slug": slug, "result": "unchanged"}));
             }
-            rec => {
-                let mut s = state.lock().unwrap_or_else(|e| e.into_inner());
-                let _ = s.upsert(root, rec.clone());
-                drop(s);
-                fetched.push(json!({
-                    "slug": slug,
-                    "files": rec.get("files").and_then(|f| f.as_array()).map(|a| a.len()).unwrap_or(0),
-                    "missing": rec.get("missing"),
-                    "archive_edition": rec.get("archive_edition"),
-                }));
-            }
+            rec => match commit_upsert(root, &state, slug, &rec) {
+                Ok(summary) => fetched.push(summary),
+                Err(e) => failures.push(json!({"slug": slug, "error": format!("台账写入失败：{e}")})),
+            },
         }
     }
     let exit = if failures.is_empty() { EXIT_OK } else { 1 };
@@ -972,5 +1206,280 @@ mod tests {
             "{rec}"
         );
         assert!(!tmp.0.join("html").exists(), "账本不可读不得建 html 目录或联网");
+    }
+
+    fn write_fixture(root: &Path) {
+        write_text(&root.join("baseline/entries.json"), r#"{"entries": []}"#);
+        write_text(
+            &root.join("baseline/en-errata/divergences.json"),
+            r#"{"divergences": []}"#,
+        );
+        write_text(&root.join("zh/SUMMARY.md"), "# Summary\n");
+    }
+
+    fn fixture_context(root: &Path) -> Ctx {
+        load_ctx_checked(root).expect("契约夹具上下文应可载入")
+    }
+
+    /// D-05：index.html 写盘失败必须中止该词条，不得以空文本继续解析。
+    #[test]
+    fn index_write_failure_aborts_entry() {
+        let tmp = TempRoot::new("index-write-fail");
+        write_fixture(&tmp.0);
+        fs::create_dir_all(tmp.0.join("html/alpha/index.html")).unwrap();
+        let state = Mutex::new(BaselineState::try_load(&tmp.0).unwrap());
+        let ctx = fixture_context(&tmp.0);
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            if url.contains("archinfo.cgi") {
+                return Ok((200, b"<html></html>".to_vec()));
+            }
+            Ok((200, b"<!DOCTYPE html><html><body><h2>T</h2></body></html>".to_vec()))
+        };
+        let rec = fetch_one_with(&tmp.0, &state, &ctx, "alpha", false, None, &serve);
+        let err = rec["error"].as_str().unwrap_or("");
+        assert!(err.contains("index.html"), "{rec}");
+    }
+
+    /// D-05：附属件写盘失败必须中止该词条，不得把未落盘件算作成功。
+    #[test]
+    fn supplement_write_failure_aborts_entry() {
+        let tmp = TempRoot::new("notes-write-fail");
+        write_fixture(&tmp.0);
+        fs::create_dir_all(tmp.0.join("html/alpha/notes.html")).unwrap();
+        let state = Mutex::new(BaselineState::try_load(&tmp.0).unwrap());
+        let ctx = fixture_context(&tmp.0);
+        let index = b"<!DOCTYPE html><html><body><h2>T</h2><a href=\"notes.html#n1\">n</a></body></html>";
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            if url.contains("archinfo.cgi") {
+                return Ok((200, b"<html></html>".to_vec()));
+            }
+            if url.ends_with("notes.html") {
+                return Ok((200, b"<html><body>notes</body></html>".to_vec()));
+            }
+            Ok((200, index.to_vec()))
+        };
+        let rec = fetch_one_with(&tmp.0, &state, &ctx, "alpha", false, None, &serve);
+        let err = rec["error"].as_str().unwrap_or("");
+        assert!(err.contains("notes.html"), "{rec}");
+        assert!(!tmp.0.join("html/alpha/notes.html").is_file(), "失败时不得伪造文件");
+    }
+
+    /// D-06：闭包补抓必须覆盖非 HTML 资产，并迭代至不动点且不重复登记。
+    #[test]
+    fn closure_fetches_all_asset_types_to_fixed_point() {
+        let tmp = TempRoot::new("closure-all-types");
+        write_fixture(&tmp.0);
+        let state = Mutex::new(BaselineState::try_load(&tmp.0).unwrap());
+        let ctx = fixture_context(&tmp.0);
+        let index = b"<!DOCTYPE html><html><body><h2>T</h2><a href=\"notes.html#n1\">n</a><a href=\"sub.html\">s</a><img src=\"fig.png\" alt=\"f\"><script src=\"app.js\"></script></body></html>";
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            if url.contains("archinfo.cgi") {
+                return Ok((200, b"<html></html>".to_vec()));
+            }
+            let tail = url.rsplit('/').next().unwrap_or("");
+            match tail {
+                "" => Ok((200, index.to_vec())),
+                "notes.html" => Ok((
+                    200,
+                    b"<html><body><a href=\"pic.png\">p</a><a href=\"chain1.html\">c</a></body></html>".to_vec(),
+                )),
+                "sub.html" => Ok((200, b"<html><body>sub</body></html>".to_vec())),
+                "chain1.html" => Ok((200, b"<html><body><img src=\"deep.png\"></body></html>".to_vec())),
+                "fig.png" => Ok((200, b"FIG".to_vec())),
+                "pic.png" => Ok((200, b"PIC".to_vec())),
+                "deep.png" => Ok((200, b"DEEP".to_vec())),
+                "app.js" => Ok((200, b"console.log(1)".to_vec())),
+                _ => Ok((404, Vec::new())),
+            }
+        };
+        let rec = fetch_one_with(&tmp.0, &state, &ctx, "pkg", false, None, &serve);
+        assert!(rec.get("error").is_none(), "{rec}");
+        let paths: Vec<&str> = rec["files"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .filter_map(|f| f["path"].as_str())
+            .collect();
+        for expected in [
+            "html/pkg/index.html",
+            "html/pkg/notes.html",
+            "html/pkg/sub.html",
+            "html/pkg/pic.png",
+            "html/pkg/chain1.html",
+            "html/pkg/deep.png",
+            "html/pkg/fig.png",
+            "html/pkg/app.js",
+        ] {
+            assert!(paths.contains(&expected), "缺 {expected}: {paths:?}");
+        }
+        let unique: HashSet<&str> = paths.iter().copied().collect();
+        assert_eq!(unique.len(), paths.len(), "files[] 不得重复登记：{paths:?}");
+        assert!(rec["missing"].as_array().unwrap().is_empty(), "{rec}");
+        assert!(tmp.0.join("html/pkg/pic.png").is_file());
+        assert!(tmp.0.join("html/pkg/deep.png").is_file());
+    }
+
+    /// D-06：闭包深度超过迭代上限必须显式报错，不得静默停止。
+    #[test]
+    fn closure_exceeding_iteration_cap_is_error() {
+        let tmp = TempRoot::new("closure-cap");
+        write_fixture(&tmp.0);
+        let state = Mutex::new(BaselineState::try_load(&tmp.0).unwrap());
+        let ctx = fixture_context(&tmp.0);
+        let base = "https://plato.stanford.edu/entries/chain/";
+        let index = b"<!DOCTYPE html><html><body><h2>T</h2><a href=\"notes.html#n1\">n</a></body></html>";
+        let notes = b"<!DOCTYPE html><html><body><a href=\"h0.html\">h</a></body></html>";
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            if url.contains("archinfo.cgi") {
+                return Ok((200, b"<html></html>".to_vec()));
+            }
+            let tail = url.strip_prefix(base).unwrap_or(url);
+            match tail {
+                "" => Ok((200, index.to_vec())),
+                "notes.html" => Ok((200, notes.to_vec())),
+                t if t.starts_with('h') && t.ends_with(".html") => {
+                    let n: usize = t[1..t.len() - 5].parse().unwrap_or(999);
+                    if n < 70 {
+                        Ok((
+                            200,
+                            format!("<html><body><a href=\"h{}.html\">h</a></body></html>", n + 1).into_bytes(),
+                        ))
+                    } else {
+                        Ok((404, Vec::new()))
+                    }
+                }
+                _ => Ok((404, Vec::new())),
+            }
+        };
+        let rec = fetch_one_with(&tmp.0, &state, &ctx, "chain", false, None, &serve);
+        let err = rec["error"].as_str().unwrap_or("");
+        assert!(err.contains("迭代上限"), "{rec}");
+    }
+
+    /// D-07：upsert 失败必须计入 failures 并影响退出码，不得报告 fetched 成功。
+    #[test]
+    fn fetch_slugs_reports_upsert_failure() {
+        let tmp = TempRoot::new("upsert-fail");
+        write_fixture(&tmp.0);
+        let entries = tmp.0.join("baseline/entries.json");
+        let base = "https://plato.stanford.edu/entries/alpha/";
+        let mutated = std::cell::Cell::new(false);
+        let serve = |url: &str| -> Result<(u16, Vec<u8>), String> {
+            if url.contains("archinfo.cgi") {
+                return Ok((200, b"<html></html>".to_vec()));
+            }
+            if url == base && !mutated.replace(true) {
+                let _ = fs::remove_file(&entries);
+                let _ = fs::create_dir(&entries);
+                return Ok((200, b"<!DOCTYPE html><html><body><h2>T</h2></body></html>".to_vec()));
+            }
+            Ok((404, Vec::new()))
+        };
+        let env = fetch_slugs_with(&tmp.0, &["alpha".to_string()], false, None, &serve);
+        assert_eq!(env.exit_code, 1, "{env:?}");
+        assert!(env.data["fetched"].as_array().unwrap().is_empty(), "{env:?}");
+        assert!(
+            env.data["failures"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|f| f["slug"] == "alpha"),
+            "{env:?}"
+        );
+    }
+
+    /// D-11：既有 journal 不可读／损坏时必须显式报错且不得覆盖历史。
+    #[test]
+    fn journal_lock_rejects_unreadable_or_corrupt_history() {
+        let tmp = TempRoot::new("journal-bad");
+        let path = tmp.0.join("journal/x/x.ndjson");
+        if let Some(parent) = path.parent() {
+            fs::create_dir_all(parent).unwrap();
+        }
+        let rec = json!({
+            "fetched_at": "2026-11-21T00:00:00Z",
+            "source_url": "https://plato.stanford.edu/entries/x/"
+        });
+        fs::write(&path, [0xffu8, 0xfe, 0xfd]).unwrap();
+        let err = journal_lock(&tmp.0, "x", None, Some("shaA"), &rec).unwrap_err();
+        assert!(err.contains("读取 journal"), "{err}");
+        assert_eq!(fs::read(&path).unwrap(), vec![0xffu8, 0xfe, 0xfd]);
+        fs::write(&path, b"{broken}\n").unwrap();
+        let err = journal_lock(&tmp.0, "x", None, Some("shaA"), &rec).unwrap_err();
+        assert!(err.contains("解析 journal"), "{err}");
+        assert_eq!(fs::read(&path).unwrap(), b"{broken}\n".to_vec());
+    }
+
+    /// D-11/D-12：journal 写入失败必须回滚 baseline，且内存状态不得前移。
+    #[test]
+    fn upsert_rolls_back_baseline_when_journal_fails() {
+        let tmp = TempRoot::new("upsert-rollback");
+        write_fixture(&tmp.0);
+        let entries = tmp.0.join("baseline/entries.json");
+        let before = fs::read(&entries).unwrap();
+        let jpath = crate::journal::journal_path(&tmp.0, "alpha");
+        if let Some(parent) = jpath.parent() {
+            fs::create_dir_all(parent).unwrap();
+        }
+        fs::write(&jpath, [0xffu8, 0xfe, 0xfd]).unwrap();
+        let mut state = BaselineState::try_load(&tmp.0).unwrap();
+        let rec = json!({
+            "slug": "alpha",
+            "files": [{"path": "html/alpha/index.html", "sha256": "new", "kind": "main"}]
+        });
+        let err = state.upsert(&tmp.0, rec).unwrap_err();
+        assert!(err.contains("journal lock"), "{err}");
+        assert_eq!(fs::read(&entries).unwrap(), before, "baseline 必须回滚到原字节");
+        assert!(state.main_sha("alpha").is_none(), "内存账本不得前移");
+    }
+
+    /// D-12：账本写入失败时内存状态不得前移，且原路径不得被破坏。
+    #[test]
+    fn failed_upsert_leaves_state_and_path_intact() {
+        let tmp = TempRoot::new("upsert-write-fail");
+        write_fixture(&tmp.0);
+        let entries = tmp.0.join("baseline/entries.json");
+        let mut state = BaselineState::try_load(&tmp.0).unwrap();
+        fs::remove_file(&entries).unwrap();
+        fs::create_dir(&entries).unwrap();
+        let rec = json!({
+            "slug": "alpha",
+            "files": [{"path": "html/alpha/index.html", "sha256": "new", "kind": "main"}]
+        });
+        assert!(state.upsert(&tmp.0, rec).is_err());
+        assert!(entries.is_dir(), "原路径不得被破坏");
+        assert!(state.main_sha("alpha").is_none(), "失败后内存账本不得前移");
+    }
+
+    /// D-13：divergences 损坏时必须显式中止抓取，不得绕过拒抓护栏。
+    #[test]
+    fn corrupt_divergences_aborts_before_network() {
+        let tmp = TempRoot::new("divergences-corrupt");
+        write_fixture(&tmp.0);
+        write_text(&tmp.0.join("baseline/en-errata/divergences.json"), "{not json");
+        let ctx = load_ctx(&tmp.0);
+        assert!(ctx.load_error.is_some(), "损坏的 divergences 必须置毒");
+        let state = Mutex::new(BaselineState::try_load(&tmp.0).unwrap());
+        let called = std::cell::Cell::new(0usize);
+        let serve = |_url: &str| -> Result<(u16, Vec<u8>), String> {
+            called.set(called.get() + 1);
+            Ok((200, Vec::new()))
+        };
+        let rec = fetch_one_with(&tmp.0, &state, &ctx, "alpha", false, None, &serve);
+        assert!(rec["error"].as_str().unwrap_or("").contains("上下文载入失败"), "{rec}");
+        assert_eq!(called.get(), 0, "上下文不可用时不得联网");
+        let env = fetch_slugs_with(&tmp.0, &["alpha".to_string()], false, None, &serve);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{env:?}");
+        assert_eq!(called.get(), 0);
+    }
+
+    /// D-13：SUMMARY 读取失败同样显式报错。
+    #[test]
+    fn missing_summary_is_context_error() {
+        let tmp = TempRoot::new("summary-missing");
+        write_fixture(&tmp.0);
+        fs::remove_file(tmp.0.join("zh/SUMMARY.md")).unwrap();
+        let err = load_ctx_checked(&tmp.0).err().expect("缺 SUMMARY 应报错");
+        assert!(err.contains("zh/SUMMARY.md"), "{err}");
     }
 }

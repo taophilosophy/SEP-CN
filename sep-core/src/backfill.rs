@@ -111,7 +111,16 @@ fn eval_node(root: &Path, slug: &str, zh: &str, node: &str) -> (bool, Vec<String
                 continue;
             }
             "check_quotes" => {
-                let q = checks::quotes::scan_docs(root, &docs);
+                let q = match checks::quotes::scan_docs_checked(root, &docs) {
+                    Ok(q) => q,
+                    Err((rel, err)) => {
+                        return (
+                            false,
+                            gate.clone(),
+                            format!("check_quotes：E_READ 读取失败：{rel}（{err}）"),
+                        );
+                    }
+                };
                 if let Some((path, line)) = q.first() {
                     return (
                         false,
@@ -219,7 +228,7 @@ fn process(
     recheck: bool,
     batch: &Batch,
     reg: Option<&journal::Registry>,
-) -> Value {
+) -> Result<Value, String> {
     let task = load_task(root, slug);
     let zh = task.as_ref().and_then(crate::task::zh_doc).unwrap_or_default();
     let mut rec = json!({
@@ -275,10 +284,20 @@ fn process(
             if !ok {
                 ev["reason"] = json!(detail);
             }
-            let _ = journal::append_event(root, slug, ev);
+            if let Err(err) = journal::append_event(root, slug, ev) {
+                return Err(format!("journal 写入失败：{err}"));
+            }
+            let after = journal::read_events(root, slug).map_err(|e| format!("journal 写后回读失败：{e}"))?;
+            let want_type = if ok { "pass" } else { "fail" };
+            let seen = after
+                .last()
+                .is_some_and(|e| e["type"].as_str() == Some(want_type) && node_of(reg, e).as_deref() == Some(node));
+            if !seen {
+                return Err(format!("journal 写后回读未见 {node} 的 {want_type} 事件"));
+            }
         }
     }
-    rec
+    Ok(rec)
 }
 
 fn batch_counts(root: &Path, targets: &[String], date: &str, reg: Option<&journal::Registry>) -> (Value, Value) {
@@ -367,10 +386,21 @@ pub fn run(
         ledger: ledger.clone(),
     };
     let reg = journal::Registry::load(root).ok();
-    let records: Vec<Value> = targets
+    let results: Vec<Result<Value, String>> = targets
         .par_iter()
         .map(|s| process(root, s, apply, recheck, &batch, reg.as_ref()))
         .collect();
+    let mut records = Vec::with_capacity(results.len());
+    let mut errors = Vec::new();
+    for (slug, res) in targets.iter().zip(results) {
+        match res {
+            Ok(rec) => records.push(rec),
+            Err(err) => errors.push(Diagnostic::error("E_JOURNAL", format!("{slug}: {err}"))),
+        }
+    }
+    if !errors.is_empty() {
+        return Envelope::new("task.backfill", EXIT_DATA_ERROR).with_errors(errors);
+    }
     let (nodes, fails) = batch_counts(root, &targets, &date, reg.as_ref());
 
     let summary = json!({
@@ -476,16 +506,16 @@ mod tests {
             ledger: "backfill-20261206-partial.json".into(),
         };
         let reg = journal::Registry::load(&root).ok();
-        let first = process(&root, "a", true, false, &batch, reg.as_ref());
+        let first = process(&root, "a", true, false, &batch, reg.as_ref()).expect("process");
         assert_eq!(first["nodes"]["ex-04"]["status"], "fail");
         assert_eq!(first["nodes"]["rv-01"]["status"], "skipped-after-fail");
         let events = journal::read_events(&root, "a").unwrap();
         assert!(events.iter().any(|e| e["type"] == "fail" && e["node"] == "ex-04"));
         // 同批次再跑：已判 fail 的节点不重判。
-        let second = process(&root, "a", true, false, &batch, reg.as_ref());
+        let second = process(&root, "a", true, false, &batch, reg.as_ref()).expect("process");
         assert_eq!(second["nodes"]["ex-04"]["status"], "already-fail");
         // --recheck：重判。
-        let third = process(&root, "a", true, true, &batch, reg.as_ref());
+        let third = process(&root, "a", true, true, &batch, reg.as_ref()).expect("process");
         assert_eq!(third["nodes"]["ex-04"]["status"], "fail");
         let _ = fs::remove_dir_all(&root);
     }
@@ -551,7 +581,7 @@ mod tests {
         fs::create_dir_all(root.join("baseline/en-errata")).unwrap();
         fs::write(
             root.join("baseline/en-errata/en-errata.md"),
-            "## 八、术语与勘误\n\n| slug | 位置 | 上游原文 | 类型 | 说明 | 译法 | 备注 |\n| --- | --- | --- | --- | --- | --- | --- |\n| a | L1 | 上游错字甲乙丙 | 错字 | x | 译注 | y |\n",
+            "## 八、术语与勘误\n\n| slug | 位置 | 上游原文 | 缺陷定性 | 参考读法 | 中文承载 | 凭证 |\n| --- | --- | --- | --- | --- | --- | --- |\n| a | L1 | 上游错字甲乙丙 | 拼写（①） | 正确读法 | 译注（句内） | x |\n",
         )
         .unwrap();
         // ex-04 已 pass，process 才会走到 rv-01。
@@ -572,10 +602,11 @@ mod tests {
             ledger: "backfill-20261206-partial.json".into(),
         };
         let reg = journal::Registry::load(&root).ok();
-        let rec = process(&root, "a", true, false, &batch, reg.as_ref());
+        let rec = process(&root, "a", true, false, &batch, reg.as_ref()).expect("process");
         assert_eq!(rec["nodes"]["rv-01"]["status"], "fail", "{rec}");
         let detail = rec["nodes"]["rv-01"]["detail"].as_str().unwrap_or("");
         assert!(detail.contains("errata_check"), "{detail}");
+        assert!(detail.contains("上游错字"), "应命中真实 errata-apply：{detail}");
         let gate: Vec<&str> = rec["nodes"]["rv-01"]["gate"]
             .as_array()
             .unwrap()
@@ -625,15 +656,33 @@ mod tests {
         };
         let reg = journal::Registry::load(&root).ok();
         let before = fs::read_to_string(root.join("journal/a/a.ndjson")).unwrap();
-        let rec = process(&root, "a", false, false, &batch, reg.as_ref());
+        let rec = process(&root, "a", false, false, &batch, reg.as_ref()).expect("process");
         let after = fs::read_to_string(root.join("journal/a/a.ndjson")).unwrap();
         assert_eq!(before, after, "干跑不得写事件");
         assert!(rec["nodes"].as_object().is_some());
         let mut task: Value = serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
         task["zh_docs"] = json!([]);
         fs::write(root.join("tasks/a/a.json"), serde_json::to_string(&task).unwrap()).unwrap();
-        let bad = process(&root, "a", true, true, &batch, reg.as_ref());
+        let bad = process(&root, "a", true, true, &batch, reg.as_ref()).expect("process");
         assert_eq!(bad["nodes"]["ex-04"]["status"], "fail");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn journal_append_failure_returns_error_instead_of_silent_pass() {
+        let root = fixture("journal-fail");
+        let batch = Batch {
+            date: "2026-12-06".into(),
+            gate_version: "test@1".into(),
+            ledger: "backfill-20261206-partial.json".into(),
+        };
+        let reg = journal::Registry::load(&root).ok();
+        // 把 journal 文件替换为目录，使 append_event 必然失败（跨平台可复现）。
+        let jp = root.join("journal/a/a.ndjson");
+        fs::remove_file(&jp).unwrap();
+        fs::create_dir_all(&jp).unwrap();
+        let err = process(&root, "a", true, false, &batch, reg.as_ref()).expect_err("journal 写入失败不得静默成功");
+        assert!(err.contains("journal 写入失败"), "{err}");
         let _ = fs::remove_dir_all(&root);
     }
 }

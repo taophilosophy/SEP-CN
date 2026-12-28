@@ -97,9 +97,10 @@ pub fn run(
     removed.sort();
 
     let mut div_failures: Vec<Value> = Vec::new();
-    if let Some(p) = divergence
-        && Path::new(p).exists()
-    {
+    if let Some(p) = divergence {
+        if !Path::new(p).exists() {
+            return Err(format!("缺输入：{p}"));
+        }
         match load(Path::new(p)) {
             Some(d) => {
                 div_failures = d
@@ -113,8 +114,18 @@ pub fn run(
     }
     let i2_failed = !matches!(fidelity.trim(), "" | "0");
 
-    let page_fresh = page.and_then(|p| load(Path::new(p))).map(|d| page_map(&d));
-    let page_base = page_baseline.and_then(|p| load(Path::new(p))).map(|d| page_map(&d));
+    let page_fresh = match page {
+        Some(p) => Some(page_map(
+            &load(Path::new(p)).ok_or_else(|| format!("缺输入或 JSON 非法：{p}"))?,
+        )),
+        None => None,
+    };
+    let page_base = match page_baseline {
+        Some(p) => Some(page_map(
+            &load(Path::new(p)).ok_or_else(|| format!("缺输入或 JSON 非法：{p}"))?,
+        )),
+        None => None,
+    };
     let mut page_regressed: Vec<String> = Vec::new();
     let mut page_improved: Vec<String> = Vec::new();
     let mut page_added: Vec<String> = Vec::new();
@@ -482,6 +493,95 @@ mod tests {
         let root = unique("missing");
         let err = run("nope.json", "nope2.json", None, "0", None, None, None, None, true).expect_err("missing");
         assert!(err.contains("缺输入"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_rejects_missing_divergence_file() {
+        let root = unique("div-missing");
+        write(&root, "fresh.json", &json!({"entries": []}).to_string());
+        write(&root, "base.json", &json!({"entries": []}).to_string());
+        let missing = root.join("no-such-div.json");
+        let err = run(
+            root.join("fresh.json").to_str().expect("p"),
+            root.join("base.json").to_str().expect("p"),
+            Some(missing.to_str().expect("p")),
+            "0",
+            None,
+            None,
+            None,
+            None,
+            true,
+        )
+        .expect_err("缺失 divergence 应报错");
+        assert!(err.contains("缺输入") && err.contains("no-such-div.json"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_rejects_missing_or_invalid_page_inputs() {
+        let root = unique("page-missing");
+        write(&root, "fresh.json", &json!({"entries": []}).to_string());
+        write(&root, "base.json", &json!({"entries": []}).to_string());
+        write(&root, "page.json", &json!({"entries": []}).to_string());
+        write(&root, "bad.json", "{not-json");
+        let fresh = root.join("fresh.json");
+        let base = root.join("base.json");
+        let page = root.join("page.json");
+        let bad = root.join("bad.json");
+        let missing = root.join("no-such-page.json");
+        let err = run(
+            fresh.to_str().expect("p"),
+            base.to_str().expect("p"),
+            None,
+            "0",
+            Some(missing.to_str().expect("p")),
+            Some(page.to_str().expect("p")),
+            None,
+            None,
+            true,
+        )
+        .expect_err("缺失 page 应报错");
+        assert!(err.contains("缺输入") && err.contains("no-such-page.json"), "{err}");
+        let err = run(
+            fresh.to_str().expect("p"),
+            base.to_str().expect("p"),
+            None,
+            "0",
+            Some(bad.to_str().expect("p")),
+            Some(page.to_str().expect("p")),
+            None,
+            None,
+            true,
+        )
+        .expect_err("非法 page JSON 应报错");
+        assert!(err.contains("JSON 非法") && err.contains("bad.json"), "{err}");
+        let err = run(
+            fresh.to_str().expect("p"),
+            base.to_str().expect("p"),
+            None,
+            "0",
+            Some(page.to_str().expect("p")),
+            Some(missing.to_str().expect("p")),
+            None,
+            None,
+            true,
+        )
+        .expect_err("缺失 page-baseline 应报错");
+        assert!(err.contains("缺输入") && err.contains("no-such-page.json"), "{err}");
+        let err = run(
+            fresh.to_str().expect("p"),
+            base.to_str().expect("p"),
+            None,
+            "0",
+            Some(page.to_str().expect("p")),
+            Some(bad.to_str().expect("p")),
+            None,
+            None,
+            true,
+        )
+        .expect_err("非法 page-baseline JSON 应报错");
+        assert!(err.contains("JSON 非法") && err.contains("bad.json"), "{err}");
         std::fs::remove_dir_all(&root).ok();
     }
 }

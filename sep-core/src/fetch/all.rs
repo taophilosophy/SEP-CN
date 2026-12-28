@@ -14,19 +14,24 @@ fn log_path(root: &Path) -> std::path::PathBuf {
     root.join("script").join("fetch-all-log.jsonl")
 }
 
-fn flog(root: &Path, rec: &Value) {
+fn flog(root: &Path, rec: &Value) -> Result<(), String> {
     let _g = LOG_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let p = log_path(root);
     if let Some(parent) = p.parent() {
-        let _ = std::fs::create_dir_all(parent);
+        std::fs::create_dir_all(parent).map_err(|e| format!("建日志目录 {} 失败：{e}", parent.display()))?;
     }
     use std::io::Write;
-    if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(p) {
-        let _ = writeln!(f, "{rec}");
-    }
+    let mut f = std::fs::OpenOptions::new()
+        .create(true)
+        .append(true)
+        .open(&p)
+        .map_err(|e| format!("打开日志 {} 失败：{e}", p.display()))?;
+    writeln!(f, "{rec}").map_err(|e| format!("写日志 {} 失败：{e}", p.display()))?;
+    f.flush().map_err(|e| format!("刷新日志 {} 失败：{e}", p.display()))?;
+    Ok(())
 }
 
-fn checkpoint(root: &Path, done: usize, failed: usize, total: usize, channels: usize) {
+fn checkpoint(root: &Path, done: usize, failed: usize, total: usize, channels: usize) -> Result<(), String> {
     let _g = LOG_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let data = json!({
         "at": crate::checks::en_source::utc_now_iso(),
@@ -36,9 +41,19 @@ fn checkpoint(root: &Path, done: usize, failed: usize, total: usize, channels: u
         "total": total,
         "remaining": total.saturating_sub(done + failed),
     });
-    if let Ok(text) = serde_json::to_string_pretty(&data) {
-        let _ = std::fs::write(root.join("script").join("fetch-all-status.json"), text);
+    let text = serde_json::to_string_pretty(&data).map_err(|e| format!("序列化抓取状态失败：{e}"))?;
+    let dir = root.join("script");
+    std::fs::create_dir_all(&dir).map_err(|e| format!("建状态目录 {} 失败：{e}", dir.display()))?;
+    let tmp = dir.join(format!(".fetch-all-status.json.tmp-{}", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("写临时状态 {} 失败：{e}", tmp.display()));
     }
+    if let Err(e) = std::fs::rename(&tmp, dir.join("fetch-all-status.json")) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("替换抓取状态失败：{e}"));
+    }
+    Ok(())
 }
 
 pub fn run(
@@ -112,6 +127,22 @@ pub fn run(
     let mut failed = 0usize;
     let mut fetch_failures: Vec<Value> = Vec::new();
     let mut to_convert: Vec<String> = Vec::new();
+    let mut log_failed = 0usize;
+    let mut log_first_error: Option<String> = None;
+    let mut checkpoint_failed = 0usize;
+    let mut checkpoint_first_error: Option<String> = None;
+    let mut record_log = |e: String| {
+        log_failed += 1;
+        if log_first_error.is_none() {
+            log_first_error = Some(e);
+        }
+    };
+    let mut record_checkpoint = |e: String| {
+        checkpoint_failed += 1;
+        if checkpoint_first_error.is_none() {
+            checkpoint_first_error = Some(e);
+        }
+    };
     for (slug, rec) in results {
         let mut entry = json!({"at": crate::checks::en_source::utc_now_iso(), "slug": slug});
         if rec.get("error").is_some() {
@@ -120,7 +151,9 @@ pub fn run(
             entry["stage"] = json!("fetch");
             entry["error"] = rec.get("error").cloned().unwrap_or(Value::Null);
             fetch_failures.push(rec.clone());
-            flog(root, &entry);
+            if let Err(e) = flog(root, &entry) {
+                record_log(e);
+            }
             continue;
         }
         if rec.get("result").and_then(|x| x.as_str()) == Some("unchanged") {
@@ -155,12 +188,18 @@ pub fn run(
             }
         }
         done += 1;
-        flog(root, &entry);
-        if (done + failed).is_multiple_of(25) || done + failed == total {
-            checkpoint(root, done, failed, total, channels);
+        if let Err(e) = flog(root, &entry) {
+            record_log(e);
+        }
+        if ((done + failed).is_multiple_of(25) || done + failed == total)
+            && let Err(e) = checkpoint(root, done, failed, total, channels)
+        {
+            record_checkpoint(e);
         }
     }
-    checkpoint(root, done, failed, total, channels);
+    if let Err(e) = checkpoint(root, done, failed, total, channels) {
+        record_checkpoint(e);
+    }
 
     let mut converted = 0usize;
     let mut convert_failures: Vec<Value> = Vec::new();
@@ -182,12 +221,10 @@ pub fn run(
         }
     }
     let elapsed = started.elapsed().as_secs_f64();
-    let exit = if fetch_failures.is_empty() && convert_failures.is_empty() {
-        0
-    } else {
-        1
-    };
-    let mut envelope = Envelope::new("fetch", exit).with_data(json!({
+    let runtime_failed = !fetch_failures.is_empty() || !convert_failures.is_empty();
+    let logging_failed = log_failed > 0 || checkpoint_failed > 0;
+    let exit = if runtime_failed || logging_failed { 1 } else { 0 };
+    let mut data = json!({
         "total": total,
         "fetched": fetched,
         "unchanged": unchanged,
@@ -195,9 +232,31 @@ pub fn run(
         "fetch_failures": fetch_failures,
         "convert_failures": convert_failures,
         "elapsed_s": (elapsed * 10.0).round() / 10.0,
-    }));
+    });
+    if logging_failed {
+        data["log_failures"] = json!(log_failed);
+        data["checkpoint_failures"] = json!(checkpoint_failed);
+        data["log_first_error"] = json!(log_first_error);
+        data["checkpoint_first_error"] = json!(checkpoint_first_error);
+    }
+    let mut envelope = Envelope::new("fetch", exit).with_data(data);
     if exit != 0 {
-        envelope = envelope.with_errors(vec![Diagnostic::error("E_FETCH", "抓取或转换有失败")]);
+        let mut errors = Vec::new();
+        if runtime_failed {
+            errors.push(Diagnostic::error("E_FETCH", "抓取或转换有失败"));
+        }
+        if logging_failed {
+            errors.push(Diagnostic::error(
+                "E_LOG",
+                format!(
+                    "抓取留痕写入失败（日志 {log_failed}、状态 {checkpoint_failed}）：{}",
+                    log_first_error
+                        .or(checkpoint_first_error)
+                        .unwrap_or_else(|| "未知错误".to_string())
+                ),
+            ));
+        }
+        envelope = envelope.with_errors(errors);
     }
     envelope
 }
@@ -265,12 +324,12 @@ mod tests {
     fn flog_appends_jsonl_and_checkpoint_writes_status() {
         let root = unique_root("log");
         std::fs::create_dir_all(root.join("script")).unwrap();
-        flog(&root, &json!({"slug": "alpha", "ok": true}));
-        flog(&root, &json!({"slug": "beta", "ok": false}));
+        flog(&root, &json!({"slug": "alpha", "ok": true})).expect("flog alpha");
+        flog(&root, &json!({"slug": "beta", "ok": false})).expect("flog beta");
         let log = std::fs::read_to_string(log_path(&root)).expect("log");
         assert_eq!(log.lines().count(), 2);
         assert!(log.lines().next().unwrap().contains("\"alpha\""));
-        checkpoint(&root, 3, 1, 8, 64);
+        checkpoint(&root, 3, 1, 8, 64).expect("checkpoint");
         let status: Value =
             serde_json::from_str(&std::fs::read_to_string(root.join("script/fetch-all-status.json")).expect("status"))
                 .expect("json");
@@ -279,6 +338,17 @@ mod tests {
         assert_eq!(status["total"], 8);
         assert_eq!(status["remaining"], 4);
         assert_eq!(status["config"]["channels"], 64);
-        std::fs::remove_dir_all(&root).ok();
+        std::fs::remove_dir_all(root).ok();
+    }
+
+    #[test]
+    fn flog_and_checkpoint_report_write_failures() {
+        let root = unique_root("log-fail");
+        std::fs::write(root.join("script"), b"blocked").expect("block script dir");
+        let log_err = flog(&root, &json!({"slug": "alpha", "ok": true})).expect_err("flog 应失败");
+        assert!(log_err.contains("script"), "{log_err}");
+        let cp_err = checkpoint(&root, 1, 0, 2, 64).expect_err("checkpoint 应失败");
+        assert!(cp_err.contains("script"), "{cp_err}");
+        std::fs::remove_dir_all(root).ok();
     }
 }

@@ -3,9 +3,10 @@
 //! 只读 `tasks/*.json` 的 steps+state，派生 journal 事件。默认干跑；`--go` 才清空并重写
 //! `journal/**/*.ndjson`（保留 README.md）。这是历史迁移工具，日常链路不使用。
 
-use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
+use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
@@ -131,18 +132,112 @@ fn walk_tasks(dir: &Path, out: &mut Vec<PathBuf>) {
     }
 }
 
-fn walk_ndjson(dir: &Path, out: &mut Vec<PathBuf>) {
-    let Ok(rd) = std::fs::read_dir(dir) else {
-        return;
-    };
-    for e in rd.filter_map(Result::ok) {
-        let p = e.path();
-        if p.is_dir() {
-            walk_ndjson(&p, out);
-        } else if p.extension().is_some_and(|x| x == "ndjson") {
-            out.push(p);
+fn unique_stamp() -> String {
+    let nanos = std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .map(|d| d.as_nanos())
+        .unwrap_or(0);
+    format!("{}-{nanos}", std::process::id())
+}
+
+fn write_synced(path: &Path, data: &[u8]) -> Result<(), String> {
+    let mut f = std::fs::File::create(path).map_err(|e| format!("建文件失败 {}: {e}", path.display()))?;
+    f.write_all(data)
+        .map_err(|e| format!("写文件失败 {}: {e}", path.display()))?;
+    f.sync_all()
+        .map_err(|e| format!("fsync 失败 {}: {e}", path.display()))?;
+    Ok(())
+}
+
+fn copy_non_ndjson(src: &Path, dst: &Path) -> Result<(), String> {
+    std::fs::create_dir_all(dst).map_err(|e| format!("建暂存目录 {} 失败：{e}", dst.display()))?;
+    let rd = std::fs::read_dir(src).map_err(|e| format!("读原 journal 目录 {} 失败：{e}", src.display()))?;
+    for entry in rd {
+        let entry = entry.map_err(|e| format!("读目录项 {} 失败：{e}", src.display()))?;
+        let p = entry.path();
+        let q = dst.join(entry.file_name());
+        let ft = entry
+            .file_type()
+            .map_err(|e| format!("读文件类型 {} 失败：{e}", p.display()))?;
+        if ft.is_dir() {
+            copy_non_ndjson(&p, &q)?;
+        } else if ft.is_file() && !p.extension().is_some_and(|x| x == "ndjson") {
+            let data = std::fs::read(&p).map_err(|e| format!("读 {} 失败：{e}", p.display()))?;
+            write_synced(&q, &data)?;
+            let back = std::fs::read(&q).map_err(|e| format!("读回 {} 失败：{e}", q.display()))?;
+            if back != data {
+                return Err(format!("暂存复制校验失败：{} 内容不符", q.display()));
+            }
         }
     }
+    Ok(())
+}
+
+fn stage_journal(old: &Path, stage: &Path, derived: &[(String, Vec<Value>)]) -> Result<(), String> {
+    if old.is_dir() {
+        copy_non_ndjson(old, stage)?;
+    } else {
+        std::fs::create_dir_all(stage).map_err(|e| format!("建暂存目录 {} 失败：{e}", stage.display()))?;
+    }
+    for (slug, events) in derived {
+        if !crate::slug::is_valid(slug) {
+            return Err(format!("非法 slug，拒绝迁移：{slug:?}"));
+        }
+        let dir = stage.join(letter_of(slug));
+        std::fs::create_dir_all(&dir).map_err(|e| format!("建暂存目录 {} 失败：{e}", dir.display()))?;
+        let mut text = String::new();
+        for e in events {
+            let line = serde_json::to_string(e).map_err(|e| format!("序列化事件失败：{e}"))?;
+            text.push_str(&line);
+            text.push('\n');
+        }
+        let dest = dir.join(format!("{slug}.ndjson"));
+        write_synced(&dest, text.as_bytes())?;
+        let back = std::fs::read(&dest).map_err(|e| format!("读回暂存 {} 失败：{e}", dest.display()))?;
+        if back != text.as_bytes() {
+            return Err(format!("暂存读回校验失败：{} 内容不符", dest.display()));
+        }
+        for (i, line) in text.lines().enumerate() {
+            serde_json::from_str::<Value>(line)
+                .map_err(|e| format!("暂存校验 {} 第 {} 行失败：{e}", dest.display(), i + 1))?;
+        }
+    }
+    Ok(())
+}
+
+/// 先在暂存目录完整生成并校验，再把原 journal 移作备份、暂存目录原子换入；
+/// 任一步失败都保留原目录或恢复备份（D-15）。
+fn migrate_go(root: &Path, derived: &[(String, Vec<Value>)]) -> Result<Option<PathBuf>, String> {
+    let jdir = root.join("journal");
+    let stamp = unique_stamp();
+    let state_dir = root.join("state");
+    std::fs::create_dir_all(&state_dir).map_err(|e| format!("建 state 目录 {} 失败：{e}", state_dir.display()))?;
+    let stage = state_dir.join(format!("journal-migrate-stage-{stamp}"));
+    if let Err(e) = stage_journal(&jdir, &stage, derived) {
+        let _ = std::fs::remove_dir_all(&stage);
+        return Err(e);
+    }
+    let backup = if jdir.exists() {
+        let b = state_dir.join(format!("journal-migrate-backup-{stamp}"));
+        if let Err(e) = std::fs::rename(&jdir, &b) {
+            let _ = std::fs::remove_dir_all(&stage);
+            return Err(format!("备份原 journal 目录 {} 失败：{e}", jdir.display()));
+        }
+        Some(b)
+    } else {
+        None
+    };
+    if let Err(e) = std::fs::rename(&stage, &jdir) {
+        let _ = std::fs::remove_dir_all(&stage);
+        return Err(match &backup {
+            Some(b) => match std::fs::rename(b, &jdir) {
+                Ok(()) => format!("替换 journal 目录失败（已恢复原目录）：{e}"),
+                Err(re) => format!("替换 journal 目录失败（{e}），且恢复原目录失败：{re}"),
+            },
+            None => format!("替换 journal 目录失败：{e}"),
+        });
+    }
+    Ok(backup)
 }
 
 fn letter_of(slug: &str) -> String {
@@ -194,26 +289,17 @@ pub fn run(root: &Path, go: bool, report_path: Option<&str>) -> Envelope {
     done_slugs.sort();
     synthetic_slugs.sort();
 
+    let mut backup_rel = Value::Null;
     if go {
-        let jdir = root.join("journal");
-        let mut old = Vec::new();
-        walk_ndjson(&jdir, &mut old);
-        for p in old {
-            let _ = std::fs::remove_file(&p);
-        }
-        for (slug, events) in &derived {
-            let dir = jdir.join(letter_of(slug));
-            if std::fs::create_dir_all(&dir).is_err() {
-                continue;
+        match migrate_go(root, &derived) {
+            Ok(Some(b)) => {
+                backup_rel = json!(b.strip_prefix(root).unwrap_or(&b).to_string_lossy().replace('\\', "/"));
             }
-            let mut text = String::new();
-            for e in events {
-                if let Ok(line) = serde_json::to_string(e) {
-                    text.push_str(&line);
-                    text.push('\n');
-                }
+            Ok(None) => {}
+            Err(e) => {
+                return Envelope::new("journal.migrate", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_WRITE", e)]);
             }
-            let _ = std::fs::write(dir.join(format!("{slug}.ndjson")), text);
         }
     }
 
@@ -224,6 +310,7 @@ pub fn run(root: &Path, go: bool, report_path: Option<&str>) -> Envelope {
         "synthetic": synthetic_slugs.len(),
         "done_slugs": done_slugs,
         "synthetic_slugs": synthetic_slugs,
+        "backup": backup_rel,
     });
     if let Some(p) = report_path {
         let pb = Path::new(p);
@@ -342,6 +429,48 @@ mod tests {
         assert!(root.join("journal").join("README.md").is_file());
         let text = std::fs::read_to_string(root.join("journal").join("a").join("a.ndjson")).unwrap();
         assert!(text.contains("\"type\":\"pass\""));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    /// D-15：暂存/写入失败必须中止并保留原 journal，不得静默丢事件。
+    #[test]
+    fn go_write_failure_preserves_original_journal() {
+        let root = setup("go-fail");
+        std::fs::create_dir_all(root.join("journal").join("a").join("a.ndjson")).unwrap();
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{env:?}");
+        assert!(!env.errors.is_empty(), "{env:?}");
+        assert!(
+            root.join("journal").join("a").join("old.ndjson").is_file(),
+            "失败时原事件不得被删除"
+        );
+        assert!(root.join("journal").join("README.md").is_file());
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    /// D-15：--go 自动快照并在报告登记备份路径，替换后不遗留暂存目录。
+    #[test]
+    fn go_keeps_backup_snapshot_and_reports_path() {
+        let root = setup("go-backup");
+        let env = run(&root, true, None);
+        let backup = env.data["backup"].as_str().expect("报告应登记 backup 路径");
+        let bdir = root.join(backup);
+        assert_eq!(
+            std::fs::read_to_string(bdir.join("a").join("old.ndjson")).unwrap(),
+            "{}\n",
+            "备份须保存旧事件原文"
+        );
+        assert!(root.join("journal").join("a").join("a.ndjson").is_file());
+        assert!(!root.join("journal").join("a").join("old.ndjson").exists());
+        let stages: Vec<String> = std::fs::read_dir(root.join("state"))
+            .map(|rd| {
+                rd.flatten()
+                    .map(|e| e.file_name().to_string_lossy().to_string())
+                    .filter(|n| n.contains("stage"))
+                    .collect()
+            })
+            .unwrap_or_default();
+        assert!(stages.is_empty(), "不得遗留暂存目录：{stages:?}");
         std::fs::remove_dir_all(&root).ok();
     }
 }

@@ -14,7 +14,7 @@ use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
 use serde_json::{Map, Value, json};
 use std::collections::{HashMap, HashSet};
-use std::path::Path;
+use std::path::{Component, Path, PathBuf};
 use std::sync::LazyLock;
 
 const LEDGER_PATH: &str = "baseline/en-template/article-ledger.json";
@@ -405,7 +405,7 @@ fn extract_math_dollars(art_inner: &str) -> Vec<Value> {
         let bytes = body.as_bytes();
         let mut i = 0usize;
         while i < bytes.len() {
-            if body[i..].starts_with("\\$") {
+            if bytes[i] == b'\\' && i + 1 < bytes.len() && bytes[i + 1] == b'$' {
                 forms.push('b');
                 i += 2;
                 continue;
@@ -1209,7 +1209,30 @@ fn match_def(vis: &str, defs_plain: &[String], used: &HashSet<usize>) -> Option<
     None
 }
 
+/// 嵌套书目树递归深度上限；超限后整棵子树按纯文本扁平叶节点收束（E-19）。
+const MAX_BIB_TREE_DEPTH: usize = 100;
+
 fn tree_nodes(inner: &str, md_plain: &[String], used: &mut HashSet<usize>) -> Vec<Value> {
+    tree_nodes_depth(inner, md_plain, used, 0)
+}
+
+fn tree_nodes_depth(inner: &str, md_plain: &[String], used: &mut HashSet<usize>, depth: usize) -> Vec<Value> {
+    if depth >= MAX_BIB_TREE_DEPTH {
+        let flat = norm_html(inner);
+        if flat.is_empty() {
+            return Vec::new();
+        }
+        let mut node = Map::new();
+        let mut idx = match_def(&flat, md_plain, used);
+        if let Some(i) = idx {
+            used.insert(i);
+        } else {
+            idx = None;
+        }
+        node.insert("i".into(), idx.map_or(Value::Null, |x| json!(x)));
+        node.insert("t".into(), json!(1));
+        return vec![Value::Object(node)];
+    }
     let mut nodes = Vec::new();
     for (_attrs, sub) in split_items(inner) {
         let mut kids: Vec<(String, String)> = Vec::new();
@@ -1253,7 +1276,7 @@ fn tree_nodes(inner: &str, md_plain: &[String], used: &mut HashSet<usize>) -> Ve
                 node.insert("u".into(), json!(attrs2.trim()));
             }
             let mut c = node.remove("c").and_then(|v| v.as_array().cloned()).unwrap_or_default();
-            c.extend(tree_nodes(&inner2, md_plain, used));
+            c.extend(tree_nodes_depth(&inner2, md_plain, used, depth + 1));
             node.insert("c".into(), json!(c));
         }
         nodes.push(Value::Object(node));
@@ -1742,9 +1765,36 @@ fn to_indent1(value: &Value) -> Result<String, String> {
     Ok(body + "\n")
 }
 
+fn canonical_root(root: &Path) -> Result<PathBuf, String> {
+    root.canonicalize()
+        .map_err(|e| format!("仓库根不可解析：{}（{e}）", root.display()))
+}
+
+/// 路径 canonicalize 后必须落在仓库根内（防 `..`／绝对路径／符号链接越界）。
+fn ensure_within(root_canon: &Path, path: &Path) -> Result<PathBuf, String> {
+    let canon = path
+        .canonicalize()
+        .map_err(|e| format!("路径不可解析：{}（{e}）", path.display()))?;
+    if !canon.starts_with(root_canon) {
+        return Err(format!("路径越界（须在仓库根内）：{}", path.display()));
+    }
+    Ok(canon)
+}
+
 /// 全量（或增量）抽结构账并写 `baseline/en-template/article-ledger.json`。
 /// 返回（处理件数，总条目数）。
+///
+/// 非法 slug、落点越界、请求词条缺 html／缺 B1E1 标记／yuanwen.md 不可读时一律
+/// 返回错误（不静默跳过、不以空结果覆写旧账）。
 pub fn build(root: &Path, slugs: &[String], drop_slugs: &[String]) -> Result<(usize, usize), String> {
+    if let Some(bad) = slugs
+        .iter()
+        .chain(drop_slugs.iter())
+        .find(|s| !crate::slug::is_valid(s))
+    {
+        return Err(format!("非法 slug: {bad:?}"));
+    }
+    let root_canon = canonical_root(root)?;
     let entries_path = root.join("baseline").join("entries.json");
     let text =
         std::fs::read_to_string(&entries_path).map_err(|e| format!("读 {} 失败：{e}", entries_path.display()))?;
@@ -1770,33 +1820,70 @@ pub fn build(root: &Path, slugs: &[String], drop_slugs: &[String]) -> Result<(us
         v
     };
     let mut entries: Map<String, Value> = Map::new();
+    let mut skipped: Vec<Value> = Vec::new();
     let mut processed = 0usize;
     for slug in &list {
         let html_path = root.join("html").join(slug).join("index.html");
         if !html_path.exists() {
+            skipped.push(json!({"slug": slug, "reason": "html/<slug>/index.html 不存在"}));
             continue;
         }
-        let html0 = std::fs::read_to_string(&html_path).map_err(|e| format!("读 {} 失败：{e}", html_path.display()))?;
+        let html_canon = ensure_within(&root_canon, &html_path)?;
+        let html0 =
+            std::fs::read_to_string(&html_canon).map_err(|e| format!("读 {} 失败：{e}", html_path.display()))?;
         let html = crate::yuanwen::patches::apply(&patches, slug, html0, "index.html")
             .map_err(|e| format!("{slug}: 补丁应用失败：{e}"))?;
         if !html.contains(B1) || !html.contains(E1) {
+            skipped.push(json!({"slug": slug, "reason": "html 缺正文标记 B1/E1"}));
             continue;
         }
         let Some(inner) = inner_article(&html) else {
+            skipped.push(json!({"slug": slug, "reason": "正文标记区间非法（E1 在 B1 之前）"}));
             continue;
         };
-        let md_text: Option<String> = md_by_slug
-            .get(slug)
-            .and_then(|rel| std::fs::read_to_string(root.join(rel)).ok());
+        let Some(rel) = md_by_slug.get(slug) else {
+            skipped.push(json!({"slug": slug, "reason": "baseline 无 yuanwen.md"}));
+            continue;
+        };
+        let rel_path = Path::new(rel.as_str());
+        if rel_path.is_absolute()
+            || rel_path
+                .components()
+                .any(|c| matches!(c, Component::ParentDir | Component::RootDir | Component::Prefix(_)))
+        {
+            return Err(format!("baseline yuanwen.md 路径越界：{rel}"));
+        }
+        let md_full = root.join(rel_path);
+        if !md_full.exists() {
+            skipped.push(json!({"slug": slug, "reason": format!("yuanwen.md 不存在：{rel}")}));
+            continue;
+        }
+        let md_canon = ensure_within(&root_canon, &md_full)?;
+        let md_text = match std::fs::read_to_string(&md_canon) {
+            Ok(t) => t,
+            Err(e) => {
+                skipped.push(json!({"slug": slug, "reason": format!("yuanwen.md 不可读：{rel}（{e}）")}));
+                continue;
+            }
+        };
         let macros = crate::yuanwen::macros::load(root, slug);
-        let led = extract(&inner, md_text.as_deref(), &macros);
+        let led = extract(&inner, Some(&md_text), &macros);
         entries.insert(slug.clone(), Value::Object(led));
         processed += 1;
+    }
+    if !skipped.is_empty() {
+        let n = skipped.len();
+        let detail = serde_json::to_string(&Value::Array(skipped)).unwrap_or_default();
+        return Err(format!("结构账抽取有 {n} 件跳过（skipped，未写回）：{detail}"));
+    }
+    if slugs.is_empty() && entries.is_empty() {
+        return Err("全量结构账抽取结果为 0 条，拒绝以空结果覆写既有结构账".to_string());
     }
     if !slugs.is_empty() {
         let existing_path = root.join(LEDGER_PATH);
         if existing_path.exists() {
-            let old_text = std::fs::read_to_string(&existing_path).map_err(|e| e.to_string())?;
+            let existing_canon = ensure_within(&root_canon, &existing_path)?;
+            let old_text = std::fs::read_to_string(&existing_canon).map_err(|e| e.to_string())?;
             let old: Value = serde_json::from_str(&old_text).map_err(|e| format!("读旧结构账失败：{e}"))?;
             let mut merged: Map<String, Value> = old
                 .get("entries")
@@ -1822,9 +1909,15 @@ pub fn build(root: &Path, slugs: &[String], drop_slugs: &[String]) -> Result<(us
     let out = root.join(LEDGER_PATH);
     if let Some(parent) = out.parent() {
         std::fs::create_dir_all(parent).map_err(|e| e.to_string())?;
+        ensure_within(&root_canon, parent)?;
     }
+    let out_target = if out.exists() {
+        ensure_within(&root_canon, &out)?
+    } else {
+        out.clone()
+    };
     let body = to_indent1(&payload)?;
-    std::fs::write(&out, body.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", out.display()))?;
+    std::fs::write(&out_target, body.as_bytes()).map_err(|e| format!("写 {} 失败：{e}", out.display()))?;
     Ok((processed, total))
 }
 
@@ -2097,6 +2190,32 @@ mod tests {
     }
 
     #[test]
+    fn tree_nodes_depth_is_bounded() {
+        fn max_depth(nodes: &[Value], depth: usize) -> usize {
+            nodes
+                .iter()
+                .map(|n| {
+                    n.get("c")
+                        .and_then(|c| c.as_array())
+                        .map_or(depth, |kids| max_depth(kids, depth + 1))
+                })
+                .max()
+                .unwrap_or(depth)
+        }
+        let depth = MAX_BIB_TREE_DEPTH + 50;
+        let mut html = String::new();
+        for _ in 0..depth {
+            html.push_str("<li>x<ul>");
+        }
+        for _ in 0..depth {
+            html.push_str("</ul></li>");
+        }
+        let mut used = HashSet::new();
+        let nodes = tree_nodes(&html, &[], &mut used);
+        assert!(max_depth(&nodes, 1) <= MAX_BIB_TREE_DEPTH + 2);
+    }
+
+    #[test]
     fn k2_bib_tree_indices_seq_prose() {
         let region = "<h3>Works</h3><ul><li>Book A</li><li>Book B</li></ul>";
         let defs = vec!["Book A".to_string(), "Book B".to_string()];
@@ -2139,5 +2258,133 @@ mod tests {
         assert_eq!(hids[0]["id"], "s1");
         let items = led["rel_items"].as_array().unwrap();
         assert!(items.iter().any(|it| it["kind"] == "a" && it["href"] == "../b/beta/"));
+    }
+
+    // ---- K3 第二批：路径越界／Unicode 数学切片／静默兜底 ----
+
+    fn k3_temp(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-artledger-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).expect("mkdir");
+        root
+    }
+
+    fn k3_write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(&p, content).expect("write");
+    }
+
+    fn k3_patches(root: &Path) {
+        k3_write(root, "baseline/en-patches/INDEX.json", "{}");
+    }
+
+    fn k3_entry_html() -> String {
+        format!("{B1}<h2 id=\"s1\">S</h2><p>text</p>{E1}")
+    }
+
+    #[test]
+    fn k3_extract_math_dollars_handles_unicode_bodies() {
+        // 旧实现按字节下标切 &str，body 含非 ASCII 时在字符中间 panic
+        let v = extract_math_dollars(r"\(α$\)");
+        assert_eq!(v.len(), 1);
+        assert_eq!(v[0][1], "d");
+        let v2 = extract_math_dollars(r"\(α\$ β$\)");
+        assert_eq!(v2.len(), 1);
+        assert_eq!(v2[0][1], "bd");
+    }
+
+    #[test]
+    fn k3_build_rejects_invalid_slugs_and_path_traversal() {
+        let root = k3_temp("slug");
+        k3_patches(&root);
+        k3_write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [{"slug": "alpha", "yuanwen": {"md": "en/a/alpha.md"}}]}).to_string(),
+        );
+        k3_write(&root, "en/a/alpha.md", "# Alpha\n");
+        k3_write(&root, "html/alpha/index.html", &k3_entry_html());
+        for bad in ["../outside", "a/b", "a\\b", "-lead", "", "/tmp/x"] {
+            assert!(build(&root, &[bad.to_string()], &[]).is_err(), "slug {bad:?}");
+            assert!(build(&root, &[], &[bad.to_string()]).is_err(), "drop {bad:?}");
+        }
+        assert!(!root.join("baseline/en-template/article-ledger.json").exists());
+        // baseline yuanwen.md 指向仓库外（绝对路径）须报错，即使外部文件真实存在
+        let outside_md = std::env::temp_dir().join(format!("sep-artledger-outside-{}.md", std::process::id()));
+        std::fs::write(&outside_md, "# outside\n").expect("write");
+        k3_write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [{"slug": "alpha", "yuanwen": {"md": outside_md.to_string_lossy().to_string()}}]})
+                .to_string(),
+        );
+        let err = build(&root, &["alpha".to_string()], &[]).expect_err("越界 md 应报错");
+        assert!(err.contains("越界"), "{err}");
+        let _ = std::fs::remove_file(&outside_md);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_build_reports_skips_and_refuses_empty_full_overwrite() {
+        let root = k3_temp("skip");
+        k3_patches(&root);
+        // 全量且无任何可处理条目：拒绝以空结果覆写旧账
+        k3_write(&root, "baseline/entries.json", r#"{"entries": []}"#);
+        k3_write(
+            &root,
+            "baseline/en-template/article-ledger.json",
+            r#"{"entries":{"keep":{"hids":[]}}}"#,
+        );
+        let err = build(&root, &[], &[]).expect_err("空全量应报错");
+        assert!(err.contains("拒绝"), "{err}");
+        assert!(
+            std::fs::read_to_string(root.join("baseline/en-template/article-ledger.json"))
+                .expect("read")
+                .contains("keep")
+        );
+
+        // 请求 slug 缺失／无标记／md 不可读 → Err 且不写回（旧账保持）
+        k3_write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [
+                {"slug": "alpha", "yuanwen": {"md": "en/a/alpha.md"}},
+                {"slug": "nomark", "yuanwen": {"md": "en/a/nomark.md"}},
+                {"slug": "nomd", "yuanwen": {"md": "en/a/nomd.md"}}
+            ]})
+            .to_string(),
+        );
+        k3_write(&root, "html/alpha/index.html", &k3_entry_html());
+        k3_write(&root, "en/a/alpha.md", "# Alpha\n");
+        k3_write(&root, "html/nomark/index.html", "<p>no markers</p>");
+        k3_write(&root, "en/a/nomark.md", "# NoMark\n");
+        k3_write(&root, "html/nomd/index.html", &k3_entry_html());
+
+        let err = build(&root, &["bogus".to_string()], &[]).expect_err("缺 html 应报错");
+        assert!(err.contains("跳过") && err.contains("bogus"), "{err}");
+        let err = build(&root, &["nomark".to_string()], &[]).expect_err("缺标记应报错");
+        assert!(err.contains("B1/E1"), "{err}");
+        let err = build(&root, &["nomd".to_string()], &[]).expect_err("md 缺失应报错");
+        assert!(err.contains("yuanwen.md"), "{err}");
+        assert!(
+            std::fs::read_to_string(root.join("baseline/en-template/article-ledger.json"))
+                .expect("read")
+                .contains("keep")
+        );
+
+        // 有效条目：成功写回并把新条目并入旧账
+        let (processed, total) = build(&root, &["alpha".to_string()], &[]).expect("valid build");
+        assert_eq!(processed, 1);
+        assert_eq!(total, 2, "旧账 keep + 新 alpha");
+        let text = std::fs::read_to_string(root.join("baseline/en-template/article-ledger.json")).expect("read");
+        assert!(text.contains("\"alpha\"") && text.contains("\"keep\""), "{text}");
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

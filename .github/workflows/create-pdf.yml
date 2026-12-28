@@ -86,7 +86,7 @@ jobs:
           assert letters, 'letters 输入为空'
           link = re.compile(r'\]\(([^)#]+)')
           sect = re.compile(r'^##\s+([A-Za-z])\s*$')
-          with open('sep-cn/SUMMARY.md', encoding='utf-8') as f:
+          with open('sep-cn/zh/SUMMARY.md', encoding='utf-8') as f:
               src = f.readlines()
           out, section = [], None  # None＝首个字母小节之前的前置区
           for line in src:
@@ -104,9 +104,29 @@ jobs:
                   if len(seg) == 1 and seg.isascii() and seg.isalpha() and seg not in letters:
                       continue
               out.append(line)
-          with open('sep-cn/SUMMARY.md', 'w', encoding='utf-8') as f:
+          with open('sep-cn/zh/SUMMARY.md', 'w', encoding='utf-8') as f:
               f.writelines(out)
           print('过滤后保留行数：%d（原 %d）' % (len(out), len(src)))
+          PY
+
+      # ================= mdconv 兼容根 SUMMARY =================
+      # mdconv 强制要求 docdir/SUMMARY.md，且链接相对 docdir 解析；本仓唯一目录源是
+      # zh/SUMMARY.md（链接相对 zh/）。这里在检出根生成一次性兼容副本：链接补 zh/ 前缀，
+      # 使 mdconv.py ../sep-cn 能按原约定解析 zh 词条与 ../../en/assets 图片。
+      - name: 生成 mdconv 兼容根 SUMMARY
+        run: |
+          python - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+          src = Path('sep-cn/zh/SUMMARY.md')
+          text = src.read_text(encoding='utf-8')
+          compat = re.sub(r'\]\(([^)]+)\)', lambda m: '](zh/' + m.group(1) + ')', text)
+          targets = re.findall(r'\]\(([^)]+)\)', compat)
+          missing = [t for t in targets if not os.path.exists(os.path.join('sep-cn', t))]
+          assert not missing, 'SUMMARY 链接目标缺失：%s' % missing[:5]
+          Path('sep-cn/SUMMARY.md').write_text(compat, encoding='utf-8')
+          print('兼容 SUMMARY 链接数：%d' % len(targets))
           PY
 
       # ================= PDF 生成部分 =================

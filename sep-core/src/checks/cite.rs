@@ -2,7 +2,7 @@
 //! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.cite.json`。
 
 use crate::axis;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -304,14 +304,38 @@ fn load_manifest(root: &Path, slug: &str) -> Option<Value> {
     serde_json::from_str(&text).ok()
 }
 
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("cite");
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    if let Err(e) = fs::write(&tmp, text) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
+    }
+    let res = match fs::rename(&tmp, path) {
+        Ok(()) => Ok(()),
+        Err(_) if path.exists() => fs::remove_file(path)
+            .map_err(|e| format!("替换前删除旧文件失败 {}：{e}", path.display()))
+            .and_then(|()| fs::rename(&tmp, path).map_err(|e| format!("替换失败 {}：{e}", path.display()))),
+        Err(e) => Err(format!("替换失败 {}：{e}", path.display())),
+    };
+    if res.is_err() {
+        let _ = fs::remove_file(&tmp);
+    }
+    res
+}
+
 fn merge_manifest(root: &Path, slug: &str, fresh: Vec<Item>) -> (Value, usize) {
     let old = load_manifest(root, slug).unwrap_or_else(|| json!({"slug": slug, "items": []}));
+    let old_items: Vec<Value> = old.get("items").and_then(|v| v.as_array()).cloned().unwrap_or_default();
     let mut by_hash: BTreeMap<String, Value> = BTreeMap::new();
-    for it in old.get("items").and_then(|v| v.as_array()).into_iter().flatten() {
+    for it in &old_items {
         if let Some(h) = it.get("hash").and_then(|v| v.as_str()) {
             by_hash.insert(h.to_string(), it.clone());
         }
     }
+    let fresh_hashes: std::collections::HashSet<String> = fresh.iter().map(|it| it.hash.clone()).collect();
     let mut merged = Vec::new();
     let mut added = 0usize;
     for it in fresh {
@@ -346,6 +370,14 @@ fn merge_manifest(root: &Path, slug: &str, fresh: Vec<Item>) -> (Value, usize) {
             added += 1;
         }
         merged.push(val);
+    }
+    // 保留旧清单中本轮 fresh 未覆盖的条目（引文已变动或人工裁定记录），
+    // 避免 --init 在引文改动/读取异常时静默清空人工裁定。
+    for it in &old_items {
+        let h = it.get("hash").and_then(|v| v.as_str()).unwrap_or("");
+        if !fresh_hashes.contains(h) {
+            merged.push(it.clone());
+        }
     }
     (
         json!({"slug": slug, "schema": "cite-manifest/v1", "items": merged}),
@@ -490,12 +522,27 @@ pub fn run(
         problems: Vec::new(),
     };
     let mut problems = Vec::new();
+    let mut docs: Vec<(PathBuf, String, String)> = Vec::with_capacity(targets.len());
+    let mut read_errors = Vec::new();
     for p in targets {
         let rel = p
             .strip_prefix(root)
             .map(|x| x.to_string_lossy().replace('\\', "/"))
             .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
-        let text = axis::read_doc(&p).unwrap_or_default();
+        match axis::read_doc(&p) {
+            Some(text) => docs.push((p, rel, text)),
+            None => read_errors.push(format!("读取失败：{rel}")),
+        }
+    }
+    if !read_errors.is_empty() {
+        return Envelope::new("audit.cite", EXIT_INPUT_MISSING).with_errors(
+            read_errors
+                .into_iter()
+                .map(|e| Diagnostic::error("E_READ", e))
+                .collect(),
+        );
+    }
+    for (p, rel, text) in docs {
         let slug = axis::slug_of(&p);
         let mut items = build_items(&text, &slug);
         if init {
@@ -518,18 +565,34 @@ pub fn run(
         if init {
             let (data, n) = merge_manifest(root, &slug, items.clone());
             added = n;
-            let dir = root.join("state").join("axis");
-            let _ = fs::create_dir_all(&dir);
-            if let Ok(text) = serde_json::to_string_pretty(&data) {
-                let _ = fs::write(manifest_path(root, &slug), text + "\n");
+            let text = match serde_json::to_string_pretty(&data) {
+                Ok(t) => format!("{t}\n"),
+                Err(err) => {
+                    return Envelope::new("audit.cite", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                        "E_WRITE",
+                        format!("{slug}: 清单序列化失败：{err}"),
+                    )]);
+                }
+            };
+            if let Err(err) = write_atomic(&manifest_path(root, &slug), &text) {
+                return Envelope::new("audit.cite", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_WRITE",
+                    format!("{slug}: 清单写入失败：{err}"),
+                )]);
             }
         }
         if gate_flag || check_hash_flag {
-            let probs = if check_hash_flag {
-                check_hash(root, &slug, &items)
-            } else {
-                gate(root, &slug, &items)
-            };
+            let mut probs: Vec<String> = Vec::new();
+            if gate_flag {
+                probs.extend(gate(root, &slug, &items));
+            }
+            if check_hash_flag {
+                for p in check_hash(root, &slug, &items) {
+                    if !probs.contains(&p) {
+                        probs.push(p);
+                    }
+                }
+            }
             for x in probs {
                 problems.push(format!("{slug}: {x}"));
             }
@@ -543,7 +606,7 @@ pub fn run(
         });
     }
     report.problems = problems.clone();
-    let exit = if gate_flag && !problems.is_empty() {
+    let exit = if (gate_flag || check_hash_flag) && !problems.is_empty() {
         EXIT_VIOLATION
     } else {
         EXIT_OK
@@ -657,6 +720,178 @@ mod tests {
         let cand = anchor_candidates(&root, &zp, &items);
         assert_eq!(cand.len(), 1, "{cand:?}");
         assert_eq!(cand[0].1, "en/a/demo.md#L7".to_string());
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn cite_tmp(tag: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!(
+            "sep-cite-{}-{tag}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0)
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        root
+    }
+
+    #[test]
+    fn init_preserves_stale_manifest_entries() {
+        let root = cite_tmp("stale");
+        std::fs::write(
+            root.join("zh/a/demo.md"),
+            "# 题 Demo（作者）\n\n他说：“这是足够长的中文引文候选。”\n",
+        )
+        .unwrap();
+        let mp = root.join("state/axis/demo.cite.json");
+        std::fs::create_dir_all(mp.parent().unwrap()).unwrap();
+        std::fs::write(
+            &mp,
+            r#"{"slug":"demo","schema":"cite-manifest/v1","items":[{"id":"c-demo-999","hash":"deadbeefdeadbeef","verdict":"pass"}]}"#,
+        )
+        .unwrap();
+        let paths = vec!["zh/a/demo.md".to_string()];
+        let env = run(&root, Some(&paths), true, false, false, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let m: Value = serde_json::from_str(&std::fs::read_to_string(&mp).unwrap()).unwrap();
+        let items = m["items"].as_array().unwrap();
+        assert!(
+            items
+                .iter()
+                .any(|it| it["id"] == "c-demo-999" && it["verdict"] == "pass"),
+            "{items:?}"
+        );
+        assert!(
+            items.iter().any(|it| it["hash"].as_str() != Some("deadbeefdeadbeef")),
+            "{items:?}"
+        );
+        // 原子写不留临时文件。
+        assert!(
+            std::fs::read_dir(mp.parent().unwrap())
+                .unwrap()
+                .filter_map(Result::ok)
+                .all(|e| !e.file_name().to_string_lossy().contains(".tmp")),
+            "残留临时文件"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn init_write_failure_is_reported() {
+        let root = cite_tmp("write-fail");
+        std::fs::write(
+            root.join("zh/a/demo.md"),
+            "# 题 Demo（作者）\n\n他说：“这是足够长的中文引文候选。”\n",
+        )
+        .unwrap();
+        let mp = root.join("state/axis/demo.cite.json");
+        std::fs::create_dir_all(&mp).unwrap();
+        let paths = vec!["zh/a/demo.md".to_string()];
+        let env = run(&root, Some(&paths), true, false, false, None);
+        assert_ne!(env.exit_code, EXIT_OK, "写盘失败不得静默成功");
+        assert!(env.errors.iter().any(|d| d.code == "E_WRITE"), "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn check_hash_affects_exit_and_gate_dual_runs_both() {
+        let root = cite_tmp("hash");
+        let text = "# 题 Demo（作者）\n\n他说：“这是足够长的中文引文候选。”\n";
+        std::fs::write(root.join("zh/a/demo.md"), text).unwrap();
+        let items = build_items(text, "demo");
+        assert_eq!(items.len(), 1);
+        let mp = root.join("state/axis/demo.cite.json");
+        std::fs::create_dir_all(mp.parent().unwrap()).unwrap();
+        let manifest = json!({
+            "slug": "demo",
+            "schema": "cite-manifest/v1",
+            "items": [
+                {"id": items[0].id, "hash": items[0].hash, "verdict": "pending"},
+                {"id": "c-demo-999", "hash": "0000000000000000", "verdict": "pass"}
+            ]
+        });
+        std::fs::write(&mp, serde_json::to_string_pretty(&manifest).unwrap()).unwrap();
+        let paths = vec!["zh/a/demo.md".to_string()];
+        let env = run(&root, Some(&paths), false, false, true, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "单 --check-hash 有问题须红");
+        let probs = env.data["problems"].as_array().unwrap();
+        assert!(
+            probs.iter().any(|p| p.as_str().is_some_and(|s| s.contains("C-7"))),
+            "{probs:?}"
+        );
+        let env = run(&root, Some(&paths), false, true, true, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let probs = env.data["problems"].as_array().unwrap();
+        let joined = probs.iter().filter_map(Value::as_str).collect::<Vec<_>>().join("\n");
+        assert!(joined.contains("C-1 清单条数"), "{joined}");
+        assert!(joined.contains("C-4"), "{joined}");
+        assert!(joined.contains("C-7"), "{joined}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[cfg(windows)]
+    struct CiteFileLock {
+        _file: std::fs::File,
+    }
+
+    #[cfg(windows)]
+    fn lock_read_denied_c(path: &std::path::Path) -> CiteFileLock {
+        use std::os::windows::fs::OpenOptionsExt;
+        let file = std::fs::OpenOptions::new()
+            .read(true)
+            .share_mode(0)
+            .open(path)
+            .expect("锁定文件失败");
+        CiteFileLock { _file: file }
+    }
+
+    #[cfg(unix)]
+    struct CiteFileLock {
+        path: std::path::PathBuf,
+    }
+
+    #[cfg(unix)]
+    fn lock_read_denied_c(path: &std::path::Path) -> CiteFileLock {
+        use std::os::unix::fs::PermissionsExt;
+        std::fs::set_permissions(path, std::fs::Permissions::from_mode(0o000)).expect("修改权限失败");
+        CiteFileLock {
+            path: path.to_path_buf(),
+        }
+    }
+
+    #[cfg(unix)]
+    impl Drop for CiteFileLock {
+        fn drop(&mut self) {
+            use std::os::unix::fs::PermissionsExt;
+            let _ = std::fs::set_permissions(&self.path, std::fs::Permissions::from_mode(0o644));
+        }
+    }
+
+    #[cfg(any(windows, unix))]
+    #[test]
+    fn read_failure_is_explicit_and_preserves_manifest() {
+        let root = cite_tmp("unreadable");
+        let doc = root.join("zh/a/demo.md");
+        std::fs::write(&doc, "# 题 Demo（作者）\n\n他说：“这是足够长的中文引文候选。”\n").unwrap();
+        let mp = root.join("state/axis/demo.cite.json");
+        std::fs::create_dir_all(mp.parent().unwrap()).unwrap();
+        let old = r#"{"slug":"demo","schema":"cite-manifest/v1","items":[{"id":"c-demo-001","hash":"abc","verdict":"pass"}]}"#;
+        std::fs::write(&mp, old).unwrap();
+        let lock = lock_read_denied_c(&doc);
+        let paths = vec!["zh/a/demo.md".to_string()];
+        let env = run(&root, Some(&paths), true, false, false, None);
+        drop(lock);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_READ" && e.message.contains("读取失败")),
+            "{:?}",
+            env.errors
+        );
+        assert_eq!(std::fs::read_to_string(&mp).unwrap(), old, "读失败不得重写清单");
         let _ = std::fs::remove_dir_all(&root);
     }
 }

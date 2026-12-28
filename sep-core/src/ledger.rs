@@ -10,6 +10,7 @@ use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::fs;
+use std::io::Write;
 use std::path::{Path, PathBuf};
 
 const KINDS: [&str; 8] = ["heading", "body", "quote", "bib", "formula", "code", "oit", "note"];
@@ -95,35 +96,131 @@ fn sha256_hex(bytes: &[u8]) -> String {
     out
 }
 
-fn ledger_path(root: &Path, slug: &str) -> PathBuf {
-    let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
-    root.join("tasks").join(first).join(format!("{slug}.ledger.jsonl"))
+fn validate_slug(slug: &str) -> Result<(), String> {
+    if crate::slug::is_valid(slug) {
+        Ok(())
+    } else {
+        Err(format!("非法 slug: {slug:?}"))
+    }
 }
 
-fn task_path(root: &Path, slug: &str) -> PathBuf {
-    let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
-    root.join("tasks").join(first).join(format!("{slug}.json"))
+/// 把相对路径解析到 `root/<subtree>` 子树内：拒绝绝对路径与 `..`，
+/// 对最深的已存在祖先做 canonicalize 以拦截符号链接逃逸；返回原词法路径。
+fn resolve_under(root: &Path, subtree: &str, rel: &str) -> Result<PathBuf, String> {
+    let rel_path = Path::new(rel);
+    if rel_path.is_absolute() {
+        return Err(format!("路径须为相对路径: {rel:?}"));
+    }
+    if rel_path
+        .components()
+        .any(|c| !matches!(c, std::path::Component::Normal(_)))
+    {
+        return Err(format!("路径含越界分量: {rel:?}"));
+    }
+    let root_canon = fs::canonicalize(root).map_err(|e| format!("解析仓库根失败 {}: {e}", root.display()))?;
+    let base = root_canon.join(subtree);
+    let full = root.join(subtree).join(rel_path);
+    let mut probe = full.clone();
+    let mut tail: Vec<std::ffi::OsString> = Vec::new();
+    loop {
+        if probe.symlink_metadata().is_ok() {
+            let canon = fs::canonicalize(&probe).map_err(|e| format!("解析路径失败 {}: {e}", probe.display()))?;
+            let mut target = canon;
+            for comp in tail.iter().rev() {
+                target.push(comp);
+            }
+            if !target.starts_with(&base) {
+                return Err(format!("路径越出 {subtree}/ 子树: {rel:?}"));
+            }
+            return Ok(full);
+        }
+        let Some(name) = probe.file_name() else {
+            return Err(format!("无法解析路径: {rel:?}"));
+        };
+        let Some(parent) = probe.parent() else {
+            return Err(format!("无法解析路径: {rel:?}"));
+        };
+        tail.push(name.to_os_string());
+        probe = parent.to_path_buf();
+    }
 }
 
-fn zh_path(root: &Path, slug: &str) -> PathBuf {
-    if let Ok(text) = fs::read_to_string(task_path(root, slug))
+fn checked_slug_path(root: &Path, subtree: &str, rel: &str, slug: &str) -> Result<PathBuf, String> {
+    validate_slug(slug)?;
+    resolve_under(root, subtree, rel)
+}
+
+fn ledger_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
+    let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
+    checked_slug_path(root, "tasks", &format!("{first}/{slug}.ledger.jsonl"), slug)
+}
+
+fn task_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
+    let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
+    checked_slug_path(root, "tasks", &format!("{first}/{slug}.json"), slug)
+}
+
+fn zh_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
+    validate_slug(slug)?;
+    if let Ok(tp) = task_path(root, slug)
+        && let Ok(text) = fs::read_to_string(tp)
         && let Ok(v) = serde_json::from_str::<Value>(&text)
         && let Some(p) = v.get("zh_doc").and_then(|x| x.as_str())
         && !p.trim().is_empty()
     {
-        return root.join("zh").join(p);
+        return resolve_under(root, "zh", p);
     }
     let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
-    root.join("zh").join(first).join(format!("{slug}.md"))
+    resolve_under(root, "zh", &format!("{first}/{slug}.md"))
 }
 
-fn en_path(root: &Path, slug: &str) -> PathBuf {
+fn en_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
     let first = slug.chars().next().map(|c| c.to_string()).unwrap_or_default();
-    root.join("en").join(first).join(format!("{slug}.md"))
+    checked_slug_path(root, "en", &format!("{first}/{slug}.md"), slug)
+}
+
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path
+        .parent()
+        .ok_or_else(|| format!("路径无父目录: {}", path.display()))?;
+    fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}: {e}", dir.display()))?;
+    let name = path
+        .file_name()
+        .map(|x| x.to_string_lossy().to_string())
+        .unwrap_or_default();
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    let written = (|| -> Result<(), String> {
+        let mut f = fs::File::create(&tmp).map_err(|e| format!("建临时文件失败 {}: {e}", tmp.display()))?;
+        f.write_all(text.as_bytes())
+            .map_err(|e| format!("写临时文件失败 {}: {e}", tmp.display()))?;
+        f.sync_all().map_err(|e| format!("fsync 失败 {}: {e}", tmp.display()))?;
+        Ok(())
+    })();
+    if let Err(e) = written {
+        let _ = fs::remove_file(&tmp);
+        return Err(e);
+    }
+    let back = fs::read(&tmp).map_err(|e| {
+        let _ = fs::remove_file(&tmp);
+        format!("读回临时文件失败 {}: {e}", tmp.display())
+    })?;
+    if back != text.as_bytes() {
+        let _ = fs::remove_file(&tmp);
+        return Err("写入自校验失败：临时文件内容不符".into());
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("原子替换失败 {}: {e}", path.display()));
+    }
+    let back = fs::read(path).map_err(|e| format!("替换后读回失败 {}: {e}", path.display()))?;
+    if back != text.as_bytes() {
+        return Err("替换后自校验失败：文件内容不符".into());
+    }
+    Ok(())
 }
 
 fn load(root: &Path, slug: &str) -> Result<Vec<Segment>, String> {
-    let path = ledger_path(root, slug);
+    let path = ledger_path(root, slug)?;
     let text = fs::read_to_string(&path).map_err(|e| format!("账本不可读 {}：{e}", path.display()))?;
     let mut out = Vec::new();
     for (i, line) in text.lines().enumerate() {
@@ -152,7 +249,12 @@ fn parse_lines(range: &str) -> Option<(usize, usize)> {
 }
 
 fn source_slice(root: &Path, seg: &Segment) -> Result<String, String> {
-    let p = root.join(&seg.source_en.path);
+    let rel = seg
+        .source_en
+        .path
+        .strip_prefix("en/")
+        .ok_or_else(|| format!("段 {} source_en.path 须在 en/ 下：{}", seg.id, seg.source_en.path))?;
+    let p = resolve_under(root, "en", rel)?;
     let text = fs::read_to_string(&p).map_err(|e| format!("源文件不可读 {}：{e}", p.display()))?;
     let lines: Vec<&str> = text.lines().collect();
     let (a, b) = parse_lines(&seg.source_en.lines)
@@ -234,7 +336,7 @@ fn check_problems(segs: &[Segment], root: &Path, strict: bool) -> Vec<String> {
         if !is_mechanical(&seg.kind) && seg.mechanical {
             probs.push(format!("段 {}（{}）不得标 mechanical=true", seg.id, seg.kind));
         }
-        if seg.kind != "heading" && !seg.source_en.path.starts_with("en/") {
+        if !seg.source_en.path.starts_with("en/") {
             probs.push(format!("段 {} source_en.path 须在 en/ 下", seg.id));
         }
         match source_slice(root, seg) {
@@ -410,7 +512,7 @@ fn parse_simple_yaml(text: &str) -> Vec<YamlSeg> {
 }
 
 fn init(root: &Path, slug: &str, force: bool) -> Result<PathBuf, String> {
-    let en = en_path(root, slug);
+    let en = en_path(root, slug)?;
     let text = fs::read_to_string(&en).map_err(|e| format!("源文不可读 {}：{e}", en.display()))?;
     let lines: Vec<&str> = text.lines().collect();
     let mut blocks: Vec<(usize, usize, String)> = Vec::new();
@@ -443,17 +545,23 @@ fn init(root: &Path, slug: &str, force: bool) -> Result<PathBuf, String> {
         } else if line.trim_start().starts_with("$$") {
             content.push_str(line);
             i += 1;
-            while i < lines.len() {
-                content.push('\n');
-                content.push_str(lines[i]);
-                end = i + 1;
-                let close = lines[i].trim_end().ends_with("$$") && !lines[i].trim_start().starts_with("$$")
-                    || lines[i].trim().ends_with("$$");
-                if close {
+            let trimmed_start = line.trim();
+            let single_line = trimmed_start.len() >= 4 && trimmed_start.ends_with("$$");
+            if single_line {
+                end = i;
+            } else {
+                while i < lines.len() {
+                    content.push('\n');
+                    content.push_str(lines[i]);
+                    end = i + 1;
+                    let close = lines[i].trim_end().ends_with("$$") && !lines[i].trim_start().starts_with("$$")
+                        || lines[i].trim().ends_with("$$");
+                    if close {
+                        i += 1;
+                        break;
+                    }
                     i += 1;
-                    break;
                 }
-                i += 1;
             }
         } else {
             content.push_str(line);
@@ -510,19 +618,16 @@ fn init(root: &Path, slug: &str, force: bool) -> Result<PathBuf, String> {
             terms_sha256: String::new(),
         });
     }
-    let path = ledger_path(root, slug);
+    let path = ledger_path(root, slug)?;
     if path.exists() && !force {
         return Err(format!("账本已存在：{}（需 --force 覆盖）", path.display()));
-    }
-    if let Some(dir) = path.parent() {
-        let _ = fs::create_dir_all(dir);
     }
     let mut out = String::new();
     for seg in &segs {
         out.push_str(&serde_json::to_string(seg).map_err(|e| e.to_string())?);
         out.push('\n');
     }
-    fs::write(&path, out).map_err(|e| e.to_string())?;
+    write_atomic(&path, &out)?;
     Ok(path)
 }
 
@@ -551,11 +656,14 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                     return Envelope::new("ledger.compose", EXIT_VIOLATION).with_data(json!({"problems": probs}));
                 }
                 let text = render(&segs);
-                let path = zh_path(root, &slug);
-                if let Some(dir) = path.parent() {
-                    let _ = fs::create_dir_all(dir);
-                }
-                match fs::write(&path, &text) {
+                let path = match zh_path(root, &slug) {
+                    Ok(p) => p,
+                    Err(e) => {
+                        return Envelope::new("ledger.compose", EXIT_DATA_ERROR)
+                            .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
+                    }
+                };
+                match write_atomic(&path, &text) {
                     Ok(()) => Envelope::new("ledger.compose", EXIT_OK).with_data(json!({
                         "path": path,
                         "bytes": text.len(),
@@ -563,7 +671,7 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                         "actor": actor
                     })),
                     Err(e) => Envelope::new("ledger.compose", EXIT_DATA_ERROR)
-                        .with_errors(vec![Diagnostic::error("E_LEDGER_WRITE", e.to_string())]),
+                        .with_errors(vec![Diagnostic::error("E_LEDGER_WRITE", e)]),
                 }
             }
         },
@@ -573,7 +681,13 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
             Ok(segs) => {
                 let mut probs = check_problems(&segs, root, false);
                 let text = render(&segs);
-                let path = zh_path(root, &slug);
+                let path = match zh_path(root, &slug) {
+                    Ok(p) => p,
+                    Err(e) => {
+                        return Envelope::new("ledger.verify", EXIT_DATA_ERROR)
+                            .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
+                    }
+                };
                 match fs::read_to_string(&path) {
                     Ok(actual) if actual == text => {}
                     Ok(_) => probs.push(format!("正文与账本渲染不一致：{}", path.display())),
@@ -593,7 +707,13 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
             }
         },
         LedgerCommand::Migrate { slug } => {
-            let yaml = ledger_path(root, &slug).with_extension("yaml");
+            let yaml = match ledger_path(root, &slug) {
+                Ok(p) => p.with_extension("yaml"),
+                Err(e) => {
+                    return Envelope::new("ledger.migrate", EXIT_INPUT_MISSING)
+                        .with_errors(vec![Diagnostic::error("E_LEDGER_YAML", e)]);
+                }
+            };
             let text = match fs::read_to_string(&yaml) {
                 Ok(t) => t,
                 Err(e) => {
@@ -603,7 +723,14 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                     )]);
                 }
             };
-            let en_text = fs::read_to_string(en_path(root, &slug)).unwrap_or_default();
+            let en_file = match en_path(root, &slug) {
+                Ok(p) => p,
+                Err(e) => {
+                    return Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
+                        .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
+                }
+            };
+            let en_text = fs::read_to_string(en_file).unwrap_or_default();
             let mut yamlsegs = parse_simple_yaml(&text);
             for ys in &mut yamlsegs {
                 ys.seg.source_en.path = format!("en/{first}/{slug}.md", first = slug.chars().next().unwrap_or('a'));
@@ -620,18 +747,32 @@ fn run_command(root: &Path, command: LedgerCommand) -> Envelope {
                 }
             }
             let segs: Vec<Segment> = yamlsegs.into_iter().map(|ys| ys.seg).collect();
-            let path = ledger_path(root, &slug);
+            let path = match ledger_path(root, &slug) {
+                Ok(p) => p,
+                Err(e) => {
+                    return Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
+                        .with_errors(vec![Diagnostic::error("E_LEDGER_PATH", e)]);
+                }
+            };
             let mut out = String::new();
             for seg in &segs {
-                out.push_str(&serde_json::to_string(seg).unwrap_or_default());
-                out.push('\n');
+                match serde_json::to_string(seg) {
+                    Ok(line) => {
+                        out.push_str(&line);
+                        out.push('\n');
+                    }
+                    Err(e) => {
+                        return Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
+                            .with_errors(vec![Diagnostic::error("E_LEDGER_WRITE", e.to_string())]);
+                    }
+                }
             }
-            match fs::write(&path, out) {
+            match write_atomic(&path, &out) {
                 Ok(()) => {
                     Envelope::new("ledger.migrate", EXIT_OK).with_data(json!({"path": path, "segments": segs.len()}))
                 }
                 Err(e) => Envelope::new("ledger.migrate", EXIT_DATA_ERROR)
-                    .with_errors(vec![Diagnostic::error("E_LEDGER_WRITE", e.to_string())]),
+                    .with_errors(vec![Diagnostic::error("E_LEDGER_WRITE", e)]),
             }
         }
     }
@@ -654,7 +795,7 @@ pub fn gate_task(root: &Path, task: &Value) -> Result<(), String> {
         return Err(format!("ledger check 未过：{}", probs.join("；")));
     }
     let text = render(&segs);
-    let path = zh_path(root, slug);
+    let path = zh_path(root, slug)?;
     let actual = fs::read_to_string(&path).map_err(|e| format!("正文不可读 {}：{e}", path.display()))?;
     if actual != text {
         return Err(format!("正文与账本渲染不一致：{}", path.display()));
@@ -676,7 +817,7 @@ mod tests {
     }
 
     fn write_en(root: &Path, slug: &str, body: &str) {
-        fs::write(en_path(root, slug), body).unwrap();
+        fs::write(en_path(root, slug).unwrap(), body).unwrap();
     }
 
     fn write_ledger(root: &Path, slug: &str, segs: &[Segment]) {
@@ -685,7 +826,7 @@ mod tests {
             out.push_str(&serde_json::to_string(s).unwrap());
             out.push('\n');
         }
-        fs::write(ledger_path(root, slug), out).unwrap();
+        fs::write(ledger_path(root, slug).unwrap(), out).unwrap();
     }
 
     fn sample_segments(root: &Path, slug: &str) -> Vec<Segment> {
@@ -727,7 +868,7 @@ mod tests {
             run_command(&root, LedgerCommand::Verify { slug: "t".into() }).exit_code,
             EXIT_OK
         );
-        let text = fs::read_to_string(zh_path(&root, "t")).unwrap();
+        let text = fs::read_to_string(zh_path(&root, "t").unwrap()).unwrap();
         assert!(text.starts_with("# T"));
         let _ = fs::remove_dir_all(&root);
     }
@@ -767,7 +908,7 @@ mod tests {
             .exit_code,
             EXIT_OK
         );
-        let first = fs::read(zh_path(&root, "t")).unwrap();
+        let first = fs::read(zh_path(&root, "t").unwrap()).unwrap();
         assert_eq!(
             run_command(
                 &root,
@@ -779,7 +920,7 @@ mod tests {
             .exit_code,
             EXIT_OK
         );
-        let second = fs::read(zh_path(&root, "t")).unwrap();
+        let second = fs::read(zh_path(&root, "t").unwrap()).unwrap();
         assert_eq!(first, second);
         let _ = fs::remove_dir_all(&root);
     }
@@ -798,6 +939,161 @@ mod tests {
             },
         );
         assert!(gate_task(&root, &json!({"slug":"t","ledger_required":true})).is_ok());
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rejects_invalid_slug_before_touching_paths() {
+        let root = tmp("bad-slug");
+        // 合法 tasks 子树之外的伪账本：未校验 slug 时旧代码可沿 `tasks/./../` 读到它。
+        fs::write(root.join("outside.ledger.jsonl"), "").unwrap();
+        let env = run_command(
+            &root,
+            LedgerCommand::Check {
+                slug: "../outside".into(),
+                strict: false,
+            },
+        );
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("非法 slug")),
+            "非法 slug 应按校验错误返回: {:?}",
+            env.errors
+        );
+        // init 也不得把账本写到 tasks/ 之外。
+        fs::write(root.join("evil.md"), "# T\n").unwrap();
+        let env = run_command(
+            &root,
+            LedgerCommand::Init {
+                slug: "../evil".into(),
+                actor: Some("x".into()),
+                force: true,
+            },
+        );
+        assert_ne!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(!root.join("evil.ledger.jsonl").exists(), "不得越界写账本");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn compose_rejects_zh_doc_outside_zh_tree() {
+        let root = tmp("zh-traversal");
+        write_en(&root, "t", "# T\n\n活动与被动之间存在重要区别。\n");
+        let _ = sample_segments(&root, "t");
+        fs::write(
+            root.join("tasks/t/t.json"),
+            json!({"slug":"t","kind":"retranslate","zh_doc":"../outside.md"}).to_string(),
+        )
+        .unwrap();
+        let env = run_command(
+            &root,
+            LedgerCommand::Compose {
+                slug: "t".into(),
+                actor: "x".into(),
+            },
+        );
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(!root.join("outside.md").exists(), "不得把正文写越出 zh/ 子树");
+        // 绝对路径 zh_doc 同样拒绝。
+        let abs = std::env::temp_dir().join(format!("sep-ledger-abs-{}.md", std::process::id()));
+        let _ = fs::remove_file(&abs);
+        fs::write(
+            root.join("tasks/t/t.json"),
+            json!({"slug":"t","kind":"retranslate","zh_doc": abs.to_string_lossy().to_string()}).to_string(),
+        )
+        .unwrap();
+        let env = run_command(
+            &root,
+            LedgerCommand::Compose {
+                slug: "t".into(),
+                actor: "x".into(),
+            },
+        );
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(!abs.exists(), "绝对路径 zh_doc 不得被写入");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn heading_source_path_must_stay_under_en() {
+        let root = tmp("src-traversal");
+        fs::write(root.join("outside.md"), "# T").unwrap();
+        let seg = Segment {
+            id: 1,
+            kind: "heading".into(),
+            mechanical: true,
+            source_en: SourceEn {
+                path: "en/../outside.md".into(),
+                lines: "1".into(),
+                sha256: sha256_hex(b"# T"),
+            },
+            step1: "# T".into(),
+            step2: "# T".into(),
+            review: None,
+            prompt_sha256: String::new(),
+            model: String::new(),
+            terms_sha256: String::new(),
+        };
+        let probs = check_problems(&[seg], &root, false);
+        assert!(!probs.is_empty(), "heading 段也不得豁免 en/ 前缀: {probs:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn init_single_line_and_multiline_formula_blocks() {
+        let root = tmp("formula-one");
+        write_en(&root, "t", "# T\n\n$$ a + b $$\n\n第一段正文。\n\n第二段正文。\n");
+        init(&root, "t", true).unwrap();
+        let segs = load(&root, "t").unwrap();
+        let kinds: Vec<&str> = segs.iter().map(|s| s.kind.as_str()).collect();
+        assert_eq!(kinds, ["heading", "formula", "body", "body"], "{segs:?}");
+        assert_eq!(segs[1].source_en.lines, "3");
+        assert_eq!(segs[1].source_en.sha256, sha256_hex(b"$$ a + b $$"));
+
+        let root2 = tmp("formula-multi");
+        write_en(&root2, "t", "$$\na = b\n$$\n\n正文。\n");
+        init(&root2, "t", true).unwrap();
+        let segs = load(&root2, "t").unwrap();
+        let kinds: Vec<&str> = segs.iter().map(|s| s.kind.as_str()).collect();
+        assert_eq!(kinds, ["formula", "body"], "{segs:?}");
+        assert_eq!(segs[0].source_en.lines, "1-3");
+        let _ = fs::remove_dir_all(&root2);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn atomic_write_replaces_and_cleans_temp_files() {
+        let root = tmp("atomic");
+        let path = root.join("zh/t/t.md");
+        fs::write(&path, "old").unwrap();
+        write_atomic(&path, "new").unwrap();
+        assert_eq!(fs::read_to_string(&path).unwrap(), "new");
+        let leftovers: Vec<_> = fs::read_dir(path.parent().unwrap())
+            .unwrap()
+            .flatten()
+            .filter(|e| e.file_name().to_string_lossy().ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
+        // 目标为目录 → rename 失败；不破坏目录内容，不留临时件。
+        let target = root.join("zh/t/dir-target");
+        fs::create_dir_all(&target).unwrap();
+        fs::write(target.join("keep"), "keep").unwrap();
+        assert!(write_atomic(&target, "x").is_err());
+        assert_eq!(fs::read_to_string(target.join("keep")).unwrap(), "keep");
+        let leftovers: Vec<_> = fs::read_dir(target.parent().unwrap())
+            .unwrap()
+            .flatten()
+            .filter(|e| e.file_name().to_string_lossy().ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
+        // init 走原子写：不留临时件。
+        write_en(&root, "t", "# T\n");
+        init(&root, "t", true).unwrap();
+        let leftovers: Vec<_> = fs::read_dir(root.join("tasks/t"))
+            .unwrap()
+            .flatten()
+            .filter(|e| e.file_name().to_string_lossy().ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
         let _ = fs::remove_dir_all(&root);
     }
 }

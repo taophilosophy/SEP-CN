@@ -774,7 +774,9 @@ fn check_tbx_sample(root: &Path) -> Vec<String> {
     };
     let mut errors = Vec::new();
     let mut seen: BTreeSet<String> = BTreeSet::new();
+    let mut entry_count = 0usize;
     for ce in CE_RE.captures_iter(&text) {
+        entry_count += 1;
         let attrs = ce.get(1).map_or("", |x| x.as_str());
         let body = ce.get(2).map_or("", |x| x.as_str());
         let id = ID_RE
@@ -839,6 +841,9 @@ fn check_tbx_sample(root: &Path) -> Vec<String> {
         if !["shu-yu", "ren-ming"].contains(&view.as_str()) {
             errors.push(format!("{label} view 非法: {view:?}"));
         }
+    }
+    if entry_count == 0 {
+        errors.push("termbase-sample.tbx 无 conceptEntry 条目".to_string());
     }
     errors
 }
@@ -1409,5 +1414,23 @@ mod tests {
         assert!(errs[0].contains("输入缺失"), "{errs:?}");
         let _ = std::fs::remove_dir_all(&root);
         let _ = std::fs::remove_dir_all(&empty);
+    }
+
+    /// B-70：零条 conceptEntry 不得空集假绿。
+    #[test]
+    fn k2_tbx_sample_requires_concept_entry() {
+        let root = k2_temp("tbx-zero");
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(
+            root.join("baseline/termbase-sample.tbx"),
+            "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<tbx></tbx>\n",
+        )
+        .unwrap();
+        let errs = check_tbx_sample(&root);
+        assert!(
+            errs.iter().any(|e| e.contains("无 conceptEntry")),
+            "零条目应报错：{errs:?}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

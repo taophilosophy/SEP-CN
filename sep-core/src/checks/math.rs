@@ -68,8 +68,18 @@ fn check_entry(root: &Path, rec: &Value) -> (usize, Vec<Value>, Vec<String>) {
         return (0, Vec::new(), Vec::new());
     };
     let md_path = root.join(md_rel);
-    let Ok(md) = std::fs::read_to_string(&md_path) else {
-        return (0, Vec::new(), Vec::new());
+    let md = match std::fs::read_to_string(&md_path) {
+        Ok(t) => t,
+        Err(e) => {
+            return (
+                0,
+                vec![json!({
+                    "kind": "md-unreadable",
+                    "excerpt": excerpt(&format!("yuanwen md 不可读：{md_rel}（{e}）")),
+                })],
+                Vec::new(),
+            );
+        }
     };
     let md_norm = norm(&md);
     let md_unesc = unescape(&md_norm);
@@ -306,6 +316,24 @@ mod tests {
         let hit = run(&root, &["a".to_string()]);
         assert_eq!(hit.exit_code, EXIT_OK, "{:?}", hit.data);
         assert_eq!(hit.data["checked"], 1);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_yuanwen_md_is_reported_not_skipped() {
+        let root = unique("md-missing");
+        write(
+            &root,
+            "baseline/entries.json",
+            &json!({"entries": [{"slug": "a", "yuanwen": {"md": "en/a/a.md"}}]}).to_string(),
+        );
+        let env = run(&root, &[]);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.data);
+        let missing = env.data["missing"].as_array().expect("missing");
+        assert!(
+            missing.iter().any(|m| m["slug"] == "a" && m["kind"] == "md-unreadable"),
+            "{missing:?}"
+        );
         let _ = std::fs::remove_dir_all(&root);
     }
 }

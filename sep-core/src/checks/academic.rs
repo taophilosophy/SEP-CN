@@ -3,7 +3,7 @@
 //! 逐项移植 `tools/check_academic.py`：文档级（pubinfo／参考文献节／脚注配对／译注／
 //! 学术工具）与任务级（version_pin／done 步证据／语体留痕）。逐文档并行，按收集序输出。
 
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
@@ -205,19 +205,16 @@ fn fmt_zh(d: (i32, u32, i32)) -> String {
     format!("{} 年 {} 月 {} 日", d.0, d.1, d.2)
 }
 
-fn load_baseline(root: &Path) -> (HashMap<String, serde_json::Value>, Vec<serde_json::Value>) {
+fn load_baseline(root: &Path) -> Result<(HashMap<String, serde_json::Value>, Vec<serde_json::Value>), String> {
     let path = root.join("baseline").join("entries.json");
-    let Some(text) = read_text(&path) else {
-        return (HashMap::new(), Vec::new());
-    };
-    let Ok(data) = serde_json::from_str::<serde_json::Value>(&text) else {
-        return (HashMap::new(), Vec::new());
-    };
-    let records: Vec<serde_json::Value> = data
+    let text = read_text(&path).ok_or_else(|| format!("读 {} 失败（基线台账缺失或不可读）", path.display()))?;
+    let data: serde_json::Value =
+        serde_json::from_str(&text).map_err(|e| format!("{} 非法 JSON: {e}", path.display()))?;
+    let entries = data
         .get("entries")
         .and_then(|v| v.as_array())
-        .map(|a| a.iter().filter(|r| r.is_object()).cloned().collect())
-        .unwrap_or_default();
+        .ok_or_else(|| format!("{} 缺 entries 数组", path.display()))?;
+    let records: Vec<serde_json::Value> = entries.iter().filter(|r| r.is_object()).cloned().collect();
     let mut by_zh = HashMap::new();
     for rec in &records {
         let zh = rec
@@ -231,7 +228,7 @@ fn load_baseline(root: &Path) -> (HashMap<String, serde_json::Value>, Vec<serde_
             by_zh.entry(zh).or_insert_with(|| rec.clone());
         }
     }
-    (by_zh, records)
+    Ok((by_zh, records))
 }
 
 fn resolve_record<'a>(
@@ -932,7 +929,13 @@ fn check_one_doc(
 }
 
 pub fn run(root: &Path, docs: Option<&[String]>, strict: bool) -> Envelope {
-    let (by_zh, records) = load_baseline(root);
+    let (by_zh, records) = match load_baseline(root) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.academic", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_DATA", err)]);
+        }
+    };
     let task_states = load_task_states(root);
     let mut stats = Stats::default();
     let mut hard = Vec::new();
@@ -1228,6 +1231,29 @@ mod tests {
         assert!(strings(&env, "hard").is_empty());
         let env = run(&root, Some(&["argument/no-such.md".into()]), false);
         assert_eq!(env.exit_code, 2);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_or_corrupt_baseline_is_data_error_even_non_strict() {
+        let root = fixture("baseline-missing");
+        fs::remove_file(root.join("baseline/entries.json")).unwrap();
+        let env = run(&root, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA"), "{:?}", env.errors);
+        let _ = fs::remove_dir_all(&root);
+
+        let root = fixture("baseline-corrupt");
+        fs::write(root.join("baseline/entries.json"), "{not json").unwrap();
+        let env = run(&root, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA"), "{:?}", env.errors);
+        let _ = fs::remove_dir_all(&root);
+
+        let root = fixture("baseline-no-entries");
+        fs::write(root.join("baseline/entries.json"), "{\"items\":[]}").unwrap();
+        let env = run(&root, Some(&["argument/alpha-zhang-san.md".into()]), false);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{:?}", env.errors);
         let _ = fs::remove_dir_all(&root);
     }
 

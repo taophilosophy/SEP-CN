@@ -9,6 +9,18 @@ const REQUIRED: [&str; 9] = [
     "id", "std", "current", "watch", "trigger", "action", "owner", "evidence", "checked",
 ];
 
+/// 按 JSON 类型判空：null、空串、空数组、空对象均视为缺值；
+/// 布尔与数字（含 0）是显式值，不算缺。
+fn is_blank(v: &Value) -> bool {
+    match v {
+        Value::Null => true,
+        Value::String(s) => s.trim().is_empty(),
+        Value::Array(a) => a.is_empty(),
+        Value::Object(o) => o.is_empty(),
+        Value::Bool(_) | Value::Number(_) => false,
+    }
+}
+
 fn validate(data: &Value) -> Vec<String> {
     let mut issues = Vec::new();
     if data.get("schema").and_then(|v| v.as_str()) != Some("sep-cn-standard-monitor/1") {
@@ -26,10 +38,7 @@ fn validate(data: &Value) -> Vec<String> {
     for item in &items {
         let iid = item.get("id").and_then(|v| v.as_str()).unwrap_or("?");
         for key in REQUIRED {
-            let present = item
-                .get(key)
-                .map(|v| !v.to_string().trim_matches('"').trim().is_empty())
-                .unwrap_or(false);
+            let present = item.get(key).is_some_and(|v| !is_blank(v));
             if !present {
                 issues.push(format!("{iid} 缺 {key}"));
             }
@@ -123,5 +132,30 @@ mod tests {
     fn empty_items_is_issue() {
         let data = json!({"schema": "sep-cn-standard-monitor/1", "items": []});
         assert!(validate(&data).iter().any(|s| s == "items 为空"));
+    }
+
+    #[test]
+    fn null_and_empty_containers_count_as_missing() {
+        for (key, val) in [
+            ("owner", json!(null)),
+            ("watch", json!([])),
+            ("trigger", json!({})),
+            ("std", json!("  ")),
+        ] {
+            let mut it = item("S1");
+            it.as_object_mut().expect("obj").insert(key.to_string(), val);
+            let data = json!({"schema": "sep-cn-standard-monitor/1", "items": [it]});
+            let issues = validate(&data);
+            assert!(
+                issues.iter().any(|s| s.contains(&format!("缺 {key}"))),
+                "{key} 应判缺值：{issues:?}"
+            );
+        }
+        // 显式数字 0 与布尔是有效值
+        let mut it = item("S1");
+        it["checked"] = json!(0);
+        it["watch"] = json!(false);
+        let data = json!({"schema": "sep-cn-standard-monitor/1", "items": [it]});
+        assert!(validate(&data).is_empty(), "数字 0／布尔不应判缺");
     }
 }

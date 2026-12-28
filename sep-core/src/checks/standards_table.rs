@@ -43,6 +43,25 @@ fn rewrite(text: &str, table: &str) -> Result<String, String> {
     Ok(format!("{head}{BEGIN}\n{table}\n{END}{tail}"))
 }
 
+fn write_atomic(path: &Path, text: &str) -> std::io::Result<()> {
+    let dir = path
+        .parent()
+        .ok_or_else(|| std::io::Error::new(std::io::ErrorKind::InvalidInput, "无父目录"))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("standards");
+    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = dir.join(format!(".{name}.{}.{seq}.tmp", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(e);
+    }
+    if let Err(e) = std::fs::rename(&tmp, path) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(e);
+    }
+    Ok(())
+}
+
 pub fn run(root: &Path, write: bool) -> Envelope {
     let readme = root.join("rules").join("README.md");
     let text = match std::fs::read_to_string(&readme) {
@@ -71,7 +90,7 @@ pub fn run(root: &Path, write: bool) -> Envelope {
     let matches = new_text == text;
     if write
         && !matches
-        && let Err(err) = std::fs::write(&readme, new_text.as_bytes())
+        && let Err(err) = write_atomic(&readme, &new_text)
     {
         return Envelope::new("check.standards-table", crate::EXIT_DATA_ERROR)
             .with_errors(vec![crate::Diagnostic::error("E_WRITE", err.to_string())]);
@@ -161,6 +180,26 @@ mod tests {
         let env3 = run(&root, false);
         assert_eq!(env3.exit_code, EXIT_OK);
         assert_eq!(env3.data["matches"], true);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_atomic_replaces_by_rename_not_in_place() {
+        let root = unique("atomic");
+        fs::create_dir_all(root.join("rules")).expect("rules dir");
+        let path = root.join("rules/README.md");
+        let link = root.join("rules/README.link.md");
+        fs::write(&path, "old").expect("write old");
+        fs::hard_link(&path, &link).expect("hard link");
+        write_atomic(&path, "new").expect("atomic write");
+        assert_eq!(fs::read_to_string(&path).unwrap(), "new");
+        assert_eq!(fs::read_to_string(&link).unwrap(), "old", "原子替换不得原地改旧 inode");
+        let leftovers: Vec<_> = fs::read_dir(root.join("rules"))
+            .unwrap()
+            .filter_map(|e| e.ok())
+            .filter(|e| e.file_name().to_string_lossy().contains(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "不得残留临时文件：{leftovers:?}");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 

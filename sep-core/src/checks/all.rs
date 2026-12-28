@@ -54,7 +54,7 @@ fn jobs() -> Vec<Job> {
         }),
         ("v2-checks", |root| crate::checks::v2::run(root)),
         ("term-concepts", |root| {
-            crate::checks::term_concepts::run(root, None, None, "2026-12-01", false)
+            crate::checks::term_concepts::run(root, None, None, "2026-12-01", true)
         }),
         ("term-anchor", |root| crate::checks::term_anchor::run(root, 2.0)),
         ("citation-overlap", |root| crate::checks::citation_overlap::run(root)),

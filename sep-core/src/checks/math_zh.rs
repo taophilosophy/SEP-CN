@@ -2,7 +2,7 @@
 //! C1–C10 十类；C1–C6/C8 为硬错误，--strict 加 C7/C9，C10 恒告警。
 
 use crate::axis;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -96,21 +96,27 @@ struct Data {
     needs: HashSet<String>,
 }
 
-fn load_data(root: &Path) -> Data {
+fn load_json_file(path: &Path, label: &str) -> Result<Value, String> {
+    let text = axis::read_doc(path).ok_or_else(|| format!("读 {label} 失败：{}", path.display()))?;
+    serde_json::from_str(&text).map_err(|e| format!("{label} 非法 JSON（{}）: {e}", path.display()))
+}
+
+fn load_data(root: &Path) -> Result<Data, String> {
     let names_path = root.join("tools").join("data").join("sep-macro-names.json");
-    let macro_names = axis::read_doc(&names_path)
-        .and_then(|t| serde_json::from_str::<Value>(&t).ok())
-        .unwrap_or(Value::Null);
+    let macro_names = load_json_file(&names_path, "sep-macro-names.json")?;
+    if !macro_names.is_object() {
+        return Err(format!("{} 顶层应为对象", names_path.display()));
+    }
     let v3_path = root.join("tools").join("data").join("mathjax3-macros.json");
-    let needs = axis::read_doc(&v3_path)
-        .and_then(|t| serde_json::from_str::<Value>(&t).ok())
-        .and_then(|v| {
-            v.get("needs_expansion")
-                .and_then(|x| x.as_array())
-                .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
-        })
-        .unwrap_or_default();
-    Data { macro_names, needs }
+    let v3 = load_json_file(&v3_path, "mathjax3-macros.json")?;
+    let needs = v3
+        .get("needs_expansion")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| format!("{} 缺 needs_expansion 数组", v3_path.display()))?
+        .iter()
+        .filter_map(|x| x.as_str().map(|s| s.to_string()))
+        .collect();
+    Ok(Data { macro_names, needs })
 }
 
 fn splitlines_with_pos(text: &str) -> Vec<(usize, String)> {
@@ -265,10 +271,8 @@ fn mask_text_cmds(span: &[char]) -> Vec<char> {
     chars
 }
 
-fn check_file(root: &Path, path: &Path, rel: &str, data: &Data) -> Vec<(usize, &'static str, String)> {
-    let Some(text) = axis::read_doc(path) else {
-        return Vec::new();
-    };
+fn check_file(root: &Path, path: &Path, rel: &str, data: &Data) -> Result<Vec<(usize, &'static str, String)>, String> {
+    let text = axis::read_doc(path).ok_or_else(|| format!("读 {rel} 失败：{}", path.display()))?;
     let slug = path
         .file_stem()
         .map(|x| x.to_string_lossy().to_string())
@@ -394,11 +398,26 @@ fn check_file(root: &Path, path: &Path, rel: &str, data: &Data) -> Vec<(usize, &
         }
         k += 1;
     }
-    let _ = rel;
-    issues
+    let issues = issues
+        .into_iter()
+        .map(|(pos, code, msg)| {
+            let line = chars[..pos.min(chars.len())].iter().filter(|c| **c == '\n').count() + 1;
+            (line, code, msg)
+        })
+        .collect();
+    Ok(issues)
 }
 
-fn iter_targets(root: &Path, paths: &[String], out: &mut Vec<PathBuf>) {
+fn read_dir_paths(dir: &Path) -> Result<Vec<PathBuf>, String> {
+    let mut names = Vec::new();
+    for entry in fs::read_dir(dir).map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))? {
+        names.push(entry.map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))?.path());
+    }
+    names.sort();
+    Ok(names)
+}
+
+fn iter_targets(root: &Path, paths: &[String], out: &mut Vec<PathBuf>) -> Result<(), String> {
     let explicit: Vec<&String> = paths.iter().filter(|p| !p.starts_with('-')).collect();
     if !explicit.is_empty() {
         for p in explicit {
@@ -408,13 +427,12 @@ fn iter_targets(root: &Path, paths: &[String], out: &mut Vec<PathBuf>) {
             } else {
                 root.join(path)
             };
+            if !full.exists() {
+                return Err(format!("目标路径不存在：{p}"));
+            }
             if full.is_dir() {
-                let mut names: Vec<PathBuf> = fs::read_dir(&full)
-                    .map(|r| r.flatten().map(|e| e.path()).collect())
-                    .unwrap_or_default();
-                names.sort();
-                for n in names {
-                    if n.extension().is_some_and(|x| x == "md") {
+                for n in read_dir_paths(&full)? {
+                    if n.is_file() && n.extension().is_some_and(|x| x == "md") {
                         out.push(n);
                     }
                 }
@@ -422,15 +440,12 @@ fn iter_targets(root: &Path, paths: &[String], out: &mut Vec<PathBuf>) {
                 out.push(full);
             }
         }
-        return;
+        return Ok(());
     }
     let zh = root.join("zh");
-    let Ok(entries) = fs::read_dir(&zh) else {
-        return;
-    };
+    let entries = read_dir_paths(&zh)?;
     let mut letters: Vec<PathBuf> = entries
-        .flatten()
-        .map(|e| e.path())
+        .into_iter()
         .filter(|p| {
             p.is_dir()
                 && p.file_name().is_some_and(|n| {
@@ -441,61 +456,86 @@ fn iter_targets(root: &Path, paths: &[String], out: &mut Vec<PathBuf>) {
         .collect();
     letters.sort();
     for d in letters {
-        let mut names: Vec<PathBuf> = fs::read_dir(&d)
-            .map(|r| r.flatten().map(|e| e.path()).collect())
-            .unwrap_or_default();
-        names.sort();
-        for n in names {
-            if n.extension().is_some_and(|x| x == "md") {
+        for n in read_dir_paths(&d)? {
+            if n.is_file() && n.extension().is_some_and(|x| x == "md") {
                 out.push(n);
             }
         }
     }
+    Ok(())
 }
 
 pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
-    let data = load_data(root);
+    // 显式路径先于数据文件校验：路径不存在即输入错误。
+    if let Some(p) = paths.iter().filter(|p| !p.starts_with('-')).find(|p| {
+        let path = Path::new(p.as_str());
+        let full = if path.is_absolute() {
+            path.to_path_buf()
+        } else {
+            root.join(path)
+        };
+        !full.exists()
+    }) {
+        return Envelope::new("check.math-zh", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", format!("目标路径不存在：{p}"))]);
+    }
+    let data = match load_data(root) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.math-zh", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_DATA", err)]);
+        }
+    };
     let mut targets = Vec::new();
-    iter_targets(root, paths, &mut targets);
+    if let Err(err) = iter_targets(root, paths, &mut targets) {
+        return Envelope::new("check.math-zh", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error("E_INPUT", err)]);
+    }
+    if targets.is_empty() {
+        return Envelope::new("check.math-zh", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", "没有可检查的 Markdown 目标")]);
+    }
     let mut hard: HashSet<&str> = ["C1", "C2", "C3", "C4", "C5", "C6", "C8"].into_iter().collect();
     if strict {
         hard.extend(["C7", "C9"]);
     }
-    type FileScan = (String, Vec<(usize, &'static str, String)>, usize);
-    let chars_cache: Vec<FileScan> = targets
-        .iter()
-        .map(|p| {
-            let rel = p
-                .strip_prefix(root)
-                .map(|x| x.to_string_lossy().replace('\\', "/"))
-                .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
-            let text_len = axis::read_doc(p).map(|t| t.chars().count()).unwrap_or(0);
-            let issues = check_file(root, p, &rel, &data);
-            (rel, issues, text_len)
-        })
-        .collect();
+    type FileScan = (String, Vec<(usize, &'static str, String)>);
+    let mut chars_cache: Vec<FileScan> = Vec::new();
+    let mut read_errors: Vec<String> = Vec::new();
+    for p in &targets {
+        let rel = p
+            .strip_prefix(root)
+            .map(|x| x.to_string_lossy().replace('\\', "/"))
+            .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
+        match check_file(root, p, &rel, &data) {
+            Ok(issues) => chars_cache.push((rel, issues)),
+            Err(err) => read_errors.push(err),
+        }
+    }
+    if !read_errors.is_empty() {
+        return Envelope::new("check.math-zh", EXIT_DATA_ERROR).with_errors(
+            read_errors
+                .into_iter()
+                .map(|m| Diagnostic::error("E_READ", m))
+                .collect(),
+        );
+    }
     let mut issues = Vec::new();
     let mut total = 0usize;
     let mut fails = 0usize;
     let mut files = 0usize;
-    for (rel, file_issues, _len) in chars_cache {
+    for (rel, file_issues) in chars_cache {
         if file_issues.is_empty() {
             continue;
         }
         files += 1;
         total += file_issues.len();
         fails += file_issues.iter().filter(|(_, code, _)| hard.contains(code)).count();
-        if let Some(text) = axis::read_doc(&root.join(&rel)) {
-            let chars: Vec<char> = text.chars().collect();
-            for (pos, code, msg) in file_issues {
-                let line = chars[..pos.min(chars.len())].iter().filter(|c| **c == '\n').count() + 1;
-                issues.push(Issue {
-                    path: rel.clone(),
-                    line,
-                    code,
-                    message: msg,
-                });
-            }
+        for (line, code, msg) in file_issues {
+            issues.push(Issue {
+                path: rel.clone(),
+                line,
+                code,
+                message: msg,
+            });
         }
     }
     let report = Report {
@@ -533,13 +573,25 @@ mod tests {
         }
         // C1 的 SEP 宏表按词条 slug 取（`sep-macro-names.json` 的 `action` 键含 amp）。
         fs::write(root.join("action.md"), text).unwrap();
-        let data = load_data(&root);
+        let data = load_data(&root).expect("data");
         let out = check_file(&root, &root.join("action.md"), "action.md", &data)
+            .expect("check")
             .into_iter()
             .map(|(_, rule, _)| rule)
             .collect();
         let _ = fs::remove_dir_all(&root);
         out
+    }
+
+    fn data_root(tag: &str) -> PathBuf {
+        let root = std::env::temp_dir().join(format!("sep-mathzh-data-{}-{tag}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("tools/data")).unwrap();
+        let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap_or(Path::new("."));
+        for name in ["sep-macro-names.json", "mathjax3-macros.json"] {
+            fs::copy(repo.join("tools/data").join(name), root.join("tools/data").join(name)).unwrap();
+        }
+        root
     }
 
     #[test]
@@ -629,5 +681,44 @@ mod tests {
     #[test]
     fn fenced_code_exempt() {
         assert!(codes("fence", "```\n$ x $\n```\n").is_empty());
+    }
+
+    #[test]
+    fn missing_explicit_target_is_input_missing() {
+        let root = data_root("missing-target");
+        let env = run(&root, &["no-such.md".to_string()], false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_INPUT"), "{:?}", env.errors);
+        let env = run(&root, &[], false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "无 zh 目录不得空集假绿");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_or_corrupt_data_is_data_error() {
+        let root = std::env::temp_dir().join(format!("sep-mathzh-nodata-{}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(&root).unwrap();
+        let env = run(&root, &[], false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA"), "{:?}", env.errors);
+        fs::create_dir_all(root.join("tools/data")).unwrap();
+        fs::write(root.join("tools/data/sep-macro-names.json"), "{broken").unwrap();
+        fs::write(root.join("tools/data/mathjax3-macros.json"), "{}").unwrap();
+        let env = run(&root, &[], false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        fs::write(root.join("tools/data/sep-macro-names.json"), "{}").unwrap();
+        let env = run(&root, &[], false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "缺 needs_expansion 不得静默关闭 C1");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn unreadable_doc_is_explicit_error() {
+        let root = data_root("unreadable");
+        let data = load_data(&root).expect("data");
+        let res = check_file(&root, &root.join("gone.md"), "gone.md", &data);
+        assert!(res.is_err(), "读失败必须显式报错：{res:?}");
+        let _ = fs::remove_dir_all(&root);
     }
 }

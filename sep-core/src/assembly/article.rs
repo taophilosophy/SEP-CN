@@ -413,7 +413,8 @@ pub fn build(md_article_html: &str, ledger: &Value) -> Option<String> {
     let mut pre: Vec<String> = Vec::new();
     for b in blocks {
         if title_inner.is_none() && b.starts_with("<h1>") {
-            title_inner = Some(b[4..b.len() - 5].to_string());
+            let inner = b.strip_prefix("<h1>").and_then(|s| s.strip_suffix("</h1>"))?;
+            title_inner = Some(inner.to_string());
             continue;
         }
         if title_inner.is_none() {
@@ -421,7 +422,10 @@ pub fn build(md_article_html: &str, ledger: &Value) -> Option<String> {
             continue;
         }
         if pubinfo.is_none() && b.starts_with("<div id=\"pubinfo\">") {
-            pubinfo = Some(b["<div id=\"pubinfo\"><em>".len()..b.len() - "</em></div>".len()].to_string());
+            let inner = b
+                .strip_prefix("<div id=\"pubinfo\"><em>")
+                .and_then(|s| s.strip_suffix("</em></div>"))?;
+            pubinfo = Some(inner.to_string());
             continue;
         }
         rest.push(b);
@@ -650,9 +654,12 @@ fn match_close(s: &str, start: usize, open: &str, close: &str) -> Option<(usize,
     None
 }
 
+/// 嵌套列表递归深度上限；超限后剥标签扁平化，避免上游深层标签栈溢出（E-19）。
+const MAX_FLAT_LI_DEPTH: usize = 100;
+
 fn flat_li(html: &str) -> Vec<String> {
     let mut out = Vec::new();
-    fn walk(inner: &str, out: &mut Vec<String>) {
+    fn walk(inner: &str, out: &mut Vec<String>, depth: usize) {
         let mut pos = 0usize;
         for m in LI_OPEN_RE.captures_iter(inner) {
             let whole = m.get(0).unwrap();
@@ -680,13 +687,23 @@ fn flat_li(html: &str) -> Vec<String> {
             }
             rest.push(&sub_end[p..]);
             out.push(rest.concat());
-            for k in kids {
-                walk(k, out);
+            if depth >= MAX_FLAT_LI_DEPTH {
+                for k in kids {
+                    let flat = REL_TAG_RE.replace_all(k, " ");
+                    let flat = flat.split_whitespace().collect::<Vec<_>>().join(" ");
+                    if !flat.is_empty() {
+                        out.push(flat);
+                    }
+                }
+            } else {
+                for k in kids {
+                    walk(k, out, depth + 1);
+                }
             }
             pos = nxt;
         }
     }
-    walk(html, &mut out);
+    walk(html, &mut out, 0);
     out
 }
 
@@ -1331,6 +1348,25 @@ mod tests {
     }
 
     #[test]
+    fn flat_li_depth_is_bounded_and_flattened() {
+        let depth = MAX_FLAT_LI_DEPTH + 50;
+        let mut html = String::new();
+        for _ in 0..depth {
+            html.push_str("<ul><li>x");
+        }
+        for _ in 0..depth {
+            html.push_str("</li></ul>");
+        }
+        let out = flat_li(&html);
+        assert!(out.iter().any(|s| s.contains('x')), "超限仍应保留文本");
+        assert!(
+            out.len() <= MAX_FLAT_LI_DEPTH + 2,
+            "嵌套超过深度上限后应扁平化，不得继续递归（got {}）",
+            out.len()
+        );
+    }
+
+    #[test]
     fn heading_id_forms() {
         assert_eq!(heading_tag(2, None, "T"), "<h2>T</h2>");
         assert_eq!(heading_tag(2, Some("Bib"), "T"), "<h2 id=\"Bib\">T</h2>");
@@ -1344,7 +1380,21 @@ mod tests {
         let ledger = serde_json::json!({"hids": [{"id": "h"}], "wrap_width": 0, "ack_div": 1});
         let out = build(html, &ledger).expect("build");
         assert!(out.contains("<h1>Title</h1>"));
+        assert!(out.contains("<div id=\"pubinfo\"><em>First published X</em></div>"));
         assert!(out.contains("<div id=\"main-text\">"));
         assert!(out.contains("<h2 id=\"h\">Sec</h2>"));
+    }
+
+    #[test]
+    fn malformed_h1_or_pubinfo_returns_none_instead_of_panicking() {
+        let ledger = serde_json::json!({"hids": [], "wrap_width": 0, "ack_div": 1});
+        // 裸 <h1>（len=4）与未闭合 <h1>x：旧实现 b[4..b.len()-5] 下溢/越界 panic。
+        assert_eq!(build("<h1>", &ledger), None);
+        assert_eq!(build("<h1>x", &ledger), None);
+        // 未闭合或非 <em> 包裹的 pubinfo 块：旧实现固定前缀/后缀切片 panic。
+        assert_eq!(build("<h1>T</h1>\n<div id=\"pubinfo\">", &ledger), None);
+        assert_eq!(build("<h1>T</h1>\n<div id=\"pubinfo\">x</div>", &ledger), None);
+        // 合法 h1 + pubinfo 仍可构建。
+        assert!(build("<h1>T</h1>\n<div id=\"pubinfo\"><em>P</em></div>", &ledger).is_some());
     }
 }

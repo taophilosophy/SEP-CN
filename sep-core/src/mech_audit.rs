@@ -5,7 +5,7 @@
 //! 只产候选，不作定性；判读须回 html/／en/ 源句比对（ADR-0048）。
 
 use crate::compare::{matching_blocks_autojunk, opcodes_autojunk};
-use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -94,13 +94,23 @@ fn classify(old: &str, new: &str) -> (Option<&'static str>, String) {
     (None, String::new())
 }
 
-fn git(root: &Path, args: &[&str]) -> String {
-    std::process::Command::new("git")
+enum AuditError {
+    NotFound(String),
+    Git(String),
+    Read(String),
+}
+
+fn git(root: &Path, args: &[&str]) -> Result<String, String> {
+    let out = std::process::Command::new("git")
         .args(args)
         .current_dir(root)
         .output()
-        .map(|o| String::from_utf8_lossy(&o.stdout).to_string())
-        .unwrap_or_default()
+        .map_err(|e| format!("git 启动失败（{}）：{e}", args.join(" ")))?;
+    if !out.status.success() {
+        let stderr = String::from_utf8_lossy(&out.stderr);
+        return Err(format!("git {} 退出 {}：{}", args.join(" "), out.status, stderr.trim()));
+    }
+    Ok(String::from_utf8_lossy(&out.stdout).to_string())
 }
 
 fn pairs_from_diff(diff: &str) -> Vec<(String, String)> {
@@ -146,15 +156,15 @@ fn pick_path(files: &str) -> Option<String> {
     fallback
 }
 
-fn audit(root: &Path, slug: &str, since: &str, marker: &str) -> Vec<Value> {
+fn audit(root: &Path, slug: &str, since: &str, marker: &str) -> Result<Vec<Value>, AuditError> {
     let mut spots = Vec::new();
-    let files = git(root, &["ls-files", &format!("**/{slug}.md")]);
+    let files = git(root, &["ls-files", &format!("**/{slug}.md")]).map_err(AuditError::Git)?;
     let Some(path) = pick_path(&files) else {
-        eprintln!("!! {slug}: 未找到词条文件");
-        return spots;
+        return Err(AuditError::NotFound(format!("未找到词条文件：{slug}")));
     };
     let path = path.to_string();
-    let cur_text = std::fs::read_to_string(root.join(&path)).unwrap_or_default();
+    let cur_text =
+        std::fs::read_to_string(root.join(&path)).map_err(|e| AuditError::Read(format!("读 {path} 失败：{e}")))?;
     let cur_lines: Vec<&str> = cur_text.lines().collect();
     let mut log_args: Vec<String> = vec!["log".into(), "--format=%H|%ad|%s".into(), "--date=short".into()];
     if !since.is_empty() {
@@ -163,13 +173,13 @@ fn audit(root: &Path, slug: &str, since: &str, marker: &str) -> Vec<Value> {
     log_args.push("--".into());
     log_args.push(path.clone());
     let args: Vec<&str> = log_args.iter().map(String::as_str).collect();
-    let log = git(root, &args);
+    let log = git(root, &args).map_err(AuditError::Git)?;
     for line in log.lines().filter(|l| !l.is_empty()) {
         let mut parts = line.splitn(3, '|');
         let (Some(sha), Some(date)) = (parts.next(), parts.next()) else {
             continue;
         };
-        let diff = git(root, &["show", "-U0", sha, "--", &path]);
+        let diff = git(root, &["show", "-U0", sha, "--", &path]).map_err(AuditError::Git)?;
         for (old, new) in pairs_from_diff(&diff) {
             if !CJK_RE.is_match(&old) || !CJK_RE.is_match(&new) {
                 continue;
@@ -206,7 +216,7 @@ fn audit(root: &Path, slug: &str, since: &str, marker: &str) -> Vec<Value> {
             }));
         }
     }
-    spots
+    Ok(spots)
 }
 
 fn to_indent1(v: &Value) -> Result<String, String> {
@@ -225,7 +235,20 @@ pub fn run(root: &Path, slugs: &[String], since: &str, marker: &str, out: Option
     }
     let mut spots = Vec::new();
     for slug in slugs {
-        spots.extend(audit(root, slug, since, marker));
+        match audit(root, slug, since, marker) {
+            Ok(found) => spots.extend(found),
+            Err(AuditError::NotFound(msg)) => {
+                return Envelope::new("mech-audit", EXIT_INPUT_MISSING)
+                    .with_errors(vec![Diagnostic::error("E_NO_ENTRY", msg)]);
+            }
+            Err(AuditError::Git(msg)) => {
+                return Envelope::new("mech-audit", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_GIT", msg)]);
+            }
+            Err(AuditError::Read(msg)) => {
+                return Envelope::new("mech-audit", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_READ", msg)]);
+            }
+        }
     }
     let dst: PathBuf = match out {
         Some(p) => {
@@ -392,7 +415,10 @@ mod tests {
         git(&["add", "."]);
         git(&["commit", "-q", "-m", "punct"]);
 
-        let spots = audit(&root, "demo", "", "");
+        let spots = match audit(&root, "demo", "", "") {
+            Ok(v) => v,
+            Err(AuditError::NotFound(e)) | Err(AuditError::Git(e)) | Err(AuditError::Read(e)) => panic!("audit: {e}"),
+        };
         let _ = std::fs::remove_dir_all(&root);
         assert_eq!(spots.len(), 1);
         assert_eq!(spots[0]["cat"], "pure");
@@ -408,5 +434,51 @@ mod tests {
     fn indent1_and_newline() {
         let v = json!([{"a": 1}]);
         assert_eq!(to_indent1(&v).unwrap(), "[\n {\n  \"a\": 1\n }\n]");
+    }
+
+    fn unique_root(tag: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!(
+            "sep-mech-audit-{}-{tag}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        root
+    }
+
+    #[test]
+    fn non_git_directory_is_explicit_error() {
+        let root = unique_root("nogit");
+        std::fs::create_dir_all(root.join("zh/a")).unwrap();
+        std::fs::write(root.join("zh/a/demo.md"), "内容\n").unwrap();
+        let out = root.join("state/out.json");
+        let env = run(&root, &["demo".into()], "", "", Some(out.to_str().unwrap()));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert_eq!(env.errors[0].code, "E_GIT");
+        assert!(!out.exists(), "失败时不得写出空结果");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_slug_is_input_error_not_empty_success() {
+        let root = unique_root("noslug");
+        std::fs::create_dir_all(root.join("zh/a")).unwrap();
+        std::fs::write(root.join("zh/a/other.md"), "内容\n").unwrap();
+        let git = |args: &[&str]| {
+            let out = Command::new("git").args(args).current_dir(&root).output().expect("git");
+            assert!(out.status.success(), "git {args:?}: {out:?}");
+        };
+        git(&["init", "-q"]);
+        git(&["add", "."]);
+        let out = root.join("state/out.json");
+        let env = run(&root, &["demo".into()], "", "", Some(out.to_str().unwrap()));
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert_eq!(env.errors[0].code, "E_NO_ENTRY");
+        assert!(!out.exists(), "无匹配词条不得写空结果");
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

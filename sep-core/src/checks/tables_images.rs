@@ -3,7 +3,7 @@
 //! 默认扫 zh 顶层字母目录译文＋三本根级登记册：表格列数、缺分隔行、学术工具节表格形态、
 //! 单元格填充／全角空格、未译英文散文候选、图片 alt 语言、图片基座与解析。
 //! `--yuanwen` 只扫 en 镜像的列数与解析；`--corpus` 出表格/图片词条并集清单。
-//! 默认告警级（exit 0），`--gate` 只把客观项（img-base／img-resolve）升硬。
+//! 默认告警级（exit 0），`--gate` 只把客观项（img-base／img-resolve／read-error）升硬。
 
 use crate::mech_audit::py_repr;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
@@ -25,7 +25,7 @@ static MATH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\$[^$]*\$").unwr
 static LEAD_PIPE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?:>\s?)?\|").unwrap());
 static LEAD_QUOTE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^>\s?").unwrap());
 
-pub(crate) const HARD_RULES: [&str; 2] = ["img-base", "img-resolve"];
+pub(crate) const HARD_RULES: [&str; 3] = ["img-base", "img-resolve", "read-error"];
 const ROOT_TABLES: [&str; 3] = ["zh/ren-ming-biao.md", "zh/shu-yu-biao.md", "zh/yi-zhe-shuo-ming.md"];
 
 struct TableBlock {
@@ -90,7 +90,19 @@ fn parse_tables(lines: &[&str]) -> Vec<TableBlock> {
             continue;
         }
         if let Some(cap) = H2_RE.captures(line) {
+            // 先关闭当前表块（沿用旧 heading），再更新到新节标题；
+            // 否则紧邻下一 H2 的表格会被错记为下一节标题。
+            if !cur.is_empty() {
+                blocks.push(TableBlock {
+                    start: start.unwrap_or(i + 1),
+                    heading: heading.clone(),
+                    raw: std::mem::take(&mut raw),
+                    rows: std::mem::take(&mut cur),
+                });
+                start = None;
+            }
             heading = cap[1].trim().to_string();
+            continue;
         }
         if TABLE_LINE_RE.is_match(line) {
             if start.is_none() {
@@ -136,8 +148,11 @@ fn sorted_unique(mut v: Vec<usize>) -> Vec<usize> {
 }
 
 pub(crate) fn check_file(path: &Path, yuanwen: bool) -> Vec<(usize, &'static str, String)> {
-    let Ok(text) = std::fs::read_to_string(path) else {
-        return Vec::new();
+    let text = match std::fs::read_to_string(path) {
+        Ok(t) => t,
+        Err(e) => {
+            return vec![(0, "read-error", format!("读文件失败 {}：{e}", path.display()))];
+        }
     };
     let lines: Vec<&str> = text.split('\n').collect();
     let mut issues = Vec::new();
@@ -480,7 +495,7 @@ pub fn run(root: &Path, yuanwen: bool, corpus_out: Option<&str>, gate: bool) -> 
     if gate && hard > 0 {
         env = env.with_errors(vec![Diagnostic::error(
             "E_HARD",
-            format!("{hard} 处客观项（img-base/img-resolve）未通过"),
+            format!("{hard} 处客观项（img-base/img-resolve/read-error）未通过"),
         )]);
     }
     env
@@ -609,6 +624,22 @@ mod tests {
     }
 
     #[test]
+    fn table_block_keeps_heading_when_next_h2_follows() {
+        let text = "## 学术工具\n\n| 甲 | 乙 |\n| --- | --- |\n| 一 | 二 |\n\n## 下一节\n\n| 丙 | 丁 |\n| --- | --- |\n| 三 | 四 |\n";
+        let lines: Vec<&str> = text.split('\n').collect();
+        let blocks = parse_tables(&lines);
+        assert_eq!(blocks.len(), 2);
+        assert_eq!(
+            blocks[0].heading, "学术工具",
+            "表块 heading 被下一 H2 覆盖：{:?}",
+            blocks[0].heading
+        );
+        assert_eq!(blocks[1].heading, "下一节");
+        // 紧邻下一 H2 的表格仍按原节过闸
+        assert!(rules_of("heading-next-h2", text).contains(&"academic-table"));
+    }
+
+    #[test]
     fn table_english_cell_candidate() {
         let text = "| Term | Definition |\n| --- | --- |\n| one two three four | five six seven eight |\n";
         assert!(rules_of("en-prose", text).contains(&"table-en-prose"));
@@ -690,5 +721,16 @@ mod tests {
     fn image_resolve_ok() {
         let rules = image_rules("resolve-ok", "![图](../assets/x.png)\n", true);
         assert!(!rules.contains(&"img-resolve"), "{rules:?}");
+    }
+
+    #[test]
+    fn unreadable_file_is_reported_not_silently_clean() {
+        let tree = TempTree::new("unreadable");
+        let missing = tree.root.join("zh/a/missing.md");
+        let issues = check_file(&missing, false);
+        assert_eq!(issues.len(), 1, "{issues:?}");
+        assert_eq!(issues[0].1, "read-error");
+        assert!(issues[0].2.contains("missing.md"), "{:?}", issues[0]);
+        assert!(HARD_RULES.contains(&"read-error"), "read-error 须进硬规则");
     }
 }

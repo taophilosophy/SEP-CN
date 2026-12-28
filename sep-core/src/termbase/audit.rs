@@ -7,7 +7,7 @@
 use super::coverage::translations;
 use super::fold::norm_key_quote;
 use crate::checks::terms::registry_rows;
-use crate::{EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Map, Value, json};
 use std::collections::HashSet;
@@ -239,11 +239,22 @@ fn to_indent1<T: serde::Serialize>(v: &T) -> String {
     String::from_utf8(buf).expect("utf8")
 }
 
-fn write_atomic(path: &Path, content: &str) {
-    let tmp = path.with_file_name(format!(".audit-{}.tmp", std::process::id()));
-    if std::fs::write(&tmp, content).is_ok() {
-        let _ = std::fs::rename(&tmp, path);
+fn write_atomic(path: &Path, content: &str) -> Result<(), String> {
+    let name = path
+        .file_name()
+        .map(|n| n.to_string_lossy().to_string())
+        .unwrap_or_else(|| "audit".to_string());
+    let tmp = path.with_file_name(format!(".{name}.{}.tmp", std::process::id()));
+    std::fs::write(&tmp, content).map_err(|e| format!("写临时文件 {} 失败: {e}", tmp.display()))?;
+    if let Err(e) = std::fs::rename(&tmp, path) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("替换 {} 失败: {e}", path.display()));
     }
+    let back = std::fs::read_to_string(path).map_err(|e| format!("回读 {} 失败: {e}", path.display()))?;
+    if back != content {
+        return Err(format!("回读校验失败：{}", path.display()));
+    }
+    Ok(())
 }
 
 fn rel_display(root: &Path, p: &Path) -> String {
@@ -404,19 +415,26 @@ pub fn run(
     let md = format!("{}\n", lines.join("\n"));
     let md_path = out_dir.join(format!("audit-{today}.md"));
     let js_path = out_dir.join(format!("audit-{today}.json"));
-    // dry-run：只报告不落盘（073-A3.1）；输出路径字段置 null 以保确定性
-    if !dry_run {
-        let _ = std::fs::create_dir_all(&out_dir);
-        write_atomic(&md_path, &md);
-    }
     let payload = json!({
         "date": today,
         "providers": providers,
         "counts": Value::Object(counts.clone()),
         "results": results,
     });
+    // dry-run：只报告不落盘（073-A3.1）；输出路径字段置 null 以保确定性
     if !dry_run {
-        write_atomic(&js_path, &to_indent1(&payload));
+        if let Err(e) = std::fs::create_dir_all(&out_dir) {
+            return Envelope::new("termbase.audit", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("建目录 {} 失败: {e}", out_dir.display()),
+            )]);
+        }
+        if let Err(e) = write_atomic(&md_path, &md) {
+            return Envelope::new("termbase.audit", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_WRITE", e)]);
+        }
+        if let Err(e) = write_atomic(&js_path, &to_indent1(&payload)) {
+            return Envelope::new("termbase.audit", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_WRITE", e)]);
+        }
     }
     let mut sorted: Vec<(&String, &Value)> = counts.iter().collect();
     sorted.sort_by_key(|(k, _)| k.as_str());
@@ -593,6 +611,36 @@ mod tests {
             root.join(format!("specs/008-terminology-campaign/results/audit-{today}.md"))
                 .is_file()
         );
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_write_failure_as_data_error() {
+        let root = unique("writefail");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| supervenience | — | 随附性 | a/demo | ADR | 2026-12-01 |\n",
+        );
+        write(&root, "zh/ren-ming-biao.md", "");
+        // out_dir 指向普通文件，建目录必然失败
+        write(&root, "blocked", "not a directory");
+        let env = run(&root, None, None, None, Some("blocked"), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert_eq!(env.errors[0].code, "E_WRITE");
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_atomic_propagates_rename_failure_and_cleans_tmp() {
+        let root = unique("atomic");
+        std::fs::create_dir_all(&root).expect("mkdir");
+        let target = root.join("audit.md");
+        std::fs::create_dir_all(&target).expect("target dir");
+        let err = write_atomic(&target, "内容").expect_err("rename 到目录应失败");
+        assert!(err.contains("替换"), "{err}");
+        let tmp = root.join(format!(".audit.md.{}.tmp", std::process::id()));
+        assert!(!tmp.exists(), "失败后不得残留临时文件");
         std::fs::remove_dir_all(&root).expect("cleanup");
     }
 }

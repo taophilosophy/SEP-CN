@@ -24,7 +24,8 @@ pub fn table_spans(s: &str) -> Vec<(usize, usize)> {
             stack.push(m.start());
         }
     }
-    for st in stack {
+    // 未闭合表只保留最外层（栈底最早起点）到文末，避免多个未闭合嵌套表生成重叠区间。
+    if let Some(st) = stack.first().copied() {
         spans.push((st, s.len()));
     }
     spans.sort();
@@ -34,12 +35,21 @@ pub fn table_spans(s: &str) -> Vec<(usize, usize)> {
 /// 本层内的嵌套表 → `\x06T<k>\x06` 占位；返回 (文本, 内层原文，文档序)。
 pub fn stash_nested(inner: &str) -> (String, Vec<String>) {
     let spans = table_spans(inner);
-    let store: Vec<String> = spans.iter().map(|(st, en)| inner[*st..*en].to_string()).collect();
-    let mut out = inner.to_string();
-    for k in (0..spans.len()).rev() {
-        let (st, en) = spans[k];
-        out = format!("{}\x06T{k}\x06{}", &out[..st], &out[en..]);
+    let mut store: Vec<String> = Vec::with_capacity(spans.len());
+    let mut out = String::with_capacity(inner.len());
+    let mut prev = 0usize;
+    // 按文档序切分重建，不再逆序原地替换（避免偏移在替换后失效）。
+    for (st, en) in spans {
+        if st < prev || en < st || en > inner.len() || !inner.is_char_boundary(st) || !inner.is_char_boundary(en) {
+            continue;
+        }
+        out.push_str(&inner[prev..st]);
+        let k = store.len();
+        out.push_str(&format!("\x06T{k}\x06"));
+        store.push(inner[st..en].to_string());
+        prev = en;
     }
+    out.push_str(&inner[prev..]);
     (out, store)
 }
 
@@ -59,5 +69,32 @@ mod tests {
     fn comments_do_not_unbalance() {
         let s = "<!--<table>--><table><tr><td>x</td></tr></table>";
         assert_eq!(table_spans(s).len(), 1);
+    }
+
+    #[test]
+    fn unclosed_nested_tables_are_disjoint_and_stash_safe() {
+        let cases: [(&str, Vec<(usize, usize)>); 4] = [
+            ("<table><table>", vec![(0, 14)]),
+            ("<table><table><table>", vec![(0, 21)]),
+            ("<table></table><table><table>", vec![(0, 15), (15, 29)]),
+            ("<table><table></table>", vec![(0, 22)]),
+        ];
+        for (s, want) in cases {
+            let spans = table_spans(s);
+            assert_eq!(spans, want, "input={s}");
+            for w in spans.windows(2) {
+                assert!(w[0].1 <= w[1].0, "区间重叠：{spans:?}");
+            }
+        }
+        let (out, store) = stash_nested("<table><table>");
+        assert_eq!(out, "\x06T0\x06");
+        assert_eq!(store, vec!["<table><table>".to_string()]);
+    }
+
+    #[test]
+    fn stash_nested_keeps_sibling_tables_in_document_order() {
+        let (out, store) = stash_nested("<table>a</table><table>b</table>");
+        assert_eq!(out, "\x06T0\x06\x06T1\x06");
+        assert_eq!(store, vec!["<table>a</table>", "<table>b</table>"]);
     }
 }

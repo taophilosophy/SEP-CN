@@ -267,15 +267,24 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
         Command::Task { command } => {
             let ctx = crate::task::Ctx::new(root);
             // 1.3 门（073-A2.5b）：reopen 仅上游同步分支复检 en 件。
-            let (reopen_en_slug, reopen_gate) = match &command {
-                TaskCommand::Reopen {
-                    slug,
-                    upstream_sync: true,
-                    en_lint_gate,
-                    ..
-                } => (Some(slug.clone()), *en_lint_gate),
-                _ => (None, false),
-            };
+            // 073-K3 D-10：门禁前移到状态变更之前；红时零副作用返回并保留 gate 明细。
+            let mut reopen_gate_report: Option<serde_json::Value> = None;
+            if let TaskCommand::Reopen {
+                slug,
+                upstream_sync: true,
+                en_lint_gate,
+                ..
+            } = &command
+            {
+                let gate = crate::checks::en_lint::lint_slugs(root, std::slice::from_ref(slug), *en_lint_gate);
+                let gate_failed = *en_lint_gate && gate.get("status").and_then(|x| x.as_str()) == Some("fail");
+                if gate_failed {
+                    return Envelope::new("task", 3)
+                        .with_errors(vec![Diagnostic::error("E_EN_LINT", "en lint 未通过（--en-lint-gate）")])
+                        .with_data(json!({"en_gate": gate}));
+                }
+                reopen_gate_report = Some(gate);
+            }
             let mut out = match command {
                 TaskCommand::Show { slug } => crate::task::show(&ctx, &slug),
                 TaskCommand::Plan => crate::task::plan(&ctx),
@@ -383,18 +392,12 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                 }
                 TaskCommand::BackfillFields { go, drop_legacy } => crate::task::backfill_fields(root, go, drop_legacy),
             };
-            // 1.3 门：默认只报告；`--en-lint-gate` 且红 → 退出码 3（Precondition 档）。
-            let mut gate_failed = false;
-            if let (Some(slug), Ok(v)) = (reopen_en_slug, out.as_mut())
+            if let (Some(gate), Ok(v)) = (reopen_gate_report, out.as_mut())
                 && let Some(obj) = v.as_object_mut()
             {
-                let gate = crate::checks::en_lint::lint_slugs(root, &[slug], reopen_gate);
-                gate_failed = reopen_gate && gate.get("status").and_then(|x| x.as_str()) == Some("fail");
                 obj.insert("en_gate".to_string(), gate);
             }
             match out {
-                Ok(_) if gate_failed => Envelope::new("task", 3)
-                    .with_errors(vec![Diagnostic::error("E_EN_LINT", "en lint 未通过（--en-lint-gate）")]),
                 Ok(v) => Envelope::new("task", EXIT_OK).with_data(v),
                 Err(e) => {
                     Envelope::new("task", e.exit_code()).with_errors(vec![Diagnostic::error("E_TASK", e.message)])
@@ -532,6 +535,56 @@ mod tests {
         let env = run(&["check", "summary"], &root);
         assert_eq!(env.command, "internal");
         assert!(env.errors.iter().any(|e| e.code == "E_DOMAIN"));
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn reopen_en_lint_gate_fails_before_task_mutation() {
+        let root = unique("reopen-gate");
+        std::fs::create_dir_all(root.join("rules")).unwrap();
+        std::fs::create_dir_all(root.join("en/a")).unwrap();
+        std::fs::create_dir_all(root.join("tasks/x")).unwrap();
+        std::fs::write(
+            root.join("rules/naming.json"),
+            r#"{"nodes":[{"identifier":"rv-01","state":"rv-01_checked"}],"state_aliases":{}}"#,
+        )
+        .unwrap();
+        // 脏 en 件（MD004 短横列表 + MD022 标题下无空行）→ en lint 红
+        std::fs::write(root.join("en/a/x.md"), "# X\n\n- 甲\n").unwrap();
+        let task = json!({
+            "slug": "x",
+            "kind": "retranslate",
+            "state": "rv-01_checked",
+            "steps": [],
+            "blockers": []
+        });
+        std::fs::write(
+            root.join("tasks/x/x.json"),
+            serde_json::to_string_pretty(&task).unwrap() + "\n",
+        )
+        .unwrap();
+        let env = run(
+            &[
+                "task",
+                "reopen",
+                "x",
+                "--reason",
+                "上游修订",
+                "--upstream-sync",
+                "--en-lint-gate",
+            ],
+            &root,
+        );
+        assert_eq!(env.exit_code, 3, "{:?}", env.data);
+        assert_eq!(env.data["en_gate"]["status"], "fail", "{:?}", env.data);
+        let after: serde_json::Value =
+            serde_json::from_str(&std::fs::read_to_string(root.join("tasks/x/x.json")).unwrap()).unwrap();
+        assert_eq!(after["state"], "rv-01_checked", "门禁红不得改状态: {after}");
+        assert!(
+            after["steps"].as_array().is_some_and(|a| a.is_empty()),
+            "门禁红不得追加 steps: {after}"
+        );
+        assert!(!root.join("journal/x/x.ndjson").exists(), "门禁红不得写 journal");
         std::fs::remove_dir_all(&root).ok();
     }
 }

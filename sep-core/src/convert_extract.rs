@@ -3,7 +3,7 @@
 //! 判据：块渲染文本与 Python 版逐字节一致；输出 JSON 字段同构。
 
 use crate::parser;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::fs;
@@ -100,11 +100,85 @@ fn abs(root: &Path, rel: &str) -> PathBuf {
     fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf()).join(rel)
 }
 
+/// 输出路径必须落在仓库根内；不存在的结果文件按最近的已存在祖先 canonicalize 后判定。
+fn confine_output(root_canon: &Path, path: &Path) -> Result<PathBuf, String> {
+    if path.components().any(|c| matches!(c, std::path::Component::ParentDir)) {
+        return Err(format!("输出路径越界（不得含 ..）：{}", path.display()));
+    }
+    let mut probe = path.to_path_buf();
+    let mut suffix: Vec<std::ffi::OsString> = Vec::new();
+    loop {
+        if probe.exists() {
+            let canon = probe
+                .canonicalize()
+                .map_err(|e| format!("输出路径不可解析：{}（{e}）", path.display()))?;
+            if !canon.starts_with(root_canon) {
+                return Err(format!("输出路径越界（须在仓库根内）：{}", path.display()));
+            }
+            let mut out = canon;
+            for part in suffix.iter().rev() {
+                out.push(part);
+            }
+            return Ok(out);
+        }
+        match (probe.file_name(), probe.parent()) {
+            (Some(name), Some(parent)) => {
+                suffix.push(name.to_os_string());
+                probe = parent.to_path_buf();
+            }
+            _ => return Err(format!("输出路径不可解析：{}", path.display())),
+        }
+    }
+}
+
 pub fn extract(root: &Path, slugs: &[String], to: Option<&str>) -> Envelope {
+    if let Some(bad) = slugs.iter().find(|s| !crate::slug::is_valid(s)) {
+        return Envelope::new("convert.extract", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_SLUG",
+            format!("非法 slug: {bad:?}（仅 ASCII 字母数字、-、_，非空且不以 - 开头）"),
+        )]);
+    }
+    let root_canon = match fs::canonicalize(root) {
+        Ok(p) => p,
+        Err(e) => {
+            return Envelope::new("convert.extract", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_EXTRACT",
+                format!("仓库根不可解析：{}（{e}）", root.display()),
+            )]);
+        }
+    };
+    let out_to: Option<PathBuf> = match to {
+        Some(p) => {
+            let raw = Path::new(p);
+            let candidate = if raw.is_absolute() {
+                raw.to_path_buf()
+            } else {
+                root.join(raw)
+            };
+            match confine_output(&root_canon, &candidate) {
+                Ok(v) => Some(v),
+                Err(err) => {
+                    return Envelope::new("convert.extract", EXIT_DATA_ERROR)
+                        .with_errors(vec![Diagnostic::error("E_EXTRACT", err)]);
+                }
+            }
+        }
+        None => None,
+    };
     let mut results = Vec::new();
     let mut failed = false;
     for slug in slugs {
         let src = root.join("html").join(slug).join("index.html");
+        if let Ok(canon) = src.canonicalize()
+            && !canon.starts_with(&root_canon)
+        {
+            failed = true;
+            results.push(json!({
+                "slug": slug,
+                "error": format!("source 越界（须在仓库根内）: {}", src.display()),
+            }));
+            continue;
+        }
         let html = match fs::read_to_string(&src) {
             Ok(h) => h,
             Err(_) => {
@@ -129,8 +203,8 @@ pub fn extract(root: &Path, slugs: &[String], to: Option<&str>) -> Envelope {
         };
         let entry = parser::parse_entry(&html);
         let text = render_blocks(&entry);
-        let out = match to {
-            Some(p) => PathBuf::from(p),
+        let out = match &out_to {
+            Some(p) => p.clone(),
             None => root.join("html").join(format!("{slug}.txt")),
         };
         if let Err(err) = fs::write(&out, &text) {
@@ -212,5 +286,54 @@ mod tests {
         let out = render_blocks(&entry);
         assert!(!out.contains("&mdash;"), "实体未解码");
         assert!(out.contains("\\("), "数学定界符丢失");
+    }
+
+    fn extract_root(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-extract-{}-{tag}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("html/alpha")).expect("mkdir");
+        fs::write(root.join("html/alpha/index.html"), fixture("entry-quine.html")).expect("write");
+        root
+    }
+
+    #[test]
+    fn extract_rejects_invalid_slug_before_path_use() {
+        let root = extract_root("badslug");
+        for bad in ["../x", "a/b", "a\\b", "-lead", "", "a.b", "/tmp/x"] {
+            let env = extract(&root, &[bad.to_string()], None);
+            assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "slug {bad:?}");
+            assert_eq!(env.errors[0].code, "E_SLUG", "slug {bad:?}");
+        }
+        assert!(!root.join("html/x.txt").exists());
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn extract_confines_output_paths_to_root() {
+        let root = extract_root("confine");
+        // 默认输出固定在 html/<slug>.txt
+        let env = extract(&root, &["alpha".to_string()], None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(root.join("html/alpha.txt").is_file());
+        // 相对 --to 以仓库根为基座
+        let env = extract(&root, &["alpha".to_string()], Some("out-alpha.txt"));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(root.join("out-alpha.txt").is_file());
+        // 越界（..、绝对路径指向仓库外）一律拒绝且不落盘
+        let outside = std::env::temp_dir().join(format!("sep-extract-outside-{}.txt", std::process::id()));
+        let _ = fs::remove_file(&outside);
+        let env = extract(&root, &["alpha".to_string()], Some(outside.to_str().expect("utf8")));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(env.errors[0].message.contains("越界"), "{:?}", env.errors);
+        assert!(!outside.exists());
+        let env = extract(&root, &["alpha".to_string()], Some("../escape.txt"));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert!(env.errors[0].message.contains("越界"), "{:?}", env.errors);
+        assert!(!root.join("escape.txt").exists());
+        let _ = fs::remove_dir_all(&root);
     }
 }

@@ -188,9 +188,10 @@ fn tokenize(html: &str) -> Vec<Token> {
         i = (j + 1).min(n);
         if tag_l == "script" || tag_l == "style" {
             let needle = format!("</{tag_l}");
-            let lower: String = chars[i..].iter().collect::<String>().to_lowercase();
+            // 逐字符 ASCII 小写以保持与原文 1:1 的字符数（`to_lowercase` 对个别字符会扩增）。
+            let lower: String = chars[i..].iter().map(|c| c.to_ascii_lowercase()).collect();
             if let Some(pos) = lower.find(&needle) {
-                let end_start = i + lower[..pos].chars().count();
+                let end_start = (i + lower[..pos].chars().count()).min(n);
                 let text: String = chars[i..end_start].iter().collect();
                 out.push(Token {
                     tag: String::new(),
@@ -779,6 +780,27 @@ pub fn parse_catalog_full(html_text: &str) -> Value {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn script_and_style_end_tag_scan_keeps_original_offsets() {
+        for tag in ["script", "style"] {
+            let payload = "İ".repeat(10);
+            let html = format!("<{tag}>{payload}</{tag}><p>ok</p>");
+            let tokens = tokenize(&html);
+            assert!(
+                tokens.iter().any(|t| t.data.as_deref() == Some(payload.as_str())),
+                "{tag}: 文本块应原样保留: {tokens:?}"
+            );
+            assert!(
+                tokens.iter().any(|t| t.tag == tag && t.end),
+                "{tag}: 应产出结束标签: {tokens:?}"
+            );
+            assert!(
+                tokens.iter().any(|t| t.data.as_deref() == Some("ok")),
+                "{tag}: 结束标签后文本应继续解析: {tokens:?}"
+            );
+        }
+    }
 
     #[test]
     fn parse_archinfo_pending_after_freeze() {

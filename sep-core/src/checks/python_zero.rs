@@ -145,9 +145,7 @@ fn evaluate(root: &Path, tracked: &[String], frozen: &BTreeSet<String>) -> Resul
         if !is_active_doc(p) {
             continue;
         }
-        let Ok(text) = fs::read_to_string(root.join(p)) else {
-            continue;
-        };
+        let text = fs::read_to_string(root.join(p)).map_err(|e| format!("读取活跃文档失败：{p}（{e}）"))?;
         for h in scan_text_hits(&text) {
             hits.push(json!({"path": p, "hit": h}));
         }
@@ -323,5 +321,15 @@ mod tests {
         assert!(!scan_text_hits("uv run --with typst python x.py").is_empty());
         assert!(scan_text_hits("sfp sep check terms").is_empty());
         assert!(scan_text_hits("历史 `tools/old.py` 已退役").is_empty());
+    }
+
+    #[test]
+    fn unreadable_active_doc_is_error_not_skip() {
+        let root = tmp("unreadable");
+        let frozen = BTreeSet::new();
+        let tracked = vec!["rules/missing.md".to_string()];
+        let err = evaluate(&root, &tracked, &frozen).expect_err("缺活跃文档应显式报错，不得静默跳过");
+        assert!(err.contains("rules/missing.md"), "{err}");
+        let _ = fs::remove_dir_all(&root);
     }
 }
