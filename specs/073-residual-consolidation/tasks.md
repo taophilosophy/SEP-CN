@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 97）
+# 073 任务清单（勾选摘要，rev 98）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -272,7 +272,7 @@
 
 > 来源：`specs/085-full-audit-quality-hardening/spec.md`（状态“已移交 073”）。移交前已完成：CI 拆 fmt 独立 job、golden 回放入 CI、golden `retired` 机制与 4 例显式退役、测试密封化（`results/085-handover-2026-12-25.md`）。本组只承接移交时未动的三块；任务定义与验收以任务书 §14 为准。
 
-- [ ] K1 全量审计 findings 清单：`sep-core` 全部源码与 CI 工作流、供应链配置、规则与机器事实源一致性；逐条可回源到 `file:line` 并定性（`CONFIRMED_DEFECT`／`ACCEPTED_RISK`／`FALSE_POSITIVE`／`FIXED`）
+- [x] K1 全量审计 findings 清单：`sep-core` 全部源码与 CI 工作流、供应链配置、规则与机器事实源一致性；逐条可回源到 `file:line` 并定性（`CONFIRMED_DEFECT`／`ACCEPTED_RISK`／`FALSE_POSITIVE`／`FIXED`）——**完成（2026-12-28）**：多子代理 5 切片只读初审＋主代理合并校验；219 条（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）；证据 `results/k1-findings.tsv`、`results/k1-report.md`
 - [x] K2 行覆盖升门：本地与 CI 均 ≥80%，再按 `specs/080` §4 连续两次 CI 绿后上调 `.github/workflows/rust.yml` 的 `--fail-under-lines`（现 70，2026-12-25 由 60 上调）——**完成**（2026-12-27）：本地 80.67%（71,202 行／未覆盖 13,760）、CI 80.48%（run `52114625350`／`52118648580` 两次连续绿），门限 70→80（证据 `results/k2-coverage.md`）
 - [ ] K3 剩余缺陷修复：K1 确认的功能、安全与原生工程缺陷逐处“修前红、修后绿”回归测试（含可触达 `panic`／`unwrap`、静默兜底、硬编码、路径穿越、SSRF、非原子写盘、资源无上限）
 
@@ -294,8 +294,8 @@
 | H | 4 | 3 | 1 |
 | I | 35 | 4 | 31 |
 | Z | 8 | 0 | 8 |
-| K | 3 | 1 | 2 |
-| 合计（含 K） | 124 | 79 | 45 |
+| K | 3 | 2 | 1 |
+| 合计（含 K） | 124 | 80 | 44 |
 | J（083 并入执行；不计入执行单元） | 195 | 4 | 191 |
 
 > 2026-12-27 rev 85（用户裁定记账三项）：① **K 组入册**——085 移交时未动的三块（K1 审计 findings 清单、K2 覆盖率升 ≥80% 并升门、K3 缺陷修复）计入执行单元，合计 **124 单元／77 完成／47 剩余**（剩余 47＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋K 3＋Z 8）；任务书 rev 39 增 §14。② **J 组计数校正**——4 条葡文已于 2026-12-25 完成（全段通读、349 条 issues 已并入 `ref-errata.tsv`）而清单未勾，未完成由 195 校正为 **191**，册分布改 41 册／187 条／53,518 段，083 `tasks.md` 同步补勾。③ 复核记录与执行记录落盘（`results/073-review-2026-12-26.md`、`execution-log/2026-12-27.md`）。
@@ -311,6 +311,7 @@
 > 2026-12-28 rev 95（E2 b6）：按 freq 降序第 341–410 条共 70 条：new 3（De l’Esprit、War and Peace、Muqaddimah）、existing 10、deferred 57；TBX 10,068→10,071；概念层 +3 行；`pool-l3.tsv` 计数 755／19,235／150；池 new 56,759→56,689（L3 19,730；queued 3,523）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b6.json`；计数不变（124／78／46）。
 > 2026-12-28 rev 96（复核补遗）：`results/073-review-2026-12-28.md` 独立复算 K2 与 E2 b1–b6（410 行，new 41／existing 60／deferred 309；TBX 10,071；池 new 56,689，L3 19,730；pool-l3 755／19,235／150），补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口，并补记任务书 rev 41／`spec.md` rev 7／`e2-l3-report.md`／076 执行日志；计数不变（124／78／46）。
 > 2026-12-28 rev 97（E2 L3 收口）：余 755 条经 b7–b14 由多子代理只读切片初裁、主代理逐条复核并归并重复（尚书 4→1、双论 2→1、清净道论 2→1、论创世 2→1、实体与功能 2→1）：new 146／existing 87／deferred 522（去重后）；E2 累计 b1–b14：new 187／existing 147／deferred 831，1,165 条全部裁定；TBX 10,030→10,217（概念层 +188 行）；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` new 55,934（L3 18,975／queued 2,768）；E2 勾选完成，E 组 4／5，合计 **124 单元／79 完成／45 剩余**（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b7..b14.json`。
+> 2026-12-28 rev 98（K1 收口）：K1 全量审计 findings 清单完成——5 只读切片（A checks a–l 30 条／B checks m–z＋golden 74／C termbase 数据线 57／D fetch／task／cli 35／E assembly／yuanwen／CI 配置 23），合计 **219 条**（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5），逐条 file:line（`results/k1-findings.tsv`、`results/k1-report.md`）；K1 勾选完成，K 组 2／3，合计 **124 单元／80 完成／44 剩余**（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；K3 待执行。
 
 > 2026-12-26 归一化核定（rev 83）：计数 **121 单元／77 完成／44 剩余**（上一口径 rev 82 为 119／75／44）。**变更说明**：A 节实有 47 条勾选项，而原 §11 只承认 45 条（A 组 43＋单列 A0.0／A0.0b），差 2 条为 **A2.3c**（HTML 纯度 113 处修复）与 **A2.3e**（英文页源文定界符补遗）；二者均为实际完成的独立单元，故按事实入册：A 组 43→45、A2 12→14、合计 119→121、完成 75→77，**剩余 44 不变**。此项修正使“勾选数 77”与“完成数 77”一致（此前 77 vs 75 的差即源于此）。
 >
