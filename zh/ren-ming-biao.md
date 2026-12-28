@@ -1830,8 +1830,8 @@
 | Guzman, Juan Carlos | — | Juan Carlos Guzman（无通行汉名，保留英文原名） | — | — | logic-linear | 无通行汉名，保留英文原名；凭证 2026-11-10 | 2026-11-09 |
 | Gyekye, Kwame | — | 夸梅·吉耶凯 | 加纳 | 1939–2019 | african-ethics | 学界通行音译（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1194847978（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Gyeltsapjé | — | 贾曹杰·达玛仁钦 | 西藏（后藏） | 1364–1432 | epistemology-language-tibetan | 佛学界通行（rGyal tshab rje）。生卒/籍属查证 2026-11-22：Treasury of Lives 与 Encyclopedia of Buddhism 作 1364–1432，生于卫藏（Tsang），宗喀巴弟子、首任甘丹赤巴 | 2026-11-22 |
-
 | Gautama(正理) | गौतम | 乔答摩（正理） | 古印度／正理派 | 约 2 世纪 | jaina-philosophy | 梵音自拟（《逻辑经》作者；与悉达多·乔达摩、因陀罗菩提·乔答摩分立） | 2026-12-05 |
+
 ## H
 
 | 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -2151,8 +2151,8 @@
 | Hyman Minsky | — | 海曼·明斯基 | 美国／经济学 | 1919–1996 | luxemburg | 学界通行汉译（金融不稳定假说）；籍属/生卒联网查证：GND 规范标目 gnd 119125536（2026-11-14 查，凭证 verify-2026-11-14-gnd-l.tsv）；审定库无相关命中（termonline-all 凭证 2026-11-14） | 2026-11-14 |
 | Hypatia | — | 希帕提娅 | 拜占庭（亚历山大里亚） | 约360–415 | wisdom-analytic | 学界通行汉译（亚历山大里亚数学家）；凭证 2026-11-07；籍属/生卒联网查证：Wikidata Q11903（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Hyppolite, Jean | — | 让·伊波利特 | 法国 | 1907–1968 | ricoeur | 学界通行汉译（黑格尔研究，利科在斯特拉斯堡的前任）；凭证 2026-11-11 | 2026-11-11 |
-
 | Hipparchus(毕达哥拉斯派) | Ἵππαρχος | 希帕尔科斯 | 古希腊／毕达哥拉斯派 | 约前 4 世纪 | bessarion | 本词条首译（吕西斯书信受信人；与天文学家希帕恰斯 Hipparchus of Nicaea 异人分立）；凭证 2026-11-12 | 2026-12-05 |
+
 ## I
 
 | 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4418,8 +4418,8 @@
 | Szilágyi, K. | K. Szilágyi | K. 西拉吉（首现括注 Szilágyi） | — | — | abraham-daud | 匈牙利语通行音译；审定库无相关命中（termonline-standard 匿名通道，2026-11-01） | 2026-11-01 |
 | Sztejnbarg, Dina | — | Dina Sztejnbarg（无通行汉名，保留英文原名） | 波兰 | 1901–1997 | lvov-warsaw | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q11719826（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Słupecki, Jerzy | — | Jerzy Słupecki（无通行汉名，保留英文原名） | 波兰 | 1904–1987 | lvov-warsaw | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1067943757（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
-
 | Samantabhadra(耆那) | समन्तभद्र | 萨曼塔巴德拉 | 印度（耆那教） | 530–590 | jayaraasi | 梵音自拟；与佛教“普贤”别，故不取普贤；生卒据 SEP 原文 en/jaina-philosophy 括注：原文括注 530–590 CE（Digambara 作者）（2026-11-22 回读，凭证 en-harvest-2026-11-22.tsv）。籍属查证 2026-11-22：耆那教论师 | 2026-12-05 |
+
 ## T
 
 | 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
@@ -4713,8 +4713,8 @@
 | Vossius, Gerardus (Vos, Gerrit Janszoon) | — | 福修斯（赫里特·扬松·福斯） | 荷兰／古典学者 | 1577–1649 | johann-sturm | 学界通行汉译（Vossius 为拉丁名）；凭证 2026-11-10 | 2026-11-10 |
 | Vyāsa | व्यास | 毗耶娑 | 古印度／《瑜伽经》注释者 | 约 5–6 世纪 | concept-emotion-india | 学界通行汉译（Yoga-bhāṣya 作者）；凭证 2026-11-12 concept-emotion-india r2 | 2026-11-12 |
 | Vygotsky, Lev | — | 列夫·维果茨基 | 苏联 | 1896–1934 | innateness-cognition | 学界通行汉译（社会文化理论）；凭证 2026-11-12 | 2026-11-12 |
-
 | Vardhamāna(新正理) | वर्द्धमान | 跋达摩那 | 古印度／新正理 | 约 13 世纪 | early-modern-india | 梵音自拟（《真理思择摩尼》疏家；与耆那祖师同名 Vardhamāna 分立）；凭证 2026-11-10 | 2026-12-05 |
+
 ## W
 
 | 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |

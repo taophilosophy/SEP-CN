@@ -116,6 +116,8 @@
 
 - 门禁与冻结清单收口（2026-12-24）：`sep audit py-manifest --write` 重生成 463 行（仓库重整压平历史后 `last_ref_date` 不可复算，全列更新为 2026-12-24）；`sep check doc-size` 改按 `git ls-files` 已跟踪 Markdown 扫描（未跟踪暂存目录不再令本地门禁与 golden 变红，与 `checks.yml` 干净检出同域；新增 `tracked_scope_ignores_untracked_md` 测试）；`sep check --all` **29/29** 全绿、`sep golden check_doc_size` 转绿、`cargo test --locked` **1248 passed／1**（仅余既有 `reassemble_matches_python_fixtures` 旧夹具差异）。
 
+- 登记册表格断行（2026-12-28）：`termbase::render::flush_section` 追加模板未覆盖记录时，先暂存节末空行再插入，追加行落在表格内部而非空行之后；修复 `zh/shu-yu-biao.md` 25 处、`zh/ren-ming-biao.md` 4 处 Markdown 表格被空行截断（后续 `|` 行退化为段落）；两 MD 由 `sep termbase render` 重生成，断表 0，`render --check`／`check-md` 通过；新增回归测试 `appended_rows_stay_inside_table`（原 `appends_records_not_in_template_at_section_end` 只断言顺序，未查空行，故未捕获该缺陷）。
+
 ## [0.1.0] - 2026-12-01
 
 ### Added

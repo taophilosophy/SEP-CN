@@ -105,10 +105,39 @@ fn flush_section(
         .filter(|r| r.section == section && !used.contains(&r.id))
         .collect();
     rest.sort_by(|a, b| a.order.cmp(&b.order).then(a.id.cmp(&b.id)));
+    if rest.is_empty() {
+        return;
+    }
+    // 追加行必须落在表格内部：模板在节末尾的最后一个 `@@ROW` 之后常带一个空行
+    // （紧接着就是下一个 `## X`）。若直接 push，追加行会落到空行之后，
+    // Markdown 就把它们当成新段落而不是表格行——全表 25 处分节都这样断掉
+    // （2026-12-28 用户报告「术语表表格渲染错误」）。
+    // 做法：先把尾部空行暂存，追加完再补回去。
+    let mut trailing: Vec<String> = Vec::new();
+    loop {
+        let cut = match out.strip_suffix('\n') {
+            Some(head) => match head.rfind('\n') {
+                Some(p) => Some(p + 1),
+                None => Some(0),
+            },
+            None => None,
+        };
+        let Some(cut) = cut else { break };
+        let tail = out[cut..].trim_end_matches('\n');
+        if !tail.trim().is_empty() {
+            break;
+        }
+        trailing.push(tail.to_string());
+        out.truncate(cut);
+    }
     for r in rest {
         out.push_str(&row_of(kind, r));
         out.push('\n');
         used.insert(r.id.clone());
+    }
+    for t in trailing.iter().rev() {
+        out.push_str(t);
+        out.push('\n');
     }
 }
 
@@ -325,6 +354,27 @@ mod tests {
         let inew = out.find(&term_row(&new)).expect("new");
         let ib = out.find("## B").expect("b");
         assert!(ia < inew && inew < ib);
+    }
+
+    /// 回归（2026-12-28）：模板节末 `@@ROW` 之后带空行时，追加行不得落到空行之后，
+    /// 否则 Markdown 表格断开、后续行退化为段落（术语表 25 处、人名表 4 处）。
+    #[test]
+    fn appended_rows_stay_inside_table() {
+        let a = rec("A", 1, "a");
+        let new = rec("A", 2, "z");
+        let tpl = format!("## A\n\n@@ROW:{}@@\n\n## B\n", a.id);
+        let out = render_text(Kind::Terms, &[a.clone(), new.clone()], &tpl);
+        let lines: Vec<&str> = out.lines().collect();
+        let ia = lines.iter().position(|l| l.contains("| a |")).expect("a");
+        assert_eq!(lines[ia + 1].trim(), term_row(&new), "{out}");
+        // 追加行之后才允许空行（或直接进入下一节）
+        assert!(lines[ia + 2].trim().is_empty() || lines[ia + 2].starts_with("## "), "{out}");
+        // 表内不出现「表格行、空行、表格行」的断表三行结构
+        for w in lines.windows(3) {
+            if w[0].starts_with('|') && w[1].trim().is_empty() {
+                assert!(!w[2].starts_with('|'), "断表：{out}");
+            }
+        }
     }
 
     #[test]
