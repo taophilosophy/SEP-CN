@@ -65,10 +65,12 @@ fn is_date(line: &str) -> bool {
 }
 
 fn last_change_dates(root: &Path) -> Result<HashMap<String, String>, String> {
+    // `-z` 关闭路径引号转义（core.quotepath）并按 NUL 分隔，非 ASCII 路径不再被转义。
     let raw = git_output(
         root,
         &[
             "log",
+            "-z",
             "--format=%as",
             "--name-only",
             "--no-renames",
@@ -76,10 +78,15 @@ fn last_change_dates(root: &Path) -> Result<HashMap<String, String>, String> {
             "specs/**/*.py",
         ],
     )?;
-    let text = String::from_utf8_lossy(&raw);
     let mut dates: HashMap<String, String> = HashMap::new();
     let mut current = String::new();
-    for line in text.lines() {
+    for token in raw.split(|b| *b == 0) {
+        if token.is_empty() {
+            continue;
+        }
+        let text = String::from_utf8_lossy(token);
+        // 每条提交的日期后跟 LF，再跟首条路径；后续路径无前导换行。
+        let line = text.trim_start_matches(['\r', '\n']);
         if is_date(line) {
             current = line.to_string();
         } else if line.ends_with(".py") && !current.is_empty() {
@@ -112,7 +119,7 @@ fn expandtabs(s: &str) -> String {
     out
 }
 
-/// `inspect.cleandoc` 等价：展开制表符、按后续行最小缩进去除边距、去首尾空行。
+/// `inspect.cleandoc` 等价：展开制表符、按后续行最小字符缩进去除边距、去首尾空行。
 fn cleandoc(doc: &str) -> String {
     let expanded = expandtabs(doc);
     let mut lines: Vec<String> = expanded.split('\n').map(ToString::to_string).collect();
@@ -123,17 +130,13 @@ fn cleandoc(doc: &str) -> String {
     for line in lines.iter().skip(1) {
         let trimmed = line.trim_start();
         if !trimmed.is_empty() {
-            margin = margin.min(line.len() - trimmed.len());
+            margin = margin.min(line.chars().count() - trimmed.chars().count());
         }
     }
     lines[0] = lines[0].trim_start().to_string();
     if margin < usize::MAX {
         for line in lines.iter_mut().skip(1) {
-            if line.len() >= margin {
-                *line = line[margin..].to_string();
-            } else {
-                line.clear();
-            }
+            *line = line.chars().skip(margin).collect();
         }
     }
     while lines.last().is_some_and(|l| l.is_empty()) {
@@ -520,6 +523,53 @@ mod tests {
     fn escape_decoding_common_forms() {
         let src = "\"\"\"a\\tb\\u4e2d\\x41\"\"\"\n";
         assert_eq!(module_purpose(src.as_bytes()), "a b中A");
+    }
+
+    #[test]
+    fn cleandoc_margin_is_character_based_with_fullwidth_indent() {
+        // 全角空格占 3 字节 1 字符；最小缩进与切片按字符计，避免落在 UTF-8 内部。
+        assert_eq!(cleandoc("\n x\n\u{3000}y\n"), "x\ny");
+        assert_eq!(cleandoc("\n  a\n\u{3000}b\n"), " a\nb");
+    }
+
+    #[test]
+    fn last_change_dates_handles_non_ascii_paths() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-py-dates-{}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("specs/x/bin")).unwrap();
+        fs::write(root.join("specs/x/bin/中文.py"), "pass\n").unwrap();
+        let git = |args: &[&str]| {
+            let out = Command::new("git").args(args).current_dir(&root).output().unwrap();
+            assert!(
+                out.status.success(),
+                "git {:?}: {}",
+                args,
+                String::from_utf8_lossy(&out.stderr)
+            );
+        };
+        git(&["init", "-q"]);
+        git(&["config", "core.quotepath", "true"]);
+        git(&["add", "."]);
+        git(&[
+            "-c",
+            "user.name=t",
+            "-c",
+            "user.email=t@example.invalid",
+            "-c",
+            "commit.gpgsign=false",
+            "commit",
+            "-q",
+            "-m",
+            "init",
+        ]);
+        let dates = last_change_dates(&root).unwrap();
+        let date = dates.get("specs/x/bin/中文.py").expect("非 ASCII 路径应命中日期");
+        assert!(is_date(date), "{date}");
+        let _ = fs::remove_dir_all(&root);
     }
 
     #[test]

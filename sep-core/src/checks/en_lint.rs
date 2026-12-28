@@ -251,31 +251,15 @@ pub fn check_text(md: &str, path: &str) -> Vec<Issue> {
                 detail: "强调应用星号 `*` 而非下划线".to_string(),
             });
         }
-        if !in_table {
-            let mut pos = 0usize;
-            let bytes = masked.as_bytes();
-            while pos < bytes.len() && bytes[pos] != b'<' {
-                pos += 1;
-            }
-            if pos < bytes.len() {
-                // 只判 CommonMark 会当标签吞掉的 `<`（字母起头标签名）；
-                // `<[…]…>` 等字面尖括号按文本渲染，不属纯度违规。
-                let bad_tag = TAG_RE.captures(&masked[pos..]).and_then(|c| {
-                    let whole = c.get(0)?;
-                    if whole.start() != 0 {
-                        return None;
-                    }
-                    c.get(1).map(|m| !INLINE_OK.contains(&m.as_str()))
-                });
-                if bad_tag == Some(true) {
-                    issues.push(Issue {
-                        path: path.to_string(),
-                        line: no,
-                        rule: "html-purity".to_string(),
-                        detail: "表格外非白名单 HTML 标签".to_string(),
-                    });
-                }
-            }
+        if !in_table && !literal_tag_spans(&masked).is_empty() {
+            // 判整行所有 CommonMark 标签形态（与转换器共用 literal_tag_spans）；
+            // `<[…]…>` 等字面尖括号按文本渲染，不属纯度违规。
+            issues.push(Issue {
+                path: path.to_string(),
+                line: no,
+                rule: "html-purity".to_string(),
+                detail: "表格外非白名单 HTML 标签".to_string(),
+            });
         }
         if trimmed.contains("</table>") {
             in_table = false;
@@ -619,17 +603,10 @@ pub fn lint_slugs(root: &Path, slugs: &[String], strict: bool) -> serde_json::Va
         return json!({"status": "skipped", "files": 0, "issues": [], "missing": [], "pass": true});
     }
     let env = run(root, &paths, strict);
+    // 与 run() 同一 pass 判据：issue、strict 下新缺失、已解析断锚（anchors_missing）任一命中即红。
+    let failed = env.exit_code != EXIT_OK;
     let mut data = env.data;
     if let Some(obj) = data.as_object_mut() {
-        let failed = obj
-            .get("issues")
-            .and_then(|v| v.as_array())
-            .is_some_and(|a| !a.is_empty())
-            || (strict
-                && obj
-                    .get("new_missing")
-                    .and_then(|v| v.as_array())
-                    .is_some_and(|a| !a.is_empty()));
         obj.insert("status".to_string(), json!(if failed { "fail" } else { "pass" }));
     }
     data
@@ -748,6 +725,17 @@ mod tests {
         assert!(!ok.iter().any(|i| i.rule == "html-purity"), "{ok:?}");
     }
 
+    /// A-06 回归：同一行后面的非白名单标签不得因首标签是白名单或首 `<` 非标签而漏判。
+    #[test]
+    fn html_purity_checks_every_tag_on_line() {
+        let issues = check_text("# T\n\n正文 <sup>1</sup> 与 <gold> 结束\n", "x.md");
+        assert!(issues.iter().any(|i| i.rule == "html-purity"), "{issues:?}");
+        let issues = check_text("# T\n\na < b 与 <gold>\n", "x.md");
+        assert!(issues.iter().any(|i| i.rule == "html-purity"), "{issues:?}");
+        let ok = check_text("# T\n\n正文 <sup>1</sup> 与 <span>注</span> 结束\n", "x.md");
+        assert!(!ok.iter().any(|i| i.rule == "html-purity"), "{ok:?}");
+    }
+
     #[test]
     fn missing_and_anchor_links() {
         let tmp = std::env::temp_dir().join(format!("sep-en-lint-{}", std::process::id()));
@@ -779,6 +767,28 @@ mod tests {
         assert_eq!(data["files"], 2, "{data}");
         assert_eq!(data["status"], "fail", "{data}");
         assert_eq!(data["issues"][0]["rule"], "MD004", "{data}");
+        let _ = std::fs::remove_dir_all(&tmp);
+    }
+
+    /// A-02 回归：已解析跨页断锚（anchors_missing）必须使 lint_slugs 判 fail，与 run()/lint_md() 同判据。
+    #[test]
+    fn lint_slugs_fails_on_missing_anchor() {
+        let tmp = std::env::temp_dir().join(format!("sep-en-lint-anchor-gate-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&tmp);
+        std::fs::create_dir_all(tmp.join("en/a")).unwrap();
+        std::fs::create_dir_all(tmp.join("en/b")).unwrap();
+        std::fs::create_dir_all(tmp.join("html/x")).unwrap();
+        std::fs::write(tmp.join("en/a/s.md"), "# S\n\n链接 [x](../b/x.md#bad-anchor)\n").unwrap();
+        std::fs::write(tmp.join("en/b/x.md"), "# X\n").unwrap();
+        std::fs::write(
+            tmp.join("html/x/index.html"),
+            "<!-- BEGIN ARTICLE HTML --><h2 id=\"other\">Other</h2><!-- END ARTICLE HTML -->",
+        )
+        .unwrap();
+        let data = lint_slugs(&tmp, &["s".to_string()], false);
+        assert_eq!(data["status"], "fail", "{data}");
+        let anchors = data["anchors_missing"].as_array().expect("anchors_missing");
+        assert!(!anchors.is_empty(), "{data}");
         let _ = std::fs::remove_dir_all(&tmp);
     }
 

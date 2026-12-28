@@ -151,6 +151,17 @@ fn read_lines(path: &Path) -> Option<Vec<String>> {
         .map(|s| s.split('\n').map(str::to_string).collect())
 }
 
+fn write_atomic(path: &Path, content: &str) -> std::io::Result<()> {
+    let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("file");
+    let tmp = path.with_file_name(format!(".{file}.tmp-{}", std::process::id()));
+    std::fs::write(&tmp, content)?;
+    let res = std::fs::rename(&tmp, path);
+    if res.is_err() {
+        let _ = std::fs::remove_file(&tmp);
+    }
+    res
+}
+
 fn rel_display(root: &Path, p: &Path) -> String {
     p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
@@ -298,10 +309,38 @@ pub fn run(root: &Path, spec_path: Option<&str>, dry_run: bool) -> Envelope {
     }
 
     let wrote = !dry_run && miss.is_empty();
+    let mut written: Vec<String> = Vec::new();
     if wrote {
-        let _ = std::fs::write(&reg_path, reg.join("\n"));
-        let _ = std::fs::write(&ren_path, ren.join("\n"));
-        let _ = std::fs::write(&pool_path, py_compact(&pool));
+        let writes = [
+            (&reg_path, reg.join("\n")),
+            (&ren_path, ren.join("\n")),
+            (&pool_path, py_compact(&pool)),
+        ];
+        for (path, content) in writes {
+            let rel = rel_display(root, path);
+            if let Err(e) = write_atomic(path, &content) {
+                return Envelope::new("termbase.flow", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error(
+                        "E_WRITE",
+                        format!(
+                            "写 {} 失败（此前已写：{}）: {e}",
+                            rel,
+                            if written.is_empty() {
+                                "无".to_string()
+                            } else {
+                                written.join("、")
+                            }
+                        ),
+                    )])
+                    .with_data(serde_json::json!({
+                        "wrote": false,
+                        "written": written,
+                        "failed": rel,
+                        "error": e.to_string(),
+                    }));
+            }
+            written.push(rel);
+        }
     }
     let exit = if miss.is_empty() { EXIT_OK } else { EXIT_VIOLATION };
     let mut messages = Vec::new();
@@ -409,6 +448,32 @@ mod tests {
         std::fs::create_dir_all(root.join("specs")).unwrap();
         std::fs::write(root.join(&rel), spec.to_string()).unwrap();
         rel
+    }
+
+    #[test]
+    fn write_failure_returns_data_error_and_lists_written_files() {
+        let root = flow_root("writefail");
+        let spec = json!({
+            "date": "2026-12-15",
+            "rows": [{"en": "Beta", "zh": "乙", "anchor": "| Alpha |"}]
+        });
+        let rel = write_spec(&root, "rows.json", &spec);
+        // 用同名目录占住第三份写入的临时文件路径，确定性触发写失败。
+        let tmp_dir = root.join(format!("tasks/.term-pool.json.tmp-{}", std::process::id()));
+        std::fs::create_dir_all(&tmp_dir).unwrap();
+        let env = run(&root, Some(&rel), false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert_eq!(env.data["wrote"], false);
+        let written: Vec<&str> = env.data["written"]
+            .as_array()
+            .expect("written")
+            .iter()
+            .filter_map(|v| v.as_str())
+            .collect();
+        assert_eq!(written, vec!["zh/shu-yu-biao.md", "zh/ren-ming-biao.md"]);
+        assert_eq!(env.data["failed"], "tasks/term-pool.json");
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        std::fs::remove_dir_all(&root).ok();
     }
 
     #[test]

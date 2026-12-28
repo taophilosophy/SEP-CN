@@ -3,7 +3,7 @@
 
 use crate::http;
 use crate::parser;
-use crate::{Diagnostic, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
@@ -26,16 +26,39 @@ static LOG_LOCK: Mutex<()> = Mutex::new(());
 
 pub struct BaselineState {
     pub doc: Value,
+    load_error: Option<String>,
 }
 
 impl BaselineState {
-    pub fn load(root: &Path) -> Self {
+    /// 读取 baseline/entries.json（D-01）：缺失／不可读／非 JSON／缺 entries 数组
+    /// 一律返回 Err，禁止回退为空账本继续抓取并覆盖全量钉账。
+    pub fn try_load(root: &Path) -> Result<Self, String> {
         let path = root.join("baseline").join("entries.json");
-        let doc = fs::read_to_string(path)
-            .ok()
-            .and_then(|t| serde_json::from_str::<Value>(&t).ok())
-            .unwrap_or_else(|| json!({"schema": "sep-cn-baseline/1", "entries": []}));
-        BaselineState { doc }
+        let text = fs::read_to_string(&path).map_err(|e| format!("baseline/entries.json 不可读：{e}"))?;
+        let doc = serde_json::from_str::<Value>(&text).map_err(|e| format!("baseline/entries.json 不可解析：{e}"))?;
+        if doc.get("entries").and_then(|x| x.as_array()).is_none() {
+            return Err("baseline/entries.json 缺少 entries 数组".to_string());
+        }
+        Ok(BaselineState { doc, load_error: None })
+    }
+
+    /// 兼容旧调用方（fetch/all 仍用 `load`）：载入失败时置毒，`fetch_one` 与
+    /// `upsert` 会显式报错，而不是拿空账本读写。
+    pub fn load(root: &Path) -> Self {
+        match Self::try_load(root) {
+            Ok(state) => state,
+            Err(e) => BaselineState {
+                doc: json!({"schema": "sep-cn-baseline/1", "entries": []}),
+                load_error: Some(e),
+            },
+        }
+    }
+
+    fn ensure_loaded(&self) -> Result<(), String> {
+        match &self.load_error {
+            Some(e) => Err(e.clone()),
+            None => Ok(()),
+        }
     }
 
     fn entries(&self) -> Vec<Value> {
@@ -91,6 +114,7 @@ impl BaselineState {
                 "upsert_baseline 拒绝无 files 的记录（slug={slug:?}）：unchanged 结果不得覆盖钉账"
             ));
         }
+        self.ensure_loaded()?;
         let new_main = main_sha_of(rec.get("files"));
         let mut entries = self.entries();
         let mut old_main = None;
@@ -364,6 +388,13 @@ pub fn fetch_one(
     if !crate::slug::is_valid(slug) {
         return json!({"slug": slug, "error": format!("非法 slug: {slug:?}")});
     }
+    let load_check = {
+        let s = state.lock().unwrap_or_else(|e| e.into_inner());
+        s.ensure_loaded()
+    };
+    if let Err(e) = load_check {
+        return json!({"slug": slug, "error": format!("baseline/entries.json 不可用，已中止抓取：{e}")});
+    }
     let base = entry_base(slug, archive_edition);
     let mut rec = json!({
         "slug": slug,
@@ -590,7 +621,15 @@ pub fn fetch_one(
 }
 
 pub fn fetch_slugs(root: &Path, slugs: &[String], force: bool, archive_edition: Option<&str>) -> Envelope {
-    let state = Mutex::new(BaselineState::load(root));
+    let state = match BaselineState::try_load(root) {
+        Ok(state) => Mutex::new(state),
+        Err(e) => {
+            return Envelope::new("fetch", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                "E_INPUT",
+                format!("baseline/entries.json 不可用，已中止抓取：{e}"),
+            )]);
+        }
+    };
     let ctx = load_ctx(root);
     let mut fetched = Vec::new();
     let mut failures = Vec::new();
@@ -879,5 +918,59 @@ mod tests {
             .upsert(&tmp.0, json!({"slug": "x", "result": "unchanged"}))
             .unwrap_err();
         assert!(err.contains("拒绝无 files"), "{err}");
+    }
+
+    /// D-01：损坏的 baseline/entries.json 必须硬错中止，不得被空账本回写。
+    #[test]
+    fn corrupt_baseline_is_rejected_and_ledger_preserved() {
+        let tmp = TempRoot::new("corrupt-baseline");
+        let path = tmp.0.join("baseline").join("entries.json");
+        write_text(&path, "{ this is not json");
+        let before = fs::read(&path).expect("读损坏账本");
+        let env = fetch_slugs(&tmp.0, &["alpha".to_string()], false, None);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{env:?}");
+        assert!(env.errors.iter().any(|e| e.code == "E_INPUT"), "{:?}", env.errors);
+        assert_eq!(fs::read(&path).expect("读损坏账本"), before, "损坏账本不得被覆盖");
+    }
+
+    /// D-01：兼容入口 `load` 载入失败置毒；upsert 显式报错且不写回。
+    #[test]
+    fn poisoned_baseline_load_refuses_upsert() {
+        let tmp = TempRoot::new("poisoned-baseline");
+        let path = tmp.0.join("baseline").join("entries.json");
+        write_text(&path, "{ broken");
+        let before = fs::read(&path).expect("读损坏账本");
+        let mut state = BaselineState::load(&tmp.0);
+        let rec = json!({"slug": "alpha", "files": [{"path": "html/alpha/index.html", "sha256": "x", "kind": "main"}]});
+        let err = state.upsert(&tmp.0, rec).unwrap_err();
+        assert!(err.contains("baseline/entries.json"), "{err}");
+        assert_eq!(fs::read(&path).expect("读损坏账本"), before, "upsert 不得覆盖损坏账本");
+    }
+
+    /// D-01：缺失账本同样硬错（区别于显式存在的 entries: []）。
+    #[test]
+    fn missing_baseline_try_load_is_error_and_creates_nothing() {
+        let tmp = TempRoot::new("missing-baseline");
+        let path = tmp.0.join("baseline").join("entries.json");
+        let err = BaselineState::try_load(&tmp.0).err().expect("缺失账本应报错");
+        assert!(err.contains("baseline/entries.json"), "{err}");
+        assert!(!path.exists(), "不得创建空账本");
+        write_text(&path, r#"{"entries": []}"#);
+        assert!(BaselineState::try_load(&tmp.0).is_ok(), "显式空账本是合法输入");
+    }
+
+    /// D-01：fetch_one 在账本不可读时于任何磁盘／网络动作前返回错误。
+    #[test]
+    fn fetch_one_aborts_before_network_when_baseline_unreadable() {
+        let tmp = TempRoot::new("abort-baseline");
+        write_text(&tmp.0.join("baseline").join("entries.json"), "{ broken");
+        let state = Mutex::new(BaselineState::load(&tmp.0));
+        let ctx = load_ctx(&tmp.0);
+        let rec = fetch_one(&tmp.0, &state, &ctx, "alpha", false, None);
+        assert!(
+            rec["error"].as_str().unwrap_or("").contains("baseline/entries.json"),
+            "{rec}"
+        );
+        assert!(!tmp.0.join("html").exists(), "账本不可读不得建 html 目录或联网");
     }
 }

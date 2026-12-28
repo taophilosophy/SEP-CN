@@ -5,7 +5,7 @@ pub mod all;
 pub mod entry;
 
 use crate::parser;
-use crate::{Diagnostic, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::BTreeSet;
@@ -434,6 +434,67 @@ fn assembly_check(root: &Path, snap_name: &str) -> Value {
     result
 }
 
+/// 上游目录解析规模护栏（D-02）：空壳页／改版页解析结果不得覆盖单源基线。
+/// 当前基线 items=1877、alias_rows=653，阈值留出宽余量。
+const MIN_CATALOG_ITEMS: usize = 1500;
+const MIN_CATALOG_ALIASES: usize = 500;
+
+fn catalog_parse_guard(items: usize, alias_rows: usize) -> Result<(), String> {
+    if items < MIN_CATALOG_ITEMS {
+        return Err(format!(
+            "上游目录解析结果异常：items {items} 低于护栏 {MIN_CATALOG_ITEMS}，拒绝覆盖 baseline/catalog.json"
+        ));
+    }
+    if alias_rows < MIN_CATALOG_ALIASES {
+        return Err(format!(
+            "上游目录解析结果异常：alias_rows {alias_rows} 低于护栏 {MIN_CATALOG_ALIASES}，拒绝覆盖 baseline/catalog.json"
+        ));
+    }
+    Ok(())
+}
+
+/// 旧基线必须可读、可解析且含 `items` 数组；缺失／损坏一律拒绝写回，
+/// 避免静默丢失 `items[].bundle`（D-02）。返回解析值与原文供备份。
+fn load_catalog_baseline(path: &Path) -> Result<(Value, String), String> {
+    let text = fs::read_to_string(path).map_err(|e| format!("baseline/catalog.json 不可读，拒绝写回：{e}"))?;
+    let value: Value =
+        serde_json::from_str(&text).map_err(|e| format!("baseline/catalog.json 不可解析，拒绝写回：{e}"))?;
+    if value.get("items").and_then(|x| x.as_array()).is_none() {
+        return Err("baseline/catalog.json 缺少 items 数组，拒绝写回".to_string());
+    }
+    Ok((value, text))
+}
+
+/// 先备份上一版（`catalog.json.bak`，git 忽略），再临时文件＋原子替换＋读回校验；
+/// 任何一步失败都返回 Err，由调用方显式报告失败（D-02）。
+fn write_catalog_baseline(path: &Path, old_text: &str, catalog: &Value) -> Result<(), String> {
+    let text = serde_json::to_string_pretty(catalog).map_err(|e| format!("序列化 catalog 失败：{e}"))?;
+    let backup = path.with_extension("json.bak");
+    let backup_tmp = path.with_extension("json.bak.tmp");
+    if let Err(e) = fs::write(&backup_tmp, old_text) {
+        let _ = fs::remove_file(&backup_tmp);
+        return Err(format!("写旧基线备份临时文件失败：{e}"));
+    }
+    if let Err(e) = fs::rename(&backup_tmp, &backup) {
+        let _ = fs::remove_file(&backup_tmp);
+        return Err(format!("写旧基线备份失败：{e}"));
+    }
+    let tmp = path.with_extension("json.tmp");
+    if let Err(e) = fs::write(&tmp, &text) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败：{e}"));
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("替换 baseline/catalog.json 失败：{e}"));
+    }
+    let readback = fs::read_to_string(path).map_err(|e| format!("读回 baseline/catalog.json 失败：{e}"))?;
+    if readback != text {
+        return Err("baseline/catalog.json 写入后读回不一致".to_string());
+    }
+    Ok(())
+}
+
 /// 目录重抓时保留上一版 `items[].bundle`：`parse_catalog_full` 只解析官方目录，
 /// 不含包内文件清单；`bundle` 是 ADR-0112 的唯一正本，不能因一次目录抓取丢失。
 fn preserve_bundles(old: Option<&Value>, items: &mut [Value]) {
@@ -490,11 +551,6 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
         .cloned()
         .unwrap_or_default();
     items.sort_by_key(|it| it.get("slug").and_then(|s| s.as_str()).unwrap_or("").to_string());
-    let bpath = root.join("baseline").join("catalog.json");
-    if !snapshot_only {
-        let old = read_file(&bpath).and_then(|t| serde_json::from_str::<Value>(&t).ok());
-        preserve_bundles(old.as_ref(), &mut items);
-    }
     let mut alias_rows: Vec<Value> = full
         .get("alias_rows")
         .and_then(|x| x.as_array())
@@ -517,6 +573,20 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
             "snapshot_only": true,
         }));
     }
+    if let Err(e) = catalog_parse_guard(items.len(), alias_rows.len()) {
+        return Envelope::new("fetch.catalog", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_CATALOG", e)]);
+    }
+    let bpath = root.join("baseline").join("catalog.json");
+    let old_text = match load_catalog_baseline(&bpath) {
+        Ok((old, old_text)) => {
+            preserve_bundles(Some(&old), &mut items);
+            old_text
+        }
+        Err(e) => {
+            return Envelope::new("fetch.catalog", EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_CATALOG", e)]);
+        }
+    };
     let catalog = json!({
         "fetched_at": fetched_at,
         "source": format!("html/_catalog/{}", raw_path.file_name().map(|x| x.to_string_lossy().to_string()).unwrap_or_default()),
@@ -524,8 +594,8 @@ pub fn fetch_catalog_live(root: &Path, snapshot_only: bool) -> Envelope {
         "alias_rows": alias_rows,
         "cluster_mothers": mothers,
     });
-    if let Ok(t) = serde_json::to_string_pretty(&catalog) {
-        let _ = fs::write(&bpath, t);
+    if let Err(e) = write_catalog_baseline(&bpath, &old_text, &catalog) {
+        return Envelope::new("fetch.catalog", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_WRITE", e)]);
     }
     // 与上一份快照 diff
     let mut diff = json!({"added": [], "removed": [], "renamed": [], "alias_changed": []});
@@ -973,5 +1043,81 @@ mod tests {
             rep["catalog"]["renamed"],
             json!([{"slug": "alpha", "old": "alpha", "new": "alpha renamed"}])
         );
+    }
+
+    fn tmp_dir(tag: &str) -> std::path::PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let dir = std::env::temp_dir().join(format!("sep-fetch-{tag}-{}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(&dir).expect("建临时目录");
+        dir
+    }
+
+    /// D-02：上游 200 空壳／改版页解析结果低于护栏必须拒绝写回。
+    #[test]
+    fn catalog_parse_guard_rejects_empty_and_shrunken_results() {
+        let err = catalog_parse_guard(0, 0).unwrap_err();
+        assert!(err.contains("items 0"), "{err}");
+        assert!(catalog_parse_guard(MIN_CATALOG_ITEMS - 1, MIN_CATALOG_ALIASES).is_err());
+        assert!(catalog_parse_guard(MIN_CATALOG_ITEMS, MIN_CATALOG_ALIASES - 1).is_err());
+        assert!(catalog_parse_guard(MIN_CATALOG_ITEMS, MIN_CATALOG_ALIASES).is_ok());
+        assert!(catalog_parse_guard(1877, 653).is_ok());
+    }
+
+    /// D-02：旧基线缺失／损坏／缺 items 一律拒绝写回，不得静默丢 bundle。
+    #[test]
+    fn load_catalog_baseline_rejects_missing_corrupt_and_itemless() {
+        let dir = tmp_dir("old-baseline");
+        let path = dir.join("catalog.json");
+        let missing = load_catalog_baseline(&path).unwrap_err();
+        assert!(missing.contains("不可读"), "{missing}");
+        fs::write(&path, "{ not json").unwrap();
+        let corrupt = load_catalog_baseline(&path).unwrap_err();
+        assert!(corrupt.contains("不可解析"), "{corrupt}");
+        fs::write(&path, r#"{"fetched_at":"x"}"#).unwrap();
+        let itemless = load_catalog_baseline(&path).unwrap_err();
+        assert!(itemless.contains("items"), "{itemless}");
+        fs::write(&path, r#"{"items":[]}"#).unwrap();
+        let (v, raw) = load_catalog_baseline(&path).unwrap();
+        assert_eq!(v["items"], json!([]));
+        assert_eq!(raw, r#"{"items":[]}"#);
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// D-02：旧基线备份保留、临时件校验后原子替换。
+    #[test]
+    fn write_catalog_baseline_backs_up_old_and_replaces_atomically() {
+        let dir = tmp_dir("write-baseline");
+        let path = dir.join("catalog.json");
+        let old_text = r#"{"items":[{"slug":"old","bundle":["a.html"]}]}"#;
+        fs::write(&path, old_text).unwrap();
+        let new = json!({"items": [{"slug": "new", "bundle": ["b.html"]}]});
+        write_catalog_baseline(&path, old_text, &new).unwrap();
+        let saved: Value = serde_json::from_str(&fs::read_to_string(&path).unwrap()).unwrap();
+        assert_eq!(saved, new);
+        assert_eq!(
+            fs::read_to_string(path.with_extension("json.bak")).unwrap(),
+            old_text,
+            "上一版基线须落备份"
+        );
+        assert!(!path.with_extension("json.tmp").exists(), "成功后不得留临时件");
+        assert!(!path.with_extension("json.bak.tmp").exists(), "备份临时件须清理");
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    /// D-02：写盘失败必须显式返回 Err（旧实现 if let Ok + let _ 静默成功）。
+    #[test]
+    fn write_catalog_baseline_propagates_replace_failure_and_cleans_tmp() {
+        let dir = tmp_dir("write-fail");
+        let path = dir.join("catalog.json");
+        // 目标路径被目录占据，rename 必败（跨平台模拟只读／占用写失败）。
+        fs::create_dir_all(&path).unwrap();
+        let err = write_catalog_baseline(&path, r#"{"items":[]}"#, &json!({"items": [{"slug": "new"}]})).unwrap_err();
+        assert!(err.contains("替换"), "{err}");
+        assert!(!path.with_extension("json.tmp").exists(), "失败须清理临时文件");
+        let _ = fs::remove_dir_all(&dir);
     }
 }

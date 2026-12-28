@@ -91,9 +91,10 @@ pub(crate) struct Row {
     pub(crate) line: usize,
 }
 
-/// 供术语覆盖核验等消费方读取登记册行（与门禁同一解析口径）。
+/// 供术语覆盖核验等消费方读取登记册行（与门禁同一解析口径）；
+/// 读取失败按既有消费方契约返回空表（门禁路径见 [`parse_registry`] 的显式错误）。
 pub(crate) fn registry_rows(path: &Path) -> Vec<Row> {
-    parse_registry(path).0
+    parse_registry(path).map(|(rows, _)| rows).unwrap_or_default()
 }
 
 /// 人名表一行（籍属／生卒两列只在八列格式存在；旧格式为 None）。
@@ -108,11 +109,9 @@ struct PersonRow {
 }
 
 /// 人名表八列解析（`register_lib.parse_registry2_full` 同口径；告警由 `parse_registry` 出）。
-fn parse_person(path: &Path) -> Vec<PersonRow> {
+fn parse_person(path: &Path) -> Result<Vec<PersonRow>, String> {
+    let text = axis::read_doc(path).ok_or_else(|| format!("读取失败：{}", path.display()))?;
     let mut rows = Vec::new();
-    let Some(text) = axis::read_doc(path) else {
-        return rows;
-    };
     for (idx, line) in text.lines().enumerate() {
         if !line.starts_with('|') {
             continue;
@@ -155,7 +154,7 @@ fn parse_person(path: &Path) -> Vec<PersonRow> {
             line: lineno,
         });
     }
-    rows
+    Ok(rows)
 }
 
 #[derive(Debug, Serialize)]
@@ -208,12 +207,10 @@ fn is_data_row(cells: &[String]) -> bool {
     !cells[0].chars().all(|c| ":-— ".contains(c))
 }
 
-fn parse_registry(path: &Path) -> (Vec<Row>, Vec<String>) {
+fn parse_registry(path: &Path) -> Result<(Vec<Row>, Vec<String>), String> {
+    let text = axis::read_doc(path).ok_or_else(|| format!("读取失败：{}", path.display()))?;
     let mut rows = Vec::new();
     let mut warns = Vec::new();
-    let Some(text) = axis::read_doc(path) else {
-        return (rows, warns);
-    };
     for (idx, line) in text.lines().enumerate() {
         if !line.starts_with('|') {
             continue;
@@ -302,7 +299,7 @@ fn parse_registry(path: &Path) -> (Vec<Row>, Vec<String>) {
             });
         }
     }
-    (rows, warns)
+    Ok((rows, warns))
 }
 
 fn norm_key_quote(text: &str) -> String {
@@ -1008,13 +1005,29 @@ pub fn run_opts(root: &Path, opts: &Options) -> Envelope {
     let mut person_rows: Vec<PersonRow> = Vec::new();
     let mut person_loaded = false;
     for (label, path, warn_orig) in tables {
-        let (rows, parse_warns) = parse_registry(&path);
+        let (rows, parse_warns) = match parse_registry(&path) {
+            Ok(parsed) => parsed,
+            Err(err) => {
+                return Envelope::new("check.terms", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                    "E_INPUT_MISSING",
+                    format!("{label}缺失或不可读：{err}"),
+                )]);
+            }
+        };
         if warn_orig {
             report.registry_rows = rows.len();
         } else {
             report.person_rows = rows.len();
             person_loaded = true;
-            person_rows = parse_person(&path);
+            person_rows = match parse_person(&path) {
+                Ok(parsed) => parsed,
+                Err(err) => {
+                    return Envelope::new("check.terms", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                        "E_INPUT_MISSING",
+                        format!("{label}缺失或不可读：{err}"),
+                    )]);
+                }
+            };
         }
         report
             .parse_warnings
@@ -1345,6 +1358,11 @@ mod tests {
         let _ = std::fs::remove_dir_all(&root);
         std::fs::create_dir_all(root.join("zh/aa")).unwrap();
         std::fs::write(root.join("zh/shu-yu-biao.md"), table).unwrap();
+        std::fs::write(
+            root.join("zh/ren-ming-biao.md"),
+            "| 人名 | 原文 | 通行中文 | 首现 | 依据 | 日期 |\n",
+        )
+        .unwrap();
         std::fs::write(root.join("zh/aa/aa.md"), body).unwrap();
         root
     }
@@ -1380,6 +1398,44 @@ mod tests {
 
     fn fs_cleanup(root: &std::path::Path) {
         let _ = std::fs::remove_dir_all(root);
+    }
+
+    #[test]
+    fn missing_registry_is_input_missing_not_green() {
+        let root = temp_root("missing-registry");
+        put(
+            &root.join("zh/ren-ming-biao.md"),
+            "| 人名 | 原文 | 通行中文 | 首现 | 依据 | 日期 |\n",
+        );
+        let env = run(&root, None, None, &[], None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_INPUT_MISSING"),
+            "{:?}",
+            env.errors
+        );
+        assert!(error_text(&env).contains("登记册"), "{}", error_text(&env));
+        assert!(!root.join("specs").exists(), "缺登记册不得继续写报告");
+        fs_cleanup(&root);
+    }
+
+    #[test]
+    fn missing_person_table_is_input_missing_not_green() {
+        let root = temp_root("missing-person");
+        put(
+            &root.join("zh/shu-yu-biao.md"),
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n",
+        );
+        let env = run(&root, None, None, &[], None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_INPUT_MISSING"),
+            "{:?}",
+            env.errors
+        );
+        assert!(error_text(&env).contains("人名表"), "{}", error_text(&env));
+        assert!(!root.join("specs").exists(), "缺人名表不得继续写报告");
+        fs_cleanup(&root);
     }
 
     // 073-A3.1：对齐 `test_check_terms.py` 的登记册自洽规则（函数级）。
@@ -1513,7 +1569,7 @@ mod tests {
         let root = temp_root("regparse");
         let six = root.join("six.md");
         put(&six, "| a priori | a priori | 先天 | x | 学界惯例 | 2026-11-01 |\n");
-        let (rows, warns) = parse_registry(&six);
+        let (rows, warns) = parse_registry(&six).unwrap();
         assert_eq!(rows.len(), 1);
         assert_eq!(rows[0].term, "a priori");
         assert_eq!(rows[0].orig.as_deref(), Some("a priori"));
@@ -1527,7 +1583,7 @@ mod tests {
             &eight,
             "| Abelard Peter | — | 阿伯拉尔 | 法国 | 1079–1142 | y | 依据 | 2026-11-02 |\n",
         );
-        let persons = parse_person(&eight);
+        let persons = parse_person(&eight).unwrap();
         assert_eq!(persons.len(), 1);
         assert_eq!(persons[0].term, "Abelard Peter");
         assert_eq!(persons[0].nation.as_deref(), Some("法国"));
@@ -1537,12 +1593,12 @@ mod tests {
         assert_eq!(persons[0].line, 1);
         let missing = root.join("missing.md");
         put(&missing, "| k | — | 译 | x |  | 2026-11-03 |\n");
-        let (_rows, warns) = parse_registry(&missing);
+        let (_rows, warns) = parse_registry(&missing).unwrap();
         assert_eq!(warns.len(), 1);
         assert!(warns[0].contains("缺依据列"), "{warns:?}");
         let header = root.join("header.md");
         put(&header, "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n");
-        let (rows, warns) = parse_registry(&header);
+        let (rows, warns) = parse_registry(&header).unwrap();
         assert!(rows.is_empty());
         assert!(warns.is_empty());
         let doc = root.join("doc.md");
@@ -1550,7 +1606,7 @@ mod tests {
             &doc,
             "# 术语表\n\n| k1 | — | 译一 | s1 | 依据 | 2026-11-04 |\n| k2 | — | 译二 | s2 | 依据 | 2026-11-05 |\n",
         );
-        let (rows, _) = parse_registry(&doc);
+        let (rows, _) = parse_registry(&doc).unwrap();
         assert_eq!(
             rows.iter().map(|r| r.term.as_str()).collect::<Vec<_>>(),
             vec!["k1", "k2"]
@@ -2035,7 +2091,7 @@ mod tests {
 
     #[test]
     fn parse_person_reads_nation_and_years() {
-        let rows = parse_person(&repo_root().join(FIX).join("persons_orig.md"));
+        let rows = parse_person(&repo_root().join(FIX).join("persons_orig.md")).unwrap();
         assert_eq!(rows.len(), 2);
         assert_eq!(rows[0].nation.as_deref(), Some("中亚／伊斯兰哲学"));
         assert_eq!(rows[0].years.as_deref(), Some("c. 872–950"));

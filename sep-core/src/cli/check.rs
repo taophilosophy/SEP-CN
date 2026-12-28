@@ -142,7 +142,7 @@ pub enum CheckCommand {
     Mulu,
     /// 渲染残留物扫描（裸 `**`／`[^`／`](`／`@@M`）
     RenderArtifacts {
-        /// dist 目录（默认 .vitepress/dist）
+        /// 产物目录（必填；如壳仓 public）
         #[arg(long)]
         dir: Option<String>,
         /// 排除的相对子目录（可重复；如 --exclude en --exclude zh）
@@ -496,10 +496,7 @@ pub(super) fn dispatch(command: Command, root: &Path) -> Envelope {
                     CheckCommand::NetGuard { urls, fetch } => crate::checks::net_guard::run(root, &urls, fetch),
                     CheckCommand::Mulu => crate::checks::mulu::run(root),
                     CheckCommand::RenderArtifacts { dir, exclude } => {
-                        let (data, has) =
-                            crate::checks::render_artifacts::scan_with_excludes(root, dir.as_deref(), &exclude);
-                        let code = if has { EXIT_VIOLATION } else { EXIT_OK };
-                        Envelope::new("check.render-artifacts", code).with_data(data)
+                        crate::checks::render_artifacts::run(root, dir.as_deref(), &exclude)
                     }
                     CheckCommand::GenEnSummary {
                         check,

@@ -4,7 +4,7 @@
 //! `rejected:自动预筛-<类>`；默认实写，`--dry-run` 只报告。只动 new，不碰既有裁定账。
 
 use crate::term_hood::termhood_ok;
-use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
@@ -183,6 +183,17 @@ fn json_indent1(v: &Value) -> String {
     to_indent1(v)
 }
 
+fn write_atomic(path: &Path, content: &str) -> std::io::Result<()> {
+    let file = path.file_name().and_then(|s| s.to_str()).unwrap_or("file");
+    let tmp = path.with_file_name(format!(".{file}.tmp-{}", std::process::id()));
+    std::fs::write(&tmp, content)?;
+    let res = std::fs::rename(&tmp, path);
+    if res.is_err() {
+        let _ = std::fs::remove_file(&tmp);
+    }
+    res
+}
+
 fn rel_display(root: &Path, p: &Path) -> String {
     p.strip_prefix(root).unwrap_or(p).to_string_lossy().replace('\\', "/")
 }
@@ -202,7 +213,21 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
             format!("读 {} 失败", pool_path.display()),
         )]);
     };
-    let mut pool_json: Value = serde_json::from_str(&text).unwrap_or(Value::Null);
+    let mut pool_json: Value = match serde_json::from_str(&text) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("termbase.prescreen", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_DATA_ERROR",
+                format!("候选池非合法 JSON: {}: {e}", pool_path.display()),
+            )]);
+        }
+    };
+    if pool_json.get("candidates").and_then(Value::as_array).is_none() {
+        return Envelope::new("termbase.prescreen", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+            "E_DATA_ERROR",
+            format!("候选池缺 candidates 数组: {}", pool_path.display()),
+        )]);
+    }
     let mut counts: BTreeMap<String, usize> = BTreeMap::new();
     let mut rejected: BTreeMap<String, Vec<String>> = BTreeMap::new();
     let mut touched = 0usize;
@@ -259,7 +284,12 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
     };
     let mut manifest_path = String::new();
     if !dry_run {
-        let _ = std::fs::create_dir_all(&out_dir);
+        if let Err(e) = std::fs::create_dir_all(&out_dir) {
+            return Envelope::new("termbase.prescreen", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("创建输出目录 {} 失败: {e}", out_dir.display()),
+            )]);
+        }
         let mpath = out_dir.join(format!("prescreen-{today}.json"));
         if let Ok(old_text) = std::fs::read_to_string(&mpath)
             && let Ok(old) = serde_json::from_str::<Value>(&old_text)
@@ -300,19 +330,22 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
             }
             manifest.rejected = merged;
         }
-        let _ = std::fs::write(
-            &mpath,
-            format!(
-                "{}\n",
-                json_indent1(&serde_json::to_value(&manifest).unwrap_or(Value::Null))
-            ),
+        let manifest_text = format!(
+            "{}\n",
+            json_indent1(&serde_json::to_value(&manifest).unwrap_or(Value::Null))
         );
+        if let Err(e) = write_atomic(&mpath, &manifest_text) {
+            return Envelope::new("termbase.prescreen", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("写 {} 失败: {e}", mpath.display()),
+            )]);
+        }
         manifest_path = rel_display(root, &mpath);
-        let tmp = pool_path.with_extension("json.tmp");
-        let _ = std::fs::write(&tmp, json_indent1(&pool_json));
-        if std::fs::rename(&tmp, &pool_path).is_err() {
-            let _ = std::fs::write(&pool_path, json_indent1(&pool_json));
-            let _ = std::fs::remove_file(&tmp);
+        if let Err(e) = write_atomic(&pool_path, &json_indent1(&pool_json)) {
+            return Envelope::new("termbase.prescreen", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_WRITE",
+                format!("写候选池 {} 失败: {e}", pool_path.display()),
+            )]);
         }
     }
     Envelope::new("termbase.prescreen", EXIT_OK).with_data(json!({
@@ -329,6 +362,61 @@ pub fn run(root: &Path, pool: Option<&str>, out: Option<&str>, dry_run: bool) ->
 #[cfg(test)]
 mod tests {
     use super::*;
+    use std::path::{Path, PathBuf};
+
+    fn unique(tag: &str) -> PathBuf {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .expect("clock")
+            .as_nanos();
+        let root = std::env::temp_dir().join(format!("sep-prescreen-{}-{tag}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        root
+    }
+
+    fn write(root: &Path, rel: &str, content: &str) {
+        let p = root.join(rel);
+        if let Some(parent) = p.parent() {
+            std::fs::create_dir_all(parent).expect("mkdir");
+        }
+        std::fs::write(p, content).expect("write");
+    }
+
+    #[test]
+    fn invalid_pool_json_or_missing_candidates_errors_without_overwrite() {
+        let root = unique("invalid");
+        write(&root, "tasks/term-pool.json", "{not json");
+        let env = run(&root, None, None, false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert_eq!(
+            std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap(),
+            "{not json"
+        );
+        let raw = "{\"meta\": {}}";
+        write(&root, "tasks/term-pool.json", raw);
+        let env = run(&root, None, None, false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.message.contains("candidates")));
+        assert_eq!(std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap(), raw);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn pool_write_failure_returns_data_error() {
+        let root = unique("writefail");
+        write(&root, "tasks/term-pool.json", "{\"candidates\": []}");
+        // 用同名目录占住候选池写入的临时文件路径，确定性触发写失败。
+        let tmp_dir = root.join(format!("tasks/.term-pool.json.tmp-{}", std::process::id()));
+        std::fs::create_dir_all(&tmp_dir).unwrap();
+        let env = run(&root, None, None, false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"));
+        assert_eq!(
+            std::fs::read_to_string(root.join("tasks/term-pool.json")).unwrap(),
+            "{\"candidates\": []}"
+        );
+        std::fs::remove_dir_all(&root).ok();
+    }
 
     #[test]
     fn fixture_matches_python_classify() {

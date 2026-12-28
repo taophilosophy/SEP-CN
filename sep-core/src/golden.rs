@@ -11,7 +11,7 @@
 //! - 不比对 stderr：Python 工具的进度行属展示层，Rust 的结构化告警在
 //!   `warnings`，数据契约由 `data` 承担。`timeout` 只能事后判定，不能中断。
 
-use crate::{Cli, Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{CheckCommand, Cli, Command, Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use clap::Parser;
 use serde::{Deserialize, Serialize};
 use serde_json::{Value, json};
@@ -178,6 +178,17 @@ pub fn run(root: &Path, case: Option<&str>, all: bool, list: bool, check_map: bo
         return Envelope::new("golden", exit).with_data(data);
     }
 
+    if all && case.is_none() && active.is_empty() {
+        return Envelope::new("golden", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_GOLDEN_EMPTY",
+            format!(
+                "没有可回放的黄金案例（共 {} 例，全部退役或案例目录为空）：{}",
+                cases.len(),
+                root.join("tools/golden/cases").display()
+            ),
+        )]);
+    }
+
     let selected: Vec<(String, PathBuf)> = if let Some(name) = case {
         if !valid_case_name(name) {
             return Envelope::new("golden", EXIT_INPUT_MISSING)
@@ -277,18 +288,16 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     if argv.iter().any(|a| a == "--json") {
         failures.push("sep_command 不得包含 --json（回放器统一追加）".into());
     }
-    if argv.iter().any(|a| a == "--root") {
+    if argv.iter().any(|a| a == "--root" || a.starts_with("--root=")) {
         failures.push("sep_command 不得包含 --root（回放器以仓库根为准）".into());
+        return fail(name, true, failures);
     }
-    if argv.first().is_some_and(|a| a == "golden") {
-        return fail(name, true, vec!["sep_command 不得递归调用 golden".into()]);
-    }
-    if argv.first().is_some_and(|a| a == "check") && argv.get(1).is_some_and(|a| a == "golden" || a == "--all") {
-        return fail(
-            name,
-            true,
-            vec!["sep_command 不得经 check 回调 golden 或 --all（递归）".into()],
-        );
+    let cli = match parse_cli(&argv) {
+        Ok(cli) => cli,
+        Err(err) => return fail(name, true, vec![err]),
+    };
+    if let Some(message) = recursion_violation(&cli.command) {
+        return fail(name, true, vec![message.to_string()]);
     }
     if meta.env.as_ref().is_some_and(|env| !env.is_empty()) {
         return fail(name, true, vec!["sep_command 带 env，进程内回放不支持".into()]);
@@ -302,10 +311,7 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     };
     let timeout = Duration::from_secs(meta.timeout.unwrap_or(600));
     let start = Instant::now();
-    let envelope = match parse_and_run(root, &argv) {
-        Ok(envelope) => envelope,
-        Err(err) => return fail(name, true, vec![err]),
-    };
+    let envelope = run_cli(root, cli);
     if start.elapsed() > timeout {
         failures.push(format!(
             "超时（{}s）：实际 {:.1}s（进程内回放只能事后判定）",
@@ -337,17 +343,33 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
     }
 }
 
-/// 以与 CLI 相同的 clap 解析与 `run` 调度执行 `sep_command`。
-fn parse_and_run(root: &Path, argv: &[String]) -> Result<Envelope, String> {
+/// 以与 CLI 相同的 clap 解析执行 `sep_command`。
+fn parse_cli(argv: &[String]) -> Result<Cli, String> {
     let mut args = Vec::with_capacity(argv.len() + 2);
     args.push("sep".to_string());
     args.extend(argv.iter().cloned());
     args.push("--json".to_string());
-    let cli = Cli::try_parse_from(&args).map_err(|e| format!("sep_command 解析失败：{e}"))?;
+    Cli::try_parse_from(&args).map_err(|e| format!("sep_command 解析失败：{e}"))
+}
+
+/// 解析后判定递归入口：全局参数（如 `--quiet`）不得绕过 `golden` 与 `check --all` 守卫。
+fn recursion_violation(command: &Command) -> Option<&'static str> {
+    match command {
+        Command::Golden { .. } => Some("sep_command 不得递归调用 golden"),
+        Command::Check { all: true, .. } => Some("sep_command 不得经 check 回调 golden 或 --all（递归）"),
+        Command::Check {
+            command: Some(CheckCommand::Golden),
+            ..
+        } => Some("sep_command 不得经 check 回调 golden 或 --all（递归）"),
+        _ => None,
+    }
+}
+
+fn run_cli(root: &Path, cli: Cli) -> Envelope {
     REPLAYING.with(|flag| flag.set(true));
     let result = crate::run(cli.command, root);
     REPLAYING.with(|flag| flag.set(false));
-    Ok(result)
+    result
 }
 
 fn fail(name: &str, mapped: bool, failures: Vec<String>) -> CaseResult {
@@ -573,6 +595,27 @@ mod tests {
         }
     }
 
+    /// 写一个在空临时根上稳定通过的活跃案例（`check doc-size`：无文档即 scanned=0）。
+    fn write_doc_size_case(root: &Path, name: &str) {
+        let case_dir = root.join("tools/golden/cases").join(name);
+        std::fs::create_dir_all(&case_dir).expect("建案例目录");
+        let meta = json!({"name": name, "sep_command": ["check", "doc-size"]});
+        std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+        let expected = json!({
+            "exit_code": 0,
+            "stdout_json": {
+                "scanned": 0,
+                "limits": {"lines": 1000, "bytes": 102400, "rule_lines": 300, "rule_bytes": 30720},
+                "violations": []
+            }
+        });
+        std::fs::write(
+            case_dir.join("expected.json"),
+            serde_json::to_string(&expected).expect("expected"),
+        )
+        .expect("写 expected");
+    }
+
     #[test]
     fn retired_case_is_reported_not_replayed() {
         // 退役案例：`--all` 不执行、不计 failed，但必须显式列出理由；
@@ -588,11 +631,18 @@ mod tests {
         });
         std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
 
+        // active 为空（全部退役）：`--all` 不得假绿。
+        let empty = run(&guard.0, None, true, false, false);
+        assert_eq!(empty.exit_code, EXIT_INPUT_MISSING, "{empty:?}");
+        assert!(empty.errors.iter().any(|e| e.code == "E_GOLDEN_EMPTY"), "{empty:?}");
+
+        // 有活跃案例时：退役案例仍显式列出理由、不执行、不计 failed。
+        write_doc_size_case(&guard.0, "alive");
         let all = run(&guard.0, None, true, false, false);
         assert_eq!(all.exit_code, EXIT_OK, "退役不应计为失败：{all:?}");
-        assert_eq!(all.data["cases"], json!(1));
-        assert_eq!(all.data["active"], json!(0));
-        assert_eq!(all.data["passed"], json!(0));
+        assert_eq!(all.data["cases"], json!(2));
+        assert_eq!(all.data["active"], json!(1));
+        assert_eq!(all.data["passed"], json!(1));
         assert_eq!(all.data["failed"], json!(0));
         assert_eq!(all.data["retired"][0]["case"], json!("gone"));
         assert!(
@@ -604,6 +654,55 @@ mod tests {
         let one = run(&guard.0, Some("gone"), false, false, false);
         assert_eq!(one.exit_code, EXIT_INPUT_MISSING);
         assert!(one.errors.iter().any(|e| e.code == "E_GOLDEN_RETIRED"), "{one:?}");
+    }
+
+    #[test]
+    fn golden_all_with_empty_cases_dir_is_not_green() {
+        let guard = TempDirGuard(temp_root("golden-empty"));
+        std::fs::create_dir_all(guard.0.join("tools/golden/cases")).expect("建案例目录");
+        let env = run(&guard.0, None, true, false, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{env:?}");
+        assert!(env.errors.iter().any(|e| e.code == "E_GOLDEN_EMPTY"), "{env:?}");
+        let gate_env = gate(&guard.0);
+        assert_eq!(gate_env.exit_code, EXIT_INPUT_MISSING, "{gate_env:?}");
+        assert_eq!(gate_env.command, "check.golden");
+        assert!(
+            gate_env.errors.iter().any(|e| e.code == "E_GOLDEN_EMPTY"),
+            "{gate_env:?}"
+        );
+    }
+
+    #[test]
+    fn replay_rejects_root_equals_and_parsed_recursion() {
+        // 全局参数位置/写法不得绕过守卫：`--root=/x` 与 `--quiet` 插在子命令前/中。
+        let guard = TempDirGuard(temp_root("golden-guard"));
+        let cases = [
+            ("root-eq", vec!["check", "doc-size", "--root=/elsewhere"], "--root"),
+            ("quiet-all", vec!["check", "--quiet", "--all"], "递归"),
+            ("global-golden", vec!["--quiet", "golden", "--all"], "递归"),
+        ];
+        for (name, argv, _) in &cases {
+            let case_dir = guard.0.join("tools/golden/cases").join(*name);
+            std::fs::create_dir_all(&case_dir).expect("建案例目录");
+            let meta = json!({"name": *name, "sep_command": argv});
+            std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+        }
+        let env = run(&guard.0, None, true, false, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{env:?}");
+        let results = env.data["results"].as_array().expect("results 数组");
+        assert_eq!(results.len(), cases.len());
+        for (name, _, needle) in &cases {
+            let result = results
+                .iter()
+                .find(|r| r["case"] == json!(*name))
+                .unwrap_or_else(|| panic!("缺案例结果：{name}"));
+            assert_eq!(result["ok"], json!(false), "{result}");
+            let failures = result["failures"].as_array().expect("failures 数组");
+            assert!(
+                failures.iter().filter_map(Value::as_str).any(|f| f.contains(needle)),
+                "{name} 的失败应含 `{needle}`：{result}"
+            );
+        }
     }
 
     #[test]
@@ -626,6 +725,8 @@ mod tests {
         std::fs::create_dir_all(&case_dir).expect("建案例目录");
         let mut meta = json!({"name": "unmapped"});
         std::fs::write(case_dir.join("meta.json"), serde_json::to_string(&meta).expect("meta")).expect("写 meta");
+        // 保留一个活跃案例：全部退役时 active 为空，门禁按新契约报 E_GOLDEN_EMPTY。
+        write_doc_size_case(&guard.0, "alive");
 
         let red = gate(&guard.0);
         assert_eq!(red.exit_code, EXIT_VIOLATION, "{red:?}");

@@ -57,6 +57,19 @@ fn sha256_hex(text: &str) -> String {
     crate::hex_lower(Sha256::digest(text.as_bytes()))
 }
 
+/// 以 UTF-8 字符边界安全截取 `[start, end)` 区间（同 checks::render::safe_slice）。
+fn safe_slice(s: &str, start: usize, end: usize) -> &str {
+    let mut a = start.min(s.len());
+    while a > 0 && !s.is_char_boundary(a) {
+        a -= 1;
+    }
+    let mut b = end.min(s.len());
+    while b < s.len() && !s.is_char_boundary(b) {
+        b += 1;
+    }
+    &s[a..b]
+}
+
 fn build_terms(
     table: &md::Table,
     concepts: &BTreeMap<String, md::Row>,
@@ -508,8 +521,9 @@ pub fn run_check(root: &Path, kind_name: &str, idempotent: bool) -> Envelope {
                 .position(|(a, b)| a != b)
                 .unwrap_or_else(|| again.len().min(parsed.raw.len()));
             let start = pos.saturating_sub(40);
-            let a = &again[start..(pos + 40).min(again.len())];
-            let b = &parsed.raw[start..(pos + 40).min(parsed.raw.len())];
+            let end = pos.saturating_add(40);
+            let a = safe_slice(&again, start, end);
+            let b = safe_slice(&parsed.raw, start, end);
             errors.push(format!(
                 "check --idempotent：重序列化字节不一致 @{} again={:?} raw={:?}",
                 pos, a, b
@@ -630,6 +644,46 @@ mod tests {
         let env = run_extract(&root, None, None, None, None);
         assert_eq!(env.exit_code, EXIT_DATA_ERROR);
         assert!(env.errors.iter().any(|e| e.message.contains("概念表键未在术语表出现")));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn check_idempotent_slices_chinese_diff_on_char_boundary() {
+        let root = unique("idempotent-cjk");
+        let long = "在此在之意义中，此在总是已经对其存在有所领会，并且以某种方式与之相关；此在的存在论分析因而必须先于对存在的追问，此在总是我的此在。";
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            &format!(
+                "## A\n\n| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 此在 | Dasein | {long} | a/demo | ADR | 2026-12-01 |\n"
+            ),
+        );
+        write(
+            &root,
+            "zh/ren-ming-biao.md",
+            "## A\n\n| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Abelard | — | 阿伯拉尔 | 法国 | 1079-1142 | a/abelard | ADR | 2026-12-01 |\n",
+        );
+        write(
+            &root,
+            "baseline/term-concepts.md",
+            "| 键 | 定义 | 学科域 | 概念关系 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n| 此在 | 定义 | 形而上学 | — | ADR | 2026-12-01 |\n",
+        );
+        let env = run_extract(&root, None, None, None, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let path = root.join("baseline/termbase/terms.tbx");
+        let raw = fs::read_to_string(&path).expect("tbx");
+        let mutated = format!("{long}<");
+        assert_ne!(long, mutated);
+        let raw2 = raw.replacen(long, &mutated, 1);
+        assert_ne!(raw, raw2, "长译法应出现在 TBX 中");
+        fs::write(&path, &raw2).unwrap();
+        let check = run_check(&root, "terms", true);
+        assert_eq!(check.exit_code, EXIT_VIOLATION);
+        assert!(
+            check.errors.iter().any(|e| e.message.contains("check --idempotent")),
+            "{:?}",
+            check.errors
+        );
         fs::remove_dir_all(&root).expect("cleanup");
     }
 

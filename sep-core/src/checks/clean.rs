@@ -8,7 +8,7 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::time::SystemTime;
 
-const SKIP_DIRS: [&str; 8] = [
+const SKIP_DIRS: [&str; 9] = [
     ".git",
     "node_modules",
     "en",
@@ -17,6 +17,8 @@ const SKIP_DIRS: [&str; 8] = [
     "script",
     ".specify",
     ".zcode",
+    // 工具缓存（约 90 万文件）只由 run_cache 白名单处理，clean 垃圾扫描不进入。
+    ".mimosa",
 ];
 const PROTECTED_PATHS: [&str; 5] = ["en", "html", "zh", "baseline", "zh/SUMMARY.md"];
 const JUNK_DIRS: [&str; 6] = [
@@ -321,7 +323,8 @@ fn prune_expired(root: &Path, rel: &str, retention: u32) -> Result<usize, String
 /// 缓存清理：只处理白名单缓存目录；默认干跑，`--go` 才删除。
 /// `include_target` 允许删除 Rust 构建目录与 sccache；
 /// `include_mimosa` 允许删除安全扫描插件缓存（约 90 万文件）；
-/// `include_state`／`include_script`／`include_site` 分别允许删除运行报告、会话草稿与站点产物。
+/// `include_state`／`include_script` 分别允许删除运行报告、会话草稿；
+/// `include_site` 允许删除站点缓存（`.vitepress/cache-build`）与站点产物（`.vitepress/dist*`、`public/mathjax`）。
 pub fn run_cache(
     root: &Path,
     go: bool,
@@ -329,23 +332,36 @@ pub fn run_cache(
     include_mimosa: bool,
     include_state: bool,
     include_script: bool,
-    _include_site: bool,
+    include_site: bool,
 ) -> Envelope {
-    let candidates: [(&str, &str, bool); 13] = [
-        (".mimosa", "tool-cache", include_mimosa),
-        ("sep-core/.mimosa", "tool-cache", include_mimosa),
-        ("sep-core/target", "rust-build", include_target),
-        (".sccache", "build-accel", include_target),
-        ("node_modules/.cache", "node-cache", true),
-        (".pytest_cache", "python-cache", true),
-        (".mypy_cache", "python-cache", true),
-        (".ruff_cache", "python-cache", true),
-        ("__pycache__", "python-cache", true),
-        ("tools/__pycache__", "python-cache", true),
-        ("script/__pycache__", "python-cache", true),
-        ("state", "run-report", include_state),
-        ("script", "session-draft", include_script),
+    let mut candidates: Vec<(String, &'static str, bool)> = vec![
+        (".mimosa".to_string(), "tool-cache", include_mimosa),
+        ("sep-core/.mimosa".to_string(), "tool-cache", include_mimosa),
+        ("sep-core/target".to_string(), "rust-build", include_target),
+        (".sccache".to_string(), "build-accel", include_target),
+        ("node_modules/.cache".to_string(), "node-cache", true),
+        (".vitepress/cache".to_string(), "site-cache", true),
+        (".vitepress/cache-build".to_string(), "site-cache", include_site),
+        (".vitepress/dist".to_string(), "site-build", include_site),
+        ("public/mathjax".to_string(), "site-build", include_site),
+        (".pytest_cache".to_string(), "python-cache", true),
+        (".mypy_cache".to_string(), "python-cache", true),
+        (".ruff_cache".to_string(), "python-cache", true),
+        ("__pycache__".to_string(), "python-cache", true),
+        ("tools/__pycache__".to_string(), "python-cache", true),
+        ("script/__pycache__".to_string(), "python-cache", true),
+        ("state".to_string(), "run-report", include_state),
+        ("script".to_string(), "session-draft", include_script),
     ];
+    // ADR-0111：`.vitepress/dist-*` 分片属站点产物，同样受 `--include-site` 控制。
+    if let Ok(entries) = fs::read_dir(root.join(".vitepress")) {
+        for entry in entries.flatten() {
+            let name = entry.file_name().to_string_lossy().to_string();
+            if name.starts_with("dist-") && entry.path().is_dir() {
+                candidates.push((format!(".vitepress/{name}"), "site-build", include_site));
+            }
+        }
+    }
     let root_canon = fs::canonicalize(root).unwrap_or_else(|_| root.to_path_buf());
     let scanned: Vec<Option<CacheTarget>> = candidates
         .par_iter()
@@ -358,7 +374,7 @@ pub fn run_cache(
             let retention = retention_days_for(kind);
             let excluded = |reason: &'static str| {
                 Some(CacheTarget {
-                    path: (*rel).to_string(),
+                    path: rel.clone(),
                     kind,
                     files: 0,
                     bytes: 0,
@@ -382,7 +398,7 @@ pub fn run_cache(
             if !canon.starts_with(&root_canon) {
                 return excluded("outside-root");
             }
-            if under(rel, &NEVER_DELETE) {
+            if under(rel.as_str(), &NEVER_DELETE) {
                 return excluded("protected");
             }
             let (files, bytes, newest) = dir_usage(&path);
@@ -412,7 +428,7 @@ pub fn run_cache(
                 "eligible"
             };
             Some(CacheTarget {
-                path: (*rel).to_string(),
+                path: rel.clone(),
                 kind,
                 files,
                 bytes,
@@ -530,6 +546,10 @@ pub fn run(root: &Path, _check: bool, strict: bool, go: bool) -> Envelope {
     let mut failures = Vec::new();
     if go {
         for target in &targets {
+            // 保护路径一律拒删：strict 已在 issues 中报“越界目标”，非 strict 也不得越界。
+            if under(&target.path, &PROTECTED_PATHS) {
+                continue;
+            }
             if let Err(err) = delete(root, target) {
                 failures.push(err);
             }
@@ -614,6 +634,52 @@ mod tests {
         .iter()
         .map(|s| (*s).to_string())
         .collect()
+    }
+
+    #[test]
+    fn collect_skips_mimosa_tool_cache() {
+        let root = clean_fixture("mimosa");
+        fs::create_dir_all(root.join(".mimosa")).expect("建 .mimosa 目录失败");
+        fs::write(root.join(".mimosa/cache.log"), "").expect("写 .mimosa 文件失败");
+        fs::create_dir_all(root.join("specs/demo/.mimosa")).expect("建嵌套 .mimosa 目录失败");
+        fs::write(root.join("specs/demo/.mimosa/junk.tmp"), "").expect("写嵌套 .mimosa 文件失败");
+        let targets = collect(&root, &fixture_tracked());
+        assert!(
+            !targets.iter().any(|t| t.path.contains(".mimosa")),
+            "工具缓存不得进入垃圾扫描：{targets:?}"
+        );
+        assert!(targets.iter().any(|t| t.path == "state/a.tmp"));
+        fs::remove_dir_all(&root).expect("清理 fixture 失败");
+    }
+
+    fn git_init(root: &Path) {
+        let status = Command::new("git")
+            .args(["init", "-q"])
+            .current_dir(root)
+            .status()
+            .expect("git init 执行失败");
+        assert!(status.success(), "git init 失败");
+    }
+
+    #[test]
+    fn go_never_deletes_protected_targets() {
+        let root = clean_fixture("protected-go");
+        git_init(&root);
+        fs::write(root.join("zh/scratch.bak"), "x").expect("写保护路径垃圾失败");
+        // strict + go：报越界并拒绝删除
+        let env = run(&root, true, true, true);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        assert!(root.join("zh/scratch.bak").exists(), "保护路径不得删除");
+        let issues = env.data["issues"].as_array().expect("issues");
+        assert!(
+            issues.iter().any(|v| v.as_str() == Some("越界目标：zh/scratch.bak")),
+            "{issues:?}"
+        );
+        // 非 strict + go：仍不得越过保护路径
+        let env = run(&root, false, false, true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert!(root.join("zh/scratch.bak").exists(), "非 strict 也不得删除保护路径");
+        fs::remove_dir_all(&root).expect("清理 fixture 失败");
     }
 
     #[test]
@@ -727,6 +793,60 @@ mod tests {
         assert!(!root.join(".mimosa").exists());
         let deleted = env.data["deleted"].as_array().expect("deleted");
         assert_eq!(deleted.len(), 2);
+        fs::remove_dir_all(root).expect("cleanup");
+    }
+
+    #[test]
+    fn cache_site_targets_require_include_site() {
+        let root = cache_fixture("site");
+        for rel in [
+            ".vitepress/cache/state.bin",
+            ".vitepress/dist/index.html",
+            ".vitepress/dist-part/part.html",
+            "public/mathjax/tex-svg.js",
+        ] {
+            let p = root.join(rel);
+            fs::create_dir_all(p.parent().expect("parent")).expect("建站点夹具目录失败");
+            fs::write(&p, b"site").expect("写站点夹具文件失败");
+        }
+        for rel in [
+            ".vitepress/cache/state.bin",
+            ".vitepress/dist/index.html",
+            ".vitepress/dist-part/part.html",
+            "public/mathjax/tex-svg.js",
+        ] {
+            backdate(&root.join(rel), 40);
+        }
+        let dry = run_cache(&root, false, false, false, false, false, false);
+        let targets = dry.data["targets"].as_array().expect("targets");
+        let find = |path: &str| {
+            targets
+                .iter()
+                .find(|t| t["path"] == path)
+                .unwrap_or_else(|| panic!("缺站点目标 {path}：{targets:?}"))
+        };
+        assert_eq!(find(".vitepress/cache")["eligible"], true, "站点缓存默认按保留期可清");
+        for path in [".vitepress/dist", ".vitepress/dist-part", "public/mathjax"] {
+            let t = find(path);
+            assert_eq!(t["kind"], "site-build", "{path}");
+            assert_eq!(t["eligible"], false, "{path}");
+            assert_eq!(t["reason"], "flag-required", "{path}");
+        }
+        let dry_with_flag = run_cache(&root, false, false, false, false, false, true);
+        let flagged = dry_with_flag.data["targets"].as_array().expect("targets");
+        for path in [".vitepress/dist", ".vitepress/dist-part", "public/mathjax"] {
+            let t = flagged
+                .iter()
+                .find(|t| t["path"] == path)
+                .unwrap_or_else(|| panic!("缺站点目标 {path}"));
+            assert_eq!(t["eligible"], true, "--include-site 应放开 {path}");
+        }
+        let go = run_cache(&root, true, false, false, false, false, true);
+        assert_eq!(go.exit_code, EXIT_OK, "{:?}", go.errors);
+        assert!(!root.join(".vitepress/cache").exists());
+        assert!(!root.join(".vitepress/dist").exists());
+        assert!(!root.join(".vitepress/dist-part").exists());
+        assert!(!root.join("public/mathjax").exists());
         fs::remove_dir_all(root).expect("cleanup");
     }
 

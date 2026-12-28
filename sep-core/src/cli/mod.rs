@@ -391,7 +391,7 @@ pub enum Command {
         /// 结果目录（默认 specs/062-phase12-recheck/results）
         #[arg(long = "out-dir")]
         out_dir: Option<PathBuf>,
-        /// 干跑：不写任何文件
+        /// 干跑：不写任何文件（须与 --no-fetch 同用）
         #[arg(long = "no-write")]
         no_write: bool,
     },

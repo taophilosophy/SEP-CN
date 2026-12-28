@@ -20,7 +20,7 @@ static REMOTE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)^(https?:|dat
 static ABS_PATH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^/").unwrap());
 static INLINE_CODE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"`[^`]*`").unwrap());
 
-const SKIP_DIRS: [&str; 11] = [
+const SKIP_DIRS: [&str; 15] = [
     ".git",
     ".gitbook",
     "node_modules",
@@ -32,6 +32,10 @@ const SKIP_DIRS: [&str; 11] = [
     "dist",
     "en",
     "html",
+    ".mimosa",
+    ".screenshots",
+    "target",
+    "sep-core",
 ];
 const IMG_EXT: [&str; 7] = [".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".bmp"];
 /// 中文图片引用的唯一基座（ADR-0115：根 assets 已注销，en/assets 是唯一派生库）。
@@ -518,6 +522,28 @@ mod tests {
             Some("dir/Img.png".to_string())
         );
         assert!(case_hit(&root.join("nope/x.png")).is_none());
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn walk_md_skips_cache_and_build_dirs() {
+        let root = unique("walk-skip");
+        write(&root, "zh/a/doc.md", "x");
+        write(&root, "rules/b.md", "x");
+        write(&root, ".mimosa/cache.md", "x");
+        write(&root, "specs/p/.mimosa/nested.md", "x");
+        write(&root, "specs/q/target/build.md", "x");
+        write(&root, "sep-core/target/doc.md", "x");
+        write(&root, "sep-core/README.md", "x");
+        write(&root, ".screenshots/shot.md", "x");
+        let mut out = Vec::new();
+        walk_md(&root, &mut out);
+        let rels: Vec<String> = out.iter().map(|p| rel(&root, p)).collect();
+        assert_eq!(
+            rels,
+            vec!["rules/b.md".to_string(), "zh/a/doc.md".to_string()],
+            "缓存／构建目录不得遍历"
+        );
         std::fs::remove_dir_all(&root).expect("cleanup");
     }
 

@@ -16,7 +16,7 @@
 | E | assembly／yuanwen／CI 与配置 | 42 | 23 | 2／16／5 |
 | **合计** | | **163**（含配置交叉） | **219** | **19／116／84** |
 
-- 状态分布：`CONFIRMED_DEFECT` 206、`ACCEPTED_RISK` 8、`FALSE_POSITIVE` 5、`FIXED` 0。
+- 状态分布（2026-12-28 K3 第一批修复后）：`FIXED` 33、`CONFIRMED_DEFECT` 173、`ACCEPTED_RISK` 8、`FALSE_POSITIVE` 5（K1 审计完成时为 `CONFIRMED_DEFECT` 206、`FIXED` 0）。
 - 复核：219 行全部通过程序化校验（文件存在、行号在文件行数内）；high 项抽核原文一致（A-01／A-02／B-34／B-62／B-64／B-72／C-01／C-02／C-12／C-13／C-15／C-40／D-01～D-04／E-01／E-02 等），其余按切片证据列为候选清单，K3 修复时逐条复核并映射到修复提交。
 
 ## 高优先 findings（19 条，摘录）
@@ -45,7 +45,8 @@
 
 ## 分类口径与去向
 
-- `CONFIRMED_DEFECT`：代码证据与触发路径明确（206 条）；K3 逐条“修前红、修后绿”修复并附回归测试，或经用户裁定转 `ACCEPTED_RISK`。
+- **K3 第一批进展（2026-12-28）**：7 个文件所有权互不重叠的修复切片子代理修复 33 条（high 19 全清；medium 11；low 3），新增 56 个回归测试；“修前红、修后绿”与验证记录见 `results/k3-fixes.md`。余 `CONFIRMED_DEFECT` 173 条（medium 104／low 69）待后续批次；K3 未收口。
+- `CONFIRMED_DEFECT`：代码证据与触发路径明确（原 206 条，现有 173 条）；K3 逐条“修前红、修后绿”修复并附回归测试，或经用户裁定转 `ACCEPTED_RISK`。
 - `ACCEPTED_RISK`（8 条）：模块注释／文档已声明的已知风险（如 net_guard DNS 重绑定窗口、golden 超时无法中断等），保留为风险登记。
 - `FALSE_POSITIVE`（5 条）：初筛怀疑经核对不成立（如已带长度守卫的切片、ASCII 定界符安全），不修。
 - 与 K1 验收口径对应：逐条可回源 `file:line`、四态定性、无“只报数量不给出处”条目；证据文件 `results/k1-findings.tsv`。

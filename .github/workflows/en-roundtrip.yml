@@ -49,16 +49,33 @@ jobs:
         id: divergence
         continue-on-error: true
         run: |
+          set -euo pipefail
+          rc=0
           ./sep-core/target/release/sep --root . --json check divergence \
-            > "$RUNNER_TEMP/divergence-envelope.json" || true
-          if jq -e '.data' "$RUNNER_TEMP/divergence-envelope.json" \
-            > "$RUNNER_TEMP/divergence.json" 2>/dev/null; then
+            > "$RUNNER_TEMP/divergence-envelope.json" || rc=$?
+          if jq -e '(.exit_code | type == "number") and (.data.failures | type == "array")' \
+            "$RUNNER_TEMP/divergence-envelope.json" >/dev/null 2>&1; then
+            jq -c '.data' "$RUNNER_TEMP/divergence-envelope.json" > "$RUNNER_TEMP/divergence.json"
             COUNT=$(jq -r '.failures | length' "$RUNNER_TEMP/divergence.json")
+            ENV_CODE=$(jq -r '.exit_code' "$RUNNER_TEMP/divergence-envelope.json")
+            if [ "$rc" != "$ENV_CODE" ]; then
+              echo "divergence 退出码与 envelope 不一致（rc=$rc exit_code=$ENV_CODE）"
+              echo "ok=0" >> "$GITHUB_OUTPUT"
+              exit 1
+            fi
+            if { [ "$ENV_CODE" = "0" ] && [ "$COUNT" = "0" ]; } || { [ "$ENV_CODE" = "1" ] && [ "$COUNT" != "0" ]; }; then
+              echo "failures=$COUNT" >> "$GITHUB_OUTPUT"
+              echo "ok=1" >> "$GITHUB_OUTPUT"
+            else
+              echo "divergence 退出码与失败数不一致（rc=$rc exit_code=$ENV_CODE failures=$COUNT）"
+              echo "ok=0" >> "$GITHUB_OUTPUT"
+              exit 1
+            fi
           else
-            COUNT=0
-            echo "divergence 输出不可解析（见工件）"
+            echo "divergence 输出不可解析（rc=$rc，见工件）"
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            exit 1
           fi
-          echo "failures=$COUNT" >> "$GITHUB_OUTPUT"
 
       - name: ② I2 正向重放（md ≡ convert(en)）
         id: fidelity
@@ -88,37 +105,49 @@ jobs:
         id: assemble
         continue-on-error: true
         run: |
-          set -o pipefail
+          set -euo pipefail
+          rc=0
           ./sep-core/target/release/sep --root . --quiet assemble roundtrip --all \
-            --out "$RUNNER_TEMP/assembly-scan.json" || true
-          if [ -f "$RUNNER_TEMP/assembly-scan.json" ]; then
+            --out "$RUNNER_TEMP/assembly-scan.json" || rc=$?
+          if { [ "$rc" = "0" ] || [ "$rc" = "1" ]; } && \
+            jq -e '(.total | type == "number") and (.ok | type == "number") and (.fail | type == "number") and (.skipped | type == "number") and (.entries | type == "array")' \
+              "$RUNNER_TEMP/assembly-scan.json" >/dev/null 2>&1; then
             jq -r '"B3.1 \(.total) 件：不动点 \(.ok)／失败 \(.fail)／跳过 \(.skipped)"' \
               "$RUNNER_TEMP/assembly-scan.json" | tee "$RUNNER_TEMP/assembly.log"
             echo "ok=1" >> "$GITHUB_OUTPUT"
           else
+            echo "B3.1 扫描失败或输出不可解析（rc=$rc）"
             echo "ok=0" >> "$GITHUB_OUTPUT"
+            exit 1
           fi
 
       - name: ③′ B3.2 页面级判定（只读判官）
         id: page
         continue-on-error: true
         run: |
-          set -o pipefail
+          set -euo pipefail
+          rc=0
           ./sep-core/target/release/sep --root . --quiet assemble page --all \
-            --out "$RUNNER_TEMP/page-scan.json" || true
-          if [ -f "$RUNNER_TEMP/page-scan.json" ]; then
+            --out "$RUNNER_TEMP/page-scan.json" || rc=$?
+          if { [ "$rc" = "0" ] || [ "$rc" = "1" ]; } && \
+            jq -e '(.total | type == "number") and (.counts | type == "object") and (.entries | type == "array") and (.pool_bytes | type == "number") and (.page_bytes | type == "number")' \
+              "$RUNNER_TEMP/page-scan.json" >/dev/null 2>&1; then
             jq -r '"B3.2 \(.total) 件：\(.counts | to_entries | map("\(.key) \(.value)") | join("／"))；池 \(.pool_bytes) B / 页 \(.page_bytes) B"' \
               "$RUNNER_TEMP/page-scan.json" | tee "$RUNNER_TEMP/page.log"
             echo "ok=1" >> "$GITHUB_OUTPUT"
           else
+            echo "B3.2 页面判定失败或输出不可解析（rc=$rc）"
             echo "ok=0" >> "$GITHUB_OUTPUT"
+            exit 1
           fi
 
       - name: ④ 与基线对比（变动＝差集）
         id: drift
-        if: always() && steps.assemble.outputs.ok == '1'
+        if: always() && steps.divergence.outputs.ok == '1' && steps.assemble.outputs.ok == '1' && steps.page.outputs.ok == '1'
+        continue-on-error: true
         run: |
-          set -o pipefail
+          set -euo pipefail
+          rc=0
           ./sep-core/target/release/sep --root . --quiet check roundtrip-drift \
             --fresh "$RUNNER_TEMP/assembly-scan.json" \
             --baseline specs/053-en-template-audit/results/assembly-scan-all.json \
@@ -126,8 +155,26 @@ jobs:
             --fidelity "${{ steps.fidelity.outputs.code }}" \
             --page "$RUNNER_TEMP/page-scan.json" \
             --page-baseline specs/053-en-template-audit/results/page-scan-all.json \
-            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" --quiet || true
-          echo "changed=$(jq -r '.changed' "$RUNNER_TEMP/drift.json")" >> "$GITHUB_OUTPUT"
+            --json-out "$RUNNER_TEMP/drift.json" --md "$RUNNER_TEMP/drift.md" --quiet || rc=$?
+          if [ "$rc" != "0" ]; then
+            echo "roundtrip-drift 失败（rc=$rc）"
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            exit "$rc"
+          fi
+          if ! jq -e '(.schema | type == "string") and (.changed | type == "boolean")' \
+            "$RUNNER_TEMP/drift.json" >/dev/null 2>&1; then
+            echo "drift.json 缺失或字段不合法"
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          if [ ! -f "$RUNNER_TEMP/drift.md" ]; then
+            echo "drift.md 缺失"
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
+          CHANGED=$(jq -r '.changed' "$RUNNER_TEMP/drift.json")
+          echo "changed=$CHANGED" >> "$GITHUB_OUTPUT"
+          echo "ok=1" >> "$GITHUB_OUTPUT"
 
       - name: 归档报告
         if: always()
@@ -180,7 +227,7 @@ jobs:
           fi
 
       - name: 巡检自身失败时另开问题
-        if: failure() || steps.assemble.outputs.ok != '1' || steps.patches.outputs.ok != '1'
+        if: always() && (failure() || steps.divergence.outputs.ok != '1' || steps.assemble.outputs.ok != '1' || steps.page.outputs.ok != '1' || steps.patches.outputs.ok != '1' || steps.drift.outputs.ok != '1')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

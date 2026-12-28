@@ -1,0 +1,103 @@
+# 073-K3 缺陷修复报告（第一批，2026-12-28）
+
+- 任务：073-K3——K1 确认缺陷逐处“修前红、修后绿”修复并附回归测试（K1 基线 206 条 `CONFIRMED_DEFECT`）。
+- 本轮范围：用户 2026-12-28 批准至多 7 个子代理；按文件所有权切分 7 个互不重叠切片，共修复 **33 条**（high 19 全清、medium 11、low 3）。K3 尚未收口，余 **173 条** `CONFIRMED_DEFECT` 待后续批次；073 计数保持 **124 单元／81 完成／43 剩余**。
+- 方法：各子代理只改自己清单内的文件、写报告至 `state/k3/k3-1.md`–`k3-7.md`（工作区草稿，未入库）；主代理统一补齐跨文件接线（`cli/check.rs`、`cli/mod.rs` 帮助文本）、编译、`cargo fmt`、全量测试、clippy、deny、本地门禁复核并提交。
+- 产物：本文件；`results/k1-findings.tsv` 中 33 条状态转 `FIXED`；回归测试清单见 §3。
+
+## 1 逐切片与逐条结论
+
+| 切片 | findings（均 fixed） | 修改文件 | 新增测试数 |
+| ---- | ---- | ---- | ----: |
+| k3-1 | A-01、A-02、A-06 | `checks/fidelity.rs`、`checks/en_lint.rs` | 4 |
+| k3-2 | B-01、B-03、B-34、B-62、B-63 | `checks/math.rs`、`checks/render_artifacts.rs`、`checks/term_pool.rs` | 12 |
+| k3-3 | B-64、B-65、B-72、B-73、B-25、B-26 | `checks/terms.rs`、`golden.rs`、`checks/py_manifest.rs` | 6 |
+| k3-4 | C-01、C-02、C-12、C-13、C-15 | `backfill.rs`、`termbase/{extract,prescreen,harvest,flow}.rs` | 6 |
+| k3-5 | C-40、D-01、D-02 | `compare.rs`、`fetch/entry.rs`、`fetch.rs` | 10 |
+| k3-6 | D-03、D-04、E-01、E-02 | `phase12.rs`、`assembly/codec.rs`、`.github/workflows/en-roundtrip.yml` | 8（E-02 无 Rust 单测，见下） |
+| k3-7 | A-08、A-09、A-22、A-04、A-05、A-10、A-26 | `checks/images.rs`、`checks/clean.rs`、`checks/logic.rs` | 10 |
+| **合计** | **33** | 24 个生产/测试与配置文件 | **56** |
+
+### 1.1 高优先项（19 条，全部覆盖）
+
+| ID | 位置 | 修复摘要 | 回归测试 |
+| ---- | ---- | ---- | ---- |
+| A-01 | `checks/fidelity.rs` | `load_baseline` 改 `Result`；缺台账／坏 JSON／缺 `entries` → `EXIT_DATA_ERROR`＋`E_DATA`；全部受检件无基线（含空表）在 `--gate` 下判红，非 gate 只报告；`--dump` 不依赖 baseline | `missing_or_invalid_baseline_is_data_error`、`empty_baseline_with_entries_blocks_gate` |
+| A-02 | `checks/en_lint.rs` | `lint_slugs` 的 `failed` 直接取 `env.exit_code != EXIT_OK`，与 `run()` 同一 pass 判据（含 `anchors_missing`） | `lint_slugs_fails_on_missing_anchor` |
+| B-01 | `checks/math.rs` | baseline 缺失 → `EXIT_INPUT_MISSING`；坏 JSON／缺 `entries` → `EXIT_DATA_ERROR`，不再静默 OK | `missing_baseline_is_input_missing`、`invalid_baseline_json_is_data_error`、`empty_entries_is_data_error` |
+| B-34 | `checks/render_artifacts.rs` | 取消隐式 `.vitepress/dist` 默认；无 `--dir`／目录缺失／空目录（含被 exclude 排空）均 fail-closed；新增门禁入口 `run`；主代理将 `cli/check.rs` 接线切到 `run` 并同步帮助文本 | `missing_dir_reports_error_instead_of_empty_pass`、`default_dir_requires_explicit_dir_flag`、`empty_dir_is_error_not_green`、`run_maps_input_errors_and_clean_scan_ok` |
+| B-62 | `checks/term_pool.rs` | 候选池坏 JSON／缺 `candidates` 数组 → `EXIT_DATA_ERROR`；显式空数组仍合法 | `invalid_pool_json_reports_data_error`、`pool_missing_candidates_array_reports_data_error` |
+| B-64 | `checks/terms.rs` | 登记册缺失/不可读 → `EXIT_INPUT_MISSING`＋`E_INPUT_MISSING`，不再空表通过 | `missing_registry_is_input_missing_not_green` |
+| B-72 | `golden.rs` | 拒绝所有 `--root`／`--root=…` 形式；用 clap 解析后的 `command` 判定递归（`Golden`／`Check --all`／`Check golden`） | `replay_rejects_root_equals_and_parsed_recursion` |
+| C-01 | `backfill.rs` | 删除硬编码 `gate_names`，判据改由 `rules/pipeline.json` 按节点 `criteria` 驱动；补接 `errata_check`（只取 `errata-apply` issue）；缺失/非法配置显式报错；未知判据 fail | `backfill::tests::rv01_uses_pipeline_criteria_and_runs_errata_check` |
+| C-02 | `termbase/extract.rs` | `run_check --idempotent` 差异窗口改用 `safe_slice` 按 UTF-8 边界对齐，中文 TBX 不再 panic | `check_idempotent_slices_chinese_diff_on_char_boundary` |
+| C-12 | `termbase/prescreen.rs` | 候选池坏 JSON／缺 `candidates` → `EXIT_DATA_ERROR` 且不写盘；manifest 与池写盘改原子写并传播错误 | `invalid_pool_json_or_missing_candidates_errors_without_overwrite`、`pool_write_failure_returns_data_error` |
+| C-13 | `termbase/harvest.rs` | 空池仅在文件不存在时创建；存在但读/解析失败或缺 `candidates` → `EXIT_DATA_ERROR`，不覆盖旧池 | `invalid_or_candidate_missing_pool_errors_without_overwrite` |
+| C-15 | `termbase/flow.rs` | 三份写盘改原子写并检查错误；失败返回 `EXIT_DATA_ERROR`，data 记 `wrote=false`、`written`、`failed` | `write_failure_returns_data_error_and_lists_written_files` |
+| C-40 | `compare.rs` | `--html` 路径先校验存在/可读，空内容拒绝比较；失败返回退出码 2 且不写 changes | `compare_slug_missing_html_input_is_error_not_all_removed`、`compare_slug_empty_html_input_is_error_not_all_removed` |
+| D-01 | `fetch/entry.rs` | 新增 `try_load`：缺账／坏 JSON／缺 `entries` → 硬错；`load` 置毒，`fetch_one` 在建目录/联网前拒绝，`upsert` 拒绝覆盖损坏账本 | `corrupt_baseline_is_rejected_and_ledger_preserved`、`poisoned_baseline_load_refuses_upsert`、`missing_baseline_try_load_is_error_and_creates_nothing`、`fetch_one_aborts_before_network_when_baseline_unreadable` |
+| D-02 | `fetch.rs` | catalog 写入前校验规模（items ≥1500、aliases ≥500）；旧基线缺失/损坏拒绝写回；原子写＋`.bak` 备份＋回读比对，失败传播 | `catalog_parse_guard_rejects_empty_and_shrunken_results`、`load_catalog_baseline_rejects_missing_corrupt_and_itemless`、`write_catalog_baseline_backs_up_old_and_replaces_atomically`、`write_catalog_baseline_propagates_replace_failure_and_cleans_tmp` |
+| D-03 | `phase12.rs` | `--no-write` 与默认抓取互斥：同时出现返回 `EXIT_INPUT_MISSING`／`E_INPUT`，不触碰任何文件 | `no_write_with_fetch_fails_without_touching_tree` |
+| D-04 | `phase12.rs` | `ok` 纳入 fetch、patches、B3 重建退出码；任一步失败 → `ok=false`、`EXIT_VIOLATION` | `fetch_failure_marks_run_not_ok`、`rebuild_b3_failure_marks_run_not_ok`、`compute_ok_requires_all_step_exits_ok` |
+| E-01 | `assembly/codec.rs` | 字典哈希改流式并与旧序列化等价；`unpack_pool` 强制校验 `dict_sha256`；`write_retry` 原子化；`repack_pools` 两阶段回验＋临时文件 fsync＋备份回滚提交 | `dict_sha256_matches_legacy_value_serialization`、`unpack_pool_rejects_dict_sha256_mismatch`、`repack_pools_rejects_stale_pool_and_keeps_files_untouched`、`repack_pools_rewrites_consistent_dict_and_pools` |
+| E-02 | `.github/workflows/en-roundtrip.yml` | 去掉关键检查 `\|\| true`；divergence/assemble/page/drift 校验 JSON 字段与退出码一致性，失败置 `ok=0`；broken issue 条件纳入全步骤 | 工作流无 Rust 单测；已做 YAML 解析、`bash -n`、真实基线 `jq` 谓词校验 |
+
+### 1.2 本轮同时修复的中低优先项（14 条）
+
+| ID | 级别 | 位置 | 修复摘要 | 回归测试 |
+| ---- | ---- | ---- | ---- | ---- |
+| A-06 | medium | `checks/en_lint.rs` | `html-purity` 改 `literal_tag_spans` 整行扫描，逐个核对白名单标签；同一行仍只报一条 | `html_purity_checks_every_tag_on_line` |
+| B-03 | medium | `checks/math.rs` | 指定 slug 未命中 → `EXIT_INPUT_MISSING`；无任何可检条目 → `EXIT_DATA_ERROR` | `unknown_slug_is_input_missing_but_known_slug_checked` |
+| B-25 | medium | `checks/py_manifest.rs` | `cleandoc` 按字符而非字节计算缩进与切片，避免全角空格混用 panic | `cleandoc_margin_is_character_based_with_fullwidth_indent` |
+| B-26 | low | `checks/py_manifest.rs` | `git log` 加 `-z` 并解析 token，非 ASCII 路径不再被 quotepath 转义漏计 | `last_change_dates_handles_non_ascii_paths` |
+| B-63 | medium | `checks/term_pool.rs` | manifest 成为必需事实源：找不到 `prescreen-*.json` → `EXIT_INPUT_MISSING`；读失败／坏 JSON 显式报错，I2 不再跳过 | `missing_manifest_reports_input_missing`、`unreadable_or_invalid_manifest_is_reported` |
+| B-65 | medium | `checks/terms.rs` | 人名表缺失/不可读 → `EXIT_INPUT_MISSING`＋`E_INPUT_MISSING` | `missing_person_table_is_input_missing_not_green` |
+| B-73 | medium | `golden.rs` | `--all` 无活跃案例（空目录或全退役）→ `E_GOLDEN_EMPTY`／`EXIT_INPUT_MISSING`，不假绿 | `golden_all_with_empty_cases_dir_is_not_green` |
+| A-04 | medium | `checks/logic.rs` | logic `--init` 合并旧 verdict/reviewer/note，按句文匹配；整文件内存序列化后原子替换；写失败返回 `EXIT_VIOLATION`＋`E_WRITE` | `logic_init_merges_old_verdicts_and_writes_hash`、`logic_init_reports_write_failure` |
+| A-05 | medium | `checks/logic.rs` | 骨架写入 `text_sha256`（schema v2）；gate 校验哈希、逐条 `id/zh/loc` 对齐及覆盖率 100% | `logic_gate_flags_stale_skeleton_after_text_change`、`logic_gate_flags_legacy_skeleton_without_hash`、`logic_gate_flags_row_mismatch` |
+| A-08 | medium | `checks/images.rs` | `SKIP_DIRS` 增加 `.mimosa`、`.screenshots`、`target`、`sep-core` | `walk_md_skips_cache_and_build_dirs` |
+| A-09 | medium | `checks/clean.rs` | `SKIP_DIRS` 增加 `.mimosa` | `collect_skips_mimosa_tool_cache` |
+| A-10 | medium | `checks/clean.rs` | `--include-site` 接线：补齐 `.vitepress/cache`、`cache-build`、`dist*`、`public/mathjax` 候选 | `cache_site_targets_require_include_site` |
+| A-22 | low | `checks/clean.rs` | 删除循环过滤 `PROTECTED_PATHS`，strict 下报越界仍不删除 | `go_never_deletes_protected_targets` |
+| A-26 | low | `checks/logic.rs` | 读取失败在任何写盘/gate 判定前返回 `EXIT_INPUT_MISSING`＋`E_READ`，保留旧骨架 | `logic_read_failure_is_explicit_and_preserves_skeleton` |
+| 辅助 | — | `cli/check.rs`、`cli/mod.rs` | `render-artifacts` 切至 `run` 并更新 `--dir` 帮助；`phase12 --no-write` 帮助注明须与 `--no-fetch` 同用 | `render_artifacts::run` 单测已覆盖 |
+
+## 2 主代理复核与测试修正
+
+- 修复编译错误 2 处：`backfill.rs` 在 `for name in &gate` 循环内移动 `gate` 的借用冲突（改为 `gate.clone()` 返回）；`fetch/entry.rs` 测试 `unwrap_err` 需要 `BaselineState: Debug`（改为 `.err().expect(...)`）。
+- 修正回归夹具 2 处（子代理初稿未真正命中旧缺陷）：
+  1. A-02 `lint_slugs_fails_on_missing_anchor`：上游 HTML 路径按 `html/<slug>/index.html` 应为 `html/x/index.html`（原写 `html/b/index.html`，落为 `anchors_unverified` 而仍 pass）；修正后旧代码 `status=pass`，新代码 `fail`。
+  2. C-02 `check_idempotent_slices_chinese_diff_on_char_boundary`：原夹具只改译文内容，重序列化与原始 TBX 仍逐字相同，`--idempotent` 不会差异；改为在长中文译法末尾注入未转义 `<`（解析后序列化转义为 `&lt;`，差异点位于汉字流中），旧代码切片落在多字节字符内 panic，新代码返回 `EXIT_VIOLATION` 且含 `check --idempotent`。
+- 既有测试最小调整：B-73 两处 golden 既有测试增加活跃案例以避免空 active 新契约；B-64/65 `docs_fixture` 补空人名表；A-05 既有 `skeleton` 辅助函数参数同步；未删除任何既有断言。
+- 主代理独立复核：全量测试、clippy、fmt、deny、本地 `sep check --all` 均见 §4。
+
+## 3 回归测试清单（56 个新增测试）
+
+- **k3-1（4）**：`checks::fidelity::tests::missing_or_invalid_baseline_is_data_error`、`checks::fidelity::tests::empty_baseline_with_entries_blocks_gate`、`checks::en_lint::tests::lint_slugs_fails_on_missing_anchor`、`checks::en_lint::tests::html_purity_checks_every_tag_on_line`
+- **k3-2（12）**：`checks::math::tests::{missing_baseline_is_input_missing, invalid_baseline_json_is_data_error, empty_entries_is_data_error, unknown_slug_is_input_missing_but_known_slug_checked}`、`checks::render_artifacts::tests::{missing_dir_reports_error_instead_of_empty_pass, default_dir_requires_explicit_dir_flag, empty_dir_is_error_not_green, run_maps_input_errors_and_clean_scan_ok}`、`checks::term_pool::tests::{invalid_pool_json_reports_data_error, pool_missing_candidates_array_reports_data_error, missing_manifest_reports_input_missing, unreadable_or_invalid_manifest_is_reported}`
+- **k3-3（6）**：`checks::terms::tests::{missing_registry_is_input_missing_not_green, missing_person_table_is_input_missing_not_green}`、`checks::py_manifest::tests::{cleandoc_margin_is_character_based_with_fullwidth_indent, last_change_dates_handles_non_ascii_paths}`、`golden::tests::{golden_all_with_empty_cases_dir_is_not_green, replay_rejects_root_equals_and_parsed_recursion}`
+- **k3-4（6）**：`backfill::tests::rv01_uses_pipeline_criteria_and_runs_errata_check`、`termbase::extract::tests::check_idempotent_slices_chinese_diff_on_char_boundary`、`termbase::prescreen::tests::{invalid_pool_json_or_missing_candidates_errors_without_overwrite, pool_write_failure_returns_data_error}`、`termbase::harvest::tests::invalid_or_candidate_missing_pool_errors_without_overwrite`、`termbase::flow::tests::write_failure_returns_data_error_and_lists_written_files`
+- **k3-5（10）**：`compare::tests::{compare_slug_missing_html_input_is_error_not_all_removed, compare_slug_empty_html_input_is_error_not_all_removed}`、`fetch::entry::tests::{corrupt_baseline_is_rejected_and_ledger_preserved, poisoned_baseline_load_refuses_upsert, missing_baseline_try_load_is_error_and_creates_nothing, fetch_one_aborts_before_network_when_baseline_unreadable}`、`fetch::tests::{catalog_parse_guard_rejects_empty_and_shrunken_results, load_catalog_baseline_rejects_missing_corrupt_and_itemless, write_catalog_baseline_backs_up_old_and_replaces_atomically, write_catalog_baseline_propagates_replace_failure_and_cleans_tmp}`
+- **k3-6（8）**：`phase12::tests::{no_write_with_fetch_fails_without_touching_tree, fetch_failure_marks_run_not_ok, rebuild_b3_failure_marks_run_not_ok, compute_ok_requires_all_step_exits_ok}`、`assembly::codec::tests::{dict_sha256_matches_legacy_value_serialization, unpack_pool_rejects_dict_sha256_mismatch, repack_pools_rejects_stale_pool_and_keeps_files_untouched, repack_pools_rewrites_consistent_dict_and_pools}`
+- **k3-7（10）**：`checks::images::tests::walk_md_skips_cache_and_build_dirs`、`checks::clean::tests::{collect_skips_mimosa_tool_cache, go_never_deletes_protected_targets, cache_site_targets_require_include_site}`、`checks::logic::tests::{logic_init_merges_old_verdicts_and_writes_hash, logic_init_reports_write_failure, logic_gate_flags_stale_skeleton_after_text_change, logic_gate_flags_legacy_skeleton_without_hash, logic_gate_flags_row_mismatch, logic_read_failure_is_explicit_and_preserves_skeleton}`
+- **E-02**：工作流无 Rust 单测；该切片报告记录了 YAML `safe_load`、全部 `run` 块 `bash -n` 与真实 `assembly-scan-all.json`／`page-scan-all.json` 的 `jq` 谓词核验。
+
+## 4 验证记录
+
+- `cargo fmt --all -- --check`：通过（先 `cargo fmt --all` 统一格式）。
+- `cargo test --locked`：**1,416 通过／0 失败**（lib 1,380＋集成 36，含新增 56 个回归测试）。
+- `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`：通过。
+- `cargo deny check`：`advisories ok, bans ok, licenses ok, sources ok`。
+- `sep check --all`（重编译 release 后）：**27／30**；红项 `layout`（`specs/**/.mimosa` 与 `specs/078.../results-full` 未登记子目录）、`junk`（根 `.screenshots` 未登记）、`golden`（仅 `check_junk` 因同一 `.screenshots`）——均为本地环境物，非本轮改动引入；其余 27 门全绿（含 `fidelity`、`terms`、`mathzh`、`term-concepts`、`golden` 其余案例）。
+- `sep check term-concepts --since 2026-12-01`：missing 0；`sep termbase check --kind terms --idempotent`：通过（E4 撞形补记后）。
+- 全量 `en-lint`（2,424 件分块跑）：issues 0、html-purity 0（A-06 未暴露存量违规）；既有 anchors_missing 4 处属存量，非本轮新增。
+- 新增回归测试的“修前红”由各切片报告逐条记明；主代理对 A-02、C-02 两处夹具按旧行为重新校准（见 §2）。
+
+## 5 跨文件与遗留事项
+
+1. **C-01 历史事件复算**：代码已按 `rules/pipeline.json` 单一事实源执行并真正跑 `errata_check`；但 K1 建议的“对历史 backfill pass 事件按实际执行判据复算”涉及 `specs/052-mandatory-backfill/results/backfill-*.json` 与 journal 历史账，本批未改动，列为 K3 后续待裁项。
+2. **B-63 暴露缺 prescreen manifest**：`specs/008-terminology-campaign/results/` 无 `prescreen-*.json`；修复后 `sep check term-pool` 按契约返回 `EXIT_INPUT_MISSING`（原先 `manifest:null` 假绿）。该门不在 `sep check --all` 矩阵中；恢复绿门需按 specs/050 重建 manifest（会改写池）或经用户裁定退役／另定，等待批准。
+3. **A-05 存量骨架**：本地 `state/axis/*.logic.jsonl` 旧格式无 `text_sha256`；下次 `sep audit logic --gate` 会提示重跑 `--init`（新 init 自动合并旧 verdict/reviewer/note）。`state/` 为本地运行态，不入库。
+4. **A-09 后续**：`clean --cache` 目前仍只覆盖根 `.mimosa` 与 `sep-core/.mimosa`；`specs/**/.mimosa` 等嵌套缓存未纳入清理候选（新增工作区观察，非本批 finding）。
+5. **B-72／B-73 语义变化**：`golden --all` 在空目录／全退役时改判输入缺失（exit 2）；`check render-artifacts` 现要求显式 `--dir`，无 `--dir` 返回 `EXIT_INPUT_MISSING`（CI 两处调用均已带 `--dir`）。
+6. **K3 尚未收口**：206 条 `CONFIRMED_DEFECT` 已修 33 条（high 19 全清），余 173 条（medium 104／low 69）待后续批次；`k1-findings.tsv` 状态分布：FIXED 33、CONFIRMED_DEFECT 173、ACCEPTED_RISK 8、FALSE_POSITIVE 5。

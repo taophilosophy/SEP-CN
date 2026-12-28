@@ -1,8 +1,10 @@
 //! 渲染残留物扫描（自 `tools/check_render_artifacts.py` 迁移）。
 //!
 //! 对构建产物 HTML 检查裸 `**`、字面 `[^`、markdown 链接 `](`、数学哨兵 `@@M`；
-//! code／pre／script／style 内容先剔除。
+//! code／pre／script／style 内容先剔除。产物目录须显式 `--dir`（VitePress 的
+//! `.vitepress/dist` 已删除），缺失或空目录不得判绿。
 
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use fancy_regex::Regex as FancyRegex;
 use regex::Regex;
 use serde_json::{Value, json};
@@ -55,11 +57,40 @@ pub fn scan(root: &Path, dir: Option<&str>) -> (Value, bool) {
     scan_with_excludes(root, dir, &[])
 }
 
+fn scan_error(code: &str, message: String) -> (Value, bool) {
+    (
+        json!({
+            "pages": 0,
+            "pages_with_artifacts": 0,
+            "kinds": {},
+            "error": {"code": code, "message": message},
+        }),
+        true,
+    )
+}
+
+/// 扫描产物目录；第二个返回值语义为“是否存在阻断项”（残留或输入错误）。
+/// 未给 `--dir`、目录不存在或未扫到 HTML 均为输入错误，不得空集假绿。
 pub fn scan_with_excludes(root: &Path, dir: Option<&str>, excludes: &[String]) -> (Value, bool) {
-    let dist = dir.map_or_else(|| root.join(".vitepress").join("dist"), |d| root.join(d));
+    let Some(dir) = dir else {
+        return scan_error(
+            "E_INPUT_MISSING",
+            "缺少 --dir：请显式指定产物目录（如壳仓 public；.vitepress/dist 已删除）".to_string(),
+        );
+    };
+    let dist = root.join(dir);
+    if !dist.is_dir() {
+        return scan_error("E_INPUT_MISSING", format!("产物目录不存在: {}", dist.display()));
+    }
     let mut files = Vec::new();
     walk_html(&dist, &dist, excludes, &mut files);
     files.sort();
+    if files.is_empty() {
+        return scan_error(
+            "E_INPUT_EMPTY",
+            format!("产物目录无可扫描 HTML（检查 --dir 与 --exclude）: {}", dist.display()),
+        );
+    }
     let mut by_kind: std::collections::BTreeMap<&str, Vec<(String, usize)>> = std::collections::BTreeMap::new();
     for p in &files {
         let s = text_of(p);
@@ -94,6 +125,28 @@ pub fn scan_with_excludes(root: &Path, dir: Option<&str>, excludes: &[String]) -
         }),
         has,
     )
+}
+
+/// 门禁入口：输入错误映射 `EXIT_INPUT_MISSING`，残留映射 `EXIT_VIOLATION`。
+pub fn run(root: &Path, dir: Option<&str>, excludes: &[String]) -> Envelope {
+    let (data, has) = scan_with_excludes(root, dir, excludes);
+    if let Some(err) = data.get("error") {
+        let code = err
+            .get("code")
+            .and_then(Value::as_str)
+            .unwrap_or("E_INPUT_MISSING")
+            .to_string();
+        let message = err
+            .get("message")
+            .and_then(Value::as_str)
+            .unwrap_or("渲染残留扫描输入不可用")
+            .to_string();
+        return Envelope::new("check.render-artifacts", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error(&code, message)])
+            .with_data(data);
+    }
+    let code = if has { EXIT_VIOLATION } else { EXIT_OK };
+    Envelope::new("check.render-artifacts", code).with_data(data)
 }
 
 #[cfg(test)]
@@ -150,5 +203,65 @@ mod tests {
         assert!(v["kinds"].get("raw[^").is_none(), "{v}");
         assert!(v["kinds"].get("md-link](").is_none(), "{v}");
         let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    fn temp_dir(tag: &str) -> PathBuf {
+        let dir = std::env::temp_dir().join(format!(
+            "sep-render-{tag}-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map_or(0, |d| d.as_nanos())
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        dir
+    }
+
+    #[test]
+    fn missing_dir_reports_error_instead_of_empty_pass() {
+        let root = temp_dir("missing");
+        let (v, has) = scan_with_excludes(&root, Some("no-such-dir"), &[]);
+        assert!(has, "missing dir must fail, not pass: {v}");
+        assert_eq!(v["error"]["code"], "E_INPUT_MISSING");
+        assert_eq!(v["pages"], 0);
+    }
+
+    #[test]
+    fn default_dir_requires_explicit_dir_flag() {
+        let root = temp_dir("nodir");
+        let (v, has) = scan_with_excludes(&root, None, &[]);
+        assert!(has, "missing --dir must fail: {v}");
+        assert_eq!(v["error"]["code"], "E_INPUT_MISSING");
+    }
+
+    #[test]
+    fn empty_dir_is_error_not_green() {
+        let dir = temp_dir("empty");
+        std::fs::create_dir_all(&dir).unwrap();
+        let (v, has) = scan_with_excludes(&dir, Some(dir.to_str().unwrap()), &[]);
+        assert!(has, "{v}");
+        assert_eq!(v["error"]["code"], "E_INPUT_EMPTY");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn run_maps_input_errors_and_clean_scan_ok() {
+        let root = temp_dir("run-root");
+        let missing = run(&root, None, &[]);
+        assert_eq!(missing.exit_code, EXIT_INPUT_MISSING);
+        assert!(!missing.errors.is_empty());
+
+        let clean = temp_dir("run-clean");
+        std::fs::create_dir_all(&clean).unwrap();
+        std::fs::write(clean.join("x.html"), "<p>ok</p>").unwrap();
+        let env = run(&root, Some(clean.to_str().unwrap()), &[]);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.data);
+        assert_eq!(env.data["pages"], 1);
+        assert!(env.data.get("error").is_none(), "{:?}", env.data);
+
+        std::fs::write(clean.join("x.html"), "<p>**残留**</p>").unwrap();
+        let bad = run(&root, Some(clean.to_str().unwrap()), &[]);
+        assert_eq!(bad.exit_code, EXIT_VIOLATION, "{:?}", bad.data);
+        let _ = std::fs::remove_dir_all(&clean);
     }
 }

@@ -4,7 +4,7 @@
 //! 逐件独立，按 en 枚举序并行、按序收集，输出与 Python 版逐字对齐。
 
 use crate::html_entities::unescape;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
@@ -121,28 +121,23 @@ fn sha256_file(path: &Path) -> Option<String> {
     Some(crate::hex_lower(hasher.finalize()))
 }
 
-fn load_baseline(root: &Path) -> HashMap<String, Value> {
+fn load_baseline(root: &Path) -> Result<HashMap<String, Value>, String> {
     let path = root.join("baseline").join("entries.json");
-    let Ok(text) = fs::read_to_string(path) else {
-        return HashMap::new();
-    };
-    let Ok(value) = serde_json::from_str::<Value>(&text) else {
-        return HashMap::new();
-    };
-    value
+    let text = fs::read_to_string(&path).map_err(|e| format!("读 {} 失败：{e}", path.display()))?;
+    let text = text.strip_prefix('\u{feff}').unwrap_or(&text);
+    let value: Value = serde_json::from_str(text).map_err(|e| format!("baseline/entries.json 非法：{e}"))?;
+    let items = value
         .get("entries")
         .and_then(|v| v.as_array())
-        .map(|items| {
-            items
-                .iter()
-                .filter_map(|rec| {
-                    rec.get("slug")
-                        .and_then(|s| s.as_str())
-                        .map(|s| (s.to_string(), rec.clone()))
-                })
-                .collect()
+        .ok_or_else(|| "baseline/entries.json 缺 entries 数组".to_string())?;
+    Ok(items
+        .iter()
+        .filter_map(|rec| {
+            rec.get("slug")
+                .and_then(|s| s.as_str())
+                .map(|s| (s.to_string(), rec.clone()))
         })
-        .unwrap_or_default()
+        .collect())
 }
 
 /// 一个受检对象：主文（`en/<letter>/<slug>.md`）或点号补充材料
@@ -846,7 +841,6 @@ pub fn run(
     gate: bool,
     dump: bool,
 ) -> Envelope {
-    let baseline = load_baseline(root);
     let entries = iter_entries(root, slug, letter, limit);
     if dump {
         if slug.is_none() {
@@ -868,6 +862,12 @@ pub fn run(
             "sa": [sa.spans, sa.oversize, sa.unclosed],
         }));
     }
+    let baseline = match load_baseline(root) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("check.fidelity", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_DATA", e)]);
+        }
+    };
     let results: Vec<(Vec<Issue>, bool, bool)> = entries
         .par_iter()
         .map(|entry| check_entry(root, entry, &baseline, deep))
@@ -885,7 +885,10 @@ pub fn run(
         }
     }
     let issue_total = issues.len();
-    let blocking = issues.iter().any(|i| i.rule != "no-baseline");
+    // 全部受检件都无基线记录（如 baseline/entries.json 为空表）等于一件未核，不得假绿。
+    let all_unverified =
+        !entries.is_empty() && issues.len() == entries.len() && issues.iter().all(|i| i.rule == "no-baseline");
+    let blocking = all_unverified || issues.iter().any(|i| i.rule != "no-baseline");
     let exit = if gate && blocking { EXIT_VIOLATION } else { EXIT_OK };
     let report = Report {
         schema: "sep-cn-yuanwen-fidelity/1",
@@ -921,7 +924,7 @@ mod tests {
     fn check_one(root: &Path, key: &str, deep: bool) -> (Vec<Issue>, bool, bool) {
         let entries = iter_entries(root, Some(key), None, None);
         assert_eq!(entries.len(), 1, "应恰好枚举到 {key}：{entries:?}");
-        let baseline = load_baseline(root);
+        let baseline = load_baseline(root).expect("仓库基线应可读");
         check_entry(root, &entries[0], &baseline, deep)
     }
 
@@ -1057,6 +1060,50 @@ mod tests {
                 .any(|i| i.get("rule").and_then(|r| r.as_str()) == Some("text-stream-diff")),
             "应报 text-stream-diff：{issues:?}"
         );
+    }
+
+    /// A-01 回归：baseline 缺失、坏 JSON、缺 entries 数组都必须显式数据错误，不得静默按空表通过。
+    #[test]
+    fn missing_or_invalid_baseline_is_data_error() {
+        for (tag, content) in [
+            ("missing", None),
+            ("bad-json", Some("{not json")),
+            ("no-entries", Some("{}")),
+        ] {
+            let tmp = TempRoot::new(tag);
+            let root = &tmp.0;
+            write_text(&root.join("en").join("a").join("x.md"), "# X\n");
+            if let Some(text) = content {
+                write_text(&root.join("baseline").join("entries.json"), text);
+            }
+            let env = run(root, None, None, None, false, true, false);
+            assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{tag} 应判数据错误，不得假绿");
+            assert!(
+                env.errors.iter().any(|e| e.code == "E_DATA"),
+                "{tag} 应带 E_DATA：{:?}",
+                env.errors
+            );
+        }
+    }
+
+    /// A-01 回归：baseline 为空表而 en 有件时，`--gate` 不得放行（全部条目未核即阻断）。
+    #[test]
+    fn empty_baseline_with_entries_blocks_gate() {
+        let tmp = TempRoot::new("empty-baseline");
+        let root = &tmp.0;
+        write_text(&root.join("en").join("a").join("x.md"), "# X\n");
+        write_text(&root.join("baseline").join("entries.json"), r#"{"entries": []}"#);
+        let env = run(root, None, None, None, false, true, false);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "空基线加 en 有件时 gate 必须判红");
+        let issues = env.data.get("issues").and_then(|v| v.as_array()).expect("issues");
+        assert!(!issues.is_empty(), "应逐件报 no-baseline：{issues:?}");
+        for issue in issues {
+            let rule = issue.get("rule").and_then(|r| r.as_str());
+            assert_eq!(rule, Some("no-baseline"), "应逐件报 no-baseline：{issue:?}");
+        }
+        // 非 gate 档保持只报告、不改退出码。
+        let report = run(root, None, None, None, false, false, false);
+        assert_eq!(report.exit_code, EXIT_OK);
     }
 
     #[test]

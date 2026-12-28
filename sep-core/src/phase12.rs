@@ -3,7 +3,7 @@
 //! 流程：抓取前快照 → 全量重抓（可选）→ 补转失败件 → 差集 → B3 重建（可选）
 //! → 补丁池校验／复核 → I2 保真 → 进度 → 写 `phase12-run.json` 与 `phase12-report.md`。
 //! 报告结构与 Python `write_md` 对齐（schema `sep-cn-phase12/1`）。
-//! `--no-write` 为干跑：不写任何文件（含结果目录与 B3 产物）。
+//! `--no-write` 为干跑：不写任何文件（含结果目录与 B3 产物），且与抓取互斥（须配 `--no-fetch`）。
 
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde::Deserialize;
@@ -30,7 +30,7 @@ pub struct Phase12Args {
     pub rebuild_b3: bool,
     /// 结果目录覆写（默认 `specs/062-phase12-recheck/results`）。
     pub out_dir: Option<PathBuf>,
-    /// 不写任何文件（干跑）。
+    /// 不写任何文件（干跑）；须与 `--no-fetch` 同用（与抓取互斥）。
     pub no_write: bool,
 }
 
@@ -731,6 +731,28 @@ fn run_rebuild_b3(root: &Path, no_write: bool, warnings: &mut Vec<Diagnostic>) -
     Value::Array(rows)
 }
 
+/// 汇总各步退出码与判据：任一步失败即整体不通过。
+fn compute_ok(
+    mismatch_ok: bool,
+    i2_ok: bool,
+    retry_ok: bool,
+    fetch_result: &Value,
+    patches_exit: i32,
+    b3_rebuild: &Value,
+) -> bool {
+    let fetch_ok = match fetch_result.get("exit") {
+        None => true,
+        Some(v) => v.as_i64() == Some(i64::from(EXIT_OK)),
+    };
+    let patches_ok = patches_exit == EXIT_OK;
+    let b3_ok = b3_rebuild.is_null()
+        || b3_rebuild.as_array().is_some_and(|rows| {
+            rows.iter()
+                .all(|r| r.get("exit").and_then(Value::as_i64) == Some(i64::from(EXIT_OK)))
+        });
+    mismatch_ok && i2_ok && retry_ok && fetch_ok && patches_ok && b3_ok
+}
+
 /// CLI 入口：`sep phase12 [--fetch|--no-fetch] ...`。
 pub fn run(root: &Path, args: Phase12Args) -> Envelope {
     if args.config != "A" && args.config != "B" {
@@ -738,6 +760,13 @@ pub fn run(root: &Path, args: Phase12Args) -> Envelope {
             EXIT_INPUT_MISSING,
             "E_INPUT",
             format!("--config 只能是 A 或 B（收到 {}）", args.config),
+        );
+    }
+    if args.no_write && args.fetch {
+        return error_env(
+            EXIT_INPUT_MISSING,
+            "E_INPUT",
+            "--no-write 干跑与抓取互斥：请同时传 --no-fetch（或去掉 --no-write）",
         );
     }
     let entries_path = root.join("baseline").join("entries.json");
@@ -890,7 +919,14 @@ pub fn run(root: &Path, args: Phase12Args) -> Envelope {
         rows.iter()
             .all(|r| r.get("recovered").and_then(Value::as_bool) == Some(true))
     });
-    let ok = mismatch_ok && i2_ok && retry_ok;
+    let ok = compute_ok(
+        mismatch_ok,
+        i2_ok,
+        retry_ok,
+        &fetch_result,
+        patches_env.exit_code,
+        &b3_rebuild,
+    );
 
     let review_values: Vec<Value> = review.iter().map(ReviewRow::to_value).collect();
     let delta_trunc = {
@@ -1392,5 +1428,146 @@ mod tests {
             }
         ));
         fs::remove_dir_all(&root).ok();
+    }
+
+    fn tree_snapshot(root: &Path) -> BTreeMap<String, Vec<u8>> {
+        fn walk(base: &Path, dir: &Path, out: &mut BTreeMap<String, Vec<u8>>) {
+            let Ok(rd) = fs::read_dir(dir) else {
+                return;
+            };
+            for entry in rd.flatten() {
+                let p = entry.path();
+                if p.is_dir() {
+                    walk(base, &p, out);
+                } else {
+                    let rel = p.strip_prefix(base).unwrap_or(&p).to_string_lossy().replace('\\', "/");
+                    out.insert(rel, fs::read(&p).unwrap_or_default());
+                }
+            }
+        }
+        let mut out = BTreeMap::new();
+        walk(root, root, &mut out);
+        out
+    }
+
+    #[test]
+    fn no_write_with_fetch_fails_without_touching_tree() {
+        let root = empty_fixture("dry-fetch");
+        fs::create_dir_all(root.join("html").join("alpha")).expect("html");
+        fs::write(root.join("html").join("alpha").join("index.html"), "old\n").expect("html file");
+        let before = tree_snapshot(&root);
+        let out = root.join("dry-out");
+        let args = Phase12Args {
+            out_dir: Some(out.clone()),
+            no_write: true,
+            ..Phase12Args::default()
+        };
+        assert!(args.fetch, "默认 fetch=true");
+        let env = run(&root, args);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert_eq!(env.data, Value::Null);
+        assert_eq!(env.errors.len(), 1);
+        assert_eq!(env.errors[0].code, "E_INPUT");
+        assert!(
+            env.errors[0].message.contains("--no-fetch"),
+            "{}",
+            env.errors[0].message
+        );
+        assert_eq!(tree_snapshot(&root), before, "--no-write 不得改动任何文件");
+        assert!(!out.exists());
+        assert!(!root.join("specs").exists());
+        assert!(!root.join("script").exists());
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn fetch_failure_marks_run_not_ok() {
+        let root = empty_fixture("fetch-fail");
+        let args = Phase12Args {
+            only: vec!["bad slug".to_string()],
+            ..Phase12Args::default()
+        };
+        assert!(args.fetch);
+        let env = run(&root, args);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        assert_eq!(env.data["ok"], false);
+        let res = root.join("specs/062-phase12-recheck/results");
+        let run_json: Value =
+            serde_json::from_str(&fs::read_to_string(res.join("phase12-run.json")).expect("run json")).expect("parse");
+        assert_eq!(run_json["fetch"]["exit"], EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn rebuild_b3_failure_marks_run_not_ok() {
+        let root = unique("b3-fail");
+        fs::create_dir_all(root.join("baseline")).expect("baseline");
+        fs::write(
+            root.join("baseline").join("entries.json"),
+            "{\n \"schema\": \"sep-cn-baseline/1\",\n \"entries\": [{\"slug\": \"alpha\", \"files\": []}]\n}\n",
+        )
+        .expect("entries");
+        write_empty_pool(&root);
+        fs::create_dir_all(root.join("html").join("alpha")).expect("html dir");
+        fs::write(root.join("html").join("alpha").join("index.html"), [0xffu8, 0xfe, 0xfd]).expect("bad html");
+        let args = Phase12Args {
+            fetch: false,
+            rebuild_b3: true,
+            ..Phase12Args::default()
+        };
+        let env = run(&root, args);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        assert_eq!(env.data["ok"], false);
+        let res = root.join("specs/062-phase12-recheck/results");
+        let run_json: Value =
+            serde_json::from_str(&fs::read_to_string(res.join("phase12-run.json")).expect("run json")).expect("parse");
+        let rows = run_json["b3_rebuild"].as_array().expect("b3 rows");
+        assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0]["exit"], EXIT_DATA_ERROR);
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn compute_ok_requires_all_step_exits_ok() {
+        let ok_rows = json!([{"step": "s", "exit": 0}]);
+        assert!(compute_ok(true, true, true, &Value::Null, EXIT_OK, &Value::Null));
+        assert!(compute_ok(true, true, true, &json!({"exit": 0}), EXIT_OK, &ok_rows));
+        assert!(compute_ok(true, true, true, &json!({"exit": 0}), EXIT_OK, &json!([])));
+        assert!(!compute_ok(true, true, true, &json!({"exit": 2}), EXIT_OK, &ok_rows));
+        assert!(!compute_ok(
+            true,
+            true,
+            true,
+            &json!({"exit": 0}),
+            EXIT_VIOLATION,
+            &ok_rows
+        ));
+        assert!(!compute_ok(
+            true,
+            true,
+            true,
+            &json!({"exit": 0}),
+            EXIT_OK,
+            &json!([{"step": "s", "exit": 3}])
+        ));
+        assert!(!compute_ok(
+            true,
+            true,
+            true,
+            &json!({"exit": 0}),
+            EXIT_OK,
+            &json!([{"step": "s"}])
+        ));
+        assert!(!compute_ok(
+            true,
+            true,
+            true,
+            &json!({"exit": 0}),
+            EXIT_OK,
+            &json!([{"step": "a", "exit": 0}, {"step": "b", "exit": 1}])
+        ));
+        assert!(!compute_ok(false, true, true, &Value::Null, EXIT_OK, &Value::Null));
+        assert!(!compute_ok(true, false, true, &Value::Null, EXIT_OK, &Value::Null));
+        assert!(!compute_ok(true, true, false, &Value::Null, EXIT_OK, &Value::Null));
     }
 }

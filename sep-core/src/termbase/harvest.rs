@@ -287,10 +287,18 @@ pub fn run(root: &Path, args: &HarvestArgs) -> Envelope {
 
     let registered = load_registered_keys(root);
     let mut pool = if pool_path.exists() {
-        std::fs::read_to_string(&pool_path)
-            .ok()
-            .and_then(|t| serde_json::from_str::<Value>(&t).ok())
-            .unwrap_or_else(|| json!({"meta": {}, "candidates": []}))
+        let text = match std::fs::read_to_string(&pool_path) {
+            Ok(t) => t,
+            Err(e) => return fail(format!("读取候选池 {} 失败: {e}", pool_path.display())),
+        };
+        let v: Value = match serde_json::from_str(&text) {
+            Ok(v) => v,
+            Err(e) => return fail(format!("解析候选池 {} 失败: {e}", pool_path.display())),
+        };
+        if v.get("candidates").and_then(Value::as_array).is_none() {
+            return fail(format!("候选池 {} 缺 candidates 数组", pool_path.display()));
+        }
+        v
     } else {
         json!({"meta": {}, "candidates": []})
     };
@@ -1206,6 +1214,27 @@ and Zorpia Theoretica revised it twice over.
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["meta"]["scope"].as_str(), Some("all"));
         assert_eq!(env.data["files_processed"], 3);
+        std::fs::remove_dir_all(&tmp).ok();
+    }
+
+    #[test]
+    fn invalid_or_candidate_missing_pool_errors_without_overwrite() {
+        let tmp = harvest_tmp("bad-pool");
+        let pool = tmp.join("tasks/term-pool.json");
+        std::fs::create_dir_all(pool.parent().unwrap()).unwrap();
+        let mut args = harvest_args(&tmp, Some("a"));
+        args.pool = Some(pool.to_string_lossy().into_owned());
+        for raw in ["{\"candidates\": [", "{\"meta\": {}}"] {
+            std::fs::write(&pool, raw).unwrap();
+            let env = run(&tmp, &args);
+            assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{raw}: {:?}", env.errors);
+            assert!(
+                env.errors.iter().any(|e| e.message.contains("候选池")),
+                "{:?}",
+                env.errors
+            );
+            assert_eq!(std::fs::read_to_string(&pool).unwrap(), raw);
+        }
         std::fs::remove_dir_all(&tmp).ok();
     }
 }

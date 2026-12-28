@@ -572,7 +572,14 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
         .or_else(|| rec["zh_doc"].as_str())
         .unwrap_or("");
     let tmp = if let Some(p) = new_html {
-        PathBuf::from(p)
+        let path = PathBuf::from(p);
+        if !path.is_file() {
+            return (
+                json!({"slug": slug, "error": format!("--html 文件不存在或不可读：{}", path.display())}),
+                2,
+            );
+        }
+        path
     } else {
         let dir = root.join("script").join("tmp");
         let _ = std::fs::create_dir_all(&dir);
@@ -614,7 +621,19 @@ fn compare_slug(root: &Path, slug: &str, new_html: Option<&str>, bundle_dir: Opt
         Ok(t) => t,
         Err(e) => return (e, 2),
     };
-    let new_text = String::from_utf8_lossy(&std::fs::read(&tmp).unwrap_or_default()).to_string();
+    let Ok(new_bytes) = std::fs::read(&tmp) else {
+        return (
+            json!({"slug": slug, "error": format!("新 HTML 不可读：{}", tmp.display())}),
+            2,
+        );
+    };
+    if new_bytes.is_empty() {
+        return (
+            json!({"slug": slug, "error": format!("新 HTML 为空（拒绝按空文本比较）：{}", tmp.display())}),
+            2,
+        );
+    }
+    let new_text = String::from_utf8_lossy(&new_bytes).to_string();
     let old_secs = parse_sections(&pristine);
     let new_secs = parse_sections(&new_text);
     let mut changes = diff_sections(&old_secs, &new_secs);
@@ -927,5 +946,66 @@ mod tests {
             assert_eq!(code, 2, "slug {bad:?}");
             assert!(res["error"].as_str().unwrap_or("").contains("非法 slug"), "{res}");
         }
+    }
+
+    fn compare_fixture(tag: &str) -> std::path::PathBuf {
+        let root = std::env::temp_dir().join(format!(
+            "sep-compare-{tag}-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0)
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::create_dir_all(root.join("html").join("alpha")).unwrap();
+        let pristine = HTML_TWO_SECTIONS.as_bytes();
+        std::fs::write(root.join("html").join("alpha").join("index.html"), pristine).unwrap();
+        let entries = json!({"entries": [{
+            "slug": "alpha",
+            "zh_doc": "",
+            "files": [{
+                "path": "html/alpha/index.html",
+                "sha256": sha256_hex(pristine),
+                "kind": "main"
+            }]
+        }]});
+        std::fs::write(
+            root.join("baseline").join("entries.json"),
+            serde_json::to_string_pretty(&entries).unwrap(),
+        )
+        .unwrap();
+        root
+    }
+
+    /// C-40：--html 不存在必须报输入错误（退出码 2），不得按空文本比出“整篇删除”。
+    #[test]
+    fn compare_slug_missing_html_input_is_error_not_all_removed() {
+        let root = compare_fixture("missing-html");
+        let missing = root.join("no-such-input.html");
+        let (res, code) = compare_slug(&root, "alpha", Some(missing.to_str().unwrap()), None);
+        assert_eq!(code, 2, "{res}");
+        assert!(
+            res["error"].as_str().unwrap_or("").contains("不存在"),
+            "缺 --html 应报输入错误：{res}"
+        );
+        assert!(res.get("changed").is_none(), "不得产出 changed 结果：{res}");
+        assert!(!root.join("specs").exists(), "不得写变更文件");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// C-40：空 --html 文件不得被当成“旧文全部移除”。
+    #[test]
+    fn compare_slug_empty_html_input_is_error_not_all_removed() {
+        let root = compare_fixture("empty-html");
+        let empty = root.join("empty.html");
+        std::fs::write(&empty, b"").unwrap();
+        let (res, code) = compare_slug(&root, "alpha", Some(empty.to_str().unwrap()), None);
+        assert_eq!(code, 2, "{res}");
+        assert!(res["error"].as_str().unwrap_or("").contains("为空"), "{res}");
+        assert!(res.get("changed").is_none(), "{res}");
+        assert!(!root.join("specs").exists(), "不得写变更文件");
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

@@ -2,13 +2,14 @@
 //! 机检为筛、人审为判；`--init` 写 `state/axis/<slug>.logic.jsonl`。
 
 use crate::axis;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use fancy_regex::Regex as FRegex;
 use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
-use std::collections::BTreeSet;
+use sha2::{Digest, Sha256};
+use std::collections::{BTreeSet, HashMap};
 use std::fs;
 use std::path::Path;
 use std::sync::LazyLock;
@@ -232,7 +233,13 @@ fn candidates(root: &Path, slug: &str, zh_text: &str) -> Vec<Value> {
     out
 }
 
-fn skeleton(slug: &str, text: &str) -> Vec<Value> {
+fn text_sha256(text: &str) -> String {
+    let mut hasher = Sha256::new();
+    hasher.update(text.as_bytes());
+    crate::hex_lower(hasher.finalize())
+}
+
+fn skeleton(slug: &str, text: &str, text_sha256: &str) -> Vec<Value> {
     axis::sentences(text)
         .into_iter()
         .enumerate()
@@ -247,6 +254,7 @@ fn skeleton(slug: &str, text: &str) -> Vec<Value> {
                 "logic_bearing": bearing,
                 "verdict": if bearing { "pending" } else { "trivial" },
                 "reviewer": "",
+                "text_sha256": text_sha256,
             })
         })
         .collect()
@@ -262,14 +270,115 @@ fn load_jsonl(path: &Path) -> Option<Vec<Value>> {
     )
 }
 
+/// 按句文＋出现序号认领旧骨架中同一句的裁定，重跑 `--init` 时保留人工 verdict／reviewer／note。
+fn merge_old_verdicts(rows: &mut [Value], old: &[Value]) {
+    let mut index: HashMap<(String, usize), &Value> = HashMap::new();
+    let mut seen: HashMap<&str, usize> = HashMap::new();
+    for r in old {
+        let Some(zh) = r.get("zh").and_then(Value::as_str) else {
+            continue;
+        };
+        let slot = seen.entry(zh).or_insert(0);
+        index.insert((zh.to_string(), *slot), r);
+        *slot += 1;
+    }
+    let mut seen_new: HashMap<String, usize> = HashMap::new();
+    for r in rows.iter_mut() {
+        let Some(zh) = r.get("zh").and_then(Value::as_str).map(str::to_string) else {
+            continue;
+        };
+        let slot = {
+            let entry = seen_new.entry(zh.clone()).or_insert(0);
+            let cur = *entry;
+            *entry += 1;
+            cur
+        };
+        let Some(old_row) = index.get(&(zh, slot)) else {
+            continue;
+        };
+        let Some(obj) = r.as_object_mut() else {
+            continue;
+        };
+        if let Some(v) = old_row.get("verdict").and_then(Value::as_str)
+            && !v.is_empty()
+            && v != "pending"
+        {
+            obj.insert("verdict".to_string(), json!(v));
+        }
+        for field in ["reviewer", "note"] {
+            if let Some(v) = old_row.get(field)
+                && !v.is_null()
+            {
+                obj.insert(field.to_string(), v.clone());
+            }
+        }
+    }
+}
+
+fn encode_jsonl(rows: &[Value]) -> Result<String, String> {
+    let mut body = String::new();
+    for r in rows {
+        let line = serde_json::to_string(r).map_err(|e| e.to_string())?;
+        body.push_str(&line);
+        body.push('\n');
+    }
+    Ok(body)
+}
+
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("logic");
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    if let Err(e) = fs::write(&tmp, text) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("替换失败 {}：{e}", path.display()));
+    }
+    Ok(())
+}
+
 fn gate(root: &Path, slug: &str, rows: &[Value]) -> Vec<String> {
     let path = root.join("state").join("axis").join(format!("{slug}.logic.jsonl"));
     let Some(saved) = load_jsonl(&path) else {
         return vec!["骨架缺失：先跑 --init".to_string()];
     };
     let mut probs = Vec::new();
-    if (saved.len() as f64) < 0.9 * rows.len() as f64 {
-        probs.push(format!("覆盖率不足：骨架 {} / 散句 {}", saved.len(), rows.len()));
+    let saved_hash = saved
+        .first()
+        .and_then(|r| r.get("text_sha256"))
+        .and_then(Value::as_str)
+        .unwrap_or("");
+    let current_hash = rows
+        .first()
+        .and_then(|r| r.get("text_sha256"))
+        .and_then(Value::as_str)
+        .unwrap_or("");
+    if !saved.is_empty() && saved_hash.is_empty() {
+        probs.push("骨架缺 text_sha256（schema v2）：重跑 --init".to_string());
+    } else if !saved.is_empty() && saved_hash != current_hash {
+        probs.push("骨架过期：正文 text_sha256 已变化，重跑 --init 并复核".to_string());
+    }
+    if saved.len() != rows.len() {
+        probs.push(format!(
+            "覆盖率不足：骨架 {} / 当前散句 {}（应一一对应，重跑 --init）",
+            saved.len(),
+            rows.len()
+        ));
+    } else if !saved.is_empty() {
+        for (old, cur) in saved.iter().zip(rows.iter()) {
+            let old_id = old.get("id").and_then(Value::as_str).unwrap_or("");
+            let cur_id = cur.get("id").and_then(Value::as_str).unwrap_or("");
+            let same = old.get("zh").and_then(Value::as_str) == cur.get("zh").and_then(Value::as_str)
+                && old.get("loc").and_then(Value::as_str) == cur.get("loc").and_then(Value::as_str);
+            if old_id != cur_id || !same {
+                probs.push(format!("骨架与正文错位：{old_id}（重跑 --init）"));
+                break;
+            }
+        }
     }
     for r in &saved {
         let v = r.get("verdict").and_then(|x| x.as_str()).unwrap_or("");
@@ -315,16 +424,19 @@ pub fn run(
         return Envelope::new("audit.logic", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
     let fp_list = super::false_positives::List::load(root);
-    let scanned: Vec<ScannedDoc> = targets
+    let scanned: Vec<Result<ScannedDoc, String>> = targets
         .par_iter()
         .map(|p| {
             let rel = p
                 .strip_prefix(root)
                 .map(|x| x.to_string_lossy().replace('\\', "/"))
                 .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
-            let text = axis::read_doc(p).unwrap_or_default();
+            let Some(text) = axis::read_doc(p) else {
+                return Err(format!("读取失败：{rel}"));
+            };
             let slug = axis::slug_of(p);
-            let rows = skeleton(&slug, &text);
+            let hash = text_sha256(&text);
+            let rows = skeleton(&slug, &text, &hash);
             let mut cand = candidates(root, &slug, &text);
             let before = cand.len();
             cand.retain(|c| {
@@ -335,22 +447,42 @@ pub fn run(
                 !fp_list.suppress("logic", rule, op, "")
             });
             let suppressed = before - cand.len();
-            (slug, rows, cand, rel, suppressed)
+            Ok((slug, rows, cand, rel, suppressed))
         })
         .collect();
+    let mut read_errors = Vec::new();
+    let mut docs: Vec<ScannedDoc> = Vec::with_capacity(scanned.len());
+    for item in scanned {
+        match item {
+            Ok(doc) => docs.push(doc),
+            Err(err) => read_errors.push(err),
+        }
+    }
+    if !read_errors.is_empty() {
+        return Envelope::new("audit.logic", EXIT_INPUT_MISSING).with_errors(
+            read_errors
+                .into_iter()
+                .map(|e| Diagnostic::error("E_READ", e))
+                .collect(),
+        );
+    }
     let mut files = Vec::new();
     let mut problems = Vec::new();
+    let mut init_errors = Vec::new();
     let mut fp_suppressed = 0usize;
-    for (slug, rows, cand, rel, suppressed) in scanned {
+    for (slug, mut rows, cand, rel, suppressed) in docs {
         fp_suppressed += suppressed;
         if init {
             let dir = root.join("state").join("axis");
-            let _ = fs::create_dir_all(&dir);
-            if let Ok(mut f) = fs::File::create(dir.join(format!("{slug}.logic.jsonl"))) {
-                use std::io::Write;
-                for r in &rows {
-                    let _ = writeln!(f, "{}", serde_json::to_string(r).unwrap_or_default());
+            let path = dir.join(format!("{slug}.logic.jsonl"));
+            merge_old_verdicts(&mut rows, &load_jsonl(&path).unwrap_or_default());
+            match encode_jsonl(&rows) {
+                Ok(body) => {
+                    if let Err(err) = write_atomic(&path, &body) {
+                        init_errors.push(format!("{slug}: 骨架写入失败：{err}"));
+                    }
                 }
+                Err(err) => init_errors.push(format!("{slug}: 骨架序列化失败：{err}")),
             }
             // rv 旁文件：逐句 jsonl 不适合嵌 meta，版本另存同目录，供 rv 记录引用同一清单。
             let fp = json!({
@@ -358,8 +490,14 @@ pub fn run(
                 "slug": slug,
                 "logic": fp_list.summary(suppressed),
             });
-            if let Ok(text) = serde_json::to_string_pretty(&fp) {
-                let _ = fs::write(dir.join(format!("{slug}.logic.false-positive.json")), text + "\n");
+            let fp_path = dir.join(format!("{slug}.logic.false-positive.json"));
+            match serde_json::to_string_pretty(&fp) {
+                Ok(text) => {
+                    if let Err(err) = write_atomic(&fp_path, &(text + "\n")) {
+                        init_errors.push(format!("{slug}: 旁文件写入失败：{err}"));
+                    }
+                }
+                Err(err) => init_errors.push(format!("{slug}: 旁文件序列化失败：{err}")),
             }
         }
         if gate_flag {
@@ -382,7 +520,8 @@ pub fn run(
     };
     let fp_errors = fp_list.error_diagnostics();
     let gate_failed = gate_flag && !problems.is_empty();
-    let exit = if !fp_errors.is_empty() || gate_failed {
+    let init_failed = !init_errors.is_empty();
+    let exit = if !fp_errors.is_empty() || gate_failed || init_failed {
         EXIT_VIOLATION
     } else {
         EXIT_OK
@@ -398,6 +537,13 @@ pub fn run(
     let mut diagnostics = fp_errors;
     if gate_failed {
         diagnostics.push(Diagnostic::error("E_LOGIC", format!("{} 项未处置", problems.len())));
+    }
+    if init_failed {
+        let detail = init_errors.iter().take(3).cloned().collect::<Vec<_>>().join("；");
+        diagnostics.push(Diagnostic::error(
+            "E_WRITE",
+            format!("{} 项 init 写入失败：{detail}", init_errors.len()),
+        ));
     }
     if !diagnostics.is_empty() {
         envelope = envelope.with_errors(diagnostics);
@@ -479,12 +625,13 @@ mod tests {
         let rows = skeleton(
             "logic",
             "所有天鹅都是白的，但有些鸟不是。\n\n如果下雨，那么地面会湿。\n",
+            "hash",
         );
         assert!(rows.len() >= 2, "{rows:?}");
         assert!(rows.iter().all(|r| r["verdict"] == "pending"), "{rows:?}");
-        let rows = skeleton("triv", "他昨天去了图书馆，读了一本书，然后回家了。\n");
+        let rows = skeleton("triv", "他昨天去了图书馆，读了一本书，然后回家了。\n", "hash");
         assert!(rows.iter().any(|r| r["verdict"] == "trivial"), "{rows:?}");
-        let rows = skeleton("uni", "如果\u{00a0}下雨，那么地面会湿。\n");
+        let rows = skeleton("uni", "如果\u{00a0}下雨，那么地面会湿。\n", "hash");
         assert!(!rows.is_empty(), "{rows:?}");
     }
 
@@ -579,5 +726,229 @@ mod tests {
                 .is_some_and(|a| a.iter().any(|x| x.as_str().is_some_and(|s| s.contains("词表缺失"))))
         );
         let _ = fs::remove_dir_all(&root);
+    }
+
+    fn logic_fixture(tag: &str, text: &str) -> (std::path::PathBuf, Vec<String>) {
+        let root = temp_root(tag);
+        fs::create_dir_all(root.join("zh/a")).expect("zh dir");
+        fs::write(root.join("zh/a/sample.md"), text).expect("write zh");
+        write_list(&root, "");
+        let paths = vec!["zh/a/sample.md".to_string()];
+        (root, paths)
+    }
+
+    fn rewrite_jsonl(path: &std::path::Path, edit: impl Fn(&mut Value)) {
+        let text = fs::read_to_string(path).expect("read jsonl");
+        let mut out = String::new();
+        for line in text.lines().filter(|l| !l.trim().is_empty()) {
+            let mut v: Value = serde_json::from_str(line).expect("parse jsonl");
+            edit(&mut v);
+            out.push_str(&serde_json::to_string(&v).expect("serialize jsonl"));
+            out.push('\n');
+        }
+        fs::write(path, out).expect("write jsonl");
+    }
+
+    #[test]
+    fn logic_init_merges_old_verdicts_and_writes_hash() {
+        let text = "## 1. 示例\n\n如果下雨，那么地面会湿。\n\n所有天鹅都是白的。\n";
+        let (root, paths) = logic_fixture("merge", text);
+        let state = root.join("state/axis/sample.logic.jsonl");
+        let old_rows = skeleton("sample", text, "old-hash");
+        assert_eq!(old_rows.len(), 2, "{old_rows:?}");
+        let mut old_first = old_rows[0].clone();
+        old_first["verdict"] = json!("equivalent");
+        old_first["reviewer"] = json!("alice");
+        old_first["note"] = json!("已核对");
+        let old_body = format!(
+            "{}\n{}\n",
+            serde_json::to_string(&old_first).expect("ser old"),
+            serde_json::to_string(&old_rows[1]).expect("ser old")
+        );
+        fs::create_dir_all(state.parent().expect("parent")).expect("state dir");
+        fs::write(&state, old_body).expect("write old skeleton");
+
+        let env = run(&root, Some(&paths[..]), true, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let rows = load_jsonl(&state).expect("new skeleton");
+        assert_eq!(rows.len(), old_rows.len());
+        assert_eq!(rows[0]["verdict"], "equivalent");
+        assert_eq!(rows[0]["reviewer"], "alice");
+        assert_eq!(rows[0]["note"], "已核对");
+        assert_eq!(rows[1]["verdict"], "pending");
+        let hash = text_sha256(text);
+        assert!(rows.iter().all(|r| r["text_sha256"] == hash.as_str()));
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn logic_init_reports_write_failure() {
+        let text = "## 1. 示例\n\n如果下雨，那么地面会湿。\n";
+        let (root, paths) = logic_fixture("write-fail", text);
+        let blocked = root.join("state/axis/sample.logic.jsonl");
+        fs::create_dir_all(blocked.join("keep")).expect("blocking dir");
+        fs::write(blocked.join("keep/x"), b"x").expect("keep file");
+        let env = run(&root, Some(&paths[..]), true, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "init 写盘失败不得判绿");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_WRITE" && e.message.contains("写入失败")),
+            "{:?}",
+            env.errors
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn logic_gate_flags_stale_skeleton_after_text_change() {
+        let text = "## 1. 示例\n\n如果下雨，那么地面会湿。\n\n所有天鹅都是白的。\n";
+        let (root, paths) = logic_fixture("stale", text);
+        let env = run(&root, Some(&paths[..]), true, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let state = root.join("state/axis/sample.logic.jsonl");
+        rewrite_jsonl(&state, |v| {
+            if v["verdict"] == "pending" {
+                v["verdict"] = json!("equivalent");
+            }
+        });
+        let ok = run(&root, Some(&paths[..]), false, true, 50, None);
+        assert_eq!(ok.exit_code, EXIT_OK, "{:?}", ok.data["problems"]);
+        // 句数不变、仅改一句文本：旧骨架不得继续放行。
+        let changed = "## 1. 示例\n\n如果刮风，那么地面会干。\n\n所有天鹅都是白的。\n";
+        fs::write(root.join("zh/a/sample.md"), changed).expect("write changed zh");
+        let stale = run(&root, Some(&paths[..]), false, true, 50, None);
+        assert_eq!(stale.exit_code, EXIT_VIOLATION, "正文变化后旧骨架应判红");
+        let problems = stale.data["problems"].as_array().expect("problems");
+        assert!(
+            problems
+                .iter()
+                .any(|p| p.as_str().is_some_and(|s| s.contains("text_sha256"))),
+            "{problems:?}"
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn logic_gate_flags_legacy_skeleton_without_hash() {
+        let text = "## 1. 示例\n\n如果下雨，那么地面会湿。\n";
+        let (root, paths) = logic_fixture("legacy-hash", text);
+        let env = run(&root, Some(&paths[..]), true, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let state = root.join("state/axis/sample.logic.jsonl");
+        rewrite_jsonl(&state, |v| {
+            v["verdict"] = json!("equivalent");
+            if let Some(obj) = v.as_object_mut() {
+                obj.remove("text_sha256");
+            }
+        });
+        let gate = run(&root, Some(&paths[..]), false, true, 50, None);
+        assert_eq!(gate.exit_code, EXIT_VIOLATION, "旧骨架缺 hash 应判红");
+        let problems = gate.data["problems"].as_array().expect("problems");
+        assert!(
+            problems
+                .iter()
+                .any(|p| p.as_str().is_some_and(|s| s.contains("text_sha256"))),
+            "{problems:?}"
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn logic_gate_flags_row_mismatch() {
+        let text = "## 1. 示例\n\n如果下雨，那么地面会湿。\n\n所有天鹅都是白的。\n";
+        let (root, paths) = logic_fixture("row-mismatch", text);
+        let env = run(&root, Some(&paths[..]), true, false, 50, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let state = root.join("state/axis/sample.logic.jsonl");
+        rewrite_jsonl(&state, |v| {
+            if v["verdict"] == "pending" {
+                v["verdict"] = json!("equivalent");
+            }
+        });
+        let lines: Vec<String> = fs::read_to_string(&state)
+            .expect("read jsonl")
+            .lines()
+            .map(str::to_string)
+            .collect();
+        assert_eq!(lines.len(), 2, "{lines:?}");
+        let mut first: Value = serde_json::from_str(&lines[0]).expect("parse first");
+        first["zh"] = json!("篡改后的句子。");
+        let body = format!("{}\n{}\n", serde_json::to_string(&first).expect("ser first"), lines[1]);
+        fs::write(&state, body).expect("write tampered");
+        let env = run(&root, Some(&paths[..]), false, true, 50, None);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "骨架与正文错位应判红");
+        let problems = env.data["problems"].as_array().expect("problems");
+        assert!(
+            problems.iter().any(|p| p.as_str().is_some_and(|s| s.contains("错位"))),
+            "{problems:?}"
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[cfg(windows)]
+    struct FileLock {
+        _file: fs::File,
+    }
+
+    #[cfg(windows)]
+    fn lock_read_denied(path: &std::path::Path) -> FileLock {
+        use std::os::windows::fs::OpenOptionsExt;
+        let file = fs::OpenOptions::new()
+            .read(true)
+            .share_mode(0)
+            .open(path)
+            .expect("锁定文件失败");
+        FileLock { _file: file }
+    }
+
+    #[cfg(unix)]
+    struct FileLock {
+        path: std::path::PathBuf,
+    }
+
+    #[cfg(unix)]
+    fn lock_read_denied(path: &std::path::Path) -> FileLock {
+        use std::os::unix::fs::PermissionsExt;
+        fs::set_permissions(path, fs::Permissions::from_mode(0o000)).expect("修改权限失败");
+        FileLock {
+            path: path.to_path_buf(),
+        }
+    }
+
+    #[cfg(unix)]
+    impl Drop for FileLock {
+        fn drop(&mut self) {
+            use std::os::unix::fs::PermissionsExt;
+            let _ = fs::set_permissions(&self.path, fs::Permissions::from_mode(0o644));
+        }
+    }
+
+    #[cfg(any(windows, unix))]
+    #[test]
+    fn logic_read_failure_is_explicit_and_preserves_skeleton() {
+        let text = "## 1. 示例\n\n如果下雨，那么地面会湿。\n";
+        let (root, paths) = logic_fixture("unreadable", text);
+        let state = root.join("state/axis/sample.logic.jsonl");
+        fs::create_dir_all(state.parent().expect("parent")).expect("state dir");
+        let old = "{\"id\":\"p-sample-0001\",\"zh\":\"旧骨架\"}\n";
+        fs::write(&state, old).expect("write old skeleton");
+        let lock = lock_read_denied(&root.join("zh/a/sample.md"));
+        let env = run(&root, Some(&paths[..]), true, true, 50, None);
+        drop(lock);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "读失败应显式报输入错误");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_READ" && e.message.contains("读取失败")),
+            "{:?}",
+            env.errors
+        );
+        assert_eq!(
+            fs::read_to_string(&state).expect("read skeleton"),
+            old,
+            "读失败时不得清空既有骨架"
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
     }
 }
