@@ -18,3 +18,5 @@
 - **2026-12-20 用户裁定（选 2：重开并补写库）**：E2 改记**部分完成**；本报告产出验收事实保留，待办为 1,165 条 `in_catalog` 书名汉译与登记实际写 TBX（需大量内容裁定与写库批准）。E 组 1／5，合计 119 单元中 73 完成／46 剩余。
 - **2026-12-28 写库进度（b1）**：用户四问裁定（逐条回源裁定／同步更新池／分桶分批流水）；首批 b1 裁定 60 条（new 12／existing 15／deferred 33，含 Book of Letters 并键归 Kitāb al-ḥurūf），TBX 10,030→10,042；详见 `results/e2-l3-write-report.md`、`results/e2-adjudication.tsv`、`tasks/manifests/2026-12-28-e2-b1.json`。
 - **2026-12-28 写库进度（b2–b6 补记）**：b1–b6 共裁定 410／1,165 条（new 41／existing 60／deferred 309），TBX 10,030→10,071，pool-l3 计数 755／19,235／150；逐批复算见 `results/e2-l3-write-report.md`、`results/e2-adjudication.tsv`、`results/073-review-2026-12-28.md`。
+
+- **2026-12-28 E2 收口**：b1–b14 完成 `in_catalog` 1,165 条全部裁定与写库（new 187／existing 147／deferred 831）；TBX 10,030→10,217；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；E2 完成，任务清单勾选；证据 `results/e2-l3-write-report.md`、`results/e2-adjudication.tsv`。

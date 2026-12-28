@@ -2,11 +2,11 @@
  "exit_code": 0,
  "stderr_text": "",
  "stdout_json": {
-  "total_new": 56689,
+  "total_new": 55934,
   "counts": {
-   "B": 33238,
-   "C": 3632,
-   "A": 11494,
+   "B": 32990,
+   "C": 3263,
+   "A": 11356,
    "P": 8325
   },
   "out_json": null,

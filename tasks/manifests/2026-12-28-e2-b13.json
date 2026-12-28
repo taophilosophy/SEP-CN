@@ -1,0 +1,535 @@
+{
+  "wave": "E2",
+  "batch": "b13",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b13）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "De Mundo",
+      "source": "De mundo",
+      "source_lang": "la",
+      "target": "《论宇宙》",
+      "basis": "中译本（伪亚里士多德《论宇宙》，收入苗力田主编《亚里士多德全集》第二卷，中国人民大学出版社，2016 典藏本；2026-12-28 检索凭证：微信读书／豆瓣阅读《亚里士多德全集》目录）",
+      "first": "arabic-islamic-greek",
+      "note": "托名亚里士多德著作；与真作《论天》分列",
+      "pool_key": "De Mundo"
+    },
+    {
+      "key": "De primo principio",
+      "source": "De primo principio",
+      "source_lang": "la",
+      "target": "《论第一原理》",
+      "basis": "中译本（约翰·邓斯·司各脱《论第一原理》，王路译，商务印书馆，2017 初版／2019、2024 重印；2026-12-28 检索凭证：商务印书馆 cp.com.cn／CiNii／北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "duns-scotus",
+      "note": "司各脱晚期著作；拉丁全题 Tractatus de primo principio",
+      "pool_key": "De primo principio"
+    },
+    {
+      "key": "Demonstratives",
+      "source": "Demonstratives",
+      "source_lang": "en",
+      "target": "《指示词》",
+      "basis": "学界通行汉译（大卫·卡普兰《指示词》；夏年喜《指示词逻辑——从卡普兰的 LD 到勒杜列斯库的 LI》，《哲学动态》2016 年第 2 期作《指示词》；2026-12-28 检索凭证：哲学中国网）",
+      "first": "indexicals",
+      "note": "卡普兰论指示词语义的长篇专论（1977／1989）；尚无单行中译本",
+      "pool_key": "Demonstratives"
+    },
+    {
+      "key": "Dissertation on the Passions",
+      "source": "A Dissertation on the Passions",
+      "source_lang": "en",
+      "target": "《论情感》",
+      "basis": "学界通行汉译（休谟 1757 年《论情感》；周晓亮《休谟哲学著作的写作和出版概况》称 Dissertation on the Passions 为《论情感》；2026-12-28 检索凭证：三民網路書店书目页）",
+      "first": "emotions-17th18th.LD8Hume",
+      "note": "休谟《人性论》第二卷改写本；《四篇论文》之一；尚无单行中译本",
+      "pool_key": "Dissertation on the Passions"
+    },
+    {
+      "key": "Eclipse of Reason",
+      "source": "Eclipse of Reason",
+      "source_lang": "en",
+      "target": "《理性之蚀》",
+      "basis": "中译本（马克斯·霍克海默《理性之蚀》，郑兴译，上海人民出版社，2024，法兰克福学派书系·霍克海默选集；2026-12-28 检索凭证：澎湃新闻／北京大学医学图书馆馆藏／读书网）",
+      "first": "aesthetics-critical-theory",
+      "note": "霍克海默 1947 年著，原以英文出版",
+      "pool_key": "Eclipse of Reason"
+    },
+    {
+      "key": "Eighteen Upbuilding Discourses",
+      "source": "Atten opbyggelige Taler",
+      "source_lang": "da",
+      "target": "《十八训导书》",
+      "basis": "中译本（索伦·克尔凯郭尔《十八训导书》，吴琼译，中国工人出版社，1997 初版／2006 重印，克尔凯郭尔文丛；2026-12-28 检索凭证：读书网／查字典图书网／北京大学医学图书馆馆藏）",
+      "first": "emotion-Christian-tradition",
+      "note": "克尔凯郭尔 1843–1844 年十八篇训导；另有京不特译《陶冶性的讲演集》（2018）",
+      "pool_key": "Eighteen Upbuilding Discourses"
+    },
+    {
+      "key": "Existence and the Existent",
+      "source": "Court traité de l’existence et de l’existant",
+      "source_lang": "fr",
+      "target": "《存在与存在者》",
+      "basis": "中译本（雅克·马里坦《存在与存在者》，龚同铮译，姚永杭校，贵州人民出版社，1990；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网／东海大学图书馆馆藏）",
+      "first": "maritain",
+      "note": "马里坦 1947 年著作；英译 Existence and the Existent",
+      "pool_key": "Existence and the Existent"
+    },
+    {
+      "key": "Exodus",
+      "source": "Exodus",
+      "source_lang": "he",
+      "target": "《出埃及记》",
+      "basis": "中文圣经通行译名（和合本《出埃及记》；思高本作《出谷纪》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录）",
+      "first": "abraham-daud",
+      "note": "《圣经·旧约》第二卷",
+      "pool_key": "Exodus"
+    },
+    {
+      "key": "Experience and Judgment",
+      "source": "Erfahrung und Urteil",
+      "source_lang": "de",
+      "target": "《经验与判断》",
+      "basis": "中译本（埃德蒙德·胡塞尔《经验与判断——逻辑谱系学研究》，邓晓芒、张廷国译，生活·读书·新知三联书店，1999；另李幼蒸译，中国人民大学出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏／CiNii／百度百科）",
+      "first": "analysis",
+      "note": "胡塞尔著，兰德格雷贝编；1939 年出版",
+      "pool_key": "Experience and Judgment"
+    },
+    {
+      "key": "Ezekiel",
+      "source": "Ezekiel",
+      "source_lang": "he",
+      "target": "《以西结书》",
+      "basis": "中文圣经通行译名（和合本《以西结书》；思高本作《厄则克耳》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录）",
+      "first": "abelard",
+      "note": "《圣经·旧约》大先知书之一",
+      "pool_key": "Ezekiel"
+    },
+    {
+      "key": "Fact Fiction and Forecast",
+      "source": "Fact, Fiction, and Forecast",
+      "source_lang": "en",
+      "target": "《事实、虚构和预测》",
+      "basis": "中译本（纳尔逊·古德曼《事实、虚构和预测》，刘华杰译，商务印书馆，2007 初版／2010 汉译世界学术名著丛书／2011；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "decision-theory-descriptive",
+      "note": "古德曼 1954 年初版；第四版 1983",
+      "pool_key": "Fact Fiction and Forecast"
+    },
+    {
+      "key": "Humanism and Terror",
+      "source": "Humanisme et terreur",
+      "source_lang": "fr",
+      "target": "《人道主义与恐怖》",
+      "basis": "中译本（莫里斯·梅洛-庞蒂《人道主义与恐怖》，郑琪译，商务印书馆，2021，梅洛-庞蒂文集第 3 卷；2026-12-28 检索凭证：豆瓣读书／对外经济贸易大学图书馆馆藏）",
+      "first": "merleau-ponty",
+      "note": "梅洛-庞蒂 1947 年著；副题《论共产主义问题》",
+      "pool_key": "Humanism and Terror"
+    },
+    {
+      "key": "Hundred Years of Philosophy",
+      "source": "A Hundred Years of Philosophy",
+      "source_lang": "en",
+      "target": "《哲学百年》",
+      "basis": "中译本（约翰·巴斯摩尔《哲学百年 新近哲学家》，洪汉鼎、陈波、孙祖培译，商务印书馆，1996；2026-12-28 检索凭证：读书网／陕西师范大学医学与文明研究院书目）",
+      "first": "analysis",
+      "note": "巴斯摩尔 1957 年初版；中译本与续篇《新近哲学家》合刊",
+      "pool_key": "Hundred Years of Philosophy"
+    },
+    {
+      "key": "Inferno",
+      "source": "Inferno",
+      "source_lang": "it",
+      "target": "《地狱篇》",
+      "basis": "中译本（但丁《神曲·地狱篇》，田德望译，人民文学出版社，1990 初版／1997／2018 名著名译丛书；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "abstract-objects",
+      "note": "但丁《神曲》第一部",
+      "pool_key": "Inferno"
+    },
+    {
+      "key": "Ivanhoe",
+      "source": "Ivanhoe",
+      "source_lang": "en",
+      "target": "《艾凡赫》",
+      "basis": "中译本（沃尔特·司各特《艾凡赫》，刘尊棋、章益译，人民文学出版社，1978 初版／2004 名著名译插图本；另有王天明译，译林出版社，2004；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中文维基百科／读书网）",
+      "first": "church.supplementC",
+      "note": "司各特 1819 年历史小说；林纾旧译《撒克逊劫后英雄略》",
+      "pool_key": "Ivanhoe"
+    },
+    {
+      "key": "Light on Suggestion",
+      "source": "Dhvanyāloka",
+      "source_lang": "sa",
+      "target": "《韵光》",
+      "basis": "中译本（欢增《韵光》，黄宝生译，收入《梵语诗学论著汇编》，昆仑出版社，2008／增订本，中国社会科学出版社，2019；2026-12-28 检索凭证：豆瓣读书／北京大学东方文学研究中心）",
+      "first": "literal-nonliteral-india",
+      "note": "欢增（Ānandavardhana）约 9 世纪梵语诗学著作",
+      "pool_key": "Light on Suggestion"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "De An",
+      "tbx_keys": [
+        "De anima / On the Soul"
+      ],
+      "note": "亚里士多德《论灵魂》拉丁缩写（De An.）；TBX 既有条"
+    },
+    {
+      "pool_key": "De Anima et Vita",
+      "tbx_keys": [
+        "De anima et vita / On the Soul and Life"
+      ],
+      "note": "维韦斯《论灵魂与生命》拉丁原题；TBX 既有条"
+    },
+    {
+      "pool_key": "De insomniis",
+      "tbx_keys": [
+        "De somniis"
+      ],
+      "note": "亚里士多德《论梦》拉丁题名（SEP 作 De insomniis，TBX 题 De somniis）；TBX 既有条"
+    },
+    {
+      "pool_key": "De opificio",
+      "tbx_keys": [
+        "De opificio mundi / De opificio"
+      ],
+      "note": "斐洛《论创世》异名，归并至新建条目 De opificio mundi / De opificio"
+    },
+    {
+      "pool_key": "De ver",
+      "tbx_keys": [
+        "De veritate"
+      ],
+      "note": "阿奎那《论真理》拉丁缩写（De ver.）；TBX 既有条"
+    },
+    {
+      "pool_key": "Discernments of the Dharmadhatu",
+      "tbx_keys": [
+        "Huayan fajie guanmen"
+      ],
+      "note": "杜顺《华严法界观门》英译名；TBX 既有条"
+    },
+    {
+      "pool_key": "Doctrine of Science",
+      "tbx_keys": [
+        "Wissenschaftslehre"
+      ],
+      "note": "费希特《知识学》英译名；TBX 既有条"
+    },
+    {
+      "pool_key": "Dreams of Spirit Seer",
+      "tbx_keys": [
+        "Dreams of Spirit-Seer"
+      ],
+      "note": "康德《通灵者之梦》英译名；TBX 既有条"
+    },
+    {
+      "pool_key": "Exemplary Women’s Biographies",
+      "tbx_keys": [
+        "Lienü Zhuan"
+      ],
+      "note": "刘向《列女传》英译名；TBX 既有条"
+    },
+    {
+      "pool_key": "Fundamenta",
+      "tbx_keys": [
+        "Fundamenta physices"
+      ],
+      "note": "雷吉乌斯《自然哲学基础》简称（Fundamenta physices）；TBX 既有条"
+    },
+    {
+      "pool_key": "Gorg",
+      "tbx_keys": [
+        "Gorgias"
+      ],
+      "note": "柏拉图《高尔吉亚篇》缩写（Gorg.）；TBX 既有条"
+    },
+    {
+      "pool_key": "Grg",
+      "tbx_keys": [
+        "Gorgias"
+      ],
+      "note": "柏拉图《高尔吉亚篇》缩写（Grg.）；TBX 既有条"
+    },
+    {
+      "pool_key": "Illiad",
+      "tbx_keys": [
+        "Iliad"
+      ],
+      "note": "荷马《伊利亚特》（SEP 原文误拼 Illiad）；TBX 既有条"
+    },
+    {
+      "pool_key": "Kritik der reinen Vernunft",
+      "tbx_keys": [
+        "Critique of Pure Reason"
+      ],
+      "note": "康德《纯粹理性批判》德文原题；TBX 既有条"
+    },
+    {
+      "pool_key": "Lotus",
+      "tbx_keys": [
+        "Lotus Sutra"
+      ],
+      "note": "《法华经》简称（Lotus Sutra）；TBX 既有条"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Commentaria in Aristotelem Graeca",
+      "reason": "无通行汉译：柏林科学院版 23 卷亚里士多德希腊语注疏丛书（CAG），未见正式中译本；仅见 AI 翻译平台译名，留池"
+    },
+    {
+      "pool_key": "Commento",
+      "reason": "歧义：皮科《Commento》（意大利语爱情诗评注）与经院《Sentences》评注通名混用；无通行汉译"
+    },
+    {
+      "pool_key": "Conclusiones",
+      "reason": "无通行汉译：皮科《900 条论题》（Conclusiones nongentae），未见中译本；仅有拉丁校勘本与 2025 年英译本"
+    },
+    {
+      "pool_key": "Conflicts in Feminism",
+      "reason": "文集，无通行汉译"
+    },
+    {
+      "pool_key": "Conservativity",
+      "reason": "非书名：逻辑／信念修正术语（保守性）"
+    },
+    {
+      "pool_key": "Daphnia",
+      "reason": "非书名：生物属名（水蚤）"
+    },
+    {
+      "pool_key": "De Aspectibus",
+      "reason": "无通行汉译：肯迪（al-Kindī）拉丁题名著作，未见中译本"
+    },
+    {
+      "pool_key": "De Moribus",
+      "reason": "无通行汉译／歧义：阿拉伯传本《De Moribus》，未见中译本"
+    },
+    {
+      "pool_key": "De Pauperie Salvatoris",
+      "reason": "无通行汉译：菲茨拉尔夫著作，未见中译本"
+    },
+    {
+      "pool_key": "De casu diaboli",
+      "reason": "无通行汉译：未见中译本；《信仰寻求理解——安瑟伦著作选》（溥林译，中国人民大学出版社，2005）未收本篇"
+    },
+    {
+      "pool_key": "De l’excellence",
+      "reason": "无通行汉译：普兰·德·拉巴尔《论男人的优越，反对两性平等》（De l’excellence des hommes），未见中译本"
+    },
+    {
+      "pool_key": "De materia et forma",
+      "reason": "无通行汉译：威克里夫著作，未见中译本"
+    },
+    {
+      "pool_key": "De morte Christi",
+      "reason": "无通行汉译：吉安弗朗切斯科·皮科著作，未见中译本"
+    },
+    {
+      "pool_key": "De multiplicatione specierum",
+      "reason": "无通行汉译：罗吉尔·培根著作，未见中译本"
+    },
+    {
+      "pool_key": "De suppositionibus",
+      "reason": "无通行汉译：沃尔特·伯利逻辑著作，未见中译本"
+    },
+    {
+      "pool_key": "De topicis differentiis",
+      "reason": "无通行汉译：波爱修斯著作，未见中译本"
+    },
+    {
+      "pool_key": "De visione beatifica",
+      "reason": "无通行汉译：迪特里希·冯·弗赖贝格著作，未见中译本"
+    },
+    {
+      "pool_key": "Derivativism",
+      "reason": "非书名：现象意向性理论术语（派生论）"
+    },
+    {
+      "pool_key": "Descriptive Evolutionary Ethics",
+      "reason": "非书名：元伦理学／进化论术语（描述性进化伦理学）"
+    },
+    {
+      "pool_key": "Dhs-a",
+      "reason": "缩写：阿毗达磨注疏缩写（Dhammasaṅgaṇī-aṭṭhakathā），无正文全名"
+    },
+    {
+      "pool_key": "Dinge",
+      "reason": "非书名：德语通名“事物”（Ding 复数）"
+    },
+    {
+      "pool_key": "Discussions",
+      "reason": "歧义／无通行汉译：伊本·西那《Mubāḥaṯāt》（Discussions），未见中译本"
+    },
+    {
+      "pool_key": "Distinctions",
+      "reason": "非书名：篇内小节标题／泛词“区分”"
+    },
+    {
+      "pool_key": "Emily Greene Balch",
+      "reason": "非书名：人名（美国社会学家、诺贝尔和平奖得主）"
+    },
+    {
+      "pool_key": "Epitome",
+      "reason": "歧义：托勒密《Epitome》、开普勒《Epitome》、伪普鲁塔克《Epitome》等多部同名著作"
+    },
+    {
+      "pool_key": "Epsilon",
+      "reason": "非书名：希腊字母／亚里士多德《形而上学》卷次代号 E"
+    },
+    {
+      "pool_key": "Erkenntniskritik",
+      "reason": "非书名：德语哲学概念“认识批判／知识批判”"
+    },
+    {
+      "pool_key": "Essais",
+      "reason": "歧义：蒙田《随笔集》（Essais）与加缪《Essais》等合集混用"
+    },
+    {
+      "pool_key": "Essence of Reality",
+      "reason": "无通行汉译：ʿAyn al-Quḍāt《Zubdat al-ḥaqāʾiq》，未见中译本"
+    },
+    {
+      "pool_key": "Essentials",
+      "reason": "简称／歧义：栗谷《圣学辑要》（Sŏnghak chipyo）行文简称 Essentials；非全题，留池"
+    },
+    {
+      "pool_key": "Feminism and Families",
+      "reason": "文集，无通行汉译"
+    },
+    {
+      "pool_key": "Fihrist",
+      "reason": "无通行汉译：伊本·纳迪姆《书目》（Kitāb al-Fihrist），未见中译本"
+    },
+    {
+      "pool_key": "Firmness",
+      "reason": "非书名：普通名词“坚固”"
+    },
+    {
+      "pool_key": "Foundations of Constructive Analysis",
+      "reason": "无通行汉译：毕晓普著作，未见中译本"
+    },
+    {
+      "pool_key": "Fug",
+      "reason": "无正文用例；疑为缩写，无法定书名指向"
+    },
+    {
+      "pool_key": "Functionings",
+      "reason": "非书名：可行能力理论术语（功能性活动）"
+    },
+    {
+      "pool_key": "Gedanke",
+      "reason": "非书名：德语术语“思想”（弗雷格／博尔扎诺语境）"
+    },
+    {
+      "pool_key": "Gesamtkunstwerk",
+      "reason": "非书名：德语术语“总体艺术作品”"
+    },
+    {
+      "pool_key": "Gesetz",
+      "reason": "非书名：德语术语“规律／法律”"
+    },
+    {
+      "pool_key": "Gewalt",
+      "reason": "非书名：德语术语“暴力／权力”"
+    },
+    {
+      "pool_key": "Glossae super Peri hermeneias",
+      "reason": "无通行汉译：阿伯拉尔《〈解释篇〉注疏》，未见中译本"
+    },
+    {
+      "pool_key": "GrdTFT",
+      "reason": "缩写／无正文用例：无法定书名指向"
+    },
+    {
+      "pool_key": "Grove",
+      "reason": "歧义：赫尔德《Grove》（《批评之林》篇名）与普通名词“树林”"
+    },
+    {
+      "pool_key": "Grund",
+      "reason": "非书名：德语术语“根据／理由”"
+    },
+    {
+      "pool_key": "Harry",
+      "reason": "非书名／简称：利普曼《哈里·斯托特迈尔的发现》主人公及简称"
+    },
+    {
+      "pool_key": "Hayy ben Meqitz",
+      "reason": "无通行汉译：伊本·以斯拉希伯来语哲理叙事诗，未见中译本"
+    },
+    {
+      "pool_key": "History of Greek Philosophy",
+      "reason": "无通行汉译：格思里六卷本《希腊哲学史》未见中译本"
+    },
+    {
+      "pool_key": "Indication",
+      "reason": "无通行汉译：法拉比《Risālat al-tanbīh》，未见中译本"
+    },
+    {
+      "pool_key": "Intensionally",
+      "reason": "非书名：副词“内涵地”"
+    },
+    {
+      "pool_key": "Interactive Theorem Provers",
+      "reason": "非书名：计算机科学术语（交互式定理证明器）"
+    },
+    {
+      "pool_key": "Introduction to Philosophy",
+      "reason": "歧义：马里坦、海德格尔等多部同名《哲学导论》"
+    },
+    {
+      "pool_key": "Jin",
+      "reason": "非书名：《易经》卦名“晋”（hexagram 35）"
+    },
+    {
+      "pool_key": "Journal of Economic Methodology",
+      "reason": "期刊名，无通行汉译"
+    },
+    {
+      "pool_key": "Knowledge Without Limits",
+      "reason": "无正文用例；无法定书名指向"
+    },
+    {
+      "pool_key": "Kritik",
+      "reason": "缩写／歧义：康德《纯粹理性批判》《实践理性批判》等简称"
+    },
+    {
+      "pool_key": "Kusadikika",
+      "reason": "无通行汉译：沙班·罗伯特斯瓦希里语小说，未见中译本"
+    },
+    {
+      "pool_key": "Lady in Distress",
+      "reason": "非书名：道德心理学实验情境（困境中的女士）"
+    },
+    {
+      "pool_key": "Latin-Americanism",
+      "reason": "非书名：泛称“拉丁美洲主义”"
+    },
+    {
+      "pool_key": "Letter to Marcella",
+      "reason": "无通行汉译：波菲利著作，未见中译本"
+    },
+    {
+      "pool_key": "Letters on Education",
+      "reason": "无通行汉译：凯瑟琳·麦考利著作，未见中译本"
+    },
+    {
+      "pool_key": "Lexical Field Theory",
+      "reason": "非书名：语言学理论（词汇场理论）"
+    },
+    {
+      "pool_key": "Life of Severus",
+      "reason": "无通行汉译：扎卡里亚斯著作，未见中译本"
+    },
+    {
+      "pool_key": "LsP",
+      "reason": "缩写：伯利《论六原则之书》拉丁缩写（Liber de sex principiis），无通行汉译"
+    },
+    {
+      "pool_key": "Manuscrito",
+      "reason": "期刊名，无通行汉译"
+    }
+  ]
+}

@@ -842,3 +842,149 @@
 | De l’Esprit | 爱尔维修以功利原则与感性经验批判天赋观念和宗教道德的启蒙哲学著作。 | 西方哲学史.近代哲学 |  | E2 b6 逐条裁定（2026-12-28）；首见 diderot.bio | 2026-12-28 |
 | War and Peace | 托尔斯泰以拿破仑战争为背景的多线长篇历史小说，常被伦理学与叙事哲学引为例证。 | 价值理论.美学 |  | E2 b6 逐条裁定（2026-12-28）；首见 category-mistakes | 2026-12-28 |
 | Muqaddimah | 伊本·赫勒敦论文明兴衰、社会凝聚与历史方法的伊斯兰历史哲学导论。 | 哲学传统.伊斯兰哲学 |  | E2 b6 逐条裁定（2026-12-28）；首见 medieval-political | 2026-12-28 |
+| Le Livre du corps de policie / Corps de Policie | 克里斯蒂娜·德·皮桑以人体各器官比喻政治共同体、论各等级应尽职责的法语政治劝谕著作。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 medieval-political | 2026-12-28 |
+| De genio Socratis / On the Daemon of Socrates | 普鲁塔克借对话记述苏格拉底所凭内在精灵征兆并探讨神意、命运与德性修养的宗教哲学论著。 | 西方哲学史.古代哲学 | 关联：daimon | E2 b7–b14 逐条裁定（2026-12-28）；首见 plutarch | 2026-12-28 |
+| De hebdomadibus | 波爱修斯以公理与规则推演受造物何以凭其存在为善、而非以实体为善的神学形而上学短论。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 bonaventure | 2026-12-28 |
+| De re publica / On the Commonwealth | 西塞罗借罗马早期历史场景阐发理想的混合政体、正义与公民责任的政治哲学对话录。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 ancient-political | 2026-12-28 |
+| Fallacies | 汉布林系统清理传统错误论证学说、并以形式论辩框架重构其分类与评价的逻辑学专著。 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 argument | 2026-12-28 |
+| Xiang’er / 老子想爾注 | 敦煌残卷所存早期天师道以道诫与守一之说阐发《道德经》修身治国义理的宗教哲学注疏。 | 哲学传统.中国哲学 | 关联：Daodejing / Tao Te Ching | E2 b7–b14 逐条裁定（2026-12-28）；首见 laozi | 2026-12-28 |
+| Almagest | 托勒密系统建立地心说宇宙模型、本轮均轮天体运行与观测计算体系的希腊数学天文学巨著。 | 科学、逻辑与数学.一般科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 albert-great；古代数理天文典籍归一般科学哲学 | 2026-12-28 |
+| De Memoria / On Memory | 亚里士多德辨析记忆与回想之别、讨论其生理条件及回想过程的自然哲学短篇论著。 | 西方哲学史.古代哲学 | 关联：De anima / On the Soul | E2 b7–b14 逐条裁定（2026-12-28）；首见 ancient-soul | 2026-12-28 |
+| De vulgari eloquentia | 但丁用拉丁文论述意大利俗语更适合诗歌、并为之制定格律与词汇规范的语言学与诗学论著。 | 西方哲学史.中世纪哲学 | 关联：vernacular | E2 b7–b14 逐条裁定（2026-12-28）；首见 dante | 2026-12-28 |
+| Encheiridion / Handbook | 阿里安汇辑爱比克泰德教学格言的斯多葛派实践哲学纲要，区分可控与不可控之事并给出生活准则。 | 西方哲学史.古代哲学 | 关联：Stoicism | E2 b7–b14 逐条裁定（2026-12-28）；首见 byzantine-philosophy；依撰者时代归古代哲学 | 2026-12-28 |
+| Le Neveu de Rameau | 狄德罗以音乐家拉摩之侄与叙述者的对话讽刺巴黎社会、探讨天才与道德关系的哲理小说。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 diderot.bio | 2026-12-28 |
+| Music (al-Farabi) | 法拉比系统论述音乐原理、调式音律与作曲实践并评析希腊音乐传统的大型阿拉伯文著作。 | 哲学传统.伊斯兰哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 al-farabi-logic | 2026-12-28 |
+| Yamaka / Pairs | 南传上座部阿毗达磨七论之一，以成对问答方式逐法辨析名相与分类的巴利文论典。 | 哲学传统.印度哲学 | 关联：Abhidharma | E2 b7–b14 逐条裁定（2026-12-28）；首见 abhidharma；上座部佛教归印度哲学 | 2026-12-28 |
+| Qi Wu Lun / 齊物論 | 庄子内篇中借寓言与论辩阐发万物齐一、是非两行与吾丧我境界的哲学篇章。 | 哲学传统.中国哲学 | 关联：Zhuangzi | E2 b7–b14 逐条裁定（2026-12-28）；首见 chinese-mind | 2026-12-28 |
+| Salvation / al-Najāt | 伊本·西那概述逻辑、自然哲学、形而上学与灵魂学体系的阿拉伯文哲学百科纲要。 | 哲学传统.伊斯兰哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 al-baghdadi | 2026-12-28 |
+| Stetigkeit und irrationale Zahlen | 戴德金以数系连续性观念说明无理数本质、并引入分割构造的数学基础短论。 | 科学、逻辑与数学.数学哲学 | 关联：continuity | E2 b7–b14 逐条裁定（2026-12-28）；首见 dedekind-foundations | 2026-12-28 |
+| Aeneid / Aeneis | 维吉尔以埃涅阿斯漂泊建国为主线、融罗马神话与城邦使命于一炉的拉丁文史诗。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-18th-french；文学经典依前例归古代哲学 | 2026-12-28 |
+| Daybreak / Morgenröte | 尼采以格言体追溯道德偏见的历史生成、剖析基督教道德心理的哲学著作。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 nietzsche-life-works；目录尼采归现代哲学 | 2026-12-28 |
+| De quantitate animae | 奥古斯丁以师生对话讨论灵魂既非物质亦非单纯形体、并考察其量度与不朽性的早期论著。 | 西方哲学史.中世纪哲学 | 关联：soul | E2 b7–b14 逐条裁定（2026-12-28）；首见 augustine | 2026-12-28 |
+| Dioptrics / La Dioptrique | 笛卡尔以机械论解释光的传播、视觉机制与透镜成像并附方法反思的自然哲学论著。 | 科学、逻辑与数学.一般科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 descartes；依 Opticks 例归一般科学哲学 | 2026-12-28 |
+| Golden Garland of Eloquence / Legs bshad gser phreng | 宗喀巴依弥勒《现观庄严论》所作的大部论疏，系统诠释般若经义与修道次第。 | 哲学传统.中国哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 tsongkhapa；目录藏传佛教归中国哲学 | 2026-12-28 |
+| Harry Stottlemeier’s Discovery | 李普曼为儿童哲学计划所写哲理小说，借小学生课堂讨论引出逻辑推理与哲学探究。 | 科学、逻辑与数学.社会科学哲学 | 关联：philosophy for children | E2 b7–b14 逐条裁定（2026-12-28）；首见 children；教育哲学归社会科学哲学 | 2026-12-28 |
+| History of Chinese Philosophy | 冯友兰以西方哲学框架分期梳理中国哲学自先秦至清代的通史性著作。 | 哲学传统.中国哲学 | 关联：chinese philosophy | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Introduction to Metaphysics | 海德格尔由存在之问入思、重释古希腊哲学并批判西方形而上学传统的讲稿。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Meditationes philosophicae de nonnullis ad poema pertinentibus / Meditationes | 鲍姆嘉通首次提出美学为感性认识之科学并讨论诗歌明晰性与完善性的拉丁文短论。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-18th-german | 2026-12-28 |
+| Remarks and Admonitions / al-Ishārāt wa-l-Tanbīhāt | 伊本·西那以提示与短论文体分述逻辑、自然哲学、苏菲修行与形而上学的晚期纲要。 | 哲学传统.伊斯兰哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 arabic-islamic-essence | 2026-12-28 |
+| Treatise on the Origin of Language / Abhandlung über den Ursprung der Sprache | 赫尔德反驳语言神授说、主张语言出于人类反思与情感的德语语言哲学论著。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 herder | 2026-12-28 |
+| Arbeiterfrage / Die Arbeiterfrage | 弗里德里希·朗格考察工人处境与社会改良出路及其现实意义的德语社会哲学论著。 | 价值理论.政治与社会哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 friedrich-lange | 2026-12-28 |
+| De Dominio Divino | 威克里夫论上帝直接统治世界、一切权柄皆须服膺神圣律法的神学政治论著。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 fitzralph；目录威克里夫归中世纪哲学 | 2026-12-28 |
+| De diversis quaestionibus octoginta tribus / De diversis quaestionibus | 奥古斯丁答复友人及修道院提问的八十三则神学哲学问答集，涵盖恶、自由意志与恩典诸题。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 augustine | 2026-12-28 |
+| De ecclesia | 威克里夫以预定论界定教会为选民团契、抨击教权腐化与教会财产制的宗教改革先声论著。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 wyclif | 2026-12-28 |
+| De ente et essentia | 托马斯·阿奎那论存在者、本质与存在之区分及本质如何由种属界定的早期形而上学短著。 | 西方哲学史.中世纪哲学 | 关联：essence；关联：being | E2 b7–b14 逐条裁定（2026-12-28）；首见 arabic-islamic-influence | 2026-12-28 |
+| Differend / Le Différend | 利奥塔以语用学与言说体制分析不可通约之争端、追问共识之后正义的哲学论著。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 lyotard | 2026-12-28 |
+| Gruppentheorie und Quantenmechanik | 外尔将群表示论系统引入量子力学、阐明对称性原理与量子现象联系的数学物理专著。 | 科学、逻辑与数学.物理科学哲学 | 关联：quantum mechanics | E2 b7–b14 逐条裁定（2026-12-28）；首见 weyl | 2026-12-28 |
+| Menexenus | 柏拉图借苏格拉底之口模仿葬礼演说、以讽刺笔法呈现雅典政治修辞与城邦认同的对话。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 plato-aesthetics | 2026-12-28 |
+| Metamorphoses | 奥维德以希腊罗马神话中形体变换故事串接而成的拉丁文叙事长诗，富后世文学母题。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 bonaventure；文学经典依前例归古代哲学 | 2026-12-28 |
+| Moderation in Belief / al-Iqtiṣād fī l-iʿtiqād | 安萨里以理性论证调和逊尼派信条与哲学思辨、论述真主本质属性与后世信条的教义学著作。 | 哲学传统.伊斯兰哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 arabic-islamic-religion | 2026-12-28 |
+| Persuasion | 简·奥斯汀描写女主人公安妮在重逢与悔悟中重审婚恋选择、讽刺英国绅士阶层虚荣的小说。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 alexander；文学作品依前例归美学 | 2026-12-28 |
+| Philosophical Foundations of Physics | 卡尔纳普以物理学为例阐发科学语言、规律与理论构造的逻辑经验主义导论性著作。 | 科学、逻辑与数学.一般科学哲学 | 关联：philosophy of science | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Regulae ad directionem ingenii / Rules for the Direction of the Mind / Regulae | 笛卡尔未完成的方法论著作，提出直观、演绎与枚举等规则以指导心灵认识真理。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Retractationes | 奥古斯丁晚年依写作次序逐一检讨已刊著作、说明保留与修正之处的回顾性著作。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 augustine | 2026-12-28 |
+| Search After Truth | 马勒伯朗士从感官与想象致误出发、阐发观念论与偶因论的六卷本哲学体系著作。 | 西方哲学史.近代哲学 | 关联：occasionalism | E2 b7–b14 逐条裁定（2026-12-28）；首见 desgabets | 2026-12-28 |
+| De sensu / On Sense and the Sensible | 亚里士多德论五种感官及其对象、感觉发生机制与共通感觉的统一性的自然哲学短篇。 | 西方哲学史.古代哲学 | 关联：sense perception | E2 b7–b14 逐条裁定（2026-12-28）；首见 aristotle-de-motu | 2026-12-28 |
+| Stoicorum Veterum Fragmenta | 冯·阿尼姆汇编早期斯多亚学派残篇与证言的希腊文资料集，为斯多亚研究基本文献。 | 西方哲学史.古代哲学 | 关联：Stoicism | E2 b7–b14 逐条裁定（2026-12-28）；首见 episteme-techne | 2026-12-28 |
+| Visuddhimagga / Vism | 觉音依戒、定、慧三学次第系统组织南传上座部修行理论与观智阶次的巴利文论书。 | 哲学传统.印度哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 abhidharma；上座部佛教归印度哲学 | 2026-12-28 |
+| Voice and Phenomenon | 德里达借胡塞尔符号理论批判语音中心主义、展开现象学与解构关系的哲学论著。 | 西方哲学史.现代哲学 | 关联：phenomenology | E2 b7–b14 逐条裁定（2026-12-28）；首见 derrida | 2026-12-28 |
+| Baopuzi / 抱樸子 | 葛洪分内外篇论述神仙方药、养生延年与儒家纲常事功的东晋著作，为道教理论要籍。 | 哲学传统.中国哲学 | 关联：Daoism | E2 b7–b14 逐条裁定（2026-12-28）；首见 chinese-phil-medicine | 2026-12-28 |
+| Book of Religion / Kitāb al-Milla | 法拉比论宗教与哲学之关系、宗教社团与政治统治之构成的阿拉伯文政治哲学短著。 | 哲学传统.伊斯兰哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 al-farabi-soc-rel | 2026-12-28 |
+| Busiris | 伊索克拉底借赞颂传说中埃及王布西里斯以示范修辞技巧并讽刺论敌的演说词。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 archytas | 2026-12-28 |
+| Course of Positive Philosophy | 法国哲学家孔德于1830至1842年间出版的六卷本哲学著作，系统阐述实证主义原则与人类知识演进的三阶段法则。 | 科学、逻辑与数学.一般科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 comte | 2026-12-28 |
+| Darkwater | 美国社会学家杜波依斯以散文、诗歌与随笔剖析种族隔离、女性解放与黑人文化命运的文集。 | 价值理论.性别、种族与性哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 anna-julia-cooper | 2026-12-28 |
+| De augmentis scientiarum | 英国哲学家培根以拉丁文扩充改写早年论著、系统规划人类知识分类与学问进展的近代哲学著作。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 francis-bacon | 2026-12-28 |
+| De beata vita | 奥古斯丁以对话体探讨人如何借智慧与对上帝的追求获得真正幸福与心灵安宁的早期哲学论著。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 augustine | 2026-12-28 |
+| De divinatione | 西塞罗借对话体呈现斯多亚派与学园派对占卜的辩护与驳斥、讨论神意与预见能力的哲学对话录。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 boethius-dacia | 2026-12-28 |
+| De oratore | 西塞罗以对话体阐述理想演说家须兼通哲学、历史与法律，并讨论修辞术、风格与政治才能的拉丁文论著。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 arcesilaus | 2026-12-28 |
+| Economy and Society | 德国社会学家韦伯系统阐发理解社会学、社会行动类型、支配合法性与科层制理论的社会学基础著作。 | 科学、逻辑与数学.社会科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 collective-responsibility | 2026-12-28 |
+| Ecrits | 法国精神分析学家拉康汇集其数十年间论文与讲演、阐发镜像阶段、象征界与无意识结构理论的精神分析文集。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 feminism-psychoanalysis | 2026-12-28 |
+| Formal and Transcendental Logic | 胡塞尔考察形式逻辑的界限并追溯判断与逻辑明证性之先验现象学起源的晚期现象学著作。 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 gasset | 2026-12-28 |
+| Heinrich von Ofterdingen | 德国浪漫派作家诺瓦利斯未完成的长篇小说，借诗人成长与梦境追寻展现浪漫主义艺术观与自然哲学。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-19th-romantic | 2026-12-28 |
+| History of British India | 英国哲学家詹姆斯·密尔以功利主义与文明进步观系统记述印度社会及英国殖民统治历史的通史著作。 | 价值理论.政治与社会哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 james-mill | 2026-12-28 |
+| Journal des Savants | 法国十七世纪创刊的学术评论期刊，刊载文学、科学、哲学与历史研究成果及新书评介，为近代学术期刊先声。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 diderot.bio | 2026-12-28 |
+| Lectures on Dramatic Art and Literature | 德国浪漫派批评家施莱格尔论述古今戏剧与诗学差异、阐发浪漫主义文学理论的讲演集。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 schlegel-aw | 2026-12-28 |
+| Moralia | 普鲁塔克汇集伦理学、宗教、政治与自然哲学短论及对话的希腊文文集，为研究古代哲学的重要史料。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 ancient-political | 2026-12-28 |
+| Natural Right and History | 列奥·施特劳斯追溯自然权利观念自古希腊至现代的演变、批评历史主义与实证主义的政治哲学著作。 | 价值理论.政治与社会哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 strauss-leo | 2026-12-28 |
+| Neurophilosophy | 美国哲学家丘奇兰德主张以神经科学经验研究约束心灵哲学概念、推进心脑统一科学的跨学科著作。 | 科学、逻辑与数学.认知科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 computational-mind | 2026-12-28 |
+| Nietzsche contra Wagner | 尼采摘编自身著作中评论瓦格纳的段落、阐发颓废批判并宣告与瓦格纳决裂的晚期文集。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 nietzsche-aesthetics | 2026-12-28 |
+| Othello | 莎士比亚以威尼斯将领听信谗言、因猜忌而杀妻的悲剧，探讨种族偏见、信任与复仇等伦理议题的戏剧作品。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetic-concept | 2026-12-28 |
+| Paradiso | 但丁《神曲》第三部叙事长诗，借贝雅特丽齐导引的灵魂升天历程描绘天国九重境界并阐发神学与终极幸福。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 bonaventure | 2026-12-28 |
+| Philosophie der Arithmetik | 胡塞尔早期运用心理学与现象学描述分析数学基本概念及算术运算起源的数学哲学著作。 | 科学、逻辑与数学.数学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| De plantis | 古希腊植物学短著，论述植物分类、生长繁殖及其与动物的异同，收入亚里士多德全集。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aristotle-text | 2026-12-28 |
+| Sculpture | 赫尔德从触觉与视觉经验出发探讨雕塑艺术的本质、形式与审美效力的德语美学论著。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-18th-german | 2026-12-28 |
+| Siris | 贝克莱晚年围绕焦油水效用展开自然哲学沉思、并以存在之链论证上帝与理念世界的哲学著作。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 berkeley | 2026-12-28 |
+| Treatise on Probability | 英国经济学家凯恩斯以逻辑关系界定概率、讨论证据与信念合理度的认识论与逻辑哲学著作。 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis.s1 | 2026-12-28 |
+| American Economic Review | 美国经济学会主办的经济学同行评议期刊，刊载理论与实证经济学论文，为经济学界权威刊物之一。 | 科学、逻辑与数学.社会科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 economics | 2026-12-28 |
+| Attainment of Happiness | 法拉比论哲学与宗教关系、德性城邦与灵魂完善如何通向终极幸福的政治哲学著作。 | 哲学传统.伊斯兰哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 al-farabi-metaphysics | 2026-12-28 |
+| Characteristics of Men, Manners, Opinions, Times / Characteristics | 英国哲学家沙夫茨伯里以随笔与对话阐发道德感、审美趣味与宗教反思的启蒙伦理美学文集。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-18th-british | 2026-12-28 |
+| Christianity or Europe / Die Christenheit oder Europa | 诺瓦利斯借叙述欧洲基督教统一体的兴衰、呼唤宗教复兴与浪漫主义政治秩序的讲演稿。 | 形而上学与认识论.宗教哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 novalis | 2026-12-28 |
+| Confucius Sinarum Philosophus | 十七世纪耶稣会士以拉丁文译介《大学》《中庸》《论语》并诠释儒家思想的汉学著作。 | 哲学传统.中国哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 comparphil-chiwes | 2026-12-28 |
+| De incessu animalium | 亚里士多德考察动物运动器官、步态差异及生理机制的自然哲学短篇，为其动物学研究组成部分。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aristotle-de-motu | 2026-12-28 |
+| De opificio mundi / De opificio | 斐洛以寓意解经法阐释《创世记》宇宙生成叙述、融合希腊哲学与犹太神学的中期柏拉图主义论著。 | 哲学传统.犹太哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 philo | 2026-12-28 |
+| Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents | 记录虞夏商周君臣政令与诰命的上古政治文献汇编，为儒家五经之一及后世政治思想重要典籍。 | 哲学传统.中国哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 chinese-legalism | 2026-12-28 |
+| Elemente der Psychophysik | 德国物理学家、哲学家费希纳建立刺激强度与感觉强度对数关系并系统论述实验心理学的奠基著作。 | 科学、逻辑与数学.认知科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 fechner | 2026-12-28 |
+| Enquiry into Plants / Historia Plantarum | 泰奥弗拉斯托斯系统记录植物形态、分类、生长环境与用途的希腊文植物学奠基著作。 | 科学、逻辑与数学.生物哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 theophrastus | 2026-12-28 |
+| Esquisse d’un tableau historique des progrès de l’esprit humain / Esquisse | 孔多塞以人类理性进步为主线划分历史阶段、展望社会平等与人类完善前景的启蒙历史哲学著作。 | 西方哲学史.近代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 histfem-condorcet | 2026-12-28 |
+| An Essay on Man / Essay on Man | 英国诗人蒲柏以诗体书信形式论述人在宇宙中的位置、理性限度与善恶秩序的启蒙哲理长诗。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 beardsley-aesthetics | 2026-12-28 |
+| L’essence de la manifestation / Essence of Manifestation | 法国现象学家亨利以生命与感受性为原初自身给予方式、批判意向性存在论的现象学奠基著作。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 michel-henry | 2026-12-28 |
+| De l’existence à l’existant / Existence and Existents | 列维纳斯以失眠、疲惫与匿名存在体验入手、探讨主体如何从纯存在中确立自身的早期现象学著作。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 levinas | 2026-12-28 |
+| Experience and Its Modes | 英国哲学家奥克肖特分析经验作为观念整体的性质、区分历史、科学与实践等不同经验样式的哲学著作。 | 形而上学与认识论.认识论 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 oakeshott | 2026-12-28 |
+| Fragen der Ethik | 德国逻辑实证主义者石里克探讨道德规范客观性、意志自由与幸福动机的哲学著作。 | 价值理论.元伦理学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 schlick | 2026-12-28 |
+| A Fragment on Government / Fragment on Government | 英国哲学家边沁批评布莱克斯通《英国法释义》、主张以功利原则衡量政府与法律正当性的法哲学论著。 | 价值理论.法哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 bentham | 2026-12-28 |
+| Kritische Wälder / Groves of Criticism | 赫尔德针对莱辛《拉奥孔》等美学论断展开商榷、强调触觉与情感体验的德语美学评论集。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-18th-german | 2026-12-28 |
+| Hegel und der Staat | 德国哲学家罗森茨威格系统梳理黑格尔国家学说演进、并对其后期体系作出批判性重构的政治思想史著作。 | 价值理论.政治与社会哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 rosenzweig | 2026-12-28 |
+| History of Aesthetic / A History of Aesthetic | 英国哲学家鲍桑葵以黑格尔派观点梳理古希腊至近代审美理论演进历程的哲学史著作。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetic-experience | 2026-12-28 |
+| Histoire de la folie à l’âge classique / History of Madness | 福柯考察十七至十八世纪理性对疯癫的排斥与禁闭实践、揭示疯癫观念如何被知识权力建构的思想史著作。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 derrida | 2026-12-28 |
+| Erkenntnis und Irrtum / Knowledge and Error | 马赫从感觉经验与思维经济原则出发、考察科学知识形成、错误根源与概念演变的科学哲学著作。 | 科学、逻辑与数学.一般科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 ernst-mach | 2026-12-28 |
+| Erkenntnis und Interesse / Knowledge and Human Interests | 哈贝马斯区分技术的、实践的与解放的三种知识旨趣、批判实证主义并重构批判理论的哲学著作。 | 形而上学与认识论.认识论 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 critical-theory | 2026-12-28 |
+| Letter concerning Enthusiasm | 沙夫茨伯里以书信体讽刺宗教狂热、主张借幽默与常识检验信仰真诚的启蒙宗教哲学短论。 | 形而上学与认识论.宗教哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 shaftesbury | 2026-12-28 |
+| Lucinde | 德国浪漫派理论家施莱格尔以书信与随笔体描写恋爱婚姻、阐发浪漫主义反讽与个性解放观念的小说。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 august-rehberg | 2026-12-28 |
+| The Science of Mechanics / Die Mechanik in ihrer Entwicklung / Mechanics | 奥地利物理学家马赫以历史与认识论批判考察力学基本概念演变的科学哲学著作。 | 科学、逻辑与数学.一般科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 aristotle-text | 2026-12-28 |
+| A Million Little Pieces / Million Little Pieces | 美国作家詹姆斯·弗雷记述戒瘾康复经历的自传体叙事作品，因情节失实引发回忆录真实性争议。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 fiction | 2026-12-28 |
+| My Philosophical Development | 伯特兰·罗素晚年回顾自身哲学演进、从绝对唯心论转向逻辑原子论与中立一元论的哲学自传。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| The Natural History of Religion / Natural History of Religion | 大卫·休谟以自然主义方法追溯宗教观念的心理起源与多神教向一神教演进的宗教哲学论著。 | 形而上学与认识论.宗教哲学 | 关联：Dialogues concerning Natural Religion | E2 b7–b14 逐条裁定（2026-12-28）；首见 atheism-agnosticism | 2026-12-28 |
+| Ocean Seal Diagram / Hwaŏm ilsŭng pŏpgyedo / 華嚴一乘法界圖 | 新罗僧义湘以偈颂与图式阐发华严一乘圆通义理、呈现法界缘起无尽互摄关系的华严宗文献。 | 哲学传统.韩国哲学 | 关联：Avatamsaka Sutra | E2 b7–b14 逐条裁定（2026-12-28）；首见 korean-philosophy | 2026-12-28 |
+| Oeconomicus | 色诺芬以苏格拉底对话形式讨论家政管理、农业经营与统治者品格的古代希腊著作。 | 西方哲学史.古代哲学 | 关联：Memorabilia | E2 b7–b14 逐条裁定（2026-12-28）；首见 aristotelianism-renaissance | 2026-12-28 |
+| Parerga and Paralipomena | 叔本华晚年以随笔、格言与短论形式阐释其意志形而上学、伦理与人生观的哲学文集。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 creativity | 2026-12-28 |
+| Popular Scientific Lectures | 马赫面向公众讲述力学、光学、热学与科学认识论问题、强调思维经济原则的讲演集。 | 科学、逻辑与数学.一般科学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 ernst-mach | 2026-12-28 |
+| Principles of Geology | 查尔斯·莱伊尔以均变论阐释地壳变化、反对灾变论的近代地质学奠基著作，影响达尔文进化论。 | 科学、逻辑与数学.一般科学哲学 | 关联：uniformitarianism | E2 b7–b14 逐条裁定（2026-12-28）；首见 darwinism | 2026-12-28 |
+| Problemata | 托名亚里士多德、以问答体汇编生理、自然与伦理疑难并给出原因解释的希腊文作品集。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 bessarion | 2026-12-28 |
+| Song of Songs | 希伯来圣经中收录的一组以恋人对话与比喻表达爱情、被寓意为神人关系的诗歌。 | 哲学传统.犹太哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 arabic-islamic-judaic | 2026-12-28 |
+| Substanzbegriff und Funktionsbegriff | 恩斯特·卡西尔比较实体范畴与函数范畴、以关系思维重构科学认识论的新康德主义著作。 | 西方哲学史.现代哲学 | 关联：neo-Kantianism | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Suda | 十世纪拜占庭学者编纂的百科式辞书，汇集古典训诂、历史、哲学与人物传记条目。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 archytas | 2026-12-28 |
+| Symbolic Exchange and Death | 让·鲍德里亚以象征交换对抗政治经济学与符号价值体系、诊断后现代消费社会的理论著作。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 baudrillard | 2026-12-28 |
+| Works and Days | 赫西俄德以劳作、正义与诸神时代更替为题的劝诫长诗，为古希腊道德与社会秩序观念提供早期文献。 | 西方哲学史.古代哲学 | 关联：Theogony | E2 b7–b14 逐条裁定（2026-12-28）；首见 ancient-political | 2026-12-28 |
+| Birds | 阿里斯托芬以飞禽建立城邦为喻讽刺雅典政治与宗教的喜剧，启发学界思考城邦与乌托邦政治。 | 西方哲学史.古代哲学 | 关联：Clouds | E2 b7–b14 逐条裁定（2026-12-28）；首见 plato-aesthetics | 2026-12-28 |
+| Bodies that Matter | 朱迪斯·巴特勒以物质化概念重思性属、身体与规范建构关系的性别理论研究著作。 | 价值理论.性别、种族与性哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 boundary | 2026-12-28 |
+| Climate and Culture / Fūdo / 風土 | 和辻哲郎以气候、地理与历史类型阐释人与自然及伦理共同体关系的日本伦理学著作。 | 哲学传统.日本哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 watsuji-tetsuro | 2026-12-28 |
+| De Mundo | 托名亚里士多德、阐述宇宙秩序、天界运行与神性统治的希腊文自然哲学论著。 | 西方哲学史.古代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 arabic-islamic-greek | 2026-12-28 |
+| De primo principio | 约翰·邓斯·司各脱以秩序论证上帝作为万物本原与终极目的的中世纪神哲学论著。 | 西方哲学史.中世纪哲学 | 关联：Ordinatio | E2 b7–b14 逐条裁定（2026-12-28）；首见 duns-scotus | 2026-12-28 |
+| Demonstratives | 大卫·卡普兰借助语境与特征概念形式化分析索引词意义及认知价值的语言哲学论文。 | 形而上学与认识论.语言哲学 | 关联：indexical | E2 b7–b14 逐条裁定（2026-12-28）；首见 indexicals | 2026-12-28 |
+| Dissertation on the Passions | 大卫·休谟以同情原则解释骄傲、谦卑、爱与恨等激情生成与传递机制的近代情感哲学论著。 | 形而上学与认识论.心灵哲学 | 关联：Treatise of Human Nature / A Treatise of Human Nature | E2 b7–b14 逐条裁定（2026-12-28）；首见 emotions-17th18th.LD8Hume | 2026-12-28 |
+| Eclipse of Reason | 马克斯·霍克海默批判工具理性膨胀、分析客观理性与主观理性张力的法兰克福学派著作。 | 西方哲学史.现代哲学 | 关联：Dialectic of Enlightenment | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetics-critical-theory | 2026-12-28 |
+| Eighteen Upbuilding Discourses | 索伦·克尔凯郭尔以真名发表、旨在引导个人在伦理与信仰上自我省察的训导性演说集。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 emotion-Christian-tradition | 2026-12-28 |
+| Existence and the Existent | 雅克·马里坦以托马斯主义为基础讨论存在行为与具体实存者关系、阐发基督教存在论的哲学著作。 | 形而上学与认识论.形而上学 | 关联：Thomism | E2 b7–b14 逐条裁定（2026-12-28）；首见 maritain | 2026-12-28 |
+| Exodus | 希伯来圣经叙述以色列人脱离埃及奴役、西奈立约与律法启示的叙事卷，为政治神学与解放主题重要文本。 | 哲学传统.犹太哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 abraham-daud | 2026-12-28 |
+| Experience and Judgment | 埃德蒙德·胡塞尔晚期考察前谓词经验与谓词判断如何发生建构的现象学逻辑谱系学著作。 | 形而上学与认识论.认识论 | 关联：Logical Investigations | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Ezekiel | 希伯来圣经中记述先知以西结异象、神荣耀与复兴应许的启示文学与先知书卷。 | 哲学传统.犹太哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 abelard | 2026-12-28 |
+| Fact Fiction and Forecast | 纳尔逊·古德曼讨论反事实条件句、可投射性及归纳难题的当代分析哲学著作。 | 科学、逻辑与数学.一般科学哲学 | 关联：grue paradox | E2 b7–b14 逐条裁定（2026-12-28）；首见 decision-theory-descriptive | 2026-12-28 |
+| Humanism and Terror | 莫里斯·梅洛-庞蒂反思革命暴力、人道主义与无产阶级政治道德的马克思主义论争著作。 | 价值理论.政治与社会哲学 | 关联：Marxism | E2 b7–b14 逐条裁定（2026-12-28）；首见 merleau-ponty | 2026-12-28 |
+| Hundred Years of Philosophy | 约翰·巴斯摩尔梳理十九世纪中叶以来英美及欧陆哲学流派演进的现代哲学史著作。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 analysis | 2026-12-28 |
+| Inferno | 但丁以冥府九层中的灵魂境遇探讨罪罚、伦理秩序与救赎的《神曲》首部叙事诗。 | 价值理论.美学 | 关联：Convivio | E2 b7–b14 逐条裁定（2026-12-28）；首见 abstract-objects | 2026-12-28 |
+| Ivanhoe | 沃尔特·司各特以狮心王理查时代为背景的骑士历史小说，涉及身份认同与历史叙事问题。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 church.supplementC | 2026-12-28 |
+| Light on Suggestion | 欢增以暗示义高于字面义为核心、奠定印度诗学理论的梵语美学论著。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 literal-nonliteral-india | 2026-12-28 |
+| Meditations on Quixote | 奥尔特加·伊·加塞特借堂吉诃德形象阐发西班牙文化、生命理性与历史存在的哲学随笔。 | 西方哲学史.现代哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 existentialism-mexican | 2026-12-28 |
+| Neixun / 內訓 | 明仁孝文皇后为宫廷女子撰写、以儒家伦理规范妇德与言行的女教读本。 | 哲学传统.中国哲学 | 关联：Confucianism | E2 b7–b14 逐条裁定（2026-12-28）；首见 confucian-gender | 2026-12-28 |
+| Pride and Prejudice | 简·奥斯丁以婚姻与阶层关系为线索、展现十九世纪英国乡绅社会伦理判断与自我认识的小说。 | 价值理论.美学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 abstract-objects | 2026-12-28 |
+| Religion of Reason | 赫尔曼·柯恩从犹太教源泉出发、以理性伦理学重构上帝观念与宗教义务的宗教哲学著作。 | 哲学传统.犹太哲学 | 关联：Judaism | E2 b7–b14 逐条裁定（2026-12-28）；首见 cohen | 2026-12-28 |
+| Ringstones / Fuṣūṣ al-ḥikam | 伊本·阿拉比借众先知与宝石意象阐述存在单一论与先知学的伊斯兰苏菲哲学论著。 | 哲学传统.伊斯兰哲学 | 关联：Sufism | E2 b7–b14 逐条裁定（2026-12-28）；首见 ibn-arabi | 2026-12-28 |
+| Science Without Numbers | 哈特里·菲尔德为数学唯名论辩护、主张科学理论无须假设数实体而可保守扩充的数学哲学著作。 | 科学、逻辑与数学.数学哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 fictionalism-mathematics | 2026-12-28 |
+| Short Theological Treatises / Opuscula sacra | 波爱修斯论证三位一体、实体与位格及“是”与“本质”关系的拉丁文神学短论集。 | 西方哲学史.中世纪哲学 | 关联：Consolation of Philosophy | E2 b7–b14 逐条裁定（2026-12-28）；首见 medieval-philosophy | 2026-12-28 |
+| Stromata | 革利免融合希腊哲学与基督教教义、杂录知识论与伦理教诲的护教论著。 | 西方哲学史.中世纪哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 christiantheology-philosophy | 2026-12-28 |
+| System of Positive Polity | 奥古斯特·孔德以实证主义原则构想社会重组、道德宗教与人类崇拜的社会哲学体系。 | 价值理论.政治与社会哲学 | 关联：positivism | E2 b7–b14 逐条裁定（2026-12-28）；首见 comte | 2026-12-28 |
+| System of Transcendental Idealism | 谢林以先验唯心主义演绎自我意识、自然与艺术直观关系的德国古典哲学体系著作。 | 西方哲学史.近代哲学 | 关联：German Idealism | E2 b7–b14 逐条裁定（2026-12-28）；首见 aesthetic-experience | 2026-12-28 |
+| Tetrabiblos | 托勒密系统论述天体运行与地上人事对应关系的希腊占星学经典，影响古代宇宙论与自然哲学。 | 西方哲学史.古代哲学 | 关联：astrology | E2 b7–b14 逐条裁定（2026-12-28）；首见 byzantine-philosophy | 2026-12-28 |
+| Upanishads | 印度吠陀末期以师徒对话探讨梵我关系、轮回解脱与终极实在的哲学文献群。 | 哲学传统.印度哲学 |  | E2 b7–b14 逐条裁定（2026-12-28）；首见 dualism | 2026-12-28 |
+| Xugua / 序卦 | 解释《周易》六十四卦排列次序及其相因相承义理的传文，为易学象数与义理阐释所重。 | 哲学传统.中国哲学 | 关联：Book of Changes | E2 b7–b14 逐条裁定（2026-12-28）；首见 chinese-change | 2026-12-28 |
+| Zhigui / 老子指歸 | 汉严遵从道家无为与自然之理阐发《老子》义旨、兼融黄老与宇宙生成论的注疏著作。 | 哲学传统.中国哲学 | 关联：Daodejing / Tao Te Ching | E2 b7–b14 逐条裁定（2026-12-28）；首见 laozi | 2026-12-28 |

@@ -1,0 +1,547 @@
+{
+  "wave": "E2",
+  "batch": "b9",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b9）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "De ecclesia",
+      "source": "De ecclesia",
+      "source_lang": "la",
+      "target": "《论教会》",
+      "basis": "学界通行汉译（威克里夫著作；曾祥敏《威克里夫思想在波西米亚的传播》（2021）作《论教会》(De ecclesia)；北京师范大学刘博博士论文《约翰·威克利夫的教会观研究》引同；2026-12-28 检索凭证：参考网）",
+      "first": "wyclif",
+      "note": "威克里夫著作；撰于 1378–1379 年",
+      "pool_key": "De ecclesia"
+    },
+    {
+      "key": "De ente et essentia",
+      "source": "De ente et essentia",
+      "source_lang": "la",
+      "target": "《论存在者与本质》",
+      "basis": "中译本（托马斯·阿奎那《论存在者与本质》，段德智译，商务印书馆，2013 初版／2018、2024 重印；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "arabic-islamic-influence",
+      "note": "阿奎那早期著作；亦题《论存在与本质》",
+      "pool_key": "De ente et essentia"
+    },
+    {
+      "key": "Differend / Le Différend",
+      "source": "Le Différend",
+      "source_lang": "fr",
+      "target": "《异识》",
+      "basis": "中译本（让-弗朗索瓦·利奥塔《异识》，周慧译，拜德雅｜上海文艺出版社，2022；2026-12-28 检索凭证：豆瓣读书／澎湃新闻）",
+      "first": "lyotard",
+      "note": "利奥塔著作；全名 Le Différend",
+      "pool_key": "Differend"
+    },
+    {
+      "key": "Gruppentheorie und Quantenmechanik",
+      "source": "Gruppentheorie und Quantenmechanik",
+      "source_lang": "de",
+      "target": "《群论与量子力学》",
+      "basis": "中译本（赫尔曼·外尔《群论与量子力学》，涂泓译，高等教育出版社，2022，世界数学精品译丛；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网）",
+      "first": "weyl",
+      "note": "外尔著作；1928 年初版",
+      "pool_key": "Gruppentheorie und Quantenmechanik"
+    },
+    {
+      "key": "Menexenus",
+      "source": "Μενέξενος",
+      "source_lang": "el",
+      "target": "《美涅克塞努篇》",
+      "basis": "学界通行汉译（柏拉图对话；王晓朝译《柏拉图全集》增订本第三册，人民出版社，2015，作《美涅克塞努篇》；2026-12-28 检索凭证：读书网）",
+      "first": "plato-aesthetics",
+      "note": "柏拉图对话",
+      "pool_key": "Menexenus"
+    },
+    {
+      "key": "Metamorphoses",
+      "source": "Metamorphoses",
+      "source_lang": "la",
+      "target": "《变形记》",
+      "basis": "中译本（奥维德《变形记》，杨周翰译，人民文学出版社，1984；名著名译插图本 2008；2026-12-28 检索凭证：豆瓣读书／CiNii）",
+      "first": "bonaventure",
+      "note": "奥维德著作",
+      "pool_key": "Metamorphoses"
+    },
+    {
+      "key": "Moderation in Belief / al-Iqtiṣād fī l-iʿtiqād",
+      "source": "الاقتصاد في الاعتقاد",
+      "source_lang": "ar",
+      "target": "《信仰之中道》",
+      "basis": "学界通行汉译（安萨里 al-Iqtiṣād fī l-iʿtiqād；王希《安萨里论真主的本质和属性》，《世界宗教研究》2011 年第 1 期作《信仰之中道》；2026-12-28 检索凭证：中国宗教学术网）",
+      "first": "arabic-islamic-religion",
+      "note": "安萨里著作；SEP 简称 *Moderation*",
+      "pool_key": "Moderation"
+    },
+    {
+      "key": "Persuasion",
+      "source": "Persuasion",
+      "source_lang": "en",
+      "target": "《劝导》",
+      "basis": "中译本（简·奥斯汀《劝导》，孙致礼译，译林出版社，1996 初版／2023 修订版；2026-12-28 检索凭证：豆瓣读书／译林出版社书目）",
+      "first": "alexander",
+      "note": "简·奥斯汀小说",
+      "pool_key": "Persuasion"
+    },
+    {
+      "key": "Philosophical Foundations of Physics",
+      "source": "Philosophical Foundations of Physics",
+      "source_lang": "en",
+      "target": "《科学哲学导论》",
+      "basis": "中译本（R. 卡尔纳普《科学哲学导论》，张华夏译，中山大学出版社 1987／中国人民大学出版社 2007／中国社会科学出版社 2020；原书 Philosophical Foundations of Physics: An Introduction to the Philosophy of Science，1966，Dover 重版改题 An Introduction to the Philosophy of Science；另有李太枫等译《物理之哲学基础》，台北幼狮文化，1970；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "analysis",
+      "note": "卡尔纳普著作（Martin Gardner 编）；台译本作《物理之哲学基础》",
+      "pool_key": "Philosophical Foundations of Physics"
+    },
+    {
+      "key": "Regulae ad directionem ingenii / Rules for the Direction of the Mind / Regulae",
+      "source": "Regulae ad directionem ingenii",
+      "source_lang": "la",
+      "target": "《探求真理的指导原则》",
+      "basis": "中译本（笛卡尔《探求真理的指导原则》，管震湖译，商务印书馆，1991 初版／2005 重印；2026-12-28 检索凭证：豆瓣读书／商务印书馆 cp.com.cn）",
+      "first": "analysis",
+      "note": "笛卡尔早期著作；SEP 简称 *Regulae*",
+      "pool_key": "Regulae"
+    },
+    {
+      "key": "Retractationes",
+      "source": "Retractationes",
+      "source_lang": "la",
+      "target": "《订正录》",
+      "basis": "中文学术译名（奥古斯丁《订正录》；石敏敏、花威译《论自由意志——奥古斯丁早期作品三篇》，中国社会科学出版社，2021 收录《订正录》节译；彼得·布朗《希波的奥古斯丁》中译本亦作《订正录》；2026-12-28 检索凭证：中国社会科学出版社书摘／导文网）",
+      "first": "augustine",
+      "note": "奥古斯丁晚期著作；尚无全译本",
+      "pool_key": "Retractationes"
+    },
+    {
+      "key": "Search After Truth",
+      "source": "De la recherche de la vérité",
+      "source_lang": "fr",
+      "target": "《真理的探求》",
+      "basis": "学界通行汉译（马勒伯朗士著作；《中国大百科全书》词条《真理的探求》(The Search after Truth) 与原题 De la recherche de la vérité；2026-12-28 检索凭证：中国百科网）",
+      "first": "desgabets",
+      "note": "马勒伯朗士代表作；全六卷，1674–1675",
+      "pool_key": "Search After Truth"
+    },
+    {
+      "key": "De sensu / On Sense and the Sensible",
+      "source": "De sensu",
+      "source_lang": "la",
+      "target": "《论感觉及其对象》",
+      "basis": "中译本（亚里士多德《论感觉及其对象》，苗力田主编《亚里士多德全集》，中国人民大学出版社；2026-12-28 检索凭证：微信读书／豆瓣读书）",
+      "first": "aristotle-de-motu",
+      "note": "亚里士多德短篇；SEP 缩写 *Sens.*；注意与特奥弗拉斯托斯 De Sensibus《论感觉》区分",
+      "pool_key": "Sens"
+    },
+    {
+      "key": "Stoicorum Veterum Fragmenta",
+      "source": "Stoicorum Veterum Fragmenta",
+      "source_lang": "la",
+      "target": "《斯多亚学派残篇集》",
+      "basis": "中文版书名（汉斯·冯·阿尼姆编《斯多亚学派残篇集》，上海三联书店，2021，寰宇文献影印本，ISBN 9787542674012；2026-12-28 检索凭证：读书网／三民网络书店）",
+      "first": "episteme-techne",
+      "note": "冯·阿尼姆辑本；亦译《早期廊下派辑语》《古代斯多葛残卷》",
+      "pool_key": "Stoicorum Veterum Fragmenta"
+    },
+    {
+      "key": "Visuddhimagga / Vism",
+      "source": "Visuddhimagga",
+      "source_lang": "pi",
+      "target": "《清净道论》",
+      "basis": "中译本（觉音《清净道论》，叶均译，中国佛教协会，2009 修订版；2026-12-28 检索凭证：台大佛学数位图书馆／中国佛学院普陀山学院）",
+      "first": "abhidharma",
+      "note": "觉音著作；南传上座部百科全书式论书；SEP 缩写 *Vism.*",
+      "pool_key": "Vism"
+    },
+    {
+      "key": "Voice and Phenomenon",
+      "source": "La voix et le phénomène",
+      "source_lang": "fr",
+      "target": "《声音与现象》",
+      "basis": "中译本（雅克·德里达《声音与现象：胡塞尔现象学中的符号问题导论》，杜小真译，商务印书馆，1999 初版／2010、2017 重印；2026-12-28 检索凭证：豆瓣读书／淡江大学馆藏）",
+      "first": "derrida",
+      "note": "德里达 1967 年著作",
+      "pool_key": "Voice and Phenomenon"
+    },
+    {
+      "key": "Baopuzi / 抱樸子",
+      "source": "抱樸子",
+      "source_lang": "zh-Hant",
+      "target": "《抱朴子》",
+      "basis": "汉籍通行书名（东晋葛洪《抱朴子》，分内篇二十篇、外篇五十篇；王明《抱朴子内篇校释》，中华书局，1985；2026-12-28 检索凭证：百度百科／中华书局书目）",
+      "first": "chinese-phil-medicine",
+      "note": "葛洪著作；SEP 正文作抱樸子",
+      "pool_key": "Baopuzi"
+    },
+    {
+      "key": "Book of Religion / Kitāb al-Milla",
+      "source": "كتاب الملة",
+      "source_lang": "ar",
+      "target": "《宗教书》",
+      "basis": "中译本（阿尔法拉比《宗教书》，收入《政治制度与政治箴言》，程志敏、周玲、郑兴凤译，华夏出版社，2019；2026-12-28 检索凭证：豆瓣读书／中国社会科学院古典学研究网）",
+      "first": "al-farabi-soc-rel",
+      "note": "法拉比著作",
+      "pool_key": "Book of Religion"
+    },
+    {
+      "key": "Busiris",
+      "source": "Βούσιρις",
+      "source_lang": "el",
+      "target": "《布希里斯》",
+      "basis": "中文学术译注（伊索克拉底《布希里斯》，李永斌译注，收入《古典学评论》第 1 辑，上海三联书店，2015；2026-12-28 检索凭证：古典文明网）",
+      "first": "archytas",
+      "note": "伊索克拉底演说辞；亦译《布西里斯》",
+      "pool_key": "Busiris"
+    },
+    {
+      "key": "Course of Positive Philosophy",
+      "source": "Cours de philosophie positive",
+      "source_lang": "fr",
+      "target": "《实证哲学教程》",
+      "basis": "学界通行汉译（奥古斯特·孔德《实证哲学教程》，六卷，1830–1842；张庆熊《从“社会物理学”到“人性宗教的社会学”》（《哲学分析》2023 年第 5 期）与中文维基百科均作《实证哲学教程》；2026-12-28 检索凭证：复旦大学马克思主义学院／中文维基百科）",
+      "first": "comte",
+      "note": "孔德著作；另有节译本《论实证精神》",
+      "pool_key": "Course of Positive Philosophy"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Decisive",
+      "tbx_keys": [
+        "Decisive Treatise"
+      ],
+      "note": "伊本·鲁西德《决定性论文》简称；TBX 既有条"
+    },
+    {
+      "pool_key": "Doctrines of the Philosophers",
+      "tbx_keys": [
+        "Maqāṣid al-Falāsifah"
+      ],
+      "note": "安萨里《哲学家的宗旨》英译名；TBX 既有条"
+    },
+    {
+      "pool_key": "Pass",
+      "tbx_keys": [
+        "Passions of the Soul"
+      ],
+      "note": "笛卡尔《论灵魂的激情》缩写（Pass.）；TBX 既有条"
+    },
+    {
+      "pool_key": "Politicus",
+      "tbx_keys": [
+        "Statesman"
+      ],
+      "note": "柏拉图《政治家篇》拉丁题名；TBX 既有条；斯宾诺莎《政治论》另见 Tractatus Politicus 条"
+    },
+    {
+      "pool_key": "Prin",
+      "tbx_keys": [
+        "Principles of Philosophy"
+      ],
+      "note": "笛卡尔《哲学原理》缩写（Prin.）；TBX 既有条"
+    },
+    {
+      "pool_key": "Sein und Zeit",
+      "tbx_keys": [
+        "Being and Time"
+      ],
+      "note": "海德格尔《存在与时间》德文原题；TBX 既有条"
+    },
+    {
+      "pool_key": "Treasury of the Abhidharma",
+      "tbx_keys": [
+        "Abhidharmakośa"
+      ],
+      "note": "世亲《阿毗达磨俱舍论颂》英译名；释论另见 Abhidharmakośabhāṣya 条；TBX 既有条"
+    },
+    {
+      "pool_key": "Wealth of Nations",
+      "tbx_keys": [
+        "The Wealth of Nations"
+      ],
+      "note": "亚当·斯密《国民财富的性质和原因的研究》简称；TBX 既有条"
+    },
+    {
+      "pool_key": "Book of Rites",
+      "tbx_keys": [
+        "Liji"
+      ],
+      "note": "《礼记》英译名（Book of Rites）；TBX 既有条"
+    },
+    {
+      "pool_key": "Classic of Odes",
+      "tbx_keys": [
+        "Shijing"
+      ],
+      "note": "《诗经》英译名（Classic of Odes）；TBX 既有条"
+    },
+    {
+      "pool_key": "Coming-to-be and Passing-away",
+      "tbx_keys": [
+        "On Generation and Corruption"
+      ],
+      "note": "亚里士多德《论生成与毁灭》英译名；TBX 既有条"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "De natura",
+      "reason": "歧义：奥古斯丁驳佩拉纠《De natura》、卡尔达诺《De natura》等多部同名著作"
+    },
+    {
+      "pool_key": "De rerum praenotione",
+      "reason": "无通行汉译：仅机器翻译网站作“论事物预知”，未见中译本或学界通行译名"
+    },
+    {
+      "pool_key": "Degrees",
+      "reason": "抽取残片：全题为 *Book of Degrees*（Sefer ha-ma‘alot），非独立书名；无通行汉译"
+    },
+    {
+      "pool_key": "Doubts",
+      "reason": "无通行汉译：拉齐《Kitāb al-shukūk》（对盖伦的质疑），未见中译本或学界通行译名"
+    },
+    {
+      "pool_key": "Dying",
+      "reason": "非书名：谓词／术语 Dying（计算语言学谓词、死亡定义术语）"
+    },
+    {
+      "pool_key": "Erkenntnistheorie",
+      "reason": "非书名：德语哲学概念“认识论／知识论”，非作品名"
+    },
+    {
+      "pool_key": "Exposition",
+      "reason": "歧义：阿毗达磨《Prakaraṇapāda》英译（Literary Exposition）与博丹《Exposition》(Juris universi distributio)"
+    },
+    {
+      "pool_key": "Fountain",
+      "reason": "非书名：杜尚现成品艺术作品《泉》(Fountain)"
+    },
+    {
+      "pool_key": "Gebilde",
+      "reason": "非书名：施通普夫／马利术语“构形／产物”；术语层已有 meaning-formation 条（德语词形 Gebilde），不入 L3"
+    },
+    {
+      "pool_key": "Generalized Modus Ponens",
+      "reason": "非书名：逻辑推理规则术语"
+    },
+    {
+      "pool_key": "Hassidism",
+      "reason": "非书名：哈西德主义（宗教运动名）"
+    },
+    {
+      "pool_key": "Holmes",
+      "reason": "非书名：人物／虚构人物（Holmes stories、fictional object Holmes）"
+    },
+    {
+      "pool_key": "Identity Axiom Schemas",
+      "reason": "非书名：逻辑公理模式术语"
+    },
+    {
+      "pool_key": "Ind",
+      "reason": "缩写／无正文用例：无法定书名指向"
+    },
+    {
+      "pool_key": "Introductiones Montane Minores",
+      "reason": "无通行汉译：12 世纪拉丁逻辑文献，未见中译名"
+    },
+    {
+      "pool_key": "Journal of Social Philosophy",
+      "reason": "期刊名，无通行汉译"
+    },
+    {
+      "pool_key": "Latino",
+      "reason": "非书名：身份／形容词术语（Latino philosophy）"
+    },
+    {
+      "pool_key": "Leibniz",
+      "reason": "人名（莱布尼茨）；亦为多部同名研究专著（如 Broad、Arthur 著作），非单一作品"
+    },
+    {
+      "pool_key": "Les Bijoux indiscrets",
+      "reason": "无通行汉译：尚无中译本，译名分歧（《泄密首饰》《八卦珠宝》等）"
+    },
+    {
+      "pool_key": "Linear Temporal Logic",
+      "reason": "非书名：逻辑系统／时序逻辑术语（LTL）"
+    },
+    {
+      "pool_key": "Magisterium",
+      "reason": "总集名（威廉·奥弗涅《Magisterium divinale》七种著作），无通行汉译"
+    },
+    {
+      "pool_key": "Mem",
+      "reason": "非书名：希伯来字母 Mem（卡巴拉语境）"
+    },
+    {
+      "pool_key": "Metaphysik",
+      "reason": "多义：阿多诺《Metaphysik》、18 世纪德语《Metaphysik》（鲍姆加登传统）等"
+    },
+    {
+      "pool_key": "Mixing",
+      "reason": "无正文用例；术语（如 strong mixing）"
+    },
+    {
+      "pool_key": "Mon",
+      "reason": "歧义：范畴论中的 Mon（幺半群范畴）与但丁《帝制论》缩写 Mon."
+    },
+    {
+      "pool_key": "Mos",
+      "reason": "缩写／无正文用例：无法定书名指向"
+    },
+    {
+      "pool_key": "Multiple Domain Supervenience",
+      "reason": "非书名：哲学概念（多重域随附性）"
+    },
+    {
+      "pool_key": "NaaG",
+      "reason": "缩写／无正文用例：无法定书名指向"
+    },
+    {
+      "pool_key": "Nirvanic",
+      "reason": "非书名：形容词（涅槃的）"
+    },
+    {
+      "pool_key": "O-Trans",
+      "reason": "非书名：形式化原则缩写（O-Trans）"
+    },
+    {
+      "pool_key": "Otago Daily Times",
+      "reason": "报纸名，无通行汉译"
+    },
+    {
+      "pool_key": "Po",
+      "reason": "缩写／无正文用例：无法定书名指向"
+    },
+    {
+      "pool_key": "Proc Aris Soc",
+      "reason": "期刊缩写（Proceedings of the Aristotelian Society），无通行汉译"
+    },
+    {
+      "pool_key": "Proc Aris Soc Supp",
+      "reason": "期刊缩写（Proceedings of the Aristotelian Society, Supplementary Volume），无通行汉译"
+    },
+    {
+      "pool_key": "Refutation of all Heresies",
+      "reason": "无通行汉译：仅见 AI 译本《驳一切异端》，未见中译本或学界通行译名"
+    },
+    {
+      "pool_key": "Revaluing French Feminism",
+      "reason": "文集，无通行汉译"
+    },
+    {
+      "pool_key": "Rigid Compositional Homoiomereity",
+      "reason": "非书名：阿那克萨戈拉解释中的命题／模型术语"
+    },
+    {
+      "pool_key": "Roman Letter Elimination",
+      "reason": "非书名：弗雷格逻辑规则术语"
+    },
+    {
+      "pool_key": "Solutions",
+      "reason": "拜占庭哲学《Solutions》（问题解答集），无通行汉译"
+    },
+    {
+      "pool_key": "Summa aurea",
+      "reason": "无通行汉译：奥塞尔的威廉《Summa aurea》，未见中译名"
+    },
+    {
+      "pool_key": "Sup-Sub",
+      "reason": "缩写／无正文用例：无法定书名指向"
+    },
+    {
+      "pool_key": "Taking",
+      "reason": "无正文用例；泛词"
+    },
+    {
+      "pool_key": "Tractarian",
+      "reason": "非书名：形容词（维特根斯坦《逻辑哲学论》式的）"
+    },
+    {
+      "pool_key": "Traffic",
+      "reason": "无正文用例；泛词"
+    },
+    {
+      "pool_key": "Transcendenz des Erkennens",
+      "reason": "无通行汉译：兰德曼－卡利舍尔著作，未见中译名"
+    },
+    {
+      "pool_key": "Tribune",
+      "reason": "报纸名（New York Tribune、Chicago Tribune 等），多义，无通行汉译"
+    },
+    {
+      "pool_key": "Vat",
+      "reason": "缩写：西塞罗《斥瓦提尼乌斯》(In Vatinium) 缩写 Vat.；无通行汉译"
+    },
+    {
+      "pool_key": "Womens Speaking Justified",
+      "reason": "无通行汉译：玛格丽特·费尔小册子，仅见句译或机译，无通行书名"
+    },
+    {
+      "pool_key": "author of Principia Mathematica",
+      "reason": "非书名：概念表达式（康托／弗雷格语境）"
+    },
+    {
+      "pool_key": "Accademia dei Lincei",
+      "reason": "非书名：学术机构名（林琴科学院）"
+    },
+    {
+      "pool_key": "Angst",
+      "reason": "非书名：德语术语（畏／焦虑）"
+    },
+    {
+      "pool_key": "Annalen der Philosophie",
+      "reason": "期刊名，无通行汉译"
+    },
+    {
+      "pool_key": "Anonymous",
+      "reason": "泛词／作者署名，非书名"
+    },
+    {
+      "pool_key": "Art and Scholasticism",
+      "reason": "无通行汉译：马里坦《Art et scolastique》，未见中译本"
+    },
+    {
+      "pool_key": "Augustinus",
+      "reason": "多义：奥古斯丁人名、扬森著作《Augustinus》、研究专著（Horn 1995）等"
+    },
+    {
+      "pool_key": "Aussersein",
+      "reason": "非书名：迈农术语（“超越存在”／对象域）"
+    },
+    {
+      "pool_key": "Balance",
+      "reason": "抽取残片／泛词：全题 *The Balance of Speculations*；另见沙夫茨伯里 *Balance* 泛用"
+    },
+    {
+      "pool_key": "Barren Tautology Argument",
+      "reason": "非书名：罗素元伦理学论证术语"
+    },
+    {
+      "pool_key": "Book of Animals",
+      "reason": "歧义：亚里士多德动物学著作与伊本·巴哲导论均称 Book of Animals"
+    },
+    {
+      "pool_key": "Brown",
+      "reason": "非书名：判例 Brown v. Board of Education 简称"
+    },
+    {
+      "pool_key": "Circles",
+      "reason": "无正文用例；术语（如 similarity circles）"
+    },
+    {
+      "pool_key": "Commentary on the Metaphysics",
+      "reason": "歧义：阿奎那、大阿尔伯特、阿弗罗狄西亚的亚历山大等均有同名《形而上学注》"
+    },
+    {
+      "pool_key": "Conj",
+      "reason": "缩写（克劳伯格著作缩写 Conj.）；无通行汉译"
+    },
+    {
+      "pool_key": "Courage",
+      "reason": "无正文用例；德目术语，非书名"
+    }
+  ]
+}

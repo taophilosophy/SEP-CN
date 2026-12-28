@@ -15,6 +15,14 @@
 | b4 | 第 201–270 条 | 70 | 3 | 7 | 60 | 已落盘 |
 | b5 | 第 271–340 条 | 70 | 7 | 6 | 57 | 已落盘 |
 | b6 | 第 341–410 条 | 70 | 3 | 10 | 57 | 已落盘 |
+| b7 | 第 411–505 条 | 95 | 14 | 11 | 70 | 已落盘 |
+| b8 | 第 506–600 条 | 95 | 16 | 13 | 66 | 已落盘 |
+| b9 | 第 601–695 条 | 95 | 20 | 11 | 64 | 已落盘 |
+| b10 | 第 696–790 条 | 95 | 23 | 8 | 64 | 已落盘 |
+| b11 | 第 791–885 条 | 95 | 23 | 9 | 63 | 已落盘 |
+| b12 | 第 886–980 条 | 95 | 20 | 9 | 66 | 已落盘 |
+| b13 | 第 981–1075 条 | 95 | 16 | 15 | 64 | 已落盘 |
+| b14 | 第 1076–1165 条 | 90 | 14 | 11 | 65 | 已落盘 |
 
 ## b1（第 1–60 条）结果
 
@@ -117,3 +125,10 @@
 - `cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`：0 告警；`cargo fmt --check`：0；`cargo deny` 未变依赖（未新增 crate）。
 - `sep check --all`：**30／30**（含 `golden` 门 53 例全过；`term_grade` 期望计数与 `check_term_concepts` 概念行已随本次数据同步）；`sep termbase check --kind terms --idempotent` 与 `termbase render --check` 通过。
 - 生成物：`sep check terms` 刷新 `specs/008-terminology-campaign/results/orig-missing.txt` 行号；`baseline/termbase/audit.jsonl` 记 `termbase merge` 审计 1 行。
+
+
+## b7–b14（第 411–1,165 条）与 E2 收口（2026-12-28）
+
+- 余 755 条由 8 个只读切片子代理初裁（用户 2026-12-28 当轮批准多子代理），主代理逐条复核并合并重复作品：尚书 4 条归并 1 条（Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents）、双论 2→1（Yamaka / Pairs）、清净道论 2→1（Visuddhimagga / Vism）、论创世 2→1（De opificio mundi / De opificio）、实体与功能 2→1（Substanzbegriff und Funktionsbegriff / Substance and Function）。
+- 裁定结果（去重后）：new 146／existing 87／deferred 522；逐条见 `results/e2-adjudication.tsv` b7–b14 行与 `tasks/manifests/2026-12-28-e2-b7.json`–`b14.json`。
+- **E2 全量收口**：b1–b14 对 `in_catalog` 1,165 条全部裁定——new 187（新写 TBX）／existing 147（归并既有或同批新建）／deferred 831（留池并记理由）；TBX 10,030→**10,217**（概念层 +188 行，`check term-concepts --since 2026-12-01` missing 0）；`pool-l3.tsv` 终态 in_catalog 0／deferred 19,757／registered 383；`term-pool.json` status=new 55,934（L3 18,975；queued 2,768；L1 15,721／L2 8,325／L4 7,619／L5 5,294）；`sep-core/tests/e2_l3.rs`、`e5_pool.rs` 与 `term_grade` 黄金期望同步；E2 完成，计数 **124／79／45**。

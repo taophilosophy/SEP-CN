@@ -1,0 +1,491 @@
+{
+  "wave": "E2",
+  "batch": "b14",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b14）",
+  "adjudicated": 90,
+  "new_terms": [
+    {
+      "key": "Meditations on Quixote",
+      "source": "Meditaciones del Quijote",
+      "source_lang": "es",
+      "target": "《堂吉诃德沉思录》",
+      "basis": "中译本（奥尔特加·伊·加塞特《堂吉诃德沉思录》，王军、蔡潇洁译，商务印书馆，2021；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）",
+      "first": "existentialism-mexican",
+      "note": "奥尔特加著作",
+      "pool_key": "Meditations on Quixote"
+    },
+    {
+      "key": "Neixun / 內訓",
+      "source": "內訓",
+      "source_lang": "zh-Hant",
+      "target": "《内训》",
+      "basis": "汉籍通行书名（明仁孝文皇后《内训》；《文渊阁四库全书》第 709 册／《四库全书总目提要》著录；2026-12-28 检索凭证：维基文库／识典古籍）",
+      "first": "confucian-gender",
+      "note": "明仁孝文皇后著作",
+      "pool_key": "Neixun"
+    },
+    {
+      "key": "Pride and Prejudice",
+      "source": "Pride and Prejudice",
+      "source_lang": "en",
+      "target": "《傲慢与偏见》",
+      "basis": "通行汉译（简·奥斯丁《傲慢与偏见》，张玲、张扬译，人民文学出版社，1993；孙致礼译，译林出版社，2000；2026-12-28 检索凭证：豆瓣读书）",
+      "first": "abstract-objects",
+      "note": "奥斯丁小说",
+      "pool_key": "Pride and Prejudice"
+    },
+    {
+      "key": "Religion of Reason",
+      "source": "Religion der Vernunft aus den Quellen des Judentums",
+      "source_lang": "de",
+      "target": "《理性宗教》",
+      "basis": "中译本（赫尔曼·柯恩《理性宗教》，孙增霖译，山东大学出版社，2013；商务印书馆 2023 年版作《源于犹太教的理性宗教》；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网）",
+      "first": "cohen",
+      "note": "柯恩著作",
+      "pool_key": "Religion of Reason"
+    },
+    {
+      "key": "Ringstones / Fuṣūṣ al-ḥikam",
+      "source": "Fuṣūṣ al-ḥikam",
+      "source_lang": "ar",
+      "target": "《智慧珍宝》",
+      "basis": "中译本（伊本·阿拉比《智慧珍宝》，王希、王俊荣译注，社会科学文献出版社，2016；2026-12-28 检索凭证：豆瓣读书／读书网）",
+      "first": "ibn-arabi",
+      "note": "伊本·阿拉比著作",
+      "pool_key": "Ringstones"
+    },
+    {
+      "key": "Science Without Numbers",
+      "source": "Science Without Numbers",
+      "source_lang": "en",
+      "target": "《没有数的科学》",
+      "basis": "学界通行汉译（哈特里·菲尔德《没有数的科学》；叶峰、刘晓力《当代数学哲学中的实在论与反实在论》与陈波文均引作《没有数的科学》；2026-12-28 检索凭证：Academia.edu／爱思想）",
+      "first": "fictionalism-mathematics",
+      "note": "菲尔德著作",
+      "pool_key": "Science Without Numbers"
+    },
+    {
+      "key": "Short Theological Treatises / Opuscula sacra",
+      "source": "Opuscula sacra",
+      "source_lang": "la",
+      "target": "《神学论文集》",
+      "basis": "中译本（波爱修斯《神学论文集 哲学的慰藉》，荣震华译，商务印书馆汉译世界学术名著丛书，2012；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）",
+      "first": "medieval-philosophy",
+      "note": "波爱修斯神学短论集",
+      "pool_key": "Short Theological Treatises"
+    },
+    {
+      "key": "Stromata",
+      "source": "Στρώματα",
+      "source_lang": "el",
+      "target": "《杂记》",
+      "basis": "中译节选（革利免《杂记》，收入《亚历山太学派选集》，朱信等译，基督教文艺出版社，1962 初版／1996 三版；2026-12-28 检索凭证：基督教文艺出版社书目）",
+      "first": "christiantheology-philosophy",
+      "note": "亚历山大的革利免著作",
+      "pool_key": "Stromata"
+    },
+    {
+      "key": "System of Positive Polity",
+      "source": "Système de politique positive",
+      "source_lang": "fr",
+      "target": "《实证政治体系》",
+      "basis": "学界通行汉译（奥古斯特·孔德《实证政治体系》，中国百科网“实证政治体系”条；2026-12-28 检索凭证：zgbk.com／商务印书馆圣西门选集相关书目）",
+      "first": "comte",
+      "note": "孔德著作",
+      "pool_key": "System of Positive Polity"
+    },
+    {
+      "key": "System of Transcendental Idealism",
+      "source": "System des transzendentalen Idealismus",
+      "source_lang": "de",
+      "target": "《先验唯心论体系》",
+      "basis": "中译本（谢林《先验唯心论体系》，梁志学、石泉译，商务印书馆汉译世界学术名著丛书，1976 初版；2026-12-28 检索凭证：商务印书馆 cp.com.cn／四川师范大学图书馆馆藏）",
+      "first": "aesthetic-experience",
+      "note": "谢林著作",
+      "pool_key": "System of Transcendental Idealism"
+    },
+    {
+      "key": "Tetrabiblos",
+      "source": "Τετράβιβλος",
+      "source_lang": "el",
+      "target": "《占星四书》",
+      "basis": "学界通行汉译（托勒密《占星四书》；中央研究院近代史研究所演讲纪要《翻譯與調適》作《占星四书》；2026-12-28 检索凭证：中研院明清研究推动委员会演讲纪要／占星专题）",
+      "first": "byzantine-philosophy",
+      "note": "托勒密著作",
+      "pool_key": "Tetrabiblos"
+    },
+    {
+      "key": "Upanishads",
+      "source": "Upaniṣad",
+      "source_lang": "sa",
+      "target": "《奥义书》",
+      "basis": "中译本（《奥义书》，黄宝生译，商务印书馆，2012 年版／2022 年版／2024 年中外哲学典籍大全本；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）",
+      "first": "dualism",
+      "note": "古印度哲学文献总称",
+      "pool_key": "Upanishads"
+    },
+    {
+      "key": "Xugua / 序卦",
+      "source": "序卦",
+      "source_lang": "zh-Hant",
+      "target": "《序卦传》",
+      "basis": "汉籍通行篇名（《周易·序卦传》；ctext.org/book-of-changes/xu-gua 可查；2026-12-28 检索凭证：ctext.org／维基文库）",
+      "first": "chinese-change",
+      "note": "《周易》十翼之一",
+      "pool_key": "Xugua"
+    },
+    {
+      "key": "Zhigui / 老子指歸",
+      "source": "老子指歸",
+      "source_lang": "zh-Hant",
+      "target": "《老子指归》",
+      "basis": "汉籍通行书名（汉严遵《老子指归》，王德有点校，中华书局“道教典籍选刊”，1994；2026-12-28 检索凭证：中华书局 zhbc.com.cn／暨南大学图书馆馆藏）",
+      "first": "laozi",
+      "note": "严遵著作",
+      "pool_key": "Zhigui"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Metaphysice",
+      "tbx_keys": [
+        "Metaphysics"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Outlines of Scepticism",
+      "tbx_keys": [
+        "Outline of Pyrrhonism / Outlines of Pyrrhonism"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Republic’s",
+      "tbx_keys": [
+        "Republic"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Shujing",
+      "tbx_keys": [
+        "Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+      ],
+      "note": "《尚书》异名，归并至新建条目 Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+    },
+    {
+      "pool_key": "Soph",
+      "tbx_keys": [
+        "Sophist"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Structure of Scientific Revolutions",
+      "tbx_keys": [
+        "The Structure of Scientific Revolutions"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Substance and Function",
+      "tbx_keys": [
+        "Substanzbegriff und Funktionsbegriff"
+      ],
+      "note": "卡西尔《实体与功能》英译名，归并至新建条目 Substanzbegriff und Funktionsbegriff"
+    },
+    {
+      "pool_key": "Synodikon",
+      "tbx_keys": [
+        "Synodikon of Orthodoxy"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Vedas",
+      "tbx_keys": [
+        "Veda"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Visuddhimagga",
+      "tbx_keys": [
+        "Visuddhimagga / Vism"
+      ],
+      "note": "觉音《清净道论》异名，归并至新建条目 Visuddhimagga / Vism"
+    },
+    {
+      "pool_key": "Wretched",
+      "tbx_keys": [
+        "The Wretched of the Earth"
+      ],
+      "note": ""
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Measurement Independence Assumption",
+      "reason": "非书名：贝尔定理中的测量独立性假设（概念层）"
+    },
+    {
+      "pool_key": "Meinen",
+      "reason": "非书名：康德德语术语“意见”（opining）"
+    },
+    {
+      "pool_key": "Mentality",
+      "reason": "非书名：安德森文中心灵／心态概念"
+    },
+    {
+      "pool_key": "Methodeutic",
+      "reason": "非书名：皮尔士符号学“方法学”分支"
+    },
+    {
+      "pool_key": "Mi",
+      "reason": "非书名：唱名 mi／音名"
+    },
+    {
+      "pool_key": "Mist",
+      "reason": "非书名：葛梯尔型知识案例名称"
+    },
+    {
+      "pool_key": "Morals By Agreement",
+      "reason": "高蒂尔著作；无通行汉译（学界译名有《协议道德》《基于协议的道德》《道德协议》等）"
+    },
+    {
+      "pool_key": "Mostrador de Justicia",
+      "reason": "阿布纳·布尔戈斯著作；无通行汉译"
+    },
+    {
+      "pool_key": "Mut",
+      "reason": "非书名（无上下文；德语“勇气”等义）"
+    },
+    {
+      "pool_key": "Nash",
+      "reason": "非书名：人名／形容词（Nash equilibrium）"
+    },
+    {
+      "pool_key": "Non-Centralism",
+      "reason": "非书名（无上下文；理论概念）"
+    },
+    {
+      "pool_key": "Othello loves Desdemona",
+      "reason": "非书名：命题示例"
+    },
+    {
+      "pool_key": "PLANE-cl",
+      "reason": "非书名：美国手语分类词谓语标记"
+    },
+    {
+      "pool_key": "ParaAnima",
+      "reason": "缩写：伊本·鲁世德《灵魂论撮要》（Paraphrase of De Anima）简称"
+    },
+    {
+      "pool_key": "Parity Weight Monism",
+      "reason": "非书名（无上下文；价值理论观点）"
+    },
+    {
+      "pool_key": "Parlement",
+      "reason": "非书名：法国高等法院机构名"
+    },
+    {
+      "pool_key": "PartREC",
+      "reason": "非书名：部分递归函数类缩写"
+    },
+    {
+      "pool_key": "Perception and Communication",
+      "reason": "布罗德本特著作；无通行汉译"
+    },
+    {
+      "pool_key": "Posaune",
+      "reason": "简称：鲍威尔《末日审判的号角》（Die Posaune des jüngsten Gerichts）；无通行汉译"
+    },
+    {
+      "pool_key": "Positional",
+      "reason": "非书名：positional voting 形容词"
+    },
+    {
+      "pool_key": "PossibConj",
+      "reason": "缩写：伊本·鲁世德《论连接的可能》（Possibility of Conjunction）简称"
+    },
+    {
+      "pool_key": "Prisoner",
+      "reason": "非书名：法哲学假设案例名（Nesson 1979）"
+    },
+    {
+      "pool_key": "QPhys",
+      "reason": "缩写：伊本·鲁世德《物理学问题》（Quaestiones in Physica）简称"
+    },
+    {
+      "pool_key": "Readings in Philosophical Analysis",
+      "reason": "费格尔、塞拉斯编文集；无通行汉译"
+    },
+    {
+      "pool_key": "Rectangular Field Assumption",
+      "reason": "非书名：决策理论假设"
+    },
+    {
+      "pool_key": "Rede",
+      "reason": "非书名：海德格尔德语术语“话语”"
+    },
+    {
+      "pool_key": "Refutation of the Logicians",
+      "reason": "伊本·泰米叶著作；无通行汉译"
+    },
+    {
+      "pool_key": "Remarks upon some Writers",
+      "reason": "科伯恩著作；无通行汉译"
+    },
+    {
+      "pool_key": "Revisions",
+      "reason": "奥古斯丁《订正录》（Retractationes）；无通行汉译（中译名未统一）"
+    },
+    {
+      "pool_key": "Revista de Ciencias Sociales",
+      "reason": "期刊名；无通行汉译"
+    },
+    {
+      "pool_key": "Revista de Occidente",
+      "reason": "期刊名；无通行汉译"
+    },
+    {
+      "pool_key": "Rhetorica",
+      "reason": "歧义：阿伯拉尔《修辞学》、亚里士多德《修辞学》及期刊 Rhetorica"
+    },
+    {
+      "pool_key": "Ru-Mo",
+      "reason": "非书名：儒墨（Confucian-Mohist）并称"
+    },
+    {
+      "pool_key": "Russell",
+      "reason": "歧义：罗素其人、艾尔同名传、期刊 Russell 及桑斯伯里同名著作"
+    },
+    {
+      "pool_key": "Rutba",
+      "reason": "阿拉伯著作简称（Rutbat al-ḥakīm）；无通行汉译"
+    },
+    {
+      "pool_key": "Sen",
+      "reason": "缩写：西塞罗《论老年》（De senectute）简称；TBX 无对应条"
+    },
+    {
+      "pool_key": "Sheep",
+      "reason": "非书名：葛梯尔型知识案例名称"
+    },
+    {
+      "pool_key": "Simple Event Calculus",
+      "reason": "非书名：沙纳汉事件演算变体（形式系统）"
+    },
+    {
+      "pool_key": "Sisyphus",
+      "reason": "歧义：加缪《西西弗神话》、西西弗残篇与伪柏拉图对话《西西弗斯》；TBX 仅收 Myth of Sisyphus"
+    },
+    {
+      "pool_key": "Social Theory and Practice",
+      "reason": "期刊名；无通行汉译"
+    },
+    {
+      "pool_key": "Statement and Inference",
+      "reason": "库克·威尔逊著作；无通行汉译"
+    },
+    {
+      "pool_key": "Strong Comparative Probability",
+      "reason": "非书名（无上下文；决策理论性质）"
+    },
+    {
+      "pool_key": "Strong Multiple Domain",
+      "reason": "非书名（无上下文；随附性论题）"
+    },
+    {
+      "pool_key": "Structurally",
+      "reason": "非书名：副词"
+    },
+    {
+      "pool_key": "Suggestion for Further Reading",
+      "reason": "非书名：章节标题（无上下文）"
+    },
+    {
+      "pool_key": "Summa de anima",
+      "reason": "拉罗谢尔的约翰著作；无通行汉译"
+    },
+    {
+      "pool_key": "Summary of Logic",
+      "reason": "歧义：伊本·鲁世德《逻辑纲要》与彼得·西班牙《逻辑大全》"
+    },
+    {
+      "pool_key": "TS-",
+      "reason": "缩写／残片（无上下文）"
+    },
+    {
+      "pool_key": "Tai",
+      "reason": "非书名：卦名“泰”拼音"
+    },
+    {
+      "pool_key": "Temples of Light",
+      "reason": "苏哈拉瓦迪著作；无通行汉译（中译名未定）"
+    },
+    {
+      "pool_key": "Theatrum",
+      "reason": "简称：博丹《自然事物剧场》（Theatrum naturae）；无通行汉译"
+    },
+    {
+      "pool_key": "Toward",
+      "reason": "截断／歧义（期刊专题标题片段，另见 Toward Principia Mathematica）"
+    },
+    {
+      "pool_key": "Tr",
+      "reason": "非书名：树集合变量名"
+    },
+    {
+      "pool_key": "Tractatus de Consequentiis",
+      "reason": "布里丹著作；无通行汉译"
+    },
+    {
+      "pool_key": "Tractatus de anima",
+      "reason": "约翰·布伦德著作；无通行汉译"
+    },
+    {
+      "pool_key": "Treatise of the Garden",
+      "reason": "摩西·伊本·埃兹拉著作；无通行汉译"
+    },
+    {
+      "pool_key": "Treatise on Sensations",
+      "reason": "孔狄亚克著作；无通行汉译"
+    },
+    {
+      "pool_key": "Umwelt",
+      "reason": "非书名：尤克斯屈尔德语术语“环境”"
+    },
+    {
+      "pool_key": "Variable Sharing Property",
+      "reason": "非书名：相干逻辑性质（VSP）"
+    },
+    {
+      "pool_key": "Virt",
+      "reason": "缩写：伪亚里士多德《论德性》（De virtutibus）简称"
+    },
+    {
+      "pool_key": "Virtual Physiological Human",
+      "reason": "非书名：科研计划名"
+    },
+    {
+      "pool_key": "Wert",
+      "reason": "非书名：德语术语“价值”"
+    },
+    {
+      "pool_key": "Wit and Humour",
+      "reason": "简称：沙夫茨伯里《论机智与幽默的自由》；中译名两见未统一"
+    },
+    {
+      "pool_key": "Wittgenstein",
+      "reason": "歧义：人名、italic 拆分的 “Wittgenstein’s” 及同名著作"
+    },
+    {
+      "pool_key": "Zheng",
+      "reason": "非书名（无上下文；人名／拼音）"
+    }
+  ]
+}

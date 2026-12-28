@@ -1,0 +1,556 @@
+{
+  "wave": "E2",
+  "batch": "b10",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b10）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "Darkwater",
+      "source": "Darkwater: Voices from Within the Veil",
+      "source_lang": "en",
+      "target": "《黑水：面纱里的声音》",
+      "basis": "中译本（杜波依斯《黑水：面纱里的声音》，杨强、关芊蔚、胡昌俊译，北京东西时代数字科技有限公司，2020；澎湃新闻 2021-03-29 推介；2026-12-28 检索凭证）",
+      "first": "anna-julia-cooper",
+      "note": "杜波依斯 1920 年文集；全称 Darkwater: Voices from Within the Veil",
+      "pool_key": "Darkwater"
+    },
+    {
+      "key": "De augmentis scientiarum",
+      "source": "De augmentis scientiarum",
+      "source_lang": "la",
+      "target": "《学问之增进》",
+      "basis": "中译本（《学问之增进》，邵裴子译，上海商务印书馆 1937／台湾商务印书馆 1967，IUCAT 著录据拉丁文 De augmentis scientiarum 译出；五南 2022 重版；另刘运同译《学术的进展》据英文 1605 本；2026-12-28 检索凭证）",
+      "first": "francis-bacon",
+      "note": "1623 年拉丁文增订本（The Advancement of Learning 之扩本）；与英文本篇《学术的进展》区分",
+      "pool_key": "De augmentis scientiarum"
+    },
+    {
+      "key": "De beata vita",
+      "source": "De beata vita",
+      "source_lang": "la",
+      "target": "《论幸福生活》",
+      "basis": "中译本（奥古斯丁《论幸福生活》，收入石敏敏译《论秩序：奥古斯丁早期作品选》，中国社会科学出版社，2017；周伟驰《东亚三国的奥古斯丁译介》，《澳门理工学报》2020 年第 2 期；2026-12-28 检索凭证）",
+      "first": "augustine",
+      "note": "奥古斯丁早期对话（386 年）；收入《论秩序：奥古斯丁早期作品选》",
+      "pool_key": "De beata vita"
+    },
+    {
+      "key": "De divinatione",
+      "source": "De divinatione",
+      "source_lang": "la",
+      "target": "《论占卜》",
+      "basis": "中译本（西塞罗《论占卜》，戴连焜译，华东师范大学出版社，2019，古典学译丛；2026-12-28 检索凭证：北京大学医学图书馆馆藏）",
+      "first": "boethius-dacia",
+      "note": "西塞罗著作；亦译《论预言》",
+      "pool_key": "De divinatione"
+    },
+    {
+      "key": "De oratore",
+      "source": "De oratore",
+      "source_lang": "la",
+      "target": "《论演说家》",
+      "basis": "中译本（西塞罗《论演说家》，王焕生译，中国政法大学出版社，2003，罗马法翻译系列；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "arcesilaus",
+      "note": "西塞罗著作；中意文对照",
+      "pool_key": "De oratore"
+    },
+    {
+      "key": "Economy and Society",
+      "source": "Wirtschaft und Gesellschaft. Grundriß der verstehenden Soziologie",
+      "source_lang": "de",
+      "target": "《经济与社会》",
+      "basis": "中译本（马克斯·韦伯《经济与社会》，林荣远译，商务印书馆，1997；阎克文译，上海人民出版社，2010／2019；2026-12-28 检索凭证：胡景北《韦伯〈社会学基本概念〉的四种中文译本比较》／北京大学医学图书馆馆藏）",
+      "first": "collective-responsibility",
+      "note": "韦伯著作；原题 Wirtschaft und Gesellschaft",
+      "pool_key": "Economy and Society"
+    },
+    {
+      "key": "Ecrits",
+      "source": "Écrits",
+      "source_lang": "fr",
+      "target": "《拉康选集》",
+      "basis": "中译本（拉康《拉康选集》，褚孝泉译，上海三联书店，2001；华东师范大学出版社，2019；据 Écrits 1966 译出；2026-12-28 检索凭证：CiNii／北京大学医学图书馆馆藏）",
+      "first": "feminism-psychoanalysis",
+      "note": "原题 Écrits（1966）；中译本题《拉康选集》",
+      "pool_key": "Ecrits"
+    },
+    {
+      "key": "Formal and Transcendental Logic",
+      "source": "Formale und transzendentale Logik",
+      "source_lang": "de",
+      "target": "《形式逻辑和先验逻辑》",
+      "basis": "中译本（胡塞尔《形式逻辑和先验逻辑》，李幼蒸译，中国人民大学出版社，2012；2026-12-28 检索凭证：中国人民大学出版社／北京大学医学图书馆馆藏）",
+      "first": "gasset",
+      "note": "胡塞尔 1929 年著作；中译本全题《形式逻辑和先验逻辑：逻辑理性批判尝试》",
+      "pool_key": "Formal and Transcendental Logic"
+    },
+    {
+      "key": "Heinrich von Ofterdingen",
+      "source": "Heinrich von Ofterdingen",
+      "source_lang": "de",
+      "target": "《奥夫特丁根》（全称《亨利希·封·奥夫特丁根》）",
+      "basis": "中译本（诺瓦利斯《奥夫特丁根》，林克译，人民文学出版社，2024；全称《亨利希·封·奥夫特丁根》；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "aesthetics-19th-romantic",
+      "note": "诺瓦利斯未完成长篇小说（1802）",
+      "pool_key": "Heinrich von Ofterdingen"
+    },
+    {
+      "key": "History of British India",
+      "source": "The History of British India",
+      "source_lang": "en",
+      "target": "《英属印度史》",
+      "basis": "学界通行汉译（詹姆斯·密尔《英属印度史》，张旭鹏《印度史学传统中的通史编纂》，《光明日报》2022-02-21；商务印书馆《论政府》作者简介；无全译本；2026-12-28 检索凭证）",
+      "first": "james-mill",
+      "note": "詹姆斯·密尔 1817 年三卷本",
+      "pool_key": "History of British India"
+    },
+    {
+      "key": "Journal des Savants",
+      "source": "Journal des Savants",
+      "source_lang": "fr",
+      "target": "《学者杂志》",
+      "basis": "学界通行汉译（《学者杂志》，中文维基百科“学者杂志”条；《中国大百科全书》第三版网络版程钊《数学期刊》引；2026-12-28 检索凭证）",
+      "first": "diderot.bio",
+      "note": "法国学术期刊，1665 年创刊；又译《学人杂志》",
+      "pool_key": "Journal des Savants"
+    },
+    {
+      "key": "Lectures on Dramatic Art and Literature",
+      "source": "Über dramatische Kunst und Literatur. Vorlesungen",
+      "source_lang": "de",
+      "target": "《论戏剧艺术和文学》",
+      "basis": "学界通行汉译（A. W. 施莱格尔《论戏剧艺术和文学》，余秋雨《戏剧理论史稿》，上海文艺出版社，1983；无中译本；2026-12-28 检索凭证）",
+      "first": "schlegel-aw",
+      "note": "施莱格尔维也纳演讲录（1809–1811）；英译 A Course of Lectures on Dramatic Art and Literature",
+      "pool_key": "Lectures on Dramatic Art"
+    },
+    {
+      "key": "Moralia",
+      "source": "Moralia",
+      "source_lang": "la",
+      "target": "《道德论丛》（亦译《普鲁塔克札记》）",
+      "basis": "中译本（普鲁塔克《道德论丛》，席代岳译，吉林出版集团，2015，全四卷；台译本《普鲁塔克札记》，联经，2014；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中国吉林网）",
+      "first": "ancient-political",
+      "note": "普鲁塔克著作；又译《道德论集》《道德小品》",
+      "pool_key": "Moralia"
+    },
+    {
+      "key": "Natural Right and History",
+      "source": "Natural Right and History",
+      "source_lang": "en",
+      "target": "《自然权利与历史》",
+      "basis": "中译本（列奥·施特劳斯《自然权利与历史》，彭刚译，生活·读书·新知三联书店，2003 初版；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "strauss-leo",
+      "note": "施特劳斯 1953 年著作",
+      "pool_key": "Natural Right and History"
+    },
+    {
+      "key": "Neurophilosophy",
+      "source": "Neurophilosophy: Toward a Unified Science of the Mind-Brain",
+      "source_lang": "en",
+      "target": "《神经哲学：走向统一的心脑科学》",
+      "basis": "学界通行汉译（帕特里夏·丘奇兰德《神经哲学：走向统一的心脑科学》，张春海《神经哲学：越争议 越前行》，《中国社会科学报》2013-03-27；符征、李建会《丘奇兰德的神经哲学思想》，《科学技术哲学研究》2011；无正式中译本；2026-12-28 检索凭证）",
+      "first": "computational-mind",
+      "note": "丘奇兰德 1986 年著作",
+      "pool_key": "Neurophilosophy"
+    },
+    {
+      "key": "Nietzsche contra Wagner",
+      "source": "Nietzsche contra Wagner",
+      "source_lang": "de",
+      "target": "《尼采反对瓦格纳》（亦译《尼采反瓦格纳》）",
+      "basis": "中译本（尼采《尼采反对瓦格纳》，陈燕茹等译，山东画报出版社，2002；又译《尼采反瓦格纳》，卫茂平译，华东师范大学出版社，2007，与《瓦格纳事件》合刊；孙周兴译，商务印书馆，2011；2026-12-28 检索凭证：豆瓣读书）",
+      "first": "nietzsche-aesthetics",
+      "note": "尼采 1888 年著作",
+      "pool_key": "Nietzsche contra Wagner"
+    },
+    {
+      "key": "Othello",
+      "source": "Othello",
+      "source_lang": "en",
+      "target": "《奥赛罗》（亦译《奥瑟罗》）",
+      "basis": "中译本（莎士比亚《奥瑟罗》，朱生豪译，人民文学出版社，1959／2012；通行译名《奥赛罗》；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "aesthetic-concept",
+      "note": "莎士比亚悲剧",
+      "pool_key": "Othello"
+    },
+    {
+      "key": "Paradiso",
+      "source": "Paradiso",
+      "source_lang": "it",
+      "target": "《天国篇》（亦译《天堂篇》）",
+      "basis": "中译本（但丁《神曲·天国篇》，田德望译，人民文学出版社，2001；2026-12-28 检索凭证：百度百科／豆瓣阅读）",
+      "first": "bonaventure",
+      "note": "《神曲》第三部",
+      "pool_key": "Paradiso"
+    },
+    {
+      "key": "Philosophie der Arithmetik",
+      "source": "Philosophie der Arithmetik",
+      "source_lang": "de",
+      "target": "《算术哲学》",
+      "basis": "学界通行汉译（胡塞尔《算术哲学》，商务印书馆《文章与书评》内容介绍与 RenaSci 胡塞尔学术名片均作《算术哲学》；尚无正式中译本；2026-12-28 检索凭证）",
+      "first": "analysis",
+      "note": "胡塞尔 1891 年著作；全题《算术哲学：心理学与逻辑学研究》",
+      "pool_key": "Philosophie der Arithmetik"
+    },
+    {
+      "key": "De plantis",
+      "source": "De plantis",
+      "source_lang": "la",
+      "target": "《论植物》",
+      "basis": "中译本（亚里士多德《论植物》，收入苗力田主编《亚里士多德全集》第六卷，中国人民大学出版社，1995；2026-12-28 检索凭证：暨南大学图书馆馆藏／豆瓣阅读）",
+      "first": "aristotle-text",
+      "note": "缩写 Plant.；旧题亚里士多德，学界疑为伪托",
+      "pool_key": "Plant"
+    },
+    {
+      "key": "Sculpture",
+      "source": "Plastik",
+      "source_lang": "de",
+      "target": "《雕塑论》",
+      "basis": "中译本（赫尔德《雕塑论》，张玉能译，收入《赫尔德美学文选》，同济大学出版社，2007；2026-12-28 检索凭证：同济大学图书馆／豆瓣读书）",
+      "first": "aesthetics-18th-german",
+      "note": "赫尔德 1778 年著作；原题 Plastik",
+      "pool_key": "Sculpture"
+    },
+    {
+      "key": "Siris",
+      "source": "Siris",
+      "source_lang": "en",
+      "target": "《西利斯》",
+      "basis": "中译本（贝克莱《西利斯》，高新民、曹曼译，商务印书馆，2000；2026-12-28 检索凭证：北京大学医学图书馆馆藏／微信读书）",
+      "first": "berkeley",
+      "note": "贝克莱 1744 年著作；全称《西利斯：关于焦油水的功效以及与之有关的、相互引发的其他课题的哲学反思和探讨之链》",
+      "pool_key": "Siris"
+    },
+    {
+      "key": "Treatise on Probability",
+      "source": "A Treatise on Probability",
+      "source_lang": "en",
+      "target": "《论概率》",
+      "basis": "中译本（凯恩斯《论概率》，杨美玲译，湖北科学技术出版社，2017；李井奎译，复旦大学出版社，2024；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "analysis.s1",
+      "note": "凯恩斯 1921 年著作",
+      "pool_key": "Treatise on Probability"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "De natura deorum",
+      "tbx_keys": [
+        "De natura deorum / On the Nature of the Gods"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Diop",
+      "tbx_keys": [
+        "La Dioptrique"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Disclosure",
+      "tbx_keys": [
+        "Kashf al-Asrār"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Enc",
+      "tbx_keys": [
+        "Encyclopédie"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Gen et Corr",
+      "tbx_keys": [
+        "On Generation and Corruption"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Milhamot",
+      "tbx_keys": [
+        "Sefer Milhamot Ha-Shem"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Oracles",
+      "tbx_keys": [
+        "Chaldean Oracles"
+      ],
+      "note": ""
+    },
+    {
+      "pool_key": "Perihermeneias",
+      "tbx_keys": [
+        "On Interpretation"
+      ],
+      "note": ""
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Credits",
+      "reason": "非书名：图片致谢行（*Credits*: J. Kuhn），非独立作品"
+    },
+    {
+      "pool_key": "De comm not",
+      "reason": "缩写（普鲁塔克 De communibus notitiis adversus Stoicos），非完整书名"
+    },
+    {
+      "pool_key": "De correptione et gratia",
+      "reason": "奥古斯丁著作；无正式中译本，通行汉译待核"
+    },
+    {
+      "pool_key": "De uno",
+      "reason": "卡达诺著作，无通行汉译"
+    },
+    {
+      "pool_key": "Dejing",
+      "reason": "《道德经》下半部专名（第 38–81 章），非独立著作；TBX 已有 Daodejing / Tao Te Ching 覆盖全书"
+    },
+    {
+      "pool_key": "Descartes",
+      "reason": "作者名／著作集通称，非书名"
+    },
+    {
+      "pool_key": "Dial",
+      "reason": "歧义：中世纪 Dialectica 类著作与 The Dial 杂志等"
+    },
+    {
+      "pool_key": "Directness",
+      "reason": "非书名：断言准则（A1 直接性）"
+    },
+    {
+      "pool_key": "Discorsi",
+      "reason": "歧义：马基雅维利《论李维》、伽利略《关于两门新科学的对话》等"
+    },
+    {
+      "pool_key": "Economic",
+      "reason": "形容词（Economic cosmopolitanism／Economic Sentiments），非书名"
+    },
+    {
+      "pool_key": "Epistle On Animals",
+      "reason": "卡洛尼莫斯《动物书简》（Iggeret ba‘alei hayyim），无通行汉译"
+    },
+    {
+      "pool_key": "Ferryboat",
+      "reason": "非书名：杜威反思思维示例名"
+    },
+    {
+      "pool_key": "Flashes of Light",
+      "reason": "苏赫拉瓦迪 al-Lamaḥāt；汉译名分歧（《光的闪耀》《简视》），无通行汉译"
+    },
+    {
+      "pool_key": "Foundations of Physics",
+      "reason": "期刊名；中文译名仅见期刊聚合站“物理学基础”，无权威通行汉译"
+    },
+    {
+      "pool_key": "Frank",
+      "reason": "非书名：人名／逻辑例示中的个体"
+    },
+    {
+      "pool_key": "Fs",
+      "reason": "非书名：谓词变元 Fs"
+    },
+    {
+      "pool_key": "Gatecrasher",
+      "reason": "非书名：法律概率论示例名"
+    },
+    {
+      "pool_key": "Generalized Hypothetical Syllogism",
+      "reason": "非书名：弗雷格推理规则名"
+    },
+    {
+      "pool_key": "Go",
+      "reason": "非书名：围棋／人名“Go Qiu”"
+    },
+    {
+      "pool_key": "Gou",
+      "reason": "非书名：卦名“姤”拼音"
+    },
+    {
+      "pool_key": "Grundlagenkrise",
+      "reason": "德语术语（基础危机），非书名"
+    },
+    {
+      "pool_key": "Gymnasium",
+      "reason": "德语“文理中学”，非书名"
+    },
+    {
+      "pool_key": "HNCSYS",
+      "reason": "文献缩写代号，非书名"
+    },
+    {
+      "pool_key": "Hansson Sven Ove",
+      "reason": "作者名，非书名"
+    },
+    {
+      "pool_key": "Hydronium",
+      "reason": "非书名：化学术语／示意图名"
+    },
+    {
+      "pool_key": "Indian Logic Reader",
+      "reason": "书名残片（原题 Indian Logic: A Reader，Ganeri 编，Routledge 2001）；无通行汉译"
+    },
+    {
+      "pool_key": "Institutio",
+      "reason": "歧义：昆体良 Institutio Oratoria 与伽桑狄 Institutio Logica 等"
+    },
+    {
+      "pool_key": "Institutiones",
+      "reason": "歧义：盖尤斯、卡西奥多鲁斯、查士丁尼等多部 Institutiones"
+    },
+    {
+      "pool_key": "Introductions",
+      "reason": "泛称：哈特曼诸书导论章，非单一书名"
+    },
+    {
+      "pool_key": "Last",
+      "reason": "德语词“载荷”（Last），非书名"
+    },
+    {
+      "pool_key": "Letters on Sympathy",
+      "reason": "索菲·德·格鲁希 Lettres sur la sympathie；无正式中译本，留池"
+    },
+    {
+      "pool_key": "Lin",
+      "reason": "非书名：卦名“临”拼音"
+    },
+    {
+      "pool_key": "Locke",
+      "reason": "歧义：作者名及多部同名《Locke》传记／研究"
+    },
+    {
+      "pool_key": "M-Fail",
+      "reason": "非书名：形式化条件（M-Fail）"
+    },
+    {
+      "pool_key": "M-Trans",
+      "reason": "非书名：形式化原则（M-Trans）"
+    },
+    {
+      "pool_key": "Matrix",
+      "reason": "非书名：电影《黑客帝国》（The Matrix）及相关讨论"
+    },
+    {
+      "pool_key": "Mec",
+      "reason": "缩写／符号（Mec），非完整书名"
+    },
+    {
+      "pool_key": "Microbialism",
+      "reason": "术语概念（微生物主义），非书名"
+    },
+    {
+      "pool_key": "Mou",
+      "reason": "非书名：墨家“侔”拼音"
+    },
+    {
+      "pool_key": "Mx",
+      "reason": "非书名：谓词变元 Mx"
+    },
+    {
+      "pool_key": "Natural Rights Argument",
+      "reason": "非书名：克拉梅尔论证名"
+    },
+    {
+      "pool_key": "Necessitation-T",
+      "reason": "非书名：真使原则（Necessitation-T）"
+    },
+    {
+      "pool_key": "Nicomachean",
+      "reason": "形容词（Nicomachean Ethics 中用语），非独立书名；TBX 已有 Nicomachean Ethics 条"
+    },
+    {
+      "pool_key": "Obviously",
+      "reason": "非书名：强调词"
+    },
+    {
+      "pool_key": "Pantheismusstreit",
+      "reason": "德语术语（泛神论之争），非书名"
+    },
+    {
+      "pool_key": "Party",
+      "reason": "非书名：逻辑例示原子命题"
+    },
+    {
+      "pool_key": "Pluralism Justice and Equality",
+      "reason": "文集（原题 Pluralism, Justice, and Equality，Miller 与 Walzer 编，牛津大学出版社 1995）；无通行汉译，关键名标点缺失"
+    },
+    {
+      "pool_key": "Predecessor",
+      "reason": "非书名：弗雷格算术中的逻辑概念（Predecessor）"
+    },
+    {
+      "pool_key": "Preface to Metaphysics",
+      "reason": "马里坦著作；无正式中译本，通行汉译待核"
+    },
+    {
+      "pool_key": "Proof of Theorem",
+      "reason": "非书名：数学证明标题"
+    },
+    {
+      "pool_key": "Purely Analytic Proof",
+      "reason": "波尔查诺 1817 年论文；无通行汉译"
+    },
+    {
+      "pool_key": "QsU",
+      "reason": "缩写（Paul of Venice 著作代号），非完整书名"
+    },
+    {
+      "pool_key": "Quaker worker Pacifist",
+      "reason": "非书名：非单调逻辑例示命题"
+    },
+    {
+      "pool_key": "Raumbuch",
+      "reason": "施通普夫 1873 年著作；无通行汉译"
+    },
+    {
+      "pool_key": "Representational Demarcation Problem",
+      "reason": "非书名：科学表征论题名"
+    },
+    {
+      "pool_key": "S-C",
+      "reason": "非书名：怀疑论论证原则缩写（Simple-CORNEA）"
+    },
+    {
+      "pool_key": "Sache",
+      "reason": "德语术语（事情本身／主题），非书名"
+    },
+    {
+      "pool_key": "Sapiens",
+      "reason": "歧义：Harari《Sapiens》（中译《人类简史》）与拉丁语 sapiens；不强行归并"
+    },
+    {
+      "pool_key": "Shamsiyya",
+      "reason": "卡提比逻辑教科书《沙姆西亚》；无通行汉译"
+    },
+    {
+      "pool_key": "Simple Weight Monism",
+      "reason": "非书名：哲学立场名"
+    },
+    {
+      "pool_key": "Strom",
+      "reason": "缩写／残片（Strom），非完整书名"
+    },
+    {
+      "pool_key": "Theory of Everything",
+      "reason": "非书名：物理学概念"
+    },
+    {
+      "pool_key": "Time traveling Suzy",
+      "reason": "非书名：多位置示例名"
+    },
+    {
+      "pool_key": "Two-part Code Optimization",
+      "reason": "非书名：信息论／算法概念"
+    }
+  ]
+}

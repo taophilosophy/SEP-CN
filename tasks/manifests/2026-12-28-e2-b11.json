@@ -1,0 +1,559 @@
+{
+  "wave": "E2",
+  "batch": "b11",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b11）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "American Economic Review",
+      "source": "American Economic Review",
+      "source_lang": "en",
+      "target": "《美国经济评论》",
+      "basis": "期刊通行汉译（美国经济学会主办期刊，中文维基百科、上海交通大学图书馆期刊目录及 PubMed 中文期刊介绍均作《美国经济评论》；2026-12-28 检索凭证）",
+      "first": "economics",
+      "note": "期刊（AER）；刊名",
+      "pool_key": "American Economic Review"
+    },
+    {
+      "key": "Attainment of Happiness",
+      "source": "تحصيل السعادة",
+      "source_lang": "ar",
+      "target": "《获得幸福》",
+      "basis": "中译本（阿尔法拉比《获得幸福》，程志敏译，收于《柏拉图的哲学》，华东师范大学出版社，2006／2010，阿尔法拉比集；2026-12-28 检索凭证：中国外国文学网“经典与解释”阿尔法拉比集书目）",
+      "first": "al-farabi-metaphysics",
+      "note": "法拉比著作（Taḥṣīl al-saʿāda）",
+      "pool_key": "Attainment of Happiness"
+    },
+    {
+      "key": "Characteristics of Men, Manners, Opinions, Times / Characteristics",
+      "source": "Characteristics of Men, Manners, Opinions, Times",
+      "source_lang": "en",
+      "target": "《论人、风俗、舆论和时代的特征》（亦作《人、风俗、意见与时代之特征》）",
+      "basis": "中译本（夏夫兹博里《论人、风俗、舆论和时代的特征》，董志刚译，上海三联书店，2018；另有李斯译《人、风俗、意见与时代之特征：沙夫茨伯里选集》，武汉大学出版社，2010；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏）",
+      "first": "aesthetics-18th-british",
+      "note": "沙夫兹博里著作",
+      "pool_key": "Characteristics"
+    },
+    {
+      "key": "Christianity or Europe / Die Christenheit oder Europa",
+      "source": "Die Christenheit oder Europa",
+      "source_lang": "de",
+      "target": "《基督世界或欧洲》（亦译《基督教或欧洲》）",
+      "basis": "中译本（诺瓦利斯《基督世界或欧洲》，林克译，收于《夜颂中的革命和宗教：诺瓦利斯选集卷一》，华夏出版社，2007；2026-12-28 检索凭证：豆瓣读书／百度百科）",
+      "first": "novalis",
+      "note": "诺瓦利斯著作",
+      "pool_key": "Christianity or Europe"
+    },
+    {
+      "key": "Confucius Sinarum Philosophus",
+      "source": "Confucius Sinarum Philosophus",
+      "source_lang": "la",
+      "target": "《中国哲学家孔夫子》",
+      "basis": "中译本（柏应理等著，梅谦立、张西平主编《中国哲学家孔夫子》，大象出版社，2021，四卷本；2026-12-28 检索凭证：中华读书报 2021-07-14／《国际汉学》2021 年第 2 期）",
+      "first": "comparphil-chiwes",
+      "note": "耶稣会拉丁文四书译集（1687）",
+      "pool_key": "Confucius Sinarum Philosophus"
+    },
+    {
+      "key": "De incessu animalium",
+      "source": "De incessu animalium",
+      "source_lang": "la",
+      "target": "《论动物行进》",
+      "basis": "中译本（亚里士多德《论动物行进》，收于《亚里士多德全集》第五卷，苗力田主编，中国人民大学出版社，1997／2016；吴寿彭译《动物四篇》作“动物之行进”，商务印书馆，2010；2026-12-28 检索凭证：豆瓣读书／中山医学馆藏）",
+      "first": "aristotle-de-motu",
+      "note": "亚里士多德动物学短篇",
+      "pool_key": "De incessu animalium"
+    },
+    {
+      "key": "De opificio mundi / De opificio",
+      "source": "De opificio mundi",
+      "source_lang": "la",
+      "target": "《论创世》（亦作“论摩西有关创世的叙述”）",
+      "basis": "中译本（斐洛《论创世》，王晓朝译，收入《斐洛全集》上卷，人民出版社，2023；另见《论〈创世记〉：寓意的解释》，王晓朝、戴伟清译，商务印书馆，2012 初版／2024 重印，内收《论摩西有关创世的叙述》，即 De opificio mundi；2026-12-28 检索凭证：人民出版社目录／商务印书馆／豆瓣读书）",
+      "first": "philo",
+      "note": "斐洛著作（On the Creation of the World）",
+      "pool_key": "De opificio mundi"
+    },
+    {
+      "key": "Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents",
+      "source": "尚書",
+      "source_lang": "zh-Hant",
+      "target": "《尚书》（亦作“书经”）",
+      "basis": "汉籍通行题名（《尚书》，别题《书》《书经》；理雅各英译本题 The Book of Documents／The Shoo King；中华书局《十三经注疏》本《尚书注疏》，2021；ctext.org 与中文维基百科均作《尚书》；2026-12-28 检索凭证）",
+      "first": "chinese-legalism",
+      "note": "五经之一；文中《Documents》（*Shu* 書）",
+      "pool_key": "Documents"
+    },
+    {
+      "key": "Elemente der Psychophysik",
+      "source": "Elemente der Psychophysik",
+      "source_lang": "de",
+      "target": "《心理物理学纲要》",
+      "basis": "中译本（费希纳《心理物理学纲要》，李晶译，中国人民大学出版社，2015，西方心理学大师经典译丛；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏）",
+      "first": "fechner",
+      "note": "费希纳著作",
+      "pool_key": "Elemente der Psychophysik"
+    },
+    {
+      "key": "Enquiry into Plants / Historia Plantarum",
+      "source": "Περὶ φυτῶν ἱστορία",
+      "source_lang": "grc",
+      "target": "《植物史》（又译《植物志》）",
+      "basis": "学界通行汉译（泰奥弗拉斯托斯《植物史》，又译《植物志》；中文维基百科“植物史”条与 Loeb 古典丛书英译 Enquiry into Plants 对勘；2026-12-28 检索凭证）",
+      "first": "theophrastus",
+      "note": "泰奥弗拉斯托斯植物学著作；拉丁题 Historia Plantarum",
+      "pool_key": "Enquiry into Plants"
+    },
+    {
+      "key": "Esquisse d’un tableau historique des progrès de l’esprit humain / Esquisse",
+      "source": "Esquisse d’un tableau historique des progrès de l’esprit humain",
+      "source_lang": "fr",
+      "target": "《人类精神进步史表纲要》",
+      "basis": "中译本（孔多塞《人类精神进步史表纲要》，何兆武、何冰译，生活·读书·新知三联书店，1998；北京大学出版社，2013／2022；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏）",
+      "first": "histfem-condorcet",
+      "note": "孔多塞著作简称",
+      "pool_key": "Esquisse"
+    },
+    {
+      "key": "An Essay on Man / Essay on Man",
+      "source": "An Essay on Man",
+      "source_lang": "en",
+      "target": "《论人》（亦译《天伦诗》）",
+      "basis": "中译本（亚历山大·蒲柏《论人》，李家真译注，商务印书馆，2022，汉译世界文学名著丛书；另有李提摩太、任廷旭合译《天伦诗》，1898；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）",
+      "first": "beardsley-aesthetics",
+      "note": "蒲柏哲理长诗",
+      "pool_key": "Essay on Man"
+    },
+    {
+      "key": "L’essence de la manifestation / Essence of Manifestation",
+      "source": "L’essence de la manifestation",
+      "source_lang": "fr",
+      "target": "《显现的本质》",
+      "basis": "学界通行汉译（米歇尔·亨利《显现的本质》；邓刚《米歇尔·亨利〈走向生命的现象学〉译者前言》与江海全《亨利与现象学的彻底化》（《东方论坛》2017 年第 2 期）均作《显现的本质》；尚无中文全译本；2026-12-28 检索凭证）",
+      "first": "michel-henry",
+      "note": "米歇尔·亨利著作（1963）",
+      "pool_key": "Essence of Manifestation"
+    },
+    {
+      "key": "De l’existence à l’existant / Existence and Existents",
+      "source": "De l’existence à l’existant",
+      "source_lang": "fr",
+      "target": "《从存在到存在者》",
+      "basis": "中译本（列维纳斯《从存在到存在者》，吴蕙仪译，江苏教育出版社，2006；南京大学出版社，2025；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏）",
+      "first": "levinas",
+      "note": "列维纳斯著作",
+      "pool_key": "Existence and Existents"
+    },
+    {
+      "key": "Experience and Its Modes",
+      "source": "Experience and Its Modes",
+      "source_lang": "en",
+      "target": "《经验及其模式》",
+      "basis": "中译本（奥克肖特《经验及其模式》，吴玉军译，文津出版社，2005；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏）",
+      "first": "oakeshott",
+      "note": "奥克肖特著作",
+      "pool_key": "Experience and Its Modes"
+    },
+    {
+      "key": "Fragen der Ethik",
+      "source": "Fragen der Ethik",
+      "source_lang": "de",
+      "target": "《伦理学问题》",
+      "basis": "中译本（石里克《伦理学问题》，张国珍、赵又春译，商务印书馆，1997；孙美堂译，华夏出版社，2001；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏）",
+      "first": "schlick",
+      "note": "石里克著作",
+      "pool_key": "Fragen der Ethik"
+    },
+    {
+      "key": "A Fragment on Government / Fragment on Government",
+      "source": "A Fragment on Government",
+      "source_lang": "en",
+      "target": "《政府片论》",
+      "basis": "中译本（边沁《政府片论》，沈叔平等译，商务印书馆汉译世界学术名著丛书，1995；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）",
+      "first": "bentham",
+      "note": "边沁著作（1776）",
+      "pool_key": "Fragment on Government"
+    },
+    {
+      "key": "Kritische Wälder / Groves of Criticism",
+      "source": "Kritische Wälder",
+      "source_lang": "de",
+      "target": "《批评之林》",
+      "basis": "中译节选／通行汉译（赫尔德《批评之林》，田德望译，载《古典文艺理论译丛》第六册，人民文学出版社，1963；中国外国文学网《古典文艺理论译丛》源流考；2026-12-28 检索凭证）",
+      "first": "aesthetics-18th-german",
+      "note": "赫尔德著作（Kritische Wälder）",
+      "pool_key": "Groves of Criticism"
+    },
+    {
+      "key": "Hegel und der Staat",
+      "source": "Hegel und der Staat",
+      "source_lang": "de",
+      "target": "《黑格尔与国家》",
+      "basis": "中译本（罗森茨威格《黑格尔与国家》，黄钰洲译，商务印书馆，2025，政治哲学名著译丛；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）",
+      "first": "rosenzweig",
+      "note": "罗森茨威格著作（1920）",
+      "pool_key": "Hegel und der Staat"
+    },
+    {
+      "key": "History of Aesthetic / A History of Aesthetic",
+      "source": "A History of Aesthetic",
+      "source_lang": "en",
+      "target": "《美学史》",
+      "basis": "中译本（鲍桑葵《美学史》，张今译，商务印书馆汉译世界学术名著丛书，1985；2019 年版；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）",
+      "first": "aesthetic-experience",
+      "note": "鲍桑葵著作",
+      "pool_key": "History of Aesthetic"
+    },
+    {
+      "key": "Histoire de la folie à l’âge classique / History of Madness",
+      "source": "Histoire de la folie à l’âge classique",
+      "source_lang": "fr",
+      "target": "《古典时代疯狂史》",
+      "basis": "中译本（福柯《古典时代疯狂史》，林志明译，生活·读书·新知三联书店，2005；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏）",
+      "first": "derrida",
+      "note": "福柯著作；英文缩编本题 Madness and Civilization",
+      "pool_key": "History of Madness"
+    },
+    {
+      "key": "Erkenntnis und Irrtum / Knowledge and Error",
+      "source": "Erkenntnis und Irrtum",
+      "source_lang": "de",
+      "target": "《认识与谬误》",
+      "basis": "中译本（马赫《认识与谬误》，李醒民译，商务印书馆汉译世界学术名著丛书，2007／2010；洪佩郁译，译林出版社，2011；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）",
+      "first": "ernst-mach",
+      "note": "马赫著作",
+      "pool_key": "Knowledge and Error"
+    },
+    {
+      "key": "Erkenntnis und Interesse / Knowledge and Human Interests",
+      "source": "Erkenntnis und Interesse",
+      "source_lang": "de",
+      "target": "《认识与兴趣》",
+      "basis": "中译本（哈贝马斯《认识与兴趣》，郭官义、李黎译，学林出版社，1999；台译本作《認識與旨趣》；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏）",
+      "first": "critical-theory",
+      "note": "哈贝马斯著作",
+      "pool_key": "Knowledge and Human Interests"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Varieties",
+      "tbx_keys": [
+        "The Varieties of Religious Experience"
+      ],
+      "note": "威廉·詹姆斯《宗教经验之种种》简称；TBX 既有全名条"
+    },
+    {
+      "pool_key": "Yamaka",
+      "tbx_keys": [
+        "Yamaka / Pairs"
+      ],
+      "note": "巴利论藏《双论》异名，归并至新建条目 Yamaka / Pairs"
+    },
+    {
+      "pool_key": "Book of Healing",
+      "tbx_keys": [
+        "Kitāb al-Shifāʾ"
+      ],
+      "note": "伊本·西那《治疗论》（The Healing／Book of Healing）简称；TBX 既有条"
+    },
+    {
+      "pool_key": "Charm",
+      "tbx_keys": [
+        "Charmides"
+      ],
+      "note": "缩写 Charm.（柏拉图《卡尔米德篇》Stephanus 174c）；TBX 既有 Charmides 条"
+    },
+    {
+      "pool_key": "De fin",
+      "tbx_keys": [
+        "On Moral Ends (De finibus)"
+      ],
+      "note": "缩写 De fin.（西塞罗《论至善与至恶》）；TBX 既有全名条"
+    },
+    {
+      "pool_key": "Die Grundlagen der Arithmetik",
+      "tbx_keys": [
+        "Foundations of Arithmetic"
+      ],
+      "note": "弗雷格《算术基础》德文原题；TBX 既有 Foundations of Arithmetic 条"
+    },
+    {
+      "pool_key": "Disc",
+      "tbx_keys": [
+        "Discourse on Method / Discourse on the Method"
+      ],
+      "note": "缩写 Disc.（笛卡尔《谈谈方法》）；TBX 既有全名条"
+    },
+    {
+      "pool_key": "Dissertations",
+      "tbx_keys": [
+        "Discourses (Epictetus)"
+      ],
+      "note": "爱比克泰德《论说集》（Dissertationes）异名；TBX 既有条"
+    },
+    {
+      "pool_key": "Enumeration",
+      "tbx_keys": [
+        "Enumeration of the Sciences"
+      ],
+      "note": "法拉比《科学分类》简称；TBX 既有全名条"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Versuch",
+      "reason": "德语普通名词（尝试／实验），非书名"
+    },
+    {
+      "pool_key": "Weak Reasons Necessity",
+      "reason": "理由传递原则名称，非书名"
+    },
+    {
+      "pool_key": "Weak Reasons Sufficiency",
+      "reason": "理由传递原则名称，非书名"
+    },
+    {
+      "pool_key": "AbGrp",
+      "reason": "数学范畴名（阿贝尔群范畴），非书名"
+    },
+    {
+      "pool_key": "Abelard loves Eloise",
+      "reason": "关系命题示例（事实），非书名"
+    },
+    {
+      "pool_key": "Affektenlehre",
+      "reason": "德语术语（情感学说），非书名"
+    },
+    {
+      "pool_key": "Amistad",
+      "reason": "船名／判例名（United States v. Amistad），非书名"
+    },
+    {
+      "pool_key": "Antidote Against Atheism",
+      "reason": "亨利·莫尔著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Approches de Dieu",
+      "reason": "马利坦著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Arabidopsis",
+      "reason": "物种学名（拟南芥属），非书名"
+    },
+    {
+      "pool_key": "Beagle",
+      "reason": "船名（HMS Beagle），非书名"
+    },
+    {
+      "pool_key": "Bedeutungen",
+      "reason": "德语普通名词（意义），非书名"
+    },
+    {
+      "pool_key": "Bell in Campo",
+      "reason": "卡文迪什剧作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Bestand",
+      "reason": "德语术语（持存／现存），非书名"
+    },
+    {
+      "pool_key": "Beta",
+      "reason": "《形而上学》卷次名（Beta），非独立书名"
+    },
+    {
+      "pool_key": "Boolean",
+      "reason": "逻辑学形容词，非书名"
+    },
+    {
+      "pool_key": "Brown Board of Education",
+      "reason": "判例简称（Brown v. Board of Education），非书名"
+    },
+    {
+      "pool_key": "C-Fail",
+      "reason": "形式化原则标签，非书名"
+    },
+    {
+      "pool_key": "Commentaries",
+      "reason": "简称歧义（布莱克斯通《英国法释义》／扬布利柯注疏），不强行归并，留池"
+    },
+    {
+      "pool_key": "Commentary on Epictetus’ Handbook",
+      "reason": "辛普里丘著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Comments on Certain Broadsheet",
+      "reason": "笛卡尔著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Common Good Constitutionalism",
+      "reason": "沃缪勒著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Compossibility",
+      "reason": "术语概念（共存性），非书名"
+    },
+    {
+      "pool_key": "De Animalibus",
+      "reason": "亚里士多德动物学著作汇编（尼古拉节本）；非单一书名，留池"
+    },
+    {
+      "pool_key": "De Dialectica",
+      "reason": "同名两作（阿伯拉尔／奥古斯丁），不强行归并，留池"
+    },
+    {
+      "pool_key": "De dial",
+      "reason": "缩写（De dial.，奥古斯丁）；同名歧义未清，留池"
+    },
+    {
+      "pool_key": "De duabus animabus",
+      "reason": "奥古斯丁著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "De ecclesiastica potestate",
+      "reason": "吉尔（罗马的）著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "De libris propriis",
+      "reason": "卡尔达诺书目著作；无通行汉译，留池（中译《我的生平》为 De propria vita，非本书）"
+    },
+    {
+      "pool_key": "De natura boni",
+      "reason": "同名两作（奥古斯丁／大阿尔伯特），不强行归并，留池"
+    },
+    {
+      "pool_key": "De primo frigido",
+      "reason": "普鲁塔克著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "De vita coaetanea",
+      "reason": "卢利著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Deipn",
+      "reason": "缩写（Deipn.，阿特纳奥斯《哲人燕谈录》）；待全名，留池"
+    },
+    {
+      "pool_key": "Democracy and Social Ethics",
+      "reason": "简·亚当斯著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Dialogue of Comfort",
+      "reason": "托马斯·莫尔著作；无通行汉译（仅 AI 译本），留池"
+    },
+    {
+      "pool_key": "Doubts about Galen",
+      "reason": "拉齐著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "EPh",
+      "reason": "缩写（EPh，伯利著作引文），待全名，留池"
+    },
+    {
+      "pool_key": "Einbildungskraft",
+      "reason": "德语术语（想象力），非书名"
+    },
+    {
+      "pool_key": "Elements of Philosophy",
+      "reason": "同名多作（霍布斯《哲学原理》三部曲／伊本·西那《哲学原理》英译名），不强行归并，留池"
+    },
+    {
+      "pool_key": "Elements of Symbolic Logic",
+      "reason": "赖欣巴哈著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Eloise loves Abelard",
+      "reason": "关系命题示例（事实），非书名"
+    },
+    {
+      "pool_key": "Epistle",
+      "reason": "泛称（多封信札／Narboni 评注等），歧义，留池"
+    },
+    {
+      "pool_key": "Essentiality",
+      "reason": "论辩假设标签（A4），非书名"
+    },
+    {
+      "pool_key": "Feminists Read Habermas",
+      "reason": "编文集（Johanna Meehan 编）；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Freedom within Reason",
+      "reason": "苏珊·沃尔夫著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Fregean",
+      "reason": "形容词（弗雷格式的），非书名"
+    },
+    {
+      "pool_key": "Gamma",
+      "reason": "《形而上学》卷次名（Gamma），非独立书名"
+    },
+    {
+      "pool_key": "Gegenstand",
+      "reason": "德语术语（对象），非书名"
+    },
+    {
+      "pool_key": "Glauben",
+      "reason": "德语术语（信仰／相信），非书名"
+    },
+    {
+      "pool_key": "Glossae super Perihermeneias",
+      "reason": "阿伯拉尔注疏；无通行汉译，留池"
+    },
+    {
+      "pool_key": "God’s",
+      "reason": "所有格形式，非书名"
+    },
+    {
+      "pool_key": "Guan",
+      "reason": "《周易》卦名（观卦），非书名"
+    },
+    {
+      "pool_key": "Heptaplomeres",
+      "reason": "博丹著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Historical and Critical Dictionary",
+      "reason": "培尔著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "History and Natural Science",
+      "reason": "文德尔班论文（非书／刊名），留池"
+    },
+    {
+      "pool_key": "Ho",
+      "reason": "朝鲜党争称谓（湖／Ho），非书名"
+    },
+    {
+      "pool_key": "Husserl",
+      "reason": "人名与书名同形（Smith《胡塞尔》），歧义，留池"
+    },
+    {
+      "pool_key": "Inf",
+      "reason": "缩写（Inf.，但丁《地狱篇》），待全名，留池"
+    },
+    {
+      "pool_key": "Ja und Nein",
+      "reason": "罗森斯托克-休西自传性断片；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Jardin",
+      "reason": "机构名（巴黎植物园／Jardin du Roi），非书名"
+    },
+    {
+      "pool_key": "Jones",
+      "reason": "伦理学假想案例名，非书名"
+    },
+    {
+      "pool_key": "Knowledge-how Intentionality Knowledge",
+      "reason": "抽取残片（连缀短语），非书名"
+    },
+    {
+      "pool_key": "Kosmogonie",
+      "reason": "艾伦费尔斯著作；无通行汉译，留池"
+    }
+  ]
+}

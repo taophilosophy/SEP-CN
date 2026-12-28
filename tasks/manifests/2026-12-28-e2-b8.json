@@ -1,0 +1,529 @@
+{
+  "wave": "E2",
+  "batch": "b8",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b8）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "Salvation / al-Najāt",
+      "source": "al-Najāt min al-Gharaq fī Baḥr al-Ḍalālāt",
+      "source_lang": "ar",
+      "target": "《拯救书》",
+      "basis": "学界汉译（伊本·西那《拯救书》；刘一虹《阿维森纳〈论灵魂〉核心理论对亚里士多德灵魂学说的继承与发展》，《哲学研究》2023 年第 3 期参考文献；2026-12-28 检索凭证：中国社会科学院哲学研究所）",
+      "first": "al-baghdadi",
+      "note": "阿维森纳著作 al-Najāt；亦译《拯救书》",
+      "pool_key": "Salvation"
+    },
+    {
+      "key": "Stetigkeit und irrationale Zahlen",
+      "source": "Stetigkeit und irrationale Zahlen",
+      "source_lang": "de",
+      "target": "《连续性与无理数》",
+      "basis": "通行汉译（戴德金 1872；中文百科全书“连续性与无理数”条与数学史著述通行作《连续性与无理数》；2026-12-28 检索凭证：中文百科全书 newton.com.tw）",
+      "first": "dedekind-foundations",
+      "note": "戴德金著作；1872 年布伦斯维克出版",
+      "pool_key": "Stetigkeit und irrationale Zahlen"
+    },
+    {
+      "key": "Aeneid / Aeneis",
+      "source": "Aeneis",
+      "source_lang": "la",
+      "target": "《埃涅阿斯纪》",
+      "basis": "中译本（维吉尔《埃涅阿斯纪》，杨周翰译，人民文学出版社，1984；2000 年重印；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "aesthetics-18th-french",
+      "note": "维吉尔史诗；杨周翰译本通行",
+      "pool_key": "Aeneid"
+    },
+    {
+      "key": "Daybreak / Morgenröte",
+      "source": "Morgenröte. Gedanken über die moralischen Vorurteile",
+      "source_lang": "de",
+      "target": "《朝霞》（亦作“朝霞：关于道德偏见的思考”）",
+      "basis": "中译本（尼采《朝霞》，田立年译，华东师范大学出版社，2007；上海人民出版社，2020；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "nietzsche-life-works",
+      "note": "尼采著作；1881 年",
+      "pool_key": "Daybreak"
+    },
+    {
+      "key": "De quantitate animae",
+      "source": "De quantitate animae",
+      "source_lang": "la",
+      "target": "《论灵魂的伟大》",
+      "basis": "中译本（奥古斯丁《论灵魂的伟大》，石敏敏、汪聂才译，中国社会科学出版社，2019，与《驳学园派》《论灵魂不朽》合刊；2026-12-28 检索凭证：三民网路书店／读书网）",
+      "first": "augustine",
+      "note": "奥古斯丁著作；388 年",
+      "pool_key": "De quantitate animae"
+    },
+    {
+      "key": "Dioptrics / La Dioptrique",
+      "source": "La Dioptrique",
+      "source_lang": "fr",
+      "target": "《折光学》（亦作“屈光学”）",
+      "basis": "学界通行汉译（笛卡尔《谈谈方法》附录题名及清华大学科学史讲座作《折光学》，《十六、十七世纪科学技术和哲学史》作《屈光学》；2026-12-28 检索凭证：清华大学科学史系／豆瓣读书）",
+      "first": "descartes",
+      "note": "笛卡尔 1637 年《谈谈方法》三篇附录之一",
+      "pool_key": "Dioptrics"
+    },
+    {
+      "key": "Golden Garland of Eloquence / Legs bshad gser phreng",
+      "source": "Legs bshad gser phreng",
+      "source_lang": "bo",
+      "target": "《善说金鬘》（通称《金鬘疏》）",
+      "basis": "学界通行汉译（宗喀巴《般若波罗蜜多口诀现观庄严论及释广解·善说金鬘》，简称《金鬘疏》；释如石《宗喀巴〈现观庄严论金鬘疏〉“教授修行及诸谛”释义》，《中华佛学学报》；2026-12-28 检索凭证：Journal of Chinese Buddhist Studies 官网）",
+      "first": "tsongkhapa",
+      "note": "宗喀巴著作；藏文 Legs bshad gser phreng；般若学注疏",
+      "pool_key": "Golden Garland of Eloquence"
+    },
+    {
+      "key": "Harry Stottlemeier’s Discovery",
+      "source": "Harry Stottlemeier’s Discovery",
+      "source_lang": "en",
+      "target": "《聪聪的发现》（台译本作《哲学教室》）",
+      "basis": "中译本（M. 李普曼《聪聪的发现》，廖伯琴编译，山西教育出版社，1997；台湾译本《哲学教室》，杨茂秀译，台湾学生书局，1995；2026-12-28 检索凭证：中文百科全书／豆瓣读书）",
+      "first": "children",
+      "note": "李普曼儿童哲学小说；1974 年",
+      "pool_key": "Harry Stottlemeier’s Discovery"
+    },
+    {
+      "key": "History of Chinese Philosophy",
+      "source": "中國哲學史",
+      "source_lang": "zh-Hant",
+      "target": "《中国哲学史》",
+      "basis": "中文本（冯友兰《中国哲学史》，上册 1931 年上海神州国光社，1934 年商务印书馆出版上下两册；英译 History of Chinese Philosophy，Derk Bodde 译，1952–1953；2026-12-28 检索凭证：清华校友总会／中华读书报）",
+      "first": "analysis",
+      "note": "冯友兰著作；非西方汉学同名书",
+      "pool_key": "History of Chinese Philosophy"
+    },
+    {
+      "key": "Introduction to Metaphysics",
+      "source": "Einführung in die Metaphysik",
+      "source_lang": "de",
+      "target": "《形而上学导论》",
+      "basis": "中译本（海德格尔《形而上学导论》，熊伟、王庆节译，商务印书馆，1996；王庆节新译本，商务印书馆，2015；2026-12-28 检索凭证：四川师范大学图书馆／北京大学医学图书馆）",
+      "first": "analysis",
+      "note": "海德格尔著作；1935 年讲稿，1953 年出版",
+      "pool_key": "Introduction to Metaphysics"
+    },
+    {
+      "key": "Meditationes philosophicae de nonnullis ad poema pertinentibus / Meditationes",
+      "source": "Meditationes philosophicae de nonnullis ad poema pertinentibus",
+      "source_lang": "la",
+      "target": "《诗的哲学默想录》",
+      "basis": "中译本（鲍姆嘉通《诗的哲学默想录》，王旭晓译、滕守尧校，中国社会科学出版社，2014，美学艺术学译文丛书；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网）",
+      "first": "aesthetics-18th-german",
+      "note": "鲍姆嘉通 1735 年博士论文；简称 Meditationes",
+      "pool_key": "Meditationes"
+    },
+    {
+      "key": "Remarks and Admonitions / al-Ishārāt wa-l-Tanbīhāt",
+      "source": "الإشارات والتنبيهات",
+      "source_lang": "ar",
+      "target": "《忠告与警示》（亦作“指示与提示”）",
+      "basis": "学界汉译（伊本·西那《忠告与警示》；刘一虹《阿维森纳〈论灵魂〉核心理论对亚里士多德灵魂学说的继承与发展》，《哲学研究》2023 年第 3 期参考文献；2026-12-28 检索凭证：中国社会科学院哲学研究所）",
+      "first": "arabic-islamic-essence",
+      "note": "阿维森纳晚年著作；阿拉伯文 al-Ishārāt wa-l-Tanbīhāt",
+      "pool_key": "Remarks and Admonitions"
+    },
+    {
+      "key": "Treatise on the Origin of Language / Abhandlung über den Ursprung der Sprache",
+      "source": "Abhandlung über den Ursprung der Sprache",
+      "source_lang": "de",
+      "target": "《论语言的起源》",
+      "basis": "中译本（赫尔德《论语言的起源》，姚小平译，商务印书馆，1998 初版／2011／2014，汉译世界学术名著丛书；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆）",
+      "first": "herder",
+      "note": "赫尔德著作；1772 年；SEP 引作 Treatise on the Origin",
+      "pool_key": "Treatise on the Origin"
+    },
+    {
+      "key": "Arbeiterfrage / Die Arbeiterfrage",
+      "source": "Die Arbeiterfrage. Ihre Bedeutung für Gegenwart und Zukunft",
+      "source_lang": "de",
+      "target": "《工人问题》（全译《工人问题对现在和将来的意义》）",
+      "basis": "中译名（弗·阿·朗格《工人问题对现在和将来的意义》，《马克思恩格斯全集》第 31 卷 1865 年 3 月 29 日恩格斯致朗格信题注；2026-12-28 检索凭证：马克思主义文库中文版）",
+      "first": "friedrich-lange",
+      "note": "朗格 1865 年著作；Die Arbeiterfrage",
+      "pool_key": "Arbeiterfrage"
+    },
+    {
+      "key": "De Dominio Divino",
+      "source": "De Dominio Divino",
+      "source_lang": "la",
+      "target": "《论神权》",
+      "basis": "学界汉译（威克里夫《论神权》；李自更《论威克里夫的宗教改革思想》，哲学中国网 2012，并称《论民权》为 De Civili Dominio；2026-12-28 检索凭证：哲学中国网）",
+      "first": "fitzralph",
+      "note": "威克里夫著作；约 1373 年起",
+      "pool_key": "De Dominio Divino"
+    },
+    {
+      "key": "De diversis quaestionibus octoginta tribus / De diversis quaestionibus",
+      "source": "De diversis quaestionibus octoginta tribus",
+      "source_lang": "la",
+      "target": "《八十三个问题汇编》",
+      "basis": "中译本（奥古斯丁《时间、恶与意志：问题汇编》，石敏敏译，中国社会科学出版社，2021，收《八十三个问题汇编》；2026-12-28 检索凭证：豆瓣读书／微信读书）",
+      "first": "augustine",
+      "note": "奥古斯丁著作；简称 De diversis quaestionibus；SEP 引 §9／§46／§48 属此篇",
+      "pool_key": "De diversis quaestionibus"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Source Incompatibilist Argument",
+      "tbx_keys": [
+        "source incompatibilist argument"
+      ],
+      "note": "与 TBX 既有条目同形（小写键）；来源不相容论论证"
+    },
+    {
+      "pool_key": "Spring and Autumn Annals",
+      "tbx_keys": [
+        "Chunqiu"
+      ],
+      "note": "《春秋》英译名；TBX 既有 Chunqiu 条 term 含别名 Spring and Autumn Annals"
+    },
+    {
+      "pool_key": "Zarathustra",
+      "tbx_keys": [
+        "Thus Spoke Zarathustra"
+      ],
+      "note": "尼采著作简称；TBX 全名条已存在（《苏鲁支语录》）"
+    },
+    {
+      "pool_key": "Basic Laws of Arithmetic",
+      "tbx_keys": [
+        "Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze"
+      ],
+      "note": "TBX 既有条目别名；弗雷格著作"
+    },
+    {
+      "pool_key": "Classical Incompatibilist Argument",
+      "tbx_keys": [
+        "classical incompatibilist argument"
+      ],
+      "note": "与 TBX 既有条目同形（小写键）；古典不相容论论证"
+    },
+    {
+      "pool_key": "De Generatione animalium",
+      "tbx_keys": [
+        "Generation of Animals"
+      ],
+      "note": "拉丁书名；对应 TBX 英文名条《论动物的生成》"
+    },
+    {
+      "pool_key": "De regimine",
+      "tbx_keys": [
+        "De regimine principum"
+      ],
+      "note": "简称；罗马的吉尔斯《论君主统治》全名条已存在"
+    },
+    {
+      "pool_key": "KrV",
+      "tbx_keys": [
+        "Critique of Pure Reason"
+      ],
+      "note": "缩写 KrV；康德《纯粹理性批判》"
+    },
+    {
+      "pool_key": "Meteor",
+      "tbx_keys": [
+        "Meteorology"
+      ],
+      "note": "缩写 Meteor.；亚里士多德《气象学》"
+    },
+    {
+      "pool_key": "Modern Introduction to Logic",
+      "tbx_keys": [
+        "A Modern Introduction to Logic"
+      ],
+      "note": "斯泰宾著作；TBX 全名条已存在（《逻辑学现代导论》）"
+    },
+    {
+      "pool_key": "Treatises",
+      "tbx_keys": [
+        "Two Treatises of Government"
+      ],
+      "note": "洛克《政府论》简称；TBX 全名条已存在"
+    },
+    {
+      "pool_key": "Confessio",
+      "tbx_keys": [
+        "Confessio philosophi"
+      ],
+      "note": "莱布尼茨《哲人自白》简称；TBX 全名条已存在"
+    },
+    {
+      "pool_key": "De Motu Animalium",
+      "tbx_keys": [
+        "De Motu Animalium"
+      ],
+      "note": "TBX 既有条目（《论动物的运动》）"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Ramsey Mark III",
+      "reason": "非书名：拉姆齐模型（经济学／V 函数设定，Ramsey 1928）"
+    },
+    {
+      "pool_key": "Rash",
+      "reason": "非书名：批判性思维教材案例名"
+    },
+    {
+      "pool_key": "Sachverhalte",
+      "reason": "非书名：德语哲学术语（事态），属术语层"
+    },
+    {
+      "pool_key": "Somn",
+      "reason": "缩写 Somn.，无上下文（De somniis／Somnium 等）；TBX 既有 De somniis 不唯一对应"
+    },
+    {
+      "pool_key": "Sp",
+      "reason": "非书名：道德现象学中的状态变量 Sp"
+    },
+    {
+      "pool_key": "SubstOrb",
+      "reason": "缩写 SubstOrb；伊本·鲁世德《论天球实体》等，无全称"
+    },
+    {
+      "pool_key": "Summa philosophiae naturalis",
+      "reason": "无通行汉译（保罗·威尼斯 1408 年著作；TBX 既有 Summa philosophiae 为十三世纪匿名著作，非本书）"
+    },
+    {
+      "pool_key": "TdU",
+      "reason": "缩写 TdU（伯利《论共相》Tractatus de universalibus 等），无全称"
+    },
+    {
+      "pool_key": "Transit",
+      "reason": "非书名：批判性思维教材案例名"
+    },
+    {
+      "pool_key": "Val",
+      "reason": "非书名：赋值／有效式集合记号 Val"
+    },
+    {
+      "pool_key": "Vernunft",
+      "reason": "非书名：德语术语“理性”"
+    },
+    {
+      "pool_key": "Voice from the South",
+      "reason": "无通行汉译（库珀 1892 年著作；仅见网页译名《来自南方的声音》，无中译本，未采）"
+    },
+    {
+      "pool_key": "Werke",
+      "reason": "泛称：文集／全集（Werke）"
+    },
+    {
+      "pool_key": "Wissen",
+      "reason": "非书名：德语术语“知识”"
+    },
+    {
+      "pool_key": "Women's Studies",
+      "reason": "刊名 Women's Studies（及学科名）；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Bew",
+      "reason": "非书名：哥德尔可证性谓词 Bew"
+    },
+    {
+      "pool_key": "Bourbon",
+      "reason": "非书名：道德责任案例名"
+    },
+    {
+      "pool_key": "Caesar",
+      "reason": "非书名：概念／人名示例（Frege）"
+    },
+    {
+      "pool_key": "Commentariolus",
+      "reason": "无通行汉译（哥白尼未刊手稿；中文维基作《短论》，未采）"
+    },
+    {
+      "pool_key": "Conversations",
+      "reason": "歧义／简称：阿伯拉尔 Collationes 等；TBX 仅有 Conversations (Fuller)"
+    },
+    {
+      "pool_key": "De vita",
+      "reason": "无通行汉译（斐奇诺 De vita libri tres；仅见硕士论文题《生命三书》与网页译名，未采）"
+    },
+    {
+      "pool_key": "Discours",
+      "reason": "歧义简称：科尔代穆瓦《Discours physique de la parole》等多部；TBX 无对应"
+    },
+    {
+      "pool_key": "Disputations",
+      "reason": "歧义：苏亚雷斯《形而上学论辩》、皮科《论辩集》等；TBX 仅有 Tusculan Disputations"
+    },
+    {
+      "pool_key": "Elenchos",
+      "reason": "刊名 Elenchos；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Entailment-T",
+      "reason": "非书名：真理制造者原则（Entailment-T）标记"
+    },
+    {
+      "pool_key": "Explorations in Feminist Ethics",
+      "reason": "无通行汉译（Cole & Coultrap-McQuin 编，Indiana University Press，1992）"
+    },
+    {
+      "pool_key": "Fields",
+      "reason": "非书名：范畴名 Fields（域范畴）"
+    },
+    {
+      "pool_key": "Fx",
+      "reason": "非书名：谓词变元 Fx"
+    },
+    {
+      "pool_key": "Giselda",
+      "reason": "非书名：想象抵抗思想实验案例名"
+    },
+    {
+      "pool_key": "Independence of Irrelevant Alternatives",
+      "reason": "非书名：社会选择条件（IIA）"
+    },
+    {
+      "pool_key": "Jian",
+      "reason": "非书名：卦名／术语（蹇、渐、兼）"
+    },
+    {
+      "pool_key": "Lebensphilosophie",
+      "reason": "非书名：德语术语（生命哲学）"
+    },
+    {
+      "pool_key": "LongPhys",
+      "reason": "缩写 LongPhys；伊本·鲁世德《物理学长注》，无全称"
+    },
+    {
+      "pool_key": "Main Research Question",
+      "reason": "非书名：节标题／提问标签"
+    },
+    {
+      "pool_key": "Multiple Districts Paradox",
+      "reason": "非书名：投票悖论名"
+    },
+    {
+      "pool_key": "Notae",
+      "reason": "缩写／无通行汉译（笛卡尔 Notae in programma quoddam；中文无定译）"
+    },
+    {
+      "pool_key": "Odes",
+      "reason": "歧义简称：《诗经》与贺拉斯《颂诗》；TBX 仅有 Shijing，不覆盖全部语境"
+    },
+    {
+      "pool_key": "Opera II",
+      "reason": "非书名：文集卷次（Petrizi Opera II）"
+    },
+    {
+      "pool_key": "Pacifist",
+      "reason": "非书名：非单调逻辑谓词"
+    },
+    {
+      "pool_key": "Paths and Havens",
+      "reason": "无通行汉译（苏赫拉瓦迪 al-Mashāriʿ wa-l-Muṭāraḥāt；未见中译名）"
+    },
+    {
+      "pool_key": "Permissibility",
+      "reason": "非书名：断言规范原则标签"
+    },
+    {
+      "pool_key": "Projective",
+      "reason": "非书名：颜色恒常性类型／依存语法类型"
+    },
+    {
+      "pool_key": "Prospectus",
+      "reason": "无通行汉译／简称（狄德罗《百科全书》Prospectus；中译选本未单列）"
+    },
+    {
+      "pool_key": "Quodlibeta",
+      "reason": "歧义：诸作者《自由论辩集》；TBX 仅有伊塔洛斯 Quaestiones quodlibetales 专条"
+    },
+    {
+      "pool_key": "Song",
+      "reason": "非书名：卦名“讼”"
+    },
+    {
+      "pool_key": "Spec",
+      "reason": "缩写 Spec.，无上下文；无全称"
+    },
+    {
+      "pool_key": "Tetsugaku",
+      "reason": "日文“哲学”／刊名，无上下文"
+    },
+    {
+      "pool_key": "Tianxia",
+      "reason": "非书名：汉语术语“天下”"
+    },
+    {
+      "pool_key": "Tractatus de indivisibilibus",
+      "reason": "无通行汉译（亚当·沃德姆著作；未见中译名）"
+    },
+    {
+      "pool_key": "Values and Intentions",
+      "reason": "无通行汉译（芬德利 1961 年著作；未见中译名）"
+    },
+    {
+      "pool_key": "Verifier",
+      "reason": "非书名：计算复杂性验证博弈角色"
+    },
+    {
+      "pool_key": "Verstand",
+      "reason": "非书名：德语术语“知性”"
+    },
+    {
+      "pool_key": "Villae",
+      "reason": "无通行汉译（德拉·波尔塔 1592 年农学著作；未见中译名）"
+    },
+    {
+      "pool_key": "Yuan",
+      "reason": "非书名：汉语术语（引／爰等）"
+    },
+    {
+      "pool_key": "Adili",
+      "reason": "非书名：斯瓦希里语德性（正义）；另有书名 Adili Na Nduguze"
+    },
+    {
+      "pool_key": "Aet",
+      "reason": "缩写 Aet.，无上下文（De aeternitate mundi 等）；无全称"
+    },
+    {
+      "pool_key": "Alternative Auxiliary Formula",
+      "reason": "非书名：逻辑公式标记"
+    },
+    {
+      "pool_key": "Antithesis",
+      "reason": "非书名：康德二律背反“反题”"
+    },
+    {
+      "pool_key": "Aq",
+      "reason": "非书名：相似关系记号 Aq"
+    },
+    {
+      "pool_key": "Askemata",
+      "reason": "无通行汉译（沙夫茨伯里私人笔记；中文文献作“训练”／《哲学的训练》，未定名）"
+    },
+    {
+      "pool_key": "Calligone",
+      "reason": "无通行汉译（赫尔德 1800 年著作 Kalligone；未见中译名）"
+    },
+    {
+      "pool_key": "Candidate",
+      "reason": "非书名：批判性思维教材案例名"
+    },
+    {
+      "pool_key": "Classical Extensional Mereology",
+      "reason": "非书名：理论名（经典外延分体论）"
+    },
+    {
+      "pool_key": "Commerce and Government",
+      "reason": "无通行汉译（孔狄亚克 1776 年著作；未见中译名）"
+    },
+    {
+      "pool_key": "Considerations",
+      "reason": "歧义简称：赫茨《Considerations》与密尔《Considerations on Representative Government》等"
+    },
+    {
+      "pool_key": "Das Allgemeine Brouillon",
+      "reason": "无通行汉译（诺瓦利斯笔记；中文译名分歧：《一般性构想》／《全面题材装订草稿》）"
+    }
+  ]
+}

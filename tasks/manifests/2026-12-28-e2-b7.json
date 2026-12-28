@@ -1,0 +1,512 @@
+{
+  "wave": "E2",
+  "batch": "b7",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b7）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "Le Livre du corps de policie / Corps de Policie",
+      "source": "Le Livre du corps de policie",
+      "source_lang": "fr",
+      "target": "《论政治体》（亦作“政治身体之书”）",
+      "basis": "通行汉译／中文版书名（克里斯蒂娜·德·皮桑《论政治体》，Forhan 英译本影印，中国政法大学出版社，2003，ISBN 9787562023425；2026-12-28 检索凭证：暨南大学图书馆／读书网）",
+      "first": "medieval-political",
+      "note": "皮桑政治著作",
+      "pool_key": "Corps de Policie"
+    },
+    {
+      "key": "De genio Socratis / On the Daemon of Socrates",
+      "source": "De genio Socratis",
+      "source_lang": "la",
+      "target": "《论苏格拉底的精灵》",
+      "basis": "通行汉译（澎湃新闻 2025-07-14《普鲁塔克与〈道德论丛〉》引作《论苏格拉底的精灵》（De genio Socratis）；席代岳译《道德论丛》，吉林出版集团，2015，全四卷；2026-12-28 检索凭证）",
+      "first": "plutarch",
+      "note": "普鲁塔克《道德论丛》篇目",
+      "pool_key": "De genio Socratis"
+    },
+    {
+      "key": "De hebdomadibus",
+      "source": "De hebdomadibus",
+      "source_lang": "la",
+      "target": "《从同一到同一》（亦作“同者相求”）",
+      "basis": "中译本（波爱修斯《神学论文集 哲学的慰藉》，荣震华译，商务印书馆，2012，ISBN 978-7-100-08971-5，题《从同一到同一》；王晓朝、陈越骅译《哲学的安慰》，大象出版社，2011，题《同者相求》；2026-12-28 检索凭证：cp.com.cn／豆瓣读书）",
+      "first": "bonaventure",
+      "note": "波爱修斯神学短论",
+      "pool_key": "De hebdomadibus"
+    },
+    {
+      "key": "De re publica / On the Commonwealth",
+      "source": "De re publica",
+      "source_lang": "la",
+      "target": "《论共和国》",
+      "basis": "中译本（西塞罗《论共和国》，王焕生译，上海人民出版社，2006，ISBN 7-208-05962-4；李寅译，译林出版社，2013／2023；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "ancient-political",
+      "note": "西塞罗政治著作",
+      "pool_key": "De re publica"
+    },
+    {
+      "key": "Fallacies",
+      "source": "Fallacies",
+      "source_lang": "en",
+      "target": "《谬误》",
+      "basis": "学界通行汉译（汉布林《谬误》，见武宏志《“非形式逻辑”与“论证逻辑”》（《延安大学学报》2000 年第 1 期）与劉桂標《論謬誤的分類架構》（2014）均引作《谬误》；无中文全译本；2026-12-28 检索凭证）",
+      "first": "argument",
+      "note": "汉布林 1970 年谬误论著作",
+      "pool_key": "Fallacies"
+    },
+    {
+      "key": "Xiang’er / 老子想爾注",
+      "source": "老子想爾注",
+      "source_lang": "zh-Hant",
+      "target": "《老子想尔注》",
+      "basis": "通行汉译／整理本（饶宗颐《老子想尔注校证》，上海古籍出版社，1991；中华书局（香港）2015 增订本；2026-12-28 检索凭证：北京大学医学图书馆馆藏／CiNii／Brill）",
+      "first": "laozi",
+      "note": "《老子》敦煌写本注疏",
+      "pool_key": "Xiang’er"
+    },
+    {
+      "key": "Almagest",
+      "source": "Μαθηματικὴ Σύνταξις",
+      "source_lang": "el",
+      "target": "《天文学大成》（亦作“至大论”）",
+      "basis": "通行汉译（无中文全译本；江晓原《泰山北斗〈至大论〉》（2007）述中文译名有《天文学大成》《至大论》等；邓可卉《希腊数理天文学溯源——托勒玫〈至大论〉比较研究》，山东教育出版社，2009；2026-12-28 检索凭证）",
+      "first": "albert-great",
+      "note": "托勒密天文学著作",
+      "pool_key": "Almagest"
+    },
+    {
+      "key": "De Memoria / On Memory",
+      "source": "Περὶ μνήμης καὶ ἀναμνήσεως",
+      "source_lang": "el",
+      "target": "《论记忆》",
+      "basis": "中译本（徐开来译《论记忆》，载苗力田主编《亚里士多德全集》第三卷，中国人民大学出版社，1992；2026-12-28 检索凭证：豆瓣阅读／QQ阅读）",
+      "first": "ancient-soul",
+      "note": "亚里士多德心理学短论",
+      "pool_key": "De Memoria"
+    },
+    {
+      "key": "De vulgari eloquentia",
+      "source": "De vulgari eloquentia",
+      "source_lang": "la",
+      "target": "《论俗语》",
+      "basis": "中译（但丁《论俗语》，柳辉译，《文艺理论译丛》1958 年第 3 期；缪灵珠译，收《缪灵珠美学译文集》第一卷，中国人民大学出版社；朱光潜《西方美学史》有节译；2026-12-28 检索凭证：SAGE《Dante in the Chinese context》／中文书目）",
+      "first": "dante",
+      "note": "但丁语言学著作",
+      "pool_key": "De vulgari eloquentia"
+    },
+    {
+      "key": "Encheiridion / Handbook",
+      "source": "Ἐγχειρίδιον",
+      "source_lang": "el",
+      "target": "《道德手册》（亦作“手册”）",
+      "basis": "中译本（爱比克泰德《论说集》附《道德手册》，王文华译，商务印书馆，2009，ISBN 978-7-100-05495-9；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）",
+      "first": "byzantine-philosophy",
+      "note": "爱比克泰德斯多亚伦理学纲要",
+      "pool_key": "Encheiridion"
+    },
+    {
+      "key": "Le Neveu de Rameau",
+      "source": "Le Neveu de Rameau",
+      "source_lang": "fr",
+      "target": "《拉摩的侄儿》",
+      "basis": "中译本（狄德罗《拉摩的侄儿》，江天骥译，商务印书馆，1981；袁树仁、吴达元译，上海译文出版社，2021；陆元昶译，重庆出版社，2007；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏）",
+      "first": "diderot.bio",
+      "note": "狄德罗哲理对话小说",
+      "pool_key": "Le Neveu de Rameau"
+    },
+    {
+      "key": "Music (al-Farabi)",
+      "source": "كتاب الموسيقى الكبير",
+      "source_lang": "ar",
+      "target": "《音乐大全》",
+      "basis": "中国学界通行汉译（法拉比《音乐大全》（Kitāb al-mūsīqā al-kabīr），见《法拉比〈音乐大全〉及其对中国音乐史研究的若干启发》（龙源期刊网）与百度百科“法拉比”条；无中文全译本；2026-12-28 检索凭证）",
+      "first": "al-farabi-logic",
+      "note": "法拉比音乐理论著作",
+      "pool_key": "Music"
+    },
+    {
+      "key": "Yamaka / Pairs",
+      "source": "Yamaka",
+      "source_lang": "pi",
+      "target": "《双论》",
+      "basis": "中译（郭哲彰译《双论》，《汉译南传大藏经》第 51–53 册，元亨寺妙林出版社，1996–1997；佛光大辞典“双论”条；2026-12-28 检索凭证：维基百科／汉译南传大藏经电子本）",
+      "first": "abhidharma",
+      "note": "南传上座部论藏典籍",
+      "pool_key": "Pairs"
+    },
+    {
+      "key": "Qi Wu Lun / 齊物論",
+      "source": "齊物論",
+      "source_lang": "zh-Hant",
+      "target": "《齐物论》",
+      "basis": "汉籍通行篇名（《庄子·内篇·齐物论》；郭庆藩《庄子集释》，王孝鱼点校，中华书局“新编诸子集成”本；ctext.org/zhuangzi 可查，2026-12-28 检索）",
+      "first": "chinese-mind",
+      "note": "《庄子》内篇第二",
+      "pool_key": "Qi Wu Lun"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "De legibus",
+      "tbx_keys": [
+        "De legibus / On the Laws"
+      ],
+      "note": "西塞罗《论法律》；TBX 既有条"
+    },
+    {
+      "pool_key": "Masters",
+      "tbx_keys": [
+        "Masters texts"
+      ],
+      "note": "语境指诸子（Masters）文本；TBX 既有条 Masters texts"
+    },
+    {
+      "pool_key": "Treasury of Higher Knowledge",
+      "tbx_keys": [
+        "Abhidharmakośa",
+        "Abhidharmakośabhāṣya"
+      ],
+      "note": "指世亲《俱舍论》颂与释论（AKBh）；TBX 两条既有条目"
+    },
+    {
+      "pool_key": "Weiji",
+      "tbx_keys": [
+        "weiji"
+      ],
+      "note": "卦名《未济》；TBX 既有条 weiji"
+    },
+    {
+      "pool_key": "Book of History",
+      "tbx_keys": [
+        "Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+      ],
+      "note": "《尚书》异名，归并至新建条目 Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+    },
+    {
+      "pool_key": "Doctrines",
+      "tbx_keys": [
+        "Maqāṣid al-Falāsifah"
+      ],
+      "note": "安萨里《哲学家的宗旨》（Maqāṣid al-falāsifa）简称；TBX 既有条"
+    },
+    {
+      "pool_key": "Elem",
+      "tbx_keys": [
+        "Elements of Theology"
+      ],
+      "note": "缩写 Elem. Theol.；普罗克洛斯《神学要素论》"
+    },
+    {
+      "pool_key": "Intentions of the Philosophers",
+      "tbx_keys": [
+        "Maqāṣid al-Falāsifah"
+      ],
+      "note": "安萨里《哲学家的宗旨》（Maqāṣid al-falāsifa）通行英译名；TBX 既有条"
+    },
+    {
+      "pool_key": "Jiji",
+      "tbx_keys": [
+        "jiji"
+      ],
+      "note": "卦名《既济》；TBX 既有条 jiji"
+    },
+    {
+      "pool_key": "Posterior",
+      "tbx_keys": [
+        "Posterior Analytics"
+      ],
+      "note": "语境为 Posterior Analytics 简称；亚里士多德《后分析篇》"
+    },
+    {
+      "pool_key": "Prm",
+      "tbx_keys": [
+        "Parmenides"
+      ],
+      "note": "缩写 Prm.；柏拉图《巴门尼德篇》"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "Code",
+      "reason": "边沁《宪法典》（Constitutional Code）简称；中译未核，留池"
+    },
+    {
+      "pool_key": "Col",
+      "reason": "缩写 Col.（普鲁塔克《驳科洛特斯》）；TBX 无既有条"
+    },
+    {
+      "pool_key": "Commentary on De Interpretatione",
+      "reason": "法拉比《论解释篇注》；中译未核，留池"
+    },
+    {
+      "pool_key": "De immortalitate animae",
+      "reason": "歧义：奥古斯丁与彭波那齐同名著作（1516 年《论灵魂不朽》）"
+    },
+    {
+      "pool_key": "De regimine christiano",
+      "reason": "维泰博的詹姆斯著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Defense",
+      "reason": "歧义：阿格里帕《辩护》、克拉克《辩护》、彭波那齐《答辩》等简称"
+    },
+    {
+      "pool_key": "Dist",
+      "reason": "缩写 Dist.；无上下文，待全名"
+    },
+    {
+      "pool_key": "Erkenntnislehre",
+      "reason": "施通普夫著作；中译未核，留池"
+    },
+    {
+      "pool_key": "God Some Conversations",
+      "reason": "赫尔德《上帝：若干对话》；中译未核，留池"
+    },
+    {
+      "pool_key": "Grundlegung einer Synonymik",
+      "reason": "莱因霍尔德著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Guilty",
+      "reason": "非书名：贝叶斯网示例布尔变量"
+    },
+    {
+      "pool_key": "Harmonics",
+      "reason": "歧义：阿尔库塔斯与托勒密均有《Harmonics》；亦为学科名"
+    },
+    {
+      "pool_key": "I-It",
+      "reason": "术语概念：布伯“我-它”关系（《我与你》），非书名"
+    },
+    {
+      "pool_key": "Igniter",
+      "reason": "非书名：因果模型示例变量"
+    },
+    {
+      "pool_key": "Introduction to Arithmetic",
+      "reason": "歧义：尼科马库斯《算术导论》与扬布利柯同名改写本"
+    },
+    {
+      "pool_key": "Jeopardy",
+      "reason": "非书名：美国电视问答节目"
+    },
+    {
+      "pool_key": "Judging",
+      "reason": "阿伦特《心智生活》第三卷（未完成）；中译未核，留池"
+    },
+    {
+      "pool_key": "Latin",
+      "reason": "非书名：语言名／形容词"
+    },
+    {
+      "pool_key": "Long",
+      "reason": "非书名：Dīgha（长部）英语简称／形容词"
+    },
+    {
+      "pool_key": "Miracles",
+      "reason": "路易斯著作；无中译本（雅歌《神蹟》系 The Grand Miracle，非同书），留池"
+    },
+    {
+      "pool_key": "Modal Axiom Schemas",
+      "reason": "非书名：模态逻辑术语（公理图式）"
+    },
+    {
+      "pool_key": "Probus",
+      "reason": "斐洛著作；中译未核，留池"
+    },
+    {
+      "pool_key": "QdU",
+      "reason": "缩写 QdU（Paul of Venice, Quaestio de universalibus）；中译未核"
+    },
+    {
+      "pool_key": "Revue scientifique",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "SIXTEEN",
+      "reason": "非书名：代数结构名（trilattice SIXTEEN_3）"
+    },
+    {
+      "pool_key": "Scott",
+      "reason": "非书名：德雷德·斯科特案／司各特（人名）"
+    },
+    {
+      "pool_key": "Sollen",
+      "reason": "德语术语（应然），非书名"
+    },
+    {
+      "pool_key": "Southern Journal of Philosophy",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Subtle",
+      "reason": "强调词（形容词），非书名"
+    },
+    {
+      "pool_key": "Temp",
+      "reason": "缩写 Temp.；无上下文，待全名"
+    },
+    {
+      "pool_key": "Aff Pecc Dig",
+      "reason": "缩写（Galen, De affectuum peccatorumque dignotione）；中译未核"
+    },
+    {
+      "pool_key": "American Philosophical Quarterly",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Bayesian",
+      "reason": "概念／形容词（贝叶斯式），非书名"
+    },
+    {
+      "pool_key": "Birth",
+      "reason": "非书名：元胞自动机状态词／期刊名／文章题名残片"
+    },
+    {
+      "pool_key": "Book",
+      "reason": "残片（The Book of Degrees／Seeker 之截断），非书名"
+    },
+    {
+      "pool_key": "CPhD",
+      "reason": "缩写（Corpus Philosophorum Danicorum Medii Aevi，丛书）；非书名"
+    },
+    {
+      "pool_key": "Cels",
+      "reason": "缩写 Cels.（奥利金《驳塞尔苏斯》）；中译未核"
+    },
+    {
+      "pool_key": "Commentary on the Sentences",
+      "reason": "多作者同名：阿奎那、波纳文图拉等《箴言录》评注；不归并"
+    },
+    {
+      "pool_key": "Competence-Sensitive Jury Theorem",
+      "reason": "非书名：社会认识论定理名"
+    },
+    {
+      "pool_key": "Concordia",
+      "reason": "莫利纳著作简称；中译未核，留池"
+    },
+    {
+      "pool_key": "Corr",
+      "reason": "缩写 Corr.（笛卡尔《通信集》）；待全名"
+    },
+    {
+      "pool_key": "De aeternitate",
+      "reason": "歧义：斐洛《论世界的永恒》与波爱修·达契亚同名；TBX 条 De aeternitate mundi 为后者"
+    },
+    {
+      "pool_key": "De arcanis aeternitatis",
+      "reason": "卡尔达诺著作；中译未核，留池"
+    },
+    {
+      "pool_key": "De logica",
+      "reason": "威克里夫著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Discernement",
+      "reason": "科尔代穆瓦著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Ecological Feminist Philosophies",
+      "reason": "Warren 编文集；中译未核，留池"
+    },
+    {
+      "pool_key": "Enquiries",
+      "reason": "休谟两篇《探究》合编本（Enquiries）；TBX 仅有人类理解研究条，不单指"
+    },
+    {
+      "pool_key": "Ethics of Pure Will",
+      "reason": "柯恩著作；中译未核，留池"
+    },
+    {
+      "pool_key": "Feminists Rethink the Self",
+      "reason": "Meyers 编文集；中译未核，留池"
+    },
+    {
+      "pool_key": "Fifth",
+      "reason": "非书名：贝多芬《第五交响曲》简称／章节序词"
+    },
+    {
+      "pool_key": "Glossae super Predicamenta",
+      "reason": "中世纪《范畴篇》注疏；中译未核，留池"
+    },
+    {
+      "pool_key": "Grazer Philosophische Studien",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Humor",
+      "reason": "弗洛伊德 1927 年短文，非独立著作"
+    },
+    {
+      "pool_key": "Ibn Rushd’s Metaphysics",
+      "reason": "阿威罗伊《形而上学》注疏（Genequand 英译本）；中译未核，留池"
+    },
+    {
+      "pool_key": "Indirectness",
+      "reason": "非书名：断言规范名（间接性）"
+    },
+    {
+      "pool_key": "Journal of Indian Philosophy",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Jus Post Bellum",
+      "reason": "非书名：正义战争理论术语（战后正义）"
+    },
+    {
+      "pool_key": "Ka",
+      "reason": "非书名：语言学变量／字词拆分"
+    },
+    {
+      "pool_key": "Kant-Studien",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Latinx",
+      "reason": "术语概念（拉丁裔），非书名"
+    },
+    {
+      "pool_key": "Lehrhaus",
+      "reason": "非书名：犹太成人教育机构／概念（Lehrhaus）"
+    },
+    {
+      "pool_key": "Manuscripts",
+      "reason": "泛称／残片（手稿），无上下文，非书名"
+    },
+    {
+      "pool_key": "Phil",
+      "reason": "缩写／篇名（洛采《近四十年来的哲学》），待全名"
+    },
+    {
+      "pool_key": "Philosophie als Analysis",
+      "reason": "恩格费尔专著；中译未核，留池"
+    },
+    {
+      "pool_key": "Player",
+      "reason": "非书名：游戏树图示变量（博弈方）"
+    },
+    {
+      "pool_key": "Popular Science Monthly",
+      "reason": "期刊；无通行汉译"
+    },
+    {
+      "pool_key": "Prinzipien der Mathematik",
+      "reason": "希尔伯特 1917/18 年未刊讲义；中译未核，留池"
+    },
+    {
+      "pool_key": "QE-",
+      "reason": "残片／缩写（QE-），无上下文"
+    },
+    {
+      "pool_key": "Qiwu",
+      "reason": "《齐物论》异写（Qiwu lun），与 Qi Wu Lun 同篇；避免重复，随该条归并"
+    },
+    {
+      "pool_key": "Quantificational Axiom Schemas",
+      "reason": "非书名：模态逻辑术语（量化公理图式）"
+    }
+  ]
+}

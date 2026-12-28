@@ -38,29 +38,29 @@ fn pool_new_candidates_have_layer_and_triage() {
         *triage.entry(tri.to_string()).or_insert(0) += 1;
     }
     assert_eq!(missing, 0, "new 候选缺 layer／triage");
-    assert_eq!(new_count, 56_689);
+    assert_eq!(new_count, 55_934);
     for (key, count) in [
         ("L1", 15_721),
         ("L2", 8_325),
-        ("L3", 19_730),
+        ("L3", 18_975),
         ("L4", 7_619),
         ("L5", 5_294),
     ] {
         assert_eq!(layers.get(key), Some(&count), "层 {key} 计数不符");
     }
     assert_eq!(layers.len(), 5);
-    assert_eq!(layers.values().sum::<usize>(), 56_689);
+    assert_eq!(layers.values().sum::<usize>(), 55_934);
     for (key, count) in [
         ("deferred", 42_070),
         ("done", 1_784),
         ("person_line", 8_663),
         ("q_layer", 22),
-        ("queued", 3_523),
+        ("queued", 2_768),
         ("registered", 349),
         ("work_line", 278),
     ] {
         assert_eq!(triage.get(key), Some(&count), "triage {key} 计数不符");
     }
     assert_eq!(triage.len(), 7);
-    assert_eq!(triage.values().sum::<usize>(), 56_689);
+    assert_eq!(triage.values().sum::<usize>(), 55_934);
 }

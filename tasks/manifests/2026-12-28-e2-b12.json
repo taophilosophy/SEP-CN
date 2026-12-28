@@ -1,0 +1,541 @@
+{
+  "wave": "E2",
+  "batch": "b12",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E2 L3 in_catalog 逐条回源裁定 → TBX 写库（b12）",
+  "adjudicated": 95,
+  "new_terms": [
+    {
+      "key": "Letter concerning Enthusiasm",
+      "source": "A Letter Concerning Enthusiasm",
+      "source_lang": "en",
+      "target": "《论宗教狂热》（亦译《论狂热，给×××勋爵的一封信》）",
+      "basis": "中译本（沙夫茨伯里《人、风俗、意见与时代之特征：沙夫茨伯里选集》，李斯译，武汉大学出版社，2010，作《论宗教狂热》；《论人、风俗、舆论和时代的特征》，董志刚译，上海三联书店，2018，作“论狂热，给×××勋爵的一封信”；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏）",
+      "first": "shaftesbury",
+      "note": "沙夫茨伯里《论宗教狂热》（Characteristics 首篇）",
+      "pool_key": "Letter concerning Enthusiasm"
+    },
+    {
+      "key": "Lucinde",
+      "source": "Lucinde",
+      "source_lang": "de",
+      "target": "《卢琴德》",
+      "basis": "中译本（弗里德里希·施莱格尔《卢琴德：一部小说》，张红军、罗晓军译，华夏出版社，2024；2026-12-28 检索凭证：中国外国文学网新书讯／北京大学医学图书馆馆藏）",
+      "first": "august-rehberg",
+      "note": "施莱格尔小说",
+      "pool_key": "Lucinde"
+    },
+    {
+      "key": "The Science of Mechanics / Die Mechanik in ihrer Entwicklung / Mechanics",
+      "source": "Die Mechanik in ihrer Entwicklung: Historisch-kritisch dargestellt",
+      "source_lang": "de",
+      "target": "《力学及其发展的批判历史概论》",
+      "basis": "中译本（恩斯特·马赫《力学及其发展的批判历史概论》，李醒民译，商务印书馆，2014；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）",
+      "first": "aristotle-text",
+      "note": "马赫著作简称；与 Popular Scientific Lectures 分列",
+      "pool_key": "Mechanics"
+    },
+    {
+      "key": "A Million Little Pieces / Million Little Pieces",
+      "source": "A Million Little Pieces",
+      "source_lang": "en",
+      "target": "《百万碎片》",
+      "basis": "中译本（詹姆斯·弗雷《百万碎片》，刘素云、张兢译，吉林文史出版社，2006；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "fiction",
+      "note": "詹姆斯·弗雷回忆录",
+      "pool_key": "Million Little Pieces"
+    },
+    {
+      "key": "My Philosophical Development",
+      "source": "My Philosophical Development",
+      "source_lang": "en",
+      "target": "《我的哲学的发展》",
+      "basis": "中译本（伯特兰·罗素《我的哲学的发展》，温锡增译，商务印书馆，1982／2001；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书）",
+      "first": "analysis",
+      "note": "罗素自传性哲学回顾",
+      "pool_key": "My Philosophical Development"
+    },
+    {
+      "key": "The Natural History of Religion / Natural History of Religion",
+      "source": "The Natural History of Religion",
+      "source_lang": "en",
+      "target": "《宗教的自然史》",
+      "basis": "中译本（大卫·休谟《宗教的自然史》，曾晓平译，商务印书馆，2017；徐晓宏译，上海人民出版社，2003；2026-12-28 检索凭证：商务印书馆汉译世界学术名著丛书书目／豆瓣读书）",
+      "first": "atheism-agnosticism",
+      "note": "休谟著作",
+      "pool_key": "Natural History of Religion"
+    },
+    {
+      "key": "Ocean Seal Diagram / Hwaŏm ilsŭng pŏpgyedo / 華嚴一乘法界圖",
+      "source": "華嚴一乘法界圖",
+      "source_lang": "zh-Hant",
+      "target": "《华严一乘法界图》（亦名《海印图》）",
+      "basis": "汉文原典（新罗义湘《华严一乘法界图》，又名《海印图》，大正藏 T1887A；2026-12-28 检索凭证：CBETA 线上阅读）",
+      "first": "korean-philosophy",
+      "note": "义湘著作；原名《华严一乘法界图》",
+      "pool_key": "Ocean Seal Diagram"
+    },
+    {
+      "key": "Oeconomicus",
+      "source": "Οἰκονομικός",
+      "source_lang": "el",
+      "target": "《经济论》",
+      "basis": "中译本（色诺芬《经济论 雅典的收入》，张伯健、陆大年译，商务印书馆，1961／2009；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书）",
+      "first": "aristotelianism-renaissance",
+      "note": "色诺芬著作",
+      "pool_key": "Oeconomicus"
+    },
+    {
+      "key": "Parerga and Paralipomena",
+      "source": "Parerga und Paralipomena",
+      "source_lang": "de",
+      "target": "《附录和补遗》",
+      "basis": "中译本（叔本华《附录和补遗》，韦启昌译，上海人民出版社，2019／2020；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "creativity",
+      "note": "叔本华著作",
+      "pool_key": "Parerga and Paralipomena"
+    },
+    {
+      "key": "Popular Scientific Lectures",
+      "source": "Populär-wissenschaftliche Vorlesungen",
+      "source_lang": "de",
+      "target": "《科学与哲学讲演录》",
+      "basis": "中译本（恩斯特·马赫《科学与哲学讲演录》，庞晓光、李醒民译，商务印书馆，2013；2026-12-28 检索凭证：商务印书馆／缺书网书目）",
+      "first": "ernst-mach",
+      "note": "马赫讲演集；英译本题 Popular Scientific Lectures",
+      "pool_key": "Popular Scientific Lectures"
+    },
+    {
+      "key": "Principles of Geology",
+      "source": "Principles of Geology",
+      "source_lang": "en",
+      "target": "《地质学原理》",
+      "basis": "中译本（莱伊尔《地质学原理》，徐韦曼译，科学出版社，1959／1960；北京大学出版社，2008；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中国矿物岩石地球化学学会）",
+      "first": "darwinism",
+      "note": "莱伊尔著作",
+      "pool_key": "Principles of Geology"
+    },
+    {
+      "key": "Problemata",
+      "source": "Προβλήματα",
+      "source_lang": "el",
+      "target": "《问题集》",
+      "basis": "中译本（《亚里士多德全集》第六卷，苗力田主编，中国人民大学出版社，1990／2016，收托名亚里士多德《问题集》；2026-12-28 检索凭证：豆瓣阅读／微信读书书目）",
+      "first": "bessarion",
+      "note": "托名亚里士多德《问题集》",
+      "pool_key": "Problemata"
+    },
+    {
+      "key": "Song of Songs",
+      "source": "שיר השירים",
+      "source_lang": "he",
+      "target": "《雅歌》",
+      "basis": "圣经通行卷名（《旧约·雅歌》，和合本作《雅歌》，天主教思高本同；2026-12-28 检索凭证：中文维基“圣经汉语译本用语对照表”／圣经和合本）",
+      "first": "arabic-islamic-judaic",
+      "note": "《圣经·旧约》诗歌书卷",
+      "pool_key": "Song of Songs"
+    },
+    {
+      "key": "Substanzbegriff und Funktionsbegriff",
+      "source": "Substanzbegriff und Funktionsbegriff",
+      "source_lang": "de",
+      "target": "《实体与功能》（亦译《实体与功能和爱因斯坦的相对论》）",
+      "basis": "中译本（恩斯特·卡西尔《实体与功能和爱因斯坦的相对论》，李艳会译，湖北科学技术出版社，2016；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中图网）",
+      "first": "analysis",
+      "note": "卡西尔著作；中译本含相对论补篇",
+      "pool_key": "Substanzbegriff und Funktionsbegriff"
+    },
+    {
+      "key": "Suda",
+      "source": "Σοῦδα",
+      "source_lang": "el",
+      "target": "《苏达辞书》",
+      "basis": "学界通行汉译名（10 世纪拜占庭百科全书式辞书《苏达辞书》；2026-12-28 检索凭证：中文维基／上海三联书店 2023 年影印本）",
+      "first": "archytas",
+      "note": "拜占庭辞书",
+      "pool_key": "Suda"
+    },
+    {
+      "key": "Symbolic Exchange and Death",
+      "source": "L’échange symbolique et la mort",
+      "source_lang": "fr",
+      "target": "《象征交换与死亡》",
+      "basis": "中译本（让·鲍德里亚《象征交换与死亡》，车槿山译，译林出版社，2006／2012；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书）",
+      "first": "baudrillard",
+      "note": "鲍德里亚著作",
+      "pool_key": "Symbolic Exchange and Death"
+    },
+    {
+      "key": "Works and Days",
+      "source": "Ἔργα καὶ Ἡμέραι",
+      "source_lang": "el",
+      "target": "《工作与时日》",
+      "basis": "中译本（赫西俄德《工作与时日 神谱》，张竹明、蒋平译，商务印书馆，1991／2009；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书）",
+      "first": "ancient-political",
+      "note": "赫西俄德长诗",
+      "pool_key": "Works and Days"
+    },
+    {
+      "key": "Birds",
+      "source": "Ὄρνιθες",
+      "source_lang": "el",
+      "target": "《鸟》",
+      "basis": "中译本（阿里斯托芬《鸟》，杨宪益译，上海人民出版社《阿里斯托芬喜剧集》，2020；罗念生译，人民文学出版社《阿里斯托芬喜剧集》，1954；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣阅读）",
+      "first": "plato-aesthetics",
+      "note": "阿里斯托芬喜剧",
+      "pool_key": "Birds"
+    },
+    {
+      "key": "Bodies that Matter",
+      "source": "Bodies that Matter",
+      "source_lang": "en",
+      "target": "《身体之重》",
+      "basis": "中译本（朱迪斯·巴特勒《身体之重：论“性别”的话语界限》，李钧鹏译，上海三联书店，2011；2026-12-28 检索凭证：豆瓣读书／百度百科）",
+      "first": "boundary",
+      "note": "巴特勒著作",
+      "pool_key": "Bodies that Matter"
+    },
+    {
+      "key": "Climate and Culture / Fūdo / 風土",
+      "source": "風土",
+      "source_lang": "ja",
+      "target": "《风土》",
+      "basis": "中译本（和辻哲郎《风土》，陈力卫译，商务印书馆，2006／2020；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书）",
+      "first": "watsuji-tetsuro",
+      "note": "和辻哲郎著作；原名《風土》",
+      "pool_key": "Climate and Culture"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Logische Syntax der Sprache",
+      "tbx_keys": [
+        "The Logical Syntax of Language"
+      ],
+      "note": "德语原著；TBX 既有条《语言的逻辑句法》（英译本名 The Logical Syntax of Language）"
+    },
+    {
+      "pool_key": "Mathematical Analysis of Logic",
+      "tbx_keys": [
+        "The Mathematical Analysis of Logic"
+      ],
+      "note": "布尔著作；TBX 既有条《逻辑的数学分析》"
+    },
+    {
+      "pool_key": "Summaries of Logic",
+      "tbx_keys": [
+        "Tractatus (Summule logicales)"
+      ],
+      "note": "彼得·西班牙《逻辑纲要》（Summulae logicales）；TBX 既有条"
+    },
+    {
+      "pool_key": "Twenty Verses Commentary",
+      "tbx_keys": [
+        "Viṃśikā"
+      ],
+      "note": "世亲《唯识二十论》（玄奘译，含释论）；TBX 既有条"
+    },
+    {
+      "pool_key": "Adieux",
+      "tbx_keys": [
+        "Adieux: A Farewell to Sartre"
+      ],
+      "note": "波伏瓦著作；TBX 既有条《告别的仪式》"
+    },
+    {
+      "pool_key": "Begr",
+      "tbx_keys": [
+        "Begriffsschrift"
+      ],
+      "note": "缩写 Begr.；弗雷格《概念文字》；TBX 既有条"
+    },
+    {
+      "pool_key": "Book of Demonstration",
+      "tbx_keys": [
+        "Kitāb al-burhān"
+      ],
+      "note": "法拉比《证明书》；TBX 既有条"
+    },
+    {
+      "pool_key": "Cael",
+      "tbx_keys": [
+        "On the Heavens"
+      ],
+      "note": "缩写 Cael.；亚里士多德《论天》；TBX 既有条"
+    },
+    {
+      "pool_key": "Classic of Documents",
+      "tbx_keys": [
+        "Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+      ],
+      "note": "《尚书》异名，归并至新建条目 Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+    }
+  ],
+  "deferred": [
+    {
+      "pool_key": "LImp",
+      "reason": "非书名：三元条件逻辑系统 LImp（Olkhovikov 2002），非著作"
+    },
+    {
+      "pool_key": "Letter to Anebo",
+      "reason": "波菲利佚作（残篇）；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Life of Archytas",
+      "reason": "阿里斯托克塞诺斯佚作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Local Quantum Physics",
+      "reason": "哈格著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Man and People",
+      "reason": "奥尔特加著作（El hombre y la gente）；中译未核，留池"
+    },
+    {
+      "pool_key": "Manasseth Ben Israel",
+      "reason": "玛格丽特·费尔小册子（1656）；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Mary Parker Follett",
+      "reason": "人名（管理学家玛丽·帕克·福莱特），非书名"
+    },
+    {
+      "pool_key": "Merkmale",
+      "reason": "德语术语（标记／特征），非书名"
+    },
+    {
+      "pool_key": "Methodenstreit",
+      "reason": "德语术语（方法论之争），非书名"
+    },
+    {
+      "pool_key": "Nat",
+      "reason": "缩写（老普林尼《自然史》Naturalis historia）；TBX 仅概念条 natural history，未按书名另立"
+    },
+    {
+      "pool_key": "Non-originalism",
+      "reason": "法学解释立场名（非原旨主义），非书名"
+    },
+    {
+      "pool_key": "Pacific Philosophical Quarterly",
+      "reason": "期刊名；无通行汉译，留池"
+    },
+    {
+      "pool_key": "ParaParv",
+      "reason": "缩写（阿威罗伊《自然短篇集释义》Paraphrasis Parva Naturalia）；待全名，留池"
+    },
+    {
+      "pool_key": "Parallel Distributed Processing",
+      "reason": "鲁梅尔哈特与麦克莱兰著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Parts of Classes",
+      "reason": "大卫·刘易斯著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Philokalia",
+      "reason": "奥利金选集；与东正教《慕善集》同名异书；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Pimander",
+      "reason": "歧义：斐奇诺拉丁译名多指整部《赫耳墨斯秘籍》，亦指首篇《珀伊曼德热斯》；中译名不一，留池"
+    },
+    {
+      "pool_key": "Possibility and Actuality",
+      "reason": "哈特曼著作；尚无中译本（中文介绍或作《可能性与现实性》），中译未核，留池"
+    },
+    {
+      "pool_key": "Predominance",
+      "reason": "非书名：阿那克萨戈拉学说（优势论）"
+    },
+    {
+      "pool_key": "Pretense",
+      "reason": "非书名：虚构情感反应理论概念（假装）"
+    },
+    {
+      "pool_key": "Prolegomena to Ethics",
+      "reason": "格林著作；中译未核（尚无中译本），留池"
+    },
+    {
+      "pool_key": "Proportion",
+      "reason": "法拉比逻辑论文简题（[Proportion]）；非独立通行书名，中译未核"
+    },
+    {
+      "pool_key": "Propositional Axiom Schemas",
+      "reason": "非书名：命题公理图式（逻辑论题名）"
+    },
+    {
+      "pool_key": "Psycho",
+      "reason": "希区柯克电影，非书名"
+    },
+    {
+      "pool_key": "QMet",
+      "reason": "缩写（Radulphus Brito《形而上学问题集》Quaestiones super libros Metaphysicae）；待全名，留池"
+    },
+    {
+      "pool_key": "Questiones",
+      "reason": "泛称（格罗斯泰斯特《物理学问题集》等）；非单一书名"
+    },
+    {
+      "pool_key": "Quodlibets",
+      "reason": "歧义／泛称（戈弗雷《自由论题》等；TBX 既有 Quodlibets(奥卡姆) 非本义）"
+    },
+    {
+      "pool_key": "Rain",
+      "reason": "非书名：贝叶斯网络变量名 Rain"
+    },
+    {
+      "pool_key": "Recht",
+      "reason": "德语术语（法／权利），非书名"
+    },
+    {
+      "pool_key": "Reconsidering Logical Positivism",
+      "reason": "弗里德曼著作；尚无中译本，无通行汉译，留池"
+    },
+    {
+      "pool_key": "Recursive Function Paradigm",
+      "reason": "非书名：信息哲学计算范式名"
+    },
+    {
+      "pool_key": "Regulae Caelestis Iuris",
+      "reason": "阿兰·德·里尔著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Relajientos",
+      "reason": "非书名：墨西哥存在主义概念（relajiento 复数；TBX 已有概念条 relajiento）"
+    },
+    {
+      "pool_key": "Respekt",
+      "reason": "德语术语（尊敬／敬畏），非书名"
+    },
+    {
+      "pool_key": "Review of Metaphysics",
+      "reason": "期刊名；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Rule of the Solitary",
+      "reason": "伊本·巴哲著作（Tadbīr al-mutawaḥḥid）；中译未核（尚无中译本），留池"
+    },
+    {
+      "pool_key": "Schriften",
+      "reason": "德语“著作／文集”泛称（如 Adorno Gesammelte Schriften），非独立书名"
+    },
+    {
+      "pool_key": "Sect",
+      "reason": "非书名：缩写 Sect.（节）"
+    },
+    {
+      "pool_key": "Sophisticated Bayesian learning",
+      "reason": "非书名：博弈论学习模型名"
+    },
+    {
+      "pool_key": "Spectator",
+      "reason": "期刊名 The Spectator（艾迪生、斯蒂尔）；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Spin-Cycle",
+      "reason": "康德 1754 年论文别称（地球自转周期）；非独立书名，中译未核"
+    },
+    {
+      "pool_key": "Strong Reasons Necessity",
+      "reason": "非书名：实践理性原则名"
+    },
+    {
+      "pool_key": "Surrogative Reasoning Condition",
+      "reason": "非书名：科学表征理论条件名"
+    },
+    {
+      "pool_key": "Symbol Manipulation Paradigm",
+      "reason": "非书名：信息哲学范式名"
+    },
+    {
+      "pool_key": "Tatsache",
+      "reason": "德语术语（事实），非书名"
+    },
+    {
+      "pool_key": "Thetis",
+      "reason": "非书名：语言学例句中的人名"
+    },
+    {
+      "pool_key": "Tonghak",
+      "reason": "非书名：朝鲜东学（宗教运动；TBX 已有术语条 Tonghak(東學)）"
+    },
+    {
+      "pool_key": "Treatise on Consequences",
+      "reason": "布里丹著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Trolley",
+      "reason": "非书名：思想实验名（TBX 已有 Trolley Problem）"
+    },
+    {
+      "pool_key": "Vermischter Schriften II",
+      "reason": "莱因霍尔德《杂文集》第二卷；中译未核，留池"
+    },
+    {
+      "pool_key": "Women and Moral Theory",
+      "reason": "基泰与迈耶斯编文集；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Affatus",
+      "reason": "非书名：卢尔术语（第六感官／言说能力）"
+    },
+    {
+      "pool_key": "Ancient Japanese Culture",
+      "reason": "和辻哲郎《日本古代文化》（Nihon kodai bunka）；中译未核，留池"
+    },
+    {
+      "pool_key": "Anne",
+      "reason": "非书名：逻辑例句中的人名"
+    },
+    {
+      "pool_key": "Anschluss",
+      "reason": "非书名：历史事件（德奥合并）"
+    },
+    {
+      "pool_key": "Antidote",
+      "reason": "亨利·莫尔《祛除无神论之良药》简称；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Athanasia",
+      "reason": "波尔查诺著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "Atomlehre",
+      "reason": "费希纳著作；无通行汉译，留池"
+    },
+    {
+      "pool_key": "BReal",
+      "reason": "缩写（罗素文献简写）；待全名"
+    },
+    {
+      "pool_key": "Bad Company problem",
+      "reason": "非书名：哲学问题名"
+    },
+    {
+      "pool_key": "Bars",
+      "reason": "非书名：逻辑／信息论记号"
+    },
+    {
+      "pool_key": "Best Test Theory",
+      "reason": "非书名：理论名"
+    },
+    {
+      "pool_key": "Best-Relative-to",
+      "reason": "非书名：后果化理论术语（施罗德）"
+    },
+    {
+      "pool_key": "Centro",
+      "reason": "非书名：机构名（Centro de Estudios Filosóficos 等）"
+    },
+    {
+      "pool_key": "Chapters",
+      "reason": "非书名：泛称“章节”"
+    },
+    {
+      "pool_key": "Characterization",
+      "reason": "非书名：人格同一性理论术语（刻画）"
+    }
+  ]
+}

@@ -819,6 +819,14 @@
 | Anti-Oedipus | L’Anti-Œdipe : Capitalisme et schizophrénie 1 | 《反俄狄浦斯：资本主义与精神分裂（卷一）》 | deleuze | 中译本（德勒兹、加塔利《反俄狄浦斯：资本主义与精神分裂（卷一）》，夏莹译，南京大学出版社；2026-12-28 检索凭证：中文维基百科／LexLib） | 2026-12-28 |
 | Aesthetica | Aesthetica | 《美学》 | 18thGerman-preKant | 中译本（鲍姆加登《美学》，简明、王旭晓译，文化艺术出版社，1987；2026-12-28 检索凭证：《文艺研究》引文／华中师大学报引文） | 2026-12-28 |
 | Antigone | Ἀντιγόνη | 《安提戈涅》 | aristotle-aesthetics | 中译本（索福克勒斯《安提戈涅》，罗念生译，《索福克勒斯悲剧集》，上海人民出版社，2020；2026-12-28 检索凭证：对外经贸大学馆藏／豆瓣阅读） | 2026-12-28 |
+| Almagest | Μαθηματικὴ Σύνταξις | 《天文学大成》（亦作“至大论”） | albert-great | 通行汉译（无中文全译本；江晓原《泰山北斗〈至大论〉》（2007）述中文译名有《天文学大成》《至大论》等；邓可卉《希腊数理天文学溯源——托勒玫〈至大论〉比较研究》，山东教育出版社，2009；2026-12-28 检索凭证） | 2026-12-28 |
+| Aeneid / Aeneis | Aeneis | 《埃涅阿斯纪》 | aesthetics-18th-french | 中译本（维吉尔《埃涅阿斯纪》，杨周翰译，人民文学出版社，1984；2000 年重印；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| Arbeiterfrage / Die Arbeiterfrage | Die Arbeiterfrage. Ihre Bedeutung für Gegenwart und Zukunft | 《工人问题》（全译《工人问题对现在和将来的意义》） | friedrich-lange | 中译名（弗·阿·朗格《工人问题对现在和将来的意义》，《马克思恩格斯全集》第 31 卷 1865 年 3 月 29 日恩格斯致朗格信题注；2026-12-28 检索凭证：马克思主义文库中文版） | 2026-12-28 |
+| American Economic Review | American Economic Review | 《美国经济评论》 | economics | 期刊通行汉译（美国经济学会主办期刊，中文维基百科、上海交通大学图书馆期刊目录及 PubMed 中文期刊介绍均作《美国经济评论》；2026-12-28 检索凭证） | 2026-12-28 |
+| Attainment of Happiness | تحصيل السعادة | 《获得幸福》 | al-farabi-metaphysics | 中译本（阿尔法拉比《获得幸福》，程志敏译，收于《柏拉图的哲学》，华东师范大学出版社，2006／2010，阿尔法拉比集；2026-12-28 检索凭证：中国外国文学网“经典与解释”阿尔法拉比集书目） | 2026-12-28 |
+| An Essay on Man / Essay on Man | An Essay on Man | 《论人》（亦译《天伦诗》） | beardsley-aesthetics | 中译本（亚历山大·蒲柏《论人》，李家真译注，商务印书馆，2022，汉译世界文学名著丛书；另有李提摩太、任廷旭合译《天伦诗》，1898；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
+| A Fragment on Government / Fragment on Government | A Fragment on Government | 《政府片论》 | bentham | 中译本（边沁《政府片论》，沈叔平等译，商务印书馆汉译世界学术名著丛书，1995；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
+| A Million Little Pieces / Million Little Pieces | A Million Little Pieces | 《百万碎片》 | fiction | 中译本（詹姆斯·弗雷《百万碎片》，刘素云、张兢译，吉林文史出版社，2006；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
 
 ## B
 
@@ -1099,6 +1107,11 @@
 | backward causation | backward causation | 逆向因果 | causation-backwards | 篇中“The notion of backward causation”；WebSearch 核证 2026-12-10（中国人民大学佛教与宗教学理论研究所刊文《一种古典的逆向因果关系理论》作“逆向因果关系”） | 2026-12-10 |
 | bilking argument | bilking argument | 挫败论证 | causation-backwards | 布莱克 1956 提出；WebSearch 核证 2026-12-10（同上刊文作“挫败论据”，腾讯新闻科普译文作“欺骗论证”），取“挫败论证” | 2026-12-10 |
 | Bergsonism | Le Bergsonisme | 《柏格森主义》 | bergson | 中译本（吉尔·德勒兹《柏格森主义》，张宇凌、关群德译，社会科学文献出版社，2002，收入《康德与柏格森解读》下编；2026-12-28 检索凭证：读书网） | 2026-12-28 |
+| Baopuzi / 抱樸子 | 抱樸子 | 《抱朴子》 | chinese-phil-medicine | 汉籍通行书名（东晋葛洪《抱朴子》，分内篇二十篇、外篇五十篇；王明《抱朴子内篇校释》，中华书局，1985；2026-12-28 检索凭证：百度百科／中华书局书目） | 2026-12-28 |
+| Book of Religion / Kitāb al-Milla | كتاب الملة | 《宗教书》 | al-farabi-soc-rel | 中译本（阿尔法拉比《宗教书》，收入《政治制度与政治箴言》，程志敏、周玲、郑兴凤译，华夏出版社，2019；2026-12-28 检索凭证：豆瓣读书／中国社会科学院古典学研究网） | 2026-12-28 |
+| Busiris | Βούσιρις | 《布希里斯》 | archytas | 中文学术译注（伊索克拉底《布希里斯》，李永斌译注，收入《古典学评论》第 1 辑，上海三联书店，2015；2026-12-28 检索凭证：古典文明网） | 2026-12-28 |
+| Birds | Ὄρνιθες | 《鸟》 | plato-aesthetics | 中译本（阿里斯托芬《鸟》，杨宪益译，上海人民出版社《阿里斯托芬喜剧集》，2020；罗念生译，人民文学出版社《阿里斯托芬喜剧集》，1954；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣阅读） | 2026-12-28 |
+| Bodies that Matter | Bodies that Matter | 《身体之重》 | boundary | 中译本（朱迪斯·巴特勒《身体之重：论“性别”的话语界限》，李钧鹏译，上海三联书店，2011；2026-12-28 检索凭证：豆瓣读书／百度百科） | 2026-12-28 |
 
 ## C
 
@@ -2113,6 +2126,11 @@
 | Cur Deus Homo | Cur Deus Homo | 《上帝何以化身为人》 | anselm | 中译本（安瑟伦《信仰寻求理解：安瑟伦著作选集》，溥林译，中国人民大学出版社，2005，收录《上帝何以化身为人》；2026-12-28 检索凭证：读书网／豆瓣书评） | 2026-12-28 |
 | Clouds | Νεφέλαι | 《云》 | diodorus-cronus | 中译本（阿里斯托芬《云》，罗念生译，收入《阿里斯托芬喜剧集》，上海人民出版社，2020；2026-12-28 检索凭证） | 2026-12-28 |
 | Concluding Unscientific Postscript | Afsluttende uvidenskabelig Efterskrift | 《最后的、非科学性的附言》 | doxastic-voluntarism | 中译本（克尔凯郭尔《最后的、非科学性的附言》，中国社会科学出版社《克尔凯郭尔文集》，2017；2026-12-28 检索凭证：中国社会科学文库） | 2026-12-28 |
+| Course of Positive Philosophy | Cours de philosophie positive | 《实证哲学教程》 | comte | 学界通行汉译（奥古斯特·孔德《实证哲学教程》，六卷，1830–1842；张庆熊《从“社会物理学”到“人性宗教的社会学”》（《哲学分析》2023 年第 5 期）与中文维基百科均作《实证哲学教程》；2026-12-28 检索凭证：复旦大学马克思主义学院／中文维基百科） | 2026-12-28 |
+| Characteristics of Men, Manners, Opinions, Times / Characteristics | Characteristics of Men, Manners, Opinions, Times | 《论人、风俗、舆论和时代的特征》（亦作《人、风俗、意见与时代之特征》） | aesthetics-18th-british | 中译本（夏夫兹博里《论人、风俗、舆论和时代的特征》，董志刚译，上海三联书店，2018；另有李斯译《人、风俗、意见与时代之特征：沙夫茨伯里选集》，武汉大学出版社，2010；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
+| Christianity or Europe / Die Christenheit oder Europa | Die Christenheit oder Europa | 《基督世界或欧洲》（亦译《基督教或欧洲》） | novalis | 中译本（诺瓦利斯《基督世界或欧洲》，林克译，收于《夜颂中的革命和宗教：诺瓦利斯选集卷一》，华夏出版社，2007；2026-12-28 检索凭证：豆瓣读书／百度百科） | 2026-12-28 |
+| Confucius Sinarum Philosophus | Confucius Sinarum Philosophus | 《中国哲学家孔夫子》 | comparphil-chiwes | 中译本（柏应理等著，梅谦立、张西平主编《中国哲学家孔夫子》，大象出版社，2021，四卷本；2026-12-28 检索凭证：中华读书报 2021-07-14／《国际汉学》2021 年第 2 期） | 2026-12-28 |
+| Climate and Culture / Fūdo / 風土 | 風土 | 《风土》 | watsuji-tetsuro | 中译本（和辻哲郎《风土》，陈力卫译，商务印书馆，2006／2020；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
 
 ## D
 
@@ -2661,6 +2679,33 @@
 | Dialogues concerning Natural Religion | Dialogues concerning Natural Religion | 《自然宗教对话录》 | bayle | 中译本（大卫·休谟《自然宗教对话录》，陈修斋、曹棉之译，郑之骧校，商务印书馆汉译世界学术名著丛书，1962 初版；2026-12-28 检索凭证：cp.com.cn／对外经贸大学馆藏） | 2026-12-28 |
 | Dialectics of Nature | Dialektik der Natur | 《自然辩证法》 | engels | 中译通行（恩格斯《自然辩证法》，中央编译局译《马克思恩格斯全集》中文第二版第 26 卷／人民出版社单行本；曹葆华等译本；2026-12-28 检索凭证：马克思主义研究网） | 2026-12-28 |
 | De l’Esprit | De l’esprit | 《论精神》 | diderot.bio | 中译本（爱尔维修《论精神》，杨伯恺译，上海人民出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏） | 2026-12-28 |
+| De genio Socratis / On the Daemon of Socrates | De genio Socratis | 《论苏格拉底的精灵》 | plutarch | 通行汉译（澎湃新闻 2025-07-14《普鲁塔克与〈道德论丛〉》引作《论苏格拉底的精灵》（De genio Socratis）；席代岳译《道德论丛》，吉林出版集团，2015，全四卷；2026-12-28 检索凭证） | 2026-12-28 |
+| De hebdomadibus | De hebdomadibus | 《从同一到同一》（亦作“同者相求”） | bonaventure | 中译本（波爱修斯《神学论文集 哲学的慰藉》，荣震华译，商务印书馆，2012，ISBN 978-7-100-08971-5，题《从同一到同一》；王晓朝、陈越骅译《哲学的安慰》，大象出版社，2011，题《同者相求》；2026-12-28 检索凭证：cp.com.cn／豆瓣读书） | 2026-12-28 |
+| De re publica / On the Commonwealth | De re publica | 《论共和国》 | ancient-political | 中译本（西塞罗《论共和国》，王焕生译，上海人民出版社，2006，ISBN 7-208-05962-4；李寅译，译林出版社，2013／2023；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| De Memoria / On Memory | Περὶ μνήμης καὶ ἀναμνήσεως | 《论记忆》 | ancient-soul | 中译本（徐开来译《论记忆》，载苗力田主编《亚里士多德全集》第三卷，中国人民大学出版社，1992；2026-12-28 检索凭证：豆瓣阅读／QQ阅读） | 2026-12-28 |
+| De vulgari eloquentia | De vulgari eloquentia | 《论俗语》 | dante | 中译（但丁《论俗语》，柳辉译，《文艺理论译丛》1958 年第 3 期；缪灵珠译，收《缪灵珠美学译文集》第一卷，中国人民大学出版社；朱光潜《西方美学史》有节译；2026-12-28 检索凭证：SAGE《Dante in the Chinese context》／中文书目） | 2026-12-28 |
+| Daybreak / Morgenröte | Morgenröte. Gedanken über die moralischen Vorurteile | 《朝霞》（亦作“朝霞：关于道德偏见的思考”） | nietzsche-life-works | 中译本（尼采《朝霞》，田立年译，华东师范大学出版社，2007；上海人民出版社，2020；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| De quantitate animae | De quantitate animae | 《论灵魂的伟大》 | augustine | 中译本（奥古斯丁《论灵魂的伟大》，石敏敏、汪聂才译，中国社会科学出版社，2019，与《驳学园派》《论灵魂不朽》合刊；2026-12-28 检索凭证：三民网路书店／读书网） | 2026-12-28 |
+| Dioptrics / La Dioptrique | La Dioptrique | 《折光学》（亦作“屈光学”） | descartes | 学界通行汉译（笛卡尔《谈谈方法》附录题名及清华大学科学史讲座作《折光学》，《十六、十七世纪科学技术和哲学史》作《屈光学》；2026-12-28 检索凭证：清华大学科学史系／豆瓣读书） | 2026-12-28 |
+| De Dominio Divino | De Dominio Divino | 《论神权》 | fitzralph | 学界汉译（威克里夫《论神权》；李自更《论威克里夫的宗教改革思想》，哲学中国网 2012，并称《论民权》为 De Civili Dominio；2026-12-28 检索凭证：哲学中国网） | 2026-12-28 |
+| De diversis quaestionibus octoginta tribus / De diversis quaestionibus | De diversis quaestionibus octoginta tribus | 《八十三个问题汇编》 | augustine | 中译本（奥古斯丁《时间、恶与意志：问题汇编》，石敏敏译，中国社会科学出版社，2021，收《八十三个问题汇编》；2026-12-28 检索凭证：豆瓣读书／微信读书） | 2026-12-28 |
+| De ecclesia | De ecclesia | 《论教会》 | wyclif | 学界通行汉译（威克里夫著作；曾祥敏《威克里夫思想在波西米亚的传播》（2021）作《论教会》(De ecclesia)；北京师范大学刘博博士论文《约翰·威克利夫的教会观研究》引同；2026-12-28 检索凭证：参考网） | 2026-12-28 |
+| De ente et essentia | De ente et essentia | 《论存在者与本质》 | arabic-islamic-influence | 中译本（托马斯·阿奎那《论存在者与本质》，段德智译，商务印书馆，2013 初版／2018、2024 重印；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Differend / Le Différend | Le Différend | 《异识》 | lyotard | 中译本（让-弗朗索瓦·利奥塔《异识》，周慧译，拜德雅｜上海文艺出版社，2022；2026-12-28 检索凭证：豆瓣读书／澎湃新闻） | 2026-12-28 |
+| De sensu / On Sense and the Sensible | De sensu | 《论感觉及其对象》 | aristotle-de-motu | 中译本（亚里士多德《论感觉及其对象》，苗力田主编《亚里士多德全集》，中国人民大学出版社；2026-12-28 检索凭证：微信读书／豆瓣读书） | 2026-12-28 |
+| Darkwater | Darkwater: Voices from Within the Veil | 《黑水：面纱里的声音》 | anna-julia-cooper | 中译本（杜波依斯《黑水：面纱里的声音》，杨强、关芊蔚、胡昌俊译，北京东西时代数字科技有限公司，2020；澎湃新闻 2021-03-29 推介；2026-12-28 检索凭证） | 2026-12-28 |
+| De augmentis scientiarum | De augmentis scientiarum | 《学问之增进》 | francis-bacon | 中译本（《学问之增进》，邵裴子译，上海商务印书馆 1937／台湾商务印书馆 1967，IUCAT 著录据拉丁文 De augmentis scientiarum 译出；五南 2022 重版；另刘运同译《学术的进展》据英文 1605 本；2026-12-28 检索凭证） | 2026-12-28 |
+| De beata vita | De beata vita | 《论幸福生活》 | augustine | 中译本（奥古斯丁《论幸福生活》，收入石敏敏译《论秩序：奥古斯丁早期作品选》，中国社会科学出版社，2017；周伟驰《东亚三国的奥古斯丁译介》，《澳门理工学报》2020 年第 2 期；2026-12-28 检索凭证） | 2026-12-28 |
+| De divinatione | De divinatione | 《论占卜》 | boethius-dacia | 中译本（西塞罗《论占卜》，戴连焜译，华东师范大学出版社，2019，古典学译丛；2026-12-28 检索凭证：北京大学医学图书馆馆藏） | 2026-12-28 |
+| De oratore | De oratore | 《论演说家》 | arcesilaus | 中译本（西塞罗《论演说家》，王焕生译，中国政法大学出版社，2003，罗马法翻译系列；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| De plantis | De plantis | 《论植物》 | aristotle-text | 中译本（亚里士多德《论植物》，收入苗力田主编《亚里士多德全集》第六卷，中国人民大学出版社，1995；2026-12-28 检索凭证：暨南大学图书馆馆藏／豆瓣阅读） | 2026-12-28 |
+| De incessu animalium | De incessu animalium | 《论动物行进》 | aristotle-de-motu | 中译本（亚里士多德《论动物行进》，收于《亚里士多德全集》第五卷，苗力田主编，中国人民大学出版社，1997／2016；吴寿彭译《动物四篇》作“动物之行进”，商务印书馆，2010；2026-12-28 检索凭证：豆瓣读书／中山医学馆藏） | 2026-12-28 |
+| De opificio mundi / De opificio | De opificio mundi | 《论创世》（亦作“论摩西有关创世的叙述”） | philo | 中译本（斐洛《论创世》，王晓朝译，收入《斐洛全集》上卷，人民出版社，2023；另见《论〈创世记〉：寓意的解释》，王晓朝、戴伟清译，商务印书馆，2012 初版／2024 重印，内收《论摩西有关创世的叙述》，即 De opificio mundi；2026-12-28 检索凭证：人民出版社目录／商务印书馆／豆瓣读书） | 2026-12-28 |
+| De l’existence à l’existant / Existence and Existents | De l’existence à l’existant | 《从存在到存在者》 | levinas | 中译本（列维纳斯《从存在到存在者》，吴蕙仪译，江苏教育出版社，2006；南京大学出版社，2025；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏） | 2026-12-28 |
+| De Mundo | De mundo | 《论宇宙》 | arabic-islamic-greek | 中译本（伪亚里士多德《论宇宙》，收入苗力田主编《亚里士多德全集》第二卷，中国人民大学出版社，2016 典藏本；2026-12-28 检索凭证：微信读书／豆瓣阅读《亚里士多德全集》目录） | 2026-12-28 |
+| De primo principio | De primo principio | 《论第一原理》 | duns-scotus | 中译本（约翰·邓斯·司各脱《论第一原理》，王路译，商务印书馆，2017 初版／2019、2024 重印；2026-12-28 检索凭证：商务印书馆 cp.com.cn／CiNii／北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| Demonstratives | Demonstratives | 《指示词》 | indexicals | 学界通行汉译（大卫·卡普兰《指示词》；夏年喜《指示词逻辑——从卡普兰的 LD 到勒杜列斯库的 LI》，《哲学动态》2016 年第 2 期作《指示词》；2026-12-28 检索凭证：哲学中国网） | 2026-12-28 |
+| Dissertation on the Passions | A Dissertation on the Passions | 《论情感》 | emotions-17th18th.LD8Hume | 学界通行汉译（休谟 1757 年《论情感》；周晓亮《休谟哲学著作的写作和出版概况》称 Dissertation on the Passions 为《论情感》；2026-12-28 检索凭证：三民網路書店书目页） | 2026-12-28 |
 
 ## E
 
@@ -3249,6 +3294,21 @@
 | endoplasmic reticulum | endoplasmic reticulum | 内质网 | cell-biology | 篇中“the *endoplasmic reticulum*”；生物学通行 | 2026-12-10 |
 | Euthyphro | Εὐθύφρων | 《欧绪弗洛篇》（亦作“欧悌弗戎”） | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《欧绪弗洛篇》，溥林希汉对照本作《欧悌弗戎》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
 | Emile | Émile, ou De l’éducation | 《爱弥儿，或论教育》 | childhood | 中译本（卢梭《爱弥儿，或论教育》，李平沤译，商务印书馆汉译世界学术名著丛书，1978 初版；《卢梭全集》第 6 卷，2012；2026-12-28 检索凭证：孔夫子旧书网／《全球教育展望》引文） | 2026-12-28 |
+| Encheiridion / Handbook | Ἐγχειρίδιον | 《道德手册》（亦作“手册”） | byzantine-philosophy | 中译本（爱比克泰德《论说集》附《道德手册》，王文华译，商务印书馆，2009，ISBN 978-7-100-05495-9；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Economy and Society | Wirtschaft und Gesellschaft. Grundriß der verstehenden Soziologie | 《经济与社会》 | collective-responsibility | 中译本（马克斯·韦伯《经济与社会》，林荣远译，商务印书馆，1997；阎克文译，上海人民出版社，2010／2019；2026-12-28 检索凭证：胡景北《韦伯〈社会学基本概念〉的四种中文译本比较》／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Ecrits | Écrits | 《拉康选集》 | feminism-psychoanalysis | 中译本（拉康《拉康选集》，褚孝泉译，上海三联书店，2001；华东师范大学出版社，2019；据 Écrits 1966 译出；2026-12-28 检索凭证：CiNii／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Elemente der Psychophysik | Elemente der Psychophysik | 《心理物理学纲要》 | fechner | 中译本（费希纳《心理物理学纲要》，李晶译，中国人民大学出版社，2015，西方心理学大师经典译丛；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
+| Enquiry into Plants / Historia Plantarum | Περὶ φυτῶν ἱστορία | 《植物史》（又译《植物志》） | theophrastus | 学界通行汉译（泰奥弗拉斯托斯《植物史》，又译《植物志》；中文维基百科“植物史”条与 Loeb 古典丛书英译 Enquiry into Plants 对勘；2026-12-28 检索凭证） | 2026-12-28 |
+| Esquisse d’un tableau historique des progrès de l’esprit humain / Esquisse | Esquisse d’un tableau historique des progrès de l’esprit humain | 《人类精神进步史表纲要》 | histfem-condorcet | 中译本（孔多塞《人类精神进步史表纲要》，何兆武、何冰译，生活·读书·新知三联书店，1998；北京大学出版社，2013／2022；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
+| Experience and Its Modes | Experience and Its Modes | 《经验及其模式》 | oakeshott | 中译本（奥克肖特《经验及其模式》，吴玉军译，文津出版社，2005；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
+| Erkenntnis und Irrtum / Knowledge and Error | Erkenntnis und Irrtum | 《认识与谬误》 | ernst-mach | 中译本（马赫《认识与谬误》，李醒民译，商务印书馆汉译世界学术名著丛书，2007／2010；洪佩郁译，译林出版社，2011；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
+| Erkenntnis und Interesse / Knowledge and Human Interests | Erkenntnis und Interesse | 《认识与兴趣》 | critical-theory | 中译本（哈贝马斯《认识与兴趣》，郭官义、李黎译，学林出版社，1999；台译本作《認識與旨趣》；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
+| Eclipse of Reason | Eclipse of Reason | 《理性之蚀》 | aesthetics-critical-theory | 中译本（马克斯·霍克海默《理性之蚀》，郑兴译，上海人民出版社，2024，法兰克福学派书系·霍克海默选集；2026-12-28 检索凭证：澎湃新闻／北京大学医学图书馆馆藏／读书网） | 2026-12-28 |
+| Eighteen Upbuilding Discourses | Atten opbyggelige Taler | 《十八训导书》 | emotion-Christian-tradition | 中译本（索伦·克尔凯郭尔《十八训导书》，吴琼译，中国工人出版社，1997 初版／2006 重印，克尔凯郭尔文丛；2026-12-28 检索凭证：读书网／查字典图书网／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Existence and the Existent | Court traité de l’existence et de l’existant | 《存在与存在者》 | maritain | 中译本（雅克·马里坦《存在与存在者》，龚同铮译，姚永杭校，贵州人民出版社，1990；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网／东海大学图书馆馆藏） | 2026-12-28 |
+| Exodus | Exodus | 《出埃及记》 | abraham-daud | 中文圣经通行译名（和合本《出埃及记》；思高本作《出谷纪》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录） | 2026-12-28 |
+| Experience and Judgment | Erfahrung und Urteil | 《经验与判断》 | analysis | 中译本（埃德蒙德·胡塞尔《经验与判断——逻辑谱系学研究》，邓晓芒、张廷国译，生活·读书·新知三联书店，1999；另李幼蒸译，中国人民大学出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏／CiNii／百度百科） | 2026-12-28 |
+| Ezekiel | Ezekiel | 《以西结书》 | abelard | 中文圣经通行译名（和合本《以西结书》；思高本作《厄则克耳》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录） | 2026-12-28 |
 
 ## F
 
@@ -3560,6 +3620,10 @@
 | fa | fa | 法度 | chinese-social-political | 法家术语通行直译（法家之 fa，与礼、刑对举）；首见 chinese-social-political | 2026-12-10 |
 | flrw models | flrw models | FLRW 模型 | cosmology | 篇中“in the FLRW models”；Friedmann–Lemaître–Robertson–Walker 缩合，学界通行 | 2026-12-10 |
 | five agents | five agents | 五行 | chinese-phil-science | 原文“the Five Agents (*wu xing* 五行)”，已具汉语对应；候选池误标 person | 2026-12-10 |
+| Fallacies | Fallacies | 《谬误》 | argument | 学界通行汉译（汉布林《谬误》，见武宏志《“非形式逻辑”与“论证逻辑”》（《延安大学学报》2000 年第 1 期）与劉桂標《論謬誤的分類架構》（2014）均引作《谬误》；无中文全译本；2026-12-28 检索凭证） | 2026-12-28 |
+| Formal and Transcendental Logic | Formale und transzendentale Logik | 《形式逻辑和先验逻辑》 | gasset | 中译本（胡塞尔《形式逻辑和先验逻辑》，李幼蒸译，中国人民大学出版社，2012；2026-12-28 检索凭证：中国人民大学出版社／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Fragen der Ethik | Fragen der Ethik | 《伦理学问题》 | schlick | 中译本（石里克《伦理学问题》，张国珍、赵又春译，商务印书馆，1997；孙美堂译，华夏出版社，2001；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏） | 2026-12-28 |
+| Fact Fiction and Forecast | Fact, Fiction, and Forecast | 《事实、虚构和预测》 | decision-theory-descriptive | 中译本（纳尔逊·古德曼《事实、虚构和预测》，刘华杰译，商务印书馆，2007 初版／2010 汉译世界学术名著丛书／2011；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
 
 ## G
 
@@ -3812,6 +3876,8 @@
 | global consequentialism | global consequentialism | 全域后果主义 | consequentialism-rule | 多译择一（全域／全局／整体后果主义），WebSearch 核证 2026-12-10（SEP《规则后果主义》中译作“全域(global)后果主义”）；首见 consequentialism-rule | 2026-12-10 |
 | golgi apparatus | golgi apparatus | 高尔基体 | cell-biology | 篇中“the Golgi apparatus (Golgi 1898)”；生物学通行 | 2026-12-10 |
 | Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze | Grundgesetze der Arithmetik | 《算术的基本规律》（亦作“算术的基本法则”） | analysis | 学界通行汉译（弗雷格著作；王路译《算术基础》译者序与商务印书馆《弗雷格哲学论著选辑》作《算术的基本规律》／《算术的基本法则》；2026-12-28 检索凭证） | 2026-12-28 |
+| Golden Garland of Eloquence / Legs bshad gser phreng | Legs bshad gser phreng | 《善说金鬘》（通称《金鬘疏》） | tsongkhapa | 学界通行汉译（宗喀巴《般若波罗蜜多口诀现观庄严论及释广解·善说金鬘》，简称《金鬘疏》；释如石《宗喀巴〈现观庄严论金鬘疏〉“教授修行及诸谛”释义》，《中华佛学学报》；2026-12-28 检索凭证：Journal of Chinese Buddhist Studies 官网） | 2026-12-28 |
+| Gruppentheorie und Quantenmechanik | Gruppentheorie und Quantenmechanik | 《群论与量子力学》 | weyl | 中译本（赫尔曼·外尔《群论与量子力学》，涂泓译，高等教育出版社，2022，世界数学精品译丛；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网） | 2026-12-28 |
 
 ## H
 
@@ -4103,6 +4169,15 @@
 | historical materialism | historical materialism | 历史唯物主义 | croce | 学界通行；原文见 croce:33；候选池误标 person，按术语登记 | 2026-12-10 |
 | hexagram lines | hexagram lines | 六爻 | chinese-change | 《周易》筮法通行（一卦六画）；上位为库内 yijing / i ching；首见 chinese-change | 2026-12-10 |
 | homogeneity principle | homogeneity principle | 同质性原理 | collins | Clarke 论证中的命名（同类性质只生同类性质）；承库内 homogeneity=同质性；首见 collins | 2026-12-10 |
+| Harry Stottlemeier’s Discovery | Harry Stottlemeier’s Discovery | 《聪聪的发现》（台译本作《哲学教室》） | children | 中译本（M. 李普曼《聪聪的发现》，廖伯琴编译，山西教育出版社，1997；台湾译本《哲学教室》，杨茂秀译，台湾学生书局，1995；2026-12-28 检索凭证：中文百科全书／豆瓣读书） | 2026-12-28 |
+| History of Chinese Philosophy | 中國哲學史 | 《中国哲学史》 | analysis | 中文本（冯友兰《中国哲学史》，上册 1931 年上海神州国光社，1934 年商务印书馆出版上下两册；英译 History of Chinese Philosophy，Derk Bodde 译，1952–1953；2026-12-28 检索凭证：清华校友总会／中华读书报） | 2026-12-28 |
+| Heinrich von Ofterdingen | Heinrich von Ofterdingen | 《奥夫特丁根》（全称《亨利希·封·奥夫特丁根》） | aesthetics-19th-romantic | 中译本（诺瓦利斯《奥夫特丁根》，林克译，人民文学出版社，2024；全称《亨利希·封·奥夫特丁根》；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| History of British India | The History of British India | 《英属印度史》 | james-mill | 学界通行汉译（詹姆斯·密尔《英属印度史》，张旭鹏《印度史学传统中的通史编纂》，《光明日报》2022-02-21；商务印书馆《论政府》作者简介；无全译本；2026-12-28 检索凭证） | 2026-12-28 |
+| Hegel und der Staat | Hegel und der Staat | 《黑格尔与国家》 | rosenzweig | 中译本（罗森茨威格《黑格尔与国家》，黄钰洲译，商务印书馆，2025，政治哲学名著译丛；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
+| History of Aesthetic / A History of Aesthetic | A History of Aesthetic | 《美学史》 | aesthetic-experience | 中译本（鲍桑葵《美学史》，张今译，商务印书馆汉译世界学术名著丛书，1985；2019 年版；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
+| Histoire de la folie à l’âge classique / History of Madness | Histoire de la folie à l’âge classique | 《古典时代疯狂史》 | derrida | 中译本（福柯《古典时代疯狂史》，林志明译，生活·读书·新知三联书店，2005；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
+| Humanism and Terror | Humanisme et terreur | 《人道主义与恐怖》 | merleau-ponty | 中译本（莫里斯·梅洛-庞蒂《人道主义与恐怖》，郑琪译，商务印书馆，2021，梅洛-庞蒂文集第 3 卷；2026-12-28 检索凭证：豆瓣读书／对外经济贸易大学图书馆馆藏） | 2026-12-28 |
+| Hundred Years of Philosophy | A Hundred Years of Philosophy | 《哲学百年》 | analysis | 中译本（约翰·巴斯摩尔《哲学百年 新近哲学家》，洪汉鼎、陈波、孙祖培译，商务印书馆，1996；2026-12-28 检索凭证：读书网／陕西师范大学医学与文明研究院书目） | 2026-12-28 |
 
 ## I
 
@@ -4638,6 +4713,9 @@
 | Ion | Ἴων | 《伊安篇》 | ancient-soul | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《伊安篇》；2026-12-28 检索凭证） | 2026-12-28 |
 | Instauratio magna | Instauratio magna | 《伟大的复兴》 | francis-bacon | 学界通行汉译（培根著作；张沛《培根的寓言》与澎湃新闻《培根：一个矛盾的人物》作《伟大的复兴》；2026-12-28 检索凭证） | 2026-12-28 |
 | Introduction to Logic | Introduction to Logic | 《逻辑学导论》 | artificial-intelligence | 中译本（柯匹、科恩《逻辑学导论》，张建军、潘天群等译，中国人民大学出版社，2007 第 11 版／2022 第 15 版；2026-12-28 检索凭证：人大社电子书） | 2026-12-28 |
+| Introduction to Metaphysics | Einführung in die Metaphysik | 《形而上学导论》 | analysis | 中译本（海德格尔《形而上学导论》，熊伟、王庆节译，商务印书馆，1996；王庆节新译本，商务印书馆，2015；2026-12-28 检索凭证：四川师范大学图书馆／北京大学医学图书馆） | 2026-12-28 |
+| Inferno | Inferno | 《地狱篇》 | abstract-objects | 中译本（但丁《神曲·地狱篇》，田德望译，人民文学出版社，1990 初版／1997／2018 名著名译丛书；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Ivanhoe | Ivanhoe | 《艾凡赫》 | church.supplementC | 中译本（沃尔特·司各特《艾凡赫》，刘尊棋、章益译，人民文学出版社，1978 初版／2004 名著名译插图本；另有王天明译，译林出版社，2004；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中文维基百科／读书网） | 2026-12-28 |
 
 ## J
 
@@ -4722,6 +4800,7 @@
 | joint commitment | joint commitment | 共同承诺 | collective-intentionality | 吉尔伯特用语；WebSearch 核证 2026-12-10（《哲学分析》2024(2) 罗志达文作“共同承诺”；中国人民大学哲学院田洁文作“联合承诺”），多译择一取“共同承诺” | 2026-12-10 |
 | jixia academy | jixia academy | 稷下学宫 | chinese-phil-science | 原文“Jixia Academy”，汉语专名回译 | 2026-12-10 |
 | Jerusalem (Mendelssohn) | Jerusalem, oder über religiöse Macht und Judentum | 《耶路撒冷：论宗教权利与犹太教》 | aesthetics-18th-german | 中译本（摩西·门德尔松《耶路撒冷：论宗教权利与犹太教》，刘新利译，山东大学出版社，2007，汉译犹太文化名著丛书；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网） | 2026-12-28 |
+| Journal des Savants | Journal des Savants | 《学者杂志》 | diderot.bio | 学界通行汉译（《学者杂志》，中文维基百科“学者杂志”条；《中国大百科全书》第三版网络版程钊《数学期刊》引；2026-12-28 检索凭证） | 2026-12-28 |
 
 ## K
 
@@ -4876,6 +4955,7 @@
 | knowledge attributions | knowledge attributions | 知识归赋 | contextualism-epistemology | 同上，attribution 通译“归赋”；首见 contextualism-epistemology | 2026-12-10 |
 | kantian constructivism | kantian constructivism | 康德式建构主义 | constructivism-metaethics | 学界通行（Rawls 1980 杜威讲座）；原文见 constructivism-metaethics:17；候选池误标 person | 2026-12-10 |
 | knowledge closure | knowledge closure | 知识闭合 | closure-epistemic | 学界通行（认识论；knowledge closure／closure principle）；首见 closure-epistemic | 2026-12-10 |
+| Kritische Wälder / Groves of Criticism | Kritische Wälder | 《批评之林》 | aesthetics-18th-german | 中译节选／通行汉译（赫尔德《批评之林》，田德望译，载《古典文艺理论译丛》第六册，人民文学出版社，1963；中国外国文学网《古典文艺理论译丛》源流考；2026-12-28 检索凭证） | 2026-12-28 |
 
 ## L
 
@@ -5207,6 +5287,13 @@
 | last resort | last resort | 最后手段 | civil-disobedience | 篇中作为公民不服从的限定条件；直译；候选池误标 person | 2026-12-10 |
 | Laches | Λάχης | 《拉凯斯篇》 | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》增订本第二册，人民出版社，2015；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 | Letter concerning Toleration | A Letter Concerning Toleration | 《论宗教宽容：致友人的一封信》 | burke | 中译本（约翰·洛克《论宗教宽容：致友人的一封信》，吴云贵译，商务印书馆汉译世界学术名著丛书，1982 初版；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
+| Le Livre du corps de policie / Corps de Policie | Le Livre du corps de policie | 《论政治体》（亦作“政治身体之书”） | medieval-political | 通行汉译／中文版书名（克里斯蒂娜·德·皮桑《论政治体》，Forhan 英译本影印，中国政法大学出版社，2003，ISBN 9787562023425；2026-12-28 检索凭证：暨南大学图书馆／读书网） | 2026-12-28 |
+| Le Neveu de Rameau | Le Neveu de Rameau | 《拉摩的侄儿》 | diderot.bio | 中译本（狄德罗《拉摩的侄儿》，江天骥译，商务印书馆，1981；袁树仁、吴达元译，上海译文出版社，2021；陆元昶译，重庆出版社，2007；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Lectures on Dramatic Art and Literature | Über dramatische Kunst und Literatur. Vorlesungen | 《论戏剧艺术和文学》 | schlegel-aw | 学界通行汉译（A. W. 施莱格尔《论戏剧艺术和文学》，余秋雨《戏剧理论史稿》，上海文艺出版社，1983；无中译本；2026-12-28 检索凭证） | 2026-12-28 |
+| L’essence de la manifestation / Essence of Manifestation | L’essence de la manifestation | 《显现的本质》 | michel-henry | 学界通行汉译（米歇尔·亨利《显现的本质》；邓刚《米歇尔·亨利〈走向生命的现象学〉译者前言》与江海全《亨利与现象学的彻底化》（《东方论坛》2017 年第 2 期）均作《显现的本质》；尚无中文全译本；2026-12-28 检索凭证） | 2026-12-28 |
+| Letter concerning Enthusiasm | A Letter Concerning Enthusiasm | 《论宗教狂热》（亦译《论狂热，给×××勋爵的一封信》） | shaftesbury | 中译本（沙夫茨伯里《人、风俗、意见与时代之特征：沙夫茨伯里选集》，李斯译，武汉大学出版社，2010，作《论宗教狂热》；《论人、风俗、舆论和时代的特征》，董志刚译，上海三联书店，2018，作“论狂热，给×××勋爵的一封信”；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏） | 2026-12-28 |
+| Lucinde | Lucinde | 《卢琴德》 | august-rehberg | 中译本（弗里德里希·施莱格尔《卢琴德：一部小说》，张红军、罗晓军译，华夏出版社，2024；2026-12-28 检索凭证：中国外国文学网新书讯／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Light on Suggestion | Dhvanyāloka | 《韵光》 | literal-nonliteral-india | 中译本（欢增《韵光》，黄宝生译，收入《梵语诗学论著汇编》，昆仑出版社，2008／增订本，中国社会科学出版社，2019；2026-12-28 检索凭证：豆瓣读书／北京大学东方文学研究中心） | 2026-12-28 |
 
 ## M
 
@@ -5915,6 +6002,14 @@
 | Middlemarch | Middlemarch | 《米德尔马契》 | aesthetic-concept | 中译本（乔治·艾略特《米德尔马契》，项星耀译，人民文学出版社，1987；外国文学名著丛书又作《米德尔·马契》；2026-12-28 检索凭证：Internet Archive 书目） | 2026-12-28 |
 | Memorabilia | Ἀπομνημονεύματα | 《回忆苏格拉底》 | beauty | 中译本（色诺芬《回忆苏格拉底》，吴永泉译，商务印书馆汉译世界学术名著丛书，1984 初版；2026-12-28 检索凭证：cp.com.cn／北大医学图书馆馆藏） | 2026-12-28 |
 | Muqaddimah | مقدمة ابن خلدون | 《历史绪论》 | medieval-political | 中译本（伊本·赫勒敦《历史绪论》，李振中译，宁夏人民出版社，2015；亦译《历史概论》，陈克礼译，华文出版社，2017；2026-12-28 检索凭证：上外中东研究所书目／豆瓣读书） | 2026-12-28 |
+| Music (al-Farabi) | كتاب الموسيقى الكبير | 《音乐大全》 | al-farabi-logic | 中国学界通行汉译（法拉比《音乐大全》（Kitāb al-mūsīqā al-kabīr），见《法拉比〈音乐大全〉及其对中国音乐史研究的若干启发》（龙源期刊网）与百度百科“法拉比”条；无中文全译本；2026-12-28 检索凭证） | 2026-12-28 |
+| Meditationes philosophicae de nonnullis ad poema pertinentibus / Meditationes | Meditationes philosophicae de nonnullis ad poema pertinentibus | 《诗的哲学默想录》 | aesthetics-18th-german | 中译本（鲍姆嘉通《诗的哲学默想录》，王旭晓译、滕守尧校，中国社会科学出版社，2014，美学艺术学译文丛书；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网） | 2026-12-28 |
+| Menexenus | Μενέξενος | 《美涅克塞努篇》 | plato-aesthetics | 学界通行汉译（柏拉图对话；王晓朝译《柏拉图全集》增订本第三册，人民出版社，2015，作《美涅克塞努篇》；2026-12-28 检索凭证：读书网） | 2026-12-28 |
+| Metamorphoses | Metamorphoses | 《变形记》 | bonaventure | 中译本（奥维德《变形记》，杨周翰译，人民文学出版社，1984；名著名译插图本 2008；2026-12-28 检索凭证：豆瓣读书／CiNii） | 2026-12-28 |
+| Moderation in Belief / al-Iqtiṣād fī l-iʿtiqād | الاقتصاد في الاعتقاد | 《信仰之中道》 | arabic-islamic-religion | 学界通行汉译（安萨里 al-Iqtiṣād fī l-iʿtiqād；王希《安萨里论真主的本质和属性》，《世界宗教研究》2011 年第 1 期作《信仰之中道》；2026-12-28 检索凭证：中国宗教学术网） | 2026-12-28 |
+| Moralia | Moralia | 《道德论丛》（亦译《普鲁塔克札记》） | ancient-political | 中译本（普鲁塔克《道德论丛》，席代岳译，吉林出版集团，2015，全四卷；台译本《普鲁塔克札记》，联经，2014；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中国吉林网） | 2026-12-28 |
+| My Philosophical Development | My Philosophical Development | 《我的哲学的发展》 | analysis | 中译本（伯特兰·罗素《我的哲学的发展》，温锡增译，商务印书馆，1982／2001；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
+| Meditations on Quixote | Meditaciones del Quijote | 《堂吉诃德沉思录》 | existentialism-mexican | 中译本（奥尔特加·伊·加塞特《堂吉诃德沉思录》，王军、蔡潇洁译，商务印书馆，2021；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
 
 ## N
 
@@ -6253,6 +6348,10 @@
 | nei-wai | nei-wai | 内外 | confucian-gender | 原文“*nei* 內／*wai* 外”，并释为空间—礼制边界；繁体原文转简体主形 | 2026-12-10 |
 | non-deceiving god | non-deceiving god | 不欺骗的上帝 | certainty | 篇中“a non-deceiving God”；直译 | 2026-12-10 |
 | Nausea | La Nausée | 《恶心》 | aesthetic-experience | 中译本（让-保尔·萨特《恶心》，桂裕芳译，人民文学出版社，2023；杜长有译，中国友谊出版公司，1999；2026-12-28 检索凭证：百度百科／豆瓣阅读） | 2026-12-28 |
+| Natural Right and History | Natural Right and History | 《自然权利与历史》 | strauss-leo | 中译本（列奥·施特劳斯《自然权利与历史》，彭刚译，生活·读书·新知三联书店，2003 初版；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| Neurophilosophy | Neurophilosophy: Toward a Unified Science of the Mind-Brain | 《神经哲学：走向统一的心脑科学》 | computational-mind | 学界通行汉译（帕特里夏·丘奇兰德《神经哲学：走向统一的心脑科学》，张春海《神经哲学：越争议 越前行》，《中国社会科学报》2013-03-27；符征、李建会《丘奇兰德的神经哲学思想》，《科学技术哲学研究》2011；无正式中译本；2026-12-28 检索凭证） | 2026-12-28 |
+| Nietzsche contra Wagner | Nietzsche contra Wagner | 《尼采反对瓦格纳》（亦译《尼采反瓦格纳》） | nietzsche-aesthetics | 中译本（尼采《尼采反对瓦格纳》，陈燕茹等译，山东画报出版社，2002；又译《尼采反瓦格纳》，卫茂平译，华东师范大学出版社，2007，与《瓦格纳事件》合刊；孙周兴译，商务印书馆，2011；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
+| Neixun / 內訓 | 內訓 | 《内训》 | confucian-gender | 汉籍通行书名（明仁孝文皇后《内训》；《文渊阁四库全书》第 709 册／《四库全书总目提要》著录；2026-12-28 检索凭证：维基文库／识典古籍） | 2026-12-28 |
 
 ## O
 
@@ -6486,6 +6585,9 @@
 | originalism | originalism | 原旨主义 | constitutionalism | 多译择一（原旨主义／原意主义），WebSearch 核证 2026-12-10（恩施州中院《美国宪法解释机制的运行模式》、成都法院网均作“原旨主义”）；首见 constitutionalism | 2026-12-10 |
 | Opticks | Opticks | 《光学》 | analysis | 中译本（牛顿《光学》，周岳明等译，北京大学出版社，2007；科学元典丛书；2026-12-28 检索凭证：孔夫子旧书网／读书网） | 2026-12-28 |
 | Oration on the Dignity of Man / Oration | Oratio de hominis dignitate | 《论人的尊严》 | agrippa-nettesheim | 中译本（皮科·米兰多拉《论人的尊严》，顾超逸等译，北京大学出版社，2010；2026-12-28 检索凭证：复旦大学通识课程书目） | 2026-12-28 |
+| Othello | Othello | 《奥赛罗》（亦译《奥瑟罗》） | aesthetic-concept | 中译本（莎士比亚《奥瑟罗》，朱生豪译，人民文学出版社，1959／2012；通行译名《奥赛罗》；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Ocean Seal Diagram / Hwaŏm ilsŭng pŏpgyedo / 華嚴一乘法界圖 | 華嚴一乘法界圖 | 《华严一乘法界图》（亦名《海印图》） | korean-philosophy | 汉文原典（新罗义湘《华严一乘法界图》，又名《海印图》，大正藏 T1887A；2026-12-28 检索凭证：CBETA 线上阅读） | 2026-12-28 |
+| Oeconomicus | Οἰκονομικός | 《经济论》 | aristotelianism-renaissance | 中译本（色诺芬《经济论 雅典的收入》，张伯健、陆大年译，商务印书馆，1961／2009；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
 
 ## P
 
@@ -7423,6 +7525,15 @@
 | psychological certainty | psychological certainty | 心理确定性 | certainty | 篇中“psychological certainty is not the same thing as incorrigibility”；以别于 epistemic certainty | 2026-12-10 |
 | Periphyseon | Periphyseon | 《论自然的区分》 | analysis | 学界通行汉译（爱留根纳著作；张柯、张荣《同一与差异》（《复旦学报》2009 年第 3 期）作《论自然的区分》；拉丁别题 De divisione naturae；2026-12-28 检索凭证） | 2026-12-28 |
 | Policraticus | Policraticus | 《论政府原理》（亦译《政治家书》） | john-salisbury | 学界通行汉译（索尔兹伯里的约翰著作；赵卓然《索尔兹伯里的约翰“诛杀暴君”理论探析》（《东岳论丛》2015）与中国政法大学出版社 2003 年影印本均作《论政府原理》；全称《论政府原理：朝臣的轻薄与哲学家的足迹》；2026-12-28 检索凭证） | 2026-12-28 |
+| Persuasion | Persuasion | 《劝导》 | alexander | 中译本（简·奥斯汀《劝导》，孙致礼译，译林出版社，1996 初版／2023 修订版；2026-12-28 检索凭证：豆瓣读书／译林出版社书目） | 2026-12-28 |
+| Philosophical Foundations of Physics | Philosophical Foundations of Physics | 《科学哲学导论》 | analysis | 中译本（R. 卡尔纳普《科学哲学导论》，张华夏译，中山大学出版社 1987／中国人民大学出版社 2007／中国社会科学出版社 2020；原书 Philosophical Foundations of Physics: An Introduction to the Philosophy of Science，1966，Dover 重版改题 An Introduction to the Philosophy of Science；另有李太枫等译《物理之哲学基础》，台北幼狮文化，1970；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Paradiso | Paradiso | 《天国篇》（亦译《天堂篇》） | bonaventure | 中译本（但丁《神曲·天国篇》，田德望译，人民文学出版社，2001；2026-12-28 检索凭证：百度百科／豆瓣阅读） | 2026-12-28 |
+| Philosophie der Arithmetik | Philosophie der Arithmetik | 《算术哲学》 | analysis | 学界通行汉译（胡塞尔《算术哲学》，商务印书馆《文章与书评》内容介绍与 RenaSci 胡塞尔学术名片均作《算术哲学》；尚无正式中译本；2026-12-28 检索凭证） | 2026-12-28 |
+| Parerga and Paralipomena | Parerga und Paralipomena | 《附录和补遗》 | creativity | 中译本（叔本华《附录和补遗》，韦启昌译，上海人民出版社，2019／2020；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| Popular Scientific Lectures | Populär-wissenschaftliche Vorlesungen | 《科学与哲学讲演录》 | ernst-mach | 中译本（恩斯特·马赫《科学与哲学讲演录》，庞晓光、李醒民译，商务印书馆，2013；2026-12-28 检索凭证：商务印书馆／缺书网书目） | 2026-12-28 |
+| Principles of Geology | Principles of Geology | 《地质学原理》 | darwinism | 中译本（莱伊尔《地质学原理》，徐韦曼译，科学出版社，1959／1960；北京大学出版社，2008；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中国矿物岩石地球化学学会） | 2026-12-28 |
+| Problemata | Προβλήματα | 《问题集》 | bessarion | 中译本（《亚里士多德全集》第六卷，苗力田主编，中国人民大学出版社，1990／2016，收托名亚里士多德《问题集》；2026-12-28 检索凭证：豆瓣阅读／微信读书书目） | 2026-12-28 |
+| Pride and Prejudice | Pride and Prejudice | 《傲慢与偏见》 | abstract-objects | 通行汉译（简·奥斯丁《傲慢与偏见》，张玲、张扬译，人民文学出版社，1993；孙致礼译，译林出版社，2000；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 
 ## Q
 
@@ -7518,6 +7629,7 @@
 | qian | qian | 乾 | chinese-change | 卦名，原文具见 en/c/chinese-change.md:61“Qian 乾（䷀ The Creative, #1）”；首见 chinese-change | 2026-12-10 |
 | question answering | question answering | 问答 | computational-linguistics | NLP 通行译名（问答系统）；首见 computational-linguistics | 2026-12-10 |
 | quantum cosmology | quantum cosmology | 量子宇宙学 | cosmology-theology | 物理宇宙学通行直译；首见 cosmology-theology | 2026-12-10 |
+| Qi Wu Lun / 齊物論 | 齊物論 | 《齐物论》 | chinese-mind | 汉籍通行篇名（《庄子·内篇·齐物论》；郭庆藩《庄子集释》，王孝鱼点校，中华书局“新编诸子集成”本；ctext.org/zhuangzi 可查，2026-12-28 检索） | 2026-12-28 |
 
 ## R
 
@@ -7951,6 +8063,11 @@
 | radical cognitive disability | radical cognitive disability | 重度认知障碍 | cognitive-disability | 本篇定义语（“disabilities in intellectual function and ca…”）；radical 取“重度”，与 severe 泛用相别 | 2026-12-10 |
 | radical incommensurability | radical incommensurability | 根本不可通约性 | comparphil-chiwes | 篇中“radical incommensurability”；与库内 incommensurability 同族 | 2026-12-10 |
 | Revival / Iḥyāʾ ʿulūm al-Dīn | إحياء علوم الدين | 《宗教学科的复兴》 | al-ghazali | 中译节本（安萨里《圣学复苏精义》，张维真、马玉龙译，商务印书馆，2001；全名《宗教学科的复兴》（Iḥyāʾ ʿulūm al-Dīn）；2026-12-28 检索凭证：百度百科／北大医学图书馆馆藏） | 2026-12-28 |
+| Remarks and Admonitions / al-Ishārāt wa-l-Tanbīhāt | الإشارات والتنبيهات | 《忠告与警示》（亦作“指示与提示”） | arabic-islamic-essence | 学界汉译（伊本·西那《忠告与警示》；刘一虹《阿维森纳〈论灵魂〉核心理论对亚里士多德灵魂学说的继承与发展》，《哲学研究》2023 年第 3 期参考文献；2026-12-28 检索凭证：中国社会科学院哲学研究所） | 2026-12-28 |
+| Regulae ad directionem ingenii / Rules for the Direction of the Mind / Regulae | Regulae ad directionem ingenii | 《探求真理的指导原则》 | analysis | 中译本（笛卡尔《探求真理的指导原则》，管震湖译，商务印书馆，1991 初版／2005 重印；2026-12-28 检索凭证：豆瓣读书／商务印书馆 cp.com.cn） | 2026-12-28 |
+| Retractationes | Retractationes | 《订正录》 | augustine | 中文学术译名（奥古斯丁《订正录》；石敏敏、花威译《论自由意志——奥古斯丁早期作品三篇》，中国社会科学出版社，2021 收录《订正录》节译；彼得·布朗《希波的奥古斯丁》中译本亦作《订正录》；2026-12-28 检索凭证：中国社会科学出版社书摘／导文网） | 2026-12-28 |
+| Religion of Reason | Religion der Vernunft aus den Quellen des Judentums | 《理性宗教》 | cohen | 中译本（赫尔曼·柯恩《理性宗教》，孙增霖译，山东大学出版社，2013；商务印书馆 2023 年版作《源于犹太教的理性宗教》；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网） | 2026-12-28 |
+| Ringstones / Fuṣūṣ al-ḥikam | Fuṣūṣ al-ḥikam | 《智慧珍宝》 | ibn-arabi | 中译本（伊本·阿拉比《智慧珍宝》，王希、王俊荣译注，社会科学文献出版社，2016；2026-12-28 检索凭证：豆瓣读书／读书网） | 2026-12-28 |
 
 ## S
 
@@ -9055,6 +9172,22 @@
 | somatic cell | somatic cell | 体细胞 | cloning | 篇中“the patient’s somatic cell as a donor cell”；生物学通行 | 2026-12-10 |
 | Statesman | Πολιτικός | 《政治家篇》（亦作“政治家”） | analysis | 学界通行汉译（柏拉图对话；王晓朝《柏拉图全集》作《政治家篇》，溥林希汉对照本作《政治家》；2026-12-28 检索凭证：商务印书馆 cp.com.cn） | 2026-12-28 |
 | Soliloquia | Soliloquia | 《独语录》 | augustine | 中译本（奥古斯丁《独语录》，成官泯译，上海社会科学院出版社，1997；另收《论自由意志——奥古斯丁对话录二篇》，上海人民出版社，2010；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
+| Salvation / al-Najāt | al-Najāt min al-Gharaq fī Baḥr al-Ḍalālāt | 《拯救书》 | al-baghdadi | 学界汉译（伊本·西那《拯救书》；刘一虹《阿维森纳〈论灵魂〉核心理论对亚里士多德灵魂学说的继承与发展》，《哲学研究》2023 年第 3 期参考文献；2026-12-28 检索凭证：中国社会科学院哲学研究所） | 2026-12-28 |
+| Stetigkeit und irrationale Zahlen | Stetigkeit und irrationale Zahlen | 《连续性与无理数》 | dedekind-foundations | 通行汉译（戴德金 1872；中文百科全书“连续性与无理数”条与数学史著述通行作《连续性与无理数》；2026-12-28 检索凭证：中文百科全书 newton.com.tw） | 2026-12-28 |
+| Search After Truth | De la recherche de la vérité | 《真理的探求》 | desgabets | 学界通行汉译（马勒伯朗士著作；《中国大百科全书》词条《真理的探求》(The Search after Truth) 与原题 De la recherche de la vérité；2026-12-28 检索凭证：中国百科网） | 2026-12-28 |
+| Stoicorum Veterum Fragmenta | Stoicorum Veterum Fragmenta | 《斯多亚学派残篇集》 | episteme-techne | 中文版书名（汉斯·冯·阿尼姆编《斯多亚学派残篇集》，上海三联书店，2021，寰宇文献影印本，ISBN 9787542674012；2026-12-28 检索凭证：读书网／三民网络书店） | 2026-12-28 |
+| Sculpture | Plastik | 《雕塑论》 | aesthetics-18th-german | 中译本（赫尔德《雕塑论》，张玉能译，收入《赫尔德美学文选》，同济大学出版社，2007；2026-12-28 检索凭证：同济大学图书馆／豆瓣读书） | 2026-12-28 |
+| Siris | Siris | 《西利斯》 | berkeley | 中译本（贝克莱《西利斯》，高新民、曹曼译，商务印书馆，2000；2026-12-28 检索凭证：北京大学医学图书馆馆藏／微信读书） | 2026-12-28 |
+| Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents | 尚書 | 《尚书》（亦作“书经”） | chinese-legalism | 汉籍通行题名（《尚书》，别题《书》《书经》；理雅各英译本题 The Book of Documents／The Shoo King；中华书局《十三经注疏》本《尚书注疏》，2021；ctext.org 与中文维基百科均作《尚书》；2026-12-28 检索凭证） | 2026-12-28 |
+| Song of Songs | שיר השירים | 《雅歌》 | arabic-islamic-judaic | 圣经通行卷名（《旧约·雅歌》，和合本作《雅歌》，天主教思高本同；2026-12-28 检索凭证：中文维基“圣经汉语译本用语对照表”／圣经和合本） | 2026-12-28 |
+| Substanzbegriff und Funktionsbegriff | Substanzbegriff und Funktionsbegriff | 《实体与功能》（亦译《实体与功能和爱因斯坦的相对论》） | analysis | 中译本（恩斯特·卡西尔《实体与功能和爱因斯坦的相对论》，李艳会译，湖北科学技术出版社，2016；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中图网） | 2026-12-28 |
+| Suda | Σοῦδα | 《苏达辞书》 | archytas | 学界通行汉译名（10 世纪拜占庭百科全书式辞书《苏达辞书》；2026-12-28 检索凭证：中文维基／上海三联书店 2023 年影印本） | 2026-12-28 |
+| Symbolic Exchange and Death | L’échange symbolique et la mort | 《象征交换与死亡》 | baudrillard | 中译本（让·鲍德里亚《象征交换与死亡》，车槿山译，译林出版社，2006／2012；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| Science Without Numbers | Science Without Numbers | 《没有数的科学》 | fictionalism-mathematics | 学界通行汉译（哈特里·菲尔德《没有数的科学》；叶峰、刘晓力《当代数学哲学中的实在论与反实在论》与陈波文均引作《没有数的科学》；2026-12-28 检索凭证：Academia.edu／爱思想） | 2026-12-28 |
+| Short Theological Treatises / Opuscula sacra | Opuscula sacra | 《神学论文集》 | medieval-philosophy | 中译本（波爱修斯《神学论文集 哲学的慰藉》，荣震华译，商务印书馆汉译世界学术名著丛书，2012；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
+| Stromata | Στρώματα | 《杂记》 | christiantheology-philosophy | 中译节选（革利免《杂记》，收入《亚历山太学派选集》，朱信等译，基督教文艺出版社，1962 初版／1996 三版；2026-12-28 检索凭证：基督教文艺出版社书目） | 2026-12-28 |
+| System of Positive Polity | Système de politique positive | 《实证政治体系》 | comte | 学界通行汉译（奥古斯特·孔德《实证政治体系》，中国百科网“实证政治体系”条；2026-12-28 检索凭证：zgbk.com／商务印书馆圣西门选集相关书目） | 2026-12-28 |
+| System of Transcendental Idealism | System des transzendentalen Idealismus | 《先验唯心论体系》 | aesthetic-experience | 中译本（谢林《先验唯心论体系》，梁志学、石泉译，商务印书馆汉译世界学术名著丛书，1976 初版；2026-12-28 检索凭证：商务印书馆 cp.com.cn／四川师范大学图书馆馆藏） | 2026-12-28 |
 
 ## T
 
@@ -9620,6 +9753,11 @@
 | transcendental self | transcendental self | 超越的自我 | confucianism-modern | 多译择一（超越的自我／先验自我），WebSearch 核证 2026-12-10（《超越、内在超越与超越生死》述牟宗三“超越的根据”与“本心”用法）；首见 confucianism-modern | 2026-12-10 |
 | third species | third species | 第三类实体 | conway | 篇中“the third species, called ‘Creature’”；直译 | 2026-12-10 |
 | Toward Perpetual Peace | Zum ewigen Frieden | 《永久和平论》 | cosmopolitanism | 中译本（康德《永久和平论》，何兆武译，收入《历史理性批判文集》，商务印书馆汉译世界学术名著丛书；世纪人文系列《永久和平论》2005；李秋零《康德著作全集》第 8 卷；2026-12-28 检索凭证：商务印书馆书目／爱思想） | 2026-12-28 |
+| Treatise on the Origin of Language / Abhandlung über den Ursprung der Sprache | Abhandlung über den Ursprung der Sprache | 《论语言的起源》 | herder | 中译本（赫尔德《论语言的起源》，姚小平译，商务印书馆，1998 初版／2011／2014，汉译世界学术名著丛书；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆） | 2026-12-28 |
+| Treatise on Probability | A Treatise on Probability | 《论概率》 | analysis.s1 | 中译本（凯恩斯《论概率》，杨美玲译，湖北科学技术出版社，2017；李井奎译，复旦大学出版社，2024；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| The Science of Mechanics / Die Mechanik in ihrer Entwicklung / Mechanics | Die Mechanik in ihrer Entwicklung: Historisch-kritisch dargestellt | 《力学及其发展的批判历史概论》 | aristotle-text | 中译本（恩斯特·马赫《力学及其发展的批判历史概论》，李醒民译，商务印书馆，2014；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
+| The Natural History of Religion / Natural History of Religion | The Natural History of Religion | 《宗教的自然史》 | atheism-agnosticism | 中译本（大卫·休谟《宗教的自然史》，曾晓平译，商务印书馆，2017；徐晓宏译，上海人民出版社，2003；2026-12-28 检索凭证：商务印书馆汉译世界学术名著丛书书目／豆瓣读书） | 2026-12-28 |
+| Tetrabiblos | Τετράβιβλος | 《占星四书》 | byzantine-philosophy | 学界通行汉译（托勒密《占星四书》；中央研究院近代史研究所演讲纪要《翻譯與調適》作《占星四书》；2026-12-28 检索凭证：中研院明清研究推动委员会演讲纪要／占星专题） | 2026-12-28 |
 
 ## U
 
@@ -9790,6 +9928,7 @@
 | undermining futures | undermining futures | 侵蚀性未来 | chance-randomness | Lewis 1994 术语；WebSearch 核证 2026-12-10（aiwiki《戴维·刘易斯》译“自我消解的未来”，为异形；本片按 undermining 字面取“侵蚀性未来”）；首见 chance-randomness.basic-chance | 2026-12-10 |
 | uncivil disobedience | uncivil disobedience | 非文明的不服从 | civil-disobedience | 篇中与 conscientious refusal、militant protest 并列；直译，以别于库内 civil disobedience＝公民不服从 | 2026-12-10 |
 | uniform circular motion | uniform circular motion | 匀速圆周运动 | copernicus | 篇中“the uniform circular motion of all celestial bodies”；天文学通行 | 2026-12-10 |
+| Upanishads | Upaniṣad | 《奥义书》 | dualism | 中译本（《奥义书》，黄宝生译，商务印书馆，2012 年版／2022 年版／2024 年中外哲学典籍大全本；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
 
 ## V
 
@@ -9967,6 +10106,8 @@
 | vacuum tubes | vacuum tubes | 真空管 | computing-history | 电子工程通行译名；首见 computing-history；本篇指早期计算机所用电子元件；未标审定 | 2026-12-10 |
 | visible persistence | visible persistence | 视觉持存 | consciousness-temporal.specious-present | 汉语文献多作“图像持久性／视觉暂留”，本篇取“持存”以与滞留（retention）族分流；WebSearch 核证 2026-12-10（hci.top《人机交互手册》A1.30.1、百度百科“视觉暂留”）；多译法择一 | 2026-12-10 |
 | vehicular medium | vehicular medium | 载体媒介 | conceptual-art | B_check：戴维斯（Davies 2004）用语；中文 SEP 译稿《概念艺术》与《分析美学的“艺术本体论”》均作“载体媒介”，WebSearch 核证 2026-12-10 | 2026-12-10 |
+| Visuddhimagga / Vism | Visuddhimagga | 《清净道论》 | abhidharma | 中译本（觉音《清净道论》，叶均译，中国佛教协会，2009 修订版；2026-12-28 检索凭证：台大佛学数位图书馆／中国佛学院普陀山学院） | 2026-12-28 |
+| Voice and Phenomenon | La voix et le phénomène | 《声音与现象》 | derrida | 中译本（雅克·德里达《声音与现象：胡塞尔现象学中的符号问题导论》，杜小真译，商务印书馆，1999 初版／2010、2017 重印；2026-12-28 检索凭证：豆瓣读书／淡江大学馆藏） | 2026-12-28 |
 
 ## W
 
@@ -10100,6 +10241,7 @@
 | welfare-state capitalism | welfare-state capitalism | 福利国家资本主义 | capitalism | 篇中“criticized welfare-state capitalism for redistributing income after the fact”；直译 | 2026-12-10 |
 | wage labor | wage labor | 雇佣劳动 | capitalism | 篇中“defined by wage labor”；学界通行 | 2026-12-10 |
 | War and Peace | Война и мир | 《战争与和平》 | category-mistakes | 通行汉译（列夫·托尔斯泰《战争与和平》，草婴译，上海文艺出版社，2004；刘辽逸译，人民文学出版社，1989；2026-12-28 检索凭证：《当代外语研究》托尔斯泰译本表） | 2026-12-28 |
+| Works and Days | Ἔργα καὶ Ἡμέραι | 《工作与时日》 | ancient-political | 中译本（赫西俄德《工作与时日 神谱》，张竹明、蒋平译，商务印书馆，1991／2009；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
 
 ## X
 
@@ -10125,6 +10267,8 @@
 | Xunzi | 荀子 | 《荀子》 | 术语会话种子（ADR-0011） | 学界通行学名 | 2026-10-28 |
 | xin | xin | 心（heart-mind） | chinese-mind | 原文以 *xin* 与 heart-mind 对举（chinese-mind:7、386）；库内 benxin＝本心、xinxue＝心学 同族，单字键未登记；首见 chinese-mind | 2026-12-10 |
 | Xici / 繫辭 | 繫辭 | 《系辞》 | chinese-change | 汉籍通行篇名（《周易·系辞》；ctext.org/book-of-changes/xi-ci-shang 可查，2026-12-28 检索） | 2026-12-28 |
+| Xiang’er / 老子想爾注 | 老子想爾注 | 《老子想尔注》 | laozi | 通行汉译／整理本（饶宗颐《老子想尔注校证》，上海古籍出版社，1991；中华书局（香港）2015 增订本；2026-12-28 检索凭证：北京大学医学图书馆馆藏／CiNii／Brill） | 2026-12-28 |
+| Xugua / 序卦 | 序卦 | 《序卦传》 | chinese-change | 汉籍通行篇名（《周易·序卦传》；ctext.org/book-of-changes/xu-gua 可查；2026-12-28 检索凭证：ctext.org／维基文库） | 2026-12-28 |
 
 ## Y
 
@@ -10171,6 +10315,7 @@
 | yong | yong | 用 | chinese-metaphysics | 原文具见同篇（yong 与 ti 对举）；首见 chinese-metaphysics | 2026-12-10 |
 | yin line | yin line | 阴爻 | chinese-change | 《周易》经传通行（阴画之位，与阳并称）；承库内 yin-yang=阴阳；首见 chinese-change | 2026-12-10 |
 | yang line | yang line | 阳爻 | chinese-change | 《周易》经传通行（阳画之位，与阴并称）；承库内 yin-yang=阴阳；首见 chinese-change | 2026-12-10 |
+| Yamaka / Pairs | Yamaka | 《双论》 | abhidharma | 中译（郭哲彰译《双论》，《汉译南传大藏经》第 51–53 册，元亨寺妙林出版社，1996–1997；佛光大辞典“双论”条；2026-12-28 检索凭证：维基百科／汉译南传大藏经电子本） | 2026-12-28 |
 
 ## Z
 
@@ -10210,6 +10355,7 @@
 | Zuo Zhuan | 左傳 | 《左氏传》 | han-dynasty | 上游作 Zuo（左氏）；学界通行亦作《左传》 | 2026-11-10 |
 | Zusätze | Zusätze | 补充 | hegel-social-political | 学界通行（学生笔记“补充”，缩写 A） | 2026-11-10 |
 | zygote | — | 受精卵 | 首译（stem-cells） | 学界惯例（胚胎学通行）；凭证 2026-11-09 | 2026-11-09 |
+| Zhigui / 老子指歸 | 老子指歸 | 《老子指归》 | laozi | 汉籍通行书名（汉严遵《老子指归》，王德有点校，中华书局“道教典籍选刊”，1994；2026-12-28 检索凭证：中华书局 zhbc.com.cn／暨南大学图书馆馆藏） | 2026-12-28 |
 
 ## #
 
