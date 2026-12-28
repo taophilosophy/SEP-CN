@@ -368,7 +368,10 @@ mod tests {
         let ia = lines.iter().position(|l| l.contains("| a |")).expect("a");
         assert_eq!(lines[ia + 1].trim(), term_row(&new), "{out}");
         // 追加行之后才允许空行（或直接进入下一节）
-        assert!(lines[ia + 2].trim().is_empty() || lines[ia + 2].starts_with("## "), "{out}");
+        assert!(
+            lines[ia + 2].trim().is_empty() || lines[ia + 2].starts_with("## "),
+            "{out}"
+        );
         // 表内不出现「表格行、空行、表格行」的断表三行结构
         for w in lines.windows(3) {
             if w[0].starts_with('|') && w[1].trim().is_empty() {
