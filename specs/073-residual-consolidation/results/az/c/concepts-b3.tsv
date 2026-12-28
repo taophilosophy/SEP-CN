@@ -1,0 +1,323 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor	slice
+formation rules	逻辑句法系统中规定符号序列何时构成合式公式的生成性规则，与变形规则对举。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：logical syntax	D1	carnap.aufbau	sq1
+simple type theory	把论域按个体、属性的属性等层级划分、且不再对同一层内性质分阶的逻辑系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Type Theory；关联：paradox	D1	carnap.aufbau	sq1
+structural content	科学陈述中只由形式结构确定而不由个别对象或经验素材确定的那一部分内涵。	科学、逻辑与数学.一般科学哲学	关联：structural realism	D1	carnap.aufbau	sq1
+conceptual engineering	以设计、改良或整体替换概念与语言框架为任务的哲学工作方式。	形而上学与认识论.语言哲学	关联：explication	D1	carnap	sq1
+slingshot argument	丘奇用以证明句子所指只能是真值而非命题的一组替换论证的统称。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：truth values；关联：denotation；关联：paradox	D1	church	sq1
+translation argument	以译文替换会改变意义为由，证明言语行为的对象不能限于句式或具体记号。	形而上学与认识论.语言哲学	关联：proposition；关联：denotation	D1	church	sq1
+individual concepts	在分层内涵系统中确定某一个体、随可能世界改变所指的内涵实体。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：intension；关联：denotation	D1	church	sq1
+ramified type theory	在一个类型之内再按定义所涉总体的范围分阶、以阻断语义悖论的逻辑系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Type Theory；关联：paradox	D1	church	sq1
+intentional attitudes	以命题或对象为内容、可被多个主体共同持有的心理状态总称。	形而上学与认识论.心灵哲学	上位：intentionality；关联：shared intention	D1	collective-intentionality	sq1
+individual ownership	关于意向性悉归参与个体、每个个体只拥有自身意向的那种主张。	形而上学与认识论.行动哲学	上位：collective intentionality；关联：intentionality	D1	collective-intentionality	sq1
+group agency	群体作为单一能动者持有一致判断与意图、并因此可被问责的地位。	价值理论.政治与社会哲学	上位：agency；关联：collective intentionality	D1	collective-intentionality	sq1
+joint activity	两个以上主体各自贡献又共同意向同一目标的协作过程。	形而上学与认识论.行动哲学	上位：joint action；关联：shared intention	D1	collective-intentionality	sq1
+composition principle	整体所具有的一切属性均由部分属性合成、不合此式者不算实在属性的主张。	形而上学与认识论.形而上学	关联：emergent properties；关联：mereology	D1	collins	sq1
+generical powers	按所属种类计的能力，与只存在于个别存在者中的能力相对。	形而上学与认识论.形而上学	关联：emergent properties	D2	collins	sq1
+free thinking	主张理性考察宗教意见不受教会或世俗权威约束的立场。	形而上学与认识论.宗教哲学	关联：Deism；关联：natural religion	D1	collins	sq1
+causal reasoning	依据事件之间的因果联系而非仅凭相继或联想作出推断的认知能力。	科学、逻辑与数学.认知科学哲学	关联：cognition；关联：associationism	D1	comparative-cognition	sq1
+selection pressures	环境中使某些性状更易留存与繁殖、从而塑造演化方向的条件。	科学、逻辑与数学.生物哲学	关联：natural selection	D1	comparative-cognition	sq1
+complex cognition	涵盖情节记忆、未来规划与想象等较高阶整合能力的认知类别。	科学、逻辑与数学.认知科学哲学	上位：cognition；关联：comparative cognition	D1	comparative-cognition	sq1
+animal minds	非人动物所具有的知觉、情绪与推理等心理生活总体。	科学、逻辑与数学.生物哲学	关联：comparative cognition；关联：anthropomorphism	D1	comparative-cognition	sq1
+mathematical ctt	把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑数学的论题。	科学、逻辑与数学.计算与信息哲学	上位：Church-Turing thesis；关联：algorithm	D1	computation-physicalsystems	sq1
+effective procedure	由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：algorithm；关联：Church-Turing thesis	D1	computation-physicalsystems	sq1
+cellular automaton	由统一规则按邻域状态同步更新的离散格胞阵列所构成的动力学系统。	科学、逻辑与数学.计算与信息哲学	关联：computation；关联：algorithm	D1	computation-physicalsystems	sq1
+religio	罗马宗教语境中的敬拜与虔敬范畴，宗教概念史考察的语言起点。	形而上学与认识论.宗教哲学	关联：monotheism；关联：definition	D2	concept-religion	sq1
+supreme deity	在神性序列中位居最高且被赋予人格与意志的单一存在。	形而上学与认识论.宗教哲学	关联：monotheism；关联：definition	D1	concept-religion	sq1
+condemned articles	一二七七年巴黎谴责所禁止讲授的一批神学与哲学命题。	西方哲学史.中世纪哲学	关联：censured propositions；关联：arts faculty	D1	condemnation	sq1
+equilibrium model	岛屿生物地理学中以迁入与绝灭相抵而物种数趋稳的解释模型。	科学、逻辑与数学.生物哲学	上位：conservation biology；关联：extinction	D1	conservation-biology	sq1
+true surrogate	能可靠代表某地生物多样性内容、用于保护区选址的可测特征。	科学、逻辑与数学.生物哲学	上位：surrogate；关联：biodiversity	D1	conservation-biology	sq1
+multi-criteria analysis	把多项评价标准合并成单一排序以支撑选址决策的方法。	科学、逻辑与数学.社会科学哲学	关联：surrogate；关联：biodiversity	D2	conservation-biology	sq1
+generic multiverse	由集合论宇宙及其力迫扩张构成的全体，用以表述集合论真理的多元观。	科学、逻辑与数学.数学哲学	上位：Set Theory；关联：forcing；关联：Continuum Hypothesis	D1	continuum-hypothesis	sq1
+set forcing	以偏序集合而非真类为条件的力迫扩张构造。	科学、逻辑与数学.数学哲学	上位：forcing；关联：Set Theory	D1	continuum-hypothesis	sq1
+definability constraint	要求集合论真理观不得仰赖不可定义量词全域的限制条件。	科学、逻辑与数学.数学哲学	关联：Truth；关联：Set Theory	D2	continuum-hypothesis	sq1
+war slavery	以战争捕获为正当化理由的奴役制度，库格诺反驳的主要靶标。	价值理论.政治与社会哲学	上位：atlantic slavery；关联：ius gentium	D1	cugoano	sq1
+mosaic bondage	摩西律法所容许、与美洲种族奴役性质不同的古代服侍制度。	价值理论.法哲学	关联：natural law / natural law theory；关联：atlantic slavery	D1	cugoano	sq1
+rights forfeiture	以犯罪或战败致丧失自然权利来为奴役辩护的论证。	价值理论.法哲学	上位：natural right / Natural Rights；关联：atlantic slavery	D1	cugoano	sq1
+cyrenaic sects	海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派。	西方哲学史.古代哲学	上位：cyrenaic school；关联：hedonism	D1	cyrenaics	sq1
+orthodox cyrenaics	承阿里斯提波原义、以当下快乐为善的一系。	西方哲学史.古代哲学	上位：cyrenaic school；关联：presentist hedonism	D1	cyrenaics	sq1
+higher-order representation	关于一阶心理状态本身的再一层心理表征，为高阶理论的核心机制。	形而上学与认识论.心灵哲学	上位：higher-order thought；关联：introspection	D1	consciousness-higher	sq1
+analog content	按连续量值而非概念切分呈现的知觉内容，与数字式内容对举。	形而上学与认识论.心灵哲学	关联：perception；关联：higher-order thought	D1	consciousness-higher	sq1
+recognitional concepts	仅凭在经验中再认现象即可运用、无须理论中介的经验概念。	形而上学与认识论.心灵哲学	上位：phenomenal consciousness；关联：introspection	D1	consciousness-higher	sq1
+scenario content	按空间位置与感受质组织、由知觉者所处情境确定的那部分知觉内容。	形而上学与认识论.心灵哲学	上位：nonconceptual content；关联：perception	D1	content-nonconceptual	sq1
+conceptual capacities	主体借以把握概念、运用判断并辨认内容的概念性能力。	形而上学与认识论.心灵哲学	上位：nonconceptual content；关联：concept	D1	content-nonconceptual	sq1
+grain argument	以知觉内容的精细分辨力超出主体所握概念来论证内容非概念的论证。	形而上学与认识论.心灵哲学	关联：nonconceptual content；关联：concept	D1	content-nonconceptual	sq1
+metaethical constructivism	规范性真理由理性主体在特定选择条件下的立场构成、而非由独立事实确定的主张。	价值理论.元伦理学	上位：constructivism；关联：normative foundations	D1	constructivism-metaethics	sq1
+rational agency	主体依理性约束自行设定目的并为之负责的实践地位。	价值理论.元伦理学	上位：agency；关联：constructivism	D1	constructivism-metaethics	sq1
+normative truths	关于应当如何的命题之为真，为建构主义与道德实在论争点所在。	价值理论.元伦理学	关联：normative foundations；关联：constructivism	D1	constructivism-metaethics	sq1
+natural attitude	未经反思地视日常世界为当然的信念态度，现象学以之为还原起点。	形而上学与认识论.认识论	关联：phenomenology	D1	critical-phil-race	sq1
+capability theory	以可行能力为评价空间、但就特定目的增设规范性或描述性承诺的具体理论版本。	价值理论.政治与社会哲学	上位：capability approach	D1	capability-approach:27	sq2
+well-being freedom	个人实际享有的、得以实现种种值得珍视的作为与状态的那种自由。	价值理论.政治与社会哲学	上位：well-being；关联：capability approach	D1	capability-approach:115	sq2
+human development	以扩展人的可行能力与选择范围为目标的发展理念及其政策实践。	价值理论.政治与社会哲学	上位：capability approach；关联：social justice	D1	capability-approach:41	sq2
+environmental justice	要求在环境负担与环境惠益的分配上对所有人公正对待的规范主张。	价值理论.应用伦理学	上位：social justice	D1	capability-approach:137	sq2
+forgetful functor	由带结构的对象映回其底层集合或结构、丢弃附加运算的函子。	科学、逻辑与数学.数学哲学	上位：category；关联：adjoint functors	D1	category-theory:120	sq2
+algebraic topology	借代数结构研究拓扑空间不变量的数学分支。	科学、逻辑与数学.数学哲学	上位：topology；关联：homology	D1	category-theory:43	sq2
+homological algebra	以链复形与同调群为工具研究代数结构的研究领域。	科学、逻辑与数学.数学哲学	上位：homology；关联：topology	D1	category-theory:43	sq2
+higher-dimensional categories	在对象与态射之外逐层引入更高阶态射而形成的范畴推广。	科学、逻辑与数学.数学哲学	上位：category	D1	category-theory:15	sq2
+legal cause	侵权与刑法中经规范筛选、可作为归责依据的原因概念。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D1	causation-law:47	sq2
+legal causation	区分于事实因果、承担归责功能的那一类法律上的因果关联。	价值理论.法哲学	上位：causal relation；关联：proximate cause	D1	causation-law:59	sq2
+foreseeability test	以理性人能否预见损害类型为准来限定责任范围的政策性检验。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D1	causation-law:220	sq2
+harm-within-the-risk test	以实际损害是否落入使行为具有侵权性的那一风险范围为准的检验。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D2	causation-law:218	sq2
+inference relation	按保真要求把前提句集映射到可推出句集的逻辑关系。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：consequence relation	D1	causation-regularity:9	sq2
+inferential theories	以从原因可推断结果为核心来解释因果的理论族群。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：regularity theory；关联：causal explanation	D1	causation-regularity:9	sq2
+minimally sufficient	本身足以导致结果、且去掉任一合取支即不再充分的条件簇。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：INUS condition；关联：sufficient condition	D1	causation-regularity:137	sq2
+non-zero speed	物体位置随时间的变化率不为零，罗素用以界定运动的运动学条件。	科学、逻辑与数学.物理科学哲学	关联：continuous change	D1	change:41	sq2
+exponential growth	以底数常数幂次随自变量增大而加速膨胀的变化形态。	科学、逻辑与数学.物理科学哲学	关联：chaos theory；关联：sensitive dependence	D1	chaos:78	sq2
+nonlinear models	状态演化不满足叠加原理、其输出与输入不成比例的系统模型。	科学、逻辑与数学.一般科学哲学	上位：dynamical system；关联：chaos theory	D1	chaos:66	sq2
+model assumption	建模时为使数学处理可行而作出、未必对目标系统成立的预设。	科学、逻辑与数学.一般科学哲学	上位：faithful model assumption	D1	chaos:207	sq2
+parameter values	刻画模型族群中各具体系统、决定其定性行为的那组常数取值。	科学、逻辑与数学.一般科学哲学	关联：dynamical system；关联：sensitive dependence	D2	chaos:175	sq2
+classical chinese	先秦以降以文言书写的汉语书面语，其语法与推理方式异于欧洲语言。	哲学传统.中国哲学	关联：hermeneutics；关联：chinese characters	D1	chinese-translate-interpret:13	sq2
+legal status	由公民、政治与社会权利界定、标示共同体成员资格的法律身份。	价值理论.政治与社会哲学	上位：citizenship；关联：social rights	D1	citizenship:17	sq2
+political agency	公民作为政治行动者参与治理、行使权利的能力与活动。	价值理论.政治与社会哲学	上位：citizenship	D1	citizenship:29	sq2
+political culture	一个政治共同体中流行的信念、规范与态度所构成的背景。	价值理论.政治与社会哲学	关联：public sphere；关联：citizenship	D2	citizenship:85	sq2
+ethical truths	凭理性可发现、相应于事物间必然且永恒关系的伦理命题。	价值理论.元伦理学	关联：obligation	D1	clarke:51	sq2
+net risks	研究中超出对参与者潜在临床惠益之补偿、因而须另行证成的那部分风险。	科学、逻辑与数学.医学哲学	关联：clinical equipoise；关联：informed consent	D1	clinical-research:27	sq2
+clinical care	以个体患者健康利益为首要目标的常规诊疗活动。	科学、逻辑与数学.医学哲学	关联：non-therapeutic research	D1	clinical-research:75	sq2
+historical past	经史家重构、由既往行为者的思想与行动构成的过去。	形而上学与认识论.形而上学	关联：philosophy of history	D1	collingwood:187	sq2
+past agents	过去社会中依其自身概念框架而思想与行动的行动者。	形而上学与认识论.形而上学	关联：philosophy of history；关联：explanation	D1	collingwood:199	sq2
+philosophical method	哲学区别于自然科学与精确科学的特有探究方式。	形而上学与认识论.形而上学	关联：presuppositional analysis；关联：ontology	D1	collingwood:9	sq2
+realist primitivism	主张颜色为非关系性的简单固有性质、且确实存在于物体上的立场。	形而上学与认识论.心灵哲学	上位：color primitivism	D1	color:145	sq2
+naive realist	主张知觉直接把握独立于心灵之对象及其性质的立场持有者。	形而上学与认识论.心灵哲学	上位：naïve realism / naive realism	D1	color:98	sq2
+ordinary color	日常语言与常识中所谈论、未经科学还原的颜色。	形而上学与认识论.心灵哲学	关联：color science	D1	color:41	sq2
+canary yellow	作为颜色哲学范例、被用来检验范式信念合理性的特定黄色调。	形而上学与认识论.心灵哲学	关联：color concepts	D1	color:104	sq2
+eventually halts	图灵机在有限步骤内停止运行的计算性质。	科学、逻辑与数学.计算与信息哲学	关联：halting problem；关联：computable function	D1	computability:60	sq2
+invariance thesis	合理计算模型彼此可在多项式时间开销内相互模拟的论题。	科学、逻辑与数学.计算与信息哲学	关联：polynomial time；关联：computational complexity	D1	computational-complexity:111	sq2
+feasibly decidable	可由多项式时间算法判定的问题性质，与难解问题对举。	科学、逻辑与数学.计算与信息哲学	关联：polynomial time；关联：algorithm	D1	computational-complexity:9	sq2
+technical artifacts	为履行特定功能而由人设计制造、兼具物理结构与功能属性的对象。	科学、逻辑与数学.一般科学哲学	关联：computational problem	D1	computer-science:72	sq2
+computational system	按层次抽象组织、由软硬件共同实现的符号处理系统。	科学、逻辑与数学.计算与信息哲学	上位：abstract machine	D1	computer-science:7	sq2
+programming language	以形式语法书写、供人向机器表达算法的人工语言。	科学、逻辑与数学.计算与信息哲学	关联：abstract machine	D1	computer-science:25	sq2
+conceptual artworks	以传达观念而非描摹形象为首要功能的艺术作品。	价值理论.美学	上位：conceptual art	D1	conceptual-art:25	sq2
+statue	孔狄亚克用以设想逐步获得感官之人的假想存在者。	形而上学与认识论.认识论	关联：perception	D2	condillac:17	sq2
+colour sensations	感官受刺激而在心灵中产生的颜色知觉内容。	形而上学与认识论.认识论	关联：perception	D2	condillac:53	sq2
+affective connection	以情感性的相互感应与无障碍贯通为特征的认识方式。	哲学传统.中国哲学	关联：gantong；关联：transcendental self	D1	confucianism-modern:95	sq2
+true self	剥除经验层遮蔽后、与创造性宇宙力量不异的本然心性。	哲学传统.中国哲学	关联：fundamental mind；关联：gantong	D1	confucianism-modern:133	sq2
+modern confucianism	20 世纪以来回应现代性而重构的儒家思想形态。	哲学传统.中国哲学	关联：xiandai xin rujia；关联：dangdai xin ruxue	D1	confucianism-modern:1	sq2
+primitive connectives	形式语言中作为基本运算、不再由其他联结词定义的联结词。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical connective；关联：consequence relation	D1	connectives-logic:11	sq2
+ary connective	论元数固定、作用于给定个数公式的真值函数式联结词。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical connective	D1	connectives-logic:13	sq2
+boolean valuations	跨逻辑派系共享、按真值表给复合公式派定真值的赋值类。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：valuation；关联：Boolean algebra	D1	connectives-logic:47	sq2
+dynamism	主张时间性经验具有内在定向流动特征的立场。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：temporal passage	D1	consciousness-temporal:77	sq2
+temporally extended	占有不容忽视的时间跨度、而非仅限瞬时的性质。	形而上学与认识论.心灵哲学	关联：temporal extension；关联：temporal experience	D1	consciousness-temporal:17	sq2
+theory acceptance	科学家在实践上采纳某一理论所承诺的信念与态度集合。	科学、逻辑与数学.一般科学哲学	关联：constructive empiricism；关联：empirical adequacy	D1	constructive-empiricism:25	sq2
+inflationary metaphysics	预设规律、自然种类与客观模态等额外存在的形而上学主张。	科学、逻辑与数学.一般科学哲学	关联：scientific realism	D1	constructive-empiricism:214	sq2
+unaided veridical perception	不经仪器辅助而直接如实把握可观察现象的感觉活动。	科学、逻辑与数学.一般科学哲学	关联：observable phenomena；关联：empirical adequacy	D1	constructive-empiricism:283	sq2
+non-content-determining causes	偶然介入表征发生、不参与确定其内容的附带致因。	形而上学与认识论.心灵哲学	关联：content-determining causes	D1	content-causal:46	sq2
+sufficiency conditions	足以保证意义或内容成立、但不自称为必要条件的条件。	形而上学与认识论.心灵哲学	关联：disjunction problem	D1	content-causal:144	sq2
+limit concept	以变量趋近某值的方式严格刻画连续性、取代无穷小的概念。	科学、逻辑与数学.数学哲学	关联：smooth infinitesimal analysis；关联：continuity	D1	continuity:11	sq2
+creative subject	布劳威尔所设、随时间分阶段检验命题并构造证明的理想化数学家。	科学、逻辑与数学.数学哲学	关联：constructive analysis	D1	continuity:445	sq2
+real number	可与数轴上一点对应、满足完备序域公理的数。	科学、逻辑与数学.数学哲学	关联：continuity	D1	continuity:39	sq2
+noble cause corruption	以崇高目的之名实施、因目的正当而自我合理化的腐败行为。	价值理论.应用伦理学	上位：institutional corruption；关联：integrity	D1	corruption:206	sq2
+personal corruption	个人道德品质的败坏，尤指制度角色占据者作为角色行事时的腐化。	价值理论.应用伦理学	上位：institutional corruption	D1	corruption:45	sq2
+corrupt action	违背制度目的或程序、腐化行为者道德品质的习惯性举动。	价值理论.应用伦理学	上位：institutional corruption	D1	corruption:31	sq2
+institutional role	制度中由规范界定的职位，其占据者须依角色要求行事。	价值理论.政治与社会哲学	上位：institution	D1	corruption:41	sq2
+frankfurt school theorists	以社会研究所为核心、从事跨学科社会批判的学派成员。	价值理论.政治与社会哲学	上位：frankfurt school；关联：critical theory	D1	critical-theory:31	sq2
+inferential path	由原因推及结果所循的推理通路，无需借助因果模型即可刻画。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：causal explanation；关联：regularity theory	D1	causation-regularity:457	sq2
+voting rights	公民依法参与选举、被选举并表达政治意志的资格。	价值理论.政治与社会哲学	上位：citizenship；关联：social rights	D1	citizenship:171	sq2
+clinical benefit	研究干预对参与者健康或福祉可能带来的正面临床结果。	科学、逻辑与数学.医学哲学	关联：clinical equipoise；关联：beneficence	D1	clinical-research:27	sq2
+correctness criteria	判定计算系统是否实现其规范所要求功能的标准。	科学、逻辑与数学.计算与信息哲学	关联：computational problem；关联：abstract machine	D1	computer-science:58	sq2
+natural advantages	希腊化伦理学中健康、体力一类合乎自然而值得选取的初始对象。	西方哲学史.古代哲学	上位：human good；关联：virtue	D1	carneades	sq3
+genetic conception	把知识视为思维功能逐步生成对象的历史性构造，而非对既成事实的静态描摹。	形而上学与认识论.认识论	上位：marburg school；关联：symbolic form	D1	cassirer	sq3
+modern philosophical idealism	卡西尔用以概括自文艺复兴至康德、以观念形式结构为枢纽的哲学传统。	西方哲学史.近代哲学	上位：idealism；关联：transcendental idealism	D1	cassirer	sq3
+symbolic meaning	由表达、直观与概念三重符号功能构成、使世界对人呈现的意指层面。	形而上学与认识论.语言哲学	上位：symbolic form；关联：cognition	D1	cassirer	sq3
+philosophical empiricism	主张一般概念由感官个别物归纳上升而得的学说，卡西尔以之为抽象论的同侪。	形而上学与认识论.认识论	关联：empiricism；关联：abstractionism	D2	cassirer	sq3
+category systems	以穷举世界最高种类为目标的分类纲领，与仅辨析概念区分的进路相对。	形而上学与认识论.形而上学	关联：category；关联：natural kind	D1	categories	sq3
+category distinctions	依语言预设与概念结构辨析事物类别的做法，不诉诸世界本身的最高种类。	形而上学与认识论.形而上学	关联：category；关联：presupposition	D1	categories	sq3
+identity conditions	判定某物在其存续期间是否仍为同一对象的充要条件，为类别个体化的依据。	形而上学与认识论.形而上学	上位：Identity；关联：sortal terms	D1	categories	sq3
+fundamental categories	其成员的存有与同一无法由其他更基本类别穷尽说明的最高类别。	形而上学与认识论.形而上学	上位：category；关联：Identity	D1	categories	sq3
+error variables	结构方程中代表未观测扰动、彼此无须独立的外生随机项。	科学、逻辑与数学.一般科学哲学	上位：structural equation models；关联：exogenous variables	D1	causal-models	sq3
+directed path	图中各边箭头方向首尾一致、自起点连贯指至终点的通道。	科学、逻辑与数学.一般科学哲学	上位：directed graph；关联：causal graph	D1	causal-models	sq3
+probabilistic theories	以原因改变结果发生概率为枢纽说明因果性的一组学说。	科学、逻辑与数学.一般科学哲学	关联：Causation；关联：conditional independence	D1	causation-probabilistic	sq3
+double-headed arrows	无环有向混合图中表示两变量共享未观测共同原因的记号。	科学、逻辑与数学.一般科学哲学	关联：latent common causes；上位：directed graph	D1	causation-probabilistic	sq3
+cell biology	以细胞为生命基本单位、研究其结构与过程的学科及其哲学反思对象。	科学、逻辑与数学.生物哲学	关联：molecular biology；关联：systems biology	D1	cell-biology	sq3
+electron microscopy	以电子束成像观察亚细胞结构的技术，被视为该学科建制化的关键手段。	科学、逻辑与数学.生物哲学	关联：systems biology；关联：organism	D1	cell-biology	sq3
+cell components	细胞内可经分馏分离的细胞器与结构单元，是机制式解释的对象。	科学、逻辑与数学.生物哲学	关联：organism；关联：mechanism	D1	cell-biology	sq3
+duan	孟子用以喻人性中善的萌芽，如恻隐、羞恶等四类苗裔。	哲学传统.中国哲学	上位：xin；关联：Mencius / Mengzi	D1	chinese-mind	sq3
+tian dao	自然与人事共有的分理结构，非仅语言或人事所专有。	哲学传统.中国哲学	上位：Dao；关联：xin	D1	chinese-mind	sq3
+correct naming	荀子一章之题，主张名实相符以定是非、别同异。	哲学传统.中国哲学	关联：Xunzi；关联：xin	D1	chinese-mind	sq3
+deliberate effort	荀子以“伪”字指心虑之后依能力而行的作为，与天性相对。	哲学传统.中国哲学	关联：Xunzi；关联：xin	D1	chinese-mind	sq3
+epistemic principles	齐硕姆知识论中联结直接明证与间接明证信念的紧密相扣的规则组。	形而上学与认识论.认识论	关联：Justification；关联：evidence	D1	chisholm	sq3
+sufficient causal condition	足以使某事件必然发生的先行条件，齐硕姆用以辨析自由与决定论。	形而上学与认识论.形而上学	关联：Causation；关联：determinism	D1	chisholm	sq3
+democratic character	加尔斯顿与古特曼共许的、支撑公民参与品性之养成目标。	价值理论.政治与社会哲学	关联：civic virtue；关联：democracy	D1	civic-education	sq3
+representative government	密尔所论以选举代表行使统治、兼具教育效果的政体形式。	价值理论.政治与社会哲学	关联：democracy；关联：civic virtue	D1	civic-education	sq3
+conscious social reproduction	古特曼所立的教育宗旨：社会有意识地塑造自身结构，并据此培育全体成员。	价值理论.政治与社会哲学	上位：social reproduction；关联：democracy	D1	civic-education	sq3
+aliquid	经院拉丁语中指思之不见矛盾的存有者，与虚无相对。	西方哲学史.近代哲学	关联：esse；关联：matter	D1	clauberg	sq3
+secondary matter	与原始质料相对、已具具体广延形态的物体性基质。	西方哲学史.近代哲学	上位：matter；关联：esse	D1	clauberg	sq3
+nearby world	安全性条件所考量的、与实在世界足够相似的可能情形。	形而上学与认识论.认识论	关联：safety；上位：possible worlds semantics	D1	closure-epistemic	sq3
+nearest world	敏感性条件所取、与实在世界最相似而命题为假的情形。	形而上学与认识论.认识论	关联：sensitivity/safety conditions；上位：possible worlds semantics	D1	closure-epistemic	sq3
+transmissivism	主张知识可经由已知蕴涵由前提传至结论的闭合辩护立场。	形而上学与认识论.认识论	上位：Transmission；关联：closure principle	D1	closure-epistemic	sq3
+closure failure	已知前提而不知其明显蕴涵，使知识闭合原则在个案中不成立。	形而上学与认识论.认识论	关联：closure principle；关联：relevant alternatives	D1	closure-epistemic	sq3
+ethical laws	科恩以为源于一神教的普遍道德规范观念，构成伦理学的历史起点。	西方哲学史.现代哲学	关联：moral law；关联：Ethics	D2	cohen	sq3
+infinitesimal method	科恩据以批评当时微积分基础、并为科学认识奠基的哲学方法。	科学、逻辑与数学.数学哲学	关联：calculus；关联：a priori	D1	cohen	sq3
+mathematical natural science	科恩视为经验范型的、以数学结构表述自然的理论体系。	科学、逻辑与数学.一般科学哲学	关联：a priori；关联：transcendental idealism	D1	cohen	sq3
+pure will	科恩伦理学体系的核心能力，指不杂经验动机而立法自身的意志。	价值理论.规范伦理学	上位：pure reason；关联：moral law	D1	cohen	sq3
+mutual commitment	交际各方对彼此所持规范态度的相互承担，为规范观的核心结构。	形而上学与认识论.语言哲学	上位：common ground；关联：mutual knowledge	D1	common-ground-pragmatics	sq3
+container view	把共同基础视为命题或可能世界之集合、以言语行为限制该集合的立场。	形而上学与认识论.语言哲学	上位：common ground；关联：possible worlds semantics	D1	common-ground-pragmatics	sq3
+unbounded common ground	要求相互信念无限阶递推的强式共同基础观，为最受争议的一支。	形而上学与认识论.语言哲学	上位：common ground；关联：mutual knowledge	D1	common-ground-pragmatics	sq3
+mentalist view	把共同基础理解为知识或信念等心理状态之结构的立场。	形而上学与认识论.语言哲学	上位：common ground；关联：assertion	D1	common-ground-pragmatics	sq3
+biologically plausible	评断计算模型与神经实现相合程度的用语，联结主义多以此自许。	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：neural network	D1	computational-mind	sq3
+internal neurophysiology	伯奇窄内容论证中界定个体内部生理状态范围的用语。	形而上学与认识论.心灵哲学	关联：externalism；关联：Representation	D1	computational-mind	sq3
+suppositional theory	以暂时假定前件并据以判断后件来说明条件句意义的学说。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional；关联：indicative conditionals	D1	conditionals	sq3
+conditional judgements	对若则式命题所作的接受或拒斥态度，由其可接受性所解释。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional；关联：indicative conditionals	D1	conditionals	sq3
+bare conditional	克拉策所举不含情态算子、仅由前后件构成的条件句结构。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional；关联：indicative conditionals	D2	conditionals	sq3
+conditional proof	自然演绎中由假定前件导出后件、从而获得条件句的推理规则。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：natural deduction；关联：conditional	D1	conditionals	sq3
+phenomenological question	探究某一动物若具意识则其主观经验如何、有何内容的问题。	形而上学与认识论.心灵哲学	关联：animal consciousness；关联：phenomenal character	D1	consciousness-animal	sq3
+nonhuman animals	人类以外具感知与行为能力的动物个体之统称，为意识研究的对象。	形而上学与认识论.心灵哲学	关联：animal consciousness；上位：organism	D1	consciousness-animal	sq3
+cephalopod mollusks	章鱼、乌贼与鱿鱼等具复杂神经系统的海洋无脊椎动物类群。	科学、逻辑与数学.生物哲学	关联：animal consciousness；关联：organism	D1	consciousness-animal	sq3
+consciousness science	二十一世纪兴起、以实验与理论并进研究意识的跨学科领域。	科学、逻辑与数学.认知科学哲学	关联：consciousness；关联：cognitive science	D1	consciousness-animal	sq3
+wil properties	吕康用以指对象看起来如何的性质，与感性性质相区别。	形而上学与认识论.心灵哲学	关联：sensory qualities；关联：phenomenal character	D1	consciousness-representational	sq3
+topical framework	中世纪论题篇传统中借论题定位从前件到后件之过渡的架构。	西方哲学史.中世纪哲学	关联：valid consequence	D2	consequence-medieval	sq3
+enthymematic consequences	需补入未明言前提方成有效三段论的推论式。	西方哲学史.中世纪哲学	关联：valid consequence；关联：enthymematic	D1	consequence-medieval	sq3
+expected good	规则被接受后依理性预期所生善的总量，为规则择取的评价标准之一。	价值理论.规范伦理学	关联：well-being；关联：Rule Consequentialism / rule-consequentialism	D1	consequentialism-rule	sq3
+full rule-consequentialism	仅以规则后果之善择取规则、并要求规则决定行为对错的严格形态。	价值理论.规范伦理学	上位：Rule Consequentialism / rule-consequentialism；关联：act-consequentialism	D1	consequentialism-rule	sq3
+act-consequentialist criterion	据行为所生之善是否少于其他可选方案判定行为对错的判准。	价值理论.规范伦理学	上位：act-consequentialism；关联：consequentialism	D1	consequentialism-rule	sq3
+political morality	罗尔斯式建构程序所产出的、适用于社会基本结构的规范整体。	价值理论.政治与社会哲学	关联：constructivism；关联：justice as fairness	D1	constructivism-political	sq3
+harmless injustice	反对意见所指：建构程序或容许不义而社会成员并不觉其害。	价值理论.政治与社会哲学	关联：constructivism；关联：justice as fairness	D1	constructivism-political	sq3
+moral constructivism	主张道德真理由某种程序性建构而非独立事实所确定的元伦理立场。	价值理论.元伦理学	上位：constructivism；关联：justice as fairness	D1	constructivism-political	sq3
+social unity	良好社会成员以共享价值调节根本政治分歧而达成的整合状态。	价值理论.政治与社会哲学	关联：justice as fairness；关联：political philosophy	D1	constructivism-political	sq3
+properly ignored	刘易斯注意力规则下，可被合理排除于考量范围的未实现可能性。	形而上学与认识论.认识论	关联：relevant alternatives；关联：skeptical hypothesis	D1	contextualism-epistemology	sq3
+knowledge claims	断言某人知某事的语句，其真值随归属语境而变。	形而上学与认识论.认识论	关联：knowledge attributions；关联：context	D1	contextualism-epistemology	sq3
+contract law	规制承诺与交换之成立及效力的法域，兼为法哲学检讨对象。	价值理论.法哲学	关联：obligation；关联：promises	D1	contract-law	sq3
+contractual obligations	合同当事人因缔结契约而相互负担的履行要求。	价值理论.法哲学	关联：obligation；关联：promises	D1	contract-law	sq3
+promissory morality	由许诺所生之道德义务构成的规范层，被用以说明合同的约束力。	价值理论.法哲学	关联：promises；关联：obligation	D1	contract-law	sq3
+standard forms	由一方预先拟定、供相对方概括接受的合同条款，其约束力存争议。	价值理论.法哲学	关联：promises；关联：obligation	D1	contract-law	sq3
+lewisian convention	在重复情境中因他人同样遵行而持续、且属纳什均衡的常规。	科学、逻辑与数学.社会科学哲学	上位：social conventions；关联：Nash equilibrium	D1	convention	sq3
+expected payoff	策略被选取后按概率加权的收益值，用于比较均衡的优劣。	科学、逻辑与数学.社会科学哲学	上位：payoff structure；关联：Nash equilibrium	D1	convention	sq3
+equilibrium selection	多重均衡并存时解释何者被实际采用的问题域。	科学、逻辑与数学.社会科学哲学	上位：equilibrium concept；关联：Nash equilibrium	D1	convention	sq3
+counterfactual principles	反事实条件句间被争论是否普遍成立的推理模式，如聚合与强化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：counterfactual conditional；关联：strict conditional	D1	counterfactuals	sq3
+infinite agglomeration	同一前件对可数无穷多后件的分别蕴含可合并为对其合取的蕴含。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional；关联：strict conditional	D1	counterfactuals.debates	sq3
+background facts	使反事实判断成立所倚赖、却难以非循环地列举的伴随事实。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional；关联：strict conditional	D1	counterfactuals	sq3
+cultural claims	少数群体向国家提出的豁免、协助、自治、承认与保存等诉求。	价值理论.政治与社会哲学	关联：cultural rights；关联：indigenous peoples	D1	culture	sq3
+societal culture	金里卡用以指覆盖公私全部活动领域、具共同制度与语言的世代文化。	价值理论.政治与社会哲学	关联：cultural rights；关联：indigenous peoples	D1	culture	sq3
+indigenous communities	先于国家建制而居其领土、保有独特制度与生活方式的群体。	价值理论.政治与社会哲学	关联：indigenous peoples；关联：cultural rights	D1	culture	sq3
+cultural preservation rights	使群体得以维系其语言、习俗与制度存续的集体性权利主张。	价值理论.政治与社会哲学	上位：cultural rights；关联：preservation	D1	culture	sq3
+market exchange	商品依价格在市场上转手、生产者与消费者互不直接消费其产品的交换形式。	价值理论.政治与社会哲学	关联：labor power；关联：surplus value	D1	capitalism	sq4
+capital accumulation	剩余价值再投入生产而使资本总额不断增殖的持续过程。	价值理论.政治与社会哲学	关联：surplus value；关联：labor power	D1	capitalism	sq4
+economic freedom	个人在不受他人强制的前提下处置自身劳动与财产的行动空间。	价值理论.政治与社会哲学	关联：Freedom；关联：private property	D1	capitalism	sq4
+kairetic account	斯特雷文斯以因果差异制造为核心的说明理论，主张剔除无关细节后抽象描述所保留者即解释力所在。	科学、逻辑与数学.一般科学哲学	上位：scientific explanation；关联：explanatory depth	D1	causal-explanation-science	sq4
+causal entailment	原因经由因果机制在律则支持下必然导致被解释项的推导关系。	科学、逻辑与数学.一般科学哲学	关联：entailment；关联：mechanistic explanation	D1	causal-explanation-science	sq4
+equilibrium explanations	不追溯具体因果路径、仅凭系统趋向平衡态即说明某结果何以出现的说明类型。	科学、逻辑与数学.一般科学哲学	上位：scientific explanation；关联：causal explanation	D2	causal-explanation-science	sq4
+causal dependence	一事件依反事实关系随另一事件的有无而发生或不发生的情形。	形而上学与认识论.形而上学	关联：counterfactual dependence；关联：counterfactual conditional	D1	causation-counterfactual	sq4
+causal chain	由实际事件按逐一因果依赖关系串联而成的有限序列。	形而上学与认识论.形而上学	关联：deviant causal chain；关联：counterfactual dependence	D1	causation-counterfactual	sq4
+ceteris paribus laws	在未受干扰的理想条件下成立、容许例外并限定适用领域的定律。	科学、逻辑与数学.一般科学哲学	关联：ceteris paribus；关联：special science laws	D1	ceteris-paribus	sq4
+independent variables	在比较性概括中取值可被研究者变动、其变化被认为引起另一量相应变化的因素。	科学、逻辑与数学.一般科学哲学	关联：intervention variable；关联：invariance	D2	ceteris-paribus	sq4
+better best system	把休谟式最佳系统论题加以比较级修正、将定律视为竞争性系统中最优者的主张。	科学、逻辑与数学.一般科学哲学	关联：special science laws；关联：stability theory	D2	ceteris-paribus	sq4
+chimeric research	以混合不同胚胎来源的细胞构造个体的研究活动及其伦理议题。	科学、逻辑与数学.医学哲学	关联：chimera(生物医学语境)；关联：stem cell research	D1	chimeras	sq4
+borderline persons	仅部分满足人格标准、其道德地位高低存争的个体。	价值理论.应用伦理学	关联：full moral status；关联：sentient beings	D1	chimeras	sq4
+unequal consideration	对道德地位较低的个体仍给予道德考量、但考量权重随地位分层的处理模型。	价值理论.应用伦理学	关联：full moral status；关联：moral status / moral standing	D2	chimeras	sq4
+room operator	在中文屋论证设想中按规则手册操作符号、被假设不谙中文的执行者。	形而上学与认识论.心灵哲学	关联：Chinese Room / Chinese Room argument；关联：virtual mind	D1	chinese-room	sq4
+civil rights laws	以禁止歧视并保障平等对待为内容的成文法律集合。	价值理论.法哲学	关联：civil rights；关联：equal protection	D1	civil-rights	sq4
+conditional threats	以若对方不遂其所愿即施加损害为内容的提议，用以改变对方的抉择。	价值理论.法哲学	关联：coercion；关联：coercive threats	D1	coercion	sq4
+direct force	直接作用于身体、使对象无从选择的物理强制方式。	价值理论.法哲学	关联：coercion；关联：violence	D1	coercion	sq4
+reasonable rejectability	一项安排若无法给出他人不能合理拒斥的理由，即不具正当性，此为审查国家强制的标准。	价值理论.法哲学	关联：reasonably reject；关联：state coercion	D2	coercion	sq4
+equal moral status	所有人类个体不论能力差异均享有同等分量的道德地位。	价值理论.应用伦理学	关联：full moral status；关联：impairment	D1	cognitive-disability	sq4
+individual attributes	个体自身具有、可作为道德地位归属依据的心理或生理特性。	价值理论.应用伦理学	关联：cognitive disability；关联：full moral status	D2	cognitive-disability	sq4
+political domination	一方以政治权力长期压制另一方、使其屈从的支配关系。	价值理论.政治与社会哲学	关联：domination；关联：colonialism	D1	colonialism	sq4
+native peoples	先于外来移入者定居于某地并保有自身制度的族群。	价值理论.政治与社会哲学	关联：indigenous peoples；关联：colonialism	D1	colonialism	sq4
+relational obligation	由个体与他人共处的社会关系本身所产生的义务，非出于自愿承诺。	价值理论.政治与社会哲学	关联：obligation；关联：common good	D1	common-good	sq4
+occasion meaning	表达式在特定语境中被说出时所表达的具体意义，与约定意义相对。	形而上学与认识论.语言哲学	关联：compositionality；关联：indexical	D1	compositionality	sq4
+immediate constituents	在句法推导中直接组合成更大表达式的下一层成分。	形而上学与认识论.语言哲学	关联：complex expressions；关联：direct compositionality	D1	compositionality	sq4
+global compositionality	整体表达式的意义由其结构与各层级成分（含复合成分）的意义共同决定的原则。	形而上学与认识论.语言哲学	上位：compositionality；关联：complex expressions	D1	compositionality	sq4
+rule-to-rule compositionality	为每一句法规则配置相应语义规则、使句法与语义同构的主张。	形而上学与认识论.语言哲学	上位：compositionality；关联：formal semantics	D1	compositionality	sq4
+meaning representation	以形式化结构记录语句意义的中间表示，供推理与生成使用。	科学、逻辑与数学.计算与信息哲学	关联：knowledge representation；关联：formal semantics	D1	computational-linguistics	sq4
+plan recognition	由观察到的行为推断行动者所图目标与计划的推理任务。	科学、逻辑与数学.计算与信息哲学	关联：artificial intelligence；关联：intentional stance	D1	computational-linguistics	sq4
+statistical semantics	以语料统计与分布信息推定词语意义的语义学路径。	科学、逻辑与数学.计算与信息哲学	上位：formal semantics；关联：machine learning	D2	computational-linguistics	sq4
+dynamic programming	把问题分解为重叠子问题、缓存已解结果以避免重复计算的算法范式。	科学、逻辑与数学.计算与信息哲学	关联：algorithm；关联：machine learning	D1	computational-linguistics	sq4
+lexical concepts	未被进一步分解、对应单一词汇项的初始概念。	形而上学与认识论.心灵哲学	上位：concept；关联：prototype theory	D1	concepts	sq4
+prototype structure	概念由典型样例的诸特征所组织、成员依相似程度归入的结构。	形而上学与认识论.心灵哲学	上位：prototype theory；关联：concept	D1	concepts	sq4
+abilities view	主张概念并非心理对象而是认知主体所具能力的立场。	形而上学与认识论.心灵哲学	关联：concept；关联：mental representation	D1	concepts	sq4
+complex concepts	由其他概念或更基本表征成分组合而成的概念。	形而上学与认识论.心灵哲学	上位：concept；关联：mental representation	D1	concepts	sq4
+relevance confirmation	证据对假说的支持取决于其使假说概率的增量而非终值的确认观。	科学、逻辑与数学.一般科学哲学	上位：confirmation theory；关联：bayesian confirmation	D1	confirmation	sq4
+entailment condition	若证据与背景知识逻辑蕴涵假说，则该证据确证该假说，属确证的充分条件式要求。	科学、逻辑与数学.一般科学哲学	关联：entailment；关联：confirmation theory	D1	confirmation	sq4
+special consequence condition	确证关系可传递至由被确证假说逻辑蕴涵的任何后承。	科学、逻辑与数学.一般科学哲学	关联：entailment；关联：confirmation theory	D1	confirmation	sq4
+observation report	记录直接观察所得、作为确证证据之基础的单称陈述。	科学、逻辑与数学.一般科学哲学	关联：observation；关联：confirmation theory	D2	confirmation	sq4
+conscientia	十七世纪拉丁语中兼指道德良知与心理意识的术语，后统一于意识义。	西方哲学史.近代哲学	关联：freedom of conscience；关联：consciousness	D1	consciousness-17th	sq4
+virtual reflection	思想自身内含的对思维主体的表征，无须另起二阶知觉，与单纯反思同指。	西方哲学史.近代哲学	关联：reflective act；关联：self-consciousness	D2	consciousness-17th	sq4
+perceptual distinctness	单子所具知觉在清晰程度上的差别，用来界定各实体相互区分的方式。	西方哲学史.近代哲学	关联：perception；关联：consciousness	D2	consciousness-17th	sq4
+reflective thought	以另一思想为对象、对其加以把握的二阶思维活动。	西方哲学史.近代哲学	关联：reflective act；关联：consciousness	D1	consciousness-17th	sq4
+analytic tradition	以语言分析与逻辑论证为主要方法的二十世纪英语哲学传统。	西方哲学史.现代哲学	关联：analytic philosophy；关联：phenomenology	D1	consciousness-intentionality	sq4
+phenomenological tradition	以对显现方式的描述为方法、上承胡塞尔与海德格尔的哲学传统。	西方哲学史.现代哲学	关联：phenomenology；关联：analytic philosophy	D1	consciousness-intentionality	sq4
+unified consciousness	在某一时刻诸经验同属一个主体、彼此通达的整体状态。	形而上学与认识论.心灵哲学	上位：unity thesis；关联：access unity	D1	consciousness-unity	sq4
+two-stream model	认为裂脑受试者同时拥有两条彼此独立、各自完整的意识流的解释模型。	形而上学与认识论.心灵哲学	关联：split brain；关联：unity thesis	D2	consciousness-unity	sq4
+diachronic unity	同一主体跨越时间而保持经验连贯的统合关系。	形而上学与认识论.心灵哲学	上位：unity thesis；关联：temporality	D1	consciousness-unity	sq4
+focal attention	注意集中于某一对象或内容、使其在意识中凸显的认知状态。	形而上学与认识论.心灵哲学	关联：attention；关联：access consciousness	D1	consciousness-unity	sq4
+burkean conservatism	以伯克为宗、对人类理性能力持审慎怀疑态度的保守主义支派。	价值理论.政治与社会哲学	上位：conservatism；关联：Enlightenment	D1	conservatism	sq4
+glorious revolution	一六八八年英国以不流血方式更替王位、确立议会主权的政治事件。	西方哲学史.近代哲学	关联：conservatism；关联：Enlightenment	D1	conservatism	sq4
+revealing activity	罗兰兹延展心灵论中身心与环境的交互活动，被认为即内容的显现过程。	形而上学与认识论.心灵哲学	关联：state-oriented extended mind；关联：mental representation	D2	content-externalism	sq4
+etiological theory	以性状被选择的历史而非当下功效来界定其功能的学说。	科学、逻辑与数学.生物哲学	关联：teleosemantics；关联：information	D2	content-teleological	sq4
+future people	尚未存在而将因当代人行为受到影响的后代个体。	价值理论.规范伦理学	关联：future generations；关联：obligation	D1	contractualism	sq4
+reasonable rejection	一项原则若他人有合理理由拒斥，则其不可作为共同行为依据的检验。	价值理论.规范伦理学	关联：reasonably reject；关联：impartiality	D1	contractualism	sq4
+impartial reasons	不偏向任何特定个人、对所有人同等有效的行动理由。	价值理论.规范伦理学	关联：impartiality；关联：contractualism	D2	contractualism	sq4
+anthropic principle	主张观测所得宇宙特征须与观测者存在条件相容的原则。	科学、逻辑与数学.物理科学哲学	上位：weak anthropic principle；关联：cosmological models	D1	cosmology-theology	sq4
+physical cosmology	以物理学理论与观测研究宇宙整体结构、起源与演化的学科。	科学、逻辑与数学.物理科学哲学	关联：cosmological models；关联：Big Bang	D1	cosmology-theology	sq4
+special obligations	因与特定他人的关系或承诺而生、相对于一般义务的加重义务。	价值理论.规范伦理学	关联：obligation；关联：patriotism	D1	cosmopolitanism	sq4
+conservation thesis	受造物的持续存在每一刻都依赖上帝维系活动的论题。	形而上学与认识论.宗教哲学	关联：continuous creation theory；关联：occasionalism	D1	creation-conservation	sq4
+agent-patient theory	以保全有受动对象而创造无，来区分创造与保全两种神圣活动的理论。	形而上学与认识论.宗教哲学	关联：continuous creation theory；关联：divine attributes	D2	creation-conservation	sq4
+creative process	产生新颖且具价值之成果的心理与行动历程。	价值理论.美学	上位：creativity；关联：divergent thinking	D1	creativity	sq4
+creative product	被视为新颖且具价值的观念、作品或制品。	价值理论.美学	上位：creativity；关联：aesthetic value	D1	creativity	sq4
+value condition	创造力定义中要求成果须具价值而非仅止于新异的条件。	价值理论.美学	关联：creativity；关联：aesthetic value	D2	creativity	sq4
+cultural variants	在人群间被模仿传递、可发生变异的文化单位。	科学、逻辑与数学.认知科学哲学	关联：cultural evolution；关联：social learning	D1	culture-cogsci	sq4
+individual learning	个体凭自身经验获得技能与知识、不经他人传递的学习方式。	科学、逻辑与数学.认知科学哲学	关联：social learning；关联：cultural evolution	D1	culture-cogsci	sq4
+epistemic norms	规定信念之形成与维持应如何才正当的规范。	形而上学与认识论.认识论	关联：epistemic；关联：cultural evolution	D1	culture-cogsci	sq4
+human knowing	库萨笔下人类以度量与比较把握对象、终不能穷尽其本质的认识活动。	西方哲学史.文艺复兴与宗教改革	关联：learned ignorance；关联：divine intellect	D2	cusanus	sq4
+divine not-other	库萨晚期以“非他者”指称上帝，谓其先于一切他异区分而规定万物。	西方哲学史.文艺复兴与宗教改革	关联：coincidence of opposites；关联：absolute maximum	D1	cusanus	sq4
+created universe	作为上帝摹本而被造、在时空中展开的有限宇宙总体。	西方哲学史.文艺复兴与宗教改革	关联：absolute maximum；关联：emanation	D1	cusanus	sq4
+presuppositional account	把范畴错误句的失当解释为句子所预设的存在或范畴前提未获满足的语义说明。	形而上学与认识论.语言哲学	关联：presupposition failure；关联：category mistake	D1	category-mistakes	sq5
+contentlessness view	主张范畴错误句有意义却不表达完整命题、因而缺乏内容的语义说明。	形而上学与认识论.语言哲学	关联：meaninglessness view；关联：truthvaluelessness view	D1	category-mistakes	sq5
+syntactic approach	以句法层面的选择限制被违反来判定范畴错误句失当的研究路线。	形而上学与认识论.语言哲学	关联：category mistake；关联：predication	D1	category-mistakes	sq5
+copredication sentences	同一指称对象同时承受分属不同语义范畴的谓词的句子。	形而上学与认识论.语言哲学	关联：predication；关联：category mistake	D1	category-mistakes	sq5
+causal loops	事件首尾相接、每一环节同时充当原因与结果的闭合因果链条。	形而上学与认识论.形而上学	上位：causal relation；关联：backward causation	D1	causation-backwards	sq5
+forward causation	原因在时间上先于结果、沿通常时间方向起作用的因果关系。	形而上学与认识论.形而上学	上位：causal relation；关联：backward causation	D1	causation-backwards	sq5
+positive energy	按通常时间方向描述时粒子所携带能量取正号的取值。	科学、逻辑与数学.物理科学哲学	关联：tachyon；关联：backward causation	D1	causation-backwards	sq5
+negative energy	按逆向时间方向描述时粒子所携带能量取负号的取值。	科学、逻辑与数学.物理科学哲学	关联：tachyon；关联：backward causation	D1	causation-backwards	sq5
+causal effect	因果模型中由对某一变量的干预所引起的另一变量的变化。	形而上学与认识论.形而上学	上位：causal relation；关联：causal modeling	D1	causation-mani	sq5
+counterfactual formulation	以反事实条件句陈述可操纵性理论核心主张的表述方式。	形而上学与认识论.形而上学	关联：interventionism；关联：counterfactual dependence	D1	causation-mani	sq5
+direct cause	不经中间环节即产生结果的变量或事件。	形而上学与认识论.形而上学	上位：causal relation；关联：causal modeling	D1	causation-mani	sq5
+causal notions	物理学与形而上学论争中用于指称原因、结果及其联系的概念群。	科学、逻辑与数学.物理科学哲学	上位：causal relation；关联：causal asymmetry	D1	causation-physics	sq5
+final conditions	物理系统在演化末端的完整状态规定，与初始条件相对而言。	科学、逻辑与数学.物理科学哲学	关联：initial condition；关联：causal asymmetry	D1	causation-physics	sq5
+initial randomness assumption	以初始条件彼此随机独立为前提、用于推导共同因原则的假定。	科学、逻辑与数学.物理科学哲学	关联：common cause；关联：causal asymmetry	D1	causation-physics	sq5
+time step	元胞自动机每次同步更新全部元胞状态所对应的一步离散时长。	科学、逻辑与数学.计算与信息哲学	上位：cellular automata；关联：computation	D1	cellular-automata	sq5
+finite nature	认为空间、时间及一切物理量在某个尺度上均为离散而有限的主张。	科学、逻辑与数学.计算与信息哲学	上位：cellular automata；关联：computation	D2	cellular-automata	sq5
+han commentators	汉代易学的注疏群体，以卦序重整与宇宙论解释推进《易经》的体系化。	哲学传统.中国哲学	上位：Book of Changes；关联：Neo-Confucianism	D1	chinese-change	sq5
+chinese epistemology	以中国经典文本为对象、考察知识、名实与知行关系的认识论研究领域。	哲学传统.中国哲学	关联：correct names；关联：zhi xing heyi	D1	chinese-epistemology	sq5
+zhi	中国古典认识论中指主体对对象的把握与辨识的单字，与表示践行的行相对而言。	哲学传统.中国哲学	关联：ming (name)；关联：liangzhi	D2	chinese-epistemology	sq5
+christian orthodoxy	基督教在帕特里帕时期由公会议与信条确立的正统教义边界。	形而上学与认识论.宗教哲学	上位：philosophical theology；关联：heresy	D1	christiantheology-philosophy	sq5
+revealed truths	神学据以出发、由神圣启示而非理性论证获得的真理。	形而上学与认识论.宗教哲学	关联：philosophical theology；关联：analytic theology	D1	christiantheology-philosophy	sq5
+civil disobedients	以公开、非暴力且出于良知的方式违反法律以抗议不义的人。	价值理论.政治与社会哲学	上位：civil disobedience；关联：conscientious objection	D1	civil-disobedience	sq5
+political participation	公民通过投票、结社、抗议等方式介入公共决策的活动。	价值理论.政治与社会哲学	关联：civil disobedience；关联：publicity	D1	civil-disobedience	sq5
+property damage	公民不服从争论中被用作衡量非暴力界限的财物损毁行为。	价值理论.政治与社会哲学	关联：civil disobedience；关联：publicity	D1	civil-disobedience	sq5
+hunger strikes	以拒食作为抗议与施压手段的非暴力行动形式。	价值理论.政治与社会哲学	关联：civil disobedience；关联：social movement	D1	civil-disobedience	sq5
+climate science	以地球气候系统的观测、模拟与预测为对象的科学研究领域。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：climate model	D1	climate-science	sq5
+climate scientists	从事气候系统研究与建模的专业研究者群体。	科学、逻辑与数学.一般科学哲学	上位：climate model；关联：observation	D1	climate-science	sq5
+surface temperature	地球表层大气与陆面、海面交界的温度测度，是气候观测的核心变量。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：observation	D1	climate-science	sq5
+greenhouse gas	吸收并再辐射长波辐射、从而使低层大气增温的气体。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：climate model	D1	climate-science	sq5
+human thinking	人类在推理、判断与问题解决中运用概念与信息的认知活动。	科学、逻辑与数学.认知科学哲学	关联：cognition；关联：cognitive science	D1	cognitive-science	sq5
+residential segregation	不同群体在城市居住空间上高度分离、形成同质社区的现象。	科学、逻辑与数学.社会科学哲学	关联：agent-based modeling；关联：simulation	D1	computational-philosophy	sq5
+computational techniques	计算哲学用以模拟、扩展哲学研究的形式化与仿真手段。	科学、逻辑与数学.计算与信息哲学	关联：agent-based modeling；关联：simulation	D1	computational-philosophy	sq5
+cognitive diversity	群体成员在信念、启发式与推理方式上的差异性分布。	科学、逻辑与数学.社会科学哲学	关联：social epistemology；关联：agent-based modeling	D1	computational-philosophy	sq5
+digital computer	以离散数字信号表示并处理数据的自动计算装置。	科学、逻辑与数学.计算与信息哲学	关联：analytical engine；关联：universal computation	D1	computing-history	sq5
+evil action	在恶的窄概念下被视为最应受谴责、并造成或容许重大伤害的行为。	价值理论.元伦理学	关联：evil-making properties；关联：evil personhood	D1	concept-evil	sq5
+evil character	以品格或品性为恶之所在、而非仅以行为判定恶的解释进路。	价值理论.元伦理学	关联：evil personhood；关联：character	D1	concept-evil	sq5
+evil feelings	以情感或态度为致恶属性的解释进路所指的感受状态。	价值理论.元伦理学	关联：evil-making properties；关联：moral psychology	D1	concept-evil	sq5
+regularity accounts	主张恶人按常规或习惯方式拥有致恶属性的说明。	价值理论.元伦理学	关联：evil personhood；关联：evil-making properties	D1	concept-evil	sq5
+training set	机器学习中用于调整权重、供网络学习的一组样例。	科学、逻辑与数学.计算与信息哲学	上位：connectionism；关联：neural network	D1	connectionism	sq5
+symbolic processing	以显式符号结构与规则操作为核心的认知加工方式。	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：classicism	D1	connectionism	sq5
+prefrontal cortex	大脑额叶前部、参与注意、决策与自我监控的皮层区域。	科学、逻辑与数学.认知科学哲学	关联：attention；关联：phenomenal consciousness	D1	consciousness-neuroscience	sq5
+generic consciousness	关于某一状态是否有意识而非其内容为何的说明层面。	形而上学与认识论.心灵哲学	上位：consciousness；关联：phenomenal consciousness	D2	consciousness-neuroscience	sq5
+specific consciousness	关于有意识状态的内容为何的说明层面。	形而上学与认识论.心灵哲学	上位：consciousness；关联：phenomenal consciousness	D2	consciousness-neuroscience	sq5
+ventral stream	视觉皮层中沿腹侧延伸、负责物体识别与性状表征的通路。	科学、逻辑与数学.认知科学哲学	关联：attention；关联：phenomenal consciousness	D1	consciousness-neuroscience	sq5
+moral rightness	行为在道德上得到正当许可或要求的性质。	价值理论.规范伦理学	关联：consequentialism；关联：value	D1	consequentialism	sq5
+desire satisfaction	欲望所指事态的实现，福利主义将其视为价值所在。	价值理论.价值论	关联：welfarism；关联：value	D1	consequentialism	sq5
+fixed view	主张宪法含义固定于制定或修正时点、不随社会变迁而变的解释立场。	价值理论.法哲学	上位：constitutional interpretation；关联：originalism	D2	constitutionalism	sq5
+living constitutionalism	主张宪法含义应随社会条件与价值变迁而演进、反对固定于制定时点的解释理论。	价值理论.法哲学	上位：constitutional interpretation；关联：originalism	D1	constitutionalism	sq5
+twin oscar	孪生地球上与地球奥斯卡分子逐一相同、但所处环境不同的对应个体。	形而上学与认识论.语言哲学	上位：Twin Earth；关联：broad content	D2	content-narrow	sq5
+mirror man	大脑左右完全对称、因而可设想其两半各自产生相同心理状态的思想实验角色。	形而上学与认识论.语言哲学	关联：narrow content；关联：intrinsic property	D2	content-narrow	sq5
+mapping conception	以心理状态到可能世界命题的映射刻画窄内容的解释路线。	形而上学与认识论.语言哲学	上位：narrow content；关联：diagonal proposition	D1	content-narrow	sq5
+contemporary social contract	以反事实协议与证成问题为核心、区别于古典契约论的当代契约论形态。	价值理论.政治与社会哲学	上位：social contract；关联：contractarianism	D1	contractarianism-contemporary	sq5
+deliberative model	契约论中以理性审议而非讨价还价来刻画各方达成一致的模型。	价值理论.政治与社会哲学	上位：social contract；关联：deliberation	D1	contractarianism-contemporary	sq5
+counterfactual agreement	未必实际发生、仅作为证成装置被设想的契约各方一致同意。	价值理论.政治与社会哲学	上位：social contract；关联：justificatory problem	D1	contractarianism-contemporary	sq5
+created nature	康威三层存在论中低于中间本性、由心灵与身体构成的被造层次。	西方哲学史.近代哲学	关联：middle nature；关联：third species	D2	conway	sq5
+criminal proceedings	刑事司法中由国家机关对被告提起追诉、要求其在法庭上作答的程序。	价值理论.法哲学	关联：mens rea；关联：actus reus	D1	criminal-law	sq5
+criminal liability	行为人因实施符合构成要件的违法行为而应承担刑法上的不利后果。	价值理论.法哲学	关联：mens rea；关联：retributivism	D1	criminal-law	sq5
+curial view	主张刑法的独特功能在于把疑犯传唤到法庭、令其对自身行为作出交代的说明。	价值理论.法哲学	关联：culpability；关联：retributivism	D2	criminal-law	sq5
+curry-paradox lemma	在特定理论中，若条件句同时满足同一律与收缩，则任一语句皆可导出的引理。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：contraction	D1	curry-paradox	sq5
+troubling claim	对每一理论，只要存在柯里语句即可导出矛盾结论的定理陈述。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：modus ponens	D2	curry-paradox	sq5
+weakly contraction-free	既允许带假设的肯定前件、又拒绝条件证明的条件句回应路线。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：contraction	D2	curry-paradox	sq5
+agency theory	以能动者的干预与操控能力来解释因果关系的理论进路。	形而上学与认识论.形而上学	上位：causal relation；关联：interventionism	D1	causation-mani.early-agency	sq5

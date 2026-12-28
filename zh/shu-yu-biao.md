@@ -832,6 +832,18 @@
 | avidyā | अविद्या | 无明 | concept-emotion-india | 佛学大辞典（丁福保：梵语 avidyā，汉译“无明”）；法鼓文理学院 DILA《翻译名义大集》梵汉对照；学界通行＋2026-12-28 检索凭证 | 2026-12-28 |
 | antaḥkaraṇa | अन्तःकरण | 内官（内作具） | perception-india | 孙晶译释《示教千则》（商务印书馆）作“内官（antahkarana）”；真谛译《金七十论》作“内作具”；2026-12-28 检索凭证：中华典藏《示教千则》第十三章／CBETA T54n2137 | 2026-12-28 |
 | asymblētoi arithmoi | ἀσύμβλητοι ἀριθμοί | 不可比较的数（亦作“不可相通”） | wilson | 学界英译“incomparable numbers”（Cook Wilson 1904《Classical Review》文题；Tarán 1978《GRBS》19:83–90；Ross 注）；中译亚里士多德《形而上学》吴寿彭译本作“不可相通”（《哲学研究》1996 年第 1 期引）；2026-12-28 检索凭证（GRBS 论文页、《哲学研究》页面） | 2026-12-28 |
+| animal minds | — | 动物心智 | comparative-cognition | 非人动物所具有的知觉、情绪与推理等心理生活总体；en/c/comparative-cognition.md:51 语境核；首见 comparative-cognition | 2026-12-29 |
+| analog content | — | 类比内容 | consciousness-higher | 不按概念切分、以连续量值呈现的知觉内容；核证 2026-12-29（Carruthers 高阶理论文献与汉语心灵哲学译作通行“类比内容”，与 digital content 对举）；en/c/consciousness-higher.md:27 语境核；首见 consciousness-higher | 2026-12-29 |
+| algebraic topology | — | 代数拓扑 | category-theory:43 | 数学分支通行译名；首见 category-theory:43 | 2026-12-29 |
+| affective connection | — | 感通 | confucianism-modern:95 | 源文自释（gantong 感通，Tang 君毅核心概念）；库内已有 gantong＝感通 键，该英文键为其通行英译；首见 confucianism-modern:95、103；撞形豁免 2026-12-29：同概念异语（affective connection 为 gantong 感通的通行英译键），按条目语境引用，不合并 | 2026-12-29 |
+| ary connective | — | 元联结词 | connectives-logic:13 | 逻辑学通行（n-ary connective 之截短，指论元数固定的联结词）；首见 connectives-logic:13 | 2026-12-29 |
+| aliquid | — | 某物 | clauberg | 经院拉丁术语，原文自释为“思之不见矛盾者”，按字面通行译法；原文见 clauberg:92 | 2026-12-29 |
+| act-consequentialist criterion | — | 行为后果论标准 | consequentialism-rule | 原文方框内判准名，与库内 act-consequentialism＝行为后果论 配套；原文见 consequentialism-rule:105 | 2026-12-29 |
+| abilities view | — | 能力观 | concepts | 概念本体论立场名（the abilities view：概念即认知能力）；首见 concepts:29；与库内 ability hypothesis＝能力假说 分列 | 2026-12-29 |
+| analytic tradition | — | 分析传统 | consciousness-intentionality | 心灵哲学通行表述（the analytic heritage／tradition，与现象学传统对举）；首见 consciousness-intentionality:9；库内已有 analytic philosophy＝分析哲学 | 2026-12-29 |
+| anthropic principle | — | 人择原理 | cosmology-theology | 宇宙学与神学交叉通行名；库内已有 weak anthropic principle＝弱人择原理（审定只收“人择原理”）；本条为总名，取“人择原理”；查证 2026-12-29（据库内该键注记“审定只收人择原理”与术语在线配对线索，本片不写审定，仅记通行） | 2026-12-29 |
+| agent-patient theory | — | 施动者—受动者理论 | creation-conservation | Craig 理论名（agent-patient theory：保全有受动者而创造无）；库内未有 agent／patient 复合键，按库内 agent／patient 通行译“施动者／受动者”定形；查证 2026-12-29（据原文 134–138 行语境定形并存疑） | 2026-12-29 |
+| agency theory | — | 能动性理论 | causation-mani.early-agency | 多译法择一（能动性理论／行动者理论）；检索 2026-12-29 未见中文辞书审定配对，取学界通行“能动性理论”；原文见 en/c/causation-mani.early-agency.md:7 | 2026-12-29 |
 
 ## B
 
@@ -1136,6 +1148,13 @@
 | bi (賁, Elegance) | 賁 | 贲 | chinese-change | 《周易》六十四卦卦名（第22卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
 | ba | 霸 | 霸 | xunzi | 古典政治术语（《荀子·王霸》王霸之辨；SEP Xunzi “tyrant or hegemon (ba 霸)”；2026-12-28 检索凭证） | 2026-12-28 |
 | Übermensch | Übermensch | 超人 | benjamin | 学界通行（尼采《查拉图斯特拉如是说》通行译“超人”）＋2026-12-28 检索凭证 | 2026-12-28 |
+| boolean valuations | — | 布尔赋值 | connectives-logic:47 | 逻辑学通行（真值函数赋值族，与一般赋值对举）；首见 connectives-logic:47 | 2026-12-29 |
+| biologically plausible | — | 生物学上合理的 | computational-mind | 联结主义比较中的通行评语，按合理义直译；原文见 computational-mind:156 | 2026-12-29 |
+| bare conditional | — | 裸条件句 | conditionals | Kratzer 术语通行直译；原文见 conditionals:332 | 2026-12-29 |
+| background facts | — | 背景事实 | counterfactuals | Goodman 问题核心短语，按背景加事实直译；原文见 counterfactuals:148 | 2026-12-29 |
+| better best system | — | 更优最佳系统 | ceteris-paribus | Humean 最佳系统理论的比较级变体（Better Best Systems，Cohen & Callender）；汉语无定译，据库内最佳系统族体例暂定并存疑；查证 2026-12-29（Exa 检索见 Backmann & Reutlinger 2014 篇名 Better Best Systems. Too Good To Be True，汉语译名未见） | 2026-12-29 |
+| borderline persons | — | 边缘人格者 | chimeras | DeGrazia 道德地位分层用语（borderline persons 指仅部分满足人格标准的个体）；汉语生命伦理学多作“边缘人格者／边界性人格者”，存疑择一；查证 2026-12-29（Exa 检索见台大孙效智《处于边缘情境中人类生命之形上与道德地位》、刘星 2023《有关道德地位的五种理论》，未见该键固定译名） | 2026-12-29 |
+| burkean conservatism | — | 伯克式保守主义 | conservatism | 词条自设分型（1.2 Narrow sense or Burkean conservatism）；伯克（Burke）通行汉译加“式”，学界通行；首见 conservatism:35；库内已有 conservatism＝保守主义 | 2026-12-29 |
 
 ## C
 
@@ -2174,6 +2193,77 @@
 | chao jingyan | 超經驗 | 超经验 | confucianism-modern | 徐复观用语（SEP Modern Confucianism：supra-empirical chao jingyan 超經驗，引 Xu 1963；2026-12-28 检索凭证） | 2026-12-28 |
 | chŏngjwa chonsim(靜坐存心) | 靜坐存心 | 静坐存心 | korean-confucianism | SEP Korean Confucianism “quiet-sitting … chŏngjwa chonsim (靜坐存心)”（引 Palais 1996: 181）；2026-12-28 检索凭证 | 2026-12-28 |
 | Chosŏn Neo-Confucianism | Chosŏn Neo-Confucianism | 朝鲜性理学 | korean-confucianism | 学界通行（李学堂《朝鲜朝中期的阳明学辨——以退溪、西厓、栗谷为中心的讨论》，《中国哲学史》2022 年第 6 期；陈来《近世东亚儒学研究》；Acta Koreana 论文用 Chosŏn Sŏngnihak／朝鮮性理學）；2026-12-28 检索凭证 | 2026-12-28 |
+| conceptual engineering | — | 概念工程 | carnap | 以设计、改良或替换概念与语言框架为哲学任务；原文引号内用语见 carnap.md:15、carnap.methodology.md:9、carnap.tolerance-metaphysics.md:81；首见 carnap | 2026-12-29 |
+| composition principle | — | 构成原则 | collins | 整体的一切属性均为部分属性的合成、凡不合此式者非实在属性；原文 Clarke 的 Composition Principle 见 collins.md:101；首见 collins | 2026-12-29 |
+| causal reasoning | — | 因果推理 | comparative-cognition | 依据事件间因果联系而非仅凭联想做出推断的认知能力；en/c/comparative-cognition.md:27、7 语境核；首见 comparative-cognition | 2026-12-29 |
+| complex cognition | — | 复杂认知 | comparative-cognition | 涵盖情节记忆、未来规划与想象等较高阶整合能力的类别；原文引号内用语见 comparative-cognition.md:27；首见 comparative-cognition | 2026-12-29 |
+| cellular automaton | — | 元胞自动机 | computation-physicalsystems | 由规则统一更新的离散格胞阵列，每格胞按邻域状态取有限值之一；核证 2026-12-29（《自动化科学技术名词》第二版 04.0464 元胞自动机 cellular automata）；en/c/computation-physicalsystems.md:232 语境核；首见 computation-physicalsystems；撞形豁免 2026-12-29：同概念异形（cellular automata／automaton 单复数异形，同指元胞自动机），不合并 | 2026-12-29 |
+| condemned articles | — | 被谴责命题 | condemnation | 1277 年巴黎谴责所禁的 219 条神学与哲学命题；en/c/condemnation.md:17、27 语境核；TBX 已有 censured propositions＝被谴责命题，本键指条目集合；首见 condemnation | 2026-12-29 |
+| cyrenaic sects | — | 昔勒尼诸派 | cyrenaics | 海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派；en/c/cyrenaics.md:7 语境核；首见 cyrenaics | 2026-12-29 |
+| conceptual capacities | — | 概念能力 | content-nonconceptual | 主体借以把握概念、判断内容的概念性辨认与运用能力；en/c/content-nonconceptual.md:7 语境核；首见 content-nonconceptual | 2026-12-29 |
+| capability theory | — | 可行能力理论 | capability-approach:27 | 学界通行直译（与已登记 capability approach＝可行能力进路 对举，源文 §1.2 专节讨论）；首见 capability-approach:27 | 2026-12-29 |
+| classical chinese | — | 古汉语 | chinese-translate-interpret:13 | 学界通行（汉语史与汉学文献）；候选池误标 person，按术语登记；首见 chinese-translate-interpret:13 | 2026-12-29 |
+| clinical care | — | 临床照护 | clinical-research:75 | 医学伦理文献通行（与临床研究对举；CIOMS 中文本用“临床照护”）；首见 clinical-research:75 | 2026-12-29 |
+| clinical benefit | — | 临床受益 | clinical-research:27 | 医学伦理学通行（研究干预对参与者的潜在临床惠益，与净风险对举）；首见 clinical-research:27 | 2026-12-29 |
+| canary yellow | — | 金丝雀黄 | color:104 | 颜色哲学通行例证色名（黄鸟色样，用于范式信念讨论）；首见 color:104 | 2026-12-29 |
+| computational system | — | 计算系统 | computer-science:7 | 计算机科学哲学通行（本词条专节题名，与硬件／软件分层本体对应）；首见 computer-science:7、9 | 2026-12-29 |
+| correctness criteria | — | 正确性判据 | computer-science:58 | 计算机科学哲学通行（规范对计算系统提出的正确性标准）；首见 computer-science:58、66；撞形豁免 2026-12-29：同概念异形（correctness criterion／criteria 单复数异形，同指正确性判据），不合并 | 2026-12-29 |
+| conceptual artworks | — | 观念艺术作品 | conceptual-art:25 | 艺术哲学通行（观念艺术的具体作品，与“观念艺术”学科名分立）；首见 conceptual-art:25 | 2026-12-29 |
+| colour sensations | — | 颜色感觉 | condillac:53 | 经验论知觉哲学通行（英式拼写，库内 color 系主形为美式，按原文照录键形）；首见 condillac:53 | 2026-12-29 |
+| creative subject | — | 创造主体 | continuity:445 | 多译法择一；WebSearch 核证 2026-12-29（布劳威尔直觉主义语境，浙大讲座报道作“创造性主体”，学界亦作“创造主体”；取“创造主体”作术语名）；首见 continuity:445；撞形豁免 2026-12-29：同概念异形（creating subject／creative subject 为直觉主义同一概念的两种英文形），不合并 | 2026-12-29 |
+| corrupt action | — | 腐败行为 | corruption:31 | 米勒用语（腐化道德品质的习惯性行为）；首见 corruption:31、41 | 2026-12-29 |
+| category systems | — | 范畴系统 | categories | 学界通行直译（与 category differences 对举的范畴分类纲领）；首见 categories:7 | 2026-12-29 |
+| category distinctions | — | 范畴区分 | categories | 学界通行直译（自然语言范畴区分为题）；原文见 categories:225 | 2026-12-29 |
+| cell biology | — | 细胞生物学 | cell-biology | 学科通行译名，与库内 molecular biology＝分子生物学、systems biology＝系统生物学 同族；首见 cell-biology:1 | 2026-12-29 |
+| cell components | — | 细胞组分 | cell-biology | 细胞生物学通行直译（分馏所得细胞器与结构单元）；原文见 cell-biology:83 | 2026-12-29 |
+| correct naming | — | 正名 | chinese-mind | 原文以 Correct Naming 对译 *Zheng Ming* 正名；原文见 chinese-mind:283 | 2026-12-29 |
+| conscious social reproduction | — | 自觉的社会再生产 | civic-education | Gutmann 核心术语的自洽直译，与库内 social reproduction＝社会再生产 分列；原文见 civic-education:136 | 2026-12-29 |
+| closure failure | — | 闭合失效 | closure-epistemic | 闭合争论通行术语，按 failure 字面直译；原文见 closure-epistemic:13 | 2026-12-29 |
+| container view | — | 容器观 | common-ground-pragmatics | Geurts 综述三观之一，按字面直译，与库内 common ground＝共同基础 配套；原文见 common-ground-pragmatics:19 | 2026-12-29 |
+| conditional judgements | — | 条件判断 | conditionals | Edgington 篇内核心短语，按判断义直译；原文见 conditionals:7 | 2026-12-29 |
+| conditional proof | — | 条件证明 | conditionals | 自然演绎规则通行译名（CP）；原文见 conditionals:53 | 2026-12-29 |
+| cephalopod mollusks | — | 头足类软体动物 | consciousness-animal | 动物学通行汉名；原文见 consciousness-animal:192 | 2026-12-29 |
+| consciousness science | — | 意识科学 | consciousness-animal | 原文并称新兴领域，按字面直译，与库内 consciousness＝意识 配套；原文见 consciousness-animal:7 | 2026-12-29 |
+| contract law | — | 合同法 | contract-law | 法域通行译名，与篇题 Philosophy of Contract Law 对应；首见 contract-law:1 | 2026-12-29 |
+| contractual obligations | — | 合同义务 | contract-law | 法哲学通行译法，与库内 obligation＝义务 配套；原文见 contract-law:17 | 2026-12-29 |
+| counterfactual principles | — | 反事实原则 | counterfactuals | 副题与节标题固定用语（Debates over Counterfactual Principles），按字面直译；原文见 counterfactuals:77 | 2026-12-29 |
+| cultural claims | — | 文化主张 | culture | 篇首核心短语，按主张义直译，与库内 cultural rights＝文化权利 分列；原文见 culture:7 | 2026-12-29 |
+| cultural preservation rights | — | 文化保存权 | culture | 小节标题权利名，按保存加权利直译；原文见 culture:133 | 2026-12-29 |
+| capital accumulation | — | 资本积累 | capitalism | 政治经济学通行直译（马克思《资本论》accumulation of capital）；首见 capitalism:23（relentless accumulation of capital）；与库内 surplus value 关联 | 2026-12-29 |
+| causal entailment | — | 因果蕴涵 | causal-explanation-science | 科学哲学通行直译（Strevens 两要素说，causally entails the explanandum）；首见 causal-explanation-science:35；与库内 entailment＝蕴涵 同族 | 2026-12-29 |
+| causal dependence | — | 因果依赖 | causation-counterfactual | counterfactual 理论核心概念；汉语多作“因果依赖”，须与库内 counterfactual dependence＝反事实依赖 分流；查证 2026-12-29（Exa 未见权威定译，据 Lewis 1973 通行译法与库内体例定形） | 2026-12-29 |
+| causal chain | — | 因果链 | causation-counterfactual | Lewis 1973 定义项（finite sequence of actual events），学界通行直译；首见 causation-counterfactual:74；与库内 deviant causal chain 分列 | 2026-12-29 |
+| ceteris paribus laws | — | 其他条件不变定律 | ceteris-paribus | 题名与核心术语；库内 ceteris paribus＝其余条件相同（亦作“其他条件不变”），复合名取“其他条件不变定律”；首见 ceteris-paribus:20 | 2026-12-29 |
+| chimeric research | — | 嵌合体研究 | chimeras | 生命伦理学通行译法（chimera＝嵌合体，库内已有 chimera（生物医学语境）＝嵌合体）；首见 chimeras:23；定名取 to 不定式名物化 | 2026-12-29 |
+| civil rights laws | — | 民权法 | civil-rights | 美国宪法学通行译法（the federal Civil Rights Acts 之总称，laws 取法律集合义）；首见 civil-rights:7；与库内 civil rights＝公民权利 分列 | 2026-12-29 |
+| conditional threats | — | 有条件的威胁 | coercion | Nozick 强制分析的核心形式（conditional threat，与 conditional offer 对举）；法学与哲学通行译法；首见 coercion:114 | 2026-12-29 |
+| complex concepts | — | 复合概念 | concepts | 概念结构论通行译法（complex concepts 与 lexical concepts 对举）；首见 concepts:61；与库内 complex expressions＝复合表达式 平行 | 2026-12-29 |
+| conscientia | — | 良知（conscientia） | consciousness-17th | 拉丁原词；十七世纪兼指道德良知与意识（原文 11 行明言二义）；库内已有 conscience＝良心、freedom of conscience＝良心自由，唯 conscientia 未收；本条以“良知（conscientia）”立键并存原文形以记双义；首见 consciousness-17th:11 | 2026-12-29 |
+| conservation thesis | — | 保全论题 | creation-conservation | 词条自设论题名（The conservation thesis：受造物的持续存在依赖上帝的活动）；库内已有 continuous creation theory＝持续创造论，本条与 creation thesis 对举，取“保全论题”；查证 2026-12-29（据原文 19–24 行与库内体例定形，未见汉语配对条目） | 2026-12-29 |
+| creative process | — | 创造性过程 | creativity | 创造力哲学通行三分（person／process／product）；首见 creativity:9；库内已有 creativity＝创造力 | 2026-12-29 |
+| creative product | — | 创造性产品 | creativity | 创造力哲学通行三分之一（creative product）；首见 creativity:9、33；与 creative process 同族 | 2026-12-29 |
+| cultural variants | — | 文化变体 | culture-cogsci | 文化演化研究用语（cultural variants，指可被模仿传播的文化单位）；汉语多作“文化变体”，存疑；查证 2026-12-29（据原文 91 行与库内 cultural evolution＝文化演化、dual inheritance＝双重继承 体例定形，未见汉语配对条目） | 2026-12-29 |
+| created universe | — | 受造宇宙 | cusanus | 库萨宇宙论用语（created universe，与 absolute maximum 对举）；库内已有 emanation＝流溢、divine attributes＝神圣属性，本条直译取“受造宇宙”；查证 2026-12-29（据原文与库内 absolute maximum 体例定形，未见汉语配对条目） | 2026-12-29 |
+| contentlessness view | — | 无内容观 | category-mistakes | 与已登记 meaninglessness view（无意义观）、truthvaluelessness view（无真值观）并列的三种语义说明之一，主张句子有意义但不表达命题；原文见 en/c/category-mistakes.md:129、167 | 2026-12-29 |
+| copredication sentences | — | 共谓述句 | category-mistakes | 多译法择一：汉语文献亦作“共谓语”“共谓述”；检索 2026-12-29（ACL Anthology 中文页《Cococorpus: 一个共谓词语料库》；Wang 与 Pan 2026 文题作 copredication）；原文见 en/c/category-mistakes.md:427 | 2026-12-29 |
+| causal loops | — | 因果循环 | causation-backwards | 物理学与时间哲学通行（闭合链条，与逆向因果对举）；原文见 en/c/causation-backwards.md:9、132；库内无此键 | 2026-12-29 |
+| causal effect | — | 因果效应 | causation-mani | Pearl 因果图框架通行译法（干预所引起的结果变化）；原文见 en/c/causation-mani.md:87 | 2026-12-29 |
+| counterfactual formulation | — | 反事实表述 | causation-mani | 以反事实条件句刻画可操纵性理论的表述形式；原文见 en/c/causation-mani.md:53 | 2026-12-29 |
+| causal notions | — | 因果概念 | causation-physics | 物理学哲学论争的核心词，指原因、结果及其联系的一组概念；原文见 en/c/causation-physics.md:7、33；与 causal concepts 同族，先取频次最高者，另一形留池 | 2026-12-29 |
+| chinese epistemology | — | 中国认识论 | chinese-epistemology | 学科领域名；原文 en/c/chinese-epistemology.md:11；与库内 epistemology 族分列 | 2026-12-29 |
+| christian orthodoxy | — | 基督教正统 | christiantheology-philosophy | 宗教史与神学通行；指帕特里帕时期确立的正统教义边界（原文 en/c/christiantheology-philosophy.md:11）；库内仅有 heresy，正统一形未登记 | 2026-12-29 |
+| civil disobedients | — | 公民不服从者 | civil-disobedience | 学界通行（与已登记 civil disobedience 同族，指实施者）；原文见 en/c/civil-disobedience.md:23、67 | 2026-12-29 |
+| climate science | — | 气候科学 | climate-science | 学科领域名；原文见 en/c/climate-science.md:13；与库内 climate system、climate model 同族 | 2026-12-29 |
+| climate scientists | — | 气候科学家 | climate-science | 学科从业者通行称法；原文见 en/c/climate-science.md:19 | 2026-12-29 |
+| computational techniques | — | 计算技术 | computational-philosophy | 本文界定计算哲学所用手段的题名式短语（原文 en/c/computational-philosophy.md:7、13）；与已登记 agent-based modeling 并列 | 2026-12-29 |
+| cognitive diversity | — | 认知多样性 | computational-philosophy | 社会认识论通行译法；原文见 en/c/computational-philosophy.md:141 | 2026-12-29 |
+| contemporary social contract | — | 当代社会契约论 | contractarianism-contemporary | 与已登记 social contract theory（社会契约论）时代限定形；检索 2026-12-29 无辞书配对，取“当代社会契约论” | 2026-12-29 |
+| counterfactual agreement | — | 反事实协议 | contractarianism-contemporary | 契约论通行概念（协议未必实际发生）；检索 2026-12-29 无辞书配对，按字面“反事实协议” | 2026-12-29 |
+| created nature | — | 被造本性 | conway | Conway 三层次存在论的第二层（与 middle nature 中间本性、third species 分列）；检索 2026-12-29 无定译，按字面“被造本性”；候选误标 person | 2026-12-29 |
+| criminal proceedings | — | 刑事诉讼 | criminal-law | 法学通行（指法院对被告的追诉程序）；原文见 en/c/criminal-law.md:17、31 | 2026-12-29 |
+| criminal liability | — | 刑事责任 | criminal-law | 刑法学通行（与民事责任对举）；原文见 en/c/criminal-law.md:85；撞形处置 2026-12-29：同形异义（criminal responsibility 指刑事责任能力归属／criminal liability 指刑事责任之承担），按条目语境区分，不合并 | 2026-12-29 |
+| curial view | — | 法庭观 | criminal-law | 指刑法功能在于唤被告到法庭作答的说明（Duff、Gardner）；检索 2026-12-29 未见中文定译，按字面“法庭观”并注回源 | 2026-12-29 |
+| curry-paradox lemma | — | 柯里悖论引理 | curry-paradox | 该文第 3.1 节标题“The Curry-Paradox Lemma”的通行直译；原文见 en/c/curry-paradox.md:160；库内已有 Curry’s paradox、property abstraction | 2026-12-29 |
 
 ## D
 
@@ -2772,6 +2862,21 @@
 | dharmadhātu | धर्मधातु | 法界 | buddhism-chan | 佛学通行（华严“法界”；《佛光大辞典》dharmadhātu 法界；DILA）＋2026-12-28 检索凭证 | 2026-12-28 |
 | dhyāna | ध्यान | 禅那（静虑） | buddhism-chan | 佛学大辞典（丁福保：dhyāna 译“思惟修”“静虑”，又作“禅那”）；复旦大学文史研究院《禅那的语义与语意》＋2026-12-28 检索凭证 | 2026-12-28 |
 | dhātu | धातु | 界（十八界） | abhidharma | 《俱舍论》梵汉对勘（玄奘译“十八界”，dhātu＝界）；张瑞良《蕴处界三概念之分析研究》＋2026-12-28 检索凭证 | 2026-12-28 |
+| definability constraint | — | 可定义性约束 | continuum-hypothesis | 要求集合论真理观不得诉诸不可定义的量词全域的限制条件；en/c/continuum-hypothesis.md:109、384 语境核；首见 continuum-hypothesis | 2026-12-29 |
+| dynamism | — | 动态论 | consciousness-temporal:77 | 多译法择一；据 SEP《Time》§8“The Dynamic and the Static Theory”（2026-12-29 取读），取“动态论”与“静态论”对举；首见 consciousness-temporal:77 | 2026-12-29 |
+| directed path | — | 有向路径 | causal-models | 图论与因果推断通行直译；原文见 causal-models:85 定义句 | 2026-12-29 |
+| double-headed arrows | — | 双头箭头 | causation-probabilistic | 因果图文献通行直译（ADMG 记号，表示潜在共同原因）；原文见 causation-probabilistic:280 | 2026-12-29 |
+| duan | — | 端 | chinese-mind | 原文以 *duan* 与汉字“端”配对（chinese-mind:155），按单字键加义界体例；首见 chinese-mind | 2026-12-29 |
+| deliberate effort | — | 人为 | chinese-mind | 原文以 deliberate effort 对译偽 *wei*，荀学通行作“人为”；原文见 chinese-mind:283 | 2026-12-29 |
+| democratic character | — | 民主品格 | civic-education | Galston 与 Gutmann 论辩中的固定用语，按品性义直译；原文见 civic-education:160 | 2026-12-29 |
+| direct force | — | 直接暴力 | coercion | 强制两方法之一（direct force or constraint applied to the body），与“经由意志的威胁”对举；首见 coercion:116 | 2026-12-29 |
+| dynamic programming | — | 动态规划 | computational-linguistics | 运筹与计算机科学标准术语（Richard Bellman 1950 年代提出），汉语通行译“动态规划”；查证 2026-12-29（术语在线/CCF 计算机术语通行形，与算法教材一致；本条属算法术语而非哲学专用） | 2026-12-29 |
+| diachronic unity | — | 历时统一性 | consciousness-unity | 意识统一性理论通行译法（diachronic unity，与 synchronic unity 对举；库内已有 synchronic＝共时的、diachronic emergence＝历时突现）；首见 consciousness-unity | 2026-12-29 |
+| divine not-other | — | 神圣的“非他者” | cusanus | 库萨晚期核心名（De li Non Aliud／divine Not-Other）；li non aliud 汉语译名分歧大，“非他者”为通行直译；查证 2026-12-29（据原文 159 行与库内 coincidence of opposites 体例定形，未见汉语配对条目） | 2026-12-29 |
+| direct cause | — | 直接原因 | causation-mani | 因果图与干预框架通行（与间接原因对举）；原文见 en/c/causation-mani.md:71 | 2026-12-29 |
+| digital computer | — | 数字计算机 | computing-history | 计算史通行；原文见 en/c/computing-history.md:15、19；候选误标 person | 2026-12-29 |
+| desire satisfaction | — | 欲望满足 | consequentialism | 价值论与福利主义通行译法（与福利、偏好满足并列）；原文见 en/c/consequentialism.md:77 | 2026-12-29 |
+| deliberative model | — | 审议模型 | contractarianism-contemporary | 契约论中与 bargaining model 对举的模型名；检索 2026-12-29 无辞书配对，按字面“审议模型”（库内已有 deliberation 审议） | 2026-12-29 |
 
 ## E
 
@@ -3377,6 +3482,29 @@
 | Ezekiel | Ezekiel | 《以西结书》 | abelard | 中文圣经通行译名（和合本《以西结书》；思高本作《厄则克耳》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录） | 2026-12-28 |
 | encyclopédiste | encyclopédiste | 百科全书派成员 | citizenship | 教育部《重编国语辞典修订本》“百科全书派”；维基百科“百科全书派”；法语 encyclopédiste 指《百科全书》编纂者＋2026-12-28 检索凭证 | 2026-12-28 |
 | Encyclopédistes | Encyclopédistes | 百科全书派 | carnap | 教育部《重编国语辞典修订本》“百科全书派”；维基百科“百科全书派”；《中国大百科全书》相关条目＋2026-12-28 检索凭证 | 2026-12-28 |
+| effective procedure | — | 能行程序 | computation-physicalsystems | 由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列；核证 2026-12-29（台湾数学名词对照表 effective calculability＝能行可计算性、effectiveness＝能行性）；en/c/computation-physicalsystems.md:252 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| equilibrium model | — | 平衡模型 | conservation-biology | 麦克阿瑟与威尔逊的岛屿生物地理学平衡说，物种数与迁入率、绝灭率共同达稳定；核证 2026-12-29（《自动化科学技术名词》第二版 03.0208 均衡模型 equilibrium model 为他域同一英文形，此处取生态学通行“平衡模型”）；en/c/conservation-biology.md:161 语境核；首见 conservation-biology | 2026-12-29 |
+| environmental justice | — | 环境正义 | capability-approach:137 | 学界通行（环境伦理学与政治哲学）；首见 capability-approach:137 | 2026-12-29 |
+| exponential growth | — | 指数增长 | chaos:78 | 数学与混沌文献通行（指数不确定性增长为混沌动力学标志）；首见 chaos:78 | 2026-12-29 |
+| ethical truths | — | 伦理真理 | clarke:51 | 学界通行（克拉克“理性之真理”，与必然永恒关系相应）；首见 clarke:51 | 2026-12-29 |
+| eventually halts | — | 最终停机 | computability:60 | 可计算性理论通行（图灵机在有限步内停机）；首见 computability:60 | 2026-12-29 |
+| error variables | — | 误差变量 | causal-models | 因果模型文献通行直译（结构方程未观测扰动项）；原文见 causal-models:328 | 2026-12-29 |
+| electron microscopy | — | 电子显微术 | cell-biology | 科学史与生物学通行译名；原文见 cell-biology:19 | 2026-12-29 |
+| epistemic principles | — | 认知原则 | chisholm | 齐硕姆知识论核心用语，学界通行直译；原文见 chisholm:41 专节 | 2026-12-29 |
+| ethical laws | — | 伦理法则 | cohen | 原文 universal ethical laws 的中心词，按法则义直译；原文见 cohen:9 | 2026-12-29 |
+| enthymematic consequences | — | 省略式后承 | consequence-medieval | 库内 enthymematic＝省略前提的，按后承义合成，与 valid consequence＝有效后承 同族；原文见 consequence-medieval:186 | 2026-12-29 |
+| expected good | — | 预期善 | consequentialism-rule | 原文 rationally expected good 的中心词，按预期义直译；原文见 consequentialism-rule:161 | 2026-12-29 |
+| expected payoff | — | 期望收益 | convention | 博弈论通行译法，与库内 payoff structure＝收益结构 配套；原文见 convention:195 | 2026-12-29 |
+| equilibrium selection | — | 均衡选择 | convention | 小节标题固定用语，博弈论通行译法；原文见 convention:233 | 2026-12-29 |
+| economic freedom | — | 经济自由 | capitalism | 政治哲学通行直译（弗里德曼 negative liberty 论证）；首见 capitalism:99；与库内 Freedom、private property 分列 | 2026-12-29 |
+| equilibrium explanations | — | 均衡说明 | causal-explanation-science | Sober 1983 篇名与解释类型名；库内 explanation 通译“说明”，取“均衡说明”以与“均衡解释”俗译分流；查证 2026-12-29（Exa 检索到 Sober 1983 Equilibrium Explanation 篇目，汉语定译未见，据库内体例定形） | 2026-12-29 |
+| equal moral status | — | 平等道德地位 | cognitive-disability | 生命伦理学通行表述（equal moral status of all human beings）；首见 cognitive-disability:69；与库内 full moral status＝完全道德地位 分列 | 2026-12-29 |
+| entailment condition | — | 蕴涵条件 | confirmation | Hempel 确证条件之一（Entailment condition, EC）；首见 confirmation:118；与库内 entailment＝蕴涵 同族 | 2026-12-29 |
+| etiological theory | — | 发生论理论 | content-teleological | 功能论通行名（etiological theory of functions，与 selected-effects 说同源）；汉语哲学文献多作“发生论／因果历史理论”，存疑择一；查证 2026-12-29（据原文 39–43 行语境与库内 teleosemantics 体例定形，未见汉语配对条目） | 2026-12-29 |
+| epistemic norms | — | 认知规范 | culture-cogsci | 认知科学与认识论交叉通行用语（epistemic norms）；汉语多作“认知规范”或“认知准则”，择一存疑；查证 2026-12-29（据原文与库内 epistemic 族体例定形，未见审定配对条目） | 2026-12-29 |
+| evil action | — | 恶行 | concept-evil | 恶的概念研究通行（与已登记 evil-making properties、evil personhood 同族）；原文见 en/c/concept-evil.md:13 | 2026-12-29 |
+| evil character | — | 恶品格 | concept-evil | 直译；指以品性而非行为为恶之所在（原文 en/c/concept-evil.md:15、225）；与 evil personhood 分列 | 2026-12-29 |
+| evil feelings | — | 恶感 | concept-evil | 以情感为恶之所在的 Affect-based 说明用语；原文见 en/c/concept-evil.md:225 | 2026-12-29 |
 
 ## F
 
@@ -3703,6 +3831,20 @@
 | feng | 豐 | 丰 | chinese-change | 《周易》六十四卦卦名（第55卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
 | feng shui | 風水 | 风水 | chinese-phil-science | 故宫博物院“风水堪舆”条（引《辞海》、郭璞《葬书》）；Getty AAT “fengshui”；2026-12-28 检索凭证 | 2026-12-28 |
 | fatwā | فتوى | 法特瓦（教令） | al-ghazali | 伊斯兰教法术语通行译名（Cambridge English-Chinese Dictionary 作“裁决，决断”；Wiktionary“法特瓦”；WordReference“伊斯兰教教令”）；2026-12-28 检索凭证：dictionary.cambridge.org／en.wiktionary.org | 2026-12-28 |
+| formation rules | — | 形成规则 | carnap.aufbau | 逻辑句法用语：规定合式公式如何由词汇生成，与变形规则对举；en/c/carnap.aufbau.md:40 与 carnap.md:25 语境核；首见 carnap.aufbau | 2026-12-29 |
+| free thinking | — | 自由思想 | collins | 主张理性运用不受教会或世俗权威约束地考察宗教意见；原文 A Discourse of Free-Thinking 见 collins.md:27、323；首见 collins | 2026-12-29 |
+| forgetful functor | — | 遗忘函子 | category-theory:120 | 范畴论通行直译（U: Grp→Set 丢弃群结构的函子）；首见 category-theory:120 | 2026-12-29 |
+| foreseeability test | — | 可预见性检验 | causation-law:220 | 中文侵权法文献通行（可预见性标准）；首见 causation-law:220 | 2026-12-29 |
+| feasibly decidable | — | 可行判定 | computational-complexity:9 | 直译（feasibly＝可行、decidable＝判定），源文以多项式时间算法界说；首见 computational-complexity:9 | 2026-12-29 |
+| frankfurt school theorists | — | 法兰克福学派理论家 | critical-theory:31 | 学界通行（与已登记 critical theorists＝批判理论家 并行，指该学派成员）；首见 critical-theory:31 | 2026-12-29 |
+| fundamental categories | — | 基本范畴 | categories | Lowe 用以指存有与同一性不能由他范畴穷尽说明者；原文见 categories:183 | 2026-12-29 |
+| full rule-consequentialism | — | 完全规则后果论 | consequentialism-rule | Hooker 篇首定义的固定术语，按完全义直译；原文见 consequentialism-rule:7 | 2026-12-29 |
+| focal attention | — | 焦点注意 | consciousness-unity | 心理学与心灵哲学通行译法（focal attention 与 peripheral attention 对举）；首见 consciousness-unity；库内已有 attention＝注意 | 2026-12-29 |
+| future people | — | 未来人民 | contractualism | 非自利契约论用语（future people，指尚未存在之后代，与 future generations 分流）；库内已有 future generations＝未来世代，本条择“未来人民”以别之；查证 2026-12-29（据原文第 13 节 Can contractualism protect future people 与库内体例定形，未见汉语配对条目） | 2026-12-29 |
+| forward causation | — | 正向因果 | causation-backwards | 与已登记 backward causation（逆向因果）对举的常规译法；原文见 en/c/causation-backwards.md:27 | 2026-12-29 |
+| final conditions | — | 末态条件 | causation-physics | 物理学通行（与初始条件对举；初始条件已登记 initial condition）；原文见 en/c/causation-physics.md:178 | 2026-12-29 |
+| finite nature | — | 有限自然假说 | cellular-automata | Fredkin 的 Finite Nature 假说；检索 2026-12-29 未见中文定译（Fredkin, Finite Nature 1992 与 Digital Mechanics 稿均只作英文），按字面定译，候选误标 person；原文见 en/c/cellular-automata.md:557 | 2026-12-29 |
+| fixed view | — | 固定观 | constitutionalism | 指宪法含义固定于制定时点的解释立场；检索 2026-12-29（Solum 2019 与刘晗《宪法的原旨解释及其中国路径》均用“固定命题 fixation thesis”）；本形为原文术语非通行中译，按字面定“固定观”并注回源 | 2026-12-29 |
 
 ## G
 
@@ -3968,6 +4110,15 @@
 | guanxin | 觀心 | 观心 | buddhism-tiantai | 天台宗术语（SEP Tiantai Buddhism “觀心 guanxin”；刘贵杰《天台宗的观心论》，《哲学与文化》2003；2026-12-28 检索凭证） | 2026-12-28 |
 | guanwu | 觀物 | 观物 | chinese-epistemology | 邵雍哲学核心范畴（《浅析邵雍“观物”思想》，兰州大学 2018；中华思想文化术语“以物观物”；2026-12-28 检索凭证） | 2026-12-28 |
 | gonsen(言詮) | 言詮 | 言诠 | japanese-zen | 禅宗公案术语（白隐公案分类“法身・机关・言诠・难透”；Miura & Sasaki, The Zen Koan (1965) “gonsen koans”；2026-12-28 检索凭证） | 2026-12-28 |
+| group agency | — | 群体能动性 | collective-intentionality | 群体作为单一能动者持有判断与意图并可承担责任的地位；核证 2026-12-29（List 与 Pettit, Group Agency, OUP 2011 原书；汉语文献另见“集体能动性”一系，取 group agency 直译“群体能动性”以与 collective agency 分列）；en/c/collective-intentionality.md:197 语境核；首见 collective-intentionality | 2026-12-29 |
+| generical powers | — | 属类能力 | collins | 按种类归属而非按个体归属计量的能力，与个体能力相对；核证 2026-12-29（SEP collins 篇 Collins 对 Clarke 的反驳；汉语哲学术语无定型，取类属对举直译）；collins.md:155 语境核；首见 collins | 2026-12-29 |
+| generic multiverse | — | 通用多宇宙 | continuum-hypothesis | 由集合论宇宙及其力迫扩张构成的全体，用于表述集合论真理的多元观；核证 2026-12-29（Koellner SEP 原文术语；汉语集合论以“多宇宙观”译 multiverse conception、“力迫”译 forcing、“类力迫”译 class forcing；generic multiverse 取直译“通用多宇宙”）；en/c/continuum-hypothesis.md:21、384 语境核；首见 continuum-hypothesis | 2026-12-29 |
+| grain argument | — | 细粒度论证 | content-nonconceptual | 以知觉内容的精细分辨力超出主体所握概念，论证内容非概念；核证 2026-12-29（Evans／Dretske 文献中的 fineness of grain argument，汉语译作通行“细粒度论证”）；en/c/content-nonconceptual.md:15 语境核；首见 content-nonconceptual | 2026-12-29 |
+| genetic conception | — | 发生学概念 | cassirer | 汉语学界以“发生学”对译 genetic（苏畅《从先验逻辑到符号形式》吉首大学学报 2020，2026-12-29 检索）；原文 genetic conception of knowledge 见 cassirer:29 | 2026-12-29 |
+| global compositionality | — | 全局组合性 | compositionality | 原文自设术语（与 local compositionality 对举）；库内已有 compositionality＝组合性、direct compositionality＝直接组合性，本条配对形取“全局”；首见 compositionality:53 | 2026-12-29 |
+| glorious revolution | — | 光荣革命 | conservatism | 英国史通行译名（1688–1689 年事件），保守主义思想史关键背景；首见 conservatism:43；按史称立键 | 2026-12-29 |
+| greenhouse gas | — | 温室气体 | climate-science | 气候学与政策文献通行译法；原文见 en/c/climate-science.md:19 | 2026-12-29 |
+| generic consciousness | — | 一般意识 | consciousness-neuroscience | 本文特有用语（与 specific consciousness 对举，指“某状态是否有意识”）；检索 2026-12-29 未见中文定译配对，按字面定“一般意识”并注回源；候选误标 person | 2026-12-29 |
 
 ## H
 
@@ -4280,6 +4431,17 @@
 | hun | 魂 | 魂 | chinese-mind | 《左传·昭公七年》“阳曰魂”及孔颖达正义“附气之神为魂”；《汉学研究》2015 魂魄研究；2026-12-28 检索凭证 | 2026-12-28 |
 | huangbai | — | 黄白 | chinese-phil-medicine | 《抱朴子内篇·黄白》“黄者，金也；白者，银也”；ctext.org/baopuzi/huang-bai；2026-12-28 检索凭证 | 2026-12-28 |
 | hadēs | ᾅδης | 哈得斯（冥界） | scottus-eriugena | LSJ《希腊英语大词典》ᾅδης 条（哈得士／阴间）；SEP“John Scottus Eriugena”引《Periphyseon》V.955a 以 ᾅδης 为希腊语“地狱”；2026-12-28 检索凭证（lsj.gr、plato.stanford.edu） | 2026-12-28 |
+| higher-order representation | — | 高阶表征 | consciousness-higher | 关于一阶心理状态本身的再表征，为高阶理论的核心机制；en/c/consciousness-higher.md:7、19 语境核；首见 consciousness-higher | 2026-12-29 |
+| human development | — | 人类发展 | capability-approach:41 | 联合国开发计划署《人类发展报告》通行汉译；候选池误标 person，按术语登记；首见 capability-approach:41 | 2026-12-29 |
+| homological algebra | — | 同调代数 | category-theory:43 | 数学分支通行译名；首见 category-theory:43 | 2026-12-29 |
+| higher-dimensional categories | — | 高阶范畴 | category-theory:15 | 多译法择一；WebSearch 核证 2026-12-29（中文维基“高阶范畴”条、返朴〈等价、不变性与高阶范畴〉、simpopedia“高阶范畴论”均作“高阶范畴”，亦见“高维范畴”）；首见 category-theory:15 | 2026-12-29 |
+| harm-within-the-risk test | — | 风险范围内的损害检验 | causation-law:218 | 多译法择一；WebSearch 核证 2026-12-29（《侵权法重述（第三次）》风险标准译作“风险范围内的损害”，克默雷尔文徐建刚译作“在其风险之内”；取检验名“风险范围内的损害检验”）；首见 causation-law:218、226 | 2026-12-29 |
+| historical past | — | 历史性的过去 | collingwood:187 | 科林武德史学哲学通行（与“过去本身”对举的专节名）；首见 collingwood:187 | 2026-12-29 |
+| harmless injustice | — | 无害的不义 | constructivism-political | 篇内反对意见专名，按字面直译；原文见 constructivism-political:379 小节标题 | 2026-12-29 |
+| human knowing | — | 人的认识 | cusanus | 库萨认识论用语（human knowing，与 divine knowing／intellectus 对举；docta ignorantia 语境）；汉语多作“人的认识”，存疑；查证 2026-12-29（据原文 2 节 Nicholas’ Thought 与库内 learned ignorance 体例定形，未见汉语配对条目） | 2026-12-29 |
+| han commentators | — | 汉代注家 | chinese-change | 直译；指汉代易学注疏群体（原文 en/c/chinese-change.md:149）；与先秦文本层分列 | 2026-12-29 |
+| hunger strikes | — | 绝食抗议 | civil-disobedience | 学界通行（非暴力抗争形式）；原文见 en/c/civil-disobedience.md:55 | 2026-12-29 |
+| human thinking | — | 人类思维 | cognitive-science | 认知科学通行；原文 en/c/cognitive-science.md:13；与已登记 cognition 族分列 | 2026-12-29 |
 
 ## I
 
@@ -4821,6 +4983,26 @@
 | itong(理通) | 理通 | 理通 | korean-philosophy | 朝鲜性理学“理通”（Principle pervades；与气局对举）；SEP korean-philosophy 明配 *itong* 理通；2026-12-28 检索凭证 | 2026-12-28 |
 | it’ong kiguk(理通氣局) | 理通氣局 | 理通气局 | korean-confucianism | 朝鲜性理学（栗谷）术语；SEP korean-confucianism 明配 *it’ong kiguk* 理通氣局；2026-12-28 检索凭证 | 2026-12-28 |
 | imām | إمام | 伊玛目 | abu-bakr-al-razi | 伊斯兰研究通行音译（宗教领袖／伊玛目；《中国伊斯兰百科全书》）＋2026-12-28 检索凭证 | 2026-12-28 |
+| individual concepts | — | 个体概念 | church | 确定个体的内涵实体，与确定真值的命题同属分层类型；en/c/church.md:401、church.supplementE.md:39 语境核；首见 church | 2026-12-29 |
+| intentional attitudes | — | 意向性态度 | collective-intentionality | 以命题或对象为内容、可为他者共有的心理状态总称；en/c/collective-intentionality.md:7 语境核；首见 collective-intentionality | 2026-12-29 |
+| individual ownership | — | 个体所有论题 | collective-intentionality | 关于意向性只归属于参与个体、每人只拥有自身意向性的主张；原文 Individual Ownership Claim 见 collective-intentionality.md:12；首见 collective-intentionality | 2026-12-29 |
+| inference relation | — | 推理关系 | causation-regularity:9 | 逻辑学通行（前提句集到结论句集的保真映射）；首见 causation-regularity:9、267 | 2026-12-29 |
+| inferential theories | — | 推理理论 | causation-regularity:9 | 学界通行（与规律性理论对举，见题名 Regularity and Inferential Theories of Causation）；首见 causation-regularity:9 | 2026-12-29 |
+| inferential path | — | 推理路径 | causation-regularity:457 | 推理理论用语（由原因推出结果的推理通路，与 causal path 对举）；首见 causation-regularity:457、459 | 2026-12-29 |
+| invariance thesis | — | 不变性论题 | computational-complexity:111 | 多译法择一（不变性论题／不变性原理）；据本库 -thesis 族译名（Church-Turing thesis＝丘奇—图灵论题）取“论题”，2026-12-29 复核；候选池误标 person；首见 computational-complexity:111 | 2026-12-29 |
+| inflationary metaphysics | — | 膨胀的形而上学 | constructive-empiricism:214 | 范弗拉森用语（“没有膨胀的形而上学”）；直译，取“膨胀的形而上学”；首见 constructive-empiricism:214 | 2026-12-29 |
+| institutional role | — | 制度角色 | corruption:41 | 米勒用语（qua institutional actors 之角色）；首见 corruption:41 | 2026-12-29 |
+| identity conditions | — | 同一性条件 | categories | Lowe 范畴个体化标准的通行译法；原文见 categories:183 | 2026-12-29 |
+| infinitesimal method | — | 无穷小方法 | cohen | 科恩 1883 书名 Prinzip der Infinitesimalmethode 的通行译法；原文见 cohen:57 | 2026-12-29 |
+| internal neurophysiology | — | 内部神经生理学 | computational-mind | Burge 窄内容论证的关键短语，按内部义直译；原文见 computational-mind:257 | 2026-12-29 |
+| infinite agglomeration | — | 无限聚合 | counterfactuals.debates | 原篇加粗原则名（Infinite Agglomeration），按无限加聚合直译；原文见 counterfactuals.debates:222 | 2026-12-29 |
+| indigenous communities | — | 原住民社群 | culture | 国际法与政治哲学通行译法，与库内 indigenous peoples＝土著人民 分列；原文见 culture:107 | 2026-12-29 |
+| independent variables | — | 自变量 | ceteris-paribus | 科学方法论通行直译（comparative cp-law 中 X、Y 为自变量）；首见 ceteris-paribus:176；与库内 intervention variable 分列 | 2026-12-29 |
+| individual attributes | — | 个体属性 | cognitive-disability | 道德地位根据之争的核心用语（attributes of the individual）；首见 cognitive-disability:57；与库内 relational 进路对举 | 2026-12-29 |
+| immediate constituents | — | 直接成分 | compositionality | 结构主义语言学与句法通行直译（immediate constituent analysis）；首见 compositionality:35；与库内 constituent ontology 分列 | 2026-12-29 |
+| impartial reasons | — | 不偏不倚的理由 | contractualism | 契约主义用语（impartial reasons，与 individualist restriction 对举）；库内已有 impartiality＝公正性，reasons 取“理由”；查证 2026-12-29（据原文语境与库内体例定形，未见汉语配对条目） | 2026-12-29 |
+| individual learning | — | 个体学习 | culture-cogsci | 文化演化理论双通道之一（individual learning，与 social learning 对举）；库内已有 social learning＝社会学习，本条配对形取“个体学习”；查证 2026-12-29（据原文与库内体例定形，未见汉语配对条目） | 2026-12-29 |
+| initial randomness assumption | — | 初始随机性假设 | causation-physics | 物理哲学与因果推断通行（Reichenbach 共同因推导的前提）；原文见 en/c/causation-physics.md:180、192 | 2026-12-29 |
 
 ## J
 
@@ -4925,6 +5107,7 @@
 | jian (蹇, Adversity) | 蹇 | 蹇 | chinese-change | 《周易》六十四卦卦名（第39卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
 | junxian | 郡縣 | 郡县 | song-ming-confucianism | 中华思想文化术语传播工程“郡县”（jùnxiàn）；2026-12-28 检索凭证 | 2026-12-28 |
 | jindan | 金丹 | 金丹 | chinese-phil-medicine | 道教炼丹术语（《抱朴子内篇·金丹》；ctext.org/baopuzi；Baopuzi glossary “jindan/golden elixir”；2026-12-28 检索凭证） | 2026-12-28 |
+| joint activity | — | 联合活动 | collective-intentionality | 两个以上主体共同参与、彼此意向相互嵌套的协作过程；TBX 已有 joint action＝联合行动，本键强调活动而非单次行动；en/c/collective-intentionality.md:98 语境核；首见 collective-intentionality | 2026-12-29 |
 
 ## K
 
@@ -5091,6 +5274,8 @@
 | König’s lemma | König’s lemma | 柯尼格引理（亦作“柯尼希引理”） | goedel | 维基百科“柯尼格引理”；changkun《选择公理》第13章“Kőnig 引理”；《英汉数学词汇》lemma 引理＋2026-12-28 检索凭证 | 2026-12-28 |
 | kritêrion | κριτήριον | 标准（判准） | cyrenaics | 希腊语 κριτήριον 义为“标准、判准、试金石”（LSJ κριτήριον 条）；塞克斯都《皮浪主义纲要》讨论“真理标准”；2026-12-28 检索凭证：LSJ／SEP Sextus Empiricus 条 | 2026-12-28 |
 | kṣānti | क्षान्ति | 忍辱（羼提） | ethics-indian-buddhism | 汉传佛教六波罗蜜通行译名“忍辱”（音译羼提）；《佛光大辞典》“波罗蜜”条、DILA 佛学辞典“忍辱（梵 kṣānti）”条；2026-12-28 检索凭证：佛光大辞典／DILA | 2026-12-28 |
+| knowledge claims | — | 知识主张 | contextualism-epistemology | 认识论文献通行译法，与库内 knowledge attributions＝知识归赋 分列；原文见 contextualism-epistemology:17 | 2026-12-29 |
+| kairetic account | — | 凯瑞梯克说明 | causal-explanation-science | Strevens《Depth》专属理论名；汉语学界尚无定译（初维峰 2019《解释的深度》将 kairetic account 述为“解释的关键环节表述”，属描述性改写非固定名）。查证 2026-12-29（Exa 检索中国科学院大学期刊网 jdn.ucas.ac.cn 2019 年 11 期、strevens.org/depth/）；存疑后取音译并附说明 | 2026-12-29 |
 
 ## L
 
@@ -5456,6 +5641,13 @@
 | Lebenswelt | Lebenswelt | 生活世界 | gasset | 倪梁康《胡塞尔的生活世界现象学》（《哲学动态》2019）；倪梁康《胡塞尔现象学概念通释》；胡塞尔《生活世界现象学》中译本＋2026-12-28 检索凭证 | 2026-12-28 |
 | śīla | शील | 持戒（尸罗） | ethics-indian-buddhism | 汉传佛教六波罗蜜通行译名“持戒”（音译尸罗）；《佛光大辞典》“波罗蜜”条、六度集经研究（śīla＝持戒）；2026-12-28 检索凭证：佛光大辞典／DILA | 2026-12-28 |
 | Lindström's theorem | Lindström’s theorem | 林斯特伦定理 | generalized-quantifiers | 数理逻辑通行译名“林斯特伦定理”（Lindström’s theorem，Per Lindström 1969）；中文百科 Edgepedia 与 Wikipedia 对应条；2026-12-28 检索凭证：edgepedia.org／en.wikipedia.org | 2026-12-28 |
+| legal cause | — | 法律原因 | causation-law:47 | 中文学界通行（于雪锋〈侵权法中可预见性标准的基本功能及其比较〉以“法律原因”与“近因”并称）；首见 causation-law:47 | 2026-12-29 |
+| legal causation | — | 法律因果关系 | causation-law:59 | 中文学界通行（法律上的因果关系，与事实因果关系对举）；首见 causation-law:59 | 2026-12-29 |
+| legal status | — | 法律地位 | citizenship:17 | 政治哲学通行（公民身份第一维度：由公民、政治与社会权利界定的法律地位）；首见 citizenship:17 | 2026-12-29 |
+| limit concept | — | 极限概念 | continuity:11 | 微积分基础通行（十九世纪以极限概念取代无穷小）；首见 continuity:11 | 2026-12-29 |
+| lewisian convention | — | 刘易斯式约定 | convention | Lewis 约定论的派生成语，按刘易斯式加约定直译；原文见 convention:143 | 2026-12-29 |
+| lexical concepts | — | 词汇概念 | concepts | 概念理论通行译法（lexical concepts 与 complex concepts 对举，指单一词汇化成分）；首见 concepts:61；库内 concept＝概念 | 2026-12-29 |
+| living constitutionalism | — | 活宪法主义 | constitutionalism | 多译法择一：检索 2026-12-29（邹奕 2021《原旨主义在中国宪法解释中的基本价值探究》作“活的宪法论”；刘晗 2021 作“活宪法主义”；丁晓东 2015 作“活宪法主义”）；取“活宪法主义” | 2026-12-29 |
 
 ## M
 
@@ -6181,6 +6373,23 @@
 | meng | 蒙 | 蒙 | chinese-change | 《周易》六十四卦卦名（第4卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
 | metabolê | μεταβολή | 变化 | aristotle-metaphysics | 亚里士多德《物理学》第五卷区分 μεταβολή（change）与 κίνησις（motion）；牛津英译 change；中译“变化／运动”；2026-12-28 检索凭证：Bowin《Aristotle’s Physics 5.1》／中国社会科学院历史研究所李猛文；撞形处置 2026-12-28：同形异义（中医／中国哲学 bianhua“变化”／亚里士多德 μεταβολή“变化”），按条目语境区分，不合并 | 2026-12-28 |
 | martin-löf randomness | Martin-Löf Randomness | Martin-Löf 随机性 | chance-randomness | 学界通行（算法随机性／数理逻辑）：SEP Algorithmic Randomness §2.1.2 “Martin-Löf-Randomness”；中文文献作“马丁-洛夫随机性”（北京大学哲学系逻辑、语言与认知研究中心 2014 年报告；杨睿之《可计算性理论》讲义，复旦大学）；TBX 既有 ml-random sequence 作“Martin-Löf 随机序列”；2026-12-28 检索凭证 | 2026-12-28 |
+| mathematical ctt | — | 数学丘奇-图灵论题 | computation-physicalsystems | 把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑与数学的论题；库内 modest physical ctt 与 bold physical ctt 为同族；en/c/computation-physicalsystems.md:252 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| multi-criteria analysis | — | 多准则分析 | conservation-biology | 把多项评价标准合并为选址决策的常规决策方法；en/c/conservation-biology.md:231 语境核；首见 conservation-biology | 2026-12-29 |
+| mosaic bondage | — | 摩西律法下的奴役 | cugoano | 《摩西律法》所容许、与美洲种族奴役性质不同的古代服侍制度；en/c/cugoano.md:111 语境核；首见 cugoano | 2026-12-29 |
+| metaethical constructivism | — | 元伦理学建构主义 | constructivism-metaethics | 主张规范性真理由理性主体在特定选择条件下的立场构成而非由独立事实确定；库内已有 constructivism 与 kantian／humean constructivism；en/c/constructivism-metaethics.md:7 语境核；首见 constructivism-metaethics | 2026-12-29 |
+| minimally sufficient | — | 极小充分 | causation-regularity:137 | 麦凯 INUS 分析通行译法（极小充分条件）；首见 causation-regularity:137 | 2026-12-29 |
+| model assumption | — | 模型假设 | chaos:207 | 科学哲学通行（忠实模型假设一族）；首见 chaos | 2026-12-29 |
+| modern confucianism | — | 现代儒学 | confucianism-modern:1 | 学界通行（本词条题名；与“当代新儒学”区分）；候选池误标 person；首见 confucianism-modern:1 | 2026-12-29 |
+| modern philosophical idealism | — | 近代哲学唯心论 | cassirer | 卡西尔自用语，按库内 idealism＝唯心论体例取字面直译；原文见 cassirer:19 引号内专名 | 2026-12-29 |
+| mathematical natural science | — | 数学自然科学 | cohen | 科恩与卡西尔共用固定短语，按字面直译；原文见 cohen:45 | 2026-12-29 |
+| mutual commitment | — | 相互承诺 | common-ground-pragmatics | 语用学规范观核心用语，按字面直译；原文见 common-ground-pragmatics:378 | 2026-12-29 |
+| mentalist view | — | 心智主义观 | common-ground-pragmatics | 同上三观之一，mentalist 按心智主义直译；原文见 common-ground-pragmatics:19 | 2026-12-29 |
+| moral constructivism | — | 道德建构主义 | constructivism-political | 与篇题 political constructivism 对举的通行译法；原文见 constructivism-political:112 | 2026-12-29 |
+| market exchange | — | 市场交换 | capitalism | 政治经济学通行直译（马克思语境 market exchange 与 commodity form 并举）；首见 capitalism:25；与库内 wage labor、labor power 分列 | 2026-12-29 |
+| meaning representation | — | 意义表示 | computational-linguistics | 计算语言学通行直译（meaning representation，语义层的形式表示）；首见 computational-linguistics:158；与库内 knowledge representation＝知识表示 同族 | 2026-12-29 |
+| moral rightness | — | 道德正当性 | consequentialism | 规范伦理学界通行（与道德错误性对举）；原文见 en/c/consequentialism.md:7 | 2026-12-29 |
+| mirror man | — | 镜像人 | content-narrow | Yli-Vakkuri 与 Hawthorne 思想实验角色；检索 2026-12-29 未见中文定译，按字面定“镜像人”；候选误标 person | 2026-12-29 |
+| mapping conception | — | 映射观 | content-narrow | 与已登记 mapping account（映射解释）同旨异形；检索 2026-12-29 无定译，按字面“映射观”，并申请并键交主代理 | 2026-12-29 |
 
 ## N
 
@@ -6528,6 +6737,20 @@
 | ni (emulating) | 擬 | 拟（摹拟） | mohist-canons | 《墨子》术语，学界通行译 emulating；SEP mohist-canons 明配 *nǐ* 擬；2026-12-28 检索凭证 | 2026-12-28 |
 | nantō(難透) | 難透 | 难透 | japanese-zen | 禅宗公案术语（白隐公案分类“法身・机关・言诠・难透”；Miura & Sasaki, The Zen Koan (1965) “nantō koans”；2026-12-28 检索凭证） | 2026-12-28 |
 | nomothetês | νομοθέτης | 立法者 | aristotle-politics | 古希腊语 νομοθέτης 义为立法者；LSJ 条中文并列“立法者”；亚里士多德《政治学》术语表 lawgiver: nomothetês；2026-12-28 检索凭证：LSJ／SEP Aristotle’s Political Theory | 2026-12-28 |
+| normative truths | — | 规范性真理 | constructivism-metaethics | 关于应当如何的命题之真，为建构主义与实在论争点所在；en/c/constructivism-metaethics.md:7 语境核；首见 constructivism-metaethics | 2026-12-29 |
+| natural attitude | — | 自然态度 | critical-phil-race | 胡塞尔现象学用语，指未经反思、视为当然的日常世界信念；核证 2026-12-29（胡塞尔《观念 I》汉语译本通行“自然态度”；本篇借以批判种族化常识）；en/c/critical-phil-race.md:57 语境核；首见 critical-phil-race | 2026-12-29 |
+| non-zero speed | — | 非零速度 | change:41 | 运动学通行表述（罗素以非零速度定义运动）；首见 change:41 | 2026-12-29 |
+| nonlinear models | — | 非线性模型 | chaos:66 | 科学哲学通行（与线性模型对举）；首见 chaos:66 | 2026-12-29 |
+| net risks | — | 净风险 | clinical-research:27 | 多译法择一；WebSearch 核证 2026-12-29（《涉及人的健康相关研究国际伦理准则》中文本作“净风险测试”，陆麒文作“净风险评估法”）；首见 clinical-research:27 | 2026-12-29 |
+| naive realist | Naïve Realist | 朴素实在论者 | color:98 | 据本库已登记 naïve realism / naive realism＝朴素实在论，-ist 指人组合为“朴素实在论者”；首见 color:98 | 2026-12-29 |
+| non-content-determining causes | — | 非内容决定原因 | content-causal:46 | 内容因果理论通行（偶然介入、不赋予内容的致因）；首见 content-causal:46 | 2026-12-29 |
+| noble cause corruption | — | 正当目的腐败 | corruption:206 | 多译法择一；WebSearch 核证 2026-12-29（徐婧硕士论文（西南政法大学，2015）作“正当目的引发的腐败”“崇高目标的腐败”，CUP 文章作“崇高志向的腐败”；取“正当目的腐败”为术语主形并注异形）；首见 corruption:206 | 2026-12-29 |
+| natural advantages | — | 自然优势 | carneades | 学界通行构词直译（希腊化伦理 τὰ κατὰ φύσιν 健康与体力一类）；多译并存（自然之利／自然优点），暂取本形，未标审定；首见 carneades:65 | 2026-12-29 |
+| nearby world | — | 邻近世界 | closure-epistemic | 安全性条件通行译法（nearby worlds 与 nearest world 对举）；原文见 closure-epistemic:153 | 2026-12-29 |
+| nearest world | — | 最近世界 | closure-epistemic | 敏感性条件通行译法；原文见 closure-epistemic:65 | 2026-12-29 |
+| nonhuman animals | — | 非人动物 | consciousness-animal | 动物伦理与意识研究通行译法；原文见 consciousness-animal:67 | 2026-12-29 |
+| native peoples | — | 原住民族 | colonialism | 与库内 indigenous peoples＝土著人民 并存；本条取 native peoples 之通行译“原住民族”；首见 colonialism:21 | 2026-12-29 |
+| negative energy | — | 负能量 | causation-backwards | 物理学通行（快子语境中逆向时间描述的能量符号）；原文见 en/c/causation-backwards.md:218 | 2026-12-29 |
 
 ## O
 
@@ -6764,6 +6987,10 @@
 | Othello | Othello | 《奥赛罗》（亦译《奥瑟罗》） | aesthetic-concept | 中译本（莎士比亚《奥瑟罗》，朱生豪译，人民文学出版社，1959／2012；通行译名《奥赛罗》；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
 | Ocean Seal Diagram / Hwaŏm ilsŭng pŏpgyedo / 華嚴一乘法界圖 | 華嚴一乘法界圖 | 《华严一乘法界图》（亦名《海印图》） | korean-philosophy | 汉文原典（新罗义湘《华严一乘法界图》，又名《海印图》，大正藏 T1887A；2026-12-28 检索凭证：CBETA 线上阅读） | 2026-12-28 |
 | Oeconomicus | Οἰκονομικός | 《经济论》 | aristotelianism-renaissance | 中译本（色诺芬《经济论 雅典的收入》，张伯健、陆大年译，商务印书馆，1961／2009；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
+| orthodox cyrenaics | — | 正统昔勒尼派 | cyrenaics | 承阿里斯提波原义、以当下快乐为善的一系；en/c/cyrenaics.md:11 语境核；首见 cyrenaics | 2026-12-29 |
+| ordinary color | — | 日常颜色 | color:41 | 颜色哲学通行（日常颜色语句／概念，与科学颜色对举）；首见 color:41 | 2026-12-29 |
+| occasion meaning | — | 场合意义 | compositionality | 形式语义学通行译法（occasion meaning 与 standing meaning 对举，指语境中的一次具体意义）；首见 compositionality:145 | 2026-12-29 |
+| observation report | — | 观察报告 | confirmation | 确证理论用语（observation report 作为证据陈述）；汉语哲学文献有“观察报告”用法但未见审定；查证 2026-12-29（据原文行文与库内 observation 族体例定形并存疑） | 2026-12-29 |
 
 ## P
 
@@ -7716,6 +7943,32 @@
 | pi | 否 | 否 | chinese-change | 《周易》六十四卦卦名（第12卦，Pi，Standstill／Obstruction），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
 | Pure Land school | 淨土宗 | 净土宗 | buddhism-chan | 中国佛教净土宗（Pure Land school）；SEP buddhism-chan 明配 *Jingtu zong* 淨土宗；TBX 有 Pure Land（净土（佛教））可参；2026-12-28 检索凭证 | 2026-12-28 |
 | po | 魄 | 魄 | chinese-mind | 《左传·昭公七年》“人生始化曰魄”及孔颖达正义“附形之灵为魄”；2026-12-28 检索凭证 | 2026-12-28 |
+| parameter values | — | 参数值 | chaos:175 | 直译组合（参数取值），模型族群刻画用语；首见 chaos:175、207 | 2026-12-29 |
+| political agency | — | 政治能动性 | citizenship:29 | 政治哲学通行（共和主义模型第二维度）；首见 citizenship:29 | 2026-12-29 |
+| political culture | — | 政治文化 | citizenship:85 | 学界通行（阿尔蒙德—维巴《公民文化》中译固定作“政治文化”）；首见 citizenship:85 | 2026-12-29 |
+| past agents | — | 过去的行为者 | collingwood:199 | 史学哲学通行（重演论核心：理解过去行为者的思想语境）；首见 collingwood:199 | 2026-12-29 |
+| philosophical method | — | 哲学方法 | collingwood:9 | 学界通行（Collingwood《哲学方法论》题名）；候选池误标 person，按术语登记；首见 collingwood:9 | 2026-12-29 |
+| programming language | — | 编程语言 | computer-science:25 | 计算机科学通行；首见 computer-science:25 | 2026-12-29 |
+| primitive connectives | — | 初始联结词 | connectives-logic:11 | 逻辑哲学通行（形式语言的基本运算，与导出联结词对举）；首见 connectives-logic:11、17 | 2026-12-29 |
+| personal corruption | — | 个人腐败 | corruption:45 | 米勒用语（与制度性腐败对举的个人德性腐化）；首见 corruption:45 | 2026-12-29 |
+| philosophical empiricism | — | 哲学经验主义 | cassirer | 学界通行直译，与 abstractionism 对举；原文见 cassirer:29 | 2026-12-29 |
+| probabilistic theories | — | 概率理论 | causation-probabilistic | 篇内固定搭配 probabilistic theories of causation 的中心词，按字面直译；原文见 causation-probabilistic:25 | 2026-12-29 |
+| pure will | — | 纯粹意志 | cohen | 科恩《纯粹意志伦理学》书名成分，与库内 pure reason＝纯粹理性 同族；原文见 cohen:15 | 2026-12-29 |
+| phenomenological question | — | 现象学问题 | consciousness-animal | Birch 等动物意识研究三分问题之一，按字面直译；原文见 consciousness-animal:123 | 2026-12-29 |
+| political morality | — | 政治道德 | constructivism-political | Rawls 式用语，按字面直译，与库内 political philosophy＝政治哲学 分列；原文见 constructivism-political:7 | 2026-12-29 |
+| properly ignored | — | 正当忽略 | contextualism-epistemology | Lewis 注意力规则用语 properly ignored，汉语研究多作“正当地忽略／被恰当忽略”；多译择一，2026-12-29 检索，暂取本形；原文见 contextualism-epistemology:104 | 2026-12-29 |
+| promissory morality | — | 承诺道德 | contract-law | Fried《合同即承诺》论旨的固定用语，按承诺加道德义直译；原文见 contract-law:37 | 2026-12-29 |
+| political domination | — | 政治支配 | colonialism | 词条定义核心语（the project of European political domination）；库内已有 domination＝支配，本条为限定复合；首见 colonialism:17 | 2026-12-29 |
+| plan recognition | — | 规划识别 | computational-linguistics | 人工智能与计算语言学通行直译（plan recognition，由行为推断意图）；首见 computational-linguistics:703 | 2026-12-29 |
+| prototype structure | — | 原型结构 | concepts | 原型理论核心用语（库内已有 prototype theory＝原型理论）；首见 concepts:79 | 2026-12-29 |
+| perceptual distinctness | — | 知觉清晰性 | consciousness-17th | 莱布尼茨单子论用语（degrees of distinct perceptions）；库内已有 clear and distinct 族但无此键，distinctness 取“清晰性”以与 distinct perception 分流；查证 2026-12-29（据原文 352 行语境定形并存疑） | 2026-12-29 |
+| phenomenological tradition | — | 现象学传统 | consciousness-intentionality | 心灵哲学通行表述（与分析传统对举）；首见 consciousness-intentionality:9；库内已有 phenomenology＝现象学 | 2026-12-29 |
+| physical cosmology | — | 物理宇宙学 | cosmology-theology | 学科名（physical cosmology），与 scientific cosmology 对举；汉语通行直译；查证 2026-12-29（天文与科学哲学通行用法，库内未收；原文第 8 节 Conclusions） | 2026-12-29 |
+| presuppositional account | — | 预设论说明 | category-mistakes | 把范畴错误句的失当归因于预设失败的语义说明，与库内 meaninglessness view、truthvaluelessness view 并列；原文见 en/c/category-mistakes.md:293 | 2026-12-29 |
+| positive energy | — | 正能量 | causation-backwards | 物理学通行（快子讨论中与逆向时间描述相对的能量符号）；原文见 en/c/causation-backwards.md:218、230 | 2026-12-29 |
+| political participation | — | 政治参与 | civil-disobedience | 政治哲学与民主理论通行译法；原文见 en/c/civil-disobedience.md:101 | 2026-12-29 |
+| property damage | — | 财产损害 | civil-disobedience | 法学与伦理学界通行（非暴力界限讨论中的损害类型）；原文见 en/c/civil-disobedience.md:55 | 2026-12-29 |
+| prefrontal cortex | — | 前额叶皮层 | consciousness-neuroscience | 神经科学通行译法；原文见 en/c/consciousness-neuroscience.md:30、32 | 2026-12-29 |
 
 ## Q
 
@@ -8266,6 +8519,25 @@
 | rendao | 人道 | 人道 | dai-zhen | 《周易·说卦》立人之道曰仁与义，与天道相对，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
 | richi | 理至 | 理至 | japanese-zen | 日本禅“理至”术语（richi，reaching suchness）；SEP japanese-zen 明配 *richi* 理至；2026-12-28 检索凭证 | 2026-12-28 |
 | rūpa | रूप | 色（rūpa，物质／形色；五蕴之一） | abhidharma | 佛学通行（五蕴之“色”；《佛光大辞典》rūpa 色；DILA 佛学辞典；与汉文单字“色”同义合并）；2026-12-28 检索凭证 | 2026-12-28 |
+| ramified type theory | — | 分支类型论 | church | 在每一类型内再按定义所涉总体分阶、以阻止语义悖论；核证 2026-12-29（杨睿之《分枝类型论与可构成集》北京大学逻辑学讲义；刘力恺《罗素的分支类型论》2021）；en/c/church.md:433 语境核；首见 church | 2026-12-29 |
+| religio | — | religio | concept-religion | 西塞罗式拉丁文宗教名，本文用作还原宗教概念的语言史起点；核证 2026-12-29（西塞罗 De natura deorum 通行校译本 religio 不译；汉语学界作音义并示“虔诚／敬拜”）；en/c/concept-religion.md:1 语境核；首见 concept-religion | 2026-12-29 |
+| rights forfeiture | — | 权利丧失论 | cugoano | 以犯罪或战败致丧失自然权利来为奴役辩护的论证；en/c/cugoano.md:77 语境核；首见 cugoano | 2026-12-29 |
+| recognitional concepts | — | 识别性概念 | consciousness-higher | 仅凭再认经验现象即可运用的经验概念，无需理论中介；en/c/consciousness-higher.md:73 语境核；首见 consciousness-higher | 2026-12-29 |
+| rational agency | — | 理性能动性 | constructivism-metaethics | 主体依理性约束自行设定目的并为之负责的实践地位；en/c/constructivism-metaethics.md:27 语境核；首见 constructivism-metaethics | 2026-12-29 |
+| realist primitivism | — | 实在论原始主义 | color:145 | 颜色哲学通行（颜色原始主义之实在论分支，与取消论原始主义对举）；候选池误标 person；首见 color:145 | 2026-12-29 |
+| real number | — | 实数 | continuity:39 | 数学通行（实数系，与有理数、整数对举）；首见 continuity:39；撞形豁免 2026-12-29：同概念异形（real numbers／real number 单复数异形，同指实数），不合并 | 2026-12-29 |
+| representative government | — | 代议制政府 | civic-education | 政治思想史通行译名（Mill 书名同形）；原文见 civic-education:86 | 2026-12-29 |
+| room operator | — | 房间操作者 | chinese-room | Searle 中文屋论证中的角色名（the person in the room），心灵哲学通行译操作者；首见 chinese-room:101；与库内 virtual mind 分列 | 2026-12-29 |
+| reasonable rejectability | — | 可合理拒斥性 | coercion | Lister 与 Gaus 的国家强制审查标准（vetted for reasonable rejectability）；汉语无定译，rejectability 取“可…性”、字根 reject 承库内 reasonably reject＝合理拒绝；查证 2026-12-29（Exa 检索未见汉语配对条目，据原文 353–355 行语境定形并存疑） | 2026-12-29 |
+| relational obligation | — | 关系性义务 | common-good | 作者用语（a relational obligation they all have to care for certain interests）；库内已有 obligation＝义务、relational＝关系性；首见 common-good:7 | 2026-12-29 |
+| rule-to-rule compositionality | — | 规则对规则组合性 | compositionality | 原文引述的合题名（rule-to-rule compositionality，句法与语义规则一一对应）；汉语无定译，按组合性族体例直译并存疑；查证 2026-12-29（据原文 1.3.2 节与库内 compositionality 族体例定形，未见汉语配对条目） | 2026-12-29 |
+| relevance confirmation | — | 相关性确证 | confirmation | 贝叶斯确证理论中的核心区分（relevance confirmation，与 firmness 对举）；汉语无定译，按 relevance＝相关性、库内 confirmation theory＝确证理论 定形；查证 2026-12-29（Exa 检索见原文 3.3 节 Probabilistic relevance confirmation，未见汉语配对条目） | 2026-12-29 |
+| reflective thought | — | 反思思维 | consciousness-17th | 十七世纪意识理论用语（reflective thought 与 direct thought 对举）；首见 consciousness-17th | 2026-12-29 |
+| revealing activity | — | 揭示活动 | content-externalism | Rowlands 延展心灵理论用语（revealing activity，心与世界的交互即内容的显现）；汉语无定译，暂取“揭示活动”；查证 2026-12-29（据原文 19、119 行语境与库内 state-oriented extended mind 体例定形，未见汉语配对条目） | 2026-12-29 |
+| reasonable rejection | — | 合理拒斥 | contractualism | Scanlon 契约主义核心标准（reasonable rejection，与本节 reasonably rejected 同源）；库内已有 reasonably reject＝合理拒绝，本条取名词形“合理拒斥”以分流；查证 2026-12-29（据原文 7、12 节语境定形并存疑） | 2026-12-29 |
+| revealed truths | — | 启示真理 | christiantheology-philosophy | 神学与宗教哲学通行（与理性真理对举；原文 en/c/christiantheology-philosophy.md:51、95） | 2026-12-29 |
+| residential segregation | — | 居住隔离 | computational-philosophy | Schelling 模型研究通行译法；原文见 en/c/computational-philosophy.md:364 | 2026-12-29 |
+| regularity accounts | — | 规律性说明 | concept-evil | 与 dispositional accounts 对举，指恶人按常规表现出致恶属性的说明；原文见 en/c/concept-evil.md:223 | 2026-12-29 |
 
 ## S
 
@@ -9435,6 +9707,29 @@
 | suiming | 隨命 | 随命 | han-dynasty | 王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证 | 2026-12-28 |
 | Sautrāntika Svātantrika Madhyamaka | Sautrāntika Svātantrika Madhyamaka | 经部行中观自续派（亦译“经量部自续中观派”） | twotruths-india | 许明银译《章嘉宗义书〈中观派章〉汉译》（《法光》）：Sautrāntika-Svātantrika-Mādhyamaka 作“经部行中观自续派”；维基百科“中观学派”＋2026-12-28 检索凭证 | 2026-12-28 |
 | Schrödinger's cat | Schrödinger’s cat | 薛定谔的猫 | david-lewis | 物理学与科学哲学通行译名“薛定谔的猫”（Erwin Schrödinger 1935 思想实验）；百度百科／维基词典；2026-12-28 检索凭证：baike.baidu.com／zh.wiktionary.org | 2026-12-28 |
+| simple type theory | — | 简单类型论 | carnap.aufbau | 个体与属性关系分层、不再对层内性质分阶的逻辑系统；库内 Type Theory＝类型论 为上位；en/c/carnap.aufbau.md:40、carnap.semantics.md:52 语境核；首见 carnap.aufbau | 2026-12-29 |
+| structural content | — | 结构内容 | carnap.aufbau | 科学陈述中仅由形式结构确定、不由个别对象或经验素材确定的那部分；en/c/carnap.aufbau.md:13、carnap.reconstruct-sci-theories.md:298 语境核；首见 carnap.aufbau | 2026-12-29 |
+| slingshot argument | — | 弹弓论证 | church | 丘奇证明句子所指只能是真值而非命题的一组论证统称；核证 2026-12-29（张鑫毅《弗雷格坍塌、弹弓论证与共指替换》，哲学分析 2015；SEP truth-values 附录）；en/c/church.md:245 语境核；首见 church | 2026-12-29 |
+| selection pressures | — | 选择压力 | comparative-cognition | 环境中使某些性状更易留存繁殖、从而塑造演化方向的条件；en/c/comparative-cognition.md:19、21 语境核；首见 comparative-cognition | 2026-12-29 |
+| supreme deity | — | 至上神 | concept-religion | 单一且居最高位的拟人神性，作为有神论宗教的必要标志之一；en/c/concept-religion.md:21 语境核；首见 concept-religion | 2026-12-29 |
+| set forcing | — | 集合力迫 | continuum-hypothesis | 以集合大小的偏序集为条件的力迫扩张，与类力迫相对；核证 2026-12-29（汉语集合论文献通行“力迫”；set forcing 取“集合力迫”与 class forcing 对举）；en/c/continuum-hypothesis.md:178 语境核；首见 continuum-hypothesis | 2026-12-29 |
+| scenario content | — | 情境内容 | content-nonconceptual | 皮考克用以刻画知觉经验非概念内容、按空间位置组织的情境式内容；核证 2026-12-29（Peacocke, A Study of Concepts 1992 原术语；汉语心灵哲学译作通行“情境内容”，与 protopropositional content 对举）；en/c/content-nonconceptual.md:15 语境核；首见 content-nonconceptual | 2026-12-29 |
+| statue | — | 雕像 | condillac:17 | 直译（statue＝雕像），源文用以设想逐步获得感官之人；首见 condillac:17 | 2026-12-29 |
+| sufficiency conditions | — | 充分条件 | content-causal:144 | 逻辑学通行；本词条专指“提供意义的充分条件”，按术语登记；首见 content-causal:144；撞形豁免 2026-12-29：同概念异形（sufficient condition／sufficiency conditions 单复数与词形异形，同指充分条件），不合并 | 2026-12-29 |
+| symbolic meaning | — | 符号意义 | cassirer | 符号形式哲学基本用语直译，与库内 symbolic form＝符号形式 分列；原文见 cassirer:41 | 2026-12-29 |
+| sufficient causal condition | — | 充分因果条件 | chisholm | 原文 sufficient antecedent causal condition 的固定搭配，按逻辑学通例直译；原文见 chisholm:153 | 2026-12-29 |
+| secondary matter | — | 次生质料 | clauberg | 原文与 materia prima 对举，按质料义直译，与库内 matter＝质料 体例一致；原文见 clauberg:124 | 2026-12-29 |
+| suppositional theory | — | 假设论 | conditionals | Edgington 对条件句的假设式说明，汉语文献多作“假设论／假设理论”；多译择一，2026-12-29 检索未得权威对口中译，暂取短式；原文见 conditionals:17 | 2026-12-29 |
+| social unity | — | 社会统一 | constructivism-political | Rawls 良好社会论用语，按统一义直译；原文见 constructivism-political:96 | 2026-12-29 |
+| standard forms | — | 格式条款 | contract-law | 合同法汉语定名（standard form contracts 之省），学界与立法通行；原文见 contract-law:201 | 2026-12-29 |
+| societal culture | — | 社会性文化 | culture | 金里卡 societal culture 汉语研究多作“社会性文化”（台大林火旺论文；张正瑞 2013 作“社会文化”），多译择一，2026-12-29 检索；原文见 culture:21 | 2026-12-29 |
+| statistical semantics | — | 统计语义学 | computational-linguistics | 计算语言学通行直译（statistical semantics，语料统计驱动的语义方法）；首见 computational-linguistics:448；与库内 formal semantics 分列 | 2026-12-29 |
+| special consequence condition | — | 特殊后承条件 | confirmation | Hempel 确证条件之一（Special consequence condition, SCC）；首见 confirmation:122；与库内 entailment condition 同族 | 2026-12-29 |
+| special obligations | — | 特殊义务 | cosmopolitanism | 世界主义论争核心概念（special obligations，与 general obligations 对举，指对亲近者的加权义务）；汉语伦理学多作“特殊义务”，存疑；查证 2026-12-29（据原文第 3 节 Objections 语境与库内 obligation、patriotism 体例定形，未见审定配对条目） | 2026-12-29 |
+| syntactic approach | — | 句法进路 | category-mistakes | 该文第三节标题“The Syntactic Approach”，以句法选择限制被违反解释范畴错误；原文见 en/c/category-mistakes.md:49 | 2026-12-29 |
+| surface temperature | — | 地表温度 | climate-science | 气候学通行；原文 en/c/climate-science.md:37；与全球温度分列 | 2026-12-29 |
+| symbolic processing | — | 符号加工 | connectionism | 认知科学通行（与联结主义分布式加工对举；原文 en/c/connectionism.md:61） | 2026-12-29 |
+| specific consciousness | — | 特定意识 | consciousness-neuroscience | 同上对举用语，指“意识内容为何”；检索 2026-12-29 未见定译；候选误标 person | 2026-12-29 |
 
 ## T
 
@@ -10027,6 +10322,20 @@
 | tono tonsu(頓悟頓修) | 頓悟頓修 | 顿悟顿修 | korean-philosophy | 韩国民族文化大百科“돈오점수”条所列顿悟顿修（tono tonsu）；2026-12-28 检索凭证 | 2026-12-28 |
 | tonjŏm(頓漸) | 頓漸 | 顿渐 | korean-philosophy | 韩国民族文化大百科“돈오점수”条（顿渐论争 tonjŏm）；2026-12-28 检索凭证 | 2026-12-28 |
 | tikong | 體空 | 体空 | buddhism-tiantai | 天台宗／三论宗术语（《教观纲宗》“通以体空为观”；佛光大辞典“体空观”；2026-12-28 检索凭证） | 2026-12-28 |
+| translation argument | — | 翻译论证 | church | 以译文与原文不可同义替换，反驳把言语行为对象限于句式或记号；en/c/church.md:285、church.supplementC.md:10 语境核；首见 church | 2026-12-29 |
+| true surrogate | — | 真正代用指标 | conservation-biology | 能可靠代表某地生物多样性内容、用于选址规划的可测特征；TBX 已有 surrogate＝替代物 为上位；en/c/conservation-biology.md:25、83 语境核；首见 conservation-biology | 2026-12-29 |
+| technical artifacts | — | 技术人工物 | computer-science:72 | 多译法择一；WebSearch 核证 2026-12-29（潘恩荣〈技术哲学的两种经验转向及其问题〉（《哲学研究》2012 年第 1 期）引 Kroes 作“技术人工物”，与“技术人工物双重属性”配套；本库另有 technological artifacts＝技术人工物，键形不同不并）；首见 computer-science:72；撞形豁免 2026-12-29：同概念异形（technological／technical artifacts 为技术哲学同一对象的两英文形），不合并 | 2026-12-29 |
+| true self | — | 真我 | confucianism-modern:133 | 当代新儒学研究通行（true self 与“本心”“真常心”族并用，汉译取“真我”，异形“本真自我”）；首见 confucianism-modern:133 | 2026-12-29 |
+| temporally extended | — | 时间上延展的 | consciousness-temporal:17 | 直译（本库已有 temporal extension＝时间延展，形容词形取“时间上延展的”，与瞬时相对）；首见 consciousness-temporal:17 | 2026-12-29 |
+| theory acceptance | — | 理论接受 | constructive-empiricism:25 | 科学哲学通行（范弗拉森“接受一个理论即信其经验适当”）；首见 constructive-empiricism:25 | 2026-12-29 |
+| tian dao | — | 天道 | chinese-mind | 原文 *tian dao* 与“天道”结构对应，中国哲学通行译名；原文见 chinese-mind:121；撞形豁免 2026-12-29：同概念异形（tiandao／tian dao 为同一汉语词的转写分写与连写，同指天道），不合并 | 2026-12-29 |
+| transmissivism | — | 传递主义 | closure-epistemic | 依 Wright 2022“Closure and Transmission Again”闭合与传递之二分，汉语综述（章晟《哲学动态》2015）作“传递”；2026-12-29 检索；原文见 closure-epistemic:209 | 2026-12-29 |
+| topical framework | — | 论题框架 | consequence-medieval | 中世纪论题学（De Locis）的通行描述语；原文见 consequence-medieval:115 | 2026-12-29 |
+| two-stream model | — | 双流模型 | consciousness-unity | 裂脑研究专名（two-stream model／two-streams model）；汉语文献多作“双流理论／双意识流模型”，存疑择一；查证 2026-12-29（据原文 176、184 行语境与库内 access unity 体例定形，未见汉语配对条目） | 2026-12-29 |
+| time step | — | 时间步 | cellular-automata | 离散动力学与元胞自动机通行译法；原文见 en/c/cellular-automata.md:7、533 | 2026-12-29 |
+| training set | — | 训练集 | connectionism | 机器学习与联结主义通行译法；原文见 en/c/connectionism.md:27 | 2026-12-29 |
+| twin oscar | — | 孪生奥斯卡 | content-narrow | Putnam 孪生地球思想实验角色；检索 2026-12-29 未见中文定译（库内已有 Twin Earth 孪生地球），按字面定“孪生奥斯卡”；候选误标 person | 2026-12-29 |
+| troubling claim | — | 棘手断言 | curry-paradox | 原文加粗定理名“Troubling Claim”；检索 2026-12-29 无中文定译，按字面“棘手断言”并注回源；候选误标 person | 2026-12-29 |
 
 ## U
 
@@ -10201,6 +10510,10 @@
 | unhwa(運化) | 運化 | 运化 | korean-philosophy | 韩国民族文化大百科“운화(運化)”“운화지기(運化之氣)”（崔汉绮气学；2026-12-28 检索凭证） | 2026-12-28 |
 | unhwa-jigi(運化之氣) | 運化之氣 | 运化之气 | korean-philosophy | 韩国民族文化大百科“운화지기(運化之氣)”（崔汉绮《气学》；2026-12-28 检索凭证） | 2026-12-28 |
 | Urteil | Urteil | 判断 | assertion | 学界通行（康德／黑格尔／波尔查诺“判断”；《哲学大辞典》）＋2026-12-28 检索凭证 | 2026-12-28 |
+| unaided veridical perception | — | 无辅助的真实知觉 | constructive-empiricism:283 | 多译法择一；WebSearch 核证 2026-12-29（veridical perception 中译通行“真实知觉”，北师大讲座报道作“真实知觉”；unaided 取“无辅助的”）；首见 constructive-empiricism:283 | 2026-12-29 |
+| unbounded common ground | — | 无界共同基础 | common-ground-pragmatics | 小节标题固定用语，与 bounded 对举，按字面直译；原文见 common-ground-pragmatics:154 | 2026-12-29 |
+| unequal consideration | — | 不等考量 | chimeras | DeGrazia 的 Unequal Consideration Model（与 Unequal Interest Model 分列）；汉语无定译，按 unequal exchange＝不等交换 的 unequal 字例取“不等”；查证 2026-12-29（Exa 检索无汉语配对条目，据原文 99–105 行语境定形并存疑） | 2026-12-29 |
+| unified consciousness | — | 统一意识 | consciousness-unity | 意识统一性研究通行译法（unified consciousness，与 split-brain 情形对举）；首见 consciousness-unity:176；库内已有 unity thesis＝统一性论题 | 2026-12-29 |
 
 ## V
 
@@ -10382,6 +10695,10 @@
 | Voice and Phenomenon | La voix et le phénomène | 《声音与现象》 | derrida | 中译本（雅克·德里达《声音与现象：胡塞尔现象学中的符号问题导论》，杜小真译，商务印书馆，1999 初版／2010、2017 重印；2026-12-28 检索凭证：豆瓣读书／淡江大学馆藏） | 2026-12-28 |
 | Völkerpsychologie | Völkerpsychologie | 民族心理学 | buber | 学界通行（冯特《民族心理学》；中文心理学史通译“民族心理学”）＋2026-12-28 检索凭证 | 2026-12-28 |
 | vibhāṣā | विभाषा | 毗婆沙（广释） | abhidharma | 佛光大辞典（vibhāsā 毗婆沙，意译广解、广说）；维基百科“毘婆沙”；香光图书馆《大毘婆沙论解题》＋2026-12-28 检索凭证 | 2026-12-28 |
+| voting rights | — | 选举权 | citizenship:171 | 政治哲学与宪法学通行（公民参与选举的权利，属政治权利）；首见 citizenship:171；撞形处置 2026-12-29：同形异义（suffrage 指选举权之制度／voting rights 指投票权之具体权利），按条目语境区分，不合并 | 2026-12-29 |
+| virtual reflection | — | 虚拟反思 | consciousness-17th | Arnauld 用语（simple or virtual reflection，与第二阶反思对举）；汉语无定译，virtuality 取“虚拟”；查证 2026-12-29（据原文 73 行语境与库内 reflective act、virtuality 体例定形，未见汉语配对条目） | 2026-12-29 |
+| value condition | — | 价值条件 | creativity | 创造力标准定义的条件名（the value condition，与 novelty 并列）；汉语无定译，暂取“价值条件”；查证 2026-12-29（据原文 33 行与库内 aesthetic value 体例定形，未见汉语配对条目） | 2026-12-29 |
+| ventral stream | — | 腹侧通路 | consciousness-neuroscience | 视觉神经科学通行（与布罗德曼区研究并称；原文 en/c/consciousness-neuroscience.md:26）；候选误标 person | 2026-12-29 |
 
 ## W
 
@@ -10541,6 +10858,10 @@
 | wuliang sidi | 無量四諦 | 无量四谛 | buddhism-tiantai | 天台别教四谛；SEP buddhism-tiantai 明配 *wuliang sidi* 無量四諦；2026-12-28 检索凭证 | 2026-12-28 |
 | wuli | 物理 | 物理 | chinese-epistemology | 中国哲学“物理”（structural patterns or principles of things）；SEP chinese-epistemology 明配 *wu li* 物理；与近代 physics 义分列；2026-12-28 检索凭证 | 2026-12-28 |
 | wangzhe | 王者 | 王者 | xunzi | 《荀子》政治术语“王者”（true king）；SEP xunzi 明配 *wangzhe* 王者；2026-12-28 检索凭证 | 2026-12-28 |
+| war slavery | — | 战俘奴役制 | cugoano | 以战争捕获为正当化理由的奴役制度，库格诺反驳的主要靶标；核证 2026-12-29（大西洋史与非洲裔哲学文献通行 war slavery 作战俘奴役；汉语无单一审定名，取描述性定名并存疑）；en/c/cugoano.md:17 语境核；首见 cugoano | 2026-12-29 |
+| well-being freedom | — | 福祉自由 | capability-approach:115 | 多译法择一；WebSearch 核证 2026-12-29（秦子忠〈以可行能力看待不正义〉作“良态自由”、葛四友译《能力与福利》作“福利自由”；本库 well-being 主形＝福祉，组合取“福祉自由”）；首见 capability-approach:115 | 2026-12-29 |
+| wil properties | — | WIL 性质 | consciousness-representational | Lycan 篇内缩写专名（ways it looks），按缩写加性质义处理，与库内 sensory qualities＝感性性质 分列；原文见 consciousness-representational:319 | 2026-12-29 |
+| weakly contraction-free | — | 弱无收缩 | curry-paradox | 原文对回应路线的分类用语；检索 2026-12-29（张顺、张建军 2019《子結構邏輯視域下的語義悖論研究》作“非收縮”）；本形按“弱无收缩”定译，与库内 contraction 收缩规则 一致 | 2026-12-29 |
 
 ## X
 
@@ -10732,6 +11053,7 @@
 | zaohua | 造化 | 造化 | korean-philosophy | 道教／中国哲学通行术语（《庄子·大宗师》“以造化为大冶”；道教学术资讯网站“造化”条；2026-12-28 检索凭证） | 2026-12-28 |
 | zaoming | 遭命 | 遭命 | han-dynasty | 王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证 | 2026-12-28 |
 | za jia | 雜家 | 杂家 | chinese-phil-science | 学界通行（《汉书·艺文志》九流十家；ctext.org 汉书艺文志；百度百科“杂家”；2026-12-28 检索凭证） | 2026-12-28 |
+| zhi | — | 知 | chinese-epistemology | 原文以 *zhi* 知标示“知／知道”（en/c/chinese-epistemology.md:33、59、61）；与库内 zhi (intention) 志、zhi (pointing) 指、zhi (uprightness) 直 同罗马化而字不同，须分行；检索 2026-12-29 未见审定配对，撞形处置 2026-12-29：同形异义（同罗马化 zhi 而汉字不同：知／志／指／直，按条目语境区分），不合并 | 2026-12-29 |
 
 ## #
 

@@ -1,0 +1,374 @@
+slug	key	type	freq	grade	translation	basis	exit
+capitalism	market exchange	phrase	10	A_direct	市场交换	政治经济学通行直译（马克思语境 market exchange 与 commodity form 并举）；首见 capitalism:25；与库内 wage labor、labor power 分列	registered
+capitalism	capital accumulation	phrase	8	A_direct	资本积累	政治经济学通行直译（马克思《资本论》accumulation of capital）；首见 capitalism:23（relentless accumulation of capital）；与库内 surplus value 关联	registered
+capitalism	economic freedom	phrase	6	A_direct	经济自由	政治哲学通行直译（弗里德曼 negative liberty 论证）；首见 capitalism:99；与库内 Freedom、private property 分列	registered
+capitalism	economic system	phrase	8	C_deferred		泛称（capitalism 的属概念而非独立术语），且与库内 Capitalism 语义重叠；首见 capitalism:7	deferred
+capitalism	capitalist economy	phrase	7	C_deferred		截断式搭配（capitalist economy 系 capitalist 形容词＋经济泛称），非稳定术语；首见 capitalism:15	deferred
+capitalism	capitalist mode	phrase	6	C_deferred		截断片段（原文作 capitalist mode of production 或 capitalist mode of exchange，候选缺尾）。首见 capitalism:157	reject_fragment
+capitalism	basic status	phrase	6	C_deferred		分析式短语（basic status of a liberty），原文搭配 basic status of the economic liberties；不独立立键。首见 capitalism:91	reject_fragment
+capitalism	contemporary philosophical	phrase	6	C_deferred		截断片段（contemporary philosophical literature／debates 的前半），非术语；首见 capitalism:227	reject_fragment
+causal-explanation-science	kairetic account	phrase	6	B_check	凯瑞梯克说明	Strevens《Depth》专属理论名；汉语学界尚无定译（初维峰 2019《解释的深度》将 kairetic account 述为“解释的关键环节表述”，属描述性改写非固定名）。查证 2026-12-29（Exa 检索中国科学院大学期刊网 jdn.ucas.ac.cn 2019 年 11 期、strevens.org/depth/）；存疑后取音译并附说明	registered
+causal-explanation-science	causal entailment	italic	6	A_direct	因果蕴涵	科学哲学通行直译（Strevens 两要素说，causally entails the explanandum）；首见 causal-explanation-science:35；与库内 entailment＝蕴涵 同族	registered
+causal-explanation-science	equilibrium explanations	quoted	6	B_check	均衡说明	Sober 1983 篇名与解释类型名；库内 explanation 通译“说明”，取“均衡说明”以与“均衡解释”俗译分流；查证 2026-12-29（Exa 检索到 Sober 1983 Equilibrium Explanation 篇目，汉语定译未见，据库内体例定形）	registered
+causal-explanation-science	abstraction procedure	phrase	11	C_deferred		分析式短语（Strevens 方法步骤的泛称），未成固定术语；首见 causal-explanation-science:41	deferred
+causal-explanation-science	causal information	phrase	6	C_deferred		泛称搭配，与库内 information 重叠而语义未定；首见 causal-explanation-science:49	deferred
+causal-explanation-science	relevant detail	quoted	7	C_deferred		行文片段（relevant detail 为形容词＋泛称），非术语；首见 causal-explanation-science:23	reject_fragment
+causal-explanation-science	lower-level detail	phrase	6	C_deferred		截断行文（lower-level detail 与 explanatory depth 搭配），非独立术语；首见 causal-explanation-science:131	reject_fragment
+causal-explanation-science	life sciences	phrase	6	C_deferred		学科泛称（life sciences），非术语；首见 causal-explanation-science:27	deferred
+causal-explanation-science	underlying physics	phrase	9	C_deferred		泛称搭配（underlying physics 作背景层义），非术语；首见 causal-explanation-science:41	deferred
+causal-explanation-science	boyle’s law	phrase	7	C_deferred		科学史专名（Boyle 定律），属自然科学定律名而非哲学术语，登记价值低；首见 causal-explanation-science:53	deferred
+causal-explanation-science	galileo’s law	phrase	6	C_deferred		科学史专名（Galileo 定律），同 Boyle’s law 处置；首见 causal-explanation-science:53	deferred
+causation-counterfactual	causal dependence	phrase	24	B_check	因果依赖	counterfactual 理论核心概念；汉语多作“因果依赖”，须与库内 counterfactual dependence＝反事实依赖 分流；查证 2026-12-29（Exa 未见权威定译，据 Lewis 1973 通行译法与库内体例定形）	registered
+causation-counterfactual	causal chain	italic	10	A_direct	因果链	Lewis 1973 定义项（finite sequence of actual events），学界通行直译；首见 causation-counterfactual:74；与库内 deviant causal chain 分列	registered
+causation-counterfactual	suzy’s throw	phrase	23	C_deferred		例证专名（Suzy 投石思想实验），属案例名而非术语；首见 causation-counterfactual:74	deferred
+causation-counterfactual	suzy’s rock	phrase	14	C_deferred		同上例证专名（Suzy 之石）；首见 causation-counterfactual:74	deferred
+causation-counterfactual	billy’s throw	phrase	12	C_deferred		例证专名（Billy 投石）；首见 causation-counterfactual:74	deferred
+causation-counterfactual	billy’s rock	phrase	11	C_deferred		例证专名（Billy 之石）；首见 causation-counterfactual:74	deferred
+causation-counterfactual	coconut cake	italic	15	C_deferred		例证专名（椰蛋糕例），非术语；首见 causation-counterfactual:64	deferred
+causation-counterfactual	st	italic	18	C_deferred		单字母变量符号（$S_T$ 的降形），非术语；首见 causation-counterfactual:74	reject_fragment
+causation-counterfactual	sh	italic	16	C_deferred		单字母变量符号（$S_H$ 的降形），非术语；首见 causation-counterfactual:74	reject_fragment
+causation-counterfactual	bs	italic	11	C_deferred		单字母变量符号（$B_S$ 的降形），非术语；首见 causation-counterfactual:74	reject_fragment
+causation-counterfactual	bt	italic	10	C_deferred		单字母变量符号（$B_T$ 的降形），非术语；首见 causation-counterfactual:74	reject_fragment
+causation-counterfactual	causally depends	italic	10	C_deferred		动词形（causally depends on），非术语；首见 causation-counterfactual:74	reject_fragment
+causation-metaphysics	grey neuron	italic	56	C_deferred		图注片段（figdesc 中 grey neuron 用以标注点火神经元），属图形标记而非术语；首见 causation-metaphysics.figdesc	reject_fragment
+causation-metaphysics	white neuron	italic	22	C_deferred		图注片段（figdesc 中 white neuron 标注未点火神经元），非术语；首见 causation-metaphysics.figdesc	reject_fragment
+causation-metaphysics	type causal	phrase	12	C_deferred		截断片段（type causal claims／relations 缺尾），正形 type causation 已登记；首见 causation-metaphysics:248	reject_fragment
+causation-metaphysics	token causal	phrase	20	C_deferred		截断片段（token causal claims 缺尾），正形 token causation 已登记；首见 causation-metaphysics:20	reject_fragment
+causation-metaphysics	arrow from	italic	19	C_deferred		图注片段（Arrow from b to a 的连接描述），非术语；首见 causation-metaphysics.figdesc	reject_fragment
+causation-metaphysics	arrows from	italic	19	C_deferred		图注片段（复数形 Arrow from 的连接描述），非术语；首见 causation-metaphysics.figdesc	reject_fragment
+causation-metaphysics	grey	italic	15	C_deferred		单字颜色标记（grey 标注点火状态），非术语；首见 causation-metaphysics.figdesc	reject_fragment
+causation-metaphysics	birth control	phrase	14	C_deferred		日常物品名（Hesslow 例中的避孕药），非哲学术语；首见 causation-metaphysics:260	deferred
+causation-metaphysics	claims like	phrase	12	C_deferred		行文片段（causal claims like 1 & 2），非术语；首见 causation-metaphysics:20	reject_fragment
+causation-metaphysics	bike susan	phrase	11	C_deferred		例证残片（bike／Susan 拼接的检索噪声），非术语；首见 causation-metaphysics	reject_fragment
+causation-metaphysics	extended description	phrase	11	C_deferred		体例用语（补充页 Long descriptions 的指引语），非术语；首见 causation-metaphysics:100	reject_fragment
+causation-metaphysics	figure	italic	11	C_deferred		图注标签（Figure 1 等），非术语；首见 causation-metaphysics:102	reject_fragment
+ceteris-paribus	ceteris paribus laws	quoted	14	A_direct	其他条件不变定律	题名与核心术语；库内 ceteris paribus＝其余条件相同（亦作“其他条件不变”），复合名取“其他条件不变定律”；首见 ceteris-paribus:20	registered
+ceteris-paribus	independent variables	phrase	10	A_direct	自变量	科学方法论通行直译（comparative cp-law 中 X、Y 为自变量）；首见 ceteris-paribus:176；与库内 intervention variable 分列	registered
+ceteris-paribus	better best system	quoted	7	B_check	更优最佳系统	Humean 最佳系统理论的比较级变体（Better Best Systems，Cohen & Callender）；汉语无定译，据库内最佳系统族体例暂定并存疑；查证 2026-12-29（Exa 检索见 Backmann & Reutlinger 2014 篇名 Better Best Systems. Too Good To Be True，汉语译名未见）	registered
+ceteris-paribus	area law	person	7	C_deferred		岛屿生物地理学经验概括名（The Area Law），属自然科学规律而非哲学术语；首见 ceteris-paribus:20	deferred
+ceteris-paribus	possible values	phrase	12	C_deferred		泛称搭配（possible values of a variable），非术语；首见 ceteris-paribus:176	deferred
+ceteris-paribus	paribus laws	phrase	11	C_deferred		截断片段（ceteris paribus laws 缺前缀），与正形重复；首见 ceteris-paribus:20	reject_fragment
+ceteris-paribus	indefinite exclusive	phrase	10	C_deferred		截断片段（indefinite exclusive cp-laws 缺尾），正形已登记；首见 ceteris-paribus:234	reject_fragment
+ceteris-paribus	science laws	phrase	9	C_deferred		截断片段（special science laws 缺限定词），库内已有 special science laws；首见 ceteris-paribus	reject_fragment
+ceteris-paribus	invariance theory	phrase	7	C_deferred		泛称（invariance 与 stability 两族理论的合称），与库内 invariance、stability theory 分工未定；首见 ceteris-paribus:190	deferred
+ceteris-paribus	fundamental physics	phrase	9	C_deferred		学科泛称（fundamental physics），非术语；首见 ceteris-paribus	deferred
+ceteris-paribus	woodward hitchcock’s	phrase	7	C_deferred		检索噪声（Woodward & Hitchcock 作者名的属格拼接），非术语；首见 ceteris-paribus:190	reject_fragment
+ceteris-paribus	accidentally true	phrase	6	C_deferred		行文片段（accidentally true generalizations），非术语；首见 ceteris-paribus	reject_fragment
+chimeras	chimeric research	phrase	28	A_direct	嵌合体研究	生命伦理学通行译法（chimera＝嵌合体，库内已有 chimera（生物医学语境）＝嵌合体）；首见 chimeras:23；定名取 to 不定式名物化	registered
+chimeras	borderline persons	quoted	14	B_check	边缘人格者	DeGrazia 道德地位分层用语（borderline persons 指仅部分满足人格标准的个体）；汉语生命伦理学多作“边缘人格者／边界性人格者”，存疑择一；查证 2026-12-29（Exa 检索见台大孙效智《处于边缘情境中人类生命之形上与道德地位》、刘星 2023《有关道德地位的五种理论》，未见该键固定译名）	registered
+chimeras	unequal consideration	person	16	B_check	不等考量	DeGrazia 的 Unequal Consideration Model（与 Unequal Interest Model 分列）；汉语无定译，按 unequal exchange＝不等交换 的 unequal 字例取“不等”；查证 2026-12-29（Exa 检索无汉语配对条目，据原文 99–105 行语境定形并存疑）	registered
+chimeras	moral confusion	person	18	C_deferred		截断片段（The Moral Confusion Argument 缺尾），正形 moral confusion argument 已登记；首见 chimeras:41	reject_fragment
+chimeras	confusion argument	person	10	C_deferred		截断片段（moral confusion argument 缺修饰），已登记键不重复；首见 chimeras:41	reject_fragment
+chimeras	full moral	phrase	16	C_deferred		截断片段（full moral status 缺尾），库内已有 full moral status；首见 chimeras:99	reject_fragment
+chimeras	status framework	person	11	C_deferred		截断片段（moral status framework 缺修饰）；首见 chimeras:131	reject_fragment
+chimeras	chimera research	phrase	12	C_deferred		与 chimeric research 同指，候选双形；本条取 chimeric research 为主形，本键申请并键；首见 chimeras:23	merge_request
+chimeras	animal research	phrase	13	C_deferred		泛称（动物研究），库内已有 animal ethics／research ethics 但无此键，语义近而领域异；首见 chimeras:23	deferred
+chimeras	normal human	phrase	12	C_deferred		泛称搭配（normal human being 的截断），非术语；首见 chimeras	reject_fragment
+chimeras	great apes	phrase	10	C_deferred		生物类名（great apes），非哲学术语；首见 chimeras	deferred
+chimeras	ibid	italic	20	C_deferred		拉丁引注缩写，非术语；首见 chimeras	reject_fragment
+chinese-metaphysics	vital energy	quoted	6	C_deferred	气	原文 qi 的英译（第 7 节 Coherence and Vital Energy），汉语原词即“气”，库内已有 qi；本键为英译形，申请并键 qi；首见 chinese-metaphysics:106	merge_request
+chinese-metaphysics	zhang zai	person	18	I_person	张载	persons.tbx 已收录 Zhang Zai（张载，1020–1077）；北宋理学家，气论代表；首见 chinese-metaphysics:206	person_line
+chinese-metaphysics	laozi	italic	14	I_person	老子	persons.tbx 已收录 Laozi（老子，fl. 前6世纪）；此处指人物，书名另有库内键 Laozi / Lao Tzu；首见 chinese-metaphysics:54	person_line
+chinese-metaphysics	guo xiang	person	8	I_person	郭象	persons.tbx 已收录 Guo Xiang（郭象，252–312）；《庄子注》作者；首见 chinese-metaphysics:138	person_line
+chinese-metaphysics	wang yangming	person	8	I_person	王阳明	persons.tbx 已收录 Wang Yangming（王阳明，1472–1529）；首见 chinese-metaphysics:206	person_line
+chinese-metaphysics	brook ziporyn	person	6	I_person	任博克	persons.tbx 已收录 Brook Ziporyn（任博克，1964–）；英译《庄子》译者；首见 chinese-metaphysics:56	person_line
+chinese-metaphysics	yi jing	italic	7	C_deferred	《周易》	库内已有 Yijing / I Ching＝《周易》（亦作《易经》），本条为连写异形；申请并键、不重复入册；首见 chinese-metaphysics:138	merge_request
+chinese-metaphysics	wu	italic	6	C_deferred	无	原文 wu 無 指缺乏有分别的存在者而非彻底虚无；库内已有 wu (non-being) 一条，本条为裸形，三证缺译法一证；申请并键；首见 chinese-metaphysics:56	merge_request
+chinese-metaphysics	han dynasty	phrase	5	C_deferred		朝代名（Han dynasty），库内已有 Han Dynasty philosophy＝中国汉代哲学；本条为纪年泛称，非术语；首见 chinese-metaphysics:114	deferred
+chinese-metaphysics	chinese philosophers	phrase	8	C_deferred		集合泛称（Chinese philosophers），非术语；首见 chinese-metaphysics	deferred
+chinese-metaphysics	chinese buddhism	person	6	C_deferred		宗派与地域合称（Chinese Buddhism），属领域名而非术语，库内未有对应键；首见 chinese-metaphysics:160	deferred
+chinese-room	room operator	phrase	12	A_direct	房间操作者	Searle 中文屋论证中的角色名（the person in the room），心灵哲学通行译操作者；首见 chinese-room:101；与库内 virtual mind 分列	registered
+chinese-room	room argument	phrase	35	C_deferred		截断形（Chinese Room argument 缺限定词），库内已有 Chinese Room / Chinese Room argument；申请并键；首见 chinese-room:9	merge_request
+chinese-room	thought experiment	phrase	21	C_deferred		库内已有 thought experiment / Thought Experiments＝思想实验，本条同指；申请并键；首见 chinese-room:9	merge_request
+chinese-room	searle’s argument	phrase	19	C_deferred		属格搭配（Searle’s argument），主体为已登记 Chinese Room argument；首见 chinese-room	reject_fragment
+chinese-room	understand chinese	phrase	30	C_deferred		动词短语（to understand Chinese 的行为描述），非术语；首见 chinese-room	reject_fragment
+chinese-room	mind reply	person	13	C_deferred		截断片段（virtual mind reply 缺修饰），与库内 virtual mind 同源；首见 chinese-room	reject_fragment
+chinese-room	virtual mind reply	phrase	12	C_deferred		回应名（Virtual Mind Reply），库内已有 virtual mind＝虚拟心智；是否另立 reply 键须先裁；首见 chinese-room	deferred
+chinese-room	brain simulator	person	12	C_deferred		截断片段（brain simulator reply 缺尾），与本节新登记键重复；首见 chinese-room:177	reject_fragment
+chinese-room	computer program	person	12	C_deferred		泛称（computer program），非术语；首见 chinese-room	deferred
+chinese-room	jerry fodor	person	12	I_person	杰瑞·福多	persons.tbx 已收录 Fodor, Jerry（杰瑞·福多）；首见 chinese-room	person_line
+chinese-room	stevan harnad	person	12	I_person	斯特凡·哈尔纳德	persons.tbx 无键；认知科学哲学家，中文屋讨论者；生卒须回源核；首见 chinese-room	person_line
+chinese-room	steven pinker	person	12	I_person	史蒂芬·平克	persons.tbx 已收录 Pinker, Steven（史蒂芬·平克）；首见 chinese-room	person_line
+civil-rights	civil rights laws	quoted	22	A_direct	民权法	美国宪法学通行译法（the federal Civil Rights Acts 之总称，laws 取法律集合义）；首见 civil-rights:7；与库内 civil rights＝公民权利 分列	registered
+civil-rights	civil rights act	quoted	14	W_work	《民权法案》	法律名（Civil Rights Act of 1964 等）；首见 civil-rights:7；按作品行处理	work_line
+civil-rights	civil right	quoted	22	C_deferred		单数形，与库内 civil rights＝公民权利 同指；申请并键；首见 civil-rights:7	merge_request
+civil-rights	rights laws	phrase	20	C_deferred		截断片段（civil rights laws 缺限定词）；首见 civil-rights	reject_fragment
+civil-rights	rights law	phrase	13	C_deferred		截断片段（civil rights law 缺限定词）；首见 civil-rights	reject_fragment
+civil-rights	civil rights law	quoted	13	C_deferred		与本节新登记 civil rights laws 单复数重复；首见 civil-rights:17	deferred
+civil-rights	phrase civil	phrase	15	C_deferred		体例残片（the phrase “civil rights” 的检索拼接），非术语；首见 civil-rights:7	reject_fragment
+civil-rights	phrase civil rights	phrase	15	C_deferred		同上，体例残片；首见 civil-rights:7	reject_fragment
+civil-rights	rights act	person	14	C_deferred		截断片段（Civil Rights Act 缺限定词）；首见 civil-rights	reject_fragment
+civil-rights	civil rights acts	quoted	13	C_deferred		复数形，与 civil rights act 同指；首见 civil-rights:7	deferred
+civil-rights	rights acts	phrase	11	C_deferred		截断片段（civil rights acts 缺限定词）；首见 civil-rights	reject_fragment
+civil-rights	supreme court	person	12	C_deferred		机构名（Supreme Court），非术语；首见 civil-rights	deferred
+coercion	conditional threats	phrase	7	A_direct	有条件的威胁	Nozick 强制分析的核心形式（conditional threat，与 conditional offer 对举）；法学与哲学通行译法；首见 coercion:114	registered
+coercion	direct force	phrase	7	A_direct	直接暴力	强制两方法之一（direct force or constraint applied to the body），与“经由意志的威胁”对举；首见 coercion:116	registered
+coercion	reasonable rejectability	quoted	5	B_check	可合理拒斥性	Lister 与 Gaus 的国家强制审查标准（vetted for reasonable rejectability）；汉语无定译，rejectability 取“可…性”、字根 reject 承库内 reasonably reject＝合理拒绝；查证 2026-12-29（Exa 检索未见汉语配对条目，据原文 353–355 行语境定形并存疑）	registered
+coercion	state’s use	phrase	9	C_deferred		属格残片（the state’s use of coercion 缺尾）；首见 coercion	reject_fragment
+coercion	coercee’s situation	phrase	7	C_deferred		属格搭配（coercee’s situation），非稳定术语；首见 coercion	deferred
+coercion	coercee’s choice	phrase	5	C_deferred		属格搭配（coercee’s choice），非术语；首见 coercion	reject_fragment
+coercion	coercer’s proposal	phrase	5	C_deferred		属格搭配（coercer’s proposal），非术语；首见 coercion	reject_fragment
+coercion	one’s responsibility	phrase	5	C_deferred		代词搭配（one’s responsibility），非术语；首见 coercion	reject_fragment
+coercion	state’s coercive	phrase	5	C_deferred		截断片段（state’s coercive ... 缺中心词）；首见 coercion	reject_fragment
+coercion	use coercion	phrase	5	C_deferred		动词短语（use coercion），非术语；首见 coercion	reject_fragment
+coercion	st	italic	7	C_deferred		单字母符号残片（原文变量降形），非术语；首见 coercion	reject_fragment
+coercion	grant lamond	person	8	I_person	格兰特·拉蒙德	persons.tbx 无键；法哲学家，强制与法律哲学研究者；首见 coercion	person_line
+cognitive-disability	equal moral status	phrase	7	A_direct	平等道德地位	生命伦理学通行表述（equal moral status of all human beings）；首见 cognitive-disability:69；与库内 full moral status＝完全道德地位 分列	registered
+cognitive-disability	individual attributes	phrase	7	A_direct	个体属性	道德地位根据之争的核心用语（attributes of the individual）；首见 cognitive-disability:57；与库内 relational 进路对举	registered
+cognitive-disability	cognitive impairments	phrase	14	C_deferred		复数形，与库内 cognitive disability＝认知障碍、radical cognitive disability＝重度认知障碍 分工未定；首见 cognitive-disability:15	deferred
+cognitive-disability	cognitively disabled	phrase	13	C_deferred		形容词短语（cognitively disabled humans），非独立术语；首见 cognitive-disability:15	deferred
+cognitive-disability	cognitively normal	phrase	10	C_deferred		形容词短语（cognitively normal），非术语；首见 cognitive-disability	deferred
+cognitive-disability	cognitively nondisabled	phrase	6	C_deferred		形容词短语（cognitively nondisabled），非术语；首见 cognitive-disability	deferred
+cognitive-disability	radical cognitive impairments	phrase	9	C_deferred		复数形，与库内 radical cognitive disability 单复数重复；首见 cognitive-disability:17	deferred
+cognitive-disability	radically impaired	phrase	7	C_deferred		形容词短语，非术语；首见 cognitive-disability	deferred
+cognitive-disability	full moral	phrase	102	C_deferred		截断片段（full moral status 缺尾），库内已有 full moral status；申请并键；首见 cognitive-disability:57	merge_request
+cognitive-disability	equal moral	phrase	7	C_deferred		截断片段（equal moral status 缺尾），与本节新登记键重复；首见 cognitive-disability:69	reject_fragment
+cognitive-disability	radical cognitive	phrase	25	C_deferred		截断片段（radical cognitive disability 缺尾），库内已有该键；申请并键；首见 cognitive-disability:17	merge_request
+cognitive-disability	homo sapiens	italic	11	C_deferred		生物学种名（Homo sapiens），拉丁学名非术语，且拉丁形未入 TBX；首见 cognitive-disability	deferred
+colonialism	political domination	phrase	6	A_direct	政治支配	词条定义核心语（the project of European political domination）；库内已有 domination＝支配，本条为限定复合；首见 colonialism:17	registered
+colonialism	native peoples	phrase	6	A_direct	原住民族	与库内 indigenous peoples＝土著人民 并存；本条取 native peoples 之通行译“原住民族”；首见 colonialism:21	registered
+colonialism	natural law	phrase	8	C_deferred		库内已有 natural law / natural law theory＝自然法，本条同指；申请并键；首见 colonialism:7	merge_request
+colonialism	white masks	person	8	C_deferred		书名残片（Black Skin, White Masks 的后半），库内已有 Black Skin White Masks 合并键；申请并键；首见 colonialism	merge_request
+colonialism	black skin	person	6	C_deferred		书名残片（Black Skin, White Masks 的前半），与 white masks 同源；申请并键；首见 colonialism	merge_request
+colonialism	scottish enlightenment	person	6	C_deferred		史称（Scottish Enlightenment），库内已有 Enlightenment＝启蒙运动，本条为地域限定复合，是否另立待裁；首见 colonialism:33	deferred
+common-good	political morality	phrase	18	A_direct	政治道德	政治哲学通行直译（welfare consequentialist accounts of political morality）；首见 common-good:19；与库内 morality＝道德、political obligation 分列	registered
+common-good	relational obligation	italic	15	A_direct	关系性义务	作者用语（a relational obligation they all have to care for certain interests）；库内已有 obligation＝义务、relational＝关系性；首见 common-good:7	registered
+common-good	common interest	phrase	13	C_deferred		单数形，与库内 common interests＝共同利益 单复数重复；首见 common-good:87	deferred
+common-good	fellow citizens	phrase	13	C_deferred		泛称（fellow citizens），非独立术语；首见 common-good	deferred
+common-good	political relationship	phrase	13	C_deferred		泛称（political relationship），与库内 political community 分工未定；首见 common-good	deferred
+common-good	social relationship	phrase	9	C_deferred		泛称（social relationship），非术语；首见 common-good	deferred
+common-good	private interests	phrase	12	C_deferred		泛称（private interests），与库内 common interests 对举而未成键；首见 common-good	deferred
+common-good	mutual concern	phrase	10	C_deferred		泛称（mutual concern），非独立术语；首见 common-good:69	deferred
+common-good	advantaged group	phrase	10	C_deferred		泛称（advantaged group），与库内 least advantaged＝最不利者 相关而未被收；首见 common-good	deferred
+common-good	least advantaged group	phrase	10	C_deferred		与库内 least advantaged＝最不利者 重复（group 为后缀）；申请并键；首见 common-good	merge_request
+common-good	require citizens	phrase	10	C_deferred		动宾片段（require citizens to ...），非术语；首见 common-good	reject_fragment
+compositionality	occasion meaning	italic	16	A_direct	场合意义	形式语义学通行译法（occasion meaning 与 standing meaning 对举，指语境中的一次具体意义）；首见 compositionality:145	registered
+compositionality	immediate constituents	phrase	12	A_direct	直接成分	结构主义语言学与句法通行直译（immediate constituent analysis）；首见 compositionality:35；与库内 constituent ontology 分列	registered
+compositionality	global compositionality	italic	9	A_direct	全局组合性	原文自设术语（与 local compositionality 对举）；库内已有 compositionality＝组合性、direct compositionality＝直接组合性，本条配对形取“全局”；首见 compositionality:53	registered
+compositionality	rule-to-rule compositionality	italic	9	B_check	规则对规则组合性	原文引述的合题名（rule-to-rule compositionality，句法与语义规则一一对应）；汉语无定译，按组合性族体例直译并存疑；查证 2026-12-29（据原文 1.3.2 节与库内 compositionality 族体例定形，未见汉语配对条目）	registered
+compositionality	conquered gaul’	phrase	24	C_deferred		例句残片（“I conquered Gaul” 的检索拼接），非术语；首见 compositionality:135	reject_fragment
+compositionality	caesar conquered	phrase	12	C_deferred		例句残片（Caesar conquered Gaul），非术语；首见 compositionality	reject_fragment
+compositionality	caesar conquered gaul’	phrase	9	C_deferred		例句残片，同上；首见 compositionality	reject_fragment
+compositionality	book thieves’	phrase	11	C_deferred		例句残片（book thieves 的属格拼接），非术语；首见 compositionality:39	reject_fragment
+compositionality	every complex	phrase	8	C_deferred		截断片段（every complex expression 缺尾）；首见 compositionality:141	reject_fragment
+compositionality	basic expressions	phrase	10	C_deferred		句法泛称（basic expressions），与库内 complex expressions 对举而未成键；首见 compositionality	deferred
+compositionality	noun phrase	phrase	9	C_deferred		语法范畴名（noun phrase），属语言学基本概念，未见库内键；首见 compositionality	deferred
+compositionality	syntactic rule	phrase	14	C_deferred		与库内 inference rule 异域，句法规则泛称；首见 compositionality	deferred
+computational-linguistics	meaning representation	phrase	7	A_direct	意义表示	计算语言学通行直译（meaning representation，语义层的形式表示）；首见 computational-linguistics:158；与库内 knowledge representation＝知识表示 同族	registered
+computational-linguistics	plan recognition	phrase	7	A_direct	规划识别	人工智能与计算语言学通行直译（plan recognition，由行为推断意图）；首见 computational-linguistics:703	registered
+computational-linguistics	statistical semantics	phrase	7	A_direct	统计语义学	计算语言学通行直译（statistical semantics，语料统计驱动的语义方法）；首见 computational-linguistics:448；与库内 formal semantics 分列	registered
+computational-linguistics	dynamic programming	phrase	11	B_check	动态规划	运筹与计算机科学标准术语（Richard Bellman 1950 年代提出），汉语通行译“动态规划”；查证 2026-12-29（术语在线/CCF 计算机术语通行形，与算法教材一致；本条属算法术语而非哲学专用）	registered
+computational-linguistics	language understanding	phrase	20	C_deferred		泛称领域名（language understanding），与库内 understanding 族分工未定；首见 computational-linguistics	deferred
+computational-linguistics	statistical nlp	person	12	C_deferred		缩写形（statistical NLP），正名 statistical natural language processing；首见 computational-linguistics:9	deferred
+computational-linguistics	knowledge extraction	person	11	C_deferred		泛称（knowledge extraction），与库内 knowledge representation 近而不同；首见 computational-linguistics	deferred
+computational-linguistics	training corpus	phrase	11	C_deferred		泛称（training corpus），与库内 scientific corpus 异域，语料库学未收；首见 computational-linguistics	deferred
+computational-linguistics	content planning	italic	8	C_deferred		泛称（content planning），语言生成子任务名，库内未收；首见 computational-linguistics	deferred
+computational-linguistics	conceptual canonicalization	italic	6	C_deferred		作者用语（conceptual canonicalization），非稳定术语；首见 computational-linguistics	deferred
+computational-linguistics	dialogue agents	phrase	6	C_deferred		泛称（dialogue agents），非术语；首见 computational-linguistics	deferred
+computational-linguistics	jimmy carter	person	7	C_deferred		人名（Jimmy Carter），属 persons 范围且仅作例证，不入术语；首见 computational-linguistics	reject_fragment
+comte	positive polity	person	20	C_deferred		截断片段（System of Positive Polity 缺限定词），库内已有该键；申请并键；首见 comte:9	merge_request
+comte	course	italic	29	C_deferred		截断片段（Course on Positive Philosophy 缺尾），库内已有 Course of Positive Philosophy；申请并键；首见 comte:9	merge_request
+comte	ecole polytechnique	person	15	C_deferred		机构名（École Polytechnique），非书名亦非术语；首见 comte:31	deferred
+comte	auguste comte	person	7	I_person	奥古斯特·孔德	persons.tbx 已收录 Comte, Auguste（奥古斯特·孔德）；本词条传主；首见 comte:9	person_line
+comte	comte’s thought	phrase	8	C_deferred		属格搭配（Comte’s thought），非术语；首见 comte	reject_fragment
+comte	general conclusions	person	6	C_deferred		行文片段（general conclusions），非术语；首见 comte	reject_fragment
+concept-emotion-india	klesas	foreign	16	C_deferred		梵文复数形（kleśas），库内已有 kleśa＝烦恼（佛教），本条为复数形；申请并键；首见 concept-emotion-india:21	merge_request
+concept-emotion-india	purusa	foreign	19	C_deferred		梵文转写缺变音符（puruṣa），库内已有 puruṣa＝神我；申请并键；首见 concept-emotion-india	merge_request
+concept-emotion-india	prakrti	foreign	14	C_deferred		梵文转写缺变音符（prakṛti），库内已有 prakṛti＝自性（prakṛti）；申请并键；首见 concept-emotion-india	merge_request
+concept-emotion-india	vijnana	foreign	12	C_deferred		梵文转写缺变音符（vijñāna），库内已有 vijñāna＝识（佛教）；申请并键；首见 concept-emotion-india	merge_request
+concept-emotion-india	vijnanas	foreign	10	C_deferred		梵文复数形（vijñānas），与库内 vijñāna 单复数重复；申请并键；首见 concept-emotion-india	merge_request
+concept-emotion-india	atman	foreign	5	C_deferred		梵文转写缺变音符（ātman），库内已有 ātman＝自我（我）；申请并键；首见 concept-emotion-india	merge_request
+concept-emotion-india	raga	foreign	6	C_deferred		梵文转写缺变音符（rāga），指贪／爱著；库内未收，本片不另立（须先定 rāga 与 rasa 分流及原文形）；首见 concept-emotion-india:21	deferred
+concept-emotion-india	buddhist philosophers	phrase	7	C_deferred		集合泛称（Buddhist philosophers），非术语；首见 concept-emotion-india	deferred
+concept-emotion-india	mental phenomenon	phrase	7	C_deferred		泛称（mental phenomenon），非独立术语；首见 concept-emotion-india	deferred
+concept-emotion-india	rational thought	phrase	6	C_deferred		泛称（rational thought），非术语；首见 concept-emotion-india	reject_fragment
+concept-emotion-india	love hatred	phrase	6	C_deferred		并列残片（love, hatred），非术语；首见 concept-emotion-india	reject_fragment
+concept-emotion-india	desire something	phrase	5	C_deferred		动词短语，非术语；首见 concept-emotion-india	reject_fragment
+concepts	lexical concepts	italic	8	A_direct	词汇概念	概念理论通行译法（lexical concepts 与 complex concepts 对举，指单一词汇化成分）；首见 concepts:61；库内 concept＝概念	registered
+concepts	prototype structure	phrase	8	A_direct	原型结构	原型理论核心用语（库内已有 prototype theory＝原型理论）；首见 concepts:79	registered
+concepts	abilities view	phrase	6	A_direct	能力观	概念本体论立场名（the abilities view：概念即认知能力）；首见 concepts:29；与库内 ability hypothesis＝能力假说 分列	registered
+concepts	complex concepts	phrase	6	A_direct	复合概念	概念结构论通行译法（complex concepts 与 lexical concepts 对举）；首见 concepts:61；与库内 complex expressions＝复合表达式 平行	registered
+concepts	laurence margolis	phrase	12	C_deferred		人名颠倒形（Margolis, Laurence），检索噪声；首见 concepts	reject_fragment
+concepts	margolis laurence	phrase	11	C_deferred		人名颠倒形，同上；首见 concepts	reject_fragment
+concepts	george orwell	person	11	I_person	乔治·奥威尔	persons.tbx 已收录 Orwell, George（奥威尔）；本名 Eric Blair；首见 concepts	person_line
+concepts	eric blair	person	7	C_deferred		人名（奥威尔本名），persons.tbx 已有 Orwell, George 覆盖；不重复立键；首见 concepts	reject_fragment
+concepts	mental representation view	phrase	8	C_deferred		立场名（mental representation view），与 mental representation＝心理表征 重复构造；首见 concepts	deferred
+concepts	representation view	phrase	8	C_deferred		截断片段（mental representation view 缺修饰）；首见 concepts	reject_fragment
+concepts	conceptual structure	phrase	7	C_deferred		泛称（conceptual structure），非稳定术语；首见 concepts	deferred
+concepts	amodal representations	phrase	5	C_deferred		泛称（amodal representations），与库内 distributed representations 异域；首见 concepts	deferred
+confirmation	relevance confirmation	phrase	22	B_check	相关性确证	贝叶斯确证理论中的核心区分（relevance confirmation，与 firmness 对举）；汉语无定译，按 relevance＝相关性、库内 confirmation theory＝确证理论 定形；查证 2026-12-29（Exa 检索见原文 3.3 节 Probabilistic relevance confirmation，未见汉语配对条目）	registered
+confirmation	entailment condition	person	7	A_direct	蕴涵条件	Hempel 确证条件之一（Entailment condition, EC）；首见 confirmation:118；与库内 entailment＝蕴涵 同族	registered
+confirmation	special consequence condition	italic	7	A_direct	特殊后承条件	Hempel 确证条件之一（Special consequence condition, SCC）；首见 confirmation:122；与库内 entailment condition 同族	registered
+confirmation	observation report	phrase	7	B_check	观察报告	确证理论用语（observation report 作为证据陈述）；汉语哲学文献有“观察报告”用法但未见审定；查证 2026-12-29（据原文行文与库内 observation 族体例定形并存疑）	registered
+confirmation	confirms relative	phrase	13	C_deferred		动词短语（e confirms h relative to k），非术语；首见 confirmation:118	reject_fragment
+confirmation	hempel’s theory	phrase	11	C_deferred		属格搭配（Hempel’s theory），主体为已登记 hempelian confirmation；首见 confirmation	reject_fragment
+confirmation	special consequence	person	10	C_deferred		截断片段（special consequence condition 缺尾），与本节新登记键重复；首见 confirmation:122	reject_fragment
+confirmation	confirmation complementarity	person	9	C_deferred		作者用语（confirmation complementarity），非稳定术语；首见 confirmation	deferred
+confirmation	relative to	italic	8	C_deferred		介词短语（relative to k），非术语；首见 confirmation:118	reject_fragment
+confirmation	black raven	phrase	7	C_deferred		例证名（black raven），指 Hempel 乌鸦悖论例；库内未收 raven paradox；首见 confirmation	deferred
+confirmation	directly hempel-confirms	italic	7	C_deferred		动词短语（directly Hempel-confirms），非术语；首见 confirmation	reject_fragment
+confirmation	bayesian relevance	phrase	6	C_deferred		截断片段（Bayesian relevance confirmation 缺尾），与本节新登记 relevance confirmation 重复；首见 confirmation:316	reject_fragment
+conscience	john paul	person	8	I_person	若望·保禄二世	persons.tbx 已收录 John Paul II（若望·保禄二世，波兰，1920–2005）；本条为截断形；首见 conscience	person_line
+conscience	negative feelings	phrase	8	C_deferred		泛称（negative feelings），非术语；首见 conscience	deferred
+conscience	catholic church	person	7	C_deferred		机构名（Catholic Church），非人名亦非术语，库内仅有 Anglican Catholic Church；首见 conscience	reject_fragment
+consciousness-17th	conscientia	italic	10	A_direct	良知（conscientia）	拉丁原词；十七世纪兼指道德良知与意识（原文 11 行明言二义）；库内已有 conscience＝良心、freedom of conscience＝良心自由，唯 conscientia 未收；本条以“良知（conscientia）”立键并存原文形以记双义；首见 consciousness-17th:11	registered
+consciousness-17th	virtual reflection	italic	6	B_check	虚拟反思	Arnauld 用语（simple or virtual reflection，与第二阶反思对举）；汉语无定译，virtuality 取“虚拟”；查证 2026-12-29（据原文 73 行语境与库内 reflective act、virtuality 体例定形，未见汉语配对条目）	registered
+consciousness-17th	perceptual distinctness	phrase	6	B_check	知觉清晰性	莱布尼茨单子论用语（degrees of distinct perceptions）；库内已有 clear and distinct 族但无此键，distinctness 取“清晰性”以与 distinct perception 分流；查证 2026-12-29（据原文 352 行语境定形并存疑）	registered
+consciousness-17th	reflective thought	phrase	5	A_direct	反思思维	十七世纪意识理论用语（reflective thought 与 direct thought 对举）；首见 consciousness-17th	registered
+consciousness-17th	seventeenth century	phrase	17	C_deferred		纪年泛称（seventeenth century），非术语；首见 consciousness-17th	reject_fragment
+consciousness-17th	absurdly excessive	quoted	6	C_deferred		行文片段（absurdly excessive），非术语；首见 consciousness-17th	reject_fragment
+consciousness-17th	conscious thought	phrase	5	C_deferred		泛称（conscious thought），非独立术语；首见 consciousness-17th	deferred
+consciousness-17th	distinct reflective	phrase	5	C_deferred		截断片段（distinct reflective thought 缺尾）；首见 consciousness-17th	reject_fragment
+consciousness-17th	simple reflection	quoted	5	C_deferred		与 virtual reflection 同指（Arnauld 的 simple or virtual reflection）；申请并键；首见 consciousness-17th:73	merge_request
+consciousness-17th	spinoza’s theory	phrase	5	C_deferred		属格搭配（Spinoza’s theory），非术语；首见 consciousness-17th	reject_fragment
+consciousness-17th	term conscientia	phrase	5	C_deferred		体例残片（the term conscientia 的检索拼接）；首见 consciousness-17th	reject_fragment
+consciousness-intentionality	analytic tradition	phrase	6	A_direct	分析传统	心灵哲学通行表述（the analytic heritage／tradition，与现象学传统对举）；首见 consciousness-intentionality:9；库内已有 analytic philosophy＝分析哲学	registered
+consciousness-intentionality	phenomenological tradition	phrase	6	A_direct	现象学传统	心灵哲学通行表述（与分析传统对举）；首见 consciousness-intentionality:9；库内已有 phenomenology＝现象学	registered
+consciousness-intentionality	conscious beings	phrase	5	C_deferred		泛称（conscious beings），非术语；首见 consciousness-intentionality	deferred
+consciousness-intentionality	it’s like	phrase	21	C_deferred		截断片段（what it is like 缺头），库内已有 what it is like＝是什么样子；申请并键；首见 consciousness-intentionality	merge_request
+consciousness-intentionality	something it’s like	italic	8	C_deferred		截断片段（something it is like to be ...），与库内 what it is like 同源；首见 consciousness-intentionality	deferred
+consciousness-intentionality	something it’s	phrase	6	C_deferred		截断片段，同上；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	one’s experience	phrase	8	C_deferred		属格搭配（one’s experience），非术语；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	conscious	quoted	11	C_deferred		形容词单用，行文片段；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	basic forms	phrase	18	C_deferred		截断片段（basic forms of consciousness 缺尾）；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	barack obama	person	7	C_deferred		人名（Barack Obama），属 persons 范围且仅作例证，不入术语；首见 consciousness-intentionality	reject_fragment
+consciousness-intentionality	logical investigation	person	6	C_deferred		截断书名（Logical Investigations 缺尾），库内已有该键＝《逻辑研究》；申请并键；首见 consciousness-intentionality	merge_request
+consciousness-intentionality	consciousness-intentionality relationship	phrase	6	C_deferred		体例残片（词条名拼接），非术语；首见 consciousness-intentionality	reject_fragment
+consciousness-unity	unified consciousness	phrase	26	A_direct	统一意识	意识统一性研究通行译法（unified consciousness，与 split-brain 情形对举）；首见 consciousness-unity:176；库内已有 unity thesis＝统一性论题	registered
+consciousness-unity	two-stream model	phrase	20	B_check	双流模型	裂脑研究专名（two-stream model／two-streams model）；汉语文献多作“双流理论／双意识流模型”，存疑择一；查证 2026-12-29（据原文 176、184 行语境与库内 access unity 体例定形，未见汉语配对条目）	registered
+consciousness-unity	diachronic unity	phrase	8	A_direct	历时统一性	意识统一性理论通行译法（diachronic unity，与 synchronic unity 对举；库内已有 synchronic＝共时的、diachronic emergence＝历时突现）；首见 consciousness-unity	registered
+consciousness-unity	focal attention	phrase	8	A_direct	焦点注意	心理学与心灵哲学通行译法（focal attention 与 peripheral attention 对举）；首见 consciousness-unity；库内已有 attention＝注意	registered
+consciousness-unity	split-brain subjects	phrase	47	C_deferred		与库内 split brain＝裂脑 同源复合，subjects 为受试者后缀；是否另立键待裁；首见 consciousness-unity:176	deferred
+consciousness-unity	unified stream	phrase	16	C_deferred		截断片段（single unified stream of consciousness 缺修饰）；首见 consciousness-unity	reject_fragment
+consciousness-unity	partially unified	phrase	13	C_deferred		形容词短语（partially unified），非独立术语；首见 consciousness-unity	deferred
+consciousness-unity	phenomenally unified	italic	10	C_deferred		形容词短语（phenomenally unified），非独立术语；首见 consciousness-unity	deferred
+consciousness-unity	switch model	quoted	14	C_deferred		模型名（switch model），与 two-stream model 并列而未收；首见 consciousness-unity	deferred
+consciousness-unity	unity relation	phrase	8	C_deferred		泛称（unity relation），与库内 unity thesis 分工未定；首见 consciousness-unity	deferred
+consciousness-unity	everyday contexts	phrase	8	C_deferred		泛称（everyday contexts），非术语；首见 consciousness-unity	reject_fragment
+consciousness-unity	goodnight irene	person	8	C_deferred		实验名（Goodnight Irene，裂脑研究案例），非术语；首见 consciousness-unity	deferred
+conservatism	burkean conservatism	phrase	12	A_direct	伯克式保守主义	词条自设分型（1.2 Narrow sense or Burkean conservatism）；伯克（Burke）通行汉译加“式”，学界通行；首见 conservatism:35；库内已有 conservatism＝保守主义	registered
+conservatism	glorious revolution	person	6	A_direct	光荣革命	英国史通行译名（1688–1689 年事件），保守主义思想史关键背景；首见 conservatism:43；按史称立键	registered
+conservatism	french revolution	person	41	C_deferred		事件名（French Revolution），属史称且非术语；库内未收，但按上项 glorious revolution 体例可另议；首见 conservatism:33	deferred
+conservatism	american revolution	person	6	C_deferred		事件名（American Revolution），同上处置；首见 conservatism	deferred
+conservatism	french revolutionary	person	6	C_deferred		截断片段（French Revolutionary Terror 缺尾）；首见 conservatism:43	reject_fragment
+conservatism	english civil	person	6	C_deferred		截断片段（English Civil War 缺尾）；首见 conservatism	reject_fragment
+conservatism	ancien regime	person	7	C_deferred		库内已有 ancien régime（旧制度（法文原词保留斜体）），本条无变音符且为裸形；申请并键；首见 conservatism	merge_request
+conservatism	conservative	quoted	7	C_deferred		形容词单用，行文片段；首见 conservatism	reject_fragment
+conservatism	priori	italic	6	C_deferred		截断片段（a priori 缺冠词），库内已有 a priori；申请并键；首见 conservatism	merge_request
+conservatism	john gray	person	6	I_person	约翰·格雷	persons.tbx 仅有 Gray, Asa（阿萨·格雷），无 John Gray；英国政治哲学家（1948– ），保守主义研究者；首见 conservatism	person_line
+conservatism	william morris	person	6	I_person	威廉·莫里斯	persons.tbx 无键（Morris 族仅有 George S. Morris 等）；英国社会主义者、工艺美术运动者（1834–1896）；首见 conservatism	person_line
+conservatism	adam smith	person	5	I_person	亚当·斯密	persons.tbx 已收录 Smith, Adam / Adam Smith（亚当·斯密，英国苏格兰，1723–1790）；首见 conservatism	person_line
+content-externalism	revealing activity	italic	6	B_check	揭示活动	Rowlands 延展心灵理论用语（revealing activity，心与世界的交互即内容的显现）；汉语无定译，暂取“揭示活动”；查证 2026-12-29（据原文 19、119 行语境与库内 state-oriented extended mind 体例定形，未见汉语配对条目）	registered
+content-externalism	biological boundaries	phrase	13	C_deferred		泛称（biological boundaries），与延展心灵边界之争相关而未成键；首见 content-externalism	deferred
+content-externalism	individuation dependent	phrase	7	C_deferred		截断片段（individuation dependent on 缺尾），库内已有 individuation dependence＝个体化依赖；申请并键；首见 content-externalism	merge_request
+content-externalism	state-oriented extended	phrase	6	C_deferred		截断片段（state-oriented extended mind 缺尾），库内已有该键；申请并键；首见 content-externalism	merge_request
+content-externalism	modern art	person	12	C_deferred		泛称（modern art），非术语；首见 content-externalism	deferred
+content-externalism	dry earth	person	5	C_deferred		例证名（dry earth 思想实验），库内未收；首见 content-externalism	deferred
+content-externalism	mental process	phrase	5	C_deferred		单数形，与库内 mental processes 具体重复；首见 content-externalism	deferred
+content-externalism	occurring inside	phrase	5	C_deferred		行文片段（occurring inside the head），非术语；首见 content-externalism	reject_fragment
+content-externalism	thought experiment	phrase	5	C_deferred		库内已有 thought experiment / Thought Experiments＝思想实验；申请并键；首见 content-externalism	merge_request
+content-teleological	etiological theory	phrase	7	B_check	发生论理论	功能论通行名（etiological theory of functions，与 selected-effects 说同源）；汉语哲学文献多作“发生论／因果历史理论”，存疑择一；查证 2026-12-29（据原文 39–43 行语境与库内 teleosemantics 体例定形，未见汉语配对条目）	registered
+content-teleological	representational states	phrase	9	C_deferred		泛称（representational states），与库内 mental representations 分工未定；首见 content-teleological	deferred
+content-teleological	teleological theories	phrase	40	C_deferred		复数形，与库内 teleosemantic theories＝目的论语义学理论 及本节标题重复；首见 content-teleological:9	deferred
+content-teleological	teleological theory	phrase	11	C_deferred		单数形，同上重复；首见 content-teleological:9	deferred
+content-teleological	millikan’s theory	phrase	15	C_deferred		属格搭配（Millikan’s theory），非术语；首见 content-teleological	reject_fragment
+content-teleological	small dark	phrase	22	C_deferred		例证短语（small dark moving thing），非术语；首见 content-teleological	reject_fragment
+content-teleological	dark moving	phrase	13	C_deferred		例证短语残片，同上；首见 content-teleological	reject_fragment
+content-teleological	small dark moving	phrase	13	C_deferred		例证短语残片，同上；首见 content-teleological	reject_fragment
+content-teleological	frog food	phrase	13	C_deferred		例证短语（frog food），非术语；首见 content-teleological	reject_fragment
+content-teleological	frog’s representation	phrase	7	C_deferred		属格搭配（frog’s representation），非术语；首见 content-teleological	reject_fragment
+content-teleological	there’s fly	italic	10	C_deferred		例证句（there’s a fly there），非术语；首见 content-teleological	reject_fragment
+content-teleological	there’s frog food	italic	10	C_deferred		例证句，同上；首见 content-teleological	reject_fragment
+contractarianism	contractarian theories	phrase	7	C_deferred		复数形，与库内 contractarianism＝契约论（自利型）、contractarian＝契约主义者 重复构造；首见 contractarianism	deferred
+contractarianism	contractarian theory	phrase	5	C_deferred		单数形，同上重复；首见 contractarianism	deferred
+contractarianism	grounding morality	phrase	5	C_deferred		动名词短语（grounding morality），非术语；首见 contractarianism	reject_fragment
+contractarianism	mutually advantageous	quoted	5	C_deferred		形容词短语（mutually advantageous），非术语，与库内 mutual advantage＝互利 同源；首见 contractarianism	deferred
+contractarianism	tuistic preferences	phrase	5	C_deferred		同一短语已在 b2 记 verify（涉他偏好）；本条为重复键，本片不重裁；首见 contractarianism	deferred
+contractualism	future people	phrase	12	B_check	未来人民	非自利契约论用语（future people，指尚未存在之后代，与 future generations 分流）；库内已有 future generations＝未来世代，本条择“未来人民”以别之；查证 2026-12-29（据原文第 13 节 Can contractualism protect future people 与库内体例定形，未见汉语配对条目）	registered
+contractualism	reasonable rejection	phrase	7	B_check	合理拒斥	Scanlon 契约主义核心标准（reasonable rejection，与本节 reasonably rejected 同源）；库内已有 reasonably reject＝合理拒绝，本条取名词形“合理拒斥”以分流；查证 2026-12-29（据原文 7、12 节语境定形并存疑）	registered
+contractualism	impartial reasons	phrase	7	B_check	不偏不倚的理由	契约主义用语（impartial reasons，与 individualist restriction 对举）；库内已有 impartiality＝公正性，reasons 取“理由”；查证 2026-12-29（据原文语境与库内体例定形，未见汉语配对条目）	registered
+contractualism	parfit volume	phrase	16	C_deferred		泛称（Parfit 文集卷次），非术语；首见 contractualism	reject_fragment
+contractualism	cautionary policy	person	13	C_deferred		例证方案名（Cautionary Policy），非术语；首见 contractualism:282	deferred
+contractualism	hazardous waste	person	11	C_deferred		例证情境（hazardous waste），非术语；首见 contractualism:282	deferred
+contractualism	covert policy	person	7	C_deferred		例证方案名（Covert Policy），非术语；首见 contractualism:282	deferred
+contractualism	principle permitting	phrase	11	C_deferred		截断片段（principle permitting ... 缺宾）；首见 contractualism	reject_fragment
+contractualism	rejecting principle	phrase	9	C_deferred		截断片段（rejecting principle 未成固定名）；首见 contractualism	reject_fragment
+contractualism	reject principle	phrase	8	C_deferred		动词短语（reject a principle），非术语；首见 contractualism	reject_fragment
+contractualism	reasonably rejected	phrase	7	C_deferred		与库内 reasonably reject＝合理拒绝 时态变体重复；首见 contractualism	deferred
+contractualism	derek parfit	person	7	I_person	德里克·帕菲特	persons.tbx 已收录 Parfit, Derek（德里克·帕菲特）；首见 contractualism	person_line
+cosmology-theology	anthropic principle	phrase	8	B_check	人择原理	宇宙学与神学交叉通行名；库内已有 weak anthropic principle＝弱人择原理（审定只收“人择原理”）；本条为总名，取“人择原理”；查证 2026-12-29（据库内该键注记“审定只收人择原理”与术语在线配对线索，本片不写审定，仅记通行）	registered
+cosmology-theology	physical cosmology	person	14	B_check	物理宇宙学	学科名（physical cosmology），与 scientific cosmology 对举；汉语通行直译；查证 2026-12-29（天文与科学哲学通行用法，库内未收；原文第 8 节 Conclusions）	registered
+cosmology-theology	finitely old	phrase	12	C_deferred		形容词短语（finitely old universe），非术语；首见 cosmology-theology	reject_fragment
+cosmology-theology	scientific cosmology	phrase	8	C_deferred		与本片新登记 physical cosmology 近义分流未定；首见 cosmology-theology	deferred
+cosmology-theology	bang cosmology	phrase	7	C_deferred		截断片段（big bang cosmology 缺修饰）；首见 cosmology-theology	reject_fragment
+cosmology-theology	big bang cosmology	phrase	7	C_deferred		复合名，库内已有 Big Bang＝大爆炸、cosmological models＝宇宙学模型，是否另立待裁；首见 cosmology-theology	deferred
+cosmology-theology	divine creation	phrase	7	C_deferred		泛称（divine creation），与库内 continuous creation theory、divine attributes 分工未定；首见 cosmology-theology	deferred
+cosmology-theology	old universe	phrase	7	C_deferred		泛称（old universe），非术语；首见 cosmology-theology	reject_fragment
+cosmology-theology	god created	phrase	6	C_deferred		动词短语（God created ...），非术语；首见 cosmology-theology	reject_fragment
+cosmology-theology	infinite number	phrase	6	C_deferred		数学泛称（infinite number），非术语；首见 cosmology-theology	deferred
+cosmology-theology	cosmological model	phrase	5	C_deferred		单数形，与库内 cosmological models 具体重复；首见 cosmology-theology	deferred
+cosmology-theology	cosmological theories	phrase	5	C_deferred		与库内 cosmological models 近义分流未定；首见 cosmology-theology	deferred
+cosmopolitanism	special obligations	phrase	5	B_check	特殊义务	世界主义论争核心概念（special obligations，与 general obligations 对举，指对亲近者的加权义务）；汉语伦理学多作“特殊义务”，存疑；查证 2026-12-29（据原文第 3 节 Objections 语境与库内 obligation、patriotism 体例定形，未见审定配对条目）	registered
+cosmopolitanism	political engagement	phrase	5	C_deferred		泛称（political engagement），非术语；首见 cosmopolitanism	deferred
+cosmopolitanism	strict cosmopolitan	phrase	7	C_deferred		截断片段（strict cosmopolitanism 缺 -ism），与本片所议世界主义分型相关；首见 cosmopolitanism	deferred
+cosmopolitanism	political cosmopolitans	phrase	5	C_deferred		截断关联（political cosmopolitanism 的人称形）；首见 cosmopolitanism	deferred
+cosmopolitanism	roman empire	person	5	C_deferred		史称（Roman Empire），非术语；首见 cosmopolitanism	deferred
+creation-conservation	conservation thesis	phrase	5	B_check	保全论题	词条自设论题名（The conservation thesis：受造物的持续存在依赖上帝的活动）；库内已有 continuous creation theory＝持续创造论，本条与 creation thesis 对举，取“保全论题”；查证 2026-12-29（据原文 19–24 行与库内体例定形，未见汉语配对条目）	registered
+creation-conservation	agent-patient theory	phrase	7	B_check	施动者—受动者理论	Craig 理论名（agent-patient theory：保全有受动者而创造无）；库内未有 agent／patient 复合键，按库内 agent／patient 通行译“施动者／受动者”定形；查证 2026-12-29（据原文 134–138 行语境定形并存疑）	registered
+creation-conservation	causal requirement	phrase	6	C_deferred		泛称（causal requirement），非独立术语；首见 creation-conservation	deferred
+creation-conservation	creation theory	phrase	15	C_deferred		截断泛称（creation theory），库内已有 continuous creation theory；首见 creation-conservation	deferred
+creation-conservation	god creates	phrase	5	C_deferred		动词短语（God creates ...），非术语；首见 creation-conservation	reject_fragment
+creation-conservation	vander laan	person	13	I_person	戴维·范德兰	persons.tbx 无键；本词条著者（David Vander Laan），宗教哲学研究者；首见 creation-conservation	person_line
+creation-conservation	jonathan edwards	person	6	I_person	乔纳森·爱德华兹	persons.tbx 已收录 Edwards, Jonathan（乔纳森·爱德华兹）；首见 creation-conservation	person_line
+creativity	creative process	phrase	13	A_direct	创造性过程	创造力哲学通行三分（person／process／product）；首见 creativity:9；库内已有 creativity＝创造力	registered
+creativity	creative product	phrase	8	A_direct	创造性产品	创造力哲学通行三分之一（creative product）；首见 creativity:9、33；与 creative process 同族	registered
+creativity	value condition	phrase	6	B_check	价值条件	创造力标准定义的条件名（the value condition，与 novelty 并列）；汉语无定译，暂取“价值条件”；查证 2026-12-29（据原文 33 行与库内 aesthetic value 体例定形，未见汉语配对条目）	registered
+creativity	creative thought	phrase	9	C_deferred		泛称（creative thought），与本节新登记 creative process 分工未定；首见 creativity	deferred
+creativity	creative work	phrase	6	C_deferred		泛称（creative work），与 creative product 近义分流未定；首见 creativity	deferred
+creativity	creative	quoted	8	C_deferred		形容词单用，行文片段；首见 creativity:9	reject_fragment
+creativity	creativity requires	phrase	6	C_deferred		截断片段（creativity requires ... 缺宾）；首见 creativity	reject_fragment
+creativity	cognitive manipulation	phrase	5	C_deferred		泛称（cognitive manipulation），非术语；首见 creativity	deferred
+creativity	exemplary creativity	quoted	5	C_deferred		作者用语（exemplary creativity），非稳定术语；首见 creativity	deferred
+creativity	following rules	phrase	5	C_deferred		动名词短语（following rules），与库内 rule-following 相关而未收；首见 creativity	deferred
+creativity	artificial creativity	person	5	C_deferred		与库内 artificial intelligence、creativity 重复构造；首见 creativity	deferred
+creativity	deep blue	person	9	C_deferred		专名（Deep Blue 下棋程序），非术语；首见 creativity	deferred
+croce	bertrando spaventa	person	14	I_person	贝尔特拉多·斯帕文塔	persons.tbx 无键；意大利黑格尔主义者（1817–1883），克罗齐师承；首见 croce	person_line
+croce	silvio spaventa	person	9	I_person	西尔维奥·斯帕文塔	persons.tbx 无键；意大利政治家、贝尔特拉多之兄（1822–1893）；首见 croce	person_line
+croce	la critica	italic	5	W_work	《批评》	刊名（La Critica，克罗齐 1903 年创办）；首见 croce；按作品行处理	work_line
+croce	natural sciences	phrase	5	C_deferred		泛称（natural sciences），非术语；首见 croce	deferred
+croce	human consciousness	phrase	6	C_deferred		泛称（human consciousness），非独立术语；首见 croce	deferred
+croce	croce considered	phrase	8	C_deferred		行文片段（Croce considered ...），非术语；首见 croce	reject_fragment
+croce	croce regarded	phrase	6	C_deferred		行文片段（Croce regarded ...），非术语；首见 croce	reject_fragment
+croce	croce sought	phrase	5	C_deferred		行文片段（Croce sought ...），非术语；首见 croce	reject_fragment
+croce	led him	phrase	5	C_deferred		行文片段（led him to ...），非术语；首见 croce	reject_fragment
+culture-cogsci	cultural variants	phrase	7	B_check	文化变体	文化演化研究用语（cultural variants，指可被模仿传播的文化单位）；汉语多作“文化变体”，存疑；查证 2026-12-29（据原文 91 行与库内 cultural evolution＝文化演化、dual inheritance＝双重继承 体例定形，未见汉语配对条目）	registered
+culture-cogsci	individual learning	phrase	9	B_check	个体学习	文化演化理论双通道之一（individual learning，与 social learning 对举）；库内已有 social learning＝社会学习，本条配对形取“个体学习”；查证 2026-12-29（据原文与库内体例定形，未见汉语配对条目）	registered
+culture-cogsci	epistemic norms	phrase	5	B_check	认知规范	认知科学与认识论交叉通行用语（epistemic norms）；汉语多作“认知规范”或“认知准则”，择一存疑；查证 2026-12-29（据原文与库内 epistemic 族体例定形，未见审定配对条目）	registered
+culture-cogsci	cultural information	phrase	8	C_deferred		泛称（cultural information），与 cultural variants 分工未定；首见 culture-cogsci	deferred
+culture-cogsci	cultural variation	phrase	7	C_deferred		泛称（cultural variation），与库内 cultural evolution 分工未定；首见 culture-cogsci	deferred
+culture-cogsci	cultural capacities	italic	12	C_deferred		节题名（3. The Cognitive Science of Cultural Capacities），非独立术语；首见 culture-cogsci	deferred
+culture-cogsci	cultural epidemiologists	phrase	5	C_deferred		集合泛称（cultural epidemiologists），库内已有 epidemiology 而无该人称形；首见 culture-cogsci	deferred
+culture-cogsci	boyd richerson	phrase	8	C_deferred		人名拼接（Boyd & Richerson），检索噪声；首见 culture-cogsci	reject_fragment
+culture-cogsci	richerson boyd	phrase	5	C_deferred		人名拼接变体，同上；首见 culture-cogsci	reject_fragment
+culture-cogsci	evolutionary psychologists	person	10	C_deferred		集合泛称（evolutionary psychologists），非术语；首见 culture-cogsci	deferred
+culture-cogsci	philosophical methodology	phrase	5	C_deferred		泛称（philosophical methodology），非术语；首见 culture-cogsci	deferred
+culture-cogsci	psychological diversity	phrase	5	C_deferred		泛称（psychological diversity），非术语；首见 culture-cogsci	deferred
+cusanus	human knowing	phrase	9	B_check	人的认识	库萨认识论用语（human knowing，与 divine knowing／intellectus 对举；docta ignorantia 语境）；汉语多作“人的认识”，存疑；查证 2026-12-29（据原文 2 节 Nicholas’ Thought 与库内 learned ignorance 体例定形，未见汉语配对条目）	registered
+cusanus	divine not-other	phrase	10	B_check	神圣的“非他者”	库萨晚期核心名（De li Non Aliud／divine Not-Other）；li non aliud 汉语译名分歧大，“非他者”为通行直译；查证 2026-12-29（据原文 159 行与库内 coincidence of opposites 体例定形，未见汉语配对条目）	registered
+cusanus	created universe	phrase	7	B_check	受造宇宙	库萨宇宙论用语（created universe，与 absolute maximum 对举）；库内已有 emanation＝流溢、divine attributes＝神圣属性，本条直译取“受造宇宙”；查证 2026-12-29（据原文与库内 absolute maximum 体例定形，未见汉语配对条目）	registered
+cusanus	natural universe	phrase	10	C_deferred		与 created universe 对举而未定（natural universe 指受造自然的总体）；是否另立待裁；首见 cusanus	deferred
+cusanus	divine word	person	8	C_deferred		神学泛称（divine Word／Verbum），库内已有 created word＝受造之言，与本节关系未定；首见 cusanus	deferred
+cusanus	divine mind	phrase	6	C_deferred		神学泛称（divine mind），与库内 divine intellect＝神圣理智（亦作“神性理智”）近义分流未定；首见 cusanus	deferred
+cusanus	human knowledge	phrase	5	C_deferred		泛称（human knowledge），非独立术语；首见 cusanus	deferred
+cusanus	canon law	person	8	C_deferred		法学领域名（canon law），非术语，库内未收；首见 cusanus	deferred
+cusanus	infinite god	person	7	C_deferred		截断泛称（infinite God），非术语；首见 cusanus	reject_fragment
+cusanus	christian god	person	6	C_deferred		泛称（Christian God），非术语；首见 cusanus	reject_fragment
+cusanus	christian neoplatonism	person	6	C_deferred		宗派合称（Christian Neoplatonism），库内已有 Neoplatonism＝新柏拉图主义，是否另立待裁；首见 cusanus	deferred
+cusanus	jesus christ	person	16	C_deferred		人名（Jesus Christ），属 persons 范围且非历史人物特例；本片不立；首见 cusanus	reject_fragment
+capitalism	von platz	person	8	I_person	菲利普·冯·普拉茨	persons.tbx 无键；耶拿大学法律与经济学学者，Reviewed Tomasi 的自由至上主义论证；生卒须回源核；首见 capitalism:113	person_line
+capitalism	adam smith	person	6	I_person	亚当·斯密	persons.tbx 已收录 Smith, Adam / Adam Smith（亚当·斯密，英国苏格兰，1723–1790）；首见 capitalism:51	person_line
+capitalism	free markets	phrase	7	C_deferred		复数形，与库内 Freedom 无关，市场泛称而未成键；首见 capitalism:123	deferred
+capitalism	dalla costa	person	6	I_person	玛丽亚罗莎·达拉·科斯塔	persons.tbx 无键；马克思主义女权主义者（1943– ），社会再生产论提出者；首见 capitalism	person_line
+causal-explanation-science	fundamental physics	phrase	13	C_deferred		学科层泛称（fundamental physics 与 upper-level 对举），非独立术语；首见 causal-explanation-science:41	deferred
+common-good	adam smith	person	8	I_person	亚当·斯密	persons.tbx 已收录 Smith, Adam / Adam Smith（亚当·斯密）；首见 common-good:13	person_line
+croce	ethical state’	phrase	5	C_deferred		属格残片（ethical state’s ... 缺尾），库内已有 ethical state＝伦理国家；申请并键；首见 croce	merge_request

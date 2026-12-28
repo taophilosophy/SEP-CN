@@ -1,0 +1,16 @@
+=== I-c b3 写后门禁 2026-12-29 ===
+## termbase check --kind terms --idempotent
+  "entries": 10915,
+    "entries": 10915,
+  "idempotent": true
+## termbase render --kind terms --check
+  "up_to_date": true,
+## check term-concepts --strict --since 2026-12-01
+    "strict": true,
+    "missing_count": 0
+## check terms
+  "ok": true,
+  "exit_code": 0,
+## termbase relations --all
+    "rows": 15850,
+    "collisions": 275,

@@ -1,0 +1,47 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+formation rules	逻辑句法系统中规定符号序列何时构成合式公式的生成性规则，与变形规则对举。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：logical syntax	D1	carnap.aufbau
+simple type theory	把论域按个体、属性的属性等层级划分、且不再对同一层内性质分阶的逻辑系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Type Theory；关联：paradox	D1	carnap.aufbau
+structural content	科学陈述中只由形式结构确定而不由个别对象或经验素材确定的那一部分内涵。	科学、逻辑与数学.一般科学哲学	关联：structural realism	D1	carnap.aufbau
+conceptual engineering	以设计、改良或整体替换概念与语言框架为任务的哲学工作方式。	形而上学与认识论.语言哲学	关联：explication	D1	carnap
+slingshot argument	丘奇用以证明句子所指只能是真值而非命题的一组替换论证的统称。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：truth values；关联：denotation；关联：paradox	D1	church
+translation argument	以译文替换会改变意义为由，证明言语行为的对象不能限于句式或具体记号。	形而上学与认识论.语言哲学	关联：proposition；关联：denotation	D1	church
+individual concepts	在分层内涵系统中确定某一个体、随可能世界改变所指的内涵实体。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：intension；关联：denotation	D1	church
+ramified type theory	在一个类型之内再按定义所涉总体的范围分阶、以阻断语义悖论的逻辑系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Type Theory；关联：paradox	D1	church
+intentional attitudes	以命题或对象为内容、可被多个主体共同持有的心理状态总称。	形而上学与认识论.心灵哲学	上位：intentionality；关联：shared intention	D1	collective-intentionality
+individual ownership	关于意向性悉归参与个体、每个个体只拥有自身意向的那种主张。	形而上学与认识论.行动哲学	上位：collective intentionality；关联：intentionality	D1	collective-intentionality
+group agency	群体作为单一能动者持有一致判断与意图、并因此可被问责的地位。	价值理论.政治与社会哲学	上位：agency；关联：collective intentionality	D1	collective-intentionality
+joint activity	两个以上主体各自贡献又共同意向同一目标的协作过程。	形而上学与认识论.行动哲学	上位：joint action；关联：shared intention	D1	collective-intentionality
+composition principle	整体所具有的一切属性均由部分属性合成、不合此式者不算实在属性的主张。	形而上学与认识论.形而上学	关联：emergent properties；关联：mereology	D1	collins
+generical powers	按所属种类计的能力，与只存在于个别存在者中的能力相对。	形而上学与认识论.形而上学	关联：emergent properties	D2	collins
+free thinking	主张理性考察宗教意见不受教会或世俗权威约束的立场。	形而上学与认识论.宗教哲学	关联：Deism；关联：natural religion	D1	collins
+causal reasoning	依据事件之间的因果联系而非仅凭相继或联想作出推断的认知能力。	科学、逻辑与数学.认知科学哲学	关联：cognition；关联：associationism	D1	comparative-cognition
+selection pressures	环境中使某些性状更易留存与繁殖、从而塑造演化方向的条件。	科学、逻辑与数学.生物哲学	关联：natural selection	D1	comparative-cognition
+complex cognition	涵盖情节记忆、未来规划与想象等较高阶整合能力的认知类别。	科学、逻辑与数学.认知科学哲学	上位：cognition；关联：comparative cognition	D1	comparative-cognition
+animal minds	非人动物所具有的知觉、情绪与推理等心理生活总体。	科学、逻辑与数学.生物哲学	关联：comparative cognition；关联：anthropomorphism	D1	comparative-cognition
+mathematical ctt	把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑数学的论题。	科学、逻辑与数学.计算与信息哲学	上位：Church-Turing thesis；关联：algorithm	D1	computation-physicalsystems
+effective procedure	由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：algorithm；关联：Church-Turing thesis	D1	computation-physicalsystems
+cellular automaton	由统一规则按邻域状态同步更新的离散格胞阵列所构成的动力学系统。	科学、逻辑与数学.计算与信息哲学	关联：computation；关联：algorithm	D1	computation-physicalsystems
+religio	罗马宗教语境中的敬拜与虔敬范畴，宗教概念史考察的语言起点。	形而上学与认识论.宗教哲学	关联：monotheism；关联：definition	D2	concept-religion
+supreme deity	在神性序列中位居最高且被赋予人格与意志的单一存在。	形而上学与认识论.宗教哲学	关联：monotheism；关联：definition	D1	concept-religion
+condemned articles	一二七七年巴黎谴责所禁止讲授的一批神学与哲学命题。	西方哲学史.中世纪哲学	关联：censured propositions；关联：arts faculty	D1	condemnation
+equilibrium model	岛屿生物地理学中以迁入与绝灭相抵而物种数趋稳的解释模型。	科学、逻辑与数学.生物哲学	上位：conservation biology；关联：extinction	D1	conservation-biology
+true surrogate	能可靠代表某地生物多样性内容、用于保护区选址的可测特征。	科学、逻辑与数学.生物哲学	上位：surrogate；关联：biodiversity	D1	conservation-biology
+multi-criteria analysis	把多项评价标准合并成单一排序以支撑选址决策的方法。	科学、逻辑与数学.社会科学哲学	关联：surrogate；关联：biodiversity	D2	conservation-biology
+generic multiverse	由集合论宇宙及其力迫扩张构成的全体，用以表述集合论真理的多元观。	科学、逻辑与数学.数学哲学	上位：Set Theory；关联：forcing；关联：Continuum Hypothesis	D1	continuum-hypothesis
+set forcing	以偏序集合而非真类为条件的力迫扩张构造。	科学、逻辑与数学.数学哲学	上位：forcing；关联：Set Theory	D1	continuum-hypothesis
+definability constraint	要求集合论真理观不得仰赖不可定义量词全域的限制条件。	科学、逻辑与数学.数学哲学	关联：Truth；关联：Set Theory	D2	continuum-hypothesis
+war slavery	以战争捕获为正当化理由的奴役制度，库格诺反驳的主要靶标。	价值理论.政治与社会哲学	上位：atlantic slavery；关联：ius gentium	D1	cugoano
+mosaic bondage	摩西律法所容许、与美洲种族奴役性质不同的古代服侍制度。	价值理论.法哲学	关联：natural law / natural law theory；关联：atlantic slavery	D1	cugoano
+rights forfeiture	以犯罪或战败致丧失自然权利来为奴役辩护的论证。	价值理论.法哲学	上位：natural right / Natural Rights；关联：atlantic slavery	D1	cugoano
+cyrenaic sects	海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派。	西方哲学史.古代哲学	上位：cyrenaic school；关联：hedonism	D1	cyrenaics
+orthodox cyrenaics	承阿里斯提波原义、以当下快乐为善的一系。	西方哲学史.古代哲学	上位：cyrenaic school；关联：presentist hedonism	D1	cyrenaics
+higher-order representation	关于一阶心理状态本身的再一层心理表征，为高阶理论的核心机制。	形而上学与认识论.心灵哲学	上位：higher-order thought；关联：introspection	D1	consciousness-higher
+analog content	按连续量值而非概念切分呈现的知觉内容，与数字式内容对举。	形而上学与认识论.心灵哲学	关联：perception；关联：higher-order thought	D1	consciousness-higher
+recognitional concepts	仅凭在经验中再认现象即可运用、无须理论中介的经验概念。	形而上学与认识论.心灵哲学	上位：phenomenal consciousness；关联：introspection	D1	consciousness-higher
+scenario content	按空间位置与感受质组织、由知觉者所处情境确定的那部分知觉内容。	形而上学与认识论.心灵哲学	上位：nonconceptual content；关联：perception	D1	content-nonconceptual
+conceptual capacities	主体借以把握概念、运用判断并辨认内容的概念性能力。	形而上学与认识论.心灵哲学	上位：nonconceptual content；关联：concept	D1	content-nonconceptual
+grain argument	以知觉内容的精细分辨力超出主体所握概念来论证内容非概念的论证。	形而上学与认识论.心灵哲学	关联：nonconceptual content；关联：concept	D1	content-nonconceptual
+metaethical constructivism	规范性真理由理性主体在特定选择条件下的立场构成、而非由独立事实确定的主张。	价值理论.元伦理学	上位：constructivism；关联：normative foundations	D1	constructivism-metaethics
+rational agency	主体依理性约束自行设定目的并为之负责的实践地位。	价值理论.元伦理学	上位：agency；关联：constructivism	D1	constructivism-metaethics
+normative truths	关于应当如何的命题之为真，为建构主义与道德实在论争点所在。	价值理论.元伦理学	关联：normative foundations；关联：constructivism	D1	constructivism-metaethics
+natural attitude	未经反思地视日常世界为当然的信念态度，现象学以之为还原起点。	形而上学与认识论.认识论	关联：phenomenology	D1	critical-phil-race

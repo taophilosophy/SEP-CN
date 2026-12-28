@@ -1,0 +1,30 @@
+slug	title	source_words	candidates	queue	adjudicated	new_registered	deferred	missing_concept	from_supplement	status	evidence
+carneades	卡涅阿德斯 Carneades (James Allen)	7636	971	2	1	1	1	0	0	完成	队列 2 行全部逐条给出出口；入册 1、deferred 1、其余为驳回或转行（队列已穷尽）；全件合格候选 2；写库由主代理单线程执行
+cassirer	恩斯特·卡西尔 Ernst Cassirer (Michael Friedman)	9056	1829	9	6	4	3	0	0	完成	队列 9 行全部逐条给出出口；入册 4、deferred 3、其余为驳回或转行（队列已穷尽）；全件合格候选 9；写库由主代理单线程执行
+categories	范畴 Categories (Amie Thomasson)	12323	2073	10	6	4	4	0	0	完成	队列 10 行全部逐条给出出口；入册 4、deferred 4、其余为驳回或转行（队列已穷尽）；全件合格候选 10；写库由主代理单线程执行
+causal-models	因果模型 Causal Models (Christopher Hitchcock)	19178	2120	12	10	2	2	0	3	部分	队列 12 行全部逐条给出出口；入册 2、deferred 2、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 62；写库由主代理单线程执行
+causation-medieval	中世纪的因果理论 Medieval Theories of Causation (Graham White)	6441	798	6	2	0	4	0	0	完成	队列 6 行全部逐条给出出口；入册 0、deferred 4、其余为驳回或转行（队列已穷尽）；全件合格候选 6；写库由主代理单线程执行
+causation-probabilistic	概率因果关系 Probabilistic Causation (Christopher Hitchcock)	15744	1656	12	8	2	4	0	0	部分	队列 12 行全部逐条给出出口；入册 2、deferred 4、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 31；写库由主代理单线程执行
+cell-biology	细胞生物学哲学 Philosophy of Cell Biology (William Bechtel、Andrew Bollhagen)	20805	3479	12	6	3	6	0	0	部分	队列 12 行全部逐条给出出口；入册 3、deferred 6、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 17；写库由主代理单线程执行
+chance-randomness	机会与随机性 Chance versus Randomness (Antony Eagle)	33591	5382	12	7	0	5	0	12	部分	队列 12 行全部逐条给出出口；入册 0、deferred 5、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 248；写库由主代理单线程执行
+chinese-mind	中国哲学中的心 Mind (Heart-Mind) in Chinese Philosophy (David Wong)	20613	3806	12	6	4	6	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 6、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 19；写库由主代理单线程执行
+chisholm	罗德里克·齐硕姆 Roderick Chisholm (Richard Feldman、Fred Feldman)	18776	2301	12	10	2	2	0	0	部分	队列 12 行全部逐条给出出口；入册 2、deferred 2、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 21；写库由主代理单线程执行
+civic-education	公民教育 Civic Education (Jack Crittenden、Peter Levine)	18984	3231	12	4	3	8	0	0	部分	队列 12 行全部逐条给出出口；入册 3、deferred 8、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 21；写库由主代理单线程执行
+clauberg	约翰内斯·克劳伯格 Johannes Clauberg (Nabeel Hamid)	12645	2515	10	6	2	4	0	0	完成	队列 10 行全部逐条给出出口；入册 2、deferred 4、其余为驳回或转行（队列已穷尽）；全件合格候选 10；写库由主代理单线程执行
+closure-epistemic	认知闭合 Epistemic Closure (Marc Alspector-Kelly)	20236	1665	12	10	4	2	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 2、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 30；写库由主代理单线程执行
+cohen	赫尔曼·科恩 Hermann Cohen (Scott Edgar)	14616	2275	12	9	4	3	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 3、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 40；写库由主代理单线程执行
+common-ground-pragmatics	语用学中的共同基础 Common Ground in Pragmatics (Bart Geurts)	15014	1870	12	9	4	3	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 3、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 13；写库由主代理单线程执行
+common-knowledge	共同知识 Common Knowledge (Peter Vanderschraaf、Giacomo Sillari)	27474	3213	12	8	0	4	0	5	部分	队列 12 行全部逐条给出出口；入册 0、deferred 4、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 114；写库由主代理单线程执行
+computational-mind	心灵计算理论 The Computational Theory of Mind (Michael Rescorla)	21888	5499	12	9	2	3	0	0	部分	队列 12 行全部逐条给出出口；入册 2、deferred 3、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 53；写库由主代理单线程执行
+conditionals	直陈条件 Indicative Conditionals (Dorothy Edgington)	21447	2025	12	5	4	7	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 7、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 28；写库由主代理单线程执行
+conscience-medieval	中世纪的良心理论 Medieval Theories of Conscience (Peter Eardley)	12152	1490	9	5	0	4	0	0	完成	队列 9 行全部逐条给出出口；入册 0、deferred 4、其余为驳回或转行（队列已穷尽）；全件合格候选 9；写库由主代理单线程执行
+consciousness-animal	动物意识 Animal Consciousness (Michael Trestman、Jonathan Birch、Colin Allen)	18849	4128	12	6	4	6	0	4	部分	队列 12 行全部逐条给出出口；入册 4、deferred 6、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 47；写库由主代理单线程执行
+consciousness-representational	意识表征理论 Representational Theories of Consciousness (William Lycan)	17483	2700	12	9	2	3	0	0	部分	队列 12 行全部逐条给出出口；入册 2、deferred 3、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 13；写库由主代理单线程执行
+consequence-medieval	中世纪结果理论 Medieval Theories of Consequence (Catarina Dutilh Novaes、Milo Crimi)	13951	1755	12	6	2	6	0	0	部分	队列 12 行全部逐条给出出口；入册 2、deferred 6、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 16；写库由主代理单线程执行
+consequentialism-rule	规则后果主义 Rule Consequentialism (Brad Hooker)	16012	1649	12	6	3	6	0	0	部分	队列 12 行全部逐条给出出口；入册 3、deferred 6、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 31；写库由主代理单线程执行
+constructivism-political	政治哲学中的建构主义 Constructivism in Political Philosophy (Andrew Williams)	15341	2657	12	7	4	5	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 5、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 18；写库由主代理单线程执行
+contextualism-epistemology	认识语境论 Epistemic Contextualism (Patrick Rysiew)	19231	2348	12	7	2	5	0	0	部分	队列 12 行全部逐条给出出口；入册 2、deferred 5、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 16；写库由主代理单线程执行
+contract-law	合同法哲学 Philosophy of Contract Law (Daniel Markovits、Emad Atiq)	16733	3395	12	7	4	5	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 5、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 16；写库由主代理单线程执行
+convention	约定 Convention (Michael Rescorla)	18445	3938	12	7	3	5	0	0	部分	队列 12 行全部逐条给出出口；入册 3、deferred 5、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 46；写库由主代理单线程执行
+counterfactuals	反事实 Counterfactuals (Willow Starr、Alex Kocurek)	24365	2925	12	5	3	7	0	8	部分	队列 12 行全部逐条给出出口；入册 3、deferred 7、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 94；写库由主代理单线程执行
+culture	文化 Culture (Patti Tamara Lenard)	13450	2290	12	7	4	5	0	0	部分	队列 12 行全部逐条给出出口；入册 4、deferred 5、其余为驳回或转行（队列截断于 freq 前 12 行）；全件合格候选 22；写库由主代理单线程执行

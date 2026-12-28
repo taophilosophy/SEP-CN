@@ -1,0 +1,77 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+natural advantages	希腊化伦理学中健康、体力一类合乎自然而值得选取的初始对象。	西方哲学史.古代哲学	上位：human good；关联：virtue	D1	carneades
+genetic conception	把知识视为思维功能逐步生成对象的历史性构造，而非对既成事实的静态描摹。	形而上学与认识论.认识论	上位：marburg school；关联：symbolic form	D1	cassirer
+modern philosophical idealism	卡西尔用以概括自文艺复兴至康德、以观念形式结构为枢纽的哲学传统。	西方哲学史.近代哲学	上位：idealism；关联：transcendental idealism	D1	cassirer
+symbolic meaning	由表达、直观与概念三重符号功能构成、使世界对人呈现的意指层面。	形而上学与认识论.语言哲学	上位：symbolic form；关联：cognition	D1	cassirer
+philosophical empiricism	主张一般概念由感官个别物归纳上升而得的学说，卡西尔以之为抽象论的同侪。	形而上学与认识论.认识论	关联：empiricism；关联：abstractionism	D2	cassirer
+category systems	以穷举世界最高种类为目标的分类纲领，与仅辨析概念区分的进路相对。	形而上学与认识论.形而上学	关联：category；关联：natural kind	D1	categories
+category distinctions	依语言预设与概念结构辨析事物类别的做法，不诉诸世界本身的最高种类。	形而上学与认识论.形而上学	关联：category；关联：presupposition	D1	categories
+identity conditions	判定某物在其存续期间是否仍为同一对象的充要条件，为类别个体化的依据。	形而上学与认识论.形而上学	上位：Identity；关联：sortal terms	D1	categories
+fundamental categories	其成员的存有与同一无法由其他更基本类别穷尽说明的最高类别。	形而上学与认识论.形而上学	上位：category；关联：Identity	D1	categories
+error variables	结构方程中代表未观测扰动、彼此无须独立的外生随机项。	科学、逻辑与数学.一般科学哲学	上位：structural equation models；关联：exogenous variables	D1	causal-models
+directed path	图中各边箭头方向首尾一致、自起点连贯指至终点的通道。	科学、逻辑与数学.一般科学哲学	上位：directed graph；关联：causal graph	D1	causal-models
+probabilistic theories	以原因改变结果发生概率为枢纽说明因果性的一组学说。	科学、逻辑与数学.一般科学哲学	关联：Causation；关联：conditional independence	D1	causation-probabilistic
+double-headed arrows	无环有向混合图中表示两变量共享未观测共同原因的记号。	科学、逻辑与数学.一般科学哲学	关联：latent common causes；上位：directed graph	D1	causation-probabilistic
+cell biology	以细胞为生命基本单位、研究其结构与过程的学科及其哲学反思对象。	科学、逻辑与数学.生物哲学	关联：molecular biology；关联：systems biology	D1	cell-biology
+electron microscopy	以电子束成像观察亚细胞结构的技术，被视为该学科建制化的关键手段。	科学、逻辑与数学.生物哲学	关联：systems biology；关联：organism	D1	cell-biology
+cell components	细胞内可经分馏分离的细胞器与结构单元，是机制式解释的对象。	科学、逻辑与数学.生物哲学	关联：organism；关联：mechanism	D1	cell-biology
+duan	孟子用以喻人性中善的萌芽，如恻隐、羞恶等四类苗裔。	哲学传统.中国哲学	上位：xin；关联：Mencius / Mengzi	D1	chinese-mind
+tian dao	自然与人事共有的分理结构，非仅语言或人事所专有。	哲学传统.中国哲学	上位：Dao；关联：xin	D1	chinese-mind
+correct naming	荀子一章之题，主张名实相符以定是非、别同异。	哲学传统.中国哲学	关联：Xunzi；关联：xin	D1	chinese-mind
+deliberate effort	荀子以“伪”字指心虑之后依能力而行的作为，与天性相对。	哲学传统.中国哲学	关联：Xunzi；关联：xin	D1	chinese-mind
+epistemic principles	齐硕姆知识论中联结直接明证与间接明证信念的紧密相扣的规则组。	形而上学与认识论.认识论	关联：Justification；关联：evidence	D1	chisholm
+sufficient causal condition	足以使某事件必然发生的先行条件，齐硕姆用以辨析自由与决定论。	形而上学与认识论.形而上学	关联：Causation；关联：determinism	D1	chisholm
+democratic character	加尔斯顿与古特曼共许的、支撑公民参与品性之养成目标。	价值理论.政治与社会哲学	关联：civic virtue；关联：democracy	D1	civic-education
+representative government	密尔所论以选举代表行使统治、兼具教育效果的政体形式。	价值理论.政治与社会哲学	关联：democracy；关联：civic virtue	D1	civic-education
+conscious social reproduction	古特曼所立的教育宗旨：社会有意识地塑造自身结构，并据此培育全体成员。	价值理论.政治与社会哲学	上位：social reproduction；关联：democracy	D1	civic-education
+aliquid	经院拉丁语中指思之不见矛盾的存有者，与虚无相对。	西方哲学史.近代哲学	关联：esse；关联：matter	D1	clauberg
+secondary matter	与原始质料相对、已具具体广延形态的物体性基质。	西方哲学史.近代哲学	上位：matter；关联：esse	D1	clauberg
+nearby world	安全性条件所考量的、与实在世界足够相似的可能情形。	形而上学与认识论.认识论	关联：safety；上位：possible worlds semantics	D1	closure-epistemic
+nearest world	敏感性条件所取、与实在世界最相似而命题为假的情形。	形而上学与认识论.认识论	关联：sensitivity/safety conditions；上位：possible worlds semantics	D1	closure-epistemic
+transmissivism	主张知识可经由已知蕴涵由前提传至结论的闭合辩护立场。	形而上学与认识论.认识论	上位：Transmission；关联：closure principle	D1	closure-epistemic
+closure failure	已知前提而不知其明显蕴涵，使知识闭合原则在个案中不成立。	形而上学与认识论.认识论	关联：closure principle；关联：relevant alternatives	D1	closure-epistemic
+ethical laws	科恩以为源于一神教的普遍道德规范观念，构成伦理学的历史起点。	西方哲学史.现代哲学	关联：moral law；关联：Ethics	D2	cohen
+infinitesimal method	科恩据以批评当时微积分基础、并为科学认识奠基的哲学方法。	科学、逻辑与数学.数学哲学	关联：calculus；关联：a priori	D1	cohen
+mathematical natural science	科恩视为经验范型的、以数学结构表述自然的理论体系。	科学、逻辑与数学.一般科学哲学	关联：a priori；关联：transcendental idealism	D1	cohen
+pure will	科恩伦理学体系的核心能力，指不杂经验动机而立法自身的意志。	价值理论.规范伦理学	上位：pure reason；关联：moral law	D1	cohen
+mutual commitment	交际各方对彼此所持规范态度的相互承担，为规范观的核心结构。	形而上学与认识论.语言哲学	上位：common ground；关联：mutual knowledge	D1	common-ground-pragmatics
+container view	把共同基础视为命题或可能世界之集合、以言语行为限制该集合的立场。	形而上学与认识论.语言哲学	上位：common ground；关联：possible worlds semantics	D1	common-ground-pragmatics
+unbounded common ground	要求相互信念无限阶递推的强式共同基础观，为最受争议的一支。	形而上学与认识论.语言哲学	上位：common ground；关联：mutual knowledge	D1	common-ground-pragmatics
+mentalist view	把共同基础理解为知识或信念等心理状态之结构的立场。	形而上学与认识论.语言哲学	上位：common ground；关联：assertion	D1	common-ground-pragmatics
+biologically plausible	评断计算模型与神经实现相合程度的用语，联结主义多以此自许。	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：neural network	D1	computational-mind
+internal neurophysiology	伯奇窄内容论证中界定个体内部生理状态范围的用语。	形而上学与认识论.心灵哲学	关联：externalism；关联：Representation	D1	computational-mind
+suppositional theory	以暂时假定前件并据以判断后件来说明条件句意义的学说。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional；关联：indicative conditionals	D1	conditionals
+conditional judgements	对若则式命题所作的接受或拒斥态度，由其可接受性所解释。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional；关联：indicative conditionals	D1	conditionals
+bare conditional	克拉策所举不含情态算子、仅由前后件构成的条件句结构。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：conditional；关联：indicative conditionals	D2	conditionals
+conditional proof	自然演绎中由假定前件导出后件、从而获得条件句的推理规则。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：natural deduction；关联：conditional	D1	conditionals
+phenomenological question	探究某一动物若具意识则其主观经验如何、有何内容的问题。	形而上学与认识论.心灵哲学	关联：animal consciousness；关联：phenomenal character	D1	consciousness-animal
+nonhuman animals	人类以外具感知与行为能力的动物个体之统称，为意识研究的对象。	形而上学与认识论.心灵哲学	关联：animal consciousness；上位：organism	D1	consciousness-animal
+cephalopod mollusks	章鱼、乌贼与鱿鱼等具复杂神经系统的海洋无脊椎动物类群。	科学、逻辑与数学.生物哲学	关联：animal consciousness；关联：organism	D1	consciousness-animal
+consciousness science	二十一世纪兴起、以实验与理论并进研究意识的跨学科领域。	科学、逻辑与数学.认知科学哲学	关联：consciousness；关联：cognitive science	D1	consciousness-animal
+wil properties	吕康用以指对象看起来如何的性质，与感性性质相区别。	形而上学与认识论.心灵哲学	关联：sensory qualities；关联：phenomenal character	D1	consciousness-representational
+higher-order representation	以关于一阶心理状态的表征来说明该状态之意识的进路。	形而上学与认识论.心灵哲学	上位：higher-order theories；关联：higher-order thought	D1	consciousness-representational
+topical framework	中世纪论题篇传统中借论题定位从前件到后件之过渡的架构。	西方哲学史.中世纪哲学	关联：valid consequence	D2	consequence-medieval
+enthymematic consequences	需补入未明言前提方成有效三段论的推论式。	西方哲学史.中世纪哲学	关联：valid consequence；关联：enthymematic	D1	consequence-medieval
+expected good	规则被接受后依理性预期所生善的总量，为规则择取的评价标准之一。	价值理论.规范伦理学	关联：well-being；关联：Rule Consequentialism / rule-consequentialism	D1	consequentialism-rule
+full rule-consequentialism	仅以规则后果之善择取规则、并要求规则决定行为对错的严格形态。	价值理论.规范伦理学	上位：Rule Consequentialism / rule-consequentialism；关联：act-consequentialism	D1	consequentialism-rule
+act-consequentialist criterion	据行为所生之善是否少于其他可选方案判定行为对错的判准。	价值理论.规范伦理学	上位：act-consequentialism；关联：consequentialism	D1	consequentialism-rule
+political morality	罗尔斯式建构程序所产出的、适用于社会基本结构的规范整体。	价值理论.政治与社会哲学	关联：constructivism；关联：justice as fairness	D1	constructivism-political
+harmless injustice	反对意见所指：建构程序或容许不义而社会成员并不觉其害。	价值理论.政治与社会哲学	关联：constructivism；关联：justice as fairness	D1	constructivism-political
+moral constructivism	主张道德真理由某种程序性建构而非独立事实所确定的元伦理立场。	价值理论.元伦理学	上位：constructivism；关联：justice as fairness	D1	constructivism-political
+social unity	良好社会成员以共享价值调节根本政治分歧而达成的整合状态。	价值理论.政治与社会哲学	关联：justice as fairness；关联：political philosophy	D1	constructivism-political
+properly ignored	刘易斯注意力规则下，可被合理排除于考量范围的未实现可能性。	形而上学与认识论.认识论	关联：relevant alternatives；关联：skeptical hypothesis	D1	contextualism-epistemology
+knowledge claims	断言某人知某事的语句，其真值随归属语境而变。	形而上学与认识论.认识论	关联：knowledge attributions；关联：context	D1	contextualism-epistemology
+contract law	规制承诺与交换之成立及效力的法域，兼为法哲学检讨对象。	价值理论.法哲学	关联：obligation；关联：promises	D1	contract-law
+contractual obligations	合同当事人因缔结契约而相互负担的履行要求。	价值理论.法哲学	关联：obligation；关联：promises	D1	contract-law
+promissory morality	由许诺所生之道德义务构成的规范层，被用以说明合同的约束力。	价值理论.法哲学	关联：promises；关联：obligation	D1	contract-law
+standard forms	由一方预先拟定、供相对方概括接受的合同条款，其约束力存争议。	价值理论.法哲学	关联：promises；关联：obligation	D1	contract-law
+lewisian convention	在重复情境中因他人同样遵行而持续、且属纳什均衡的常规。	科学、逻辑与数学.社会科学哲学	上位：social conventions；关联：Nash equilibrium	D1	convention
+expected payoff	策略被选取后按概率加权的收益值，用于比较均衡的优劣。	科学、逻辑与数学.社会科学哲学	上位：payoff structure；关联：Nash equilibrium	D1	convention
+equilibrium selection	多重均衡并存时解释何者被实际采用的问题域。	科学、逻辑与数学.社会科学哲学	上位：equilibrium concept；关联：Nash equilibrium	D1	convention
+counterfactual principles	反事实条件句间被争论是否普遍成立的推理模式，如聚合与强化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：counterfactual conditional；关联：strict conditional	D1	counterfactuals
+infinite agglomeration	同一前件对可数无穷多后件的分别蕴含可合并为对其合取的蕴含。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional；关联：strict conditional	D1	counterfactuals.debates
+background facts	使反事实判断成立所倚赖、却难以非循环地列举的伴随事实。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional；关联：strict conditional	D1	counterfactuals
+cultural claims	少数群体向国家提出的豁免、协助、自治、承认与保存等诉求。	价值理论.政治与社会哲学	关联：cultural rights；关联：indigenous peoples	D1	culture
+societal culture	金里卡用以指覆盖公私全部活动领域、具共同制度与语言的世代文化。	价值理论.政治与社会哲学	关联：cultural rights；关联：indigenous peoples	D1	culture
+indigenous communities	先于国家建制而居其领土、保有独特制度与生活方式的群体。	价值理论.政治与社会哲学	关联：indigenous peoples；关联：cultural rights	D1	culture
+cultural preservation rights	使群体得以维系其语言、习俗与制度存续的集体性权利主张。	价值理论.政治与社会哲学	上位：cultural rights；关联：preservation	D1	culture

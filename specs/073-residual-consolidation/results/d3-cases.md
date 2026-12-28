@@ -1,4 +1,4 @@
-# D3 撞形判例表（265 组，2026-12-28 重建：中文译名主形口径）
+# D3 撞形判例表（275 组：2026-12-28 重建 265 组＋2026-12-29 I-c b3 新增 10 组）
 
 > 073-D3 原 27 组为**原文形**口径历史快照，另存 `d3-cases-source-form.md`。本表按 `sep termbase relations --all` 的中文译名主形（`译法` 列）重建，逐组 265 条；出口仍为 071 §7.3 四出口（豁免／改定／处置／残余并键）。规范句落在代表登记行依据列（TBX `source_ref`）；机器核对 `sep-core/tests/d7_closure.rs`。判定来源：D5 译法变体层结论沿用 238 组、既有撞形记录沿用 11 组、新增 14 组与特殊 2 组（《宗义摩尼鬘》改定／Wilkinson 异人），重建报告见 `d3-rebuild-2026-12-28.md`。
 
@@ -269,3 +269,13 @@
 | 263 | 非范畴词 | syncategorematic word / syncategorema；syncategorematica / synsemantica | 豁免 | 撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并 |
 | 264 | 顿悟 | insight；sudden enlightenment | 处置 | 撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（心理学 insight／佛教 sudden enlightenment），按条目语境区分，不合并 |
 | 265 | 鬼神 | gui-shen；kishin | 处置 | 撞形处置 2026-12-05：同形异义（中国“鬼神”／平田学派“显灵”kishin），按条目语境区分，不合并 |
+| 266 | 元胞自动机 | cellular automata；cellular automaton | 豁免 | 撞形豁免 2026-12-29：同概念异形（cellular automata／automaton 单复数异形，同指元胞自动机），不合并 |
+| 267 | 充分条件 | sufficient condition；sufficiency conditions | 豁免 | 撞形豁免 2026-12-29：同概念异形（sufficient condition／sufficiency conditions 单复数与词形异形，同指充分条件），不合并 |
+| 268 | 刑事责任 | criminal responsibility；criminal liability | 处置 | 撞形处置 2026-12-29：同形异义（criminal responsibility 指刑事责任能力归属／criminal liability 指刑事责任之承担），按条目语境区分，不合并 |
+| 269 | 创造主体 | creating subject；creative subject | 豁免 | 撞形豁免 2026-12-29：同概念异形（creating subject／creative subject 为直觉主义同一概念的两种英文形），不合并 |
+| 270 | 天道 | tiandao；tian dao | 豁免 | 撞形豁免 2026-12-29：同概念异形（tiandao／tian dao 为同一汉语词的转写分写与连写，同指天道），不合并 |
+| 271 | 实数 | real numbers；real number | 豁免 | 撞形豁免 2026-12-29：同概念异形（real numbers／real number 单复数异形，同指实数），不合并 |
+| 272 | 感通 | affective connection；gantong | 豁免 | 撞形豁免 2026-12-29：同概念异语（affective connection 为 gantong 感通的通行英译键），按条目语境引用，不合并 |
+| 273 | 技术人工物 | technological artifacts；technical artifacts | 豁免 | 撞形豁免 2026-12-29：同概念异形（technological／technical artifacts 为技术哲学同一对象的两英文形），不合并 |
+| 274 | 正确性判据 | correctness criterion；correctness criteria | 豁免 | 撞形豁免 2026-12-29：同概念异形（correctness criterion／criteria 单复数异形，同指正确性判据），不合并 |
+| 275 | 选举权 | suffrage；voting rights | 处置 | 撞形处置 2026-12-29：同形异义（suffrage 指选举权之制度／voting rights 指投票权之具体权利），按条目语境区分，不合并 |

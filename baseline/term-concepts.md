@@ -1364,3 +1364,325 @@
 | hadēs | 古希腊宗教与哲学中死者灵魂所居之处及统治该处的冥神之名，常与基督教地狱观念相比附。 | 西方哲学史.古代哲学 |  | E4 裁定（2026-12-28）；首见 scottus-eriugena | 2026-12-28 |
 | Chosŏn Neo-Confucianism | 朝鲜王朝以程朱理学为正统、围绕理气心性与修养工夫展开的儒学形态。 | 哲学传统.韩国哲学 |  | E4 裁定（2026-12-28）；首见 korean-confucianism | 2026-12-28 |
 | martin-löf randomness | 可计算性理论中能通过所有有效构造的测度零覆盖检验的无限二进制序列所具的典型性质。 | 科学、逻辑与数学.一般科学哲学 |  | E4 裁定（2026-12-28）；首见 chance-randomness | 2026-12-28 |
+| formation rules | 逻辑句法系统中规定符号序列何时构成合式公式的生成性规则，与变形规则对举。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：logical syntax | I-c b3 裁定（2026-12-29）；首见 carnap.aufbau | 2026-12-29 |
+| simple type theory | 把论域按个体、属性的属性等层级划分、且不再对同一层内性质分阶的逻辑系统。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Type Theory；关联：paradox | I-c b3 裁定（2026-12-29）；首见 carnap.aufbau | 2026-12-29 |
+| structural content | 科学陈述中只由形式结构确定而不由个别对象或经验素材确定的那一部分内涵。 | 科学、逻辑与数学.一般科学哲学 | 关联：structural realism | I-c b3 裁定（2026-12-29）；首见 carnap.aufbau | 2026-12-29 |
+| conceptual engineering | 以设计、改良或整体替换概念与语言框架为任务的哲学工作方式。 | 形而上学与认识论.语言哲学 | 关联：explication | I-c b3 裁定（2026-12-29）；首见 carnap | 2026-12-29 |
+| slingshot argument | 丘奇用以证明句子所指只能是真值而非命题的一组替换论证的统称。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：truth values；关联：denotation；关联：paradox | I-c b3 裁定（2026-12-29）；首见 church | 2026-12-29 |
+| translation argument | 以译文替换会改变意义为由，证明言语行为的对象不能限于句式或具体记号。 | 形而上学与认识论.语言哲学 | 关联：proposition；关联：denotation | I-c b3 裁定（2026-12-29）；首见 church | 2026-12-29 |
+| individual concepts | 在分层内涵系统中确定某一个体、随可能世界改变所指的内涵实体。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：intension；关联：denotation | I-c b3 裁定（2026-12-29）；首见 church | 2026-12-29 |
+| ramified type theory | 在一个类型之内再按定义所涉总体的范围分阶、以阻断语义悖论的逻辑系统。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Type Theory；关联：paradox | I-c b3 裁定（2026-12-29）；首见 church | 2026-12-29 |
+| intentional attitudes | 以命题或对象为内容、可被多个主体共同持有的心理状态总称。 | 形而上学与认识论.心灵哲学 | 上位：intentionality；关联：shared intention | I-c b3 裁定（2026-12-29）；首见 collective-intentionality | 2026-12-29 |
+| individual ownership | 关于意向性悉归参与个体、每个个体只拥有自身意向的那种主张。 | 形而上学与认识论.行动哲学 | 上位：collective intentionality；关联：intentionality | I-c b3 裁定（2026-12-29）；首见 collective-intentionality | 2026-12-29 |
+| group agency | 群体作为单一能动者持有一致判断与意图、并因此可被问责的地位。 | 价值理论.政治与社会哲学 | 上位：agency；关联：collective intentionality | I-c b3 裁定（2026-12-29）；首见 collective-intentionality | 2026-12-29 |
+| joint activity | 两个以上主体各自贡献又共同意向同一目标的协作过程。 | 形而上学与认识论.行动哲学 | 上位：joint action；关联：shared intention | I-c b3 裁定（2026-12-29）；首见 collective-intentionality | 2026-12-29 |
+| composition principle | 整体所具有的一切属性均由部分属性合成、不合此式者不算实在属性的主张。 | 形而上学与认识论.形而上学 | 关联：emergent properties；关联：mereology | I-c b3 裁定（2026-12-29）；首见 collins | 2026-12-29 |
+| generical powers | 按所属种类计的能力，与只存在于个别存在者中的能力相对。 | 形而上学与认识论.形而上学 | 关联：emergent properties | I-c b3 裁定（2026-12-29）；首见 collins | 2026-12-29 |
+| free thinking | 主张理性考察宗教意见不受教会或世俗权威约束的立场。 | 形而上学与认识论.宗教哲学 | 关联：Deism；关联：natural religion | I-c b3 裁定（2026-12-29）；首见 collins | 2026-12-29 |
+| causal reasoning | 依据事件之间的因果联系而非仅凭相继或联想作出推断的认知能力。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition；关联：associationism | I-c b3 裁定（2026-12-29）；首见 comparative-cognition | 2026-12-29 |
+| selection pressures | 环境中使某些性状更易留存与繁殖、从而塑造演化方向的条件。 | 科学、逻辑与数学.生物哲学 | 关联：natural selection | I-c b3 裁定（2026-12-29）；首见 comparative-cognition | 2026-12-29 |
+| complex cognition | 涵盖情节记忆、未来规划与想象等较高阶整合能力的认知类别。 | 科学、逻辑与数学.认知科学哲学 | 上位：cognition；关联：comparative cognition | I-c b3 裁定（2026-12-29）；首见 comparative-cognition | 2026-12-29 |
+| animal minds | 非人动物所具有的知觉、情绪与推理等心理生活总体。 | 科学、逻辑与数学.生物哲学 | 关联：comparative cognition；关联：anthropomorphism | I-c b3 裁定（2026-12-29）；首见 comparative-cognition | 2026-12-29 |
+| mathematical ctt | 把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑数学的论题。 | 科学、逻辑与数学.计算与信息哲学 | 上位：Church-Turing thesis；关联：algorithm | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
+| effective procedure | 由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：algorithm；关联：Church-Turing thesis | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
+| cellular automaton | 由统一规则按邻域状态同步更新的离散格胞阵列所构成的动力学系统。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computation；关联：algorithm | I-c b3 裁定（2026-12-29）；首见 computation-physicalsystems | 2026-12-29 |
+| religio | 罗马宗教语境中的敬拜与虔敬范畴，宗教概念史考察的语言起点。 | 形而上学与认识论.宗教哲学 | 关联：monotheism；关联：definition | I-c b3 裁定（2026-12-29）；首见 concept-religion | 2026-12-29 |
+| supreme deity | 在神性序列中位居最高且被赋予人格与意志的单一存在。 | 形而上学与认识论.宗教哲学 | 关联：monotheism；关联：definition | I-c b3 裁定（2026-12-29）；首见 concept-religion | 2026-12-29 |
+| condemned articles | 一二七七年巴黎谴责所禁止讲授的一批神学与哲学命题。 | 西方哲学史.中世纪哲学 | 关联：censured propositions；关联：arts faculty | I-c b3 裁定（2026-12-29）；首见 condemnation | 2026-12-29 |
+| equilibrium model | 岛屿生物地理学中以迁入与绝灭相抵而物种数趋稳的解释模型。 | 科学、逻辑与数学.生物哲学 | 上位：conservation biology；关联：extinction | I-c b3 裁定（2026-12-29）；首见 conservation-biology | 2026-12-29 |
+| true surrogate | 能可靠代表某地生物多样性内容、用于保护区选址的可测特征。 | 科学、逻辑与数学.生物哲学 | 上位：surrogate；关联：biodiversity | I-c b3 裁定（2026-12-29）；首见 conservation-biology | 2026-12-29 |
+| multi-criteria analysis | 把多项评价标准合并成单一排序以支撑选址决策的方法。 | 科学、逻辑与数学.社会科学哲学 | 关联：surrogate；关联：biodiversity | I-c b3 裁定（2026-12-29）；首见 conservation-biology | 2026-12-29 |
+| generic multiverse | 由集合论宇宙及其力迫扩张构成的全体，用以表述集合论真理的多元观。 | 科学、逻辑与数学.数学哲学 | 上位：Set Theory；关联：forcing；关联：Continuum Hypothesis | I-c b3 裁定（2026-12-29）；首见 continuum-hypothesis | 2026-12-29 |
+| set forcing | 以偏序集合而非真类为条件的力迫扩张构造。 | 科学、逻辑与数学.数学哲学 | 上位：forcing；关联：Set Theory | I-c b3 裁定（2026-12-29）；首见 continuum-hypothesis | 2026-12-29 |
+| definability constraint | 要求集合论真理观不得仰赖不可定义量词全域的限制条件。 | 科学、逻辑与数学.数学哲学 | 关联：Truth；关联：Set Theory | I-c b3 裁定（2026-12-29）；首见 continuum-hypothesis | 2026-12-29 |
+| war slavery | 以战争捕获为正当化理由的奴役制度，库格诺反驳的主要靶标。 | 价值理论.政治与社会哲学 | 上位：atlantic slavery；关联：ius gentium | I-c b3 裁定（2026-12-29）；首见 cugoano | 2026-12-29 |
+| mosaic bondage | 摩西律法所容许、与美洲种族奴役性质不同的古代服侍制度。 | 价值理论.法哲学 | 关联：natural law / natural law theory；关联：atlantic slavery | I-c b3 裁定（2026-12-29）；首见 cugoano | 2026-12-29 |
+| rights forfeiture | 以犯罪或战败致丧失自然权利来为奴役辩护的论证。 | 价值理论.法哲学 | 上位：natural right / Natural Rights；关联：atlantic slavery | I-c b3 裁定（2026-12-29）；首见 cugoano | 2026-12-29 |
+| cyrenaic sects | 海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派。 | 西方哲学史.古代哲学 | 上位：cyrenaic school；关联：hedonism | I-c b3 裁定（2026-12-29）；首见 cyrenaics | 2026-12-29 |
+| orthodox cyrenaics | 承阿里斯提波原义、以当下快乐为善的一系。 | 西方哲学史.古代哲学 | 上位：cyrenaic school；关联：presentist hedonism | I-c b3 裁定（2026-12-29）；首见 cyrenaics | 2026-12-29 |
+| higher-order representation | 关于一阶心理状态本身的再一层心理表征，为高阶理论的核心机制。 | 形而上学与认识论.心灵哲学 | 上位：higher-order thought；关联：introspection | I-c b3 裁定（2026-12-29）；首见 consciousness-higher | 2026-12-29 |
+| analog content | 按连续量值而非概念切分呈现的知觉内容，与数字式内容对举。 | 形而上学与认识论.心灵哲学 | 关联：perception；关联：higher-order thought | I-c b3 裁定（2026-12-29）；首见 consciousness-higher | 2026-12-29 |
+| recognitional concepts | 仅凭在经验中再认现象即可运用、无须理论中介的经验概念。 | 形而上学与认识论.心灵哲学 | 上位：phenomenal consciousness；关联：introspection | I-c b3 裁定（2026-12-29）；首见 consciousness-higher | 2026-12-29 |
+| scenario content | 按空间位置与感受质组织、由知觉者所处情境确定的那部分知觉内容。 | 形而上学与认识论.心灵哲学 | 上位：nonconceptual content；关联：perception | I-c b3 裁定（2026-12-29）；首见 content-nonconceptual | 2026-12-29 |
+| conceptual capacities | 主体借以把握概念、运用判断并辨认内容的概念性能力。 | 形而上学与认识论.心灵哲学 | 上位：nonconceptual content；关联：concept | I-c b3 裁定（2026-12-29）；首见 content-nonconceptual | 2026-12-29 |
+| grain argument | 以知觉内容的精细分辨力超出主体所握概念来论证内容非概念的论证。 | 形而上学与认识论.心灵哲学 | 关联：nonconceptual content；关联：concept | I-c b3 裁定（2026-12-29）；首见 content-nonconceptual | 2026-12-29 |
+| metaethical constructivism | 规范性真理由理性主体在特定选择条件下的立场构成、而非由独立事实确定的主张。 | 价值理论.元伦理学 | 上位：constructivism；关联：normative foundations | I-c b3 裁定（2026-12-29）；首见 constructivism-metaethics | 2026-12-29 |
+| rational agency | 主体依理性约束自行设定目的并为之负责的实践地位。 | 价值理论.元伦理学 | 上位：agency；关联：constructivism | I-c b3 裁定（2026-12-29）；首见 constructivism-metaethics | 2026-12-29 |
+| normative truths | 关于应当如何的命题之为真，为建构主义与道德实在论争点所在。 | 价值理论.元伦理学 | 关联：normative foundations；关联：constructivism | I-c b3 裁定（2026-12-29）；首见 constructivism-metaethics | 2026-12-29 |
+| natural attitude | 未经反思地视日常世界为当然的信念态度，现象学以之为还原起点。 | 形而上学与认识论.认识论 | 关联：phenomenology | I-c b3 裁定（2026-12-29）；首见 critical-phil-race | 2026-12-29 |
+| capability theory | 以可行能力为评价空间、但就特定目的增设规范性或描述性承诺的具体理论版本。 | 价值理论.政治与社会哲学 | 上位：capability approach | I-c b3 裁定（2026-12-29）；首见 capability-approach:27 | 2026-12-29 |
+| well-being freedom | 个人实际享有的、得以实现种种值得珍视的作为与状态的那种自由。 | 价值理论.政治与社会哲学 | 上位：well-being；关联：capability approach | I-c b3 裁定（2026-12-29）；首见 capability-approach:115 | 2026-12-29 |
+| human development | 以扩展人的可行能力与选择范围为目标的发展理念及其政策实践。 | 价值理论.政治与社会哲学 | 上位：capability approach；关联：social justice | I-c b3 裁定（2026-12-29）；首见 capability-approach:41 | 2026-12-29 |
+| environmental justice | 要求在环境负担与环境惠益的分配上对所有人公正对待的规范主张。 | 价值理论.应用伦理学 | 上位：social justice | I-c b3 裁定（2026-12-29）；首见 capability-approach:137 | 2026-12-29 |
+| forgetful functor | 由带结构的对象映回其底层集合或结构、丢弃附加运算的函子。 | 科学、逻辑与数学.数学哲学 | 上位：category；关联：adjoint functors | I-c b3 裁定（2026-12-29）；首见 category-theory:120 | 2026-12-29 |
+| algebraic topology | 借代数结构研究拓扑空间不变量的数学分支。 | 科学、逻辑与数学.数学哲学 | 上位：topology；关联：homology | I-c b3 裁定（2026-12-29）；首见 category-theory:43 | 2026-12-29 |
+| homological algebra | 以链复形与同调群为工具研究代数结构的研究领域。 | 科学、逻辑与数学.数学哲学 | 上位：homology；关联：topology | I-c b3 裁定（2026-12-29）；首见 category-theory:43 | 2026-12-29 |
+| higher-dimensional categories | 在对象与态射之外逐层引入更高阶态射而形成的范畴推广。 | 科学、逻辑与数学.数学哲学 | 上位：category | I-c b3 裁定（2026-12-29）；首见 category-theory:15 | 2026-12-29 |
+| legal cause | 侵权与刑法中经规范筛选、可作为归责依据的原因概念。 | 价值理论.法哲学 | 关联：proximate cause；关联：causal relation | I-c b3 裁定（2026-12-29）；首见 causation-law:47 | 2026-12-29 |
+| legal causation | 区分于事实因果、承担归责功能的那一类法律上的因果关联。 | 价值理论.法哲学 | 上位：causal relation；关联：proximate cause | I-c b3 裁定（2026-12-29）；首见 causation-law:59 | 2026-12-29 |
+| foreseeability test | 以理性人能否预见损害类型为准来限定责任范围的政策性检验。 | 价值理论.法哲学 | 关联：proximate cause；关联：causal relation | I-c b3 裁定（2026-12-29）；首见 causation-law:220 | 2026-12-29 |
+| harm-within-the-risk test | 以实际损害是否落入使行为具有侵权性的那一风险范围为准的检验。 | 价值理论.法哲学 | 关联：proximate cause；关联：causal relation | I-c b3 裁定（2026-12-29）；首见 causation-law:218 | 2026-12-29 |
+| inference relation | 按保真要求把前提句集映射到可推出句集的逻辑关系。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：consequence relation | I-c b3 裁定（2026-12-29）；首见 causation-regularity:9 | 2026-12-29 |
+| inferential theories | 以从原因可推断结果为核心来解释因果的理论族群。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：regularity theory；关联：causal explanation | I-c b3 裁定（2026-12-29）；首见 causation-regularity:9 | 2026-12-29 |
+| minimally sufficient | 本身足以导致结果、且去掉任一合取支即不再充分的条件簇。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：INUS condition；关联：sufficient condition | I-c b3 裁定（2026-12-29）；首见 causation-regularity:137 | 2026-12-29 |
+| non-zero speed | 物体位置随时间的变化率不为零，罗素用以界定运动的运动学条件。 | 科学、逻辑与数学.物理科学哲学 | 关联：continuous change | I-c b3 裁定（2026-12-29）；首见 change:41 | 2026-12-29 |
+| exponential growth | 以底数常数幂次随自变量增大而加速膨胀的变化形态。 | 科学、逻辑与数学.物理科学哲学 | 关联：chaos theory；关联：sensitive dependence | I-c b3 裁定（2026-12-29）；首见 chaos:78 | 2026-12-29 |
+| nonlinear models | 状态演化不满足叠加原理、其输出与输入不成比例的系统模型。 | 科学、逻辑与数学.一般科学哲学 | 上位：dynamical system；关联：chaos theory | I-c b3 裁定（2026-12-29）；首见 chaos:66 | 2026-12-29 |
+| model assumption | 建模时为使数学处理可行而作出、未必对目标系统成立的预设。 | 科学、逻辑与数学.一般科学哲学 | 上位：faithful model assumption | I-c b3 裁定（2026-12-29）；首见 chaos:207 | 2026-12-29 |
+| parameter values | 刻画模型族群中各具体系统、决定其定性行为的那组常数取值。 | 科学、逻辑与数学.一般科学哲学 | 关联：dynamical system；关联：sensitive dependence | I-c b3 裁定（2026-12-29）；首见 chaos:175 | 2026-12-29 |
+| classical chinese | 先秦以降以文言书写的汉语书面语，其语法与推理方式异于欧洲语言。 | 哲学传统.中国哲学 | 关联：hermeneutics；关联：chinese characters | I-c b3 裁定（2026-12-29）；首见 chinese-translate-interpret:13 | 2026-12-29 |
+| legal status | 由公民、政治与社会权利界定、标示共同体成员资格的法律身份。 | 价值理论.政治与社会哲学 | 上位：citizenship；关联：social rights | I-c b3 裁定（2026-12-29）；首见 citizenship:17 | 2026-12-29 |
+| political agency | 公民作为政治行动者参与治理、行使权利的能力与活动。 | 价值理论.政治与社会哲学 | 上位：citizenship | I-c b3 裁定（2026-12-29）；首见 citizenship:29 | 2026-12-29 |
+| political culture | 一个政治共同体中流行的信念、规范与态度所构成的背景。 | 价值理论.政治与社会哲学 | 关联：public sphere；关联：citizenship | I-c b3 裁定（2026-12-29）；首见 citizenship:85 | 2026-12-29 |
+| ethical truths | 凭理性可发现、相应于事物间必然且永恒关系的伦理命题。 | 价值理论.元伦理学 | 关联：obligation | I-c b3 裁定（2026-12-29）；首见 clarke:51 | 2026-12-29 |
+| net risks | 研究中超出对参与者潜在临床惠益之补偿、因而须另行证成的那部分风险。 | 科学、逻辑与数学.医学哲学 | 关联：clinical equipoise；关联：informed consent | I-c b3 裁定（2026-12-29）；首见 clinical-research:27 | 2026-12-29 |
+| clinical care | 以个体患者健康利益为首要目标的常规诊疗活动。 | 科学、逻辑与数学.医学哲学 | 关联：non-therapeutic research | I-c b3 裁定（2026-12-29）；首见 clinical-research:75 | 2026-12-29 |
+| historical past | 经史家重构、由既往行为者的思想与行动构成的过去。 | 形而上学与认识论.形而上学 | 关联：philosophy of history | I-c b3 裁定（2026-12-29）；首见 collingwood:187 | 2026-12-29 |
+| past agents | 过去社会中依其自身概念框架而思想与行动的行动者。 | 形而上学与认识论.形而上学 | 关联：philosophy of history；关联：explanation | I-c b3 裁定（2026-12-29）；首见 collingwood:199 | 2026-12-29 |
+| philosophical method | 哲学区别于自然科学与精确科学的特有探究方式。 | 形而上学与认识论.形而上学 | 关联：presuppositional analysis；关联：ontology | I-c b3 裁定（2026-12-29）；首见 collingwood:9 | 2026-12-29 |
+| realist primitivism | 主张颜色为非关系性的简单固有性质、且确实存在于物体上的立场。 | 形而上学与认识论.心灵哲学 | 上位：color primitivism | I-c b3 裁定（2026-12-29）；首见 color:145 | 2026-12-29 |
+| naive realist | 主张知觉直接把握独立于心灵之对象及其性质的立场持有者。 | 形而上学与认识论.心灵哲学 | 上位：naïve realism / naive realism | I-c b3 裁定（2026-12-29）；首见 color:98 | 2026-12-29 |
+| ordinary color | 日常语言与常识中所谈论、未经科学还原的颜色。 | 形而上学与认识论.心灵哲学 | 关联：color science | I-c b3 裁定（2026-12-29）；首见 color:41 | 2026-12-29 |
+| canary yellow | 作为颜色哲学范例、被用来检验范式信念合理性的特定黄色调。 | 形而上学与认识论.心灵哲学 | 关联：color concepts | I-c b3 裁定（2026-12-29）；首见 color:104 | 2026-12-29 |
+| eventually halts | 图灵机在有限步骤内停止运行的计算性质。 | 科学、逻辑与数学.计算与信息哲学 | 关联：halting problem；关联：computable function | I-c b3 裁定（2026-12-29）；首见 computability:60 | 2026-12-29 |
+| invariance thesis | 合理计算模型彼此可在多项式时间开销内相互模拟的论题。 | 科学、逻辑与数学.计算与信息哲学 | 关联：polynomial time；关联：computational complexity | I-c b3 裁定（2026-12-29）；首见 computational-complexity:111 | 2026-12-29 |
+| feasibly decidable | 可由多项式时间算法判定的问题性质，与难解问题对举。 | 科学、逻辑与数学.计算与信息哲学 | 关联：polynomial time；关联：algorithm | I-c b3 裁定（2026-12-29）；首见 computational-complexity:9 | 2026-12-29 |
+| technical artifacts | 为履行特定功能而由人设计制造、兼具物理结构与功能属性的对象。 | 科学、逻辑与数学.一般科学哲学 | 关联：computational problem | I-c b3 裁定（2026-12-29）；首见 computer-science:72 | 2026-12-29 |
+| computational system | 按层次抽象组织、由软硬件共同实现的符号处理系统。 | 科学、逻辑与数学.计算与信息哲学 | 上位：abstract machine | I-c b3 裁定（2026-12-29）；首见 computer-science:7 | 2026-12-29 |
+| programming language | 以形式语法书写、供人向机器表达算法的人工语言。 | 科学、逻辑与数学.计算与信息哲学 | 关联：abstract machine | I-c b3 裁定（2026-12-29）；首见 computer-science:25 | 2026-12-29 |
+| conceptual artworks | 以传达观念而非描摹形象为首要功能的艺术作品。 | 价值理论.美学 | 上位：conceptual art | I-c b3 裁定（2026-12-29）；首见 conceptual-art:25 | 2026-12-29 |
+| statue | 孔狄亚克用以设想逐步获得感官之人的假想存在者。 | 形而上学与认识论.认识论 | 关联：perception | I-c b3 裁定（2026-12-29）；首见 condillac:17 | 2026-12-29 |
+| colour sensations | 感官受刺激而在心灵中产生的颜色知觉内容。 | 形而上学与认识论.认识论 | 关联：perception | I-c b3 裁定（2026-12-29）；首见 condillac:53 | 2026-12-29 |
+| affective connection | 以情感性的相互感应与无障碍贯通为特征的认识方式。 | 哲学传统.中国哲学 | 关联：gantong；关联：transcendental self | I-c b3 裁定（2026-12-29）；首见 confucianism-modern:95 | 2026-12-29 |
+| true self | 剥除经验层遮蔽后、与创造性宇宙力量不异的本然心性。 | 哲学传统.中国哲学 | 关联：fundamental mind；关联：gantong | I-c b3 裁定（2026-12-29）；首见 confucianism-modern:133 | 2026-12-29 |
+| modern confucianism | 20 世纪以来回应现代性而重构的儒家思想形态。 | 哲学传统.中国哲学 | 关联：xiandai xin rujia；关联：dangdai xin ruxue | I-c b3 裁定（2026-12-29）；首见 confucianism-modern:1 | 2026-12-29 |
+| primitive connectives | 形式语言中作为基本运算、不再由其他联结词定义的联结词。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：logical connective；关联：consequence relation | I-c b3 裁定（2026-12-29）；首见 connectives-logic:11 | 2026-12-29 |
+| ary connective | 论元数固定、作用于给定个数公式的真值函数式联结词。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：logical connective | I-c b3 裁定（2026-12-29）；首见 connectives-logic:13 | 2026-12-29 |
+| boolean valuations | 跨逻辑派系共享、按真值表给复合公式派定真值的赋值类。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：valuation；关联：Boolean algebra | I-c b3 裁定（2026-12-29）；首见 connectives-logic:47 | 2026-12-29 |
+| dynamism | 主张时间性经验具有内在定向流动特征的立场。 | 形而上学与认识论.心灵哲学 | 关联：temporal experience；关联：temporal passage | I-c b3 裁定（2026-12-29）；首见 consciousness-temporal:77 | 2026-12-29 |
+| temporally extended | 占有不容忽视的时间跨度、而非仅限瞬时的性质。 | 形而上学与认识论.心灵哲学 | 关联：temporal extension；关联：temporal experience | I-c b3 裁定（2026-12-29）；首见 consciousness-temporal:17 | 2026-12-29 |
+| theory acceptance | 科学家在实践上采纳某一理论所承诺的信念与态度集合。 | 科学、逻辑与数学.一般科学哲学 | 关联：constructive empiricism；关联：empirical adequacy | I-c b3 裁定（2026-12-29）；首见 constructive-empiricism:25 | 2026-12-29 |
+| inflationary metaphysics | 预设规律、自然种类与客观模态等额外存在的形而上学主张。 | 科学、逻辑与数学.一般科学哲学 | 关联：scientific realism | I-c b3 裁定（2026-12-29）；首见 constructive-empiricism:214 | 2026-12-29 |
+| unaided veridical perception | 不经仪器辅助而直接如实把握可观察现象的感觉活动。 | 科学、逻辑与数学.一般科学哲学 | 关联：observable phenomena；关联：empirical adequacy | I-c b3 裁定（2026-12-29）；首见 constructive-empiricism:283 | 2026-12-29 |
+| non-content-determining causes | 偶然介入表征发生、不参与确定其内容的附带致因。 | 形而上学与认识论.心灵哲学 | 关联：content-determining causes | I-c b3 裁定（2026-12-29）；首见 content-causal:46 | 2026-12-29 |
+| sufficiency conditions | 足以保证意义或内容成立、但不自称为必要条件的条件。 | 形而上学与认识论.心灵哲学 | 关联：disjunction problem | I-c b3 裁定（2026-12-29）；首见 content-causal:144 | 2026-12-29 |
+| limit concept | 以变量趋近某值的方式严格刻画连续性、取代无穷小的概念。 | 科学、逻辑与数学.数学哲学 | 关联：smooth infinitesimal analysis；关联：continuity | I-c b3 裁定（2026-12-29）；首见 continuity:11 | 2026-12-29 |
+| creative subject | 布劳威尔所设、随时间分阶段检验命题并构造证明的理想化数学家。 | 科学、逻辑与数学.数学哲学 | 关联：constructive analysis | I-c b3 裁定（2026-12-29）；首见 continuity:445 | 2026-12-29 |
+| real number | 可与数轴上一点对应、满足完备序域公理的数。 | 科学、逻辑与数学.数学哲学 | 关联：continuity | I-c b3 裁定（2026-12-29）；首见 continuity:39 | 2026-12-29 |
+| noble cause corruption | 以崇高目的之名实施、因目的正当而自我合理化的腐败行为。 | 价值理论.应用伦理学 | 上位：institutional corruption；关联：integrity | I-c b3 裁定（2026-12-29）；首见 corruption:206 | 2026-12-29 |
+| personal corruption | 个人道德品质的败坏，尤指制度角色占据者作为角色行事时的腐化。 | 价值理论.应用伦理学 | 上位：institutional corruption | I-c b3 裁定（2026-12-29）；首见 corruption:45 | 2026-12-29 |
+| corrupt action | 违背制度目的或程序、腐化行为者道德品质的习惯性举动。 | 价值理论.应用伦理学 | 上位：institutional corruption | I-c b3 裁定（2026-12-29）；首见 corruption:31 | 2026-12-29 |
+| institutional role | 制度中由规范界定的职位，其占据者须依角色要求行事。 | 价值理论.政治与社会哲学 | 上位：institution | I-c b3 裁定（2026-12-29）；首见 corruption:41 | 2026-12-29 |
+| frankfurt school theorists | 以社会研究所为核心、从事跨学科社会批判的学派成员。 | 价值理论.政治与社会哲学 | 上位：frankfurt school；关联：critical theory | I-c b3 裁定（2026-12-29）；首见 critical-theory:31 | 2026-12-29 |
+| inferential path | 由原因推及结果所循的推理通路，无需借助因果模型即可刻画。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：causal explanation；关联：regularity theory | I-c b3 裁定（2026-12-29）；首见 causation-regularity:457 | 2026-12-29 |
+| voting rights | 公民依法参与选举、被选举并表达政治意志的资格。 | 价值理论.政治与社会哲学 | 上位：citizenship；关联：social rights | I-c b3 裁定（2026-12-29）；首见 citizenship:171 | 2026-12-29 |
+| clinical benefit | 研究干预对参与者健康或福祉可能带来的正面临床结果。 | 科学、逻辑与数学.医学哲学 | 关联：clinical equipoise；关联：beneficence | I-c b3 裁定（2026-12-29）；首见 clinical-research:27 | 2026-12-29 |
+| correctness criteria | 判定计算系统是否实现其规范所要求功能的标准。 | 科学、逻辑与数学.计算与信息哲学 | 关联：computational problem；关联：abstract machine | I-c b3 裁定（2026-12-29）；首见 computer-science:58 | 2026-12-29 |
+| natural advantages | 希腊化伦理学中健康、体力一类合乎自然而值得选取的初始对象。 | 西方哲学史.古代哲学 | 上位：human good；关联：virtue | I-c b3 裁定（2026-12-29）；首见 carneades | 2026-12-29 |
+| genetic conception | 把知识视为思维功能逐步生成对象的历史性构造，而非对既成事实的静态描摹。 | 形而上学与认识论.认识论 | 上位：marburg school；关联：symbolic form | I-c b3 裁定（2026-12-29）；首见 cassirer | 2026-12-29 |
+| modern philosophical idealism | 卡西尔用以概括自文艺复兴至康德、以观念形式结构为枢纽的哲学传统。 | 西方哲学史.近代哲学 | 上位：idealism；关联：transcendental idealism | I-c b3 裁定（2026-12-29）；首见 cassirer | 2026-12-29 |
+| symbolic meaning | 由表达、直观与概念三重符号功能构成、使世界对人呈现的意指层面。 | 形而上学与认识论.语言哲学 | 上位：symbolic form；关联：cognition | I-c b3 裁定（2026-12-29）；首见 cassirer | 2026-12-29 |
+| philosophical empiricism | 主张一般概念由感官个别物归纳上升而得的学说，卡西尔以之为抽象论的同侪。 | 形而上学与认识论.认识论 | 关联：empiricism；关联：abstractionism | I-c b3 裁定（2026-12-29）；首见 cassirer | 2026-12-29 |
+| category systems | 以穷举世界最高种类为目标的分类纲领，与仅辨析概念区分的进路相对。 | 形而上学与认识论.形而上学 | 关联：category；关联：natural kind | I-c b3 裁定（2026-12-29）；首见 categories | 2026-12-29 |
+| category distinctions | 依语言预设与概念结构辨析事物类别的做法，不诉诸世界本身的最高种类。 | 形而上学与认识论.形而上学 | 关联：category；关联：presupposition | I-c b3 裁定（2026-12-29）；首见 categories | 2026-12-29 |
+| identity conditions | 判定某物在其存续期间是否仍为同一对象的充要条件，为类别个体化的依据。 | 形而上学与认识论.形而上学 | 上位：Identity；关联：sortal terms | I-c b3 裁定（2026-12-29）；首见 categories | 2026-12-29 |
+| fundamental categories | 其成员的存有与同一无法由其他更基本类别穷尽说明的最高类别。 | 形而上学与认识论.形而上学 | 上位：category；关联：Identity | I-c b3 裁定（2026-12-29）；首见 categories | 2026-12-29 |
+| error variables | 结构方程中代表未观测扰动、彼此无须独立的外生随机项。 | 科学、逻辑与数学.一般科学哲学 | 上位：structural equation models；关联：exogenous variables | I-c b3 裁定（2026-12-29）；首见 causal-models | 2026-12-29 |
+| directed path | 图中各边箭头方向首尾一致、自起点连贯指至终点的通道。 | 科学、逻辑与数学.一般科学哲学 | 上位：directed graph；关联：causal graph | I-c b3 裁定（2026-12-29）；首见 causal-models | 2026-12-29 |
+| probabilistic theories | 以原因改变结果发生概率为枢纽说明因果性的一组学说。 | 科学、逻辑与数学.一般科学哲学 | 关联：Causation；关联：conditional independence | I-c b3 裁定（2026-12-29）；首见 causation-probabilistic | 2026-12-29 |
+| double-headed arrows | 无环有向混合图中表示两变量共享未观测共同原因的记号。 | 科学、逻辑与数学.一般科学哲学 | 关联：latent common causes；上位：directed graph | I-c b3 裁定（2026-12-29）；首见 causation-probabilistic | 2026-12-29 |
+| cell biology | 以细胞为生命基本单位、研究其结构与过程的学科及其哲学反思对象。 | 科学、逻辑与数学.生物哲学 | 关联：molecular biology；关联：systems biology | I-c b3 裁定（2026-12-29）；首见 cell-biology | 2026-12-29 |
+| electron microscopy | 以电子束成像观察亚细胞结构的技术，被视为该学科建制化的关键手段。 | 科学、逻辑与数学.生物哲学 | 关联：systems biology；关联：organism | I-c b3 裁定（2026-12-29）；首见 cell-biology | 2026-12-29 |
+| cell components | 细胞内可经分馏分离的细胞器与结构单元，是机制式解释的对象。 | 科学、逻辑与数学.生物哲学 | 关联：organism；关联：mechanism | I-c b3 裁定（2026-12-29）；首见 cell-biology | 2026-12-29 |
+| duan | 孟子用以喻人性中善的萌芽，如恻隐、羞恶等四类苗裔。 | 哲学传统.中国哲学 | 上位：xin；关联：Mencius / Mengzi | I-c b3 裁定（2026-12-29）；首见 chinese-mind | 2026-12-29 |
+| tian dao | 自然与人事共有的分理结构，非仅语言或人事所专有。 | 哲学传统.中国哲学 | 上位：Dao；关联：xin | I-c b3 裁定（2026-12-29）；首见 chinese-mind | 2026-12-29 |
+| correct naming | 荀子一章之题，主张名实相符以定是非、别同异。 | 哲学传统.中国哲学 | 关联：Xunzi；关联：xin | I-c b3 裁定（2026-12-29）；首见 chinese-mind | 2026-12-29 |
+| deliberate effort | 荀子以“伪”字指心虑之后依能力而行的作为，与天性相对。 | 哲学传统.中国哲学 | 关联：Xunzi；关联：xin | I-c b3 裁定（2026-12-29）；首见 chinese-mind | 2026-12-29 |
+| epistemic principles | 齐硕姆知识论中联结直接明证与间接明证信念的紧密相扣的规则组。 | 形而上学与认识论.认识论 | 关联：Justification；关联：evidence | I-c b3 裁定（2026-12-29）；首见 chisholm | 2026-12-29 |
+| sufficient causal condition | 足以使某事件必然发生的先行条件，齐硕姆用以辨析自由与决定论。 | 形而上学与认识论.形而上学 | 关联：Causation；关联：determinism | I-c b3 裁定（2026-12-29）；首见 chisholm | 2026-12-29 |
+| democratic character | 加尔斯顿与古特曼共许的、支撑公民参与品性之养成目标。 | 价值理论.政治与社会哲学 | 关联：civic virtue；关联：democracy | I-c b3 裁定（2026-12-29）；首见 civic-education | 2026-12-29 |
+| representative government | 密尔所论以选举代表行使统治、兼具教育效果的政体形式。 | 价值理论.政治与社会哲学 | 关联：democracy；关联：civic virtue | I-c b3 裁定（2026-12-29）；首见 civic-education | 2026-12-29 |
+| conscious social reproduction | 古特曼所立的教育宗旨：社会有意识地塑造自身结构，并据此培育全体成员。 | 价值理论.政治与社会哲学 | 上位：social reproduction；关联：democracy | I-c b3 裁定（2026-12-29）；首见 civic-education | 2026-12-29 |
+| aliquid | 经院拉丁语中指思之不见矛盾的存有者，与虚无相对。 | 西方哲学史.近代哲学 | 关联：esse；关联：matter | I-c b3 裁定（2026-12-29）；首见 clauberg | 2026-12-29 |
+| secondary matter | 与原始质料相对、已具具体广延形态的物体性基质。 | 西方哲学史.近代哲学 | 上位：matter；关联：esse | I-c b3 裁定（2026-12-29）；首见 clauberg | 2026-12-29 |
+| nearby world | 安全性条件所考量的、与实在世界足够相似的可能情形。 | 形而上学与认识论.认识论 | 关联：safety；上位：possible worlds semantics | I-c b3 裁定（2026-12-29）；首见 closure-epistemic | 2026-12-29 |
+| nearest world | 敏感性条件所取、与实在世界最相似而命题为假的情形。 | 形而上学与认识论.认识论 | 关联：sensitivity/safety conditions；上位：possible worlds semantics | I-c b3 裁定（2026-12-29）；首见 closure-epistemic | 2026-12-29 |
+| transmissivism | 主张知识可经由已知蕴涵由前提传至结论的闭合辩护立场。 | 形而上学与认识论.认识论 | 上位：Transmission；关联：closure principle | I-c b3 裁定（2026-12-29）；首见 closure-epistemic | 2026-12-29 |
+| closure failure | 已知前提而不知其明显蕴涵，使知识闭合原则在个案中不成立。 | 形而上学与认识论.认识论 | 关联：closure principle；关联：relevant alternatives | I-c b3 裁定（2026-12-29）；首见 closure-epistemic | 2026-12-29 |
+| ethical laws | 科恩以为源于一神教的普遍道德规范观念，构成伦理学的历史起点。 | 西方哲学史.现代哲学 | 关联：moral law；关联：Ethics | I-c b3 裁定（2026-12-29）；首见 cohen | 2026-12-29 |
+| infinitesimal method | 科恩据以批评当时微积分基础、并为科学认识奠基的哲学方法。 | 科学、逻辑与数学.数学哲学 | 关联：calculus；关联：a priori | I-c b3 裁定（2026-12-29）；首见 cohen | 2026-12-29 |
+| mathematical natural science | 科恩视为经验范型的、以数学结构表述自然的理论体系。 | 科学、逻辑与数学.一般科学哲学 | 关联：a priori；关联：transcendental idealism | I-c b3 裁定（2026-12-29）；首见 cohen | 2026-12-29 |
+| pure will | 科恩伦理学体系的核心能力，指不杂经验动机而立法自身的意志。 | 价值理论.规范伦理学 | 上位：pure reason；关联：moral law | I-c b3 裁定（2026-12-29）；首见 cohen | 2026-12-29 |
+| mutual commitment | 交际各方对彼此所持规范态度的相互承担，为规范观的核心结构。 | 形而上学与认识论.语言哲学 | 上位：common ground；关联：mutual knowledge | I-c b3 裁定（2026-12-29）；首见 common-ground-pragmatics | 2026-12-29 |
+| container view | 把共同基础视为命题或可能世界之集合、以言语行为限制该集合的立场。 | 形而上学与认识论.语言哲学 | 上位：common ground；关联：possible worlds semantics | I-c b3 裁定（2026-12-29）；首见 common-ground-pragmatics | 2026-12-29 |
+| unbounded common ground | 要求相互信念无限阶递推的强式共同基础观，为最受争议的一支。 | 形而上学与认识论.语言哲学 | 上位：common ground；关联：mutual knowledge | I-c b3 裁定（2026-12-29）；首见 common-ground-pragmatics | 2026-12-29 |
+| mentalist view | 把共同基础理解为知识或信念等心理状态之结构的立场。 | 形而上学与认识论.语言哲学 | 上位：common ground；关联：assertion | I-c b3 裁定（2026-12-29）；首见 common-ground-pragmatics | 2026-12-29 |
+| biologically plausible | 评断计算模型与神经实现相合程度的用语，联结主义多以此自许。 | 科学、逻辑与数学.认知科学哲学 | 关联：connectionism；关联：neural network | I-c b3 裁定（2026-12-29）；首见 computational-mind | 2026-12-29 |
+| internal neurophysiology | 伯奇窄内容论证中界定个体内部生理状态范围的用语。 | 形而上学与认识论.心灵哲学 | 关联：externalism；关联：Representation | I-c b3 裁定（2026-12-29）；首见 computational-mind | 2026-12-29 |
+| suppositional theory | 以暂时假定前件并据以判断后件来说明条件句意义的学说。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：conditional；关联：indicative conditionals | I-c b3 裁定（2026-12-29）；首见 conditionals | 2026-12-29 |
+| conditional judgements | 对若则式命题所作的接受或拒斥态度，由其可接受性所解释。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：conditional；关联：indicative conditionals | I-c b3 裁定（2026-12-29）；首见 conditionals | 2026-12-29 |
+| bare conditional | 克拉策所举不含情态算子、仅由前后件构成的条件句结构。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：conditional；关联：indicative conditionals | I-c b3 裁定（2026-12-29）；首见 conditionals | 2026-12-29 |
+| conditional proof | 自然演绎中由假定前件导出后件、从而获得条件句的推理规则。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：natural deduction；关联：conditional | I-c b3 裁定（2026-12-29）；首见 conditionals | 2026-12-29 |
+| phenomenological question | 探究某一动物若具意识则其主观经验如何、有何内容的问题。 | 形而上学与认识论.心灵哲学 | 关联：animal consciousness；关联：phenomenal character | I-c b3 裁定（2026-12-29）；首见 consciousness-animal | 2026-12-29 |
+| nonhuman animals | 人类以外具感知与行为能力的动物个体之统称，为意识研究的对象。 | 形而上学与认识论.心灵哲学 | 关联：animal consciousness；上位：organism | I-c b3 裁定（2026-12-29）；首见 consciousness-animal | 2026-12-29 |
+| cephalopod mollusks | 章鱼、乌贼与鱿鱼等具复杂神经系统的海洋无脊椎动物类群。 | 科学、逻辑与数学.生物哲学 | 关联：animal consciousness；关联：organism | I-c b3 裁定（2026-12-29）；首见 consciousness-animal | 2026-12-29 |
+| consciousness science | 二十一世纪兴起、以实验与理论并进研究意识的跨学科领域。 | 科学、逻辑与数学.认知科学哲学 | 关联：consciousness；关联：cognitive science | I-c b3 裁定（2026-12-29）；首见 consciousness-animal | 2026-12-29 |
+| wil properties | 吕康用以指对象看起来如何的性质，与感性性质相区别。 | 形而上学与认识论.心灵哲学 | 关联：sensory qualities；关联：phenomenal character | I-c b3 裁定（2026-12-29）；首见 consciousness-representational | 2026-12-29 |
+| topical framework | 中世纪论题篇传统中借论题定位从前件到后件之过渡的架构。 | 西方哲学史.中世纪哲学 | 关联：valid consequence | I-c b3 裁定（2026-12-29）；首见 consequence-medieval | 2026-12-29 |
+| enthymematic consequences | 需补入未明言前提方成有效三段论的推论式。 | 西方哲学史.中世纪哲学 | 关联：valid consequence；关联：enthymematic | I-c b3 裁定（2026-12-29）；首见 consequence-medieval | 2026-12-29 |
+| expected good | 规则被接受后依理性预期所生善的总量，为规则择取的评价标准之一。 | 价值理论.规范伦理学 | 关联：well-being；关联：Rule Consequentialism / rule-consequentialism | I-c b3 裁定（2026-12-29）；首见 consequentialism-rule | 2026-12-29 |
+| full rule-consequentialism | 仅以规则后果之善择取规则、并要求规则决定行为对错的严格形态。 | 价值理论.规范伦理学 | 上位：Rule Consequentialism / rule-consequentialism；关联：act-consequentialism | I-c b3 裁定（2026-12-29）；首见 consequentialism-rule | 2026-12-29 |
+| act-consequentialist criterion | 据行为所生之善是否少于其他可选方案判定行为对错的判准。 | 价值理论.规范伦理学 | 上位：act-consequentialism；关联：consequentialism | I-c b3 裁定（2026-12-29）；首见 consequentialism-rule | 2026-12-29 |
+| political morality | 罗尔斯式建构程序所产出的、适用于社会基本结构的规范整体。 | 价值理论.政治与社会哲学 | 关联：constructivism；关联：justice as fairness | I-c b3 裁定（2026-12-29）；首见 constructivism-political | 2026-12-29 |
+| harmless injustice | 反对意见所指：建构程序或容许不义而社会成员并不觉其害。 | 价值理论.政治与社会哲学 | 关联：constructivism；关联：justice as fairness | I-c b3 裁定（2026-12-29）；首见 constructivism-political | 2026-12-29 |
+| moral constructivism | 主张道德真理由某种程序性建构而非独立事实所确定的元伦理立场。 | 价值理论.元伦理学 | 上位：constructivism；关联：justice as fairness | I-c b3 裁定（2026-12-29）；首见 constructivism-political | 2026-12-29 |
+| social unity | 良好社会成员以共享价值调节根本政治分歧而达成的整合状态。 | 价值理论.政治与社会哲学 | 关联：justice as fairness；关联：political philosophy | I-c b3 裁定（2026-12-29）；首见 constructivism-political | 2026-12-29 |
+| properly ignored | 刘易斯注意力规则下，可被合理排除于考量范围的未实现可能性。 | 形而上学与认识论.认识论 | 关联：relevant alternatives；关联：skeptical hypothesis | I-c b3 裁定（2026-12-29）；首见 contextualism-epistemology | 2026-12-29 |
+| knowledge claims | 断言某人知某事的语句，其真值随归属语境而变。 | 形而上学与认识论.认识论 | 关联：knowledge attributions；关联：context | I-c b3 裁定（2026-12-29）；首见 contextualism-epistemology | 2026-12-29 |
+| contract law | 规制承诺与交换之成立及效力的法域，兼为法哲学检讨对象。 | 价值理论.法哲学 | 关联：obligation；关联：promises | I-c b3 裁定（2026-12-29）；首见 contract-law | 2026-12-29 |
+| contractual obligations | 合同当事人因缔结契约而相互负担的履行要求。 | 价值理论.法哲学 | 关联：obligation；关联：promises | I-c b3 裁定（2026-12-29）；首见 contract-law | 2026-12-29 |
+| promissory morality | 由许诺所生之道德义务构成的规范层，被用以说明合同的约束力。 | 价值理论.法哲学 | 关联：promises；关联：obligation | I-c b3 裁定（2026-12-29）；首见 contract-law | 2026-12-29 |
+| standard forms | 由一方预先拟定、供相对方概括接受的合同条款，其约束力存争议。 | 价值理论.法哲学 | 关联：promises；关联：obligation | I-c b3 裁定（2026-12-29）；首见 contract-law | 2026-12-29 |
+| lewisian convention | 在重复情境中因他人同样遵行而持续、且属纳什均衡的常规。 | 科学、逻辑与数学.社会科学哲学 | 上位：social conventions；关联：Nash equilibrium | I-c b3 裁定（2026-12-29）；首见 convention | 2026-12-29 |
+| expected payoff | 策略被选取后按概率加权的收益值，用于比较均衡的优劣。 | 科学、逻辑与数学.社会科学哲学 | 上位：payoff structure；关联：Nash equilibrium | I-c b3 裁定（2026-12-29）；首见 convention | 2026-12-29 |
+| equilibrium selection | 多重均衡并存时解释何者被实际采用的问题域。 | 科学、逻辑与数学.社会科学哲学 | 上位：equilibrium concept；关联：Nash equilibrium | I-c b3 裁定（2026-12-29）；首见 convention | 2026-12-29 |
+| counterfactual principles | 反事实条件句间被争论是否普遍成立的推理模式，如聚合与强化。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：counterfactual conditional；关联：strict conditional | I-c b3 裁定（2026-12-29）；首见 counterfactuals | 2026-12-29 |
+| infinite agglomeration | 同一前件对可数无穷多后件的分别蕴含可合并为对其合取的蕴含。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional；关联：strict conditional | I-c b3 裁定（2026-12-29）；首见 counterfactuals.debates | 2026-12-29 |
+| background facts | 使反事实判断成立所倚赖、却难以非循环地列举的伴随事实。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 关联：counterfactual conditional；关联：strict conditional | I-c b3 裁定（2026-12-29）；首见 counterfactuals | 2026-12-29 |
+| cultural claims | 少数群体向国家提出的豁免、协助、自治、承认与保存等诉求。 | 价值理论.政治与社会哲学 | 关联：cultural rights；关联：indigenous peoples | I-c b3 裁定（2026-12-29）；首见 culture | 2026-12-29 |
+| societal culture | 金里卡用以指覆盖公私全部活动领域、具共同制度与语言的世代文化。 | 价值理论.政治与社会哲学 | 关联：cultural rights；关联：indigenous peoples | I-c b3 裁定（2026-12-29）；首见 culture | 2026-12-29 |
+| indigenous communities | 先于国家建制而居其领土、保有独特制度与生活方式的群体。 | 价值理论.政治与社会哲学 | 关联：indigenous peoples；关联：cultural rights | I-c b3 裁定（2026-12-29）；首见 culture | 2026-12-29 |
+| cultural preservation rights | 使群体得以维系其语言、习俗与制度存续的集体性权利主张。 | 价值理论.政治与社会哲学 | 上位：cultural rights；关联：preservation | I-c b3 裁定（2026-12-29）；首见 culture | 2026-12-29 |
+| market exchange | 商品依价格在市场上转手、生产者与消费者互不直接消费其产品的交换形式。 | 价值理论.政治与社会哲学 | 关联：labor power；关联：surplus value | I-c b3 裁定（2026-12-29）；首见 capitalism | 2026-12-29 |
+| capital accumulation | 剩余价值再投入生产而使资本总额不断增殖的持续过程。 | 价值理论.政治与社会哲学 | 关联：surplus value；关联：labor power | I-c b3 裁定（2026-12-29）；首见 capitalism | 2026-12-29 |
+| economic freedom | 个人在不受他人强制的前提下处置自身劳动与财产的行动空间。 | 价值理论.政治与社会哲学 | 关联：Freedom；关联：private property | I-c b3 裁定（2026-12-29）；首见 capitalism | 2026-12-29 |
+| kairetic account | 斯特雷文斯以因果差异制造为核心的说明理论，主张剔除无关细节后抽象描述所保留者即解释力所在。 | 科学、逻辑与数学.一般科学哲学 | 上位：scientific explanation；关联：explanatory depth | I-c b3 裁定（2026-12-29）；首见 causal-explanation-science | 2026-12-29 |
+| causal entailment | 原因经由因果机制在律则支持下必然导致被解释项的推导关系。 | 科学、逻辑与数学.一般科学哲学 | 关联：entailment；关联：mechanistic explanation | I-c b3 裁定（2026-12-29）；首见 causal-explanation-science | 2026-12-29 |
+| equilibrium explanations | 不追溯具体因果路径、仅凭系统趋向平衡态即说明某结果何以出现的说明类型。 | 科学、逻辑与数学.一般科学哲学 | 上位：scientific explanation；关联：causal explanation | I-c b3 裁定（2026-12-29）；首见 causal-explanation-science | 2026-12-29 |
+| causal dependence | 一事件依反事实关系随另一事件的有无而发生或不发生的情形。 | 形而上学与认识论.形而上学 | 关联：counterfactual dependence；关联：counterfactual conditional | I-c b3 裁定（2026-12-29）；首见 causation-counterfactual | 2026-12-29 |
+| causal chain | 由实际事件按逐一因果依赖关系串联而成的有限序列。 | 形而上学与认识论.形而上学 | 关联：deviant causal chain；关联：counterfactual dependence | I-c b3 裁定（2026-12-29）；首见 causation-counterfactual | 2026-12-29 |
+| ceteris paribus laws | 在未受干扰的理想条件下成立、容许例外并限定适用领域的定律。 | 科学、逻辑与数学.一般科学哲学 | 关联：ceteris paribus；关联：special science laws | I-c b3 裁定（2026-12-29）；首见 ceteris-paribus | 2026-12-29 |
+| independent variables | 在比较性概括中取值可被研究者变动、其变化被认为引起另一量相应变化的因素。 | 科学、逻辑与数学.一般科学哲学 | 关联：intervention variable；关联：invariance | I-c b3 裁定（2026-12-29）；首见 ceteris-paribus | 2026-12-29 |
+| better best system | 把休谟式最佳系统论题加以比较级修正、将定律视为竞争性系统中最优者的主张。 | 科学、逻辑与数学.一般科学哲学 | 关联：special science laws；关联：stability theory | I-c b3 裁定（2026-12-29）；首见 ceteris-paribus | 2026-12-29 |
+| chimeric research | 以混合不同胚胎来源的细胞构造个体的研究活动及其伦理议题。 | 科学、逻辑与数学.医学哲学 | 关联：chimera(生物医学语境)；关联：stem cell research | I-c b3 裁定（2026-12-29）；首见 chimeras | 2026-12-29 |
+| borderline persons | 仅部分满足人格标准、其道德地位高低存争的个体。 | 价值理论.应用伦理学 | 关联：full moral status；关联：sentient beings | I-c b3 裁定（2026-12-29）；首见 chimeras | 2026-12-29 |
+| unequal consideration | 对道德地位较低的个体仍给予道德考量、但考量权重随地位分层的处理模型。 | 价值理论.应用伦理学 | 关联：full moral status；关联：moral status / moral standing | I-c b3 裁定（2026-12-29）；首见 chimeras | 2026-12-29 |
+| room operator | 在中文屋论证设想中按规则手册操作符号、被假设不谙中文的执行者。 | 形而上学与认识论.心灵哲学 | 关联：Chinese Room / Chinese Room argument；关联：virtual mind | I-c b3 裁定（2026-12-29）；首见 chinese-room | 2026-12-29 |
+| civil rights laws | 以禁止歧视并保障平等对待为内容的成文法律集合。 | 价值理论.法哲学 | 关联：civil rights；关联：equal protection | I-c b3 裁定（2026-12-29）；首见 civil-rights | 2026-12-29 |
+| conditional threats | 以若对方不遂其所愿即施加损害为内容的提议，用以改变对方的抉择。 | 价值理论.法哲学 | 关联：coercion；关联：coercive threats | I-c b3 裁定（2026-12-29）；首见 coercion | 2026-12-29 |
+| direct force | 直接作用于身体、使对象无从选择的物理强制方式。 | 价值理论.法哲学 | 关联：coercion；关联：violence | I-c b3 裁定（2026-12-29）；首见 coercion | 2026-12-29 |
+| reasonable rejectability | 一项安排若无法给出他人不能合理拒斥的理由，即不具正当性，此为审查国家强制的标准。 | 价值理论.法哲学 | 关联：reasonably reject；关联：state coercion | I-c b3 裁定（2026-12-29）；首见 coercion | 2026-12-29 |
+| equal moral status | 所有人类个体不论能力差异均享有同等分量的道德地位。 | 价值理论.应用伦理学 | 关联：full moral status；关联：impairment | I-c b3 裁定（2026-12-29）；首见 cognitive-disability | 2026-12-29 |
+| individual attributes | 个体自身具有、可作为道德地位归属依据的心理或生理特性。 | 价值理论.应用伦理学 | 关联：cognitive disability；关联：full moral status | I-c b3 裁定（2026-12-29）；首见 cognitive-disability | 2026-12-29 |
+| political domination | 一方以政治权力长期压制另一方、使其屈从的支配关系。 | 价值理论.政治与社会哲学 | 关联：domination；关联：colonialism | I-c b3 裁定（2026-12-29）；首见 colonialism | 2026-12-29 |
+| native peoples | 先于外来移入者定居于某地并保有自身制度的族群。 | 价值理论.政治与社会哲学 | 关联：indigenous peoples；关联：colonialism | I-c b3 裁定（2026-12-29）；首见 colonialism | 2026-12-29 |
+| relational obligation | 由个体与他人共处的社会关系本身所产生的义务，非出于自愿承诺。 | 价值理论.政治与社会哲学 | 关联：obligation；关联：common good | I-c b3 裁定（2026-12-29）；首见 common-good | 2026-12-29 |
+| occasion meaning | 表达式在特定语境中被说出时所表达的具体意义，与约定意义相对。 | 形而上学与认识论.语言哲学 | 关联：compositionality；关联：indexical | I-c b3 裁定（2026-12-29）；首见 compositionality | 2026-12-29 |
+| immediate constituents | 在句法推导中直接组合成更大表达式的下一层成分。 | 形而上学与认识论.语言哲学 | 关联：complex expressions；关联：direct compositionality | I-c b3 裁定（2026-12-29）；首见 compositionality | 2026-12-29 |
+| global compositionality | 整体表达式的意义由其结构与各层级成分（含复合成分）的意义共同决定的原则。 | 形而上学与认识论.语言哲学 | 上位：compositionality；关联：complex expressions | I-c b3 裁定（2026-12-29）；首见 compositionality | 2026-12-29 |
+| rule-to-rule compositionality | 为每一句法规则配置相应语义规则、使句法与语义同构的主张。 | 形而上学与认识论.语言哲学 | 上位：compositionality；关联：formal semantics | I-c b3 裁定（2026-12-29）；首见 compositionality | 2026-12-29 |
+| meaning representation | 以形式化结构记录语句意义的中间表示，供推理与生成使用。 | 科学、逻辑与数学.计算与信息哲学 | 关联：knowledge representation；关联：formal semantics | I-c b3 裁定（2026-12-29）；首见 computational-linguistics | 2026-12-29 |
+| plan recognition | 由观察到的行为推断行动者所图目标与计划的推理任务。 | 科学、逻辑与数学.计算与信息哲学 | 关联：artificial intelligence；关联：intentional stance | I-c b3 裁定（2026-12-29）；首见 computational-linguistics | 2026-12-29 |
+| statistical semantics | 以语料统计与分布信息推定词语意义的语义学路径。 | 科学、逻辑与数学.计算与信息哲学 | 上位：formal semantics；关联：machine learning | I-c b3 裁定（2026-12-29）；首见 computational-linguistics | 2026-12-29 |
+| dynamic programming | 把问题分解为重叠子问题、缓存已解结果以避免重复计算的算法范式。 | 科学、逻辑与数学.计算与信息哲学 | 关联：algorithm；关联：machine learning | I-c b3 裁定（2026-12-29）；首见 computational-linguistics | 2026-12-29 |
+| lexical concepts | 未被进一步分解、对应单一词汇项的初始概念。 | 形而上学与认识论.心灵哲学 | 上位：concept；关联：prototype theory | I-c b3 裁定（2026-12-29）；首见 concepts | 2026-12-29 |
+| prototype structure | 概念由典型样例的诸特征所组织、成员依相似程度归入的结构。 | 形而上学与认识论.心灵哲学 | 上位：prototype theory；关联：concept | I-c b3 裁定（2026-12-29）；首见 concepts | 2026-12-29 |
+| abilities view | 主张概念并非心理对象而是认知主体所具能力的立场。 | 形而上学与认识论.心灵哲学 | 关联：concept；关联：mental representation | I-c b3 裁定（2026-12-29）；首见 concepts | 2026-12-29 |
+| complex concepts | 由其他概念或更基本表征成分组合而成的概念。 | 形而上学与认识论.心灵哲学 | 上位：concept；关联：mental representation | I-c b3 裁定（2026-12-29）；首见 concepts | 2026-12-29 |
+| relevance confirmation | 证据对假说的支持取决于其使假说概率的增量而非终值的确认观。 | 科学、逻辑与数学.一般科学哲学 | 上位：confirmation theory；关联：bayesian confirmation | I-c b3 裁定（2026-12-29）；首见 confirmation | 2026-12-29 |
+| entailment condition | 若证据与背景知识逻辑蕴涵假说，则该证据确证该假说，属确证的充分条件式要求。 | 科学、逻辑与数学.一般科学哲学 | 关联：entailment；关联：confirmation theory | I-c b3 裁定（2026-12-29）；首见 confirmation | 2026-12-29 |
+| special consequence condition | 确证关系可传递至由被确证假说逻辑蕴涵的任何后承。 | 科学、逻辑与数学.一般科学哲学 | 关联：entailment；关联：confirmation theory | I-c b3 裁定（2026-12-29）；首见 confirmation | 2026-12-29 |
+| observation report | 记录直接观察所得、作为确证证据之基础的单称陈述。 | 科学、逻辑与数学.一般科学哲学 | 关联：observation；关联：confirmation theory | I-c b3 裁定（2026-12-29）；首见 confirmation | 2026-12-29 |
+| conscientia | 十七世纪拉丁语中兼指道德良知与心理意识的术语，后统一于意识义。 | 西方哲学史.近代哲学 | 关联：freedom of conscience；关联：consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-17th | 2026-12-29 |
+| virtual reflection | 思想自身内含的对思维主体的表征，无须另起二阶知觉，与单纯反思同指。 | 西方哲学史.近代哲学 | 关联：reflective act；关联：self-consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-17th | 2026-12-29 |
+| perceptual distinctness | 单子所具知觉在清晰程度上的差别，用来界定各实体相互区分的方式。 | 西方哲学史.近代哲学 | 关联：perception；关联：consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-17th | 2026-12-29 |
+| reflective thought | 以另一思想为对象、对其加以把握的二阶思维活动。 | 西方哲学史.近代哲学 | 关联：reflective act；关联：consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-17th | 2026-12-29 |
+| analytic tradition | 以语言分析与逻辑论证为主要方法的二十世纪英语哲学传统。 | 西方哲学史.现代哲学 | 关联：analytic philosophy；关联：phenomenology | I-c b3 裁定（2026-12-29）；首见 consciousness-intentionality | 2026-12-29 |
+| phenomenological tradition | 以对显现方式的描述为方法、上承胡塞尔与海德格尔的哲学传统。 | 西方哲学史.现代哲学 | 关联：phenomenology；关联：analytic philosophy | I-c b3 裁定（2026-12-29）；首见 consciousness-intentionality | 2026-12-29 |
+| unified consciousness | 在某一时刻诸经验同属一个主体、彼此通达的整体状态。 | 形而上学与认识论.心灵哲学 | 上位：unity thesis；关联：access unity | I-c b3 裁定（2026-12-29）；首见 consciousness-unity | 2026-12-29 |
+| two-stream model | 认为裂脑受试者同时拥有两条彼此独立、各自完整的意识流的解释模型。 | 形而上学与认识论.心灵哲学 | 关联：split brain；关联：unity thesis | I-c b3 裁定（2026-12-29）；首见 consciousness-unity | 2026-12-29 |
+| diachronic unity | 同一主体跨越时间而保持经验连贯的统合关系。 | 形而上学与认识论.心灵哲学 | 上位：unity thesis；关联：temporality | I-c b3 裁定（2026-12-29）；首见 consciousness-unity | 2026-12-29 |
+| focal attention | 注意集中于某一对象或内容、使其在意识中凸显的认知状态。 | 形而上学与认识论.心灵哲学 | 关联：attention；关联：access consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-unity | 2026-12-29 |
+| burkean conservatism | 以伯克为宗、对人类理性能力持审慎怀疑态度的保守主义支派。 | 价值理论.政治与社会哲学 | 上位：conservatism；关联：Enlightenment | I-c b3 裁定（2026-12-29）；首见 conservatism | 2026-12-29 |
+| glorious revolution | 一六八八年英国以不流血方式更替王位、确立议会主权的政治事件。 | 西方哲学史.近代哲学 | 关联：conservatism；关联：Enlightenment | I-c b3 裁定（2026-12-29）；首见 conservatism | 2026-12-29 |
+| revealing activity | 罗兰兹延展心灵论中身心与环境的交互活动，被认为即内容的显现过程。 | 形而上学与认识论.心灵哲学 | 关联：state-oriented extended mind；关联：mental representation | I-c b3 裁定（2026-12-29）；首见 content-externalism | 2026-12-29 |
+| etiological theory | 以性状被选择的历史而非当下功效来界定其功能的学说。 | 科学、逻辑与数学.生物哲学 | 关联：teleosemantics；关联：information | I-c b3 裁定（2026-12-29）；首见 content-teleological | 2026-12-29 |
+| future people | 尚未存在而将因当代人行为受到影响的后代个体。 | 价值理论.规范伦理学 | 关联：future generations；关联：obligation | I-c b3 裁定（2026-12-29）；首见 contractualism | 2026-12-29 |
+| reasonable rejection | 一项原则若他人有合理理由拒斥，则其不可作为共同行为依据的检验。 | 价值理论.规范伦理学 | 关联：reasonably reject；关联：impartiality | I-c b3 裁定（2026-12-29）；首见 contractualism | 2026-12-29 |
+| impartial reasons | 不偏向任何特定个人、对所有人同等有效的行动理由。 | 价值理论.规范伦理学 | 关联：impartiality；关联：contractualism | I-c b3 裁定（2026-12-29）；首见 contractualism | 2026-12-29 |
+| anthropic principle | 主张观测所得宇宙特征须与观测者存在条件相容的原则。 | 科学、逻辑与数学.物理科学哲学 | 上位：weak anthropic principle；关联：cosmological models | I-c b3 裁定（2026-12-29）；首见 cosmology-theology | 2026-12-29 |
+| physical cosmology | 以物理学理论与观测研究宇宙整体结构、起源与演化的学科。 | 科学、逻辑与数学.物理科学哲学 | 关联：cosmological models；关联：Big Bang | I-c b3 裁定（2026-12-29）；首见 cosmology-theology | 2026-12-29 |
+| special obligations | 因与特定他人的关系或承诺而生、相对于一般义务的加重义务。 | 价值理论.规范伦理学 | 关联：obligation；关联：patriotism | I-c b3 裁定（2026-12-29）；首见 cosmopolitanism | 2026-12-29 |
+| conservation thesis | 受造物的持续存在每一刻都依赖上帝维系活动的论题。 | 形而上学与认识论.宗教哲学 | 关联：continuous creation theory；关联：occasionalism | I-c b3 裁定（2026-12-29）；首见 creation-conservation | 2026-12-29 |
+| agent-patient theory | 以保全有受动对象而创造无，来区分创造与保全两种神圣活动的理论。 | 形而上学与认识论.宗教哲学 | 关联：continuous creation theory；关联：divine attributes | I-c b3 裁定（2026-12-29）；首见 creation-conservation | 2026-12-29 |
+| creative process | 产生新颖且具价值之成果的心理与行动历程。 | 价值理论.美学 | 上位：creativity；关联：divergent thinking | I-c b3 裁定（2026-12-29）；首见 creativity | 2026-12-29 |
+| creative product | 被视为新颖且具价值的观念、作品或制品。 | 价值理论.美学 | 上位：creativity；关联：aesthetic value | I-c b3 裁定（2026-12-29）；首见 creativity | 2026-12-29 |
+| value condition | 创造力定义中要求成果须具价值而非仅止于新异的条件。 | 价值理论.美学 | 关联：creativity；关联：aesthetic value | I-c b3 裁定（2026-12-29）；首见 creativity | 2026-12-29 |
+| cultural variants | 在人群间被模仿传递、可发生变异的文化单位。 | 科学、逻辑与数学.认知科学哲学 | 关联：cultural evolution；关联：social learning | I-c b3 裁定（2026-12-29）；首见 culture-cogsci | 2026-12-29 |
+| individual learning | 个体凭自身经验获得技能与知识、不经他人传递的学习方式。 | 科学、逻辑与数学.认知科学哲学 | 关联：social learning；关联：cultural evolution | I-c b3 裁定（2026-12-29）；首见 culture-cogsci | 2026-12-29 |
+| epistemic norms | 规定信念之形成与维持应如何才正当的规范。 | 形而上学与认识论.认识论 | 关联：epistemic；关联：cultural evolution | I-c b3 裁定（2026-12-29）；首见 culture-cogsci | 2026-12-29 |
+| human knowing | 库萨笔下人类以度量与比较把握对象、终不能穷尽其本质的认识活动。 | 西方哲学史.文艺复兴与宗教改革 | 关联：learned ignorance；关联：divine intellect | I-c b3 裁定（2026-12-29）；首见 cusanus | 2026-12-29 |
+| divine not-other | 库萨晚期以“非他者”指称上帝，谓其先于一切他异区分而规定万物。 | 西方哲学史.文艺复兴与宗教改革 | 关联：coincidence of opposites；关联：absolute maximum | I-c b3 裁定（2026-12-29）；首见 cusanus | 2026-12-29 |
+| created universe | 作为上帝摹本而被造、在时空中展开的有限宇宙总体。 | 西方哲学史.文艺复兴与宗教改革 | 关联：absolute maximum；关联：emanation | I-c b3 裁定（2026-12-29）；首见 cusanus | 2026-12-29 |
+| presuppositional account | 把范畴错误句的失当解释为句子所预设的存在或范畴前提未获满足的语义说明。 | 形而上学与认识论.语言哲学 | 关联：presupposition failure；关联：category mistake | I-c b3 裁定（2026-12-29）；首见 category-mistakes | 2026-12-29 |
+| contentlessness view | 主张范畴错误句有意义却不表达完整命题、因而缺乏内容的语义说明。 | 形而上学与认识论.语言哲学 | 关联：meaninglessness view；关联：truthvaluelessness view | I-c b3 裁定（2026-12-29）；首见 category-mistakes | 2026-12-29 |
+| syntactic approach | 以句法层面的选择限制被违反来判定范畴错误句失当的研究路线。 | 形而上学与认识论.语言哲学 | 关联：category mistake；关联：predication | I-c b3 裁定（2026-12-29）；首见 category-mistakes | 2026-12-29 |
+| copredication sentences | 同一指称对象同时承受分属不同语义范畴的谓词的句子。 | 形而上学与认识论.语言哲学 | 关联：predication；关联：category mistake | I-c b3 裁定（2026-12-29）；首见 category-mistakes | 2026-12-29 |
+| causal loops | 事件首尾相接、每一环节同时充当原因与结果的闭合因果链条。 | 形而上学与认识论.形而上学 | 上位：causal relation；关联：backward causation | I-c b3 裁定（2026-12-29）；首见 causation-backwards | 2026-12-29 |
+| forward causation | 原因在时间上先于结果、沿通常时间方向起作用的因果关系。 | 形而上学与认识论.形而上学 | 上位：causal relation；关联：backward causation | I-c b3 裁定（2026-12-29）；首见 causation-backwards | 2026-12-29 |
+| positive energy | 按通常时间方向描述时粒子所携带能量取正号的取值。 | 科学、逻辑与数学.物理科学哲学 | 关联：tachyon；关联：backward causation | I-c b3 裁定（2026-12-29）；首见 causation-backwards | 2026-12-29 |
+| negative energy | 按逆向时间方向描述时粒子所携带能量取负号的取值。 | 科学、逻辑与数学.物理科学哲学 | 关联：tachyon；关联：backward causation | I-c b3 裁定（2026-12-29）；首见 causation-backwards | 2026-12-29 |
+| causal effect | 因果模型中由对某一变量的干预所引起的另一变量的变化。 | 形而上学与认识论.形而上学 | 上位：causal relation；关联：causal modeling | I-c b3 裁定（2026-12-29）；首见 causation-mani | 2026-12-29 |
+| counterfactual formulation | 以反事实条件句陈述可操纵性理论核心主张的表述方式。 | 形而上学与认识论.形而上学 | 关联：interventionism；关联：counterfactual dependence | I-c b3 裁定（2026-12-29）；首见 causation-mani | 2026-12-29 |
+| direct cause | 不经中间环节即产生结果的变量或事件。 | 形而上学与认识论.形而上学 | 上位：causal relation；关联：causal modeling | I-c b3 裁定（2026-12-29）；首见 causation-mani | 2026-12-29 |
+| causal notions | 物理学与形而上学论争中用于指称原因、结果及其联系的概念群。 | 科学、逻辑与数学.物理科学哲学 | 上位：causal relation；关联：causal asymmetry | I-c b3 裁定（2026-12-29）；首见 causation-physics | 2026-12-29 |
+| final conditions | 物理系统在演化末端的完整状态规定，与初始条件相对而言。 | 科学、逻辑与数学.物理科学哲学 | 关联：initial condition；关联：causal asymmetry | I-c b3 裁定（2026-12-29）；首见 causation-physics | 2026-12-29 |
+| initial randomness assumption | 以初始条件彼此随机独立为前提、用于推导共同因原则的假定。 | 科学、逻辑与数学.物理科学哲学 | 关联：common cause；关联：causal asymmetry | I-c b3 裁定（2026-12-29）；首见 causation-physics | 2026-12-29 |
+| time step | 元胞自动机每次同步更新全部元胞状态所对应的一步离散时长。 | 科学、逻辑与数学.计算与信息哲学 | 上位：cellular automata；关联：computation | I-c b3 裁定（2026-12-29）；首见 cellular-automata | 2026-12-29 |
+| finite nature | 认为空间、时间及一切物理量在某个尺度上均为离散而有限的主张。 | 科学、逻辑与数学.计算与信息哲学 | 上位：cellular automata；关联：computation | I-c b3 裁定（2026-12-29）；首见 cellular-automata | 2026-12-29 |
+| han commentators | 汉代易学的注疏群体，以卦序重整与宇宙论解释推进《易经》的体系化。 | 哲学传统.中国哲学 | 上位：Book of Changes；关联：Neo-Confucianism | I-c b3 裁定（2026-12-29）；首见 chinese-change | 2026-12-29 |
+| chinese epistemology | 以中国经典文本为对象、考察知识、名实与知行关系的认识论研究领域。 | 哲学传统.中国哲学 | 关联：correct names；关联：zhi xing heyi | I-c b3 裁定（2026-12-29）；首见 chinese-epistemology | 2026-12-29 |
+| zhi | 中国古典认识论中指主体对对象的把握与辨识的单字，与表示践行的行相对而言。 | 哲学传统.中国哲学 | 关联：ming (name)；关联：liangzhi | I-c b3 裁定（2026-12-29）；首见 chinese-epistemology | 2026-12-29 |
+| christian orthodoxy | 基督教在帕特里帕时期由公会议与信条确立的正统教义边界。 | 形而上学与认识论.宗教哲学 | 上位：philosophical theology；关联：heresy | I-c b3 裁定（2026-12-29）；首见 christiantheology-philosophy | 2026-12-29 |
+| revealed truths | 神学据以出发、由神圣启示而非理性论证获得的真理。 | 形而上学与认识论.宗教哲学 | 关联：philosophical theology；关联：analytic theology | I-c b3 裁定（2026-12-29）；首见 christiantheology-philosophy | 2026-12-29 |
+| civil disobedients | 以公开、非暴力且出于良知的方式违反法律以抗议不义的人。 | 价值理论.政治与社会哲学 | 上位：civil disobedience；关联：conscientious objection | I-c b3 裁定（2026-12-29）；首见 civil-disobedience | 2026-12-29 |
+| political participation | 公民通过投票、结社、抗议等方式介入公共决策的活动。 | 价值理论.政治与社会哲学 | 关联：civil disobedience；关联：publicity | I-c b3 裁定（2026-12-29）；首见 civil-disobedience | 2026-12-29 |
+| property damage | 公民不服从争论中被用作衡量非暴力界限的财物损毁行为。 | 价值理论.政治与社会哲学 | 关联：civil disobedience；关联：publicity | I-c b3 裁定（2026-12-29）；首见 civil-disobedience | 2026-12-29 |
+| hunger strikes | 以拒食作为抗议与施压手段的非暴力行动形式。 | 价值理论.政治与社会哲学 | 关联：civil disobedience；关联：social movement | I-c b3 裁定（2026-12-29）；首见 civil-disobedience | 2026-12-29 |
+| climate science | 以地球气候系统的观测、模拟与预测为对象的科学研究领域。 | 科学、逻辑与数学.一般科学哲学 | 上位：climate system；关联：climate model | I-c b3 裁定（2026-12-29）；首见 climate-science | 2026-12-29 |
+| climate scientists | 从事气候系统研究与建模的专业研究者群体。 | 科学、逻辑与数学.一般科学哲学 | 上位：climate model；关联：observation | I-c b3 裁定（2026-12-29）；首见 climate-science | 2026-12-29 |
+| surface temperature | 地球表层大气与陆面、海面交界的温度测度，是气候观测的核心变量。 | 科学、逻辑与数学.一般科学哲学 | 上位：climate system；关联：observation | I-c b3 裁定（2026-12-29）；首见 climate-science | 2026-12-29 |
+| greenhouse gas | 吸收并再辐射长波辐射、从而使低层大气增温的气体。 | 科学、逻辑与数学.一般科学哲学 | 上位：climate system；关联：climate model | I-c b3 裁定（2026-12-29）；首见 climate-science | 2026-12-29 |
+| human thinking | 人类在推理、判断与问题解决中运用概念与信息的认知活动。 | 科学、逻辑与数学.认知科学哲学 | 关联：cognition；关联：cognitive science | I-c b3 裁定（2026-12-29）；首见 cognitive-science | 2026-12-29 |
+| residential segregation | 不同群体在城市居住空间上高度分离、形成同质社区的现象。 | 科学、逻辑与数学.社会科学哲学 | 关联：agent-based modeling；关联：simulation | I-c b3 裁定（2026-12-29）；首见 computational-philosophy | 2026-12-29 |
+| computational techniques | 计算哲学用以模拟、扩展哲学研究的形式化与仿真手段。 | 科学、逻辑与数学.计算与信息哲学 | 关联：agent-based modeling；关联：simulation | I-c b3 裁定（2026-12-29）；首见 computational-philosophy | 2026-12-29 |
+| cognitive diversity | 群体成员在信念、启发式与推理方式上的差异性分布。 | 科学、逻辑与数学.社会科学哲学 | 关联：social epistemology；关联：agent-based modeling | I-c b3 裁定（2026-12-29）；首见 computational-philosophy | 2026-12-29 |
+| digital computer | 以离散数字信号表示并处理数据的自动计算装置。 | 科学、逻辑与数学.计算与信息哲学 | 关联：analytical engine；关联：universal computation | I-c b3 裁定（2026-12-29）；首见 computing-history | 2026-12-29 |
+| evil action | 在恶的窄概念下被视为最应受谴责、并造成或容许重大伤害的行为。 | 价值理论.元伦理学 | 关联：evil-making properties；关联：evil personhood | I-c b3 裁定（2026-12-29）；首见 concept-evil | 2026-12-29 |
+| evil character | 以品格或品性为恶之所在、而非仅以行为判定恶的解释进路。 | 价值理论.元伦理学 | 关联：evil personhood；关联：character | I-c b3 裁定（2026-12-29）；首见 concept-evil | 2026-12-29 |
+| evil feelings | 以情感或态度为致恶属性的解释进路所指的感受状态。 | 价值理论.元伦理学 | 关联：evil-making properties；关联：moral psychology | I-c b3 裁定（2026-12-29）；首见 concept-evil | 2026-12-29 |
+| regularity accounts | 主张恶人按常规或习惯方式拥有致恶属性的说明。 | 价值理论.元伦理学 | 关联：evil personhood；关联：evil-making properties | I-c b3 裁定（2026-12-29）；首见 concept-evil | 2026-12-29 |
+| training set | 机器学习中用于调整权重、供网络学习的一组样例。 | 科学、逻辑与数学.计算与信息哲学 | 上位：connectionism；关联：neural network | I-c b3 裁定（2026-12-29）；首见 connectionism | 2026-12-29 |
+| symbolic processing | 以显式符号结构与规则操作为核心的认知加工方式。 | 科学、逻辑与数学.认知科学哲学 | 关联：connectionism；关联：classicism | I-c b3 裁定（2026-12-29）；首见 connectionism | 2026-12-29 |
+| prefrontal cortex | 大脑额叶前部、参与注意、决策与自我监控的皮层区域。 | 科学、逻辑与数学.认知科学哲学 | 关联：attention；关联：phenomenal consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-neuroscience | 2026-12-29 |
+| generic consciousness | 关于某一状态是否有意识而非其内容为何的说明层面。 | 形而上学与认识论.心灵哲学 | 上位：consciousness；关联：phenomenal consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-neuroscience | 2026-12-29 |
+| specific consciousness | 关于有意识状态的内容为何的说明层面。 | 形而上学与认识论.心灵哲学 | 上位：consciousness；关联：phenomenal consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-neuroscience | 2026-12-29 |
+| ventral stream | 视觉皮层中沿腹侧延伸、负责物体识别与性状表征的通路。 | 科学、逻辑与数学.认知科学哲学 | 关联：attention；关联：phenomenal consciousness | I-c b3 裁定（2026-12-29）；首见 consciousness-neuroscience | 2026-12-29 |
+| moral rightness | 行为在道德上得到正当许可或要求的性质。 | 价值理论.规范伦理学 | 关联：consequentialism；关联：value | I-c b3 裁定（2026-12-29）；首见 consequentialism | 2026-12-29 |
+| desire satisfaction | 欲望所指事态的实现，福利主义将其视为价值所在。 | 价值理论.价值论 | 关联：welfarism；关联：value | I-c b3 裁定（2026-12-29）；首见 consequentialism | 2026-12-29 |
+| fixed view | 主张宪法含义固定于制定或修正时点、不随社会变迁而变的解释立场。 | 价值理论.法哲学 | 上位：constitutional interpretation；关联：originalism | I-c b3 裁定（2026-12-29）；首见 constitutionalism | 2026-12-29 |
+| living constitutionalism | 主张宪法含义应随社会条件与价值变迁而演进、反对固定于制定时点的解释理论。 | 价值理论.法哲学 | 上位：constitutional interpretation；关联：originalism | I-c b3 裁定（2026-12-29）；首见 constitutionalism | 2026-12-29 |
+| twin oscar | 孪生地球上与地球奥斯卡分子逐一相同、但所处环境不同的对应个体。 | 形而上学与认识论.语言哲学 | 上位：Twin Earth；关联：broad content | I-c b3 裁定（2026-12-29）；首见 content-narrow | 2026-12-29 |
+| mirror man | 大脑左右完全对称、因而可设想其两半各自产生相同心理状态的思想实验角色。 | 形而上学与认识论.语言哲学 | 关联：narrow content；关联：intrinsic property | I-c b3 裁定（2026-12-29）；首见 content-narrow | 2026-12-29 |
+| mapping conception | 以心理状态到可能世界命题的映射刻画窄内容的解释路线。 | 形而上学与认识论.语言哲学 | 上位：narrow content；关联：diagonal proposition | I-c b3 裁定（2026-12-29）；首见 content-narrow | 2026-12-29 |
+| contemporary social contract | 以反事实协议与证成问题为核心、区别于古典契约论的当代契约论形态。 | 价值理论.政治与社会哲学 | 上位：social contract；关联：contractarianism | I-c b3 裁定（2026-12-29）；首见 contractarianism-contemporary | 2026-12-29 |
+| deliberative model | 契约论中以理性审议而非讨价还价来刻画各方达成一致的模型。 | 价值理论.政治与社会哲学 | 上位：social contract；关联：deliberation | I-c b3 裁定（2026-12-29）；首见 contractarianism-contemporary | 2026-12-29 |
+| counterfactual agreement | 未必实际发生、仅作为证成装置被设想的契约各方一致同意。 | 价值理论.政治与社会哲学 | 上位：social contract；关联：justificatory problem | I-c b3 裁定（2026-12-29）；首见 contractarianism-contemporary | 2026-12-29 |
+| created nature | 康威三层存在论中低于中间本性、由心灵与身体构成的被造层次。 | 西方哲学史.近代哲学 | 关联：middle nature；关联：third species | I-c b3 裁定（2026-12-29）；首见 conway | 2026-12-29 |
+| criminal proceedings | 刑事司法中由国家机关对被告提起追诉、要求其在法庭上作答的程序。 | 价值理论.法哲学 | 关联：mens rea；关联：actus reus | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
+| criminal liability | 行为人因实施符合构成要件的违法行为而应承担刑法上的不利后果。 | 价值理论.法哲学 | 关联：mens rea；关联：retributivism | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
+| curial view | 主张刑法的独特功能在于把疑犯传唤到法庭、令其对自身行为作出交代的说明。 | 价值理论.法哲学 | 关联：culpability；关联：retributivism | I-c b3 裁定（2026-12-29）；首见 criminal-law | 2026-12-29 |
+| curry-paradox lemma | 在特定理论中，若条件句同时满足同一律与收缩，则任一语句皆可导出的引理。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Curry's paradox；关联：contraction | I-c b3 裁定（2026-12-29）；首见 curry-paradox | 2026-12-29 |
+| troubling claim | 对每一理论，只要存在柯里语句即可导出矛盾结论的定理陈述。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Curry's paradox；关联：modus ponens | I-c b3 裁定（2026-12-29）；首见 curry-paradox | 2026-12-29 |
+| weakly contraction-free | 既允许带假设的肯定前件、又拒绝条件证明的条件句回应路线。 | 科学、逻辑与数学.逻辑学与逻辑哲学 | 上位：Curry's paradox；关联：contraction | I-c b3 裁定（2026-12-29）；首见 curry-paradox | 2026-12-29 |
+| agency theory | 以能动者的干预与操控能力来解释因果关系的理论进路。 | 形而上学与认识论.形而上学 | 上位：causal relation；关联：interventionism | I-c b3 裁定（2026-12-29）；首见 causation-mani.early-agency | 2026-12-29 |

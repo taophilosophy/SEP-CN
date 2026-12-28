@@ -1,0 +1,36 @@
+slug	title	source_words	candidates	queue	adjudicated	new_registered	deferred	missing_concept	from_supplement	status	evidence
+capitalism	资本主义 Capitalism (Chiara Cordelli)	18806	3050	12	9	3	3	0	否	部分	学理性论证（马克思、弗里德曼、托马西三条线索）；首见 en/c/capitalism.md:23、25、99、109
+causal-explanation-science	科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)	14196	1945	12	5	3	7	0	否	部分	科学哲学通行（Strevens 凯瑞梯克说明、Sober 均衡说明）；首见 en/c/causal-explanation-science.md:35、47
+causation-counterfactual	因果反事实理论 Counterfactual Theories of Causation (Peter Menzies、Helen Beebee)	17047	2228	12	7	2	5	0	否	部分	刘易斯反事实理论通行；查证 2026-12-29（Exa 见王一奇《因果关系及其反事实考量》、吴小安 2019 用“因果依赖性”）；首见 en/c/causation-counterfactual.md:74
+causation-metaphysics	形而上学中的因果关系 The Metaphysics of Causation (J. Dmitri Gallow)	17599	1666	12	11	0	1	0	是（1 条）	部分	四格术语（Causation／Influence×Token／Type）自设，余项为图注与例证；首见 en/c/causation-metaphysics.md:20
+ceteris-paribus	其他条件不变律 Ceteris Paribus Laws (Alexander Reutlinger、Gerhard Schurz、Andreas Hüttemann、Siegfried Jaag)	24402	2862	12	8	3	4	0	否	部分	科学哲学通行（cp-laws、Better Best Systems）；查证 2026-12-29（Exa 见 Backmann & Reutlinger 2014 篇名）；首见 en/c/ceteris-paribus.md:20、176
+chimeras	人类/非人类嵌合体 Human/Non-Human Chimeras (Robert Streiffer)	17371	2854	12	10	3	2	0	否	部分	生命伦理学（DeGrazia 道德地位分层）；查证 2026-12-29（Exa 见肖妤 2022《中国医学伦理学》、刘星 2023）；首见 en/c/chimeras.md:23、99
+chinese-metaphysics	中国哲学中的形而上学 Metaphysics in Chinese Philosophy (Franklin Perkins)	14246	1955	11	8	0	3	0	否	完成	原文音义配对具见（wu 無、vital energy＝qi）；余项为人物与朝代；首见 en/c/chinese-metaphysics.md:56、106
+chinese-room	中文房间论证 The Chinese Room Argument (David Cole)	23423	4240	12	10	1	2	0	否	部分	Cole 分类的中文屋回应族；库内已有 robot／systems reply；查证 2026-12-29（据原文 2.2 节与 4 节）；首见 en/c/chinese-room.md:9、101、177
+civil-rights	公民权利 Civil Rights (Robin L. West)	15491	2639	12	9	1	3	0	否	部分	美国宪法学（民权法与反歧视法）；法律名按作品行；首见 en/c/civil-rights.md:7、25
+coercion	强制 Coercion (Scott Anderson)	27016	4231	12	11	3	1	0	是（1 条）	部分	Nozick 强制分析（conditional threat／direct force）；Lister 的可合理拒斥标准；首见 en/c/coercion.md:114、116、353
+cognitive-disability	认知障碍与道德地位 Cognitive Disability and Moral Status (David Wasserman、Adrienne Asch、Jeffrey Blustein、Daniel Putnam)	15147	2151	12	5	2	7	0	否	部分	生命伦理学（道德地位根据之争）；首见 en/c/cognitive-disability.md:57、69
+colonialism	殖民主义 Colonialism (Margaret Kohn、Kavita Reddy)	8643	2097	6	5	2	1	0	否	完成	政治哲学（政治支配与原住民族）；余项为人名与书名残片；首见 en/c/colonialism.md:17、21
+common-good	共同善 The Common Good (Waheed Hussain、Margaret Kohn)	16309	2243	12	5	2	7	0	否	部分	政治哲学（政治道德与关系性义务）；首见 en/c/common-good.md:7、19
+compositionality	组合性 Compositionality (Bryan Pickel、Zoltán Gendler Szabó)	19669	1928	12	9	4	3	0	否	部分	形式语义学（occasion／standing meaning、直接成分、组合性原则族）；首见 en/c/compositionality.md:35、53、145、191
+computational-linguistics	计算语言学 Computational Linguistics (Lenhart Schubert)	46597	11301	12	5	4	7	0	否	部分	计算语言学（意义表示、规划识别、统计语义学）；算法名按通行；首见 en/c/computational-linguistics.md:158、448、703
+comte	奥古斯特·孔德 Auguste Comte (Michel Bourdeau)	13171	1711	6	5	0	1	0	否	完成	孔德研究；书名已有库内键，本片仅人名与机构；首见 en/c/comte.md:9、31
+concept-emotion-india	古典印度哲学中的情感概念 The Concept of Emotion in Classical Indian Philosophy (Joerg Tuske)	9510	999	12	9	0	3	0	否	部分	梵文转写缺变音符者与库内键折叠同指（puruṣa／prakṛti／vijñāna／ātman／kleśa）；首见 en/c/concept-emotion-india.md:21
+concepts	概念 Concepts (Eric Margolis、Stephen Laurence)	15784	2282	12	9	4	3	0	否	部分	概念理论（词汇／复合概念、原型结构、能力观）；首见 en/c/concepts.md:29、61、79
+confirmation	确证 Confirmation (Vincenzo Crupi)	19449	2409	12	10	4	2	0	否	部分	确证理论（Hempel 两条件与贝叶斯相关性确证）；首见 en/c/confirmation.md:118、122、316
+conscience	良心 Conscience (Alberto Giubilini)	10439	1572	3	2	0	1	0	否	完成	良心研究；人名 John Paul II 已收录；余项泛称；首见 en/c/conscience.md
+consciousness-17th	17 世纪的意识理论 Seventeenth-Century Theories of Consciousness (Larry M. Jorgensen)	15617	1468	11	10	4	1	0	否	完成	十七世纪意识理论（conscientia 双义、Arnauld 虚拟反思、莱布尼茨知觉清晰性）；首见 en/c/consciousness-17th.md:11、73、352
+consciousness-intentionality	意识与意向性 Consciousness and Intentionality (Charles Siewert)	29601	5690	12	10	2	2	0	是（3 条）	部分	心灵哲学（分析／现象学传统、非工具性价值）；首见 en/c/consciousness-intentionality.md:9
+consciousness-unity	意识的统一性 The Unity of Consciousness (Farid Masrour、Andrew Brook、Paul Raymont)	19272	2243	12	6	4	6	0	否	部分	意识统一性研究（统一意识、双流模型、历时统一、焦点注意）；首见 en/c/consciousness-unity.md:176、184
+conservatism	保守主义 Conservatism (Andy Hamilton)	21364	3825	12	10	2	2	0	否	部分	保守主义研究（伯克式支派、光荣革命背景）；首见 en/c/conservatism.md:35、43
+content-externalism	心灵外在主义 Externalism About the Mind (Mark Rowlands、Joe Lau、Max Deutsch)	11644	1565	9	5	1	4	0	否	完成	延展心灵（Rowlands 揭示活动）；余项泛称；首见 en/c/content-externalism.md:19、119
+content-teleological	心理内容的目的论 Teleological Theories of Mental Content (Peter Schulte、Karen Neander)	20876	2507	12	9	1	3	0	否	部分	目的论语义学（发生论功能理论）；首见 en/c/content-teleological.md:39
+contractarianism	自利契约论 Contractarianism (Ann Cudd、Seena Eftekhari)	6733	1164	5	1	0	4	0	否	完成	自利契约论；书目原有 verify 行重复（tuistic preferences）；首见 en/c/contractarianism.md
+contractualism	非自利契约论 Contractualism (Elizabeth Ashford、Tim Mulgan)	16900	2476	12	8	3	4	0	否	部分	非自利契约论（未来人民、合理拒斥、斯坎伦式）；首见 en/c/contractualism.md:282
+cosmology-theology	宇宙学与神学 Cosmology and Theology (Hans Halvorson、Helge Kragh)	11723	2091	12	6	2	6	0	否	部分	宇宙学与神学（人择原理、物理宇宙学、物理末世论）；首见 en/c/cosmology-theology.md
+cosmopolitanism	世界主义 Cosmopolitanism (Pauline Kleingeld、Eric Brown)	11036	1861	5	1	1	4	0	否	完成	世界主义（特殊义务之争）；首见 en/c/cosmopolitanism.md
+creation-conservation	创造与保全 Creation and Conservation (David Vander Laan)	6083	795	7	5	2	2	0	否	完成	创造与保全（保全论题、施动者—受动者理论）；首见 en/c/creation-conservation.md:19、134
+creativity	创造力 Creativity (Elliot Samuel Paul、Dustin Stokes)	28526	4284	12	5	3	7	0	否	部分	创造力哲学（过程／产品三分与价值条件）；首见 en/c/creativity.md:9、33
+croce	贝内代托·克罗齐 Benedetto Croce (Richard Bellamy、Gary Kemp)	15536	2563	10	8	0	2	0	否	完成	克罗齐研究；斯帕文塔兄弟为关键师承；首见 en/c/croce.md
+culture-cogsci	文化与认知科学 Culture and Cognitive Science (Daniel Kelly、Andreas De Block)	29524	3872	12	5	3	7	0	否	部分	文化演化与认知科学（文化变体、个体学习、认知规范）；首见 en/c/culture-cogsci.md:91
+cusanus	库萨的尼古拉 Cusanus, Nicolaus [Nicolas of Cusa] (Clyde Lee Miller)	16020	1967	12	6	3	6	0	否	部分	库萨研究（非他者、受造宇宙、人的认识）；首见 en/c/cusanus.md:159

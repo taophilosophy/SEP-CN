@@ -174,3 +174,11 @@
 
 - 重扫中发现三源差 >1% 无解释、概念 D3／空壳、人名终态下降等，按 §8 停止条件停手回 073-A 或请用户裁。
 - 重扫后 §9 波完成判据仍适用；未闭合不得宣称波完成。
+
+## 12 I-c 恢复批 b3（2026-12-29）
+
+- 触发：C-18 重建使 TBX 变动，2026-12-10 钉失效；用户 2026-12-28“复核后全量推进，最多5个子代理”批准恢复。重钉见 `results/az/p0-preflight-2026-12-28.md`；harvest 缓存已重建（`sep termbase harvest --letter c`，240 文件）。
+- 切片：c 波剩余 148 件按队列负载切 5 片（25／27／29／35／32 件），只读裁定；产出归档 `results/az/c/slices/b3/`，合并台账 `adjudication-b3.tsv`（1,450 行）与 `concepts-b3.tsv`（322 行）。
+- 写库：单线程 322 条全部成功（`sep termbase add`），TBX 10,593→**10,915**；概念层 +322 行；`write-apply-b3-2026-12-29.log`。
+- 撞形：relations ① 265→**275** 组（+10），逐组规范句落 TBX；`d3-collisions.tsv`／`d3-cases.md` 275 行；`d7_closure` D3_EXPECTED=275；`term_collision_notes` 基线 590 行（豁免 391／改定 44／处置 137／残余并键 18）、未留痕 0。
+- 状态：`checkpoint.json` = `b3-partial`；c.tsv 83 完成／88 部分。**未闭合**：88 件队列达 cap 而候选有余，须再开回扫；verify 24／merge_request 26／人名 12／疑似撞形 20+ 见 `i-c-b3-report-2026-12-29.md` §6。

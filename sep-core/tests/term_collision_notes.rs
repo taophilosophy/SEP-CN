@@ -343,11 +343,11 @@ fn real_repo_collision_notes_oracle() {
     let pers = fs::read_to_string(root.join("zh/ren-ming-biao.md")).expect("读 zh/ren-ming-biao.md 失败");
     let analysis = analyze(&term, &pers);
 
-    // 2026-12-28 实测基线（D3 中文译名主形口径 265 组重建并落 TBX）：撞形记录行 579；豁免 383／改定 44／处置 134／残余并键 18。
-    assert_eq!(analysis.rows, 579, "撞形记录行应与实测基线 579 一致");
-    assert_eq!(analysis.kind_count("豁免"), 383, "句式分布：豁免");
+    // 2026-12-29 实测基线（I-c b3 写库 322 条＋10 组新撞形规范句）：撞形记录行 590；豁免 391／改定 44／处置 137／残余并键 18。
+    assert_eq!(analysis.rows, 590, "撞形记录行应与实测基线 590 一致");
+    assert_eq!(analysis.kind_count("豁免"), 391, "句式分布：豁免");
     assert_eq!(analysis.kind_count("改定"), 44, "句式分布：改定");
-    assert_eq!(analysis.kind_count("处置"), 134, "句式分布：处置");
+    assert_eq!(analysis.kind_count("处置"), 137, "句式分布：处置");
     assert_eq!(analysis.kind_count("残余并键"), 18, "句式分布：残余并键");
     assert_eq!(
         analysis.kinds.values().sum::<usize>(),

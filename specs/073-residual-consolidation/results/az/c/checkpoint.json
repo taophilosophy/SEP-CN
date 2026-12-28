@@ -1,7 +1,7 @@
 {
   "section": "c",
-  "status": "b2-complete",
-  "at": "2026-12-10",
+  "status": "b3-partial",
+  "at": "2026-12-29",
   "baseline": {
     "head": "1ca9f66c9",
     "head_note": "I0 重钉 de9616392；后续并行 CI action ed63e0ff5 与 I-c 试点提交；内容树仅 TBX 因本轮 3 条写入前进",
@@ -311,16 +311,38 @@
     "adjudication": "results/az/c/adjudication-b2.tsv"
   },
   "b3": {
-    "slugs": [
-      "chaos"
-    ],
-    "terms": 12,
-    "grades": {
-      "A_direct": 12
+    "slices": 5,
+    "slugs": 148,
+    "adjudicated_rows": 1450,
+    "registered": 322,
+    "concepts": 322,
+    "exits": {
+      "registered": 322,
+      "deferred": 643,
+      "reject_fragment": 265,
+      "reject_trunc": 81,
+      "person_line": 60,
+      "work_line": 25,
+      "verify": 24,
+      "merge_request": 26
     },
-    "concept_rows": 12,
-    "manifest": "tasks/manifests/2026-12-09-azc-b3.json",
-    "adjudication": "results/az/c/adjudication-b3.tsv"
+    "applied": "results/az/c/write-apply-b3-2026-12-29.log",
+    "tbx_entries_after": 10915,
+    "collision_groups_after": 275,
+    "d7_expected": 275,
+    "collision_notes_baseline": {
+      "rows": 590,
+      "exempt": 391,
+      "revised": 44,
+      "disposition": 137,
+      "residual_merge": 18,
+      "untraced": 0
+    },
+    "wave_status": {
+      "complete": 83,
+      "partial": 88
+    },
+    "next": "剩余\"部分\"88 件（队列达 cap 有余量）与 verify／merge_request 收尾；c 波闭合须队列穷尽或逐条 deferred 计数"
   },
   "b4": {
     "slugs": [
@@ -598,5 +620,15 @@
       ],
       "terms": 54
     }
+  },
+  "repin": {
+    "head": "486acbad",
+    "terms_sha256": "ca8fa791…",
+    "persons_sha256": "80be315d…",
+    "pool_sha256": "df25cd1a…",
+    "en_tree": "fb662fe…",
+    "html_tree": "d79aff0…",
+    "entries": 1877,
+    "rustc": "1.101.0"
   }
 }

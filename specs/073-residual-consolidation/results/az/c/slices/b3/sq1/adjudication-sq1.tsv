@@ -1,0 +1,119 @@
+slug	key	type	freq	grade	translation	basis	exit
+carnap	formation rules	phrase	9	A_direct	形成规则	逻辑句法用语：规定合式公式如何由词汇生成，与变形规则对举；en/c/carnap.aufbau.md:40 与 carnap.md:25 语境核；首见 carnap.aufbau	registered
+carnap	simple type theory	phrase	9	A_direct	简单类型论	个体与属性关系分层、不再对层内性质分阶的逻辑系统；库内 Type Theory＝类型论 为上位；en/c/carnap.aufbau.md:40、carnap.semantics.md:52 语境核；首见 carnap.aufbau	registered
+carnap	structural content	quoted	16	A_direct	结构内容	科学陈述中仅由形式结构确定、不由个别对象或经验素材确定的那部分；en/c/carnap.aufbau.md:13、carnap.reconstruct-sci-theories.md:298 语境核；首见 carnap.aufbau	registered
+carnap	conceptual engineering	phrase	12	A_direct	概念工程	以设计、改良或替换概念与语言框架为哲学任务；原文引号内用语见 carnap.md:15、carnap.methodology.md:9、carnap.tolerance-metaphysics.md:81；首见 carnap	registered
+chinese-phil-medicine	daode jing	italic	7	C_deferred		库内已有 Daodejing / Tao Te Ching＝《道德经》，本键仅拼音异写；申请并键、本片不重复入册；首见 chinese-phil-medicine	verify
+chinese-phil-medicine	materia medica	person	7	C_deferred		库内已有 bencao＝本草（materia medica），同指；原文 en/c/chinese-phil-medicine.md:19 本草括注；申请并键、本片不重复入册；首见 chinese-phil-medicine	verify
+chinese-phil-medicine	pulling book	person	5	W_work	《引书》	张家山汉简医书书名，en/c/chinese-phil-medicine.md:101 括注 Yin shu 引書；工作行、不入术语；首见 chinese-phil-medicine	work_line
+chinese-phil-medicine	life yang sheng	phrase	9	C_deferred		养生条已登记（nurturing life、yang sheng），本键为原文斜体片段的截断拼接；首见 chinese-phil-medicine	reject_fragment
+chinese-social-political	superior people	phrase	14	C_deferred		库内已有 junzi 与 superior man；本键为复数泛称，与本篇君子之德语境同指；申请并键、本片不重复入册；首见 chinese-social-political	verify
+chinese-social-political	mencius	italic	12	C_deferred		库内已有 Mencius / Mengzi＝《孟子》（书名条），本键为斜体书名的键形异写；申请并键、本片不重复入册；首见 chinese-social-political	verify
+chinese-social-political	lord shang	person	10	W_work	《商君书》	原文斜体 Book of Lord Shang 的截断，指《商君书》而非商鞅本人；工作行、不入术语；首见 chinese-social-political	work_line
+chinese-social-political	warring states	person	18	C_deferred		时代名而非人名，且本篇与 chinese-phil-medicine 同形，属断代泛称；首见 chinese-social-political	deferred
+church	slingshot argument	phrase	2	B_check	弹弓论证	丘奇证明句子所指只能是真值而非命题的一组论证统称；核证 2026-12-29（张鑫毅《弗雷格坍塌、弹弓论证与共指替换》，哲学分析 2015；SEP truth-values 附录）；en/c/church.md:245 语境核；首见 church	registered
+church	translation argument	phrase	2	A_direct	翻译论证	以译文与原文不可同义替换，反驳把言语行为对象限于句式或记号；en/c/church.md:285、church.supplementC.md:10 语境核；首见 church	registered
+church	individual concepts	phrase	7	A_direct	个体概念	确定个体的内涵实体，与确定真值的命题同属分层类型；en/c/church.md:401、church.supplementE.md:39 语境核；首见 church	registered
+church	ramified type theory	phrase	3	B_check	分支类型论	在每一类型内再按定义所涉总体分阶、以阻止语义悖论；核证 2026-12-29（杨睿之《分枝类型论与可构成集》北京大学逻辑学讲义；刘力恺《罗素的分支类型论》2021）；en/c/church.md:433 语境核；首见 church	registered
+collective-intentionality	intentional attitudes	phrase	20	A_direct	意向性态度	以命题或对象为内容、可为他者共有的心理状态总称；en/c/collective-intentionality.md:7 语境核；首见 collective-intentionality	registered
+collective-intentionality	individual ownership	person	15	A_direct	个体所有论题	关于意向性只归属于参与个体、每人只拥有自身意向性的主张；原文 Individual Ownership Claim 见 collective-intentionality.md:12；首见 collective-intentionality	registered
+collective-intentionality	group agency	phrase	5	B_check	群体能动性	群体作为单一能动者持有判断与意图并可承担责任的地位；核证 2026-12-29（List 与 Pettit, Group Agency, OUP 2011 原书；汉语文献另见“集体能动性”一系，取 group agency 直译“群体能动性”以与 collective agency 分列）；en/c/collective-intentionality.md:197 语境核；首见 collective-intentionality	registered
+collective-intentionality	joint activity	phrase	9	A_direct	联合活动	两个以上主体共同参与、彼此意向相互嵌套的协作过程；TBX 已有 joint action＝联合行动，本键强调活动而非单次行动；en/c/collective-intentionality.md:98 语境核；首见 collective-intentionality	registered
+collins	composition principle	person	12	A_direct	构成原则	整体的一切属性均为部分属性的合成、凡不合此式者非实在属性；原文 Clarke 的 Composition Principle 见 collins.md:101；首见 collins	registered
+collins	generical powers	phrase	7	B_check	属类能力	按种类归属而非按个体归属计量的能力，与个体能力相对；核证 2026-12-29（SEP collins 篇 Collins 对 Clarke 的反驳；汉语哲学术语无定型，取类属对举直译）；collins.md:155 语境核；首见 collins	registered
+collins	free thinking	person	9	A_direct	自由思想	主张理性运用不受教会或世俗权威约束地考察宗教意见；原文 A Discourse of Free-Thinking 见 collins.md:27、323；首见 collins	registered
+collins	emergent property	phrase	6	C_deferred		库内已有 emergent properties＝涌现属性，本键仅单数形；申请并键、本片不重复入册；首见 collins	verify
+comparative-cognition	causal reasoning	phrase	10	A_direct	因果推理	依据事件间因果联系而非仅凭联想做出推断的认知能力；en/c/comparative-cognition.md:27、7 语境核；首见 comparative-cognition	registered
+comparative-cognition	selection pressures	phrase	5	A_direct	选择压力	环境中使某些性状更易留存繁殖、从而塑造演化方向的条件；en/c/comparative-cognition.md:19、21 语境核；首见 comparative-cognition	registered
+comparative-cognition	complex cognition	quoted	12	A_direct	复杂认知	涵盖情节记忆、未来规划与想象等较高阶整合能力的类别；原文引号内用语见 comparative-cognition.md:27；首见 comparative-cognition	registered
+comparative-cognition	animal minds	phrase	9	A_direct	动物心智	非人动物所具有的知觉、情绪与推理等心理生活总体；en/c/comparative-cognition.md:51 语境核；首见 comparative-cognition	registered
+computation-physicalsystems	mathematical ctt	person	27	A_direct	数学丘奇-图灵论题	把直观可计算性等同于递归性或λ可定义性、依据偏于逻辑与数学的论题；库内 modest physical ctt 与 bold physical ctt 为同族；en/c/computation-physicalsystems.md:252 语境核；首见 computation-physicalsystems	registered
+computation-physicalsystems	effective procedure	phrase	9	B_check	能行程序	由有限条明确指令构成、无需洞见即可逐步执行并得出结果的步骤序列；核证 2026-12-29（台湾数学名词对照表 effective calculability＝能行可计算性、effectiveness＝能行性）；en/c/computation-physicalsystems.md:252 语境核；首见 computation-physicalsystems	registered
+computation-physicalsystems	cellular automaton	phrase	8	B_check	元胞自动机	由规则统一更新的离散格胞阵列，每格胞按邻域状态取有限值之一；核证 2026-12-29（《自动化科学技术名词》第二版 04.0464 元胞自动机 cellular automata）；en/c/computation-physicalsystems.md:232 语境核；首见 computation-physicalsystems	registered
+computation-physicalsystems	physical ctt	person	55	C_deferred		库内已有 physical Church-Turing thesis＝物理丘奇-图灵论题，本键为缩写形；申请并键、本片不重复入册；首见 computation-physicalsystems	verify
+computing-responsibility	computer technologies	phrase	29	C_deferred		泛称，无定义性；en/c/computing-responsibility.md:9 语境核；首见 computing-responsibility	reject_fragment
+computing-responsibility	human agents	phrase	12	C_deferred		泛称主体范畴，非学科术语；en/c/computing-responsibility.md:7 语境核；首见 computing-responsibility	deferred
+computing-responsibility	human control	phrase	8	C_deferred		泛称，与已登记 meaningful human control＝有意义的人类控制 分属不同层；en/c/computing-responsibility.md:87 语境核；首见 computing-responsibility	deferred
+computing-responsibility	computer practitioners	phrase	7	C_deferred		职业泛称，非术语；en/c/computing-responsibility.md:119 语境核；首见 computing-responsibility	deferred
+concept-religion	religio	italic	6	B_check	religio	西塞罗式拉丁文宗教名，本文用作还原宗教概念的语言史起点；核证 2026-12-29（西塞罗 De natura deorum 通行校译本 religio 不译；汉语学界作音义并示“虔诚／敬拜”）；en/c/concept-religion.md:1 语境核；首见 concept-religion	registered
+concept-religion	supreme deity	phrase	6	A_direct	至上神	单一且居最高位的拟人神性，作为有神论宗教的必要标志之一；en/c/concept-religion.md:21 语境核；首见 concept-religion	registered
+concept-religion	defining property	phrase	5	C_deferred		分析式短语，随所谈理论而变；en/c/concept-religion.md:55 语境核；首见 concept-religion	reject_fragment
+concept-religion	threshold number	quoted	5	C_deferred		原文对比例阈值的临时称法（call this the “threshold number”），非术语；en/c/concept-religion.md:100 语境核；首见 concept-religion	reject_fragment
+condemnation	condemned articles	phrase	5	A_direct	被谴责命题	1277 年巴黎谴责所禁的 219 条神学与哲学命题；en/c/condemnation.md:17、27 语境核；TBX 已有 censured propositions＝被谴责命题，本键指条目集合；首见 condemnation	registered
+condemnation	tempier’s condemnation	phrase	19	C_deferred		专名化的历史事件描述，非术语；en/c/condemnation.md:7 语境核；首见 condemnation	reject_fragment
+condemnation	flumen aquae vivae	italic	5	W_work	《生命之水之河》	1277 年 4 月 28 日教皇通谕的拉丁文篇名；工作行、不入术语；首见 condemnation	work_line
+condemnation	collectio errorum	italic	5	W_work	《谬误汇编》	十三世纪汇编的谴责命题集名；工作行、不入术语；首见 condemnation	work_line
+confucian-gender	nujie	italic	9	C_deferred		库内已有 Nüjie＝《女诫》，本键仅变音符号省略；申请并键、本片不重复入册；首见 confucian-gender	verify
+confucian-gender	lienu	foreign	7	C_deferred		库内已有 Lienü Zhuan＝《列女传》，本键为书名片段截断；申请并键、本片不重复入册；首见 confucian-gender	verify
+confucian-gender	gender	quoted	9	C_deferred		库内已有 gender identity、gender equality 与 xingbie＝性别；本键为泛称且与 xingbie 撞形，交主代理核；首见 confucian-gender	verify
+confucian-gender	nusishu	foreign	5	W_work	《女四书》	明末汇编的女子训诫读本合称；工作行、不入术语；首见 confucian-gender	work_line
+conservation-biology	equilibrium model	phrase	14	B_check	平衡模型	麦克阿瑟与威尔逊的岛屿生物地理学平衡说，物种数与迁入率、绝灭率共同达稳定；核证 2026-12-29（《自动化科学技术名词》第二版 03.0208 均衡模型 equilibrium model 为他域同一英文形，此处取生态学通行“平衡模型”）；en/c/conservation-biology.md:161 语境核；首见 conservation-biology	registered
+conservation-biology	true surrogate	phrase	10	A_direct	真正代用指标	能可靠代表某地生物多样性内容、用于选址规划的可测特征；TBX 已有 surrogate＝替代物 为上位；en/c/conservation-biology.md:25、83 语境核；首见 conservation-biology	registered
+conservation-biology	multi-criteria analysis	phrase	8	A_direct	多准则分析	把多项评价标准合并为选址决策的常规决策方法；en/c/conservation-biology.md:231 语境核；首见 conservation-biology	registered
+conservation-biology	non-epistemic values	phrase	12	C_deferred		与已登记 epistemic value＝认知价值 对举的否定式复合，泛称；en/c/conservation-biology.md:276 语境核；首见 conservation-biology	deferred
+continuum-hypothesis	generic multiverse	italic	26	B_check	通用多宇宙	由集合论宇宙及其力迫扩张构成的全体，用于表述集合论真理的多元观；核证 2026-12-29（Koellner SEP 原文术语；汉语集合论以“多宇宙观”译 multiverse conception、“力迫”译 forcing、“类力迫”译 class forcing；generic multiverse 取直译“通用多宇宙”）；en/c/continuum-hypothesis.md:21、384 语境核；首见 continuum-hypothesis	registered
+continuum-hypothesis	set forcing	phrase	17	B_check	集合力迫	以集合大小的偏序集为条件的力迫扩张，与类力迫相对；核证 2026-12-29（汉语集合论文献通行“力迫”；set forcing 取“集合力迫”与 class forcing 对举）；en/c/continuum-hypothesis.md:178 语境核；首见 continuum-hypothesis	registered
+continuum-hypothesis	inner model	phrase	14	C_deferred		库内已有 inner models＝内模型，本键仅单数形；申请并键、本片不重复入册；首见 continuum-hypothesis	verify
+continuum-hypothesis	definability constraint	person	15	A_direct	可定义性约束	要求集合论真理观不得诉诸不可定义的量词全域的限制条件；en/c/continuum-hypothesis.md:109、384 语境核；首见 continuum-hypothesis	registered
+cugoano	war slavery	phrase	13	B_check	战俘奴役制	以战争捕获为正当化理由的奴役制度，库格诺反驳的主要靶标；核证 2026-12-29（大西洋史与非洲裔哲学文献通行 war slavery 作战俘奴役；汉语无单一审定名，取描述性定名并存疑）；en/c/cugoano.md:17 语境核；首见 cugoano	registered
+cugoano	mosaic bondage	phrase	8	A_direct	摩西律法下的奴役	《摩西律法》所容许、与美洲种族奴役性质不同的古代服侍制度；en/c/cugoano.md:111 语境核；首见 cugoano	registered
+cugoano	rights forfeiture	phrase	7	A_direct	权利丧失论	以犯罪或战败致丧失自然权利来为奴役辩护的论证；en/c/cugoano.md:77 语境核；首见 cugoano	registered
+cugoano	stolen goods	phrase	6	C_deferred		原文比喻用法（被买走的人即赃物），非术语；en/c/cugoano.md:47 语境核；首见 cugoano	reject_fragment
+cyrenaics	pathe	foreign	82	B_check	感受	昔勒尼派认识论核心词，指苦乐等当下直接经验到的自身状态；TBX 已有 pathê＝感受，本键仅变音符号省略；核证 2026-12-29（希英词典 páthē 通行作 feelings；本库 pathê 条已立）；首见 cyrenaics	verify
+cyrenaics	cyrenaic sects	phrase	6	A_direct	昔勒尼诸派	海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派；en/c/cyrenaics.md:7 语境核；首见 cyrenaics	registered
+cyrenaics	orthodox cyrenaics	phrase	6	A_direct	正统昔勒尼派	承阿里斯提波原义、以当下快乐为善的一系；en/c/cyrenaics.md:11 语境核；首见 cyrenaics	registered
+cyrenaics	living pleasantly	quoted	6	C_deferred		原文所引古代箴言式短语（telos 之表述），非术语；en/c/cyrenaics.md:147 语境核；首见 cyrenaics	reject_fragment
+cosmology	initial state	quoted	25	C_deferred		与分析式短语无独立定指，随暴胀或宇宙论模型而变；en/c/cosmology.md:147 语境核；首见 cosmology	deferred
+cosmology	dark matter	phrase	18	C_deferred		泛物质名，已属物理学名词表既有条目而非哲学语汇，本片不入册；en/c/cosmology.md:19 语境核；首见 cosmology	deferred
+cosmology	dark energy	person	14	C_deferred		同为物理学既有名词，且候选表误标 person；本片不入册；en/c/cosmology.md:19 语境核；首见 cosmology	deferred
+cosmology	early universe	phrase	13	C_deferred		时段泛称，非术语；en/c/cosmology.md:7 语境核；首见 cosmology	deferred
+cosmology-30s	royal astronomical	person	10	C_deferred		机构名片段（Royal Astronomical Society 的截断），非人名；en/c/cosmology-30s.md:69 语境核；首见 cosmology-30s	reject_fragment
+cosmology-30s	et al	italic	5	C_deferred		拉丁引注缩写，非术语；en/c/cosmology-30s.md:155 语境核；首见 cosmology-30s	reject_fragment
+cosmology-30s	general principles	phrase	5	C_deferred		原文一般性措辞（general principles），非定名；en/c/cosmology-30s.md:133 语境核；首见 cosmology-30s	reject_fragment
+cosmology-30s	milne’s theory	phrase	5	C_deferred		个别学者同名理论，已在 b2 milne’s methods 覆盖同域；不另立键；en/c/cosmology-30s.md:71 语境核；首见 cosmology-30s	deferred
+creationism	design theory	phrase	10	C_deferred		与库内 intelligent design＝智能设计论 同指，b2 已对 intelligent design theory 判 deferred；不重复入册；en/c/creationism.md:103 语境核；首见 creationism	deferred
+creationism	fossil record	phrase	6	C_deferred		地质学既有名词，非哲学术语；en/c/creationism.md:37 语境核；首见 creationism	deferred
+creationism	genuine science	phrase	5	C_deferred		原文引号式评断用语（what makes for good or genuine science），非定名；en/c/creationism.md:65 语境核；首见 creationism	reject_fragment
+consciousness	van gulick	person	30	C_deferred		正文著者署名，b2 已判 reject_fragment；本片不重复；en/c/consciousness.md:5 语境核；首见 consciousness	reject_fragment
+consciousness	thomas nagel	person	5	I_person	托马斯·内格尔	persons.tbx 已收录 Nagel, Thomas；“何所似”判准提出者；首见 consciousness	person_line
+consciousness	conscious mental	phrase	23	C_deferred		截断片段（conscious mental state 的前半），非独立术语；en/c/consciousness.md:59 语境核；首见 consciousness	reject_fragment
+consciousness	nonconscious items	phrase	5	C_deferred		描述性复数泛称；en/c/consciousness.md:207 语境核；首见 consciousness	deferred
+consciousness-higher	phenomenally conscious	phrase	47	A_direct	现象意识的	库内已有 phenomenal consciousness＝现象意识，本键仅形容词形，折叠后语义同指；申请并键、本片不重复入册；首见 consciousness-higher	verify
+consciousness-higher	higher-order representation	phrase	10	A_direct	高阶表征	关于一阶心理状态本身的再表征，为高阶理论的核心机制；en/c/consciousness-higher.md:7、19 语境核；首见 consciousness-higher	registered
+consciousness-higher	analog content	phrase	9	B_check	类比内容	不按概念切分、以连续量值呈现的知觉内容；核证 2026-12-29（Carruthers 高阶理论文献与汉语心灵哲学译作通行“类比内容”，与 digital content 对举）；en/c/consciousness-higher.md:27 语境核；首见 consciousness-higher	registered
+consciousness-higher	recognitional concepts	phrase	7	A_direct	识别性概念	仅凭再认经验现象即可运用的经验概念，无需理论中介；en/c/consciousness-higher.md:73 语境核；首见 consciousness-higher	registered
+consciousness-higher	perceptual states	phrase	16	C_deferred		库内已有 conscious mental states 与 perception 族；本键为泛称复数，且与 content-nonconceptual 同形；不另立键；en/c/consciousness-higher.md:37 语境核；首见 consciousness-higher	deferred
+content-nonconceptual	scenario content	italic	7	B_check	情境内容	皮考克用以刻画知觉经验非概念内容、按空间位置组织的情境式内容；核证 2026-12-29（Peacocke, A Study of Concepts 1992 原术语；汉语心灵哲学译作通行“情境内容”，与 protopropositional content 对举）；en/c/content-nonconceptual.md:15 语境核；首见 content-nonconceptual	registered
+content-nonconceptual	conceptual capacities	phrase	14	A_direct	概念能力	主体借以把握概念、判断内容的概念性辨认与运用能力；en/c/content-nonconceptual.md:7 语境核；首见 content-nonconceptual	registered
+content-nonconceptual	grain argument	phrase	5	B_check	细粒度论证	以知觉内容的精细分辨力超出主体所握概念，论证内容非概念；核证 2026-12-29（Evans／Dretske 文献中的 fineness of grain argument，汉语译作通行“细粒度论证”）；en/c/content-nonconceptual.md:15 语境核；首见 content-nonconceptual	registered
+content-nonconceptual	personal level	phrase	7	C_deferred		与 subpersonal level 对举的层级泛称，未成键；en/c/content-nonconceptual.md:13 语境核；首见 content-nonconceptual	deferred
+content-nonconceptual	perceptual states	phrase	15	C_deferred		与 consciousness-higher 同形泛称复数，本片统一 deferred 并申请跨件同形裁定；en/c/content-nonconceptual.md:13 语境核；首见 content-nonconceptual	deferred
+constructivism-metaethics	metaethical constructivism	phrase	9	A_direct	元伦理学建构主义	主张规范性真理由理性主体在特定选择条件下的立场构成而非由独立事实确定；库内已有 constructivism 与 kantian／humean constructivism；en/c/constructivism-metaethics.md:7 语境核；首见 constructivism-metaethics	registered
+constructivism-metaethics	rational agency	phrase	16	A_direct	理性能动性	主体依理性约束自行设定目的并为之负责的实践地位；en/c/constructivism-metaethics.md:27 语境核；首见 constructivism-metaethics	registered
+constructivism-metaethics	normative truths	phrase	12	A_direct	规范性真理	关于应当如何的命题之真，为建构主义与实在论争点所在；en/c/constructivism-metaethics.md:7 语境核；首见 constructivism-metaethics	registered
+constructivism-metaethics	moral normativity	phrase	8	C_deferred		与库内 constitutive norms 近邻的泛称；TBX 已有 normative 族，不另立键；en/c/constructivism-metaethics.md:77 语境核；首见 constructivism-metaethics	deferred
+critical-phil-race	natural attitude	phrase	6	B_check	自然态度	胡塞尔现象学用语，指未经反思、视为当然的日常世界信念；核证 2026-12-29（胡塞尔《观念 I》汉语译本通行“自然态度”；本篇借以批判种族化常识）；en/c/critical-phil-race.md:57 语境核；首见 critical-phil-race	registered
+critical-phil-race	metissage	foreign	5	C_deferred		库内无键；b2 已对 métissage 判 verify（B 档，待回源），本键为无变音符号异写，同指；本片不重复；en/c/critical-phil-race.md:139 语境核；首见 critical-phil-race	verify
+critical-phil-race	black women	quoted	7	C_deferred		类别泛称，原文引号内强调其为被建构的学术对象；非术语；en/c/critical-phil-race.md:207 语境核；首见 critical-phil-race	deferred
+critical-phil-race	indigenous groups	phrase	6	C_deferred		类别泛称；en/c/critical-phil-race.md:115 语境核；首见 critical-phil-race	deferred
+cudworth	intellectual system	person	6	C_deferred		b2 已判 work_line（《理智体系》，即 The True Intellectual System of the Universe）；本片不重复；en/c/cudworth.md:15 语境核；首见 cudworth	work_line
+cudworth	tisu	italic	27	C_deferred		b2 已判 reject_fragment（书名缩写 TISU）；本片不重复；en/c/cudworth.md:15 语境核；首见 cudworth	reject_fragment
+cudworth	teim	italic	12	C_deferred		b2 已判 reject_fragment（书名缩写 TEIM）；本片不重复；en/c/cudworth.md:15 语境核；首见 cudworth	reject_fragment
+cudworth	fw	italic	8	C_deferred		书名缩写 FW（Of Freewill）的截断，非术语；en/c/cudworth.md:15 语境核；首见 cudworth	reject_fragment
+consciousness	conscious mental state	phrase	6	C_deferred		片段或截断，非独立术语；首见 consciousness	reject_fragment
+constructivism-metaethics	constitutive standards	quoted	5	C_deferred		泛称或与已登记键近邻，不另立键；首见 constructivism-metaethics	deferred
+constructivism-metaethics	constitutivist strategies	phrase	7	C_deferred		泛称或与已登记键近邻，不另立键；首见 constructivism-metaethics	deferred
+constructivism-metaethics	aristotelian constructivism	phrase	7	C_deferred		泛称或与已登记键近邻，不另立键；首见 constructivism-metaethics	deferred
+constructivism-metaethics	critics argue	phrase	5	C_deferred		片段或截断，非独立术语；首见 constructivism-metaethics	reject_fragment
+content-nonconceptual	representational states	phrase	11	C_deferred		泛称或与已登记键近邻，不另立键；首见 content-nonconceptual	deferred
+content-nonconceptual	correct specification	phrase	7	C_deferred		片段或截断，非独立术语；首见 content-nonconceptual	reject_fragment
+content-nonconceptual	without possessing	phrase	7	C_deferred		片段或截断，非独立术语；首见 content-nonconceptual	reject_fragment
+content-nonconceptual	distal environment	phrase	5	C_deferred		泛称或与已登记键近邻，不另立键；首见 content-nonconceptual	deferred
+critical-phil-race	critical philosophy	person	10	C_deferred		片段或截断，非独立术语；首见 critical-phil-race	reject_fragment
+critical-phil-race	critical philosophers	person	9	C_deferred		片段或截断，非独立术语；首见 critical-phil-race	reject_fragment
+critical-phil-race	black people	phrase	6	C_deferred		泛称或与已登记键近邻，不另立键；首见 critical-phil-race	deferred
+critical-phil-race	european philosophers	phrase	5	C_deferred		片段或截断，非独立术语；首见 critical-phil-race	reject_fragment
+consciousness-higher	hot theory	phrase	40	C_deferred		片段或截断，非独立术语；首见 consciousness-higher	reject_fragment
+consciousness-higher	perceptual state	phrase	15	C_deferred		泛称或与已登记键近邻，不另立键；首见 consciousness-higher	deferred
+consciousness-higher	actualist hot theory	phrase	6	C_deferred		泛称或与已登记键近邻，不另立键；首见 consciousness-higher	deferred
+consciousness-higher	dispositional hot theory	phrase	6	C_deferred		泛称或与已登记键近邻，不另立键；首见 consciousness-higher	deferred

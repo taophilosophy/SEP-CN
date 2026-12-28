@@ -1,0 +1,69 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+capability theory	以可行能力为评价空间、但就特定目的增设规范性或描述性承诺的具体理论版本。	价值理论.政治与社会哲学	上位：capability approach	D1	capability-approach:27
+well-being freedom	个人实际享有的、得以实现种种值得珍视的作为与状态的那种自由。	价值理论.政治与社会哲学	上位：well-being；关联：capability approach	D1	capability-approach:115
+human development	以扩展人的可行能力与选择范围为目标的发展理念及其政策实践。	价值理论.政治与社会哲学	上位：capability approach；关联：social justice	D1	capability-approach:41
+environmental justice	要求在环境负担与环境惠益的分配上对所有人公正对待的规范主张。	价值理论.应用伦理学	上位：social justice	D1	capability-approach:137
+forgetful functor	由带结构的对象映回其底层集合或结构、丢弃附加运算的函子。	科学、逻辑与数学.数学哲学	上位：category；关联：adjoint functors	D1	category-theory:120
+algebraic topology	借代数结构研究拓扑空间不变量的数学分支。	科学、逻辑与数学.数学哲学	上位：topology；关联：homology	D1	category-theory:43
+homological algebra	以链复形与同调群为工具研究代数结构的研究领域。	科学、逻辑与数学.数学哲学	上位：homology；关联：topology	D1	category-theory:43
+higher-dimensional categories	在对象与态射之外逐层引入更高阶态射而形成的范畴推广。	科学、逻辑与数学.数学哲学	上位：category	D1	category-theory:15
+legal cause	侵权与刑法中经规范筛选、可作为归责依据的原因概念。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D1	causation-law:47
+legal causation	区分于事实因果、承担归责功能的那一类法律上的因果关联。	价值理论.法哲学	上位：causal relation；关联：proximate cause	D1	causation-law:59
+foreseeability test	以理性人能否预见损害类型为准来限定责任范围的政策性检验。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D1	causation-law:220
+harm-within-the-risk test	以实际损害是否落入使行为具有侵权性的那一风险范围为准的检验。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D2	causation-law:218
+inference relation	按保真要求把前提句集映射到可推出句集的逻辑关系。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：consequence relation	D1	causation-regularity:9
+inferential theories	以从原因可推断结果为核心来解释因果的理论族群。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：regularity theory；关联：causal explanation	D1	causation-regularity:9
+minimally sufficient	本身足以导致结果、且去掉其中任一合取支后便不再充分的条件簇。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：INUS condition；关联：sufficient condition	D1	causation-regularity:137
+non-zero speed	物体位置随时间的变化率不为零，罗素用以界定运动的运动学条件。	科学、逻辑与数学.物理科学哲学	关联：continuous change	D1	change:41
+exponential growth	以底数常数幂次随自变量增大而加速膨胀的变化形态。	科学、逻辑与数学.物理科学哲学	关联：chaos theory；关联：sensitive dependence	D1	chaos:78
+nonlinear models	状态演化不满足叠加原理、其输出与输入不成比例的系统模型。	科学、逻辑与数学.一般科学哲学	上位：dynamical system；关联：chaos theory	D1	chaos:66
+model assumption	建模时为使数学处理可行而作出、未必对目标系统成立的预设。	科学、逻辑与数学.一般科学哲学	上位：faithful model assumption	D1	chaos:207
+parameter values	刻画模型族群中各具体系统、决定其定性行为的那组常数取值。	科学、逻辑与数学.一般科学哲学	关联：dynamical system；关联：sensitive dependence	D2	chaos:175
+classical chinese	先秦以降以文言书写的汉语书面语，其语法与推理方式异于欧洲语言。	哲学传统.中国哲学	关联：hermeneutics；关联：chinese characters	D1	chinese-translate-interpret:13
+legal status	由公民、政治与社会权利界定、标示共同体成员资格的法律身份。	价值理论.政治与社会哲学	上位：citizenship；关联：social rights	D1	citizenship:17
+political agency	公民作为政治行动者参与治理、行使权利的能力与活动。	价值理论.政治与社会哲学	上位：citizenship	D1	citizenship:29
+political culture	一个政治共同体中流行的信念、规范与态度所构成的背景。	价值理论.政治与社会哲学	关联：public sphere；关联：citizenship	D2	citizenship:85
+ethical truths	凭理性可发现、相应于事物间必然且永恒关系的伦理命题。	价值理论.元伦理学	关联：obligation	D1	clarke:51
+net risks	研究中超出对参与者潜在临床惠益之补偿、因而须另行证成的那部分风险。	科学、逻辑与数学.医学哲学	关联：clinical equipoise；关联：informed consent	D1	clinical-research:27
+clinical care	以个体患者健康利益为首要目标的常规诊疗活动。	科学、逻辑与数学.医学哲学	关联：non-therapeutic research	D1	clinical-research:75
+historical past	经史家重构、由既往行为者的思想与行动构成的过去。	形而上学与认识论.形而上学	关联：philosophy of history	D1	collingwood:187
+past agents	过去社会中依其自身概念框架而思想与行动的行动者。	形而上学与认识论.形而上学	关联：philosophy of history；关联：explanation	D1	collingwood:199
+philosophical method	哲学区别于自然科学与精确科学的特有探究方式。	形而上学与认识论.形而上学	关联：presuppositional analysis；关联：ontology	D1	collingwood:9
+realist primitivism	主张颜色为非关系性的简单固有性质、且确实存在于物体上的立场。	形而上学与认识论.心灵哲学	上位：color primitivism	D1	color:145
+naive realist	主张知觉直接把握独立于心灵之对象及其性质的立场持有者。	形而上学与认识论.心灵哲学	上位：naïve realism / naive realism	D1	color:98
+ordinary color	日常语言与常识中所谈论、未经科学还原的颜色。	形而上学与认识论.心灵哲学	关联：color science	D1	color:41
+canary yellow	作为颜色哲学范例、被用来检验范式信念合理性的特定黄色调。	形而上学与认识论.心灵哲学	关联：color concepts	D1	color:104
+eventually halts	图灵机在有限步骤内停止运行的计算性质。	科学、逻辑与数学.计算与信息哲学	关联：halting problem；关联：computable function	D1	computability:60
+invariance thesis	合理计算模型彼此可在多项式时间开销内相互模拟的论题。	科学、逻辑与数学.计算与信息哲学	关联：polynomial time；关联：computational complexity	D1	computational-complexity:111
+feasibly decidable	可由多项式时间算法判定的问题性质，与难解问题对举。	科学、逻辑与数学.计算与信息哲学	关联：polynomial time；关联：algorithm	D1	computational-complexity:9
+technical artifacts	为履行特定功能而由人设计制造、兼具物理结构与功能属性的对象。	科学、逻辑与数学.一般科学哲学	关联：computational problem	D1	computer-science:72
+computational system	按层次抽象组织、由软硬件共同实现的符号处理系统。	科学、逻辑与数学.计算与信息哲学	上位：abstract machine	D1	computer-science:7
+programming language	以形式语法书写、供人向机器表达算法的人工语言。	科学、逻辑与数学.计算与信息哲学	关联：abstract machine	D1	computer-science:25
+conceptual artworks	以传达观念而非描摹形象为首要功能的艺术作品。	价值理论.美学	上位：conceptual art	D1	conceptual-art:25
+statue	孔狄亚克用以设想逐步获得感官之人的假想存在者。	形而上学与认识论.认识论	关联：perception	D2	condillac:17
+colour sensations	感官受刺激而在心灵中产生的颜色知觉内容。	形而上学与认识论.认识论	关联：perception	D2	condillac:53
+affective connection	以情感性的相互感应与无障碍贯通为特征的认识方式。	哲学传统.中国哲学	关联：gantong；关联：transcendental self	D1	confucianism-modern:95
+true self	剥除经验层遮蔽后、与创造性宇宙力量不异的本然心性。	哲学传统.中国哲学	关联：fundamental mind；关联：gantong	D1	confucianism-modern:133
+modern confucianism	20 世纪以来回应现代性而重构的儒家思想形态。	哲学传统.中国哲学	关联：xiandai xin rujia；关联：dangdai xin ruxue	D1	confucianism-modern:1
+primitive connectives	形式语言中作为基本运算、不再由其他联结词定义的联结词。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical connective；关联：consequence relation	D1	connectives-logic:11
+ary connective	论元数固定、作用于给定个数公式的真值函数式联结词。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical connective	D1	connectives-logic:13
+boolean valuations	跨逻辑派系共享、按真值表给复合公式派定真值的赋值类。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：valuation；关联：Boolean algebra	D1	connectives-logic:47
+dynamism	主张时间性经验具有内在定向流动特征的立场。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：temporal passage	D1	consciousness-temporal:77
+temporally extended	占有不容忽视的时间跨度、而非仅限瞬时的性质。	形而上学与认识论.心灵哲学	关联：temporal extension；关联：temporal experience	D1	consciousness-temporal:17
+theory acceptance	科学家在实践上采纳某一理论所承诺的信念与态度集合。	科学、逻辑与数学.一般科学哲学	关联：constructive empiricism；关联：empirical adequacy	D1	constructive-empiricism:25
+inflationary metaphysics	预设规律、自然种类与客观模态等额外存在的形而上学主张。	科学、逻辑与数学.一般科学哲学	关联：scientific realism	D1	constructive-empiricism:214
+unaided veridical perception	不经仪器辅助而直接如实把握可观察现象的感觉活动。	科学、逻辑与数学.一般科学哲学	关联：observable phenomena；关联：empirical adequacy	D1	constructive-empiricism:283
+non-content-determining causes	偶然介入表征发生、不参与确定其内容的附带致因。	形而上学与认识论.心灵哲学	关联：content-determining causes	D1	content-causal:46
+sufficiency conditions	足以保证意义或内容成立、但不自称为必要条件的条件。	形而上学与认识论.心灵哲学	关联：disjunction problem	D1	content-causal:144
+limit concept	以变量趋近某值的方式严格刻画连续性、取代无穷小的概念。	科学、逻辑与数学.数学哲学	关联：smooth infinitesimal analysis；关联：continuity	D1	continuity:11
+creative subject	布劳威尔所设、随时间分阶段检验命题并构造证明的理想化数学家。	科学、逻辑与数学.数学哲学	关联：constructive analysis	D1	continuity:445
+real number	可与数轴上一点对应、满足完备序域公理的数。	科学、逻辑与数学.数学哲学	关联：continuity	D1	continuity:39
+noble cause corruption	以崇高目的之名实施、因目的正当而自我合理化的腐败行为。	价值理论.应用伦理学	上位：institutional corruption；关联：integrity	D1	corruption:206
+personal corruption	个人道德品质的败坏，尤指制度角色占据者作为角色行事时的腐化。	价值理论.应用伦理学	上位：institutional corruption	D1	corruption:45
+corrupt action	违背制度目的或程序、腐化行为者道德品质的习惯性举动。	价值理论.应用伦理学	上位：institutional corruption	D1	corruption:31
+institutional role	制度中由规范界定的职位，其占据者须依角色要求行事。	价值理论.政治与社会哲学	上位：institution	D1	corruption:41
+frankfurt school theorists	以社会研究所为核心、从事跨学科社会批判的学派成员。	价值理论.政治与社会哲学	上位：frankfurt school；关联：critical theory	D1	critical-theory:31
+inferential path	由原因推及结果所依循的推理通路，无须借助因果模型刻画。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：causal explanation；关联：regularity theory	D1	causation-regularity:457
+voting rights	公民依法参与选举、被选举并表达政治意志的资格。	价值理论.政治与社会哲学	上位：citizenship；关联：social rights	D1	citizenship:171
+clinical benefit	研究干预对参与者健康或福祉可能带来的正面临床结果。	科学、逻辑与数学.医学哲学	关联：clinical equipoise；关联：beneficence	D1	clinical-research:27
+correctness criteria	判定计算系统是否实现其规范所要求功能的标准。	科学、逻辑与数学.计算与信息哲学	关联：computational problem；关联：abstract machine	D1	computer-science:58

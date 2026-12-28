@@ -1,0 +1,33 @@
+slug	title	source_words	candidates	queue	adjudicated	new_registered	deferred	missing_concept	from_supplement	status	evidence
+cardano	吉罗拉莫·卡尔达诺 Girolamo [Geronimo] Cardano (Guido Giglioni、Jonathan Regier)	13179	2673	10	4	0	6	0	否	完成	实质裁定 4 行（registered 0、verify 0、人名 1、书名 3）；留池 6 行；队列已穷尽；原文见 en/c/cardano.md；未写库、未提交
+category-mistakes	范畴错误 Category Mistakes (Ofra Magidor)	16578	2040	12	6	4	6	0	否	部分	实质裁定 6 行（registered 4、verify 2、人名 0、书名 0）；留池 6 行；达 cap=4 且窗口外仍有 10 个合格候选，下一轮续裁；原文见 en/c/category-mistakes.md；未写库、未提交
+causation-backwards	逆向因果关系 Backward Causation (Jan Faye)	16631	1991	12	5	4	7	0	否	部分	实质裁定 5 行（registered 4、verify 0、人名 1、书名 0）；留池 7 行；达 cap=4 且窗口外仍有 11 个合格候选，下一轮续裁；原文见 en/c/causation-backwards.md；未写库、未提交
+causation-mani	因果关系与可操纵性 Causation and Manipulability (James Woodward)	16622	2054	12	5	4	7	0	是（3 条）	部分	实质裁定 5 行（registered 4、verify 0、人名 1、书名 0）；留池 7 行；达 cap=4 且窗口外仍有 16 个合格候选，下一轮续裁；原文见 en/c/causation-mani.md；未写库、未提交
+causation-physics	物理学中的因果关系 Causation in Physics (Mathias Frisch、Thomas Blanchard)	15642	2814	12	3	3	9	0	否	完成	实质裁定 3 行（registered 3、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/causation-physics.md；未写库、未提交
+cellular-automata	元胞自动机 Cellular Automata (Francesco Berto、Jacopo Tagliabue)	17036	2771	12	4	2	8	0	否	完成	实质裁定 4 行（registered 2、verify 0、人名 2、书名 0）；留池 8 行；队列已穷尽；原文见 en/c/cellular-automata.md；未写库、未提交
+chemistry	化学哲学 Philosophy of Chemistry (Michael Weisberg、Paul Needham、Robin Hendry)	23014	3878	12	1	0	11	0	否	完成	实质裁定 1 行（registered 0、verify 0、人名 1、书名 0）；留池 11 行；队列已穷尽；原文见 en/c/chemistry.md；未写库、未提交
+children	儿童哲学 Philosophy for Children (Michael Pritchard)	7966	1115	11	4	0	7	0	否	完成	实质裁定 4 行（registered 0、verify 0、人名 3、书名 1）；留池 7 行；队列已穷尽；原文见 en/c/children.md；未写库、未提交
+chinese-change	中国易经哲学 Chinese Philosophy of Change (Yijing) (Tze-Ki Hon)	14928	2717	12	1	1	11	0	是（8 条）	完成	实质裁定 1 行（registered 1、verify 0、人名 0、书名 0）；留池 11 行；队列已穷尽；原文见 en/c/chinese-change.md；未写库、未提交
+chinese-epistemology	中国哲学中的认识论 Epistemology in Chinese Philosophy (Jana Rošker)	17421	3703	12	4	2	8	0	否	完成	实质裁定 4 行（registered 2、verify 0、人名 2、书名 0）；留池 8 行；队列已穷尽；原文见 en/c/chinese-epistemology.md；未写库、未提交
+christiantheology-philosophy	哲学与基督教神学 Philosophy and Christian Theology (William Wood)	15525	2486	12	2	2	10	0	否	完成	实质裁定 2 行（registered 2、verify 0、人名 0、书名 0）；留池 10 行；队列已穷尽；原文见 en/c/christiantheology-philosophy.md；未写库、未提交
+civil-disobedience	公民不服从 Civil Disobedience (Candice Delmas、Kimberley Brownlee)	15287	3242	12	5	4	7	0	否	部分	实质裁定 5 行（registered 4、verify 1、人名 0、书名 0）；留池 7 行；达 cap=4 且窗口外仍有 6 个合格候选，下一轮续裁；原文见 en/c/civil-disobedience.md；未写库、未提交
+climate-science	气候科学 Climate Science (Wendy Parker)	16194	3016	12	5	4	7	0	否	部分	实质裁定 5 行（registered 4、verify 1、人名 0、书名 0）；留池 7 行；达 cap=4 且窗口外仍有 23 个合格候选，下一轮续裁；原文见 en/c/climate-science.md；未写库、未提交
+cognition-animal	动物认知 Animal Cognition (Kristin Andrews、Susana Monsó)	15599	2342	6	1	1	5	0	否	完成	实质裁定 1 行（registered 1、verify 0、人名 0、书名 0）；留池 5 行；队列已穷尽；原文见 en/c/cognition-animal.md；未写库、未提交
+cognitive-science	认知科学 Cognitive Science (Paul Thagard)	6569	1150	2	1	1	1	0	否	完成	实质裁定 1 行（registered 1、verify 0、人名 0、书名 0）；留池 1 行；队列已穷尽；原文见 en/c/cognitive-science.md；未写库、未提交
+collective-responsibility	集体责任 Collective Responsibility (Marion Smiley)	22797	2695	12	1	0	11	0	否	完成	实质裁定 1 行（registered 0、verify 0、人名 1、书名 0）；留池 11 行；队列已穷尽；原文见 en/c/collective-responsibility.md；未写库、未提交
+compatibilism	相容论 Compatibilism (Michael McKenna、D. Justin Coates)	15802	4382	12	0	0	12	0	是（10 条）	完成	实质裁定 0 行（registered 0、verify 0、人名 0、书名 0）；留池 12 行；队列已穷尽；原文见 en/c/compatibilism.md；未写库、未提交
+computational-philosophy	计算哲学 Computational Philosophy (Patrick Grim、Daniel Singer)	24561	3827	12	3	3	9	0	是（1 条）	完成	实质裁定 3 行（registered 3、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/computational-philosophy.md；未写库、未提交
+computing-history	现代计算机发展史 The Modern History of Computing (B. Jack Copeland)	7948	1767	12	4	1	8	0	否	完成	实质裁定 4 行（registered 1、verify 2、人名 1、书名 0）；留池 8 行；队列已穷尽；原文见 en/c/computing-history.md；未写库、未提交
+concept-evil	恶的概念 The Concept of Evil (Todd Calder)	16258	2227	12	5	4	7	0	否	部分	实质裁定 5 行（registered 4、verify 0、人名 1、书名 0）；留池 7 行；达 cap=4 且窗口外仍有 40 个合格候选，下一轮续裁；原文见 en/c/concept-evil.md；未写库、未提交
+connectionism	联结主义 Connectionism (Cameron Buckner、James Garson)	15462	2795	12	2	2	10	0	否	完成	实质裁定 2 行（registered 2、verify 0、人名 0、书名 0）；留池 10 行；队列已穷尽；原文见 en/c/connectionism.md；未写库、未提交
+consciousness-neuroscience	意识的神经科学 The Neuroscience of Consciousness (Wayne Wu、Jorge Morales)	28637	4315	12	4	4	8	0	否	部分	实质裁定 4 行（registered 4、verify 0、人名 0、书名 0）；留池 8 行；达 cap=4 且窗口外仍有 46 个合格候选，下一轮续裁；原文见 en/c/consciousness-neuroscience.md；未写库、未提交
+consequentialism	后果主义 Consequentialism (Walter Sinnott-Armstrong)	13262	1709	11	2	2	9	0	否	完成	实质裁定 2 行（registered 2、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/consequentialism.md；未写库、未提交
+constitutionalism	宪政主义 Constitutionalism (Wil Waluchow、Dimitrios Kyritsis)	17025	2633	12	3	3	9	0	否	完成	实质裁定 3 行（registered 3、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/constitutionalism.md；未写库、未提交
+content-narrow	狭义心理内容 Narrow Mental Content (Curtis Brown)	16517	1928	12	3	3	9	0	否	完成	实质裁定 3 行（registered 3、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/content-narrow.md；未写库、未提交
+contractarianism-contemporary	社会契约论的当代方法 Contemporary Approaches to the Social Contract (Fred D’Agostino、Gerald Gaus、John Thrasher)	12266	1832	12	3	3	9	0	否	完成	实质裁定 3 行（registered 3、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/contractarianism-contemporary.md；未写库、未提交
+contradiction	矛盾 Contradiction (Laurence R. Horn)	15302	2422	4	1	0	3	0	否	完成	实质裁定 1 行（registered 0、verify 1、人名 0、书名 0）；留池 3 行；队列已穷尽；原文见 en/c/contradiction.md；未写库、未提交
+conway	安妮·康威 Lady Anne Conway (Sarah Hutton)	4236	600	4	3	1	1	0	否	完成	实质裁定 3 行（registered 1、verify 0、人名 2、书名 0）；留池 1 行；队列已穷尽；原文见 en/c/conway.md；未写库、未提交
+cordemoy	热罗·德·科尔德穆瓦 Géraud de Cordemoy (Fred Ablondi)	5175	616	1	0	0	1	0	否	完成	实质裁定 0 行（registered 0、verify 0、人名 0、书名 0）；留池 1 行；队列已穷尽；原文见 en/c/cordemoy.md；未写库、未提交
+cosmological-argument	宇宙论论证 Cosmological Argument (Bruce Reichenbach)	28194	3691	12	3	0	9	0	是（6 条）	完成	实质裁定 3 行（registered 0、verify 2、人名 1、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/cosmological-argument.md；未写库、未提交
+criminal-law	刑法理论 Theories of Criminal Law (James Edwards)	18407	2379	12	4	3	8	0	否	完成	实质裁定 4 行（registered 3、verify 0、人名 1、书名 0）；留池 8 行；队列已穷尽；原文见 en/c/criminal-law.md；未写库、未提交
+curry-paradox	柯里悖论 Curry’s Paradox (Lionel Shapiro、Jc Beall)	13090	1526	12	3	3	9	0	是（2 条）	完成	实质裁定 3 行（registered 3、verify 0、人名 0、书名 0）；留池 9 行；队列已穷尽；原文见 en/c/curry-paradox.md；未写库、未提交

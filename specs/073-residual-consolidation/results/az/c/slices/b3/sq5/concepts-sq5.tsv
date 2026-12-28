@@ -1,0 +1,65 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+presuppositional account	把范畴错误句的失当解释为句子所预设的存在或范畴前提未获满足的语义说明。	形而上学与认识论.语言哲学	关联：presupposition failure；关联：category mistake	D1	category-mistakes
+contentlessness view	主张范畴错误句有意义却不表达完整命题、因而缺乏内容的语义说明。	形而上学与认识论.语言哲学	关联：meaninglessness view；关联：truthvaluelessness view	D1	category-mistakes
+syntactic approach	以句法层面的选择限制被违反来判定范畴错误句失当的研究路线。	形而上学与认识论.语言哲学	关联：category mistake；关联：predication	D1	category-mistakes
+copredication sentences	同一指称对象同时承受分属不同语义范畴的谓词的句子。	形而上学与认识论.语言哲学	关联：predication；关联：category mistake	D1	category-mistakes
+causal loops	事件首尾相接、每一环节同时充当原因与结果的闭合因果链条。	形而上学与认识论.形而上学	上位：causal relation；关联：backward causation	D1	causation-backwards
+forward causation	原因在时间上先于结果、沿通常时间方向起作用的因果关系。	形而上学与认识论.形而上学	上位：causal relation；关联：backward causation	D1	causation-backwards
+positive energy	按通常时间方向描述时粒子所携带能量取正号的取值。	科学、逻辑与数学.物理科学哲学	关联：tachyon；关联：backward causation	D1	causation-backwards
+negative energy	按逆向时间方向描述时粒子所携带能量取负号的取值。	科学、逻辑与数学.物理科学哲学	关联：tachyon；关联：backward causation	D1	causation-backwards
+causal effect	因果模型中由对某一变量的干预所引起的另一变量的变化。	形而上学与认识论.形而上学	上位：causal relation；关联：causal modeling	D1	causation-mani
+counterfactual formulation	以反事实条件句陈述可操纵性理论核心主张的表述方式。	形而上学与认识论.形而上学	关联：interventionism；关联：counterfactual dependence	D1	causation-mani
+direct cause	不经中间环节即产生结果的变量或事件。	形而上学与认识论.形而上学	上位：causal relation；关联：causal modeling	D1	causation-mani
+causal notions	物理学与形而上学论争中用于指称原因、结果及其联系的概念群。	科学、逻辑与数学.物理科学哲学	上位：causal relation；关联：causal asymmetry	D1	causation-physics
+final conditions	物理系统在演化末端的完整状态规定，与初始条件相对而言。	科学、逻辑与数学.物理科学哲学	关联：initial condition；关联：causal asymmetry	D1	causation-physics
+initial randomness assumption	以初始条件彼此随机独立为前提、用于推导共同因原则的假定。	科学、逻辑与数学.物理科学哲学	关联：common cause；关联：causal asymmetry	D1	causation-physics
+time step	元胞自动机每次同步更新全部元胞状态所对应的一步离散时长。	科学、逻辑与数学.计算与信息哲学	上位：cellular automata；关联：computation	D1	cellular-automata
+finite nature	认为空间、时间及一切物理量在某个尺度上均为离散而有限的主张。	科学、逻辑与数学.计算与信息哲学	上位：cellular automata；关联：computation	D2	cellular-automata
+han commentators	汉代易学的注疏群体，以卦序重整与宇宙论解释推进《易经》的体系化。	哲学传统.中国哲学	上位：Book of Changes；关联：Neo-Confucianism	D1	chinese-change
+chinese epistemology	以中国经典文本为对象、考察知识、名实与知行关系的认识论研究领域。	哲学传统.中国哲学	关联：correct names；关联：zhi xing heyi	D1	chinese-epistemology
+zhi	中国古典认识论中指主体对对象的把握与辨识的单字，与表示践行的行相对而言。	哲学传统.中国哲学	关联：ming (name)；关联：liangzhi	D2	chinese-epistemology
+christian orthodoxy	基督教在帕特里帕时期由公会议与信条确立的正统教义边界。	形而上学与认识论.宗教哲学	上位：philosophical theology；关联：heresy	D1	christiantheology-philosophy
+revealed truths	神学据以出发、由神圣启示而非理性论证获得的真理。	形而上学与认识论.宗教哲学	关联：philosophical theology；关联：analytic theology	D1	christiantheology-philosophy
+civil disobedients	以公开、非暴力且出于良知的方式违反法律以抗议不义的人。	价值理论.政治与社会哲学	上位：civil disobedience；关联：conscientious objection	D1	civil-disobedience
+political participation	公民通过投票、结社、抗议等方式介入公共决策的活动。	价值理论.政治与社会哲学	关联：civil disobedience；关联：publicity	D1	civil-disobedience
+property damage	公民不服从争论中被用作衡量非暴力界限的财物损毁行为。	价值理论.政治与社会哲学	关联：civil disobedience；关联：publicity	D1	civil-disobedience
+hunger strikes	以拒食作为抗议与施压手段的非暴力行动形式。	价值理论.政治与社会哲学	关联：civil disobedience；关联：social movement	D1	civil-disobedience
+climate science	以地球气候系统的观测、模拟与预测为对象的科学研究领域。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：climate model	D1	climate-science
+climate scientists	从事气候系统研究与建模的专业研究者群体。	科学、逻辑与数学.一般科学哲学	上位：climate model；关联：observation	D1	climate-science
+surface temperature	地球表层大气与陆面、海面交界的温度测度，是气候观测的核心变量。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：observation	D1	climate-science
+greenhouse gas	吸收并再辐射长波辐射、从而使低层大气增温的气体。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：climate model	D1	climate-science
+animal minds	哲学与认知科学中考察动物心理状态、感受与认知能力的研究领域。	形而上学与认识论.心灵哲学	上位：animal cognition；关联：theory of mind	D1	cognition-animal
+human thinking	人类在推理、判断与问题解决中运用概念与信息的认知活动。	科学、逻辑与数学.认知科学哲学	关联：cognition；关联：cognitive science	D1	cognitive-science
+residential segregation	不同群体在城市居住空间上高度分离、形成同质社区的现象。	科学、逻辑与数学.社会科学哲学	关联：agent-based modeling；关联：simulation	D1	computational-philosophy
+computational techniques	计算哲学用以模拟、扩展哲学研究的形式化与仿真手段。	科学、逻辑与数学.计算与信息哲学	关联：agent-based modeling；关联：simulation	D1	computational-philosophy
+cognitive diversity	群体成员在信念、启发式与推理方式上的差异性分布。	科学、逻辑与数学.社会科学哲学	关联：social epistemology；关联：agent-based modeling	D1	computational-philosophy
+digital computer	以离散数字信号表示并处理数据的自动计算装置。	科学、逻辑与数学.计算与信息哲学	关联：analytical engine；关联：universal computation	D1	computing-history
+evil action	在恶的窄概念下被视为最应受谴责、并造成或容许重大伤害的行为。	价值理论.元伦理学	关联：evil-making properties；关联：evil personhood	D1	concept-evil
+evil character	以品格或品性为恶之所在、而非仅以行为判定恶的解释进路。	价值理论.元伦理学	关联：evil personhood；关联：character	D1	concept-evil
+evil feelings	以情感或态度为致恶属性的解释进路所指的感受状态。	价值理论.元伦理学	关联：evil-making properties；关联：moral psychology	D1	concept-evil
+regularity accounts	主张恶人按常规或习惯方式拥有致恶属性的说明。	价值理论.元伦理学	关联：evil personhood；关联：evil-making properties	D1	concept-evil
+training set	机器学习中用于调整权重、供网络学习的一组样例。	科学、逻辑与数学.计算与信息哲学	上位：connectionism；关联：neural network	D1	connectionism
+symbolic processing	以显式符号结构与规则操作为核心的认知加工方式。	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：classicism	D1	connectionism
+prefrontal cortex	大脑额叶前部、参与注意、决策与自我监控的皮层区域。	科学、逻辑与数学.认知科学哲学	关联：attention；关联：phenomenal consciousness	D1	consciousness-neuroscience
+generic consciousness	关于某一状态是否有意识而非其内容为何的说明层面。	形而上学与认识论.心灵哲学	上位：consciousness；关联：phenomenal consciousness	D2	consciousness-neuroscience
+specific consciousness	关于有意识状态的内容为何的说明层面。	形而上学与认识论.心灵哲学	上位：consciousness；关联：phenomenal consciousness	D2	consciousness-neuroscience
+ventral stream	视觉皮层中沿腹侧延伸、负责物体识别与性状表征的通路。	科学、逻辑与数学.认知科学哲学	关联：attention；关联：phenomenal consciousness	D1	consciousness-neuroscience
+moral rightness	行为在道德上得到正当许可或要求的性质。	价值理论.规范伦理学	关联：consequentialism；关联：value	D1	consequentialism
+desire satisfaction	欲望所指事态的实现，福利主义将其视为价值所在。	价值理论.价值论	关联：welfarism；关联：value	D1	consequentialism
+political morality	宪法与法律据以取得正当性的那组道德原则，区别于实定法与政治惯例。	价值理论.法哲学	上位：Constitutionalism；关联：rule of law	D1	constitutionalism
+fixed view	主张宪法含义固定于制定或修正时点、不随社会变迁而变的解释立场。	价值理论.法哲学	上位：constitutional interpretation；关联：originalism	D2	constitutionalism
+living constitutionalism	主张宪法含义应随社会条件与价值变迁而演进、反对固定于制定时点的解释理论。	价值理论.法哲学	上位：constitutional interpretation；关联：originalism	D1	constitutionalism
+twin oscar	孪生地球上与地球奥斯卡分子逐一相同、但所处环境不同的对应个体。	形而上学与认识论.语言哲学	上位：Twin Earth；关联：broad content	D2	content-narrow
+mirror man	大脑左右完全对称、因而可设想其两半各自产生相同心理状态的思想实验角色。	形而上学与认识论.语言哲学	关联：narrow content；关联：intrinsic property	D2	content-narrow
+mapping conception	以心理状态到可能世界命题的映射刻画窄内容的解释路线。	形而上学与认识论.语言哲学	上位：narrow content；关联：diagonal proposition	D1	content-narrow
+contemporary social contract	以反事实协议与证成问题为核心、区别于古典契约论的当代契约论形态。	价值理论.政治与社会哲学	上位：social contract；关联：contractarianism	D1	contractarianism-contemporary
+deliberative model	契约论中以理性审议而非讨价还价来刻画各方达成一致的模型。	价值理论.政治与社会哲学	上位：social contract；关联：deliberation	D1	contractarianism-contemporary
+counterfactual agreement	未必实际发生、仅作为证成装置被设想的契约各方一致同意。	价值理论.政治与社会哲学	上位：social contract；关联：justificatory problem	D1	contractarianism-contemporary
+created nature	康威三层存在论中低于中间本性、由心灵与身体构成的被造层次。	西方哲学史.近代哲学	关联：middle nature；关联：third species	D2	conway
+criminal proceedings	刑事司法中由国家机关对被告提起追诉、要求其在法庭上作答的程序。	价值理论.法哲学	关联：mens rea；关联：actus reus	D1	criminal-law
+criminal liability	行为人因实施符合构成要件的违法行为而应承担刑法上的不利后果。	价值理论.法哲学	关联：mens rea；关联：retributivism	D1	criminal-law
+curial view	主张刑法的独特功能在于把疑犯传唤到法庭、令其对自身行为作出交代的说明。	价值理论.法哲学	关联：culpability；关联：retributivism	D2	criminal-law
+curry-paradox lemma	在特定理论中，若条件句同时满足同一律与收缩，则任一语句皆可导出的引理。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：contraction	D1	curry-paradox
+troubling claim	对每一理论，只要存在柯里语句即可导出矛盾结论的定理陈述。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：modus ponens	D2	curry-paradox
+weakly contraction-free	既允许带假设的肯定前件、又拒绝条件证明的条件句回应路线。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Curry's paradox；关联：contraction	D2	curry-paradox
+agency theory	以能动者的干预与操控能力来解释因果关系的理论进路。	形而上学与认识论.形而上学	上位：causal relation；关联：interventionism	D1	causation-mani.early-agency
