@@ -47,6 +47,7 @@
   7. `Yogācāra Svātantrika Madhyamaka`＋`Yogacārā-Svātantrika Madhyamaka` → 保留 `Yogācāra-Svātantrika-Madhyamaka / Yogācāra Svātantrika Madhyamaka`
 - **拼音撞键加限定 3 组**：`履`／`旅`（lü → `lü (履, Treading)`／`lü (旅, Wanderer)`）；`比`／`賁`（bi → `bi (比, Holding Together)`／`bi (賁, Elegance)`）；`漸`／`蹇`（jian → `jian (漸, Gradual Advance)`／`jian (蹇, Adversity)`）。
 - 保留 `本覺`（benjue，zh-Hant）与 `本覚`（hongaku，ja）为两条（跨语种用法，同译文已有先例如“心”四条）。
+- **撞形豁免补记 10 条**（2026-12-28 CI 暴露未留痕，补于新写条 `source_ref`）：`tong yi`／同异（同形异义，与 `bhedābheda` 分义）、`metabolê`／变化、`jiaohua`／教化、`hongaku`／本觉（同形异语，与 `benjue` 分语）、`fenxi`／分析、`lei`／类、`jia (provisional positing)`／假、`liangzhi`／良知、`zhenxin`／真心（同形异语，与 `magokoro` 分语）、`yi (difference)`／异（以上除注明外均为同形异义）。
 
 ## 4 落盘与守恒
 
