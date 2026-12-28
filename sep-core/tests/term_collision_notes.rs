@@ -343,9 +343,9 @@ fn real_repo_collision_notes_oracle() {
     let pers = fs::read_to_string(root.join("zh/ren-ming-biao.md")).expect("读 zh/ren-ming-biao.md 失败");
     let analysis = analyze(&term, &pers);
 
-    // 2026-12-17 实测基线：撞形记录行 430；豁免 292／改定 44／处置 76／残余并键 18。
-    assert_eq!(analysis.rows, 430, "撞形记录行应与实测基线 430 一致");
-    assert_eq!(analysis.kind_count("豁免"), 292, "句式分布：豁免");
+    // 2026-12-28 实测基线（E4 L5 新写 10 条同主译法豁免）：撞形记录行 440；豁免 302／改定 44／处置 76／残余并键 18。
+    assert_eq!(analysis.rows, 440, "撞形记录行应与实测基线 440 一致");
+    assert_eq!(analysis.kind_count("豁免"), 302, "句式分布：豁免");
     assert_eq!(analysis.kind_count("改定"), 44, "句式分布：改定");
     assert_eq!(analysis.kind_count("处置"), 76, "句式分布：处置");
     assert_eq!(analysis.kind_count("残余并键"), 18, "句式分布：残余并键");
