@@ -112,8 +112,15 @@ struct PersonRow {
 fn parse_person(path: &Path) -> Result<Vec<PersonRow>, String> {
     let text = axis::read_doc(path).ok_or_else(|| format!("读取失败：{}", path.display()))?;
     let mut rows = Vec::new();
+    let mut in_fence = false;
     for (idx, line) in text.lines().enumerate() {
-        if !line.starts_with('|') {
+        let trimmed = line.trim_start();
+        if trimmed.starts_with("```") || trimmed.starts_with("~~~") {
+            in_fence = !in_fence;
+            continue;
+        }
+        // 围栏代码块内是“登记格式说明”的示例行，不是登记行（与 parse_registry 同口径）。
+        if in_fence || !line.starts_with('|') {
             continue;
         }
         let cells = split_row(line);
@@ -211,8 +218,16 @@ fn parse_registry(path: &Path) -> Result<(Vec<Row>, Vec<String>), String> {
     let text = axis::read_doc(path).ok_or_else(|| format!("读取失败：{}", path.display()))?;
     let mut rows = Vec::new();
     let mut warns = Vec::new();
+    let mut in_fence = false;
     for (idx, line) in text.lines().enumerate() {
-        if !line.starts_with('|') {
+        let trimmed = line.trim_start();
+        if trimmed.starts_with("```") || trimmed.starts_with("~~~") {
+            in_fence = !in_fence;
+            continue;
+        }
+        // 登记册末尾“登记格式说明”以代码围栏承载示例行；示例不是登记行
+        // （与 `termbase/relations.rs::parse_table` 同口径，2026-12-29 修正）。
+        if in_fence || !line.starts_with('|') {
             continue;
         }
         let cells = split_row(line);
@@ -1679,6 +1694,17 @@ mod tests {
             rows.iter().map(|r| r.term.as_str()).collect::<Vec<_>>(),
             vec!["k1", "k2"]
         );
+        let fenced = root.join("fenced.md");
+        put(
+            &fenced,
+            "# 人名表\n\n| 真行 | — | 真译 | 德国 | 1900–1980 | s1 | 依据 | 2026-12-29 |\n\n## 登记格式说明\n\n```\n| 真行 | — | 真译 | 德国 | 1900–1980 | s9 | 示例 | 2026-11-10 |\n```\n",
+        );
+        // 围栏内示例行不是登记行：不得与真行构成“重复行”硬错误（2026-12-29 修正）。
+        let (rows, warns) = parse_registry(&fenced).unwrap();
+        assert_eq!(rows.len(), 1, "{rows:?}");
+        assert!(warns.is_empty(), "{warns:?}");
+        let (hard, _) = check_registry_self(&rows);
+        assert!(hard.is_empty(), "{hard:?}");
         let _ = std::fs::remove_dir_all(&root);
     }
 
