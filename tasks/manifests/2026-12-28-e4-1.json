@@ -1,0 +1,1604 @@
+{
+  "wave": "E4",
+  "batch": "e4-1",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E4 L5 new_candidate 逐条判定 → TBX 写库（e4-1）",
+  "adjudicated": 222,
+  "new_terms": [
+    {
+      "key": "qing",
+      "source": "情",
+      "source_lang": "zh-Hant",
+      "target": "情（qing；genuine affects/emotions）",
+      "basis": "学界通行（SEP “Metaphysics in Chinese Philosophy”：qing 情＝genuine affects；SEP “The Emotions in Early Chinese Philosophy”）；汉典“情”条＋2026-12-28 检索凭证",
+      "first": "chinese-metaphysics",
+      "note": "中国哲学情感论核心词：情（情感、情实）；与性、志对举。",
+      "pool_key": "情"
+    },
+    {
+      "key": "lei",
+      "source": "類",
+      "source_lang": "zh-Hant",
+      "target": "类（kinds/classes；墨辩）",
+      "basis": "SEP “Mohist Canons”（lèi 類＝kinds/classes）／“Analysis”＋2026-12-28 检索凭证",
+      "first": "analysis",
+      "note": "墨辩逻辑：类（kinds/classes），“以类取”之分类根据；既有 jāti（类（普遍））为梵语胜论义，非此义。",
+      "pool_key": "類"
+    },
+    {
+      "key": "wu (things)",
+      "source": "物",
+      "source_lang": "zh-Hant",
+      "target": "物（things/natural kinds）",
+      "basis": "SEP “Epistemology in Chinese Philosophy”／“Daoism”（wu 物＝things/natural kinds）＋2026-12-28 检索凭证",
+      "first": "chinese-epistemology",
+      "note": "中国哲学基本范畴：物（things/natural kinds），与事对举。",
+      "pool_key": "物"
+    },
+    {
+      "key": "wu (non-being)",
+      "source": "無",
+      "source_lang": "zh-Hant",
+      "target": "无（non-being/nothing；与有对举）",
+      "basis": "SEP “Metaphysics in Chinese Philosophy”（you 有／wu 無 为最重要形而上学对举术语）＋2026-12-28 检索凭证",
+      "first": "chinese-metaphysics",
+      "note": "非存在/无；键加限定以别于物（wu things）等。",
+      "pool_key": "無"
+    },
+    {
+      "key": "shi (affairs)",
+      "source": "事",
+      "source_lang": "zh-Hant",
+      "target": "事（affairs/events；与理对举）",
+      "basis": "SEP “Metaphysics in Chinese Philosophy”／“Chan Buddhism”（shi 事＝phenomena/affairs, vs li 理）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "华严/理学理—事对举及社会本体论之“事”（affairs/events）。",
+      "pool_key": "事"
+    },
+    {
+      "key": "shi (scholar-knight)",
+      "source": "士",
+      "source_lang": "zh-Hant",
+      "target": "士（scholar-knight/men of service）",
+      "basis": "SEP “Legalism in Chinese Philosophy”／“Gender in Confucian Philosophy”（shi 士＝men of service/scholar-knight）＋2026-12-28 检索凭证",
+      "first": "chinese-legalism",
+      "note": "先秦社会阶层/角色：士（scholar-knight, men of service）。",
+      "pool_key": "士"
+    },
+    {
+      "key": "ju (presenting)",
+      "source": "舉",
+      "source_lang": "zh-Hant",
+      "target": "举（presenting；墨辩）",
+      "basis": "SEP “Mohist Canons”／“Zhuangzi”（ju 舉＝presenting/picking out）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩言语行为“举”（presenting）；与指、谓对举。",
+      "pool_key": "舉"
+    },
+    {
+      "key": "yan (speech/language)",
+      "source": "言",
+      "source_lang": "zh-Hant",
+      "target": "言（speech/language/statements）",
+      "basis": "SEP “Mohist Canons”／“Translating and Interpreting Chinese Philosophy”（yan 言＝speech/statements/language）＋2026-12-28 检索凭证",
+      "first": "chinese-translate-interpret",
+      "note": "中国哲学语言论核心词：言（speech/language），与名、辞对举。",
+      "pool_key": "言"
+    },
+    {
+      "key": "ci (expression)",
+      "source": "辭",
+      "source_lang": "zh-Hant",
+      "target": "辞（expressions/statements；墨辩）",
+      "basis": "SEP “Mohist Canons”（ci 辭＝expressions/statements）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩语言哲学：辞（expressions），与言对举。",
+      "pool_key": "辭"
+    },
+    {
+      "key": "mou",
+      "source": "侔",
+      "source_lang": "zh-Hant",
+      "target": "侔（paralleling；墨辩）",
+      "basis": "SEP “Mohist Canons”／“Analysis”（mou 侔＝paralleling，墨辩推理法）＋2026-12-28 检索凭证",
+      "first": "analysis",
+      "note": "墨辩类比推理：侔（paralleling），与譬、援、推并列。",
+      "pool_key": "侔"
+    },
+    {
+      "key": "tianxia",
+      "source": "天下",
+      "source_lang": "zh-Hant",
+      "target": "天下（all-under-heaven）",
+      "basis": "SEP “Legalism in Chinese Philosophy”／“Metaphysics in Chinese Philosophy”（tianxia 天下＝all-under-heaven）＋2026-12-28 检索凭证",
+      "first": "chinese-legalism",
+      "note": "中国政治哲学核心词：天下（all-under-heaven）。",
+      "pool_key": "天下"
+    },
+    {
+      "key": "zhi (intention)",
+      "source": "志",
+      "source_lang": "zh-Hant",
+      "target": "志（intention/aspiration）",
+      "basis": "SEP “Mind (Heart-Mind) in Chinese Philosophy”／“The Emotions in Early Chinese Philosophy”（zhi 志＝intention/aim/aspiration）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "心之志：意图、志向（intention/aspiration）。",
+      "pool_key": "志"
+    },
+    {
+      "key": "ci (kindness)",
+      "source": "慈",
+      "source_lang": "zh-Hant",
+      "target": "慈（kindness/compassion）",
+      "basis": "SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Confucius”（ci 慈＝compassion/loving kindness）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "德目/情感：慈（loving kindness），老子三宝之一。",
+      "pool_key": "慈"
+    },
+    {
+      "key": "wen",
+      "source": "文",
+      "source_lang": "zh-Hant",
+      "target": "文（culture/literature/pattern；与武对举）",
+      "basis": "SEP “Chan Buddhism”／“Metaphysics in Chinese Philosophy”（wen 文＝culture/literature, vs wu 武）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "中国思想核心词：文（culture/literature/pattern），与武、质对举。",
+      "pool_key": "文"
+    },
+    {
+      "key": "sheng",
+      "source": "生",
+      "source_lang": "zh-Hant",
+      "target": "生（life/growth/generativity）",
+      "basis": "SEP “Metaphysics in Chinese Philosophy”／“Modern Confucianism”（sheng 生＝life/growth；shengsheng buxi 生生不息）＋2026-12-28 检索凭证",
+      "first": "chinese-metaphysics",
+      "note": "生命、生长、创生（life/growth/generativity）。",
+      "pool_key": "生"
+    },
+    {
+      "key": "yi (difference)",
+      "source": "異",
+      "source_lang": "zh-Hant",
+      "target": "异（difference；与同对举）",
+      "basis": "SEP “Mohist Canons”／“Epistemology in Chinese Philosophy”（yi 異＝difference vs tong 同）＋2026-12-28 检索凭证",
+      "first": "chinese-epistemology",
+      "note": "同异之辨：异（difference）；TBX viśeṣa（异（特殊））为胜论义，非此。",
+      "pool_key": "異"
+    },
+    {
+      "key": "zhen (authentic)",
+      "source": "真",
+      "source_lang": "zh-Hant",
+      "target": "真（authentic/natural/true；与伪对举）",
+      "basis": "SEP “Daoism”／“Zhuangzi”（zhen 真＝authentic/natural vs wei 偽）＋2026-12-28 检索凭证",
+      "first": "chinese-translate-interpret",
+      "note": "道家/庄子：真（authentic, natural, true），与伪对举。",
+      "pool_key": "真"
+    },
+    {
+      "key": "xin (trustworthiness)",
+      "source": "信",
+      "source_lang": "zh-Hant",
+      "target": "信（trustworthiness；五常之一）",
+      "basis": "SEP “Confucius”／“Gender in Confucian Philosophy”（xin 信＝trustworthiness/trust）＋2026-12-28 检索凭证",
+      "first": "confucian-gender",
+      "note": "儒家德目：信（trustworthiness/faithfulness），五常之一。",
+      "pool_key": "信"
+    },
+    {
+      "key": "qi (vessels)",
+      "source": "器",
+      "source_lang": "zh-Hant",
+      "target": "器（vessels/implements；与道对举）",
+      "basis": "SEP “Metaphysics in Chinese Philosophy”（qi 器＝utensils/vessels, vs dao 道）＋2026-12-28 检索凭证",
+      "first": "chinese-metaphysics",
+      "note": "形而下之器（vessels/implements），与道对举；键加限定以别于气（qi）。",
+      "pool_key": "器"
+    },
+    {
+      "key": "liangzhi",
+      "source": "良知",
+      "source_lang": "zh-Hant",
+      "target": "良知（innate moral knowledge；王阳明）",
+      "basis": "SEP “Epistemology in Chinese Philosophy”／“Song-Ming Confucianism”（liangzhi 良知＝innate knowledge）＋2026-12-28 检索凭证",
+      "first": "chinese-epistemology",
+      "note": "王阳明核心概念：良知（innate moral knowledge）；TBX synderesis（良知）为经院哲学术语，非此义。",
+      "pool_key": "良知"
+    },
+    {
+      "key": "gong (impartiality)",
+      "source": "公",
+      "source_lang": "zh-Hant",
+      "target": "公（impartiality/public；与私对举）",
+      "basis": "SEP “Legalism in Chinese Philosophy”（gong 公＝impartiality, vs si 私）＋2026-12-28 检索凭证",
+      "first": "chinese-legalism",
+      "note": "公/私对举：公正、公共（impartiality/public）。",
+      "pool_key": "公"
+    },
+    {
+      "key": "fenli",
+      "source": "分理",
+      "source_lang": "zh-Hant",
+      "target": "分理（principle of analysis/pattern of differentiation；戴震）",
+      "basis": "SEP “Analysis”（Dai Zhen fēnlǐ 分理）＋2026-12-28 检索凭证",
+      "first": "analysis",
+      "note": "戴震术语：分理（fēnlǐ），分别条理/分析之理。",
+      "pool_key": "分理"
+    },
+    {
+      "key": "lienü",
+      "source": "列女",
+      "source_lang": "zh-Hant",
+      "target": "列女（exemplary women；贤良女性）",
+      "basis": "学界通行（刘向《列女传》研究；Anne Behnke Kinney, Exemplary Women of Early China）＋2026-12-28 检索凭证",
+      "first": "confucian-gender",
+      "note": "儒家性别语境指贤良/杰出女性，《列女传》所收列女；非普通妇女泛称。",
+      "pool_key": "列女"
+    },
+    {
+      "key": "lihai",
+      "source": "利害",
+      "source_lang": "zh-Hant",
+      "target": "利害（benefit and harm）",
+      "basis": "SEP “Mohist Canons”／“Zhuangzi”（li hai 利害＝benefit-harm）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "墨家/庄子规范论：利害（benefit and harm）对举。",
+      "pool_key": "利害"
+    },
+    {
+      "key": "yong (courage)",
+      "source": "勇",
+      "source_lang": "zh-Hant",
+      "target": "勇（courage）",
+      "basis": "SEP “Confucius”／“The Emotions in Early Chinese Philosophy”（yong 勇＝courage）＋2026-12-28 检索凭证",
+      "first": "confucius",
+      "note": "儒家德目：勇（courage）。",
+      "pool_key": "勇"
+    },
+    {
+      "key": "he (matching)",
+      "source": "合",
+      "source_lang": "zh-Hant",
+      "target": "合（matching/combining；墨辩）",
+      "basis": "SEP “Mohist Canons”／“Zhuangzi”（he 合＝matching/combine）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩：合（matching names to things）；庄子：合（combine）。",
+      "pool_key": "合"
+    },
+    {
+      "key": "yi (unity)",
+      "source": "壹",
+      "source_lang": "zh-Hant",
+      "target": "壹（unity；虚壹而静）",
+      "basis": "SEP “Xunzi”／“Legalism in Chinese Philosophy”（yi 壹＝unity/the One）＋2026-12-28 检索凭证",
+      "first": "chinese-legalism",
+      "note": "荀子“虚壹而静”之壹（unity）；《商君书》“壹”义。",
+      "pool_key": "壹"
+    },
+    {
+      "key": "tiandi",
+      "source": "天地",
+      "source_lang": "zh-Hant",
+      "target": "天地（heaven and earth）",
+      "basis": "SEP “Daoism”（tiandi 天地＝heaven & earth）＋2026-12-28 检索凭证",
+      "first": "daoism",
+      "note": "宇宙论基本对举：天地（heaven and earth）。",
+      "pool_key": "天地"
+    },
+    {
+      "key": "tianzhi",
+      "source": "天志",
+      "source_lang": "zh-Hant",
+      "target": "天志（Heaven’s Will；墨子）",
+      "basis": "SEP “Mohist Canons”／“Daoism”（tian zhi 天志＝Heaven’s Will）＋2026-12-28 检索凭证",
+      "first": "daoism",
+      "note": "墨子核心主张：天志（Heaven’s Will）。",
+      "pool_key": "天志"
+    },
+    {
+      "key": "chang (constancy)",
+      "source": "常",
+      "source_lang": "zh-Hant",
+      "target": "常（constancy；恒常）",
+      "basis": "SEP “Xunzi”／“Translating and Interpreting Chinese Philosophy”（chang 常＝constant/constancy）＋2026-12-28 检索凭证",
+      "first": "chinese-epistemology",
+      "note": "恒常、常道（constancy）；与无常对举。",
+      "pool_key": "常"
+    },
+    {
+      "key": "ceyin",
+      "source": "惻隱",
+      "source_lang": "zh-Hant",
+      "target": "恻隐（pity/compassion；四端之一）",
+      "basis": "SEP “Confucius”／“The Emotions in Early Chinese Philosophy”（ceyin 惻隱＝pity and compassion）＋2026-12-28 检索凭证",
+      "first": "confucius",
+      "note": "孟子四端之一：恻隐（pity/compassion）。",
+      "pool_key": "惻隱"
+    },
+    {
+      "key": "fangzhong",
+      "source": "房中",
+      "source_lang": "zh-Hant",
+      "target": "房中（sexual arts/bedchamber practices）",
+      "basis": "SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（fang zhong 房中＝sexual arts）＋2026-12-28 检索凭证",
+      "first": "chinese-phil-medicine",
+      "note": "古代方技/房中术（sexual arts）。",
+      "pool_key": "房中"
+    },
+    {
+      "key": "tui (extension)",
+      "source": "推",
+      "source_lang": "zh-Hant",
+      "target": "推（analogical extension/pushing；墨辩）",
+      "basis": "SEP “Mohist Canons”（tui 推＝pushing/analogical extension）＋2026-12-28 检索凭证",
+      "first": "analysis",
+      "note": "墨辩推理法：推（analogical extension），与譬、侔、援并列。",
+      "pool_key": "推"
+    },
+    {
+      "key": "zhenzhi",
+      "source": "真知",
+      "source_lang": "zh-Hant",
+      "target": "真知（genuine knowledge）",
+      "basis": "SEP “Epistemology in Chinese Philosophy”／“Song-Ming Confucianism”（zhenzhi 真知＝genuine knowledge）＋2026-12-28 检索凭证",
+      "first": "chinese-epistemology",
+      "note": "宋明理学认识论：真知（genuine knowledge），与常知对举。",
+      "pool_key": "真知"
+    },
+    {
+      "key": "shengren",
+      "source": "聖人",
+      "source_lang": "zh-Hant",
+      "target": "圣人（sage）",
+      "basis": "SEP “Xunzi”／“Korean Confucianism”（shengren 聖人＝sage）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "儒家理想人格：圣人（sage）。",
+      "pool_key": "聖人"
+    },
+    {
+      "key": "shuo (explanation)",
+      "source": "說",
+      "source_lang": "zh-Hant",
+      "target": "说（explanation；墨辩）",
+      "basis": "SEP “Mohist Canons”（shuo 說＝explanation）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩：说（explanation），与经对举。",
+      "pool_key": "說"
+    },
+    {
+      "key": "wei (calling)",
+      "source": "謂",
+      "source_lang": "zh-Hant",
+      "target": "谓（calling/designating；墨辩）",
+      "basis": "SEP “Mohist Canons”（wei 謂＝calling, speech act）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩言语行为：谓（calling）；与举、指对举。",
+      "pool_key": "謂"
+    },
+    {
+      "key": "jing (tranquility)",
+      "source": "靜",
+      "source_lang": "zh-Hant",
+      "target": "静（tranquility/stillness）",
+      "basis": "SEP “Xunzi”／“Song-Ming Confucianism”（jing 靜＝tranquility）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "虚壹而静／主静：静（tranquility/stillness）。",
+      "pool_key": "靜"
+    },
+    {
+      "key": "sancong",
+      "source": "三從",
+      "source_lang": "zh-Hant",
+      "target": "三从（threefold following/dependency）",
+      "basis": "SEP “Gender in Confucian Philosophy”（sancong 三從＝three-fold following/dependency）＋2026-12-28 检索凭证",
+      "first": "confucian-gender",
+      "note": "儒家妇道：三从（在家从父、既嫁从夫、夫死从子）。",
+      "pool_key": "三從"
+    },
+    {
+      "key": "Shangdi",
+      "source": "上帝",
+      "source_lang": "zh-Hant",
+      "target": "上帝（High God/Shangdi）",
+      "basis": "SEP “Confucius”／“Korean Confucianism”（Shangdi 上帝＝High God）＋2026-12-28 检索凭证",
+      "first": "confucius",
+      "note": "商周至上神：上帝（Shangdi/High God）。",
+      "pool_key": "上帝"
+    },
+    {
+      "key": "hobal",
+      "source": "互發",
+      "source_lang": "zh-Hant",
+      "target": "互发（alternate issuance；韩国性理学）",
+      "basis": "SEP “Korean Confucianism”／“Korean Philosophy”（hobal 互發＝alternate issuance）＋2026-12-28 检索凭证",
+      "first": "korean-confucianism",
+      "note": "退溪李滉理气论：理气互发（hobal）。",
+      "pool_key": "互發"
+    },
+    {
+      "key": "renqing",
+      "source": "人情",
+      "source_lang": "zh-Hant",
+      "target": "人情（human feelings/natural dispositions）",
+      "basis": "SEP “The Emotions in Early Chinese Philosophy”（ren qing 人情＝human nature/feelings）＋2026-12-28 检索凭证",
+      "first": "emotions-chinese",
+      "note": "人情：人的自然情感/本性；与天壤之情对举。",
+      "pool_key": "人情"
+    },
+    {
+      "key": "renyi",
+      "source": "仁義",
+      "source_lang": "zh-Hant",
+      "target": "仁义（benevolence and righteousness）",
+      "basis": "SEP “Legalism in Chinese Philosophy”／“Translating and Interpreting Chinese Philosophy”（renyi 仁義＝benevolence and righteousness）＋2026-12-28 检索凭证",
+      "first": "chinese-legalism",
+      "note": "儒家双德：仁义（benevolence and righteousness）。",
+      "pool_key": "仁義"
+    },
+    {
+      "key": "dui",
+      "source": "兌",
+      "source_lang": "zh-Hant",
+      "target": "兑（Dui hexagram；兑卦）",
+      "basis": "SEP “Chinese Philosophy of Change (Yijing)”附录（Dui 兌，Joy）＋2026-12-28 检索凭证",
+      "first": "chinese-change",
+      "note": "《周易》第58卦兑（Dui/Joy）；参照 TBX qian/kun 卦名条。",
+      "pool_key": "兌"
+    },
+    {
+      "key": "neidan",
+      "source": "內丹",
+      "source_lang": "zh-Hant",
+      "target": "内丹（internal alchemy）",
+      "basis": "SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（nei dan 內丹＝internal alchemy）＋2026-12-28 检索凭证",
+      "first": "chinese-phil-medicine",
+      "note": "道教/中医：内丹（internal alchemy），与外丹对举。",
+      "pool_key": "內丹"
+    },
+    {
+      "key": "jian (inclusion)",
+      "source": "兼",
+      "source_lang": "zh-Hant",
+      "target": "兼（inclusive whole；与体对举）",
+      "basis": "SEP “Mohist Canons”（jian 兼＝included within a single whole vs ti 體）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩整体—部分论：兼（inclusive whole），与体（part）对举。",
+      "pool_key": "兼"
+    },
+    {
+      "key": "fenxi",
+      "source": "分析",
+      "source_lang": "zh-Hant",
+      "target": "分析（analysis；戴震）",
+      "basis": "SEP “Analysis”（Dai Zhen fēnxī 分析一节）＋2026-12-28 检索凭证",
+      "first": "analysis",
+      "note": "戴震/现代汉语：分析（fēnxī），与分理相关。",
+      "pool_key": "分析"
+    },
+    {
+      "key": "tong yi",
+      "source": "同異",
+      "source_lang": "zh-Hant",
+      "target": "同异（same and different；与是非对举）",
+      "basis": "SEP “Mohist Canons”／“Xunzi”（tongyi 同異＝same and different）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "中国逻辑/名学：同异（same and different）；TBX bhedābheda（同异）为梵语不一不异义。",
+      "pool_key": "同異"
+    },
+    {
+      "key": "Weishizong",
+      "source": "唯識宗",
+      "source_lang": "zh-Hant",
+      "target": "唯识宗（Consciousness-Only school；法相宗）",
+      "basis": "SEP “Chan Buddhism”／“Epistemology in Chinese Philosophy”（Weishizong 唯識宗＝Consciousness-Only）；佛学大辞典“唯识宗”条＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "汉传佛教宗派：唯识宗（法相宗），与天台、华严并称。",
+      "pool_key": "唯識宗"
+    },
+    {
+      "key": "shihe",
+      "source": "噬嗑",
+      "source_lang": "zh-Hant",
+      "target": "噬嗑（Shihe hexagram；第21卦）",
+      "basis": "SEP “Chinese Philosophy of Change (Yijing)”（Shihe 噬嗑，Biting Through, #21）＋2026-12-28 检索凭证",
+      "first": "chinese-change",
+      "note": "《周易》第21卦噬嗑；附录另见 Shike 拼写。",
+      "pool_key": "噬嗑"
+    },
+    {
+      "key": "si de",
+      "source": "四德",
+      "source_lang": "zh-Hant",
+      "target": "四德（four womanly virtues；妇德、妇言、妇容、妇功）",
+      "basis": "SEP “Gender in Confucian Philosophy”（side 四德＝four womanly virtues）＋2026-12-28 检索凭证",
+      "first": "confucian-gender",
+      "note": "儒家女教：四德（妇德、妇言、妇容、妇功）。",
+      "pool_key": "四德"
+    },
+    {
+      "key": "waidan",
+      "source": "外丹",
+      "source_lang": "zh-Hant",
+      "target": "外丹（external alchemy）",
+      "basis": "SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（wai dan 外丹＝external alchemy）＋2026-12-28 检索凭证",
+      "first": "chinese-phil-medicine",
+      "note": "道教/中医：外丹（external alchemy），与内丹对举。",
+      "pool_key": "外丹"
+    },
+    {
+      "key": "tianzi",
+      "source": "天子",
+      "source_lang": "zh-Hant",
+      "target": "天子（Son of Heaven）",
+      "basis": "SEP “Confucius”／“Daoism”（tianzi 天子＝Son of Heaven）＋2026-12-28 检索凭证",
+      "first": "confucius",
+      "note": "政治神学称号：天子（Son of Heaven）。",
+      "pool_key": "天子"
+    },
+    {
+      "key": "tiandao",
+      "source": "天道",
+      "source_lang": "zh-Hant",
+      "target": "天道（Way of Heaven）",
+      "basis": "SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Dai Zhen”（Tian Dao 天道＝Heaven’s Way）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "天道（Way of Heaven），与人道对举。",
+      "pool_key": "天道"
+    },
+    {
+      "key": "shi xu",
+      "source": "實虛",
+      "source_lang": "zh-Hant",
+      "target": "实虚（true/false；《论衡》真理论对举）",
+      "basis": "SEP “Primitivist Theories of Truth”（SHI/xu 實虛，王充《论衡》真理论术语对）＋2026-12-28 检索凭证",
+      "first": "truth-primitivist",
+      "note": "王充真理论三对术语之一：实/虚（true/false）。",
+      "pool_key": "實虛"
+    },
+    {
+      "key": "juyun",
+      "source": "居運",
+      "source_lang": "zh-Hant",
+      "target": "居运（residence and migration；墨辩分类标准）",
+      "basis": "SEP “Mohist Canons”（jū yùn 居運，区分事物标准之一）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩事物分类标准：居运（residence and migration）。",
+      "pool_key": "居運"
+    },
+    {
+      "key": "xun",
+      "source": "巽",
+      "source_lang": "zh-Hant",
+      "target": "巽（Xun hexagram；巽卦）",
+      "basis": "SEP “Chinese Philosophy of Change (Yijing)”附录（Xun 巽，Compliance）＋2026-12-28 检索凭证",
+      "first": "chinese-change",
+      "note": "《周易》第57卦巽（Xun/Compliance）。",
+      "pool_key": "巽"
+    },
+    {
+      "key": "xingmao",
+      "source": "形貌",
+      "source_lang": "zh-Hant",
+      "target": "形貌（shape and look；墨辩分类标准）",
+      "basis": "SEP “Mohist Canons”（xíng mào 形貌＝shape and look）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩事物分类标准：形貌（shape and look）。",
+      "pool_key": "形貌"
+    },
+    {
+      "key": "dexing zhizhi",
+      "source": "德性之知",
+      "source_lang": "zh-Hant",
+      "target": "德性之知（knowledge of the virtuous nature）",
+      "basis": "SEP “Song-Ming Confucianism”／“Modern Confucianism”（dexing zhi zhi 德性之知）＋2026-12-28 检索凭证",
+      "first": "confucianism-modern",
+      "note": "张载/程朱：德性之知，与见闻之知对举。",
+      "pool_key": "德性之知"
+    },
+    {
+      "key": "xinqi",
+      "source": "心氣",
+      "source_lang": "zh-Hant",
+      "target": "心气（heart-mind’s vital stuff；戴震）",
+      "basis": "SEP “Dai Zhen”（xinqi 心氣＝heart-mind’s vital stuff）＋2026-12-28 检索凭证",
+      "first": "dai-zhen",
+      "note": "戴震哲学：心气（heart-mind’s vital stuff）。",
+      "pool_key": "心氣"
+    },
+    {
+      "key": "zhong (loyalty)",
+      "source": "忠",
+      "source_lang": "zh-Hant",
+      "target": "忠（loyalty）",
+      "basis": "SEP “Confucius”／“The Emotions in Early Chinese Philosophy”（zhong 忠＝loyalty）＋2026-12-28 检索凭证",
+      "first": "confucius",
+      "note": "儒家德目：忠（loyalty）。",
+      "pool_key": "忠"
+    },
+    {
+      "key": "si (thinking)",
+      "source": "思",
+      "source_lang": "zh-Hant",
+      "target": "思（thinking/reflection）",
+      "basis": "SEP “Mind (Heart-Mind) in Chinese Philosophy”／“The Emotions in Early Chinese Philosophy”（si 思＝thinking/longing）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "心之思：思虑/思念（thinking/reflection）。",
+      "pool_key": "思"
+    },
+    {
+      "key": "xing e",
+      "source": "性惡",
+      "source_lang": "zh-Hant",
+      "target": "性恶（human nature is evil；荀子）",
+      "basis": "SEP “Xunzi”（Xing E 性惡，chapter 23，human nature is bad）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "荀子核心主张：性恶（human nature is evil）。",
+      "pool_key": "性惡"
+    },
+    {
+      "key": "seongnihak",
+      "source": "性理學",
+      "source_lang": "zh-Hant",
+      "target": "性理学（School of Nature and Principle；韩国性理学）",
+      "basis": "SEP “Korean Confucianism”（sŏngnihak 性理學＝School of Principle and Human Nature）＋2026-12-28 检索凭证",
+      "first": "korean-confucianism",
+      "note": "朝鲜儒学：性理学（sŏngnihak），与理学（lixue）相区分。",
+      "pool_key": "性理學"
+    },
+    {
+      "key": "lü (deliberation)",
+      "source": "慮",
+      "source_lang": "zh-Hant",
+      "target": "虑（deliberation/forethought）",
+      "basis": "SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Mohist Canons”（lv 慮＝deliberation）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "心之虑：思虑、谋划（deliberation/forethought）。",
+      "pool_key": "慮"
+    },
+    {
+      "key": "zhi (pointing)",
+      "source": "指",
+      "source_lang": "zh-Hant",
+      "target": "指（pointing/designation；墨辩/庄子）",
+      "basis": "SEP “Mohist Canons”／“Zhuangzi”（zhi 指＝point/indicate）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "名辩语用：指（pointing/designation）。",
+      "pool_key": "指"
+    },
+    {
+      "key": "wenli",
+      "source": "文理",
+      "source_lang": "zh-Hant",
+      "target": "文理（refined patterns；戴震）",
+      "basis": "SEP “Analysis”（Dai Zhen wénlǐ 文理）＋2026-12-28 检索凭证",
+      "first": "analysis",
+      "note": "戴震术语：文理（refined patterns/the lǐ governing the arts）。",
+      "pool_key": "文理"
+    },
+    {
+      "key": "wujiu",
+      "source": "无咎",
+      "source_lang": "zh-Hans",
+      "target": "无咎（without blame；《周易》占辞）",
+      "basis": "SEP “Chinese Philosophy of Change (Yijing)”（wujiu 无咎＝without blame）＋2026-12-28 检索凭证",
+      "first": "chinese-change",
+      "note": "《周易》占辞：无咎（without blame）；原文用简体“无”。",
+      "pool_key": "无咎"
+    },
+    {
+      "key": "weifa",
+      "source": "未發",
+      "source_lang": "zh-Hant",
+      "target": "未发（not yet aroused；未发已发）",
+      "basis": "SEP “Korean Confucianism”／“Korean Philosophy”（mibal 未發＝not yet aroused）＋2026-12-28 检索凭证",
+      "first": "korean-confucianism",
+      "note": "宋明理学/朝鲜性理学：未发（not yet aroused），与已发对举。",
+      "pool_key": "未發"
+    },
+    {
+      "key": "benxing",
+      "source": "本性",
+      "source_lang": "zh-Hant",
+      "target": "本性（original/inherent nature）",
+      "basis": "SEP “Chan Buddhism”／“Song-Ming Confucianism”（benxing 本性＝original/inherent nature）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "禅宗/理学：本性（original nature）。",
+      "pool_key": "本性"
+    },
+    {
+      "key": "bencao",
+      "source": "本草",
+      "source_lang": "zh-Hant",
+      "target": "本草（materia medica）",
+      "basis": "SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（bencao 本草＝materia medica）＋2026-12-28 检索凭证",
+      "first": "chinese-phil-medicine",
+      "note": "中国医药学：本草（materia medica）。",
+      "pool_key": "本草"
+    },
+    {
+      "key": "benjue",
+      "source": "本覺",
+      "source_lang": "zh-Hant",
+      "target": "本觉（original enlightenment）",
+      "basis": "SEP “Chan Buddhism”／“Korean Philosophy”（benjue 本覺＝original enlightenment）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "《大乘起信论》/禅宗：本觉（original enlightenment）。",
+      "pool_key": "本覺"
+    },
+    {
+      "key": "benti",
+      "source": "本體",
+      "source_lang": "zh-Hant",
+      "target": "本体（substance/root-substance）",
+      "basis": "SEP “Metaphysics in Chinese Philosophy”／“The Emotions in Early Chinese Philosophy”（benti 本體）＋2026-12-28 检索凭证",
+      "first": "chinese-metaphysics",
+      "note": "宋明理学及本体论：本体（benti/root-substance）。",
+      "pool_key": "本體"
+    },
+    {
+      "key": "quanheng",
+      "source": "權衡",
+      "source_lang": "zh-Hant",
+      "target": "权衡（balance/weighing；韩国儒学）",
+      "basis": "SEP “Korean Confucianism”／“Korean Philosophy”（kwŏnhyŏng 權衡＝balance）＋2026-12-28 检索凭证",
+      "first": "korean-confucianism",
+      "note": "朝鲜儒学心论：权衡（balance）；与 quan (discretion) 相关而非同条。",
+      "pool_key": "權衡"
+    },
+    {
+      "key": "muyi",
+      "source": "母儀",
+      "source_lang": "zh-Hant",
+      "target": "母仪（maternal rectitude）",
+      "basis": "SEP “Gender in Confucian Philosophy”（muyi 母儀＝maternal rectitude）＋2026-12-28 检索凭证",
+      "first": "confucian-gender",
+      "note": "《列女传》德行之一：母仪（maternal rectitude）。",
+      "pool_key": "母儀"
+    },
+    {
+      "key": "wuzuo",
+      "source": "無作",
+      "source_lang": "zh-Hant",
+      "target": "无作（unmade/unconditioned；天台）",
+      "basis": "SEP “Tiantai Buddhism”（wuzuo 無作＝unmade, Perfect Teaching）＋2026-12-28 检索凭证",
+      "first": "buddhism-tiantai",
+      "note": "天台四教：无作（unmade），别教/圆教义。",
+      "pool_key": "無作"
+    },
+    {
+      "key": "wuxin",
+      "source": "無心",
+      "source_lang": "zh-Hant",
+      "target": "无心（no-mind）",
+      "basis": "SEP “Chan Buddhism”／“Japanese Zen Buddhist Philosophy”（wuxin 無心＝no-mind）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "禅宗/日本禅：无心（no-mind）。",
+      "pool_key": "無心"
+    },
+    {
+      "key": "wunian",
+      "source": "無念",
+      "source_lang": "zh-Hant",
+      "target": "无念（without-thinking/no-thought）",
+      "basis": "SEP “Chan Buddhism”（wunian 無念＝without-thinking）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "《坛经》/禅宗：无念（without-thinking）。",
+      "pool_key": "無念"
+    },
+    {
+      "key": "ran fou",
+      "source": "然否",
+      "source_lang": "zh-Hant",
+      "target": "然否（is/is not the case；《论衡》真理论对举）",
+      "basis": "SEP “Primitivist Theories of Truth”（ran/fou 然否，王充《论衡》真理论术语对）＋2026-12-28 检索凭证",
+      "first": "truth-primitivist",
+      "note": "王充真理论三对术语之一：然/否（is the case/is not）。",
+      "pool_key": "然否"
+    },
+    {
+      "key": "kuangju",
+      "source": "狂舉",
+      "source_lang": "zh-Hant",
+      "target": "狂举（wild presenting；墨辩）",
+      "basis": "SEP “Mohist Canons”／“Zhuangzi”（kuangju 狂舉＝wild presenting）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩反面举例：狂举（wild presenting/picking out）。",
+      "pool_key": "狂舉"
+    },
+    {
+      "key": "li yi fen shu",
+      "source": "理一分殊",
+      "source_lang": "zh-Hant",
+      "target": "理一分殊（li is one but distinguished as many）",
+      "basis": "SEP “Metaphysics in Chinese Philosophy”／“Korean Philosophy”（li yi fen shu 理一分殊）＋2026-12-28 检索凭证",
+      "first": "chinese-metaphysics",
+      "note": "宋明理学/朝鲜儒学命题：理一分殊。",
+      "pool_key": "理一分殊"
+    },
+    {
+      "key": "dang (fitting)",
+      "source": "當",
+      "source_lang": "zh-Hant",
+      "target": "当（fitting/hitting；墨辩）",
+      "basis": "SEP “Mohist Canons”／“Zhuangzi”（dang 當＝fits/hits）＋2026-12-28 检索凭证",
+      "first": "mohist-canons",
+      "note": "墨辩/庄子语义：当（fitting/hitting the thing）。",
+      "pool_key": "當"
+    },
+    {
+      "key": "yi (hexagram)",
+      "source": "益",
+      "source_lang": "zh-Hant",
+      "target": "益（Yi hexagram；第42卦，增益）",
+      "basis": "SEP “Chinese Philosophy of Change (Yijing)”（Yi 益，Increase, #42）＋2026-12-28 检索凭证",
+      "first": "chinese-change",
+      "note": "《周易》第42卦益（Increase）；与“利益”义区分。",
+      "pool_key": "益"
+    },
+    {
+      "key": "zhi (uprightness)",
+      "source": "直",
+      "source_lang": "zh-Hant",
+      "target": "直（uprightness）",
+      "basis": "SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Confucius”（zhi 直＝uprightness）＋2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "儒家德目：直（uprightness）。",
+      "pool_key": "直"
+    },
+    {
+      "key": "zhenxin",
+      "source": "眞心",
+      "source_lang": "zh-Hant",
+      "target": "真心（true/authentic mind；禅/韩国佛教）",
+      "basis": "SEP “Chan Buddhism”／“Korean Philosophy”（zhenxin 眞心＝authentic heartmind/True Mind）＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "禅宗/韩国佛教：真心（true mind）；TBX magokoro（真心）为日本神道概念，非此。",
+      "pool_key": "眞心"
+    },
+    {
+      "key": "shenxian",
+      "source": "神仙",
+      "source_lang": "zh-Hant",
+      "target": "神仙（immortals/immortality practices）",
+      "basis": "SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（shen xian 神仙＝immortality practices）＋2026-12-28 检索凭证",
+      "first": "chinese-phil-medicine",
+      "note": "道教/方技：神仙（immortals/immortality practices）。",
+      "pool_key": "神仙"
+    },
+    {
+      "key": "si (selfishness)",
+      "source": "私",
+      "source_lang": "zh-Hant",
+      "target": "私（selfishness/private；与公对举）",
+      "basis": "SEP “Legalism in Chinese Philosophy”／“Song-Ming Confucianism”（si 私＝selfishness, vs gong 公）＋2026-12-28 检索凭证",
+      "first": "chinese-legalism",
+      "note": "公私对举：私（selfishness/private）。",
+      "pool_key": "私"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "辯",
+      "tbx_keys": [
+        "bian"
+      ],
+      "note": "繁体异形；对应既有 bian（辩），墨辩论辩义"
+    },
+    {
+      "pool_key": "義",
+      "tbx_keys": [
+        "yi"
+      ],
+      "note": "繁体异形；对应既有 yi（义），儒家正当/宜义；TBX artha 为梵语“义”另条"
+    },
+    {
+      "pool_key": "禮",
+      "tbx_keys": [
+        "ritual propriety"
+      ],
+      "note": "繁体异形；对应既有 ritual propriety（礼；li）"
+    },
+    {
+      "pool_key": "法",
+      "tbx_keys": [
+        "fa",
+        "dharma / dharmas"
+      ],
+      "note": "法度/标准义对应既有 fa（法度）；佛教法义对应 dharma / dharmas（法）"
+    },
+    {
+      "pool_key": "體",
+      "tbx_keys": [
+        "ti"
+      ],
+      "note": "对应既有 ti（体）；与 yong（用）对举"
+    },
+    {
+      "pool_key": "孝",
+      "tbx_keys": [
+        "filial piety"
+      ],
+      "note": "对应既有 filial piety（孝道）；孝为德目单字形/短形"
+    },
+    {
+      "pool_key": "智",
+      "tbx_keys": [
+        "Wisdom"
+      ],
+      "note": "对应既有 Wisdom（智慧）；智为单字/经典形"
+    },
+    {
+      "pool_key": "空",
+      "tbx_keys": [
+        "śūnyatā"
+      ],
+      "note": "对应既有 śūnyatā（空；佛教空义）"
+    },
+    {
+      "pool_key": "用",
+      "tbx_keys": [
+        "yong"
+      ],
+      "note": "对应既有 yong（用）；与 ti（体）对举"
+    },
+    {
+      "pool_key": "禪",
+      "tbx_keys": [
+        "Chan Buddhism"
+      ],
+      "note": "单字 禪/禅 为 Chan 之汉译；对应既有 Chan Buddhism（禅宗）"
+    },
+    {
+      "pool_key": "無為",
+      "tbx_keys": [
+        "wuwei / effortless action"
+      ],
+      "note": "繁体异形；对应既有 wuwei / effortless action（无为）"
+    },
+    {
+      "pool_key": "理學",
+      "tbx_keys": [
+        "lixue"
+      ],
+      "note": "繁体异形；对应既有 lixue（理学）"
+    },
+    {
+      "pool_key": "道家",
+      "tbx_keys": [
+        "Daoism"
+      ],
+      "note": "对应既有 Daoism（道家）"
+    },
+    {
+      "pool_key": "中庸",
+      "tbx_keys": [
+        "Zhongyong"
+      ],
+      "note": "对应既有 Zhongyong（《中庸》）"
+    },
+    {
+      "pool_key": "佛氏雜辨",
+      "tbx_keys": [
+        "Pulssi chappyŏn"
+      ],
+      "note": "对应既有 Pulssi chappyŏn（《佛氏杂辨》）"
+    },
+    {
+      "pool_key": "太極",
+      "tbx_keys": [
+        "taiji"
+      ],
+      "note": "繁体异形；对应既有 taiji（太极）"
+    },
+    {
+      "pool_key": "乾",
+      "tbx_keys": [
+        "qian"
+      ],
+      "note": "对应既有 qian（乾；卦名）"
+    },
+    {
+      "pool_key": "儒",
+      "tbx_keys": [
+        "Confucianism"
+      ],
+      "note": "对应既有 Confucianism（儒家思想）；儒（Ru）为单字名"
+    },
+    {
+      "pool_key": "兼愛",
+      "tbx_keys": [
+        "jian ai",
+        "impartial care"
+      ],
+      "note": "繁体异形；对应既有 jian ai（兼爱）及 impartial care（兼爱）"
+    },
+    {
+      "pool_key": "四書",
+      "tbx_keys": [
+        "Sishu"
+      ],
+      "note": "繁体异形；对应既有 Sishu（四书）"
+    },
+    {
+      "pool_key": "大學",
+      "tbx_keys": [
+        "Daxue"
+      ],
+      "note": "繁体异形；对应既有 Daxue（《大学》）；daigakkō 为日语大学校另条"
+    },
+    {
+      "pool_key": "尚書",
+      "tbx_keys": [
+        "Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+      ],
+      "note": "繁体异形；对应既有 Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents（《尚书》）"
+    },
+    {
+      "pool_key": "心學",
+      "tbx_keys": [
+        "xinxue"
+      ],
+      "note": "繁体异形；对应既有 xinxue（心学）"
+    },
+    {
+      "pool_key": "書經",
+      "tbx_keys": [
+        "Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents"
+      ],
+      "note": "书经为《尚书》别题；对应既有 Shangshu / Book of Documents / Shujing / Book of History / Classic of Documents（《尚书》（亦作“书经”））"
+    },
+    {
+      "pool_key": "未濟",
+      "tbx_keys": [
+        "weiji"
+      ],
+      "note": "繁体异形；对应既有 weiji（未济；卦名）"
+    },
+    {
+      "pool_key": "權",
+      "tbx_keys": [
+        "quan (discretion)"
+      ],
+      "note": "繁体异形；对应既有 quan (discretion)（权）"
+    },
+    {
+      "pool_key": "詩經",
+      "tbx_keys": [
+        "Shijing"
+      ],
+      "note": "繁体异形；对应既有 Shijing（《诗经》）"
+    },
+    {
+      "pool_key": "誠",
+      "tbx_keys": [
+        "cheng (authenticity)"
+      ],
+      "note": "繁体异形；对应既有 cheng (authenticity)（诚）"
+    },
+    {
+      "pool_key": "人心",
+      "tbx_keys": [
+        "human heart-mind"
+      ],
+      "note": "对应既有 human heart-mind（人心）"
+    },
+    {
+      "pool_key": "儒家",
+      "tbx_keys": [
+        "Confucianism"
+      ],
+      "note": "对应既有 Confucianism（儒家思想）；儒家为常称/短形"
+    },
+    {
+      "pool_key": "坤",
+      "tbx_keys": [
+        "kun"
+      ],
+      "note": "对应既有 kun（坤；卦名）"
+    },
+    {
+      "pool_key": "如來藏",
+      "tbx_keys": [
+        "tathāgatagarbha"
+      ],
+      "note": "繁体异形；对应既有 tathāgatagarbha（如来藏）"
+    },
+    {
+      "pool_key": "序卦",
+      "tbx_keys": [
+        "Xugua / 序卦"
+      ],
+      "note": "对应既有 Xugua / 序卦（《序卦传》）"
+    },
+    {
+      "pool_key": "形而上學",
+      "tbx_keys": [
+        "Metaphysics"
+      ],
+      "note": "繁体异形；对应既有 Metaphysics（形而上学）"
+    },
+    {
+      "pool_key": "感應",
+      "tbx_keys": [
+        "ganying"
+      ],
+      "note": "繁体异形；对应既有 ganying（感应）"
+    },
+    {
+      "pool_key": "既濟",
+      "tbx_keys": [
+        "jiji"
+      ],
+      "note": "繁体异形；对应既有 jiji（既济；卦名）"
+    },
+    {
+      "pool_key": "末",
+      "tbx_keys": [
+        "ben-mo"
+      ],
+      "note": "本末对举之单字（末=branch）；对应既有 ben-mo（本末）"
+    },
+    {
+      "pool_key": "本",
+      "tbx_keys": [
+        "ben-mo"
+      ],
+      "note": "本末对举之单字（本=root）；对应既有 ben-mo（本末）"
+    },
+    {
+      "pool_key": "氣學",
+      "tbx_keys": [
+        "qixue"
+      ],
+      "note": "繁体异形；对应既有 qixue（气学）"
+    },
+    {
+      "pool_key": "生生不息",
+      "tbx_keys": [
+        "shengsheng"
+      ],
+      "note": "“生生”之四字扩展形；对应既有 shengsheng（生生）"
+    }
+  ],
+  "person": [
+    {
+      "pool_key": "朱熹",
+      "note": "人名：朱熹（Zhu Xi，1130–1200，宋代理学集大成者）；归 I 组人名线"
+    },
+    {
+      "pool_key": "司馬遷",
+      "note": "人名：司马迁（Sima Qian，约前145–前90，史学家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "王充",
+      "note": "人名：王充（Wang Chong，27–约100，东汉思想家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "伏羲",
+      "note": "人名：伏羲（Fu Xi，上古传说人物）；归 I 组人名线"
+    },
+    {
+      "pool_key": "元曉",
+      "note": "人名：元晓（Wŏnhyo，617–686，新罗僧侣）；归 I 组人名线"
+    },
+    {
+      "pool_key": "劉向",
+      "note": "人名：刘向（Liu Xiang，前79–前8，西汉学者）；归 I 组人名线"
+    },
+    {
+      "pool_key": "商鞅",
+      "note": "人名：商鞅（Shang Yang，？–前338，法家政治家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "圓測",
+      "note": "人名：圆测（Wŏnch’ŭk，613–696，新罗僧侣）；归 I 组人名线"
+    },
+    {
+      "pool_key": "墨翟",
+      "note": "人名：墨翟（Mo Di，约前470–前391，墨家创始人）；归 I 组人名线"
+    },
+    {
+      "pool_key": "孔子",
+      "note": "人名：孔子（Kongzi/Confucius，前551–前479）；归 I 组人名线"
+    },
+    {
+      "pool_key": "慎到",
+      "note": "人名：慎到（Shen Dao，约前4世纪，法家学者）；归 I 组人名线"
+    },
+    {
+      "pool_key": "戴震",
+      "note": "人名：戴震（Dai Zhen，1724–1777，清代考据学家/哲学家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "文王",
+      "note": "人名：文王（King Wen of Zhou，周文王）；归 I 组人名线"
+    },
+    {
+      "pool_key": "李斯",
+      "note": "人名：李斯（Li Si，？–前208，秦丞相）；归 I 组人名线"
+    },
+    {
+      "pool_key": "梁啟超",
+      "note": "人名：梁启超（Liang Qichao，1873–1929，近代思想家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "熊十力",
+      "note": "人名：熊十力（Xiong Shili，1885–1968，现代新儒家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "牟宗三",
+      "note": "人名：牟宗三（Mou Zongsan，1909–1995，现代新儒家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "王陽明",
+      "note": "人名：王阳明（Wang Yangming，1472–1529，明代心学）；归 I 组人名线"
+    },
+    {
+      "pool_key": "班固",
+      "note": "人名：班固（Ban Gu，32/39–92，东汉史学家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "申不害",
+      "note": "人名：申不害（Shen Buhai，？–前337，法家）；归 I 组人名线"
+    },
+    {
+      "pool_key": "禹",
+      "note": "人名：禹（Yu，上古治水圣王）；归 I 组人名线"
+    },
+    {
+      "pool_key": "程頤",
+      "note": "人名：程颐（Cheng Yi，1033–1107，北宋理学家）；归 I 组人名线"
+    }
+  ],
+  "work": [
+    {
+      "pool_key": "性自命出",
+      "note": "书名：出土楚简《性自命出》（Xing zi ming chu），归 E2 书名线"
+    },
+    {
+      "pool_key": "顯正論",
+      "note": "书名：朝鲜佛教论著《显正论》（Hyŏnjŏngnon，Hamhŏ Kihwa），归 E2 书名线"
+    },
+    {
+      "pool_key": "修心訣",
+      "note": "书名：知讷《修心诀》（Susimgyŏl），归 E2 书名线"
+    },
+    {
+      "pool_key": "七克",
+      "note": "书名：庞迪我《七克》（Qike，Seven Victories），归 E2 书名线"
+    },
+    {
+      "pool_key": "中庸講義補",
+      "note": "书名：丁若镛《中庸讲义补》（Chungyong kangŭibo），归 E2 书名线"
+    },
+    {
+      "pool_key": "入學圖說",
+      "note": "书名：权近《入学图说》（Iphak tosŏl），归 E2 书名线"
+    },
+    {
+      "pool_key": "周禮",
+      "note": "书名：《周礼》（Zhouli / Rites of Zhou），归 E2 书名线"
+    },
+    {
+      "pool_key": "四七新編",
+      "note": "书名：朝鲜《四七新编》（Sach’il sinp’yŏ），归 E2 书名线"
+    },
+    {
+      "pool_key": "天主實義",
+      "note": "书名：利玛窦《天主实义》（Tianzhu shiyi），归 E2 书名线"
+    },
+    {
+      "pool_key": "天主實義跋",
+      "note": "书名：朝鲜《天主实义跋》（Ch’ŏnju sirŭi-bal），归 E2 书名线"
+    },
+    {
+      "pool_key": "天學問答",
+      "note": "书名：朝鲜《天学问答》（Ch’ŏnhak mundap），归 E2 书名线"
+    },
+    {
+      "pool_key": "天學考",
+      "note": "书名：朝鲜《天学考》（Ch’ŏnhakko），归 E2 书名线"
+    },
+    {
+      "pool_key": "孟子要義",
+      "note": "书名：丁若镛《孟子要义》（Maengja yoŭi），归 E2 书名线"
+    },
+    {
+      "pool_key": "彖",
+      "note": "书名/篇名：《易传·彖传》（Tuan，Judgment），归 E2 书名线"
+    },
+    {
+      "pool_key": "心氣理篇",
+      "note": "书名：郑道传《心气理篇》（Simgiri p’yŏn），归 E2 书名线"
+    },
+    {
+      "pool_key": "斥佛疏",
+      "note": "书名：白文宝《斥佛疏》（Ch’ŏkpulso），归 E2 书名线"
+    },
+    {
+      "pool_key": "春秋考徵",
+      "note": "书名：丁若镛《春秋考徵》（Ch’unch’u kojing），归 E2 书名线"
+    },
+    {
+      "pool_key": "朱子家禮",
+      "note": "书名：朱熹《朱子家礼》（Zhuzi jiali），归 E2 书名线"
+    },
+    {
+      "pool_key": "禮論",
+      "note": "书名/篇名：《荀子·礼论》（Li Lun），归 E2 书名线"
+    }
+  ],
+  "pool": [
+    {
+      "pool_key": "人",
+      "decision": "reject",
+      "note": "非术语：普通名词 human/humans 的汉字对译，非独立哲学术语"
+    },
+    {
+      "pool_key": "愛",
+      "decision": "pool",
+      "note": "留池：愛（ài）多义（love/favor/craving），与仁爱、兼爱、爱染分义未定；TBX 无独立条"
+    },
+    {
+      "pool_key": "中",
+      "decision": "pool",
+      "note": "留池：中（zhōng/zhòng）多义（中道之“中”／中才／中庸），TBX 无独立条，待分义"
+    },
+    {
+      "pool_key": "喜怒哀樂",
+      "decision": "reject",
+      "note": "非术语：《礼记》等四情并举之固定列举短语，非独立术语；分见各情"
+    },
+    {
+      "pool_key": "因",
+      "decision": "pool",
+      "note": "留池：因（yīn）语境为依赖（庄子“因是”）与语义根据（墨辩），与佛教因（hetu）分义；待定"
+    },
+    {
+      "pool_key": "惡",
+      "decision": "pool",
+      "note": "留池：惡（è 恶／wù 憎恶）两读两义，TBX 无独立条，待据语境分列"
+    },
+    {
+      "pool_key": "貌",
+      "decision": "reject",
+      "note": "非术语：普通名词 mào 貌（look/appearance），仅见形貌拆解，非独立术语"
+    },
+    {
+      "pool_key": "女",
+      "decision": "reject",
+      "note": "非术语：普通名词 woman/nü 女，性别词对译，非独立术语"
+    },
+    {
+      "pool_key": "好",
+      "decision": "reject",
+      "note": "非术语：普通动词/形容词 hao 好（like），普通情感词"
+    },
+    {
+      "pool_key": "家",
+      "decision": "reject",
+      "note": "非术语：学派通名/词缀（道家、儒家、法家之“家”），非独立术语"
+    },
+    {
+      "pool_key": "怒",
+      "decision": "reject",
+      "note": "非术语：普通情感词 anger/nu 怒，非独立术语"
+    },
+    {
+      "pool_key": "樂",
+      "decision": "pool",
+      "note": "留池：樂（lè 乐／yuè 乐）两读两义；TBX 仅有 sukha（梵语“乐”）译名“乐”，非同一概念，待分义"
+    },
+    {
+      "pool_key": "主",
+      "decision": "pool",
+      "note": "留池：主（zhǔ）多义（认识论主体／主宰义），TBX 无独立条，待分义"
+    },
+    {
+      "pool_key": "人之情",
+      "decision": "reject",
+      "note": "非术语：属格短语“人之情”（human qing/natural disposition），非独立术语；核心见情"
+    },
+    {
+      "pool_key": "友",
+      "decision": "pool",
+      "note": "留池：友（yǒu）“朋友／友谊”与五伦相关，是否独立术语待定；TBX 无条"
+    },
+    {
+      "pool_key": "取",
+      "decision": "pool",
+      "note": "留池：取（qǔ）“选取/取用”，见庄子选择语汇与易传“取”；独立术语身份待定"
+    },
+    {
+      "pool_key": "婦",
+      "decision": "reject",
+      "note": "非术语：普通名词 fu 婦（married woman），性别词对译"
+    },
+    {
+      "pool_key": "子",
+      "decision": "reject",
+      "note": "非术语：普通名词/称谓 zi 子（son/master/子），多义泛称"
+    },
+    {
+      "pool_key": "學",
+      "decision": "pool",
+      "note": "留池：學（xué）多作“心学/实学”等复合词成分，独立“学习”义例少，待定"
+    },
+    {
+      "pool_key": "文化",
+      "decision": "reject",
+      "note": "非术语：现代普通词“文化”（wenhua/culture），非专名术语"
+    },
+    {
+      "pool_key": "日",
+      "decision": "reject",
+      "note": "非术语：普通名词 ri 日（sun/day），字源举例"
+    },
+    {
+      "pool_key": "王",
+      "decision": "pool",
+      "note": "留池：王（wáng）普通君主称谓，是否作“真王/王道”术语分义待定"
+    },
+    {
+      "pool_key": "觀",
+      "decision": "pool",
+      "note": "留池：觀（guān）多义（《易》卦名“观”／观照、观察义），TBX 无条，待分义"
+    },
+    {
+      "pool_key": "介爾有心",
+      "decision": "reject",
+      "note": "非术语：天台智顗文句“介尔有心”之引文截片，非独立术语"
+    },
+    {
+      "pool_key": "分",
+      "decision": "reject",
+      "note": "非术语：汉字“分”之拼音 fēn，用于解释分理/分析词源，非独立术语（同 out-7 fēn 判）"
+    },
+    {
+      "pool_key": "別",
+      "decision": "reject",
+      "note": "非术语：天台“藏通别圆”之“别”（别教简称），抽取残片"
+    },
+    {
+      "pool_key": "别",
+      "decision": "reject",
+      "note": "非术语：“性别（xingbie）”之“别”字，抽取残片"
+    },
+    {
+      "pool_key": "動",
+      "decision": "reject",
+      "note": "非术语：普通词“动”，仅见“静中之动／动中之静”对举短语"
+    },
+    {
+      "pool_key": "卷一",
+      "decision": "reject",
+      "note": "非术语：古籍卷次“卷一”（引用出处），非术语"
+    },
+    {
+      "pool_key": "可道",
+      "decision": "pool",
+      "note": "留池：可道（kědào）《老子》首章语，诠释多歧（可言说之道／可循之路），译名待定"
+    },
+    {
+      "pool_key": "君",
+      "decision": "reject",
+      "note": "非术语：普通称谓 jun 君（ruler），非独立术语"
+    },
+    {
+      "pool_key": "哀",
+      "decision": "reject",
+      "note": "非术语：普通情感词 ai 哀（sorrow），非独立术语"
+    },
+    {
+      "pool_key": "喜怒",
+      "decision": "reject",
+      "note": "非术语：喜怒并举之列举短语，非独立术语"
+    },
+    {
+      "pool_key": "境注於心",
+      "decision": "reject",
+      "note": "非术语：湛然《止观义例》引文“境注于心”之截片，非独立术语"
+    },
+    {
+      "pool_key": "娶",
+      "decision": "reject",
+      "note": "非术语：普通动词 qu 娶（marry a wife），嫁娶词源说明"
+    },
+    {
+      "pool_key": "嫁",
+      "decision": "reject",
+      "note": "非术语：普通动词 jia 嫁（marry），嫁娶词源说明"
+    },
+    {
+      "pool_key": "客",
+      "decision": "pool",
+      "note": "留池：客（kè）仅见主客对举之“客体”义，与主条配套，是否立条待定"
+    },
+    {
+      "pool_key": "宰",
+      "decision": "pool",
+      "note": "留池：宰（zǎi）两义（官名“宰”／主宰义），TBX 无条，待分义"
+    },
+    {
+      "pool_key": "形",
+      "decision": "pool",
+      "note": "留池：形（xíng）仅见形体/形貌用例，是否为独立哲学术语（形/神、形而上）待定；TBX 仅有 morphê 希腊义"
+    },
+    {
+      "pool_key": "性命之情",
+      "decision": "reject",
+      "note": "非术语：属格短语“性命之情”（qing of xing-ming），非独立术语；核心见情"
+    },
+    {
+      "pool_key": "怨",
+      "decision": "reject",
+      "note": "非术语：普通情感词 yuan 怨（resentment），非独立术语"
+    },
+    {
+      "pool_key": "悔",
+      "decision": "pool",
+      "note": "留池：悔（huǐ）兼情绪词与《周易》占辞“悔”，是否独立术语待定"
+    },
+    {
+      "pool_key": "悟",
+      "decision": "pool",
+      "note": "留池：悟（wù）兼普通“理解”与佛教“觉悟”义，独立条待定"
+    },
+    {
+      "pool_key": "教",
+      "decision": "pool",
+      "note": "留池：教（jiào）“教导/教化”义，多作复合词成分，独立术语身份待定"
+    },
+    {
+      "pool_key": "文言",
+      "decision": "pool",
+      "note": "留池：文言（wényán）两义：文言文（classical written language）／《易传·文言》篇名，待分义"
+    },
+    {
+      "pool_key": "析",
+      "decision": "reject",
+      "note": "非术语：汉字“析”之拼音 xī，用于解释分析词源，非独立术语"
+    },
+    {
+      "pool_key": "正",
+      "decision": "pool",
+      "note": "留池：正（zhèng）兼形容词“正确”与标题术语“Proper Relations (Zheng 正)”，是否独立术语待定"
+    },
+    {
+      "pool_key": "漢",
+      "decision": "reject",
+      "note": "非术语：朝代名“汉”（Hàn），历史专名非术语"
+    },
+    {
+      "pool_key": "牛馬",
+      "decision": "reject",
+      "note": "非术语：墨辩合成词例“牛马”（oxen-and-horses），举例短语"
+    },
+    {
+      "pool_key": "男",
+      "decision": "reject",
+      "note": "非术语：普通名词 man/nan 男，性别词对译"
+    },
+    {
+      "pool_key": "畫",
+      "decision": "pool",
+      "note": "留池：畫（huà）“绘画/画”之单字，SEP 以字源说明为主，是否立术语条待定"
+    },
+    {
+      "pool_key": "目",
+      "decision": "reject",
+      "note": "非术语：普通名词 mu 目（eye），字源／字形说明"
+    },
+    {
+      "pool_key": "知道",
+      "decision": "pool",
+      "note": "留池：知道（zhī dào/zhīdào）两读：知“道”（know the Way）／动词“知道”（know how），非单一术语"
+    },
+    {
+      "pool_key": "秦",
+      "decision": "reject",
+      "note": "非术语：国名/朝代名“秦”（Qin），历史专名非术语"
+    }
+  ]
+}

@@ -3,8 +3,9 @@
 > 本文件由 `ren-wu-shu-073.md` 头部提取（2026-12-26 归一化）。任务书头部只留状态行与最近 3 条 rev；
 > 全部历史 rev 按编号降序存于此，原文不改，仅供追溯。
 > **注意**：历史 rev 内的计数（如 119／65／54、119／73／46）为**各时点口径**，不代表现行计数。
-> 现行计数以任务书 §11 与 `tasks.md` 计数表为准（2026-12-28 K1 完成后：**124／80／44**；此前同日口径 124／79／45、124／78／46，2026-12-26 为 121／77／44）。
+> 现行计数以任务书 §11 与 `tasks.md` 计数表为准（2026-12-28 E4 收口后：**124／81／43**；此前同日口径 124／80／44、124／79／45、124／78／46，2026-12-26 为 121／77／44）。
 
+- rev 44（2026-12-28 E4 收口）：E4 L5 `new_candidate` 2,748 条经 12 个只读切片子代理初判、主代理归一／去重（7 组重复作品归并）与写库——new 376／existing 340／person 516／work 398／pool 234／reject 884；TBX 10,217→10,593（概念层 +376 行）；`pool-l5.tsv` registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` status=new 53,166（L5 2,526；queued 0）；E4 完成，E 组 5／5、合计 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；证据 `results/e4-l5-write-report.md`、`results/e4-l5-report.md`。
 - rev 43（2026-12-28 K1 收口）：多子代理只读切片审计 `sep-core` 全部源码、CI 工作流与供应链／规则配置；产出 `results/k1-findings.tsv`（219 条：high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）与 `results/k1-report.md`；K1 完成、K 组 2／3、合计 **124 单元／80 完成／44 剩余**（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；K3 待执行。
 - rev 42（2026-12-28 E2 收口）：E2 L3 `in_catalog` 1,165 条经 b1–b14 全部逐条回源裁定并落库——new 187／existing 147／deferred 831；TBX 10,030→10,217（概念层 188 行同步）；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` status=new 55,934（L3 18,975；queued 2,768）；E2 完成，E 组 3→4／5、合计 **124 单元／79 完成／45 剩余**（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）；证据 `results/e2-l3-write-report.md`、`results/e2-adjudication.tsv`、`results/e2-l3-report.md`。
 - rev 41（2026-12-28 复核补遗）：`results/073-review-2026-12-28.md` 独立复算 E2 b1–b6（410 行：new 41／existing 60／deferred 309；TBX 10,071；池 new 56,689，L3 19,730；`pool-l3.tsv` 755／19,235／150）与 K2，补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口；任务书 E2 状态行补写库进度、`spec.md` rev 7、`e2-l3-report.md` 与 `specs/076-073-supplement/execution-log.md` 补记；不改任务定义、验收判据与计数（124／78／46）。

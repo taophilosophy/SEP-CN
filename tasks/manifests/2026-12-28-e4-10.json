@@ -1,0 +1,1131 @@
+{
+  "wave": "E4",
+  "batch": "e4-10",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E4 L5 new_candidate 逐条判定 → TBX 写库（e4-10）",
+  "adjudicated": 235,
+  "new_terms": [
+    {
+      "key": "Chosŏn Neo-Confucianism",
+      "source": "Chosŏn Neo-Confucianism",
+      "source_lang": "en",
+      "target": "朝鲜性理学",
+      "basis": "学界通行（李学堂《朝鲜朝中期的阳明学辨——以退溪、西厓、栗谷为中心的讨论》，《中国哲学史》2022 年第 6 期；陈来《近世东亚儒学研究》；Acta Koreana 论文用 Chosŏn Sŏngnihak／朝鮮性理學）；2026-12-28 检索凭证",
+      "first": "korean-confucianism",
+      "note": "朝鲜王朝（1392–1910）以程朱理学为核心的性理学传统；亦译朝鲜朱子学",
+      "pool_key": "Chosŏn Neo-Confucianism"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Chandrakīrti’s Entering",
+      "tbx_keys": [
+        "Madhyamakāvatāra"
+      ],
+      "note": "书名残片：Chandrakīrti《Entering the Middle Way》（《入中论》），对应既有键 Madhyamakāvatāra"
+    },
+    {
+      "pool_key": "Chappyŏn Array",
+      "tbx_keys": [
+        "Pulssi chappyŏn"
+      ],
+      "note": "书名残片：Pulssi Chappyŏn（《佛氏杂辨》，义译 Array of Critiques of Mr. Buddha），对应既有键"
+    },
+    {
+      "pool_key": "Césaire’s Discourse",
+      "tbx_keys": [
+        "Discourse on Colonialism"
+      ],
+      "note": "书名残片：Césaire《Discourse on Colonialism》（《论殖民主义》），对应既有键"
+    },
+    {
+      "pool_key": "Cārvākas Lokāyatas",
+      "tbx_keys": [
+        "Cārvāka / Lokāyata"
+      ],
+      "note": "复数变体：Cārvāka/Lokāyata（顺世论），对应既有键"
+    },
+    {
+      "pool_key": "Descartes’ Géométrie",
+      "tbx_keys": [
+        "La Géométrie"
+      ],
+      "note": "书名残片：Descartes《La Géométrie》（《几何学》），对应既有键"
+    },
+    {
+      "pool_key": "Dharma Abhidharmakośabhāṣya",
+      "tbx_keys": [
+        "Abhidharmakośabhāṣya"
+      ],
+      "note": "书名残片：《Commentary on the Treasury of Dharma》（《阿毗达磨俱舍论》），对应既有键"
+    },
+    {
+      "pool_key": "Dharmakīrti’s Nyāyabindu",
+      "tbx_keys": [
+        "Nyāyabindu"
+      ],
+      "note": "去所有格人名：Dharmakīrti《Nyāyabindu》（《正理滴论》），对应既有键"
+    },
+    {
+      "pool_key": "Dharmakīrti’s Pramāṇaviniścaya",
+      "tbx_keys": [
+        "Pramāṇaviniścaya"
+      ],
+      "note": "去所有格人名：Dharmakīrti《量抉择论》，对应既有键"
+    },
+    {
+      "pool_key": "Dignāga’s Ālambanaparīkṣā",
+      "tbx_keys": [
+        "Ālambanaparīkṣā"
+      ],
+      "note": "去所有格人名：Dignāga《Ālambanaparīkṣā》（《观所缘缘论》），对应既有键"
+    },
+    {
+      "pool_key": "Encyclopédie Diderot",
+      "tbx_keys": [
+        "Encyclopédie"
+      ],
+      "note": "书名+作者并合：核心为既有键 Encyclopédie（《百科全书》）"
+    },
+    {
+      "pool_key": "Erlebnis Gefühl",
+      "tbx_keys": [
+        "Erlebnis",
+        "Gefühl"
+      ],
+      "note": "原文并列两既有术语：Erlebnis（体验）、Gefühl（情感），无新概念"
+    },
+    {
+      "pool_key": "Frege’s Bedeutung",
+      "tbx_keys": [
+        "Bedeutung"
+      ],
+      "note": "去所有格人名：Frege 语境 Bedeutung（意义），对应既有键"
+    },
+    {
+      "pool_key": "Gautama’s Nyāya-s",
+      "tbx_keys": [
+        "Nyāya-sūtra / Nyāyasūtra (Gautama)"
+      ],
+      "note": "书名残段：Gautama《Nyāya-sūtra》（《逻辑经》），对应既有键"
+    },
+    {
+      "pool_key": "Gaṅgeśa’s Jewel",
+      "tbx_keys": [
+        "Tattvacintāmaṇi"
+      ],
+      "note": "书名英译简称：Gaṅgeśa《Jewel of Reflection on the Truth》（Tattvacintāmaṇi），对应既有键"
+    },
+    {
+      "pool_key": "Gaṅgeśa’s Tattvacintāmaṇi Jewel",
+      "tbx_keys": [
+        "Tattvacintāmaṇi"
+      ],
+      "note": "书名残片含既有题名 Tattvacintāmaṇi"
+    },
+    {
+      "pool_key": "Healing Kitāb",
+      "tbx_keys": [
+        "Kitāb al-Shifāʾ"
+      ],
+      "note": "书名残片：Avicenna《Kitāb al-Shifāʾ》（Book of Healing，《治疗论》），对应既有键"
+    },
+    {
+      "pool_key": "Hundred Stanzas Catuḥśataka",
+      "tbx_keys": [
+        "Catuḥśataka"
+      ],
+      "note": "书名残片：Āryadeva《Catuḥśataka》（Four Hundred Stanzas／《四百论》），对应既有键"
+    },
+    {
+      "pool_key": "Intellect Risālah",
+      "tbx_keys": [
+        "Risālah fī al-ʿaql"
+      ],
+      "note": "书名残片：al-Fārābī《Risālah fī al-ʿaql》（《论理智》），对应既有键"
+    }
+  ],
+  "person": [
+    {
+      "pool_key": "Catalina González Colombia",
+      "note": "人名：Catalina González（原文作 Catalina González (Colombia)，抽取并合国别）"
+    },
+    {
+      "pool_key": "Chapa Chökyi Sengé",
+      "note": "人名：Chapa Chökyi Sengé（藏名 phwya pa chos kyi seng ge，1109–1169）"
+    },
+    {
+      "pool_key": "Christian Gottfried Körner",
+      "note": "人名：Christian Gottfried Körner（席勒友人，1756–1831）"
+    },
+    {
+      "pool_key": "Chökyi Sengé",
+      "note": "人名：Chapa Chökyi Sengé 之藏名简称（chos kyi seng ge）"
+    },
+    {
+      "pool_key": "Chŏng Tojŏn’s",
+      "note": "人名：Chŏng Tojŏn（郑道传，1342–1398）之所有格形"
+    },
+    {
+      "pool_key": "Côté Antoine",
+      "note": "人名：Antoine Côté（byline 形）"
+    },
+    {
+      "pool_key": "Danièle Moyal-Sharrock",
+      "note": "人名：Danièle Moyal-Sharrock（当代维特根斯坦学者）"
+    },
+    {
+      "pool_key": "Danón Laura",
+      "note": "人名：Laura Danón（byline 形）"
+    },
+    {
+      "pool_key": "Destrée Pierre",
+      "note": "人名：Pierre Destrée（byline 形）"
+    },
+    {
+      "pool_key": "Diego José Abad",
+      "note": "人名：Diego José Abad（墨西哥耶稣会哲学家，1727–1779）"
+    },
+    {
+      "pool_key": "Dios Vial Larraín",
+      "note": "人名：Juan de Dios Vial Larraín（智利哲学家，1924–2019）之残段"
+    },
+    {
+      "pool_key": "Edna Suárez-Díaz",
+      "note": "人名：Edna Suárez-Díaz（墨西哥科学哲学家）"
+    },
+    {
+      "pool_key": "Eduardo Rivera López",
+      "note": "人名：Eduardo Rivera López（拉丁美洲生命伦理学家）"
+    },
+    {
+      "pool_key": "Efraín Lazos Mexico",
+      "note": "人名：Efraín Lazos（原文作 Efraín Lazos (Mexico)，抽取并合国别）"
+    },
+    {
+      "pool_key": "Egré Paul",
+      "note": "人名：Paul Egré（byline 形）"
+    },
+    {
+      "pool_key": "Ernst Schröder’s",
+      "note": "人名：Ernst Schröder（1841–1902）之所有格形"
+    },
+    {
+      "pool_key": "Farid Abdel-Nour",
+      "note": "人名：Farid Abdel-Nour（当代政治哲学家）"
+    },
+    {
+      "pool_key": "Father Miguel Sánchez",
+      "note": "人名：Miguel Sánchez（17 世纪墨西哥神父、哲学家）"
+    },
+    {
+      "pool_key": "Ferdinand Tönnies’s",
+      "note": "人名：Ferdinand Tönnies（1855–1936）之所有格形"
+    },
+    {
+      "pool_key": "Føllesdal Dagfinn",
+      "note": "人名：Dagfinn Føllesdal（byline 形）"
+    },
+    {
+      "pool_key": "Gabriel Honoré Marcel",
+      "note": "人名：Gabriel Honoré Marcel（1889–1973）"
+    },
+    {
+      "pool_key": "Gendler Szabó",
+      "note": "人名：Zoltán Gendler Szabó（姓氏 Gendler Szabó）"
+    },
+    {
+      "pool_key": "Georg Lukács’s",
+      "note": "人名：Georg Lukács（1885–1971）之所有格形"
+    },
+    {
+      "pool_key": "Georges LeMaître’s",
+      "note": "人名：Georges Lemaître（1894–1966）之所有格形"
+    },
+    {
+      "pool_key": "Gorisse Marie-Hélène",
+      "note": "人名：Marie-Hélène Gorisse（byline 形）"
+    },
+    {
+      "pool_key": "Grønfeldt Winther",
+      "note": "人名：Rasmus Grønfeldt Winther"
+    },
+    {
+      "pool_key": "Guillaume-François Berthier",
+      "note": "人名：Guillaume-François Berthier（1704–1782）"
+    },
+    {
+      "pool_key": "Guillermo Héctor Rodríguez",
+      "note": "人名：Guillermo Héctor Rodríguez（墨西哥哲学家，1910–1988）"
+    },
+    {
+      "pool_key": "Gurnām Kaur’s",
+      "note": "人名：Gurnām Kaur（锡克哲学家）之所有格形"
+    },
+    {
+      "pool_key": "Gómez Robledo",
+      "note": "人名：Antonio Gómez Robledo（墨西哥哲学家，1908–1994）"
+    },
+    {
+      "pool_key": "Günderrode Karoline",
+      "note": "人名：Karoline von Günderrode（1780–1806）"
+    },
+    {
+      "pool_key": "Hans-Christian Ørsted",
+      "note": "人名：Hans-Christian Ørsted（丹麦物理学家，1777–1851）"
+    },
+    {
+      "pool_key": "Hans-Joachim Mähl",
+      "note": "人名：Hans-Joachim Mähl（Novalis 编者）"
+    },
+    {
+      "pool_key": "Héctor Rodríguez",
+      "note": "人名：Guillermo Héctor Rodríguez 之省略形"
+    },
+    {
+      "pool_key": "Hönigswald Richard",
+      "note": "人名：Richard Hönigswald（1875–1947，byline 形）"
+    },
+    {
+      "pool_key": "Hübner Karolina",
+      "note": "人名：Karolina Hübner（byline 形）"
+    },
+    {
+      "pool_key": "Ignacio Ávila Colombia",
+      "note": "人名：Ignacio Ávila（原文作 Ignacio Ávila (Colombia)，抽取并合国别）"
+    },
+    {
+      "pool_key": "Irène Rosier-Catach",
+      "note": "人名：Irène Rosier-Catach（中世纪语言哲学家）"
+    },
+    {
+      "pool_key": "Itō Jinsai’s",
+      "note": "人名：Itō Jinsai（伊藤仁斋，1627–1705）之所有格形"
+    },
+    {
+      "pool_key": "Jacques-Bénigne Bossuet",
+      "note": "人名：Jacques-Bénigne Bossuet（1627–1704）"
+    },
+    {
+      "pool_key": "Jamal Al-Dīn Al-ʿAlawī",
+      "note": "人名：Jamal Al-Dīn Al-ʿAlawī（伊本·鲁世德研究者）"
+    },
+    {
+      "pool_key": "Jan Łukasiewicz’s",
+      "note": "人名：Jan Łukasiewicz（1878–1956）之所有格形"
+    },
+    {
+      "pool_key": "Jean François Lyotard",
+      "note": "人名：Jean-François Lyotard（1924–1998）"
+    },
+    {
+      "pool_key": "Jean Scot Érigène",
+      "note": "人名：Jean Scot Érigène（John Scotus Eriugena，约 800–877）"
+    },
+    {
+      "pool_key": "Jean-François Champollion",
+      "note": "人名：Jean-François Champollion（1790–1832）"
+    },
+    {
+      "pool_key": "Jean-François Melon",
+      "note": "人名：Jean-François Melon（1675–1738）"
+    },
+    {
+      "pool_key": "Jean-Luc Solère",
+      "note": "人名：Jean-Luc Solère（当代早期近代哲学学者）"
+    },
+    {
+      "pool_key": "Jee Lucy Hyekyung",
+      "note": "人名：Lucy Hyekyung Jee（byline 形）"
+    },
+    {
+      "pool_key": "José Abad",
+      "note": "人名：Diego José Abad 之省略形"
+    },
+    {
+      "pool_key": "José Botero",
+      "note": "人名：Juan José Botero 之省略形"
+    }
+  ],
+  "work": [
+    {
+      "pool_key": "Certitude Kitāb",
+      "note": "书名：al-Fārābī《Kitāb Šara’iṭ al-yaqīn》（《论确信的条件》）题名残片"
+    },
+    {
+      "pool_key": "Certitude Kitāb Šara’iṭ",
+      "note": "书名：al-Fārābī《Kitāb Šara’iṭ al-yaqīn》（《论确信的条件》）题名残片"
+    },
+    {
+      "pool_key": "Chapters Aṣṭādhyāyī",
+      "note": "书名：Pāṇini《Aṣṭādhyāyī》（Eight Chapters，《八章》）题名残片"
+    },
+    {
+      "pool_key": "Chapters Prakaraṇapañcikā",
+      "note": "书名：Śālikanātha《Prakaraṇapañcikā》（Monograph in Five Chapters）题名残片"
+    },
+    {
+      "pool_key": "Châtelet's Foundations",
+      "note": "书名：Émilie du Châtelet《The Foundations of Physics》（1740）题名残片"
+    },
+    {
+      "pool_key": "Ch’ŏnhakko Thoughts",
+      "note": "书名：An Chŏngbok《Ch’ŏnhakko》（天學考，Thoughts on Heavenly Learning）"
+    },
+    {
+      "pool_key": "Ciência Filosofia",
+      "note": "书名：期刊《Ciência e Filosofia》（巴西科学哲学刊物）"
+    },
+    {
+      "pool_key": "Clélie Roman History",
+      "note": "书名：Scudéry《Clélie or a Roman History》（1654–61）"
+    },
+    {
+      "pool_key": "Commentary Mahābhāṣya",
+      "note": "书名：Patañjali《Mahābhāṣya》（Great Commentary，《大疏》）题名残片"
+    },
+    {
+      "pool_key": "Communicative Function Abhidhāvṛttamātṛkā",
+      "note": "书名：Mukula Bhaṭṭa《Abhidhāvṛttamātṛkā》（Fundamentals of the Communicative Function）题名残片"
+    },
+    {
+      "pool_key": "Conditional Predication Syādvādamañjarī",
+      "note": "书名：Malliṣeṇa《Syādvādamañjarī》（Flower Garland of Conditional Predication）题名残片"
+    },
+    {
+      "pool_key": "Cézanne’s Doubt",
+      "note": "书名：Merleau-Ponty 论文《Cézanne’s Doubt》（《塞尚的疑惑》）"
+    },
+    {
+      "pool_key": "Deutsche Allgemeine Zeitung",
+      "note": "书名：报纸《Deutsche Allgemeine Zeitung》"
+    },
+    {
+      "pool_key": "Dharmakīrti PVK",
+      "note": "书名：Dharmakīrti《Pramāṇavārttikakārikā》（PVK，Verses on Epistemology）缩略引用"
+    },
+    {
+      "pool_key": "Dharmakīrti’s Verses",
+      "note": "书名：Dharmakīrti《Verses on Epistemology》（Pramāṇavārttikakārikā）题名残片"
+    },
+    {
+      "pool_key": "Diagram Sāgaramudrā",
+      "note": "书名：Ŭisang《Ocean Seal Diagram》（Sāgaramudrā Maṇḍala／海印圖）题名残片"
+    },
+    {
+      "pool_key": "Diagram Sāgaramudrā Maṇḍala",
+      "note": "书名：同前全形《Ocean Seal Diagram》（Sāgaramudrā Maṇḍala）"
+    },
+    {
+      "pool_key": "Dialectic Kitāb",
+      "note": "书名：al-Fārābī《Kitāb al-Jadal》（Book of Dialectic，《辩证书》）题名残片"
+    },
+    {
+      "pool_key": "Dignity Über",
+      "note": "书名：Schiller《Über Anmut und Würde》（On Grace and Dignity，1793）题名残片"
+    },
+    {
+      "pool_key": "Dignity Über Anmut",
+      "note": "书名：同前《Über Anmut und Würde》题名残片"
+    },
+    {
+      "pool_key": "Dresdener Studentische Blätter",
+      "note": "书名：期刊《Dresdener Studentische Blätter》"
+    },
+    {
+      "pool_key": "Dānishnamah-yi Alā’ī",
+      "note": "书名：Avicenna《Dānišnāmah-yi ʿAlāʾī》（Philosophy for ʿAlāʾ al-Dawla）"
+    },
+    {
+      "pool_key": "Easterners Al-Mašriqiyyūn",
+      "note": "书名：Avicenna《Al-Mašriqiyyūn》（The Easterners，《东方人》）"
+    },
+    {
+      "pool_key": "Eight Chapters Aṣṭādhyāyī",
+      "note": "书名：Pāṇini《Aṣṭādhyāyī》（Eight Chapters，《八章》）题名残片"
+    },
+    {
+      "pool_key": "Ein Gespräch’",
+      "note": "书名：Jacobi《David Hume über den Glauben, oder Idealismus und Realismus. Ein Gespräch》篇名残片"
+    },
+    {
+      "pool_key": "Emptiness Śūnyatāsaptati",
+      "note": "书名：Nāgārjuna《Śūnyatāsaptati》（Seventy Stanzas on Emptiness，《七十空性论》）"
+    },
+    {
+      "pool_key": "Epistemology Of Perception Gaṅgeśa’s",
+      "note": "书名：Gaṅgeśa 译著《Epistemology of Perception: Gaṅgeśa’s Tattvacintāmaṇi…》（2004）题名残片"
+    },
+    {
+      "pool_key": "Europäischen Revolutionen",
+      "note": "书名：Rosenstock-Huessy《Die Europäischen Revolutionen und der Charakter der Nationen》"
+    },
+    {
+      "pool_key": "Existence Risālah",
+      "note": "书名：Khayyam《Risālah fi’l-wujūd》（On Existence）题名残片"
+    },
+    {
+      "pool_key": "Exposition Vyākhyāyukti",
+      "note": "书名：Vasubandhu《Vyākhyāyukti》（Proper Mode of Exposition，《释轨论》）"
+    },
+    {
+      "pool_key": "Filosfía Letras",
+      "note": "书名：期刊《Filosofía y Letras》（原文拼作 Filosfía y Letras）"
+    },
+    {
+      "pool_key": "Filosofía Chile LXIV",
+      "note": "书名：期刊《Revista de Filosofía》（Chile）卷 LXIV 引文残片"
+    },
+    {
+      "pool_key": "Filosofía Etica Latinoamericana",
+      "note": "书名：Dussel《Filosofía Ética Latinoamericana》"
+    },
+    {
+      "pool_key": "Filosófico SADAF",
+      "note": "书名：期刊《Análisis Filosófico》（SADAF 主办）残片"
+    },
+    {
+      "pool_key": "Five Aggregates Pañcaskandhaprakaraṇa",
+      "note": "书名：Candrakīrti《Pañcaskandhaprakaraṇa》（Discussion on the Five Aggregates）"
+    },
+    {
+      "pool_key": "Five Chapters Prakaraṇapañcikā",
+      "note": "书名：Śālikanātha《Prakaraṇapañcikā》（Monograph in Five Chapters）"
+    },
+    {
+      "pool_key": "Francisco Suárez Metaphysical",
+      "note": "书名：Suárez《Metaphysical Disputations》（Disputationes metaphysicae）题名残片"
+    },
+    {
+      "pool_key": "Frankfurter Allgemeine Zeitung",
+      "note": "书名：报纸《Frankfurter Allgemeine Zeitung》"
+    },
+    {
+      "pool_key": "Freistudentische Blätter",
+      "note": "书名：期刊《Berliner Freistudentische Blätter》"
+    },
+    {
+      "pool_key": "Freistudentischen Blätter",
+      "note": "书名：同期刊变格形《Berliner Freistudentischen Blätter》"
+    },
+    {
+      "pool_key": "Function Abhidhāvṛttamātṛkā",
+      "note": "书名：Mukula Bhaṭṭa《Abhidhāvṛttamātṛkā》题名残片"
+    },
+    {
+      "pool_key": "German Mourning-Play Ursprung",
+      "note": "书名：Benjamin《Ursprung des deutschen Trauerspiels》（Origin of the German Mourning-Play）题名残片"
+    },
+    {
+      "pool_key": "Great Commentary Mahābhāṣya",
+      "note": "书名：Patañjali《Mahābhāṣya》（Great Commentary，《大疏》）"
+    },
+    {
+      "pool_key": "Gurshabad Ratnakar Mahānkōsh",
+      "note": "书名：Nabha《Gurshabad Ratnakar Mahānkōsh》（Great Dictionary of the Guru’s Lexicon，1931）"
+    },
+    {
+      "pool_key": "Guru Nanak Chamaṭkār",
+      "note": "书名：Bhai Vir Singh《Guru Nanak Chamaṭkār》（Radiance of Guru Nanak）"
+    },
+    {
+      "pool_key": "Hartmann Dühring",
+      "note": "书名：Vaihinger《Hartmann, Dühring, und Lange…》题名残片"
+    },
+    {
+      "pool_key": "Hexaëmeron Quaracchi",
+      "note": "书名：Bonaventure《Collationes in Hexaëmeron》（Quaracchi 版）残片"
+    },
+    {
+      "pool_key": "Hilbert’s Über",
+      "note": "书名：Hilbert《Über das Unendliche》（1926）题名残片"
+    },
+    {
+      "pool_key": "Indøvelse Christendom",
+      "note": "书名：Kierkegaard《Indøvelse i Christendom》（Practice in Christianity，1850）"
+    },
+    {
+      "pool_key": "Interpretatione Al-Fārābī",
+      "note": "书名：al-Fārābī《Commentary on De Interpretatione》题名残片"
+    },
+    {
+      "pool_key": "Introducción Sartre",
+      "note": "书名：Fornet Betancourt《Introducción a Sartre》（1989）"
+    },
+    {
+      "pool_key": "Introdução Filosofia Científica",
+      "note": "书名：Cannabrava《Introdução à Filosofia Científica》（1956）"
+    },
+    {
+      "pool_key": "Jaimini’s Mīmāṃsā",
+      "note": "书名：Jaimini《Mīmāṃsā Sūtra》（《弥曼差经》）省称"
+    },
+    {
+      "pool_key": "Jaimini’s Mīmāṃsā Sūtras",
+      "note": "书名：Jaimini《Mīmāṃsā Sūtra》（《弥曼差经》）"
+    }
+  ],
+  "pool": [
+    {
+      "pool_key": "Chater Vitányi",
+      "decision": "reject",
+      "note": "抽取残片：Chater & Vitányi 2003 著者并合"
+    },
+    {
+      "pool_key": "Cintula Horčík",
+      "decision": "reject",
+      "note": "抽取残片：Cintula, Horčík & Noguera 2013 引文著者并合"
+    },
+    {
+      "pool_key": "Cintula Horčík Noguera",
+      "decision": "reject",
+      "note": "抽取残片：同前，引文著者串并列"
+    },
+    {
+      "pool_key": "City Fārābī",
+      "decision": "reject",
+      "note": "抽取残片：al-Fārābī《Principles of the Opinions of the Perfect City》与作者并合"
+    },
+    {
+      "pool_key": "Claidière André",
+      "decision": "reject",
+      "note": "抽取残片：Claidière 与 André 著者并合"
+    },
+    {
+      "pool_key": "Claidière Sperber",
+      "decision": "reject",
+      "note": "抽取残片：Claidière 与 Sperber 著者并合"
+    },
+    {
+      "pool_key": "Class Consciousness Lukács",
+      "decision": "reject",
+      "note": "抽取残片：《History and Class Consciousness》与作者 Lukács 并合"
+    },
+    {
+      "pool_key": "Colaço Buckwalter",
+      "decision": "reject",
+      "note": "抽取残片：Colaço, Buckwalter, Stich & Machery 2014 著者并合"
+    },
+    {
+      "pool_key": "Colaço Buckwalter Stich",
+      "decision": "reject",
+      "note": "抽取残片：同前，著者串前三人"
+    },
+    {
+      "pool_key": "Combès Westerink",
+      "decision": "reject",
+      "note": "抽取残片：Damascius 校本编校者 Combès & Westerink 并合"
+    },
+    {
+      "pool_key": "Comesaña McGrath",
+      "decision": "reject",
+      "note": "抽取残片：Comesaña 与 McGrath 著者并合"
+    },
+    {
+      "pool_key": "Computer Programming Martin-Löf",
+      "decision": "reject",
+      "note": "抽取残片：Martin-Löf 1982 论文题名与作者并合"
+    },
+    {
+      "pool_key": "Consciousness Lukács",
+      "decision": "reject",
+      "note": "抽取残片：《History and Class Consciousness》残片与 Lukács 并合"
+    },
+    {
+      "pool_key": "Continuum Hypothesis Gödel",
+      "decision": "reject",
+      "note": "抽取残片：Cantor 连续统假设与 Gödel 并合"
+    },
+    {
+      "pool_key": "Cova Réhault",
+      "decision": "reject",
+      "note": "抽取残片：Cova & Réhault 2018 著者并合"
+    },
+    {
+      "pool_key": "Cushman Young",
+      "decision": "reject",
+      "note": "抽取残片：Cushman, Young & Hauser 2006 著者并合"
+    },
+    {
+      "pool_key": "Cátedra José Gaos",
+      "decision": "reject",
+      "note": "非术语：墨西哥 UNAM 的 José Gaos 讲座系列名（机构性专名）"
+    },
+    {
+      "pool_key": "Césaire Fanon",
+      "decision": "reject",
+      "note": "抽取残片：Aimé Césaire 与 Fanon 二人名并合"
+    },
+    {
+      "pool_key": "Césaire Senghor",
+      "decision": "reject",
+      "note": "抽取残片：Césaire 与 Senghor 二人名并合"
+    },
+    {
+      "pool_key": "Damböck Sandner",
+      "decision": "reject",
+      "note": "抽取残片：Damböck, Sandner & Werner 2022 著者并合"
+    },
+    {
+      "pool_key": "Damböck Sandner Werner",
+      "decision": "reject",
+      "note": "抽取残片：同前，著者串三人"
+    },
+    {
+      "pool_key": "Daston Hans-Jörg",
+      "decision": "reject",
+      "note": "抽取残片：Lorraine Daston 与 Hans-Jörg Rheinberger 二人名并合"
+    },
+    {
+      "pool_key": "Daston Hans-Jörg Rheinberger",
+      "decision": "reject",
+      "note": "抽取残片：同前加 Rheinberger"
+    },
+    {
+      "pool_key": "Della Rocca Hübner",
+      "decision": "reject",
+      "note": "抽取残片：Della Rocca 与 Hübner 著者并合"
+    },
+    {
+      "pool_key": "Deutsche Philosophische Gesellschaft",
+      "decision": "reject",
+      "note": "非术语：德国哲学学会（机构名）"
+    },
+    {
+      "pool_key": "Deutsche Whitehead Gesellschaft",
+      "decision": "reject",
+      "note": "非术语：德国怀特海学会（机构名）"
+    },
+    {
+      "pool_key": "Dharmakīrti PVK Tshad",
+      "decision": "reject",
+      "note": "抽取残片：PVK 与藏译 tshad ma 并合"
+    },
+    {
+      "pool_key": "Dranseika Berniūnas",
+      "decision": "reject",
+      "note": "抽取残片：Dranseika, Berniūnas & Silius 2018 著者并合"
+    },
+    {
+      "pool_key": "Dupré Nicholson",
+      "decision": "reject",
+      "note": "抽取残片：Dupré 与 Nicholson 著者并合"
+    },
+    {
+      "pool_key": "Dupré Wylie",
+      "decision": "reject",
+      "note": "抽取残片：Kincaid, Dupré & Wylie 2007 著者并合"
+    },
+    {
+      "pool_key": "Durán Jongsma",
+      "decision": "reject",
+      "note": "抽取残片：Durán & Jongsma 2021 著者并合"
+    },
+    {
+      "pool_key": "Dąmbska Maria",
+      "decision": "reject",
+      "note": "抽取残片：Izydora Dąmbska 与 Maria Kokoszyńska 二人名并合"
+    },
+    {
+      "pool_key": "Eagleton Slavoj Žižek",
+      "decision": "reject",
+      "note": "抽取残片：Terry Eagleton 与 Slavoj Žižek 二人名并合"
+    },
+    {
+      "pool_key": "Earman Rédei",
+      "decision": "reject",
+      "note": "抽取残片：Earman 与 Rédei 著者并合"
+    },
+    {
+      "pool_key": "Einstein’ Vossische Zeitung",
+      "decision": "reject",
+      "note": "抽取残片：Einstein 与报名《Vossische Zeitung》并合"
+    },
+    {
+      "pool_key": "Epistemology Dharmakīrti",
+      "decision": "reject",
+      "note": "抽取残片：Dharmakīrti《Pramāṇavārttika》（Commentary on Epistemology）与作者并合"
+    },
+    {
+      "pool_key": "Facione Sánchez",
+      "decision": "reject",
+      "note": "抽取残片：Facione, Sánchez & Facione 1994 著者并合"
+    },
+    {
+      "pool_key": "Farghānī Chittick",
+      "decision": "reject",
+      "note": "抽取残片：Saʿīd al-Dīn Farghānī 与 Chittick 并合"
+    },
+    {
+      "pool_key": "Farrar Ostojić",
+      "decision": "reject",
+      "note": "抽取残片：Farrar, Ostojić & Clayton 2021 著者并合"
+    },
+    {
+      "pool_key": "Farrar Ostojić Clayton",
+      "decision": "reject",
+      "note": "抽取残片：同前，著者串三人"
+    },
+    {
+      "pool_key": "Fazekas Kertész",
+      "decision": "reject",
+      "note": "抽取残片：Fazekas & Kertész 2011 著者并合"
+    },
+    {
+      "pool_key": "Feferman Schütte",
+      "decision": "reject",
+      "note": "抽取残片：Feferman 与 Schütte 独立证明 Γ₀（二人并合）"
+    },
+    {
+      "pool_key": "Fermé Hansson",
+      "decision": "reject",
+      "note": "抽取残片：Fermé & Hansson 2011 著者并合"
+    },
+    {
+      "pool_key": "Filosofía Letras FFyL",
+      "decision": "reject",
+      "note": "抽取残片：Facultad de Filosofía y Letras（FFyL）机构名残片"
+    },
+    {
+      "pool_key": "Filosóficas IIF",
+      "decision": "reject",
+      "note": "抽取残片：Instituto de Investigaciones Filosóficas（IIF）机构名残片"
+    },
+    {
+      "pool_key": "Filosóficas IIFs",
+      "decision": "reject",
+      "note": "抽取残片：Instituto de Investigaciones Filosóficas（IIFs）机构名残片"
+    },
+    {
+      "pool_key": "First-Order Logic Gödel",
+      "decision": "reject",
+      "note": "抽取残片：一阶逻辑紧致性定理与 Gödel 并合"
+    },
+    {
+      "pool_key": "Font Rodríguez",
+      "decision": "reject",
+      "note": "抽取残片：Font & Rodríguez 著者并合"
+    },
+    {
+      "pool_key": "Font Verdú",
+      "decision": "reject",
+      "note": "抽取残片：Font & Verdú 1991 著者并合"
+    },
+    {
+      "pool_key": "François Friederich",
+      "decision": "reject",
+      "note": "抽取残片：Berghofer, François, Friederich… 2023 著者并合"
+    },
+    {
+      "pool_key": "François Friederich Gomes",
+      "decision": "reject",
+      "note": "抽取残片：同前，著者串含 Gomes"
+    },
+    {
+      "pool_key": "Freies Jüdische Lehrhaus",
+      "decision": "reject",
+      "note": "非术语：法兰克福“自由犹太学舍”（机构名）"
+    },
+    {
+      "pool_key": "Friedmann LeMaître",
+      "decision": "reject",
+      "note": "抽取残片：Friedmann 与 LeMaître 二人名并合"
+    },
+    {
+      "pool_key": "Fuenmayor Benzmüller",
+      "decision": "reject",
+      "note": "抽取残片：Fuenmayor & Benzmüller 2018 著者并合"
+    },
+    {
+      "pool_key": "Fārābī’s Christian",
+      "decision": "reject",
+      "note": "抽取残片：Fārābī 与 Christian(s) 语境并合"
+    },
+    {
+      "pool_key": "Gadamer Karl Löwith",
+      "decision": "reject",
+      "note": "抽取残片：Gadamer 与 Karl Löwith 二人名并合"
+    },
+    {
+      "pool_key": "Gandhi Aimé",
+      "decision": "reject",
+      "note": "抽取残片：Gandhi 与 Aimé Césaire 二人名并合"
+    },
+    {
+      "pool_key": "Gandhi Aimé Césaire",
+      "decision": "reject",
+      "note": "抽取残片：同前，二人名并合"
+    },
+    {
+      "pool_key": "Gaos Luis Recaséns",
+      "decision": "reject",
+      "note": "抽取残片：José Gaos 与 Luis Recaséns Siches 二人名并合"
+    },
+    {
+      "pool_key": "García-Carpintero Torre",
+      "decision": "reject",
+      "note": "抽取残片：García-Carpintero & Torre 2016 著者并合"
+    },
+    {
+      "pool_key": "Gaṅgeśa Epistemology",
+      "decision": "reject",
+      "note": "抽取残片：书目条目 Gaṅgeśa, 2004《Epistemology Of Perception》残片"
+    },
+    {
+      "pool_key": "Gaṅgeśa Theory",
+      "decision": "reject",
+      "note": "抽取残片：同书目条目残片"
+    },
+    {
+      "pool_key": "Gaṅgeśa’s Nyāya",
+      "decision": "reject",
+      "note": "抽取残片：所有格人名+学派名（非书名/术语）"
+    },
+    {
+      "pool_key": "Gentzen Jaśkowski",
+      "decision": "reject",
+      "note": "抽取残片：Gentzen 与 Jaśkowski 1934 著者并合"
+    },
+    {
+      "pool_key": "God Alquié",
+      "decision": "reject",
+      "note": "抽取残片：God 与 Alquié 语境并合"
+    },
+    {
+      "pool_key": "God Ghazālī",
+      "decision": "reject",
+      "note": "抽取残片：God 与 Ghazālī 语境并合"
+    },
+    {
+      "pool_key": "Goethe Hölderlin",
+      "decision": "reject",
+      "note": "抽取残片：Goethe 与 Hölderlin 二人名并合"
+    },
+    {
+      "pool_key": "Gollum Gödel",
+      "decision": "reject",
+      "note": "抽取残片：Gollum（托尔金）与 Gödel 语境并合"
+    },
+    {
+      "pool_key": "González Colombia",
+      "decision": "reject",
+      "note": "抽取残片：Catalina González (Colombia) 之残片（仅姓+国别）"
+    },
+    {
+      "pool_key": "Goodman Stuhlmüller",
+      "decision": "reject",
+      "note": "抽取残片：Goodman & Stuhlmüller 2013 著者并合"
+    },
+    {
+      "pool_key": "Grädel Väänänen",
+      "decision": "reject",
+      "note": "抽取残片：Grädel & Väänänen 2013 著者并合"
+    },
+    {
+      "pool_key": "Grégoire Feb",
+      "decision": "reject",
+      "note": "抽取残片：Grégoire（主教）与日期 Feb 并合"
+    },
+    {
+      "pool_key": "Grünwald Vitányi",
+      "decision": "reject",
+      "note": "抽取残片：Grünwald & Vitányi 2008 著者并合"
+    },
+    {
+      "pool_key": "Gärdenfors’ Triviality",
+      "decision": "pool",
+      "note": "留池：形式认识论/信念修正的 Gärdenfors 平凡性定理（Gärdenfors’ Triviality Theorem 之省形）；汉译未定（有“加登福斯不可能性问题”“琐碎性定理”等），暂留池；TBX 已有 triviality results（平凡性结果）"
+    },
+    {
+      "pool_key": "Gärdenfors’ Triviality Theorem",
+      "decision": "pool",
+      "note": "留池：形式认识论/信念修正的 Gärdenfors 平凡性定理（Ramsey 检验与 AGM 公设不相容）；汉译未定（2019 范李博“加登福斯不可能性问题”；台湾“琐碎性问题”），暂留池"
+    },
+    {
+      "pool_key": "Gödel Alonzo",
+      "decision": "reject",
+      "note": "抽取残片：Kurt Gödel 与 Alonzo Church 二人名并合"
+    },
+    {
+      "pool_key": "Gödel Alonzo Church",
+      "decision": "reject",
+      "note": "抽取残片：同前，著者串三人名并合"
+    },
+    {
+      "pool_key": "Gödel Cohen",
+      "decision": "reject",
+      "note": "抽取残片：Gödel 与 Cohen 并合"
+    },
+    {
+      "pool_key": "Gödel Gentzen",
+      "decision": "reject",
+      "note": "抽取残片：Gödel 与 Gentzen 并合"
+    },
+    {
+      "pool_key": "Gödel Kuroda",
+      "decision": "reject",
+      "note": "抽取残片：Gödel 与 Kuroda 并合"
+    },
+    {
+      "pool_key": "Gödel Turing",
+      "decision": "reject",
+      "note": "抽取残片：Gödel 与 Turing 并合"
+    },
+    {
+      "pool_key": "Göller Lohrey",
+      "decision": "reject",
+      "note": "抽取残片：Göller, Lohrey & Lutz 2007 著者并合"
+    },
+    {
+      "pool_key": "Hahmann Grüninger",
+      "decision": "reject",
+      "note": "抽取残片：Hahmann & Grüninger 2011 著者并合"
+    },
+    {
+      "pool_key": "Halvorson Müger",
+      "decision": "reject",
+      "note": "抽取残片：Halvorson & Müger 2007 著者并合"
+    },
+    {
+      "pool_key": "Haribhadra Bhāviveka",
+      "decision": "reject",
+      "note": "抽取残片：Haribhadra 与 Bhāviveka II 二人名并合"
+    },
+    {
+      "pool_key": "Harris Núñez",
+      "decision": "reject",
+      "note": "抽取残片：Harris & Núñez 1996 著者并合"
+    },
+    {
+      "pool_key": "Harrison Théry",
+      "decision": "reject",
+      "note": "抽取残片：Harrison & Théry 1998 著者并合"
+    },
+    {
+      "pool_key": "Harré Lipton",
+      "decision": "reject",
+      "note": "抽取残片：Harré 与 Lipton 并列著者"
+    },
+    {
+      "pool_key": "Harré London",
+      "decision": "reject",
+      "note": "抽取残片：R. Harré（编）与出版地 London 并合"
+    },
+    {
+      "pool_key": "Harré Madden",
+      "decision": "reject",
+      "note": "抽取残片：Harré & Madden 1975 著者并合"
+    },
+    {
+      "pool_key": "Hilbert Poincaré",
+      "decision": "reject",
+      "note": "抽取残片：Hilbert 与 Poincaré 二人名并列"
+    },
+    {
+      "pool_key": "Hilbert Poincaré Noether",
+      "decision": "reject",
+      "note": "抽取残片：Hilbert、Poincaré、Noether 人名并列"
+    },
+    {
+      "pool_key": "Hilbert’s Göttingen",
+      "decision": "reject",
+      "note": "抽取残片：所有格人名+地名（Hilbert’s Göttingen group）"
+    },
+    {
+      "pool_key": "Historia Filosofía",
+      "decision": "reject",
+      "note": "抽取残片：Academia Internacional de Historia y Filosofía de la Ciencia 机构名残片"
+    },
+    {
+      "pool_key": "Hocking Young",
+      "decision": "reject",
+      "note": "抽取残片：Hocking & Young 1961 著者并合"
+    },
+    {
+      "pool_key": "Hofer-Szabó Rédei Szabó",
+      "decision": "reject",
+      "note": "抽取残片：Hofer-Szabó et al. 著者并合"
+    },
+    {
+      "pool_key": "Hofer-Szabó Vecsernyés",
+      "decision": "reject",
+      "note": "抽取残片：Hofer-Szabó & Vecsernyés 著者并合"
+    },
+    {
+      "pool_key": "Hoogendoorn Rodríguez",
+      "decision": "reject",
+      "note": "抽取残片：Hoogendoorn & Rodríguez 2023 著者并合"
+    },
+    {
+      "pool_key": "Horčík Noguera",
+      "decision": "reject",
+      "note": "抽取残片：Horčík & Noguera 著者并合"
+    },
+    {
+      "pool_key": "Hurley Noë",
+      "decision": "reject",
+      "note": "抽取残片：Hurley 与 Noë 著者并合"
+    },
+    {
+      "pool_key": "Hypothesis Gödel",
+      "decision": "reject",
+      "note": "抽取残片：Continuum Hypothesis 与 Gödel 并合"
+    },
+    {
+      "pool_key": "Hájek Noguera",
+      "decision": "reject",
+      "note": "抽取残片：Hájek 与 Noguera 著者并合"
+    },
+    {
+      "pool_key": "Hôpital Sainte-Anne",
+      "decision": "reject",
+      "note": "非术语：巴黎圣安娜医院（机构名）"
+    },
+    {
+      "pool_key": "Hōnen’s Pure",
+      "decision": "reject",
+      "note": "抽取残片：Hōnen’s Pure Land（thought/school）短语残片"
+    },
+    {
+      "pool_key": "Indeed Poincaré",
+      "decision": "reject",
+      "note": "抽取残片：虚词 Indeed 与人名 Poincaré 并合"
+    },
+    {
+      "pool_key": "Ingarden Alexandre Koyré",
+      "decision": "reject",
+      "note": "抽取残片：Roman Ingarden 与 Alexandre Koyré 二人名并合"
+    },
+    {
+      "pool_key": "Investigaciones Filosóficas IIF",
+      "decision": "reject",
+      "note": "抽取残片：Instituto de Investigaciones Filosóficas（IIF）机构名残片"
+    },
+    {
+      "pool_key": "Investigaciones Filosóficas IIFs",
+      "decision": "reject",
+      "note": "抽取残片：Instituto de Investigaciones Filosóficas（IIFs）机构名残片"
+    },
+    {
+      "pool_key": "Izydora Dąmbska Maria",
+      "decision": "reject",
+      "note": "抽取残片：Izydora Dąmbska 与 Maria Kokoszyńska 二人名并合"
+    },
+    {
+      "pool_key": "January Gödel",
+      "decision": "reject",
+      "note": "抽取残片：月份 January 与 Gödel 并合"
+    },
+    {
+      "pool_key": "Jayanta Bhaṭṭa Nyāya",
+      "decision": "reject",
+      "note": "抽取残片：Jayanta Bhaṭṭa 与 Nyāya（学派）并合"
+    },
+    {
+      "pool_key": "José Gaos Luis",
+      "decision": "reject",
+      "note": "抽取残片：José Gaos 与 Luis Recaséns 二人名并合"
+    }
+  ]
+}

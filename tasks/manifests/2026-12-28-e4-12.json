@@ -1,0 +1,1190 @@
+{
+  "wave": "E4",
+  "batch": "e4-12",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E4 L5 new_candidate 逐条判定 → TBX 写库（e4-12）",
+  "adjudicated": 230,
+  "new_terms": [],
+  "mapped_existing": [
+    {
+      "pool_key": "Saṃdhi-nirmocana-sūtra Aphorisms",
+      "tbx_keys": [
+        "Saṃdhinirmocana Sūtra"
+      ],
+      "note": "同名异写：Saṃdhi-nirmocana-sūtra 即 TBX 既有 Saṃdhinirmocana Sūtra《解深密经》；“Aphorisms”为英文 gloss 残片。"
+    },
+    {
+      "pool_key": "Sciences Iḥṣāʾ",
+      "tbx_keys": [
+        "Enumeration of the Sciences"
+      ],
+      "note": "Iḥṣāʾ（al-ʿulūm）为 al-Fārābī《Enumeration of the Sciences》（《科学分类》）之阿拉伯文书名；TBX 既有。"
+    },
+    {
+      "pool_key": "Sciences Iḥṣā’",
+      "tbx_keys": [
+        "Enumeration of the Sciences"
+      ],
+      "note": "同第 31 行；Iḥṣāʾ 异写 Iḥṣā’ 指 al-Fārābī《Enumeration of the Sciences》（《科学分类》）；TBX 既有。"
+    },
+    {
+      "pool_key": "Seal Diagram Sāgaramudrā",
+      "tbx_keys": [
+        "Ocean Seal Diagram / Hwaŏm ilsŭng pŏpgyedo / 華嚴一乘法界圖"
+      ],
+      "note": "Sāgaramudrā（Maṇḍala）即“海印图”＝Ocean Seal Diagram；TBX 既有《华严一乘法界图》。"
+    },
+    {
+      "pool_key": "Shifāʾ Metaphysics",
+      "tbx_keys": [
+        "Kitāb al-Shifāʾ"
+      ],
+      "note": "Shifāʾ 即伊本·西那《Kitāb al-Shifāʾ》《治疗论》，“Metaphysics”指其形而上学卷；TBX 既有。"
+    },
+    {
+      "pool_key": "Stanzas Catuḥśataka",
+      "tbx_keys": [
+        "Catuḥśataka"
+      ],
+      "note": "“Stanzas”为 gloss（Four Hundred Stanzas）；TBX 既有 Catuḥśataka《四百论》。"
+    },
+    {
+      "pool_key": "Suggestion Dhvanyāloka",
+      "tbx_keys": [
+        "Light on Suggestion"
+      ],
+      "note": "Dhvanyāloka 即《韵光》（Light on Suggestion），“Suggestion”为其英译名；TBX 既有。"
+    },
+    {
+      "pool_key": "Supreme Ultimate T’aegŭk",
+      "tbx_keys": [
+        "taiji"
+      ],
+      "note": "Supreme Ultimate 系 TBX 旧键、已并入 taiji 太极；T’aegŭk 为朝鲜语读法（太極）。"
+    },
+    {
+      "pool_key": "Tarkajvālā Dbu",
+      "tbx_keys": [
+        "Tarkajvālā"
+      ],
+      "note": "TBX 既有 Tarkajvālā《思择焰》；“Dbu”为藏文引文残片（Dbu ma 中观）。"
+    },
+    {
+      "pool_key": "Trisvabhāvanirdeśa Teaching",
+      "tbx_keys": [
+        "Trisvabhāvanirdeśa"
+      ],
+      "note": "TBX 既有 Trisvabhāvanirdeśa《三自性论》；“Teaching”为英文 gloss 残片。"
+    },
+    {
+      "pool_key": "Ultimate T’aegŭk",
+      "tbx_keys": [
+        "taiji"
+      ],
+      "note": "Ultimate（Supreme Ultimate）旧键已并入 taiji 太极；T’aegŭk 为朝鲜语读法。"
+    },
+    {
+      "pool_key": "Umar Khayyam’s Rubā‘iyyāt",
+      "tbx_keys": [
+        "Rubā‘iyyāt"
+      ],
+      "note": "TBX 既有 Rubā‘iyyāt《鲁拜集》；Umar Khayyam’s 为所有格作者名。"
+    },
+    {
+      "pool_key": "Vasubandhu's Abhidharmakośa",
+      "tbx_keys": [
+        "Abhidharmakośa"
+      ],
+      "note": "去所有格即 TBX 既有 Abhidharmakośa《阿毗达磨俱舍论颂》；Vasubandhu 为作者。"
+    },
+    {
+      "pool_key": "Vasubandhu’s Abhidharmakośa",
+      "tbx_keys": [
+        "Abhidharmakośa"
+      ],
+      "note": "同第 102 行；Vasubandhu’s 为所有格作者名。"
+    },
+    {
+      "pool_key": "Vasubandhu’s Pañcaskandhaka",
+      "tbx_keys": [
+        "Pañcaskandhaka"
+      ],
+      "note": "去所有格即 TBX 既有 Pañcaskandhaka《大乘五蕴论》。"
+    },
+    {
+      "pool_key": "Vasubandhu’s Yogācāra",
+      "tbx_keys": [
+        "Yogācāra"
+      ],
+      "note": "去所有格即 TBX 既有 Yogācāra 瑜伽行派；Vasubandhu’s 为所有格作者名。"
+    },
+    {
+      "pool_key": "Viṃś Vasubandhu",
+      "tbx_keys": [
+        "Viṃśikā"
+      ],
+      "note": "Viṃś 为 Viṃśikā 之引文缩写，Vasubandhu 为作者；TBX 既有 Viṃśikā《唯识二十论》。"
+    },
+    {
+      "pool_key": "Viṃśikā Vasubandhu",
+      "tbx_keys": [
+        "Viṃśikā"
+      ],
+      "note": "标题 Viṃśikā 加作者 Vasubandhu 残片；TBX 既有 Viṃśikā《唯识二十论》。"
+    },
+    {
+      "pool_key": "Way Madhyamakālaṃkāra",
+      "tbx_keys": [
+        "Madhyamakālaṃkāra"
+      ],
+      "note": "TBX 既有 Madhyamakālaṃkāra《中观庄严论》；“Way”为 gloss 残片（Middle Way）。"
+    },
+    {
+      "pool_key": "Way Mūlamadhyamakakārikā",
+      "tbx_keys": [
+        "Mūlamadhyamakakārikā"
+      ],
+      "note": "TBX 既有 Mūlamadhyamakakārikā《中论》；“Way”为 gloss 残片。"
+    },
+    {
+      "pool_key": "Wisdom Fuṣūṣ",
+      "tbx_keys": [
+        "Ringstones / Fuṣūṣ al-ḥikam"
+      ],
+      "note": "Fuṣūṣ 即 Ibn ʿArabī《Fuṣūṣ al-ḥikam》《智慧珍宝》（Ringstones）；“Wisdom”为 gloss；TBX 既有。"
+    },
+    {
+      "pool_key": "Women’s Biographies Lienü",
+      "tbx_keys": [
+        "Lienü Zhuan"
+      ],
+      "note": "lienü（列女）／Women’s Biographies 指《列女传》（Lienü Zhuan）；TBX 既有。"
+    },
+    {
+      "pool_key": "Xuanzang’s Yogācāra",
+      "tbx_keys": [
+        "Yogācāra"
+      ],
+      "note": "去所有格即 TBX 既有 Yogācāra 瑜伽行派；Xuanzang’s 为所有格人名。"
+    },
+    {
+      "pool_key": "Yogacārā-Svātantrika Madhyamaka",
+      "tbx_keys": [
+        "Yogācāra-Svātantrika-Madhyamaka / Yogācāra Svātantrika Madhyamaka"
+      ],
+      "note": "异写，归并至新建条目 Yogācāra-Svātantrika-Madhyamaka"
+    },
+    {
+      "pool_key": "δημιουργὸς",
+      "tbx_keys": [
+        "Demiurge"
+      ],
+      "note": "希腊语 δημιουργός 即 TBX 既有 Demiurge 巨匠造物主（《蒂迈欧篇》）。"
+    },
+    {
+      "pool_key": "θέωσις",
+      "tbx_keys": [
+        "deification"
+      ],
+      "note": "希腊语 θέωσις 即 TBX 既有 deification 神化（依据列已注 theosis）。"
+    },
+    {
+      "pool_key": "τὰ ὄντα",
+      "tbx_keys": [
+        "being"
+      ],
+      "note": "τὰ ὄντα 为 ὄν（being）之中性复数“诸存在者／是者”，对应 TBX 既有 being 存在。"
+    },
+    {
+      "pool_key": "αναλογια",
+      "tbx_keys": [
+        "analogy"
+      ],
+      "note": "αναλογια（拉丁 analogia）即 TBX 既有 analogy 类比（中世纪逻辑语境）。"
+    },
+    {
+      "pool_key": "θεωρίας",
+      "tbx_keys": [
+        "theōria"
+      ],
+      "note": "θεωρίας 为 θεωρία（theōria 静观）之属格形式；TBX 既有 theōria。"
+    },
+    {
+      "pool_key": "ιδέα",
+      "tbx_keys": [
+        "idea"
+      ],
+      "note": "ιδέα（ἰδέα）即 TBX 既有 idea 理念／观念。"
+    },
+    {
+      "pool_key": "νοῦς ὑλικὸς",
+      "tbx_keys": [
+        "material intellect"
+      ],
+      "note": "希腊语 νοῦς ὑλικός 即 TBX 既有 material intellect 质料理智（al-Fārābī 理智论）。"
+    },
+    {
+      "pool_key": "πρακτική",
+      "tbx_keys": [
+        "practical knowledge"
+      ],
+      "note": "希腊语 πρακτική（praktikê，knowing how）对应 TBX 既有 practical knowledge 实践知识。"
+    },
+    {
+      "pool_key": "πρόνοια",
+      "tbx_keys": [
+        "providence"
+      ],
+      "note": "希腊语 πρόνοια 即 TBX 既有 providence 神意（divine providence）。"
+    },
+    {
+      "pool_key": "πρόσ ἕν",
+      "tbx_keys": [
+        "focal meaning / pros hen"
+      ],
+      "note": "πρόσ ἕν（应为 πρός ἕν，pros hen“就一而言／指向一”）即 TBX 既有 focal meaning / pros hen。"
+    },
+    {
+      "pool_key": "συμβεβηκότα",
+      "tbx_keys": [
+        "accidents"
+      ],
+      "note": "συμβεβηκότα 为 συμβεβηκός 复数（accidents），TBX 既有 accidents 偶性。"
+    },
+    {
+      "pool_key": "τόδε τι",
+      "tbx_keys": [
+        "tode ti"
+      ],
+      "note": "希腊语 τόδε τι（a this）即 TBX 既有 tode ti 这一个。"
+    },
+    {
+      "pool_key": "ἀρκῆς",
+      "tbx_keys": [
+        "arché"
+      ],
+      "note": "ἀρκῆς（原文拼写，即 ἀρχῆς，ἀρχή 属格“本原”）对应 TBX 既有 arché 本原。"
+    },
+    {
+      "pool_key": "ἐντελέχεια",
+      "tbx_keys": [
+        "entelecheia"
+      ],
+      "note": "希腊语 ἐντελέχεια 即 TBX 既有 entelecheia 隐德来希（亚里士多德灵魂说）。"
+    },
+    {
+      "pool_key": "ἐπαγωγή",
+      "tbx_keys": [
+        "induction"
+      ],
+      "note": "希腊语 ἐπαγωγή 即 TBX 既有 induction 归纳（古代哲学方法）。"
+    },
+    {
+      "pool_key": "ὅρος",
+      "tbx_keys": [
+        "boundary"
+      ],
+      "note": "希腊语 ὅρος（boundary，亦义“定义”）对应 TBX 既有 boundary 边界。"
+    }
+  ],
+  "person": [
+    {
+      "pool_key": "Rosario Martínez-Ordaz",
+      "note": "人名：María del Rosario Martínez-Ordaz，科学哲学学者（phil-science-latin-america）。"
+    },
+    {
+      "pool_key": "Rošker Jana",
+      "note": "人名：Jana S. Rošker，中国认识论研究者（chinese-epistemology 作者）。"
+    },
+    {
+      "pool_key": "Rushd Abū",
+      "note": "人名：Ibn Rushd（Averroes）全名 Abū al-Walīd Muḥammad ibn Aḥmad ibn Rushd 的抽取片段；persons.tbx 既有 Ibn Rushd / Averroes。"
+    },
+    {
+      "pool_key": "Rušd Averroes",
+      "note": "人名：Ibn Rušd（=Averroes）异写并置；persons.tbx 既有 Ibn Rushd / Averroes。"
+    },
+    {
+      "pool_key": "Scot Érigène",
+      "note": "人名：Jean Scot Érigène（John Scotus Eriugena，爱留根纳）；persons.tbx 既有 John Scotus Eriugena。"
+    },
+    {
+      "pool_key": "Sebastián Ardenghi",
+      "note": "人名：Juan Sebastián Ardenghi，科学哲学研究者。"
+    },
+    {
+      "pool_key": "Sebastián Fox Morcillo",
+      "note": "人名：Sebastián Fox Morcillo（约 1526–1560，西班牙人文主义者）；persons.tbx 既有。"
+    },
+    {
+      "pool_key": "Seyler Frédéric",
+      "note": "人名：Frédéric Seyler，Michel Henry 词条作者。"
+    },
+    {
+      "pool_key": "Silva José Filipe",
+      "note": "人名：José Filipe Silva，Robert Kilwardby 词条作者。"
+    },
+    {
+      "pool_key": "Sinān Ibrāhim",
+      "note": "人名：Ibn Sinān, Ibrāhīm（易卜拉欣·伊本·西南，数学家）；persons.tbx 既有 Ibrāhīm ibn Sinān。"
+    },
+    {
+      "pool_key": "Sister Juana Inés",
+      "note": "人名：Sor Juana Inés de la Cruz（索尔·胡安娜·伊内斯·德·拉·克鲁斯）；persons.tbx 既有。"
+    },
+    {
+      "pool_key": "Sánchez Reulet’s",
+      "note": "人名：Aníbal Sánchez Reulet（1910–1997，阿根廷哲学家）所有格形式。"
+    },
+    {
+      "pool_key": "Teodoro Ramírez",
+      "note": "人名：Mario Teodoro Ramírez（b. 1958，墨西哥哲学家）。"
+    },
+    {
+      "pool_key": "Trépanier Simon",
+      "note": "人名：Simon Trépanier，Lucretius 词条作者。"
+    },
+    {
+      "pool_key": "Ts’ui Pên",
+      "note": "人名：Ts’ui Pên，博尔赫斯《小径分岔的花园》中虚构的中国哲学家（deleuze 语境）。"
+    },
+    {
+      "pool_key": "Vial Larraín",
+      "note": "人名：Juan de Dios Vial Larraín（1924–2019，智利哲学家）。"
+    },
+    {
+      "pool_key": "Vivette García-Deister",
+      "note": "人名：Vivette García-Deister，拉丁美洲生物学哲学学者。"
+    },
+    {
+      "pool_key": "Väyrynen Pekka",
+      "note": "人名：Pekka Väyrynen，Thick Ethical Concepts 词条作者。"
+    },
+    {
+      "pool_key": "Westerståhl Dag",
+      "note": "人名：Dag Westerståhl，广义量词研究者；persons.tbx 既有（保留原文名）。"
+    },
+    {
+      "pool_key": "Winther Rasmus Grønfeldt",
+      "note": "人名：Rasmus Grønfeldt Winther，科学理论结构研究者。"
+    },
+    {
+      "pool_key": "Wolfgang Köhler’s",
+      "note": "人名：Wolfgang Köhler（1887–1967，格式塔心理学家）所有格形式。"
+    },
+    {
+      "pool_key": "Yrjönsuuri Mikko",
+      "note": "人名：Mikko Yrjönsuuri，obligationes 词条作者。"
+    },
+    {
+      "pool_key": "Zing-Yang Kuo Guō",
+      "note": "人名：Zing-Yang Kuo（郭任远，1898–1970）；key 附注 Guō（郭）。"
+    },
+    {
+      "pool_key": "Zoltán Gendler Szabó",
+      "note": "人名：Zoltán Gendler Szabó，语言哲学家。"
+    },
+    {
+      "pool_key": "Étienne Bonnot Abbé",
+      "note": "人名：Étienne Bonnot Abbé（de Condillac，孔狄亚克）；persons.tbx 既有。"
+    },
+    {
+      "pool_key": "Šešelja Dunja",
+      "note": "人名：Dunja Šešelja，agent-based modeling 词条作者。"
+    }
+  ],
+  "work": [
+    {
+      "pool_key": "Rohault’s Traité",
+      "note": "书名：Jacques Rohault《Traité de physique》（1671，物理学论）；抽取时并入所有格作者名，标题截短。"
+    },
+    {
+      "pool_key": "Réflexions Arnauld",
+      "note": "书名：Antoine Arnauld《Réflexions philosophiques et théologiques sur le nouveau système de la nature et de la grâce》（1685–86，简称 Réflexions）。"
+    },
+    {
+      "pool_key": "Réponse Régis",
+      "note": "书名：Malebranche《Réponse à Régis》（1693）。"
+    },
+    {
+      "pool_key": "Rāzī Mulakhkhaṣ",
+      "note": "书名：Fakhr al-Dīn al-Rāzī《Mulakhkhaṣ》（al-Mulakhkhaṣ: al-Manṭiq）。"
+    },
+    {
+      "pool_key": "Rāzī Proofs",
+      "note": "书名：Abū Ḥātim al-Rāzī《Proofs of Prophecy》（Aʿlām al-nubuwwa）；截短形。"
+    },
+    {
+      "pool_key": "Sahaje Rachio Khālsā",
+      "note": "书名：Harinder Singh Mahboob《Sahaje Rachio Khālsā》（1988，旁遮普语锡克哲学著作）。"
+    },
+    {
+      "pool_key": "Samāhitā Bhūmi",
+      "note": "书名：Samāhitā Bhūmi（篇名，《瑜伽师地论》Yogācārabhūmi 之一分）。"
+    },
+    {
+      "pool_key": "Saṃtānāntarasiddhi Proof",
+      "note": "书名：Dharmakīrti《Saṃtānāntarasiddhi》（Proof of Other Mental Continua）；“Proof”为 gloss。"
+    },
+    {
+      "pool_key": "Schiller’s Götter Griechenlands",
+      "note": "书名：Schiller《Götter Griechenlands》（Die Götter Griechenlands，《希腊的众神》）。"
+    },
+    {
+      "pool_key": "Schröder’s Algebra",
+      "note": "书名：Ernst Schröder《Vorlesungen über die Algebra der Logik》（Schröder’s Algebra，标题截短）。"
+    },
+    {
+      "pool_key": "Scripta Philosophiæ Naturalis",
+      "note": "书名：Scripta Philosophiæ Naturalis（期刊名，哲学期刊，2016 年论文出处）。"
+    },
+    {
+      "pool_key": "Sefer Yeẓira Saadya",
+      "note": "书名：Sefer Yeẓira（《创造之书》／《创世之书》；Saadya 作注释）。"
+    },
+    {
+      "pool_key": "Sipkyemyŏng-ga Hymn",
+      "note": "书名：Chŏng Yakchŏn《Sipkyemyŏng-ga》（十诫命歌，Hymn in Praise of the Ten Commandments）；“Hymn”为 gloss。"
+    },
+    {
+      "pool_key": "Studien Über Hysterie",
+      "note": "书名：Breuer & Freud《Studien über Hysterie》（1895，《癔病研究》）。"
+    },
+    {
+      "pool_key": "Suárez Metaphysical Disputations",
+      "note": "书名：Francisco Suárez《Disputationes Metaphysicae》（《形而上学论辩》）。"
+    },
+    {
+      "pool_key": "Syllogism Al-Fārābī",
+      "note": "书名：al-Fārābī《Syllogism》〔Kitāb al-Qiyās，《论三段论》〕（al-Farabi 逻辑著作简称）。"
+    },
+    {
+      "pool_key": "Tawārikh Guru Khālsā",
+      "note": "书名：Giānī Giān Singh《Tawārikh Guru Khālsā》（旁遮普语锡克著作）。"
+    },
+    {
+      "pool_key": "Truth Tattvasamīkṣā",
+      "note": "书名：Vācaspati Miśra《Tattvasamīkṣā》（Thorough Investigation of Truth）；“Truth”为 gloss。"
+    },
+    {
+      "pool_key": "Vajradhvaja Sūtra’s",
+      "note": "书名：Vajradhvaja Sūtra（经名，佛教经典）；所有格 ’s 为引文残尾。"
+    },
+    {
+      "pool_key": "Vimalakīrti-nirdeśa Sūtra",
+      "note": "书名：Vimalakīrti-nirdeśa Sūtra（《维摩诘所说经》）。"
+    },
+    {
+      "pool_key": "Way Madhyamakahṛdayakārikā",
+      "note": "书名：Bhāviveka《Madhyamakahṛdayakārikā》（《中观心论颂》）；“Way”为 gloss 残片（Middle Way）。"
+    },
+    {
+      "pool_key": "Women Nüsishu",
+      "note": "书名：Nüsishu（《女四书》，Four Books for Women）；“Women”为 gloss 残片。"
+    },
+    {
+      "pool_key": "Yeẓira Saadya",
+      "note": "书名：Sefer Yeẓira（《创造之书》，Saadya 注释本）；同第 39 行。"
+    },
+    {
+      "pool_key": "Zīj Malik-shāhī",
+      "note": "书名：Zīj Malik-shāhī（《马利克沙天文表》，伊斯法罕天文台天文手册）。"
+    },
+    {
+      "pool_key": "Ñaucahuazú Sueños",
+      "note": "书名：Jesús Lara《Ñaucahuazú, Sueños》（1969，玻利维亚小说）。"
+    },
+    {
+      "pool_key": "Über Leibnitz’ens Universal-Wissenschaft",
+      "note": "书名：Franz Exner “Über Leibnitz’ens Universal-Wissenschaft”（篇名，1843 年论文）。"
+    },
+    {
+      "pool_key": "Ṛg Veda",
+      "note": "书名：Ṛg Veda（经名，《梨俱吠陀》）；TBX 仅收通名 Veda《吠陀》。"
+    },
+    {
+      "pool_key": "मानसार",
+      "note": "书名：Mānasāra（《营造论》，古印度建筑论著）。"
+    },
+    {
+      "pool_key": "Ἀπορίαι καὶ λύσεις",
+      "note": "书名：John Italos《Ἀπορίαι καὶ λύσεις》（Quaestiones quodlibetales《问题与解答》）。"
+    },
+    {
+      "pool_key": "ἐμπειρικὰ ὑπομνήματα",
+      "note": "书名：Sextus Empiricus《ἐμπειρικὰ ὑπομνήματα》（notes on empiricism，已佚著作）。"
+    },
+    {
+      "pool_key": "ἰατρικὰ ὑπομνήματα",
+      "note": "书名：Sextus Empiricus《ἰατρικὰ ὑπομνήματα》（medical notes，已佚著作）。"
+    }
+  ],
+  "pool": [
+    {
+      "pool_key": "Rushd Fārābī",
+      "decision": "reject",
+      "note": "抽取残片：Ibn Rushd 与 al-Fārābī 两位哲学家名并置，非单一专名。"
+    },
+    {
+      "pool_key": "Russell Gödel",
+      "decision": "reject",
+      "note": "抽取残片：Russell 与 Gödel 两位学者姓氏并置（引用语境）。"
+    },
+    {
+      "pool_key": "Russell Poincaré",
+      "decision": "reject",
+      "note": "抽取残片：Russell 与 Poincaré 两位学者姓氏并置（引用语境）。"
+    },
+    {
+      "pool_key": "Râzî Khûnajî",
+      "decision": "reject",
+      "note": "抽取残片：Fakhr al-Dīn al-Rāzī 与 al-Khūnajī 两位学者名并置（节标题）。"
+    },
+    {
+      "pool_key": "Rédei Summers",
+      "decision": "reject",
+      "note": "抽取残片：Rédei 与 Summers 两位学者姓氏并置（physics-Rpcc 引用）。"
+    },
+    {
+      "pool_key": "Rédei Szabó",
+      "decision": "reject",
+      "note": "抽取残片：Rédei 与 Szabó 两位学者姓氏并置（physics-Rpcc 引用）。"
+    },
+    {
+      "pool_key": "République Démonomanie",
+      "decision": "reject",
+      "note": "抽取残片：Bodin 两部著作名《République》与《Démonomanie》并置，非单一书名。"
+    },
+    {
+      "pool_key": "Sanskrit Pāli",
+      "decision": "reject",
+      "note": "非术语：语言名 Sanskrit 与 Pāli 并置。"
+    },
+    {
+      "pool_key": "Sautrāntika Yogācāra",
+      "decision": "pool",
+      "note": "留池：Sautrāntika Yogācāra 或为复合派名（Sautrāntika-Yogācāra）或两派名并置（Tsongkhapa／twotruths 列举语境）；是否术语待核（TBX 另有 Sautrāntika、Yogācāra 两条）。"
+    },
+    {
+      "pool_key": "Schleiermacher Hölderlin",
+      "decision": "reject",
+      "note": "抽取残片：Schleiermacher 与 Hölderlin 两位学者名并置。"
+    },
+    {
+      "pool_key": "Schmitz Höppner",
+      "decision": "reject",
+      "note": "抽取残片：Schmitz 与 Höppner 两位学者姓氏并置（feminist-philosophy-biology 引用）。"
+    },
+    {
+      "pool_key": "Schopenhauer Søren",
+      "decision": "reject",
+      "note": "抽取残片：Schopenhauer 与 Søren（Kierkegaard 之名）并置。"
+    },
+    {
+      "pool_key": "Schopenhauer Søren Kierkegaard",
+      "decision": "reject",
+      "note": "抽取残片：Schopenhauer 与 Søren Kierkegaard 并置（humor 引用）。"
+    },
+    {
+      "pool_key": "Schrödinger’s Lump",
+      "decision": "pool",
+      "note": "留池：Penrose 所称 “Schrödinger’s Lump” 量子态标签（quantum-gravity）；非通用哲学术语，译名待定。"
+    },
+    {
+      "pool_key": "Schönen Werke",
+      "decision": "reject",
+      "note": "抽取残片：德语普通词组（schönen Werke“美的作品”）拼接（aesthetics-18th-german 引文）。"
+    },
+    {
+      "pool_key": "Sedlár Punčochář",
+      "decision": "reject",
+      "note": "抽取残片：Sedlár 与 Punčochář 两位学者姓氏并置（引用）。"
+    },
+    {
+      "pool_key": "Senghor Césaire",
+      "decision": "reject",
+      "note": "抽取残片：Senghor 与 Césaire 两位人名并置。"
+    },
+    {
+      "pool_key": "Sepänmaa Heikkilä-Palo",
+      "decision": "reject",
+      "note": "抽取残片：Sepänmaa 与 Heikkilä-Palo 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Sitter Friedmann LeMaître",
+      "decision": "reject",
+      "note": "抽取残片：de Sitter、Friedmann、LeMaître 三位宇宙学家姓氏并置。"
+    },
+    {
+      "pool_key": "Sperber Claidière",
+      "decision": "reject",
+      "note": "抽取残片：Sperber 与 Claidière 两位学者姓氏并置（引用）。"
+    },
+    {
+      "pool_key": "Sperber Clément",
+      "decision": "reject",
+      "note": "抽取残片：Sperber 与 Clément 两位学者姓氏并置（引用）。"
+    },
+    {
+      "pool_key": "Spontaneität Evidenz Allgemeingültigkeit",
+      "decision": "reject",
+      "note": "抽取残片：Wundt 语境三个德语术语并置（Spontaneität, Evidenz, Allgemeingültigkeit），非单一术语。"
+    },
+    {
+      "pool_key": "Straßer Antonelli",
+      "decision": "reject",
+      "note": "抽取残片：Straßer 与 Antonelli 两位学者姓氏并置（引用）。"
+    },
+    {
+      "pool_key": "Stuart Colaço",
+      "decision": "reject",
+      "note": "抽取残片：Stuart 与 Colaço 两位学者姓氏并置（实验哲学引用）。"
+    },
+    {
+      "pool_key": "Stuart Colaço Machery",
+      "decision": "reject",
+      "note": "抽取残片：Stuart、Colaço、Machery 三位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Sutcliffe Benzmüller",
+      "decision": "reject",
+      "note": "抽取残片：Sutcliffe 与 Benzmüller 两位学者姓氏并置（引用）。"
+    },
+    {
+      "pool_key": "Suárez Deulofeu",
+      "decision": "reject",
+      "note": "抽取残片：Suárez 与 Deulofeu 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Suárez Metaphysical",
+      "decision": "reject",
+      "note": "抽取残片：Suárez《Disputationes Metaphysicae》标题残片（完整形见第 62 行）。"
+    },
+    {
+      "pool_key": "Suárez Stencel",
+      "decision": "reject",
+      "note": "抽取残片：Suárez 与 Stencel 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Svātantrika Prāsaṅgika",
+      "decision": "reject",
+      "note": "抽取残片：svātantrika 与 prāsaṅgika 两派名并置（TBX 各有 svātantrika 自续派、prāsaṅgika 应成派）。"
+    },
+    {
+      "pool_key": "Szabó Hofweber",
+      "decision": "reject",
+      "note": "抽取残片：Szabó 与 Hofweber 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "São Paulo Brazil",
+      "decision": "reject",
+      "note": "非术语：地名 São Paulo 与 Brazil 并置。"
+    },
+    {
+      "pool_key": "Sīnā Fakhr",
+      "decision": "reject",
+      "note": "抽取残片：Ibn Sīnā 与 Fakhr al-Dīn al-Rāzī 两位学者名并置。"
+    },
+    {
+      "pool_key": "Sīnā God’s",
+      "decision": "reject",
+      "note": "抽取残片：Ibn Sīnā 与 God’s 所有格残片拼接。"
+    },
+    {
+      "pool_key": "Sūtra Discourse",
+      "decision": "reject",
+      "note": "非术语：Sūtra 与 Discourse 普通词残片（Saṃdhinirmocana Sūtra 之 gloss）。"
+    },
+    {
+      "pool_key": "Sūtra Jpn",
+      "decision": "reject",
+      "note": "抽取残片：Sūtra 后接缩写 Jpn（kukai 语境），非术语。"
+    },
+    {
+      "pool_key": "Tapia-Navarro Estrada-González",
+      "decision": "reject",
+      "note": "抽取残片：Tapia-Navarro 与 Estrada-González 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Tappenden Ferreirós",
+      "decision": "reject",
+      "note": "抽取残片：Tappenden 与 Ferreirós 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Taylor Lee Mi-Kyoung",
+      "decision": "reject",
+      "note": "抽取残片：C.C.W. Taylor 与 Mi-Kyoung Lee 两位学者名并置。"
+    },
+    {
+      "pool_key": "Theorem Gärdenfors’",
+      "decision": "pool",
+      "note": "留池：Gärdenfors 琐碎性定理（Gärdenfors’ Triviality Theorem）之名；抽取顺序错乱，译名待定。"
+    },
+    {
+      "pool_key": "Theorem Gärdenfors’ Triviality",
+      "decision": "pool",
+      "note": "留池：同第 79 行，Gärdenfors’ Triviality Theorem；译名待定。"
+    },
+    {
+      "pool_key": "Theorem Väänänen",
+      "decision": "reject",
+      "note": "抽取残片：“Theorem”与学者姓氏 Väänänen 并置（引文 “Theorem 4; Väänänen 1979”），非定理名。"
+    },
+    {
+      "pool_key": "Tichý Niiniluoto",
+      "decision": "reject",
+      "note": "抽取残片：Tichý 与 Niiniluoto 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Toroš Donadi",
+      "decision": "reject",
+      "note": "抽取残片：Toroš 与 Donadi 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "TriṃB Sems",
+      "decision": "reject",
+      "note": "抽取残片：缩写 TriṃB（Triṃśikābhāṣya）与 Sems（Sems tsam）拼接。"
+    },
+    {
+      "pool_key": "Tyson Novák",
+      "decision": "reject",
+      "note": "抽取残片：Tyson 与 Novák 两位学者姓氏并置（Tyson & Novák 2010）。"
+    },
+    {
+      "pool_key": "Universidad Nacional Autónoma",
+      "decision": "reject",
+      "note": "非术语：机构名残片 Universidad Nacional Autónoma（de México, UNAM）。"
+    },
+    {
+      "pool_key": "Universidade Católica",
+      "decision": "reject",
+      "note": "非术语：机构名残片 Universidade Católica（PUC）。"
+    },
+    {
+      "pool_key": "Universität München",
+      "decision": "reject",
+      "note": "非术语：机构名残片 Universität München（LMU）。"
+    },
+    {
+      "pool_key": "Upādhyāya Śāstri",
+      "decision": "reject",
+      "note": "抽取残片：Upādhyāya 与 Śāstri 两位学者姓氏并置（引用 1957）。"
+    },
+    {
+      "pool_key": "Vaibhāṣika Sautrāntika",
+      "decision": "reject",
+      "note": "抽取残片：Vaibhāṣika 与 Sautrāntika 两派名并置（TBX 各有条目）。"
+    },
+    {
+      "pool_key": "Vaiśeṣika Mīmāṃsā",
+      "decision": "reject",
+      "note": "抽取残片：Vaiśeṣika 与 Mīmāṃsā 两派名并置（TBX 各有条目）。"
+    },
+    {
+      "pool_key": "Vaiśeṣika Systems’",
+      "decision": "reject",
+      "note": "抽取残片：Colebrooke 1824 论文标题尾段 “...Nyāya and Vaiśeṣika Systems” 残片。"
+    },
+    {
+      "pool_key": "Vaiśeṣika Sāṃkhya",
+      "decision": "reject",
+      "note": "抽取残片：Vaiśeṣika 与 Sāṃkhya 两派名并置（TBX 各有条目）。"
+    },
+    {
+      "pool_key": "Vasubandhu Dignāga",
+      "decision": "reject",
+      "note": "抽取残片：Vasubandhu 与 Dignāga 两位论师名并置。"
+    },
+    {
+      "pool_key": "Vidyānanda AṣS",
+      "decision": "reject",
+      "note": "抽取残片：Vidyānanda 人名与著作缩写 AṣS（Aṣṭa-sahasrī）拼接。"
+    },
+    {
+      "pool_key": "Vogt Büchner",
+      "decision": "reject",
+      "note": "抽取残片：Vogt 与 Büchner 两位唯物主义学者姓氏并置。"
+    },
+    {
+      "pool_key": "Vérité Truth",
+      "decision": "reject",
+      "note": "非术语：法语 Vérité 与英语 Truth 对译残片（sophie-de-grouchy 语境）。"
+    },
+    {
+      "pool_key": "Vārān Kabits",
+      "decision": "reject",
+      "note": "抽取残片：Bhai Gurdas 两部作品名 Vārān 与 Kabits 并置。"
+    },
+    {
+      "pool_key": "Wade López-Beltrán",
+      "decision": "reject",
+      "note": "抽取残片：Wade 与 López-Beltrán 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Wade López-Beltrán Restrepo",
+      "decision": "reject",
+      "note": "抽取残片：Wade、López-Beltrán、Restrepo 三位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Wohlsein Heil Gesundheit",
+      "decision": "reject",
+      "note": "抽取残片：德语三个普通词 Wohlsein / Heil / Gesundheit 并置。"
+    },
+    {
+      "pool_key": "Wolfgang Köhler Kurt",
+      "decision": "reject",
+      "note": "抽取残片：Wolfgang Köhler 与 Kurt（Koffka 之名）并置。"
+    },
+    {
+      "pool_key": "Wrocław Poland",
+      "decision": "reject",
+      "note": "非术语：地名 Wrocław 与 Poland 并置。"
+    },
+    {
+      "pool_key": "Wölfflin Lipps",
+      "decision": "reject",
+      "note": "抽取残片：Wölfflin 与 Lipps 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Würzburg Brentano",
+      "decision": "reject",
+      "note": "抽取残片：地名 Würzburg 与 Brentano 并置。"
+    },
+    {
+      "pool_key": "Wŏnhyo’s Buddhist",
+      "decision": "reject",
+      "note": "抽取残片：Wŏnhyo’s + Buddhist 所有格片段，非术语。"
+    },
+    {
+      "pool_key": "Yang Väänänen",
+      "decision": "reject",
+      "note": "抽取残片：Yang 与 Väänänen 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Yoga Nyāya",
+      "decision": "reject",
+      "note": "抽取残片：Yoga 与 Nyāya 两派名并置（列举语境）。"
+    },
+    {
+      "pool_key": "Yogācāra-Madhyamaka Synthesis",
+      "decision": "reject",
+      "note": "非术语：描述性节标题／词组“Yogācāra-Madhyamaka Synthesis”（Śāntarakṣita 条目 §1.4 节题）。"
+    },
+    {
+      "pool_key": "Zeiler Käll",
+      "decision": "reject",
+      "note": "抽取残片：Zeiler 与 Käll 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Zilsel’s Gödel",
+      "decision": "reject",
+      "note": "抽取残片：Zilsel（讨论班）与 Gödel 并置（proof-theory 引文）。"
+    },
+    {
+      "pool_key": "Zürich Switzerland",
+      "decision": "reject",
+      "note": "非术语：地名 Zürich 与 Switzerland 并置。"
+    },
+    {
+      "pool_key": "Ávila Colombia",
+      "decision": "reject",
+      "note": "抽取残片：学者姓氏 Ávila 与国名 Colombia 并置（书目残片）。"
+    },
+    {
+      "pool_key": "Åqvist Hintikka",
+      "decision": "reject",
+      "note": "抽取残片：Åqvist 与 Hintikka 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "ĀlamPV Tshad",
+      "decision": "reject",
+      "note": "抽取残片：缩写 ĀlamPV（Ālambanaparīkṣāvṛtti）与 Tshad（Tshad ma）拼接。"
+    },
+    {
+      "pool_key": "Łukasiewicz Kripke",
+      "decision": "reject",
+      "note": "抽取残片：Łukasiewicz 与 Kripke 两位学者姓氏并置。"
+    },
+    {
+      "pool_key": "Śāntarakṣita Kamalaśīla Haribhadra",
+      "decision": "reject",
+      "note": "抽取残片：Śāntarakṣita、Kamalaśīla、Haribhadra 三位论师名并置。"
+    },
+    {
+      "pool_key": "κεῖσθαι",
+      "decision": "pool",
+      "note": "留池：亚里士多德范畴 κεῖσθαι（being-in-a-position／位置、姿态）；TBX 未收，中译未定。"
+    },
+    {
+      "pool_key": "μερος",
+      "decision": "pool",
+      "note": "留池：希腊语 μέρος“部分”（mereology 分体论词源）；TBX 仅收 mereology／part-whole relation，单字术语归属待定。"
+    },
+    {
+      "pool_key": "πρόσωπα",
+      "decision": "pool",
+      "note": "留池：希腊语 πρόσωπον 复数 πρόσωπα（person／mask／role，位格／面具／角色多义）；译名待定。"
+    },
+    {
+      "pool_key": "πρόσωπον",
+      "decision": "pool",
+      "note": "留池：希腊语 πρόσωπον（person／mask／role，personalism 语境）；与第 159 行同源，译名待定。"
+    },
+    {
+      "pool_key": "Ḥātim AHR",
+      "decision": "reject",
+      "note": "抽取残片：人名 Ḥātim（Abū Ḥātim al-Rāzī）与著作缩写 AHR 拼接。"
+    },
+    {
+      "pool_key": "Ṣadrā God",
+      "decision": "reject",
+      "note": "抽取残片：人名 Ṣadrā（Mullā Ṣadrā）与 God 拼接。"
+    },
+    {
+      "pool_key": "ἀδοξάστως",
+      "decision": "reject",
+      "note": "非术语：希腊语副词 ἀδοξάστως（without holding opinions）屈折形。"
+    },
+    {
+      "pool_key": "Σκοτεινός",
+      "decision": "reject",
+      "note": "非术语：希腊语形容词 Σκοτεινός（“黑暗的”，赫拉克利特绰号）专名化用法。"
+    },
+    {
+      "pool_key": "γενεθλιαλογία",
+      "decision": "pool",
+      "note": "留池：希腊语 γενεθλιαλογία（genethlialogy，生辰占星术／casting of nativities）；TBX 未收，中译待定。"
+    },
+    {
+      "pool_key": "γνωστικη",
+      "decision": "pool",
+      "note": "留池：希腊语 γνωστική（gnostikê，experientially knowing that）；与 praktikê、epistêmê 对举，译名待定。"
+    },
+    {
+      "pool_key": "δάπτοντες",
+      "decision": "reject",
+      "note": "非术语：希腊语动词分词 δάπτοντες（devouring）变形。"
+    },
+    {
+      "pool_key": "διάνοια",
+      "decision": "pool",
+      "note": "留池：柏拉图 διάνοια（dianoia，思想／理智／理知，汉译不一）。"
+    },
+    {
+      "pool_key": "δογματίζειν",
+      "decision": "reject",
+      "note": "非术语：希腊语动词不定式 δογματίζειν（to hold beliefs）。"
+    },
+    {
+      "pool_key": "δόγμα",
+      "decision": "pool",
+      "note": "留池：希腊语 δόγμα（dogma／belief／tenet，Sextus 语境“信条／教条”）；译名待定。"
+    },
+    {
+      "pool_key": "δἰ ὑπομονῆς",
+      "decision": "reject",
+      "note": "非术语：希腊语短语 δἰ ὑπομονῆς（through endurance/waiting）。"
+    },
+    {
+      "pool_key": "ενσάρκωση",
+      "decision": "pool",
+      "note": "留池：希腊语 ἐνσάρκωσις／ενσάρκωση（incarnation，道成肉身／取得肉身）；译形待定。"
+    },
+    {
+      "pool_key": "εστι",
+      "decision": "reject",
+      "note": "非术语：希腊语系词 εστι（is）残片。"
+    },
+    {
+      "pool_key": "ζητητικός",
+      "decision": "pool",
+      "note": "留池：希腊语 ζητητικός（zetetic，探究的）；形容词术语，TBX 未收，译名待定。"
+    },
+    {
+      "pool_key": "θείων",
+      "decision": "reject",
+      "note": "非术语：希腊语 θείων（θεῖος 属格复数“神圣事物”）屈折形。"
+    },
+    {
+      "pool_key": "καίτοι νοητῶν ὂντων μετ",
+      "decision": "reject",
+      "note": "抽取残片：希腊语句子末尾 “καίτοι νοητῶν ὂντων μετ’ ἀρκῆς” 截断。"
+    },
+    {
+      "pool_key": "καθαρμός",
+      "decision": "pool",
+      "note": "留池：希腊语 καθαρμός（purification／cleansing，净化／涤罪）；与亚里士多德 catharsis 宣泄 分义，译名待定。"
+    },
+    {
+      "pool_key": "λέγων",
+      "decision": "reject",
+      "note": "非术语：希腊语分词 λέγων（saying）。"
+    },
+    {
+      "pool_key": "μεταξύ",
+      "decision": "pool",
+      "note": "留池：希腊语 μεταξύ（metaxu，between／intermediary；西蒙娜·薇依“中介”概念）；译名待定。"
+    },
+    {
+      "pool_key": "μὴ δογματίζειν",
+      "decision": "reject",
+      "note": "非术语：希腊语短语 μὴ δογματίζειν（not to hold beliefs）。"
+    },
+    {
+      "pool_key": "μῆνις",
+      "decision": "reject",
+      "note": "非术语：希腊语普通名词 μῆνις（wrath，愤怒）。"
+    },
+    {
+      "pool_key": "νοέω",
+      "decision": "reject",
+      "note": "非术语：希腊语动词 νοέω（to think/perceive）。"
+    },
+    {
+      "pool_key": "π,π",
+      "decision": "reject",
+      "note": "非术语：数学符号区间 (−π,π) 片段。"
+    },
+    {
+      "pool_key": "πήληξ",
+      "decision": "reject",
+      "note": "非术语：希腊语普通名词 πήληξ（helmet，头盔）。"
+    },
+    {
+      "pool_key": "παραλαμβάνομεν",
+      "decision": "reject",
+      "note": "非术语：希腊语动词 παραλαμβάνομεν（we accept）。"
+    },
+    {
+      "pool_key": "πρότερον καὶ ὔστερον",
+      "decision": "pool",
+      "note": "留池：亚里士多德短语 πρότερον καὶ ὕστερον（prior and posterior，在先与在后）；译名待定。"
+    },
+    {
+      "pool_key": "στῐς",
+      "decision": "reject",
+      "note": "抽取残片／解析垃圾：στῐς 为 πίστις（faith）残片。"
+    },
+    {
+      "pool_key": "συγκατάθεσις",
+      "decision": "pool",
+      "note": "留池：斯多亚术语 συγκατάθεσις（synkatathesis，assent；赞同／同意／认可译形不一）。"
+    },
+    {
+      "pool_key": "συμπτώματα",
+      "decision": "pool",
+      "note": "留池：希腊语 συμπτώματα（eventa／accidental properties，偶发属性）；与 συμβεβηκότα 对举，译名待定。"
+    },
+    {
+      "pool_key": "τά μεταξύ",
+      "decision": "pool",
+      "note": "留池：希腊语 τά μεταξύ（intermediates，居间者；柏拉图学园语境）；译名待定。"
+    },
+    {
+      "pool_key": "τὰ λεγόμενα",
+      "decision": "pool",
+      "note": "留池：亚里士多德 τὰ λεγόμενα（ta legomena，things that are said／所说者）；译名待定。"
+    },
+    {
+      "pool_key": "τὰ πρός τι",
+      "decision": "pool",
+      "note": "留池：亚里士多德关系范畴 τὰ πρός τι（relatives／things toward something）；TBX 仅收现代 relation 关系，分域待定。"
+    },
+    {
+      "pool_key": "φιλανθρωπία",
+      "decision": "pool",
+      "note": "留池：希腊语 φιλανθρωπία（philanthropy；博爱／仁爱／慈善译形不一，TBX 未收）。"
+    },
+    {
+      "pool_key": "φιλοσοφία",
+      "decision": "reject",
+      "note": "非术语：希腊语普通名词 φιλοσοφία（philosophy，词源说明用）。"
+    },
+    {
+      "pool_key": "ψευδο",
+      "decision": "reject",
+      "note": "非术语：前缀 ψευδο-（pseudo-）残片。"
+    },
+    {
+      "pool_key": "глотать",
+      "decision": "reject",
+      "note": "非术语：俄语普通动词 глотать（to swallow，语音学例词）。"
+    },
+    {
+      "pool_key": "лгать",
+      "decision": "reject",
+      "note": "非术语：俄语普通动词 лгать（to lie，语音学例词）。"
+    },
+    {
+      "pool_key": "אלפכר",
+      "decision": "pool",
+      "note": "留池：希伯来字母转写 אלפכר（当为阿拉伯语 al-fikr“思维／思考”）；源形与译名待核。"
+    },
+    {
+      "pool_key": "יהוה",
+      "decision": "reject",
+      "note": "非术语：四字神名 יהוה（YHWH）专名，非术语；TBX 未收。"
+    },
+    {
+      "pool_key": "ἀκούομεν",
+      "decision": "reject",
+      "note": "非术语：希腊语动词 ἀκούομεν（we hear/accept）。"
+    },
+    {
+      "pool_key": "ἀξία",
+      "decision": "pool",
+      "note": "留池：希腊语 ἀξία（merit／worth，亚里士多德分配正义语境）；TBX 无 merit 条，译名待定。"
+    },
+    {
+      "pool_key": "ἀσύμβλητοι",
+      "decision": "pool",
+      "note": "留池：希腊语 ἀσύμβλητοι（incomparable，用于 ἀσύμβλητοι ἀριθμοί 不可比数）；形容词复数，译名待定。"
+    },
+    {
+      "pool_key": "ἐπιτηδειότης",
+      "decision": "pool",
+      "note": "留池：希腊语 ἐπιτηδειότης（natural disposition／innate disposition；al-Fārābī 理智论）；译名待定。"
+    },
+    {
+      "pool_key": "ἔγνωμεν",
+      "decision": "reject",
+      "note": "非术语：希腊语动词 ἔγνωμεν（we judge）。"
+    },
+    {
+      "pool_key": "ἔχειν",
+      "decision": "pool",
+      "note": "留池：亚里士多德范畴 ἔχειν（having／所有、具有）；TBX 未收，译名待定。"
+    },
+    {
+      "pool_key": "Ἑν καὶ Πάν",
+      "decision": "pool",
+      "note": "留池：希腊语套语 Ἑν καὶ Πάν（Hen kai Pan，一与全；布鲁诺／斯宾诺莎语境）；译名待定。"
+    },
+    {
+      "pool_key": "ἡδύς",
+      "decision": "reject",
+      "note": "非术语：希腊语形容词 ἡδύς（sweet／pleasant）。"
+    },
+    {
+      "pool_key": "ἡμῖν",
+      "decision": "reject",
+      "note": "非术语：希腊语代词与格 ἡμῖν（to us）。"
+    },
+    {
+      "pool_key": "ὅσον ἐπὶ τούτῳ",
+      "decision": "reject",
+      "note": "非术语：希腊语短语 ὅσον ἐπὶ τούτῳ（as far as that goes）。"
+    },
+    {
+      "pool_key": "ὅτι",
+      "decision": "reject",
+      "note": "非术语：希腊语连词 ὅτι（that）。"
+    },
+    {
+      "pool_key": "ὑπόληψις",
+      "decision": "pool",
+      "note": "留池：斯多亚术语 ὑπόληψις（hypolepsis，opinion／assumption；译名待定）。"
+    }
+  ]
+}

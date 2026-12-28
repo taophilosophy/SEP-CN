@@ -1,0 +1,1412 @@
+{
+  "wave": "E4",
+  "batch": "e4-5",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E4 L5 new_candidate 逐条判定 → TBX 写库（e4-5）",
+  "adjudicated": 220,
+  "new_terms": [
+    {
+      "key": "liyi (ritual morality)",
+      "source": "禮義",
+      "source_lang": "zh-Hant",
+      "target": "礼义",
+      "basis": "学界通行（《荀子》《孟子》礼义；香港浸会大学《〈荀子〉“禮義”解》2022；2026-12-28 检索凭证：Exa 检索）",
+      "first": "chinese-translate-interpret",
+      "note": "儒家伦理术语：礼义（ritual morality）；与既有 liyi（理义）异形分立。",
+      "pool_key": "禮義"
+    },
+    {
+      "key": "lirang",
+      "source": "禮讓",
+      "source_lang": "zh-Hant",
+      "target": "礼让",
+      "basis": "学界通行（《论语·里仁》“能以礼让为国乎”；刘增光《礼让：乾嘉汉学的新建构》，《中国哲学史》2021 年第 5 期；2026-12-28 检索凭证）",
+      "first": "chinese-mind",
+      "note": "儒家伦理术语：礼让（deference and ritual／礼与让）。",
+      "pool_key": "禮讓"
+    },
+    {
+      "key": "qiongli",
+      "source": "窮理",
+      "source_lang": "zh-Hant",
+      "target": "穷理",
+      "basis": "学界通行（宋明理学核心术语；《重编国语辞典修订本》“格物穷理”；百度百科“即物穷理”引朱熹；2026-12-28 检索凭证）",
+      "first": "chinese-epistemology",
+      "note": "宋明理学认识论术语：穷理（穷究事物之理；格物穷理）。",
+      "pool_key": "窮理"
+    },
+    {
+      "key": "jie (Control)",
+      "source": "節",
+      "source_lang": "zh-Hant",
+      "target": "节",
+      "basis": "《周易》六十四卦卦名（第60卦；原文 en/c/chinese-change.appendix.md 显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第60卦；英译 Control；与解（第40卦）同音，键加括注别之。",
+      "pool_key": "節"
+    },
+    {
+      "key": "jingshuang",
+      "source": "精爽",
+      "source_lang": "zh-Hant",
+      "target": "精爽",
+      "basis": "戴震哲学术语（《原善》“心之精爽以知”；SEP Dai Zhen 条目 jingshuang 精爽；2026-12-28 检索凭证）",
+      "first": "dai-zhen",
+      "note": "戴震术语：精爽（知觉灵明之气）。",
+      "pool_key": "精爽"
+    },
+    {
+      "key": "suwang",
+      "source": "素王",
+      "source_lang": "zh-Hant",
+      "target": "素王",
+      "basis": "学界通行（《汉书·董仲舒传》、王充《论衡·定贤》；中国孔子网“素王”词条；《重编国语辞典修订本》；2026-12-28 检索凭证）",
+      "first": "confucius",
+      "note": "汉代公羊学称号：素王（有德无位之“无冕之王”，多指孔子）。",
+      "pool_key": "素王"
+    },
+    {
+      "key": "zettai mujun(絶対矛盾)",
+      "source": "絶対矛盾",
+      "source_lang": "ja",
+      "target": "绝对矛盾",
+      "basis": "西田几多郎哲学核心术语（《絶対矛盾的自己同一》1939；青空文库原文；2026-12-28 检索凭证）",
+      "first": "japanese-zen",
+      "note": "西田几多郎术语：绝对矛盾（“絶対矛盾的自己同一”核心），日文汉字形。",
+      "pool_key": "絶対矛盾"
+    },
+    {
+      "key": "zongheng jia",
+      "source": "縱橫家",
+      "source_lang": "zh-Hant",
+      "target": "纵横家",
+      "basis": "学界通行（《汉书·艺文志》九流十家；汉典“纵横家”；2026-12-28 检索凭证）",
+      "first": "chinese-phil-science",
+      "note": "先秦诸子学派：纵横家（合纵连横；School of Diplomacy）。",
+      "pool_key": "縱橫家"
+    },
+    {
+      "key": "zongxiang",
+      "source": "總相",
+      "source_lang": "zh-Hant",
+      "target": "总相",
+      "basis": "华严宗六相之一（法藏《华严一乘教义分齐章》“总相者，一舍多德故”；CBETA T1866；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "华严六相之一（总相、别相、同相、异相、成相、坏相）；与既有 sāmānyalakṣaṇa“总相连接”非同一概念。",
+      "pool_key": "總相"
+    },
+    {
+      "key": "xiuwu",
+      "source": "羞惡",
+      "source_lang": "zh-Hant",
+      "target": "羞恶",
+      "basis": "学界通行（《孟子·公孙丑上》四端“羞恶之心，义之端也”；朱熹《孟子集注》；2026-12-28 检索凭证）",
+      "first": "chinese-mind",
+      "note": "孟子四端之一：羞恶（羞恶之心，shame and dislike）。",
+      "pool_key": "羞惡"
+    },
+    {
+      "key": "xikan",
+      "source": "習坎",
+      "source_lang": "zh-Hant",
+      "target": "习坎",
+      "basis": "《周易》六十四卦卦名（第29卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第29卦（重坎，卦名习坎）；英译 The Constant Sink Hole。",
+      "pool_key": "習坎"
+    },
+    {
+      "key": "shengxue",
+      "source": "聖學",
+      "source_lang": "zh-Hant",
+      "target": "圣学",
+      "basis": "学界通行（SEP Korean Confucianism “Sage Learning (聖學, shengxue, sŏnghak)”；退溪《圣学十图》；2026-12-28 检索凭证）",
+      "first": "korean-confucianism",
+      "note": "朝鲜性理学“圣学”（sage learning；shengxue／sŏnghak）。",
+      "pool_key": "聖學"
+    },
+    {
+      "key": "couli",
+      "source": "腠理",
+      "source_lang": "zh-Hant",
+      "target": "腠理",
+      "basis": "中医通行术语（《黄帝内经·素问·皮部论》“开腠理”；中医基础理论腠理为皮肤肌肉纹理与玄府；2026-12-28 检索凭证）",
+      "first": "analysis",
+      "note": "中医术语：腠理（còulǐ，皮肤肌肉之纹理／毛孔）。",
+      "pool_key": "腠理"
+    },
+    {
+      "key": "lin",
+      "source": "臨",
+      "source_lang": "zh-Hant",
+      "target": "临",
+      "basis": "《周易》六十四卦卦名（第19卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第19卦；英译 Overseeing。",
+      "pool_key": "臨"
+    },
+    {
+      "key": "zide",
+      "source": "自得",
+      "source_lang": "zh-Hant",
+      "target": "自得",
+      "basis": "学界通行（《孟子·离娄下》“君子深造之以道，欲其自得之也”；Tiwald, “Getting It Oneself (Zide 自得)”, OUP 2022；2026-12-28 检索凭证）",
+      "first": "chinese-epistemology",
+      "note": "儒学认识论术语：自得（getting it oneself）。",
+      "pool_key": "自得"
+    },
+    {
+      "key": "chiki(至氣)",
+      "source": "至氣",
+      "source_lang": "ko",
+      "target": "至气",
+      "basis": "韩国民族文化大百科“지기(至氣)”（天道教至气一元论；崔济愚；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "朝鲜天道教（东学）术语：至气（chiki，最高实在之气）。",
+      "pool_key": "至氣"
+    },
+    {
+      "key": "zhizhi",
+      "source": "致知",
+      "source_lang": "zh-Hant",
+      "target": "致知",
+      "basis": "学界通行（《礼记·大学》“致知在格物”；朱熹《大学章句》“致，推极也；知，犹识也”；2026-12-28 检索凭证）",
+      "first": "chinese-epistemology",
+      "note": "《大学》八条目之一：致知（推极知识）；与既有 gewu zhizhi 格物致知 分列。",
+      "pool_key": "致知"
+    },
+    {
+      "key": "cui",
+      "source": "萃",
+      "source_lang": "zh-Hant",
+      "target": "萃",
+      "basis": "《周易》六十四卦卦名（第45卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第45卦；英译 Gathering。",
+      "pool_key": "萃"
+    },
+    {
+      "key": "meng",
+      "source": "蒙",
+      "source_lang": "zh-Hant",
+      "target": "蒙",
+      "basis": "《周易》六十四卦卦名（第4卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第4卦；英译 Youthful Folly。",
+      "pool_key": "蒙"
+    },
+    {
+      "key": "zangjiao",
+      "source": "藏教",
+      "source_lang": "zh-Hant",
+      "target": "藏教",
+      "basis": "天台宗化法四教之一（《教观纲宗》“藏以析空为观”；CBETA T1939；SEP Tiantai Buddhism；2026-12-28 检索凭证）",
+      "first": "buddhism-tiantai",
+      "note": "天台化法四教之一：藏教（Tripitaka Teaching）。",
+      "pool_key": "藏教"
+    },
+    {
+      "key": "gu",
+      "source": "蠱",
+      "source_lang": "zh-Hant",
+      "target": "蛊",
+      "basis": "《周易》六十四卦卦名（第18卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第18卦；英译 Ills to Be Cured。",
+      "pool_key": "蠱"
+    },
+    {
+      "key": "zhongsheng",
+      "source": "衆生",
+      "source_lang": "zh-Hant",
+      "target": "众生",
+      "basis": "佛典通行（《佛光大辞典》“众生”条；丁福保《佛学大辞典》；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "佛教术语：众生（sattva，有情）；与既有 sentient beings 有感觉的存在者 语境分列。",
+      "pool_key": "衆生"
+    },
+    {
+      "key": "xingqi (行氣)",
+      "source": "行氣",
+      "source_lang": "zh-Hant",
+      "target": "行气",
+      "basis": "道教／养生通行术语（马王堆《行气铭》、葛洪《抱朴子内篇》；2026-12-28 检索凭证）",
+      "first": "chinese-phil-medicine",
+      "note": "道教养生术：行气（circulating energy/qi）。",
+      "pool_key": "行氣"
+    },
+    {
+      "key": "shu (術)",
+      "source": "術",
+      "source_lang": "zh-Hant",
+      "target": "术",
+      "basis": "法家通行术语（《韩非子·定法》“术者，因任而授官，循名而责实”；2026-12-28 检索凭证）",
+      "first": "chinese-legalism",
+      "note": "法家术语：术（shu，驭臣之术，与法、势并举）；键与既有 shu（恕）别之。",
+      "pool_key": "術"
+    },
+    {
+      "key": "Sŏhak(西學)",
+      "source": "西學",
+      "source_lang": "ko",
+      "target": "西学",
+      "basis": "韩国民族文化大百科“서학(西學)”（17 世纪后经中国传入朝鲜的西方学问；2026-12-28 检索凭证）",
+      "first": "korean-confucianism",
+      "note": "朝鲜后期思想史术语：西学（Sŏhak，Western Learning）。",
+      "pool_key": "西學"
+    },
+    {
+      "key": "guanxin",
+      "source": "觀心",
+      "source_lang": "zh-Hant",
+      "target": "观心",
+      "basis": "天台宗术语（SEP Tiantai Buddhism “觀心 guanxin”；刘贵杰《天台宗的观心论》，《哲学与文化》2003；2026-12-28 检索凭证）",
+      "first": "buddhism-tiantai",
+      "note": "天台宗修行术语：观心（contemplation of mind）。",
+      "pool_key": "觀心"
+    },
+    {
+      "key": "guanwu",
+      "source": "觀物",
+      "source_lang": "zh-Hant",
+      "target": "观物",
+      "basis": "邵雍哲学核心范畴（《浅析邵雍“观物”思想》，兰州大学 2018；中华思想文化术语“以物观物”；2026-12-28 检索凭证）",
+      "first": "chinese-epistemology",
+      "note": "邵雍术语：观物（observing things）。",
+      "pool_key": "觀物"
+    },
+    {
+      "key": "jie (Release)",
+      "source": "解",
+      "source_lang": "zh-Hant",
+      "target": "解",
+      "basis": "《周易》六十四卦卦名（第40卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第40卦；英译 Release；与节（第60卦）同音，键加括注别之。",
+      "pool_key": "解"
+    },
+    {
+      "key": "yanyi",
+      "source": "言意",
+      "source_lang": "zh-Hant",
+      "target": "言意",
+      "basis": "魏晋玄学核心论题“言意之辨”（汤用彤《魏晋玄学论稿》；台湾博硕士论文“魏晋‘言意之辨’研究”；2026-12-28 检索凭证）",
+      "first": "chinese-epistemology",
+      "note": "中国哲学语言哲学术语：言意（language and meaning；言意之辨）。",
+      "pool_key": "言意"
+    },
+    {
+      "key": "gonsen(言詮)",
+      "source": "言詮",
+      "source_lang": "ja",
+      "target": "言诠",
+      "basis": "禅宗公案术语（白隐公案分类“法身・机关・言诠・难透”；Miura & Sasaki, The Zen Koan (1965) “gonsen koans”；2026-12-28 检索凭证）",
+      "first": "japanese-zen",
+      "note": "日本禅宗公案术语：言诠（gonsen，语言表述之公案）。",
+      "pool_key": "言詮"
+    },
+    {
+      "key": "song",
+      "source": "訟",
+      "source_lang": "zh-Hant",
+      "target": "讼",
+      "basis": "《周易》六十四卦卦名（第6卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第6卦；英译 Contention。",
+      "pool_key": "訟"
+    },
+    {
+      "key": "hwadu(話頭)",
+      "source": "話頭",
+      "source_lang": "ko",
+      "target": "话头",
+      "basis": "韩国民族文化大百科“화두(話頭)”；韩国曹溪宗《Intro to Ganhwa Seon》；2026-12-28 检索凭证",
+      "first": "korean-philosophy",
+      "note": "韩国禅（看话禅）术语：话头（hwadu，critical phrase）。",
+      "pool_key": "話頭"
+    },
+    {
+      "key": "shuozhi",
+      "source": "說知",
+      "source_lang": "zh-Hant",
+      "target": "说知",
+      "basis": "墨家认识论术语（《墨子·经说上》“知：闻、说、亲”；孙中原《论〈墨经〉的认知学说》，中国社会科学院哲学研究所；2026-12-28 检索凭证）",
+      "first": "mohist-canons",
+      "note": "墨经三知之一：说知（knowledge by explanation/inference）。",
+      "pool_key": "說知"
+    },
+    {
+      "key": "qian (Modesty)",
+      "source": "謙",
+      "source_lang": "zh-Hant",
+      "target": "谦",
+      "basis": "《周易》六十四卦卦名（第15卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第15卦；英译 Modesty；与乾（qian）同音，键加括注。",
+      "pool_key": "謙"
+    },
+    {
+      "key": "feng",
+      "source": "豐",
+      "source_lang": "zh-Hant",
+      "target": "丰",
+      "basis": "《周易》六十四卦卦名（第55卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第55卦；英译 Abundance。",
+      "pool_key": "豐"
+    },
+    {
+      "key": "xiangshu",
+      "source": "象數",
+      "source_lang": "zh-Hant",
+      "target": "象数",
+      "basis": "中华思想文化术语传播工程“象数”；Adler, The Yijing: A Guide (OUP 2022)；2026-12-28 检索凭证",
+      "first": "chinese-change",
+      "note": "易学象数派核心术语：象数（Images and Numbers）。",
+      "pool_key": "象數"
+    },
+    {
+      "key": "yu",
+      "source": "豫",
+      "source_lang": "zh-Hant",
+      "target": "豫",
+      "basis": "《周易》六十四卦卦名（第16卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第16卦；英译 Contentment。",
+      "pool_key": "豫"
+    },
+    {
+      "key": "bi (賁, Elegance)",
+      "source": "賁",
+      "source_lang": "zh-Hant",
+      "target": "贲",
+      "basis": "《周易》六十四卦卦名（第22卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第22卦；英译 Elegance。",
+      "pool_key": "賁"
+    },
+    {
+      "key": "chao jingyan",
+      "source": "超經驗",
+      "source_lang": "zh-Hant",
+      "target": "超经验",
+      "basis": "徐复观用语（SEP Modern Confucianism：supra-empirical chao jingyan 超經驗，引 Xu 1963；2026-12-28 检索凭证）",
+      "first": "confucianism-modern",
+      "note": "徐复观术语：超经验（supra-empirical，道德之超经验性）。",
+      "pool_key": "超經驗"
+    },
+    {
+      "key": "jian (蹇, Adversity)",
+      "source": "蹇",
+      "source_lang": "zh-Hant",
+      "target": "蹇",
+      "basis": "《周易》六十四卦卦名（第39卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第39卦；英译 Adversity。",
+      "pool_key": "蹇"
+    },
+    {
+      "key": "shinjin datsuraku(身心脱落)",
+      "source": "身心脱落",
+      "source_lang": "ja",
+      "target": "身心脱落",
+      "basis": "道元禅术语（《普劝坐禅仪》；The Princeton Dictionary of Buddhism “shinjin datsuraku”；2026-12-28 检索凭证）",
+      "first": "japanese-zen",
+      "note": "道元禅术语：身心脱落（dropping off body and mind）。",
+      "pool_key": "身心脱落"
+    },
+    {
+      "key": "tongjiao",
+      "source": "通教",
+      "source_lang": "zh-Hant",
+      "target": "通教",
+      "basis": "天台宗化法四教之一（《教观纲宗》“通以体空为观”；CBETA T1939；SEP Tiantai Buddhism；2026-12-28 检索凭证）",
+      "first": "buddhism-tiantai",
+      "note": "天台化法四教之一：通教（Shared Teaching）。",
+      "pool_key": "通教"
+    },
+    {
+      "key": "zaohua",
+      "source": "造化",
+      "source_lang": "zh-Hant",
+      "target": "造化",
+      "basis": "道教／中国哲学通行术语（《庄子·大宗师》“以造化为大冶”；道教学术资讯网站“造化”条；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "中国哲学／道教术语：造化（自然的创造化育）。",
+      "pool_key": "造化"
+    },
+    {
+      "key": "unhwa(運化)",
+      "source": "運化",
+      "source_lang": "ko",
+      "target": "运化",
+      "basis": "韩国民族文化大百科“운화(運化)”“운화지기(運化之氣)”（崔汉绮气学；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "朝鲜气学（崔汉绮）术语：运化（unhwa，气之运行变化）。",
+      "pool_key": "運化"
+    },
+    {
+      "key": "unhwa-jigi(運化之氣)",
+      "source": "運化之氣",
+      "source_lang": "ko",
+      "target": "运化之气",
+      "basis": "韩国民族文化大百科“운화지기(運化之氣)”（崔汉绮《气学》；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "崔汉绮气学术语：运化之气（运行变化之气）。",
+      "pool_key": "運化之氣"
+    },
+    {
+      "key": "zaoming",
+      "source": "遭命",
+      "source_lang": "zh-Hant",
+      "target": "遭命",
+      "basis": "王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证",
+      "first": "han-dynasty",
+      "note": "汉代命论术语：遭命（incidental allotment）。",
+      "pool_key": "遭命"
+    },
+    {
+      "key": "dun",
+      "source": "遯",
+      "source_lang": "zh-Hant",
+      "target": "遯",
+      "basis": "《周易》六十四卦卦名（第33卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第33卦；英译 Withdraw；异体“遁”。",
+      "pool_key": "遯"
+    },
+    {
+      "key": "junxian",
+      "source": "郡縣",
+      "source_lang": "zh-Hant",
+      "target": "郡县",
+      "basis": "中华思想文化术语传播工程“郡县”（jùnxiàn）；2026-12-28 检索凭证",
+      "first": "song-ming-confucianism",
+      "note": "政治制度术语：郡县（commandery system）。",
+      "pool_key": "郡縣"
+    },
+    {
+      "key": "jindan",
+      "source": "金丹",
+      "source_lang": "zh-Hant",
+      "target": "金丹",
+      "basis": "道教炼丹术语（《抱朴子内篇·金丹》；ctext.org/baopuzi；Baopuzi glossary “jindan/golden elixir”；2026-12-28 检索凭证）",
+      "first": "chinese-phil-medicine",
+      "note": "道教外丹术语：金丹（gold elixir）。",
+      "pool_key": "金丹"
+    },
+    {
+      "key": "kaiquan xianshi",
+      "source": "開權顯實",
+      "source_lang": "zh-Hant",
+      "target": "开权显实",
+      "basis": "天台宗／《法华经》术语（《法华玄义》《法华文句》；陈英善《从“开权显实”论法华之妙》，《中华佛学学报》14；2026-12-28 检索凭证）",
+      "first": "buddhism-tiantai",
+      "note": "天台宗判释术语：开权显实（opening the provisional to reveal the real）。",
+      "pool_key": "開權顯實"
+    },
+    {
+      "key": "yin-yang jia",
+      "source": "陰陽家",
+      "source_lang": "zh-Hant",
+      "target": "阴阳家",
+      "basis": "学界通行（《汉书·艺文志》九流十家；百度百科“阴阳家”；Wikipedia “School of Naturalists/Yin-Yang”；2026-12-28 检索凭证）",
+      "first": "chinese-phil-science",
+      "note": "先秦诸子学派：阴阳家（Yin-Yang school）。",
+      "pool_key": "陰陽家"
+    },
+    {
+      "key": "longli",
+      "source": "隆禮",
+      "source_lang": "zh-Hant",
+      "target": "隆礼",
+      "basis": "荀子为政术语（《荀子·大略》“隆礼尊贤而王”；中国孔子网“隆礼”词条；SEP Xunzi “exalting ritual (longli 隆禮)”；2026-12-28 检索凭证）",
+      "first": "xunzi",
+      "note": "荀子术语：隆礼（exalting ritual）。",
+      "pool_key": "隆禮"
+    },
+    {
+      "key": "sui",
+      "source": "隨",
+      "source_lang": "zh-Hant",
+      "target": "随",
+      "basis": "《周易》六十四卦卦名（第17卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第17卦；英译 Following。",
+      "pool_key": "隨"
+    },
+    {
+      "key": "suiming",
+      "source": "隨命",
+      "source_lang": "zh-Hant",
+      "target": "随命",
+      "basis": "王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证",
+      "first": "han-dynasty",
+      "note": "汉代命论术语：随命（consequent allotment）。",
+      "pool_key": "隨命"
+    },
+    {
+      "key": "za jia",
+      "source": "雜家",
+      "source_lang": "zh-Hant",
+      "target": "杂家",
+      "basis": "学界通行（《汉书·艺文志》九流十家；ctext.org 汉书艺文志；百度百科“杂家”；2026-12-28 检索凭证）",
+      "first": "chinese-phil-science",
+      "note": "先秦诸子学派：杂家（Miscellaneous／Eclectics）。",
+      "pool_key": "雜家"
+    },
+    {
+      "key": "nantō(難透)",
+      "source": "難透",
+      "source_lang": "ja",
+      "target": "难透",
+      "basis": "禅宗公案术语（白隐公案分类“法身・机关・言诠・难透”；Miura & Sasaki, The Zen Koan (1965) “nantō koans”；2026-12-28 检索凭证）",
+      "first": "japanese-zen",
+      "note": "日本禅宗公案术语：难透（nantō，难透之公案）。",
+      "pool_key": "難透"
+    },
+    {
+      "key": "xu (Waiting)",
+      "source": "需",
+      "source_lang": "zh-Hant",
+      "target": "需",
+      "basis": "《周易》六十四卦卦名（第5卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第5卦；英译 Waiting；与虚（xu）同音，键加括注。",
+      "pool_key": "需"
+    },
+    {
+      "key": "ba",
+      "source": "霸",
+      "source_lang": "zh-Hant",
+      "target": "霸",
+      "basis": "古典政治术语（《荀子·王霸》王霸之辨；SEP Xunzi “tyrant or hegemon (ba 霸)”；2026-12-28 检索凭证）",
+      "first": "xunzi",
+      "note": "先秦政治术语：霸（hegemon，以力服人之君，与王相对）。",
+      "pool_key": "霸"
+    },
+    {
+      "key": "chŏngjwa chonsim(靜坐存心)",
+      "source": "靜坐存心",
+      "source_lang": "ko",
+      "target": "静坐存心",
+      "basis": "SEP Korean Confucianism “quiet-sitting … chŏngjwa chonsim (靜坐存心)”（引 Palais 1996: 181）；2026-12-28 检索凭证",
+      "first": "korean-confucianism",
+      "note": "朝鲜性理学修养术语：静坐存心（sit quietly and preserve the mind）。",
+      "pool_key": "靜坐存心"
+    },
+    {
+      "key": "tono chŏmsu(頓悟漸修)",
+      "source": "頓悟漸修",
+      "source_lang": "ko",
+      "target": "顿悟渐修",
+      "basis": "韩国民族文化大百科“돈오점수(頓悟漸修)”（知讷；2026-12-28 检索凭证）",
+      "first": "korean-philosophy",
+      "note": "韩国禅术语：顿悟渐修（sudden enlightenment followed by gradual cultivation）。",
+      "pool_key": "頓悟漸修"
+    },
+    {
+      "key": "tono tonsu(頓悟頓修)",
+      "source": "頓悟頓修",
+      "source_lang": "ko",
+      "target": "顿悟顿修",
+      "basis": "韩国民族文化大百科“돈오점수”条所列顿悟顿修（tono tonsu）；2026-12-28 检索凭证",
+      "first": "korean-philosophy",
+      "note": "韩国禅术语：顿悟顿修（subitism，顿悟后顿修）。",
+      "pool_key": "頓悟頓修"
+    },
+    {
+      "key": "tonjŏm(頓漸)",
+      "source": "頓漸",
+      "source_lang": "ko",
+      "target": "顿渐",
+      "basis": "韩国民族文化大百科“돈오점수”条（顿渐论争 tonjŏm）；2026-12-28 检索凭证",
+      "first": "korean-philosophy",
+      "note": "韩国佛教术语：顿渐（顿渐论争）。",
+      "pool_key": "頓漸"
+    },
+    {
+      "key": "yi (Nourishment)",
+      "source": "頤",
+      "source_lang": "zh-Hant",
+      "target": "颐",
+      "basis": "《周易》六十四卦卦名（第27卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表）",
+      "first": "chinese-change",
+      "note": "六十四卦第27卦；英译 Nourishment；与义（yi）同音，键加括注。",
+      "pool_key": "頤"
+    },
+    {
+      "key": "feng shui",
+      "source": "風水",
+      "source_lang": "zh-Hant",
+      "target": "风水",
+      "basis": "故宫博物院“风水堪舆”条（引《辞海》、郭璞《葬书》）；Getty AAT “fengshui”；2026-12-28 检索凭证",
+      "first": "chinese-phil-science",
+      "note": "中国术数／相宅相墓术语：风水（feng shui，堪舆）。",
+      "pool_key": "風水"
+    },
+    {
+      "key": "tikong",
+      "source": "體空",
+      "source_lang": "zh-Hant",
+      "target": "体空",
+      "basis": "天台宗／三论宗术语（《教观纲宗》“通以体空为观”；佛光大辞典“体空观”；2026-12-28 检索凭证）",
+      "first": "buddhism-tiantai",
+      "note": "天台通教观法：体空（emptiness embodied right in the thing；体空观）。",
+      "pool_key": "體空"
+    },
+    {
+      "key": "hun",
+      "source": "魂",
+      "source_lang": "zh-Hant",
+      "target": "魂",
+      "basis": "《左传·昭公七年》“阳曰魂”及孔颖达正义“附气之神为魂”；《汉学研究》2015 魂魄研究；2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "中国哲学灵魂术语：魂（hun，附气之神；与魄对举）。",
+      "pool_key": "魂"
+    },
+    {
+      "key": "po",
+      "source": "魄",
+      "source_lang": "zh-Hant",
+      "target": "魄",
+      "basis": "《左传·昭公七年》“人生始化曰魄”及孔颖达正义“附形之灵为魄”；2026-12-28 检索凭证",
+      "first": "chinese-mind",
+      "note": "中国哲学灵魂术语：魄（po，附形之灵；与魂对举）。",
+      "pool_key": "魄"
+    },
+    {
+      "key": "huangbai",
+      "source": "黄白",
+      "source_lang": "zh-Hans",
+      "target": "黄白",
+      "basis": "《抱朴子内篇·黄白》“黄者，金也；白者，银也”；ctext.org/baopuzi/huang-bai；2026-12-28 检索凭证",
+      "first": "chinese-phil-medicine",
+      "note": "道教炼丹术语：黄白（黄金白银／黄白术）。",
+      "pool_key": "黄白"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "禪宗",
+      "tbx_keys": [
+        "Chan Buddhism"
+      ],
+      "note": "简体作禅宗，与既有 Chan Buddhism（zh-Hans 禅宗）同概念。"
+    },
+    {
+      "pool_key": "經驗自我",
+      "tbx_keys": [
+        "empirical self"
+      ],
+      "note": "简体即经验自我，与既有 empirical self（zh-Hans 经验自我）同概念。"
+    },
+    {
+      "pool_key": "緣起",
+      "tbx_keys": [
+        "dependent origination"
+      ],
+      "note": "简体缘起；既有 dependent origination（zh-Hans 缘起（亦作“缘起（縁起）”））；另有 dependent arising 缘起因 分列。"
+    },
+    {
+      "pool_key": "繋辭",
+      "tbx_keys": [
+        "Xici / 繫辭"
+      ],
+      "note": "简体系辞；对应既有 Xici / 繫辭（zh-Hans《系辞》）。"
+    },
+    {
+      "pool_key": "能別",
+      "tbx_keys": [
+        "viśeṣaṇa"
+      ],
+      "note": "与所别（viśeṣya）对举；TBX 既有多条“能别”：prakāra 能别（特征）／viśeṣaṇa 能别（限定）／viśeṣaṇa-viśeṣya-bhāva 能别—所别关系；按语境取 viśeṣaṇa。"
+    },
+    {
+      "pool_key": "自主",
+      "tbx_keys": [
+        "autonomy"
+      ],
+      "note": "语境“self-mastery (zizhu 自主)”；对应既有 autonomy（zh-Hans 自主性）之词干形式。"
+    },
+    {
+      "pool_key": "自性",
+      "tbx_keys": [
+        "svabhāva"
+      ],
+      "note": "语境为佛教自性（self-being/self-nature）；对应既有 svabhāva（zh-Hans 自性（佛教））；与数论 prakṛti 自性（prakṛti）分列。"
+    },
+    {
+      "pool_key": "色",
+      "tbx_keys": [
+        "rūpa"
+      ],
+      "note": "佛教五蕴之色，归并至新建条目 rūpa"
+    },
+    {
+      "pool_key": "華嚴",
+      "tbx_keys": [
+        "Hua-yen / Huayan / Kegon"
+      ],
+      "note": "简体华严；对应既有 Hua-yen / Huayan / Kegon（zh-Hans 华严）。"
+    },
+    {
+      "pool_key": "華嚴法界觀門",
+      "tbx_keys": [
+        "Huayan fajie guanmen"
+      ],
+      "note": "书名体；对应既有 Huayan fajie guanmen（zh-Hans《华严法界观门》）。"
+    },
+    {
+      "pool_key": "親知",
+      "tbx_keys": [
+        "acquaintance"
+      ],
+      "note": "简体亲知；对应既有 acquaintance（zh-Hans 亲知）。"
+    },
+    {
+      "pool_key": "近思錄",
+      "tbx_keys": [
+        "Jinsilu"
+      ],
+      "note": "简体近思录；对应既有 Jinsilu（zh-Hans《近思录》，书名体）。"
+    }
+  ],
+  "person": [
+    {
+      "pool_key": "秦始皇",
+      "note": "人名：秦始皇（Qin Shi Huang；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "程顥",
+      "note": "人名：程颢（Cheng Hao；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "窺基",
+      "note": "人名：窥基（Kuiji；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "章太炎",
+      "note": "人名：章太炎（Zhang Taiyan；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "章學誠",
+      "note": "人名：章学诚（Zhang Xuecheng；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "管仲",
+      "note": "人名：管仲（Guan Zhong，春秋齐相；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "紀昀",
+      "note": "人名：纪昀（Ji Yun；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "紂王",
+      "note": "人名：商纣王（King Zhou；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "紹鴎",
+      "note": "人名：武野绍鸥（Takeno Jōō，茶人；persons.tbx 作“武野绍鸥”）。"
+    },
+    {
+      "pool_key": "羅欽順",
+      "note": "人名：罗钦顺（Luo Qinshun；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "義天",
+      "note": "人名：义天（Ŭich’ŏn；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "茶山",
+      "note": "人名：丁若镛（号茶山，Chŏng Yagyong／Tasan；persons.tbx 作“丁若镛（茶山）”，未单列）。"
+    },
+    {
+      "pool_key": "葛洪",
+      "note": "人名：葛洪（Ge Hong；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "蘇軾",
+      "note": "人名：苏轼（Su Shi，号东坡；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "虛應堂",
+      "note": "人名：普雨（Hŏŭngdang Pou，虚应堂；朝鲜僧；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "西田幾多郞",
+      "note": "人名：西田几多郎（Nishida Kitarō；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "諦觀",
+      "note": "人名：谛观（Ch’egwan；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "譚嗣同",
+      "note": "人名：谭嗣同（Tan Sitong；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "賈誼",
+      "note": "人名：贾谊（Jia Yi；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "退溪",
+      "note": "人名：李滉（号退溪，Yi Hwang／T’oegye；persons.tbx 作“李滉（退溪）”，未单列）。"
+    },
+    {
+      "pool_key": "道證",
+      "note": "人名：道证（Tochŭng；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "鄭道傳",
+      "note": "人名：郑道传（Chŏng Tojŏn；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "鄭隱",
+      "note": "人名：郑隐（Zheng Yin，晋代炼丹家；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "鄭齊斗",
+      "note": "人名：郑齐斗（Chŏng Chedu；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "錢大昕",
+      "note": "人名：钱大昕（Qian Daxin；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "長次郎",
+      "note": "人名：长次郎（Sasaki “Raku” Chōjirō；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "閻步克",
+      "note": "人名：阎步克（历史学家；terms.tbx 有 Yan Buke 条，persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "陈来",
+      "note": "人名：陈来（哲学史家；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "陶弘景",
+      "note": "人名：陶弘景（Tao Hongjing；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "陸象山",
+      "note": "人名：陆象山（陆九渊，Lu Jiuyuan；persons.tbx 作陆九渊）。"
+    },
+    {
+      "pool_key": "陸賈",
+      "note": "人名：陆贾（Lu Jia；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "雪舟等楊",
+      "note": "人名：雪舟等杨（Sesshū Tōyō；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "韓康伯",
+      "note": "人名：韩康伯（Han Kangbo，晋《周易》注家；persons.tbx 未收）。"
+    },
+    {
+      "pool_key": "韓愈",
+      "note": "人名：韩愈（Han Yu；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "韓龍雲",
+      "note": "人名：韩龙云（Han Yongun；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "顏淵",
+      "note": "人名：颜渊（颜回，Yan Hui；persons.tbx 作颜回）。"
+    },
+    {
+      "pool_key": "黃宗羲",
+      "note": "人名：黄宗羲（Huang Zongxi；已见 persons.tbx）。"
+    },
+    {
+      "pool_key": "鼂錯",
+      "note": "人名：晁错（Chao Cuo；persons.tbx 未收）。"
+    }
+  ],
+  "work": [
+    {
+      "pool_key": "祭義",
+      "note": "书名：篇名《礼记·祭义》（en 原作“*Jiyi*” 祭義）"
+    },
+    {
+      "pool_key": "秋水",
+      "note": "书名：篇名《庄子·秋水》（Autumn Floods）。"
+    },
+    {
+      "pool_key": "章士釗全集",
+      "note": "书名：章士钊全集（Zhang Shizhao quanji, The Complete Works of Zhang Shizhao）。"
+    },
+    {
+      "pool_key": "經世遺表",
+      "note": "书名：李瀷《经世遗表》（Kyŏngse yup’yo, Design for Good Government）。"
+    },
+    {
+      "pool_key": "經說",
+      "note": "书名：篇名《墨子·经说》（上下篇，Mohist Canon explanations）。"
+    },
+    {
+      "pool_key": "緒言",
+      "note": "书名：戴震《绪言》（Xuyan, Prologue；《孟子字义疏证》早期稿）。"
+    },
+    {
+      "pool_key": "考工記",
+      "note": "书名：《周礼·考工记》（Research on Artisans’ Records）。"
+    },
+    {
+      "pool_key": "考工記圖",
+      "note": "书名：戴震《考工记图》（Illustrated Research on Artisans’ Records）。"
+    },
+    {
+      "pool_key": "肘后備急方",
+      "note": "书名：葛洪《肘后备急方》（Zhouhou beiji fang）。"
+    },
+    {
+      "pool_key": "肘後救卒方",
+      "note": "书名：《肘后救卒方》（Zhouhou jiu zu fang；《肘后备急方》前身）。"
+    },
+    {
+      "pool_key": "蔡仲之命",
+      "note": "书名：《尚书》篇名《蔡仲之命》（Cai Zhong zhi ming）。"
+    },
+    {
+      "pool_key": "西銘圖",
+      "note": "书名：《西铭图》（张载《西铭》之图；K. Sŏmyŏngdo）。"
+    },
+    {
+      "pool_key": "解蔽",
+      "note": "书名：《荀子》篇名《解蔽》（Undoing Fixation）。"
+    },
+    {
+      "pool_key": "訓詁篇",
+      "note": "书名：戴震《绪言》拟分篇《训诂篇》（Xugupian）。"
+    },
+    {
+      "pool_key": "語叢",
+      "note": "书名：郭店楚简《语丛》（Yucong, Thicket of Sayings）。"
+    },
+    {
+      "pool_key": "說卦",
+      "note": "书名：《周易·说卦》（Shuogua, Discussions of Trigrams）。"
+    },
+    {
+      "pool_key": "論翻譯名義",
+      "note": "书名：章士钊《论翻译名义》（1910，载《国风报》）。"
+    },
+    {
+      "pool_key": "論語正義",
+      "note": "书名：刘宝楠《论语正义》（Lunyu zhengyi）。"
+    },
+    {
+      "pool_key": "議兵",
+      "note": "书名：《荀子》篇名《议兵》（A Debate about Warfare）。"
+    },
+    {
+      "pool_key": "逍遙遊",
+      "note": "书名：《庄子》篇名《逍遥游》（Xiao Yao You, Free and Easy Wandering）。"
+    },
+    {
+      "pool_key": "金匱藥方",
+      "note": "书名：《金匮药方》（Jin gui yaofang, Herbal Recipes from the Gold Cabinet）。"
+    },
+    {
+      "pool_key": "隱逸傳",
+      "note": "书名：《隐逸传》（Yin yi zhuan, Biographies of Recluses）。"
+    },
+    {
+      "pool_key": "雜卦",
+      "note": "书名：《周易·杂卦》（Zagua, Miscellaneous Notes on Hexagrams）。"
+    },
+    {
+      "pool_key": "雜篇",
+      "note": "书名：《庄子》杂篇（篇名，第23–33章）。"
+    },
+    {
+      "pool_key": "雜記下",
+      "note": "书名：《礼记·杂记下》篇名（Zaji, xia）。"
+    },
+    {
+      "pool_key": "非相",
+      "note": "书名：《荀子》篇名《非相》（Refutation of Physiognomy）。"
+    },
+    {
+      "pool_key": "韓詩外傳",
+      "note": "书名：《韩诗外传》（Han Shi waizhuan）。"
+    },
+    {
+      "pool_key": "順中論",
+      "note": "书名：《顺中论》（Shùn zhōng lùn, Treatise on following the middle way）。"
+    },
+    {
+      "pool_key": "顯揚聖教論",
+      "note": "书名：《显扬圣教论》（Xiǎn yáng shèng jiào lùn，传无著造）。"
+    },
+    {
+      "pool_key": "養生方",
+      "note": "书名：《养生方》（Yang sheng fang, Recipes for Nurturing Life；马王堆医书）。"
+    },
+    {
+      "pool_key": "黃帝三王養陽方",
+      "note": "书名：《黄帝三王养阳方》（Huang Di san wang yang yang fang）。"
+    },
+    {
+      "pool_key": "黃帝雜子步引",
+      "note": "书名：《黄帝杂子步引》（Huang Di za zi bu yin；《汉书·艺文志》）。"
+    }
+  ],
+  "pool": [
+    {
+      "pool_key": "禅",
+      "decision": "pool",
+      "note": "留池：单字“禅”，语境为 Zen 词源（Chan 禅）；TBX 有 Chan Buddhism 禅宗、zazen 坐禅，单字跨禅定／禅宗多义，未立条。"
+    },
+    {
+      "pool_key": "禽獸",
+      "decision": "reject",
+      "note": "普通名词（birds/beasts），非术语；语境为人禽之辨举例。"
+    },
+    {
+      "pool_key": "筌",
+      "decision": "reject",
+      "note": "单字普通名词（fish trap），《庄子》寓言比喻，非术语。"
+    },
+    {
+      "pool_key": "算",
+      "decision": "reject",
+      "note": "单字普通词（mathematics 之简称），非术语。"
+    },
+    {
+      "pool_key": "節義",
+      "decision": "reject",
+      "note": "形容词性短语（principled and righteous），《列女传》品目语，非术语。"
+    },
+    {
+      "pool_key": "类",
+      "decision": "pool",
+      "note": "留池：中国哲学“类”范畴（kinds/类别；墨家类推理），与既有 jāti 类（普遍）同形异义，单字待裁。"
+    },
+    {
+      "pool_key": "經學即理學",
+      "decision": "reject",
+      "note": "句子／命题（“the study of the classics is the study of principle”），非术语。"
+    },
+    {
+      "pool_key": "繋",
+      "decision": "reject",
+      "note": "单字动词（“appended” 繋，系辞之系），非术语。"
+    },
+    {
+      "pool_key": "绪",
+      "decision": "reject",
+      "note": "单字残片（情绪 qingxu 之绪），非术语。"
+    },
+    {
+      "pool_key": "羅浮",
+      "decision": "reject",
+      "note": "地名（罗浮山，Mt. Luofu），非术语。"
+    },
+    {
+      "pool_key": "美醜是非",
+      "decision": "reject",
+      "note": "并列词组（aesthetic and normative judgment），非术语。"
+    },
+    {
+      "pool_key": "羞",
+      "decision": "reject",
+      "note": "单字普通情绪词（shame），疑为羞恶之截段；非独立术语。"
+    },
+    {
+      "pool_key": "腦",
+      "decision": "reject",
+      "note": "普通解剖名词（brain），非术语。"
+    },
+    {
+      "pool_key": "腦氣筋",
+      "decision": "pool",
+      "note": "留池：近代新词（谭嗣同用以译 nervous system），词形／定名待裁。"
+    },
+    {
+      "pool_key": "自",
+      "decision": "reject",
+      "note": "汉字功能字／反身代词（reflexive pronoun），非术语。"
+    },
+    {
+      "pool_key": "自主之權",
+      "decision": "reject",
+      "note": "词组（power of autonomy），非术语；相关术语另见自主。"
+    },
+    {
+      "pool_key": "自主職權",
+      "decision": "pool",
+      "note": "留池：朝鲜儒学术语（chaju chikkwŏn，自主职权／自主之权），罗马化与定名待裁。"
+    },
+    {
+      "pool_key": "自己同一",
+      "decision": "pool",
+      "note": "留池：西田“絶対矛盾的自己同一”之截段，单独词形／定名待裁。"
+    },
+    {
+      "pool_key": "自然入實理",
+      "decision": "reject",
+      "note": "句子残片（天台文献引文），非术语。"
+    },
+    {
+      "pool_key": "若無心而己",
+      "decision": "reject",
+      "note": "句子残片（天台引文），非术语。"
+    },
+    {
+      "pool_key": "英明",
+      "decision": "pool",
+      "note": "留池：朝鲜性理学用语（yŏngmyŏng 英明，intelligence or luminous awareness），外部核证未得独立词条，定名待裁。"
+    },
+    {
+      "pool_key": "茅山",
+      "decision": "reject",
+      "note": "地名（茅山，Mount Mao），非术语。"
+    },
+    {
+      "pool_key": "草",
+      "decision": "reject",
+      "note": "单字普通词（cursive／草书之草），非术语。"
+    },
+    {
+      "pool_key": "菜",
+      "decision": "reject",
+      "note": "普通名词（side dish），词源举例，非术语。"
+    },
+    {
+      "pool_key": "華",
+      "decision": "pool",
+      "note": "留池：绘画美学语“华”（appearance/flowering）；与既有 hua 华（王充“浮华”）同形异义，单字待裁。"
+    },
+    {
+      "pool_key": "蓍龜",
+      "decision": "pool",
+      "note": "留池：占筮术语“蓍龟”（turtle-shell and yarrow divination），词形／定名待裁。"
+    },
+    {
+      "pool_key": "藏",
+      "decision": "reject",
+      "note": "单字截称（藏教简称），非独立术语；完整名见藏教。"
+    },
+    {
+      "pool_key": "虛名",
+      "decision": "pool",
+      "note": "留池：汉语名实论／语法术语“虚名”（empty names，与实名相对），外部核证未成，待裁。"
+    },
+    {
+      "pool_key": "虧",
+      "decision": "reject",
+      "note": "单字普通词（failure/deficiency），非术语。"
+    },
+    {
+      "pool_key": "蝨",
+      "decision": "reject",
+      "note": "普通名词（lice，比喻语），非术语。"
+    },
+    {
+      "pool_key": "行者心數起時",
+      "decision": "reject",
+      "note": "句子残片（天台引文），非术语。"
+    },
+    {
+      "pool_key": "表",
+      "decision": "reject",
+      "note": "单字动词（mark/biao），非术语。"
+    },
+    {
+      "pool_key": "表道",
+      "decision": "reject",
+      "note": "动宾词组（marked the Way），非术语。"
+    },
+    {
+      "pool_key": "親",
+      "decision": "pool",
+      "note": "留池：墨家认识论“亲”（personal，亲知词根），单字待裁。"
+    },
+    {
+      "pool_key": "設",
+      "decision": "reject",
+      "note": "单字动词（instituted/she），非术语。"
+    },
+    {
+      "pool_key": "評法批儒",
+      "decision": "reject",
+      "note": "历史运动口号／专名（1973–1975 “评法批儒”），非哲学术语。"
+    },
+    {
+      "pool_key": "詩賦",
+      "decision": "reject",
+      "note": "泛类目名（诗赋，Poetry），非哲学术语。"
+    },
+    {
+      "pool_key": "話",
+      "decision": "reject",
+      "note": "单字普通词（spoken language），非术语。"
+    },
+    {
+      "pool_key": "誖",
+      "decision": "pool",
+      "note": "留池：墨经逻辑术语“悖／誖”（perversity），单字异体，待定形。"
+    },
+    {
+      "pool_key": "語",
+      "decision": "reject",
+      "note": "单字普通词（spoken language），非术语。"
+    },
+    {
+      "pool_key": "誡",
+      "decision": "reject",
+      "note": "单字普通词（admonitions），非术语。"
+    },
+    {
+      "pool_key": "說故",
+      "decision": "reject",
+      "note": "并列词组（persuasions and reasons），《荀子》文例，非术语。"
+    },
+    {
+      "pool_key": "論",
+      "decision": "reject",
+      "note": "单字动词（recognize/sort，lùn），非术语。"
+    },
+    {
+      "pool_key": "諺文",
+      "decision": "pool",
+      "note": "留池：朝鲜文字名称“谚文”（Ŏnmun，Hangul 旧称），专名非哲学术语，待裁。"
+    },
+    {
+      "pool_key": "識",
+      "decision": "pool",
+      "note": "留池：单字“识”（recognition／识）；TBX 有 vijñāna 识（佛教）与上下文一般认识论义不同，待裁。"
+    },
+    {
+      "pool_key": "讀本",
+      "decision": "reject",
+      "note": "泛称（readers／读本），非具体书名，非术语。"
+    },
+    {
+      "pool_key": "賢明",
+      "decision": "reject",
+      "note": "形容词短语（worthy and enlightened），非术语。"
+    },
+    {
+      "pool_key": "質",
+      "decision": "pool",
+      "note": "留池：朝鲜性理学“质”（chil，形质／材质）单字术语，与气／形质之辨相关，待裁。"
+    },
+    {
+      "pool_key": "蹄",
+      "decision": "reject",
+      "note": "单字普通名词（rabbit snare），《庄子》比喻，非术语。"
+    },
+    {
+      "pool_key": "辯通",
+      "decision": "reject",
+      "note": "形容词短语（persuasive and communicative），非术语。"
+    },
+    {
+      "pool_key": "返照觀察",
+      "decision": "reject",
+      "note": "词组／句子残片（返照观察，天台引文），非术语。"
+    },
+    {
+      "pool_key": "透智",
+      "decision": "pool",
+      "note": "留池：张东荪认识论术语“透智”（intuitive insight），外部检索未得独立词条，定名待裁。"
+    },
+    {
+      "pool_key": "道德理性",
+      "decision": "pool",
+      "note": "留池：李明辉当代儒家用语“道德理性”（moral reason），外部核证未成，定名待裁。"
+    },
+    {
+      "pool_key": "鄉",
+      "decision": "reject",
+      "note": "单字普通词（village／乡饮酒礼之“乡”），非术语。"
+    },
+    {
+      "pool_key": "酒",
+      "decision": "reject",
+      "note": "普通名词（sake 词源举例），非术语。"
+    },
+    {
+      "pool_key": "隋",
+      "decision": "reject",
+      "note": "朝代名（Sui 隋），非术语。"
+    },
+    {
+      "pool_key": "雜占",
+      "decision": "pool",
+      "note": "留池：《汉书·艺文志》术数类小类“杂占”（Miscellaneous Divination），类目名非术语，依裁。"
+    },
+    {
+      "pool_key": "静",
+      "decision": "reject",
+      "note": "单字普通词（stillness 静），日语语境“静中の動”截段，非术语。"
+    },
+    {
+      "pool_key": "音",
+      "decision": "reject",
+      "note": "单字普通词（sound），非术语。"
+    },
+    {
+      "pool_key": "順",
+      "decision": "reject",
+      "note": "单字普通词（compliance），非术语。"
+    },
+    {
+      "pool_key": "須知同一性故",
+      "decision": "reject",
+      "note": "句子残片（天台／知礼《十不二门指要钞》引文），非术语。"
+    },
+    {
+      "pool_key": "頓",
+      "decision": "reject",
+      "note": "单字残片（顿悟之截段），非术语。"
+    },
+    {
+      "pool_key": "養",
+      "decision": "reject",
+      "note": "单字普通动词（nurturing），非术语。"
+    },
+    {
+      "pool_key": "養生之道",
+      "decision": "reject",
+      "note": "词组（the dao of nurturing life），非术语；TBX 已有 yang sheng 养生。"
+    },
+    {
+      "pool_key": "香烟",
+      "decision": "reject",
+      "note": "普通名词（cigarette），语法举例，非术语。"
+    },
+    {
+      "pool_key": "馬王堆",
+      "decision": "reject",
+      "note": "地名（Mawangdui 马王堆），非术语。"
+    },
+    {
+      "pool_key": "體驗",
+      "decision": "pool",
+      "note": "留池：中国哲学“体认／体验”（tiren／tiyan，bodily recognition）；TBX 既有 Erlebnis 等“体验”条（西哲语境），同形异义，待裁。"
+    },
+    {
+      "pool_key": "默契",
+      "decision": "pool",
+      "note": "留池：禅宗语境“默契”（silent bond，默契／默会），定名待裁。"
+    },
+    {
+      "pool_key": "黨",
+      "decision": "reject",
+      "note": "单字普通词（clique 党），非术语。"
+    },
+    {
+      "pool_key": "齋",
+      "decision": "reject",
+      "note": "单字普通动词（fast／斋），非术语。"
+    }
+  ]
+}

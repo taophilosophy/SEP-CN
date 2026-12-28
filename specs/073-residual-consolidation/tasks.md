@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 98）
+# 073 任务清单（勾选摘要，rev 99）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -129,7 +129,7 @@
 - [x] E1 T051 L1 术语主战场 15,721——**完成（2026-12-21 E5 写池后收口）**：入队 14,054；`pool-l1-final.tsv` 4,637 条（A_direct 1,784／C_deferred 2,516／I_person 100／W_work 111／R_registered 126；B_check=0、term_shape 余 0）；`pool-l1-batch20.tsv`（100）／`batch21.tsv`（392）／`batch22.tsv`–`batch37.tsv`（各 100）／`batch38.tsv`（31）；`sep-core/tests/e1_l1.rs` 通过；证据 `results/e1-bcheck-report.md`、`results/e1-term-shape-report.md`、`e-group-report.md`
 - [x] E2 T053 L3 书名／刊名 20,140——**完成（2026-12-28）**：产出 `pool-l3.tsv` 20,140 行；b1–b14 对原 in_catalog 1,165 条逐条回源裁定并落库——new 187（新写 TBX）／existing 147（归并既有或同批新建条目）／deferred 831（留池并记理由）；`pool-l3.tsv` 终态 in_catalog 0／deferred 19,757／registered 383；TBX 10,030→10,217（概念层 +188 行）；`term-pool.json` new 55,934（L3 18,975／queued 2,768）；`sep-core/tests/e2_l3.rs`、`e5_pool.rs` 通过；逐批记录 `results/e2-adjudication.tsv`、`results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b1.json`–`b14.json`；证据 `results/e2-l3-report.md`。
 - [x] E3 T054 L4 引文 7,619（转 Q，不裁为术语）——**完成（2026-12-20）**：`results/pool-l4.tsv` 7,619 行 0 未分（转 Q 22／留池 7,597；判据 pure_fragment 7,227／verb_review 376／sentence_like 16）；`results/pool-l4-q.tsv` 与 `pool-l4-manual.tsv` 22 行一致；`sep-core/tests/e3_l4.rs` 通过；证据 `results/e3-l4-report.md`
-- [ ] E4 T055 L5 原文 5,294（补列／新登记／留池）——**部分完成（2026-12-20 验收过，用户裁定按选 2 重开补写库；2026-12-21 68 条补列已写 TBX＋20 条变体归 registered）**：产出 `pool-l5.tsv` 5,294 行五态（new_candidate 2,748 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 184）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；68 条 `add_original` 已写 `terms.tbx`（source／source_lang 68/68 核对，MD 重渲染）；20 条变体匹配既有 TBX 归 registered；实际 2,748 条新登记写 TBX 尚未执行；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-report.md`
+- [x] E4 T055 L5 原文 5,294（补列／新登记／留池）——**完成（2026-12-28）**：`pool-l5.tsv` 5,294 行；2,748 条 new_candidate 经 12 个只读切片子代理初判、主代理归一／去重与写库：new 376（新写 TBX）／existing 340（归并既有或同批新建）／person 516（交 I 组）／work 398（交 E2）／pool 234／reject 884（非术语留池）；`pool-l5.tsv` 终态 registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；TBX 10,217→10,593（概念层 +376 行）；`term-pool.json` new 53,166（L5 2,526／queued 0）；`sep-core/tests/e4_l5.rs`、`e5_pool.rs` 通过；逐批记录 `tasks/manifests/2026-12-28-e4-1.json`–`e4-12.json`；证据 `results/e4-l5-report.md`、`results/e4-l5-write-report.md`
 - [x] E5 W5 收口（57,099 分层闭合；`w5-summary.md`；I33 回传后复算）——**完成（2026-12-21 写池）**：57,099 闭合（L1 15,721／L2 8,325／L3 20,140／L4 7,619／L5 5,294）；`--write` 落盘 layer／triage（deferred 42,070／done 1,784／person_line 8,663／queued 3,933／registered 349／work_line 278／q_layer 22），写后池 SHA `bbed9841ec62bfc185ff409a29acb06f85ffb7d45163e355d0408d8ee332febc`；I33 L2 8,325 已核；`sep-core/tests/e5_pool.rs` 通过；证据 `results/w5-summary.md`
 
 ## F 非英文引文（3）
@@ -288,14 +288,14 @@
 | B | 5 | 5 | 0 |
 | C | 3 | 3 | 0 |
 | D | 7 | 7 | 0 |
-| E | 5 | 4 | 1 |
+| E | 5 | 5 | 0 |
 | F | 3 | 3 | 0 |
 | G | 2 | 1 | 1 |
 | H | 4 | 3 | 1 |
 | I | 35 | 4 | 31 |
 | Z | 8 | 0 | 8 |
 | K | 3 | 2 | 1 |
-| 合计（含 K） | 124 | 80 | 44 |
+| 合计（含 K） | 124 | 81 | 43 |
 | J（083 并入执行；不计入执行单元） | 195 | 4 | 191 |
 
 > 2026-12-27 rev 85（用户裁定记账三项）：① **K 组入册**——085 移交时未动的三块（K1 审计 findings 清单、K2 覆盖率升 ≥80% 并升门、K3 缺陷修复）计入执行单元，合计 **124 单元／77 完成／47 剩余**（剩余 47＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋K 3＋Z 8）；任务书 rev 39 增 §14。② **J 组计数校正**——4 条葡文已于 2026-12-25 完成（全段通读、349 条 issues 已并入 `ref-errata.tsv`）而清单未勾，未完成由 195 校正为 **191**，册分布改 41 册／187 条／53,518 段，083 `tasks.md` 同步补勾。③ 复核记录与执行记录落盘（`results/073-review-2026-12-26.md`、`execution-log/2026-12-27.md`）。
@@ -311,6 +311,7 @@
 > 2026-12-28 rev 95（E2 b6）：按 freq 降序第 341–410 条共 70 条：new 3（De l’Esprit、War and Peace、Muqaddimah）、existing 10、deferred 57；TBX 10,068→10,071；概念层 +3 行；`pool-l3.tsv` 计数 755／19,235／150；池 new 56,759→56,689（L3 19,730；queued 3,523）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b6.json`；计数不变（124／78／46）。
 > 2026-12-28 rev 96（复核补遗）：`results/073-review-2026-12-28.md` 独立复算 K2 与 E2 b1–b6（410 行，new 41／existing 60／deferred 309；TBX 10,071；池 new 56,689，L3 19,730；pool-l3 755／19,235／150），补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口，并补记任务书 rev 41／`spec.md` rev 7／`e2-l3-report.md`／076 执行日志；计数不变（124／78／46）。
 > 2026-12-28 rev 97（E2 L3 收口）：余 755 条经 b7–b14 由多子代理只读切片初裁、主代理逐条复核并归并重复（尚书 4→1、双论 2→1、清净道论 2→1、论创世 2→1、实体与功能 2→1）：new 146／existing 87／deferred 522（去重后）；E2 累计 b1–b14：new 187／existing 147／deferred 831，1,165 条全部裁定；TBX 10,030→10,217（概念层 +188 行）；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` new 55,934（L3 18,975／queued 2,768）；E2 勾选完成，E 组 4／5，合计 **124 单元／79 完成／45 剩余**（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b7..b14.json`。
+> 2026-12-28 rev 99（E4 收口）：余 2,748 条 new_candidate 经 12 个只读切片子代理初判、主代理归一（out-5 决策简写映射）／补齐默认注记／去重（7 组：類/Lèi、列女/lienü、刑名/形名、始覚/始覺、無/无、色/rūpa、Yogācāra 异写；并给 履/旅、比/賁、漸/蹇 拼音撞键加限定）后：new 376／existing 340／person 516／work 398／pool 234／reject 884；TBX 10,217→10,593；`pool-l5.tsv` registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` new 53,166（L5 2,526；queued 0）；E4 勾选完成，E 组 5／5，合计 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；证据 `results/e4-l5-write-report.md`、`tasks/manifests/2026-12-28-e4-1..12.json`。
 > 2026-12-28 rev 98（K1 收口）：K1 全量审计 findings 清单完成——5 只读切片（A checks a–l 30 条／B checks m–z＋golden 74／C termbase 数据线 57／D fetch／task／cli 35／E assembly／yuanwen／CI 配置 23），合计 **219 条**（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5），逐条 file:line（`results/k1-findings.tsv`、`results/k1-report.md`）；K1 勾选完成，K 组 2／3，合计 **124 单元／80 完成／44 剩余**（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；K3 待执行。
 
 > 2026-12-26 归一化核定（rev 83）：计数 **121 单元／77 完成／44 剩余**（上一口径 rev 82 为 119／75／44）。**变更说明**：A 节实有 47 条勾选项，而原 §11 只承认 45 条（A 组 43＋单列 A0.0／A0.0b），差 2 条为 **A2.3c**（HTML 纯度 113 处修复）与 **A2.3e**（英文页源文定界符补遗）；二者均为实际完成的独立单元，故按事实入册：A 组 43→45、A2 12→14、合计 119→121、完成 75→77，**剩余 44 不变**。此项修正使“勾选数 77”与“完成数 77”一致（此前 77 vs 75 的差即源于此）。

@@ -1,0 +1,1208 @@
+{
+  "wave": "E4",
+  "batch": "e4-7",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E4 L5 new_candidate 逐条判定 → TBX 写库（e4-7）",
+  "adjudicated": 235,
+  "new_terms": [
+    {
+      "key": "encyclopédiste",
+      "source": "encyclopédiste",
+      "source_lang": "fr",
+      "target": "百科全书派成员",
+      "basis": "教育部《重编国语辞典修订本》“百科全书派”；维基百科“百科全书派”；法语 encyclopédiste 指《百科全书》编纂者＋2026-12-28 检索凭证",
+      "first": "citizenship",
+      "note": "单数形，指《百科全书》的编纂者／撰稿人；学派名见 Encyclopédistes。",
+      "pool_key": "encyclopédiste"
+    },
+    {
+      "key": "āyatana",
+      "source": "आयतन",
+      "source_lang": "sa",
+      "target": "处（十二处）",
+      "basis": "《俱舍论》梵汉对勘（玄奘译“十二处”，āyatana＝处）；张瑞良《蕴处界三概念之分析研究》＋2026-12-28 检索凭证",
+      "first": "abhidharma",
+      "note": "十二处之“处”，心、心所法生长门义。",
+      "pool_key": "āyatana"
+    },
+    {
+      "key": "König’s lemma",
+      "source": "König’s lemma",
+      "source_lang": "en",
+      "target": "柯尼格引理（亦作“柯尼希引理”）",
+      "basis": "维基百科“柯尼格引理”；changkun《选择公理》第13章“Kőnig 引理”；《英汉数学词汇》lemma 引理＋2026-12-28 检索凭证",
+      "first": "goedel",
+      "note": "每一无限、有限分支的有根树有无穷枝。",
+      "pool_key": "König’s Lemma"
+    },
+    {
+      "key": "Lebenswelt",
+      "source": "Lebenswelt",
+      "source_lang": "de",
+      "target": "生活世界",
+      "basis": "倪梁康《胡塞尔的生活世界现象学》（《哲学动态》2019）；倪梁康《胡塞尔现象学概念通释》；胡塞尔《生活世界现象学》中译本＋2026-12-28 检索凭证",
+      "first": "gasset",
+      "note": "胡塞尔现象学核心概念，定译“生活世界”。",
+      "pool_key": "Lebenswelt"
+    },
+    {
+      "key": "Yogācāra-Svātantrika-Madhyamaka / Yogācāra Svātantrika Madhyamaka",
+      "source": "Yogācāra-Svātantrika-Madhyamaka",
+      "source_lang": "sa",
+      "target": "瑜伽行中观自续派（亦译“瑜伽行自续中观派”）",
+      "basis": "汉传／藏传佛学通行译名（《宗义宝鬘》作“瑜伽行中观自续派”；许明银译《章嘉宗义书〈中观派章〉》同）；2026-12-28 检索凭证",
+      "first": "twotruths-india",
+      "note": "瑜伽行中观自续派；与 Yogacārā-Svātantrika Madhyamaka 异写合并",
+      "pool_key": "Yogācāra Svātantrika Madhyamaka"
+    },
+    {
+      "key": "al-insān al-kāmil",
+      "source": "الإنسان الكامل",
+      "source_lang": "ar",
+      "target": "完人（完美之人）",
+      "basis": "学界通行（苏菲神秘主义术语；赵锦浩、王泽壮《完人与伊朗人的理想人格》；马卉《伊本·阿拉比的完人学说》）＋2026-12-28 检索凭证",
+      "first": "arabic-islamic-mysticism",
+      "note": "伊本·阿拉比核心术语，宇宙论与灵修论中的“完美之人”。",
+      "pool_key": "al-insān al-kāmil"
+    },
+    {
+      "key": "avidyā",
+      "source": "अविद्या",
+      "source_lang": "sa",
+      "target": "无明",
+      "basis": "佛学大辞典（丁福保：梵语 avidyā，汉译“无明”）；法鼓文理学院 DILA《翻译名义大集》梵汉对照；学界通行＋2026-12-28 检索凭证",
+      "first": "concept-emotion-india",
+      "note": "印度宗教与佛教核心术语：不如实知见、烦恼根本。",
+      "pool_key": "avidyā"
+    },
+    {
+      "key": "dhyāna",
+      "source": "ध्यान",
+      "source_lang": "sa",
+      "target": "禅那（静虑）",
+      "basis": "佛学大辞典（丁福保：dhyāna 译“思惟修”“静虑”，又作“禅那”）；复旦大学文史研究院《禅那的语义与语意》＋2026-12-28 检索凭证",
+      "first": "buddhism-chan",
+      "note": "佛教禅定术语；汉译音“禅那”，意译“静虑”。",
+      "pool_key": "dhyāna"
+    },
+    {
+      "key": "dhātu",
+      "source": "धातु",
+      "source_lang": "sa",
+      "target": "界（十八界）",
+      "basis": "《俱舍论》梵汉对勘（玄奘译“十八界”，dhātu＝界）；张瑞良《蕴处界三概念之分析研究》＋2026-12-28 检索凭证",
+      "first": "abhidharma",
+      "note": "十八界之“界”，种类、种族义。",
+      "pool_key": "dhātu"
+    },
+    {
+      "key": "vibhāṣā",
+      "source": "विभाषा",
+      "source_lang": "sa",
+      "target": "毗婆沙（广释）",
+      "basis": "佛光大辞典（vibhāsā 毗婆沙，意译广解、广说）；维基百科“毘婆沙”；香光图书馆《大毘婆沙论解题》＋2026-12-28 检索凭证",
+      "first": "abhidharma",
+      "note": "佛教论书文体：对阿毗达磨论书的广释；如《大毗婆沙论》。",
+      "pool_key": "vibhāṣā"
+    },
+    {
+      "key": "Encyclopédistes",
+      "source": "Encyclopédistes",
+      "source_lang": "fr",
+      "target": "百科全书派",
+      "basis": "教育部《重编国语辞典修订本》“百科全书派”；维基百科“百科全书派”；《中国大百科全书》相关条目＋2026-12-28 检索凭证",
+      "first": "carnap",
+      "note": "18世纪法国《百科全书》编纂者团体。",
+      "pool_key": "Encyclopédistes"
+    },
+    {
+      "key": "Sautrāntika Svātantrika Madhyamaka",
+      "source": "Sautrāntika Svātantrika Madhyamaka",
+      "source_lang": "sa",
+      "target": "经部行中观自续派（亦译“经量部自续中观派”）",
+      "basis": "许明银译《章嘉宗义书〈中观派章〉汉译》（《法光》）：Sautrāntika-Svātantrika-Mādhyamaka 作“经部行中观自续派”；维基百科“中观学派”＋2026-12-28 检索凭证",
+      "first": "twotruths-india",
+      "note": "中观自续派分支，清辨、知藏一系。",
+      "pool_key": "Sautrāntika Svātantrika Madhyamaka"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "durée",
+      "tbx_keys": [
+        "duration"
+      ],
+      "note": "法文原词；对应既有 duration（绵延；柏格森固定译法）"
+    },
+    {
+      "pool_key": "formation Bildung",
+      "tbx_keys": [
+        "Bildung"
+      ],
+      "note": "抽取对举形“formation (Bildung)”；核心为既有术语 Bildung（教化，伽达默尔语境），formation 为英文释义"
+    },
+    {
+      "pool_key": "lienü",
+      "tbx_keys": [
+        "lienü"
+      ],
+      "note": "“列女”拼音形，归并至新建条目 lienü"
+    },
+    {
+      "pool_key": "sophistês",
+      "tbx_keys": [
+        "sophists"
+      ],
+      "note": "希腊文单数形，与既有 sophists（智者）同概念（转写／单复数差异）"
+    },
+    {
+      "pool_key": "Aëtius Placita",
+      "tbx_keys": [
+        "Placita"
+      ],
+      "note": "Aëtius 所有格限定＋既有书名 Placita（《学说说》，伪普鲁塔克／埃提乌斯系统）"
+    },
+    {
+      "pool_key": "Geisteswissenschaft",
+      "tbx_keys": [
+        "Geisteswissenschaften"
+      ],
+      "note": "单数形；对应既有 Geisteswissenschaften（精神科学）"
+    },
+    {
+      "pool_key": "Islamic kalām",
+      "tbx_keys": [
+        "kalām"
+      ],
+      "note": "限定词 Islamic＋既有术语 kalām（凯拉姆；伊斯兰教义学）"
+    },
+    {
+      "pool_key": "Körper",
+      "tbx_keys": [
+        "body"
+      ],
+      "note": "德文原词；对应既有 body（身体）；与 Leib（活的身体）分列"
+    },
+    {
+      "pool_key": "Löwenheim Skolem",
+      "tbx_keys": [
+        "Löwenheim-Skolem theorem / Löwenheim–Skolem theorem"
+      ],
+      "note": "定理名简称（省略 theorem）；对应既有 Löwenheim-Skolem theorem 条"
+    },
+    {
+      "pool_key": "Philosophers Tahāfut al-falāsifa",
+      "tbx_keys": [
+        "Tahāfut al-falāsifa"
+      ],
+      "note": "前有英文意译词 Philosophers；核心为既有书名 Tahāfut al-falāsifa（《哲学家之矛盾》）"
+    },
+    {
+      "pool_key": "République",
+      "tbx_keys": [
+        "De la république"
+      ],
+      "note": "博丹书名简称；对应既有 De la république（《国家六论》）"
+    },
+    {
+      "pool_key": "Tattva-cintā-maṇi",
+      "tbx_keys": [
+        "Tattvacintāmaṇi"
+      ],
+      "note": "连字符变体；对应既有 Tattvacintāmaṇi（《真理思择摩尼》）"
+    },
+    {
+      "pool_key": "Theorem Gödel",
+      "tbx_keys": [
+        "Gödel’s theorem"
+      ],
+      "note": "词序倒置形；对应既有 Gödel’s theorem（哥德尔定理）"
+    },
+    {
+      "pool_key": "al-madina al-fadila",
+      "tbx_keys": [
+        "virtuous city",
+        "Mabādiʾ ārāʾ ahl al-madīna al-fāḍila"
+      ],
+      "note": "阿拉伯短语；对应既有概念 virtuous city（完善城）及书名全题 Mabādiʾ ārāʾ ahl al-madīna al-fāḍila（《德性城邦》）"
+    },
+    {
+      "pool_key": "al-wāǧib al-wuǧūd",
+      "tbx_keys": [
+        "wājib al-wujūd"
+      ],
+      "note": "转写变体（ǧ＝j）；对应既有 wājib al-wujūd（必然存在者）"
+    },
+    {
+      "pool_key": "al-ʿaql al-faʿʿāl",
+      "tbx_keys": [
+        "active intellect"
+      ],
+      "note": "阿拉伯文原词；TBX active intellect 条已明确对应 al-ʿaql al-faʿʿāl（主动理智）"
+    },
+    {
+      "pool_key": "epokhé",
+      "tbx_keys": [
+        "suspension of judgment"
+      ],
+      "note": "希腊文原词；对应既有 suspension of judgment（悬置判断）"
+    },
+    {
+      "pool_key": "katêgoria",
+      "tbx_keys": [
+        "category"
+      ],
+      "note": "希腊文原词（复数 katêgoriai）；对应既有 category（范畴）"
+    },
+    {
+      "pool_key": "maʿqūl thānī",
+      "tbx_keys": [
+        "secondary intelligible"
+      ],
+      "note": "阿拉伯文原词，对应既有 secondary intelligible（次级可理解物）"
+    },
+    {
+      "pool_key": "politikê epistêmê",
+      "tbx_keys": [
+        "political science"
+      ],
+      "note": "希腊文原词，原文释为 political science；对应既有 political science（政治学）"
+    },
+    {
+      "pool_key": "representation Vorstellung",
+      "tbx_keys": [
+        "Representation",
+        "Vorstellung"
+      ],
+      "note": "英德术语对举；分别对应既有 Representation（表征）与 Vorstellung（表象，康德／叔本华语境）"
+    },
+    {
+      "pool_key": "tawḥīd al-rubūbiyya",
+      "tbx_keys": [
+        "tawḥīd",
+        "rubūbiyya"
+      ],
+      "note": "伊本·泰米叶复合术语；成分对应既有 tawḥīd（认主独一）与 rubūbiyya（主性）"
+    },
+    {
+      "pool_key": "tawḥīd al-ulūhiyya",
+      "tbx_keys": [
+        "tawḥīd",
+        "ulūhiyya / ilāhiyya"
+      ],
+      "note": "伊本·泰米叶复合术语；成分对应既有 tawḥīd（认主独一）与 ulūhiyya / ilāhiyya（神性）"
+    },
+    {
+      "pool_key": "wājib al-wujūd bi-dhātihi",
+      "tbx_keys": [
+        "wājib al-wujūd"
+      ],
+      "note": "含既有键 wājib al-wujūd（必然存在者）；bi-dhātihi 限定“就其自身而言”"
+    },
+    {
+      "pool_key": "Anankē",
+      "tbx_keys": [
+        "necessity"
+      ],
+      "note": "希腊文原词（拟人化“必然”），原文括注 Necessity；对应既有 necessity（必然性）"
+    },
+    {
+      "pool_key": "Anaxagoras’ noûs",
+      "tbx_keys": [
+        "nous"
+      ],
+      "note": "所有格人名限定＋既有术语 nous（努斯；亦作“理智”“智性”）"
+    },
+    {
+      "pool_key": "Aufklärung",
+      "tbx_keys": [
+        "Enlightenment"
+      ],
+      "note": "德文原词；对应既有 Enlightenment（启蒙；时代名／启蒙运动）"
+    },
+    {
+      "pool_key": "Châtelet’s Institutions",
+      "tbx_keys": [
+        "Institutions de physique"
+      ],
+      "note": "所有格人名限定（Émilie du Châtelet）＋书名简称 Institutions；对应既有 Institutions de physique（《物理学奠基》）"
+    },
+    {
+      "pool_key": "Dainichikyō",
+      "tbx_keys": [
+        "Mahāvairocana Sūtra"
+      ],
+      "note": "日文题名（大日経）；对应既有 Mahāvairocana Sūtra（《大日经》）"
+    },
+    {
+      "pool_key": "Geltung",
+      "tbx_keys": [
+        "validity"
+      ],
+      "note": "德文原词；对应既有 validity（有效性）"
+    },
+    {
+      "pool_key": "Ghazālī Incoherence",
+      "tbx_keys": [
+        "Tahāfut al-falāsifa"
+      ],
+      "note": "作者名＋英文意译 Incoherence；指既有书名 Tahāfut al-falāsifa（《哲学家之矛盾》）"
+    },
+    {
+      "pool_key": "Illumination Suhrawardī",
+      "tbx_keys": [
+        "ishrāq / ishrāqī"
+      ],
+      "note": "苏赫拉瓦迪（Suhrawardī）限定＋illumination；对应既有 ishrāq / ishrāqī（照明；照明学派）"
+    },
+    {
+      "pool_key": "Incoherence Tahāfut al-tahāfut",
+      "tbx_keys": [
+        "Tahāfut al-tahāfut"
+      ],
+      "note": "英文意译＋既有书名；对应 Tahāfut al-tahāfut（《矛盾之矛盾》）"
+    },
+    {
+      "pool_key": "Revival al-Ghazālī",
+      "tbx_keys": [
+        "Revival / Iḥyāʾ ʿulūm al-Dīn"
+      ],
+      "note": "英文意译 Revival＋作者名；对应既有 Revival / Iḥyāʾ ʿulūm al-Dīn（《宗教学科的复兴》）"
+    },
+    {
+      "pool_key": "Seligkeit",
+      "tbx_keys": [
+        "Bliss"
+      ],
+      "note": "德文原词；对应既有 Bliss（至福）"
+    },
+    {
+      "pool_key": "Suárez Opera",
+      "tbx_keys": [
+        "Opera omnia"
+      ],
+      "note": "Suárez 所有格限定＋Opera（全集）；对应既有 Opera omnia（《全集》）"
+    },
+    {
+      "pool_key": "Vasubandhu’s Triṃśikā",
+      "tbx_keys": [
+        "Triṃśikā"
+      ],
+      "note": "所有格人名限定＋既有书名 Triṃśikā（《唯识三十颂》）"
+    },
+    {
+      "pool_key": "Zhao’s Nüjie",
+      "tbx_keys": [
+        "Nüjie"
+      ],
+      "note": "所有格（班昭）限定＋既有书名 Nüjie（《女诫》）"
+    }
+  ],
+  "person": [
+    {
+      "pool_key": "Abd al-Jabbar",
+      "note": "人名：ʿAbd al-Jabbār（阿卜杜·贾巴尔，穆尔太齐赖派）"
+    },
+    {
+      "pool_key": "Abraham Abulafia",
+      "note": "人名：Abraham Abulafia（亚伯拉罕·阿布拉菲亚）"
+    },
+    {
+      "pool_key": "Abū Naṣr Muḥammad",
+      "note": "人名：Abū Naṣr Muḥammad（阿布·纳斯尔·穆罕默德；法拉比全名片段）"
+    },
+    {
+      "pool_key": "Abū l-Barakāt al-Baghdādī",
+      "note": "人名：Abū l-Barakāt al-Baghdādī（阿布·巴拉卡特·巴格达迪）"
+    },
+    {
+      "pool_key": "Abū ʿAbdallāh al-Shīʿī",
+      "note": "人名：Abū ʿAbdallāh al-Shīʿī（阿布·阿卜杜拉·希伊）"
+    },
+    {
+      "pool_key": "Ana Rosa Pérez",
+      "note": "人名：Ana Rosa Pérez（安娜·罗莎·佩雷斯；即 Ana Rosa Pérez Ransanz）"
+    },
+    {
+      "pool_key": "Andréka Németi",
+      "note": "人名：Andréka Németi（安德烈卡、内梅蒂，合著者）"
+    },
+    {
+      "pool_key": "Athīr al-Dīn",
+      "note": "人名：Athīr al-Dīn（阿西尔丁，即 Athīr al-Dīn al-Abharī）"
+    },
+    {
+      "pool_key": "Bin Wong",
+      "note": "人名：Bin Wong（R. Bin Wong，历史学家）"
+    },
+    {
+      "pool_key": "Claude-Adrien Helvétius",
+      "note": "人名：Claude-Adrien Helvétius（克劳德-阿德里安·爱尔维修）"
+    },
+    {
+      "pool_key": "Dharmakīrti Śāntarakṣita",
+      "note": "人名：Dharmakīrti 与 Śāntarakṣita（法称、寂护，人名并列）"
+    },
+    {
+      "pool_key": "Fakhr al-Dīn al-Rāzī’s",
+      "note": "人名：Fakhr al-Dīn al-Rāzī（法赫尔丁·拉齐，所有格形式）"
+    },
+    {
+      "pool_key": "Frey Šešelja",
+      "note": "人名：Frey 与 Šešelja（合著者）"
+    },
+    {
+      "pool_key": "Ghiyāth al-Dīn",
+      "note": "人名：Ghiyāth al-Dīn（吉亚斯丁；人名片段）"
+    },
+    {
+      "pool_key": "Grädel Thomas",
+      "note": "人名：Grädel 与 Thomas（合著者）"
+    },
+    {
+      "pool_key": "Hans-Jörg Rheinberger",
+      "note": "人名：Hans-Jörg Rheinberger（汉斯-约尔格·莱因贝格尔）"
+    },
+    {
+      "pool_key": "Jacques Lefèvre d’Étaples",
+      "note": "人名：Jacques Lefèvre d’Étaples（雅克·勒费弗尔·戴塔普勒）"
+    },
+    {
+      "pool_key": "José Victorino Lastarria",
+      "note": "人名：José Victorino Lastarria（何塞·维多利诺·拉斯塔里亚）"
+    },
+    {
+      "pool_key": "Lewiński Aakhus",
+      "note": "人名：Lewiński 与 Aakhus（合著者）"
+    },
+    {
+      "pool_key": "Lugones María",
+      "note": "人名：María Lugones（玛丽亚·卢戈内斯）"
+    },
+    {
+      "pool_key": "MAV Śāntarakṣita",
+      "note": "人名：MAV 为文献缩写；人名：Śāntarakṣita（寂护）"
+    },
+    {
+      "pool_key": "Mullā adrā",
+      "note": "人名：Mullā Ṣadrā（穆拉·萨德拉；拼形截断）"
+    },
+    {
+      "pool_key": "Najm al-Dīn",
+      "note": "人名：Najm al-Dīn（纳吉姆丁，如 Najm al-Dīn al-Kātibī）"
+    },
+    {
+      "pool_key": "Naṣīr al-Dīn Ṭūsī",
+      "note": "人名：Naṣīr al-Dīn Ṭūsī（纳西尔丁·图西）"
+    },
+    {
+      "pool_key": "Naṣīr-e Khosraw",
+      "note": "人名：Naṣīr-e Khosraw（纳西尔·霍斯鲁）"
+    },
+    {
+      "pool_key": "Rivera López",
+      "note": "人名：Rivera López（里韦拉·洛佩斯，即 Eduardo Rivera López）"
+    },
+    {
+      "pool_key": "Rosa Pérez",
+      "note": "人名：Rosa Pérez（罗莎·佩雷斯；Ana Rosa Pérez Ransanz 片段）"
+    },
+    {
+      "pool_key": "Rosa Pérez Ransanz",
+      "note": "人名：Rosa Pérez Ransanz（罗莎·佩雷斯·兰桑斯）"
+    },
+    {
+      "pool_key": "Schutte Femenías",
+      "note": "人名：Schutte 与 Femenías（合著者）"
+    },
+    {
+      "pool_key": "Sánchez Vázquez",
+      "note": "人名：Sánchez Vázquez（桑切斯·巴斯克斯）"
+    },
+    {
+      "pool_key": "al-Barakāt al-Baghdādī",
+      "note": "人名：al-Barakāt al-Baghdādī（巴格达迪，即 Abū l-Barakāt al-Baghdādī）"
+    },
+    {
+      "pool_key": "al-Dīn al-Rāzī’s",
+      "note": "人名：al-Dīn al-Rāzī（法赫尔丁·拉齐，所有格片段）"
+    },
+    {
+      "pool_key": "al-Dīn al-Shīrāzī",
+      "note": "人名：al-Dīn al-Shīrāzī（设拉子丁，如 Ṣadr al-Dīn al-Shīrāzī）"
+    },
+    {
+      "pool_key": "al-Shaykh al-Akbar",
+      "note": "人名：al-Shaykh al-Akbar（“大长老”，伊本·阿拉比尊称）"
+    },
+    {
+      "pool_key": "al-muʿallim al-awwal",
+      "note": "人名：al-muʿallim al-awwal（“第一导师”，亚里士多德尊称）"
+    },
+    {
+      "pool_key": "l-Barakāt al-Baghdādī",
+      "note": "人名：l-Barakāt al-Baghdādī（巴格达迪，即 Abū l-Barakāt al-Baghdādī 残形）"
+    },
+    {
+      "pool_key": "Śāntarakṣita Kamalaśīla",
+      "note": "人名：Śāntarakṣita 与 Kamalaśīla（寂护、莲花戒，人名并列）"
+    },
+    {
+      "pool_key": "Ḥamīd al-Dīn al-Kirmānī",
+      "note": "人名：Ḥamīd al-Dīn al-Kirmānī（哈米德丁·基尔马尼）"
+    },
+    {
+      "pool_key": "Ḥātim al-Rāzī",
+      "note": "人名：Ḥātim al-Rāzī（哈提姆·拉齐）"
+    },
+    {
+      "pool_key": "Ṣadr al-Dīn al-Dashtakī",
+      "note": "人名：Ṣadr al-Dīn al-Dashtakī（萨德尔丁·达什塔基）"
+    },
+    {
+      "pool_key": "Ṣadr al-Dīn al-Qūnawī",
+      "note": "人名：Ṣadr al-Dīn al-Qūnawī（萨德尔丁·古纳维）"
+    },
+    {
+      "pool_key": "Ṣadr al-Dīn al-Shīrāzī",
+      "note": "人名：Ṣadr al-Dīn al-Shīrāzī（萨德尔丁·设拉子，即穆拉·萨德拉）"
+    },
+    {
+      "pool_key": "Abd al-Razzāq",
+      "note": "人名：ʿAbd al-Razzāq（阿卜杜·拉扎克）"
+    },
+    {
+      "pool_key": "Abū Bišr Mattā",
+      "note": "人名：Abū Bišr Mattā（阿布·比什尔·马塔）"
+    },
+    {
+      "pool_key": "Afḍal al-Dīn al-Khūnajī",
+      "note": "人名：Afḍal al-Dīn al-Khūnajī（阿夫达尔丁·胡纳吉）"
+    },
+    {
+      "pool_key": "Alchourrón Peter",
+      "note": "人名：Alchourrón 与 Peter（作者名片段：Carlos Alchourrón、Peter Gärdenfors）"
+    },
+    {
+      "pool_key": "Alchourrón Peter Gärdenfors",
+      "note": "人名：Alchourrón、Peter、Gärdenfors（作者名片段：Carlos Alchourrón、Peter Gärdenfors）"
+    },
+    {
+      "pool_key": "Ambrosio Velasco Gómez",
+      "note": "人名：Ambrosio Velasco Gómez（安布罗西奥·贝拉斯科·戈麦斯）"
+    },
+    {
+      "pool_key": "Belnap Müller Placek",
+      "note": "人名：Belnap、Müller、Placek（人名并列：Nuel Belnap、Thomas Müller、Tomasz Placek）"
+    },
+    {
+      "pool_key": "Benzmüller Kohlhase",
+      "note": "人名：Benzmüller 与 Kohlhase（人名并列：Christoph Benzmüller、Michael Kohlhase）"
+    },
+    {
+      "pool_key": "Borg Frey Šešelja",
+      "note": "人名：Borg、Frey、Šešelja（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Bullón Fernández",
+      "note": "人名：Bullón 与 Fernández（人名片段）"
+    },
+    {
+      "pool_key": "Carlos Alchourrón Peter",
+      "note": "人名：Carlos Alchourrón 与 Peter（作者名片段）"
+    },
+    {
+      "pool_key": "Carlos Mariátegui",
+      "note": "人名：Carlos Mariátegui（卡洛斯·马里亚特吉）"
+    },
+    {
+      "pool_key": "Chemla Égré",
+      "note": "人名：Chemla 与 Égré（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Claude Lévi-Strauss",
+      "note": "人名：Claude Lévi-Strauss（克洛德·列维-斯特劳斯）"
+    },
+    {
+      "pool_key": "Ella Flagg Young",
+      "note": "人名：Ella Flagg Young（埃拉·弗拉格·杨）"
+    },
+    {
+      "pool_key": "Engfer Hans-Jürgen",
+      "note": "人名：Engfer, Hans-Jürgen（汉斯-于尔根·恩格费尔）"
+    },
+    {
+      "pool_key": "Ferreirós Reck",
+      "note": "人名：Ferreirós 与 Reck（人名并列，合著者）"
+    },
+    {
+      "pool_key": "For ʿAyn al-Quḍāt",
+      "note": "人名：ʿAyn al-Quḍāt（艾因·古达特；前导介词 For 为抽取残片）"
+    },
+    {
+      "pool_key": "Francisco José",
+      "note": "人名：Francisco José（弗朗西斯科·何塞，即 Francisco José de Caldas 片段）"
+    },
+    {
+      "pool_key": "François Arago",
+      "note": "人名：François Arago（弗朗索瓦·阿拉戈）"
+    },
+    {
+      "pool_key": "Glüer Pagin",
+      "note": "人名：Glüer 与 Pagin（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Grädel Thomas Wilke",
+      "note": "人名：Grädel、Thomas、Wilke（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Hector-Neri Castañeda",
+      "note": "人名：Hector-Neri Castañeda（埃克托-内里·卡斯塔涅达）"
+    },
+    {
+      "pool_key": "Hájek Alan",
+      "note": "人名：Hájek, Alan（艾伦·哈耶克）"
+    },
+    {
+      "pool_key": "José Antonio Robles",
+      "note": "人名：José Antonio Robles（何塞·安东尼奥·罗夫莱斯）"
+    },
+    {
+      "pool_key": "José María Luis",
+      "note": "人名：José María Luis（何塞·马里亚·路易斯，即 José María Luis Mora 片段）"
+    },
+    {
+      "pool_key": "Judah al-Harizi",
+      "note": "人名：Judah al-Harizi（犹大·哈里齐）"
+    },
+    {
+      "pool_key": "Jung Michałowska",
+      "note": "人名：Jung 与 Michałowska（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Kurt Gödel’s",
+      "note": "人名：Kurt Gödel（库尔特·哥德尔，所有格形式）"
+    },
+    {
+      "pool_key": "Loden Shérap",
+      "note": "人名：Ngok Loden Shérap（俄·罗丹喜饶）"
+    },
+    {
+      "pool_key": "Mario Gómez-Torrente",
+      "note": "人名：Mario Gómez-Torrente（马里奥·戈麦斯-托伦特）"
+    },
+    {
+      "pool_key": "María Luis",
+      "note": "人名：María Luis（玛丽亚·路易斯，即 José María Luis Mora 片段）"
+    },
+    {
+      "pool_key": "María Luis Mora",
+      "note": "人名：María Luis Mora（何塞·马里亚·路易斯·莫拉）"
+    },
+    {
+      "pool_key": "Müller Placek",
+      "note": "人名：Müller 与 Placek（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Ortiz Millán",
+      "note": "人名：Ortiz Millán（奥尔蒂斯·米良，即 Gustavo Ortiz Millán）"
+    },
+    {
+      "pool_key": "Popper Rényi",
+      "note": "人名：Popper 与 Rényi（人名并列，合著者）"
+    },
+    {
+      "pool_key": "Rongtön Shakya Gyaltsen",
+      "note": "人名：Rongtön Shakya Gyaltsen（绒顿·释迦坚赞）"
+    },
+    {
+      "pool_key": "Suárez Triviño",
+      "note": "人名：Suárez 与 Triviño（人名片段）"
+    },
+    {
+      "pool_key": "Søren Kierkegaard’s",
+      "note": "人名：Søren Kierkegaard（索伦·克尔凯郭尔，所有格形式）"
+    },
+    {
+      "pool_key": "al-Dīn al-Abharī",
+      "note": "人名：al-Dīn al-Abharī（阿西尔丁·阿卜哈里）"
+    },
+    {
+      "pool_key": "al-Dīn al-Dawānī",
+      "note": "人名：al-Dīn al-Dawānī（贾拉尔丁·达瓦尼）"
+    },
+    {
+      "pool_key": "al-Dīn al-Kātibī",
+      "note": "人名：al-Dīn al-Kātibī（纳吉姆丁·卡提比）"
+    }
+  ],
+  "work": [
+    {
+      "pool_key": "Al-Ḥikma al-mašriqiyya",
+      "note": "书名：Al-Ḥikma al-mašriqiyya（《东方哲学》，伊本·西那著作）"
+    },
+    {
+      "pool_key": "Asrār al-āyāt",
+      "note": "书名：Asrār al-āyāt（《经文的奥秘》，穆拉·萨德拉著）"
+    },
+    {
+      "pool_key": "Avicenna al-Najāt",
+      "note": "书名：Avicenna al-Najāt（伊本·西那《得救书》al-Najāt）"
+    },
+    {
+      "pool_key": "Chūōkōron",
+      "note": "书名：Chūōkōron（《中央公论》，日本期刊）"
+    },
+    {
+      "pool_key": "Ghazālī Moderation",
+      "note": "书名：安萨里《信仰的中道》（Moderation in Belief，al-Iqtiṣād fī al-iʿtiqād）"
+    },
+    {
+      "pool_key": "Hexaëmeron",
+      "note": "书名：Hexaëmeron（《六日创世注》，阿伯拉尔／埃里金纳语境中的著作题名）"
+    },
+    {
+      "pool_key": "Ithbāt al-mabdaʾ",
+      "note": "书名：Ithbāt al-mabdaʾ（《证明本原》，伊本·卡穆纳著）"
+    },
+    {
+      "pool_key": "Iḥṣāʾ al-ʿulūm",
+      "note": "书名：Iḥṣāʾ al-ʿulūm（《学科大全》，法拉比著）"
+    },
+    {
+      "pool_key": "Kashf al-maḥjūb",
+      "note": "书名：Kashf al-maḥjūb（《揭开心灵之幕》，胡吉维里著）"
+    },
+    {
+      "pool_key": "Liberté",
+      "note": "书名：Arnauld《论人的自由》（De la liberté de l’homme，语料中简称 Liberté）"
+    },
+    {
+      "pool_key": "Lubab al-Ishārāt",
+      "note": "书名：Lubab al-Ishārāt（《指示精义》，法赫尔丁·拉齐著）"
+    },
+    {
+      "pool_key": "Mahābhārata",
+      "note": "书名：Mahābhārata（《摩诃婆罗多》）"
+    },
+    {
+      "pool_key": "Mizān al-ḥikmah",
+      "note": "书名：Mizān al-ḥikmah（《智慧天平》，海亚姆相关著作）"
+    },
+    {
+      "pool_key": "Münchner Akademische Rundschau",
+      "note": "书名：Münchner Akademische Rundschau（《慕尼黑学术评论》，期刊）"
+    },
+    {
+      "pool_key": "Mīzān al-ʿamal",
+      "note": "书名：Mīzān al-ʿamal（《行动天平》，安萨里著）"
+    },
+    {
+      "pool_key": "Neue Zürcher Zeitung",
+      "note": "书名：Neue Zürcher Zeitung（《新苏黎世报》，报纸）"
+    },
+    {
+      "pool_key": "Rāmāyaṇa",
+      "note": "书名：Rāmāyaṇa（《罗摩衍那》）"
+    },
+    {
+      "pool_key": "Sharḥ al-Qisṭās",
+      "note": "书名：Sharḥ al-Qisṭās（《天平注》，法拉比／拉齐传统）"
+    },
+    {
+      "pool_key": "Tadbir al-mutawahhid",
+      "note": "书名：Tadbir al-mutawahhid（《独居者之治理》，伊本·巴哲著）"
+    },
+    {
+      "pool_key": "Tattvasaṃgraha",
+      "note": "书名：Tattvasaṃgraha（《真理要集》，寂护著）"
+    },
+    {
+      "pool_key": "al-Asfār al-arba",
+      "note": "书名：al-Asfār al-arbaʿa（《四旅程》，穆拉·萨德拉著）"
+    },
+    {
+      "pool_key": "al-Siyāsa al-Sharʿiyya",
+      "note": "书名：al-Siyāsa al-Sharʿiyya（《教法治理》，伊本·泰米叶著）"
+    },
+    {
+      "pool_key": "Ḥidāyat al-ḥikma",
+      "note": "书名：Ḥidāyat al-ḥikma（《智慧指引》，阿卜哈里著）"
+    },
+    {
+      "pool_key": "Ḥikma al-ʿayn",
+      "note": "书名：Ḥikma al-ʿayn（《智慧之泉》，卡提比·卡兹维尼著）"
+    },
+    {
+      "pool_key": "Ḥikmat al-ʿayn",
+      "note": "书名：Ḥikmat al-ʿayn（《智慧之泉》，卡提比·卡兹维尼著；拼形变体）"
+    },
+    {
+      "pool_key": "Arbaʿīn",
+      "note": "书名：al-Arbaʿīn（《四十问》，法赫尔丁·拉齐著）"
+    },
+    {
+      "pool_key": "Bhagavadgītā",
+      "note": "书名：Bhagavadgītā（《薄伽梵歌》）"
+    },
+    {
+      "pool_key": "Brāhmaṇas",
+      "note": "书名：Brāhmaṇas（《梵书》，吠陀文献群）"
+    },
+    {
+      "pool_key": "Conversations chrétiennes",
+      "note": "书名：Conversations chrétiennes（《基督教对话》，马勒布朗士著）"
+    },
+    {
+      "pool_key": "Dhammasaṅgaṇi",
+      "note": "书名：Dhammasaṅgaṇi（《法聚论》，上座部阿毗达磨论书）"
+    },
+    {
+      "pool_key": "Hexaæmeron",
+      "note": "书名：Hexaæmeron（《六日创世注》，格罗塞泰斯特著）"
+    },
+    {
+      "pool_key": "Ishārāt",
+      "note": "书名：Ishārāt（《指示与提醒》，伊本·西那著）"
+    },
+    {
+      "pool_key": "Maqālāt",
+      "note": "书名：Maqālāt（《逻辑与自然科学论文集》，伊本·鲁世德著；亦见《范畴篇》阿译名）"
+    },
+    {
+      "pool_key": "Mulakhkhaṣ",
+      "note": "书名：Mulakhkhaṣ（《哲学精要》，法赫尔丁·拉齐著）"
+    },
+    {
+      "pool_key": "Māṇḍūkya",
+      "note": "书名：Māṇḍūkya（《蛙氏奥义书》）"
+    },
+    {
+      "pool_key": "Mīmāṃsā-sūtra",
+      "note": "书名：Mīmāṃsā-sūtra（《弥曼差经》）"
+    },
+    {
+      "pool_key": "Najât",
+      "note": "书名：Najāt（《得救书》，伊本·西那著）"
+    },
+    {
+      "pool_key": "Nüsishu",
+      "note": "书名：Nüsishu（《女四书》）"
+    },
+    {
+      "pool_key": "Pramāṇavārttikasvavṛtti",
+      "note": "书名：Pramāṇavārttikasvavṛtti（《释量论自释》，法称自注；与既有《释量论》为不同文本）"
+    },
+    {
+      "pool_key": "Sēmeiōseis gnōmikai",
+      "note": "书名：Sēmeiōseis gnōmikai（《格言札记》，狄奥多尔·梅托希特斯著）"
+    },
+    {
+      "pool_key": "al-Kulliyyāt",
+      "note": "书名：al-Kulliyyāt（《医学通则》，伊本·鲁世德著）"
+    }
+  ],
+  "pool": [
+    {
+      "pool_key": "darśana",
+      "decision": "pool",
+      "note": "留池：梵文 darśana（见／哲学体系），汉译未定（见、达善、体系等），TBX 无既有条目"
+    },
+    {
+      "pool_key": "fēn",
+      "decision": "reject",
+      "note": "非术语：汉字“分”的拼音，文中用于解释“分析”（fēnxī）词源，非独立术语；TBX 无“分”条"
+    },
+    {
+      "pool_key": "inshāʾ",
+      "decision": "pool",
+      "note": "留池：阿拉伯语修辞／逻辑术语（与 khabar 相对），汉译未定（创造式、建构句、施为句等）"
+    },
+    {
+      "pool_key": "ittifāqī",
+      "decision": "pool",
+      "note": "留池：阿维森纳逻辑条件句类型（偶合的），汉译未定（偶合／偶然）"
+    },
+    {
+      "pool_key": "mabāḥith",
+      "decision": "reject",
+      "note": "抽取残片：阿拉伯语普通名词复数“探究”，仅见于书名 al-Mabāḥith al-mashriqiyya 首词；非独立术语"
+    },
+    {
+      "pool_key": "mafhūm",
+      "decision": "pool",
+      "note": "留池：阿拉伯逻辑术语（原文释 concept／something understood），与既有 concept（概念）是否同概念待定"
+    },
+    {
+      "pool_key": "protê",
+      "decision": "reject",
+      "note": "抽取残片：希腊文“第一”的残形，出自 protê ousia／protê philosophia"
+    },
+    {
+      "pool_key": "rêve",
+      "decision": "reject",
+      "note": "非术语：法文普通词“梦”；Benjamin 一处为 trêve 的讹文，Diderot 处为书名 Le Rêve de d’Alembert 残片"
+    },
+    {
+      "pool_key": "sklêrotês",
+      "decision": "reject",
+      "note": "非术语：希腊文普通名词“坚硬”，仅作 Cratylus 论证标签"
+    },
+    {
+      "pool_key": "sūtras",
+      "decision": "reject",
+      "note": "非术语：sūtra 的普通复数“经”，泛称佛教经典，非专名"
+    },
+    {
+      "pool_key": "wasfî",
+      "decision": "pool",
+      "note": "留池：阿拉伯逻辑命题类型（属性／描述型），与 dhâtî 对举，汉译未定"
+    },
+    {
+      "pool_key": "women Young",
+      "decision": "reject",
+      "note": "抽取残片：普通词 women 与人名 Young（Iris Marion Young）拼合，非术语"
+    },
+    {
+      "pool_key": "zur Grundlegung",
+      "decision": "reject",
+      "note": "抽取残片：德语介词短语“为了奠基”；非独立术语"
+    },
+    {
+      "pool_key": "ḥayy",
+      "decision": "reject",
+      "note": "非术语：阿拉伯语形容词“活的”，文中为词法示例；虽为书名 Ḥayy ibn Yaqẓān 首词，然非独立术语"
+    },
+    {
+      "pool_key": "Bayt al-hikma",
+      "decision": "reject",
+      "note": "非术语：历史机构名“智慧宫”，非哲学术语"
+    },
+    {
+      "pool_key": "BzÜ",
+      "decision": "reject",
+      "note": "抽取残片：文献缩写（Reinhold 著作简称 BzÜ），非术语"
+    },
+    {
+      "pool_key": "Epistemologia História",
+      "decision": "reject",
+      "note": "抽取残片：巴西研究中心名 Centro de Lógica, Epistemologia e História da Ciência 片段，非术语"
+    },
+    {
+      "pool_key": "Grundlegung",
+      "decision": "pool",
+      "note": "留池：德语“奠基／基础”；Natorp 处为普通名词，practical-reason-med 处为康德《道德形而上学奠基》简称，语境多义"
+    },
+    {
+      "pool_key": "Ilm al-balâgha",
+      "decision": "pool",
+      "note": "留池：阿拉伯语‘辞学／修辞学’（ʿilm al-balāgha），汉译未定（辞学、修辞学）"
+    },
+    {
+      "pool_key": "Manṭiqiyyīn",
+      "decision": "reject",
+      "note": "非术语：阿拉伯语复数“逻辑学家”，普通指人名词；亦为《驳逻辑学家》书名残片"
+    },
+    {
+      "pool_key": "Mīmāṃsakas",
+      "decision": "reject",
+      "note": "非术语：Mīmāṃsaka 的复数“弥曼差派学者”，普通指人名词；学派名 Mīmāṃsā 已有 TBX 条"
+    },
+    {
+      "pool_key": "York Diálogos",
+      "decision": "reject",
+      "note": "抽取残片：New York 的 York 与期刊名 Diálogos 拼接，非独立书名"
+    },
+    {
+      "pool_key": "al-Fārābī KS",
+      "decision": "reject",
+      "note": "抽取残片：al-Fārābī 后接文献缩写 KS，非术语；缩写未展开"
+    },
+    {
+      "pool_key": "apauruṣeya",
+      "decision": "pool",
+      "note": "留池：梵文‘非人所作’（吠陀天启说），汉译多形（非人所作／非人所为／非人创造）"
+    },
+    {
+      "pool_key": "chôra",
+      "decision": "pool",
+      "note": "留池：柏拉图《蒂迈欧》术语，汉译多形（空间、场所、容器、接纳者）"
+    },
+    {
+      "pool_key": "dhâtî",
+      "decision": "pool",
+      "note": "留池：阿拉伯逻辑命题类型（本质型），与 wasfî 对举，汉译未定"
+    },
+    {
+      "pool_key": "dénégation",
+      "decision": "pool",
+      "note": "留池：德里达／弗洛伊德术语（法文 dénégation，英译 denegation），汉译未定（否认／拒认／否定）"
+    },
+    {
+      "pool_key": "example young",
+      "decision": "reject",
+      "note": "抽取残片：英文普通词 example 与 young 搭配，非术语"
+    },
+    {
+      "pool_key": "homoiôsis theôi",
+      "decision": "pool",
+      "note": "留池：柏拉图‘同化于神’，汉译多形（同化于神、肖似神、效法神）"
+    },
+    {
+      "pool_key": "hōs",
+      "decision": "reject",
+      "note": "非术语：希腊文连词／虚词，文中为校勘例（hōs＝heōs）"
+    },
+    {
+      "pool_key": "métissage",
+      "decision": "pool",
+      "note": "留池：法文‘混融／混血’（文化混合），汉译未定"
+    },
+    {
+      "pool_key": "namaṭ",
+      "decision": "reject",
+      "note": "非术语：阿拉伯语“方式、编次”，文中作《指示》分卷标目（namaṭ 4），非术语"
+    },
+    {
+      "pool_key": "philanthrôpia",
+      "decision": "pool",
+      "note": "留池：希腊文‘爱人类／仁爱’，汉译未定（博爱、仁爱、爱人类）"
+    },
+    {
+      "pool_key": "samādhic",
+      "decision": "reject",
+      "note": "非术语：samādhi 的形容词派生形，非独立术语；既有 samadhi（三昧）"
+    },
+    {
+      "pool_key": "tall young",
+      "decision": "reject",
+      "note": "抽取残片：英文例句普通词搭配（tall young man），非术语"
+    },
+    {
+      "pool_key": "und Wahrscheinlichkeit",
+      "decision": "reject",
+      "note": "抽取残片：德语连词 und＋普通名词 Wahrscheinlichkeit（概率），非术语"
+    },
+    {
+      "pool_key": "vichār",
+      "decision": "pool",
+      "note": "留池：锡克教术语（反思／思择），汉译未定"
+    },
+    {
+      "pool_key": "vyavasāyâtmaka",
+      "decision": "pool",
+      "note": "留池：正理派术语（确定／决定），汉译未定"
+    },
+    {
+      "pool_key": "völkisch",
+      "decision": "pool",
+      "note": "留池：德语‘民族主义的／族裔的’，汉译未定"
+    },
+    {
+      "pool_key": "wujūd dhihnī",
+      "decision": "pool",
+      "note": "留池：阿拉伯哲学‘心智中的存在’（mental existence），汉译未定（心智存在、理智存在等）"
+    },
+    {
+      "pool_key": "zên",
+      "decision": "reject",
+      "note": "非术语：希腊文动词“生活”，词源举例（zôon 由此出），非术语"
+    },
+    {
+      "pool_key": "Écrasez l’infâme",
+      "decision": "reject",
+      "note": "非术语：伏尔泰书信口号／句子片段，非哲学术语"
+    },
+    {
+      "pool_key": "écriture féminine",
+      "decision": "pool",
+      "note": "留池：西苏术语，汉译多形（女性书写、阴性书写、女性写作、躯体写作）"
+    },
+    {
+      "pool_key": "śakti",
+      "decision": "pool",
+      "note": "留池：梵文‘力／能力／性力’，语境为因果力（powers），汉译未定"
+    },
+    {
+      "pool_key": "śāstra",
+      "decision": "pool",
+      "note": "留池：梵文‘论书／教典’通名，汉译未定"
+    },
+    {
+      "pool_key": "Ṭabī",
+      "decision": "reject",
+      "note": "抽取残片：书名 Ṭabīʿa（亚里士多德《物理学》阿译名）截断形，非独立术语"
+    },
+    {
+      "pool_key": "Contrariety Nājī",
+      "decision": "reject",
+      "note": "抽取残片：书题词 Contrariety 与编者名 Nājī (Iṣfahānī) 拼接，非术语"
+    },
+    {
+      "pool_key": "Contrariety Nājī Iṣfahānī",
+      "decision": "reject",
+      "note": "抽取残片：书题词 Contrariety 与编者名 Nājī Iṣfahānī 拼接，非术语"
+    },
+    {
+      "pool_key": "Dar al-kutub",
+      "decision": "reject",
+      "note": "非术语：阿拉伯语“图书馆／藏书楼”，手稿收藏机构名，非哲学术语"
+    },
+    {
+      "pool_key": "Engfer Hans-Jürgen Philosophie",
+      "decision": "reject",
+      "note": "抽取残片：书目条目残片（人名 Engfer, Hans-Jürgen＋泛词 Philosophie），非独立术语"
+    },
+    {
+      "pool_key": "Freies jüdisches Lehrhaus",
+      "decision": "reject",
+      "note": "非术语：机构名“自由犹太学馆”，非哲学术语"
+    },
+    {
+      "pool_key": "Hans-Jürgen Philosophie",
+      "decision": "reject",
+      "note": "抽取残片：人名首名片段＋泛词 Philosophie，非独立术语"
+    },
+    {
+      "pool_key": "Incoherence Tahāfut",
+      "decision": "pool",
+      "note": "留池：英文 Incoherence 与阿拉伯文 Tahāfut 拼接，可指《哲学家之矛盾》或《矛盾之矛盾》，语境不足"
+    },
+    {
+      "pool_key": "Lógica Epistemologia",
+      "decision": "reject",
+      "note": "抽取残片：机构名 Centro de Lógica, Epistemologia e História da Ciência 片段，非术语"
+    },
+    {
+      "pool_key": "Lógica Epistemologia História",
+      "decision": "reject",
+      "note": "抽取残片：机构名片段，非术语"
+    },
+    {
+      "pool_key": "Manṭiq",
+      "decision": "reject",
+      "note": "非术语：阿拉伯语学科通名“逻辑”，非专名；语料中为《Mulakhkhaṣ》逻辑卷标目"
+    },
+    {
+      "pool_key": "Naturgemälde",
+      "decision": "pool",
+      "note": "留池：洪堡术语（意为自然画卷／自然图景），汉译未定"
+    },
+    {
+      "pool_key": "Nyāya Mīmāṃsā",
+      "decision": "reject",
+      "note": "抽取残片：两个既有学派名 Nyāya 与 Mīmāṃsā 并列拼接（原文作 and 连接），非复合术语"
+    },
+    {
+      "pool_key": "Paris Académie",
+      "decision": "reject",
+      "note": "抽取残片：机构名 Paris Académie des sciences 片段，非术语"
+    },
+    {
+      "pool_key": "al-wujūd bi-dhātihī",
+      "decision": "reject",
+      "note": "抽取残片：出自 mumkin／wājib al-wujūd bi-dhātihī 的中段，非独立术语；既有 wājib al-wujūd（必然存在者）"
+    }
+  ]
+}

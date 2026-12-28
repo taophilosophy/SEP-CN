@@ -1,0 +1,1184 @@
+{
+  "wave": "E4",
+  "batch": "e4-11",
+  "date": "2026-12-28",
+  "owner": "术语员",
+  "kind": "073-E4 L5 new_candidate 逐条判定 → TBX 写库（e4-11）",
+  "adjudicated": 235,
+  "new_terms": [
+    {
+      "key": "martin-löf randomness",
+      "source": "Martin-Löf Randomness",
+      "source_lang": "en",
+      "target": "Martin-Löf 随机性",
+      "basis": "学界通行（算法随机性／数理逻辑）：SEP Algorithmic Randomness §2.1.2 “Martin-Löf-Randomness”；中文文献作“马丁-洛夫随机性”（北京大学哲学系逻辑、语言与认知研究中心 2014 年报告；杨睿之《可计算性理论》讲义，复旦大学）；TBX 既有 ml-random sequence 作“Martin-Löf 随机序列”；2026-12-28 检索凭证",
+      "first": "chance-randomness",
+      "note": "算法随机性核心概念：通过所有 Martin-Löf 检验的实数／序列；亦作 ML-randomness",
+      "pool_key": "Martin-Löf Randomness"
+    }
+  ],
+  "mapped_existing": [
+    {
+      "pool_key": "Jñānagarbha’s Satyadvayavibhaṅga",
+      "tbx_keys": [
+        "Satyadvayavibhaṅga"
+      ],
+      "note": "所有格人名＋书名：Jñānagarbha《二谛分别论》，对应既有键 Satyadvayavibhaṅga"
+    },
+    {
+      "pool_key": "Kamalaśīla’s Madhyamakāloka",
+      "tbx_keys": [
+        "Madhyamakāloka"
+      ],
+      "note": "所有格人名＋书名：Kamalaśīla《中观光明论》，对应既有键 Madhyamakāloka"
+    },
+    {
+      "pool_key": "Khūnajī Kashf",
+      "tbx_keys": [
+        "Kashf al-Asrār"
+      ],
+      "note": "作者＋书名残片：al-Khūnajī《Kashf al-Asrār》（《揭开通向思想幽微之秘》），对应既有键"
+    },
+    {
+      "pool_key": "La République",
+      "tbx_keys": [
+        "De la république"
+      ],
+      "note": "书名异形：Bodin《Les Six livres de la République》简称，对应既有键 De la république"
+    },
+    {
+      "pool_key": "Living Awake Ḥayy",
+      "tbx_keys": [
+        "Ḥayy ibn Yaqẓān"
+      ],
+      "note": "书名：Ibn Ṭufayl《Son of the Living Awake》（Ḥayy ibn Yaqẓān），对应既有键"
+    },
+    {
+      "pool_key": "Logische-Philosophische Abhandlung",
+      "tbx_keys": [
+        "Tractatus Logico-Philosophicus / Tractatus"
+      ],
+      "note": "德文原题异形：维特根斯坦《Logisch-philosophische Abhandlung》即《逻辑哲学论》，对应既有键"
+    },
+    {
+      "pool_key": "Löb’s Derivability Conditions",
+      "tbx_keys": [
+        "derivability conditions"
+      ],
+      "note": "所有格变体：Löb’s derivability conditions 即 TBX 既有 derivability conditions（可导出性条件）"
+    },
+    {
+      "pool_key": "Löwenheim-Skolem-Tarski Theorem",
+      "tbx_keys": [
+        "Löwenheim–Skolem–Tarski theorem"
+      ],
+      "note": "定理名异形（连字符／大小写差异）：对应既有键"
+    },
+    {
+      "pool_key": "Madhyamakālaṃkāra Ornament",
+      "tbx_keys": [
+        "Madhyamakālaṃkāra"
+      ],
+      "note": "书名：Śāntarakṣita《Madhyamakālaṃkāra》（《中观庄严论》；Ornament of the Middle Way）题名残片，对应既有键"
+    },
+    {
+      "pool_key": "Middle Way Madhyamakālaṃkāra",
+      "tbx_keys": [
+        "Madhyamakālaṃkāra"
+      ],
+      "note": "书名英译＋原名：Ornament of the Middle Way 之 Madhyamakālaṃkāra，对应既有键"
+    },
+    {
+      "pool_key": "Middle Way Mūlamadhyamakakārikā",
+      "tbx_keys": [
+        "Mūlamadhyamakakārikā"
+      ],
+      "note": "书名英译＋原名：Middle Way 之 Mūlamadhyamakakārikā（《中论》），对应既有键"
+    },
+    {
+      "pool_key": "Muqaddimah Khaldūn",
+      "tbx_keys": [
+        "Muqaddimah"
+      ],
+      "note": "书名＋作者并合：Ibn Khaldūn《Muqaddimah》（《历史绪论》），对应既有键"
+    },
+    {
+      "pool_key": "Mīmāṃsā Sāṃkhya",
+      "tbx_keys": [
+        "Mīmāṃsā / Pūrva Mīmāṃsā",
+        "Sāṃkhya"
+      ],
+      "note": "原文并列两既有学派：弥曼差、数论"
+    },
+    {
+      "pool_key": "Mūlamadhyamakakārikā MMK",
+      "tbx_keys": [
+        "Mūlamadhyamakakārikā"
+      ],
+      "note": "书名后附缩写 MMK，对应既有键 Mūlamadhyamakakārikā（《中论》）"
+    },
+    {
+      "pool_key": "Navya-Nyāya Theory",
+      "tbx_keys": [
+        "Navya-Nyāya"
+      ],
+      "note": "术语＋Theory：Navya-Nyāya Theory 即既有键 Navya-Nyāya（新正理）"
+    },
+    {
+      "pool_key": "Nağāt Avicenna",
+      "tbx_keys": [
+        "Salvation / al-Najāt"
+      ],
+      "note": "书名＋作者：Ibn Sīnā《al-Najāt》（《拯救书》），对应既有键"
+    },
+    {
+      "pool_key": "Nyāya Nyāyabhāṣya",
+      "tbx_keys": [
+        "Nyāyasūtrabhāṣya (Vātsyāyana)"
+      ],
+      "note": "书名异名：Vātsyāyana《Nyāyabhāṣya》（《逻辑经疏》），对应既有键"
+    },
+    {
+      "pool_key": "Nyāya Vaiśeṣika Sāṃkhya",
+      "tbx_keys": [
+        "Nyāya-Vaiśeṣika",
+        "Sāṃkhya"
+      ],
+      "note": "原文并列既有学派：正理-胜论派、数论"
+    },
+    {
+      "pool_key": "Nāgārjuna’s Fundamental Wisdom",
+      "tbx_keys": [
+        "Mūlamadhyamakakārikā"
+      ],
+      "note": "书名英文题名片段：Nāgārjuna’s Fundamental [Wisdom of the Middle Way]，即既有键 Mūlamadhyamakakārikā（《中论》）"
+    },
+    {
+      "pool_key": "Nāgārjuna’s Middle Way",
+      "tbx_keys": [
+        "madhyamaka"
+      ],
+      "note": "指中观派（Nāgārjuna’s Middle Way school；非书名），对应既有键 madhyamaka"
+    },
+    {
+      "pool_key": "Nāgārjuna’s Mūlamadhyamakakārikā",
+      "tbx_keys": [
+        "Mūlamadhyamakakārikā"
+      ],
+      "note": "所有格人名＋书名：Nāgārjuna《中论》，对应既有键 Mūlamadhyamakakārikā"
+    },
+    {
+      "pool_key": "Philosophers Ghazālī",
+      "tbx_keys": [
+        "Incoherence of the Philosophers",
+        "Tahāfut al-falāsifa"
+      ],
+      "note": "书名残片＋作者：al-Ghazālī《Incoherence of the Philosophers》（《哲学家的矛盾》），对应既有两键"
+    },
+    {
+      "pool_key": "Philosophers Maqāṣid",
+      "tbx_keys": [
+        "Maqāṣid al-Falāsifah"
+      ],
+      "note": "书名残片：al-Ghazālī《Maqāṣid al-Falāsifah》（《哲学家的宗旨》），对应既有键"
+    },
+    {
+      "pool_key": "Poincaré’s Science",
+      "tbx_keys": [
+        "Science and Hypothesis"
+      ],
+      "note": "所有格题名残片：Poincaré《Science and Hypothesis》（《科学与假设》），对应既有键"
+    },
+    {
+      "pool_key": "Posterior Analytics Lefèvre",
+      "tbx_keys": [
+        "Posterior Analytics"
+      ],
+      "note": "书名＋注疏者片段：Aristotle《Posterior Analytics》（《后分析篇》）＋Lefèvre，对应既有键"
+    },
+    {
+      "pool_key": "Practice Tantravārttika",
+      "tbx_keys": [
+        "Tantravārttika"
+      ],
+      "note": "书名：Kumārila《Tantravārttika》（《随文释补》），对应既有键"
+    },
+    {
+      "pool_key": "Prajñapāramitā Perfection",
+      "tbx_keys": [
+        "Prajñāpāramitā"
+      ],
+      "note": "书名英译＋转写异形：Perfection of Wisdom（Prajñapāramitā），对应既有键"
+    },
+    {
+      "pool_key": "Pramāṇasamuccaya Compendium",
+      "tbx_keys": [
+        "Pramāṇasamuccaya"
+      ],
+      "note": "书名＋英译：Dignāga《Pramāṇasamuccaya》（Compendium of Epistemology），对应既有键"
+    },
+    {
+      "pool_key": "Pramāṇaviniścaya Ascertainment",
+      "tbx_keys": [
+        "Pramāṇaviniścaya"
+      ],
+      "note": "书名＋英译：Dharmakīrti《Pramāṇaviniścaya》（Ascertainment of Epistemology），对应既有键"
+    },
+    {
+      "pool_key": "Pratyakṣa-khaṇḍa Transliterated",
+      "tbx_keys": [
+        "Tattvacintāmaṇi"
+      ],
+      "note": "书名篇章：Gaṅgeśa《Tattvacintāmaṇi》现量品（Pratyakṣa-khaṇḍa）英译本；对应既有键"
+    },
+    {
+      "pool_key": "Pratyakṣa-khaṇḍa Transliterated Text",
+      "tbx_keys": [
+        "Tattvacintāmaṇi"
+      ],
+      "note": "同上（Transliterated Text 为版本描述）；对应既有键"
+    },
+    {
+      "pool_key": "Pulssi Chappyŏn Array",
+      "tbx_keys": [
+        "Pulssi chappyŏn"
+      ],
+      "note": "书名英译＋原名：Chŏng Tojŏn《Pulssi Chappyŏn》（《佛氏杂辨》），对应既有键"
+    },
+    {
+      "pool_key": "Purity Ikhwān",
+      "tbx_keys": [
+        "Ikhwān al-Ṣafāʾ"
+      ],
+      "note": "书名英译＋原名：Brethren of Purity（Ikhwān al-Ṣafāʾ，精诚兄弟社），对应既有键"
+    },
+    {
+      "pool_key": "Reason Tarkasaṃgraha",
+      "tbx_keys": [
+        "Tarkasaṃgraha"
+      ],
+      "note": "书名：Annaṃbhaṭṭa《Tarkasaṃgraha》（《理性手册》），对应既有键"
+    },
+    {
+      "pool_key": "Ritual Practice Tantravārttika",
+      "tbx_keys": [
+        "Tantravārttika"
+      ],
+      "note": "书名：Kumārila《Tantravārttika》（《随文释补》），对应既有键"
+    }
+  ],
+  "person": [
+    {
+      "pool_key": "José Ortega Gasset’s",
+      "note": "人名：何塞·奥尔特加·加塞特（José Ortega y Gasset；所有格形，原文脱 y）"
+    },
+    {
+      "pool_key": "José Raimundo Maia",
+      "note": "人名：若泽·雷蒙多·马亚（José Raimundo Maia；巴西分析哲学研究者）"
+    },
+    {
+      "pool_key": "José-Antonio Orosco",
+      "note": "人名：何塞-安东尼奥·奥罗斯科（José-Antonio Orosco）"
+    },
+    {
+      "pool_key": "Juan Benito Díaz",
+      "note": "人名：胡安·贝尼托·迪亚斯（Juan Benito Díaz）"
+    },
+    {
+      "pool_key": "Juan Camilo Martínez",
+      "note": "人名：胡安·卡米洛·马丁内斯（Juan Camilo Martínez）"
+    },
+    {
+      "pool_key": "Juan Ginés Sepúlveda",
+      "note": "人名：胡安·希内斯·德·塞普尔韦达（Juan Ginés de Sepúlveda）"
+    },
+    {
+      "pool_key": "Juan José Botero",
+      "note": "人名：胡安·何塞·博特罗（Juan José Botero）"
+    },
+    {
+      "pool_key": "Juan Sebastián Ardenghi",
+      "note": "人名：胡安·塞巴斯蒂安·阿尔登吉（Juan Sebastián Ardenghi）"
+    },
+    {
+      "pool_key": "Jürgen Bona Meyer",
+      "note": "人名：于尔根·博纳·迈耶（Jürgen Bona Meyer）"
+    },
+    {
+      "pool_key": "Kraft András",
+      "note": "人名：安德拉什·克拉夫特（Kraft András；作者行 Kraft, András）"
+    },
+    {
+      "pool_key": "Kuo Guō",
+      "note": "人名：郭任远（Zing-Yang Kuo，又作 Guō Rènyuǎn；语料括注形片断）"
+    },
+    {
+      "pool_key": "Kuo Guō Rènyuǎn",
+      "note": "人名：郭任远（Zing-Yang Kuo，又作 Guō Rènyuǎn）"
+    },
+    {
+      "pool_key": "Lee Mi-Kyoung",
+      "note": "人名：李美京（Mi-Kyoung Lee）"
+    },
+    {
+      "pool_key": "León Gómez",
+      "note": "人名：阿道夫·莱昂·戈麦斯（Adolfo León Gómez；姓名片段）"
+    },
+    {
+      "pool_key": "Lilian Al-Chueyr Pereira Martins",
+      "note": "人名：Lilian Al-Chueyr Pereira Martins（巴西科学哲学研究者）"
+    },
+    {
+      "pool_key": "Lévy Carlos",
+      "note": "人名：卡洛斯·莱维（Carlos Lévy）"
+    },
+    {
+      "pool_key": "López-Farjeat Luis Xavier",
+      "note": "人名：路易斯·哈维尔·洛佩斯-法尔赫特（Luis Xavier López-Farjeat）"
+    },
+    {
+      "pool_key": "Manṣur Dashtakī",
+      "note": "人名：吉亚斯丁·曼苏尔·达什塔基（Ghiyāth al-Dīn Manṣūr Dashtakī；姓名片段）"
+    },
+    {
+      "pool_key": "Maria Clara Bingemer",
+      "note": "人名：玛丽亚·克拉拉·宾格默（Maria Clara Bingemer）"
+    },
+    {
+      "pool_key": "Mario Teodoro Ramírez",
+      "note": "人名：马里奥·特奥多罗·拉米雷斯（Mario Teodoro Ramírez）"
+    },
+    {
+      "pool_key": "María Lugones’s",
+      "note": "人名：玛丽亚·卢戈内斯（María Lugones；所有格形）"
+    },
+    {
+      "pool_key": "María Mora-Márquez",
+      "note": "人名：安娜·玛丽亚·莫拉-马克斯（Ana María Mora-Márquez）"
+    },
+    {
+      "pool_key": "María Pía Lara",
+      "note": "人名：玛丽亚·皮娅·拉腊（María Pía Lara）"
+    },
+    {
+      "pool_key": "Meißner David",
+      "note": "人名：大卫·迈斯纳（David Meißner）"
+    },
+    {
+      "pool_key": "Meléndez Colombia",
+      "note": "人名：劳尔·梅伦德斯（R. Meléndez；原文作 R. Meléndez (Colombia)，抽取并合国别）"
+    },
+    {
+      "pool_key": "Miguel León Portilla",
+      "note": "人名：米格尔·莱昂-波蒂利亚（Miguel León Portilla）"
+    },
+    {
+      "pool_key": "Miguel Sánchez",
+      "note": "人名：米格尔·桑切斯（Miguel Sánchez，1594–1674，墨西哥教士哲学家）"
+    },
+    {
+      "pool_key": "Miró Quesada Peru",
+      "note": "人名：弗朗西斯科·米罗·克萨达（Francisco Miró Quesada；原文括注 Peru，抽取并合国别）"
+    },
+    {
+      "pool_key": "Mittelstrass Jürgen",
+      "note": "人名：于尔根·米特尔施特拉斯（Jürgen Mittelstrass）"
+    },
+    {
+      "pool_key": "Monsó Susana",
+      "note": "人名：苏珊娜·蒙索（Susana Monsó）"
+    },
+    {
+      "pool_key": "Mora-Márquez Ana",
+      "note": "人名：安娜·玛丽亚·莫拉-马克斯（Ana María Mora-Márquez）"
+    },
+    {
+      "pool_key": "Mullā Alī",
+      "note": "人名：穆拉·阿里·努里（Mullā ‘Alī Nūrī，卒 1830–1）"
+    },
+    {
+      "pool_key": "Muñoz Daniel",
+      "note": "人名：丹尼尔·穆尼奥斯（Daniel Muñoz）"
+    },
+    {
+      "pool_key": "Müller Vincent",
+      "note": "人名：文森特·米勒（Vincent C. Müller）"
+    },
+    {
+      "pool_key": "Néstor Luis Cordero",
+      "note": "人名：内斯托尔·路易斯·科尔德罗（Néstor Luis Cordero）"
+    },
+    {
+      "pool_key": "Núria Sara Miras",
+      "note": "人名：努里亚·萨拉·米拉斯（Núria Sara Miras）"
+    },
+    {
+      "pool_key": "Ogyū Sorai’s",
+      "note": "人名：荻生徂徠（Ogyū Sorai；所有格形）"
+    },
+    {
+      "pool_key": "Osama Bin Laden",
+      "note": "人名：奥萨马·本·拉登（Osama Bin Laden）"
+    },
+    {
+      "pool_key": "Otávio Bueno’s",
+      "note": "人名：奥塔维奥·布埃诺（Otávio Bueno；所有格形）"
+    },
+    {
+      "pool_key": "Per Martin-Löf’s",
+      "note": "人名：佩尔·马丁-洛夫（Per Martin-Löf；所有格形）"
+    },
+    {
+      "pool_key": "Peter Gärdenfors’s",
+      "note": "人名：彼得·耶登福斯（Peter Gärdenfors；所有格形）"
+    },
+    {
+      "pool_key": "Pérez Rolando",
+      "note": "人名：罗兰多·佩雷斯（Rolando Pérez）"
+    },
+    {
+      "pool_key": "Pólya George",
+      "note": "人名：乔治·波利亚（George Pólya）"
+    },
+    {
+      "pool_key": "Rasmus Grønfeldt Winther",
+      "note": "人名：拉斯穆斯·格伦费尔特·温瑟（Rasmus Grønfeldt Winther）"
+    },
+    {
+      "pool_key": "Rebecca Jordan-Young",
+      "note": "人名：丽贝卡·乔丹-扬（Rebecca Jordan-Young）"
+    },
+    {
+      "pool_key": "René Descartes’s",
+      "note": "人名：勒内·笛卡尔（René Descartes；所有格形）"
+    },
+    {
+      "pool_key": "Rita Cetina Gutiérrez",
+      "note": "人名：丽塔·塞蒂纳·古铁雷斯（Rita Cetina Gutiérrez，1846–1908）"
+    },
+    {
+      "pool_key": "Robert Aurélien",
+      "note": "人名：奥雷利安·罗贝尔（Aurélien Robert；作者行 Robert, Aurélien）"
+    }
+  ],
+  "work": [
+    {
+      "pool_key": "Kathā-vatthu Points",
+      "note": "书名：Kathāvatthu（《论事》，巴利论藏；英译 Points of Controversy）"
+    },
+    {
+      "pool_key": "Kathāvatthu Points",
+      "note": "书名：Kathāvatthu（《论事》，巴利论藏；英译 Points of Controversy）"
+    },
+    {
+      "pool_key": "Khūnajī Talkhīṣ",
+      "note": "书名：al-Khūnajī《Talkhīṣ al-Maṭālib al-ʿĀliyah》（《高深论题纲要》）题名残片"
+    },
+    {
+      "pool_key": "King Milinda Milindapañhā",
+      "note": "书名：Milindapañhā（《弥兰陀王问经》；语料 The Questions of King Milinda）"
+    },
+    {
+      "pool_key": "Kitāb Šara’iṭ",
+      "note": "书名：al-Fārābī《Kitāb Sharā’iṭ al-yaqīn》（《论确信的条件》）题名残片"
+    },
+    {
+      "pool_key": "Kâtibî's Shamsiyya",
+      "note": "书名：al-Kātibī《al-Risālah al-Shamsiyyah》（《沙姆西亚书》）题名残片"
+    },
+    {
+      "pool_key": "Kātibī Sharḥ",
+      "note": "书名：al-Kātibī 注疏（Sharḥ Jumal 等；语料亦见 Sharḥ Kashf al-Asrār，待 E2 核）"
+    },
+    {
+      "pool_key": "Lacroix’s Calcul Différentiel",
+      "note": "书名：Lacroix《Traité du calcul différentiel et du calcul intégral》（《微分学与积分学教程》）题名残片"
+    },
+    {
+      "pool_key": "Leipziger Allgemeine Zeitung",
+      "note": "书名：报刊《Leipziger Allgemeine Zeitung》（莱比锡总汇报）"
+    },
+    {
+      "pool_key": "Les Nouvelles Littéraires",
+      "note": "书名：报刊《Les Nouvelles Littéraires》（新文学）"
+    },
+    {
+      "pool_key": "Lessing’s Laocoön",
+      "note": "书名：Lessing《Laocoön》（《拉奥孔》）"
+    },
+    {
+      "pool_key": "Leśniewski’s Lecture Notes",
+      "note": "书名：Leśniewski《S. Leśniewski’s Lecture Notes in Logic》（1988）"
+    },
+    {
+      "pool_key": "Lights Mishkāt",
+      "note": "书名：al-Ghazālī《Mishkāt al-Anwār》（《光之龛》；Niche of Lights）题名片段"
+    },
+    {
+      "pool_key": "Linguistic Prototype Grundzüge",
+      "note": "书名：Humboldt《Grundzüge des allgemeinen Sprachtypus》（Fundamentals of the Linguistic Prototype）"
+    },
+    {
+      "pool_key": "Logic Nyāyamañjarī",
+      "note": "书名：Jayanta Bhaṭṭa《Nyāyamañjarī》（《逻辑花鬘》）"
+    },
+    {
+      "pool_key": "Logic Risālah",
+      "note": "书名：al-Fārābī《Risālah》（《逻辑导引》；Introductory Risālah on Logic）"
+    },
+    {
+      "pool_key": "Mahā-parinirvāṇa Sūtra",
+      "note": "书名：《Mahāparinirvāṇa Sūtra》（《大般涅槃经》）"
+    },
+    {
+      "pool_key": "Metaphysics Maqāla",
+      "note": "书名：al-Fārābī《Maqāla fī Aghrāḍ al-Ḥakīm fī Kull Maqāla min al-Kitāb al-Mawsūm bi-l-Ḥurūf》（《论〈形而上学〉各篇之目的》）题名片段"
+    },
+    {
+      "pool_key": "Middle Way Madhyamakahṛdayakārikā",
+      "note": "书名：Bhāviveka《Madhyamakahṛdayakārikā》（《中观心论颂》）"
+    },
+    {
+      "pool_key": "Milinda Milindapañhā",
+      "note": "书名：Milindapañhā（《弥兰陀王问经》；语料 The Questions of King Milinda）"
+    },
+    {
+      "pool_key": "Mi’râj Nâma",
+      "note": "书名：Ibn Sīnā《Mi’rāj Nāma》（《登宵记》）"
+    },
+    {
+      "pool_key": "Mourning-Play Ursprung",
+      "note": "书名：Benjamin《Ursprung des deutschen Trauerspiels》（《德国哀悼剧的起源》）题名残片"
+    },
+    {
+      "pool_key": "Mujer Erótica",
+      "note": "书名：Dussel《Liberación de la Mujer y Erótica Latinoamericana》（1980）题名残片"
+    },
+    {
+      "pool_key": "Mujer Erótica Latinoamericana",
+      "note": "书名：Dussel《Liberación de la Mujer y Erótica Latinoamericana》（1980）题名残片"
+    },
+    {
+      "pool_key": "Müller’s Archiv",
+      "note": "书名：期刊《Müller’s Archiv》（Archiv für Anatomie, Physiologie und wissenschaftliche Medicin）"
+    },
+    {
+      "pool_key": "Münchener Akademische Rundschau",
+      "note": "书名：期刊《Münchener Akademische Rundschau》"
+    },
+    {
+      "pool_key": "Neue Jüdische Monatshefte",
+      "note": "书名：期刊《Neue Jüdische Monatshefte》"
+    },
+    {
+      "pool_key": "Origin Ursprung",
+      "note": "书名：Benjamin《Ursprung des deutschen Trauerspiels》（《德国哀悼剧的起源》）题名残片"
+    },
+    {
+      "pool_key": "Patañjali’s Mahābhāṣya",
+      "note": "书名：Patañjali《Mahābhāṣya》（《大疏》）"
+    },
+    {
+      "pool_key": "Pensées Pascal",
+      "note": "书名：Pascal《Pensées》（《思想录》）"
+    },
+    {
+      "pool_key": "Poetry Kāvyaprakāśa",
+      "note": "书名：Mammaṭa《Kāvyaprakāśa》（《诗光》）"
+    },
+    {
+      "pool_key": "Predication Syādvādamañjarī",
+      "note": "书名：Vādideva Sūri《Syādvādamañjarī》（《或然论花鬘》）"
+    },
+    {
+      "pool_key": "Proclus Théologie Platonicienne",
+      "note": "书名：Proclus《Théologie Platonicienne》（《柏拉图神学》）"
+    },
+    {
+      "pool_key": "Prototype Grundzüge",
+      "note": "书名：Humboldt《Grundzüge des allgemeinen Sprachtypus》（Fundamentals of the Linguistic Prototype）"
+    },
+    {
+      "pool_key": "Pāṇini’s Aṣṭādhyāyī",
+      "note": "书名：Pāṇini《Aṣṭādhyāyī》（《八章》）"
+    },
+    {
+      "pool_key": "Ratnākar Mahānkōsh",
+      "note": "书名：Kahn Singh Nabha《Gurśabad Ratnākar Mahānkōsh》"
+    },
+    {
+      "pool_key": "Reason Nyāyakusumāñjali",
+      "note": "书名：Udayana《Nyāyakusumāñjali》（《正理花簇》）"
+    },
+    {
+      "pool_key": "Reasoning Yuktiṣaṣṭikā",
+      "note": "书名：Nāgārjuna《Yuktiṣaṣṭikā》（《六十颂如理论》）"
+    },
+    {
+      "pool_key": "Rice Sheaf Sūtra",
+      "note": "书名：《Rice Sheaf Sūtra》（Śālistamba Sūtra，《稻秆经》）"
+    }
+  ],
+  "pool": [
+    {
+      "pool_key": "Jugendbewegung München",
+      "decision": "reject",
+      "note": "抽取残片：刊物《Studentenschaft und Jugendbewegung》与出版地 München 并合"
+    },
+    {
+      "pool_key": "Jäger Pohlers",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Gerhard Jäger、Wolfram Pohlers）"
+    },
+    {
+      "pool_key": "Jñānagarbha Śāntarakṣita Kamalaśīla",
+      "decision": "reject",
+      "note": "抽取残片：三人名并列（Jñānagarbha、Śāntarakṣita、Kamalaśīla）"
+    },
+    {
+      "pool_key": "Jørgen Jørgensen Eino",
+      "decision": "reject",
+      "note": "抽取残片：多人名并合（Jørgen Jørgensen、Eino Kaila）"
+    },
+    {
+      "pool_key": "Jørgensen Blackburn",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Jørgensen、Blackburn）"
+    },
+    {
+      "pool_key": "Jørgensen Blackburn Bolander",
+      "decision": "reject",
+      "note": "抽取残片：三人名并合（Jørgensen、Blackburn、Bolander）"
+    },
+    {
+      "pool_key": "Jørgensen Eino",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Jørgensen、Eino [Kaila]）"
+    },
+    {
+      "pool_key": "Jørgensen Eino Kaila",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Jørgensen、Eino Kaila）"
+    },
+    {
+      "pool_key": "Jürgen Habermas John",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Jürgen Habermas、John [Rawls]）"
+    },
+    {
+      "pool_key": "Kamalaśīla Haribhadra",
+      "decision": "reject",
+      "note": "抽取残片：两人名并列（Kamalaśīla、Haribhadra）"
+    },
+    {
+      "pool_key": "Kamalaśīla Haribhadra Bhāviveka",
+      "decision": "reject",
+      "note": "抽取残片：三人名并列（Kamalaśīla、Haribhadra、Bhāviveka）"
+    },
+    {
+      "pool_key": "Karl Bärthlein Stuttgart",
+      "decision": "reject",
+      "note": "抽取残片：人名＋出版地并合（Karl Bärthlein, Stuttgart）"
+    },
+    {
+      "pool_key": "Keinänen Keskinen",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Keinänen、Keskinen）"
+    },
+    {
+      "pool_key": "Kekulé’s Theory",
+      "decision": "reject",
+      "note": "非术语：人物所有格普通表述（凯库勒结构理论），非固定术语"
+    },
+    {
+      "pool_key": "Khayyām Club",
+      "decision": "reject",
+      "note": "非术语：社团组织名（Omar Khayyām Club）"
+    },
+    {
+      "pool_key": "Kierkegaard Léon",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Kierkegaard、Léon）"
+    },
+    {
+      "pool_key": "Kincaid Dupré",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Kincaid、Dupré）"
+    },
+    {
+      "pool_key": "Kincaid Dupré Wylie",
+      "decision": "reject",
+      "note": "抽取残片：三人名并合（Kincaid、Dupré、Wylie）"
+    },
+    {
+      "pool_key": "Kind Kung",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Amy Kind、Peter Kung）"
+    },
+    {
+      "pool_key": "Kinkaid Löwenstein",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Kinkaid、Löwenstein）"
+    },
+    {
+      "pool_key": "Klein Hilbert Poincaré",
+      "decision": "reject",
+      "note": "抽取残片：三人名并列（Klein、Hilbert、Poincaré）"
+    },
+    {
+      "pool_key": "Korean Sŏn Buddhism",
+      "decision": "pool",
+      "note": "留池：韩国禅佛教（Korean Sŏn Buddhism），译名（韩国禅佛教／朝鲜禅佛教）与是否立目待定"
+    },
+    {
+      "pool_key": "Kotarbiński Leśniewski",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Kotarbiński、Leśniewski）"
+    },
+    {
+      "pool_key": "Kovács Voronkov",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Kovács、Voronkov）"
+    },
+    {
+      "pool_key": "Koyré Grant Reid",
+      "decision": "reject",
+      "note": "抽取残片：三人名并合（Koyré、Grant、Reid）"
+    },
+    {
+      "pool_key": "Krzyżanowska Wenmackers",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Krzyżanowska、Wenmackers）"
+    },
+    {
+      "pool_key": "Kurt Gödel Alonzo",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Kurt Gödel、Alonzo [Church]）"
+    },
+    {
+      "pool_key": "Köhler Kurt",
+      "decision": "reject",
+      "note": "抽取残片：人名串（Wolfgang Köhler、Kurt Lewin／Koffka）并合"
+    },
+    {
+      "pool_key": "Königshausen Neumann",
+      "decision": "reject",
+      "note": "非术语：出版社名（Verlag Königshausen & Neumann）"
+    },
+    {
+      "pool_key": "Lam Wüthrich",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Lam、Wüthrich）"
+    },
+    {
+      "pool_key": "Lenguaje Cognición",
+      "decision": "reject",
+      "note": "非术语：学术会议名（Lenguaje y Cognición 讨论会）"
+    },
+    {
+      "pool_key": "Lesniewski Łukasiewicz",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Leśniewski、Łukasiewicz）"
+    },
+    {
+      "pool_key": "Leśniewski’s Lecture",
+      "decision": "reject",
+      "note": "抽取残片：书名《Leśniewski’s Lecture Notes in Logic》截断形"
+    },
+    {
+      "pool_key": "Lima Perú",
+      "decision": "reject",
+      "note": "非术语：地名（Lima, Perú）"
+    },
+    {
+      "pool_key": "Lorraine Daston Hans-Jörg",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Lorraine Daston、Hans-Jörg [Rheinberger]）"
+    },
+    {
+      "pool_key": "López Beltrán Vergara",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（López Beltrán、Vergara Silva）"
+    },
+    {
+      "pool_key": "López-Beltrán Restrepo",
+      "decision": "reject",
+      "note": "抽取残片：多人名并合（López-Beltrán、Restrepo 等）"
+    },
+    {
+      "pool_key": "Löding Rohde",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Löding、Rohde）"
+    },
+    {
+      "pool_key": "Löwe Pacuit",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Löwe、Pacuit）"
+    },
+    {
+      "pool_key": "Lüthy Murdoch",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Lüthy、Murdoch）"
+    },
+    {
+      "pool_key": "MMK Bhāvaviveka",
+      "decision": "reject",
+      "note": "抽取残片：缩写 MMK 与人名 Bhāviveka 并合"
+    },
+    {
+      "pool_key": "Mach Poincaré",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Mach、Poincaré）"
+    },
+    {
+      "pool_key": "Magalhães Krause",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Magalhães、Krause）"
+    },
+    {
+      "pool_key": "Marczyk Wroński",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Marczyk、Wroński）"
+    },
+    {
+      "pool_key": "Martin-Löf’s CTT",
+      "decision": "reject",
+      "note": "抽取残片：缩写 CTT 片段（Martin-Löf’s Constructive Type Theory）"
+    },
+    {
+      "pool_key": "Martin-Löf’s Constructive",
+      "decision": "reject",
+      "note": "抽取残片：术语片段（Martin-Löf’s Constructive Type Theory 截断）"
+    },
+    {
+      "pool_key": "Martin-Löf’s Constructive Type",
+      "decision": "reject",
+      "note": "抽取残片：同上，缺 Theory（Martin-Löf’s Constructive Type Theory）"
+    },
+    {
+      "pool_key": "Martínez Godfrey-Smith",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Martínez、Godfrey-Smith）"
+    },
+    {
+      "pool_key": "Martínez Tobia",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Martínez、Tobia）"
+    },
+    {
+      "pool_key": "Marx Lukács",
+      "decision": "reject",
+      "note": "抽取残片：两人名并列（Marx、Lukács）"
+    },
+    {
+      "pool_key": "Maynard-Smith Szathmáry",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Maynard-Smith、Szathmáry）"
+    },
+    {
+      "pool_key": "Methodus République",
+      "decision": "reject",
+      "note": "抽取残片：两部书名并合（Methodus、De la république）"
+    },
+    {
+      "pool_key": "Methodus République Démonomanie",
+      "decision": "reject",
+      "note": "抽取残片：三部书名并合（Methodus、République、Démonomanie）"
+    },
+    {
+      "pool_key": "Mexico José",
+      "decision": "reject",
+      "note": "抽取残片：国名 Mexico 与名 José 并合"
+    },
+    {
+      "pool_key": "Mikalonytė Canonne",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Mikalonytė、Canonne）"
+    },
+    {
+      "pool_key": "Mikalonytė Kneer",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Mikalonytė、Kneer）"
+    },
+    {
+      "pool_key": "Miśra Mīmāṃsā",
+      "decision": "reject",
+      "note": "抽取残片：人名 Miśra 与学派名 Mīmāṃsā 并合，所指不明（Maṇḍana Miśra 或 Śālikanātha Miśra）"
+    },
+    {
+      "pool_key": "Montaigne Scudéry",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Montaigne、Scudéry）"
+    },
+    {
+      "pool_key": "Moraga Anzaldúa",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Moraga、Anzaldúa）"
+    },
+    {
+      "pool_key": "Muciño Okon",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Muciño、Okon）"
+    },
+    {
+      "pool_key": "Muñoz Baron-Schmitt",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Muñoz、Baron-Schmitt）"
+    },
+    {
+      "pool_key": "Métais Villalobos",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Métais、Villalobos）"
+    },
+    {
+      "pool_key": "Müller-Wille Orel",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Müller-Wille、Orel）"
+    },
+    {
+      "pool_key": "Münster Scholz",
+      "decision": "reject",
+      "note": "抽取残片：地名 Münster 与人名 Scholz 并合"
+    },
+    {
+      "pool_key": "Nacional Autónoma",
+      "decision": "reject",
+      "note": "抽取残片：大学名片段（Universidad Nacional Autónoma de México）"
+    },
+    {
+      "pool_key": "Naïve Sampling Model",
+      "decision": "pool",
+      "note": "留池：认知心理学模型 Naïve Sampling Model（Juslin–Winman–Hansson 2007，朴素抽样模型），中译未定"
+    },
+    {
+      "pool_key": "Neumann Bernays Gödel",
+      "decision": "reject",
+      "note": "抽取残片：三人名并列（Neumann、Bernays、Gödel）"
+    },
+    {
+      "pool_key": "Nevertheless Poincaré",
+      "decision": "reject",
+      "note": "抽取残片：Nevertheless 与 Poincaré 并合（句子残片）"
+    },
+    {
+      "pool_key": "Noether Cavaillès",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Noether、Cavaillès）"
+    },
+    {
+      "pool_key": "Nover Hájek",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Nover、Hájek）"
+    },
+    {
+      "pool_key": "Nummenmaa Saarimäki",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Nummenmaa、Saarimäki）"
+    },
+    {
+      "pool_key": "Nāgārjuna’s Middle",
+      "decision": "reject",
+      "note": "抽取残片：书名片段（Nāgārjuna’s Middle Way 截断）"
+    },
+    {
+      "pool_key": "Omar Khayyām Club",
+      "decision": "reject",
+      "note": "非术语：社团组织名（Omar Khayyām Club）"
+    },
+    {
+      "pool_key": "Ostojić Clayton",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Ostojić、Clayton）"
+    },
+    {
+      "pool_key": "Ostojić Legg",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Ostojić、Legg）"
+    },
+    {
+      "pool_key": "O’Malley Dupré",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（O’Malley、Dupré）"
+    },
+    {
+      "pool_key": "Pagin Glüer",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Pagin、Glüer）"
+    },
+    {
+      "pool_key": "Paris Bibliothèque",
+      "decision": "reject",
+      "note": "非术语：馆藏出处片段（Paris, Bibliothèque Nationale）"
+    },
+    {
+      "pool_key": "Paris Bibliothèque Nationale",
+      "decision": "reject",
+      "note": "非术语：馆藏出处片段（Paris, Bibliothèque Nationale）"
+    },
+    {
+      "pool_key": "Perfect City Fārābī",
+      "decision": "reject",
+      "note": "抽取残片：al-Fārābī《德性城邦》书名片段与作者并合"
+    },
+    {
+      "pool_key": "Peña-Guzmán Reynolds",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Peña-Guzmán、Reynolds）"
+    },
+    {
+      "pool_key": "Pfänder Moritz",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Pfänder、Moritz [Geiger]）"
+    },
+    {
+      "pool_key": "Pfänder Moritz Geiger",
+      "decision": "reject",
+      "note": "抽取残片：三人名并列（Pfänder、Moritz Geiger）"
+    },
+    {
+      "pool_key": "Pfänder Reinach",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Pfänder、Reinach）"
+    },
+    {
+      "pool_key": "Poetry Über",
+      "decision": "reject",
+      "note": "抽取残片：Poetry 与德语题名首词 Über 并合"
+    },
+    {
+      "pool_key": "Poincaré Brouwer",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Poincaré、Brouwer）"
+    },
+    {
+      "pool_key": "Poincaré Carnap",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Poincaré、Carnap）"
+    },
+    {
+      "pool_key": "Poincaré Noether",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Poincaré、Noether）"
+    },
+    {
+      "pool_key": "Poincaré Noether Bourbaki",
+      "decision": "reject",
+      "note": "抽取残片：三人名并合（Poincaré、Noether、Bourbaki）"
+    },
+    {
+      "pool_key": "Poincaré Schlick",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Poincaré、Schlick）"
+    },
+    {
+      "pool_key": "Poincaré Weyl",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Poincaré、Weyl）"
+    },
+    {
+      "pool_key": "Pontificia Universidad Católica",
+      "decision": "reject",
+      "note": "非术语：大学机构名（Pontificia Universidad Católica del Perú 等）"
+    },
+    {
+      "pool_key": "Pontifícia Universidade Católica",
+      "decision": "reject",
+      "note": "非术语：大学机构名（Pontifícia Universidade Católica do Rio Grande do Sul 等）"
+    },
+    {
+      "pool_key": "Popper Réyni",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Popper、Réyni）"
+    },
+    {
+      "pool_key": "Post-Śaṅkara Advaitins",
+      "decision": "pool",
+      "note": "留池：后商羯罗不二论者（Post-Śaṅkara Advaitins），译名与是否立目待定"
+    },
+    {
+      "pool_key": "Prawitz Malmnäs",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Prawitz、Malmnäs）"
+    },
+    {
+      "pool_key": "Programming Martin-Löf",
+      "decision": "reject",
+      "note": "抽取残片：论文题名片段与作者并合（Martin-Löf 1982）"
+    },
+    {
+      "pool_key": "Prophecy Abū",
+      "decision": "reject",
+      "note": "抽取残片：书名《The Proofs of Prophecy》残片与 Abū 并合"
+    },
+    {
+      "pool_key": "Prophecy Abū Ḥātim",
+      "decision": "reject",
+      "note": "抽取残片：书名《The Proofs of Prophecy》残片与 Abū Ḥātim 并合"
+    },
+    {
+      "pool_key": "Pythagoras Aëtius",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Pythagoras、Aëtius）"
+    },
+    {
+      "pool_key": "Qiyās Nağāt",
+      "decision": "reject",
+      "note": "抽取残片：术语 qiyās 与书名 al-Najāt 并合"
+    },
+    {
+      "pool_key": "Raghunātha Jagadīśa",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Raghunātha、Jagadīśa）"
+    },
+    {
+      "pool_key": "Rayy Abū",
+      "decision": "reject",
+      "note": "抽取残片：地名 Rayy 与人名 Abū 并合"
+    },
+    {
+      "pool_key": "Reality Śrīgupta",
+      "decision": "reject",
+      "note": "抽取残片：Śrīgupta《Introduction to Reality》（Tattvāvatāra）书名残片与作者并合"
+    },
+    {
+      "pool_key": "Reck Ferreirós",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Reck、Ferreirós）"
+    },
+    {
+      "pool_key": "Redei Stöltzner",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Redei、Stöltzner）"
+    },
+    {
+      "pool_key": "Relativitätstheorie’ Astronomische",
+      "decision": "reject",
+      "note": "抽取残片：论文篇名与刊名并合（… Relativitätstheorie／Astronomische Nachrichten）"
+    },
+    {
+      "pool_key": "Relativitätstheorie’ Astronomische Nachrichten",
+      "decision": "reject",
+      "note": "抽取残片：论文篇名与刊名并合（… Relativitätstheorie／Astronomische Nachrichten）"
+    },
+    {
+      "pool_key": "René Char Camus",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（René Char、Camus）"
+    },
+    {
+      "pool_key": "René Descartes Robert",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（René Descartes、Robert [Boyle]）"
+    },
+    {
+      "pool_key": "Richard König",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Richard、König）"
+    },
+    {
+      "pool_key": "Rocca Hübner",
+      "decision": "reject",
+      "note": "抽取残片：两人名并合（Della Rocca、Hübner）"
+    }
+  ]
+}

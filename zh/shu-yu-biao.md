@@ -827,6 +827,11 @@
 | An Essay on Man / Essay on Man | An Essay on Man | 《论人》（亦译《天伦诗》） | beardsley-aesthetics | 中译本（亚历山大·蒲柏《论人》，李家真译注，商务印书馆，2022，汉译世界文学名著丛书；另有李提摩太、任廷旭合译《天伦诗》，1898；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
 | A Fragment on Government / Fragment on Government | A Fragment on Government | 《政府片论》 | bentham | 中译本（边沁《政府片论》，沈叔平等译，商务印书馆汉译世界学术名著丛书，1995；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书） | 2026-12-28 |
 | A Million Little Pieces / Million Little Pieces | A Million Little Pieces | 《百万碎片》 | fiction | 中译本（詹姆斯·弗雷《百万碎片》，刘素云、张兢译，吉林文史出版社，2006；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
+| Achtung | Achtung | 敬重 | kant-reason | 学界通行（康德实践哲学；邓晓芒／李秋零译本“敬重”）＋2026-12-28 检索凭证 | 2026-12-28 |
+| al-insān al-kāmil | الإنسان الكامل | 完人（完美之人） | arabic-islamic-mysticism | 学界通行（苏菲神秘主义术语；赵锦浩、王泽壮《完人与伊朗人的理想人格》；马卉《伊本·阿拉比的完人学说》）＋2026-12-28 检索凭证 | 2026-12-28 |
+| avidyā | अविद्या | 无明 | concept-emotion-india | 佛学大辞典（丁福保：梵语 avidyā，汉译“无明”）；法鼓文理学院 DILA《翻译名义大集》梵汉对照；学界通行＋2026-12-28 检索凭证 | 2026-12-28 |
+| antaḥkaraṇa | अन्तःकरण | 内官（内作具） | perception-india | 孙晶译释《示教千则》（商务印书馆）作“内官（antahkarana）”；真谛译《金七十论》作“内作具”；2026-12-28 检索凭证：中华典藏《示教千则》第十三章／CBETA T54n2137 | 2026-12-28 |
+| asymblētoi arithmoi | ἀσύμβλητοι ἀριθμοί | 不可比较的数（亦作“不可相通”） | wilson | 学界英译“incomparable numbers”（Cook Wilson 1904《Classical Review》文题；Tarán 1978《GRBS》19:83–90；Ross 注）；中译亚里士多德《形而上学》吴寿彭译本作“不可相通”（《哲学研究》1996 年第 1 期引）；2026-12-28 检索凭证（GRBS 论文页、《哲学研究》页面） | 2026-12-28 |
 
 ## B
 
@@ -1112,6 +1117,25 @@
 | Busiris | Βούσιρις | 《布希里斯》 | archytas | 中文学术译注（伊索克拉底《布希里斯》，李永斌译注，收入《古典学评论》第 1 辑，上海三联书店，2015；2026-12-28 检索凭证：古典文明网） | 2026-12-28 |
 | Birds | Ὄρνιθες | 《鸟》 | plato-aesthetics | 中译本（阿里斯托芬《鸟》，杨宪益译，上海人民出版社《阿里斯托芬喜剧集》，2020；罗念生译，人民文学出版社《阿里斯托芬喜剧集》，1954；2026-12-28 检索凭证：北京大学医学图书馆馆藏／豆瓣阅读） | 2026-12-28 |
 | Bodies that Matter | Bodies that Matter | 《身体之重》 | boundary | 中译本（朱迪斯·巴特勒《身体之重：论“性别”的话语界限》，李钧鹏译，上海三联书店，2011；2026-12-28 检索凭证：豆瓣读书／百度百科） | 2026-12-28 |
+| benxing | 本性 | 本性（original/inherent nature） | buddhism-chan | SEP “Chan Buddhism”／“Song-Ming Confucianism”（benxing 本性＝original/inherent nature）＋2026-12-28 检索凭证 | 2026-12-28 |
+| bencao | 本草 | 本草（materia medica） | chinese-phil-medicine | SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（bencao 本草＝materia medica）＋2026-12-28 检索凭证 | 2026-12-28 |
+| benjue | 本覺 | 本觉（original enlightenment） | buddhism-chan | SEP “Chan Buddhism”／“Korean Philosophy”（benjue 本覺＝original enlightenment）＋2026-12-28 检索凭证 | 2026-12-28 |
+| benti | 本體 | 本体（substance/root-substance） | chinese-metaphysics | SEP “Metaphysics in Chinese Philosophy”／“The Emotions in Early Chinese Philosophy”（benti 本體）＋2026-12-28 检索凭证 | 2026-12-28 |
+| bian (distinction) | 辨 | 辨（辨别） | chinese-epistemology | 《荀子》与早期中国认识论术语（辨/别），与论辩之“辩”相对，学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| budanzhong | 不但中 | 不但中 | buddhism-tiantai | 天台宗术语（与但中相对），佛光大辞典、《天台四教仪》收录；2026-12-28 检索凭证 | 2026-12-28 |
+| baojing | 保精 | 保精 | chinese-phil-medicine | 道教养生/房中术语（《云笈七籖》、葛洪《抱朴子》），道教大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| biejiao | 別教 | 别教 | buddhism-tiantai | 天台宗化法四教之一（藏通别圆），佛光大辞典与《天台四教仪》；2026-12-28 检索凭证 | 2026-12-28 |
+| biexiang | 別相 | 别相 | korean-philosophy | 华严六相之一（总别同异成坏），佛光大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| bo | 剝 | 剥 | chinese-change | 《周易》六十四卦卦名（第23卦，Bo，Splitting Apart），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| benjuezhenxin | 本覺眞心 | 本觉真心 | korean-buddhism | 朝鲜佛教知讷术语（original enlightenment and true mind）；SEP korean-buddhism 明配 Ch. *benjuezhenxin* 本覺眞心；2026-12-28 检索凭证 | 2026-12-28 |
+| benti quanshi xue | 本體詮釋學 | 本体诠释学 | chinese-epistemology | 成中英创立术语（onto-hermeneutics）；SEP chinese-epistemology 明配 *benti quanshi xue* 本體詮釋學；2026-12-28 检索凭证 | 2026-12-28 |
+| bentilun de jueqing | 本體論的覺情 | 本体论的觉情 | confucianism-modern | 牟宗三哲学术语（ontological moral feelings）；SEP confucianism-modern 明配 *bentilun de jueqing* 本體論的覺情；2026-12-28 检索凭证 | 2026-12-28 |
+| bi (比, Holding Together) | 比 | 比 | chinese-change | 《周易》六十四卦卦名（第8卦，Bi，Holding Together），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| baixing riyong | 百姓日用 | 百姓日用 | song-ming-confucianism | 泰州学派“百姓日用”术语（《周易》“百姓日用而不知”）；SEP song-ming-confucianism 明配 *baixing riyong* 百姓日用；2026-12-28 检索凭证 | 2026-12-28 |
+| baijia | 百家 | 百家 | emotions-chinese | 先秦“诸子百家”之百家（Hundred Schools of Thought）；SEP emotions-chinese 明配 百家；TBX 有 Masters texts 诸子 可参；2026-12-28 检索凭证 | 2026-12-28 |
+| bi (賁, Elegance) | 賁 | 贲 | chinese-change | 《周易》六十四卦卦名（第22卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| ba | 霸 | 霸 | xunzi | 古典政治术语（《荀子·王霸》王霸之辨；SEP Xunzi “tyrant or hegemon (ba 霸)”；2026-12-28 检索凭证） | 2026-12-28 |
+| Übermensch | Übermensch | 超人 | benjamin | 学界通行（尼采《查拉图斯特拉如是说》通行译“超人”）＋2026-12-28 检索凭证 | 2026-12-28 |
 
 ## C
 
@@ -2131,6 +2155,25 @@
 | Christianity or Europe / Die Christenheit oder Europa | Die Christenheit oder Europa | 《基督世界或欧洲》（亦译《基督教或欧洲》） | novalis | 中译本（诺瓦利斯《基督世界或欧洲》，林克译，收于《夜颂中的革命和宗教：诺瓦利斯选集卷一》，华夏出版社，2007；2026-12-28 检索凭证：豆瓣读书／百度百科） | 2026-12-28 |
 | Confucius Sinarum Philosophus | Confucius Sinarum Philosophus | 《中国哲学家孔夫子》 | comparphil-chiwes | 中译本（柏应理等著，梅谦立、张西平主编《中国哲学家孔夫子》，大象出版社，2021，四卷本；2026-12-28 检索凭证：中华读书报 2021-07-14／《国际汉学》2021 年第 2 期） | 2026-12-28 |
 | Climate and Culture / Fūdo / 風土 | 風土 | 《风土》 | watsuji-tetsuro | 中译本（和辻哲郎《风土》，陈力卫译，商务印书馆，2006／2020；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
+| ci (expression) | 辭 | 辞（expressions/statements；墨辩） | mohist-canons | SEP “Mohist Canons”（ci 辭＝expressions/statements）＋2026-12-28 检索凭证 | 2026-12-28 |
+| ci (kindness) | 慈 | 慈（kindness/compassion） | chinese-mind | SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Confucius”（ci 慈＝compassion/loving kindness）＋2026-12-28 检索凭证 | 2026-12-28 |
+| chang (constancy) | 常 | 常（constancy；恒常） | chinese-epistemology | SEP “Xunzi”／“Translating and Interpreting Chinese Philosophy”（chang 常＝constant/constancy）＋2026-12-28 检索凭证 | 2026-12-28 |
+| ceyin | 惻隱 | 恻隐（pity/compassion；四端之一） | confucius | SEP “Confucius”／“The Emotions in Early Chinese Philosophy”（ceyin 惻隱＝pity and compassion）＋2026-12-28 检索凭证 | 2026-12-28 |
+| cirang | 辭讓 | 辞让 | chinese-mind | 《孟子·公孙丑上》四端之一（辞让之心），学界通行译 deference and yielding；2026-12-28 检索凭证 | 2026-12-28 |
+| chamgu | 參句 | 参句 | korean-buddhism | 韩国看话禅术语（ch’amgu/canju，参究语句），Buswell 译本与韩文论文；2026-12-28 检索凭证 | 2026-12-28 |
+| chamui | 參意 | 参意 | korean-buddhism | 韩国看话禅术语（ch’amŭi/canyi，参究意旨），Buswell 译本与韩文论文；2026-12-28 检索凭证 | 2026-12-28 |
+| changzhi | 常知 | 常知 | song-ming-confucianism | 程颐“真知／常知”之分；李瑞全《论德性之知与见闻之知之实践意义》（鹅湖学志 64 期，2020）；2026-12-28 检索凭证 | 2026-12-28 |
+| ceyin zhi xin | 惻隱之心 | 恻隐之心 | chinese-mind | 《孟子·公孙丑上》“恻隐之心，仁之端也”；ctext.org；2026-12-28 检索凭证 | 2026-12-28 |
+| cheng xin | 成心 | 成心 | chinese-mind | 学界通行（《庄子》术语）；SEP chinese-mind 明配 *cheng xin* 成心；2026-12-28 检索凭证 | 2026-12-28 |
+| chengxiang | 成相 | 成相 | korean-philosophy | 华严六相（总别同异成坏）之一，佛光大辞典收录；SEP korean-philosophy 明配 *sŏngsang* 成相；2026-12-28 检索凭证 | 2026-12-28 |
+| cai (capacity) | 材 | 材（才能） | mohist-canons | 《墨子》术语（capacity or resource）；SEP mohist-canons 明配 *cái* 材；2026-12-28 检索凭证 | 2026-12-28 |
+| Chikchŏp silsŭp(直接實習) | 直接實習 | 直接实习 | korean-philosophy | 朝鲜佛教“直接实习”术语（direct practice）；SEP korean-philosophy 明配 *Chikchŏp silsŭp* 直接實習；2026-12-28 检索凭证 | 2026-12-28 |
+| couli | 腠理 | 腠理 | analysis | 中医通行术语（《黄帝内经·素问·皮部论》“开腠理”；中医基础理论腠理为皮肤肌肉纹理与玄府；2026-12-28 检索凭证） | 2026-12-28 |
+| chiki(至氣) | 至氣 | 至气 | korean-philosophy | 韩国民族文化大百科“지기(至氣)”（天道教至气一元论；崔济愚；2026-12-28 检索凭证） | 2026-12-28 |
+| cui | 萃 | 萃 | chinese-change | 《周易》六十四卦卦名（第45卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| chao jingyan | 超經驗 | 超经验 | confucianism-modern | 徐复观用语（SEP Modern Confucianism：supra-empirical chao jingyan 超經驗，引 Xu 1963；2026-12-28 检索凭证） | 2026-12-28 |
+| chŏngjwa chonsim(靜坐存心) | 靜坐存心 | 静坐存心 | korean-confucianism | SEP Korean Confucianism “quiet-sitting … chŏngjwa chonsim (靜坐存心)”（引 Palais 1996: 181）；2026-12-28 检索凭证 | 2026-12-28 |
+| Chosŏn Neo-Confucianism | Chosŏn Neo-Confucianism | 朝鲜性理学 | korean-confucianism | 学界通行（李学堂《朝鲜朝中期的阳明学辨——以退溪、西厓、栗谷为中心的讨论》，《中国哲学史》2022 年第 6 期；陈来《近世东亚儒学研究》；Acta Koreana 论文用 Chosŏn Sŏngnihak／朝鮮性理學）；2026-12-28 检索凭证 | 2026-12-28 |
 
 ## D
 
@@ -2706,6 +2749,29 @@
 | De primo principio | De primo principio | 《论第一原理》 | duns-scotus | 中译本（约翰·邓斯·司各脱《论第一原理》，王路译，商务印书馆，2017 初版／2019、2024 重印；2026-12-28 检索凭证：商务印书馆 cp.com.cn／CiNii／北京大学医学图书馆馆藏／豆瓣读书） | 2026-12-28 |
 | Demonstratives | Demonstratives | 《指示词》 | indexicals | 学界通行汉译（大卫·卡普兰《指示词》；夏年喜《指示词逻辑——从卡普兰的 LD 到勒杜列斯库的 LI》，《哲学动态》2016 年第 2 期作《指示词》；2026-12-28 检索凭证：哲学中国网） | 2026-12-28 |
 | Dissertation on the Passions | A Dissertation on the Passions | 《论情感》 | emotions-17th18th.LD8Hume | 学界通行汉译（休谟 1757 年《论情感》；周晓亮《休谟哲学著作的写作和出版概况》称 Dissertation on the Passions 为《论情感》；2026-12-28 检索凭证：三民網路書店书目页） | 2026-12-28 |
+| dui | 兌 | 兑（Dui hexagram；兑卦） | chinese-change | SEP “Chinese Philosophy of Change (Yijing)”附录（Dui 兌，Joy）＋2026-12-28 检索凭证 | 2026-12-28 |
+| dexing zhizhi | 德性之知 | 德性之知（knowledge of the virtuous nature） | confucianism-modern | SEP “Song-Ming Confucianism”／“Modern Confucianism”（dexing zhi zhi 德性之知）＋2026-12-28 检索凭证 | 2026-12-28 |
+| dang (fitting) | 當 | 当（fitting/hitting；墨辩） | mohist-canons | SEP “Mohist Canons”／“Zhuangzi”（dang 當＝fits/hits）＋2026-12-28 检索凭证 | 2026-12-28 |
+| daoxin | 道心 | 道心 | chinese-change | 《尚书·大禹谟》道心惟微，宋明理学核心术语，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| danzhong | 但中 | 但中 | buddhism-tiantai | 天台宗术语（与不但中相对），佛光大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| datong | 大同 | 大同 | confucian-gender | 《礼记·礼运》“大道之行也……是谓大同”（ctext.org）；学界通行（Great Harmony）；2026-12-28 检索凭证 | 2026-12-28 |
+| dazhuang | 大壯 | 大壮 | chinese-change | 卦名（《周易》第34卦 Dazhuang 大壮，Great Strength）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| daci | 大慈 | 大慈 | song-ming-confucianism | 《大智度论》卷27〈大慈大悲义〉；印顺《大智度论讲义》；2026-12-28 检索凭证 | 2026-12-28 |
+| dayou | 大有 | 大有 | chinese-change | 卦名（《周易》第14卦 Dayou 大有，Great Holdings）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| daxu | 大畜 | 大畜 | chinese-change | 卦名（《周易》第26卦 Daxu 大畜，Great Domestication）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| dayan zhi shu | 大衍之數 | 大衍之数 | chinese-change | 《周易·系辞传》“大衍之数五十”；《汉书·律历志》引；ctext.org；2026-12-28 检索凭证 | 2026-12-28 |
+| daguo | 大過 | 大过 | chinese-change | 卦名（《周易》第28卦 Daguo 大过，Major Superiority）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| dingli | 定力 | 定力 | japanese-zen | 《大智度论》卷27“定力”；印顺《大智度论讲义》；2026-12-28 检索凭证 | 2026-12-28 |
+| dingxing | 定性 | 定性 | chinese-epistemology | 程颢《定性书》（《答横渠张子厚先生书》）；《宋元学案》卷十三；台大中文学报《〈定性书〉在中国思想史上的意义》；2026-12-28 检索凭证 | 2026-12-28 |
+| di | 帝 | 帝 | confucius | 商周至上神（High God；《诗经》《尚书》“上帝”）；《辞源》“上帝”条；2026-12-28 检索凭证 | 2026-12-28 |
+| dexing | 德性 | 德性 | confucianism-modern | 张载“德性之知”（《正蒙·大心》）；杨少涵《张载“德性所知”正解》（中国社会科学网 2023）；2026-12-28 检索凭证；与 aretê“德性”同形异语分列 | 2026-12-28 |
+| Donglin Academy | 東林書院 | 东林书院 | chinese-epistemology | 宋代书院名、晚明东林学派讲学地；SEP chinese-epistemology 明配 *Donglin shuyuan* 東林書院；TBX 有 jixia academy 稷下学宫 体例；2026-12-28 检索凭证 | 2026-12-28 |
+| denglu | 燈錄 | 灯录 | buddhism-chan | 禅宗“灯录”文体术语（lamp records）；SEP buddhism-chan 明配 *denglu* 燈錄；2026-12-28 检索凭证 | 2026-12-28 |
+| dangdai xin ruxue | 當代新儒學 | 当代新儒学 | confucianism-modern | 学界通行（当代新儒学/Contemporary New Confucianism）；SEP confucianism-modern 明配 *dangdai xin ruxue* 當代新儒學；2026-12-28 检索凭证 | 2026-12-28 |
+| dun | 遯 | 遯 | chinese-change | 《周易》六十四卦卦名（第33卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| dharmadhātu | धर्मधातु | 法界 | buddhism-chan | 佛学通行（华严“法界”；《佛光大辞典》dharmadhātu 法界；DILA）＋2026-12-28 检索凭证 | 2026-12-28 |
+| dhyāna | ध्यान | 禅那（静虑） | buddhism-chan | 佛学大辞典（丁福保：dhyāna 译“思惟修”“静虑”，又作“禅那”）；复旦大学文史研究院《禅那的语义与语意》＋2026-12-28 检索凭证 | 2026-12-28 |
+| dhātu | धातु | 界（十八界） | abhidharma | 《俱舍论》梵汉对勘（玄奘译“十八界”，dhātu＝界）；张瑞良《蕴处界三概念之分析研究》＋2026-12-28 检索凭证 | 2026-12-28 |
 
 ## E
 
@@ -3309,6 +3375,8 @@
 | Exodus | Exodus | 《出埃及记》 | abraham-daud | 中文圣经通行译名（和合本《出埃及记》；思高本作《出谷纪》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录） | 2026-12-28 |
 | Experience and Judgment | Erfahrung und Urteil | 《经验与判断》 | analysis | 中译本（埃德蒙德·胡塞尔《经验与判断——逻辑谱系学研究》，邓晓芒、张廷国译，生活·读书·新知三联书店，1999；另李幼蒸译，中国人民大学出版社，2019；2026-12-28 检索凭证：北京大学医学图书馆馆藏／CiNii／百度百科） | 2026-12-28 |
 | Ezekiel | Ezekiel | 《以西结书》 | abelard | 中文圣经通行译名（和合本《以西结书》；思高本作《厄则克耳》；2026-12-28 检索凭证：中文维基百科《和合本圣经》卷名表／圣经和合本目录） | 2026-12-28 |
+| encyclopédiste | encyclopédiste | 百科全书派成员 | citizenship | 教育部《重编国语辞典修订本》“百科全书派”；维基百科“百科全书派”；法语 encyclopédiste 指《百科全书》编纂者＋2026-12-28 检索凭证 | 2026-12-28 |
+| Encyclopédistes | Encyclopédistes | 百科全书派 | carnap | 教育部《重编国语辞典修订本》“百科全书派”；维基百科“百科全书派”；《中国大百科全书》相关条目＋2026-12-28 检索凭证 | 2026-12-28 |
 
 ## F
 
@@ -3624,6 +3692,17 @@
 | Formal and Transcendental Logic | Formale und transzendentale Logik | 《形式逻辑和先验逻辑》 | gasset | 中译本（胡塞尔《形式逻辑和先验逻辑》，李幼蒸译，中国人民大学出版社，2012；2026-12-28 检索凭证：中国人民大学出版社／北京大学医学图书馆馆藏） | 2026-12-28 |
 | Fragen der Ethik | Fragen der Ethik | 《伦理学问题》 | schlick | 中译本（石里克《伦理学问题》，张国珍、赵又春译，商务印书馆，1997；孙美堂译，华夏出版社，2001；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏） | 2026-12-28 |
 | Fact Fiction and Forecast | Fact, Fiction, and Forecast | 《事实、虚构和预测》 | decision-theory-descriptive | 中译本（纳尔逊·古德曼《事实、虚构和预测》，刘华杰译，商务印书馆，2007 初版／2010 汉译世界学术名著丛书／2011；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
+| fenli | 分理 | 分理（principle of analysis/pattern of differentiation；戴震） | analysis | SEP “Analysis”（Dai Zhen fēnlǐ 分理）＋2026-12-28 检索凭证 | 2026-12-28 |
+| fangzhong | 房中 | 房中（sexual arts/bedchamber practices） | chinese-phil-medicine | SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（fang zhong 房中＝sexual arts）＋2026-12-28 检索凭证 | 2026-12-28 |
+| fenxi | 分析 | 分析（analysis；戴震） | analysis | SEP “Analysis”（Dai Zhen fēnxī 分析一节）＋2026-12-28 检索凭证 | 2026-12-28 |
+| fengjian | 封建 | 封建 | song-ming-confucianism | 中华思想文化术语传播工程（chinesethought.cn shuyu_id=2146）；冯天瑜《“封建”考论》；2026-12-28 检索凭证 | 2026-12-28 |
+| fu | 復 | 复 | chinese-change | 卦名（《周易》第24卦 Fu 复，Return）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| fuxing | 復性 | 复性 | chinese-epistemology | 李翱《复性书》；《宋代新儒教哲学述论》（哲学中国网）；2026-12-28 检索凭证 | 2026-12-28 |
+| fang shu | 方術 | 方术 | chinese-phil-science | 《后汉书·方术列传》等“方术”传统；SEP chinese-phil-science 明配 *fang shu* 方術；TBX 有 fang ji 方技、fang shi 方士 可参；2026-12-28 检索凭证 | 2026-12-28 |
+| faming | 發明 | 发明 | chinese-epistemology | 中国认识论“发现与发明”对举之“发明”（invention）；SEP chinese-epistemology 明配 *faming* 發明；2026-12-28 检索凭证 | 2026-12-28 |
+| feng | 豐 | 丰 | chinese-change | 《周易》六十四卦卦名（第55卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| feng shui | 風水 | 风水 | chinese-phil-science | 故宫博物院“风水堪舆”条（引《辞海》、郭璞《葬书》）；Getty AAT “fengshui”；2026-12-28 检索凭证 | 2026-12-28 |
+| fatwā | فتوى | 法特瓦（教令） | al-ghazali | 伊斯兰教法术语通行译名（Cambridge English-Chinese Dictionary 作“裁决，决断”；Wiktionary“法特瓦”；WordReference“伊斯兰教教令”）；2026-12-28 检索凭证：dictionary.cambridge.org／en.wiktionary.org | 2026-12-28 |
 
 ## G
 
@@ -3878,6 +3957,17 @@
 | Grundgesetze der Arithmetik / Basic Laws of Arithmetic / Grundgesetze | Grundgesetze der Arithmetik | 《算术的基本规律》（亦作“算术的基本法则”） | analysis | 学界通行汉译（弗雷格著作；王路译《算术基础》译者序与商务印书馆《弗雷格哲学论著选辑》作《算术的基本规律》／《算术的基本法则》；2026-12-28 检索凭证） | 2026-12-28 |
 | Golden Garland of Eloquence / Legs bshad gser phreng | Legs bshad gser phreng | 《善说金鬘》（通称《金鬘疏》） | tsongkhapa | 学界通行汉译（宗喀巴《般若波罗蜜多口诀现观庄严论及释广解·善说金鬘》，简称《金鬘疏》；释如石《宗喀巴〈现观庄严论金鬘疏〉“教授修行及诸谛”释义》，《中华佛学学报》；2026-12-28 检索凭证：Journal of Chinese Buddhist Studies 官网） | 2026-12-28 |
 | Gruppentheorie und Quantenmechanik | Gruppentheorie und Quantenmechanik | 《群论与量子力学》 | weyl | 中译本（赫尔曼·外尔《群论与量子力学》，涂泓译，高等教育出版社，2022，世界数学精品译丛；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网） | 2026-12-28 |
+| gong (impartiality) | 公 | 公（impartiality/public；与私对举） | chinese-legalism | SEP “Legalism in Chinese Philosophy”（gong 公＝impartiality, vs si 私）＋2026-12-28 检索凭证 | 2026-12-28 |
+| gen | 艮 | 艮 | chinese-change | 《周易》六十四卦卦名（第52卦，Gen，Keeping Still／Mountain），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| gongming | 共名 | 共名 | mohist-canons | 《荀子·正名》共名（与别名相对），学界通行译 general terms／collective names；2026-12-28 检索凭证 | 2026-12-28 |
+| guai | 夬 | 夬 | chinese-change | 卦名（《周易》第43卦 Guai 夬，Resolution）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| gou | 姤 | 姤 | chinese-change | 卦名（《周易》第44卦 Gou 姤，Encounter）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| gantong | 感通 | 感通 | confucianism-modern | 林维杰《当代新儒家的感通论》（《鹅湖学志》59期，2017）；唐君毅《生命存在与心灵境界》；2026-12-28 检索凭证 | 2026-12-28 |
+| guimei | 歸妹 | 归妹 | chinese-change | 《周易》六十四卦卦名（第54卦，Guimei，Marrying Maid），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| gu | 蠱 | 蛊 | chinese-change | 《周易》六十四卦卦名（第18卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| guanxin | 觀心 | 观心 | buddhism-tiantai | 天台宗术语（SEP Tiantai Buddhism “觀心 guanxin”；刘贵杰《天台宗的观心论》，《哲学与文化》2003；2026-12-28 检索凭证） | 2026-12-28 |
+| guanwu | 觀物 | 观物 | chinese-epistemology | 邵雍哲学核心范畴（《浅析邵雍“观物”思想》，兰州大学 2018；中华思想文化术语“以物观物”；2026-12-28 检索凭证） | 2026-12-28 |
+| gonsen(言詮) | 言詮 | 言诠 | japanese-zen | 禅宗公案术语（白隐公案分类“法身・机关・言诠・难透”；Miura & Sasaki, The Zen Koan (1965) “gonsen koans”；2026-12-28 检索凭证） | 2026-12-28 |
 
 ## H
 
@@ -4178,6 +4268,18 @@
 | Histoire de la folie à l’âge classique / History of Madness | Histoire de la folie à l’âge classique | 《古典时代疯狂史》 | derrida | 中译本（福柯《古典时代疯狂史》，林志明译，生活·读书·新知三联书店，2005；2026-12-28 检索凭证：豆瓣读书／北大医学图书馆馆藏） | 2026-12-28 |
 | Humanism and Terror | Humanisme et terreur | 《人道主义与恐怖》 | merleau-ponty | 中译本（莫里斯·梅洛-庞蒂《人道主义与恐怖》，郑琪译，商务印书馆，2021，梅洛-庞蒂文集第 3 卷；2026-12-28 检索凭证：豆瓣读书／对外经济贸易大学图书馆馆藏） | 2026-12-28 |
 | Hundred Years of Philosophy | A Hundred Years of Philosophy | 《哲学百年》 | analysis | 中译本（约翰·巴斯摩尔《哲学百年 新近哲学家》，洪汉鼎、陈波、孙祖培译，商务印书馆，1996；2026-12-28 检索凭证：读书网／陕西师范大学医学与文明研究院书目） | 2026-12-28 |
+| he (matching) | 合 | 合（matching/combining；墨辩） | mohist-canons | SEP “Mohist Canons”／“Zhuangzi”（he 合＝matching/combine）＋2026-12-28 检索凭证 | 2026-12-28 |
+| hobal | 互發 | 互发（alternate issuance；韩国性理学） | korean-confucianism | SEP “Korean Confucianism”／“Korean Philosophy”（hobal 互發＝alternate issuance）＋2026-12-28 检索凭证 | 2026-12-28 |
+| huaxing | 化性 | 化性 | xunzi | 《荀子·性恶》化性起伪，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| huafa sijiao | 化法四教 | 化法四教 | buddhism-tiantai | 天台宗藏通别圆四教，《天台四教仪》与佛光大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| houqi mojia | 後期墨家 | 后期墨家 | chinese-epistemology | 孙中原《〈墨经〉与中国科学》（中国人民大学哲学院，2025）；《墨子》墨辩六篇；2026-12-28 检索凭证 | 2026-12-28 |
+| heng | 恆 | 恒 | chinese-change | 卦名（《周易》第32卦 Heng 恒，Perseverance）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| hongaku | 本覚 | 本觉 | japanese-zen | 日本天台本觉思想术语（original enlightenment）；SEP japanese-zen 明配 *hongaku* 本覚；TBX 有 hongaku hosshin 本觉法身 可参；2026-12-28 检索凭证 | 2026-12-28 |
+| huan | 渙 | 涣 | chinese-change | 《周易》六十四卦卦名（第59卦，Huan，Dispersion），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| hwadu(話頭) | 話頭 | 话头 | korean-philosophy | 韩国民族文化大百科“화두(話頭)”；韩国曹溪宗《Intro to Ganhwa Seon》；2026-12-28 检索凭证 | 2026-12-28 |
+| hun | 魂 | 魂 | chinese-mind | 《左传·昭公七年》“阳曰魂”及孔颖达正义“附气之神为魂”；《汉学研究》2015 魂魄研究；2026-12-28 检索凭证 | 2026-12-28 |
+| huangbai | — | 黄白 | chinese-phil-medicine | 《抱朴子内篇·黄白》“黄者，金也；白者，银也”；ctext.org/baopuzi/huang-bai；2026-12-28 检索凭证 | 2026-12-28 |
+| hadēs | ᾅδης | 哈得斯（冥界） | scottus-eriugena | LSJ《希腊英语大词典》ᾅδης 条（哈得士／阴间）；SEP“John Scottus Eriugena”引《Periphyseon》V.955a 以 ᾅδης 为希腊语“地狱”；2026-12-28 检索凭证（lsj.gr、plato.stanford.edu） | 2026-12-28 |
 
 ## I
 
@@ -4716,6 +4818,9 @@
 | Introduction to Metaphysics | Einführung in die Metaphysik | 《形而上学导论》 | analysis | 中译本（海德格尔《形而上学导论》，熊伟、王庆节译，商务印书馆，1996；王庆节新译本，商务印书馆，2015；2026-12-28 检索凭证：四川师范大学图书馆／北京大学医学图书馆） | 2026-12-28 |
 | Inferno | Inferno | 《地狱篇》 | abstract-objects | 中译本（但丁《神曲·地狱篇》，田德望译，人民文学出版社，1990 初版／1997／2018 名著名译丛书；2026-12-28 检索凭证：豆瓣读书／北京大学医学图书馆馆藏） | 2026-12-28 |
 | Ivanhoe | Ivanhoe | 《艾凡赫》 | church.supplementC | 中译本（沃尔特·司各特《艾凡赫》，刘尊棋、章益译，人民文学出版社，1978 初版／2004 名著名译插图本；另有王天明译，译林出版社，2004；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中文维基百科／读书网） | 2026-12-28 |
+| itong(理通) | 理通 | 理通 | korean-philosophy | 朝鲜性理学“理通”（Principle pervades；与气局对举）；SEP korean-philosophy 明配 *itong* 理通；2026-12-28 检索凭证 | 2026-12-28 |
+| it’ong kiguk(理通氣局) | 理通氣局 | 理通气局 | korean-confucianism | 朝鲜性理学（栗谷）术语；SEP korean-confucianism 明配 *it’ong kiguk* 理通氣局；2026-12-28 检索凭证 | 2026-12-28 |
+| imām | إمام | 伊玛目 | abu-bakr-al-razi | 伊斯兰研究通行音译（宗教领袖／伊玛目；《中国伊斯兰百科全书》）＋2026-12-28 检索凭证 | 2026-12-28 |
 
 ## J
 
@@ -4801,6 +4906,25 @@
 | jixia academy | jixia academy | 稷下学宫 | chinese-phil-science | 原文“Jixia Academy”，汉语专名回译 | 2026-12-10 |
 | Jerusalem (Mendelssohn) | Jerusalem, oder über religiöse Macht und Judentum | 《耶路撒冷：论宗教权利与犹太教》 | aesthetics-18th-german | 中译本（摩西·门德尔松《耶路撒冷：论宗教权利与犹太教》，刘新利译，山东大学出版社，2007，汉译犹太文化名著丛书；2026-12-28 检索凭证：豆瓣读书／孔夫子旧书网） | 2026-12-28 |
 | Journal des Savants | Journal des Savants | 《学者杂志》 | diderot.bio | 学界通行汉译（《学者杂志》，中文维基百科“学者杂志”条；《中国大百科全书》第三版网络版程钊《数学期刊》引；2026-12-28 检索凭证） | 2026-12-28 |
+| ju (presenting) | 舉 | 举（presenting；墨辩） | mohist-canons | SEP “Mohist Canons”／“Zhuangzi”（ju 舉＝presenting/picking out）＋2026-12-28 检索凭证 | 2026-12-28 |
+| jing (tranquility) | 靜 | 静（tranquility/stillness） | chinese-mind | SEP “Xunzi”／“Song-Ming Confucianism”（jing 靜＝tranquility）＋2026-12-28 检索凭证 | 2026-12-28 |
+| jian (inclusion) | 兼 | 兼（inclusive whole；与体对举） | mohist-canons | SEP “Mohist Canons”（jian 兼＝included within a single whole vs ti 體）＋2026-12-28 检索凭证 | 2026-12-28 |
+| juyun | 居運 | 居运（residence and migration；墨辩分类标准） | mohist-canons | SEP “Mohist Canons”（jū yùn 居運，区分事物标准之一）＋2026-12-28 检索凭证 | 2026-12-28 |
+| jingfang | 經方 | 经方 | chinese-phil-medicine | 《汉书·艺文志·方技略》分类（医经、经方、房中、神仙），学界通行译 classical recipes；2026-12-28 检索凭证 | 2026-12-28 |
+| jing (hexagram) | 井 | 井 | chinese-change | 《周易》六十四卦卦名（第48卦，Jing，The Well），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| jia (provisional positing) | 假 | 假（假谛） | buddhism-tiantai | 天台宗三谛之假谛（空假中），佛光大辞典与学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| jiaren | 家人 | 家人 | chinese-change | 卦名（《周易》第37卦 Jiaren 家人，The Family）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| ji | 幾 | 几 | chinese-epistemology | 《周易·系辞》“几者动之微”；周敦颐《通书》“诚无为，几善恶”；陈立胜文（复旦学报 2016）；2026-12-28 检索凭证 | 2026-12-28 |
+| jiaohua | 教化 | 教化 | chinese-legalism | 儒家/法家“教化”概念（educational transformation）；SEP chinese-legalism 明配 *jiaohua* 教化；TBX Bildung 条注“教化”同形异概念；2026-12-28 检索凭证 | 2026-12-28 |
+| jin | 晉 | 晋 | chinese-change | 《周易》六十四卦卦名（第35卦，Jin，Advance），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| jian (漸, Gradual Advance) | 漸 | 渐 | chinese-change | 《周易》六十四卦卦名（第53卦，Jian，Gradual Advance），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| jiaguwen | 甲骨文 | 甲骨文 | emotions-chinese | 商代甲骨文字（oracle bone inscriptions）；SEP emotions-chinese 明配 甲骨文 *jiaguwen*；2026-12-28 检索凭证 | 2026-12-28 |
+| jie (Control) | 節 | 节 | chinese-change | 《周易》六十四卦卦名（第60卦；原文 en/c/chinese-change.appendix.md 显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| jingshuang | 精爽 | 精爽 | dai-zhen | 戴震哲学术语（《原善》“心之精爽以知”；SEP Dai Zhen 条目 jingshuang 精爽；2026-12-28 检索凭证） | 2026-12-28 |
+| jie (Release) | 解 | 解 | chinese-change | 《周易》六十四卦卦名（第40卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| jian (蹇, Adversity) | 蹇 | 蹇 | chinese-change | 《周易》六十四卦卦名（第39卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| junxian | 郡縣 | 郡县 | song-ming-confucianism | 中华思想文化术语传播工程“郡县”（jùnxiàn）；2026-12-28 检索凭证 | 2026-12-28 |
+| jindan | 金丹 | 金丹 | chinese-phil-medicine | 道教炼丹术语（《抱朴子内篇·金丹》；ctext.org/baopuzi；Baopuzi glossary “jindan/golden elixir”；2026-12-28 检索凭证） | 2026-12-28 |
 
 ## K
 
@@ -4956,6 +5080,17 @@
 | kantian constructivism | kantian constructivism | 康德式建构主义 | constructivism-metaethics | 学界通行（Rawls 1980 杜威讲座）；原文见 constructivism-metaethics:17；候选池误标 person | 2026-12-10 |
 | knowledge closure | knowledge closure | 知识闭合 | closure-epistemic | 学界通行（认识论；knowledge closure／closure principle）；首见 closure-epistemic | 2026-12-10 |
 | Kritische Wälder / Groves of Criticism | Kritische Wälder | 《批评之林》 | aesthetics-18th-german | 中译节选／通行汉译（赫尔德《批评之林》，田德望译，载《古典文艺理论译丛》第六册，人民文学出版社，1963；中国外国文学网《古典文艺理论译丛》源流考；2026-12-28 检索凭证） | 2026-12-28 |
+| kuangju | 狂舉 | 狂举（wild presenting；墨辩） | mohist-canons | SEP “Mohist Canons”／“Zhuangzi”（kuangju 狂舉＝wild presenting）＋2026-12-28 检索凭证 | 2026-12-28 |
+| keji | 克己 | 克己 | song-ming-confucianism | 《论语·颜渊》克己复礼为仁，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| kun (hexagram) | 困 | 困 | chinese-change | 卦名（《周易》第47卦 Kun 困，Impasse）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例（kun 坤／qian 乾／jiji 既济）；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| kan | 坎 | 坎 | chinese-change | 八卦之一（坎☵，Kan）；《周易·说卦》；与 TBX 卦名体例（kun 坤／qian 乾）一致；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| kihwa(氣化) | 氣化 | 气化 | korean-philosophy | 朝鲜性理学“气化”术语（transformation of Vital Force）；SEP korean-philosophy 明配 *kihwa* 氣化；2026-12-28 检索凭证 | 2026-12-28 |
+| kibal isŭng(氣發理乘) | 氣發理乘 | 气发理乘 | korean-confucianism | 朝鲜性理学四端七情论术语（ki issues and i rides along）；SEP korean-confucianism 明配 *kibal isŭng* 氣發理乘；2026-12-28 检索凭证 | 2026-12-28 |
+| kui | 睽 | 睽 | chinese-change | 《周易》六十四卦卦名（第38卦，Kui，Contrariety），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| kaiquan xianshi | 開權顯實 | 开权显实 | buddhism-tiantai | 天台宗／《法华经》术语（《法华玄义》《法华文句》；陈英善《从“开权显实”论法华之妙》，《中华佛学学报》14；2026-12-28 检索凭证） | 2026-12-28 |
+| König’s lemma | König’s lemma | 柯尼格引理（亦作“柯尼希引理”） | goedel | 维基百科“柯尼格引理”；changkun《选择公理》第13章“Kőnig 引理”；《英汉数学词汇》lemma 引理＋2026-12-28 检索凭证 | 2026-12-28 |
+| kritêrion | κριτήριον | 标准（判准） | cyrenaics | 希腊语 κριτήριον 义为“标准、判准、试金石”（LSJ κριτήριον 条）；塞克斯都《皮浪主义纲要》讨论“真理标准”；2026-12-28 检索凭证：LSJ／SEP Sextus Empiricus 条 | 2026-12-28 |
+| kṣānti | क्षान्ति | 忍辱（羼提） | ethics-indian-buddhism | 汉传佛教六波罗蜜通行译名“忍辱”（音译羼提）；《佛光大辞典》“波罗蜜”条、DILA 佛学辞典“忍辱（梵 kṣānti）”条；2026-12-28 检索凭证：佛光大辞典／DILA | 2026-12-28 |
 
 ## L
 
@@ -5294,6 +5429,33 @@
 | Letter concerning Enthusiasm | A Letter Concerning Enthusiasm | 《论宗教狂热》（亦译《论狂热，给×××勋爵的一封信》） | shaftesbury | 中译本（沙夫茨伯里《人、风俗、意见与时代之特征：沙夫茨伯里选集》，李斯译，武汉大学出版社，2010，作《论宗教狂热》；《论人、风俗、舆论和时代的特征》，董志刚译，上海三联书店，2018，作“论狂热，给×××勋爵的一封信”；2026-12-28 检索凭证：豆瓣读书／暨南大学图书馆馆藏） | 2026-12-28 |
 | Lucinde | Lucinde | 《卢琴德》 | august-rehberg | 中译本（弗里德里希·施莱格尔《卢琴德：一部小说》，张红军、罗晓军译，华夏出版社，2024；2026-12-28 检索凭证：中国外国文学网新书讯／北京大学医学图书馆馆藏） | 2026-12-28 |
 | Light on Suggestion | Dhvanyāloka | 《韵光》 | literal-nonliteral-india | 中译本（欢增《韵光》，黄宝生译，收入《梵语诗学论著汇编》，昆仑出版社，2008／增订本，中国社会科学出版社，2019；2026-12-28 检索凭证：豆瓣读书／北京大学东方文学研究中心） | 2026-12-28 |
+| lei | 類 | 类（kinds/classes；墨辩） | analysis | SEP “Mohist Canons”（lèi 類＝kinds/classes）／“Analysis”＋2026-12-28 检索凭证 | 2026-12-28 |
+| liangzhi | 良知 | 良知（innate moral knowledge；王阳明） | chinese-epistemology | SEP “Epistemology in Chinese Philosophy”／“Song-Ming Confucianism”（liangzhi 良知＝innate knowledge）＋2026-12-28 检索凭证 | 2026-12-28 |
+| lienü | 列女 | 列女（exemplary women；贤良女性） | confucian-gender | 学界通行（刘向《列女传》研究；Anne Behnke Kinney, Exemplary Women of Early China）＋2026-12-28 检索凭证 | 2026-12-28 |
+| lihai | 利害 | 利害（benefit and harm） | chinese-mind | SEP “Mohist Canons”／“Zhuangzi”（li hai 利害＝benefit-harm）＋2026-12-28 检索凭证 | 2026-12-28 |
+| lü (deliberation) | 慮 | 虑（deliberation/forethought） | chinese-mind | SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Mohist Canons”（lv 慮＝deliberation）＋2026-12-28 检索凭证 | 2026-12-28 |
+| li yi fen shu | 理一分殊 | 理一分殊（li is one but distinguished as many） | chinese-metaphysics | SEP “Metaphysics in Chinese Philosophy”／“Korean Philosophy”（li yi fen shu 理一分殊）＋2026-12-28 检索凭证 | 2026-12-28 |
+| luoji | 邏輯 | 逻辑 | analysis | logic 通行汉译（章士钊等确立，1949年后成为定名），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| liangshu | 量數 | 量数 | mohist-canons | 《墨子》后期墨家类别判准（NO2），学界通行译 amount and number；2026-12-28 检索凭证 | 2026-12-28 |
+| li (hexagram) | 離 | 离 | chinese-change | 《周易》六十四卦卦名（第30卦，Li，The Clinging／Fire），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| lunlie | 倫列 | 伦列 | mohist-canons | 《墨子》后期墨家术语（EC9/EC10），学界通行译 relation ranking；2026-12-28 检索凭证 | 2026-12-28 |
+| liangxing | 兩行 | 两行 | daoism | 《庄子·齐物论》两行，学界通行（台湾期刊专论）；2026-12-28 检索凭证 | 2026-12-28 |
+| lü (履, Treading) | 履 | 履 | chinese-change | 卦名（《周易》第10卦 Lü 履，Treading）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| lülü | 律呂 | 律吕 | chinese-phil-science | 《通典·乐三》“十二律”；《五行大义》第十五论律吕；ctext.org；2026-12-28 检索凭证 | 2026-12-28 |
+| lü (旅, Wanderer) | 旅 | 旅 | chinese-change | 《周易》六十四卦卦名（第56卦，Lü，The Wanderer），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| li fa | 歷法 | 历法 | chinese-phil-science | 中国古代数理天文学“历法”（mathematical astronomy）；SEP chinese-phil-science 明配 *li fa* 歷法；2026-12-28 检索凭证 | 2026-12-28 |
+| li pu | 歷譜 | 历谱 | chinese-phil-science | 《汉书·艺文志》数术类“历谱”；SEP chinese-phil-science 明配 Calendars and Chronologies（*li pu* 歷譜）；2026-12-28 检索凭证 | 2026-12-28 |
+| lishi wuai fajie | 理事無礙法界 | 理事无碍法界 | buddhism-chan | 华严四法界之一（realm of mutual non-obstruction of li and shi）；SEP buddhism-chan 明配 理事無礙法界；TBX 有 shishi wu’ai 事事無礙 可参；2026-12-28 检索凭证 | 2026-12-28 |
+| lixing zhi jiagou biaoxian | 理性之架構表現 | 理性之架构表现 | chinese-epistemology | 牟宗三术语（constructive or extensive）；SEP chinese-epistemology 明配 *lixingzhijiagou biaoxian* 理性之架構表現；2026-12-28 检索凭证 | 2026-12-28 |
+| lixing zhi yunyong biaoxian | 理性之運用表現 | 理性之运用表现 | chinese-epistemology | 牟宗三术语（functional or intensive）；SEP chinese-epistemology 明配 *lixingzhi yunyong biaoxian* 理性之運用表現；2026-12-28 检索凭证 | 2026-12-28 |
+| li fajie | 理法界 | 理法界 | buddhism-chan | 华严四法界之一（realm of li）；SEP buddhism-chan 明配 *li fajie* 理法界；2026-12-28 检索凭证 | 2026-12-28 |
+| liyi (ritual morality) | 禮義 | 礼义 | chinese-translate-interpret | 学界通行（《荀子》《孟子》礼义；香港浸会大学《〈荀子〉“禮義”解》2022；2026-12-28 检索凭证：Exa 检索） | 2026-12-28 |
+| lirang | 禮讓 | 礼让 | chinese-mind | 学界通行（《论语·里仁》“能以礼让为国乎”；刘增光《礼让：乾嘉汉学的新建构》，《中国哲学史》2021 年第 5 期；2026-12-28 检索凭证） | 2026-12-28 |
+| lin | 臨 | 临 | chinese-change | 《周易》六十四卦卦名（第19卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| longli | 隆禮 | 隆礼 | xunzi | 荀子为政术语（《荀子·大略》“隆礼尊贤而王”；中国孔子网“隆礼”词条；SEP Xunzi “exalting ritual (longli 隆禮)”；2026-12-28 检索凭证） | 2026-12-28 |
+| Lebenswelt | Lebenswelt | 生活世界 | gasset | 倪梁康《胡塞尔的生活世界现象学》（《哲学动态》2019）；倪梁康《胡塞尔现象学概念通释》；胡塞尔《生活世界现象学》中译本＋2026-12-28 检索凭证 | 2026-12-28 |
+| śīla | शील | 持戒（尸罗） | ethics-indian-buddhism | 汉传佛教六波罗蜜通行译名“持戒”（音译尸罗）；《佛光大辞典》“波罗蜜”条、六度集经研究（śīla＝持戒）；2026-12-28 检索凭证：佛光大辞典／DILA | 2026-12-28 |
+| Lindström's theorem | Lindström’s theorem | 林斯特伦定理 | generalized-quantifiers | 数理逻辑通行译名“林斯特伦定理”（Lindström’s theorem，Per Lindström 1969）；中文百科 Edgepedia 与 Wikipedia 对应条；2026-12-28 检索凭证：edgepedia.org／en.wikipedia.org | 2026-12-28 |
 
 ## M
 
@@ -6010,6 +6172,15 @@
 | Moralia | Moralia | 《道德论丛》（亦译《普鲁塔克札记》） | ancient-political | 中译本（普鲁塔克《道德论丛》，席代岳译，吉林出版集团，2015，全四卷；台译本《普鲁塔克札记》，联经，2014；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中国吉林网） | 2026-12-28 |
 | My Philosophical Development | My Philosophical Development | 《我的哲学的发展》 | analysis | 中译本（伯特兰·罗素《我的哲学的发展》，温锡增译，商务印书馆，1982／2001；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
 | Meditations on Quixote | Meditaciones del Quijote | 《堂吉诃德沉思录》 | existentialism-mexican | 中译本（奥尔特加·伊·加塞特《堂吉诃德沉思录》，王军、蔡潇洁译，商务印书馆，2021；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
+| mou | 侔 | 侔（paralleling；墨辩） | analysis | SEP “Mohist Canons”／“Analysis”（mou 侔＝paralleling，墨辩推理法）＋2026-12-28 检索凭证 | 2026-12-28 |
+| muyi | 母儀 | 母仪（maternal rectitude） | confucian-gender | SEP “Gender in Confucian Philosophy”（muyi 母儀＝maternal rectitude）＋2026-12-28 检索凭证 | 2026-12-28 |
+| mingse | 名色 | 名色 | japanese-zen | 十二因缘之一（nāmarūpa），佛光大辞典与学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| mingyi | 明夷 | 明夷 | chinese-change | 《周易》六十四卦卦名（第36卦，Mingyi，Suppression of the Light），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| mingjue jueqing | 明覺覺情 | 明觉觉情 | confucianism-modern | 牟宗三哲学术语（moral feelings of illuminating awareness）；SEP confucianism-modern 明配 *mingjue jueqing* 明覺覺情；2026-12-28 检索凭证 | 2026-12-28 |
+| minben | 民本 | 民本 | han-dynasty | 与“民主”相对的政治思想术语（taking the people as root）；SEP han-dynasty 明配 *min ben* 民本；2026-12-28 检索凭证 | 2026-12-28 |
+| meng | 蒙 | 蒙 | chinese-change | 《周易》六十四卦卦名（第4卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| metabolê | μεταβολή | 变化 | aristotle-metaphysics | 亚里士多德《物理学》第五卷区分 μεταβολή（change）与 κίνησις（motion）；牛津英译 change；中译“变化／运动”；2026-12-28 检索凭证：Bowin《Aristotle’s Physics 5.1》／中国社会科学院历史研究所李猛文 | 2026-12-28 |
+| martin-löf randomness | Martin-Löf Randomness | Martin-Löf 随机性 | chance-randomness | 学界通行（算法随机性／数理逻辑）：SEP Algorithmic Randomness §2.1.2 “Martin-Löf-Randomness”；中文文献作“马丁-洛夫随机性”（北京大学哲学系逻辑、语言与认知研究中心 2014 年报告；杨睿之《可计算性理论》讲义，复旦大学）；TBX 既有 ml-random sequence 作“Martin-Löf 随机序列”；2026-12-28 检索凭证 | 2026-12-28 |
 
 ## N
 
@@ -6352,6 +6523,11 @@
 | Neurophilosophy | Neurophilosophy: Toward a Unified Science of the Mind-Brain | 《神经哲学：走向统一的心脑科学》 | computational-mind | 学界通行汉译（帕特里夏·丘奇兰德《神经哲学：走向统一的心脑科学》，张春海《神经哲学：越争议 越前行》，《中国社会科学报》2013-03-27；符征、李建会《丘奇兰德的神经哲学思想》，《科学技术哲学研究》2011；无正式中译本；2026-12-28 检索凭证） | 2026-12-28 |
 | Nietzsche contra Wagner | Nietzsche contra Wagner | 《尼采反对瓦格纳》（亦译《尼采反瓦格纳》） | nietzsche-aesthetics | 中译本（尼采《尼采反对瓦格纳》，陈燕茹等译，山东画报出版社，2002；又译《尼采反瓦格纳》，卫茂平译，华东师范大学出版社，2007，与《瓦格纳事件》合刊；孙周兴译，商务印书馆，2011；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
 | Neixun / 內訓 | 內訓 | 《内训》 | confucian-gender | 汉籍通行书名（明仁孝文皇后《内训》；《文渊阁四库全书》第 709 册／《四库全书总目提要》著录；2026-12-28 检索凭证：维基文库／识典古籍） | 2026-12-28 |
+| neidan | 內丹 | 内丹（internal alchemy） | chinese-phil-medicine | SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（nei dan 內丹＝internal alchemy）＋2026-12-28 检索凭证 | 2026-12-28 |
+| neisheng waiwang | 內聖外王 | 内圣外王 | chinese-epistemology | 《庄子·天下》内圣外王之道，中华思想文化术语与学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| ni (emulating) | 擬 | 拟（摹拟） | mohist-canons | 《墨子》术语，学界通行译 emulating；SEP mohist-canons 明配 *nǐ* 擬；2026-12-28 检索凭证 | 2026-12-28 |
+| nantō(難透) | 難透 | 难透 | japanese-zen | 禅宗公案术语（白隐公案分类“法身・机关・言诠・难透”；Miura & Sasaki, The Zen Koan (1965) “nantō koans”；2026-12-28 检索凭证） | 2026-12-28 |
+| nomothetês | νομοθέτης | 立法者 | aristotle-politics | 古希腊语 νομοθέτης 义为立法者；LSJ 条中文并列“立法者”；亚里士多德《政治学》术语表 lawgiver: nomothetês；2026-12-28 检索凭证：LSJ／SEP Aristotle’s Political Theory | 2026-12-28 |
 
 ## O
 
@@ -7534,6 +7710,12 @@
 | Principles of Geology | Principles of Geology | 《地质学原理》 | darwinism | 中译本（莱伊尔《地质学原理》，徐韦曼译，科学出版社，1959／1960；北京大学出版社，2008；2026-12-28 检索凭证：北京大学医学图书馆馆藏／中国矿物岩石地球化学学会） | 2026-12-28 |
 | Problemata | Προβλήματα | 《问题集》 | bessarion | 中译本（《亚里士多德全集》第六卷，苗力田主编，中国人民大学出版社，1990／2016，收托名亚里士多德《问题集》；2026-12-28 检索凭证：豆瓣阅读／微信读书书目） | 2026-12-28 |
 | Pride and Prejudice | Pride and Prejudice | 《傲慢与偏见》 | abstract-objects | 通行汉译（简·奥斯丁《傲慢与偏见》，张玲、张扬译，人民文学出版社，1993；孙致礼译，译林出版社，2000；2026-12-28 检索凭证：豆瓣读书） | 2026-12-28 |
+| pi (analogy) | 譬 | 譬（类比） | analysis | 《墨子·小取》墨辩四法之一（譬、侔、援、推），学界通行译 analogy；2026-12-28 检索凭证 | 2026-12-28 |
+| panjiao | 判敎 | 判教 | korean-philosophy | 东亚佛教教相判释术语，DDB/丁福保佛学大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| pukhakpa | 北學派 | 北学派 | korean-philosophy | 朝鲜后期北学派（Pukhakpa／Northern Learning），韩国民族文化大百科收录；2026-12-28 检索凭证 | 2026-12-28 |
+| pi | 否 | 否 | chinese-change | 《周易》六十四卦卦名（第12卦，Pi，Standstill／Obstruction），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| Pure Land school | 淨土宗 | 净土宗 | buddhism-chan | 中国佛教净土宗（Pure Land school）；SEP buddhism-chan 明配 *Jingtu zong* 淨土宗；TBX 有 Pure Land（净土（佛教））可参；2026-12-28 检索凭证 | 2026-12-28 |
+| po | 魄 | 魄 | chinese-mind | 《左传·昭公七年》“人生始化曰魄”及孔颖达正义“附形之灵为魄”；2026-12-28 检索凭证 | 2026-12-28 |
 
 ## Q
 
@@ -7630,6 +7812,14 @@
 | question answering | question answering | 问答 | computational-linguistics | NLP 通行译名（问答系统）；首见 computational-linguistics | 2026-12-10 |
 | quantum cosmology | quantum cosmology | 量子宇宙学 | cosmology-theology | 物理宇宙学通行直译；首见 cosmology-theology | 2026-12-10 |
 | Qi Wu Lun / 齊物論 | 齊物論 | 《齐物论》 | chinese-mind | 汉籍通行篇名（《庄子·内篇·齐物论》；郭庆藩《庄子集释》，王孝鱼点校，中华书局“新编诸子集成”本；ctext.org/zhuangzi 可查，2026-12-28 检索） | 2026-12-28 |
+| qing | 情 | 情（qing；genuine affects/emotions） | chinese-metaphysics | 学界通行（SEP “Metaphysics in Chinese Philosophy”：qing 情＝genuine affects；SEP “The Emotions in Early Chinese Philosophy”）；汉典“情”条＋2026-12-28 检索凭证 | 2026-12-28 |
+| qi (vessels) | 器 | 器（vessels/implements；与道对举） | chinese-metaphysics | SEP “Metaphysics in Chinese Philosophy”（qi 器＝utensils/vessels, vs dao 道）＋2026-12-28 检索凭证 | 2026-12-28 |
+| quanheng | 權衡 | 权衡（balance/weighing；韩国儒学） | korean-confucianism | SEP “Korean Confucianism”／“Korean Philosophy”（kwŏnhyŏng 權衡＝balance）＋2026-12-28 检索凭证 | 2026-12-28 |
+| qichu | 七出 | 七出 | confucian-gender | 《孔子家语·本命解》《大戴礼记》所载古代休妻七事，汉典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| qutong | 曲通 | 曲通 | confucianism-modern | 牟宗三“直通/曲通”对举术语（indirect connection）；SEP confucianism-modern 明配 *qutong* 曲通；2026-12-28 检索凭证 | 2026-12-28 |
+| qizhi zhi xing | 氣質之性 | 气质之性 | song-ming-confucianism | 宋明理学核心术语（与天地之性/本然之性对举）；SEP song-ming-confucianism 明配 *qizhi zhi xing* 氣質之性；2026-12-28 检索凭证 | 2026-12-28 |
+| qiongli | 窮理 | 穷理 | chinese-epistemology | 学界通行（宋明理学核心术语；《重编国语辞典修订本》“格物穷理”；百度百科“即物穷理”引朱熹；2026-12-28 检索凭证） | 2026-12-28 |
+| qian (Modesty) | 謙 | 谦 | chinese-change | 《周易》六十四卦卦名（第15卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
 
 ## R
 
@@ -8068,6 +8258,14 @@
 | Retractationes | Retractationes | 《订正录》 | augustine | 中文学术译名（奥古斯丁《订正录》；石敏敏、花威译《论自由意志——奥古斯丁早期作品三篇》，中国社会科学出版社，2021 收录《订正录》节译；彼得·布朗《希波的奥古斯丁》中译本亦作《订正录》；2026-12-28 检索凭证：中国社会科学出版社书摘／导文网） | 2026-12-28 |
 | Religion of Reason | Religion der Vernunft aus den Quellen des Judentums | 《理性宗教》 | cohen | 中译本（赫尔曼·柯恩《理性宗教》，孙增霖译，山东大学出版社，2013；商务印书馆 2023 年版作《源于犹太教的理性宗教》；2026-12-28 检索凭证：北京大学医学图书馆馆藏／读书网） | 2026-12-28 |
 | Ringstones / Fuṣūṣ al-ḥikam | Fuṣūṣ al-ḥikam | 《智慧珍宝》 | ibn-arabi | 中译本（伊本·阿拉比《智慧珍宝》，王希、王俊荣译注，社会科学文献出版社，2016；2026-12-28 检索凭证：豆瓣读书／读书网） | 2026-12-28 |
+| renqing | 人情 | 人情（human feelings/natural dispositions） | emotions-chinese | SEP “The Emotions in Early Chinese Philosophy”（ren qing 人情＝human nature/feelings）＋2026-12-28 检索凭证 | 2026-12-28 |
+| renyi | 仁義 | 仁义（benevolence and righteousness） | chinese-legalism | SEP “Legalism in Chinese Philosophy”／“Translating and Interpreting Chinese Philosophy”（renyi 仁義＝benevolence and righteousness）＋2026-12-28 检索凭证 | 2026-12-28 |
+| ran fou | 然否 | 然否（is/is not the case；《论衡》真理论对举） | truth-primitivist | SEP “Primitivist Theories of Truth”（ran/fou 然否，王充《论衡》真理论术语对）＋2026-12-28 检索凭证 | 2026-12-28 |
+| renji | 人極 | 人极 | chinese-epistemology | 周敦颐《太极图说》“立人极焉”，宋明理学人性论术语，学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| renzhi | 人治 | 人治 | chinese-legalism | 与法治相对的中国政治哲学术语，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| rendao | 人道 | 人道 | dai-zhen | 《周易·说卦》立人之道曰仁与义，与天道相对，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| richi | 理至 | 理至 | japanese-zen | 日本禅“理至”术语（richi，reaching suchness）；SEP japanese-zen 明配 *richi* 理至；2026-12-28 检索凭证 | 2026-12-28 |
+| rūpa | रूप | 色（rūpa，物质／形色；五蕴之一） | abhidharma | 佛学通行（五蕴之“色”；《佛光大辞典》rūpa 色；DILA 佛学辞典；与汉文单字“色”同义合并）；2026-12-28 检索凭证 | 2026-12-28 |
 
 ## S
 
@@ -9188,6 +9386,55 @@
 | Stromata | Στρώματα | 《杂记》 | christiantheology-philosophy | 中译节选（革利免《杂记》，收入《亚历山太学派选集》，朱信等译，基督教文艺出版社，1962 初版／1996 三版；2026-12-28 检索凭证：基督教文艺出版社书目） | 2026-12-28 |
 | System of Positive Polity | Système de politique positive | 《实证政治体系》 | comte | 学界通行汉译（奥古斯特·孔德《实证政治体系》，中国百科网“实证政治体系”条；2026-12-28 检索凭证：zgbk.com／商务印书馆圣西门选集相关书目） | 2026-12-28 |
 | System of Transcendental Idealism | System des transzendentalen Idealismus | 《先验唯心论体系》 | aesthetic-experience | 中译本（谢林《先验唯心论体系》，梁志学、石泉译，商务印书馆汉译世界学术名著丛书，1976 初版；2026-12-28 检索凭证：商务印书馆 cp.com.cn／四川师范大学图书馆馆藏） | 2026-12-28 |
+| shi (affairs) | 事 | 事（affairs/events；与理对举） | buddhism-chan | SEP “Metaphysics in Chinese Philosophy”／“Chan Buddhism”（shi 事＝phenomena/affairs, vs li 理）＋2026-12-28 检索凭证 | 2026-12-28 |
+| shi (scholar-knight) | 士 | 士（scholar-knight/men of service） | chinese-legalism | SEP “Legalism in Chinese Philosophy”／“Gender in Confucian Philosophy”（shi 士＝men of service/scholar-knight）＋2026-12-28 检索凭证 | 2026-12-28 |
+| sheng | 生 | 生（life/growth/generativity） | chinese-metaphysics | SEP “Metaphysics in Chinese Philosophy”／“Modern Confucianism”（sheng 生＝life/growth；shengsheng buxi 生生不息）＋2026-12-28 检索凭证 | 2026-12-28 |
+| shengren | 聖人 | 圣人（sage） | chinese-mind | SEP “Xunzi”／“Korean Confucianism”（shengren 聖人＝sage）＋2026-12-28 检索凭证 | 2026-12-28 |
+| shuo (explanation) | 說 | 说（explanation；墨辩） | mohist-canons | SEP “Mohist Canons”（shuo 說＝explanation）＋2026-12-28 检索凭证 | 2026-12-28 |
+| sancong | 三從 | 三从（threefold following/dependency） | confucian-gender | SEP “Gender in Confucian Philosophy”（sancong 三從＝three-fold following/dependency）＋2026-12-28 检索凭证 | 2026-12-28 |
+| Shangdi | 上帝 | 上帝（High God/Shangdi） | confucius | SEP “Confucius”／“Korean Confucianism”（Shangdi 上帝＝High God）＋2026-12-28 检索凭证 | 2026-12-28 |
+| shihe | 噬嗑 | 噬嗑（Shihe hexagram；第21卦） | chinese-change | SEP “Chinese Philosophy of Change (Yijing)”（Shihe 噬嗑，Biting Through, #21）＋2026-12-28 检索凭证 | 2026-12-28 |
+| si de | 四德 | 四德（four womanly virtues；妇德、妇言、妇容、妇功） | confucian-gender | SEP “Gender in Confucian Philosophy”（side 四德＝four womanly virtues）＋2026-12-28 检索凭证 | 2026-12-28 |
+| shi xu | 實虛 | 实虚（true/false；《论衡》真理论对举） | truth-primitivist | SEP “Primitivist Theories of Truth”（SHI/xu 實虛，王充《论衡》真理论术语对）＋2026-12-28 检索凭证 | 2026-12-28 |
+| si (thinking) | 思 | 思（thinking/reflection） | chinese-mind | SEP “Mind (Heart-Mind) in Chinese Philosophy”／“The Emotions in Early Chinese Philosophy”（si 思＝thinking/longing）＋2026-12-28 检索凭证 | 2026-12-28 |
+| seongnihak | 性理學 | 性理学（School of Nature and Principle；韩国性理学） | korean-confucianism | SEP “Korean Confucianism”（sŏngnihak 性理學＝School of Principle and Human Nature）＋2026-12-28 检索凭证 | 2026-12-28 |
+| shenxian | 神仙 | 神仙（immortals/immortality practices） | chinese-phil-medicine | SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（shen xian 神仙＝immortality practices）＋2026-12-28 检索凭证 | 2026-12-28 |
+| si (selfishness) | 私 | 私（selfishness/private；与公对举） | chinese-legalism | SEP “Legalism in Chinese Philosophy”／“Song-Ming Confucianism”（si 私＝selfishness, vs gong 公）＋2026-12-28 检索凭证 | 2026-12-28 |
+| sheng (sage) | 聖 | 圣（sage） | chinese-legalism | 中国哲学核心术语（圣/圣人），中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| sanbuchu | 三不出 | 三不出 | confucian-gender | 《孔子家语·本命解》《唐律疏议》三不去，辞书与学界收录；2026-12-28 检索凭证 | 2026-12-28 |
+| sanda | 三大 | 三大（体大、相大、用大） | korean-buddhism | 《大乘起信论》体大、相大、用大，佛光大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| sancai | 三才 | 三才 | chinese-change | 《周易·说卦》兼三才而两之，中华思想文化术语库收录；2026-12-28 检索凭证 | 2026-12-28 |
+| sanlun | 三論 | 三论（三论宗） | chinese-metaphysics | 中国佛教三论宗/三论（中论、百论、十二门论），教育部辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| Shangqing | 上清 | 上清（上清派） | chinese-phil-medicine | 道教上清派（Shangqing，Highest Clarity），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| shishi wuai fajie | 事事無礙法界 | 事事无碍法界 | buddhism-chan | 华严宗四法界之一，佛光大辞典与学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| shi fajie | 事法界 | 事法界 | buddhism-chan | 华严宗四法界之一，佛光大辞典与学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| shusho | 修証 | 修证 | japanese-zen | 道元禅学术语（修証一等），曹洞宗基本术语；2026-12-28 检索凭证 | 2026-12-28 |
+| sheng (hexagram) | 升 | 升 | chinese-change | 《周易》六十四卦卦名（第46卦，Sheng，Pushing Upward），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| shijue / shikaku | 始覺 | 始觉（acquired enlightenment；与本觉对举） | korean-philosophy | 佛教术语（《大乘起信论》CBETA T1667“依本觉有不觉，依不觉说始觉”）；日本禅籍亦作“始覚”（shikaku）；2026-12-28 检索凭证 | 2026-12-28 |
+| shouyi | 守一 | 守一 | chinese-phil-medicine | 道教／早期禅宗通行（guarding the One；《太平经》守一法）；Wen Zhao, Journal of Chinese Philosophy 50 (2023)；2026-12-28 检索凭证 | 2026-12-28 |
+| shangxian | 尚賢 | 尚贤 | chinese-legalism | 《墨子·尚贤》；《韩非子·显学》墨家十论；2026-12-28 检索凭证 | 2026-12-28 |
+| shi (hexagram) | 師 | 师 | chinese-change | 卦名（《周易》第7卦 Shi 师，The Army）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| shendu | 慎獨 | 慎独 | chinese-epistemology | 《中庸》《大学》；朱熹《中庸章句》；陈立胜《作为修身学范畴内的“独知”概念之形成》（复旦学报 2016）；2026-12-28 检索凭证 | 2026-12-28 |
+| shu yi | 抒意 | 抒意 | mohist-canons | 《墨子·小取》术语，学界通行译 expressing thoughts；SEP mohist-canons 明配 *shū yì* 抒意；2026-12-28 检索凭证 | 2026-12-28 |
+| sun | 損 | 损 | chinese-change | 《周易》六十四卦卦名（第41卦，Sun，Diminution），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| sūsokukan | 数息観 | 数息观 | japanese-zen | 日本禅/天台“数息观”术语（六妙门之一）；SEP japanese-zen 明配 *sūsokukan* 数息観；2026-12-28 检索凭证 | 2026-12-28 |
+| shi er bu ran | 是而不然 | 是而不然 | mohist-canons | 《墨子·小取》辩术术语；SEP mohist-canons 明配 *shì ér bù rán* 是而不然；2026-12-28 检索凭证 | 2026-12-28 |
+| Susahak(洙泗學) | 洙泗學 | 洙泗学 | korean-confucianism | 朝鲜儒学（丁若镛）术语 Susahak（洙泗学）；SEP korean-confucianism 明配 *Susahak* 洙泗學；2026-12-28 检索凭证 | 2026-12-28 |
+| shengmie | 生滅 | 生灭 | korean-buddhism | 佛教“生灭”术语（arising and ceasing）；SEP korean-buddhism 明配 生滅；2026-12-28 检索凭证 | 2026-12-28 |
+| shengmie sidi | 生滅四諦 | 生灭四谛 | buddhism-tiantai | 天台藏教四谛；SEP buddhism-tiantai 明配 *shengmie sidi* 生滅四諦；2026-12-28 检索凭证 | 2026-12-28 |
+| shenren | 神人 | 神人 | chinese-phil-medicine | 《庄子》“神人”（spirit person）；SEP chinese-phil-medicine 明配 *shen ren* 神人；2026-12-28 检索凭证 | 2026-12-28 |
+| Shen Nong jia | 神農家 | 神农家 | chinese-phil-science | 先秦“农家”（School of Shen Nong）；SEP chinese-phil-science 明配 *Shen Nong jia* 神農家；2026-12-28 检索凭证 | 2026-12-28 |
+| suwang | 素王 | 素王 | confucius | 学界通行（《汉书·董仲舒传》、王充《论衡·定贤》；中国孔子网“素王”词条；《重编国语辞典修订本》；2026-12-28 检索凭证） | 2026-12-28 |
+| shengxue | 聖學 | 圣学 | korean-confucianism | 学界通行（SEP Korean Confucianism “Sage Learning (聖學, shengxue, sŏnghak)”；退溪《圣学十图》；2026-12-28 检索凭证） | 2026-12-28 |
+| shu (術) | 術 | 术 | chinese-legalism | 法家通行术语（《韩非子·定法》“术者，因任而授官，循名而责实”；2026-12-28 检索凭证） | 2026-12-28 |
+| Sŏhak(西學) | 西學 | 西学 | korean-confucianism | 韩国民族文化大百科“서학(西學)”（17 世纪后经中国传入朝鲜的西方学问；2026-12-28 检索凭证） | 2026-12-28 |
+| song | 訟 | 讼 | chinese-change | 《周易》六十四卦卦名（第6卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| shuozhi | 說知 | 说知 | mohist-canons | 墨家认识论术语（《墨子·经说上》“知：闻、说、亲”；孙中原《论〈墨经〉的认知学说》，中国社会科学院哲学研究所；2026-12-28 检索凭证） | 2026-12-28 |
+| shinjin datsuraku(身心脱落) | 身心脱落 | 身心脱落 | japanese-zen | 道元禅术语（《普劝坐禅仪》；The Princeton Dictionary of Buddhism “shinjin datsuraku”；2026-12-28 检索凭证） | 2026-12-28 |
+| sui | 隨 | 随 | chinese-change | 《周易》六十四卦卦名（第17卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| suiming | 隨命 | 随命 | han-dynasty | 王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证 | 2026-12-28 |
+| Sautrāntika Svātantrika Madhyamaka | Sautrāntika Svātantrika Madhyamaka | 经部行中观自续派（亦译“经量部自续中观派”） | twotruths-india | 许明银译《章嘉宗义书〈中观派章〉汉译》（《法光》）：Sautrāntika-Svātantrika-Mādhyamaka 作“经部行中观自续派”；维基百科“中观学派”＋2026-12-28 检索凭证 | 2026-12-28 |
+| Schrödinger's cat | Schrödinger’s cat | 薛定谔的猫 | david-lewis | 物理学与科学哲学通行译名“薛定谔的猫”（Erwin Schrödinger 1935 思想实验）；百度百科／维基词典；2026-12-28 检索凭证：baike.baidu.com／zh.wiktionary.org | 2026-12-28 |
 
 ## T
 
@@ -9758,6 +10005,28 @@
 | The Science of Mechanics / Die Mechanik in ihrer Entwicklung / Mechanics | Die Mechanik in ihrer Entwicklung: Historisch-kritisch dargestellt | 《力学及其发展的批判历史概论》 | aristotle-text | 中译本（恩斯特·马赫《力学及其发展的批判历史概论》，李醒民译，商务印书馆，2014；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
 | The Natural History of Religion / Natural History of Religion | The Natural History of Religion | 《宗教的自然史》 | atheism-agnosticism | 中译本（大卫·休谟《宗教的自然史》，曾晓平译，商务印书馆，2017；徐晓宏译，上海人民出版社，2003；2026-12-28 检索凭证：商务印书馆汉译世界学术名著丛书书目／豆瓣读书） | 2026-12-28 |
 | Tetrabiblos | Τετράβιβλος | 《占星四书》 | byzantine-philosophy | 学界通行汉译（托勒密《占星四书》；中央研究院近代史研究所演讲纪要《翻譯與調適》作《占星四书》；2026-12-28 检索凭证：中研院明清研究推动委员会演讲纪要／占星专题） | 2026-12-28 |
+| tianxia | 天下 | 天下（all-under-heaven） | chinese-legalism | SEP “Legalism in Chinese Philosophy”／“Metaphysics in Chinese Philosophy”（tianxia 天下＝all-under-heaven）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tiandi | 天地 | 天地（heaven and earth） | daoism | SEP “Daoism”（tiandi 天地＝heaven & earth）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tianzhi | 天志 | 天志（Heaven’s Will；墨子） | daoism | SEP “Mohist Canons”／“Daoism”（tian zhi 天志＝Heaven’s Will）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tui (extension) | 推 | 推（analogical extension/pushing；墨辩） | analysis | SEP “Mohist Canons”（tui 推＝pushing/analogical extension）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tong yi | 同異 | 同异（same and different；与是非对举） | mohist-canons | SEP “Mohist Canons”／“Xunzi”（tongyi 同異＝same and different）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tianzi | 天子 | 天子（Son of Heaven） | confucius | SEP “Confucius”／“Daoism”（tianzi 天子＝Son of Heaven）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tiandao | 天道 | 天道（Way of Heaven） | chinese-mind | SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Dai Zhen”（Tian Dao 天道＝Heaven’s Way）＋2026-12-28 检索凭证 | 2026-12-28 |
+| tongyi | 通意 | 通意 | mohist-canons | 《墨子》后期墨家语言哲学术语（B41），学界通行译 connecting thoughts；2026-12-28 检索凭证 | 2026-12-28 |
+| tiren | 體認 | 体认 | chinese-epistemology | 现代新儒家认识论术语（熊十力、徐复观），学界通行译 embodied/bodily recognition；2026-12-28 检索凭证 | 2026-12-28 |
+| tongren | 同人 | 同人 | chinese-change | 《周易》六十四卦卦名（第13卦，Tongren，Fellowship），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| tongxiang | 同相 | 同相 | korean-philosophy | 华严六相之一（总别同异成坏），佛光大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| tianzhu | 天主 | 天主 | daoism | 天主教通译（Deus 译“天主”；罗明坚《天主实录》、利玛窦《天主实义》）；澳门文化局“译名暨礼仪之争”；2026-12-28 检索凭证 | 2026-12-28 |
+| tianren heyi | 天人合一 | 天人合一 | chinese-epistemology | 中华思想文化术语传播工程（chinesethought.cn shuyu_id=2299）；张载《正蒙·乾称》；2026-12-28 检索凭证 | 2026-12-28 |
+| tianguan | 天官 | 天官 | xunzi | 《荀子·天论》“耳目鼻口形能各有接而不相能也，夫是之谓天官”；2026-12-28 检索凭证 | 2026-12-28 |
+| tianxing | 天行 | 天行 | xunzi | 《荀子·天论》“天行有常，不为尧存，不为桀亡”；2026-12-28 检索凭证 | 2026-12-28 |
+| taixu | 太虛 | 太虚 | chinese-metaphysics | 中华思想文化术语传播工程（chinesethought.cn shuyu_id=3498）；张载《正蒙·太和》；2026-12-28 检索凭证 | 2026-12-28 |
+| tai | 泰 | 泰 | chinese-change | 《周易》六十四卦卦名（第11卦，Tai，Peace），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| tongjiao | 通教 | 通教 | buddhism-tiantai | 天台宗化法四教之一（《教观纲宗》“通以体空为观”；CBETA T1939；SEP Tiantai Buddhism；2026-12-28 检索凭证） | 2026-12-28 |
+| tono chŏmsu(頓悟漸修) | 頓悟漸修 | 顿悟渐修 | korean-philosophy | 韩国民族文化大百科“돈오점수(頓悟漸修)”（知讷；2026-12-28 检索凭证） | 2026-12-28 |
+| tono tonsu(頓悟頓修) | 頓悟頓修 | 顿悟顿修 | korean-philosophy | 韩国民族文化大百科“돈오점수”条所列顿悟顿修（tono tonsu）；2026-12-28 检索凭证 | 2026-12-28 |
+| tonjŏm(頓漸) | 頓漸 | 顿渐 | korean-philosophy | 韩国民族文化大百科“돈오점수”条（顿渐论争 tonjŏm）；2026-12-28 检索凭证 | 2026-12-28 |
+| tikong | 體空 | 体空 | buddhism-tiantai | 天台宗／三论宗术语（《教观纲宗》“通以体空为观”；佛光大辞典“体空观”；2026-12-28 检索凭证） | 2026-12-28 |
 
 ## U
 
@@ -9929,6 +10198,9 @@
 | uncivil disobedience | uncivil disobedience | 非文明的不服从 | civil-disobedience | 篇中与 conscientious refusal、militant protest 并列；直译，以别于库内 civil disobedience＝公民不服从 | 2026-12-10 |
 | uniform circular motion | uniform circular motion | 匀速圆周运动 | copernicus | 篇中“the uniform circular motion of all celestial bodies”；天文学通行 | 2026-12-10 |
 | Upanishads | Upaniṣad | 《奥义书》 | dualism | 中译本（《奥义书》，黄宝生译，商务印书馆，2012 年版／2022 年版／2024 年中外哲学典籍大全本；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏） | 2026-12-28 |
+| unhwa(運化) | 運化 | 运化 | korean-philosophy | 韩国民族文化大百科“운화(運化)”“운화지기(運化之氣)”（崔汉绮气学；2026-12-28 检索凭证） | 2026-12-28 |
+| unhwa-jigi(運化之氣) | 運化之氣 | 运化之气 | korean-philosophy | 韩国民族文化大百科“운화지기(運化之氣)”（崔汉绮《气学》；2026-12-28 检索凭证） | 2026-12-28 |
+| Urteil | Urteil | 判断 | assertion | 学界通行（康德／黑格尔／波尔查诺“判断”；《哲学大辞典》）＋2026-12-28 检索凭证 | 2026-12-28 |
 
 ## V
 
@@ -10108,6 +10380,8 @@
 | vehicular medium | vehicular medium | 载体媒介 | conceptual-art | B_check：戴维斯（Davies 2004）用语；中文 SEP 译稿《概念艺术》与《分析美学的“艺术本体论”》均作“载体媒介”，WebSearch 核证 2026-12-10 | 2026-12-10 |
 | Visuddhimagga / Vism | Visuddhimagga | 《清净道论》 | abhidharma | 中译本（觉音《清净道论》，叶均译，中国佛教协会，2009 修订版；2026-12-28 检索凭证：台大佛学数位图书馆／中国佛学院普陀山学院） | 2026-12-28 |
 | Voice and Phenomenon | La voix et le phénomène | 《声音与现象》 | derrida | 中译本（雅克·德里达《声音与现象：胡塞尔现象学中的符号问题导论》，杜小真译，商务印书馆，1999 初版／2010、2017 重印；2026-12-28 检索凭证：豆瓣读书／淡江大学馆藏） | 2026-12-28 |
+| Völkerpsychologie | Völkerpsychologie | 民族心理学 | buber | 学界通行（冯特《民族心理学》；中文心理学史通译“民族心理学”）＋2026-12-28 检索凭证 | 2026-12-28 |
+| vibhāṣā | विभाषा | 毗婆沙（广释） | abhidharma | 佛光大辞典（vibhāsā 毗婆沙，意译广解、广说）；维基百科“毘婆沙”；香光图书馆《大毘婆沙论解题》＋2026-12-28 检索凭证 | 2026-12-28 |
 
 ## W
 
@@ -10242,6 +10516,31 @@
 | wage labor | wage labor | 雇佣劳动 | capitalism | 篇中“defined by wage labor”；学界通行 | 2026-12-10 |
 | War and Peace | Война и мир | 《战争与和平》 | category-mistakes | 通行汉译（列夫·托尔斯泰《战争与和平》，草婴译，上海文艺出版社，2004；刘辽逸译，人民文学出版社，1989；2026-12-28 检索凭证：《当代外语研究》托尔斯泰译本表） | 2026-12-28 |
 | Works and Days | Ἔργα καὶ Ἡμέραι | 《工作与时日》 | ancient-political | 中译本（赫西俄德《工作与时日 神谱》，张竹明、蒋平译，商务印书馆，1991／2009；2026-12-28 检索凭证：商务印书馆 cp.com.cn／豆瓣读书） | 2026-12-28 |
+| wu (things) | 物 | 物（things/natural kinds） | chinese-epistemology | SEP “Epistemology in Chinese Philosophy”／“Daoism”（wu 物＝things/natural kinds）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wu (non-being) | 無 | 无（non-being/nothing；与有对举） | chinese-metaphysics | SEP “Metaphysics in Chinese Philosophy”（you 有／wu 無 为最重要形而上学对举术语）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wen | 文 | 文（culture/literature/pattern；与武对举） | buddhism-chan | SEP “Chan Buddhism”／“Metaphysics in Chinese Philosophy”（wen 文＝culture/literature, vs wu 武）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wei (calling) | 謂 | 谓（calling/designating；墨辩） | mohist-canons | SEP “Mohist Canons”（wei 謂＝calling, speech act）＋2026-12-28 检索凭证 | 2026-12-28 |
+| Weishizong | 唯識宗 | 唯识宗（Consciousness-Only school；法相宗） | buddhism-chan | SEP “Chan Buddhism”／“Epistemology in Chinese Philosophy”（Weishizong 唯識宗＝Consciousness-Only）；佛学大辞典“唯识宗”条＋2026-12-28 检索凭证 | 2026-12-28 |
+| waidan | 外丹 | 外丹（external alchemy） | chinese-phil-medicine | SEP “Chinese Philosophy and Chinese Medicine”／“Science and Chinese Philosophy”（wai dan 外丹＝external alchemy）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wenli | 文理 | 文理（refined patterns；戴震） | analysis | SEP “Analysis”（Dai Zhen wénlǐ 文理）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wujiu | — | 无咎（without blame；《周易》占辞） | chinese-change | SEP “Chinese Philosophy of Change (Yijing)”（wujiu 无咎＝without blame）＋2026-12-28 检索凭证 | 2026-12-28 |
+| weifa | 未發 | 未发（not yet aroused；未发已发） | korean-confucianism | SEP “Korean Confucianism”／“Korean Philosophy”（mibal 未發＝not yet aroused）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wuzuo | 無作 | 无作（unmade/unconditioned；天台） | buddhism-tiantai | SEP “Tiantai Buddhism”（wuzuo 無作＝unmade, Perfect Teaching）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wuxin | 無心 | 无心（no-mind） | buddhism-chan | SEP “Chan Buddhism”／“Japanese Zen Buddhist Philosophy”（wuxin 無心＝no-mind）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wunian | 無念 | 无念（without-thinking/no-thought） | buddhism-chan | SEP “Chan Buddhism”（wunian 無念＝without-thinking）＋2026-12-28 检索凭证 | 2026-12-28 |
+| wanwu | 萬物 | 万物 | daoism | 中国哲学核心术语（《老子》《庄子》），学界通行译 myriad things／ten thousand things；2026-12-28 检索凭证 | 2026-12-28 |
+| wuguan | 五官 | 五官 | chinese-epistemology | 传统感官术语（耳目口鼻等），学界通行译 five sense organs；2026-12-28 检索凭证 | 2026-12-28 |
+| wuchang | 五常 | 五常（仁义礼智信） | song-ming-confucianism | 儒家伦理核心术语，教育部《重编国语辞典》收录；2026-12-28 检索凭证 | 2026-12-28 |
+| wei (artifice) | 偽 | 伪（人为） | chinese-mind | 《荀子·性恶》其善者伪也，学界通行译 artifice/deliberate effort；2026-12-28 检索凭证 | 2026-12-28 |
+| wuwang | — | 无妄 | chinese-change | 《周易》六十四卦卦名（第25卦，Wuwang，No Errancy），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| wuzhu | 無住 | 无住 | buddhism-chan | 禅宗“无住”术语（non-abiding）；SEP buddhism-chan 明配 *wuzhu* 無住；2026-12-28 检索凭证 | 2026-12-28 |
+| wuzuo sidi | 無作四諦 | 无作四谛 | buddhism-tiantai | 天台圆教四谛（unmade four truths）；SEP buddhism-tiantai 明配 *wuzuo sidi* 無作四諦；2026-12-28 检索凭证 | 2026-12-28 |
+| wuyi | 無依 | 无依 | buddhism-chan | 禅宗“无依”术语（non-reliance）；SEP buddhism-chan 明配 *wuyi* 無依；2026-12-28 检索凭证 | 2026-12-28 |
+| wusheng | 無生 | 无生 | buddhism-tiantai | 佛教“无生”术语（anutpāda/non-arising）；SEP buddhism-tiantai.four-teachings 明配 *wusheng* 無生；2026-12-28 检索凭证 | 2026-12-28 |
+| wusheng sidi | 無生四諦 | 无生四谛 | buddhism-tiantai | 天台通教四谛；SEP buddhism-tiantai 明配 *wusheng sidi* 無生四諦；2026-12-28 检索凭证 | 2026-12-28 |
+| wuliang sidi | 無量四諦 | 无量四谛 | buddhism-tiantai | 天台别教四谛；SEP buddhism-tiantai 明配 *wuliang sidi* 無量四諦；2026-12-28 检索凭证 | 2026-12-28 |
+| wuli | 物理 | 物理 | chinese-epistemology | 中国哲学“物理”（structural patterns or principles of things）；SEP chinese-epistemology 明配 *wu li* 物理；与近代 physics 义分列；2026-12-28 检索凭证 | 2026-12-28 |
+| wangzhe | 王者 | 王者 | xunzi | 《荀子》政治术语“王者”（true king）；SEP xunzi 明配 *wangzhe* 王者；2026-12-28 检索凭证 | 2026-12-28 |
 
 ## X
 
@@ -10269,6 +10568,30 @@
 | Xici / 繫辭 | 繫辭 | 《系辞》 | chinese-change | 汉籍通行篇名（《周易·系辞》；ctext.org/book-of-changes/xi-ci-shang 可查，2026-12-28 检索） | 2026-12-28 |
 | Xiang’er / 老子想爾注 | 老子想爾注 | 《老子想尔注》 | laozi | 通行汉译／整理本（饶宗颐《老子想尔注校证》，上海古籍出版社，1991；中华书局（香港）2015 增订本；2026-12-28 检索凭证：北京大学医学图书馆馆藏／CiNii／Brill） | 2026-12-28 |
 | Xugua / 序卦 | 序卦 | 《序卦传》 | chinese-change | 汉籍通行篇名（《周易·序卦传》；ctext.org/book-of-changes/xu-gua 可查；2026-12-28 检索凭证：ctext.org／维基文库） | 2026-12-28 |
+| xin (trustworthiness) | 信 | 信（trustworthiness；五常之一） | confucian-gender | SEP “Confucius”／“Gender in Confucian Philosophy”（xin 信＝trustworthiness/trust）＋2026-12-28 检索凭证 | 2026-12-28 |
+| xun | 巽 | 巽（Xun hexagram；巽卦） | chinese-change | SEP “Chinese Philosophy of Change (Yijing)”附录（Xun 巽，Compliance）＋2026-12-28 检索凭证 | 2026-12-28 |
+| xingmao | 形貌 | 形貌（shape and look；墨辩分类标准） | mohist-canons | SEP “Mohist Canons”（xíng mào 形貌＝shape and look）＋2026-12-28 检索凭证 | 2026-12-28 |
+| xinqi | 心氣 | 心气（heart-mind’s vital stuff；戴震） | dai-zhen | SEP “Dai Zhen”（xinqi 心氣＝heart-mind’s vital stuff）＋2026-12-28 检索凭证 | 2026-12-28 |
+| xing e | 性惡 | 性恶（human nature is evil；荀子） | chinese-mind | SEP “Xunzi”（Xing E 性惡，chapter 23，human nature is bad）＋2026-12-28 检索凭证 | 2026-12-28 |
+| xiuji | 修己 | 修己 | korean-confucianism | 《论语·宪问》修己以敬，儒家修养术语，中国哲学书电子化计划可查；2026-12-28 检索凭证 | 2026-12-28 |
+| xingming | 刑名 | 刑名（亦作“形名”；法家循名责实之术） | chinese-legalism | 《韩非子》《史记》法家术语，学界通行译 performance and title／names and punishments；同批 形名（《韩非子·二柄》）异形合并；2026-12-28 检索凭证 | 2026-12-28 |
+| xian | 咸 | 咸 | chinese-change | 《周易》六十四卦卦名（第31卦，Xian，Influence／Reciprocity），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| xiaoxu | 小畜 | 小畜 | chinese-change | 卦名（《周易》第9卦 Xiaoxu 小畜，Lesser Domestication）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| xiaoguo | 小過 | 小过 | chinese-change | 卦名（《周易》第62卦 Xiaoguo 小过，Minor Superiority）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| xinzhai | 心齋 | 心斋 | chinese-metaphysics | 中华思想文化术语传播工程（chinesethought.cn shuyu_id=4015）；《庄子·人间世》；ctext.org；2026-12-28 检索凭证 | 2026-12-28 |
+| xingbie | 性别 | 性别 | confucian-gender | 性别哲学／女性主义通行（sex/gender 区分；xingbie 性别 与 shehui xingbie 社会性别）；2026-12-28 检索凭证 | 2026-12-28 |
+| xingshan | 性善 | 性善 | song-ming-confucianism | 《孟子·告子上》《公孙丑上》；ctext.org；2026-12-28 检索凭证 | 2026-12-28 |
+| xingti | 性體 | 性体 | confucianism-modern | 牟宗三《心体与性体》；程志华《“性体”如何可能》（《东岳论丛》2025年第3期）；2026-12-28 检索凭证 | 2026-12-28 |
+| xin ruxue | 新儒學 | 新儒学 | chinese-epistemology | 学界通行（现代新儒学/Modern or New Confucianism）；SEP chinese-epistemology 明配 *Xin ruxue* 新儒學；与 TBX Neo-Confucianism 分列；2026-12-28 检索凭证 | 2026-12-28 |
+| xikong | 析空 | 析空 | buddhism-tiantai | 天台宗“析空/体空”对举术语（analytic emptiness）；SEP buddhism-tiantai 明配 *xikong* 析空；2026-12-28 检索凭证 | 2026-12-28 |
+| xiaoxi gua | 消息卦 | 消息卦 | chinese-change | 易学象数术语（十二消息卦）；SEP chinese-change 明配 *xiaoxi gua* 消息卦；2026-12-28 检索凭证 | 2026-12-28 |
+| xiandai xin rujia | 現代新儒家 | 现代新儒家 | confucianism-modern | 学界通行（现代新儒家/Modern New Confucianism）；SEP confucianism-modern 明配 *xiandai xin rujia* 現代新儒家；2026-12-28 检索凭证 | 2026-12-28 |
+| xiuwu | 羞惡 | 羞恶 | chinese-mind | 学界通行（《孟子·公孙丑上》四端“羞恶之心，义之端也”；朱熹《孟子集注》；2026-12-28 检索凭证） | 2026-12-28 |
+| xikan | 習坎 | 习坎 | chinese-change | 《周易》六十四卦卦名（第29卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| xingqi (行氣) | 行氣 | 行气 | chinese-phil-medicine | 道教／养生通行术语（马王堆《行气铭》、葛洪《抱朴子内篇》；2026-12-28 检索凭证） | 2026-12-28 |
+| xiangshu | 象數 | 象数 | chinese-change | 中华思想文化术语传播工程“象数”；Adler, The Yijing: A Guide (OUP 2022)；2026-12-28 检索凭证 | 2026-12-28 |
+| xu (Waiting) | 需 | 需 | chinese-change | 《周易》六十四卦卦名（第5卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| xue | 學 | 学（学习） | daoism | 儒学基本范畴“学”（学习、践学）；Chung-Ying Cheng《A Theory of Learning (学) in Confucian Perspective》（2016）、徐阳《浅析汉宋“学”观念的变迁》（2022）；2026-12-28 检索凭证：Taylor & Francis／Hans 出版社论文 | 2026-12-28 |
 
 ## Y
 
@@ -10316,6 +10639,31 @@
 | yin line | yin line | 阴爻 | chinese-change | 《周易》经传通行（阴画之位，与阳并称）；承库内 yin-yang=阴阳；首见 chinese-change | 2026-12-10 |
 | yang line | yang line | 阳爻 | chinese-change | 《周易》经传通行（阳画之位，与阴并称）；承库内 yin-yang=阴阳；首见 chinese-change | 2026-12-10 |
 | Yamaka / Pairs | Yamaka | 《双论》 | abhidharma | 中译（郭哲彰译《双论》，《汉译南传大藏经》第 51–53 册，元亨寺妙林出版社，1996–1997；佛光大辞典“双论”条；2026-12-28 检索凭证：维基百科／汉译南传大藏经电子本） | 2026-12-28 |
+| yan (speech/language) | 言 | 言（speech/language/statements） | chinese-translate-interpret | SEP “Mohist Canons”／“Translating and Interpreting Chinese Philosophy”（yan 言＝speech/statements/language）＋2026-12-28 检索凭证 | 2026-12-28 |
+| yi (difference) | 異 | 异（difference；与同对举） | chinese-epistemology | SEP “Mohist Canons”／“Epistemology in Chinese Philosophy”（yi 異＝difference vs tong 同）＋2026-12-28 检索凭证 | 2026-12-28 |
+| yong (courage) | 勇 | 勇（courage） | confucius | SEP “Confucius”／“The Emotions in Early Chinese Philosophy”（yong 勇＝courage）＋2026-12-28 检索凭证 | 2026-12-28 |
+| yi (unity) | 壹 | 壹（unity；虚壹而静） | chinese-legalism | SEP “Xunzi”／“Legalism in Chinese Philosophy”（yi 壹＝unity/the One）＋2026-12-28 检索凭证 | 2026-12-28 |
+| yi (hexagram) | 益 | 益（Yi hexagram；第42卦，增益） | chinese-change | SEP “Chinese Philosophy of Change (Yijing)”（Yi 益，Increase, #42）＋2026-12-28 检索凭证 | 2026-12-28 |
+| yijing (medical classics) | 醫經 | 医经 | chinese-phil-medicine | 《汉书·艺文志·方技略》首类（医经七家），学界通行译 medical classics；2026-12-28 检索凭证 | 2026-12-28 |
+| yinian sanqian | 一念三千 | 一念三千 | buddhism-tiantai | 智顗《摩诃止观》核心术语，佛光大辞典收录；2026-12-28 检索凭证 | 2026-12-28 |
+| yiti | 一體 | 一体（万物一体） | chinese-metaphysics | 中国哲学术语（天地万物一体，宋明儒者与中华思想文化术语库“万物一体”）；2026-12-28 检索凭证 | 2026-12-28 |
+| yinming | 因明 | 因明 | analysis | 中国大百科全书“因明（Hetuvidya）”条（fodian.cc 转载）；郑伟宏《佛家逻辑通论》（复旦）；2026-12-28 检索凭证 | 2026-12-28 |
+| yuanjiao | 圓教 | 圆教 | buddhism-tiantai | 天台宗化法四教（藏通别圆）之一；CBETA 线上阅读 T1929《四教义》、T1939《教观纲宗》；2026-12-28 检索凭证 | 2026-12-28 |
+| yuanrong | 圓融 | 圆融 | korean-philosophy | 天台／华严宗通行（圆融、三谛圆融）；CBETA T1939《教观纲宗》；2026-12-28 检索凭证 | 2026-12-28 |
+| yuanrong sandi | 圓融三諦 | 圆融三谛 | buddhism-tiantai | 天台宗核心教义（三谛圆融／圆融三谛）；CBETA T1939《教观纲宗》、台大《天台宗教典论》；2026-12-28 检索凭证 | 2026-12-28 |
+| yifa | 已發 | 已发 | korean-confucianism | 《中庸》“喜怒哀乐之未发谓之中，发而皆中节谓之和”；朱熹《中庸章句》；陈立胜《作为修身学范畴内的“独知”概念之形成》（复旦学报 2016）；2026-12-28 检索凭证 | 2026-12-28 |
+| yinian | 意念 | 意念 | chinese-epistemology | 王阳明“意之所在”；《明清之际阳明学的遭遇与转进》（中国社会科学网 2024）；2026-12-28 检索凭证 | 2026-12-28 |
+| yigen | 意根 | 意根 | chinese-epistemology | 刘宗周“意根”说；丁耘《心物问题与气论》（《中国社会科学》2022年第6期）；2026-12-28 检索凭证 | 2026-12-28 |
+| youhuan | 憂患 | 忧患 | chinese-change | 《周易·系辞》；徐复观“忧患意识”说；《两种“意识”的交集》（文汇报 2017）；2026-12-28 检索凭证 | 2026-12-28 |
+| yuan (pulling) | 援 | 援（援引） | analysis | 《墨子·小取》墨辩四法（譬、侔、援、推）之一；SEP analysis 明配 *Yuan* 援；2026-12-28 检索凭证 | 2026-12-28 |
+| you wu | 有無 | 有无 | daoism | 《老子》《周易》等有无对举；SEP daoism 明配 有無 *yǒuwú*；2026-12-28 检索凭证 | 2026-12-28 |
+| yixiang | 異相 | 异相 | korean-philosophy | 华严六相（总别同异成坏）之一，佛光大辞典收录；SEP korean-philosophy 明配 *yisang* 異相；2026-12-28 检索凭证 | 2026-12-28 |
+| yanyi | 言意 | 言意 | chinese-epistemology | 魏晋玄学核心论题“言意之辨”（汤用彤《魏晋玄学论稿》；台湾博硕士论文“魏晋‘言意之辨’研究”；2026-12-28 检索凭证） | 2026-12-28 |
+| yu | 豫 | 豫 | chinese-change | 《周易》六十四卦卦名（第16卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| yin-yang jia | 陰陽家 | 阴阳家 | chinese-phil-science | 学界通行（《汉书·艺文志》九流十家；百度百科“阴阳家”；Wikipedia “School of Naturalists/Yin-Yang”；2026-12-28 检索凭证） | 2026-12-28 |
+| yi (Nourishment) | 頤 | 颐 | chinese-change | 《周易》六十四卦卦名（第27卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| āyatana | आयतन | 处（十二处） | abhidharma | 《俱舍论》梵汉对勘（玄奘译“十二处”，āyatana＝处）；张瑞良《蕴处界三概念之分析研究》＋2026-12-28 检索凭证 | 2026-12-28 |
+| Yogācāra-Svātantrika-Madhyamaka / Yogācāra Svātantrika Madhyamaka | Yogācāra-Svātantrika-Madhyamaka | 瑜伽行中观自续派（亦译“瑜伽行自续中观派”） | twotruths-india | 汉传／藏传佛学通行译名（《宗义宝鬘》作“瑜伽行中观自续派”；许明银译《章嘉宗义书〈中观派章〉》同）；2026-12-28 检索凭证 | 2026-12-28 |
 
 ## Z
 
@@ -10356,6 +10704,34 @@
 | Zusätze | Zusätze | 补充 | hegel-social-political | 学界通行（学生笔记“补充”，缩写 A） | 2026-11-10 |
 | zygote | — | 受精卵 | 首译（stem-cells） | 学界惯例（胚胎学通行）；凭证 2026-11-09 | 2026-11-09 |
 | Zhigui / 老子指歸 | 老子指歸 | 《老子指归》 | laozi | 汉籍通行书名（汉严遵《老子指归》，王德有点校，中华书局“道教典籍选刊”，1994；2026-12-28 检索凭证：中华书局 zhbc.com.cn／暨南大学图书馆馆藏） | 2026-12-28 |
+| zhi (intention) | 志 | 志（intention/aspiration） | chinese-mind | SEP “Mind (Heart-Mind) in Chinese Philosophy”／“The Emotions in Early Chinese Philosophy”（zhi 志＝intention/aim/aspiration）＋2026-12-28 检索凭证 | 2026-12-28 |
+| zhen (authentic) | 真 | 真（authentic/natural/true；与伪对举） | chinese-translate-interpret | SEP “Daoism”／“Zhuangzi”（zhen 真＝authentic/natural vs wei 偽）＋2026-12-28 检索凭证 | 2026-12-28 |
+| zhenzhi | 真知 | 真知（genuine knowledge） | chinese-epistemology | SEP “Epistemology in Chinese Philosophy”／“Song-Ming Confucianism”（zhenzhi 真知＝genuine knowledge）＋2026-12-28 检索凭证 | 2026-12-28 |
+| zhong (loyalty) | 忠 | 忠（loyalty） | confucius | SEP “Confucius”／“The Emotions in Early Chinese Philosophy”（zhong 忠＝loyalty）＋2026-12-28 检索凭证 | 2026-12-28 |
+| zhi (pointing) | 指 | 指（pointing/designation；墨辩/庄子） | mohist-canons | SEP “Mohist Canons”／“Zhuangzi”（zhi 指＝point/indicate）＋2026-12-28 检索凭证 | 2026-12-28 |
+| zhi (uprightness) | 直 | 直（uprightness） | chinese-mind | SEP “Mind (Heart-Mind) in Chinese Philosophy”／“Confucius”（zhi 直＝uprightness）＋2026-12-28 检索凭证 | 2026-12-28 |
+| zhenxin | 眞心 | 真心（true/authentic mind；禅/韩国佛教） | buddhism-chan | SEP “Chan Buddhism”／“Korean Philosophy”（zhenxin 眞心＝authentic heartmind/True Mind）＋2026-12-28 检索凭证 | 2026-12-28 |
+| ziwo kanxian | 自我坎陷 | 自我坎陷 | chinese-epistemology | 牟宗三哲学术语，学界通行译 self-negation／self-restriction；2026-12-28 检索凭证 | 2026-12-28 |
+| zhen | 震 | 震 | chinese-change | 《周易》六十四卦卦名（第51卦，Zhen，The Arousing／Thunder），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| zhongfu | 中孚 | 中孚 | chinese-change | 《周易》六十四卦卦名（第61卦，Zhongfu，Inner Truth），学界通行；2026-12-28 检索凭证 | 2026-12-28 |
+| zhexue | 哲學 | 哲学 | zhuangzi | 学界通行（philosophy 通译“哲学”，学科通名）；2026-12-28 检索凭证 | 2026-12-28 |
+| zhun | 屯 | 屯 | chinese-change | 卦名（《周易》第3卦 Zhun 屯，Difficulty at the Beginning）；原文具见 en/c/chinese-change.appendix.md；TBX 同批卦名体例；2026-12-28 检索凭证：ctext.org/book-of-changes | 2026-12-28 |
+| zheng ming | 正命 | 正命 | han-dynasty | 汉代三命（正命/随命/遭命）说术语；SEP han-dynasty 明配 *zheng ming* 正命（natural allotment）；2026-12-28 检索凭证 | 2026-12-28 |
+| zhitong | 直通 | 直通 | confucianism-modern | 牟宗三“直通/曲通”对举术语（direct connection）；SEP confucianism-modern 明配 *zhitong* 直通；2026-12-28 检索凭证 | 2026-12-28 |
+| zhenren wuwei | 真人無位 | 真人无位 | buddhism-chan | 临济宗“无位真人”术语（true person of no rank）；SEP buddhism-chan 明配 *zhenren wuwei* 真人無位；2026-12-28 检索凭证 | 2026-12-28 |
+| zhi tian | 知天 | 知天 | xunzi | 《荀子》术语“知天”（knowing Heaven）；SEP xunzi 明配 *zhi tian* 知天；2026-12-28 检索凭证 | 2026-12-28 |
+| zhi xing heyi | 知行合一 | 知行合一 | chinese-epistemology | 王阳明“知行合一”学说；SEP chinese-epistemology 明配 *zhi xing heyi* 知行合一；2026-12-28 检索凭证 | 2026-12-28 |
+| zhi lei | 知類 | 知类 | analysis | 墨家逻辑“知类”（knowing kinds）；SEP analysis 明配 *zhī lèi* 知類；2026-12-28 检索凭证 | 2026-12-28 |
+| zettai mujun(絶対矛盾) | 絶対矛盾 | 绝对矛盾 | japanese-zen | 西田几多郎哲学核心术语（《絶対矛盾的自己同一》1939；青空文库原文；2026-12-28 检索凭证） | 2026-12-28 |
+| zongheng jia | 縱橫家 | 纵横家 | chinese-phil-science | 学界通行（《汉书·艺文志》九流十家；汉典“纵横家”；2026-12-28 检索凭证） | 2026-12-28 |
+| zongxiang | 總相 | 总相 | korean-philosophy | 华严宗六相之一（法藏《华严一乘教义分齐章》“总相者，一舍多德故”；CBETA T1866；2026-12-28 检索凭证） | 2026-12-28 |
+| zide | 自得 | 自得 | chinese-epistemology | 学界通行（《孟子·离娄下》“君子深造之以道，欲其自得之也”；Tiwald, “Getting It Oneself (Zide 自得)”, OUP 2022；2026-12-28 检索凭证） | 2026-12-28 |
+| zhizhi | 致知 | 致知 | chinese-epistemology | 学界通行（《礼记·大学》“致知在格物”；朱熹《大学章句》“致，推极也；知，犹识也”；2026-12-28 检索凭证） | 2026-12-28 |
+| zangjiao | 藏教 | 藏教 | buddhism-tiantai | 天台宗化法四教之一（《教观纲宗》“藏以析空为观”；CBETA T1939；SEP Tiantai Buddhism；2026-12-28 检索凭证） | 2026-12-28 |
+| zhongsheng | 衆生 | 众生 | korean-philosophy | 佛典通行（《佛光大辞典》“众生”条；丁福保《佛学大辞典》；2026-12-28 检索凭证） | 2026-12-28 |
+| zaohua | 造化 | 造化 | korean-philosophy | 道教／中国哲学通行术语（《庄子·大宗师》“以造化为大冶”；道教学术资讯网站“造化”条；2026-12-28 检索凭证） | 2026-12-28 |
+| zaoming | 遭命 | 遭命 | han-dynasty | 王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证 | 2026-12-28 |
+| za jia | 雜家 | 杂家 | chinese-phil-science | 学界通行（《汉书·艺文志》九流十家；ctext.org 汉书艺文志；百度百科“杂家”；2026-12-28 检索凭证） | 2026-12-28 |
 
 ## #
 

@@ -1,14 +1,15 @@
 # 073 任务书：070 剩余与 071 合并收口
 
 - 出单：2026-12-04（用户指令）
-- 状态：**任务书 rev 43（2026-12-28 K1 完成：全量审计 findings 219 条〔high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5〕，逐条可回源 file:line；计数 124／80／44；rev 42 同日 E2 L3 收口；rev 41 复核补遗；rev 40 2026-12-27 K2 行覆盖升门完成）；首版 rev 3 2026-12-10**；原 074 并入 I 组、原 075 并入 H 组，两号销号。**执行面**：085 已完全移交 073（`results/085-handover-2026-12-25.md`）；083 并入 073 执行（`tasks.md` J 组为指针，不计入 124 单元）。写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
-以下只留最近 3 条（rev 43／42／41）：
+- 状态：**任务书 rev 44（2026-12-28 E4 L5 收口：2,748 条 new_candidate 全部判定并落库〔new 376／existing 340／person 516／work 398／pool 234／reject→池 884〕，TBX 10,217→10,593，计数 124／81／43；rev 43 同日 K1 完成；rev 42 同日 E2 L3 收口；rev 41 复核补遗）；首版 rev 3 2026-12-10**；原 074 并入 I 组、原 075 并入 H 组，两号销号。**执行面**：085 已完全移交 073（`results/085-handover-2026-12-25.md`）；083 并入 073 执行（`tasks.md` J 组为指针，不计入 124 单元）。写库、删 Python、改 CI、改结构均属破坏性或高影响动作，须先干跑再执行。
+以下只留最近 3 条（rev 44／43／42）：
+
+- rev 44（2026-12-28 E4 收口）：E4 L5 `new_candidate` 2,748 条经 12 个只读切片子代理初判、主代理归一／去重（7 组重复作品归并）、概念行补全与串行写库——new 376（新写 TBX）／existing 340（归并既有或同批新建）／person 516（交 I 组）／work 398（交 E2）／pool 234／reject 884（非术语留池）；TBX 10,217→10,593（概念层 +376 行）；`pool-l5.tsv` 五态：registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` status=new 53,166（L5 2,526；queued 0）；E4 完成，E 组 5／5、合计 **124 单元／81 完成／43 剩余**（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；证据 `results/e4-l5-write-report.md`、`results/e4-l5-report.md`。
 
 - rev 43（2026-12-28 K1 收口）：多子代理只读切片审计 `sep-core` 全部源码、`.github/workflows/*.yml` 与 `Cargo.toml`／`deny.toml`／规则机器事实源；主代理合并校验 file:line 与状态，产出 `results/k1-findings.tsv`（219 条：high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）与 `results/k1-report.md`；K1 完成，K 组 2／3、合计 **124 单元／80 完成／44 剩余**（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）；K3 待执行。
 
 - rev 42（2026-12-28 E2 收口）：E2 L3 `in_catalog` 1,165 条经 b1–b14 全部逐条回源裁定并落库——new 187（新写 TBX）／existing 147（归并既有或同批新建条目）／deferred 831（留池并记理由）；TBX 10,030→10,217（概念层 188 行同步）；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` status=new 55,934（L3 18,975；queued 2,768）；E2 完成，E 组 3→4／5、合计 **124 单元／79 完成／45 剩余**（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）；证据 `results/e2-l3-write-report.md`、`results/e2-adjudication.tsv`、`results/e2-l3-report.md`。多子代理只读切片裁定由用户 2026-12-28 当轮批准，主代理逐条复核后串行写库。
 
-- rev 41（2026-12-28 复核补遗）：`results/073-review-2026-12-28.md` 独立复算 E2 b1–b6（410 行：new 41／existing 60／deferred 309；TBX 10,071；池 new 56,689，L3 19,730；`pool-l3.tsv` 755／19,235／150）与 K2，发现并补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口；任务书 E2 状态行补写库进度、`spec.md` rev 7、`e2-l3-report.md` 与 `specs/076-073-supplement/execution-log.md` 补记；不改任务定义、验收判据与计数（124／78／46）。
 
 - rev 40（2026-12-27 K2 收口）：行覆盖本地 77.30%→**80.67%**（71,202 行／未覆盖 13,760）、CI **80.48%**，`08affbda`（run `52114625350`）与 `e0feee24`（run `52118648580`）连续两次 CI 绿后按 `specs/080` §4 上调 `.github/workflows/rust.yml` 的 `--fail-under-lines` 70→80（注释记实测与运行号）；K2 完成，K 组 1／3，合计 **124 单元／78 完成／46 剩余**（剩余 46＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）；证据 `results/k2-coverage.md`。
 - rev 38（2026-12-27 用户裁定 I 组执行模式）：复核实测 I 组仅 `c` 波开工、自 2026-12-10 起零推进（`c` 波完成 23／171、全库 1.2%；已裁定 1,287 行，队列自估 7,389 行），用户在四项请批中选定“常设授权并行只读裁定”：073-I 的只读裁定切片可由主代理滚动子代理，写库仍由主代理单线程并逐条核对，073 关闭即失效（ADR-0136；`i-az-sweep.md` §10.2 改写、`rules/06` §子代理禁用增常设例外、`AGENTS.md` 硬约束行同步）。同轮裁定：A4.3 本周启动首份净构记录；CI 连红防线与 `sep check golden` 入门禁矩阵（ADR-0135，`sep check --all` 自 30 门）。**不改任务定义、验收判据与计数**（121／77／44 不变）。
@@ -397,7 +398,7 @@
 
 ### 073-E4 L5 原文层（源 T055）
 
-- **状态**：部分完成（2026-12-20 验收复核过；用户裁定选 2 重开补写库：`pool-l5.tsv` 5,294 行 0 未分（new_candidate 2,748 全有 owner/date、pool 1,970、person_like 228、work_like 164、registered 184）；`l5-und-review.tsv` 100 条复核 68 补列／32 留—；`sep-core/tests/e4_l5.rs` 通过；**2026-12-21 68 条补原文列已写 TBX**（source/source_lang 与复核表 68/68 一致，MD 重渲染）；20 条变体匹配既有 TBX 归 registered；待办：2,748 条 new_candidate 人工判定与新登记写 TBX）。
+- **状态**：**完成（2026-12-28）**。2026-12-20 产出验收通过（`pool-l5.tsv` 5,294 行五态 0 未分）；2026-12-21 68 条补原文列已写 TBX、20 条变体匹配既有 TBX 归 registered；2026-12-28 经 12 个只读切片子代理逐条判定、主代理归一／去重与写库：2,748 条 new_candidate → new 376（新写 TBX）／existing 340（归并既有或同批新建）／person 516（交 I 组）／work 398（交 E2）／pool 234／reject 884（非术语留池）；TBX 10,217→10,593（概念层 +376 行）；`pool-l5.tsv` 终态 registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` new 53,166（L5 2,526；queued 0）；`sep-core/tests/e4_l5.rs` 通过；证据 `results/e4-l5-write-report.md`、`results/e4-l5-report.md`、`tasks/manifests/2026-12-28-e4-1.json`–`e4-12.json`。
 - **目标**：`foreign`＋`arabic`＋`greek`＋`cjk`＋`devanagari`＋`hebrew`＋`cyrillic` 5,294 条；与 TBX 现有键对账，分“补原文列／新登记／留池”三态。
 - **任务**：补列按 ADR-0087（查无留“—”为终态）；新登记走 W1 同批判定；产出 `results/pool-l5.tsv`。
 - **验收**：5,294 条 0 未分；补列可复核；新登记有 owner／日期。
@@ -655,16 +656,16 @@ I 组不是“拿到就能跑”；前置分四层，**硬门是 A0，A0 的硬�
 | B | 5 | 5 | 0 | B1–B5 |
 | C | 3 | 3 | 0 | C1–C3 |
 | D | 7 | 7 | 0 | D1–D7 |
-| E | 5 | 4 | 1 | E1–E5（T052 移 I33；E1／E2／E3／E5 完成；E4 部分完成待写库） |
+| E | 5 | 5 | 0 | E1–E5 全部完成（E4 于 2026-12-28 完成） |
 | F | 3 | 3 | 0 | F1–F3 |
 | G | 2 | 1 | 1 | G1–G2；余 G2（等 I 回传） |
 | H | 4 | 3 | 1 | H1–H4（H0 已完成，不计）；余 H1（影子观察期未满） |
 | I | 35 | 4 | 31 | I0＋27 波＋I28＋I29–I33＋I34（I31／I32／I33 完成） |
 | Z | 8 | 0 | 8 | Z1–Z8 |
 | K | 3 | 2 | 1 | K1–K3（085 全量审计加固承接；2026-12-27 用户裁定入册，见 §14；K1／K2 完成，K3 待执行） |
-| **合计** | **124** | **80** | **44** | 116＋A3.5–A3.8 四单元＋A0.0b 单列＋A2.3c／A2.3e 两单元＋K 三单元；T068 为伞任务，与 A2／A3 重叠计数；剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8；J 组（083）不计入，实余 191 |
+| **合计** | **124** | **81** | **43** | 116＋A3.5–A3.8 四单元＋A0.0b 单列＋A2.3c／A2.3e 两单元＋K 三单元；T068 为伞任务，与 A2／A3 重叠计数；剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8；J 组（083）不计入，实余 191 |
 
-- 当前计数（2026-12-28 rev 43；上一口径 rev 42 为 124／79／45）：**124 单元／80 完成／44 剩余**。**变更说明**：K1 全量审计 findings 清单完成（219 条，见 `results/k1-findings.tsv`／`results/k1-report.md`），K1 完成、K 组 2／3、完成 79→80、剩余 45→44（剩余 44＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）。rev 42 口径（2026-12-28，E2 收口：124／79／45）：E2 L3 逐条回源裁定与写库全部完成（1,165 条：b1–b14，new 187／existing 147／deferred 831；TBX 10,030→10,217；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` new 55,934，L3 18,975，queued 2,768），E2 完成、E 组 3→4／5、完成 78→79、剩余 46→45（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）。**变更说明**：E2 L3 逐条回源裁定与写库全部完成（1,165 条：b1–b14，new 187／existing 147／deferred 831；TBX 10,030→10,217；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` new 55,934，L3 18,975，queued 2,768），E2 完成、E 组 3→4／5、完成 78→79、剩余 46→45（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）。rev 41 口径（124／78／46）与 rev 40 口径（124／78／46，K2 完成；完成 77→78、剩余 47→46）：K2 行覆盖升门完成（本地 80.67%／CI 80.48%，`--fail-under-lines` 70→80；`results/k2-coverage.md`）。rev 39 口径（2026-12-27；上一口径 2026-12-26 归一化为 121／77／44）：124 单元／77 完成／47 剩余；**变更说明**：用户 2026-12-27 裁定 085 移交时未动的三块（审计 findings 清单、覆盖率升 ≥80% 并升门、剩余缺陷修复）立 K 组并计入执行单元（§14），合计 121→124、剩余 44→47，完成数不变；J 组（083）仍不计入，实余由 195 校正为 **191**（4 条葡文已于 2026-12-25 完成，083 `tasks.md` 补勾）。
+- 当前计数（2026-12-28 rev 44；上一口径 rev 43 为 124／80／44）：**124 单元／81 完成／43 剩余**。**变更说明**：E4 L5 `new_candidate` 2,748 条全部判定并落库（new 376／existing 340／person 516／work 398／pool 234／reject 884；TBX 10,217→10,593；`pool-l5.tsv` registered 900／person_like 744／work_like 562／pool 3,088／new_candidate 0；`term-pool.json` new 53,166，L5 2,526，queued 0），E4 完成、E 组 4→5／5、完成 80→81、剩余 44→43（剩余 43＝A4.3 1＋G2 1＋H1 1＋I 31＋K3 1＋Z 8）。rev 43 口径（124／80／44，K1 完成：219 条 findings）；rev 42 口径（124／79／45，E2 L3 收口：1,165 条 new 187／existing 147／deferred 831，TBX 10,217）；rev 40／41 口径（124／78／46，K2 升门完成；rev 41 复核补遗）；rev 39 口径（124／77／47，K 组入册）。
 - 上一口径（2026-12-26 归一化核定；再上一口径 2026-12-24 rev 35 为 119／75／44）：**121 单元／77 完成／44 剩余**。**变更说明**：2026-12-26 归一化发现 `tasks.md` 的 A 节实有 47 条勾选项，而 §11 原按“A 组 43＋单列 A0.0／A0.0b”只承认 45 条，差 2 条为 **A2.3c**（HTML 纯度 113 处修复，2026-12-13 用户裁定后完成）与 **A2.3e**（英文页源文定界符补遗，2026-12-23 用户指令完成）；两条均为实际完成的工作，故按事实入册：A 组 43→45、A2 12→14、合计 119→121、完成 75→77，**剩余 44 不变**（两项本已完成，不影响剩余构成）。分组见上表；证据见 `results/a-group-audit-2026-12-18.md`、`b-group-audit-2026-12-19.md`、`c-group-audit-2026-12-19.md`、`d-group-audit-2026-12-19.md`、`f-group-audit-2026-12-19.md`、`h-group-audit-2026-12-19.md`、`h1-status-2026-12-19.md`、`pool-l2-report.md`、`i31-alias-review.md`、`e3-l4-report.md`、`e2-l3-report.md`、`e4-l5-report.md`、`e1-term-shape-report.md`、`w5-summary.md`、`non-i-full-review-2026-12-20.md`、`results/073-review-2026-12-25.md`。
 - 源任务映射：070 未完成 30 项＋071 未完成 36 项＋原 074 35 单元＋原 075 3 批次＝104 项；另设 A0／A1.10／E5／H4／Z7 等收口单元，合计 108；再计入 A0.0／A0b／A0c 与 A2.2b／A2.3b／A2.5b 三 lint 门，合计 114（T068 伞任务只计一次）。rev 4 草案（2026-12-15）再增 A0.0b 与 A3.5–A3.8，合计 119；A0.0／A0.0b 单列，A 组为 43。**2026-12-26 归一化**追加 A2.3c／A2.3e 两单元（原漏计），合计 119→**121**，A 组 43→**45**（A2 12→14）；A0.0／A0.0b 仍单列不计入 A 组。
 - 批次：A 组按 A0.0→A1→A2→A5→A3→A4 分 6 批（A0.0 为删除前置）；B 组 5 批；C／D／E／F／G／H 各按任务分批；I 组按 8 批（P0＋6 大节＋8 中节＋8 小节＋W2＋W4＋回传）；Z 组 1 批＋Z7 复算 1 批。具体批次在 `plan.md`。A3.2 只作残项收口与终验，不再承担批量删除。
