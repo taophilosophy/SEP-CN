@@ -1,0 +1,71 @@
+slug	key	target_key	target_exists	decision	date	owner
+capability-approach	primary goods	primary social goods	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causal-explanation-science	kairetic model	kairetic account	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+church	ramified type	ramified type theory	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+church	simple type	simple type theory	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+church	simple type theory	simple type theory	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+church	church’s thesis	Church's thesis	yes	库内已有 Church's thesis（b3 已登记），撇号变体同键，并键不新建	2026-12-29	I-c-b4
+causation-law	direct cause	proximate cause	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-law	factor test	substantial factor test	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-law	proximate cause tests	proximate cause	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+color	color system	color order systems	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+color	human color vision	color vision	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-probabilistic	direct cause	direct cause	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-regularity	kairetic account	kairetic account	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+common-good	prioritarianism	prioritarian / Prioritarianism	yes	库内已有合写键 prioritarian / Prioritarianism＝优先主义，同族异形并键不新建	2026-12-29	I-c-b4
+common-good	joint activity	joint activity	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+confirmation	bayesian relevance confirmation	relevance confirmation	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+confirmation	permissivism	epistemic permissivism	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-metaphysics	token causal relations	causal relation	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+ceteris-paribus	better best	better best system	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+ceteris-paribus	caeteris paribus	ceteris paribus	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+ceteris-paribus	counterfactual supposition	counterfactual suppositions	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+ceteris-paribus	lange’s stability theory	stability theory	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+ceteris-paribus	best systems account	best system	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+ceteris-paribus	comparative cp-law	comparative cp-laws	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	initial subsequences	initial subsequence	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	measure zero set	measure zero	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	standard lebesgue measure	lebesgue measure	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	chance functions	chance function	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	von mises-random	vm-random sequences	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	schnorr random	schnorr randomness	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	trial principle	stable trial principle	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chance-randomness	church’s thesis	Church's thesis	yes	库内已有 Church's thesis（b3 已登记），撇号变体同键，并键不新建	2026-12-29	I-c-b4
+chance-randomness	computable measures	computable measure	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-complexity	turing machine model	turing machine	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-complexity	deterministic turing	deterministic turing machine	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-complexity	descriptive complexity theory	descriptive complexity	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-complexity	edmonds thesis	cobham-edmonds thesis	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-mind	memory location	memory locations	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-mind	network models	neural network models	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-mind	supervene upon	supervenience / supervenient	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-mind	content-involving computationalists	content-involving computationalism	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+computational-mind	turing-style model	turing-style computation	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chinese-room	chinese room scenario	Chinese Room / Chinese Room argument	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chinese-room	room scenario	Chinese Room / Chinese Room argument	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chinese-room	room thought experiment	thought experiment / Thought Experiments	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chinese-room	system reply	systems reply	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chinese-room	digital computers	digital computer	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chinese-room	thought experiments	thought experiment / Thought Experiments	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+convention	coarse correlated	coarse correlated equilibrium	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consequentialism-rule	cost benefit analysis	cost-benefit analysis	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+collective-intentionality	collective intentional	collective intentionality	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+collective-intentionality	individual ownership thesis	individual ownership	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+collective-intentionality	ownership thesis	individual ownership	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+collective-intentionality	collective intentional attitudes	intentional attitudes	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+contextualism-epistemology	knowledge attributing	knowledge attributions	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-counterfactual	equations framework	structural equations framework	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-counterfactual	counterfactual approach	Theory	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+causation-counterfactual	probabilistic causation	probabilistic causality	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chimeras	paradigmatic persons	paradigmatic person	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+chimeras	unequal consideration model	unequal consideration	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-higher	higher-order representations	higher-order representation	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-higher	purely recognitional concepts	recognitional concepts	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-neuroscience	neural representations	Representation	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-neuroscience	workspace theory	global workspace theory	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-representational	sensory qualities themselves	quality	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-temporal	extensional approach	extensional model	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-temporal	retentional approaches	retentional approach	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+consciousness-unity	two-streams model	two-stream model	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+contractualism	scanlon’s contractualism	scanlonian contractualism	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4
+corruption	integrity system	integrity systems	yes	并键申请→归并既有键（不新建）	2026-12-29	I-c-b4

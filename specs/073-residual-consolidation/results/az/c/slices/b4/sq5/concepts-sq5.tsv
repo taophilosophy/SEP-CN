@@ -1,0 +1,54 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+literal meaning	语义学中与语词在隐喻性用法下所传达的意义相对的、由语言符号按常规编码而成的意义。	形而上学与认识论.语言哲学	关联：conversational implicature；关联：presupposition	D1	category-mistakes
+metaphorical meaning	说话者说出一个隐喻时实际传达的、须由听者据语境重构建而非由语词常规编码所得的意义。	形而上学与认识论.语言哲学	关联：conversational implicature；关联：live metaphor	D1	category-mistakes
+selectional features	生成语法为词项标注的、规定其论元须属某一语义类别方能合法组合的语义特征。	形而上学与认识论.语言哲学	关联：syntactic approach；关联：semantic content	D2	category-mistakes
+complex sentences	由两个或以上分句经逻辑联结词组合而成、其真值随成分真值与空缺而定的句子。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：logical connective；关联：truth value / truth values	D2	category-mistakes
+identity functor	把某范畴的每个对象与每个态射都映到其自身的、由该范畴到其自身的函子。	科学、逻辑与数学.数学哲学	关联：Category Theory；关联：forgetful functor	D1	category-theory
+left adjoint	与右伴随函子相对、使两复合函子间存在单位与上单位自然变换的函子。	科学、逻辑与数学.数学哲学	关联：adjoint functors；关联：natural transformations	D2	category-theory
+right adjoint	与左伴随函子相对、在伴随对中构成自然同构另一侧的函子。	科学、逻辑与数学.数学哲学	关联：adjoint functors；关联：natural transformations	D2	category-theory
+topos theory	以拓扑斯为基本对象、研究其内部逻辑与集合论意涵的范畴论分支。	科学、逻辑与数学.数学哲学	上位：Category Theory；关联：topos	D1	category-theory
+temporal asymmetry	因果关系在时间上由较早事件指向较晚事件而非相反、并须由反事实依赖与过度决定的不对称来解释的性质。	形而上学与认识论.形而上学	关联：causal asymmetry；关联：overdetermination	D1	causation-counterfactual
+moral status framework	把人类物质注入动物致其道德地位升至正常成年人之位、而相应义务未获尊重视为嵌合体研究核心过错的伦理框架。	价值理论.应用伦理学	关联：borderline persons；关联：human dignity	D1	chimeras
+paradigmatic person	完全满足人格标准、因而不折不扣具备人格地位的个体，与仅具感受能力的动物相对。	价值理论.应用伦理学	关联：borderline persons；关联：Sentience	D1	chimeras
+personhood-relevant properties	构成或影响一个存在者是否算作人格者的那些属性，按程度多寡而分。	价值理论.应用伦理学	关联：borderline persons；关联：Sentience	D2	chimeras
+borderline-personhood argument	以大型猿类处人格者与普通动物之间、其人格性使其享近乎完满道德地位为据反对嵌合体研究的论证。	价值理论.应用伦理学	关联：borderline persons；关联：chimeric research	D1	chimeras
+protoplasm theory	以细胞内的原生质为动植物共有的生命基本物质、并据此解释细胞现象的一种十九世纪生物学理论。	科学、逻辑与数学.生物哲学	关联：cell biology；关联：cell components	D1	cell-biology
+light microscope	以可见光与透镜成像、受光波长限制而分辨率有限的一类显微镜。	科学、逻辑与数学.生物哲学	关联：electron microscopy；关联：cell biology	D2	cell-biology
+prima facie obligation	在无更强相反理由时成立、但可被其他道德考量所压制的义务。	价值理论.规范伦理学	关联：prima facie duty；关联：obligation	D1	chisholm
+concrete events	在时空中发生、可同一地重复指称、有别于命题与事实的那类存在者。	形而上学与认识论.形而上学	关联：proposition；关联：Temporal Parts	D1	chisholm
+ontological scheme	对存在者种类作穷尽且互斥的范畴划分、并据此确定本体论承诺的一套架构。	形而上学与认识论.形而上学	关联：proposition；关联：Categories	D1	chisholm
+primary objects	Chisholm 分体论中严格服从极端分体本质主义、其任一部分皆不可替换的基本存在者。	形而上学与认识论.形而上学	关联：Temporal Parts；关联：mereological essentialism	D2	chisholm
+closure denial	主张知识不与所蕴涵的结论一并传递、从而拒绝知识闭合原则成立的一类立场。	形而上学与认识论.认识论	关联：closure failure；关联：transmissivism	D1	closure-epistemic
+moorean inference	由“这是我的双手”这类日常断言出发、推出外部世界存在并据以驳倒怀疑论假设的论证形式。	形而上学与认识论.认识论	关联：epistemic closure；关联：transmissivism	D1	closure-epistemic
+wholesale skeptical hypotheses	一举否定几乎全部外部世界知识、而非只针对某一具体主张的怀疑论假设。	形而上学与认识论.认识论	关联：epistemic closure；关联：closure failure	D2	closure-epistemic
+lottery-esque propositions	与彩票中奖结果同构、纵使为真也因概率过低而不能算作被知道的那种命题。	形而上学与认识论.认识论	关联：safety；关联：epistemic closure	D2	closure-epistemic
+higher-order theory	以某一心理状态被另一次高阶表征（知觉或思想）所指向方成为有意识的主张为核心的一类意识理论。	形而上学与认识论.心灵哲学	关联：higher-order representation；关联：higher-order thought	D1	consciousness-higher
+first-order state	在高阶理论中被高阶表征所指向、本身直接指向世界的心理状态。	形而上学与认识论.心灵哲学	关联：higher-order representation；关联：perceptual experience	D2	consciousness-higher
+inner sense theory	把高阶表征理解为一种指向内部、类似知觉的扫描活动的高阶知觉式理论。	形而上学与认识论.心灵哲学	关联：higher-order perception；关联：introspection	D1	consciousness-higher
+mental-state consciousness	一个心理状态因其自身被意识所把握而具有的意识性，区别于意识活动的意识性。	形而上学与认识论.心灵哲学	关联：phenomenal consciousness；关联：introspection	D2	consciousness-higher
+phenomenological movement	二十世纪初由胡塞尔奠基、以现象学方法研究意识与经验的一大学术传统。	西方哲学史.现代哲学	关联：phenomenological tradition；关联：intentionality	D1	consciousness-intentionality
+reflective self-consciousness	主体通过反思把自身意识状态当作对象加以把握而对自身形成的意识。	形而上学与认识论.心灵哲学	关联：introspection；关联：self-consciousness	D1	consciousness-intentionality
+relationalism	主张知觉经验在本质上是主体与世界之间的一种关系、而非仅具表征内容的立场。	形而上学与认识论.心灵哲学	关联：representationalism；关联：intentionalism	D2	consciousness-intentionality
+intentional consciousness	布伦塔诺意义上指向某对象、并因内部知觉而同时被把握的意识活动。	形而上学与认识论.心灵哲学	关联：intentionalism；关联：phenomenal consciousness	D2	consciousness-intentionality
+receptive field	感觉神经元在受体表面上受特定刺激驱动而放电的那一空间或特征区域。	科学、逻辑与数学.认知科学哲学	关联：visual perception；关联：visual system	D1	consciousness-neuroscience
+superior colliculus	中脑背侧参与眼动与多感觉整合、对视觉加工亦有作用的成对结构。	科学、逻辑与数学.认知科学哲学	关联：visual perception；关联：visual system	D2	consciousness-neuroscience
+no-report paradigms	不以被试口头报告为指标、改由眼动或生理信号推断其意识内容的实验设计。	科学、逻辑与数学.认知科学哲学	关联：introspection；关联：access consciousness	D1	consciousness-neuroscience
+response criterion	信号检测论中观察者据以把知觉证据判为“有信号”的那一内部阈限。	科学、逻辑与数学.认知科学哲学	关联：signal detection theory；关联：visual perception	D1	consciousness-neuroscience
+retentional approach	以意识虽只限于当下瞬间、却借滞留把握刚过阶段的说法来解释时间经验的一类模型。	形而上学与认识论.心灵哲学	关联：retentional model；关联：retentionalism	D1	consciousness-temporal
+extensional view	主张时间上延展的现象本身直接进入当下经验、无须滞留中介的一类立场。	形而上学与认识论.心灵哲学	关联：extensional model；关联：temporally extended	D1	consciousness-temporal
+overlap model	Dainton 的延展模型变体：相邻的延展意识活动部分重叠、共享共同部分而避免重复。	形而上学与认识论.心灵哲学	关联：extensional model；关联：specious present	D1	consciousness-temporal
+experienced duration	在本身无长度可辨的体验瞬间中被把握到的、具一定长度的绵延。	形而上学与认识论.心灵哲学	关联：specious present；关联：retentional model	D2	consciousness-temporal
+james’ argument	由经验的相继与对相继的经验之别推出意识在时间上必为一统一整体的论证形式。	形而上学与认识论.心灵哲学	关联：unified consciousness；关联：diachronic unity	D1	consciousness-unity
+split-brain consciousness	两半球因胼胝体切断而各自形成可分离的意识流时所呈现的统一性难题。	形而上学与认识论.心灵哲学	关联：co-consciousness；关联：access consciousness	D1	consciousness-unity
+representational unity	意识内容在表征结构层面相互贯通、而非仅在现象层面相连的统一形态。	形而上学与认识论.心灵哲学	关联：unified consciousness；关联：representationalism	D2	consciousness-unity
+access disunity	现象层面的统一与取用层面的分裂同时并存、因而“统一”须分层面判定的情形。	形而上学与认识论.心灵哲学	关联：access consciousness；关联：unified consciousness	D2	consciousness-unity
+scanlonian contractualism	以“无人能合理拒斥”为道德原则唯一检验标准、由斯坎伦提出并被本文采用的那种契约论。	价值理论.规范伦理学	关联：reasonable rejection；关联：contractualism	D1	contractualism
+forfeiture view	认为当事人漠视警示即丧失指望他人避害或救助之权利的说明，斯坎伦用以对照其取舍价值说。	价值理论.规范伦理学	关联：reasonable rejection；关联：moral responsibility	D1	contractualism
+moral reaction responsibility	当事人因其所为而使责怪、怨恨、称赞或感激之类道德反应成为恰当的那种责任。	价值理论.规范伦理学	关联：moral responsibility；关联：blame	D2	contractualism
+individual corruption	公职人员以私人利益换取向行贿者提供服务、且与制度程序正当性无关的贪腐形态。	价值理论.政治与社会哲学	关联：institutional corruption；关联：personal corruption	D1	corruption
+integrity systems	以透明度、伦理培训等预防性机制与调查惩处等反应性机制组合而成的反腐制度安排。	价值理论.政治与社会哲学	关联：institutional corruption；关联：institutional role	D1	corruption
+corrupt character	因反复实施腐败行为而被侵蚀败坏、并因此可被追究道德责任的品格状态。	价值理论.规范伦理学	关联：personal corruption；关联：moral character	D2	corruption
+causal account	以行为是否具有削弱制度程序或颠覆制度宗旨的因果效果为构成要件来界定制度性腐败的说明。	价值理论.政治与社会哲学	关联：institutional corruption；关联：institutional role	D2	corruption
+cyrenaic succession	自阿里斯提波开创、经其学派继承人递嬗而下的一脉昔勒尼派师承谱系。	西方哲学史.古代哲学	关联：orthodox cyrenaics；关联：cyrenaic sects	D2	cyrenaics
+epistemological stance	昔勒尼派认为人只可直接把握自身感受、无从确知外物本性的认识论主张。	形而上学与认识论.认识论	关联：pathê；关联：hedonism	D2	cyrenaics
+perceiving subject	昔勒尼派认识论中只对其自身感受有直接通道、不能及于外物的感知者。	形而上学与认识论.认识论	关联：pathê；关联：cyrenaic school	D2	cyrenaics

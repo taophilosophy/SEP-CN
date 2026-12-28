@@ -27,7 +27,7 @@ SLICES = os.path.join(ROOT, 'specs', '073-residual-consolidation', 'results', 'a
 TBX = os.path.join(ROOT, 'baseline', 'termbase', 'terms.tbx')
 
 GRADES = {'A_direct', 'B_check', 'C_deferred', 'I_person', 'W_work'}
-EXITS = {'registered', 'deferred', 'person_line', 'work_line', 'reject_fragment', 'reject_trunc', 'verify'}
+EXITS = {'registered', 'deferred', 'person_line', 'work_line', 'reject_fragment', 'reject_trunc', 'verify', 'merge_request'}
 COLS = {
     'adjudication': ['slug', 'key', 'type', 'freq', 'grade', 'translation', 'basis', 'exit'],
     'concepts': ['key', 'definition', 'subjectField', 'relatedConcept', 'D_grade', 'anchor'],

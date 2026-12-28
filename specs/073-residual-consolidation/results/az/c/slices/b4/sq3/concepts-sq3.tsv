@@ -1,0 +1,48 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+human diversity	可行能力进路据以调整资源与可行能力之间换算的个体与社会差异事实。	价值理论.政治与社会哲学	上位：capability approach；关联：conversion factors	D1	capability-approach
+high liberals	以基本自由优先、对经济自由仅作薄弱保护的一组自由主义立场的群体称谓。	价值理论.政治与社会哲学	上位：liberalism；关联：classical liberalism	D1	capitalism
+economic liberties	个人在财产取得、契约缔结与交易中所享有的、是否列入基本自由清单的资格。	价值理论.政治与社会哲学	上位：liberalism；关联：economic freedom	D1	capitalism
+liquidity preference	凯恩斯用以说明人们宁愿持有现金而不愿购入生息资产的持币倾向。	科学、逻辑与数学.社会科学哲学	关联：capital accumulation；关联：market economy	D1	capitalism
+white supremacy	主张白人群体在制度与文化上应居于支配地位的意识形态与制度安排。	价值理论.性别、种族与性哲学	上位：racism；关联：racial capitalism	D1	capitalism
+social matrix	个体由亲属、礼俗与共同实践所嵌入的关系性社会脉络。	哲学传统.中国哲学	关联：li；关联：relational obligation	D2	chinese-translate-interpret
+moral feelings	徐复观以体认来说明的那种直接、不可反驳且指向道德行为的感受。	哲学传统.中国哲学	上位：moral emotion；关联：moral sense	D2	confucianism-modern
+transmitted culture	经社会学习在人际间传播并累积、而非由环境线索触发的那部分文化内容。	科学、逻辑与数学.认知科学哲学	上位：cultural evolution；关联：cultural variants	D1	culture-cogsci
+customary senses	丘奇语义学中名称依既定语言惯例所表达、与间接涵义相对的涵义层面。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：individual concepts；关联：intension	D1	church
+russell-myhill paradox	由命题与其所涉命题类相互关联而产生的对角线式矛盾。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：paradox；关联：ramified type theory	D1	church
+impredicative definitions	在定义项中量化及于被定义对象所属全体的定义方式。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：definition；关联：predicative	D1	church
+individual power	克拉克用以指必属单一不可分实体的能力范畴，与可分割的广延相对。	形而上学与认识论.形而上学	上位：generical powers；关联：composition principle	D1	collins
+causal contribution	违法行为或其他因素对损害发生或扩大所起作用的大小，与过错并列作为责任量定依据。	价值理论.法哲学	关联：proximate cause	D1	causation-law
+liability rules	以事后赔偿为救济、由第三方裁断来确定负担的法律规则类型。	价值理论.法哲学	关联：liability；关联：legal causation	D1	causation-law
+substantial factor test	被告行为对损害有重要促成作用即认定因果关系的检验标准。	价值理论.法哲学	上位：substantial factor；关联：proximate cause	D1	causation-law
+cause-in-fact	以若无此行为则损害不会发生为判准的事实层面关联。	价值理论.法哲学	关联：legal cause	D1	causation-law
+standard conditions	使颜色倾向得以正常显现的观察者与照明等环境参数组合。	形而上学与认识论.心灵哲学	上位：color dispositionalism；关联：color experiences	D1	color
+relational properties	只在观察者与观察条件的特定关联中才成立的性质类型。	形而上学与认识论.形而上学	上位：color relationalism；关联：color realism	D1	color
+color order systems	按既定规则排列颜色样本并给每种颜色唯一标号的颜色体系。	形而上学与认识论.心灵哲学	上位：color science；关联：unique hues	D1	color
+perceived color	观察者在特定观察条件下实际看到的颜色，与物体自身的物理色相对。	形而上学与认识论.心灵哲学	上位：color experiences；关联：color vision	D1	color
+mixed cause	在同一总体中于不同子总体分别提高与降低结果概率的因素。	科学、逻辑与数学.一般科学哲学	上位：Causation；关联：causal relation	D1	causation-probabilistic
+positive cause	在每一背景语境中都提高其结果出现概率的因素。	科学、逻辑与数学.一般科学哲学	上位：Causation；关联：causal relation	D1	causation-probabilistic
+causally neutral	在每一背景语境中对结果出现概率都无改变的因素。	科学、逻辑与数学.一般科学哲学	上位：Causation；关联：causal relation	D1	causation-probabilistic
+negative cause	在每一背景语境中都降低其结果出现概率的因素。	科学、逻辑与数学.一般科学哲学	上位：Causation；关联：causal relation	D1	causation-probabilistic
+temporal precedence	因果关联中原因发生时间早于结果这一方向性条件。	形而上学与认识论.形而上学	上位：regularity theory；关联：causal relation	D1	causation-regularity
+regular connection	同类原因恒常伴随同类结果而构成的规律性关联。	形而上学与认识论.形而上学	上位：regularity theory；关联：Causation	D1	causation-regularity
+humean regularity theory	把因果化归为时空接近、时间在先与规则性联结三条件的立场。	形而上学与认识论.形而上学	上位：regularity theory；关联：Causation	D1	causation-regularity
+spatiotemporal contiguity	因与果在时间与空间上彼此紧邻这一关联条件。	形而上学与认识论.形而上学	上位：regularity theory；关联：causal relation	D1	causation-regularity
+antidiscrimination law	以禁止基于受保护特征的差别待遇为内容的部门法总体。	价值理论.法哲学	上位：Antidiscrimination Principle；关联：civil rights	D1	civil-rights
+nondiscrimination rights	公民免于因种族、性别等受保护特征而受差别对待的资格。	价值理论.法哲学	上位：civil rights	D1	civil-rights
+anti-subordination principle	以消除群体屈从地位、而非仅纠正归类不当为平等标准的原则。	价值理论.法哲学	上位：equality；关联：equal protection	D1	civil-rights
+formal equality	仅要求同类事项同样对待、不问实质起点的平等标准。	价值理论.法哲学	上位：equality	D1	civil-rights
+communal conception	把共同利益视为公民身份所固有、先于私人身份的一种共同善构想。	价值理论.政治与社会哲学	上位：common good；关联：citizenship	D1	common-good
+public roles	公民在公共生活中据以行事、伴随特定义务与推理方式的职务位置。	价值理论.政治与社会哲学	上位：citizenship；关联：political morality	D1	common-good
+burden sharing	公民依共同善要求分摊公共负担而非各自回避的实践。	价值理论.政治与社会哲学	上位：common good；关联：relational obligation	D1	common-good
+equal citizenship	公民共有的平等身份及由该身份所附带的利益集合。	价值理论.政治与社会哲学	上位：citizenship；关联：justice as fairness	D1	common-good
+predicate modifier	改变谓词外延却保留其主类归属的限定成分。	形而上学与认识论.语言哲学	上位：predication；关联：compositionality	D1	computational-linguistics
+sentence transduction	把内部意义表示映射为具体语句的自动转写过程。	科学、逻辑与数学.计算与信息哲学	上位：computational linguistics；关联：meaning representation	D1	computational-linguistics
+sentiment analysis	自动判定文本所表达的情感倾向与评价极性的任务。	科学、逻辑与数学.计算与信息哲学	上位：computational linguistics；关联：meaning representation	D1	computational-linguistics
+word sense disambiguation	在多义词的诸义项中依语境选定其一的计算任务。	科学、逻辑与数学.计算与信息哲学	上位：computational linguistics；关联：meaning representation	D1	computational-linguistics
+consequence condition	确证在逻辑蕴涵关系下向较弱命题传递的条件族。	科学、逻辑与数学.一般科学哲学	上位：entailment；关联：hypothetico-deductive	D1	confirmation
+evidence statement	作为确证依据被给出的观察性陈述。	科学、逻辑与数学.一般科学哲学	上位：evidence；关联：hypothetico-deductive	D1	confirmation
+irrelevant conjunction	与假说无关的合取仍随假说一并获确证的难题。	科学、逻辑与数学.一般科学哲学	上位：hypothetico-deductive；关联：evidence	D1	confirmation
+predictive inference condition	确证对全称概括成立即应对其单例成立所加的条件。	科学、逻辑与数学.一般科学哲学	上位：entailment；关联：evidence	D1	confirmation
+syntactic item	在语言思想中作为内容载体的符号性单元。	形而上学与认识论.心灵哲学	上位：Representation；关联：mental content	D1	content-causal
+reliable misrepresentations	在正常条件下仍稳定发生、且难以与正确表征区分的错误表征。	形而上学与认识论.心灵哲学	上位：misrepresentation；关联：causal theory	D1	content-causal
+sensory projections	介于外部对象与内部符号之间的感觉性中介环节。	形而上学与认识论.心灵哲学	上位：projection；关联：perception	D1	content-causal

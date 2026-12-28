@@ -1,0 +1,367 @@
+slug	key	type	freq	grade	translation	basis	exit
+causation-metaphysics	right bulb	phrase	11	C_deferred		“双灯泡开关例的构件，非术语；首见 causation-metaphysics:168”	deferred
+causation-metaphysics	birth control pills	phrase	10	C_deferred		“例证对象（Hesslow 1976 避孕药例），非术语；首见 :260”	deferred
+causation-metaphysics	control pills	phrase	10	C_deferred		“截断（birth control pills 缺限定语）；首见 :260”	reject_fragment
+causation-metaphysics	left bulb	phrase	10	C_deferred		“同例构件，非术语；首见 :168”	deferred
+causation-metaphysics	switch neuron	phrase	8	C_deferred		“截断（Switch neuron diagram 的构件词，缺 diagram）；首见 :176”	reject_trunc
+causation-metaphysics	switch neuron diagram	phrase	8	C_deferred		“图题用语（switch neuron diagram 1），非概念；首见 :176”	deferred
+causation-metaphysics	prevention neuron	phrase	6	C_deferred		“图题截断（double prevention neuron diagram 前段）；首见 :139”	reject_trunc
+causation-metaphysics	prevention neuron diagram	phrase	6	C_deferred		“图题用语；首见 :139”	deferred
+causation-metaphysics	early preemptive prevention	phrase	5	B_check	早期抢先式阻止	“承库内 preemption 抢先、preemptive prevention 抢先式阻止构词；McDermott 1995、Collins 2000 命名子类；汉译未见定形，暂取构词直译待核（2026-12-29 检索未见对口）；首见 :152”	registered
+causation-metaphysics	five neurons	phrase	5	C_deferred		“图注计数用语，非术语；首见 :114”	deferred
+causation-metaphysics	late preemptive prevention	phrase	5	B_check	后期抢先式阻止	“与 early 对举；late 取后期，与库内 late preemption 后期抢占同调；待核；首见 :152”	registered
+causation-metaphysics	early preemption neuron	phrase	4	C_deferred		“图题截断（early preemption neuron diagram）；首见 :102”	reject_trunc
+causation-metaphysics	early preemptive	phrase	4	C_deferred		“截断（early preemptive prevention 缺 head）；首见 :152”	reject_trunc
+causation-metaphysics	late preemptive	phrase	4	C_deferred		“截断（late preemptive prevention 缺 head）；首见 :152”	reject_trunc
+causation-metaphysics	neuron	italic	4	C_deferred		“图式通名（比喻构件），非术语；首见 :98”	deferred
+causation-metaphysics	preemption neuron	phrase	4	C_deferred		“图题构件词；首见 :102”	reject_trunc
+causation-metaphysics	preemption neuron diagram	phrase	4	C_deferred		“图题用语；首见 :102”	deferred
+causation-metaphysics	preemptive prevention neuron	phrase	4	C_deferred		“图题构件词；首见 :158”	reject_trunc
+causation-metaphysics	prevent pregnancy	phrase	3	C_deferred		“谓语片段，非术语；首见 :260”	reject_fragment
+causation-metaphysics	double prevention neuron	phrase	2	C_deferred		“图题构件词；首见 :139”	reject_trunc
+causation-metaphysics	process leading	phrase	11	C_deferred		“V-ing 片段（process leading from c to e）；首见 :122”	reject_fragment
+causation-metaphysics	short circuit	quoted	10	B_check	短路	“Hall 2004 命名个案（同一事件既引发又消解威胁）；汉语文献未见固定译名，取电路义短路直译，待主代理回源核；首见 :230”	registered
+causation-metaphysics	circle-headed line from	italic	9	C_deferred		“图注符号描述片段；首见 causation-metaphysics.figdesc.md:25”	reject_fragment
+causation-metaphysics	susan steals	phrase	9	C_deferred		“例证从句片段；首见 :62”	reject_fragment
+causation-metaphysics	susan’s stealing	phrase	9	C_deferred		“例证动作（Susan 偷车），非术语；首见 :66”	deferred
+causation-metaphysics	type influence	person	9	A_direct	类型影响	“Gallow 自设四格术语（causation／influence×token／type）之第四格；库内已有 type causation 类型因果、token influence；类型纠偏（原标 person）；首见 :20”	registered
+causation-metaphysics	white	italic	9	C_deferred		“图例颜色用语；首见 :104”	deferred
+causation-metaphysics	caused	italic	8	C_deferred		“动词屈折形；首见 :9”	reject_fragment
+causation-metaphysics	potential values	phrase	8	C_deferred		“泛称（变量的可能取值）；首见 :56”	deferred
+causation-metaphysics	ball’s rotation	phrase	7	C_deferred		“例证属性；首见 :34”	deferred
+causation-metaphysics	drowsy driving	phrase	7	C_deferred		“例证（疲劳驾驶致车祸）；首见 :10”	deferred
+causation-metaphysics	filipa’s flipping	phrase	7	C_deferred		“例证动作；首见 :170”	deferred
+causation-metaphysics	token causal relations	phrase	7	C_deferred		“库内已有 token causation 个例因果与 causal relation 因果关系，本条为描述性复数，申请并键；首见 :24”	merge_request
+causation-metaphysics	causes	italic	6	C_deferred		“动词屈折形；首见 :10”	reject_fragment
+causation-metaphysics	neuron system	phrase	6	C_deferred		“图注泛称；首见 :106”	deferred
+causation-metaphysics	backup would-be	phrase	5	C_deferred		“行文截断（backup, would-be cause 缺 head），正文字面 0 命中”	reject_fragment
+causation-metaphysics	backup would-be cause	phrase	5	C_deferred		“行文短语（backup, would-be cause 含逗号拼合），字面 0 命中”	deferred
+causation-metaphysics	ball’s heating	phrase	5	C_deferred		“例证属性；首见 :34”	deferred
+causation-metaphysics	blofield’s compound	phrase	5	C_deferred		“虚构例证地名（Blofield 基地）；首见 :131”	deferred
+causation-metaphysics	cases like	phrase	5	C_deferred		“行文片段；首见 :96”	reject_fragment
+ceteris-paribus	better best	phrase	6	C_deferred		“库内已有 better best system 更优最佳系统，本条缺 system；申请并键；首见 :473”	merge_request
+ceteris-paribus	caeteris paribus	italic	6	C_deferred		“拉丁异拼形，库内已有 ceteris paribus；申请并键；首见 :82”	merge_request
+ceteris-paribus	ceteris rectis	italic	6	B_check	其他条件适当	“Schurz 2014 将 cr 条项与 cp 条项对举（all others being right）；華文哲學百科〈其餘條件相同定律〉转述 Cartwright 释为假設其餘條件適當（原文繁体，未加引号）；2026-12-29 检索（Exa）；首见 :176”	registered
+ceteris-paribus	counterfactual supposition	phrase	6	C_deferred		“库内已有 counterfactual suppositions 反事实假设（复数形）；申请并键；首见 :64”	merge_request
+ceteris-paribus	cp-law statements	phrase	6	C_deferred		“复合截断（cp-law＋statements 拼合，head 应为 law statement）；首见 :50”	reject_trunc
+ceteris-paribus	earman roberts	phrase	6	C_deferred		“书目人名串（原文分列 Earman and Roberts），字面 0 命中”	deferred
+ceteris-paribus	evolutionary systems	phrase	6	C_deferred		“泛称（演化系统）；首见 :401”	deferred
+ceteris-paribus	exclusive cp-clause	phrase	6	C_deferred		“与库内 exclusive cp-laws 排他性 CP 定律同族，clause 层级未定，留池；首见 :132”	deferred
+ceteris-paribus	lange’s stability	phrase	6	C_deferred		“属格片段（Lange's stability theory 前半）；首见 :306”	reject_fragment
+ceteris-paribus	lange’s stability theory	phrase	6	C_deferred		“库内已有 stability theory 稳定性理论，属格限定不另立；申请并键；首见 :306”	merge_request
+ceteris-paribus	law statement	phrase	6	A_direct	定律陈述	“Schurz 语境中 law-statement 与 cp-law 对举，指定律语句本身；库内无键；学界通行直译；首见 :50”	registered
+ceteris-paribus	life sciences	italic	6	C_deferred		“学科泛称；首见 :399”	deferred
+ceteris-paribus	normality theories	phrase	6	A_direct	常态理论	“库内 normality conditions 常态条件、normic laws 常态定律同族；复数取常态理论；首见 :68”	registered
+ceteris-paribus	several authors	phrase	6	C_deferred		“行文泛称；首见 :49”	reject_fragment
+ceteris-paribus	snell’s law	italic	6	C_deferred		“自然科学定律名（Snell 折射定律），非哲学术语；首见 :17”	deferred
+ceteris-paribus	background variables	phrase	5	C_deferred		“与库内 background conditions 背景条件对照，变量层级键未定，留池；首见 :364”	deferred
+ceteris-paribus	best systems account	phrase	5	C_deferred		“库内已有 best system 最佳系统，account 为理论义后缀；申请并键；首见 :473”	merge_request
+ceteris-paribus	comparative cp-law	phrase	5	C_deferred		“库内已有 comparative cp-laws 比较性 CP 定律（单数形）；申请并键；首见 :58”	merge_request
+ceteris-paribus	control group	quoted	5	C_deferred		“实验方法通名（对照组），非本域术语，留池；首见 :218”	deferred
+ceteris-paribus	empirically testable	phrase	5	C_deferred		“形容词短语；首见 :7”	reject_fragment
+ceteris-paribus	minimally invariant	phrase	5	C_deferred		“Woodward 不变性术语变体，与库内 invariance 不变性相关而未定形，留池；首见 :365”	deferred
+ceteris-paribus	normally	italic	5	C_deferred		“副词；首见 :68”	reject_fragment
+ceteris-paribus	paribus clause	phrase	5	C_deferred		“截断（ceteris paribus clause 缺限定）；首见 :250”	reject_trunc
+ceteris-paribus	remainder variables	phrase	5	A_direct	剩余变量	“Schurz 形式重构的核心变量类（残余变量 Z），决定 cp-law 的量词结构；库内无键；首见 :196”	registered
+ceteris-paribus	scientific disciplines	phrase	5	C_deferred		“泛称；首见 :166”	deferred
+ceteris-paribus	systems account	phrase	5	C_deferred		“截断（best systems account 缺 best）；首见 :473”	reject_trunc
+ceteris-paribus	testing intervention	phrase	5	C_deferred		“截断（testing intervention condition 缺 head）；首见 :365”	reject_trunc
+ceteris-paribus	testing intervention condition	italic	5	C_deferred		“Woodward 不变性检验条件长名，未定译，留池；首见 :365”	deferred
+chance-randomness	initial subsequence	phrase	8	A_direct	初始子序列	“自首项起连续截取的有限前段，其信息能否预测后继项构成随机性判据；库内 initial segment 初始片段为近义键；首见 :128”	registered
+chance-randomness	van lambalgen	phrase	8	C_deferred		“实为人名（Michiel van Lambalgen），库内 persons 已有；转人行；首见 :180”	person_line
+chance-randomness	et al	italic	7	C_deferred		“书目缩写；首见 :42”	reject_fragment
+chance-randomness	initial subsequences	phrase	7	C_deferred		“与本轮 initial subsequence 同指复数形，并键至已立主形；首见 :170”	merge_request
+chance-randomness	vm-random sequences	phrase	6	B_check	冯·米泽斯随机序列	“von Mises 容许位置选择条件下的随机序列类（vM-random）；汉语未见定译，暂取姓氏音译构词，待核；首见 :128”	registered
+chance-randomness	good evidence	phrase	5	C_deferred		“泛称（良好证据）；首见 :43”	deferred
+chance-randomness	measure zero set	phrase	5	C_deferred		“库内已有 measure zero 零测度，set 为说明性补语；申请并键；首见 :170”	merge_request
+chance-randomness	significance tests	phrase	5	C_deferred		“统计检验泛称，库内无键，留池；首见 :170”	deferred
+chance-randomness	standard lebesgue	phrase	5	C_deferred		“截断（standard Lebesgue measure）；首见 :329”	reject_fragment
+chance-randomness	standard lebesgue measure	phrase	5	C_deferred		“库内已有 lebesgue measure 勒贝格测度，standard 为限定；申请并键；首见 :329”	merge_request
+chance-randomness	zero set	phrase	5	C_deferred		“截断（measure zero set 缺 measure）；首见 :170”	reject_trunc
+chance-randomness	admissible subsequences	phrase	4	C_deferred		“子序列泛称，与库内 admissible place selection 容许位置选择关联，留池；首见 :180”	deferred
+chance-randomness	chance functions	phrase	4	C_deferred		“与本轮 chance function 单数主形同指；申请并键；首见 :64”	merge_request
+chance-randomness	finite binary	phrase	4	C_deferred		“截断（finite binary sequences）；首见 :102”	reject_trunc
+chance-randomness	finite initial	phrase	4	C_deferred		“截断（finite initial segments）；首见 :246”	reject_trunc
+chance-randomness	genuine chances	phrase	4	C_deferred		“泛称（真正的机遇）；首见 :23”	deferred
+chance-randomness	intuitive support	phrase	4	C_deferred		“行文短语；首见 :264”	reject_fragment
+chance-randomness	non-random sequence	phrase	4	C_deferred		“泛称（非随机序列）；首见 :170”	deferred
+chance-randomness	follows immediately	phrase	3	C_deferred		“行文短语；首见 :188”	reject_fragment
+chance-randomness	von mises-random	phrase	3	C_deferred		“与 vm-random sequences 同指，已立主形；申请并键；首见 :128”	merge_request
+chance-randomness	schnorr random	phrase	8	C_deferred		“形容词形，库内已有 schnorr randomness（Schnorr 随机性）；申请并键；首见 :266”	merge_request
+chance-randomness	finite sequences	phrase	7	C_deferred		“泛称；首见 :102”	deferred
+chance-randomness	future outcomes	phrase	7	C_deferred		“泛称；首见 :223”	deferred
+chance-randomness	genuine chance	phrase	7	C_deferred		“泛称；首见 :23”	deferred
+chance-randomness	outcome frequencies	phrase	7	C_deferred		“泛称；首见 :43”	deferred
+chance-randomness	statistical tests	person	7	C_deferred		“统计检验泛称；类型纠偏（原标 person），留池；首见 :223”	deferred
+chance-randomness	trial principle	phrase	7	C_deferred		“截断，库内已有 stable trial principle 稳定试验原则；申请并键；首见 :44”	merge_request
+chance-randomness	actual frequencies	phrase	6	C_deferred		“泛称；首见 :43”	deferred
+chance-randomness	basic chance	person	6	C_deferred		“截断（Basic Chance Principle 之缩写语境）；类型纠偏（原标 person），留池；首见 :42”	reject_trunc
+chance-randomness	binary process	phrase	6	C_deferred		“泛称（二值过程）；首见 :98”	deferred
+chance-randomness	chance function	phrase	6	B_check	机遇函数	“为放射衰变与量子测量一类非决定性过程赋予客观机遇取值的函数；库内 objective chance 客观机遇；汉译未定，暂取机遇函数待核；首见 :64”	registered
+chance-randomness	chance setup	phrase	6	C_deferred		“机遇设置（试验装置与条件），留池；首见 :44”	deferred
+chance-randomness	computable measure	phrase	6	A_direct	可计算测度	“取值可由有穷步骤机械程序给出的测度，用于把零测度判据推广到任意测度空间；库内 effective measure；首见 :337”	registered
+chance-randomness	intuitive notion	phrase	6	C_deferred		“泛称；首见 :262”	deferred
+chance-randomness	limit relative	phrase	6	C_deferred		“截断（limit relative frequency）；首见 :136”	reject_trunc
+chance-randomness	non-random sequences	phrase	6	C_deferred		“泛称；首见 :188”	deferred
+chance-randomness	total recursive	italic	6	C_deferred		“全递归（函数）形容词形，与库内 recursive function 递归函数关联，留池；首见 :136”	deferred
+chance-randomness	church’s thesis	phrase	5	C_deferred		“库内已有 Church's thesis（丘奇论题），不重复入册；首见 :262”	merge_request
+chance-randomness	computable measures	phrase	5	C_deferred		“与本轮 computable measure 单数主形同指；申请并键；首见 :339”	merge_request
+chance-randomness	effective procedure	phrase	5	C_deferred		“库内已有 effective procedure（能行程序），不重复入册；非 b3 重复裁定；首见 :132”	deferred
+computational-complexity	all-rules fixed	phrase	10	C_deferred		HTML 表格 class 属性串（all-rules fixed），非术语；首见 :471	reject_fragment
+computational-complexity	cellpad-med-dense wide	phrase	10	C_deferred		HTML 表格 class 属性串，非术语；首见 :471	reject_fragment
+computational-complexity	cellpad-med-dense wide all-rules	phrase	10	C_deferred		HTML 表格 class 属性串，非术语；首见 :471	reject_fragment
+computational-complexity	class cellpad-med-dense	phrase	10	C_deferred		HTML 属性拼接片段（class="cellpad-med-dense 引号断开），字面 0 命中（anchor-none），非术语	reject_fragment
+computational-complexity	class cellpad-med-dense wide	phrase	10	C_deferred		HTML 属性拼接片段，字面 0 命中（anchor-none），非术语	reject_fragment
+computational-complexity	class smaller model	phrase	10	C_deferred		HTML 属性与表头拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	class smaller satisfiability	phrase	10	C_deferred		HTML 属性与表头拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	class smaller validity	phrase	10	C_deferred		HTML 属性与表头拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	descriptive complexity	phrase	10	A_direct	描述复杂性	“以定义问题实例所需逻辑资源度量问题难度，与按机器时间／空间度量相对；库内无键；学界通行（Immerman 1999 语境）；首见 :71”	registered
+computational-complexity	smaller model	phrase	10	C_deferred		表头与属性拼接片段（class="smaller"＋Model），字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	smaller model checking	phrase	10	C_deferred		HTML 表头拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	smaller satisfiability	phrase	10	C_deferred		HTML 表头拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	smaller validity	phrase	10	C_deferred		HTML 表头拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	table class	phrase	10	C_deferred		HTML 属性拼接片段；首见 :471	reject_fragment
+computational-complexity	table class cellpad-med-dense	phrase	10	C_deferred		HTML 属性拼接片段，字面 0 命中（anchor-none）	reject_fragment
+computational-complexity	wide all-rules	phrase	10	C_deferred		HTML 属性串；首见 :471	reject_fragment
+computational-complexity	wide all-rules fixed	phrase	10	C_deferred		HTML 属性串；首见 :471	reject_fragment
+computational-complexity	algorithmic analysis	italic	9	A_direct	算法分析	“以具体算法的时间与空间增长为对象、评估给定算法效率的分析传统（Knuth、CLRS 语境）；库内无键；首见 :31”	registered
+computational-complexity	brute force	italic	9	C_deferred		“优质候选（暴力搜索），本轮 cap 已达留池；首见 :7”	deferred
+computational-complexity	emde boas	person	9	C_deferred		“实为人名（Peter van Emde Boas），类型纠偏；转人行；首见 :109”	person_line
+computational-complexity	provably total	italic	9	C_deferred		“可证全函数（provably total functions）截断形容词形，本轮 cap 已达留池；首见 :567”	deferred
+computational-complexity	turing machine model	phrase	9	C_deferred		“库内已有 turing machine 图灵机，model 为说明性补语；申请并键；首见 :57”	merge_request
+computational-complexity	deterministic turing	phrase	8	C_deferred		“截断（deterministic Turing machine 缺 head），并键至本轮主形；首见 :9”	merge_request
+computational-complexity	deterministic turing machine	phrase	8	A_direct	确定性图灵机	“转移函数对状态—符号对给出唯一后继配置的图灵机模型；库内无键；学界通行（与 non-deterministic 对举）；首见 :9”	registered
+computational-complexity	space constructible	italic	8	B_check	空间可构造	“存在图灵机在不超过该界的内存内算出取值的空间界函数；库内无键；汉语文献多作空间可构造，待主代理回源核；首见 :177”	registered
+computational-complexity	theoretical computer	phrase	8	C_deferred		“截断（theoretical computer science 缺 head）；首见 :7”	reject_trunc
+computational-complexity	church’s thesis	italic	7	C_deferred		“库内已有 Church's thesis 丘奇论题，不重复入册；首见 :77”	deferred
+computational-complexity	computation sequence	italic	7	C_deferred		“优质候选（计算序列），本轮 cap 已达留池；首见 :151”	deferred
+computational-complexity	decision algorithm	phrase	7	C_deferred		“判定算法，本轮 cap 已达留池；首见 :31”	deferred
+computational-complexity	descriptive complexity theory	italic	7	C_deferred		“与本轮 descriptive complexity 同指，并键至主形；首见 :71”	merge_request
+computational-complexity	edmonds thesis	person	7	C_deferred		“库内已有 cobham-edmonds thesis，本条缺 Cobham 限定；申请并键；首见 :125”	merge_request
+computational-complexity	effectively decidable	italic	7	C_deferred		“能行可判定，本轮 cap 已达留池；首见 :7”	deferred
+computational-complexity	machine class	phrase	7	C_deferred		“机器类（first machine class 的类名），本轮 cap 已达留池；首见 :129”	deferred
+computational-complexity	natural number	phrase	7	C_deferred		“库内已有 natural number / natural numbers 自然数，不重复入册；首见 :7”	deferred
+computational-complexity	non-deterministic machine	phrase	7	C_deferred		“与 b3 已留池的 non-deterministic turing（machine）同族，保持一致留池；首见 :151”	deferred
+computational-complexity	pram machine	italic	7	C_deferred		“PRAM 机器（并行计算标准模型），本轮 cap 已达留池；首见 :171”	deferred
+computational-complexity	reference model	phrase	7	C_deferred		“参照模型（reference model of computation），本轮 cap 已达留池；首见 :57”	deferred
+computational-complexity	decidable problems	phrase	6	C_deferred		“可判定问题，与库内 decidability 可判定性同族；留池；首见 :27”	deferred
+computational-complexity	polynomial space	italic	6	C_deferred		“多项式空间（PSPACE），本轮 cap 已达留池；首见 :65”	deferred
+computational-complexity	polynomial time algorithm	phrase	6	C_deferred		“与库内 polynomial time 多项式时间同族短语，留池；首见 :119”	deferred
+computational-mind	computational neuroscientists	phrase	7	C_deferred		“计算神经科学家（研究群体泛称），留池；首见 :195”	deferred
+computational-mind	computing system	quoted	7	C_deferred		“泛称（计算系统），与库内 computational system 相近，留池；首见 :30”	deferred
+computational-mind	memory location	phrase	7	C_deferred		“库内已有 memory locations（记忆位置），复数主形，本条并键；首见 :13”	merge_request
+computational-mind	syntactic properties	phrase	7	A_direct	句法性质	“符号仅凭形状与组合方式而具有、不涉其所指意义的性质；库内无键；CTM 核心用语（McDermott 语境）；首见 :233”	registered
+computational-mind	cctm rtm fsc	phrase	6	C_deferred		“三缩写连缀片段，非术语；正文 0 命中（anchor-none）”	reject_fragment
+computational-mind	cognitive scientists	phrase	6	C_deferred		“认知科学家（研究群体泛称），留池；首见 :103”	deferred
+computational-mind	deep neural	phrase	6	C_deferred		“截断（deep neural networks 缺 head），库内已有该全形；首见 :131”	reject_trunc
+computational-mind	intentional psychology	phrase	6	C_deferred		“优质候选（意向性心理学），本轮 cap 已达留池；首见 :225”	deferred
+computational-mind	mentalese symbols	phrase	6	C_deferred		“优质候选（心理语符号），本轮 cap 已达留池；首见 :91”	deferred
+computational-mind	network models	phrase	6	C_deferred		“截断，库内已有 neural network models 神经网络模型；申请并键；首见 :191”	merge_request
+computational-mind	neural engineering	person	6	C_deferred		“神经工程（Neural Engineering Framework），类型纠偏（原标 person），本轮 cap 已达留池；首见 :203”	deferred
+computational-mind	organizationally invariant	italic	6	A_direct	组织不变性	“心理性质只随因果拓扑组织而变、不随实现材料而变的特征；库内无键；Chalmers 组织不变性通行；首见 :347”	registered
+computational-mind	role within	phrase	6	C_deferred		“行文片段（played a central role within），非术语；首见 :7”	reject_fragment
+computational-mind	rtm fsc	phrase	6	C_deferred		“缩写连缀片段，正文 0 命中（anchor-none）”	reject_fragment
+computational-mind	supervene upon	phrase	6	C_deferred		“库内已有 supervenience / supervenient 随附性，动词形并键；首见 :257”	merge_request
+computational-mind	turing computation	phrase	6	A_direct	图灵计算	“依图灵机形式规定、在读写存储位置上逐步改写符号的计算方式；库内仅有 turing-style computation；首见 :26”	registered
+computational-mind	twin oscar	person	6	C_deferred		“库内已有 twin oscar 孪生奥斯卡（思想实验角色），不重复入册；首见 :259”	deferred
+computational-mind	tyler burge	person	6	C_deferred		“实为人名（Tyler Burge），库内 persons 已有 Burge, Tyler；转人行；首见 :223”	person_line
+computational-mind	upon internal	phrase	6	C_deferred		“截断片段（supervene upon internal neurophysiology）；首见 :257”	reject_fragment
+computational-mind	abstract computational	phrase	5	C_deferred		“截断（abstract computational description 缺 head）；首见 :58”	reject_trunc
+computational-mind	classical computation	phrase	5	C_deferred		“经典计算，与库内 classical computationalism 同族，留池；首见 :50”	deferred
+computational-mind	cognitive phenomena	phrase	5	C_deferred		“泛称（认知现象），留池；首见 :172”	deferred
+computational-mind	computational modeling	phrase	5	C_deferred		“计算建模（方法泛称），留池；首见 :335”	deferred
+computational-mind	computational system	quoted	5	C_deferred		“库内已有 computational system，不重复入册；首见 :7”	deferred
+computational-mind	connectionist models	phrase	5	C_deferred		“联结主义模型，与库内 connectionism 联结主义同族，留池；首见 :129”	deferred
+computational-mind	content-involving computationalists	phrase	5	C_deferred		“库内已有 content-involving computationalism，人物复数形并键；首见 :291”	merge_request
+computational-mind	ctm fsc	phrase	5	C_deferred		“缩写连缀片段，正文 0 命中（anchor-none）”	reject_fragment
+computational-mind	implementationist connectionism	italic	5	B_check	实现论联结主义	“主张神经网络与图灵式模型分处不同描述层次、后者由前者实现的立场；库内仅有 connectionism；汉译未见定形，取构词直译待核；首见 :148”	registered
+computational-mind	john loves mary	phrase	5	C_deferred		“例证命题片段，非术语；首见 :83”	reject_fragment
+computational-mind	loves mary	phrase	5	C_deferred		“例证命题片段，非术语；首见 :83”	reject_fragment
+computational-mind	mary loves	person	5	C_deferred		“例证命题片段，类型纠偏（原标 person）；首见 :83”	reject_fragment
+computational-mind	network computation	phrase	5	C_deferred		“网络计算，与 neural network computation 同指，留池；首见 :121”	deferred
+computational-mind	neural computation	italic	5	C_deferred		“神经计算（计算神经科学的对象），本轮 cap 已达留池；首见 :201”	deferred
+computational-mind	neural network computation	phrase	5	C_deferred		“与 network computation 同指双形，留池待并；首见 :121”	deferred
+computational-mind	perceptual states	phrase	5	C_deferred		“知觉状态，与库内 mental states / psychological states 同族，留池；首见 :216”	deferred
+computational-mind	psychological explanation	phrase	5	C_deferred		“泛称（心理学解释），留池；首见 :150”	deferred
+computational-mind	supervene upon internal	phrase	5	C_deferred		“截断片段（supervene upon internal neurophysiology）；首见 :257”	reject_fragment
+computational-mind	syntactic manipulations	phrase	5	C_deferred		“句法操作（manipulations 复数），本轮 cap 已达留池；首见 :245”	deferred
+computational-mind	triviality arguments	phrase	5	C_deferred		“优质候选（平凡性论证），与库内 triviality results 平凡性结果同族，本轮 cap 已达留池；首见 :379”	deferred
+computational-mind	turing-style model	phrase	5	C_deferred		“库内已有 turing-style computation，model 形并键；首见 :115”	merge_request
+chinese-room	john searle	person	11	C_deferred		“实为人名（John Searle），库内 persons 已有 Searle, John；转人行；首见 :7”	person_line
+chinese-room	daniel dennett	person	10	C_deferred		“实为人名（Daniel Dennett），库内 persons 已有 Dennett, Daniel；转人行；首见 :69”	person_line
+chinese-room	paper machine	quoted	10	B_check	纸机器	“图灵以纸带与规则表设想、由人依规则机械操作即可模拟的计算机器；汉语译集多作纸机器或纸带机器，本片未核到具体译本页码，暂取纸机器待主代理补凭证；首见 :47”	registered
+chinese-room	chinese room scenario	phrase	9	C_deferred		“库内已有 Chinese Room / Chinese Room argument，scene 义短语并键；首见 :85”	merge_request
+chinese-room	digital computer	phrase	9	C_deferred		“库内已有 digital computer 数字计算机，不重复入册；首见 :9”	deferred
+chinese-room	margaret boden	person	9	C_deferred		“实为人名（Margaret Boden），库内 persons 无键；转人行；首见 :117”	person_line
+chinese-room	room scenario	phrase	9	C_deferred		“截断（Chinese Room scenario 缺限定），并键至库内 Chinese Room / Chinese Room argument；首见 :85”	merge_request
+chinese-room	scientific american	person	9	C_deferred		“实为期刊名（Scientific American），类型纠偏，转作品行；首见 :81”	work_line
+chinese-room	understand language	phrase	9	C_deferred		“动宾泛称（理解语言），留池；首见 :9”	deferred
+chinese-room	understands chinese	phrase	8	C_deferred		“行文谓语（懂中文），留池；首见 :133”	deferred
+chinese-room	artificial neuron	phrase	6	C_deferred		“优质候选（人工神经元），本轮 cap 已达留池；首见 :187”	deferred
+chinese-room	attributing understanding	phrase	6	C_deferred		“动名词片段（归予理解），非术语；首见 :209”	reject_fragment
+chinese-room	brain simulator reply	phrase	6	B_check	大脑模拟器回应	“主张程序若逐一模拟懂中文者脑内神经元放电序列便当承认其理解中文的反驳；查证 2026-12-29（中文维基百科“中文房间”条与《我是谁，或什么》译本作脑模拟器回应，本文取大脑模拟器回应）；首见 :103”	registered
+chinese-room	chinese room thought	phrase	6	C_deferred		“截断（Chinese Room thought experiment 缺 head）；首见 :93”	reject_trunc
+chinese-room	chinese speaker	phrase	6	C_deferred		“泛称（说中文者），例证用语，留池；首见 :7”	deferred
+chinese-room	derived intentionality	phrase	6	A_direct	派生意向性	“语句或符号因使用者赋予意义而获得的、非其自身固有的指向性；与库内 intentionality 意向性分列；学界通行（塞尔用语）；首见 :302”	registered
+chinese-room	georges rey	person	6	C_deferred		“实为人名（Georges Rey），库内 persons 无键；转人行；首见 :115”	person_line
+chinese-room	ned block	person	6	C_deferred		“实为人名（Ned Block），库内 persons 已有 Block, Ned；转人行；首见 :73”	person_line
+chinese-room	patricia churchland	person	6	C_deferred		“实为人名（Patricia Churchland），库内 persons 已有；转人行；首见 :81”	person_line
+chinese-room	room thought	phrase	6	C_deferred		“截断（Chinese Room thought experiment 中段）；首见 :93”	reject_trunc
+chinese-room	room thought experiment	phrase	6	C_deferred		“与库内 thought experiment / Thought Experiments（思想实验）及 Chinese Room / Chinese Room argument 组合的短语，并键；首见 :93”	merge_request
+chinese-room	searle’s claim	phrase	6	C_deferred		“属格行文片段，非术语；首见 :45”	reject_fragment
+chinese-room	simulator reply	phrase	6	C_deferred		“截断（Brain Simulator Reply 缺限定），并键至本轮主形；首见 :103”	reject_trunc
+chinese-room	syntax alone	quoted	6	C_deferred		“行文短语（仅凭句法），非术语；首见 :83”	deferred
+chinese-room	system reply	person	6	C_deferred		“库内已有 systems reply，单数形并键；首见 :125”	merge_request
+chinese-room	chinese gym	person	5	B_check	中文健身房	“以众多只懂英语者按指令并行操作、整体行为如懂中文者为构想的反驳场景；查证 2026-12-29（中文维基百科作“中文健身房”，另见“中文体育馆”译法）；首见 :73”	registered
+chinese-room	complex causal	phrase	5	C_deferred		“截断（complex causal system 缺 head）；首见 :274”	reject_trunc
+chinese-room	digital computers	phrase	5	C_deferred		“库内已有 digital computer 数字计算机，复数形并键；首见 :13”	merge_request
+chinese-room	entire system	phrase	5	C_deferred		“行文泛称（整个系统），非术语；首见 :119”	reject_fragment
+chinese-room	minds reply	person	5	C_deferred		“截断（Other Minds Reply 缺限定），类型纠偏（原标 person）；首见 :105”	reject_trunc
+chinese-room	ray kurzweil	person	5	C_deferred		“实为人名（Ray Kurzweil），库内 persons 已有 Kurzweil, Ray；转人行；首见 :115”	person_line
+chinese-room	searle’s response	phrase	5	C_deferred		“属格行文片段，非术语；首见 :119”	reject_fragment
+chinese-room	thought experiments	phrase	5	C_deferred		“库内已有 thought experiment / Thought Experiments 思想实验，复数形并键；首见 :63”	merge_request
+chinese-room	understand english	phrase	5	C_deferred		“动宾泛称，留池；首见 :59”	deferred
+convention	all-rules cell-center cellpad-small	phrase	6	C_deferred		HTML 表格 class 属性串，非术语；首见 :109	reject_fragment
+convention	brian skyrms	person	6	C_deferred		“实为人名（Brian Skyrms），库内 persons 已有 Skyrms, Brian；转人行；首见 :203”	person_line
+convention	cell-center cellpad-small	phrase	6	C_deferred		HTML 属性串；首见 :109	reject_fragment
+convention	cell-center cellpad-small centered	phrase	6	C_deferred		HTML 属性串；首见 :109	reject_fragment
+convention	cellpad-small centered	phrase	6	C_deferred		HTML 属性串；首见 :109	reject_fragment
+convention	cellpad-small centered shortcap	phrase	6	C_deferred		HTML 属性串；首见 :109	reject_fragment
+convention	centered shortcap	phrase	6	C_deferred		HTML 属性串；首见 :109	reject_fragment
+convention	centered shortcap tbody	phrase	6	C_deferred		HTML 属性与标签拼接片段，字面 0 命中（anchor-none）	reject_fragment
+convention	class all-rules	phrase	6	C_deferred		HTML 属性拼接片段，字面 0 命中（anchor-none）	reject_fragment
+convention	class all-rules cell-center	phrase	6	C_deferred		HTML 属性拼接片段，字面 0 命中（anchor-none）	reject_fragment
+convention	coarse correlated	phrase	6	C_deferred		“截断（coarse correlated equilibrium 缺 head），库内已有 coarse correlated equilibrium；并键；首见 :205”	merge_request
+convention	donald davidson	person	6	C_deferred		“实为人名（Donald Davidson），库内 persons 已有 Davidson, Donald；转人行；首见 :33”	person_line
+convention	everyone knows	phrase	6	C_deferred		“行文片段（共同知识的递归式表达），非术语；首见 :147”	reject_fragment
+convention	explicit agreement	phrase	6	C_deferred		“优质候选（明示同意），本轮 cap 已达留池；首见 :37”	deferred
+convention	hunt stag	person	6	C_deferred		“行文动词短语（hunt stag or hunt hares），类型纠偏（原标 person）；留池；首见 :171”	deferred
+convention	inference rule	phrase	6	C_deferred		“库内已有 inference rule / rule of inference 推理规则，不重复入册；首见 :71”	deferred
+convention	lewis’s analysis	phrase	6	C_deferred		“属格行文片段（Lewis's analysis of convention），非术语；首见 :87”	reject_fragment
+convention	lewis’s definition	phrase	6	C_deferred		“属格行文片段，非术语；首见 :145”	reject_fragment
+convention	rudolf carnap	person	6	C_deferred		“实为人名（Rudolf Carnap），库内 persons 已有 Carnap, Rudolf；转人行；首见 :43”	person_line
+convention	seumas miller	person	6	C_deferred		“实为人名（Seumas Miller），persons.tbx 无键；转人行；首见 :171”	person_line
+convention	shortcap tbody	phrase	6	C_deferred		HTML 属性与标签拼接片段，字面 0 命中（anchor-none）	reject_fragment
+convention	sophisticated bayesian	person	6	C_deferred		“行文形容词短语（sophisticated Bayesian learning 前段），类型纠偏（原标 person）；首见 :253”	reject_fragment
+convention	table class	phrase	6	C_deferred		HTML 属性拼接片段；首见 :109	reject_fragment
+convention	table class all-rules	phrase	6	C_deferred		HTML 属性拼接片段，字面 0 命中（anchor-none）	reject_fragment
+convention	tbody table	phrase	6	C_deferred		HTML 标签拼接片段，字面 0 命中（anchor-none）	reject_fragment
+convention	based upon	phrase	5	C_deferred		“行文介词短语；首见 :51”	reject_fragment
+convention	bayesian learning	phrase	5	C_deferred		“贝叶斯学习，与库内 Bayesianism、Bayesian inference 同族而形未定，留池；首见 :253”	deferred
+convention	conventional stipulation	quoted	5	A_direct	约定性规定	“以约定而非事实为据、借人为规定确立语词或规则用法的行为；库内 convention 约定；学界通行；首见 :51”	registered
+convention	david lewis	person	5	C_deferred		“实为人名（David Lewis），库内 persons 已有 Lewis, David / David Lewis；转人行；首见 :19”	person_line
+convention	dynamical models	phrase	5	C_deferred		“动力学模型（演化博弈方法泛称），留池；首见 :249”	deferred
+convention	linguistic convention	phrase	5	A_direct	语言约定	“语言共同体在语词使用上形成的、彼此预期的规则性；库内 convention 约定；学界通行（Lewis 语言约定论）；首见 :33”	registered
+convention	signaling games	italic	5	A_direct	信号博弈	“发送者借信号影响接收者行动、双方收益取决于信号—行动匹配的博弈；库内无键；博弈论通行；首见 :261”	registered
+convention	social phenomena	phrase	5	C_deferred		“泛称（社会现象），留池；首见 :37”	deferred
+convention	solution concept	quoted	5	A_direct	解概念	“用以判定博弈中哪些策略组合算作均衡解的一般标准；库内无键；博弈论通行；首见 :143”	registered
+continuity	standard real	italic	7	A_direct	标准实数	“非标准分析中与无穷小、无穷大相对、在标准论域内的实数；库内无键；首见 :335”	registered
+continuity	straight line	phrase	7	C_deferred		“几何泛称（直线）；首见 :9”	deferred
+continuity	straight lines	phrase	7	C_deferred		“几何泛称（直线，复数）；首见 :9”	deferred
+continuity	eighteenth century	phrase	6	C_deferred		“纪年泛称；首见 :7”	reject_fragment
+continuity	infinite number	phrase	6	C_deferred		“泛称（无限多个），非术语；首见 :79”	reject_fragment
+continuity	infinitesimal straight	phrase	6	C_deferred		“截断（infinitesimal straight lines 缺 head）；首见 :9”	reject_trunc
+continuity	irrational numbers	person	6	A_direct	无理数	“不能表为两整数之比的实数；库内无键；类型纠偏（原标 person）；首见 :229”	registered
+continuity	lectiones geometricae	person	6	C_deferred		“实为书名（巴罗《几何讲义》），类型纠偏，转作品行；首见 :31”	work_line
+continuity	linear continuum	phrase	6	A_direct	线性连续统	“实数直线所构成、点与数一一对应的连续统；库内仅有 continuum 连续统；首见 :247”	registered
+continuity	real line	phrase	6	C_deferred		“实直线，与 linear continuum 近义，本轮 cap 已达留池；首见 :317”	deferred
+continuity	transfer principle	person	6	A_direct	转移原理	“非标准分析中使标准论域的一阶语句在非标准论域中同样成立的原理；库内无键；类型纠偏（原标 person）；首见 :325”	registered
+continuity	composed	quoted	5	C_deferred		“引号内单词（composed of），非术语；首见 :9”	reject_fragment
+continuity	differential calculus	phrase	5	C_deferred		“微积分分支名，与库内 continuum 连续统主题相关而非本域术语，留池；首见 :27”	deferred
+continuity	every function	phrase	5	C_deferred		“全称量化片段；首见 :41”	reject_fragment
+continuity	finite quantities	phrase	5	C_deferred		“泛称（有穷量），与 infinitesimal 相对，留池；首见 :139”	deferred
+continuity	function defined	phrase	5	C_deferred		“截断片段（every function defined on a closed interval）；首见 :301”	reject_fragment
+continuity	infinite divisibility	italic	5	C_deferred		“连续统可反复分割而过程不终止的性质；本轮 cap 已达，留池；首见 :19”	deferred
+continuity	infinitely large	quoted	5	C_deferred		“引号内短语（无穷大），与 infinitesimal 对举，留池；首见 :39”	deferred
+continuity	infinitesimal magnitude	italic	5	C_deferred		“与库内 infinitesimal quantities 无穷小量同族，magnitude 层级未定，本轮 cap 已达留池；首见 :9”	deferred
+continuity	infinitesimal number	italic	5	C_deferred		“优质候选（无穷小数），本轮 cap 已达留池；首见 :27”	deferred
+continuity	intensive magnitudes	phrase	5	C_deferred		“内涵量（intensive magnitudes），古典力学用语，留池；首见 :25”	deferred
+continuity	intuitionistic continuum	phrase	5	C_deferred		“直觉主义连续统，本轮 cap 已达留池；首见 :299”	deferred
+continuity	mathematical continuum	phrase	5	C_deferred		“数学连续统，本轮 cap 已达留池；首见 :295”	deferred
+continuity	point set	phrase	5	C_deferred		“点集（Cantor 无穷点集），本轮 cap 已达留池；首见 :247”	deferred
+continuity	without limit	phrase	5	C_deferred		“行文短语（division without limit），非术语；首见 :17”	reject_fragment
+consequentialism-rule	formulating rule-consequentialism	phrase	7	C_deferred		“动名词片段（规则后果论的表述方式），非术语；首见 :161”	reject_fragment
+consequentialism-rule	material resources	phrase	7	C_deferred		“物质资源，泛称搭配，留池；首见 :45”	deferred
+consequentialism-rule	overall welfare	phrase	7	A_direct	总体福利	“ globality 意义上诸个体福利加总所得的福利总量；库内仅有 social welfare 社会福利；首见 :29”	registered
+consequentialism-rule	benefit analysis	phrase	6	C_deferred		“截断（cost-benefit analysis 缺 cost）；首见 :229”	reject_trunc
+consequentialism-rule	cost benefit analysis	phrase	6	C_deferred		“库内已有 cost-benefit analysis 成本—收益分析，连字符缺省形并键；首见 :229”	merge_request
+consequentialism-rule	moral code	phrase	6	A_direct	道德准则	“一个社会或群体所接受、用以约束行为的规范整体；库内无键；学界通行；首见 :201”	registered
+consequentialism-rule	people care	phrase	6	C_deferred		“主谓片段（people care about），非术语；首见 :17”	reject_fragment
+consequentialism-rule	rule-consequentialist decision	phrase	6	C_deferred		“截断（rule-consequentialist decision procedure 缺 head）；首见 :125”	reject_trunc
+consequentialism-rule	rule-consequentialist decision procedure	phrase	6	B_check	规则后果论决策程序	“要求行动者按接受后后果最佳的规则来决断的决策方式；库内无键；按规则后果论＋决策程序构词，待核；首见 :125”	registered
+consequentialism-rule	consequentialist assessment	phrase	5	C_deferred		“后果论评估，泛称，留池；首见 :241”	deferred
+consequentialism-rule	costs associated	phrase	5	C_deferred		“截断片段（costs associated with each rule）；首见 :265”	reject_fragment
+consequentialism-rule	demanding rules	phrase	5	C_deferred		“形容词短语（要求苛刻的规则），留池；首见 :253”	deferred
+consequentialism-rule	diminishing marginal	phrase	5	C_deferred		“截断（law of diminishing marginal utility 缺 head）；首见 :45”	reject_trunc
+consequentialism-rule	greatest expected	phrase	5	C_deferred		“截断（greatest expected good 缺 head）；首见 :197”	reject_trunc
+consequentialism-rule	maximising act-consequentialist	phrase	5	C_deferred		“截断（maximising act-consequentialist criterion 缺 head）；首见 :151”	reject_trunc
+consequentialism-rule	maximising act-consequentialist criterion	phrase	5	C_deferred		“最大化行为后果论标准，与库内 act-consequentialism 及 b3 已登记 act-consequentialist criterion 同族，本轮 cap 已达留池；首见 :151”	deferred
+consequentialism-rule	practical equivalence	phrase	5	B_check	实践等价	“两理论在实践判决上给出同一结论的关系；库内无键；按 practical＋equivalence 构词，待核；首见 :317”	registered
+consequentialism-rule	prevent harm	phrase	5	C_deferred		“动宾短语；首见 :357”	reject_fragment
+consequentialism-rule	rules justified	phrase	5	C_deferred		“截断片段（rules justified by their consequences）；首见 :97”	reject_fragment
+collective-intentionality	taj mahal	person	42	C_deferred		“实为建筑名（泰姬陵），类型纠偏（原标 person），例证对象，非术语；首见 :18”	deferred
+collective-intentionality	agents involved	phrase	12	C_deferred		“截断（the individual agents involved 中段）；首见 :112”	reject_fragment
+collective-intentionality	collective intentional	phrase	10	C_deferred		“截断（collective intentionality 缺后缀），库内已有 collective intentionality（集体意向性）；并键；首见 :1”	merge_request
+collective-intentionality	individual agents	phrase	10	C_deferred		“个体行动者，泛称，留池；首见 :110”	deferred
+collective-intentionality	collective intentions	person	9	A_direct	集体意向	“以 we intend 形式表达、不为个体意向简单相加的意向状态；库内仅有 collective intentionality 集体意向性；类型纠偏（原标 person）；首见 :20”	registered
+collective-intentionality	mahal together	phrase	7	C_deferred		“截断片段（visit the Taj Mahal together）；首见 :18”	reject_fragment
+collective-intentionality	taj mahal together	phrase	7	C_deferred		“例证从句片段；首见 :18”	reject_fragment
+collective-intentionality	individual agents involved	phrase	6	C_deferred		“定中短语（the individual agents involved），与 agents involved 同源；首见 :112”	reject_fragment
+collective-intentionality	individual intentionality	phrase	6	A_direct	个体意向性	“仅归属于单个主体、以第一人称单数表达的意向性；库内仅有 collective intentionality；首见 :11”	registered
+collective-intentionality	individual ownership thesis	phrase	6	C_deferred		“库内已有 individual ownership 个体所有论题，thesis 为说明性后缀；申请并键；首见 :22”	merge_request
+collective-intentionality	irreducibility claim	person	6	A_direct	不可还原论题	“集体意向性不能还原为个体意向之加总的主张；库内无键；类型纠偏（原标 person）；首见 :11”	registered
+collective-intentionality	ownership thesis	phrase	6	C_deferred		“截断（individual ownership thesis 缺限定），并键至库内 individual ownership（个体所有论题）；首见 :22”	merge_request
+collective-intentionality	raimo tuomela	person	6	C_deferred		“实为人名（Raimo Tuomela），persons.tbx 无键；转人行；首见 :64”	person_line
+collective-intentionality	collective intentional attitudes	phrase	5	C_deferred		“与库内 intentional attitudes（意向性态度）组合的短语，并键；首见 :7”	merge_request
+collective-intentionality	michael bratman	person	5	C_deferred		“实为人名（Michael Bratman），库内 persons 已有 Bratman, Michael；转人行；首见 :48”	person_line
+collective-intentionality	mode accounts	phrase	5	B_check	模式说明	“主张构成共享态度的诸态度须具特定心理模式（而非仅具内容）的进路；库内无键；汉语未见定形，取模式＋说明构词待核；首见 :124”	registered
+collective-intentionality	wilfrid sellars	person	5	C_deferred		“实为人名（Wilfrid Sellars），库内 persons 已有 Sellars, Wilfrid；转人行；首见 :30”	person_line
+conditionals	ramsey test	person	6	B_check	拉姆齐检验	“以“若 P 则 Q”的可接受度等于以 P 为假设对 Q 的置信度的检验法；类型纠偏（原标 person）；汉语哲学文献通行作拉姆齐检验；首见 :128”	registered
+conditionals	red ball	phrase	6	C_deferred		“例证对象（红球），非术语；首见 :140”	deferred
+conditionals	richard bradley	person	6	C_deferred		“实为人名（Richard Bradley），persons.tbx 无键；转人行；首见 :300”	person_line
+conditionals	valid argument	phrase	6	C_deferred		“有效论证，逻辑学通名，本轮 cap 已达留池；首见 :93”	deferred
+conditionals	another example	phrase	5	C_deferred		“行文引导语；首见 :79”	reject_fragment
+conditionals	arguments involving	phrase	5	C_deferred		“截断片段（arguments involving conditionals）；首见 :25”	reject_fragment
+conditionals	black spot	phrase	5	C_deferred		“例证属性（黑点），非术语；首见 :140”	deferred
+conditionals	conditional belief	phrase	5	A_direct	条件信念	“以条件句或假设为内容、区别于无条件信念的信念状态；库内仅有 Unconditional belief 无条件信念；首见 :15”	registered
+conditionals	i’ll win	phrase	5	C_deferred		“例证语句片段；首见 :447”	reject_fragment
+conditionals	income tax	phrase	5	C_deferred		“例证议题（所得税）；首见 :69”	deferred
+conditionals	involving conditionals	phrase	5	C_deferred		“截断片段（inferences involving conditionals）；首见 :7”	reject_fragment
+conditionals	it’s likely	phrase	5	C_deferred		“例证从句片段；首见 :69”	reject_fragment
+conditionals	material implication	quoted	5	C_deferred		“库内已有 material implication / material conditional 实质蕴涵，不重复入册；首见 :27”	deferred
+conditionals	modal operator	phrase	5	C_deferred		“库内已有 modal operators 模态算子，不重复入册；首见 :332”	deferred
+conditionals	nearest possible	phrase	5	C_deferred		“截断（nearest possible worlds 缺 head）；首见 :258”	reject_trunc
+conditionals	possible situation	phrase	5	C_deferred		“可能情境（Stalnaker 语境），与库内 possible world 可能世界近义，留池；首见 :31”	deferred
+civic-education	mutual respect	phrase	6	A_direct	相互尊重	“公民彼此承认对方人格与立场、并愿以理据回应的态度；库内无键；政治哲学通行；首见 :148”	registered
+civic-education	william damon	person	6	C_deferred		“实为人名（William Damon），persons.tbx 仅有 Damon（雅典音乐家）异人；转人行；首见 :226”	person_line
+civic-education	capacities necessary	phrase	5	C_deferred		“截断（capacities necessary for choice 缺补语）；首见 :144”	reject_trunc
+civic-education	future citizens	phrase	5	C_deferred		“未来公民，泛称，留池；首见 :130”	deferred
+civic-education	good character	quoted	5	A_direct	良好品格	“道德品质与社会行为习惯相联、教育所欲培养的品格整体；库内仅有 character 品性；首见 :194”	registered
+civic-education	good lives	phrase	5	A_direct	良好生活	“值得选择、可为公民审慎比较的人生样式；库内仅有 social welfare 等福利类键；首见 :138”	registered
+civic-education	good societies	phrase	5	A_direct	良好社会	“值得选择、可为公民审慎比较的社会秩序样式；库内无键；首见 :138”	registered
+civic-education	political participation	phrase	5	C_deferred		“库内已有 political participation 政治参与，不重复入册；首见 :84”	deferred
+civic-education	social studies	person	5	C_deferred		“实为学校课程名（社会科），类型纠偏（原标 person），留池；首见 :260”	deferred
+collingwood	historical agents	phrase	6	A_direct	历史行动者	“在历史中行动、其自述与见证构成史料的行为主体；库内无键；首见 :199”	registered
+collingwood	natural laws	phrase	6	B_check	自然规律	“自然事件所服从、不随时间而变的规律；库内 natural law 自然法为法学义，此处为自然科学义，撞形异义分列待核；首见 :195”	registered
+collingwood	cumnor group	person	5	C_deferred		“实为团体名（Cumnor Group），类型纠偏（原标 person），留池；首见 :25”	deferred
+collingwood	distinctive subject	phrase	5	C_deferred		“截断（distinctive subject matter 缺 head）；首见 :143”	reject_trunc
+collingwood	distinctive subject matter	phrase	5	A_direct	独特题材	“哲学分析所特有、与其他学科相区别的问题领域；库内无键；按 subject matter 题材通行义；首见 :143”	registered
+collingwood	philosophical distinction	phrase	5	C_deferred		“哲学区分（overlap of classes 语境），与库内 presuppositional analysis 同族，本轮 cap 已达留池；首见 :45”	deferred
+collingwood	propositional answers	phrase	5	A_direct	命题式回答	“以命题形式给出、可问其真假的回答，与仅作预设的语句相对；库内无键；首见 :97”	registered
+chinese-mind	wang yangming	person	6	C_deferred		“实为人名（Wang Yangming），库内 persons 已有；转人行；首见 :159”	person_line
+chinese-mind	xiao yao	person	6	C_deferred		“实为篇名《逍遥游》（Xiao Yao You），类型纠偏，转作品行；首见 :235”	work_line
+chinese-mind	constructive skepticism	phrase	5	B_check	建设性怀疑论	“《庄子》式怀疑：不以否定知识为归宿，而以承认概念化之限度并开放他种视角为务；库内无键；汉语研究多作建设性怀疑论，待主代理回源核；首见 :219”	registered
+chinese-mind	early chinese	phrase	5	C_deferred		“截断（early Chinese texts）；首见 :27”	reject_trunc
+chinese-mind	moral excellence	phrase	5	A_direct	道德卓越	“在品格与行为上达致的优异状态，儒家修身所趋；库内无键；首见 :65”	registered
+chinese-mind	natural dao	phrase	5	B_check	自然之道	“与人类社会之道相对、贯通万物生灭的自然路径结构；库内仅有 dao 道、tiandao 天道；本条为 natural dao 组合形，待核；首见 :41”	registered
+chinese-mind	shen	italic	5	B_check	神	“人身上可养的灵明之气，与魂魄分列而近于精纯之 qi；库内仅有 gui-shen 鬼神、jingshen 精神；待核；首见 :27”	registered
+contract-law	exchange relations	phrase	5	B_check	交换关系	“把合同理解为嵌入厚实社会语境、而非孤立合意的交易关系理论用语；库内无键；待核；首见 :125”	registered
+contract-law	parties’ speech acts	phrase	5	C_deferred		“组合短语（当事人言语行为），库内已有 speech acts 言语行为，不另立；留池；首见 :153”	deferred
+contract-law	private exchange	phrase	5	B_check	私人交换	“个体间自愿移转权利、不经公共权力的交易形态；库内无键；待核；首见 :149”	registered
+contract-law	reasonable alternatives	quoted	5	B_check	合理替代方案	“判断威胁是否不正当的基线：受迫者除屈从外已无合理选择；库内无键；与契约论 reasonably reject 族相关；首见 :191”	registered
+contextualism-epistemology	timothy williamson	person	6	C_deferred		“实为人名（Timothy Williamson），库内 persons 已有；转人行；首见 :232”	person_line
+contextualism-epistemology	depends upon	phrase	5	C_deferred		“行文谓语片段（depends upon such facts as）；首见 :41”	reject_fragment
+contextualism-epistemology	express truths	phrase	5	C_deferred		“组合短语（skeptical claims express truths），非术语；首见 :210”	deferred
+contextualism-epistemology	knowledge attributing	phrase	5	C_deferred		“截断片段，字面 0 命中（anchor-none）；库内已有 knowledge attributions 知识归赋；并键；首见 :0”	merge_request
+constructive-empiricism	veridical perception	phrase	5	A_direct	真实知觉	“所知觉者确如其所知觉、非幻觉或错觉的知觉；库内仅有 unaided veridical perception 一条；首见 :283”	registered
+cusanus	seeing god	quoted	5	B_check	得见上帝	“库萨神秘神学中灵魂在认知限度之外对神的直观；库内无键；拉丁 visio Dei 汉语译名分歧（得见上帝／上帝之见），待主代理回源核；首见 :145”	registered

@@ -18,3 +18,16 @@
 - 只做差集，不建人名行、不改 `persons.tbx`、不动终态。
 - 复算校验：`sep-core/tests/i33_l2.rs` 从当前池与 `persons.tbx` 重算 8,325 行并逐行比对 `results/pool-l2.tsv`（1 例通过，`recorded=yes` 为 1）。
 - I 组由 2／35 进为 3／35；合计 119 单元中 71 完成／48 剩余。
+
+## 追加重算（2026-12-29，I-c b3 人名收口后）
+
+I-c b3 入库 17 位人名（persons 4,935 → 4,952），其中 11 位本就在本差集内，`recorded=yes` 由 1 增至 **12**：
+
+| key | 说明 |
+| ---- | ---- |
+| Henry VIII | 原有命中 |
+| Bertrando Spaventa／Silvio Spaventa／Claudia Card／Peter Vanderschraaf／John Gray／Rahel Jaeggi／Stephen Wolfram／Stevan Harnad／Grant Lamond／William Morris／Stephen Langton | 本轮新登，折叠键与池候选一致 |
+
+- 数据：`results/pool-l2.tsv` 按 `termbase::fold::norm_key` 口径全量重算 `recorded` 列（8,325 行不变，`yes` 12／`no` 8,313）。
+- 断言同步：`i33_l2.rs` 的 `pkeys.len()` 4,935→4,952、`recorded` 1→12；persons 折叠键新增的 11 条在池侧仍标 `no` 之外的 `yes`，不改池 `type`／`status`（池侧纠偏另线处理）。
+

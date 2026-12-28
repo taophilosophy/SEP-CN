@@ -1,0 +1,123 @@
+=== I-c b4 写后门禁 2026-12-29 ===
+## termbase check --kind terms --idempotent
+{
+  "tool": "sep",
+  "command": "termbase check",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "entries": 11153,
+    "header": {
+      "entries": 11153,
+      "keys_unique": 11153,
+      "owner_missing": 0,
+      "basis_missing": 0,
+      "und_lang": 39
+    },
+    "idempotent": true
+  }
+}
+[exit=0]
+## termbase check --kind persons
+{
+  "tool": "sep",
+  "command": "termbase check",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "persons",
+    "entries": 4952,
+    "header": {
+      "entries": 4952,
+      "keys_unique": 4952,
+      "owner_missing": 0,
+      "basis_missing": 0,
+      "und_lang": 551
+    },
+    "idempotent": false
+  }
+}
+[exit=0]
+## termbase render --kind terms --check
+{
+  "tool": "sep",
+  "command": "termbase render",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "target": ".\\zh/shu-yu-biao.md",
+    "up_to_date": true,
+    "entries": 11153
+  }
+}
+[exit=0]
+## termbase render --kind persons --check
+{
+  "tool": "sep",
+  "command": "termbase render",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "persons",
+    "target": ".\\zh/ren-ming-biao.md",
+    "up_to_date": true,
+    "entries": 4952
+  }
+}
+[exit=0]
+## check term-concepts --strict --since 2026-12-29
+{
+  "tool": "sep",
+  "command": "check.term-concepts",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "since": "2026-12-29",
+    "strict": true,
+    "missing": [],
+    "missing_count": 0
+  }
+}
+[exit=0]
+## check terms
+{
+  "tool": "sep",
+  "command": "check.terms",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "registry_rows": 11152,
+    "person_rows": 4952,
+    "parse_warnings": [],
+    "hard": [],
+    "warnings": [
+      "非英语术语缺原文（提醒）: 登记册 Abhidharmakośabhāṣya（行 138）",
+[exit=0]
+## termbase relations --all
+{
+  "tool": "sep",
+  "command": "termbase.relations",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "docs": 2422,
+    "rows": 16105,
+    "collisions": 285,
+    "aliases": 1170,
+[exit=0]

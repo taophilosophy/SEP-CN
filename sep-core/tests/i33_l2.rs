@@ -47,7 +47,8 @@ fn pool_l2_recomputes_from_current_pool_and_persons() {
 
     let persons = fs::read_to_string(root.join("baseline/termbase/persons.tbx")).expect("读 persons.tbx 失败");
     let pkeys: std::collections::BTreeSet<String> = person_keys(&persons).into_iter().collect();
-    assert_eq!(pkeys.len(), 4_935);
+    // 2026-12-29：I-c b3 人名收口新增 17 位（persons 4,935 → 4,952），其中 11 位本在 L2 差集内。
+    assert_eq!(pkeys.len(), 4_952);
 
     let pool: serde_json::Value =
         serde_json::from_str(&fs::read_to_string(root.join("tasks/term-pool.json")).expect("读 term-pool.json 失败"))
@@ -81,7 +82,11 @@ fn pool_l2_recomputes_from_current_pool_and_persons() {
         let expected = format!("{key}\t{freq}\t{first}\t{}", if yes { "yes" } else { "no" });
         assert_eq!(lines[i + 1], expected, "第 {} 行不一致", i + 2);
     }
-    assert_eq!(recorded, 1, "差集命中者应为 1（Henry VIII）");
+    // 2026-12-29 I-c b3 新增 17 人后，差集命中由 1（Henry VIII）增至 12
+    // （另 11 人：Bertrando Spaventa／Claudia Card／Peter Vanderschraaf／John Gray／
+    // Rahel Jaeggi／Stephen Wolfram／Stevan Harnad／Grant Lamond／William Morris／
+    // Silvio Spaventa／Stephen Langton）。
+    assert_eq!(recorded, 12, "差集命中者应为 12（Henry VIII＋b3 新登 11 人）");
     assert!(
         lines
             .iter()

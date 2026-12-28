@@ -1,4 +1,4 @@
-# D3 撞形判例表（275 组：2026-12-28 重建 265 组＋2026-12-29 I-c b3 新增 10 组）
+# D3 撞形判例表（285 组：2026-12-28 重建 265 组＋2026-12-29 I-c b3 新增 10 组＋b4 新增 10 组）
 
 > 073-D3 原 27 组为**原文形**口径历史快照，另存 `d3-cases-source-form.md`。本表按 `sep termbase relations --all` 的中文译名主形（`译法` 列）重建，逐组 265 条；出口仍为 071 §7.3 四出口（豁免／改定／处置／残余并键）。规范句落在代表登记行依据列（TBX `source_ref`）；机器核对 `sep-core/tests/d7_closure.rs`。判定来源：D5 译法变体层结论沿用 238 组、既有撞形记录沿用 11 组、新增 14 组与特殊 2 组（《宗义摩尼鬘》改定／Wilkinson 异人），重建报告见 `d3-rebuild-2026-12-28.md`。
 
@@ -279,3 +279,13 @@
 | 273 | 技术人工物 | technological artifacts；technical artifacts | 豁免 | 撞形豁免 2026-12-29：同概念异形（technological／technical artifacts 为技术哲学同一对象的两英文形），不合并 |
 | 274 | 正确性判据 | correctness criterion；correctness criteria | 豁免 | 撞形豁免 2026-12-29：同概念异形（correctness criterion／criteria 单复数异形，同指正确性判据），不合并 |
 | 275 | 选举权 | suffrage；voting rights | 处置 | 撞形处置 2026-12-29：同形异义（suffrage 指选举权之制度／voting rights 指投票权之具体权利），按条目语境区分，不合并 |
+| 276 | 关系论 | relationalism(space and time) / Relationism[术语 L8443]；relationalism[术语 L8723] | 豁免 | 撞形豁免 2026-12-29：同概念异形（relationalism(space and time)／Relationism 与 relationalism 同指关系论，跨时空哲学与心灵哲学两域同译法），按条目语境引用，不合并 |
+| 277 | 内感觉理论 | inner-sense theory[术语 L5043]；inner sense theory[术语 L5110] | 豁免 | 撞形豁免 2026-12-29：同概念异形（inner-sense theory／inner sense theory 连字符异形，同指内感觉理论），不合并 |
+| 278 | 初显义务 | prima facie duty[术语 L7730]；prima facie obligation[术语 L8135] | 豁免 | 撞形豁免 2026-12-29：同概念异形（prima facie duty／prima facie obligation 同指罗斯初显义务），不合并 |
+| 279 | 字面意义 | literal meaning[术语 L5769]；ẓāhir[术语 L11230] | 处置 | 撞形处置 2026-12-29：同形异域（汉语字面意义／阿拉伯 ẓāhir 术语译“字面意义”，分属语义学与伊斯兰哲学语境），按条目语境区分，不合并 |
+| 280 | 时间反演 | temporal reflection[术语 L10059]；time reversal[术语 L10559] | 豁免 | 撞形豁免 2026-12-29：同概念异形（temporal reflection／time reversal 同指时间反演），不合并 |
+| 281 | 神 | kami[术语 L5235]；shen[术语 L9945] | 处置 | 撞形处置 2026-12-29：同形异义（日本神道 kami 之“神”／中国哲学 shen 之“神（灵明之气）”），按条目语境区分，不合并 |
+| 282 | 计算系统 | computational system[术语 L2221]；computing system[术语 L2283] | 豁免 | 撞形豁免 2026-12-29：同概念异语（computational system／computing system 同指计算系统），不合并 |
+| 283 | 词义消歧 | sense disambiguation[术语 L9788]；word sense disambiguation[术语 L11100] | 豁免 | 撞形豁免 2026-12-29：同概念异形（sense disambiguation／word sense disambiguation 简称与全称，同指词义消歧），不合并 |
+| 284 | 道德感 | moral sense[术语 L6313]；moral feelings[术语 L6518] | 处置 | 撞形处置 2026-12-29：同形异义（moral sense 传统之“道德感”／moral feelings 儒家体认语境之直接感受），按条目语境区分，不合并 |
+| 285 | 高阶理论 | higher-order theories[术语 L4482]；higher-order theory[术语 L4532] | 豁免 | 撞形豁免 2026-12-29：同概念异形（higher-order theories／higher-order theory 单复数异形，同指高阶理论），不合并 |

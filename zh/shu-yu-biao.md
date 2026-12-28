@@ -844,6 +844,14 @@
 | anthropic principle | — | 人择原理 | cosmology-theology | 宇宙学与神学交叉通行名；库内已有 weak anthropic principle＝弱人择原理（审定只收“人择原理”）；本条为总名，取“人择原理”；查证 2026-12-29（据库内该键注记“审定只收人择原理”与术语在线配对线索，本片不写审定，仅记通行） | 2026-12-29 |
 | agent-patient theory | — | 施动者—受动者理论 | creation-conservation | Craig 理论名（agent-patient theory：保全有受动者而创造无）；库内未有 agent／patient 复合键，按库内 agent／patient 通行译“施动者／受动者”定形；查证 2026-12-29（据原文 134–138 行语境定形并存疑） | 2026-12-29 |
 | agency theory | — | 能动性理论 | causation-mani.early-agency | 多译法择一（能动性理论／行动者理论）；检索 2026-12-29 未见中文辞书审定配对，取学界通行“能动性理论”；原文见 en/c/causation-mani.early-agency.md:7 | 2026-12-29 |
+| aperiodic orbits | — | 非周期轨道 | chaos | 动力学通行译法（非周期 aperiodic 与周期轨道对举，为混沌判据之一）；首见 chaos.definition-trouble:35 | 2026-12-29 |
+| atomic propositions | — | 原子命题 | causal-models | 命题逻辑通行译法（简单命题即原子命题，为复合命题的构成单位）；首见 causal-models.axiomatization:15 | 2026-12-29 |
+| axiomatic system | — | 公理系统 | causal-models | 数理逻辑通行译法（由公理与推理规则构成的形式系统）；do 演算即公理系统；首见 causal-models.do-calculus:9 | 2026-12-29 |
+| anti-psychologism | — | 反心理主义 | cohen | 以 psychologism＝心理主义（库内）加反义前缀定形；柯亨拒斥以心理过程解释认识的有效性；首见 cohen:7 | 2026-12-29 |
+| antidiscrimination law | — | 反歧视法 | civil-rights | 美国宪法学与法哲学通行直译，与库内 Antidiscrimination Principle＝反歧视原则、antidiscrimination rights＝反歧视权利 同族；首见 civil-rights:77 | 2026-12-29 |
+| anti-subordination principle | — | 反屈从原则 | civil-rights | Fiss 提出、用以替代反歧视理想的原则（antisubordination principle）；阎天《反就业歧视法的一般理论》（《环球法律评论》2014 年第 6 期）系统作反屈从原则，丁晓东《算法与歧视》（中国法学网 2017）作反种族屈从，本片取反屈从原则，属多译择一；2026-12-29 检索，未标审定；首见 civil-rights:101 | 2026-12-29 |
+| algorithmic analysis | — | 算法分析 | computational-complexity | “以具体算法的时间与空间增长为对象、评估给定算法效率的分析传统（Knuth、CLRS 语境）；库内无键；首见 :31” | 2026-12-29 |
+| access disunity | — | 取用分离 | consciousness-unity | 指取用意识层面的分裂（与现象统一相对）；取“取用”依库内 access consciousness 之“取用意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
 
 ## B
 
@@ -1155,6 +1163,10 @@
 | better best system | — | 更优最佳系统 | ceteris-paribus | Humean 最佳系统理论的比较级变体（Better Best Systems，Cohen & Callender）；汉语无定译，据库内最佳系统族体例暂定并存疑；查证 2026-12-29（Exa 检索见 Backmann & Reutlinger 2014 篇名 Better Best Systems. Too Good To Be True，汉语译名未见） | 2026-12-29 |
 | borderline persons | — | 边缘人格者 | chimeras | DeGrazia 道德地位分层用语（borderline persons 指仅部分满足人格标准的个体）；汉语生命伦理学多作“边缘人格者／边界性人格者”，存疑择一；查证 2026-12-29（Exa 检索见台大孙效智《处于边缘情境中人类生命之形上与道德地位》、刘星 2023《有关道德地位的五种理论》，未见该键固定译名） | 2026-12-29 |
 | burkean conservatism | — | 伯克式保守主义 | conservatism | 词条自设分型（1.2 Narrow sense or Burkean conservatism）；伯克（Burke）通行汉译加“式”，学界通行；首见 conservatism:35；库内已有 conservatism＝保守主义 | 2026-12-29 |
+| burkean conservatives | — | 伯克式保守主义者 | conservatism | 库内 burkean conservatism＝伯克式保守主义 的指人形；首见 conservatism:117 | 2026-12-29 |
+| burden sharing | — | 负担分担 | common-good | 本件第九节标题用语，指公民对公共负担的分摊义务；汉语政治哲学多作负担分担或成本分担，取负担分担以与 burden 对应，属多译择一，2026-12-29 检索，未标审定；首见 common-good:175 | 2026-12-29 |
+| brain simulator reply | — | 大脑模拟器回应 | chinese-room | “主张程序若逐一模拟懂中文者脑内神经元放电序列便当承认其理解中文的反驳；查证 2026-12-29（中文维基百科“中文房间”条与《我是谁，或什么》译本作脑模拟器回应，本文取大脑模拟器回应）；首见 :103” | 2026-12-29 |
+| borderline-personhood argument | — | 边缘人格论证 | chimeras | 原文把该论证列为五大论证之一（与 Unnaturalness／Moral Confusion／Human Dignity／Moral Status Framework 并列），结论为 borderline-personhood 带来高强度道德地位；b3 已以“边缘人格者”登记 borderline persons，论证取“边缘人格论证”成对；首见 chimeras，原文见 en/c/chimeras.md:7、265 | 2026-12-29 |
 
 ## C
 
@@ -2264,6 +2276,38 @@
 | criminal liability | — | 刑事责任 | criminal-law | 刑法学通行（与民事责任对举）；原文见 en/c/criminal-law.md:85；撞形处置 2026-12-29：同形异义（criminal responsibility 指刑事责任能力归属／criminal liability 指刑事责任之承担），按条目语境区分，不合并 | 2026-12-29 |
 | curial view | — | 法庭观 | criminal-law | 指刑法功能在于唤被告到法庭作答的说明（Duff、Gardner）；检索 2026-12-29 未见中文定译，按字面“法庭观”并注回源 | 2026-12-29 |
 | curry-paradox lemma | — | 柯里悖论引理 | curry-paradox | 该文第 3.1 节标题“The Curry-Paradox Lemma”的通行直译；原文见 en/c/curry-paradox.md:160；库内已有 Curry’s paradox、property abstraction | 2026-12-29 |
+| causal route | — | 因果路径 | causation-mani | 因果图模型中从原因到结果的通路，与直接原因、间接原因对举；en/c/causation-mani.md:138、271 语境核；首见 causation-mani | 2026-12-29 |
+| climate change projections | — | 气候变化预估 | climate-science | 气候模式对给定排放或浓度情景所作的未来气候模拟响应；核证 2026-12-29（同上 IPCC 中文术语表 climate projection 作“气候预估”）；en/c/climate-science.md:105 语境核；首见 climate-science | 2026-12-29 |
+| computational implementation | — | 计算实现 | computation-physicalsystems | 抽象计算的形式结构由具体物理系统的状态与因果转换所体现的关系；核证 2026-12-29（程炼《何谓计算主义？》以“落实”释 implementation，刘川等以“实现”译 computational implementation，取后者）；en/c/computation-physicalsystems.md:39、41 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| causal account | — | 因果论解释 | computation-physicalsystems | 要求计算状态转换之间具有因果联系、以排除任意映射的说明进路；核证 2026-12-29（同上，据原文 67 行与库内 causal modeling＝因果建模同族定形）；en/c/computation-physicalsystems.md:67 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| computing system | — | 计算系统 | computation-physicalsystems | 按规则对离散状态串作转换、从而实现某一计算的具体物理装置；库内 physical computation＝物理计算、digital computer＝数字计算机为同族；en/c/computation-physicalsystems.md:39 语境核；首见 computation-physicalsystems；撞形豁免 2026-12-29：同概念异语（computational system／computing system 同指计算系统），不合并 | 2026-12-29 |
+| consistency thesis | — | 一致性论题 | concept-evil | 主张恶人持续或几乎持续地拥有、或倾向于拥有致恶属性的论题；核证 2026-12-29（据原文 4.6.1–4.6.3 节与库内 evil personhood＝恶人格同族定形，汉语无辞书配对条目）；en/c/concept-evil.md:279、281 语境核；首见 concept-evil | 2026-12-29 |
+| conceptual system | — | 概念系统 | concepts | 主体所拥有、由诸概念及其相互关系构成的整体认知结构；en/c/concepts.md:109、127 语境核；与库内 concept＝概念为上位；首见 concepts | 2026-12-29 |
+| conservation area networks | — | 保护区域网络 | conservation-biology | 按地点优先排序与多准则分析选定的、覆盖目标物种或生境的保护单元集合；核证 2026-12-29（据原文 85、119、219、239 行语境与库内 place prioritization＝地点优先排序、multi-criteria analysis＝多准则分析配套定形，汉语生态学通行“保护地网络”）；首见 conservation-biology | 2026-12-29 |
+| chaotic hierarchy | — | 混沌层级 | chaos | 本词条附录专名（The Chaotic Hierarchy），按遍历层级对混沌强弱分层；库内 ergodic hierarchy＝遍历层级为上位；中文混沌研究未见该专名固定汉译（检索 2026-12-29，参照朱照宣〈非线性动力学中的浑沌〉《力学进展》1984、苗东升刘华杰《浑沌学纵横论》1993 用语）；首见 chaos.chaotic-hierarchy:7 | 2026-12-29 |
+| centering principles | — | 居中原则 | counterfactuals | 世界排序的两条约束（弱居中／强居中），使现实世界为自身最近世界；汉译按 center 直译“居中”，与库内 closest worlds＝最接近世界 配套；中文条件句文献未定该中译（检索 2026-12-29，参照王文方〈虚拟条件句理论述评〉《台大哲学论评》2007、李烜〈隐含时态化条件句的形式语义学〉《西南大学学报》2016）；首见 counterfactuals.debates:11 | 2026-12-29 |
+| conditional excluded middle | — | 条件排中律 | counterfactuals | 排序语义下的有效性原理（(A>C) ∨ (A>¬C)），Stalnaker 与 Lewis 之争核心；汉译按库内 law of excluded middle＝排中律 加“条件”定形，中文条件句文献多保留 CEM 原文（检索 2026-12-29，参照王文方 2007、李烜 2016）；首见 counterfactuals.debates:114 | 2026-12-29 |
+| complex active body | — | 复杂活动身体 | consciousness-animal | Trestman 论证意识与“管理复杂活动身体”相关的用语；按 complex＋active＋body 直译定形，中文动物意识文献未见固定汉译（检索 2026-12-29，参照本词条 en 原文 context）；首见 consciousness-animal.evidence:133 | 2026-12-29 |
+| customary senses | — | 通行涵义 | church | 丘奇语义学用语，指名称依既定语言惯例所表达的涵义（customary senses），与间接涵义相对；汉语无权威定译，通行涵义与惯常涵义并存，取通行涵义，属多译择一，2026-12-29 检索，未标审定；首见 church:393 | 2026-12-29 |
+| causal contribution | — | 原因力 | causation-law | 侵权法通行概念，指违法行为或其他因素对损害发生或扩大所起作用的大小（与过错并列的量定依据）；中国法院网徐瑾《论侵权法上的因果关系》2004、中国民商法律网《侵权行为法上的因果关系研究报告》均以原因力对译；2026-12-29 检索，未标审定；首见 causation-law:90 | 2026-12-29 |
+| cause-in-fact | — | 事实原因 | causation-law | 侵权法两分法之一，与法律原因（近因）对举；汉语法学通行作事实上的原因或事实原因，中国民商法律网与江苏法院网论文均如此；首见 causation-law:37 | 2026-12-29 |
+| color order systems | — | 色序系统 | color | 色彩学通行术语，指按一定规则排列并为每种颜色命名标号的颜色体系（孟塞尔、自然色系统皆属之）；马桃林《色彩学》第四章色序系统（武汉大学）、李娜《Munsell 色序系统与 NCS 色序系统的对比研究》均用此形；2026-12-29 检索，未标审定；首见 color.color-science-complexities:37 | 2026-12-29 |
+| causally neutral | — | 因果中性 | causation-probabilistic | Eells 四分类之一，在每一背景语境中对结果概率均无改变者；顿新国文作因果中立，本片取因果中性，属多译择一；首见 causation-probabilistic:216 | 2026-12-29 |
+| communal conception | — | 社群式构想 | common-good | 本件用以区分共同善诸构想之一（communal conception），谓共同利益为公民身份所固有、先于私人身份；汉语政治哲学有作社群式（与自由主义的个体式对举），2026-12-29 检索，未标审定；首见 common-good:113 | 2026-12-29 |
+| consequence condition | — | 后承条件 | confirmation | Hempel 确证理论的核心条件（CC 与 SCC 的上位名）；汉语科学哲学通作后承条件，与库内 special consequence condition＝特殊后承条件 配套；首见 confirmation:118 | 2026-12-29 |
+| ceteris rectis | — | 其他条件适当 | ceteris-paribus | “Schurz 2014 将 cr 条项与 cp 条项对举（all others being right）；華文哲學百科〈其餘條件相同定律〉转述 Cartwright 释为假設其餘條件適當（原文繁体，未加引号）；2026-12-29 检索（Exa）；首见 :176” | 2026-12-29 |
+| chance function | — | 机遇函数 | chance-randomness | “为放射衰变与量子测量一类非决定性过程赋予客观机遇取值的函数；库内 objective chance 客观机遇；汉译未定，暂取机遇函数待核；首见 :64” | 2026-12-29 |
+| computable measure | — | 可计算测度 | chance-randomness | “取值可由有穷步骤机械程序给出的测度，用于把零测度判据推广到任意测度空间；库内 effective measure；首见 :337” | 2026-12-29 |
+| chinese gym | — | 中文健身房 | chinese-room | “以众多只懂英语者按指令并行操作、整体行为如懂中文者为构想的反驳场景；查证 2026-12-29（中文维基百科作“中文健身房”，另见“中文体育馆”译法）；首见 :73” | 2026-12-29 |
+| conventional stipulation | — | 约定性规定 | convention | “以约定而非事实为据、借人为规定确立语词或规则用法的行为；库内 convention 约定；学界通行；首见 :51” | 2026-12-29 |
+| collective intentions | — | 集体意向 | collective-intentionality | “以 we intend 形式表达、不为个体意向简单相加的意向状态；库内仅有 collective intentionality 集体意向性；类型纠偏（原标 person）；首见 :20” | 2026-12-29 |
+| conditional belief | — | 条件信念 | conditionals | “以条件句或假设为内容、区别于无条件信念的信念状态；库内仅有 Unconditional belief 无条件信念；首见 :15” | 2026-12-29 |
+| constructive skepticism | — | 建设性怀疑论 | chinese-mind | “《庄子》式怀疑：不以否定知识为归宿，而以承认概念化之限度并开放他种视角为务；库内无键；汉语研究多作建设性怀疑论，待主代理回源核；首见 :219” | 2026-12-29 |
+| complex sentences | — | 复合句 | category-mistakes | 本件指含逻辑联结词、可带入真值空缺的句子；汉语语法学通行作“复句”（GB/T 15834─2011 定义 2.3），逻辑学教材多作“复合句”（《普通逻辑学》第四章“复合命题”），取“复合句”以与语法义分流；检索 2026-12-29（GB/T 15834─2011、现代汉语词典第7版“复句”条）；首见 category-mistakes，原文见 en/c/category-mistakes.md:231 | 2026-12-29 |
+| concrete events | — | 具体事件 | chisholm | Chisholm 本体论范畴表中的类别 6；与“states of affairs”“facts”并列；汉语分析哲学文献通行“具体事件”；首见 chisholm，原文见 en/c/chisholm.md:245 | 2026-12-29 |
+| closure denial | — | 闭合否定 | closure-epistemic | 指否认知识闭合原则成立的一类立场；与库内 closure failure（闭合失效）区分，取立场式“闭合否定”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md | 2026-12-29 |
+| corrupt character | — | 腐败品格 | corruption | 原文 “personal corruption implies moral responsibility for one’s corrupt character”；与“腐化（corrupted）”状态对举；取“腐败品格”；首见 corruption，原文见 en/c/corruption.md:118 | 2026-12-29 |
+| cyrenaic succession | — | 昔勒尼派传承 | cyrenaics | 指昔勒尼派自阿里斯提波以降的师承谱系（原文 “Cyrenaic succession”）；“昔勒尼”依 b3 已入册“昔勒尼诸派”；取“昔勒尼派传承”；首见 cyrenaics，原文见 en/c/cyrenaics.md | 2026-12-29 |
 
 ## D
 
@@ -2877,6 +2921,16 @@
 | digital computer | — | 数字计算机 | computing-history | 计算史通行；原文见 en/c/computing-history.md:15、19；候选误标 person | 2026-12-29 |
 | desire satisfaction | — | 欲望满足 | consequentialism | 价值论与福利主义通行译法（与福利、偏好满足并列）；原文见 en/c/consequentialism.md:77 | 2026-12-29 |
 | deliberative model | — | 审议模型 | contractarianism-contemporary | 契约论中与 bargaining model 对举的模型名；检索 2026-12-29 无辞书配对，按字面“审议模型”（库内已有 deliberation 审议） | 2026-12-29 |
+| data assimilation | — | 数据同化 | climate-science | 结合观测与数值模式以估计系统状态的数学方法；核证 2026-12-29（同上 IPCC 中文术语表 data assimilation 作“数据同化”，AR5 中文版另作“资料同化”）；en/c/climate-science.md:47 语境核；首见 climate-science | 2026-12-29 |
+| dispositional account | — | 倾向论说明 | concept-evil | 认为恶人无须实际具有致恶属性、只需有产生该属性的倾向即可的说明进路；核证 2026-12-29（库内 dispositional＝倾向性的、dispositional property＝倾向属性同族，据原文 221、223 行与 regularity accounts＝规律性说明对举定形）；en/c/concept-evil.md:223 语境核；首见 concept-evil | 2026-12-29 |
+| definitional structure | — | 定义结构 | concepts | 复合概念由一组充要条件式定义成分构成的结构，为古典概念理论的核心主张；核证 2026-12-29（据原文 65–67 行与库内 classical theory＝古典理论同族定形，汉语无辞书配对条目）；en/c/concepts.md:65、67 语境核；首见 concepts | 2026-12-29 |
+| dissipative systems | — | 耗散系统 | chaos | 非线性动力学通行译法（耗散系统与保守系统对举，相空间体积收缩）；首见 chaos.chaotic-hierarchy:22 | 2026-12-29 |
+| definable determinacy | — | 可定义确定性 | continuum-hypothesis | 集合论公理族：断言投影集等可定义实数集上的博弈被决定；按库内 Determinacy＝决定性、projective determinacy＝投影确定性 定形，中文文献未见固定合译（检索 2026-12-29，参照郝兆宽 2012 报告“内模型规划”语）；首见 continuum-hypothesis:115 | 2026-12-29 |
+| distal feature | — | 远端特征 | content-teleological | 环境中间接被表征的对象特征，与近端刺激对举，为“远端内容”问题所本；按库内 distal content＝远端内容 同族定形（检索 2026-12-29）；首见 content-teleological:77 | 2026-12-29 |
+| descriptive complexity | — | 描述复杂性 | computational-complexity | “以定义问题实例所需逻辑资源度量问题难度，与按机器时间／空间度量相对；库内无键；学界通行（Immerman 1999 语境）；首见 :71” | 2026-12-29 |
+| deterministic turing machine | — | 确定性图灵机 | computational-complexity | “转移函数对状态—符号对给出唯一后继配置的图灵机模型；库内无键；学界通行（与 non-deterministic 对举）；首见 :9” | 2026-12-29 |
+| derived intentionality | — | 派生意向性 | chinese-room | “语句或符号因使用者赋予意义而获得的、非其自身固有的指向性；与库内 intentionality 意向性分列；学界通行（塞尔用语）；首见 :302” | 2026-12-29 |
+| distinctive subject matter | — | 独特题材 | collingwood | “哲学分析所特有、与其他学科相区别的问题领域；库内无键；按 subject matter 题材通行义；首见 :143” | 2026-12-29 |
 
 ## E
 
@@ -3505,6 +3559,22 @@
 | evil action | — | 恶行 | concept-evil | 恶的概念研究通行（与已登记 evil-making properties、evil personhood 同族）；原文见 en/c/concept-evil.md:13 | 2026-12-29 |
 | evil character | — | 恶品格 | concept-evil | 直译；指以品性而非行为为恶之所在（原文 en/c/concept-evil.md:15、225）；与 evil personhood 分列 | 2026-12-29 |
 | evil feelings | — | 恶感 | concept-evil | 以情感为恶之所在的 Affect-based 说明用语；原文见 en/c/concept-evil.md:225 | 2026-12-29 |
+| external forcing | — | 外部强迫 | climate-science | 气候系统之外引起系统变化的强迫因素，含火山喷发、太阳变化与人为改变大气成分；核证 2026-12-29（IPCC《气候变化 2021》第六次评估报告第一工作组报告中文版 附件七术语表 external forcing 作“外部强迫”）；en/c/climate-science.md:25 语境核；首见 climate-science | 2026-12-29 |
+| evil institutions | — | 恶的制度 | concept-evil | 原文第 5 节专章界定：或指本身为恶的组织，或指其运作使参与者行恶的制度安排；库内 institution＝制度为上位；en/c/concept-evil.md:293、295 语境核；首见 concept-evil | 2026-12-29 |
+| elimination rule | — | 消去规则 | connectives-logic | 自然演绎中从一个联结词所属公式推出其直接后承的推理规则，与引入规则对举；库内 natural deduction＝自然演绎、inference rule＝推理规则为上位；en/c/connectives-logic.md:63、69 语境核；首见 connectives-logic | 2026-12-29 |
+| extinction rate | — | 绝灭率 | conservation-biology | 岛屿生物地理学平衡模型中单位时间内物种消失的数目或比例，与迁入率共同决定平衡物种数；en/c/conservation-biology.md:161、163 语境核；库内 extinction＝灭绝为上位；首见 conservation-biology | 2026-12-29 |
+| energy surface | — | 能量面 | chaos | 哈密顿动力学通行直译，能量面上的遍历性为遍历层级定义所本；首见 chaos.chaotic-hierarchy:11、15 | 2026-12-29 |
+| ethical monotheism | — | 伦理一神论 | cohen | 柯亨宗教哲学用语：一神论为普世伦理法则之历史来源，上帝即理想伦理秩序；按库内 monotheism＝一神论 加“伦理”定形，中文犹太哲学文献未见固定合译（检索 2026-12-29，参照高山奎〈试论赫尔曼·柯亨的“耶-雅和解”及其限度〉《宗教学研究》2016）；首见 cohen:157 | 2026-12-29 |
+| episodic memory | — | 情景记忆 | consciousness-animal | Tulving 术语：对个人经历的时间与地点记忆，带自我知晓意识；中文心理学文献作“情景记忆”（李广政、王丽娟《心理科学》2014，2026-12-29 检索）；首见 consciousness-animal.evidence:35 | 2026-12-29 |
+| exploitable relations | — | 可利用关系 | content-teleological | Shea 变体语义学用语：表征所利用、可被下游系统开发的稳定环境关联；按 exploitable＋relations 直译定形，中文文献未见固定汉译（检索 2026-12-29，参照 Shea 2018 在 en 中的表述）；首见 content-teleological:188 | 2026-12-29 |
+| economic liberties | — | 经济自由权 | capitalism | 与库内 economic freedom＝经济自由 分列：前者为罗尔斯式基本自由清单中的资格，后者为状态；学界通行直译；首见 capitalism:91 | 2026-12-29 |
+| equal citizenship | — | 平等公民身份 | common-good | 罗尔斯用语（the position of equal citizenship），指公民所共有的平等身份及其附带利益；库内已有 citizenship＝公民身份，本键加限定词，汉语政治哲学作平等公民身份，2026-12-29 检索，未标审定；首见 common-good:103 | 2026-12-29 |
+| evidence statement | — | 证据陈述 | confirmation | Hempel 确证理论的基本项，指作为确证依据的观察陈述；汉语科学哲学通作证据陈述，与库内 evidence＝证据 配套；首见 confirmation:27 | 2026-12-29 |
+| early preemptive prevention | — | 早期抢先式阻止 | causation-metaphysics | “承库内 preemption 抢先、preemptive prevention 抢先式阻止构词；McDermott 1995、Collins 2000 命名子类；汉译未见定形，暂取构词直译待核（2026-12-29 检索未见对口）；首见 :152” | 2026-12-29 |
+| exchange relations | — | 交换关系 | contract-law | “把合同理解为嵌入厚实社会语境、而非孤立合意的交易关系理论用语；库内无键；待核；首见 :125” | 2026-12-29 |
+| extensional view | — | 延展观 | consciousness-temporal | 库内已有 extensional model（延展模型）；原文本文对 extensional view／extensionalism 的用法与 model 有别，取“延展观”以分流；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:393 | 2026-12-29 |
+| experienced duration | — | 被体验的绵延 | consciousness-temporal | 原文 “experienced duration can be contained in episodes of experiencing”；“duration”在柏格森—胡塞尔语境作“绵延”，此处指被体验到的时长；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:331 | 2026-12-29 |
+| epistemological stance | — | 认识论立场 | cyrenaics | 原文指昔勒尼派“只能把握自身感受、不能把握外物”的认识论立场；按字面取“认识论立场”；首见 cyrenaics，原文见 en/c/cyrenaics.md | 2026-12-29 |
 
 ## F
 
@@ -3845,6 +3915,12 @@
 | final conditions | — | 末态条件 | causation-physics | 物理学通行（与初始条件对举；初始条件已登记 initial condition）；原文见 en/c/causation-physics.md:178 | 2026-12-29 |
 | finite nature | — | 有限自然假说 | cellular-automata | Fredkin 的 Finite Nature 假说；检索 2026-12-29 未见中文定译（Fredkin, Finite Nature 1992 与 Digital Mechanics 稿均只作英文），按字面定译，候选误标 person；原文见 en/c/cellular-automata.md:557 | 2026-12-29 |
 | fixed view | — | 固定观 | constitutionalism | 指宪法含义固定于制定时点的解释立场；检索 2026-12-29（Solum 2019 与刘晗《宪法的原旨解释及其中国路径》均用“固定命题 fixation thesis”）；本形为原文术语非通行中译，按字面定“固定观”并注回源 | 2026-12-29 |
+| facilitation hypothesis | — | 促进假说 | consciousness-animal | Birch 2022 提出的纲领：有意识知觉相对无意识知觉促进一组认知能力；按 facilitate＋hypothesis 直译定形，中文意识科学文献未见固定汉译（检索 2026-12-29，参照 Birch 2022 原文语境）；首见 consciousness-animal:168 | 2026-12-29 |
+| functional level | — | 功能层级 | computer-science | 层级本体论中回答“做什么”的层级，对更低层级扮演结构层角色；按 Turner 2018 的 functional/structural 对举直译，中文计算哲学文献未见固定汉译（检索 2026-12-29）；首见 computer-science:74 | 2026-12-29 |
+| functional norms | — | 功能规范 | content-teleological | 目的论语义学用以确定内容的描述性“规范”（非命令式），即功能正常运作的标准；按库内 etiological theory、teleosemantics 语境直译，中文文献未见固定汉译（检索 2026-12-29）；首见 content-teleological:19 | 2026-12-29 |
+| formal equality | — | 形式平等 | civil-rights | 女性主义法学批评所用引号内用语，指以同类同样对待为限的平等；汉语法学通作形式平等（与实质平等对举），2026-12-29 检索，未标审定；首见 civil-rights:95 | 2026-12-29 |
+| first-order state | — | 一阶状态 | consciousness-higher | HOT 理论中承受高阶思想指向的目标状态；库内一阶欲望／一阶公式等均以“一阶”成词；首见 consciousness-higher，原文见 en/c/consciousness-higher.md | 2026-12-29 |
+| forfeiture view | — | 丧失观 | contractualism | 原文 “*Forfeiture View*: by disregarding warnings, Curious has forfeited her right to expect…”，指漠视警示即丧失受保护资格的说明；按字面取“丧失观”；候选误标 person；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
 
 ## G
 
@@ -4119,6 +4195,12 @@
 | glorious revolution | — | 光荣革命 | conservatism | 英国史通行译名（1688–1689 年事件），保守主义思想史关键背景；首见 conservatism:43；按史称立键 | 2026-12-29 |
 | greenhouse gas | — | 温室气体 | climate-science | 气候学与政策文献通行译法；原文见 en/c/climate-science.md:19 | 2026-12-29 |
 | generic consciousness | — | 一般意识 | consciousness-neuroscience | 本文特有用语（与 specific consciousness 对举，指“某状态是否有意识”）；检索 2026-12-29 未见中文定译配对，按字面定“一般意识”并注回源；候选误标 person | 2026-12-29 |
+| global warming | — | 全球变暖 | climate-science | 近百年全球平均地表温度持续上升的现象，由人为温室气体排放主导；核证 2026-12-29（IPCC《气候变化 2021》中文版术语表“全球变暖”；库内 surface temperature＝地表温度、internal variability＝内部变率同族）；en/c/climate-science.md:41 语境核；首见 climate-science | 2026-12-29 |
+| greatest fixed point | — | 最大不动点 | common-knowledge | 单调函数诸不动点中包含其余一切不动点的那个不动点，巴威斯用以刻画共同知识；核证 2026-12-29（任晓明、谷飙《博弈论的逻辑和认知基础》述共同知识的不动点刻画；库内 fixed-point＝不动点）；en/c/common-knowledge.md:319、321 语境核；首见 common-knowledge | 2026-12-29 |
+| genius | — | 天才 | creativity | 美学与创造心理学通行译法（与库内 evil genius＝恶魔 分列）；首见 creativity:21 | 2026-12-29 |
+| good character | — | 良好品格 | civic-education | “道德品质与社会行为习惯相联、教育所欲培养的品格整体；库内仅有 character 品性；首见 :194” | 2026-12-29 |
+| good lives | — | 良好生活 | civic-education | “值得选择、可为公民审慎比较的人生样式；库内仅有 social welfare 等福利类键；首见 :138” | 2026-12-29 |
+| good societies | — | 良好社会 | civic-education | “值得选择、可为公民审慎比较的社会秩序样式；库内无键；首见 :138” | 2026-12-29 |
 
 ## H
 
@@ -4442,6 +4524,12 @@
 | han commentators | — | 汉代注家 | chinese-change | 直译；指汉代易学注疏群体（原文 en/c/chinese-change.md:149）；与先秦文本层分列 | 2026-12-29 |
 | hunger strikes | — | 绝食抗议 | civil-disobedience | 学界通行（非暴力抗争形式）；原文见 en/c/civil-disobedience.md:55 | 2026-12-29 |
 | human thinking | — | 人类思维 | cognitive-science | 认知科学通行；原文 en/c/cognitive-science.md:13；与已登记 cognition 族分列 | 2026-12-29 |
+| healthy volunteers | — | 健康志愿者 | clinical-research | 未患所研究疾病、纯粹为研究目的接受程序或干预的参与者；en/c/clinical-research.md:93 语境核；与库内 clinical equipoise 同篇对举；首见 clinical-research | 2026-12-29 |
+| human diversity | — | 人类多样性 | capability-approach | 可行能力进路的核心承诺之一，指人在年龄、性别、健康、环境等方面的个体差异；学界通行直译；首见 capability-approach:107 | 2026-12-29 |
+| high liberals | — | 高端自由派 | capitalism | 弗里曼（Samuel Freeman 2002）所创 high liberalism 一词的群体称谓；周濂《正义第一原则与财产所有权的民主制》（哈佛燕京学社工作论文 2016）自主译为“高端自由主义／高端自由主义者”，谓其基本自由内容最多而经济自由最少；2026-12-29 检索；未标审定；首见 capitalism:91 | 2026-12-29 |
+| humean regularity theory | — | 休谟式规律性理论 | causation-regularity | 本件第一节标题（Humean Regularity Theory, HRT）的核心名；汉语哲学有作规律连结理论（王一奇），有作休谟式规律性理论，本片取后者以与库内 regularity theory＝规律性理论 配套，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:15 | 2026-12-29 |
+| historical agents | — | 历史行动者 | collingwood | “在历史中行动、其自述与见证构成史料的行为主体；库内无键；首见 :199” | 2026-12-29 |
+| higher-order theory | — | 高阶理论 | consciousness-higher | 条目题名 “Higher-Order Theories of Consciousness” 的核心词；库内已有 higher-order theories、higher-order thought theory；此处取单数总称；首见 consciousness-higher，原文见 en/c/consciousness-higher.md:1；撞形豁免 2026-12-29：同概念异形（higher-order theories／higher-order theory 单复数异形，同指高阶理论），不合并 | 2026-12-29 |
 
 ## I
 
@@ -5003,6 +5091,26 @@
 | impartial reasons | — | 不偏不倚的理由 | contractualism | 契约主义用语（impartial reasons，与 individualist restriction 对举）；库内已有 impartiality＝公正性，reasons 取“理由”；查证 2026-12-29（据原文语境与库内体例定形，未见汉语配对条目） | 2026-12-29 |
 | individual learning | — | 个体学习 | culture-cogsci | 文化演化理论双通道之一（individual learning，与 social learning 对举）；库内已有 social learning＝社会学习，本条配对形取“个体学习”；查证 2026-12-29（据原文与库内体例定形，未见汉语配对条目） | 2026-12-29 |
 | initial randomness assumption | — | 初始随机性假设 | causation-physics | 物理哲学与因果推断通行（Reichenbach 共同因推导的前提）；原文见 en/c/causation-physics.md:180、192 | 2026-12-29 |
+| innate concepts | — | 天赋概念 | concepts | 不借经验习得、与生俱来的概念，为天赋论与经验论之争的焦点；库内 innate ideas＝天赋观念、innateness＝天赋性为同族；en/c/concepts.md:109、113 语境核；首见 concepts | 2026-12-29 |
+| introduction rule | — | 引入规则 | connectives-logic | 自然演绎中由若干前提推出以某联结词为主符的公式的推理规则；同上语境；en/c/connectives-logic.md:69 语境核；首见 connectives-logic | 2026-12-29 |
+| immigration rate | — | 迁入率 | conservation-biology | 单位时间内由物种库迁入岛屿的新种数目或比例；同上，与绝灭率对举；en/c/conservation-biology.md:163 语境核；首见 conservation-biology | 2026-12-29 |
+| irreversible processes | — | 不可逆过程 | causation-backwards | 热力学通行译法，库内 irreversibility＝不可逆性 同族；首见 causation-backwards:268 | 2026-12-29 |
+| invisible hand | — | 看不见的手 | conservatism | 政治经济学通行译法（斯密市场自发秩序喻）；首见 conservatism:125 | 2026-12-29 |
+| inner model theory | — | 内模型理论 | continuum-hypothesis | 研究可定义真类内模型（如 L、L(R)、HOD）及其与大基数相容性的集合论分支；杨睿之文用“内模型”，郝兆宽报告用“内模型规划”（2026-12-29 检索）；首见 continuum-hypothesis:17 | 2026-12-29 |
+| implementation relation | — | 实现关系 | computer-science | 计算科学哲学核心概念：抽象域在实现介质中的语义解释关系，与正确性概念配对；按库内 program、computational system 语境直译，中文文献未见固定汉译（检索 2026-12-29，参照 Rapaport 1999 在 en 中的表述）；首见 computer-science:192 | 2026-12-29 |
+| impredicative definitions | — | 非直谓定义 | church | 逻辑与数学基础通行直译（impredicative definition），与库内 predicative＝直谓的 相配套；首见 church:458 | 2026-12-29 |
+| individual power | — | 个体能力 | collins | 克拉克在柯林斯论战中提出的原则用语（individual power），谓能力必属单一不可分实体；学界直译；首见 collins:105 | 2026-12-29 |
+| irrelevant conjunction | — | 无关合取 | confirmation | Hempel 式确证的经典难题（irrelevant conjunction paradox），指与假说无关的合取仍被确证；汉语科学哲学多作无关合取或不相干合取，取前形，属多译择一，2026-12-29 检索，未标审定；首见 confirmation:154 | 2026-12-29 |
+| initial subsequence | — | 初始子序列 | chance-randomness | “自首项起连续截取的有限前段，其信息能否预测后继项构成随机性判据；库内 initial segment 初始片段为近义键；首见 :128” | 2026-12-29 |
+| implementationist connectionism | — | 实现论联结主义 | computational-mind | “主张神经网络与图灵式模型分处不同描述层次、后者由前者实现的立场；库内仅有 connectionism；汉译未见定形，取构词直译待核；首见 :148” | 2026-12-29 |
+| irrational numbers | — | 无理数 | continuity | “不能表为两整数之比的实数；库内无键；类型纠偏（原标 person）；首见 :229” | 2026-12-29 |
+| individual intentionality | — | 个体意向性 | collective-intentionality | “仅归属于单个主体、以第一人称单数表达的意向性；库内仅有 collective intentionality；首见 :11” | 2026-12-29 |
+| irreducibility claim | — | 不可还原论题 | collective-intentionality | “集体意向性不能还原为个体意向之加总的主张；库内无键；类型纠偏（原标 person）；首见 :11” | 2026-12-29 |
+| identity functor | — | 恒等函子 | category-theory | 范畴论通行直译（与“幂集函子”power set functor 对举，原文 en/c/category-theory.md 释为把对象与态射均映到自身的函子）；首见 category-theory | 2026-12-29 |
+| inner sense theory | — | 内感觉理论 | consciousness-higher | 高阶知觉（higher-order perception）式的 HOP 理论别名；库内 inner sense 已作“内感觉”，加“理论”成分；首见 consciousness-higher，原文见 en/c/consciousness-higher.md（“inner sense” 专节）；撞形豁免 2026-12-29：同概念异形（inner-sense theory／inner sense theory 连字符异形，同指内感觉理论），不合并 | 2026-12-29 |
+| intentional consciousness | — | 意向性意识 | consciousness-intentionality | Brentano 内知觉语境中“关于某对象的意识”；与库内 intentionalism 族区分；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:87 | 2026-12-29 |
+| individual corruption | — | 个体腐败 | corruption | Thompson 对“individual corruption”（受私人利益驱使之贪腐）与 institutional corruption 的二分；库内已有 personal corruption（个人腐败）；取“个体腐败”以与 institutional 之“制度性腐败”成对；首见 corruption，原文见 en/c/corruption.md:196 | 2026-12-29 |
+| integrity systems | — | 廉政体系 | corruption | 原文 “anti-corruption systems (often referred to as integrity systems)”；汉语公共管理文献通行“廉政体系”；首见 corruption，原文见 en/c/corruption.md:7 | 2026-12-29 |
 
 ## J
 
@@ -5108,6 +5216,7 @@
 | junxian | 郡縣 | 郡县 | song-ming-confucianism | 中华思想文化术语传播工程“郡县”（jùnxiàn）；2026-12-28 检索凭证 | 2026-12-28 |
 | jindan | 金丹 | 金丹 | chinese-phil-medicine | 道教炼丹术语（《抱朴子内篇·金丹》；ctext.org/baopuzi；Baopuzi glossary “jindan/golden elixir”；2026-12-28 检索凭证） | 2026-12-28 |
 | joint activity | — | 联合活动 | collective-intentionality | 两个以上主体共同参与、彼此意向相互嵌套的协作过程；TBX 已有 joint action＝联合行动，本键强调活动而非单次行动；en/c/collective-intentionality.md:98 语境核；首见 collective-intentionality | 2026-12-29 |
+| james’ argument | — | 詹姆斯的论证 | consciousness-unity | 指 William James 由“经验的相继不同于对相继的经验”推出意识统一性的论证；通行以“詹姆斯的论证”引用；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
 
 ## K
 
@@ -5648,6 +5757,19 @@
 | lewisian convention | — | 刘易斯式约定 | convention | Lewis 约定论的派生成语，按刘易斯式加约定直译；原文见 convention:143 | 2026-12-29 |
 | lexical concepts | — | 词汇概念 | concepts | 概念理论通行译法（lexical concepts 与 complex concepts 对举，指单一词汇化成分）；首见 concepts:61；库内 concept＝概念 | 2026-12-29 |
 | living constitutionalism | — | 活宪法主义 | constitutionalism | 多译法择一：检索 2026-12-29（邹奕 2021《原旨主义在中国宪法解释中的基本价值探究》作“活的宪法论”；刘晗 2021 作“活宪法主义”；丁晓东 2015 作“活宪法主义”）；取“活宪法主义” | 2026-12-29 |
+| learning health care | — | 学习型健康照护 | clinical-research | 把知识生成嵌入日常照护、并将所得持续反馈改进照护的组织形态；核证 2026-12-29（台湾国家卫生研究院电子报“学习型健康照护系统”；《中国工程科学》2025 年“学习型卫生健康体系”）；en/c/clinical-research.md:241、247 语境核；首见 clinical-research | 2026-12-29 |
+| local compositionality | — | 局部组合性 | compositionality | 仅由直接成分及其句法组合方式决定表达式意义的原则；核证 2026-12-29（据原文 47、51 行与库内 global compositionality＝全局组合性对举构词，汉语无辞书配对条目，存疑）；en/c/compositionality.md:47 语境核；首见 compositionality | 2026-12-29 |
+| lexical items | — | 词汇项 | compositionality | 词库中单独列出、可进入句法组合的最小词汇单位；库内 lexical concepts＝词汇概念、lexical entries＝语词条目为同族；en/c/compositionality.md:261 语境核；首见 compositionality | 2026-12-29 |
+| liquidity preference | — | 流动性偏好 | capitalism | 凯恩斯《通论》核心术语，汉语经济学界定译“流动性偏好”；原文引号内见 capitalism:71 | 2026-12-29 |
+| liability rules | — | 责任规则 | causation-law | 法与经济学用语（Calabresi 与 Hirschman 区分的 property rules 与 liability rules）；汉语法学作责任规则与财产规则对举，属通行译法；2026-12-29 检索，未标审定；首见 causation-law:17 | 2026-12-29 |
+| late preemptive prevention | — | 后期抢先式阻止 | causation-metaphysics | “与 early 对举；late 取后期，与库内 late preemption 后期抢占同调；待核；首见 :152” | 2026-12-29 |
+| law statement | — | 定律陈述 | ceteris-paribus | “Schurz 语境中 law-statement 与 cp-law 对举，指定律语句本身；库内无键；学界通行直译；首见 :50” | 2026-12-29 |
+| linguistic convention | — | 语言约定 | convention | “语言共同体在语词使用上形成的、彼此预期的规则性；库内 convention 约定；学界通行（Lewis 语言约定论）；首见 :33” | 2026-12-29 |
+| linear continuum | — | 线性连续统 | continuity | “实数直线所构成、点与数一一对应的连续统；库内仅有 continuum 连续统；首见 :247” | 2026-12-29 |
+| literal meaning | — | 字面意义 | category-mistakes | 学界通行直译；库内 ẓāhir 已作“字面意义”，《现代汉语词典》收“字面义”可互证；首见 category-mistakes，原文见 en/c/category-mistakes.md:147；撞形处置 2026-12-29：同形异域（汉语字面意义／阿拉伯 ẓāhir 术语译“字面意义”，分属语义学与伊斯兰哲学语境），按条目语境区分，不合并 | 2026-12-29 |
+| left adjoint | — | 左伴随函子 | category-theory | 汉语范畴论文献通行“左伴随函子”（维基百科中文“伴随函子”条：F 是 G 的左伴随函子；黎景辉《Topos 理论》目录用“伴随”）；检索 2026-12-29；首见 category-theory，原文见 en/c/category-theory.md 定义段 | 2026-12-29 |
+| light microscope | — | 光学显微镜 | cell-biology | 与已登记 electron microscopy（电子显微术）对举；通行译名；首见 cell-biology，原文见 en/c/cell-biology.md:17 | 2026-12-29 |
+| lottery-esque propositions | — | 彩票式命题 | closure-epistemic | 指与彩票结果同构、即便为真也不能算被知道的高概率命题；汉语文献无定译，本片按字面取“彩票式命题”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md | 2026-12-29 |
 
 ## M
 
@@ -6390,6 +6512,20 @@
 | moral rightness | — | 道德正当性 | consequentialism | 规范伦理学界通行（与道德错误性对举）；原文见 en/c/consequentialism.md:7 | 2026-12-29 |
 | mirror man | — | 镜像人 | content-narrow | Yli-Vakkuri 与 Hawthorne 思想实验角色；检索 2026-12-29 未见中文定译，按字面定“镜像人”；候选误标 person | 2026-12-29 |
 | mapping conception | — | 映射观 | content-narrow | 与已登记 mapping account（映射解释）同旨异形；检索 2026-12-29 无定译，按字面“映射观”，并申请并键交主代理 | 2026-12-29 |
+| mirror thesis | — | 镜像论题 | concept-evil | 主张恶人乃道德圣徒之镜像、二者品格结构互为反照的论题；核证 2026-12-29（据原文 287 行同族定形，Russell 的反驳见 291 行）；en/c/concept-evil.md:287、289 语境核；首见 concept-evil | 2026-12-29 |
+| multiverse conception | — | 多宇宙观 | continuum-hypothesis | 集合论哲学立场：存在许多并立的集合论宇宙与集合概念，否定唯一绝对宇宙；杨睿之〈多宇宙观幻觉〉（复旦大学）用“多宇宙观”，李娜／叶发扬《自然辩证法研究》2022（12）同（2026-12-29 检索）；首见 continuum-hypothesis:21 | 2026-12-29 |
+| methodological rationalism | — | 方法论理性主义 | cohen | 柯亨的方法论立场：以“寻求理由”与存在的可理解性为信条（Beiser 2018 语）；按库内 rationalism＝理性主义 加限定定形，中文柯亨研究未见固定汉译（检索 2026-12-29，参照姚云帆〈从起源逻辑到起源—历史〉《人文杂志》2021）；首见 cohen:19 | 2026-12-29 |
+| moral feelings | — | 道德感 | confucianism-modern | 与库内 moral emotion＝道德情感、moral sentiment＝道德情操 分列；儒家“体认”语境下的直接感受义，学界通行直译；首见 confucianism-modern:85；撞形处置 2026-12-29：同形异义（moral sense 传统之“道德感”／moral feelings 儒家体认语境之直接感受），按条目语境区分，不合并 | 2026-12-29 |
+| mixed cause | — | 混合原因 | causation-probabilistic | Eells 概率因果四分类之一（在总体中于不同子总体分别提高与降低结果概率）；顿新国《因果理论的概率论进路及其问题》（南京大学）作混合原因；首见 causation-probabilistic:220 | 2026-12-29 |
+| moral code | — | 道德准则 | consequentialism-rule | “一个社会或群体所接受、用以约束行为的规范整体；库内无键；学界通行；首见 :201” | 2026-12-29 |
+| mode accounts | — | 模式说明 | collective-intentionality | “主张构成共享态度的诸态度须具特定心理模式（而非仅具内容）的进路；库内无键；汉语未见定形，取模式＋说明构词待核；首见 :124” | 2026-12-29 |
+| mutual respect | — | 相互尊重 | civic-education | “公民彼此承认对方人格与立场、并愿以理据回应的态度；库内无键；政治哲学通行；首见 :148” | 2026-12-29 |
+| moral excellence | — | 道德卓越 | chinese-mind | “在品格与行为上达致的优异状态，儒家修身所趋；库内无键；首见 :65” | 2026-12-29 |
+| metaphorical meaning | — | 隐喻意义 | category-mistakes | 多译法择一：汉语文献并行“隐喻意义”（封宗信《现代语言学理论与文学批评理论的交集》，北京第二外国语学院学报 2020 年第 42 卷第 1 期）与“隐喻义”（张沛《飞越意义之堑》，北京大学学报 2002 年第 1 期）；取“隐喻意义”与库内“字面意义”配对；检索 2026-12-29；首见 category-mistakes，原文见 en/c/category-mistakes.md:149 | 2026-12-29 |
+| moral status framework | — | 道德地位框架 | chimeras | 原文第六节标题 “The Moral Status Framework”（Streiffer 2005），与 Unnaturalness／Moral Confusion／Borderline-Personhood／Human Dignity 四论证并列；道德地位为学界通行译法；首见 chimeras，原文见 en/c/chimeras.md:7、315 | 2026-12-29 |
+| moorean inference | — | 摩尔式推论 | closure-epistemic | 常识命题据以拒斥怀疑论的推理形式（由会话性命题“我有两只手”之类推出外部世界存在）；摩尔本人只作断言式论证，汉语认识论文献通行“摩尔式推论”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md | 2026-12-29 |
+| mental-state consciousness | — | 心理状态意识 | consciousness-higher | 与“心理状态意识／意识状态”对举，指一个心理状态本身作为对象而言其有意识的用法；汉语意识研究文献通行“心理状态意识”；首见 consciousness-higher，原文见 en/c/consciousness-higher.md | 2026-12-29 |
+| moral reaction responsibility | — | 道德反应责任 | contractualism | 斯坎伦对责任二分中的一种，指使责怪、感激等道德反应恰当的责任；按字面取“道德反应责任”；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
 
 ## N
 
@@ -6751,6 +6887,12 @@
 | nonhuman animals | — | 非人动物 | consciousness-animal | 动物伦理与意识研究通行译法；原文见 consciousness-animal:67 | 2026-12-29 |
 | native peoples | — | 原住民族 | colonialism | 与库内 indigenous peoples＝土著人民 并存；本条取 native peoples 之通行译“原住民族”；首见 colonialism:21 | 2026-12-29 |
 | negative energy | — | 负能量 | causation-backwards | 物理学通行（快子语境中逆向时间描述的能量符号）；原文见 en/c/causation-backwards.md:218 | 2026-12-29 |
+| negative cause | — | 负原因 | causation-probabilistic | Eells 四分类之一，在每一背景语境中均降低结果概率者；顿新国文作否定原因，学界亦多作负原因，本片取负原因，属多译择一；首见 causation-probabilistic:212 | 2026-12-29 |
+| nondiscrimination rights | — | 不歧视权利 | civil-rights | 本词条对 civil rights 的界定用语（引号内），指免于歧视的权利；与库内 antidiscrimination rights＝反歧视权利 分列（前者为否定式描述，后者为学派原则名）；学界通行直译；首见 civil-rights:7 | 2026-12-29 |
+| normality theories | — | 常态理论 | ceteris-paribus | “库内 normality conditions 常态条件、normic laws 常态定律同族；复数取常态理论；首见 :68” | 2026-12-29 |
+| natural laws | — | 自然规律 | collingwood | 自然科学义的自然规律（自然事件所服从、不随时间而变的规律）；与法学义 natural law“自然法”分属两概念，同形异义、本就分列，非同名冲突；首见 :195 | 2026-12-29 |
+| natural dao | — | 自然之道 | chinese-mind | “与人类社会之道相对、贯通万物生灭的自然路径结构；库内仅有 dao 道、tiandao 天道；本条为 natural dao 组合形，待核；首见 :41” | 2026-12-29 |
+| no-report paradigms | — | 无报告范式 | consciousness-neuroscience | 原文 2.2 节标题 “Access Consciousness and No-Report Paradigms”，指不经被试口头报告而测量意识的实验范式；汉语意识科学文献尚少定译，本片按字面取“无报告范式”；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:387 | 2026-12-29 |
 
 ## O
 
@@ -6991,6 +7133,10 @@
 | ordinary color | — | 日常颜色 | color:41 | 颜色哲学通行（日常颜色语句／概念，与科学颜色对举）；首见 color:41 | 2026-12-29 |
 | occasion meaning | — | 场合意义 | compositionality | 形式语义学通行译法（occasion meaning 与 standing meaning 对举，指语境中的一次具体意义）；首见 compositionality:145 | 2026-12-29 |
 | observation report | — | 观察报告 | confirmation | 确证理论用语（observation report 作为证据陈述）；汉语哲学文献有“观察报告”用法但未见审定；查证 2026-12-29（据原文行文与库内 observation 族体例定形并存疑） | 2026-12-29 |
+| organizationally invariant | — | 组织不变性 | computational-mind | “心理性质只随因果拓扑组织而变、不随实现材料而变的特征；库内无键；Chalmers 组织不变性通行；首见 :347” | 2026-12-29 |
+| overall welfare | — | 总体福利 | consequentialism-rule | “ globality 意义上诸个体福利加总所得的福利总量；库内仅有 social welfare 社会福利；首见 :29” | 2026-12-29 |
+| ontological scheme | — | 本体论方案 | chisholm | 原文 “a fairly robust ontological scheme” 指范畴表式的本体论架构；汉语文献通行“本体论方案”；首见 chisholm，原文见 en/c/chisholm.md:211 | 2026-12-29 |
+| overlap model | — | 重叠模型 | consciousness-temporal | Dainton 的 “Simple Overlap Model”，图 5.2 标题原文；汉语文献无定译，按字面取“重叠模型”；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:433 | 2026-12-29 |
 
 ## P
 
@@ -7969,6 +8115,27 @@
 | political participation | — | 政治参与 | civil-disobedience | 政治哲学与民主理论通行译法；原文见 en/c/civil-disobedience.md:101 | 2026-12-29 |
 | property damage | — | 财产损害 | civil-disobedience | 法学与伦理学界通行（非暴力界限讨论中的损害类型）；原文见 en/c/civil-disobedience.md:55 | 2026-12-29 |
 | prefrontal cortex | — | 前额叶皮层 | consciousness-neuroscience | 神经科学通行译法；原文见 en/c/consciousness-neuroscience.md:30、32 | 2026-12-29 |
+| physical eschatology | — | 物理末世论 | cosmology-theology | 以物理学与宇宙学理论研究宇宙终极命运、含热寂与文明存续前景的学科分支；核证 2026-12-29（库内 eschatology＝末世论为上位，据原文 173、179 行定形，汉语无辞书配对条目）；en/c/cosmology-theology.md:173、179 语境核；首见 cosmology-theology | 2026-12-29 |
+| probabilistic dependence | — | 概率依赖（性） | causal-models | 按库内 probabilistic independence＝概率独立（性） 对称定形；因果模型以概率依赖与独立刻画结构；首见 causal-models:13 | 2026-12-29 |
+| post-intervention probabilities | — | 干预后概率 | causal-models | do 演算所刻画的对象（施加 do 干预后的条件概率）；按库内 intervention 族（干预变量、干预主义）定形，中文因果推断文献未见固定汉译（检索 2026-12-29，参照 Pearl 2009 的 do 演算表述）；首见 causal-models.do-calculus:39 | 2026-12-29 |
+| participation rights | — | 参与权 | civil-disobedience | 政治哲学通行译法（政治参与权，与库内 political participation＝政治参与 同族）；首见 civil-disobedience:183 | 2026-12-29 |
+| pure knowledge | — | 纯粹认识 | cohen | 池内 type 误标 person；柯亨《纯粹认识的逻辑》（Logik der reinen Erkenntnis）书名核心词，中文研究作“纯粹认识”（姚云帆文，2026-12-29 检索）；首见 cohen:15 | 2026-12-29 |
+| perceived color | — | 被感知颜色 | color | 颜色理论的核心对举项，指观察者在给定条件下实际看到的颜色，与物体的物理色相对；汉语文献有被感知颜色与被知觉颜色两形，取前者，属多译择一，2026-12-29 检索，未标审定；首见 color.color-science-complexities:21 | 2026-12-29 |
+| positive cause | — | 正原因 | causation-probabilistic | Eells 四分类之首，在每一背景语境中均提高结果概率者；顿新国文作肯定原因，学界亦多作正原因，本片取正原因，属多译择一；首见 causation-probabilistic:208 | 2026-12-29 |
+| public roles | — | 公职角色 | common-good | 本件用以指公民在公共生活中所占据的职务位置（法官、议员、行政官等）；汉语政治哲学多作公职角色或公共角色，取前形，属多译择一，2026-12-29 检索，未标审定；首见 common-good:47 | 2026-12-29 |
+| predicate modifier | — | 谓词修饰语 | computational-linguistics | 形式语义学通行术语（very 等次类修饰语 subsective modifier 的上位类）；库内无键，与库内 predication＝谓述 配套；首见 computational-linguistics:329 | 2026-12-29 |
+| predictive inference condition | — | 预测推理条件 | confirmation | 确证理论的条件名（PIC）；汉语科学哲学按构词直译为预测推理条件，与库内 special consequence condition＝特殊后承条件 同列；首见 confirmation:130 | 2026-12-29 |
+| paper machine | — | 纸机器 | chinese-room | “图灵以纸带与规则表设想、由人依规则机械操作即可模拟的计算机器（Turing 的 paper machine）；汉语图灵译集通行作纸机器；首见 :47” | 2026-12-29 |
+| practical equivalence | — | 实践等价 | consequentialism-rule | “两理论在实践判决上给出同一结论的关系；库内无键；按 practical＋equivalence 构词，待核；首见 :317” | 2026-12-29 |
+| propositional answers | — | 命题式回答 | collingwood | “以命题形式给出、可问其真假的回答，与仅作预设的语句相对；库内无键；首见 :97” | 2026-12-29 |
+| private exchange | — | 私人交换 | contract-law | “个体间自愿移转权利、不经公共权力的交易形态；库内无键；待核；首见 :149” | 2026-12-29 |
+| paradigmatic person | — | 典范性人格者 | chimeras | 原文对 “paradigmatic persons (individuals that fully satisfy the criteria for personhood)” 的界定，与 borderline persons 对举；b3 已以“边缘人格者”译 borderline persons，此处取“典范性人格者”以成对；首见 chimeras，原文见 en/c/chimeras.md:99 | 2026-12-29 |
+| personhood-relevant properties | — | 与人格相关的属性 | chimeras | 原文 DeGrazia 论证用语 “personhood-relevant properties come in degrees”；取字面直译；首见 chimeras，原文见 en/c/chimeras.md:105 | 2026-12-29 |
+| protoplasm theory | — | 原生质说 | cell-biology | Remak 1852 提出、以原生质为动植物共同基本物质的理论；汉语科学史文献通行“原生质说”；首见 cell-biology，原文见 en/c/cell-biology.md:65 | 2026-12-29 |
+| prima facie obligation | — | 初显义务 | chisholm | 库内已登记 prima facie duty 作“初显义务”，prima facie 作“初显的”；此处为 obligation 的对应形；首见 chisholm，原文见 en/c/chisholm.md 第 3 节；撞形豁免 2026-12-29：同概念异形（prima facie duty／prima facie obligation 同指罗斯初显义务），不合并 | 2026-12-29 |
+| primary objects | — | 基本对象 | chisholm | Chisholm 晚期分体论用语（与“vulgar objects”日常对象对举，仅基本对象严守极端分体本质主义）；首见 chisholm，原文见 en/c/chisholm.md:571 | 2026-12-29 |
+| phenomenological movement | — | 现象学运动 | consciousness-intentionality | 与 b3 已入册 phenomenological tradition（现象学传统）并列的运动名称；通行译法；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:71 | 2026-12-29 |
+| perceiving subject | — | 知觉主体 | cyrenaics | 原文 “‘perceiving subject’ … only has access to his own pathē” 用语；按字面取“知觉主体”；首见 cyrenaics，原文见 en/c/cyrenaics.md | 2026-12-29 |
 
 ## Q
 
@@ -8538,6 +8705,26 @@
 | revealed truths | — | 启示真理 | christiantheology-philosophy | 神学与宗教哲学通行（与理性真理对举；原文 en/c/christiantheology-philosophy.md:51、95） | 2026-12-29 |
 | residential segregation | — | 居住隔离 | computational-philosophy | Schelling 模型研究通行译法；原文见 en/c/computational-philosophy.md:364 | 2026-12-29 |
 | regularity accounts | — | 规律性说明 | concept-evil | 与 dispositional accounts 对举，指恶人按常规表现出致恶属性的说明；原文见 en/c/concept-evil.md:223 | 2026-12-29 |
+| risk-benefit profile | — | 风险—收益概况 | clinical-research | 研究干预对参与者所致风险与潜在临床惠益之比；库内 risk-benefit analysis＝风险—收益分析为同族方法名；en/c/clinical-research.md:25、29 语境核；首见 clinical-research | 2026-12-29 |
+| research procedures | — | 研究性程序 | clinical-research | 仅为采集数据而施于参与者、不含治疗意图的操作，如抽血、影像检查、活检；en/c/clinical-research.md:25 与库内 clinical care＝临床照护对举；首见 clinical-research | 2026-12-29 |
+| reference determination | — | 指称确定 | concepts | 概念借以锁定其所指对象的那一语义机制，与描述论和因果论之争相关；核证 2026-12-29（据原文 95、99 行与库内 denotation＝外延、complex reference＝复合指称同族定形）；首见 concepts | 2026-12-29 |
+| revolutionary jacobinism | — | 革命雅各宾主义 | conservatism | 库内 jacobinism＝雅各宾主义 的限定形，法国大革命史通行译法；首见 conservatism:43 | 2026-12-29 |
+| range concept | — | 范围概念 | cognitive-disability | 罗尔斯术语：达到属性门槛者无论超出多少都同等具有该地位，与阈值概念配套；李亚明〈斯坎伦对于人类道德地位平等性的论证〉用“门槛式的道德地位观念”（2026-12-29 检索）；首见 cognitive-disability:43 | 2026-12-29 |
+| russell-myhill paradox | — | 罗素—迈希尔悖论 | church | 逻辑哲学通行译名（Russell-Myhill paradox），谓命题与命题类之间的对角线矛盾；学界直译；首见 church:425 | 2026-12-29 |
+| relational properties | — | 关系属性 | color | 颜色关系主义的核心范畴，指依观察者与观察条件而成立的性质；汉语哲学通作关系属性（与内禀属性对举），2026-12-29 检索，未标审定；首见 color.color-special-topics:13 | 2026-12-29 |
+| regular connection | — | 规则性联结 | causation-regularity | 休谟式因果定义第三条件，与时空接近、时间在先并举；汉语哲学多作恒常联结或规则性联结，本片取规则性联结，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:39 | 2026-12-29 |
+| reliable misrepresentations | — | 可靠误表征 | content-causal | 本件第 4.5 节标题用语，指在正常条件下仍稳定发生的错误表征，为因果内容理论的著名反例；汉语心灵哲学多作可靠误表征，2026-12-29 检索，未标审定；首见 content-causal:184 | 2026-12-29 |
+| remainder variables | — | 剩余变量 | ceteris-paribus | “Schurz 形式重构的核心变量类（残余变量 Z），决定 cp-law 的量词结构；库内无键；首见 :196” | 2026-12-29 |
+| rule-consequentialist decision procedure | — | 规则后果论决策程序 | consequentialism-rule | “要求行动者按接受后后果最佳的规则来决断的决策方式；库内无键；按规则后果论＋决策程序构词，待核；首见 :125” | 2026-12-29 |
+| ramsey test | — | 拉姆齐检验 | conditionals | “以“若 P 则 Q”的可接受度等于以 P 为假设对 Q 的置信度的检验法；类型纠偏（原标 person）；汉语哲学文献通行作拉姆齐检验；首见 :128” | 2026-12-29 |
+| reasonable alternatives | — | 合理替代方案 | contract-law | “判断威胁是否不正当的基线：受迫者除屈从外已无合理选择；库内无键；与契约论 reasonably reject 族相关；首见 :191” | 2026-12-29 |
+| right adjoint | — | 右伴随函子 | category-theory | 同上，与 left adjoint 对称；检索 2026-12-29（维基百科中文“伴随函子”条）；首见 category-theory | 2026-12-29 |
+| reflective self-consciousness | — | 反思性自我意识 | consciousness-intentionality | 原文 “first-person reflective self-consciousness”；汉语现象学文献通行“反思性自我意识”；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:211 | 2026-12-29 |
+| relationalism | — | 关系论 | consciousness-intentionality | Schellenberg 以“经验是对世界的关系”为核心的立场；汉语心灵哲学文献并行“关系论”与“关系主义”，未见审定配对；检索 2026-12-29；首见 consciousness-intentionality.arguments-intentionalism.md:17；撞形豁免 2026-12-29：同概念异形（relationalism(space and time)／Relationism 与 relationalism 同指关系论，跨时空哲学与心灵哲学两域同译法），按条目语境引用，不合并 | 2026-12-29 |
+| receptive field | — | 感受野 | consciousness-neuroscience | 视觉神经科学通行译名（原文 “receptive field ... corresponds to that area of external space where an appropriate stimulus triggers the neuron to spike”）；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:30 | 2026-12-29 |
+| response criterion | — | 反应标准 | consciousness-neuroscience | 信号检测论用语，指判定“有信号”所设的门槛；汉语统计学／心理物理学文献并行“反应标准”与“判定标准”；检索 2026-12-29；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:390 | 2026-12-29 |
+| retentional approach | — | 滞留进路 | consciousness-temporal | 原文第四节标题 “Retentional Approaches”，库内已有 retentional model（滞留模型）、retentionalism（滞留论）；“滞留”为胡塞尔 retention 通行中译；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:287 | 2026-12-29 |
+| representational unity | — | 表征统一性 | consciousness-unity | 指意识内容的表征结构所保证的统一性，与现象统一性对举；通行直译；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
 
 ## S
 
@@ -9730,6 +9917,37 @@
 | surface temperature | — | 地表温度 | climate-science | 气候学通行；原文 en/c/climate-science.md:37；与全球温度分列 | 2026-12-29 |
 | symbolic processing | — | 符号加工 | connectionism | 认知科学通行（与联结主义分布式加工对举；原文 en/c/connectionism.md:61） | 2026-12-29 |
 | specific consciousness | — | 特定意识 | consciousness-neuroscience | 同上对举用语，指“意识内容为何”；检索 2026-12-29 未见定译；候选误标 person | 2026-12-29 |
+| scientific language | — | 科学语言 | carnap | 科学哲学通行用语，指以逻辑句法重构、由形式规则刻画的科学表述系统；库内 logical syntax＝逻辑句法、observation language＝观察语言为同族；en/c/carnap.md:17 与 en/c/carnap.tolerance-metaphysics.md:85 语境核；首见 carnap | 2026-12-29 |
+| similarity ordering | — | 相似性排序 | causation-mani | 刘易斯反事实语义学中按相似度给可能世界排序的度量；核证 2026-12-29（联网检索未见汉语辞书配对条目，据原文 152–154 行语境定形并存疑）；en/c/causation-mani.md:154 语境核；首见 causation-mani | 2026-12-29 |
+| setting conception | — | 设定观 | causation-mani | 干预主义中仅要求把变量设定为某值、不要求该设定可被人类施行的弱版本；核证 2026-12-29（据原文 184、192、273 行语境定形，汉语无审定名）；首见 causation-mani | 2026-12-29 |
+| standing meaning | — | 固定意义 | compositionality | 表达式依语言约定而确定、不随单次说出而变的意义层面；核证 2026-12-29（姚从军、邹崇理《组合性与语境主义调和的两个尝试》以“固定意义”译 standing meaning，与卡普兰 character 对举）；en/c/compositionality.md:135、141 语境核；首见 compositionality | 2026-12-29 |
+| syntactic account | — | 句法论解释 | computation-physicalsystems | 只要求计算状态间的转换由句法规则刻画、不涉表征内容的说明进路；核证 2026-12-29（Piccinini 三说与库内 semantic account＝语义论解释对举，据原文 2.4 节定形，汉语无辞书配对条目）；en/c/computation-physicalsystems.md:120 语境核；首见 computation-physicalsystems | 2026-12-29 |
+| sequent-to-sequent rules | — | 矢列对矢列规则 | connectives-logic | 以矢列之间由前提至结论的过渡为形式的推理规则，为矢列演算的规则形态；核证 2026-12-29（库内 sequent calculus＝矢列演算（亦作“相继式演算”）为上位，据原文 11、13 行定形）；en/c/connectives-logic.md:13 语境核；首见 connectives-logic | 2026-12-29 |
+| species turnover | — | 物种周转 | conservation-biology | 岛屿物种数恒定而物种身份不断更替的过程，以周转率计量；核证 2026-12-29（据原文 181 行语境与库内 extinction＝灭绝同族定形，汉语生态学通行“物种周转”）；en/c/conservation-biology.md:181 语境核；首见 conservation-biology | 2026-12-29 |
+| scientific concepts | — | 科学概念 | carnap | 科学理论中经抽象与量化改造、可由形式刻画的概念，原文以其从定性到比较再到定量的演进为例；en/c/carnap.md:27、59 语境核，另见 carnap.aufbau.md:66；与库内 explication＝阐释同族；首见 carnap | 2026-12-29 |
+| structural level | — | 结构层级 | computer-science | 层级本体论中回答“如何”的层级，由物理操作实现上层指令并被功能层级判定；按 Turner 2018 的 functional/structural 对举直译，中文文献未见固定汉译（检索 2026-12-29）；首见 computer-science:74 | 2026-12-29 |
+| state transition systems | — | 状态转移系统 | computer-science | 以状态与转移关系刻画计算过程的系统，用于正确性验证；库内 state transition＝状态转移、labeled transition system＝标记转移系统 为同族，按复数形定名（检索 2026-12-29）；首见 computer-science:240 | 2026-12-29 |
+| sensory-perceptual representation | — | 感知表征 | content-teleological | 感觉与知觉系统所产出的、承担环境信息内容的表征状态；按库内 sensory perception＝感知觉、mental representation＝心理表征 定形，中文文献未见固定合译（检索 2026-12-29）；首见 content-teleological:45 | 2026-12-29 |
+| social matrix | — | 社会母体 | chinese-translate-interpret | 安乐哲（Roger Ames）等比较哲学文献中的用语，指礼俗、亲属关系等构成的社会性脉络；汉语学界有“社会母体／社会基质”两形，取“社会母体”，属多译择一，2026-12-29 检索，未标审定；首见 chinese-translate-interpret:252 | 2026-12-29 |
+| substantial factor test | — | 实质因素检验 | causation-law | 侵权法通行理论（substantial factor rule），汉语法学多作实质因素法则或实质要素说，与库内 substantial factor＝实质因素 相配套；中国民商法律网《侵权法上因果关系理论研究》用实质要素法则；2026-12-29 检索，未标审定；首见 causation-law:156 | 2026-12-29 |
+| standard conditions | — | 标准条件 | color | 颜色倾向主义的核心表述（对正常观察者、在标准条件下看起来如此），汉语文献通作标准条件；首见 color.color-special-topics:13 | 2026-12-29 |
+| spatiotemporal contiguity | — | 时空接近 | causation-regularity | 休谟式因果定义第一条件；汉语哲学有作时空相近性（王一奇），有作接近（贾江鸿与周怡辰《休谟因果理论的时空结构与笛卡尔的隐秘关联》，《自然辩证法研究》2026 年第 10 期），本片取时空接近，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:39 | 2026-12-29 |
+| sentence transduction | — | 句子转换 | computational-linguistics | 本件用以指把内部表示转写为语句的任务类（MT、LF 计算）；汉语计算语言学作句子转换或句子转导，取前形；首见 computational-linguistics:775 | 2026-12-29 |
+| sentiment analysis | — | 情感分析 | computational-linguistics | 文本分类任务之一（判定文本所表达的情感倾向）；汉语计算语言学通作情感分析或意见挖掘，取情感分析；2026-12-29 检索，未标审定；首见 computational-linguistics:771 | 2026-12-29 |
+| syntactic item | — | 句法项 | content-causal | 本件理论骨架中的基本项（“X”为一语言思想中的句法项），指承载内容的符号载体；汉语心灵哲学作句法项或句法条目，取句法项；首见 content-causal:37 | 2026-12-29 |
+| sensory projections | — | 感觉投射 | content-causal | 本件用以指对象到符号之间的感觉性中介环节（sensory projections），汉语心灵哲学作感觉投射，与库内 projection＝投射 配套；首见 content-causal:66 | 2026-12-29 |
+| short circuit | — | 短路 | causation-metaphysics | “Hall 2004 命名个案（同一事件既引发又消解威胁）；汉语文献未见固定译名，取电路义短路直译，待主代理回源核；首见 :230” | 2026-12-29 |
+| space constructible | — | 空间可构造 | computational-complexity | “存在图灵机在不超过该界的内存内算出取值的空间界函数；库内无键；汉语文献多作空间可构造，待主代理回源核；首见 :177” | 2026-12-29 |
+| syntactic properties | — | 句法性质 | computational-mind | “符号仅凭形状与组合方式而具有、不涉其所指意义的性质；库内无键；CTM 核心用语（McDermott 语境）；首见 :233” | 2026-12-29 |
+| signaling games | — | 信号博弈 | convention | “发送者借信号影响接收者行动、双方收益取决于信号—行动匹配的博弈；库内无键；博弈论通行；首见 :261” | 2026-12-29 |
+| solution concept | — | 解概念 | convention | “用以判定博弈中哪些策略组合算作均衡解的一般标准；库内无键；博弈论通行；首见 :143” | 2026-12-29 |
+| standard real | — | 标准实数 | continuity | “非标准分析中与无穷小、无穷大相对、在标准论域内的实数；库内无键；首见 :335” | 2026-12-29 |
+| shen | — | 神 | chinese-mind | “人身上可养的灵明之气，与魂魄分列而近于精纯之 qi；库内仅有 gui-shen 鬼神、jingshen 精神；待核；首见 :27”；撞形处置 2026-12-29：同形异义（日本神道 kami 之“神”／中国哲学 shen 之“神（灵明之气）”），按条目语境区分，不合并 | 2026-12-29 |
+| seeing god | — | 得见上帝 | cusanus | “库萨神秘神学中灵魂在认知限度之外对神的直观；库内无键；拉丁 visio Dei 汉语译名分歧（得见上帝／上帝之见），待主代理回源核；首见 :145” | 2026-12-29 |
+| selectional features | — | 选择特征 | category-mistakes | 汉语生成语法文献定形“选择特征”，与“范畴特征”“次范畴特征”并列（李斌《动宾搭配的语义分析和计算》，世图语言学 2017 转载；朱鑫雨《浅谈生成语法框架下的句法推导》，现代语言学 2022 年第 10 卷第 7 期）；检索 2026-12-29；首见 category-mistakes，原文见 en/c/category-mistakes.md:51 | 2026-12-29 |
+| superior colliculus | — | 上丘 | consciousness-neuroscience | 解剖学通行译名；原文与 thalamus 并列列出；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:26 | 2026-12-29 |
+| split-brain consciousness | — | 裂脑意识 | consciousness-unity | 原文专节讨论裂脑受试者的意识统一性；汉语文献通行“裂脑”＋“意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
+| scanlonian contractualism | — | 斯坎伦式契约论 | contractualism | 以“无人能合理拒斥的原则”为核心、由斯坎伦在《我们彼此互负何责》中提出的契约论形态；“斯坎伦”取库内 Scanlon, T. M. 之译名；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
 
 ## T
 
@@ -10336,6 +10554,19 @@
 | training set | — | 训练集 | connectionism | 机器学习与联结主义通行译法；原文见 en/c/connectionism.md:27 | 2026-12-29 |
 | twin oscar | — | 孪生奥斯卡 | content-narrow | Putnam 孪生地球思想实验角色；检索 2026-12-29 未见中文定译（库内已有 Twin Earth 孪生地球），按字面定“孪生奥斯卡”；候选误标 person | 2026-12-29 |
 | troubling claim | — | 棘手断言 | curry-paradox | 原文加粗定理名“Troubling Claim”；检索 2026-12-29 无中文定译，按字面“棘手断言”并注回源；候选误标 person | 2026-12-29 |
+| type-driven compositionality | — | 类型驱动组合性 | compositionality | 借语义类型的函项应用来组合意义、因而摆脱个别语言句法特征的原则；核证 2026-12-29（同上，与库内 rule-to-rule compositionality＝规则对规则组合性同族，据原文 233 行定形）；首见 compositionality | 2026-12-29 |
+| temporal order | — | 时间顺序 | causation-backwards | 因果哲学与物理学通行译法（因先于果的时间顺序）；首见 causation-backwards:7 | 2026-12-29 |
+| time reversal | — | 时间反演 | causation-backwards | 物理学通行译法（时间反演对称／时间反演不变）；首见 causation-backwards:204；撞形豁免 2026-12-29：同概念异形（temporal reflection／time reversal 同指时间反演），不合并 | 2026-12-29 |
+| tory | — | 托利党人 | conservatism | 英国政治史通行译法（Tory 与 Whig 对举）；首见 conservatism:17 | 2026-12-29 |
+| total preorder | — | 全前序 | counterfactuals | 世界排序所要求的最小结构（自反、传递、全的二元关系，即弱序）；数学中文以“预序／前序”译 preorder，加“全”定形；条件句文献未定该中译（检索 2026-12-29，参照王文方 2007）；首见 counterfactuals.debates:20 | 2026-12-29 |
+| third-order arithmetic | — | 三阶算术 | continuum-hypothesis | 以实数集及其子集为对象的算术层级第三层；按 second-order arithmetic＝二阶算术 类推（2026-12-29 检索，郝兆宽报告用“三阶算数”）；首见 continuum-hypothesis:184 | 2026-12-29 |
+| transmitted culture | — | 传递文化 | culture-cogsci | 与 evoked culture（诱发文化）对举，Dual-inheritance theory 语境；杨蕾等《心理学视野下的累积文化演化》（《心理科学进展》2024 年第 32 卷第 6 期）通篇作“传递”“社会传递”，未定形为“传递文化”，本键取“传递文化”，属多译择一，2026-12-29 检索，未标审定；首见 culture-cogsci:73 | 2026-12-29 |
+| temporal precedence | — | 时间在先 | causation-regularity | 休谟式因果定义三条件之一（因在时间上先于果）；汉语哲学有作时间上的先前性（王一奇《因果關係及其反事實考量》），有作时间在先，本片取短式，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:39 | 2026-12-29 |
+| type influence | — | 类型影响 | causation-metaphysics | “Gallow 自设四格术语（causation／influence×token／type）之第四格；库内已有 type causation 类型因果、token influence；类型纠偏（原标 person）；首见 :20” | 2026-12-29 |
+| turing computation | — | 图灵计算 | computational-mind | “依图灵机形式规定、在读写存储位置上逐步改写符号的计算方式；库内仅有 turing-style computation；首见 :26” | 2026-12-29 |
+| transfer principle | — | 转移原理 | continuity | “非标准分析中使标准论域的一阶语句在非标准论域中同样成立的原理；库内无键；类型纠偏（原标 person）；首见 :325” | 2026-12-29 |
+| topos theory | — | 拓扑斯理论 | category-theory | 库内 topos 已作“拓扑斯”，加“理论”；黎景辉《Topos 理论》（高教社 2025）与中文文献并行“拓扑斯理论”；首见 category-theory，原文见 en/c/category-theory.md:582 | 2026-12-29 |
+| temporal asymmetry | — | 时间不对称性 | causation-counterfactual | Lewis 因果方向论证核心用语 “temporal asymmetry of causation”；汉语文献并行“时间不对称性”与“时间非对称性”（库内 thermodynamic time asymmetry 作“热力学时间非对称性”），两形未定；检索 2026-12-29 未见权威辞书精确配对；候选误标 person；首见 causation-counterfactual，原文见 en/c/causation-counterfactual.md:58 | 2026-12-29 |
 
 ## U
 
@@ -10514,6 +10745,7 @@
 | unbounded common ground | — | 无界共同基础 | common-ground-pragmatics | 小节标题固定用语，与 bounded 对举，按字面直译；原文见 common-ground-pragmatics:154 | 2026-12-29 |
 | unequal consideration | — | 不等考量 | chimeras | DeGrazia 的 Unequal Consideration Model（与 Unequal Interest Model 分列）；汉语无定译，按 unequal exchange＝不等交换 的 unequal 字例取“不等”；查证 2026-12-29（Exa 检索无汉语配对条目，据原文 99–105 行语境定形并存疑） | 2026-12-29 |
 | unified consciousness | — | 统一意识 | consciousness-unity | 意识统一性研究通行译法（unified consciousness，与 split-brain 情形对举）；首见 consciousness-unity:176；库内已有 unity thesis＝统一性论题 | 2026-12-29 |
+| unmanipulable causes | — | 不可操纵的原因 | causation-mani | 与库内 manipulability theory＝可操纵性理论同一构词，指人类无法实际施予干预、只能以类比方式理解的原因（如火山喷发）；en/c/causation-mani.md:45 与 en/c/causation-mani.early-agency.md:23 语境核；首见 causation-mani | 2026-12-29 |
 
 ## V
 
@@ -10699,6 +10931,8 @@
 | virtual reflection | — | 虚拟反思 | consciousness-17th | Arnauld 用语（simple or virtual reflection，与第二阶反思对举）；汉语无定译，virtuality 取“虚拟”；查证 2026-12-29（据原文 73 行语境与库内 reflective act、virtuality 体例定形，未见汉语配对条目） | 2026-12-29 |
 | value condition | — | 价值条件 | creativity | 创造力标准定义的条件名（the value condition，与 novelty 并列）；汉语无定译，暂取“价值条件”；查证 2026-12-29（据原文 33 行与库内 aesthetic value 体例定形，未见汉语配对条目） | 2026-12-29 |
 | ventral stream | — | 腹侧通路 | consciousness-neuroscience | 视觉神经科学通行（与布罗德曼区研究并称；原文 en/c/consciousness-neuroscience.md:26）；候选误标 person | 2026-12-29 |
+| vm-random sequences | — | 冯·米泽斯随机序列 | chance-randomness | “von Mises 容许位置选择条件下的随机序列类（vM-random）；汉语未见定译，暂取姓氏音译构词，待核；首见 :128” | 2026-12-29 |
+| veridical perception | — | 真实知觉 | constructive-empiricism | “所知觉者确如其所知觉、非幻觉或错觉的知觉；库内仅有 unaided veridical perception 一条；首见 :283” | 2026-12-29 |
 
 ## W
 
@@ -10862,6 +11096,9 @@
 | well-being freedom | — | 福祉自由 | capability-approach:115 | 多译法择一；WebSearch 核证 2026-12-29（秦子忠〈以可行能力看待不正义〉作“良态自由”、葛四友译《能力与福利》作“福利自由”；本库 well-being 主形＝福祉，组合取“福祉自由”）；首见 capability-approach:115 | 2026-12-29 |
 | wil properties | — | WIL 性质 | consciousness-representational | Lycan 篇内缩写专名（ways it looks），按缩写加性质义处理，与库内 sensory qualities＝感性性质 分列；原文见 consciousness-representational:319 | 2026-12-29 |
 | weakly contraction-free | — | 弱无收缩 | curry-paradox | 原文对回应路线的分类用语；检索 2026-12-29（张顺、张建军 2019《子結構邏輯視域下的語義悖論研究》作“非收縮”）；本形按“弱无收缩”定译，与库内 contraction 收缩规则 一致 | 2026-12-29 |
+| white supremacy | — | 白人至上主义 | capitalism | 种族与政治哲学通行直译，与库内 racism＝种族主义 分列；首见 capitalism:215 | 2026-12-29 |
+| word sense disambiguation | — | 词义消歧 | computational-linguistics | 自然语言处理的经典任务，为多义词在语境中选定义项；汉语计算语言学通作词义消歧；2026-12-29 检索，未标审定；首见 computational-linguistics:772；撞形豁免 2026-12-29：同概念异形（sense disambiguation／word sense disambiguation 简称与全称，同指词义消歧），不合并 | 2026-12-29 |
+| wholesale skeptical hypotheses | — | 全面怀疑论假设 | closure-epistemic | 原文明确区分 wholesale（一揽子、针对几乎所有外部世界知识）与 piecemeal；汉语认识论文献并行“全面怀疑论假设”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md:29 | 2026-12-29 |
 
 ## X
 
@@ -11054,6 +11291,7 @@
 | zaoming | 遭命 | 遭命 | han-dynasty | 王充《论衡·命义》“三命”说（正命、随命、遭命）；ctext.org/lunheng/ming-yi；2026-12-28 检索凭证 | 2026-12-28 |
 | za jia | 雜家 | 杂家 | chinese-phil-science | 学界通行（《汉书·艺文志》九流十家；ctext.org 汉书艺文志；百度百科“杂家”；2026-12-28 检索凭证） | 2026-12-28 |
 | zhi | — | 知 | chinese-epistemology | 原文以 *zhi* 知标示“知／知道”（en/c/chinese-epistemology.md:33、59、61）；与库内 zhi (intention) 志、zhi (pointing) 指、zhi (uprightness) 直 同罗马化而字不同，须分行；检索 2026-12-29 未见审定配对，撞形处置 2026-12-29：同形异义（同罗马化 zhi 而汉字不同：知／志／指／直，按条目语境区分），不合并 | 2026-12-29 |
+| zero-premiss rules | — | 零前提规则 | connectives-logic | 不含前提矢列、直接以某公式为结论的推理规则；核证 2026-12-29（据原文 81、297 行语境定形，汉语无辞书配对条目，存疑）；en/c/connectives-logic.md:81 语境核；首见 connectives-logic | 2026-12-29 |
 
 ## #
 

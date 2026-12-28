@@ -431,7 +431,7 @@ specs/073-residual-consolidation/bin/a5_1_apply.py	18c9c3fd889a0c6518e789c78723c
 specs/073-residual-consolidation/bin/a5_1_triage.py	d2489d5f241c1aee8f38dfd4f549d3ad5de7b9d13552c7e651a27fe1655d1851	073-residual-consolidation	A5.1 账外 77 件定性（073-A5.1，2026-12-06）。	2026-12-24	history
 specs/073-residual-consolidation/bin/a5_6_backfill.py	3e53adf01436ac60ce59d9a4b4652b1a3d1b891a64996890338223a52a822946	073-residual-consolidation	A5.6 任务账回填：zh_docs／scope_files（073-A5.6，2026-12-06）。	2026-12-24	history
 specs/073-residual-consolidation/bin/azc_concepts_append.py	1ab40151161fdb68371855db12147294d61c1d029ccbc073e570cdee3281dd7f	073-residual-consolidation	把切片概念行并入 baseline/term-concepts.md（追加式；按键幂等）。	2026-12-24	history
-specs/073-residual-consolidation/bin/azc_slice_validate.py	8fd91771e4068357b0e332c27e3c4657dd14815915fa72bc71c14059fba0a2c1	073-residual-consolidation	I-c 并行切片返校校验（只读）。	2026-12-24	history
+specs/073-residual-consolidation/bin/azc_slice_validate.py	2a619c0b3771f695c7889ad1d2001e42a59f6365a5ed07fa2e1e3bc41554e6a3	073-residual-consolidation	I-c 并行切片返校校验（只读）。	2026-12-24	history
 specs/073-residual-consolidation/bin/azc_write_apply.py	a8e99ebf22168df81b806b9cab8c38ff4c5353e550df24bd9be5753467cfeac8	073-residual-consolidation	I-c 写库计划执行器（单线程；每写一条即落日志；失败即停）。	2026-12-24	history
 specs/073-residual-consolidation/bin/azc_write_plan.py	26a2bc0c2055e35a5ab97e78cb574a401c537b95e760ab69562ad1a4044c5278	073-residual-consolidation	I-c 并行切片 → 写库计划（只读生成，不写库）。	2026-12-24	history
 specs/073-residual-consolidation/bin/citations_ledger.py	5ca8609d53d3ad2bab7ca725ff826d9e68c5b6e37dbe9c9be24fd376dd0e02a8	073-residual-consolidation	073-F1 Q 层引文台账生成器（正本 baseline/citations/，060 镜像自动生成）。	2026-12-24	history

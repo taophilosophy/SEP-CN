@@ -1,0 +1,367 @@
+slug	key	type	freq	grade	translation	basis	exit
+capability-approach	human diversity	phrase	6	A_direct	人类多样性	可行能力进路的核心承诺之一，指人在年龄、性别、健康、环境等方面的个体差异；学界通行直译；首见 capability-approach:107	registered
+capability-approach	morally bad	phrase	5	C_deferred		泛称描述语（morally bad functionings），非独立术语；首见 capability-approach:55	deferred
+capability-approach	particular capability	phrase	5	C_deferred		截断搭配（a particular capability），非独立术语；首见 capability-approach:7	reject_trunc
+capability-approach	people’s capabilities	phrase	5	C_deferred		所有格泛称（people’s capabilities），非独立术语；首见 capability-approach:97	deferred
+capability-approach	prah ruger	person	5	I_person		人名（Prah Ruger, J.，健康正义论者，2009 年 Health and Social Justice 作者）；persons.tbx 无键，按 ADR-0022 无通行汉名者保留英文；首见 capability-approach:139	person_line
+capability-approach	primary goods	phrase	5	C_deferred		库内已有 primary social goods＝基本善（配对形），本键为简写形，同指罗尔斯的基本善；首见 capability-approach:99	merge_request
+capability-approach	ride bicycle	phrase	5	C_deferred		零命中，源文仅有举例 the bicycle，非术语；首见 capability-approach:bicycle 段（零命中记 anchor-none）	reject_fragment
+capitalism	friedrich hayek	person	6	I_person		人名，persons.tbx 已收录 F.A. Hayek；不重复入册；首见 capitalism:53	person_line
+capitalism	high liberals	quoted	6	B_check	高端自由派	弗里曼（Samuel Freeman 2002）所创 high liberalism 一词的群体称谓；周濂《正义第一原则与财产所有权的民主制》（哈佛燕京学社工作论文 2016）自主译为“高端自由主义／高端自由主义者”，谓其基本自由内容最多而经济自由最少；2026-12-29 检索；未标审定；首见 capitalism:91	registered
+capitalism	van parijs	person	6	I_person		人名，persons.tbx 已收录 Van Parijs, Philippe；首见 capitalism:95	person_line
+capitalism	competitive market	phrase	5	C_deferred		经济学泛称（competitive market），非哲学术语，库内另有 market economy＝市场经济；首见 capitalism:49	deferred
+capitalism	economic liberties	phrase	5	A_direct	经济自由权	与库内 economic freedom＝经济自由 分列：前者为罗尔斯式基本自由清单中的资格，后者为状态；学界通行直译；首见 capitalism:91	registered
+capitalism	labor markets	phrase	5	C_deferred		经济学泛称，库内另有 wage labor＝雇佣劳动、labor power＝劳动力；首见 capitalism:99	deferred
+capitalism	labor time	phrase	5	C_deferred		片段：源文为 socially necessary labor time（社会必要劳动时间），本键为截断；请主代理按全形键续裁；首见 capitalism:31	deferred
+capitalism	liquidity preference	quoted	5	A_direct	流动性偏好	凯恩斯《通论》核心术语，汉语经济学界定译“流动性偏好”；原文引号内见 capitalism:71	registered
+capitalism	market competition	phrase	5	C_deferred		泛称短语，非独立术语；首见 capitalism:27	deferred
+capitalism	modern capitalism	phrase	5	C_deferred		泛称短语（modern capitalism），非独立术语；首见 capitalism:41	deferred
+capitalism	normative defenses	phrase	5	C_deferred		截断搭配（normative defenses of capitalism），非独立术语；首见 capitalism:15	deferred
+capitalism	white supremacy	phrase	5	A_direct	白人至上主义	种族与政治哲学通行直译，与库内 racism＝种族主义 分列；首见 capitalism:215	registered
+causal-explanation-science	upper-level causal	phrase	6	C_deferred		截断片段（upper-level causal generalizations），非独立术语；首见 causal-explanation-science:41	reject_trunc
+causal-explanation-science	causal	italic	5	C_deferred		单个形容词（源文斜体词），非术语；首见 causal-explanation-science:7	reject_fragment
+causal-explanation-science	deeper explanations	phrase	5	C_deferred		泛称短语（deeper explanations），非独立术语；首见 causal-explanation-science:113	deferred
+causal-explanation-science	kairetic model	phrase	5	C_deferred		与库内 kairetic account＝凯瑞梯克说明 同指（Strevens 的因果说明模型），本键为近义形；首见 causal-explanation-science:11	merge_request
+chinese-translate-interpret	social matrix	phrase	6	B_check	社会母体	安乐哲（Roger Ames）等比较哲学文献中的用语，指礼俗、亲属关系等构成的社会性脉络；汉语学界有“社会母体／社会基质”两形，取“社会母体”，属多译择一，2026-12-29 检索，未标审定；首见 chinese-translate-interpret:252	registered
+chinese-translate-interpret	contemporary chinese	person	5	C_deferred		截断片段（contemporary Chinese scholars），凡指群体非术语；首见 chinese-translate-interpret:284	reject_trunc
+chinese-translate-interpret	li- li-	phrase	5	C_deferred		零命中，疑为分词残片（li（礼）重复拼接）；首见 chinese-translate-interpret:零命中，记 anchor-none	reject_fragment
+chinese-translate-interpret	ming	foreign	5	C_deferred		零命中于正文（仅见参考文献人名 Gu, Ming Dong），属人名片段，非术语；库内已有 ming (name)、ming (allotment) 诸键；首见 chinese-translate-interpret:470	reject_fragment
+chinese-translate-interpret	philosophical texts	phrase	5	C_deferred		泛称短语（Chinese philosophical texts），非独立术语；首见 chinese-translate-interpret:33	deferred
+confucianism-modern	van den stock	phrase	9	C_deferred		零命中于正文匹配（正文作 Van den Stock 人名，Ady Van den Stock），属人名片段，非术语；首见 confucianism-modern:零命中，记 anchor-none	reject_fragment
+confucianism-modern	modern western	person	5	C_deferred		截断片段（modern Western knowledge／culture），非术语；首见 confucianism-modern:35	reject_trunc
+confucianism-modern	life existence	person	6	C_deferred		书名截断片段（Life Existence and the Horizons of Mind，唐君毅《生命存在与心灵境界》），键形非完整题名，按完整题名重判；首见 confucianism-modern:97	reject_trunc
+confucianism-modern	mou tang	phrase	6	C_deferred		零命中，系 Mou Zongsan（牟宗三）、Tang Junyi（唐君毅）两名拼接残片；persons.tbx 已收 Mou Zongsan、Tang Junyi；首见 confucianism-modern:零命中，记 anchor-none	reject_fragment
+confucianism-modern	moral feelings	phrase	5	A_direct	道德感	与库内 moral emotion＝道德情感、moral sentiment＝道德情操 分列；儒家“体认”语境下的直接感受义，学界通行直译；首见 confucianism-modern:85	registered
+clarke	priori	italic	5	C_deferred		截断片段（a priori 被切为首字母大写 A 后的切词），非独立术语；库内已有 a priori；首见 clarke:105	reject_trunc
+culture-cogsci	transmitted culture	quoted	5	B_check	传递文化	与 evoked culture（诱发文化）对举，Dual-inheritance theory 语境；杨蕾等《心理学视野下的累积文化演化》（《心理科学进展》2024 年第 32 卷第 6 期）通篇作“传递”“社会传递”，未定形为“传递文化”，本键取“传递文化”，属多译择一，2026-12-29 检索，未标审定；首见 culture-cogsci:73	registered
+church	church	topic	6	I_person		人名（Alonzo Church），persons.tbx 已收录 Church, Alonzo；不重复入册；首见 church:1	person_line
+church	supplement church	phrase	36	C_deferred		零命中于正文，系指称补充页的标签残片（supplement + church 拼接）；首见 church 记 anchor-none	reject_fragment
+church	order logic	phrase	26	C_deferred		截断片段，源文多为 first-order logic 与 higher orders 的切分，库内已有 first-order logic、higher-order logic；首见 church:20	reject_trunc
+church	church’s argument	phrase	14	C_deferred		所有格泛称，各段所指不同（步进论证、CT 论证），非独立术语；首见 church:94	deferred
+church	church’s view	phrase	10	C_deferred		所有格泛称短语，非独立术语；首见 church:12	deferred
+church	church remarks	phrase	7	C_deferred		主谓片段（Church remarks），非术语；首见 church:281	reject_fragment
+church	church formulates	phrase	4	C_deferred		主谓片段（Church formulates），非术语；首见 church:508	reject_fragment
+church	church supplementd	phrase	17	C_deferred		零命中，系补充页文件名 church.supplementD.md 的残片；首见 church 记 anchor-none	reject_fragment
+church	supplement church supplementd	phrase	17	C_deferred		零命中，双重文件名残片；首见 church 记 anchor-none	reject_fragment
+church	higher order	phrase	12	C_deferred		截断片段（second and higher orders），库内已有 higher-order logic；首见 church:137	reject_trunc
+church	church himself	phrase	11	C_deferred		反身代名片段，非术语；首见 church:46	reject_fragment
+church	positive integers	phrase	11	C_deferred		数学泛称（正整数），非哲学术语；首见 church:26	deferred
+church	church supplemente	phrase	9	C_deferred		零命中，补充页文件名残片；首见 church 记 anchor-none	reject_fragment
+church	supplement church supplemente	phrase	9	C_deferred		零命中，双重文件名残片；首见 church 记 anchor-none	reject_fragment
+church	individual variables	phrase	8	C_deferred		泛称语法成分（个体变元），非独立术语；首见 church.supplementC:250	deferred
+church	main text	phrase	8	C_deferred		排版指称（正文相对补充页），非术语；首见 church.supplementB:47	reject_fragment
+church	sir walter scott	quoted	8	I_person		人名（司各特爵士），源文作同一性语句示例；persons.tbx 无键，属例证专名，不入人名表；首见 church:255	person_line
+church	walter scott	phrase	7	I_person		同上，Sir Walter Scott 的无称谓形；首见 church:255	person_line
+church	customary senses	phrase	6	B_check	通行涵义	丘奇语义学用语，指名称依既定语言惯例所表达的涵义（customary senses），与间接涵义相对；汉语无权威定译，通行涵义与惯常涵义并存，取通行涵义，属多译择一，2026-12-29 检索，未标审定；首见 church:393	registered
+church	russell-myhill paradox	phrase	6	A_direct	罗素—迈希尔悖论	逻辑哲学通行译名（Russell-Myhill paradox），谓命题与命题类之间的对角线矛盾；学界直译；首见 church:425	registered
+church	church’s review	phrase	5	C_deferred		所有格指称（Church 某篇书评），非术语；首见 church:249	deferred
+church	dot placed	phrase	5	C_deferred		截断片段（a dot placed before the connective），记号法描述，非术语；首见 church:137	reject_trunc
+church	special case	phrase	5	C_deferred		泛称短语，非术语；首见 church:113	deferred
+church	worth mentioning	phrase	5	C_deferred		主谓片段（It is worth mentioning），非术语；首见 church:243	reject_fragment
+church	bound variables	phrase	4	C_deferred		泛称语法成分（约束变元），非独立术语；首见 church:670	deferred
+church	independent abstract	phrase	4	C_deferred		零命中，截断片段；首见 church 记 anchor-none	reject_fragment
+church	propositions expressed	phrase	4	C_deferred		截断片段（the propositions expressed by），非术语；首见 church:283	reject_trunc
+church	ramified type	phrase	4	C_deferred		截断形，库内已有 ramified type theory＝分支类型论；首见 church:433	merge_request
+church	simple type	phrase	4	C_deferred		截断形，库内已有 simple type theory；首见 church:433	merge_request
+church	untyped calculus	phrase	4	C_deferred		零命中，术语为 λ 演算的无类型形，本键为组合残片；首见 church 记 anchor-none	reject_fragment
+church	calculus lambda-calculus	phrase	3	C_deferred		零命中，分词残片；首见 church 记 anchor-none	reject_fragment
+church	church claims	phrase	3	C_deferred		主谓片段，非术语；首见 church:339	reject_fragment
+church	church comments	phrase	3	C_deferred		主谓片段，非术语；首见 church:598	reject_fragment
+church	impredicative definitions	phrase	3	A_direct	非直谓定义	逻辑与数学基础通行直译（impredicative definition），与库内 predicative＝直谓的 相配套；首见 church:458	registered
+church	lambda calculus lambda-calculus	phrase	3	C_deferred		零命中，分词残片；首见 church 记 anchor-none	reject_fragment
+church	logic church	phrase	3	C_deferred		零命中，分词残片；首见 church 记 anchor-none	reject_fragment
+church	simple type theory	phrase	3	C_deferred		库内已有 simple type theory（b3 已登记），不重复；首见 church:433	merge_request
+church	hesperus	quoted	16	I_person		人名（长庚星 Hesperus），源文作涵义与指称的例证专名，非术语；首见 church:381	person_line
+church	planet visible	phrase	12	C_deferred		截断片段（the first planet visible in the evening），摹状词例证，非术语；首见 church:393	reject_trunc
+church	church’s thesis	phrase	11	C_deferred		库内已有 Church’s thesis（b3 已登记），不重复；首见 church:16	merge_request
+collins	anthony collins	person	23	I_person		人名，persons.tbx 已收录 Collins, Anthony；首见 collins:1	person_line
+collins	samuel clarke	person	21	I_person		人名，persons.tbx 已收录 Clarke, Samuel；b3 已在 clarke 件判 person_line；首见 collins:9	person_line
+collins	essay concerning	person	20	C_deferred		书名截断片段（An Essay Concerning the Use of Reason），键形非完整题名，按完整题名重判；首见 collins:27	reject_trunc
+collins	concerning human	person	14	C_deferred		书名截断片段（A Philosophical Inquiry Concerning Human Liberty），键形非完整题名，按完整题名重判；首见 collins:27	reject_trunc
+collins	discourse	italic	12	C_deferred		书名截断片段（A Discourse 系列题名的切分），键形非完整题名，按完整题名重判；首见 collins:27	reject_trunc
+collins	jacopo agnesina	person	12	I_person		人名（Agnesina, Jacopo，柯林斯研究者）；persons.tbx 无键，按 ADR-0022 无通行汉名者保留英文；首见 collins:215	person_line
+collins	anglican church	person	11	C_deferred		制度名片段（英国国教会），非哲学术语；首见 collins:9	deferred
+collins	christian religion	person	11	C_deferred		泛称宗教名，非术语；首见 collins:27	deferred
+collins	collins’ account	phrase	11	C_deferred		所有格泛称，非术语；首见 collins:85	deferred
+collins	think freely	phrase	11	C_deferred		动词短语（to think freely），非术语；首见 collins:325	reject_fragment
+collins	collins claims	phrase	10	C_deferred		主谓片段，非术语；首见 collins:89	reject_fragment
+collins	human understanding	person	10	C_deferred		书名截断片段（An Essay Concerning Human Understanding），键形非完整题名，按完整题名重判；首见 collins:55	reject_trunc
+collins	divine predestination	person	9	C_deferred		布道文题截断片段（Divine Predestination Consistent with the Freedom of Man’s Will），键形非完整题名，按完整题名重判；首见 collins:42	reject_trunc
+collins	eighteenth century	phrase	9	C_deferred		时代泛称，非术语；首见 collins:7	deferred
+collins	clarke collins	phrase	8	C_deferred		两名拼接（Clarke–Collins），非术语；首见 collins:504	reject_fragment
+collins	old testament	person	8	W_work	《旧约》	书名（旧约），按作品行处理；首见 collins:375	work_line
+collins	clarke claims	phrase	7	C_deferred		主谓片段，非术语；首见 collins:73	reject_fragment
+collins	individual power	person	7	A_direct	个体能力	克拉克在柯林斯论战中提出的原则用语（individual power），谓能力必属单一不可分实体；学界直译；首见 collins:105	registered
+collins	inquiry concerning	person	7	C_deferred		书名截断片段（A Philosophical Inquiry Concerning Human Liberty），键形非完整题名，按完整题名重判；首见 collins:44	reject_trunc
+collins	ann talbot	person	6	I_person		人名（Talbot, Ann，2019 年柯林斯与中国研究作者）；persons.tbx 无键，保留英文；首见 collins:119	person_line
+collins	archbishop king	person	6	I_person		人名（William King，都柏林大主教）；persons.tbx 无键，译名威廉·金待核；首见 collins:211	person_line
+collins	clarke holds	phrase	6	C_deferred		主谓片段，非术语；首见 collins:109	reject_fragment
+collins	collins correspondence	phrase	6	C_deferred		泛称（克拉克与柯林斯通信），非术语；首见 collins:27	deferred
+collins	collins holds	phrase	6	C_deferred		主谓片段，非术语；首见 collins:195	reject_fragment
+collins	collins rejects	phrase	6	C_deferred		主谓片段，非术语；首见 collins:231	reject_fragment
+collins	critical essay	person	6	C_deferred		书名截断片段（An Historical and Critical Essay on the Thirty Nine Articles），键形非完整题名，按完整题名重判；首见 collins:31	reject_trunc
+collins	david berman	person	6	I_person		人名（Berman, David，柯林斯无神论研究作者）；persons.tbx 无键，保留英文；首见 collins:273	person_line
+collins	henry dodwell	person	6	I_person		人名，persons.tbx 已收录 Dodwell, Henry；首见 collins:69	person_line
+collins	human liberty	person	6	C_deferred		书名截断片段（A Philosophical Inquiry Concerning Human Liberty），键形非完整题名，按完整题名重判；首见 collins:27	reject_trunc
+collins	literal prophecy	person	6	C_deferred		书名截断片段（The Scheme of Literal Prophecy Considered），键形非完整题名，按完整题名重判；首见 collins:31	reject_trunc
+collins	pierre desmaizeaux	person	6	I_person		人名（Desmaizeaux, Pierre，柯林斯友人及通信者）；persons.tbx 无键，保留英文；首见 collins:31	person_line
+collins	third defence	person	6	C_deferred		书名截断片段（An Answer to Mr. Clarke’s Third Defence），键形非完整题名，按完整题名重判；首见 collins:40	reject_trunc
+collins	thirty nine	person	6	C_deferred		书名截断片段（Thirty Nine Articles），键形非完整题名，按完整题名重判；首见 collins:31	reject_trunc
+collins	anglican authorities	phrase	5	C_deferred		泛称机构名，非术语；首见 collins:321	deferred
+collins	boyle lectures	person	5	W_work	《博伊尔讲座》	讲演系列名（Boyle Lectures），按作品行处理；b3 已在 clarke 件判 work_line；首见 collins:67	work_line
+collins	clarke collins correspondence	phrase	5	C_deferred		泛称（克拉克与柯林斯通信集），非术语；首见 collins:504	deferred
+collins	clarke’s position	phrase	5	C_deferred		所有格泛称，非术语；首见 collins:111	deferred
+collins	clarke’s third	phrase	5	C_deferred		书名截断片段（Clarke’s Third Defence），键形非完整题名，按完整题名重判；首见 collins:40	reject_trunc
+collins	collins’ position	phrase	5	C_deferred		所有格泛称，非术语；首见 collins:85	deferred
+collins	concerning human liberty	phrase	5	C_deferred		书名截断片段（A Philosophical Inquiry Concerning Human Liberty），键形非完整题名，按完整题名重判；首见 collins:27	reject_trunc
+causation-law	causal contribution	phrase	9	B_check	原因力	侵权法通行概念，指违法行为或其他因素对损害发生或扩大所起作用的大小（与过错并列的量定依据）；中国法院网徐瑾《论侵权法上的因果关系》2004、中国民商法律网《侵权行为法上的因果关系研究报告》均以原因力对译；2026-12-29 检索，未标审定；首见 causation-law:90	registered
+causation-law	direct cause	italic	9	C_deferred		库内已有 direct cause＝直接原因，不重复登记；本件用作 proximate cause 检验之一，与库内键义域有别，交主代理裁是否分列；首见 causation-law:45	merge_request
+causation-law	law’s concept	phrase	9	C_deferred		截断片段（the law’s concept of causation），非独立术语；首见 causation-law:11	reject_trunc
+causation-law	liability rules	phrase	8	B_check	责任规则	法与经济学用语（Calabresi 与 Hirschman 区分的 property rules 与 liability rules）；汉语法学作责任规则与财产规则对举，属通行译法；2026-12-29 检索，未标审定；首见 causation-law:17	registered
+causation-law	life preserver	phrase	8	C_deferred		举例物名（救生圈），非术语；首见 causation-law:120	deferred
+causation-law	true costs	quoted	8	C_deferred		引号内泛称（the true costs），非术语；首见 causation-law:196	deferred
+causation-law	cause test	phrase	7	C_deferred		截断形，源文为 proximate cause test 一类复合；首见 causation-law:228	reject_trunc
+causation-law	cause tests	phrase	7	C_deferred		截断形（复数），源文为 proximate cause tests；首见 causation-law:206	reject_trunc
+causation-law	concurrent cause	phrase	7	C_deferred		侵权法术语（并存原因），本轮 cap 已满未能入册，留池待续裁；首见 causation-law:63	deferred
+causation-law	counterfactual analysis	phrase	7	C_deferred		反事实分析，属方法名而非本件专名，本轮 cap 已满留池；首见 causation-law:128	deferred
+causation-law	factor test	phrase	7	C_deferred		截断形，同 substantial factor test（本片已登记），申请并键；首见 causation-law:156	merge_request
+causation-law	law institute	phrase	7	C_deferred		截断片段（American Law Institute），机构名残片；首见 causation-law:53	reject_trunc
+causation-law	necessary element	person	7	C_deferred		片段（necessary element of a sufficient set），非独立术语；首见 causation-law:138	reject_fragment
+causation-law	proximate cause tests	phrase	7	C_deferred		库内已有 proximate cause＝近因，本键为其检验集复数形，不重复登记，申请并键；首见 causation-law:206	merge_request
+causation-law	substantial factor test	phrase	7	B_check	实质因素检验	侵权法通行理论（substantial factor rule），汉语法学多作实质因素法则或实质要素说，与库内 substantial factor＝实质因素 相配套；中国民商法律网《侵权法上因果关系理论研究》用实质要素法则；2026-12-29 检索，未标审定；首见 causation-law:156	registered
+causation-law	american law institute	phrase	6	C_deferred		机构名（美国法律协会），非术语亦非作品，按机构名留池；首见 causation-law:89	deferred
+causation-law	american legal	person	6	C_deferred		截断片段（American legal tradition），非术语；首见 causation-law:15	reject_fragment
+causation-law	concurrent cause cases	phrase	6	C_deferred		案例类型泛称（并存原因案例），非独立术语；首见 causation-law:63	deferred
+causation-law	everyday life	phrase	6	C_deferred		日常泛称，非术语；首见 causation-law:7	deferred
+causation-law	fit problem	quoted	6	C_deferred		引号内论题名（契合问题），非定型术语，证据不足留池；首见 causation-law:234	deferred
+causation-law	model penal	person	6	C_deferred		截断片段（Model Penal Code），法典名残片；首见 causation-law:140	reject_trunc
+causation-law	multiple cause	phrase	6	C_deferred		泛称（多因），非独立术语；首见 causation-law:63	deferred
+causation-law	multiple cause cases	phrase	6	C_deferred		案例类型泛称，非独立术语；首见 causation-law:63	deferred
+causation-law	policy tests	phrase	6	C_deferred		泛称（政策取向的检验），非独立术语；首见 causation-law:210	deferred
+causation-law	sir francis	person	6	C_deferred		人名片段（Sir Francis），非术语；首见 causation-law:126	reject_fragment
+causation-law	test asks	phrase	6	C_deferred		主谓片段（the test asks），非术语；首见 causation-law:41	reject_fragment
+causation-law	tort liability	phrase	6	C_deferred		侵权责任，属部门法泛称，本轮 cap 已满留池；首见 causation-law:198	deferred
+causation-law	cause harm	phrase	5	C_deferred		动词短语片段（cause harm），非术语；首见 causation-law:90	reject_fragment
+causation-law	cause-in-fact	quoted	5	A_direct	事实原因	侵权法两分法之一，与法律原因（近因）对举；汉语法学通行作事实上的原因或事实原因，中国民商法律网与江苏法院网论文均如此；首见 causation-law:37	registered
+causation-law	fire shot	phrase	5	C_deferred		零命中，例证残片；首见 causation-law 记 anchor-none	reject_fragment
+causation-law	individually necessary	phrase	5	C_deferred		片段（individually necessary），非术语；首见 causation-law:63	reject_fragment
+causation-law	legal definitions	phrase	5	C_deferred		泛称（法律定义的引述），非术语；首见 causation-law:21	deferred
+causation-law	legal economists	phrase	5	C_deferred		群体泛称（法律经济学家），非独立术语；首见 causation-law:102	deferred
+causation-law	legal tradition	phrase	5	C_deferred		泛称（法律传统），非术语；首见 causation-law:15	deferred
+causation-law	policy-based proximate	phrase	5	C_deferred		截断片段（policy-based proximate cause），非独立术语；首见 causation-law:210	reject_trunc
+causation-law	policy-based proximate cause	phrase	5	C_deferred		泛称分类名（政策取向的近因检验），非独立术语，留池；首见 causation-law:210	deferred
+causation-law	qua non	phrase	5	C_deferred		拉丁习语片段（sine qua non 的切分），非独立术语；首见 causation-law:41	reject_fragment
+causation-law	sine qua	phrase	5	C_deferred		库内已有 sine qua non，本键为拉丁习语切分残片；首见 causation-law:116	reject_fragment
+causation-law	sufficient factor	phrase	5	C_deferred		片段（sufficient factor），非独立术语；首见 causation-law:63	reject_fragment
+causation-law	sufficient set	person	5	C_deferred		片段（sufficient set），非独立术语；首见 causation-law:138	reject_fragment
+color	blue	quoted	5	C_deferred		单一颜色词例（blue），非术语；首见 color.color-science-complexities:25	reject_fragment
+color	boghossian velleman	phrase	5	C_deferred		零命中，两人名拼接（Boghossian、Velleman）；首见 color 记 anchor-none	reject_fragment
+color	certain properties	phrase	5	C_deferred		片段（certain properties），非术语；首见 color.color-special-topics:15	reject_fragment
+color	standard conditions	phrase	5	A_direct	标准条件	颜色倾向主义的核心表述（对正常观察者、在标准条件下看起来如此），汉语文献通作标准条件；首见 color.color-special-topics:13	registered
+color	color order	phrase	4	C_deferred		截断形，同 color order systems（本片已登记），申请并键；首见 color.color-science-complexities:37	reject_trunc
+color	color system	phrase	4	C_deferred		与 color order systems（本片已登记）同指（psychological color systems），申请并键；首见 color.color-science-complexities:19	merge_request
+color	film colors	phrase	4	C_deferred		泛称（胶片颜色），非术语；首见 color.color-science-complexities:19	deferred
+color	hue saturation	phrase	4	C_deferred		零命中，色相与饱和度两名拼接；首见 color 记 anchor-none	reject_fragment
+color	realist theory	phrase	4	C_deferred		泛称（实在论理论），与库内 color realism＝颜色实在论 有别，留池；首见 color.color-special-topics:54	deferred
+color	relational properties	phrase	4	B_check	关系属性	颜色关系主义的核心范畴，指依观察者与观察条件而成立的性质；汉语哲学通作关系属性（与内禀属性对举），2026-12-29 检索，未标审定；首见 color.color-special-topics:13	registered
+color	swedish natural	person	4	C_deferred		片段（Swedish Natural Color System 的切分），非术语；首见 color.color-science-complexities:19	reject_fragment
+color	akins hahn	phrase	3	C_deferred		零命中，两人名拼接（Akins、Hahn）；首见 color 记 anchor-none	reject_fragment
+color	chirimuuta kingdom	phrase	3	C_deferred		零命中，人名拼接（Chirimuuta、Kingdom）；首见 color 记 anchor-none	reject_fragment
+color	color order systems	phrase	3	B_check	色序系统	色彩学通行术语，指按一定规则排列并为每种颜色命名标号的颜色体系（孟塞尔、自然色系统皆属之）；马桃林《色彩学》第四章色序系统（武汉大学）、李娜《Munsell 色序系统与 NCS 色序系统的对比研究》均用此形；2026-12-29 检索，未标审定；首见 color.color-science-complexities:37	registered
+color	color perceivers	phrase	3	C_deferred		泛称（颜色知觉者），非独立术语；首见 color.color-science-complexities:21	deferred
+color	hue chroma	phrase	3	C_deferred		零命中，色相与彩度两名拼接；首见 color 记 anchor-none	reject_fragment
+color	human color	phrase	3	C_deferred		截断片段（human color vision 的切分）；首见 color.color-science-complexities:13	reject_trunc
+color	human color vision	phrase	3	C_deferred		库内已有 color vision＝色觉，本键加限定人类，申请并键；首见 color.color-science-complexities:13	merge_request
+color	issues concerning	phrase	3	C_deferred		片段（issues concerning），非术语；首见 color.color-special-topics:58	reject_fragment
+color	naive realist theory	phrase	3	C_deferred		泛称（朴素实在论理论），库内已有 naive realist＝朴素实在论者；首见 color.md:98	deferred
+color	order systems	phrase	3	C_deferred		截断形（color order systems 的切分）；首见 color.color-science-complexities:37	reject_trunc
+color	perception perception-problem	phrase	3	C_deferred		零命中，分词残片；首见 color 记 anchor-none	reject_fragment
+color	physicalist realism	person	3	C_deferred		泛称复合（物理主义实在论），库内已有 color physicalism＝颜色物理主义；首见 color.color-special-topics:54	deferred
+color	realist view	phrase	3	C_deferred		泛称（实在论观点），非独立术语；首见 color.color-special-topics:25	deferred
+color	special topics	topic	3	W_work	《颜色：专题》	补充页标题（Color: Special Topics）的残片，按作品行处理；首见 color.color-special-topics:7	work_line
+color	young maxwell	phrase	3	C_deferred		零命中，两人名拼接（Young、Maxwell）；首见 color 记 anchor-none	reject_fragment
+color	blue yellow	phrase	2	C_deferred		零命中，两颜色词拼接；首见 color 记 anchor-none	reject_fragment
+color	certain functional	phrase	2	C_deferred		片段（a certain functional role），非术语；首见 color.color-special-topics:15	reject_fragment
+color	certain type	phrase	2	C_deferred		片段（a certain type），非术语；首见 color.color-special-topics:21	reject_fragment
+color	cohen matthen	phrase	2	C_deferred		零命中，两人名拼接（Cohen、Matthen）；首见 color 记 anchor-none	reject_fragment
+color	color for philosophers	italic	2	W_work	《哲学家的颜色》	书名（Hardin 1988, Color for Philosophers），按作品行处理；首见 color.color-science-complexities:11	work_line
+color	color system ncs	phrase	2	C_deferred		截断片段（NCS color system），非独立键；首见 color 记 anchor-none	reject_trunc
+color	disjunctivist theory	phrase	2	C_deferred		泛称（析取论理论），库内已有 disjunctivism＝析取论；首见 color.color-special-topics:25	deferred
+color	hahn ask	phrase	2	C_deferred		零命中，主谓残片；首见 color 记 anchor-none	reject_fragment
+color	hue chromaticness	phrase	2	C_deferred		零命中，色相与色度两名拼接；首见 color 记 anchor-none	reject_fragment
+color	natural color	phrase	2	C_deferred		截断片段（natural color system 的切分）；首见 color.color-science-complexities:19	reject_trunc
+color	natural color system	phrase	2	C_deferred		自然色系统（NCS）为一具体色序系统，属本片已登记 color order systems 的下位实例，留池待主代理裁是否单列；首见 color.color-science-complexities:19	deferred
+color	objects visually	phrase	2	C_deferred		片段（objects visually），非术语；首见 color.color-science-complexities:21	reject_fragment
+color	peacocke defends	phrase	2	C_deferred		零命中，主谓残片；首见 color 记 anchor-none	reject_fragment
+color	perceived color	phrase	2	B_check	被感知颜色	颜色理论的核心对举项，指观察者在给定条件下实际看到的颜色，与物体的物理色相对；汉语文献有被感知颜色与被知觉颜色两形，取前者，属多译择一，2026-12-29 检索，未标审定；首见 color.color-science-complexities:21	registered
+causation-probabilistic	latent common	phrase	7	C_deferred		截断片段（latent common causes 的切分），非独立术语；首见 causation-probabilistic:280	reject_trunc
+causation-probabilistic	direct cause	phrase	6	C_deferred		库内已有 direct cause＝直接原因，不重复登记；本件用于 DAG 箭头释义，与库内键同指，申请并键；首见 causation-probabilistic:278	merge_request
+causation-probabilistic	imperfect regularities	person	6	C_deferred		概率因果论的第一条动机（因不必然伴随其果），本键义域成立，但本片 cap 已满，留池优先续裁；首见 causation-probabilistic:23	deferred
+causation-probabilistic	independence relations	phrase	6	C_deferred		泛称（独立关系），非独立术语；首见 causation-probabilistic:369	deferred
+causation-probabilistic	mixed cause	italic	6	A_direct	混合原因	Eells 概率因果四分类之一（在总体中于不同子总体分别提高与降低结果概率）；顿新国《因果理论的概率论进路及其问题》（南京大学）作混合原因；首见 causation-probabilistic:220	registered
+causation-probabilistic	positive cause	italic	6	A_direct	正原因	Eells 四分类之首，在每一背景语境中均提高结果概率者；顿新国文作肯定原因，学界亦多作正原因，本片取正原因，属多译择一；首见 causation-probabilistic:208	registered
+causation-probabilistic	probabilistic causation	person	6	C_deferred		本词条标题自身，与既有条目名重合，非候选池新术语；首见 causation-probabilistic:1	deferred
+causation-probabilistic	suzy throws	phrase	6	C_deferred		例证句主语（Suzy throws），非术语；首见 causation-probabilistic:482	reject_fragment
+causation-probabilistic	suzy’s throw	phrase	6	C_deferred		例证片段（Suzy 的投掷），非术语；首见 causation-probabilistic:462	reject_fragment
+causation-probabilistic	atmospheric pressure	phrase	5	C_deferred		例证变量名（气压），非哲学术语；首见 causation-probabilistic:148	deferred
+causation-probabilistic	causally depends upon	italic	5	C_deferred		谓词短语（causally depends upon），属定义句谓语，非独立术语；首见 causation-probabilistic:494	reject_fragment
+causation-probabilistic	causally neutral	italic	5	A_direct	因果中性	Eells 四分类之一，在每一背景语境中对结果概率均无改变者；顿新国文作因果中立，本片取因果中性，属多译择一；首见 causation-probabilistic:216	registered
+causation-probabilistic	correct causal	phrase	5	C_deferred		截断形，同 correct causal graph（本片另判）；首见 causation-probabilistic:395	reject_trunc
+causation-probabilistic	correct causal graph	phrase	5	C_deferred		泛称（正确的因果图），非独立术语；首见 causation-probabilistic:395	deferred
+causation-probabilistic	dependent unconditionally	phrase	5	C_deferred		片段（dependent unconditionally），非术语；首见 causation-probabilistic:406	reject_fragment
+causation-probabilistic	develop lung cancer	phrase	5	C_deferred		例证动词短语（develop lung cancer），非术语；首见 causation-probabilistic:23	reject_fragment
+causation-probabilistic	independent conditional	phrase	5	C_deferred		截断片段（independent conditional on），非独立术语；首见 causation-probabilistic:63	reject_trunc
+causation-probabilistic	negative cause	italic	5	A_direct	负原因	Eells 四分类之一，在每一背景语境中均降低结果概率者；顿新国文作否定原因，学界亦多作负原因，本片取负原因，属多译择一；首见 causation-probabilistic:212	registered
+causation-probabilistic	probability relations	phrase	5	C_deferred		泛称（概率关系），非独立术语；首见 causation-probabilistic:204	deferred
+causation-regularity	putative effect	phrase	7	C_deferred		推理理论用语（putative effect），非独立术语，留池；首见 causation-regularity:261	deferred
+causation-regularity	ramsey test	person	7	C_deferred		人名式论题名（Ramsey 检验），与库内 conditional 族相关，本轮 cap 已满留池；首见 causation-regularity:425	deferred
+causation-regularity	temporal precedence	phrase	7	B_check	时间在先	休谟式因果定义三条件之一（因在时间上先于果）；汉语哲学有作时间上的先前性（王一奇《因果關係及其反事實考量》），有作时间在先，本片取短式，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:39	registered
+causation-regularity	token event	phrase	7	C_deferred		方法论范畴（事件个例），非本件专名，留池；首见 causation-regularity:67	deferred
+causation-regularity	presumed cause	phrase	6	C_deferred		片段（the presumed cause），非独立术语；首见 causation-regularity:261	reject_fragment
+causation-regularity	regular connection	phrase	6	B_check	规则性联结	休谟式因果定义第三条件，与时空接近、时间在先并举；汉语哲学多作恒常联结或规则性联结，本片取规则性联结，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:39	registered
+causation-regularity	singular causal	phrase	6	C_deferred		截断形，同 singular causal relations；首见 causation-regularity:69	reject_trunc
+causation-regularity	singular causal relations	phrase	6	C_deferred		泛称难题域（单一因果关系），非独立术语，留池；首见 causation-regularity:269	deferred
+causation-regularity	sufficient clusters	phrase	6	C_deferred		Mackie 式充足簇的复述，与库内 minimally sufficient 相关，本轮 cap 已满留池；首见 causation-regularity:201	deferred
+causation-regularity	active causal	phrase	5	C_deferred		截断片段（active causal path），非独立术语；首见 causation-regularity:245	reject_trunc
+causation-regularity	background theory	phrase	5	C_deferred		泛称（背景理论），非独立术语；首见 causation-regularity:9	deferred
+causation-regularity	causal laws	phrase	5	C_deferred		泛称（因果律），库内已有 laws of nature＝自然律；首见 causation-regularity:193	deferred
+causation-regularity	causal priority	phrase	5	C_deferred		泛称（因果优先性），非独立术语，留池；首见 causation-regularity:185	deferred
+causation-regularity	causal scenario	phrase	5	C_deferred		泛称（因果场景），非独立术语；首见 causation-regularity:165	deferred
+causation-regularity	complex regularity	phrase	5	C_deferred		缩写式，全形见 minimally necessary disjunction 条；首见 causation-regularity:133	deferred
+causation-regularity	contributing cause	phrase	5	C_deferred		泛称（促成原因），非独立术语；首见 causation-regularity:509	deferred
+causation-regularity	explanatory kernel	italic	5	C_deferred		引号内自造名（解释内核），证据不足留池；首见 causation-regularity:485	deferred
+causation-regularity	factor set	phrase	5	C_deferred		泛称（因素集），非独立术语；首见 causation-regularity:235	deferred
+causation-regularity	humean regularity theory	phrase	5	B_check	休谟式规律性理论	本件第一节标题（Humean Regularity Theory, HRT）的核心名；汉语哲学有作规律连结理论（王一奇），有作休谟式规律性理论，本片取后者以与库内 regularity theory＝规律性理论 配套，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:15	registered
+causation-regularity	including overdetermination	phrase	5	C_deferred		片段（including overdetermination），非术语；首见 causation-regularity:245	reject_fragment
+causation-regularity	joint effects	phrase	5	C_deferred		泛称（共同结果），非独立术语；首见 causation-regularity:71	deferred
+causation-regularity	kairetic account	phrase	5	C_deferred		库内已有 kairetic account＝凯瑞梯克说明（b3 已登记），不重复；首见 causation-regularity:479	merge_request
+causation-regularity	minimally necessary disjunction	phrase	5	C_deferred		Mackie 与 Graßhoff 体系的术语（极小必然析取），本轮 cap 已满留池；首见 causation-regularity:221	deferred
+causation-regularity	minimally sufficient clusters	phrase	5	C_deferred		术语（极小充分簇集），与库内 minimally sufficient＝极小充分条件 同族，本轮 cap 已满留池；首见 causation-regularity:201	deferred
+causation-regularity	necessary disjunction	phrase	5	C_deferred		截断式，全形见 minimally necessary disjunction 条；首见 causation-regularity:221	reject_trunc
+causation-regularity	particular matters	phrase	5	C_deferred		片段（particular matters of fact），非术语；首见 causation-regularity:43	reject_fragment
+causation-regularity	spatiotemporal contiguity	phrase	5	B_check	时空接近	休谟式因果定义第一条件；汉语哲学有作时空相近性（王一奇），有作接近（贾江鸿与周怡辰《休谟因果理论的时空结构与笛卡尔的隐秘关联》，《自然辩证法研究》2026 年第 10 期），本片取时空接近，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:39	registered
+causation-regularity	spurious causation	phrase	5	C_deferred		泛称（虚假因果），非独立术语，留池；首见 causation-regularity:269	deferred
+civil-rights	jim crow	person	10	C_deferred		贬称式的历史制度名（Jim Crow 种族隔离），按时代制度名留池；首见 civil-rights:7	deferred
+civil-rights	title vii	person	8	W_work	《民权法第七篇》	法典条名（民权法第七篇），按作品行处理；首见 civil-rights:71	work_line
+civil-rights	antidiscrimination law	phrase	7	A_direct	反歧视法	美国宪法学与法哲学通行直译，与库内 Antidiscrimination Principle＝反歧视原则、antidiscrimination rights＝反歧视权利 同族；首见 civil-rights:77	registered
+civil-rights	enforcement acts	person	7	W_work	《强制执行法》	法典名（1870 与 1871 年强制执行法），按作品行处理；首见 civil-rights:23	work_line
+civil-rights	existing law	phrase	7	C_deferred		泛称（现行法），非术语；首见 civil-rights:57	deferred
+civil-rights	fourteenth amendment	person	7	W_work	《第十四修正案》	宪法条名（第十四修正案），按作品行处理；首见 civil-rights:23	work_line
+civil-rights	health care	phrase	7	C_deferred		泛称政策域（医疗照护），非术语；首见 civil-rights:91	deferred
+civil-rights	private life	phrase	7	C_deferred		泛称（私人生活），非术语；首见 civil-rights:15	deferred
+civil-rights	rights movement	phrase	7	C_deferred		截断片段（civil rights movement 的切分）；首见 civil-rights:7	reject_trunc
+civil-rights	black americans	person	6	C_deferred		群体名（美国黑人），非术语；首见 civil-rights:69	deferred
+civil-rights	constitutional rights	phrase	6	C_deferred		泛称（宪法权利），与库内 civil rights＝公民权利 分列但义域宽泛，留池；首见 civil-rights:17	deferred
+civil-rights	contemporary civil	phrase	6	C_deferred		截断片段（contemporary civil rights 的切分）；首见 civil-rights:65	reject_trunc
+civil-rights	critical legal	person	6	C_deferred		截断片段（Critical Legal Studies），学派名残片；首见 civil-rights:91	reject_trunc
+civil-rights	nondiscrimination rights	quoted	6	A_direct	不歧视权利	本词条对 civil rights 的界定用语（引号内），指免于歧视的权利；与库内 antidiscrimination rights＝反歧视权利 分列（前者为否定式描述，后者为学派原则名）；学界通行直译；首见 civil-rights:7	registered
+civil-rights	rights created	phrase	6	C_deferred		片段（the rights created），非术语；首见 civil-rights:11	reject_fragment
+civil-rights	anti-subordination principle	quoted	5	B_check	反屈从原则	Fiss 提出、用以替代反歧视理想的原则（antisubordination principle）；阎天《反就业歧视法的一般理论》（《环球法律评论》2014 年第 6 期）系统作反屈从原则，丁晓东《算法与歧视》（中国法学网 2017）作反种族屈从，本片取反屈从原则，属多译择一；2026-12-29 检索，未标审定；首见 civil-rights:101	registered
+civil-rights	contemporary civil rights	phrase	5	C_deferred		泛称（当代公民权利），非独立术语；首见 civil-rights:73	deferred
+civil-rights	discriminatory acts	phrase	5	C_deferred		泛称（歧视性行为），非独立术语；首见 civil-rights:77	deferred
+civil-rights	federal government	phrase	5	C_deferred		政体机构泛称，非术语；首见 civil-rights:59	deferred
+civil-rights	formal equality	quoted	5	B_check	形式平等	女性主义法学批评所用引号内用语，指以同类同样对待为限的平等；汉语法学通作形式平等（与实质平等对举），2026-12-29 检索，未标审定；首见 civil-rights:95	registered
+civil-rights	legal scholars	phrase	5	C_deferred		群体泛称（法学学者），非术语；首见 civil-rights:91	deferred
+civil-rights	mid-twentieth century	phrase	5	C_deferred		时代泛称，非术语；首见 civil-rights:69	deferred
+civil-rights	prior condition	phrase	5	C_deferred		片段（prior condition），非术语；首见 civil-rights:9	reject_fragment
+civil-rights	rights movements	phrase	5	C_deferred		泛称（权利运动），非独立术语；首见 civil-rights:73	deferred
+civil-rights	rights themselves	phrase	5	C_deferred		片段（the rights themselves），非术语；首见 civil-rights:11	reject_fragment
+civil-rights	twenty-first century	phrase	5	C_deferred		时代泛称，非术语；首见 civil-rights:17	deferred
+common-good	certain common	phrase	8	C_deferred		截断片段（certain common interests 的切分）；首见 common-good:9	reject_trunc
+common-good	national defense	phrase	8	C_deferred		政策域泛称（国防），非术语；首见 common-good:7	deferred
+common-good	public life	quoted	8	C_deferred		引号内界定项（public life），与 private 相对，非定型术语；首见 common-good:11	deferred
+common-good	certain common interests	phrase	7	C_deferred		片段（certain common interests），非独立术语；首见 common-good:9	reject_fragment
+common-good	communal conception	phrase	7	B_check	社群式构想	本件用以区分共同善诸构想之一（communal conception），谓共同利益为公民身份所固有、先于私人身份；汉语政治哲学有作社群式（与自由主义的个体式对举），2026-12-29 检索，未标审定；首见 common-good:113	registered
+common-good	interests aside	phrase	7	C_deferred		片段（setting private interests aside），非术语；首见 common-good:115	reject_fragment
+common-good	maintain certain	phrase	7	C_deferred		片段（maintain certain facilities），非术语；首见 common-good:9	reject_fragment
+common-good	michael walzer	person	7	I_person		人名，persons.tbx 已收录 Walzer, Michael；首见 common-good:13	person_line
+common-good	prioritarianism	ism	7	C_deferred		福利分配正义的立场名，库内已有 prioritarian 与 Prioritarianism＝优先主义；本键为同族异形，不重复入册，申请并键；首见 common-good:19	merge_request
+common-good	private incentives	phrase	7	C_deferred		泛称（私人激励），非独立术语；首见 common-good:53	deferred
+common-good	private individuals	phrase	7	C_deferred		泛称（私人个体），非术语；首见 common-good:41	deferred
+common-good	public roles	phrase	7	B_check	公职角色	本件用以指公民在公共生活中所占据的职务位置（法官、议员、行政官等）；汉语政治哲学多作公职角色或公共角色，取前形，属多译择一，2026-12-29 检索，未标审定；首见 common-good:47	registered
+common-good	welfare prioritarianism	phrase	7	C_deferred		复合构词，由库内 prioritarian 与 Prioritarianism＝优先主义 加限定而成，非独立术语；首见 common-good:23	deferred
+common-good	burden sharing	phrase	6	B_check	负担分担	本件第九节标题用语，指公民对公共负担的分摊义务；汉语政治哲学多作负担分担或成本分担，取负担分担以与 burden 对应，属多译择一，2026-12-29 检索，未标审定；首见 common-good:175	registered
+common-good	joint activity	phrase	6	C_deferred		库内已有 joint activity（b3 已登记），不重复；首见 common-good:85	merge_request
+common-good	michael sandel	person	6	I_person		人名，persons.tbx 已收录 Sandel, Michael；首见 common-good:89	person_line
+common-good	privileged class	phrase	6	C_deferred		本件自设的分析范畴（优惠类），非定型术语，本轮 cap 已满留池；首见 common-good:75	deferred
+common-good	requires citizens	phrase	6	C_deferred		主谓片段（requires citizens），非术语；首见 common-good:81	reject_fragment
+common-good	serve common	phrase	6	C_deferred		片段（serve common interests），非术语；首见 common-good:7	reject_fragment
+common-good	serve common interests	phrase	6	C_deferred		动词短语片段（serve common interests），非术语；首见 common-good:7	reject_fragment
+common-good	basic liberties	phrase	5	C_deferred		罗尔斯式基本自由清单（basic liberties），汉语通作基本自由或基本自由权，本轮 cap 已满留池；首见 common-good:77	deferred
+common-good	certain facilities	phrase	5	C_deferred		片段（certain facilities），非术语；首见 common-good:9	reject_fragment
+common-good	communal	italic	5	C_deferred		单个形容词（源文引号内 communal 的斜体化），非术语；首见 common-good:113	reject_fragment
+common-good	equal citizenship	phrase	5	B_check	平等公民身份	罗尔斯用语（the position of equal citizenship），指公民所共有的平等身份及其附带利益；库内已有 citizenship＝公民身份，本键加限定词，汉语政治哲学作平等公民身份，2026-12-29 检索，未标审定；首见 common-good:103	registered
+common-good	facilities serve	phrase	5	C_deferred		主谓片段（facilities serve），非术语；首见 common-good:9	reject_fragment
+common-good	natural law	person	5	C_deferred		泛称（自然法），库内无键，义域宽于本件所论，留池待续裁；首见 common-good:89	deferred
+common-good	private individuality	phrase	5	C_deferred		本件自设构想名（private individuality conception），非定型术语，留池；首见 common-good:87	deferred
+common-good	properly ordered	phrase	5	C_deferred		片段（properly ordered），非术语；首见 common-good:53	reject_fragment
+common-good	public capacity	phrase	5	C_deferred		泛称（以公共身份行事），非独立术语；首见 common-good:47	deferred
+common-good	serve certain	phrase	5	C_deferred		片段（serve certain），非术语；首见 common-good:9	reject_fragment
+common-good	serve certain common	phrase	5	C_deferred		片段（serve certain common），非术语；首见 common-good:9	reject_fragment
+common-good	serves common	phrase	5	C_deferred		片段（serves common），非术语；首见 common-good:73	reject_fragment
+common-good	welfare consequentialist	phrase	5	C_deferred		复合修饰（welfare consequentialist accounts），非独立术语；库内另有 utilitarianism＝功利主义；首见 common-good:19	reject_fragment
+computational-linguistics	inference rules	person	6	C_deferred		逻辑学泛称（推理规则），非计算语言学专名，库内另有 entailment＝蕴涵；首见 computational-linguistics:415	deferred
+computational-linguistics	john seeks unicorn	quoted	6	C_deferred		零命中，为 Montague 式经典例句（John seeks a unicorn）的残片；首见 computational-linguistics 记 anchor-none	reject_fragment
+computational-linguistics	language processing	phrase	6	C_deferred		泛称（语言处理），非独立术语；首见 computational-linguistics:11	deferred
+computational-linguistics	open mind	person	6	C_deferred		片段（open mind），非术语；首见 computational-linguistics:233	reject_fragment
+computational-linguistics	predicate modifier	phrase	6	A_direct	谓词修饰语	形式语义学通行术语（very 等次类修饰语 subsective modifier 的上位类）；库内无键，与库内 predication＝谓述 配套；首见 computational-linguistics:329	registered
+computational-linguistics	semantic memory	quoted	6	C_deferred		心理学用语（语义记忆），库内无键但属认知心理学通名，留池；首见 computational-linguistics:27	deferred
+computational-linguistics	sentence transduction	italic	6	A_direct	句子转换	本件用以指把内部表示转写为语句的任务类（MT、LF 计算）；汉语计算语言学作句子转换或句子转导，取前形；首见 computational-linguistics:775	registered
+computational-linguistics	statistical approaches	phrase	6	C_deferred		泛称（统计方法取向），非独立术语；首见 computational-linguistics:33	deferred
+computational-linguistics	syntactic trees	phrase	6	C_deferred		泛称（句法树），与 parse trees 同族，本轮 cap 已满留池；首见 computational-linguistics:33	deferred
+computational-linguistics	thetis loves mortal	quoted	6	C_deferred		零命中，古典语言学例句残片；首见 computational-linguistics 记 anchor-none	reject_fragment
+computational-linguistics	training data	phrase	6	C_deferred		机器学习泛称（训练数据），非独立术语；首见 computational-linguistics:33	deferred
+computational-linguistics	coherence relations	quoted	5	C_deferred		篇章语言学用语（连贯关系），非本件专名，留池；首见 computational-linguistics:33	deferred
+computational-linguistics	communist china	person	5	C_deferred		政治实体名（共产中国），非术语；首见 computational-linguistics:5	deferred
+computational-linguistics	computational linguists	phrase	5	C_deferred		群体泛称（计算语言学家），非术语；首见 computational-linguistics:11	deferred
+computational-linguistics	connectionist models	phrase	5	C_deferred		泛称（连接主义模型），库内另有 classical AI；首见 computational-linguistics:27	deferred
+computational-linguistics	english sentence	phrase	5	C_deferred		泛称（英语语句），非术语；首见 computational-linguistics:329	reject_fragment
+computational-linguistics	extraction patterns	phrase	5	C_deferred		信息抽取用语（抽取模式），非独立术语；首见 computational-linguistics:772	deferred
+computational-linguistics	feature values	phrase	5	C_deferred		语言学形式化用语（特征值），非独立术语；首见 computational-linguistics:349	deferred
+computational-linguistics	ice sculpture	italic	5	C_deferred		举例名词（冰雕），非术语；首见 computational-linguistics:329	reject_fragment
+computational-linguistics	international celebrity	italic	5	C_deferred		举例名词（国际名人），非术语；首见 computational-linguistics:349	reject_fragment
+computational-linguistics	interpretive process	phrase	5	C_deferred		泛称（解释过程），非独立术语；首见 computational-linguistics:507	deferred
+computational-linguistics	language generation	phrase	5	C_deferred		泛称（语言生成），与 sentence transduction 相邻，本轮 cap 已满留池；首见 computational-linguistics:665	deferred
+computational-linguistics	named entity	phrase	5	C_deferred		信息抽取的基础指称对象，术语成立；本片本件入册已达 cap=4，留池优先续裁；首见 computational-linguistics:772	deferred
+computational-linguistics	nominal compounds	phrase	5	C_deferred		语言学泛称（名词复合词），非独立术语；首见 computational-linguistics:485	deferred
+computational-linguistics	parse trees	phrase	5	C_deferred		泛称（分析树），与 syntactic trees 同族，本轮 cap 已满留池；首见 computational-linguistics:33	deferred
+computational-linguistics	sentiment analysis	phrase	5	B_check	情感分析	文本分类任务之一（判定文本所表达的情感倾向）；汉语计算语言学通作情感分析或意见挖掘，取情感分析；2026-12-29 检索，未标审定；首见 computational-linguistics:771	registered
+computational-linguistics	spoken language	phrase	5	C_deferred		泛称（口语），非独立术语；首见 computational-linguistics:9	deferred
+computational-linguistics	statistical techniques	phrase	5	C_deferred		泛称（统计技术），非独立术语；首见 computational-linguistics:33	deferred
+computational-linguistics	structure assignment	phrase	5	C_deferred		泛称（结构指派），非独立术语；首见 computational-linguistics:775	deferred
+computational-linguistics	structure grammar	person	5	C_deferred		截断片段（phrase structure grammar），非独立术语；首见 computational-linguistics:233	reject_trunc
+computational-linguistics	surface realization	phrase	5	C_deferred		自然语言生成末段的表层转写，术语成立；本片本件入册已达 cap=4，留池优先续裁；首见 computational-linguistics:665	deferred
+computational-linguistics	textual entailment	italic	5	C_deferred		文本蕴涵任务名，属句对语义关系判定，与本片已登记项相邻，本轮 cap 已满留池；首见 computational-linguistics:452	deferred
+computational-linguistics	thetis loves	phrase	5	C_deferred		例句残片（Thetis loves），非术语；首见 computational-linguistics 记 anchor-none	reject_fragment
+computational-linguistics	unsupervised learning	phrase	5	C_deferred		机器学习基本范式，术语成立；本片本件入册已达 cap=4，留池优先续裁；首见 computational-linguistics:782	deferred
+computational-linguistics	word sense disambiguation	phrase	5	B_check	词义消歧	自然语言处理的经典任务，为多义词在语境中选定义项；汉语计算语言学通作词义消歧；2026-12-29 检索，未标审定；首见 computational-linguistics:772	registered
+confirmation	consequence condition	phrase	6	A_direct	后承条件	Hempel 确证理论的核心条件（CC 与 SCC 的上位名）；汉语科学哲学通作后承条件，与库内 special consequence condition＝特殊后承条件 配套；首见 confirmation:118	registered
+confirmation	final probability	person	6	C_deferred		缩写（final probability），指后验概率，属公理系统中的术语片段，留池；首见 confirmation:232	deferred
+confirmation	logical entailment	phrase	6	C_deferred		逻辑学泛称（逻辑蕴涵），库内已有 entailment＝蕴涵；首见 confirmation:126	deferred
+confirmation	predictive inference	person	6	C_deferred		截断形，同 predictive inference condition（本片另判）；首见 confirmation:130	reject_trunc
+confirmation	probabilistic confirmation	phrase	6	C_deferred		泛称（概率确证），本件核心概念域，但与库内 relevance confirmation＝相关性确证 义域重叠，留池待主代理裁是否分列；首见 confirmation:212	deferred
+confirmation	strictly increasing	phrase	6	C_deferred		数学谓词片段（strictly increasing），非术语；首见 confirmation:240	reject_fragment
+confirmation	bayesian relevance confirmation	phrase	5	C_deferred		复合形，由库内 relevance confirmation＝相关性确证 加限定而成，非独立键；首见 confirmation:411	merge_request
+confirmation	directly hempel-disconfirms	italic	5	C_deferred		谓词片段（directly Hempel-disconfirms），属定义句谓语，非独立术语；首见 confirmation:36	reject_fragment
+confirmation	evidence statement	phrase	5	A_direct	证据陈述	Hempel 确证理论的基本项，指作为确证依据的观察陈述；汉语科学哲学通作证据陈述，与库内 evidence＝证据 配套；首见 confirmation:27	registered
+confirmation	impermissivism	italic	5	C_deferred		认知规范性问题上的立场名（严格主义／非宽容主义），与库内 epistemic permissivism＝认知允准主义 对举；本片按对举项留池，待主代理与 epistemic permissivism 一并裁；首见 confirmation:208	deferred
+confirmation	irrelevant conjunction	phrase	5	B_check	无关合取	Hempel 式确证的经典难题（irrelevant conjunction paradox），指与假说无关的合取仍被确证；汉语科学哲学多作无关合取或不相干合取，取前形，属多译择一，2026-12-29 检索，未标审定；首见 confirmation:154	registered
+confirmation	non-black objects	phrase	5	C_deferred		片段（non-black objects），为乌鸦悖论的论域描述，非术语；首见 confirmation:70	reject_fragment
+confirmation	permissivism	italic	5	C_deferred		立场名（宽容主义），库内已有 epistemic permissivism＝认知允准主义，本键为其无限定形，不重复登记，申请并键；首见 confirmation:208	merge_request
+confirmation	predictive inference condition	italic	5	A_direct	预测推理条件	确证理论的条件名（PIC）；汉语科学哲学按构词直译为预测推理条件，与库内 special consequence condition＝特殊后承条件 同列；首见 confirmation:130	registered
+confirmation	relevance notion	phrase	5	C_deferred		片段（relevance notion），指相关性概念，与库内 relevance confirmation 同族，留池；首见 confirmation:322	deferred
+confirmation	scientific reasoning	phrase	5	C_deferred		泛称（科学推理），非独立术语；首见 confirmation:11	deferred
+confirmation	strictly increasing function	phrase	5	C_deferred		数学泛称（严格递增函数），非哲学术语；首见 confirmation:240	deferred
+content-causal	lsd microelectrodes	phrase	6	C_deferred		零命中，为举例三项拼接（LSD、microelectrodes）的残片；首见 content-causal:40	reject_fragment
+content-causal	syntactic item	phrase	6	A_direct	句法项	本件理论骨架中的基本项（“X”为一语言思想中的句法项），指承载内容的符号载体；汉语心灵哲学作句法项或句法条目，取句法项；首见 content-causal:37	registered
+content-causal	asymmetric causal	person	5	C_deferred		截断片段（Asymmetric Causal Dependency Theory），非独立术语；首见 content-causal:94	reject_trunc
+content-causal	colleen currently	phrase	5	C_deferred		举例句主语片段（Colleen currently），非术语；首见 content-causal:27	reject_fragment
+content-causal	connecting particular	phrase	5	C_deferred		片段（connecting particular），非术语；首见 content-causal:110	reject_fragment
+content-causal	good lighting	phrase	5	C_deferred		片段（conditions of good lighting），属正常条件的具体化，非术语；首见 content-causal:82	reject_fragment
+content-causal	ldquo sub	phrase	5	C_deferred		零命中，为 HTML 实体（ldquo）与分词残片拼接；首见 content-causal 记 anchor-none	reject_fragment
+content-causal	particular patterns	phrase	5	C_deferred		片段（particular patterns），非术语；首见 content-causal:110	reject_fragment
+content-causal	reliable misrepresentations	phrase	5	B_check	可靠误表征	本件第 4.5 节标题用语，指在正常条件下仍稳定发生的错误表征，为因果内容理论的著名反例；汉语心灵哲学多作可靠误表征，2026-12-29 检索，未标审定；首见 content-causal:184	registered
+content-causal	sensory projections	phrase	5	A_direct	感觉投射	本件用以指对象到符号之间的感觉性中介环节（sensory projections），汉语心灵哲学作感觉投射，与库内 projection＝投射 配套；首见 content-causal:66	registered
+content-causal	spreadsheet biography	quoted	5	C_deferred		图题（A spreadsheet biography），为示例图名，非术语；首见 content-causal:126	reject_fragment
+content-causal	sub rdquo	phrase	5	C_deferred		零命中，为 HTML 实体（rdquo）与分词残片拼接；首见 content-causal 记 anchor-none	reject_fragment
+content-causal	test theory	person	5	C_deferred		截断片段（Best Test Theory），本件第 3.5 节标题的切分；首见 content-causal:116	reject_trunc

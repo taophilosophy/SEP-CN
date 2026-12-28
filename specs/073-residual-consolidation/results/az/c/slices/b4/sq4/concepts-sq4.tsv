@@ -1,0 +1,60 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+early preemptive prevention	在先发者已使后备者退出、其后备作用在结果发生前即被切断的因果结构类型。	形而上学与认识论.形而上学	上位：preemptive prevention；关联：early preemption	D2	causation-metaphysics
+late preemptive prevention	后备阻止作用直到结果发生之后才被排除、全程未退出阻止序列的因果结构类型。	形而上学与认识论.形而上学	上位：preemptive prevention；关联：late preemption	D2	causation-metaphysics
+short circuit	同一事件既引发对结果的威胁又消解该威胁、致使自身对结果无所成就的因果结构类型。	形而上学与认识论.形而上学	关联：neuron diagram；关联：early preemption	D2	causation-metaphysics
+type influence	以变量类型而非具体取值为关系项的因果主张所表达的关联。	形而上学与认识论.形而上学	上位：causal relation；关联：token influence；关联：type causation	D1	causation-metaphysics
+ceteris rectis	要求未列出的背景因素取恰当而非相同取值的定律类，与全称量化的 cp 定律相对。	科学、逻辑与数学.一般科学哲学	关联：ceteris paribus；关联：normal conditions	D2	ceteris-paribus
+law statement	以语句形式表述定律内容、可与定律本身区分的语言对象。	科学、逻辑与数学.一般科学哲学	关联：ceteris paribus laws；关联：strict laws	D1	ceteris-paribus
+normality theories	以正常状态而非例外排除来解释 cp 语句意义的定律理论族。	科学、逻辑与数学.一般科学哲学	关联：normality conditions；关联：normic laws	D1	ceteris-paribus
+remainder variables	未在定律前件出现、其取值须受约束方能免于干扰的其余变量。	科学、逻辑与数学.一般科学哲学	关联：independent variables；关联：disturbing factors	D1	ceteris-paribus
+initial subsequence	序列自首项起连续截取的有限前段，关于它的信息能否预测后继项构成随机性判据。	科学、逻辑与数学.数学哲学	上位：infinite sequence；关联：place selection	D1	chance-randomness
+vm-random sequences	一切容许位置选择下频率比皆不改变、且满足大数性质的无限序列类。	科学、逻辑与数学.数学哲学	关联：place selection；关联：property of large numbers	D2	chance-randomness
+chance function	为放射衰变、量子测量一类非决定性过程给出客观概率取值的数学函数。	科学、逻辑与数学.数学哲学	上位：objective chance；关联：chance process	D2	chance-randomness
+computable measure	取值可由有穷步骤的机械程序给出、用于推广随机性判据的测度。	科学、逻辑与数学.数学哲学	关联：measure zero；关联：effective measure	D1	chance-randomness
+descriptive complexity	以定义问题实例所需的逻辑资源来度量问题难度的复杂性观念，与按机器时间或空间度量相对。	科学、逻辑与数学.计算与信息哲学	上位：complexity theory；关联：complexity class	D1	computational-complexity
+algorithmic analysis	以具体算法的运行时间与空间增长为对象、旨在评估给定算法效率的分析传统。	科学、逻辑与数学.计算与信息哲学	关联：algorithm；关联：complexity theory	D1	computational-complexity
+deterministic turing machine	每一步转移都由状态与符号对唯一确定后继配置的图灵机模型。	科学、逻辑与数学.计算与信息哲学	上位：turing machine	D1	computational-complexity
+space constructible	可由某台图灵机在不超过该函数值的内存界内算出取值的空间界函数。	科学、逻辑与数学.计算与信息哲学	关联：turing machine；关联：complexity class	D2	computational-complexity
+syntactic properties	符号仅凭形状与组合方式而具有、不涉其所指或意义的性质。	形而上学与认识论.心灵哲学	关联：formal syntactic description；关联：syntactic description	D1	computational-mind
+organizationally invariant	心理性质只随因果拓扑组织而变、不随实现它的物理材料而变的特征。	形而上学与认识论.心灵哲学	关联：causal topology；关联：multiply realizable	D1	computational-mind
+turing computation	依图灵机形式规定、在读写存储位置上逐步改写符号的计算方式。	科学、逻辑与数学.计算与信息哲学	上位：computation；关联：turing machine	D1	computational-mind
+implementationist connectionism	主张神经网络与图灵式模型分处不同描述层次、后者由前者实现的立场。	科学、逻辑与数学.认知科学哲学	关联：connectionism；关联：classical computationalism	D2	computational-mind
+paper machine	图灵以纸带与规则表设想、由人依规则机械操作即可模拟的计算机器。	科学、逻辑与数学.计算与信息哲学	关联：turing machine	D2	chinese-room
+derived intentionality	语句或符号因使用者赋予意义而获得的、非其自身固有的指向性。	形而上学与认识论.心灵哲学	上位：intentionality	D1	chinese-room
+brain simulator reply	主张程序若逐一模拟懂中文者脑内神经元放电序列便当承认其理解中文的反驳。	形而上学与认识论.心灵哲学	关联：systems reply；关联：robot reply	D2	chinese-room
+chinese gym	以众多只懂英语者按指令并行操作、整体行为如懂中文者为构想的反驳场景。	形而上学与认识论.心灵哲学	关联：Chinese Room / Chinese Room argument；关联：systems reply	D2	chinese-room
+conventional stipulation	以约定而非事实为据、借人为规定确立语词或规则用法的行为。	科学、逻辑与数学.社会科学哲学	上位：Convention T；关联：social conventions	D1	convention
+linguistic convention	语言共同体在语词使用上形成的、彼此预期的规则性。	科学、逻辑与数学.社会科学哲学	上位：Convention T；关联：common knowledge	D1	convention
+signaling games	发送者借信号影响接收者行动、双方收益取决于信号与行动匹配的博弈。	科学、逻辑与数学.社会科学哲学	关联：game theory；关联：Nash equilibrium	D1	convention
+solution concept	用以判定博弈中哪些策略组合算作均衡解的一般标准。	科学、逻辑与数学.社会科学哲学	关联：Nash equilibrium；关联：coarse correlated equilibrium	D1	convention
+standard real	非标准分析中与无穷小、无穷大相对、位于标准论域内的实数。	科学、逻辑与数学.数学哲学	关联：infinitesimal quantities；关联：continuum	D1	continuity
+irrational numbers	不能表为两个整数之比的实数。	科学、逻辑与数学.数学哲学	关联：real number；关联：continuum	D1	continuity
+linear continuum	实数直线所构成、点与数一一对应的连续统。	科学、逻辑与数学.数学哲学	上位：continuum；关联：real number	D1	continuity
+transfer principle	非标准分析中使标准论域的一阶语句在非标准论域同样成立的原理。	科学、逻辑与数学.数学哲学	关联：infinitesimal quantities；关联：continuum	D1	continuity
+overall welfare	诸个体福利按同一尺度加总所得的福利总量。	价值理论.规范伦理学	上位：social welfare；关联：expected good	D1	consequentialism-rule
+moral code	一个社会或群体所接受、用以约束行为并评价对错的规范整体。	价值理论.规范伦理学	关联：moral wrongness；关联：full rule-consequentialism	D1	consequentialism-rule
+rule-consequentialist decision procedure	要求行动者按接受后后果最佳的规则来作出决断的决策方式。	价值理论.规范伦理学	上位：full rule-consequentialism；关联：act-consequentialist criterion	D2	consequentialism-rule
+practical equivalence	两个理论在实践判决上给出同一结论的关系。	价值理论.规范伦理学	关联：act-consequentialism；关联：full rule-consequentialism	D2	consequentialism-rule
+collective intentions	以 we intend 形式表达、不为个体意向简单相加所构成的意向状态。	形而上学与认识论.心灵哲学	上位：collective intentionality；关联：shared intention	D1	collective-intentionality
+individual intentionality	仅归属于单个主体、以第一人称单数表达的意向性。	形而上学与认识论.心灵哲学	关联：collective intentionality；关联：individual ownership	D1	collective-intentionality
+irreducibility claim	集体意向性不能还原为个体意向之加总的主张。	形而上学与认识论.心灵哲学	关联：collective intentionality；关联：shared intention	D1	collective-intentionality
+mode accounts	主张构成共享态度的诸态度须具特定心理模式而非仅具内容的进路。	形而上学与认识论.心灵哲学	关联：collective intentionality；关联：intentional attitudes	D2	collective-intentionality
+ramsey test	以“若 P 则 Q”的可接受度等于以 P 为假设时对 Q 的置信度的检验法。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：conditional judgements；关联：suppositional theory	D2	conditionals
+conditional belief	以某个假设成立为内容、有别于对直言命题所持态度的信念状态。	形而上学与认识论.语言哲学	关联：conditional judgements；关联：suppositional theory	D1	conditionals
+mutual respect	公民彼此承认对方人格与立场、并愿以理据相回应的态度。	价值理论.政治与社会哲学	关联：civic education；关联：civic virtue	D1	civic-education
+good character	道德品质与社会行为习惯相联、教育所欲培养的品格整体。	价值理论.政治与社会哲学	关联：civic virtue；关联：character education	D1	civic-education
+good lives	值得选择、可为公民审慎比较的人生样式。	价值理论.政治与社会哲学	关联：civic education；关联：civic virtue	D1	civic-education
+good societies	值得选择、可为公民审慎比较的社会秩序样式。	价值理论.政治与社会哲学	关联：civic education；关联：liberal education	D1	civic-education
+historical agents	在历史中行动、其自述与见证构成史料的行为主体。	西方哲学史.现代哲学	关联：historical past；关联：past agents	D1	collingwood
+natural laws	自然事件所服从、不随时间而变的规律。	科学、逻辑与数学.一般科学哲学	关联：determinism；关联：actual causation	D2	collingwood
+distinctive subject matter	哲学分析所特有、与其他学科相区别的问题领域。	西方哲学史.现代哲学	关联：philosophical method；关联：presuppositional analysis	D1	collingwood
+propositional answers	以命题形式给出、可问其真假的回答，与仅作预设的语句相对。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：absolute presuppositions	D1	collingwood
+constructive skepticism	不以否定知识为归宿、而以承认概念化限度并开放他种视角为务的怀疑态度。	哲学传统.中国哲学	关联：Zhuangzi；关联：Dao	D2	chinese-mind
+moral excellence	在品格与行为上达致的优异状态，儒家修身所趋。	哲学传统.中国哲学	关联：shengren；关联：xin	D1	chinese-mind
+natural dao	与人类社会之道相对、贯通万物生灭的自然路径结构。	哲学传统.中国哲学	关联：Dao；关联：tiandao	D2	chinese-mind
+shen	人身上可养的灵明之气，与魂魄分列而近于精纯之 qi。	哲学传统.中国哲学	关联：gui-shen；关联：po	D2	chinese-mind
+exchange relations	把合同理解为嵌入厚实社会语境、而非孤立合意的交易关系理论用语。	价值理论.法哲学	关联：contract law；关联：contractual obligations	D2	contract-law
+private exchange	个体间自愿移转权利、不经公共权力的交易形态。	价值理论.法哲学	关联：contract law；关联：contractual obligations	D2	contract-law
+reasonable alternatives	判断威胁是否不正当的基线：受迫者除屈从外已无合理选择。	价值理论.法哲学	关联：coercion；关联：contractual obligations	D2	contract-law
+veridical perception	所知觉者确如其所知觉、非幻觉或错觉的知觉。	科学、逻辑与数学.一般科学哲学	关联：observable phenomena；关联：unaided veridical perception	D1	constructive-empiricism
+seeing god	库萨神秘神学中灵魂在认知限度之外对神的直观。	西方哲学史.文艺复兴与宗教改革	关联：human knowing；关联：learned ignorance	D2	cusanus

@@ -1,0 +1,41 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+scientific language	以形式规则重构、并附经验解释的表述系统，属卡尔纳普语言框架工程的对象之一。	科学、逻辑与数学.一般科学哲学	关联：logical syntax；关联：observation language	D1	carnap
+unmanipulable causes	人类无法实际施予干预、只能借可操弄情形类比理解的原因，如火山喷发。	形而上学与认识论.形而上学	上位：manipulability theory；关联：causal relation	D1	causation-mani
+causal route	因果图模型中由一个变量通至另一变量的通路，与直接、间接原因的二分并列。	形而上学与认识论.形而上学	上位：causal relation；关联：causal modeling	D1	causation-mani
+similarity ordering	反事实语义学中按可能世界与现实相近程度排出次序、以评定反事实真值的度量。	形而上学与认识论.形而上学	关联：counterfactual conditional；关联：possible worlds semantics	D2	causation-mani
+setting conception	干预主义中只要求把变量置于某值、不要求该设定可由人实际施行的弱读法。	形而上学与认识论.形而上学	上位：interventionist account；关联：causal relation	D2	causation-mani
+external forcing	气候系统之外引起系统状态改变的因素，含火山喷发、太阳变化与人为排放。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：climate model	D1	climate-science
+data assimilation	把观测与数值模式结合、以估计系统状态最佳值的数学方法。	科学、逻辑与数学.一般科学哲学	关联：climate model；关联：climate system	D1	climate-science
+climate change projections	气候模式在给定排放或浓度情景下对未来气候状况作出的模拟响应。	科学、逻辑与数学.一般科学哲学	上位：climate model；关联：climate system	D1	climate-science
+global warming	近百年全球平均地表温度持续上升、由人为温室气体排放主导的现象。	科学、逻辑与数学.一般科学哲学	上位：climate system；关联：surface temperature	D1	climate-science
+learning health care	把知识生成嵌入日常照护、并把所得持续回馈以改进照护的组织形态。	科学、逻辑与数学.医学哲学	关联：clinical care；关联：informed consent	D1	clinical-research
+healthy volunteers	未患所研究疾病、仅为研究目的而接受干预或程序的参与者。	科学、逻辑与数学.医学哲学	关联：clinical care；关联：net risks	D1	clinical-research
+risk-benefit profile	研究干预对参与者所致风险与潜在临床惠益的对比关系。	科学、逻辑与数学.医学哲学	上位：risk-benefit analysis；关联：net risks	D1	clinical-research
+research procedures	仅为采集数据而施行、不含治疗意图的操作，如抽血、影像检查与活检。	科学、逻辑与数学.医学哲学	关联：clinical care；关联：net risks	D1	clinical-research
+greatest fixed point	单调函数诸不动点中包含其余一切不动点的那一个，巴威斯借以刻画共同知识。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：fixed-point；关联：common knowledge	D1	common-knowledge
+standing meaning	表达式依语言约定固定下来、不随单次说出而变的意义层面。	形而上学与认识论.语言哲学	上位：compositionality；关联：occasion meaning	D2	compositionality
+local compositionality	仅由直接成分及其句法组合方式决定整体表达式意义的原则。	形而上学与认识论.语言哲学	上位：compositionality；关联：global compositionality	D2	compositionality
+type-driven compositionality	借语义类型的函项应用组合意义、从而摆脱个别语言句法特征的原则。	形而上学与认识论.语言哲学	上位：compositionality；关联：rule-to-rule compositionality	D2	compositionality
+lexical items	词库中单独列出、可进入句法组合的最小词汇单位。	形而上学与认识论.语言哲学	关联：lexical concepts；关联：complex expression	D1	compositionality
+computational implementation	抽象计算的形式结构由具体物理系统的状态与因果转换所体现的关系。	科学、逻辑与数学.计算与信息哲学	上位：physical computation；关联：computational states	D1	computation-physicalsystems
+syntactic account	仅要求计算状态转换由句法规则刻画、不涉表征内容的说明进路。	科学、逻辑与数学.计算与信息哲学	关联：semantic account；关联：mapping account	D2	computation-physicalsystems
+causal account	要求计算状态转换之间具有因果联系、以排除任意映射的说明进路。	科学、逻辑与数学.计算与信息哲学	关联：mapping account；关联：causal modeling	D2	computation-physicalsystems
+computing system	按规则对离散状态串作转换、从而实现某一计算的具体物理装置。	科学、逻辑与数学.计算与信息哲学	上位：physical computation；关联：digital computer	D1	computation-physicalsystems
+dispositional account	主张恶人只须有产生致恶属性的倾向、不必实际具备该属性的说明进路。	价值理论.元伦理学	关联：regularity accounts；关联：evil personhood	D2	concept-evil
+consistency thesis	主张恶人持续或几乎持续地拥有、或倾向于拥有致恶属性的论题。	价值理论.元伦理学	关联：evil personhood；关联：evil-making properties	D2	concept-evil
+mirror thesis	主张恶人乃道德圣徒之镜像、二者品格结构互为反照的论题。	价值理论.元伦理学	关联：evil personhood；关联：character	D2	concept-evil
+conceptual system	主体所拥有、由诸概念及其相互关系构成的整体认知结构。	形而上学与认识论.心灵哲学	上位：concept；关联：innate ideas	D1	concepts
+definitional structure	复合概念由一组充要条件式定义成分构成的结构，为古典概念理论的核心主张。	形而上学与认识论.心灵哲学	上位：classical theory；关联：complex concepts	D2	concepts
+innate concepts	不借经验习得、与生俱来的概念，为天赋论与经验论之争的焦点。	形而上学与认识论.心灵哲学	上位：concept；关联：innate ideas	D1	concepts
+reference determination	概念借以锁定其所指对象的那一语义机制，与描述论和因果论之争相关。	形而上学与认识论.心灵哲学	关联：denotation；关联：complex reference	D2	concepts
+elimination rule	自然演绎中由一个联结词所属公式推出其直接后承的推理规则，与引入规则对举。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：natural deduction；关联：logical connective	D1	connectives-logic
+introduction rule	自然演绎中由若干前提推出以某联结词为主符的公式的推理规则，与消去规则对举。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：natural deduction；关联：logical connective	D1	connectives-logic
+sequent-to-sequent rules	以矢列之间由前提至结论的过渡为形式的推理规则，为矢列演算的规则形态。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：sequent calculus；关联：inference rule / rule of inference	D2	connectives-logic
+zero-premiss rules	不含前提矢列、直接以某公式为结论的推理规则。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：sequent calculus；关联：inference rule / rule of inference	D2	connectives-logic
+extinction rate	平衡模型中单位时间内岛屿物种消失的数目或比例，与迁入率共同决定平衡物种数。	科学、逻辑与数学.生物哲学	上位：equilibrium model；关联：extinction	D1	conservation-biology
+immigration rate	平衡模型中单位时间内由物种库迁入岛屿的新种数目或比例，与绝灭率对举。	科学、逻辑与数学.生物哲学	上位：equilibrium model；关联：extinction	D1	conservation-biology
+species turnover	岛屿物种数恒定而其物种身份不断更替的过程，以周转率计量。	科学、逻辑与数学.生物哲学	上位：equilibrium model；关联：extinction	D2	conservation-biology
+scientific concepts	科学理论中经抽象与量化改造、可由形式刻画的概念，原文以定性至比较再至定量的演进为例。	科学、逻辑与数学.一般科学哲学	关联：explication；关联：observation language	D1	carnap
+physical eschatology	以物理学与宇宙学理论研究宇宙终极命运及其文明存续前景的学科分支。	科学、逻辑与数学.物理科学哲学	上位：eschatology；关联：cosmological models	D2	cosmology-theology
+evil institutions	本身为恶的组织，或运作方式使参与者作恶的那种制度安排；原文第 5 节区分此二义。	价值理论.元伦理学	上位：institution；关联：evil action	D1	concept-evil
+conservation area networks	按地点优先排序与多准则分析选定的、覆盖目标物种或生境的保护单元集合。	科学、逻辑与数学.生物哲学	上位：place prioritization；关联：multi-criteria analysis	D2	conservation-biology

@@ -1,0 +1,367 @@
+slug	key	type	freq	grade	translation	basis	exit
+category-mistakes	complex sentences	phrase	6	B_check	复合句	本件指含逻辑联结词、可带入真值空缺的句子；汉语语法学通行作“复句”（GB/T 15834─2011 定义 2.3），逻辑学教材多作“复合句”（《普通逻辑学》第四章“复合命题”），取“复合句”以与语法义分流；检索 2026-12-29（GB/T 15834─2011、现代汉语词典第7版“复句”条）；首见 category-mistakes，原文见 en/c/category-mistakes.md:231	registered
+category-mistakes	metaphorical meaning	phrase	6	B_check	隐喻意义	多译法择一：汉语文献并行“隐喻意义”（封宗信《现代语言学理论与文学批评理论的交集》，北京第二外国语学院学报 2020 年第 42 卷第 1 期）与“隐喻义”（张沛《飞越意义之堑》，北京大学学报 2002 年第 1 期）；取“隐喻意义”与库内“字面意义”配对；检索 2026-12-29；首见 category-mistakes，原文见 en/c/category-mistakes.md:149	registered
+category-mistakes	literal meaning	phrase	5	A_direct	字面意义	学界通行直译；库内 ẓāhir 已作“字面意义”，《现代汉语词典》收“字面义”可互证；首见 category-mistakes，原文见 en/c/category-mistakes.md:147	registered
+category-mistakes	selectional features	phrase	5	B_check	选择特征	汉语生成语法文献定形“选择特征”，与“范畴特征”“次范畴特征”并列（李斌《动宾搭配的语义分析和计算》，世图语言学 2017 转载；朱鑫雨《浅谈生成语法框架下的句法推导》，现代语言学 2022 年第 10 卷第 7 期）；检索 2026-12-29；首见 category-mistakes，原文见 en/c/category-mistakes.md:51	registered
+category-mistakes	kleene treatment	phrase	5	C_deferred		泛称式“克林处理”，其定形依赖 strong kleene／weak kleene 的音译抉择（b3 已记 verify，克林与克莱尼两形未定）；本件本轮入册已达 cap=4，留池	deferred
+category-theory	blass scedrov	phrase	4	C_deferred		文献作者并置（Blass 与 Ščedrov），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	lambek scott	phrase	4	C_deferred		文献作者并置（Lambek 与 Scott），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	landry marquis	phrase	4	C_deferred		文献作者并置（Landry 与 Marquis），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	baez dolan	phrase	3	C_deferred		文献作者并置（Baez 与 Dolan），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	barr wells	phrase	3	C_deferred		文献作者并置（Barr 与 Wells），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	ehresmann vanbremeersch	phrase	3	C_deferred		文献作者并置（Ehresmann 与 Vanbremeersch），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	eilenberg steenrod	phrase	3	C_deferred		文献作者并置（Eilenberg 与 Steenrod），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	linnebo pettigrew	phrase	3	C_deferred		文献作者并置（Linnebo 与 Pettigrew），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	moerdijk palmgren	phrase	3	C_deferred		文献作者并置（Moerdijk 与 Palmgren），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	awodey warren	phrase	2	C_deferred		文献作者并置（Awodey 与 Warren），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	blute scott	phrase	2	C_deferred		文献作者并置（Blute 与 Scott），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	boileau joyal	phrase	2	C_deferred		文献作者并置（Boileau 与 Joyal），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	cockett seely	phrase	2	C_deferred		文献作者并置（Cockett 与 Seely），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	couture lambek	phrase	2	C_deferred		文献作者并置（Couture 与 Lambek），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	ghilardi zawadowski	phrase	2	C_deferred		文献作者并置（Ghilardi 与 Zawadowski），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	healy caudell	phrase	2	C_deferred		文献作者并置（Healy 与 Caudell），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	joyal moerdijk	phrase	2	C_deferred		文献作者并置（Joyal 与 Moerdijk），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	macnamara reyes	phrase	2	C_deferred		文献作者并置（Macnamara 与 Reyes），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	marquis reyes	phrase	2	C_deferred		文献作者并置（Marquis 与 Reyes），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	moerdijk reyes	phrase	2	C_deferred		文献作者并置（Moerdijk 与 Reyes），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	pedicchio tholen	phrase	2	C_deferred		文献作者并置（Pedicchio 与 Tholen），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	reyes zolfaghari	phrase	2	C_deferred		文献作者并置（Reyes 与 Zolfaghari），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	rodabaugh klement	phrase	2	C_deferred		文献作者并置（Rodabaugh 与 Klement），系参考文献引文姓氏连写，非术语；跨件计数仅因两文件同现，不构成术语证据；首见 category-theory，原文见 en/c/category-theory.md:59 等处文献括注；不入册	reject_fragment
+category-theory	der hoeven	phrase	2	C_deferred		“Van der Hoeven”姓氏截断形，非术语；原文见 en/c/category-theory.md:92 文献括注；截断不另立	reject_trunc
+category-theory	der hoeven moerdijk	phrase	2	C_deferred		同上姓氏连写截断，非术语	reject_fragment
+category-theory	hoeven moerdijk	phrase	2	C_deferred		同上姓氏连写，缺 Van der 前缀，非术语	reject_fragment
+category-theory	van der	phrase	2	C_deferred		“Van der”为姓氏片段，非术语	reject_fragment
+category-theory	van der hoeven	phrase	2	C_deferred		姓氏全形（Van der Hoeven），仍属人名片段，非术语；如需立传另走 persons	reject_fragment
+category-theory	identity functor	phrase	6	A_direct	恒等函子	范畴论通行直译（与“幂集函子”power set functor 对举，原文 en/c/category-theory.md 释为把对象与态射均映到自身的函子）；首见 category-theory	registered
+category-theory	set theoretical	phrase	6	C_deferred		形容词短语“集合论的”，非独立术语；与库内 categorical framework 对举时作修饰语，不另立	deferred
+category-theory	topological space	phrase	6	B_check	拓扑空间	数学通行译名“拓扑空间”，但本件仅作 *Top* 范畴的对象说明（原文 en/c/category-theory.md:567 “objects topological spaces”），属示例性泛称而非本件术语；本件入册已达 cap=4，留池	deferred
+category-theory	categorical doctrines	quoted	5	B_check	范畴学说	Lawvere 术语“categorical doctrines”，汉语范畴论文献多作“范畴学说”或保留英文；本件入册已达 cap=4，留池待定形	deferred
+category-theory	categorical framework	phrase	5	C_deferred		泛称“范畴框架”，非独立术语；与 set-theoretical framework 对举的修饰用法	deferred
+category-theory	left adjoint	phrase	5	B_check	左伴随函子	汉语范畴论文献通行“左伴随函子”（维基百科中文“伴随函子”条：F 是 G 的左伴随函子；黎景辉《Topos 理论》目录用“伴随”）；检索 2026-12-29；首见 category-theory，原文见 en/c/category-theory.md 定义段	registered
+category-theory	right adjoint	phrase	5	B_check	右伴随函子	同上，与 left adjoint 对称；检索 2026-12-29（维基百科中文“伴随函子”条）；首见 category-theory	registered
+category-theory	topos theory	phrase	5	A_direct	拓扑斯理论	库内 topos 已作“拓扑斯”，加“理论”；黎景辉《Topos 理论》（高教社 2025）与中文文献并行“拓扑斯理论”；首见 category-theory，原文见 en/c/category-theory.md:582	registered
+category-theory	weak categories	phrase	5	C_deferred		原文只作 weak n-categories／weak 1-categories（原文 en/c/category-theory.md:59），无独立 “weak categories” 形；属截断，不另立	reject_trunc
+causation-counterfactual	counterfactually depends	italic	10	C_deferred		动词性短语“反事实地依赖于”，本件已有名词形反事实依赖入册（库内 counterfactual dependence），动词形不另立；首见 causation-counterfactual	deferred
+causation-counterfactual	bh	italic	9	C_deferred		缩写片段（B／H 论题），非独立术语；原文 en/c/causation-counterfactual.md 缩写用法，属截断	reject_fragment
+causation-counterfactual	causes	italic	9	C_deferred		斜体 “causes” 为动词第三人称单数，非术语；原文例句用法定语	reject_fragment
+causation-counterfactual	equations framework	phrase	8	C_deferred	方程框架	“结构方程框架”的简称形，与库内 structural equations framework 同指，不另立	merge_request
+causation-counterfactual	lewis’s theory	phrase	8	C_deferred		属格短语（刘易斯的理论），指人物观点而非术语；人名另走 persons	deferred
+causation-counterfactual	perfect match	phrase	8	B_check		Lewis 反事实分析用语 “perfect match of particular fact”（个别事实的完美匹配）；本片本轮未达 cap，但因定形未定、留池下一轮	deferred
+causation-counterfactual	small miracle	phrase	7	B_check		Lewis 反事实语义学用语 “small miracle”（小规模的法则违反），汉语文献亦作“小奇迹”；本片本轮未达 cap，留池定形；原文见 en/c/causation-counterfactual.md:60	deferred
+causation-counterfactual	suzy’s theft	phrase	7	C_deferred		例句人物所有格（Suzy 与 Billy 掷石例），非术语	reject_fragment
+causation-counterfactual	temporal asymmetry	person	7	B_check	时间不对称性	Lewis 因果方向论证核心用语 “temporal asymmetry of causation”；汉语文献并行“时间不对称性”与“时间非对称性”（库内 thermodynamic time asymmetry 作“热力学时间非对称性”），两形未定；检索 2026-12-29 未见权威辞书精确配对；候选误标 person；首见 causation-counterfactual，原文见 en/c/causation-counterfactual.md:58	registered
+causation-counterfactual	actual events	phrase	6	C_deferred		泛称“实际事件”，非术语	deferred
+causation-counterfactual	counterfactually depend	phrase	6	C_deferred		动词形，与 counterfactually depends 同族，不另立	deferred
+causation-counterfactual	dictator’s death	phrase	6	C_deferred		例句情节（独裁者之死），非术语	reject_fragment
+causation-counterfactual	sef approach	phrase	6	C_deferred		缩写片段（SEF＝structural equations framework），属截断；正式形已由库内覆盖	reject_trunc
+causation-counterfactual	thrown rock	phrase	6	C_deferred		例句情节成分（被掷出的石块），非术语	reject_fragment
+causation-counterfactual	counterfactual approach	phrase	5	C_deferred	反事实进路	泛称“反事实进路”，与库内 counterfactual theory／counterfactual analysis 重叠，不另立	merge_request
+causation-counterfactual	counterfactual theory	phrase	5	C_deferred		与库内反事实分析族重叠；留池	deferred
+causation-counterfactual	flammable material	phrase	5	C_deferred		例句情节成分（可燃材料），非术语	reject_fragment
+causation-counterfactual	probabilistic causation	phrase	5	C_deferred	概率因果	库内已有 probabilistic causality（概率因果性）；本件所指为同族概念另一名，须先判并键后方可定形，本轮留池	merge_request
+causation-counterfactual	process running	phrase	5	C_deferred		分词短语（过程在进行），非术语	reject_fragment
+causation-counterfactual	rock hitting	phrase	5	C_deferred		例句动作描述，非术语	reject_fragment
+causation-counterfactual	suzy’s throw caused	phrase	5	C_deferred		整句片段（“Suzy 的投掷致……”），非术语	reject_fragment
+causation-counterfactual	symmetric overdetermination	phrase	5	B_check		与库内 overdetermination（过度决定）同族；Lewis 论“对称过度决定”使反事实依赖失效；留池定形	deferred
+causation-counterfactual	throw caused	phrase	5	C_deferred		动词短语片段，非术语	reject_fragment
+causation-counterfactual	throwing rocks	phrase	5	C_deferred		动名词短语（掷石），情节描述，非术语	reject_fragment
+chimeras	moral status framework	phrase	10	A_direct	道德地位框架	原文第六节标题 “The Moral Status Framework”（Streiffer 2005），与 Unnaturalness／Moral Confusion／Borderline-Personhood／Human Dignity 四论证并列；道德地位为学界通行译法；首见 chimeras，原文见 en/c/chimeras.md:7、315	registered
+chimeras	paradigmatic person	phrase	10	A_direct	典范性人格者	原文对 “paradigmatic persons (individuals that fully satisfy the criteria for personhood)” 的界定，与 borderline persons 对举；b3 已以“边缘人格者”译 borderline persons，此处取“典范性人格者”以成对；首见 chimeras，原文见 en/c/chimeras.md:99	registered
+chimeras	personhood-relevant properties	phrase	10	A_direct	与人格相关的属性	原文 DeGrazia 论证用语 “personhood-relevant properties come in degrees”；取字面直译；首见 chimeras，原文见 en/c/chimeras.md:105	registered
+chimeras	near-full moral status	phrase	9	C_deferred		“near-full moral status” 为 solamente 修饰短语，与 near-full moral 同族；本件入册已达 cap=4，留池	deferred
+chimeras	near-full moral	phrase	9	C_deferred		同上截断形，留池	reject_trunc
+chimeras	species boundaries	phrase	9	C_deferred		泛称“物种界限”，为 Unnaturalness 论证的修饰语而非本件术语；cap 已满	deferred
+chimeras	animal’s moral	phrase	8	C_deferred		属格片段 “animal’s moral status” 的截断，非独立术语	reject_trunc
+chimeras	animal’s moral status	phrase	8	C_deferred		属格短语，属句内所有格用法，非术语	deferred
+chimeras	borderline-personhood argument	phrase	8	A_direct	边缘人格论证	原文把该论证列为五大论证之一（与 Unnaturalness／Moral Confusion／Human Dignity／Moral Status Framework 并列），结论为 borderline-personhood 带来高强度道德地位；b3 已以“边缘人格者”登记 borderline persons，论证取“边缘人格论证”成对；首见 chimeras，原文见 en/c/chimeras.md:7、265	registered
+chimeras	consideration model	phrase	8	C_deferred		“Unequal Consideration Model” 的截断，不另立	reject_trunc
+chimeras	dignity argument	person	8	C_deferred		“Human Dignity Argument” 的截断，不另立；候选误标 person	reject_trunc
+chimeras	instrumentalist views	person	8	C_deferred		泛称“工具主义诸观点”，为立场分类而非本件术语；候选误标 person	deferred
+chimeras	paradigmatic persons	phrase	8	C_deferred	典范性人格者（复数）	paradigmatic person 的复数形，不另立	merge_request
+chimeras	sentient animals	phrase	8	C_deferred		泛称“有感受能力的动物”，术语性弱，且与库内 Sentience 同族；cap 已满	deferred
+chimeras	sentient animal	phrase	8	C_deferred		单数形，同上	deferred
+chimeras	unequal consideration model	phrase	8	C_deferred	不等考量模型	b3 已以“不等考量”登记 unequal consideration；本模型全形与库内同指，不另立（其配对 Unequal Interests Model 亦随同留池）	merge_request
+chimeras	unequal interests	person	8	C_deferred		unequal interests model 的词干，不另立；候选误标 person	reject_fragment
+chimeras	human dignity argument	phrase	7	C_deferred		五大论证之一；cap 已满，留池	deferred
+chimeras	human non-human	phrase	7	C_deferred		连写片段（human／non-human 并列），非术语	reject_fragment
+chimeras	moral baseline	person	7	C_deferred		“Instrumentalist View with the Moral Baseline” 的成分，非独立术语；候选误标 person；cap 已满	deferred
+chimeras	patent office	person	7	C_deferred		机构名（美国专利局），非术语；候选误标 person	deferred
+chimeras	personhood argument	person	7	C_deferred		“Borderline-Personhood Argument” 截断；候选误标 person	reject_trunc
+chimeras	cell research	person	6	C_deferred		“stem cell research” 截断；候选误标 person	reject_trunc
+chimeras	creating chimeras	phrase	6	C_deferred		动名词短语（创造嵌合体），非术语	reject_fragment
+chimeras	human adult	phrase	6	C_deferred		“normal human adult” 的截断形	reject_trunc
+chimeras	human cells	phrase	6	C_deferred		泛称“人类细胞”，非本件术语	deferred
+chimeras	human embryos	phrase	6	C_deferred		泛称“人类胚胎”，非本件术语	deferred
+chimeras	human stem	person	6	C_deferred		“human stem cell” 截断；候选误标 person	reject_trunc
+chimeras	intrinsic objection	phrase	6	C_deferred		Unnaturalness 论证的二分（内在／外在异议）之一；cap 已满，留池	deferred
+chimeras	intrinsic unnaturalness argument	phrase	6	C_deferred		与 intrinsic unnaturalness 同族全形；cap 已满，留池	deferred
+chimeras	intrinsic unnaturalness	phrase	6	C_deferred		非自然性论证的内在主义形；cap 已满，留池	deferred
+chimeras	millian view	person	6	C_deferred		“Millian View”（密尔式观点）为立场标签，非本件术语；候选误标 person	deferred
+chimeras	normal human adult	phrase	6	C_deferred		与 human adult 同族；cap 已满，留池	deferred
+chimeras	traditional animal ethics	phrase	6	C_deferred		“traditional animal ethics” 为领域泛称，非本件术语	deferred
+chimeras	traditional animal	phrase	6	C_deferred		截断形，不另立	reject_trunc
+chimeras	unequal interest	person	6	C_deferred		词干形，与 unequal interests model 同族；候选误标 person	reject_fragment
+chimeras	yuck factor	quoted	6	B_check		Kass 用语 “yuck factor”（厌恶因素／恶心因素），汉语无定译；本件 cap 已满，留池定形	deferred
+chimeras	biomedical research	phrase	5	C_deferred		泛称“生物医学研究”，非本件术语	deferred
+chimeras	et al	italic	5	C_deferred		拉丁引用缩写，非术语	reject_fragment
+chimeras	extrinsic objection	phrase	5	C_deferred		与 intrinsic objection 对称的另一类异议；cap 已满，留池	deferred
+cell-biology	protoplasm theory	phrase	5	A_direct	原生质说	Remak 1852 提出、以原生质为动植物共同基本物质的理论；汉语科学史文献通行“原生质说”；首见 cell-biology，原文见 en/c/cell-biology.md:65	registered
+cell-biology	feedforward loop	italic	5	B_check		Milo／Alon 网络基序的 “feedforward loop”，汉语计算系统生物学文献作“前馈环”或保留英文；本片本轮未达 cap，留池定形	deferred
+cell-biology	light microscope	phrase	5	A_direct	光学显微镜	与已登记 electron microscopy（电子显微术）对举；通行译名；首见 cell-biology，原文见 en/c/cell-biology.md:17	registered
+cell-biology	light microscopy	phrase	5	C_deferred		与 light microscope 同族的学科名；为避免同族重复登记，留池	deferred
+cell-biology	cell structure	phrase	5	C_deferred		泛称“细胞结构”，为研究对象的描述而非本件术语；与已登记 cell components（细胞组分）重叠，留池	deferred
+chisholm	prima facie obligation	phrase	5	A_direct	初显义务	库内已登记 prima facie duty 作“初显义务”，prima facie 作“初显的”；此处为 obligation 的对应形；首见 chisholm，原文见 en/c/chisholm.md 第 3 节	registered
+chisholm	concrete events	quoted	5	A_direct	具体事件	Chisholm 本体论范畴表中的类别 6；与“states of affairs”“facts”并列；汉语分析哲学文献通行“具体事件”；首见 chisholm，原文见 en/c/chisholm.md:245	registered
+chisholm	ontological scheme	phrase	5	A_direct	本体论方案	原文 “a fairly robust ontological scheme” 指范畴表式的本体论架构；汉语文献通行“本体论方案”；首见 chisholm，原文见 en/c/chisholm.md:211	registered
+chisholm	primary objects	quoted	5	A_direct	基本对象	Chisholm 晚期分体论用语（与“vulgar objects”日常对象对举，仅基本对象严守极端分体本质主义）；首见 chisholm，原文见 en/c/chisholm.md:571	registered
+chisholm	ens per se	italic	5	C_deferred		拉丁文“自存者”，与 ens per alio（依存存在者，库内已登记）成对；本件 cap 已满，留池定形	deferred
+chisholm	facie obligation	phrase	5	C_deferred		“prima facie obligation” 的截断，不另立	reject_trunc
+chisholm	morally perfect	phrase	5	C_deferred		“morally perfect worlds” 的短语截断，非独立术语	reject_fragment
+chisholm	certain time	phrase	5	C_deferred		时间状语短语（“在某一时刻”），非术语	reject_fragment
+chisholm	chisholm thought	phrase	5	C_deferred		句内主谓片段（“Chisholm 认为”），非术语	reject_fragment
+closure-epistemic	moorean inference	phrase	5	A_direct	摩尔式推论	常识命题据以拒斥怀疑论的推理形式（由会话性命题“我有两只手”之类推出外部世界存在）；摩尔本人只作断言式论证，汉语认识论文献通行“摩尔式推论”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md	registered
+closure-epistemic	transmission fails	phrase	7	C_deferred		主谓片段（“传递失效”），为论点描述而非术语；同件已有 closure failure（闭合失效）登记	reject_fragment
+closure-epistemic	closure denial	phrase	6	A_direct	闭合否定	指否认知识闭合原则成立的一类立场；与库内 closure failure（闭合失效）区分，取立场式“闭合否定”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md	registered
+closure-epistemic	wholesale skeptical hypotheses	phrase	6	A_direct	全面怀疑论假设	原文明确区分 wholesale（一揽子、针对几乎所有外部世界知识）与 piecemeal；汉语认识论文献并行“全面怀疑论假设”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md:29	registered
+closure-epistemic	lottery-esque propositions	phrase	5	B_check	彩票式命题	指与彩票结果同构、即便为真也不能算被知道的高概率命题；汉语文献无定译，本片按字面取“彩票式命题”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md	registered
+closure-epistemic	ordinary contexts	phrase	7	C_deferred		泛称“日常语境”，为语境主义论证的修饰语；cap 已满，留池	deferred
+closure-epistemic	ordinary knowledge	phrase	7	C_deferred		泛称“日常知识”，非本件术语；cap 已满，留池	deferred
+closure-epistemic	background information	phrase	6	C_deferred		泛称“背景信息”，非术语	deferred
+closure-epistemic	piecemeal skeptical	phrase	6	C_deferred		“piecemeal skeptical hypothesis” 截断；与 wholesale 成对，截断不另立	reject_trunc
+closure-epistemic	since implies	phrase	6	C_deferred		逻辑连接片段（“既然蕴含……”），属截断	reject_fragment
+closure-epistemic	wholesale skeptical	phrase	6	C_deferred		全形已被同轮入册覆盖；截断不另立	reject_trunc
+closure-epistemic	you’re justified	phrase	6	C_deferred		句内断言片段，非术语	reject_fragment
+closure-epistemic	closure denier	phrase	5	C_deferred		“闭合否定者”的人物标签，非术语；与 closure denial 同族	reject_fragment
+closure-epistemic	closure deniers	phrase	5	C_deferred		复数形，同上	reject_fragment
+closure-epistemic	knowledge requires	phrase	5	C_deferred		主谓片段（“知识要求……”），非术语	reject_fragment
+closure-epistemic	like zebra	phrase	5	C_deferred		Dretske 斑马伪装的例子片段，非术语	reject_fragment
+closure-epistemic	ordinary proposition	phrase	5	C_deferred		泛称“日常命题”，非术语	deferred
+closure-epistemic	vacuously safe	phrase	5	C_deferred		安全条件论证的形容词短语，非术语	reject_fragment
+concept-emotion-india	western philosophers	phrase	5	C_deferred		泛称“西方哲学家”，非术语；本件队列仅 1 行，已穷尽	deferred
+consciousness-higher	inner sense theory	quoted	6	A_direct	内感觉理论	高阶知觉（higher-order perception）式的 HOP 理论别名；库内 inner sense 已作“内感觉”，加“理论”成分；首见 consciousness-higher，原文见 en/c/consciousness-higher.md（“inner sense” 专节）	registered
+consciousness-higher	mental-state consciousness	italic	5	A_direct	心理状态意识	与“心理状态意识／意识状态”对举，指一个心理状态本身作为对象而言其有意识的用法；汉语意识研究文献通行“心理状态意识”；首见 consciousness-higher，原文见 en/c/consciousness-higher.md	registered
+consciousness-higher	first-order state	phrase	6	A_direct	一阶状态	HOT 理论中承受高阶思想指向的目标状态；库内一阶欲望／一阶公式等均以“一阶”成词；首见 consciousness-higher，原文见 en/c/consciousness-higher.md	registered
+consciousness-higher	higher-order theory	phrase	11	A_direct	高阶理论	条目题名 “Higher-Order Theories of Consciousness” 的核心词；库内已有 higher-order theories、higher-order thought theory；此处取单数总称；首见 consciousness-higher，原文见 en/c/consciousness-higher.md:1	registered
+consciousness-higher	conscious mental	phrase	16	C_deferred		“conscious mental state” 的截断；与 conscious mental state 同族，不另立	reject_trunc
+consciousness-higher	unconscious hot	person	6	C_deferred		“unconscious higher-order thought” 缩写 + 词；本件 cap 已满，留池；候选误标 person	deferred
+consciousness-higher	world-directed conscious	phrase	4	C_deferred		“world-directed conscious state” 截断	reject_trunc
+consciousness-higher	conscious hot	person	3	C_deferred		工作记忆表术语组合，非独立术语；候选误标 person	deferred
+consciousness-higher	third order	person	3	C_deferred		序数短语（第三阶），非术语；候选误标 person	reject_fragment
+consciousness-higher	van gulick	person	16	I_person	罗伯特·范·古利克	人名 Robert Van Gulick（HOT 理论自然化解释的倡导者）；persons.tbx 已收录 Van Gulick, Robert／罗伯特·范·古利克；候选误标 person，转人名行	person_line
+consciousness-higher	first-order perceptual	phrase	11	C_deferred		“first-order perceptual state” 截断；同轮 first-order state 已入册	reject_trunc
+consciousness-higher	actualist hot	phrase	10	C_deferred		“actualist HOT theory” 的缩写形，与 dispositional hot theory 成对；cap 已满，留池	deferred
+consciousness-higher	higher-order theorists	phrase	10	C_deferred		人物集合泛称，非术语	deferred
+consciousness-higher	conscious mental state	phrase	8	C_deferred		与同轮登记的心理状态意识（mental-state consciousness）及高阶理论重叠；cap 已满，留池	deferred
+consciousness-higher	higher-order representations	phrase	8	C_deferred	高阶表征（复数）	库内已登记 higher-order representation（单数）作“高阶表征”，复数形不另立	merge_request
+consciousness-higher	pfc activity	phrase	8	C_deferred		缩写＋词（前额叶皮层活动），非术语	reject_fragment
+consciousness-higher	phenomenally conscious experience	phrase	8	C_deferred		泛称短语（现象性意识经验），非术语	deferred
+consciousness-higher	analog non-conceptual	phrase	7	C_deferred		“analog non-conceptual content” 截断	reject_trunc
+consciousness-higher	dispositional hot	phrase	6	C_deferred		与 actualist hot 成对的缩略形；cap 已满，留池	deferred
+consciousness-higher	feel	italic	6	C_deferred		斜体动词 feel（感觉），非术语	reject_fragment
+consciousness-higher	higher-order analog	phrase	6	C_deferred		“higher-order analog content” 截断；库内 analog content 已登记	reject_trunc
+consciousness-higher	hot theorist	phrase	6	C_deferred		人物泛称（HOT 理论家），非术语	deferred
+consciousness-higher	seeming	italic	6	C_deferred		斜体动词／名词 seeming（显得），非术语	reject_fragment
+consciousness-higher	analog non-conceptual intentional	phrase	5	C_deferred		三重修饰叠加的截断形	reject_trunc
+consciousness-higher	certain sort	phrase	5	C_deferred		泛称短语（某种），非术语	reject_fragment
+consciousness-higher	like something	italic	5	C_deferred		“something it’s like” 的语序变体；b3 已以 it’s like 记于 consciousness-intentionality	reject_fragment
+consciousness-higher	non-conceptual intentional	phrase	5	C_deferred		截断形	reject_trunc
+consciousness-higher	phenomenally conscious mental	phrase	5	C_deferred		截断形（缺 state／experience）	reject_trunc
+consciousness-higher	purely recognitional concepts	italic	5	C_deferred	纯粹识别性概念	库内 recognitional concepts 已作“识别性概念”，purely 为修饰语，不另立	merge_request
+consciousness-intentionality	phenomenological movement	phrase	4	A_direct	现象学运动	与 b3 已入册 phenomenological tradition（现象学传统）并列的运动名称；通行译法；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:71	registered
+consciousness-intentionality	reflective self-consciousness	phrase	4	A_direct	反思性自我意识	原文 “first-person reflective self-consciousness”；汉语现象学文献通行“反思性自我意识”；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:211	registered
+consciousness-intentionality	relationalism	ism	3	B_check	关系论	Schellenberg 以“经验是对世界的关系”为核心的立场；汉语心灵哲学文献并行“关系论”与“关系主义”，未见审定配对；检索 2026-12-29；首见 consciousness-intentionality.arguments-intentionalism.md:17	registered
+consciousness-intentionality	intentional consciousness	phrase	3	A_direct	意向性意识	Brentano 内知觉语境中“关于某对象的意识”；与库内 intentionalism 族区分；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:87	registered
+consciousness-intentionality	phenomenologists’ views	phrase	5	C_deferred		属格泛称（现象学家们的观点），非术语	deferred
+consciousness-intentionality	intentionalist views	phrase	5	C_deferred		人物立场泛称；库内已有 intentionalism	deferred
+consciousness-intentionality	self	italic	5	C_deferred		斜体单字 self，非独立术语	reject_fragment
+consciousness-intentionality	adam pautz	person	4	C_deferred		人名 Adam Pautz（Pautz 2013、2021，主张意向性基于意识）；persons.tbx 无键，生卒未核，本轮不作人物行，留将来立传；候选 type=person 正确	deferred
+consciousness-intentionality	alex byrne	person	4	C_deferred		人名 Alex Byrne（Byrne 2009，质疑“特殊哲学意义”的经验概念）；persons.tbx 无键，生卒未核，本轮不作人物行；候选 type=person 正确	deferred
+consciousness-intentionality	analytic philosophers	phrase	4	C_deferred		人物集合泛称，非术语	deferred
+consciousness-intentionality	looks	quoted	4	C_deferred		斜体引语 looks（显得），为知觉语汇示例，非术语	reject_fragment
+consciousness-intentionality	affirmative answer	phrase	3	C_deferred		泛称短语（肯定回答），非术语	reject_fragment
+consciousness-intentionality	best explained	phrase	3	C_deferred		动词短语片段，非术语	reject_fragment
+consciousness-intentionality	certain facts	phrase	3	C_deferred		泛称短语，非术语	reject_fragment
+consciousness-intentionality	consciousness generally	phrase	3	C_deferred		副词性泛称，非术语	reject_fragment
+consciousness-intentionality	galen strawson	person	3	I_person	盖伦·斯特劳森	人名 Galen Strawson（Strawson 2008，主张一切意向性皆系于意识）；persons.tbx 已收录 Strawson, Galen／盖伦·斯特劳森；转人名行，不新增	person_line
+consciousness-intentionality	hallucinatory cases	phrase	3	C_deferred		泛称“幻觉情形”，非术语	deferred
+consciousness-intentionality	husserl heidegger	phrase	3	C_deferred		两哲人并置，非术语	reject_fragment
+consciousness-intentionality	intentionalist view	phrase	3	C_deferred		单数形，与 intentionalist views 同族	reject_fragment
+consciousness-intentionality	it’s true	phrase	3	C_deferred		句内断言片段，非术语	reject_fragment
+consciousness-intentionality	one’s environment	phrase	3	C_deferred		属格泛称（某人的环境），非术语	reject_fragment
+consciousness-intentionality	perceptual consciousness	phrase	3	C_deferred		泛称“知觉意识”，非本件术语；cap 已满，留池	deferred
+consciousness-intentionality	phenomenal differences	phrase	3	C_deferred		泛称“现象差异”，非术语	deferred
+consciousness-intentionality	reductive	italic	3	C_deferred		单个形容词 reductive，非术语	reject_fragment
+consciousness-intentionality	reflective	italic	3	C_deferred		单个形容词 reflective，非术语	reject_fragment
+consciousness-intentionality	special philosophical	phrase	3	C_deferred		引号内修饰短语（“特殊哲学意义上的”），非术语	reject_fragment
+consciousness-intentionality	subjectively experienced	phrase	3	C_deferred		被动分词短语，非术语	reject_fragment
+consciousness-intentionality	without primitive	phrase	3	C_deferred		片段（“不依赖原始的……”），属截断	reject_fragment
+consciousness-intentionality	active understanding	phrase	2	C_deferred		泛称短语（主动理解），非术语	reject_fragment
+consciousness-intentionality	analytic treatments	phrase	2	C_deferred		泛称（分析哲学的处理），非术语	deferred
+consciousness-intentionality	appearing	italic	2	C_deferred		斜体动词 appearing，非术语	reject_fragment
+consciousness-intentionality	blindsight scenarios	phrase	2	C_deferred		泛称“盲视情形”，非术语	deferred
+consciousness-intentionality	commitments necessarily	phrase	2	C_deferred		句内片段，非术语	reject_fragment
+consciousness-intentionality	everyday practical	phrase	2	C_deferred		截断修饰语（“日常实践的”）	reject_fragment
+consciousness-intentionality	experience since	phrase	2	C_deferred		片段（“经验自……以来”），非术语	reject_fragment
+consciousness-intentionality	experiences one’s	phrase	2	C_deferred		主谓片段，非术语	reject_fragment
+consciousness-intentionality	heidegger sartre	phrase	2	C_deferred		两哲人并置，非术语	reject_fragment
+consciousness-intentionality	issues concerning	phrase	2	C_deferred		片段（“关于……的问题”），非术语	reject_fragment
+consciousness-intentionality	issues raised	phrase	2	C_deferred		片段，非术语	reject_fragment
+consciousness-intentionality	justify intentionalism	phrase	2	C_deferred		动宾片段（“为意向主义辩护”），非术语	reject_fragment
+consciousness-neuroscience	receptive field	italic	9	A_direct	感受野	视觉神经科学通行译名（原文 “receptive field ... corresponds to that area of external space where an appropriate stimulus triggers the neuron to spike”）；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:30	registered
+consciousness-neuroscience	superior colliculus	italic	5	A_direct	上丘	解剖学通行译名；原文与 thalamus 并列列出；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:26	registered
+consciousness-neuroscience	no-report paradigms	italic	8	B_check	无报告范式	原文 2.2 节标题 “Access Consciousness and No-Report Paradigms”，指不经被试口头报告而测量意识的实验范式；汉语意识科学文献尚少定译，本片按字面取“无报告范式”；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:387	registered
+consciousness-neuroscience	response criterion	italic	8	B_check	反应标准	信号检测论用语，指判定“有信号”所设的门槛；汉语统计学／心理物理学文献并行“反应标准”与“判定标准”；检索 2026-12-29；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:390	registered
+consciousness-neuroscience	neural basis	phrase	10	C_deferred		泛称“神经基础”，本件仅作列举式使用（“the neural basis of dreams”）；cap 已满，留池	deferred
+consciousness-neuroscience	neural representations	phrase	10	C_deferred	神经表征（复数）	与同轮登记 neural representation 同族；复数形不另立	merge_request
+consciousness-neuroscience	visual areas	phrase	10	C_deferred	视觉区（复数）	与同轮 visual area 同族，复数形不另立	merge_request
+consciousness-neuroscience	figure legend	person	9	C_deferred		图例（图表说明文字），非术语；候选误标 person	reject_fragment
+consciousness-neuroscience	workspace neurons	phrase	9	C_deferred		“workspace neurons” 为全局神经元工作空间理论中的神经元类，与库内 global neuronal workspace 同族；cap 已满，留池	deferred
+consciousness-neuroscience	conscious vision	phrase	8	C_deferred		与 unconscious vision 对举的泛称；cap 已满，留池	deferred
+consciousness-neuroscience	neural properties	phrase	8	C_deferred		泛称“神经属性”，非本件术语	deferred
+consciousness-neuroscience	signal detection	person	8	C_deferred		“Signal Detection Theory” 的截断；库内已有 signal detection theory（信号检测理论）；候选误标 person	reject_trunc
+consciousness-neuroscience	visual processing	phrase	8	C_deferred		泛称“视觉加工”，非本件术语	deferred
+consciousness-neuroscience	visually guided	phrase	8	C_deferred		副词性分词（“视觉引导地”），非术语	reject_fragment
+consciousness-neuroscience	neural activity	phrase	7	C_deferred		泛称“神经活动”，非本件术语	deferred
+consciousness-neuroscience	neural correlate	phrase	7	C_deferred		与库内 neural correlates of consciousness 同族之截断形；b3 已以 C_deferred 记 neural correlates	reject_trunc
+consciousness-neuroscience	subjective reports	phrase	7	C_deferred		泛称“主观报告”，非本件术语	deferred
+consciousness-neuroscience	visual state	phrase	7	C_deferred		泛称“视觉状态”，非本件术语	deferred
+consciousness-neuroscience	brain areas	phrase	6	C_deferred		泛称“脑区”，非本件术语	deferred
+consciousness-neuroscience	carry information	phrase	6	C_deferred		动词短语片段，非术语	reject_fragment
+consciousness-neuroscience	intentional behavior	phrase	6	C_deferred		泛称“有意行为”，非本件术语	deferred
+consciousness-neuroscience	neural representation	italic	6	C_deferred		本件核心用语，但 cap 已满，留池下一轮	deferred
+consciousness-neuroscience	phenomenal content	phrase	6	C_deferred		本件 5.1 节核心术语，但 cap 已满，留池	deferred
+consciousness-neuroscience	visual area	phrase	6	C_deferred		解剖学泛称；cap 已满，留池	deferred
+consciousness-neuroscience	visual cortex	quoted	6	C_deferred		解剖学通行名，但本件仅在图例缩写表出现；cap 已满，留池	deferred
+consciousness-neuroscience	conscious contents	phrase	5	C_deferred		泛称“意识内容”，非本件术语	deferred
+consciousness-neuroscience	conscious visual	phrase	5	C_deferred		截断形（缺 state）	reject_trunc
+consciousness-neuroscience	fixation point	phrase	5	C_deferred		实验用语“注视点”，非术语；cap 已满，留池	deferred
+consciousness-neuroscience	higher order	phrase	5	C_deferred		截断形；同轮 higher-order theory 族已由 consciousness-higher 覆盖	reject_trunc
+consciousness-neuroscience	imagine playing tennis	quoted	5	C_deferred		实验指令原文（“想象打网球”），非术语	reject_fragment
+consciousness-neuroscience	introspective report	phrase	5	C_deferred		与库内 introspection 同族；b3 已以 introspective reports 记 C_deferred	deferred
+consciousness-neuroscience	perceptual consciousness	phrase	5	C_deferred		泛称“知觉意识”，非本件术语	deferred
+consciousness-neuroscience	perceptual states	phrase	5	C_deferred		与 b3 consciousness-higher 同件已留池的 perceptual states 同键，属泛称	deferred
+consciousness-neuroscience	playing tennis	phrase	5	C_deferred		实验指令片段，非术语	reject_fragment
+consciousness-neuroscience	processing theory	person	5	C_deferred		“recurrent processing theory” 的截断；候选误标 person	reject_trunc
+consciousness-neuroscience	sensory areas	phrase	5	C_deferred		泛称“感觉区”，非本件术语	deferred
+consciousness-neuroscience	single neuron	person	5	C_deferred		泛称“单个神经元”，非术语；候选误标 person	reject_fragment
+consciousness-neuroscience	workspace theory	phrase	5	C_deferred	工作空间理论	“global workspace theory” 的简写；库内已有 global workspace theory（全局工作空间理论）	merge_request
+consciousness-representational	sensory qualities themselves	phrase	5	C_deferred	感觉性质本身	与 b3 已登记的 sensory quality（感觉性质）同族的强调式；本件队列仅 1 行，整体属同键重复，留池	merge_request
+consciousness-temporal	retentional approach	phrase	6	B_check	滞留进路	原文第四节标题 “Retentional Approaches”，库内已有 retentional model（滞留模型）、retentionalism（滞留论）；“滞留”为胡塞尔 retention 通行中译；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:287	registered
+consciousness-temporal	extensional view	phrase	4	B_check	延展观	库内已有 extensional model（延展模型）；原文本文对 extensional view／extensionalism 的用法与 model 有别，取“延展观”以分流；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:393	registered
+consciousness-temporal	overlap model	phrase	3	B_check	重叠模型	Dainton 的 “Simple Overlap Model”，图 5.2 标题原文；汉语文献无定译，按字面取“重叠模型”；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:433	registered
+consciousness-temporal	experienced duration	phrase	3	B_check	被体验的绵延	原文 “experienced duration can be contained in episodes of experiencing”；“duration”在柏格森—胡塞尔语境作“绵延”，此处指被体验到的时长；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:331	registered
+consciousness-temporal	physical world	phrase	6	C_deferred		泛称“物理世界”；本件仅作 Eddington 书名与论述对象，非本件术语	deferred
+consciousness-temporal	cinema screen	phrase	5	C_deferred		电影银幕，为电影模型的类比物，非术语	reject_fragment
+consciousness-temporal	block model	person	4	C_deferred		“block universe model” 的截断；候选误标 person；Cap 已满	reject_trunc
+consciousness-temporal	brief temporal	phrase	4	C_deferred		“brief temporal intervals” 截断	reject_trunc
+consciousness-temporal	cinematic theorists	phrase	4	C_deferred		人物集合泛称（电影模型论者），非术语	deferred
+consciousness-temporal	directly perceived	phrase	4	C_deferred		副词＋分词短语，非术语	reject_fragment
+consciousness-temporal	event perceived	phrase	4	C_deferred		图注标签片段（“被知觉的事件”），非术语	reject_fragment
+consciousness-temporal	extended acts	phrase	4	C_deferred		“temporally extended acts of awareness” 截断；cap 已满	reject_trunc
+consciousness-temporal	extensional approach	phrase	4	C_deferred	延展进路	全形已由同轮 extensional view 覆盖，且与库内 extensional model 同族；不另立	merge_request
+consciousness-temporal	individual specious	phrase	4	C_deferred		“individual specious present” 截断	reject_trunc
+consciousness-temporal	objectively speaking	phrase	4	C_deferred		副词短语（“客观地说”），非术语	reject_fragment
+consciousness-temporal	relevant work	phrase	4	C_deferred		泛称短语（相关工作），非术语	reject_fragment
+consciousness-temporal	retentional approaches	phrase	4	C_deferred	滞留进路（复数）	与同轮 retentional approach 同族，复数形不另立	merge_request
+consciousness-temporal	short intervals	phrase	4	C_deferred		泛称短语（短时段），非术语	reject_fragment
+consciousness-temporal	temporal intervals	phrase	4	C_deferred		泛称“时间间隔”，非术语	deferred
+consciousness-temporal	wider world	phrase	4	C_deferred		泛称短语（更广的世界），非术语	reject_fragment
+consciousness-temporal	diachronic unity	quoted	3	C_deferred		库内（2026-12-10）已登记 diachronic unity 作“历时统一性”，与本键完全同形；按“已登记键不得重复登记”留池，仅计本片行数	deferred
+consciousness-temporal	directly apprehended	phrase	3	C_deferred		被动分词短语，非术语	reject_fragment
+consciousness-temporal	experienced	italic	3	C_deferred		单个形容词／分词，非术语	reject_fragment
+consciousness-temporal	individual specious presents	phrase	3	C_deferred		全形；cap 已满，留池	deferred
+consciousness-temporal	momentary static	phrase	3	C_deferred		“momentary static snapshots” 截断	reject_trunc
+consciousness-temporal	moving	italic	3	C_deferred		单个分词 moving，非术语	reject_fragment
+consciousness-temporal	moving images	phrase	3	C_deferred		泛称“运动影像”，非术语	reject_fragment
+consciousness-temporal	moving spotlight	phrase	3	C_deferred		库内已有 Moving Spotlight Theory（移动聚光灯理论）；截断形不另立	reject_trunc
+consciousness-temporal	ordinary life	phrase	3	C_deferred		泛称短语（日常生活），非术语	reject_fragment
+consciousness-temporal	sensory stimulus	phrase	3	C_deferred		图注标签片段，非术语	reject_fragment
+consciousness-temporal	spotlight model	person	3	C_deferred		“Moving Spotlight Model” 截断；候选误标 person	reject_trunc
+consciousness-temporal	temporal interval	phrase	3	C_deferred		单数形，与 temporal intervals 同族	reject_fragment
+consciousness-temporal	temporal span	phrase	3	C_deferred		本件用语（“时间跨度”），cap 已满，留池	deferred
+consciousness-temporal	vantage point	phrase	3	C_deferred		泛称短语（视角），非术语	reject_fragment
+consciousness-temporal	brains process	phrase	2	C_deferred		主谓片段，非术语	reject_fragment
+consciousness-temporal	brief sounds	phrase	2	C_deferred		例句对象（短促声音），非术语	reject_fragment
+consciousness-temporal	brief temporal interval	phrase	2	C_deferred		与 brief temporal 同族之全形，非本件术语	deferred
+consciousness-temporal	continuous manner	phrase	2	C_deferred		副词短语（“连续地”），非术语	reject_fragment
+consciousness-temporal	current concerns	phrase	2	C_deferred		泛称短语（当前关切），非术语	reject_fragment
+consciousness-temporal	event itself	phrase	2	C_deferred		片段（“事件本身”），非术语	reject_fragment
+consciousness-unity	james’ argument	phrase	7	A_direct	詹姆斯的论证	指 William James 由“经验的相继不同于对相继的经验”推出意识统一性的论证；通行以“詹姆斯的论证”引用；首见 consciousness-unity，原文见 en/c/consciousness-unity.md	registered
+consciousness-unity	two-streams model	phrase	6	C_deferred	双流模型（复数形）	b3 同件已登记 two-stream model（双流模型），本键仅复数词形差异，申请并键	merge_request
+consciousness-unity	split-brain consciousness	phrase	6	A_direct	裂脑意识	原文专节讨论裂脑受试者的意识统一性；汉语文献通行“裂脑”＋“意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md	registered
+consciousness-unity	representational unity	phrase	5	A_direct	表征统一性	指意识内容的表征结构所保证的统一性，与现象统一性对举；通行直译；首见 consciousness-unity，原文见 en/c/consciousness-unity.md	registered
+consciousness-unity	access disunity	phrase	5	A_direct	取用分离	指取用意识层面的分裂（与现象统一相对）；取“取用”依库内 access consciousness 之“取用意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md	registered
+consciousness-unity	distinct subjects	phrase	7	C_deferred		泛称“不同主体”，非术语	deferred
+consciousness-unity	single unified	phrase	7	C_deferred		截断修饰语	reject_fragment
+consciousness-unity	split-brain patients	phrase	6	C_deferred		泛称“裂脑病人”，非术语；cap 已满	deferred
+consciousness-unity	distinct experiences	phrase	5	C_deferred		泛称“不同经验”，非术语	deferred
+consciousness-unity	experimental conditions	phrase	5	C_deferred		泛称“实验条件”，非术语	reject_fragment
+consciousness-unity	intuitive sense	phrase	5	C_deferred		泛称短语（直觉意义），非术语	reject_fragment
+consciousness-unity	partially unified consciousness	phrase	5	C_deferred		泛称短语，cap 已满，留池	deferred
+consciousness-unity	single subject	phrase	5	C_deferred		泛称“单一主体”，非术语	deferred
+consciousness-unity	single unified stream	phrase	5	C_deferred		泛称短语，非术语	reject_fragment
+consciousness-unity	split-brain subjects enjoy	phrase	5	C_deferred		主谓片段，非术语	reject_fragment
+consciousness-unity	subjects enjoy	phrase	5	C_deferred		主谓片段，非术语	reject_fragment
+consciousness-unity	unified behavior	phrase	5	C_deferred		泛称“统一行为”，非术语	deferred
+consciousness-unity	unified conscious	phrase	5	C_deferred		截断形（缺 consciousness）	reject_trunc
+consciousness-unity	unified whole	phrase	5	C_deferred		泛称短语（统一整体），非术语	reject_fragment
+consequence-medieval	imperfect inferences	phrase	5	C_deferred		与 b3 已入册 enthymematic consequences（省略式后承）族相关；留池	deferred
+consequence-medieval	latin medieval	phrase	5	C_deferred		“Latin medieval theories of consequence” 的截断修饰语	reject_fragment
+consequence-medieval	modal sentences	phrase	5	C_deferred		泛称“模态句”，为 Buridan 篇目描述用语，非本件术语	deferred
+consequence-medieval	late century	phrase	5	C_deferred		时间片段（“晚期某世纪”），属截断；首见无命中，不猜	reject_trunc
+contractualism	scanlonian contractualism	phrase	6	B_check	斯坎伦式契约论	以“无人能合理拒斥的原则”为核心、由斯坎伦在《我们彼此互负何责》中提出的契约论形态；“斯坎伦”取库内 Scanlon, T. M. 之译名；首见 contractualism，原文见 en/c/contractualism.md	registered
+contractualism	forfeiture view	person	5	B_check	丧失观	原文 “*Forfeiture View*: by disregarding warnings, Curious has forfeited her right to expect…”，指漠视警示即丧失受保护资格的说明；按字面取“丧失观”；候选误标 person；首见 contractualism，原文见 en/c/contractualism.md	registered
+contractualism	moral reaction responsibility	italic	5	B_check	道德反应责任	斯坎伦对责任二分中的一种，指使责怪、感激等道德反应恰当的责任；按字面取“道德反应责任”；首见 contractualism，原文见 en/c/contractualism.md	registered
+contractualism	contractualist account	phrase	6	C_deferred		泛称“契约论说明”，为本文论述对象而非专名；留池	deferred
+contractualism	mary’s behaviour	phrase	6	C_deferred		例句人物行为，非术语	reject_fragment
+contractualism	best interpretation	phrase	5	C_deferred		泛称短语（最佳解释），非术语	reject_fragment
+contractualism	following parfit	person	5	C_deferred		介词短语（“追随帕菲特”），非术语；候选误标 person	reject_fragment
+contractualism	greater burden	phrase	5	C_deferred		泛称短语（更大负担），非术语	reject_fragment
+contractualism	scanlon’s contractualism	phrase	5	C_deferred	斯坎伦的契约论	属格全形，与同轮 scanlonian contractualism 同指，不另立	merge_request
+corruption	individual corruption	phrase	9	A_direct	个体腐败	Thompson 对“individual corruption”（受私人利益驱使之贪腐）与 institutional corruption 的二分；库内已有 personal corruption（个人腐败）；取“个体腐败”以与 institutional 之“制度性腐败”成对；首见 corruption，原文见 en/c/corruption.md:196	registered
+corruption	integrity systems	quoted	7	A_direct	廉政体系	原文 “anti-corruption systems (often referred to as integrity systems)”；汉语公共管理文献通行“廉政体系”；首见 corruption，原文见 en/c/corruption.md:7	registered
+corruption	corrupt character	phrase	9	A_direct	腐败品格	原文 “personal corruption implies moral responsibility for one’s corrupt character”；与“腐化（corrupted）”状态对举；取“腐败品格”；首见 corruption，原文见 en/c/corruption.md:118	registered
+corruption	causal account	phrase	8	B_check	因果论说明	原文 “causal theory of institutional corruption” 之简称，指以制度性削弱效果为构成要件的说明；取“因果论说明”以与 normative teleological 说明对举；首见 corruption，原文见 en/c/corruption.md:212	registered
+corruption	role occupant	phrase	11	C_deferred		泛称“角色担任者”；b3 已登记 institutional role（制度性角色），本键为泛称而非同指，留池	deferred
+corruption	institutional role occupants	phrase	9	C_deferred		与同轮 role occupant 同族全形；b3 已登记 institutional role，cap 已满，留池	deferred
+corruption	institutional processes	phrase	9	C_deferred		b3 已登记 institutional role，processes 为同件泛称；cap 已满	deferred
+corruption	public office	phrase	9	C_deferred		泛称“公职”，非本件术语；cap 已满	deferred
+corruption	police officer	phrase	11	C_deferred		例句中的警察，情节角色，非术语	reject_fragment
+corruption	human agents	phrase	8	C_deferred		泛称“人的行动者”，非术语	deferred
+corruption	institutional process	phrase	8	C_deferred	制度性过程	单数形，与 institutional processes 同族	merge_request
+corruption	integrity system	phrase	8	C_deferred	廉政体系（单数）	与同轮 integrity systems 同族单数形，不另立	merge_request
+corruption	public official	phrase	8	C_deferred		泛称“公职人员”，非本件术语	deferred
+corruption	qua institutional	phrase	8	C_deferred		拉丁虚词 qua ＋ 形容词的片段，非术语	reject_fragment
+corruption	institutional actors	phrase	7	C_deferred		泛称“制度性行动者”，非本件术语	deferred
+corruption	campaign contributions	phrase	6	C_deferred		泛称“竞选捐款”，非本件术语	deferred
+corruption	corruption involves	phrase	6	C_deferred		主谓片段，非术语	reject_fragment
+corruption	institutional damage	phrase	6	C_deferred		泛称“制度性损害”，非术语	deferred
+corruption	market-based institutions	phrase	6	C_deferred		泛称“市场型制度”，非术语	deferred
+corruption	private interests	phrase	6	C_deferred		泛称“私人利益”，非术语	deferred
+corruption	thompson’s theory	phrase	6	C_deferred		属格短语（汤普森的理论），指人物观点而非术语	deferred
+corruption	democratic political	phrase	5	C_deferred		截断修饰语	reject_fragment
+corruption	institutional actor	phrase	5	C_deferred	制度性行动者	单数形，与 institutional actors 同族	merge_request
+corruption	judicial process	phrase	5	C_deferred		例句中“司法程序”，非术语	reject_fragment
+corruption	legitimate institutional	phrase	5	C_deferred		截断修饰语	reject_fragment
+corruption	lessig’s notion	phrase	5	C_deferred		属格短语（莱西格的观念），指人物观点而非术语	deferred
+corruption	morally justified	phrase	5	C_deferred		副词性短语（“道德上得到辩护的”），非术语	reject_fragment
+corruption	persons qua	phrase	5	C_deferred		片段，非术语（首见无直接命中，按 qua 用法判）	reject_fragment
+corruption	preventive elements	phrase	5	C_deferred		泛称“预防要素”，非术语	deferred
+corruption	private gain	phrase	5	C_deferred		泛称“私人所得”，为定义用语而非术语	deferred
+corruption	qua institutional role	phrase	5	C_deferred		片段（拉丁 qua ＋ 词），非术语	reject_fragment
+corruption	qua role	phrase	5	C_deferred		片段，非术语	reject_fragment
+cyrenaics	diogenes laertius	person	8	I_person	第欧根尼·拉尔修	人名 Diogenes Laertius（《名哲言行录》作者，昔勒尼派资料的主要来源）；persons.tbx 已收录（第欧根尼·拉尔修）；候选误标 person，转人名行	person_line
+cyrenaics	cyrenaic succession	phrase	6	B_check	昔勒尼派传承	指昔勒尼派自阿里斯提波以降的师承谱系（原文 “Cyrenaic succession”）；“昔勒尼”依 b3 已入册“昔勒尼诸派”；取“昔勒尼派传承”；首见 cyrenaics，原文见 en/c/cyrenaics.md	registered
+cyrenaics	epistemological stance	phrase	5	B_check	认识论立场	原文指昔勒尼派“只能把握自身感受、不能把握外物”的认识论立场；按字面取“认识论立场”；首见 cyrenaics，原文见 en/c/cyrenaics.md	registered
+cyrenaics	perceiving subject	phrase	6	B_check	知觉主体	原文 “‘perceiving subject’ … only has access to his own pathē” 用语；按字面取“知觉主体”；首见 cyrenaics，原文见 en/c/cyrenaics.md	registered
+cyrenaics	sextus vii	phrase	13	C_deferred		文献引证缩写 “Sextus, M VII”（《反数学家》第七卷），非术语	reject_trunc
+cyrenaics	pe	italic	8	C_deferred		文献缩写片段，非术语	reject_fragment
+cyrenaics	adv col	italic	7	C_deferred		文献缩写 “Adv. Col.”（《驳柯洛特斯》），非术语	reject_fragment
+cyrenaics	athenaeus deipn	phrase	6	C_deferred		文献缩写 “Athenaeus, Deipn.”，非术语	reject_fragment
+cyrenaics	plutarch adv	phrase	6	C_deferred		文献缩写 “Plutarch, Adv. Col.”，非术语	reject_fragment
+cyrenaics	clement strom	phrase	5	C_deferred		文献缩写 “Clement, Strom.”，非术语	reject_fragment
+cyrenaics	subtler thinkers	quoted	16	C_deferred		引号内修辞语（“更精细的思想家”），非术语	reject_fragment
+cyrenaics	school’s founder	phrase	7	C_deferred		描述性短语（学派创始人），非术语	reject_fragment
+cyrenaics	cyrenaic philosophers	phrase	6	C_deferred		人物集合泛称，非术语	deferred
+cyrenaics	greek philosophers	phrase	5	C_deferred		人物集合泛称，非术语	deferred
+cyrenaics	individual pleasures	phrase	5	C_deferred		泛称“个别快乐”，非本件术语；b3 已以 living pleasantly 记于本件	deferred

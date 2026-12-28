@@ -1,0 +1,41 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+energy surface	哈密顿系统相空间中由总能量守恒确定的超曲面，系统轨迹被约束于其上。	科学、逻辑与数学.物理科学哲学	上位：phase space；关联：ergodic hierarchy	D1	chaos
+chaotic hierarchy	按遍历性、混合性与对初始条件敏感性的强弱，把混沌划分为递增强度的若干层次。	科学、逻辑与数学.物理科学哲学	关联：ergodic hierarchy；关联：strong mixing	D2	chaos
+aperiodic orbits	在可观测时间尺度上不重复自身、且稠密分布于状态空间某邻域的轨迹。	科学、逻辑与数学.物理科学哲学	关联：chaotic system	D1	chaos
+dissipative systems	相空间体积随演化持续收缩、轨道趋于吸引子的动力学系统，与保守系统对举。	科学、逻辑与数学.物理科学哲学	关联：attractor；关联：chaotic system	D1	chaos
+atomic propositions	命题逻辑中不能再分解为更简单命题的陈述，是复合命题的基本构成单位。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：inference rule / rule of inference	D1	causal-models
+probabilistic dependence	两个变量在给定条件下取值分布相互影响、不满足概率独立的统计关系。	科学、逻辑与数学.一般科学哲学	关联：conditional independence；关联：probability distribution	D1	causal-models
+axiomatic system	由初始符号、公理与推理规则构成、可机械推出定理的形式系统。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：inference rule / rule of inference	D1	causal-models
+post-intervention probabilities	施加 do 干预后变量所服从的条件概率分布，由干预后的结构方程重新计算。	科学、逻辑与数学.一般科学哲学	上位：probability distribution；关联：causal model	D2	causal-models
+temporal order	原因与结果在时间上的先后排列，是日常因果观念的先验特征之一。	形而上学与认识论.形而上学	关联：backward causation	D1	causation-backwards
+time reversal	把物理过程的时序 t 置换为 −t 的操作，用以检验动力学规律的时间对称性。	科学、逻辑与数学.物理科学哲学	关联：irreversibility	D1	causation-backwards
+irreversible processes	在孤立条件下不能自发逆向复原的热力学过程，其演化伴随熵增。	科学、逻辑与数学.物理科学哲学	关联：irreversibility	D1	causation-backwards
+participation rights	公民参与政治决策与公共事务的资格，是公民不服从权利论证的基点之一。	价值理论.政治与社会哲学	关联：political participation	D1	civil-disobedience
+burkean conservatives	以柏克式审慎、渐进与制度继承为纲领的保守主义阵营成员。	价值理论.政治与社会哲学	上位：burkean conservatism；关联：conservatism	D1	conservatism
+invisible hand	市场自发协调使个体自利行为产生公共福利的隐喻，斯密政治经济学的核心意象。	价值理论.政治与社会哲学	关联：conservatism	D1	conservatism
+revolutionary jacobinism	法国大革命中雅各宾俱乐部所代表的激进革命路线，主张与旧制度彻底决裂。	价值理论.政治与社会哲学	上位：jacobinism；关联：conservatism	D1	conservatism
+tory	英国历史上主张王权与国教会、反对激进变革的政治派别成员。	价值理论.政治与社会哲学	关联：conservatism	D1	conservatism
+genius	被认为具有超凡创造禀赋、其作品超出常规评价尺度的人格类型。	价值理论.美学	关联：creativity	D1	creativity
+centering principles	世界排序的两条约束，使现实世界成为自身最近的、或唯一最近的世界，从而支撑肯定前件式。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：closest worlds；关联：similarity	D1	counterfactuals
+total preorder	自反、传递且对任一对元素可比较的二元关系，为相似性排序提供最小结构。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：similarity；关联：possible world	D1	counterfactuals
+conditional excluded middle	对任一前件，其后件或其否定二者必有一个反事实为真的有效性原理，等价于唯一性约束。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：counterfactual conditional；关联：strict conditional	D2	counterfactuals
+multiverse conception	主张存在许多并立的集合论宇宙与集合概念、否认唯一绝对宇宙的集合论立场。	科学、逻辑与数学.数学哲学	关联：generic multiverse；关联：Continuum Hypothesis	D2	continuum-hypothesis
+inner model theory	研究可定义真类模型及其与大基数公理相容性、用以校准一致性强度的集合论分支。	科学、逻辑与数学.数学哲学	关联：inner models；关联：large cardinal axioms	D2	continuum-hypothesis
+definable determinacy	断言投影集等可定义实数集的博弈均为决定的公理族，与度量确定性程度相关。	科学、逻辑与数学.数学哲学	关联：Determinacy；关联：large cardinal axioms	D2	continuum-hypothesis
+third-order arithmetic	以实数幂集及其子集为对象、位于算术层级第三层的理论，其确定性受大基数影响。	科学、逻辑与数学.数学哲学	关联：second-order logic；关联：Continuum Hypothesis	D2	continuum-hypothesis
+range concept	达到属性门槛者无论超出多少都同等具有该地位的概念结构，与阈值概念相伴。	价值理论.应用伦理学	关联：moral status / moral standing；关联：full moral status	D1	cognitive-disability
+methodological rationalism	以寻求理由与存在的可理解性为信条、贯穿柯亨各期著作的方法立场。	西方哲学史.近代哲学	关联：psychologism；关联：a priori	D2	cohen
+pure knowledge	柯亨所论纯粹思维自行产生其内容、不依赖感觉与直观的认识学说。	西方哲学史.近代哲学	关联：a priori；关联：psychologism	D2	cohen
+anti-psychologism	否认以心理过程解释认识有效性、主张逻辑与伦理法则自律的哲学立场。	西方哲学史.近代哲学	关联：psychologism	D1	cohen
+ethical monotheism	柯亨宗教哲学主张：唯一神是普世伦理法则的历史来源，上帝即理想伦理秩序。	哲学传统.犹太哲学	关联：monotheism；关联：ethical laws	D2	cohen
+complex active body	需要协调多种感官与运动能力加以管理的身体形态，被用以论证无脊椎动物的意识。	科学、逻辑与数学.生物哲学	关联：animal consciousness；关联：phenomenal consciousness	D2	consciousness-animal
+episodic memory	对个人过去经历的时间与地点加以回忆、并带自我知晓色彩的意识能力。	科学、逻辑与数学.认知科学哲学	关联：animal consciousness	D1	consciousness-animal
+facilitation hypothesis	断言有意识知觉相对无意识知觉促进一组认知能力、并用作动物意识标记的纲领性假设。	科学、逻辑与数学.认知科学哲学	关联：animal consciousness；关联：associative learning	D2	consciousness-animal
+functional level	层级本体论中回答做什么、并为更低层级提供正确性判据的层级。	科学、逻辑与数学.计算与信息哲学	关联：correctness criteria；关联：program	D2	computer-science
+implementation relation	抽象域经语义解释落实于实现介质、且方向不对称的关系，与正确性概念配对。	科学、逻辑与数学.计算与信息哲学	关联：computational system；关联：technical artifacts	D2	computer-science
+structural level	层级本体论中回答如何、由物理操作实现上层指令并被功能层级判定的层级。	科学、逻辑与数学.计算与信息哲学	关联：algorithm；关联：program	D2	computer-science
+state transition systems	以状态集合与转移关系刻画计算过程、用于正确性验证的形式模型。	科学、逻辑与数学.计算与信息哲学	关联：state transition；关联：operational semantics (program theory)	D2	computer-science
+sensory-perceptual representation	感觉与知觉系统所产出、承担环境信息内容的表征状态。	科学、逻辑与数学.认知科学哲学	关联：sensory perception；关联：mental representation	D2	content-teleological
+functional norms	目的论语义学中确定内容、描述而非命令的功能正常运作标准。	科学、逻辑与数学.生物哲学	关联：etiological theory；关联：teleosemantics	D2	content-teleological
+distal feature	环境中间接被表征、与近端刺激相对、欲求解释其所指的对象特征。	科学、逻辑与数学.认知科学哲学	关联：distal content；关联：misrepresentation	D2	content-teleological
+exploitable relations	表征所凭借、可被下游系统稳定开发的环境关联，用以确定内容。	科学、逻辑与数学.认知科学哲学	关联：teleosemantics；关联：natural selection	D2	content-teleological

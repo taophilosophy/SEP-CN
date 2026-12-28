@@ -1,0 +1,19 @@
+slug	title	source_words	candidates	queue	adjudicated	new_registered	deferred	missing_concept	from_supplement	status	evidence
+capability-approach	可行能力 The Capability Approach (Ingrid Robeyns、Morten Fibieger Byskov)	19053	2401	7	5	1	2	0	0	完成	队列 7 行逐行给出出口；入册 1、deferred 2、驳回或转行 merge_request 1、person_line 1、reject_fragment 1、reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+capitalism	资本主义 Capitalism (Chiara Cordelli)	18806	3050	12	6	4	6	0	0	完成	队列 12 行逐行给出出口；入册 4、deferred 6、驳回或转行 person_line 2；本件余量已裁尽；写库由主代理单线程执行
+causal-explanation-science	科学解释的因果方法 Causal Approaches to Scientific Explanation (Lauren Ross、James Woodward)	14196	1945	4	3	0	1	0	0	完成	队列 4 行逐行给出出口；入册 0、deferred 1、驳回或转行 merge_request 1、reject_fragment 1、reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+causation-law	法律中的因果关系 Causation in the Law (Michael Moore)	16830	2570	40	24	4	16	0	0	部分	队列 40 行逐行给出出口；入册 4、deferred 16、驳回或转行 merge_request 3、reject_fragment 11、reject_trunc 6；本件队列止于 40 行上限，余量 1 行未入本片（status 判部分）；写库由主代理单线程执行
+causation-probabilistic	概率因果关系 Probabilistic Causation (Christopher Hitchcock)	15744	1656	19	13	4	6	0	0	完成	队列 19 行逐行给出出口；入册 4、deferred 6、驳回或转行 merge_request 1、reject_fragment 5、reject_trunc 3；本件余量已裁尽；写库由主代理单线程执行
+causation-regularity	因果的规律性和推理理论 Regularity and Inferential Theories of Causation (Holger Andreas、Mario Guenther)	16396	1744	28	11	4	17	0	0	完成	队列 28 行逐行给出出口；入册 4、deferred 17、驳回或转行 merge_request 1、reject_fragment 3、reject_trunc 3；本件余量已裁尽；写库由主代理单线程执行
+chinese-translate-interpret	翻译和解释中国哲学 Translating and Interpreting Chinese Philosophy (Chad Hansen、David Wong、Henry Rosemont Jr.)	18015	3581	5	4	1	1	0	0	完成	队列 5 行逐行给出出口；入册 1、deferred 1、驳回或转行 reject_fragment 2、reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+church	阿隆佐·邱奇 Alonzo Church (Harry Deutsch、Oliver Marshall)	22870	4920	40	33	3	7	0	3	部分	队列 40 行逐行给出出口；入册 3、deferred 7、驳回或转行 merge_request 4、person_line 4、reject_fragment 17、reject_trunc 5；本件队列止于 40 行上限，余量 247 行未入本片（status 判部分）；写库由主代理单线程执行
+civil-rights	公民权利 Civil Rights (Robin L. West)	15491	2639	26	13	4	13	0	0	完成	队列 26 行逐行给出出口；入册 4、deferred 13、驳回或转行 reject_fragment 3、reject_trunc 3、work_line 3；本件余量已裁尽；写库由主代理单线程执行
+clarke	塞缪尔·克拉克 Samuel Clarke (Timothy Yenter、Ezio Vailati)	15342	2235	1	1	0	0	0	0	完成	队列 1 行逐行给出出口；入册 0、deferred 0、驳回或转行 reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+collins	安东尼·柯林斯 Anthony Collins (William Uzgalis)	24195	2618	40	31	1	9	0	0	部分	队列 40 行逐行给出出口；入册 1、deferred 9、驳回或转行 person_line 8、reject_fragment 7、reject_trunc 13、work_line 2；本件队列止于 40 行上限，余量 10 行未入本片（status 判部分）；写库由主代理单线程执行
+color	颜色 Color (Barry Maund)	19308	2742	40	32	4	8	0	4	部分	队列 40 行逐行给出出口；入册 4、deferred 8、驳回或转行 merge_request 2、reject_fragment 19、reject_trunc 5、work_line 2；本件队列止于 40 行上限，余量 20 行未入本片（status 判部分）；写库由主代理单线程执行
+common-good	共同善 The Common Good (Waheed Hussain、Margaret Kohn)	16309	2243	33	23	4	10	0	0	完成	队列 33 行逐行给出出口；入册 4、deferred 10、驳回或转行 merge_request 2、person_line 2、reject_fragment 14、reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+computational-linguistics	计算语言学 Computational Linguistics (Lenhart Schubert)	46597	11301	35	12	4	23	0	0	完成	队列 35 行逐行给出出口；入册 4、deferred 23、驳回或转行 reject_fragment 7、reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+confirmation	确证 Confirmation (Vincenzo Crupi)	19449	2409	17	10	4	7	0	0	完成	队列 17 行逐行给出出口；入册 4、deferred 7、驳回或转行 merge_request 2、reject_fragment 3、reject_trunc 1；本件余量已裁尽；写库由主代理单线程执行
+confucianism-modern	现代儒学 Modern Confucianism (David Elstein)	15326	2362	5	5	1	0	0	0	完成	队列 5 行逐行给出出口；入册 1、deferred 0、驳回或转行 reject_fragment 2、reject_trunc 2；本件余量已裁尽；写库由主代理单线程执行
+content-causal	心理内容的因果理论 Causal Theories of Mental Content (Fred Adams、Ken Aizawa)	15440	1952	13	13	3	0	0	0	完成	队列 13 行逐行给出出口；入册 3、deferred 0、驳回或转行 reject_fragment 8、reject_trunc 2；本件余量已裁尽；写库由主代理单线程执行
+culture-cogsci	文化与认知科学 Culture and Cognitive Science (Daniel Kelly、Andreas De Block)	29524	3872	1	1	1	0	0	0	完成	队列 1 行逐行给出出口；入册 1、deferred 0；本件余量已裁尽；写库由主代理单线程执行

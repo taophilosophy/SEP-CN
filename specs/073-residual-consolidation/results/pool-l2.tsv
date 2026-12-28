@@ -1662,7 +1662,7 @@ Ann Garry	18	SUMMARY-en	no
 Arend Heyting	18	b\brouwer	no
 Axiom III	18	l\lesniewski	no
 Basic Books	18	a\analysis.bib1	no
-Bertrando Spaventa	18	b\bruno	no
+Bertrando Spaventa	18	b\bruno	yes
 Brain Sciences	18	a\animal-social-cognition	no
 British India	18	a\al-qudat	no
 Cary Nederman	18	SUMMARY-en	no
@@ -1672,7 +1672,7 @@ Christian Rulership	18	j\james-viterbo	no
 Christopher Hitchcock	18	SUMMARY-en	no
 Christus Victor	18	a\atonement	no
 Civil Dominion	18	w\wyclif	no
-Claudia Card	18	c\concept-evil	no
+Claudia Card	18	c\concept-evil	yes
 Compositio Mathematica	18	b\brouwer	no
 Contradictione Quodlibet	18	c\contradiction	no
 Corpus Hermeticum	18	a\agrippa-nettesheim	no
@@ -1748,7 +1748,7 @@ Palgrave Macmillan	18	a\analysis.bib5	no
 Paradox Lemma	18	c\curry-paradox	no
 Peter Carruthers	18	SUMMARY-en	no
 Peter Forrest	18	SUMMARY-en	no
-Peter Vanderschraaf	18	SUMMARY-en	no
+Peter Vanderschraaf	18	SUMMARY-en	yes
 Petri Rami	18	r\ramus	no
 Philosophical Remarks	18	a\analysis.bib6	no
 Piñeros Glasscock	18	SUMMARY-en	no
@@ -1998,7 +1998,7 @@ Jack Copeland	16	SUMMARY-en	no
 Jan Pinborg	16	b\boethius-dacia	no
 Jean Buridan	16	e\economics-early-modern	no
 Johannes Climacus	16	k\kierkegaard	no
-John Gray	16	b\berlin	no
+John Gray	16	b\berlin	yes
 John Jones	16	d\double-consciousness	no
 John Millar	16	e\economics-early-modern	no
 John Smith	16	c\cambridge-platonists	no
@@ -2417,7 +2417,7 @@ Quadratic Voting	14	v\voting-methods	no
 Qualification Problem	14	l\logic-ai	no
 Race Relations	14	a\africana	no
 Radical Simulationism	14	f\folkpsych-simulation	no
-Rahel Jaeggi	14	a\alienation	no
+Rahel Jaeggi	14	a\alienation	yes
 Rainer Forst	14	SUMMARY-en	no
 Random Match	14	l\legal-probabilism	no
 Ratio Form	14	l\logic-inductive	no
@@ -2445,8 +2445,8 @@ Since Nature	14	a\albalag	no
 Sociobiology Study	14	s\sociobiology	no
 Speaker Subjectivism	14	m\moral-sentimentalism	no
 Spiritual Medicine	14	a\abu-bakr-al-razi	no
-Stephen Wolfram	14	c\cellular-automata	no
-Stevan Harnad	14	c\chinese-room	no
+Stephen Wolfram	14	c\cellular-automata	yes
+Stevan Harnad	14	c\chinese-room	yes
 Street High	14	a\anna-julia-cooper	no
 Strong Normalization	14	e\epistemology-bayesian	no
 Student Notes	14	f\frege.catalog	no
@@ -3554,7 +3554,7 @@ Grace Lee	10	a\africana	no
 Graciela Hierro	10	f\feminism-latin-america	no
 Grand Canyon	10	c\clinical-research	no
 Grand National	10	f\fatalism	no
-Grant Lamond	10	SUMMARY-en	no
+Grant Lamond	10	SUMMARY-en	yes
 Grazer Philosophische	10	a\analysis.bib6	no
 Great Lawsuit	10	f\fuller-margaret	no
 Greek Works	10	a\aesthetics-18th-german	no
@@ -3839,7 +3839,7 @@ William Craig	10	f\free-will-foreknowledge	no
 William Edward	10	a\africana	no
 William Frankena	10	h\hutcheson	no
 William Graham	10	b\black-reparations	no
-William Morris	10	b\bosanquet	no
+William Morris	10	b\bosanquet	yes
 William Scheuerman	10	SUMMARY-en	no
 William Uzgalis	10	SUMMARY-en	no
 William Wainwright	10	SUMMARY-en	no
@@ -4184,7 +4184,7 @@ Sheldon Wolin	9	a\arendt	no
 Shlomo Pines	9	a\arabic-islamic-judaic	no
 Sierra Club	9	e\ethics-environmental	no
 Signature Event	9	d\derrida	no
-Silvio Spaventa	9	c\croce	no
+Silvio Spaventa	9	c\croce	yes
 Since Davidson	9	a\action	no
 Since World	9	c\concept-evil	no
 Singleton Socrates	9	d\dependence-ontological	no
@@ -5594,7 +5594,7 @@ South Korean	7	k\korean-philosophy	no
 South Wales	7	a\anderson-john	no
 Soviet Russia	7	b\bloch	no
 Steadfast Norm	7	a\agent-modeling-philscience	no
-Stephen Langton	7	c\conscience-medieval	no
+Stephen Langton	7	c\conscience-medieval	yes
 Stephen Phillips	7	SUMMARY-en	no
 Steve Fuller	7	e\epistemology-social	no
 Stewart Cohen	7	c\contextualism-epistemology	no

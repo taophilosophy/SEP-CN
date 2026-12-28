@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b3-partial",
+  "status": "b4-partial",
   "at": "2026-12-29",
   "baseline": {
     "head": "1ca9f66c9",
@@ -630,5 +630,76 @@
     "html_tree": "d79aff0…",
     "entries": 1877,
     "rustc": "1.101.0"
+  },
+  "b4_sweep": {
+    "slices": 5,
+    "slugs": 88,
+    "adjudicated_rows": 1831,
+    "registered": 238,
+    "concepts": 238,
+    "exits": {
+      "registered": 238,
+      "verify": 21,
+      "person_line": 51,
+      "work_line": 14,
+      "reject_fragment": 530,
+      "reject_trunc": 205,
+      "deferred": 702,
+      "merge_request": 70
+    },
+    "applied": "results/az/c/write-apply-b4-2026-12-29.log",
+    "writeplan": "results/az/c/writeplan-b4-2026-12-29.tsv",
+    "merge_requests": "results/az/c/merge-requests-b4-2026-12-29.tsv",
+    "tbx_entries_after": 11153,
+    "collision_groups_after": 285,
+    "d7_expected": 285,
+    "collision_notes_baseline": {
+      "rows": 600,
+      "exempt": 398,
+      "revised": 44,
+      "disposition": 140,
+      "residual_merge": 18,
+      "untraced": 0
+    },
+    "wave_status": {
+      "complete": 61,
+      "partial": 27,
+      "per_slice": {
+        "sq1": {
+          "完成": 13,
+          "部分": 4
+        },
+        "sq2": {
+          "完成": 13,
+          "部分": 4
+        },
+        "sq3": {
+          "完成": 14,
+          "部分": 4
+        },
+        "sq4": {
+          "完成": 14,
+          "部分": 4
+        },
+        "sq5": {
+          "完成": 7,
+          "部分": 11
+        }
+      },
+      "note": "b4 二轮回扫按每件余量再裁至 cap=4；完成/部分按各片 counts 实算"
+    },
+    "next": "余量件（部分）三轮回扫；verify 21／merge_request 70 由主代理执行并键与回源；person_line 51 入 persons.tbx 待核"
+  },
+  "b4_pilot": {
+    "slugs": [
+      "chance-randomness"
+    ],
+    "terms": 6,
+    "grades": {
+      "A_direct": 6
+    },
+    "concept_rows": 6,
+    "manifest": "tasks/manifests/2026-12-09-azc-b4.json",
+    "adjudication": "results/az/c/adjudication-b4.tsv"
   }
 }
