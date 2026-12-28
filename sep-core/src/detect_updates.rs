@@ -484,7 +484,15 @@ pub fn run(root: &Path, args: RunArgs<'_>) -> Envelope {
 
     let feed_items = match feed {
         Some(p) => {
-            let t = std::fs::read_to_string(p).unwrap_or_default();
+            let t = match std::fs::read_to_string(p) {
+                Ok(t) => t,
+                Err(e) => {
+                    return Envelope::new("detect-updates", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+                        "E_INPUT_MISSING",
+                        format!("显式 --feed 不可读：{p}（{e}）"),
+                    )]);
+                }
+            };
             let f = parse_feed(&t);
             sources.insert(
                 "feed".into(),
@@ -719,5 +727,61 @@ mod tests {
         assert!(q.iter().any(|r| r["slug"] == "hamann" && r["action"] == "update"));
         let ham = q.iter().find(|r| r["slug"] == "hamann").unwrap();
         assert!(ham["sources"].as_array().unwrap().len() >= 2, "{ham}");
+    }
+
+    /// C-47：显式 --feed 路径缺失或不可读必须硬错，不得静默记 unavailable 后成功。
+    #[test]
+    fn explicit_unreadable_feed_is_input_missing() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-detect-feed-{}-{nanos}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(root.join("baseline/entries.json"), r#"{"entries": []}"#).unwrap();
+        let html = root.join("new.html");
+        std::fs::write(
+            &html,
+            r#"<ul><li><a href="entries/old/"><strong>Old</strong></a> [NEW: <em>January 02, 2020</em>]</li></ul>"#,
+        )
+        .unwrap();
+        let feed = root.join("missing-sep.xml");
+        let new_html = html.to_str().unwrap();
+        let feed_path = feed.to_str().unwrap();
+        fn args<'a>(new_html: &'a str, feed: &'a str) -> RunArgs<'a> {
+            RunArgs {
+                new_html: Some(new_html),
+                feed: Some(feed),
+                months: 3,
+                archinfo: false,
+                archinfo_max: 0,
+                only: None,
+                out: None,
+                md: None,
+                verify_web: false,
+                no_write: true,
+                en_lint_gate: false,
+                quiet: false,
+            }
+        }
+        let env = run(&root, args(new_html, feed_path));
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_INPUT_MISSING" && e.message.contains("missing-sep.xml")),
+            "{:?}",
+            env.errors
+        );
+        std::fs::write(&feed, b"\xff\xfe").unwrap();
+        let env = run(&root, args(new_html, feed_path));
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_INPUT_MISSING"),
+            "{:?}",
+            env.errors
+        );
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

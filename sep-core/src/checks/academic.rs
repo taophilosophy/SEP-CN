@@ -52,7 +52,7 @@ static YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\b\d{4}[a-z]?\b"
 static ND_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"-nd(-\d+)?$").unwrap());
 static OLD_YEAR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"1[0-9]\d\?").unwrap());
 
-const EXCLUDE_DIRS: [&str; 20] = [
+const EXCLUDE_DIRS: [&str; 22] = [
     ".git",
     ".github",
     ".specify",
@@ -74,6 +74,9 @@ const EXCLUDE_DIRS: [&str; 20] = [
     "fang-fa-lun",
     // 外部参考译文（ADR-0133 §2.3c）：原在 `baseline/xref/texts/` 下即被排除，迁到根级后沿用。
     "translations",
+    // 非词条容器：Rust 工程与日志目录的说明文档不属词条，不得计入 entry 或触发词条级告警。
+    "sep-core",
+    "journal",
 ];
 const EXCLUDE_DIRS_EXTRA: [&str; 1] = ["guan-yu"];
 const EXCLUDE_FILES: [&str; 13] = [
@@ -1123,6 +1126,28 @@ mod tests {
         fs::create_dir_all(&other).unwrap();
         fs::write(other.join("y.md"), "# 标题\n\n正文\n").unwrap();
         assert_eq!(collect_docs(&root).len(), docs_before.len() + 1);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn sep_core_and_journal_containers_stay_outside_walk_scope() {
+        // A-15 回归：`sep-core/SUPPLY-CHAIN.md`、`journal/README.md` 等非词条容器文档
+        // 曾进入遍历面，被当 entry 统计并产词条级告警，`--strict` 因此变红。
+        let root = fixture("containers");
+        let docs_before = collect_docs(&root);
+        let stats_before = run(&root, None, false).data["stats"].clone();
+        let body = "# 非词条说明\n\n".to_string() + &"正文行。\n".repeat(12);
+        for (dir, name) in [
+            ("sep-core", "SUPPLY-CHAIN.md"),
+            ("journal", "README.md"),
+            (".workbuddy/memory", "MEMORY.md"),
+        ] {
+            let d = root.join(dir);
+            fs::create_dir_all(&d).unwrap();
+            fs::write(d.join(name), &body).unwrap();
+        }
+        assert_eq!(collect_docs(&root), docs_before, "非词条容器不得进入遍历面");
+        assert_eq!(run(&root, None, false).data["stats"], stats_before);
         let _ = fs::remove_dir_all(&root);
     }
 

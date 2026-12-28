@@ -38,7 +38,7 @@
 | `cargo-spdx`／`syft` | SPDX 3.0.1 SBOM | 否（发布链） | release.yml 采用 Syft v1.18+；首跑验证 `spdx-json@3.0.1` |
 | `sccache` | 编译缓存 | 否（本地可选） | 不替代 registry 缓存 |
 | `cargo-nextest` | 测试运行器 | 否（本地可选） | 与 `cargo test` 同 pass／fail |
-| `cargo-llvm-cov` | 覆盖率 | 否（报告） | 先建基线＋ratchet |
+| `cargo-llvm-cov` | 行覆盖率报告与 CI 80% 硬门 | 是（CI coverage job） | 钉版 `=0.9.4`（与 `specs/080` 实测版本一致）；替代 `cargo-tarpaulin`；升级须单独提交并回归 coverage job |
 
 ## 升级策略
 

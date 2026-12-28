@@ -4,7 +4,7 @@
 //! 不写 en/、不动台账、不登记分歧。撤稿/归档版词条跳过；retired 照抓，软 404 如实分类。
 
 use crate::http::{BASE, get};
-use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
 use serde_json::{Value, json};
@@ -42,6 +42,17 @@ fn classify(slug: &str, pin: &str, status: u16, data: &[u8]) -> (&'static str, O
         }
         404 => ("http_404", Some(json!({"slug": slug, "http_status": 404}))),
         _ => ("http_error", Some(json!({"slug": slug, "http_status": status}))),
+    }
+}
+
+/// 退出码：空范围显式错误；任一抓取 failure 即非零。
+fn scan_exit(total: usize, failure: usize) -> i32 {
+    if total == 0 {
+        EXIT_INPUT_MISSING
+    } else if failure > 0 {
+        EXIT_VIOLATION
+    } else {
+        EXIT_OK
     }
 }
 
@@ -96,6 +107,15 @@ pub fn run(root: &Path, limit: Option<usize>, only: Option<&[String]>, channels:
         items.truncate(n);
     }
     let total = items.len();
+    if total == 0 {
+        let msg = if only.is_some() {
+            "指定 --only 范围内无可扫描词条（缺 main 文件钉或均已归档）".to_string()
+        } else {
+            "baseline/entries.json 无可扫描词条（缺 main 文件钉或均已归档）".to_string()
+        };
+        return Envelope::new("drift-scan", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT_MISSING", msg)]);
+    }
     eprintln!("[drift_scan] {total} 词条，{channels} 路并发");
 
     let pool = rayon::ThreadPoolBuilder::new().num_threads(channels.max(1)).build();
@@ -200,8 +220,8 @@ pub fn run(root: &Path, limit: Option<usize>, only: Option<&[String]>, channels:
         );
     }
 
-    let ok = total == 0 || unchanged + changed_n + soft_n + http404_n + http_err_n > 0;
-    Envelope::new("drift-scan", if ok { EXIT_OK } else { EXIT_VIOLATION }).with_data(out)
+    let code = scan_exit(total, failure_n);
+    Envelope::new("drift-scan", code).with_data(out)
 }
 
 #[cfg(test)]
@@ -231,5 +251,35 @@ mod tests {
         assert_eq!(d.unwrap()["http_status"], 500);
         let (k, _) = classify("x", &pin, 200, b"<title>Document Not Found</title>");
         assert_eq!(k, "soft404");
+    }
+
+    #[test]
+    fn scan_exit_handles_failure_and_empty_scope() {
+        assert_eq!(scan_exit(2, 0), EXIT_OK);
+        assert_eq!(scan_exit(2, 1), EXIT_VIOLATION);
+        assert_eq!(scan_exit(1, 1), EXIT_VIOLATION);
+        assert_eq!(scan_exit(0, 0), EXIT_INPUT_MISSING);
+    }
+
+    #[test]
+    fn zero_scope_is_explicit_error() {
+        let root = std::env::temp_dir().join(format!("sep-drift-scan-{}-zero", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline")).expect("mkdir");
+        std::fs::write(
+            root.join("baseline/entries.json"),
+            json!({"entries": [{"slug": "x", "files": []}]}).to_string(),
+        )
+        .expect("write");
+        let env = run(&root, None, None, 1, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.data);
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_INPUT_MISSING"),
+            "{:?}",
+            env.errors
+        );
+        let env = run(&root, None, Some(&["not-there".to_string()]), 1, false);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.data);
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

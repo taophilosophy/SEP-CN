@@ -1303,8 +1303,8 @@
    "id": "S07",
    "std": "SBOM（SPDX/CycloneDX）",
    "clause": "软件物料清单登记依赖与版本，可溯源",
-   "owner": "rules/05-ci-and-tools.md",
-   "tool": "specs/046/results/sbom.json（生成物）",
+   "owner": "rules/05/ci-workflows.md §运行时基线 SBOM 登记（ADR-0071）",
+   "tool": "specs/046-standards-compliance/results/sbom.json（登记物）；release.yml 生成 sep-core.spdx.json（SPDX 3.0.1 发布物）",
    "status": "adopted"
   },
   {

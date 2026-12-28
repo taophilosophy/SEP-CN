@@ -1,12 +1,12 @@
 {
- "exit_code": 0,
+ "exit_code": 1,
  "stderr_text": "",
  "stdout_json": {
   "audited": 1877,
-  "ran_at": "2026-12-21T11:52:25Z",
-  "complete": 1877,
+  "ran_at": "2026-12-28T13:31:44Z",
+  "complete": 1876,
   "missing_default_total": 0,
-  "missing_fetchable_total": 0,
+  "missing_fetchable_total": 2,
   "fixed_total": 0,
   "errors": [],
   "results": [
@@ -12612,10 +12612,19 @@
    },
    {
     "slug": "turing-machine",
-    "assets": 23,
+    "assets": 25,
     "fixed": [],
     "missing_default": [],
-    "missing_fetchable": []
+    "missing_fetchable": [
+     {
+      "asset": "Sall-jessy.svg",
+      "http": null
+     },
+     {
+      "asset": "tmall-jessy.svg",
+      "http": null
+     }
+    ]
    },
    {
     "slug": "turing-test",

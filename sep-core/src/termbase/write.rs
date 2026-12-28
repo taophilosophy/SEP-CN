@@ -1008,6 +1008,9 @@ pub fn query(root: &Path, a: &QueryArgs<'_>) -> Envelope {
         Ok(k) => k,
         Err(e) => return e,
     };
+    if a.value.is_some() && a.field.is_none() {
+        return reject("termbase query", vec!["--value 须与 --field 同用".to_string()]);
+    }
     let parsed = match load(root, kind) {
         Ok(p) => p,
         Err(e) => return e,
@@ -1447,6 +1450,44 @@ mod tests {
         );
         assert_ne!(e.exit_code, EXIT_OK);
         assert_eq!(e.data["exists"].as_bool(), Some(false));
+    }
+
+    #[test]
+    fn query_rejects_value_without_field() {
+        let root = setup("query-value-no-field");
+        // 仅给 --value 无 --field：不得静默忽略 value 返回全量记录。
+        let e = query(
+            &root,
+            &QueryArgs {
+                kind: "terms",
+                key: None,
+                section: None,
+                status: None,
+                field: None,
+                value: Some("此在"),
+                exists: None,
+            },
+        );
+        assert_eq!(e.exit_code, EXIT_INPUT_MISSING, "{:?}", failed(&e));
+        assert!(failed(&e).contains("E_FIELD"), "{}", failed(&e));
+        assert!(failed(&e).contains("--field"), "{}", failed(&e));
+        assert!(e.data.is_null());
+        // --field 与 --value 同用仍按字段过滤。
+        let ok = query(
+            &root,
+            &QueryArgs {
+                kind: "terms",
+                key: None,
+                section: None,
+                status: None,
+                field: Some("key"),
+                value: Some("此在"),
+                exists: None,
+            },
+        );
+        assert_eq!(ok.exit_code, EXIT_OK, "{:?}", failed(&ok));
+        assert_eq!(ok.data["count"], 1);
+        fs::remove_dir_all(&root).ok();
     }
 
     #[test]

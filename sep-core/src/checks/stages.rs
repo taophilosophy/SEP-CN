@@ -1,3 +1,4 @@
+use crate::checks::standards::{std_base, std_tokens};
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
@@ -253,16 +254,15 @@ fn carrier_ok(root: &Path, pipe: &Value, name: &str) -> (bool, String) {
             "manual" => (true, "manual".to_string()),
             "aggregate" => {
                 let host = s(c, "of");
-                // 显式 carrier（Rust 聚合门等）；缺省仍按 tools/<host>.py 解析。
+                // 显式 carrier（Rust 聚合门等）；ADR-0126 后不再回退 tools/<host>.py。
                 let carrier = s(c, "carrier");
-                let rel = if carrier.is_empty() {
-                    format!("tools/{host}.py")
-                } else if carrier.split(['/', '\\']).any(|p| p == "..") {
+                if carrier.is_empty() {
+                    return (false, format!("aggregate:{host} 缺 carrier"));
+                }
+                if carrier.split(['/', '\\']).any(|p| p == "..") {
                     return (false, format!("aggregate:{host}（carrier 越界）"));
-                } else {
-                    carrier
-                };
-                (root.join(rel).exists(), format!("aggregate:{host}"))
+                }
+                (root.join(&carrier).exists(), format!("aggregate:{host}"))
             }
             // Rust 承载体（073-A3.1）：Python 对件删除后，判据由 sep-core 源码承接；
             // 路径须在仓内且存在（命令面由 check --list-gates 另校验）。
@@ -276,8 +276,7 @@ fn carrier_ok(root: &Path, pipe: &Value, name: &str) -> (bool, String) {
             _ => (false, format!("未知 carrier kind={kind}")),
         }
     } else {
-        let path = root.join("tools").join(format!("{name}.py"));
-        (path.exists(), format!("tools/{name}.py"))
+        (false, format!("{name} 未在 criteria_carrier 登记承载体"))
     }
 }
 
@@ -494,7 +493,17 @@ fn evaluate_structure(root: &Path, pipe: &Value) -> Vec<Hit> {
 
     // S6
     let domains = obj(pipe, "criteria_domain");
-    let undeclared: Vec<String> = owner_keys
+    // 判据键覆盖 owner 与 carrier：承载体登记的判据同样必须登记 domain（不得漏检）。
+    let mut criteria_keys: Vec<String> = owner_keys.clone();
+    criteria_keys.extend(
+        obj(pipe, "criteria_carrier")
+            .keys()
+            .filter(|k| k.as_str() != "note")
+            .cloned(),
+    );
+    criteria_keys.sort();
+    criteria_keys.dedup();
+    let undeclared: Vec<String> = criteria_keys
         .iter()
         .filter(|g| g.as_str() != "note" && !domains.contains_key(*g))
         .cloned()
@@ -571,6 +580,17 @@ fn evaluate_registry(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>
     };
     let nodes = arr(pipe, "nodes");
     let ids: HashSet<String> = nodes.iter().map(|n| s(n, "id")).collect();
+    // 管线节点 id 必须唯一：HashMap 静默覆盖会掩盖重复节点（B-45）。
+    let mut id_counts: HashMap<String, usize> = HashMap::new();
+    for n in nodes {
+        *id_counts.entry(s(n, "id")).or_default() += 1;
+    }
+    let mut dup_ids: Vec<String> = id_counts
+        .into_iter()
+        .filter(|(_, c)| *c > 1)
+        .map(|(id, _)| id)
+        .collect();
+    dup_ids.sort();
     // S7：登记表自洽＋与管线一致
     let mut reg_errs = validate_naming(reg);
     let reg_ids: HashSet<String> = arr(reg, "nodes").iter().map(|n| s(n, "identifier")).collect();
@@ -590,8 +610,12 @@ fn evaluate_registry(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>
     rec(
         "S7",
         "登记表与管线一一对应",
-        reg_ids == ids,
-        format!("登记 {} / 管线 {}", reg_ids.len(), ids.len()),
+        reg_ids == ids && dup_ids.is_empty(),
+        if dup_ids.is_empty() {
+            format!("登记 {} / 管线 {}", reg_ids.len(), ids.len())
+        } else {
+            format!("登记 {} / 管线 {}；管线重复={dup_ids:?}", reg_ids.len(), ids.len())
+        },
     );
     let seg_prefix: HashMap<&str, Vec<&str>> = [("seg1", vec!["ex"]), ("seg2", vec!["tr"]), ("seg3", vec!["rv", "sg"])]
         .into_iter()
@@ -1282,7 +1306,10 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
         map_bad.is_empty(),
         format!("不符={map_bad:?}"),
     );
-    let ban = write_ban(root);
+    let ban = match write_ban(root) {
+        Ok(b) => b,
+        Err(e) => vec![format!("错误：{e}")],
+    };
     rec(
         "ST8",
         "tasks／journal 无阶段号写入",
@@ -1407,14 +1434,13 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     // ST13
     let std_keys = standard_keys(root);
     let mut std_bad = Vec::new();
-    let token_re = Regex::new(r"(?:ISO(?:/IEC)?(?:/IEEE)?|GB(?:/T)?|CY/T)\s*[0-9]+(?:\.[0-9]+)?").unwrap();
     for item in stages.iter().chain(campaigns.iter()) {
         let txt = s(item, "standard");
         if txt.starts_with("不适用") || txt.starts_with("自身即") {
             continue;
         }
-        for m in token_re.find_iter(&txt) {
-            let base = std_base(m.as_str());
+        for tok in std_tokens(&txt) {
+            let base = std_base(&tok);
             if !std_keys.contains(&base) {
                 std_bad.push(format!("{}:{base}", s(item, "id")));
             }
@@ -1458,15 +1484,6 @@ fn stage_track(root: &Path, pipe: &Value, reg: &Value, hits: &mut Vec<Hit>) {
     );
 }
 
-fn std_base(s: &str) -> String {
-    let re = Regex::new(r"(ISO(?:/IEC)?(?:/IEEE)?|GB(?:/T)?|CY/T)\s*([0-9]+(?:\.[0-9]+)?)").unwrap();
-    if let Some(c) = re.captures(s) {
-        format!("{} {}", &c[1], &c[2])
-    } else {
-        s.trim().to_string()
-    }
-}
-
 fn standard_keys(root: &Path) -> HashSet<String> {
     let mut keys = HashSet::new();
     if let Ok(v) = load_json(&root.join("rules").join("standards.json")) {
@@ -1480,7 +1497,7 @@ fn standard_keys(root: &Path) -> HashSet<String> {
     keys
 }
 
-fn write_ban(root: &Path) -> Vec<String> {
+fn write_ban(root: &Path) -> Result<Vec<String>, String> {
     let stage_re = Regex::new(r"^[1-9]\.[0-9]{1,2}(\.[0-9]{1,2})?$").unwrap();
     let campaign_re = Regex::new(r"^(campaign\.[a-z][a-z0-9-]*|specs/[0-9]{3})$").unwrap();
     let mut task_files = Vec::new();
@@ -1488,48 +1505,48 @@ fn write_ban(root: &Path) -> Vec<String> {
     let mut journal_files = Vec::new();
     walk_ext(&root.join("journal"), "ndjson", &mut journal_files);
     // 逐文件解析独立；按 walk 原序收集以保证 truncate(9) 与报告文本一致。
-    let task_vals: Vec<Vec<String>> = task_files
+    // 不可读／非法 JSON 必须显式报错，不得静默当空而漏检阶段号写入（B-43）。
+    let task_results: Vec<Result<Vec<String>, String>> = task_files
         .par_iter()
         .map(|p| {
-            let Ok(text) = fs::read_to_string(p) else {
-                return Vec::new();
-            };
-            match serde_json::from_str::<Value>(&text) {
-                Ok(v) => {
-                    let mut vals = Vec::new();
-                    if let Some(x) = v.get("state").and_then(|x| x.as_str()) {
+            let text = fs::read_to_string(p).map_err(|e| format!("{} 不可读：{e}", p.display()))?;
+            let v: Value = serde_json::from_str(&text).map_err(|e| format!("{} 非法 JSON：{e}", p.display()))?;
+            let mut vals = Vec::new();
+            if let Some(x) = v.get("state").and_then(|x| x.as_str()) {
+                vals.push(x.to_string());
+            }
+            for st in arr(&v, "steps") {
+                for key in ["step", "node", "state"] {
+                    if let Some(x) = st.get(key).and_then(|x| x.as_str()) {
                         vals.push(x.to_string());
                     }
-                    for st in arr(&v, "steps") {
-                        for key in ["step", "node", "state"] {
-                            if let Some(x) = st.get(key).and_then(|x| x.as_str()) {
-                                vals.push(x.to_string());
-                            }
-                        }
-                    }
-                    vals
                 }
-                Err(_) => Vec::new(),
             }
+            Ok(vals)
         })
         .collect();
-    let journal_vals: Vec<Vec<String>> = journal_files
+    let task_vals: Vec<Vec<String>> = task_results.into_iter().collect::<Result<_, _>>()?;
+    let journal_results: Vec<Result<Vec<String>, String>> = journal_files
         .par_iter()
         .map(|p| {
-            let Ok(text) = fs::read_to_string(p) else {
-                return Vec::new();
-            };
-            text.lines()
-                .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-                .flat_map(|v| {
-                    ["node", "state", "step"]
-                        .iter()
-                        .filter_map(|k| v.get(*k).and_then(|x| x.as_str()).map(|x| x.to_string()))
-                        .collect::<Vec<_>>()
-                })
-                .collect()
+            let text = fs::read_to_string(p).map_err(|e| format!("{} 不可读：{e}", p.display()))?;
+            let mut vals = Vec::new();
+            for (idx, line) in text.lines().enumerate() {
+                if line.trim().is_empty() {
+                    continue;
+                }
+                let v: Value = serde_json::from_str(line)
+                    .map_err(|e| format!("{} 第 {} 行非法 JSON：{e}", p.display(), idx + 1))?;
+                for key in ["node", "state", "step"] {
+                    if let Some(x) = v.get(key).and_then(|x| x.as_str()) {
+                        vals.push(x.to_string());
+                    }
+                }
+            }
+            Ok(vals)
         })
         .collect();
+    let journal_vals: Vec<Vec<String>> = journal_results.into_iter().collect::<Result<_, _>>()?;
     let mut bad = Vec::new();
     for (kind, files, vals) in [
         ("tasks", &task_files, task_vals),
@@ -1544,7 +1561,7 @@ fn write_ban(root: &Path) -> Vec<String> {
         }
     }
     bad.truncate(9);
-    bad
+    Ok(bad)
 }
 
 #[cfg(test)]
@@ -1745,7 +1762,8 @@ mod tests {
         let d = tmp("stage-write");
         fs::create_dir_all(d.join("tasks")).unwrap();
         fs::write(d.join("tasks/t.json"), r#"{"kind":"retranslate","state":"1.2.3"}"#).unwrap();
-        assert!(!write_ban(&d).is_empty(), "阶段号写入应被拦截");
+        assert!(!write_ban(&d).expect("write_ban").is_empty(), "阶段号写入应被拦截");
+        let _ = fs::remove_dir_all(&d);
     }
 
     #[test]
@@ -1895,6 +1913,136 @@ mod tests {
             bad[0].contains("状态检查失败") || bad[0].contains("git 启动失败"),
             "{bad:?}"
         );
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn s6_carrier_key_without_domain_is_red() {
+        let mut pipe = repo_pipeline();
+        pipe["criteria_carrier"]["ghost_gate"] = json!({"kind": "manual"});
+        let hits = evaluate_structure(&repo_root(), &pipe);
+        assert!(
+            has_fail(&hits, "S6", "判据对象域已登记"),
+            "承载体漏登记 domain 应被 S6 拦截：{hits:?}"
+        );
+    }
+
+    #[test]
+    fn sg03_points_to_list_gates_without_hardcoded_count() {
+        let pipe = repo_pipeline();
+        let node = arr(&pipe, "nodes")
+            .iter()
+            .find(|n| s(n, "id") == "sg-03")
+            .expect("sg-03 节点");
+        let line = arr(node, "does")
+            .iter()
+            .filter_map(|v| v.as_str())
+            .find(|x| x.starts_with("CI 全绿"))
+            .expect("sg-03 CI 全绿条目");
+        assert!(line.contains("--list-gates"), "{line}");
+        assert!(!line.contains("项门禁"), "不得硬编码门禁项数：{line}");
+    }
+
+    #[test]
+    fn check_junk_lives_in_infrastructure_gates() {
+        let pipe = repo_pipeline();
+        assert!(
+            pipe["criteria_carrier"].get("check_junk").is_none(),
+            "check_junk 非节点判据，不得留在 criteria_carrier"
+        );
+        let gate = &pipe["infrastructure_gates"]["check_junk"];
+        assert_eq!(gate["kind"], "rust", "{gate}");
+        let rel = gate["path"].as_str().expect("path");
+        assert!(repo_root().join(rel).is_file(), "{rel}");
+    }
+
+    #[test]
+    fn s7_duplicate_node_id_is_red() {
+        let mut pipe = repo_pipeline();
+        let first = pipe["nodes"].as_array().expect("nodes")[0].clone();
+        pipe["nodes"].as_array_mut().expect("nodes").push(first);
+        let hits = evaluate(&repo_root(), &pipe);
+        let hit = hits
+            .iter()
+            .find(|h| h.code == "S7" && h.name == "登记表与管线一一对应")
+            .expect("S7 一一对应项");
+        assert!(!hit.ok, "重复节点 id 应被拦截：{hit:?}");
+        assert!(hit.detail.contains("ex-01"), "{hit:?}");
+    }
+
+    #[test]
+    fn st13_covers_da_t_astm_sae() {
+        let d = tmp("st13");
+        fs::create_dir_all(d.join("rules")).unwrap();
+        fs::write(
+            d.join("rules/standards.json"),
+            r#"{"cited":[{"std_key":["DA/T 22"],"std":"DA/T 22-2015"}]}"#,
+        )
+        .unwrap();
+        let mut reg = real_registry();
+        for st in reg["stages"].as_array_mut().unwrap() {
+            match st["id"].as_str() {
+                Some("1.1.1") => st["standard"] = json!("DA/T 22-2015；DA/T 9999-2025"),
+                Some("1.2") => st["standard"] = json!("ASTM F9999-25"),
+                Some("1.3") => st["standard"] = json!("SAE J9999_209901"),
+                _ => {}
+            }
+        }
+        let pipe = repo_pipeline();
+        let mut hits = Vec::new();
+        stage_track(&d, &pipe, &reg, &mut hits);
+        let hit = hits
+            .iter()
+            .find(|h| h.code == "ST13" && h.name == "标准身份指向 standards.json")
+            .expect("ST13 项");
+        assert!(!hit.ok, "未登记的 DA/T／ASTM／SAE 标准号应被检出：{hit:?}");
+        assert!(hit.detail.contains("1.1.1:DA/T 9999"), "{:?}", hit.detail);
+        assert!(hit.detail.contains("1.2:ASTM F9999"), "{:?}", hit.detail);
+        assert!(hit.detail.contains("1.3:SAE J9999"), "{:?}", hit.detail);
+        assert!(
+            !hit.detail.contains("DA/T 22"),
+            "已登记 DA/T 22 不应报未登记：{:?}",
+            hit.detail
+        );
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn st8_invalid_task_json_is_explicit_error() {
+        let d = tmp("bad-task-json");
+        fs::create_dir_all(d.join("tasks")).unwrap();
+        fs::write(d.join("tasks/broken.json"), "{ not json").unwrap();
+        let err = write_ban(&d).expect_err("非法 task JSON 必须显式报错");
+        assert!(err.contains("broken.json"), "{err}");
+        assert!(err.contains("非法 JSON"), "{err}");
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn st8_invalid_journal_line_is_explicit_error() {
+        let d = tmp("bad-journal-json");
+        fs::create_dir_all(d.join("journal")).unwrap();
+        fs::write(d.join("journal/events.ndjson"), "{\"node\":\"tr-03\"}\nnot json\n").unwrap();
+        let err = write_ban(&d).expect_err("非法 journal 行必须显式报错");
+        assert!(err.contains("events.ndjson"), "{err}");
+        assert!(err.contains("第 2 行"), "{err}");
+        let _ = fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn st8_bad_task_json_marks_stage_track_red() {
+        let d = tmp("st8-bad-task");
+        fs::create_dir_all(d.join("rules")).unwrap();
+        fs::create_dir_all(d.join("tasks")).unwrap();
+        fs::copy(repo_root().join("rules/naming.json"), d.join("rules/naming.json")).unwrap();
+        fs::write(d.join("tasks/broken.json"), "{ not json").unwrap();
+        let hits = evaluate(&d, &repo_pipeline());
+        let hit = hits
+            .iter()
+            .find(|h| h.code == "ST8" && h.name == "tasks／journal 无阶段号写入")
+            .expect("ST8 项");
+        assert!(!hit.ok, "{hit:?}");
+        assert!(hit.detail.contains("broken.json"), "{hit:?}");
         let _ = fs::remove_dir_all(&d);
     }
 }

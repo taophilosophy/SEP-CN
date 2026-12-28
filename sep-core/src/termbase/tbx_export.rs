@@ -91,7 +91,7 @@ impl Rec {
     }
 }
 
-#[derive(Clone, Default)]
+#[derive(Clone, Default, Debug)]
 struct Row {
     cells: Vec<(String, String)>,
     section: String,
@@ -149,14 +149,13 @@ fn default_header(path: &Path) -> Option<Vec<String>> {
     Some(cols.iter().map(|s| s.to_string()).collect())
 }
 
-fn parse_rows(path: &Path) -> Vec<Row> {
-    let Ok(text) = std::fs::read_to_string(path) else {
-        return Vec::new();
-    };
+fn parse_rows(path: &Path) -> Result<Vec<Row>, String> {
+    let text = std::fs::read_to_string(path).map_err(|e| format!("读取 {} 失败：{e}", path.display()))?;
     let mut header = default_header(path);
     let mut section = String::new();
     let mut out: Vec<Row> = Vec::new();
-    for line in text.lines() {
+    for (idx, line) in text.lines().enumerate() {
+        let lineno = idx + 1;
         if let Some(head) = line.strip_prefix("## ") {
             section = head.trim().to_string();
             continue;
@@ -180,15 +179,26 @@ fn parse_rows(path: &Path) -> Vec<Row> {
         if cells.concat().chars().all(|c| "-: ".contains(c)) {
             continue;
         }
+        let Some(h) = header.as_ref() else {
+            continue;
+        };
+        if cells.len() != h.len() {
+            return Err(format!(
+                "{}:{lineno}: 表格列数不符（表头 {} 列，本行 {} 列）",
+                path.display(),
+                h.len(),
+                cells.len()
+            ));
+        }
         let mut r = Row::default();
-        for (k, v) in header.iter().flatten().cloned().zip(cells.iter().cloned()) {
+        for (k, v) in h.iter().cloned().zip(cells.iter().cloned()) {
             r.cells.push((k, v));
         }
         r.section = section.clone();
         r.order = out.len();
         out.push(r);
     }
-    out
+    Ok(out)
 }
 
 fn source_lang(source: &str, first: &str) -> &'static str {
@@ -593,11 +603,11 @@ fn write_sample(
     out_tbx: &Path,
     views_dir: &Path,
     n: usize,
-    reg: &Path,
-    con: &Path,
-    name: &Path,
+    reg: &[Row],
+    con: &[Row],
+    name: &[Row],
 ) -> Result<Vec<Rec>, String> {
-    let items = migrate_items(&parse_rows(reg), &parse_rows(con), &parse_rows(name), n);
+    let items = migrate_items(reg, con, name, n);
     let mut errors: Vec<String> = Vec::new();
     if let Err(e) = std::fs::write(out_tbx, render(&items)) {
         errors.push(format!("写 {} 失败：{e}", out_tbx.display()));
@@ -633,6 +643,10 @@ fn missing(p: &Path) -> Envelope {
         "E_INPUT_MISSING",
         format!("输入缺失: {}", p.display()),
     )])
+}
+
+fn data_error(msg: String) -> Envelope {
+    Envelope::new("termbase.tbx", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_DATA_ERROR", msg)])
 }
 
 pub fn run(
@@ -685,9 +699,28 @@ pub fn run(
                 return missing(p);
             }
         }
+        let reg_rows = match parse_rows(&reg) {
+            Ok(v) => v,
+            Err(e) => return data_error(e),
+        };
+        let con_rows = match parse_rows(&con) {
+            Ok(v) => v,
+            Err(e) => return data_error(e),
+        };
+        let name_rows = match parse_rows(&name) {
+            Ok(v) => v,
+            Err(e) => return data_error(e),
+        };
         let sample_out_path = root.join(sample_out);
         let views_path = root.join(views);
-        let items = match write_sample(&sample_out_path, &views_path, sample_n, &reg, &con, &name) {
+        let items = match write_sample(
+            &sample_out_path,
+            &views_path,
+            sample_n,
+            &reg_rows,
+            &con_rows,
+            &name_rows,
+        ) {
             Ok(v) => v,
             Err(e) => {
                 return Envelope::new("termbase.tbx", EXIT_DATA_ERROR)
@@ -705,7 +738,15 @@ pub fn run(
             return missing(p);
         }
     }
-    let items = match concepts(&parse_rows(&reg), &parse_rows(&con)) {
+    let reg_rows = match parse_rows(&reg) {
+        Ok(v) => v,
+        Err(e) => return data_error(e),
+    };
+    let con_rows = match parse_rows(&con) {
+        Ok(v) => v,
+        Err(e) => return data_error(e),
+    };
+    let items = match concepts(&reg_rows, &con_rows) {
         Ok(v) => v,
         Err(e) => {
             return Envelope::new("termbase.tbx", EXIT_DATA_ERROR)
@@ -802,6 +843,41 @@ mod tests {
     }
 
     #[test]
+    fn parse_rows_reports_missing_files_and_column_mismatches() {
+        // C-22 回归：读失败曾返回空表；列数不符曾静默截断／补空。
+        let root = tbx_root("parse-err");
+        let err = parse_rows(&root.join("zh/not-there.md")).unwrap_err();
+        assert!(err.contains("读取"), "{err}");
+
+        tbx_write(
+            &root,
+            "zh/few-cols.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| A | a | 甲 | x | 依据 |\n",
+        );
+        let err = parse_rows(&root.join("zh/few-cols.md")).unwrap_err();
+        assert!(err.contains("列数") && err.contains("6") && err.contains("5"), "{err}");
+
+        tbx_write(
+            &root,
+            "zh/extra-cols.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| A | a | 甲 | x | 依据 | 2026-12-01 | 多余 |\n",
+        );
+        let err = parse_rows(&root.join("zh/extra-cols.md")).unwrap_err();
+        assert!(err.contains("列数") && err.contains("7"), "{err}");
+
+        // 主路径：列数不符必须显式数据错误，不得静默导出残缺 TBX。
+        tbx_write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| Alpha | Dasein | 此在 |\n",
+        );
+        let env = run(&root, None, None, None, None, None, None, None, 0);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA_ERROR"), "{:?}", env.errors);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
     fn escape_and_attr_helpers() {
         assert_eq!(xml_escape("a<b&c>d"), "a&lt;b&amp;c&gt;d");
         assert_eq!(quote_attr("a\"b\nc\td\re&f"), "\"a&quot;b&#10;c&#9;d&#13;e&amp;f\"");
@@ -811,8 +887,8 @@ mod tests {
     #[test]
     fn parse_rows_and_concepts_merge_concept_fields() {
         let root = tbx_root("concepts");
-        let reg = parse_rows(&root.join("zh/shu-yu-biao.md"));
-        let con = parse_rows(&root.join("baseline/term-concepts.md"));
+        let reg = parse_rows(&root.join("zh/shu-yu-biao.md")).unwrap();
+        let con = parse_rows(&root.join("baseline/term-concepts.md")).unwrap();
         assert_eq!(reg.len(), 3);
         assert_eq!(reg[0].section, "A");
         assert_eq!(con.len(), 2);
@@ -850,9 +926,9 @@ mod tests {
     #[test]
     fn migrate_items_limits_and_maps_views() {
         let root = tbx_root("migrate");
-        let reg = parse_rows(&root.join("zh/shu-yu-biao.md"));
-        let con = parse_rows(&root.join("baseline/term-concepts.md"));
-        let name = parse_rows(&root.join("zh/ren-ming-biao.md"));
+        let reg = parse_rows(&root.join("zh/shu-yu-biao.md")).unwrap();
+        let con = parse_rows(&root.join("baseline/term-concepts.md")).unwrap();
+        let name = parse_rows(&root.join("zh/ren-ming-biao.md")).unwrap();
         let items = migrate_items(&reg, &con, &name, 10);
         assert_eq!(items.len(), 4);
         let a = items.iter().find(|r| r.key == "Alpha").unwrap();

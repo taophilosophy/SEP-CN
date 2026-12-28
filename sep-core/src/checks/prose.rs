@@ -176,6 +176,7 @@ fn check_line(path: &str, lineno: usize, line: &str, issues: &mut Vec<Issue>) {
 pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
     let mut issues = Vec::new();
     let mut missing = Vec::new();
+    let mut read_errors = Vec::new();
     for p in paths {
         let abs = if Path::new(p).is_absolute() {
             PathBuf::from(p)
@@ -186,19 +187,24 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
             missing.push(p.clone());
             continue;
         }
-        issues.extend(check_file(&abs, p));
+        let file_issues = check_file(&abs, p);
+        if let Some(bad) = file_issues.iter().find(|it| it.rule == "read-error") {
+            read_errors.push(bad.detail.clone());
+        }
+        issues.extend(file_issues);
     }
-    let code = if !missing.is_empty() {
+    let code = if !missing.is_empty() || !read_errors.is_empty() {
         EXIT_INPUT_MISSING
     } else if strict && !issues.is_empty() {
         EXIT_VIOLATION
     } else {
         EXIT_OK
     };
-    let errors: Vec<Diagnostic> = missing
+    let mut errors: Vec<Diagnostic> = missing
         .iter()
         .map(|p| Diagnostic::error("E_INPUT_MISSING", format!("找不到文件：{p}")))
         .collect();
+    errors.extend(read_errors.into_iter().map(|m| Diagnostic::error("E_INPUT_MISSING", m)));
     Envelope::new("check.prose", code)
         .with_errors(errors)
         .with_data(json!({"files": paths.len(), "issues": issues}))
@@ -206,7 +212,12 @@ pub fn run(root: &Path, paths: &[String], strict: bool) -> Envelope {
 
 pub fn check_file(path: &Path, rel: &str) -> Vec<Issue> {
     let Some(text) = crate::axis::read_doc(path) else {
-        return Vec::new();
+        return vec![Issue {
+            path: rel.to_string(),
+            line: 0,
+            rule: "read-error",
+            detail: format!("读文件失败：{}", path.display()),
+        }];
     };
     let mut issues = Vec::new();
     let mut in_biblio = false;
@@ -347,5 +358,15 @@ mod tests {
     fn table_separator_is_not_scanned() {
         let found = file_rules("table-sep", "# 样本\n\n| 表头 | 表头 |\n| --- | :---: |\n");
         assert!(found.is_empty(), "{found:?}");
+    }
+
+    #[test]
+    fn unreadable_file_is_reported_not_silently_clean() {
+        let missing = std::env::temp_dir().join(format!("sep-prose-missing-{}.md", std::process::id()));
+        let issues = check_file(&missing, "missing.md");
+        assert_eq!(issues.len(), 1, "{issues:?}");
+        assert_eq!(issues[0].rule, "read-error");
+        assert_eq!(issues[0].path, "missing.md");
+        assert!(issues[0].detail.contains("读文件失败"), "{issues:?}");
     }
 }

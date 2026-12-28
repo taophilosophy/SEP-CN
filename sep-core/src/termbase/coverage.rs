@@ -7,7 +7,7 @@
 
 use crate::checks::terms::registry_rows;
 use crate::termbase::fold::norm_key;
-use crate::{EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::json;
 use std::collections::HashSet;
@@ -103,38 +103,48 @@ pub(crate) fn nonstub_docs(root: &Path) -> Vec<String> {
     docs
 }
 
-fn resolve_doc(root: &Path, doc: &str) -> Option<PathBuf> {
+fn resolve_doc(root: &Path, doc: &str) -> Result<PathBuf, String> {
     let p = PathBuf::from(doc);
     let candidates = if p.is_absolute() {
         vec![p]
     } else {
         vec![root.join(doc), root.join("zh").join(doc)]
     };
-    candidates.into_iter().find(|c| c.is_file())
+    candidates
+        .into_iter()
+        .find(|c| c.is_file())
+        .ok_or_else(|| format!("词条文件不存在：{doc}"))
 }
 
-fn load_en(root: &Path, doc: &Path) -> String {
+fn load_en(root: &Path, doc: &Path) -> Result<String, String> {
     let Some(letter) = doc
         .parent()
         .and_then(|p| p.file_name())
         .map(|n| n.to_string_lossy().to_string())
     else {
-        return String::new();
+        return Err("无法从路径推导 zh 字母目录".to_string());
     };
     let Some(slug) = doc.file_stem().map(|n| n.to_string_lossy().to_string()) else {
-        return String::new();
+        return Err("无法从路径推导 zh 词条 slug".to_string());
     };
     let p = root.join("en").join(&letter).join(format!("{slug}.md"));
-    let Ok(text) = std::fs::read_to_string(&p) else {
-        return String::new();
-    };
+    let text = std::fs::read_to_string(&p).map_err(|e| {
+        format!(
+            "en 镜像缺失或不可读 {}：{e}",
+            p.strip_prefix(root).unwrap_or(&p).display()
+        )
+    })?;
     let text = FENCE_RE.replace_all(&text, " ").to_string();
     let text: String = text
         .lines()
         .filter(|l| !l.contains("plato.stanford.edu"))
         .collect::<Vec<_>>()
         .join("\n");
-    TAIL_RE.split(&text).next().unwrap_or("").to_string()
+    let out = TAIL_RE.split(&text).next().unwrap_or("").to_string();
+    if out.trim().is_empty() {
+        return Err(format!("en 正文为空 {}", p.strip_prefix(root).unwrap_or(&p).display()));
+    }
+    Ok(out)
 }
 
 fn en_pattern(key: &str) -> String {
@@ -208,6 +218,7 @@ fn excerpt(en_text: &str, start: usize, end: usize) -> String {
 }
 
 pub fn run(root: &Path, docs: &[String]) -> Envelope {
+    let explicit = !docs.is_empty();
     let targets: Vec<String> = if docs.is_empty() {
         nonstub_docs(root)
     } else {
@@ -215,18 +226,35 @@ pub fn run(root: &Path, docs: &[String]) -> Envelope {
     };
     let entries = entries(root);
     let mut gaps = Vec::new();
+    let mut missing = Vec::new();
+    let mut errors = Vec::new();
     let mut checked = 0usize;
     for doc in &targets {
-        let Some(zh_path) = resolve_doc(root, doc) else {
-            continue;
+        let zh_path = match resolve_doc(root, doc) {
+            Ok(p) => p,
+            Err(e) => {
+                if explicit {
+                    errors.push(Diagnostic::error("E_DOC", e));
+                } else {
+                    missing.push(json!({"doc": doc, "reason": e}));
+                }
+                continue;
+            }
         };
-        let Ok(zh_text) = std::fs::read_to_string(&zh_path) else {
-            continue;
+        let zh_text = match std::fs::read_to_string(&zh_path) {
+            Ok(t) => t,
+            Err(e) => {
+                missing.push(json!({"doc": doc, "reason": format!("zh 不可读：{e}")}));
+                continue;
+            }
         };
-        let en_raw_text = load_en(root, &zh_path);
-        if en_raw_text.is_empty() {
-            continue;
-        }
+        let en_raw_text = match load_en(root, &zh_path) {
+            Ok(t) => t,
+            Err(e) => {
+                missing.push(json!({"doc": doc, "reason": e}));
+                continue;
+            }
+        };
         let en_text = norm_key(&en_raw_text);
         let en_raw: String = en_raw_text.case_fold().collect();
         checked += 1;
@@ -262,10 +290,14 @@ pub fn run(root: &Path, docs: &[String]) -> Envelope {
             }
         }
     }
+    if !errors.is_empty() {
+        return Envelope::new("termbase.coverage", EXIT_INPUT_MISSING).with_errors(errors);
+    }
     Envelope::new("termbase.coverage", EXIT_OK).with_data(json!({
         "docs_checked": checked,
         "registry_rows": entries.len(),
         "gaps": gaps,
+        "missing": missing,
     }))
 }
 
@@ -378,12 +410,13 @@ mod tests {
             "# Demo\n\nA term appears. `code` here.\n\n```\nterm in fence\n```\n\n## References\n\n- term in refs\n",
         );
         let doc = root.join("zh/a/demo.md");
-        let text = load_en(&root, &doc);
+        let text = load_en(&root, &doc).expect("load_en");
         assert!(text.contains("A term appears."));
         assert!(!text.contains("term in fence"));
         assert!(!text.contains("term in refs"));
-        // 缺 en 文件 → 空
-        assert!(load_en(&root, &root.join("zh/z/none.md")).is_empty());
+        // 缺 en 文件 → 显式错误（不再静默返回空）
+        let err = load_en(&root, &root.join("zh/z/none.md")).expect_err("缺 en 应报错");
+        assert!(err.contains("en 镜像缺失"), "{err}");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 
@@ -421,6 +454,37 @@ mod tests {
         // 显式 docs 清单
         let env = run(&root, &["zh/a/demo.md".to_string()]);
         assert_eq!(env.data["docs_checked"], 1);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_reports_missing_en_and_rejects_unknown_explicit_doc() {
+        let root = unique("missing");
+        write(
+            &root,
+            "zh/shu-yu-biao.md",
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n| --- | --- | --- | --- | --- | --- |\n",
+        );
+        write(
+            &root,
+            "zh/a/demo.md",
+            "# 演示\n\n一\n二\n三\n四\n五\n六\n七\n八\n九\n十\n",
+        );
+        // 无 en 镜像：计入 missing，不计入 docs_checked
+        let env = run(&root, &[]);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["docs_checked"], 0);
+        let missing = env.data["missing"].as_array().expect("missing 数组");
+        assert_eq!(missing.len(), 1, "{missing:?}");
+        assert_eq!(missing[0]["doc"], "zh/a/demo.md");
+        assert!(
+            missing[0]["reason"].as_str().unwrap_or("").contains("en 镜像缺失"),
+            "{missing:?}"
+        );
+        // 显式 docs 路径不存在：硬错（旧实现静默 checked=0 仍绿）
+        let bad = run(&root, &["zh/a/nonexistent.md".to_string()]);
+        assert_eq!(bad.exit_code, EXIT_INPUT_MISSING, "{:?}", bad.data);
+        assert!(bad.errors.iter().any(|e| e.code == "E_DOC"), "{:?}", bad.errors);
         fs::remove_dir_all(&root).expect("cleanup");
     }
 }

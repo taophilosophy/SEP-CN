@@ -513,8 +513,14 @@ pub fn run(
     out: Option<&str>,
 ) -> Envelope {
     let targets = axis::target_paths(root, paths);
-    if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.cite", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+    if targets.is_empty() {
+        let message = if paths.is_some() {
+            "需要路径或 --all"
+        } else {
+            "无目标文件（zh/ 缺失或为空）"
+        };
+        return Envelope::new("audit.cite", EXIT_INPUT_MISSING)
+            .with_errors(vec![Diagnostic::error("E_INPUT", message)]);
     }
     let mut report = Report {
         schema: "cite-audit/v1",
@@ -892,6 +898,21 @@ mod tests {
             env.errors
         );
         assert_eq!(std::fs::read_to_string(&mp).unwrap(), old, "读失败不得重写清单");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn empty_all_targets_is_error_not_green() {
+        let root = cite_tmp("empty-all");
+        let env = run(&root, None, false, true, false, None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_INPUT" && e.message.contains("无目标文件")),
+            "{:?}",
+            env.errors
+        );
         let _ = std::fs::remove_dir_all(&root);
     }
 }

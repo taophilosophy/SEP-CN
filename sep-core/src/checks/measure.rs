@@ -2,7 +2,7 @@
 //! 机检做形态与白名单，人审判换算与语境；`--init` 写 `state/axis/<slug>.measure.json`。
 
 use crate::axis;
-use crate::{Diagnostic, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -460,6 +460,29 @@ fn gate(root: &Path, slug: &str) -> Vec<String> {
 }
 
 pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, out: Option<&str>) -> Envelope {
+    if let Some(paths) = paths {
+        let missing: Vec<String> = paths
+            .iter()
+            .filter(|p| {
+                let path = Path::new(p.as_str());
+                let full = if path.is_absolute() {
+                    path.to_path_buf()
+                } else {
+                    root.join(path)
+                };
+                !full.is_file()
+            })
+            .cloned()
+            .collect();
+        if !missing.is_empty() {
+            return Envelope::new("audit.measure", EXIT_INPUT_MISSING).with_errors(
+                missing
+                    .into_iter()
+                    .map(|p| Diagnostic::error("E_READ", format!("读取失败：{p}")))
+                    .collect(),
+            );
+        }
+    }
     let targets = axis::target_paths(root, paths);
     if targets.is_empty() && paths.is_some() {
         return Envelope::new("audit.measure", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
@@ -532,23 +555,35 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
         files,
         problems: problems.clone(),
     };
+    let mut out_error: Option<String> = None;
+    if let Some(out) = out {
+        let path = root.join(out);
+        match serde_json::to_string_pretty(&report) {
+            Ok(text) => {
+                if let Err(err) = write_atomic(&path, &(text + "\n")) {
+                    out_error = Some(format!("--out 写入失败：{err}"));
+                }
+            }
+            Err(err) => out_error = Some(format!("--out 序列化失败：{err}")),
+        }
+    }
     let fp_errors = fp_list.error_diagnostics();
     let gate_failed = gate_flag && !problems.is_empty();
     let init_failed = !init_errors.is_empty();
-    let exit = if !fp_errors.is_empty() || gate_failed || init_failed {
+    let exit = if out_error.is_some() {
+        EXIT_DATA_ERROR
+    } else if !fp_errors.is_empty() || gate_failed || init_failed {
         EXIT_VIOLATION
     } else {
         EXIT_OK
     };
-    if let Some(out) = out
-        && let Ok(text) = serde_json::to_string_pretty(&report)
-    {
-        let _ = fs::write(root.join(out), text + "\n");
-    }
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);
     let mut envelope = Envelope::new("audit.measure", exit).with_data(payload);
     let mut diagnostics = fp_errors;
+    if let Some(err) = out_error {
+        diagnostics.push(Diagnostic::error("E_WRITE", err));
+    }
     if gate_failed {
         diagnostics.push(Diagnostic::error("E_MEASURE", format!("{} 项未处置", problems.len())));
     }
@@ -841,6 +876,57 @@ mod tests {
             .filter(|n| n.contains(".tmp"))
             .collect();
         assert!(leftovers.is_empty(), "{leftovers:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn measure_explicit_missing_path_is_error_not_silently_skipped() {
+        let root = temp_root("partial-missing");
+        fs::create_dir_all(root.join("zh/m")).expect("zh dir");
+        fs::write(root.join("zh/m/test.md"), "## 1. 节\n\n距离 5 km。\n").expect("write zh");
+        write_list(&root, "");
+        let paths = ["zh/m/test.md".to_string(), "zh/m/nope.md".to_string()];
+        let env = run(&root, Some(&paths[..]), false, false, None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_READ" && e.message.contains("zh/m/nope.md")),
+            "{:?}",
+            env.errors
+        );
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn measure_out_write_is_atomic_and_reports_failure() {
+        let root = temp_root("out");
+        fs::create_dir_all(root.join("zh/m")).expect("zh dir");
+        fs::write(root.join("zh/m/test.md"), "## 1. 节\n\n距离 5 km。\n").expect("write zh");
+        write_list(&root, "");
+        let paths = ["zh/m/test.md".to_string()];
+        fs::write(root.join("blocked"), "file blocks dir").expect("blocker");
+        let env = run(&root, Some(&paths[..]), false, false, Some("blocked/report.json"));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_WRITE" && e.message.contains("--out")),
+            "{:?}",
+            env.errors
+        );
+        fs::remove_file(root.join("blocked")).unwrap();
+        let env = run(&root, Some(&paths[..]), false, false, Some("blocked/report.json"));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let text = fs::read_to_string(root.join("blocked/report.json")).expect("out report");
+        assert!(text.contains("\"schema\": \"measure-audit/v1\""), "{text}");
+        assert!(
+            fs::read_dir(root.join("blocked"))
+                .expect("list out")
+                .filter_map(Result::ok)
+                .all(|e| !e.file_name().to_string_lossy().contains(".tmp")),
+            "残留临时文件"
+        );
         let _ = fs::remove_dir_all(&root);
     }
 }

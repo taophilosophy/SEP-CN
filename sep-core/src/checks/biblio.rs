@@ -5,7 +5,7 @@
 //! 纯分析工具，不做门禁；输出 JSON。
 
 use crate::html_entities::unescape;
-use crate::{EXIT_INPUT_MISSING, EXIT_OK, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::HashMap;
@@ -96,9 +96,10 @@ fn canon_heading(text: &str) -> Option<&'static str> {
         .map(|(_, v)| *v)
 }
 
-fn analyze_slug(root: &Path, slug: &str) -> Option<Value> {
+fn analyze_slug(root: &Path, slug: &str) -> Result<Value, (i32, String)> {
     let p = root.join("html").join(slug).join("index.html");
-    let raw = std::fs::read_to_string(p).ok()?;
+    let raw =
+        std::fs::read_to_string(p).map_err(|e| (EXIT_INPUT_MISSING, format!("html/{slug}/index.html 不可读：{e}")))?;
     let html = unescape(&raw);
     let heads: Vec<(usize, String)> = H2_RE
         .captures_iter(&html)
@@ -129,46 +130,69 @@ fn analyze_slug(root: &Path, slug: &str) -> Option<Value> {
         }));
     }
     if sections.is_empty() {
-        return None;
+        return Err((EXIT_DATA_ERROR, format!("html/{slug}/index.html 未发现正典文献节标题")));
     }
-    Some(json!({"slug": slug, "sections": sections}))
+    Ok(json!({"slug": slug, "sections": sections}))
+}
+
+/// 读 `baseline/entries.json` 的 slug 清单（`--all` 的输入事实源；缺失／坏 JSON 即硬错）。
+fn load_baseline_slugs(root: &Path) -> Result<Vec<String>, (i32, String)> {
+    let path = root.join("baseline/entries.json");
+    let text = std::fs::read_to_string(&path)
+        .map_err(|e| (EXIT_INPUT_MISSING, format!("baseline/entries.json 不可读：{e}")))?;
+    let v: Value =
+        serde_json::from_str(&text).map_err(|e| (EXIT_DATA_ERROR, format!("baseline/entries.json 非法 JSON：{e}")))?;
+    let arr = v
+        .get("entries")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| (EXIT_DATA_ERROR, "baseline/entries.json 缺 entries 数组".to_string()))?;
+    Ok(arr
+        .iter()
+        .filter_map(|r| r.get("slug").and_then(|s| s.as_str()).map(str::to_string))
+        .collect())
 }
 
 pub fn run(root: &Path, slugs: &[String], all: bool) -> Envelope {
-    let entries_text = std::fs::read_to_string(root.join("baseline/entries.json"));
-    let base_slugs: Vec<String> = entries_text
-        .as_deref()
-        .ok()
-        .and_then(|t| serde_json::from_str::<Value>(t).ok())
-        .and_then(|v| {
-            let arr = v.get("entries")?.as_array()?;
-            Some(
-                arr.iter()
-                    .filter_map(|r| r.get("slug").and_then(|s| s.as_str()).map(str::to_string))
-                    .collect::<Vec<String>>(),
-            )
-        })
-        .unwrap_or_default();
     let targets: Vec<String> = if !slugs.is_empty() {
         slugs.to_vec()
     } else if all {
-        base_slugs
+        match load_baseline_slugs(root) {
+            Ok(v) => v,
+            Err((code, msg)) => {
+                return Envelope::new("audit.biblio", code).with_errors(vec![Diagnostic::error("E_BASELINE", msg)]);
+            }
+        }
     } else {
-        return Envelope::new("audit.biblio", EXIT_INPUT_MISSING).with_errors(vec![crate::Diagnostic::error(
+        return Envelope::new("audit.biblio", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
             "E_INPUT_MISSING",
             "用法：sep audit biblio <slug>... | --all",
         )]);
     };
     let mut flagged = Vec::new();
-    let errors: Vec<Value> = Vec::new();
+    let mut errors: Vec<Value> = Vec::new();
+    let mut skipped = 0usize;
+    let mut exit_code = EXIT_OK;
     let mut total_items = 0usize;
     let mut domain_order: Vec<String> = Vec::new();
     let mut domain_counts: HashMap<String, usize> = HashMap::new();
     for slug in &targets {
-        let Some(r) = analyze_slug(root, slug) else {
-            continue;
+        let r = match analyze_slug(root, slug) {
+            Ok(r) => r,
+            Err((code, msg)) => {
+                errors.push(json!({"slug": slug, "error": msg}));
+                skipped += 1;
+                if code == EXIT_DATA_ERROR || exit_code == EXIT_OK {
+                    exit_code = code;
+                }
+                continue;
+            }
         };
         let Some(sections) = r.get("sections").and_then(|v| v.as_array()) else {
+            errors.push(json!({"slug": slug, "error": "内部分析结果缺 sections 数组"}));
+            skipped += 1;
+            if exit_code == EXIT_OK {
+                exit_code = EXIT_DATA_ERROR;
+            }
             continue;
         };
         let mut any_flagged = false;
@@ -201,15 +225,34 @@ pub fn run(root: &Path, slugs: &[String], all: bool) -> Envelope {
     domain_items.sort_by_key(|x| std::cmp::Reverse(x.1));
     domain_items.truncate(12);
     let top: serde_json::Map<String, Value> = domain_items.into_iter().map(|(k, v)| (k, json!(v))).collect();
-    Envelope::new("audit.biblio", EXIT_OK).with_data(json!({
+    let audited = targets.len() - skipped;
+    let mut env = Envelope::new("audit.biblio", exit_code).with_data(json!({
         "ran_at": crate::checks::en_source::utc_now_iso(),
-        "audited": targets.len(),
+        "audited": audited,
+        "skipped": skipped,
         "total_items": total_items,
         "flagged_entries": flagged.len(),
         "top_link_domains": Value::Object(top),
         "flagged": flagged,
-        "errors": errors,
-    }))
+        "errors": errors.clone(),
+    }));
+    if !errors.is_empty() {
+        let diags: Vec<Diagnostic> = errors
+            .iter()
+            .map(|e| {
+                Diagnostic::error(
+                    "E_BIBLIO",
+                    format!(
+                        "{}：{}",
+                        e["slug"].as_str().unwrap_or("?"),
+                        e["error"].as_str().unwrap_or("")
+                    ),
+                )
+            })
+            .collect();
+        env = env.with_errors(diags);
+    }
+    env
 }
 
 #[cfg(test)]
@@ -327,10 +370,13 @@ mod tests {
         assert_eq!(secs[1]["heading"], "Secondary Literature");
         assert_eq!(secs[1]["likely_chinese"], false);
         // 缺文件 / 无正典标题
-        assert!(analyze_slug(&root, "ghost").is_none());
+        let missing = analyze_slug(&root, "ghost").expect_err("缺 html 件应报错");
+        assert_eq!(missing.0, EXIT_INPUT_MISSING, "{missing:?}");
         std::fs::create_dir_all(root.join("html/empty")).unwrap();
         std::fs::write(root.join("html/empty/index.html"), "<h2>Intro</h2>").unwrap();
-        assert!(analyze_slug(&root, "empty").is_none());
+        let empty = analyze_slug(&root, "empty").expect_err("无正典标题应报错");
+        assert_eq!(empty.0, EXIT_DATA_ERROR, "{empty:?}");
+        assert!(empty.1.contains("正典文献节"), "{empty:?}");
         std::fs::remove_dir_all(&root).ok();
     }
 
@@ -366,20 +412,68 @@ mod tests {
             &["alpha".to_string(), "beta".to_string(), "ghost".to_string()],
             false,
         );
-        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
         let data = &env.data;
-        assert_eq!(data["audited"], 3);
+        assert_eq!(data["audited"], 2);
+        assert_eq!(data["skipped"], 1);
         assert_eq!(data["total_items"], 3);
         assert_eq!(data["flagged_entries"], 1);
         assert_eq!(data["top_link_domains"]["doi.org"], 2);
         assert_eq!(data["flagged"][0]["slug"], "alpha");
+        assert_eq!(data["errors"].as_array().map(Vec::len), Some(1));
+        assert_eq!(data["errors"][0]["slug"], "ghost");
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("ghost")),
+            "{:?}",
+            env.errors
+        );
         // --all 走 baseline 清单
         let env = run(&root, &[], true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["audited"], 2);
+        assert_eq!(env.data["skipped"], 0);
         assert_eq!(env.data["flagged_entries"], 1);
         // 无 slug 且非 all → 用法错误
         let env = run(&root, &[], false);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_reports_missing_baseline_and_bad_json() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-biblio-base-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        // --all 缺 baseline/entries.json：硬错 EXIT_INPUT_MISSING，不得 audited=0 假绿。
+        let env = run(&root, &[], true);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        assert_eq!(env.errors[0].code, "E_BASELINE");
+        assert!(env.errors[0].message.contains("entries.json"), "{:?}", env.errors);
+        // 非法 JSON：EXIT_DATA_ERROR。
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(root.join("baseline/entries.json"), "{not json").unwrap();
+        let env = run(&root, &[], true);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert_eq!(env.errors[0].code, "E_BASELINE");
+        // 显式 slug 缺件 / 无正典节：逐条记入 errors，audited 不计入，退出码非 0。
+        std::fs::create_dir_all(root.join("html/empty")).unwrap();
+        std::fs::write(root.join("html/empty/index.html"), "<h2>Intro</h2>").unwrap();
+        let env = run(&root, &["ghost".to_string(), "empty".to_string()], false);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR);
+        assert_eq!(env.data["audited"], 0);
+        assert_eq!(env.data["skipped"], 2);
+        let errs = env.data["errors"].as_array().expect("errors");
+        assert_eq!(errs.len(), 2);
+        assert_eq!(errs[0]["slug"], "ghost");
+        assert_eq!(errs[1]["slug"], "empty");
+        assert!(errs[1]["error"].as_str().is_some_and(|s| s.contains("正典文献节")));
         std::fs::remove_dir_all(&root).ok();
     }
 }

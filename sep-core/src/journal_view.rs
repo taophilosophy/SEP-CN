@@ -23,22 +23,23 @@ fn walk_ndjson(dir: &Path, out: &mut Vec<PathBuf>) {
     }
 }
 
-fn fold_pass(path: &Path, reg: &Registry) -> BTreeSet<String> {
+fn fold_pass(path: &Path, reg: &Registry) -> Result<BTreeSet<String>, String> {
+    let text = std::fs::read_to_string(path).map_err(|e| format!("读取失败：{e}"))?;
     let mut done = BTreeSet::new();
-    let Ok(text) = std::fs::read_to_string(path) else {
-        return done;
-    };
-    for line in text.lines().map(str::trim).filter(|l| !l.is_empty()) {
-        let Ok(ev) = serde_json::from_str::<Value>(line) else {
-            break;
-        };
+    for (lineno, line) in text
+        .lines()
+        .enumerate()
+        .map(|(i, l)| (i + 1, l.trim()))
+        .filter(|(_, l)| !l.is_empty())
+    {
+        let ev = serde_json::from_str::<Value>(line).map_err(|e| format!("第 {lineno} 行非法 JSON：{e}"))?;
         if ev["type"].as_str() == Some("pass")
             && let Some(n) = ev["node"].as_str()
         {
             done.insert(reg.try_identifier(n).unwrap_or_else(|| n.to_string()));
         }
     }
-    done
+    Ok(done)
 }
 
 fn str_set(v: Option<&Value>) -> BTreeSet<String> {
@@ -100,17 +101,25 @@ pub fn run(root: &Path) -> Envelope {
     let mut mand_ok = 0usize;
     let mut saturate = 0usize;
     let mut node_count: BTreeMap<String, usize> = BTreeMap::new();
+    let mut invalid_details: Vec<String> = Vec::new();
 
     for path in &files {
-        total += 1;
-        let done = fold_pass(path, &reg);
-        for n in &done {
-            *node_count.entry(n.clone()).or_default() += 1;
-        }
         let slug = path
             .file_stem()
             .map(|s| s.to_string_lossy().to_string())
             .unwrap_or_default();
+        // 与 progress 的 load_journal 同口径：坏行即整份文件排除，不保留半截 pass 集合。
+        let done = match fold_pass(path, &reg) {
+            Ok(done) => done,
+            Err(err) => {
+                invalid_details.push(format!("{slug}: {err}"));
+                continue;
+            }
+        };
+        total += 1;
+        for n in &done {
+            *node_count.entry(n.clone()).or_default() += 1;
+        }
         if core.is_subset(&done) {
             core_done.push(slug.clone());
         }
@@ -123,14 +132,25 @@ pub fn run(root: &Path) -> Envelope {
     }
     core_done.sort();
 
-    Envelope::new("journal.view", EXIT_OK).with_data(json!({
+    let invalid_files = invalid_details.len();
+    let warnings: Vec<Diagnostic> = invalid_details
+        .iter()
+        .map(|m| Diagnostic::warn("E_JOURNAL_INVALID", format!("journal 文件整份排除：{m}")))
+        .collect();
+    let mut envelope = Envelope::new("journal.view", EXIT_OK).with_data(json!({
         "total": total,
         "core_done": core_done.len(),
         "mandatory_ok": mand_ok,
         "saturate": saturate,
         "node_count": node_count,
         "core_done_slugs": core_done,
-    }))
+        "invalid_files": invalid_files,
+        "invalid_details": invalid_details,
+    }));
+    if !warnings.is_empty() {
+        envelope = envelope.with_warnings(warnings);
+    }
+    envelope
 }
 
 #[cfg(test)]
@@ -195,6 +215,38 @@ mod tests {
         std::fs::remove_file(root.join("rules").join("pipeline.json")).unwrap();
         let env = run(&root);
         assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn invalid_json_line_excludes_whole_file_and_reports_counts() {
+        // D-26 回归：坏行后曾 break，前半段 pass 仍计入且无任何错误；现按 progress 整份排除并出诊断。
+        let root = setup("badline");
+        std::fs::write(
+            root.join("journal").join("a").join("b.ndjson"),
+            "{\"type\":\"pass\",\"node\":\"tr-02\"}\n{not json\n{\"type\":\"pass\",\"node\":\"tr-03\"}\n",
+        )
+        .unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["total"], 1, "坏文件不计入有效总数：{}", env.data);
+        assert_eq!(env.data["invalid_files"], 1);
+        assert_eq!(
+            env.data["node_count"]["tr-02"], 1,
+            "坏行前的 pass 不得计入：{}",
+            env.data
+        );
+        let details = env.data["invalid_details"].as_array().expect("invalid_details");
+        assert_eq!(details.len(), 1);
+        assert!(
+            details[0].as_str().unwrap_or("").contains("b: 第 2 行非法 JSON"),
+            "{details:?}"
+        );
+        assert!(
+            env.warnings.iter().any(|w| w.message.contains("第 2 行非法 JSON")),
+            "{:?}",
+            env.warnings
+        );
         std::fs::remove_dir_all(&root).ok();
     }
 }

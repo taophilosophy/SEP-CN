@@ -312,12 +312,13 @@ pub fn report(root: &Path) -> crate::Envelope {
                 "path": path,
                 "disposition": "REMOVE/RENAME 候选（上游同题歧义，标题反查无法定案，需逐行人工裁定）",
             }));
+        } else {
+            remove.push(json!({
+                "line": idx + 1,
+                "path": path,
+                "disposition": "REMOVE/RENAME 候选（上游无对应；若字母目录中有同义 ADD 则为改名对）",
+            }));
         }
-        remove.push(json!({
-            "line": idx + 1,
-            "path": path,
-            "disposition": "REMOVE/RENAME 候选（上游无对应；若字母目录中有同义 ADD 则为改名对）",
-        }));
     }
     let verdict_path = root
         .join("specs")
@@ -1514,6 +1515,43 @@ mod tests {
             .filter(|n| n.contains(".tmp"))
             .collect();
         assert!(leftovers.is_empty(), "{leftovers:?}");
+        fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn report_registers_ambiguous_remove_candidate_once_per_line() {
+        let root = unique("report-ambig");
+        write(
+            &root,
+            "baseline/catalog.json",
+            &json!({"items": [
+                {"slug": "foo-a", "title": "Foo"},
+                {"slug": "foo-b", "title": "Foo"}
+            ]})
+            .to_string(),
+        );
+        write(&root, "zh/SUMMARY.md", "* [Foo](c/shared.md)\n* [Bar](c/bar.md)\n");
+        let env = report(&root);
+        assert_eq!(env.exit_code, crate::EXIT_OK, "{:?}", env.errors);
+        let doc: Value = serde_json::from_str(
+            &fs::read_to_string(root.join("specs/001-sep-sync-pipeline/catalog-verdict.json")).unwrap(),
+        )
+        .unwrap();
+        let remove = doc["remove"].as_array().expect("remove");
+        let line1: Vec<&Value> = remove.iter().filter(|r| r["line"] == 1).collect();
+        assert_eq!(line1.len(), 1, "歧义行每行只登记一条判定：{line1:?}");
+        assert!(
+            line1[0]["disposition"].as_str().unwrap_or("").contains("歧义"),
+            "{:?}",
+            line1[0]
+        );
+        let line2: Vec<&Value> = remove.iter().filter(|r| r["line"] == 2).collect();
+        assert_eq!(line2.len(), 1, "非歧义行仍登记通用候选：{line2:?}");
+        assert!(
+            line2[0]["disposition"].as_str().unwrap_or("").contains("上游无对应"),
+            "{:?}",
+            line2[0]
+        );
         fs::remove_dir_all(&root).ok();
     }
 }

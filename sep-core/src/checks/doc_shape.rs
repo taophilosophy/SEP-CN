@@ -66,6 +66,78 @@ fn config_invalid(path: &Path, detail: impl Into<String>) -> Value {
     })
 }
 
+fn rel_problem(root: &Path, field: &str, rel: &str, problems: &mut Vec<String>) {
+    if rel.is_empty() {
+        return;
+    }
+    if Path::new(rel).is_absolute() || rel.split(['/', '\\']).any(|p| p == "..") {
+        problems.push(format!("{field}={rel} 越界"));
+    } else if !root.join(rel).exists() {
+        problems.push(format!("{field}={rel} 不存在"));
+    }
+}
+
+/// 按 `criteria_carrier` 的 kind 与路径解析承载体（ADR-0126：Python 面已清零，不再回退 tools/*.py）。
+fn carrier_problem(root: &Path, key: &str, spec: Option<&Value>) -> Option<String> {
+    let Some(spec) = spec else {
+        return Some(format!("判据 {key} 未在 criteria_carrier 登记承载体"));
+    };
+    let Some(obj) = spec.as_object() else {
+        return Some(format!("判据 {key} 的 criteria_carrier 登记应为对象"));
+    };
+    let s = |field: &str| obj.get(field).and_then(Value::as_str).unwrap_or("");
+    let kind = s("kind");
+    let mut problems: Vec<String> = Vec::new();
+    match kind {
+        "rust" => {
+            let path = s("path");
+            if path.is_empty() {
+                problems.push("rust 承载体缺 path".to_string());
+            } else {
+                rel_problem(root, "path", path, &mut problems);
+            }
+        }
+        "aggregate" => {
+            let carrier = s("carrier");
+            let workflow = s("workflow");
+            if carrier.is_empty() && workflow.is_empty() {
+                problems.push("aggregate 承载体缺 carrier/workflow".to_string());
+            }
+            rel_problem(root, "carrier", carrier, &mut problems);
+            rel_problem(root, "workflow", workflow, &mut problems);
+        }
+        "external" => {
+            let mut located = false;
+            for field in ["config", "workflow", "path"] {
+                let rel = s(field);
+                if !rel.is_empty() {
+                    located = true;
+                    rel_problem(root, field, rel, &mut problems);
+                }
+            }
+            if !located {
+                problems.push("external 承载体缺 config/workflow/path".to_string());
+            }
+        }
+        "axis" => {
+            let path = s("path");
+            let host = s("of");
+            if path.is_empty() && host.is_empty() {
+                problems.push("axis 承载体缺 path/of".to_string());
+            }
+            rel_problem(root, "path", path, &mut problems);
+        }
+        "manual" => {}
+        "" => problems.push("承载体登记缺 kind".to_string()),
+        other => problems.push(format!("未知承载体 kind={other}")),
+    }
+    if problems.is_empty() {
+        None
+    } else {
+        Some(format!("判据 {key} 承载体不可解析：{}", problems.join("；")))
+    }
+}
+
 fn check_rule_scope(root: &Path) -> Vec<Value> {
     let mut issues = Vec::new();
     let rules = root.join("rules");
@@ -122,7 +194,7 @@ fn check_rule_scope(root: &Path) -> Vec<Value> {
         return issues;
     };
     let owner: BTreeMap<String, Value> = owner_map.iter().map(|(k, v)| (k.clone(), v.clone())).collect();
-    let carrier: BTreeSet<String> = carrier_map.keys().cloned().collect();
+    let carrier: BTreeMap<String, Value> = carrier_map.iter().map(|(k, v)| (k.clone(), v.clone())).collect();
     let mut used: BTreeSet<String> = BTreeSet::new();
     for node in nodes {
         let Some(node) = node.as_object() else {
@@ -163,14 +235,11 @@ fn check_rule_scope(root: &Path) -> Vec<Value> {
                 "detail": format!("criteria_owner 键 {key} 无节点引用"),
             }));
         }
-        if carrier.contains(key) {
-            continue;
-        }
-        if !root.join("tools").join(format!("{key}.py")).is_file() {
+        if let Some(detail) = carrier_problem(root, key, carrier.get(key)) {
             issues.push(json!({
                 "path": pj.to_string_lossy(),
                 "rule": "carrier-missing",
-                "detail": format!("判据 {key} 无承载体 tools/{key}.py 且不在 criteria_carrier"),
+                "detail": detail,
             }));
         }
     }
@@ -256,7 +325,7 @@ mod tests {
             &root.join("rules/09-test.md"),
             if hand_scope { "applies_to: x\n" } else { "# 规则\n" },
         );
-        put(&root.join("tools/check_a.py"), "# tool\n");
+        put(&root.join("sep-core/src/checks/check_a.rs"), "// carrier\n");
         let crit = serde_json::to_string(criteria).unwrap();
         put(
             &root.join("rules/pipeline.json"),
@@ -269,21 +338,39 @@ mod tests {
 
     #[test]
     fn rule_scope_clean_ok() {
-        let root = scope_root("scope-clean", false, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        let root = scope_root(
+            "scope-clean",
+            false,
+            &["check_a"],
+            r#"{"check_a":["n1"]}"#,
+            r#"{"check_a":{"kind":"rust","path":"sep-core/src/checks/check_a.rs"}}"#,
+        );
         assert!(check_rule_scope(&root).is_empty(), "{:?}", check_rule_scope(&root));
         let _ = std::fs::remove_dir_all(&root);
     }
 
     #[test]
     fn rule_scope_hand_scope_rejected() {
-        let root = scope_root("scope-hand", true, &["check_a"], r#"{"check_a":["n1"]}"#, "{}");
+        let root = scope_root(
+            "scope-hand",
+            true,
+            &["check_a"],
+            r#"{"check_a":["n1"]}"#,
+            r#"{"check_a":{"kind":"rust","path":"sep-core/src/checks/check_a.rs"}}"#,
+        );
         assert!(rules(&check_rule_scope(&root)).contains(&"hand-scope".to_string()));
         let _ = std::fs::remove_dir_all(&root);
     }
 
     #[test]
     fn rule_scope_owner_missing_rejected() {
-        let root = scope_root("scope-owner", false, &["check_a"], "{}", "{}");
+        let root = scope_root(
+            "scope-owner",
+            false,
+            &["check_a"],
+            "{}",
+            r#"{"check_a":{"kind":"rust","path":"sep-core/src/checks/check_a.rs"}}"#,
+        );
         assert!(rules(&check_rule_scope(&root)).contains(&"owner-missing".to_string()));
         let _ = std::fs::remove_dir_all(&root);
     }
@@ -291,7 +378,55 @@ mod tests {
     #[test]
     fn rule_scope_carrier_missing_rejected() {
         let root = scope_root("scope-carrier", false, &["check_b"], r#"{"check_b":["n1"]}"#, "{}");
-        assert!(rules(&check_rule_scope(&root)).contains(&"carrier-missing".to_string()));
+        let issues = check_rule_scope(&root);
+        assert!(rules(&issues).contains(&"carrier-missing".to_string()));
+        let detail = issues
+            .iter()
+            .find(|i| i["rule"] == "carrier-missing")
+            .and_then(|i| i["detail"].as_str())
+            .unwrap_or("");
+        assert!(detail.contains("criteria_carrier"), "{detail}");
+        assert!(!detail.contains(".py") && !detail.contains("tools/"), "{detail}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_carrier_rust_path_missing_rejected() {
+        let root = scope_root(
+            "scope-rust-missing",
+            false,
+            &["check_a"],
+            r#"{"check_a":["n1"]}"#,
+            r#"{"check_a":{"kind":"rust","path":"sep-core/src/checks/missing.rs"}}"#,
+        );
+        let issues = check_rule_scope(&root);
+        assert!(rules(&issues).contains(&"carrier-missing".to_string()), "{issues:?}");
+        let detail = issues
+            .iter()
+            .find(|i| i["rule"] == "carrier-missing")
+            .and_then(|i| i["detail"].as_str())
+            .unwrap_or("");
+        assert!(detail.contains("missing.rs"), "{detail}");
+        assert!(!detail.contains(".py") && !detail.contains("tools/"), "{detail}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_carrier_rust_path_traversal_rejected() {
+        let root = scope_root(
+            "scope-rust-escape",
+            false,
+            &["check_a"],
+            r#"{"check_a":["n1"]}"#,
+            r#"{"check_a":{"kind":"rust","path":"../Cargo.toml"}}"#,
+        );
+        let issues = check_rule_scope(&root);
+        let detail = issues
+            .iter()
+            .find(|i| i["rule"] == "carrier-missing")
+            .and_then(|i| i["detail"].as_str())
+            .unwrap_or("");
+        assert!(detail.contains("越界"), "{detail}");
         let _ = std::fs::remove_dir_all(&root);
     }
 
@@ -302,7 +437,31 @@ mod tests {
             false,
             &["ext"],
             r#"{"ext":["n1"]}"#,
-            r#"{"ext":{"kind":"external"}}"#,
+            r#"{"ext":{"kind":"external","workflow":".github/workflows/x.yml"}}"#,
+        );
+        put(&root.join(".github/workflows/x.yml"), "name: x\n");
+        assert!(check_rule_scope(&root).is_empty(), "{:?}", check_rule_scope(&root));
+        let _ = std::fs::remove_dir_all(&root);
+
+        let root = scope_root(
+            "scope-external-missing",
+            false,
+            &["ext"],
+            r#"{"ext":["n1"]}"#,
+            r#"{"ext":{"kind":"external","workflow":".github/workflows/none.yml"}}"#,
+        );
+        assert!(rules(&check_rule_scope(&root)).contains(&"carrier-missing".to_string()));
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn rule_scope_manual_carrier_ok() {
+        let root = scope_root(
+            "scope-manual",
+            false,
+            &["ext"],
+            r#"{"ext":["n1"]}"#,
+            r#"{"ext":{"kind":"manual"}}"#,
         );
         assert!(check_rule_scope(&root).is_empty(), "{:?}", check_rule_scope(&root));
         let _ = std::fs::remove_dir_all(&root);
@@ -315,7 +474,7 @@ mod tests {
             false,
             &["check_a"],
             r#"{"check_a":["n1"],"check_c":["n9"]}"#,
-            "{}",
+            r#"{"check_a":{"kind":"rust","path":"sep-core/src/checks/check_a.rs"},"check_c":{"kind":"manual"}}"#,
         );
         assert!(rules(&check_rule_scope(&root)).contains(&"orphan-owner".to_string()));
         let _ = std::fs::remove_dir_all(&root);

@@ -1,0 +1,10 @@
+id	scope	file	line	category	severity	status	evidence	recommendation
+D-22	D	sep-core/src/campaign.rs	92	非原子写盘	low	CONFIRMED_DEFECT	save_ledger 直接 fs::write 覆盖 specs/005-translation-campaign/ledger.json（86-93 行），崩溃或磁盘满会留下截断 JSON，后续 load_ledger 全部报错。触发：写账本过程中断电。	临时文件写入后 rename，并保留上一版或读回校验。
+D-23	D	sep-core/src/campaign.rs	385	输入校验	low	CONFIRMED_DEFECT	Advance 不校验 batch 是否匹配 BATCH_RE（385-424 行，Claim 在 312 行与 Slugs 在 467 行有校验），任意字符串都会通过 batches.entry 插入新批次对象并写账本；Release 同样不做校验（364 行）。触发：sep campaign advance bogus fetch 会在 ledger 中永久留下 bogus 批次。	Advance／Release 与 Claim 一致先校验 BATCH_RE，非法返回退出码 2。
+D-33	D	sep-core/src/campaign.rs	162	静默兜底/计数失真	low	CONFIRMED_DEFECT	batch_counts 读取 tasks/<letter>/<slug>.json 时对读失败与解析失败静默跳过（159-166 行），done 计数偏小且无告警。触发：任务 JSON 损坏时 status 报告该批次未完成。	批次计数读取异常应累计到 warnings/errors 并显式返回，至少区分不存在与损坏。
+B-13	B	sep-core/src/checks/mulu.rs	39-45,97-100	路径穿越	low	CONFIRMED_DEFECT	summary_key 仅剥一次 ../，链接 ../../x.md 得到 key ../x.md，root.join(&key).is_file() 越出仓库根（只读存在性检查）。	规范化路径并拒绝越界。
+B-19	B	sep-core/src/checks/prose.rs	207-210	静默兜底	low	CONFIRMED_DEFECT	check_file 中 let Some(text) = crate::axis::read_doc(path) else { return Vec::new(); };，is_file 通过但读取失败时静默无问题。	读失败显式诊断。
+B-56	B	sep-core/src/checks/tables_images.rs	459-468	非原子写盘	low	CONFIRMED_DEFECT	run 用 let _ = std::fs::write(&path, ...) 写 state/tables-images-report.json，忽略错误且非原子。	原子写并传播错误。
+B-57	B	sep-core/src/checks/tables_images.rs	274-302,436	校验器假绿	low	CONFIRMED_DEFECT	iter_zh 对 zh 目录缺失/读取失败返回空列表，files 为空 → issues 为空 → EXIT_OK。	目录缺失报错。
+C-46	C	sep-core/src/drift_scan.rs	203-204	抓取失败显式化	low	CONFIRMED_DEFECT	ok = total==0 || (unchanged+changed+soft404+http_404+http_error)>0；failure 计数未纳入，只要一件成功其余全 failure 仍 EXIT_OK；total==0 空集也放行。	failure>0 置非零；total==0 按范围显式报错。
+C-45	C	sep-core/src/merkle.rs	266-275,291-295	路径穿越／静默兜底	low	CONFIRMED_DEFECT	verify 对 manifest.files[].path 直接 root.join(p) 读取，不拒绝 .. 或绝对路径（可读仓库外文件并参与比对）；form 未知取值走 _ => set_root，非 tree/flat 任意字符串静默当 set 校验。	拒绝绝对与 .. 路径；form 白名单校验，未知即 E_FORM。

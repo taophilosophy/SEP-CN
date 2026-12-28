@@ -75,6 +75,10 @@ impl Registry {
 }
 
 pub fn journal_path(root: &Path, slug: &str) -> PathBuf {
+    // 非法 slug 不得参与路径拼接（防 ../ 穿越）；入口 read_events／append_event 另硬拒绝。
+    if !crate::slug::is_valid(slug) {
+        return root.join("journal").join(".invalid");
+    }
     let letter = slug
         .chars()
         .next()
@@ -83,37 +87,62 @@ pub fn journal_path(root: &Path, slug: &str) -> PathBuf {
     root.join("journal").join(letter).join(format!("{slug}.ndjson"))
 }
 
-/// 读一个条目的全部事件（无文件返回空列表；坏行报错）。
-pub fn read_events(root: &Path, slug: &str) -> Result<Vec<Value>, String> {
-    let path = journal_path(root, slug);
-    let text = match std::fs::read_to_string(&path) {
-        Ok(t) => t,
-        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(Vec::new()),
-        Err(e) => return Err(format!("{}: {e}", path.display())),
-    };
+fn safe_journal_path(root: &Path, slug: &str) -> Result<PathBuf, String> {
+    if !crate::slug::is_valid(slug) {
+        return Err(format!("非法 slug：{slug:?}（须非空且仅含 ASCII 字母数字、-、_）"));
+    }
+    Ok(journal_path(root, slug))
+}
+
+/// 读文件为文本；NotFound 视为空日志，其余读取失败显式返回错误。
+fn read_journal_text(path: &Path) -> Result<String, String> {
+    match std::fs::read_to_string(path) {
+        Ok(t) => Ok(t),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(String::new()),
+        Err(e) => Err(format!("{}: {e}", path.display())),
+    }
+}
+
+/// 逐行解析事件；坏行带行号报错，不静默跳过。
+fn parse_events(path: &Path, text: &str) -> Result<Vec<Value>, String> {
     let mut out = Vec::new();
-    for line in text.lines().map(str::trim).filter(|l| !l.is_empty()) {
-        let v: Value = serde_json::from_str(line).map_err(|e| format!("{}: {e}", path.display()))?;
+    for (idx, raw) in text.lines().enumerate() {
+        let line = raw.trim();
+        if line.is_empty() {
+            continue;
+        }
+        let v: Value =
+            serde_json::from_str(line).map_err(|e| format!("{}: 第 {} 行非法 JSON: {e}", path.display(), idx + 1))?;
         out.push(v);
     }
     Ok(out)
 }
 
-/// 只追加一个事件（seq 自动递增；写后读回校验）。
+/// 读一个条目的全部事件（无文件返回空列表；坏行报错）。
+pub fn read_events(root: &Path, slug: &str) -> Result<Vec<Value>, String> {
+    let path = safe_journal_path(root, slug)?;
+    let text = read_journal_text(&path)?;
+    parse_events(&path, &text)
+}
+
+/// 只追加一个事件（seq 自动递增；写后全量读回校验）。
 pub fn append_event(root: &Path, slug: &str, mut event: Value) -> Result<Value, String> {
-    let path = journal_path(root, slug);
+    let path = safe_journal_path(root, slug)?;
     if let Some(parent) = path.parent() {
         std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
     }
-    let existing = std::fs::read_to_string(&path).unwrap_or_default();
-    let max_seq = existing
-        .lines()
-        .map(str::trim)
-        .filter(|l| !l.is_empty())
-        .filter_map(|l| serde_json::from_str::<Value>(l).ok())
-        .filter_map(|v| v["seq"].as_u64())
-        .max()
-        .unwrap_or(0);
+    let existing = read_journal_text(&path)?;
+    if !existing.is_empty() && !existing.ends_with('\n') {
+        return Err(format!("{}: 既有日志末行缺换行，拒绝追加", path.display()));
+    }
+    let parsed = parse_events(&path, &existing)?;
+    let mut max_seq = 0u64;
+    for (idx, v) in parsed.iter().enumerate() {
+        let Some(seq) = v.get("seq").and_then(Value::as_u64) else {
+            return Err(format!("{}: 第 {} 条事件缺合法 seq", path.display(), idx + 1));
+        };
+        max_seq = max_seq.max(seq);
+    }
     if event.get("seq").is_none() {
         event["seq"] = json!(max_seq + 1);
     }
@@ -127,7 +156,7 @@ pub fn append_event(root: &Path, slug: &str, mut event: Value) -> Result<Value, 
         .and_then(|()| f.sync_all())
         .map_err(|e| format!("{}: {e}", path.display()))?;
     let after = std::fs::read_to_string(&path).map_err(|e| format!("{}: {e}", path.display()))?;
-    if !after.ends_with(&line) {
+    if after != format!("{existing}{line}") {
         return Err(format!("{}: 追加后读回校验失败", path.display()));
     }
     Ok(event)
@@ -358,5 +387,57 @@ mod tests {
                 .unwrap_or_else(|| panic!("{spelling} 应可解析"));
             assert!(r.node_to_state.contains_key(&id), "{spelling} → {id} 无状态");
         }
+    }
+
+    #[test]
+    fn journal_entries_reject_path_traversal_slugs() {
+        let root = setup("traversal");
+        for bad in ["../../../x", "a/../../x", "../evil", "a/b", "..", "a.b"] {
+            assert!(read_events(&root, bad).is_err(), "{bad:?} 应被 read_events 拒绝");
+            assert!(
+                append_event(&root, bad, json!({"type": "pass"})).is_err(),
+                "{bad:?} 应被 append_event 拒绝"
+            );
+            let p = journal_path(&root, bad);
+            assert!(
+                p.starts_with(root.join("journal")),
+                "{bad:?} 的路径不得越出 journal/：{}",
+                p.display()
+            );
+        }
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn append_event_rejects_corrupt_history_without_appending() {
+        let root = setup("corrupt");
+        let path = journal_path(&root, "a");
+        std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+        let bad = "not-json\n";
+        std::fs::write(&path, bad).unwrap();
+        let err = append_event(&root, "a", json!({"type": "pass"})).expect_err("坏行须报错");
+        assert!(err.contains("第 1 行非法 JSON"), "{err}");
+        assert_eq!(std::fs::read_to_string(&path).unwrap(), bad, "坏日志不得被追加改写");
+
+        // 合法 JSON 但缺 seq：同样不得把新事件重置为 1。
+        let missing_seq = "{\"type\":\"lock\"}\n";
+        std::fs::write(&path, missing_seq).unwrap();
+        let err = append_event(&root, "a", json!({"type": "pass"})).expect_err("缺 seq 须报错");
+        assert!(err.contains("seq"), "{err}");
+        assert_eq!(std::fs::read_to_string(&path).unwrap(), missing_seq);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn append_event_rejects_unreadable_history_instead_of_treating_as_empty() {
+        let root = setup("non-utf8");
+        let path = journal_path(&root, "a");
+        std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+        let bytes = [0xffu8, 0xfe, 0x00];
+        std::fs::write(&path, bytes).unwrap();
+        let err = append_event(&root, "a", json!({"type": "pass"})).expect_err("不可读历史须报错");
+        assert!(err.contains("a.ndjson"), "{err}");
+        assert_eq!(std::fs::read(&path).unwrap(), bytes.to_vec(), "读失败不得追加改写历史");
+        std::fs::remove_dir_all(&root).ok();
     }
 }

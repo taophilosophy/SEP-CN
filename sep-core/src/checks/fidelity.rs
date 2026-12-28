@@ -223,6 +223,14 @@ fn iter_entries(root: &Path, only: Option<&str>, letter: Option<&str>, limit: Op
     out
 }
 
+/// 摘要短显示：按字符截前 12 个，避免非 ASCII 基线值按字节切片落在字符中间 panic。
+fn short_sha(s: &str) -> &str {
+    match s.char_indices().nth(12) {
+        Some((i, _)) => &s[..i],
+        None => s,
+    }
+}
+
 fn check_pins(slug: &str, relpath: &Path, baseline: &HashMap<String, Value>) -> Vec<Issue> {
     let Some(rec) = baseline.get(slug) else {
         return vec![Issue {
@@ -251,8 +259,8 @@ fn check_pins(slug: &str, relpath: &Path, baseline: &HashMap<String, Value>) -> 
             rule: "md-hand-edited",
             detail: format!(
                 "md sha256 {} ≠ 登记 {}（产物被手改或未重转即改字）",
-                &got[..12.min(got.len())],
-                &md_sha[..12.min(md_sha.len())]
+                short_sha(&got),
+                short_sha(md_sha)
             ),
         });
     }
@@ -674,8 +682,8 @@ fn check_supplement_pins(entry: &EntryRef, root: &Path, baseline: &HashMap<Strin
             rule: "source-drift",
             detail: format!(
                 "html {base}.html sha256 {} ≠ 登记 {}（源变未重转）",
-                &got[..12.min(got.len())],
-                &src_sha[..12.min(src_sha.len())]
+                short_sha(&got),
+                short_sha(&src_sha)
             ),
         });
     }
@@ -785,8 +793,8 @@ fn check_entry(
                 rule: "source-drift",
                 detail: format!(
                     "html index.html sha256 {} ≠ 登记 {}（源变未重转）",
-                    &got[..12.min(got.len())],
-                    &src_sha[..12.min(src_sha.len())]
+                    short_sha(&got),
+                    short_sha(src_sha)
                 ),
             });
         }
@@ -809,7 +817,7 @@ fn check_entry(
             issues.push(Issue {
                 slug: entry.key.clone(),
                 rule: "text-stream-diff",
-                detail: format!("缺 {n_missing} 字母「{missing}」；多 {n_extra}「{extra}」；数字差 {dd:+}（软信号）"),
+                detail: format!("缺 {n_missing} 字母“{missing}”；多 {n_extra}“{extra}”；数字差 {dd:+}（软信号）"),
             });
         } else {
             issues.push(Issue {
@@ -1084,6 +1092,34 @@ mod tests {
                 env.errors
             );
         }
+    }
+
+    #[test]
+    fn non_ascii_baseline_sha_does_not_panic() {
+        // A-23 回归：基线 sha 若被填写为非 ASCII 串，定长字节切片会落在字符中间 panic。
+        let tmp = TempRoot::new("utf8-sha");
+        let root = &tmp.0;
+        let rel = root.join("en").join("t").join("pkg.md");
+        write_text(&rel, "# T\n");
+        let md_sha = "a中中中中";
+        let mut baseline = HashMap::new();
+        baseline.insert(
+            "pkg".to_string(),
+            json!({
+                "slug": "pkg",
+                "yuanwen": {"md": "en/t/pkg.md", "sha256": md_sha}
+            }),
+        );
+        let issues = check_pins("pkg", &rel, &baseline);
+        let hit = issues
+            .iter()
+            .find(|i| i.rule == "md-hand-edited")
+            .expect("应报 md-hand-edited");
+        assert!(hit.detail.contains(md_sha), "{}", hit.detail);
+        // 超过 12 字符的多字节串按字符截断。
+        let long = "中".repeat(13);
+        assert_eq!(short_sha(&long), "中".repeat(12));
+        assert_eq!(short_sha(md_sha), md_sha);
     }
 
     /// A-01 回归：baseline 为空表而 en 有件时，`--gate` 不得放行（全部条目未核即阻断）。

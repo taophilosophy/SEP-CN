@@ -601,7 +601,7 @@
    "prev": "sg-02",
    "mandatory": true,
    "does": [
-    "CI 全绿（14 项门禁）",
+    "CI 全绿（门禁清单以 sep check --list-gates 为准）",
     "交付清单完整：正文、图片、脚注、书目、SUMMARY、H1",
     "上游 pin 仍有效（stale 为假）",
     "用户显式授权记录（--mandate）",
@@ -772,7 +772,7 @@
   }
  ],
  "criteria_carrier": {
-  "note": "判据 → 承载体。本地工具判据默认承载体为 tools/<名>.py（level=hard），不在此登记；此处只登记例外三型：axis（宿主工具内的一条规则）、external（CI/第三方工具）、aggregate（多门禁合取）。level 记实际拦截强度，缺省 hard；S5 谓词核对：①承载体可解析；②硬拦位判据不得由告警级承载；③告警位判据不得同时占硬拦位。",
+  "note": "判据 → 承载体。全部判据均须在 criteria_carrier 登记（kind：rust／axis／external／aggregate／manual；未登记即缺失，不再回退 tools/<名>.py）。level 记实际拦截强度，缺省 hard；S5 谓词核对：①承载体可解析；②硬拦位判据不得由告警级承载；③告警位判据不得同时占硬拦位。",
   "errata_check": {
    "kind": "rust",
    "path": "sep-core/src/checks/pairs.rs",
@@ -791,11 +791,6 @@
   "check_tables_images": {
    "kind": "rust",
    "path": "sep-core/src/checks/tables_images.rs",
-   "level": "hard"
-  },
-  "check_junk": {
-   "kind": "rust",
-   "path": "sep-core/src/checks/junk.rs",
    "level": "hard"
   },
   "check_images": {
@@ -917,6 +912,14 @@
    "note": "R2 跨节连贯性：人工审核签字，无工具承载体（ADR-0079 S6 补登记）"
   }
  },
+ "infrastructure_gates": {
+  "note": "非节点判据的基础设施门（无 criteria_owner／节点归属）：只登记承载体，不参与 S2/S5/S6 判据域闭环。",
+  "check_junk": {
+   "kind": "rust",
+   "path": "sep-core/src/checks/junk.rs",
+   "level": "hard"
+  }
+ },
  "criteria_domain": {
   "fetch_audit": "source",
   "check_en_patches": "conversion",
@@ -946,5 +949,5 @@
   "review-verity": "review",
   "review-coherence": "review"
  },
- "criteria_domain_note": "判据对象域（S6）：每条判据须登记 domain，所在节点的 object_class 必须覆盖它。新增判据不同时登记两处即红——这是防止“把新轴静默并入旧节点”的结构防线（ADR-0079 补记）。"
+ "criteria_domain_note": "判据对象域（S6）：每条判据（criteria_owner 与 criteria_carrier 全部判据键）须登记 domain，所在节点的 object_class 必须覆盖它。新增判据不同时登记两处即红——这是防止“把新轴静默并入旧节点”的结构防线（ADR-0079 补记）。"
 }

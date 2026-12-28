@@ -7,11 +7,21 @@
 use crate::termbase::tbx;
 use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
 use serde_json::json;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
-const DEFAULT_NONE: &str = "specs/073-residual-consolidation/results/anchor-none.tsv";
+/// 锚点零命中表的长期位置；旧位置见 [`LEGACY_NONE`]，迁移完成后自动让位。
+const DEFAULT_NONE: &str = "baseline/termbase/anchor-none.tsv";
+/// 073 任务期旧路径；保留读取兼容，避免任务收口前后门禁读不到同一张表。
+const LEGACY_NONE: &str = "specs/073-residual-consolidation/results/anchor-none.tsv";
+/// 运行时覆写锚点表路径的环境变量（相对仓库根；绝对路径直接使用）。
+const NONE_ENV: &str = "SEP_TERM_ANCHOR_NONE";
 
 pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
+    run_with_anchor_none(root, threshold_pct, None)
+}
+
+/// 可配置入口：显式 `anchor_none` 优先于环境变量与默认候选（新位置 → 073 旧位置）。
+pub fn run_with_anchor_none(root: &Path, threshold_pct: f64, anchor_none: Option<&str>) -> Envelope {
     let parsed = match tbx::parse(&root.join("baseline/termbase/terms.tbx")) {
         Ok(p) => p,
         Err(e) => {
@@ -26,13 +36,20 @@ pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
             "terms.tbx 解析出 0 条记录，拒绝空集假绿",
         )]);
     }
-    let path = root.join(DEFAULT_NONE);
+    let explicit = anchor_none
+        .map(str::to_string)
+        .or_else(|| std::env::var(NONE_ENV).ok().filter(|s| !s.trim().is_empty()));
+    let (anchor_none_display, path) = resolve_anchor_none(root, explicit.as_deref());
     let text = match std::fs::read_to_string(&path) {
         Ok(t) => t,
         Err(e) => {
             return Envelope::new("check.term-anchor", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
                 "term-anchor",
-                format!("锚点表缺失（先跑 sep termbase anchors）: {}: {e}", path.display()),
+                format!(
+                    "锚点表缺失（先跑 sep termbase anchors）：{} 或 {}: {e}",
+                    root.join(DEFAULT_NONE).display(),
+                    root.join(LEGACY_NONE).display()
+                ),
             )]);
         }
     };
@@ -59,7 +76,7 @@ pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
         "zero_hit": zero,
         "rate_pct": rate,
         "threshold_pct": threshold,
-        "anchor_none": DEFAULT_NONE,
+        "anchor_none": anchor_none_display,
         "valid_parsed_not_penalized": true,
     }));
     if !ok {
@@ -69,6 +86,26 @@ pub fn run(root: &Path, threshold_pct: f64) -> Envelope {
         )]);
     }
     env
+}
+
+fn resolve_anchor_none(root: &Path, explicit: Option<&str>) -> (String, PathBuf) {
+    if let Some(p) = explicit {
+        let path = if Path::new(p).is_absolute() {
+            PathBuf::from(p)
+        } else {
+            root.join(p)
+        };
+        return (p.to_string(), path);
+    }
+    let canonical = root.join(DEFAULT_NONE);
+    if canonical.is_file() {
+        return (DEFAULT_NONE.to_string(), canonical);
+    }
+    let legacy = root.join(LEGACY_NONE);
+    if legacy.is_file() {
+        return (LEGACY_NONE.to_string(), legacy);
+    }
+    (DEFAULT_NONE.to_string(), canonical)
 }
 
 #[cfg(test)]
@@ -146,6 +183,34 @@ mod tests {
         write(&root, DEFAULT_NONE, "key\tslug\n");
         let env = run(&root, 2.0);
         assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "仅表头不得假绿");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn anchor_none_path_is_configurable_and_migratable() {
+        // B-60 回归：路径不再只认 073 任务书旧位置；新位置优先、旧位置兼容、显式可覆盖。
+        let root = unique("canonical");
+        terms_fixture(&root, 100);
+        write(&root, DEFAULT_NONE, "key\tslug\n锚\tdemo\n");
+        let env = run(&root, 2.0);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["anchor_none"], DEFAULT_NONE);
+        fs::remove_dir_all(&root).expect("cleanup");
+
+        let root = unique("legacy");
+        terms_fixture(&root, 100);
+        write(&root, LEGACY_NONE, "key\tslug\n锚\tdemo\n");
+        let env = run(&root, 2.0);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["anchor_none"], LEGACY_NONE);
+        fs::remove_dir_all(&root).expect("cleanup");
+
+        let root = unique("override");
+        terms_fixture(&root, 100);
+        write(&root, "custom/none.tsv", "key\tslug\n锚\tdemo\n");
+        let env = run_with_anchor_none(&root, 2.0, Some("custom/none.tsv"));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(env.data["anchor_none"], "custom/none.tsv");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 

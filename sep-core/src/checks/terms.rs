@@ -581,13 +581,13 @@ fn latest_ledger(root: &Path, dir: &str, prefix: &str, suffix: &str) -> Option<P
 
 fn default_terminal_ledgers(root: &Path) -> Vec<(PathBuf, LedgerKind)> {
     let mut out = Vec::new();
-    if let Some(p) = latest_ledger(root, PERSON_RESULTS_DIR, "per-line-adjudication-", ".jsonl") {
+    if let Some(p) = latest_ledger(root, TERM_PATHS.person_results_dir, "per-line-adjudication-", ".jsonl") {
         out.push((p, LedgerKind::PerLine));
     }
-    if let Some(p) = latest_ledger(root, PERSON_RESULTS_DIR, "gnd-triage-", ".tsv") {
+    if let Some(p) = latest_ledger(root, TERM_PATHS.person_results_dir, "gnd-triage-", ".tsv") {
         out.push((p, LedgerKind::Triage));
     }
-    if let Some(p) = latest_ledger(root, PERSON_RESULTS_DIR, "gnd-review-decisions-", ".tsv") {
+    if let Some(p) = latest_ledger(root, TERM_PATHS.person_results_dir, "gnd-review-decisions-", ".tsv") {
         out.push((p, LedgerKind::Decisions));
     }
     out
@@ -701,7 +701,11 @@ fn person_stats(lacks: &[Lack]) -> (usize, BTreeMap<String, usize>) {
 }
 
 /// 写人名三清单：缺项报告、终态索引、首现悬空；返回（缺项数，终态数）。
-fn write_person_reports(root: &Path, rows: &[PersonRow], keys: &HashMap<String, &'static str>) -> (usize, usize) {
+fn write_person_reports(
+    root: &Path,
+    rows: &[PersonRow],
+    keys: &HashMap<String, &'static str>,
+) -> Result<(usize, usize), String> {
     let lacks = person_lack(rows, keys);
     let missing: Vec<&Lack> = lacks.iter().filter(|l| !l.terminal).collect();
     let terminal = lacks.len() - missing.len();
@@ -714,7 +718,7 @@ fn write_person_reports(root: &Path, rows: &[PersonRow], keys: &HashMap<String, 
         missing.len(),
         terminal
     ));
-    write_report(&root.join(PERSON_REPORT), &lines);
+    write_report(&root.join(TERM_PATHS.person_report), &lines)?;
     let index: Vec<String> = lacks
         .iter()
         .filter(|l| l.terminal)
@@ -733,7 +737,7 @@ fn write_person_reports(root: &Path, rows: &[PersonRow], keys: &HashMap<String, 
     } else {
         format!("{}\n", index.join("\n"))
     };
-    atomic_write(&root.join(PERSON_TERMINAL_INDEX), &body);
+    atomic_write(&root.join(TERM_PATHS.person_terminal_index), &body)?;
     let (dangling, informal) = person_dangling_first(root, rows);
     let mut first: Vec<String> = dangling
         .iter()
@@ -749,44 +753,72 @@ fn write_person_reports(root: &Path, rows: &[PersonRow], keys: &HashMap<String, 
         "汇总\t{}\t人名首现非规范形（<letter>/<slug>，宜归一裸 slug）",
         informal.len()
     ));
-    write_report(&root.join(PERSON_FIRST_REPORT), &first);
-    (missing.len(), terminal)
+    write_report(&root.join(TERM_PATHS.person_first_report), &first)?;
+    Ok((missing.len(), terminal))
 }
 
-const PAIR_REPORT: &str = "specs/058-term-full-reextraction/results/term-pairing-warnings.txt";
-const STD_PAIR_REPORT: &str = "specs/058-term-full-reextraction/results/std-pairing-warnings.txt";
-const LIB_REPORT: &str = "specs/058-term-full-reextraction/results/citation-lib-warnings.txt";
-const ORIG_REPORT: &str = "specs/008-terminology-campaign/results/orig-missing.txt";
-const TERM_FIRST_REPORT: &str = "specs/058-term-full-reextraction/results/term-dangling-first.txt";
-const PERSON_REPORT: &str = "specs/013-person-attribution/results/person-missing.txt";
-const PERSON_FIRST_REPORT: &str = "specs/013-person-attribution/results/person-dangling-first.txt";
-const PERSON_TERMINAL_INDEX: &str = "specs/013-person-attribution/results/person-terminal-2026-11-26.tsv";
-const PERSON_RESULTS_DIR: &str = "specs/013-person-attribution/results";
+/// 术语报告与台账落盘位置的单一配置源（路径随任务目录迁移时只改此表）。
+#[derive(Debug, Clone, Copy)]
+struct TermPaths {
+    pair_report: &'static str,
+    std_pair_report: &'static str,
+    lib_report: &'static str,
+    orig_report: &'static str,
+    term_first_report: &'static str,
+    person_report: &'static str,
+    person_first_report: &'static str,
+    person_terminal_index: &'static str,
+    person_results_dir: &'static str,
+}
+
+const TERM_PATHS: TermPaths = TermPaths {
+    pair_report: "specs/058-term-full-reextraction/results/term-pairing-warnings.txt",
+    std_pair_report: "specs/058-term-full-reextraction/results/std-pairing-warnings.txt",
+    lib_report: "specs/058-term-full-reextraction/results/citation-lib-warnings.txt",
+    orig_report: "specs/008-terminology-campaign/results/orig-missing.txt",
+    term_first_report: "specs/058-term-full-reextraction/results/term-dangling-first.txt",
+    person_report: "specs/013-person-attribution/results/person-missing.txt",
+    person_first_report: "specs/013-person-attribution/results/person-dangling-first.txt",
+    person_terminal_index: "specs/013-person-attribution/results/person-terminal-2026-11-26.tsv",
+    person_results_dir: "specs/013-person-attribution/results",
+};
+
 const LEDGER_SCHEMA: &str = "sep-cn-term-ledger/1";
 const D_CLASSES: [&str; 6] = ["D1", "D2", "D3", "D4", "D5", "n/a"];
 const LEDGER_EXITS: [&str; 3] = ["fix", "register", "exempt"];
 
-/// 原子写报告（并发回补时目标句柄瞬时占用会失败，重试 60 次）。
-fn atomic_write(path: &Path, text: &str) {
-    if let Some(parent) = path.parent() {
-        let _ = fs::create_dir_all(parent);
+/// 原子写报告（并发回补时目标句柄瞬时占用会失败，重试 60 次）；失败返回错误由调用方报出。
+fn atomic_write(path: &Path, text: &str) -> Result<(), String> {
+    if let Some(parent) = path.parent()
+        && !parent.as_os_str().is_empty()
+    {
+        fs::create_dir_all(parent).map_err(|e| format!("建 {} 失败：{e}", parent.display()))?;
     }
     let tmp = PathBuf::from(format!("{}.{}.tmp", path.display(), std::process::id()));
-    if fs::write(&tmp, text).is_err() {
+    if let Err(e) = fs::write(&tmp, text) {
         let _ = fs::remove_file(&tmp);
-        return;
+        return Err(format!("写 {} 失败：{e}", tmp.display()));
     }
+    let mut last_err = None;
     for _ in 0..60 {
-        if fs::rename(&tmp, path).is_ok() {
-            return;
+        match fs::rename(&tmp, path) {
+            Ok(()) => return Ok(()),
+            Err(e) => {
+                last_err = Some(e);
+                std::thread::sleep(std::time::Duration::from_millis(50));
+            }
         }
-        std::thread::sleep(std::time::Duration::from_millis(50));
     }
     let _ = fs::remove_file(&tmp);
+    Err(format!(
+        "替换 {} 失败（已重试 60 次）：{}",
+        path.display(),
+        last_err.map(|e| e.to_string()).unwrap_or_default()
+    ))
 }
 
-fn write_report(path: &Path, lines: &[String]) {
-    atomic_write(path, &format!("{}\n", lines.join("\n")));
+fn write_report(path: &Path, lines: &[String]) -> Result<(), String> {
+    atomic_write(path, &format!("{}\n", lines.join("\n")))
 }
 
 /// ADR-0088：审定／标准库引用配对与库名如实（告警级，索引缺失即跳过）。
@@ -892,18 +924,26 @@ fn audit_pairs(
     (pair_lines, lib_lines, std_lines)
 }
 
-fn write_pair_reports(root: &Path, pair: &[String], lib: &[String], std: &[String], pair_index: bool, std_index: bool) {
+fn write_pair_reports(
+    root: &Path,
+    pair: &[String],
+    lib: &[String],
+    std: &[String],
+    pair_index: bool,
+    std_index: bool,
+) -> Result<(), String> {
     if pair_index || pair.len() > 1 {
-        write_report(&root.join(PAIR_REPORT), pair);
-        write_report(&root.join(LIB_REPORT), lib);
+        write_report(&root.join(TERM_PATHS.pair_report), pair)?;
+        write_report(&root.join(TERM_PATHS.lib_report), lib)?;
     }
     if std_index || std.len() > 1 {
-        write_report(&root.join(STD_PAIR_REPORT), std);
+        write_report(&root.join(TERM_PATHS.std_pair_report), std)?;
     }
+    Ok(())
 }
 
 /// 非英语术语缺原文与术语首现悬空清单（Python 人读模式同格式）。
-fn write_reports(root: &Path, report: &Report) {
+fn write_reports(root: &Path, report: &Report) -> Result<(), String> {
     let mut orig: Vec<String> = report
         .orig_missing
         .iter()
@@ -924,7 +964,7 @@ fn write_reports(root: &Path, report: &Report) {
         format!("（{detail}）")
     };
     orig.push(format!("汇总\t{}\t非英语术语缺原文{suffix}", report.orig_missing.len()));
-    write_report(&root.join(ORIG_REPORT), &orig);
+    write_report(&root.join(TERM_PATHS.orig_report), &orig)?;
     let mut dangling: Vec<String> = report
         .dangling
         .iter()
@@ -934,7 +974,29 @@ fn write_reports(root: &Path, report: &Report) {
         "汇总\t{}\t术语首现悬空（ADR-0009 目录命名／补编落 supplement.html）",
         report.dangling.len()
     ));
-    write_report(&root.join(TERM_FIRST_REPORT), &dangling);
+    write_report(&root.join(TERM_PATHS.term_first_report), &dangling)?;
+    Ok(())
+}
+
+/// 写齐全部术语清单；任一件落盘失败即返回错误（调用方转 EXIT_DATA_ERROR 并输出诊断）。
+#[allow(clippy::too_many_arguments)]
+fn write_all_reports(
+    root: &Path,
+    report: &Report,
+    pair: &[String],
+    lib: &[String],
+    std: &[String],
+    pair_index: bool,
+    std_index: bool,
+    person_rows: Option<&[PersonRow]>,
+) -> Result<(), String> {
+    write_reports(root, report)?;
+    write_pair_reports(root, pair, lib, std, pair_index, std_index)?;
+    if let Some(rows) = person_rows {
+        let keys = load_terminal_keys(&default_terminal_ledgers(root));
+        write_person_reports(root, rows, &keys)?;
+    }
+    Ok(())
 }
 
 /// 命令行选项（`registry` 注入即密闭模式：不写清单、不读默认索引之外的人名报表）。
@@ -1083,18 +1145,21 @@ pub fn run_opts(root: &Path, opts: &Options) -> Envelope {
     let (pair_lines, lib_lines, std_lines) = audit_pairs(&reg_rows, &mut report, &pair_path, &std_path);
     // 注入模式与 golden 回放不写清单（Python `injected` 同判；回放只验 stdout 视图）。
     if !injected && !crate::golden::replaying() {
-        write_reports(root, &report);
-        write_pair_reports(
+        let person = person_loaded.then_some(person_rows.as_slice());
+        if let Err(err) = write_all_reports(
             root,
+            &report,
             &pair_lines,
             &lib_lines,
             &std_lines,
             pair_path.is_file(),
             std_path.is_file(),
-        );
-        if person_loaded {
-            let keys = load_terminal_keys(&default_terminal_ledgers(root));
-            write_person_reports(root, &person_rows, &keys);
+            person,
+        ) {
+            return Envelope::new("check.terms", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "E_TERMS_WRITE",
+                format!("写术语报告失败：{err}"),
+            )]);
         }
     }
     report.exit = if report.hard.is_empty() { 0 } else { 1 };
@@ -1195,23 +1260,26 @@ fn run_docs(root: &Path, rows: &[Row], docs: &[String], ledger: Option<&str>) ->
         } else {
             root.join(p)
         };
-        if let Some(parent) = path.parent() {
-            let _ = std::fs::create_dir_all(parent);
-        }
         let body = json!({
             "schema": LEDGER_SCHEMA,
             "at": crate::checks::en_source::utc_now_iso(),
             "docs": docs,
             "rows": ledger_rows,
         });
-        if std::fs::write(
-            &path,
-            format!("{}\n", serde_json::to_string_pretty(&body).unwrap_or_default()),
-        )
-        .is_ok()
-        {
-            ledger_path = json!(p);
+        let text = match serde_json::to_string_pretty(&body) {
+            Ok(t) => format!("{t}\n"),
+            Err(e) => {
+                return Envelope::new("check.terms.docs", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                    "E_TERMS_LEDGER",
+                    format!("台账序列化失败：{e}"),
+                )]);
+            }
+        };
+        if let Err(e) = atomic_write(&path, &text) {
+            return Envelope::new("check.terms.docs", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_TERMS_LEDGER", format!("写台账失败：{e}"))]);
         }
+        ledger_path = json!(p);
     }
     Envelope::new("check.terms.docs", EXIT_OK)
         .with_warnings(warnings)
@@ -1733,6 +1801,34 @@ mod tests {
     }
 
     #[test]
+    fn ledger_write_failure_is_data_error_not_silent_ok() {
+        let root = ledger_root("ledger-fail");
+        // 台账父路径被普通文件占据：原子写无法建目录，须显式报错而非静默留空。
+        put(&root.join("blocker"), "x\n");
+        let docs = vec!["demo.md".to_string()];
+        let env = run_opts(
+            &root,
+            &Options {
+                registry: Some("reg.md"),
+                registry2: None,
+                docs: &docs,
+                ledger: Some("blocker/ledger.json"),
+                pair_index: Some("missing-pair.json.gz"),
+                std_index: Some("missing-std.json.gz"),
+            },
+        );
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{}", error_text(&env));
+        assert!(
+            env.errors.iter().any(|e| e.code == "E_TERMS_LEDGER"),
+            "{:?}",
+            env.errors
+        );
+        assert!(error_text(&env).contains("写台账失败"), "{}", error_text(&env));
+        assert!(!root.join("blocker/ledger.json").exists());
+        fs_cleanup(&root);
+    }
+
+    #[test]
     fn check_ledger_rejects_unfilled_rows() {
         let root = ledger_root("ledger-check");
         assert_eq!(run_ledger(&root).exit_code, EXIT_OK);
@@ -2075,9 +2171,9 @@ mod tests {
     fn report_write_creates_overwrites_and_leaves_no_tmp() {
         let root = temp_root("report-write");
         let path = root.join("sub/report.txt");
-        write_report(&path, &["a".to_string(), "b".to_string()]);
+        write_report(&path, &["a".to_string(), "b".to_string()]).expect("write");
         assert_eq!(std::fs::read_to_string(&path).unwrap(), "a\nb\n");
-        write_report(&path, &["new".to_string()]);
+        write_report(&path, &["new".to_string()]).expect("write");
         assert_eq!(std::fs::read_to_string(&path).unwrap(), "new\n");
         let leftovers: Vec<String> = std::fs::read_dir(root.join("sub"))
             .unwrap()
@@ -2087,6 +2183,61 @@ mod tests {
             .collect();
         assert!(leftovers.is_empty(), "{leftovers:?}");
         fs_cleanup(&root);
+    }
+
+    #[test]
+    fn atomic_write_surfaces_parent_error_instead_of_silent_return() {
+        let root = temp_root("atomic-fail");
+        put(&root.join("blocker"), "x\n");
+        let err = atomic_write(&root.join("blocker/report.txt"), "body\n").expect_err("父路径是文件应报错");
+        assert!(err.contains("建") || err.contains("blocker"), "{err}");
+        write_report(&root.join("blocker/report.txt"), &["a".to_string()]).expect_err("写报告应传播错误");
+        fs_cleanup(&root);
+    }
+
+    #[test]
+    fn run_surfaces_report_write_failure_as_data_error() {
+        let root = temp_root("report-fail");
+        put(
+            &root.join("zh/shu-yu-biao.md"),
+            "| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |\n|---|---|---|---|---|---|\n",
+        );
+        put(
+            &root.join("zh/ren-ming-biao.md"),
+            "| 人名 | 原文 | 通行中文 | 首现 | 依据 | 日期 |\n|---|---|---|---|---|---|\n",
+        );
+        // specs 落点是普通文件 → 报告目录无法建立，写盘必须显式报错而非静默成功。
+        put(&root.join("specs"), "blocker\n");
+        let env = run(&root, None, None, &[], None);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{}", error_text(&env));
+        assert!(env.errors.iter().any(|e| e.code == "E_TERMS_WRITE"), "{:?}", env.errors);
+        assert!(error_text(&env).contains("写术语报告失败"), "{}", error_text(&env));
+        fs_cleanup(&root);
+    }
+
+    #[test]
+    fn report_paths_are_centralized_and_resolve_in_repo() {
+        let paths = [
+            TERM_PATHS.pair_report,
+            TERM_PATHS.std_pair_report,
+            TERM_PATHS.lib_report,
+            TERM_PATHS.orig_report,
+            TERM_PATHS.term_first_report,
+            TERM_PATHS.person_report,
+            TERM_PATHS.person_first_report,
+            TERM_PATHS.person_terminal_index,
+            TERM_PATHS.person_results_dir,
+        ];
+        for p in paths {
+            assert!(p.starts_with("specs/"), "{p}");
+            assert!(!p.contains(".."), "{p}");
+        }
+        let unique: HashSet<&str> = paths.into_iter().collect();
+        assert_eq!(unique.len(), paths.len(), "报告路径不得重复登记");
+        let root = repo_root();
+        for p in paths {
+            assert!(root.join(p).exists(), "报告路径落点缺失：{p}");
+        }
     }
 
     #[test]
@@ -2164,14 +2315,15 @@ mod tests {
     #[test]
     fn person_terminal_index_written() {
         let root = temp_root("person-index");
-        let (missing, terminal) = write_person_reports(&root, &terminal_rows(), &HashMap::new());
+        let (missing, terminal) =
+            write_person_reports(&root, &terminal_rows(), &HashMap::new()).expect("write reports");
         assert_eq!((missing, terminal), (3, 3));
-        let text = std::fs::read_to_string(root.join(PERSON_TERMINAL_INDEX)).unwrap();
+        let text = std::fs::read_to_string(root.join(TERM_PATHS.person_terminal_index)).unwrap();
         assert!(text.contains("SoftTerminal"));
         assert!(text.contains("BlankTerminal"));
         assert!(text.contains("basis"));
         assert!(!text.contains("Pending"));
-        let report = std::fs::read_to_string(root.join(PERSON_REPORT)).unwrap();
+        let report = std::fs::read_to_string(root.join(TERM_PATHS.person_report)).unwrap();
         assert!(report.contains("汇总\t3\t人名缺籍属/生卒（已判终态 3 条未计入）"));
         fs_cleanup(&root);
     }
@@ -2179,7 +2331,7 @@ mod tests {
     #[test]
     fn latest_ledger_picks_latest_by_date_suffix() {
         let root = temp_root("latest-ledger");
-        let dir = root.join(PERSON_RESULTS_DIR);
+        let dir = root.join(TERM_PATHS.person_results_dir);
         for name in [
             "gnd-triage-2026-11-26.tsv",
             "gnd-triage-2026-12-03.tsv",
@@ -2187,13 +2339,13 @@ mod tests {
         ] {
             put(&dir.join(name), "x\n");
         }
-        let latest = latest_ledger(&root, PERSON_RESULTS_DIR, "gnd-triage-", ".tsv").unwrap();
+        let latest = latest_ledger(&root, TERM_PATHS.person_results_dir, "gnd-triage-", ".tsv").unwrap();
         assert_eq!(
             latest.file_name().unwrap().to_string_lossy(),
             "gnd-triage-2026-12-03.tsv"
         );
         let empty = temp_root("latest-empty");
-        assert!(latest_ledger(&empty, PERSON_RESULTS_DIR, "gnd-triage-", ".tsv").is_none());
+        assert!(latest_ledger(&empty, TERM_PATHS.person_results_dir, "gnd-triage-", ".tsv").is_none());
         fs_cleanup(&root);
         fs_cleanup(&empty);
     }

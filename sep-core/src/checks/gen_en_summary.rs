@@ -139,6 +139,32 @@ fn build(summary_path: &Path, base: &Path, groups: bool) -> Result<Gen, String> 
     })
 }
 
+/// 同目录临时文件＋重命名，避免写回中途失败留下截断的已跟踪生成物。
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path
+        .parent()
+        .filter(|p| !p.as_os_str().is_empty())
+        .ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("SUMMARY-en.md");
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
+    }
+    let res = match std::fs::rename(&tmp, path) {
+        Ok(()) => Ok(()),
+        Err(_) if path.exists() => std::fs::remove_file(path)
+            .map_err(|e| format!("替换前删除旧文件失败 {}：{e}", path.display()))
+            .and_then(|()| std::fs::rename(&tmp, path).map_err(|e| format!("替换失败 {}：{e}", path.display()))),
+        Err(e) => Err(format!("替换失败 {}：{e}", path.display())),
+    };
+    if res.is_err() {
+        let _ = std::fs::remove_file(&tmp);
+    }
+    res
+}
+
 /// `gen-en-summary`：默认写回；`check` 只校验。
 pub fn run(
     root: &Path,
@@ -182,14 +208,9 @@ pub fn run(
             "up_to_date": same,
         }));
     }
-    if !same {
-        if let Some(parent) = target.parent() {
-            let _ = std::fs::create_dir_all(parent);
-        }
-        if let Err(err) = std::fs::write(&target, &built.text) {
-            return crate::Envelope::new("check.gen-en-summary", crate::EXIT_DATA_ERROR)
-                .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err.to_string())]);
-        }
+    if !same && let Err(err) = write_atomic(&target, &built.text) {
+        return crate::Envelope::new("check.gen-en-summary", crate::EXIT_DATA_ERROR)
+            .with_errors(vec![crate::Diagnostic::error("E_SUMMARY", err)]);
     }
     let data: Value = json!({
         "emitted": built.emitted,
@@ -288,6 +309,58 @@ mod tests {
         fs::remove_file(root.join("zh/SUMMARY.md")).expect("rm");
         let env = run(&root, None, None, true, false, false);
         assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING);
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn run_write_is_atomic_and_mkdir_failure_is_explicit() {
+        let root = unique("atomic");
+        write(&root, "en/a/alpha.md", "# Alpha\n");
+        write(&root, "zh/SUMMARY.md", "* [Alpha 阿尔法](a/alpha.md)\n");
+        // 目标父路径被普通文件占据：建目录失败必须显式报错，不得被 create_dir_all 吞掉。
+        let blocked = root.join("blocked");
+        fs::write(&blocked, "x").expect("write blocker");
+        let target = blocked.join("SUMMARY-en.md");
+        let target_s = target.to_string_lossy().to_string();
+        let env = run(&root, None, Some(target_s.as_str()), false, false, false);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        let msg = env
+            .errors
+            .iter()
+            .map(|e| e.message.as_str())
+            .collect::<Vec<_>>()
+            .join("；");
+        assert!(msg.contains("建目录失败"), "{msg}");
+        // 成功写回：内容完整且同目录不残留临时件。
+        let ok = run(&root, None, None, false, false, false);
+        assert_eq!(ok.exit_code, crate::EXIT_OK, "{:?}", ok.errors);
+        let summary = fs::read_to_string(root.join("en/SUMMARY-en.md")).expect("读回");
+        assert!(summary.contains("* [Alpha](a/alpha.md)"), "{summary}");
+        let leftover: Vec<String> = fs::read_dir(root.join("en"))
+            .expect("read dir")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.contains(".tmp"))
+            .collect();
+        assert!(leftover.is_empty(), "不得残留临时件：{leftover:?}");
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_atomic_cleans_tmp_on_replace_failure() {
+        let root = unique("atomic-fail");
+        fs::create_dir_all(&root).expect("mkdir");
+        let target = root.join("SUMMARY-en.md");
+        fs::create_dir_all(&target).expect("先占目录使替换失败");
+        let err = write_atomic(&target, "x").unwrap_err();
+        assert!(err.contains("替换"), "{err}");
+        let leftover: Vec<String> = fs::read_dir(&root)
+            .expect("read dir")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.contains(".tmp"))
+            .collect();
+        assert!(leftover.is_empty(), "失败须清理临时文件：{leftover:?}");
         fs::remove_dir_all(&root).expect("cleanup");
     }
 }

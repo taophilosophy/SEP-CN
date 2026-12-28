@@ -368,9 +368,17 @@ pub fn score(card: &Value, words: i64, items: &[Value]) -> Result<Value, String>
             return Err("count 不得为负".to_string());
         }
         let weight = cat.get("weight").and_then(|x| x.as_i64()).unwrap_or(0);
-        penalty += weight * sev_weight * count;
+        let term = weight
+            .checked_mul(sev_weight)
+            .and_then(|v| v.checked_mul(count))
+            .ok_or_else(|| format!("计分溢出：{cat_name}×{level}×{count} 超出 i64 范围"))?;
+        penalty = penalty
+            .checked_add(term)
+            .ok_or_else(|| "计分溢出：惩罚分累加超出 i64 范围".to_string())?;
         if level == "Critical" {
-            critical += count;
+            critical = critical
+                .checked_add(count)
+                .ok_or_else(|| "计分溢出：Critical 计数超出 i64 范围".to_string())?;
         }
     }
     let normed = penalty as f64 / words as f64 * 1000.0;
@@ -1291,6 +1299,24 @@ mod tests {
         std::fs::remove_file(root.join("rules/qa-scorecard.json")).unwrap();
         assert_eq!(score_file(&root, "f.json").exit_code, crate::EXIT_INPUT_MISSING);
         let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_score_overflow_is_error_not_wrap_or_panic() {
+        let card = repo_card();
+        let err = score(
+            &card,
+            1000,
+            &[json!({"category": "accuracy", "severity": "Minor", "count": i64::MAX})],
+        )
+        .unwrap_err();
+        assert!(err.contains("计分溢出"), "{err}");
+        let items = vec![
+            json!({"category": "accuracy", "severity": "Minor", "count": 900_000_000_000_000_000i64}),
+            json!({"category": "accuracy", "severity": "Minor", "count": 900_000_000_000_000_000i64}),
+        ];
+        let err = score(&card, 1000, &items).unwrap_err();
+        assert!(err.contains("计分溢出"), "{err}");
     }
 
     #[test]

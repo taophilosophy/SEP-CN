@@ -79,7 +79,7 @@ jobs:
 
       - name: 补全 git 历史（python-zero）
         # py-history-manifest 的 last_ref_date 由 `git log` 聚合；浅克隆下 git 把根提交当全量新增，
-        # 全部行会算成 HEAD 日期而误红。只给该作业补全历史，其余 27 门保持浅克隆。
+        # 全部行会算成 HEAD 日期而误红。只给该作业补全历史，其余门禁保持浅克隆（门数以 `sep check --list-gates` 为准）。
         if: matrix.key == 'python-zero'
         run: git fetch --unshallow --no-tags --prune origin
 

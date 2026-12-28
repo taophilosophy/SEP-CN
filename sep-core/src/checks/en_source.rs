@@ -3,7 +3,7 @@
 //! 走 `net_guard::fetch_public`（逐跳公网护栏），缓存 `state/link_cache.json`。
 
 use crate::html_entities::unescape;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, EXIT_VIOLATION, Envelope};
 use regex::Regex;
 use serde::Serialize;
 use serde_json::{Value, json};
@@ -647,7 +647,14 @@ fn net_check(
     }
 }
 
-fn audit_slug(root: &Path, slug: &str, net: bool, net_refresh: bool) -> Option<Report> {
+fn audit_slug(
+    root: &Path,
+    slug: &str,
+    catalog: &HashSet<String>,
+    lower: &HashSet<String>,
+    net: bool,
+    net_refresh: bool,
+) -> Option<Report> {
     let path = root.join("html").join(slug).join("index.html");
     let Ok(raw) = fs::read_to_string(&path) else {
         return None;
@@ -659,16 +666,11 @@ fn audit_slug(root: &Path, slug: &str, net: bool, net_refresh: bool) -> Option<R
     let mut info = Vec::new();
     let mut counts = BTreeMap::new();
     check_page(&raw, &mut hard);
-    let catalog = load_catalog(root);
-    let lower: HashSet<String> = catalog
-        .as_ref()
-        .map(|c| c.iter().map(|s| s.to_lowercase()).collect())
-        .unwrap_or_default();
     let ids: HashSet<String> = ID_RE
         .captures_iter(&raw)
         .filter_map(|c| c.get(1).map(|m| unescape(m.as_str())))
         .collect();
-    let external = check_links(root, &raw, slug, &ids, catalog.as_ref(), &lower, &mut hard, &mut counts);
+    let external = check_links(root, &raw, slug, &ids, Some(catalog), lower, &mut hard, &mut counts);
     check_images(root, &raw, slug, &mut hard, &mut warn);
     check_math(&raw, &mut hard, &mut warn, &mut counts);
     check_tables(&raw, &mut hard, &mut info, &mut counts);
@@ -687,16 +689,20 @@ fn audit_slug(root: &Path, slug: &str, net: bool, net_refresh: bool) -> Option<R
     })
 }
 
-fn load_catalog(root: &Path) -> Option<HashSet<String>> {
-    let text = fs::read_to_string(root.join("baseline").join("entries.json")).ok()?;
-    let v: Value = serde_json::from_str(&text).ok()?;
-    Some(
-        v.get("entries")?
-            .as_array()?
-            .iter()
-            .filter_map(|e| e.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
-            .collect(),
-    )
+fn load_catalog(root: &Path) -> Result<HashSet<String>, String> {
+    let path = root.join("baseline").join("entries.json");
+    let bytes = fs::read(&path).map_err(|e| format!("读 {} 失败：{e}", path.display()))?;
+    let bytes = bytes.strip_prefix(&[0xef, 0xbb, 0xbf]).unwrap_or(&bytes);
+    let text = String::from_utf8_lossy(bytes);
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("解析 {} 失败：{e}", path.display()))?;
+    let entries = v
+        .get("entries")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| format!("{} 缺 entries 数组", path.display()))?;
+    Ok(entries
+        .iter()
+        .filter_map(|e| e.get("slug").and_then(|s| s.as_str()).map(|s| s.to_string()))
+        .collect())
 }
 
 pub fn run(root: &Path, all: bool, net: bool, net_refresh: bool, slugs: &[String]) -> Envelope {
@@ -719,11 +725,19 @@ pub fn run(root: &Path, all: bool, net: bool, net_refresh: bool, slugs: &[String
         return Envelope::new("check.en-source", 2)
             .with_errors(vec![Diagnostic::error("E_INPUT", "给 <slug> 或 --all")]);
     }
+    let catalog = match load_catalog(root) {
+        Ok(c) => c,
+        Err(err) => {
+            return Envelope::new("check.en-source", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_CATALOG", err)]);
+        }
+    };
+    let lower: HashSet<String> = catalog.iter().map(|s| s.to_lowercase()).collect();
     let mut reports = Vec::new();
     let mut errors = 0usize;
     let mut hard_total = 0usize;
     for slug in targets.drain(..) {
-        match audit_slug(root, &slug, net, net_refresh) {
+        match audit_slug(root, &slug, &catalog, &lower, net, net_refresh) {
             Some(rep) => {
                 hard_total += rep.hard.len();
                 reports.push(rep);
@@ -1021,6 +1035,45 @@ mod tests {
         assert_eq!(env.data["errors"], 1);
         let cat = load_catalog(&root).unwrap();
         assert!(cat.contains("demo"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_missing_or_invalid_catalog_is_data_error() {
+        let root = std::env::temp_dir().join(format!("sep-en-source-{}-catalog", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("html/demo")).unwrap();
+        fs::write(root.join("html/demo/index.html"), "<html><body><p>ok</p></body></html>").unwrap();
+        let env = run(&root, false, false, false, &["demo".to_string()]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{env:?}");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_CATALOG" && e.message.contains("entries.json")),
+            "{:?}",
+            env.errors
+        );
+        fs::create_dir_all(root.join("baseline")).unwrap();
+        fs::write(root.join("baseline/entries.json"), "{broken").unwrap();
+        let env = run(&root, false, false, false, &["demo".to_string()]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_CATALOG" && e.message.contains("解析")),
+            "{:?}",
+            env.errors
+        );
+        fs::write(root.join("baseline/entries.json"), "{\"entries\": {}}").unwrap();
+        let env = run(&root, false, false, false, &["demo".to_string()]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_CATALOG" && e.message.contains("entries")),
+            "{:?}",
+            env.errors
+        );
         let _ = fs::remove_dir_all(&root);
     }
 }

@@ -36,11 +36,41 @@ fn unescape(t: &str) -> String {
     out
 }
 
-fn summary_key(p: &str) -> String {
+fn normalize_key(base: &[&str], rest: &str) -> Option<String> {
+    let mut parts: Vec<&str> = base.to_vec();
+    let floor = parts.len();
+    for seg in rest.split(['/', '\\']) {
+        match seg {
+            "" | "." => {}
+            ".." => {
+                if parts.len() <= floor {
+                    return None;
+                }
+                parts.pop();
+            }
+            s => {
+                if s.contains(':') {
+                    return None;
+                }
+                parts.push(s);
+            }
+        }
+    }
+    if parts.len() == floor {
+        return None;
+    }
+    Some(parts.join("/"))
+}
+
+/// 规范化目录路径；越出仓库根（多余 `..`、绝对路径、盘符）返回 None。
+fn summary_key(p: &str) -> Option<String> {
+    if p.starts_with('/') || p.starts_with('\\') || p.as_bytes().get(1) == Some(&b':') {
+        return None;
+    }
     if let Some(rest) = p.strip_prefix("../") {
-        rest.to_string()
+        normalize_key(&[], rest)
     } else {
-        format!("zh/{p}")
+        normalize_key(&["zh"], p)
     }
 }
 
@@ -70,12 +100,17 @@ pub fn run(root: &Path) -> Envelope {
 
     // SUMMARY 条目：路径 → 标题（别名行不覆盖条目行）。
     let mut summary: BTreeMap<String, String> = BTreeMap::new();
-    for line in summary_text.lines() {
+    let mut broken: Vec<Value> = Vec::new();
+    for (i, line) in summary_text.lines().enumerate() {
         let Some(c) = SUMMARY_LINE_RE.captures(line) else {
             continue;
         };
         let title = c.get(1).map_or("", |x| x.as_str());
-        let key = summary_key(c.get(2).map_or("", |x| x.as_str()));
+        let raw_path = c.get(2).map_or("", |x| x.as_str());
+        let Some(key) = summary_key(raw_path) else {
+            broken.push(json!([i + 1, raw_path]));
+            continue;
+        };
         let alias = title.contains("— see") || title.contains("——见");
         if alias {
             summary.entry(key).or_insert_with(|| unescape(title));
@@ -86,7 +121,6 @@ pub fn run(root: &Path) -> Envelope {
 
     // mu-lu-s 链接：路径 → 标题列表；坏链。
     let mut mulu: BTreeMap<String, Vec<String>> = BTreeMap::new();
-    let mut broken: Vec<Value> = Vec::new();
     for (i, line) in mulu_text.lines().enumerate() {
         for c in MULU_LINK_RE.captures_iter(line) {
             let title = c.get(1).map_or("", |x| x.as_str());
@@ -94,7 +128,10 @@ pub fn run(root: &Path) -> Envelope {
             if !path.ends_with(".md") {
                 continue;
             }
-            let key = summary_key(path);
+            let Some(key) = summary_key(path) else {
+                broken.push(json!([i + 1, path]));
+                continue;
+            };
             mulu.entry(key.clone()).or_default().push(unescape(title));
             if !root.join(&key).is_file() {
                 broken.push(json!([i + 1, key]));
@@ -222,8 +259,11 @@ mod tests {
     #[test]
     fn helpers_unescape_and_fake() {
         assert_eq!(unescape(r"\*甲 \[x\] \* 乙"), "*甲 [x] * 乙");
-        assert_eq!(summary_key("a/b.md"), "zh/a/b.md");
-        assert_eq!(summary_key("../a/b.md"), "a/b.md");
+        assert_eq!(summary_key("a/b.md").as_deref(), Some("zh/a/b.md"));
+        assert_eq!(summary_key("../a/b.md").as_deref(), Some("a/b.md"));
+        assert_eq!(summary_key("../../x.md"), None);
+        assert_eq!(summary_key("..\\..\\x.md"), None);
+        assert_eq!(summary_key("/etc/x.md"), None);
         assert!(is_fake("递归 — see 递归"));
         assert!(!is_fake("递归 — see recursion"));
         assert!(!is_fake("普通标题"));
@@ -280,5 +320,37 @@ mod tests {
         assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR);
         assert!(env.errors[0].message.contains("zh"));
         let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn escaping_paths_are_flagged_broken_not_probed() {
+        let root = unique("escape");
+        fs::create_dir_all(&root).expect("mkdir");
+        let outside_name = format!("{}-outside.md", root.file_name().expect("name").to_string_lossy());
+        let outside = root.parent().expect("parent").join(&outside_name);
+        fs::write(&outside, "# Outside\n").expect("write outside");
+        write(&root, "zh/a/alpha.md", "# Alpha\n");
+        write(
+            &root,
+            "zh/SUMMARY.md",
+            &format!("* [Alpha](a/alpha.md)\n* [Escape](../../{outside_name})\n"),
+        );
+        write(
+            &root,
+            "zh/mu-lu-s.md",
+            &format!("# 分类目录\n\n## 分类\n\n* [Alpha](a/alpha.md)\n* [Escape](../../{outside_name})\n"),
+        );
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.data);
+        let broken = env.data["broken"].as_array().expect("broken");
+        assert_eq!(broken.len(), 2, "{:?}", env.data);
+        assert_eq!(env.data["summary_paths"], 1, "{:?}", env.data);
+        assert!(
+            env.data["not_in_summary"].as_array().expect("nis").is_empty(),
+            "{:?}",
+            env.data
+        );
+        let _ = fs::remove_file(&outside);
+        fs::remove_dir_all(&root).expect("cleanup");
     }
 }

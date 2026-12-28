@@ -136,3 +136,31 @@
 - **C-18 回退待裁**：子代理按 K1 finding 将 `termbase/relations.rs` 的 `trans` 改取“译法”列后，①重名组 25→265，`d7_closure::real_repo_d7_closure` 失败（D3 27 组判例按**原文**列构建：Gehalt／import、θεωρία、अधर्म 等；`d3-cases.md` 第 22 组“—（无原文）”亦明证）。为守 D7 既有收口门禁已回退该文件改动，C-18 保持 `CONFIRMED_DEFECT`；待用户裁定：维持 D3/D7 原文主形口径并订正文档，或改为中文译法口径并重建 D3/D7 数据集（265 组）。
 - 验证：`cargo test --locked` **1,560 通过／0 失败**（lib 1,524＋集成 36）；`cargo fmt --check`／`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`／`cargo deny check` 通过；重编 release 后本地 `sep check --all` **27／30**，仅余环境物三红（`layout` 的嵌套 `.mimosa`／`results-full`、`junk` 与 `golden check_junk` 的根 `.screenshots`），`sep check term-pool` 通过（i1 0／i2 0）。
 - 总计（截至第二批）：`FIXED` **136／206**（high 19 全清／medium 114／low 3），余 `CONFIRMED_DEFECT` **70**（medium 1＝C-18／low 69）；K3 仍未收口，073 计数保持 **124 单元／81 完成／43 剩余**。
+
+## 7 K3 第三批（low 69 条，7 个子代理切片，2026-12-28）
+
+- 范围：用户“继续K3”后按文件所有权切 7 片（清单与报告归档 `results/k3-b3/`，主代理整合记录 `results/k3-b3/MAIN-NOTES.md`）。
+- 结果：**69 条全部关闭**（68 fixed＋1 already_fixed：B-08 已在第二批修复）；新增 **90 个回归测试**（子代理 88＋主代理 2）；库测试 1,524→1,614，总计 **1,650 通过**。
+
+| 切片 | 条数 | 关闭 | 修改文件 | 新增测试 |
+| ---- | ---: | ---- | ---- | ----: |
+| k3b3-1 | 10 | 10（B-08 already_fixed） | .github/workflows/rust.yml、checks/py_manifest.rs、compare.rs、detect_updates.rs、http.rs、progress.rs（math_zh.rs 核对未改） | 12 |
+| k3b3-2 | 9 | 9 | campaign.rs、checks/mulu.rs、checks/prose.rs、checks/tables_images.rs、drift_scan.rs、merkle.rs | 13 |
+| k3b3-3 | 10 | 10 | rules/standards.json、catalog_bundle.rs、checks/doc_shape.rs、checks/roundtrip_drift.rs、checks/terms.rs、journal.rs、summary_sync.rs | 14 |
+| k3b3-4 | 10 | 10 | .github/workflows/sonar.yml、rules/pipeline.json、checks/gen_en_summary.rs、checks/stages.rs、checks/standards.rs、fetch.rs、termbase/coverage.rs | 15 |
+| k3b3-5 | 10 | 10 | checks/academic.rs、checks/fidelity.rs、checks/grammar.rs、checks/register.rs、checks/term_anchor.rs、journal_view.rs、stage_of.rs、termbase/tbx_export.rs | 10 |
+| k3b3-6 | 10 | 10 | checks/cite.rs、checks/en_source.rs、checks/measure.rs、checks/punct.rs、checks/v2.rs、replay_state.rs、task.rs、termbase/relations.rs（C-19 仅引号） | 12 |
+| k3b3-7 | 10 | 10 | checks/biblio.rs、checks/divergence.rs、parser.rs、patch_pool.rs、termbase/extract.rs、termbase/write.rs、xref.rs | 12 |
+| **合计** | **69** | **69** | — | **88＋2＝90** |
+
+- 主代理跨文件收口：
+  - A-15 黄金基准：`check_academic`／`check_academic_strict` expected 更新（entry 15→14，3 条 `sep-core/SUPPLY-CHAIN.md` 告警清零，strict exit 1→0）。
+  - D-30：`fetch.rs::referenced_assets` 改调 `parser::package_asset_refs`（单双引号／srcset／style／object data），新增解析覆盖测试；真实库 `turing-machine` 新检出 2 个缺失对象 `Sall-jessy.svg`／`tmall-jessy.svg`，`fetch_audit` 黄金基准按规程更新（complete 1877→1876、missing_fetchable_total 2）。
+  - D-28：`en_integrity::run` 消费 `PatchPool.errors`（并入 errors／hard_total，坏补丁即红），新增 `corrupt_patch_pool_is_hard_error`。
+  - A-23 同型：`checks/divergence.rs` 钉子摘要改字符安全截断。
+  - A-25 同步：`rules/pipeline.json` criteria_carrier.note 改为全部登记口径；`checks/stages.rs::carrier_ok` 删除 tools/*.py 回退。
+  - E-16／E-20／E-23：`rules/05/ci-workflows.md`、`.github/workflows/checks.yml` 注释、`DEPENDENCIES.md` 与 `rules/05/rust-engineering.md` R3.6 登记 `cargo-llvm-cov=0.9.4`。
+  - D-25 夹具：backfill 两处 journal 测试事件补 `seq`；tbx_export `Row` 补 Debug；stage_of 消除 result_large_err。
+- 跨批遗留（未强改）：E-22 standards 路径存在性校验未加（数据已修）；B-60 anchor-none 未迁移／CLI 未接线（新默认＋旧回退＋env 可用）；C-37 catalog-verdict 未重跑；C-10 specs/069 extract-report 未重生成；B-12 其它 --out 静默写盘、A-21／B-24 严格夹具影响、C-49 历史 255 条 manifest 留待后续。
+- 验证：`cargo test --locked` **1,650 通过／0 失败**（lib 1,614＋集成 36）；`cargo fmt --check`／`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`／`cargo deny check` 通过；重编 release 后本地 `sep check --all` **27／30**（仅环境物 `layout`／`junk`／`golden check_junk` 三红，同前两批）；`sep check term-pool` 通过（i1 0／i2 0）；`sep golden --all` 48 通过／1 失败（仅 `check_junk` 环境物）／4 退役。
+- 总计（截至第三批）：`FIXED` **205／206**（high 19 全清／medium 114／low 72），仅余 `CONFIRMED_DEFECT` **1**（C-18，medium，待裁）；K3 仍未收口，073 计数保持 **124 单元／81 完成／43 剩余**。

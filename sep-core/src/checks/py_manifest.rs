@@ -13,6 +13,7 @@ use serde_json::json;
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeSet, HashMap};
 use std::fs;
+use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
@@ -399,6 +400,52 @@ fn resolve_out(root: &Path, out: Option<&str>) -> PathBuf {
     }
 }
 
+fn write_atomic(path: &Path, bytes: &[u8]) -> Result<(), String> {
+    if path.is_dir() {
+        return Err(format!("目标路径是目录，拒绝覆盖：{}", path.display()));
+    }
+    let dir = match path.parent() {
+        Some(p) if !p.as_os_str().is_empty() => p,
+        _ => Path::new("."),
+    };
+    fs::create_dir_all(dir).map_err(|e| format!("建目录 {} 失败: {e}", dir.display()))?;
+    let name = path
+        .file_name()
+        .map(|n| n.to_string_lossy().into_owned())
+        .unwrap_or_else(|| "py-manifest".to_string());
+    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = dir.join(format!(".{name}.{}.{seq}.tmp", std::process::id()));
+    let mut f = match fs::File::create(&tmp) {
+        Ok(f) => f,
+        Err(e) => {
+            let _ = fs::remove_file(&tmp);
+            return Err(format!("写临时文件 {} 失败: {e}", tmp.display()));
+        }
+    };
+    if let Err(e) = f.write_all(bytes).and_then(|()| f.sync_all()) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写临时文件 {} 失败: {e}", tmp.display()));
+    }
+    drop(f);
+    let back = match fs::read(&tmp) {
+        Ok(b) => b,
+        Err(e) => {
+            let _ = fs::remove_file(&tmp);
+            return Err(format!("回读临时文件 {} 失败: {e}", tmp.display()));
+        }
+    };
+    if back != bytes {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("临时文件回读不一致：{}", tmp.display()));
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("替换 {} 失败: {e}", path.display()));
+    }
+    Ok(())
+}
+
 /// 校验已入库冻结清单与当前重算结果逐字节一致（供 `python-zero` 门内容防漂移复用）。
 pub(crate) fn verify_manifest(root: &Path) -> Result<(), String> {
     let rows = build_rows(root)?;
@@ -440,14 +487,8 @@ pub fn run(root: &Path, write: bool, out: Option<&str>) -> Envelope {
         })
     };
     if write {
-        if let Some(parent) = path.parent()
-            && let Err(err) = fs::create_dir_all(parent)
-        {
-            return Envelope::new("audit.py-manifest", EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("E_WRITE", format!("建目录失败: {err}"))]);
-        }
         let previous = fs::read(&path).ok();
-        if let Err(err) = fs::write(&path, &payload) {
+        if let Err(err) = write_atomic(&path, &payload) {
             return Envelope::new("audit.py-manifest", EXIT_DATA_ERROR)
                 .with_errors(vec![Diagnostic::error("E_WRITE", format!("写清单失败: {err}"))]);
         }
@@ -612,6 +653,63 @@ mod tests {
         fs::write(&script, "pass  # changed\n").unwrap();
         let err = verify_manifest(&root).unwrap_err();
         assert!(err.contains("冻结清单"), "{err}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    /// B-27：--write 写回必须经同目录临时文件＋rename，不得原地覆盖旧 inode。
+    #[test]
+    fn write_is_atomic_and_leaves_no_tmp() {
+        let nanos = std::time::SystemTime::now()
+            .duration_since(std::time::UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-py-atomic-{}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("specs/x/bin")).unwrap();
+        let script = root.join("specs/x/bin/a.py");
+        fs::write(&script, "pass\n").unwrap();
+        let git = |args: &[&str]| {
+            let out = Command::new("git").args(args).current_dir(&root).output().unwrap();
+            assert!(
+                out.status.success(),
+                "git {:?}: {}",
+                args,
+                String::from_utf8_lossy(&out.stderr)
+            );
+        };
+        git(&["init", "-q"]);
+        git(&["add", "."]);
+        git(&[
+            "-c",
+            "user.name=t",
+            "-c",
+            "user.email=t@example.invalid",
+            "-c",
+            "commit.gpgsign=false",
+            "commit",
+            "-q",
+            "-m",
+            "init",
+        ]);
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let manifest = root.join(MANIFEST_REL);
+        let old = fs::read(&manifest).unwrap();
+        let link = manifest.parent().unwrap().join("manifest.link.tsv");
+        fs::hard_link(&manifest, &link).unwrap();
+        fs::write(&script, "print(2)\n").unwrap();
+        let env = run(&root, true, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let new = fs::read(&manifest).unwrap();
+        assert_ne!(new, old, "脚本变更后清单应重算变化");
+        assert_eq!(fs::read(&link).unwrap(), old, "原子替换不得原地改旧 inode");
+        let leftovers: Vec<String> = fs::read_dir(manifest.parent().unwrap())
+            .unwrap()
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().into_owned())
+            .filter(|n| n.contains(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "不得残留临时文件：{leftovers:?}");
         let _ = fs::remove_dir_all(&root);
     }
 }

@@ -58,13 +58,15 @@ fn ledger_index(root: &Path) -> Option<Vec<(String, Rec)>> {
     Some(out)
 }
 
-fn load_divergences(root: &Path) -> Vec<Value> {
+fn load_divergences(root: &Path) -> Result<Vec<Value>, String> {
+    let rel = "baseline/en-errata/divergences.json";
     let p = root.join("baseline").join("en-errata").join("divergences.json");
-    std::fs::read_to_string(p)
-        .ok()
-        .and_then(|s| serde_json::from_str::<Value>(&s).ok())
-        .and_then(|v| v.get("divergences").and_then(|x| x.as_array()).cloned())
-        .unwrap_or_default()
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("分歧账簿不可读（{rel}）：{e}"))?;
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("分歧账簿非法 JSON（{rel}）：{e}"))?;
+    v.get("divergences")
+        .and_then(|x| x.as_array())
+        .cloned()
+        .ok_or_else(|| format!("分歧账簿缺 divergences 数组（{rel}）"))
 }
 
 fn git_blob_sha(root: &Path, commit: &str, path: &str) -> Option<String> {
@@ -172,11 +174,14 @@ fn check_consistency(
 /// `divergence verify`：三账一致性；返回 (summary, 失败数)。
 pub fn verify(root: &Path, deep: bool) -> (Value, usize) {
     let idx = ledger_index(root);
-    let divs = load_divergences(root);
+    let (divs, div_error) = match load_divergences(root) {
+        Ok(v) => (v, None),
+        Err(e) => (Vec::new(), Some(e)),
+    };
     let sha = |p: &str| sha_of(root, p);
     let blob = |c: &str, p: &str| git_blob_sha(root, c, p);
     let snap = |sp: &str| sha_of(root, sp);
-    let (mut summary, failures) = check_consistency(
+    let (mut summary, mut failures) = check_consistency(
         idx.as_deref(),
         &divs,
         &sha,
@@ -184,6 +189,10 @@ pub fn verify(root: &Path, deep: bool) -> (Value, usize) {
         Some(&blob as BlobFn<'_>),
         Some(&snap as ShaFn<'_>),
     );
+    if let Some(e) = div_error {
+        failures.push(json!({"path": "baseline/en-errata/divergences.json", "reason": e}));
+        summary["failures"] = json!(failures.clone());
+    }
     summary["at"] = json!(crate::summary_sync::utcnow_iso());
     (summary, failures.len())
 }
@@ -359,7 +368,10 @@ pub fn register(root: &Path, paths: &[String], commit: Option<&str>, reason: Opt
             return Envelope::new("check.divergence.register", EXIT_INPUT_MISSING).with_errors(vec![
                 Diagnostic::error(
                     "E_BASE",
-                    format!("{p} 在提交史中找不到原始字节（钉 {}…）", &pin[..pin.len().min(12)]),
+                    format!(
+                        "{p} 在提交史中找不到原始字节（钉 {}…）",
+                        pin.chars().take(12).collect::<String>()
+                    ),
                 ),
             ]);
         };
@@ -990,6 +1002,46 @@ mod tests {
         let rec = idx.iter().find(|(p, _)| p == "en/x.md").unwrap();
         assert_eq!(rec.1.sha256, "bbb");
         assert_eq!(rec.1.slug, "x");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn corrupt_or_missing_divergence_ledger_fails_verify() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-divcorrupt-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline/en-errata")).unwrap();
+        std::fs::write(root.join("baseline/entries.json"), r#"{"entries":[]}"#).unwrap();
+        // 账本损坏：即使所有 pin 都一致，也必须报失败而非按空账绿。
+        std::fs::write(root.join("baseline/en-errata/divergences.json"), "{not json").unwrap();
+        let (summary, failures) = verify(&root, false);
+        assert!(failures > 0, "{summary}");
+        assert!(
+            summary["failures"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|f| f["reason"].as_str().is_some_and(|r| r.contains("分歧账簿非法 JSON"))),
+            "{summary}"
+        );
+        // 账本缺失：同为硬失败。
+        std::fs::remove_file(root.join("baseline/en-errata/divergences.json")).unwrap();
+        let (summary, failures) = verify(&root, false);
+        assert!(failures > 0, "{summary}");
+        assert!(
+            summary["failures"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|f| f["reason"].as_str().is_some_and(|r| r.contains("分歧账簿不可读"))),
+            "{summary}"
+        );
         std::fs::remove_dir_all(&root).ok();
     }
 

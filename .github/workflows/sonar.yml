@@ -33,13 +33,13 @@ jobs:
           PR_BASE: ${{ github.base_ref }}
         # coverage 指标对本仓不适用：本地 CLI/内容管线无覆盖率仪表，且 80% new-coverage
         # 无法在不虚构测试的前提下达成；只保留可靠性/安全/可维护性/重复率/热点门。
+        # 分析类只产报告、不阻断（rules/05/rust-engineering.md R7.4）：不等待质量门。
         with:
           args: >
             -Dsonar.projectKey=taophilosophy_SEP-CN
             -Dsonar.organization=taophilosophy
             -Dsonar.projectName=SEP-CN
             -Dsonar.sourceEncoding=UTF-8
-            -Dsonar.qualitygate.wait=true
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.key={0}', github.event.pull_request.number) || '' }}
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.branch={0}', env.PR_BRANCH) || '' }}
             ${{ github.event_name == 'pull_request' && format('-Dsonar.pullrequest.base={0}', env.PR_BASE) || '' }}

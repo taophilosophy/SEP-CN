@@ -273,39 +273,39 @@ pub(crate) fn check_file(path: &Path, yuanwen: bool) -> Vec<(usize, &'static str
     issues
 }
 
-fn dir_files_sorted(dir: &Path) -> Vec<PathBuf> {
-    let mut files: Vec<PathBuf> = std::fs::read_dir(dir)
-        .map(|rd| {
-            rd.filter_map(Result::ok)
-                .map(|e| e.path())
-                .filter(|p| p.extension().is_some_and(|x| x == "md"))
-                .collect()
-        })
-        .unwrap_or_default();
+fn dir_files_sorted(dir: &Path) -> Result<Vec<PathBuf>, String> {
+    let mut files: Vec<PathBuf> = Vec::new();
+    let rd = std::fs::read_dir(dir).map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))?;
+    for entry in rd {
+        let entry = entry.map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))?;
+        let p = entry.path();
+        if p.extension().is_some_and(|x| x == "md") {
+            files.push(p);
+        }
+    }
     files.sort();
-    files
+    Ok(files)
 }
 
-fn iter_zh(root: &Path) -> Vec<PathBuf> {
+fn iter_zh(root: &Path) -> Result<Vec<PathBuf>, String> {
     let mut out = Vec::new();
     let zh = root.join("zh");
-    let mut dirs: Vec<PathBuf> = std::fs::read_dir(&zh)
-        .map(|rd| {
-            rd.filter_map(Result::ok)
-                .map(|e| e.path())
-                .filter(|p| {
-                    p.is_dir()
-                        && p.file_name().is_some_and(|n| {
-                            let s = n.to_string_lossy();
-                            s.chars().count() == 1 && s.chars().next().is_some_and(char::is_alphabetic)
-                        })
-                })
-                .collect()
-        })
-        .unwrap_or_default();
+    let rd = std::fs::read_dir(&zh).map_err(|e| format!("读目录 {} 失败：{e}", zh.display()))?;
+    let mut dirs: Vec<PathBuf> = Vec::new();
+    for entry in rd {
+        let entry = entry.map_err(|e| format!("读目录 {} 失败：{e}", zh.display()))?;
+        let p = entry.path();
+        if p.is_dir() {
+            let name = entry.file_name();
+            let s = name.to_string_lossy();
+            if s.chars().count() == 1 && s.chars().next().is_some_and(char::is_alphabetic) {
+                dirs.push(p);
+            }
+        }
+    }
     dirs.sort();
     for d in dirs {
-        out.extend(dir_files_sorted(&d));
+        out.extend(dir_files_sorted(&d)?);
     }
     for rel in ROOT_TABLES {
         let p = root.join(rel);
@@ -313,25 +313,26 @@ fn iter_zh(root: &Path) -> Vec<PathBuf> {
             out.push(p);
         }
     }
-    out
+    Ok(out)
 }
 
-fn iter_yuanwen(root: &Path) -> Vec<PathBuf> {
+fn iter_yuanwen(root: &Path) -> Result<Vec<PathBuf>, String> {
     let mut out = Vec::new();
     let en = root.join("en");
-    let mut dirs: Vec<PathBuf> = std::fs::read_dir(&en)
-        .map(|rd| {
-            rd.filter_map(Result::ok)
-                .map(|e| e.path())
-                .filter(|p| p.is_dir())
-                .collect()
-        })
-        .unwrap_or_default();
+    let rd = std::fs::read_dir(&en).map_err(|e| format!("读目录 {} 失败：{e}", en.display()))?;
+    let mut dirs: Vec<PathBuf> = Vec::new();
+    for entry in rd {
+        let entry = entry.map_err(|e| format!("读目录 {} 失败：{e}", en.display()))?;
+        let p = entry.path();
+        if p.is_dir() {
+            dirs.push(p);
+        }
+    }
     dirs.sort();
     for d in dirs {
-        out.extend(dir_files_sorted(&d));
+        out.extend(dir_files_sorted(&d)?);
     }
-    out
+    Ok(out)
 }
 
 fn rel_display(root: &Path, p: &Path) -> String {
@@ -353,6 +354,30 @@ fn to_indent1(v: &Value) -> String {
     String::from_utf8(buf).expect("utf8")
 }
 
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    let dir = path.parent().ok_or_else(|| format!("无父目录：{}", path.display()))?;
+    std::fs::create_dir_all(dir).map_err(|e| format!("建目录失败 {}：{e}", dir.display()))?;
+    let name = path.file_name().and_then(|x| x.to_str()).unwrap_or("report");
+    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = dir.join(format!(".{name}.{}.{seq}.tmp", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("写临时文件失败 {}：{e}", tmp.display()));
+    }
+    let res = match std::fs::rename(&tmp, path) {
+        Ok(()) => Ok(()),
+        Err(_) if path.exists() => std::fs::remove_file(path)
+            .map_err(|e| format!("替换前删除旧文件失败 {}：{e}", path.display()))
+            .and_then(|()| std::fs::rename(&tmp, path).map_err(|e| format!("替换失败 {}：{e}", path.display()))),
+        Err(e) => Err(format!("替换失败 {}：{e}", path.display())),
+    };
+    if res.is_err() {
+        let _ = std::fs::remove_file(&tmp);
+    }
+    res
+}
+
 fn count_tables(text: &str) -> usize {
     let lines: Vec<&str> = text.split('\n').collect();
     parse_tables(&lines)
@@ -364,7 +389,7 @@ fn count_tables(text: &str) -> usize {
 fn corpus(root: &Path, out: &str) -> Result<usize, String> {
     let mut yw_tables: HashMap<String, usize> = HashMap::new();
     let mut yw_imgs: HashMap<String, usize> = HashMap::new();
-    for p in iter_yuanwen(root) {
+    for p in iter_yuanwen(root)? {
         let Ok(text) = std::fs::read_to_string(&p) else {
             continue;
         };
@@ -380,7 +405,7 @@ fn corpus(root: &Path, out: &str) -> Result<usize, String> {
     }
     let mut entries: Vec<Value> = Vec::new();
     let mut seen = std::collections::HashSet::new();
-    for p in iter_zh(root) {
+    for p in iter_zh(root)? {
         let Ok(text) = std::fs::read_to_string(&p) else {
             continue;
         };
@@ -448,7 +473,23 @@ pub fn run(root: &Path, yuanwen: bool, corpus_out: Option<&str>, gate: bool) -> 
                 .with_errors(vec![Diagnostic::error("E_CORPUS", err)]),
         };
     }
-    let files = if yuanwen { iter_yuanwen(root) } else { iter_zh(root) };
+    let files = match if yuanwen { iter_yuanwen(root) } else { iter_zh(root) } {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("check.tables-images", crate::EXIT_INPUT_MISSING)
+                .with_errors(vec![Diagnostic::error("E_INPUT_MISSING", err)]);
+        }
+    };
+    if files.is_empty() {
+        return Envelope::new("check.tables-images", crate::EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error(
+            "E_INPUT_MISSING",
+            if yuanwen {
+                "en/ 下未找到可检查的 Markdown 文件".to_string()
+            } else {
+                "zh/ 下未找到可检查的 Markdown 文件".to_string()
+            },
+        )]);
+    }
     let mut issues: Vec<Value> = Vec::new();
     for p in &files {
         for (lineno, rule, msg) in check_file(p, yuanwen) {
@@ -472,15 +513,17 @@ pub fn run(root: &Path, yuanwen: bool, corpus_out: Option<&str>, gate: bool) -> 
     let mut report = Value::Null;
     if !yuanwen {
         let path = root.join("state/tables-images-report.json");
-        if std::fs::create_dir_all(path.parent().unwrap_or(Path::new("state"))).is_ok() {
-            report = json!(
-                path.strip_prefix(root)
-                    .unwrap_or(&path)
-                    .to_string_lossy()
-                    .replace('\\', "/")
-            );
-            let _ = std::fs::write(&path, to_indent1(&Value::Array(issues.clone())).as_bytes());
+        let body = to_indent1(&Value::Array(issues.clone()));
+        if let Err(e) = write_atomic(&path, &body) {
+            return Envelope::new("check.tables-images", crate::EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_WRITE", e)]);
         }
+        report = json!(
+            path.strip_prefix(root)
+                .unwrap_or(&path)
+                .to_string_lossy()
+                .replace('\\', "/")
+        );
     }
     let code = if gate && hard > 0 { EXIT_VIOLATION } else { EXIT_OK };
     let mut env = Envelope::new("check.tables-images", code).with_data(json!({
@@ -703,7 +746,7 @@ mod tests {
     #[test]
     fn iter_zh_covers_current_layout() {
         let repo = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
-        let files = iter_zh(repo);
+        let files = iter_zh(repo).expect("iter_zh");
         assert!(files.len() > 1000, "iter_zh 仅 {} 件", files.len());
         for p in &files {
             let norm = p.to_string_lossy().replace('\\', "/");
@@ -732,5 +775,49 @@ mod tests {
         assert_eq!(issues[0].1, "read-error");
         assert!(issues[0].2.contains("missing.md"), "{:?}", issues[0]);
         assert!(HARD_RULES.contains(&"read-error"), "read-error 须进硬规则");
+    }
+
+    #[test]
+    fn run_errors_when_zh_dir_missing_or_empty() {
+        let tree = TempTree::new("no-zh");
+        let env = run(&tree.root, false, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.data);
+        assert!(env.errors.iter().any(|e| e.message.contains("zh")), "{:?}", env.errors);
+        // zh 存在但无任何可检查文件同样不得空集假绿
+        std::fs::create_dir_all(tree.root.join("zh")).unwrap();
+        let env = run(&tree.root, false, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.data);
+        assert!(!env.errors.is_empty());
+        // --yuanwen 缺 en 亦显式报错
+        let env = run(&tree.root, true, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_INPUT_MISSING, "{:?}", env.data);
+        assert!(env.errors.iter().any(|e| e.message.contains("en")), "{:?}", env.errors);
+    }
+
+    #[test]
+    fn report_write_failure_is_explicit_error() {
+        let tree = TempTree::new("report-fail");
+        tree.write("zh/a/slug.md", "普通正文。\n");
+        // state 被普通文件占位，create_dir_all 必然失败
+        tree.write("state", "not a directory");
+        let env = run(&tree.root, false, None, false);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{:?}", env.data);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+    }
+
+    #[test]
+    fn report_is_written_atomically_without_temp_residue() {
+        let tree = TempTree::new("report-atomic");
+        tree.write("zh/a/slug.md", "普通正文。\n");
+        let env = run(&tree.root, false, None, false);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let report = tree.root.join("state/tables-images-report.json");
+        assert!(report.is_file());
+        let names: Vec<String> = std::fs::read_dir(tree.root.join("state"))
+            .unwrap()
+            .filter_map(Result::ok)
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .collect();
+        assert_eq!(names, vec!["tables-images-report.json".to_string()], "{names:?}");
     }
 }

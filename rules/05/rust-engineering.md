@@ -31,6 +31,7 @@
 **R3.3** `Cargo.lock` 应入库；CI 应一律 `--locked`；锁文件升级应独立提交，并复跑测试、黄金、clippy、deny。
 **R3.4** release 应生成 SPDX 3.0.1 SBOM、GitHub attestation provenance 与 SHA-256 checksums；不应使用 CycloneDX 或 cosign。
 **R3.5** 不应声称 SPDX 3.0.x 已获 ISO 编号；ISO/IEC 5962:2021 对应 SPDX 2.2.1，Ed.2（SPDX 3.0）发布后另评。
+**R3.6** CI 覆盖率工具应钉版：`cargo-llvm-cov=0.9.4`（与 `specs/080` 实测一致；替代 `cargo-tarpaulin`）；升级须单独提交并回归 coverage job 的 80% 行覆盖硬门。
 - owner：§3；判定器：`cargo deny check`、`cargo tree -d`、release 附件、`rules/standards.json` C68／C69；偏离出口：ADR。
 
 ## 4 构建与测试门

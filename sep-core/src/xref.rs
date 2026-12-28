@@ -7,7 +7,7 @@
 use clap::Subcommand;
 use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
-use std::collections::{BTreeMap, BTreeSet};
+use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::path::{Path, PathBuf};
 
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
@@ -536,6 +536,45 @@ fn has_self_marker(s: &str) -> bool {
 
 fn join_rel(root: &Path, rel: &str) -> PathBuf {
     root.join(rel.replace('/', std::path::MAIN_SEPARATOR_STR))
+}
+
+/// 解析仓库内相对路径并强制落点位于 `root/<subtree>/` 内。
+///
+/// 拒绝绝对路径（含 Windows 前缀／根目录）与 `..` 祖先段；文件存在时再
+/// canonicalize 复核（堵住符号链接越界）。文件不存在返回未 canonicalize 的路径，
+/// 由调用方按“缺失”判违规，不再读取。
+fn confined_path(root: &Path, rel: &str, subtree: &str) -> Result<PathBuf, String> {
+    let norm = rel.replace('\\', "/");
+    if norm.is_empty() {
+        return Err("路径为空".to_string());
+    }
+    let raw = Path::new(&norm);
+    if raw.is_absolute()
+        || norm.split('/').any(|seg| seg == "..")
+        || raw.components().any(|c| {
+            matches!(
+                c,
+                std::path::Component::Prefix(_) | std::path::Component::RootDir | std::path::Component::ParentDir
+            )
+        })
+    {
+        return Err(format!("禁止绝对路径或 ..：{rel}"));
+    }
+    if !norm.starts_with(subtree) {
+        return Err(format!("路径须在 {subtree} 内：{rel}"));
+    }
+    let full = join_rel(root, &norm);
+    if full.exists() {
+        let root_can = std::fs::canonicalize(root).map_err(|e| format!("仓库根不可解析：{e}"))?;
+        let sub_can = root_can.join(subtree.trim_end_matches('/'));
+        let full_can = std::fs::canonicalize(&full).map_err(|e| format!("路径不可解析 {rel}：{e}"))?;
+        if !full_can.starts_with(&sub_can) {
+            return Err(format!("路径越出 {subtree}：{rel}"));
+        }
+        Ok(full_can)
+    } else {
+        Ok(full)
+    }
 }
 
 fn load_sources(root: &Path) -> Result<Vec<Value>, String> {
@@ -1150,23 +1189,33 @@ fn collect_en_sections(text: &str) -> Vec<(String, String)> {
 ///
 /// 中文译文的排版三种写法并存（`1.心理享乐主义` 点号后无空格、
 /// `1.1 支持…` 点号后空格、`1 形而上学…` 无点号），故正则须三种都容。
-fn collect_zh_sections(text: &str) -> Vec<(String, String)> {
+fn zh_section_re() -> &'static regex::Regex {
     static RE: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
-    let re = RE.get_or_init(|| regex::Regex::new(r"^(\d+(?:\.\d+)*)(?:\.\s*|\s+)(\S.{0,40})$").unwrap());
+    RE.get_or_init(|| regex::Regex::new(r"^(\d+(?:\.\d+)*)(?:\.\s*|\s+)(\S.{0,40})$").unwrap())
+}
+
+/// 中文编号节标题的统一判据（`align_items` 与 `quality_recompute` 共用）：
+/// 返回 `(节号, 标题)`；非标题行返回 `None`。
+fn zh_section_heading(line: &str) -> Option<(String, String)> {
+    let t = line.trim();
+    if t.is_empty() || t.starts_with('#') || t.starts_with('>') || t.starts_with("<!--") {
+        return None;
+    }
+    if t.ends_with('。') || t.chars().count() > 42 {
+        return None;
+    }
+    zh_section_re()
+        .captures(t)
+        .map(|c| (c[1].to_string(), c[2].trim().to_string()))
+}
+
+fn collect_zh_sections(text: &str) -> Vec<(String, String)> {
     let mut out: Vec<(String, String)> = Vec::new();
     for line in text.lines() {
-        let t = line.trim();
-        if t.is_empty() || t.starts_with('#') || t.starts_with('>') || t.starts_with("<!--") {
-            continue;
-        }
-        if t.ends_with('。') || t.chars().count() > 42 {
-            continue;
-        }
-        if let Some(c) = re.captures(t) {
-            let sec = c[1].to_string();
+        if let Some((sec, title)) = zh_section_heading(line) {
             // 目录与正文同名节会重复出现；只保留首个即可（判「是否存在」用）。
             if !out.iter().any(|(n, _)| n == &sec) {
-                out.push((sec, c[2].trim().to_string()));
+                out.push((sec, title));
             }
         }
     }
@@ -1207,20 +1256,15 @@ fn count_paras_under(text: &str, sec_prefix: &str) -> usize {
 /// 中文译文常见**一行一段**（非空行分隔而非空行分段），故按非空行计数，
 /// 与 `align` 的 `zh_first/zh_span` 坐标系一致。
 fn count_paras_under_zh(text: &str, sec_no: &str) -> usize {
-    static RE: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
-    let re = RE.get_or_init(|| regex::Regex::new(r"^(\d+(?:\.\d+)*)(?:\.\s*|\s+)").unwrap());
     let mut inside = false;
     let mut n = 0usize;
     for line in text.lines() {
-        let t = line.trim();
-        if t.is_empty() || t.starts_with('#') || t.starts_with('>') || t.starts_with("<!--") {
+        if let Some((sec, _)) = zh_section_heading(line) {
+            inside = sec == sec_no;
             continue;
         }
-        if let Some(c) = re.captures(t)
-            && !t.ends_with('。')
-            && t.chars().count() <= 42
-        {
-            inside = &c[1] == sec_no;
+        let t = line.trim();
+        if t.is_empty() || t.starts_with('#') || t.starts_with('>') || t.starts_with("<!--") {
             continue;
         }
         if inside {
@@ -1524,10 +1568,6 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
         }
 
         // 中侧：按编号标题与正文行区分；标题行做节匹配，正文行做段落分配。
-        let zh_head_re = {
-            static R: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
-            R.get_or_init(|| regex::Regex::new(r"^(\d+(?:\.\d+)*)\s+(\S.{0,40})$").unwrap())
-        };
         // 节号识别：先收全部候选标题行，再剔除目录区。
         //
         // 双语对照页把中文目录与英文目录排在正文前（metaphysics 判例：中文目录
@@ -1535,15 +1575,7 @@ pub fn align_items(root: &Path, items: &[String], dry_run: bool) -> Envelope {
         // 无正文**（每个候选与前一个候选之间没有段落行）。因此：从首个候选起
         // 向后扫，若某候选与前一个候选之间夹有正文行，则它已是正文标题；
         // 在此之前的所有候选（连续的标题行串）一律作目录剥离。
-        let head_ok = |l: &str| -> Option<String> {
-            if l.starts_with('>') || l.starts_with("<!--") || l.starts_with('#') {
-                return None;
-            }
-            if l.ends_with('。') || l.chars().count() > 42 {
-                return None;
-            }
-            zh_head_re.captures(l).map(|c| c[1].to_string())
-        };
+        let head_ok = |l: &str| -> Option<String> { zh_section_heading(l).map(|(sec, _)| sec) };
         let mut cand: Vec<usize> = Vec::new();
         for (k, (_, l)) in zh_ne.iter().enumerate() {
             if head_ok(l).is_some() {
@@ -1950,6 +1982,39 @@ fn read_jsonl(path: &Path) -> Vec<Value> {
                 .collect()
         })
         .unwrap_or_default()
+}
+
+/// 按 `item_id` 分组的四张评分输入表（`score_items` 循环外一次加载，避免逐条全量重读）。
+#[derive(Default)]
+struct ScoreCorpus {
+    align: HashMap<String, Vec<Value>>,
+    lex: HashMap<String, Vec<Value>>,
+    quality: HashMap<String, Vec<Value>>,
+    para: HashMap<String, Vec<Value>>,
+}
+
+fn group_by_item_id(path: &Path) -> HashMap<String, Vec<Value>> {
+    let mut out: HashMap<String, Vec<Value>> = HashMap::new();
+    for row in read_jsonl(path) {
+        let id = text_of(&row, "item_id").to_string();
+        out.entry(id).or_default().push(row);
+    }
+    out
+}
+
+impl ScoreCorpus {
+    fn load(root: &Path) -> Self {
+        Self {
+            align: group_by_item_id(&root.join(ALIGN_REL)),
+            lex: group_by_item_id(&root.join(LEX_TBX_REL)),
+            quality: group_by_item_id(&root.join(QUALITY_REL)),
+            para: group_by_item_id(&root.join(PARA_INDEX_NONZH_REL)),
+        }
+    }
+
+    fn rows<'a>(map: &'a HashMap<String, Vec<Value>>, id: &str) -> &'a [Value] {
+        map.get(id).map(Vec::as_slice).unwrap_or(&[])
+    }
 }
 
 /// 单值取数：`Value` 的 f64（整型与浮点都收）。
@@ -2513,35 +2578,21 @@ fn dim_edition_traceability(it: &Value, root: &Path) -> DimScore {
 }
 
 /// §17 单条评分：七维算分 → `total`（按可算权重归一到 100 分制）＋`tier`＋`unscored`。
-fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -> Value {
+fn score_item_with_corpus(
+    root: &Path,
+    it: &Value,
+    sources: &[Value],
+    ratio_bands: &Value,
+    corpus: &ScoreCorpus,
+) -> Value {
     let id = text_of(it, "id").to_string();
     let slug = text_of(it, "slug").to_string();
     let lang = text_of(it, "lang").to_string();
 
-    let align_all = read_jsonl(&root.join(ALIGN_REL));
-    let lex_all = read_jsonl(&root.join(LEX_TBX_REL));
-    let quality_all = read_jsonl(&root.join(QUALITY_REL));
-    let para_all = read_jsonl(&root.join(PARA_INDEX_NONZH_REL));
-    let align_rows: Vec<Value> = align_all
-        .iter()
-        .filter(|r| text_of(r, "item_id") == id)
-        .cloned()
-        .collect();
-    let lex_rows: Vec<Value> = lex_all
-        .iter()
-        .filter(|r| text_of(r, "item_id") == id)
-        .cloned()
-        .collect();
-    let quality_rows: Vec<Value> = quality_all
-        .iter()
-        .filter(|r| text_of(r, "item_id") == id)
-        .cloned()
-        .collect();
-    let para_rows: Vec<Value> = para_all
-        .iter()
-        .filter(|r| text_of(r, "item_id") == id)
-        .cloned()
-        .collect();
+    let align_rows = ScoreCorpus::rows(&corpus.align, &id);
+    let lex_rows = ScoreCorpus::rows(&corpus.lex, &id);
+    let quality_rows = ScoreCorpus::rows(&corpus.quality, &id);
+    let para_rows = ScoreCorpus::rows(&corpus.para, &id);
 
     let src_rows: Vec<Value> = edition_dir_of(text_of(it, "sep_edition"))
         .map(|d| root.join(format!("{SRC_PREFIX}{d}/{slug}.jsonl").replace('/', std::path::MAIN_SEPARATOR_STR)))
@@ -2555,16 +2606,16 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
         dim_source_reliability(it, sources),
         dim_completeness(
             it,
-            &align_rows,
-            &para_rows,
+            align_rows,
+            para_rows,
             &src_rows,
             ratio_bands,
-            &quality_rows,
+            quality_rows,
             archive_text.as_deref(),
         ),
-        dim_tbx("terminology", "term", 15.0, 1.5, &lex_rows),
-        dim_tbx("persons", "person", 10.0, 2.0, &lex_rows),
-        dim_structure(&align_rows, !align_rows.is_empty()),
+        dim_tbx("terminology", "term", 15.0, 1.5, lex_rows),
+        dim_tbx("persons", "person", 10.0, 2.0, lex_rows),
+        dim_structure(align_rows, !align_rows.is_empty()),
         dim_scholarly_note(archive_text.as_deref().unwrap_or(""), &lang, archive_text.is_some()),
         dim_edition_traceability(it, root),
     ];
@@ -2612,6 +2663,13 @@ fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -
     })
 }
 
+/// 单条直调入口（保留旧签名，仅供同文件测试）：按需加载一次语料。
+#[cfg(test)]
+fn score_item(root: &Path, it: &Value, sources: &[Value], ratio_bands: &Value) -> Value {
+    let corpus = ScoreCorpus::load(root);
+    score_item_with_corpus(root, it, sources, ratio_bands, &corpus)
+}
+
 /// `sep xref score`：逐条算七维分并写 jsonl（§17）。
 pub fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run: bool) -> Envelope {
     let ds = audit_dataset(root);
@@ -2630,6 +2688,7 @@ pub fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run: bool) 
 
     let mut rows: Vec<Value> = Vec::new();
     let mut failed: Vec<Value> = Vec::new();
+    let corpus = ScoreCorpus::load(root);
     for item_id in items {
         if !ds.items.iter().any(|v| text_of(v, "id") == item_id) {
             failed.push(json!({"item": item_id, "error": "catalog 无此 id"}));
@@ -2640,7 +2699,7 @@ pub fn score_items(root: &Path, items: &[String], out_rel: &str, dry_run: bool) 
             .iter()
             .find(|v| text_of(v, "id") == item_id)
             .expect("已校验存在");
-        rows.push(score_item(root, it, &ds.sources, &ratio_bands));
+        rows.push(score_item_with_corpus(root, it, &ds.sources, &ratio_bands, &corpus));
     }
 
     if !dry_run && !rows.is_empty() {
@@ -2734,6 +2793,10 @@ fn audit_errata_pairing(root: &Path, violations: &mut Vec<String>) {
             continue;
         }
         for (i, row) in rows.iter().enumerate() {
+            if row.len() != head.len() {
+                violations.push(format!("{item}: 第 {} 行字段数不符", i + 2));
+                continue;
+            }
             if field(&head, row, "status") == "open" {
                 open_issues.insert((
                     item.clone(),
@@ -2741,8 +2804,6 @@ fn audit_errata_pairing(root: &Path, violations: &mut Vec<String>) {
                     field(&head, row, "type").to_string(),
                     field(&head, row, "finding").to_string(),
                 ));
-            } else if row.len() != head.len() {
-                violations.push(format!("{item}: 第 {} 行字段数不符", i + 2));
             }
         }
     }
@@ -2875,8 +2936,14 @@ fn audit_dataset(root: &Path) -> Dataset {
                 }
                 for (j, e) in ev.iter().enumerate() {
                     let rel = e.as_str().unwrap_or("");
-                    if rel.is_empty() || !join_rel(root, rel).is_file() {
+                    if rel.is_empty() {
                         violations.push(format!("{tag}: evidence[{j}] 不存在 `{rel}`"));
+                        continue;
+                    }
+                    match confined_path(root, rel, "baseline/xref/evidence/") {
+                        Ok(path) if path.is_file() => {}
+                        Ok(_) => violations.push(format!("{tag}: evidence[{j}] 不存在 `{rel}`")),
+                        Err(msg) => violations.push(format!("{tag}: evidence[{j}] 非法路径 `{rel}`（{msg}）")),
                     }
                 }
             } else {
@@ -2997,36 +3064,40 @@ fn audit_dataset(root: &Path) -> Dataset {
             let rel = text_of(it, "archive_path");
             if !rel.starts_with(TEXT_PREFIX) {
                 violations.push(format!("{tag}: archive_path 须在 {TEXT_PREFIX} 下（现 `{rel}`）"));
-            } else if let Some(prev) = admitted_paths.insert(rel.to_string(), id.to_string()) {
-                violations.push(format!("{tag}: archive_path 与 {prev} 重复 `{rel}`"));
             } else {
-                let abs = join_rel(root, rel);
-                if !abs.is_file() {
-                    violations.push(format!("{tag}: 正文文件不存在 `{rel}`"));
-                } else {
-                    match std::fs::read_to_string(&abs) {
-                        Ok(text) => {
-                            let sha = norm_hash(&text);
-                            if sha != text_of(it, "norm_sha256") {
-                                violations.push(format!(
-                                    "{tag}: norm_sha256 不符（catalog {} / file {}）",
-                                    text_of(it, "norm_sha256"),
-                                    sha
-                                ));
-                            }
-                            let first = text.lines().next().unwrap_or("");
-                            let ok = first.starts_with("<!-- sep-xref: ")
-                                && first.ends_with(" -->")
-                                && serde_json::from_str::<Value>(
-                                    first.trim_start_matches("<!-- sep-xref: ").trim_end_matches(" -->"),
-                                )
-                                .map(|m| text_of(&m, "schema") == TEXT_SCHEMA && text_of(&m, "id") == id)
-                                .unwrap_or(false);
-                            if !ok {
-                                violations.push(format!("{tag}: 正文首行元数据头缺失、非法或 id 不符"));
+                match confined_path(root, rel, TEXT_PREFIX) {
+                    Err(msg) => violations.push(format!("{tag}: archive_path 非法路径 `{rel}`（{msg}）")),
+                    Ok(abs) => {
+                        if let Some(prev) = admitted_paths.insert(rel.to_string(), id.to_string()) {
+                            violations.push(format!("{tag}: archive_path 与 {prev} 重复 `{rel}`"));
+                        } else if !abs.is_file() {
+                            violations.push(format!("{tag}: 正文文件不存在 `{rel}`"));
+                        } else {
+                            match std::fs::read_to_string(&abs) {
+                                Ok(text) => {
+                                    let sha = norm_hash(&text);
+                                    if sha != text_of(it, "norm_sha256") {
+                                        violations.push(format!(
+                                            "{tag}: norm_sha256 不符（catalog {} / file {}）",
+                                            text_of(it, "norm_sha256"),
+                                            sha
+                                        ));
+                                    }
+                                    let first = text.lines().next().unwrap_or("");
+                                    let ok = first.starts_with("<!-- sep-xref: ")
+                                        && first.ends_with(" -->")
+                                        && serde_json::from_str::<Value>(
+                                            first.trim_start_matches("<!-- sep-xref: ").trim_end_matches(" -->"),
+                                        )
+                                        .map(|m| text_of(&m, "schema") == TEXT_SCHEMA && text_of(&m, "id") == id)
+                                        .unwrap_or(false);
+                                    if !ok {
+                                        violations.push(format!("{tag}: 正文首行元数据头缺失、非法或 id 不符"));
+                                    }
+                                }
+                                Err(e) => violations.push(format!("{tag}: 读正文失败：{e}")),
                             }
                         }
-                        Err(e) => violations.push(format!("{tag}: 读正文失败：{e}")),
                     }
                 }
             }
@@ -3957,5 +4028,208 @@ mod tests {
 
         let none: Vec<Value> = vec![];
         assert!(!dim_tbx("terminology", "term", 15.0, 1.5, &none).computable);
+    }
+
+    #[test]
+    fn k3_align_and_quality_share_zh_section_heading_rule() {
+        // 共用判据：点号后无空格／有空格／无点号三种写法。
+        assert_eq!(
+            zh_section_heading("1.导言"),
+            Some(("1".to_string(), "导言".to_string()))
+        );
+        assert_eq!(
+            zh_section_heading("1. 导言"),
+            Some(("1".to_string(), "导言".to_string()))
+        );
+        assert_eq!(
+            zh_section_heading("1.1 小节"),
+            Some(("1.1".to_string(), "小节".to_string()))
+        );
+        assert_eq!(
+            zh_section_heading("1 导言"),
+            Some(("1".to_string(), "导言".to_string()))
+        );
+        assert_eq!(zh_section_heading("正文一句。"), None);
+        let zh = "1.导言\n正文甲。\n2. 立场\n正文乙。\n";
+        assert_eq!(
+            collect_zh_sections(zh)
+                .iter()
+                .map(|(n, _)| n.as_str())
+                .collect::<Vec<_>>(),
+            vec!["1", "2"]
+        );
+        assert_eq!(count_paras_under_zh(zh, "1"), 1);
+        assert_eq!(count_paras_under_zh(zh, "2"), 1);
+
+        // 经 align_items：旧实现把 `1.导言` 当正文（zh_heads=0），与 quality 口径不一致。
+        let root = temp_root("align-dot");
+        let id = "pt-demo__consciousness";
+        let cat = root.join(CATALOG_REL);
+        let mut item: Value = serde_json::from_str(std::fs::read_to_string(&cat).unwrap().trim()).unwrap();
+        item["sep_edition"] = json!("Winter 2019");
+        let body = "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness\"} -->\n\n1.导言\n\n中文导言段。\n\n2. 立场\n\n中文立场段。\n";
+        let text_rel = "translations/pt/consciousness--pt-demo.md";
+        std::fs::write(root.join(text_rel), body).unwrap();
+        item["archive_path"] = json!(text_rel);
+        item["norm_sha256"] = json!(norm_hash(body));
+        std::fs::write(&cat, format!("{}\n", serde_json::to_string(&item).unwrap())).unwrap();
+        let src_rows = [
+            json!({"schema":"sep-cn-xref-src/1","slug":"consciousness","role":"body","order":1,
+                   "heading":"1. Introduction","text":"alpha ".repeat(20)}),
+            json!({"schema":"sep-cn-xref-src/1","slug":"consciousness","role":"body","order":2,
+                   "heading":"2. Positions","text":"beta ".repeat(20)}),
+        ];
+        std::fs::write(
+            root.join("baseline/xref/src/Winter_2019/consciousness.jsonl"),
+            src_rows
+                .iter()
+                .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+                .collect::<String>(),
+        )
+        .unwrap();
+        let env = align_items(&root, &[id.to_string()], true);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?} data={}", env.errors, env.data);
+        let summary = env.data["summary"].as_array().expect("summary");
+        assert_eq!(summary.len(), 1);
+        assert_eq!(summary[0]["zh_heads"], 2, "{:?}", summary[0]);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_audit_errata_pairing_checks_row_width_before_status() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-xref-errata-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline/xref/eval/issues")).unwrap();
+        // open 行多一列：旧实现只在非 open 分支校验列数，此行会绕过列数检查。
+        std::fs::write(
+            root.join("baseline/xref/eval/issues/x.tsv"),
+            format!("{}\np1\ttypo\t误字\t-\t-\topen\textra\n", ISSUE_HEAD.join("\t")),
+        )
+        .unwrap();
+        let mut row: Vec<String> = vec![String::new(); ERRATA_HEAD.len()];
+        let set = |row: &mut Vec<String>, name: &str, v: &str| {
+            if let Some(i) = ERRATA_HEAD.iter().position(|h| *h == name) {
+                row[i] = v.to_string();
+            }
+        };
+        set(&mut row, "item_id", "x");
+        set(&mut row, "p_id", "p1");
+        set(&mut row, "type", "typo");
+        set(&mut row, "defect", "误字");
+        set(&mut row, "status", "open");
+        std::fs::write(
+            root.join(REF_ERRATA_REL),
+            format!("{}\n{}\n", ERRATA_HEAD.join("\t"), row.join("\t")),
+        )
+        .unwrap();
+        let mut violations = Vec::new();
+        audit_errata_pairing(&root, &mut violations);
+        assert!(
+            violations.iter().any(|v| v.contains("字段数不符")),
+            "open 行字段数不符须报违规：{violations:?}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn k3_audit_rejects_path_traversal_in_archive_path_and_evidence() {
+        // archive_path 穿越：translations/../escape.md 不得充作正文。
+        let root = temp_root("arch-trav");
+        let cat = root.join(CATALOG_REL);
+        let mut item: Value = serde_json::from_str(std::fs::read_to_string(&cat).unwrap().trim()).unwrap();
+        item["archive_path"] = json!("translations/../escape.md");
+        let escape =
+            "<!-- sep-xref: {\"schema\":\"sep-cn-xref-text/1\",\"id\":\"pt-demo__consciousness\"} -->\n\n# Esc\n";
+        std::fs::write(root.join("escape.md"), escape).unwrap();
+        item["norm_sha256"] = json!(norm_hash(escape));
+        std::fs::write(&cat, format!("{}\n", serde_json::to_string(&item).unwrap())).unwrap();
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_VIOLATION);
+        let vs = env.data["violations"].as_array().expect("violations");
+        assert!(
+            vs.iter().any(|v| v
+                .as_str()
+                .is_some_and(|s| s.contains("archive_path") && s.contains("非法路径"))),
+            "{vs:?}"
+        );
+        let _ = std::fs::remove_dir_all(&root);
+
+        // sources.evidence 穿越：相对路径指向仓库外（或仓库根）不得充作凭证。
+        let root2 = temp_root("ev-trav");
+        std::fs::write(root2.join("escape.md"), "evidence\n").unwrap();
+        let sp = root2.join(SOURCES_REL);
+        let mut src: Value = serde_json::from_str(&std::fs::read_to_string(&sp).unwrap()).unwrap();
+        src["sources"][0]["evidence"] = json!(["baseline/xref/evidence/../../escape.md"]);
+        std::fs::write(&sp, serde_json::to_string(&src).unwrap()).unwrap();
+        let env2 = run(&root2);
+        assert_eq!(env2.exit_code, EXIT_VIOLATION);
+        let vs2 = env2.data["violations"].as_array().expect("violations");
+        assert!(
+            vs2.iter().any(|v| v
+                .as_str()
+                .is_some_and(|s| s.contains("evidence[0]") && s.contains("非法路径"))),
+            "{vs2:?}"
+        );
+        assert!(confined_path(&root2, "/abs/escape.md", TEXT_PREFIX).is_err());
+        assert!(confined_path(&root2, "translations/../escape.md", TEXT_PREFIX).is_err());
+        let _ = std::fs::remove_dir_all(&root2);
+    }
+
+    #[test]
+    fn k3_score_corpus_groups_rows_by_item_id_once() {
+        let root = std::env::temp_dir().join(format!(
+            "sep-xref-corpus-{}-{}",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos()
+        ));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("baseline/xref/align")).unwrap();
+        let write_rows = |rel: &str, rows: &[Value]| {
+            let body: String = rows
+                .iter()
+                .map(|r| format!("{}\n", serde_json::to_string(r).unwrap()))
+                .collect();
+            std::fs::write(root.join(rel), body).unwrap();
+        };
+        write_rows(
+            ALIGN_REL,
+            &[
+                json!({"item_id": "a", "p_id": "a1"}),
+                json!({"item_id": "a", "p_id": "a2"}),
+                json!({"item_id": "b", "p_id": "b1"}),
+            ],
+        );
+        write_rows(LEX_TBX_REL, &[json!({"item_id": "a", "kind": "term"})]);
+        write_rows(QUALITY_REL, &[json!({"item_id": "b", "p_id": "b1"})]);
+        write_rows(
+            PARA_INDEX_NONZH_REL,
+            &[json!({"item_id": "a"}), json!({"item_id": "b"})],
+        );
+        let corpus = ScoreCorpus::load(&root);
+        assert_eq!(ScoreCorpus::rows(&corpus.align, "a").len(), 2);
+        assert_eq!(ScoreCorpus::rows(&corpus.align, "b").len(), 1);
+        assert!(ScoreCorpus::rows(&corpus.align, "c").is_empty());
+        assert_eq!(ScoreCorpus::rows(&corpus.lex, "a").len(), 1);
+        assert!(ScoreCorpus::rows(&corpus.lex, "b").is_empty());
+        assert_eq!(ScoreCorpus::rows(&corpus.quality, "b").len(), 1);
+        assert!(ScoreCorpus::rows(&corpus.quality, "a").is_empty());
+        assert_eq!(ScoreCorpus::rows(&corpus.para, "a").len(), 1);
+        assert_eq!(ScoreCorpus::rows(&corpus.para, "b").len(), 1);
+        assert!(
+            ScoreCorpus::rows(&corpus.align, "a")
+                .iter()
+                .all(|r| r["item_id"] == "a")
+        );
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

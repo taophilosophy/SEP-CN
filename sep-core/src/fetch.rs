@@ -13,11 +13,7 @@ use std::fs;
 use std::path::Path;
 use std::sync::LazyLock;
 
-static ASSET_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?:src|href)="([^"]+)""#).unwrap());
 static HTML_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<h2|<html|<body|<!DOCTYPE").unwrap());
-static COMMENT_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?s)<!--.*?-->").unwrap());
-static FILENAME_RE: LazyLock<Regex> =
-    LazyLock::new(|| Regex::new(r"(?s)^[A-Za-z0-9][A-Za-z0-9._-]*\.[A-Za-z0-9._-]+$").unwrap());
 
 fn read_file(path: &Path) -> Option<String> {
     let bytes = fs::read(path).ok()?;
@@ -298,6 +294,30 @@ fn render_drift_md(rep: &Value) -> String {
     l.join("\n")
 }
 
+/// 写报告文件：先建父目录，同目录临时文件＋重命名；失败显式返回（D-20）。
+fn write_report_file(path: &str, text: &str) -> Result<(), String> {
+    let path = Path::new(path);
+    let dir = path
+        .parent()
+        .filter(|p| !p.as_os_str().is_empty())
+        .unwrap_or_else(|| Path::new("."));
+    fs::create_dir_all(dir).map_err(|e| format!("建报告目录 {} 失败：{e}", dir.display()))?;
+    let name = path
+        .file_name()
+        .map(|n| n.to_string_lossy().to_string())
+        .unwrap_or_default();
+    let tmp = dir.join(format!(".{name}.{}.tmp", std::process::id()));
+    if let Err(e) = fs::write(&tmp, text) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("写报告临时文件 {} 失败：{e}", tmp.display()));
+    }
+    if let Err(e) = fs::rename(&tmp, path) {
+        let _ = fs::remove_file(&tmp);
+        return Err(format!("替换报告 {} 失败：{e}", path.display()));
+    }
+    Ok(())
+}
+
 pub fn catalog_drift(
     root: &Path,
     latest: bool,
@@ -374,13 +394,22 @@ pub fn catalog_drift(
             rep["changed"] = json!(true);
         }
     }
-    if let Some(path) = json_out
-        && let Ok(text) = serde_json::to_string_pretty(&rep)
-    {
-        let _ = fs::write(path, format!("{text}\n"));
+    if let Some(path) = json_out {
+        let text = match serde_json::to_string_pretty(&rep) {
+            Ok(t) => t,
+            Err(e) => {
+                return Envelope::new("fetch.drift", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_WRITE", format!("序列化漂移报告失败：{e}"))]);
+            }
+        };
+        if let Err(e) = write_report_file(path, &format!("{text}\n")) {
+            return Envelope::new("fetch.drift", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_WRITE", e)]);
+        }
     }
-    if let Some(path) = md {
-        let _ = fs::write(path, format!("{}\n", render_drift_md(&rep)));
+    if let Some(path) = md
+        && let Err(e) = write_report_file(path, &format!("{}\n", render_drift_md(&rep)))
+    {
+        return Envelope::new("fetch.drift", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_WRITE", e)]);
     }
     let changed = rep.get("changed").and_then(|x| x.as_bool()).unwrap_or(false);
     Envelope::new("fetch.drift", if changed { 1 } else { 0 }).with_data(rep)
@@ -684,33 +713,7 @@ fn referenced_assets(root: &Path, slug: &str) -> BTreeSet<String> {
         if !HTML_RE.is_match(&txt) {
             continue;
         }
-        let body = COMMENT_RE.replace_all(&txt, "").to_string();
-        for c in ASSET_RE.captures_iter(&body) {
-            let raw = crate::html_entities::unescape(c.get(1).map(|m| m.as_str()).unwrap_or(""));
-            let src = raw
-                .split('#')
-                .next()
-                .unwrap_or("")
-                .split('?')
-                .next()
-                .unwrap_or("")
-                .to_string();
-            if src.is_empty() || src.contains('/') {
-                continue;
-            }
-            if src.starts_with("http")
-                || src.starts_with('.')
-                || src.starts_with("mailto:")
-                || src.starts_with("javascript:")
-            {
-                continue;
-            }
-            if !FILENAME_RE.is_match(&src) {
-                continue;
-            }
-            if src == "index.html" {
-                continue;
-            }
+        for src in parser::package_asset_refs(&txt) {
             refs.insert(src);
         }
     }
@@ -1204,6 +1207,87 @@ mod tests {
         let _ = fs::remove_dir_all(&dir);
     }
 
+    /// D-20：最小漂移夹具（空快照 vs 空基线，changed=false）。
+    fn drift_root(tag: &str) -> std::path::PathBuf {
+        let dir = tmp_dir(tag);
+        fs::create_dir_all(dir.join("html/_catalog")).unwrap();
+        fs::write(dir.join("html/_catalog/2026-01-01-contents.html"), "").unwrap();
+        fs::create_dir_all(dir.join("baseline")).unwrap();
+        fs::write(
+            dir.join("baseline/catalog.json"),
+            r#"{"items":[],"alias_rows":[],"cluster_mothers":[]}"#,
+        )
+        .unwrap();
+        fs::create_dir_all(dir.join("zh")).unwrap();
+        fs::write(dir.join("zh/SUMMARY.md"), "").unwrap();
+        fs::write(dir.join("zh/mu-lu-s.md"), "").unwrap();
+        dir
+    }
+
+    /// D-20：--json-out／--md 自动建父目录并原子落盘；失败时返回显式 E_WRITE。
+    #[test]
+    fn catalog_drift_creates_report_parents_and_writes_files() {
+        let root = drift_root("drift-out");
+        let out_json = root.join("reports/nested/drift.json");
+        let out_md = root.join("reports/nested/drift.md");
+        let json_s = out_json.to_string_lossy().to_string();
+        let md_s = out_md.to_string_lossy().to_string();
+        let env = catalog_drift(
+            &root,
+            false,
+            Some("html/_catalog/2026-01-01-contents.html"),
+            false,
+            Some(json_s.as_str()),
+            Some(md_s.as_str()),
+        );
+        assert_eq!(env.exit_code, 0, "{:?}", env.errors);
+        let saved: Value = serde_json::from_str(&fs::read_to_string(&out_json).expect("读 json 报告")).expect("解析");
+        assert!(saved.get("catalog").is_some(), "{saved}");
+        let md = fs::read_to_string(&out_md).expect("读 md 报告");
+        assert!(md.contains("上游目录漂移巡检"), "{md}");
+        let leftover: Vec<String> = fs::read_dir(root.join("reports/nested"))
+            .expect("read dir")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.contains(".tmp"))
+            .collect();
+        assert!(leftover.is_empty(), "不得残留临时件：{leftover:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    /// D-20：报告目标不可写（被目录占据）必须显式失败，不得静默返回 changed 退出码。
+    #[test]
+    fn catalog_drift_reports_write_failure_with_e_write() {
+        let root = drift_root("drift-fail");
+        let blocked = root.join("blocked");
+        fs::create_dir_all(&blocked).unwrap();
+        let blocked_s = blocked.to_string_lossy().to_string();
+        let env = catalog_drift(
+            &root,
+            false,
+            Some("html/_catalog/2026-01-01-contents.html"),
+            false,
+            Some(blocked_s.as_str()),
+            None,
+        );
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        // md 路径失败同样显式报错（json 已成功写入后仍需中止返回错误）
+        let out_json = root.join("r.json");
+        let json_s = out_json.to_string_lossy().to_string();
+        let env2 = catalog_drift(
+            &root,
+            false,
+            Some("html/_catalog/2026-01-01-contents.html"),
+            false,
+            Some(json_s.as_str()),
+            Some(blocked_s.as_str()),
+        );
+        assert_eq!(env2.exit_code, EXIT_DATA_ERROR, "{:?}", env2.errors);
+        assert!(env2.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env2.errors);
+        let _ = fs::remove_dir_all(&root);
+    }
+
     /// D-16：联网补抓闭包抓回全部缺件（含次级页新引用与 404 缺省件），迭代至不动点。
     #[test]
     fn fetch_audit_fix_closure_reaches_fixed_point() {
@@ -1305,6 +1389,23 @@ mod tests {
         let err = env.data["results"][0]["error"].as_str().unwrap_or("");
         assert!(err.contains("迭代上限"), "{env:?}");
         assert!(!env.data["errors"].as_array().unwrap().is_empty());
+        let _ = fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn referenced_assets_uses_parser_for_single_quotes_srcset_and_css() {
+        let dir = tmp_dir("refs-parser");
+        let pkg = dir.join("html/demo");
+        fs::create_dir_all(&pkg).unwrap();
+        fs::write(
+            pkg.join("index.html"),
+            r#"<!DOCTYPE html><html><body><img src='a.png'><img srcset="b.png 1x"><div style="background:url('c.png')"></div><a href='notes.html'>n</a></body></html>"#,
+        )
+        .unwrap();
+        let refs = referenced_assets(&dir, "demo");
+        for want in ["a.png", "b.png", "c.png", "notes.html"] {
+            assert!(refs.contains(want), "缺少 {want}：{refs:?}");
+        }
         let _ = fs::remove_dir_all(&dir);
     }
 }

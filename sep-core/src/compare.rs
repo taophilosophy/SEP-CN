@@ -430,10 +430,13 @@ fn pristine_html(root: &Path, slug: &str, rec: &Value) -> Result<String, Value> 
         .output();
     match out {
         Ok(o) if o.status.success() => Ok(String::from_utf8_lossy(&o.stdout).to_string()),
-        _ => Err(json!({
-            "slug": slug,
-            "error": format!("原始字节不可取（base_commit {}，需完整 git 历史）", &base[..base.len().min(10)]),
-        })),
+        _ => {
+            let head: String = base.chars().take(10).collect();
+            Err(json!({
+                "slug": slug,
+                "error": format!("原始字节不可取（base_commit {head}，需完整 git 历史）"),
+            }))
+        }
     }
 }
 
@@ -1055,6 +1058,38 @@ mod tests {
         );
         assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
         assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// C-42：base_commit 含非 ASCII 时错误信封不得按字节切片 panic。
+    #[test]
+    fn pristine_html_non_ascii_base_commit_does_not_panic() {
+        let root = compare_fixture("non-ascii-base");
+        let pin = sha256_hex(HTML_TWO_SECTIONS.as_bytes());
+        // 本地 html 与钉不符 → 走 divergence 分支；base_commit 为非法提交名且含多字节字符。
+        std::fs::write(root.join("html").join("alpha").join("index.html"), b"tampered").unwrap();
+        std::fs::create_dir_all(root.join("baseline").join("en-errata")).unwrap();
+        let base_commit = "中文基线提交（非 ASCII）";
+        let div = json!({"divergences": [{
+            "path": "html/alpha/index.html",
+            "upstream_sha256": pin,
+            "base_commit": base_commit,
+        }]});
+        std::fs::write(
+            root.join("baseline").join("en-errata").join("divergences.json"),
+            serde_json::to_string_pretty(&div).unwrap(),
+        )
+        .unwrap();
+        let rec = json!({"files": [{
+            "path": "html/alpha/index.html",
+            "sha256": pin.clone(),
+            "kind": "main",
+        }]});
+        let err = pristine_html(&root, "alpha", &rec).expect_err("git show 失败应返回错误信封");
+        let msg = err["error"].as_str().unwrap_or("");
+        assert!(msg.contains("base_commit"), "{msg}");
+        let head: String = base_commit.chars().take(10).collect();
+        assert!(msg.contains(&head), "应含截断的 10 个字符：{msg}");
         let _ = std::fs::remove_dir_all(&root);
     }
 }

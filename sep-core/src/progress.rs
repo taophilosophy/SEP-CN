@@ -8,6 +8,7 @@ use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_OK, Envelope};
 use regex::Regex;
 use serde_json::{Value, json};
 use std::collections::{BTreeMap, BTreeSet, HashSet};
+use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::sync::LazyLock;
 
@@ -93,22 +94,19 @@ fn load_summary(root: &Path) -> Result<Summary, String> {
     })
 }
 
-fn load_baseline(root: &Path) -> (usize, HashSet<String>) {
+fn load_baseline(root: &Path) -> Result<(usize, HashSet<String>), String> {
     let p = root.join("baseline").join("entries.json");
-    let Ok(text) = std::fs::read_to_string(p) else {
-        return (0, HashSet::new());
-    };
-    let Ok(v) = serde_json::from_str::<Value>(&text) else {
-        return (0, HashSet::new());
-    };
-    let slugs: HashSet<String> = v["entries"]
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("读 {} 失败：{e}", p.display()))?;
+    let v: Value = serde_json::from_str(&text).map_err(|e| format!("解析 {} 失败：{e}", p.display()))?;
+    let entries = v["entries"]
         .as_array()
-        .into_iter()
-        .flatten()
+        .ok_or_else(|| format!("{} 缺 entries 数组", p.display()))?;
+    let slugs: HashSet<String> = entries
+        .iter()
         .filter_map(|e| e["slug"].as_str())
         .map(str::to_string)
         .collect();
-    (slugs.len(), slugs)
+    Ok((slugs.len(), slugs))
 }
 
 fn walk_tasks(dir: &Path, out: &mut Vec<PathBuf>) {
@@ -208,23 +206,22 @@ fn load_journal(root: &Path) -> Result<JournalLoad, String> {
     let mut node_count: BTreeMap<String, usize> = BTreeMap::new();
     let mut backfilled = HashSet::new();
     let mut files = Vec::new();
-    walk_ndjson(&root.join("journal"), &mut files);
+    walk_ndjson(&root.join("journal"), &mut files)?;
     files.sort();
     for p in files {
         let Some(slug) = p.file_stem().map(|s| s.to_string_lossy().to_string()) else {
             continue;
         };
-        let Ok(text) = std::fs::read_to_string(&p) else {
-            continue;
-        };
+        let text = std::fs::read_to_string(&p).map_err(|e| format!("读 {} 失败：{e}", p.display()))?;
         let mut done = BTreeSet::new();
-        let mut ok = true;
         let mut backfill = false;
-        for line in text.lines().map(str::trim).filter(|l| !l.is_empty()) {
-            let Ok(ev) = serde_json::from_str::<Value>(line) else {
-                ok = false;
-                break;
-            };
+        for (idx, raw_line) in text.lines().enumerate() {
+            let line = raw_line.trim();
+            if line.is_empty() {
+                continue;
+            }
+            let ev: Value =
+                serde_json::from_str(line).map_err(|e| format!("{} 第 {} 行非法 JSON：{e}", p.display(), idx + 1))?;
             if ev["type"].as_str() == Some("pass")
                 && let Some(n) = ev["node"].as_str().filter(|s| !s.is_empty())
             {
@@ -233,9 +230,6 @@ fn load_journal(root: &Path) -> Result<JournalLoad, String> {
                     backfill = true;
                 }
             }
-        }
-        if !ok {
-            continue;
         }
         for n in &done {
             *node_count.entry(n.clone()).or_default() += 1;
@@ -248,18 +242,22 @@ fn load_journal(root: &Path) -> Result<JournalLoad, String> {
     Ok((passed, node_count, backfilled))
 }
 
-fn walk_ndjson(dir: &Path, out: &mut Vec<PathBuf>) {
-    let Ok(rd) = std::fs::read_dir(dir) else {
-        return;
+fn walk_ndjson(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
+    let rd = match std::fs::read_dir(dir) {
+        Ok(rd) => rd,
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => return Ok(()),
+        Err(e) => return Err(format!("读目录 {} 失败：{e}", dir.display())),
     };
-    for e in rd.filter_map(Result::ok) {
+    for e in rd {
+        let e = e.map_err(|e| format!("读目录 {} 失败：{e}", dir.display()))?;
         let p = e.path();
         if p.is_dir() {
-            walk_ndjson(&p, out);
+            walk_ndjson(&p, out)?;
         } else if p.extension().is_some_and(|x| x == "ndjson") {
             out.push(p);
         }
     }
+    Ok(())
 }
 
 struct Skeleton {
@@ -313,6 +311,52 @@ fn join_blockers(t: &Value) -> String {
     }
 }
 
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    if path.is_dir() {
+        return Err(format!("目标路径是目录，拒绝覆盖：{}", path.display()));
+    }
+    let dir = match path.parent() {
+        Some(p) if !p.as_os_str().is_empty() => p,
+        _ => Path::new("."),
+    };
+    std::fs::create_dir_all(dir).map_err(|e| format!("建目录 {} 失败：{e}", dir.display()))?;
+    let name = path
+        .file_name()
+        .map(|n| n.to_string_lossy().into_owned())
+        .unwrap_or_else(|| "progress".to_string());
+    static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+    let seq = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = dir.join(format!(".{name}.{}.{seq}.tmp", std::process::id()));
+    let mut f = match std::fs::File::create(&tmp) {
+        Ok(f) => f,
+        Err(e) => {
+            let _ = std::fs::remove_file(&tmp);
+            return Err(format!("写临时文件 {} 失败：{e}", tmp.display()));
+        }
+    };
+    if let Err(e) = f.write_all(text.as_bytes()).and_then(|()| f.sync_all()) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("写临时文件 {} 失败：{e}", tmp.display()));
+    }
+    drop(f);
+    let back = match std::fs::read_to_string(&tmp) {
+        Ok(back) => back,
+        Err(e) => {
+            let _ = std::fs::remove_file(&tmp);
+            return Err(format!("回读临时文件 {} 失败：{e}", tmp.display()));
+        }
+    };
+    if back != text {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("临时文件回读不一致：{}", tmp.display()));
+    }
+    if let Err(e) = std::fs::rename(&tmp, path) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("替换 {} 失败：{e}", path.display()));
+    }
+    Ok(())
+}
+
 /// CLI 入口：`sep progress [--out PATH]`。
 pub fn run(root: &Path, out: Option<&str>) -> Envelope {
     let summary = match load_summary(root) {
@@ -321,7 +365,12 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
             return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_SUMMARY", e)]);
         }
     };
-    let (baseline_n, baseline_slugs) = load_baseline(root);
+    let (baseline_n, baseline_slugs) = match load_baseline(root) {
+        Ok(v) => v,
+        Err(e) => {
+            return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_BASELINE", e)]);
+        }
+    };
     let tasks = load_tasks(root);
     let (nodes, mand) = match load_pipeline(root) {
         Ok(v) => v,
@@ -503,7 +552,7 @@ pub fn run(root: &Path, out: Option<&str>) -> Envelope {
         }
         None => root.join("zh").join("PROGRESS.md"),
     };
-    if let Err(e) = std::fs::write(&out_path, lines.join("\n")) {
+    if let Err(e) = write_atomic(&out_path, &lines.join("\n")) {
         return Envelope::new("progress", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
             "E_WRITE",
             format!("{}: {e}", out_path.display()),
@@ -795,6 +844,109 @@ mod tests {
         let (formal, s) = skeleton_stats(&root, HashSet::new());
         assert_eq!(s.skeleton, s.skeleton_onledger + s.skeleton_offledger);
         assert_eq!(formal, s.skeleton + s.body);
-        std::fs::remove_dir_all(&root).ok();
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    fn progress_fixture(tag: &str) -> PathBuf {
+        let root = tmp(tag);
+        std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        std::fs::write(root.join("zh").join("SUMMARY.md"), "## a\n\n* [标题](a/x.md)\n").unwrap();
+        std::fs::write(root.join("zh").join("a").join("x.md"), "# 标题\n\n短。\n").unwrap();
+        std::fs::create_dir_all(root.join("baseline")).unwrap();
+        std::fs::write(
+            root.join("baseline").join("entries.json"),
+            r#"{"entries":[{"slug":"a-x"}]}"#,
+        )
+        .unwrap();
+        std::fs::create_dir_all(root.join("rules")).unwrap();
+        std::fs::write(
+            root.join("rules").join("pipeline.json"),
+            r#"{"nodes":[{"id":"tr-02"}],"mandatory_minimum":{"nodes":["tr-02"]}}"#,
+        )
+        .unwrap();
+        write_naming(&root);
+        std::fs::create_dir_all(root.join("tasks")).unwrap();
+        root
+    }
+
+    /// D-21：基线事实源缺失/损坏不得静默按 0 生成报告并退出 0。
+    #[test]
+    fn baseline_missing_or_corrupt_is_data_error() {
+        let root = progress_fixture("baseline-corrupt");
+        let baseline = root.join("baseline").join("entries.json");
+        std::fs::remove_file(&baseline).unwrap();
+        let env = run(&root, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_BASELINE"), "{:?}", env.errors);
+        std::fs::write(&baseline, "{broken").unwrap();
+        let env = run(&root, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_BASELINE"), "{:?}", env.errors);
+        assert!(!root.join("zh").join("PROGRESS.md").exists(), "失败时不得写出进度报告");
+        std::fs::write(&baseline, r#"{"entries":[{"slug":"a-x"}]}"#).unwrap();
+        let env = run(&root, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// D-21：journal 非法 JSON 行或不可读文件必须显式报错，不得整件静默丢弃。
+    #[test]
+    fn journal_malformed_line_and_unreadable_file_are_errors() {
+        let root = tmp("journal-errors");
+        write_naming(&root);
+        write_ndjson(&root, "a-badjson", &[json!({"type":"pass","node":"draft"})]);
+        let bad = root.join("journal").join("a").join("a-badjson.ndjson");
+        std::fs::write(&bad, "{\"type\":\"pass\",\"node\":\"draft\"}\nnot-json\n").unwrap();
+        let err = load_journal(&root).unwrap_err();
+        assert!(err.contains("非法 JSON"), "{err}");
+        std::fs::remove_file(&bad).unwrap();
+        let unreadable = root.join("journal").join("a").join("b-unreadable.ndjson");
+        std::fs::write(&unreadable, b"\xff\xfe\x00").unwrap();
+        let err = load_journal(&root).unwrap_err();
+        assert!(err.contains("b-unreadable"), "{err}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// D-32：PROGRESS.md 写回须经同目录临时文件＋rename，成功不残留临时文件。
+    #[test]
+    fn write_is_atomic_and_leaves_no_tmp() {
+        let root = progress_fixture("write-atomic");
+        let out = root.join("zh").join("PROGRESS.md");
+        std::fs::write(&out, "old-report").unwrap();
+        let link = root.join("zh").join("PROGRESS.link.md");
+        std::fs::hard_link(&out, &link).unwrap();
+        let env = run(&root, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let text = std::fs::read_to_string(&out).unwrap();
+        assert!(text.starts_with("# 项目进度"), "{text}");
+        assert_eq!(
+            std::fs::read_to_string(&link).unwrap(),
+            "old-report",
+            "原子替换不得原地改旧 inode"
+        );
+        let leftovers: Vec<String> = std::fs::read_dir(root.join("zh"))
+            .unwrap()
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().into_owned())
+            .filter(|n| n.contains(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "不得残留临时文件：{leftovers:?}");
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    /// D-32：--out 指向尚不存在的父目录时须显式创建并写出；写入失败报 E_WRITE。
+    #[test]
+    fn out_creates_missing_parent_dirs_and_reports_write_failure() {
+        let root = progress_fixture("out-parent");
+        let env = run(&root, Some("reports/nested/PROGRESS.md"));
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        let out = root.join("reports").join("nested").join("PROGRESS.md");
+        assert!(out.is_file());
+        assert!(std::fs::read_to_string(&out).unwrap().starts_with("# 项目进度"));
+        std::fs::write(root.join("blocked"), "not a dir").unwrap();
+        let env = run(&root, Some("blocked/PROGRESS.md"));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_WRITE"), "{:?}", env.errors);
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

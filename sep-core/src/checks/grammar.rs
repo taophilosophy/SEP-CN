@@ -3,7 +3,7 @@
 
 use crate::axis;
 use crate::checks::prose;
-use crate::{Diagnostic, EXIT_OK, EXIT_VIOLATION, Envelope};
+use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, EXIT_VIOLATION, Envelope};
 use rayon::prelude::*;
 use regex::Regex;
 use serde::Serialize;
@@ -80,24 +80,30 @@ fn state_path(root: &Path, slug: &str) -> PathBuf {
     root.join("state").join("axis").join(format!("{slug}.grammar.json"))
 }
 
-fn load_ja_lexicon(root: &Path) -> (Vec<String>, Vec<String>) {
+fn load_ja_lexicon(root: &Path) -> Result<(Vec<String>, Vec<String>), String> {
     let path = root.join("tools").join("data").join("ja-loanwords.json");
-    let Some(text) = axis::read_doc(&path) else {
-        return (Vec::new(), Vec::new());
-    };
-    let Ok(v) = serde_json::from_str::<Value>(&text) else {
-        return (Vec::new(), Vec::new());
-    };
-    let list = |k: &str| -> Vec<String> {
-        v.get(k)
+    let text = axis::read_doc(&path)
+        .ok_or_else(|| "日源词表缺失或不可读：tools/data/ja-loanwords.json（G-18/G-19 不得静默关闭）".to_string())?;
+    let v: Value =
+        serde_json::from_str(&text).map_err(|e| format!("日源词表非法 JSON：tools/data/ja-loanwords.json（{e}）"))?;
+    let list = |k: &str| -> Result<Vec<String>, String> {
+        let arr = v
+            .get(k)
             .and_then(|x| x.as_array())
-            .map(|a| a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect())
-            .unwrap_or_default()
+            .ok_or_else(|| format!("日源词表缺 {k} 数组：tools/data/ja-loanwords.json"))?;
+        let mut out = Vec::with_capacity(arr.len());
+        for (i, x) in arr.iter().enumerate() {
+            let s = x
+                .as_str()
+                .ok_or_else(|| format!("日源词表 {k}[{i}] 非字符串：tools/data/ja-loanwords.json"))?;
+            out.push(s.to_string());
+        }
+        Ok(out)
     };
-    (list("undecided"), list("deprecated"))
+    Ok((list("undecided")?, list("deprecated")?))
 }
 
-fn scan(root: &Path, path: &Path, rel: &str) -> (String, Vec<Issue>) {
+fn scan(path: &Path, rel: &str, undecided: &[String], deprecated: &[String]) -> (String, Vec<Issue>) {
     let text = axis::read_doc(path).unwrap_or_default();
     let slug = axis::slug_of(path);
     let mut issues = Vec::new();
@@ -114,7 +120,6 @@ fn scan(root: &Path, path: &Path, rel: &str) -> (String, Vec<Issue>) {
             verdict: "pending".to_string(),
         });
     }
-    let (undecided, deprecated) = load_ja_lexicon(root);
     let sentences = axis::sentences(&text);
     for (line_no, _base, sent) in &sentences {
         if FALSE_POSITIVE.iter().any(|fp| sent.contains(fp)) {
@@ -155,7 +160,7 @@ fn scan(root: &Path, path: &Path, rel: &str) -> (String, Vec<Issue>) {
         }
     }
     for (line_no, _base, sent) in &sentences {
-        for w in &deprecated {
+        for w in deprecated {
             if !w.is_empty() && sent.contains(w) {
                 issues.push(Issue {
                     rule: "G-18",
@@ -166,7 +171,7 @@ fn scan(root: &Path, path: &Path, rel: &str) -> (String, Vec<Issue>) {
                 });
             }
         }
-        for w in &undecided {
+        for w in undecided {
             if !w.is_empty() && sent.contains(w) {
                 issues.push(Issue {
                     rule: "G-19",
@@ -273,9 +278,20 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     } else {
         axis::target_paths(root, None)
     };
-    if targets.is_empty() && paths.is_some() {
-        return Envelope::new("audit.grammar", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
+    if targets.is_empty() {
+        let msg = if paths.is_some() {
+            "需要路径或 --all"
+        } else {
+            "没有可检查的 Markdown 目标（zh/ 缺失或为空）"
+        };
+        return Envelope::new("audit.grammar", EXIT_INPUT_MISSING).with_errors(vec![Diagnostic::error("E_INPUT", msg)]);
     }
+    let (undecided, deprecated) = match load_ja_lexicon(root) {
+        Ok(v) => v,
+        Err(err) => {
+            return Envelope::new("audit.grammar", EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error("E_DATA", err)]);
+        }
+    };
     let scanned: Vec<(String, Vec<Issue>, String, String)> = targets
         .par_iter()
         .map(|p| {
@@ -283,7 +299,7 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
                 .strip_prefix(root)
                 .map(|x| x.to_string_lossy().replace('\\', "/"))
                 .unwrap_or_else(|_| p.to_string_lossy().replace('\\', "/"));
-            let (slug, issues) = scan(root, p, &rel);
+            let (slug, issues) = scan(p, &rel, &undecided, &deprecated);
             let hash = fs::read(p).map(|b| sha256_hex(&b)).unwrap_or_default();
             (slug, issues, rel, hash)
         })
@@ -386,7 +402,7 @@ mod tests {
         std::fs::create_dir_all(&root).unwrap();
         let p = root.join("sample.md");
         std::fs::write(&p, text).unwrap();
-        let (_slug, issues) = scan(&root, &p, "sample.md");
+        let (_slug, issues) = scan(&p, "sample.md", &[], &[]);
         let _ = std::fs::remove_dir_all(&root);
         issues.into_iter().map(|i| i.rule).collect()
     }
@@ -422,6 +438,12 @@ mod tests {
         (root, p)
     }
 
+    fn write_lexicon(root: &Path, content: &str) {
+        let dir = root.join("tools").join("data");
+        std::fs::create_dir_all(&dir).unwrap();
+        std::fs::write(dir.join("ja-loanwords.json"), content).unwrap();
+    }
+
     fn pass_values(issues: &[Issue]) -> Vec<Value> {
         issues
             .iter()
@@ -436,7 +458,7 @@ mod tests {
     #[test]
     fn gate_accepts_valid_pass_report() {
         let (root, p) = gate_root("valid");
-        let (slug, issues) = scan(&root, &p, "sample.md");
+        let (slug, issues) = scan(&p, "sample.md", &[], &[]);
         let hash = sha256_hex(&fs::read(&p).unwrap());
         save(&root, &slug, &pass_values(&issues), &hash);
         assert!(gate(&root, &slug, &issues, &hash).is_empty());
@@ -445,7 +467,7 @@ mod tests {
     #[test]
     fn gate_rejects_non_enum_verdict() {
         let (root, p) = gate_root("bad-verdict");
-        let (slug, issues) = scan(&root, &p, "sample.md");
+        let (slug, issues) = scan(&p, "sample.md", &[], &[]);
         let hash = sha256_hex(&fs::read(&p).unwrap());
         let mut vals = pass_values(&issues);
         if let Some(v) = vals.first_mut() {
@@ -459,7 +481,7 @@ mod tests {
     #[test]
     fn gate_rejects_fixed_without_evidence() {
         let (root, p) = gate_root("missing-evidence");
-        let (slug, issues) = scan(&root, &p, "sample.md");
+        let (slug, issues) = scan(&p, "sample.md", &[], &[]);
         let hash = sha256_hex(&fs::read(&p).unwrap());
         let mut vals = pass_values(&issues);
         if let Some(v) = vals.first_mut() {
@@ -473,7 +495,7 @@ mod tests {
     #[test]
     fn gate_rejects_hash_mismatch_and_stale_set() {
         let (root, p) = gate_root("stale");
-        let (slug, issues) = scan(&root, &p, "sample.md");
+        let (slug, issues) = scan(&p, "sample.md", &[], &[]);
         let hash = sha256_hex(&fs::read(&p).unwrap());
         save(&root, &slug, &pass_values(&issues), "deadbeef");
         let probs = gate(&root, &slug, &issues, &hash);
@@ -481,5 +503,51 @@ mod tests {
         save(&root, &slug, &[], &hash);
         let probs = gate(&root, &slug, &issues, &hash);
         assert!(probs.iter().any(|p| p.contains("issue 集合")), "{probs:?}");
+    }
+
+    #[test]
+    fn empty_all_targets_is_not_green() {
+        // A-17 回归：无 zh/ 可扫目标时 --all 曾以空 files／空 problems 判绿。
+        let root = std::env::temp_dir().join(format!("sep-grammar-empty-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(&root).unwrap();
+        let env = run(&root, None, false, false, None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING, "{:?}", env.errors);
+        assert!(env.errors.iter().any(|e| e.code == "E_INPUT"), "{:?}", env.errors);
+        let no_paths: [String; 0] = [];
+        let env = run(&root, Some(&no_paths), false, false, None);
+        assert_eq!(env.exit_code, EXIT_INPUT_MISSING);
+        let _ = std::fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_or_invalid_ja_lexicon_is_explicit_error() {
+        // A-18 回归：词表缺失／损坏曾静默回落空表，G-18/G-19 两条规则随之隐形失效。
+        let root = std::env::temp_dir().join(format!("sep-grammar-ja-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&root);
+        std::fs::create_dir_all(root.join("zh").join("a")).unwrap();
+        std::fs::write(root.join("zh/a/test.md"), "# 样本\n\n这里出现违和感一词。\n").unwrap();
+        let paths = vec!["zh/a/test.md".to_string()];
+        let env = run(&root, Some(&paths), false, false, None);
+        assert_eq!(
+            env.exit_code, EXIT_DATA_ERROR,
+            "缺词表不得静默关闭 G-18/G-19：{:?}",
+            env.errors
+        );
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA"), "{:?}", env.errors);
+        write_lexicon(&root, "{not json");
+        let env = run(&root, Some(&paths), false, false, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "坏 JSON 词表应报数据错误");
+        assert!(env.errors.iter().any(|e| e.code == "E_DATA"), "{:?}", env.errors);
+        write_lexicon(&root, r#"{"undecided": ["违和感"], "deprecated": []}"#);
+        let env = run(&root, Some(&paths), false, false, None);
+        assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
+        assert_eq!(
+            env.data["files"][0]["by_rule"]["G-19"].as_u64(),
+            Some(1),
+            "词表有效时 G-19 应照常命中：{}",
+            env.data
+        );
+        let _ = std::fs::remove_dir_all(&root);
     }
 }

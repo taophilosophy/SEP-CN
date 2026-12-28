@@ -60,16 +60,26 @@ fn walk_json(dir: &Path, out: &mut Vec<PathBuf>) {
     }
 }
 
-fn load_tasks(root: &Path) -> BTreeMap<String, Value> {
+fn load_tasks(root: &Path) -> Result<BTreeMap<String, Value>, Vec<String>> {
     let mut files = Vec::new();
     walk_json(&root.join("tasks"), &mut files);
     let mut out = BTreeMap::new();
+    let mut errors = Vec::new();
     for p in files {
-        let Ok(text) = std::fs::read_to_string(&p) else {
-            continue;
+        let rel = p.strip_prefix(root).unwrap_or(&p).to_string_lossy().replace('\\', "/");
+        let text = match std::fs::read_to_string(&p) {
+            Ok(t) => t,
+            Err(e) => {
+                errors.push(format!("{rel}: 读取失败：{e}"));
+                continue;
+            }
         };
-        let Ok(t) = serde_json::from_str::<Value>(&text) else {
-            continue;
+        let t: Value = match serde_json::from_str(&text) {
+            Ok(t) => t,
+            Err(e) => {
+                errors.push(format!("{rel}: 非法 JSON：{e}"));
+                continue;
+            }
         };
         if t.get("kind").and_then(Value::as_str) != Some("retranslate") {
             continue;
@@ -78,7 +88,16 @@ fn load_tasks(root: &Path) -> BTreeMap<String, Value> {
             out.insert(slug.to_string(), t);
         }
     }
-    out
+    if errors.is_empty() { Ok(out) } else { Err(errors) }
+}
+
+fn load_tasks_checked(root: &Path) -> Result<BTreeMap<String, Value>, Vec<String>> {
+    load_tasks(root)
+}
+
+fn tasks_error(errors: Vec<String>) -> Envelope {
+    Envelope::new("stage", EXIT_DATA_ERROR)
+        .with_errors(errors.into_iter().map(|m| Diagnostic::error("E_TASKS", m)).collect())
 }
 
 fn node_stage<'a>(reg: &'a Value, node_id: &str) -> Option<&'a Value> {
@@ -210,7 +229,11 @@ pub fn run(root: &Path, slug: Option<&str>, all: bool, node: Option<&str>) -> En
         }
     };
     if all {
-        return Envelope::new("stage", EXIT_OK).with_data(show_all(&reg, &load_tasks(root)));
+        let tasks = match load_tasks_checked(root) {
+            Ok(t) => t,
+            Err(errors) => return tasks_error(errors),
+        };
+        return Envelope::new("stage", EXIT_OK).with_data(show_all(&reg, &tasks));
     }
     if let Some(n) = node {
         let pipe = match load_json(root, "rules/pipeline.json") {
@@ -222,7 +245,11 @@ pub fn run(root: &Path, slug: Option<&str>, all: bool, node: Option<&str>) -> En
         return show_node(&reg, &pipe, n);
     }
     if let Some(s) = slug {
-        return show_slug(&reg, &load_tasks(root), s);
+        let tasks = match load_tasks_checked(root) {
+            Ok(t) => t,
+            Err(errors) => return tasks_error(errors),
+        };
+        return show_slug(&reg, &tasks, s);
     }
     Envelope::new("stage", EXIT_INPUT_MISSING)
         .with_errors(vec![Diagnostic::error("E_NO_COMMAND", "需要 slug、--all 或 --node")])
@@ -338,6 +365,33 @@ mod tests {
         assert_eq!(next_stage(&reg, None), Some("1.3.1".to_string()));
         assert_eq!(next_stage(&reg, Some("1.3.1")), Some("2.2".to_string()));
         assert_eq!(next_stage(&reg, Some("2.2")), None);
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn corrupt_task_json_is_explicit_error_not_unknown_slug() {
+        // D-34 回归：损坏任务文件曾被静默跳过，--all 少计、slug 查询误报未知 slug。
+        let root = setup("corrupt");
+        std::fs::write(root.join("tasks").join("a").join("broken.json"), "{not json").unwrap();
+        let env = run(&root, None, true, None);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_TASKS" && e.message.contains("broken.json")),
+            "{:?}",
+            env.errors
+        );
+        // 数据源损坏时不得对任何 slug 给出“未知 slug”的误导结论。
+        for query in ["a", "ghost"] {
+            let env = run(&root, Some(query), false, None);
+            assert_eq!(
+                env.exit_code, EXIT_DATA_ERROR,
+                "{query}：损坏文件不得被当作不存在：{:?}",
+                env.errors
+            );
+            assert!(env.errors.iter().any(|e| e.code == "E_TASKS"), "{:?}", env.errors);
+        }
         std::fs::remove_dir_all(&root).ok();
     }
 }

@@ -47,7 +47,7 @@ fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
             in_fence = !in_fence;
             continue;
         }
-        // 登记册末尾「登记格式说明」以代码围栏承载示例行；示例不是登记行。
+        // 登记册末尾“登记格式说明”以代码围栏承载示例行；示例不是登记行。
         if in_fence || !ln.starts_with("| ") || ln.contains("----") {
             continue;
         }
@@ -207,7 +207,7 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>, all: bool, tsv: bool
             .map(|e| format!("{}[{} L{}]", e.term, e.table, e.line))
             .collect::<Vec<_>>()
             .join("；");
-        rep.push(format!("  「{f}」← {keys}"));
+        rep.push(format!("  “{f}”← {keys}"));
         push_tsv("collision", f, "", "", &es.len().to_string(), "", &keys);
     }
     // ② 别名
@@ -529,7 +529,7 @@ mod tests {
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
         assert_eq!(env.data["docs"], 1);
         assert_eq!(env.data["rows"], 6);
-        // 同形两行 → 1 组重名；poly-row 的「甲；乙」与 alias/row 的「甲」再撞 1 组 → 2 组；
+        // 同形两行 → 1 组重名；poly-row 的“甲；乙”与 alias/row 的“甲”再撞 1 组 → 2 组；
         // 归并 1 行＋亦作 1 行 → 别名 2；多义 1 行
         assert_eq!(env.data["collisions"], 2);
         assert_eq!(env.data["aliases"], 2);
@@ -598,5 +598,17 @@ mod tests {
         assert!(t.ends_with("…(+10)"), "{}", &t[t.len() - 20..]);
         assert!(main_forms("甲（释义）；乙").len() == 1);
         assert!(main_forms("").is_empty());
+    }
+
+    #[test]
+    fn collision_report_uses_curly_quotes() {
+        let root = relations_root("quotes");
+        let docs = vec!["zh/a/alpha.md".to_string()];
+        let env = run(&root, &docs, None, false, false);
+        let report = env.data["report"].as_str().unwrap();
+        assert!(report.contains("  “同形”← "), "{report}");
+        // U+300C／U+300D 为直角引号，报告不得输出。
+        assert!(!report.contains('\u{300c}') && !report.contains('\u{300d}'), "{report}");
+        std::fs::remove_dir_all(&root).ok();
     }
 }

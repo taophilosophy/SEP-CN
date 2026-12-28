@@ -18,6 +18,28 @@ pub struct Patch {
 #[derive(Debug, Default)]
 pub struct PatchPool {
     pub by_slug: HashMap<String, Vec<Patch>>,
+    /// 读取／解析失败汇总（`load` 不再静默吞掉坏补丁）。
+    pub errors: Vec<String>,
+}
+
+fn validate_package_file(slug: &str, file: &str) -> Result<(), String> {
+    let norm = file.replace('\\', "/");
+    let parts: Vec<&str> = norm.split('/').collect();
+    if parts.len() != 3 || parts[0] != "html" || parts[1] != slug {
+        return Err(format!("补丁 file 须在词条包 html/{slug}/ 内：{file}"));
+    }
+    let name = parts[2];
+    let safe_name = !name.is_empty()
+        && name != "."
+        && name != ".."
+        && !name.starts_with('.')
+        && name
+            .chars()
+            .all(|c| c.is_ascii_alphanumeric() || matches!(c, '.' | '_' | '-'));
+    if !safe_name {
+        return Err(format!("补丁 file 文件名非法：{file}"));
+    }
+    Ok(())
 }
 
 fn parse_patch(text: &str) -> Result<Patch, String> {
@@ -56,6 +78,11 @@ fn parse_patch(text: &str) -> Result<Patch, String> {
             plus.len()
         ));
     }
+    for key in ["id", "slug", "file"] {
+        if meta.get(key).is_none_or(|v| v.trim().is_empty()) {
+            return Err(format!("补丁缺必填字段或为空：{key}"));
+        }
+    }
     let id = meta.get("id").cloned().unwrap_or_default();
     let slug = meta.get("slug").cloned().unwrap_or_default();
     let file = meta.get("file").cloned().unwrap_or_default();
@@ -63,6 +90,7 @@ fn parse_patch(text: &str) -> Result<Patch, String> {
     let expect = expect_raw
         .parse::<usize>()
         .map_err(|_| format!("补丁 {id} 的 expect 不可解析：{expect_raw}"))?;
+    validate_package_file(&slug, &file).map_err(|e| format!("补丁 {id}：{e}"))?;
     let _ = &context;
     Ok(Patch {
         id,
@@ -77,8 +105,14 @@ fn parse_patch(text: &str) -> Result<Patch, String> {
 pub fn load(root: &Path) -> PatchPool {
     let dir = root.join("baseline").join("en-patches");
     let mut pool = PatchPool::default();
-    let Ok(entries) = fs::read_dir(&dir) else {
-        return pool;
+    let entries = match fs::read_dir(&dir) {
+        Ok(e) => e,
+        Err(e) => {
+            if dir.exists() {
+                pool.errors.push(format!("读补丁目录失败 {}：{e}", dir.display()));
+            }
+            return pool;
+        }
     };
     let mut files: Vec<_> = entries
         .flatten()
@@ -87,11 +121,16 @@ pub fn load(root: &Path) -> PatchPool {
         .collect();
     files.sort();
     for path in files {
-        let Ok(text) = fs::read_to_string(&path) else {
-            continue;
+        let text = match fs::read_to_string(&path) {
+            Ok(t) => t,
+            Err(e) => {
+                pool.errors.push(format!("读补丁失败 {}：{e}", path.display()));
+                continue;
+            }
         };
-        if let Ok(p) = parse_patch(&text) {
-            pool.by_slug.entry(p.slug.clone()).or_default().push(p);
+        match parse_patch(&text) {
+            Ok(p) => pool.by_slug.entry(p.slug.clone()).or_default().push(p),
+            Err(e) => pool.errors.push(format!("解析补丁失败 {}：{e}", path.display())),
         }
     }
     pool
@@ -103,16 +142,10 @@ pub fn apply(pool: &PatchPool, slug: &str, fname: &str, text: &str) -> (String, 
     let mut mismatches = Vec::new();
     if let Some(patches) = pool.by_slug.get(slug) {
         for p in patches {
-            let target = {
-                let base = p.file.replace('\\', "/");
-                let last = base.rsplit('/').next().unwrap_or("");
-                if last.is_empty() {
-                    "index.html".to_string()
-                } else {
-                    last.to_string()
-                }
-            };
-            if target != fname {
+            let base = p.file.replace('\\', "/");
+            let target = base.rsplit('/').next().unwrap_or("");
+            // 缺失 file 的补丁不得回落应用到 index.html。
+            if target.is_empty() || target != fname {
                 continue;
             }
             let n = out.matches(&p.find).count();
@@ -149,11 +182,11 @@ mod tests {
 
     #[test]
     fn parse_patch_extracts_metadata_and_single_hunk() {
-        let text = patch_text("p1", "demo", "en/demo/index.html", "1", "<b>a</b>", "<b>A</b>");
+        let text = patch_text("p1", "demo", "html/demo/index.html", "1", "<b>a</b>", "<b>A</b>");
         let p = parse_patch(&text).expect("parse");
         assert_eq!(p.id, "p1");
         assert_eq!(p.slug, "demo");
-        assert_eq!(p.file, "en/demo/index.html");
+        assert_eq!(p.file, "html/demo/index.html");
         assert_eq!(p.expect, 1);
         assert_eq!(p.find, "<b>a</b>");
         assert_eq!(p.replace, "<b>A</b>");
@@ -173,7 +206,7 @@ mod tests {
         fs::create_dir_all(&dir).expect("dir");
         fs::write(
             dir.join("a.patch"),
-            patch_text("p1", "demo", "en/demo/index.html", "1", "old", "new"),
+            patch_text("p1", "demo", "html/demo/index.html", "1", "old", "new"),
         )
         .expect("write");
         fs::write(dir.join("bad.patch"), "not a patch").expect("bad");
@@ -192,7 +225,7 @@ mod tests {
         fs::create_dir_all(&dir).expect("dir");
         fs::write(
             dir.join("a.patch"),
-            patch_text("p1", "demo", "baseline/en-patches/foo/index.html", "2", "ab", "AB"),
+            patch_text("p1", "demo", "html/demo/index.html", "2", "ab", "AB"),
         )
         .expect("write");
         let pool = load(&root);
@@ -213,5 +246,79 @@ mod tests {
         assert_eq!(out, "ab ab");
         assert!(mis.is_empty());
         fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn parse_patch_rejects_missing_metadata_and_file_outside_package() {
+        let missing_file = "# id: p1\n# slug: demo\n# expect: 1\n--- a\n+++ b\n@@ -1 +1 @@\n-old\n+new\n";
+        let err = parse_patch(missing_file).expect_err("缺 file 应报错");
+        assert!(err.contains("file"), "{err}");
+        let missing_id =
+            "# slug: demo\n# file: html/demo/index.html\n# expect: 1\n--- a\n+++ b\n@@ -1 +1 @@\n-old\n+new\n";
+        let err = parse_patch(missing_id).expect_err("缺 id 应报错");
+        assert!(err.contains("id"), "{err}");
+        let missing_slug =
+            "# id: p1\n# file: html/demo/index.html\n# expect: 1\n--- a\n+++ b\n@@ -1 +1 @@\n-old\n+new\n";
+        let err = parse_patch(missing_slug).expect_err("缺 slug 应报错");
+        assert!(err.contains("slug"), "{err}");
+        // file 不在词条包内／slug 不符／带 .. 或非合法文件名。
+        for bad_file in [
+            "index.html",
+            "en/demo/index.html",
+            "html/other/index.html",
+            "html/demo/../other.html",
+            "html/demo/.hidden",
+        ] {
+            let text = patch_text("p1", "demo", bad_file, "1", "old", "new");
+            let err = parse_patch(&text).expect_err(bad_file);
+            assert!(err.contains("file"), "{bad_file}: {err}");
+        }
+    }
+
+    #[test]
+    fn load_collects_invalid_patch_errors_instead_of_silently_skipping() {
+        let root = unique("errors");
+        let dir = root.join("baseline/en-patches");
+        fs::create_dir_all(&dir).expect("dir");
+        fs::write(
+            dir.join("a.patch"),
+            patch_text("p1", "demo", "html/demo/index.html", "1", "old", "new"),
+        )
+        .expect("write");
+        fs::write(dir.join("bad.patch"), "not a patch").expect("bad");
+        fs::write(
+            dir.join("nofile.patch"),
+            "# id: p2\n# slug: demo\n# expect: 1\n--- a\n+++ b\n@@ -1 +1 @@\n-old\n+new\n",
+        )
+        .expect("nofile");
+        let pool = load(&root);
+        assert_eq!(pool.by_slug.get("demo").map(Vec::len), Some(1));
+        assert_eq!(pool.errors.len(), 2, "{:?}", pool.errors);
+        assert!(pool.errors.iter().any(|e| e.contains("bad.patch")), "{:?}", pool.errors);
+        assert!(
+            pool.errors.iter().any(|e| e.contains("nofile.patch")),
+            "{:?}",
+            pool.errors
+        );
+        fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn apply_empty_file_does_not_fall_back_to_index_html() {
+        let mut pool = PatchPool::default();
+        pool.by_slug.insert(
+            "demo".to_string(),
+            vec![Patch {
+                id: "p0".to_string(),
+                slug: "demo".to_string(),
+                file: String::new(),
+                find: "old".to_string(),
+                replace: "new".to_string(),
+                expect: 1,
+            }],
+        );
+        let (out, mis) = apply(&pool, "demo", "index.html", "old text");
+        assert_eq!(out, "old text");
+        assert!(mis.is_empty());
     }
 }

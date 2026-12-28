@@ -588,8 +588,12 @@ pub fn run(root: &Path, all: bool, slugs: &[String]) -> Envelope {
     let default_absent = load_default_absent(root);
     let pool = patch_pool::load(root);
     let mut problems: Vec<Value> = Vec::new();
-    let mut errors: Vec<Value> = Vec::new();
-    let mut hard_total = 0usize;
+    let mut errors: Vec<Value> = pool
+        .errors
+        .iter()
+        .map(|e| json!({"error": format!("E_PATCH: {e}")}))
+        .collect();
+    let mut hard_total = pool.errors.len();
     let mut mathjax_n = 0usize;
     let mut math_inline_n = 0usize;
     let mut math_assets_n = 0usize;
@@ -1011,5 +1015,20 @@ mod tests {
         );
         assert!(res.get("missing_assets").is_none());
         assert_eq!(res["default_absent"], json!(["fig1.png"]));
+    }
+
+    #[test]
+    fn corrupt_patch_pool_is_hard_error() {
+        let t = base_fixture("patch-pool-corrupt");
+        w(&t.0, "baseline/en-patches/bad.patch", "not a patch");
+        let env = run(&t.0, false, &["alpha".to_string()]);
+        assert_eq!(env.exit_code, EXIT_VIOLATION, "{:?}", env.errors);
+        assert!(
+            env.data["errors"].as_array().is_some_and(|a| a
+                .iter()
+                .any(|e| e["error"].as_str().unwrap_or("").contains("解析补丁失败"))),
+            "{}",
+            env.data
+        );
     }
 }

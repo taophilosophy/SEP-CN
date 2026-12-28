@@ -481,7 +481,7 @@ mod tests {
         fs::create_dir_all(root.join("rules")).unwrap();
         fs::write(
             root.join("journal/a/a.ndjson"),
-            "{\"type\":\"pass\",\"node\":\"sg-03\"}\n",
+            "{\"type\":\"pass\",\"node\":\"sg-03\",\"seq\":1}\n",
         )
         .unwrap();
         fs::write(
@@ -587,7 +587,7 @@ mod tests {
         // ex-04 已 pass，process 才会走到 rv-01。
         fs::write(
             root.join("journal/a/a.ndjson"),
-            "{\"type\":\"pass\",\"node\":\"sg-03\"}\n{\"type\":\"pass\",\"node\":\"ex-04\"}\n",
+            "{\"type\":\"pass\",\"node\":\"sg-03\",\"seq\":1}\n{\"type\":\"pass\",\"node\":\"ex-04\",\"seq\":2}\n",
         )
         .unwrap();
         root

@@ -10,30 +10,6 @@ use serde_json::{Value, json};
 use std::collections::HashMap;
 use std::fs;
 use std::path::Path;
-use std::sync::LazyLock;
-
-static CLASSICAL: LazyLock<Vec<(Regex, &'static str)>> = LazyLock::new(|| {
-    let pats: [(&str, &str); 13] = [
-        (r"矣[。，；]?$", "句末“矣”"),
-        (r"焉[。，；]?$", "句末“焉”"),
-        (r"哉[。，；！？]?$", "句末“哉”"),
-        (r"耳[。，；]?$", "句末“耳”"),
-        (r"乎[。，；？]?$", "句末“乎”"),
-        (r"耶[。，；？]?$", "句末“耶”"),
-        (r"者[，,][^。]{2,20}也[。，；]?", "“……者，……也”"),
-        (r"吾人", "文言代词“吾人”"),
-        (r"厥", "文言代词“厥”"),
-        (r"然则", "文言连词“然则”"),
-        (r"是以", "文言连词“是以”"),
-        (r"若夫", "文言连词“若夫”"),
-        (r"至若", "文言连词“至若”"),
-    ];
-    pats.iter().map(|(p, l)| (Regex::new(p).unwrap(), *l)).collect()
-});
-static COLLOQUIAL: [&str; 15] = [
-    "搞", "弄", "咋", "啥", "挺", "蛮", "贼", "忽悠", "点赞", "干货", "走心", "上头", "破防", "内卷", "躺平",
-];
-static ADDRESS: [(&str, &str); 1] = [("您", "第二人称敬称“您”（本库用“你”）")];
 
 struct Lexicon {
     classical: Vec<(Regex, String)>,
@@ -41,51 +17,61 @@ struct Lexicon {
     address: Vec<(String, String)>,
 }
 
-fn load_lexicon(root: &Path) -> Lexicon {
-    let mut lex = Lexicon {
-        classical: CLASSICAL.iter().map(|(r, l)| (r.clone(), l.to_string())).collect(),
-        colloquial: COLLOQUIAL.iter().map(|s| s.to_string()).collect(),
-        address: ADDRESS.iter().map(|(a, b)| (a.to_string(), b.to_string())).collect(),
-    };
+fn load_lexicon(root: &Path) -> Result<Lexicon, String> {
     let path = root.join("tools").join("data").join("register-lexicon.json");
-    let Some(text) = axis::read_doc(&path) else {
-        return lex;
-    };
-    let Ok(v) = serde_json::from_str::<Value>(&text) else {
-        return lex;
-    };
-    if let Some(a) = v.get("classical").and_then(|x| x.as_array()) {
-        let items: Vec<(Regex, String)> = a
-            .iter()
-            .filter_map(|x| {
-                let p = x.get("pattern").and_then(|y| y.as_str())?;
-                let l = x.get("label").and_then(|y| y.as_str()).unwrap_or("");
-                Regex::new(p).ok().map(|r| (r, l.to_string()))
-            })
-            .collect();
-        if !items.is_empty() {
-            lex.classical = items;
-        }
+    let text = axis::read_doc(&path)
+        .ok_or_else(|| "语域词表缺失或不可读：tools/data/register-lexicon.json（不得静默回落内置词表）".to_string())?;
+    let v: Value = serde_json::from_str(&text)
+        .map_err(|e| format!("语域词表非法 JSON：tools/data/register-lexicon.json（{e}）"))?;
+    let classical_arr = v
+        .get("classical")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| "语域词表缺 classical 数组：tools/data/register-lexicon.json".to_string())?;
+    let mut classical = Vec::with_capacity(classical_arr.len());
+    for (i, x) in classical_arr.iter().enumerate() {
+        let p = x
+            .get("pattern")
+            .and_then(|y| y.as_str())
+            .ok_or_else(|| format!("语域词表 classical[{i}] 缺 pattern"))?;
+        let l = x
+            .get("label")
+            .and_then(|y| y.as_str())
+            .ok_or_else(|| format!("语域词表 classical[{i}] 缺 label"))?;
+        let re = Regex::new(p).map_err(|e| format!("语域词表 classical[{i}] 正则非法：{e}"))?;
+        classical.push((re, l.to_string()));
     }
-    if let Some(a) = v.get("colloquial").and_then(|x| x.as_array()) {
-        let items: Vec<String> = a.iter().filter_map(|x| x.as_str().map(|s| s.to_string())).collect();
-        if !items.is_empty() {
-            lex.colloquial = items;
-        }
+    let colloquial_arr = v
+        .get("colloquial")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| "语域词表缺 colloquial 数组：tools/data/register-lexicon.json".to_string())?;
+    let mut colloquial = Vec::with_capacity(colloquial_arr.len());
+    for (i, x) in colloquial_arr.iter().enumerate() {
+        let s = x.as_str().ok_or_else(|| format!("语域词表 colloquial[{i}] 非字符串"))?;
+        colloquial.push(s.to_string());
     }
-    if let Some(a) = v.get("address").and_then(|x| x.as_array()) {
-        let items: Vec<(String, String)> = a
-            .iter()
-            .filter_map(|x| {
-                let arr = x.as_array()?;
-                Some((arr.first()?.as_str()?.to_string(), arr.get(1)?.as_str()?.to_string()))
-            })
-            .collect();
-        if !items.is_empty() {
-            lex.address = items;
-        }
+    let address_arr = v
+        .get("address")
+        .and_then(|x| x.as_array())
+        .ok_or_else(|| "语域词表缺 address 数组：tools/data/register-lexicon.json".to_string())?;
+    let mut address = Vec::with_capacity(address_arr.len());
+    for (i, x) in address_arr.iter().enumerate() {
+        let arr = x
+            .as_array()
+            .filter(|a| a.len() >= 2)
+            .ok_or_else(|| format!("语域词表 address[{i}] 须为 [词, 标签]"))?;
+        let word = arr[0]
+            .as_str()
+            .ok_or_else(|| format!("语域词表 address[{i}][0] 非字符串"))?;
+        let label = arr[1]
+            .as_str()
+            .ok_or_else(|| format!("语域词表 address[{i}][1] 非字符串"))?;
+        address.push((word.to_string(), label.to_string()));
     }
-    lex
+    Ok(Lexicon {
+        classical,
+        colloquial,
+        address,
+    })
 }
 
 #[derive(Debug, Serialize)]
@@ -298,7 +284,13 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     if targets.is_empty() && paths.is_some() {
         return Envelope::new("audit.register", 2).with_errors(vec![Diagnostic::error("E_INPUT", "需要路径或 --all")]);
     }
-    let lex = load_lexicon(root);
+    let lex = match load_lexicon(root) {
+        Ok(lex) => lex,
+        Err(err) => {
+            return Envelope::new("audit.register", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_DATA", err)]);
+        }
+    };
     let fp_list = super::false_positives::List::load(root);
     let scanned: Vec<Result<(String, String, Value, usize), String>> = targets
         .par_iter()
@@ -356,10 +348,19 @@ pub fn run(root: &Path, paths: Option<&[String]>, init: bool, gate_flag: bool, o
     } else {
         EXIT_OK
     };
-    if let Some(out) = out
-        && let Ok(text) = serde_json::to_string_pretty(&report)
-    {
-        let _ = fs::write(root.join(out), text + "\n");
+    if let Some(out) = out {
+        let text = match serde_json::to_string_pretty(&report) {
+            Ok(t) => t,
+            Err(err) => {
+                return Envelope::new("audit.register", EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("E_WRITE", format!("序列化报告失败：{err}"))]);
+            }
+        };
+        let out_path = root.join(out);
+        if let Err(err) = write_atomic(&out_path, &(text + "\n")) {
+            return Envelope::new("audit.register", EXIT_DATA_ERROR)
+                .with_errors(vec![Diagnostic::error("E_WRITE", format!("写 {out} 失败：{err}"))]);
+        }
     }
     let mut payload = serde_json::to_value(&report).unwrap_or(json!({}));
     payload["false_positive_list"] = fp_list.summary(fp_suppressed);
@@ -383,7 +384,7 @@ mod tests {
     #[test]
     fn absolute_line_numbers() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
-        let lex = load_lexicon(root);
+        let lex = load_lexicon(root).expect("repo lexicon");
         let text =
             "## 1. Alpha\n\n这是第一段，长度足够进入扫描范围。\n\n## 2. Beta\n\n这里出现“您”这个称谓，句子也足够长。\n";
         let (sections, issues) = scan_text(text, "demo", &lex);
@@ -399,7 +400,7 @@ mod tests {
     #[test]
     fn address_hit_and_academic_ok() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).parent().unwrap();
-        let lex = load_lexicon(root);
+        let lex = load_lexicon(root).expect("repo lexicon");
         let (_s, issues) = scan_text("## 1. 节\n\n您认为此事可行。\n", "demo", &lex);
         assert!(issues.iter().any(|i| i["rule"] == "R-f"), "{issues:?}");
         let (_s, issues) = scan_text("## 1. 节\n\n本文认为此说可行。\n", "demo", &lex);
@@ -428,6 +429,21 @@ mod tests {
         .expect("write list");
     }
 
+    const TEST_LEXICON: &str = r#"{
+ "classical": [
+  {"pattern": "矣[。，；]?$", "label": "句末“矣”"},
+  {"pattern": "然则", "label": "文言连词“然则”"},
+  {"pattern": "是以", "label": "文言连词“是以”"}
+ ],
+ "colloquial": ["搞", "弄"],
+ "address": [["您", "第二人称敬称“您”（本库用“你”）"]]
+}"#;
+
+    fn write_lexicon(root: &Path) {
+        fs::create_dir_all(root.join("tools/data")).expect("data dir");
+        fs::write(root.join("tools/data/register-lexicon.json"), TEST_LEXICON).expect("write lexicon");
+    }
+
     #[test]
     fn false_positive_list_suppresses_shi_yi_construction() {
         let root = temp_root("fp");
@@ -441,6 +457,7 @@ mod tests {
             &root,
             r#"{"detector":"register","rule":"R-d","scope":"detail","pattern":"是[^，。；]{0,8}以","reason":"fixture","date":"2026-12-05"}"#,
         );
+        write_lexicon(&root);
         let paths = ["zh/r/test.md".to_string()];
         let env = run(&root, Some(&paths[..]), false, false, None);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
@@ -464,6 +481,7 @@ mod tests {
         let root = temp_root("fp-missing");
         fs::create_dir_all(root.join("zh/r")).expect("zh dir");
         fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n这是以实验为基础的说明。\n").expect("write zh");
+        write_lexicon(&root);
         let paths = ["zh/r/test.md".to_string()];
         let env = run(&root, Some(&paths[..]), false, false, None);
         assert_eq!(env.exit_code, EXIT_VIOLATION, "缺词表应判红");
@@ -485,7 +503,8 @@ mod tests {
     #[test]
     fn unreadable_target_is_explicit_error() {
         let root = temp_root("unreadable");
-        let lex = load_lexicon(&root);
+        write_lexicon(&root);
+        let lex = load_lexicon(&root).expect("lexicon");
         let fp_list = crate::checks::false_positives::List::load(&root);
         let res = scan_target(&root, &root.join("zh/r/gone.md"), &lex, &fp_list, false);
         assert!(res.is_err(), "读失败不得按空文本扫描：{res:?}");
@@ -499,6 +518,7 @@ mod tests {
         fs::create_dir_all(root.join("zh/r")).expect("zh dir");
         fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n本文认为此说可行。\n").expect("write zh");
         write_list(&root, "");
+        write_lexicon(&root);
         // 让 state/axis 无法作为目录创建
         fs::create_dir_all(root.join("state")).expect("state dir");
         fs::write(root.join("state/axis"), "blocker").expect("blocker file");
@@ -519,6 +539,7 @@ mod tests {
         fs::create_dir_all(root.join("zh/r")).expect("zh dir");
         fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n本文认为此说可行。\n").expect("write zh");
         write_list(&root, "");
+        write_lexicon(&root);
         let paths = ["zh/r/test.md".to_string()];
         let env = run(&root, Some(&paths[..]), true, false, None);
         assert_eq!(env.exit_code, EXIT_OK, "{:?}", env.errors);
@@ -531,5 +552,61 @@ mod tests {
             .collect();
         assert!(leftovers.is_empty(), "不得残留临时文件：{leftovers:?}");
         let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn out_write_failure_is_explicit_error() {
+        // B-32 回归：--out 曾忽略写错误且非原子；指向目录时 rename 失败必须显式报错。
+        let root = temp_root("out-fail");
+        fs::create_dir_all(root.join("zh/r")).expect("zh dir");
+        fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n本文认为此说可行。\n").expect("write zh");
+        write_list(&root, "");
+        write_lexicon(&root);
+        let paths = ["zh/r/test.md".to_string()];
+        let env = run(&root, Some(&paths[..]), false, false, Some("zh"));
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{:?}", env.errors);
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_WRITE" && e.message.contains("写 zh 失败")),
+            "{:?}",
+            env.errors
+        );
+        let leftovers: Vec<_> = fs::read_dir(&root)
+            .unwrap()
+            .filter_map(|e| e.ok())
+            .filter(|e| e.file_name().to_string_lossy().contains(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "不得残留临时文件：{leftovers:?}");
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn missing_or_invalid_lexicon_is_data_error() {
+        // B-33 回归：词表缺失／坏 JSON／结构非法曾静默回落内置词表。
+        for (tag, content) in [
+            ("lex-missing", None),
+            ("lex-bad-json", Some("{not json")),
+            ("lex-bad-shape", Some(r#"{"classical": "x"}"#)),
+        ] {
+            let root = temp_root(tag);
+            fs::create_dir_all(root.join("zh/r")).expect("zh dir");
+            fs::write(root.join("zh/r/test.md"), "## 1. 节\n\n本文认为此说可行。\n").expect("write zh");
+            write_list(&root, "");
+            if let Some(c) = content {
+                fs::write(root.join("tools/data/register-lexicon.json"), c).expect("write lexicon");
+            }
+            let paths = ["zh/r/test.md".to_string()];
+            let env = run(&root, Some(&paths[..]), false, false, None);
+            assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{tag} 应报数据错误：{:?}", env.errors);
+            assert!(
+                env.errors
+                    .iter()
+                    .any(|e| e.code == "E_DATA" && e.message.contains("语域词表")),
+                "{tag}: {:?}",
+                env.errors
+            );
+            let _ = fs::remove_dir_all(&root);
+        }
     }
 }

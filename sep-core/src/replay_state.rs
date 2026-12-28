@@ -1,7 +1,7 @@
 //! 状态重放诊断（自 `tools/replay_state.py` 迁移，ADR-0080）。
 //!
 //! 从 journal 折叠每个词条的状态，与 tasks.state 逐条对照。诊断器，不是门禁；
-//! 退出码恒 0（输入缺失除外）。
+//! 退出码恒 0（输入缺失／日志读取失败除外）。
 
 use crate::journal::{Registry, read_events};
 use crate::{Diagnostic, EXIT_DATA_ERROR, EXIT_INPUT_MISSING, EXIT_OK, Envelope};
@@ -36,8 +36,8 @@ fn order(reg: &Registry, pipe: &Value) -> Vec<String> {
 }
 
 /// 折叠事件 → (state, 依据列表)。
-fn replay(reg: &Registry, root: &Path, slug: &str) -> (Option<String>, Vec<String>) {
-    let mut events = read_events(root, slug).unwrap_or_default();
+fn replay(reg: &Registry, root: &Path, slug: &str) -> Result<(Option<String>, Vec<String>), String> {
+    let mut events = read_events(root, slug)?;
     events.sort_by_key(|e| e["seq"].as_u64().unwrap_or(0));
     let mut cur: Option<String> = None;
     let mut why = Vec::new();
@@ -77,7 +77,7 @@ fn replay(reg: &Registry, root: &Path, slug: &str) -> (Option<String>, Vec<Strin
             _ => {}
         }
     }
-    (cur, why)
+    Ok((cur, why))
 }
 
 fn classify(rank: &HashMap<String, usize>, state: &str, cur: Option<&str>) -> String {
@@ -163,25 +163,50 @@ pub fn run(root: &Path) -> Envelope {
 
     let mut rows = Vec::new();
     let mut classes: BTreeMap<String, usize> = BTreeMap::new();
+    let mut read_errors: Vec<Diagnostic> = Vec::new();
     for (slug, t) in load_tasks(root) {
         let state = reg.normalize_state(t["state"].as_str().unwrap_or(""));
-        let (cur, why) = replay(&reg, root, &slug);
-        let cls = classify(&rank, &state, cur.as_deref());
-        *classes.entry(cls.clone()).or_default() += 1;
-        let last: Vec<String> = why.iter().rev().take(3).rev().cloned().collect();
-        rows.push(json!({
-            "slug": slug,
-            "state": state,
-            "replay": cur,
-            "class": cls,
-            "last": last,
-        }));
+        match replay(&reg, root, &slug) {
+            Ok((cur, why)) => {
+                let cls = classify(&rank, &state, cur.as_deref());
+                *classes.entry(cls.clone()).or_default() += 1;
+                let last: Vec<String> = why.iter().rev().take(3).rev().cloned().collect();
+                rows.push(json!({
+                    "slug": slug,
+                    "state": state,
+                    "replay": cur,
+                    "class": cls,
+                    "last": last,
+                }));
+            }
+            Err(err) => {
+                *classes.entry("journal-read-error".to_string()).or_default() += 1;
+                read_errors.push(Diagnostic::error("E_JOURNAL", format!("{slug}: {err}")));
+                rows.push(json!({
+                    "slug": slug,
+                    "state": state,
+                    "replay": null,
+                    "class": "journal-read-error",
+                    "last": [],
+                    "error": err,
+                }));
+            }
+        }
     }
-    Envelope::new("journal.replay", EXIT_OK).with_data(json!({
+    let exit = if read_errors.is_empty() {
+        EXIT_OK
+    } else {
+        EXIT_DATA_ERROR
+    };
+    let mut envelope = Envelope::new("journal.replay", exit).with_data(json!({
         "total": rows.len(),
         "classes": classes,
         "rows": rows,
-    }))
+    }));
+    if !read_errors.is_empty() {
+        envelope = envelope.with_errors(read_errors);
+    }
+    envelope
 }
 
 #[cfg(test)]
@@ -288,5 +313,36 @@ mod tests {
             "state-ahead-of-journal（缺 pass 事件）"
         );
         assert_eq!(classify(&rank, "tr-03_checked", None), "no-journal-evidence");
+    }
+
+    #[test]
+    fn corrupt_journal_is_explicit_error_not_no_evidence() {
+        let root = setup("bad-journal");
+        task(&root, "a", "tr-02_checked");
+        journal(&root, "a", "not json\n");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_DATA_ERROR, "{env:?}");
+        assert!(
+            env.errors
+                .iter()
+                .any(|e| e.code == "E_JOURNAL" && e.message.contains("a.ndjson")),
+            "{:?}",
+            env.errors
+        );
+        assert_eq!(env.data["classes"]["journal-read-error"], 1);
+        let row = &env.data["rows"][0];
+        assert_ne!(row["class"], "no-journal-evidence");
+        assert!(row["error"].is_string(), "{row}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn missing_journal_stays_no_evidence_with_ok_exit() {
+        let root = setup("no-journal");
+        task(&root, "a", "tr-02_checked");
+        let env = run(&root);
+        assert_eq!(env.exit_code, EXIT_OK);
+        assert_eq!(env.data["classes"]["no-journal-evidence"], 1);
+        std::fs::remove_dir_all(&root).ok();
     }
 }

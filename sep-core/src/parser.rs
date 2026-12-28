@@ -28,7 +28,9 @@ static NOTE_REF_RE: LazyLock<Regex> =
 // `<a href="…html"` 两件都漏，A5.3 起按标签内任意位置匹配。
 static SUPP_HREF_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r#"(?i)<a\b[^>]*\bhref="([a-z0-9][a-z0-9._-]*\.html)(?:#[^"]*)?""#).unwrap());
-static ASSET_ATTR_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"(?i)(?:src|href)="([^"]+)""#).unwrap());
+static STYLE_BLOCK_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?is)<style\b[^>]*>(.*?)</style\s*>").unwrap());
+static CSS_URL_RE: LazyLock<Regex> =
+    LazyLock::new(|| Regex::new(r#"(?is)url\(\s*(?:"([^"]*)"|'([^']*)'|([^'")\s]+))\s*\)"#).unwrap());
 static HTML_PAGE_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"(?i)<h2|<html|<body|<!DOCTYPE").unwrap());
 static PACKAGE_FILENAME_RE: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"^[A-Za-z0-9][A-Za-z0-9._-]*\.[A-Za-z0-9._-]+$").unwrap());
@@ -377,40 +379,72 @@ pub fn looks_like_html_page(text: &str) -> bool {
 /// 词条包内的相对资产引用（`fetch_audit.referenced_assets` 的 Rust 版）。
 ///
 /// 浏览器语义：先剥 HTML 注释（注释掉的引用不构成抓取义务），再对属性值做实体
-/// 反解（SEP 混淆邮箱形如 `m&#97;ilto:…`）。只收目录内裸文件名；`../../` 等
+/// 反解（SEP 混淆邮箱形如 `m&#97;ilto:…`）。属性按词法器解析，单／双引号与无引号
+/// 皆可，并覆盖 `src`／`href`／`poster`／`data`／`background`、`srcset` 候选与
+/// `style`／`<style>` 中的 CSS `url()`。只收目录内裸文件名；`../../` 等
 /// 站点框架、外链、锚点残留一律排除；`index.html` 是包自身不入闭包。
 pub fn package_asset_refs(html_text: &str) -> Vec<String> {
     let visible = ANY_COMMENT_RE.replace_all(html_text, " ");
     let mut refs: std::collections::BTreeSet<String> = std::collections::BTreeSet::new();
-    for c in ASSET_ATTR_RE.captures_iter(&visible) {
-        let raw = unescape(&c[1]);
-        let src = raw
-            .split('#')
-            .next()
-            .unwrap_or("")
-            .split('?')
-            .next()
-            .unwrap_or("")
-            .to_string();
-        if src.is_empty() || src.contains('/') {
+    for tok in tokenize(&visible) {
+        if tok.end {
             continue;
         }
-        if src.starts_with("http")
-            || src.starts_with('.')
-            || src.starts_with("mailto:")
-            || src.starts_with("javascript:")
-        {
-            continue;
+        for (name, value) in &tok.attrs {
+            match name.as_str() {
+                "src" | "href" | "poster" | "data" | "background" => collect_asset_candidate(value, &mut refs),
+                "srcset" => {
+                    for part in value.split(',') {
+                        if let Some(url) = part.split_whitespace().next() {
+                            collect_asset_candidate(url, &mut refs);
+                        }
+                    }
+                }
+                "style" => collect_css_urls(value, &mut refs),
+                _ => {}
+            }
         }
-        if !PACKAGE_FILENAME_RE.is_match(&src) {
-            continue;
-        }
-        if src == "index.html" {
-            continue;
-        }
-        refs.insert(src);
+    }
+    for c in STYLE_BLOCK_RE.captures_iter(&visible) {
+        collect_css_urls(&c[1], &mut refs);
     }
     refs.into_iter().collect()
+}
+
+fn collect_asset_candidate(raw: &str, refs: &mut std::collections::BTreeSet<String>) {
+    let src = raw
+        .split('#')
+        .next()
+        .unwrap_or("")
+        .split('?')
+        .next()
+        .unwrap_or("")
+        .to_string();
+    if src.is_empty() || src.contains('/') {
+        return;
+    }
+    if src.starts_with("http") || src.starts_with('.') || src.starts_with("mailto:") || src.starts_with("javascript:") {
+        return;
+    }
+    if !PACKAGE_FILENAME_RE.is_match(&src) {
+        return;
+    }
+    if src == "index.html" {
+        return;
+    }
+    refs.insert(src);
+}
+
+fn collect_css_urls(css: &str, refs: &mut std::collections::BTreeSet<String>) {
+    for c in CSS_URL_RE.captures_iter(css) {
+        let raw = c
+            .get(1)
+            .or_else(|| c.get(2))
+            .or_else(|| c.get(3))
+            .map(|m| m.as_str())
+            .unwrap_or("");
+        collect_asset_candidate(&unescape(raw), refs);
+    }
 }
 
 pub fn parse_entry(html_text: &str) -> Value {
@@ -893,6 +927,38 @@ mod tests {
     fn package_asset_refs_junk_shape_excluded() {
         let html = r#"<a href="&nbsp;">n</a><a href="m&x">junk</a><a href="plainword">w</a>"#;
         assert!(package_asset_refs(html).is_empty(), "{:?}", package_asset_refs(html));
+    }
+
+    #[test]
+    fn package_asset_refs_single_quotes_srcset_and_css_url() {
+        let html = r#"
+            <img src='single.png'>
+            <link rel="stylesheet" href='style.css'>
+            <img srcset='a.png 1x, b.png 2x'>
+            <div style="background: url('bg.png')"></div>
+            <style>.x { background-image: url(css.png); }</style>
+            <video poster='poster.jpg'></video>
+            <object data='movie.swf'></object>
+            <img src=plain.png>
+            <!-- <img src='ghost.png'> -->
+            <a href="../../site.html">framework</a>
+        "#;
+        let refs = package_asset_refs(html);
+        let want: Vec<String> = [
+            "a.png",
+            "b.png",
+            "bg.png",
+            "css.png",
+            "movie.swf",
+            "plain.png",
+            "poster.jpg",
+            "single.png",
+            "style.css",
+        ]
+        .into_iter()
+        .map(str::to_string)
+        .collect();
+        assert_eq!(refs, want);
     }
 
     // 073-A3.1：对齐 `test_common.py` 的 TestParser／TestCatalog。

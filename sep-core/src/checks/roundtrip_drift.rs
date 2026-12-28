@@ -56,6 +56,43 @@ fn lst(items: &[String]) -> String {
     lines.join("\n")
 }
 
+static TMP_SEQ: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+
+/// 同目录临时文件＋rename 原子写；写临时件与替换前双回复核。
+fn write_atomic(path: &Path, text: &str) -> Result<(), String> {
+    if let Some(parent) = path.parent()
+        && !parent.as_os_str().is_empty()
+    {
+        std::fs::create_dir_all(parent).map_err(|e| format!("建 {} 失败：{e}", parent.display()))?;
+    }
+    let name = path
+        .file_name()
+        .and_then(|n| n.to_str())
+        .ok_or_else(|| format!("路径缺文件名：{}", path.display()))?;
+    let seq = TMP_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = path.with_file_name(format!(".{name}.{}-{seq}.tmp", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("写 {} 失败：{e}", tmp.display()));
+    }
+    let back = match std::fs::read_to_string(&tmp) {
+        Ok(b) => b,
+        Err(e) => {
+            let _ = std::fs::remove_file(&tmp);
+            return Err(format!("回读 {} 失败：{e}", tmp.display()));
+        }
+    };
+    if back != text {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("临时文件回读不一致：{}", tmp.display()));
+    }
+    if let Err(e) = std::fs::rename(&tmp, path) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(format!("替换 {} 失败：{e}", path.display()));
+    }
+    Ok(())
+}
+
 fn sorted_set_diff(a: &HashMap<String, Option<bool>>, b: &HashMap<String, Option<bool>>) -> Vec<String> {
     let mut v: Vec<String> = a.keys().filter(|k| !b.contains_key(*k)).cloned().collect();
     v.sort();
@@ -205,11 +242,8 @@ pub fn run(
     let report = Value::Object(report);
 
     if let Some(p) = json_out {
-        if let Some(parent) = Path::new(p).parent() {
-            let _ = std::fs::create_dir_all(parent);
-        }
         let data = serde_json::to_string_pretty(&report).map_err(|e| e.to_string())?;
-        std::fs::write(p, format!("{data}\n")).map_err(|e| e.to_string())?;
+        write_atomic(Path::new(p), &format!("{data}\n"))?;
     }
 
     let mut md: Vec<String> = vec![
@@ -333,10 +367,7 @@ pub fn run(
     md.push("**落地方向**：③ 新残差 → 人审定四出口（勘误／补丁／转换器／例外登记）；④ 转好 → 重跑 `sep assemble roundtrip --all --out specs/053-en-template-audit/results/assembly-scan-all.json` 并提交基线；⑥ 转差 → 重跑 `sep assemble page --all --build` 复核池面，人审缺口族；⑦ 转好 → 重跑 B3.2 判定并提交 page-scan-all 基线；① → 走 update 任务（specs/001）；② → 查 `en/` 镜像是否被手改。".into());
     let md_text = format!("{}\n", md.join("\n"));
     if let Some(p) = md_out {
-        if let Some(parent) = Path::new(p).parent() {
-            let _ = std::fs::create_dir_all(parent);
-        }
-        std::fs::write(p, &md_text).map_err(|e| e.to_string())?;
+        write_atomic(Path::new(p), &md_text)?;
     }
     if !quiet {
         print!("{md_text}");
@@ -582,6 +613,54 @@ mod tests {
         )
         .expect_err("非法 page-baseline JSON 应报错");
         assert!(err.contains("JSON 非法") && err.contains("bad.json"), "{err}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn write_atomic_replaces_existing_file_without_tmp_residue() {
+        let root = unique("atomic");
+        let p = root.join("out/report.json");
+        write_atomic(&p, "first\n").expect("write");
+        assert_eq!(std::fs::read_to_string(&p).unwrap(), "first\n");
+        write_atomic(&p, "second\n").expect("rewrite");
+        assert_eq!(std::fs::read_to_string(&p).unwrap(), "second\n");
+        let leftovers: Vec<String> = std::fs::read_dir(root.join("out"))
+            .expect("read dir")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
+        std::fs::remove_dir_all(&root).ok();
+    }
+
+    #[test]
+    fn run_cleans_tmp_and_errors_when_output_is_a_directory() {
+        let root = unique("atomic-fail");
+        write(&root, "fresh.json", &json!({"entries": []}).to_string());
+        write(&root, "base.json", &json!({"entries": []}).to_string());
+        std::fs::create_dir_all(root.join("out/report.json")).expect("blocker dir");
+        let err = run(
+            root.join("fresh.json").to_str().expect("p"),
+            root.join("base.json").to_str().expect("p"),
+            None,
+            "0",
+            None,
+            None,
+            Some(root.join("out/report.json").to_str().expect("p")),
+            Some(root.join("out/report.md").to_str().expect("p")),
+            true,
+        )
+        .expect_err("输出落点是目录应报错");
+        assert!(err.contains("report.json"), "{err}");
+        let leftovers: Vec<String> = std::fs::read_dir(root.join("out"))
+            .expect("read dir")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
+        assert!(!root.join("out/report.md").exists(), "JSON 写失败后不得写出 MD");
         std::fs::remove_dir_all(&root).ok();
     }
 }

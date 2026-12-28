@@ -143,17 +143,13 @@ pub fn run(root: &Path, write: bool, check: bool, slugs: &[String]) -> Envelope 
         }
     }
     if write {
-        let text = match serde_json::to_string_pretty(&catalog) {
+        let catalog_text = match serde_json::to_string_pretty(&catalog) {
             Ok(t) => format!("{t}\n"),
             Err(e) => {
                 return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("bundle", e.to_string())]);
             }
         };
-        if let Err(e) = write_atomic(&catalog_path, &text) {
-            return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("bundle", format!("写 catalog.json 失败: {e}"))]);
-        }
         // 投影：从正本生成，不手改。
         let mut bundles = Map::new();
         for (slug, b) in &all_bundles {
@@ -165,16 +161,45 @@ pub fn run(root: &Path, write: bool, check: bool, slugs: &[String]) -> Envelope 
             "bundles": Value::Object(bundles),
         });
         let p = root.join("baseline/bundles.json");
-        let text = match serde_json::to_string_pretty(&projection) {
+        let projection_text = match serde_json::to_string_pretty(&projection) {
             Ok(t) => format!("{t}\n"),
             Err(e) => {
                 return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR)
                     .with_errors(vec![Diagnostic::error("bundle", e.to_string())]);
             }
         };
-        if let Err(e) = write_atomic(&p, &text) {
+        // 两文件先写临时件并读回校验，确认无误后再按序替换；第二次替换失败回滚正本。
+        let catalog_tmp = match prepare_temp(&catalog_path, &catalog_text) {
+            Ok(t) => t,
+            Err(e) => {
+                return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("bundle", format!("写 catalog.json 失败: {e}"))]);
+            }
+        };
+        let bundles_tmp = match prepare_temp(&p, &projection_text) {
+            Ok(t) => t,
+            Err(e) => {
+                let _ = std::fs::remove_file(&catalog_tmp);
+                return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR)
+                    .with_errors(vec![Diagnostic::error("bundle", format!("写 bundles.json 失败: {e}"))]);
+            }
+        };
+        if let Err(e) = std::fs::rename(&catalog_tmp, &catalog_path) {
+            let _ = std::fs::remove_file(&catalog_tmp);
+            let _ = std::fs::remove_file(&bundles_tmp);
+            return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR).with_errors(vec![Diagnostic::error(
+                "bundle",
+                format!("替换 catalog.json 失败: {e}"),
+            )]);
+        }
+        if let Err(e) = std::fs::rename(&bundles_tmp, &p) {
+            let _ = std::fs::remove_file(&bundles_tmp);
+            let detail = match restore_file(&catalog_path, &raw) {
+                Ok(()) => format!("替换 bundles.json 失败（已回滚 catalog.json）: {e}"),
+                Err(rb) => format!("替换 bundles.json 失败且回滚 catalog.json 失败（部分写入）: {e}；回滚错误: {rb}"),
+            };
             return Envelope::new("catalog.bundle", crate::EXIT_DATA_ERROR)
-                .with_errors(vec![Diagnostic::error("bundle", format!("写 bundles.json 失败: {e}"))]);
+                .with_errors(vec![Diagnostic::error("bundle", detail)]);
         }
     }
     let exit = if check && !changed.is_empty() {
@@ -191,10 +216,43 @@ pub fn run(root: &Path, write: bool, check: bool, slugs: &[String]) -> Envelope 
     }))
 }
 
-fn write_atomic(path: &Path, text: &str) -> std::io::Result<()> {
-    let tmp = path.with_extension("tmp");
-    std::fs::write(&tmp, text)?;
-    std::fs::rename(tmp, path)
+static TMP_SEQ: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+
+/// 同目录临时文件写入并读回校验（调用方负责 rename 或清理）。
+fn prepare_temp(path: &Path, text: &str) -> std::io::Result<PathBuf> {
+    let name = path.file_name().and_then(|n| n.to_str()).ok_or_else(|| {
+        std::io::Error::new(
+            std::io::ErrorKind::InvalidInput,
+            format!("路径缺文件名: {}", path.display()),
+        )
+    })?;
+    let seq = TMP_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+    let tmp = path.with_file_name(format!(".{name}.{}-{seq}.tmp", std::process::id()));
+    if let Err(e) = std::fs::write(&tmp, text) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(e);
+    }
+    match std::fs::read_to_string(&tmp) {
+        Ok(back) if back == text => Ok(tmp),
+        Ok(_) => {
+            let _ = std::fs::remove_file(&tmp);
+            Err(std::io::Error::other(format!("临时文件回读不一致：{}", tmp.display())))
+        }
+        Err(e) => {
+            let _ = std::fs::remove_file(&tmp);
+            Err(e)
+        }
+    }
+}
+
+/// 用临时文件＋rename 还原既有文件内容。
+fn restore_file(path: &Path, original: &str) -> std::io::Result<()> {
+    let tmp = prepare_temp(path, original)?;
+    if let Err(e) = std::fs::rename(&tmp, path) {
+        let _ = std::fs::remove_file(&tmp);
+        return Err(e);
+    }
+    Ok(())
 }
 
 #[cfg(test)]
@@ -315,6 +373,36 @@ mod tests {
         let env = run(&root, false, true, &["a".to_string()]);
         assert_eq!(env.data["checked"], 1);
         assert_eq!(env.data["changed"], json!(["a"]));
+        std::fs::remove_dir_all(&root).expect("cleanup");
+    }
+
+    #[test]
+    fn write_rolls_back_catalog_and_cleans_temps_when_projection_replace_fails() {
+        let root = unique("rollback");
+        let original = catalog_with(json!([{"slug": "demo"}]));
+        write(&root, "baseline/catalog.json", &original);
+        write(&root, "html/demo/index.html", "index");
+        // bundles.json 落点被目录占据：正本替换成功后第二次替换必然失败。
+        std::fs::create_dir_all(root.join("baseline/bundles.json")).expect("blocker dir");
+        let env = run(&root, true, false, &[]);
+        assert_eq!(env.exit_code, crate::EXIT_DATA_ERROR, "{:?}", env.data);
+        assert!(
+            env.errors.iter().any(|e| e.message.contains("bundles.json")),
+            "{:?}",
+            env.errors
+        );
+        assert_eq!(
+            std::fs::read_to_string(root.join("baseline/catalog.json")).expect("catalog"),
+            original,
+            "投影替换失败须回滚正本"
+        );
+        let leftovers: Vec<String> = std::fs::read_dir(root.join("baseline"))
+            .expect("read dir")
+            .filter_map(|e| e.ok())
+            .map(|e| e.file_name().to_string_lossy().to_string())
+            .filter(|n| n.ends_with(".tmp"))
+            .collect();
+        assert!(leftovers.is_empty(), "{leftovers:?}");
         std::fs::remove_dir_all(&root).expect("cleanup");
     }
 }

@@ -1420,6 +1420,7 @@ pub fn backfill_fields(root: &Path, go: bool, drop_legacy: bool) -> TaskResult<V
     let mut written = 0usize;
     let mut missing: Vec<Value> = Vec::new();
     let mut no_bundle: Vec<String> = Vec::new();
+    let mut pending: Vec<Value> = Vec::new();
     for path in paths {
         let bytes = fs::read(&path).map_err(|e| format!("读 {} 失败: {e}", path.display()))?;
         let mut task: Value =
@@ -1497,8 +1498,7 @@ pub fn backfill_fields(root: &Path, go: bool, drop_legacy: bool) -> TaskResult<V
                 }
                 task = Value::Object(obj);
             }
-            ctx.save_task(&task).map_err(TaskError::from)?;
-            written += 1;
+            pending.push(task);
         }
     }
     if !missing.is_empty() || !no_bundle.is_empty() {
@@ -1512,6 +1512,12 @@ pub fn backfill_fields(root: &Path, go: bool, drop_legacy: bool) -> TaskResult<V
                 .or_else(|| missing.first().map(|v| v.to_string()))
                 .unwrap_or_default()
         )));
+    }
+    if go {
+        for task in &pending {
+            ctx.save_task(task).map_err(TaskError::from)?;
+            written += 1;
+        }
     }
     Ok(json!({
         "go": go,
@@ -2758,6 +2764,64 @@ mod tests {
         let again = backfill_fields(&root, false, true).unwrap();
         assert_eq!(again["skipped"], 1);
         assert_eq!(again["changed"], 0);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn backfill_fields_validates_all_before_writing() {
+        static SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+        let n = SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        let nanos = SystemTime::now()
+            .duration_since(UNIX_EPOCH)
+            .map(|d| d.as_nanos())
+            .unwrap_or(0);
+        let root = std::env::temp_dir().join(format!("sep-task-fields-pre-{}-{n}-{nanos}", std::process::id()));
+        let _ = fs::remove_dir_all(&root);
+        fs::create_dir_all(root.join("tasks/a")).unwrap();
+        fs::create_dir_all(root.join("tasks/b")).unwrap();
+        fs::create_dir_all(root.join("baseline")).unwrap();
+        fs::create_dir_all(root.join("en/a")).unwrap();
+        fs::create_dir_all(root.join("zh/a")).unwrap();
+        fs::write(root.join("zh/a/a.md"), "# A\n").unwrap();
+        fs::write(root.join("en/a/a.md"), "# A\n").unwrap();
+        fs::write(
+            root.join("baseline/bundles.json"),
+            r#"{"bundles":{"a":[{"file":"index.html"}],"b":[{"file":"index.html"}]}}"#,
+        )
+        .unwrap();
+        let legacy = |slug: &str, zh: &str| {
+            json!({
+                "slug": slug,
+                "kind": "retranslate",
+                "zh_doc": zh,
+                "state": "cleared",
+                "steps": [],
+                "blockers": [],
+            })
+        };
+        fs::write(
+            root.join("tasks/a/a.json"),
+            serde_json::to_string_pretty(&legacy("a", "zh/a/a.md")).unwrap(),
+        )
+        .unwrap();
+        fs::write(
+            root.join("tasks/b/b.json"),
+            serde_json::to_string_pretty(&legacy("b", "zh/b/b.md")).unwrap(),
+        )
+        .unwrap();
+        let err = backfill_fields(&root, true, true).unwrap_err();
+        assert_eq!(err.kind, TaskErrorKind::Precondition, "{err:?}");
+        assert!(err.message.contains("missing=1"), "{err}");
+        let after_a: Value = serde_json::from_str(&fs::read_to_string(root.join("tasks/a/a.json")).unwrap()).unwrap();
+        assert!(after_a.get("zh_doc").is_some(), "写盘失败前不得改写其他任务");
+        assert!(after_a.get("zh_docs").is_none(), "{after_a}");
+        assert!(
+            fs::read_dir(root.join("tasks/a"))
+                .unwrap()
+                .filter_map(Result::ok)
+                .all(|e| !e.file_name().to_string_lossy().contains(".tmp")),
+            "残留临时文件"
+        );
         let _ = fs::remove_dir_all(&root);
     }
 
