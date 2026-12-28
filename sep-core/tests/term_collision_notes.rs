@@ -343,11 +343,11 @@ fn real_repo_collision_notes_oracle() {
     let pers = fs::read_to_string(root.join("zh/ren-ming-biao.md")).expect("读 zh/ren-ming-biao.md 失败");
     let analysis = analyze(&term, &pers);
 
-    // 2026-12-28 实测基线（E4 L5 新写 10 条同主译法豁免）：撞形记录行 440；豁免 302／改定 44／处置 76／残余并键 18。
-    assert_eq!(analysis.rows, 440, "撞形记录行应与实测基线 440 一致");
-    assert_eq!(analysis.kind_count("豁免"), 302, "句式分布：豁免");
+    // 2026-12-28 实测基线（D3 中文译名主形口径 265 组重建并落 TBX）：撞形记录行 579；豁免 383／改定 44／处置 134／残余并键 18。
+    assert_eq!(analysis.rows, 579, "撞形记录行应与实测基线 579 一致");
+    assert_eq!(analysis.kind_count("豁免"), 383, "句式分布：豁免");
     assert_eq!(analysis.kind_count("改定"), 44, "句式分布：改定");
-    assert_eq!(analysis.kind_count("处置"), 76, "句式分布：处置");
+    assert_eq!(analysis.kind_count("处置"), 134, "句式分布：处置");
     assert_eq!(analysis.kind_count("残余并键"), 18, "句式分布：残余并键");
     assert_eq!(
         analysis.kinds.values().sum::<usize>(),
@@ -360,12 +360,11 @@ fn real_repo_collision_notes_oracle() {
         analysis.bare
     );
 
-    // 存量未留痕组基线：2026-12-17 实测 58 组；这是既有数据状态，并非本轮要改正文。
-    // 若未来清账导致减少，应同步下调此基线；新增未留痕组即回归，故用精确基线并在失败时列出清单。
+    // 2026-12-28 重建后当前全部同主译法多键组均已有撞形留痕，未留痕组基线降为 0。
     assert_eq!(
         analysis.untraced.len(),
-        58,
-        "同主译法多键且无撞形留痕组应为存量基线 58 组，实 {} 组：{:#?}",
+        0,
+        "同主译法多键且无撞形留痕组应为 0 组，实 {} 组：{:#?}",
         analysis.untraced.len(),
         analysis.untraced
     );

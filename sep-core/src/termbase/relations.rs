@@ -19,6 +19,8 @@ static ALSO_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r#"亦作[“"]"#)
 static KEY_SLASH_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s*/\s*").unwrap());
 
 const CACHE: &str = "specs/008-terminology-campaign/results/harvest-cache";
+/// 非术语占位译法（不参与中文主形撞形统计）。
+const META_TRANS: &[&str] = &["保留原文", "拉丁原文保留", "保留英文", "保留梵文", "保留拉丁形"];
 
 struct TableEntry {
     table: &'static str,
@@ -41,6 +43,7 @@ fn main_forms(trans: &str) -> Vec<String> {
 fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
     let mut out = Vec::new();
     let mut in_fence = false;
+    let mut trans_col: Option<usize> = None;
     for (i, ln) in text.split('\n').enumerate() {
         let trimmed = ln.trim_start();
         if trimmed.starts_with("```") || trimmed.starts_with("~~~") {
@@ -58,26 +61,33 @@ fn parse_table(text: &str, label: &'static str) -> Vec<TableEntry> {
             .map(|c| c.trim().to_string())
             .collect();
         let first = cells.first().cloned().unwrap_or_default();
+        let trans_header = ["译法", "译文", "translation"]
+            .iter()
+            .find_map(|w| cells.iter().position(|c| c.case_fold().eq(w.case_fold())));
         // 只过滤真表头：`键`（现行两表）或旧式 `原文/term/key + 译法` 组合。
         // 不得单凭首列等于 term/原文/key 过滤——`term`（词项）是合法登记键。
-        let legacy_header = ["原文", "term", "key"]
-            .iter()
-            .any(|w| w.case_fold().eq(first.case_fold()))
-            && cells.get(2).is_some_and(|c| {
-                ["译法", "译文", "translation"]
-                    .iter()
-                    .any(|w| w.case_fold().eq(c.case_fold()))
-            });
+        let header_first = first.case_fold().eq("键".case_fold())
+            || ["原文", "term", "key"]
+                .iter()
+                .any(|w| w.case_fold().eq(first.case_fold()));
+        let legacy_header = header_first && trans_header.is_some();
         if cells.len() < 2
             || first.is_empty()
             || first.case_fold().eq("键".case_fold())
             || legacy_header
             || first.chars().all(|c| ":-— ".contains(c))
         {
+            if header_first && let Some(idx) = trans_header {
+                trans_col = Some(idx);
+            }
             continue;
         }
-        // 与 Python 审计同口径：第二列（术语表为原文、人名表为别名）。
-        let trans = cells[1].clone();
+        let idx = trans_col.unwrap_or(2);
+        let trans = cells
+            .get(idx)
+            .cloned()
+            .or_else(|| cells.get(2).cloned())
+            .unwrap_or_default();
         out.push(TableEntry {
             table: label,
             line: i + 1,
@@ -195,6 +205,9 @@ pub fn run(root: &Path, docs: &[String], out: Option<&str>, all: bool, tsv: bool
     let mut zh_index: std::collections::BTreeMap<String, Vec<&TableEntry>> = std::collections::BTreeMap::new();
     for e in &tables {
         for f in &e.forms {
+            if META_TRANS.contains(&f.as_str()) {
+                continue;
+            }
             zh_index.entry(f.clone()).or_default().push(e);
         }
     }
@@ -399,6 +412,8 @@ mod tests {
         let rows = parse_table(text, "术语");
         assert_eq!(rows.len(), 1);
         assert_eq!(rows[0].term, "AI art");
+        assert_eq!(rows[0].trans, "AI 艺术");
+        assert_eq!(rows[0].forms, vec!["AI 艺术"]);
         assert_eq!(rows[0].line, 3);
     }
 
@@ -412,6 +427,7 @@ mod tests {
         let rows = parse_table(text, "术语");
         assert_eq!(rows.len(), 1, "合法键 term 不得被表头过滤误杀");
         assert_eq!(rows[0].term, "term");
+        assert_eq!(rows[0].trans, "词项");
     }
 
     #[test]
@@ -424,6 +440,7 @@ mod tests {
         let rows = parse_table(text, "人名");
         assert_eq!(rows.len(), 1);
         assert_eq!(rows[0].term, "Abelard, Peter");
+        assert_eq!(rows[0].trans, "阿伯拉尔");
     }
 
     #[test]
@@ -442,14 +459,39 @@ mod tests {
 
     #[test]
     fn alias_row_keeps_all_forms() {
+        // 主形取自“译法”列而非“别名”列；译法列并用 ／ 分隔时保留全部主形。
         let text = "\
 | 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Abelard, Peter | 阿伯拉尔／彼得·阿伯拉尔 | 阿伯拉尔 | 法兰西 | 1079–1142 | abelard | 学界通行 | 2026-11-01 |
+| Abelard, Peter | 旧译名 | 阿伯拉尔／彼得·阿伯拉尔 | 法兰西 | 1079–1142 | abelard | 学界通行 | 2026-11-01 |
 ";
         let rows = parse_table(text, "人名");
         assert_eq!(rows.len(), 1);
+        assert_eq!(rows[0].trans, "阿伯拉尔／彼得·阿伯拉尔");
         assert_eq!(rows[0].forms, vec!["阿伯拉尔", "彼得·阿伯拉尔"]);
+    }
+
+    #[test]
+    fn trans_column_comes_from_translation_header_not_original_or_alias() {
+        let terms = "\
+| 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| Ajari | 阿闍梨 | 阿阇梨 | kokugaku-school | 学界通行 | 2026-11-28 |
+";
+        let trows = parse_table(terms, "术语");
+        assert_eq!(trows.len(), 1);
+        assert_eq!(trows[0].trans, "阿阇梨");
+        assert_eq!(trows[0].forms, vec!["阿阇梨"]);
+
+        let persons = "\
+| 原文 | 别名 | 译法 | 籍属 | 生卒 | 首现（slug 或书目） | 依据 | 裁定日期 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Abe Masao | 阿部正夫 | 阿部正雄 | 日本 | 1915–2006 | 语料回收 | 学界通行 | 2026-11-24 |
+";
+        let prows = parse_table(persons, "人名");
+        assert_eq!(prows.len(), 1);
+        assert_eq!(prows[0].trans, "阿部正雄");
+        assert_eq!(prows[0].forms, vec!["阿部正雄"]);
     }
 
     #[test]
@@ -489,11 +531,11 @@ mod tests {
             "\
 | 键 | 原文 | 译法 | 首现 | 依据 | 裁定日期 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| key-one | 同形 | 一 | a/alpha | ADR | 2026-12-01 |
-| key-two | 同形 | 二 | a/alpha | ADR | 2026-12-01 |
-| alias/row | 甲 | 别名行 | a/alpha | ADR | 2026-12-01 |
-| poly-row | 甲；乙 | 多义 | a/alpha | ADR | 2026-12-01 |
-| also-row | 丙（亦作“亦名”） | 亦作 | a/alpha | ADR | 2026-12-01 |
+| key-one | 一 | 同形 | a/alpha | ADR | 2026-12-01 |
+| key-two | 二 | 同形 | a/alpha | ADR | 2026-12-01 |
+| alias/row | 别名行 | 甲 | a/alpha | ADR | 2026-12-01 |
+| poly-row | 多义 | 甲；乙 | a/alpha | ADR | 2026-12-01 |
+| also-row | 亦作 | 丙（亦作“亦名”） | a/alpha | ADR | 2026-12-01 |
 ",
         )
         .unwrap();

@@ -16,7 +16,7 @@
 | E | assembly／yuanwen／CI 与配置 | 42 | 23 | 2／16／5 |
 | **合计** | | **163**（含配置交叉） | **219** | **19／116／84** |
 
-- 状态分布（2026-12-28 K3 第三批修复后）：`FIXED` 205、`CONFIRMED_DEFECT` 1（medium 1＝C-18 待裁）、`ACCEPTED_RISK` 8、`FALSE_POSITIVE` 5（K1 审计完成时为 `CONFIRMED_DEFECT` 206、`FIXED` 0）。
+- 状态分布（2026-12-28 K3 收口后）：`FIXED` 206、`CONFIRMED_DEFECT` 0、`ACCEPTED_RISK` 8、`FALSE_POSITIVE` 5（K1 审计完成时为 `CONFIRMED_DEFECT` 206、`FIXED` 0；206 条全部 FIXED）。
 - 复核：219 行全部通过程序化校验（文件存在、行号在文件行数内）；high 项抽核原文一致（A-01／A-02／B-34／B-62／B-64／B-72／C-01／C-02／C-12／C-13／C-15／C-40／D-01～D-04／E-01／E-02 等），其余按切片证据列为候选清单，K3 修复时逐条复核并映射到修复提交。
 
 ## 高优先 findings（19 条，摘录）
@@ -48,7 +48,8 @@
 - **K3 第一批进展（2026-12-28）**：7 个文件所有权互不重叠的修复切片子代理修复 33 条（high 19 全清；medium 11；low 3），新增 56 个回归测试；“修前红、修后绿”与验证记录见 `results/k3-fixes.md`。
 - **K3 第二批进展（2026-12-28）**：7 个文件所有权切片处理 medium 104 条，修复 103 条（其中 3 条 blocked 经主代理跨文件接线收口：B-61、E-15、E-14），C-18 因与 D7 判例表口径冲突回退待裁；新增 144 个回归测试；同轮完成 B-63 prescreen manifest 回填、C-01 历史重算、A-05 骨架迁移、A-09 嵌套 `.mimosa` 候选。
 - **K3 第三批进展（2026-12-28）**：7 个文件所有权切片处理 low 69 条，全部关闭（68 fixed＋B-08 already_fixed）；新增 90 个回归测试；主代理跨文件收口 D-30（fetch referenced_assets 改用 parser）、D-28（en_integrity 消费 PatchPool.errors）、A-23（divergence 字符安全截断）、A-25 同步、E-16/E-20/E-23 文档、A-15 与 fetch_audit 黄金基准。总计 `FIXED` 205 条，仅余 `CONFIRMED_DEFECT` 1 条（C-18 待裁）；K3 未收口。
-- `CONFIRMED_DEFECT`：代码证据与触发路径明确（原 206 条，现有 1 条）；K3 逐条“修前红、修后绿”修复并附回归测试，或经用户裁定转 `ACCEPTED_RISK`。
+- **K3 收口（2026-12-28 C-18）**：用户选定“改义重建 D3/D7”：`relations` ① 改中文译名主形口径（265 组），原 27 组原文形判例归档，重建 D3 判例表 265 行并逐组落 TBX 规范句（249 次 `source_ref` 写库）；D7 门禁 `D3_EXPECTED=265`、`real_repo_d7_closure` 通过；撞形记录基线 579／未留痕 0；K1 206／206 全部 FIXED，K3 完成。
+- `CONFIRMED_DEFECT`：代码证据与触发路径明确（原 206 条，现 0 条）；K3 已逐条“修前红、修后绿”修复并附回归测试（C-18 经用户裁定按改义重建收口，见 `results/d3-rebuild-2026-12-28.md`）。
 - `ACCEPTED_RISK`（8 条）：模块注释／文档已声明的已知风险（如 net_guard DNS 重绑定窗口、golden 超时无法中断等），保留为风险登记。
 - `FALSE_POSITIVE`（5 条）：初筛怀疑经核对不成立（如已带长度守卫的切片、ASCII 定界符安全），不修。
 - 与 K1 验收口径对应：逐条可回源 `file:line`、四态定性、无“只报数量不给出处”条目；证据文件 `results/k1-findings.tsv`。

@@ -164,3 +164,14 @@
 - 跨批遗留（未强改）：E-22 standards 路径存在性校验未加（数据已修）；B-60 anchor-none 未迁移／CLI 未接线（新默认＋旧回退＋env 可用）；C-37 catalog-verdict 未重跑；C-10 specs/069 extract-report 未重生成；B-12 其它 --out 静默写盘、A-21／B-24 严格夹具影响、C-49 历史 255 条 manifest 留待后续。
 - 验证：`cargo test --locked` **1,650 通过／0 失败**（lib 1,614＋集成 36）；`cargo fmt --check`／`cargo clippy --all-targets --locked -- -D warnings -D unsafe_code`／`cargo deny check` 通过；重编 release 后本地 `sep check --all` **27／30**（仅环境物 `layout`／`junk`／`golden check_junk` 三红，同前两批）；`sep check term-pool` 通过（i1 0／i2 0）；`sep golden --all` 48 通过／1 失败（仅 `check_junk` 环境物）／4 退役。
 - 总计（截至第三批）：`FIXED` **205／206**（high 19 全清／medium 114／low 72），仅余 `CONFIRMED_DEFECT` **1**（C-18，medium，待裁）；K3 仍未收口，073 计数保持 **124 单元／81 完成／43 剩余**。
+
+## 8 C-18 收口与 D3/D7 撞形口径重建（2026-12-28）
+
+- 用户裁定：选定“改义重建 D3/D7”——`relations` ① 改按中文译名主形（`译法` 列）统计，原 27 组原文形判例归档为历史表，重建 265 组判例、回填 rules/03 与 D7 门禁。
+- 代码：`termbase/relations.rs` 按表头定位译法列并跳过 META 占位形；补/改关系单测；`relations --all --tsv` ① 265 组。
+- 数据：`d3-cases.md`／`d3-collisions.tsv` 重建为 265 行（豁免 158／处置 106／改定 1／残余并键 0）；历史源形 27 组归档 `d3-cases-source-form.md`、`d3-collisions-source-form.tsv`、`d3-groups-source-form.tsv`、`d3-groups-current-source-form.tsv`；`rules/03` 指针同步；重建报告 `d3-rebuild-2026-12-28.md`。
+- 判定：D5 译法变体层沿用 238 组；既有撞形记录沿用 11 组；新增 14 组；特殊 2 组（《宗义摩尼鬘》改定、Wilkinson 豁免异人）。
+- TBX：265 组中 11 组沿用旧句；10 条 E4 短注原位替换为完整规范句；其余 244 组写入代表登记行（5 组共享落行同句跳过）；`source_ref` 实际写库 249 次；`termbase check --idempotent`、`render --check`、`check term-concepts` 通过。
+- 门禁：`d7_closure.rs` D3_EXPECTED 265、当前撞形 265 组；`term_collision_notes.rs` 基线 579 行（豁免 383／改定 44／处置 134／残余并键 18）、未留痕组 0；D1／D5／D6 维持 49／289／334。
+- 验证：`cargo test --locked` **1,651 通过／0 失败**（lib 1,615＋集成 36）；fmt／clippy／deny 通过；clean-tree 本地 `sep check --all` **27／30**（仅环境物 `layout`／`junk`／`golden check_junk`）、`sep golden --all` 48／1（`check_junk` 环境物）／4 退役、`sep check term-pool` 通过。
+- 总计：K1 `FIXED` **206／206**、`CONFIRMED_DEFECT` 0；K3 完成，K 组 3／3；073 计数 **124 单元／82 完成／42 剩余**（剩余 42＝A4.3 1＋G2 1＋H1 1＋I 31＋Z 8）。

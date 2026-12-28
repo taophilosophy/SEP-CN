@@ -10758,7 +10758,7 @@
         <descrip type="key">Bruce Bridgeman</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译；审定库无相关命中（termonline-standard 匿名通道，2026-11-01）；2026-11-09 反向校对加同姓异人注；籍属/生卒联网查证：Wikidata Q88013152（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；籍属/生卒联网佐证：Wikidata 标目 Q88013152（Bruce Bridgeman）（2026-11-22 查，凭证 wd-verdict-2026-11-22.tsv）；籍属/生卒联网查证：Wikidata Q88013152（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）</descrip>
+        <descrip type="source">学界通行汉译；审定库无相关命中（termonline-standard 匿名通道，2026-11-01）；2026-11-09 反向校对加同姓异人注；籍属/生卒联网查证：Wikidata Q88013152（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；籍属/生卒联网佐证：Wikidata 标目 Q88013152（Bruce Bridgeman）（2026-11-22 查，凭证 wd-verdict-2026-11-22.tsv）；籍属/生卒联网查证：Wikidata Q88013152（2026-11-23 查，凭证 backfill-auto-2026-11-23.tsv）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Bruce Bridgeman 与 Percy Bridgman 异人同译</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -15776,7 +15776,7 @@
         <descrip type="key">Collins, John</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行音译（17 世纪英国数学通信枢纽；与自由思想家 Anthony Collins 异人）；凭证 2026-11-08；2026-11-24 复核：与 Collins, John (philosophy of language)（当代语言哲学家，Columbia）同译名异人（17 世纪数学通信枢纽 vs 当代），合法并存（凭证 people-dup-triage-2026-11-24.md）</descrip>
+        <descrip type="source">学界通行音译（17 世纪英国数学通信枢纽；与自由思想家 Anthony Collins 异人）；凭证 2026-11-08；2026-11-24 复核：与 Collins, John (philosophy of language)（当代语言哲学家，Columbia）同译名异人（17 世纪数学通信枢纽 vs 当代），合法并存（凭证 people-dup-triage-2026-11-24.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Collins, John 两行疑同一人重复登记，须回源核（不改动）；2026-11-24 复核已定性异人合法并存（17 世纪数学通信枢纽 vs 当代语言哲学家 Columbia；people-dup-triage-2026-11-24.md），旧“疑同人重复”留项关闭</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -18213,7 +18213,7 @@
         <descrip type="key">Davidson, Donald</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（语言哲学；融贯论与知识）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118827480（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）</descrip>
+        <descrip type="source">学界通行汉译（语言哲学；融贯论与知识）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118827480（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Donald Davidson 与 Maria Davidson 异人同姓</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -18264,7 +18264,7 @@
         <descrip type="key">Davies, Stephen</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行（分析美学）；籍属/生卒联网查证：GND 规范标目 gnd 13332821X（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；2026-11-24 复核：合并同人异键：合写键与 “Stephen Davies” 重排形同指一人（分析美学，Q7609025）；该行 slug 并入（凭证 people-dup-triage-2026-11-24.md）；2026-11-24 复核：与美国宗教哲学家 Davis, Stephen T.（1940– ，GND 136192661）同译名异人（Davies/Davis 异姓），合法并存（凭证 people-dup-triage-2026-11-24.md）</descrip>
+        <descrip type="source">学界通行（分析美学）；籍属/生卒联网查证：GND 规范标目 gnd 13332821X（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv）；2026-11-24 复核：合并同人异键：合写键与 “Stephen Davies” 重排形同指一人（分析美学，Q7609025）；该行 slug 并入（凭证 people-dup-triage-2026-11-24.md）；2026-11-24 复核：与美国宗教哲学家 Davis, Stephen T.（1940– ，GND 136192661）同译名异人（Davies/Davis 异姓），合法并存（凭证 people-dup-triage-2026-11-24.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Davies, Stephen 与 Davis, Stephen T. 异人</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>
@@ -32069,7 +32069,7 @@
         <descrip type="key">Helen of Troy</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界千年通行汉译（史诗人物；“海伦曾有三个丈夫”为过去时命题反例）；与 Helene 行异人；凭证 2026-11-07</descrip>
+        <descrip type="source">学界千年通行汉译（史诗人物；“海伦曾有三个丈夫”为过去时命题反例）；与 Helene 行异人；凭证 2026-11-07；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Helen of Troy 与 Helene 异指</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-07</descrip>
         <descrip type="owner">术语员</descrip>
@@ -38209,7 +38209,7 @@
         <descrip type="key">Johann-Friedrich of Pfalz-Hilpoltstein</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行（新教诸侯，1644 年卒）</descrip>
+        <descrip type="source">学界通行（新教诸侯，1644 年卒）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Johann Friedrich 与 Johann-Friedrich of Pfalz-Hilpoltstein 异人</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -51069,7 +51069,7 @@
         <descrip type="key">Menger, Carl</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">学界通行汉译（奥地利经济学派创始人；与数学家 Menger, Karl 同译名异人）；凭证 2026-11-13</descrip>
+        <descrip type="source">学界通行汉译（奥地利经济学派创始人；与数学家 Menger, Karl 同译名异人）；凭证 2026-11-13；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Carl Menger 与 Karl Menger 同名异人</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-13</descrip>
         <descrip type="owner">术语员</descrip>
@@ -79848,7 +79848,7 @@
         <descrip type="key">Wilkinson, Martin</descrip>
         <descrip type="subjectField">人名</descrip>
         <descrip type="definition">人名条目</descrip>
-        <descrip type="source">ADR-0022：无通行汉名者保留英文（词条作者，H1 随 SUMMARY）；籍属/生卒联网查证：Wikidata Q53066551（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）</descrip>
+        <descrip type="source">ADR-0022：无通行汉名者保留英文（词条作者，H1 随 SUMMARY）；籍属/生卒联网查证：Wikidata Q53066551（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；撞形豁免 2026-12-28：异人（三位学者共享英文姓氏 Wilkinson，原名保留不译），不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-20</descrip>
         <descrip type="owner">术语员</descrip>

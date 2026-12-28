@@ -1,28 +1,266 @@
 组	撞形	成员键	成员数	出口	规范句	落地	备注
-1	Erlebnis	Erlebnis；lived experience	2	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（2026-11-21 两句）	两行依据均已载；逐字引用，不改写
-2	Evidenz	evidence (Evidenz)；evidentness	2	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（2026-11-21 两句）	两行依据均已载；逐字引用，不改写
-3	Gehalt	Gehalt；import	2	处置	撞形处置 2026-12-05：同形异义（Gehalt 作品内容义／import 意蕴义），按条目语境区分，不合并	新增（import 行）	Gehalt 行旧句为泛化豁免，与本组语义不符；新增句落在 import 行
-4	Geschichtlichkeit	Geschichtlichkeit；historicity	2	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（2026-11-21 两句）	两行依据均已载；逐字引用，不改写
-5	Sittlichkeit	Ethical Life；Sittlichkeit	2	残余并键	撞形残余并键 2026-12-05：同概念重复登记（黑格尔 Sittlichkeit＝Ethical Life），Sittlichkeit 并入 Ethical Life，formerId 留痕	并键＋新增（Ethical Life 行）	译法以“伦理生活”为主形；“伦理”旧作保留在依据
-6	Vergeschichtlichung	historicization；Vergeschichtlichung	2	豁免	撞形豁免 2026-11-21：德语 Vergeschichtlichung 同概念异语，不合并	既有（2026-11-21 两句）	两行依据均已载；逐字引用，不改写
-7	dictum	dictum；dictum (Abelard)	2	处置	撞形处置 2026-12-05：同形异义（dictum 中世纪逻辑“所述”／阿伯拉尔“所言”），按条目语境区分，不合并	新增（dictum (Abelard) 行）	键已加括注分列
-8	sophisma	sophism(sophisma)；sophisma/sophismata	2	处置	撞形处置 2026-12-05：同形异义（sophisma 诡辩句／sophismata 诡辩题，单数与题式分工），按条目语境区分，不合并	新增（sophisma/sophismata 行）	键形归一后仍两行分列
-9	θεωρία	praxis / theôria / lexis；theōria	2	处置	撞形处置 2026-12-05：同形异义（θεωρία 静观义／注疏体“要义通观”义），按条目语境区分，不合并	新增（theōria 行）	与奥林匹奥多罗斯三词组并存
-10	πρόοδος	monē / proodos / epistrophē；prohodos	2	豁免	撞形豁免 2026-12-05：同概念异形（πρόοδος 单词条与三词组并存；三词组为注疏体成套术语），按条目语境引用，不合并	新增（三词组行）	成员 prohodos 行已有旧句
-11	अधर्म	adharma；adharma(静止媒介)	2	处置	撞形处置 2026-12-05：同形异义（耆那“静止之媒介”／胜论“非功德”），按条目语境区分，不合并	新增（adharma(静止媒介) 行）	键已加括注分列
-12	अभाव	abhāva；abhāva(胜论句义)	2	处置	撞形处置 2026-12-05：同形异义（因明“无体量”／胜论“非存在”），按条目语境区分，不合并	新增（abhāva 行）	键已加括注分列
-13	कर्म	karma；karma(胜论句义)	2	处置	撞形处置 2026-12-05：同形异义（佛教业报“业”／胜论句义“运动”），按条目语境区分，不合并	新增（karma(胜论句义) 行）	键已加括注分列
-14	गुण	guṇa；guṇa(认识论善德义)	2	处置	撞形处置 2026-12-05：同形异义（胜论“性质（德）”／新正理“善德”），按条目语境区分，不合并	新增（guṇa(认识论善德义) 行）	键已加括注分列
-15	धर्म	dharma / dharmas；dharma(胜论性质)；dharma(运动媒介)	3	处置	撞形处置 2026-12-05：同形异义（佛教“法”／胜论“功德”／耆那“运动媒介”），按条目语境区分，不合并	新增（dharma(运动媒介) 行）	三行分列
-16	पुद्गल	pudgala(佛教补特伽罗义)；pudgala(耆那教物质义)	2	处置	撞形处置 2026-12-05：同语异义（佛教补特伽罗“人我”／耆那教物质），键已加括注分列，不合并	新增（pudgala(佛教补特伽罗义) 行）	旧句用“豁免”字样但语义为同语异义；新增规范句，不改写旧句
-17	प्रत्यक्ष	pratyakṣa；pratyakṣa(感官知觉义)	2	处置	撞形处置 2026-12-05：同形异义（量论“现量”／感官知觉活动），按条目语境区分，不合并	新增（pratyakṣa 行）	键已加括注分列
-18	प्रमाण	pramāṇa；pramāṇa(认知凭据义)	2	处置	撞形处置 2026-12-05：同形异义（因明“量”／散文义“认知凭据”），按条目语境区分，不合并	新增（pramāṇa(认知凭据义) 行）	键已加括注分列
-19	मीमांसा	Mīmāṃsā；Mīmāṃsā / Pūrva Mīmāṃsā	2	残余并键	撞形残余并键 2026-12-05：同概念重复登记（Mīmāṃsā＝Mīmāṃsā / Pūrva Mīmāṃsā），并键至全称行，formerId 留痕	并键＋新增（全称行）	短形行 L5074 并入 L5075
-20	शब्द	śabda；śabda / āgama	2	处置	撞形处置 2026-12-05：同形异义（认识论“证言”／量论“声量·圣典量”），按条目语境区分，不合并	新增（śabda / āgama 行）	042 既有 FLAG 裁定维持分行
-21	ἐπιστροφή	epistrophe；monē / proodos / epistrophē	2	豁免	撞形豁免 2026-12-05：同概念异形（ἐπιστροφή 单词条与三词组并存；三词组为注疏体成套术语），按条目语境引用，不合并	新增（三词组行）	成员 epistrophe 行已有旧句
-22	—	（12205 行未展开）	12205	豁免	撞形豁免 2026-12-05：非真撞形（检测口径将 12,205 条无原文行并入“—”组），不合并	判例表（无单行落点）	成员为无原文行，逐行不可标注；建议检测器后续跳过“—”
-23	六藝	Liu yi / Liu jing；Six Arts	2	豁免	撞形豁免 2026-12-05：同概念异语（六艺：Liu yi／Six Arts），按条目语境引用，不合并	新增（Six Arts 行）	Liu yi / Liu jing 行为六艺·六经并称行，D1 判并键
-24	名主	myōshu；nanushi	2	处置	撞形处置 2026-12-05：同形异读（myōshu 地方名主／nanushi 村落名主），源文分用，按条目语境区分，不合并	新增（nanushi 行）	源文：local lords (myōshu)／village headman (nanushi)
-25	道	Dao；michi	2	处置	撞形处置 2026-12-05：同形异义（中国哲学“道”／日本古道 michi），按条目语境区分，不合并	新增（michi 行）	跨传统同形
-26	金閣寺	Kinkakuji；The Temple of the Golden Pavilion	2	处置	撞形处置 2026-12-05：同形异指（京都金阁寺／三岛由纪夫小说《金阁寺》），原文括注已分，不合并	新增（The Temple of the Golden Pavilion 行）	检测器剥括注导致同形
-27	鬼神	gui-shen；kishin	2	处置	撞形处置 2026-12-05：同形异义（中国“鬼神”／平田学派“显灵”kishin），按条目语境区分，不合并	新增（kishin 行）	跨传统同形
+1	Wilkinson	Wilkinson, Martin；Wilkinson, Stephen；Wilkinson, T.M.	3	豁免	撞形豁免 2026-12-28：异人（三位学者共享英文姓氏 Wilkinson，原名保留不译），不合并	新增（Wilkinson, Martin 行）	D5 误报改判豁免（异人）
+2	《中论》	Mūlamadhyamakakārikā；Zhonglun	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；《中论》（龙树）与徐干《中论》同名异书	新增（Mūlamadhyamakakārikā 行）	D5 结论沿用（处置）
+3	《光学》	Book of Optics；La Dioptrique；Opticks	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；伊本·海赛姆《光学》与笛卡尔《屈光学》同名异书	新增（Book of Optics 行）	D5 结论沿用（处置）
+4	《奥义书》	Upaniṣad；Upanishads	2	豁免	撞形豁免 2026-12-28：同概念异形（Upaniṣad／Upanishads 单复数与转写异形，同指《奥义书》），按条目语境引用，不合并	新增（Upanishads 行）	新增判例：同概念异形
+5	《宗义摩尼鬘》	Nyāyasiddhāntamañjarī；Siddhānta-muktāvalī	2	改定	撞形改定 2026-12-28：同形异书（Nyāyasiddhāntamañjarī 与 Siddhānta-muktāvalī 为两部不同梵典，一方标题误置，待译法变更改定），不合并	新增（Nyāyasiddhāntamañjarī 行）	D5 改定候选；待译法变更（不写库）
+6	《数学原理》	Principia Mathematica；Principles of Mathematics	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Principia Mathematica 与 Principles of Mathematics 同名异书	新增（Principia Mathematica 行）	D5 结论沿用（处置）
+7	《杂记》	Stromateis；Stromata	2	豁免	撞形豁免 2026-12-28：同著作异形（Stromateis／Stromata 为同一著作的希腊／拉丁题形），按条目语境引用，不合并	新增（Stromata 行）	新增判例：同著作异形
+8	《论人》	An Essay on Man / Essay on Man；Treatise on Man	2	处置	撞形处置 2026-12-28：同形异书（蒲柏《论人》／笛卡尔《论人》同名异书），按条目语境区分，不合并	新增（An Essay on Man / Essay on Man 行）	新增判例：同形异书
+9	《论第一哲学》	De prima philosophia / On First Philosophy；On First Philosophy (al-Kindi)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；“第一哲学”通名与肯迪专书同名	新增（De prima philosophia / On First Philosophy 行）	D5 结论沿用（处置）
+10	一阶欲望	first-order desires；first-order desire	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（first-order desires 行）	D5 结论沿用（豁免）
+11	万民法	ius gentium；law of nations	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（ius gentium 行）	D5 结论沿用（豁免）
+12	三段论	qiyāsāt；syllogism	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（qiyāsāt 行）	D5 结论沿用（豁免）
+13	世界	world (modal logic)；loka	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（loka 行）	D5 结论沿用（处置）
+14	严格条件句	strict conditionals；strict conditional	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（strict conditionals 行）	D5 结论沿用（豁免）
+15	义	artha；yi	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（artha 行）	D5 结论沿用（处置）
+16	义务	obligation；taklīf	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（obligation 行）	D5 结论沿用（豁免）
+17	事件	Ereignis；event	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Ereignis 行）	D5 结论沿用（豁免）
+18	事情本身	nafs al-ʾamr；Sache selbst	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（nafs al-ʾamr 行）	D5 结论沿用（处置）
+19	五行	five agents；wuxing / wu xing；wuxing	3	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（five agents 行）	D5 结论沿用（豁免）
+20	仁爱	benevolence；caritas；Wohlwollen	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（benevolence 行）	D5 结论沿用（处置）
+21	以太	ether；fifth element / aether	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（ether 行）	D5 结论沿用（豁免）
+22	伴随项	concomitant；lawāzim	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（concomitant 行）	D5 结论沿用（豁免）
+23	体	Aspect；ti	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（语言学 Aspect 体貌／中国哲学 ti 体），按条目语境区分，不合并	新增（Aspect 行）	D5 结论沿用（处置）
+24	体验	Erlebnis；Experience；lived experience	3	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+25	倾向属性	dispositional property；saṃskāra	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（dispositional property 行）	D5 结论沿用（豁免）
+26	假	jia (provisional positing)；viparyaya	2	处置	撞形处置 2026-12-28：同形异义（天台假谛 jia／因明 viparyaya“假（颠倒）”），按条目语境区分，不合并	新增（jia (provisional positing) 行）	新增判例：同形异义
+27	偶性	accidents；aʿrāḍ	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（accidents 行）	D5 结论沿用（豁免）
+28	全知	kevala；omniscience	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（omniscience 行）	D5 结论沿用（处置）
+29	公理	al-uṣūl al-mutaʿārafa；axiom	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（al-uṣūl al-mutaʿārafa 行）	D5 结论沿用（豁免）
+30	六艺	Liu yi / Liu jing；Six Arts	2	豁免	撞形豁免 2026-12-05：同概念异语（六艺：Liu yi／Six Arts），按条目语境引用，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+31	共同原因	common causes；common cause	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（common causes 行）	D5 结论沿用（豁免）
+32	共同感	ḥiss mushtarak；sensus communis	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（ḥiss mushtarak 行）	D5 结论沿用（处置）
+33	共同概念	al-uṣūl al-mutaʿārafa；common notions	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（al-uṣūl al-mutaʿārafa 行）	D5 结论沿用（豁免）
+34	共相	general characteristic；universal / universals	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（general characteristic 行）	D5 结论沿用（豁免）
+35	养生	nurturing life；yang sheng	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（nurturing life 行）	D5 结论沿用（豁免）
+36	兼爱	impartial care；jian ai	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（impartial care 行）	D5 结论沿用（豁免）
+37	内感觉	inner sensation；inner sense	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（早期近代 inner sensation 意识义／当代 inner sense 内省义），按条目语境区分，不合并	新增（inner sensation 行）	D5 结论沿用（处置）
+38	内涵	connotation；Gehalt；intension	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（connotation 行）	D5 结论沿用（处置）
+39	再体验	nacherleben；re-experiencing	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（nacherleben 行）	D5 结论沿用（豁免）
+40	冲力	impetus；vega	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（impetus 行）	D5 结论沿用（豁免）
+41	准确性	accuracy/adroitness/aptness；PAPA (privacy, accuracy, property, accessibility)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（accuracy/adroitness/aptness 行）	D5 结论沿用（处置）
+42	出离	ex-stasis；renunciation	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（ex-stasis 行）	D5 结论沿用（处置）
+43	分析	fenxi；taḥlīl	2	处置	撞形处置 2026-12-28：同形异义（戴震 fenxi“分析”／阿拉伯 taḥlīl“分析”），按条目语境区分，不合并	新增（fenxi 行）	新增判例：同形异义
+44	判定问题	decision problem；entscheidungsproblem	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（decision problem 行）	D5 结论沿用（豁免）
+45	利他的	altruistic；tuistic / non-tuistic	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（altruistic 行）	D5 结论沿用（处置）
+46	动力因	efficient cause；efficient/final cause	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（efficient cause 行）	D5 结论沿用（豁免）
+47	动物精气	animal spirits；spiritus naturalis / vitalis / animalis	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（animal spirits 行）	D5 结论沿用（豁免）
+48	占卜	divination；necromancy / geomancy / divination	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（divination 行）	D5 结论沿用（豁免）
+49	卡尔·门格尔	Menger, Carl；Menger, Karl	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Carl Menger 与 Karl Menger 同名异人	新增（Menger, Carl 行）	D5 结论沿用（处置）
+50	历史主义	historicism；historism	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（historicism 行）	D5 结论沿用（豁免）
+51	历史化	historicization；Vergeschichtlichung	2	豁免	撞形豁免 2026-11-21：德语 Vergeschichtlichung 同概念异语，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+52	历史性	Geschichtlichkeit；historicity	2	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+53	原始递归	primitive recursive；primitive recursion	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（primitive recursive 行）	D5 结论沿用（豁免）
+54	原子	atom；atom (of a Boolean algebra)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（atom 行）	D5 结论沿用（处置）
+55	反应性态度	reactive attitudes；reactive attitude	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（reactive attitudes 行）	D5 结论沿用（豁免）
+56	反犹主义	anti-Semitism / Antisemitism；antisemitism	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anti-Semitism / Antisemitism 行）	D5 结论沿用（豁免）
+57	变化	bianhua；metabolê	2	处置	撞形处置 2026-12-28：同形异义（中医／中国哲学 bianhua“变化”／亚里士多德 μεταβολή“变化”），按条目语境区分，不合并	新增（metabolê 行）	新增判例：同形异义
+58	可及性	accessibility；PAPA (privacy, accuracy, property, accessibility)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（accessibility 行）	D5 结论沿用（处置）
+59	可解释性	explainability；interpretability	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（explainability 行）	D5 结论沿用（豁免）
+60	可靠认知	reliable cognition；reliable cognition(tshad ma)	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（reliable cognition 行）	D5 结论沿用（豁免）
+61	合法性	legality；legitimacy (Habermas)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（legality 行）	D5 结论沿用（处置）
+62	同化	assimilation；tashbīh	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（assimilation 行）	D5 结论沿用（处置）
+63	同异	bhedābheda；tong yi	2	处置	撞形处置 2026-12-28：同形异义（吠檀多 bhedābheda“不一不异”／墨家“同异”），按条目语境区分，不合并	新增（tong yi 行）	新增判例：同形异义
+64	哲学	falsafa；zhexue	2	豁免	撞形豁免 2026-12-28：同概念异语（falsafa 与 zhexue 均译 philosophy，学科通名），按条目语境引用，不合并	新增（falsafa 行）	新增判例：同概念异语
+65	四句	catuṣ-koṭi；tetralemma	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（catuṣ-koṭi 行）	D5 结论沿用（豁免）
+66	回忆	anamnesis；commemorari	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anamnesis 行）	D5 结论沿用（豁免）
+67	回返	epistrophe；monē / proodos / epistrophē；reversion	3	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+68	因果主张	causal claims；causal claim	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（causal claims 行）	D5 结论沿用（豁免）
+69	因果关系	causal relation；Causation	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（causal relation 行）	D5 结论沿用（豁免）
+70	因果模型	causal models；causal model	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（causal models 行）	D5 结论沿用（豁免）
+71	图式	schema；scheme	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（schema 行）	D5 结论沿用（豁免）
+72	图灵机	Turing machines；turing machine	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Turing machines 行）	D5 结论沿用（豁免）
+73	地占术	geomancy；necromancy / geomancy / divination	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（geomancy 行）	D5 结论沿用（豁免）
+74	基数	cardinal；cardinal number	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（cardinal 行）	D5 结论沿用（豁免）
+75	墨西哥性	lo mexicano；Mexicanness	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（lo mexicano 行）	D5 结论沿用（豁免）
+76	复合表达式	complex expressions；complex expression	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（complex expressions 行）	D5 结论沿用（豁免）
+77	外延	extension (semantics)；denotation	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（extension (semantics) 行）	D5 结论沿用（豁免）
+78	大基数	large cardinal / Large Cardinals；large cardinal	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（large cardinal / Large Cardinals 行）	D5 结论沿用（豁免）
+79	存在	being；bhāva；existence	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（being 行）	D5 结论沿用（处置）
+80	宗	pakṣa；sādhya	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（pakṣa 行）	D5 结论沿用（处置）
+81	宗派	hairesis；sectarian (philosophy)	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（hairesis 行）	D5 结论沿用（豁免）
+82	定义	definition；ḥadd；lakṣaṇa；taʿārīf	4	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（definition 行）	D5 结论沿用（处置）
+83	实	shi (actuality)；vastu	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（shi (actuality) 行）	D5 结论沿用（处置）
+84	实体	dravya；entity；jawhar；substance	4	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（dravya 行）	D5 结论沿用（处置）
+85	实践哲学	philosophy of praxis；practical philosophy	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（philosophy of praxis 行）	D5 结论沿用（豁免）
+86	实践智慧	phronêsis；practical wisdom	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（phronêsis 行）	D5 结论沿用（豁免）
+87	宽内容	broad content；wide content	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（broad content 行）	D5 结论沿用（豁免）
+88	属性	Attributes；property；ṣifāt	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（Attributes 行）	D5 结论沿用（处置）
+89	工具理性	instrumental reason；instrumental rationality	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（instrumental reason 行）	D5 结论沿用（豁免）
+90	布里奇曼	Bruce Bridgeman；Percy Bridgman	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Bruce Bridgeman 与 Percy Bridgman 异人同译	新增（Bruce Bridgeman 行）	D5 结论沿用（处置）
+91	平等	equality；isonomia	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（equality 行）	D5 结论沿用（处置）
+92	幸福	eudaimonia；Happiness	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（eudaimonia 行）	D5 结论沿用（豁免）
+93	异	viśeṣa(胜论句义)；yi (difference)	2	处置	撞形处置 2026-12-28：同形异义（胜论 viśeṣa“异”／墨家 yi“异”），按条目语境区分，不合并	新增（yi (difference) 行）	新增判例：同形异义
+94	弹性	resiliency；sthitisthāpaka	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（resiliency 行）	D5 结论沿用（处置）
+95	强度	intensio / remissio；intensity	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（intensio / remissio 行）	D5 结论沿用（豁免）
+96	影像	eidôla；idola；Indalmoi；phantasmata；simulacra	5	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（eidôla 行）	D5 结论沿用（处置）
+97	德性	aretê；dexing；virtù；virtue	4	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（dexing 行）	D5 结论沿用（豁免）
+98	心	citta；kokoro；qalb；xin	4	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（kokoro 行）	D5 结论沿用（处置）
+99	心理表征	mental representations；mental representation	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（mental representations 行）	D5 结论沿用（豁免）
+100	必然存在者	necessary being；Necessary Existent / Necessary Existence；wājib al-wujūd	3	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Necessary Existent / Necessary Existence 行）	D5 结论沿用（豁免）
+101	怀疑论假设	skeptical hypothesis；skeptical hypotheses	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（skeptical hypothesis 行）	D5 结论沿用（豁免）
+102	思维灵魂	anima vegetativa / sensitiva / cogitativa；cogitative soul	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anima vegetativa / sensitiva / cogitativa 行）	D5 结论沿用（豁免）
+103	性质	guṇa；property；quality	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（guṇa 行）	D5 结论沿用（处置）
+104	恒常	niyata；permanence	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（niyata 行）	D5 结论沿用（豁免）
+105	恰当性	accuracy/adroitness/aptness；appropriateness	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（accuracy/adroitness/aptness 行）	D5 结论沿用（处置）
+106	恶魔	demon (daemon)；evil genius	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（demon (daemon) 行）	D5 结论沿用（处置）
+107	悬置判断	suspension of judgment；suspend judgment	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（suspension of judgment 行）	D5 结论沿用（豁免）
+108	情感	affectus sive affectiones；emotion；Gefühl；sentiment	4	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（affectus sive affectiones 行）	D5 结论沿用（处置）
+109	情感主义	emotivism；sentimentalism	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（emotivism 行）	D5 结论沿用（豁免）
+110	想象	Imagination；phantasia(经院内感官语境)；takhayyul / takhayyula	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（takhayyul / takhayyula 行）	D5 结论沿用（处置）
+111	意义	Bedeutung；maʿnā	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（Bedeutung 行）	D5 结论沿用（处置）
+112	意志薄弱	akrasia；weakness of will	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（akrasia 行）	D5 结论沿用（豁免）
+113	意愿	velle / nolle / non-velle；Wollen	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（velle / nolle / non-velle 行）	D5 结论沿用（处置）
+114	意识	consciousness；manovijñāna	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（consciousness 行）	D5 结论沿用（处置）
+115	意识状态	conscious states；conscious state	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（conscious states 行）	D5 结论沿用（豁免）
+116	感觉	aisthêseis；Empfindung；Sensation	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（aisthêseis 行）	D5 结论沿用（处置）
+117	感觉灵魂	anima vegetativa / sensitiva / cogitativa；sensitive soul	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anima vegetativa / sensitiva / cogitativa 行）	D5 结论沿用（豁免）
+118	感觉经验	sense experience；sensory experience	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（sense experience 行）	D5 结论沿用（豁免）
+119	或然论	probabilism；syādvāda	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（probabilism 行）	D5 结论沿用（处置）
+120	戴维森	Davidson, Donald；Davidson, Maria	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Donald Davidson 与 Maria Davidson 异人同姓	新增（Davidson, Donald 行）	D5 结论沿用（处置）
+121	所指	designatum；significatum / res significata / suppositum；signified	3	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（designatum 行）	D5 结论沿用（豁免）
+122	承认	acknowledgement (Anerkennung)；recognition (Ricoeur)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（acknowledgement (Anerkennung) 行）	D5 结论沿用（处置）
+123	指数	exponential；index number	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（exponential 行）	D5 结论沿用（处置）
+124	排他性 CP 定律	exclusive cp-laws；exclusive cp-law	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（exclusive cp-laws 行）	D5 结论沿用（豁免）
+125	探究	historiê；skeptosunê	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（historiê 行）	D5 结论沿用（豁免）
+126	政治共同体	political community；polity	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（political community 行）	D5 结论沿用（处置）
+127	教化	Bildung；jiaohua	2	处置	撞形处置 2026-12-28：同形异义（Bildung“教化”／儒家法家 jiaohua“教化”），按条目语境区分，不合并	新增（jiaohua 行）	新增判例：同形异义
+128	数	aʿdād；saṃkhyā(数目)；shu (number)	3	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（aʿdād 行）	D5 结论沿用（豁免）
+129	数论	number theory；Sāṃkhya	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（number theory 行）	D5 结论沿用（处置）
+130	斯蒂芬·戴维斯	Davies, Stephen；Davis, Stephen T.	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Davies, Stephen 与 Davis, Stephen T. 异人	新增（Davies, Stephen 行）	D5 结论沿用（处置）
+131	无分别	nirvikalpaka；niṣprakāraka	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（nirvikalpaka 行）	D5 结论沿用（豁免）
+132	无常	anitya；impermanence；mujō	3	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anitya 行）	D5 结论沿用（豁免）
+133	无我	anātman；nairātmya	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anātman 行）	D5 结论沿用（豁免）
+134	无穷倒退	anavasthā；infinite regress	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anavasthā 行）	D5 结论沿用（豁免）
+135	时	kāla；shi (timeliness)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（kāla 行）	D5 结论沿用（处置）
+136	时间性	temporal / non-temporal Gestalt qualities；temporality	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（temporal / non-temporal Gestalt qualities 行）	D5 结论沿用（豁免）
+137	明证性	evidence (Evidenz)；evidentness	2	豁免	撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+138	昔勒尼学派	cyrenaic school；The Cyrenaics	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（cyrenaic school 行）	D5 结论沿用（豁免）
+139	显现	apparentia；manifestation；to phainomenon	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（apparentia 行）	D5 结论沿用（处置）
+140	智慧	Ḥikmah；Wisdom	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Ḥikmah 行）	D5 结论沿用（豁免）
+141	期望值	expectation value；expected value	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（expected value 行）	D5 结论沿用（豁免）
+142	本义行动	action proper；praxis	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（action proper 行）	D5 结论沿用（豁免）
+143	本体论	ontology；ontology (Leśniewski)	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（ontology 行）	D5 结论沿用（豁免）
+144	本原	arché；mabādiʾ	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（arché 行）	D5 结论沿用（豁免）
+145	本心	benxin；fundamental mind	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（benxin 行）	D5 结论沿用（豁免）
+146	本觉	benjue；hongaku	2	豁免	撞形豁免 2026-12-28：同概念异语（benjue 本覺／hongaku 本覚 同指 original enlightenment），按条目语境引用，不合并	新增（hongaku 行）	新增判例：同概念异语
+147	本质	essence；quiddity	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（essence 行）	D5 结论沿用（豁免）
+148	极大原理	maximal principle；maximal principles	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（maximal principle 行）	D5 结论沿用（豁免）
+149	样态	condicio (condiciones)；mode；paryāya	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（condicio (condiciones) 行）	D5 结论沿用（处置）
+150	植物灵魂	anima vegetativa / sensitiva / cogitativa；vegetative soul	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anima vegetativa / sensitiva / cogitativa 行）	D5 结论沿用（豁免）
+151	概念化	Conceptualization；taṣawwur	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Conceptualization 行）	D5 结论沿用（豁免）
+152	模仿	imitation；mimesis	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（imitation 行）	D5 结论沿用（豁免）
+153	次级原因	sabab；secondary causes	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（sabab 行）	D5 结论沿用（豁免）
+154	正世俗	correct / incorrect conventional；tathyasaṃvṛti	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（correct / incorrect conventional 行）	D5 结论沿用（豁免）
+155	正名	correct names；rectifying names	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（correct names 行）	D5 结论沿用（豁免）
+156	正当性	legitimacy；rightness	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（legitimacy 行）	D5 结论沿用（处置）
+157	殊例	token；Token / type	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（token 行）	D5 结论沿用（豁免）
+158	殊相	particular；singularia	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（particular 行）	D5 结论沿用（豁免）
+159	法哲学	philosophy of law；philosophy of right	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（philosophy of law 行）	D5 结论沿用（豁免）
+160	注意	animadversio；attention	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（animadversio 行）	D5 结论沿用（豁免）
+161	泼墨	haboku；hatsuboku	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（haboku 行）	D5 结论沿用（豁免）
+162	活力精气	spiritus naturalis / vitalis / animalis；vital spirit	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（spiritus naturalis / vitalis / animalis 行）	D5 结论沿用（豁免）
+163	流入	āsrava；influx (celestial)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（āsrava 行）	D5 结论沿用（处置）
+164	流溢	emanation；fayd；prohodos	3	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（emanation 行）	D5 结论沿用（豁免）
+165	测试	test (dynamic semantics)；test (program)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（test (dynamic semantics) 行）	D5 结论沿用（处置）
+166	海伦	Helen of Troy；Helene	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Helen of Troy 与 Helene 异指	新增（Helen of Troy 行）	D5 结论沿用（处置）
+167	潜无限	potential infinity；potential infinite	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（potential infinity 行）	D5 结论沿用（豁免）
+168	灵魂	psuchê (ψυχή)；soul	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（psuchê (ψυχή) 行）	D5 结论沿用（豁免）
+169	烦恼	kaṣāya；kleśa	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（kleśa 行）	D5 结论沿用（豁免）
+170	特殊	asādhāraṇa；particular	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（asādhāraṇa 行）	D5 结论沿用（豁免）
+171	状态	state (PDL)；state (action ontology)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（state (action ontology) 行）	D5 结论沿用（处置）
+172	独一性	singularity (art)；unicity	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（singularity (art) 行）	D5 结论沿用（豁免）
+173	理	li；ri / chi (mandalic)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（li 行）	D5 结论沿用（处置）
+174	理想命题	ideal proposition；mental proposition / ideal proposition	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（ideal proposition 行）	D5 结论沿用（豁免）
+175	理论负载	theory-ladenness；theory laden	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（theory-ladenness 行）	D5 结论沿用（豁免）
+176	疑	doubt(the tshom)；saṃśaya	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（doubt(the tshom) 行）	D5 结论沿用（豁免）
+177	目的因	efficient/final cause；final cause	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（efficient/final cause 行）	D5 结论沿用（豁免）
+178	直接经验	anubhava；immediate experience	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（anubhava 行）	D5 结论沿用（豁免）
+179	直观	Anschauung；intuition	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Anschauung 行）	D5 结论沿用（豁免）
+180	直觉	ḥads；intuition (ethical)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（ḥads 行）	D5 结论沿用（处置）
+181	相称性	proportionality (double effect)；proportionality (of blame)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（proportionality (double effect) 行）	D5 结论沿用（处置）
+182	真值	truth value / truth values；truth values	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（truth value / truth values 行）	D5 结论沿用（豁免）
+183	真心	magokoro；zhenxin	2	处置	撞形处置 2026-12-28：同形异义（日语 magokoro“真心”／禅与韩国佛教 zhenxin“真心”），按条目语境区分，不合并	新增（zhenxin 行）	新增判例：同形异义
+184	真理	ḥaqq；Truth	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（Truth 行）	D5 结论沿用（处置）
+185	知觉	perception；pratyakṣa(感官知觉义)	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（perception 行）	D5 结论沿用（豁免）
+186	知识	epistêmê；scientia	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（epistêmê 行）	D5 结论沿用（处置）
+187	知道如何	know-how；knowing how	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（know-how 行）	D5 结论沿用（豁免）
+188	确认	ascertainment；corroboration	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（ascertainment 行）	D5 结论沿用（处置）
+189	社会契约论	social contract；social contract theory	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（social contract 行）	D5 结论沿用（豁免）
+190	社会建构论	social constructionism；social constructivism	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（social constructionism 行）	D5 结论沿用（豁免）
+191	神性	divine nature；ulūhiyya / ilāhiyya	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（divine nature 行）	D5 结论沿用（处置）
+192	神经元图	neuron diagram；neuron diagrams	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（neuron diagram 行）	D5 结论沿用（豁免）
+193	神经网络	neural networks；neural network	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（neural networks 行）	D5 结论沿用（豁免）
+194	符合论	conformality theory；correspondence theory / correspondence theory of truth	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（conformality theory 行）	D5 结论沿用（豁免）
+195	第一意向	first intention；primary/secondary intention	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（first intention 行）	D5 结论沿用（豁免）
+196	第二意向	primary/secondary intention；second intention	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（primary/secondary intention 行）	D5 结论沿用（豁免）
+197	策略组合	strategy profile；strategy combination	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（strategy profile 行）	D5 结论沿用（豁免）
+198	类	jāti；lei	2	处置	撞形处置 2026-12-28：同形异义（正理 jāti“类”／墨辩 lei“类”），按条目语境区分，不合并	新增（lei 行）	新增判例：同形异义
+199	类型	Token / type；type	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Token / type 行）	D5 结论沿用（豁免）
+200	类比推理	analogical reasoning；qiyās	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（analogical reasoning 行）	D5 结论沿用（豁免）
+201	精气	spirits；spiritus	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（spirits 行）	D5 结论沿用（豁免）
+202	精神	Geist；jingshen	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Geist 行）	D5 结论沿用（豁免）
+203	索引集族	indexed collection；indexed family	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（indexed collection 行）	D5 结论沿用（豁免）
+204	约定	nomos；saṅketa	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（nomos 行）	D5 结论沿用（豁免）
+205	约翰·弗里德里希	Johann Friedrich；Johann-Friedrich of Pfalz-Hilpoltstein	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Johann Friedrich 与 Johann-Friedrich of Pfalz-Hilpoltstein 异人	新增（Johann-Friedrich of Pfalz-Hilpoltstein 行）	D5 结论沿用（处置）
+206	约翰·柯林斯	Collins, John；Collins, John (philosophy of language)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Collins, John 两行疑同一人重复登记，须回源核（不改动）；2026-11-24 复核已定性异人合法并存（17 世纪数学通信枢纽 vs 当代语言哲学家 Columbia；people-dup-triage-2026-11-24.md），旧“疑同人重复”留项关闭	新增（Collins, John 行）	D5 结论沿用（处置）
+207	终极实在	ḥaqīqa；ultimate reality	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（ḥaqīqa 行）	D5 结论沿用（豁免）
+208	经验	Erfahrung；Experience	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Erfahrung 行）	D5 结论沿用（豁免）
+209	经验美学	empirical aesthetics；Erfahrung-Ästhetik	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（empirical aesthetics 行）	D5 结论沿用（豁免）
+210	结合	copulation (copulatio)；sunkrisis	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（copulation (copulatio) 行）	D5 结论沿用（处置）
+211	综合	synthesis；tarkīb	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（synthesis 行）	D5 结论沿用（处置）
+212	能别	prakāra；viśeṣaṇa	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（prakāra 行）	D5 结论沿用（豁免）
+213	自上而下的论证	argument from above / from below；top-down argument	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（argument from above / from below 行）	D5 结论沿用（豁免）
+214	自下而上的论证	argument from above / from below；bottom-up argument	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（argument from above / from below 行）	D5 结论沿用（豁免）
+215	自性	prakṛti；svabhāva	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（prakṛti 行）	D5 结论沿用（处置）
+216	自我	ātman；jīva	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（ātman 行）	D5 结论沿用（处置）
+217	自我保存	conservatio sui；self-preservation	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（conservatio sui 行）	D5 结论沿用（豁免）
+218	自我认识	autognosis；self-knowledge	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（autognosis 行）	D5 结论沿用（豁免）
+219	自然	phusis；ziran	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（phusis 行）	D5 结论沿用（处置）
+220	自立	self-reliance；standing-in-itself	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（self-reliance 行）	D5 结论沿用（豁免）
+221	自证	reflexive awareness；svasaṃvedana	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（reflexive awareness 行）	D5 结论沿用（豁免）
+222	至善	highest good；summum bonum	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（highest good 行）	D5 结论沿用（豁免）
+223	良知	liangzhi；synderesis	2	处置	撞形处置 2026-12-28：同形异义（阳明 liangzhi“良知”／经院 synderesis“良知”），按条目语境区分，不合并	新增（liangzhi 行）	新增判例：同形异义
+224	艺学院	arts faculty；faculty of arts	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（arts faculty 行）	D5 结论沿用（豁免）
+225	范式	normal form；paradigm	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（normal form 逻辑范式／paradigm 科学哲学范式），按条目语境区分，不合并	新增（normal form 行）	D5 结论沿用（处置）
+226	范畴	category；tattva	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（category 行）	D5 结论沿用（处置）
+227	范畴词	categorematic / autosemantic；categorematic word	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（categorematic / autosemantic 行）	D5 结论沿用（豁免）
+228	茶道	chadō / sadō；tea ceremony	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（tea ceremony 行）	D5 结论沿用（豁免）
+229	蕴涵	entailment；implication	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（entailment 行）	D5 结论沿用（处置）
+230	虚空	ākāśa；void	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（ākāśa 行）	D5 结论沿用（处置）
+231	行动者因果性	agent causality；agent causation (philosophy of action)	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（agent causality 行）	D5 结论沿用（豁免）
+232	补特伽罗	pudgala(佛教补特伽罗义)；pudgala(耆那教物质义)	2	处置	撞形处置 2026-12-05：同语异义（佛教补特伽罗“人我”／耆那教物质），键已加括注分列，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+233	表象	phantasia；Vorstellung	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（phantasia 行）	D5 结论沿用（豁免）
+234	视角	naya；perspective (RQM)	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（naya 行）	D5 结论沿用（处置）
+235	解释	Account；interpretation；tafsīr	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（Account 行）	D5 结论沿用（处置）
+236	认知	buddhi；cognitio；cognition；cognizing (Erkennen)；jñāna	5	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（buddhi 行）	D5 结论沿用（处置）
+237	认知价值	cognitive value；epistemic value	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（美学 cognitive value／认识论 epistemic value），按条目语境区分，不合并	新增（cognitive value 行）	D5 结论沿用（处置）
+238	论辩问题	dialectical question；disputed questions	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（dialectical question 行）	D5 结论沿用（处置）
+239	设定	positing (Setzung)；positio	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（positing (Setzung) 行）	D5 结论沿用（处置）
+240	证明	burhān；proof	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（burhān 行）	D5 结论沿用（处置）
+241	证言	śabda；testimony	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（śabda 行）	D5 结论沿用（处置）
+242	词	kalima；pada	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（kalima 行）	D5 结论沿用（处置）
+243	说明	Account；explanation	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（explanation 行）	D5 结论沿用（处置）
+244	请求权	claim (promissory)；claim rights	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（claim (promissory) 行）	D5 结论沿用（豁免）
+245	质点	point-mass；sefirot	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（point-mass 行）	D5 结论沿用（处置）
+246	运动	karma(胜论句义)；kinêsis	2	豁免	撞形豁免 2026-11-21：胜论句义 karma＝运动，与希腊 kinêsis 同概念异语，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+247	近因	proximate cause；proximate causation	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（proximate cause 行）	D5 结论沿用（豁免）
+248	还原语句	reduction sentences；reduction sentence	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（reduction sentences 行）	D5 结论沿用（豁免）
+249	选择理论	choice theory；selection theory	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（choice theory 行）	D5 结论沿用（处置）
+250	道	Dao；michi	2	处置	撞形处置 2026-12-05：同形异义（中国哲学“道”／日本古道 michi），按条目语境区分，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+251	道德	moral/conventional distinction；morality	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（moral/conventional distinction 行）	D5 结论沿用（处置）
+252	道德价值	moral values；moral worth	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（moral values 行）	D5 结论沿用（处置）
+253	道德属性	moral property；moral attributes	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（元伦理学 moral property／宗教哲学 divine moral attributes），按条目语境区分，不合并	新增（moral property 行）	D5 结论沿用（处置）
+254	道德行动者	moral agents；moral agent	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（moral agents 行）	D5 结论沿用（豁免）
+255	邪见	mithyādarśana；mithyātva	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（mithyādarśana 行）	D5 结论沿用（豁免）
+256	量	maqādīr；pramāṇa；quantity	3	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（maqādīr 行）	D5 结论沿用（处置）
+257	错觉	illusion；Täuschung	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（illusion 行）	D5 结论沿用（豁免）
+258	阿毗达磨	Abhidhamma；Abhidharma	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（Abhidhamma 行）	D5 结论沿用（豁免）
+259	隐私	PAPA (privacy, accuracy, property, accessibility)；privacy	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（PAPA (privacy, accuracy, property, accessibility) 行）	D5 结论沿用（处置）
+260	集体义务	collective obligation；collective obligations	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（collective obligation 行）	D5 结论沿用（豁免）
+261	非存在	abhāva(胜论句义)；al-lays	2	豁免	撞形豁免 2026-11-21：与阿拉伯语 al-lays 同概念异语（非存在），不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）
+262	非确定性	indeterminacy；non-determinism	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并	新增（indeterminacy 行）	D5 结论沿用（处置）
+263	非范畴词	syncategorematic word / syncategorema；syncategorematica / synsemantica	2	豁免	撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并	新增（syncategorematic word / syncategorema 行）	D5 结论沿用（豁免）
+264	顿悟	insight；sudden enlightenment	2	处置	撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（心理学 insight／佛教 sudden enlightenment），按条目语境区分，不合并	新增（insight 行）	D5 结论沿用（处置）
+265	鬼神	gui-shen；kishin	2	处置	撞形处置 2026-12-05：同形异义（中国“鬼神”／平田学派“显灵”kishin），按条目语境区分，不合并	既有（源形表沿用）	既有撞形记录（原文形表保留）

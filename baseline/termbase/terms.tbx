@@ -544,7 +544,7 @@
       </conceptEntry>
       <conceptEntry id="t-900a35f403821fb3">
         <descrip type="key">extension (semantics)</descrip>
-        <descrip type="source">学界惯例（逻辑学通行；与 extension 广延（笛卡尔物理学义）分列，同形异义）；凭证 2026-11-28</descrip>
+        <descrip type="source">学界惯例（逻辑学通行；与 extension 广延（笛卡尔物理学义）分列，同形异义）；凭证 2026-11-28；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -1060,7 +1060,7 @@
       </conceptEntry>
       <conceptEntry id="t-ca28ef4956b6435c">
         <descrip type="key">singularity (art)</descrip>
-        <descrip type="source">学界惯例（艺术本体论通行；与 singularity (cosmological) 奇点分列，同形异义）；凭证 2026-11-28</descrip>
+        <descrip type="source">学界惯例（艺术本体论通行；与 singularity (cosmological) 奇点分列，同形异义）；凭证 2026-11-28；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -1439,7 +1439,7 @@
       </conceptEntry>
       <conceptEntry id="t-cbdd38e7d04e265f">
         <descrip type="key">Abhidhamma</descrip>
-        <descrip type="source">佛学界通行；与既有 Abhidharma=阿毗达磨 对齐；审定库无相关命中（termonline-standard 匿名通道，2026-11-01；2026-11-26 界面精确匹配复核：0 条）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">佛学界通行；与既有 Abhidharma=阿毗达磨 对齐；审定库无相关命中（termonline-standard 匿名通道，2026-11-01；2026-11-26 界面精确匹配复核：0 条）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2105,7 +2105,7 @@
       </conceptEntry>
       <conceptEntry id="t-714db89df42bdb7c">
         <descrip type="key">accessibility</descrip>
-        <descrip type="source">学界惯例；信息伦理通行（PAPA 四要项之一）；凭证 2026-11-10</descrip>
+        <descrip type="source">学界惯例；信息伦理通行（PAPA 四要项之一）；凭证 2026-11-10；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2202,7 +2202,7 @@
       </conceptEntry>
       <conceptEntry id="t-35453de808a9e67b">
         <descrip type="key">accidents</descrip>
-        <descrip type="source">学界惯例；经院哲学通行译法（accidentia）；凭证 2026-11-06；撞形豁免 2026-11-21：亚里士多德 accident 与阿维森纳 aʿrāḍ 同概念异语，不合并</descrip>
+        <descrip type="source">学界惯例；经院哲学通行译法（accidentia）；凭证 2026-11-06；撞形豁免 2026-11-21：亚里士多德 accident 与阿维森纳 aʿrāḍ 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2238,7 +2238,7 @@
       </conceptEntry>
       <conceptEntry id="t-7e1b0d5641f2640c">
         <descrip type="key">Account</descrip>
-        <descrip type="source">按语境取义（give an account of 译“对……给出说明/解释”）；词汇表并网（ADR-0036）；撞形豁免 2026-11-21：多义占位行（解释/说明/原理），与 interpretation、tafsīr 分行按条区分，不合并</descrip>
+        <descrip type="source">按语境取义（give an account of 译“对……给出说明/解释”）；词汇表并网（ADR-0036）；撞形豁免 2026-11-21：多义占位行（解释/说明/原理），与 interpretation、tafsīr 分行按条区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2286,7 +2286,7 @@
       </conceptEntry>
       <conceptEntry id="t-d4e32ea4f1277d9d">
         <descrip type="key">accuracy/adroitness/aptness</descrip>
-        <descrip type="source">索萨 AAA 模型通行译法；（2026-11-24 复核）审定库“accuracy＝准确度”属农学、兽医、地球物理异域同形；索萨 AAA 术语不改</descrip>
+        <descrip type="source">索萨 AAA 模型通行译法；（2026-11-24 复核）审定库“accuracy＝准确度”属农学、兽医、地球物理异域同形；索萨 AAA 术语不改；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-05</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2322,7 +2322,7 @@
       </conceptEntry>
       <conceptEntry id="t-0dd1118df4cadb4c">
         <descrip type="key">acknowledgement (Anerkennung)</descrip>
-        <descrip type="source">学界惯例；布伦塔诺术语通行译法（与拒绝 Verwerfung 对举）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；布伦塔诺术语通行译法（与拒绝 Verwerfung 对举）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -2456,7 +2456,7 @@
       </conceptEntry>
       <conceptEntry id="t-370de1d562ce2fee">
         <descrip type="key">action proper</descrip>
-        <descrip type="source">学界惯例（action proper 与广义行动对举；本词条与 praxis 同指，取“本义行动”）；凭证 2026-11-27（results/t217-review.md）</descrip>
+        <descrip type="source">学界惯例（action proper 与广义行动对举；本词条与 praxis 同指，取“本义行动”）；凭证 2026-11-27（results/t217-review.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -3557,7 +3557,7 @@
       </conceptEntry>
       <conceptEntry id="t-d9f0cfbd0024c0d2">
         <descrip type="key">affectus sive affectiones</descrip>
-        <descrip type="source">拉丁并列式义译；De anima et vita 核心术语</descrip>
+        <descrip type="source">拉丁并列式义译；De anima et vita 核心术语；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -3824,7 +3824,7 @@
       </conceptEntry>
       <conceptEntry id="t-eb0a0ab543da6387">
         <descrip type="key">agent causality</descrip>
-        <descrip type="source">学界通行译名（布拉德雷与英国观念论研究文献）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界通行译名（布拉德雷与英国观念论研究文献）；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -4081,7 +4081,7 @@
       </conceptEntry>
       <conceptEntry id="t-caab1a31f424a6af">
         <descrip type="key">aisthêseis</descrip>
-        <descrip type="source">学界惯例（伊壁鸠鲁派认识论；与 pathê 感受分列）；撞形豁免 2026-11-21：与 Empfindung、Sensation 同概念异语（希腊语），不合并</descrip>
+        <descrip type="source">学界惯例（伊壁鸠鲁派认识论；与 pathê 感受分列）；撞形豁免 2026-11-21：与 Empfindung、Sensation 同概念异语（希腊语），不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -4157,7 +4157,7 @@
       </conceptEntry>
       <conceptEntry id="t-5dfa99f12c8dea53">
         <descrip type="key">ākāśa</descrip>
-        <descrip type="source">印度哲学通行（胜论第九实；佛典古译“虚空”）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">印度哲学通行（胜论第九实；佛典古译“虚空”）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -4196,7 +4196,7 @@
       </conceptEntry>
       <conceptEntry id="t-217db3ce807f8bbf">
         <descrip type="key">akrasia</descrip>
-        <descrip type="source">希腊哲学通行；2026-11-13 补亦作（词汇表旧形“不能自制”并网，termonline-all 查无，希腊哲学通行维持）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">希腊哲学通行；2026-11-13 补亦作（词汇表旧形“不能自制”并网，termonline-all 查无，希腊哲学通行维持）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -4331,7 +4331,7 @@
       </conceptEntry>
       <conceptEntry id="t-bb4e314ff72b8bc0">
         <descrip type="key">al-uṣūl al-mutaʿārafa</descrip>
-        <descrip type="source">译名裁定（common notion 对译）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）</descrip>
+        <descrip type="source">译名裁定（common notion 对译）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -4804,7 +4804,7 @@
       </conceptEntry>
       <conceptEntry id="t-67e243a581fe2311">
         <descrip type="key">altruistic</descrip>
-        <descrip type="source">学界惯例；伦理学通行（与“利己的”对举）；凭证 2026-11-10</descrip>
+        <descrip type="source">学界惯例；伦理学通行（与“利己的”对举）；凭证 2026-11-10；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5119,7 +5119,7 @@
       </conceptEntry>
       <conceptEntry id="t-4bb9a7b82023bcc8">
         <descrip type="key">analogical reasoning</descrip>
-        <descrip type="source">审定名词库（termonline-all·自然辩证法·科学哲学，2026-11-08 浏览器通道凭证，en=analogical reasoning 精确命中）；SUMMARY 题名与正文同日看齐；旧键“analogical inference”并入（2026-11-21 撞形处置；旧键首现：语料回收（specs/050 候选池））；撞形豁免 2026-11-21：与 qiyās 同概念异语（伊斯兰法源类比），不合并</descrip>
+        <descrip type="source">审定名词库（termonline-all·自然辩证法·科学哲学，2026-11-08 浏览器通道凭证，en=analogical reasoning 精确命中）；SUMMARY 题名与正文同日看齐；旧键“analogical inference”并入（2026-11-21 撞形处置；旧键首现：语料回收（specs/050 候选池））；撞形豁免 2026-11-21：与 qiyās 同概念异语（伊斯兰法源类比），不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5299,7 +5299,7 @@
       </conceptEntry>
       <conceptEntry id="t-f21fe8708292c32c">
         <descrip type="key">anamnesis</descrip>
-        <descrip type="source">学界通行译名（布洛赫研究文献）；凭证 2026-11-07；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行译名（布洛赫研究文献）；凭证 2026-11-07；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5396,7 +5396,7 @@
       </conceptEntry>
       <conceptEntry id="t-35d7d67fdcf6d9c4">
         <descrip type="key">anātman</descrip>
-        <descrip type="source">学界惯例；汉传佛典千年通行译名；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》an-ātman 条（2026-11-13 查，凭证 orig-verify-2026-11-13.tsv）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；汉传佛典千年通行译名；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》an-ātman 条（2026-11-13 查，凭证 orig-verify-2026-11-13.tsv）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5409,7 +5409,7 @@
       </conceptEntry>
       <conceptEntry id="t-96f120c948112995">
         <descrip type="key">anavasthā</descrip>
-        <descrip type="source">学界惯例；印度哲学通行（infinite regress；佛典“无底”备查）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；印度哲学通行（infinite regress；佛典“无底”备查）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5556,7 +5556,7 @@
       </conceptEntry>
       <conceptEntry id="t-e1b36942008b5e62">
         <descrip type="key">anima vegetativa / sensitiva / cogitativa</descrip>
-        <descrip type="source">学界通行（亚里士多德灵魂三分通译）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界通行（亚里士多德灵魂三分通译）；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5568,7 +5568,7 @@
       </conceptEntry>
       <conceptEntry id="t-0f3f463f8d0272b3">
         <descrip type="key">animadversio</descrip>
-        <descrip type="source">本词条译名（佩雷拉认识论术语，正文保留拉丁原词）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">本词条译名（佩雷拉认识论术语，正文保留拉丁原词）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5689,7 +5689,7 @@
       </conceptEntry>
       <conceptEntry id="t-1690c558880c1b10">
         <descrip type="key">animal spirits</descrip>
-        <descrip type="source">学界惯例；笛卡儿生理学通行汉译（esprits animaux）；凭证 2026-11-09</descrip>
+        <descrip type="source">学界惯例；笛卡儿生理学通行汉译（esprits animaux）；凭证 2026-11-09；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5750,7 +5750,7 @@
       </conceptEntry>
       <conceptEntry id="t-c847088083b0353b">
         <descrip type="key">anitya</descrip>
-        <descrip type="source">佛典古译通行（源文以 anitya 误注 indestructible，照源保留原词）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">佛典古译通行（源文以 anitya 误注 indestructible，照源保留原词）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -5848,7 +5848,7 @@
       </conceptEntry>
       <conceptEntry id="t-a22fff734e9f6ee6">
         <descrip type="key">Anschauung</descrip>
-        <descrip type="source">学界惯例（德国古典哲学通行，康德 Anschauung 直观）；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（德国古典哲学通行，康德 Anschauung 直观）；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -6080,7 +6080,7 @@
       </conceptEntry>
       <conceptEntry id="t-c084fc879747def0">
         <descrip type="key">anti-Semitism / Antisemitism</descrip>
-        <descrip type="source">学界通行汉译（法兰克福学派研究与历史学通行）；审定作“反犹主义”（Anti-Semitism，世界历史名词；2026-11-26 界面精确匹配复核）；异形键 Antisemitism 并入（2026-11-25）</descrip>
+        <descrip type="source">学界通行汉译（法兰克福学派研究与历史学通行）；审定作“反犹主义”（Anti-Semitism，世界历史名词；2026-11-26 界面精确匹配复核）；异形键 Antisemitism 并入（2026-11-25）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -6288,7 +6288,7 @@
       </conceptEntry>
       <conceptEntry id="t-5d5fa2f3c20c3b3a">
         <descrip type="key">anubhava</descrip>
-        <descrip type="source">学界通行（与“量”相对的经验义）</descrip>
+        <descrip type="source">学界通行（与“量”相对的经验义）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-07</descrip>
         <descrip type="owner">术语员</descrip>
@@ -6607,7 +6607,7 @@
       </conceptEntry>
       <conceptEntry id="t-9ae26ee3bbcbbd29">
         <descrip type="key">apparentia</descrip>
-        <descrip type="source">学界（模态主义者认识论，保留拉丁首现括注）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界（模态主义者认识论，保留拉丁首现括注）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7070,7 +7070,7 @@
       </conceptEntry>
       <conceptEntry id="t-132cffacc0039bb8">
         <descrip type="key">arché</descrip>
-        <descrip type="source">学界惯例（前苏格拉底希腊哲学术语）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“本原”（arche，自然辩证法名词））；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（前苏格拉底希腊哲学术语）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“本原”（arche，自然辩证法名词））；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7144,7 +7144,7 @@
       </conceptEntry>
       <conceptEntry id="t-44765019cf74375e">
         <descrip type="key">argument from above / from below</descrip>
-        <descrip type="source">源文术语直译（A119 区分）；凭证 2026-11-10</descrip>
+        <descrip type="source">源文术语直译（A119 区分）；凭证 2026-11-10；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7424,7 +7424,7 @@
       </conceptEntry>
       <conceptEntry id="t-ebc9f2ed630d44ac">
         <descrip type="key">artha</descrip>
-        <descrip type="source">同上（meaning；padārtha 之 artha）；凭证 2026-11-11；撞形豁免 2026-11-21：梵语 artha（利益/对象）与汉语 yi（义/宜）同形异源，不合并</descrip>
+        <descrip type="source">同上（meaning；padārtha 之 artha）；凭证 2026-11-11；撞形豁免 2026-11-21：梵语 artha（利益/对象）与汉语 yi（义/宜）同形异源，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7620,7 +7620,7 @@
       </conceptEntry>
       <conceptEntry id="t-52f80003ee62262e">
         <descrip type="key">asādhāraṇa</descrip>
-        <descrip type="source">新正理因果义译（'special'；karaṇa 之性）；凭证 2026-11-10</descrip>
+        <descrip type="source">新正理因果义译（'special'；karaṇa 之性）；凭证 2026-11-10；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7659,7 +7659,7 @@
       </conceptEntry>
       <conceptEntry id="t-8a009a316bd462b3">
         <descrip type="key">ascertainment</descrip>
-        <descrip type="source">审定名词库（termonline-all·医学·医学遗传学，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：藏传量论 nges pa 义，与波普尔 corroboration 确认 同形异域，不合并</descrip>
+        <descrip type="source">审定名词库（termonline-all·医学·医学遗传学，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：藏传量论 nges pa 义，与波普尔 corroboration 确认 同形异域，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7746,7 +7746,7 @@
       </conceptEntry>
       <conceptEntry id="t-0d608d98ebc6bb93">
         <descrip type="key">Aspect</descrip>
-        <descrip type="source">语言学范畴，与 tense（时态）相对；旧译“体态”易与 posture 混，此行系 2026-10-27 复核时漏改、v2 工具复查补正；词汇表并网（ADR-0036）；FLAG 裁定 2026-11-21：审定名词库作“体”（语言学·语法学·句法篇章），维持；用语列待重抓（维持现译）</descrip>
+        <descrip type="source">语言学范畴，与 tense（时态）相对；旧译“体态”易与 posture 混，此行系 2026-10-27 复核时漏改、v2 工具复查补正；词汇表并网（ADR-0036）；FLAG 裁定 2026-11-21：审定名词库作“体”（语言学·语法学·句法篇章），维持；用语列待重抓（维持现译）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（语言学 Aspect 体貌／中国哲学 ti 体），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7771,7 +7771,7 @@
       </conceptEntry>
       <conceptEntry id="t-08cb5c7ee0bcace0">
         <descrip type="key">āsrava</descrip>
-        <descrip type="source">耆那教学界通行（业质流入；亦作“漏入”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">耆那教学界通行（业质流入；亦作“漏入”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -7870,7 +7870,7 @@
       </conceptEntry>
       <conceptEntry id="t-2312b01419b0649e">
         <descrip type="key">assimilation</descrip>
-        <descrip type="source">条目语境研判（哲学/社会学通行同化（文化同化、思想吸收）；审定“同化混染作用”为地质义）；审定名词库（termonline-all·地质学·火成岩岩石学·总论，2026-11-18 JWT 直连凭证，审定作“同化混染作用”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">条目语境研判（哲学/社会学通行同化（文化同化、思想吸收）；审定“同化混染作用”为地质义）；审定名词库（termonline-all·地质学·火成岩岩石学·总论，2026-11-18 JWT 直连凭证，审定作“同化混染作用”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -8172,7 +8172,7 @@
       </conceptEntry>
       <conceptEntry id="t-c5af1cc3f25d8d75">
         <descrip type="key">ātman</descrip>
-        <descrip type="source">印度哲学通行（胜论第九实；佛典古译“我”）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">印度哲学通行（胜论第九实；佛典古译“我”）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -8222,7 +8222,7 @@
       </conceptEntry>
       <conceptEntry id="t-1bf521836de96e75">
         <descrip type="key">atom</descrip>
-        <descrip type="source">集合论通行（urelement／atom，无成员且非空集的个体）；凭证 2026-11-27（results/t223-review.md）</descrip>
+        <descrip type="source">集合论通行（urelement／atom，无成员且非空集的个体）；凭证 2026-11-27（results/t223-review.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -8390,7 +8390,7 @@
       </conceptEntry>
       <conceptEntry id="t-4b0ed88f7d99420f">
         <descrip type="key">Attributes</descrip>
-        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）；撞形豁免 2026-11-21：斯宾诺莎 attributes 与阿拉伯语 ṣifāt 同概念异语，不合并</descrip>
+        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）；撞形豁免 2026-11-21：斯宾诺莎 attributes 与阿拉伯语 ṣifāt 同概念异语，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -8597,7 +8597,7 @@
       </conceptEntry>
       <conceptEntry id="t-51003919437e654b">
         <descrip type="key">autognosis</descrip>
-        <descrip type="source">义译（knowing who and what the Mexican was）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">义译（knowing who and what the Mexican was）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -9210,7 +9210,7 @@
       </conceptEntry>
       <conceptEntry id="t-b07050b76ffe8183">
         <descrip type="key">aʿdād</descrip>
-        <descrip type="source">译名裁定（numbers）；撞形豁免 2026-11-21：阿拉伯语 aʿdād 与 saṃkhyā、shu 同概念异语（数），不合并</descrip>
+        <descrip type="source">译名裁定（numbers）；撞形豁免 2026-11-21：阿拉伯语 aʿdād 与 saṃkhyā、shu 同概念异语（数），不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -9911,7 +9911,7 @@
         <descrip type="subjectField">西方哲学史.中世纪哲学</descrip>
         <descrip type="definition">中世纪巴黎大学中讲授七艺、并为神学与法学预备生的基础学部。</descrip>
         <descrip type="relatedConcept">关联：medieval philosophy</descrip>
-        <descrip type="source">篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名</descrip>
+        <descrip type="source">篇中“members of the arts faculty in Paris”；中世纪大学学部通行译名；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -10041,7 +10041,7 @@
       </conceptEntry>
       <conceptEntry id="t-b876e34d17211b5f">
         <descrip type="key">An Essay on Man / Essay on Man</descrip>
-        <descrip type="source">中译本（亚历山大·蒲柏《论人》，李家真译注，商务印书馆，2022，汉译世界文学名著丛书；另有李提摩太、任廷旭合译《天伦诗》，1898；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）</descrip>
+        <descrip type="source">中译本（亚历山大·蒲柏《论人》，李家真译注，商务印书馆，2022，汉译世界文学名著丛书；另有李提摩太、任廷旭合译《天伦诗》，1898；2026-12-28 检索凭证：商务印书馆书目／豆瓣读书）；撞形处置 2026-12-28：同形异书（蒲柏《论人》／笛卡尔《论人》同名异书），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -10924,7 +10924,7 @@
       </conceptEntry>
       <conceptEntry id="t-7519afc89b2686da">
         <descrip type="key">Bedeutung</descrip>
-        <descrip type="source">学界惯例（弗雷格研究两译并存）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“意义”（meaning，新闻学与传播学名词、语言学名词））；旧记“审定库精确查无”（凭证 2026-10-31）经 2026-11-26 界面复核作废；撞形豁免 2026-11-21：弗雷格 Bedeutung（意谓）与阿拉伯语 maʿnā 同形异语，不合并</descrip>
+        <descrip type="source">学界惯例（弗雷格研究两译并存）；审定库无相关命中（凭证 2026-10-31；2026-11-26 界面复核改判：审定作“意义”（meaning，新闻学与传播学名词、语言学名词））；旧记“审定库精确查无”（凭证 2026-10-31）经 2026-11-26 界面复核作废；撞形豁免 2026-11-21：弗雷格 Bedeutung（意谓）与阿拉伯语 maʿnā 同形异语，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -10986,7 +10986,7 @@
       </conceptEntry>
       <conceptEntry id="t-85574fa07dae3213">
         <descrip type="key">being</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -11348,7 +11348,7 @@
       </conceptEntry>
       <conceptEntry id="t-fb9e48d4b342f199">
         <descrip type="key">benevolence</descrip>
-        <descrip type="source">学界通行汉译（爱德华兹研究；与 godwin“普遍仁爱”行同族）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行汉译（爱德华兹研究；与 godwin“普遍仁爱”行同族）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -11396,7 +11396,7 @@
       </conceptEntry>
       <conceptEntry id="t-dd66c0427cb06686">
         <descrip type="key">benxin</descrip>
-        <descrip type="source">心学核心词（陆九渊“本心”；语料 12 次）；凭证 2026-11-25</descrip>
+        <descrip type="source">心学核心词（陆九渊“本心”；语料 12 次）；凭证 2026-11-25；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -12608,7 +12608,7 @@
       </conceptEntry>
       <conceptEntry id="t-87b21661df844ca2">
         <descrip type="key">Book of Optics</descrip>
-        <descrip type="source">学界通行（学界通行（伊本·海赛姆 Kitāb al-Manāẓir，约 1011–1021；中文科学史文献多径作《光学》，亦作《光学书》；语料一致）；2026-11-24 联网核对，凭证 works-batch22-2026-11-24.md）</descrip>
+        <descrip type="source">学界通行（学界通行（伊本·海赛姆 Kitāb al-Manāẓir，约 1011–1021；中文科学史文献多径作《光学》，亦作《光学书》；语料一致）；2026-11-24 联网核对，凭证 works-batch22-2026-11-24.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；伊本·海赛姆《光学》与笛卡尔《屈光学》同名异书</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -13006,7 +13006,7 @@
       </conceptEntry>
       <conceptEntry id="t-639a31c0e4f4e6ee">
         <descrip type="key">buddhi</descrip>
-        <descrip type="source">正理心智范畴义译（与 jñāna 同指，随文括注原词）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">正理心智范畴义译（与 jñāna 同指，随文括注原词）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -13067,7 +13067,7 @@
       </conceptEntry>
       <conceptEntry id="t-350db0c9915da6c5">
         <descrip type="key">burhān</descrip>
-        <descrip type="source">伊斯兰逻辑通行（与 jadal 辩证、khaṭāba 修辞论证并列；原文形为通行转写对）；凭证 2026-11-25</descrip>
+        <descrip type="source">伊斯兰逻辑通行（与 jadal 辩证、khaṭāba 修辞论证并列；原文形为通行转写对）；凭证 2026-11-25；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -13432,7 +13432,7 @@
         <descrip type="subjectField">形而上学与认识论.语言哲学</descrip>
         <descrip type="definition">依赖主体所处环境的对象、因而不随内部状态改变的心理内容。</descrip>
         <descrip type="relatedConcept">关联：narrow content；关联：Twin Earth</descrip>
-        <descrip type="source">学界通行（与库内 narrow content＝窄内容 对举）；原文见 content-narrow:21</descrip>
+        <descrip type="source">学界通行（与库内 narrow content＝窄内容 对举）；原文见 content-narrow:21；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -14284,7 +14284,7 @@
       </conceptEntry>
       <conceptEntry id="t-2a09783b1c474294">
         <descrip type="key">cardinal</descrip>
-        <descrip type="source">集合论通行译名；凭证 2026-11-09；审定名词库（termonline-all·数学名词 01.0125，1993）作“基数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）</descrip>
+        <descrip type="source">集合论通行译名；凭证 2026-11-09；审定名词库（termonline-all·数学名词 01.0125，1993）作“基数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b2-2026-11-24.tsv）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -14517,7 +14517,7 @@
       </conceptEntry>
       <conceptEntry id="t-0ba922e4fb89d5d0">
         <descrip type="key">categorematic / autosemantic</descrip>
-        <descrip type="source">学界惯例；与非范畴词对偶的通行译法</descrip>
+        <descrip type="source">学界惯例；与非范畴词对偶的通行译法；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-04</descrip>
         <descrip type="owner">术语员</descrip>
@@ -14637,7 +14637,7 @@
       </conceptEntry>
       <conceptEntry id="t-edb2cd3b74c999af">
         <descrip type="key">category</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -14710,7 +14710,7 @@
       </conceptEntry>
       <conceptEntry id="t-9ca19f129c3590d4">
         <descrip type="key">catuṣ-koṭi</descrip>
-        <descrip type="source">因明与中观学传统译名（有、无、亦有亦无、非有非无）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">因明与中观学传统译名（有、无、亦有亦无、非有非无）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -14797,7 +14797,7 @@
       </conceptEntry>
       <conceptEntry id="t-405dac14a275f08f">
         <descrip type="key">causal claims</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -15037,7 +15037,7 @@
       </conceptEntry>
       <conceptEntry id="t-206aa52eff425626">
         <descrip type="key">causal relation</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -16006,7 +16006,7 @@
       </conceptEntry>
       <conceptEntry id="t-ba33622b50b40f6e">
         <descrip type="key">choice theory</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；同形异义：choice theory 指理性选择/博弈论与决策论，与 selection theory（演化选择）异概念，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；同形异义：choice theory 指理性选择/博弈论与决策论，与 selection theory（演化选择）异概念，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -16595,7 +16595,7 @@
       </conceptEntry>
       <conceptEntry id="t-5abcd07c042999fd">
         <descrip type="key">claim (promissory)</descrip>
-        <descrip type="source">学界惯例（Anspruch；法学与现象学通行）；亦作“要求权”；凭证 2026-11-09</descrip>
+        <descrip type="source">学界惯例（Anspruch；法学与现象学通行）；亦作“要求权”；凭证 2026-11-09；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -18091,7 +18091,7 @@
       </conceptEntry>
       <conceptEntry id="t-457d346d50f6438d">
         <descrip type="key">common causes</descrip>
-        <descrip type="source">学界惯例（赖兴巴赫共同原因原理通行）；凭据 2026-11-02</descrip>
+        <descrip type="source">学界惯例（赖兴巴赫共同原因原理通行）；凭据 2026-11-02；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-02</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19473,7 +19473,7 @@
       </conceptEntry>
       <conceptEntry id="t-23e754bb0b8d6774">
         <descrip type="key">Conceptualization</descrip>
-        <descrip type="source">审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·信息哲学，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：与 taṣawwur 同概念异语（伊斯兰逻辑构想），不合并</descrip>
+        <descrip type="source">审定名词库（termonline-all·自然辩证法·科学哲学·分支科学哲学·信息哲学，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：与 taṣawwur 同概念异语（伊斯兰逻辑构想），不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19617,7 +19617,7 @@
       </conceptEntry>
       <conceptEntry id="t-751bf855a173d36a">
         <descrip type="key">concomitant</descrip>
-        <descrip type="source">义译（lawāzim 之英译；必然非本质谓项）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">义译（lawāzim 之英译；必然非本质谓项）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -19738,7 +19738,7 @@
       </conceptEntry>
       <conceptEntry id="t-14dceaa06dd967be">
         <descrip type="key">condicio (condiciones)</descrip>
-        <descrip type="source">奥雷斯姆偶性存在论核心术语（condiciones/modi se habendi；正文首现括注拉丁）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">奥雷斯姆偶性存在论核心术语（condiciones/modi se habendi；正文首现括注拉丁）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20042,7 +20042,7 @@
       </conceptEntry>
       <conceptEntry id="t-a580f91f92f134ae">
         <descrip type="key">conformality theory</descrip>
-        <descrip type="source">学界惯例（语言哲学与中世纪哲学文献通行译法）；termonline-standard 查无直接对应，凭证 2026-10-29</descrip>
+        <descrip type="source">学界惯例（语言哲学与中世纪哲学文献通行译法）；termonline-standard 查无直接对应，凭证 2026-10-29；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-10-29</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20235,7 +20235,7 @@
       </conceptEntry>
       <conceptEntry id="t-3fac5d18123794b0">
         <descrip type="key">connotation</descrip>
-        <descrip type="source">学界惯例；中世纪语义学通行（与 denotation 外延相对）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；中世纪语义学通行（与 denotation 外延相对）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20331,7 +20331,7 @@
       </conceptEntry>
       <conceptEntry id="t-3c6502c8a2145572">
         <descrip type="key">conscious states</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20343,7 +20343,7 @@
       </conceptEntry>
       <conceptEntry id="t-003a7a99f8dc0add">
         <descrip type="key">consciousness</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；neoplatonism 词条作者以 Consciousness 指 nous，正文统一译“意识”；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；neoplatonism 词条作者以 Consciousness 指 nous，正文统一译“意识”；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -20465,7 +20465,7 @@
       </conceptEntry>
       <conceptEntry id="t-7b84580897419478">
         <descrip type="key">conservatio sui</descrip>
-        <descrip type="source">学界惯例（斯多葛-文艺复兴自然哲学术语，拉丁语保留形）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（斯多葛-文艺复兴自然哲学术语，拉丁语保留形）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -22113,7 +22113,7 @@
       </conceptEntry>
       <conceptEntry id="t-3adebe58383f6ab5">
         <descrip type="key">copulation (copulatio)</descrip>
-        <descrip type="source">学界惯例（舍伍德词项特性之三）；凭证 2026-11-07；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（舍伍德词项特性之三）；凭证 2026-11-07；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -22344,7 +22344,7 @@
       </conceptEntry>
       <conceptEntry id="t-db62505ef8c83d61">
         <descrip type="key">correct / incorrect conventional</descrip>
-        <descrip type="source">中观学通行；FLAG 裁定 2026-11-21：回读 epistemology-language-tibetan 原文：“correct conventional”与“incorrect conventional”系藏文中观二谛正世俗／倒世俗之英译，键未截断；原文列补藏语转写</descrip>
+        <descrip type="source">中观学通行；FLAG 裁定 2026-11-21：回读 epistemology-language-tibetan 原文：“correct conventional”与“incorrect conventional”系藏文中观二谛正世俗／倒世俗之英译，键未截断；原文列补藏语转写；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -25041,7 +25041,7 @@
         <descrip type="subjectField">价值理论.规范伦理学</descrip>
         <descrip type="definition">落在群体而非其个别成员身上、要求其作为或不作为的约束</descrip>
         <descrip type="relatedConcept">关联：obligation</descrip>
-        <descrip type="source">学界通行直译；首见 collective-responsibility</descrip>
+        <descrip type="source">学界通行直译；首见 collective-responsibility；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -25105,7 +25105,7 @@
         <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
         <descrip type="definition">用变量与函数关系刻画系统中因果结构的数学框架</descrip>
         <descrip type="relatedConcept">关联：Causation</descrip>
-        <descrip type="source">学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册</descrip>
+        <descrip type="source">学界通行直译（因果推断／科学哲学）；首见 causal-models；单数 causal model 同指，别名放行，causation-metaphysics 复用不重复入册；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -25488,7 +25488,7 @@
         <descrip type="subjectField">哲学传统.中国哲学</descrip>
         <descrip type="definition">儒家主张名分与实相符、以厘正秩序的政治伦理要求。</descrip>
         <descrip type="relatedConcept">关联：Confucianism</descrip>
-        <descrip type="source">学界通行（先秦名实之辨）；首见 chinese-epistemology；候选池误标 person，按术语登记；原文“correct naming（ming）”；未标审定</descrip>
+        <descrip type="source">学界通行（先秦名实之辨）；首见 chinese-epistemology；候选池误标 person，按术语登记；原文“correct naming（ming）”；未标审定；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -25935,7 +25935,7 @@
         <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
         <descrip type="definition">由更简单的语言单位依句法规则组合而成、尚可再作语法分析的单位。</descrip>
         <descrip type="relatedConcept">关联：expression；关联：compositionality</descrip>
-        <descrip type="source">学界通行（语言哲学）；首见 church；本篇指由更简单单位按句法组合者；未标审定</descrip>
+        <descrip type="source">学界通行（语言哲学）；首见 church；本篇指由更简单单位按句法组合者；未标审定；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -26095,7 +26095,7 @@
         <descrip type="subjectField">西方哲学史.古代哲学</descrip>
         <descrip type="definition">以阿里斯提普斯为宗、主张当下快乐即善的希腊哲学流派。</descrip>
         <descrip type="relatedConcept">关联：hedonism；关联：eudaimonia</descrip>
-        <descrip type="source">学界通行（古代哲学；Cyrenaic school）；首见 cyrenaics</descrip>
+        <descrip type="source">学界通行（古代哲学；Cyrenaic school）；首见 cyrenaics；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -26175,7 +26175,7 @@
         <descrip type="subjectField">价值理论.美学</descrip>
         <descrip type="definition">作品借以增进理解或知识、而非仅提供愉悦的价值。</descrip>
         <descrip type="relatedConcept">关联：aesthetic value；关联：value</descrip>
-        <descrip type="source">学界通行（美学；cognitive value 与 aesthetic value 对举；中文 SEP 译稿亦作“认知价值”）；首见 conceptual-art</descrip>
+        <descrip type="source">学界通行（美学；cognitive value 与 aesthetic value 对举；中文 SEP 译稿亦作“认知价值”）；首见 conceptual-art；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（美学 cognitive value／认识论 epistemic value），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -27844,7 +27844,7 @@
       </conceptEntry>
       <conceptEntry id="t-8272439fd2673784">
         <descrip type="key">De prima philosophia / On First Philosophy</descrip>
-        <descrip type="source">本库统一形（SEP 英文对题）</descrip>
+        <descrip type="source">本库统一形（SEP 英文对题）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；“第一哲学”通名与肯迪专书同名</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -28219,7 +28219,7 @@
       </conceptEntry>
       <conceptEntry id="t-96d4c1e5689cb3f2">
         <descrip type="key">decision problem</descrip>
-        <descrip type="source">计算理论通行译法；凭证 2026-11-10；审定名词库（termonline-all·数学名词 02.0146，1993）作“判定问题”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）</descrip>
+        <descrip type="source">计算理论通行译法；凭证 2026-11-10；审定名词库（termonline-all·数学名词 02.0146，1993）作“判定问题”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -28796,7 +28796,7 @@
       </conceptEntry>
       <conceptEntry id="t-4c4ed1afbfdaa1e4">
         <descrip type="key">definition</descrip>
-        <descrip type="source">条目语境研判（definitions 词条核心词；审定“清晰度”为影像义不采）；审定名词库（termonline-all·医学影像技术学·普通X射线成像技术·普通X射线成像基础，2026-11-18 JWT 直连凭证，审定作“清晰度”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">条目语境研判（definitions 词条核心词；审定“清晰度”为影像义不采）；审定名词库（termonline-all·医学影像技术学·普通X射线成像技术·普通X射线成像基础，2026-11-18 JWT 直连凭证，审定作“清晰度”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -29181,7 +29181,7 @@
       </conceptEntry>
       <conceptEntry id="t-9a26ad360987f69d">
         <descrip type="key">demon (daemon)</descrip>
-        <descrip type="source">学界通行；源文 daemon／demonic 同根，正文作“恶魔的”</descrip>
+        <descrip type="source">学界通行；源文 daemon／demonic 同根，正文作“恶魔的”；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -30309,7 +30309,7 @@
       </conceptEntry>
       <conceptEntry id="t-99e7e96a387d0cf7">
         <descrip type="key">dialectical question</descrip>
-        <descrip type="source">学界通行（问答式论辩中的待答问题）；凭证 2026-11-07</descrip>
+        <descrip type="source">学界通行（问答式论辩中的待答问题）；凭证 2026-11-07；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -31543,7 +31543,7 @@
       </conceptEntry>
       <conceptEntry id="t-b6fb3d3fcddbd0ec">
         <descrip type="key">dispositional property</descrip>
-        <descrip type="source">学界通行（dispositional；与 occurrent 现起属性对举）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行（dispositional；与 occurrent 现起属性对举）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -31833,7 +31833,7 @@
       </conceptEntry>
       <conceptEntry id="t-79ad4f01e6447ef1">
         <descrip type="key">divination</descrip>
-        <descrip type="source">学界通行；审定名词库（termonline-all·社会学名词 4.2.9.34，2025）作“占卜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）</descrip>
+        <descrip type="source">学界通行；审定名词库（termonline-all·社会学名词 4.2.9.34，2025）作“占卜”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b3-2026-11-24.tsv）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -31990,7 +31990,7 @@
       </conceptEntry>
       <conceptEntry id="t-855afb65e44343d5">
         <descrip type="key">divine nature</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；同形异义：divine nature 为基督教神学通用语，与 ulūhiyya / ilāhiyya（伊斯兰神学“神性”）分属两传统，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；同形异义：divine nature 为基督教神学通用语，与 ulūhiyya / ilāhiyya（伊斯兰神学“神性”）分属两传统，按条分立（2026-11-24 复核，凭证 term-dup-triage-2026-11-24.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -32534,7 +32534,7 @@
       </conceptEntry>
       <conceptEntry id="t-33661ebbc08bcb2c">
         <descrip type="key">doubt(the tshom)</descrip>
-        <descrip type="source">学界惯例；量论通行（心识分类）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 doubt（the tshom）；撞形豁免 2026-11-21：藏语 tshom 与梵语 saṃśaya 同概念异语，不合并</descrip>
+        <descrip type="source">学界惯例；量论通行（心识分类）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 doubt（the tshom）；撞形豁免 2026-11-21：藏语 tshom 与梵语 saṃśaya 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -32705,7 +32705,7 @@
       </conceptEntry>
       <conceptEntry id="t-ccd245b87ac06925">
         <descrip type="key">dravya</descrip>
-        <descrip type="source">学界惯例；印度哲学通行；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；印度哲学通行；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -33226,7 +33226,7 @@
         <descrip type="subjectField">形而上学与认识论.语言哲学</descrip>
         <descrip type="definition">语词在语义解释下所标识的对象或外延，与语词的意义相对。</descrip>
         <descrip type="relatedConcept">关联：denotation；关联：sense and reference</descrip>
-        <descrip type="source">弗雷格语义学用语，与 sense 对举；SEP“Church”supplement E 明言 sense 决定 designatum，WebSearch 核证 2026-12-10；亦作“指称物”</descrip>
+        <descrip type="source">弗雷格语义学用语，与 sense 对举；SEP“Church”supplement E 明言 sense 决定 designatum，WebSearch 核证 2026-12-10；亦作“指称物”；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -34278,7 +34278,7 @@
       </conceptEntry>
       <conceptEntry id="t-09042342a6cfc3ad">
         <descrip type="key">dexing</descrip>
-        <descrip type="source">张载“德性之知”（《正蒙·大心》）；杨少涵《张载“德性所知”正解》（中国社会科学网 2023）；2026-12-28 检索凭证；与 aretê“德性”同形异语分列</descrip>
+        <descrip type="source">张载“德性之知”（《正蒙·大心》）；杨少涵《张载“德性所知”正解》（中国社会科学网 2023）；2026-12-28 检索凭证；与 aretê“德性”同形异语分列；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -34792,7 +34792,7 @@
       </conceptEntry>
       <conceptEntry id="t-9ed126ffc2a3eeb9">
         <descrip type="key">efficient cause</descrip>
-        <descrip type="source">审定作“动力因”（英文列作 effect cause，自然辩证法名词 2024；2026-11-26 界面精确匹配复核）；亚氏四因通行译名；审定同系列另有“质料因/形式因”</descrip>
+        <descrip type="source">审定作“动力因”（英文列作 effect cause，自然辩证法名词 2024；2026-11-26 界面精确匹配复核）；亚氏四因通行译名；审定同系列另有“质料因/形式因”；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -34804,7 +34804,7 @@
       </conceptEntry>
       <conceptEntry id="t-59674f3cce61dd3a">
         <descrip type="key">efficient/final cause</descrip>
-        <descrip type="source">学界惯例；亚里士多德研究通行译法；凭证 2026-11-06</descrip>
+        <descrip type="source">学界惯例；亚里士多德研究通行译法；凭证 2026-11-06；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-06</descrip>
         <descrip type="owner">术语员</descrip>
@@ -34912,7 +34912,7 @@
       </conceptEntry>
       <conceptEntry id="t-761946d3bab0c80c">
         <descrip type="key">eidôla</descrip>
-        <descrip type="source">学界通行（德谟克利特知觉论术语，原子薄膜；亦作“偶象”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行（德谟克利特知觉论术语，原子薄膜；亦作“偶象”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -35300,7 +35300,7 @@
       </conceptEntry>
       <conceptEntry id="t-c0e77eae81684587">
         <descrip type="key">emanation</descrip>
-        <descrip type="source">学界惯例；新柏拉图主义研究通行；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；新柏拉图主义研究通行；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -35456,7 +35456,7 @@
       </conceptEntry>
       <conceptEntry id="t-1d9e1f25593f2180">
         <descrip type="key">emotivism</descrip>
-        <descrip type="source">学界惯例；元伦理学通行（艾耶尔谱系）；与 moral emotion 道德情感分列；凭证 2026-11-25</descrip>
+        <descrip type="source">学界惯例；元伦理学通行（艾耶尔谱系）；与 moral emotion 道德情感分列；凭证 2026-11-25；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -35530,7 +35530,7 @@
       </conceptEntry>
       <conceptEntry id="t-a474eb4fbf28d265">
         <descrip type="key">empirical aesthetics</descrip>
-        <descrip type="source">学界通行（心理学研究纲领名，Nadal &amp; Vartanian 2022 综述；与 Erfahrung-Ästhetik 经验美学 分立为同译名组）；撞形豁免 2026-11-21：与 Erfahrung-Ästhetik 同概念异语，不合并</descrip>
+        <descrip type="source">学界通行（心理学研究纲领名，Nadal &amp; Vartanian 2022 综述；与 Erfahrung-Ästhetik 经验美学 分立为同译名组）；撞形豁免 2026-11-21：与 Erfahrung-Ästhetik 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -36212,7 +36212,7 @@
       </conceptEntry>
       <conceptEntry id="t-f990632453f73e58">
         <descrip type="key">entailment</descrip>
-        <descrip type="source">学界惯例；逻辑学通行（与 material implication 实质蕴涵 同族；entails 译“蕴涵”）；撞形豁免 2026-11-21：语义蕴涵（entailment）与实质蕴涵（implication）同形异义，不合并</descrip>
+        <descrip type="source">学界惯例；逻辑学通行（与 material implication 实质蕴涵 同族；entails 译“蕴涵”）；撞形豁免 2026-11-21：语义蕴涵（entailment）与实质蕴涵（implication）同形异义，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -36610,7 +36610,7 @@
       </conceptEntry>
       <conceptEntry id="t-8f8149b9cc2300d0">
         <descrip type="key">epistêmê</descrip>
-        <descrip type="source">学界惯例（希腊哲学术语）；审定“知识”（knowledge，图书馆·情报与文献学、计算机科学技术、管理科学技术名词等 4 条）佐证译形，英文对 knowledge（2026-11-26 界面复核）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（希腊哲学术语）；审定“知识”（knowledge，图书馆·情报与文献学、计算机科学技术、管理科学技术名词等 4 条）佐证译形，英文对 knowledge（2026-11-26 界面复核）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -37333,7 +37333,7 @@
       </conceptEntry>
       <conceptEntry id="t-dc3dd57e3c5b074b">
         <descrip type="key">equality</descrip>
-        <descrip type="source">条目语境研判（政治哲学核心词（equality 词条）；审定“等式”为数学义不采）；审定名词库（termonline-all·数学·数学通类，2026-11-18 JWT 直连凭证，审定作“等式”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">条目语境研判（政治哲学核心词（equality 词条）；审定“等式”为数学义不采）；审定名词库（termonline-all·数学·数学通类，2026-11-18 JWT 直连凭证，审定作“等式”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -37513,7 +37513,7 @@
       </conceptEntry>
       <conceptEntry id="t-af9e77ea91371fe2">
         <descrip type="key">Ereignis</descrip>
-        <descrip type="source">学界惯例（海德格尔/伽达默尔通行）</descrip>
+        <descrip type="source">学界惯例（海德格尔/伽达默尔通行）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-01</descrip>
         <descrip type="owner">术语员</descrip>
@@ -37526,7 +37526,7 @@
       </conceptEntry>
       <conceptEntry id="t-dfe794929179b37c">
         <descrip type="key">Erfahrung</descrip>
-        <descrip type="source">学界惯例（伽达默尔《真理与方法》通行）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（伽达默尔《真理与方法》通行）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -37894,7 +37894,7 @@
       </conceptEntry>
       <conceptEntry id="t-092bd8646cf5c6a6">
         <descrip type="key">essence</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -38160,7 +38160,7 @@
       </conceptEntry>
       <conceptEntry id="t-8fe215591c32391a">
         <descrip type="key">ether</descrip>
-        <descrip type="source">学界惯例；物理学史通行（aether；与 fifth element / aether 第五元素／以太 行互见；2026-11-09 反向校对拆合键）</descrip>
+        <descrip type="source">学界惯例；物理学史通行（aether；与 fifth element / aether 第五元素／以太 行互见；2026-11-09 反向校对拆合键）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-05</descrip>
         <descrip type="owner">术语员</descrip>
@@ -38453,7 +38453,7 @@
       </conceptEntry>
       <conceptEntry id="t-42259f7b0d83c7a1">
         <descrip type="key">eudaimonia</descrip>
-        <descrip type="source">学界惯例（亚里士多德译本通行）；审定“幸福”（happiness，医学伦理学名词）佐证译形，英文对 happiness 非 eudaimonia（2026-11-26 界面复核）；撞形豁免 2026-11-21：希腊语 eudaimonia 与英语 Happiness 同概念异语，不合并</descrip>
+        <descrip type="source">学界惯例（亚里士多德译本通行）；审定“幸福”（happiness，医学伦理学名词）佐证译形，英文对 happiness 非 eudaimonia（2026-11-26 界面复核）；撞形豁免 2026-11-21：希腊语 eudaimonia 与英语 Happiness 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39082,7 +39082,7 @@
       </conceptEntry>
       <conceptEntry id="t-62e3b726e56b40b2">
         <descrip type="key">ex-stasis</descrip>
-        <descrip type="source">学界惯例（现象学/美学通行）</descrip>
+        <descrip type="source">学界惯例（现象学/美学通行）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-01</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39737,7 +39737,7 @@
       </conceptEntry>
       <conceptEntry id="t-ff4fd5320f6ef2fd">
         <descrip type="key">expected value</descrip>
-        <descrip type="source">决策论通行；2026-11-24 审定改定：审定名词库（termonline-all·经济学名词 10.012，2020）作“期望值”，旧形降为亦作（凭证 termonline-b4-2026-11-24.tsv）</descrip>
+        <descrip type="source">决策论通行；2026-11-24 审定改定：审定名词库（termonline-all·经济学名词 10.012，2020）作“期望值”，旧形降为亦作（凭证 termonline-b4-2026-11-24.tsv）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39953,7 +39953,7 @@
       </conceptEntry>
       <conceptEntry id="t-b8a3087710e22e32">
         <descrip type="key">explainability</descrip>
-        <descrip type="source">学界惯例；人工智能伦理通行（与 interpretability 可解释性（模型内部）按域分列；语料 34 次）；凭证 2026-11-25</descrip>
+        <descrip type="source">学界惯例；人工智能伦理通行（与 interpretability 可解释性（模型内部）按域分列；语料 34 次）；凭证 2026-11-25；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -39989,7 +39989,7 @@
       </conceptEntry>
       <conceptEntry id="t-f78fcae67d4aa998">
         <descrip type="key">explanation</descrip>
-        <descrip type="source">学界通行（与“理解”Verstehen 对举；说明—理解二分）；凭证 2026-11-09；FLAG 裁定 2026-11-21：审定名词库作“说明”（自然辩证法·一般科学哲学·说明），与 Erklären／Verstehen 二分之“说明”一致（维持现译）</descrip>
+        <descrip type="source">学界通行（与“理解”Verstehen 对举；说明—理解二分）；凭证 2026-11-09；FLAG 裁定 2026-11-21：审定名词库作“说明”（自然辩证法·一般科学哲学·说明），与 Erklären／Verstehen 二分之“说明”一致（维持现译）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -40207,7 +40207,7 @@
       </conceptEntry>
       <conceptEntry id="t-d075063d475b0d15">
         <descrip type="key">exponential</descrip>
-        <descrip type="source">学界惯例；线性逻辑通行译法（! 与 ? 算子）；凭证 2026-11-09；撞形豁免 2026-11-21：指数（数学函数）与 index number（统计指标）同形异义，不合并</descrip>
+        <descrip type="source">学界惯例；线性逻辑通行译法（! 与 ? 算子）；凭证 2026-11-09；撞形豁免 2026-11-21：指数（数学函数）与 index number（统计指标）同形异义，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -40957,7 +40957,7 @@
         <descrip type="key">exclusive cp-laws</descrip>
         <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
         <descrip type="definition">要求定律前件未提及的因素均不出现的其他条件不变定律</descrip>
-        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus</descrip>
+        <descrip type="source">学界通行（科学哲学）；Tavily 核证 2026-12-10；首见 ceteris-paribus；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -42162,7 +42162,7 @@
       </conceptEntry>
       <conceptEntry id="t-e366693a5072d971">
         <descrip type="key">falsafa</descrip>
-        <descrip type="source">学界通行</descrip>
+        <descrip type="source">学界通行；撞形豁免 2026-12-28：同概念异语（falsafa 与 zhexue 均译 philosophy，学科通名），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-10-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -43165,7 +43165,7 @@
       </conceptEntry>
       <conceptEntry id="t-b0dc7633ff5db251">
         <descrip type="key">first intention</descrip>
-        <descrip type="source">学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -45312,7 +45312,7 @@
         <descrip type="key">first-order desires</descrip>
         <descrip type="subjectField">形而上学与认识论.行动哲学</descrip>
         <descrip type="definition">以行动或对象为对象的欲望</descrip>
-        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism</descrip>
+        <descrip type="source">学界通行（行动哲学／自由意志）；Tavily 核证 2026-12-10；首见 compatibilism；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -45597,7 +45597,7 @@
         <descrip type="subjectField">哲学传统.中国哲学</descrip>
         <descrip type="definition">木火土金水五类基本力量及其相生相克关系，用以解释自然与人事的变化。</descrip>
         <descrip type="relatedConcept">关联：yin-yang；关联：chinese philosophy</descrip>
-        <descrip type="source">原文“the Five Agents (*wu xing* 五行)”，已具汉语对应；候选池误标 person</descrip>
+        <descrip type="source">原文“the Five Agents (*wu xing* 五行)”，已具汉语对应；候选池误标 person；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -45688,7 +45688,7 @@
       </conceptEntry>
       <conceptEntry id="t-2520e7293cb3f22c">
         <descrip type="key">fenxi</descrip>
-        <descrip type="source">SEP “Analysis”（Dai Zhen fēnxī 分析一节）＋2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">SEP “Analysis”（Dai Zhen fēnxī 分析一节）＋2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（戴震 fenxi“分析”／阿拉伯 taḥlīl“分析”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -46186,7 +46186,7 @@
       </conceptEntry>
       <conceptEntry id="t-21b9a3fc4c993ebd">
         <descrip type="key">Geist</descrip>
-        <descrip type="source">学界通行（德语 Geist；精神科学之词根）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行（德语 Geist；精神科学之词根）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -46356,7 +46356,7 @@
       </conceptEntry>
       <conceptEntry id="t-d30dd75a8b10eb89">
         <descrip type="key">general characteristic</descrip>
-        <descrip type="source">学界惯例；因明学通行译名；撞形豁免 2026-11-21：佛教 sāmānyalakṣaṇa（共相）与西方 universals 同形异语，不合并；FLAG 裁定 2026-11-21：登记册用语 gelukpa 可成立；回读 abhidharma 原文“sāmānyalakṣaṇa general characteristic”共相义确证，dossier 证据行误选（维持现译，用语列无需改）</descrip>
+        <descrip type="source">学界惯例；因明学通行译名；撞形豁免 2026-11-21：佛教 sāmānyalakṣaṇa（共相）与西方 universals 同形异语，不合并；FLAG 裁定 2026-11-21：登记册用语 gelukpa 可成立；回读 abhidharma 原文“sāmānyalakṣaṇa general characteristic”共相义确证，dossier 证据行误选（维持现译，用语列无需改）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -47066,7 +47066,7 @@
       </conceptEntry>
       <conceptEntry id="t-9dfe5c985dbba48a">
         <descrip type="key">geomancy</descrip>
-        <descrip type="source">学界惯例；西洋占术史通行（与地理学 geomancy 异）；FLAG 裁定 2026-11-21：与 necromancy／geomancy／divination 行“地占术”统一（西洋占术史通行）</descrip>
+        <descrip type="source">学界惯例；西洋占术史通行（与地理学 geomancy 异）；FLAG 裁定 2026-11-21：与 necromancy／geomancy／divination 行“地占术”统一（西洋占术史通行）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -48560,7 +48560,7 @@
       </conceptEntry>
       <conceptEntry id="t-625360c8aec205c8">
         <descrip type="key">guṇa</descrip>
-        <descrip type="source">胜论句义传统译“德”（玄奘《胜宗十句义论》），正文取“性质”便于通读；认识论另义见 guṇa（认识论善德义）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">胜论句义传统译“德”（玄奘《胜宗十句义论》），正文取“性质”便于通读；认识论另义见 guṇa（认识论善德义）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49086,7 +49086,7 @@
       </conceptEntry>
       <conceptEntry id="t-1ad50c0e49e591fb">
         <descrip type="key">haboku</descrip>
-        <descrip type="source">学界惯例（日本水墨画研究通行译法“泼墨/破墨”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（日本水墨画研究通行译法“泼墨/破墨”）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49137,7 +49137,7 @@
       </conceptEntry>
       <conceptEntry id="t-e1a988d62b24f4f0">
         <descrip type="key">ḥads</descrip>
-        <descrip type="source">学界惯例（阿拉伯-伊斯兰哲学“most usually translated as intuition”；与康德传统 intuition=直观 分立即）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（阿拉伯-伊斯兰哲学“most usually translated as intuition”；与康德传统 intuition=直观 分立即）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49213,7 +49213,7 @@
       </conceptEntry>
       <conceptEntry id="t-9d00473ffa90c4ec">
         <descrip type="key">hairesis</descrip>
-        <descrip type="source">学界惯例；古代哲学史文献通行（有共同学说与制度关联的学派组织；与师承对举）；凭证 2026-11-07</descrip>
+        <descrip type="source">学界惯例；古代哲学史文献通行（有共同学说与制度关联的学派组织；与师承对举）；凭证 2026-11-07；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -49484,7 +49484,7 @@
       </conceptEntry>
       <conceptEntry id="t-e0fea851b23a0ebc">
         <descrip type="key">ḥaqīqa</descrip>
-        <descrip type="source">首译（属性之“实在”；与样式 kayfiyya 对举）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">首译（属性之“实在”；与样式 kayfiyya 对举）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -50468,7 +50468,7 @@
       </conceptEntry>
       <conceptEntry id="t-cae1e8ae5aae6c9b">
         <descrip type="key">highest good</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -50493,7 +50493,7 @@
       </conceptEntry>
       <conceptEntry id="t-404049ce98d84084">
         <descrip type="key">Ḥikmah</descrip>
-        <descrip type="source">兼指智慧与哲学；与词汇表既裁定对齐；撞形豁免 2026-11-21：阿拉伯语 Ḥikmah 与 Wisdom 同概念异语，不合并；旧键“ḥikma”并入（2026-11-21 FLAG 裁定；旧键首现：ibn-taymiyya）；FLAG 裁定 2026-11-21：批 A 已并 ḥikma 行；智慧义为主，神目的义随条语境（维持现译）</descrip>
+        <descrip type="source">兼指智慧与哲学；与词汇表既裁定对齐；撞形豁免 2026-11-21：阿拉伯语 Ḥikmah 与 Wisdom 同概念异语，不合并；旧键“ḥikma”并入（2026-11-21 FLAG 裁定；旧键首现：ibn-taymiyya）；FLAG 裁定 2026-11-21：批 A 已并 ḥikma 行；智慧义为主，神目的义随条语境（维持现译）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -50566,7 +50566,7 @@
       </conceptEntry>
       <conceptEntry id="t-8238af88019c1642">
         <descrip type="key">ḥiss mushtarak</descrip>
-        <descrip type="source">学界通行（阿维森纳心理学 common sense）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行（阿维森纳心理学 common sense）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -50688,7 +50688,7 @@
       </conceptEntry>
       <conceptEntry id="t-c67d7b6b6b7ec5e7">
         <descrip type="key">historicism</descrip>
-        <descrip type="source">学界通行汉译；凭证 2026-11-07；撞形豁免 2026-11-21：波普尔 historicism 与德语 Historismus 同形异源，分行按条区分，不合并</descrip>
+        <descrip type="source">学界通行汉译；凭证 2026-11-07；撞形豁免 2026-11-21：波普尔 historicism 与德语 Historismus 同形异源，分行按条区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -50738,7 +50738,7 @@
       </conceptEntry>
       <conceptEntry id="t-efdab3913641b5ad">
         <descrip type="key">historiê</descrip>
-        <descrip type="source">学界惯例（伊奥尼亚“探究”；正文保留斜体原词）；凭证 2026-11-07；原文列联网查证：LSJ《希腊英语大辞典》ἱστορία 条（伊奥尼亚方言之二形 ἱστορίη）（2026-11-13 查，凭证 orig-verify-2026-11-13-b2.tsv）；撞形豁免 2026-11-21：希腊语 historiê 与 skeptosunê 同形异语，按条区分，不合并</descrip>
+        <descrip type="source">学界惯例（伊奥尼亚“探究”；正文保留斜体原词）；凭证 2026-11-07；原文列联网查证：LSJ《希腊英语大辞典》ἱστορία 条（伊奥尼亚方言之二形 ἱστορίη）（2026-11-13 查，凭证 orig-verify-2026-11-13-b2.tsv）；撞形豁免 2026-11-21：希腊语 historiê 与 skeptosunê 同形异语，按条区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -52771,7 +52771,7 @@
       </conceptEntry>
       <conceptEntry id="t-1607d6fe14e3448b">
         <descrip type="key">hongaku</descrip>
-        <descrip type="source">日本天台本觉思想术语（original enlightenment）；SEP japanese-zen 明配 *hongaku* 本覚；TBX 有 hongaku hosshin 本觉法身 可参；2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异语</descrip>
+        <descrip type="source">日本天台本觉思想术语（original enlightenment）；SEP japanese-zen 明配 *hongaku* 本覚；TBX 有 hongaku hosshin 本觉法身 可参；2026-12-28 检索凭证；撞形豁免 2026-12-28：同概念异语（benjue 本覺／hongaku 本覚 同指 original enlightenment），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -53043,7 +53043,7 @@
       </conceptEntry>
       <conceptEntry id="t-650733d56cc3680c">
         <descrip type="key">ideal proposition</descrip>
-        <descrip type="source">学界惯例；希尔伯特研究通行（与“实在命题”对举）；凭证 2026-11-11</descrip>
+        <descrip type="source">学界惯例；希尔伯特研究通行（与“实在命题”对举）；凭证 2026-11-11；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
@@ -53583,7 +53583,7 @@
       </conceptEntry>
       <conceptEntry id="t-171aac72c04f6eaa">
         <descrip type="key">illusion</descrip>
-        <descrip type="source">朗格研究通行（与 Täuschung 错觉分域）；凭证 2026-11-08；撞形改定 2026-11-21：审定 illusion＝错觉；幻象归 phantasm；撞形豁免 2026-11-21：英语 illusion（审定错觉）与德语 Täuschung 同概念异语，不合并</descrip>
+        <descrip type="source">朗格研究通行（与 Täuschung 错觉分域）；凭证 2026-11-08；撞形改定 2026-11-21：审定 illusion＝错觉；幻象归 phantasm；撞形豁免 2026-11-21：英语 illusion（审定错觉）与德语 Täuschung 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -53655,7 +53655,7 @@
       </conceptEntry>
       <conceptEntry id="t-f921321aaedb0bb5">
         <descrip type="key">imitation</descrip>
-        <descrip type="source">审定名词库（termonline-all·行为医学·行为的社会学基础·行为社会化，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">审定名词库（termonline-all·行为医学·行为的社会学基础·行为社会化，2026-11-18 JWT 直连凭证）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -53871,7 +53871,7 @@
       </conceptEntry>
       <conceptEntry id="t-8b7472fb7ccfb696">
         <descrip type="key">impartial care</descrip>
-        <descrip type="source">学界通行译名（原记无对口命中（2026-11-23，缓存通道），2026-11-26 界面精确匹配复核改判：其他术语库“中华思想文化术语传播工程”作“兼爱”（Universal Love，哲学），审定公布库无）；凭证 2026-11-23</descrip>
+        <descrip type="source">学界通行译名（原记无对口命中（2026-11-23，缓存通道），2026-11-26 界面精确匹配复核改判：其他术语库“中华思想文化术语传播工程”作“兼爱”（Universal Love，哲学），审定公布库无）；凭证 2026-11-23；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -54028,7 +54028,7 @@
       </conceptEntry>
       <conceptEntry id="t-1c8451fc44928269">
         <descrip type="key">impetus</descrip>
-        <descrip type="source">学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -54703,7 +54703,7 @@
       </conceptEntry>
       <conceptEntry id="t-d0a5728b58ba7d88">
         <descrip type="key">indeterminacy</descrip>
-        <descrip type="source">学界惯例（与 uncertainty 不确定性分列，免同形混淆）；凭证 2026-11-08；撞形豁免 2026-11-21：语义不确定性与自动机非确定性（non-determinism）同形异义，不合并</descrip>
+        <descrip type="source">学界惯例（与 uncertainty 不确定性分列，免同形混淆）；凭证 2026-11-08；撞形豁免 2026-11-21：语义不确定性与自动机非确定性（non-determinism）同形异义，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -54799,7 +54799,7 @@
       </conceptEntry>
       <conceptEntry id="t-3512308611a14989">
         <descrip type="key">indexed collection</descrip>
-        <descrip type="source">集合论通行（indexed family／collection）；凭证 2026-11-27（results/t222-review.md）</descrip>
+        <descrip type="source">集合论通行（indexed family／collection）；凭证 2026-11-27（results/t222-review.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -56180,7 +56180,7 @@
       </conceptEntry>
       <conceptEntry id="t-cc520ad6e5395f6a">
         <descrip type="key">inner sensation</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
+        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（早期近代 inner sensation 意识义／当代 inner sense 内省义），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -56493,7 +56493,7 @@
       </conceptEntry>
       <conceptEntry id="t-078a29fad51b4a43">
         <descrip type="key">instrumental reason</descrip>
-        <descrip type="source">学界通行汉译（《启蒙辩证法》研究通行，与 instrumentalism 工具主义分列）；审定作“工具理性”（instrumental rationality; instrumental reason，自然辩证法名词；2026-11-26 界面精确匹配复核）</descrip>
+        <descrip type="source">学界通行汉译（《启蒙辩证法》研究通行，与 instrumentalism 工具主义分列）；审定作“工具理性”（instrumental rationality; instrumental reason，自然辩证法名词；2026-11-26 界面精确匹配复核）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -56869,7 +56869,7 @@
       </conceptEntry>
       <conceptEntry id="t-7b4be7b8694f8f66">
         <descrip type="key">intensio / remissio</descrip>
-        <descrip type="source">学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界通行译名（中世纪逻辑与哲学研究文献）；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -59067,7 +59067,7 @@
         <descrip type="subjectField">价值理论.法哲学</descrip>
         <descrip type="definition">罗马法中适用于一切民族、由自然理性衍生的规则体系。</descrip>
         <descrip type="relatedConcept">关联：sovereignty</descrip>
-        <descrip type="source">罗马法通行译名；首见 cugoano；本篇与自然法并论；未标审定</descrip>
+        <descrip type="source">罗马法通行译名；首见 cugoano；本篇与自然法并论；未标审定；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -59131,7 +59131,7 @@
         <descrip type="subjectField">价值理论.美学</descrip>
         <descrip type="definition">问题解决中突然出现、因表征重组而得的领会。</descrip>
         <descrip type="relatedConcept">关联：creativity</descrip>
-        <descrip type="source">心理学通行（格式塔问题解决研究）；原文见 creativity:39；与 genius＝天才 分列</descrip>
+        <descrip type="source">心理学通行（格式塔问题解决研究）；原文见 creativity:39；与 genius＝天才 分列；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（心理学 insight／佛教 sudden enlightenment），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -60575,7 +60575,7 @@
       </conceptEntry>
       <conceptEntry id="t-3bcfc233cef2510b">
         <descrip type="key">jia (provisional positing)</descrip>
-        <descrip type="source">天台宗三谛之假谛（空假中），佛光大辞典与学界通行；2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">天台宗三谛之假谛（空假中），佛光大辞典与学界通行；2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（天台假谛 jia／因明 viparyaya“假（颠倒）”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -60614,7 +60614,7 @@
       </conceptEntry>
       <conceptEntry id="t-e320e161906498ec">
         <descrip type="key">jiaohua</descrip>
-        <descrip type="source">儒家/法家“教化”概念（educational transformation）；SEP chinese-legalism 明配 *jiaohua* 教化；TBX Bildung 条注“教化”同形异概念；2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">儒家/法家“教化”概念（educational transformation）；SEP chinese-legalism 明配 *jiaohua* 教化；TBX Bildung 条注“教化”同形异概念；2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（Bildung“教化”／儒家法家 jiaohua“教化”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -60820,7 +60820,7 @@
       </conceptEntry>
       <conceptEntry id="t-f5465afba42142bc">
         <descrip type="key">kāla</descrip>
-        <descrip type="source">学界惯例；印度哲学通行义译（胜论第九实）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；印度哲学通行义译（胜论第九实）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -60846,7 +60846,7 @@
       </conceptEntry>
       <conceptEntry id="t-8b06e8934cf3974c">
         <descrip type="key">kalima</descrip>
-        <descrip type="source">学界惯例（伊斯兰神学 kalima 兼指'词/言语'）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（伊斯兰神学 kalima 兼指'词/言语'）；凭证 2026-11-08；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61795,7 +61795,7 @@
       </conceptEntry>
       <conceptEntry id="t-ee9bae7a31cbd6e9">
         <descrip type="key">kleśa</descrip>
-        <descrip type="source">学界惯例；汉传佛典千年通行；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》kleśa 条（p. 324，Cologne 词条页 deva 渲染）（2026-11-13 查，凭证 orig-verify-2026-11-13-b3.tsv）</descrip>
+        <descrip type="source">学界惯例；汉传佛典千年通行；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》kleśa 条（p. 324，Cologne 词条页 deva 渲染）（2026-11-13 查，凭证 orig-verify-2026-11-13-b3.tsv）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -61868,7 +61868,7 @@
       </conceptEntry>
       <conceptEntry id="t-83c6936e55d2a208">
         <descrip type="key">know-how</descrip>
-        <descrip type="source">学界通行（与 knowledge-that 对举；亦作“技能知识”）；凭证 2026-11-27（results/t217-review.md）</descrip>
+        <descrip type="source">学界通行（与 knowledge-that 对举；亦作“技能知识”）；凭证 2026-11-27（results/t217-review.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -62161,7 +62161,7 @@
       </conceptEntry>
       <conceptEntry id="t-1791019474d9bf53">
         <descrip type="key">kokoro</descrip>
-        <descrip type="source">学界通行；日本思想语境</descrip>
+        <descrip type="source">学界通行；日本思想语境；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -63047,7 +63047,7 @@
       </conceptEntry>
       <conceptEntry id="t-c670975043f1ef88">
         <descrip type="key">large cardinal / Large Cardinals</descrip>
-        <descrip type="source">学界惯例；集合论通行译名；凭证 2026-11-09；2026-11-13 重复行合并（旧键 `Large Cardinals`）</descrip>
+        <descrip type="source">学界惯例；集合论通行译名；凭证 2026-11-09；2026-11-13 重复行合并（旧键 `Large Cardinals`）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-13</descrip>
         <descrip type="owner">术语员</descrip>
@@ -63897,7 +63897,7 @@
       </conceptEntry>
       <conceptEntry id="t-a72e4ef05d7a1229">
         <descrip type="key">legality</descrip>
-        <descrip type="source">条目语境研判（法哲学通行合法性（legality/legitimacy 对偶）；审定“合法律性”非通行形）；审定名词库（termonline-all·社会学名词·分支社会学·法律社会学，2026-11-18 JWT 直连凭证，审定作“合法律性”）</descrip>
+        <descrip type="source">条目语境研判（法哲学通行合法性（legality/legitimacy 对偶）；审定“合法律性”非通行形）；审定名词库（termonline-all·社会学名词·分支社会学·法律社会学，2026-11-18 JWT 直连凭证，审定作“合法律性”）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-19</descrip>
         <descrip type="owner">术语员</descrip>
@@ -63921,7 +63921,7 @@
       </conceptEntry>
       <conceptEntry id="t-7c3200562d8c9970">
         <descrip type="key">legitimacy</descrip>
-        <descrip type="source">学界惯例；政治哲学通行（语料 144 次）；凭证 2026-11-25</descrip>
+        <descrip type="source">学界惯例；政治哲学通行（语料 144 次）；凭证 2026-11-25；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -64264,7 +64264,7 @@
       </conceptEntry>
       <conceptEntry id="t-00a9e4255a5b6306">
         <descrip type="key">li</descrip>
-        <descrip type="source">学界通行（宋明理学核心词；葛瑞汉“pattern”读法；汉字回译）；凭证 2026-11-15</descrip>
+        <descrip type="source">学界通行（宋明理学核心词；葛瑞汉“pattern”读法；汉字回译）；凭证 2026-11-15；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-15</descrip>
         <descrip type="owner">术语员</descrip>
@@ -65204,7 +65204,7 @@
       </conceptEntry>
       <conceptEntry id="t-ebf215d8eb92f33a">
         <descrip type="key">lo mexicano</descrip>
-        <descrip type="source">本词条核心短语，源文括注 Mexicanness；凭证 2026-11-12；撞形豁免 2026-11-21：西语 lo mexicano 与英语 Mexicanness 同概念异语，不合并</descrip>
+        <descrip type="source">本词条核心短语，源文括注 Mexicanness；凭证 2026-11-12；撞形豁免 2026-11-21：西语 lo mexicano 与英语 Mexicanness 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -66038,7 +66038,7 @@
       </conceptEntry>
       <conceptEntry id="t-c3692566371026a5">
         <descrip type="key">loka</descrip>
-        <descrip type="source">耆那宇宙论（与 aloka 非世界对举）</descrip>
+        <descrip type="source">耆那宇宙论（与 aloka 非世界对举）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -66933,7 +66933,7 @@
       </conceptEntry>
       <conceptEntry id="t-7d296c79bdb526d6">
         <descrip type="key">lei</descrip>
-        <descrip type="source">SEP “Mohist Canons”（lèi 類＝kinds/classes）／“Analysis”＋2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">SEP “Mohist Canons”（lèi 類＝kinds/classes）／“Analysis”＋2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（正理 jāti“类”／墨辩 lei“类”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -66946,7 +66946,7 @@
       </conceptEntry>
       <conceptEntry id="t-0bed0e2eaac0438e">
         <descrip type="key">liangzhi</descrip>
-        <descrip type="source">SEP “Epistemology in Chinese Philosophy”／“Song-Ming Confucianism”（liangzhi 良知＝innate knowledge）＋2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">SEP “Epistemology in Chinese Philosophy”／“Song-Ming Confucianism”（liangzhi 良知＝innate knowledge）＋2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（阳明 liangzhi“良知”／经院 synderesis“良知”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -68131,7 +68131,7 @@
       </conceptEntry>
       <conceptEntry id="t-200e608f998437ed">
         <descrip type="key">maqādīr</descrip>
-        <descrip type="source">译名裁定（magnitudes）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">译名裁定（magnitudes）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -69127,7 +69127,7 @@
       </conceptEntry>
       <conceptEntry id="t-5fbedba8fdefe1eb">
         <descrip type="key">maximal principle</descrip>
-        <descrip type="source">集合论通行（maximal principles）；凭证 2026-11-27（results/t223-review.md）</descrip>
+        <descrip type="source">集合论通行（maximal principles）；凭证 2026-11-27（results/t223-review.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -70117,7 +70117,7 @@
       </conceptEntry>
       <conceptEntry id="t-008fa073f801a468">
         <descrip type="key">mental representations</descrip>
-        <descrip type="source">审定名词库（自然辩证法名词·自然辩证法_科学哲学_分支科学哲学_认知科学哲学，2024；凭证 2026-11-22）</descrip>
+        <descrip type="source">审定名词库（自然辩证法名词·自然辩证法_科学哲学_分支科学哲学_认知科学哲学，2024；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -71713,7 +71713,7 @@
       </conceptEntry>
       <conceptEntry id="t-bafab7d916513545">
         <descrip type="key">mithyādarśana</descrip>
-        <descrip type="source">随 mithyātva</descrip>
+        <descrip type="source">随 mithyātva；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -72966,7 +72966,7 @@
       </conceptEntry>
       <conceptEntry id="t-61b1ae1edaaaa84f">
         <descrip type="key">moral agents</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -73639,7 +73639,7 @@
       </conceptEntry>
       <conceptEntry id="t-6258cdc56a37d063">
         <descrip type="key">moral property</descrip>
-        <descrip type="source">学界惯例（元伦理学通行）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界惯例（元伦理学通行）；凭证 2026-11-08；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（元伦理学 moral property／宗教哲学 divine moral attributes），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -73904,7 +73904,7 @@
       </conceptEntry>
       <conceptEntry id="t-9662d8c30be84ccb">
         <descrip type="key">moral values</descrip>
-        <descrip type="source">审定名词库（医学伦理学名词·医学伦理学_伦理学与医学伦理学的学科界定_伦理学范畴，2025；凭证 2026-11-22）</descrip>
+        <descrip type="source">审定名词库（医学伦理学名词·医学伦理学_伦理学与医学伦理学的学科界定_伦理学范畴，2025；凭证 2026-11-22）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -73964,7 +73964,7 @@
       </conceptEntry>
       <conceptEntry id="t-ee80bcb0c12dfcb0">
         <descrip type="key">moral/conventional distinction</descrip>
-        <descrip type="source">学界通行（Turiel 传统）；凭证 2026-11-09</descrip>
+        <descrip type="source">学界通行（Turiel 传统）；凭证 2026-11-09；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -74353,7 +74353,7 @@
       </conceptEntry>
       <conceptEntry id="t-5e653e2b39b311eb">
         <descrip type="key">Mūlamadhyamakakārikā</descrip>
-        <descrip type="source">龙树根本中观论书通行译名（青目注本）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；撞形豁免 2026-11-21：同形异书：龙树《中论》与徐干《中论》，不合并</descrip>
+        <descrip type="source">龙树根本中观论书通行译名（青目注本）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；撞形豁免 2026-11-21：同形异书：龙树《中论》与徐干《中论》，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；《中论》（龙树）与徐干《中论》同名异书</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -76208,7 +76208,7 @@
       </conceptEntry>
       <conceptEntry id="t-5de0a52de7332d4c">
         <descrip type="key">metabolê</descrip>
-        <descrip type="source">亚里士多德《物理学》第五卷区分 μεταβολή（change）与 κίνησις（motion）；牛津英译 change；中译“变化／运动”；2026-12-28 检索凭证：Bowin《Aristotle’s Physics 5.1》／中国社会科学院历史研究所李猛文；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">亚里士多德《物理学》第五卷区分 μεταβολή（change）与 κίνησις（motion）；牛津英译 change；中译“变化／运动”；2026-12-28 检索凭证：Bowin《Aristotle’s Physics 5.1》／中国社会科学院历史研究所李猛文；撞形处置 2026-12-28：同形异义（中医／中国哲学 bianhua“变化”／亚里士多德 μεταβολή“变化”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -76247,7 +76247,7 @@
       </conceptEntry>
       <conceptEntry id="t-a71bd3f484086a56">
         <descrip type="key">nacherleben</descrip>
-        <descrip type="source">学界惯例（狄尔泰研究通行）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（狄尔泰研究通行）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -76260,7 +76260,7 @@
       </conceptEntry>
       <conceptEntry id="t-b2666fa4ce155e76">
         <descrip type="key">nafs al-ʾamr</descrip>
-        <descrip type="source">译名裁定（the thing itself 直译；图西技术化首用）；撞形豁免 2026-11-21：阿拉伯语与德语 die Sache selbst 同形异源，按条目语境区分，不合并</descrip>
+        <descrip type="source">译名裁定（the thing itself 直译；图西技术化首用）；撞形豁免 2026-11-21：阿拉伯语与德语 die Sache selbst 同形异源，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -77050,7 +77050,7 @@
       </conceptEntry>
       <conceptEntry id="t-02b1d1fb5c8017c7">
         <descrip type="key">naya</descrip>
-        <descrip type="source">随既有 nayavāda＝诸视角说</descrip>
+        <descrip type="source">随既有 nayavāda＝诸视角说；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -77160,7 +77160,7 @@
       </conceptEntry>
       <conceptEntry id="t-004f6520da68838c">
         <descrip type="key">Necessary Existent / Necessary Existence</descrip>
-        <descrip type="source">学界惯例；伊斯兰哲学通行（=wājib al-wujūd 必然存在者；-ence 形指存在本身）</descrip>
+        <descrip type="source">学界惯例；伊斯兰哲学通行（=wājib al-wujūd 必然存在者；-ence 形指存在本身）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-14</descrip>
         <descrip type="owner">术语员</descrip>
@@ -77728,7 +77728,7 @@
       </conceptEntry>
       <conceptEntry id="t-cc7ce65da4a12a36">
         <descrip type="key">neural networks</descrip>
-        <descrip type="source">审定名词库（termonline-all，凭证 2026-11-23）</descrip>
+        <descrip type="source">审定名词库（termonline-all，凭证 2026-11-23）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -78159,7 +78159,7 @@
       </conceptEntry>
       <conceptEntry id="t-c4f10e3817028b75">
         <descrip type="key">nirvikalpaka</descrip>
-        <descrip type="source">因明传统译名（与 savikalpaka 有分别对举）；凭证 2026-11-10；撞形豁免 2026-11-21：与 niṣprakāraka 同概念异形（佛教认识论无分别），不合并；FLAG 裁定 2026-11-21：撞形批 B1 已与 niṣprakāraka 同概念异形豁免登记；因明两词细微别随条语境（维持现译）</descrip>
+        <descrip type="source">因明传统译名（与 savikalpaka 有分别对举）；凭证 2026-11-10；撞形豁免 2026-11-21：与 niṣprakāraka 同概念异形（佛教认识论无分别），不合并；FLAG 裁定 2026-11-21：撞形批 B1 已与 niṣprakāraka 同概念异形豁免登记；因明两词细微别随条语境（维持现译）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -78185,7 +78185,7 @@
       </conceptEntry>
       <conceptEntry id="t-d2a6ee6dd6ff0671">
         <descrip type="key">niyata</descrip>
-        <descrip type="source">因果义译（regular concomitance；与 ananyathāsiddha 并列条件）；凭证 2026-11-10；正文随文作“恒常”（校 2026-11-11）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">因果义译（regular concomitance；与 ananyathāsiddha 并列条件）；凭证 2026-11-10；正文随文作“恒常”（校 2026-11-11）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -78540,7 +78540,7 @@
       </conceptEntry>
       <conceptEntry id="t-d1a52efc266a3bf7">
         <descrip type="key">nomos</descrip>
-        <descrip type="source">学界惯例（自然/约定之辩）；凭证 2026-11-02；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（自然/约定之辩）；凭证 2026-11-02；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -79723,7 +79723,7 @@
       </conceptEntry>
       <conceptEntry id="t-a82d9086889a25f8">
         <descrip type="key">number theory</descrip>
-        <descrip type="source">审定名词库（数学名词·数学_代数学_代数几何学_算术，1993，04.0002；凭证 2026-11-22）</descrip>
+        <descrip type="source">审定名词库（数学名词·数学_代数学_代数几何学_算术，1993，04.0002；凭证 2026-11-22）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -79908,7 +79908,7 @@
       </conceptEntry>
       <conceptEntry id="t-a998a27e06d08359">
         <descrip type="key">Nyāyasiddhāntamañjarī</descrip>
-        <descrip type="source">Janakīnātha 著作（正文与 TS 等并列）；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 112930.25（p. 572,3），csl-devan（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv）；撞形豁免 2026-11-21：同形异书：两书汉译名同，按条目语境区分，不合并</descrip>
+        <descrip type="source">Janakīnātha 著作（正文与 TS 等并列）；凭证 2026-11-11；原文列联网查证：Monier-Williams《梵英辞典》 lnum 112930.25（p. 572,3），csl-devan（2026-11-14 查，凭证 orig-verify-2026-11-14-b7.tsv）；撞形豁免 2026-11-21：同形异书：两书汉译名同，按条目语境区分，不合并；撞形改定 2026-12-28：同形异书（Nyāyasiddhāntamañjarī 与 Siddhānta-muktāvalī 为两部不同梵典，一方标题误置，待译法变更改定），不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -80113,7 +80113,7 @@
         <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
         <descrip type="definition">公式经有穷次等价变换后达到的、具有固定句法结构的标准形式，便于比较与判定。</descrip>
         <descrip type="relatedConcept">关联：first-order logic</descrip>
-        <descrip type="source">学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记</descrip>
+        <descrip type="source">学界通行（数理逻辑，公式的标准句法形式）；首见 church；候选池标 italic，按术语登记；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；同形异义（normal form 逻辑范式／paradigm 科学哲学范式），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -80145,7 +80145,7 @@
         <descrip type="subjectField">形而上学与认识论.形而上学</descrip>
         <descrip type="definition">以圆点与箭头模拟神经元兴奋和抑制、用以检验因果判断的示意图</descrip>
         <descrip type="relatedConcept">关联：preemption</descrip>
-        <descrip type="source">学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics</descrip>
+        <descrip type="source">学界通行（Lewis 神经元图）；WebSearch 核证 2026-12-10（知网《实际因果的形式化模型》“路易斯…神经元图”）；首见 causation-metaphysics；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -80225,7 +80225,7 @@
         <descrip type="subjectField">哲学传统.中国哲学</descrip>
         <descrip type="definition">依阴阳五行与四时法则调摄身心以却病延年的实践。</descrip>
         <descrip type="relatedConcept">关联：Chinese medicine；关联：yin-yang</descrip>
-        <descrip type="source">中医核心范畴；WebSearch 核证 2026-12-10（潮新闻《〈黄帝内经〉核心术语精讲》作“养生”；学习时报《〈黄帝内经〉的生命智慧》作“预防养生”）；亦作“养性”，取“养生”；候选池误标 person</descrip>
+        <descrip type="source">中医核心范畴；WebSearch 核证 2026-12-10（潮新闻《〈黄帝内经〉核心术语精讲》作“养生”；学习时报《〈黄帝内经〉的生命智慧》作“预防养生”）；亦作“养性”，取“养生”；候选池误标 person；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -80761,7 +80761,7 @@
       </conceptEntry>
       <conceptEntry id="t-df9a29a9b49e45d5">
         <descrip type="key">obligation</descrip>
-        <descrip type="source">学界惯例（伦理学与法哲学通行）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（伦理学与法哲学通行）；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -81269,7 +81269,7 @@
       </conceptEntry>
       <conceptEntry id="t-23575a8f73f0d1af">
         <descrip type="key">omniscience</descrip>
-        <descrip type="source">学界惯例；神学与宗教哲学通行（神的全知）</descrip>
+        <descrip type="source">学界惯例；神学与宗教哲学通行（神的全知）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -81751,7 +81751,7 @@
       </conceptEntry>
       <conceptEntry id="t-c205f711aa5d8773">
         <descrip type="key">ontology</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -83425,7 +83425,7 @@
       </conceptEntry>
       <conceptEntry id="t-a6cb7e468033a24b">
         <descrip type="key">pakṣa</descrip>
-        <descrip type="source">因明传统译“所别”，源文作 locus 随文作“处所”；凭证 2026-11-10；撞形改定 2026-11-21：因明传统译所别，处所归 place (Aristotelian topos)；撞形改定 2026-11-21：因明 pakṣa＝宗；所别归 viśeṣya；撞形豁免 2026-11-21：因明 pakṣa（宗）与耆那教 sādhya（所立之宗）分属两传统，按条区分，不合并</descrip>
+        <descrip type="source">因明传统译“所别”，源文作 locus 随文作“处所”；凭证 2026-11-10；撞形改定 2026-11-21：因明传统译所别，处所归 place (Aristotelian topos)；撞形改定 2026-11-21：因明 pakṣa＝宗；所别归 viśeṣya；撞形豁免 2026-11-21：因明 pakṣa（宗）与耆那教 sādhya（所立之宗）分属两传统，按条区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -83622,7 +83622,7 @@
       </conceptEntry>
       <conceptEntry id="t-254b452b183906c7">
         <descrip type="key">PAPA (privacy, accuracy, property, accessibility)</descrip>
-        <descrip type="source">学界惯例；信息伦理学通行（Mason 1986 四要项）；凭证 2026-11-10</descrip>
+        <descrip type="source">学界惯例；信息伦理学通行（Mason 1986 四要项）；凭证 2026-11-10；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -84341,7 +84341,7 @@
       </conceptEntry>
       <conceptEntry id="t-32182951b85a244a">
         <descrip type="key">particular</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -84943,7 +84943,7 @@
       </conceptEntry>
       <conceptEntry id="t-9327b46b590a1441">
         <descrip type="key">perception</descrip>
-        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：与 pratyakṣa 同概念异语，不合并</descrip>
+        <descrip type="source">学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04；撞形豁免 2026-11-21：与 pratyakṣa 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -85728,7 +85728,7 @@
       </conceptEntry>
       <conceptEntry id="t-ffd20a953e70b00e">
         <descrip type="key">phantasia</descrip>
-        <descrip type="source">学界惯例；斯多葛术语通行译法（与 phantasma“幻象”别）；撞形豁免 2026-11-21：与 Imagination、Vorstellung 同概念异语，不合并</descrip>
+        <descrip type="source">学界惯例；斯多葛术语通行译法（与 phantasma“幻象”别）；撞形豁免 2026-11-21：与 Imagination、Vorstellung 同概念异语，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -86405,7 +86405,7 @@
       </conceptEntry>
       <conceptEntry id="t-15dd7b225ed2edaa">
         <descrip type="key">philosophy of law</descrip>
-        <descrip type="source">学界惯例；学科通名（中文语料 41 次，与 legal theory 法律理论分列；与 philosophy of right（黑格尔 Rechtsphilosophie 语境）同译形，按原文词分列）；凭证 2026-11-25</descrip>
+        <descrip type="source">学界惯例；学科通名（中文语料 41 次，与 legal theory 法律理论分列；与 philosophy of right（黑格尔 Rechtsphilosophie 语境）同译形，按原文词分列）；凭证 2026-11-25；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -86502,7 +86502,7 @@
       </conceptEntry>
       <conceptEntry id="t-52b75cfee5c4f668">
         <descrip type="key">philosophy of praxis</descrip>
-        <descrip type="source">葛兰西术语（Labriola 语），学界通行译名；凭证 2026-11-11（主会话直译 g/gramsci）；撞形豁免 2026-11-21：葛兰西实践哲学与实践哲学（康德传统）同形异源，不合并</descrip>
+        <descrip type="source">葛兰西术语（Labriola 语），学界通行译名；凭证 2026-11-11（主会话直译 g/gramsci）；撞形豁免 2026-11-21：葛兰西实践哲学与实践哲学（康德传统）同形异源，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -86671,7 +86671,7 @@
       </conceptEntry>
       <conceptEntry id="t-ac3db082d3bd4a3a">
         <descrip type="key">phronêsis</descrip>
-        <descrip type="source">审定作“实践智慧”（phronesis，自然辩证法名词；2026-11-26 界面精确匹配复核）；亚里士多德译本通行；2026-11-13 重复行合并（旧键 `phronēsis`）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；廖申白译本《尼各马可伦理学》（商务印书馆 2003）第六卷作“明智”，论文界多作“实践智慧”（陈真、高国希；2026-11-25 检索，网页凭证）</descrip>
+        <descrip type="source">审定作“实践智慧”（phronesis，自然辩证法名词；2026-11-26 界面精确匹配复核）；亚里士多德译本通行；2026-11-13 重复行合并（旧键 `phronēsis`）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；廖申白译本《尼各马可伦理学》（商务印书馆 2003）第六卷作“明智”，论文界多作“实践智慧”（陈真、高国希；2026-11-25 检索，网页凭证）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -86684,7 +86684,7 @@
       </conceptEntry>
       <conceptEntry id="t-d04e1dde2f4abac4">
         <descrip type="key">phusis</descrip>
-        <descrip type="source">学界惯例（自然/约定之辩）；凭证 2026-11-02；neoplatonism 词条作“自然（本性）”；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（自然/约定之辩）；凭证 2026-11-02；neoplatonism 词条作“自然（本性）”；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -87702,7 +87702,7 @@
       </conceptEntry>
       <conceptEntry id="t-3cde5d8dc1329019">
         <descrip type="key">point-mass</descrip>
-        <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
+        <descrip type="source">学界惯例；力学通行；凭证 2026-11-08；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -87847,7 +87847,7 @@
       </conceptEntry>
       <conceptEntry id="t-834761f458464e7c">
         <descrip type="key">political community</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -88307,7 +88307,7 @@
       </conceptEntry>
       <conceptEntry id="t-00eb8ba0a8d120fa">
         <descrip type="key">positing (Setzung)</descrip>
-        <descrip type="source">学界惯例；布伦塔诺/斯图姆夫术语通行译法；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；布伦塔诺/斯图姆夫术语通行译法；凭证 2026-11-09；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -88878,7 +88878,7 @@
       </conceptEntry>
       <conceptEntry id="t-2d96cee8f142852d">
         <descrip type="key">potential infinity</descrip>
-        <descrip type="source">数学史与哲学通行（与实无限相对）；凭证 2026-11-10；亦作记审定·自然辩证法（数学哲学）/数学（数学基础）作“潜无穷”，正文通行“潜无限”（裁定 2026-11-12 保留现译）</descrip>
+        <descrip type="source">数学史与哲学通行（与实无限相对）；凭证 2026-11-10；亦作记审定·自然辩证法（数学哲学）/数学（数学基础）作“潜无穷”，正文通行“潜无限”（裁定 2026-11-12 保留现译）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-12</descrip>
         <descrip type="owner">术语员</descrip>
@@ -89377,7 +89377,7 @@
       </conceptEntry>
       <conceptEntry id="t-44f5ac6bd4fb0af8">
         <descrip type="key">prakāra</descrip>
-        <descrip type="source">新正理知觉论（qualifier；与 viśeṣaṇa 互用）；凭证 2026-11-11；撞形豁免 2026-11-21：与 viśeṣaṇa 同形异角色（能别方式／限定词），不合并</descrip>
+        <descrip type="source">新正理知觉论（qualifier；与 viśeṣaṇa 互用）；凭证 2026-11-11；撞形豁免 2026-11-21：与 viśeṣaṇa 同形异角色（能别方式／限定词），不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -89390,7 +89390,7 @@
       </conceptEntry>
       <conceptEntry id="t-a0d4d21217ddc992">
         <descrip type="key">prakṛti</descrip>
-        <descrip type="source">学界惯例；数论通行；与既有 puruṣa 神我 对举</descrip>
+        <descrip type="source">学界惯例；数论通行；与既有 puruṣa 神我 对举；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -90597,7 +90597,7 @@
       </conceptEntry>
       <conceptEntry id="t-d67ec63332fcb010">
         <descrip type="key">primary/secondary intention</descrip>
-        <descrip type="source">学界惯例；中世纪哲学通行译法；凭证 2026-11-06</descrip>
+        <descrip type="source">学界惯例；中世纪哲学通行译法；凭证 2026-11-06；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-06</descrip>
         <descrip type="owner">术语员</descrip>
@@ -90706,7 +90706,7 @@
       </conceptEntry>
       <conceptEntry id="t-3f8af41e1de81094">
         <descrip type="key">primitive recursive</descrip>
-        <descrip type="source">递归论通行译名；凭证 2026-11-10；审定名词库（计算机科学技术名词 02.0117／02.0119，2018）作“原始递归函数／集合”，本行“原始递归”为核心词（凭证 termonline-b9-2026-11-24.tsv）</descrip>
+        <descrip type="source">递归论通行译名；凭证 2026-11-10；审定名词库（计算机科学技术名词 02.0117／02.0119，2018）作“原始递归函数／集合”，本行“原始递归”为核心词（凭证 termonline-b9-2026-11-24.tsv）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-10</descrip>
         <descrip type="owner">术语员</descrip>
@@ -90778,7 +90778,7 @@
       </conceptEntry>
       <conceptEntry id="t-5b4acba8e785c955">
         <descrip type="key">Principia Mathematica</descrip>
-        <descrip type="source">A 档裁定（008 池裁定 2026-10-28）；学界通行译名</descrip>
+        <descrip type="source">A 档裁定（008 池裁定 2026-10-28）；学界通行译名；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并；Principia Mathematica 与 Principles of Mathematics 同名异书</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-10-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -91443,7 +91443,7 @@
       </conceptEntry>
       <conceptEntry id="t-857e9496785cc69c">
         <descrip type="key">probabilism</descrip>
-        <descrip type="source">学界惯例（伦理学与古希腊怀疑论）；审定库仅模糊噪声命中（凭证 2026-10-31）；2026-11-26 界面精确匹配复核：无“或然论”对口</descrip>
+        <descrip type="source">学界惯例（伦理学与古希腊怀疑论）；审定库仅模糊噪声命中（凭证 2026-10-31）；2026-11-26 界面精确匹配复核：无“或然论”对口；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -92490,7 +92490,7 @@
       </conceptEntry>
       <conceptEntry id="t-91b8d13678591e78">
         <descrip type="key">proportionality (double effect)</descrip>
-        <descrip type="source">与 proportionality (of blame) 限定键分立；天主教道德传统五维评估；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">与 proportionality (of blame) 限定键分立；天主教道德传统五维评估；凭证 2026-11-11；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -92959,7 +92959,7 @@
       </conceptEntry>
       <conceptEntry id="t-e3b96f84c9d632be">
         <descrip type="key">proximate cause</descrip>
-        <descrip type="source">学界惯例；经院与法哲学通行（与 remote cause 远因、ultimate cause 终极因对举）；凭证 2026-11-25</descrip>
+        <descrip type="source">学界惯例；经院与法哲学通行（与 remote cause 远因、ultimate cause 终极因对举）；凭证 2026-11-25；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -93127,7 +93127,7 @@
       </conceptEntry>
       <conceptEntry id="t-025d674c4e65f0dd">
         <descrip type="key">psuchê (ψυχή)</descrip>
-        <descrip type="source">学界惯例（古希腊哲学研究通行；与 soul“灵魂”同形分条留痕）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例（古希腊哲学研究通行；与 soul“灵魂”同形分条留痕）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -95181,7 +95181,7 @@
       </conceptEntry>
       <conceptEntry id="t-937e0d565f575210">
         <descrip type="key">qiyāsāt</descrip>
-        <descrip type="source">译名裁定（Mousavian &amp; Ardeshir 2018 语境）；撞形豁免 2026-11-21：阿拉伯语复数形（qiyās 的复数），与 syllogism 同形异语，不合并；FLAG 裁定 2026-11-21：按域分义：阿拉伯逻辑义 qiyāsāt＝三段论，教法义 qiyās＝类比推理（qiyās 行在册），不以单复数分义——本行保留逻辑义（维持现译）</descrip>
+        <descrip type="source">译名裁定（Mousavian &amp; Ardeshir 2018 语境）；撞形豁免 2026-11-21：阿拉伯语复数形（qiyās 的复数），与 syllogism 同形异语，不合并；FLAG 裁定 2026-11-21：按域分义：阿拉伯逻辑义 qiyāsāt＝三段论，教法义 qiyās＝类比推理（qiyās 行在册），不以单复数分义——本行保留逻辑义（维持现译）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -97047,7 +97047,7 @@
       </conceptEntry>
       <conceptEntry id="t-dcb74dd02fd455a5">
         <descrip type="key">reactive attitudes</descrip>
-        <descrip type="source">学界通行译名（责备伦理学文献）；凭证 2026-11-07</descrip>
+        <descrip type="source">学界通行译名（责备伦理学文献）；凭证 2026-11-07；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-07</descrip>
         <descrip type="owner">术语员</descrip>
@@ -97903,7 +97903,7 @@
       </conceptEntry>
       <conceptEntry id="t-0ebadd71053319aa">
         <descrip type="key">reduction sentences</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
+        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -98120,7 +98120,7 @@
       </conceptEntry>
       <conceptEntry id="t-a82295c095ab5598">
         <descrip type="key">reflexive awareness</descrip>
-        <descrip type="source">藏传佛教通译（rang rig）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">藏传佛教通译（rang rig）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -98936,7 +98936,7 @@
       </conceptEntry>
       <conceptEntry id="t-1ba14e3e90636858">
         <descrip type="key">reliable cognition</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
+        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -99760,7 +99760,7 @@
       </conceptEntry>
       <conceptEntry id="t-5aca6654d19d869b">
         <descrip type="key">resiliency</descrip>
-        <descrip type="source">学界惯例（Skyrms 概率哲学用语）；凭证 2026-11-08；撞形豁免 2026-11-21：elasticity 义（英语）与胜论 sthitisthāpaka 同形异语，不合并</descrip>
+        <descrip type="source">学界惯例（Skyrms 概率哲学用语）；凭证 2026-11-08；撞形豁免 2026-11-21：elasticity 义（英语）与胜论 sthitisthāpaka 同形异语，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -101783,7 +101783,7 @@
       </conceptEntry>
       <conceptEntry id="t-5df311be2ca5f06c">
         <descrip type="key">sabab</descrip>
-        <descrip type="source">首译（工具/材料义的原因；与 ʿilla 对举）；撞形豁免 2026-11-21：阿拉伯语 sabab 与 secondary causes 语境对应（偶因论），不合并</descrip>
+        <descrip type="source">首译（工具/材料义的原因；与 ʿilla 对举）；撞形豁免 2026-11-21：阿拉伯语 sabab 与 secondary causes 语境对应（偶因论），不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -101833,7 +101833,7 @@
       </conceptEntry>
       <conceptEntry id="t-3629d709f1f13396">
         <descrip type="key">śabda</descrip>
-        <descrip type="source">因明传统译名（testimony；亦作“圣言量”）；凭证 2026-11-10；正文取“证言”（testimony，全库通行），因明旧译“声量”备查（校 2026-11-11）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；FLAG 裁定 2026-11-21：认识论义证言（testimony）与 śabda／āgama＝声量 量论义分行，维持（维持现译）</descrip>
+        <descrip type="source">因明传统译名（testimony；亦作“圣言量”）；凭证 2026-11-10；正文取“证言”（testimony，全库通行），因明旧译“声量”备查（校 2026-11-11）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；FLAG 裁定 2026-11-21：认识论义证言（testimony）与 śabda／āgama＝声量 量论义分行，维持（维持现译）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -103199,7 +103199,7 @@
       </conceptEntry>
       <conceptEntry id="t-df0ad6e43880f09c">
         <descrip type="key">schema</descrip>
-        <descrip type="source">审定名词库（termonline-all·行为医学名词/心理学名词作“图式”，2026-11-06 审计凭证）；逻辑学通名同形；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">审定名词库（termonline-all·行为医学名词/心理学名词作“图式”，2026-11-06 审计凭证）；逻辑学通名同形；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -104782,7 +104782,7 @@
       </conceptEntry>
       <conceptEntry id="t-ec5a6b27a554827f">
         <descrip type="key">self-reliance</descrip>
-        <descrip type="source">Emerson 篇名 Self-Reliance 通行汉译“自立”（亦作“自助”），本条锁定“自立”；撞形豁免 2026-11-21：爱默生 self-reliance 与 standing-in-itself 同形异源，不合并</descrip>
+        <descrip type="source">Emerson 篇名 Self-Reliance 通行汉译“自立”（亦作“自助”），本条锁定“自立”；撞形豁免 2026-11-21：爱默生 self-reliance 与 standing-in-itself 同形异源，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -105178,7 +105178,7 @@
       </conceptEntry>
       <conceptEntry id="t-d971086bfe0c8ffa">
         <descrip type="key">sense experience</descrip>
-        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）</descrip>
+        <descrip type="source">学界通行（教科书级标准术语，specs/058 A 档直裁；审定库命中他义或形不完全一致，未采；凭证 2026-11-22）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-22</descrip>
         <descrip type="owner">术语员</descrip>
@@ -106186,7 +106186,7 @@
       </conceptEntry>
       <conceptEntry id="t-c293e0b43d8c93a2">
         <descrip type="key">shi (actuality)</descrip>
-        <descrip type="source">徐干名实论（actuality）</descrip>
+        <descrip type="source">徐干名实论（actuality）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -107449,7 +107449,7 @@
       </conceptEntry>
       <conceptEntry id="t-6c0056fadd6de135">
         <descrip type="key">skeptical hypothesis</descrip>
-        <descrip type="source">学界惯例；知识论通行；凭证 2026-11-08</descrip>
+        <descrip type="source">学界惯例；知识论通行；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -107837,7 +107837,7 @@
       </conceptEntry>
       <conceptEntry id="t-b6dc67be4c3b541d">
         <descrip type="key">social constructionism</descrip>
-        <descrip type="source">学界通行译名；凭证 2026-11-09；撞形豁免 2026-11-21：建构论与建构主义两派名称并存，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界通行译名；凭证 2026-11-09；撞形豁免 2026-11-21：建构论与建构主义两派名称并存，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -107873,7 +107873,7 @@
       </conceptEntry>
       <conceptEntry id="t-6901fad4a7c0e0ec">
         <descrip type="key">social contract</descrip>
-        <descrip type="source">学界惯例；政治哲学通行（理论名从词汇表既定形，2026-11-08 冲突归一）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界惯例；政治哲学通行（理论名从词汇表既定形，2026-11-08 冲突归一）；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -109843,7 +109843,7 @@
       </conceptEntry>
       <conceptEntry id="t-2606843d53edd8a6">
         <descrip type="key">spirits</descrip>
-        <descrip type="source">学界惯例；医史通行（盖伦：自然/生命/动物精气）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；医史通行（盖伦：自然/生命/动物精气）；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -109940,7 +109940,7 @@
       </conceptEntry>
       <conceptEntry id="t-4dfdff264f2c0274">
         <descrip type="key">spiritus naturalis / vitalis / animalis</descrip>
-        <descrip type="source">学界通行（盖伦三精气通译）；凭证 2026-11-08</descrip>
+        <descrip type="source">学界通行（盖伦三精气通译）；凭证 2026-11-08；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -110538,7 +110538,7 @@
       </conceptEntry>
       <conceptEntry id="t-8f33617e4a55350b">
         <descrip type="key">state (action ontology)</descrip>
-        <descrip type="source">本体论通行（与 event／process 对举）；凭证 2026-11-27（results/t217-review.md）</descrip>
+        <descrip type="source">本体论通行（与 event／process 对举）；凭证 2026-11-27（results/t217-review.md）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -111093,7 +111093,7 @@
       </conceptEntry>
       <conceptEntry id="t-a0356bed9952745c">
         <descrip type="key">strategy profile</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
+        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -111201,7 +111201,7 @@
       </conceptEntry>
       <conceptEntry id="t-c61312093f6fa85f">
         <descrip type="key">strict conditionals</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
+        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-23</descrip>
         <descrip type="owner">术语员</descrip>
@@ -113386,7 +113386,7 @@
       </conceptEntry>
       <conceptEntry id="t-0cf3b187ac469313">
         <descrip type="key">suspension of judgment</descrip>
-        <descrip type="source">学界通行（古代怀疑论）；旧键“suspending judgement”并入（2026-11-21 逐行研判；旧键首现：首现（imprecise-probabilities））</descrip>
+        <descrip type="source">学界通行（古代怀疑论）；旧键“suspending judgement”并入（2026-11-21 逐行研判；旧键首现：首现（imprecise-probabilities））；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -113827,7 +113827,7 @@
       </conceptEntry>
       <conceptEntry id="t-d968f10aaba2a311">
         <descrip type="key">syncategorematic word / syncategorema</descrip>
-        <descrip type="source">学界惯例；中世纪逻辑通行译法（与范畴词相对；复数 Syncategoreumata 作书名《助范畴词》）；凭证 2026-11-09；形近键 syncategorematic word 并入（2026-11-25；旧键首现 richard-sophister，译形“非范畴词”取语料多数）</descrip>
+        <descrip type="source">学界惯例；中世纪逻辑通行译法（与范畴词相对；复数 Syncategoreumata 作书名《助范畴词》）；凭证 2026-11-09；形近键 syncategorematic word 并入（2026-11-25；旧键首现 richard-sophister，译形“非范畴词”取语料多数）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-09</descrip>
         <descrip type="owner">术语员</descrip>
@@ -114023,7 +114023,7 @@
       </conceptEntry>
       <conceptEntry id="t-a23f3e1e3ab47f3a">
         <descrip type="key">synthesis</descrip>
-        <descrip type="source">学界惯例；康德研究通行（概念综合杂多）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">学界惯例；康德研究通行（概念综合杂多）；凭证 2026-11-10；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -115603,7 +115603,7 @@
       </conceptEntry>
       <conceptEntry id="t-d384fa60f6f347eb">
         <descrip type="key">Stromata</descrip>
-        <descrip type="source">中译节选（革利免《杂记》，收入《亚历山太学派选集》，朱信等译，基督教文艺出版社，1962 初版／1996 三版；2026-12-28 检索凭证：基督教文艺出版社书目）</descrip>
+        <descrip type="source">中译节选（革利免《杂记》，收入《亚历山太学派选集》，朱信等译，基督教文艺出版社，1962 初版／1996 三版；2026-12-28 检索凭证：基督教文艺出版社书目）；撞形豁免 2026-12-28：同著作异形（Stromateis／Stromata 为同一著作的希腊／拉丁题形），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -116581,7 +116581,7 @@
       </conceptEntry>
       <conceptEntry id="t-8f8c1719e599f19c">
         <descrip type="key">takhayyul / takhayyula</descrip>
-        <descrip type="source">译名裁定（faculty of imagination）</descrip>
+        <descrip type="source">译名裁定（faculty of imagination）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-08</descrip>
         <descrip type="owner">术语员</descrip>
@@ -117201,7 +117201,7 @@
       </conceptEntry>
       <conceptEntry id="t-0633700e14865d4d">
         <descrip type="key">tea ceremony</descrip>
-        <descrip type="source">学界惯例（日本文化研究通行译法“茶道”）；审定名词库（民族学与文化学名词 4.011，2025）作“茶道”，本行主形“茶道仪式”已含之并注（凭证 termonline-b12-2026-11-24.tsv）；主形改定：aesthetics-of-everyday 条目作“茶道”（22 处）；原“茶道仪式”0 处（2026-11-24 语料核对，凭证 works-batch33-2026-11-24.md）</descrip>
+        <descrip type="source">学界惯例（日本文化研究通行译法“茶道”）；审定名词库（民族学与文化学名词 4.011，2025）作“茶道”，本行主形“茶道仪式”已含之并注（凭证 termonline-b12-2026-11-24.tsv）；主形改定：aesthetics-of-everyday 条目作“茶道”（22 处）；原“茶道仪式”0 处（2026-11-24 语料核对，凭证 works-batch33-2026-11-24.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -117457,7 +117457,7 @@
       </conceptEntry>
       <conceptEntry id="t-db61cc93f21cbaeb">
         <descrip type="key">temporal / non-temporal Gestalt qualities</descrip>
-        <descrip type="source">厄棱费尔对格式塔质的两分（1890）；凭证 2026-11-13</descrip>
+        <descrip type="source">厄棱费尔对格式塔质的两分（1890）；凭证 2026-11-13；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-13</descrip>
         <descrip type="owner">术语员</descrip>
@@ -117879,7 +117879,7 @@
       </conceptEntry>
       <conceptEntry id="t-76cc35a7fe2ab329">
         <descrip type="key">test (dynamic semantics)</descrip>
-        <descrip type="source">程序语义借义（formula as test）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并</descrip>
+        <descrip type="source">程序语义借义（formula as test）；凭证 2026-11-12；撞形豁免 2026-11-21：同形异语／同概念异形，按条目语境区分，不合并；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-21</descrip>
         <descrip type="owner">术语员</descrip>
@@ -119522,7 +119522,7 @@
       </conceptEntry>
       <conceptEntry id="t-8ee428a7ce2cd4f2">
         <descrip type="key">theory-ladenness</descrip>
-        <descrip type="source">学界通行（科学哲学文献通行译名；语料 6 处一致，含“观察的理论负载”变体）（2026-11-24 联网／语料核对，凭证 pool-harvest-b5-2026-11-24.md）</descrip>
+        <descrip type="source">学界通行（科学哲学文献通行译名；语料 6 处一致，含“观察的理论负载”变体）（2026-11-24 联网／语料核对，凭证 pool-harvest-b5-2026-11-24.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-24</descrip>
         <descrip type="owner">术语员</descrip>
@@ -120321,7 +120321,7 @@
       </conceptEntry>
       <conceptEntry id="t-3c469e9d6c5875d3">
         <descrip type="key">token</descrip>
-        <descrip type="source">与 type（类型）对举；type 行已注“type-token 类型—殊例之分”；凭证 2026-11-27（results/t217-review.md）</descrip>
+        <descrip type="source">与 type（类型）对举；type 行已注“type-token 类型—殊例之分”；凭证 2026-11-27（results/t217-review.md）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-27</descrip>
         <descrip type="owner">术语员</descrip>
@@ -120333,7 +120333,7 @@
       </conceptEntry>
       <conceptEntry id="t-d5cc1108e175971a">
         <descrip type="key">Token / type</descrip>
-        <descrip type="source">知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库无对口条目（2026-11-25 界面精确匹配复核：未审定；原“审定库复核一致”表述作废）</descrip>
+        <descrip type="source">知网系 GB 标准库查证（termonline-standard 凭证 2026-10-28）：首屏无该键配对条目（命中均为模糊邻居，2026-11-26 复核）；审定库无对口条目（2026-11-25 界面精确匹配复核：未审定；原“审定库复核一致”表述作废）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-26</descrip>
         <descrip type="owner">术语员</descrip>
@@ -121930,7 +121930,7 @@
       </conceptEntry>
       <conceptEntry id="t-cc3a062a97bf2935">
         <descrip type="key">Truth</descrip>
-        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）</descrip>
+        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13）；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -122075,7 +122075,7 @@
       </conceptEntry>
       <conceptEntry id="t-5cf88dcd96ed58e8">
         <descrip type="key">truth value / truth values</descrip>
-        <descrip type="source">审定名词库（termonline-all·数学·数理逻辑；审定 truth value=真假值、truth=真值 并立，2026-11-08 浏览器通道凭证；主译从逻辑学通行形，审定自身真值表=truth-table 并存）；2026-11-09 合并同键变体（来源列并双 slug）；2026-11-13 重复行合并（旧键 `truth values`）</descrip>
+        <descrip type="source">审定名词库（termonline-all·数学·数理逻辑；审定 truth value=真假值、truth=真值 并立，2026-11-08 浏览器通道凭证；主译从逻辑学通行形，审定自身真值表=truth-table 并存）；2026-11-09 合并同键变体（来源列并双 slug）；2026-11-13 重复行合并（旧键 `truth values`）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-13</descrip>
         <descrip type="owner">术语员</descrip>
@@ -122343,7 +122343,7 @@
       </conceptEntry>
       <conceptEntry id="t-45ae91baf61d984d">
         <descrip type="key">Turing machines</descrip>
-        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）</descrip>
+        <descrip type="source">学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库一致（termonline-all 凭证 2026-11-13）；撞形豁免 2026-12-28：同概念异语／异名（音译意译、全称简称、跨语同指），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-13</descrip>
         <descrip type="owner">术语员</descrip>
@@ -123326,7 +123326,7 @@
       </conceptEntry>
       <conceptEntry id="t-2d5643df04afa063">
         <descrip type="key">tong yi</descrip>
-        <descrip type="source">SEP “Mohist Canons”／“Xunzi”（tongyi 同異＝same and different）＋2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">SEP “Mohist Canons”／“Xunzi”（tongyi 同異＝same and different）＋2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（吠檀多 bhedābheda“不一不异”／墨家“同异”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -125621,7 +125621,7 @@
       </conceptEntry>
       <conceptEntry id="t-b1ce3e40ce5cee7d">
         <descrip type="key">Upanishads</descrip>
-        <descrip type="source">中译本（《奥义书》，黄宝生译，商务印书馆，2012 年版／2022 年版／2024 年中外哲学典籍大全本；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）</descrip>
+        <descrip type="source">中译本（《奥义书》，黄宝生译，商务印书馆，2012 年版／2022 年版／2024 年中外哲学典籍大全本；2026-12-28 检索凭证：商务印书馆 cp.com.cn／北京大学医学图书馆馆藏）；撞形豁免 2026-12-28：同概念异形（Upaniṣad／Upanishads 单复数与转写异形，同指《奥义书》），按条目语境引用，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -126249,7 +126249,7 @@
       </conceptEntry>
       <conceptEntry id="t-c2b860acb1e4a070">
         <descrip type="key">velle / nolle / non-velle</descrip>
-        <descrip type="source">主会话直译收口 de6bb4b1；凭证 2026-11-04</descrip>
+        <descrip type="source">主会话直译收口 de6bb4b1；凭证 2026-11-04；撞形处置 2026-12-28：同形异义（跨概念或跨传统），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-04</descrip>
         <descrip type="owner">术语员</descrip>
@@ -130964,7 +130964,7 @@
       </conceptEntry>
       <conceptEntry id="t-5ea84ac9a20f89c0">
         <descrip type="key">yi (difference)</descrip>
-        <descrip type="source">SEP “Mohist Canons”／“Epistemology in Chinese Philosophy”（yi 異＝difference vs tong 同）＋2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异义</descrip>
+        <descrip type="source">SEP “Mohist Canons”／“Epistemology in Chinese Philosophy”（yi 異＝difference vs tong 同）＋2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（胜论 viśeṣa“异”／墨家 yi“异”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>
@@ -131790,7 +131790,7 @@
       </conceptEntry>
       <conceptEntry id="t-059929c6c4337a2c">
         <descrip type="key">zhenxin</descrip>
-        <descrip type="source">SEP “Chan Buddhism”／“Korean Philosophy”（zhenxin 眞心＝authentic heartmind/True Mind）＋2026-12-28 检索凭证；撞形豁免 2026-12-28：同形异语</descrip>
+        <descrip type="source">SEP “Chan Buddhism”／“Korean Philosophy”（zhenxin 眞心＝authentic heartmind/True Mind）＋2026-12-28 检索凭证；撞形处置 2026-12-28：同形异义（日语 magokoro“真心”／禅与韩国佛教 zhenxin“真心”），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-28</descrip>
         <descrip type="owner">术语员</descrip>

@@ -1,8 +1,8 @@
 //! D7 W3 收口双向核对——由 `specs/073-residual-consolidation/bin/d7_check.py` 迁移。
 //!
 //! 校验：
-//! 1. `results/d3-cases.md` 判例表 27 行 ↔ `results/d3-collisions.tsv` 27 行
-//!    （编号／撞形／出口逐行一致，两边撞形形态集合相等）；
+//! 1. `results/d3-cases.md` 判例表 265 行 ↔ `results/d3-collisions.tsv` 265 行
+//!    （中文译名主形口径 2026-12-28 重建；编号／撞形／出口逐行一致，两边撞形形态集合相等）；
 //! 2. 当前 `sep termbase relations --all --tsv` 的 ① 重名撞形组全部落在判例表形态集合内；
 //! 3. `pool-d1.tsv` 49 行、`d5-variants.tsv` 289 行、`d6-judgments.tsv` 334 行，
 //!    结论列（0-based 分别为 12／5／7）均非空。
@@ -15,7 +15,7 @@ use std::process::Command;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{SystemTime, UNIX_EPOCH};
 
-const D3_EXPECTED: usize = 27;
+const D3_EXPECTED: usize = 265;
 const D1_EXPECTED: usize = 49;
 const D5_EXPECTED: usize = 289;
 const D6_EXPECTED: usize = 334;
@@ -318,7 +318,7 @@ fn fixture_mismatched_case_tables_fail() {
     let short_d3 = d3.lines().take(d3.lines().count() - 1).collect::<Vec<_>>().join("\n") + "\n";
     let rep = check_snapshots(&short_d3, &cases, &d1, &d5, &d6);
     assert!(
-        rep.problems.iter().any(|p| p.contains("D3 清单应 27 行")),
+        rep.problems.iter().any(|p| p.contains("D3 清单应")),
         "应报告行数不符：{:?}",
         rep.problems
     );
@@ -398,13 +398,13 @@ fn real_repo_d7_closure() {
         "D7 核对 FAIL：\n- {}",
         rep.problems.join("\n- ")
     );
-    assert_eq!(rep.tab_rows, 27, "判例表应 27 行");
-    assert_eq!(rep.d3_rows, 27, "D3 清单应 27 行");
+    assert_eq!(rep.tab_rows, 265, "判例表应 265 行");
+    assert_eq!(rep.d3_rows, 265, "D3 清单应 265 行");
     assert_eq!(rep.d1_rows, 49, "D1 应 49 行");
     assert_eq!(rep.d5_rows, 289, "D5 应 289 行");
     assert_eq!(rep.d6_rows, 334, "D6 应 334 行");
-    // 当前 ① 25 组：27 组判例中 2 组残余并键已因并键消失（判例表允许多于当前）。
-    assert_eq!(rep.cur_forms.len(), 25, "当前 relations 撞形组应为 25 组");
+    // 2026-12-28 重建：中文译名主形口径 265 组与判例表 265 行一一对应。
+    assert_eq!(rep.cur_forms.len(), 265, "当前 relations 撞形组应为 265 组");
 }
 
 #[test]

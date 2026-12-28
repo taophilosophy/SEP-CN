@@ -1,4 +1,4 @@
-# 073 任务清单（勾选摘要，rev 102）
+# 073 任务清单（勾选摘要，rev 103）
 
 > 本文件只存勾选与计数，不复制任务正文；任务定义、验收与证据以 `ren-wu-shu-073.md` 为准；I 组执行面见 `i-az-sweep.md`；补遗分析见 `specs/076-073-supplement/`。
 > 状态词：待执行／部分／待裁／留项／完成。
@@ -274,7 +274,7 @@
 
 - [x] K1 全量审计 findings 清单：`sep-core` 全部源码与 CI 工作流、供应链配置、规则与机器事实源一致性；逐条可回源到 `file:line` 并定性（`CONFIRMED_DEFECT`／`ACCEPTED_RISK`／`FALSE_POSITIVE`／`FIXED`）——**完成（2026-12-28）**：多子代理 5 切片只读初审＋主代理合并校验；219 条（high 19／medium 116／low 84；CONFIRMED_DEFECT 206／ACCEPTED_RISK 8／FALSE_POSITIVE 5）；证据 `results/k1-findings.tsv`、`results/k1-report.md`
 - [x] K2 行覆盖升门：本地与 CI 均 ≥80%，再按 `specs/080` §4 连续两次 CI 绿后上调 `.github/workflows/rust.yml` 的 `--fail-under-lines`（现 70，2026-12-25 由 60 上调）——**完成**（2026-12-27）：本地 80.67%（71,202 行／未覆盖 13,760）、CI 80.48%（run `52114625350`／`52118648580` 两次连续绿），门限 70→80（证据 `results/k2-coverage.md`）
-- [ ] K3 剩余缺陷修复：K1 确认的功能、安全与原生工程缺陷逐处“修前红、修后绿”回归测试（含可触达 `panic`／`unwrap`、静默兜底、硬编码、路径穿越、SSRF、非原子写盘、资源无上限）——**进行中（2026-12-28 三批：FIXED 205／206〔high 19 全清／medium 114／low 72〕，新增 290 个回归测试；仅余 medium 1＝C-18 待裁；`results/k3-fixes.md`、`results/k3-b2/`、`results/k3-b3/`）**
+- [x] K3 剩余缺陷修复：K1 确认的功能、安全与原生工程缺陷逐处“修前红、修后绿”回归测试（含可触达 `panic`／`unwrap`、静默兜底、硬编码、路径穿越、SSRF、非原子写盘、资源无上限）——**完成（2026-12-28）**：三批 206／206 CONFIRMED_DEFECT 全部 FIXED（high 19 全清／medium 115／low 72；新增 291 个回归测试；`cargo test --locked` 1,651 通过）；C-18 按用户裁定“改义重建 D3/D7”：relations ① 改中文译名主形口径、265 组判例重建并落 TBX、D7 门禁同步（`results/d3-rebuild-2026-12-28.md`）；证据 `results/k3-fixes.md`、`results/k3-b2/`、`results/k3-b3/`
 
 ## 计数
 
@@ -294,8 +294,8 @@
 | H | 4 | 3 | 1 |
 | I | 35 | 4 | 31 |
 | Z | 8 | 0 | 8 |
-| K | 3 | 2 | 1 |
-| 合计（含 K） | 124 | 81 | 43 |
+| K | 3 | 3 | 0 |
+| 合计（含 K） | 124 | 82 | 42 |
 | J（083 并入执行；不计入执行单元） | 195 | 4 | 191 |
 
 > 2026-12-27 rev 85（用户裁定记账三项）：① **K 组入册**——085 移交时未动的三块（K1 审计 findings 清单、K2 覆盖率升 ≥80% 并升门、K3 缺陷修复）计入执行单元，合计 **124 单元／77 完成／47 剩余**（剩余 47＝A4.3 1＋E2／E4 2＋G2 1＋H1 1＋I 31＋K 3＋Z 8）；任务书 rev 39 增 §14。② **J 组计数校正**——4 条葡文已于 2026-12-25 完成（全段通读、349 条 issues 已并入 `ref-errata.tsv`）而清单未勾，未完成由 195 校正为 **191**，册分布改 41 册／187 条／53,518 段，083 `tasks.md` 同步补勾。③ 复核记录与执行记录落盘（`results/073-review-2026-12-26.md`、`execution-log/2026-12-27.md`）。
@@ -311,6 +311,7 @@
 > 2026-12-28 rev 95（E2 b6）：按 freq 降序第 341–410 条共 70 条：new 3（De l’Esprit、War and Peace、Muqaddimah）、existing 10、deferred 57；TBX 10,068→10,071；概念层 +3 行；`pool-l3.tsv` 计数 755／19,235／150；池 new 56,759→56,689（L3 19,730；queued 3,523）；`e2_l3`／`e5_pool` 与 `term_grade` 黄金期望同步；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b6.json`；计数不变（124／78／46）。
 > 2026-12-28 rev 96（复核补遗）：`results/073-review-2026-12-28.md` 独立复算 K2 与 E2 b1–b6（410 行，new 41／existing 60／deferred 309；TBX 10,071；池 new 56,689，L3 19,730；pool-l3 755／19,235／150），补齐 b1 Grundgesetze 行 `source_orig`／`source_lang` 记录缺口，并补记任务书 rev 41／`spec.md` rev 7／`e2-l3-report.md`／076 执行日志；计数不变（124／78／46）。
 > 2026-12-28 rev 97（E2 L3 收口）：余 755 条经 b7–b14 由多子代理只读切片初裁、主代理逐条复核并归并重复（尚书 4→1、双论 2→1、清净道论 2→1、论创世 2→1、实体与功能 2→1）：new 146／existing 87／deferred 522（去重后）；E2 累计 b1–b14：new 187／existing 147／deferred 831，1,165 条全部裁定；TBX 10,030→10,217（概念层 +188 行）；`pool-l3.tsv` in_catalog 0／deferred 19,757／registered 383；`term-pool.json` new 55,934（L3 18,975／queued 2,768）；E2 勾选完成，E 组 4／5，合计 **124 单元／79 完成／45 剩余**（剩余 45＝A4.3 1＋E4 1＋G2 1＋H1 1＋I 31＋K1／K3 2＋Z 8）；证据 `results/e2-l3-write-report.md`、`tasks/manifests/2026-12-28-e2-b7..b14.json`。
+> 2026-12-28 rev 103（K3 收口／C-18 重建）：用户裁定“改义重建 D3/D7”：relations ① 改中文译名主形口径（265 组），原 27 组原文形判例归档，新 D3 判例表 265 行（豁免 158／处置 106／改定 1），TBX `source_ref` 落规范句 249 次；`rules/03` 与 `d7_closure` 门禁同步；`cargo test --locked` 1,651 通过；K1 FIXED 206／206；K3 勾选完成，K 组 3／3，合计 **124 单元／82 完成／42 剩余**（剩余 42＝A4.3 1＋G2 1＋H1 1＋I 31＋Z 8）；证据 `results/d3-rebuild-2026-12-28.md`、`results/k3-fixes.md` §8。
 > 2026-12-28 rev 102（K3 第三批）：7 个文件所有权切片处理 low 69 条全部关闭（68 fixed＋B-08 already_fixed）；主代理收口 A-15／fetch_audit 黄金更新、D-30 fetch referenced_assets 改 parser、D-28 en_integrity 消费 PatchPool.errors、A-23 divergence 安全截断、A-25 同步、E-16／E-20／E-23 文档与 cargo-llvm-cov=0.9.4 登记；新增 90 个回归测试（三批 290；`cargo test --locked` 1,650 通过），fmt／clippy／deny 通过；`results/k1-findings.tsv` FIXED 205／CONFIRMED_DEFECT 1（C-18 待裁）；K3 仍未勾选，计数保持 **124 单元／81 完成／43 剩余**；归档 `results/k3-b3/`。
 > 2026-12-28 rev 101（K3 第二批）：7 个文件所有权切片处理 medium 104 条→103 fixed＋1 blocked（C-18 因 D7 判例表口径冲突回退待裁）；B-61／E-15／E-14 主代理跨文件收口；D-14 fetch/all、E-19 递归、B-16 夹具、E-04 markdownlint、E-12 allow-empty、B-29 scan_docs_checked、A-09 嵌套 mimosa 同轮完成；用户批准 B-63 manifest 回填（11,267 键，term-pool i1／i2 0；831 历史分类差异存档）、C-01 历史 384 事件复算（errata-apply 0，无需重开）、A-05 state/axis 迁移（12 份／5,729 句／1,254 判定保留／467 置 pending）；新增 144 个回归测试（两批 200；`cargo test --locked` 1,560 通过），fmt／clippy／deny 通过；`results/k1-findings.tsv` FIXED 136／CONFIRMED_DEFECT 70；K3 仍未勾选，计数保持 **124 单元／81 完成／43 剩余**；整合记录 `results/k3-b2/MAIN-NOTES.md`。
 > 2026-12-28 rev 100（K3 第一批）：用户批准至多 7 个子代理，按文件所有权互不重叠切片修复 33 条（high 19 全清／medium 11／low 3），新增 56 个回归测试；`cargo test --locked` 1,416 通过、fmt／clippy／deny 通过；本地 `sep check --all` 27／30（仅环境物红）；`results/k1-findings.tsv` 33 条转 FIXED，`results/k3-fixes.md` 落盘；K3 仍未勾选（余 173 条 CONFIRMED_DEFECT），计数保持 **124 单元／81 完成／43 剩余**。
