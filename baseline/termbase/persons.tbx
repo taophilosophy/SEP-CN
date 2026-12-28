@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 人名表（zh/ren-ming-biao.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=4935; keys_unique=4935; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
+    <encodingDesc><p>entries=4952; keys_unique=4952; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
     <descrip type="profile">sep-cn/person</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -5274,6 +5274,21 @@
         <descrip type="life">1098–1131</descrip>
         <langSec xml:lang="und"><termSec><term>ʿAyn al-Quḍāt</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>艾因·古达特（哈马丹的艾因·古达特；亦作“艾因·库扎特”）</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-817992f65a24c2b0">
+        <descrip type="key">Alexander Crum Brown</descrip>
+        <descrip type="source">原文 en/c/chemistry.md:208 明载生卒</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">4949</descrip>
+        <descrip type="firstOccurrence">chemistry</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">1838–1932</descrip>
+        <langSec xml:lang="en"><termSec><term>Alexander Crum Brown</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>亚历山大·克鲁姆·布朗</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-cda939cc204f981b">
         <descrip type="key">Baars, Bernard J.</descrip>
@@ -11671,6 +11686,21 @@
         <langSec xml:lang="en"><termSec><term>Byron, Lord</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>拜伦</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="p-ca3825a102a60a46">
+        <descrip type="key">Bertrando Spaventa</descrip>
+        <descrip type="source">学界通行汉译；意大利黑格尔主义代表</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">4944</descrip>
+        <descrip type="firstOccurrence">croce</descrip>
+        <descrip type="nationality">意大利</descrip>
+        <descrip type="life">1817–1883</descrip>
+        <langSec xml:lang="en"><termSec><term>Bertrando Spaventa</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>贝尔特拉多·斯帕文塔</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="p-d45781a726eca36b">
         <descrip type="key">C. G. Ludovici (Carl Günther Ludovici)</descrip>
         <descrip type="subjectField">人名</descrip>
@@ -17333,6 +17363,21 @@
         <langSec xml:lang="und"><termSec><term>Czeżowski, Tadeusz</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Tadeusz Czeżowski（无通行汉名，保留英文原名）</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="p-60936fa2c91ac163">
+        <descrip type="key">Claudia Card</descrip>
+        <descrip type="source">检索 2026-12-29（威大纪念页）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">4951</descrip>
+        <descrip type="firstOccurrence">concept-evil</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">1940–2015</descrip>
+        <langSec xml:lang="en"><termSec><term>Claudia Card</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>克劳迪娅·卡德</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="p-35b505159953b7e7">
         <descrip type="key">D'Alembert, Jean le Rond</descrip>
         <descrip type="subjectField">人名</descrip>
@@ -21003,6 +21048,21 @@
         <langSec xml:lang="und"><termSec><term>d’Este, Bianca Maria</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>比安卡·玛丽亚·德斯特</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="p-76390fce2f8dfc0a">
+        <descrip type="key">David Vander Laan</descrip>
+        <descrip type="source">暂拟汉译；宗教认识论学者</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">4943</descrip>
+        <descrip type="firstOccurrence">concept-evil</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">—</descrip>
+        <langSec xml:lang="en"><termSec><term>David Vander Laan</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>戴维·范德兰</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="p-ba31112783ba9fd6">
         <descrip type="key">E. J. Lowe</descrip>
         <descrip type="subjectField">人名</descrip>
@@ -23023,6 +23083,21 @@
         <descrip type="firstOccurrence">god-necessary-being</descrip>
         <langSec xml:lang="en"><termSec><term>Ezra</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>以斯拉</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-e0f88ac42d404d9b">
+        <descrip type="key">Erich Fromm</descrip>
+        <descrip type="source">学界通行汉译（《爱的艺术》《逃避自由》通行）；籍属/生卒检索 2026-12-29</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">4936</descrip>
+        <descrip type="firstOccurrence">critical-theory</descrip>
+        <descrip type="nationality">德国／美国</descrip>
+        <descrip type="life">1900–1980</descrip>
+        <langSec xml:lang="en"><termSec><term>Erich Fromm</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>埃里希·弗洛姆</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-8e5b83aa8cabedfb">
         <descrip type="key">F.A. Hayek</descrip>
@@ -30182,6 +30257,21 @@
         <descrip type="life">1364–1432</descrip>
         <langSec xml:lang="und"><termSec><term>Gyeltsapjé</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>贾曹杰·达玛仁钦</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-5b82515c314f3f0a">
+        <descrip type="key">Grant Lamond</descrip>
+        <descrip type="source">暂拟汉译，生卒未详；牛津法哲学家</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">4940</descrip>
+        <descrip type="firstOccurrence">coercion</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">—</descrip>
+        <langSec xml:lang="en"><termSec><term>Grant Lamond</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>格兰特·拉蒙德</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-e87aa729a6dd4557">
         <descrip type="key">Haakonssen, Knud</descrip>
@@ -39646,6 +39736,21 @@
         <descrip type="life">1846–1912</descrip>
         <langSec xml:lang="und"><termSec><term>’Jam mgon ’Ju Mi pham</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>蒋贡·米滂·嘉措</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-46f2f6dfb3ae8a56">
+        <descrip type="key">John Gray</descrip>
+        <descrip type="source">学界通行汉译（《自由主义的两张面孔》通行）；检索 2026-12-29</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">J</descrip>
+        <descrip type="order">4941</descrip>
+        <descrip type="firstOccurrence">croce</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">1948–</descrip>
+        <langSec xml:lang="en"><termSec><term>John Gray</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>约翰·格雷</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-8f5d22d73291d469">
         <descrip type="key">K. Ladin</descrip>
@@ -53927,6 +54032,21 @@
         <langSec xml:lang="en"><termSec><term>Myhill, John</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Myhill（现代学者，保留英文）</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="p-5be96dcd71340732">
+        <descrip type="key">Maria Rosa Dalla Costa</descrip>
+        <descrip type="source">学界通行汉译；自治主义女性主义代表</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">4947</descrip>
+        <descrip type="firstOccurrence">cognitive-disability</descrip>
+        <descrip type="nationality">意大利</descrip>
+        <descrip type="life">1943–</descrip>
+        <langSec xml:lang="en"><termSec><term>Maria Rosa Dalla Costa</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>玛丽亚罗莎·达拉·科斯塔</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="p-35221b3d11ecdae1">
         <descrip type="key">N. David Mermin</descrip>
         <descrip type="subjectField">人名</descrip>
@@ -61546,6 +61666,51 @@
         <langSec xml:lang="en"><termSec><term>Pythodorus</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>皮托多鲁斯</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="p-2cca733a91a81da9">
+        <descrip type="key">Peter Vanderschraaf</descrip>
+        <descrip type="source">暂拟汉译，待回源；首见 convention:43</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">4937</descrip>
+        <descrip type="firstOccurrence">convention</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">fl. 1990年代–2020年代</descrip>
+        <langSec xml:lang="en"><termSec><term>Peter Vanderschraaf</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>彼得·范德施拉夫</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-75b84df83faeeae0">
+        <descrip type="key">Philipp von Platz</descrip>
+        <descrip type="source">暂拟汉译；当代学者</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">4946</descrip>
+        <descrip type="firstOccurrence">conscience</descrip>
+        <descrip type="nationality">德国</descrip>
+        <descrip type="life">—</descrip>
+        <langSec xml:lang="en"><termSec><term>Philipp von Platz</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>菲利普·冯·普拉茨</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-7b09987d3de0943d">
+        <descrip type="key">Peter A. French</descrip>
+        <descrip type="source">检索 2026-12-29（ASU 页面）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">4950</descrip>
+        <descrip type="firstOccurrence">collective-responsibility</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">1942–</descrip>
+        <langSec xml:lang="en"><termSec><term>Peter A. French</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>彼得·弗伦奇</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="p-bf47ee87b951f7cd">
         <descrip type="key">Qāḍī Abū Naṣr</descrip>
         <descrip type="subjectField">人名</descrip>
@@ -65436,6 +65601,21 @@
         <descrip type="life">1900–1976</descrip>
         <langSec xml:lang="en"><termSec><term>Ryle, Gilbert</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>吉尔伯特·赖尔</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-b7821e5b283c0e48">
+        <descrip type="key">Rahel Jaeggi</descrip>
+        <descrip type="source">学界通行汉译（批判理论第三代代表）；籍属/生卒检索 2026-12-29（HU Berlin 主页／Wikipedia）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">4935</descrip>
+        <descrip type="firstOccurrence">cassirer</descrip>
+        <descrip type="nationality">瑞士／德国</descrip>
+        <descrip type="life">1967–</descrip>
+        <langSec xml:lang="en"><termSec><term>Rahel Jaeggi</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>拉埃尔·耶吉</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-925466752719b9be">
         <descrip type="key">Sa'id al-Andalusi</descrip>
@@ -72788,6 +72968,66 @@
         <descrip type="life">1904–1987</descrip>
         <langSec xml:lang="und"><termSec><term>Słupecki, Jerzy</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>Jerzy Słupecki（无通行汉名，保留英文原名）</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-ef1f61a8eaba1226">
+        <descrip type="key">Stephen Langton</descrip>
+        <descrip type="source">学界通行汉译；坎特伯雷大主教、良心学说史关键人物；b2 已判 person_line</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">4938</descrip>
+        <descrip type="firstOccurrence">conscience-medieval</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">约1150–1228</descrip>
+        <langSec xml:lang="en"><termSec><term>Stephen Langton</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>斯蒂芬·兰顿</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-899f04f28ae21f0b">
+        <descrip type="key">Stevan Harnad</descrip>
+        <descrip type="source">学界通行汉译；认知科学与开放获取运动代表；检索 2026-12-29</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">4939</descrip>
+        <descrip type="firstOccurrence">chinese-room</descrip>
+        <descrip type="nationality">加拿大</descrip>
+        <descrip type="life">1940–</descrip>
+        <langSec xml:lang="en"><termSec><term>Stevan Harnad</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>斯特凡·哈尔纳德</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-eefd481676241acd">
+        <descrip type="key">Silvio Spaventa</descrip>
+        <descrip type="source">学界通行汉译；意大利政治家、Bertrando 之兄</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">4945</descrip>
+        <descrip type="firstOccurrence">croce</descrip>
+        <descrip type="nationality">意大利</descrip>
+        <descrip type="life">1822–1893</descrip>
+        <langSec xml:lang="en"><termSec><term>Silvio Spaventa</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>西尔维奥·斯帕文塔</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-d7373baba3b816fc">
+        <descrip type="key">Stephen Wolfram</descrip>
+        <descrip type="source">检索 2026-12-29（果壳网专访与 stephenwolfram.com 年表：1959-08-29 生于伦敦）</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">4948</descrip>
+        <descrip type="firstOccurrence">cellular-automata</descrip>
+        <descrip type="nationality">英国／美国</descrip>
+        <descrip type="life">1959–</descrip>
+        <langSec xml:lang="en"><termSec><term>Stephen Wolfram</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>斯蒂芬·沃尔夫勒姆</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-5c5b50faf9a06b4c">
         <descrip type="key">Ṭabāṭabāʾī</descrip>
@@ -81189,6 +81429,21 @@
         <descrip type="life">1903–1979</descrip>
         <langSec xml:lang="en"><termSec><term>Wynn-Williams, C. E.</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>C. E. 温-威廉斯</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-32e3b7ecb62394f8">
+        <descrip type="key">William Morris</descrip>
+        <descrip type="source">学界通行汉译；工艺美术运动与社会主义者</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">W</descrip>
+        <descrip type="order">4942</descrip>
+        <descrip type="firstOccurrence">croce</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">1834–1896</descrip>
+        <langSec xml:lang="en"><termSec><term>William Morris</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>威廉·莫里斯</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-1717ac0a78c1b1e2">
         <descrip type="key">Xenocrates</descrip>

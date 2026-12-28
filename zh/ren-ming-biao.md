@@ -322,6 +322,7 @@
 | ʿAbd al-Jabbār | عبد الجبار | 阿卜杜·贾巴尔（穆尔太齐赖派） | 波斯（阿萨达巴德）／穆阿塔齐拉 | 935–1025 | 语料回收（arabic-islamic-*） | A 档裁定（008 池裁定 2026-10-28）；学界通行译名 | 2026-10-28 |
 | ʿAbd al-Laṭīf al-Baghdādī | عبداللطيف البغدادي；Abd al-Latif（简形） | 阿卜杜勒·拉蒂夫·巴格达迪 | 巴格达／伊斯兰哲学 | 1162–1231 | theology-aristotle；语料回收（全目录） | 学界惯例（12–13 世纪巴格达学者）；凭证 2026-11-08；籍属/生卒联网查证：Wikidata Q307277（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；合并：原“Abd al-Latif（首现 语料回收（全目录），词汇表并网迁入）”与本人同指，生卒同为 1162–1231；简形入别名（2026-11-22 查，凭证 arabic-batch2-2026-11-22.tsv） | 2026-11-22 |
 | ʿAyn al-Quḍāt | — | 艾因·古达特（哈马丹的艾因·古达特；亦作“艾因·库扎特”） | 波斯／伊斯兰神秘主义 | 1098–1131 | al-qudat；语料回收（arabic-islamic-mysticism） | 学界惯例（SUMMARY 定名沿用；波斯苏菲哲学家）；2026-11-08 重复行合并：正形从 SUMMARY 题名“艾因·古达特”，旧行“艾因·库扎特”并此；籍属/生卒联网查证：Wikidata Q4115024（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
+| Alexander Crum Brown | — | 亚历山大·克鲁姆·布朗 | 英国 | 1838–1932 | chemistry | 原文 en/c/chemistry.md:208 明载生卒 | 2026-12-29 |
 
 ## B
 
@@ -707,6 +708,7 @@
 | Butler, Joseph / Joseph Butler | Bishop Joseph Butler | 约瑟夫·巴特勒 | 英国／神学 | 1692–1752 | bradley-moral；leibniz-ethics | 学界通行汉译（英国道德哲学家）；凭证 2026-11-08；2026-11-13 重复行合并（旧键 `Joseph Butler`）；籍属/生卒联网查证：GND 规范标目 gnd 118518119（2026-11-14 查，凭证 verify-2026-11-14-gnd-d.tsv）；别名“Bishop Joseph Butler”为 058 语料形，与前项同一人（2026-11-24 核对，凭证 people-alias-2026-11-24-b11.tsv）；主教头衔形 | 2026-11-14 |
 | Butterfield, Herbert | — | 赫伯特·巴特菲尔德 | 英国 | 1900–1979 | oakeshott | 学界通行汉译（《历史的辉格解释》中译本）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118675079（2026-11-14 查，凭证 verify-2026-11-14-gnd-d.tsv） | 2026-11-14 |
 | Byron, Lord | — | 拜伦 | 英国／文学 | 1788–1824 | environmental-aesthetics | 千年通行（拜伦勋爵）；籍属/生卒联网查证：GND 规范标目 gnd 118518208（2026-11-14 查，凭证 verify-2026-11-14-gnd-d.tsv） | 2026-11-14 |
+| Bertrando Spaventa | — | 贝尔特拉多·斯帕文塔 | 意大利 | 1817–1883 | croce | 学界通行汉译；意大利黑格尔主义代表 | 2026-12-29 |
 
 ## C
 
@@ -1048,6 +1050,7 @@
 | Curti, (Cardinal) | — | 库尔蒂枢机 | — | — | autrecourt | 音译（审判法官，埃利亚的彼得·库尔蒂枢机） | 2026-11-06 |
 | Cuvier, Georges | — | 居维叶 | 法国／博物学 | 1769–1832 | origin-descent | 学界通行汉译（《化石骨骼研究》作者）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118677578（2026-11-14 查，凭证 verify-2026-11-14-gnd-f.tsv）；籍属/生卒联网查证：SEP 原文 en/evolution-before-darwin:1397（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Czeżowski, Tadeusz | — | Tadeusz Czeżowski（无通行汉名，保留英文原名） | 波兰 | 1889–1981 | lvov-warsaw | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 124696406（2026-11-14 查，凭证 verify-2026-11-14-gnd-f.tsv） | 2026-11-14 |
+| Claudia Card | — | 克劳迪娅·卡德 | 美国 | 1940–2015 | concept-evil | 检索 2026-12-29（威大纪念页） | 2026-12-29 |
 
 ## D
 
@@ -1270,6 +1273,7 @@
 | Dworkin, Ronald / Ronald Dworkin | — | 罗纳德·德沃金 | 美国 | 1931–2013 | hegel-social-political；justice-healthcareaccess | 学界通行汉译；2026-11-13 重复行合并（旧键 `Ronald Dworkin`）；籍属/生卒联网查证：Wikidata Q319803（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | d’Entrèves, Alessandro Passerin | — | 亚历山德罗·帕塞林·登特列夫 | 意大利／法哲学家 | 1902–1985 | grotius | 学界通行汉译（《自然法》作者，中译本作“登特列夫”）；凭证 2026-11-12 | 2026-11-12 |
 | d’Este, Bianca Maria | — | 比安卡·玛丽亚·德斯特 | — | — | gianfrancesco-pico | 音译（传主之母） | 2026-11-09 |
+| David Vander Laan | — | 戴维·范德兰 | 美国 | — | concept-evil | 暂拟汉译；宗教认识论学者 | 2026-12-29 |
 
 ## E
 
@@ -1395,6 +1399,7 @@
 | Ewens, Warren John | — | 沃伦·约翰·尤文斯 | 澳大利亚／美国 | 1932– | ecological-genetics | 学界通行汉译（群体遗传学家，W. Ewens）；凭证 2026-11-10 | 2026-11-10 |
 | Exner, Franz | — | 弗朗茨·埃克斯纳 | 奥地利 | 1846–1910 | ehrenfels | 学界通行音译（维也纳心理学家）；凭证 2026-11-13 | 2026-11-13 |
 | Ezra | — | 以斯拉 | — | — | god-necessary-being | 《圣经》和合本通行译名（《尼希米记》9:6 引文） | 2026-11-09 |
+| Erich Fromm | — | 埃里希·弗洛姆 | 德国／美国 | 1900–1980 | critical-theory | 学界通行汉译（《爱的艺术》《逃避自由》通行）；籍属/生卒检索 2026-12-29 | 2026-12-29 |
 
 ## F
 
@@ -1831,6 +1836,7 @@
 | Gyekye, Kwame | — | 夸梅·吉耶凯 | 加纳 | 1939–2019 | african-ethics | 学界通行音译（本词条作者）；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1194847978（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Gyeltsapjé | — | 贾曹杰·达玛仁钦 | 西藏（后藏） | 1364–1432 | epistemology-language-tibetan | 佛学界通行（rGyal tshab rje）。生卒/籍属查证 2026-11-22：Treasury of Lives 与 Encyclopedia of Buddhism 作 1364–1432，生于卫藏（Tsang），宗喀巴弟子、首任甘丹赤巴 | 2026-11-22 |
 | Gautama(正理) | गौतम | 乔答摩（正理） | 古印度／正理派 | 约 2 世纪 | jaina-philosophy | 梵音自拟（《逻辑经》作者；与悉达多·乔达摩、因陀罗菩提·乔答摩分立） | 2026-12-05 |
+| Grant Lamond | — | 格兰特·拉蒙德 | 英国 | — | coercion | 暂拟汉译，生卒未详；牛津法哲学家 | 2026-12-29 |
 
 ## H
 
@@ -2406,6 +2412,7 @@
 | Jutla, Charanjit S. | — | Charanjit S. Jutla（无通行汉名，保留英文原名） | — | — | logic-dynamic | 无通行汉名，保留英文原名；凭证 2026-11-10 | 2026-11-09 |
 | Juzhi | — | 俱胝 | — | — | buddhism-chan | 佛学界通行汉译（俱胝和尚，一指禅） | 2026-11-05 |
 | ’Jam mgon ’Ju Mi pham | — | 蒋贡·米滂·嘉措 | 康区／藏传宁玛 | 1846–1912 | srigupta | 藏传通行音译（亦作麦彭）；源文 mgya mtsho 为 rgya mtsho 误植，译名从正字 | 2026-11-13 |
+| John Gray | — | 约翰·格雷 | 英国 | 1948– | croce | 学界通行汉译（《自由主义的两张面孔》通行）；检索 2026-12-29 | 2026-12-29 |
 
 ## K
 
@@ -3268,6 +3275,7 @@
 | Muyskens, James L. | — | 詹姆斯·缪斯肯斯 | — | 1942– | faith | 音译（《希望的充足性》作者）；凭证 2026-11-11；籍属/生卒联网查证：Wikidata Q113730084（2026-11-21 查，凭证 verify-2026-11-20-people.tsv）；籍属/生卒联网佐证：GND 标目 1147178615（Muyskens, James L.）（2026-11-22 查，凭证 gnd-verdict-2026-11-22.tsv）；籍属/生卒终态：GND 无 country 或日期（[19XX] 残码）、来源页无载（2026-11-26 查）；按 ADR-0091 留空为终态；缺项收口 2026-11-26 | 2026-11-26 |
 | Myers, David N. | — | 戴维·迈尔斯 | 美国 | 1960– | scholem | 构词直译（犹太史学史）；凭证 2026-11-08 | 2026-11-08 |
 | Myhill, John | — | Myhill（现代学者，保留英文） | 美国 | 1928– | intuitionism | ADR-0022：无通行汉名者保留英文（构造集合论）；凭证 2026-11-10 | 2026-11-10 |
+| Maria Rosa Dalla Costa | — | 玛丽亚罗莎·达拉·科斯塔 | 意大利 | 1943– | cognitive-disability | 学界通行汉译；自治主义女性主义代表 | 2026-12-29 |
 
 ## N
 
@@ -3736,6 +3744,9 @@
 | Pyrrho | — | 皮浪 | 古希腊（埃利斯） | 约前360–前270 | timon-phlius | 学界通行汉译（伊利斯人，古希腊怀疑论开创者）；SUMMARY 定名；凭证 2026-11-07；籍属/生卒联网查证：Wikidata Q192313（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Pythagoras | — | 毕达哥拉斯 | 古希腊（萨莫斯） | 约前570–前495 | alcmaeon | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29）；籍属/生卒联网查证：Wikidata Q10261（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Pythodorus | — | 皮托多鲁斯 | 希腊／雅典政要，对话人物 | — | zeno-elea | 学界惯例音译（《巴门尼德篇》对话人物、柏拉图报告来源）；凭证 2026-11-09 | 2026-11-09 |
+| Peter Vanderschraaf | — | 彼得·范德施拉夫 | 美国 | fl. 1990年代–2020年代 | convention | 暂拟汉译，待回源；首见 convention:43 | 2026-12-29 |
+| Philipp von Platz | — | 菲利普·冯·普拉茨 | 德国 | — | conscience | 暂拟汉译；当代学者 | 2026-12-29 |
+| Peter A. French | — | 彼得·弗伦奇 | 美国 | 1942– | collective-responsibility | 检索 2026-12-29（ASU 页面） | 2026-12-29 |
 
 ## Q
 
@@ -3977,6 +3988,7 @@
 | Rutherforth, Thomas | — | 托马斯·拉瑟福思 | 英国 | 1712–1771 | cockburn | 学界惯例（剑桥神学家与道德哲学家，音译转写；无通行汉名）；凭证 2026-11-07；籍属/生卒联网查证：Wikidata Q7793697（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Ryan, Todd | — | 托德·瑞安 | 美国 | 1967– | bayle | 学界通行音译（培尔笛卡尔主义研究）；籍属/生卒联网查证：GND 规范标目 gnd 140053263（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Ryle, Gilbert | — | 吉尔伯特·赖尔 | 英国 | 1900–1976 | behaviorism | 学界通行汉译（《心的概念》作者）；籍属/生卒联网查证：GND 规范标目 gnd 118793845（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
+| Rahel Jaeggi | — | 拉埃尔·耶吉 | 瑞士／德国 | 1967– | cassirer | 学界通行汉译（批判理论第三代代表）；籍属/生卒检索 2026-12-29（HU Berlin 主页／Wikipedia） | 2026-12-29 |
 
 ## S
 
@@ -4419,6 +4431,10 @@
 | Sztejnbarg, Dina | — | Dina Sztejnbarg（无通行汉名，保留英文原名） | 波兰 | 1901–1997 | lvov-warsaw | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：Wikidata Q11719826（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Słupecki, Jerzy | — | Jerzy Słupecki（无通行汉名，保留英文原名） | 波兰 | 1904–1987 | lvov-warsaw | 无通行汉名，保留英文原名；凭证 2026-11-09；籍属/生卒联网查证：GND 规范标目 gnd 1067943757（2026-11-20 查，凭证 verify-2026-11-20-gnd-a.tsv） | 2026-11-20 |
 | Samantabhadra(耆那) | समन्तभद्र | 萨曼塔巴德拉 | 印度（耆那教） | 530–590 | jayaraasi | 梵音自拟；与佛教“普贤”别，故不取普贤；生卒据 SEP 原文 en/jaina-philosophy 括注：原文括注 530–590 CE（Digambara 作者）（2026-11-22 回读，凭证 en-harvest-2026-11-22.tsv）。籍属查证 2026-11-22：耆那教论师 | 2026-12-05 |
+| Stephen Langton | — | 斯蒂芬·兰顿 | 英国 | 约1150–1228 | conscience-medieval | 学界通行汉译；坎特伯雷大主教、良心学说史关键人物；b2 已判 person_line | 2026-12-29 |
+| Stevan Harnad | — | 斯特凡·哈尔纳德 | 加拿大 | 1940– | chinese-room | 学界通行汉译；认知科学与开放获取运动代表；检索 2026-12-29 | 2026-12-29 |
+| Silvio Spaventa | — | 西尔维奥·斯帕文塔 | 意大利 | 1822–1893 | croce | 学界通行汉译；意大利政治家、Bertrando 之兄 | 2026-12-29 |
+| Stephen Wolfram | — | 斯蒂芬·沃尔夫勒姆 | 英国／美国 | 1959– | cellular-automata | 检索 2026-12-29（果壳网专访与 stephenwolfram.com 年表：1959-08-29 生于伦敦） | 2026-12-29 |
 
 ## T
 
@@ -4939,6 +4955,7 @@
 | Wundt, Wilhelm / Wilhelm Wundt | — | 威廉·冯特 | 德国 | 1832–1920 | 语料回收（全目录）；bodily-awareness | 学界千年通行汉译（实验心理学创始人）；凭证 2026-11-07；2026-11-13 重复行合并（旧键 `Wilhelm Wundt`）；籍属/生卒联网查证：GND 规范标目 gnd 11863562X（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Wynn, Karen | — | 卡伦·温 | 美国 | 1962– | innateness-cognition | 音译（婴儿数认知）；凭证 2026-11-12；籍属/生卒联网查证：Wikidata Q3812977（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Wynn-Williams, C. E. | — | C. E. 温-威廉斯 | 英国 | 1903–1979 | computing-history | 学界通行音译（剑桥卡文迪什实验室闸流管计数器设计者）；凭证 2026-11-10 | 2026-11-09 |
+| William Morris | — | 威廉·莫里斯 | 英国 | 1834–1896 | croce | 学界通行汉译；工艺美术运动与社会主义者 | 2026-12-29 |
 
 ## X
 
