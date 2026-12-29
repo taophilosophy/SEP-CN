@@ -14525,8 +14525,8 @@
         <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
         <descrip type="definition">作为理论体系公理基础、不待他律推出的定律</descrip>
         <descrip type="source">科学哲学通行译“基本定律”（basic law）；检索 2026-12-29 确认；首见 carnap；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">B</descrip>
@@ -29459,8 +29459,8 @@
         <descrip type="definition">位于地球大气层之外、按力学规律运行的自然物体，如恒星与行星</descrip>
         <descrip type="relatedConcept">上位：natural philosophy；关联：celestial spheres；关联：celestial mechanics</descrip>
         <descrip type="source">概念可立且译形有库内既有用例：文艺复兴自然哲学以天体为有感知的宇宙构件（原文 some entities such as celestial bodies and light possess a sense）；译“天体”，“天体”在库内 zh/e/environmental-aesthetics.md、zh/n/newton-principia.md 等篇同用；首见 campanella.md:31；凭据类型：原文语境核＋库内译形核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">C</descrip>
@@ -29489,8 +29489,8 @@
         <descrip type="subjectField">形而上学与认识论.语言哲学</descrip>
         <descrip type="definition">说话者借话语使听者识别其意图的意图</descrip>
         <descrip type="source">语用学通行译“交际意图”（communicative intention，格莱斯）；检索 2026-12-29 确认；首见 chinese-logic-language；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">C</descrip>
@@ -45619,8 +45619,8 @@
         <descrip type="subjectField">形而上学与认识论.认识论</descrip>
         <descrip type="definition">由经验观察与实验所支撑的知识</descrip>
         <descrip type="source">认识论通行术语，指由感觉经验获得或由经验所证成的知识，与先验知识对举；核证 2026-12-29（库内 a priori knowledge＝先天知识、sense experience＝感觉经验 同族；中文哲学文献通行“经验知识”）；首见 carnap.md:27；凭据类型：在册比对核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">E</descrip>
@@ -50086,8 +50086,8 @@
         <descrip type="subjectField">价值理论.政治与社会哲学</descrip>
         <descrip type="definition">在机会分配上要求实质平等而非仅形式开放的原则</descrip>
         <descrip type="source">政治哲学通行译“公平的平等”（fair equality of opportunity 之核心语，罗尔斯）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">F</descrip>
@@ -73512,8 +73512,8 @@
         <descrip type="subjectField">价值理论.法哲学</descrip>
         <descrip type="definition">由国家强制力保障、规定权利义务的规范</descrip>
         <descrip type="source">法哲学通行译“法律规范”（legal norm）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">L</descrip>
@@ -83264,8 +83264,8 @@
         <descrip type="definition">用以归属信念、知道、意愿等状态与能力的语汇，其逻辑地位属行为倾向而非内在实体</descrip>
         <descrip type="relatedConcept">上位：concept；关联：mind</descrip>
         <descrip type="source">概念可立且译形经核证：赵东阁《从形而上学实体到语言分析：赖尔对身心二元论的哲学重估》（《哲学进展》2026 年第 15 卷第 5 期，218–223 页）通篇作“心理概念”；刘建荣译赖尔《心的概念》（上海译文出版社，1988）；原文 mental concepts 指赖尔所析 believing／knowing 等概念；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29）</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">M</descrip>
@@ -141699,8 +141699,8 @@
         <descrip type="subjectField">价值理论.政治与社会哲学</descrip>
         <descrip type="definition">以保障公民基本福利为职责、介入再分配的国家形态</descrip>
         <descrip type="source">政治哲学通行译“福利国家”（welfare state）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">deprecated</descrip>
-        <descrip type="date">2026-12-29</descrip>
+        <descrip type="status">isolate</descrip>
+        <descrip type="date">2026-12-30</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">W</descrip>

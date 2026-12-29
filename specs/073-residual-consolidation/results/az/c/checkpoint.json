@@ -568,11 +568,11 @@
     "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
     "adjudication": "results/az/c/adjudication-b21.tsv"
   },
-  "registered_total": 1022,
-  "registered_total_scope": "全波累计 registered 出口且键或别名实存于 terms.tbx（b3 322＋b4 238＋b5 38＋b6 19＋b7 净 182＋b8 净 21＋历史批 192＋pilot/b2 等，按逐件去重后计 1,022）；另 8 条 b7 超 cap 撤回者已 deprecated，不计入本字段",
+  "registered_total": 1009,
+  "registered_total_scope": "全波累计 registered 出口去重后仍实存于 terms.tbx 的键数（折叠键口径，实测 1,009，不可达 0）。2026-12-30 ADR-0144／0145：b7 跨片 cap 超限 13 条改判 deferred（其中在库 7 条置 isolate、未入库 6 条未进 TBX；campanella celestial bodies 误顺延已恢复 current），b7 registered 出口由 184 降为 171。",
   "concept_rows_scope": "baseline/term-concepts.md 数据行（排除表头、分隔行与非数据行）；2026-12-30 已清 22 条并键孤儿行与 1 条污染行",
   "counts_updated_at": "2026-12-30",
-  "counts_note": "2026-12-29 复核发现此前的 registered_total=791 与 concept_rows=791 为 b3 前后某中间时点的陈旧快照，口径不明且无法闭式复算（809／788／913 均对不上 791）；本轮按 i-az-sweep.md §11.2 先定口径（registered_total_scope）再填实测值。states 块的 registered=236 为 b3 前时点，勿与本字段混读。",
+  "counts_note": "2026-12-30 P0-4 后重算：registered_total 由 1,022 改 1,014（b7 的 8 条改判 deferred）；concept_rows 2,170（P1-1 清孤儿后实测）。此前 2026-12-29 复核发现的历史陈旧快照（791 等）已废止。",
   "sq_batches": {
     "sq1": {
       "slugs": [
@@ -836,17 +836,64 @@
     "next": "c 波余量 triage：池 18,467 条 new 未逐条标记，按 §10.1 补 triage 后方可宣告波闭合"
   },
   "tbx_status": {
-    "current": 11331,
-    "deprecated": 8,
-    "total": 11339
+    "current": 11332,
+    "isolate": 7,
+    "deprecated": 0,
+    "total": 11339,
+    "note": "2026-12-30 ADR-0144：b7 真超限且在库者 7 条置 isolate（已裁定、译法已定、暂不启用，渲染照常）；celestial bodies 误顺延已恢复 current。实测 status 标签计数。"
   },
   "b7_sweep": {
-    "registered_in_ledger": 185,
-    "withdrawn_over_cap": 8,
+    "registered_in_ledger": 171,
+    "cap_deferred": 13,
     "merged_into_existing": 77,
-    "net_active_after_merge": 108,
+    "net_active_after_merge": 94,
     "adjudicated_rows": 1400,
-    "note": "2026-12-30 复核：185 条 registered 中 77 条经撞形复核并键至既有键，8 条超 cap 撤回 deprecated，净增 100 条 active（11,210→11,310，与 b8 前 TBX 读数一致）"
+    "cap_detail": [
+      {
+        "slug": "carnap",
+        "reg_total": 9,
+        "deferred": [
+          "physical objects",
+          "formal languages",
+          "empirical knowledge",
+          "basic laws",
+          "equivalence classes"
+        ]
+      },
+      {
+        "slug": "capitalism",
+        "reg_total": 7,
+        "deferred": [
+          "welfare state",
+          "legal norms",
+          "fair equality"
+        ]
+      },
+      {
+        "slug": "categories",
+        "reg_total": 6,
+        "deferred": [
+          "individual substances",
+          "mental concepts"
+        ]
+      },
+      {
+        "slug": "chinese-logic-language",
+        "reg_total": 6,
+        "deferred": [
+          "reductio ad absurdum",
+          "communicative intentions"
+        ]
+      },
+      {
+        "slug": "causation-physics",
+        "reg_total": 5,
+        "deferred": [
+          "black hole"
+        ]
+      }
+    ],
+    "note": "2026-12-30 三层重算（报告 §11）：①cap 语义＝每轮上限非永久（ADR-0145）；②真超限按台账行序 13 条非报告所称 14 条，原处置漏 6 误 1；③处置用 isolate 非 deprecated（ADR-0144）。campanella celestial bodies 属误顺延已恢复 current。"
   },
   "b8_sweep": {
     "registered_in_ledger": 29,
@@ -857,5 +904,29 @@
     ],
     "tbx_after": 11339,
     "note": "sq1 14 条＋sq2 15 条；第一片 5 条单复数孪生改判 merge_request，第二片 1 条同译法改判；H1-H4 预检全过"
+  },
+  "pool_writeback": {
+    "at": "2026-12-30",
+    "registered_keys": 1014,
+    "publish": 612,
+    "supersede": 2,
+    "already_published": 5,
+    "no_overlap_skipped": 0,
+    "identity_basis": "折叠同形（NFD＋casefold，与 Rust norm_key 等价）＋ 键或别名实存 TBX ＋ 来源条目重叠（池 sources 的 basename 去子件后缀 与台账 slug 有交集）",
+    "superseded_keys": [
+      {
+        "en": "zhī",
+        "prior_status": "rejected:E4 非术语／留池",
+        "superseded_by": "published@2026-12-30（073-I registered 回写）"
+      },
+      {
+        "en": "Martin-Löf-Chaitin Thesis",
+        "prior_status": "rejected:自动预筛-残渣:外语残片",
+        "superseded_by": "published@2026-12-30（073-I registered 回写）"
+      }
+    ],
+    "tool": "specs/073-residual-consolidation/bin/i_c_pool_writeback.js",
+    "diff": "state/pool-writeback-diff.tsv（本地，不入库）",
+    "note": "ADR-0144 决策 2：预筛 rejected 被人审推翻者不覆盖为 published@，改 superseded:rejected 并留 prior_status／superseded_by 两字段。执行后幂等复跑 publish=0、supersede=0、already=619。"
   }
 }

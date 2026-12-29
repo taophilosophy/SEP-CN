@@ -541,7 +541,9 @@ pub fn set(root: &Path, a: &SetArgs<'_>) -> Envelope {
         "date" => rec.date = a.value.to_string(),
         "owner" => rec.owner = a.value.to_string(),
         "status" => {
-            if !matches!(a.value, "candidate" | "current" | "deprecated") {
+            // ADR-0144 决策 1：`isolate` 走本路径置位（不新增 `termbase isolate` 子命令），
+            // 已有 `--reason`／`--date` 硬校验即审计落点。
+            if !matches!(a.value, "candidate" | "current" | "isolate" | "deprecated") {
                 return reject("termbase set", vec![format!("status 非法：{}", a.value)]);
             }
             if a.reason.is_none_or(|r| r.trim().is_empty()) {
@@ -713,6 +715,12 @@ fn audit_failure(command: &str, error: &str, data: Value) -> Envelope {
 }
 
 /// T018 `sep termbase withdraw`：未用撤回，置 deprecated 并保留原行；逐键写审计日志。
+///
+/// **适用边界（ADR-0145 决策 2）**：本命令只用于「旧译名弃用」。I 组 cap 溢出
+/// （每轮每件 registered 超 4 条）**不得**走此路径——超限者台账记 `deferred` 顺延
+/// 下一批，已误入库者按 ADR-0144 恢复为 `isolate`。`deprecated` 的语义是
+/// 「曾经使用、现已弃用」（`rules/03-terminology.md`），对从未进入译文的条目
+/// 使用本命令会造成不可追溯的语义错置。
 pub fn withdraw(root: &Path, kind_name: &str, keys: &[String], date: &str, reason: &str, dry_run: bool) -> Envelope {
     let kind = match resolve_kind(kind_name) {
         Ok(k) => k,

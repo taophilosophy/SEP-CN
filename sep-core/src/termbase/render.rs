@@ -160,7 +160,11 @@ pub fn render_text(kind: Kind, records: &[Record], template: &str) -> Result<Str
     // b7 cap 复核撤回的 8 条（`welfare state`、`legal norms` 等）曾被渲染进
     // `zh/shu-yu-biao.md` 并参与 `check terms`，等于撤回没有生效。
     //
-    // 实现：构造 live（非 deprecated）的 owned 副本，渲染与 `missing` 检查都只看它，
+    // 2026-12-30 ADR-0144：过滤条件**只排 `deprecated`**，`isolate` 照常渲染。
+    // `isolate`＝已裁定、译法已定、暂不启用；其译法与 `current` 同等可用，
+    // 从登记册撤掉会让译审查不到该词，危害大于「出现一条未启用的登记」。
+    //
+    // 实现：构造 live 的 owned 副本，渲染与 `missing` 检查都只看它，
     // 否则被跳过的 deprecated 会被判成「模板未覆盖」而假红。
     let live: Vec<Record> = records.iter().filter(|r| r.status != "deprecated").cloned().collect();
     let by_id: HashMap<&str, &Record> = live.iter().map(|r| (r.id.as_str(), r)).collect();
@@ -424,6 +428,36 @@ mod tests {
         let tpl = format!("@@ROW:{}@@\n", r.id);
         let out = render_text(Kind::Terms, &[r], &tpl).expect("render");
         assert_eq!(out, "| k | — | 译 | — | ADR | 2026-12-01 |\n");
+    }
+
+    /// P0-3 回归（2026-12-30）：`deprecated` 不进渲染表，且不被判成「模板未覆盖」。
+    #[test]
+    fn deprecated_rows_excluded_without_false_missing() {
+        let a = rec("A", 1, "a");
+        let mut dep = rec("A", 2, "old");
+        dep.status = "deprecated".to_string();
+        let tpl = format!("## A\n\n@@ROW:{}@@\n", a.id);
+        let out = render_text(Kind::Terms, &[a.clone(), dep.clone()], &tpl).expect("render");
+        assert!(out.contains(&term_row(&a)), "{out}");
+        assert!(!out.contains(&term_row(&dep)), "deprecated 不应进渲染表：{out}");
+        // deprecated 记录未被模板覆盖也不得报 missing
+        assert!(!out.contains("@@ROW:"), "{out}");
+    }
+
+    /// ADR-0144 决策 1 回归（2026-12-30）：`isolate` 与 `current` 一样进渲染表。
+    ///
+    /// 理由：`isolate`＝已裁定、译法已定、暂不启用；译法与 `current` 同等可用，
+    /// 从登记册撤掉会让译审查不到该词。只有 `deprecated`（旧译名弃用）才排除。
+    #[test]
+    fn isolate_rows_rendered_like_current() {
+        let mut iso = rec("A", 1, "iso");
+        iso.status = "isolate".to_string();
+        let mut cur = rec("A", 2, "cur");
+        cur.status = "current".to_string();
+        let tpl = format!("## A\n\n@@ROW:{}@@\n\n@@ROW:{}@@\n", iso.id, cur.id);
+        let out = render_text(Kind::Terms, &[iso.clone(), cur.clone()], &tpl).expect("render");
+        assert!(out.contains(&term_row(&iso)), "isolate 须照常渲染：{out}");
+        assert!(out.contains(&term_row(&cur)), "{out}");
     }
 
     // ---- K2 覆盖率补测（2026-12-27） ----

@@ -13,7 +13,8 @@ use std::sync::LazyLock;
 const NS: &str = "urn:iso:std:iso:30042:ed-2";
 const XML_LANG_NS: &str = "http://www.w3.org/XML/1998/namespace";
 const EMPTY: [&str; 4] = ["", "—", "-", "－"];
-const STATUSES: [&str; 3] = ["candidate", "current", "deprecated"];
+// ADR-0144：`isolate` 为第四态（已裁定、译法已定、暂不启用）。
+const STATUSES: [&str; 4] = ["candidate", "current", "isolate", "deprecated"];
 const VIEWS: [&str; 2] = ["shu-yu", "ren-ming"];
 const JA_SLUGS: [&str; 2] = ["japanese-aesthetics", "kokugaku-school"];
 

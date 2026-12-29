@@ -1,10 +1,17 @@
 {
  "artifacts": [],
  "command": [],
- "compare_mode": "canonical-json",
+ "compare_mode": "shape",
  "dynamic_fields": [],
  "exit_code": 0,
  "name": "term_grade",
+ "shape_rules": {
+  "present": ["total_new", "counts.A", "counts.B", "counts.C", "counts.P"],
+  "non_zero": ["total_new", "counts.A", "counts.B", "counts.C", "counts.P"],
+  "sum_paths": ["counts.A", "counts.B", "counts.C", "counts.P"]
+ },
+ "shape_total": "total_new",
+ "note": "2026-12-30 用户裁定（compare_mode 由 canonical-json 改 shape）：本案例录的是活数据快照（池 new 状态分档计数），任何合法数据变动都会令精确计数失配。改检结构：五路径均存在且正数、四分档之和等于 total_new。仍可捕获某档变 0／键缺失／合计不等这类真实退化。",
  "sep_command": [
   "termbase",
   "grade",

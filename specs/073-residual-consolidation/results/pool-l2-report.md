@@ -31,3 +31,10 @@ I-c b3 入库 17 位人名（persons 4,935 → 4,952），其中 11 位本就在
 - 数据：`results/pool-l2.tsv` 按 `termbase::fold::norm_key` 口径全量重算 `recorded` 列（8,325 行不变，`yes` 12／`no` 8,313）。
 - 断言同步：`i33_l2.rs` 的 `pkeys.len()` 4,935→4,952、`recorded` 1→12；persons 折叠键新增的 11 条在池侧仍标 `no` 之外的 `yes`，不改池 `type`／`status`（池侧纠偏另线处理）。
 
+
+## 追加重算（2026-12-30，P0-4 池回写后）
+
+池回写把 614 条已入册候选离开 `new`（ADR-0144），其中 **77 条为 `person` 型**，故本差集由 8,325 降为 **8,248** 行；`recorded=yes` 仍为 **12**（Henry VIII＋b3 新登 11 人，这 12 位在 persons.tbx 与池中均未变动）。
+
+- 重生器：`specs/073-residual-consolidation/bin/i33_l2_regen.js`（`write` 参数才写盘；排序须与 Rust `Ord` 逐字节等价，不能用 `localeCompare`——后者区域感知排序会与 Rust 字节序分叉）。
+- 判据治理：`sep-core/tests/i33_l2.rs` 同日由「精确快照断言（8,325 行／4,960 键／recorded=12）」改为**结构判据**——逐行仍按当前池重算比对（派生视图陈旧即红），另加非空、行数对齐、重算命中数与文件 yes 行数一致、Henry VIII 锚点四项结构断言。与 `term_grade` 黄金案例（同日改 `compare_mode=shape`）同族处理：数据快照不作契约。

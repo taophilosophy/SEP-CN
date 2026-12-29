@@ -17,7 +17,7 @@
  "quality_dimensions": {
   "completeness": ["id", "term", "status", "source", "date", "owner"],
   "uniqueness": ["id 唯一", "中文主形不重复（同形不同义须拆条并注域）"],
-  "consistency": ["status ∈ {current, deprecated, candidate}", "date 形如 YYYY-MM-DD", "语种标签 zh-Hans／en"],
+  "consistency": ["status ∈ {current, isolate, deprecated, candidate}（ADR-0144：isolate＝已裁定、译法已定、暂不启用，渲染照常）", "date 形如 YYYY-MM-DD", "语种标签 zh-Hans／en"],
   "provenance": ["source 非空；凭证日期不晚于登记日期"],
   "currentness": ["status=current 的 2026-12-01 后新登记须有 definition"]
  },
@@ -26,7 +26,8 @@
   "review：人工按 rules/03 定性（A 权威译本／B 学界惯例／C 自定），LLM 不得自审",
   "register：写入两表；TBX 由 migrate 生成",
   "use：正文首现按登记主形",
-  "change：废弃不删行，另起一行注「已废弃，见新行」；TBX 同步 status=deprecated"
+  "change：废弃不删行，另起一行注“已废弃，见新行”；TBX 同步 status=deprecated",
+  "isolate（ADR-0144）：已裁定可立但本轮未排入名额者置 isolate，保留在渲染表；不得用 deprecated 处置 cap 溢出（ADR-0145）"
  ],
  "research_notes": [
   "ACM 2026《Recent Advances in Automatic Term Extraction》与 SAGE 2025 工具综述的结论：抽取质量依赖语料与人工审定，LLM 抽取只作候选（与 rules/03 一致）",

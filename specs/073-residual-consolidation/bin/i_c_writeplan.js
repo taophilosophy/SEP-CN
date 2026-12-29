@@ -11,6 +11,8 @@
 //
 // 硬校验（2026-12-29 b7 返工教训，任何一项不过即拒绝生成）：
 //   H1 跨片 cap —— 按 slug 汇总 registered 数 > CAP(4) 即拦（原只校验单片，漏跨片超限）
+//       语义见 ADR-0145：cap 是**每轮每件**的 registered 名额，超限顺延（deferred），
+//       不是撤回；已入库者按 ADR-0144 置 isolate，禁用 withdraw／deprecated。
 //   H2 译法同形 —— 新键译法与既有键同形即拦（中文不辨单复数，同译法必撞）
 //   H3 单复数孪生 —— 新键的单数/复数形已在库即拦（即使译法不同也须显式判定）；
 //      若孪生键与新键**首见 slug 不同**，另标 H4 待人工（b7 教训：primary substance
@@ -129,7 +131,7 @@ function main(round, slices) {
       H3_plural_twin: pluralTwin.slice(0, 30),
       H4_plural_with_different_first: diffFirst.slice(0, 30),
     }, null, 1));
-    console.error('writeplan 拒绝生成：先处置上述四项（并键／撤回／改判；H4 须回源看语义，不可按形态直接并）');
+    console.error('writeplan 拒绝生成：先处置上述四项（H1 超限行改判 deferred 顺延下一批（ADR-0145），不得 withdraw／deprecated；H2／H3 并键或改译；H4 须回源看语义，不可按形态直接并）');
     process.exit(1);
   }
 

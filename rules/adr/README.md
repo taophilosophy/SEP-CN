@@ -176,4 +176,6 @@
 | [0140](0140-LLM初译JSONL分治账本与写回单入口.md) | LLM 初译 JSONL 分治账本与写回单入口（`tasks/<首字母>/<slug>.ledger.jsonl`；kind 分治、双侧 SHA 绑定、`sep ledger init/check/compose/verify/migrate`、`tr-02` 硬门；修订 ADR-0021 载体） | accepted |
 | [0141](0141-原文译文链接对应旁路源映射.md) | 原文—译文链接对应旁路源映射（SEP-CN 不污染 `zh/` 正文，账本／`state/align` 记录段级行区间与双侧 SHA；魔法书保留 `<!-- p.N -->`＋`[^pgN]` 并映射 kind；外部对齐器只作候选） | accepted |
 | [0142](0142-规则再基线与本书适配注边界.md) | 规则再基线与本书适配注边界（逐文件四类分类、保留覆盖层与适配注、本书 ADR 从 0157 起、跨仓只读例外留痕、`sep-core` 副本同步与六轴硬门边界） | accepted |
-
+| [0143](0143-目录页分层与左TOC契约.md) | 目录页分层与阅读站左侧 TOC 契约（前言／关于只在首页列出；卷目录不注入前言组；侧栏只列目录里确有的页面；分类分组可点；登记表页关侧栏；`mulu-map.json` 随源重建） | accepted |
+| [0144](0144-TBX-isolate状态与池superseded状态.md) | 状态机扩展：TBX `isolate`（已裁定未启用，渲染照常）与池 `superseded:<原判类>`（预筛被推翻留痕，配 `prior_status`／`superseded_by`）；修订 ADR-0094 状态集合三处为四处 | accepted |
+| [0145](0145-cap为每轮上限.md) | cap=4 为每轮上限（每件每批 registered 4 条），超限顺延 `deferred` 不入库，已入库者按 ADR-0144 恢复 `isolate`；严禁用 `withdraw`／`deprecated` 处置 cap 溢出 | accepted |

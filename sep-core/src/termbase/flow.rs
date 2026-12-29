@@ -301,6 +301,9 @@ pub fn run(root: &Path, spec_path: Option<&str>, dry_run: bool) -> Envelope {
     let mut published = 0usize;
     if let Some(cands) = pool.get_mut("candidates").and_then(Value::as_array_mut) {
         for c in cands {
+            // 只转 `new`：`published@`／`superseded:*`／`rejected:*`／`held:*` 一律不动。
+            // ADR-0144 决策 2：`superseded` 是「原判被人审推翻」，本步不得把它重置回
+            // `published@`（否则留痕档位被覆盖，且本步在重复跑时应保持幂等）。
             if c.get("status").and_then(Value::as_str) == Some("new") && pk.contains(&norm_key(get_str(c, "en"))) {
                 c["status"] = Value::String(format!("published@{top_date}"));
                 published += 1;

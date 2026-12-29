@@ -27,7 +27,18 @@ tools/golden/
 | `sep_command` | 否 | Rust 回放的 `sep` argv（不含 `--json`）；缺此项即“未映射”，`sep golden --check-map` 报红 |
 | `env` | 否 | 追加环境变量；Rust 进程内回放不支持带 `env` 的案例 |
 | `timeout` | 否 | 秒，默认 600；Rust 进程内回放只能事后判定 |
+| `shape_rules` | 否 | `shape` 模式的判据：`present`（须存在且为数值的点路径）、`non_zero`（须为正数）、`sum_paths`（各项之和须等于 `shape_total` 路径的值） |
+| `shape_total` | 否 | `shape` 模式的合计总量路径；配了 `sum_paths` 即必填 |
+| `note` | 否 | 人读注释（如说明为何改用结构判据）；不参与判定 |
 | `recorded_at`／`commit`／`tool_version`／`platform` | 录制时写 | 证据元数据，不参与比对 |
+
+`compare_mode` 现行取值：`canonical-json`（精确比对，默认）、`shape`（结构判据）。
+`byte`／`artifacts` 在 Rust 进程内回放器尚未实现（回放即红）。
+
+**何时用 `shape`**（2026-12-30 用户裁定，`term_grade` 为首例）：案例驱动的是**活数据**
+（池分档计数、门禁输出计数等），数值必随合法数据变动而变。此时精确比对等于要求
+“数据不得变动”，池一动即红。改用 `shape` 后判据降为“解析器／分级器没退化”：
+路径仍在、分档非零、合计闭合。仍可捕获某档变 0、键缺失、合计不等这类真实退化。
 
 ## expected.json
 

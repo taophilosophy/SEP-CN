@@ -137,6 +137,14 @@
 - `B_check`：需联网核证、多译法择一或存疑后定，依据须留检索日期与来源名。
 - 存量 204 条均记 `A_direct` 而依据含“Tavily 核证”，属档位口径不一致；**本批起按上表执行，存量重定归 Z7 复算，不追溯改写历史登记**。
 
+### 10.4 cap 口径（ADR-0145，2026-12-30 用户裁定）
+
+- **cap=4 是每件每批（每轮）的 `registered` 上限**，不是件的终生上限。跨片按 slug 汇总累计（机检见 `bin/i_c_writeplan.js` H1）。
+- **超限处置是顺延，不是撤回**：超出者台账 `exit` 记 `deferred`、`basis` 注“跨片 cap 超限顺延至下一批”；本轮不进 TBX，下一批再裁（见 `results/az/c/cap-deferred-b6-2026-12-29.tsv` 的既有体例）。
+- 若因操作失误已进库，按 ADR-0144 决策 3 恢复为 `isolate`（已裁定、译法已定、暂不启用），**严禁**用 `withdraw`／`deprecated`——`deprecated` 的语义是“旧译名弃用”，对从未进入译文的条目使用会造成不可追溯的语义错置。
+- **cap 只限 `registered` 名额**：`deferred`／`reject_fragment`／`reject_trunc`／`person_line`／`work_line`／`merge_request`／`verify` 均不占名额；同一片的行数不受 cap 限制，全部入队行都必须给出出口（§10.1“入队者 0 未判”）。
+- 每批开工须核对上一批顺延项是否已裁，`checkpoint.json` 记 `cap_deferred` 计数。
+
 ## 11 上游变动后的 I 组调整（2026-12-27 用户裁定；ADR-0137）
 
 > 触发：上游词条实质修订或新增／删除，导致已抽取的源文或基准钉变化。§8 停止条件“基准漂移”只管波内停手；本条定“已扫词条再变”的处置。

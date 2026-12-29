@@ -72,6 +72,35 @@ struct Meta {
     retired: bool,
     #[serde(default)]
     retire_reason: Option<String>,
+    /// `compare_mode=shape` 的判据清单，语义见 `ShapeRules`。
+    #[serde(default)]
+    shape_rules: Option<ShapeRules>,
+    /// 当 `shape_rules.sum_paths` 之和须相等的总量路径。
+    #[serde(default)]
+    shape_total: Option<String>,
+    /// 人读注释（如说明为何从精确比对改为结构判据）；不参与判定。
+    #[serde(default)]
+    #[allow(dead_code, reason = "仅人读元数据，serde 需保留字段以免被静默丢弃")]
+    note: Option<String>,
+}
+
+/// `compare_mode=shape` 的结构判据配置。
+///
+/// 动机（2026-12-30，用户裁定）：`term_grade` 一类案例录制的是**活数据快照**
+/// （池 `new` 状态的分档计数）。任何合法数据变动（如 I 组写库回写 614 条离开
+/// `new`）都会使精确计数失配，导致“数据一动即 CI 红”。这类案例要检的是
+/// **解析器／分级器没退化**，不是“数据没变过”。故判据改为：
+/// `present`（路径必须存在且为数值）、`sum_paths`（各项之和须等于 `shape_total`）、
+/// `non_zero`（数值须大于 0）。
+/// 任一不满足即红——仍能捕获“某档变 0／键缺失／合计不等”这类真实退化。
+#[derive(Debug, Clone, Default, Deserialize, Serialize)]
+struct ShapeRules {
+    #[serde(default)]
+    present: Vec<String>,
+    #[serde(default)]
+    sum_paths: Vec<String>,
+    #[serde(default)]
+    non_zero: Vec<String>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -79,6 +108,10 @@ struct Expected {
     exit_code: i64,
     #[serde(default)]
     stdout_json: Option<Value>,
+    /// 人读注释（如说明该快照为何不再参与判定）；不参与比对。
+    #[serde(default)]
+    #[allow(dead_code, reason = "仅人读元数据，serde 需保留字段以免被静默丢弃")]
+    snapshot_note: Option<String>,
 }
 
 #[derive(Debug, Serialize)]
@@ -281,7 +314,9 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
         return fail(name, false, vec!["meta.json 缺 sep_command（未映射）".into()]);
     }
     let mode = meta.compare_mode.as_deref().unwrap_or("canonical-json");
-    if mode != "canonical-json" {
+    // Rust 回放器已实现 `canonical-json`（精确比对）与 `shape`（结构判据）两种模式；
+    // `byte`／`artifacts` 尚未实现，沿用既有红。
+    if !matches!(mode, "canonical-json" | "shape") {
         return fail(name, true, vec![format!("compare_mode={mode} 尚未在 Rust 回放器实现")]);
     }
     let argv = meta.sep_command.clone().unwrap_or_default();
@@ -324,6 +359,21 @@ fn replay(root: &Path, name: &str, dir: &Path) -> CaseResult {
             "退出码不同：期望 {} vs 实际 {}",
             expected.exit_code, envelope.exit_code
         ));
+    }
+    // `shape` 模式：只检结构判据，不比对数值（见 `ShapeRules` 注释）。
+    // 该模式下 `expected.stdout_json` 可缺省，`shape_rules` 必填。
+    if mode == "shape" {
+        let Some(rules) = meta.shape_rules.clone() else {
+            failures.push("compare_mode=shape 须在 meta.json 配 shape_rules".into());
+            return fail(name, true, failures);
+        };
+        check_shape(&envelope.data, &rules, meta.shape_total.as_deref(), &mut failures);
+        return CaseResult {
+            case: name.to_string(),
+            ok: failures.is_empty(),
+            mapped: true,
+            failures,
+        };
     }
     let Some(mut want) = expected.stdout_json else {
         failures.push("expected.json 缺 stdout_json".into());
@@ -381,6 +431,66 @@ fn fail(name: &str, mapped: bool, failures: Vec<String>) -> CaseResult {
     }
 }
 
+/// 按点路径取值（仅支持对象与数组下标；`a[].b` 形态取首个元素，供形状判据用）。
+fn at_path<'a>(value: &'a Value, path: &str) -> Option<&'a Value> {
+    let mut cur = value;
+    for token in tokens(path) {
+        if token == "[]" {
+            cur = cur.as_array()?.first()?;
+        } else {
+            cur = cur.get(&token)?;
+        }
+    }
+    Some(cur)
+}
+
+/// `compare_mode=shape`：只检结构判据（存在／非零／合计相等），不比数值。
+///
+/// 见 `ShapeRules` 文档注释：这类案例录的是活数据，数值必随合法数据变动而变；
+/// 要检的是「解析器／分级器没退化」，故判据是形状而不是快照。
+fn check_shape(got: &Value, rules: &ShapeRules, total_path: Option<&str>, failures: &mut Vec<String>) {
+    for path in &rules.present {
+        match at_path(got, path) {
+            Some(v) if v.is_number() => {}
+            Some(v) => failures.push(format!("shape：路径 {path} 非数值（{v}）")),
+            None => failures.push(format!("shape：缺路径 {path}")),
+        }
+    }
+    for path in &rules.non_zero {
+        match at_path(got, path).and_then(Value::as_f64) {
+            Some(n) if n > 0.0 => {}
+            Some(n) => failures.push(format!("shape：路径 {path} 应为正数，实为 {n}")),
+            None => failures.push(format!("shape：路径 {path} 缺失或非数值")),
+        }
+    }
+    if !rules.sum_paths.is_empty() {
+        let mut parts = 0.0f64;
+        let mut ok_parts = true;
+        for path in &rules.sum_paths {
+            match at_path(got, path).and_then(Value::as_f64) {
+                Some(n) => parts += n,
+                None => {
+                    failures.push(format!("shape：求和项 {path} 缺失或非数值"));
+                    ok_parts = false;
+                }
+            }
+        }
+        let Some(total_path) = total_path else {
+            failures.push("shape：配了 shape_rules.sum_paths 但缺 shape_total".into());
+            return;
+        };
+        let Some(total) = at_path(got, total_path).and_then(Value::as_f64) else {
+            failures.push(format!("shape：总量路径 {total_path} 缺失或非数值"));
+            return;
+        };
+        if ok_parts && (parts - total).abs() > f64::EPSILON * total.abs().max(1.0) {
+            failures.push(format!(
+                "shape：sum({}) = {parts} 与总量 {total_path} = {total} 不等",
+                rules.sum_paths.join(" + ")
+            ));
+        }
+    }
+}
 /// Python `_tokens` 等价：`a[].b` → `["a", "[]", "b"]`。
 fn tokens(path: &str) -> Vec<String> {
     let mut parts = Vec::new();
@@ -768,5 +878,61 @@ mod tests {
             assert_eq!(r["ok"], json!(false), "{r}");
             assert!(r["failures"][0].as_str().unwrap().contains("递归"), "{r}");
         }
+    }
+
+    /// `compare_mode=shape`（2026-12-30）：结构判据的四种判定路径。
+    ///
+    /// 动机：活数据案例（如 `term_grade` 的池分档计数）不该用精确快照当契约。
+    /// 本测试固定判据语义：形状合规即绿、任一结构退化即红、数值本身可变。
+    #[test]
+    fn shape_mode_checks_structure_not_values() {
+        let rules = ShapeRules {
+            present: vec!["total".into(), "c.A".into(), "c.B".into()],
+            non_zero: vec!["total".into(), "c.A".into(), "c.B".into()],
+            sum_paths: vec!["c.A".into(), "c.B".into()],
+        };
+
+        // 合规：数值与录制快照不同也须绿（这正是改 shape 的目的）。
+        let mut fails = Vec::new();
+        check_shape(
+            &json!({"total": 100, "c": {"A": 40, "B": 60}}),
+            &rules,
+            Some("total"),
+            &mut fails,
+        );
+        assert!(fails.is_empty(), "{fails:?}");
+
+        // 合计不闭合：A+B=90 ≠ total=100。
+        let mut fails = Vec::new();
+        check_shape(
+            &json!({"total": 100, "c": {"A": 40, "B": 50}}),
+            &rules,
+            Some("total"),
+            &mut fails,
+        );
+        assert!(fails.iter().any(|f| f.contains("不等")), "{fails:?}");
+
+        // 某档为 0：分级器退化的典型形态。
+        let mut fails = Vec::new();
+        check_shape(
+            &json!({"total": 100, "c": {"A": 0, "B": 100}}),
+            &rules,
+            Some("total"),
+            &mut fails,
+        );
+        assert!(fails.iter().any(|f| f.contains("应为正数")), "{fails:?}");
+
+        // 键缺失：解析器断链的典型形态。
+        let mut fails = Vec::new();
+        check_shape(
+            &json!({"total": 100, "c": {"A": 40}}),
+            &rules,
+            Some("total"),
+            &mut fails,
+        );
+        assert!(
+            fails.iter().any(|f| f.contains("缺路径") || f.contains("缺失")),
+            "{fails:?}"
+        );
     }
 }

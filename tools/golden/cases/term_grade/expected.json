@@ -1,5 +1,6 @@
 {
  "exit_code": 0,
+ "snapshot_note": "2026-12-30：本案例已改 compare_mode=shape（见 meta.json 的 note）。stdout_json 只作录制当时的历史快照留存，不参与判定——形状判据见 meta.json 的 shape_rules／shape_total。",
  "stderr_text": "",
  "stdout_json": {
   "total_new": 53166,

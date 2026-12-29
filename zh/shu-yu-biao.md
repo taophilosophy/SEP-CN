@@ -1175,6 +1175,7 @@
 | brute luck | — | 原生运气 | contract-law | 政治哲学通行译“原生运气”（brute luck，与 option luck 对举）；检索 2026-12-29 确认；首见 contract-law；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | bridge principles | — | 桥接原则 | consciousness | 意识研究通行译“桥接原则”（bridge principle，查尔默斯术语）；检索 2026-12-29 确认；首见 consciousness；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | basic income | — | 基本收入 | capitalism | 政治哲学通行译“基本收入”（basic income）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| basic laws | — | 基本定律 | carnap | 科学哲学通行译“基本定律”（basic law）；检索 2026-12-29 确认；首见 carnap；凭据类型：学界惯例＋联网核 | 2026-12-30 |
 
 ## C
 
@@ -2324,7 +2325,9 @@
 | compositional semantics | — | 组合语义学 | compositionality | 语言哲学通行译“组合语义学”（compositional semantics）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | central fire | — | 中心火 | copernicus | 哥白尼与前苏格拉底宇宙论通行译“中心火”（central fire）；检索 2026-12-29 确认；首见 copernicus；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | created beings | — | 受造存在者 | campanella | 中世纪与宗教哲学通行译“受造存在者”（created being）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| celestial bodies | — | 天体 | campanella | 概念可立且译形有库内既有用例：文艺复兴自然哲学以天体为有感知的宇宙构件（原文 some entities such as celestial bodies and light possess a sense）；译“天体”，“天体”在库内 zh/e/environmental-aesthetics.md、zh/n/newton-principia.md 等篇同用；首见 campanella.md:31；凭据类型：原文语境核＋库内译形核 | 2026-12-30 |
 | coordinate system | — | 坐标系 | chinese-translate-interpret | 数学与物理通行译“坐标系”（coordinate system）；检索 2026-12-29 确认；首见 chinese-translate-interpret；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| communicative intentions | — | 交际意图 | chinese-logic-language | 语用学通行译“交际意图”（communicative intention，格莱斯）；检索 2026-12-29 确认；首见 chinese-logic-language；凭据类型：学界惯例＋联网核 | 2026-12-30 |
 | complex numbers | — | 复数 | computational-linguistics | 数学通行译“复数”（complex number，复数形同义，注意与“数”的复数形区分）；检索 2026-12-29 确认；首见 computational-linguistics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | civil liberties | — | 公民自由 | civil-disobedience | 政治哲学通行译“公民自由”（civil liberties）；检索 2026-12-29 确认；首见 civil-disobedience | 2026-12-29 |
 | Cauchy surface | — | 柯西面 | cosmology | 广义相对论通行译“柯西面”（Cauchy surface）；检索 2026-12-29 确认；首见 cosmology | 2026-12-29 |
@@ -3609,6 +3612,7 @@
 | evaluative judgments | — | 评价性判断 | contextualism-epistemology | 元伦理学通行译“评价性判断”（evaluative judgment），检索 2026-12-29 确认；首见 contextualism-epistemology | 2026-12-29 |
 | emotional state | — | 情绪状态 | cognition-animal | 心灵哲学通行（emotional state 通译“情绪状态”）；首见 cognition-animal | 2026-12-29 |
 | evil demon | — | 恶魔（恶灵） | certainty | 笛卡尔研究通行译“恶魔”或“恶灵”（evil demon／malin génie）；检索 2026-12-29 确认；首见 certainty；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| empirical knowledge | — | 经验知识 | carnap | 认识论通行术语，指由感觉经验获得或由经验所证成的知识，与先验知识对举；核证 2026-12-29（库内 a priori knowledge＝先天知识、sense experience＝感觉经验 同族；中文哲学文献通行“经验知识”）；首见 carnap.md:27；凭据类型：在册比对核 | 2026-12-30 |
 | epistemic access | — | 认知通道 | causation-physics | 认识论通行译“认知通道”或“认知接近”（epistemic access）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | electromagnetic field | — | 电磁场 | causation-backwards | 物理学通行译“电磁场”（electromagnetic field）；检索 2026-12-29 确认；首见 causation-backwards；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | efficient causation | — | 效能因（动力因） | clauberg | 中世纪与近代哲学通行译“效能因”或“动力因”（efficient causation）；检索 2026-12-29 确认；首见 clauberg；凭据类型：学界惯例＋联网核 | 2026-12-29 |
@@ -3965,6 +3969,7 @@
 | field equations | — | 场方程 | causation-mani | 物理学通行译“场方程”（field equations），检索 2026-12-29 确认；首见 causation-mani | 2026-12-29 |
 | four elements | — | 四元素 | campanella | 古希腊自然哲学通行译“四元素”（four elements，土水气火）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | fundamental properties | — | 基本性质 | causation-physics | 物理学哲学通行译“基本性质”（fundamental property）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| fair equality | — | 公平的平等 | capitalism | 政治哲学通行译“公平的平等”（fair equality of opportunity 之核心语，罗尔斯）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核 | 2026-12-30 |
 | finite sets | — | 有限集 | church-turing | 集合论通行译“有限集”（finite set，复数形同义）；检索 2026-12-29 确认；首见 church-turing；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 
 ## G
@@ -5838,6 +5843,7 @@
 | logical properties | — | 逻辑性质 | connectives-logic | 逻辑学通行（logical property 通译“逻辑性质”）；首见 connectives-logic | 2026-12-29 |
 | Leibniz’s law | — | 莱布尼茨律 | chisholm | 逻辑与形而上学通行译“莱布尼茨律”（Leibniz’s law，不可分辨者同一）；检索 2026-12-29 确认；首见 chisholm；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | logical notions | — | 逻辑概念 | category-theory | 范畴论与逻辑哲学通行译“逻辑概念”（logical notion）；检索 2026-12-29 确认；首见 category-theory；凭据类型：学界惯例＋联网核 | 2026-12-29 |
+| legal norms | — | 法律规范 | capitalism | 法哲学通行译“法律规范”（legal norm）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核 | 2026-12-30 |
 | lower bound | — | 下界 | church-turing | 数学与计算理论通行译“下界”（lower bound，与 upper bound 对举）；检索 2026-12-29 确认；首见 church-turing；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | linguistic community | — | 语言共同体 | compositionality | 语言哲学通行译“语言共同体”（linguistic community）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 
@@ -6612,6 +6618,7 @@
 | moral discourse | — | 道德话语 | chinese-logic-language | 概念可立且译形有库内既有用例：指以道德评价与规范主张为内容的言语实践；译“道德话语”，zh/h/habermas.md 全篇 4 处用“道德话语”；首见 chinese-logic-language.md:333；凭据类型：库内译形核＋原文语境核 | 2026-12-29 |
 | modal knowledge | — | 模态知识 | counterfactuals | 概念可立且译形经核证：王文方《对 Williamson 模态知识方法论的质疑》（《哲学与文化》第 47 卷第 8 期，2020）题名与关键词作“模態知識”；段玲玲、翟玉章《威廉姆森的模态认识论：一种温和的模态怀疑论》（《河南师范大学学报》2022 年第 6 期）作“形而上学模态知识”；2026-12-29 联网检索（Exa），未标审定；首见 counterfactuals.md:112；凭据类型：联网检索核证（Exa，2026-12-29） | 2026-12-29 |
 | mere means | — | 单纯手段 | clinical-research | 概念可立且译形经核证：康德人性公式“绝不仅仅当作手段”（niemals bloss als Mittel，李秋零译《康德著作全集》第 4 卷，中国人民大学出版社 2005，第 437 页），俞吾金《如何理解康德关于“人是目的”的观念？》（《哲学动态》2011 年第 5 期）专论该公式；研究伦理语境下 participants as mere means 同指；2026-12-29 联网检索（Exa），未标审定；首见 clinical-research.md:29；凭据类型：联网检索核证（Exa，2026-12-29） | 2026-12-29 |
+| mental concepts | — | 心理概念 | categories | 概念可立且译形经核证：赵东阁《从形而上学实体到语言分析：赖尔对身心二元论的哲学重估》（《哲学进展》2026 年第 15 卷第 5 期，218–223 页）通篇作“心理概念”；刘建荣译赖尔《心的概念》（上海译文出版社，1988）；原文 mental concepts 指赖尔所析 believing／knowing 等概念；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29） | 2026-12-30 |
 | modal notions | — | 模态概念 | causation-regularity | 逻辑与形而上学通行译“模态概念”（modal notion，复数形同义）；检索 2026-12-29 确认；首见 causation-regularity；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | morally relevant | — | 道德上相关的 | capability-approach | 伦理与行动哲学通行译“道德上相关的”（morally relevant）；检索 2026-12-29 确认；首见 capability-approach；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | model-theoretic semantics | — | 模型论语义学 | counterfactuals | 逻辑与语言哲学通行译“模型论语义学”（model-theoretic semantics）；检索 2026-12-29 确认；首见 counterfactuals | 2026-12-29 |
@@ -11274,6 +11281,7 @@
 | weak mixing | — | 弱混合 | chaos.chaotic-hierarchy.md:9 | 术语性可立：遍历层级的第二级，指任一可测集与前像的交叠测度仅以时间平均意义趋于两者之积的性质；核证 2026-12-29（Exa 检索：叶向东、黄文、邵松《遍历理论及其应用》（中国科学技术大学出版社，2023 年 5 月版）§2.4 与金成桴《动力系统引论》（高等教育出版社 2013）§4.10 均作“弱混合”；《物理学名词》1996 年版修订英中对照初稿本作“弱混［合］性”；库内已有 strong mixing＝强混合 而无本键）；未作“审定”表述；首见 chaos.chaotic-hierarchy.md:9 | 2026-12-29 |
 | weak links | — | 弱连接 | common-knowledge:660 | 连接相识而非密友、能较快跨越不同群体的社会关系纽带，与强连接相对；Chwe（1999、2000）以之分析集体行动中的共同知识。汉语两形并行：社会学界多作“弱关系／强关系”（格兰诺维特、边燕杰），网络科学与社会化媒体研究多作“弱连接／强连接”（张敏、朱明星《信息资源管理学报》2015 年第 3 期；张胜兵〈弱连接对不同类型在线社交网络信息传播范围的影响研究〉2015）；本条与原文 link（非 Granovetter 的 tie）对形，取“弱连接”，2026-12-29 检索，未标审定；首见 common-knowledge.md:660（全篇 weak link(s) 6 处） | 2026-12-29 |
 | water | — | 水 | chemistry | 亚氏化学四元素之一，指以冷与湿为基本性质、可与他物化合的单纯物体；核证 2026-12-29（亚里士多德《范畴篇》与《生灭论》汉译本以“水”对译 element 之一；库内无 water 键，四元素整体未入册）；首见 chemistry.md:26；凭据类型：联网译本核 | 2026-12-29 |
+| welfare state | — | 福利国家 | capitalism | 政治哲学通行译“福利国家”（welfare state）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核 | 2026-12-30 |
 | white horse | — | 白马 | chinese-epistemology | 中国逻辑史通行（white horse 指公孙龙“白马非马”论题中的白马）；检索 2026-12-29 确认；首见 chinese-epistemology；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 
 ## X

@@ -837,7 +837,8 @@ fn check_tbx_sample(root: &Path) -> Vec<String> {
         if source.trim().is_empty() && target.trim().is_empty() {
             errors.push(format!("{label} 缺 term"));
         }
-        if !["candidate", "current", "deprecated"].contains(&status.as_str()) {
+        // ADR-0144：状态四值（`isolate` 为「已裁定、译法已定、暂不启用」）。
+        if !["candidate", "current", "isolate", "deprecated"].contains(&status.as_str()) {
             errors.push(format!("{label} 状态非法: {status:?}"));
         }
         if !DATE_RE.is_match(&date) {

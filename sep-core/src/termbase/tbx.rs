@@ -585,7 +585,9 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
         if !rec.source_lang.is_empty() && !valid_lang_tag(&rec.source_lang) {
             errors.push(format!("{} source_lang 非法: {}", rec.id, rec.source_lang));
         }
-        if !matches!(rec.status.as_str(), "candidate" | "current" | "deprecated") {
+        // ADR-0144：状态四值——`isolate` 为「已裁定、译法已定、暂不启用」
+        // （与 `deprecated`「旧译名弃用」区别在于从未使用；渲染表照常包含）。
+        if !matches!(rec.status.as_str(), "candidate" | "current" | "isolate" | "deprecated") {
             errors.push(format!("{} status 非法: {}", rec.id, rec.status));
         }
         if !date_re.is_match(&rec.date) {
