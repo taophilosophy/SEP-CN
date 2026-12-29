@@ -1,0 +1,10 @@
+=== I-c b5 人名入册 2026-12-29（persons 4,952 → 4,960） ===
+1	Boden, Margaret A.	玛格丽特·博登	英国	1936–2025	英国学术院讣传＋Wikipedia	ok
+2	Tuomela, Raimo	雷莫·图奥梅拉	芬兰	1940–2020	Wikipedia＋BnF（1940-10-09／2020-11-22 Helsinki）	ok
+3	Miller, Seumas	谢默斯·米勒	澳大利亚	1953–	Wikidata Q112491198＋CSU／Oxford Uehiro 页面	ok
+4	Damon, William	威廉·戴蒙	美国	1944–	Wikipedia＋Stanford Profiles	ok
+5	Prah Ruger, Jennifer	詹妮弗·普拉·鲁格	美国	1966–	Penn 页面＋Exa 人物库	ok
+6	Agnesina, Jacopo	雅各波·阿涅西纳	意大利	1983–	IdRef 157247244＋个人 CV	ok
+7	Talbot, Ann	安·塔尔博特	英国	当代	Academia（牛津）＋Brill 作者简介；生年未见	ok
+8	Desmaizeaux, Pierre	皮埃尔·德迈佐	法国／英国	约 1673–1745	Wikipedia＋Lumières.Lausanne	ok
+说明：八人均经联网核证生卒与籍属；写库命令 `sep termbase add --kind persons` 八次全 0 退出；渲染 `zh/ren-ming-biao.md` 后 4,960 条、owner_missing 0、basis_missing 0；`cargo test --test i33_l2` 断言 pkeys 4,952→4,960（L2 命中数仍 12，新增八人不在候选池）。

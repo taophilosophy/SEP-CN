@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 人名表（zh/ren-ming-biao.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=4952; keys_unique=4952; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
+    <encodingDesc><p>entries=4960; keys_unique=4960; owner_missing=0; basis_missing=0; und_lang=551</p></encodingDesc>
     <descrip type="profile">sep-cn/person</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -5289,6 +5289,21 @@
         <descrip type="life">1838–1932</descrip>
         <langSec xml:lang="en"><termSec><term>Alexander Crum Brown</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>亚历山大·克鲁姆·布朗</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-1244ba7e6ac5f0ef">
+        <descrip type="key">Agnesina, Jacopo</descrip>
+        <descrip type="source">音译（早期近代哲学史，安东尼·柯林斯研究）；IdRef 157247244（1983 生、意大利）＋个人 CV 核；首见 collins</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">4957</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">意大利</descrip>
+        <descrip type="life">1983–</descrip>
+        <langSec xml:lang="en"><termSec><term>Agnesina, Jacopo</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>雅各波·阿涅西纳</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-cda939cc204f981b">
         <descrip type="key">Baars, Bernard J.</descrip>
@@ -11700,6 +11715,21 @@
         <descrip type="life">1817–1883</descrip>
         <langSec xml:lang="en"><termSec><term>Bertrando Spaventa</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>贝尔特拉多·斯帕文塔</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-755eec3684b629bc">
+        <descrip type="key">Boden, Margaret A.</descrip>
+        <descrip type="source">学界通行音译（认知科学与 AI 哲学家，萨塞克斯大学）；英国学术院讣传（1936-11-26 生／2025-07-18 卒）＋Wikipedia 核；首见 chance-randomness</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">B</descrip>
+        <descrip type="order">4952</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">1936–2025</descrip>
+        <langSec xml:lang="en"><termSec><term>Boden, Margaret A.</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>玛格丽特·博登</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-d45781a726eca36b">
         <descrip type="key">C. G. Ludovici (Carl Günther Ludovici)</descrip>
@@ -21062,6 +21092,36 @@
         <descrip type="life">—</descrip>
         <langSec xml:lang="en"><termSec><term>David Vander Laan</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>戴维·范德兰</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-e3b8694ecc2ec5b1">
+        <descrip type="key">Damon, William</descrip>
+        <descrip type="source">音译（发展心理学，斯坦福荣休教授）；Wikipedia＋Stanford Profiles 核；首见 collective-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">4955</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">1944–</descrip>
+        <langSec xml:lang="en"><termSec><term>Damon, William</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>威廉·戴蒙</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-efe902d9db8a8e1a">
+        <descrip type="key">Desmaizeaux, Pierre</descrip>
+        <descrip type="source">音译（胡格诺派文人，贝勒译者与传记作者，1708 归化英国）；Wikipedia＋Lumières.Lausanne（约 1673 生／1745-07-11 卒伦敦）核；首见 collins</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">D</descrip>
+        <descrip type="order">4959</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">法国／英国</descrip>
+        <descrip type="life">约 1673–1745</descrip>
+        <langSec xml:lang="en"><termSec><term>Desmaizeaux, Pierre</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>皮埃尔·德迈佐</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-ba31112783ba9fd6">
         <descrip type="key">E. J. Lowe</descrip>
@@ -54047,6 +54107,21 @@
         <langSec xml:lang="en"><termSec><term>Maria Rosa Dalla Costa</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>玛丽亚罗莎·达拉·科斯塔</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="p-652460b890cdc430">
+        <descrip type="key">Miller, Seumas</descrip>
+        <descrip type="source">音译（社会行动哲学与应用伦理）；Wikidata Q112491198 生年 1953＋Charles Sturt University 与 Oxford Uehiro 页面核；首见 collective-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">4954</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">澳大利亚</descrip>
+        <descrip type="life">1953–</descrip>
+        <langSec xml:lang="en"><termSec><term>Miller, Seumas</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>谢默斯·米勒</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="p-35221b3d11ecdae1">
         <descrip type="key">N. David Mermin</descrip>
         <descrip type="subjectField">人名</descrip>
@@ -61710,6 +61785,21 @@
         <descrip type="life">1942–</descrip>
         <langSec xml:lang="en"><termSec><term>Peter A. French</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>彼得·弗伦奇</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-d7a2667825588305">
+        <descrip type="key">Prah Ruger, Jennifer</descrip>
+        <descrip type="source">音译（全球卫生伦理；宾夕法尼亚大学 Amartya Sen 讲席）；Penn 页面＋Exa 人物库（1966 生、美国籍）核；首见 capability-approach</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">4956</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">美国</descrip>
+        <descrip type="life">1966–</descrip>
+        <langSec xml:lang="en"><termSec><term>Prah Ruger, Jennifer</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>詹妮弗·普拉·鲁格</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-bf47ee87b951f7cd">
         <descrip type="key">Qāḍī Abū Naṣr</descrip>
@@ -75813,6 +75903,36 @@
         <descrip type="life">1950–</descrip>
         <langSec xml:lang="en"><termSec><term>Tye, Michael / Michael Tye</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>迈克尔·泰</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-e1d3bbfe03d32c6a">
+        <descrip type="key">Tuomela, Raimo</descrip>
+        <descrip type="source">音译（社会哲学与集体意向性；赫尔辛基大学）；Wikipedia＋BnF 规范标目（1940-10-09／2020-11-22，Helsinki）＋芬兰语 Wikipedia 核；首见 collective-intentionality</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">4953</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">芬兰</descrip>
+        <descrip type="life">1940–2020</descrip>
+        <langSec xml:lang="en"><termSec><term>Tuomela, Raimo</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>雷莫·图奥梅拉</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="p-a321b33d17f97cca">
+        <descrip type="key">Talbot, Ann</descrip>
+        <descrip type="source">音译（洛克与旅行文献研究）；Academia 页面（牛津）＋Brill 作者简介（2008 博尔顿大学博士）核，生年未见；首见 collins</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">ren-ming</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">4958</descrip>
+        <descrip type="firstOccurrence">I-c-b5</descrip>
+        <descrip type="nationality">英国</descrip>
+        <descrip type="life">当代</descrip>
+        <langSec xml:lang="en"><termSec><term>Talbot, Ann</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>安·塔尔博特</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="p-36bb6de601b82a54">
         <descrip type="key">Ubaldo</descrip>

@@ -323,6 +323,7 @@
 | ʿAbd al-Laṭīf al-Baghdādī | عبداللطيف البغدادي；Abd al-Latif（简形） | 阿卜杜勒·拉蒂夫·巴格达迪 | 巴格达／伊斯兰哲学 | 1162–1231 | theology-aristotle；语料回收（全目录） | 学界惯例（12–13 世纪巴格达学者）；凭证 2026-11-08；籍属/生卒联网查证：Wikidata Q307277（2026-11-20 查，凭证 verify-2026-11-20-people.tsv）；合并：原“Abd al-Latif（首现 语料回收（全目录），词汇表并网迁入）”与本人同指，生卒同为 1162–1231；简形入别名（2026-11-22 查，凭证 arabic-batch2-2026-11-22.tsv） | 2026-11-22 |
 | ʿAyn al-Quḍāt | — | 艾因·古达特（哈马丹的艾因·古达特；亦作“艾因·库扎特”） | 波斯／伊斯兰神秘主义 | 1098–1131 | al-qudat；语料回收（arabic-islamic-mysticism） | 学界惯例（SUMMARY 定名沿用；波斯苏菲哲学家）；2026-11-08 重复行合并：正形从 SUMMARY 题名“艾因·古达特”，旧行“艾因·库扎特”并此；籍属/生卒联网查证：Wikidata Q4115024（2026-11-20 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-20 |
 | Alexander Crum Brown | — | 亚历山大·克鲁姆·布朗 | 英国 | 1838–1932 | chemistry | 原文 en/c/chemistry.md:208 明载生卒 | 2026-12-29 |
+| Agnesina, Jacopo | — | 雅各波·阿涅西纳 | 意大利 | 1983– | I-c-b5 | 音译（早期近代哲学史，安东尼·柯林斯研究）；IdRef 157247244（1983 生、意大利）＋个人 CV 核；首见 collins | 2026-12-29 |
 
 ## B
 
@@ -709,6 +710,7 @@
 | Butterfield, Herbert | — | 赫伯特·巴特菲尔德 | 英国 | 1900–1979 | oakeshott | 学界通行汉译（《历史的辉格解释》中译本）；凭证 2026-11-07；籍属/生卒联网查证：GND 规范标目 gnd 118675079（2026-11-14 查，凭证 verify-2026-11-14-gnd-d.tsv） | 2026-11-14 |
 | Byron, Lord | — | 拜伦 | 英国／文学 | 1788–1824 | environmental-aesthetics | 千年通行（拜伦勋爵）；籍属/生卒联网查证：GND 规范标目 gnd 118518208（2026-11-14 查，凭证 verify-2026-11-14-gnd-d.tsv） | 2026-11-14 |
 | Bertrando Spaventa | — | 贝尔特拉多·斯帕文塔 | 意大利 | 1817–1883 | croce | 学界通行汉译；意大利黑格尔主义代表 | 2026-12-29 |
+| Boden, Margaret A. | — | 玛格丽特·博登 | 英国 | 1936–2025 | I-c-b5 | 学界通行音译（认知科学与 AI 哲学家，萨塞克斯大学）；英国学术院讣传（1936-11-26 生／2025-07-18 卒）＋Wikipedia 核；首见 chance-randomness | 2026-12-29 |
 
 ## C
 
@@ -1274,6 +1276,8 @@
 | d’Entrèves, Alessandro Passerin | — | 亚历山德罗·帕塞林·登特列夫 | 意大利／法哲学家 | 1902–1985 | grotius | 学界通行汉译（《自然法》作者，中译本作“登特列夫”）；凭证 2026-11-12 | 2026-11-12 |
 | d’Este, Bianca Maria | — | 比安卡·玛丽亚·德斯特 | — | — | gianfrancesco-pico | 音译（传主之母） | 2026-11-09 |
 | David Vander Laan | — | 戴维·范德兰 | 美国 | — | concept-evil | 暂拟汉译；宗教认识论学者 | 2026-12-29 |
+| Damon, William | — | 威廉·戴蒙 | 美国 | 1944– | I-c-b5 | 音译（发展心理学，斯坦福荣休教授）；Wikipedia＋Stanford Profiles 核；首见 collective-intentionality | 2026-12-29 |
+| Desmaizeaux, Pierre | — | 皮埃尔·德迈佐 | 法国／英国 | 约 1673–1745 | I-c-b5 | 音译（胡格诺派文人，贝勒译者与传记作者，1708 归化英国）；Wikipedia＋Lumières.Lausanne（约 1673 生／1745-07-11 卒伦敦）核；首见 collins | 2026-12-29 |
 
 ## E
 
@@ -3276,6 +3280,7 @@
 | Myers, David N. | — | 戴维·迈尔斯 | 美国 | 1960– | scholem | 构词直译（犹太史学史）；凭证 2026-11-08 | 2026-11-08 |
 | Myhill, John | — | Myhill（现代学者，保留英文） | 美国 | 1928– | intuitionism | ADR-0022：无通行汉名者保留英文（构造集合论）；凭证 2026-11-10 | 2026-11-10 |
 | Maria Rosa Dalla Costa | — | 玛丽亚罗莎·达拉·科斯塔 | 意大利 | 1943– | cognitive-disability | 学界通行汉译；自治主义女性主义代表 | 2026-12-29 |
+| Miller, Seumas | — | 谢默斯·米勒 | 澳大利亚 | 1953– | I-c-b5 | 音译（社会行动哲学与应用伦理）；Wikidata Q112491198 生年 1953＋Charles Sturt University 与 Oxford Uehiro 页面核；首见 collective-intentionality | 2026-12-29 |
 
 ## N
 
@@ -3747,6 +3752,7 @@
 | Peter Vanderschraaf | — | 彼得·范德施拉夫 | 美国 | fl. 1990年代–2020年代 | convention | 暂拟汉译，待回源；首见 convention:43 | 2026-12-29 |
 | Philipp von Platz | — | 菲利普·冯·普拉茨 | 德国 | — | conscience | 暂拟汉译；当代学者 | 2026-12-29 |
 | Peter A. French | — | 彼得·弗伦奇 | 美国 | 1942– | collective-responsibility | 检索 2026-12-29（ASU 页面） | 2026-12-29 |
+| Prah Ruger, Jennifer | — | 詹妮弗·普拉·鲁格 | 美国 | 1966– | I-c-b5 | 音译（全球卫生伦理；宾夕法尼亚大学 Amartya Sen 讲席）；Penn 页面＋Exa 人物库（1966 生、美国籍）核；首见 capability-approach | 2026-12-29 |
 
 ## Q
 
@@ -4606,6 +4612,8 @@
 | Tycho Brahe | — | 第谷·布拉赫 | 丹麦 | 1546–1601 | 语料回收（全目录） | 学界通行汉译；审定库无相关命中（termonline-all 浏览器通道，2026-10-31）；籍属/生卒联网查证：SEP 原文 en/copernicus:854（2026-11-21 查，凭证 verify-2026-11-20-people.tsv） | 2026-11-21 |
 | Tychonoff, Andrey | — | 安德雷·吉洪诺夫 | 俄国／苏联 | 1906–1993 | axiom-choice | 学界通行汉译（吉洪诺夫定理）；凭证 2026-11-13 | 2026-11-13 |
 | Tye, Michael / Michael Tye | Michael Tye | 迈克尔·泰 | 美国／心灵哲学 | 1950– | 语料回收（specs/058 全库提取） | 学界通行音译；籍属/生卒联网查证：Wikidata Q708836（2026-11-22 查，凭证 people-wikidata-2026-11-22-b2.tsv） | 2026-11-22 |
+| Tuomela, Raimo | — | 雷莫·图奥梅拉 | 芬兰 | 1940–2020 | I-c-b5 | 音译（社会哲学与集体意向性；赫尔辛基大学）；Wikipedia＋BnF 规范标目（1940-10-09／2020-11-22，Helsinki）＋芬兰语 Wikipedia 核；首见 collective-intentionality | 2026-12-29 |
+| Talbot, Ann | — | 安·塔尔博特 | 英国 | 当代 | I-c-b5 | 音译（洛克与旅行文献研究）；Academia 页面（牛津）＋Brill 作者简介（2008 博尔顿大学博士）核，生年未见；首见 collins | 2026-12-29 |
 
 ## U
 

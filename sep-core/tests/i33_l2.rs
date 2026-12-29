@@ -47,8 +47,10 @@ fn pool_l2_recomputes_from_current_pool_and_persons() {
 
     let persons = fs::read_to_string(root.join("baseline/termbase/persons.tbx")).expect("读 persons.tbx 失败");
     let pkeys: std::collections::BTreeSet<String> = person_keys(&persons).into_iter().collect();
-    // 2026-12-29：I-c b3 人名收口新增 17 位（persons 4,935 → 4,952），其中 11 位本在 L2 差集内。
-    assert_eq!(pkeys.len(), 4_952);
+    // 2026-12-29：I-c b3 人名收口新增 17 位（persons 4,935 → 4,952），其中 11 位本在 L2 差集内；
+    // 同日后段再入 8 位（4,952 → 4,960，Boden／Tuomela／Miller／Damon／Prah Ruger／Agnesina／
+    // Talbot／Desmaizeaux），均不属 L2 差集，命中数不变。
+    assert_eq!(pkeys.len(), 4_960);
 
     let pool: serde_json::Value =
         serde_json::from_str(&fs::read_to_string(root.join("tasks/term-pool.json")).expect("读 term-pool.json 失败"))

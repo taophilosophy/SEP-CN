@@ -59,7 +59,7 @@ cugoano	war slavery	phrase	13	B_check	战俘奴役制	以战争捕获为正当�
 cugoano	mosaic bondage	phrase	8	A_direct	摩西律法下的奴役	《摩西律法》所容许、与美洲种族奴役性质不同的古代服侍制度；en/c/cugoano.md:111 语境核；首见 cugoano	registered	sq1
 cugoano	rights forfeiture	phrase	7	A_direct	权利丧失论	以犯罪或战败致丧失自然权利来为奴役辩护的论证；en/c/cugoano.md:77 语境核；首见 cugoano	registered	sq1
 cugoano	stolen goods	phrase	6	C_deferred		原文比喻用法（被买走的人即赃物），非术语；en/c/cugoano.md:47 语境核；首见 cugoano	reject_fragment	sq1
-cyrenaics	pathe	foreign	82	B_check	感受	昔勒尼派认识论核心词，指苦乐等当下直接经验到的自身状态；TBX 已有 pathê＝感受，本键仅变音符号省略；核证 2026-12-29（希英词典 páthē 通行作 feelings；本库 pathê 条已立）；首见 cyrenaics	verify	sq1
+cyrenaics	pathe	foreign	82	C_deferred	感受	昔勒尼派认识论核心词，指苦乐等当下直接经验到的自身状态；TBX 已有 pathê＝感受，本键仅变音符号省略；核证 2026-12-29（希英词典 páthē 通行作 feelings；本库 pathê 条已立）；首见 cyrenaics；库内已有 pathê＝感受（长音符省略形同指），不另立	merge_request	sq1
 cyrenaics	cyrenaic sects	phrase	6	A_direct	昔勒尼诸派	海勒尼期由塞奥多罗斯、赫格西亚斯与安尼刻里斯分领的三个支派；en/c/cyrenaics.md:7 语境核；首见 cyrenaics	registered	sq1
 cyrenaics	orthodox cyrenaics	phrase	6	A_direct	正统昔勒尼派	承阿里斯提波原义、以当下快乐为善的一系；en/c/cyrenaics.md:11 语境核；首见 cyrenaics	registered	sq1
 cyrenaics	living pleasantly	quoted	6	C_deferred		原文所引古代箴言式短语（telos 之表述），非术语；en/c/cyrenaics.md:147 语境核；首见 cyrenaics	reject_fragment	sq1
