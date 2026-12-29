@@ -153,7 +153,17 @@ fn marker_id(line: &str) -> Option<&str> {
 pub fn render_text(kind: Kind, records: &[Record], template: &str) -> Result<String, String> {
     use std::collections::{BTreeMap, HashMap, HashSet};
 
-    let by_id: HashMap<&str, &Record> = records.iter().map(|r| (r.id.as_str(), r)).collect();
+    // 2026-12-30 P0-3：`deprecated` 条目**不进渲染表**。
+    //
+    // 语义依据：`termbase withdraw` 的注释即写明「未用撤回：置 deprecated 并保留原行」——
+    // 「保留原行」指保留在 TBX 以备追溯，不是继续出现在供译审使用的登记册里。
+    // b7 cap 复核撤回的 8 条（`welfare state`、`legal norms` 等）曾被渲染进
+    // `zh/shu-yu-biao.md` 并参与 `check terms`，等于撤回没有生效。
+    //
+    // 实现：构造 live（非 deprecated）的 owned 副本，渲染与 `missing` 检查都只看它，
+    // 否则被跳过的 deprecated 会被判成「模板未覆盖」而假红。
+    let live: Vec<Record> = records.iter().filter(|r| r.status != "deprecated").cloned().collect();
+    let by_id: HashMap<&str, &Record> = live.iter().map(|r| (r.id.as_str(), r)).collect();
     let mut used: HashSet<String> = HashSet::new();
     let mut out = String::new();
     let mut section = String::new();
@@ -161,7 +171,7 @@ pub fn render_text(kind: Kind, records: &[Record], template: &str) -> Result<Str
         let s = line.trim_end_matches(['\n', '\r']).trim();
         if let Some(rest) = s.strip_prefix("## ") {
             if !section.is_empty() {
-                flush_section(kind, records, &section, &mut used, &mut out);
+                flush_section(kind, &live, &section, &mut used, &mut out);
             }
             section = rest.trim().to_string();
             out.push_str(line);
@@ -178,10 +188,10 @@ pub fn render_text(kind: Kind, records: &[Record], template: &str) -> Result<Str
         out.push_str(line);
     }
     if !section.is_empty() {
-        flush_section(kind, records, &section, &mut used, &mut out);
+        flush_section(kind, &live, &section, &mut used, &mut out);
     }
     let mut missing: BTreeMap<String, Vec<String>> = BTreeMap::new();
-    for r in records {
+    for r in &live {
         if !used.contains(&r.id) {
             missing.entry(r.section.clone()).or_default().push(r.id.clone());
         }

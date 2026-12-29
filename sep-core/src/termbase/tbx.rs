@@ -600,6 +600,23 @@ pub fn validate(records: &[Record], kind: Kind) -> Vec<String> {
         if rec.view != kind.view() {
             errors.push(format!("{} view 非法: {}", rec.id, rec.view));
         }
+        // 2026-12-30 P1-2：persons 的 profile 固定字段必填。
+        //
+        // 依据：`baseline/termbase/tbx-person-profile.md` 规定人名条目固定
+        // `subjectField=人名`、`definition=人名条目`（073-I32 已裁 B）。
+        // 2026-12-29 新增的 25 位人名全部漏填，而 `termbase check --kind persons`
+        // 当时不查这两字段故报绿——此处补为硬校验。
+        if kind == Kind::Persons {
+            if rec.field.trim() != "人名" {
+                errors.push(format!(
+                    "{} persons 的 subjectField 须为「人名」，实为「{}」",
+                    rec.id, rec.field
+                ));
+            }
+            if rec.definition.trim().is_empty() {
+                errors.push(format!("{} persons 缺 definition（应为「人名条目」）", rec.id));
+            }
+        }
         let expect = id_for(kind, &rec.key);
         if rec.id != expect {
             errors.push(format!("{} id 与 key 不匹配（应为 {}）", rec.id, expect));

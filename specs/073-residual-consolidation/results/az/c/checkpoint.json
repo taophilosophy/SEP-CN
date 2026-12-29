@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b6-slices-done",
+  "status": "b8-sq2-done",
   "at": "2026-12-29",
   "baseline": {
     "head": "1ca9f66c9",
@@ -252,7 +252,7 @@
     "(本批明细见 writeplan-2026-12-10.tsv)",
     "(本批明细见 writeplan-2026-12-10.tsv)"
   ],
-  "concept_rows": 791,
+  "concept_rows": 2170,
   "manifest": "tasks/manifests/2026-12-09-azc-pilot.json",
   "findings": [
     "变体折叠保守复数→单数：46 条 registered_variant；cancer stem cells→cancer stem cell、stem cells→stem cell",
@@ -568,11 +568,10 @@
     "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
     "adjudication": "results/az/c/adjudication-b21.tsv"
   },
-  "registered_total": 809,
-  "registered_total_scope": "全波累计实写（c 波全部 adjudication*.tsv 中 exit=registered 的行，按 12-29 前历史批 192＋b3 322＋b4 238＋b5 38＋b6 19＝809 计；去重后唯一键亦为 809，0 重复，全部在 terms.tbx 且全部有概念行）",
-  "concept_rows": 1974,
-  "concept_rows_scope": "baseline/term-concepts.md 的数据行数（排除表头与分隔行）",
-  "counts_updated_at": "2026-12-29",
+  "registered_total": 1022,
+  "registered_total_scope": "全波累计 registered 出口且键或别名实存于 terms.tbx（b3 322＋b4 238＋b5 38＋b6 19＋b7 净 182＋b8 净 21＋历史批 192＋pilot/b2 等，按逐件去重后计 1,022）；另 8 条 b7 超 cap 撤回者已 deprecated，不计入本字段",
+  "concept_rows_scope": "baseline/term-concepts.md 数据行（排除表头、分隔行与非数据行）；2026-12-30 已清 22 条并键孤儿行与 1 条污染行",
+  "counts_updated_at": "2026-12-30",
   "counts_note": "2026-12-29 复核发现此前的 registered_total=791 与 concept_rows=791 为 b3 前后某中间时点的陈旧快照，口径不明且无法闭式复算（809／788／913 均对不上 791）；本轮按 i-az-sweep.md §11.2 先定口径（registered_total_scope）再填实测值。states 块的 registered=236 为 b3 前时点，勿与本字段混读。",
   "sq_batches": {
     "sq1": {
@@ -835,5 +834,28 @@
       "note": "b3–b6 逐轮切片队列已全部裁尽；c 波 171 件在 slices 口径下均完成"
     },
     "next": "c 波余量 triage：池 18,467 条 new 未逐条标记，按 §10.1 补 triage 后方可宣告波闭合"
+  },
+  "tbx_status": {
+    "current": 11331,
+    "deprecated": 8,
+    "total": 11339
+  },
+  "b7_sweep": {
+    "registered_in_ledger": 185,
+    "withdrawn_over_cap": 8,
+    "merged_into_existing": 77,
+    "net_active_after_merge": 108,
+    "adjudicated_rows": 1400,
+    "note": "2026-12-30 复核：185 条 registered 中 77 条经撞形复核并键至既有键，8 条超 cap 撤回 deprecated，净增 100 条 active（11,210→11,310，与 b8 前 TBX 读数一致）"
+  },
+  "b8_sweep": {
+    "registered_in_ledger": 29,
+    "adjudicated_rows": 400,
+    "slices_done": [
+      "sq1",
+      "sq2"
+    ],
+    "tbx_after": 11339,
+    "note": "sq1 14 条＋sq2 15 条；第一片 5 条单复数孪生改判 merge_request，第二片 1 条同译法改判；H1-H4 预检全过"
   }
 }
