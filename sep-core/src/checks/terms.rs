@@ -1748,7 +1748,11 @@ mod tests {
         assert_eq!(rows[0].trans, "词项");
         assert!(warns.is_empty(), "{warns:?}");
         // 同形的六列真表头仍必须被丢弃（首格为 `键`，其余各格为表头词）。
-        assert!(!is_data_row(&["键".to_string(), "原文".to_string(), "译法".to_string()]));
+        assert!(!is_data_row(&[
+            "键".to_string(),
+            "原文".to_string(),
+            "译法".to_string()
+        ]));
         // 其余表头词作键时也要计入（覆盖 HEADER_WORDS 全表口径）。
         for w in ["原文", "译法", "人名", "文献", "条目"] {
             let p = root.join(format!("hdrkey-{w}.md"));

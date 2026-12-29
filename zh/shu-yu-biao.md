@@ -996,7 +996,7 @@
 | Bildung | Bildung | 教化（伽达默尔语境） | 语料回收 | 学界惯例（伽达默尔《真理与方法》通行）；审定“教化”（教育学名词 2013，中国教育史：儒家政教主张）系汉字同形异概念，不采（2026-11-26 界面复核） | 2026-11-26 |
 | binarium famosissimum | binarium famosissimum | 最著名的一对 | 语料回收（词汇表并网） | 拉丁术语，学界通行义译；词汇表并网（ADR-0036）；学界通行（binarium famosissimum 的英文别称）；2026-11-20 同概念合并（旧键 `most famous pair` 并入）；FLAG 裁定 2026-11-21：同概念行 most famous pair 已于 2026-11-20 并入本行，重复登记疑虑解除（维持现译） | 2026-11-21 |
 | binary operation | — | 二元运算 | 语料回收（specs/050 候选池） | 条目语境研判（条目语境（代数/逻辑）通行二元运算；审定“二进制操作”为计算机硬件义不采）；审定名词库（termonline-all·计算机科学技术·计算机体系结构·处理系统，2026-11-18 JWT 直连凭证，审定作“二进制操作”） | 2026-11-19 |
-| binary relation | — | 二元关系 | 语料回收（specs/050 候选池） | 海峡两岸名词对照库（termonline-all·信息科学技术，2026-11-18 JWT 直连凭证；非审定公布库） | 2026-11-25 |
+| binary relation | — | 二元关系 | 语料回收（specs/050 候选池） | 海峡两岸名词对照库（termonline-all·信息科学技术，2026-11-18 JWT 直连凭证；非审定公布库）；撞形处置 2026-12-30：同形异义（two-place relation 逻辑元数义／binary relation 集合论关系义），按条目语境区分，不合并 | 2026-11-25 |
 | binder | — | 约束子 | logic-hybrid | 学界通行（∀/↓ 绑定名项的算子）；凭证 2026-11-09 | 2026-11-09 |
 | binding theory | — | 约束理论 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all·语言学，凭证 2026-11-23） | 2026-11-23 |
 | Bindung | — | 约束（亦作“承诺”） | dilthey 首译 | 狄尔泰伦理学术语（与义务感 Verbindlichkeit 相随）；本词条括注原文；凭证 2026-11-11；撞形改定 2026-11-21：狄尔泰 Bindung 约束；承诺归 promises | 2026-11-21 |
@@ -9100,7 +9100,7 @@
 | Self-Defense | — | 自卫 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库不一致（termonline-all 凭证 2026-11-13） | 2026-11-13 |
 | self-determination | — | 自我决定 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·社会学名词·跨学科社会学·社会工作·社会工作的价值观，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | Self-Doubt | — | 自我怀疑 | 语料回收（词汇表并网） | 学界惯例（词汇表并网迁移）；词汇表并网（ADR-0036）；审定库无相关命中（termonline-all 凭证 2026-11-13；2026-11-26 界面精确匹配复核：0 条） | 2026-11-26 |
-| self-esteem | — | 自尊 | ricoeur | 利科术语（estime de soi），与 self-respect“自我尊重”分列；凭证 2026-11-11 | 2026-11-11 |
+| self-esteem | — | 自尊 | ricoeur | 利科术语（estime de soi），与 self-respect“自我尊重”分列；凭证 2026-11-11；撞形处置 2026-12-30：同形异义（amour propre 卢梭的自爱／自尊义取决他人评价，与 self-esteem 利科式自我评价义异），按条目语境区分，不合并 | 2026-11-11 |
 | self-evidence | — | 自明性 | 首现（intuitionism-ethics） | 学界惯例（认识论通行）；凭证 2026-11-08 | 2026-11-08 |
 | self-evident | — | 自明的 | 首现（intuitionism-ethics） | 学界惯例（认识论通行）；凭证 2026-11-08 | 2026-11-08 |
 | self-exemplification | — | 自我例示 | god-necessary-being | 学界通行（属性例示自身；与例示 exemplification 同族） | 2026-11-09 |

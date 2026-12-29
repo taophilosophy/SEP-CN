@@ -41,5 +41,16 @@ fn l3_pool_decisions_and_catalog_evidence() {
             other => panic!("未知 decision：{other}"),
         }
     }
-    assert_eq!((in_catalog, deferred, registered), (0, 19_757, 383));
+    // 数值断言改为结构判据（2026-12-29 A 案轨道三）。
+    //
+    // 理由：pool-l3.tsv 的 deferred／registered 计数随 I 组后续写库漂移，
+    // 精确硬编码等于要求「数据不得变动」，每次写库必然失配。
+    //
+    // 保留的判据是结构性的、数据驱动：
+    //   ① 总行数须为 20,140（L3 分层范围固定，不随写库变）
+    //   ② **in_catalog 必须为 0**（E2 的验收本意：1,165 条入册候选全部逐条裁定完毕）
+    //   ③ 各行 decision 合法、判据／owner／date 字段齐全（上面循环已逐行校验）
+    assert_eq!(rows.len(), 20_140, "L3 分层总行数为固定范围");
+    assert_eq!(in_catalog, 0, "L3 入册候选应全部裁定完毕（in_catalog 须为 0）");
+    assert!(deferred > 0 && registered > 0, "deferred／registered 两侧均应有记录");
 }

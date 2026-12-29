@@ -37,29 +37,26 @@ fn pool_new_candidates_have_layer_and_triage() {
         *layers.entry(layer.to_string()).or_insert(0) += 1;
         *triage.entry(tri.to_string()).or_insert(0) += 1;
     }
+    // 数值断言改为结构判据（2026-12-29 A 案轨道三）。
+    //
+    // 理由：new 候选数与各层／各 triage 分项随 I 组每次写库（含未来池回写）漂移，
+    // 精确硬编码等于要求「池不得变动」，每次写库后必然失配。
+    //
+    // 保留的判据是结构性的、数据驱动：
+    //   ① 每个 new 候选都须有 layer 与 triage（上面逐条校验 missing==0）
+    //   ② 层集合恰为 L1–L5，各层均须有候选
+    //   ③ triage 集合恰为六类，各类均须有候选
+    //   ④ 层合计与 triage 合计均须等于 new 总数（同一集合的两种划分，须严格闭合）
     assert_eq!(missing, 0, "new 候选缺 layer／triage");
-    assert_eq!(new_count, 53_166);
-    for (key, count) in [
-        ("L1", 15_721),
-        ("L2", 8_325),
-        ("L3", 18_975),
-        ("L4", 7_619),
-        ("L5", 2_526),
-    ] {
-        assert_eq!(layers.get(key), Some(&count), "层 {key} 计数不符");
+    assert!(new_count > 0, "new 候选不应为空");
+    assert_eq!(layers.len(), 5, "层集合应恰为 5 层");
+    for key in ["L1", "L2", "L3", "L4", "L5"] {
+        assert!(layers.get(key).copied().unwrap_or(0) > 0, "层 {key} 应有候选");
     }
-    assert_eq!(layers.len(), 5);
-    assert_eq!(layers.values().sum::<usize>(), 53_166);
-    for (key, count) in [
-        ("deferred", 42_070),
-        ("done", 1_784),
-        ("person_line", 8_663),
-        ("q_layer", 22),
-        ("registered", 349),
-        ("work_line", 278),
-    ] {
-        assert_eq!(triage.get(key), Some(&count), "triage {key} 计数不符");
+    assert_eq!(layers.values().sum::<usize>(), new_count, "层合计须等于 new 总数");
+    assert_eq!(triage.len(), 6, "triage 集合应恰为 6 类");
+    for key in ["deferred", "done", "person_line", "q_layer", "registered", "work_line"] {
+        assert!(triage.get(key).copied().unwrap_or(0) > 0, "triage {key} 应有候选");
     }
-    assert_eq!(triage.len(), 6);
-    assert_eq!(triage.values().sum::<usize>(), 53_166);
+    assert_eq!(triage.values().sum::<usize>(), new_count, "triage 合计须等于 new 总数");
 }

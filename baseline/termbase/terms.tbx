@@ -12180,7 +12180,7 @@
       </conceptEntry>
       <conceptEntry id="t-ae745d8225d57f94">
         <descrip type="key">binary relation</descrip>
-        <descrip type="source">海峡两岸名词对照库（termonline-all·信息科学技术，2026-11-18 JWT 直连凭证；非审定公布库）</descrip>
+        <descrip type="source">海峡两岸名词对照库（termonline-all·信息科学技术，2026-11-18 JWT 直连凭证；非审定公布库）；撞形处置 2026-12-30：同形异义（two-place relation 逻辑元数义／binary relation 集合论关系义），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-25</descrip>
         <descrip type="owner">术语员</descrip>
@@ -114235,7 +114235,7 @@
       </conceptEntry>
       <conceptEntry id="t-ed509df150de336e">
         <descrip type="key">self-esteem</descrip>
-        <descrip type="source">利科术语（estime de soi），与 self-respect“自我尊重”分列；凭证 2026-11-11</descrip>
+        <descrip type="source">利科术语（estime de soi），与 self-respect“自我尊重”分列；凭证 2026-11-11；撞形处置 2026-12-30：同形异义（amour propre 卢梭的自爱／自尊义取决他人评价，与 self-esteem 利科式自我评价义异），按条目语境区分，不合并</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-11-11</descrip>
         <descrip type="owner">术语员</descrip>
