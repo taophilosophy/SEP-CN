@@ -725,7 +725,7 @@
       "W_work": 7,
       "A_direct": 7
     },
-    "applied": "results/az/c/write-apply-b5-2026-12-29.log",
+    "applied": "results/az/c/write-apply-b5-2026-12-29.txt",
     "writeplan": "results/az/c/writeplan-b5-2026-12-29.tsv",
     "tbx_entries_after": 11191,
     "collision_groups_after": 285,
