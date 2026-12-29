@@ -2165,3 +2165,10 @@
 | temporal reflection | 把时间方向反转而保持其余物理量不变的操作 | 科学、逻辑与数学.物理科学哲学 |  | D1 | spacetime-convensimul |
 | decision problem | 判定某对象是否属于给定集合的可计算性问题 | 科学、逻辑与数学.逻辑学与逻辑哲学 |  | D1 | logic-dynamic |
 | epistemic state | 认知者关于世界的信念与置信度的状态描述 | 形而上学与认识论.认识论 |  | D1 | quantum-bayesian |
+| contingent being | 存在但本性上可以不存在的受造存在者 | 西方哲学史.中世纪哲学 |  | D1 | cosmological-argument |
+| conversational implicature | 说话者借违反会话准则而隐含传达的意义 | 形而上学与认识论.语言哲学 |  | D1 | compositionality |
+| doxastic state | 主体对命题持相信态度时所处的心理状态 | 形而上学与认识论.心灵哲学 |  | D1 | clinical-research |
+| fine art | 以审美价值为主要目的、区别于实用技艺的艺术门类 | 价值理论.美学 |  | D1 | creativity |
+| mental events | 在时间中发生、具有心理内容的事件 | 形而上学与认识论.心灵哲学 |  | D1 | consciousness-higher |
+| normative reason | 为行动或态度提供规范性支持的理由 | 价值理论.规范伦理学 | 关联：practical reasons | D1 | capitalism |
+| ordered pair | 由两个元素按次序构成、次序不同即为不同对象的集合论构型 | 科学、逻辑与数学.数学哲学 |  | D1 | causal-models |

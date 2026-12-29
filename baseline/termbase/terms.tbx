@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=11318; keys_unique=11318; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
+    <encodingDesc><p>entries=11311; keys_unique=11311; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -14510,7 +14510,7 @@
         <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
         <descrip type="definition">作为理论体系公理基础、不待他律推出的定律</descrip>
         <descrip type="source">科学哲学通行译“基本定律”（basic law）；检索 2026-12-29 确认；首见 carnap；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -22026,14 +22026,16 @@
       </conceptEntry>
       <conceptEntry id="t-ec57148d616c18b1">
         <descrip type="key">contingent being</descrip>
+        <descrip type="formerId">t-a172e2c9ad21a199</descrip>
         <descrip type="source">学界通行汉译（模态形而上学）；凭证 2026-11-07</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-07</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">C</descrip>
         <descrip type="order">1627</descrip>
         <descrip type="firstOccurrence">object 首译</descrip>
+        <descrip type="alias">contingent beings</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>偶然存在者</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-0adc36057cef79f8">
@@ -22484,14 +22486,16 @@
       </conceptEntry>
       <conceptEntry id="t-405df8dad79e7ddc">
         <descrip type="key">conversational implicature</descrip>
+        <descrip type="formerId">t-fdaff2ac0678b3bd</descrip>
         <descrip type="source">审定名词库（termonline-all·语言学，凭证 2026-11-23）</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-23</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">C</descrip>
         <descrip type="order">1665</descrip>
         <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
+        <descrip type="alias">conversational implicatures</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>会话含义（亦作“会话隐含”，审定形）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-6fb12ab7dfc352c7">
@@ -29404,21 +29408,6 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>组合语义学</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-a172e2c9ad21a199">
-        <descrip type="key">contingent beings</descrip>
-        <descrip type="subjectField">西方哲学史.中世纪哲学</descrip>
-        <descrip type="definition">存在但本性上可以不存在的受造存在者</descrip>
-        <descrip type="source">中世纪与宗教哲学通行（contingent being 通译“偶然存在物”或“可有可无的存在者”）；首见 cosmological-argument；凭据类型：学界惯例</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">C</descrip>
-        <descrip type="order">11289</descrip>
-        <descrip type="firstOccurrence">cosmological-argument</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>偶然存在物</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-6dbecf4a6e560102">
         <descrip type="key">central fire</descrip>
         <descrip type="subjectField">西方哲学史.古代哲学</descrip>
@@ -29449,28 +29438,13 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>受造存在者</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-fdaff2ac0678b3bd">
-        <descrip type="key">conversational implicatures</descrip>
-        <descrip type="subjectField">形而上学与认识论.语言哲学</descrip>
-        <descrip type="definition">说话者借违反会话准则而隐含传达的意义</descrip>
-        <descrip type="source">语用学通行译“会话隐涵”（conversational implicature，格莱斯术语）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">C</descrip>
-        <descrip type="order">11339</descrip>
-        <descrip type="firstOccurrence">compositionality</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>会话隐涵</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-d3fe65515655cf05">
         <descrip type="key">celestial bodies</descrip>
         <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
         <descrip type="definition">位于地球大气层之外、按力学规律运行的自然物体，如恒星与行星</descrip>
         <descrip type="relatedConcept">上位：natural philosophy；关联：celestial spheres；关联：celestial mechanics</descrip>
         <descrip type="source">概念可立且译形有库内既有用例：文艺复兴自然哲学以天体为有感知的宇宙构件（原文 some entities such as celestial bodies and light possess a sense）；译“天体”，“天体”在库内 zh/e/environmental-aesthetics.md、zh/n/newton-principia.md 等篇同用；首见 campanella.md:31；凭据类型：原文语境核＋库内译形核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -29500,7 +29474,7 @@
         <descrip type="subjectField">形而上学与认识论.语言哲学</descrip>
         <descrip type="definition">说话者借话语使听者识别其意图的意图</descrip>
         <descrip type="source">语用学通行译“交际意图”（communicative intention，格莱斯）；检索 2026-12-29 确认；首见 chinese-logic-language；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -35118,29 +35092,17 @@
       </conceptEntry>
       <conceptEntry id="t-4ad5bb8f34b1c742">
         <descrip type="key">doxastic state</descrip>
+        <descrip type="formerId">t-163120a16d4e750c</descrip>
         <descrip type="source">学界惯例（与 belief state 信念状态同义）；凭证 2026-11-08</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-08</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">D</descrip>
-        <descrip type="order">2299</descrip>
-        <descrip type="firstOccurrence">首现（imprecise-probabilities）</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>信态</term></termSec></langSec>
-      </conceptEntry>
-      <conceptEntry id="t-163120a16d4e750c">
-        <descrip type="key">doxastic states</descrip>
-        <descrip type="formerId">t-0721cc65a0bb15e9</descrip>
-        <descrip type="source">学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23</descrip>
         <descrip type="status">current</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">D</descrip>
-        <descrip type="order">2300</descrip>
-        <descrip type="firstOccurrence">语料回收（specs/058 全库提取）</descrip>
-        <descrip type="alias">belief states</descrip>
-        <langSec xml:lang="zh-Hans"><termSec><term>信念状态</term></termSec></langSec>
+        <descrip type="order">2299</descrip>
+        <descrip type="firstOccurrence">首现（imprecise-probabilities）</descrip>
+        <descrip type="alias">doxastic states；belief states</descrip>
+        <langSec xml:lang="zh-Hans"><termSec><term>信态</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c63798dfe80a701c">
         <descrip type="key">doxastic theory (of the basing relation)</descrip>
@@ -45552,7 +45514,7 @@
         <descrip type="subjectField">形而上学与认识论.认识论</descrip>
         <descrip type="definition">由经验观察与实验所支撑的知识</descrip>
         <descrip type="source">认识论通行术语，指由感觉经验获得或由经验所证成的知识，与先验知识对举；核证 2026-12-29（库内 a priori knowledge＝先天知识、sense experience＝感觉经验 同族；中文哲学文献通行“经验知识”）；首见 carnap.md:27；凭据类型：在册比对核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -46788,14 +46750,16 @@
       </conceptEntry>
       <conceptEntry id="t-ca9942acaf5f9ae0">
         <descrip type="key">fine art</descrip>
+        <descrip type="formerId">t-cd8a5f41f1609177</descrip>
         <descrip type="source">学界惯例；美学通行（Kant 美的艺术；复数 fine arts 同形）；凭证 2026-11-25</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-25</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">F</descrip>
         <descrip type="order">2971</descrip>
         <descrip type="firstOccurrence">语料回收（引号片段审计 2026-11-25）</descrip>
+        <descrip type="alias">fine arts</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>美的艺术（亦作“美术”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-afbf901afccf4523">
@@ -49952,21 +49916,6 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>有限状态自动机</term></termSec></langSec>
       </conceptEntry>
-      <conceptEntry id="t-cd8a5f41f1609177">
-        <descrip type="key">fine arts</descrip>
-        <descrip type="subjectField">价值理论.美学</descrip>
-        <descrip type="definition">以审美价值为主要目的、区别于实用技艺的艺术门类</descrip>
-        <descrip type="source">美学通行（fine arts 通译“美的艺术”或“美术”）；首见 creativity</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">F</descrip>
-        <descrip type="order">11225</descrip>
-        <descrip type="firstOccurrence">creativity</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>美的艺术</term></termSec></langSec>
-      </conceptEntry>
       <conceptEntry id="t-a7134f93ad7f0cdd">
         <descrip type="key">field equations</descrip>
         <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
@@ -50017,7 +49966,7 @@
         <descrip type="subjectField">价值理论.政治与社会哲学</descrip>
         <descrip type="definition">在机会分配上要求实质平等而非仅形式开放的原则</descrip>
         <descrip type="source">政治哲学通行译“公平的平等”（fair equality of opportunity 之核心语，罗尔斯）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -73398,7 +73347,7 @@
         <descrip type="subjectField">价值理论.法哲学</descrip>
         <descrip type="definition">由国家强制力保障、规定权利义务的规范</descrip>
         <descrip type="source">法哲学通行译“法律规范”（legal norm）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -76133,14 +76082,16 @@
       </conceptEntry>
       <conceptEntry id="t-4dd8bcbfee4652ae">
         <descrip type="key">mental events</descrip>
+        <descrip type="formerId">t-4690d168905ff02a</descrip>
         <descrip type="source">学界惯例（心灵哲学通行）；审定库无直接收录（凭证 2026-10-29；2026-11-26 界面精确匹配复核：心理事件 0 条）</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-26</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">M</descrip>
         <descrip type="order">4889</descrip>
         <descrip type="firstOccurrence">语料回收</descrip>
+        <descrip type="alias">mental event</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>心理事件（戴维森语境）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-14823ffd3c20a2ba">
@@ -83161,7 +83112,7 @@
         <descrip type="definition">用以归属信念、知道、意愿等状态与能力的语汇，其逻辑地位属行为倾向而非内在实体</descrip>
         <descrip type="relatedConcept">上位：concept；关联：mind</descrip>
         <descrip type="source">概念可立且译形经核证：赵东阁《从形而上学实体到语言分析：赖尔对身心二元论的哲学重估》（《哲学进展》2026 年第 15 卷第 5 期，218–223 页）通篇作“心理概念”；刘建荣译赖尔《心的概念》（上海译文出版社，1988）；原文 mental concepts 指赖尔所析 believing／knowing 等概念；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29）</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
@@ -83200,21 +83151,6 @@
         <descrip type="firstOccurrence">capability-approach</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>道德上相关的</term></termSec></langSec>
-      </conceptEntry>
-      <conceptEntry id="t-4690d168905ff02a">
-        <descrip type="key">mental event</descrip>
-        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
-        <descrip type="definition">在时间中发生、具有心理内容的事件</descrip>
-        <descrip type="source">心灵哲学通行译“心理事件”（mental event）；检索 2026-12-29 确认；首见 consciousness-higher；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">M</descrip>
-        <descrip type="order">11393</descrip>
-        <descrip type="firstOccurrence">consciousness-higher</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>心理事件</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
@@ -86403,14 +86339,16 @@
       </conceptEntry>
       <conceptEntry id="t-f73901075de0298a">
         <descrip type="key">normative reason</descrip>
+        <descrip type="formerId">t-1f5fab4ac2b64b21</descrip>
         <descrip type="source">学界惯例；理由论通行（与 motivating reason 动机理由对举）；凭证 2026-11-25</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-25</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">N</descrip>
         <descrip type="order">5577</descrip>
         <descrip type="firstOccurrence">语料回收（伦理学族扫描 2026-11-25）</descrip>
+        <descrip type="alias">normative reasons</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>规范理由</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-0fc02ca251771dee">
@@ -87833,22 +87771,6 @@
         <descrip type="firstOccurrence">chaos.md:42</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>非线性动力学</term></termSec></langSec>
-      </conceptEntry>
-      <conceptEntry id="t-1f5fab4ac2b64b21">
-        <descrip type="key">normative reasons</descrip>
-        <descrip type="subjectField">价值理论.规范伦理学</descrip>
-        <descrip type="definition">为行动或态度提供规范性支持的理由</descrip>
-        <descrip type="relatedConcept">关联：practical reasons</descrip>
-        <descrip type="source">伦理与行动哲学通行（normative reason 通译“规范性理由”）；首见 capitalism</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">N</descrip>
-        <descrip type="order">11229</descrip>
-        <descrip type="firstOccurrence">capitalism</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>规范性理由</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-fc524bda651988ad">
         <descrip type="key">natural kind terms</descrip>
@@ -89739,14 +89661,16 @@
       </conceptEntry>
       <conceptEntry id="t-36d3371e0358942c">
         <descrip type="key">ordered pair</descrip>
+        <descrip type="formerId">t-f729b259b9627b8e</descrip>
         <descrip type="source">集合论通行译名；凭证 2026-11-09；2026-11-15 补亦作（审定形，两形并行）</descrip>
         <descrip type="status">current</descrip>
-        <descrip type="date">2026-11-15</descrip>
+        <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>
         <descrip type="section">O</descrip>
         <descrip type="order">5768</descrip>
         <descrip type="firstOccurrence">quine-nf</descrip>
+        <descrip type="alias">ordered pairs</descrip>
         <langSec xml:lang="zh-Hans"><termSec><term>有序对（亦作“序偶”）</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8a4ba3186720a20e">
@@ -90930,21 +90854,6 @@
         <descrip type="firstOccurrence">consciousness-temporal</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>重叠模型</term></termSec></langSec>
-      </conceptEntry>
-      <conceptEntry id="t-f729b259b9627b8e">
-        <descrip type="key">ordered pairs</descrip>
-        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
-        <descrip type="definition">由两个元素按次序构成、次序不同即为不同对象的集合论构型</descrip>
-        <descrip type="source">集合论通行译“有序对”（ordered pair）；检索 2026-12-29 确认；首见 causal-models；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
-        <descrip type="date">2026-12-29</descrip>
-        <descrip type="owner">术语员</descrip>
-        <descrip type="view">shu-yu</descrip>
-        <descrip type="section">O</descrip>
-        <descrip type="order">11271</descrip>
-        <descrip type="firstOccurrence">causal-models</descrip>
-        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
-        <langSec xml:lang="zh-Hans"><termSec><term>有序对</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e75eda262101f3bc">
         <descrip type="key">omnipotent agent</descrip>
@@ -141368,7 +141277,7 @@
         <descrip type="subjectField">价值理论.政治与社会哲学</descrip>
         <descrip type="definition">以保障公民基本福利为职责、介入再分配的国家形态</descrip>
         <descrip type="source">政治哲学通行译“福利国家”（welfare state）；检索 2026-12-29 确认；首见 capitalism；凭据类型：学界惯例＋联网核</descrip>
-        <descrip type="status">current</descrip>
+        <descrip type="status">deprecated</descrip>
         <descrip type="date">2026-12-29</descrip>
         <descrip type="owner">术语员</descrip>
         <descrip type="view">shu-yu</descrip>

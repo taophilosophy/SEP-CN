@@ -1800,7 +1800,7 @@
 | contextualism | — | 语境主义 | 语料回收 | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核一致（termonline-all 浏览器通道凭证 2026-10-29；2026-11-25 界面精确匹配复核在案） | 2026-11-25 |
 | continental philosophy | — | 大陆哲学 | epistemology-latin-america 首译 | 学界通行（与 analytic philosophy 分析哲学对举） | 2026-11-11 |
 | contingency | — | 偶然性 | 语料回收（标题词） | 学界惯例（学界传统通行译法（specs/011 传统对照审查 2026-11-04））；凭证 2026-11-04 | 2026-11-04 |
-| contingent being | — | 偶然存在者 | object 首译 | 学界通行汉译（模态形而上学）；凭证 2026-11-07 | 2026-11-07 |
+| contingent being | — | 偶然存在者 | object 首译 | 学界通行汉译（模态形而上学）；凭证 2026-11-07 | 2026-12-29 |
 | continuity | — | 连续性 | 语料回收（specs/050 候选池） | 条目语境研判（形上学/数学哲学通行连续性；审定“地层连续”为地质义不采）；审定名词库（termonline-all·地质学·地史学与地层学·总论，2026-11-18 JWT 直连凭证，审定作“地层连续”） | 2026-11-19 |
 | continuity axiom | — | 连续性公理（亦作“连续公理”） | 首现（intuitionism） | 直觉主义分析学术语；凭证 2026-11-10；2026-11-15 补亦作（审定《数学名词》形“连续公理”） | 2026-11-15 |
 | continuity theorem | — | 连续性定理 | 首现（intuitionism） | 学界惯例；直觉主义分析基本定理通行译名（布劳威尔 1927）；凭证 2026-11-12 | 2026-11-12 |
@@ -1838,7 +1838,7 @@
 | Conventuals | — | 住院派 | ockham | 方济各会史通译（张践、田微《世界中世纪宗教史》作“住院派”，与“守规派”相对；佐证 The Catholic Encyclopedia 条 Order of Friars Minor Conventuals）；2026-11-08 联网复核，撤除原维基引证（ADR-0012 禁令）；凭证 2026-11-08 | 2026-11-08 |
 | convergent evolution | — | 趋同进化 | 语料回收（specs/050 候选池） | 审定名词库（termonline-all·动物学·动物进化与系统学·动物进化，2026-11-18 JWT 直连凭证） | 2026-11-19 |
 | convergent series / divergent series | — | 收敛级数／发散级数 | nicole-oresme | 学界惯例；数学通行；凭证 2026-11-08 | 2026-11-08 |
-| conversational implicature | — | 会话含义（亦作“会话隐含”，审定形） | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all·语言学，凭证 2026-11-23） | 2026-11-23 |
+| conversational implicature | — | 会话含义（亦作“会话隐含”，审定形） | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all·语言学，凭证 2026-11-23） | 2026-12-29 |
 | conversational score | — | 会话记分 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | Conversations (Fuller) | — | 谈话会 | f/fuller-margaret 首译 | 富勒术语（专名化，首现附加引号） | 2026-11-11 |
 | converse | — | 逆命题（旧形“换位（互为换位）”降为传统逻辑换位操作义注记，见 conversion 行） | necessary-sufficient | 学界惯例；逻辑学通行；2026-11-15 用户裁定待裁条目按前沿哲学论文定：当代逻辑文献通行“逆命题”（A→B 之 converse 为 B→A，“A→B 不等价于其逆命题”为通行表述；本词条源文 converses of each other 即互为逆命题义），与 contraposition 逆否分域不变 | 2026-11-15 |
@@ -2322,10 +2322,8 @@
 | cultural appropriation | — | 文化挪用 | culture | 当代美学与政治哲学通行译“文化挪用”（cultural appropriation），检索 2026-12-29 确认；首见 culture | 2026-12-29 |
 | counterpart theory | — | 对应体理论 | change | 模态形而上学通行译“对应体理论”（counterpart theory，路易斯）；检索 2026-12-29 确认；首见 change；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | compositional semantics | — | 组合语义学 | compositionality | 语言哲学通行译“组合语义学”（compositional semantics）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| contingent beings | — | 偶然存在物 | cosmological-argument | 中世纪与宗教哲学通行（contingent being 通译“偶然存在物”或“可有可无的存在者”）；首见 cosmological-argument；凭据类型：学界惯例 | 2026-12-29 |
 | central fire | — | 中心火 | copernicus | 哥白尼与前苏格拉底宇宙论通行译“中心火”（central fire）；检索 2026-12-29 确认；首见 copernicus；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | created beings | — | 受造存在者 | campanella | 中世纪与宗教哲学通行译“受造存在者”（created being）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| conversational implicatures | — | 会话隐涵 | compositionality | 语用学通行译“会话隐涵”（conversational implicature，格莱斯术语）；检索 2026-12-29 确认；首见 compositionality；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | celestial bodies | — | 天体 | campanella | 概念可立且译形有库内既有用例：文艺复兴自然哲学以天体为有感知的宇宙构件（原文 some entities such as celestial bodies and light possess a sense）；译“天体”，“天体”在库内 zh/e/environmental-aesthetics.md、zh/n/newton-principia.md 等篇同用；首见 campanella.md:31；凭据类型：原文语境核＋库内译形核 | 2026-12-29 |
 | coordinate system | — | 坐标系 | chinese-translate-interpret | 数学与物理通行译“坐标系”（coordinate system）；检索 2026-12-29 确认；首见 chinese-translate-interpret；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | communicative intentions | — | 交际意图 | chinese-logic-language | 语用学通行译“交际意图”（communicative intention，格莱斯）；检索 2026-12-29 确认；首见 chinese-logic-language；凭据类型：学界惯例＋联网核 | 2026-12-29 |
@@ -2796,8 +2794,7 @@
 | doxa | δόξα | 意见（希腊哲学；与 episteme 知识对举） | 语料回收（斜体标题审计 2026-11-25） | 学界惯例；希腊哲学通行（巴门尼德—柏拉图认识论；语料 doxai 抬头）；凭证 2026-11-25 | 2026-11-25 |
 | doxastic faith | — | 信念性信仰 | faith | 学界通行（与 fiducial faith 信任性信仰对举）；凭证 2026-11-11 | 2026-11-11 |
 | doxastic practice | — | 信念实践 | religious-experience | 学界通行（Alston 术语） | 2026-11-05 |
-| doxastic state | — | 信态 | 首现（imprecise-probabilities） | 学界惯例（与 belief state 信念状态同义）；凭证 2026-11-08 | 2026-11-08 |
-| doxastic states | — | 信念状态 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-12-29 |
+| doxastic state | — | 信态 | 首现（imprecise-probabilities） | 学界惯例（与 belief state 信念状态同义）；凭证 2026-11-08 | 2026-12-29 |
 | doxastic theory (of the basing relation) | — | 信念论 | basing-epistemic 首译 | 学界通行汉译（doxastic=信念的）；凭证 2026-11-08 | 2026-11-08 |
 | doxastic venture | — | 信念冒险 | faith | 学界通行（Bishop 术语，doxastic venture model 信念冒险模型）；凭证 2026-11-11 | 2026-11-11 |
 | doxographical tradition | — | 学述传统（亦作“学述传统；学述（亦作“学说史传统”“学说汇编”）”） | alcmaeon | 知网系查证无收录（GB 标准库凭证在案 2026-10-28）；审定库复核查无（termonline-all 浏览器通道 2026-10-29）；与 doxography 学说汇编 分列（2026-11-09 反向校对拆合键）；旧键“doxographical tradition / doxography”并入（2026-11-21 撞形处置；旧键首现：语料回收（词汇表并网）） | 2026-11-21 |
@@ -3714,7 +3711,7 @@
 | filtration | — | 滤化 | logic-dynamic | 学界惯例；模态逻辑通行译法（Fischer–Ladner）；凭证 2026-11-10；FLAG 裁定 2026-11-21：登记册用语 logic-dynamic 无误（PDL filtration 六见）；dossier 过滤义证据行误选，非登记册缺陷（维持现译，用语列无需改） | 2026-11-21 |
 | final cause | — | 目的因 | aristotle-causality 首译 | 学界惯例；亚里士多德研究通行译名（四因之一）；凭证 2026-11-08 | 2026-12-29 |
 | finality | — | 终极性 | 语料回收（specs/050 候选池） | 条目语境研判（康德目的论通行合目的性（finality of nature）；审定“目的论”为地理学义）；审定名词库（termonline-all·地理学，2026-11-18 JWT 直连凭证，审定作“目的论”）；撞形改定 2026-11-21：审定 purposiveness＝合目的性；finality 取目的性；撞形改定 2026-11-21：终局性义；合目的性归 purposiveness、目的性归 teleonomy | 2026-11-21 |
-| fine art | — | 美的艺术（亦作“美术”） | 语料回收（引号片段审计 2026-11-25） | 学界惯例；美学通行（Kant 美的艺术；复数 fine arts 同形）；凭证 2026-11-25 | 2026-11-25 |
+| fine art | — | 美的艺术（亦作“美术”） | 语料回收（引号片段审计 2026-11-25） | 学界惯例；美学通行（Kant 美的艺术；复数 fine arts 同形）；凭证 2026-11-25 | 2026-12-29 |
 | fine-grained | — | 细粒度 | 首现（action） | 行动个体化文献通行；凭证 2026-11-27（results/t217-review.md） | 2026-11-27 |
 | finitary | — | 有穷的 | hilbert-program 首译 | 学界惯例；数学基础通行（与 finitism 有穷主义、infinite 无穷对举；沿册内“有穷模型性质”先例）；凭证 2026-11-11 | 2026-11-11 |
 | finitary standpoint | — | 有穷立场 | hilbert-program 首译 | 照文直译（Hilbert 的 finiter Standpunkt）；凭证 2026-11-11 | 2026-11-11 |
@@ -3961,7 +3958,6 @@
 | forfeiture view | — | 丧失观 | contractualism | 原文 “*Forfeiture View*: by disregarding warnings, Curious has forfeited her right to expect…”，指漠视警示即丧失受保护资格的说明；按字面取“丧失观”；候选误标 person；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
 | farmers’ dilemma | — | 农夫困境 | common-knowledge | 篇内 1.3 节休谟例；核证 2026-12-29（巴苏《共识、道德和策略》，《比较》2022 年第 4 期（财新网 2022-09-05 转载）作“休谟（1740）的农夫困境”）；en/c/common-knowledge.md:43 语境核；首见 common-knowledge | 2026-12-29 |
 | finite state automaton | — | 有限状态自动机 | computation-physicalsystems | 篇内 3.2 节 Putnam 论证所用机器模型；核证 2026-12-29（库内已有 finite automaton＝有限自动机；汉语计算机科学教材通行作“有限状态自动机”（Mathμ《整数因子分解》与中文自动机教材同形）；本键为含 state 的全称形，取该通行译形）；en/c/computation-physicalsystems.md:188 语境核；首见 computation-physicalsystems | 2026-12-29 |
-| fine arts | — | 美的艺术 | creativity | 美学通行（fine arts 通译“美的艺术”或“美术”）；首见 creativity | 2026-12-29 |
 | field equations | — | 场方程 | causation-mani | 物理学通行译“场方程”（field equations），检索 2026-12-29 确认；首见 causation-mani | 2026-12-29 |
 | four elements | — | 四元素 | campanella | 古希腊自然哲学通行译“四元素”（four elements，土水气火）；检索 2026-12-29 确认；首见 campanella；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | fundamental properties | — | 基本性质 | causation-physics | 物理学哲学通行译“基本性质”（fundamental property）；检索 2026-12-29 确认；首见 causation-physics；凭据类型：学界惯例＋联网核 | 2026-12-29 |
@@ -6065,7 +6061,7 @@
 | mental dictionary | — | 心理词典 | 语料回收（specs/058 全库提取） | 学界通行译名（原记无对口命中（2026-11-24，缓存通道），2026-11-26 界面精确匹配复核改判：审定“心理词典”（mental lexicon，心理学名词）；英文对 mental lexicon，本行 mental dictionary 义近，主译保留）；凭证 2026-11-24 | 2026-11-26 |
 | mental disorder | — | 精神障碍 | 语料回收（specs/058 全库提取） | 审定名词库（termonline-all，凭证 2026-11-23） | 2026-12-29 |
 | mental episodes(blo) | — | 心识事件（blo） | epistemology-language-tibetan | 直译+括注（blo=心）；原文列：工具书查无原生文字（2026-11-20 检 wisdomlib／GND／BDRC／84000／Logeion，均无“转写↔原生文字”显式配对，部分源不可达；映射表推演禁用，ADR-0030）；键形归一 2026-11-21：全角括注／斜线改半角（键须为源语形）；旧键 mental episodes（blo） | 2026-11-21 |
-| mental events | — | 心理事件（戴维森语境） | 语料回收 | 学界惯例（心灵哲学通行）；审定库无直接收录（凭证 2026-10-29；2026-11-26 界面精确匹配复核：心理事件 0 条） | 2026-11-26 |
+| mental events | — | 心理事件（戴维森语境） | 语料回收 | 学界惯例（心灵哲学通行）；审定库无直接收录（凭证 2026-10-29；2026-11-26 界面精确匹配复核：心理事件 0 条） | 2026-12-29 |
 | mental files | — | 心理档案 | 语料回收（心灵哲学族扫描 2026-11-25） | 学界惯例；心灵哲学通行（recency 理论；语料 8 次）；凭证 2026-11-25 | 2026-11-25 |
 | mental illness | — | 精神疾病 | 语料回收（specs/050 候选池） | 条目语境研判（精神病学哲学通行精神疾病（与 mental disorder=精神障碍 同族）；审定学科心理学）；审定名词库（termonline-all·心理学·医学心理学，2026-11-18 JWT 直连凭证，审定作“心理疾病”） | 2026-11-19 |
 | mental imagery | — | 心理意象 | 语料回收（心灵哲学族扫描 2026-11-25） | 学界惯例；心灵哲学通行（与 imagery 意象（美学）分列；语料 33 次）；凭证 2026-11-25 | 2026-11-25 |
@@ -6615,7 +6611,6 @@
 | mental concepts | — | 心理概念 | categories | 概念可立且译形经核证：赵东阁《从形而上学实体到语言分析：赖尔对身心二元论的哲学重估》（《哲学进展》2026 年第 15 卷第 5 期，218–223 页）通篇作“心理概念”；刘建荣译赖尔《心的概念》（上海译文出版社，1988）；原文 mental concepts 指赖尔所析 believing／knowing 等概念；2026-12-29 联网检索（Exa），未标审定；首见 categories.md:243；凭据类型：原文语境核＋联网译形核（2026-12-29） | 2026-12-29 |
 | modal notions | — | 模态概念 | causation-regularity | 逻辑与形而上学通行译“模态概念”（modal notion，复数形同义）；检索 2026-12-29 确认；首见 causation-regularity；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | morally relevant | — | 道德上相关的 | capability-approach | 伦理与行动哲学通行译“道德上相关的”（morally relevant）；检索 2026-12-29 确认；首见 capability-approach；凭据类型：学界惯例＋联网核 | 2026-12-29 |
-| mental event | — | 心理事件 | consciousness-higher | 心灵哲学通行译“心理事件”（mental event）；检索 2026-12-29 确认；首见 consciousness-higher；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 
 ## N
 
@@ -6883,7 +6878,7 @@
 | normative force | — | 规范性力量 | bradley-moral 首译 | 学界通行译名（布拉德雷与英国观念论研究文献）；凭证 2026-11-08 | 2026-11-08 |
 | normative necessity | — | 规范必然性 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
 | normative positions | — | 规范立场 | 语料回收（specs/058 全库提取） | 学界通行译名（审定库无对口命中，2026-11-23）；凭证 2026-11-23 | 2026-11-23 |
-| normative reason | — | 规范理由 | 语料回收（伦理学族扫描 2026-11-25） | 学界惯例；理由论通行（与 motivating reason 动机理由对举）；凭证 2026-11-25 | 2026-11-25 |
+| normative reason | — | 规范理由 | 语料回收（伦理学族扫描 2026-11-25） | 学界惯例；理由论通行（与 motivating reason 动机理由对举）；凭证 2026-11-25 | 2026-12-29 |
 | normativism | — | 规范主义 | 语料回收（ism 扫描 2026-11-25） | 学界惯例；元伦理学与知识论通行（规范性优先论题）；凭证 2026-11-25 | 2026-11-25 |
 | normativity | — | 规范性 | reinach | 学界惯例（与登记册 normative force“规范性力量”同族）；凭证 2026-11-09 | 2026-11-09 |
 | normed linear space | — | 赋范线性空间 | 首现（axiom-choice） | 泛函分析通行；凭证 2026-11-27（results/t224-review.md） | 2026-11-27 |
@@ -6985,7 +6980,6 @@
 | no-report paradigms | — | 无报告范式 | consciousness-neuroscience | 原文 2.2 节标题 “Access Consciousness and No-Report Paradigms”，指不经被试口头报告而测量意识的实验范式；汉语意识科学文献尚少定译，本片按字面取“无报告范式”；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:387 | 2026-12-29 |
 | negation commutativity | — | 否定交换律 | counterfactuals | 反事实算子与否定可互换而真值不变的原理，¬(A>C) 等价于 (A>¬C)；原文 en/c/counterfactuals.debates.md:114-115（加粗原则名）与 158 语境核；核证 2026-12-29（联网检索未见汉语逻辑文献对该原则的固定译名，按交换律既有词形定形，存疑）；首见 counterfactuals | 2026-12-29 |
 | nonlinear dynamics | — | 非线性动力学 | chaos.md:42 | 术语性可立：本词条 1.1.2 节题即 Nonlinear Dynamics，指线性叠加原理失效系统的动力学分支；核证 2026-12-29（Exa 检索：《物理学名词》1996 年版修订英中对照初稿本（中国物理学会名词委员会 2010，物理学报网站）列 nonlinear dynamics＝非线性动力学；郑健康等〈一类混沌系统中的簇发振荡及其延迟叉形分岔行为〉《力学学报》2019 同用该词；库内尚无该键）；未作“审定”表述——名词委第三版（2019）在线精确匹配本轮未取到；首见 chaos.md:42 | 2026-12-29 |
-| normative reasons | — | 规范性理由 | capitalism | 伦理与行动哲学通行（normative reason 通译“规范性理由”）；首见 capitalism | 2026-12-29 |
 | natural kind terms | — | 自然种类词项 | ceteris-paribus | 语言哲学通行（natural kind term 通译“自然种类词项”）；首见 ceteris-paribus | 2026-12-29 |
 | normative judgments | — | 规范性判断 | collective-intentionality | 伦理与行动哲学通行译“规范性判断”（normative judgment），检索 2026-12-29 确认；首见 collective-intentionality | 2026-12-29 |
 | normative facts | — | 规范性事实 | coercion | 元伦理学通行译“规范性事实”（normative fact）；检索 2026-12-29 确认；首见 coercion；凭据类型：学界惯例＋联网核 | 2026-12-29 |
@@ -7145,7 +7139,7 @@
 | oracle | — | 预言机 | qt-entangle | 学界通行译名（计算复杂性理论）；凭证 2026-11-09 | 2026-11-09 |
 | Oral Law | — | 口传律法 | albo-joseph 首译 | 学界惯例；犹太研究通行（与成文《托拉》相对） | 2026-11-07 |
 | orbital mechanics | — | 轨道力学 | newton-principia | 学界惯例（天文学史通行（与 celestial mechanics 天体力学分列））；凭证 2026-11-27 | 2026-11-27 |
-| ordered pair | — | 有序对（亦作“序偶”） | quine-nf | 集合论通行译名；凭证 2026-11-09；2026-11-15 补亦作（审定形，两形并行） | 2026-11-15 |
+| ordered pair | — | 有序对（亦作“序偶”） | quine-nf | 集合论通行译名；凭证 2026-11-09；2026-11-15 补亦作（审定形，两形并行） | 2026-12-29 |
 | ordinal | — | 序数 | quine-nf | 集合论通行译名；凭证 2026-11-09；审定名词库（termonline-all·数学名词 02.0176，1993）作“序数”，与本行一致（2026-11-24 JWT 直连，凭证 termonline-b9-2026-11-24.tsv） | 2026-11-09 |
 | ordinal analysis | — | 序数分析 | hilbert-program 首译 | 学界惯例；证明论通行（Gentzen 传统）；凭证 2026-11-11 | 2026-11-11 |
 | ordinal definability | — | 序数可定义性 | 首现（axiom-choice） | 集合论通行（OD）；凭证 2026-11-27（results/t223-review.md） | 2026-11-27 |
@@ -7237,7 +7231,6 @@
 | overall welfare | — | 总体福利 | consequentialism-rule | “ globality 意义上诸个体福利加总所得的福利总量；库内仅有 social welfare 社会福利；首见 :29” | 2026-12-29 |
 | ontological scheme | — | 本体论方案 | chisholm | 原文 “a fairly robust ontological scheme” 指范畴表式的本体论架构；汉语文献通行“本体论方案”；首见 chisholm，原文见 en/c/chisholm.md:211 | 2026-12-29 |
 | overlap model | — | 重叠模型 | consciousness-temporal | Dainton 的 “Simple Overlap Model”，图 5.2 标题原文；汉语文献无定译，按字面取“重叠模型”；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:433 | 2026-12-29 |
-| ordered pairs | — | 有序对 | causal-models | 集合论通行译“有序对”（ordered pair）；检索 2026-12-29 确认；首见 causal-models；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | omnipotent agent | — | 全能行动者 | cosmology-theology | 宗教哲学通行译“全能行动者”（omnipotent agent）；检索 2026-12-29 确认；首见 cosmology-theology；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 | ousia | — | 实体（ousia） | christiantheology-philosophy | 希腊语本原词，中译“实体”或音译“乌西亚”，与 hypostasis 对举；检索 2026-12-29 确认；首见 christiantheology-philosophy；凭据类型：学界惯例＋联网核 | 2026-12-29 |
 
