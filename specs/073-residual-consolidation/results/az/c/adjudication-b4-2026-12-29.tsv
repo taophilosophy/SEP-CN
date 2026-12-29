@@ -1,7 +1,7 @@
 slug	key	type	freq	grade	translation	basis	exit	slice
 carnap	scientific language	phrase	11	A_direct	科学语言	科学哲学通行用语，指以逻辑句法重构、由形式规则刻画的科学表述系统；库内 logical syntax＝逻辑句法、observation language＝观察语言为同族；en/c/carnap.md:17 与 en/c/carnap.tolerance-metaphysics.md:85 语境核；首见 carnap	registered	sq1
-carnap	phenomenalist constitution system	phrase	26	C_deferred		库内已有 phenomenalist constitution＝现象主义构造与 constitution system＝构造系统，本键为二者组合形；申请并键、本片不重复入册；en/c/carnap.aufbau.md:46 语境核；首见 carnap.aufbau（并键申请，交主代理执行）	verify	sq1
-carnap	meta-ontology carnap	phrase	14	C_deferred		库内已有 metaontology＝元本体论，本键为篇名拼接形；申请并键、本片不重复入册；en/c/carnap.tolerance-metaphysics.md:209 语境核；首见 carnap.tolerance-metaphysics（并键申请，交主代理执行）	verify	sq1
+carnap	phenomenalist constitution system	phrase	26	C_deferred		库内已有 phenomenalist constitution＝现象主义构造与 constitution system＝构造系统，本键为二者组合形；申请并键、本片不重复入册；en/c/carnap.aufbau.md:46 语境核；首见 carnap.aufbau（并键申请，交主代理执行）	merge_request	sq1
+carnap	meta-ontology carnap	phrase	14	C_deferred		库内已有 metaontology＝元本体论，本键为篇名拼接形；申请并键、本片不重复入册；en/c/carnap.tolerance-metaphysics.md:209 语境核；首见 carnap.tolerance-metaphysics（并键申请，交主代理执行）	merge_request	sq1
 carnap	david lewis	person	17	I_person	大卫·刘易斯	persons.tbx 已收录 Lewis, David；拉姆齐句方法的后继使用者、卡尔纳普的论辩对象；en/c/carnap.md:331 语境核；首见 carnap	person_line	sq1
 carnap	wittgenstein’s tractatus	phrase	11	W_work	《逻辑哲学论》	库内已有 Tractatus Logico-Philosophicus / Tractatus＝《逻辑哲学论》，本键为所有格组合形；工作行、不入术语；首见 carnap	work_line	sq1
 carnap	schilpp volume	phrase	10	W_work	《卡尔纳普的哲学》	Schilpp 主编《The Philosophy of Rudolf Carnap》（1963）文集，原文以编著名指称；工作行、不入术语；en/c/carnap.md:87 语境核；首见 carnap	work_line	sq1
@@ -15,7 +15,7 @@ causation-mani	unmanipulable causes	phrase	5	A_direct	不可操纵的原因	与�
 causation-mani	causal route	phrase	5	A_direct	因果路径	因果图模型中从原因到结果的通路，与直接原因、间接原因对举；en/c/causation-mani.md:138、271 语境核；首见 causation-mani	registered	sq1
 causation-mani	similarity ordering	phrase	5	B_check	相似性排序	刘易斯反事实语义学中按相似度给可能世界排序的度量；核证 2026-12-29（联网检索未见汉语辞书配对条目，据原文 152–154 行语境定形并存疑）；en/c/causation-mani.md:154 语境核；首见 causation-mani	registered	sq1
 causation-mani	setting conception	phrase	4	B_check	设定观	干预主义中仅要求把变量设定为某值、不要求该设定可被人类施行的弱版本；核证 2026-12-29（据原文 184、192、273 行语境定形，汉语无审定名）；首见 causation-mani	registered	sq1
-causation-mani	interventionist framework	phrase	5	C_deferred		与库内 interventionist account＝干预主义说明同族的泛称构形；申请并键、本片不重复入册；en/c/causation-mani.md:194 语境核；首见 causation-mani（并键申请，交主代理执行）	verify	sq1
+causation-mani	interventionist framework	phrase	5	C_deferred		与库内 interventionist account＝干预主义说明同族的泛称构形；申请并键、本片不重复入册；en/c/causation-mani.md:194 语境核；首见 causation-mani（并键申请，交主代理执行）	merge_request	sq1
 causation-mani	causal terms	phrase	5	C_deferred		泛称（因果词项），非术语；首见 causation-mani	deferred	sq1
 causation-mani	human manipulation	phrase	4	C_deferred		泛称短语（人的操纵），非术语；首见 causation-mani	deferred	sq1
 causation-mani	causal notion	phrase	4	C_deferred		单数泛称，与 causal concepts 同族；首见 causation-mani	deferred	sq1
@@ -23,7 +23,7 @@ causation-mani	claims involving	phrase	4	C_deferred		动词性截断（claims in
 causation-mani	well-defined notion	phrase	6	C_deferred		评价性泛称（界定良好的概念），非术语；首见 causation-mani	reject_fragment	sq1
 causation-mani	gravitational force	phrase	2	C_deferred		物理学既有名词（引力），非本库哲学术语；首见 causation-mani	deferred	sq1
 common-knowledge	follows knows	phrase	2	C_deferred		语序残片（follows / knows 拼接），非术语；首见 common-knowledge	reject_fragment	sq1
-citizenship	political participation	phrase	6	C_deferred		库内已有 political participation＝政治参与，本键同形；申请并键、本片不重复入册；首见 citizenship（并键申请，交主代理执行）	verify	sq1
+citizenship	political participation	phrase	6	C_deferred		库内已有 political participation＝政治参与，本键同形；申请并键、本片不重复入册；首见 citizenship（并键申请，交主代理执行）	merge_request	sq1
 citizenship	domestic animals	phrase	6	C_deferred		动物类别泛称，非术语；原文用于 Donaldson 与 Kymlicka 的动物公民身份论证；en/c/citizenship.md:221 语境核；首见 citizenship	deferred	sq1
 citizenship	state’s right	phrase	6	C_deferred		属格残片（state’s right to 缺尾）；首见 citizenship	reject_trunc	sq1
 citizenship	common identity	phrase	5	C_deferred		泛称短语，非术语；首见 citizenship	deferred	sq1
@@ -76,12 +76,12 @@ coercion	coercion works	phrase	2	C_deferred		主谓片段，非术语；首见 c
 coercion	coercion per	phrase	2	C_deferred		截断片段（coercion per se 缺尾）；首见 coercion	reject_trunc	sq1
 coercion	institutions depends	phrase	2	C_deferred		语序残片，非术语；首见 coercion	reject_fragment	sq1
 coercion	frequently need	phrase	2	C_deferred		副词加动词残片，非术语；首见 coercion	reject_fragment	sq1
-common-ground-pragmatics	speech act	phrase	5	C_deferred		库内已有 speech acts＝言语行为（复数主形），本键为单数形；申请并键、本片不重复入册；en/c/common-ground-pragmatics.md:9 语境核；首见 common-ground-pragmatics（并键申请，交主代理执行）	verify	sq1
+common-ground-pragmatics	speech act	phrase	5	C_deferred		库内已有 speech acts＝言语行为（复数主形），本键为单数形；申请并键、本片不重复入册；en/c/common-ground-pragmatics.md:9 语境核；首见 common-ground-pragmatics（并键申请，交主代理执行）	merge_request	sq1
 common-knowledge	greatest fixed point	phrase	5	B_check	最大不动点	单调函数诸不动点中包含其余一切不动点的那个不动点，巴威斯用以刻画共同知识；核证 2026-12-29（任晓明、谷飙《博弈论的逻辑和认知基础》述共同知识的不动点刻画；库内 fixed-point＝不动点）；en/c/common-knowledge.md:319、321 语境核；首见 common-knowledge	registered	sq1
-common-knowledge	agents’ partitions	phrase	6	C_deferred		库内已有 information partition＝信息划分，本键为奥曼式“各行动者的划分”所属格组合形；申请并键、本片不重复入册；en/c/common-knowledge.md:303 语境核；首见 common-knowledge（并键申请，交主代理执行）	verify	sq1
+common-knowledge	agents’ partitions	phrase	6	C_deferred		库内已有 information partition＝信息划分，本键为奥曼式“各行动者的划分”所属格组合形；申请并键、本片不重复入册；en/c/common-knowledge.md:303 语境核；首见 common-knowledge（并键申请，交主代理执行）	merge_request	sq1
 common-knowledge	level mutual knowledge	phrase	3	C_deferred		与库内 mutual knowledge＝相互知识同族的层级限定组合（m 阶相互知识），未成独立键；en/c/common-knowledge.md:680 语境核；首见 common-knowledge	deferred	sq1
 common-knowledge	common reflexive indicator	phrase	2	C_deferred		篇内定义的局部术语（共同自反指示项），仅此件出现，留池；en/c/common-knowledge.md:263 语境核；首见 common-knowledge	deferred	sq1
-common-knowledge	extensive form game	phrase	3	C_deferred		库内已有 extensive form＝扩展式与 game theory＝博弈论，本键为组合形；申请并键、本片不重复入册；en/c/common-knowledge.md:598 语境核；首见 common-knowledge（并键申请，交主代理执行）	verify	sq1
+common-knowledge	extensive form game	phrase	3	C_deferred		库内已有 extensive form＝扩展式与 game theory＝博弈论，本键为组合形；申请并键、本片不重复入册；en/c/common-knowledge.md:598 语境核；首见 common-knowledge（并键申请，交主代理执行）	merge_request	sq1
 common-knowledge	unique nash equilibrium	phrase	3	C_deferred		与库内 Nash equilibrium＝纳什均衡组合的限定短语（唯一纳什均衡），未成独立键；en/c/common-knowledge.md:608 语境核；首见 common-knowledge	deferred	sq1
 common-knowledge	bayesian rational	phrase	7	C_deferred		bayes rational 的变体拼接，指贝叶斯理性的行动者；库内已有 bayesian rationality＝贝叶斯理性；首见 common-knowledge	deferred	sq1
 common-knowledge	finite set	phrase	8	C_deferred		数学泛称（有限集），非术语；首见 common-knowledge	deferred	sq1
@@ -101,7 +101,7 @@ common-knowledge	entire game	phrase	2	C_deferred		范围泛称，非术语；首
 common-knowledge	every node	phrase	2	C_deferred		量化片段，非术语；首见 common-knowledge	reject_fragment	sq1
 common-knowledge	following conditions	phrase	2	C_deferred		指代性泛称（下列条件），非术语；首见 common-knowledge	reject_fragment	sq1
 common-knowledge	case follows	phrase	2	C_deferred		语序残片；首见 common-knowledge	reject_fragment	sq1
-comparative-cognition	cognitive abilities	phrase	11	C_deferred		库内已有 cognitive ability / cognitive capacities＝认知能力，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 comparative-cognition（并键申请，交主代理执行）	verify	sq1
+comparative-cognition	cognitive abilities	phrase	11	C_deferred		库内已有 cognitive ability / cognitive capacities＝认知能力，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 comparative-cognition（并键申请，交主代理执行）	merge_request	sq1
 comparative-cognition	false positive	phrase	5	C_deferred		统计学既有名词（假阳性），属方法论词汇而非本库哲学术语；en/c/comparative-cognition.md:145 语境核；首见 comparative-cognition	deferred	sq1
 comparative-cognition	great apes	phrase	3	C_deferred		动物类别泛称（类人猿），非术语；首见 comparative-cognition	deferred	sq1
 comparative-cognition	scrub jays	phrase	6	C_deferred		物种俗称（灌丛鸦），非术语；首见 comparative-cognition	deferred	sq1
@@ -115,7 +115,7 @@ compositionality	standing meaning	italic	7	B_check	固定意义	表达式依语�
 compositionality	local compositionality	italic	6	B_check	局部组合性	仅由直接成分及其句法组合方式决定表达式意义的原则；核证 2026-12-29（据原文 47、51 行与库内 global compositionality＝全局组合性对举构词，汉语无辞书配对条目，存疑）；en/c/compositionality.md:47 语境核；首见 compositionality	registered	sq1
 compositionality	type-driven compositionality	italic	6	B_check	类型驱动组合性	借语义类型的函项应用来组合意义、因而摆脱个别语言句法特征的原则；核证 2026-12-29（同上，与库内 rule-to-rule compositionality＝规则对规则组合性同族，据原文 233 行定形）；首见 compositionality	registered	sq1
 compositionality	lexical items	phrase	6	A_direct	词汇项	词库中单独列出、可进入句法组合的最小词汇单位；库内 lexical concepts＝词汇概念、lexical entries＝语词条目为同族；en/c/compositionality.md:261 语境核；首见 compositionality	registered	sq1
-compositionality	occasion meanings	italic	6	C_deferred		库内已有 occasion meaning＝场合意义，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 compositionality（并键申请，交主代理执行）	verify	sq1
+compositionality	occasion meanings	italic	6	C_deferred		库内已有 occasion meaning＝场合意义，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 compositionality（并键申请，交主代理执行）	merge_request	sq1
 compositionality	surface form	phrase	5	C_deferred		语言学基本概念（表层形式），与库内无对应键；本片入册已达上限；en/c/compositionality.md:57 语境核；留池	deferred	sq1
 compositionality	verb phrase	phrase	6	C_deferred		语法范畴名（动词短语），非本库哲学术语；首见 compositionality	deferred	sq1
 compositionality	constituent expressions	phrase	7	C_deferred		句法泛称（成分表达式），与库内 immediate constituents＝直接成分同族而未成键；首见 compositionality	deferred	sq1
@@ -129,8 +129,8 @@ computation-physicalsystems	computational implementation	phrase	6	B_check	计算
 computation-physicalsystems	syntactic account	phrase	8	B_check	句法论解释	只要求计算状态间的转换由句法规则刻画、不涉表征内容的说明进路；核证 2026-12-29（Piccinini 三说与库内 semantic account＝语义论解释对举，据原文 2.4 节定形，汉语无辞书配对条目）；en/c/computation-physicalsystems.md:120 语境核；首见 computation-physicalsystems	registered	sq1
 computation-physicalsystems	causal account	phrase	7	B_check	因果论解释	要求计算状态转换之间具有因果联系、以排除任意映射的说明进路；核证 2026-12-29（同上，据原文 67 行与库内 causal modeling＝因果建模同族定形）；en/c/computation-physicalsystems.md:67 语境核；首见 computation-physicalsystems	registered	sq1
 computation-physicalsystems	computing system	phrase	16	A_direct	计算系统	按规则对离散状态串作转换、从而实现某一计算的具体物理装置；库内 physical computation＝物理计算、digital computer＝数字计算机为同族；en/c/computation-physicalsystems.md:39 语境核；首见 computation-physicalsystems	registered	sq1
-computation-physicalsystems	computational state	phrase	12	C_deferred		库内已有 computational states＝计算状态，本键仅单数形，折叠后同指；申请并键、本片不重复入册；首见 computation-physicalsystems（并键申请，交主代理执行）	verify	sq1
-computation-physicalsystems	simple mapping	phrase	11	C_deferred		与库内 simple mapping account＝简单映射说明同族的截短形；申请并键、本片不重复入册；en/c/computation-physicalsystems.md:51 语境核；首见 computation-physicalsystems（并键申请，交主代理执行）	verify	sq1
+computation-physicalsystems	computational state	phrase	12	C_deferred		库内已有 computational states＝计算状态，本键仅单数形，折叠后同指；申请并键、本片不重复入册；首见 computation-physicalsystems（并键申请，交主代理执行）	merge_request	sq1
+computation-physicalsystems	simple mapping	phrase	11	C_deferred		与库内 simple mapping account＝简单映射说明同族的截短形；申请并键、本片不重复入册；en/c/computation-physicalsystems.md:51 语境核；首见 computation-physicalsystems（并键申请，交主代理执行）	merge_request	sq1
 computation-physicalsystems	quantum computing	phrase	9	C_deferred		计算机科学既有名词（量子计算），属技术名目而非本库哲学术语；en/c/computation-physicalsystems.md:37 语境核；首见 computation-physicalsystems	deferred	sq1
 computation-physicalsystems	modest physical	person	37	C_deferred		截断片段（modest physical CTT 缺尾），候选表误标 person；全称另键已由 b2 登记；首见 computation-physicalsystems	reject_trunc	sq1
 computation-physicalsystems	bold physical	person	36	C_deferred		截断片段（bold physical CTT 缺尾），候选表误标 person；全称另键已由 b2 登记；首见 computation-physicalsystems	reject_trunc	sq1
@@ -184,7 +184,7 @@ concepts	conceptual system	phrase	5	A_direct	概念系统	主体所拥有、由�
 concepts	definitional structure	phrase	5	B_check	定义结构	复合概念由一组充要条件式定义成分构成的结构，为古典概念理论的核心主张；核证 2026-12-29（据原文 65–67 行与库内 classical theory＝古典理论同族定形，汉语无辞书配对条目）；en/c/concepts.md:65、67 语境核；首见 concepts	registered	sq1
 concepts	innate concepts	phrase	5	A_direct	天赋概念	不借经验习得、与生俱来的概念，为天赋论与经验论之争的焦点；库内 innate ideas＝天赋观念、innateness＝天赋性为同族；en/c/concepts.md:109、113 语境核；首见 concepts	registered	sq1
 concepts	reference determination	phrase	5	B_check	指称确定	概念借以锁定其所指对象的那一语义机制，与描述论和因果论之争相关；核证 2026-12-29（据原文 95、99 行与库内 denotation＝外延、complex reference＝复合指称同族定形）；首见 concepts	registered	sq1
-concepts	thought experiments	phrase	5	C_deferred		库内已有 thought experiment / Thought Experiments＝思想实验，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 concepts（并键申请，交主代理执行）	verify	sq1
+concepts	thought experiments	phrase	5	C_deferred		库内已有 thought experiment / Thought Experiments＝思想实验，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 concepts（并键申请，交主代理执行）	merge_request	sq1
 connectives-logic	elimination rule	phrase	6	A_direct	消去规则	自然演绎中从一个联结词所属公式推出其直接后承的推理规则，与引入规则对举；库内 natural deduction＝自然演绎、inference rule＝推理规则为上位；en/c/connectives-logic.md:63、69 语境核；首见 connectives-logic	registered	sq1
 connectives-logic	introduction rule	phrase	5	A_direct	引入规则	自然演绎中由若干前提推出以某联结词为主符的公式的推理规则；同上语境；en/c/connectives-logic.md:69 语境核；首见 connectives-logic	registered	sq1
 connectives-logic	sequent-to-sequent rules	phrase	8	B_check	矢列对矢列规则	以矢列之间由前提至结论的过渡为形式的推理规则，为矢列演算的规则形态；核证 2026-12-29（库内 sequent calculus＝矢列演算（亦作“相继式演算”）为上位，据原文 11、13 行定形）；en/c/connectives-logic.md:13 语境核；首见 connectives-logic	registered	sq1
@@ -198,7 +198,7 @@ connectives-logic	logical frameworks	italic	7	C_deferred		上条复数形，不�
 connectives-logic	global range	phrase	6	C_deferred		篇内定义的局部术语（全局值域），与 local range 对举而未成键；留池	deferred	sq1
 connectives-logic	calculus rules	phrase	7	C_deferred		组合泛称（演算规则），非术语；首见 connectives-logic	reject_fragment	sq1
 connectives-logic	sequent calculus rules	phrase	7	C_deferred		与库内 sequent calculus＝矢列演算组合的泛称，未成独立键；首见 connectives-logic	deferred	sq1
-connectives-logic	primitive connective	phrase	6	C_deferred		库内已有 primitive connectives＝初始联结词，本键仅单数形，折叠后同指；申请并键（并键申请，交主代理执行）	verify	sq1
+connectives-logic	primitive connective	phrase	6	C_deferred		库内已有 primitive connectives＝初始联结词，本键仅单数形，折叠后同指；申请并键（并键申请，交主代理执行）	merge_request	sq1
 connectives-logic	classical linear	person	5	C_deferred		截断片段（classical linear logic 缺尾），候选表误标 person；首见 connectives-logic	reject_trunc	sq1
 connectives-logic	behaves according	phrase	7	C_deferred		动词性截断，非术语；首见 connectives-logic	reject_trunc	sq1
 connectives-logic	conditions induced	phrase	6	C_deferred		分词片段，非术语；首见 connectives-logic	reject_fragment	sq1
@@ -238,11 +238,11 @@ constructivism-political	fundamental principles	phrase	5	C_deferred		与 Cohen �
 constructivism-political	sound reasons	phrase	5	C_deferred		泛称（充分理由），非术语；en/c/constructivism-political.md:49 语境核；首见 constructivism-political	deferred	sq1
 constructivism-political	cohen’s sense	phrase	6	C_deferred		所有格加 sense 的组合残片；首见 constructivism-political	reject_fragment	sq1
 cosmology-theology	physical eschatology	quoted	5	B_check	物理末世论	以物理学与宇宙学理论研究宇宙终极命运、含热寂与文明存续前景的学科分支；核证 2026-12-29（库内 eschatology＝末世论为上位，据原文 173、179 行定形，汉语无辞书配对条目）；en/c/cosmology-theology.md:173、179 语境核；首见 cosmology-theology	registered	sq1
-cosmology-theology	loop quantum	phrase	5	C_deferred		截断片段（loop quantum gravity 缺尾），库内已有 loop quantum gravity＝圈量子引力；申请并键（并键申请，交主代理执行）	verify	sq1
+cosmology-theology	loop quantum	phrase	5	C_deferred		截断片段（loop quantum gravity 缺尾），库内已有 loop quantum gravity＝圈量子引力；申请并键（并键申请，交主代理执行）	merge_request	sq1
 cosmology-theology	time parameter	phrase	5	C_deferred		泛称（时间参数），量子宇宙学中作内部时间的变量；非独立术语；首见 cosmology-theology	deferred	sq1
 cosmology-theology	quantum effects	phrase	5	C_deferred		物理泛称（量子效应），非本库术语；首见 cosmology-theology	deferred	sq1
 carnap	scientific concepts	phrase	10	A_direct	科学概念	科学理论中经抽象与量化改造、可由形式刻画的概念，原文以其从定性到比较再到定量的演进为例；en/c/carnap.md:27、59 语境核，另见 carnap.aufbau.md:66；与库内 explication＝阐释同族；首见 carnap	registered	sq1
-carnap	synthetic distinction	person	15	C_deferred		库内已有 analytic-synthetic distinction＝分析—综合区分，本键为截短形；申请并键、本片不重复入册；en/c/carnap.md:269 与 carnap.carnap-quine.md:19 语境核；首见 carnap（并键申请，交主代理执行）	verify	sq1
+carnap	synthetic distinction	person	15	C_deferred		库内已有 analytic-synthetic distinction＝分析—综合区分，本键为截短形；申请并键、本片不重复入册；en/c/carnap.md:269 与 carnap.carnap-quine.md:19 语境核；首见 carnap（并键申请，交主代理执行）	merge_request	sq1
 carnap	empiricism semantics and ontology	quoted	14	W_work	《经验主义、语义学与本体论》	原文所引卡尔纳普 1950 年论文篇名 Empiricism, Semantics, and Ontology；工作行、不入术语；en/c/carnap.tolerance-metaphysics.md:191 语境核；首见 carnap	work_line	sq1
 carnap	language carnap	phrase	25	C_deferred		补充页标题片段（Language carnap 一类拼接），非术语；首见 carnap	reject_fragment	sq1
 carnap	carnap syntax	phrase	22	C_deferred		篇题拼接片段；首见 carnap	reject_fragment	sq1
@@ -261,7 +261,7 @@ carnap	theories carnap reconstruct-sci-theories	phrase	12	C_deferred		篇题拼�
 carnap	inductive logic carnap	phrase	21	C_deferred		篇题拼接片段（inductive logic 已另键；本条含 slug）；首见 carnap	reject_fragment	sq1
 carnap	logic carnap	phrase	21	C_deferred		篇题拼接片段；首见 carnap	reject_fragment	sq1
 carnap	logic carnap inductive-logic	phrase	20	C_deferred		篇题拼接片段；首见 carnap	reject_fragment	sq1
-carnap	analytic-synthetic distinction carnap	phrase	12	C_deferred		与库内 analytic-synthetic distinction＝分析—综合区分重复并附 slug 拼接；申请并键（并键申请，交主代理执行）	verify	sq1
+carnap	analytic-synthetic distinction carnap	phrase	12	C_deferred		与库内 analytic-synthetic distinction＝分析—综合区分重复并附 slug 拼接；申请并键（并键申请，交主代理执行）	merge_request	sq1
 carnap	distinction carnap	phrase	12	C_deferred		截断片段（distinction 与 slug 并置）；首见 carnap	reject_fragment	sq1
 carnap	distinction carnap carnap-quine	phrase	12	C_deferred		截断片段；首见 carnap	reject_fragment	sq1
 carnap	carnap’s view	phrase	14	C_deferred		所有格泛称，非术语；首见 carnap	reject_fragment	sq1
@@ -284,7 +284,7 @@ causation-mani	example illustrates	phrase	2	C_deferred		主谓残片，非术语
 causation-mani	examples described	phrase	2	C_deferred		分词片段，非术语；首见 causation-mani	reject_fragment	sq1
 causation-mani	following claim	phrase	2	C_deferred		指代性泛称，非术语；首见 causation-mani	reject_fragment	sq1
 causation-mani	heuristic usefulness	phrase	2	C_deferred		泛称（启发性用处），非术语；首见 causation-mani	reject_fragment	sq1
-causation-mani	interventionist theory	phrase	2	C_deferred		与库内 interventionist account＝干预主义说明同指；申请并键、本片不重复入册；首见 causation-mani（并键申请，交主代理执行）	verify	sq1
+causation-mani	interventionist theory	phrase	2	C_deferred		与库内 interventionist account＝干预主义说明同指；申请并键、本片不重复入册；首见 causation-mani（并键申请，交主代理执行）	merge_request	sq1
 causation-mani	interventionist treatment	phrase	2	C_deferred		泛称（干预主义处理），非术语；首见 causation-mani	deferred	sq1
 causation-mani	involving unmanipulable	phrase	2	C_deferred		截断片段；首见 causation-mani	reject_trunc	sq1
 causation-mani	involving unmanipulable causes	phrase	2	C_deferred		与本片 unmanipulable causes 同族的组合形，不另立键；首见 causation-mani	deferred	sq1
@@ -332,7 +332,7 @@ common-knowledge	bayes rational	phrase	4	C_deferred		bayesian rational 的变体
 common-knowledge	level mutual	phrase	4	C_deferred		截断片段（level mutual knowledge 缺尾）；首见 common-knowledge	reject_trunc	sq1
 common-knowledge	agent thinks	phrase	3	C_deferred		主谓片段，非术语；首见 common-knowledge	reject_fragment	sq1
 common-knowledge	agents’ distributions	phrase	3	C_deferred		属格泛称（行动者的分布），非术语；首见 common-knowledge	deferred	sq1
-common-knowledge	best reply	phrase	3	C_deferred		与库内 best response＝最优反应同指（博弈论异名）；申请并键、本片不重复入册；首见 common-knowledge（并键申请，交主代理执行）	verify	sq1
+common-knowledge	best reply	phrase	3	C_deferred		与库内 best response＝最优反应同指（博弈论异名）；申请并键、本片不重复入册；首见 common-knowledge（并键申请，交主代理执行）	merge_request	sq1
 common-knowledge	expectations regarding	phrase	3	C_deferred		分词性截断，非术语；首见 common-knowledge	reject_trunc	sq1
 common-knowledge	implies common	phrase	3	C_deferred		截断片段（implies common knowledge 缺尾）；首见 common-knowledge	reject_trunc	sq1
 common-knowledge	implies common knowledge	phrase	3	C_deferred		主谓短语（蕴涵共同知识），非独立术语；首见 common-knowledge	reject_fragment	sq1
@@ -340,7 +340,7 @@ common-knowledge	space set	phrase	3	C_deferred		语序残片（set space 类拼�
 common-knowledge	agent chooses	phrase	2	C_deferred		主谓片段，非术语；首见 common-knowledge	reject_fragment	sq1
 common-knowledge	chosen arbitrarily	phrase	2	C_deferred		分词片段（任意选取），非术语；首见 common-knowledge	reject_fragment	sq1
 common-knowledge	common reflexive	phrase	2	C_deferred		截断片段（common reflexive indicator 缺尾）；首见 common-knowledge	reject_trunc	sq1
-computation-physicalsystems	digital computers	italic	13	C_deferred		库内已有 digital computer＝数字计算机，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 computation-physicalsystems（并键申请，交主代理执行）	verify	sq1
+computation-physicalsystems	digital computers	italic	13	C_deferred		库内已有 digital computer＝数字计算机，本键仅复数形，折叠后同指；申请并键、本片不重复入册；首见 computation-physicalsystems（并键申请，交主代理执行）	merge_request	sq1
 computation-physicalsystems	computational theory	phrase	9	C_deferred		截断片段（computational theory of cognition 缺尾），原文指认知的计算理论；首见 computation-physicalsystems	reject_trunc	sq1
 computation-physicalsystems	map onto	phrase	10	C_deferred		动词短语（映射到），与本片 maps onto 同族；首见 computation-physicalsystems	reject_fragment	sq1
 computation-physicalsystems	arbitrary real	phrase	6	C_deferred		截断片段（arbitrary real-valued quantities 缺尾）；首见 computation-physicalsystems	reject_trunc	sq1

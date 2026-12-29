@@ -333,7 +333,7 @@ chaos	energy levels	phrase	11	C_deferred		物理学通用名词“能级”，�
 chaos	interacting quantum	phrase	10	C_deferred		截断形容词组（正形 interacting quantum systems），不成术语；原文 en/c/chaos.quantum-chaos.md:95；首见 chaos	reject_trunc	sq3
 chaos	interacting quantum systems	phrase	10	C_deferred		技术类名（原文并称 open quantum systems），释义成立但本件 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:95、99；首见 chaos	deferred	sq3
 chaos	classical system	phrase	9	C_deferred		泛称复合（classical system），语义由已登记 classical chaos、chaotic system 覆盖；首见 chaos	deferred	sq3
-chaos	mathematical model	phrase	9	C_deferred		库内已登记复数形 mathematical models＝数学模型，本键仅单数形，申请并键至该键、本片不重复入册（沿 b3 inner model 判例以 verify 出口）；原文 en/c/chaos.md:19；首见 chaos	verify	sq3
+chaos	mathematical model	phrase	9	C_deferred		库内已登记复数形 mathematical models＝数学模型，本键仅单数形，申请并键至该键、本片不重复入册（沿 b3 inner model 判例以 verify 出口）；原文 en/c/chaos.md:19；首见 chaos	merge_request	sq3
 chaos	quantum potential	phrase	9	C_deferred		玻姆力学专名（量子势），释义成立但本件 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:153、157；首见 chaos	deferred	sq3
 chaos	semi-classical systems	phrase	9	C_deferred		复合泛称（semi-classical systems），语义由 semi-classical limit 与经典对应族覆盖，非独立术语；原文 en/c/chaos.quantum-chaos.md:33、49；首见 chaos	deferred	sq3
 chaos	classical trajectories	phrase	8	C_deferred		泛称搭配（classical trajectories），非本库术语；首见 chaos	deferred	sq3
@@ -356,7 +356,7 @@ chaos	classical state spaces	phrase	6	C_deferred		复合泛称（经典状态空
 chaos	idealized physical	phrase	6	C_deferred		形容词截断（正形 idealized physical systems），不成术语；原文 en/c/chaos.md:239；首见 chaos	reject_trunc	sq3
 chaos	idealized physical systems	phrase	6	C_deferred		复合泛称（理想化物理系统），非专名；原文 en/c/chaos.md:239、243；首见 chaos	deferred	sq3
 chaos	infinite time	phrase	6	C_deferred		泛称（无限时间），非术语；首见 chaos	deferred	sq3
-chaos	nonlinear model	phrase	6	C_deferred		库内已登记复数形 nonlinear models＝非线性模型，本键仅单数形，申请并键至该键、本片不重复入册（沿 b3 inner model 判例以 verify 出口）；原文 en/c/chaos.md:66；首见 chaos	verify	sq3
+chaos	nonlinear model	phrase	6	C_deferred		库内已登记复数形 nonlinear models＝非线性模型，本键仅单数形，申请并键至该键、本片不重复入册（沿 b3 inner model 判例以 verify 出口）；原文 en/c/chaos.md:66；首见 chaos	merge_request	sq3
 chaos	period doubling	phrase	6	A_direct	倍周期分岔	周期随参数沿 2 的幂次逐级加倍、通向混沌的典型分岔路径；核证 2026-12-29（Exa 检索：王运祥等《频率扫描法研究倍周期分岔与混沌现象》（物理学报）与北师大《离散混沌电路实验》均作“倍周期分岔”）；原文 en/c/chaos.md:241、302 与 chaos.quantum-chaos.md:111 语境核；首见 chaos	registered	sq3
 chaos	quantum analog	phrase	6	C_deferred		泛称（量子对应物），非术语；原文 en/c/chaos.quantum-chaos.md:47；首见 chaos	deferred	sq3
 chaos	quantum billiards	phrase	6	C_deferred		技术类名（量子台球模型族），释义成立但 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:23、25、71；首见 chaos	deferred	sq3

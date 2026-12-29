@@ -318,13 +318,13 @@
     "concepts": 322,
     "exits": {
       "registered": 322,
-      "deferred": 643,
-      "reject_fragment": 265,
-      "reject_trunc": 81,
-      "person_line": 60,
+      "merge_request": 40,
       "work_line": 25,
-      "verify": 24,
-      "merge_request": 26
+      "reject_fragment": 265,
+      "deferred": 643,
+      "verify": 14,
+      "person_line": 60,
+      "reject_trunc": 81
     },
     "applied": "results/az/c/write-apply-b3-2026-12-29.log",
     "tbx_entries_after": 10915,
@@ -639,13 +639,13 @@
     "concepts": 238,
     "exits": {
       "registered": 238,
-      "verify": 21,
+      "merge_request": 89,
       "person_line": 51,
       "work_line": 14,
       "reject_fragment": 530,
       "reject_trunc": 205,
       "deferred": 702,
-      "merge_request": 70
+      "verify": 2
     },
     "applied": "results/az/c/write-apply-b4-2026-12-29.log",
     "writeplan": "results/az/c/writeplan-b4-2026-12-29.tsv",
@@ -712,11 +712,11 @@
       "reject_fragment": 213,
       "deferred": 223,
       "reject_trunc": 61,
-      "verify": 16,
+      "verify": 14,
       "registered": 38,
       "person_line": 16,
       "work_line": 7,
-      "merge_request": 17
+      "merge_request": 19
     },
     "grades": {
       "C_deferred": 530,
@@ -782,5 +782,12 @@
     },
     "sq4_note": "sq4 切片 40 行后停滞，余 48 行由主代理直裁（ADR-0034 常态）",
     "next": "carnap 余 756 行、chance-randomness 余 156 行等再轮回扫；verify 16／merge_request 17 收尾"
+  },
+  "closeout": {
+    "at": "2026-12-29",
+    "note": "verify→merge_request 转化：三批 basis 明写“申请并键”的 verify 行改判 merge_request",
+    "merge_ledger": "results/az/c/merge-requests-closeout-2026-12-29.tsv",
+    "merge_ledger_rows": 148,
+    "merge_nature": "全部为“不另立／自指注销”，from 键均未入库，无 sep termbase merge 可执行"
   }
 }
