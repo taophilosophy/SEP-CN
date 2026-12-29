@@ -1,6 +1,6 @@
 {
   "section": "c",
-  "status": "b4-partial",
+  "status": "b5-partial",
   "at": "2026-12-29",
   "baseline": {
     "head": "1ca9f66c9",
@@ -701,5 +701,86 @@
     "concept_rows": 6,
     "manifest": "tasks/manifests/2026-12-09-azc-b4.json",
     "adjudication": "results/az/c/adjudication-b4.tsv"
+  },
+  "b5_sweep": {
+    "slices": 5,
+    "slugs": 19,
+    "adjudicated_rows": 591,
+    "registered": 38,
+    "concepts": 38,
+    "exits": {
+      "reject_fragment": 213,
+      "deferred": 223,
+      "reject_trunc": 61,
+      "verify": 16,
+      "registered": 38,
+      "person_line": 16,
+      "work_line": 7,
+      "merge_request": 17
+    },
+    "grades": {
+      "C_deferred": 530,
+      "B_check": 31,
+      "I_person": 16,
+      "W_work": 7,
+      "A_direct": 7
+    },
+    "applied": "results/az/c/write-apply-b5-2026-12-29.log",
+    "writeplan": "results/az/c/writeplan-b5-2026-12-29.tsv",
+    "tbx_entries_after": 11191,
+    "collision_groups_after": 285,
+    "d7_expected": 285,
+    "collision_notes_baseline": {
+      "rows": 600,
+      "exempt": 398,
+      "revised": 44,
+      "disposition": 140,
+      "residual_merge": 18,
+      "untraced": 0
+    },
+    "wave_status": {
+      "complete": 12,
+      "partial": 7,
+      "note": "按件级余量口径：totals.rows 为件级总余量，等于本轮裁定数者计入完成；余量者列入 partial_detail",
+      "partial_detail": [
+        [
+          "carnap",
+          996,
+          240
+        ],
+        [
+          "chaos",
+          284,
+          40
+        ],
+        [
+          "church",
+          247,
+          40
+        ],
+        [
+          "chance-randomness",
+          196,
+          40
+        ],
+        [
+          "consciousness-temporal",
+          66,
+          40
+        ],
+        [
+          "common-knowledge",
+          62,
+          40
+        ],
+        [
+          "counterfactuals",
+          42,
+          40
+        ]
+      ]
+    },
+    "sq4_note": "sq4 切片 40 行后停滞，余 48 行由主代理直裁（ADR-0034 常态）",
+    "next": "carnap 余 756 行、chance-randomness 余 156 行等再轮回扫；verify 16／merge_request 17 收尾"
   }
 }

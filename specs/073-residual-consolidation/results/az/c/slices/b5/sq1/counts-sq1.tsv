@@ -1,0 +1,2 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+carnap	240	240	4	0	0	部分	队列 240 行逐条出口（reject_fragment 91／deferred 91／reject_trunc 27／verify 14／registered 4／person_line 12／work_line 1）；入册 4；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮

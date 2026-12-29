@@ -1,0 +1,89 @@
+slug	key	type	freq	grade	translation	basis	exit
+church	fourteen days	phrase	11	C_deferred		“fortnight 例证的展开式（a period of fourteen days），属行文例证而非术语；首见 church.supplementC:66”	deferred
+church	male sibling	phrase	11	C_deferred		“同义表达式例证（brother＝male sibling），属 Mates 论证片段，非术语；首见 church.md:355、church.supplementC:92”	deferred
+church	theorem XVIII	person	11	C_deferred		“Church 1936a 的编号定理（正规形性质不可递归），编号标签非独立术语，候选 type=person 系误标；首见 church.supplementA:20”	deferred
+church	attorney	quoted	10	C_deferred		“lawyer/attorney 同义例证中的普通名词，非术语；首见 church.supplementC:46”	deferred
+church	SCM lasted	phrase	10	C_deferred		“例句片段（SCM lasted less than a fortnight），非术语；首见 church.supplementC:104”	reject_fragment
+church	syn	italic	9	C_deferred		“文中为 the synonyms principle 所设缩写，缩写形不宜独立入册，宜按全形 synonyms principle 重判；首见 church.supplementC:62”	deferred
+church	church’s theorem	quoted	8	C_deferred		“库内已有 Church's theorem＝丘奇定理（直撇号形），本键为弯撇号变体，折叠后同键同指，申请并键、不重复入册；首见 church.md:64、church.supplementA:31”	merge_request
+church	lawyer	quoted	8	C_deferred		“同义例证中的普通名词，非术语；首见 church.supplementC:42”	deferred
+church	church’s proof	phrase	7	C_deferred		“所有格泛称（Church 对某主定理的证明），所指随段落而变，非独立术语；首见 church.supplementA:14”	deferred
+church	function expressions	phrase	7	C_deferred		“复数形；本片以单数 function expression 为候选正式键，申请并键；首见 church.supplementD:41”	merge_request
+church	intuitive computability	phrase	7	C_deferred		“原文括注与 effective calculability 同指，库内已有 effective calculability＝能行可计算性，申请并键；首见 church.md:50、church.supplementA:16”	merge_request
+church	theorem XIX	person	7	C_deferred		“Church 1936a 的编号定理（转换关系不可递归），编号标签非术语，type 误标；首见 church.supplementA:21”	deferred
+church	turing’s analysis	phrase	7	B_check	图灵分析	“图灵把人类计算者的操作拆为受符号与心智状态约束的基本步骤，为丘奇论题提供独立论证；SEP church-turing §4.3.1 标题即 Turing's analysis，汉语可计算性文献作“图灵的分析”；首见 church.md:46、church-turing.md:125；2026-12-29 检索，未标审定”	registered
+church	complex concepts	phrase	6	C_deferred		“库内已有 complex concepts＝复合概念，不重复；首见 church.supplementE:89”	merge_request
+church	complex name	phrase	6	B_check	复合名称	“丘奇语义学中与 simple name 对举的指称表达式（限定摹状词与语句皆属之），与库内 complex concepts＝复合概念 平行定名；首见 church.md:401、church.supplementE:41；2026-12-29 检索，未标审定”	registered
+church	concept expressed	phrase	6	C_deferred		“被动分词片段（concept expressed by a name），非术语；首见 church.supplementE:33”	reject_fragment
+church	every proposition	phrase	6	C_deferred		“句内量词片段，非术语；首见 church.md:512、church.supplementF:131”	reject_fragment
+church	fortnight	quoted	6	C_deferred		“例证中的普通词（德语缺 fortnight 一词），非术语；首见 church.supplementC:66”	deferred
+church	informal meta-language	phrase	6	B_check	非形式元语言	“丘奇逻辑方法中用以建立形式对象语言的日常语言层次，与库内 metalanguage＝元语言、object language＝对象语言 配套；汉语逻辑文献多作“非形式元语言”；首见 church.md:153、:161；2026-12-29 检索，未标审定”	registered
+church	polish diplomat	phrase	6	C_deferred		“λ 抽象例证（Polish diplomat and great pianist），非术语；首见 church.supplementD:29”	deferred
+church	quine’s paradox	quoted	6	C_deferred		“库内已有 Quine's paradox＝蒯因悖论，键折叠后同指，申请并键；首见 church.md:433、church.supplementC:12”	merge_request
+church	stumbling block	quoted	6	C_deferred		“引号内比喻语（Sieg 称接受丘奇论证的绊脚石），非术语；首见 church.md:94”	deferred
+church	tarski’s theorem	phrase	6	C_deferred		“塔尔斯基真不可定义性定理，属有名定理；因本件 cap 已满留池，下一轮优先（库内 LST 定理作“塔斯基”，周志荣《真谓词的不可定义性问题的根源》用“塔斯基定理”）；首见 church.md:457、church.supplementF:12”	deferred
+church	whoever believes	phrase	6	C_deferred		“例句开头片段，非术语；首见 church.supplementC:54”	reject_fragment
+church	within STT	phrase	6	C_deferred		“介词性片段，STT 即 simple type theory（库内已有 simple type theory＝简单类型论）；首见 church.md:454”	reject_fragment
+church	alonzo church	person	5	I_person		“人名，persons.tbx 已收录 Church, Alonzo / Alonzo Church（阿隆佐·丘奇，美国，1903–1995）；首见 church.md:1；b4 已在 church 件判 person_line，本片不重复入册”	person_line
+church	brother	quoted	5	C_deferred		“同义例证中的普通名词，非术语；首见 church.md:355”	deferred
+church	cantor’s theorem	phrase	5	C_deferred		“数学定理名，本件仅于 Grelling 悖论讨论引证；库内已有 Cantor's paradox＝康托尔悖论，本键留池待定是否入册；首见 church.md:439”	deferred
+church	church supplementF	phrase	5	C_deferred		“零命中，系补充页文件名 church.supplementF.md 的残片；首见 church 记 anchor-none”	reject_fragment
+church	church’s proposal	phrase	5	C_deferred		“所有格泛称（丘奇 1936 年的提议），非独立术语；首见 church.md:369”	deferred
+church	church’s type	phrase	5	C_deferred		“截断形（Church's type theory 的切分），非独立键；首见 church.md:141”	reject_trunc
+church	church’s type theory	phrase	5	A_direct	丘奇类型论	“丘奇以涵义与指称分层为特征的类型论系统；库内已有同名词条 zh/t/type-theory-church.md 题名“丘奇类型论 Church's Type Theory”，zh/SUMMARY.md 亦载；首见 church.md:141、church.supplementD:162”	registered
+church	complex names	phrase	5	C_deferred		“复数形，本片以单数 complex name 为正式键登记，申请并键；首见 church.md:401、church.supplementE:41”	merge_request
+church	corresponding complex	phrase	5	C_deferred		“截断片段（the corresponding complex predicate），非术语；首见 church.supplementD:29”	reject_trunc
+church	effective procedure	phrase	5	C_deferred		“库内已有 effective procedure＝能行程序，不重复；该译与源文 decision procedure 语境可再议，见 findings；首见 church.md:62”	merge_request
+church	function expression	phrase	5	C_deferred		“类型论技术用语（函项／函数表达式），与库内 complex expressions＝复合表达式 平行；因本件 cap 已满留池，下一轮优先；首见 church.supplementD:41、:224”	deferred
+church	great pianist	phrase	5	C_deferred		“例证片段（great pianist），非术语；首见 church.supplementD:29”	deferred
+church	intensionally isomorphic	phrase	5	C_deferred		“Carnap 用语（内涵同构），本件仅作丘奇所批评的同义判准引述；因 cap 已满留池；首见 church.supplementE:165”	deferred
+church	negative solution	phrase	5	C_deferred		“泛称（对判定问题的否定性解决），非独立术语；首见 church.md:20”	deferred
+church	notational convention	phrase	5	C_deferred		“泛称（记号约定），非术语；首见 church.md:14”	deferred
+collins	concerning human understanding	phrase	5	W_work		Locke《人类理解论》(Essay concerning Human Understanding) 的书名片段，属书名指向非术语；首见 collins:389	work_line
+collins	concerning ridicule	phrase	5	W_work		Collins《论讥讽与反讽的写作》(A Discourse concerning Ridicule and Irony in Writing, 1729) 书名片段；首见 collins:49	work_line
+collins	discourse concerning ridicule	phrase	5	W_work		同前，书名全形片段（A Discourse concerning Ridicule and Irony in Writing）；首见 collins:49	work_line
+collins	essay concerning human	phrase	5	C_deferred		Locke 书名截短形（Essay concerning Human Understanding），键形不完整；首见 collins:389	reject_trunc
+collins	philosophical inquiry concerning	phrase	5	W_work		Collins《关于自由的哲学探究》(A Philosophical Inquiry Concerning Liberty, 1717) 书名片段；首见 collins:193	work_line
+collins	george berkeley	person	5	I_person		人名（George Berkeley，1685–1753），源文作思想对手提及；首见 collins:63	person_line
+collins	human free	person	5	C_deferred		“human free will”行文片段被池误标 person，非术语非人名；首见 collins:193	reject_fragment
+collins	richard bently	person	5	I_person		人名（Richard Bentley，1662–1742，原拼写误作 Bently），源文作论战对象提及；首见 collins:63	person_line
+collins	locke’s account	phrase	5	C_deferred		行文组合形（Locke 的说明），非术语；首见 collins:389	reject_fragment
+collins	religious matters	phrase	5	C_deferred		行文泛称（宗教事务），非术语；首见 collins:9	reject_fragment
+color	causal compatibilism	person	5	C_deferred		池把行文组合形标为 person；源文无此独立术语（color compatibilism 语境为 causal theory of color），留池复核；首见 color:155	deferred
+color	color terms apply	phrase	5	C_deferred		句段碎片（color terms apply to…），非术语；首见 color:31	reject_fragment
+color	dual referent	person	5	C_deferred		池误标 person；源文组合形（双重指称项），非独立术语；首见 color:35	reject_fragment
+color	scientific tradition	phrase	5	C_deferred		源文 19 行“scientific mainstream tradition”指科学主流传统（颜色观），非本件专门术语，留池；首见 color:19	deferred
+color	standard viewing	phrase	5	C_deferred		库内已有 standard viewing conditions＝标准观察条件（zh/shu-yu-biao.md:9790，color 件既定形），本键为截短形，不另立；首见 color:155	reject_trunc
+color	terms apply	phrase	5	C_deferred		color terms apply 的截尾片段；首见 color:31	reject_fragment
+color	perception perception-disjunctive	phrase	2	C_deferred		池拼接键（perception + perception-disjunctive），非源文词形；首见 color:187	reject_fragment
+color	places stress	phrase	2	C_deferred		行文动词短语；首见 color:186	reject_fragment
+color	presented strong	phrase	2	C_deferred		句段碎片；首见 color:245	reject_fragment
+color	primitivist view	phrase	2	C_deferred		库内已有 color primitivism＝颜色原始主义，本键为同族称谓形，按同概念异形不另立；首见 color:186	deferred
+color	property red	phrase	2	C_deferred		句段碎片（the property red）；首见 color:43	reject_fragment
+color	recent research	phrase	2	C_deferred		行文泛称；首见 color:361	reject_fragment
+color	relational view	phrase	2	C_deferred		库内已有 relational theories（关系论）历史形；源文 155 行作 relational theories of color，本键为近义称谓形，不另立；首见 color:155	deferred
+color	sensational property	phrase	2	C_deferred		源文 sensations of color 的派生形（感觉性质），与库内 color experiences 近义，留池复核；首见 color:43	deferred
+color	swedish natural color	phrase	2	C_deferred		专名片段（Natural Colour System, NCS 的瑞典色卡系统），键形不全；首见 color:334	reject_fragment
+color	system ncs	phrase	2	C_deferred		缩写截形（NCS＝Natural Colour System），须回源定全称；首见 color:334	reject_trunc
+color	unique blue	phrase	2	C_deferred		库内已有 unique hues＝独特色相（复数统称），unique blue/green 为其分项实例，按统称不另立；首见 color:245	deferred
+color	unique green	phrase	2	C_deferred		同上，unique hues 的分项实例；首见 color:245	deferred
+color	visual stimulus	phrase	2	C_deferred		视觉刺激，跨学科泛称非本件术语；首见 color:226	deferred
+color	whiteness blackness	phrase	2	C_deferred		行文并列词被池拼作一键；首见 color:43	reject_fragment
+consciousness-intentionality	non-instrumental value	phrase	5	C_deferred		非工具性价值，价值理论泛称非本件术语，留池；首见 consciousness-intentionality:37	deferred
+consciousness-intentionality	physical phenomenon	quoted	5	C_deferred		引文断片（physical phenomenon），非术语；首见 consciousness-intentionality:187	reject_fragment
+consciousness-intentionality	purely sensory	quoted	5	C_deferred		源文 sensory or perceptual 的限定形，属描述语非术语，留池；首见 consciousness-intentionality:187	deferred
+consciousness-intentionality	necessarily involve	phrase	2	C_deferred		动词短语碎片；首见 consciousness-intentionality:33	reject_fragment
+consciousness-intentionality	non-attributive	quoted	2	C_deferred		单个形容词作键，非术语；首见 consciousness-intentionality:187	reject_fragment
+consciousness-intentionality	object constancy	phrase	2	C_deferred		对象恒常性，知觉心理学泛称，库内无此键，留池待回源；首见 consciousness-intentionality:187	deferred
+consciousness-intentionality	one’s self	phrase	2	C_deferred		代词短语；首见 consciousness-intentionality:33	reject_fragment
+consciousness-intentionality	oneself	italic	2	C_deferred		反身代词斜体形，非术语；首见 consciousness-intentionality:33	reject_fragment
+consciousness-intentionality	philosophical sense	phrase	2	C_deferred		行文短语（哲学意义）；首见 consciousness-intentionality:35	reject_fragment
+consciousness-intentionality	place consciousness	phrase	2	C_deferred		句段碎片；首见 consciousness-intentionality:33	reject_fragment
+consciousness-intentionality	presentation	italic	2	C_deferred		表象（presentation），现象学用语泛称，库内无键，留池复核是否另立；首见 consciousness-intentionality:187	deferred
+consciousness-intentionality	reflexivity theme	phrase	2	C_deferred		行文短语（反身性主题）；首见 consciousness-intentionality:33	reject_fragment
+consciousness-intentionality	sartre’s view	phrase	2	C_deferred		行文所有格短语；首见 consciousness-intentionality:37	reject_fragment
+consciousness-intentionality	special philosophical sense	phrase	2	C_deferred		行文短语；首见 consciousness-intentionality:35	reject_fragment
+consciousness-intentionality	towards consciousness	phrase	2	C_deferred		句段碎片；首见 consciousness-intentionality:33	reject_fragment
+consciousness-intentionality	unlike brentano	phrase	2	C_deferred		行文比较短语，Brentano 为人名；首见 consciousness-intentionality:187	reject_fragment
+consciousness-intentionality	visual experience like	phrase	2	C_deferred		句段碎片（visual experience like…）；首见 consciousness-intentionality:21	reject_fragment
+consciousness-intentionality	well think	phrase	2	C_deferred		句段碎片；首见 consciousness-intentionality:37	reject_fragment

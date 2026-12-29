@@ -1,0 +1,880 @@
+=== I-c b5 写后门禁 2026-12-29 ===
+## termbase check --kind terms --idempotent
+{
+  "tool": "sep",
+  "command": "termbase check",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "entries": 11191,
+    "header": {
+      "entries": 11191,
+      "keys_unique": 11191,
+      "owner_missing": 0,
+      "basis_missing": 0,
+      "und_lang": 39
+    },
+    "idempotent": true
+  }
+}
+[exit=0]
+## termbase render --kind terms --check
+{
+  "tool": "sep",
+  "command": "termbase render",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "kind": "terms",
+    "target": ".\\zh/shu-yu-biao.md",
+    "up_to_date": true,
+    "entries": 11191
+  }
+}
+[exit=0]
+## check term-concepts --strict --since 2026-12-29
+{
+  "tool": "sep",
+  "command": "check.term-concepts",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "since": "2026-12-29",
+    "strict": true,
+    "missing": [],
+    "missing_count": 0
+  }
+}
+[exit=0]
+## check terms
+{
+  "tool": "sep",
+  "command": "check.terms",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "registry_rows": 11190,
+    "person_rows": 4952,
+    "parse_warnings": [],
+    "hard": [],
+    "warnings": [
+      "非英语术语缺原文（提醒）: 登记册 Abhidharmakośabhāṣya（行 138）",
+      "非英语术语缺原文（提醒）: 登记册 Abhidharmamahāvibhāṣā（行 139）",
+      "非英语术语缺原文（提醒）: 登记册 Abhisamayālaṃkārālokā（行 142）",
+      "非英语术语缺原文（提醒）: 登记册 abhūtaparikalpa（行 144）",
+      "非英语术语缺原文（提醒）: 登记册 Ācārāṅgasūtra（行 184）",
+      "非英语术语缺原文（提醒）: 登记册 al-Fawz al-Asghar (Shorter Healing)（行 364）",
+      "非英语术语缺原文（提醒）: 登记册 al-fiʿl al-maḥḍ（行 365）",
+      "非英语术语缺原文（提醒）: 登记册 al-Jadīd fī ʾl-ḥikma（行 366）",
+      "非英语术语缺原文（提醒）: 登记册 al-lays（行 367）",
+      "非英语术语缺原文（提醒）: 登记册 al-Mabāḥith al-mashriqiyya（行 368）",
+      "非英语术语缺原文（提醒）: 登记册 al-Maṭālib al-ʿāliya（行 370）",
+      "非英语术语缺原文（提醒）: 登记册 al-uṣūl al-mawḍūʿa（行 372）",
+      "非英语术语缺原文（提醒）: 登记册 al-uṣūl al-mutaʿārafa（行 373）",
+      "非英语术语缺原文（提醒）: 登记册 Alīkākāravāda（行 395）",
+      "非英语术语缺原文（提醒）: 登记册 Anekāntajayapatākā (Haribhadra)（行 467）",
+      "非英语术语缺原文（提醒）: 登记册 apprehended object / grasped object(gzung yul)（行 574）",
+      "非英语术语缺原文（提醒）: 登记册 Āptamīmāṃsā (Samantabhadra)（行 588）",
+      "非英语术语缺原文（提醒）: 登记册 ascertainment(nges pa)（行 646）",
+      "非英语术语缺原文（提醒）: 登记册 ātmadṛṣṭi（行 685）",
+      "非英语术语缺原文（提醒）: 登记册 ātmamoha（行 686）",
+      "非英语术语缺原文（提醒）: 登记册 ātmasneha（行 688）",
+      "非英语术语缺原文（提醒）: 登记册 Beḥinat ha-Dat（行 929）",
+      "非英语术语缺原文（提醒）: 登记册 burhān al-musāmita（行 1102）",
+      "非英语术语缺原文（提醒）: 登记册 burhān al-sullam（行 1103）",
+      "非英语术语缺原文（提醒）: 登记册 burhān al-taṭābuq / al-taṭbīq（行 1104）",
+      "非英语术语缺原文（提醒）: 登记册 Deʿot ha-Filosofim（行 2573）",
+      "非英语术语缺原文（提醒）: 登记册 Dharmadharmatāvibhāga（行 2577）",
+      "非英语术语缺原文（提醒）: 登记册 direct / indirect realization(dngos rtogs / shugs rtogs)（行 2634）",
+      "非英语术语缺原文（提醒）: 登记册 engaged object('jug yul)（行 3082）",
+      "非英语术语缺原文（提醒）: 登记册 Gommaṭasāra (Nemicandra)（行 4090）",
+      "非英语术语缺原文（提醒）: 登记册 grāhaka-grāhya（行 4108）",
+      "非英语术语缺原文（提醒）: 登记册 haecceity；ecceitas(司各脱拉丁异形)（行 4231）",
+      "非英语术语缺原文（提醒）: 登记册 hosshin seppō（行 4404）",
+      "非英语术语缺原文（提醒）: 登记册 ʿilm al-ḥuḍurī（行 5034）",
+      "非英语术语缺原文（提醒）: 登记册 Jainatarkabhāṣā (Yaśovijaya)（行 5137）",
+      "非英语术语缺原文（提醒）: 登记册 Jambūdvīpasaṃgrahaṇī (Haribhadra)（行 5140）",
+      "非英语术语缺原文（提醒）: 登记册 jāti-viśiṣṭa-vyakti（行 5146）",
+      "非英语术语缺原文（提醒）: 登记册 jñāna-lakṣaṇā-pratyāsatti（行 5167）",
+      "非英语术语缺原文（提醒）: 登记册 Jñānasārasamuccaya（行 5168）",
+      "非英语术语缺原文（提醒）: 登记册 Karmasiddhiprakaraṇa（行 5269）",
+      "非英语术语缺原文（提醒）: 登记册 Karrāmite（行 5272）",
+      "非英语术语缺原文（提醒）: 登记册 Kashf al-Asrār（行 5277）",
+      "非英语术语缺原文（提醒）: 登记册 Khwārazm-Shāh（行 5298）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-burhān（行 5314）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-Ḥudūd（行 5315）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-Shifāʾ（行 5317）",
+      "非英语术语缺原文（提醒）: 登记册 Kitāb al-siyāsa al-madaniyya（行 5318）",
+      "非英语术语缺原文（提醒）: 登记册 kliṣṭamanas（行 5323）",
+      "非英语术语缺原文（提醒）: 登记册 Laṅkāvatāra Sūtra（行 5427）",
+      "非英语术语缺原文（提醒）: 登记册 lokottaramārga（行 5676）",
+      "非英语术语缺原文（提醒）: 登记册 Mabādiʾ ārāʾ ahl al-madīna al-fāḍila（行 5796）",
+      "非英语术语缺原文（提醒）: 登记册 Madhyamakāvatāra（行 5807）",
+      "非英语术语缺原文（提醒）: 登记册 Madhyāntavibhāga（行 5808）",
+      "非英语术语缺原文（提醒）: 登记册 Mahāvairocana Sūtra（行 5818）",
+      "非英语术语缺原文（提醒）: 登记册 Mahāyānasūtrālaṃkāra（行 5822）",
+      "非英语术语缺原文（提醒）: 登记册 makoto no shintō（行 5834）",
+      "非英语术语缺原文（提醒）: 登记册 Mantrayāna（行 5856）",
+      "非英语术语缺原文（提醒）: 登记册 Manyōshū（行 5860）",
+      "非英语术语缺原文（提醒）: 登记册 Maqāṣid al-Falāsifah（行 5865）",
+      "非英语术语缺原文（提醒）: 登记册 Marmakaumudī（行 5878）",
+      "非英语术语缺原文（提醒）: 登记册 mental episodes(blo)（行 6014）",
+      "非英语术语缺原文（提醒）: 登记册 mikunigokoro（行 6117）",
+      "非英语术语缺原文（提醒）: 登记册 Mūlamadhyamakakārikā（行 6377）",
+      "非英语术语缺原文（提醒）: 登记册 Munimatālaṃkāra（行 6404）",
+      "非英语术语缺原文（提醒）: 登记册 muqaddamāt fiṭrīyāt al-qiyās（行 6405）",
+      "非英语术语缺原文（提醒）: 登记册 niḥsvabhāvatā（行 6699）",
+      "非英语术语缺原文（提醒）: 登记册 non-ascertaining perception(snang la ma nges pa)（行 6744）",
+      "非英语术语缺原文（提醒）: 登记册 non-understanding(ma rtogs)（行 6782）",
+      "非英语术语缺原文（提醒）: 登记册 Nyāyasūtrabhāṣya (Vātsyāyana)（行 6854）",
+      "非英语术语缺原文（提醒）: 登记册 Nyāyāvatāra (Siddhasena)（行 6855）",
+      "非英语术语缺原文（提醒）: 登记册 Nyāyāvatāravivṛtti (Siddharṣigaṇi)（行 6856）",
+      "非英语术语缺原文（提醒）: 登记册 one nature and distinct exclusions(ngo bo gcig la ldog pa tha dad)（行 7004）",
+      "非英语术语缺原文（提醒）: 登记册 paratantra-svabhāva（行 7215）",
+      "非英语术语缺原文（提醒）: 登记册 parikalpita-svabhāva（行 7219）",
+      "非英语术语缺原文（提醒）: 登记册 pariniṣpanna-svabhāva（行 7221）",
+      "非英语术语缺原文（提醒）: 登记册 poíêsis（行 7519）",
+      "非英语术语缺原文（提醒）: 登记册 Pramāṇanayatattvālokālaṃkāra (Vādi Devasūri)（行 7665）",
+      "非英语术语缺原文（提醒）: 登记册 pramāṇavāda（行 7667）",
+      "非英语术语缺原文（提醒）: 登记册 Pramāṇavārttikālaṃkāra（行 7669）",
+      "非英语术语缺原文（提醒）: 登记册 Prameyakāmalamārtaṇḍa (Prabhācandra)（行 7672）",
+      "非英语术语缺原文（提醒）: 登记册 pratiyogitāvacchedaka（行 7676）",
+      "非英语术语缺原文（提醒）: 登记册 Pulssi chappyŏn（行 8002）",
+      "非英语术语缺原文（提醒）: 登记册 Rājavārttika (Akalaṅka)（行 8294）",
+      "非英语术语缺原文（提醒）: 登记册 Ratnagotravibhāga（行 8330）",
+      "非英语术语缺原文（提醒）: 登记册 Ratnakaraṇḍaśrāvakācāra (Samantabhadra)（行 8331）",
+      "非英语术语缺原文（提醒）: 登记册 Risālah fī al-ʿaql（行 8618）",
+      "非英语术语缺原文（提醒）: 登记册 Rubā‘iyyāt（行 8646）",
+      "非英语术语缺原文（提醒）: 登记册 sādhyābhāvavad-avṛttitvam（行 8775）",
+      "非英语术语缺原文（提醒）: 登记册 Sākārasaṃgrahasūtra（行 8788）",
+      "非英语术语缺原文（提醒）: 登记册 Sākārasiddhiśāstra（行 8789）",
+      "非英语术语缺原文（提醒）: 登记册 Samayasāra (Kundakunda)（行 8810）",
+      "非英语术语缺原文（提醒）: 登记册 Sambandhaparīkṣā（行 8811）",
+      "非英语术语缺原文（提醒）: 登记册 sambhāva（行 8812）",
+      "非英语术语缺原文（提醒）: 登记册 Saṃtānāntarasiddhi（行 8825）",
+      "非英语术语缺原文（提醒）: 登记册 Santānāntaradūṣaṇa（行 8843）",
+      "非英语术语缺原文（提醒）: 登记册 Sarvārthasiddhi (Pūjyapāda)（行 8846）",
+      "非英语术语缺原文（提醒）: 登记册 sattvānumāna（行 8856）",
+      "非英语术语缺原文（提醒）: 登记册 Satyadvayavibhaṅga（行 8858）",
+      "非英语术语缺原文（提醒）: 登记册 Satyākāravāda（行 8860）",
+      "非英语术语缺原文（提醒）: 登记册 Satyaśāsanaparīkṣā (Vidyānandin)（行 8861）",
+      "非英语术语缺原文（提醒）: 登记册 seed-syllable (bīja)（行 8949）",
+      "非英语术语缺原文（提醒）: 登记册 Sefer ha-ʿIqqarim（行 8954）",
+      "非英语术语缺原文（提醒）: 登记册 Sefer Tiqqun ha deʿot（行 8956）",
+      "非英语术语缺原文（提醒）: 登记册 Shōji jissōgi（行 9140）",
+      "非英语术语缺原文（提醒）: 登记册 skeptosunê（行 9227）",
+      "非英语术语缺原文（提醒）: 登记册 Ślokavārttika（行 9236）",
+      "非英语术语缺原文（提醒）: 登记册 Sthānāṅgasūtra（行 9510）",
+      "非英语术语缺原文（提醒）: 登记册 Sugatamatavibhaṅgakārikā（行 9643）",
+      "非英语术语缺原文（提醒）: 登记册 Summaries of epistemology(tshad ma'i bsdus pa)（行 9651）",
+      "非英语术语缺原文（提醒）: 登记册 Tamhīdāt（行 10022）",
+      "非英语术语缺原文（提醒）: 登记册 Tantravārttika（行 10027）",
+      "非英语术语缺原文（提醒）: 登记册 tathyasaṃvṛti（行 10044）",
+      "非英语术语缺原文（提醒）: 登记册 Tattvārthasūtra (Umāsvāmin)（行 10048）",
+      "非英语术语缺原文（提醒）: 登记册 Tattvārthasūtrabhāṣya (Umāsvāti)（行 10049）",
+      "非英语术语缺原文（提醒）: 登记册 Tattvôpaplava-siṁha（行 10051）",
+      "非英语术语缺原文（提醒）: 登记册 Treasure of Reasoning(Tshad ma rigs gter)（行 10424）",
+      "非英语术语缺原文（提醒）: 登记册 trisvabhāva（行 10439）",
+      "非英语术语缺原文（提醒）: 登记册 Trisvabhāvanirdeśa（行 10440）",
+      "非英语术语缺原文（提醒）: 登记册 unfused union (asynchytos henōsis)（行 10663）",
+      "非英语术语缺原文（提醒）: 登记册 Uttarādhyayana（行 10760）",
+      "非英语术语缺原文（提醒）: 登记册 Vādanyāya（行 10792）",
+      "非英语术语缺原文（提醒）: 登记册 Viṃśikā（行 10871）",
+      "非英语术语缺原文（提醒）: 登记册 vyāsajya-vṛtti-dharma（行 10952）",
+      "非英语术语缺原文（提醒）: 登记册 waḥdat al-shuhūd（行 10982）",
+      "非英语术语缺原文（提醒）: 登记册 what expresses / what is expressed(rjod byed / brjod bya)（行 11036）",
+      "非英语术语缺原文（提醒）: 登记册 wilāyah（行 11048）",
+      "非英语术语缺原文（提醒）: 登记册 yathārtha-yogyatā-jñāna（行 11207）",
+      "非英语术语缺原文（提醒）: 登记册 yathārthavaktā（行 11208）",
+      "非英语术语缺原文（提醒）: 登记册 Yogaśāstra (Hemacandra)（行 11222）",
+      "非英语术语缺原文（提醒）: 登记册 Zubdat al-ḥaqāʾiq（行 11297）"
+    ],
+    "orig_missing": [
+      {
+        "table": "登记册",
+        "term": "Abhidharmakośabhāṣya",
+        "line": 138
+      },
+      {
+        "table": "登记册",
+        "term": "Abhidharmamahāvibhāṣā",
+        "line": 139
+      },
+      {
+        "table": "登记册",
+        "term": "Abhisamayālaṃkārālokā",
+        "line": 142
+      },
+      {
+        "table": "登记册",
+        "term": "abhūtaparikalpa",
+        "line": 144
+      },
+      {
+        "table": "登记册",
+        "term": "Ācārāṅgasūtra",
+        "line": 184
+      },
+      {
+        "table": "登记册",
+        "term": "al-Fawz al-Asghar (Shorter Healing)",
+        "line": 364
+      },
+      {
+        "table": "登记册",
+        "term": "al-fiʿl al-maḥḍ",
+        "line": 365
+      },
+      {
+        "table": "登记册",
+        "term": "al-Jadīd fī ʾl-ḥikma",
+        "line": 366
+      },
+      {
+        "table": "登记册",
+        "term": "al-lays",
+        "line": 367
+      },
+      {
+        "table": "登记册",
+        "term": "al-Mabāḥith al-mashriqiyya",
+        "line": 368
+      },
+      {
+        "table": "登记册",
+        "term": "al-Maṭālib al-ʿāliya",
+        "line": 370
+      },
+      {
+        "table": "登记册",
+        "term": "al-uṣūl al-mawḍūʿa",
+        "line": 372
+      },
+      {
+        "table": "登记册",
+        "term": "al-uṣūl al-mutaʿārafa",
+        "line": 373
+      },
+      {
+        "table": "登记册",
+        "term": "Alīkākāravāda",
+        "line": 395
+      },
+      {
+        "table": "登记册",
+        "term": "Anekāntajayapatākā (Haribhadra)",
+        "line": 467
+      },
+      {
+        "table": "登记册",
+        "term": "apprehended object / grasped object(gzung yul)",
+        "line": 574
+      },
+      {
+        "table": "登记册",
+        "term": "Āptamīmāṃsā (Samantabhadra)",
+        "line": 588
+      },
+      {
+        "table": "登记册",
+        "term": "ascertainment(nges pa)",
+        "line": 646
+      },
+      {
+        "table": "登记册",
+        "term": "ātmadṛṣṭi",
+        "line": 685
+      },
+      {
+        "table": "登记册",
+        "term": "ātmamoha",
+        "line": 686
+      },
+      {
+        "table": "登记册",
+        "term": "ātmasneha",
+        "line": 688
+      },
+      {
+        "table": "登记册",
+        "term": "Beḥinat ha-Dat",
+        "line": 929
+      },
+      {
+        "table": "登记册",
+        "term": "burhān al-musāmita",
+        "line": 1102
+      },
+      {
+        "table": "登记册",
+        "term": "burhān al-sullam",
+        "line": 1103
+      },
+      {
+        "table": "登记册",
+        "term": "burhān al-taṭābuq / al-taṭbīq",
+        "line": 1104
+      },
+      {
+        "table": "登记册",
+        "term": "Deʿot ha-Filosofim",
+        "line": 2573
+      },
+      {
+        "table": "登记册",
+        "term": "Dharmadharmatāvibhāga",
+        "line": 2577
+      },
+      {
+        "table": "登记册",
+        "term": "direct / indirect realization(dngos rtogs / shugs rtogs)",
+        "line": 2634
+      },
+      {
+        "table": "登记册",
+        "term": "engaged object('jug yul)",
+        "line": 3082
+      },
+      {
+        "table": "登记册",
+        "term": "Gommaṭasāra (Nemicandra)",
+        "line": 4090
+      },
+      {
+        "table": "登记册",
+        "term": "grāhaka-grāhya",
+        "line": 4108
+      },
+      {
+        "table": "登记册",
+        "term": "haecceity；ecceitas(司各脱拉丁异形)",
+        "line": 4231
+      },
+      {
+        "table": "登记册",
+        "term": "hosshin seppō",
+        "line": 4404
+      },
+      {
+        "table": "登记册",
+        "term": "ʿilm al-ḥuḍurī",
+        "line": 5034
+      },
+      {
+        "table": "登记册",
+        "term": "Jainatarkabhāṣā (Yaśovijaya)",
+        "line": 5137
+      },
+      {
+        "table": "登记册",
+        "term": "Jambūdvīpasaṃgrahaṇī (Haribhadra)",
+        "line": 5140
+      },
+      {
+        "table": "登记册",
+        "term": "jāti-viśiṣṭa-vyakti",
+        "line": 5146
+      },
+      {
+        "table": "登记册",
+        "term": "jñāna-lakṣaṇā-pratyāsatti",
+        "line": 5167
+      },
+      {
+        "table": "登记册",
+        "term": "Jñānasārasamuccaya",
+        "line": 5168
+      },
+      {
+        "table": "登记册",
+        "term": "Karmasiddhiprakaraṇa",
+        "line": 5269
+      },
+      {
+        "table": "登记册",
+        "term": "Karrāmite",
+        "line": 5272
+      },
+      {
+        "table": "登记册",
+        "term": "Kashf al-Asrār",
+        "line": 5277
+      },
+      {
+        "table": "登记册",
+        "term": "Khwārazm-Shāh",
+        "line": 5298
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-burhān",
+        "line": 5314
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-Ḥudūd",
+        "line": 5315
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-Shifāʾ",
+        "line": 5317
+      },
+      {
+        "table": "登记册",
+        "term": "Kitāb al-siyāsa al-madaniyya",
+        "line": 5318
+      },
+      {
+        "table": "登记册",
+        "term": "kliṣṭamanas",
+        "line": 5323
+      },
+      {
+        "table": "登记册",
+        "term": "Laṅkāvatāra Sūtra",
+        "line": 5427
+      },
+      {
+        "table": "登记册",
+        "term": "lokottaramārga",
+        "line": 5676
+      },
+      {
+        "table": "登记册",
+        "term": "Mabādiʾ ārāʾ ahl al-madīna al-fāḍila",
+        "line": 5796
+      },
+      {
+        "table": "登记册",
+        "term": "Madhyamakāvatāra",
+        "line": 5807
+      },
+      {
+        "table": "登记册",
+        "term": "Madhyāntavibhāga",
+        "line": 5808
+      },
+      {
+        "table": "登记册",
+        "term": "Mahāvairocana Sūtra",
+        "line": 5818
+      },
+      {
+        "table": "登记册",
+        "term": "Mahāyānasūtrālaṃkāra",
+        "line": 5822
+      },
+      {
+        "table": "登记册",
+        "term": "makoto no shintō",
+        "line": 5834
+      },
+      {
+        "table": "登记册",
+        "term": "Mantrayāna",
+        "line": 5856
+      },
+      {
+        "table": "登记册",
+        "term": "Manyōshū",
+        "line": 5860
+      },
+      {
+        "table": "登记册",
+        "term": "Maqāṣid al-Falāsifah",
+        "line": 5865
+      },
+      {
+        "table": "登记册",
+        "term": "Marmakaumudī",
+        "line": 5878
+      },
+      {
+        "table": "登记册",
+        "term": "mental episodes(blo)",
+        "line": 6014
+      },
+      {
+        "table": "登记册",
+        "term": "mikunigokoro",
+        "line": 6117
+      },
+      {
+        "table": "登记册",
+        "term": "Mūlamadhyamakakārikā",
+        "line": 6377
+      },
+      {
+        "table": "登记册",
+        "term": "Munimatālaṃkāra",
+        "line": 6404
+      },
+      {
+        "table": "登记册",
+        "term": "muqaddamāt fiṭrīyāt al-qiyās",
+        "line": 6405
+      },
+      {
+        "table": "登记册",
+        "term": "niḥsvabhāvatā",
+        "line": 6699
+      },
+      {
+        "table": "登记册",
+        "term": "non-ascertaining perception(snang la ma nges pa)",
+        "line": 6744
+      },
+      {
+        "table": "登记册",
+        "term": "non-understanding(ma rtogs)",
+        "line": 6782
+      },
+      {
+        "table": "登记册",
+        "term": "Nyāyasūtrabhāṣya (Vātsyāyana)",
+        "line": 6854
+      },
+      {
+        "table": "登记册",
+        "term": "Nyāyāvatāra (Siddhasena)",
+        "line": 6855
+      },
+      {
+        "table": "登记册",
+        "term": "Nyāyāvatāravivṛtti (Siddharṣigaṇi)",
+        "line": 6856
+      },
+      {
+        "table": "登记册",
+        "term": "one nature and distinct exclusions(ngo bo gcig la ldog pa tha dad)",
+        "line": 7004
+      },
+      {
+        "table": "登记册",
+        "term": "paratantra-svabhāva",
+        "line": 7215
+      },
+      {
+        "table": "登记册",
+        "term": "parikalpita-svabhāva",
+        "line": 7219
+      },
+      {
+        "table": "登记册",
+        "term": "pariniṣpanna-svabhāva",
+        "line": 7221
+      },
+      {
+        "table": "登记册",
+        "term": "poíêsis",
+        "line": 7519
+      },
+      {
+        "table": "登记册",
+        "term": "Pramāṇanayatattvālokālaṃkāra (Vādi Devasūri)",
+        "line": 7665
+      },
+      {
+        "table": "登记册",
+        "term": "pramāṇavāda",
+        "line": 7667
+      },
+      {
+        "table": "登记册",
+        "term": "Pramāṇavārttikālaṃkāra",
+        "line": 7669
+      },
+      {
+        "table": "登记册",
+        "term": "Prameyakāmalamārtaṇḍa (Prabhācandra)",
+        "line": 7672
+      },
+      {
+        "table": "登记册",
+        "term": "pratiyogitāvacchedaka",
+        "line": 7676
+      },
+      {
+        "table": "登记册",
+        "term": "Pulssi chappyŏn",
+        "line": 8002
+      },
+      {
+        "table": "登记册",
+        "term": "Rājavārttika (Akalaṅka)",
+        "line": 8294
+      },
+      {
+        "table": "登记册",
+        "term": "Ratnagotravibhāga",
+        "line": 8330
+      },
+      {
+        "table": "登记册",
+        "term": "Ratnakaraṇḍaśrāvakācāra (Samantabhadra)",
+        "line": 8331
+      },
+      {
+        "table": "登记册",
+        "term": "Risālah fī al-ʿaql",
+        "line": 8618
+      },
+      {
+        "table": "登记册",
+        "term": "Rubā‘iyyāt",
+        "line": 8646
+      },
+      {
+        "table": "登记册",
+        "term": "sādhyābhāvavad-avṛttitvam",
+        "line": 8775
+      },
+      {
+        "table": "登记册",
+        "term": "Sākārasaṃgrahasūtra",
+        "line": 8788
+      },
+      {
+        "table": "登记册",
+        "term": "Sākārasiddhiśāstra",
+        "line": 8789
+      },
+      {
+        "table": "登记册",
+        "term": "Samayasāra (Kundakunda)",
+        "line": 8810
+      },
+      {
+        "table": "登记册",
+        "term": "Sambandhaparīkṣā",
+        "line": 8811
+      },
+      {
+        "table": "登记册",
+        "term": "sambhāva",
+        "line": 8812
+      },
+      {
+        "table": "登记册",
+        "term": "Saṃtānāntarasiddhi",
+        "line": 8825
+      },
+      {
+        "table": "登记册",
+        "term": "Santānāntaradūṣaṇa",
+        "line": 8843
+      },
+      {
+        "table": "登记册",
+        "term": "Sarvārthasiddhi (Pūjyapāda)",
+        "line": 8846
+      },
+      {
+        "table": "登记册",
+        "term": "sattvānumāna",
+        "line": 8856
+      },
+      {
+        "table": "登记册",
+        "term": "Satyadvayavibhaṅga",
+        "line": 8858
+      },
+      {
+        "table": "登记册",
+        "term": "Satyākāravāda",
+        "line": 8860
+      },
+      {
+        "table": "登记册",
+        "term": "Satyaśāsanaparīkṣā (Vidyānandin)",
+        "line": 8861
+      },
+      {
+        "table": "登记册",
+        "term": "seed-syllable (bīja)",
+        "line": 8949
+      },
+      {
+        "table": "登记册",
+        "term": "Sefer ha-ʿIqqarim",
+        "line": 8954
+      },
+      {
+        "table": "登记册",
+        "term": "Sefer Tiqqun ha deʿot",
+        "line": 8956
+      },
+      {
+        "table": "登记册",
+        "term": "Shōji jissōgi",
+        "line": 9140
+      },
+      {
+        "table": "登记册",
+        "term": "skeptosunê",
+        "line": 9227
+      },
+      {
+        "table": "登记册",
+        "term": "Ślokavārttika",
+        "line": 9236
+      },
+      {
+        "table": "登记册",
+        "term": "Sthānāṅgasūtra",
+        "line": 9510
+      },
+      {
+        "table": "登记册",
+        "term": "Sugatamatavibhaṅgakārikā",
+        "line": 9643
+      },
+      {
+        "table": "登记册",
+        "term": "Summaries of epistemology(tshad ma'i bsdus pa)",
+        "line": 9651
+      },
+      {
+        "table": "登记册",
+        "term": "Tamhīdāt",
+        "line": 10022
+      },
+      {
+        "table": "登记册",
+        "term": "Tantravārttika",
+        "line": 10027
+      },
+      {
+        "table": "登记册",
+        "term": "tathyasaṃvṛti",
+        "line": 10044
+      },
+      {
+        "table": "登记册",
+        "term": "Tattvārthasūtra (Umāsvāmin)",
+        "line": 10048
+      },
+      {
+        "table": "登记册",
+        "term": "Tattvārthasūtrabhāṣya (Umāsvāti)",
+        "line": 10049
+      },
+      {
+        "table": "登记册",
+        "term": "Tattvôpaplava-siṁha",
+        "line": 10051
+      },
+      {
+        "table": "登记册",
+        "term": "Treasure of Reasoning(Tshad ma rigs gter)",
+        "line": 10424
+      },
+      {
+        "table": "登记册",
+        "term": "trisvabhāva",
+        "line": 10439
+      },
+      {
+        "table": "登记册",
+        "term": "Trisvabhāvanirdeśa",
+        "line": 10440
+      },
+      {
+        "table": "登记册",
+        "term": "unfused union (asynchytos henōsis)",
+        "line": 10663
+      },
+      {
+        "table": "登记册",
+        "term": "Uttarādhyayana",
+        "line": 10760
+      },
+      {
+        "table": "登记册",
+        "term": "Vādanyāya",
+        "line": 10792
+      },
+      {
+        "table": "登记册",
+        "term": "Viṃśikā",
+        "line": 10871
+      },
+      {
+        "table": "登记册",
+        "term": "vyāsajya-vṛtti-dharma",
+        "line": 10952
+      },
+      {
+        "table": "登记册",
+        "term": "waḥdat al-shuhūd",
+        "line": 10982
+      },
+      {
+        "table": "登记册",
+        "term": "what expresses / what is expressed(rjod byed / brjod bya)",
+        "line": 11036
+      },
+      {
+        "table": "登记册",
+        "term": "wilāyah",
+        "line": 11048
+      },
+      {
+        "table": "登记册",
+        "term": "yathārtha-yogyatā-jñāna",
+        "line": 11207
+      },
+      {
+        "table": "登记册",
+        "term": "yathārthavaktā",
+        "line": 11208
+      },
+      {
+        "table": "登记册",
+        "term": "Yogaśāstra (Hemacandra)",
+        "line": 11222
+      },
+      {
+        "table": "登记册",
+        "term": "Zubdat al-ḥaqāʾiq",
+        "line": 11297
+      }
+    ],
+    "dangling": [],
+    "exit": 0
+  }
+}
+[exit=0]
+## termbase relations --all
+{
+  "tool": "sep",
+  "command": "termbase.relations",
+  "ok": true,
+  "exit_code": 0,
+  "warnings": [],
+  "errors": [],
+  "data": {
+    "docs": 2422,
+    "rows": 16143,
+    "collisions": 285,
+    "aliases": 1170,
+    "polysemy": 147,
+    "anonymous": 35111,
+    "cache_hits": 240,
+    "all": true,
+    "tsv_rows": 36713,
+    "out": null,
+    "report": "=== 术语关系审计 2026-12-29 | 词条 2422 | 登记行 16143 ===\n\n## ① 重名（同一中文主形 ↔ 多登记键）：285 组\n  “Wilkinson”← Wilkinson, Martin[人名 L4878]；Wilkinson, Stephen[人名 L4879]；Wilkinson, T.M.[人名 L4880]\n  “《中论》”← Mūlamadhyamakakārikā[术语 L6377]；Zhonglun[术语 L11277]\n  “《光学》”← Book of Optics[术语 L1063]；La Dioptrique[术语 L5408]；Opticks[术语 L7145]\n  “《奥义书》”← Upaniṣad[术语 L10735]；Upanishads[术语 L10778]\n  “《宗义摩尼鬘》”← Nyāyasiddhāntamañjarī[术语 L6853]；Siddhānta-muktāvalī[术语 L9157]\n  “《数学原理》”← Principia Mathematica[术语 L7775]；Principles of Mathematics[术语 L7794]\n  “《杂记》”← Stromateis[术语 L9543]；Stromata[术语 L9872]\n  “《论人》”← An Essay on Man / Essay on Man[术语 L827]；Treatise on Man[术语 L10426]\n  “《论第一哲学》”← De prima philosophia / On First Philosophy[术语 L2388]；On First Philosophy (al-Kindi)[术语 L6989]\n  “一阶欲望”← first-order desires[术语 L3876]；first-order desire[术语 L3885]\n  “万民法”← ius gentium[术语 L5058]；law of nations[术语 L5455]\n  “三段论”← qiyāsāt[术语 L8176]；syllogism[术语 L9727]\n  “世界”← world (modal logic)[术语 L115]；loka[术语 L5675]\n  “严格条件句”← strict conditionals[术语 L9533]；strict conditional[术语 L9839]\n  “义”← artha[术语 L626]；yi[术语 L11212]\n  “义务”← obligation[术语 L6941]；taklīf[术语 L10016]\n  “事件”← Ereignis[术语 L3203]；event[术语 L3296]\n  “事情本身”← nafs al-ʾamr[术语 L6553]；Sache selbst[术语 L8771]\n  “五行”← five agents[术语 L3894]；wuxing / wu xing[术语 L11099]；wuxing[术语 L11103]\n  “仁爱”← benevolence[术语 L960]；caritas[术语 L1217]；Wohlwollen[术语 L11060]\n  “以太”← ether[术语 L3256]；fifth element / aether[术语 L3674]\n  “伴随项”← concomitant[术语 L1649]；lawāzim[术语 L5459]\n  “体”← Aspect[术语 L652]；ti[术语 L10543]\n  “体验”← Erlebnis[术语 L3210]；Experience[术语 L3387]；lived experience[术语 L5595]\n  “倾向属性”← dispositional property[术语 L2694]；saṃskāra[术语 L8823]\n  “假”← jia (provisional positing)[术语 L5219]；viparyaya[术语 L10878]\n  “偶性”← accidents[术语 L198]；aʿrāḍ[术语 L773]\n  “元胞自动机”← cellular automata[术语 L1293]；cellular automaton[术语 L2213]\n  “充分条件”← sufficient condition[术语 L9637]；sufficiency conditions[术语 L9932]\n  “全知”← kevala[术语 L5289]；omniscience[术语 L6983]\n  “公理”← al-uṣūl al-mutaʿārafa[术语 L373]；axiom[术语 L756]\n  “六艺”← Liu yi / Liu jing[术语 L5592]；Six Arts[术语 L9224]\n  “共同原因”← common causes[术语 L1522]；common cause[术语 L2085]\n  “共同感”← ḥiss mushtarak[术语 L4344]；sensus communis[术语 L9059]\n  “共同概念”← al-uṣūl al-mutaʿārafa[术语 L373]；common notions[术语 L1529]\n  “共相”← general characteristic[术语 L3982]；universal / universals[术语 L10687]\n  “关系论”← relationalism(space and time) / Relationism[术语 L8468]；relationalism[术语 L8748]\n  “养生”← nurturing life[术语 L6874]；yang sheng[术语 L11203]\n  “兼爱”← impartial care[术语 L4634]；jian ai[术语 L5207]\n  “内感觉”← inner sensation[术语 L4826]；inner sense[术语 L5043]\n  “内感觉理论”← inner-sense theory[术语 L5055]；inner sense theory[术语 L5122]\n  “内涵”← connotation[术语 L1700]；Gehalt[术语 L3964]；intension[术语 L4884]\n  “再体验”← nacherleben[术语 L6552]；re-experiencing[术语 L8332]\n  “冲力”← impetus[术语 L4647]；vega[术语 L10833]\n  “准确性”← accuracy/adroitness/aptness[术语 L205]；PAPA (privacy, accuracy, property, accessibility)[术语 L7186]\n  “出离”← ex-stasis[术语 L3332]；renunciation[术语 L8508]\n  “分析”← fenxi[术语 L3901]；taḥlīl[术语 L10004]\n  “刑事责任”← criminal responsibility[术语 L1946]；criminal liability[术语 L2277]\n  “创造主体”← creating subject[术语 L1932]；creative subject[术语 L2226]\n  “初显义务”← prima facie duty[术语 L7748]；prima facie obligation[术语 L8153]\n  “判定问题”← decision problem[术语 L2419]；entscheidungsproblem[术语 L3489]\n  “利他的”← altruistic[术语 L412]；tuistic / non-tuistic[术语 L10480]\n  “动力因”← efficient cause[术语 L2978]；efficient/final cause[术语 L2979]\n  “动物精气”← animal spirits[术语 L485]；spiritus naturalis / vitalis / animalis[术语 L9429]\n  “占卜”← divination[术语 L2718]；necromancy / geomancy / divination[术语 L6633]\n  “卡尔·门格尔”← Menger, Carl[人名 L3108]；Menger, Karl[人名 L3109]\n  “历史主义”← historicism[术语 L4354]；historism[术语 L4361]\n  “历史化”← historicization[术语 L4356]；Vergeschichtlichung[术语 L10844]\n  “历史性”← Geschichtlichkeit[术语 L4051]；historicity[术语 L4355]\n  “原始递归”← primitive recursive[术语 L7769]；primitive recursion[术语 L8069]\n  “原子”← atom[术语 L691]；atom (of a Boolean algebra)[术语 L692]\n  “反应性态度”← reactive attitudes[术语 L8334]；reactive attitude[术语 L8681]\n  “反犹主义”← anti-Semitism / Antisemitism[术语 L517]；antisemitism[术语 L782]\n  “变化”← bianhua[术语 L983]；metabolê[术语 L6512]\n  “可及性”← accessibility[术语 L190]；PAPA (privacy, accuracy, property, accessibility)[术语 L7186]\n  “可解释性”← explainability[术语 L3404]；interpretability[术语 L4938]\n  “可靠认知”← reliable cognition[术语 L8491]；reliable cognition(tshad ma)[术语 L8492]\n  “合法性”← legality[术语 L5499]；legitimacy (Habermas)[术语 L5502]\n  “同化”← assimilation[术语 L662]；tashbīh[术语 L10039]\n  “同异”← bhedābheda[术语 L981]；tong yi[术语 L10559]\n  “哲学”← falsafa[术语 L3616]；zhexue[术语 L11313]\n  “四句”← catuṣ-koṭi[术语 L1243]；tetralemma[术语 L10127]\n  “回忆”← anamnesis[术语 L453]；commemorari[术语 L1509]\n  “回返”← epistrophe[术语 L3181]；monē / proodos / epistrophē[术语 L6241]；reversion[术语 L8589]\n  “因果主张”← causal claims[术语 L1250]；causal claim[术语 L2086]\n  “因果关系”← causal relation[术语 L1270]；Causation[术语 L1282]\n  “因果模型”← causal models[术语 L2083]；causal model[术语 L2104]\n  “图式”← schema[术语 L8874]；scheme[术语 L8879]\n  “图灵机”← Turing machines[术语 L10488]；turing machine[术语 L10524]\n  “地占术”← geomancy[术语 L4041]；necromancy / geomancy / divination[术语 L6633]\n  “基数”← cardinal[术语 L1208]；cardinal number[术语 L1209]\n  “墨西哥性”← lo mexicano[术语 L5606]；Mexicanness[术语 L6100]\n  “复合表达式”← complex expressions[术语 L2135]；complex expression[术语 L2143]\n  “外延”← extension (semantics)[术语 L61]；denotation[术语 L2509]\n  “大基数”← large cardinal / Large Cardinals[术语 L5429]；large cardinal[术语 L5725]\n  “天道”← tiandao[术语 L10561]；tian dao[术语 L10583]\n  “字面意义”← literal meaning[术语 L5784]；ẓāhir[术语 L11268]\n  “存在”← being[术语 L930]；bhāva[术语 L979]；existence[术语 L3354]\n  “宗”← pakṣa[术语 L7170]；sādhya[术语 L8774]\n  “宗派”← hairesis[术语 L4233]；sectarian (philosophy)[术语 L8944]\n  “定义”← definition[术语 L2467]；ḥadd[术语 L4225]；lakṣaṇa[术语 L5412]；taʿārīf[术语 L10061]\n  “实”← shi (actuality)[术语 L9121]；vastu[术语 L10824]\n  “实体”← dravya[术语 L2790]；entity[术语 L3106]；jawhar[术语 L5147]；substance[术语 L9609]\n  “实数”← real numbers[术语 L8343]；real number[术语 L8720]\n  “实践哲学”← philosophy of praxis[术语 L7423]；practical philosophy[术语 L7638]\n  “实践智慧”← phronêsis[术语 L7437]；practical wisdom[术语 L7643]\n  “宽内容”← broad content[术语 L1126]；wide content[术语 L11045]\n  “属性”← Attributes[术语 L705]；property[术语 L7911]；ṣifāt[术语 L9161]\n  “工具理性”← instrumental reason[术语 L4852]；instrumental rationality[术语 L5050]\n  “布里奇曼”← Bruce Bridgeman[人名 L657]；Percy Bridgman[人名 L3560]\n  “平等”← equality[术语 L3188]；isonomia[术语 L5022]\n  “幸福”← eudaimonia[术语 L3280]；Happiness[术语 L4254]\n  “异”← viśeṣa(胜论句义)[术语 L10898]；yi (difference)[术语 L11239]\n  “弹性”← resiliency[术语 L8559]；sthitisthāpaka[术语 L9511]\n  “强度”← intensio / remissio[术语 L4883]；intensity[术语 L4889]\n  “影像”← eidôla[术语 L2988]；idola[术语 L4592]；Indalmoi[术语 L4697]；phantasmata[术语 L7362]；simulacra[术语 L9188]\n  “德性”← aretê[术语 L601]；dexing[术语 L2906]；virtù[术语 L10881]；virtue[术语 L10884]\n  “心”← citta[术语 L1379]；kokoro[术语 L5352]；qalb[术语 L8168]；xin[术语 L11163]\n  “心理表征”← mental representations[术语 L6027]；mental representation[术语 L6448]\n  “必然存在者”← necessary being[术语 L6624]；Necessary Existent / Necessary Existence[术语 L6627]；wājib al-wujūd[术语 L10986]\n  “怀疑论假设”← skeptical hypothesis[术语 L9223]；skeptical hypotheses[术语 L9842]\n  “思维灵魂”← anima vegetativa / sensitiva / cogitativa[术语 L474]；cogitative soul[术语 L1452]\n  “性质”← guṇa[术语 L4163]；property[术语 L7911]；quality[术语 L8188]\n  “恒常”← niyata[术语 L6711]；permanence[术语 L7316]\n  “恰当性”← accuracy/adroitness/aptness[术语 L205]；appropriateness[术语 L576]\n  “恶魔”← demon (daemon)[术语 L2499]；evil genius[术语 L3317]\n  “悬置判断”← suspension of judgment[术语 L9714]；suspend judgment[术语 L9808]\n  “情感”← affectus sive affectiones[术语 L310]；emotion[术语 L3028]；Gefühl[术语 L3962]；sentiment[术语 L9067]\n  “情感主义”← emotivism[术语 L3033]；sentimentalism[术语 L9069]\n  “想象”← Imagination[术语 L4611]；phantasia(经院内感官语境)[术语 L7360]；takhayyul / takhayyula[术语 L10014]\n  “意义”← Bedeutung[术语 L925]；maʿnā[术语 L5955]\n  “意志薄弱”← akrasia[术语 L362]；weakness of will[术语 L11012]\n  “意愿”← velle / nolle / non-velle[术语 L10839]；Wollen[术语 L11062]\n  “意识”← consciousness[术语 L1709]；manovijñāna[术语 L5855]\n  “意识状态”← conscious states[术语 L1708]；conscious state[术语 L2048]\n  “感觉”← aisthêseis[术语 L353]；Empfindung[术语 L3035]；Sensation[术语 L9033]\n  “感觉灵魂”← anima vegetativa / sensitiva / cogitativa[术语 L474]；sensitive soul[术语 L9051]\n  “感觉经验”← sense experience[术语 L9038]；sensory experience[术语 L9796]\n  “感通”← affective connection[术语 L838]；gantong[术语 L4191]\n  “或然论”← probabilism[术语 L7830]；syādvāda[术语 L9725]\n  “戴维森”← Davidson, Donald[人名 L1111]；Davidson, Maria[人名 L1112]\n  “所指”← designatum[术语 L2831]；significatum / res significata / suppositum[术语 L9166]；signified[术语 L9169]\n  “承认”← acknowledgement (Anerkennung)[术语 L208]；recognition (Ricoeur)[术语 L8376]\n  “技术人工物”← technological artifacts[术语 L10538]；technical artifacts[术语 L10579]\n  “指数”← exponential[术语 L3425]；index number[术语 L4709]\n  “排他性 CP 定律”← exclusive cp-laws[术语 L3485]；exclusive cp-law[术语 L3512]\n  “探究”← historiê[术语 L4358]；skeptosunê[术语 L9227]\n  “政治共同体”← political community[术语 L7534]；polity[术语 L7548]\n  “教化”← Bildung[术语 L993]；jiaohua[术语 L5222]\n  “数”← aʿdād[术语 L772]；saṃkhyā(数目)[术语 L8817]；shu (number)[术语 L9146]\n  “数论”← number theory[术语 L6838]；Sāṃkhya[术语 L8816]\n  “斯蒂芬·戴维斯”← Davies, Stephen[人名 L1114]；Davis, Stephen T.[人名 L1115]\n  “无分别”← nirvikalpaka[术语 L6709]；niṣprakāraka[术语 L6710]\n  “无常”← anitya[术语 L490]；impermanence[术语 L4646]；mujō[术语 L6376]\n  “无我”← anātman[术语 L461]；nairātmya[术语 L6555]\n  “无穷倒退”← anavasthā[术语 L462]；infinite regress[术语 L4778]\n  “时”← kāla[术语 L5245]；shi (timeliness)[术语 L9122]\n  “时间反演”← temporal reflection[术语 L10093]；time reversal[术语 L10593]\n  “时间性”← temporal / non-temporal Gestalt qualities[术语 L10084]；temporality[术语 L10094]\n  “明证性”← evidence (Evidenz)[术语 L3302]；evidentness[术语 L3315]\n  “昔勒尼学派”← cyrenaic school[术语 L2145]；The Cyrenaics[术语 L10147]\n  “显现”← apparentia[术语 L559]；manifestation[术语 L5849]；to phainomenon[术语 L10318]\n  “智慧”← Ḥikmah[术语 L4338]；Wisdom[术语 L11053]\n  “期望值”← expectation value[术语 L3381]；expected value[术语 L3386]\n  “本义行动”← action proper[术语 L219]；praxis[术语 L7681]\n  “本体论”← ontology[术语 L7023]；ontology (Leśniewski)[术语 L7024]\n  “本原”← arché[术语 L597]；mabādiʾ[术语 L5795]\n  “本心”← benxin[术语 L964]；fundamental mind[术语 L3891]\n  “本觉”← benjue[术语 L1143]；hongaku[术语 L4520]\n  “本质”← essence[术语 L3234]；quiddity[术语 L8240]\n  “极大原理”← maximal principle[术语 L5945]；maximal principles[术语 L5946]\n  “样态”← condicio (condiciones)[术语 L1659]；mode[术语 L6186]；paryāya[术语 L7253]\n  “植物灵魂”← anima vegetativa / sensitiva / cogitativa[术语 L474]；vegetative soul[术语 L10835]\n  “概念化”← Conceptualization[术语 L1637]；taṣawwur[术语 L10037]\n  “模仿”← imitation[术语 L4616]；mimesis[术语 L6124]\n  “次级原因”← sabab[术语 L8761]；secondary causes[术语 L8938]\n  “正世俗”← correct / incorrect conventional[术语 L1875]；tathyasaṃvṛti[术语 L10044]\n  “正名”← correct names[术语 L2107]；correct naming[术语 L2232]；rectifying names[术语 L8384]\n  “正当性”← legitimacy[术语 L5501]；rightness[术语 L8609]\n  “正确性判据”← correctness criterion[术语 L1877]；correctness criteria[术语 L2223]\n  “殊例”← token[术语 L10321]；Token / type[术语 L10322]\n  “殊相”← particular[术语 L7245]；singularia[术语 L9207]\n  “法哲学”← philosophy of law[术语 L7415]；philosophy of right[术语 L7426]\n  “注意”← animadversio[术语 L475]；attention[术语 L699]\n  “泼墨”← haboku[术语 L4223]；hatsuboku[术语 L4270]\n  “活力精气”← spiritus naturalis / vitalis / animalis[术语 L9429]；vital spirit[术语 L10920]\n  “流入”← āsrava[术语 L654]；influx (celestial)[术语 L4784]\n  “流溢”← emanation[术语 L3020]；fayd[术语 L3633]；prohodos[术语 L7872]\n  “测试”← test (dynamic semantics)[术语 L10119]；test (program)[术语 L10120]\n  “海伦”← Helen of Troy[人名 L1956]；Helene[人名 L1958]\n  “潜无限”← potential infinity[术语 L7619]；potential infinite[术语 L8056]\n  “灵魂”← psuchê (ψυχή)[术语 L7970]；soul[术语 L9359]\n  “烦恼”← kaṣāya[术语 L5276]；kleśa[术语 L5322]\n  “特殊”← asādhāraṇa[术语 L642]；particular[术语 L7245]\n  “状态”← state (PDL)[术语 L105]；state (action ontology)[术语 L9478]\n  “独一性”← singularity (art)[术语 L104]；unicity[术语 L10664]\n  “理”← li[术语 L5529]；ri / chi (mandalic)[术语 L8600]\n  “理想命题”← ideal proposition[术语 L4566]；mental proposition / ideal proposition[术语 L6026]\n  “理论负载”← theory-ladenness[术语 L10255]；theory laden[术语 L10537]\n  “疑”← doubt(the tshom)[术语 L2776]；saṃśaya[术语 L8822]\n  “目的因”← efficient/final cause[术语 L2979]；final cause[术语 L3683]\n  “直接经验”← anubhava[术语 L534]；immediate experience[术语 L5045]\n  “直观”← Anschauung[术语 L498]；intuition[术语 L4971]\n  “直觉”← ḥads[术语 L4227]；intuition (ethical)[术语 L4972]\n  “相称性”← proportionality (double effect)[术语 L7917]；proportionality (of blame)[术语 L7918]\n  “真值”← truth value / truth values[术语 L10466]；truth values[术语 L10529]\n  “真心”← magokoro[术语 L5816]；zhenxin[术语 L11309]\n  “真理”← ḥaqq[术语 L4256]；Truth[术语 L10454]\n  “知觉”← perception[术语 L7294]；pratyakṣa(感官知觉义)[术语 L7678]\n  “知识”← epistêmê[术语 L3128]；scientia[术语 L8893]\n  “知道如何”← know-how[术语 L5328]；knowing how[术语 L5330]\n  “确认”← ascertainment[术语 L645]；corroboration[术语 L1884]\n  “社会契约论”← social contract[术语 L9258]；social contract theory[术语 L9844]\n  “社会建构论”← social constructionism[术语 L9255]；social constructivism[术语 L9256]\n  “神”← kami[术语 L5249]；shen[术语 L9972]\n  “神性”← divine nature[术语 L2731]；ulūhiyya / ilāhiyya[术语 L10631]\n  “神经元图”← neuron diagram[术语 L6869]；neuron diagrams[术语 L6875]\n  “神经网络”← neural networks[术语 L6674]；neural network[术语 L6862]\n  “符合论”← conformality theory[术语 L1684]；correspondence theory / correspondence theory of truth[术语 L1883]\n  “第一意向”← first intention[术语 L3699]；primary/secondary intention[术语 L7760]\n  “第二意向”← primary/secondary intention[术语 L7760]；second intention[术语 L8927]\n  “策略组合”← strategy profile[术语 L9524]；strategy combination[术语 L9779]\n  “类”← jāti[术语 L5144]；lei[术语 L5741]\n  “类型”← Token / type[术语 L10322]；type[术语 L10504]\n  “类比推理”← analogical reasoning[术语 L438]；qiyās[术语 L8175]\n  “精气”← spirits[术语 L9421]；spiritus[术语 L9427]\n  “精神”← Geist[术语 L3968]；jingshen[术语 L5158]\n  “索引集族”← indexed collection[术语 L4711]；indexed family[术语 L4712]\n  “约定”← nomos[术语 L6740]；saṅketa[术语 L8839]\n  “约翰·弗里德里希”← Johann Friedrich[人名 L2324]；Johann-Friedrich of Pfalz-Hilpoltstein[人名 L2329]\n  “约翰·柯林斯”← Collins, John[人名 L960]；Collins, John (philosophy of language)[人名 L961]\n  “终极实在”← ḥaqīqa[术语 L4255]；ultimate reality[术语 L10624]\n  “经验”← Erfahrung[术语 L3204]；Experience[术语 L3387]\n  “经验美学”← empirical aesthetics[术语 L3039]；Erfahrung-Ästhetik[术语 L3205]\n  “结合”← copulation (copulatio)[术语 L1856]；sunkrisis[术语 L9657]\n  “综合”← synthesis[术语 L9766]；tarkīb[术语 L10036]\n  “能别”← prakāra[术语 L7660]；viśeṣaṇa[术语 L10900]\n  “自上而下的论证”← argument from above / from below[术语 L603]；top-down argument[术语 L10337]\n  “自下而上的论证”← argument from above / from below[术语 L603]；bottom-up argument[术语 L1076]\n  “自性”← prakṛti[术语 L7661]；svabhāva[术语 L9718]\n  “自我”← ātman[术语 L687]；jīva[术语 L5164]\n  “自我保存”← conservatio sui[术语 L1719]；self-preservation[术语 L9002]\n  “自我认识”← autognosis[术语 L722]；self-knowledge[术语 L8995]\n  “自然”← phusis[术语 L7438]；ziran[术语 L11286]\n  “自立”← self-reliance[术语 L9005]；standing-in-itself[术语 L9470]\n  “自证”← reflexive awareness[术语 L8423]；svasaṃvedana[术语 L9720]\n  “至善”← highest good[术语 L4336]；summum bonum[术语 L9653]\n  “良知”← conscientia[术语 L2254]；liangzhi[术语 L5742]；synderesis[术语 L9758]\n  “艺学院”← arts faculty[术语 L817]；faculty of arts[术语 L3598]\n  “范式”← normal form[术语 L6867]；paradigm[术语 L7194]\n  “范畴”← category[术语 L1237]；tattva[术语 L10046]\n  “范畴词”← categorematic / autosemantic[术语 L1227]；categorematic word[术语 L1228]\n  “茶道”← chadō / sadō[术语 L1305]；tea ceremony[术语 L10063]\n  “蕴涵”← entailment[术语 L3095]；implication[术语 L4649]\n  “虚空”← ākāśa[术语 L359]；void[术语 L10923]\n  “行动者因果性”← agent causality[术语 L332]；agent causation (philosophy of action)[术语 L333]\n  “补特伽罗”← pudgala(佛教补特伽罗义)[术语 L7999]；pudgala(耆那教物质义)[术语 L8000]\n  “表象”← phantasia[术语 L7359]；Vorstellung[术语 L10938]\n  “视角”← naya[术语 L6618]；perspective (RQM)[术语 L7345]\n  “解释”← Account[术语 L201]；interpretation[术语 L4940]；tafsīr[术语 L10000]\n  “计算系统”← computational system[术语 L2222]；computing system[术语 L2284]\n  “认知”← buddhi[术语 L1096]；cognitio[术语 L1455]；cognition[术语 L1456]；cognizing (Erkennen)[术语 L1471]；jñāna[术语 L5165]\n  “认知价值”← cognitive value[术语 L2150]；epistemic value[术语 L3168]\n  “论辩问题”← dialectical question[术语 L2592]；disputed questions[术语 L2700]\n  “设定”← positing (Setzung)[术语 L7572]；positio[术语 L7573]\n  “证明”← burhān[术语 L1101]；proof[术语 L7890]\n  “证言”← śabda[术语 L8765]；testimony[术语 L10126]\n  “词”← kalima[术语 L5247]；pada[术语 L7165]\n  “词义消歧”← sense disambiguation[术语 L9815]；word sense disambiguation[术语 L11138]\n  “说明”← Account[术语 L201]；explanation[术语 L3407]\n  “请求权”← claim (promissory)[术语 L1398]；claim rights[术语 L1399]\n  “质点”← point-mass[术语 L7522]；sefirot[术语 L8958]\n  “运动”← karma(胜论句义)[术语 L5267]；kinêsis[术语 L5305]\n  “近因”← proximate cause[术语 L7956]；proximate causation[术语 L8065]\n  “还原语句”← reduction sentences[术语 L8405]；reduction sentence[术语 L8669]\n  “选举权”← suffrage[术语 L9641]；voting rights[术语 L10968]\n  “选择理论”← choice theory[术语 L1350]；selection theory[术语 L8967]\n  “道”← Dao[术语 L2329]；michi[术语 L6102]\n  “道德”← moral/conventional distinction[术语 L6345]；morality[术语 L6347]\n  “道德价值”← moral values[术语 L6340]；moral worth[术语 L6343]\n  “道德属性”← moral property[术语 L6318]；moral attributes[术语 L6484]\n  “道德感”← moral sense[术语 L6329]；moral feelings[术语 L6534]\n  “道德行动者”← moral agents[术语 L6262]；moral agent[术语 L6459]\n  “邪见”← mithyādarśana[术语 L6159]；mithyātva[术语 L6160]\n  “量”← maqādīr[术语 L5863]；pramāṇa[术语 L7663]；quantity[术语 L8199]\n  “错觉”← illusion[术语 L4610]；Täuschung[术语 L10052]\n  “阿毗达磨”← Abhidhamma[术语 L135]；Abhidharma[术语 L136]\n  “隐私”← PAPA (privacy, accuracy, property, accessibility)[术语 L7186]；privacy[术语 L7817]\n  “集体义务”← collective obligation[术语 L2079]；collective obligations[术语 L2138]\n  “非存在”← abhāva(胜论句义)[术语 L133]；al-lays[术语 L367]\n  “非确定性”← indeterminacy[术语 L4703]；non-determinism[术语 L6755]\n  “非范畴词”← syncategorematic word / syncategorema[术语 L9750]；syncategorematica / synsemantica[术语 L9751]\n  “顿悟”← insight[术语 L5062]；sudden enlightenment[术语 L9635]\n  “高阶理论”← higher-order theories[术语 L4492]；higher-order theory[术语 L4542]\n  “鬼神”← gui-shen[术语 L4156]；kishin[术语 L5312]\n\n## ② 别名：归并行 567 行 | 含亦作链 603 行（设计内，不构成缺口）\n  归并: copyability / replicability → 可复制性\n  归并: a-ji / a-ji kan → 阿字观\n  归并: abstractum / abstracta → 抽象物\n  归并: accuracy/adroitness/aptness → 准确性\n  归并: act-utilitarianism / act utilitarianism → 行为功利主义\n  归并: active/passive euthanasia → 主动安乐死\n  归并: actual infinite / potential infinite → 现实无限\n  归并: aesthetic judgment / aesthetic judgments / aesthetic judgement / aesthetic judgements → 审美判断\n  归并: aesthetic properties / aesthetic property → 审美属性\n  归并: agent causation / exemplar causation → 动力因作用\n  归并: air pump / air-pump → 空气泵\n  归并: ālayavijñāna / storehouse consciousness → 阿赖耶识\n\n## ③ 一词多义（主形 ≥2 义，按语境分行使用）：147 行\n  playable[术语] = 可玩的；可玩\n  subphenomenal[术语] = 亚现象的；亚现象\n  Account[术语] = 解释；说明；原理\n  accuracy/adroitness/aptness[术语] = 准确性；灵巧性；恰当性\n  active/passive euthanasia[术语] = 主动安乐死；被动安乐死\n  actual infinite / potential infinite[术语] = 现实无限；潜能无限\n  agent causation / exemplar causation[术语] = 动力因作用；范型因作用\n  al-uṣūl al-mutaʿārafa[术语] = 共同概念；公理\n  analogy of imitation / participation[术语] = 模仿类比；分有类比\n  analogy of many-to-one / one-to-another[术语] = 多对一类比；一对另一类比\n  Anarchy, State, and Utopia[术语] = 《无政府；国家与乌托邦》\n  anima vegetativa / sensitiva / cogitativa[术语] = 植物灵魂；感觉灵魂；思维灵魂\n  antecedent/consequent[术语] = 前件；后件\n  argument from above / from below[术语] = 自上而下的论证；自下而上的论证\n  arithmetical completeness/soundness[术语] = 算术完全性；算术可靠性\n  awareness[术语] = 觉知；觉察\n  ʿamalī / naẓarī[术语] = 应用的；理论的\n  bare particular[术语] = 裸殊相；裸殊相论\n  bitmap / bitmapping[术语] = 位图；位图化\n  Black Skin White Masks / Black Skin, White Masks[术语] = 《黑皮肤；白面具》\n  categorematic / autosemantic[术语] = 范畴词；自立语义词\n  Commentary (long/middle) & Epitome[术语] = 长注；中注；梗概\n  conceivability[术语] = 可设想性；可设想\n  Constitution[术语] = 构成；构造；宪法\n  constructivism[术语] = 构造主义；建构主义\n\n## ④ 匿名（译文使用而登记册未收录，freq≥2）\n  zh/c/callicles-thrasymachus.md：66 个\n    5× [phrase] real ruler’\n    4× [phrase] Greek moral\n    4× [phrase] Callicles’ position\n    3× [phrase] real crafts\n    3× [phrase] practising craft\n    3× [phrase] positive theory\n    3× [phrase] natural justice’\n    3× [phrase] immoralist stance\n    3× [phrase] functional’ conception\n    3× [phrase] Thrasymachus’ position\n  zh/c/cambridge-platonists.md：47 个\n    6× [phrase] moral principles\n    4× [phrase] published writings\n    4× [italic] TEIM\n    4× [italic] Enchiridion metaphysicum\n    3× [phrase] philosophical views\n    3× [italic] True Intellectual System\n    3× [italic] TISU\n    3× [phrase] Christ’s College\n    3× [italic] Aphorisms\n    2× [phrase] wide range\n  zh/c/campanella.md：79 个\n    13× [phrase] human beings\n    8× [italic] Philosophia sensibus demonstrata\n    8× [italic] Atheismus triumphatus\n    6× [italic] Philosophia realis\n    4× [phrase] senso delle cose\n    4× [phrase] senso delle\n    4× [phrase] sensibus demonstrata\n    4× [italic] ens rationis\n    4× [phrase] delle cose\n    4× [italic] Politica\n  zh/c/camus.md：75 个\n    37× [italic] MS\n    9× [phrase] Rebel Camus\n    5× [phrase] worth living\n    4× [phrase] starting point\n    4× [phrase] live without\n    4× [phrase] Camus describes\n    3× [phrase] twenty-first century\n    3× [phrase] twentieth century\n    3× [phrase] philosophical question\n    3× [phrase] methodical doubt\n  zh/c/cancer.md：196 个\n    14× [phrase] stem cells\n    14× [phrase] cancer stem\n    14× [phrase] cancer research\n    9× [phrase] evolutionary history\n    7× [phrase] public health\n    7× [phrase] important role\n    6× [phrase] cancer stem cells\n    5× [phrase] spatial scales\n    5× [phrase] like cancer\n    5× [phrase] evolutionary perspective\n  zh/c/capability-approach.md：191 个\n    11× [phrase] disabled person\n    10× [phrase] capability literature\n    8× [phrase] relevant capabilities\n    7× [phrase] human beings\n    7× [phrase] capability scholars\n    6× [phrase] conversion factor\n    6× [phrase] capability theorists\n    6× [phrase] capability theories\n    6× [phrase] able-bodied person\n    5× [phrase] ride bicycle\n  zh/c/capitalism.md：217 个\n    8× [phrase] economic system\n    7× [phrase] free markets\n    7× [phrase] capitalist economy\n    6× [phrase] contemporary philosophical\n    6× [phrase] capitalist mode\n    6× [phrase] basic status\n    5× [phrase] normative defenses\n    5× [phrase] modern capitalism\n    5× [phrase] market competition\n    5× [phrase] labor time\n  zh/c/cardano.md：164 个\n    43× [italic] De utilitate\n    28× [italic] Theonoston\n    25× [phrase] human beings\n    10× [phrase] arcanis aeternitatis\n    10× [italic] De arcanis aeternitatis\n    8× [phrase] Cardano maintains\n    7× [italic] De uno\n    7× [italic] De natura\n    6× [phrase] libris propriis\n    6× [italic] De libris propriis\n  zh/c/carnap.aufbau.md：133 个\n    31× [italic] Er\n    15× [phrase] phenomenalist constitution system\n    8× [italic] Aq\n    7× [italic] fund\n    6× [phrase] visual sense class\n    6× [phrase] visual sense\n    6× [phrase] explicit definitions\n    5× [phrase] simple type\n    5× [phrase] concept formation\n    5× [phrase] basic elements\n  zh/c/carnap.carnap-quine.md：53 个\n    8× [phrase] analytic statements\n    6× [italic] constructed languages\n    5× [phrase] linguistic frameworks\n    5× [phrase] empirical hypotheses\n    5× [phrase] artificial languages\n    4× [phrase] formal languages\n    3× [phrase] scientific languages\n    3× [phrase] general definition\n    3× [phrase] explicitly stated\n    3× [phrase] empirical consequences\n  zh/c/carnap.inductive-logic.md：87 个\n    12× [phrase] probability measures\n    6× [phrase] confirmation measure\n    5× [phrase] deductive logic\n    4× [phrase] uniquely determined\n    4× [phrase] logical concepts\n    4× [phrase] isomorphic state-descriptions\n    4× [phrase] instantial relevance\n    4× [phrase] initial probability\n    4× [phrase] atomic sentences\n    4× [phrase] Logical Foundations Carnap\n  zh/c/carnap.md：266 个\n    12× [italic] primary world\n    12× [phrase] Logic carnap\n    12× [phrase] Inductive Logic carnap\n    11× [phrase] carnap inductive-logic\n    11× [italic] Syntax\n    11× [phrase] Logic carnap inductive-logic\n    9× [phrase] Carnap’s work\n    8× [phrase] Language carnap\n    8× [phrase] Carnap himself\n    7× [phrase] starting point\n  zh/c/carnap.methodology.md：55 个\n    8× [phrase] elementary experience\n    6× [phrase] Carnapian explication\n    6× [italic] Ae\n    5× [phrase] similarity circle\n    5× [phrase] pairwise similar\n    4× [phrase] incremental confirmation\n    4× [phrase] confirmation measure\n    4× [phrase] Carnap himself\n    3× [italic] uniquely determined\n    3× [phrase] one’s visual field\n  zh/c/carnap.reconstruct-sci-theories.md：275 个\n    69× [italic] Th\n    15× [phrase] observational terms\n    15× [phrase] Carnap’s reconstruction\n    10× [phrase] theoretical term\n    10× [phrase] mathematical terms\n    10× [phrase] Carnap’s Mature\n    9× [phrase] inductive systematization\n    9× [phrase] definite descriptions\n    8× [phrase] Carnap’s account\n    7× [phrase] Methodological Character\n  zh/c/carnap.semantics.md：98 个\n    8× [phrase] worlds semantics\n    6× [phrase] Carnap’s semantics\n    5× [phrase] logically true\n    5× [phrase] intensional contexts\n    5× [phrase] every state-description\n    5× [italic] Introduction to Semantics\n    4× [phrase] purely extensional\n    4× [phrase] necessity operator\n    4× [phrase] linguistic expression\n    4× [phrase] intensional operators\n  zh/c/carnap.syntax.md：66 个\n    8× [italic] Syntax\n    5× [phrase] Carnap’s definition\n    4× [phrase] transformation rules\n    4× [phrase] logical symbols\n    4× [phrase] Tolerance Metaphysics\n    3× [italic] syntactic\n    3× [phrase] purely formal\n    3× [italic] practical matter\n    3× [phrase] material interpretation\n    3× [phrase] logical connectives\n  zh/c/carnap.tolerance-metaphysics.md：117 个\n    9× [italic] linguistic frameworks\n    9× [phrase] Empiricism Semantics\n    6× [italic] scientific sentences\n    6× [phrase] object framework\n    6× [phrase] metaphysical sentences\n    6× [phrase] Carnap’s view\n    5× [phrase] traditional metaphysics\n    4× [phrase] traditional metaphysical\n    4× [italic] syntactic formation rules\n    4× [italic] object frameworks\n  zh/c/carneades.md：57 个\n    12× [italic] Acad\n    5× [phrase] skeptical position\n    5× [phrase] human beings\n    4× [phrase] sorites arguments\n    4× [phrase] cognitive impression\n    3× [phrase] wise person\n    3× [phrase] skeptical propositions\n    3× [phrase] rational action\n    3× [phrase] propria persona\n    3× [phrase] one’s assent\n  zh/c/cassirer.md：124 个\n    8× [phrase] natural sciences\n    6× [phrase] natural science\n    6× [phrase] modern mathematical\n    5× [phrase] developmental process\n    4× [phrase] expressive function\n    4× [phrase] Einstein’s theory\n    3× [phrase] sensible consciousness\n    3× [phrase] representative function\n    3× [phrase] philosophical idealism\n    3× [phrase] mythical consciousness\n  zh/c/categories.md：146 个\n    12× [phrase] category differences\n    9× [italic] priori\n    7× [phrase] distinguishing categories\n    6× [phrase] meaning categories\n    6× [phrase] category mistakes\n    5× [phrase] proper names\n    5× [phrase] possible cognition\n    5× [phrase] mutually exclusive\n    4× [phrase] uniquely correct\n    4× [phrase] realist spirit\n  zh/c/category-mistakes.md：194 个\n    202× [phrase] Category mistakes\n    10× [phrase] mistakes challenge\n    10× [phrase] category mistakes challenge\n    7× [phrase] trivially false\n    7× [phrase] syntactically well-formed\n    7× [italic] informational object\n    7× [phrase] categorically mistaken\n    5× [italic] presupposition failures\n    5× [phrase] Kleene treatment\n    4× [phrase] trivially true\n  zh/c/category-theory.bib.md：5 个\n    2× [phrase] Makkai Reyes\n    2× [phrase] Lambek Scott\n    2× [phrase] Ehresmann Vanbremeersch\n    2× [phrase] Barr Wells\n    2× [italic] Adamek\n  zh/c/category-theory.md：148 个\n    38× [italic] morphisms\n    17× [ism] homomorphisms\n    9× [phrase] topological spaces\n    9× [phrase] Eilenberg Mac Lane\n    9× [phrase] Eilenberg Mac\n    7× [phrase] Mac Lane Moerdijk\n    7× [phrase] Lane Moerdijk\n    6× [phrase] topological space\n    6× [phrase] set theoretical\n    6× [italic] AbGrp\n  zh/c/catharine-macaulay.md：59 个\n    4× [phrase] republican liberty\n    4× [phrase] immutable moral\n    4× [italic] Letters on Education\n    3× [phrase] present time\n    3× [phrase] moral injunctions\n    3× [phrase] immutable moral truth\n    3× [phrase] Otis Warren\n    3× [phrase] Macaulay concludes\n    3× [phrase] English Civil War\n    3× [phrase] Catharine Macaulay’s\n  zh/c/causal-explanation-science.md：162 个\n    15× [phrase] causal explanations\n    13× [phrase] fundamental physics\n    12× [phrase] non-causal explanations\n    11× [phrase] abstraction procedure\n    9× [phrase] underlying physics\n    8× [phrase] mechanistic explanations\n    7× [phrase] Boyle’s law\n    6× [phrase] upper-level causal\n    6× [phrase] lower-level detail\n    6× [phrase] life sciences\n  zh/c/causal-models.axiomatization.md：10 个\n    3× [phrase] Axiom tells\n    2× [phrase] without subscript stands\n    2× [phrase] without subscript\n    2× [phrase] subscript stands\n    2× [phrase] exact equivalents\n    2× [phrase] conjuncts mentions\n    2× [phrase] Roman letters\n    2× [italic] Italicized letter\n    2× [italic] Italicized Roman letters\n    2× [italic] Greek letters\n  zh/c/causal-models.do-calculus.md：13 个\n    9× [phrase] arrows pointing\n    6× [phrase] graph obtained\n    4× [phrase] Rule Insertion deletion\n    4× [phrase] Rule Insertion\n    4× [phrase] Insertion deletion\n    2× [phrase] observation exchange\n    2× [phrase] intervention variables\n    2× [phrase] corresponding intervention\n    2× [phrase] conditional probabilities\n    2× [phrase] Rule Action observation\n  zh/c/causal-models.md：212 个\n    57× [italic] Gas level\n    56× [italic] Flame\n    42× [italic] Meat cooked\n    23× [phrase] lung cancer\n    21× [italic] Gas knob\n    19× [phrase] probabilistically independent\n    18× [italic] Gas connected\n    16× [phrase] latent common\n    11× [italic] Igniter\n    10× [italic] Figure\n  zh/c/causal-models.topics.md：9 个\n    4× [italic] Dynamic systems\n    3× [phrase] sample data\n    3× [phrase] causal relationships\n    3× [phrase] Bayes nets\n    2× [phrase] water pours\n    2× [phrase] relations governing\n    2× [phrase] causal relations governing\n    2× [phrase] causal relations\n    2× [italic] Relational causal models\n  zh/c/causation-backwards.md：227 个\n    20× [phrase] fortune teller\n    11× [phrase] younger self\n    11× [phrase] normal observer\n    10× [phrase] time sense\n    9× [phrase] player’s choice\n    9× [phrase] causal processes\n    8× [phrase] backward causal\n    6× [phrase] facto irreversible\n    5× [phrase] player’s decision\n    5× [phrase] physical processes\n  zh/c/causation-counterfactual.md：279 个\n    23× [phrase] Suzy’s throw\n    21× [phrase] structural equations\n    18× [italic] ST\n    16× [italic] SH\n    15× [italic] coconut cake\n    14× [phrase] Suzy’s rock\n    12× [phrase] Billy’s throw\n    11× [phrase] Billy’s rock\n    11× [italic] BS\n    10× [italic] counterfactually depends\n  zh/c/causation-law.md：283 个\n    18× [phrase] criminal law\n    16× [phrase] overdetermination cases\n    15× [phrase] defendant’s act\n    15× [phrase] cause cases\n    14× [phrase] defendant’s action\n    13× [phrase] tort law\n    11× [phrase] necessary condition\n    10× [phrase] legal theorists\n    9× [phrase] law’s concept\n    8× [phrase] life preserver\n  zh/c/causation-mani.additional-criticisms.md：3 个\n    2× [phrase] modeling apparatus\n    2× [phrase] causal modeling apparatus\n    2× [phrase] Lewisian framework\n  zh/c/causation-mani.early-agency.md：5 个\n    3× [phrase] von Wright’s\n    3× [phrase] von Wright\n    3× [phrase] human beings\n    2× [phrase] relevant notion\n    2× [phrase] fact manipulate\n  zh/c/causation-mani.md：171 个\n    16× [phrase] causal relationships\n    14× [italic] possibility constrained\n    14× [phrase] human beings\n    12× [phrase] Manipulability theories\n    11× [phrase] causal relationship\n    6× [phrase] well-defined notion\n    5× [italic] setting intervention\n    5× [phrase] interventionist framework\n    5× [phrase] claims like\n    5× [phrase] causal concepts\n  zh/c/causation-mani.role-causal.md：1 个\n    2× [phrase] legitimate interpretation\n  zh/c/causation-medieval.md：57 个\n    8× [phrase] Medieval thinkers\n    5× [phrase] medieval thought\n    5× [phrase] Final causes\n    5× [phrase] Aristotle’s theory\n    5× [phrase] Aristotle’s Physics\n    4× [phrase] causal propositions\n    4× [phrase] Ockham Expositio Physicorum\n    4× [phrase] Ockham Expositio\n    3× [phrase] ordered power\n    3× [phrase] natural motion\n  zh/c/causation-metaphysics.figdesc.md：30 个\n    56× [italic] grey neuron\n    22× [italic] white neuron\n    19× [italic] Arrows from\n    19× [italic] Arrow from\n    15× [italic] grey\n    9× [italic] white\n    9× [phrase] circle-headed lines\n    9× [italic] Circle-headed line from\n    4× [phrase] right bulb\n    4× [phrase] previous figure\n  zh/c/causation-metaphysics.md：276 个\n    21× [phrase] causal relations\n    20× [phrase] token causal\n    17× [phrase] structural equations\n    13× [phrase] birth control\n    12× [phrase] claims like\n    12× [phrase] Type causal\n    11× [phrase] process leading\n    11× [phrase] extended description\n    11× [phrase] bike Susan\n    11× [italic] Figure\n  zh/c/causation-physics.md：338 个\n    18× [phrase] causal relations\n    16× [phrase] causal concepts\n    13× [phrase] legitimate role\n    11× [phrase] randomness assumption\n    11× [phrase] initial value\n    11× [phrase] initial randomness\n    10× [phrase] small set\n    9× [phrase] value surface\n    8× [phrase] prevailing initial\n    8× [phrase] initial conditions\n  zh/c/causation-probabilistic.md：199 个\n    27× [phrase] lung cancer\n    13× [italic] causes\n    12× [phrase] probabilistically independent\n    10× [phrase] sub separation\n    10× [phrase] separation sub\n    10× [italic] Figure\n    10× [phrase] Billy’s throw\n    9× [phrase] Causal relations\n    8× [phrase] causal relationships\n    8× [italic] background contexts\n  zh/c/causation-regularity.md：259 个\n    17× [phrase] causal relations\n    12× [phrase] Mackie’s theory\n    11× [phrase] regularity theories\n    9× [phrase] structural equations\n    8× [phrase] antecedent conditions\n    7× [phrase] token event\n    7× [phrase] putative effect\n    7× [phrase] negative factors\n    7× [italic] minimally necessary\n    7× [phrase] certain type\n  zh/c/cell-biology.md：193 个\n    28× [phrase] cell biologists\n    8× [phrase] living cells\n    7× [phrase] within cells\n    7× [phrase] living systems\n    6× [phrase] twentieth century\n    6× [phrase] living organisms\n    6× [italic] Figure\n    5× [phrase] mechanistic explanations\n    5× [phrase] light microscopy\n    5× [italic] feedforward loop\n  zh/c/cellular-automata.md：218 个\n    18× [phrase] style background-color\n    9× [phrase] style background-color lavender\n    9× [phrase] background-color lavender\n    8× [phrase] style background-color lightyellow\n    8× [phrase] initial conditions\n    8× [phrase] background-color lightyellow\n    8× [italic] Fig\n    7× [phrase] physical world\n    6× [phrase] universal Turing\n    6× [phrase] physical systems\n  zh/c/certainty.md：59 个\n    7× [phrase] subject’s belief\n    7× [phrase] absolutely certain\n    6× [phrase] highest degree\n    5× [phrase] distinct perceptions\n    4× [phrase] subjective immunity\n    4× [phrase] psychologically certain\n    4× [phrase] highly justified\n    4× [phrase] guardian angel\n    4× [phrase] fallibilistic knowledge\n    4× [phrase] epistemically certain\n  zh/c/ceteris-paribus.md：332 个\n    12× [phrase] possible values\n    12× [phrase] Special science\n    11× [phrase] paribus laws\n    10× [phrase] indefinite exclusive\n    9× [phrase] social sciences\n    9× [phrase] science laws\n    9× [phrase] fundamental physics\n    7× [phrase] invariance theory\n    7× [phrase] best systems\n    7× [phrase] Woodward Hitchcock’s\n  zh/c/chance-randomness.algorithmic-randomness.md：73 个\n    14× [italic] basic sets\n    12× [phrase] random sequences\n    7× [phrase] effective open\n    7× [phrase] ML-random sequences\n    6× [phrase] computable functions\n    6× [phrase] Schnorr random\n    5× [phrase] open sets\n    4× [phrase] van Lambalgen\n    4× [italic] uniformly effective open\n    4× [italic] total recursive\n  zh/c/chance-randomness.basic-chance.md：47 个\n    9× [phrase] undermining future\n    8× [phrase] present chances\n    5× [phrase] Trial Principle\n    4× [phrase] chance setup\n    3× [phrase] supervenience thesis\n    3× [phrase] something like\n    3× [phrase] rational credence\n    3× [phrase] present chance\n    3× [phrase] observed frequencies\n    3× [phrase] non-zero chance\n  zh/c/chance-randomness.initial-conditions.md：7 个\n    8× [phrase] initial conditions\n    4× [phrase] random sequences\n    2× [phrase] uniform measure\n    2× [phrase] thermodynamic asymmetry\n    2× [phrase] probabilistic claim\n    2× [phrase] fundamental law\n    2× [phrase] Newton’s laws\n  zh/c/chance-randomness.md：411 个\n    60× [phrase] random sequences\n    20× [italic] initial conditions\n    14× [phrase] place selections\n    14× [phrase] large numbers\n    14× [phrase] binary sequences\n    13× [phrase] infinite binary\n    12× [phrase] biased sequences\n    11× [phrase] von Mises’\n    11× [phrase] prefix-free Kolmogorov\n    10× [phrase] outcome sequences\n  zh/c/chance-randomness.proofs.md：23 个\n    6× [italic] Proof of Theorem\n    4× [phrase] rejected sequences\n    4× [phrase] admissible place\n    3× [phrase] place selections\n    3× [phrase] large numbers\n    3× [phrase] effectively enumerable\n    3× [phrase] effective open\n    2× [phrase] van Lambalgen\n    2× [phrase] universal function\n    2× [phrase] universal Turing\n  zh/c/change.md：71 个\n    11× [phrase] holds throughout\n    6× [phrase] intrinsic properties\n    5× [phrase] empty space\n    4× [phrase] now box\n    4× [phrase] atomic sentences\n    4× [phrase] Reichardt detector\n    3× [phrase] special case\n    3× [italic] priori\n    3× [phrase] present author\n    3× [phrase] perceptual completion\n  zh/c/chaos.chaotic-hierarchy.md：25 个\n    6× [phrase] dynamical systems\n    5× [phrase] weak mixing\n    4× [phrase] past states\n    3× [phrase] system states\n    3× [phrase] state space densely\n    3× [phrase] space densely\n    3× [phrase] initial conditions\n    3× [phrase] current state\n    3× [phrase] chaotic systems\n    2× [phrase] zero measure\n  zh/c/chaos.definition-trouble.md：25 个\n    6× [phrase] global Lyapunov\n    5× [phrase] positive global Lyapunov\n    5× [phrase] positive global\n    4× [phrase] periodic orbits\n    3× [phrase] linear dynamical\n    3× [phrase] horocyclic flows\n    3× [phrase] future states\n    3× [phrase] KAM-type systems\n    2× [phrase] system exhibits\n    2× [phrase] raising questions\n  zh/c/chaos.global-lyapunov-exponents.md：40 个\n    32× [phrase] Lyapunov exponents\n    21× [phrase] global Lyapunov exponents\n    5× [phrase] time limit\n    5× [phrase] infinite time\n    4× [phrase] stability analysis\n    4× [phrase] on-average exponential growth\n    4× [phrase] on-average exponential\n    4× [phrase] linear stability analysis\n    4× [phrase] linear stability\n    4× [phrase] infinitesimal uncertainties\n  zh/c/chaos.md：333 个\n    21× [phrase] target systems\n    21× [phrase] Lyapunov Exponents\n    19× [phrase] actual-world systems\n    18× [phrase] state spaces\n    18× [phrase] physical systems\n    17× [phrase] Dynamical systems\n    16× [phrase] strange attractors\n    15× [phrase] initial conditions\n    12× [phrase] chaos models\n    9× [phrase] system behavior\n  zh/c/chaos.quantum-chaos.md：287 个\n    55× [phrase] quantum systems\n    25× [phrase] classical chaotic\n    12× [phrase] classical systems\n    11× [phrase] energy spectra\n    11× [phrase] energy levels\n    11× [phrase] chaotic systems\n    10× [phrase] quantum states\n    10× [phrase] interacting quantum systems\n    10× [phrase] interacting quantum\n    9× [phrase] semi-classical systems\n  zh/c/chemistry.md：289 个\n    20× [phrase] quantum mechanical\n    10× [phrase] chemical phenomena\n    9× [phrase] modern chemistry\n    8× [phrase] chemical theory\n    8× [italic] actual components\n    8× [italic] DG\n    7× [phrase] experimental work\n    6× [phrase] dimethyl ether\n    6× [phrase] chemical substances\n    6× [italic] Figure\n  zh/c/childhood.md：48 个\n    5× [phrase] young children\n    3× [phrase] philosophically interesting\n    3× [phrase] paradigmatic humans\n    3× [phrase] normal adults\n    3× [phrase] non-paradigmatic children\n    3× [phrase] interesting questions\n    3× [phrase] children’s rights\n    3× [phrase] children’s capacity\n    3× [phrase] child art\n    2× [phrase] valuable relationships\n  zh/c/children.md：56 个\n    9× [phrase] philosophical thinking\n    7× [phrase] Margaret Sharp\n    7× [phrase] Ann Margaret Sharp\n    5× [phrase] Stottlemeier’s Discovery\n    5× [phrase] Harry Stottlemeier’s\n    4× [phrase] philosophical discussions\n    3× [phrase] serious philosophical\n    3× [phrase] philosophical thought\n    3× [phrase] philosophical discussion\n    3× [phrase] Philosophical Association’s\n  zh/c/chimeras.md：316 个\n    20× [italic] ibid\n    19× [phrase] human beings\n    18× [phrase] non-human animals\n    16× [phrase] full moral\n    13× [phrase] animal research\n    12× [phrase] normal human\n    12× [phrase] Chimera research\n    10× [phrase] stem cells\n    10× [phrase] great apes\n    9× [phrase] species boundaries\n  zh/c/chinese-change.appendix.md：24 个\n    65× [phrase] table class\n    64× [phrase] table class center\n    64× [phrase] style font-size\n    64× [phrase] class center cellpad-small-dense\n    64× [phrase] class center\n    64× [phrase] center cellpad-small-dense\n    4× [phrase] Dragon line\n    2× [phrase] wuw wuu\n    2× [phrase] unbroken lines\n    2× [phrase] square brackets\n  zh/c/chinese-change.md：208 个\n    79× [italic] Changes\n    10× [phrase] six lines\n    9× [phrase] cosmic forces\n    6× [phrase] human world\n    6× [phrase] human beings\n    6× [phrase] human affairs\n    6× [phrase] fourth line\n    6× [phrase] fifth line\n    6× [phrase] Wang Bi’s\n    6× [phrase] Han exegetes\n  zh/c/chinese-epistemology.md：256 个\n    13× [phrase] based upon\n    12× [italic] ming\n    11× [italic] lun\n    10× [phrase] Qiwu lun\n    10× [italic] Qiwu\n    9× [italic] neng\n    8× [phrase] external reality\n    8× [phrase] ancient Chinese\n    8× [italic] Jing xia\n    7× [italic] suo\n  zh/c/chinese-legalism.md：160 个\n    17× [phrase] Han Fei’s\n    16× [italic] fajia\n    11× [phrase] Shang Yang’s\n    5× [phrase] century BCE\n    4× [phrase] twentieth century\n    4× [phrase] ruler’s power\n    4× [phrase] moralizing discourse\n    4× [phrase] intellectual current\n    4× [phrase] fourth century BCE\n    4× [phrase] fourth century\n  zh/c/chinese-logic-language.md：244 个\n    16× [phrase] Chinese philosophers\n    12× [phrase] early Chinese philosophers\n    10× [phrase] grammatical form\n    10× [italic] Canons\n    9× [phrase] valid inference\n    8× [phrase] normative standards\n    8× [italic] Xiao Qu\n    8× [phrase] White horses\n    7× [phrase] real similarities\n    7× [phrase] correct use\n  zh/c/chinese-metaphysics.md：115 个\n    14× [phrase] human beings\n    8× [phrase] Chinese philosophers\n    7× [italic] Yi Jing\n    6× [italic] wu\n    5× [phrase] century BCE\n    5× [phrase] Han dynasty\n    4× [phrase] final position\n    4× [phrase] European metaphysics\n    3× [phrase] ultimate ground\n    3× [phrase] philosophical tradition\n  zh/c/chinese-mind.md：169 个\n    10× [phrase] human beings\n    8× [phrase] Mozi CTP\n    6× [italic] fei\n    6× [phrase] Chinese thought\n    5× [phrase] early Chinese\n    4× [phrase] small part\n    4× [phrase] sage rulers\n    4× [phrase] path structure\n    4× [phrase] knowing zhi\n    3× [phrase] spontaneously care\n  zh/c/chinese-painting-calligraphy.md：108 个\n    8× [phrase] photo credit\n    8× [italic] Figure\n    8× [phrase] Chinese aesthetics\n    7× [phrase] outside image\n    7× [phrase] image outside\n    7× [phrase] ancient cursive script\n    7× [phrase] Chinese art\n    6× [phrase] intention precedes\n    6× [phrase] figure photo credit\n    6× [phrase] figure photo\n  zh/c/chinese-phil-medicine.md：125 个\n    10× [phrase] life yang\n    9× [phrase] nurturing life yang\n    9× [phrase] life yang sheng\n    7× [italic] Daode jing\n    5× [italic] yi jing\n    5× [phrase] one’s person\n    5× [phrase] medical works\n    4× [italic] jing fang\n    4× [italic] fang zhong\n    4× [italic] Zhen gao\n  zh/c/chinese-phil-science.md：140 个\n    9× [phrase] Han dynasty\n    8× [italic] tian wen\n    6× [phrase] shu Bibliographic Treatise\n    6× [phrase] shu Bibliographic\n    6× [phrase] early Chinese\n    6× [phrase] early China\n    6× [phrase] Masters textualists\n    6× [phrase] Han shu Bibliographic\n    5× [phrase] wide range\n    5× [phrase] philosophical texts\n  zh/c/chinese-room.md：264 个\n    35× [phrase] Room Argument\n    30× [phrase] understand Chinese\n    19× [phrase] Searle’s argument\n    12× [phrase] Virtual Mind Reply\n    11× [phrase] causal connections\n    9× [phrase] understand language\n    9× [phrase] Room scenario\n    9× [phrase] Chinese Room scenario\n    8× [phrase] understands Chinese\n    6× [phrase] attributing understanding\n  zh/c/chinese-social-political.md：101 个\n    14× [phrase] superior people\n    11× [italic] Dao De Jing\n    7× [phrase] Neo-Confucian era\n    5× [phrase] Han dynasty\n    5× [phrase] Chinese political\n    4× [phrase] objective standards\n    4× [phrase] century BCE\n    4× [phrase] Song dynasty\n    3× [phrase] socio-political order\n    3× [phrase] public objective standard\n  zh/c/chinese-translate-interpret.md：156 个\n    15× [phrase] Chinese thought\n    12× [phrase] Chinese texts\n    10× [phrase] spoken languages\n    10× [phrase] philosophical tradition\n    9× [italic] written language\n    8× [phrase] Western philosophical\n    7× [phrase] conceptual schemes\n    6× [phrase] comparative philosophers\n    6× [phrase] classical texts\n    6× [phrase] classical period\n  zh/c/chisholm.md：215 个\n    8× [phrase] ens per\n    8× [phrase] causal condition\n    7× [phrase] sufficient causal\n    6× [phrase] negation entails\n    6× [italic] John’s walking\n    6× [phrase] Chisholm’s view\n    6× [phrase] Chisholm claims\n    5× [phrase] morally perfect\n    5× [phrase] facie obligation\n    5× [italic] ens per se\n  zh/c/christiantheology-philosophy.md：198 个\n    19× [phrase] human beings\n    16× [phrase] Christian thinkers\n    11× [phrase] analytic philosophical\n    11× [phrase] analytic philosophers\n    11× [phrase] Christian tradition\n    10× [phrase] analytic philosophical theology\n    9× [phrase] Christian doctrines\n    7× [italic] qua\n    6× [phrase] van Inwagen\n    6× [phrase] logical problem\n  zh/c/church-turing.decision-problem.md：29 个\n    4× [phrase] universally valid\n    3× [phrase] provability formulation\n    3× [phrase] mathematical problems\n    3× [phrase] decision methods\n    3× [phrase] axiom system\n    3× [italic] Stein der Weisen\n    2× [phrase] von Neumann’s\n    2× [phrase] truth Hilbert\n    2× [phrase] true assertion results\n    2× [phrase] true assertion\n  zh/c/church-turing.md：350 个\n    19× [phrase] human computation\n    17× [phrase] universal Turing\n    14× [phrase] positive integers\n    14× [italic] effective methods\n    13× [phrase] Copeland Shagrir\n    12× [phrase] discrete deterministic\n    12× [phrase] Turing’s argument\n    11× [phrase] type machine\n    11× [phrase] finite number\n    11× [phrase] essential features\n  zh/c/church.md：244 个\n    22× [phrase] supplement church\n    12× [phrase] order logic\n    9× [phrase] supplement church supplementD\n    9× [phrase] church supplementD\n    9× [phrase] Church himself\n    7× [italic] male sibling\n    7× [phrase] Church’s view\n    6× [phrase] supplement church supplementE\n    6× [phrase] church supplementE\n    5× [italic] possible thoughts\n  zh/c/church.supplementA.md：22 个\n    8× [phrase] positive integers\n    7× [phrase] order logic\n    7× [phrase] Church’s proof\n    5× [phrase] Church’s argument\n    3× [phrase] unary function\n    3× [phrase] supplement church supplementD\n    3× [phrase] supplement church\n    3× [phrase] church supplementD\n    2× [phrase] recursive functions\n    2× [phrase] recursive Step Argument\n  zh/c/church.supplementB.md：6 个\n    2× [phrase] without LEM\n    2× [phrase] rational inquiry\n    2× [phrase] rational discussion\n    2× [phrase] presuppose intuitive logic\n    2× [phrase] presuppose intuitive\n    2× [phrase] Distributive laws\n  zh/c/church.supplementC.md：67 个\n    11× [phrase] fourteen days\n    10× [phrase] SCM lasted\n    9× [italic] syn\n    6× [phrase] whoever believes\n    4× [italic] law student\n    4× [phrase] lasted period\n    4× [phrase] lasted less\n    4× [phrase] fourteen days believes\n    4× [phrase] days believes\n    4× [phrase] SCM lasted period\n  zh/c/church.supplementD.md：77 个\n    7× [phrase] function expressions\n    6× [italic] vice versa\n    5× [phrase] within formula\n    5× [phrase] order logic\n    5× [phrase] great pianist\n    5× [phrase] function expression\n    5× [phrase] Polish diplomat\n    5× [phrase] Individual variables\n    4× [phrase] notational convention\n    4× [phrase] hereditary attributes\n  zh/c/church.supplementE.md：86 个\n    11× [phrase] planet visible\n    7× [phrase] supplement church\n    7× [phrase] propositional attitudes\n    7× [italic] Waverley\n    6× [phrase] concept expressed\n    5× [phrase] supplement church supplementD\n    5× [phrase] main text\n    5× [phrase] intensionally isomorphic\n    5× [phrase] church supplementD\n    4× [phrase] last planet visible\n  zh/c/church.supplementF.md：26 个\n    5× [phrase] propositional functions\n    5× [phrase] Tarski’s Theorem\n    4× [phrase] higher order\n    3× [phrase] every proposition\n    2× [phrase] word denotes\n    2× [phrase] within STT\n    2× [phrase] whatever level\n    2× [phrase] unary propositional functions\n    2× [phrase] unary propositional\n    2× [phrase] provably equivalent\n  zh/c/cicero.md：84 个\n    9× [ism] scepticism\n    7× [phrase] Cicero himself\n    6× [phrase] Cicero’s philosophical\n    4× [phrase] sceptical Academy\n    4× [phrase] rational justification\n    4× [phrase] philosophical approach\n    4× [phrase] human beings\n    4× [phrase] Epicurean theory\n    4× [phrase] Epicurean ethics\n    3× [phrase] proper basis\n  zh/c/citizenship.md：224 个\n    9× [phrase] liberal democratic\n    8× [phrase] public culture\n    8× [phrase] political practice\n    7× [phrase] political communities\n    7× [phrase] liberal democracies\n    7× [phrase] democratic states\n    7× [phrase] Liberal nationalists\n    7× [phrase] Democratic politics\n    6× [phrase] state’s right\n    6× [phrase] domestic animals\n  zh/c/civic-education.md：145 个\n    11× [phrase] good citizens\n    11× [phrase] good citizen\n    10× [phrase] public schools\n    8× [phrase] good government\n    8× [phrase] good citizenship\n    8× [phrase] Good persons\n    6× [phrase] good man\n    6× [phrase] democratic participation\n    6× [phrase] conscious social\n    5× [phrase] human beings\n  zh/c/civil-disobedience.md：167 个\n    9× [phrase] civilly disobedient\n    7× [phrase] Lives Matter\n    7× [phrase] Black Lives Matter\n    6× [phrase] law enforcement\n    5× [phrase] widely accepted\n    5× [phrase] civil disobedients’\n    5× [phrase] civil disobedient\n    5× [italic] civil\n    5× [phrase] advance warning\n    4× [phrase] rule departure\n  zh/c/civil-rights.md：203 个\n    20× [phrase] rights laws\n    15× [phrase] phrase civil rights\n    15× [phrase] phrase civil\n    13× [phrase] rights law\n    11× [phrase] Rights Acts\n    9× [phrase] nineteenth century\n    8× [phrase] twentieth century\n    7× [phrase] rights movement\n    7× [phrase] private life\n    7× [phrase] health care\n  zh/c/clarke.md：91 个\n    7× [phrase] Clarke’s argument\n    6× [phrase] Clarke’s position\n    6× [phrase] Clarke denies\n    5× [italic] priori\n    5× [phrase] eighteenth century\n    5× [italic] Treatise\n    4× [italic] Principia\n    4× [phrase] Newton’s views\n    4× [phrase] Newton Clarke\n    4× [phrase] Clarke’s argument priori\n  zh/c/clauberg.md：167 个\n    19× [italic] Met ente\n    15× [italic] Logica\n    10× [italic] esse reale\n    9× [phrase] mind-body relation\n    7× [italic] Disp phys\n    7× [italic] Conj\n    7× [phrase] Clauberg’s account\n    6× [phrase] bodily states\n    4× [phrase] strict sense\n    4× [italic] sine quibus non\n  zh/c/climate-science.md：274 个\n    32× [phrase] climate models\n    11× [phrase] future climate\n    10× [phrase] global temperature\n    10× [phrase] GCMs ESMs\n    9× [phrase] observational data\n    8× [phrase] climate research\n    7× [phrase] twentieth century\n    7× [phrase] external conditions\n    7× [phrase] climate conditions\n    6× [phrase] change projections\n  zh/c/clinical-research.md：305 个\n    174× [phrase] Clinical research\n    52× [phrase] research participants\n    16× [phrase] research studies\n    16× [phrase] phase studies\n    15× [phrase] daily life\n    15× [phrase] clinical medicine\n    14× [phrase] competent adults\n    11× [phrase] medical interests\n    11× [phrase] clinical trials\n    8× [phrase] learning health\n  zh/c/cloning.md：150 个\n    35× [phrase] stem cells\n    20× [phrase] Embryonic stem\n    17× [phrase] Embryonic stem cells\n    15× [phrase] genetically identical\n    10× [phrase] cloning research\n    7× [phrase] genetically related\n    6× [phrase] human reproductive cloning\n    5× [phrase] human reproductive\n    5× [phrase] early embryo\n    5× [phrase] IVF embryos\n  zh/c/closure-epistemic.md：147 个\n    18× [italic] Dretske cases\n    11× [phrase] red barn\n    11× [phrase] it’s implied\n    8× [phrase] safety theorist\n    8× [phrase] Closure fails\n    7× [phrase] transmission fails\n    7× [phrase] ordinary knowledge\n    7× [phrase] ordinary contexts\n    7× [phrase] it’s red\n    6× [phrase] you’re justified\n  zh/c/cockburn.md：52 个\n    7× [phrase] moral fitness theory\n    7× [italic] Defence\n    5× [phrase] human moral\n    5× [italic] Remarks upon some Writers\n    4× [phrase] moral ideas\n    4× [phrase] human interest\n    4× [phrase] Locke’s epistemology\n    3× [phrase] moral affection\n    3× [phrase] fitness relations\n    3× [phrase] Rutherforth’s Essay\n  zh/c/coercion.applications.md：28 个\n    4× [phrase] terror tactics\n    3× [phrase] use terror\n    3× [phrase] natural resources\n    3× [phrase] global poverty\n    3× [phrase] actor’s choices\n    2× [phrase] use terror tactics\n    2× [phrase] them Hassoun\n    2× [phrase] poorer parts\n    2× [phrase] poorer countries\n    2× [phrase] poor countries\n  zh/c/coercion.md：194 个\n    9× [phrase] state’s use\n    7× [phrase] coercee’s situation\n    7× [italic] ST\n    5× [phrase] use coercion\n    5× [phrase] state’s coercive\n    5× [phrase] social institutions\n    5× [phrase] one’s responsibility\n    5× [phrase] coercer’s proposal\n    5× [phrase] coercee’s choice\n    4× [phrase] wrongful coercion\n  zh/c/cognition-animal.md：122 个\n    18× [phrase] cognition research\n    11× [phrase] animal cognition research\n    8× [phrase] animal behavior\n    7× [phrase] simpler explanations\n    6× [phrase] chimpanzee theory\n    5× [phrase] propositional attitudes\n    4× [phrase] preferring explanations\n    4× [phrase] philosophical assumptions\n    4× [phrase] moral treatment\n    4× [phrase] great apes\n  zh/c/cognitive-disability.md：190 个\n    112× [phrase] human beings\n    102× [phrase] full moral\n    25× [phrase] radical cognitive\n    24× [phrase] cognitive disabilities\n    14× [phrase] cognitive impairments\n    13× [phrase] cognitively disabled\n    11× [italic] Homo sapiens\n    10× [phrase] cognitively normal\n    9× [phrase] radical cognitive impairments\n    9× [phrase] non-human animals\n  zh/c/cognitive-science.md：58 个\n    14× [phrase] computational models\n    7× [phrase] Psychological experiments\n    4× [phrase] psychology neuroscience\n    4× [phrase] mental operations\n    4× [phrase] Active inference\n    3× [phrase] philosophical problems\n    3× [phrase] neural processes\n    3× [phrase] important role\n    3× [phrase] human thought\n    3× [phrase] explanation schema\n  zh/c/cohen.md：214 个\n    25× [phrase] natural science\n    18× [phrase] mathematical natural\n    17× [phrase] priori laws\n    12× [italic] Kant’s Theory of Experience\n    12× [phrase] Kant’s Theory\n    11× [phrase] Cohen’s account\n    9× [phrase] moral failings\n    9× [italic] Ethics of Pure Will\n    8× [phrase] scientific theories\n    8× [phrase] pure jurisprudence\n  zh/c/collective-intentionality.md：147 个\n    12× [phrase] agents involved\n    10× [phrase] individual agents\n    10× [phrase] Collective intentional\n    7× [phrase] joint commitments\n    7× [phrase] Taj Mahal together\n    7× [phrase] Mahal together\n    6× [phrase] individual agents involved\n    6× [phrase] Ownership Thesis\n    6× [phrase] Individual Ownership Thesis\n    5× [phrase] Collective intentional attitudes\n  zh/c/collective-responsibility.md：279 个\n    46× [phrase] collective moral\n    37× [phrase] looking collective\n    36× [phrase] looking collective responsibility\n    33× [phrase] forward looking collective\n    31× [phrase] group members\n    21× [phrase] individual members\n    17× [phrase] looking responsibility\n    16× [phrase] forward looking responsibility\n    15× [phrase] morally blameworthy\n    15× [phrase] individual moral agents\n  zh/c/collingwood-aesthetics.md：42 个\n    5× [phrase] great deal\n    4× [phrase] total imaginative\n    4× [phrase] finished product\n    3× [phrase] total imaginative experience’\n    3× [phrase] imaginative experience’\n    3× [phrase] imaginative experiences\n    3× [italic] ibid\n    3× [phrase] bodily work\n    3× [phrase] Collingwood’s view\n    3× [phrase] Collingwood holds\n  zh/c/collingwood.md：151 个\n    21× [phrase] subject matter\n    19× [phrase] philosophical analysis\n    13× [phrase] philosophical distinctions\n    11× [italic] qua\n    11× [phrase] ontological proof\n    8× [phrase] philosophical concepts\n    8× [phrase] Collingwood’s account\n    7× [phrase] natural sciences\n    6× [phrase] twentieth century\n    5× [phrase] philosophical distinction\n  zh/c/collins.md：225 个\n    12× [italic] Discourse\n    11× [phrase] think freely\n    11× [phrase] Collins’ account\n    10× [phrase] Collins claims\n    9× [phrase] eighteenth century\n    8× [phrase] Clarke Collins\n    7× [phrase] Clarke claims\n    6× [phrase] emergent property\n    6× [phrase] Collins rejects\n    6× [phrase] Collins holds\n  zh/c/colonialism.md：68 个\n    5× [phrase] nineteenth century\n    4× [phrase] military domination\n    4× [phrase] good government\n    4× [phrase] Skin White Masks\n    4× [phrase] Skin White\n    4× [phrase] British rule\n    3× [phrase] term imperialism\n    3× [phrase] term colonialism\n    3× [phrase] seven generations\n    3× [phrase] indigenous people\n  zh/c/color.color-science-complexities.md：18 个\n    3× [phrase] vision science\n    2× [phrase] yellow-blue signal\n    2× [phrase] unique red\n    2× [phrase] underlying color vision\n    2× [phrase] underlying color\n    2× [phrase] signal produces\n    2× [phrase] red-green signal\n    2× [phrase] long medium\n    2× [phrase] human color vision\n    2× [phrase] human color\n  zh/c/color.color-special-topics.md：16 个\n    6× [phrase] perceptual experiences\n    3× [phrase] central role\n    2× [phrase] visual state\n    2× [italic] tendency to constancy\n    2× [phrase] related question\n    2× [phrase] realist view\n    2× [phrase] prime intuition\n    2× [phrase] phenomenological use\n    2× [phrase] perception perception-problem\n    2× [phrase] non-intentional aspects\n  zh/c/color.md：173 个\n    7× [phrase] physical objects\n    7× [phrase] color experience\n    6× [phrase] physical bodies\n    6× [phrase] Byrne Hilbert\n    5× [phrase] visual experiences\n    5× [phrase] terms apply\n    5× [phrase] standard viewing\n    5× [phrase] scientific tradition\n    5× [phrase] dispositional properties\n    5× [phrase] color terms apply\n  zh/c/common-good.md：280 个\n    13× [phrase] political relationship\n    13× [phrase] fellow citizens\n    13× [phrase] common interest\n    12× [phrase] private interests\n    12× [italic] Pol\n    10× [phrase] require citizens\n    10× [phrase] mutual concern\n    10× [phrase] least advantaged group\n    10× [phrase] advantaged group\n    9× [phrase] social relationship\n  zh/c/common-ground-pragmatics.md：157 个\n    9× [phrase] face-to-face discourse\n    8× [phrase] unbounded common\n    8× [phrase] Wilma believe\n    6× [phrase] outside face-to-face\n    6× [phrase] Fred believes\n    5× [phrase] speech act\n    5× [phrase] possible-worlds framework\n    5× [phrase] mutually believe\n    4× [phrase] warm enough\n    4× [phrase] outside face-to-face settings\n  zh/c/common-knowledge.example2-1.md：3 个\n    2× [phrase] space set\n    2× [phrase] intrusion Watson\n    2× [phrase] dog barked\n  zh/c/common-knowledge.md：437 个\n    37× [italic] backwards induction\n    23× [italic] possible worlds\n    19× [phrase] induction solution\n    17× [italic] fixed point\n    17× [italic] Figure\n    15× [phrase] agent knows\n    14× [phrase] endogenous correlated\n    14× [phrase] common-knowledge proof\n    13× [phrase] Proof common-knowledge\n    12× [phrase] Aumann correlated\n  zh/c/common-knowledge.proof2-15.md：1 个\n    2× [phrase] common coarsening\n  zh/c/common-knowledge.proof2-17.md：1 个\n    2× [phrase] agent thinks\n  zh/c/common-knowledge.proof2-18.md：2 个\n    4× [phrase] fixed point\n    2× [phrase] greatest fixed\n  zh/c/common-knowledge.proof3-04.md：2 个\n    2× [phrase] agent knows\n    2× [phrase] Bayesian rational\n  zh/c/common-knowledge.proof3-07.md：1 个\n    3× [phrase] endogenous correlated\n  zh/c/common-knowledge.proof3-11.md：1 个\n    3× [phrase] Aumann correlated\n  zh/c/common-knowledge.proof3-12.md：3 个\n    5× [phrase] induction solution\n    5× [phrase] backwards induction\n    3× [phrase] potential moves\n  zh/c/common-knowledge.rubinsteinsproof.md：9 个\n    3× [phrase] unique best\n    2× [phrase] unique best response\n    2× [phrase] unique Nash equilibrium\n    2× [phrase] unique Nash\n    2× [phrase] system sends\n    2× [phrase] e-mail system sends\n    2× [phrase] e-mail system\n    2× [phrase] Lizzi’s unique best\n    2× [phrase] Lizzi’s unique\n  zh/c/communitarianism.md：162 个\n    6× [phrase] political communitarians\n    6× [phrase] liberal politics\n    6× [phrase] Western liberal\n    5× [phrase] valued forms\n    5× [phrase] modern world\n    5× [phrase] liberal societies\n    5× [phrase] family life\n    5× [phrase] communitarian thinkers\n    5× [phrase] Confucian values\n    4× [phrase] universalism versus particularism\n  zh/c/comparative-cognition.figdesc.md：6 个\n    3× [phrase] studied group\n    3× [phrase] indicate commonly studied\n    3× [phrase] indicate commonly\n    3× [phrase] commonly studied group\n    3× [phrase] commonly studied\n    2× [phrase] million years\n  zh/c/comparative-cognition.md：180 个\n    13× [phrase] comparative cognition researchers\n    13× [phrase] cognition researchers\n    11× [phrase] cognitive abilities\n    8× [phrase] cognition research\n    7× [phrase] epistemic values\n    6× [phrase] scrub jays\n    5× [phrase] wide range\n    5× [phrase] false positive\n    5× [phrase] animal cognition research\n    4× [phrase] statistical null\n  zh/c/comparphil-chiwes.md：196 个\n    20× [phrase] human beings\n    12× [phrase] subject matter\n    10× [phrase] Western tradition\n    9× [phrase] Chinese tradition\n    7× [phrase] another tradition\n    7× [phrase] Chinese thought\n    6× [phrase] philosophical traditions\n    6× [phrase] impersonal concern\n    6× [phrase] human life\n    6× [phrase] Western traditions\n  zh/c/compatibilism.md：224 个\n    10× [phrase] freely willed\n    8× [phrase] shoot Smith\n    7× [phrase] willed action\n    7× [phrase] freely willing\n    7× [phrase] freely willed action\n    6× [phrase] willing agent\n    6× [phrase] morally reactive\n    6× [phrase] freely willing agent\n    6× [phrase] causal base\n    6× [phrase] alternative courses\n  zh/c/compatibilism.supplement.md：230 个\n    7× [phrase] morally reactive\n    7× [italic] freely willed\n    7× [phrase] Ravizza’s view\n    7× [phrase] Mele’s view\n    6× [phrase] sufficient conditions\n    6× [italic] snapshot properties\n    6× [phrase] higher-order desires\n    5× [phrase] valuational system\n    5× [phrase] responsible agent\n    5× [phrase] normally functioning\n  zh/c/compositionality.md：226 个\n    24× [phrase] conquered Gaul’\n    14× [phrase] syntactic rule\n    12× [phrase] Caesar conquered\n    11× [phrase] book thieves’\n    10× [phrase] basic expressions\n    9× [phrase] noun phrase\n    9× [phrase] Caesar conquered Gaul’\n    8× [phrase] natural languages\n    8× [phrase] every complex expression\n    8× [phrase] every complex\n  zh/c/computability.md：88 个\n    25× [italic] Recursive functions\n    23× [italic] Primitive Recursive Functions\n    10× [phrase] complexity classes\n    8× [phrase] strictly contained\n    5× [phrase] input eventually halts\n    5× [phrase] input eventually\n    5× [phrase] functions computable\n    4× [italic] recursively enumerable\n    4× [phrase] natural problems\n    4× [phrase] diagonal argument\n  zh/c/computation-physicalsystems.md：394 个\n    25× [phrase] physical state\n    20× [phrase] state transitions\n    16× [phrase] physical systems\n    15× [phrase] every physical\n    14× [phrase] real-valued quantities\n    13× [italic] digital computers\n    12× [phrase] computational state\n    12× [phrase] arbitrary real-valued quantities\n    12× [phrase] arbitrary real-valued\n    11× [phrase] simple mapping\n  zh/c/computational-complexity.md：504 个\n    63× [phrase] class smaller\n    23× [phrase] smaller nbsp\n    23× [phrase] colspan class smaller\n    23× [phrase] colspan class\n    23× [phrase] class smaller nbsp\n    22× [phrase] complexity classes\n    15× [phrase] efficient algorithm\n    13× [italic] exponential time\n    12× [italic] non-deterministic Turing machine\n    12× [phrase] non-deterministic Turing\n  zh/c/computational-linguistics.md：753 个\n    20× [phrase] language understanding\n    17× [phrase] logical forms\n    11× [phrase] training corpus\n    8× [italic] content planning\n    7× [italic] discourse referents\n    6× [phrase] training data\n    6× [phrase] syntactic trees\n    6× [phrase] statistical approaches\n    6× [phrase] language processing\n    6× [phrase] dialogue agents\n  zh/c/computational-mind.md：536 个\n    33× [phrase] formal syntactic\n    20× [phrase] CCTM RTM\n    18× [phrase] computational models\n    10× [phrase] propositional attitudes\n    9× [phrase] write memory\n    9× [phrase] read write memory\n    9× [phrase] read write\n    9× [italic] intentional descriptions\n    9× [phrase] classical computationalists\n    8× [phrase] Turing-style models\n  zh/c/computational-philosophy.figdesc.md：25 个\n    4× [phrase] blue line\n    3× [phrase] x-axis labeled\n    3× [phrase] table class cell-center\n    3× [phrase] table class\n    3× [phrase] slopes upward\n    3× [phrase] dashed line\n    3× [phrase] class cell-center cellpad-small-dense\n    3× [phrase] class cell-center\n    3× [phrase] cell-center cellpad-small-dense\n    3× [italic] Sprinkler\n  zh/c/computational-philosophy.md：220 个\n    19× [italic] Figure\n    9× [phrase] extended description\n    8× [phrase] interactive simulation\n    7× [phrase] Epistemic landscapes\n    6× [phrase] stable regions\n    5× [phrase] scientific communication\n    5× [phrase] computational models\n    5× [phrase] computational modeling\n    4× [phrase] threshold values\n    4× [phrase] relevant aspects\n  zh/c/computer-science.md：263 个\n    57× [phrase] computational systems\n    14× [italic] et al\n    9× [phrase] software development\n    9× [phrase] high-level language\n    9× [italic] High-level programming language\n    8× [phrase] physical machine\n    8× [phrase] machine code\n    8× [phrase] correct implementation\n    8× [phrase] abstract machines\n    8× [phrase] High-level programming\n  zh/c/computing-history.md：105 个\n    9× [phrase] electronic digital\n    7× [phrase] electronic stored-program\n    6× [phrase] electronic digital computer\n    6× [phrase] computing machines\n    6× [phrase] Computing Machine Laboratory\n    5× [phrase] digital computing\n    5× [phrase] delay line\n    5× [phrase] core memory\n    4× [phrase] von Neumann's\n    4× [phrase] stored-program digital\n  zh/c/computing-responsibility.md：154 个\n    29× [phrase] computer technologies\n    20× [phrase] human beings\n    14× [phrase] computer systems\n    12× [phrase] human agents\n    8× [phrase] human control\n    8× [phrase] held morally\n    7× [phrase] held responsible\n    7× [phrase] computer system\n    7× [phrase] computer practitioners\n    7× [phrase] Van den\n  zh/c/comte.md：79 个\n    29× [italic] Course\n    8× [phrase] Comte’s thought\n    4× [phrase] spontaneous order\n    4× [phrase] positive politics\n    4× [phrase] moral doctrine\n    4× [phrase] final science\n    4× [phrase] Course Comte\n    4× [phrase] Comte himself\n    3× [phrase] young Comte\n    3× [phrase] theological stage\n  zh/c/concept-emotion-india.md：76 个\n    7× [phrase] mental phenomenon\n    7× [phrase] Buddhist philosophers\n    6× [phrase] rational thought\n    6× [phrase] love hatred\n    5× [phrase] desire something\n    5× [phrase] Western philosophers\n    4× [phrase] philosophers argue\n    4× [phrase] classical Indian\n    3× [phrase] without cognition\n    3× [italic] tamas\n  zh/c/concept-evil.md：313 个\n    63× [phrase] evil actions\n    33× [phrase] perform evil actions\n    33× [phrase] perform evil\n    26× [phrase] evil persons\n    21× [phrase] significant harm\n    10× [phrase] term evil’\n    8× [phrase] human beings\n    8× [phrase] bad upbringings\n    7× [italic] unworthy goal\n    7× [phrase] theorists writing\n  zh/c/concept-religion.md：134 个\n    9× [phrase] polythetic approaches\n    7× [phrase] scope row\n    6× [phrase] religion names\n    5× [phrase] spiritual beings\n    5× [phrase] open polythetic approach\n    5× [phrase] open polythetic\n    5× [phrase] monothetic definitions\n    5× [phrase] defining property\n    4× [phrase] treat religion\n    4× [phrase] religious form\n  zh/c/concepts.md：125 个\n    12× [phrase] Laurence Margolis\n    11× [phrase] Margolis Laurence\n    8× [phrase] representation view\n    8× [phrase] mental representation view\n    7× [phrase] conceptual structure\n    5× [phrase] great deal\n    5× [phrase] amodal representations\n    4× [phrase] propositional attitudes\n    4× [phrase] critical discussion\n    4× [italic] conceptual cores\n  zh/c/conceptual-art.md：64 个\n    8× [italic] artist’s intention\n    7× [phrase] conceptual artists\n    6× [phrase] artistic experience\n    5× [phrase] artistic interpretation\n    4× [phrase] traditional artistic media\n    4× [phrase] traditional artistic\n    4× [phrase] conceptual artwork\n    4× [phrase] Warhol’s Brillo Boxes\n    4× [phrase] Warhol’s Brillo\n    3× [phrase] perceptually indistinguishable\n  zh/c/condemnation.md：45 个\n    19× [phrase] Tempier’s condemnation\n    8× [phrase] introductory letter\n    5× [phrase] Tempier’s list\n    5× [phrase] Tempier’s action\n    5× [italic] Flumen aquae vivae\n    5× [italic] Collectio errorum\n    4× [phrase] textual evidence\n    4× [phrase] papal letter\n    2× [phrase] world’s eternity\n    2× [phrase] thirteenth century\n  zh/c/condillac.md：130 个\n    65× [italic] Essay\n    46× [italic] Treatise\n    18× [italic] Treatise of Animals\n    9× [phrase] Essay Condillac\n    8× [italic] Commerce and Government\n    7× [phrase] Experience itself\n    6× [phrase] moral laws\n    5× [phrase] uniformly coloured\n    5× [phrase] human beings\n    5× [phrase] higher cognitive\n  zh/c/conditionals.md：280 个\n    7× [phrase] probably true\n    7× [phrase] potential world\n    7× [phrase] conditional commands\n    6× [phrase] valid argument\n    6× [phrase] red ball\n    6× [phrase] high probability\n    6× [phrase] conditional probabilities\n    6× [phrase] conditional beliefs\n    5× [phrase] possible situation\n    5× [phrase] modal operator\n  zh/c/confirmation.md：161 个\n    13× [phrase] confirms relative\n    11× [phrase] Hempel’s theory\n    8× [italic] relative to\n    7× [italic] directly Hempel-confirms\n    7× [phrase] black raven\n    6× [phrase] strictly increasing\n    6× [phrase] probabilistic confirmation\n    6× [phrase] logical entailment\n    6× [phrase] Bayesian relevance\n    5× [phrase] strictly increasing function\n  zh/c/confucian-gender.md：294 个\n    30× [italic] nei\n    19× [italic] wai\n    13× [phrase] Ban Zhao’s\n    9× [phrase] third-world women\n    9× [phrase] literary genre\n    9× [phrase] feminist theorizing\n    8× [phrase] spousal relationship\n    8× [phrase] didactic texts\n    7× [phrase] talented women\n    6× [phrase] state governance\n  zh/c/confucianism-modern.md：125 个\n    19× [phrase] Chinese culture\n    16× [phrase] moral responses\n    12× [phrase] Western culture\n    10× [phrase] Confucian thought\n    9× [phrase] den Stock\n    9× [phrase] Van den Stock\n    9× [phrase] Van den\n    8× [phrase] human beings\n    6× [phrase] twentieth century\n    6× [phrase] Mou Tang\n  zh/c/confucius.md：166 个\n    13× [italic] Records of Ritual\n    8× [phrase] Han period\n    7× [phrase] century BCE\n    7× [italic] Classic of Odes\n    6× [phrase] sage king\n    6× [phrase] ritual performance\n    6× [italic] Spring and Autumn Annals\n    6× [phrase] Analects Confucius\n    5× [phrase] personal virtue\n    5× [phrase] Sima Qian’s\n  zh/c/connectionism.md：185 个\n    19× [phrase] connectionist models\n    11× [phrase] neural net\n    10× [phrase] John loves\n    9× [phrase] activation patterns\n    8× [phrase] systematicity debate\n    8× [phrase] output units\n    8× [phrase] loves Mary\n    8× [phrase] loves John\n    8× [phrase] Mary loves\n    7× [phrase] input units\n  zh/c/connectives-logic.md：293 个\n    60× [phrase] consequence relations\n    47× [phrase] generalized consequence\n    26× [phrase] generalized consequence relations\n    14× [phrase] rules governing\n    13× [italic] uniquely characterize\n    11× [phrase] determinant-induced conditions\n    10× [phrase] relation determined\n    10× [phrase] consequence relation determined\n    10× [italic] conjunctive combinations\n    9× [italic] uniquely characterized\n  zh/c/conscience-medieval.md：99 个\n    16× [italic] Summa theologica\n    10× [phrase] moral principles\n    10× [italic] Quaestiones disputatae\n    6× [italic] syneidesis\n    5× [phrase] theologica I-II\n    5× [phrase] inclination towards\n    5× [phrase] deontic propositions\n    5× [phrase] Summa theologica I-II\n    4× [phrase] universal premises\n    4× [phrase] practical intellect\n  zh/c/conscience.md：126 个\n    10× [phrase] moral principles\n    8× [phrase] negative feelings\n    5× [phrase] moral intuitions\n    5× [phrase] divine laws\n    4× [phrase] sense conscience\n    4× [phrase] self-identifying moral beliefs\n    4× [phrase] self-identifying moral\n    4× [phrase] self-directed feelings\n    4× [phrase] one’s behavior\n    4× [phrase] moral views\n  zh/c/consciousness-17th.md：103 个\n    17× [phrase] seventeenth century\n    5× [phrase] term conscientia\n    5× [phrase] distinct reflective\n    5× [phrase] conscious thought\n    5× [phrase] Spinoza’s theory\n    4× [phrase] thought itself\n    4× [phrase] requires distinct\n    4× [phrase] purely psychological\n    4× [phrase] powerful mind\n    4× [phrase] involves reflection\n  zh/c/consciousness-animal.evidence.md：67 个\n    3× [phrase] play-like behavior\n    3× [phrase] parental care\n    3× [phrase] pain markers\n    3× [phrase] noxious stimuli\n    3× [phrase] higher cognitive\n    3× [phrase] hermit crabs\n    3× [phrase] conscious experiences\n    2× [phrase] wide agreement\n    2× [phrase] waggle dance\n    2× [phrase] traditional pain markers\n  zh/c/consciousness-animal.md：123 个\n    9× [phrase] it’s like\n    8× [phrase] cognitive abilities\n    8× [phrase] animal behavior\n    7× [phrase] consciousness research\n    6× [phrase] human case\n    5× [phrase] something it’s\n    5× [phrase] consciousness consciousness-neuroscience\n    5× [phrase] conscious experiences\n    5× [phrase] big pictures\n    4× [phrase] consciousness-animal evidence\n  zh/c/consciousness-higher.figdesc.md：10 个\n    3× [phrase] scope row\n    3× [phrase] World-Directed Conscious Mental\n    3× [phrase] World-Directed Conscious\n    3× [phrase] Conscious Mental\n    2× [phrase] span colgroup\n    2× [phrase] scope col\n    2× [phrase] rsquo conscious attention\n    2× [phrase] rsquo conscious\n    2× [phrase] conscious attention\n    2× [phrase] column caption\n  zh/c/consciousness-higher.md：270 个\n    47× [phrase] phenomenally conscious\n    40× [phrase] HOT theory\n    30× [phrase] mental state\n    16× [phrase] perceptual states\n    15× [phrase] perceptual state\n    13× [phrase] conscious mental\n    11× [phrase] first-order perceptual\n    10× [phrase] higher-order theorists\n    10× [phrase] actualist HOT\n    8× [phrase] phenomenally conscious experience\n  zh/c/consciousness-intentionality.arguments-intentionalism.md：3 个\n    3× [phrase] external qualities\n    2× [phrase] best explanation\n    2× [phrase] accuracy conditions\n  zh/c/consciousness-intentionality.consciousness-self.md：2 个\n    3× [italic] subject\n    2× [phrase] basic self-reference\n  zh/c/consciousness-intentionality.md：254 个\n    21× [phrase] it’s like\n    17× [italic] basic forms\n    10× [phrase] twentieth century\n    10× [italic] conscious\n    8× [italic] something it’s like\n    7× [phrase] one’s experience\n    6× [phrase] something it’s\n    6× [phrase] consciousness-intentionality relationship\n    5× [italic] phenomenal\n    5× [phrase] non-instrumental value\n  zh/c/consciousness-intentionality.phenomenology-intentionalism.md：7 个\n    3× [italic] das Man\n    2× [phrase] views surveyed\n    2× [phrase] phenomenologists’ views\n    2× [phrase] phenomenologists named\n    2× [phrase] perceptual consciousness\n    2× [phrase] broad sense\n    2× [phrase] analytic philosophers\n  zh/c/consciousness-neuroscience.md：394 个\n    14× [italic] Intentional Action Inference\n    13× [phrase] neural correlates\n    13× [phrase] introspective reports\n    12× [phrase] dorsal stream\n    11× [phrase] unconscious vision\n    11× [phrase] neural content\n    10× [phrase] visual areas\n    10× [phrase] neural representations\n    10× [phrase] neural basis\n    10× [phrase] conscious experiences\n  zh/c/consciousness-representational.md：233 个\n    33× [phrase] sensory quality\n    25× [phrase] it’s like\n    15× [phrase] intentional contents\n    9× [phrase] representational contents\n    7× [phrase] physical objects\n    7× [phrase] mental state\n    7× [phrase] experience represents\n    6× [phrase] qualitative property\n    5× [phrase] sensory qualities themselves\n    5× [phrase] qualities themselves\n  zh/c/consciousness-temporal.figdesc.md：54 个\n    8× [italic] re\n    7× [phrase] long horizontal\n    6× [phrase] perpendicular line\n    6× [italic] me\n    6× [phrase] arrow pointing\n    5× [phrase] long horizontal arrow\n    5× [phrase] left-right arrow\n    5× [phrase] labelled time\n    5× [phrase] horizontal arrow pointing\n    5× [phrase] horizontal arrow\n  zh/c/consciousness-temporal.md：267 个\n    15× [phrase] specious presents\n    10× [italic] experienced together\n    8× [phrase] neural processes\n    8× [phrase] extended description\n    8× [italic] Figure\n    6× [phrase] temporally extended phenomena\n    6× [phrase] perceptual experiences\n    6× [phrase] extended phenomena\n    6× [phrase] cinematic theorist\n    5× [phrase] nineteenth century\n  zh/c/consciousness-temporal.specious-present.md：52 个\n    6× [phrase] good deal\n    6× [italic] Principles\n    5× [phrase] resulting experience\n    4× [phrase] specious presents\n    4× [phrase] phenomenal durations\n    4× [phrase] brief stimuli\n    3× [phrase] wider world\n    3× [phrase] typical specious present\n    3× [phrase] typical specious\n    3× [phrase] sensory organs\n  zh/c/consciousness-unity.md：263 个\n    47× [phrase] split-brain subjects\n    16× [phrase] unified stream\n    13× [phrase] partially unified\n    11× [phrase] conscious experiences\n    10× [italic] phenomenally unified\n    8× [phrase] unity relation\n    8× [phrase] everyday contexts\n    7× [phrase] single unified\n    7× [phrase] distinct subjects\n    6× [phrase] two-streams model\n  zh/c/consciousness.md：300 个\n    23× [phrase] conscious mental\n    11× [phrase] mental state\n    10× [italic] conscious\n    9× [italic] priori\n    8× [phrase] relevant sort\n    8× [phrase] depend upon\n    6× [phrase] conscious mental state\n    5× [phrase] nonconscious items\n    4× [phrase] wide range\n    4× [phrase] type-type identity\n  zh/c/consequence-medieval.md：159 个\n    15× [phrase] medieval theories\n    14× [italic] formal consequences\n    12× [phrase] material consequences\n    11× [phrase] medieval authors\n    11× [phrase] ancient commentators\n    9× [phrase] Buridan’s treatise\n    8× [italic] De Puritate\n    7× [phrase] Ockham’s Summa\n    6× [phrase] sentential propositional\n    6× [phrase] century treatises\n  zh/c/consequentialism-rule.md：235 个\n    14× [phrase] best consequences\n    9× [phrase] prevent disaster rule\n    9× [phrase] disaster rule\n    8× [phrase] overriding commitment\n    8× [phrase] moral decisions\n    7× [phrase] material resources\n    7× [phrase] formulating rule-consequentialism\n    7× [phrase] cost benefit\n    6× [phrase] rule-consequentialist decision\n    6× [phrase] people care\n  zh/c/consequentialism.md：165 个\n    15× [phrase] moral intuitions\n    13× [phrase] morally ought\n    9× [phrase] common moral\n    7× [phrase] common moral intuitions\n    6× [phrase] moral qualities\n    6× [phrase] five patients\n    5× [phrase] rule consequentialists\n    5× [phrase] direct consequentialist\n    5× [phrase] consequentialist moral\n    5× [phrase] classical utilitarianism\n  zh/c/consequentializing.md：328 个\n    36× [phrase] act-consequentialist counterpart\n    31× [phrase] earnest consequentializer\n    27× [phrase] target non-consequentialist\n    25× [phrase] counterpart theory\n    22× [phrase] target non-consequentialist theory\n    22× [italic] outcome outranks\n    19× [italic] earnest consequentializers\n    15× [phrase] resulting act-consequentialist counterpart\n    15× [phrase] resulting act-consequentialist\n    13× [phrase] ultimate right-making\n  zh/c/conservation-biology.md：208 个\n    18× [phrase] northern spotted\n    17× [phrase] conservation biologists\n    13× [phrase] spotted owl\n    12× [phrase] northern spotted owl\n    12× [phrase] non-epistemic values\n    9× [phrase] Maclaurin Sterelny\n    6× [phrase] true surrogates\n    6× [phrase] grey wolves\n    6× [phrase] conservation area\n    5× [phrase] spotted owls\n  zh/c/conservatism.md：126 个\n    17× [ism] scepticism\n    6× [italic] priori\n    5× [italic] status quo\n    5× [phrase] conservative thought\n    5× [phrase] abstract rights\n    5× [italic] Reflections\n    4× [phrase] self-conscious conservatism\n    4× [phrase] free thought\n    4× [italic] Liberty Equality Fraternity\n    4× [phrase] Conservatives reject\n  zh/c/constitutionalism.md：223 个\n    22× [phrase] government power\n    14× [phrase] constitutional law\n    11× [phrase] constitutional rights\n    10× [phrase] living constitutionalists\n    9× [italic] democratic critics\n    9× [phrase] constitutional limits\n    8× [phrase] constitutional democracies\n    7× [phrase] factors like\n    7× [phrase] constitutional cases\n    6× [phrase] stable framework\n  zh/c/constructive-empiricism.md：174 个\n    105× [phrase] constructive empiricist\n    20× [phrase] scientific theories\n    13× [phrase] constructive empiricist’s\n    10× [phrase] van Fraassen’s\n    9× [phrase] scientific realists\n    9× [phrase] constructive empiricists\n    8× [phrase] scientific realist\n    8× [phrase] N’s reports\n    5× [phrase] unaided veridical\n    5× [phrase] measuring instruments\n  zh/c/constructivism-metaethics.md：174 个\n    18× [phrase] moral obligations\n    8× [phrase] moral principles\n    8× [phrase] moral normativity\n    8× [phrase] moral judgments\n    7× [phrase] constitutivist strategies\n    7× [phrase] Aristotelian constructivism\n    6× [phrase] moral properties\n    5× [phrase] rational agent\n    5× [phrase] hybrid theories\n    5× [phrase] critics argue\n  zh/c/constructivism-political.md：256 个\n    13× [phrase] political principles\n    8× [italic] social role\n    7× [phrase] provide sound\n    7× [phrase] moral judgments\n    7× [phrase] empirical facts\n    7× [phrase] Rawls’s principles\n    6× [phrase] political judgments\n    6× [phrase] causal requirement\n    6× [phrase] Cohen’s sense\n    5× [phrase] sound reasons\n  zh/c/content-causal.md：251 个\n    55× [phrase] Causal theories\n    13× [phrase] means dog\n    9× [phrase] mean dog\n    9× [phrase] dogs cause\n    7× [phrase] thereby break\n    7× [phrase] satisfied since\n    7× [phrase] foxes cause\n    6× [phrase] dog law\n    6× [phrase] determining causes\n    6× [phrase] LSD microelectrodes\n  zh/c/content-externalism.md：154 个\n    13× [phrase] biological boundaries\n    8× [phrase] mental state\n    7× [phrase] individuation dependent\n    6× [phrase] state-oriented extended\n    6× [phrase] mental contents\n    5× [phrase] wide contents\n    5× [phrase] propositional attitudes\n    5× [phrase] occurring inside\n    5× [phrase] mental process\n    4× [phrase] lie outside\n  zh/c/content-narrow.md：198 个\n    26× [phrase] narrow contents\n    17× [phrase] mental state\n    17× [phrase] intrinsic properties\n    16× [phrase] conceptual role\n    15× [phrase] broad contents\n    12× [phrase] ordinary content\n    12× [phrase] centered worlds\n    11× [phrase] contain water\n    10× [phrase] lakes contain\n    9× [phrase] lakes contain water\n  zh/c/content-nonconceptual.md：203 个\n    27× [phrase] propositional attitudes\n    15× [phrase] perceptual states\n    13× [phrase] possible worlds\n    11× [phrase] Representational states\n    9× [phrase] conceptual contents\n    9× [phrase] conceptual constraint\n    7× [phrase] without possessing\n    7× [phrase] representational contents\n    7× [phrase] personal level\n    7× [phrase] correct specification\n  zh/c/content-teleological.md：289 个\n    40× [phrase] teleological theories\n    22× [phrase] small dark\n    15× [phrase] Millikan’s theory\n    13× [phrase] small dark moving\n    13× [phrase] frog food\n    13× [phrase] dark moving\n    11× [phrase] teleological theory\n    10× [italic] there’s frog food\n    10× [italic] there’s fly\n    9× [phrase] representational states\n  zh/c/contextualism-epistemology.md：219 个\n    21× [italic] ibid\n    20× [italic] knows that\n    12× [phrase] knowledge’ sentences\n    8× [phrase] express truth\n    7× [phrase] ordinary claims\n    6× [phrase] propositions expressed\n    6× [phrase] high standards\n    5× [phrase] knowledge attributing\n    5× [phrase] express truths\n    5× [phrase] depends upon\n  zh/c/continuity.md：310 个\n    18× [phrase] smooth infinitesimal\n    18× [phrase] infinitesimal analysis\n    14× [phrase] rational numbers\n    14× [italic] infinitely small\n    11× [italic] nonstandard analysis\n    9× [phrase] mathematical analysis\n    7× [phrase] straight lines\n    7× [phrase] straight line\n    7× [phrase] nineteenth century\n    7× [phrase] infinilateral polygon\n  zh/c/continuum-hypothesis.md：247 个\n    21× [phrase] Theorem Woodin\n    19× [phrase] sup sub\n    19× [italic] Conjecture holds\n    17× [italic] Assume\n    14× [phrase] sub sup\n    14× [phrase] inner model\n    11× [phrase] background theory\n    10× [phrase] generic multiverse conception\n    9× [phrase] universally Baire\n    9× [phrase] regular cardinals\n  zh/c/contract-law.md：220 个\n    12× [phrase] contract law’s\n    7× [phrase] every contract\n    7× [phrase] economic approach\n    7× [phrase] contractual exchange\n    6× [phrase] parties’ speech\n    6× [phrase] legal rules\n    6× [phrase] contract relation\n    5× [phrase] parties’ speech acts\n    5× [phrase] Contracting parties\n    4× [phrase] tort law\n  zh/c/contractarianism-contemporary.md：105 个\n    20× [phrase] contract theories\n    14× [phrase] social contract theories\n    10× [phrase] contemporary social\n    8× [phrase] contract theorists\n    7× [phrase] social arrangements\n    6× [phrase] social institutions\n    6× [phrase] contemporary contract\n    5× [phrase] social rules\n    5× [phrase] interpersonal comparisons\n    5× [phrase] bargaining theory\n  zh/c/contractarianism.md：99 个\n    12× [phrase] moral norms\n    7× [phrase] contractarian theories\n    5× [phrase] tuistic preferences\n    5× [phrase] starting point\n    5× [phrase] grounding morality\n    5× [phrase] contractarian theory\n    4× [phrase] rational interaction\n    4× [phrase] proportionate gain\n    4× [phrase] normative contractarianism\n    4× [phrase] disabled persons\n  zh/c/contractualism.md：203 个\n    16× [phrase] Parfit volume\n    11× [phrase] principle permitting\n    9× [phrase] rejecting principle\n    8× [phrase] reject principle\n    7× [phrase] reasonably rejected\n    6× [phrase] someone else\n    6× [phrase] contractualist account\n    6× [phrase] Mary’s behaviour\n    5× [phrase] greater burden\n    5× [phrase] best interpretation\n  zh/c/contradiction.md：127 个\n    7× [phrase] simultaneously true\n    6× [italic] unhappy\n    4× [phrase] vice versa\n    4× [phrase] truth-value gluts\n    4× [phrase] sea water\n    4× [phrase] predicate denial\n    4× [italic] not-P\n    4× [phrase] mutually inconsistent\n    4× [italic] happy\n    4× [phrase] contrary opposition\n  zh/c/convention.md：270 个\n    14× [phrase] Lewis’s account\n    8× [phrase] conventionalist theories\n    7× [italic] Treatise\n    6× [phrase] tbody table\n    6× [phrase] table class all-rules\n    6× [phrase] table class\n    6× [phrase] shortcap tbody\n    6× [phrase] explicit agreement\n    6× [phrase] everyone knows\n    6× [phrase] coarse correlated\n  zh/c/conway.md：38 个\n    5× [phrase] Conway’s system\n    4× [italic] vice versa\n    4× [phrase] spirit particles\n    4× [phrase] Anne Conway’s\n    3× [phrase] unlike God\n    3× [italic] Principles\n    3× [phrase] Lady Anne Conway\n    3× [phrase] Creaturely change\n    3× [phrase] Conway holds\n    2× [phrase] within created nature\n  zh/c/copernicus.md：71 个\n    13× [phrase] heavenly bodies\n    10× [italic] Narratio prima\n    9× [italic] Commentariolus\n    7× [phrase] Copernicus’s work\n    6× [phrase] uniform circular\n    6× [italic] MW\n    5× [phrase] circular motion\n    4× [phrase] revolved around\n    4× [phrase] heliocentric universe\n    4× [phrase] heliocentric theory\n  zh/c/cordemoy.md：34 个\n    9× [italic] Discernement\n    5× [phrase] Cordemoy claims\n    4× [phrase] Cartesian metaphysics\n    3× [phrase] six discourses\n    3× [phrase] empty space\n    3× [phrase] Discours physique\n    3× [italic] Discours\n    2× [phrase] without ceasing\n    2× [phrase] width length\n    2× [italic] une masse\n  zh/c/corruption.md：272 个\n    27× [phrase] corrupt actions\n    22× [phrase] Ceva Ferretti\n    18× [phrase] cause corruption\n    17× [phrase] noble cause\n    15× [italic] qua\n    13× [phrase] role occupants\n    11× [phrase] role occupant\n    11× [phrase] police officer\n    11× [italic] corrupting effect\n    9× [phrase] public office\n  zh/c/cosmological-argument.argument-strong.md：11 个\n    13× [phrase] absolute explanation\n    4× [italic] priori\n    2× [phrase] van Inwagen\n    2× [phrase] speaking Finnish\n    2× [phrase] posteriori facts\n    2× [phrase] libertarian free\n    2× [phrase] fact known\n    2× [phrase] cosmological arguments\n    2× [phrase] best explanation\n    2× [phrase] another world\n  zh/c/cosmological-argument.complexity.md：11 个\n    4× [phrase] contingent beings\n    3× [phrase] possible worlds\n    3× [phrase] empty space\n    3× [phrase] affairs exist\n    3× [phrase] absolutely necessary\n    2× [phrase] vacuum fluctuation\n    2× [phrase] cosmological arguments\n    2× [phrase] causal conditions\n    2× [phrase] basic stuff\n    2× [phrase] actual states\n  zh/c/cosmological-argument.md：294 个\n    17× [phrase] contingent beings\n    15× [phrase] complete explanation\n    12× [phrase] complex universe\n    11× [italic] priori\n    11× [phrase] matter energy\n    11× [phrase] infinite number\n    9× [phrase] past events\n    9× [phrase] causal conditions\n    9× [phrase] absolutely necessary\n    8× [phrase] necessary beings\n  zh/c/cosmology-30s.md：82 个\n    5× [phrase] general principles\n    5× [italic] et al\n    5× [phrase] Milne’s theory\n    4× [italic] empirical observations\n    3× [phrase] true science\n    3× [phrase] short time\n    3× [italic] priori\n    3× [phrase] physical significance\n    3× [phrase] mathematical relations\n    3× [phrase] cosmological theory\n  zh/c/cosmology-theology.md：161 个\n    12× [phrase] finitely old\n    8× [phrase] scientific cosmology\n    8× [phrase] quantum cosmologies\n    7× [phrase] old universe\n    7× [phrase] divine creation\n    7× [phrase] big bang cosmology\n    7× [phrase] bang cosmology\n    6× [phrase] infinite number\n    6× [phrase] God created\n    5× [phrase] time parameter\n  zh/c/cosmology.md：240 个\n    18× [phrase] dark matter\n    13× [phrase] early universe\n    10× [phrase] inflaton field\n    8× [phrase] initial conditions\n    8× [phrase] fundamental constants\n    7× [phrase] particle physics\n    7× [phrase] global properties\n    7× [phrase] Rival theories\n    6× [phrase] pocket universes\n    6× [phrase] observed universe\n  zh/c/cosmopolitanism.md：84 个\n    23× [phrase] human beings\n    7× [phrase] strict cosmopolitan\n    5× [phrase] political engagement\n    5× [phrase] political cosmopolitans\n    4× [phrase] world citizens\n    4× [phrase] universal community\n    4× [phrase] human individuals\n    4× [phrase] Stoic cosmopolitanism\n    3× [phrase] world citizenship’\n    3× [phrase] strictly cosmopolitan\n  zh/c/counterfactuals.debates.md：47 个\n    5× [phrase] captain hadn’t\n    4× [italic] weak centering\n    4× [phrase] silver coin\n    4× [phrase] draw gold\n    3× [phrase] variably strict analysis\n    3× [phrase] variably strict analyses\n    3× [phrase] strict analyses\n    3× [phrase] semantics validates\n    3× [phrase] right switch\n    3× [phrase] ordering semantics validates\n  zh/c/counterfactuals.md：208 个\n    14× [phrase] Olympic athlete\n    13× [phrase] strict analyses\n    10× [phrase] broken leg\n    8× [phrase] variably strict analyses\n    7× [phrase] subjunctive conditionals\n    6× [phrase] von Fintel\n    6× [italic] variably strict analysis\n    6× [phrase] strict theorists\n    6× [phrase] sequences like\n    6× [phrase] nuclear war\n  zh/c/crathorn.md：26 个\n    13× [italic] Sent\n    4× [italic] ibid\n    3× [phrase] ibid concl\n    2× [phrase] written languages\n    2× [italic] subiective existens\n    2× [phrase] proper object\n    2× [italic] multiplicatio specierum\n    2× [phrase] mathematical points\n    2× [phrase] human mind\n    2× [phrase] evident cognition\n  zh/c/creation-conservation.md：47 个\n    15× [phrase] creation theory\n    6× [phrase] causal requirement\n    5× [phrase] God creates\n    4× [phrase] ongoing existence\n    4× [phrase] implies occasionalism\n    4× [phrase] divine immutability\n    4× [phrase] created objects\n    4× [phrase] continued existence\n    4× [italic] continued creation\n    4× [phrase] causal relations\n  zh/c/creationism.md：108 个\n    10× [phrase] Intelligent Design Theory\n    10× [phrase] Design Theory\n    7× [phrase] evolutionary theory\n    6× [phrase] fossil record\n    5× [phrase] genuine science\n    4× [phrase] twentieth century\n    4× [phrase] theistic realist\n    4× [phrase] mutually exclusive\n    4× [phrase] methodological naturalist\n    4× [phrase] irreducible complexity\n  zh/c/creativity.md：206 个\n    9× [phrase] creative thought\n    6× [phrase] creativity requires\n    6× [phrase] Creative work\n    5× [phrase] standard definition\n    5× [phrase] following rules\n    5× [phrase] fine arts\n    5× [phrase] cognitive manipulation\n    4× [phrase] unconscious incubation\n    4× [phrase] twentieth century\n    4× [italic] product\n  zh/c/crescas.md：114 个\n    11× [phrase] Jewish community\n    7× [phrase] Jewish philosophers\n    7× [phrase] Crescas’s opinion\n    5× [phrase] philosophical works\n    5× [phrase] apostate Abner\n    4× [phrase] true essence\n    4× [phrase] traditional Jewish\n    4× [phrase] religious perfection\n    4× [phrase] medieval Jewish\n    4× [phrase] Spanish Jewish community\n  zh/c/criminal-law.md：296 个\n    110× [italic] criminal law\n    30× [phrase] criminal law’s\n    17× [phrase] morally wrongful\n    11× [phrase] secondary duties\n    11× [phrase] criminally responsible\n    10× [phrase] private persons\n    10× [phrase] positive case\n    9× [phrase] criminal laws\n    8× [phrase] von Hirsch\n    8× [italic] mala prohibita\n  zh/c/critical-phil-race.md：147 个\n    6× [phrase] black people\n    6× [phrase] Indigenous groups\n    5× [phrase] social identities\n    5× [phrase] racist cultures\n    5× [phrase] Social sciences\n    5× [phrase] European philosophers\n    4× [phrase] traditional canon\n    4× [phrase] social constructionist\n    4× [phrase] racial identity\n    4× [phrase] racial groups\n  zh/c/critical-theory.md：283 个\n    18× [phrase] School theorists\n    14× [phrase] School critical theory\n    14× [phrase] School critical\n    14× [phrase] Frankfurt School critical\n    8× [phrase] social movements\n    7× [phrase] social relations\n    6× [phrase] starting point\n    6× [phrase] social conditions\n    6× [phrase] existing social\n    6× [phrase] critical theories\n  zh/c/critical-thinking.assessment.md：42 个\n    5× [phrase] test takers\n    5× [phrase] appraising observation statements\n    5× [phrase] appraising observation\n    4× [phrase] test taker\n    4× [phrase] test manual\n    4× [phrase] Norris King\n    4× [phrase] Critical Thinking Assessment\n    3× [phrase] thinking abilities\n    3× [phrase] poor performance\n    3× [phrase] California Critical Thinking\n  zh/c/critical-thinking.dispositions.md：4 个\n    6× [phrase] Paul Elder\n    6× [phrase] Facione Giancarlo\n    2× [phrase] internal critical thinking\n    2× [phrase] internal critical\n  zh/c/critical-thinking.history.md：55 个\n    6× [phrase] experimental schools\n    4× [phrase] thinking skills\n    4× [phrase] thinking objectives\n    4× [phrase] critical thinking’\n    4× [phrase] college staff\n    4× [phrase] cognitive process\n    4× [phrase] Eight-Year Study\n    3× [phrase] thinking abilities\n    3× [phrase] secondary schools\n    3× [phrase] reflective thinking’\n  zh/c/critical-thinking.md：200 个\n    20× [phrase] think critically\n    13× [phrase] thinking abilities\n    12× [italic] Suction pump\n    12× [phrase] Ennis Millman\n    11× [phrase] thinking process\n    11× [phrase] critical thinking process\n    10× [italic] Transit\n    10× [italic] Rash\n    8× [phrase] thinking critically\n    8× [phrase] educational goal\n  zh/c/critical-thinking.methods.md：36 个\n    5× [phrase] subject-matter instruction\n    5× [phrase] educational intervention\n    4× [phrase] think critically\n    4× [phrase] improve critical thinking\n    4× [phrase] improve critical\n    4× [phrase] effect sizes\n    3× [phrase] thinking principles\n    3× [phrase] thinking abilities\n    3× [phrase] educational interventions\n    3× [phrase] deep subject-matter instruction\n  zh/c/croce.md：110 个\n    8× [phrase] Croce considered\n    6× [phrase] human consciousness\n    6× [phrase] World War\n    6× [phrase] Croce regarded\n    5× [phrase] natural sciences\n    5× [phrase] led him\n    5× [phrase] ethical state’\n    5× [italic] La Critica\n    5× [phrase] Croce sought\n    4× [italic] priori\n  zh/c/cudworth.md：56 个\n    27× [italic] TISU\n    12× [italic] TEIM\n    8× [italic] FW\n    4× [italic] synaesthesis\n    4× [phrase] moral principles\n    3× [phrase] unpublished manuscripts\n    3× [phrase] seventeenth century\n    3× [phrase] ruling principle\n    3× [phrase] human mind\n    3× [italic] ectype\n  zh/c/cugoano.md：125 个\n    18× [italic] Thoughts and Sentiments\n    8× [phrase] Cugoano’s moral\n    6× [phrase] stolen goods\n    6× [phrase] human beings\n    5× [phrase] proslavery writers\n    5× [phrase] enslaved Africans\n    4× [phrase] well beyond\n    4× [phrase] seven years\n    4× [phrase] racial differences\n    4× [phrase] proslavery arguments\n  zh/c/culture-cogsci.md：221 个\n    12× [italic] cultural capacities\n    8× [phrase] cultural information\n    8× [phrase] Boyd Richerson\n    7× [phrase] cultural variation\n    5× [phrase] subject matter\n    5× [phrase] psychological diversity\n    5× [phrase] philosophical methodology\n    5× [phrase] non-human animals\n    5× [phrase] cultural epidemiologists\n    5× [phrase] Richerson Boyd\n  zh/c/culture.md：180 个\n    11× [phrase] minority groups\n    8× [phrase] preservation rights\n    7× [phrase] particular cultural\n    7× [phrase] essentialist challenge\n    7× [italic] cultural\n    6× [phrase] religious freedom\n    6× [phrase] minority communities\n    6× [phrase] liberal democratic\n    6× [phrase] group members\n    5× [phrase] state support\n  zh/c/curry-paradox.md：157 个\n    13× [phrase] Curry paradoxes\n    12× [phrase] intersubstitutable according\n    10× [italic] weakly detachment-free\n    10× [italic] strongly contraction-free\n    10× [italic] Logical responses\n    9× [phrase] v-Curry paradoxes\n    8× [phrase] Detachment-free responses\n    8× [phrase] Curry connective\n    7× [phrase] detachment-free response\n    7× [italic] Topic-specific responses\n  zh/c/curry-paradox.supplement.md：5 个\n    2× [italic] topic-specific approach\n    2× [phrase] functional application\n    2× [phrase] central result\n    2× [phrase] Curry Feys\n    2× [phrase] Carnap’s discussion\n  zh/c/cusanus.md：115 个\n    10× [phrase] natural universe\n    10× [phrase] human mind\n    6× [phrase] divine mind\n    5× [phrase] human knowledge\n    5× [phrase] human beings\n    4× [italic] ratio\n    4× [phrase] perceptual judgments\n    4× [italic] intellectus\n    4× [phrase] contracted maximum\n    4× [phrase] contracted image\n  zh/c/cyrenaics.md：193 个\n    13× [phrase] Sextus VII\n    8× [italic] PE\n    7× [phrase] school’s founder\n    7× [italic] adv Col\n    7× [italic] Strom\n    6× [phrase] century BCE\n    6× [italic] Tusc\n    6× [phrase] Plutarch adv\n    6× [italic] Deipn\n    6× [phrase] Cyrenaic philosophers\n  匿名合计：35111 个（低频尾部随词条翻译核定）"
+  }
+}
+[exit=0]

@@ -852,6 +852,7 @@
 | anti-subordination principle | — | 反屈从原则 | civil-rights | Fiss 提出、用以替代反歧视理想的原则（antisubordination principle）；阎天《反就业歧视法的一般理论》（《环球法律评论》2014 年第 6 期）系统作反屈从原则，丁晓东《算法与歧视》（中国法学网 2017）作反种族屈从，本片取反屈从原则，属多译择一；2026-12-29 检索，未标审定；首见 civil-rights:101 | 2026-12-29 |
 | algorithmic analysis | — | 算法分析 | computational-complexity | “以具体算法的时间与空间增长为对象、评估给定算法效率的分析传统（Knuth、CLRS 语境）；库内无键；首见 :31” | 2026-12-29 |
 | access disunity | — | 取用分离 | consciousness-unity | 指取用意识层面的分裂（与现象统一相对）；取“取用”依库内 access consciousness 之“取用意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
+| algorithmic randomness | — | 算法随机性 | chance-randomness.algorithmic-randomness:7 | 以可计算性定义单个序列随机性的数理进路；北京大学哲学系逻辑中心方楠报告（2014）称“算法随机性是近十几年比较热门的一个数理逻辑分支领域”，李熙〈从 AIT 看不完全〉设“3 算法随机性”一节，两源同证；本键跨两文件（主文与附录 B）；首见 chance-randomness.algorithmic-randomness:7 | 2026-12-29 |
 
 ## B
 
@@ -2308,6 +2309,10 @@
 | closure denial | — | 闭合否定 | closure-epistemic | 指否认知识闭合原则成立的一类立场；与库内 closure failure（闭合失效）区分，取立场式“闭合否定”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md | 2026-12-29 |
 | corrupt character | — | 腐败品格 | corruption | 原文 “personal corruption implies moral responsibility for one’s corrupt character”；与“腐化（corrupted）”状态对举；取“腐败品格”；首见 corruption，原文见 en/c/corruption.md:118 | 2026-12-29 |
 | cyrenaic succession | — | 昔勒尼派传承 | cyrenaics | 指昔勒尼派自阿里斯提波以降的师承谱系（原文 “Cyrenaic succession”）；“昔勒尼”依 b3 已入册“昔勒尼诸派”；取“昔勒尼派传承”；首见 cyrenaics，原文见 en/c/cyrenaics.md | 2026-12-29 |
+| canberra plan | — | 堪培拉计划 | carnap | 刘易斯、杰克逊等以拉姆齐—卡尔纳普—刘易斯法作概念分析的纲领，原文引号内命名；梅剑华《奠基物理主义》（《学术月刊》2017 转载）通篇作“堪培拉计划”，学界通行译形；首见 carnap.md:331 | 2026-12-29 |
+| complex name | — | 复合名称 | church | “丘奇语义学中与 simple name 对举的指称表达式（限定摹状词与语句皆属之），与库内 complex concepts＝复合概念 平行定名；首见 church.md:401、church.supplementE:41；2026-12-29 检索，未标审定” | 2026-12-29 |
+| church’s type theory | — | 丘奇类型论 | church | “丘奇以涵义与指称分层为特征的类型论系统；库内已有同名词条 zh/t/type-theory-church.md 题名“丘奇类型论 Church's Type Theory”，zh/SUMMARY.md 亦载；首见 church.md:141、church.supplementD:162” | 2026-12-29 |
+| counterfactual account | — | 反事实解释 | computation-physicalsystems | 篇内 2.2 节所界定（要求物理状态转换支撑反事实关系）；核证 2026-12-29（同页 4.1 节“physical analogue of algorithmic computability”族；汉语哲学文献按库内 semantic/syntactic/causal account＝语义论解释／句法论解释／因果论解释 的“×论解释”族定形作“反事实解释”，数据库无配对辞书条目，待主代理回源复核）；en/c/computation-physicalsystems.md:63 语境核；首见 computation-physicalsystems | 2026-12-29 |
 
 ## D
 
@@ -3575,6 +3580,7 @@
 | extensional view | — | 延展观 | consciousness-temporal | 库内已有 extensional model（延展模型）；原文本文对 extensional view／extensionalism 的用法与 model 有别，取“延展观”以分流；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:393 | 2026-12-29 |
 | experienced duration | — | 被体验的绵延 | consciousness-temporal | 原文 “experienced duration can be contained in episodes of experiencing”；“duration”在柏格森—胡塞尔语境作“绵延”，此处指被体验到的时长；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:331 | 2026-12-29 |
 | epistemological stance | — | 认识论立场 | cyrenaics | 原文指昔勒尼派“只能把握自身感受、不能把握外物”的认识论立场；按字面取“认识论立场”；首见 cyrenaics，原文见 en/c/cyrenaics.md | 2026-12-29 |
+| extended contents | — | 延展内容 | consciousness-temporal.figdesc:33 | Broad 混合模型的术语对：瞬时意识活动所把握、本身铺展于一小段时间之上的内容，与 momentary acts 对举；§6.1 标题 Extended Contents and Momentary Acts；汉语未见定译，取“延展内容”，待主代理回源核；首见 consciousness-temporal.figdesc:33 | 2026-12-29 |
 
 ## F
 
@@ -3921,6 +3927,8 @@
 | formal equality | — | 形式平等 | civil-rights | 女性主义法学批评所用引号内用语，指以同类同样对待为限的平等；汉语法学通作形式平等（与实质平等对举），2026-12-29 检索，未标审定；首见 civil-rights:95 | 2026-12-29 |
 | first-order state | — | 一阶状态 | consciousness-higher | HOT 理论中承受高阶思想指向的目标状态；库内一阶欲望／一阶公式等均以“一阶”成词；首见 consciousness-higher，原文见 en/c/consciousness-higher.md | 2026-12-29 |
 | forfeiture view | — | 丧失观 | contractualism | 原文 “*Forfeiture View*: by disregarding warnings, Curious has forfeited her right to expect…”，指漠视警示即丧失受保护资格的说明；按字面取“丧失观”；候选误标 person；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
+| farmers’ dilemma | — | 农夫困境 | common-knowledge | 篇内 1.3 节休谟例；核证 2026-12-29（巴苏《共识、道德和策略》，《比较》2022 年第 4 期（财新网 2022-09-05 转载）作“休谟（1740）的农夫困境”）；en/c/common-knowledge.md:43 语境核；首见 common-knowledge | 2026-12-29 |
+| finite state automaton | — | 有限状态自动机 | computation-physicalsystems | 篇内 3.2 节 Putnam 论证所用机器模型；核证 2026-12-29（库内已有 finite automaton＝有限自动机；汉语计算机科学教材通行作“有限状态自动机”（Mathμ《整数因子分解》与中文自动机教材同形）；本键为含 state 的全称形，取该通行译形）；en/c/computation-physicalsystems.md:188 语境核；首见 computation-physicalsystems | 2026-12-29 |
 
 ## G
 
@@ -4201,6 +4209,8 @@
 | good character | — | 良好品格 | civic-education | “道德品质与社会行为习惯相联、教育所欲培养的品格整体；库内仅有 character 品性；首见 :194” | 2026-12-29 |
 | good lives | — | 良好生活 | civic-education | “值得选择、可为公民审慎比较的人生样式；库内仅有 social welfare 等福利类键；首见 :138” | 2026-12-29 |
 | good societies | — | 良好社会 | civic-education | “值得选择、可为公民审慎比较的社会秩序样式；库内无键；首见 :138” | 2026-12-29 |
+| general syntax | — | 一般句法 | carnap | 《语言的逻辑句法》第四编标题，指对任何语言的句法术语所作的系统定义；type 误标 person；学界通行译形＋SEP 原文语境核（en/c/carnap.syntax.md:63 引 “General Syntax”）；首见 carnap.md:217 | 2026-12-29 |
+| goodman’s problem | — | 古德曼难题 | counterfactuals | 反事实前件所依赖的背景事实无法非循环地列举的难题，古德曼 1947 年提出；核证 2026-12-29（Exa 检索：付瑶《论古德曼反事实条件句难题》（2011）、陈晓平《科学定律与反事实条件句》（中山大学学报 2003）均以“难题”称之，故取“古德曼难题”而非直译“问题”）；原文 en/c/counterfactuals.md:146-148 节题与定义核；首见 counterfactuals | 2026-12-29 |
 
 ## H
 
@@ -4530,6 +4540,8 @@
 | humean regularity theory | — | 休谟式规律性理论 | causation-regularity | 本件第一节标题（Humean Regularity Theory, HRT）的核心名；汉语哲学有作规律连结理论（王一奇），有作休谟式规律性理论，本片取后者以与库内 regularity theory＝规律性理论 配套，属多译择一，2026-12-29 检索，未标审定；首见 causation-regularity:15 | 2026-12-29 |
 | historical agents | — | 历史行动者 | collingwood | “在历史中行动、其自述与见证构成史料的行为主体；库内无键；首见 :199” | 2026-12-29 |
 | higher-order theory | — | 高阶理论 | consciousness-higher | 条目题名 “Higher-Order Theories of Consciousness” 的核心词；库内已有 higher-order theories、higher-order thought theory；此处取单数总称；首见 consciousness-higher，原文见 en/c/consciousness-higher.md:1；撞形豁免 2026-12-29：同概念异形（higher-order theories／higher-order theory 单复数异形，同指高阶理论），不合并 | 2026-12-29 |
+| human non-human chimeras | — | 人类与非人类嵌合体 | chimeras | 本词条正题名（Human/Non-Human Chimeras），指把人类多能干细胞或其分化产物引入非人动物而形成的个体；译名与 zh/c/chimeras.md:1 标题及 zh/shu-yu-biao.md:1337 记载的 SUMMARY 定名“人类/非人类嵌合体”一致，键形为归一后的无斜线形；原文 en/c/chimeras.md:1、7、15 语境核；首见 chimeras | 2026-12-29 |
+| hierarchy theorems | — | 谱系定理 | computational-complexity | 篇内 3.2 节 Theorem 3.1 所载；核证 2026-12-29（傅育熙《计算复杂性理论》目录作“时间谱系定理”“电路谱系定理”，雅君《计算复杂性》讲义作“层次定理”；取与库内 polynomial hierarchy＝多项式层级 相呼应的“谱系定理”，并记异形“层次定理”待主代理择一）；候选池误标 person（类型纠偏）；en/c/computational-complexity.md:103 语境核；首见 computational-complexity | 2026-12-29 |
 
 ## I
 
@@ -5111,6 +5123,8 @@
 | intentional consciousness | — | 意向性意识 | consciousness-intentionality | Brentano 内知觉语境中“关于某对象的意识”；与库内 intentionalism 族区分；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:87 | 2026-12-29 |
 | individual corruption | — | 个体腐败 | corruption | Thompson 对“individual corruption”（受私人利益驱使之贪腐）与 institutional corruption 的二分；库内已有 personal corruption（个人腐败）；取“个体腐败”以与 institutional 之“制度性腐败”成对；首见 corruption，原文见 en/c/corruption.md:196 | 2026-12-29 |
 | integrity systems | — | 廉政体系 | corruption | 原文 “anti-corruption systems (often referred to as integrity systems)”；汉语公共管理文献通行“廉政体系”；首见 corruption，原文见 en/c/corruption.md:7 | 2026-12-29 |
+| interventionist semantics | — | 干预主义语义学 | counterfactuals | 以干预使前件为真后后件是否成立来定义反事实真值的语义学，见原文 6.3 节题与加粗定义；核证 2026-12-29（联网检索未获汉语术语表配对条目，据库内 interventionist account＝干预主义说明与 causal modeling＝因果建模 同族定形，存疑）；原文 en/c/counterfactuals.md:561-573；首见 counterfactuals | 2026-12-29 |
+| informal meta-language | — | 非形式元语言 | church | “丘奇逻辑方法中用以建立形式对象语言的日常语言层次，与库内 metalanguage＝元语言、object language＝对象语言 配套；汉语逻辑文献多作“非形式元语言”；首见 church.md:153、:161；2026-12-29 检索，未标审定” | 2026-12-29 |
 
 ## J
 
@@ -5385,6 +5399,7 @@
 | kṣānti | क्षान्ति | 忍辱（羼提） | ethics-indian-buddhism | 汉传佛教六波罗蜜通行译名“忍辱”（音译羼提）；《佛光大辞典》“波罗蜜”条、DILA 佛学辞典“忍辱（梵 kṣānti）”条；2026-12-28 检索凭证：佛光大辞典／DILA | 2026-12-28 |
 | knowledge claims | — | 知识主张 | contextualism-epistemology | 认识论文献通行译法，与库内 knowledge attributions＝知识归赋 分列；原文见 contextualism-epistemology:17 | 2026-12-29 |
 | kairetic account | — | 凯瑞梯克说明 | causal-explanation-science | Strevens《Depth》专属理论名；汉语学界尚无定译（初维峰 2019《解释的深度》将 kairetic account 述为“解释的关键环节表述”，属描述性改写非固定名）。查证 2026-12-29（Exa 检索中国科学院大学期刊网 jdn.ucas.ac.cn 2019 年 11 期、strevens.org/depth/）；存疑后取音译并附说明 | 2026-12-29 |
+| knowledge operator | — | 知道算子 | common-knowledge | 篇内 2.1 节对 K_i 的刻画；核证 2026-12-29（王景周、崔建英《基于动态认知逻辑的编辑言语策略》，《出版科学》2019 年第 4 期：“K 和 C 分别是认知逻辑中的‘知道算子’和‘公共知识算子’”；王轶《汉语“知道”的逻辑刻画》2015 同用“知道算子”）；en/c/common-knowledge.md:105 语境核；首见 common-knowledge | 2026-12-29 |
 
 ## L
 
@@ -5770,6 +5785,7 @@
 | left adjoint | — | 左伴随函子 | category-theory | 汉语范畴论文献通行“左伴随函子”（维基百科中文“伴随函子”条：F 是 G 的左伴随函子；黎景辉《Topos 理论》目录用“伴随”）；检索 2026-12-29；首见 category-theory，原文见 en/c/category-theory.md 定义段 | 2026-12-29 |
 | light microscope | — | 光学显微镜 | cell-biology | 与已登记 electron microscopy（电子显微术）对举；通行译名；首见 cell-biology，原文见 en/c/cell-biology.md:17 | 2026-12-29 |
 | lottery-esque propositions | — | 彩票式命题 | closure-epistemic | 指与彩票结果同构、即便为真也不能算被知道的高概率命题；汉语文献无定译，本片按字面取“彩票式命题”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md | 2026-12-29 |
+| logical omniscience | — | 逻辑全能 | computational-complexity | 篇内 5 节所论问题（认知逻辑系统刻画的主体知道全部逻辑后承）；核证 2026-12-29（陈晓华《认知逻辑研究述评》（《哲学动态》2008 年第 8 期）与黄玉兰、陈晓华《认知封闭原则与逻辑全能问题》（2014）均用“逻辑全能”；陈波《KK 原则和强知识概念》作“逻辑万能”，取前者）；en/c/computational-complexity.md:691 语境核；首见 computational-complexity | 2026-12-29 |
 
 ## M
 
@@ -6526,6 +6542,7 @@
 | moorean inference | — | 摩尔式推论 | closure-epistemic | 常识命题据以拒斥怀疑论的推理形式（由会话性命题“我有两只手”之类推出外部世界存在）；摩尔本人只作断言式论证，汉语认识论文献通行“摩尔式推论”；首见 closure-epistemic，原文见 en/c/closure-epistemic.md | 2026-12-29 |
 | mental-state consciousness | — | 心理状态意识 | consciousness-higher | 与“心理状态意识／意识状态”对举，指一个心理状态本身作为对象而言其有意识的用法；汉语意识研究文献通行“心理状态意识”；首见 consciousness-higher，原文见 en/c/consciousness-higher.md | 2026-12-29 |
 | moral reaction responsibility | — | 道德反应责任 | contractualism | 斯坎伦对责任二分中的一种，指使责怪、感激等道德反应恰当的责任；按字面取“道德反应责任”；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
+| martin-lof-chaitin thesis | — | 马丁-洛夫-柴廷论题 | chance-randomness:262 | Delahaye 1993 提出的具名论题：马丁-洛夫随机性与无前束柯尔莫哥洛夫随机性重合、共同把握直觉随机概念；汉译“柴廷”承杨睿之《可计算性理论》讲义（复旦大学哲学学院 2024，作“柴廷数”），亦见“蔡廷”异形（zh.wikipedia），2026-12-29 检索，未标审定；队列键为去变音符形，源文实见 chance-randomness:262 | 2026-12-29 |
 
 ## N
 
@@ -6893,6 +6910,7 @@
 | natural laws | — | 自然规律 | collingwood | 自然科学义的自然规律（自然事件所服从、不随时间而变的规律）；与法学义 natural law“自然法”分属两概念，同形异义、本就分列，非同名冲突；首见 :195 | 2026-12-29 |
 | natural dao | — | 自然之道 | chinese-mind | “与人类社会之道相对、贯通万物生灭的自然路径结构；库内仅有 dao 道、tiandao 天道；本条为 natural dao 组合形，待核；首见 :41” | 2026-12-29 |
 | no-report paradigms | — | 无报告范式 | consciousness-neuroscience | 原文 2.2 节标题 “Access Consciousness and No-Report Paradigms”，指不经被试口头报告而测量意识的实验范式；汉语意识科学文献尚少定译，本片按字面取“无报告范式”；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:387 | 2026-12-29 |
+| negation commutativity | — | 否定交换律 | counterfactuals | 反事实算子与否定可互换而真值不变的原理，¬(A>C) 等价于 (A>¬C)；原文 en/c/counterfactuals.debates.md:114-115（加粗原则名）与 158 语境核；核证 2026-12-29（联网检索未见汉语逻辑文献对该原则的固定译名，按交换律既有词形定形，存疑）；首见 counterfactuals | 2026-12-29 |
 
 ## O
 
@@ -8136,6 +8154,11 @@
 | primary objects | — | 基本对象 | chisholm | Chisholm 晚期分体论用语（与“vulgar objects”日常对象对举，仅基本对象严守极端分体本质主义）；首见 chisholm，原文见 en/c/chisholm.md:571 | 2026-12-29 |
 | phenomenological movement | — | 现象学运动 | consciousness-intentionality | 与 b3 已入册 phenomenological tradition（现象学传统）并列的运动名称；通行译法；首见 consciousness-intentionality，原文见 en/c/consciousness-intentionality.md:71 | 2026-12-29 |
 | perceiving subject | — | 知觉主体 | cyrenaics | 原文 “‘perceiving subject’ … only has access to his own pathē” 用语；按字面取“知觉主体”；首见 cyrenaics，原文见 en/c/cyrenaics.md | 2026-12-29 |
+| product randomness | — | 产物随机性 | chance-randomness:80 | Eagle 用以指附着于整条结果序列而非生成过程的随机性，与 process randomness 对举；原文以斜体标举（chance-randomness:80 作 *product randomness*）；汉语未见定译，取 product＝产物 直译，2026-12-29 检索未获中文对口，待主代理回源核；首见 chance-randomness:80 | 2026-12-29 |
+| process randomness | — | 过程随机性 | chance-randomness:78 | 指由真正带有客观机遇的生成过程所携带的随机性，与产物一侧对举；§6.2 标题为 Process Randomness: Epistemic Theories；汉语未见定译，取 process＝过程 直译，待主代理回源核；首见 chance-randomness:78 | 2026-12-29 |
+| period doubling | — | 倍周期分岔 | chaos | 周期随参数沿 2 的幂次逐级加倍、通向混沌的典型分岔路径；核证 2026-12-29（Exa 检索：王运祥等《频率扫描法研究倍周期分岔与混沌现象》（物理学报）与北师大《离散混沌电路实验》均作“倍周期分岔”）；原文 en/c/chaos.md:241、302 与 chaos.quantum-chaos.md:111 语境核；首见 chaos | 2026-12-29 |
+| premise set | — | 前提集 | counterfactuals | 前提语义学中与前件相容、由语境提供并用以共同蕴含后件的那组命题；原文 en/c/counterfactuals.md:527-531 与 6.3 语境核；核证 2026-12-29（Exa 检索：邓敦民〈假设性思考与解释关系〉（欧美研究 2018）用“前提语意学”译 premise semantics，未见“前提集”的辞书配对条目，按该族定形并存疑）；首见 counterfactuals | 2026-12-29 |
+| physically computable | — | 物理可计算 | computation-physicalsystems | 篇内 4 节标题与 2.1 节“physically computable functions”之用；核证 2026-12-29（库内物理计算＝physical computation、可计算函数＝computable function 同族组合，原文 11、322 行“functions that are physically computable”直译）；en/c/computation-physicalsystems.md:11 语境核；首见 computation-physicalsystems | 2026-12-29 |
 
 ## Q
 
@@ -8240,6 +8263,8 @@
 | qizhi zhi xing | 氣質之性 | 气质之性 | song-ming-confucianism | 宋明理学核心术语（与天地之性/本然之性对举）；SEP song-ming-confucianism 明配 *qizhi zhi xing* 氣質之性；2026-12-28 检索凭证 | 2026-12-28 |
 | qiongli | 窮理 | 穷理 | chinese-epistemology | 学界通行（宋明理学核心术语；《重编国语辞典修订本》“格物穷理”；百度百科“即物穷理”引朱熹；2026-12-28 检索凭证） | 2026-12-28 |
 | qian (Modesty) | 謙 | 谦 | chinese-change | 《周易》六十四卦卦名（第15卦；原文显式配对；2026-12-28 检索凭证：Exa 检索六十四卦表） | 2026-12-28 |
+| quality classes | — | 性质类 | carnap.aufbau | 《世界的逻辑构造》准分析第二梯级：由相似圈截取、逻辑重构点状现象性质所得的极大类，与相似圈、官觉类构成构造梯级；陈启伟译本第 81、112 节作“性质类”（商务印书馆 2022，目录经百度百科转录核）；首见 carnap.aufbau.md:80 | 2026-12-29 |
+| quantum chaos conjecture | — | 量子混沌猜想 | chaos | 原文 en/c/chaos.quantum-chaos.md:59-63 黑体命名的猜想：强混沌半经典量子系统的能谱短程关联服从无自由参数随机矩阵系综的普适涨落律；核证 2026-12-29（Exa 检索：汉语物理文献多以 Bohigas-Giannoni-Schmit 猜想／BGS 猜想 称之，未见“量子混沌猜想”的固定辞书条目），本键按原文黑体名直译定形，存疑待核；首见 chaos | 2026-12-29 |
 
 ## R
 
@@ -8725,6 +8750,8 @@
 | response criterion | — | 反应标准 | consciousness-neuroscience | 信号检测论用语，指判定“有信号”所设的门槛；汉语统计学／心理物理学文献并行“反应标准”与“判定标准”；检索 2026-12-29；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:390 | 2026-12-29 |
 | retentional approach | — | 滞留进路 | consciousness-temporal | 原文第四节标题 “Retentional Approaches”，库内已有 retentional model（滞留模型）、retentionalism（滞留论）；“滞留”为胡塞尔 retention 通行中译；首见 consciousness-temporal，原文见 en/c/consciousness-temporal.md:287 | 2026-12-29 |
 | representational unity | — | 表征统一性 | consciousness-unity | 指意识内容的表征结构所保证的统一性，与现象统一性对举；通行直译；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
+| random matrices | — | 随机矩阵 | chaos | 量子混沌猜想以随机矩阵系综的普适涨落刻画能谱统计，故本键为物理数学通行术语；核证 2026-12-29（Exa 检索：肖长明、罗久里〈广义谐振子模型与 NNS 分布〉（中国科学 B 辑 1998）、陆希成等〈3 维微波腔体本征频率的统计分析〉（强激光与粒子束 2011）均作“随机矩阵”“随机矩阵理论”）；原文 en/c/chaos.quantum-chaos.md:63、65、71 语境核；首见 chaos | 2026-12-29 |
+| rationalizable strategy | — | 可理性化策略 | common-knowledge | 篇内 3.3 节 Definition 3.3 所界定；核证 2026-12-29（黄嘉平《博弈论与信息经济学》课件（深圳大学 2023）作“可理性化策略（rationalizable strategies）”，刘岩《非合作博弈基础》讲义作“可理性化”）；en/c/common-knowledge.md:470 语境核；首见 common-knowledge | 2026-12-29 |
 
 ## S
 
@@ -9948,6 +9975,13 @@
 | superior colliculus | — | 上丘 | consciousness-neuroscience | 解剖学通行译名；原文与 thalamus 并列列出；首见 consciousness-neuroscience，原文见 en/c/consciousness-neuroscience.md:26 | 2026-12-29 |
 | split-brain consciousness | — | 裂脑意识 | consciousness-unity | 原文专节讨论裂脑受试者的意识统一性；汉语文献通行“裂脑”＋“意识”；首见 consciousness-unity，原文见 en/c/consciousness-unity.md | 2026-12-29 |
 | scanlonian contractualism | — | 斯坎伦式契约论 | contractualism | 以“无人能合理拒斥的原则”为核心、由斯坎伦在《我们彼此互负何责》中提出的契约论形态；“斯坎伦”取库内 Scanlon, T. M. 之译名；首见 contractualism，原文见 en/c/contractualism.md | 2026-12-29 |
+| sense class | — | 官觉类 | carnap.aufbau | 《世界的逻辑构造》构造梯级中由性质类经相似性传递闭包所得的各感觉样式等价类（视觉／听觉等）；陈启伟译本第 85、115 节作“官觉类”（百度百科转录该译本目录核，商务印书馆 2022）；sein 原文作 Sinnesklassen；首见 carnap.aufbau.md:80 | 2026-12-29 |
+| superseding cause | — | 替代原因 | causation-law:71 | 普通法因果关系用语：介入于被告行为与损害之间、因不可预见而使先前行为人不再就该损害负责的独立原因；王军〈侵权法上的因果关系〉讲稿以“替代的原因”对译 superseding cause 并引《第二次侵权法重述》第440条，中国侵权责任法研究作“替代原因”，取“替代原因”；两译形并存，2026-12-29 检索，未标审定；首见 causation-law:71 | 2026-12-29 |
+| sensorial present | — | 感官现在 | consciousness-temporal:553 | Montemayor 提出的技术用语，指把刺激呈现为同时、仅具取用意识地位的那段当下，与 phenomenal present 对举；汉语未见定译，取 sensorial＝感官 直译，待主代理回源核；首见 consciousness-temporal:553 | 2026-12-29 |
+| strong centering | — | 强居中 | causation-mani | 刘易斯／斯托尔纳克语义学使现实世界成为自身唯一最近世界的相似性约束，与弱居中相对，可推出合取条件化与肯定前件；原文 en/c/causation-mani.md:81 指出干预主义反事实不满足它，counterfactuals.debates:40 有定义；汉语逻辑学界未见解书配对名，据库内 centering principles＝居中原则 与 strong／weak 对举定形，存疑待核；首见 causation-mani | 2026-12-29 |
+| status-enhancing research | — | 地位提升研究 | chimeras | 原文自设范畴：把受试者道德地位由较低层级升至正常成年人之位的实验研究；汉语生命伦理学未见解书配对名，按 status enhancement（地位提升）加 research 构成定形，存疑；原文 en/c/chimeras.md:177、189、201 语境核；首见 chimeras | 2026-12-29 |
+| soft interventions | — | 软干预 | causal-models | 篇内 4.9 节界定的干预类型（影响变量取值而不切断指向该变量的箭头）；核证 2026-12-29（胡怀亮《干预的硬度：以伍德沃德和埃伯哈特的理论为范例》2022 年第 6 期摘要作“软干预理论”）；en/c/causal-models.md:628 语境核；首见 causal-models | 2026-12-29 |
+| strict equilibrium | — | 严格均衡 | common-knowledge | 篇内 3.3 节 Definition 3.5 所界定（给定信念系统下恰有一个纯策略组合满足最优反应）；近证 2026-12-29（谢识予《经济博弈论》课件以“严格纳什均衡”对 strict Nash equilibrium；本键无 Nash 限定，取同族“严格”定名，待主代理回源复核）；en/c/common-knowledge.md:93 语境核；首见 common-knowledge | 2026-12-29 |
 
 ## T
 
@@ -10567,6 +10601,10 @@
 | transfer principle | — | 转移原理 | continuity | “非标准分析中使标准论域的一阶语句在非标准论域中同样成立的原理；库内无键；类型纠偏（原标 person）；首见 :325” | 2026-12-29 |
 | topos theory | — | 拓扑斯理论 | category-theory | 库内 topos 已作“拓扑斯”，加“理论”；黎景辉《Topos 理论》（高教社 2025）与中文文献并行“拓扑斯理论”；首见 category-theory，原文见 en/c/category-theory.md:582 | 2026-12-29 |
 | temporal asymmetry | — | 时间不对称性 | causation-counterfactual | Lewis 因果方向论证核心用语 “temporal asymmetry of causation”；汉语文献并行“时间不对称性”与“时间非对称性”（库内 thermodynamic time asymmetry 作“热力学时间非对称性”），两形未定；检索 2026-12-29 未见权威辞书精确配对；候选误标 person；首见 causation-counterfactual，原文见 en/c/causation-counterfactual.md:58 | 2026-12-29 |
+| temporal illusions | — | 时间错觉 | consciousness-temporal:105 | 心理学与时间哲学通行用语：知觉把时序、时距或持续时间呈现得偏离客观情形；李宝林、黄希庭等〈时距知觉的扭曲：新异刺激效应〉（《心理科学进展》2013, 21(6):1086）以“时间错觉”称之，与库内 illusion＝错觉 相配套；§4.3 标题作 Temporal Illusions and Neuroscience；首见 consciousness-temporal:105 | 2026-12-29 |
+| topological transitivity | — | 拓扑传递性 | chaos | Devaney 混沌定义的第三项：任两非空开集之间终有轨迹互访；核证 2026-12-29（Exa 检索：江、李《Fréchet 空间上连续线性算子的混沌现象》（中国科学：数学 2024）与廖公夫等《映射迭代与混沌动力系统》均作“拓扑传递”，台湾科普文作“拓朴传递性”）；原文 en/c/chaos.md:143-145 定义；首见 chaos | 2026-12-29 |
+| turing’s analysis | — | 图灵分析 | church | “图灵把人类计算者的操作拆为受符号与心智状态约束的基本步骤，为丘奇论题提供独立论证；SEP church-turing §4.3.1 标题即 Turing's analysis，汉语可计算性文献作“图灵的分析”；首见 church.md:46、church-turing.md:125；2026-12-29 检索，未标审定” | 2026-12-29 |
+| trial division | — | 试除法 | computational-complexity | 篇内 1.1 节所刻画的分解算法；核证 2026-12-29（傅育熙《计算复杂性理论》教材体例；袁兰党、高印芝《初等数论教学中的辩证法》（《高等数学研究》2023 年第 1 期）与 Rosen《初等数论及其应用》中译本均作“试除法（Trial Division）”）；en/c/computational-complexity.md:41 语境核；首见 computational-complexity | 2026-12-29 |
 
 ## U
 

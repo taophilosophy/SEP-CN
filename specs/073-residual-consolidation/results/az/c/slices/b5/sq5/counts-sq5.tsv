@@ -1,0 +1,5 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+causal-models	10	10	1	0	0	完成	队列 10 行逐条出口（registered 1／reject_fragment 2／deferred 5／reject_trunc 2）；入册 1；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+common-knowledge	40	40	4	0	0	部分	队列 40 行逐条出口（registered 4／deferred 9／reject_trunc 5／reject_fragment 22）；入册 4；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+computation-physicalsystems	18	18	3	0	0	完成	队列 18 行逐条出口（registered 3／reject_trunc 3／deferred 10／reject_fragment 2）；入册 3；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+computational-complexity	19	19	3	0	0	完成	队列 19 行逐条出口（registered 3／deferred 12／reject_fragment 3／reject_trunc 1）；入册 3；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮

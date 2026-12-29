@@ -2,7 +2,7 @@
 <tbx xmlns="urn:iso:std:iso:30042:ed-2" style="dct" type="TBX-Core" xml:lang="en">
   <tbxHeader>
     <fileDesc><sourceDesc><p>SEP-CN 术语表（zh/shu-yu-biao.md＋baseline/term-concepts.md）</p></sourceDesc></fileDesc>
-    <encodingDesc><p>entries=11153; keys_unique=11153; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
+    <encodingDesc><p>entries=11191; keys_unique=11191; owner_missing=0; basis_missing=0; und_lang=39</p></encodingDesc>
     <descrip type="profile">sep-cn/term</descrip>
     <descrip type="profileVersion">1</descrip>
     <descrip type="sortProfile">v1</descrip>
@@ -10462,6 +10462,22 @@
         <descrip type="firstOccurrence">consciousness-unity</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>取用分离</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-f95c519f47c99f32">
+        <descrip type="key">algorithmic randomness</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">以可计算性与不可压缩性刻画单个结果序列、不诉诸其生成机制的研究进路。</descrip>
+        <descrip type="relatedConcept">关联：Kolmogorov complexity；关联：computably enumerable；关联：martin-löf randomness</descrip>
+        <descrip type="source">以可计算性定义单个序列随机性的数理进路；北京大学哲学系逻辑中心方楠报告（2014）称“算法随机性是近十几年比较热门的一个数理逻辑分支领域”，李熙〈从 AIT 看不完全〉设“3 算法随机性”一节，两源同证；本键跨两文件（主文与附录 B）；首见 chance-randomness.algorithmic-randomness:7</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">A</descrip>
+        <descrip type="order">11167</descrip>
+        <descrip type="firstOccurrence">chance-randomness.algorithmic-randomness:7</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>算法随机性</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-e874662e6d9d34ea">
         <descrip type="key">Babylonian Talmud</descrip>
@@ -29163,6 +29179,70 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>昔勒尼派传承</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-e47cb5dfe64e8920">
+        <descrip type="key">canberra plan</descrip>
+        <descrip type="subjectField">形而上学与认识论.形而上学</descrip>
+        <descrip type="definition">以拉姆齐—卡尔纳普—刘易斯法先由民间理论的因果角色刻画词项、再经经验探究确定其指称的哲学纲领。</descrip>
+        <descrip type="relatedConcept">上位：conceptual analysis；关联：ramsey sentence</descrip>
+        <descrip type="source">刘易斯、杰克逊等以拉姆齐—卡尔纳普—刘易斯法作概念分析的纲领，原文引号内命名；梅剑华《奠基物理主义》（《学术月刊》2017 转载）通篇作“堪培拉计划”，学界通行译形；首见 carnap.md:331</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">11161</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>堪培拉计划</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-95c813e75b0ae449">
+        <descrip type="key">complex name</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">丘奇语义学中与简单名称相对、其指称由内含于自身的结构成分共同确定的表达式类。</descrip>
+        <descrip type="relatedConcept">上位：complex concepts；关联：definite description</descrip>
+        <descrip type="source">“丘奇语义学中与 simple name 对举的指称表达式（限定摹状词与语句皆属之），与库内 complex concepts＝复合概念 平行定名；首见 church.md:401、church.supplementE:41；2026-12-29 检索，未标审定”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">11183</descrip>
+        <descrip type="firstOccurrence">church</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>复合名称</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-adf44efe0df1b208">
+        <descrip type="key">church’s type theory</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">以涵义与指称分层为特征、把函数置于类型层级中的简单类型论系统。</descrip>
+        <descrip type="relatedConcept">上位：simple type theory；关联：Church's theorem</descrip>
+        <descrip type="source">“丘奇以涵义与指称分层为特征的类型论系统；库内已有同名词条 zh/t/type-theory-church.md 题名“丘奇类型论 Church's Type Theory”，zh/SUMMARY.md 亦载；首见 church.md:141、church.supplementD:162”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">11185</descrip>
+        <descrip type="firstOccurrence">church</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>丘奇类型论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ac47473a5ebd0028">
+        <descrip type="key">counterfactual account</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">要求物理状态间的转换支撑反事实关系、并使该关系同构于计算状态间关系的实现说明进路。</descrip>
+        <descrip type="relatedConcept">上位：computational implementation；关联：causal account</descrip>
+        <descrip type="source">篇内 2.2 节所界定（要求物理状态转换支撑反事实关系）；核证 2026-12-29（同页 4.1 节“physical analogue of algorithmic computability”族；汉语哲学文献按库内 semantic/syntactic/causal account＝语义论解释／句法论解释／因果论解释 的“×论解释”族定形作“反事实解释”，数据库无配对辞书条目，待主代理回源复核）；en/c/computation-physicalsystems.md:63 语境核；首见 computation-physicalsystems</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">C</descrip>
+        <descrip type="order">11191</descrip>
+        <descrip type="firstOccurrence">computation-physicalsystems</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>反事实解释</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-f10e8e15b0654346">
         <descrip type="key">d'Alembert's principle</descrip>
         <descrip type="source">学界惯例；力学通行；凭证 2026-11-08</descrip>
@@ -45001,6 +45081,22 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>认识论立场</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-361e01feae593247">
+        <descrip type="key">extended contents</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">混合模型中由瞬时意识活动把握、本身铺展于短暂时段之上的内容。</descrip>
+        <descrip type="relatedConcept">关联：temporal extension；关联：temporal experience；关联：retentional model</descrip>
+        <descrip type="source">Broad 混合模型的术语对：瞬时意识活动所把握、本身铺展于一小段时间之上的内容，与 momentary acts 对举；§6.1 标题 Extended Contents and Momentary Acts；汉语未见定译，取“延展内容”，待主代理回源核；首见 consciousness-temporal.figdesc:33</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">E</descrip>
+        <descrip type="order">11170</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal.figdesc:33</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>延展内容</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-ccf9e2fcf085da39">
         <descrip type="key">Fabianism</descrip>
         <descrip type="source">审定名词库（termonline-all·马克思主义·其他部分·主要思想流派·马克思恩格斯时期，2026-11-18 JWT 直连凭证）</descrip>
@@ -49291,6 +49387,38 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>丧失观</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-d4fc577d862a3af8">
+        <descrip type="key">farmers’ dilemma</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">休谟所举两农户因彼此不信对方会回报帮工而各自拒绝相助、终致两败的序贯博弈。</descrip>
+        <descrip type="relatedConcept">上位：game theory；关联：collective action</descrip>
+        <descrip type="source">篇内 1.3 节休谟例；核证 2026-12-29（巴苏《共识、道德和策略》，《比较》2022 年第 4 期（财新网 2022-09-05 转载）作“休谟（1740）的农夫困境”）；en/c/common-knowledge.md:43 语境核；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">11189</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>农夫困境</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-58c950bbeb872803">
+        <descrip type="key">finite state automaton</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">状态集有限、按输入逐次转移且无辅助存储的抽象计算装置，为图灵机的受限模型。</descrip>
+        <descrip type="relatedConcept">上位：turing machine；关联：computational implementation</descrip>
+        <descrip type="source">篇内 3.2 节 Putnam 论证所用机器模型；核证 2026-12-29（库内已有 finite automaton＝有限自动机；汉语计算机科学教材通行作“有限状态自动机”（Mathμ《整数因子分解》与中文自动机教材同形）；本键为含 state 的全称形，取该通行译形）；en/c/computation-physicalsystems.md:188 语境核；首见 computation-physicalsystems</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">F</descrip>
+        <descrip type="order">11193</descrip>
+        <descrip type="firstOccurrence">computation-physicalsystems</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>有限状态自动机</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-771d127a419f95e7">
         <descrip type="key">Gale-Shapley algorithm</descrip>
         <descrip type="source">学界通行译法（匹配理论通行）；凭证 2026-11-07</descrip>
@@ -52763,6 +52891,38 @@
         <descrip type="firstOccurrence">civic-education</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>良好社会</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-c189c5ef5c07c1d0">
+        <descrip type="key">general syntax</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">《语言的逻辑句法》第四编所勾画的通用句法框架，其术语定义可施于任一语言而不预设该语言的具体范畴。</descrip>
+        <descrip type="relatedConcept">上位：logical syntax；关联：syntactic category</descrip>
+        <descrip type="source">《语言的逻辑句法》第四编标题，指对任何语言的句法术语所作的系统定义；type 误标 person；学界通行译形＋SEP 原文语境核（en/c/carnap.syntax.md:63 引 “General Syntax”）；首见 carnap.md:217</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">11159</descrip>
+        <descrip type="firstOccurrence">carnap</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>一般句法</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-ec1fdd2ccf51e18e">
+        <descrip type="key">goodman’s problem</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">反事实所倚赖的背景事实难以非循环地逐一列举的困难，古德曼 1947 年提出。</descrip>
+        <descrip type="relatedConcept">关联：background facts；关联：counterfactual conditional</descrip>
+        <descrip type="source">反事实前件所依赖的背景事实无法非循环地列举的难题，古德曼 1947 年提出；核证 2026-12-29（Exa 检索：付瑶《论古德曼反事实条件句难题》（2011）、陈晓平《科学定律与反事实条件句》（中山大学学报 2003）均以“难题”称之，故取“古德曼难题”而非直译“问题”）；原文 en/c/counterfactuals.md:146-148 节题与定义核；首见 counterfactuals</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">G</descrip>
+        <descrip type="order">11179</descrip>
+        <descrip type="firstOccurrence">counterfactuals</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>古德曼难题</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-825000433378aefc">
         <descrip type="key">ha-Emunah ha-Ramah</descrip>
@@ -56845,6 +57005,38 @@
         <descrip type="firstOccurrence">consciousness-higher</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>高阶理论</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-59e15c96704f0ff1">
+        <descrip type="key">human non-human chimeras</descrip>
+        <descrip type="subjectField">价值理论.应用伦理学</descrip>
+        <descrip type="definition">由人类多能干细胞或其分化产物引入非人动物、从而兼具两类细胞来源的个体。</descrip>
+        <descrip type="relatedConcept">上位：chimera(生物医学语境)；关联：chimeric research</descrip>
+        <descrip type="source">本词条正题名（Human/Non-Human Chimeras），指把人类多能干细胞或其分化产物引入非人动物而形成的个体；译名与 zh/c/chimeras.md:1 标题及 zh/shu-yu-biao.md:1337 记载的 SUMMARY 定名“人类/非人类嵌合体”一致，键形为归一后的无斜线形；原文 en/c/chimeras.md:1、7、15 语境核；首见 chimeras</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">H</descrip>
+        <descrip type="order">11176</descrip>
+        <descrip type="firstOccurrence">chimeras</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>人类与非人类嵌合体</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-5f1bd7fd84f642a8">
+        <descrip type="key">hierarchy theorems</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">断言时间或空间界增大到足够程度即可判定更多问题的定理族，含时间与空间两支。</descrip>
+        <descrip type="relatedConcept">上位：complexity theory；关联：complexity class</descrip>
+        <descrip type="source">篇内 3.2 节 Theorem 3.1 所载；核证 2026-12-29（傅育熙《计算复杂性理论》目录作“时间谱系定理”“电路谱系定理”，雅君《计算复杂性》讲义作“层次定理”；取与库内 polynomial hierarchy＝多项式层级 相呼应的“谱系定理”，并记异形“层次定理”待主代理择一）；候选池误标 person（类型纠偏）；en/c/computational-complexity.md:103 语境核；首见 computational-complexity</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">H</descrip>
+        <descrip type="order">11195</descrip>
+        <descrip type="firstOccurrence">computational-complexity</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>谱系定理</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-8c1ec4936228067e">
         <descrip type="key">I and Thou</descrip>
@@ -64122,6 +64314,38 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>廉政体系</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-5c9883a3cc932b5c">
+        <descrip type="key">interventionist semantics</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">以对变量施加干预使前件成真、再看后件是否随之成立来判定反事实真值的语义学。</descrip>
+        <descrip type="relatedConcept">上位：interventionist account；关联：causal modeling</descrip>
+        <descrip type="source">以干预使前件为真后后件是否成立来定义反事实真值的语义学，见原文 6.3 节题与加粗定义；核证 2026-12-29（联网检索未获汉语术语表配对条目，据库内 interventionist account＝干预主义说明与 causal modeling＝因果建模 同族定形，存疑）；原文 en/c/counterfactuals.md:561-573；首见 counterfactuals</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">11180</descrip>
+        <descrip type="firstOccurrence">counterfactuals</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>干预主义语义学</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fb7e973283095718">
+        <descrip type="key">informal meta-language</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">用以谈论并建立形式对象语言的日常语言层次，不预设自身已形式化。</descrip>
+        <descrip type="relatedConcept">上位：metalanguage；关联：object language</descrip>
+        <descrip type="source">“丘奇逻辑方法中用以建立形式对象语言的日常语言层次，与库内 metalanguage＝元语言、object language＝对象语言 配套；汉语逻辑文献多作“非形式元语言”；首见 church.md:153、:161；2026-12-29 检索，未标审定”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">I</descrip>
+        <descrip type="order">11184</descrip>
+        <descrip type="firstOccurrence">church</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>非形式元语言</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-b339d242b33a40f7">
         <descrip type="key">jabr</descrip>
         <descrip type="source">译名裁定（本条作者英译 predeterminism；伊斯兰教义学语境与“决定论”相区分）；2026-11-14 联网复核保留（教义学通行做法为音译“贾卜里耶”加注意译，前定/宿命论派义见《中国伊斯兰百科全书》、吴云贵《伊斯兰教义学》概念对举）</descrip>
@@ -67492,6 +67716,22 @@
         <descrip type="firstOccurrence">causal-explanation-science</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>凯瑞梯克说明</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9893e3efe6b32d77">
+        <descrip type="key">knowledge operator</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">认知逻辑中把命题映为“某主体知道该命题”之新命题的一元模态词，常记作 K 下标 i。</descrip>
+        <descrip type="relatedConcept">上位：epistemic logic；关联：common knowledge</descrip>
+        <descrip type="source">篇内 2.1 节对 K_i 的刻画；核证 2026-12-29（王景周、崔建英《基于动态认知逻辑的编辑言语策略》，《出版科学》2019 年第 4 期：“K 和 C 分别是认知逻辑中的‘知道算子’和‘公共知识算子’”；王轶《汉语“知道”的逻辑刻画》2015 同用“知道算子”）；en/c/common-knowledge.md:105 语境核；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">K</descrip>
+        <descrip type="order">11187</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>知道算子</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-feecde2b06f27ace">
         <descrip type="key">La Dioptrique</descrip>
@@ -72305,6 +72545,22 @@
         <descrip type="firstOccurrence">closure-epistemic</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>彩票式命题</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8e3c7a53f87da380">
+        <descrip type="key">logical omniscience</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">认知逻辑系统所刻画的主体知道其全部知识之逻辑后承、乃至该系统全部定理的理想化属性。</descrip>
+        <descrip type="relatedConcept">上位：epistemic logic；关联：bounded rationality</descrip>
+        <descrip type="source">篇内 5 节所论问题（认知逻辑系统刻画的主体知道全部逻辑后承）；核证 2026-12-29（陈晓华《认知逻辑研究述评》（《哲学动态》2008 年第 8 期）与黄玉兰、陈晓华《认知封闭原则与逻辑全能问题》（2014）均用“逻辑全能”；陈波《KK 原则和强知识概念》作“逻辑万能”，取前者）；en/c/computational-complexity.md:691 语境核；首见 computational-complexity</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">L</descrip>
+        <descrip type="order">11196</descrip>
+        <descrip type="firstOccurrence">computational-complexity</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>逻辑全能</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-d8a2743a13184ddb">
         <descrip type="key">M-belief</descrip>
@@ -81752,6 +82008,22 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>道德反应责任</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-094a36d2520eb442">
+        <descrip type="key">martin-lof-chaitin thesis</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">断言由有效检验与无前束压缩分别定义的序列类实为一类、任一定义皆把握直觉随机概念的论题。</descrip>
+        <descrip type="relatedConcept">关联：martin-löf randomness；关联：prefix-free kolmogorov complexity；关联：Church's thesis</descrip>
+        <descrip type="source">Delahaye 1993 提出的具名论题：马丁-洛夫随机性与无前束柯尔莫哥洛夫随机性重合、共同把握直觉随机概念；汉译“柴廷”承杨睿之《可计算性理论》讲义（复旦大学哲学学院 2024，作“柴廷数”），亦见“蔡廷”异形（zh.wikipedia），2026-12-29 检索，未标审定；队列键为去变音符形，源文实见 chance-randomness:262</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">M</descrip>
+        <descrip type="order">11165</descrip>
+        <descrip type="firstOccurrence">chance-randomness:262</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>马丁-洛夫-柴廷论题</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-c90617e0181f55b2">
         <descrip type="key">nabīdh</descrip>
         <descrip type="source">学界惯例（教法案例术语）</descrip>
@@ -86333,6 +86605,22 @@
         <descrip type="firstOccurrence">consciousness-neuroscience</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>无报告范式</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-76e833c1c5ddfd06">
+        <descrip type="key">negation commutativity</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">反事实算子与否定可互换而真值保持不变的推理原理。</descrip>
+        <descrip type="relatedConcept">关联：conditional excluded middle；关联：counterfactual conditional</descrip>
+        <descrip type="source">反事实算子与否定可互换而真值不变的原理，¬(A&gt;C) 等价于 (A&gt;¬C)；原文 en/c/counterfactuals.debates.md:114-115（加粗原则名）与 158 语境核；核证 2026-12-29（联网检索未见汉语逻辑文献对该原则的固定译名，按交换律既有词形定形，存疑）；首见 counterfactuals</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">N</descrip>
+        <descrip type="order">11181</descrip>
+        <descrip type="firstOccurrence">counterfactuals</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>否定交换律</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-f9a42efce38899ca">
         <descrip type="key">obex gratiae</descrip>
@@ -101783,6 +102071,86 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>知觉主体</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-46e308eef81818cd">
+        <descrip type="key">product randomness</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">归属于整条结果序列自身的有序与无序程度、而不问其如何被生成的性质。</descrip>
+        <descrip type="relatedConcept">关联：random sequence；关联：chance process</descrip>
+        <descrip type="source">Eagle 用以指附着于整条结果序列而非生成过程的随机性，与 process randomness 对举；原文以斜体标举（chance-randomness:80 作 *product randomness*）；汉语未见定译，取 product＝产物 直译，2026-12-29 检索未获中文对口，待主代理回源核；首见 chance-randomness:80</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">11164</descrip>
+        <descrip type="firstOccurrence">chance-randomness:80</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>产物随机性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a7dd2df70880160e">
+        <descrip type="key">process randomness</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.数学哲学</descrip>
+        <descrip type="definition">归属于产生结果的那个生成活动本身、并以该活动确实带有客观机遇为标志的性质。</descrip>
+        <descrip type="relatedConcept">关联：chance process；关联：objective chance；关联：random sequence</descrip>
+        <descrip type="source">指由真正带有客观机遇的生成过程所携带的随机性，与产物一侧对举；§6.2 标题为 Process Randomness: Epistemic Theories；汉语未见定译，取 process＝过程 直译，待主代理回源核；首见 chance-randomness:78</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">11166</descrip>
+        <descrip type="firstOccurrence">chance-randomness:78</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>过程随机性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-acded9fa0e809960">
+        <descrip type="key">period doubling</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">系统随参数变动而周期逐级加倍、终至非周期混沌的分岔路径，逻辑斯谛映射为其典型。</descrip>
+        <descrip type="relatedConcept">关联：logistic map；关联：chaotic system</descrip>
+        <descrip type="source">周期随参数沿 2 的幂次逐级加倍、通向混沌的典型分岔路径；核证 2026-12-29（Exa 检索：王运祥等《频率扫描法研究倍周期分岔与混沌现象》（物理学报）与北师大《离散混沌电路实验》均作“倍周期分岔”）；原文 en/c/chaos.md:241、302 与 chaos.quantum-chaos.md:111 语境核；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">11175</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>倍周期分岔</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-69ca4198664f09eb">
+        <descrip type="key">premise set</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">前提语义学中与前件相容、由语境补充并共同蕴含后件的那组命题。</descrip>
+        <descrip type="relatedConcept">关联：background facts；关联：counterfactual conditional</descrip>
+        <descrip type="source">前提语义学中与前件相容、由语境提供并用以共同蕴含后件的那组命题；原文 en/c/counterfactuals.md:527-531 与 6.3 语境核；核证 2026-12-29（Exa 检索：邓敦民〈假设性思考与解释关系〉（欧美研究 2018）用“前提语意学”译 premise semantics，未见“前提集”的辞书配对条目，按该族定形并存疑）；首见 counterfactuals</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">11178</descrip>
+        <descrip type="firstOccurrence">counterfactuals</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>前提集</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9a1aba4b6fbf3f18">
+        <descrip type="key">physically computable</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">可由符合可读输入输出、过程独立规则等可用性约束的物理过程求出其值的函数类。</descrip>
+        <descrip type="relatedConcept">上位：computable function；关联：Church-Turing thesis</descrip>
+        <descrip type="source">篇内 4 节标题与 2.1 节“physically computable functions”之用；核证 2026-12-29（库内物理计算＝physical computation、可计算函数＝computable function 同族组合，原文 11、322 行“functions that are physically computable”直译）；en/c/computation-physicalsystems.md:11 语境核；首见 computation-physicalsystems</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">P</descrip>
+        <descrip type="order">11192</descrip>
+        <descrip type="firstOccurrence">computation-physicalsystems</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>物理可计算</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-6ab0082b83b4afe4">
         <descrip type="key">qadariyya</descrip>
         <descrip type="source">译名裁定（早期凯拉姆派别名，与前定论 jabr 对举；本条作者语境）；2026-11-14 联网复核保留（通行做法为音译“盖德里耶”加注意译，“自由意志论”派义在列，与 jabr 前定论成对举，参见《中国伊斯兰百科全书》）</descrip>
@@ -103024,6 +103392,38 @@
         <descrip type="firstOccurrence">chinese-change</descrip>
         <langSec xml:lang="zh-Hant"><termSec><term>謙</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>谦</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-da03c9dbc237a07b">
+        <descrip type="key">quality classes</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">准分析第二梯级所得、由相似圈截取而成的极大类，用以逻辑重构点状的现象品质。</descrip>
+        <descrip type="relatedConcept">上位：constitution system；关联：similarity circles</descrip>
+        <descrip type="source">《世界的逻辑构造》准分析第二梯级：由相似圈截取、逻辑重构点状现象性质所得的极大类，与相似圈、官觉类构成构造梯级；陈启伟译本第 81、112 节作“性质类”（商务印书馆 2022，目录经百度百科转录核）；首见 carnap.aufbau.md:80</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">Q</descrip>
+        <descrip type="order">11162</descrip>
+        <descrip type="firstOccurrence">carnap.aufbau</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>性质类</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-64d9dd2b14794d3a">
+        <descrip type="key">quantum chaos conjecture</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">若半经典量子系统的经典极限强混沌，其能谱短程关联应服从无自由参数系综的普适涨落律。</descrip>
+        <descrip type="relatedConcept">关联：quantum chaos；关联：quantum chaology</descrip>
+        <descrip type="source">原文 en/c/chaos.quantum-chaos.md:59-63 黑体命名的猜想：强混沌半经典量子系统的能谱短程关联服从无自由参数随机矩阵系综的普适涨落律；核证 2026-12-29（Exa 检索：汉语物理文献多以 Bohigas-Giannoni-Schmit 猜想／BGS 猜想 称之，未见“量子混沌猜想”的固定辞书条目），本键按原文黑体名直译定形，存疑待核；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">Q</descrip>
+        <descrip type="order">11173</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>量子混沌猜想</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-445a84b2b72b09b1">
         <descrip type="key">Rabbanites</descrip>
@@ -109111,6 +109511,38 @@
         <descrip type="firstOccurrence">consciousness-unity</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>表征统一性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-c931b6619aa91dda">
+        <descrip type="key">random matrices</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">矩阵元按给定概率分布取值的大方阵；其系综本征值的统计被用作量子系统能谱涨落的普适模型。</descrip>
+        <descrip type="relatedConcept">关联：quantum chaos；关联：quantum chaology</descrip>
+        <descrip type="source">量子混沌猜想以随机矩阵系综的普适涨落刻画能谱统计，故本键为物理数学通行术语；核证 2026-12-29（Exa 检索：肖长明、罗久里〈广义谐振子模型与 NNS 分布〉（中国科学 B 辑 1998）、陆希成等〈3 维微波腔体本征频率的统计分析〉（强激光与粒子束 2011）均作“随机矩阵”“随机矩阵理论”）；原文 en/c/chaos.quantum-chaos.md:63、65、71 语境核；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">11172</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>随机矩阵</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-daccb737813370dc">
+        <descrip type="key">rationalizable strategy</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">在共同知识仅为博弈结构与众行动者贝叶斯理性时，行动者可择而不违背该共同知识的纯策略。</descrip>
+        <descrip type="relatedConcept">上位：solution concept；关联：Nash equilibrium</descrip>
+        <descrip type="source">篇内 3.3 节 Definition 3.3 所界定；核证 2026-12-29（黄嘉平《博弈论与信息经济学》课件（深圳大学 2023）作“可理性化策略（rationalizable strategies）”，刘岩《非合作博弈基础》讲义作“可理性化”）；en/c/common-knowledge.md:470 语境核；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">R</descrip>
+        <descrip type="order">11188</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>可理性化策略</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-80a0c5c8bd96dfcf">
         <descrip type="key">sa-viṣayaka</descrip>
@@ -124485,6 +124917,118 @@
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>斯坎伦式契约论</term></termSec></langSec>
       </conceptEntry>
+      <conceptEntry id="t-b455d08b830607fa">
+        <descrip type="key">sense class</descrip>
+        <descrip type="subjectField">西方哲学史.现代哲学</descrip>
+        <descrip type="definition">构造系统中经相似性的传递闭包由性质类归并而成的等价类，用以重构视觉、听觉等各感觉样式。</descrip>
+        <descrip type="relatedConcept">上位：constitution system；关联：similarity circles</descrip>
+        <descrip type="source">《世界的逻辑构造》构造梯级中由性质类经相似性传递闭包所得的各感觉样式等价类（视觉／听觉等）；陈启伟译本第 85、115 节作“官觉类”（百度百科转录该译本目录核，商务印书馆 2022）；sein 原文作 Sinnesklassen；首见 carnap.aufbau.md:80</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11160</descrip>
+        <descrip type="firstOccurrence">carnap.aufbau</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>官觉类</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-9d75e6437c3430ad">
+        <descrip type="key">superseding cause</descrip>
+        <descrip type="subjectField">价值理论.法哲学</descrip>
+        <descrip type="definition">介入于先前行为与损害之间、其出现使该先前行为人不再就该损害负责的独立致害事件。</descrip>
+        <descrip type="relatedConcept">关联：proximate cause；关联：causal relation</descrip>
+        <descrip type="source">普通法因果关系用语：介入于被告行为与损害之间、因不可预见而使先前行为人不再就该损害负责的独立原因；王军〈侵权法上的因果关系〉讲稿以“替代的原因”对译 superseding cause 并引《第二次侵权法重述》第440条，中国侵权责任法研究作“替代原因”，取“替代原因”；两译形并存，2026-12-29 检索，未标审定；首见 causation-law:71</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11163</descrip>
+        <descrip type="firstOccurrence">causation-law:71</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>替代原因</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-168c015750a7b305">
+        <descrip type="key">sensorial present</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">把刺激表征为同时、仅具取用意识地位的那一小段当下。</descrip>
+        <descrip type="relatedConcept">关联：specious present；关联：access consciousness；关联：temporal consciousness</descrip>
+        <descrip type="source">Montemayor 提出的技术用语，指把刺激呈现为同时、仅具取用意识地位的那段当下，与 phenomenal present 对举；汉语未见定译，取 sensorial＝感官 直译，待主代理回源核；首见 consciousness-temporal:553</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11168</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal:553</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>感官现在</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-7d3d3c1167446404">
+        <descrip type="key">strong centering</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">世界排序的一项约束：任何世界都比其他世界更接近自身，由此可推出肯定前件与合取条件化。</descrip>
+        <descrip type="relatedConcept">上位：centering principles；关联：similarity ordering；关联：counterfactual conditional</descrip>
+        <descrip type="source">刘易斯／斯托尔纳克语义学使现实世界成为自身唯一最近世界的相似性约束，与弱居中相对，可推出合取条件化与肯定前件；原文 en/c/causation-mani.md:81 指出干预主义反事实不满足它，counterfactuals.debates:40 有定义；汉语逻辑学界未见解书配对名，据库内 centering principles＝居中原则 与 strong／weak 对举定形，存疑待核；首见 causation-mani</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11171</descrip>
+        <descrip type="firstOccurrence">causation-mani</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>强居中</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-a4a1a1e9573eadae">
+        <descrip type="key">status-enhancing research</descrip>
+        <descrip type="subjectField">价值理论.应用伦理学</descrip>
+        <descrip type="definition">把受试动物道德地位提升到正常成年人层级、因而触发相应义务冲突的实验研究。</descrip>
+        <descrip type="relatedConcept">上位：moral status framework；关联：full moral status</descrip>
+        <descrip type="source">原文自设范畴：把受试者道德地位由较低层级升至正常成年人之位的实验研究；汉语生命伦理学未见解书配对名，按 status enhancement（地位提升）加 research 构成定形，存疑；原文 en/c/chimeras.md:177、189、201 语境核；首见 chimeras</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11177</descrip>
+        <descrip type="firstOccurrence">chimeras</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>地位提升研究</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-8e14019b6420f092">
+        <descrip type="key">soft interventions</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.一般科学哲学</descrip>
+        <descrip type="definition">篇内所指不切断指向变量的箭头、仅改动该变量与原因之条件分布的一类实验操作，与硬干预相对。</descrip>
+        <descrip type="relatedConcept">上位：intervention variable；关联：causal modeling</descrip>
+        <descrip type="source">篇内 4.9 节界定的干预类型（影响变量取值而不切断指向该变量的箭头）；核证 2026-12-29（胡怀亮《干预的硬度：以伍德沃德和埃伯哈特的理论为范例》2022 年第 6 期摘要作“软干预理论”）；en/c/causal-models.md:628 语境核；首见 causal-models</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11186</descrip>
+        <descrip type="firstOccurrence">causal-models</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>软干预</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-fa56f5f1039424cb">
+        <descrip type="key">strict equilibrium</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">在给定信念系统下恰有一个纯策略组合满足各行动者期望效用最大化的均衡，据以可确定预测其行动。</descrip>
+        <descrip type="relatedConcept">上位：solution concept；关联：correlated equilibrium</descrip>
+        <descrip type="source">篇内 3.3 节 Definition 3.5 所界定（给定信念系统下恰有一个纯策略组合满足最优反应）；近证 2026-12-29（谢识予《经济博弈论》课件以“严格纳什均衡”对 strict Nash equilibrium；本键无 Nash 限定，取同族“严格”定名，待主代理回源复核）；en/c/common-knowledge.md:93 语境核；首见 common-knowledge</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">S</descrip>
+        <descrip type="order">11190</descrip>
+        <descrip type="firstOccurrence">common-knowledge</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>严格均衡</term></termSec></langSec>
+      </conceptEntry>
       <conceptEntry id="t-4144ef28abea628b">
         <descrip type="key">t-norm</descrip>
         <descrip type="source">triangular norm 通行译法；凭证 2026-11-09</descrip>
@@ -132197,6 +132741,70 @@
         <descrip type="firstOccurrence">causation-counterfactual</descrip>
         <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
         <langSec xml:lang="zh-Hans"><termSec><term>时间不对称性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-df2412b10ef4d015">
+        <descrip type="key">temporal illusions</descrip>
+        <descrip type="subjectField">形而上学与认识论.心灵哲学</descrip>
+        <descrip type="definition">知觉把事件的先后、间隔或持续长度呈现得偏离客观时间关系的现象。</descrip>
+        <descrip type="relatedConcept">关联：temporal experience；关联：illusion；关联：temporal consciousness</descrip>
+        <descrip type="source">心理学与时间哲学通行用语：知觉把时序、时距或持续时间呈现得偏离客观情形；李宝林、黄希庭等〈时距知觉的扭曲：新异刺激效应〉（《心理科学进展》2013, 21(6):1086）以“时间错觉”称之，与库内 illusion＝错觉 相配套；§4.3 标题作 Temporal Illusions and Neuroscience；首见 consciousness-temporal:105</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">11169</descrip>
+        <descrip type="firstOccurrence">consciousness-temporal:105</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>时间错觉</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-68dd60463e41f97f">
+        <descrip type="key">topological transitivity</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.物理科学哲学</descrip>
+        <descrip type="definition">自任一非空开集出发的轨道终将进入另一任意非空开集的动力学性质，为德瓦尼混沌定义的组成条件。</descrip>
+        <descrip type="relatedConcept">关联：chaotic system；关联：dynamical system</descrip>
+        <descrip type="source">Devaney 混沌定义的第三项：任两非空开集之间终有轨迹互访；核证 2026-12-29（Exa 检索：江、李《Fréchet 空间上连续线性算子的混沌现象》（中国科学：数学 2024）与廖公夫等《映射迭代与混沌动力系统》均作“拓扑传递”，台湾科普文作“拓朴传递性”）；原文 en/c/chaos.md:143-145 定义；首见 chaos</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">11174</descrip>
+        <descrip type="firstOccurrence">chaos</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>拓扑传递性</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-c24272b7cfe43817">
+        <descrip type="key">turing’s analysis</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.逻辑学与逻辑哲学</descrip>
+        <descrip type="definition">图灵把人类计算者的实际演算拆解为受符号与心智状态约束的基本步骤，用以论证可计算性的范围。</descrip>
+        <descrip type="relatedConcept">上位：Church's thesis；关联：effective procedure</descrip>
+        <descrip type="source">“图灵把人类计算者的操作拆为受符号与心智状态约束的基本步骤，为丘奇论题提供独立论证；SEP church-turing §4.3.1 标题即 Turing's analysis，汉语可计算性文献作“图灵的分析”；首见 church.md:46、church-turing.md:125；2026-12-29 检索，未标审定”</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">11182</descrip>
+        <descrip type="firstOccurrence">church</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>图灵分析</term></termSec></langSec>
+      </conceptEntry>
+      <conceptEntry id="t-e668582b7326d29f">
+        <descrip type="key">trial division</descrip>
+        <descrip type="subjectField">科学、逻辑与数学.计算与信息哲学</descrip>
+        <descrip type="definition">依次用小于目标数的各整数试除、记录已得因子以求整数素因子分解的朴素算法。</descrip>
+        <descrip type="relatedConcept">上位：algorithm；关联：factorization</descrip>
+        <descrip type="source">篇内 1.1 节所刻画的分解算法；核证 2026-12-29（傅育熙《计算复杂性理论》教材体例；袁兰党、高印芝《初等数论教学中的辩证法》（《高等数学研究》2023 年第 1 期）与 Rosen《初等数论及其应用》中译本均作“试除法（Trial Division）”）；en/c/computational-complexity.md:41 语境核；首见 computational-complexity</descrip>
+        <descrip type="status">current</descrip>
+        <descrip type="date">2026-12-29</descrip>
+        <descrip type="owner">术语员</descrip>
+        <descrip type="view">shu-yu</descrip>
+        <descrip type="section">T</descrip>
+        <descrip type="order">11194</descrip>
+        <descrip type="firstOccurrence">computational-complexity</descrip>
+        <langSec xml:lang="en"><termSec><term>—</term></termSec></langSec>
+        <langSec xml:lang="zh-Hans"><termSec><term>试除法</term></termSec></langSec>
       </conceptEntry>
       <conceptEntry id="t-59feaa880a8f8f40">
         <descrip type="key">U.S. Coast Survey</descrip>

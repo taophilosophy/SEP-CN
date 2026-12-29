@@ -1,0 +1,5 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+church	40	40	4	0	0	完成	队列 40 行逐条出口（deferred 20／reject_fragment 6／merge_request 7／registered 4／person_line 1／reject_trunc 2）；入册 4；deferred 列＝未入队余量 0；b5 切片本片队列已裁尽；church 前 40 行由切片交件、余 48 行（collins／color／consciousness-intentionality）由主代理直裁
+collins	10	10	0	0	0	完成	队列 10 行逐条出口（work_line 4／reject_trunc 1／person_line 2／reject_fragment 3）；入册 0；deferred 列＝未入队余量 0；b5 切片本片队列已裁尽；church 前 40 行由切片交件、余 48 行（collins／color／consciousness-intentionality）由主代理直裁
+color	20	20	0	0	0	完成	队列 20 行逐条出口（deferred 8／reject_fragment 10／reject_trunc 2）；入册 0；deferred 列＝未入队余量 0；b5 切片本片队列已裁尽；church 前 40 行由切片交件、余 48 行（collins／color／consciousness-intentionality）由主代理直裁
+consciousness-intentionality	18	18	0	0	0	完成	队列 18 行逐条出口（deferred 4／reject_fragment 14）；入册 0；deferred 列＝未入队余量 0；b5 切片本片队列已裁尽；church 前 40 行由切片交件、余 48 行（collins／color／consciousness-intentionality）由主代理直裁

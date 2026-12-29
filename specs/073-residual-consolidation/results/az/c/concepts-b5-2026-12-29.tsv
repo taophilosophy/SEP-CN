@@ -1,0 +1,39 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor	slice
+general syntax	《语言的逻辑句法》第四编所勾画的通用句法框架，其术语定义可施于任一语言而不预设该语言的具体范畴。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical syntax；关联：syntactic category	D1	carnap	sq1
+sense class	构造系统中经相似性的传递闭包由性质类归并而成的等价类，用以重构视觉、听觉等各感觉样式。	西方哲学史.现代哲学	上位：constitution system；关联：similarity circles	D1	carnap.aufbau	sq1
+canberra plan	以拉姆齐—卡尔纳普—刘易斯法先由民间理论的因果角色刻画词项、再经经验探究确定其指称的哲学纲领。	形而上学与认识论.形而上学	上位：conceptual analysis；关联：ramsey sentence	D1	carnap	sq1
+quality classes	准分析第二梯级所得、由相似圈截取而成的极大类，用以逻辑重构点状的现象品质。	西方哲学史.现代哲学	上位：constitution system；关联：similarity circles	D1	carnap.aufbau	sq1
+superseding cause	介入于先前行为与损害之间、其出现使该先前行为人不再就该损害负责的独立致害事件。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D2	causation-law:71	sq2
+product randomness	归属于整条结果序列自身的有序与无序程度、而不问其如何被生成的性质。	科学、逻辑与数学.数学哲学	关联：random sequence；关联：chance process	D2	chance-randomness:80	sq2
+martin-lof-chaitin thesis	断言由有效检验与无前束压缩分别定义的序列类实为一类、任一定义皆把握直觉随机概念的论题。	科学、逻辑与数学.数学哲学	关联：martin-löf randomness；关联：prefix-free kolmogorov complexity；关联：Church's thesis	D2	chance-randomness:262	sq2
+process randomness	归属于产生结果的那个生成活动本身、并以该活动确实带有客观机遇为标志的性质。	科学、逻辑与数学.数学哲学	关联：chance process；关联：objective chance；关联：random sequence	D2	chance-randomness:78	sq2
+algorithmic randomness	以可计算性与不可压缩性刻画单个结果序列、不诉诸其生成机制的研究进路。	科学、逻辑与数学.数学哲学	关联：Kolmogorov complexity；关联：computably enumerable；关联：martin-löf randomness	D1	chance-randomness.algorithmic-randomness:7	sq2
+sensorial present	把刺激表征为同时、仅具取用意识地位的那一小段当下。	形而上学与认识论.心灵哲学	关联：specious present；关联：access consciousness；关联：temporal consciousness	D2	consciousness-temporal:553	sq2
+temporal illusions	知觉把事件的先后、间隔或持续长度呈现得偏离客观时间关系的现象。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：illusion；关联：temporal consciousness	D1	consciousness-temporal:105	sq2
+extended contents	混合模型中由瞬时意识活动把握、本身铺展于短暂时段之上的内容。	形而上学与认识论.心灵哲学	关联：temporal extension；关联：temporal experience；关联：retentional model	D2	consciousness-temporal.figdesc:33	sq2
+strong centering	世界排序的一项约束：任何世界都比其他世界更接近自身，由此可推出肯定前件与合取条件化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：centering principles；关联：similarity ordering；关联：counterfactual conditional	D2	causation-mani	sq3
+random matrices	矩阵元按给定概率分布取值的大方阵；其系综本征值的统计被用作量子系统能谱涨落的普适模型。	科学、逻辑与数学.物理科学哲学	关联：quantum chaos；关联：quantum chaology	D1	chaos	sq3
+quantum chaos conjecture	若半经典量子系统的经典极限强混沌，其能谱短程关联应服从无自由参数系综的普适涨落律。	科学、逻辑与数学.物理科学哲学	关联：quantum chaos；关联：quantum chaology	D1	chaos	sq3
+topological transitivity	自任一非空开集出发的轨道终将进入另一任意非空开集的动力学性质，为德瓦尼混沌定义的组成条件。	科学、逻辑与数学.物理科学哲学	关联：chaotic system；关联：dynamical system	D1	chaos	sq3
+period doubling	系统随参数变动而周期逐级加倍、终至非周期混沌的分岔路径，逻辑斯谛映射为其典型。	科学、逻辑与数学.物理科学哲学	关联：logistic map；关联：chaotic system	D1	chaos	sq3
+human non-human chimeras	由人类多能干细胞或其分化产物引入非人动物、从而兼具两类细胞来源的个体。	价值理论.应用伦理学	上位：chimera(生物医学语境)；关联：chimeric research	D1	chimeras	sq3
+status-enhancing research	把受试动物道德地位提升到正常成年人层级、因而触发相应义务冲突的实验研究。	价值理论.应用伦理学	上位：moral status framework；关联：full moral status	D2	chimeras	sq3
+premise set	前提语义学中与前件相容、由语境补充并共同蕴含后件的那组命题。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：background facts；关联：counterfactual conditional	D2	counterfactuals	sq3
+goodman’s problem	反事实所倚赖的背景事实难以非循环地逐一列举的困难，古德曼 1947 年提出。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：background facts；关联：counterfactual conditional	D1	counterfactuals	sq3
+interventionist semantics	以对变量施加干预使前件成真、再看后件是否随之成立来判定反事实真值的语义学。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：interventionist account；关联：causal modeling	D2	counterfactuals	sq3
+negation commutativity	反事实算子与否定可互换而真值保持不变的推理原理。	科学、逻辑与数学.逻辑学与逻辑哲学	关联：conditional excluded middle；关联：counterfactual conditional	D1	counterfactuals	sq3
+turing’s analysis	图灵把人类计算者的实际演算拆解为受符号与心智状态约束的基本步骤，用以论证可计算性的范围。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Church's thesis；关联：effective procedure	D1	church	sq4
+complex name	丘奇语义学中与简单名称相对、其指称由内含于自身的结构成分共同确定的表达式类。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：complex concepts；关联：definite description	D1	church	sq4
+informal meta-language	用以谈论并建立形式对象语言的日常语言层次，不预设自身已形式化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：metalanguage；关联：object language	D1	church	sq4
+church’s type theory	以涵义与指称分层为特征、把函数置于类型层级中的简单类型论系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：simple type theory；关联：Church's theorem	D1	church	sq4
+soft interventions	篇内所指不切断指向变量的箭头、仅改动该变量与原因之条件分布的一类实验操作，与硬干预相对。	科学、逻辑与数学.一般科学哲学	上位：intervention variable；关联：causal modeling	D2	causal-models	sq5
+knowledge operator	认知逻辑中把命题映为“某主体知道该命题”之新命题的一元模态词，常记作 K 下标 i。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：epistemic logic；关联：common knowledge	D1	common-knowledge	sq5
+rationalizable strategy	在共同知识仅为博弈结构与众行动者贝叶斯理性时，行动者可择而不违背该共同知识的纯策略。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：solution concept；关联：Nash equilibrium	D1	common-knowledge	sq5
+farmers’ dilemma	休谟所举两农户因彼此不信对方会回报帮工而各自拒绝相助、终致两败的序贯博弈。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：game theory；关联：collective action	D1	common-knowledge	sq5
+strict equilibrium	在给定信念系统下恰有一个纯策略组合满足各行动者期望效用最大化的均衡，据以可确定预测其行动。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：solution concept；关联：correlated equilibrium	D1	common-knowledge	sq5
+counterfactual account	要求物理状态间的转换支撑反事实关系、并使该关系同构于计算状态间关系的实现说明进路。	科学、逻辑与数学.计算与信息哲学	上位：computational implementation；关联：causal account	D2	computation-physicalsystems	sq5
+physically computable	可由符合可读输入输出、过程独立规则等可用性约束的物理过程求出其值的函数类。	科学、逻辑与数学.计算与信息哲学	上位：computable function；关联：Church-Turing thesis	D2	computation-physicalsystems	sq5
+finite state automaton	状态集有限、按输入逐次转移且无辅助存储的抽象计算装置，为图灵机的受限模型。	科学、逻辑与数学.计算与信息哲学	上位：turing machine；关联：computational implementation	D1	computation-physicalsystems	sq5
+trial division	依次用小于目标数的各整数试除、记录已得因子以求整数素因子分解的朴素算法。	科学、逻辑与数学.计算与信息哲学	上位：algorithm；关联：factorization	D1	computational-complexity	sq5
+hierarchy theorems	断言时间或空间界增大到足够程度即可判定更多问题的定理族，含时间与空间两支。	科学、逻辑与数学.计算与信息哲学	上位：complexity theory；关联：complexity class	D1	computational-complexity	sq5
+logical omniscience	认知逻辑系统所刻画的主体知道其全部知识之逻辑后承、乃至该系统全部定理的理想化属性。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：epistemic logic；关联：bounded rationality	D1	computational-complexity	sq5

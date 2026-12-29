@@ -1,0 +1,9 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+superseding cause	介入于先行为与损害之间、其出现使该先行为人不再就该损害负责的独立致害事件。	价值理论.法哲学	关联：proximate cause；关联：causal relation	D2	causation-law:71
+product randomness	归属于整条结果序列自身的有序与无序程度、而不问其如何被生成的性质。	科学、逻辑与数学.数学哲学	关联：random sequence；关联：chance process	D2	chance-randomness:80
+process randomness	归属于产生结果的那个生成活动本身、并以该活动确实带有客观机遇为标志的性质。	科学、逻辑与数学.数学哲学	关联：chance process；关联：objective chance；关联：random sequence	D2	chance-randomness:78
+algorithmic randomness	以可计算性与不可压缩性刻画单个结果序列、不诉诸其生成机制的研究进路。	科学、逻辑与数学.数学哲学	关联：Kolmogorov complexity；关联：computably enumerable；关联：martin-löf randomness	D1	chance-randomness.algorithmic-randomness:7
+martin-lof-chaitin thesis	断言由有效检验与无前束压缩分别定义的序列类实为一类、任一定义皆把握直觉随机概念的论题。	科学、逻辑与数学.数学哲学	关联：martin-löf randomness；关联：prefix-free kolmogorov complexity；关联：Church's thesis	D2	chance-randomness:262
+sensorial present	把刺激表征为同时、仅具取用意识地位的那一小段当下。	形而上学与认识论.心灵哲学	关联：specious present；关联：access consciousness；关联：temporal consciousness	D2	consciousness-temporal:553
+temporal illusions	知觉把事件的先后、间隔或持续长度呈现得偏离客观时间关系的现象。	形而上学与认识论.心灵哲学	关联：temporal experience；关联：illusion；关联：temporal consciousness	D1	consciousness-temporal:105
+extended contents	混合模型中由瞬时意识活动把握、本身铺展于短暂时段之上的内容。	形而上学与认识论.心灵哲学	关联：temporal extension；关联：temporal experience；关联：retentional model	D2	consciousness-temporal.figdesc:33

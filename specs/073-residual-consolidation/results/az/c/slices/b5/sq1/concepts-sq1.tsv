@@ -1,0 +1,5 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+general syntax	《语言的逻辑句法》第四编所勾画的通用句法框架，其术语定义可施于任一语言而不预设该语言的具体范畴。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：logical syntax；关联：syntactic category	D1	carnap
+sense class	构造系统中经相似性的传递闭包由性质类归并而成的等价类，用以重构视觉、听觉等各感觉样式。	西方哲学史.现代哲学	上位：constitution system；关联：similarity circles	D1	carnap.aufbau
+canberra plan	以拉姆齐—卡尔纳普—刘易斯法先由民间理论的因果角色刻画词项、再经经验探究确定其指称的哲学纲领。	形而上学与认识论.形而上学	上位：conceptual analysis；关联：ramsey sentence	D1	carnap
+quality classes	准分析第二梯级所得、由相似圈截取而成的极大类，用以逻辑重构点状的现象品质。	西方哲学史.现代哲学	上位：constitution system；关联：similarity circles	D1	carnap.aufbau

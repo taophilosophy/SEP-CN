@@ -1,0 +1,88 @@
+slug	key	type	freq	grade	translation	basis	exit
+causal-models	soft interventions	phrase	5	B_check	软干预	篇内 4.9 节界定的干预类型（影响变量取值而不切断指向该变量的箭头）；核证 2026-12-29（胡怀亮《干预的硬度：以伍德沃德和埃伯哈特的理论为范例》2022 年第 6 期摘要作“软干预理论”）；en/c/causal-models.md:628 语境核；首见 causal-models	registered
+causal-models	depend upon	phrase	5	C_deferred		动词短语（依赖于），非术语；en/c/causal-models.md:33 语境核；首见 causal-models	reject_fragment
+causal-models	develop lung cancer	phrase	5	C_deferred		示例叙述句成分（Ted 暴露石棉后罹患肺癌），非术语；en/c/causal-models.md:656 语境核；首见 causal-models	reject_fragment
+causal-models	double-headed arrows	phrase	5	C_deferred		库内已登记 double-headed arrows＝双头箭头（源 causation-probabilistic:280），不重复入册；en/c/causal-models.md:91 语境核；首见 causal-models	deferred
+causal-models	equation model	phrase	5	C_deferred		截断片段（structural equation model 缺修饰）；en/c/causal-models.md:109 语境核；首见 causal-models	reject_trunc
+causal-models	error variable	phrase	5	C_deferred		库内已登记 error variables＝误差变量（b3 登记），单数形折叠同指，不另立键；en/c/causal-models.md:328 语境核；首见 causal-models	deferred
+causal-models	independence relations	phrase	5	C_deferred		泛称复数（独立性关系），语义由库内 independence＝独立性与 conditional independence＝条件独立 覆盖；en/c/causal-models.md:388 语境核；首见 causal-models	deferred
+causal-models	independent conditional	phrase	5	C_deferred		截断片段（probabilistically independent conditional on C 去修饰去介词）；en/c/causal-models.md:63 语境核；首见 causal-models	reject_trunc
+causal-models	latent common cause	phrase	5	C_deferred		库内已登记 latent common causes＝潜在共同原因，单数形折叠同指；en/c/causal-models.md:91 语境核；首见 causal-models	deferred
+causal-models	structural equation model	phrase	5	C_deferred		库内已登记 structural equation models＝结构方程模型，单数形折叠同指；en/c/causal-models.md:109 语境核；首见 causal-models	deferred
+common-knowledge	knowledge operator	italic	5	B_check	知道算子	篇内 2.1 节对 K_i 的刻画；核证 2026-12-29（王景周、崔建英《基于动态认知逻辑的编辑言语策略》，《出版科学》2019 年第 4 期：“K 和 C 分别是认知逻辑中的‘知道算子’和‘公共知识算子’”；王轶《汉语“知道”的逻辑刻画》2015 同用“知道算子”）；en/c/common-knowledge.md:105 语境核；首见 common-knowledge	registered
+common-knowledge	rationalizable strategy	italic	5	B_check	可理性化策略	篇内 3.3 节 Definition 3.3 所界定；核证 2026-12-29（黄嘉平《博弈论与信息经济学》课件（深圳大学 2023）作“可理性化策略（rationalizable strategies）”，刘岩《非合作博弈基础》讲义作“可理性化”）；en/c/common-knowledge.md:470 语境核；首见 common-knowledge	registered
+common-knowledge	farmers’ dilemma	italic	5	B_check	农夫困境	篇内 1.3 节休谟例；核证 2026-12-29（巴苏《共识、道德和策略》，《比较》2022 年第 4 期（财新网 2022-09-05 转载）作“休谟（1740）的农夫困境”）；en/c/common-knowledge.md:43 语境核；首见 common-knowledge	registered
+common-knowledge	strict equilibrium	italic	5	B_check	严格均衡	篇内 3.3 节 Definition 3.5 所界定（给定信念系统下恰有一个纯策略组合满足最优反应）；近证 2026-12-29（谢识予《经济博弈论》课件以“严格纳什均衡”对 strict Nash equilibrium；本键无 Nash 限定，取同族“严格”定名，待主代理回源复核）；en/c/common-knowledge.md:93 语境核；首见 common-knowledge	registered
+common-knowledge	classical argument	italic	8	C_deferred		篇内对逆向归纳解之“经典论证”的指称，属论证型式通名，汉语无固定单一译形（经典论证／古典论证两可）；en/c/common-knowledge.md:622 语境核；首见 common-knowledge	deferred
+common-knowledge	common truism	italic	6	C_deferred		篇内术语（与库内 public event＝公共事件 等价的说法），汉语未见固定译形（共同重言式／公共常真命题），待考；en/c/common-knowledge.md:305 语境核；首见 common-knowledge	deferred
+common-knowledge	strong links	phrase	6	C_deferred		篇内 Chwe 网络分析的概念对（strong／weak links）；汉语社会学“强关系／弱关系”对应 ties 而非 links，译形待定；en/c/common-knowledge.md:660 语境核；首见 common-knowledge	deferred
+common-knowledge	agents’ beliefs	phrase	5	C_deferred		属格泛称（行动者的信念），语义由库内 belief 族覆盖；en/c/common-knowledge.md:415 语境核；首见 common-knowledge	deferred
+common-knowledge	backwards induction argument	phrase	5	C_deferred		与库内 backward induction＝逆向归纳、backwards induction solution＝逆向归纳解 组合同指，不另立键；en/c/common-knowledge.md:63 语境核；首见 common-knowledge	deferred
+common-knowledge	expected payoff	phrase	5	C_deferred		库内已登记 expected payoff＝期望收益，不重复入册；en/c/common-knowledge.md:49 语境核；首见 common-knowledge	deferred
+common-knowledge	fixed point analysis	phrase	5	C_deferred		与库内 fixed-point＝不动点、fixed point theorem＝不动点定理 组合同指（不动点分析），不另立键；en/c/common-knowledge.md:321 语境核；首见 common-knowledge	deferred
+common-knowledge	knowledge assumptions	phrase	5	C_deferred		泛称复数（知识假设），非独立术语；en/c/common-knowledge.md:13 语境核；首见 common-knowledge	deferred
+common-knowledge	nash equilibria	italic	5	C_deferred		库内已登记 Nash equilibrium＝纳什均衡，复数形折叠同指；en/c/common-knowledge.md:91 语境核；首见 common-knowledge	deferred
+common-knowledge	achieve common	phrase	6	C_deferred		截断（achieve common knowledge 缺尾）；en/c/common-knowledge.md:265 语境核；首见 common-knowledge	reject_trunc
+common-knowledge	induction argument	phrase	6	C_deferred		截断（backwards induction argument 缺修饰）；en/c/common-knowledge.md:63 语境核；首见 common-knowledge	reject_trunc
+common-knowledge	form games	phrase	5	C_deferred		截断（extensive／strategic form games 缺修饰）；另与库内 game forms＝博弈形式 语序相反、非同指（疑似撞形，记 findings）；en/c/common-knowledge.md:91 语境核；首见 common-knowledge	reject_trunc
+common-knowledge	information system	phrase	5	C_deferred		截断（private information system 缺修饰）；“信息系统”在计算机科学另有所指（疑似撞形，记 findings）；en/c/common-knowledge.md:127 语境核；首见 common-knowledge	reject_trunc
+common-knowledge	point analysis	phrase	5	C_deferred		截断（fixed point analysis 缺修饰）；en/c/common-knowledge.md:321 语境核；首见 common-knowledge	reject_trunc
+common-knowledge	avoid-break cell-center	phrase	6	C_deferred		HTML 表格 class 属性残渣（avoid-break／cell-center），非术语；en/c/common-knowledge.md:85 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	cathy’s information	phrase	6	C_deferred		示例人名属格（Cathy 的信息系统），非术语；en/c/common-knowledge.md:139 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	commonly known	italic	6	C_deferred		副词性泛称（被普遍知晓），非术语；en/c/common-knowledge.md:105 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	department store	phrase	6	C_deferred		示例场景名（Schelling 百货商店例），非术语；候选池误标 person（类型纠偏）；en/c/common-knowledge.md:9 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	table class	phrase	6	C_deferred		HTML 表格标记残渣（table class），非术语；en/c/common-knowledge.md:85 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	achieve common knowledge	phrase	5	C_deferred		动宾短语（达到共同知识），非独立术语；en/c/common-knowledge.md:672 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	cathy knows	phrase	5	C_deferred		示例人名加动词的句段，非术语；en/c/common-knowledge.md:153 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	centered inner-boxth	phrase	5	C_deferred		HTML 表格 class 残渣（centered inner-boxTH），非术语；en/c/common-knowledge.md:85 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	centered inner-boxth thead	phrase	5	C_deferred		HTML 属性拼接残片，原文逐字 0 命中（anchor-none）；首见 common-knowledge	reject_fragment
+common-knowledge	class avoid-break	phrase	5	C_deferred		HTML 属性拼接片段，原文逐字 0 命中（anchor-none）；首见 common-knowledge	reject_fragment
+common-knowledge	class avoid-break cell-center	phrase	5	C_deferred		HTML 属性拼接片段，原文逐字 0 命中（anchor-none）；首见 common-knowledge	reject_fragment
+common-knowledge	everyone knows	phrase	5	C_deferred		量化主谓片段（everyone knows E），非术语；en/c/common-knowledge.md:209 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	fiona knows	phrase	5	C_deferred		示例人名加动词的句段，非术语；en/c/common-knowledge.md:51 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	following result	phrase	5	C_deferred		指代性泛称（下文结果），非术语；en/c/common-knowledge.md:213 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	high expectations	phrase	5	C_deferred		截断（sufficiently high expectations 缺修饰）；en/c/common-knowledge.md:93 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	inner-boxth thead	phrase	5	C_deferred		HTML 属性拼接残片，原文逐字 0 命中（anchor-none）；首见 common-knowledge	reject_fragment
+common-knowledge	order mutual	phrase	5	C_deferred		语序残片（m 阶相互知识），非术语；en/c/common-knowledge.md:75 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	player threshold	phrase	5	C_deferred		拼接残片（原文作 individual threshold，本键字面 0 命中）；en/c/common-knowledge.md:628 阈值语境核；首见 common-knowledge	reject_fragment
+common-knowledge	student knows	phrase	5	C_deferred		示例主谓句段，非术语；en/c/common-knowledge.md:7 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	sufficiently high expectations	phrase	5	C_deferred		谓词性片段（足够高的期望），非术语；en/c/common-knowledge.md:93 语境核；首见 common-knowledge	reject_fragment
+common-knowledge	table class avoid-break	phrase	5	C_deferred		HTML 属性拼接片段，原文逐字 0 命中（anchor-none）；首见 common-knowledge	reject_fragment
+common-knowledge	tbody table	phrase	5	C_deferred		HTML 标签／属性拼接残片，原文逐字 0 命中（anchor-none）；首见 common-knowledge	reject_fragment
+computation-physicalsystems	counterfactual account	phrase	5	B_check	反事实解释	篇内 2.2 节所界定（要求物理状态转换支撑反事实关系）；核证 2026-12-29（同页 4.1 节“physical analogue of algorithmic computability”族；汉语哲学文献按库内 semantic/syntactic/causal account＝语义论解释／句法论解释／因果论解释 的“×论解释”族定形作“反事实解释”，数据库无配对辞书条目，待主代理回源复核）；en/c/computation-physicalsystems.md:63 语境核；首见 computation-physicalsystems	registered
+computation-physicalsystems	physically computable	phrase	5	B_check	物理可计算	篇内 4 节标题与 2.1 节“physically computable functions”之用；核证 2026-12-29（库内物理计算＝physical computation、可计算函数＝computable function 同族组合，原文 11、322 行“functions that are physically computable”直译）；en/c/computation-physicalsystems.md:11 语境核；首见 computation-physicalsystems	registered
+computation-physicalsystems	finite state automaton	phrase	5	B_check	有限状态自动机	篇内 3.2 节 Putnam 论证所用机器模型；核证 2026-12-29（库内已有 finite automaton＝有限自动机；汉语计算机科学教材通行作“有限状态自动机”（Mathμ《整数因子分解》与中文自动机教材同形）；本键为含 state 的全称形，取该通行译形）；en/c/computation-physicalsystems.md:188 语境核；首见 computation-physicalsystems	registered
+computation-physicalsystems	state automaton	phrase	5	C_deferred		截断（finite state automaton 缺修饰）；en/c/computation-physicalsystems.md:77 语境核；首见 computation-physicalsystems	reject_trunc
+computation-physicalsystems	computational vehicles	phrase	5	C_deferred		⭐优质候选（计算载体）；汉语哲学文献作“介质独立载体”“计算载体”（李䶮《机器意识的计算实现及其约束》2025 用“载体／介质独立载体”）；因本件 cap 已满留池，下一轮可优先；en/c/computation-physicalsystems.md:99 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	counterfactual relations	phrase	5	C_deferred		泛称复数（反事实关系），属 counterfactual account 的解释性构件，未成独立键；en/c/computation-physicalsystems.md:63 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	denumerable domains	phrase	5	C_deferred		数学泛称（可数域），b4 已就同族 denumerable domain 留池，保持一致；en/c/computation-physicalsystems.md:33 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	physical description	phrase	5	C_deferred		泛称（物理描述），篇内为简单映射解释的构件术语，未成键；en/c/computation-physicalsystems.md:53 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	random processes	phrase	5	C_deferred		泛称（随机过程），b4 已就 random process 留池，复数形折叠同指；en/c/computation-physicalsystems.md:290 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	real number	phrase	5	C_deferred		库内已登记 real numbers＝实数、real number＝实数，不重复入册；en/c/computation-physicalsystems.md:271 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	fundamental physical	phrase	5	C_deferred		形容词性截断（fundamental physical magnitudes／level 缺中心词）；en/c/computation-physicalsystems.md:220 语境核；首见 computation-physicalsystems	reject_trunc
+computation-physicalsystems	infinitely accelerating	phrase	5	C_deferred		分词性截断（infinitely accelerating TMs 缺中心词）；en/c/computation-physicalsystems.md:356 语境核；首见 computation-physicalsystems	reject_trunc
+computation-physicalsystems	onto computational	phrase	5	C_deferred		语序残片（map onto computational states 断词）；en/c/computation-physicalsystems.md:73 语境核；首见 computation-physicalsystems	reject_fragment
+computation-physicalsystems	physical analogue	phrase	5	C_deferred		泛称组合（物理类比物），随所在句指 physical analogue of algorithmic computability，未成键；en/c/computation-physicalsystems.md:290 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	physical system performs	phrase	5	C_deferred		主谓片段（物理系统执行），非术语；en/c/computation-physicalsystems.md:166 语境核；首见 computation-physicalsystems	reject_fragment
+computation-physicalsystems	physical universe	phrase	5	C_deferred		哲学泛称（物理宇宙），b4 已就 physical world 留池，保持一致；en/c/computation-physicalsystems.md:178 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	syntactic types	phrase	5	C_deferred		⭐优质候选（句法类型）；篇内 2.4 节 Stich 式句法解释的构件（“class of syntactic types”）；B4 就 syntactic account 入册时未涉此键；因本件 cap 已满留池；en/c/computation-physicalsystems.md:130 语境核；首见 computation-physicalsystems	deferred
+computation-physicalsystems	universal tms	person	5	C_deferred		缩写复数形（universal Turing machines），库内已登记 universal turing machine＝通用图灵机，折叠同指；候选池误标 person（类型纠偏）；en/c/computation-physicalsystems.md:31 语境核；首见 computation-physicalsystems	deferred
+computational-complexity	trial division	phrase	6	B_check	试除法	篇内 1.1 节所刻画的分解算法；核证 2026-12-29（傅育熙《计算复杂性理论》教材体例；袁兰党、高印芝《初等数论教学中的辩证法》（《高等数学研究》2023 年第 1 期）与 Rosen《初等数论及其应用》中译本均作“试除法（Trial Division）”）；en/c/computational-complexity.md:41 语境核；首见 computational-complexity	registered
+computational-complexity	hierarchy theorems	person	5	B_check	谱系定理	篇内 3.2 节 Theorem 3.1 所载；核证 2026-12-29（傅育熙《计算复杂性理论》目录作“时间谱系定理”“电路谱系定理”，雅君《计算复杂性》讲义作“层次定理”；取与库内 polynomial hierarchy＝多项式层级 相呼应的“谱系定理”，并记异形“层次定理”待主代理择一）；候选池误标 person（类型纠偏）；en/c/computational-complexity.md:103 语境核；首见 computational-complexity	registered
+computational-complexity	logical omniscience	italic	5	B_check	逻辑全能	篇内 5 节所论问题（认知逻辑系统刻画的主体知道全部逻辑后承）；核证 2026-12-29（陈晓华《认知逻辑研究述评》（《哲学动态》2008 年第 8 期）与黄玉兰、陈晓华《认知封闭原则与逻辑全能问题》（2014）均用“逻辑全能”；陈波《KK 原则和强知识概念》作“逻辑万能”，取前者）；en/c/computational-complexity.md:691 语境核；首见 computational-complexity	registered
+computational-complexity	polynomially bounded	italic	5	C_deferred		⭐优质候选（多项式有界）；不变性论题的构成短语（simulate within a polynomially bounded overhead），汉语作“多项式界内的开销”；因本件 cap 已满留池，下一轮可优先；en/c/computational-complexity.md:111 语境核；首见 computational-complexity	deferred
+computational-complexity	non-deterministic polynomial time	italic	5	C_deferred		与库内 non-deterministic＝非确定的、polynomial time＝多项式时间 组合的类名（NP），汉语计算机科学教材作“非确定型多项式时间”；保持 b4 对 non-deterministic turing（machine）留池的口径，本键留池；en/c/computational-complexity.md:9 语境核；首见 computational-complexity	deferred
+computational-complexity	prime factorization	italic	6	C_deferred		数学泛称（素因子分解）；库内已有 factorization＝因式分解（代数语境异义），本键为整数分解语境，语义不同未可折叠（疑似撞形，记 findings）；本件 cap 已满留池；en/c/computational-complexity.md:41 语境核；首见 computational-complexity	deferred
+computational-complexity	brute force search	italic	5	C_deferred		与库内 brute force 同族；b4 已就 brute force 留池（cap 达），本键保持同口径留池；en/c/computational-complexity.md:117 语境核；首见 computational-complexity	deferred
+computational-complexity	feasible computability	phrase	5	C_deferred		与库内 feasibly decidable＝可行判定、computability theory＝可计算性理论 同族组合（可行可计算性），未成独立键；en/c/computational-complexity.md:97 语境核；首见 computational-complexity	deferred
+computational-complexity	efficient algorithms	phrase	5	C_deferred		泛称复数（有效算法），与本片 efficient algorithm（b3 已并入片段驳回）同族；en/c/computational-complexity.md:69 语境核；首见 computational-complexity	deferred
+computational-complexity	propositional formula	phrase	6	C_deferred		泛称组合（命题公式），语义由库内 propositional calculus＝命题逻辑／命题演算、formula＝公式 覆盖；en/c/computational-complexity.md:7 语境核；首见 computational-complexity	deferred
+computational-complexity	satisfying valuation	phrase	6	C_deferred		SAT 语境的组合短语（满足赋值）；库内已有 valuation＝赋值、satisfiability＝可满足性，组合形未成键；en/c/computational-complexity.md:167 语境核；首见 computational-complexity	deferred
+computational-complexity	properly contained	phrase	6	C_deferred		谓词性片段（真包含于），非术语；en/c/computational-complexity.md:9 语境核；首见 computational-complexity	reject_fragment
+computational-complexity	time algorithm	phrase	6	C_deferred		截断（polynomial time algorithm 缺修饰）；en/c/computational-complexity.md:119 语境核；首见 computational-complexity	reject_trunc
+computational-complexity	basic steps	phrase	5	C_deferred		度量单位泛称（基本步数），非独立术语；en/c/computational-complexity.md:61 语境核；首见 computational-complexity	deferred
+computational-complexity	combinatorial objects	phrase	5	C_deferred		数学泛称（组合对象），非术语；en/c/computational-complexity.md:7 语境核；首见 computational-complexity	deferred
+computational-complexity	practical interest	phrase	5	C_deferred		泛称短语（实践旨趣），非术语；en/c/computational-complexity.md:47 语境核；首见 computational-complexity	reject_fragment
+computational-complexity	relatively prime	italic	5	C_deferred		数学泛称（互素）；库内无键，但属初等数论通用谓词而非本库术语，留池；en/c/computational-complexity.md:7 语境核；首见 computational-complexity	deferred
+computational-complexity	widely believed	phrase	5	C_deferred		泛称短语（广泛相信），非术语；en/c/computational-complexity.md:173 语境核；首见 computational-complexity	reject_fragment
+computational-complexity	worst case	phrase	5	C_deferred		⭐优质候选（最坏情况）；篇内 time／space complexity 的度量限定（“worst case time complexity”）；因本件 cap 已满留池，下一轮可优先；en/c/computational-complexity.md:61 语境核；首见 computational-complexity	deferred

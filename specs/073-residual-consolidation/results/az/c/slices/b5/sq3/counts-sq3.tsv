@@ -1,0 +1,6 @@
+slug	queue	adjudicated	new_registered	deferred	missing_concept	status	evidence
+causation-mani	1	1	1	0	0	完成	队列 1 行逐条出口（registered 1）；入册 1；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+chaos	40	40	4	0	0	部分	队列 40 行逐条出口（registered 4／deferred 27／reject_trunc 4／verify 2／reject_fragment 3）；入册 4；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+chimeras	6	6	2	0	0	完成	队列 6 行逐条出口（registered 2／deferred 2／reject_fragment 1／reject_trunc 1）；入册 2；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+continuum-hypothesis	1	1	0	0	0	完成	队列 1 行逐条出口（reject_fragment 1）；入册 0；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮
+counterfactuals	40	40	4	0	0	部分	队列 40 行逐条出口（reject_fragment 21／registered 4／reject_trunc 7／person_line 1／merge_request 3／deferred 4）；入册 4；deferred 列＝未入队余量 0（出口层 deferred 见前项）；本片由 b5 均分切片给定配额，余量并入下一轮

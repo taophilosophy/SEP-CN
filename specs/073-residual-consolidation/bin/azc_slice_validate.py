@@ -35,6 +35,12 @@ COLS = {
     'counts': ['slug', 'title', 'source_words', 'candidates', 'queue', 'adjudicated', 'new_registered',
                'deferred', 'missing_concept', 'from_supplement', 'status', 'evidence'],
 }
+# 2026-12-29 b5 起 BRIEF 改用 8 列 counts（slug/queue/adjudicated/new_registered/deferred/
+# missing_concept/status/evidence）；两套列集都接受，按表头定位各列，不按固定下标。
+COLS_COMPACT = {
+    'counts': ['slug', 'queue', 'adjudicated', 'new_registered', 'deferred', 'missing_concept',
+               'status', 'evidence'],
+}
 FORBID = ['指…的术语', '指的是术语', '又称', '亦称', '即指']
 
 
@@ -88,8 +94,13 @@ def main(slices):
             hdr, rows, prob = read_tsv(p)
             problems.extend(prob)
             if hdr != cols:
-                problems.append('V1 列不符 %s: %s' % (os.path.basename(p), hdr))
+                if kind == 'counts' and hdr == COLS_COMPACT['counts']:
+                    pass  # b5 起的 8 列紧凑契约，按表头定位
+                else:
+                    problems.append('V1 列不符 %s: %s' % (os.path.basename(p), hdr))
             data[kind] = rows
+            if kind == 'counts':
+                data['counts_hdr'] = hdr
         if 'counts' not in data:
             print('  ' + '\n  '.join(problems) if problems else '  V1 结构不可校验')
             bad += 1; continue
@@ -142,16 +153,22 @@ def main(slices):
         if reg != len(con):
             problems.append('V4 concepts %d 行 != registered %d 行' % (len(con), reg))
         for r in cnt:
-            if len(r) < 12:
-                problems.append('V1 counts 行短: %s' % r); continue
+            ch = data.get('counts_hdr') or COLS['counts']
+            idx = {name: i for i, name in enumerate(ch)}
+            need = ('slug', 'queue', 'adjudicated', 'new_registered', 'deferred', 'missing_concept')
+            if any(k not in idx for k in need):
+                problems.append('V1 counts 列缺失: %s' % ch); continue
+            slug = r[idx['slug']] if idx['slug'] < len(r) else ''
             try:
-                q, a, n, df, mc = (int(r[4]), int(r[5]), int(r[6]), int(r[7]), int(r[8]))
-            except ValueError:
-                problems.append('V7 counts 非数值: %s' % r[0]); continue
+                q = int(r[idx['queue']]); a = int(r[idx['adjudicated']])
+                n = int(r[idx['new_registered']]); df = int(r[idx['deferred']])
+                mc = int(r[idx['missing_concept']])
+            except (ValueError, IndexError):
+                problems.append('V7 counts 非数值: %s' % slug); continue
             if a + df + mc != q:
-                problems.append('V7 闭合失败 %s: adj %d + deferred %d + missing %d != queue %d' % (r[0], a, df, mc, q))
+                problems.append('V7 闭合失败 %s: adj %d + deferred %d + missing %d != queue %d' % (slug, a, df, mc, q))
             if n > a:
-                problems.append('V7 new_registered %d > adjudicated %d：%s' % (n, a, r[0]))
+                problems.append('V7 new_registered %d > adjudicated %d：%s' % (n, a, slug))
         print('  件 %d｜裁定行 %d｜入册 %d｜概念 %d｜问题 %d' % (len(cnt), len(adj), reg, len(con), len(problems)))
         for p in problems:
             print('   - ' + p)

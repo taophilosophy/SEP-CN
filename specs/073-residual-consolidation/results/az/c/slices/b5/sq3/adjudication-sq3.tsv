@@ -1,0 +1,89 @@
+slug	key	type	freq	grade	translation	basis	exit
+causation-mani	strong centering	quoted	5	B_check	强居中	刘易斯／斯托尔纳克语义学使现实世界成为自身唯一最近世界的相似性约束，与弱居中相对，可推出合取条件化与肯定前件；原文 en/c/causation-mani.md:81 指出干预主义反事实不满足它，counterfactuals.debates:40 有定义；汉语逻辑学界未见解书配对名，据库内 centering principles＝居中原则 与 strong／weak 对举定形，存疑待核；首见 causation-mani	registered
+chaos	random matrices	phrase	12	A_direct	随机矩阵	量子混沌猜想以随机矩阵系综的普适涨落刻画能谱统计，故本键为物理数学通行术语；核证 2026-12-29（Exa 检索：肖长明、罗久里〈广义谐振子模型与 NNS 分布〉（中国科学 B 辑 1998）、陆希成等〈3 维微波腔体本征频率的统计分析〉（强激光与粒子束 2011）均作“随机矩阵”“随机矩阵理论”）；原文 en/c/chaos.quantum-chaos.md:63、65、71 语境核；首见 chaos	registered
+chaos	energy levels	phrase	11	C_deferred		物理学通用名词“能级”，非本库哲学或数学专名；b4 已以同理由将 gravitational force 留池；原文 en/c/chaos.quantum-chaos.md:51 语境核；首见 chaos	deferred
+chaos	interacting quantum	phrase	10	C_deferred		截断形容词组（正形 interacting quantum systems），不成术语；原文 en/c/chaos.quantum-chaos.md:95；首见 chaos	reject_trunc
+chaos	interacting quantum systems	phrase	10	C_deferred		技术类名（原文并称 open quantum systems），释义成立但本件 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:95、99；首见 chaos	deferred
+chaos	classical system	phrase	9	C_deferred		泛称复合（classical system），语义由已登记 classical chaos、chaotic system 覆盖；首见 chaos	deferred
+chaos	mathematical model	phrase	9	C_deferred		库内已登记复数形 mathematical models＝数学模型，本键仅单数形，申请并键至该键、本片不重复入册（沿 b3 inner model 判例以 verify 出口）；原文 en/c/chaos.md:19；首见 chaos	verify
+chaos	quantum potential	phrase	9	C_deferred		玻姆力学专名（量子势），释义成立但本件 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:153、157；首见 chaos	deferred
+chaos	semi-classical systems	phrase	9	C_deferred		复合泛称（semi-classical systems），语义由 semi-classical limit 与经典对应族覆盖，非独立术语；原文 en/c/chaos.quantum-chaos.md:33、49；首见 chaos	deferred
+chaos	classical trajectories	phrase	8	C_deferred		泛称搭配（classical trajectories），非本库术语；首见 chaos	deferred
+chaos	initial data	phrase	8	C_deferred		动力系统通用搭配（初始数据），非专名；首见 chaos	deferred
+chaos	macroscopic systems	phrase	8	C_deferred		泛称类名（宏观系统），与 chaotic system 非同一层级；首见 chaos	deferred
+chaos	quantum classical	phrase	8	C_deferred		并列形容截断（quantum/classical），不成术语；原文 en/c/chaos.quantum-chaos.md:173；首见 chaos	reject_fragment
+chaos	time step	phrase	8	C_deferred		库内已登记同形键 time step＝时间步，不重复入册；原文 en/c/chaos.md:19；首见 chaos	deferred
+chaos	chaos conjecture	phrase	7	C_deferred		截断形（quantum chaos conjecture 缺限定），正名本片另裁；首见 chaos	reject_trunc
+chaos	chaos literature	phrase	7	C_deferred		文献泛称（chaos literature），非术语；原文 en/c/chaos.md:239；首见 chaos	reject_fragment
+chaos	isolated systems	phrase	7	C_deferred		泛称类名（孤立系统），与 interacting systems 对举但非专名；原文 en/c/chaos.quantum-chaos.md:27、29；首见 chaos	deferred
+chaos	quantum chaos conjecture	phrase	7	B_check	量子混沌猜想	原文 en/c/chaos.quantum-chaos.md:59-63 黑体命名的猜想：强混沌半经典量子系统的能谱短程关联服从无自由参数随机矩阵系综的普适涨落律；核证 2026-12-29（Exa 检索：汉语物理文献多以 Bohigas-Giannoni-Schmit 猜想／BGS 猜想 称之，未见“量子混沌猜想”的固定辞书条目），本键按原文黑体名直译定形，存疑待核；首见 chaos	registered
+chaos	random matrix	phrase	7	C_deferred		单数形，与同片正登记的 random matrices 同指；该复数形写库前 TBX 尚无目标键，故不列并键申请、判留池，待写库后按新键归并（沿 b4 “目标键不存在则改判留池”判例）；原文 en/c/chaos.quantum-chaos.md:65；首见 chaos	deferred
+chaos	system behaviors	phrase	7	C_deferred		泛称搭配（system behaviors），非术语；原文 en/c/chaos.quantum-chaos.md:33；首见 chaos	reject_fragment
+chaos	topological transitivity	phrase	7	A_direct	拓扑传递性	Devaney 混沌定义的第三项：任两非空开集之间终有轨迹互访；核证 2026-12-29（Exa 检索：江、李《Fréchet 空间上连续线性算子的混沌现象》（中国科学：数学 2024）与廖公夫等《映射迭代与混沌动力系统》均作“拓扑传递”，台湾科普文作“拓朴传递性”）；原文 en/c/chaos.md:143-145 定义；首见 chaos	registered
+chaos	algorithmically complex	phrase	6	C_deferred		形容词组；名词形 algorithmic complexity 库内已登记＝算法复杂性，不重复；原文 en/c/chaos.quantum-chaos.md:115、117；首见 chaos	deferred
+chaos	classical billiard	phrase	6	C_deferred		单数形，与 classical billiards 同指；本件 cap 已满，留池；原文 en/c/chaos.quantum-chaos.md:25；首见 chaos	deferred
+chaos	classical billiards	phrase	6	C_deferred		技术类名（经典台球模型族），释义成立但 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:25、47、71；首见 chaos	deferred
+chaos	classical models	phrase	6	C_deferred		泛称（classical model 复数形），非术语；首见 chaos	deferred
+chaos	classical state spaces	phrase	6	C_deferred		复合泛称（经典状态空间），语义由 state space＝状态空间 覆盖；首见 chaos	deferred
+chaos	idealized physical	phrase	6	C_deferred		形容词截断（正形 idealized physical systems），不成术语；原文 en/c/chaos.md:239；首见 chaos	reject_trunc
+chaos	idealized physical systems	phrase	6	C_deferred		复合泛称（理想化物理系统），非专名；原文 en/c/chaos.md:239、243；首见 chaos	deferred
+chaos	infinite time	phrase	6	C_deferred		泛称（无限时间），非术语；首见 chaos	deferred
+chaos	nonlinear model	phrase	6	C_deferred		库内已登记复数形 nonlinear models＝非线性模型，本键仅单数形，申请并键至该键、本片不重复入册（沿 b3 inner model 判例以 verify 出口）；原文 en/c/chaos.md:66；首见 chaos	verify
+chaos	period doubling	phrase	6	A_direct	倍周期分岔	周期随参数沿 2 的幂次逐级加倍、通向混沌的典型分岔路径；核证 2026-12-29（Exa 检索：王运祥等《频率扫描法研究倍周期分岔与混沌现象》（物理学报）与北师大《离散混沌电路实验》均作“倍周期分岔”）；原文 en/c/chaos.md:241、302 与 chaos.quantum-chaos.md:111 语境核；首见 chaos	registered
+chaos	quantum analog	phrase	6	C_deferred		泛称（量子对应物），非术语；原文 en/c/chaos.quantum-chaos.md:47；首见 chaos	deferred
+chaos	quantum billiards	phrase	6	C_deferred		技术类名（量子台球模型族），释义成立但 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:23、25、71；首见 chaos	deferred
+chaos	quantum domain	phrase	6	C_deferred		泛称（量子域），非术语；首见 chaos	deferred
+chaos	regular orbits	phrase	6	C_deferred		泛称类名，与已登记 aperiodic orbits 对举但未成专名；首见 chaos	deferred
+chaos	semi-classical limit	phrase	6	C_deferred		物理学通行概念（半经典极限），释义成立但 cap 已满，留池待下轮；原文 en/c/chaos.quantum-chaos.md:49、57；首见 chaos	deferred
+chaos	semi-classical quantum	phrase	6	C_deferred		截断形（正形 semi-classical quantum systems），不成术语；原文 en/c/chaos.quantum-chaos.md:33；首见 chaos	reject_trunc
+chaos	stability conditions	phrase	6	C_deferred		泛称（混沌作为稳定性条件），非术语；原文 en/c/chaos.md:428；首见 chaos	deferred
+chaos	system states	phrase	6	C_deferred		泛称搭配（system states），非术语；首见 chaos	deferred
+chaos	time limit	phrase	6	C_deferred		泛称（时间限），非术语；首见 chaos	deferred
+chaos	unification accounts	phrase	6	C_deferred		解说理论族泛称；库内已有 unification＝统一，但无此键，非术语构形；原文 en/c/chaos.md:342、354；首见 chaos	deferred
+chimeras	human non-human chimeras	phrase	5	A_direct	人类/非人类嵌合体	本词条正题名（Human/Non-Human Chimeras），指把人类多能干细胞或其分化产物引入非人动物而形成的个体；译名与 zh/c/chimeras.md:1 标题及 zh/shu-yu-biao.md:1337 记载的 SUMMARY 定名“人类/非人类嵌合体”一致，键形为归一后的无斜线形；原文 en/c/chimeras.md:1、7、15 语境核；首见 chimeras	registered
+chimeras	intrinsically wrong	phrase	5	C_deferred		评价性谓词（内在错误），非本库专名；原文 en/c/chimeras.md:43 语境核；首见 chimeras	deferred
+chimeras	negative reaction	phrase	5	C_deferred		泛称搭配（公众的负面反应），非术语；原文 en/c/chimeras.md:65、67、73 语境核；首见 chimeras	reject_fragment
+chimeras	non-human animal	phrase	5	C_deferred		生物类名泛称（非人动物），原文复数与单数混用，非生命伦理学专名；原文 en/c/chimeras.md:13、15、89 语境核；首见 chimeras	deferred
+chimeras	normal adult	phrase	5	C_deferred		截断形（正形 normal adult human），不成术语；原文 en/c/chimeras.md:159、173；首见 chimeras	reject_trunc
+chimeras	status-enhancing research	phrase	5	B_check	地位提升研究	原文自设范畴：把受试者道德地位由较低层级升至正常成年人之位的实验研究；汉语生命伦理学未见解书配对名，按 status enhancement（地位提升）加 research 构成定形，存疑；原文 en/c/chimeras.md:177、189、201 语境核；首见 chimeras	registered
+continuum-hypothesis	zfc sub	phrase	5	C_deferred		标记残留：原文 en/c/continuum-hypothesis.md:380 “ZFC ⊧<sub>Ω</sub>” 的 token 化碎片，非术语；首见 continuum-hypothesis	reject_fragment
+counterfactuals	nuclear war	phrase	6	C_deferred		示例句内容（尼克松按按钮则核战争），非术语；原文 en/c/counterfactuals.md:480-486 语境核；首见 counterfactuals	reject_fragment
+counterfactuals	premise set	italic	6	B_check	前提集	前提语义学中与前件相容、由语境提供并用以共同蕴含后件的那组命题；原文 en/c/counterfactuals.md:527-531 与 6.3 语境核；核证 2026-12-29（Exa 检索：邓敦民〈假设性思考与解释关系〉（欧美研究 2018）用“前提语意学”译 premise semantics，未见“前提集”的辞书配对条目，按该族定形并存疑）；首见 counterfactuals	registered
+counterfactuals	sequences like	phrase	6	C_deferred		截断搭配（sequences like (12)），非术语；原文 en/c/counterfactuals.md:184；首见 counterfactuals	reject_trunc
+counterfactuals	strict theorists	phrase	6	C_deferred		泛称（持严格分析论者），非术语；原文 en/c/counterfactuals.md:362；首见 counterfactuals	reject_fragment
+counterfactuals	vander laan	person	6	I_person	戴维·范德兰	人名，persons.tbx 已收录 David Vander Laan（戴维·范德兰）；非空洞论辩护者（2004 论反可能条件与相似性）；原文 en/c/counterfactuals.md:635；首见 counterfactuals	person_line
+counterfactuals	bet heads	phrase	5	C_deferred		示例短语（赌正面），非术语；原文 en/c/counterfactuals.md:503、713；首见 counterfactuals	reject_fragment
+counterfactuals	captain hadn’t	phrase	5	C_deferred		示例残片（if the captain hadn’t given the order），断句；原文 en/c/counterfactuals.debates.md:64；首见 counterfactuals	reject_fragment
+counterfactuals	conditionals logic-conditionals	phrase	5	C_deferred		链接路径残片（../l/logic-conditionals.md），非术语；原文 en/c/counterfactuals.md:273 语境内见链接；首见 counterfactuals	reject_fragment
+counterfactuals	counterfactuals like	phrase	5	C_deferred		泛称搭配（counterfactuals like…），非术语；原文 en/c/counterfactuals.md:93、130、156；首见 counterfactuals	reject_fragment
+counterfactuals	figure	italic	5	C_deferred		图注词（Figure 1），非术语；原文 en/c/counterfactuals.md:267、271；首见 counterfactuals	reject_fragment
+counterfactuals	future contingents	phrase	5	C_deferred		库内已登记并写键 future contingent event / future contingents / future contingent＝未来偶然事件，与本键同指，申请并键至该键、本片不重复入册；原文 en/c/counterfactuals.md:609 与注 1520 语境核；首见 counterfactuals	merge_request
+counterfactuals	goodman’s problem	italic	5	B_check	古德曼难题	反事实前件所依赖的背景事实无法非循环地列举的难题，古德曼 1947 年提出；核证 2026-12-29（Exa 检索：付瑶《论古德曼反事实条件句难题》（2011）、陈晓平《科学定律与反事实条件句》（中山大学学报 2003）均以“难题”称之，故取“古德曼难题”而非直译“问题”）；原文 en/c/counterfactuals.md:146-148 节题与定义核；首见 counterfactuals	registered
+counterfactuals	interventionist semantics	person	5	B_check	干预主义语义学	以干预使前件为真后后件是否成立来定义反事实真值的语义学，见原文 6.3 节题与加粗定义；核证 2026-12-29（联网检索未获汉语术语表配对条目，据库内 interventionist account＝干预主义说明与 causal modeling＝因果建模 同族定形，存疑）；原文 en/c/counterfactuals.md:561-573；首见 counterfactuals	registered
+counterfactuals	limited sda	person	5	C_deferred		原文 debates:302 加粗原则名（Limited SDA，即受限的析取前件简化），属具名原则而非残片；键形为缩写，入册前须核正形并核汉语译名，本件 cap 已满故留池；首见 counterfactuals	deferred
+counterfactuals	negation commutativity	person	5	B_check	否定交换律	反事实算子与否定可互换而真值不变的原理，¬(A>C) 等价于 (A>¬C)；原文 en/c/counterfactuals.debates.md:114-115（加粗原则名）与 158 语境核；核证 2026-12-29（联网检索未见汉语逻辑文献对该原则的固定译名，按交换律既有词形定形，存疑）；首见 counterfactuals	registered
+counterfactuals	distinct worlds	phrase	2	C_deferred		唯一性条件的表述片段（distinct worlds cannot be equally close），非术语；原文 en/c/counterfactuals.md:416；首见 counterfactuals	reject_fragment
+counterfactuals	equivalent antecedents rea	phrase	2	C_deferred		截断形（Replacement of Equivalent Antecedents 缩写 REA 混排），不成术语；原文 en/c/counterfactuals.md:767；首见 counterfactuals	reject_trunc
+counterfactuals	excluded middle cem	phrase	2	C_deferred		截断形，正名 conditional excluded middle 已登记＝条件排中律；首见 counterfactuals	reject_trunc
+counterfactuals	experiments showing	phrase	2	C_deferred		动词性截断（experiments showing that…），非术语；原文 en/c/counterfactuals.debates.md:330；首见 counterfactuals	reject_trunc
+counterfactuals	false since	phrase	2	C_deferred		论证连接残片（is false since…），非术语；原文 en/c/counterfactuals.md:434；首见 counterfactuals	reject_fragment
+counterfactuals	infinite descending	phrase	2	C_deferred		截断形（infinite descending chains），语义由已登记 limit assumption 覆盖；原文 en/c/counterfactuals.md:417；首见 counterfactuals	reject_trunc
+counterfactuals	intuitive notion	phrase	2	C_deferred		泛称片段（intuitive notion of similarity），非术语；原文 en/c/counterfactuals.md:413；首见 counterfactuals	reject_fragment
+counterfactuals	lands heads	phrase	2	C_deferred		示例短语（coin lands heads），非术语；原文 en/c/counterfactuals.md:653、debates:88；首见 counterfactuals	reject_fragment
+counterfactuals	like sound	phrase	2	C_deferred		残片（examples like (A4) sound odd），断句；首见 counterfactuals	reject_fragment
+counterfactuals	limit assumption well-foundedness	phrase	2	C_deferred		两已登记键的合写（limit assumption＝极限假设，well-foundedness 为其括注），非新术语，申请并键；原文 en/c/counterfactuals.debates.md:208；首见 counterfactuals	merge_request
+counterfactuals	live debate	phrase	2	C_deferred		泛称（live debate），非术语；原文 en/c/counterfactuals.md:637；首见 counterfactuals	reject_fragment
+counterfactuals	logic logic-modal	phrase	2	C_deferred		链接路径残片（../l/logic-modal.md），非术语；首见 counterfactuals	reject_fragment
+counterfactuals	material conditional	phrase	2	C_deferred		库内已登记并写键 material implication / material conditional＝实质蕴涵，与本键同指，申请并键至该键、本片不重复入册；原文 en/c/counterfactuals.md:263；首见 counterfactuals	merge_request
+counterfactuals	middle cem	phrase	2	C_deferred		截断形（Conditional Excluded Middle 缩写 CEM 混排），正名已登记；首见 counterfactuals	reject_trunc
+counterfactuals	modal logic logic-modal	phrase	2	C_deferred		链接路径残片（../l/logic-modal.md），非术语；首见 counterfactuals	reject_fragment
+counterfactuals	ordering theorists	phrase	2	C_deferred		泛称（持排序语义论者），非术语；原文 en/c/counterfactuals.md:413；首见 counterfactuals	reject_fragment
+counterfactuals	recent empirical	phrase	2	C_deferred		截断形容组（recent empirical tests），非术语；原文 en/c/counterfactuals.md:637；首见 counterfactuals	reject_fragment
+counterfactuals	simple counterfactuals	phrase	2	C_deferred		泛称（逻辑简单反事实），语义由 counterfactual conditional 覆盖，本件 cap 已满，留池；原文 en/c/counterfactuals.debates.md:60；首见 counterfactuals	deferred
+counterfactuals	strict semantics	phrase	2	C_deferred		泛称（严格语义），库内已登记 strict analysis＝严格分析、strict conditional＝严格条件句，语义重叠；原文 en/c/counterfactuals.debates.md:411；首见 counterfactuals	deferred
+counterfactuals	theorists propose	phrase	2	C_deferred		泛称片段（theorists propose dropping…），非术语；原文 en/c/counterfactuals.debates.md:102；首见 counterfactuals	reject_fragment
+counterfactuals	theorists view	phrase	2	C_deferred		泛称片段（theorists view…），非术语；首见 counterfactuals	reject_fragment
+counterfactuals	ties distinct	phrase	2	C_deferred		唯一性条件残片（there are no ties, i.e., distinct…），断句；首见 counterfactuals	reject_fragment
+counterfactuals	ties distinct worlds	phrase	2	C_deferred		唯一性条件残片，语义由 uniqueness 与 centering principles 覆盖；原文 en/c/counterfactuals.md:416；首见 counterfactuals	reject_fragment
+counterfactuals	unique closest	phrase	2	C_deferred		截断形（unique closest world），不成术语；原文 en/c/counterfactuals.md:415；首见 counterfactuals	reject_trunc
+counterfactuals	unique closest world	phrase	2	C_deferred		强居中约束的表述短语，语义由已登记 centering principles 覆盖，非独立术语；原文 en/c/counterfactuals.md:415、debates:40；首见 counterfactuals	deferred

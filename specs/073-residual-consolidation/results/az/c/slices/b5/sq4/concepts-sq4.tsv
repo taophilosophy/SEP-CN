@@ -1,0 +1,5 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+turing’s analysis	图灵把人类计算者的实际演算拆解为受符号与心智状态约束的基本步骤，用以论证可计算性的范围。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：Church's thesis；关联：effective procedure	D1	church
+complex name	丘奇语义学中与简单名称相对、其指称由内含于自身的结构成分共同确定的表达式类。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：complex concepts；关联：definite description	D1	church
+informal meta-language	用以谈论并建立形式对象语言的日常语言层次，不预设自身已形式化。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：metalanguage；关联：object language	D1	church
+church’s type theory	以涵义与指称分层为特征、把函数置于类型层级中的简单类型论系统。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：simple type theory；关联：Church's theorem	D1	church

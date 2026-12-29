@@ -1,0 +1,89 @@
+slug	key	type	freq	grade	translation	basis	exit
+causation-law	superseding cause	quoted	5	B_check	替代原因	普通法因果关系用语：介入于被告行为与损害之间、因不可预见而使先前行为人不再就该损害负责的独立原因；王军〈侵权法上的因果关系〉讲稿以“替代的原因”对译 superseding cause 并引《第二次侵权法重述》第440条，中国侵权责任法研究作“替代原因”，取“替代原因”；两译形并存，2026-12-29 检索，未标审定；首见 causation-law:71	registered
+causation-metaphysics	cyber attack	phrase	5	C_deferred		例证事件名（Blofield 对欧洲电网发动的网络攻击），非哲学术语；首见 causation-metaphysics:133	deferred
+causation-metaphysics	defense system	phrase	5	C_deferred		例证构件名（Blofield 基地的反弹道导弹防御系统），非术语；首见 causation-metaphysics:150	deferred
+causation-metaphysics	hadn’t fired	italic	5	C_deferred		虚拟语气动词片段（Had c not fired 的曲折形），非术语；首见 causation-metaphysics:180	reject_fragment
+causation-metaphysics	single variable	phrase	5	C_deferred		变量打包问题的描述性用语（能否把多个取值并入单一变量），非定型术语；首见 causation-metaphysics:62	deferred
+causation-metaphysics	type causal relations	phrase	5	C_deferred		库内已有 type causation＝类型因果与 causal relation＝因果关系，本条为二者组合的复数描述形，不另立键；首见 causation-metaphysics:248（并键申请，交主代理执行）	merge_request
+causation-metaphysics	would-be cause	phrase	5	C_deferred		抢先结构中描述后备原因的短语（backup, would-be cause），库内无对应键且汉语未见定型译法；留池待续裁；首见 causation-metaphysics:91	deferred
+chance-randomness	baker’s transformation	italic	8	C_deferred		具名数学模型（确定性宏观随机性的范例），术语候选但本轮 cap 已满未入册，留池待续裁；首见 chance-randomness:389	deferred
+chance-randomness	present chances	phrase	8	C_deferred		组合短语（当下的机遇取值），由 present＋chances 直接合成，非定型术语；首见 chance-randomness.basic-chance:27	deferred
+chance-randomness	product randomness	phrase	8	B_check	产物随机性	Eagle 用以指附着于整条结果序列而非生成过程的随机性，与 process randomness 对举；汉语未见定译，取 product＝产物 直译，2026-12-29 检索未获中文对口，待主代理回源核；首见 chance-randomness:80	registered
+chance-randomness	without chance	phrase	8	C_deferred		截断片段（§5 标题 Randomness Without Chance 的后半），非独立术语；首见 chance-randomness:373	reject_fragment
+chance-randomness	decompression algorithm	phrase	7	C_deferred		柯尔莫哥洛夫复杂度定义中的技术术语（把描述还原为串的算法），cap 已满留池待核汉译；首见 chance-randomness:194	deferred
+chance-randomness	long enough	phrase	7	C_deferred		行文副词短语（序列足够长），非术语；首见 chance-randomness:309	reject_fragment
+chance-randomness	physically possible	phrase	7	C_deferred		通用模态短语（物理上可能），非本件术语；首见 chance-randomness:405	reject_fragment
+chance-randomness	random sample	italic	7	C_deferred		统计学术语（随机样本），库内已有 random sampling 为抽样过程，本条为样本对象，cap 已满留池；首见 chance-randomness:80	deferred
+chance-randomness	without randomness	phrase	7	C_deferred		截断片段（§4 标题 Chance Without Randomness 的后半），非独立术语；首见 chance-randomness:25	reject_fragment
+chance-randomness	chance without randomness	phrase	6	C_deferred		§4 标题用语（有机遇而无随机性），属机遇与随机性对举的组合标签，cap 已满留池；首见 chance-randomness:297	deferred
+chance-randomness	chancy outcomes	phrase	6	C_deferred		泛称（带有机遇的结果），非定型术语；首见 chance-randomness:23	deferred
+chance-randomness	drawn last	phrase	6	C_deferred		动词短语片段（最后被抽出），属无放回抽样例的行文；首见 chance-randomness:446	reject_fragment
+chance-randomness	short sequences	phrase	6	C_deferred		泛称（短序列），非术语；首见 chance-randomness:379	deferred
+chance-randomness	chance without	phrase	5	C_deferred		截断（§4 标题 Chance Without Randomness 缺尾）；首见 chance-randomness:297	reject_trunc
+chance-randomness	close connection	phrase	5	C_deferred		行文短语（随机性与机遇的紧密联系），非术语；首见 chance-randomness:7	reject_fragment
+chance-randomness	finite sequence	phrase	5	C_deferred		与库内 infinite sequence 对举的组合形，finite 为限定语，非独立键；首见 chance-randomness.algorithmic-randomness:77	deferred
+chance-randomness	future states	phrase	5	C_deferred		泛称（系统的未来状态），非术语；首见 chance-randomness:66	deferred
+chance-randomness	gambling system	phrase	5	C_deferred		冯·米泽斯随机性理论的核心概念（使序列可被击败的赌法），cap 已满留池待核汉译；首见 chance-randomness.algorithmic-randomness:43	deferred
+chance-randomness	genuinely random	phrase	5	C_deferred		形容词短语（真正随机），非名词术语；首见 chance-randomness:110	reject_fragment
+chance-randomness	identically distributed	phrase	5	C_deferred		概率论术语（同分布），与独立同分布连用，cap 已满留池待核；首见 chance-randomness:110	deferred
+chance-randomness	kolmogorov random sequences	phrase	5	C_deferred		库内已有 kolmogorov randomness＝柯尔莫哥洛夫随机性与 ml-random sequence，本条为序列类的复数组合形；首见 chance-randomness:223（并键申请，交主代理执行）	merge_request
+chance-randomness	martin-lof-chaitin thesis	foreign	5	B_check	马丁-洛夫-柴廷论题	Delahaye 1993 提出的具名论题：马丁-洛夫随机性与无前束柯尔莫哥洛夫随机性重合、共同把握直觉随机概念；汉译“柴廷”承杨睿之《可计算性理论》讲义（复旦大学哲学学院 2024，作“柴廷数”），亦见“蔡廷”异形（zh.wikipedia），2026-12-29 检索，未标审定；队列键为去变音符形，源文实见 chance-randomness:262	registered
+chance-randomness	physically realistic	phrase	5	C_deferred		通用评语（物理上可实现），非术语；首见 chance-randomness:405	reject_fragment
+chance-randomness	prefix-free encoding	phrase	5	C_deferred		信息论术语（无前束编码），杨睿之讲义以“无前束”对译 prefix-free，cap 已满留池待核；首见 chance-randomness:231	deferred
+chance-randomness	prefix-free kolmogorov random	phrase	5	C_deferred		形容词形，与“无前束柯尔莫哥洛夫随机性”主形同指，库内仅有 prefix-free kolmogorov complexity；留池待续裁；首见 chance-randomness:239	deferred
+chance-randomness	process notion	phrase	5	C_deferred		§3 的描述性用语（机遇属过程一侧的观念），非定型术语；首见 chance-randomness:272	deferred
+chance-randomness	process randomness	phrase	5	B_check	过程随机性	指由真正带有客观机遇的生成过程所携带的随机性，与产物一侧对举；§6.2 标题为 Process Randomness: Epistemic Theories；汉语未见定译，取 process＝过程 直译，待主代理回源核；首见 chance-randomness:78	registered
+chance-randomness	rational credence	phrase	5	C_deferred		认识论术语（理性信度），承库内 credence＝信度，rational 为限定语，cap 已满留池；首见 chance-randomness.basic-chance:15	deferred
+chance-randomness	recursively enumerable	phrase	5	C_deferred		库内已有 computably enumerable＝可计算枚举（亦作“递归可枚举”），本条为同义异名；首见 chance-randomness.algorithmic-randomness:87（并键申请，交主代理执行）	merge_request
+chance-randomness	repeated trials	phrase	5	C_deferred		概率论用语（重复试验），可作术语但属组合式，留池；首见 chance-randomness.basic-chance:93	deferred
+chance-randomness	sequence itself	phrase	5	C_deferred		反身指称片段（序列自身），非术语；首见 chance-randomness:192	reject_fragment
+chance-randomness	shift dynamics	phrase	5	C_deferred		截断（symbol shift dynamics 缺限定语）；首见 chance-randomness:369	reject_trunc
+chance-randomness	symbol shift dynamics	phrase	5	C_deferred		本件自设模型名（符号移位动力学），cap 已满留池待续裁；首见 chance-randomness:369	deferred
+chance-randomness	tossed infinitely	phrase	5	C_deferred		动词片段（无限次抛掷），非术语；首见 chance-randomness:301	reject_fragment
+chance-randomness	uniformly effective open	phrase	5	C_deferred		截断（uniformly effective open sets），能行描述集合论用语；首见 chance-randomness.algorithmic-randomness:89	reject_trunc
+chance-randomness	algorithmic randomness	phrase	4	A_direct	算法随机性	以可计算性定义单个序列随机性的数理进路；北京大学哲学系逻辑中心方楠报告（2014）称“算法随机性是近十几年比较热门的一个数理逻辑分支领域”，李熙〈从 AIT 看不完全〉设“3 算法随机性”一节，两源同证；本键跨两文件（主文与附录 B）；首见 chance-randomness.algorithmic-randomness:7	registered
+chance-randomness	arbitrary computable	phrase	4	C_deferred		截断片段（arbitrary computable measure），缺 head；首见 chance-randomness.algorithmic-randomness:65	reject_fragment
+chance-randomness	basic chance principle	italic	4	C_deferred		具名原则（BCP，Bigelow、Collins、Pargetter 1993 命名），cap 已满留池；汉译待核（暂拟“基本机遇原则”）；首见 chance-randomness.basic-chance:57	deferred
+chance-randomness	betting strategy	phrase	4	C_deferred		技术概念（获胜投注策略，与鞅相联系），留池待续裁；首见 chance-randomness.algorithmic-randomness:31	deferred
+chance-randomness	chaitin thesis	person	4	C_deferred		具名论题的截断异名（源文作 Martin-Löf-Chaitin Thesis），并键至已立主形“马丁-洛夫-柴廷论题”；首见 chance-randomness:262（并键申请，交主代理执行）	merge_request
+computational-mind	upon internal neurophysiology	phrase	5	C_deferred		截断片段（supervene upon internal neurophysiology 缺动词），库内 internal neurophysiology＝内部神经生理学 已登记；首见 computational-mind:257	reject_fragment
+consciousness-temporal	cinematic theorist	phrase	6	C_deferred		电影模型的持有者泛称，与库内 cinematic model、cinematic view 同族；留池；首见 consciousness-temporal:225	deferred
+consciousness-temporal	extended phenomena	phrase	6	C_deferred		截断（temporally extended phenomena 缺限定语）；首见 consciousness-temporal:17	reject_trunc
+consciousness-temporal	me	italic	6	C_deferred		图注音节标记（do-re-me 之 me），非术语；首见 consciousness-temporal.figdesc:33	reject_fragment
+consciousness-temporal	perpendicular line	phrase	6	C_deferred		图注几何描述（胡塞尔时间图的垂线），非术语；首见 consciousness-temporal.figdesc:27	reject_fragment
+consciousness-temporal	pluralistic universe	person	6	W_work	《多元的宇宙》	詹姆斯 1909 年著 A Pluralistic Universe，吴棠译，商务印书馆 1999（汉译世界学术名著丛书，ISBN 9787100024310），补页引其柏格森章；按作品行处理、不入术语；类型纠偏（原标 person）；首见 consciousness-temporal.specious-present:165	work_line
+consciousness-temporal	scientific thought	person	6	W_work	《科学思想》	Broad 1923 年著 Scientific Thought（London: Kegan Paul），经查未见整部中译本，题名取通行译法《科学思想》（未核证题名）；按作品行处理、不入术语；类型纠偏（原标 person）；首见 consciousness-temporal:525	work_line
+consciousness-temporal	simultaneous awareness	person	6	C_deferred		Miller“Principle of Simultaneous Awareness”的核心短语，缺 principle 限定，非独立术语；留池；首见 consciousness-temporal:65	deferred
+consciousness-temporal	temporally extended phenomena	phrase	6	C_deferred		与库内 temporally extended＝时间上延展的 同族组合形，本片 cap 已满留池；首见 consciousness-temporal:17	deferred
+consciousness-temporal	consciousness consists	phrase	5	C_deferred		主谓片段（意识由……构成），非术语；首见 consciousness-temporal:225	reject_fragment
+consciousness-temporal	direct awareness	phrase	5	C_deferred		认识论泛称（直接觉知），与库内 awareness＝觉知、acquaintance＝亲知 同族，留池；首见 consciousness-temporal:19	deferred
+consciousness-temporal	duree	foreign	5	C_deferred		源形为 durée（柏格森核心概念），库内 duration＝绵延 已登记，本条为去变音符形并键；队列键字面 0 命中，实见 consciousness-temporal:83；首见 consciousness-temporal:83（并键申请，交主代理执行）	merge_request
+consciousness-temporal	evenly spaced	italic	5	C_deferred		副词短语（等间隔地），非术语；首见 consciousness-temporal:315	reject_fragment
+consciousness-temporal	grey rectangle	phrase	5	C_deferred		图注构件（块状宇宙等模型的灰色矩形），非术语；首见 consciousness-temporal.figdesc:57	reject_fragment
+consciousness-temporal	horizontal arrow	phrase	5	C_deferred		图注构件（时间轴箭头），非术语；首见 consciousness-temporal.figdesc:33	reject_fragment
+consciousness-temporal	horizontal arrow pointing	phrase	5	C_deferred		图注构件片段（long horizontal arrow pointing right 的截断），非术语；首见 consciousness-temporal.figdesc:33	reject_fragment
+consciousness-temporal	labelled time	phrase	5	C_deferred		队列键零命中，图注标号残片，非术语（anchor-none）	reject_fragment
+consciousness-temporal	left-right arrow	phrase	5	C_deferred		图注构件（左右向箭头），非术语；首见 consciousness-temporal.figdesc:68	reject_fragment
+consciousness-temporal	long horizontal arrow	phrase	5	C_deferred		图注构件（长水平箭头），非术语；首见 consciousness-temporal.figdesc:33	reject_fragment
+consciousness-temporal	resulting experience	phrase	5	C_deferred		描述性短语（刺激合成后的经验 E），非定型术语，留池；首见 consciousness-temporal.specious-present:31	deferred
+consciousness-temporal	sensorial present	quoted	5	B_check	感官现在	Montemayor 提出的技术用语，指把刺激呈现为同时、仅具取用意识地位的那段当下，与 phenomenal present 对举；汉语未见定译，取 sensorial＝感官 直译，待主代理回源核；首见 consciousness-temporal:553	registered
+consciousness-temporal	temporal illusions	phrase	5	A_direct	时间错觉	心理学与时间哲学通行用语：知觉把时序、时距或持续时间呈现得偏离客观情形；李宝林、黄希庭等〈时距知觉的扭曲：新异刺激效应〉（《心理科学进展》2013, 21(6):1086）以“时间错觉”称之，与库内 illusion＝错觉 相配套；§4.3 标题作 Temporal Illusions and Neuroscience；首见 consciousness-temporal:105	registered
+consciousness-temporal	experience philosophers	phrase	2	C_deferred		队列键零命中，行文片段，非术语（anchor-none）	reject_fragment
+consciousness-temporal	extended contents	phrase	2	B_check	延展内容	Broad 混合模型的术语对：瞬时意识活动所把握、本身铺展于一小段时间之上的内容，与 momentary acts 对举；§6.1 标题 Extended Contents and Momentary Acts；汉语未见定译，取“延展内容”，待主代理回源核；首见 consciousness-temporal.figdesc:33	registered
+consciousness-temporal	extended experience	phrase	2	C_deferred		泛称（延展的经验），与库内 temporal experience、extensional model 同族，留池；首见 consciousness-temporal:381	deferred
+consciousness-temporal	form streams	phrase	2	C_deferred		行文片段（combine to form streams of consciousness），非术语；首见 consciousness-temporal:377	reject_fragment
+consciousness-temporal	growing block model	phrase	2	C_deferred		库内已有 growing block＝增长块（理论名），本条为 model 形，并键；首见 consciousness-temporal.figdesc:59（并键申请，交主代理执行）	merge_request
+consciousness-temporal	horizontal axis	phrase	2	C_deferred		图注轴名，非术语；首见 consciousness-temporal.figdesc:27	reject_fragment
+consciousness-temporal	husserl’s time	phrase	2	C_deferred		截断（Husserl’s time diagram 缺 head）；首见 consciousness-temporal.figdesc:27	reject_trunc
+consciousness-temporal	husserl’s time diagram	phrase	2	C_deferred		图题用语，非概念，留池；首见 consciousness-temporal.figdesc:27	deferred
+consciousness-temporal	james introduces	phrase	2	C_deferred		主谓片段（詹姆斯引入……），非术语；首见 consciousness-temporal:127	reject_fragment
+consciousness-temporal	led him	phrase	2	C_deferred		行文片段（led him to ...），非术语；与 b3 croce 件同键同判，本件另计一行；首见 consciousness-temporal:153	reject_fragment
+consciousness-temporal	less accurately	phrase	2	C_deferred		副词短语，非术语；首见 consciousness-temporal:15	reject_fragment
+consciousness-temporal	longer intervals	phrase	2	C_deferred		泛称（较长时段），非术语；首见 consciousness-temporal:105	reject_fragment
+consciousness-temporal	moving smoothly	phrase	2	C_deferred		副词短语（平滑移动），非术语；首见 consciousness-temporal:665	reject_fragment
+consciousness-temporal	moving smoothly back	phrase	2	C_deferred		副词短语（平滑移回），非术语；首见 consciousness-temporal:665	reject_fragment
+consciousness-temporal	moving spotlight model	phrase	2	C_deferred		库内已有 Moving Spotlight Theory＝移动聚光灯理论，本条为 model 形并键；首见 consciousness-temporal.figdesc:58（并键申请，交主代理执行）	merge_request
+consciousness-temporal	nothing resembling	phrase	2	C_deferred		行文片段（没有任何类似……之处），非术语；首见 consciousness-temporal:239	reject_fragment
+consciousness-temporal	objective time	phrase	2	C_deferred		时间哲学通用对举（客观时间），与库内 objective duration 同族，留池；首见 consciousness-temporal:371	deferred
+consciousness-temporal	offer anything	phrase	2	C_deferred		行文片段（提供任何……），非术语；首见 consciousness-temporal:105	reject_fragment
+consciousness-temporal	ordinary clock	phrase	2	C_deferred		截断（ordinary (clock) time 缺 head），非术语；首见 consciousness-temporal.specious-present:16	reject_trunc

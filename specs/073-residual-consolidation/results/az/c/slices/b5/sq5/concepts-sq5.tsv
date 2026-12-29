@@ -1,0 +1,12 @@
+key	definition	subjectField	relatedConcept	D_grade	anchor
+soft interventions	篇内所指不切断指向变量的箭头、仅改动该变量与原因之条件分布的一类实验操作，与硬干预相对。	科学、逻辑与数学.一般科学哲学	上位：intervention variable；关联：causal modeling	D2	causal-models
+knowledge operator	认知逻辑中把命题映为“某主体知道该命题”之新命题的一元模态词，常记作 K 下标 i。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：epistemic logic；关联：common knowledge	D1	common-knowledge
+rationalizable strategy	在共同知识仅为博弈结构与众行动者贝叶斯理性时，行动者可择而不违背该共同知识的纯策略。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：solution concept；关联：Nash equilibrium	D1	common-knowledge
+farmers’ dilemma	休谟所举两农户因彼此不信对方会回报帮工而各自拒绝相助、终致两败的序贯博弈。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：game theory；关联：collective action	D1	common-knowledge
+strict equilibrium	在给定信念系统下恰有一个纯策略组合满足各行动者期望效用最大化的均衡，据以可确定预测其行动。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：solution concept；关联：correlated equilibrium	D1	common-knowledge
+counterfactual account	要求物理状态间的转换支撑反事实关系、并使该关系同构于计算状态间关系的实现说明进路。	科学、逻辑与数学.计算与信息哲学	上位：computational implementation；关联：causal account	D2	computation-physicalsystems
+physically computable	可由符合可读输入输出、过程独立规则等可用性约束的物理过程求出其值的函数类。	科学、逻辑与数学.计算与信息哲学	上位：computable function；关联：Church-Turing thesis	D2	computation-physicalsystems
+finite state automaton	状态集有限、按输入逐次转移且无辅助存储的抽象计算装置，为图灵机的受限模型。	科学、逻辑与数学.计算与信息哲学	上位：turing machine；关联：computational implementation	D1	computation-physicalsystems
+trial division	依次用小于目标数的各整数试除、记录已得因子以求整数素因子分解的朴素算法。	科学、逻辑与数学.计算与信息哲学	上位：algorithm；关联：factorization	D1	computational-complexity
+hierarchy theorems	断言时间或空间界增大到足够程度即可判定更多问题的定理族，含时间与空间两支。	科学、逻辑与数学.计算与信息哲学	上位：complexity theory；关联：complexity class	D1	computational-complexity
+logical omniscience	认知逻辑系统所刻画的主体知道其全部知识之逻辑后承、乃至该系统全部定理的理想化属性。	科学、逻辑与数学.逻辑学与逻辑哲学	上位：epistemic logic；关联：bounded rationality	D1	computational-complexity
