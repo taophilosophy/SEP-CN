@@ -5,6 +5,8 @@
 > **rev 注记已迁出**：rev 2–rev 103 的全部历史注记见 `rev-log.md` 末节「自 tasks.md 迁入的 rev 注记」（2026-12-29 迁入；迁出原因是本文件曾仅余 38 字节即触及 100 KB 单文件上限）。rev 104–108 见 `rev-log.md` 头部。
 > **rev 108（2026-12-29 复核补遗）**：全量复核 12 项通过、9 项缺口登记（`results/073-review-2026-12-29.md`）；已执行补遗：`execution-log/2026-12-29.md` 补登 14 提交、`i-az-sweep.md` §12 扩至 b6、`checkpoint.json` 计数口径定义并重算（registered_total 791→**809**、concept_rows 791→**1974**）、`HEADER_WORDS` 静默丢行缺陷修复（整行表头判据＋回归测试，`registry_rows` 应回 11210）、`spec.md` 口径页指针化、083 日文重复行去重（未完成 **190**）＋早批 66 条补列、b3 writeplan 补齐并与 write-apply 逐条对账（322/322 零差错）、BRIEF 跨片降级规则与校验器白名单、b6 报告 concepts 列注记。**计数不变 124／82／42。**
 
+> **rev 109（2026-12-29 I-c b7 首轮）**：b7 七片 1,400 行由主代理直裁（子代理链路本日三次失效：两次宿主 OOM、一次 8.6 分钟零产出）；registered 185，写库后撞形复核发现**系统性裁定缺陷**——把既有键的单复数形与同义异译各自登记，致撞形组 285→342。三轮并键 77 条（TBX 11,395→**11,318**，净增 108），判例表 285→342 并同步 `D3_EXPECTED`，`d7_closure` 六测绿；概念层滚动补写 156＋8 条至 `missing=0`；`sep check --all` **30／30**。计数不变 124／82／42（I-c 仍 1 个未勾单元）。教训：写库前须做**译法同形检查**（不只查键名相同）。证据 `results/az/c/i-c-b7-report-2026-12-29.md`、`results/073-review-2026-12-29.md` §14。
+
 ## 首个待办：壳站 CI 全绿（2026-12-08）
 
 - [x] **A0b 壳站 CI 全绿**：`quality` 与“站点部署”两条红工作流根因定位并修复——① builder 单测非 hermetic（`../docs` 依赖调用方 cwd，CI 不检出 docs 即红）；② 17 处 en 锚点不存在（上游 HTML 标题自带短 id／旧式 `<a name>`，`en/` 镜像按标题文字重算 slug 致断）。修法：**只在壳仓 builder 转换层继承上游标题 id**，`en/` 与 `html/` 零改动，`yuanwen.py` 未改；余 1 处上游自身死锚（`recursive-functions#1.6`，目标二义）走站点层显式豁免＋勘误表 §二十五 登记。验证：builder 27＋6 测试绿（移走 docs 软链亦绿）、`bun run build` 成功、`bun run check` 三关全过、`test:quality` 9/9、`linkcheck broken=0 ignored=1`（修前 17）。证据 `results/shell-ci-anchor-fix.md`；**2026-12-19 复核**：修复验证通过，壳仓 deploy run `50439295205`（commit `f428721`，success；zh 硬门 G29 与 linkcheck broken=0）与 quality run `50439295170` success
@@ -122,7 +124,7 @@
 > 前置硬门：A0；A0 的硬条件＝A1.1–A1.10＋A2.7＋A5.2–A5.4＋A5.7。A5.7 依赖 A5.2→A5.3 与 A5.2→A5.4。A5.1／A5.5／A5.6／A3 不是 I 组硬前置。
 
 - [x] I0 前置核验（A0 七条＋重钉基准＋样本试读＋写队列；`results/az/p0-preflight.md`；2026-12-09 重钉 `results/az/p0-preflight-2026-12-09.md`）
-- [ ] I-c（171，第 1；`b6-slices-done`；切片口径 171 件全完成；b3–b6 裁定 5,285 行、写库 617 条（TBX 11,210）；**波未闭合**：池 18,467 条 new 待 triage；证据 `results/az/c/i-c-b6-report-2026-12-29.md`）
+- [ ] I-c（171，第 1；`b7-done`；切片口径 171 件全完成、b3–b6 裁定 5,285 行写库 617 条；**b7 首轮**裁 1,400 行、写库 185 条后经撞形复核并键 77 条，净增 108（TBX 11,210→**11,318**），撞形判例 285→342、`d7_closure` 六测绿、`sep check --all` **30／30**；**波仍未闭合**：余 11,444 行（b8–b16）待裁、池 new 待 triage；证据 `results/az/c/i-c-b7-report-2026-12-29.md`、`results/073-review-2026-12-29.md`）
 - [ ] I-p（164，第 2）
 - [ ] I-a（161，第 3）
 - [ ] I-s（160，第 4）
