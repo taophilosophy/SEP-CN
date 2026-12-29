@@ -1,7 +1,8 @@
-# 083 任务清单（勾选摘要，rev 2）
+# 083 任务清单（勾选摘要，rev 3）
 
 > 083 是 073 的**子任务**，不计入 073 的执行单元（现行 124；原 119）。本表是工作勾选摘要；权威状态与证据见 `spec.md`、`plan.md`、`execution-log/`、`results/`。
-> 计数快照：2026-12-27（`read-through.jsonl` 实测）。2026-12-26 收编时补读的 4 条葡文已补勾（全段通读、349 条 issues 已并入 `ref-errata.tsv`）；未完成由 195 校正为 **191**（葡文 186＋日文 1＋收口 4）。
+> 计数快照：2026-12-29（`read-through.jsonl` 实测＋本节集合差复核）。**rev 3（2026-12-29 复核修订）**：① §3 日文条与 §2 册 2000639 重复列示同一 `item_id`，已改为指针、不再重复计数；② 未完成数由 191 校正为 **190**（葡文 186＋日文 1＋收口 3，其中收口的“逐批合并 issues”与“P17 完整评价”各计 1）；③ 新增 §1.1“已完成（早批）”——`read-through.jsonl` 中 66 条已完成记录（pt 31／weixin 24／zh 4／zzzx 7）原先不在任何清单里，按册补列并勾选，使清单与台账同集合。2026-12-26 收编时补读的 4 条葡文已补勾（全段通读、349 条 issues 已并入 `ref-errata.tsv`）。
+> **权威状态源**：`baseline/xref/eval/read-through.jsonl`（逐条 `paras_read`／`paras_total`）；清单与台账须按 `item_id` 做双向集合差，差集不为空即视为清单欠账（2026-12-29 新增对账口径）。
 
 ## 1 已完成（勾选）
 
@@ -25,6 +26,130 @@
 - [x] P17 复核补缺口：N.T. 译注标记、非中文文献节文本直检（缺口 98→80／45→36；`e22579c3`）
 - [x] P18 四件套：plan／tasks／execution-log（本批）
 - [x] D1 §12.2 措辞对齐实现；D2 refetch_policy；D6 specs index rev 25；D7 两处 state 过期登记（flags 23）
+
+### 1.1 已完成（早批；2026-12-29 补列）
+
+以下 66 条在 `read-through.jsonl` 中已判 `paras_read=paras_total`（`status=complete`），但在 2026-12-29 前从未列入本清单；按 `item_id` 双向集合差检出，现补列并勾选。册名与 `item_id` 前缀即来源标识。
+
+**pt-sif-ufpel-15514299**（1 条）
+
+- [x] `pt-sif-ufpel-15514299__moral-responsibility`（426 段，reader `agent:ptx-e`，2026-12-24，issues 36）
+
+**pt-sif-ufpel-15514438**（1 条）
+
+- [x] `pt-sif-ufpel-15514438__evolution`（45 段，reader `agent:pt3-a`，2026-12-25，issues 21）
+
+**pt-sif-ufpel-15521691**（1 条）
+
+- [x] `pt-sif-ufpel-15521691__epistemology-latin-america`（202 段，reader `agent:ptx-e`，2026-12-24，issues 21）
+
+**pt-sif-ufpel-15522402**（6 条）
+
+- [x] `pt-sif-ufpel-15522402__cognitive-science`（138 段，reader `agent:pt2-d`，2026-12-24，issues 12）
+- [x] `pt-sif-ufpel-15522402__computational-mind`（443 段，reader `agent:pt2-e`，2026-12-24，issues 38）
+- [x] `pt-sif-ufpel-15522402__content-teleological`（278 段，reader `agent:pt2-d`，2026-12-24，issues 40）
+- [x] `pt-sif-ufpel-15522402__embodied-cognition`（451 段，reader `agent:pt2-e`，2026-12-24，issues 41）
+- [x] `pt-sif-ufpel-15522402__emotion`（517 段，reader `agent:pt2-f`，2026-12-24，issues 34）
+- [x] `pt-sif-ufpel-15522402__modularity-mind`（181 段，reader `agent:pt2-d`，2026-12-24，issues 13）
+
+**pt-sif-ufpel-15539871**（1 条）
+
+- [x] `pt-sif-ufpel-15539871__aesthetic-judgment`（213 段，reader `agent:ptx-a`，2026-12-24，issues 26）
+
+**pt-sif-ufpel-15540213**（9 条）
+
+- [x] `pt-sif-ufpel-15540213__contextualism-epistemology`（388 段，reader `agent:pt2-a`，2026-12-24，issues 61）
+- [x] `pt-sif-ufpel-15540213__disagreement`（361 段，reader `agent:pt2-a`，2026-12-24，issues 55）
+- [x] `pt-sif-ufpel-15540213__epistemology-social`（322 段，reader `agent:ptx-d`，2026-12-24，issues 50）
+- [x] `pt-sif-ufpel-15540213__ethics-belief`（308 段，reader `agent:pt2-c`，2026-12-24，issues 25）
+- [x] `pt-sif-ufpel-15540213__evidence`（266 段，reader `agent:ptx-f`，2026-12-24，issues 34）
+- [x] `pt-sif-ufpel-15540213__formal-belief`（373 段，reader `agent:pt2-b`，2026-12-24，issues 36）
+- [x] `pt-sif-ufpel-15540213__knowledge-value`（312 段，reader `agent:pt2-c`，2026-12-24，issues 23）
+- [x] `pt-sif-ufpel-15540213__testimony-episprob`（367 段，reader `agent:pt2-b`，2026-12-24，issues 40）
+- [x] `pt-sif-ufpel-15540213__transmission-justification-warrant`（290 段，reader `agent:ptx-f`，2026-12-24，issues 45）
+
+**pt-sif-ufpel-15540335**（1 条）
+
+- [x] `pt-sif-ufpel-15540335__epistemology`（380 段，reader `agent:ptx-c`，2026-12-24，issues 27）
+
+**pt-sif-ufpel-15547183**（1 条）
+
+- [x] `pt-sif-ufpel-15547183__wang-yangming`（108 段，reader `agent:ptx-a`，2026-12-24，issues 25）
+
+**pt-sif-ufpel-15616889**（1 条）
+
+- [x] `pt-sif-ufpel-15616889__petitionary-prayer`（57 段，reader `agent:pt3-a`，2026-12-25，issues 22）
+
+**pt-sif-ufpel-15616939**（1 条）
+
+- [x] `pt-sif-ufpel-15616939__omnipresence`（59 段，reader `agent:pt3-b`，2026-12-25，issues 21）
+
+**pt-sif-ufpel-15701142**（1 条）
+
+- [x] `pt-sif-ufpel-15701142__epistemology-virtue`（339 段，reader `agent:ptx-d`，2026-12-24，issues 38）
+
+**pt-sif-ufpel-15717680**（3 条）
+
+- [x] `pt-sif-ufpel-15717680__feminist-bioethics`（78 段，reader `agent:pt3-c`，2026-12-25，issues 53）
+- [x] `pt-sif-ufpel-15717680__libertarianism`（77 段，reader `agent:pt3-c`，2026-12-25，issues 56）
+- [x] `pt-sif-ufpel-15717680__liberty-positive-negative`（73 段，reader `agent:ptx-a`，2026-12-24，issues 30）
+
+**pt-sif-ufpel-15717818**（1 条）
+
+- [x] `pt-sif-ufpel-15717818__necessary-sufficient`（66 段，reader `agent:pt3-b`，2026-12-25，issues 34）
+
+**pt-sif-ufpel-17203290**（3 条）
+
+- [x] `pt-sif-ufpel-17203290__mohism`（362 段，reader `agent:ptx-b`，2026-12-24，issues 30）
+- [x] `pt-sif-ufpel-17203290__mohist-canons`（266 段，reader `agent:ptx-b`，2026-12-24，issues 26）
+- [x] `pt-sif-ufpel-17203290__school-names`（330 段，reader `agent:ptx-c`，2026-12-24，issues 27）
+
+**weixin-cn**（24 条）
+
+- [x] `weixin-cn__aesthetic-judgment`（105 段，reader `agent`，2026-12-24，issues 37）
+- [x] `weixin-cn__altruism`（143 段，reader `agent:xref-f`，2026-12-24，issues 24）
+- [x] `weixin-cn__ancient-soul`（18 段，reader `agent:xref-b`，2026-12-24，issues 12）
+- [x] `weixin-cn__concepts`（125 段，reader `agent:xref-b`，2026-12-24，issues 19）
+- [x] `weixin-cn__consequentialism-rule`（152 段，reader `agent`，2026-12-23，issues 12）
+- [x] `weixin-cn__education-philosophy`（185 段，reader `agent:xref-e`，2026-12-24，issues 18）
+- [x] `weixin-cn__epistemology`（327 段，reader `agent`，2026-12-23，issues 49）
+- [x] `weixin-cn__hedonism`（173 段，reader `agent:xref-e`，2026-12-24，issues 19）
+- [x] `weixin-cn__impartiality`（410 段，reader `agent:xref-a`，2026-12-24，issues 46）
+- [x] `weixin-cn__justice`（162 段，reader `agent`，2026-12-23，issues 9）
+- [x] `weixin-cn__liberty-positive-negative`（90 段，reader `agent`，2026-12-23，issues 27）
+- [x] `weixin-cn__locke-moral`（129 段，reader `agent`，2026-12-24，issues 17）
+- [x] `weixin-cn__locke-political`（72 段，reader `agent:xref-f`，2026-12-24，issues 18）
+- [x] `weixin-cn__metaphysics`（160 段，reader `agent:xref-f`，2026-12-24，issues 30）
+- [x] `weixin-cn__moral-dilemmas`（95 段，reader `agent`，2026-12-23，issues 7）
+- [x] `weixin-cn__political-obligation`（241 段，reader `agent:xref-b`，2026-12-24，issues 30）
+- [x] `weixin-cn__property`（185 段，reader `agent`，2026-12-23，issues 9）
+- [x] `weixin-cn__qualia-philontier`（116 段，reader `agent:xref-d`，2026-12-24，issues 34）
+- [x] `weixin-cn__reasons-agent`（262 段，reader `agent:xref-d`，2026-12-24，issues 36）
+- [x] `weixin-cn__rule-of-law`（207 段，reader `agent:xref-e`，2026-12-24，issues 22）
+- [x] `weixin-cn__school-salamanca`（179 段，reader `agent:xref-c`，2026-12-24，issues 24）
+- [x] `weixin-cn__time`（148 段，reader `agent`，2026-12-23，issues 16）
+- [x] `weixin-cn__toleration`（124 段，reader `agent:xref-f`，2026-12-24，issues 18）
+- [x] `weixin-cn__wang-yangming`（134 段，reader `agent:xref-f`，2026-12-24，issues 20）
+
+**zh-sif-ufpel-17203290**（3 条）
+
+- [x] `zh-sif-ufpel-17203290__mohism`（216 段，reader `agent:xref-c`，2026-12-24，issues 27）
+- [x] `zh-sif-ufpel-17203290__mohist-canons`（186 段，reader `agent:xref-c`，2026-12-24，issues 24）
+- [x] `zh-sif-ufpel-17203290__school-names`（144 段，reader `agent:xref-c`，2026-12-24，issues 23）
+
+**zh-thepaper-2024**（1 条）
+
+- [x] `zh-thepaper-2024__locke-personal-identity`（152 段，reader `agent:xref-f`，2026-12-24，issues 20）
+
+**zzzx**（7 条）
+
+- [x] `zzzx__adorno`（216 段，reader `agent:xref-e`，2026-12-24，issues 22）
+- [x] `zzzx__al-farabi`（43 段，reader `agent:xref-b`，2026-12-24，issues 16）
+- [x] `zzzx__legitimacy`（333 段，reader `agent:xref-a`，2026-12-24，issues 24）
+- [x] `zzzx__meritocracy`（49 段，reader `agent:xref-d`，2026-12-24，issues 37）
+- [x] `zzzx__perfectionism-moral`（147 段，reader `agent`，2026-12-23，issues 10）
+- [x] `zzzx__public-reason`（121 段，reader `agent:xref-b`，2026-12-24，issues 19）
+- [x] `zzzx__rawls`（306 段，reader `agent`，2026-12-23，issues 13）
 
 ## 2 未完成：葡文通读（186 条，按语义册分组）
 
@@ -346,11 +471,13 @@
 
 ## 3 未完成：日文 1 条
 
-- [ ] `ja-waseda-2024__moral-responsibility`（1960 段，Fall 2022）
+> 本条已在 §2 册 `2000639` 列出（同一 `item_id`，勿重复计数）。2026-12-29 复核发现重复列示，未完成数按**不同条目**计为 190（葡文 186＋日文 1＋收口 3），本节只留指针。
+
+- 见 §2 “册 2000639”：`ja-waseda-2024__moral-responsibility`（1960 段，Fall 2022）
 
 ## 4 未完成：收口
 
 - [ ] P17 完整评价：全 257 条通读完成后一次生成 `score.jsonl`（257）＋`评价书.pdf`（Q17 一版到位）
-- [ ] 葡文 190 条＋日文 1 条全篇通读
+- [ ] 葡文 186 条＋日文 1 条全篇通读（合计 **187** 条不同条目）
 - [ ] 合并第四批起的 issues 进 `ref-errata.tsv`（逐批）
 

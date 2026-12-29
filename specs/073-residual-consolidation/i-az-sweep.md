@@ -182,3 +182,48 @@
 - 写库：单线程 322 条全部成功（`sep termbase add`），TBX 10,593→**10,915**；概念层 +322 行；`write-apply-b3-2026-12-29.log`。
 - 撞形：relations ① 265→**275** 组（+10），逐组规范句落 TBX；`d3-collisions.tsv`／`d3-cases.md` 275 行；`d7_closure` D3_EXPECTED=275；`term_collision_notes` 基线 590 行（豁免 391／改定 44／处置 137／残余并键 18）、未留痕 0。
 - 状态：`checkpoint.json` = `b3-partial`；c.tsv 83 完成／88 部分。**未闭合**：88 件队列达 cap 而候选有余，须再开回扫；verify 24／merge_request 26／人名 12／疑似撞形 20+ 见 `i-c-b3-report-2026-12-29.md` §6。
+
+### 12.1 b4 二轮回扫
+
+- 基点：b3 写库提交 `7127b525` 为起点；TBX 10,915、撞形 275 组、撞形记录基线 590。
+- 切片 5 片，只读裁定；合并 `adjudication-b4-2026-12-29.tsv` **1,831 行**、`concepts-b4-2026-12-29.tsv` 238 行。
+- 写库：`sep termbase add` **238 条全部成功**（TBX 10,915→**11,153**）；`writeplan-b4-2026-12-29.tsv` 238 行；概念层 +238（D1 154／D2 84）。
+- 撞形 275→**285** 组（+10）；`d7_expected` 285；撞形记录基线 600（豁免 398／改定 44／处置 140／残余并键 18）。
+- 状态：61 完成／27 部分。跨片同键 `causal account` 1 条降为 deferred（先登片保留）。
+- 证据 `results/az/c/i-c-b4-report-2026-12-29.md`。
+
+### 12.2 b5 三轮回扫
+
+- 基点：TBX 11,153、撞形 285 组。
+- 19 件，裁定 **591 行**；写库 **38 条**（TBX 11,153→**11,191**）；`writeplan-b5-2026-12-29.tsv` 38 行。
+- counts 口径统一与校验器双契约；sq4 切片 40 行后停滞，余 48 行由主代理直裁（ADR-0034 常态）。
+- 修 `human non-human chimeras` 译法去斜杠，消伪撞形。
+- 证据日志改 `.txt`（`9182e6c8`，junk 日志规则禁 `.log` 入库）；`write-apply-b5-2026-12-29.txt`、`gates-b5-2026-12-29.txt`。
+- 状态：12 完成／7 部分（7 件有余量：carnap 756／chaos 244／church 207／chance-randomness 156／consciousness-temporal 26／common-knowledge 22／counterfactuals 2）。
+- 证据 `results/az/c/i-c-b5-report-2026-12-29.md`。
+
+### 12.3 b6 四轮回扫（切片口径收口）
+
+- 基点：TBX 11,191、撞形 285 组、撞形记录 600。
+- 余量 **1,413 行**按件分段切 5 片（sq1–sq3 carnap 三段／sq4 chaos＋church／sq5 五小件）；裁定 1,413 行全裁尽。
+- 写库 **19 条全部成功**（TBX 11,191→**11,210**）；`writeplan-b6-2026-12-29.tsv` 19 行；概念层 +19（D1 15／D2 4）。
+- 撞形仍 285 组、记录 600（裸行 0、未留痕组 0），两门基线无需改动。
+- 交件修正 4 处（sq3／sq4 多带 `slice` 列、sq3 counts CRLF、sq5 关系目标大小写、sq3 cap 依据订正）。**注**：其中「sq3 concepts 多列」实际只裁了 adjudication，concepts 归档切片仍为 7 列——2026-12-29 复核发现（见 `results/073-review-2026-12-29.md` §13.3 P3-e）。
+- 状态：`checkpoint.json` = `b6-slices-done`；c.tsv **171 件全部完成**（含复核更正 20 件陈旧「部分」）。
+- **波未闭合**：池 18,467 条 `new` 未逐条 triage，按 §10.1「入队者 0 未判」不成立。
+- 证据 `results/az/c/i-c-b6-report-2026-12-29.md`。
+
+### 12.4 b3–b6 累计与缺口（2026-12-29 复核）
+
+| 项 | b3 | b4 | b5 | b6 | 累计 |
+| ---- | ---: | ---: | ---: | ---: | ---: |
+| 裁定行 | 1,450 | 1,831 | 591 | 1,413 | **5,285** |
+| registered（合并台账） | 322 | 238 | 38 | 19 | **617** |
+| 概念行 | 322 | 238 | 38 | 19 | **617** |
+| TBX 收尾 | 10,915 | 11,153 | 11,191 | 11,210 | — |
+| 撞形组 | 275 | 285 | 285 | 285 | — |
+
+- 与 `write-apply` 日志逐条比对：**registeredNotWritten 0、writtenNotRegistered 0**（617 条实写无缺无多）。
+- 切片 `counts.new_registered` 合计 622，比合并台账多 5（b3 4／b4 1 跨片同键降级未同步）——处置正确、计数列未同步，见复核 §13.3 P2-a。
+- 全库 c 波 registered（含 12-29 前历史批 192）去重后 **809**，唯一键 0 重复，全部在 TBX 且全部有概念行。
+

@@ -568,7 +568,12 @@
     "manifest": "tasks/manifests/2026-12-10-azc-b21.json",
     "adjudication": "results/az/c/adjudication-b21.tsv"
   },
-  "registered_total": 791,
+  "registered_total": 809,
+  "registered_total_scope": "全波累计实写（c 波全部 adjudication*.tsv 中 exit=registered 的行，按 12-29 前历史批 192＋b3 322＋b4 238＋b5 38＋b6 19＝809 计；去重后唯一键亦为 809，0 重复，全部在 terms.tbx 且全部有概念行）",
+  "concept_rows": 1974,
+  "concept_rows_scope": "baseline/term-concepts.md 的数据行数（排除表头与分隔行）",
+  "counts_updated_at": "2026-12-29",
+  "counts_note": "2026-12-29 复核发现此前的 registered_total=791 与 concept_rows=791 为 b3 前后某中间时点的陈旧快照，口径不明且无法闭式复算（809／788／913 均对不上 791）；本轮按 i-az-sweep.md §11.2 先定口径（registered_total_scope）再填实测值。states 块的 registered=236 为 b3 前时点，勿与本字段混读。",
   "sq_batches": {
     "sq1": {
       "slugs": [

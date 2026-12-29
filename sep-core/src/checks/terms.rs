@@ -35,7 +35,12 @@ static PERSON_TERMINAL_SOFT_RE: LazyLock<Regex> =
 static PERSON_PENDING_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"待考|待补|待查|待核|待定").unwrap());
 static YEAR_DIGITS_RE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\d{3,4}").unwrap());
 
-const HEADER_WORDS: [&str; 17] = [
+// 表头词表：三份登记册（术语表／人名表／概念层）与夹具的全部列名。
+//
+// 2026-12-29 起本表只用于 [`is_header_row`] 的**整行**判定——单凭首格命中不再构成
+// 表头（原判据会丢弃键恰为表头词的合法登记行，如 `term`／词项）。因此本表可随
+// 各登记册新增列名安全扩充：整行须**全部**落在本表才判为表头，单格命中无副作用。
+const HEADER_WORDS: [&str; 28] = [
     "原文",
     "译法",
     "首现",
@@ -53,6 +58,20 @@ const HEADER_WORDS: [&str; 17] = [
     "英语",
     "中文",
     "—",
+    // 人名表八列（`zh/ren-ming-biao.md` 与 `tools/tests/fixtures/check_terms/persons_orig.md`）
+    "别名",
+    "籍属",
+    "生卒",
+    "生卒/鼎盛年",
+    // 概念层（`baseline/term-concepts.md`）
+    "定义",
+    "学科域",
+    "概念关系",
+    // 术语表旧格式与补充列名
+    "原文形态（补）",
+    "译名",
+    "来源",
+    "首现（slug 或书目）",
 ];
 const ORIG_BLANK: [&str; 11] = ["", "—", "–", "--", "-", "－", "——", "n/a", "na", "无", "—"];
 const ORIG_EDITORIAL_PAREN: [&str; 14] = [
@@ -207,11 +226,42 @@ fn is_data_row(cells: &[String]) -> bool {
     if cells.len() < 2 || cells[0].is_empty() {
         return false;
     }
-    let first = casefold(&cells[0]);
-    if HEADER_WORDS.iter().any(|w| casefold(w) == first) {
+    // 首格是分隔格（---- 等）→ 不是登记行
+    if cells[0].chars().all(|c| ":-— ".contains(c)) {
         return false;
     }
-    !cells[0].chars().all(|c| ":-— ".contains(c))
+    // 表头判定改按「整行」（2026-12-29）：原判据只查首格是否 HEADER_WORDS，
+    // 使登记键恰为表头词（如 `term`／词项）的合法行被静默丢弃（registry_rows
+    // 比 TBX 少 1）。表头行的特征是**第 2 格起每格都是表头词／空／占位 `—`／
+    // 分隔格**；真登记行的第 2 格通常是原文或占位 `—`、第 3 格是中文译名，
+    // 不会整行落在表头词集合里，故可安全区分。
+    !is_header_row(cells)
+}
+
+/// 表头行判定：首格为表头词，且第 2 格起每格都是表头词／空／占位／分隔格。
+///
+/// 与 [`is_data_row`] 配套；单独抽出便于单测直接断言两种行型的区分。
+fn is_header_row(cells: &[String]) -> bool {
+    if cells.len() < 2 {
+        return false;
+    }
+    if !HEADER_WORDS.iter().any(|w| casefold(w) == casefold(&cells[0])) {
+        return false;
+    }
+    cells[1..].iter().all(|c| {
+        let t = c.trim();
+        if t.is_empty() || t == "—" {
+            return true;
+        }
+        if t.chars().all(|ch| ":- ".contains(ch)) {
+            return true;
+        }
+        HEADER_WORDS.iter().any(|w| {
+            let wf = casefold(w);
+            let tf = casefold(t);
+            tf == wf || tf.starts_with(&format!("{wf}（")) || tf.starts_with(&format!("{wf}("))
+        })
+    })
 }
 
 fn parse_registry(path: &Path) -> Result<(Vec<Row>, Vec<String>), String> {
@@ -1684,6 +1734,28 @@ mod tests {
         let (rows, warns) = parse_registry(&header).unwrap();
         assert!(rows.is_empty());
         assert!(warns.is_empty());
+        // 2026-12-29 回归：登记键恰为表头词（`term`／词项）时，必须仍计入登记行。
+        // 原判据只查首格是否 HEADER_WORDS，会把该行当表头静默丢弃
+        // （现象：registry_rows 11,209 而 terms.tbx 11,210，差恰为 1）。
+        let term_key = root.join("term-key.md");
+        put(
+            &term_key,
+            "| term | — | 词项 | 首现（william-jevons） | 学界通行（逻辑学标准译名） | 2026-11-07 |\n",
+        );
+        let (rows, warns) = parse_registry(&term_key).unwrap();
+        assert_eq!(rows.len(), 1, "{rows:?}");
+        assert_eq!(rows[0].term, "term");
+        assert_eq!(rows[0].trans, "词项");
+        assert!(warns.is_empty(), "{warns:?}");
+        // 同形的六列真表头仍必须被丢弃（首格为 `键`，其余各格为表头词）。
+        assert!(!is_data_row(&["键".to_string(), "原文".to_string(), "译法".to_string()]));
+        // 其余表头词作键时也要计入（覆盖 HEADER_WORDS 全表口径）。
+        for w in ["原文", "译法", "人名", "文献", "条目"] {
+            let p = root.join(format!("hdrkey-{w}.md"));
+            put(&p, &format!("| {w} | — | 译形 | s | 依据 | 2026-11-07 |\n"));
+            let (rows, _) = parse_registry(&p).unwrap();
+            assert_eq!(rows.len(), 1, "表头词作键必须计入：{w}");
+        }
         let doc = root.join("doc.md");
         put(
             &doc,
